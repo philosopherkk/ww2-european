@@ -5,6 +5,7 @@
     "file": "Harold Alexander E010750678-v8.jpg",
     "artist": "Department of National Defence of Canada",
     "licence": "Public domain",
+    "when": "between 1944 and 1946",
     "credit": "Department of National Defence of Canada, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Harold_Alexander_E010750678-v8.jpg"
   },
@@ -14,6 +15,7 @@
     "file": "Wladyslaw Anders.jpg",
     "artist": "",
     "licence": "Public domain",
+    "when": "before 1939",
     "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Wladyslaw_Anders.jpg"
   },
@@ -23,6 +25,7 @@
     "file": "Ion Antonescu 1941.jpg",
     "artist": "",
     "licence": "Public domain",
+    "when": "1941",
     "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Ion_Antonescu_1941.jpg"
   },
@@ -32,6 +35,7 @@
     "file": "Person attlee2.jpg",
     "artist": "Presumably Yousuf Karsh",
     "licence": "Public domain",
+    "when": "circa 1945",
     "credit": "Presumably Yousuf Karsh, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Person_attlee2.jpg"
   },
@@ -41,6 +45,7 @@
     "file": "Claude Auchinleck Cecil Beaton photo.jpg",
     "artist": "Cecil Beaton",
     "licence": "Public domain",
+    "when": "between 1939 and 1945",
     "credit": "Cecil Beaton, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Claude_Auchinleck_Cecil_Beaton_photo.jpg"
   },
@@ -50,6 +55,7 @@
     "file": "Pietro Badoglio 3.jpg",
     "artist": "",
     "licence": "Public domain",
+    "when": "before 1 November 1956",
     "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Pietro_Badoglio_3.jpg"
   },
@@ -59,6 +65,7 @@
     "file": "Lavrentiy Beria portrait 2.jpg",
     "artist": "",
     "licence": "Public domain",
+    "when": "from 1938 until 1940",
     "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Lavrentiy_Beria_portrait_2.jpg"
   },
@@ -68,6 +75,7 @@
     "file": "Bittrich.jpg",
     "artist": "",
     "licence": "Public domain",
+    "when": "spring 1942, 29 February 2008 (original upload date)",
     "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Bittrich.jpg"
   },
@@ -77,6 +85,7 @@
     "file": "Tadeusz Bor Komorowski.jpg",
     "artist": "",
     "licence": "Public domain",
+    "when": "1945-05",
     "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Tadeusz_Bor_Komorowski.jpg"
   },
@@ -84,9 +93,10 @@
     "id": "brauchitsch",
     "src": "/data/portraits/brauchitsch.jpg",
     "file": "Bundesarchiv Bild 183-E00780, Walther von Brauchitsch (cropped).jpg",
-    "artist": "",
+    "artist": "Bundesarchiv, Bild 183-E00780",
     "licence": "CC BY-SA 3.0 de",
-    "credit": "CC BY-SA 3.0 de",
+    "when": "January 1939",
+    "credit": "Bundesarchiv, Bild 183-E00780, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-E00780,_Walther_von_Brauchitsch_(cropped).jpg"
   },
   {
@@ -95,6 +105,7 @@
     "file": "Neville-Chamberlain.jpg",
     "artist": "Bassano Ltd",
     "licence": "Public domain",
+    "when": "Original: 3 February 1936; This version: Published on 3 March 1936",
     "credit": "Bassano Ltd, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Neville-Chamberlain.jpg"
   },
@@ -102,9 +113,10 @@
     "id": "churchill",
     "src": "/data/portraits/churchill.jpg",
     "file": "Sir Winston Churchill - 19086236948 (restored).jpg",
-    "artist": "Flickr: Sir Winston Churchill",
+    "artist": "",
     "licence": "Public domain",
-    "credit": "Flickr: Sir Winston Churchill, Public domain",
+    "when": "30 December 1941",
+    "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg"
   },
   {
@@ -113,6 +125,7 @@
     "file": "General Mark W. Clark (cropped).jpg",
     "artist": "U.S. Army",
     "licence": "Public domain",
+    "when": "circa 1945",
     "credit": "U.S. Army, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:General_Mark_W._Clark_(cropped).jpg"
   },
@@ -122,6 +135,7 @@
     "file": "Stafford Cripps 1947.jpg",
     "artist": "Yousuf Karsh",
     "licence": "CC0",
+    "when": "1943",
     "credit": "Yousuf Karsh, CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Stafford_Cripps_1947.jpg"
   },
@@ -131,6 +145,7 @@
     "file": "Édouard Daladier.jpg",
     "artist": "Henri Manuel",
     "licence": "Public domain",
+    "when": "1930s",
     "credit": "Henri Manuel, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Daladier.jpg"
   },
@@ -138,27 +153,30 @@
     "id": "darlan",
     "src": "/data/portraits/darlan.jpg",
     "file": "François Darlan.jpg",
-    "artist": "AnonymousUnknown author",
+    "artist": "",
     "licence": "Public domain",
-    "credit": "AnonymousUnknown author, Public domain",
+    "when": "between circa 1938 and circa 1940",
+    "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Darlan.jpg"
   },
   {
     "id": "de_gaulle",
     "src": "/data/portraits/de_gaulle.jpg",
     "file": "De Gaulle-OWI (cropped) (c)(2).jpg",
-    "artist": "Office of War Information, Overseas Picture Division. [1] The image prefix (LC-USW3) at the Library of Congress image page matches that of pictures from the OWI collection (see prefix list here.",
+    "artist": "Office of War Information, Overseas Picture Division. The image prefix (LC-USW3) at the Library of Congress image page matches that of pictures from the OWI collection (see prefix list here)",
     "licence": "Public domain",
-    "credit": "Office of War Information, Overseas Picture Division. [1] The image prefix (LC-USW3) at the Library of Congress image page matches that of pictures from the OWI collection (see prefix list here., Public domain",
+    "when": "circa 1942",
+    "credit": "Office of War Information, Overseas Picture Division. The image prefix (LC-USW3) at the Library of Congress image page matches that of pictures from the OWI collection (see prefix list here), Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(cropped)_(c)(2).jpg"
   },
   {
     "id": "donitz",
     "src": "/data/portraits/donitz.jpg",
     "file": "Bundesarchiv Bild 146-1976-127-06A, Karl Dönitz (cropped)(3) (cropped).jpg",
-    "artist": "",
+    "artist": "Bundesarchiv, Bild 146-1976-127-06A",
     "licence": "CC BY-SA 3.0 de",
-    "credit": "CC BY-SA 3.0 de",
+    "when": "April 1943",
+    "credit": "Bundesarchiv, Bild 146-1976-127-06A, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1976-127-06A,_Karl_D%C3%B6nitz_(cropped)(3)_(cropped).jpg"
   },
   {
@@ -167,6 +185,7 @@
     "file": "Hugh Dowding.jpg",
     "artist": "Ministry of Information official photographer",
     "licence": "Public domain",
+    "when": "circa 1935",
     "credit": "Ministry of Information official photographer, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Hugh_Dowding.jpg"
   },
@@ -176,7 +195,8 @@
     "file": "Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg",
     "artist": "White House",
     "licence": "Public domain",
-    "credit": "White House, Public domain",
+    "when": "1959-05-29",
+    "credit": "White House, Public domain — photographed 1959",
     "page": "https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg"
   },
   {
@@ -185,6 +205,7 @@
     "file": "Bundesarchiv Bild 146-1968-101-20A, Joseph Goebbels (cropped)(b).jpg",
     "artist": "Heinrich Hoffmann",
     "licence": "CC BY-SA 3.0 de",
+    "when": "1933",
     "credit": "Heinrich Hoffmann, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1968-101-20A,_Joseph_Goebbels_(cropped)(b).jpg"
   },
@@ -194,6 +215,7 @@
     "file": "Hermann Goering - Nuremberg 2 (cropped).jpg",
     "artist": "Charles Alexander, Office of the United States Chief of Counsel",
     "licence": "Public domain",
+    "when": "between 20 November 1945 and 1 October 1946",
     "credit": "Charles Alexander, Office of the United States Chief of Counsel, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Hermann_Goering_-_Nuremberg_2_(cropped).jpg"
   },
@@ -203,6 +225,7 @@
     "file": "Conte Dino Grandi (cropped).png",
     "artist": "Herbert Vandyk",
     "licence": "Public domain",
+    "when": "1937",
     "credit": "Herbert Vandyk, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Conte_Dino_Grandi_(cropped).png"
   },
@@ -212,6 +235,7 @@
     "file": "Heinz Guderian portrait (cropped).jpg",
     "artist": "",
     "licence": "Public domain",
+    "when": "1941-07",
     "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Heinz_Guderian_portrait_(cropped).jpg"
   },
@@ -221,6 +245,7 @@
     "file": "Alfredo guzzoni.jpg",
     "artist": "Regio Esercito",
     "licence": "Public domain",
+    "when": "circa 1941",
     "credit": "Regio Esercito, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Alfredo_guzzoni.jpg"
   },
@@ -230,7 +255,8 @@
     "file": "Portrett av Kong Haakon VII - King Haakon VII, 1946 (6817780248) (cropped).jpg",
     "artist": "National Library of Norway",
     "licence": "No restrictions",
-    "credit": "National Library of Norway, No restrictions",
+    "when": "1946",
+    "credit": "National Library of Norway, No restrictions — photographed 1946",
     "page": "https://commons.wikimedia.org/wiki/File:Portrett_av_Kong_Haakon_VII_-_King_Haakon_VII,_1946_(6817780248)_(cropped).jpg"
   },
   {
@@ -239,6 +265,7 @@
     "file": "Emil Hácha 5.jpg",
     "artist": "",
     "licence": "Public domain",
+    "when": "1940s",
     "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Emil_H%C3%A1cha_5.jpg"
   },
@@ -248,6 +275,7 @@
     "file": "Air Chief Marshal Sir Arthur Harris.jpg",
     "artist": "Fg Off Stannus, Royal Air Force official photographer",
     "licence": "Public domain",
+    "when": "Taken on 24 April 1944",
     "credit": "Fg Off Stannus, Royal Air Force official photographer, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Air_Chief_Marshal_Sir_Arthur_Harris.jpg"
   },
@@ -255,9 +283,10 @@
     "id": "heydrich",
     "src": "/data/portraits/heydrich.jpg",
     "file": "Reinhard Heydrich 1940 Portrait (3x4 cropped) (2).jpg",
-    "artist": "Uncredited photographer. US National Archives and Records Administration (NARA ): Unrestricted access and use.",
+    "artist": "Uncredited photographer. US National Archives and Records Administration (NARA ): Unrestricted access and use",
     "licence": "Public domain",
-    "credit": "Uncredited photographer. US National Archives and Records Administration (NARA ): Unrestricted access and use., Public domain",
+    "when": "1940",
+    "credit": "Uncredited photographer. US National Archives and Records Administration (NARA ): Unrestricted access and use, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Reinhard_Heydrich_1940_Portrait_(3x4_cropped)_(2).jpg"
   },
   {
@@ -266,6 +295,7 @@
     "file": "Heinrich Himmler (3x4 cropped) (2).jpg",
     "artist": "Friedrich Franz Bauer",
     "licence": "CC BY-SA 3.0 de",
+    "when": "1942",
     "credit": "Friedrich Franz Bauer, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Heinrich_Himmler_(3x4_cropped)_(2).jpg"
   },
@@ -275,6 +305,7 @@
     "file": "Hitler portrait crop (cropped)(2).jpg",
     "artist": "Heinrich Hoffmann",
     "licence": "CC BY-SA 3.0 de",
+    "when": "1938",
     "credit": "Heinrich Hoffmann, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Hitler_portrait_crop_(cropped)(2).jpg"
   },
@@ -284,6 +315,7 @@
     "file": "Lt. Gen. Courtney H. Hodges (cropped).jpg",
     "artist": "U.S. Army",
     "licence": "Public domain",
+    "when": "1943",
     "credit": "U.S. Army, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Lt._Gen._Courtney_H._Hodges_(cropped).jpg"
   },
@@ -293,6 +325,7 @@
     "file": "TF 62 2304 Nr001.jpg",
     "artist": "Magyar Film Iroda",
     "licence": "Public domain",
+    "when": "1941-02",
     "credit": "Magyar Film Iroda, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:TF_62_2304_Nr001.jpg"
   },
@@ -302,6 +335,7 @@
     "file": "Rudolf Hoess, Auschwitz. Album Höcker (cropped)(2).jpg",
     "artist": "Bernhard Walther or Ernst Hofmann or Karl-Friedrich Höcker",
     "licence": "Public domain",
+    "when": "1944",
     "credit": "Bernhard Walther or Ernst Hofmann or Karl-Friedrich Höcker, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Rudolf_Hoess,_Auschwitz._Album_H%C3%B6cker_(cropped)(2).jpg"
   },
@@ -311,52 +345,58 @@
     "file": "Hermann Hoth, defendant in High Command Trial.jpg",
     "artist": "Office of Military Government for Germany, United States",
     "licence": "Public domain",
-    "credit": "Office of Military Government for Germany, United States, Public domain",
+    "when": "1947-12-30",
+    "credit": "Office of Military Government for Germany, United States, Public domain — photographed 1947",
     "page": "https://commons.wikimedia.org/wiki/File:Hermann_Hoth,_defendant_in_High_Command_Trial.jpg"
   },
   {
     "id": "jodl",
     "src": "/data/portraits/jodl.jpg",
     "file": "Bundesarchiv Bild 146-1971-033-01, Alfred Jodl (cropped) (2).jpg",
-    "artist": "",
+    "artist": "Bundesarchiv, Bild 146-1971-033-01",
     "licence": "CC BY-SA 3.0 de",
-    "credit": "CC BY-SA 3.0 de",
+    "when": "1940",
+    "credit": "Bundesarchiv, Bild 146-1971-033-01, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1971-033-01,_Alfred_Jodl_(cropped)_(2).jpg"
   },
   {
     "id": "keitel",
     "src": "/data/portraits/keitel.jpg",
     "file": "Bundesarchiv Bild 183-H30220, Wilhelm Keitel (cropped)(2).jpg",
-    "artist": "",
+    "artist": "Bundesarchiv, Bild 183-H30220",
     "licence": "CC BY-SA 3.0 de",
-    "credit": "CC BY-SA 3.0 de",
+    "when": "1942",
+    "credit": "Bundesarchiv, Bild 183-H30220, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H30220,_Wilhelm_Keitel_(cropped)(2).jpg"
   },
   {
     "id": "kesselring",
     "src": "/data/portraits/kesselring.jpg",
     "file": "Bundesarchiv Bild 183-R93434, Albert Kesselring (cropped)(2)(b).jpg",
-    "artist": "",
+    "artist": "Bundesarchiv, Bild 183-R93434",
     "licence": "CC BY-SA 3.0 de",
-    "credit": "CC BY-SA 3.0 de",
+    "when": "1940",
+    "credit": "Bundesarchiv, Bild 183-R93434, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R93434,_Albert_Kesselring_(cropped)(2)(b).jpg"
   },
   {
     "id": "kluge",
     "src": "/data/portraits/kluge.jpg",
     "file": "Bundesarchiv Bild 146-1973-139-14, Günther v. Kluge (cropped)(3).jpg",
-    "artist": "",
+    "artist": "Bundesarchiv, Bild 146-1973-139-14",
     "licence": "CC BY-SA 3.0 de",
-    "credit": "CC BY-SA 3.0 de",
+    "when": "1939",
+    "credit": "Bundesarchiv, Bild 146-1973-139-14, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1973-139-14,_G%C3%BCnther_v._Kluge_(cropped)(3).jpg"
   },
   {
     "id": "konev",
     "src": "/data/portraits/konev.jpg",
     "file": "Ivan Stepanovich Konev (cropped).jpg",
-    "artist": "",
+    "artist": "Russian Ministry of Defence, encyclopedia.mil.ru",
     "licence": "CC BY 4.0",
-    "credit": "CC BY 4.0",
+    "when": "1945",
+    "credit": "Russian Ministry of Defence, encyclopedia.mil.ru, CC BY 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Ivan_Stepanovich_Konev_(cropped).jpg"
   },
   {
@@ -365,6 +405,7 @@
     "file": "Leclerc-casque.jpg",
     "artist": "Downey John, from the US Office of War Information",
     "licence": "Public domain",
+    "when": "circa 1944",
     "credit": "Downey John, from the US Office of War Information, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Leclerc-casque.jpg"
   },
@@ -374,6 +415,7 @@
     "file": "Bundesarchiv Bild 101I-212-0214-08A, Russland-Nord, v. Leeb u.a. beim Kartenstudium.jpg",
     "artist": "Hansen",
     "licence": "CC BY-SA 3.0 de",
+    "when": "September 1941",
     "credit": "Hansen, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-212-0214-08A,_Russland-Nord,_v._Leeb_u.a._beim_Kartenstudium.jpg"
   },
@@ -381,9 +423,10 @@
     "id": "list",
     "src": "/data/portraits/list.jpg",
     "file": "Bundesarchiv Bild 183-S36487, Wilhelm List (cropped).jpg",
-    "artist": "",
+    "artist": "Bundesarchiv, Bild 183-S36487",
     "licence": "CC BY-SA 3.0 de",
-    "credit": "CC BY-SA 3.0 de",
+    "when": "1935",
+    "credit": "Bundesarchiv, Bild 183-S36487, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S36487,_Wilhelm_List_(cropped).jpg"
   },
   {
@@ -392,6 +435,7 @@
     "file": "Mannerheim1940.jpg",
     "artist": "sa-kuva",
     "licence": "Public domain",
+    "when": "1940",
     "credit": "sa-kuva, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Mannerheim1940.jpg"
   },
@@ -399,9 +443,10 @@
     "id": "manstein",
     "src": "/data/portraits/manstein.jpg",
     "file": "Bundesarchiv Bild 183-H01757, Erich von Manstein.jpg",
-    "artist": "",
+    "artist": "Bundesarchiv, Bild 183-H01757",
     "licence": "CC BY-SA 3.0 de",
-    "credit": "CC BY-SA 3.0 de",
+    "when": "1938",
+    "credit": "Bundesarchiv, Bild 183-H01757, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H01757,_Erich_von_Manstein.jpg"
   },
   {
@@ -410,6 +455,7 @@
     "file": "Ioannis Metaxas 1937 cropped.jpg",
     "artist": "The Archaeological Society at Athens / εν Aθήναις Aρχαιολογική Eταιρεία, 1937",
     "licence": "Public domain",
+    "when": "2013-08-07 22:17:48",
     "credit": "The Archaeological Society at Athens / εν Aθήναις Aρχαιολογική Eταιρεία, 1937, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Ioannis_Metaxas_1937_cropped.jpg"
   },
@@ -419,6 +465,7 @@
     "file": "Walther Model on the front (b) (cropped).jpg",
     "artist": "",
     "licence": "Public domain",
+    "when": "between circa 1939 and circa 1945",
     "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Walther_Model_on_the_front_(b)_(cropped).jpg"
   },
@@ -428,7 +475,8 @@
     "file": "V.M. Molotov TASS Portrait Trim Edit Crop.jpg",
     "artist": "G. Weil for TASS",
     "licence": "Public domain",
-    "credit": "G. Weil for TASS, Public domain",
+    "when": "circa 1947",
+    "credit": "G. Weil for TASS, Public domain — photographed circa 1947",
     "page": "https://commons.wikimedia.org/wiki/File:V.M._Molotov_TASS_Portrait_Trim_Edit_Crop.jpg"
   },
   {
@@ -437,6 +485,7 @@
     "file": "General Sir Bernard Montgomery in England, 1943 TR1036 (cropped).jpg",
     "artist": "Possibly Edward George William Malindine",
     "licence": "Public domain",
+    "when": "29 May 1943",
     "credit": "Possibly Edward George William Malindine, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:General_Sir_Bernard_Montgomery_in_England,_1943_TR1036_(cropped).jpg"
   },
@@ -446,6 +495,7 @@
     "file": "Mussolini mezzobusto.jpg",
     "artist": "",
     "licence": "Public domain",
+    "when": "10 January 2009 (original upload date)",
     "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg"
   },
@@ -455,6 +505,7 @@
     "file": "Air Marshal Sir Keith Park.jpg",
     "artist": "Royal Air Force official photographer",
     "licence": "Public domain",
+    "when": "1940",
     "credit": "Royal Air Force official photographer, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Air_Marshal_Sir_Keith_Park.jpg"
   },
@@ -464,6 +515,7 @@
     "file": "General George Patton by Robert F. Cranston, Lee Elkins, and Harry Warnecke, 1945, color carbro print, from the National Portrait Gallery - NPG-NPG 95 404Patton-000002.jpg",
     "artist": "Robert F. Cranston / Harry Warnecke",
     "licence": "CC0",
+    "when": "1945",
     "credit": "Robert F. Cranston / Harry Warnecke, CC0",
     "page": "https://commons.wikimedia.org/wiki/File:General_George_Patton_by_Robert_F._Cranston,_Lee_Elkins,_and_Harry_Warnecke,_1945,_color_carbro_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_404Patton-000002.jpg"
   },
@@ -473,6 +525,7 @@
     "file": "Friedrich Paulus.jpg",
     "artist": "",
     "licence": "Public domain",
+    "when": "1941",
     "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Friedrich_Paulus.jpg"
   },
@@ -482,6 +535,7 @@
     "file": "Pétain - portrait photographique.jpg",
     "artist": "Imprimerie Draeger à Montrouge en région parisienne",
     "licence": "Public domain",
+    "when": "between circa 1941 and circa 1942",
     "credit": "Imprimerie Draeger à Montrouge en région parisienne, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:P%C3%A9tain_-_portrait_photographique.jpg"
   },
@@ -489,27 +543,30 @@
     "id": "raeder",
     "src": "/data/portraits/raeder.jpg",
     "file": "Bundesarchiv Bild 146-1980-128-63, Erich Raeder (cropped)(b).jpg",
-    "artist": "Ernst Sandau Jr.",
+    "artist": "Ernst Sandau Jr",
     "licence": "CC BY-SA 3.0 de",
-    "credit": "Ernst Sandau Jr., CC BY-SA 3.0 de",
+    "when": "circa 1935",
+    "credit": "Ernst Sandau Jr, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1980-128-63,_Erich_Raeder_(cropped)(b).jpg"
   },
   {
     "id": "ribbentrop",
     "src": "/data/portraits/ribbentrop.jpg",
     "file": "Bundesarchiv Bild 183-H04810, Joachim von Ribbentrop (cropped).jpg",
-    "artist": "",
+    "artist": "Bundesarchiv, Bild 183-H04810",
     "licence": "CC BY-SA 3.0 de",
-    "credit": "CC BY-SA 3.0 de",
+    "when": "1938-04",
+    "credit": "Bundesarchiv, Bild 183-H04810, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H04810,_Joachim_von_Ribbentrop_(cropped).jpg"
   },
   {
     "id": "rokossovsky",
     "src": "/data/portraits/rokossovsky.jpg",
     "file": "Маршал Советского Союза дважды Герой Советского Союза Константин Константинович Рокоссовский (cropped).jpg",
-    "artist": "",
+    "artist": "Russian Ministry of Defence, mil.ru",
     "licence": "CC BY 4.0",
-    "credit": "CC BY 4.0",
+    "when": "1945-06",
+    "credit": "Russian Ministry of Defence, mil.ru, CC BY 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BB_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%B4%D0%B2%D0%B0%D0%B6%D0%B4%D1%8B_%D0%93%D0%B5%D1%80%D0%BE%D0%B9_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%A0%D0%BE%D0%BA%D0%BE%D1%81%D1%81%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_(cropped).jpg"
   },
   {
@@ -518,6 +575,7 @@
     "file": "Erwin-Rommel-1941.jpg",
     "artist": "",
     "licence": "Public domain",
+    "when": "1941-07-31",
     "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Erwin-Rommel-1941.jpg"
   },
@@ -527,6 +585,7 @@
     "file": "FDR-1944-Campaign-Portrait (3x4 retouched, cropped).jpg",
     "artist": "Leon Perskie",
     "licence": "CC BY 2.0",
+    "when": "21 August 1944",
     "credit": "Leon Perskie, CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg"
   },
@@ -534,27 +593,30 @@
     "id": "rundstedt",
     "src": "/data/portraits/rundstedt.jpg",
     "file": "Bundesarchiv Bild 183-S37772, Gerd v. Rundstedt (cropped).jpg",
-    "artist": "",
+    "artist": "Bundesarchiv, Bild 183-S37772",
     "licence": "CC BY-SA 3.0 de",
-    "credit": "CC BY-SA 3.0 de",
+    "when": "1932",
+    "credit": "Bundesarchiv, Bild 183-S37772, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S37772,_Gerd_v._Rundstedt_(cropped).jpg"
   },
   {
     "id": "schuschnigg",
     "src": "/data/portraits/schuschnigg.jpg",
     "file": "KurtVonSchuschnigg1936-3.jpg",
-    "artist": "KurtVonSchuschnigg1936.jpg: Not stated by seller, may be unknown derivative work: Mario Link2012-07-20 09:22 (UTC)",
+    "artist": "",
     "licence": "Copyrighted free use",
-    "credit": "KurtVonSchuschnigg1936.jpg: Not stated by seller, may be unknown derivative work: Mario Link2012-07-20 09:22 (UTC), Copyrighted free use",
+    "when": "1936-10-10",
+    "credit": "Copyrighted free use",
     "page": "https://commons.wikimedia.org/wiki/File:KurtVonSchuschnigg1936-3.jpg"
   },
   {
     "id": "senger_etterlin",
     "src": "/data/portraits/senger_etterlin.jpg",
     "file": "Lieutenant General von Senger und Etterlin receiving instructions regarding surrender of German forces in Italy and western Austria.jpg",
-    "artist": "Sgt Bowman, No 2 Army Film &amp; Photographic Unit",
+    "artist": "Sgt Bowman, No 2 Army Film & Photographic Unit",
     "licence": "Public domain",
-    "credit": "Sgt Bowman, No 2 Army Film &amp; Photographic Unit, Public domain",
+    "when": "1945",
+    "credit": "Sgt Bowman, No 2 Army Film & Photographic Unit, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Lieutenant_General_von_Senger_und_Etterlin_receiving_instructions_regarding_surrender_of_German_forces_in_Italy_and_western_Austria.jpg"
   },
   {
@@ -563,6 +625,7 @@
     "file": "StalinCropped1943.jpg",
     "artist": "Franklin D. Roosevelt Library Public Domain Photographs",
     "licence": "Public domain",
+    "when": "1943-11-28",
     "credit": "Franklin D. Roosevelt Library Public Domain Photographs, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg"
   },
@@ -570,54 +633,60 @@
     "id": "tiso",
     "src": "/data/portraits/tiso.jpg",
     "file": "Bundesarchiv Bild 146-2010-0049, Josef Tiso.jpg",
-    "artist": "",
+    "artist": "Bundesarchiv, Bild 146-2010-0049",
     "licence": "CC BY-SA 3.0 de",
-    "credit": "CC BY-SA 3.0 de",
+    "when": "circa 1936",
+    "credit": "Bundesarchiv, Bild 146-2010-0049, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2010-0049,_Josef_Tiso.jpg"
   },
   {
     "id": "truman",
     "src": "/data/portraits/truman.jpg",
     "file": "TRUMAN 58-766-06 (cropped).jpg",
-    "artist": "National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library.",
+    "artist": "National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library",
     "licence": "Public domain",
-    "credit": "National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library., Public domain",
+    "when": "circa 1947",
+    "credit": "National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library, Public domain — photographed circa 1947",
     "page": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg"
   },
   {
     "id": "vasilevsky",
     "src": "/data/portraits/vasilevsky.jpg",
     "file": "Aleksandr Vasilevsky 4.jpg",
-    "artist": "",
+    "artist": "Russian Ministry of Defence, encyclopedia.mil.ru",
     "licence": "CC BY 4.0",
-    "credit": "CC BY 4.0",
+    "when": "after 1945",
+    "credit": "Russian Ministry of Defence, encyclopedia.mil.ru, CC BY 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Vasilevsky_4.jpg"
   },
   {
     "id": "viktor_emmanuel",
     "src": "/data/portraits/viktor_emmanuel.jpg",
     "file": "Albert I and Victor Emmanuel III.jpg",
-    "artist": "{Enrico D'Albertis}",
+    "artist": "Enrico D'Albertis",
     "licence": "Public domain",
-    "credit": "{Enrico D'Albertis}, Public domain",
+    "when": "before 1930",
+    "credit": "Enrico D'Albertis, Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Albert_I_and_Victor_Emmanuel_III.jpg"
   },
   {
     "id": "von_bock",
     "src": "/data/portraits/von_bock.jpg",
     "file": "Bundesarchiv Bild 146-1977-120-11, Fedor von Bock (cropped).jpg",
-    "artist": "",
+    "artist": "Bundesarchiv, Bild 146-1977-120-11",
     "licence": "CC BY-SA 3.0 de",
-    "credit": "CC BY-SA 3.0 de",
+    "when": "1939",
+    "credit": "Bundesarchiv, Bild 146-1977-120-11, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1977-120-11,_Fedor_von_Bock_(cropped).jpg"
   },
   {
     "id": "von_choltitz",
     "src": "/data/portraits/von_choltitz.png",
     "file": "Bundesarchiv Bild 183-2003-1112-500, Dietrich v. Choltitz-2 (cropped).png",
-    "artist": "Bundesarchiv_Bild_183-2003-1112-500,_Dietrich_v._Choltitz-2.jpg: *Bundesarchiv_Bild_183-2003-1112-500,_Dietrich_v._Choltitz.jpg: UnknownUnknown derivative work: PawełMM (talk) derivative work: PawełMM (talk)",
+    "artist": "Bundesarchiv, Bild 183-2003-1112-500",
     "licence": "CC BY-SA 3.0 de",
-    "credit": "Bundesarchiv_Bild_183-2003-1112-500,_Dietrich_v._Choltitz-2.jpg: *Bundesarchiv_Bild_183-2003-1112-500,_Dietrich_v._Choltitz.jpg: UnknownUnknown derivative work: PawełMM (talk) derivative work: PawełMM (talk), CC BY-SA 3.0 de",
+    "when": "2010-06-18 17:05",
+    "credit": "Bundesarchiv, Bild 183-2003-1112-500, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2003-1112-500,_Dietrich_v._Choltitz-2_(cropped).png"
   },
   {
@@ -626,6 +695,7 @@
     "file": "Bundesarchiv Bild 183-S73507, Erich von dem Bach-Zelewski.jpg",
     "artist": "Unger",
     "licence": "CC BY-SA 3.0 de",
+    "when": "1944",
     "credit": "Unger, CC BY-SA 3.0 de",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S73507,_Erich_von_dem_Bach-Zelewski.jpg"
   },
@@ -635,6 +705,7 @@
     "file": "Maxime Weygand - portrait en pied (cropped) (2)(b).jpg",
     "artist": "",
     "licence": "Public domain",
+    "when": "1930s",
     "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Maxime_Weygand_-_portrait_en_pied_(cropped)_(2)(b).jpg"
   },
@@ -644,6 +715,7 @@
     "file": "Henri Winkelman.jpg",
     "artist": "",
     "licence": "Public domain",
+    "when": "circa 1934",
     "credit": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Henri_Winkelman.jpg"
   },
@@ -651,9 +723,10 @@
     "id": "zhukov",
     "src": "/data/portraits/zhukov.jpg",
     "file": "Георгий Константинович Жуков в военной форме (cropped).jpg",
-    "artist": "не указан",
+    "artist": "Russian Ministry of Defence, mil.ru",
     "licence": "CC BY 4.0",
-    "credit": "не указан, CC BY 4.0",
+    "when": "1960-е",
+    "credit": "Russian Ministry of Defence, mil.ru, CC BY 4.0 — photographed 1960",
     "page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B9_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%96%D1%83%D0%BA%D0%BE%D0%B2_%D0%B2_%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D1%84%D0%BE%D1%80%D0%BC%D0%B5_(cropped).jpg"
   }
 ]
