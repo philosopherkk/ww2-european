@@ -36,6 +36,7 @@ import {
   tsietsiMashinini,
   vladimirPutin,
   walterUlbricht,
+  since1945PlacesFor,
 } from '@/lib/eras/fill-since-1945';
 import {
   alexanderDubcek,
@@ -174,6 +175,24 @@ const budapest1956Link: EraLink = {
   at: 0,
 };
 
+const ukraine2022Place: EraLine = {
+  id: 'ukraine_2022_place',
+  name: 'Ukraine',
+  from: '2022-02-24',
+  to: '2022-02-24',
+  domain: 'land',
+  mover: 'Russia',
+  summary: 'On 24 February 2022 Russia invaded Ukraine, and its troops moved into the country.',
+  waypoints: [{ name: 'Ukraine', lat: 49.4871968, lng: 31.2718321 }],
+  sources: ukraine.sources,
+};
+
+const ukraine2022Link: EraLink = {
+  lineId: 'ukraine_2022_place',
+  eventId: 'ukraine_2022',
+  at: 0,
+};
+
 const episode: EraEpisode = {
   id: 'since-1945-wars',
   title: 'Hungary, Czechoslovakia, and Ukraine',
@@ -197,7 +216,7 @@ const episode: EraEpisode = {
         : event,
     ),
   ],
-  lines: [...SINCE_1945_LINES, budapest1956Place],
+  lines: [...SINCE_1945_LINES, ...since1945PlacesFor(['czechoslovakia_1968']).lines, budapest1956Place, ukraine2022Place],
   figures: [
     imreNagy,
     alexanderDubcek,
@@ -209,7 +228,7 @@ const episode: EraEpisode = {
     jeremyMoore,
     ianMckay,
   ],
-  links: [...SINCE_1945_LINKS, budapest1956Link],
+  links: [...SINCE_1945_LINKS, ...since1945PlacesFor(['czechoslovakia_1968']).links, budapest1956Link, ukraine2022Link],
 };
 
 const wider: EraEpisode = {
@@ -217,9 +236,9 @@ const wider: EraEpisode = {
   title: 'Korea, Sharpeville, and Cuba',
   monthLabel: 'July 1953 – October 1962',
   events: [koreanArmistice1953, sharpeville1960, cubaQuarantine1962],
-  lines: [],
+  lines: since1945PlacesFor(['korean_armistice_1953', 'sharpeville_1960', 'cuba_quarantine_1962']).lines,
   figures: [williamKHarrison, namIl, johnFKennedy, nikitaKhrushchev],
-  links: [],
+  links: since1945PlacesFor(['korean_armistice_1953', 'sharpeville_1960', 'cuba_quarantine_1962']).links,
 };
 
 const widerWorld: EraEpisode = {
@@ -227,7 +246,7 @@ const widerWorld: EraEpisode = {
   title: 'Dien Bien Phu, the Bay of Pigs, and Soweto',
   monthLabel: 'May 1954 – June 1976',
   events: [dienBienPhu1954, bayOfPigs1961, soweto1976],
-  lines: [],
+  lines: since1945PlacesFor(['dien_bien_phu_1954', 'bay_of_pigs_1961', 'soweto_1976']).lines,
   figures: [
     hoChiMinh,
     fidelCastro,
@@ -237,7 +256,7 @@ const widerWorld: EraEpisode = {
     samNzima,
     tsietsiMashinini,
   ],
-  links: [],
+  links: since1945PlacesFor(['dien_bien_phu_1954', 'bay_of_pigs_1961', 'soweto_1976']).links,
 };
 
 const chinaKoreaKuwait: EraEpisode = {
@@ -245,9 +264,9 @@ const chinaKoreaKuwait: EraEpisode = {
   title: 'China, Korea, and Kuwait',
   monthLabel: 'October 1949 – August 1990',
   events: [prc1949, koreanWar1950, kuwait1990],
-  lines: [],
+  lines: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'kuwait_1990']).lines,
   figures: [maoZedong, harrySTruman, saddamHussein],
-  links: [],
+  links: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'kuwait_1990']).links,
 };
 
 const suezBerlinIndia: EraEpisode = {
@@ -255,9 +274,9 @@ const suezBerlinIndia: EraEpisode = {
   title: 'India, Suez, and the Berlin Wall',
   monthLabel: 'August 1947 – August 1961',
   events: [india1947, suez1956, berlinWall1961],
-  lines: [],
+  lines: since1945PlacesFor(['india_1947', 'suez_1956', 'berlin_wall_1961']).lines,
   figures: [jawaharlalNehru, mahatmaGandhi, gamalAbdelNasser, walterUlbricht],
-  links: [],
+  links: since1945PlacesFor(['india_1947', 'suez_1956', 'berlin_wall_1961']).links,
 };
 
 const israelInchonAfghanistan: EraEpisode = {
@@ -265,9 +284,9 @@ const israelInchonAfghanistan: EraEpisode = {
   title: 'Israel, Inchon, and Afghanistan',
   monthLabel: 'May 1948 – December 1979',
   events: [israel1948, inchon1950, afghanistan1979],
-  lines: [],
+  lines: since1945PlacesFor(['israel_1948', 'inchon_1950', 'afghanistan_1979']).lines,
   figures: [davidBenGurion, douglasMacarthur, babrakKarmal],
-  links: [],
+  links: since1945PlacesFor(['israel_1948', 'inchon_1950', 'afghanistan_1979']).links,
 };
 
 export const SINCE_1945: EraPeriod = {

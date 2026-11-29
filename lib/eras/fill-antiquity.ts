@@ -1,4 +1,5 @@
 import type { EraEvent, EraFigure, EraLine, EraLink } from '@/lib/eras/types';
+import { catalaunianPlains451 } from '@/lib/eras/sourced-batch-2';
 
 export const milvianBridge312: EraEvent = {
   "id": "milvian_bridge_312",
@@ -1307,6 +1308,36 @@ export const shapurIi: EraFigure = {
   ]
 };
 
+const teutoburgForestPoint: EraLine = {
+  id: 'teutoburg_forest_point',
+  name: 'Teutoburg Forest',
+  from: '0009-09',
+  to: '0009-09',
+  domain: 'land',
+  mover: 'Germanic tribes',
+  summary: 'In September of the year 9 Arminius’s allies defeated Varus in the Teutoburg Forest, and Varus died by his own hand.',
+  waypoints: [{ name: 'Teutoburg Forest', lat: 52.0562587, lng: 8.4047596 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/teutoburg-forest-9-ce/', publisher: 'Livius' },
+  ],
+};
+
+const adrianople378Point: EraLine = {
+  id: 'adrianople_378_point',
+  name: 'Adrianople',
+  from: '0378-08-09',
+  to: '0378-08-09',
+  domain: 'land',
+  mover: 'Roman Empire',
+  summary: 'On 9 August 378 Valens was defeated and killed near Adrianople.',
+  waypoints: [{ name: 'Adrianople', lat: 41.6759327, lng: 26.5587225 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Adrianople', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/adrianople/', publisher: 'Livius' },
+  ],
+};
+
 const jerusalem70Point: EraLine = {
   id: 'jerusalem_70_place',
   name: 'Jerusalem',
@@ -1352,25 +1383,178 @@ const soissons486Point: EraLine = {
   sources: soissons486.sources,
 };
 
-export const ANTIQUITY_WIDER_PLACE_LINES: EraLine[] = [jerusalem70Point];
+const mursaPoint: EraLine = {
+  id: 'mursa_351_point',
+  name: 'Mursa',
+  from: '0351',
+  to: '0351',
+  domain: 'land',
+  mover: 'Roman Empire',
+  summary: 'In 351 Constantius II defeated Magnentius at Mursa.',
+  waypoints: [{ name: 'Mursa', lat: 45.5548793, lng: 18.6953685 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mursa_Major', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/20261029204004/https://www.britannica.com/biography/Magnentius', publisher: 'Britannica' },
+  ],
+};
 
-export const ANTIQUITY_WIDER_PLACE_LINKS: EraLink[] = [
-  { lineId: 'jerusalem_70_place', eventId: 'jerusalem_70', at: 0 },
+const ctesiphonPoint: EraLine = {
+  id: 'ctesiphon_363_point',
+  name: 'Ctesiphon',
+  from: '0363',
+  to: '0363',
+  domain: 'land',
+  mover: 'Roman Empire',
+  summary: 'In 363 Julian reached Ctesiphon, and the Sasanian capital was not taken.',
+  waypoints: [{ name: 'Ctesiphon', lat: 33.0943875, lng: 44.5829536 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Julian%27s_Persian_expedition', publisher: 'Wikipedia' },
+    { url: 'https://www.iranicaonline.org/articles/shapur-ii/', publisher: 'Encyclopaedia Iranica' },
+  ],
+};
+
+const carthage238Point: EraLine = {
+  id: 'carthage_238_place',
+  name: 'Carthage',
+  from: '0238',
+  to: '0238',
+  domain: 'land',
+  mover: 'Roman Empire',
+  summary: 'In 238 the governor’s troops defeated Gordian’s militia near Carthage, and Gordian II was killed.',
+  waypoints: [{ name: 'Carthage', lat: 36.8548083, lng: 10.3309924 }],
+  sources: carthage238.sources,
+};
+
+const strasbourg357Point: EraLine = {
+  id: 'strasbourg_357_place',
+  name: 'Strasbourg',
+  from: '0357',
+  to: '0357',
+  domain: 'land',
+  mover: 'Roman Empire',
+  summary: 'In 357 Julian defeated the Alamanni led by Chnodomar at Strasbourg.',
+  waypoints: [{ name: 'Strasbourg', lat: 48.584614, lng: 7.7507127 }],
+  sources: strasbourg357.sources,
+};
+
+const lugdunum197Point: EraLine = {
+  id: 'lugdunum_197_place',
+  name: 'Lyon',
+  from: '0197-02-19',
+  to: '0197-02-19',
+  domain: 'land',
+  mover: 'Roman Empire',
+  summary: 'On 19 February 197 Septimius Severus defeated Clodius Albinus at Lugdunum, the city now called Lyon.',
+  waypoints: [{ name: 'Lyon', lat: 45.7578137, lng: 4.8320114 }],
+  sources: lugdunum197.sources,
+};
+
+export const ANTIQUITY_BATTLE_LINES: EraLine[] = [teutoburgForestPoint, adrianople378Point];
+
+export const ANTIQUITY_BATTLE_LINKS: EraLink[] = [
+  { lineId: 'teutoburg_forest_point', eventId: 'teutoburg_forest', at: 0 },
+  { lineId: 'adrianople_378_point', eventId: 'adrianople_378', at: 0 },
 ];
 
-export const ANTIQUITY_FILL_PLACE_LINES: EraLine[] = [milvianBridge312Point];
-
-export const ANTIQUITY_FILL_PLACE_LINKS: EraLink[] = [
-  { lineId: 'milvian_bridge_312_place', eventId: 'milvian_bridge_312', at: 0 },
-];
-
-export const ANTIQUITY_ROUND3_PLACE_LINES: EraLine[] = [soissons486Point];
+export const ANTIQUITY_ROUND3_PLACE_LINES: EraLine[] = [mursaPoint, soissons486Point];
 
 export const ANTIQUITY_ROUND3_PLACE_LINKS: EraLink[] = [
+  { lineId: 'mursa_351_point', eventId: 'mursa_351', at: 0 },
   { lineId: 'soissons_486_place', eventId: 'soissons_486', at: 0 },
 ];
 
-export const ANTIQUITY_ROUND4_LINES: EraLine[] = [];
+const chibi208Point: EraLine = {
+  id: 'red_cliffs_208_place',
+  name: 'Chibi',
+  from: '0208',
+  to: '0208',
+  domain: 'land',
+  mover: 'China',
+  summary: 'In 208 the southern allies defeated Cao Cao at Red Cliffs, also called Chibi.',
+  waypoints: [{ name: 'Chibi', lat: 29.72817, lng: 113.8951222 }],
+  sources: redCliffs208.sources,
+};
 
-export const ANTIQUITY_ROUND4_LINKS: EraLink[] = [];
+const edessa260Place: EraLine = {
+  id: 'edessa_260_place',
+  name: 'Edessa',
+  from: '0260',
+  to: '0260',
+  domain: 'land',
+  mover: 'Persia',
+  summary: 'In 260 Shapur defeated Valerian at Edessa, the city now called Urfa, and took him prisoner.',
+  waypoints: [{ name: 'Şanlıurfa', lat: 37.1596239, lng: 38.7919290 }],
+  sources: edessa260.sources,
+};
+
+export const ANTIQUITY_FILL_PLACE_LINES: EraLine[] = [milvianBridge312Point, chibi208Point, edessa260Place];
+
+export const ANTIQUITY_FILL_PLACE_LINKS: EraLink[] = [
+  { lineId: 'milvian_bridge_312_place', eventId: 'milvian_bridge_312', at: 0 },
+  { lineId: 'red_cliffs_208_place', eventId: 'red_cliffs_208', at: 0 },
+  { lineId: 'edessa_260_place', eventId: 'edessa_260', at: 0 },
+];
+
+const catalaunianPlains451Place: EraLine = {
+  id: 'catalaunian_plains_451_place',
+  name: 'Catalaunian Plains',
+  from: '0451',
+  to: '0451',
+  domain: 'land',
+  mover: 'Huns',
+  summary: 'In 451 Attila’s Huns met a Roman army under Aetius on the Catalaunian Plains, between Troyes and Châlons.',
+  waypoints: [
+    { name: 'Troyes', lat: 48.2971626, lng: 4.0746257 },
+    { name: 'Châlons-en-Champagne', lat: 48.9566218, lng: 4.3628851 },
+  ],
+  sources: catalaunianPlains451.sources,
+};
+
+export const ANTIQUITY_WIDER_PLACE_LINES: EraLine[] = [jerusalem70Point, catalaunianPlains451Place];
+
+export const ANTIQUITY_WIDER_PLACE_LINKS: EraLink[] = [
+  { lineId: 'jerusalem_70_place', eventId: 'jerusalem_70', at: 0 },
+  { lineId: 'catalaunian_plains_451_place', eventId: 'catalaunian_plains_451', at: 0 },
+  { lineId: 'catalaunian_plains_451_place', eventId: 'catalaunian_plains_451', at: 1 },
+];
+
+const feiRiver383Place: EraLine = {
+  id: 'fei_river_383_place',
+  name: 'Shouchun',
+  from: '0383',
+  to: '0383',
+  domain: 'land',
+  mover: 'Eastern Jin',
+  summary: 'In 383 the Eastern Jin defeated Former Qin at the Fei River by the town of Shouchun.',
+  waypoints: [{ name: 'Shouchun', lat: 32.5783952, lng: 116.7782332 }],
+  sources: feiRiver383.sources,
+};
+
+export const ANTIQUITY_ROUND2_PLACE_LINES: EraLine[] = [carthage238Point, strasbourg357Point, feiRiver383Place];
+
+export const ANTIQUITY_ROUND2_PLACE_LINKS: EraLink[] = [
+  { lineId: 'carthage_238_place', eventId: 'carthage_238', at: 0 },
+  { lineId: 'strasbourg_357_place', eventId: 'strasbourg_357', at: 0 },
+  { lineId: 'fei_river_383_place', eventId: 'fei_river_383', at: 0 },
+];
+
+const chrysopolis324Place: EraLine = {
+  id: 'chrysopolis_324_place',
+  name: 'Chrysopolis',
+  from: '0324-09-18',
+  to: '0324-09-18',
+  domain: 'land',
+  mover: 'Roman Empire',
+  summary: 'On 18 September 324 Constantine defeated Licinius at Chrysopolis, the town now called Üsküdar.',
+  waypoints: [{ name: 'Üsküdar', lat: 41.0265498, lng: 29.0151321 }],
+  sources: chrysopolis324.sources,
+};
+
+export const ANTIQUITY_ROUND4_LINES: EraLine[] = [ctesiphonPoint, lugdunum197Point, chrysopolis324Place];
+
+export const ANTIQUITY_ROUND4_LINKS: EraLink[] = [
+  { lineId: 'ctesiphon_363_point', eventId: 'julian_persia_363', at: 0 },
+  { lineId: 'lugdunum_197_place', eventId: 'lugdunum_197', at: 0 },
+  { lineId: 'chrysopolis_324_place', eventId: 'chrysopolis_324', at: 0 },
+];
 

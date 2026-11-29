@@ -615,7 +615,7 @@ const towton1461: EraEvent = {
   kind: 'battle',
   fronts: ['british_isles'],
   countries: ['England'],
-  figures: ['edward_iv', 'duke_of_somerset'],
+  figures: ['edward_iv', 'duke_of_somerset', 'andrew_trollope', 'earl_of_northumberland'],
   note: 'One account places the field near Towton in North Yorkshire. The other places it south of Tadcaster in Yorkshire. One says the victory secured the English throne. The other says it led to his coronation. One calls Fauconberg a baron and the other a lord. One prints the name Henry Beaufort for the Duke of Somerset. Troop numbers are not the same, and the clock times are in one account only. One says the Earl of Northumberland was killed. The other says he died of his wounds.',
   levels: {
     primary: {
@@ -1115,6 +1115,123 @@ const harfleurAzincourt1415: EraLine = {
   ],
 };
 
+
+const andrewTrollope: EraFigure = {
+  id: "andrew_trollope",
+  name: "Sir Andrew Trollope",
+  role: "commander",
+  country: "England",
+  allegiance: "Lancaster",
+  note: "One account says he fell in battle. The other says he was killed, and names other knights with him. One account adds an earlier career in Calais and a change of side. The other does not.",
+  bio: {
+    primary: "On 29 March 1461 Sir Andrew Trollope served with the Lancastrian army at Towton, and he was killed when the Yorkists won.",
+    secondary: "Sir Andrew Trollope was an officer of the Duke of Somerset’s Lancastrian army at Towton, in the Wars of the Roses. The Earl of Northumberland is named beside him. On 29 March 1461, Palm Sunday, the armies fought for ten hours in the snow, and Edward, Earl of March, won. Trollope was killed. One account says he fell in battle. The other lists him among the Lancastrian knights who were killed. This life is that place in the army and that death.",
+    university: "Both narratives of Towton put Sir Andrew Trollope on the Lancastrian side on 29 March 1461. One calls him an experienced commander who had served in Calais and then changed sides, a career the other does not tell, so the earlier service stays out. What they share is his place with the Duke of Somerset’s army, beside the Earl of Northumberland, and his death in the defeat. The day was Palm Sunday. Snow fell, and the fighting lasted ten hours, in Yorkshire. One narrative says he fell in battle. The other says he was killed, with other named knights. No strength is repeated, because the figures differ. His life here is the Lancastrian officer who fought at Towton and did not survive the Yorkist victory.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Towton",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/wars-of-the-roses/battle-of-towton/",
+      publisher: "British Battles",
+    },
+  ],
+};
+
+const earlOfNorthumberland: EraFigure = {
+  id: "earl_of_northumberland",
+  name: "Earl of Northumberland",
+  role: "commander",
+  country: "England",
+  allegiance: "Lancaster",
+  note: "One account says he fell in battle. The other says he died of his wounds. One account prints the name Henry Percy. The other does not. He is not the Henry Percy named at Neville’s Cross in 1346.",
+  bio: {
+    primary: "On 29 March 1461 the Earl of Northumberland served with the Lancastrian army at Towton, and he died in the Yorkist victory.",
+    secondary: "The Earl of Northumberland was a Lancastrian commander under the Duke of Somerset at Towton, named with Sir Andrew Trollope. On 29 March 1461, Palm Sunday, Edward, Earl of March, defeated that army after ten hours in the snow. Northumberland died. One account says he fell in battle. The other says he died of his wounds. The manner is not the same, so this life keeps the death and not a single verb for it.",
+    university: "Readers meet this earl on the losing side of a Yorkshire fight dated 29 March 1461. Each narrative gives him a command in the Lancastrian host and records that he did not live past the defeat. They do not describe the end alike. A shorter telling groups him with lords who fell during the fighting. A longer telling says the wounds killed him afterwards, while other nobles were cut down on the spot. The life therefore stops at his death and refuses to pick one of those endings. Henry Percy is a personal name printed once, so the title is what this life uses. What remains is the earl who took the Lancastrian side that day and died because his side lost.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Towton",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/wars-of-the-roses/battle-of-towton/",
+      publisher: "British Battles",
+    },
+  ],
+};
+
+const bannockburnPlace: EraLine = {
+  id: "bannockburn_1314_place",
+  name: "Bannockburn",
+  from: "1314-06-23",
+  to: "1314-06-24",
+  domain: "land",
+  mover: "Scotland",
+  summary: "On 23 and 24 June 1314 Robert the Bruce’s Scots defeated King Edward II’s English army at Bannockburn, south of Stirling.",
+  waypoints: [
+    { name: "Bannockburn", lat: 56.0908921, lng: -3.9132272 },
+  ],
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Bannockburn", publisher: "Wikipedia" },
+    { url: "https://www.britishbattles.com/scottish-war-of-independence/battle-of-bannockburn/", publisher: "British Battles" },
+  ],
+};
+
+const castillonPlace: EraLine = {
+  id: "castillon_1453_place",
+  name: "Castillon",
+  from: "1453-07-17",
+  to: "1453-07-17",
+  domain: "land",
+  mover: "France",
+  summary: "On 17 July 1453 a French army defeated John Talbot’s Anglo-Gascon force at Castillon, on the Dordogne.",
+  waypoints: [
+    { name: "Castillon-la-Bataille", lat: 44.8533324, lng: -0.0450873 },
+  ],
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Castillon", publisher: "Wikipedia" },
+    { url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-castillon/", publisher: "British Battles" },
+  ],
+};
+
+const halidonPlace: EraLine = {
+  id: "halidon_hill_1333_place",
+  name: "Halidon Hill",
+  from: "1333-07-19",
+  to: "1333-07-19",
+  domain: "land",
+  mover: "England",
+  summary: "On 19 July 1333 King Edward III’s English army defeated Sir Archibald Douglas at Halidon Hill, by Berwick-upon-Tweed.",
+  waypoints: [
+    { name: "Halidon Hill", lat: 55.7869057, lng: -2.0513887 },
+  ],
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Halidon_Hill", publisher: "Wikipedia" },
+    { url: "https://www.britishbattles.com/scottish-war-of-independence/battle-of-halidon-hill/", publisher: "British Battles" },
+  ],
+};
+
+const nevillesCrossPlace: EraLine = {
+  id: "nevilles_cross_1346_place",
+  name: "Neville’s Cross",
+  from: "1346-10-17",
+  to: "1346-10-17",
+  domain: "land",
+  mover: "England",
+  summary: "On 17 October 1346 an English army defeated King David II at Neville’s Cross, by Durham, and captured him.",
+  waypoints: [
+    { name: "Neville’s Cross", lat: 54.7720023, lng: -1.5941791 },
+  ],
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Neville%27s_Cross", publisher: "Wikipedia" },
+    { url: "https://www.britishbattles.com/scottish-war-of-independence/battle-of-nevilles-cross/", publisher: "British Battles" },
+  ],
+};
+
 const round4Links: EraLink[] = [
   { lineId: 'saint_lo_formigny_1450', eventId: 'formigny_1450', at: 0 },
   { lineId: 'saint_lo_formigny_1450', eventId: 'formigny_1450', at: 1 },
@@ -1123,6 +1240,10 @@ const round4Links: EraLink[] = [
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 2 },
   { lineId: 'harfleur_azincourt_1415', eventId: 'agincourt_1415', at: 0 },
   { lineId: 'harfleur_azincourt_1415', eventId: 'agincourt_1415', at: 1 },
+  { lineId: 'bannockburn_1314_place', eventId: 'bannockburn_1314', at: 0 },
+  { lineId: 'castillon_1453_place', eventId: 'castillon_1453', at: 0 },
+  { lineId: 'halidon_hill_1333_place', eventId: 'halidon_hill_1333', at: 0 },
+  { lineId: 'nevilles_cross_1346_place', eventId: 'nevilles_cross_1346', at: 0 },
 ];
 
 export const LATE_MEDIEVAL_ROUND4_EVENTS: EraEvent[] = [
@@ -1131,6 +1252,7 @@ export const LATE_MEDIEVAL_ROUND4_EVENTS: EraEvent[] = [
 
 export const LATE_MEDIEVAL_ROUND4_FIGURES: EraFigure[] = [
   davidIi, ralphNeville, henryPercy, earlOfWarwick, edwardPrinceOfWales, margaretOfAnjou,
+  andrewTrollope, earlOfNorthumberland,
 ];
 
 const tewkesbury1471Place: EraLine = {
@@ -1149,12 +1271,29 @@ const tewkesbury1471Links: EraLink[] = [
   { lineId: 'tewkesbury_1471_place', eventId: 'tewkesbury_1471', at: 0 },
 ];
 
-export const LATE_MEDIEVAL_ROUND4_LINES: EraLine[] = [
-  saintLoFormigny1450, saintVaastCrecy1346, harfleurAzincourt1415,
-  tewkesbury1471Place,
+const barnet1471Place: EraLine = {
+  id: 'barnet_1471_place',
+  name: 'Barnet',
+  from: '1471-04-14',
+  to: '1471-04-14',
+  domain: 'land',
+  mover: 'England',
+  summary: 'On 14 April 1471 Edward IV’s Yorkists defeated the Earl of Warwick at Barnet, north of London.',
+  waypoints: [{ name: 'Chipping Barnet', lat: 51.65309, lng: -0.2002261 }],
+  sources: barnet1471.sources,
+};
+
+const barnet1471Links: EraLink[] = [
+  { lineId: 'barnet_1471_place', eventId: 'barnet_1471', at: 0 },
 ];
 
-export const LATE_MEDIEVAL_ROUND4_LINKS: EraLink[] = [...round4Links, ...tewkesbury1471Links];
+export const LATE_MEDIEVAL_ROUND4_LINES: EraLine[] = [
+  saintLoFormigny1450, saintVaastCrecy1346, harfleurAzincourt1415,
+  bannockburnPlace, castillonPlace, halidonPlace, nevillesCrossPlace,
+  tewkesbury1471Place, barnet1471Place,
+];
+
+export const LATE_MEDIEVAL_ROUND4_LINKS: EraLink[] = [...round4Links, ...tewkesbury1471Links, ...barnet1471Links];
 
 export const ankara1402Place: EraLine = {
   id: 'ankara_1402_place',
@@ -1186,6 +1325,26 @@ export const granada1492Place: EraLine = {
 
 export const granada1492Links: EraLink[] = [
   { lineId: 'granada_1492_place', eventId: 'granada_1492', at: 0 },
+];
+
+export const grunwald1410Place: EraLine = {
+  id: 'grunwald_1410_place',
+  name: 'Grunwald',
+  from: '1410-07-15',
+  to: '1410-07-15',
+  domain: 'land',
+  mover: 'Poland',
+  summary: 'On 15 July 1410 the Polish and Lithuanian armies defeated the Teutonic Order between Grunwald and Stębark.',
+  waypoints: [
+    { name: 'Grunwald', lat: 53.4852657, lng: 20.0915287 },
+    { name: 'Stębark', lat: 53.4953662, lng: 20.1335477 },
+  ],
+  sources: grunwald1410.sources,
+};
+
+export const grunwald1410Links: EraLink[] = [
+  { lineId: 'grunwald_1410_place', eventId: 'grunwald_1410', at: 0 },
+  { lineId: 'grunwald_1410_place', eventId: 'grunwald_1410', at: 1 },
 ];
 
 export const poitiers1356Place: EraLine = {

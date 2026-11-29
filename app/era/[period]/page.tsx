@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import EraView from '@/components/EraView';
 import { ERA_PERIODS, eraPeriodById, isEraPeriodId } from '@/lib/eras';
+import { buildEraSearchCatalogue } from '@/lib/eras/search-catalogue';
 
 interface PageProps {
   params: Promise<{ period: string }>;
@@ -27,5 +28,5 @@ export default async function EraPeriodPage({ params }: PageProps) {
   if (!isEraPeriodId(period)) notFound();
   const found = eraPeriodById(period);
   if (!found) notFound();
-  return <EraView period={found} />;
+  return <EraView period={found} catalogue={buildEraSearchCatalogue()} />;
 }

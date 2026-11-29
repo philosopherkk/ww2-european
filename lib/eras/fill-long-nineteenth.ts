@@ -1,4 +1,6 @@
 import type { EraEvent, EraFigure, EraLine, EraLink } from '@/lib/eras/types';
+import { portArthur1904 } from '@/lib/eras/sourced-batch';
+import { austerlitz1805 } from '@/lib/eras/sourced-batch-4';
 
 export const littleBighorn1876: EraEvent = {
   "id": "little_bighorn_1876",
@@ -880,7 +882,9 @@ export const leipzig1813: EraEvent = {
     "Sweden"
   ],
   "figures": [
-    "karl_von_schwarzenberg"
+    "karl_von_schwarzenberg",
+    "tsar_alexander_i",
+    "francis_i"
   ],
   "note": "One account dates the fighting 16 to 19 October 1813 and names Gebhard von Blücher among the coalition leaders. The other dates an opening attack to 16 October, calls that first day a draw, and does not print 19 October or Blücher. Both call the battle the largest and the bloodiest of the Napoleonic Wars, and both say Napoleon was forced to abdicate and was exiled to Elba. One dates that exile to May 1814. One account calls Karl von Schwarzenberg commander-in-chief in Germany. The other lists him with Tsar Alexander I and Emperor Francis I among the leaders. Printed strengths do not match.",
   "levels": {
@@ -976,7 +980,8 @@ export const ulundi1879: EraEvent = {
     "Zulu Kingdom"
   ],
   "figures": [
-    "lord_chelmsford"
+    "lord_chelmsford",
+    "cetshwayo"
   ],
   "note": "One account calls the war the Anglo-Zulu War and the day its last battle, and it names the Zulu commander Ziwedu kaMpande. The other calls it the Zulu War and the final battle, and it names Cetshwayo as the Zulu king opposite Chelmsford. The battlefield command is not assigned, because those names differ. Both say Cetshwayo was captured on 28 August 1879. One gives 4,200 British and 1,000 Africans against 12,000 to 15,000. The other gives 17,000 British and native troops against some 24,000 Zulus.",
   "levels": {
@@ -1223,6 +1228,199 @@ export const oresteBaratieri: EraFigure = {
   ]
 };
 
+export const cetshwayo: EraFigure = {
+  "id": "cetshwayo",
+  "name": "Cetshwayo",
+  "role": "king",
+  "country": "Zulu Kingdom",
+  "allegiance": "Zulu Kingdom",
+  "note": "Both accounts call him the Zulu king and say he was captured on 28 August 1879. One names him as the commander opposite Lord Chelmsford at Ulundi. The other names Ziwedu kaMpande in that commanders’ line. The battlefield command is not assigned.",
+  "bio": {
+    "primary": "Cetshwayo was the Zulu king captured on 28 August 1879, after the British victory at Ulundi.",
+    "secondary": "Cetshwayo was king of the Zulus in the war that ended at Ulundi. On 4 July 1879 a British army under Lord Chelmsford defeated the Zulu army at that capital. Cetshwayo was captured on 28 August 1879. One account sets the king himself opposite Chelmsford on the day of battle. The other names a different commander there and still calls Cetshwayo king. This life does not choose that command. It keeps the royal title and the August capture.",
+    "university": "Both narratives of Ulundi call Cetshwayo the Zulu king and date his capture to 28 August 1879. They do not agree who directed the Zulu army on 4 July. A regimental history places Cetshwayo opposite Lieutenant General Lord Chelmsford and says the British destroyed the king’s army. A reference article prints Ziwedu kaMpande in the commanders’ line, calls the result a British victory, and still describes King Cetshwayo making peace offers and later being taken on 28 August. Those two battlefield names are not one string, so neither command is adopted. Strengths and the war’s formal title also differ and are omitted. The life they share is the kingship and the capture on 28 August 1879, after Chelmsford’s victory at Ulundi."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Ulundi",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.britishbattles.com/zulu-war/battle-of-ulundi/",
+      "publisher": "British Battles"
+    }
+  ]
+};
+
+export const tsarAlexanderI: EraFigure = {
+  "id": "tsar_alexander_i",
+  "name": "Tsar Alexander I",
+  "role": "commander",
+  "country": "Russia",
+  "allegiance": "Russia",
+  "note": "Both accounts name Tsar Alexander I among the leaders of the coalition at Leipzig in October 1813. One also calls Karl von Schwarzenberg commander-in-chief in Germany. The other lists Alexander with Schwarzenberg and Emperor Francis I.",
+  "bio": {
+    "primary": "Tsar Alexander I was a leader of the coalition that decisively defeated Napoleon’s French army at Leipzig in October 1813.",
+    "secondary": "In October 1813 Austria, Prussia, Russia, and Sweden fought Napoleon at Leipzig in Saxony. Tsar Alexander I is named among the leaders of that coalition, with Karl von Schwarzenberg. The French army was decisively defeated. One account adds a commander-in-chief’s office for the Austrian marshal. The other sets Alexander beside that marshal and an Austrian emperor. Those extra offices are not the life. His place is the coalition leadership at Leipzig.",
+    "university": "Alexander enters both narratives of Leipzig as Tsar Alexander I, a leader of the coalition against Napoleon in October 1813. One narrative’s battle article says the armies of Austria, Prussia, Sweden, and Russia, led by him, by Karl von Schwarzenberg, by Gebhard von Blücher, and by the Swedish crown prince, decisively defeated the French. The shorter history says the allied host was led by Tsar Alexander I, by Field Marshal Karl von Schwarzenberg, and by Emperor Francis I, and it calls the struggle the largest and bloodiest of the Napoleonic Wars. Blücher and the Swedish prince are not in that shorter list, so they are not required for this life. What both support is Alexander’s place among the coalition leaders at the decisive defeat of Napoleon’s army at Leipzig."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Leipzig",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.history.com/articles/battle-of-leipzig",
+      "publisher": "History.com"
+    }
+  ]
+};
+
+export const francisI: EraFigure = {
+  "id": "francis_i",
+  "name": "Francis I",
+  "role": "commander",
+  "country": "Austria",
+  "allegiance": "Austria",
+  "note": "One account prints Emperor Francis I of Austria among the leaders who advanced on Leipzig. The other prints Francis I in the Austrian commanders’ line. Both place him with the coalition at Leipzig in October 1813.",
+  "bio": {
+    "primary": "Francis I was an Austrian leader of the coalition that decisively defeated Napoleon’s French army at Leipzig in October 1813.",
+    "secondary": "Francis I stood with the coalition of Austria, Prussia, Russia, and Sweden at Leipzig in October 1813. Karl von Schwarzenberg and Tsar Alexander I are named in that same leadership. Napoleon’s French army was decisively defeated. One account calls Francis emperor of Austria. The other prints Francis I beside the Austrian standard. The imperial style is fuller on one page, so the life uses the shared name and the Leipzig command.",
+    "university": "Both accounts of Leipzig in October 1813 place Francis I on the coalition side that beat Napoleon. A shorter history calls him Emperor Francis I of Austria and writes that he advanced on the city with Tsar Alexander I and Field Marshal Karl von Schwarzenberg. A battle article lists Francis I among the Austrian commanders, beside Karl von Schwarzenberg and Alexander I, and it also names Blücher and a Swedish prince. Those two further names are not in the shorter history, so they are not folded into this life. The emperor title is explicit on one page and shown by the Austrian command list on the other. The shared record is Francis I’s place in the coalition leadership at the decisive French defeat."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Leipzig",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.history.com/articles/battle-of-leipzig",
+      "publisher": "History.com"
+    }
+  ]
+};
+
+
+const capeTrafalgar1805: EraLine = {
+  id: 'cape_trafalgar_1805',
+  name: 'Cape Trafalgar',
+  from: '1805-10-21',
+  to: '1805-10-21',
+  domain: 'sea',
+  mover: 'Britain',
+  summary: 'On 21 October 1805 the British fleet defeated the French and Spanish fleet off Cape Trafalgar.',
+  waypoints: [{ name: 'Cape Trafalgar', lat: 36.181632, lng: -6.0341283 }],
+  sources: [
+    { url: 'https://www.britannica.com/event/Battle-of-Trafalgar-European-history', publisher: 'Britannica' },
+    { url: 'https://www.bbc.co.uk/history/british/empire_seapower/trafalgar_01.shtml', publisher: 'BBC' },
+  ],
+};
+
+const isandlwana1879Place: EraLine = {
+  id: 'isandlwana_1879_place',
+  name: 'Isandlwana',
+  from: '1879-01-22',
+  to: '1879-01-22',
+  domain: 'land',
+  mover: 'Zulu Kingdom',
+  summary: 'On 22 January 1879 the Zulu army overwhelmed the British force at Isandlwana.',
+  waypoints: [{ name: 'Isandlwana', lat: -28.3516815, lng: 30.6516588 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Isandlwana', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/zulu-war/battle-of-isandlwana/', publisher: 'British Battles' },
+  ],
+};
+
+const aliwal1846Place: EraLine = {
+  id: 'aliwal_1846_place',
+  name: 'Aliwal',
+  from: '1846-01-28',
+  to: '1846-01-28',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 28 January 1846 Sir Harry Smith’s British force defeated Ranjodh Singh’s Sikh army at Aliwal.',
+  waypoints: [{ name: 'Aliwal', lat: 31.8918323, lng: 74.7680132 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Aliwal', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/first-sikh-war/battle-of-aliwal/', publisher: 'British Battles' },
+  ],
+};
+
+const omdurman1898Place: EraLine = {
+  id: 'omdurman_1898_place',
+  name: 'Omdurman',
+  from: '1898-09-02',
+  to: '1898-09-02',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 2 September 1898 Herbert Kitchener’s British and Egyptian army defeated the Khalifa’s army north of Omdurman.',
+  waypoints: [{ name: 'Omdurman', lat: 15.6445536, lng: 32.4777311 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Omdurman', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/egypt-and-sudan/battle-of-omdurman/', publisher: 'British Battles' },
+  ],
+};
+
+const alma1854Place: EraLine = {
+  id: 'alma_1854_place',
+  name: 'The Alma',
+  from: '1854-09-20',
+  to: '1854-09-20',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 20 September 1854 the British and French defeated Prince Menshikov’s Russian army at the Alma.',
+  waypoints: [{ name: 'Alma', lat: 44.8283614, lng: 33.9533953 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Alma', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/crimean-war/battle-of-the-alma/', publisher: 'British Battles' },
+  ],
+};
+
+const colenso1899Place: EraLine = {
+  id: 'colenso_1899_place',
+  name: 'Colenso',
+  from: '1899-12-15',
+  to: '1899-12-15',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 15 December 1899 Botha’s Boers defeated Sir Redvers Buller’s British army at Colenso.',
+  waypoints: [{ name: 'Colenso', lat: -28.740278, lng: 29.825 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Colenso', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/second-boer-war/battle-of-colenso/', publisher: 'British Battles' },
+  ],
+};
+
+const leipzig1813Place: EraLine = {
+  id: 'leipzig_1813_place',
+  name: 'Leipzig',
+  from: '1813-10',
+  to: '1813-10',
+  domain: 'land',
+  mover: 'Austria',
+  summary: 'In October 1813 the coalition decisively defeated Napoleon’s French army at Leipzig.',
+  waypoints: [{ name: 'Leipzig', lat: 51.3406321, lng: 12.3747329 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Leipzig', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/articles/battle-of-leipzig', publisher: 'History.com' },
+  ],
+};
+
+const ulundi1879Place: EraLine = {
+  id: 'ulundi_1879_place',
+  name: 'Ulundi',
+  from: '1879-07-04',
+  to: '1879-07-04',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 4 July 1879 Lord Chelmsford’s British army defeated the Zulu army at Ulundi.',
+  waypoints: [{ name: 'Ulundi', lat: -28.2919443, lng: 31.4294444 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ulundi', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/zulu-war/battle-of-ulundi/', publisher: 'British Battles' },
+  ],
+};
+
 export const borodinoMoscow1812: EraLine = {
   id: 'borodino_moscow_1812',
   name: 'Borodino to Moscow',
@@ -1241,4 +1439,138 @@ export const borodinoMoscow1812: EraLine = {
 export const borodinoMoscow1812Links: EraLink[] = [
   { lineId: 'borodino_moscow_1812', eventId: 'borodino_1812', at: 0 },
   { lineId: 'borodino_moscow_1812', eventId: 'borodino_1812', at: 1 },
+];
+
+export const austerlitz1805Place: EraLine = {
+  id: 'austerlitz_1805_place',
+  name: 'Austerlitz',
+  from: '1805-12-02',
+  to: '1805-12-02',
+  domain: 'land',
+  mover: 'France',
+  summary: 'On 2 December 1805 the French army defeated an Austro-Russian army at Austerlitz in Moravia.',
+  waypoints: [{ name: 'Austerlitz', lat: 49.1535759, lng: 16.8763606 }],
+  sources: austerlitz1805.sources,
+};
+
+export const austerlitz1805Links: EraLink[] = [
+  { lineId: 'austerlitz_1805_place', eventId: 'austerlitz_1805', at: 0 },
+];
+
+export const portArthur1904Place: EraLine = {
+  id: 'port_arthur_1904_place',
+  name: 'Port Arthur',
+  from: '1904',
+  to: '1904',
+  domain: 'sea',
+  mover: 'Japan',
+  summary: 'In 1904 Japan made a surprise attack on the Russian fleet at Port Arthur.',
+  waypoints: [{ name: 'Port Arthur', lat: 38.8509468, lng: 121.2568005 }],
+  sources: portArthur1904.sources,
+};
+
+export const portArthur1904Links: EraLink[] = [
+  { lineId: 'port_arthur_1904_place', eventId: 'port_arthur_1904', at: 0 },
+];
+
+export const maiwand1880Place: EraLine = {
+  id: 'maiwand_1880_place',
+  name: 'Maiwand',
+  from: '1880-07-27',
+  to: '1880-07-27',
+  domain: 'land',
+  mover: 'Afghanistan',
+  summary: 'On 27 July 1880 Ayub Khan’s Afghan army defeated Brigadier General Burrows at Maiwand, near Kandahar.',
+  waypoints: [{ name: 'Maiwand', lat: 31.5836300, lng: 64.9933250 }],
+  sources: maiwand1880.sources,
+};
+
+export const maiwand1880Links: EraLink[] = [
+  { lineId: 'maiwand_1880_place', eventId: 'maiwand_1880', at: 0 },
+];
+
+export const pyramids1798Place: EraLine = {
+  id: 'pyramids_1798_place',
+  name: 'Embabeh',
+  from: '1798-07-21',
+  to: '1798-07-21',
+  domain: 'land',
+  mover: 'France',
+  summary: 'On 21 July 1798 French squares held near Embabeh, and the village was stormed about four miles from Cairo.',
+  waypoints: [{ name: 'Embabeh', lat: 30.0885120, lng: 31.2159270 }],
+  sources: pyramids1798.sources,
+};
+
+export const pyramids1798Links: EraLink[] = [
+  { lineId: 'pyramids_1798_place', eventId: 'pyramids_1798', at: 0 },
+];
+
+export const assaye1803Place: EraLine = {
+  id: 'assaye_1803_place',
+  name: 'Assaye',
+  from: '1803-09-23',
+  to: '1803-09-23',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 23 September 1803 Arthur Wellesley’s British and Indian troops defeated a Maratha army at Assaye.',
+  waypoints: [{ name: 'Assaye', lat: 20.2468877, lng: 75.8884156 }],
+  sources: assaye1803.sources,
+};
+
+export const assaye1803Links: EraLink[] = [
+  { lineId: 'assaye_1803_place', eventId: 'assaye_1803', at: 0 },
+];
+
+export const balaclava1854Place: EraLine = {
+  id: 'balaclava_1854_place',
+  name: 'Balaclava',
+  from: '1854-10-25',
+  to: '1854-10-25',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 25 October 1854 Lord Cardigan’s Light Brigade and James Scarlett’s Heavy Brigade charged at Balaclava.',
+  waypoints: [{ name: 'Balaclava', lat: 44.5121316, lng: 33.5990374 }],
+  sources: balaclava1854.sources,
+};
+
+export const balaclava1854Links: EraLink[] = [
+  { lineId: 'balaclava_1854_place', eventId: 'balaclava_1854', at: 0 },
+];
+
+export const adwa1896Place: EraLine = {
+  id: 'adwa_1896_place',
+  name: 'Adwa',
+  from: '1896-03-01',
+  to: '1896-03-01',
+  domain: 'land',
+  mover: 'Ethiopia',
+  summary: 'On 1 March 1896 Emperor Menelik II’s Ethiopian army defeated Oreste Baratieri’s Italian troops at the town of Adwa.',
+  waypoints: [{ name: 'Adwa', lat: 14.1670675, lng: 38.8911617 }],
+  sources: adwa1896.sources,
+};
+
+export const adwa1896Links: EraLink[] = [
+  { lineId: 'adwa_1896_place', eventId: 'adwa_1896', at: 0 },
+];
+
+export const LONG_NINETEENTH_MAP_LINES: EraLine[] = [
+  capeTrafalgar1805,
+  isandlwana1879Place,
+  aliwal1846Place,
+  omdurman1898Place,
+  alma1854Place,
+  colenso1899Place,
+  leipzig1813Place,
+  ulundi1879Place,
+];
+
+export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
+  { lineId: 'cape_trafalgar_1805', eventId: 'trafalgar_1805', at: 0 },
+  { lineId: 'isandlwana_1879_place', eventId: 'isandlwana_1879', at: 0 },
+  { lineId: 'aliwal_1846_place', eventId: 'aliwal_1846', at: 0 },
+  { lineId: 'omdurman_1898_place', eventId: 'omdurman_1898', at: 0 },
+  { lineId: 'alma_1854_place', eventId: 'alma_1854', at: 0 },
+  { lineId: 'colenso_1899_place', eventId: 'colenso_1899', at: 0 },
+  { lineId: 'leipzig_1813_place', eventId: 'leipzig_1813', at: 0 },
+  { lineId: 'ulundi_1879_place', eventId: 'ulundi_1879', at: 0 },
 ];

@@ -5,6 +5,8 @@ import {
   ankara1402Place,
   granada1492Links,
   granada1492Place,
+  grunwald1410Links,
+  grunwald1410Place,
   LATE_MEDIEVAL_FILL_EVENTS,
   LATE_MEDIEVAL_FILL_FIGURES,
   LATE_MEDIEVAL_ROUND2_EVENTS,
@@ -22,7 +24,7 @@ import {
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
-import type { EraEpisode, EraEvent, EraFigure, EraPeriod } from '@/lib/eras/types';
+import type { EraEpisode, EraEvent, EraFigure, EraLine, EraLink, EraPeriod } from '@/lib/eras/types';
 
 const bannockburn: EraEvent = {
   id: 'bannockburn_1314',
@@ -204,14 +206,46 @@ const philipVi: EraFigure = {
   ],
 };
 
+const bosworthPlace: EraLine = {
+  id: 'bosworth_1485_place',
+  name: 'Bosworth',
+  from: '1485-08-22',
+  to: '1485-08-22',
+  domain: 'land',
+  mover: 'England',
+  summary: 'On 22 August 1485 Henry Tudor defeated King Richard III south of Market Bosworth.',
+  waypoints: [{ name: 'Market Bosworth', lat: 52.6239908, lng: -1.4018137 }],
+  sources: bosworth.sources,
+};
+
+const bosworthLinks: EraLink[] = [
+  { lineId: 'bosworth_1485_place', eventId: 'bosworth_1485', at: 0 },
+];
+
+const constantinople1453Place: EraLine = {
+  id: 'constantinople_1453_place',
+  name: 'Constantinople',
+  from: '1453-05-29',
+  to: '1453-05-29',
+  domain: 'land',
+  mover: 'Ottoman Empire',
+  summary: 'On 29 May 1453 an Ottoman army under Mehmed II took Constantinople.',
+  waypoints: [{ name: 'Istanbul', lat: 41.0063810, lng: 28.9758715 }],
+  sources: constantinople1453.sources,
+};
+
+const constantinople1453Links: EraLink[] = [
+  { lineId: 'constantinople_1453_place', eventId: 'constantinople_1453', at: 0 },
+];
+
 const episode: EraEpisode = {
   id: 'late-medieval-battles',
   title: 'Bannockburn, Crécy, Agincourt, and Bosworth',
   monthLabel: 'June 1314 – August 1485',
   events: [bannockburn, crecy, agincourt, bosworth],
-  lines: [],
+  lines: [bosworthPlace],
   figures: [...LATE_MEDIEVAL_FIGURES, edwardIi, philipVi],
-  links: [],
+  links: bosworthLinks,
 };
 
 export const LATE_MEDIEVAL: EraPeriod = {
@@ -224,18 +258,18 @@ export const LATE_MEDIEVAL: EraPeriod = {
       title: 'Fall of Constantinople',
       monthLabel: 'May 1453',
       events: [constantinople1453],
-      lines: [],
+      lines: [constantinople1453Place],
       figures: [mehmedIi, constantineXi],
-      links: [],
+      links: constantinople1453Links,
     },
     {
       id: 'ankara-grunwald-granada',
       title: 'Ankara, Grunwald, and Granada',
       monthLabel: 'July 1402 – January 1492',
       events: LATE_MEDIEVAL_FILL_EVENTS,
-      lines: [ankara1402Place, granada1492Place],
+      lines: [ankara1402Place, grunwald1410Place, granada1492Place],
       figures: LATE_MEDIEVAL_FILL_FIGURES,
-      links: [...ankara1402Links, ...granada1492Links],
+      links: [...ankara1402Links, ...grunwald1410Links, ...granada1492Links],
     },
     {
       id: 'poitiers-aljubarrota-castillon',

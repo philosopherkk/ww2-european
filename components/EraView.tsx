@@ -1,14 +1,16 @@
 'use client';
 
 import dynamic from 'next/dynamic';
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ChevronDown, ChevronLeft, ChevronRight, Globe2, MapPin, Pause, Play, Users } from 'lucide-react';
+import EraSearch from '@/components/EraSearch';
 import ErasMenu from '@/components/ErasMenu';
 import LevelUpButton from '@/components/LevelUpButton';
 import ListenButton from '@/components/ListenButton';
 import StorySteps from '@/components/StorySteps';
 import type { EraMapExtent } from '@/components/EraMap';
 import { eraKindEmoji, eraKindLabel, eraLongDate } from '@/lib/eras/format';
+import type { EraSearchRecord } from '@/lib/eras/search';
 import type { EraEvent, EraFigure, EraLevelText, EraPeriod } from '@/lib/eras/types';
 import {
   bioForLevel,
@@ -58,7 +60,13 @@ function eventYear(iso: string): number {
   return Number.isFinite(year) ? year : 0;
 }
 
-export default function EraView({ period }: { period: EraPeriod }) {
+export default function EraView({
+  period,
+  catalogue,
+}: {
+  period: EraPeriod;
+  catalogue: EraSearchRecord[];
+}) {
   const events = useMemo(() => period.episodes.flatMap((item) => item.events), [period]);
   const lines = useMemo(() => period.episodes.flatMap((item) => item.lines), [period]);
   const links = useMemo(() => period.episodes.flatMap((item) => item.links), [period]);
@@ -78,7 +86,11 @@ export default function EraView({ period }: { period: EraPeriod }) {
   }, []);
   const [openIds, setOpenIds] = useState<string[]>([]);
   const [activeId, setActiveId] = useState<string | null>(null);
+  const [focusFigureId, setFocusFigureId] = useState<string | null>(null);
   const [playing, setPlaying] = useState(false);
+  const pendingScroll = useRef<string | null>(null);
+  const [scrollNonce, setScrollNonce] = useState(0);
+  const deepLinkApplied = useRef(false);
   const [extent, setExtent] = useState<EraMapExtent>('auto');
 
   const safeIdx = years.length === 0 ? 0 : Math.min(yearIdx, years.length - 1);
@@ -119,12 +131,16 @@ export default function EraView({ period }: { period: EraPeriod }) {
       setExtent('auto');
       setActiveId(null);
       setOpenIds([]);
+      setFocusFigureId(null);
+      pendingScroll.current = null;
     },
     [years.length]
   );
 
   useEffect(() => {
+    if (deepLinkApplied.current) return;
     const id = window.setTimeout(() => {
+      deepLinkApplied.current = true;
       const query = new URLSearchParams(window.location.search);
       const storedLevel = query.get('level');
       if (isReadingLevel(storedLevel)) {
@@ -134,10 +150,35 @@ export default function EraView({ period }: { period: EraPeriod }) {
         const stored = readStoredReadingLevel();
         if (stored) setLevel(stored);
       }
+      const eventId = query.get('event');
+      const figureId = query.get('figure');
+      if (eventId) {
+        const event = events.find((item) => item.id === eventId);
+        if (event) {
+          const index = years.indexOf(eventYear(event.date));
+          if (index >= 0) setYearIdx(index);
+          setActiveId(eventId);
+          setOpenIds([eventId]);
+          setFocusFigureId(null);
+          pendingScroll.current = `era-event-${eventId}`;
+          setScrollNonce((n) => n + 1);
+        }
+      } else if (figureId && figures.some((item) => item.id === figureId)) {
+        const linked = events
+          .filter((item) => item.figures.includes(figureId))
+          .sort((a, b) => a.date.localeCompare(b.date))[0];
+        if (linked) {
+          const index = years.indexOf(eventYear(linked.date));
+          if (index >= 0) setYearIdx(index);
+        }
+        setFocusFigureId(figureId);
+        pendingScroll.current = `era-figure-${figureId}`;
+        setScrollNonce((n) => n + 1);
+      }
       setLevelReady(true);
     }, 0);
     return () => window.clearTimeout(id);
-  }, []);
+  }, [events, figures, years]);
 
   useEffect(() => {
     if (!levelReady) return;
@@ -145,6 +186,15 @@ export default function EraView({ period }: { period: EraPeriod }) {
     url.searchParams.set('level', level);
     window.history.replaceState(null, '', url.toString());
   }, [level, levelReady]);
+
+  useEffect(() => {
+    const target = pendingScroll.current;
+    if (!target) return;
+    const node = document.getElementById(target);
+    if (!node) return;
+    pendingScroll.current = null;
+    node.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }, [year, activeId, focusFigureId, scrollNonce]);
 
   useEffect(() => {
     if (!playing) return;
@@ -159,6 +209,8 @@ export default function EraView({ period }: { period: EraPeriod }) {
       setExtent('auto');
       setActiveId(null);
       setOpenIds([]);
+      setFocusFigureId(null);
+      pendingScroll.current = null;
     }, 1100);
     return () => window.clearInterval(id);
   }, [playing, years.length]);
@@ -193,6 +245,8 @@ export default function EraView({ period }: { period: EraPeriod }) {
     setExtent('auto');
     setActiveId(null);
     setOpenIds([]);
+    setFocusFigureId(null);
+    pendingScroll.current = null;
     setPlaying(false);
   }
 
@@ -222,11 +276,29 @@ export default function EraView({ period }: { period: EraPeriod }) {
       if (index >= 0) setYearIdx(index);
     }
     setExtent('auto');
+    setPlaying(false);
+    setFocusFigureId(null);
     setActiveId(id);
     setOpenIds((ids) => (ids.includes(id) ? ids : [...ids, id]));
-    window.setTimeout(() => {
-      document.getElementById(`era-event-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    }, 0);
+    pendingScroll.current = `era-event-${id}`;
+    setScrollNonce((n) => n + 1);
+  }
+
+  function openFigure(id: string) {
+    const linked = events
+      .filter((item) => item.figures.includes(id))
+      .sort((a, b) => a.date.localeCompare(b.date))[0];
+    if (linked) {
+      const index = years.indexOf(eventYear(linked.date));
+      if (index >= 0) setYearIdx(index);
+    }
+    setExtent('auto');
+    setPlaying(false);
+    setActiveId(null);
+    setOpenIds([]);
+    setFocusFigureId(id);
+    pendingScroll.current = `era-figure-${id}`;
+    setScrollNonce((n) => n + 1);
   }
 
   const fill = last === 0 ? 100 : (safeIdx / last) * 100;
@@ -243,12 +315,21 @@ export default function EraView({ period }: { period: EraPeriod }) {
               {heading}
             </h1>
             <div className="mt-0.5 flex items-center justify-between gap-2">
-              <p className="min-w-0 text-xs leading-snug text-stone-400">
+              <p className="min-w-0 truncate text-xs leading-snug text-stone-400">
                 {year != null ? year : period.label}
                 <span className="text-stone-500"> · </span>
                 {period.label}
               </p>
-              <ErasMenu current={`/era/${period.id}`} className="flex shrink-0 xl:hidden" />
+              <div className="relative flex shrink-0 items-center gap-1.5 xl:hidden">
+                <EraSearch
+                  catalogue={catalogue}
+                  periodId={period.id}
+                  level={level}
+                  onOpenIncident={openEvent}
+                  onOpenPerson={openFigure}
+                />
+                <ErasMenu current={`/era/${period.id}`} />
+              </div>
             </div>
           </div>
           {years.length > 0 && (
@@ -274,7 +355,16 @@ export default function EraView({ period }: { period: EraPeriod }) {
               ))}
             </div>
           )}
-          <ErasMenu current={`/era/${period.id}`} className="hidden shrink-0 xl:flex" />
+          <div className="relative hidden shrink-0 items-center gap-1.5 xl:flex">
+            <EraSearch
+              catalogue={catalogue}
+              periodId={period.id}
+              level={level}
+              onOpenIncident={openEvent}
+              onOpenPerson={openFigure}
+            />
+            <ErasMenu current={`/era/${period.id}`} />
+          </div>
         </div>
       </header>
 
@@ -439,7 +529,12 @@ export default function EraView({ period }: { period: EraPeriod }) {
               <section aria-label="People" className="mt-2 flex flex-col gap-3">
                 <h2 className="font-serif text-2xl font-semibold text-stone-900">People</h2>
                 {visibleFigures.map((figure) => (
-                  <FigureArticle key={figure.id} figure={figure} level={level} />
+                  <FigureArticle
+                    key={figure.id}
+                    figure={figure}
+                    level={level}
+                    active={focusFigureId === figure.id}
+                  />
                 ))}
               </section>
             )}
@@ -598,9 +693,22 @@ function EventArticle({
   );
 }
 
-function FigureArticle({ figure, level }: { figure: EraFigure; level: ReadingLevel }) {
+function FigureArticle({
+  figure,
+  level,
+  active,
+}: {
+  figure: EraFigure;
+  level: ReadingLevel;
+  active: boolean;
+}) {
   return (
-    <article id={`era-figure-${figure.id}`} className="rounded-xl border border-stone-300 bg-white px-3.5 py-3 shadow-sm">
+    <article
+      id={`era-figure-${figure.id}`}
+      className={`rounded-xl border bg-white px-3.5 py-3 shadow-sm ${
+        active ? 'border-stone-700 ring-2 ring-amber-400' : 'border-stone-300'
+      }`}
+    >
       <h3 className="font-serif text-lg font-semibold text-stone-900">{figure.name}</h3>
       <p className="text-xs text-stone-600">
         {figure.role} · {figure.country} · {figure.allegiance}

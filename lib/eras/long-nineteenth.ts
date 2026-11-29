@@ -9,10 +9,18 @@ import { austerlitz1805, isandlwana1879 } from '@/lib/eras/sourced-batch-4';
 import { aliwal1846, rorkesDrift1879 } from '@/lib/eras/sourced-batch-5';
 import {
   adwa1896,
+  adwa1896Links,
+  adwa1896Place,
   alma1854,
   assaye1803,
+  assaye1803Links,
+  assaye1803Place,
+  austerlitz1805Links,
+  austerlitz1805Place,
   ayubKhan,
   balaclava1854,
+  balaclava1854Links,
+  balaclava1854Place,
   borodino1812,
   borodinoMoscow1812,
   borodinoMoscow1812Links,
@@ -21,6 +29,8 @@ import {
   colenso1899,
   crazyHorse,
   cuthbertCollingwood,
+  cetshwayo,
+  francisI,
   garnetWolseley,
   georgeCuster,
   gonvilleBromhead,
@@ -37,20 +47,29 @@ import {
   lordLucan,
   lordRaglan,
   maiwand1880,
+  maiwand1880Links,
+  maiwand1880Place,
   menelikIi,
   mikhailKutuzov,
   muradBey,
   omdurman1898,
   oresteBaratieri,
+  portArthur1904Links,
+  portArthur1904Place,
   princeMenshikov,
   pyramids1798,
+  pyramids1798Links,
+  pyramids1798Place,
   ranjodhSingh,
   redversBuller,
   saintArnaud,
   sittingBull,
   telElKebir1882,
+  tsarAlexanderI,
   ulundi1879,
   villeneuve,
+  LONG_NINETEENTH_MAP_LINES,
+  LONG_NINETEENTH_MAP_LINKS,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -212,6 +231,15 @@ function toLink(link: (typeof linksFile.links)[number]): EraLink {
   return { lineId: link.line, eventId: link.event, at: link.at };
 }
 
+function mapFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
+  const links = LONG_NINETEENTH_MAP_LINKS.filter((link) => eventIds.includes(link.eventId));
+  const ids = new Set(links.map((link) => link.lineId));
+  return {
+    lines: LONG_NINETEENTH_MAP_LINES.filter((line) => ids.has(line.id)),
+    links,
+  };
+}
+
 const lines = linesFile.lines.map(toLine);
 const fromDates = lines.map((line) => line.from).sort();
 const toDates = lines.map((line) => line.to).sort();
@@ -249,9 +277,9 @@ const later: EraEpisode = {
   title: 'Sedan and Port Arthur',
   monthLabel: 'September 1870 – 1905',
   events: [sedan1870, portArthur1904],
-  lines: [sedan1870Place],
+  lines: [sedan1870Place, portArthur1904Place],
   figures: [napoleonIii, theodoreRoosevelt],
-  links: sedan1870Links,
+  links: [...sedan1870Links, ...portArthur1904Links],
 };
 
 const trafalgar: EraEpisode = {
@@ -264,9 +292,9 @@ const trafalgar: EraEpisode = {
       figures: [...trafalgar1805.figures, 'villeneuve', 'cuthbert_collingwood'],
     },
   ],
-  lines: [],
+  lines: mapFor(['trafalgar_1805']).lines,
   figures: [horatioNelson, villeneuve, cuthbertCollingwood],
-  links: [],
+  links: mapFor(['trafalgar_1805']).links,
 };
 
 const austerlitz: EraEpisode = {
@@ -274,10 +302,42 @@ const austerlitz: EraEpisode = {
   title: 'Battle of Austerlitz',
   monthLabel: 'December 1805',
   events: [austerlitz1805],
-  lines: [],
+  lines: [austerlitz1805Place],
   figures: [],
-  links: [],
+  links: austerlitz1805Links,
 };
+
+const rorkesDrift1879Place: EraLine = {
+  id: 'rorkes_drift_1879_place',
+  name: 'Rorke’s Drift',
+  from: '1879-01-22',
+  to: '1879-01-22',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 22 January 1879 a small British force defended the mission station at Rorke’s Drift.',
+  waypoints: [{ name: 'Rorke’s Drift', lat: -28.3492446, lng: 30.5323841 }],
+  sources: rorkesDrift1879.sources,
+};
+
+const rorkesDrift1879Links: EraLink[] = [
+  { lineId: 'rorkes_drift_1879_place', eventId: 'rorkes_drift_1879', at: 0 },
+];
+
+const littleBighorn1876Place: EraLine = {
+  id: 'little_bighorn_1876_place',
+  name: 'Little Bighorn',
+  from: '1876-06-25',
+  to: '1876-06-25',
+  domain: 'land',
+  mover: 'Lakota',
+  summary: 'On 25 June 1876 Lakota and Cheyenne warriors overwhelmed Custer’s soldiers near the Little Bighorn River in Montana.',
+  waypoints: [{ name: 'Little Bighorn', lat: 45.5653722, lng: -107.4276619 }],
+  sources: littleBighorn1876.sources,
+};
+
+const littleBighorn1876Links: EraLink[] = [
+  { lineId: 'little_bighorn_1876_place', eventId: 'little_bighorn_1876', at: 0 },
+];
 
 const isandlwana: EraEpisode = {
   id: 'isandlwana-1879',
@@ -287,9 +347,9 @@ const isandlwana: EraEpisode = {
     isandlwana1879,
     { ...rorkesDrift1879, figures: ['john_chard', 'gonville_bromhead'] },
   ],
-  lines: [],
+  lines: [...mapFor(['isandlwana_1879']).lines, rorkesDrift1879Place],
   figures: [johnChard, gonvilleBromhead],
-  links: [],
+  links: [...mapFor(['isandlwana_1879']).links, ...rorkesDrift1879Links],
 };
 
 const fill: EraEpisode = {
@@ -297,9 +357,9 @@ const fill: EraEpisode = {
   title: 'The Little Bighorn, Maiwand, and Omdurman',
   monthLabel: 'June 1876 – September 1898',
   events: [littleBighorn1876, maiwand1880, omdurman1898],
-  lines: [],
+  lines: [...mapFor(['omdurman_1898']).lines, littleBighorn1876Place, maiwand1880Place],
   figures: [georgeCuster, sittingBull, crazyHorse, ayubKhan, burrows, herbertKitchener],
-  links: [],
+  links: [...mapFor(['omdurman_1898']).links, ...littleBighorn1876Links, ...maiwand1880Links],
 };
 
 const aliwal: EraEpisode = {
@@ -309,9 +369,9 @@ const aliwal: EraEpisode = {
   events: [
     { ...aliwal1846, figures: ['harry_smith', 'ranjodh_singh'] },
   ],
-  lines: [],
+  lines: mapFor(['aliwal_1846']).lines,
   figures: [harrySmith, ranjodhSingh],
-  links: [],
+  links: mapFor(['aliwal_1846']).links,
 };
 
 const round2: EraEpisode = {
@@ -319,9 +379,9 @@ const round2: EraEpisode = {
   title: 'The Pyramids, Assaye, and Borodino',
   monthLabel: 'July 1798 – September 1812',
   events: [pyramids1798, assaye1803, borodino1812],
-  lines: [borodinoMoscow1812],
+  lines: [borodinoMoscow1812, pyramids1798Place, assaye1803Place],
   figures: [muradBey, ibrahimBey, mikhailKutuzov],
-  links: borodinoMoscow1812Links,
+  links: [...borodinoMoscow1812Links, ...pyramids1798Links, ...assaye1803Links],
 };
 
 const round3: EraEpisode = {
@@ -329,9 +389,9 @@ const round3: EraEpisode = {
   title: 'The Alma, Tel-el-Kebir, and Colenso',
   monthLabel: 'September 1854 – December 1899',
   events: [alma1854, telElKebir1882, colenso1899],
-  lines: [],
+  lines: mapFor(['alma_1854', 'colenso_1899']).lines,
   figures: [lordRaglan, saintArnaud, princeMenshikov, garnetWolseley, redversBuller, botha],
-  links: [],
+  links: mapFor(['alma_1854', 'colenso_1899']).links,
 };
 
 const round4: EraEpisode = {
@@ -339,17 +399,20 @@ const round4: EraEpisode = {
   title: 'Leipzig, Balaclava, Ulundi, and Adwa',
   monthLabel: 'October 1813 – March 1896',
   events: [leipzig1813, balaclava1854, ulundi1879, adwa1896],
-  lines: [],
+  lines: [...mapFor(['leipzig_1813', 'ulundi_1879']).lines, balaclava1854Place, adwa1896Place],
   figures: [
     karlVonSchwarzenberg,
+    tsarAlexanderI,
+    francisI,
     lordLucan,
     lordCardigan,
     jamesScarlett,
     lordChelmsford,
+    cetshwayo,
     menelikIi,
     oresteBaratieri,
   ],
-  links: [],
+  links: [...mapFor(['leipzig_1813', 'ulundi_1879']).links, ...balaclava1854Links, ...adwa1896Links],
 };
 
 export const LONG_NINETEENTH: EraPeriod = {

@@ -1,4 +1,4 @@
-import type { EraEvent, EraFigure } from '@/lib/eras/types';
+import type { EraEvent, EraFigure, EraLine, EraLink } from '@/lib/eras/types';
 
 export const dienBienPhu1954: EraEvent = {
   id: "dien_bien_phu_1954",
@@ -1047,3 +1047,258 @@ export const babrakKarmal: EraFigure = {
 
 export const SINCE_1945_FILL_EVENTS: EraEvent[] = [dienBienPhu1954, bayOfPigs1961, soweto1976, india1947, suez1956, berlinWall1961, prc1949, koreanWar1950, kuwait1990, israel1948, inchon1950, afghanistan1979];
 export const SINCE_1945_FILL_FIGURES: EraFigure[] = [hoChiMinh, fidelCastro, dwightDEisenhower, hectorPieterson, hastingsNdlovu, samNzima, tsietsiMashinini, jawaharlalNehru, mahatmaGandhi, gamalAbdelNasser, walterUlbricht, janosKadar, leonidBrezhnev, vladimirPutin, margaretThatcher, leopoldoGaltieri, jeremyMoore, ianMckay, maoZedong, harrySTruman, saddamHussein, davidBenGurion, douglasMacarthur, babrakKarmal];
+
+function placePoint(
+  id: string,
+  name: string,
+  eventId: string,
+  on: string,
+  mover: string,
+  summary: string,
+  lat: number,
+  lng: number,
+  sources: EraLine['sources']
+): { line: EraLine; link: EraLink } {
+  return {
+    line: {
+      id,
+      name,
+      from: on,
+      to: on,
+      domain: 'land',
+      mover,
+      summary,
+      waypoints: [{ name, lat, lng }],
+      sources,
+    },
+    link: { lineId: id, eventId, at: 0 },
+  };
+}
+
+const placed = [
+  placePoint(
+    'prague_1968_place',
+    'Prague',
+    'czechoslovakia_1968',
+    '1968-08-20',
+    'Warsaw Pact',
+    'On the night of 20 August 1968 Warsaw Pact armies entered Czechoslovakia, and both accounts place troops in Prague.',
+    50.0874654,
+    14.4212535,
+    [
+      { url: 'https://www.history.com/this-day-in-history/august-20/soviets-invade-czechoslovakia', publisher: 'History.com' },
+      { url: 'https://en.wikipedia.org/wiki/Warsaw_Pact_invasion_of_Czechoslovakia', publisher: 'Wikipedia' },
+    ]
+  ),
+  placePoint(
+    'panmunjom_1953_place',
+    'Panmunjom',
+    'korean_armistice_1953',
+    '1953-07-27',
+    'United Nations Command',
+    'On 27 July 1953 the Korean armistice was signed at Panmunjom.',
+    37.955869,
+    126.6770072,
+    [
+      { url: 'https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state', publisher: 'National Archives' },
+      { url: 'https://history.state.gov/historicaldocuments/frus1952-54v15p2/d723', publisher: 'Office of the Historian' },
+    ]
+  ),
+  placePoint(
+    'sharpeville_1960_place',
+    'Sharpeville',
+    'sharpeville_1960',
+    '1960-03-21',
+    'South Africa',
+    'On 21 March 1960 unarmed protesters were shot dead at Sharpeville.',
+    -26.685,
+    27.8758333,
+    [
+      { url: 'https://sahistory.org.za/article/sharpeville-massacre-21-march-1960', publisher: 'South African History Online' },
+      { url: 'https://www.nelsonmandela.org/on-this-day/entry/69-unarmed-protesters-shot-dead-in-anti-pass-demonstration-at-sharpeville', publisher: 'Nelson Mandela Foundation' },
+    ]
+  ),
+  placePoint(
+    'cuba_1962_place',
+    'Cuba',
+    'cuba_quarantine_1962',
+    '1962-10-22',
+    'United States',
+    'On 22 October 1962 the United States ordered a naval quarantine of Cuba.',
+    23.0131338,
+    -80.8328748,
+    [
+      { url: 'https://www.history.com/this-day-in-history/october-22/cuban-missile-crisis', publisher: 'History.com' },
+      { url: 'https://history.state.gov/milestones/1961-1968/cuban-missile-crisis', publisher: 'Office of the Historian' },
+    ]
+  ),
+  placePoint(
+    'bay_of_pigs_1961_place',
+    'Bay of Pigs',
+    'bay_of_pigs_1961',
+    '1961-04-17',
+    'Cuba',
+    'On 17 April 1961 exiles landed at the Bay of Pigs.',
+    22.1856421,
+    -81.1693885,
+    [
+      { url: 'https://www.history.com/this-day-in-history/april-17/the-bay-of-pigs-invasion-begins', publisher: 'History.com' },
+      { url: 'https://history.state.gov/milestones/1961-1968/bay-of-pigs', publisher: 'Office of the Historian' },
+    ]
+  ),
+  placePoint(
+    'soweto_1976_place',
+    'Soweto',
+    'soweto_1976',
+    '1976-06-16',
+    'South Africa',
+    'On 16 June 1976 students marched in Soweto.',
+    -26.2227778,
+    27.89,
+    [
+      { url: 'https://sahistory.org.za/article/june-16-soweto-youth-uprising', publisher: 'South African History Online' },
+      { url: 'https://en.wikipedia.org/wiki/Soweto_uprising', publisher: 'Wikipedia' },
+    ]
+  ),
+  placePoint(
+    'india_1947_place',
+    'India',
+    'india_1947',
+    '1947-08-15',
+    'India',
+    'On 15 August 1947 India became independent.',
+    22.3511148,
+    78.6677428,
+    [
+      { url: 'https://www.history.com/articles/jawaharlal-nehru', publisher: 'History.com' },
+      { url: 'https://www.bbc.com/history/historic_figures/nehru_jawaharlal.shtml', publisher: 'BBC' },
+    ]
+  ),
+  placePoint(
+    'berlin_1961_place',
+    'Berlin',
+    'berlin_wall_1961',
+    '1961-08-13',
+    'East Germany',
+    'On 13 August 1961 the Berlin Wall went up and divided the city.',
+    52.5173885,
+    13.3951309,
+    [
+      { url: 'https://www.history.com/articles/berlin-wall-construction', publisher: 'History.com' },
+      { url: 'https://history.state.gov/milestones/1953-1960/berlin-crises', publisher: 'Office of the Historian' },
+    ]
+  ),
+  placePoint(
+    'china_1949_place',
+    'China',
+    'prc_1949',
+    '1949-10-01',
+    'China',
+    'On 1 October 1949 Mao Zedong proclaimed the People’s Republic of China.',
+    34.5412252,
+    108.9237067,
+    [
+      { url: 'https://www.history.com/this-day-in-history/october-1/mao-zedong-proclaims-peoples-republic-of-china', publisher: 'History.com' },
+      { url: 'https://history.state.gov/milestones/1945-1952/chinese-rev', publisher: 'Office of the Historian' },
+    ]
+  ),
+  placePoint(
+    'seoul_1950_place',
+    'Seoul',
+    'korean_war_1950',
+    '1950-06-25',
+    'North Korea',
+    'On 25 June 1950 North Korea invaded South Korea, and both accounts name Seoul.',
+    37.5666791,
+    126.9782914,
+    [
+      { url: 'https://www.history.com/this-day-in-history/june-25/korean-war-begins', publisher: 'History.com' },
+      { url: 'https://en.wikipedia.org/wiki/Korean_War', publisher: 'Wikipedia' },
+    ]
+  ),
+  placePoint(
+    'kuwait_city_1990_place',
+    'Kuwait City',
+    'kuwait_1990',
+    '1990-08-02',
+    'Iraq',
+    'On 2 August 1990 Iraqi forces invaded Kuwait, and both accounts name Kuwait City.',
+    29.3796532,
+    47.9734174,
+    [
+      { url: 'https://www.history.com/this-day-in-history/august-2/iraq-invades-kuwait', publisher: 'History.com' },
+      { url: 'https://history.state.gov/milestones/1989-1992/gulf-war', publisher: 'Office of the Historian' },
+    ]
+  ),
+  placePoint(
+    'dien_bien_phu_1954_place',
+    'Dien Bien Phu',
+    'dien_bien_phu_1954',
+    '1954-05-07',
+    'Vietnam',
+    'On 7 May 1954 the Viet Minh defeated the French at Dien Bien Phu, and the siege ended.',
+    21.3923593,
+    103.0159895,
+    dienBienPhu1954.sources
+  ),
+  placePoint(
+    'suez_canal_1956_place',
+    'Suez Canal',
+    'suez_1956',
+    '1956-07-26',
+    'Egypt',
+    'On 26 July 1956 Gamal Abdel Nasser nationalised the Suez Canal.',
+    30.6052767,
+    32.3331003,
+    suez1956.sources
+  ),
+  placePoint(
+    'israel_1948_place',
+    'Israel',
+    'israel_1948',
+    '1948-05-14',
+    'Israel',
+    'On 14 May 1948 David Ben-Gurion proclaimed the State of Israel.',
+    30.8124247,
+    34.8594762,
+    israel1948.sources
+  ),
+  placePoint(
+    'afghanistan_1979_place',
+    'Afghanistan',
+    'afghanistan_1979',
+    '1979-12-24',
+    'Soviet Union',
+    'On 24 December 1979 the Soviet Union invaded Afghanistan.',
+    33.7680065,
+    66.2385139,
+    afghanistan1979.sources
+  ),
+  placePoint(
+    'incheon_1950_place',
+    'Incheon',
+    'inchon_1950',
+    '1950-09-15',
+    'United States',
+    'On 15 September 1950 forces landed at Inchon, also called Incheon.',
+    37.456,
+    126.7052,
+    [
+      { url: 'https://www.history.com/this-day-in-history/september-15/u-s-forces-land-at-inchon', publisher: 'History.com' },
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Inchon', publisher: 'Wikipedia' },
+    ]
+  ),
+];
+
+export const SINCE_1945_PLACE_LINES: EraLine[] = placed.map((item) => item.line);
+export const SINCE_1945_PLACE_LINKS: EraLink[] = placed.map((item) => item.link);
+
+export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
+  const wanted = new Set(eventIds);
+  const links = SINCE_1945_PLACE_LINKS.filter((link) => wanted.has(link.eventId));
+  const lineIds = new Set(links.map((link) => link.lineId));
+  return {
+    lines: SINCE_1945_PLACE_LINES.filter((line) => lineIds.has(line.id)),
+    links,
+  };
+}

@@ -1,4 +1,5 @@
 import type { EraEvent, EraFigure, EraLine, EraLink } from '@/lib/eras/types';
+import { lepanto1571 } from '@/lib/eras/sourced-batch-3';
 
 export const sekigahara1600: EraEvent = {
   "id": "sekigahara_1600",
@@ -1421,6 +1422,253 @@ export const aschaffenburgHanauLinks: EraLink[] = [
   }
 ];
 
+export const oliverCromwell: EraFigure = {
+  "id": "oliver_cromwell",
+  "name": "Oliver Cromwell",
+  "role": "commander",
+  "country": "England",
+  "allegiance": "Parliament",
+  "note": "One account says he commanded the New Model Army with Sir Thomas Fairfax. The other calls him Fairfax’s deputy and the commander of the Parliamentary right wing. Both place him at Naseby on 14 June 1645.",
+  "bio": {
+    "primary": "Oliver Cromwell served with Sir Thomas Fairfax in the New Model Army that destroyed the royalist army at Naseby on 14 June 1645.",
+    "secondary": "Oliver Cromwell was a Parliamentary commander at Naseby in the English Civil War. On 14 June 1645 the New Model Army destroyed King Charles I’s royalist army in Northamptonshire. One account says Fairfax and Cromwell commanded that army together. The other calls Cromwell Fairfax’s deputy and gives him the Parliamentary right wing. The life they share is his place in that army at Naseby on the day the royalists were destroyed.",
+    "university": "Cromwell stands on the Parliamentary side of this Northamptonshire fight, inside the army Fairfax brought north from a siege. On the June day in 1645 that host broke the king’s force. One page sets him beside Fairfax over the whole army. The other ranks him as deputy and posts him on the right of the line. The rank is not stable, so it is not the life. What both pages give him is a command in the army that destroyed the royalists at Naseby on 14 June 1645, during the English Civil War."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Naseby",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.britishbattles.com/english-civil-war/battle-of-naseby/",
+      "publisher": "British Battles"
+    }
+  ]
+};
+
+export const princeEugene: EraFigure = {
+  "id": "prince_eugene",
+  "name": "Prince Eugene of Savoy",
+  "role": "commander",
+  "country": "Austria",
+  "allegiance": "Imperial",
+  "note": "One account says he arrived with reinforcements and met the French by the Danube. The other says Marlborough joined him by a night march, and that together they commanded 56,000 soldiers. Both place him with the allies at Blenheim in August 1704. The day is printed as 13 August in these two accounts and as 2 August in another, so the life keeps the month.",
+  "bio": {
+    "primary": "Prince Eugene of Savoy led Imperial troops beside the Duke of Marlborough at Blenheim in August 1704, and the allies defeated the French.",
+    "secondary": "Prince Eugene of Savoy commanded an Imperial army in the War of the Spanish Succession. He joined the Duke of Marlborough against the French at Blenheim in August 1704, and the allies won. One account says he came up with reinforcements and that the armies met by the Danube. The other says Marlborough made a night march to reach him, and prints a combined allied strength. The life they share is his command beside Marlborough at that victory.",
+    "university": "Eugene is the Imperial prince these narratives set beside Marlborough on the Danube in 1704. One has him arrive with fresh troops as the French were being strengthened, and then stand in the fight around the village. The other has Marlborough march through the night to meet an Imperial army already under Eugene, and then has the two men direct the allied host together. A printed head-count belongs to that second page alone. The calendar day is not the same in every account of the battle, so this life keeps August 1704. What both pages support is his command of Imperial troops in the allied victory at Blenheim."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Blenheim",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.nam.ac.uk/explore/battle-blenheim",
+      "publisher": "National Army Museum"
+    }
+  ]
+};
+
+export const aliPasha: EraFigure = {
+  "id": "ali_pasha",
+  "name": "Ali Pasha",
+  "role": "commander",
+  "country": "Ottoman Empire",
+  "allegiance": "Ottoman Empire",
+  "note": "One account calls him the Ottoman admiral, places his flagship in the centre, and says he was killed. The other says he led the Ottoman fleet and that the Christian side won. His death is not in both, so it stays here.",
+  "bio": {
+    "primary": "Ali Pasha led the Ottoman fleet at Lepanto on 7 October 1571, and John of Austria’s Christian fleet defeated it.",
+    "secondary": "Ali Pasha was the Ottoman admiral at Lepanto. On 7 October 1571 his fleet met the Christian fleet commanded by John of Austria, and the Christian side won. One account puts his flagship in the centre and says he was killed when it was taken. The other names him as the leader of the Ottoman fleet and records the Christian victory without that death. The life they share is his command of the Ottoman fleet on the day it was defeated.",
+    "university": "The admiral of the Ottoman galleys, in both tellings, is Ali Pasha, facing John of Austria on 7 October 1571. The allies carried the day. A longer telling puts his own hull in the middle of the line, names it the Sultana, and ends with his death and a lost banner. The shorter telling records only that he directed the Ottoman ships and that the allies won, with no death and no hull-name. Death, banner, and the Sultana therefore stay out. What the two tellings keep is his direction of those ships, and the allies’ win over them."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.britannica.com/event/Battle-of-Lepanto",
+      "publisher": "Britannica"
+    }
+  ]
+};
+
+export const culloden1746Place: EraLine = {
+  "id": "culloden_1746_place",
+  "name": "Culloden",
+  "from": "1746-04-16",
+  "to": "1746-04-16",
+  "domain": "land",
+  "mover": "Britain",
+  "summary": "On 16 April 1746 the Duke of Cumberland defeated Prince Charles Edward Stuart’s Jacobite army at Culloden in the Highlands.",
+  "waypoints": [
+    {
+      "name": "Culloden",
+      "lat": 57.4891455,
+      "lng": -4.1348941
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.nam.ac.uk/explore/battle-culloden",
+      "publisher": "National Army Museum"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Culloden",
+      "publisher": "Wikipedia"
+    }
+  ]
+};
+
+export const culloden1746Links: EraLink[] = [
+  {
+    "lineId": "culloden_1746_place",
+    "eventId": "culloden_1746",
+    "at": 0
+  }
+];
+
+export const gravelines1588Place: EraLine = {
+  "id": "gravelines_1588_place",
+  "name": "Gravelines",
+  "from": "1588",
+  "to": "1588",
+  "domain": "sea",
+  "mover": "Spain",
+  "summary": "In 1588 the Spanish Armada, which had sailed from Lisbon in May, was fought off Gravelines.",
+  "waypoints": [
+    {
+      "name": "Gravelines",
+      "lat": 50.9870697,
+      "lng": 2.1273118
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.history.com/articles/spanish-armada",
+      "publisher": "History.com"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Spanish_Armada",
+      "publisher": "Wikipedia"
+    }
+  ]
+};
+
+export const gravelines1588Links: EraLink[] = [
+  {
+    "lineId": "gravelines_1588_place",
+    "eventId": "spanish_armada_1588",
+    "at": 0
+  }
+];
+
+export const vienna1683Place: EraLine = {
+  "id": "vienna_1683_place",
+  "name": "Vienna",
+  "from": "1683-09-12",
+  "to": "1683-09-12",
+  "domain": "land",
+  "mover": "Poland",
+  "summary": "On 12 September 1683 Sobieski’s army defeated the Ottomans before Vienna.",
+  "waypoints": [
+    {
+      "name": "Vienna",
+      "lat": 48.2083537,
+      "lng": 16.3725042
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.historytoday.com/walter-leitsch/1683-siege-vienna",
+      "publisher": "History Today"
+    }
+  ]
+};
+
+export const vienna1683Links: EraLink[] = [
+  {
+    "lineId": "vienna_1683_place",
+    "eventId": "vienna_1683",
+    "at": 0
+  }
+];
+
+export const ksarElKebir1578Place: EraLine = {
+  "id": "ksar_el_kebir_1578_place",
+  "name": "Ksar el Kebir",
+  "from": "1578",
+  "to": "1578",
+  "domain": "land",
+  "mover": "Portugal",
+  "summary": "In 1578 the battle of the Three Kings was fought at Ksar el Kebir.",
+  "waypoints": [
+    {
+      "name": "Ksar el Kebir",
+      "lat": 34.9990773,
+      "lng": -5.8998397
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Alc%C3%A1cer_Quibir",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Portuguese_Empire",
+      "publisher": "New World Encyclopedia"
+    }
+  ]
+};
+
+export const ksarElKebir1578Links: EraLink[] = [
+  {
+    "lineId": "ksar_el_kebir_1578_place",
+    "eventId": "three_kings_1578",
+    "at": 0
+  }
+];
+
+export const rocroi1643Place: EraLine = {
+  "id": "rocroi_1643_place",
+  "name": "Rocroi",
+  "from": "1643",
+  "to": "1643",
+  "domain": "land",
+  "mover": "France",
+  "summary": "In 1643 the Great Condé defeated the Spanish army at Rocroi.",
+  "waypoints": [
+    {
+      "name": "Rocroi",
+      "lat": 49.925032,
+      "lng": 4.5204519
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Rocroi",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Thirty_Years%27_War",
+      "publisher": "New World Encyclopedia"
+    }
+  ]
+};
+
+export const rocroi1643Links: EraLink[] = [
+  {
+    "lineId": "rocroi_1643_place",
+    "eventId": "rocroi_1643",
+    "at": 0
+  }
+];
+
 export const diu1509Place: EraLine = {
   "id": "diu_1509_place",
   "name": "Diu",
@@ -1429,12 +1677,102 @@ export const diu1509Place: EraLine = {
   "domain": "sea",
   "mover": "Portugal",
   "summary": "In February 1509 Francisco de Almeida’s Portuguese fleet defeated a coalition off the Indian town of Diu.",
-  "waypoints": [{ "name": "Diu", "lat": 20.7137783, "lng": 70.9853635 }],
+  "waypoints": [
+    {
+      "name": "Diu",
+      "lat": 20.7137783,
+      "lng": 70.9853635
+    }
+  ],
   "sources": diu1509.sources
 };
 
 export const diu1509Links: EraLink[] = [
-  { "lineId": "diu_1509_place", "eventId": "diu_1509", "at": 0 }
+  {
+    "lineId": "diu_1509_place",
+    "eventId": "diu_1509",
+    "at": 0
+  }
+];
+
+export const myeongnyang1597Place: EraLine = {
+  id: "myeongnyang_1597_place",
+  name: "Myeongnyang",
+  from: "1597-10",
+  to: "1597-10",
+  domain: "sea",
+  mover: "Joseon",
+  summary: "In October 1597 Yi Sun-sin defeated a much larger Japanese fleet at the Myeongnyang Strait with 13 ships.",
+  waypoints: [{ name: "Myeongnyang", lat: 34.5706394, lng: 126.3074853 }],
+  sources: myeongnyang1597.sources,
+};
+
+export const myeongnyang1597Links: EraLink[] = [
+  { lineId: "myeongnyang_1597_place", eventId: "myeongnyang_1597", at: 0 },
+];
+
+export const tondibi1591Place: EraLine = {
+  id: "tondibi_1591_place",
+  name: "Tondibi",
+  from: "1591",
+  to: "1591",
+  domain: "land",
+  mover: "Morocco",
+  summary: "In 1591 Judar’s army defeated Askia Ishaq II at Tondibi.",
+  waypoints: [{ name: "Tondibi", lat: 16.6563239, lng: -0.2202997 }],
+  sources: tondibi1591.sources,
+};
+
+export const tondibi1591Links: EraLink[] = [
+  { lineId: "tondibi_1591_place", eventId: "tondibi_1591", at: 0 },
+];
+
+export const nagashino1575Place: EraLine = {
+  id: "nagashino_1575_place",
+  name: "Nagashino",
+  from: "1575-06-28",
+  to: "1575-06-28",
+  domain: "land",
+  mover: "Japan",
+  summary: "On 28 June 1575 an allied army defeated the Takeda force at Nagashino.",
+  waypoints: [{ name: "Nagashino", lat: 34.9325634, lng: 137.5761886 }],
+  sources: nagashino1575.sources,
+};
+
+export const nagashino1575Links: EraLink[] = [
+  { lineId: "nagashino_1575_place", eventId: "nagashino_1575", at: 0 },
+];
+
+export const mohacs1526Place: EraLine = {
+  id: "mohacs_1526_place",
+  name: "Mohács",
+  from: "1526-08-29",
+  to: "1526-08-29",
+  domain: "land",
+  mover: "Ottoman Empire",
+  summary: "On 29 August 1526 Suleiman’s army defeated Louis and the Hungarian force at Mohács.",
+  waypoints: [{ name: "Mohács", lat: 45.9933836, lng: 18.6821079 }],
+  sources: mohacs1526.sources,
+};
+
+export const mohacs1526Links: EraLink[] = [
+  { lineId: "mohacs_1526_place", eventId: "mohacs_1526", at: 0 },
+];
+
+export const santaFe1680Place: EraLine = {
+  id: "santa_fe_1680_place",
+  name: "Santa Fe",
+  from: "1680-08-10",
+  to: "1680-08-21",
+  domain: "land",
+  mover: "Pueblo",
+  summary: "On 10 August 1680 the Pueblo Revolt began, and by 21 August the Spanish no longer held Santa Fe.",
+  waypoints: [{ name: "Santa Fe", lat: 35.6876096, lng: -105.938456 }],
+  sources: puebloRevolt1680.sources,
+};
+
+export const santaFe1680Links: EraLink[] = [
+  { lineId: "santa_fe_1680_place", eventId: "pueblo_revolt_1680", at: 0 },
 ];
 
 export const panipat1526Place: EraLine = {
@@ -1445,12 +1783,22 @@ export const panipat1526Place: EraLine = {
   "domain": "land",
   "mover": "Mughals",
   "summary": "On 21 April 1526 Babur defeated and killed Ibrahim at the First Battle of Panipat.",
-  "waypoints": [{ "name": "Panipat", "lat": 29.391272, "lng": 76.9771681 }],
+  "waypoints": [
+    {
+      "name": "Panipat",
+      "lat": 29.391272,
+      "lng": 76.9771681
+    }
+  ],
   "sources": panipat1526.sources
 };
 
 export const panipat1526Links: EraLink[] = [
-  { "lineId": "panipat_1526_place", "eventId": "panipat_1526", "at": 0 }
+  {
+    "lineId": "panipat_1526_place",
+    "eventId": "panipat_1526",
+    "at": 0
+  }
 ];
 
 export const sekigahara1600Place: EraLine = {
@@ -1461,12 +1809,22 @@ export const sekigahara1600Place: EraLine = {
   "domain": "land",
   "mover": "Japan",
   "summary": "On 21 October 1600 Tokugawa Ieyasu’s army defeated Mitsunari’s coalition at Sekigahara.",
-  "waypoints": [{ "name": "Sekigahara", "lat": 35.3624035, "lng": 136.4680349 }],
+  "waypoints": [
+    {
+      "name": "Sekigahara",
+      "lat": 35.3624035,
+      "lng": 136.4680349
+    }
+  ],
   "sources": sekigahara1600.sources
 };
 
 export const sekigahara1600Links: EraLink[] = [
-  { "lineId": "sekigahara_1600_place", "eventId": "sekigahara_1600", "at": 0 }
+  {
+    "lineId": "sekigahara_1600_place",
+    "eventId": "sekigahara_1600",
+    "at": 0
+  }
 ];
 
 export const poltava1709Place: EraLine = {
@@ -1477,10 +1835,72 @@ export const poltava1709Place: EraLine = {
   "domain": "land",
   "mover": "Russia",
   "summary": "In 1709 the Swedish army was defeated at Poltava, and Charles XII’s campaign came to an end.",
-  "waypoints": [{ "name": "Poltava", "lat": 49.5897423, "lng": 34.5507948 }],
+  "waypoints": [
+    {
+      "name": "Poltava",
+      "lat": 49.5897423,
+      "lng": 34.5507948
+    }
+  ],
   "sources": poltava1709.sources
 };
 
 export const poltava1709Links: EraLink[] = [
-  { "lineId": "poltava_1709_place", "eventId": "poltava_1709", "at": 0 }
+  {
+    "lineId": "poltava_1709_place",
+    "eventId": "poltava_1709",
+    "at": 0
+  }
+];
+
+export const lepanto1571Place: EraLine = {
+  "id": "lepanto_1571_place",
+  "name": "Lepanto",
+  "from": "1571-10-07",
+  "to": "1571-10-07",
+  "domain": "sea",
+  "mover": "Holy League",
+  "summary": "On 7 October 1571 a Christian fleet commanded by John of Austria defeated the Ottoman fleet off Lepanto.",
+  "waypoints": [
+    {
+      "name": "Lepanto",
+      "lat": 38.3926119,
+      "lng": 21.8287498
+    }
+  ],
+  "sources": lepanto1571.sources
+};
+
+export const lepanto1571Links: EraLink[] = [
+  {
+    "lineId": "lepanto_1571_place",
+    "eventId": "lepanto_1571",
+    "at": 0
+  }
+];
+
+export const boyne1690Place: EraLine = {
+  "id": "boyne_1690_place",
+  "name": "Oldbridge",
+  "from": "1690-07-01",
+  "to": "1690-07-01",
+  "domain": "land",
+  "mover": "England",
+  "summary": "On 1 July 1690 the armies of William III and James II fought at Oldbridge on the Boyne.",
+  "waypoints": [
+    {
+      "name": "Oldbridge",
+      "lat": 53.7155670,
+      "lng": -6.4084653
+    }
+  ],
+  "sources": boyne1690.sources
+};
+
+export const boyne1690Links: EraLink[] = [
+  {
+    "lineId": "boyne_1690_place",
+    "eventId": "boyne_1690",
+    "at": 0
+  }
 ];

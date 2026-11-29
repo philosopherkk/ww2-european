@@ -43,7 +43,7 @@ import {
   guthrum,
   lindisfarne793,
 } from '@/lib/eras/sourced-batch';
-import type { EraEpisode, EraEvent, EraPeriod } from '@/lib/eras/types';
+import type { EraEpisode, EraEvent, EraLine, EraLink, EraPeriod } from '@/lib/eras/types';
 
 const tours: EraEvent = {
   id: 'battle_of_tours',
@@ -87,14 +87,114 @@ const tours: EraEvent = {
   ],
 };
 
+const toursPoitiers732: EraLine = {
+  id: 'tours_poitiers_732',
+  name: 'Tours and Poitiers',
+  from: '0732-10',
+  to: '0732-10',
+  domain: 'land',
+  mover: 'Franks',
+  summary: 'In October 732 Charles Martel’s army defeated the Umayyad force between Tours and Poitiers.',
+  waypoints: [
+    { name: 'Tours', lat: 47.3900474, lng: 0.6889268 },
+    { name: 'Poitiers', lat: 46.5802596, lng: 0.340196 },
+  ],
+  sources: tours.sources,
+};
+
+const toursPoitiers732Links: EraLink[] = [
+  { lineId: 'tours_poitiers_732', eventId: 'battle_of_tours', at: 0 },
+  { lineId: 'tours_poitiers_732', eventId: 'battle_of_tours', at: 1 },
+];
+
+const lindisfarne793Place: EraLine = {
+  id: 'lindisfarne_793_place',
+  name: 'Lindisfarne',
+  from: '0793-06',
+  to: '0793-06',
+  domain: 'land',
+  mover: 'Vikings',
+  summary: 'In June 793 Viking raiders came ashore at the abbey of Lindisfarne and attacked it.',
+  waypoints: [{ name: 'Lindisfarne', lat: 55.6785261, lng: -1.7936781 }],
+  sources: lindisfarne793.sources,
+};
+
+const charlemagneRome800: EraLine = {
+  id: 'charlemagne_rome_800',
+  name: 'Rome',
+  from: '0800',
+  to: '0800',
+  domain: 'land',
+  mover: 'Franks',
+  summary: 'In 800 Charlemagne was crowned emperor of the Romans in Rome.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: charlemagneEmperor800.sources,
+};
+
+const edington878Place: EraLine = {
+  id: 'edington_878_place',
+  name: 'Edington',
+  from: '0878',
+  to: '0878',
+  domain: 'land',
+  mover: 'Wessex',
+  summary: 'In 878 Alfred defeated Guthrum’s army at Edington in Wiltshire.',
+  waypoints: [{ name: 'Edington', lat: 51.2780799, lng: -2.1046764 }],
+  sources: edington878.sources,
+};
+
 const episode: EraEpisode = {
   id: 'tours-732',
   title: 'Tours to Edington',
   monthLabel: 'October 732 – 878',
   events: [tours, lindisfarne793, charlemagneEmperor800, edington878],
-  lines: [],
+  lines: [toursPoitiers732, lindisfarne793Place, charlemagneRome800, edington878Place],
   figures: [...EARLY_MEDIEVAL_FIGURES, alfredOfWessex, guthrum, charlemagne, odoTheGreat],
-  links: [],
+  links: [
+    ...toursPoitiers732Links,
+    { lineId: 'lindisfarne_793_place', eventId: 'lindisfarne_793', at: 0 },
+    { lineId: 'charlemagne_rome_800', eventId: 'charlemagne_emperor_800', at: 0 },
+    { lineId: 'edington_878_place', eventId: 'edington_878', at: 0 },
+  ],
+};
+
+const lechfeld955: EraLine = {
+  id: 'lechfeld_955',
+  name: 'Lechfeld',
+  from: '0955-08',
+  to: '0955-08',
+  domain: 'land',
+  mover: 'Germany',
+  summary: 'In August 955 King Otto I defeated the Magyars on the Lechfeld.',
+  waypoints: [{ name: 'Lechfeld', lat: 48.1643014, lng: 10.8229467 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lechfeld', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/articles/forgotten-military-leaders', publisher: 'History.com' },
+  ],
+};
+
+const constantinople717Place: EraLine = {
+  id: 'constantinople_717_place',
+  name: 'Constantinople',
+  from: '0717',
+  to: '0717',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  summary: 'In 717 an Arab army besieged Constantinople and failed to take the city.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: arabSiege717.sources,
+};
+
+const talas751Place: EraLine = {
+  id: 'talas_751_place',
+  name: 'Taraz',
+  from: '0751-07',
+  to: '0751-07',
+  domain: 'land',
+  mover: 'Abbasid Caliphate',
+  summary: 'In July 751 an Abbasid army defeated a Tang force near Taraz on the Talas.',
+  waypoints: [{ name: 'Taraz', lat: 42.8778381, lng: 71.3519903 }],
+  sources: battleOfTalas.sources,
 };
 
 const wider: EraEpisode = {
@@ -102,9 +202,25 @@ const wider: EraEpisode = {
   title: 'Constantinople, Talas, and Lechfeld',
   monthLabel: '717 – August 955',
   events: [arabSiege717, battleOfTalas, battleOfLechfeld],
-  lines: [],
+  lines: [lechfeld955, constantinople717Place, talas751Place],
   figures: [leoIii, gaoXianzhi, ziyadIbnSalih, ottoI],
-  links: [],
+  links: [
+    { lineId: 'lechfeld_955', eventId: 'battle_of_lechfeld_955', at: 0 },
+    { lineId: 'constantinople_717_place', eventId: 'arab_siege_constantinople_717', at: 0 },
+    { lineId: 'talas_751_place', eventId: 'battle_of_talas_751', at: 0 },
+  ],
+};
+
+const yarmouk636Place: EraLine = {
+  id: 'yarmouk_636_place',
+  name: 'Yarmouk',
+  from: '0636-08-15',
+  to: '0636-08-15',
+  domain: 'land',
+  mover: 'Arabs',
+  summary: 'On 15 August 636 an Arab army defeated the Byzantines by the Yarmouk, where Syria and Jordan meet.',
+  waypoints: [{ name: 'Yarmouk', lat: 32.7184645, lng: 35.8871734 }],
+  sources: battleOfYarmouk.sources,
 };
 
 const roundTwo: EraEpisode = {
@@ -112,9 +228,39 @@ const roundTwo: EraEpisode = {
   title: 'Yarmouk, Brunanburh, and Bạch Đằng',
   monthLabel: '15 August 636 – 938',
   events: [battleOfYarmouk, battleOfBrunanburh, battleOfBachDang],
-  lines: [],
+  lines: [yarmouk636Place],
   figures: [khalidIbnAlWalid, heraclius, athelstan, edmund, constantineIi, owainOfStrathclyde, olafOfDublin, ngoQuyen],
-  links: [],
+  links: [{ lineId: 'yarmouk_636_place', eventId: 'battle_of_yarmouk_636', at: 0 }],
+};
+
+const andernach876: EraLine = {
+  id: 'andernach_876',
+  name: 'Andernach',
+  from: '0876-10-08',
+  to: '0876-10-08',
+  domain: 'land',
+  mover: 'Franks',
+  summary: 'On 8 October 876 Louis the Younger defeated his uncle Charles the Bald at Andernach.',
+  waypoints: [{ name: 'Andernach', lat: 50.4391924, lng: 7.4023145 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Andernach_(876)', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+const fontenoy841Place: EraLine = {
+  id: 'fontenoy_841_place',
+  name: 'Fontenoy-en-Puisaye',
+  from: '0841',
+  to: '0841',
+  domain: 'land',
+  mover: 'Franks',
+  summary: 'In 841 Charles the Bald and Louis the German defeated Lothair at Fontenoy-en-Puisaye.',
+  waypoints: [{ name: 'Fontenoy-en-Puisaye', lat: 47.6483800, lng: 3.3063600 }],
+  sources: battleOfFontenoy.sources,
 };
 
 const roundThree: EraEpisode = {
@@ -122,9 +268,30 @@ const roundThree: EraEpisode = {
   title: 'Guadalete, Fontenoy, and Andernach',
   monthLabel: 'July 711 – 8 October 876',
   events: [battleOfGuadalete, battleOfFontenoy, battleOfAndernach],
-  lines: [],
+  lines: [andernach876, fontenoy841Place],
   figures: [tariqIbnZiyad, roderic, lothairI, charlesTheBald, louisTheGerman, louisTheYounger],
-  links: [],
+  links: [
+    { lineId: 'andernach_876', eventId: 'battle_of_andernach_876', at: 0 },
+    { lineId: 'fontenoy_841_place', eventId: 'battle_of_fontenoy_841', at: 0 },
+  ],
+};
+
+const tertry687: EraLine = {
+  id: 'tertry_687',
+  name: 'Tertry',
+  from: '0687',
+  to: '0687',
+  domain: 'land',
+  mover: 'Franks',
+  summary: 'In 687 Pepin II defeated the Neustrians at Tertry, also spelled Tetry.',
+  waypoints: [{ name: 'Tertry', lat: 49.8618663, lng: 3.0692378 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Tertry', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
 };
 
 const roundFour: EraEpisode = {
@@ -132,9 +299,9 @@ const roundFour: EraEpisode = {
   title: 'Tertry, Hingston Down, and Riade',
   monthLabel: '687 – 933',
   events: [battleOfTertry, battleOfHingstonDown, battleOfRiade],
-  lines: [],
+  lines: [tertry687],
   figures: [pepinIi, ecgberht, henryTheFowler],
-  links: [],
+  links: [{ lineId: 'tertry_687', eventId: 'battle_of_tertry_687', at: 0 }],
 };
 
 export const EARLY_MEDIEVAL: EraPeriod = {

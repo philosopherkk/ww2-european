@@ -40,14 +40,18 @@ import {
   valerian,
   xieAn,
   xieXuan,
+  ANTIQUITY_BATTLE_LINES,
+  ANTIQUITY_BATTLE_LINKS,
   ANTIQUITY_FILL_PLACE_LINES,
   ANTIQUITY_FILL_PLACE_LINKS,
+  ANTIQUITY_WIDER_PLACE_LINES,
+  ANTIQUITY_WIDER_PLACE_LINKS,
+  ANTIQUITY_ROUND2_PLACE_LINES,
+  ANTIQUITY_ROUND2_PLACE_LINKS,
   ANTIQUITY_ROUND3_PLACE_LINES,
   ANTIQUITY_ROUND3_PLACE_LINKS,
   ANTIQUITY_ROUND4_LINES,
   ANTIQUITY_ROUND4_LINKS,
-  ANTIQUITY_WIDER_PLACE_LINES,
-  ANTIQUITY_WIDER_PLACE_LINKS,
 } from '@/lib/eras/fill-antiquity';
 import { ANTIQUITY_FIGURES } from '@/lib/eras/people';
 import { aetius, attila, catalaunianPlains451, jerusalem70, titus } from '@/lib/eras/sourced-batch-2';
@@ -124,9 +128,9 @@ const episode: EraEpisode = {
   title: 'Teutoburg Forest and Adrianople',
   monthLabel: 'Year 9 – 378',
   events: [teutoburg, adrianople],
-  lines: [],
+  lines: ANTIQUITY_BATTLE_LINES,
   figures: ANTIQUITY_FIGURES,
-  links: [],
+  links: ANTIQUITY_BATTLE_LINKS,
 };
 
 export const ANTIQUITY: EraPeriod = {
@@ -157,9 +161,9 @@ export const ANTIQUITY: EraPeriod = {
       title: 'Fei River, Strasbourg, the Frigidus, and Carthage',
       monthLabel: 'Year 238 – 394',
       events: [carthage238, strasbourg357, feiRiver383, frigidus394],
-      lines: [],
+      lines: ANTIQUITY_ROUND2_PLACE_LINES,
       figures: [gordianIi, capelianus, gordianI, julian, chnodomar, fuJian, xieAn, xieXuan, theodosiusI, eugenius, arbogast],
-      links: [],
+      links: ANTIQUITY_ROUND2_PLACE_LINKS,
     },
     {
       id: 'antiquity-round3',

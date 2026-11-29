@@ -84,6 +84,11 @@ const PLAIN_NAME: Record<EraPeriodId, string> = {
   'since-1945': 'Modern World',
 };
 
+/** Everyday name shown beside the scholarly period in the era menu. */
+export function eraPlainName(id: EraPeriodId): string {
+  return PLAIN_NAME[id];
+}
+
 export interface EraMenuLink {
   id: string;
   label: string;

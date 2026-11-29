@@ -178,6 +178,58 @@ function battlePoint(
   };
 }
 
+const manzikertPoint = battlePoint(
+  'manzikert_1071_place',
+  'Manzikert',
+  'manzikert_1071',
+  '1071-08-26',
+  'Seljuk Empire',
+  'On 26 August 1071 Alp Arslan’s Seljuks defeated Romanus at Manzikert, the town also called Malazgirt.',
+  39.1461406,
+  42.5409459,
+  'land',
+  manzikert1071.sources,
+);
+
+const tinchebrayPoint = battlePoint(
+  'tinchebray_1106_place',
+  'Tinchebray',
+  'tinchebray_1106',
+  '1106-09-28',
+  'England',
+  'On 28 September 1106 Henry I defeated Robert at Tinchebray in Normandy and took him prisoner.',
+  48.7636321,
+  -0.7329038,
+  'land',
+  tinchebray1106.sources,
+);
+
+const legnanoPoint = battlePoint(
+  'legnano_1176_place',
+  'Legnano',
+  'legnano_1176',
+  '1176-05-29',
+  'Lombard League',
+  'On 29 May 1176 the Lombard League defeated Frederick Barbarossa at Legnano.',
+  45.5946464,
+  8.9181625,
+  'land',
+  legnano1176.sources,
+);
+
+const bouvinesPoint = battlePoint(
+  'bouvines_1214_place',
+  'Bouvines',
+  'bouvines_1214',
+  '1214',
+  'France',
+  'In 1214 the French won the Battle of Bouvines.',
+  50.5794211,
+  3.1871973,
+  'land',
+  bouvines1214.sources,
+);
+
 const hattinPoint = battlePoint(
   'hattin_1187_place',
   'Hattin',
@@ -230,6 +282,71 @@ const beneventoPoint = battlePoint(
   benevento1266.sources,
 );
 
+const yamenPoint = battlePoint(
+  'yamen_1279_place',
+  'Yamen',
+  'yamen_1279',
+  '1279-03-19',
+  'Mongols',
+  'On 19 March 1279 a Mongol fleet defeated a Song fleet at Yamen.',
+  22.301708,
+  113.051007,
+  'sea',
+  yamen1279.sources,
+);
+
+const cowtonMoorPoint = battlePoint(
+  'cowton_moor_1138_place',
+  'Cowton Moor',
+  'standard_1138',
+  '1138-08-22',
+  'England',
+  'On 22 August 1138 an English force defeated David’s Scots at Cowton Moor.',
+  54.4426174,
+  -1.5352139,
+  'land',
+  standard1138.sources,
+);
+
+const arsufPoint = battlePoint(
+  'arsuf_1191_place',
+  'Arsuf',
+  'arsuf_1191',
+  '1191-09-07',
+  'England',
+  'On 7 September 1191 the crusader cavalry defeated Saladin’s army on the plain north of Arsuf.',
+  32.2141274,
+  34.8168147,
+  'land',
+  arsuf1191.sources,
+);
+
+const lasNavasPoint = battlePoint(
+  'las_navas_1212_place',
+  'Santa Elena',
+  'las_navas_1212',
+  '1212-07',
+  'Castile',
+  'In July 1212 Alfonso VIII’s coalition defeated the Almohad army at Las Navas de Tolosa, near Santa Elena.',
+  38.3402351,
+  -3.5395811,
+  'land',
+  lasNavas1212.sources,
+);
+
+const ainJalutPoint = battlePoint(
+  'ain_jalut_1260_place',
+  'Ein Harod',
+  'ain_jalut_1260',
+  '1260-09-03',
+  'Egypt',
+  'On 3 September 1260 the Mamluks defeated the Mongol army at Ain Jalut, the spring called Ma’ayan Harod.',
+  32.5495902,
+  35.3558955,
+  'land',
+  ainJalut1260.sources,
+);
+
 const episode: EraEpisode = {
   id: 'england-1066',
   title: 'Stamford Bridge and Hastings',
@@ -255,36 +372,36 @@ export const HIGH_MEDIEVAL: EraPeriod = {
       title: 'Battle of Manzikert',
       monthLabel: 'August 1071',
       events: [manzikert1071],
-      lines: [],
+      lines: [manzikertPoint.line],
       figures: [alpArslan, romanusIv],
-      links: [],
+      links: manzikertPoint.links,
     },
     {
       id: 'tinchebray-1106',
       title: 'Battle of Tinchebray',
       monthLabel: 'September 1106',
       events: [tinchebray1106],
-      lines: [],
+      lines: [tinchebrayPoint.line],
       figures: [henryIEngland, robertCurthose],
-      links: [],
+      links: tinchebrayPoint.links,
     },
     {
       id: 'standard-1138',
       title: 'Battle of the Standard',
       monthLabel: 'August 1138',
       events: [standard1138],
-      lines: [],
+      lines: [cowtonMoorPoint.line],
       figures: [davidIScotland, thurstanOfYork],
-      links: [],
+      links: cowtonMoorPoint.links,
     },
     {
       id: 'legnano-1176',
       title: 'Battle of Legnano',
       monthLabel: 'May 1176',
       events: [legnano1176],
-      lines: [],
+      lines: [legnanoPoint.line],
       figures: [frederickBarbarossa],
-      links: [],
+      links: legnanoPoint.links,
     },
     {
       id: 'hattin-1187',
@@ -300,36 +417,36 @@ export const HIGH_MEDIEVAL: EraPeriod = {
       title: 'Battle of Arsuf',
       monthLabel: 'September 1191',
       events: [arsuf1191],
-      lines: [],
+      lines: [arsufPoint.line],
       figures: [richardI],
-      links: [],
+      links: arsufPoint.links,
     },
     {
       id: 'las-navas-1212',
       title: 'Battle of Las Navas de Tolosa',
       monthLabel: 'July 1212',
       events: [lasNavas1212],
-      lines: [],
+      lines: [lasNavasPoint.line],
       figures: [alfonsoViii],
-      links: [],
+      links: lasNavasPoint.links,
     },
     {
       id: 'bouvines-1214',
       title: 'Battle of Bouvines',
       monthLabel: '1214',
       events: [bouvines],
-      lines: [],
+      lines: [bouvinesPoint.line],
       figures: [johnOfEngland, philipIiAugustus, ottoIv],
-      links: [],
+      links: bouvinesPoint.links,
     },
     {
       id: 'ain-jalut-1260',
       title: 'Battle of Ain Jalut',
       monthLabel: 'September 1260',
       events: [ainJalut1260],
-      lines: [],
+      lines: [ainJalutPoint.line],
       figures: [baybars, qutuz, kitbuqa, hulagu],
-      links: [],
+      links: ainJalutPoint.links,
     },
     {
       id: 'lewes-1264',
@@ -363,9 +480,9 @@ export const HIGH_MEDIEVAL: EraPeriod = {
       title: 'Battle of Yamen',
       monthLabel: 'March 1279',
       events: [yamen1279],
-      lines: [],
+      lines: [yamenPoint.line],
       figures: [kublaiKhan],
-      links: [],
+      links: yamenPoint.links,
     },
   ],
 };
