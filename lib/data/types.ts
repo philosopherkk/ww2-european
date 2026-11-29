@@ -81,6 +81,8 @@ export interface WW1Event {
   /** Short note on what the map does and does not show for this event. */
   mapNote?: string;
   levels: Record<Level, LevelText>;
+  /** Shorter retelling. Absent until a sourced story is compiled. */
+  story?: LevelText;
 }
 
 /* ------------------------------------------------------------------ *
@@ -103,6 +105,7 @@ export type Bloc =
   | 'occupied';
 
 export interface FigureBio {
+  story?: string;
   primary: string;
   secondary: string;
   university: string;

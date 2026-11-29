@@ -1,5 +1,5 @@
 import manifest from '@/public/data/borders/manifest.json';
-import type { Bloc, CampaignLine, Front, Kind, Level } from '@/lib/data';
+import type { Bloc, CampaignLine, Front, Kind } from '@/lib/data';
 
 /** The whole timeline runs from July 1914 to November 1918, month by month. */
 export const TIMELINE_START = { year: 1914, month: 7 };
@@ -281,26 +281,7 @@ export function lineClassMeta(cls: LineClass): { label: string; dash?: string } 
  * Reading levels, fronts and event kinds
  * ------------------------------------------------------------------ */
 
-export const LEVELS: { id: Level; label: string; short: string; hint: string }[] = [
-  {
-    id: 'primary',
-    label: 'Primary school',
-    short: 'Primary',
-    hint: 'Ages 7-11 · short sentences, no jargon',
-  },
-  {
-    id: 'secondary',
-    label: 'Secondary school',
-    short: 'Secondary',
-    hint: 'Ages 12-16 · names, dates and cause and effect',
-  },
-  {
-    id: 'university',
-    label: 'University',
-    short: 'University',
-    hint: 'Historiography, arguments over numbers, and sources',
-  },
-];
+export { LEVELS } from '@/lib/reading-level';
 
 /**
  * Who a person or a state stood with. The labels are deliberately plain: a
