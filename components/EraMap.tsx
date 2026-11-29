@@ -9,7 +9,7 @@ const LINE_COLOR = '#1e3a5f';
 const AMERICA_BOUNDS = REGION_BY_ID.america.bounds;
 const EUROPE_DEFAULT: [number, number] = [50, 10];
 
-export type EraMapExtent = 'auto' | 'america' | 'world';
+export type EraMapExtent = 'auto' | 'america' | 'asia' | 'africa' | 'oceania' | 'world';
 
 interface Placed {
   name: string;
@@ -37,11 +37,13 @@ function placedOn(line: EraLine, links: EraLink[]): Placed[] {
 
 function Frame({
   extent,
+  box,
   yearPoints,
   activePoints,
   allPoints,
 }: {
   extent: EraMapExtent;
+  box: [[number, number], [number, number]] | null;
   yearPoints: [number, number][];
   activePoints: [number, number][];
   allPoints: [number, number][];
@@ -50,26 +52,38 @@ function Frame({
   useEffect(() => {
     const frame = () => {
       map.invalidateSize();
-      if (extent === 'america') {
-        map.fitBounds(AMERICA_BOUNDS, { padding: [12, 12] });
-        return;
+      switch (extent) {
+        case 'america':
+          map.fitBounds(AMERICA_BOUNDS, { padding: [12, 12], animate: false });
+          return;
+        case 'asia':
+        case 'africa':
+        case 'oceania':
+          if (box) map.fitBounds(box, { padding: [12, 12], animate: false });
+          return;
+        case 'world':
+          if (allPoints.length > 0) map.fitBounds(allPoints, { padding: [28, 28], maxZoom: 4, animate: false });
+          else map.setView([20, 10], 2, { animate: false });
+          return;
+        case 'auto': {
+          const pts = activePoints.length > 0 ? activePoints : yearPoints;
+          if (pts.length === 0) {
+            map.setView(EUROPE_DEFAULT, 4, { animate: false });
+            return;
+          }
+          map.fitBounds(pts, { padding: [28, 28], maxZoom: pts.length === 1 ? 6 : 8, animate: false });
+          return;
+        }
+        default: {
+          const exhaustive: never = extent;
+          void exhaustive;
+        }
       }
-      if (extent === 'world') {
-        if (allPoints.length > 0) map.fitBounds(allPoints, { padding: [28, 28], maxZoom: 4 });
-        else map.setView([20, 10], 2);
-        return;
-      }
-      const pts = activePoints.length > 0 ? activePoints : yearPoints;
-      if (pts.length === 0) {
-        map.setView(EUROPE_DEFAULT, 4);
-        return;
-      }
-      map.fitBounds(pts, { padding: [28, 28], maxZoom: pts.length === 1 ? 6 : 8 });
     };
     frame();
     window.addEventListener('resize', frame);
     return () => window.removeEventListener('resize', frame);
-  }, [map, extent, yearPoints, activePoints, allPoints]);
+  }, [map, extent, box, yearPoints, activePoints, allPoints]);
   return null;
 }
 
@@ -79,6 +93,7 @@ export default function EraMap({
   activeEventId,
   yearEventIds,
   extent,
+  box = null,
   onPickEvent,
 }: {
   lines: EraLine[];
@@ -86,6 +101,7 @@ export default function EraMap({
   activeEventId: string | null;
   yearEventIds: string[];
   extent: EraMapExtent;
+  box?: [[number, number], [number, number]] | null;
   onPickEvent: (id: string) => void;
 }) {
   const drawn = useMemo(
@@ -132,7 +148,7 @@ export default function EraMap({
         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
       />
-      <Frame extent={extent} yearPoints={yearPoints} activePoints={activePoints} allPoints={allPoints} />
+      <Frame extent={extent} box={box} yearPoints={yearPoints} activePoints={activePoints} allPoints={allPoints} />
       {drawn.map(({ line, points }) => {
         const path = points.map((point) => [point.lat, point.lng] as [number, number]);
         return (

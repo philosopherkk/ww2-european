@@ -30,7 +30,8 @@ import {
   worldNoteFor,
   worldStatusFor,
 } from '@/lib/data';
-import { LINKS_BY_LINE } from '@/lib/data/campaign-events';
+import { LINKS_BY_EVENT, LINKS_BY_LINE } from '@/lib/data/campaign-events';
+import { oceaniaCamera, preferredRegion, warCoverage } from '@/lib/continents';
 import RegionToggle from '@/components/RegionToggle';
 import { REGION_BY_ID, type Region } from '@/lib/regions';
 import { PLACES } from '@/lib/data/places';
@@ -183,7 +184,7 @@ function defaultRegionFor(monthKey: string): Region {
 interface Props {
   monthKey: string;
   manualRegion?: Region | null;
-  onRegionChange?: (r: Region) => void;
+  onRegionChange?: (r: Region | null) => void;
   showCampaigns: boolean;
   showBorders: boolean;
   /** Keep the modern place names legible under the territory fills. */
@@ -227,10 +228,26 @@ export default function MapBrowser({
   const showEuropeanSnapshot = isEarlier;
   const monthLabel = MONTHS[MONTH_INDEX[monthKey]]?.label ?? monthKey;
   const autoRegion = useMemo(() => defaultRegionFor(monthKey), [monthKey]);
+  const lineById = useMemo(() => new Map(CAMPAIGN_LINES.map((line) => [line.id, line])), []);
+  const monthEvents = useMemo(
+    () => EVENTS.filter((event) => monthKeyOf(event.date) === monthKey),
+    [monthKey],
+  );
+  const coverage = useMemo(
+    () => warCoverage(monthEvents, lineById, LINKS_BY_EVENT),
+    [monthEvents, lineById],
+  );
   const [localRegion, setLocalRegion] = useState<Region | null>(null);
   const manualRegion = controlledRegion !== undefined ? controlledRegion : localRegion;
   const setManualRegion = onRegionChange ?? setLocalRegion;
-  const region = manualRegion ?? autoRegion;
+  const requested = manualRegion ?? autoRegion;
+  const region = coverage.available.has(requested) ? requested : preferredRegion(coverage.available, autoRegion);
+  useEffect(() => {
+    if (manualRegion && !coverage.available.has(manualRegion)) {
+      const next = preferredRegion(coverage.available, autoRegion);
+      setManualRegion(next === autoRegion ? null : next);
+    }
+  }, [manualRegion, coverage.available, autoRegion, setManualRegion]);
   const [data, setData] = useState<FeatureCollection | null>(null);
   const [errorInfo, setErrorInfo] = useState<{ file: string; message: string } | null>(null);
   const [showNote, setShowNote] = useState(false);
@@ -481,7 +498,7 @@ export default function MapBrowser({
         >
           <ZoomReporter onZoom={setZoom} />
           <MapResizer mapLabel={`Map of the Second World War in ${monthLabel}`} />
-          <ViewController region={region} />
+          <ViewController region={region} oceaniaPoints={coverage.oceaniaPoints} />
           <FocusFlyer point={focusPoint} />
           {/* CARTO's basemaps began demanding an API key and now serve a watermarked
               "API KEY REQUIRED" tile, and Wikimedia's tileserver answers a public
@@ -747,7 +764,7 @@ export default function MapBrowser({
           )}
         </div>
 
-        <RegionToggle region={region} onChange={setManualRegion} />
+        <RegionToggle region={region} available={coverage.available} onChange={setManualRegion} />
 
         {showEuropeanSnapshot && !data && !error && (
           <div className="absolute inset-0 z-[500] flex items-center justify-center bg-stone-100/80 text-sm text-stone-700">
@@ -877,11 +894,16 @@ function FocusFlyer({ point }: { point: [number, number] | null }) {
 }
 
 /** Re-frames the map when the reader switches extent. */
-function ViewController({ region }: { region: Region }) {
+function ViewController({ region, oceaniaPoints }: { region: Region; oceaniaPoints: [number, number][] }) {
   const map = useMap();
   const first = useRef(true);
+  const pointsRef = useRef(oceaniaPoints);
+  pointsRef.current = oceaniaPoints;
+  const oceaniaKey = region === 'oceania' ? oceaniaPoints.map((point) => point.join(',')).join('|') : '';
   useEffect(() => {
-    const v = REGION_BY_ID[region];
+    const base = REGION_BY_ID[region];
+    const fitted = region === 'oceania' ? oceaniaCamera(pointsRef.current) : null;
+    const v = fitted ? { ...base, bounds: fitted, fit: true as const } : base;
     /* Measured 23 Nov on the deployed site: at 390 px the World fit wants zoom 0.5 (Earth about 362
      * px wide in a 364 px box), but the region floor of 1 clamped it to zoom 1, which draws the
      * Earth 512 px wide — so the Pacific half of the world sat off-frame and the central-Pacific
@@ -902,9 +924,9 @@ function ViewController({ region }: { region: Region }) {
       }
       return;
     }
-    if (v.fit) map.fitBounds(v.bounds, { animate: true, duration: 0.8, padding: [8, 8] });
-    else map.flyTo(v.center, v.zoom, { duration: 0.8 });
-  }, [region, map]);
+    if (v.fit) map.fitBounds(v.bounds, { animate: false, padding: [8, 8] });
+    else map.setView(v.center, v.zoom, { animate: false });
+  }, [region, map, oceaniaKey]);
   return null;
 }
 

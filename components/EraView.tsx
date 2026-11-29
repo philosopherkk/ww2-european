@@ -9,6 +9,7 @@ import LevelUpButton from '@/components/LevelUpButton';
 import ListenButton from '@/components/ListenButton';
 import StorySteps from '@/components/StorySteps';
 import type { EraMapExtent } from '@/components/EraMap';
+import { africaCamera, asiaCamera, eraCoverage, oceaniaCamera } from '@/lib/continents';
 import { eraKindEmoji, eraKindLabel, eraLongDate } from '@/lib/eras/format';
 import type { EraSearchRecord } from '@/lib/eras/search';
 import type { EraEvent, EraFigure, EraLevelText, EraPeriod } from '@/lib/eras/types';
@@ -75,7 +76,7 @@ export default function EraView({
     const found = new Set(events.map((event) => eventYear(event.date)));
     return Array.from(found).sort((a, b) => a - b);
   }, [events]);
-  const hasAmericas = events.some((event) => event.fronts.includes('americas'));
+  const coverage = useMemo(() => eraCoverage(events, lines, links), [events, lines, links]);
 
   const [yearIdx, setYearIdx] = useState(0);
   const [level, setLevel] = useState<ReadingLevel>('secondary');
@@ -92,6 +93,12 @@ export default function EraView({
   const [scrollNonce, setScrollNonce] = useState(0);
   const deepLinkApplied = useRef(false);
   const [extent, setExtent] = useState<EraMapExtent>('auto');
+  const cameraBox = useMemo(() => {
+    if (extent === 'asia') return asiaCamera(coverage.asiaPoints);
+    if (extent === 'africa') return africaCamera(coverage.africaPoints);
+    if (extent === 'oceania') return oceaniaCamera(coverage.oceaniaPoints);
+    return null;
+  }, [extent, coverage]);
 
   const safeIdx = years.length === 0 ? 0 : Math.min(yearIdx, years.length - 1);
   const year = years[safeIdx];
@@ -470,14 +477,23 @@ export default function EraView({
                 links={links}
                 activeEventId={activeId}
                 yearEventIds={yearEventIds}
-                extent={hasAmericas ? extent : 'auto'}
+                extent={extent}
+                box={cameraBox}
                 onPickEvent={openEvent}
               />
               <ContinentLabels
                 extent={extent}
-                hasAmericas={hasAmericas}
+                europe={coverage.europe}
+                asia={coverage.asia}
+                africa={coverage.africa}
+                americas={coverage.americas}
+                oceania={coverage.oceania}
+                world={coverage.world}
                 onEurope={() => setExtent('auto')}
+                onAsia={() => setExtent('asia')}
+                onAfrica={() => setExtent('africa')}
                 onAmericas={() => setExtent('america')}
+                onOceania={() => setExtent('oceania')}
                 onWorld={() => setExtent('world')}
               />
             </div>
@@ -745,50 +761,57 @@ function Section({ label, text, story = false }: { label: string; text: string; 
 
 function ContinentLabels({
   extent,
-  hasAmericas,
+  europe,
+  asia,
+  africa,
+  americas,
+  oceania,
+  world,
   onEurope,
+  onAsia,
+  onAfrica,
   onAmericas,
+  onOceania,
   onWorld,
 }: {
   extent: EraMapExtent;
-  hasAmericas: boolean;
+  europe: boolean;
+  asia: boolean;
+  africa: boolean;
+  americas: boolean;
+  oceania: boolean;
+  world: boolean;
   onEurope: () => void;
+  onAsia: () => void;
+  onAfrica: () => void;
   onAmericas: () => void;
+  onOceania: () => void;
   onWorld: () => void;
 }) {
   const labels = [
-    { id: 'europe', label: 'Europe' },
-    { id: 'asia', label: 'Asia' },
-    { id: 'africa', label: 'Africa' },
-    { id: 'americas', label: 'Americas' },
-    { id: 'oceania', label: 'Oceania' },
-    { id: 'world', label: 'World' },
+    { id: 'europe', label: 'Europe', show: europe },
+    { id: 'asia', label: 'Asia', show: asia },
+    { id: 'africa', label: 'Africa', show: africa },
+    { id: 'americas', label: 'Americas', show: americas },
+    { id: 'oceania', label: 'Oceania', show: oceania },
+    { id: 'world', label: 'World', show: world },
   ] as const;
+  const shown = labels.filter((item) => item.show);
+  if (shown.length === 0) return null;
   return (
     <div
       role="group"
       aria-label="Map extent"
       className="absolute bottom-7 right-2 z-[450] flex max-w-[calc(100%-1rem)] flex-wrap justify-end gap-1 rounded-xl border border-stone-300 bg-white/95 p-1 text-[11px] font-semibold text-stone-800 shadow-md backdrop-blur sm:bottom-8 sm:text-xs"
     >
-      {labels.map((item) => {
-        const pressable = item.id === 'europe' || (hasAmericas && (item.id === 'americas' || item.id === 'world'));
-        const pressed =
-          (item.id === 'europe' && extent === 'auto') ||
-          (item.id === 'americas' && extent === 'america') ||
-          (item.id === 'world' && extent === 'world');
-        if (!pressable) {
-          return (
-            <span key={item.id} className="inline-flex min-h-9 items-center px-2 text-stone-400">
-              {item.label}
-            </span>
-          );
-        }
+      {shown.map((item) => {
+        const pressed = pressedContinent(item.id, extent);
         return (
           <button
             key={item.id}
             type="button"
             aria-pressed={pressed}
-            onClick={() => pickContinent(item.id, onEurope, onAmericas, onWorld)}
+            onClick={() => pickContinent(item.id, onEurope, onAsia, onAfrica, onAmericas, onOceania, onWorld)}
             className={`inline-flex min-h-9 items-center gap-1 rounded-lg px-2 ${
               pressed ? 'bg-stone-800 text-white' : 'hover:bg-stone-100'
             }`}
@@ -802,25 +825,54 @@ function ContinentLabels({
   );
 }
 
+function pressedContinent(id: 'europe' | 'asia' | 'africa' | 'americas' | 'oceania' | 'world', extent: EraMapExtent): boolean {
+  switch (id) {
+    case 'europe':
+      return extent === 'auto';
+    case 'asia':
+      return extent === 'asia';
+    case 'africa':
+      return extent === 'africa';
+    case 'americas':
+      return extent === 'america';
+    case 'oceania':
+      return extent === 'oceania';
+    case 'world':
+      return extent === 'world';
+    default: {
+      const exhaustive: never = id;
+      return exhaustive;
+    }
+  }
+}
+
 function pickContinent(
   id: 'europe' | 'asia' | 'africa' | 'americas' | 'oceania' | 'world',
   onEurope: () => void,
+  onAsia: () => void,
+  onAfrica: () => void,
   onAmericas: () => void,
+  onOceania: () => void,
   onWorld: () => void,
 ) {
   switch (id) {
     case 'europe':
       onEurope();
       return;
+    case 'asia':
+      onAsia();
+      return;
+    case 'africa':
+      onAfrica();
+      return;
     case 'americas':
       onAmericas();
       return;
+    case 'oceania':
+      onOceania();
+      return;
     case 'world':
       onWorld();
-      return;
-    case 'asia':
-    case 'africa':
-    case 'oceania':
       return;
     default: {
       const exhaustive: never = id;
