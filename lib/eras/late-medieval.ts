@@ -21,6 +21,12 @@ import {
   LATE_MEDIEVAL_ROUND4_LINKS,
   poitiers1356Links,
   poitiers1356Place,
+  johnHunyadi,
+  muradIi,
+  varna1444,
+  varna1444Links,
+  varna1444Place,
+  wladyslawIii,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -253,6 +259,15 @@ export const LATE_MEDIEVAL: EraPeriod = {
   label: 'Late medieval',
   episodes: [
     episode,
+    {
+      id: 'varna-1444',
+      title: 'Battle of Varna',
+      monthLabel: 'November 1444',
+      events: [varna1444],
+      lines: [varna1444Place],
+      figures: [wladyslawIii, johnHunyadi, muradIi],
+      links: varna1444Links,
+    },
     {
       id: 'constantinople-1453',
       title: 'Fall of Constantinople',

@@ -13,7 +13,7 @@ import type { EraPeriod, EraPeriodBound, EraPeriodId } from '@/lib/eras/types';
  * not by copying a war into 1914–1918 or 1939–1945.
  */
 export const ERA_PERIOD_CATALOGUE: Record<EraPeriodId, EraPeriodBound> = {
-  antiquity: { id: 'antiquity', label: 'Antiquity', start: '0001-01-01', end: '0500-12-31' },
+  antiquity: { id: 'antiquity', label: 'Antiquity', start: '-2600-01-01', end: '0500-12-31' },
   'early-medieval': {
     id: 'early-medieval',
     label: 'Early medieval',
@@ -99,7 +99,6 @@ export interface EraMenuLink {
 }
 
 function periodDetail(id: EraPeriodId): string {
-  if (id === 'antiquity') return '1 January of year 1 – 31 December 500';
   const bound = ERA_PERIOD_CATALOGUE[id];
   return `${eraLongDate(bound.start, 'day')} – ${eraLongDate(bound.end, 'day')}`;
 }

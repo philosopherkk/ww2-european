@@ -1,4 +1,5 @@
 import {
+  acre1191,
   ainJalut1260,
   alfonsoViii,
   alpArslan,
@@ -6,14 +7,19 @@ import {
   baybars,
   benevento1266,
   charlesOfAnjou,
+  clermont1095,
+  constantinople1204,
   davidIScotland,
+  enricoDandolo,
   evesham1265,
   frederickBarbarossa,
+  godfreyOfBouillon,
   guyOfLusignan,
   hattin1187,
   henryIEngland,
   henryIii,
   hulagu,
+  jerusalem1099,
   kitbuqa,
   kublaiKhan,
   lasNavas1212,
@@ -33,6 +39,7 @@ import {
   standard1138,
   thurstanOfYork,
   tinchebray1106,
+  urbanIi,
   yamen1279,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
@@ -334,6 +341,45 @@ const lasNavasPoint = battlePoint(
   lasNavas1212.sources,
 );
 
+const jerusalem1099Point = battlePoint(
+  'jerusalem_1099_place',
+  'Jerusalem',
+  'jerusalem_1099',
+  '1099-07-15',
+  'Crusaders',
+  'On 15 July 1099 the crusaders stormed Jerusalem and took the city.',
+  31.7788472,
+  35.2257856,
+  'land',
+  jerusalem1099.sources,
+);
+
+const constantinople1204Point = battlePoint(
+  'constantinople_1204_place',
+  'Constantinople',
+  'constantinople_1204',
+  '1204',
+  'Crusaders',
+  'In 1204 the crusaders sacked Constantinople.',
+  41.006381,
+  28.9758715,
+  'land',
+  constantinople1204.sources,
+);
+
+const acre1191Point = battlePoint(
+  'acre_1191_place',
+  'Acre',
+  'acre_1191',
+  '1191',
+  'Crusaders',
+  'In 1191 the crusaders recaptured the coastal city of Acre.',
+  32.9281731,
+  35.0756378,
+  'land',
+  acre1191.sources,
+);
+
 const ainJalutPoint = battlePoint(
   'ain_jalut_1260_place',
   'Ein Harod',
@@ -377,6 +423,24 @@ export const HIGH_MEDIEVAL: EraPeriod = {
       links: manzikertPoint.links,
     },
     {
+      id: 'clermont-1095',
+      title: 'Council of Clermont',
+      monthLabel: 'November 1095',
+      events: [clermont1095],
+      lines: [],
+      figures: [urbanIi],
+      links: [],
+    },
+    {
+      id: 'jerusalem-1099',
+      title: 'Capture of Jerusalem',
+      monthLabel: 'July 1099',
+      events: [jerusalem1099],
+      lines: [jerusalem1099Point.line],
+      figures: [godfreyOfBouillon],
+      links: jerusalem1099Point.links,
+    },
+    {
       id: 'tinchebray-1106',
       title: 'Battle of Tinchebray',
       monthLabel: 'September 1106',
@@ -413,6 +477,15 @@ export const HIGH_MEDIEVAL: EraPeriod = {
       links: hattinPoint.links,
     },
     {
+      id: 'acre-1191',
+      title: 'Recapture of Acre',
+      monthLabel: '1191',
+      events: [acre1191],
+      lines: [acre1191Point.line],
+      figures: [richardI, philipIiAugustus],
+      links: acre1191Point.links,
+    },
+    {
       id: 'arsuf-1191',
       title: 'Battle of Arsuf',
       monthLabel: 'September 1191',
@@ -420,6 +493,15 @@ export const HIGH_MEDIEVAL: EraPeriod = {
       lines: [arsufPoint.line],
       figures: [richardI],
       links: arsufPoint.links,
+    },
+    {
+      id: 'constantinople-1204',
+      title: 'Sack of Constantinople',
+      monthLabel: '1204',
+      events: [constantinople1204],
+      lines: [constantinople1204Point.line],
+      figures: [enricoDandolo],
+      links: constantinople1204Point.links,
     },
     {
       id: 'las-navas-1212',

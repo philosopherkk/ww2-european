@@ -1174,3 +1174,255 @@ export const manfredOfSicily: EraFigure = {
     },
   ],
 };
+
+export const clermont1095: EraEvent = {
+  id: "clermont_1095",
+  date: "1095-11-27",
+  precision: "day",
+  title: "Council of Clermont",
+  kind: "diplomacy",
+  fronts: ["france_and_low_countries"],
+  countries: ["Papacy", "France"],
+  figures: ["urban_ii"],
+  note: "One page dates the council from 17 to 27 November 1095 at Clermont in Auvergne, and the sermon to 27 November. Another calls it a ten-day council at Clermont and dates the sermon to November 27, after Urban had gone to France. A further page gives November 1095 at Clermont in southern France and does not print the day. The open-air setting of the speech is not told in the same way on every page.",
+  levels: {
+    primary: {
+      cause: "Pope Urban II had heard a Byzantine appeal for soldiers against the Turks, and he carried that appeal to the Christians of France.",
+      what: "On 27 November 1095, at the Council of Clermont, his sermon called the listening nobles and clergy to recover the Holy Land.",
+      consequence: "The sermon opened the First Crusade, and armed companies soon left western Europe bound for Jerusalem.",
+    },
+    secondary: {
+      cause: "Seljuk pressure on the eastern empire had already sent the emperor’s messengers toward Rome. Urban, a Frenchman who had worn the papal crown since 1088, chose to raise men in the kingdom of his birth rather than to hire a company in Italy. Through the later months of 1095 he moved from place to place. The gathering that closed the journey put magnates and churchmen in one assembly, so that a private embassy could be spoken aloud as a general demand for war.",
+      what: "The address fell on 27 November. Clermont was the town. What he asked of the crowd was an armed pilgrimage that would wrest the holy places from Muslim keeping and, at the same time, answer the eastern plea for troops. Written reports of the words survive, and they do not match line for line, yet each of them records a summons to fight. The dated sermon, the town, and the call to the holy places are the points the pages share.",
+      consequence: "Listeners took the cross, and the expedition later called the First Crusade began to form. Its stated end was Jerusalem. The same preaching also pulled knights away from feuds at home and pointed them east. No count of the crowd is copied here. The result these pages will bear together is a public summons at Clermont that set a western host moving toward the holy city.",
+    },
+    university: {
+      cause: "The council did not invent the quarrel it answered. Turks whom the western pages call Seljuk had been pressing the lands of the eastern empire, and the emperor had asked Rome for soldiers. Urban II, pope from 1088 and born at Lagery in France, treated that embassy as a chance to recruit among the people he knew. In the summer of 1095 he left Italy for his native kingdom and spent the following months on the road. By November a mixed body of clergy and lay nobles was ready to hear him. The cause the pages support is that journey from a Byzantine request to a French assembly, not a feud invented on the morning of the speech.",
+      what: "Clermont, in the region one page calls Auvergne and another simply places in France, held the sermon on 27 November 1095. Urban spoke to nobles and to churchmen. He urged them to take the holy places back from Muslim rule and to carry aid eastward. One page notes that several hearers wrote the speech down and that those reports disagree in wording. Another page stresses how widely the appeal was felt. Neither disagreement nor enthusiasm changes the dated act. What stands is a sermon at that town on that November day, issuing a call to an armed pilgrimage.",
+      consequence: "From that day the enterprise known as the First Crusade had a public beginning. Men marked themselves for the journey, and the goal they were given was Jerusalem. The council had also dealt with reform and with local quarrels, but those decrees are not required to explain the march that followed. The political result the pages share is narrower and firmer: a papal summons, delivered at Clermont on 27 November 1095, which sent western fighters toward the holy city and opened the crusade.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Council_of_Clermont",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/First_Crusade",
+      publisher: "New World Encyclopedia",
+    },
+  ],
+};
+
+export const jerusalem1099: EraEvent = {
+  id: "jerusalem_1099",
+  date: "1099-07-15",
+  precision: "day",
+  title: "Capture of Jerusalem",
+  kind: "siege",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Crusaders", "Fatimid Caliphate"],
+  figures: ["godfrey_of_bouillon"],
+  note: "One page spells him Godfrey of Bouillon and dates his rule from 22 July 1099. The other spells Godfrey de Bouillion and does not give that July day. Both say he governed after the capture and would not be called king because of the crown of thorns.",
+  levels: {
+    primary: {
+      cause: "The First Crusade had marched to Jerusalem, then held by the Fatimids, and the crusaders opened a siege of the city in June 1099.",
+      what: "On 15 July 1099 the crusaders stormed Jerusalem. The siege had run from 7 June, and the city was taken by assault.",
+      consequence: "The capture ended the First Crusade. Godfrey of Bouillon became the city’s ruler and did not take the title of king.",
+    },
+    secondary: {
+      cause: "After the long road from the west, the remaining crusaders reached Jerusalem in June 1099. The Fatimids, who had taken the city back from the Turks the year before, held the walls. A siege began on 7 June. Engines were built, and the defenders answered from the ramparts. The assault was the last act of the expedition Urban had preached, aimed at a city the army had come to recover.",
+      what: "The decisive push came on 15 July 1099. Men who had made little progress on the southern side pressed the northern wall until an inner rampart was gained. Panic then emptied the defences, and the attackers entered. One page calls the whole siege the stretch from 7 June to 15 July and a crusader victory. The other gives the same pair of days and says the city was taken by assault. No strength in thousands is copied. The shared report is the July storming of Jerusalem.",
+      consequence: "With the city in crusader hands, the expedition that had set out to recover it was over. A slaughter of inhabitants followed the entry. Godfrey of Bouillon, also written de Bouillion, was the first of the victors to govern. He would not wear a royal title. One page says he refused a crown of gold where his Saviour had worn thorns. The other gives the same refusal, with Jesus named in place of the Saviour. The political result is a crusader government in Jerusalem under a ruler who declined to be called king.",
+    },
+    university: {
+      cause: "Jerusalem was the prize named when the crusade was preached, and by the early summer of 1099 the host that still remained had arrived before it. The Fatimid garrison held a city recently recovered from Seljuk hands. On 7 June the besiegers closed in. Weeks of work on towers and rams followed, while the people inside stood on the walls. Nothing in the shared account depends on a quarrel among the princes to explain why the army was there. The cause these pages allow is the arrival of the First Crusade at Fatimid Jerusalem and the decision to take it by siege.",
+      what: "Fighting for the walls ended on 15 July 1099. A final effort was made at more than one point. The northern side yielded when an inner rampart was carried, the defence collapsed in the confusion, and the crusaders passed inside. One narrative dates the whole operation from 7 June to that July day and calls the result a crusader victory that closed the First Crusade. The other uses the same dates and the word assault. Godfrey of Bouillon is named among the commanders of the siege, and his contingent is named among the armies of the crusade. No total of soldiers is used. What remains is the storming of Jerusalem on that July day.",
+      consequence: "The fall of the city finished the crusade’s stated march. It also began a Latin government on the spot. Godfrey, whom one page spells de Bouillion, was the first crusader to rule there, and he refused a king’s title because he would not wear a crown in the city where Jesus had worn thorns. A second page prefers the title Advocate of the Holy Sepulchre and gives the same reason, calling the thorns his Saviour’s. The killing of inhabitants after the entry is in both narratives, without a shared number. Later royal crowns, and the exact day Godfrey accepted the rule, belong to single pages. The result they support together is crusader possession of Jerusalem under a governor who declined the royal name.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/First_Crusade",
+      publisher: "New World Encyclopedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/Crusades",
+      publisher: "New World Encyclopedia",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Godfrey_of_Bouillon",
+      publisher: "Wikipedia",
+    },
+  ],
+};
+
+export const constantinople1204: EraEvent = {
+  id: "constantinople_1204",
+  date: "1204",
+  precision: "year",
+  title: "Sack of Constantinople",
+  kind: "siege",
+  fronts: ["greece_and_aegean"],
+  countries: ["Crusaders", "Venice", "Byzantine Empire"],
+  figures: ["enrico_dandolo"],
+  note: "One page dates the sack to April 1204 and the assault to 12 April, and it calls the city modern Istanbul. Another says the city was sacked in 1204 and does not give the day. A life of the later siege says the same capital was renamed Istanbul. Baldwin of Flanders and the title of the new realm are not named in the same way on every page.",
+  levels: {
+    primary: {
+      cause: "Enrico Dandolo, doge of Venice, turned the Fourth Crusade first to the city of Zara and then on to Constantinople.",
+      what: "In 1204 the crusaders broke into Constantinople and sacked the Byzantine capital.",
+      consequence: "The diversion away from the Holy Land ended in the plunder of Constantinople, and the crusaders held the city.",
+    },
+    secondary: {
+      cause: "Pope Innocent III had called a crusade in order to reach the Holy Land by way of Egypt. The army that gathered could not meet the Venetian price for ships. Enrico Dandolo, doge of Venice, then took hold of the enterprise. He turned it against the Christian city of Zara, and afterwards against Constantinople, where the crusaders tried to put a Byzantine exile on the throne. Quarrels and street violence followed that attempt. The road to the sack ran through that diversion, not through a landing in Egypt.",
+      what: "Constantinople was taken and plundered in 1204. One page describes the ships closing on the walls once the weather lifted. The other says that, after misunderstandings and outbreaks of violence, the city was sacked in that year. What both pages state is a crusader capture of the Byzantine capital, with the city looted.",
+      consequence: "The Fourth Crusade did not go on to Jerusalem as first planned. Its famous end was the ruined capital. One page adds that a Latin empire was then set up and that Baldwin of Flanders was crowned. Those names are not in the other account of the sack, which stops at the plunder and the broken diversion. The shared result is the crusaders in possession of a looted Constantinople in 1204, after Zara and after the failure of the Egyptian plan.",
+    },
+    university: {
+      cause: "The expedition Innocent III summoned was meant to strike the Holy Land through Egypt, and Venice was hired to carry it. When the host could not pay, Doge Enrico Dandolo bent the contract to his own war. Zara, a Christian city on the Adriatic, was attacked first. Constantinople came next, because the crusaders had agreed to restore a Byzantine exile. He did not keep the throne in peace. Misunderstandings and violence inside the city followed. The cause these pages allow is that chain: an unpaid passage, a doge who redirected the fleet, Zara, and then the imperial capital. It is not a planned crusade against eastern Christians written into the first sermon.",
+      what: "The capture itself belongs to 1204. Crusaders and Venetians broke into Constantinople and stripped it. One narrative names the modern city Istanbul. Another says the city was sacked in 1204. A third notes that the same capital, later renamed Istanbul, was taken in the Fourth Crusade in that year. The action both independent accounts support is the sack of Constantinople in 1204, carried out by the crusaders and their Venetian allies.",
+      consequence: "Egypt was never the landing the pope had ordered, and Jerusalem was not the prize this host took. The capital of the eastern empire was. One account follows the sack with a Latin empire and the crowning of Baldwin of Flanders in Hagia Sophia. Another speaks of a Latin kingdom set up after the events of 1203–4, which is not the same formula, so neither title is treated as the common name. Zara remains the city attacked before the capital. The consequence the pages share is a diverted crusade whose end, in 1204, was the plunder and occupation of Constantinople.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Sack_of_Constantinople",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Fourth_Crusade",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/Crusades",
+      publisher: "New World Encyclopedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/Fall_of_Constantinople",
+      publisher: "New World Encyclopedia",
+    },
+  ],
+};
+
+export const acre1191: EraEvent = {
+  id: "acre_1191",
+  date: "1191",
+  precision: "year",
+  title: "Recapture of Acre",
+  kind: "siege",
+  fronts: ["anatolia_and_levant"],
+  countries: ["England", "France"],
+  figures: ["richard_i", "philip_ii_augustus"],
+  note: "One page dates the siege from 28 August 1189 to 12 July 1191, and the prose of that page says it lasted until July 1191. The other dates the recapture to 1191 and does not give the day. Philip’s arrival on 20 April and Richard’s on 8 June are in the longer siege page only.",
+  levels: {
+    primary: {
+      cause: "Richard I of England and Philip II of France led the crusade that set out to answer Saladin’s capture of Jerusalem.",
+      what: "In 1191 those crusaders recaptured the coastal city of Acre from its Muslim garrison.",
+      consequence: "Acre was again a crusader port, held by the army of the crusade Richard and Philip led.",
+    },
+    secondary: {
+      cause: "Saladin had retaken Jerusalem in 1187, and a new crusade was preached against him. Its leading princes were Philip II of France, Richard I of England, and the emperor Frederick, who drowned on the road in 1190. The English and French kings were left in an uneasy partnership. Acre, on the coast, was the city their host closed upon. The siege was already old when the two kings arrived to press it. Their presence, and the Muslim hold on the port, is the setting the pages share.",
+      what: "The city fell to the crusaders in 1191. One page says the siege was already long when the two kings pressed it. The other says Philip left in 1191, after Acre had been recaptured from the Muslims. The shared event is the recovery of Acre in 1191 by the crusade those two kings led. No total of the dead is copied.",
+      consequence: "The port was a crusader city again. One page calls the fall a serious check to Saladin’s hope of destroying the remaining crusader states. The other says the army then went south along the Mediterranean shore and later fought near Arsuf. That later battle is a separate action. What belongs here is the regained port. Philip’s departure after the capture, and Richard’s continuation of the march, are both recorded. The result they share is Acre held once more by the crusaders in 1191.",
+    },
+    university: {
+      cause: "The Third Crusade was the western answer to Saladin’s recovery of Jerusalem. Three princes were named at its head: Philip II of France, Richard I of England, and Frederick I, the emperor who drowned in Cilicia in 1190 before the port was taken. Acre stood on the coast and was held against the crusaders. Guy of Jerusalem is credited, on a single page, with opening the siege years before the kings arrived, so that earlier start is not made the common cause. What both pages put in front of the fall is the crusade of Richard and Philip, directed against the Muslim possession of the city.",
+      what: "Acre was recaptured in 1191. The longer siege narrative brings Philip and Richard to the camp before the fall and treats the ending as a crusader victory over Saladin’s defence of the port. The other narrative states that Philip departed in 1191 once the crusaders had taken Acre back from the Muslims. Finer dates for the opening and the closing belong to one narrative only. The fact the two narratives support together is the crusader recovery of Acre in 1191.",
+      consequence: "Possession of the harbour changed sides. One account treats that change as a heavy blow to Saladin’s plan to finish the crusader states, and it leaves the kings ill and quarrelling before the final push. The other account has Philip leave once the city was regained, and has the army walk the coast toward a later fight. Those sequels are not identical, and the coastal battle is not retold here. The consequence that remains is the one both pages state: in 1191 the crusaders, under the crusade of Richard and Philip, held Acre again.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Acre_(1189-1191)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/Crusades",
+      publisher: "New World Encyclopedia",
+    },
+  ],
+};
+
+export const urbanIi: EraFigure = {
+  id: "urban_ii",
+  name: "Urban II",
+  role: "ruler",
+  country: "Papacy",
+  allegiance: "Papacy",
+  note: "One page gives his birth in 1042 and the name Otho of Lagery. The other gives about 1035 and Odo or Otho de Lagery. Both place the birth at Lagery in France, the sermon on 27 November 1095, and his death on 29 July 1099 before news of Jerusalem reached him.",
+  bio: {
+    primary: "Pope Urban II, born at Lagery in France, preached at Clermont on 27 November 1095 and called Christians to recover the Holy Land. He died on 29 July 1099.",
+    secondary: "He was pope from 1088 until his death, a Frenchman of Lagery whose papal name was Urban II. The public act for which the pages remember him is the sermon at Clermont. On 27 November 1095 he summoned nobles and clergy to an armed pilgrimage that would take the holy places back from Muslim rule and answer the eastern empire’s need of soldiers. He died on 29 July 1099, before news that Jerusalem had fallen could reach him.",
+    university: "Urban II, born Otho or Odo of Lagery in France, held the papacy from 1088. One page gives his birth as 1042 and another as about 1035, so no birth year is stated here. What the pages agree to place at the centre of his reign is the Council of Clermont. There, on 27 November 1095, he preached the expedition that became the First Crusade, asking western Christians to recover the Holy Land. He died on 29 July 1099, before news of the capture arrived. His life, as these pages support it, is the French pope who issued that November summons and who did not live to hear that the city had been taken.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Pope_Urban_II",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/Urban_II",
+      publisher: "New World Encyclopedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/First_Crusade",
+      publisher: "New World Encyclopedia",
+    },
+  ],
+};
+
+export const godfreyOfBouillon: EraFigure = {
+  id: "godfrey_of_bouillon",
+  name: "Godfrey of Bouillon",
+  role: "commander",
+  country: "Jerusalem",
+  allegiance: "Crusaders",
+  note: "One page dates his rule from 22 July 1099 to 18 July 1100 and calls him Advocate of the Holy Sepulchre. The other does not give those days. Both record the refusal of a royal title because of the crown of thorns.",
+  bio: {
+    primary: "Godfrey of Bouillon was among the crusaders who took Jerusalem on 15 July 1099. He then ruled the city and would not take the title of king.",
+    secondary: "He led one of the armies of the First Crusade and is named among the commanders at the siege of Jerusalem. The city fell on 15 July 1099. Afterwards he was the first crusader to govern it. He refused a royal style. One page says he would not wear a crown of gold where his Saviour had worn thorns. The other says he would not be called king where Jesus had worn thorns, and spells him de Bouillion. The life they share is the crusader who held Jerusalem and declined the crown.",
+    university: "Godfrey of Bouillon, spelled de Bouillion on one page, brought a contingent on the First Crusade and stood among the leaders at Jerusalem. That siege ended when the crusaders stormed the city on 15 July 1099. When a ruler was chosen, he accepted the government and refused to be styled king, on the ground that no one should wear a crown in the city where Jesus, or his Saviour, had worn thorns. What remains is his command at the capture and his choice to govern Jerusalem without a royal title.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Godfrey_of_Bouillon",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/Crusades",
+      publisher: "New World Encyclopedia",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)",
+      publisher: "Wikipedia",
+    },
+  ],
+};
+
+export const enricoDandolo: EraFigure = {
+  id: "enrico_dandolo",
+  name: "Enrico Dandolo",
+  role: "commander",
+  country: "Venice",
+  allegiance: "Venice",
+  note: "One page dates the assault on Constantinople to 12 April 1204. The other dates the sack to 1204. Zara is called Zadar in one page only.",
+  bio: {
+    primary: "Enrico Dandolo, doge of Venice, diverted the Fourth Crusade to Zara and then to Constantinople, which the crusaders sacked in 1204.",
+    secondary: "He was the Venetian doge who took charge of the Fourth Crusade when the host could not pay for its ships. Instead of sailing for Egypt and the Holy Land, he turned the fleet against Zara, a Christian city, and afterwards against Constantinople, in support of a Byzantine exile. In 1204 the crusaders sacked that capital. One page places the sack in April. The other gives the year. The life they share is the doge whose diversion carried the crusade to Zara and then to the sack of Constantinople.",
+    university: "Enrico Dandolo held the office of doge in Venice and, on both accounts, controlled the crusade Innocent III had called for a blow at the Holy Land through Egypt. The army’s debt gave him the lever. He used it first at Zara and then at Constantinople, where the crusaders tried to enthrone an exile and, after further violence, sacked the city in 1204. Both pages name him as the doge who bent the expedition. What remains is Dandolo’s redirection of the Fourth Crusade and the sack of Constantinople that followed in 1204.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Fourth_Crusade",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/Crusades",
+      publisher: "New World Encyclopedia",
+    },
+  ],
+};

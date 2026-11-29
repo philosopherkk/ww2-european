@@ -1,0 +1,533 @@
+import type { EraEvent, EraFigure, EraLine, EraLink } from '@/lib/eras/types';
+
+export const ipsus301: EraEvent = {
+  id: 'ipsus_301',
+  date: '-301',
+  precision: 'year',
+  title: 'Battle of Ipsus',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Macedon', 'Thrace'],
+  figures: ['antigonus_i', 'demetrius_i', 'cassander', 'lysimachus', 'seleucus_i'],
+  note: 'Both accounts set the battle in 301 BCE near Ipsus in Phrygia. Antigonus and his son Demetrius were defeated by Lysimachus, Cassander, and Seleucus, and Antigonus was killed. One account says javelins struck him down. The other, citing Plutarch, says a hail of spears, so the weapon is not stated. One account calls Seleucus the ruler of Babylonia and Persia. The other does not, so those lands are not named. A modern village is named in only one account.',
+  mapNote: 'Ipsus was a town in Phrygia, where Antigonus and Demetrius were defeated in 301 BCE and Antigonus was killed.',
+  levels: {
+    primary: {
+      cause: 'In 301 BCE Antigonus and his son Demetrius fought Lysimachus, Cassander, and Seleucus near Ipsus in Phrygia.',
+      what: 'The coalition defeated Antigonus and Demetrius at Ipsus, and Antigonus was killed in the battle.',
+      consequence: 'Antigonus was dead, Demetrius was beaten, and the three allies held the victory at Ipsus.',
+    },
+    secondary: {
+      cause: 'The successors of Alexander met at Ipsus in 301 BCE, during the Fourth War of those successors. Antigonus, called the One-Eyed, brought his son Demetrius. Opposite them stood Lysimachus, the ruler of Thrace, Cassander, who held Macedon, and Seleucus. One account reaches the field after a long quarrel over Asia. The other stresses that the three allies had isolated Antigonus near Ipsus in Phrygia. The shared cause is that armed meeting of the successors.',
+      what: 'Antigonus and Demetrius lost. Antigonus was killed on the field, and Demetrius drew off with what men he could save. One account has the killing done by javelins thrown once the centre was surrounded. The other, following Plutarch, speaks of a hail of spears and then a retreat. The weapon and the count of the survivors are not printed alike, so neither is kept. The course both support is defeat at Ipsus and the death of Antigonus.',
+      consequence: 'The coalition of Lysimachus, Cassander, and Seleucus had won, and the man who led the other side was dead. Demetrius lived through the defeat and left the field. One account then follows him toward Greece with a remnant of infantry and cavalry. The other stops once the retreat is clear. Claims about a new map of kingdoms, and about the lands Seleucus ruled, sit in a single account. The result kept here is the allied victory and the death of Antigonus in 301 BCE.',
+    },
+    university: {
+      cause: 'Ipsus, in Phrygia, is the ground on which the successors of Alexander fought in 301 BCE. The war is the fourth of the struggles among those successors. Antigonus the One-Eyed and Demetrius stood on one side. Lysimachus, Cassander, and Seleucus stood on the other. A longer history fills the years before the battle with campaigns across Asia and the Aegean, and it styles Cassander the ruler of Macedon and Lysimachus the ruler of Thrace. A second history is content to say the allies isolated Antigonus near that Phrygian town. Those preliminaries are wider than the shared cause. The cause is the decision of these commanders to fight at Ipsus in that year.',
+      what: 'Victory went to the three allies. Antigonus was killed, and Demetrius, his son, did not save the day. A detailed narrative has allied infantry close round the father and has skirmishers kill him with javelins, after which the son escapes with a few thousand men. The other narrative quotes Plutarch for a hail of spears and then a withdrawal. Because the missile and the number who got away are not the same, they are omitted. What both narratives describe is a defeat of Antigonus and Demetrius at Ipsus in 301 BCE, with Antigonus dead on the field.',
+      consequence: 'The political weight of the day was the removal of Antigonus and the success of Lysimachus, Cassander, and Seleucus. Demetrius survived his father and left Phrygia. One study carries him to the coast and then toward Greece, and it sketches the kingdoms that followed. The other study does not draw that later map, and it does not give Seleucus the realms named in the first. A single weapon, a single tally of fugitives, and a single list of provinces therefore stay outside the shared result. The result both allow is narrower: the allies had won at Ipsus, and Antigonus had been killed.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ipsus', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/ipsus/', publisher: 'Livius' },
+  ],
+};
+
+export const cannae216: EraEvent = {
+  id: 'cannae_216',
+  date: '-216-08-02',
+  precision: 'day',
+  title: 'Battle of Cannae',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: ['hannibal'],
+  note: 'One account dates the battle to 2 August 216 BC at the ancient village of Cannae in Apulia, in south-east Italy, and names the consuls Lucius Aemilius Paullus and Gaius Terentius Varro. The other says that in 216 the two consuls brought a Roman army to Cannae on the Italian east coast, and that battle was engaged on the second of August. It does not name the consuls. One account gives about 86,000 Romans. The other gives 80,000 Romans against 50,000 of Hannibal’s men. No strength is stated.',
+  mapNote: 'Cannae is the ancient village in Italy, on the Apulian coast, where Hannibal destroyed a Roman army on 2 August 216 BCE.',
+  levels: {
+    primary: {
+      cause: 'In 216 BCE, during the Second Punic War, Hannibal led a Carthaginian army to Cannae in Italy to fight Rome.',
+      what: 'On 2 August the Carthaginians surrounded the Roman army at Cannae and destroyed it.',
+      consequence: 'Hannibal won at Cannae, and the Roman army that fought him there was destroyed.',
+    },
+    secondary: {
+      cause: 'The Second Punic War was already being fought when 216 BCE brought Hannibal and a Roman army to Cannae. He commanded the Carthaginian side. The Roman side was the army of the two consuls of that year. One account names those consuls and calls Cannae an ancient village in Apulia, in south-east Italy. The other leaves the consuls unnamed and sets the ground on the Italian east coast, where the Romans had closed on his men in July. The cause used here is that meeting in Italy, not the names printed in only one account.',
+      what: 'Battle was engaged on 2 August, the second day of that month. Hannibal’s army surrounded the Roman force and destroyed it. One account calls the result an annihilation of a larger Roman and Italian army, and it gives a strength near 86,000. The other describes lines that bent, then a cavalry sweep into the rear, and it gives different strengths. Those numbers, and the consuls’ names, are not shared. The course both support is a Carthaginian victory at Cannae on that August day, with the Roman army destroyed.',
+      consequence: 'Rome had lost the army that stood at Cannae, and Hannibal had the victory. One account treats the day as among the worst defeats in Roman history and a mark of his skill. The other says that after the fight many Italian allies changed sides, and that he went on to Capua. Allied defections, a later capital, and any count of the dead are told on one side only. What remains is the destruction of the Roman army and Hannibal’s success on 2 August 216 BCE.',
+    },
+    university: {
+      cause: 'Cannae belongs to the Second Punic War and to the year 216 BCE. Hannibal commanded the Carthaginian army that Rome chose to face there. A battle narrative calls the site an ancient village in Apulia, in the south-east of Italy, and it names two consuls at the head of the Roman host. A life of Hannibal says the Senate wanted one decisive action, that the consuls raised the army, and that in July they pinned his men on the east coast. The personal names of the consuls appear in only one of those narratives, so they are not part of the cause. The cause is Rome’s decision to fight Hannibal at Cannae in that year.',
+      what: 'The day was 2 August. The Carthaginian army enveloped the Roman centre and destroyed it. The battle narrative speaks of a larger Roman and Italian force practically annihilated, and it offers a figure for that host. The life of the Carthaginian commander walks through a crescent of infantry that gave ground and cavalry that closed the rear, and it offers other figures. Neither the headcount nor the shape of the line is printed by both, so neither is stated. What both describe is Hannibal’s victory at Cannae on the second of August 216 BCE, and the ruin of the Roman army that met him.',
+      consequence: 'The field belonged to Hannibal, and the Roman army engaged there ceased to exist as a fighting force. One narrative ranks the defeat among the gravest Rome suffered and ties it to his later reputation. The other follows the political shock: allied cities leaving Rome, and the victor moving to Capua while still a young man. Reputation, the age, the changed alliances, and the next town are each single narratives. The consequence they share is the Carthaginian success and the loss of the Roman army at Cannae.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cannae', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
+  ],
+};
+
+export const pydna168: EraEvent = {
+  id: 'pydna_168',
+  date: '-168-06-22',
+  precision: 'day',
+  title: 'Battle of Pydna',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Roman Republic', 'Macedon'],
+  figures: ['perseus'],
+  note: 'Both accounts date the battle to 22 June 168 BCE and call it a Roman victory in the Third Macedonian War, near Pydna, against King Perseus of Macedon. One account names the Roman commander Lucius Aemilius Paullus and marks Perseus as a prisoner. The other has the king leave the field and does not name Paullus. Both speak of 20,000 Macedonian dead. The prisoner counts are not the same, so no prisoner total is stated.',
+  mapNote: 'Pydna is the Macedonian place in Greece where Rome defeated King Perseus on 22 June 168 BCE.',
+  levels: {
+    primary: {
+      cause: 'On 22 June 168 BCE, in the Third Macedonian War, Rome fought King Perseus of Macedon near Pydna.',
+      what: 'The Roman army defeated the Macedonian army at Pydna, and about 20,000 of Perseus’s men were killed.',
+      consequence: 'Rome won the field at Pydna, and the army of King Perseus was broken.',
+    },
+    secondary: {
+      cause: 'The Third Macedonian War was the setting of the fight at Pydna. King Perseus of Macedon commanded the army Rome came to beat. Both accounts date the battle to 22 June 168 BCE and place it near Pydna. One account names a Roman consul, Lucius Aemilius Paullus, and tells how the afternoon fighting began. The other, drawing on Livy, starts from a skirmish by a river and has Perseus order his men to form. The consul’s name is not in both accounts. The cause kept here is Rome’s battle with Perseus at Pydna on that June day.',
+      what: 'Rome won. The Macedonian phalanx was broken, and about 20,000 of Perseus’s men were killed. One account gives the dead as 20,000 and the captured as 11,000, and it calls the king a prisoner. The other says 20,000 perished, then counts further men taken at the town and in the flight, and it has the king leave the field first. The prisoner totals do not match, and the king’s fate after the day is not the same story. The course both support is a Roman victory and the death of about 20,000 Macedonians.',
+      consequence: 'The Third Macedonian War had its decisive Roman victory at Pydna, and Perseus’s army did not hold the field. One account goes on to the fall of the kingdom and to the end of its royal line. The other stays with the slaughter, the night that stopped the pursuit, and the king’s flight. A fallen kingdom and a captured king are therefore stronger than both pages will bear. The result they share is Rome’s success on 22 June 168 BCE and the ruin of the Macedonian army.',
+    },
+    university: {
+      cause: 'Pydna is the battle of 22 June 168 BCE in the Third Macedonian War. The Macedonian king was Perseus. A short history of the war says he had drawn Rome in by a series of acts, and that command on the Roman side later passed to a named consul. A translation of Livy, set out as the account of the day, never prints that consul’s name. It has Perseus order the army forward once a riverside scuffle grew into a battle. The consul, the omens, and the mule that started the scuffle are each told once. The cause is Rome’s engagement with King Perseus near Pydna on that date.',
+      what: 'The Roman legions broke the Macedonian phalanx. About 20,000 of the king’s soldiers were killed. The short history puts 20,000 killed beside 11,000 captured and styles Perseus a prisoner of war. Livy’s account, as given in the second narrative, says as many as 20,000 perished, that 6,000 were taken at Pydna and 5,000 more in the flight, and that the king himself was the first of the cavalry to leave. Those later counts, and the question of captivity, are not identical, so they are left out. The action both recount is a Roman victory on 22 June 168 BCE in which about 20,000 Macedonians died.',
+      consequence: 'Macedon lost the army that fought at Pydna, and Rome left the field as the winner of the Third Macedonian War. One narrative treats the day as the end of the Antigonid kings and the fall of the kingdom. The other closes on the darkness that saved the fugitives and on a pursuit the Romans would not press over unknown country. Royal extinction and a night march are not common to both. The shared consequence is the Roman victory and the destruction of Perseus’s army on that June day.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Pydna', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/pydna-168-bce/', publisher: 'Livius' },
+  ],
+};
+
+export const carrhae53: EraEvent = {
+  id: 'carrhae_53',
+  date: '-53',
+  precision: 'year',
+  title: 'Battle of Carrhae',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Roman Republic', 'Parthian Empire'],
+  figures: ['marcus_crassus', 'surena'],
+  note: 'Both accounts date the defeat of Marcus Licinius Crassus to 53 BCE near Carrhae, which both identify with Harran, and both name the Parthian general Surena and say Crassus was killed. One account says June, and it cites Ovid for 9 June. The other gives the year without a month. One says he was lured into a desert. The other says the country is not a desert. One says he was captured and then killed. The killing is the shared fact.',
+  mapNote: 'Harran is the town both accounts identify with ancient Carrhae, where Surena defeated and killed Crassus in 53 BCE.',
+  levels: {
+    primary: {
+      cause: 'In 53 BCE the Roman general Crassus led an army against Parthia and met Surena near Carrhae, the town of Harran.',
+      what: 'Surena’s Parthian army defeated the Romans at Carrhae, and Crassus was killed.',
+      consequence: 'Parthia won at Carrhae, and the Roman commander Crassus did not survive the defeat.',
+    },
+    secondary: {
+      cause: 'Marcus Licinius Crassus, a Roman who belonged to the triumvirate, carried a war into the Parthian empire. The Parthian general opposite him was Surena, fighting for King Orodes. Both accounts set the battle in 53 BCE near Carrhae, and both say that town is Harran. One account adds a month, June, and a poem’s date of 9 June, and it speaks of a desert. The other gives no month and says the land around Harran is steppe, not a desert. The cause used here is Crassus’s campaign and the meeting with Surena at Carrhae in that year.',
+      what: 'Surena defeated the Roman army, and Crassus was killed. One account describes cataphracts and horse-archers wearing the legions down on flat ground until the commander died with most of his men. The other says the Parthians were the stronger side, that Crassus was called to a talk as if for a truce, and that he was captured and killed. The desert, the month, and the pretence of a truce are not in both accounts. The course both support is a Parthian victory at Carrhae in 53 BCE and the death of Crassus.',
+      consequence: 'Rome had lost the general who invaded, and Surena’s victory stood. One account calls the day an early and crushing defeat that checked Roman expansion and left the Euphrates as a boundary. The other says the death of Crassus left only Pompey and Caesar of the old triumvirate, and it denies that a desert or a trick was the real cause. Border claims and the later fate of the triumvirate are not shared. The result kept here is the Parthian success and the killing of Crassus.',
+    },
+    university: {
+      cause: 'Carrhae, the ancient town both accounts identify with Harran, is where Marcus Licinius Crassus met the Parthian general Surena in 53 BCE. Crassus was one of the Roman triumvirs. Surena commanded for King Orodes. A battle narrative dates the war to that year, places it in Upper Mesopotamia, and adds June, with a further day taken from Ovid. A study of the same city dates the defeat to 53 BCE and does not print a month. It also refuses the picture of a waterless desert. Month, poem, and desert are therefore one-sided. The cause is Crassus’s invasion and Surena’s decision to fight him at Carrhae.',
+      what: 'The Parthian army won, and Crassus was killed. The battle narrative has armoured cavalry and mounted archers surround the legions on open ground until the invasion collapsed and the general died. The city study says he was summoned to a conference under colour of a truce, then seized and put to death so that he would not live as a captive. Capture, the feigned talks, and the cavalry types are not all in both. What both describe is Surena’s defeat of Crassus at Carrhae, or Harran, in 53 BCE, and the Roman general’s death.',
+      consequence: 'The invasion ended in a Parthian victory and in the death of the triumvir who had led it. One narrative reads the battle as a check on Roman advance and as a moment when Parthia stood level with Rome. The other uses the death to mark the end of Crassus’s place in the triumvirate, and it argues that Parthian quality, not a desert, decided the day. Those wider judgements are each a single narrative. The result they share is Surena’s success and the killing of Crassus in 53 BCE.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Carrhae', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/carrhae-53-bce/', publisher: 'Livius' },
+  ],
+};
+
+export const pharsalus48: EraEvent = {
+  id: 'pharsalus_48',
+  date: '-48-08-09',
+  precision: 'day',
+  title: 'Battle of Pharsalus',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Roman Republic'],
+  figures: ['julius_caesar', 'pompey'],
+  note: 'Both accounts date the battle to 9 August 48 BCE at Pharsalus in Greece and say Julius Caesar defeated Pompey. One account, discussing where the field lay, equates Pharsalos with today’s Farsala. The other does not use that modern name. One account follows Pompey to Egypt and his death. The other does not. A figure of almost 6,000 dead appears in only one account.',
+  mapNote: 'Pharsalus is the place in Greece where Julius Caesar defeated Pompey on 9 August 48 BCE.',
+  levels: {
+    primary: {
+      cause: 'On 9 August 48 BCE, in the civil war, Julius Caesar met Pompey’s army at Pharsalus in Greece.',
+      what: 'Caesar’s army defeated the army commanded by Pompey at Pharsalus in Greece.',
+      consequence: 'Caesar won the battle in Greece, and Pompey’s army at Pharsalus was beaten.',
+    },
+    secondary: {
+      cause: 'Julius Caesar and Pompey were already at war when their armies met in Greece. Both accounts date the decisive battle to 9 August 48 BCE and place it at Pharsalus. Caesar commanded one side. Pompey commanded the army of the senatorial cause. One account calls the war Caesar’s civil war and says Pompey had the larger host and the backing of many senators. The other says the Senate’s troops were under Pompey after he had left Italy. The cause kept here is that the two commanders fought at Pharsalus on that August day.',
+      what: 'Caesar defeated Pompey. The more experienced men on Caesar’s side overcame the army opposite them. One account says Pompey was pressed into battle by his officers and then fled the camp. The other says almost 6,000 soldiers were killed and that Caesar, looking over the dead at sunset, blamed the senators for the slaughter. The flight, the remark, and the numeral are not in both accounts. The course both support is Caesar’s victory over Pompey at Pharsalus on 9 August 48 BCE.',
+      consequence: 'Pompey’s army had lost, and Caesar held the field in Greece. One account sends the defeated commander to Egypt and to his death on arrival. The other calls the day the end of the republic and the start of Caesar’s autocracy, without that Egyptian sequel. Assassination, a changed constitution, and a body count are each a single account. The result they share is Caesar’s defeat of Pompey at Pharsalus.',
+    },
+    university: {
+      cause: 'Pharsalus, in Greece, is the ground of the civil-war battle fought on 9 August 48 BCE. Julius Caesar commanded one army. Pompey commanded the other, at the head of the senatorial forces. A campaign narrative reaches the day after Caesar’s crossing of the Adriatic, a failed siege, and pressure on Pompey from his own officers. A second narrative, built around Caesar’s own chapters, has Pompey quit Italy, Caesar land in the east, and the armies face each other at last in Greece. The march, the siege, and the officers’ pressure are not the common cause. The cause is the meeting of Caesar and Pompey at Pharsalus on that date.',
+      what: 'Caesar won. Pompey’s larger following did not save him. The campaign narrative stresses veteran legions against a more numerous enemy, and a commander who left his camp in disguise. The account drawn from Caesar’s book stresses experienced soldiers beating a greater host, a sunset survey of dead senators, and a toll of almost 6,000. Disguise, the quoted remark, and the toll are absent from one side or the other. What both narratives describe is Julius Caesar’s defeat of Pompey at Pharsalus on 9 August 48 BCE.',
+      consequence: 'The senatorial army in Greece had failed, and Caesar’s victory was the decisive one of that civil war. One narrative continues to Egypt and to Pompey’s murder on the shore. The other treats the field as the close of republican government and the opening of Caesar’s sole power, and it does not tell the murder. Constitutional language and the death abroad are therefore omitted. The result both narratives allow is Caesar’s success against Pompey at Pharsalus, and the defeat of the army Pompey had brought there.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Pharsalus', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/pharsalus-48-bce/', publisher: 'Livius' },
+  ],
+};
+
+export const actium31: EraEvent = {
+  id: 'actium_31',
+  date: '-31-09-02',
+  precision: 'day',
+  title: 'Battle of Actium',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Roman Republic', 'Ptolemaic Egypt'],
+  figures: ['octavian', 'mark_antony', 'marcus_agrippa', 'cleopatra_vii'],
+  note: 'Both accounts date the naval battle to 2 September 31 BCE at Actium and say Octavian defeated Mark Antony. Both name Cleopatra and Agrippa. One account places the fight in the Ionian Sea near the promontory of Actium in Greece. The other says Antony held the peninsula called Actium and that the battle was fought on the afternoon of 2 September 31. Ship numbers are not the same, so none is given.',
+  mapNote: 'Actium is the Greek promontory where Octavian’s fleet defeated Mark Antony and Cleopatra on 2 September 31 BCE.',
+  levels: {
+    primary: {
+      cause: 'On 2 September 31 BCE Octavian’s fleet, with Agrippa, met the ships of Mark Antony and Cleopatra at Actium in Greece.',
+      what: 'The naval battle at Actium ended with the defeat of Antony and Cleopatra by Octavian and Agrippa.',
+      consequence: 'Octavian won at Actium, and the fleet of Antony and Cleopatra was beaten.',
+    },
+    secondary: {
+      cause: 'Octavian and Mark Antony had come to war after years of rivalry. Cleopatra, queen of Ptolemaic Egypt, was with Antony. Agrippa commanded ships for Octavian. Both accounts place a naval battle at Actium on 2 September 31 BCE. One account sets it in the Ionian Sea, near the promontory and the old Roman colony of Actium in Greece. The other says Antony occupied the southern peninsula, whose name means promontory, and that hunger forced him to break out by sea. The cause used here is that fleet action at Actium, not the ship totals printed apart.',
+      what: 'The decisive fight was on the afternoon of 2 September. Octavian and Agrippa defeated Antony. Cleopatra’s ships were in the battle, and she and Antony got through to open water, while the rest of Antony’s navy was beaten. One account stresses a clash of fleets and a later pursuit. The other describes a centre that broke, sails raised for the south wind, and then the surrender of the legionaries Antony left behind. Counts of ships and legions are not shared. The course both support is Octavian’s naval victory at Actium on that day.',
+      consequence: 'Antony and Cleopatra had lost the fleet action, and Octavian held the victory. One account follows them to Alexandria and to their deaths the next year, and it looks ahead to the name Augustus. The other says Antony had escaped the gulf but lost his army, his reputation, and the war, and that his soldiers gave themselves up at once. The deaths, the new name, and the immediate surrender are not all in both accounts. The result kept here is Octavian’s defeat of Antony and Cleopatra at Actium on 2 September 31 BCE.',
+    },
+    university: {
+      cause: 'Actium is the naval battle of 2 September 31 BCE, fought in Greece between Octavian and Mark Antony, with Cleopatra’s fleet on Antony’s side and Agrippa at sea for Octavian. A battle narrative calls Actium a promontory and a former colony, and it puts the water in the Ionian Sea. A second narrative has Antony camp on the southern peninsula, build toward the northern headland, and then accept battle because Agrippa had cut his supplies. Rivalry since Caesar’s death, winter quarters, and paper strengths of legions are told at greater length on one side or the other. The cause is the decision to fight by sea at Actium on that September day.',
+      what: 'Octavian’s fleet won. Antony did not. Cleopatra’s squadron was present, passed through the fighting, and went on with Antony, while the ships they left were defeated by Agrippa and Octavian. One narrative frames the day as the climax of their rivalry and gives round totals of ships and infantry. The other sets the hour in the afternoon, names the wind, and has the abandoned crews lose heart after their commanders sailed. Totals, the wind, and the hour beyond the date itself are not common to both. What both describe is a naval defeat of Antony and Cleopatra at Actium on 2 September 31 BCE.',
+      consequence: 'The war’s decisive sea fight had gone to Octavian. Antony and Cleopatra were no longer masters of the water at Actium, and Agrippa’s ships had done much of the winning. One narrative pursues the losers to Egypt, records their deaths in the following year, and continues to the title Augustus. The other stops at a strategic defeat: the army given up, the commander’s name damaged, and no remaining chance to win. Egyptian deaths and a new reign-name are absent from that second telling. The result both allow is Octavian’s victory over Antony and Cleopatra on 2 September 31 BCE.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Actium', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/actium-31-bce/', publisher: 'Livius' },
+  ],
+};
+
+export const hannibal: EraFigure = {
+  id: 'hannibal',
+  name: 'Hannibal',
+  role: 'commander',
+  country: 'Carthage',
+  allegiance: 'Carthage',
+  note: 'One account names the Roman consuls at Cannae and gives a Roman strength near 86,000. The other says Hannibal was thirty when he entered Capua after the victory, and it gives different strengths. The life uses the shared victory only.',
+  bio: {
+    primary: 'Hannibal was the Carthaginian commander who, on 2 August 216 BCE, destroyed a Roman army at Cannae in Italy.',
+    secondary: 'Hannibal commanded Carthage’s army in Italy during the Second Punic War. On 2 August 216 BCE he fought at Cannae, on the east coast, and destroyed the Roman army the consuls had brought against him. One account names those consuls and calls the village Apulian. The other leaves them unnamed, sets the fight on the second of August, and later says he entered Capua. The life they share is the commander who won at Cannae in 216 BCE.',
+    university: 'Hannibal is the Carthaginian general whose army met Rome at Cannae and destroyed it on 2 August 216 BCE, in the Second Punic War. A battle narrative places the ancient village in Apulia and names the consuls he faced. A life written around his career says the Senate forced a decisive action in 216, that the fight opened on the second of August on the Italian east coast, and that he was thirty when he rode into Capua afterwards. The consuls’ names, his age, and the armies’ sizes are not printed alike, so the life omits them. What both affirm is his command at Cannae and the Roman defeat there.',
+  },
+  sources: cannae216.sources,
+};
+
+export const perseus: EraFigure = {
+  id: 'perseus',
+  name: 'Perseus',
+  role: 'King of Macedon',
+  country: 'Macedon',
+  allegiance: 'Macedon',
+  note: 'One account calls him a prisoner after Pydna and names the Roman consul. The other says he left the field and does not name that consul. Both say about 20,000 of his men were killed on 22 June 168 BCE.',
+  bio: {
+    primary: 'Perseus, king of Macedon, lost to a Roman army at Pydna on 22 June 168 BCE, in the Third Macedonian War.',
+    secondary: 'Perseus was king of Macedon in the Third Macedonian War. On 22 June 168 BCE his army fought the Romans near Pydna and was defeated, with about 20,000 of his men killed. One account calls him a prisoner and names the Roman consul. The other has him leave the field with the cavalry and does not print that consul’s name. The life they share is the king whose army lost at Pydna on that day.',
+    university: 'Perseus is the Macedonian king whose army Rome defeated at Pydna on 22 June 168 BCE. The battle belongs to the Third Macedonian War. A short history of the reign has him provoke the war and, after the day, treats him as a prisoner, under a named Roman consul. A narrative taken from Livy has him order the phalanx forward and then leave with the horse while the infantry were cut down, about 20,000 of them dead. Captivity, the consul’s name, and the manner of his departure are not in both. The life both affirm is his kingship and the loss of his army at Pydna.',
+  },
+  sources: pydna168.sources,
+};
+
+export const antigonusI: EraFigure = {
+  id: 'antigonus_i',
+  name: 'Antigonus I',
+  role: 'commander',
+  country: 'Macedon',
+  allegiance: 'Macedon',
+  note: 'One account calls him Monophthalmus and says javelins killed him. The other calls him the One-Eyed and, citing Plutarch, a hail of spears. Both say he was killed at Ipsus in 301 BCE.',
+  bio: {
+    primary: 'Antigonus the One-Eyed was killed at Ipsus in 301 BCE, when Lysimachus, Cassander, and Seleucus defeated him and his son Demetrius.',
+    secondary: 'Antigonus, called the One-Eyed, fought the successors of Alexander at Ipsus in Phrygia in 301 BCE. He and his son Demetrius were defeated by Lysimachus, Cassander, and Seleucus, and Antigonus was killed. One account says javelins thrown by skirmishers struck him down. The other cites Plutarch for a hail of spears. The life they share is the commander who died in that defeat.',
+    university: 'Antigonus I, the One-Eyed, is the successor of Alexander who fell at Ipsus in 301 BCE. He brought his son Demetrius against Lysimachus, Cassander, and Seleucus, and he lost both the battle and his life. A campaign history has allied infantry surround him in the centre and skirmishers kill him with javelins. A second history quotes Plutarch for spears and then the son’s retreat. The missile is not the same, so it is omitted. What both affirm is his command at Ipsus, his defeat, and his death in 301 BCE.',
+  },
+  sources: ipsus301.sources,
+};
+
+export const demetriusI: EraFigure = {
+  id: 'demetrius_i',
+  name: 'Demetrius',
+  role: 'commander',
+  country: 'Macedon',
+  allegiance: 'Macedon',
+  note: 'One account calls him Demetrius Poliorcetes and says he retreated with a small force. The other says he escaped with 5,000 infantry and 4,000 cavalry. Both say he was defeated with his father at Ipsus and left the field.',
+  bio: {
+    primary: 'Demetrius, son of Antigonus, was defeated with his father at Ipsus in 301 BCE and left the field alive.',
+    secondary: 'Demetrius fought beside Antigonus at Ipsus in 301 BCE and was defeated with him by Lysimachus, Cassander, and Seleucus. Antigonus was killed. Demetrius got away. One account gives him 5,000 infantry and 4,000 cavalry on the road out. The other says he retreated with a small army after his father’s death. The life they share is the son who lost at Ipsus and survived.',
+    university: 'Demetrius is the son who stood with Antigonus at Ipsus in 301 BCE and did not die there. The allies were Lysimachus, Cassander, and Seleucus. They defeated father and son, and the father was killed. A detailed narrative has Demetrius recover several thousand men and sail toward Greece. Another, following the ancient life of him, has him retreat once he understood the day was lost. The size of the remnant and the road he took are not shared. The life both affirm is his place in the defeat at Ipsus and his escape from it.',
+  },
+  sources: ipsus301.sources,
+};
+
+export const cassander: EraFigure = {
+  id: 'cassander',
+  name: 'Cassander',
+  role: 'commander',
+  country: 'Macedon',
+  allegiance: 'Macedon',
+  note: 'One account calls him ruler of Macedon in the sentence on the battle. The other places him in Macedonia and Greece and names him among the victors at Ipsus. The life uses the victory and the Macedonian command.',
+  bio: {
+    primary: 'Cassander, ruler in Macedon, was one of the three commanders who defeated Antigonus and Demetrius at Ipsus in 301 BCE.',
+    secondary: 'Cassander held Macedon and fought at Ipsus in 301 BCE on the side that beat Antigonus. With him were Lysimachus and Seleucus. Antigonus was killed, and Demetrius was driven off. One account names Cassander in the same breath as ruler of Macedon. The other sets his power in Macedonia and Greece and then lists him among the victors in Phrygia. The life they share is that victory at Ipsus.',
+    university: 'Cassander is the Macedonian ruler who, in 301 BCE, helped to defeat Antigonus and Demetrius at Ipsus in Phrygia. Lysimachus and Seleucus were his partners in that success, and Antigonus was killed. A history of the battle calls Cassander ruler of Macedon in the line that sets out the coalition. Another history has him active in Macedonia and Greece before the armies met, and then names him with the victors. No separate exploit of his on the day is printed by both. The life is his share in the allied victory at Ipsus.',
+  },
+  sources: ipsus301.sources,
+};
+
+export const lysimachus: EraFigure = {
+  id: 'lysimachus',
+  name: 'Lysimachus',
+  role: 'commander',
+  country: 'Thrace',
+  allegiance: 'Thrace',
+  note: 'Both accounts call Lysimachus a ruler of Thrace and name him among those who defeated Antigonus at Ipsus in 301 BCE.',
+  bio: {
+    primary: 'Lysimachus, ruler of Thrace, defeated Antigonus and Demetrius at Ipsus in 301 BCE, together with Cassander and Seleucus.',
+    secondary: 'Lysimachus ruled Thrace and was one of the three allies who fought Antigonus at Ipsus in 301 BCE. Cassander and Seleucus fought with him. They won, and Antigonus was killed. One account has Lysimachus invade Asia Minor before the battle and then stand in the coalition. The other names him among the victors once Antigonus had been isolated in Phrygia. The life they share is the Thracian ruler’s victory at Ipsus.',
+    university: 'Lysimachus is the ruler of Thrace who joined Cassander and Seleucus against Antigonus and Demetrius at Ipsus in 301 BCE. The allies won, and Antigonus died on the field. A long narrative has Lysimachus cross into Asia, take cities, and then form the army that was nearly trapped before Seleucus came up. A shorter one is content to name him with the victors of the Fourth War of the successors. The Asian march is fuller than both will support in the same words. The life both affirm is his rule in Thrace and his part in the victory at Ipsus.',
+  },
+  sources: ipsus301.sources,
+};
+
+export const seleucusI: EraFigure = {
+  id: 'seleucus_i',
+  name: 'Seleucus I',
+  role: 'commander',
+  country: 'Macedon',
+  allegiance: 'Macedon',
+  note: 'One account calls him ruler of Babylonia and Persia. The other says he had taken the eastern satrapies and built a power of his own. Both name him among the victors at Ipsus in 301 BCE.',
+  bio: {
+    primary: 'Seleucus was one of the three commanders who defeated Antigonus and Demetrius at Ipsus in 301 BCE, and Antigonus was killed.',
+    secondary: 'Seleucus I Nicator fought at Ipsus in 301 BCE with Lysimachus and Cassander. Together they defeated Antigonus and Demetrius, and Antigonus was killed. One account calls Seleucus the ruler of Babylonia and Persia. The other says he had already taken the eastern satrapies and made a realm of his own. Those lands are not named alike. The life they share is his place in the victory at Ipsus.',
+    university: 'Seleucus I Nicator is the successor who stood with Lysimachus and Cassander at Ipsus in 301 BCE and helped to destroy Antigonus’s army. Demetrius was defeated with his father, and Antigonus was killed. A battle history gives Seleucus Babylonia and Persia, and a great number of elephants. Another history stresses the eastern satrapies he had seized, and the elephants that later blocked a retreat, without using the same provincial titles. Elephants and the names of the provinces are therefore left out. The life both affirm is his command in the allied victory at Ipsus.',
+  },
+  sources: ipsus301.sources,
+};
+
+export const marcusCrassus: EraFigure = {
+  id: 'marcus_crassus',
+  name: 'Marcus Licinius Crassus',
+  role: 'commander',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'One account says he died in June, or on 9 June by Ovid, after a desert march. The other says 53 BCE with no month, denies a desert, and says he was captured before he was killed. Both say Surena defeated him at Carrhae and that he was killed.',
+  bio: {
+    primary: 'Marcus Licinius Crassus, a Roman triumvir, was defeated and killed by Surena at Carrhae, the town of Harran, in 53 BCE.',
+    secondary: 'Crassus was a member of the Roman triumvirate who led an army against Parthia. In 53 BCE Surena defeated him near Carrhae, which both accounts identify with Harran, and Crassus was killed. One account adds June, a desert, and the loss of most of the army. The other has him seized at a parley and killed, and it will not call the country a desert. The life they share is the triumvir who died in that defeat.',
+    university: 'Marcus Licinius Crassus is the Roman triumvir whom the Parthian general Surena defeated and killed at Carrhae in 53 BCE. Both accounts equate that town with Harran. A battle narrative has him invade without a settled month in the opening sentence, then offers June and a death with most of his soldiers on open ground. A study of Harran dates the disaster to 53 BCE, has him taken at a conference, and insists the steppe was not the cause. Month, desert, and capture are not common. The life both affirm is his command of the invasion and his death after the defeat at Carrhae.',
+  },
+  sources: carrhae53.sources,
+};
+
+export const surena: EraFigure = {
+  id: 'surena',
+  name: 'Surena',
+  role: 'commander',
+  country: 'Parthian Empire',
+  allegiance: 'Parthian Empire',
+  note: 'Both accounts call Surena the Parthian general who defeated Crassus at Carrhae in 53 BCE. One stresses cavalry. The other stresses numbers, supply, and a conference at which Crassus was taken.',
+  bio: {
+    primary: 'Surena was the Parthian general who defeated the Roman army of Crassus at Carrhae in 53 BCE and brought about his death.',
+    secondary: 'Surena commanded the Parthian army that fought Marcus Licinius Crassus at Carrhae, or Harran, in 53 BCE. He won, and Crassus was killed. He was serving King Orodes. One account gives him cataphracts and horse-archers on flat ground. The other says his men outmatched the legions in supply and quality, and that he summoned Crassus to a talk. The life they share is the general who won at Carrhae.',
+    university: 'Surena is the Parthian general, in the service of King Orodes, who defeated Marcus Licinius Crassus at Carrhae in 53 BCE. The Roman commander was killed. A battle narrative fills Surena’s force with armoured horsemen and mounted bowmen and has them exhaust the legions. A study of the town argues that Parthian numbers and supply, not a desert trick, decided the day, and that Surena then drew Crassus into a fatal meeting. Cavalry types and the meeting are each told once. The life both affirm is his command at Carrhae and the victory over Crassus.',
+  },
+  sources: carrhae53.sources,
+};
+
+export const juliusCaesar: EraFigure = {
+  id: 'julius_caesar',
+  name: 'Julius Caesar',
+  role: 'commander',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'One account follows Pompey to Egypt after Pharsalus. The other has Caesar survey the dead and call the day the end of the republic. Both say he defeated Pompey at Pharsalus on 9 August 48 BCE.',
+  bio: {
+    primary: 'Julius Caesar defeated Pompey at Pharsalus in Greece on 9 August 48 BCE, in the Roman civil war.',
+    secondary: 'Julius Caesar commanded the army that fought Pompey at Pharsalus on 9 August 48 BCE. He won. The battle was the decisive action of their civil war in Greece. One account says his veterans beat a larger senatorial host and that Pompey fled. The other says Caesar’s experienced men overcame Pompey’s greater numbers. The life they share is the commander who won at Pharsalus on that day.',
+    university: 'Julius Caesar is the Roman general who defeated Pompey at Pharsalus on 9 August 48 BCE. The place was in Greece, and the war was the civil war between Caesar and the senatorial army. A campaign narrative stresses his veteran legions, Pompey’s reluctance, and a flight from the camp. An account built on Caesar’s own book stresses experience against numbers and a remark over the dead at sunset. Flight, remark, and any count of the killed are not all in both. The life both affirm is his command and his victory over Pompey at Pharsalus.',
+  },
+  sources: pharsalus48.sources,
+};
+
+export const pompey: EraFigure = {
+  id: 'pompey',
+  name: 'Pompey',
+  role: 'commander',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'One account calls him Pompey and follows him to his death in Egypt. The other calls him Pompey the Great and does not tell that death. Both say Caesar defeated him at Pharsalus on 9 August 48 BCE.',
+  bio: {
+    primary: 'Pompey commanded the senatorial army that Julius Caesar defeated at Pharsalus in Greece on 9 August 48 BCE.',
+    secondary: 'Pompey led the army of the Roman Senate against Julius Caesar. On 9 August 48 BCE they fought at Pharsalus, and Caesar won. One account says Pompey had more men and many senators with him, then left the camp. The other calls him Pompey the Great and says his larger army was beaten by Caesar’s veterans. The life they share is the commander who lost at Pharsalus.',
+    university: 'Pompey is the Roman leader whose army Julius Caesar defeated at Pharsalus on 9 August 48 BCE. He commanded the forces that stood for the Senate, in Greece. A campaign narrative gives him the larger host, the sympathy of many senators, and a reluctant engagement, then a flight. A second narrative styles him Pompey the Great, has him quit Italy before the Greek campaign, and ends his part at the lost battle. The Egyptian death told in one account is absent from the other, so it is omitted. The life both affirm is his command against Caesar and his defeat at Pharsalus.',
+  },
+  sources: pharsalus48.sources,
+};
+
+export const octavian: EraFigure = {
+  id: 'octavian',
+  name: 'Octavian',
+  role: 'commander',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'One account follows the victory to the title Augustus in 27 BCE and to deaths at Alexandria in 30 BCE. The other says that after Actium he could begin to rule alone. Both say he defeated Mark Antony at Actium on 2 September 31 BCE.',
+  bio: {
+    primary: 'Octavian defeated Mark Antony and Cleopatra in the naval battle at Actium on 2 September 31 BCE, with Agrippa commanding ships for him.',
+    secondary: 'Octavian fought Mark Antony at Actium on 2 September 31 BCE and won the naval battle. Agrippa led ships on his side. Cleopatra’s fleet was with Antony. One account sets the fight in the Ionian Sea off the Greek promontory. The other says the afternoon action let Antony break out, yet cost him the army and the war. The life they share is the commander who won at Actium.',
+    university: 'Octavian is the Roman leader who defeated Mark Antony and Cleopatra at Actium on 2 September 31 BCE. Agrippa handled a fleet for him. A battle narrative places the colony and the promontory in Greece and continues the story to Alexandria and to the later name Augustus. A second narrative has him refuse battle on land, win at sea on the afternoon of 2 September 31, and receive the surrender of Antony’s legionaries. The later name, the deaths, and the surrender are not all shared. The life both affirm is his command and his naval victory at Actium.',
+  },
+  sources: actium31.sources,
+};
+
+export const markAntony: EraFigure = {
+  id: 'mark_antony',
+  name: 'Mark Antony',
+  role: 'commander',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'One account dates his death, with Cleopatra’s, to the fall of Alexandria in 30 BCE. The other says that at Actium he escaped the gulf but lost the army and the war. Both say Octavian defeated him on 2 September 31 BCE.',
+  bio: {
+    primary: 'Mark Antony, with Cleopatra’s fleet, was defeated by Octavian at the naval battle of Actium on 2 September 31 BCE.',
+    secondary: 'Mark Antony brought a fleet to Actium, with Cleopatra, and fought Octavian on 2 September 31 BCE. He lost the naval battle. Agrippa was among the commanders on the winning side. One account has Antony and Cleopatra sail clear while the rest of the fleet was beaten. The other follows them only as far as the defeat that decided the rivalry. The life they share is the commander who lost at Actium.',
+    university: 'Mark Antony is the Roman commander whom Octavian defeated at Actium on 2 September 31 BCE. Cleopatra’s ships fought on his side. A battle narrative sets his camp at the promontory in Greece and treats the day as the climax of a long rivalry. A second narrative has him occupy the peninsula, break out through the centre in the afternoon, and lose the war by leaving his men. Escape, the abandoned legions, and a death the next year are not printed by both. The life both affirm is his command of the fleet that lost at Actium.',
+  },
+  sources: actium31.sources,
+};
+
+export const marcusAgrippa: EraFigure = {
+  id: 'marcus_agrippa',
+  name: 'Marcus Agrippa',
+  role: 'commander',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'One account calls him Marcus Vipsanius Agrippa and gives him a large share of the fleet. The other calls him Octavian’s admiral and right-hand man. Both place him at Actium on 2 September 31 BCE, on the side that won.',
+  bio: {
+    primary: 'Marcus Agrippa commanded ships for Octavian and helped defeat Mark Antony and Cleopatra at Actium on 2 September 31 BCE.',
+    secondary: 'Agrippa was Octavian’s admiral at the naval battle of Actium on 2 September 31 BCE. He fought on the side that beat Mark Antony and Cleopatra. One account says he led Octavian’s fleet and had already cut Antony’s route south. The other says he seized positions in the Peloponnese and then defeated the ships Antony left behind. The life they share is the commander who won at sea with Octavian.',
+    university: 'Marcus Agrippa is the commander who handled a fleet for Octavian at Actium on 2 September 31 BCE and shared in the defeat of Mark Antony and Cleopatra. A battle narrative names him Marcus Vipsanius Agrippa, gives him the maritime command, and credits him with cutting Antony off from Egypt. A second narrative calls him a trusted admiral, has him isolate Antony before the day, and then has him, with Octavian, beat the crews who did not sail away. The full name and the Peloponnesian raids are fuller than both state in the same form. The life both affirm is his naval command in Octavian’s victory at Actium.',
+  },
+  sources: actium31.sources,
+};
+
+export const cleopatraVii: EraFigure = {
+  id: 'cleopatra_vii',
+  name: 'Cleopatra VII',
+  role: 'queen',
+  country: 'Ptolemaic Egypt',
+  allegiance: 'Ptolemaic Egypt',
+  note: 'One account dates her death to 30 BCE at Alexandria. The other says her ships, carrying the treasury, passed through the line at Actium and sailed south with Antony. Both place her fleet with Antony on 2 September 31 BCE, on the side Octavian defeated.',
+  bio: {
+    primary: 'Cleopatra VII, queen of Ptolemaic Egypt, brought her fleet to Actium with Mark Antony and was defeated there on 2 September 31 BCE.',
+    secondary: 'Cleopatra was queen of Ptolemaic Egypt and allied with Mark Antony. On 2 September 31 BCE her ships were in the naval battle at Actium, and Octavian’s fleet defeated that side. One account calls the fight a battle of their combined fleets. The other says her squadron carried the treasury through a gap and sailed south with Antony. The life they share is the queen whose fleet lost at Actium.',
+    university: 'Cleopatra VII is the Ptolemaic queen whose ships fought beside Mark Antony at Actium on 2 September 31 BCE. Octavian, with Agrippa, won the naval battle. A battle narrative names her as joint commander of the fleet that Octavian met in the Ionian Sea, and it later tells her death in Egypt. A second narrative has her treasury-ships pass the centre and run before the wind with Antony, while the men they left were beaten. The treasury, the wind, and her death are not in both. The life both affirm is her command of an Egyptian fleet at Actium and its defeat.',
+  },
+  sources: actium31.sources,
+};
+
+const cannae216Place: EraLine = {
+  id: 'cannae_216_place',
+  name: 'Cannae',
+  from: '-216-08-02',
+  to: '-216-08-02',
+  domain: 'land',
+  mover: 'Carthage',
+  summary: 'On 2 August 216 BCE Hannibal’s Carthaginian army destroyed a Roman army at Cannae in Italy.',
+  waypoints: [{ name: 'Cannae', lat: 41.2971818, lng: 16.1511430 }],
+  sources: cannae216.sources,
+};
+
+const pydna168Place: EraLine = {
+  id: 'pydna_168_place',
+  name: 'Pydna',
+  from: '-168-06-22',
+  to: '-168-06-22',
+  domain: 'land',
+  mover: 'Roman Republic',
+  summary: 'On 22 June 168 BCE a Roman army defeated King Perseus of Macedon at Pydna.',
+  waypoints: [{ name: 'Pydna', lat: 40.3989215, lng: 22.6167419 }],
+  sources: pydna168.sources,
+};
+
+const carrhae53Place: EraLine = {
+  id: 'carrhae_53_place',
+  name: 'Carrhae',
+  from: '-53',
+  to: '-53',
+  domain: 'land',
+  mover: 'Parthian Empire',
+  summary: 'In 53 BCE the Parthian general Surena defeated and killed the Roman general Crassus at Carrhae, the town of Harran.',
+  waypoints: [{ name: 'Harran', lat: 36.8710059, lng: 39.0251364 }],
+  sources: carrhae53.sources,
+};
+
+const pharsalus48Place: EraLine = {
+  id: 'pharsalus_48_place',
+  name: 'Pharsalus',
+  from: '-48-08-09',
+  to: '-48-08-09',
+  domain: 'land',
+  mover: 'Roman Republic',
+  summary: 'On 9 August 48 BCE Julius Caesar defeated Pompey at Pharsalus in Greece.',
+  waypoints: [{ name: 'Pharsalus', lat: 39.3627108, lng: 22.2835063 }],
+  sources: pharsalus48.sources,
+};
+
+const actium31Place: EraLine = {
+  id: 'actium_31_place',
+  name: 'Actium',
+  from: '-31-09-02',
+  to: '-31-09-02',
+  domain: 'sea',
+  mover: 'Roman Republic',
+  summary: 'On 2 September 31 BCE Octavian’s fleet defeated Mark Antony and Cleopatra at Actium in Greece.',
+  waypoints: [{ name: 'Actium', lat: 38.9454816, lng: 20.7610839 }],
+  sources: actium31.sources,
+};
+
+export const ANTIQUITY_300_1_EVENTS: EraEvent[] = [
+  ipsus301,
+  cannae216,
+  pydna168,
+  carrhae53,
+  pharsalus48,
+  actium31,
+];
+
+export const ANTIQUITY_300_1_FIGURES: EraFigure[] = [
+  antigonusI,
+  demetriusI,
+  cassander,
+  lysimachus,
+  seleucusI,
+  hannibal,
+  perseus,
+  marcusCrassus,
+  surena,
+  juliusCaesar,
+  pompey,
+  octavian,
+  markAntony,
+  marcusAgrippa,
+  cleopatraVii,
+];
+
+export const ANTIQUITY_300_1_LINES: EraLine[] = [
+  cannae216Place,
+  pydna168Place,
+  carrhae53Place,
+  pharsalus48Place,
+  actium31Place,
+];
+
+export const ANTIQUITY_300_1_LINKS: EraLink[] = [
+  { lineId: 'cannae_216_place', eventId: 'cannae_216', at: 0 },
+  { lineId: 'pydna_168_place', eventId: 'pydna_168', at: 0 },
+  { lineId: 'carrhae_53_place', eventId: 'carrhae_53', at: 0 },
+  { lineId: 'pharsalus_48_place', eventId: 'pharsalus_48', at: 0 },
+  { lineId: 'actium_31_place', eventId: 'actium_31', at: 0 },
+];

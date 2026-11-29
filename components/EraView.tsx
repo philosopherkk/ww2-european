@@ -10,7 +10,7 @@ import ListenButton from '@/components/ListenButton';
 import StorySteps from '@/components/StorySteps';
 import type { EraMapExtent } from '@/components/EraMap';
 import { africaCamera, asiaCamera, eraCoverage, oceaniaCamera } from '@/lib/continents';
-import { eraKindEmoji, eraKindLabel, eraLongDate } from '@/lib/eras/format';
+import { eraDateValue, eraKindEmoji, eraKindLabel, eraLongDate, eraYearLabel, eraYearNumber } from '@/lib/eras/format';
 import type { EraSearchRecord } from '@/lib/eras/search';
 import type { EraEvent, EraFigure, EraLevelText, EraPeriod } from '@/lib/eras/types';
 import {
@@ -57,7 +57,7 @@ const HEADINGS: Record<ReadingLevel, { cause: string; what: string; consequence:
 };
 
 function eventYear(iso: string): number {
-  const year = Number(iso.slice(0, 4));
+  const year = eraYearNumber(iso);
   return Number.isFinite(year) ? year : 0;
 }
 
@@ -102,6 +102,7 @@ export default function EraView({
 
   const safeIdx = years.length === 0 ? 0 : Math.min(yearIdx, years.length - 1);
   const year = years[safeIdx];
+  const yearLabel = year != null ? eraYearLabel(year) : '';
   const last = Math.max(years.length - 1, 0);
   const visible = useMemo(
     () => events.filter((event) => year != null && eventYear(event.date) === year),
@@ -173,7 +174,7 @@ export default function EraView({
       } else if (figureId && figures.some((item) => item.id === figureId)) {
         const linked = events
           .filter((item) => item.figures.includes(figureId))
-          .sort((a, b) => a.date.localeCompare(b.date))[0];
+          .sort((a, b) => eraDateValue(a.date) - eraDateValue(b.date))[0];
         if (linked) {
           const index = years.indexOf(eventYear(linked.date));
           if (index >= 0) setYearIdx(index);
@@ -294,7 +295,7 @@ export default function EraView({
   function openFigure(id: string) {
     const linked = events
       .filter((item) => item.figures.includes(id))
-      .sort((a, b) => a.date.localeCompare(b.date))[0];
+      .sort((a, b) => eraDateValue(a.date) - eraDateValue(b.date))[0];
     if (linked) {
       const index = years.indexOf(eventYear(linked.date));
       if (index >= 0) setYearIdx(index);
@@ -388,7 +389,7 @@ export default function EraView({
               >
                 <ChevronLeft size={20} />
               </button>
-              <label className="relative min-w-0 flex-1 lg:w-[190px] lg:flex-none">
+              <label className="relative min-w-0 flex-1 lg:w-[220px] lg:flex-none">
                 <span className="sr-only">Choose year</span>
                 <select
                   aria-label="Choose year"
@@ -398,7 +399,7 @@ export default function EraView({
                 >
                   {years.map((item, index) => (
                     <option key={item} value={index}>
-                      {item}
+                      {eraYearLabel(item)}
                     </option>
                   ))}
                 </select>
@@ -438,7 +439,7 @@ export default function EraView({
                 max={last}
                 value={safeIdx}
                 aria-label="Year on the timeline"
-                aria-valuetext={year != null ? String(year) : period.label}
+                aria-valuetext={yearLabel || period.label}
                 onChange={(e) => chooseYear(Number(e.target.value))}
                 style={{ '--fill': `${fill}%` } as React.CSSProperties}
                 className="month-slider block w-full"
@@ -454,7 +455,7 @@ export default function EraView({
                       item === year ? 'font-bold text-red-900' : 'text-stone-600'
                     }`}
                   >
-                    {item}
+                    {eraYearLabel(item)}
                   </button>
                 ))}
               </div>
@@ -501,7 +502,7 @@ export default function EraView({
               <p className="mt-2 text-sm leading-relaxed text-stone-700">No march is drawn.</p>
             ) : (
               <p className="mt-2 text-sm leading-relaxed text-stone-700">
-                {year}. {marchLines.map((line) => line.name).join(' ')}
+                {yearLabel}. {marchLines.map((line) => line.name).join(' ')}
               </p>
             )}
             {placedNames.length > 0 && (
@@ -562,7 +563,7 @@ export default function EraView({
       <footer className="border-t border-stone-300 bg-white">
         <div className="mx-auto max-w-[1400px] px-4 py-5 text-xs leading-relaxed text-stone-600">
           <p>
-            {year != null ? `${year}. ` : ''}Basemap: OpenStreetMap. No historical frontier is drawn.
+            {yearLabel ? `${yearLabel}. ` : ''}Basemap: OpenStreetMap. No historical frontier is drawn.
           </p>
         </div>
       </footer>

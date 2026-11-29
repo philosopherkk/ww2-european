@@ -85,6 +85,19 @@ import {
   williamIii,
   wonKyun,
   yiSunSin,
+  christopherNewport,
+  jamestown1607,
+  jamestown1607Links,
+  jamestown1607Place,
+  johnSmith,
+  pedroMenendez,
+  quebec1608,
+  quebec1608Links,
+  quebec1608Place,
+  samuelDeChamplain,
+  stAugustine1565,
+  stAugustine1565Links,
+  stAugustine1565Place,
 } from '@/lib/eras/fill-early-modern';
 import { plassey1757, robertClive, sirajUdDaulah } from '@/lib/eras/sourced-batch-2';
 import { johnOfAustria, lepanto1571 } from '@/lib/eras/sourced-batch-3';
@@ -342,6 +355,15 @@ export const EARLY_MODERN: EraPeriod = {
       lines: [aschaffenburgHanau1743, rocroi1643Place, poltava1709Place],
       figures: [greatConde, peterI, charlesXii, georgeIi, dukeOfNoailles, dukeOfGramont],
       links: [...aschaffenburgHanauLinks, ...rocroi1643Links, ...poltava1709Links],
+    },
+    {
+      id: 'early-modern-fill-5',
+      title: 'St Augustine, Jamestown, and Quebec',
+      monthLabel: 'September 1565 – July 1608',
+      events: [stAugustine1565, jamestown1607, quebec1608],
+      lines: [stAugustine1565Place, jamestown1607Place, quebec1608Place],
+      figures: [pedroMenendez, christopherNewport, johnSmith, samuelDeChamplain],
+      links: [...stAugustine1565Links, ...jamestown1607Links, ...quebec1608Links],
     },
   ],
 };

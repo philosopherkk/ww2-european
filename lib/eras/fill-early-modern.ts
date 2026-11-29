@@ -1904,3 +1904,316 @@ export const boyne1690Links: EraLink[] = [
     "at": 0
   }
 ];
+
+export const stAugustine1565: EraEvent = {
+  "id": "st_augustine_1565",
+  "date": "1565-09-08",
+  "precision": "day",
+  "title": "Founding of St Augustine",
+  "kind": "invasion",
+  "fronts": [
+    "americas"
+  ],
+  "countries": [
+    "Spain"
+  ],
+  "figures": [
+    "pedro_menendez"
+  ],
+  "note": "One account calls Menéndez Florida’s first governor and says the ships sighted land on 28 August. The other says he landed among the Timucua. A French fort and a chaplain’s mass are in one account only. Both date the founding of St Augustine in Florida by the Spanish admiral Pedro Menéndez de Avilés to 8 September 1565.",
+  "mapNote": "St Augustine is the Florida town Pedro Menéndez de Avilés founded on the Atlantic coast on 8 September 1565.",
+  "levels": {
+    "primary": {
+      "cause": "Pedro Menéndez de Avilés, a Spanish admiral, undertook to establish a Spanish colony on the coast of Florida.",
+      "what": "On 8 September 1565 he founded St Augustine in Florida and gave the settlement that name.",
+      "consequence": "Spain then held St Augustine, the Florida settlement Menéndez had founded on that day."
+    },
+    "secondary": {
+      "cause": "Spain’s admiral Pedro Menéndez de Avilés carried a colony to the Atlantic shore of Florida. One account calls him Florida’s first governor and says his ships had sighted land on 28 August, the feast of St Augustine, eleven days before the town was begun. The other says he landed among the Timucua and established the colony there. The governor’s title, the earlier landfall, and the Timucua are each in one account. The cause both support is Menéndez’s voyage to found a Spanish colony in Florida.",
+      "what": "On 8 September 1565 Menéndez founded the settlement and named it St Augustine. One account says the Spanish admiral founded it that day on the Atlantic coast of northeastern Florida. The other says he named it St Augustine on that date after landing in Florida and establishing the colony. A mission, a mass, and a French fort to the north are told in a single account. The course both record is the founding of St Augustine in Florida on 8 September 1565 by Pedro Menéndez de Avilés.",
+      "consequence": "The Spanish settlement at St Augustine endured. One account calls it the oldest continuously inhabited European-established settlement in the contiguous United States. The other calls it the oldest continuously occupied European town in the United States, already old when the English later founded Jamestown. The word contiguous, and the comparison with Jamestown, are not in both. The result they share is a Spanish town at St Augustine in Florida, founded by Menéndez on 8 September 1565, and still described as continuously occupied."
+    },
+    "university": {
+      "cause": "Florida’s Atlantic shore was where a Spanish colony was to stand, and the officer who brought the people was the admiral Pedro Menéndez de Avilés. A longer telling adds his style as the territory’s first governor, a sighting of land on 28 August, and a saint’s feast from which the place would take its name. A shorter telling says only that he came ashore among the Timucua and planted the colony. Rivalry with a French captain, and a fort already on the St Johns, stay in the longer telling and are not used here. Governorship, the feast, and the Timucua each appear once. Both tellings agree that Menéndez came to plant a Spanish colony in Florida.",
+      "what": "The shared date is 8 September 1565, and the town is St Augustine. In the longer telling the admiral formally began the place that day, under the Spanish form San Agustín, on the northeastern Atlantic littoral. In the shorter telling he christened it St Augustine on that September date, once the colony had been planted. A mass by the chaplain, a mission beside the landing, and a brush with French vessels days before are confined to the longer telling. Those extras do not change the day or the town. Both tellings describe Menéndez beginning St Augustine in Florida on 8 September 1565.",
+      "consequence": "The outpost lasted. The longer telling calls the city the oldest European settlement still inhabited in the contiguous United States, and the seat of Spanish Florida across two centuries. The shorter telling calls it the oldest European town still occupied in the United States, and observes that forty-two years passed before English people began Jamestown. Capital status, that span of years, and the adjective contiguous are each single-telling details. What both allow is a Spanish outpost at St Augustine in Florida, begun by Menéndez on 8 September 1565, and described by each telling as occupied without a break."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/St._Augustine,_Florida",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.floridamuseum.ufl.edu/staugustine/",
+      "publisher": "Florida Museum of Natural History"
+    }
+  ]
+};
+
+export const pedroMenendez: EraFigure = {
+  "id": "pedro_menendez",
+  "name": "Pedro Menéndez de Avilés",
+  "role": "commander",
+  "country": "Spain",
+  "allegiance": "Spain",
+  "note": "One account calls him Florida’s first governor and dates a landfall on 28 August, the feast of St Augustine. The other says he landed among the Timucua. Both call him a Spanish admiral and date the founding of St Augustine in Florida to 8 September 1565.",
+  "bio": {
+    "primary": "On 8 September 1565 the Spanish admiral Pedro Menéndez de Avilés founded St Augustine on the coast of Florida.",
+    "secondary": "Pedro Menéndez de Avilés was the Spanish admiral who founded St Augustine. One account dates that founding to 8 September 1565 and calls him Florida’s first governor. The other says he landed in Florida, established a colony, and named it St Augustine on the same day. The governor’s title is in one account. His deed in both is the founding of St Augustine in Florida on 8 September 1565.",
+    "university": "The admiral Pedro Menéndez de Avilés is the officer both records place at the start of this Florida town. The city article dates his work to 8 September 1565, styles him the territory’s first governor, and links the name to an August feast. The museum article says he came ashore, planted a colony among the Timucua, and christened the place St Augustine on that same September day. Killing a nearby French settlement, and any title of adelantado, are absent from one side or both and are left out. The life the two records share is his beginning of St Augustine in Florida on 8 September 1565."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/St._Augustine,_Florida",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.floridamuseum.ufl.edu/staugustine/",
+      "publisher": "Florida Museum of Natural History"
+    }
+  ]
+};
+
+export const jamestown1607: EraEvent = {
+  "id": "jamestown_1607",
+  "date": "1607-05-14",
+  "precision": "day",
+  "title": "Founding of Jamestown",
+  "kind": "invasion",
+  "fronts": [
+    "americas"
+  ],
+  "countries": [
+    "England"
+  ],
+  "figures": [
+    "christopher_newport",
+    "john_smith"
+  ],
+  "note": "One account times the voyage at four months and names Susan Constant, Discovery, and Godspeed. The other times it at five months. One prints James Fort and 4 May 1607 old style beside 14 May new style, and a brief abandonment in 1610. The other prints Jamestown Island and a starving time. Both date the establishment of Jamestown, the first permanent English settlement, to 14 May 1607, on the James River in the Virginia Colony, under Captain Christopher Newport.",
+  "mapNote": "Jamestown stood on the James River in the Virginia Colony, where the English settlement was established on 14 May 1607.",
+  "levels": {
+    "primary": {
+      "cause": "Captain Christopher Newport led three English ships of the Virginia Company of London to begin a colony on the James River.",
+      "what": "On 14 May 1607 the colonists established Jamestown, the first permanent English settlement, on the James River in the Virginia Colony.",
+      "consequence": "England then had a permanent settlement at Jamestown on the James River in Virginia."
+    },
+    "secondary": {
+      "cause": "The Virginia Company of London held a charter for an English colony and sent three ships under Captain Christopher Newport. One account times that ocean passage at four months and names the vessels Susan Constant, Discovery, and Godspeed. The other times the passage at five months and has Newport’s ships make a first landing at Cape Henry in April 1607, before a safer site was required. Voyage length and the ships’ names are each printed once. The cause both support is Newport’s company fleet, ordered to found an English colony in Virginia.",
+      "what": "Both accounts place the settlement at Jamestown on the James River and date it 14 May 1607. One calls it the first permanent English settlement in North America, on Jamestown Island inland from Chesapeake Bay. The other calls it the first permanent settlement in the Americas, raised as James Fort on the river’s northeast bank in the Colony of Virginia, and prints 4 May old style beside 14 May new style. Island, fort-name, and the old-style numeral are not shared. The course they share is the founding of Jamestown on the James River on 14 May 1607.",
+      "consequence": "From that May day England held a permanent settlement at Jamestown. One account says the colony lived on to become the first lasting English colony in the present United States, after a starving time in which most settlers died. The other records a brief abandonment in 1610 and still dates permanent English settlement in the Americas from the 1607 planting. Hunger and that later gap are not the same statement. The result both support is the permanent English settlement at Jamestown on the James River."
+    },
+    "university": {
+      "cause": "London merchants of the Virginia Company fitted out the voyage that carried English colonists to the Chesapeake. Captain Christopher Newport had charge of the three ships. One narrative measures the crossing as four months, with calls in the Canaries, in Spain, and at Puerto Rico, a mainland departure on 10 April 1607, and landfall on 26 April at Cape Henry. The other measures five months at sea and an April landing at Cape Henry, after which the men sought a safer spot, raised a cross, and explored Hampton Roads and a tributary named for King James I. Months at sea, those calls, and the cross each belong to one narrative. What they share is Newport’s command of the ships and their coming into Virginia to found an English colony along the James.",
+      "what": "The narratives agree that the ground was taken on 14 May 1607 and named Jamestown, beside the James River. One sets it on Jamestown Island, inland from Chesapeake Bay, picked for deep water and as a defence against Spanish ships, though the spot was swampy. The other sets James Fort on the northeast bank, in the Colony of Virginia, near the later town of Williamsburg, and writes the civil day as 4 May old style beside 14 May new style. A river island chosen to miss Spanish patrols appears in that second narrative alone. Mileage, the fort’s formal name, Williamsburg, and the old-style figure stay outside the common account. Both describe the founding, on 14 May 1607, of Jamestown, the first permanent English settlement, on the James River.",
+      "consequence": "The new town stood, and both narratives treat the May planting as the start of permanent English settlement in America. One follows the story into a starving time of 1609 and 1610, when more than four fifths of the people died, and into a relief that kept the place from being given up. The other notes a short desertion in 1610 and another after 1699, while still counting the settlement as permanent from the May of 1607. Death rates, the relief fleet, and the later emptying of the town are each kept to one narrative. They show how thin the first years were. They are not the result recorded here. The consequence both narratives support is that England held a permanent settlement at Jamestown on the James River from 14 May 1607."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jamestown,_Virginia",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Jamestown_Settlement",
+      "publisher": "New World Encyclopedia"
+    }
+  ]
+};
+
+export const christopherNewport: EraFigure = {
+  "id": "christopher_newport",
+  "name": "Christopher Newport",
+  "role": "commander",
+  "country": "England",
+  "allegiance": "England",
+  "note": "One account names the ships Susan Constant, Discovery, and Godspeed and times the voyage at four months. The other times it at five months and has the first landing at Cape Henry in April 1607. Both give him command of the three ships that established Jamestown on 14 May 1607.",
+  "bio": {
+    "primary": "Captain Christopher Newport commanded the three English ships that established Jamestown, on the James River, on 14 May 1607.",
+    "secondary": "Christopher Newport was the captain of the three ships the Virginia Company of London sent to Virginia. One account names those ships and places the whole fleet under his leadership. The other says the ships under him made their first landing at Cape Henry in April 1607, and that Jamestown was then selected on 14 May. The ship names are printed once. His public part is command of the voyage that planted the English settlement at Jamestown on the James River.",
+    "university": "Newport commanded the company ships on the voyage that founded Jamestown. One record lists Susan Constant, Discovery, and Godspeed, and says the fleet was under his leadership through a long crossing that reached the American mainland in April 1607. The other record says the three ships under Captain Christopher Newport landed first at Cape Henry that April, and that on 14 May 1607 the colonists selected Jamestown Island on the James River. Neither record makes him the council’s president. That office, on one page only, belongs to another man. What both records support is his command of the ships and the settlement those ships established at Jamestown on 14 May 1607."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jamestown,_Virginia",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Jamestown_Settlement",
+      "publisher": "New World Encyclopedia"
+    }
+  ]
+};
+
+export const johnSmith: EraFigure = {
+  "id": "john_smith",
+  "name": "John Smith",
+  "role": "commander",
+  "country": "England",
+  "allegiance": "England",
+  "note": "One account calls him the third president of the council and describes his answer to the London investors. The other credits his early leadership in the first five years. Both name Captain John Smith for leadership at the Jamestown settlement established on 14 May 1607. The presidency is not in both.",
+  "bio": {
+    "primary": "Captain John Smith is credited with leadership among the English colonists at Jamestown, the settlement established on the James River on 14 May 1607.",
+    "secondary": "John Smith was a captain with the English at Jamestown, and both accounts give him a leading part in the colony’s early years. One says that, as third president of the council, he answered the London investors and demanded labourers and craftsmen. The other speaks of his early leadership through the first five years, when many colonists died and survival was precarious. The presidency and the plea to London are in a single account. The part both give him is leadership at Jamestown, planted on 14 May 1607.",
+    "university": "Smith was Captain John Smith of the Jamestown colony, and both records attach leadership to him after the English had settled on the James River. One record makes him the third president of the council and says he sent the investors a demand for practical workmen rather than another search for quick profit. The other record credits his early leadership with carrying the town through its first five years, a stretch in which many of the people died and the settlement itself nearly failed. A starving time dated 1609 to 1610, and the council title, are not printed together. They must not be merged into one office. The life both records support is his leadership among the English at Jamestown, the settlement established on 14 May 1607."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jamestown,_Virginia",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Jamestown_Settlement",
+      "publisher": "New World Encyclopedia"
+    }
+  ]
+};
+
+export const quebec1608: EraEvent = {
+  "id": "quebec_1608",
+  "date": "1608-07-03",
+  "precision": "day",
+  "title": "Founding of Quebec",
+  "kind": "invasion",
+  "fronts": [
+    "americas"
+  ],
+  "countries": [
+    "France"
+  ],
+  "figures": [
+    "samuel_de_champlain"
+  ],
+  "note": "One account titles the episode the founding of 1608, says Champlain founded the city of Quebec that year, and dates the arrival 3 July, at the foot of Cap Diamant. The other says he founded Quebec City on 3 July 1608. A lieutenant’s rank, Honfleur, and the name New France are each in one account. Both date the founding of the city to 3 July 1608.",
+  "mapNote": "Quebec, the city rather than the later province, is where Samuel de Champlain founded the French settlement on 3 July 1608.",
+  "levels": {
+    "primary": {
+      "cause": "Samuel de Champlain, a French explorer, was charged in 1608 with founding a permanent French settlement at Quebec.",
+      "what": "On 3 July 1608 Champlain founded the city of Quebec, and the French settlement there began.",
+      "consequence": "The city of Quebec stood from that day as the permanent French settlement Champlain had founded."
+    },
+    "secondary": {
+      "cause": "In 1608 the work of founding a French settlement at Quebec was given to Samuel de Champlain. One account says Pierre Dugua appointed him lieutenant after Gravé had proposed the site, and that Champlain took the whole responsibility. The other says Dugua wanted a colony and a fur-trading centre and equipped three ships that left Honfleur in the spring of 1608. The lieutenant’s rank, Gravé’s proposal, the fur trade, and the Norman port are each in one account. The cause both support is Champlain’s charge, that year, to found the settlement at the city of Quebec.",
+      "what": "Champlain reached Quebec on 3 July 1608 and founded the city. One account says he and his men cleared ground at the foot of Cap Diamant and raised a fortified habitation, with three main buildings, a storehouse, a ditch, and a stockade. The other dates the founding to that day and calls Quebec City the seat of a permanent French colony in North America. The cape, the buildings, and the stockade are told once. The course both record is Champlain’s founding of the city of Quebec on 3 July 1608.",
+      "consequence": "A French settlement stood at Quebec from the day it was founded. One account calls the city the first permanent French settlement in America. The other says Champlain made New France a permanent French colony and that the founding opened sustained French colonisation along the St Lawrence. The word first, the name New France, and that river are not the same sentence in both. The result they share is the permanent French settlement at the city of Quebec, founded by Champlain on 3 July 1608."
+    },
+    "university": {
+      "cause": "The founding was Champlain’s task in 1608, not a voyage he merely accompanied. One narrative says that Gravé proposed Quebec, that Dugua, who stayed at court, named Champlain his lieutenant, and that Champlain accepted entire responsibility for the outpost. The other narrative says that in the spring of 1608 Dugua wanted him to open a French colony and a fur-trading centre, and that Dugua paid for three ships of workers which sailed from Honfleur. A wintering party’s later numbers, a plot against Champlain, and the hangings that followed are outside this cause. Rank, the proposer of the site, and the port of sailing are likewise each told once. The cause the narratives share is that Samuel de Champlain was the man charged, in 1608, with founding the French settlement at the city of Quebec.",
+      "what": "The day of arrival and founding is 3 July 1608. One narrative has Champlain and his men, on reaching Quebec, clear the land under Cap Diamant and build a fortified habitation of three main buildings and a food store, ringed by a ditch, a stockade, and a patch of cultivation. The other narrative states that he founded Quebec City on that date and thereby established a permanent French colony in North America. A Montagnais gloss on the place-name, and a comparison with a Norman village, sit in the first narrative only and do not locate the event. Buildings, the cape, and the stockade stay with the account that describes the works. The action both narratives describe is Champlain’s founding of the city of Quebec on 3 July 1608.",
+      "consequence": "Quebec was a French settlement once the habitation was begun, and both narratives treat that beginning as permanent. One calls the city the first permanent French settlement in America and the base Champlain then spent years defending at court. The other says he established New France as a permanent French colony and that 1608 opened sustained French colonisation in the valley of the St Lawrence. Later loss of the post to the English, and a count of how many men survived the first winter, are each in one narrative. They are sequels, not the result of the July day. The consequence both narratives support is a permanent French settlement at the city of Quebec, founded by Samuel de Champlain on 3 July 1608."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Samuel_de_Champlain",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.biographi.ca/en/bio/115",
+      "publisher": "Dictionary of Canadian Biography"
+    }
+  ]
+};
+
+export const samuelDeChamplain: EraFigure = {
+  "id": "samuel_de_champlain",
+  "name": "Samuel de Champlain",
+  "role": "commander",
+  "country": "France",
+  "allegiance": "France",
+  "note": "One account says he arrived at Quebec on 3 July, in the founding of 1608, and cleared ground at Cap Diamant. The other dates the founding of Quebec City to 3 July 1608. Both say Samuel de Champlain founded the city as a permanent French settlement.",
+  "bio": {
+    "primary": "On 3 July 1608 the French explorer Samuel de Champlain founded the city of Quebec as a permanent French settlement.",
+    "secondary": "Samuel de Champlain was the French founder of Quebec. One account says that in 1608 he founded the city, the first permanent French settlement in America, and that he arrived on 3 July to clear the ground and raise a habitation. The other says he founded Quebec City on 3 July 1608 and established a permanent French colony in North America. A cape, a stockade, and a winter death-count are in the first account only. His deed in both is the founding of the city of Quebec on 3 July 1608.",
+    "university": "Champlain is the man both records name as founder of the city of Quebec. One record places the work in 1608, calls the city the first permanent French settlement in America, and has him arrive on 3 July to start a fortified habitation. The other record says he founded Quebec City on 3 July 1608 and made New France a permanent French colony. His birthplace, a baptismal day, and the day of his death are not required here, because the two records do not set them out in the same way. Offices he held later, and alliances inland, likewise sit beyond the founding. The life both records support is his founding of the city of Quebec on 3 July 1608."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Samuel_de_Champlain",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.biographi.ca/en/bio/115",
+      "publisher": "Dictionary of Canadian Biography"
+    }
+  ]
+};
+
+export const stAugustine1565Place: EraLine = {
+  "id": "st_augustine_1565_place",
+  "name": "St Augustine",
+  "from": "1565-09-08",
+  "to": "1565-09-08",
+  "domain": "land",
+  "mover": "Spain",
+  "summary": "On 8 September 1565 Pedro Menéndez de Avilés founded St Augustine in Florida and gave the settlement that name.",
+  "waypoints": [
+    {
+      "name": "St Augustine",
+      "lat": 29.8946952,
+      "lng": -81.3145395
+    }
+  ],
+  "sources": stAugustine1565.sources
+};
+
+export const stAugustine1565Links: EraLink[] = [
+  {
+    "lineId": "st_augustine_1565_place",
+    "eventId": "st_augustine_1565",
+    "at": 0
+  }
+];
+
+export const jamestown1607Place: EraLine = {
+  "id": "jamestown_1607_place",
+  "name": "Jamestown",
+  "from": "1607-05-14",
+  "to": "1607-05-14",
+  "domain": "land",
+  "mover": "England",
+  "summary": "On 14 May 1607 the colonists established Jamestown, the first permanent English settlement, on the James River in the Virginia Colony.",
+  "waypoints": [
+    {
+      "name": "Jamestown",
+      "lat": 37.2089184,
+      "lng": -76.7783003
+    }
+  ],
+  "sources": jamestown1607.sources
+};
+
+export const jamestown1607Links: EraLink[] = [
+  {
+    "lineId": "jamestown_1607_place",
+    "eventId": "jamestown_1607",
+    "at": 0
+  }
+];
+
+export const quebec1608Place: EraLine = {
+  "id": "quebec_1608_place",
+  "name": "Quebec",
+  "from": "1608-07-03",
+  "to": "1608-07-03",
+  "domain": "land",
+  "mover": "France",
+  "summary": "On 3 July 1608 Samuel de Champlain founded the city of Quebec, and the French settlement there began.",
+  "waypoints": [
+    {
+      "name": "Quebec",
+      "lat": 46.8137431,
+      "lng": -71.2084061
+    }
+  ],
+  "sources": quebec1608.sources
+};
+
+export const quebec1608Links: EraLink[] = [
+  {
+    "lineId": "quebec_1608_place",
+    "eventId": "quebec_1608",
+    "at": 0
+  }
+];

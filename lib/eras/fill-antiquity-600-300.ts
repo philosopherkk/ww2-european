@@ -1,0 +1,477 @@
+import type { EraEvent, EraFigure, EraLine, EraLink } from '@/lib/eras/types';
+
+export const babylon539: EraEvent = {
+  id: 'babylon_539',
+  date: '-539-10',
+  precision: 'month',
+  title: 'Cyrus takes Babylon',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Persia', 'Babylon'],
+  figures: ['cyrus_ii', 'nabonidus'],
+  note: 'One account dates the capture to October 539 BCE and says the Persian king took Nabonidus. Another gives 16 Tašrîtu and equates that day with 12 October, or with 6 October on another calendar. A chronicle dates the year 539 BCE, records a defeat at Opis, and says Babylon was occupied without a battle. The month and year used here are October 539 BCE. The day is not.',
+  mapNote: 'Babylon is the city Cyrus entered in October 539 BCE after the Persians had defeated the army at Opis.',
+  levels: {
+    primary: {
+      cause: 'In October 539 BCE Cyrus, the Persian king, marched on Babylon, where Nabonidus was still king.',
+      what: 'The Persians won a battle at Opis. Cyrus then entered Babylon, and Nabonidus was taken prisoner.',
+      consequence: 'Cyrus held Babylon, and Nabonidus, who had been its king, did not keep the throne.',
+    },
+    secondary: {
+      cause: 'Cyrus was king of Persia when his army came against Babylon in 539 BCE. Nabonidus was the king who held the city. One account places a Persian victory at Opis late in that year and then the entry into Babylon. Another says that in October 539 the Persian king took the city and captured Nabonidus. A Babylonian chronicle dates the same year as Nabonidus’s seventeenth and records the Persian success at Opis before Babylon was occupied. The cause they share is Cyrus’s advance on a city that Nabonidus still ruled.',
+      what: 'The Persians beat the Babylonian force at Opis, and Cyrus came into Babylon. Nabonidus passed into Persian hands. One account says the army entered in triumph after Opis and that Nabonidus later surrendered and was sent away. Another says the capture of the king and the city fell in October and was quickly done. The chronicle says Sippar was taken as well, and that Babylon itself was occupied without a fight, Nabonidus being made a prisoner. The course they share is the victory at Opis, Cyrus inside Babylon, and Nabonidus no longer free.',
+      consequence: 'Babylon was in Cyrus’s hands, and Nabonidus was no longer its king. One account follows the new ruler into the city and keeps the temples open. Another stresses that the king was captured and that killing followed the easy taking of the city. The chronicle has Cyrus greet the inhabitants and says the rites went on. Those sequels are not told in the same words. What remains is a Persian possession of Babylon and the end of Nabonidus’s reign in 539 BCE.',
+    },
+    university: {
+      cause: 'The Persian seizure of Babylon belongs to 539 BCE, and two of the accounts place it in October. Cyrus is the king who brought the army. Nabonidus is the ruler who still occupied the throne. A narrative of the fall opens with a late victory at Opis and treats that fight as the door into the capital. A life of Cyrus dates the taking of the city, and of its king, to October of the same year. The Babylonian chronicle counts the year as the seventeenth of Nabonidus and sets a Persian defeat of his people at Opis, then the capture of Sippar, before Babylon. The quarrel they all describe is Cyrus’s decision to take the kingdom Nabonidus held.',
+      what: 'Opis fell to the Persians, and Babylon followed. Nabonidus was seized. The narrative of the fall has the victors march in after Opis and later records that the old king surrendered and was deported. The life of Cyrus calls the capture easy and still speaks of violence once the city was in Persian hands, quoting a chronicle verb for killing. The chronicle itself says the capital was occupied without a battle and that Nabonidus was taken prisoner, while Cyrus, on entering, spoke a greeting. A single calendar day is printed in only one of these accounts, so none is narrated. The action common to them is the Persian success at Opis, Cyrus’s entry, and the captivity of Nabonidus.',
+      consequence: 'The Neo-Babylonian kingdom had a Persian master, and its last king was a captive. The narrative of the fall goes on to temples that stayed open and to walls damaged in a later revolt. The life of Cyrus looks west, to Syria and Palestine now under the same ruler, and it treats a biblical return of exiles as a claim with chronological difficulties. The chronicle continues to a death in the royal household and to Cambyses at a New Year rite in the following year. Those later chapters are not shared. The result that stands is Cyrus in possession of Babylon and Nabonidus removed, in the October of 539 BCE that two accounts date.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Fall_of_Babylon', publisher: 'Wikipedia' },
+    { url: 'https://www.iranicaonline.org/articles/babylonian-chronicles/', publisher: 'Encyclopaedia Iranica' },
+    { url: 'https://www.livius.org/articles/person/cyrus-the-great/', publisher: 'Livius' },
+  ],
+};
+
+export const marathon490: EraEvent = {
+  id: 'marathon_490',
+  date: '-490',
+  precision: 'year',
+  title: 'Battle of Marathon',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens', 'Persia'],
+  figures: ['darius_i', 'miltiades'],
+  note: 'One account dates the battle to 12 September 490 BCE. The other offers 10 September or 12 August 490 as dates reckoned from a full moon. The year used here is 490 BCE. No day is given.',
+  mapNote: 'Marathon is the place in Greece where an Athenian army defeated the Persians on the plain in 490 BCE.',
+  levels: {
+    primary: {
+      cause: 'In 490 BCE King Darius I of Persia sent a force to Greece, and it landed at Marathon.',
+      what: 'Athenians, with help from Plataea, fought that force on the plain. Miltiades was one of their generals. The Athenians won.',
+      consequence: 'The Persian landing failed. Darius’s attempt to subdue Greece was stopped at Marathon.',
+    },
+    secondary: {
+      cause: 'Darius I, king of Persia, sent a force across the Aegean, and in 490 BCE it came ashore at Marathon. Athens stood in the way, and Plataea sent help. One account calls the battle the climax of his first attempt to subjugate Greece. The other begins with his decision to punish the Greeks, and it has Datis and Artaphernes bring the army to that shore. The cause they share is a Persian landing at Marathon against Athens in 490 BCE.',
+      what: 'The Athenians defeated the invaders on the plain. Miltiades was among the generals who led them. One account calls the result a crushing defeat of a larger Persian host and names Datis and Artaphernes as the men in command of it. The other says the Athenians blocked the road, fought on the open ground, and won, and it places their burial mound in the middle of the plain. The course both support is an Athenian victory at Marathon in 490 BCE, with Miltiades on the field.',
+      consequence: 'Persia did not take Athens, and the expedition sailed away. One account treats the victory as a turning point in the longer wars with Persia. The other says the fleet found the Athenians already back at their city and returned to Asia, while the deposed tyrant Hippias never came home. A story of a runner who died after bringing the news is called a late invention in one account and is not required by the other. The result they share is that Darius’s force had lost at Marathon and Athens still stood.',
+    },
+    university: {
+      cause: 'The engagement at Marathon falls in 490 BCE, during the first Persian attempt on Greece. Darius I is the king both accounts place behind that attempt. The soldiers who actually landed were led, in both tellings, by Datis and Artaphernes, not by the king in person. A battle history ties the voyage to Athenian help for a revolt that had burned Sardis, and to an oath Darius swore afterwards. A campaign history starts in 492, when he resolved to push his empire across the Aegean, and only then reaches the beach at Marathon, which it calls the ground best suited to cavalry. Those preludes differ in their starting year. The cause is the arrival of his expedition at Marathon, opposite Athens, in 490 BCE.',
+      what: 'Athens won the fight, and Plataea is named beside her. Miltiades stands among the Athenian commanders in both accounts. The battle history stresses a reinforced flank, a centre that gave ground, and a rout back toward the ships. The campaign history stresses the open plain, the fear of mounted archers, and a painting in Athens that later showed a Persian horseman, so that cavalry cannot be left out of the closing stage. Troop totals are not the same, and the day inside 490 is not the same, so neither a strength nor a day is stated. What both describe is a defeat of the Persian force on the plain of Marathon, under generals among whom Miltiades is named.',
+      consequence: 'The landing had failed, and the city it was meant to capture remained Athenian. The battle history carries the meaning forward as a check on Persia and a famous memory, including a run that it treats as legend. The campaign history has the fleet try the harbour, find the army already there, and sail for Asia, with the captive people of Eretria sent to Mesopotamia and the Spartans arriving too late to fight. A mound in the plain is mentioned on that side alone. The shared consequence is narrower: Darius’s expedition was beaten at Marathon in 490 BCE, and Athens was not taken.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Marathon', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/marathon-490-bce/', publisher: 'Livius' },
+  ],
+};
+
+export const thermopylae480: EraEvent = {
+  id: 'thermopylae_480',
+  date: '-480',
+  precision: 'year',
+  title: 'Battle of Thermopylae',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Sparta', 'Persia'],
+  figures: ['leonidas_i', 'xerxes_i'],
+  note: 'One account offers 21–23 July, 20 August, or 8–10 September 480 BCE. The other suggests 17, 18, or 19 September from the moon, and says Xerxes waited four days before the attack. The year used here is 480 BCE. No day is given.',
+  mapNote: 'Thermopylae is the coastal pass in Greece where Leonidas led the Spartans against Xerxes in 480 BCE.',
+  levels: {
+    primary: {
+      cause: 'In 480 BCE Xerxes, king of Persia, brought his army to the pass of Thermopylae in Greece.',
+      what: 'Leonidas, king of Sparta, held the pass with Spartans and other Greeks. The Persians broke through, and Leonidas was killed.',
+      consequence: 'The pass was lost. Xerxes’ army could move on, and the Spartan stand at Thermopylae had failed.',
+    },
+    secondary: {
+      cause: 'Xerxes had resolved to attack Greece, and in 480 BCE his army reached the coastal pass called Thermopylae. Leonidas, the Spartan king, was sent to hold the road. One account sets this stand beside a naval fight at Artemisium in the same season. The other says the pass was narrower then, and that Xerxes waited before he ordered the assault. The cause they share is his invasion and the Greek decision to stop it at that pass.',
+      what: 'The Persians forced the position, and the Greeks who stayed with Leonidas were destroyed. He himself fell. One account says he dismissed most of the allies once a path around the pass was known, remained with 300 Spartans and 700 Thespians, and that those Greeks fought to the death. The other speaks of a Spartan defeat, of Leonidas falling, and of a struggle over his body. The course both support is a Persian victory at the pass and the death of Leonidas.',
+      consequence: 'The road into Greece lay open after Thermopylae. One account has the Persians overrun Boeotia and take Athens, which had been emptied, and then looks ahead to a naval battle at Salamis. The other says the same road was open and that Greek fortunes turned only when the fleet fought at Salamis, with a decisive land battle still to come in 479. A famous epitaph and a modern monument appear in a single account. The result they share is the loss of the pass, the death of the Spartan king, and a Persian army free to advance.',
+    },
+    university: {
+      cause: 'Thermopylae, in 480 BCE, was the landward half of a Greek attempt to halt Xerxes. He is the Persian king both accounts name as the invader. Leonidas is the Spartan king they place in the pass. A battle history has an allied council choose that defile, and the straits of Artemisium at the same time, because the army and the fleet had to be stopped together. A campaign history has Sparta lead a rare union of cities and send Leonidas to the coastal road, whose name it derives from hot springs nearby. The size of the royal army is extravagant in ancient totals and is cut down by modern estimates on one side only. The cause is Xerxes’ arrival at the pass and Leonidas’ orders to hold it.',
+      what: 'The defence collapsed, and Leonidas was killed. The battle history marks him among the dead, says a local man revealed a mountain path, and has the king stay behind with 300 Spartans and 700 Thespians so the rest could leave. It then says those who remained, apart from Thebans who surrendered, fought to the death. The campaign history calls the action the famous Spartan defeat of 480, describes the narrowness of the old road, and has Leonidas fall in a last push, the body fought over and the remnant killed by archers on a hill. It also keeps 700 Thespians among those who stayed. Days proposed for the fighting do not agree, so the year alone is used. The shared action is a Persian breakthrough and the death of Leonidas with the Spartans who stood.',
+      consequence: 'Holding the pass had been the Greek plan, and it had failed. The battle history follows Xerxes into Boeotia and into an abandoned Athens, and it treats the naval victory at Salamis as the next great check. The campaign history says the road south was open, that the winter of 480 to 479 was uneasy, and that only in the summer of 479 were the invaders decisively beaten on land. An oracle about a Spartan king, and a doubt whether Leonidas chose to stay or was left, are argued on one side only. The result both allow is the loss of Thermopylae, Leonidas dead, and the Persian advance resumed.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Thermopylae', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/thermopylae-480-bce/', publisher: 'Livius' },
+  ],
+};
+
+export const salamis480: EraEvent = {
+  id: 'salamis_480',
+  date: '-480',
+  precision: 'year',
+  title: 'Battle of Salamis',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens', 'Persia'],
+  figures: ['themistocles', 'xerxes_i'],
+  note: 'One account dates the battle to 26 or 27 September 480 BCE. Another dates it to 29 September 480. A third gives the year 480 BCE and no day. The year used here is 480 BCE.',
+  mapNote: 'Salamis is the island near Athens where a Greek fleet defeated the Persian navy in the straits in 480 BCE.',
+  levels: {
+    primary: {
+      cause: 'In 480 BCE Xerxes, king of Persia, brought his fleet against the Greek ships gathered at Salamis.',
+      what: 'Themistocles led the Greeks. In the straits by the island of Salamis, near Athens, their fleet defeated the Persians.',
+      consequence: 'The Persian navy was beaten at Salamis, and Xerxes could not follow up his invasion by sea.',
+    },
+    secondary: {
+      cause: 'By 480 BCE Xerxes had overrun much of Greece, and his fleet closed on the Greek ships at the island of Salamis, opposite Athens. Themistocles is the Greek commander the accounts name. One sets the battle in the straits between the mainland and that island. Another places it between Salamis and Piraeus, after the Persian army had taken Athens. A third says the Greek navy had come from Artemisium to the island. The cause they share is his fleet against the allied ships in those straits.',
+      what: 'The Greeks won at sea, though they had fewer ships. Themistocles drew the Persians into the narrow water. One account says the heavier numbers could not manoeuvre, and that many vessels were rammed or boarded. Another says he sent a message that lured the enemy in, and that Xerxes watched from a hill. A third calls it a victory of the allies over the Persian navy. The course they share is a Greek victory in the straits of Salamis in 480 BCE.',
+      consequence: 'Xerxes’ seaborne attack had failed. One account says he had to put off further land offensives for a year, which gave the Greek cities time to unite. Another says he recalled the army which had reached the Isthmus. A third treats the defeat as a setback rather than the end of the war. The result they share is a beaten Persian fleet and a check on the invasion he had brought to Salamis.',
+    },
+    university: {
+      cause: 'Salamis was a sea fight in 480 BCE, after Xerxes’ army had already come deep into Greece. The Persian king is named in every account. Themistocles is the Greek commander they place opposite him. A battle history locates the water between the mainland and the island of Salamis, near Athens in the Saronic Gulf, and calls the Greek side an alliance of cities. A shorter history puts the same strait between the island and Piraeus, and says Xerxes’ navy had bottled the Greek ships in the gulf. A campaign history brings the Greek fleet from Artemisium to the island while Xerxes occupied Athens. The cause is that concentration: his fleet against the allied ships in the straits of Salamis.',
+      what: 'The allies defeated the Persian navy. Themistocles is the man each account credits with pulling that navy into water too tight for its numbers. The battle history says the outnumbered Greeks won. The shorter history has Greek crews ram, sink, and board, and it names him as the commander who drew the enemy in. The campaign history tells of a slave sent with a false report, a dawn attack on the flank, and the king watching from a hill, and it allows that the ruse may not be true. Because the day in September differs, and because the tallies of ships differ, neither a date inside the year nor a hull count is given. The fight they describe is a Greek naval victory at Salamis under Themistocles, against the fleet of Xerxes.',
+      consequence: 'The invasion lost its freedom of the sea. The shorter history says planned attacks by land were postponed for a year. The campaign history has Xerxes call back the troops who had pushed as far as the Isthmus, and it denies that the loss was yet a final disaster. The battle history stops at the Greek victory and at the king whose fleet had been beaten. A claim that this was the first great naval battle in history appears in one account alone. The shared result is the defeat of the Persian navy at Salamis in 480 BCE and the pause it forced on Xerxes.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Salamis', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/event/Battle-of-Salamis', publisher: 'Britannica' },
+    { url: 'https://www.livius.org/articles/battle/salamis-480-bce/', publisher: 'Livius' },
+  ],
+};
+
+export const plataea479: EraEvent = {
+  id: 'plataea_479',
+  date: '-479',
+  precision: 'year',
+  title: 'Battle of Plataea',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Sparta', 'Persia'],
+  figures: ['pausanias', 'mardonius'],
+  note: 'One account dates the battle to 27 or 28 August 479 BCE, and also says August 479 BCE. The other gives 479 BCE and does not name a month. The year used here is 479 BCE.',
+  mapNote: 'Plataea is the Greek city beside the plain where the allied army defeated the Persians in 479 BCE.',
+  levels: {
+    primary: {
+      cause: 'In 479 BCE Mardonius led a Persian army to the city of Plataea, and the Greeks marched to meet him.',
+      what: 'Pausanias commanded the Greek alliance. On the plain by Plataea the Persians were defeated.',
+      consequence: 'The Greek alliance won the field, and the Persian army that Mardonius had led to Plataea was beaten.',
+    },
+    secondary: {
+      cause: 'After Salamis, Xerxes left a Persian army in Greece under Mardonius, and in 479 BCE that army camped near Plataea. The Greek cities gathered a force, and Pausanias commanded it. One account calls Plataea the last land battle of the second Persian invasion and sets it in Boeotia. The other says the Greeks united at the Cithaeron range under Pausanias, and that Mardonius had too few men to break them. The cause they share is his army near Plataea and the allied march to fight it in 479 BCE.',
+      what: 'The battle was fought on the plain, and the Persians lost. Pausanias is the Greek commander in both accounts, and Mardonius the Persian. One account calls the result a Greek victory and says the invaders then lost Attica and Boeotia. The other says the decisive fighting was on the plain north of the city, and that the Athenians took the camp. The course both support is a Greek victory on that plain in 479 BCE.',
+      consequence: 'The Persian army at Plataea had been beaten. One account makes the battle the final one on land and follows the retreat out of Greece. The other calls it the decisive defeat of the invaders and looks back to Salamis as the reason Xerxes himself was no longer with the army. The death of Mardonius is told in a single account, so it is not stated. The result they share is the allied victory Pausanias won near Plataea and the end of that Persian field army.',
+    },
+    university: {
+      cause: 'Plataea, in 479 BCE, was the land battle in which the Greeks overcame the Persian army left behind. Mardonius is the general both accounts leave in command after Xerxes withdrew. Pausanias is the Spartan who commanded the allied Greeks. A battle history places the camp near the city in Boeotia and lists Greek states that fought on the Persian side as well as those that fought against it. A campaign history has the allies assemble along Cithaeron because Mardonius could not disperse them, and it puts the fighting on the plain north of Plataea. The summer month is not in both, so it is omitted. The cause is the decision, in 479, to fight Mardonius’s army at that city.',
+      what: 'The Persians were defeated on the plain. Pausanias directed the allied line, and Mardonius the army that lost. The battle history calls the outcome a Greek victory and adds that Persia lost control of Attica and Boeotia. The campaign history says both sides long refused to cross a river and break formation, that the Persians were then defeated, and that Athenian troops captured the camp. It also notes how little one ancient writer says about Pausanias’s own orders, without denying that he held the command. No strength is printed alike. The action they describe is his victory over Mardonius’s army beside Plataea in 479 BCE.',
+      consequence: 'The Persian invasion no longer had an army that could hold central Greece. The battle history treats Plataea as the last land engagement of that invasion and the start of the retreat. The campaign history treats it as the decisive overthrow of the force Mardonius had kept in Europe. A killing of that general, a count of Spartan citizens, and a march measured in kilometres appear in one account only. The result both allow is an allied victory under Pausanias, a defeated Persian army, and the failure of the occupation Mardonius had been left to finish.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Plataea', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/plataea-479-bce/', publisher: 'Livius' },
+  ],
+};
+
+export const gaugamela331: EraEvent = {
+  id: 'gaugamela_331',
+  date: '-331-10-01',
+  precision: 'day',
+  title: 'Battle of Gaugamela',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Macedon', 'Persia'],
+  figures: ['alexander_iii', 'darius_iii'],
+  note: 'The battle is also called Arbela. One account says the field was probably Tel Gomel near Erbil, and it also says the usual modern choice is Karamlesh. Another says the site is thought to be Tel Gomel in northern Iraq. A third says the fight was in northern Iraq and does not name those towns. No modern city is used as the place.',
+  mapNote: 'Gaugamela is the field in northern Iraq where Alexander defeated Darius III on 1 October 331 BCE.',
+  levels: {
+    primary: {
+      cause: 'On 1 October 331 BCE Darius III, king of Persia, faced Alexander of Macedon at Gaugamela.',
+      what: 'Alexander’s army defeated the Persian army. The battle is also called Arbela. It was their second and last meeting.',
+      consequence: 'Darius was beaten, and the victory at Gaugamela broke the Persian king’s power in the field.',
+    },
+    secondary: {
+      cause: 'Alexander had already fought Darius III once, and on 1 October 331 BCE the two kings met again at Gaugamela, a battle also named Arbela. One account calls it the final blow to the Persian empire. Another calls it the decisive battle between Macedon and Persia, fought in northern Iraq. A third calls it their final meeting. The cause they share is that second encounter, on that October day, at Gaugamela.',
+      what: 'Alexander won, and Darius was defeated. The Macedonian army is named on the winning side, and the Persian army is the force that lost. One account stresses tactics and light infantry, and a victory for the League of Corinth. Another links the day in northern Iraq to the end of Darius’s kingship. The third says that afterwards Alexander was king of all Asia. The course they share is Alexander’s victory over Darius III at Gaugamela on 1 October 331 BCE.',
+      consequence: 'The Persian king had lost the battle that the accounts treat as decisive. One account says the empire was afterwards conquered completely and that Darius’s own fall followed. Another says the victory announced his downfall and Alexander’s succession. The third says Alexander was, from then, king of all Asia. A modern map of the field is not the same in the accounts that offer one, so no town is named as the pin’s substitute. The result they share is the defeat of Darius and the collapse of his chance to hold the empire in arms.',
+    },
+    university: {
+      cause: 'Gaugamela, on 1 October 331 BCE, was the second battle between Alexander of Macedon and Darius III, and every account calls it the last. The war was the Macedonian struggle with the Persian empire. One history adds that Darius had already lost at Issus in November 333, and that Gaugamela, also styled Arbela, stood north of that older city on a river called the Bumodus. A second history sets the day in northern Iraq and mentions a celestial sign read as the king’s coming fall. A third simply calls the day their final meeting, at a village whose name means the house of the camel. The cause is the decision of both kings to fight there on that date.',
+      what: 'The Macedonian army defeated the Persians. Alexander is the victor in all three accounts, and Darius the king who left the field beaten. The longer history credits superior tactics and the use of light infantry, and it gives the victory to the League of Corinth as well as to Macedon. The history set in northern Iraq calls the battle decisive for the war. The third has Alexander speak to soldiers by name and then win the day he had refused to open at night. Ancient and modern counts of the Persian host do not match one another, so no figure is stated. The action they describe is his defeat of Darius III at Gaugamela on 1 October 331 BCE.',
+      consequence: 'Darius’s army had been broken, and the accounts treat the empire as finished on the battlefield even where they differ about the aftermath. The longer history says the victory completed the conquest and brought Darius down. The northern account ties the day to his imminent loss of the throne and to Alexander as successor. The third states, without qualification, that Alexander was thereafter king of all Asia. Proposed modern names for the village are not the same, and one history refuses to choose among them, so the place stays Gaugamela. The shared result is the end of Darius’s power to resist and Alexander’s decisive victory on that October day.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gaugamela', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/gaugamela-331-bce/', publisher: 'Livius' },
+    { url: 'https://www.worldhistory.org/Battle_of_Gaugamela/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+export const cyrusIi: EraFigure = {
+  id: 'cyrus_ii',
+  name: 'Cyrus',
+  role: 'King of Persia',
+  country: 'Persia',
+  allegiance: 'Persia',
+  note: 'One account calls him Cyrus the Great and dates the entry into Babylon after Opis in late 539 BCE. Another says that in October 539 the Persian king took Babylon. A chronicle says Cyrus entered the city in 539 BCE.',
+  bio: {
+    primary: 'Cyrus, king of Persia, entered Babylon in October 539 BCE, after a victory at Opis, and took King Nabonidus.',
+    secondary: 'Cyrus was the Persian king who took Babylon in 539 BCE. Two accounts place that capture in October. He is named as the leader of the campaign that defeated the Babylonians at Opis and then entered the city. Nabonidus, the king he found there, was taken prisoner. One account has Cyrus greeted by the inhabitants after an occupation without a battle inside the walls. Another says the city fell easily and that violence followed. The life they share is the king who possessed Babylon and ended Nabonidus’s reign.',
+    university: 'Cyrus is the Persian king whose army took Babylon in 539 BCE and captured Nabonidus. A narrative of the fall calls him Cyrus the Great, sets a victory at Opis just before the entry, and has the old king surrender. A life of Cyrus dates the taking of the city and of its king to October 539 and quotes a chronicle on killing after the capture. The Babylonian chronicle, written in a tone hostile to Nabonidus, says Cyrus entered, spoke a greeting, and found the temples’ rites uninterrupted, the year being the seventeenth of the king he replaced. No single day is printed by all three, so the life keeps October 539 and not a day. What they affirm is his kingship and the capture of Babylon.',
+  },
+  sources: babylon539.sources,
+};
+
+export const nabonidus: EraFigure = {
+  id: 'nabonidus',
+  name: 'Nabonidus',
+  role: 'King of Babylon',
+  country: 'Babylon',
+  allegiance: 'Babylon',
+  note: 'One account says he surrendered and was deported. Another says he was captured in October 539 BCE. A chronicle says he was taken prisoner when Babylon was occupied in 539 BCE.',
+  bio: {
+    primary: 'Nabonidus, king of Babylon, was taken prisoner when Cyrus entered the city in October 539 BCE.',
+    secondary: 'Nabonidus was the last king of Babylon, and he lost that throne in 539 BCE when Cyrus took the city. A defeat at Opis came first. One account says he surrendered and was deported after the Persians entered. Another says the Persian king captured him in October. A chronicle of his seventeenth year says he was made a prisoner when Babylon was occupied. The life they share is the king whose reign ended in captivity at the Persian capture.',
+    university: 'Nabonidus is the Babylonian king whom Cyrus removed in 539 BCE. A history of the fall calls him the last native ruler, son of a priestess, and says that after Opis he surrendered and was sent away. A life of the conqueror says the king of the city was captured in October, when the taking itself was easy. The chronicle that bears Nabonidus’s name dates the Persian victory at Opis, the capture of Sippar, and his own imprisonment to his seventeenth year, and it says the capital was occupied without a battle. Disputes about his gods and his absences are not in every account, so they are omitted. The life is his kingship in Babylon and its end as a Persian prisoner in 539 BCE.',
+  },
+  sources: babylon539.sources,
+};
+
+export const dariusI: EraFigure = {
+  id: 'darius_i',
+  name: 'Darius I',
+  role: 'King of Persia',
+  country: 'Persia',
+  allegiance: 'Persia',
+  note: 'He is Darius I the Great in one account, which starts his Aegean plan in 492 BCE. The other calls him King Darius I and places the defeat of his expedition at Marathon in 490 BCE. He is not described as present on the field.',
+  bio: {
+    primary: 'Darius I, king of Persia, sent the expedition that the Athenians defeated on the plain of Marathon in 490 BCE.',
+    secondary: 'Darius I was the Persian king behind the landing at Marathon. In 490 BCE the force he had sent was beaten there by the Athenians. One account calls the battle the climax of his first attempt to subjugate Greece. The other names him Darius I the Great and says he had decided to extend his power across the Aegean. Datis and Artaphernes commanded on the beach, so this life does not put the king on the field. What both affirm is that Marathon was a defeat for his invasion.',
+    university: 'Darius I is the Persian king whose attempt on Greece failed at Marathon in 490 BCE. A battle history makes the voyage a reply to Athenian help in a revolt, and it has him swear to burn the cities that had injured him, without bringing him to the plain in person. A campaign history dates his resolve to 492 and then follows Datis and Artaphernes to the shore he had chosen, where the Athenian army destroyed the chance of a quick capture. The king’s presence is not claimed. A day inside the year is not agreed. The life they share is his decision to invade and the loss of that expedition at Marathon.',
+  },
+  sources: marathon490.sources,
+};
+
+export const miltiades: EraFigure = {
+  id: 'miltiades',
+  name: 'Miltiades',
+  role: 'Athenian general',
+  country: 'Athens',
+  allegiance: 'Athens',
+  note: 'Both accounts name him among the Athenian commanders at Marathon in 490 BCE. One says he ordered the attack. The other says he had been driven from a principality on the Hellespont.',
+  bio: {
+    primary: 'Miltiades was an Athenian general at Marathon in 490 BCE, where the Athenians defeated the Persian force on the plain.',
+    secondary: 'Miltiades commanded among the Athenians at the Battle of Marathon in 490 BCE. The city won, and Plataea had sent help. One account says he ordered the general attack, strengthened the flanks, and drew the best Persian troops into the centre. The other names him as a general with a grievance, because Persia had forced him out of a principality at the Hellespont, and it includes him in a later written life. The life they share is his place among the commanders of the victory on that plain.',
+    university: 'Miltiades is the Athenian general both accounts name at Marathon in 490 BCE, on the day the city’s army beat the Persian landing. A battle history gives him the order to attack, a heavier flank, and a centre used as bait. A campaign history introduces him as one commander among others, nursing an old expulsion from the Hellespont, and later notes a Roman biography and a Byzantine lexicon that tell the fight again. Those frames are wider than the rank itself. No independent office, and no death, is dated by both. The life is his command in the Athenian victory at Marathon.',
+  },
+  sources: marathon490.sources,
+};
+
+export const xerxesI: EraFigure = {
+  id: 'xerxes_i',
+  name: 'Xerxes',
+  role: 'King of Persia',
+  country: 'Persia',
+  allegiance: 'Persia',
+  note: 'At Thermopylae one account marks a Persian victory and the other a Spartan defeat, both in 480 BCE. At Salamis the same year every account gives the victory to the Greeks. Days inside September are not the same.',
+  bio: {
+    primary: 'Xerxes, king of Persia, broke the Greek stand at Thermopylae in 480 BCE, and the same year his fleet was defeated at Salamis.',
+    secondary: 'Xerxes was the Persian king who invaded Greece in 480 BCE. At the pass of Thermopylae his army defeated the Spartans under Leonidas, who was killed. Later in the same year the Greek fleet beat his navy in the straits of Salamis, where Themistocles commanded the allies. One account has him watch that sea fight from a hill. Another says the loss forced him to postpone further attacks by land. The life they share is the king who won the pass and lost the battle in the straits.',
+    university: 'Xerxes is the Persian king of the invasion of 480 BCE. At Thermopylae both a battle history and a campaign history give him the victory over Leonidas’ Spartans and open the road into Greece. At Salamis those histories, and a third, give the victory to the Greek fleet under Themistocles, in the straits by the island near Athens. He is said, in one account, to have looked on from high ground, and in another to have delayed his next march for a year. A September day is not printed alike, so the life uses only the year. What the pages share is his success at the pass and his naval defeat at Salamis.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Thermopylae', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/thermopylae-480-bce/', publisher: 'Livius' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Salamis', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/event/Battle-of-Salamis', publisher: 'Britannica' },
+  ],
+};
+
+export const leonidasI: EraFigure = {
+  id: 'leonidas_i',
+  name: 'Leonidas',
+  role: 'King of Sparta',
+  country: 'Sparta',
+  allegiance: 'Sparta',
+  note: 'One account says he stayed with 300 Spartans and 700 Thespians and that they fought to the death. The other says that when he fell, the survivors were killed on a hill. Proposed days in 480 BCE do not agree.',
+  bio: {
+    primary: 'Leonidas, king of Sparta, held the pass at Thermopylae against Xerxes in 480 BCE and was killed when the Persians broke through.',
+    secondary: 'Leonidas was the Spartan king sent to Thermopylae in 480 BCE, when Xerxes invaded Greece. He commanded the Greeks in the pass. The Persians forced the position, and he was killed. One account says he remained with 300 Spartans and 700 Thespians after sending the rest away, and that those who stayed fought to the death. The other says he fell, that men fought over his body, and that the last of his soldiers died under arrows. The life they share is the king who defended the pass and died in its loss.',
+    university: 'Leonidas is the Spartan king whom both accounts place at Thermopylae in 480 BCE, opposite Xerxes. A battle history has him learn of a path behind the position, dismiss the greater part of the allies, and die with the 300 Spartans and 700 Thespians who remained, the stand being fought to the death. A campaign history calls the defeat the most famous of several fights at that pass, has him fall in a final charge, and then has the remnant shot down on a hill. It keeps the same 700 Thespians beside the Spartans. An oracle that Sparta must lose a king is offered as his motive in one account only. The life is his command of the pass and his death when it fell.',
+  },
+  sources: thermopylae480.sources,
+};
+
+export const themistocles: EraFigure = {
+  id: 'themistocles',
+  name: 'Themistocles',
+  role: 'Athenian commander',
+  country: 'Athens',
+  allegiance: 'Athens',
+  note: 'All three accounts name him as the Greek commander at Salamis in 480 BCE and say he drew the Persian fleet into the strait. One adds a message carried by a slave and allows that the story may be untrue.',
+  bio: {
+    primary: 'Themistocles commanded the Greek fleet that defeated the Persian navy in the straits of Salamis in 480 BCE.',
+    secondary: 'Themistocles was the Greek commander at Salamis in 480 BCE, when the allied fleet defeated the ships of Xerxes. The fight was in the straits by the island, near Athens. Each account says he drew the larger Persian fleet into that narrow water, where it could not use its numbers. One account has him send a false report and lets the king watch the defeat from a hill. The life they share is his command of the victory in the straits.',
+    university: 'Themistocles is the commander every account names on the Greek side at Salamis in 480 BCE. A battle history puts him at the head of an alliance and gives him the victory over Xerxes’ fleet in the straits between the mainland and the island. A shorter history says he lured the Persians into the narrows between Salamis and Piraeus, where Greek ships rammed and boarded. A campaign history has him send a slave with word that the allies were about to leave, and it marks the tale as possibly untrue, while still placing him in command of the fleet that struck at dawn. Hull counts differ and are omitted. The life is his command of the naval victory at Salamis.',
+  },
+  sources: salamis480.sources,
+};
+
+export const pausanias: EraFigure = {
+  id: 'pausanias',
+  name: 'Pausanias',
+  role: 'Spartan commander',
+  country: 'Sparta',
+  allegiance: 'Sparta',
+  note: 'One account calls him the Spartan general who commanded the allied Greeks at Plataea. The other says the Greek army at Cithaeron was commanded by Pausanias and that the Persians were defeated on the plain north of the city. A month is printed in only one account.',
+  bio: {
+    primary: 'Pausanias commanded the Greek alliance that defeated the Persian army near Plataea in 479 BCE.',
+    secondary: 'Pausanias was the Spartan who commanded the allied Greeks at Plataea in 479 BCE. Mardonius led the Persian army he defeated on the plain by the city. One account calls him the general of the alliance and the victory a Greek one, after which Persia left central Greece. The other says the army united under him at Cithaeron and that the decisive battle north of Plataea ended in a Persian defeat. The life they share is his command of that victory.',
+    university: 'Pausanias is the Spartan commander both accounts credit with the allied army at Plataea in 479 BCE. A battle history calls him the general of the Greek troops and pairs his victory with the Persian loss of Attica and Boeotia. A campaign history has the cities unite at Cithaeron under his orders because Mardonius could not break them, then places the defeat of the Persians on the plain north of the city, and notes that an ancient narrative says little about his manoeuvres while still leaving him in command. No month is shared, so the life is dated only to 479. What both affirm is that he led the army which beat Mardonius at Plataea.',
+  },
+  sources: plataea479.sources,
+};
+
+export const mardonius: EraFigure = {
+  id: 'mardonius',
+  name: 'Mardonius',
+  role: 'Persian commander',
+  country: 'Persia',
+  allegiance: 'Persia',
+  note: 'One account says he was killed at Plataea. The other does not. Both say he commanded the Persian army that was defeated there in 479 BCE.',
+  bio: {
+    primary: 'Mardonius commanded the Persian army that the Greeks defeated near Plataea in 479 BCE, after Xerxes had left Greece.',
+    secondary: 'Mardonius was the Persian general left in Greece when Xerxes withdrew, and in 479 BCE he led the army that lost at Plataea. Pausanias commanded the allies who defeated him on the plain. One account places his camp near the city and calls the battle the last on land in that invasion. The other says he had too few troops to master the Greek force gathered at Cithaeron. His death is told in only one account, so the life does not state it. What both affirm is his command of the army that was beaten.',
+    university: 'Mardonius is the Persian commander whom both accounts leave in Europe after Salamis, and whom both then place at Plataea in 479 BCE. A battle history has him lead an army that included Greek allies from Boeotia, Thessaly, and Macedon, and it records a Greek victory that drove Persia from Attica and Boeotia. A campaign history says his numbers were too small for the host Pausanias had assembled, and that on the plain north of the city the Persians were defeated and their camp was taken. A report that he was killed when the line broke is not repeated outside one account, so it is omitted. The life is his command of the invasion’s last field army and its defeat.',
+  },
+  sources: plataea479.sources,
+};
+
+export const alexanderIii: EraFigure = {
+  id: 'alexander_iii',
+  name: 'Alexander',
+  role: 'Macedonian commander',
+  country: 'Macedon',
+  allegiance: 'Macedon',
+  note: 'All three accounts date his victory over Darius III at Gaugamela to 1 October 331 BCE. One says he was afterwards king of all Asia. The others call the battle the end of Darius’s power to hold the empire.',
+  bio: {
+    primary: 'Alexander of Macedon defeated Darius III, king of Persia, at Gaugamela on 1 October 331 BCE.',
+    secondary: 'Alexander led the Macedonian army that defeated Darius III at Gaugamela on 1 October 331 BCE. The battle is also called Arbela, and it was the second and last between the two kings. One account calls the victory the final blow to the Persian empire. Another places it in northern Iraq and reads it as the sign that Darius would fall and Alexander succeed him. A third says he was thereafter king of all Asia. The life they share is the commander who won that October battle.',
+    university: 'Alexander is the Macedonian leader who beat Darius III at Gaugamela on 1 October 331 BCE. A battle history calls this their second and final meeting, credits his tactics and his light infantry, and treats the day as the completion of the conquest. A history of the war in northern Iraq calls the battle decisive and attaches it to a sign of Darius’s downfall and of Alexander’s succession. A third account says that after the victory he was, without question, king of all Asia, and that he had refused a night attack the evening before. No strength is common to the three. The life is his command of the victory that ended Darius’s resistance in the field.',
+  },
+  sources: gaugamela331.sources,
+};
+
+export const dariusIii: EraFigure = {
+  id: 'darius_iii',
+  name: 'Darius III',
+  role: 'King of Persia',
+  country: 'Persia',
+  allegiance: 'Persia',
+  note: 'One account gives him the byname Codomannus. All three date his defeat at Gaugamela to 1 October 331 BCE and treat it as his last battle with Alexander.',
+  bio: {
+    primary: 'Darius III, king of Persia, was defeated by Alexander at Gaugamela on 1 October 331 BCE, their second and last battle.',
+    secondary: 'Darius III was the Persian king whom Alexander defeated at Gaugamela on 1 October 331 BCE. The place is also called Arbela. One account says the defeat was the final blow to his empire. Another says a sign was taken to announce his downfall and Alexander’s succession, and it gives him the further name Codomannus. A third calls the day their final meeting and says Alexander was afterwards king of all Asia. The life they share is the king who lost that battle and, with it, the war in the field.',
+    university: 'Darius III is the Persian king who fought Alexander for the last time at Gaugamela on 1 October 331 BCE. A battle history says he had already lost at Issus, that Gaugamela finished the Achaemenid resistance, and that the Macedonian victory led to his fall. A second history, placing the war in northern Iraq, styles him Codomannus and ties the day to the announced end of his reign. A third calls the meeting final and transfers the title of king of all Asia to the winner. Where the village stood is not agreed, so the life names only Gaugamela. What the accounts share is his kingship and his decisive defeat on that day.',
+  },
+  sources: gaugamela331.sources,
+};
+
+const babylon539Place: EraLine = {
+  id: 'babylon_539_place',
+  name: 'Babylon',
+  from: '-539-10',
+  to: '-539-10',
+  domain: 'land',
+  mover: 'Persia',
+  summary: 'In October 539 BCE Cyrus entered Babylon and took Nabonidus, the city’s king.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: babylon539.sources,
+};
+
+const marathon490Place: EraLine = {
+  id: 'marathon_490_place',
+  name: 'Marathon',
+  from: '-490',
+  to: '-490',
+  domain: 'land',
+  mover: 'Athens',
+  summary: 'In 490 BCE an Athenian army defeated a Persian force on the plain at Marathon.',
+  waypoints: [{ name: 'Marathon', lat: 38.1532724, lng: 23.9620892 }],
+  sources: marathon490.sources,
+};
+
+const salamis480Place: EraLine = {
+  id: 'salamis_480_place',
+  name: 'Salamis',
+  from: '-480',
+  to: '-480',
+  domain: 'sea',
+  mover: 'Athens',
+  summary: 'In 480 BCE a Greek fleet defeated the Persian navy in the straits of Salamis.',
+  waypoints: [{ name: 'Salamis', lat: 37.9383706, lng: 23.5083736 }],
+  sources: salamis480.sources,
+};
+
+const plataea479Place: EraLine = {
+  id: 'plataea_479_place',
+  name: 'Plataea',
+  from: '-479',
+  to: '-479',
+  domain: 'land',
+  mover: 'Sparta',
+  summary: 'In 479 BCE the Greek alliance defeated the Persian army on the plain beside Plataea.',
+  waypoints: [{ name: 'Plataea', lat: 38.2208936, lng: 23.2737305 }],
+  sources: plataea479.sources,
+};
+
+const gaugamela331Place: EraLine = {
+  id: 'gaugamela_331_place',
+  name: 'Gaugamela',
+  from: '-331-10-01',
+  to: '-331-10-01',
+  domain: 'land',
+  mover: 'Macedon',
+  summary: 'On 1 October 331 BCE Alexander defeated Darius III at Gaugamela in northern Iraq.',
+  waypoints: [{ name: 'Gaugamela', lat: 36.6247222, lng: 43.4377778 }],
+  sources: gaugamela331.sources,
+};
+
+export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
+  babylon539,
+  marathon490,
+  thermopylae480,
+  salamis480,
+  plataea479,
+  gaugamela331,
+];
+
+export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
+  cyrusIi,
+  nabonidus,
+  dariusI,
+  miltiades,
+  xerxesI,
+  leonidasI,
+  themistocles,
+  pausanias,
+  mardonius,
+  alexanderIii,
+  dariusIii,
+];
+
+export const ANTIQUITY_600_300_LINES: EraLine[] = [
+  babylon539Place,
+  marathon490Place,
+  salamis480Place,
+  plataea479Place,
+  gaugamela331Place,
+];
+
+export const ANTIQUITY_600_300_LINKS: EraLink[] = [
+  { lineId: 'babylon_539_place', eventId: 'babylon_539', at: 0 },
+  { lineId: 'marathon_490_place', eventId: 'marathon_490', at: 0 },
+  { lineId: 'salamis_480_place', eventId: 'salamis_480', at: 0 },
+  { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 0 },
+  { lineId: 'gaugamela_331_place', eventId: 'gaugamela_331', at: 0 },
+];

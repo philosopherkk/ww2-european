@@ -68,6 +68,20 @@ import {
   tsarAlexanderI,
   ulundi1879,
   villeneuve,
+  appomattox1865,
+  appomattox1865Links,
+  appomattox1865Place,
+  concon1891,
+  concon1891Links,
+  concon1891Place,
+  emilKorner,
+  fortSumter1861,
+  fortSumter1861Links,
+  fortSumter1861Place,
+  joseManuelBalmaceda,
+  pgtBeauregard,
+  robertAnderson,
+  ulyssesSGrant,
   LONG_NINETEENTH_MAP_LINES,
   LONG_NINETEENTH_MAP_LINKS,
 } from '@/lib/eras/fill-long-nineteenth';
@@ -415,8 +429,19 @@ const round4: EraEpisode = {
   links: [...mapFor(['leipzig_1813', 'ulundi_1879']).links, ...balaclava1854Links, ...adwa1896Links],
 };
 
+
+const round5: EraEpisode = {
+  id: 'long-nineteenth-americas-civil',
+  title: 'Fort Sumter, Appomattox, and Concón',
+  monthLabel: 'April 1861 – August 1891',
+  events: [fortSumter1861, appomattox1865, concon1891],
+  lines: [fortSumter1861Place, appomattox1865Place, concon1891Place],
+  figures: [robertAnderson, pgtBeauregard, ulyssesSGrant, joseManuelBalmaceda, emilKorner],
+  links: [...fortSumter1861Links, ...appomattox1865Links, ...concon1891Links],
+};
+
 export const LONG_NINETEENTH: EraPeriod = {
   id: 'long-nineteenth',
   label: 'Long nineteenth century',
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5],
 };

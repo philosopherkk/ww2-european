@@ -1553,6 +1553,318 @@ export const adwa1896Links: EraLink[] = [
   { lineId: 'adwa_1896_place', eventId: 'adwa_1896', at: 0 },
 ];
 
+export const fortSumter1861: EraEvent = {
+  "id": "fort_sumter_1861",
+  "date": "1861-04-12",
+  "precision": "day",
+  "title": "Battle of Fort Sumter",
+  "kind": "battle",
+  "fronts": [
+    "americas"
+  ],
+  "countries": [
+    "United States",
+    "Confederacy"
+  ],
+  "figures": [
+    "robert_anderson",
+    "p_g_t_beauregard"
+  ],
+  "note": "One summary heads the attack 12 to 14 April. Another calls the cannonade thirty-four hours and prints 86 soldiers with Anderson. A third prints 85 and says nobody was killed while the guns fired, then describes a salute in which a soldier died. Those counts, the salute, and the extra day are not repeated. One account names President Lincoln’s plan to resupply the fort.",
+  "mapNote": "Fort Sumter stands on an island in Charleston Harbour, South Carolina, where Confederate guns opened on the United States garrison on 12 April 1861.",
+  "levels": {
+    "primary": {
+      "cause": "Major Robert Anderson held the United States garrison in Fort Sumter, an island fort in Charleston Harbour, South Carolina.",
+      "what": "On 12 April 1861 Confederate General P. G. T. Beauregard bombarded the fort, and on 13 April Anderson’s garrison surrendered.",
+      "consequence": "The bombardment and the surrender at Fort Sumter opened the American Civil War."
+    },
+    "secondary": {
+      "cause": "South Carolina had broken with the Union, and Charleston Harbour was where a United States post still faced local guns. Fort Sumter stood on an island at the entrance. Major Robert Anderson commanded the soldiers inside the work. Confederate General P. G. T. Beauregard had batteries trained on the walls. The shared opening is that armed watch at the island fort, before any campaign fought inland.",
+      "what": "Beauregard’s guns opened on 12 April 1861 and kept firing into the next day. On 13 April the United States garrison under Anderson gave up the fort. One telling prints eighty-six men and a long count of the hours. Another prints a different strength and a death during a salute after the firing. Those counts and that death are not the same, so they are left aside. The action kept is the April bombardment and the surrender of Fort Sumter.",
+      "consequence": "Both tellings treat the loss of the fort as the opening of the American Civil War. Later Confederate occupation, a return of Union ships, and the taking of Charleston years afterward belong to longer chronicles and are not required here. The result they share is that the United States had lost Fort Sumter and the Civil War had begun."
+    },
+    "university": {
+      "cause": "Two accounts set the crisis of April 1861 at an island fortification still occupied for the United States in the harbour of Charleston, South Carolina. They name Major Robert Anderson as the officer of that garrison. They name P. G. T. Beauregard as the Confederate general whose artillery faced the walls. They do not tell the political road to that morning in one voice. A short park text dates a first shot to 12 April and prints neither officer. Another summary lets its heading run through 14 April. A magazine article alone names a presidential plan to send food. Ship names, troop totals, and that resupply order stay out of the cause. What the battle article and the magazine article support is Anderson’s United States garrison at Fort Sumter, and Beauregard’s Confederate artillery already trained on the island from around the harbour.",
+      "what": "The calendar both longer accounts share is 12 and 13 April 1861. On the first of those days the Confederate artillery under Beauregard opened on Fort Sumter. On the second, Anderson’s garrison capitulated and the United States flag came down. A magazine article calls the exchange thirty-four hours and prints eighty-six soldiers beside Anderson. The battle article prints another strength, says nobody was killed during the firing, and then describes a hundred-gun salute in which a soldier died. A third heading stretches the span to 14 April. Because the hours, the strengths, the deaths, and the extra day are not printed alike, none of them is copied into the course of the action. What remains is Beauregard’s bombardment beginning on 12 April and the surrender of Fort Sumter by Anderson’s garrison on 13 April.",
+      "consequence": "Each account makes the loss of the island fort the start of the American Civil War. They part company on what followed inside the harbour. One follows Confederate occupation for nearly four years and a later abandonment before Charleston was taken. Another stops once volunteers were called after the flag had been lowered. Those sequels are not one story, so they are dropped. No common table of the dead exists for the bombardment itself, and the salute casualty sits on a single page. The result recorded is the surrender of Major Robert Anderson’s United States garrison to the Confederate force under P. G. T. Beauregard, and the opening of the American Civil War at Fort Sumter in Charleston Harbour."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.history.com/topics/american-civil-war/fort-sumter",
+      "publisher": "History.com"
+    }
+  ]
+};
+
+export const appomattox1865: EraEvent = {
+  "id": "appomattox_1865",
+  "date": "1865-04-09",
+  "precision": "day",
+  "title": "Surrender at Appomattox Court House",
+  "kind": "battle",
+  "fronts": [
+    "americas"
+  ],
+  "countries": [
+    "United States",
+    "Confederacy"
+  ],
+  "figures": [
+    "robert_e_lee",
+    "ulysses_s_grant"
+  ],
+  "note": "One account prints 28,000 Confederate troops and says the surrender effectively ended the American Civil War. Another calls the day one of the last battles and describes further surrenders in other states. A battlefield summary says the surrender brought the war in Virginia to an end and dates a later proclamation to 20 August 1866. The troop count and that proclamation are not repeated. Robert E. Lee already has a life from Gettysburg, so none was added here.",
+  "mapNote": "Appomattox Court House is the Virginia village where Robert E. Lee surrendered his army to Ulysses S. Grant on 9 April 1865.",
+  "levels": {
+    "primary": {
+      "cause": "By April 1865 Robert E. Lee’s Confederate army had been pressed to the Virginia village of Appomattox Court House.",
+      "what": "On 9 April 1865 Lee surrendered that army to Union General Ulysses S. Grant in the village.",
+      "consequence": "The surrender at Appomattox Court House ended Lee’s campaign, and his army did not fight on."
+    },
+    "secondary": {
+      "cause": "Lee had left the Confederate capital and was trying to keep his army in the field. Union troops cut the roads across central Virginia. The place where that pursuit closed was the small village of Appomattox Court House. Robert E. Lee still commanded the Confederate army. Ulysses S. Grant commanded the Union army that stood across the way. The narratives agree on that trap at the village, not on every skirmish of the week before.",
+      "what": "On the morning of 9 April 1865 the armies met at Appomattox Court House. Lee then surrendered to Grant, and the papers were signed in the village that afternoon. One account prints a strength for the Confederates and says the whole war was at an end. Another calls the day one of the last battles and speaks of further capitulations in other states. The number, and the claim that every Southern army stopped that afternoon, are not shared, so they are left out. The day’s work is Lee’s surrender to Grant in the village.",
+      "consequence": "Lee’s army was no longer a force in the field after 9 April. Later surrenders in other states, a formal proclamation the next year, and counts of paroled men are told differently and are not added. What both accounts support is that Grant received Lee’s surrender at Appomattox Court House, and that this capitulation closed Lee’s Virginia campaign."
+    },
+    "university": {
+      "cause": "Two narratives bring Robert E. Lee’s Confederate army, in April 1865, to a small village in central Virginia named Appomattox Court House. He had abandoned Richmond and was seeking a road onward. Union columns under Ulysses S. Grant, including cavalry that had got across the line of retreat, closed that road. The accounts do not match on the week’s earlier fights, on a prisoner total taken at a creek, or on how many men Lee still had. Those preliminaries stay out. What they share is the trap: Lee’s army at the village, and Grant’s Union army in a position to stop it, on the eve of 9 April 1865.",
+      "what": "Fighting and the capitulation belong to 9 April 1865, in and around the village of Appomattox Court House. A battle article says Lee launched a last attempt to break through, found infantry behind the cavalry, and had no further road. A shorter history says he sent word that day of his willingness to surrender, and that the act took place in the village. Both place Ulysses S. Grant as the Union general who received Robert E. Lee’s surrender. A printed Confederate strength of 28,000 sits on the shorter history alone, beside a phrase that the whole war effectively ended. The battle article instead looks onward to other capitulations. The strength and the claim of a total national stop are omitted. The course both support is Lee’s surrender to Grant at Appomattox Court House on 9 April 1865.",
+      "consequence": "The shared result is the end of Lee’s army as a fighting force in Virginia. The narratives divide on the wider close of the war. One says the surrender effectively ended the American Civil War. Another treats the day as one of the last battles and traces later surrenders across the South into June. A third dates an official proclamation to August 1866 and limits the immediate effect to Virginia. Those wider endings are not the same sentence, so none is adopted. No common casualty table is copied. The consequence kept is Grant’s receipt of Lee’s surrender at the village of Appomattox Court House on 9 April 1865, and the close of that Confederate army’s campaign."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Appomattox_Court_House",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.history.com/this-day-in-history/april-9/robert-e-lee-surrenders",
+      "publisher": "History.com"
+    }
+  ]
+};
+
+export const concon1891: EraEvent = {
+  "id": "concon_1891",
+  "date": "1891-08-21",
+  "precision": "day",
+  "title": "Battle of Concón",
+  "kind": "battle",
+  "fronts": [
+    "americas"
+  ],
+  "countries": [
+    "Chile"
+  ],
+  "figures": [
+    "jose_manuel_balmaceda",
+    "emil_korner"
+  ],
+  "note": "One account calls Emil Körner chief of staff and names Estanislao del Canto as commander-in-chief, and it places the fight on the Aconcagua and prints heavy losses for the presidential side. The other calls Körner a German-born military adviser and does not print del Canto, the river, or those losses. The ranks, the river, and the casualty figures are not repeated. A further fight at Placilla, a week later, is not this day.",
+  "mapNote": "Concón lies on the Chilean coast near Valparaíso, where congressional forces defeated President Balmaceda’s army on 21 August 1891.",
+  "levels": {
+    "primary": {
+      "cause": "In 1891 a civil war in Chile set Congress against President José Manuel Balmaceda.",
+      "what": "On 21 August 1891 congressional forces defeated Balmaceda’s army at Concón, near Valparaíso.",
+      "consequence": "The defeat at Concón was a congressional victory over the president’s army in that civil war."
+    },
+    "secondary": {
+      "cause": "Chile’s 1891 civil war was a struggle between Congress and President José Manuel Balmaceda. The congressional side held the navy and raised an army in the north. In August that army came south by sea and landed north of Valparaíso. Balmaceda’s troops were entrenched at Concón, on the way toward the port. The quarrel both accounts open with is this civil war, and the landing that brought the congressional army to Concón.",
+      "what": "The battle was fought at Concón on 21 August 1891. Congressional forces defeated the army of President Balmaceda. One account sets the field on a river and prints losses in the thousands. The other names the town and the day, without those figures. Emil Körner is a congressional leader in both, though the offices they give him do not match. Those titles and the losses stay out. The day’s work is the congressional defeat of Balmaceda’s army at Concón.",
+      "consequence": "Balmaceda’s army had lost at Concón, and the congressional forces held the advantage on that part of the coast. A second battle a week later, the president’s death in September, and a change in how Chile was governed afterward are told beyond this day and are not folded into it. What remains is a congressional victory over President José Manuel Balmaceda’s army at Concón on 21 August 1891, in the civil war of that year."
+    },
+    "university": {
+      "cause": "Two narratives describe a civil war in Chile in 1891 between forces supporting Congress and forces supporting President José Manuel Balmaceda. The congressionalists had the fleet, which kept the president’s army from crushing their hold in the north, and they used that pause to form troops of their own. Emil Körner appears in each account among the military leaders of that congressional effort, though the offices do not match: one says chief of staff, and the other a foreign adviser under whose direction the rebels moved. In August the congressional army sailed south and landed north of Valparaíso, then advanced to Concón, where Balmaceda’s soldiers were posted. A commander-in-chief’s name, a river, and printed strengths sit on single pages and are omitted. The cause kept is the 1891 civil war, the congressional landing north of Valparaíso, and Balmaceda’s army waiting at Concón.",
+      "what": "The shared action is the Battle of Concón on 21 August 1891. Congressional forces defeated the army fighting for President José Manuel Balmaceda. One narrative says the infantry forced a river crossing, stormed heights, and inflicted a heavy loss, with figures for killed, wounded, and prisoners that the other narrative never prints. The other says the congressionalists, better armed and better led, beat Balmaceda’s army first at Concón on that August day, after landing north of Valparaíso under Körner’s direction. Because the river, the heights, and the casualty arithmetic are not in both, they are dropped. Körner’s exact post is not merged into a single rank. The course both support is a congressional victory over Balmaceda’s army at Concón on 21 August 1891.",
+      "consequence": "Each narrative treats Concón as a decisive congressional success against the president’s field army in the 1891 civil war. They continue past the day in ways that are not identical. One moves the army on toward a fortified position and a second battle, and later records Balmaceda’s suicide after the presidential term ended. The other also names a fight a week later, looting at the port, and the former president’s suicide in September. Those sequels share a direction but not a single set of sentences, so they are not copied as the result of this day. No casualty total is shared. The consequence recorded is the defeat of President José Manuel Balmaceda’s army by congressional forces at Concón on 21 August 1891."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chilean_Civil_War_of_1891",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/revolution-1891",
+      "publisher": "Encyclopedia.com"
+    }
+  ]
+};
+
+export const robertAnderson: EraFigure = {
+  "id": "robert_anderson",
+  "name": "Robert Anderson",
+  "role": "commander",
+  "country": "United States",
+  "allegiance": "United States",
+  "note": "One account calls him a major of the United States Army who moved his command from Fort Moultrie to Fort Sumter. The other calls him U.S. Major Robert Anderson and prints 86 soldiers at the surrender. The strength is not repeated.",
+  "bio": {
+    "primary": "Major Robert Anderson commanded the United States garrison at Fort Sumter and surrendered the fort on 13 April 1861 after it was bombarded.",
+    "secondary": "Robert Anderson was the United States officer at Fort Sumter, the island fort in Charleston Harbour, when the crisis of April 1861 broke. He held the rank of major. Confederate guns under P. G. T. Beauregard opened on 12 April. On 13 April Anderson’s garrison surrendered the fort. One account adds a move from an older work nearby and a failed attempt to bring supplies. The other prints a count of his men. Those extras are not the life. His place is the command of the garrison that surrendered Fort Sumter.",
+    "university": "Anderson enters both narratives of Fort Sumter as Major Robert Anderson, the United States officer whose garrison held the island fort in Charleston Harbour. One says he shifted a small command onto that fort before the crisis and that the post controlled the harbour entrance. The other says he occupied it in December 1860 and that he and his soldiers surrendered it on 13 April 1861, after Confederate General P. G. T. Beauregard had bombarded the work from 12 April. A strength, a count of hours, and a salute as the flag came down are not in both wordings, so they are omitted. Beauregard is the Confederate general opposite him in each account of the bombardment. The life they share is Anderson’s command of the United States garrison that surrendered Fort Sumter on 13 April 1861."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.history.com/topics/american-civil-war/fort-sumter",
+      "publisher": "History.com"
+    }
+  ]
+};
+
+export const pgtBeauregard: EraFigure = {
+  "id": "p_g_t_beauregard",
+  "name": "P. G. T. Beauregard",
+  "role": "commander",
+  "country": "Confederacy",
+  "allegiance": "Confederacy",
+  "note": "One account calls him the first general officer of the Confederate States Army and places him in command at Charleston. The other calls him Confederate General P.G.T. Beauregard and says he bombarded Fort Sumter on 12 April 1861. The first-officer title is not repeated.",
+  "bio": {
+    "primary": "P. G. T. Beauregard was the Confederate general whose guns bombarded Fort Sumter on 12 April 1861, until the United States garrison surrendered the next day.",
+    "secondary": "P. G. T. Beauregard commanded the Confederate forces at Charleston when the United States still held Fort Sumter. He was a general. On 12 April 1861 his batteries bombarded the island fort. Major Robert Anderson’s garrison surrendered on 13 April. One account adds that he was the first general officer of the new Confederate army and that he had once been close to Anderson. The other does not print that earlier tie. The life keeps his command of the bombardment at Fort Sumter.",
+    "university": "Both longer pages put Beauregard over the Charleston artillery that fired on the island work. A battle write-up styles him the earliest general of the new Southern army and says he directed cannon around the harbour. A magazine piece says Confederate General P.G.T. Beauregard opened fire on 12 April 1861, and that the defenders quit the work on the 13th. The earliest-general label, and a former closeness to the Union major, appear on one page only. That Union major is Robert Anderson. Remembered here is Beauregard’s direction of the April cannonade, which closed when the defenders handed over the island work the following day."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.history.com/topics/american-civil-war/fort-sumter",
+      "publisher": "History.com"
+    }
+  ]
+};
+
+export const ulyssesSGrant: EraFigure = {
+  "id": "ulysses_s_grant",
+  "name": "Ulysses S. Grant",
+  "role": "commander",
+  "country": "United States",
+  "allegiance": "United States",
+  "note": "One account calls him commanding general of the United States Army. The other calls him Union General Ulysses S. Grant and prints 28,000 Confederate troops at the surrender. The troop count is not repeated. Robert E. Lee already has a life.",
+  "bio": {
+    "primary": "Ulysses S. Grant was the Union general who received Robert E. Lee’s surrender at the village of Appomattox Court House on 9 April 1865.",
+    "secondary": "Ulysses S. Grant commanded the Union army that brought Robert E. Lee to bay in Virginia in April 1865. The meeting came at the village of Appomattox Court House. On 9 April Lee surrendered his army to Grant. One account styles Grant commanding general of the United States Army. The other says Union general and prints a strength for Lee’s men. The rank’s longer title and the number are not both required. His life here is the receipt of Lee’s surrender at that village.",
+    "university": "Grant is the Union officer both narratives name as the man who received Robert E. Lee’s surrender on 9 April 1865 at the village of Appomattox Court House in Virginia. One calls him Ulysses S. Grant, commanding general of the United States Army, and says Lee’s army surrendered to the Union army under him after a last attempt to break out failed. The other calls him Union General Ulysses S. Grant and says Lee surrendered to him in the village that day. A Confederate total beside that sentence, and a claim that the whole war ended on the spot, are not in both, so they are omitted. What both support is Grant’s command of the Union army at Appomattox Court House and his receipt of Lee’s surrender on 9 April 1865."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Appomattox_Court_House",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.history.com/this-day-in-history/april-9/robert-e-lee-surrenders",
+      "publisher": "History.com"
+    }
+  ]
+};
+
+export const joseManuelBalmaceda: EraFigure = {
+  "id": "jose_manuel_balmaceda",
+  "name": "José Manuel Balmaceda",
+  "role": "president",
+  "country": "Chile",
+  "allegiance": "Chile",
+  "note": "One account calls him president and dates the war from 16 January to 18 September 1891. The other calls him chief executive from 1886 and president in the budget crisis. His death in September is told in both and is not the Concón day.",
+  "bio": {
+    "primary": "José Manuel Balmaceda was president of Chile in the 1891 civil war, and his army was defeated at Concón on 21 August.",
+    "secondary": "José Manuel Balmaceda was president of Chile when Congress broke with him in 1891 and the quarrel became a civil war. His army met the congressional forces at Concón. On 21 August 1891 those forces defeated Balmaceda’s army. One account calls him chief executive as well as president and follows him to September. The other dates the whole war into that month. The September end is not this life’s battle. His place is the president whose army lost at Concón.",
+    "university": "Balmaceda is the Chilean president both narratives set against Congress in the civil war of 1891. One says forces supporting the president, José Manuel Balmaceda, fought forces supporting Congress, and that his troops were defeated at Concón on 21 August. The other says José Manuel Balmaceda became chief executive in 1886, calls him the president in the crisis with Congress, and says congressionalist forces defeated his army first at the battle of Concón on 21 August 1891. A death after the term ended, and a later change in how Chile was governed, are sequels and are not the command recorded here. Printed losses at Concón do not match a second account and are omitted. The life they share is President José Manuel Balmaceda’s place at the head of the army beaten at Concón on 21 August 1891."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chilean_Civil_War_of_1891",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/revolution-1891",
+      "publisher": "Encyclopedia.com"
+    }
+  ]
+};
+
+export const emilKorner: EraFigure = {
+  "id": "emil_korner",
+  "name": "Emil Körner",
+  "role": "commander",
+  "country": "Chile",
+  "allegiance": "Congress",
+  "note": "One account calls him an ex-Prussian officer and chief of staff, with Estanislao del Canto as commander-in-chief. The other calls him a German-born military adviser and says rebel forces landed north of Valparaíso under his direction. The ranks are not merged.",
+  "bio": {
+    "primary": "Emil Körner was a military leader of the congressional forces in Chile’s 1891 civil war, which defeated President Balmaceda’s army at Concón on 21 August.",
+    "secondary": "Emil Körner stood with the congressional side in Chile’s civil war of 1891, against President José Manuel Balmaceda. Those congressional forces defeated Balmaceda’s army at Concón on 21 August. One account makes Körner chief of staff of the army that sailed south. The other says the landing north of Valparaíso was under his direction and calls him a military adviser. The two offices are not the same title, so neither is adopted as a rank. His life is the congressional leadership that reached Concón and won there.",
+    "university": "The two pages on Chile in 1891 both place Emil Körner with the troops raised for Congress. A war article makes this former Prussian officer the staff chief who drilled those troops before they met the presidential soldiers at Concón on 21 August. A reference article lists him among officers who changed sides, calls him a German-born adviser, and has the rebels come ashore north of Valparaíso under him, ahead of the victory over Balmaceda’s soldiers there on 21 August 1891. Staff chief and adviser are different posts, so no single rank is stored. Loss tables for the fight are likewise unshared. What the pages agree is Körner’s part with the congressional troops that beat the presidential army at Concón that August day."
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chilean_Civil_War_of_1891",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/revolution-1891",
+      "publisher": "Encyclopedia.com"
+    }
+  ]
+};
+
+
+export const fortSumter1861Place: EraLine = {
+  id: 'fort_sumter_1861_place',
+  name: 'Fort Sumter',
+  from: '1861-04-12',
+  to: '1861-04-12',
+  domain: 'land',
+  mover: 'Confederacy',
+  summary: 'On 12 April 1861 P. G. T. Beauregard’s Confederate guns bombarded Fort Sumter, and Major Robert Anderson’s garrison surrendered the next day.',
+  waypoints: [{ name: 'Fort Sumter', lat: 32.7520978, lng: -79.8750861 }],
+  sources: fortSumter1861.sources,
+};
+
+export const fortSumter1861Links: EraLink[] = [
+  { lineId: 'fort_sumter_1861_place', eventId: 'fort_sumter_1861', at: 0 },
+];
+
+export const appomattox1865Place: EraLine = {
+  id: 'appomattox_1865_place',
+  name: 'Appomattox Court House',
+  from: '1865-04-09',
+  to: '1865-04-09',
+  domain: 'land',
+  mover: 'United States',
+  summary: 'On 9 April 1865 Robert E. Lee surrendered his Confederate army to Ulysses S. Grant at the village of Appomattox Court House.',
+  waypoints: [{ name: 'Appomattox Court House', lat: 37.3816997, lng: -78.7972504 }],
+  sources: appomattox1865.sources,
+};
+
+export const appomattox1865Links: EraLink[] = [
+  { lineId: 'appomattox_1865_place', eventId: 'appomattox_1865', at: 0 },
+];
+
+export const concon1891Place: EraLine = {
+  id: 'concon_1891_place',
+  name: 'Concón',
+  from: '1891-08-21',
+  to: '1891-08-21',
+  domain: 'land',
+  mover: 'Congress',
+  summary: 'On 21 August 1891 congressional forces defeated President José Manuel Balmaceda’s army at Concón during Chile’s civil war.',
+  waypoints: [{ name: 'Concón', lat: -32.9220036, lng: -71.5159565 }],
+  sources: concon1891.sources,
+};
+
+export const concon1891Links: EraLink[] = [
+  { lineId: 'concon_1891_place', eventId: 'concon_1891', at: 0 },
+];
+
 export const LONG_NINETEENTH_MAP_LINES: EraLine[] = [
   capeTrafalgar1805,
   isandlwana1879Place,

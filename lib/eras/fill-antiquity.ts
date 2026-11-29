@@ -1558,3 +1558,207 @@ export const ANTIQUITY_ROUND4_LINKS: EraLink[] = [
   { lineId: 'chrysopolis_324_place', eventId: 'chrysopolis_324', at: 0 },
 ];
 
+export const urNansheUmma: EraEvent = {
+  id: 'urnanshe_umma',
+  date: '-2600',
+  precision: 'year',
+  title: 'Ur-Nanshe defeats Umma',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Lagash', 'Umma'],
+  figures: ['ur_nanshe'],
+  note: 'One account says he reigned circa 2500–2450 BCE and calls the border conflict the earliest well-documented war between states. It also places that conflict in the Early Dynastic III period, 2600–2350 BCE. The other dates the age that begins with him to about 2475 or about 2470, each with a margin of 30 years, and writes his name Urnanshe. One calls Pabilgagaltuku the ruler of Umma, and the other the governor. No single reign-year is printed by both, so none is given in the account of the war. The year used here is 2600 BCE, the opening of that Early Dynastic period.',
+  mapNote: 'Girsu was the city of the Lagash rulers whose inscriptions record Ur-Nanshe’s victory over Umma.',
+  levels: {
+    primary: {
+      cause: 'Ur-Nanshe ruled Lagash and went to war with the neighbouring city of Umma. His own inscription records the fight.',
+      what: 'That inscription says he defeated Umma and captured Pabilgagaltuku, the man who led the city. He also fought Ur.',
+      consequence: 'Lagash kept a written victory, and Umma’s leader was taken. Later rulers of the two cities were still in arms.',
+    },
+    secondary: {
+      cause: 'An inscription of Ur-Nanshe, ruler of Lagash, tells of a war he waged against Umma and against Ur. One telling calls the long quarrel between those cities the earliest war of states that is well documented, and it places his reign inside that quarrel. The other telling uses the same inscription to show that Lagash and Umma had become enemies. The cause kept here is the war the inscription itself records.',
+      what: 'Ur-Nanshe defeated Umma, and Pabilgagaltuku was captured. One telling calls Pabilgagaltuku the ruler of Umma. The other calls him the governor. The name, the city, and the capture are shared. A fight with Ur is named in the same inscription. Troop numbers are not given. The course both tellings support is a Lagash victory over Umma and the seizure of the man who led it.',
+      consequence: 'The inscription leaves a Lagash success and a captured leader of Umma. One telling then follows later kings through generations of fighting on the same border. The other reads the text as evidence that the two cities stood on opposite sides. A single calendar year for the reign is not printed alike, so none is adopted. What remains is the recorded victory and a quarrel that outlasted Ur-Nanshe.',
+    },
+    university: {
+      cause: 'Ur-Nanshe is the Lagash ruler whose inscription states that he made war on Umma and on Ur. A history of the border quarrel calls him the first Lagash ruler with a substantial set of royal inscriptions, and it sets his reign inside a conflict that account calls the earliest well-documented war between states. A chronology of third-millennium rulers quotes the same inscription and treats it as proof that Umma and Lagash were adversaries, at the opening of a line of governors that can be followed. Those two framings are wider than the sentence on the stone. The cause is the war that sentence records.',
+      what: 'The stone says Ur-Nanshe defeated Umma and seized Pabilgagaltuku. A narrative history styles Pabilgagaltuku the ruler of Umma. The chronology styles him the governor. Neither title is copied as the only one. Both pages name the man, the city, and the capture, and both add a campaign against Ur. No strength, no casualty list, and no day are printed together. The action they describe in common is the defeat of Umma and the taking of its leader, written down by the victor.',
+      consequence: 'Victory and the capture are what the inscription was cut to preserve. The history of the quarrel carries the story forward through later Lagash and Umma rulers who fought again over the border land. The chronology uses the text to mark a political break with an older league of cities, and it dates the age by a margin of decades rather than by one year. Because those dates do not match the reign printed in the history, no year is stated. The result that stands is a written Lagash victory over Umma, with its leader taken, and a dispute that continued.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+  ],
+};
+
+export const urNanshe: EraFigure = {
+  id: 'ur_nanshe',
+  name: 'Ur-Nanshe',
+  role: 'Ruler of Lagash',
+  country: 'Lagash',
+  allegiance: 'Lagash',
+  note: 'One account writes Ur-Nanshe and calls Pabilgagaltuku the ruler of Umma. The other writes Urnanshe and calls him the governor. The reign is circa 2500–2450 BCE in the first, and the age he opens is about 2475 or about 2470, each with a margin of 30 years, in the second.',
+  bio: {
+    primary: 'Ur-Nanshe was ruler of Lagash. His inscription records that he defeated Umma and captured Pabilgagaltuku, and that he also fought Ur.',
+    secondary: 'Ur-Nanshe ruled Lagash and left an inscription about a war with Umma and with Ur. He defeated Umma and captured Pabilgagaltuku. One account calls that captive the ruler of Umma, and it places the reign inside the earliest well-documented war between states. The other calls him the governor and reads the text as proof the two cities were enemies. The life they share is the ruler who won that written victory.',
+    university: 'Ur-Nanshe is the Lagash ruler whose own inscription states a war against Umma and Ur, the defeat of Umma, and the capture of Pabilgagaltuku. A history of the border conflict calls him the first of his line with a large set of royal inscriptions and sets the reign inside what it calls the earliest well-documented war between states. A chronological study quotes the inscription, styles the captive the governor of Umma, and treats the text as evidence that Lagash and Umma had turned against each other at the start of a traceable line of rulers. The spelling without a hyphen appears in that study. No reign-year is printed by both, so none is given. The life is his rule at Lagash and the victory the inscription records.',
+  },
+  sources: urNansheUmma.sources,
+};
+
+export const eannatumUmma: EraEvent = {
+  id: 'eannatum_umma',
+  date: '-2600',
+  precision: 'year',
+  title: 'Stele of the Vultures',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Lagash', 'Umma'],
+  figures: ['eannatum'],
+  note: 'One account dates the Early Dynastic IIIb period of the stele to 2600–2350 BCE, and also says the stone was created about 2475 BCE and commissioned around 2460 BCE. A life of the king says about 2450 BCE. Another account dates Early Dynastic III to 2600–2350 BCE, captions a battle scene about 2600 BCE, and calls a war of Sumer and Elam about 2700 BCE the first war on record. A catalogue dates the stele’s period about 2500–2340 BCE. The year used here is 2600 BCE, the opening of the period two accounts share. The mound is Tello in one account and Telloh in another. Both say that mound is ancient Girsu.',
+  mapNote: 'Girsu is the city where the stele was found. One account calls the mound Tello, and another calls it Telloh.',
+  levels: {
+    primary: {
+      cause: 'Eannatum, king of Lagash, fought Ush, king of the neighbouring city of Umma.',
+      what: 'Eannatum defeated Ush. The victory was carved on the Stele of the Vultures, a monument of that war.',
+      consequence: 'Lagash set the victory in stone at Girsu. The stele is the earliest known monument of a war.',
+    },
+    secondary: {
+      cause: 'Eannatum was king of Lagash, and Ush was king of Umma, the city next to his. A limestone stele, called the Stele of the Vultures, was commissioned to celebrate Eannatum’s victory in their war. One account sets the monument in the Early Dynastic IIIb period. Another sets it in Early Dynastic III and describes Ush entering Lagash land after a boundary stone was moved. The cause is that war between the two kings.',
+      what: 'Eannatum won, and the stele shows him leading soldiers over the fallen men of Umma. Vultures give the stone its name. One account calls it the earliest known war monument and says the fragments were found at Tello, ancient Girsu. The other calls it the first monument to a military victory and says it survives in pieces in the Louvre. The shared course is Eannatum’s defeat of Ush, carved on that stele.',
+      consequence: 'The victory of Lagash was published on stone and set up for display. One account reads the relief as history on one face and a god with a net of captives on the other. The other stresses that the war was waged in the name of the cities’ gods. A claim that this was the first war of all is not shared, so it is not made. The result they share is a carved Lagash victory over Umma.',
+    },
+    university: {
+      cause: 'The Stele of the Vultures was raised for a war between Eannatum, king of Lagash, and Ush, king of Umma. A museum account says the stone celebrates Eannatum’s victory over that neighbouring state, and that the mound where related work was dug is Telloh, whose ancient name was Girsu. A second account dates the monument to Early Dynastic III, from 2600 to 2350 BCE, and says Ush had crossed onto Lagash territory. A third calls the same span Early Dynastic IIIb and the same years. The quarrel they all describe is Eannatum’s war with Umma.',
+      what: 'Eannatum triumphed, and the stele was the record. Soldiers, fallen enemies, and the vultures that feed on the dead are what the battle face shows, and the king’s name is written by his head. One account calls the work the earliest known war monument and the find-spot Tello, that is Girsu. Another calls it the first monument raised for a military victory and notes that only fragments remain, now in the Louvre. The fighting both recount is his defeat of Ush of Umma.',
+      consequence: 'Lagash made the success permanent by carving and erecting the stele at Girsu. One account separates a historical face from a face on which a god holds a net of naked captives. Another explains the war as a struggle of patron gods, with the kings as their agents, and it names an older conflict of Sumer and Elam that it alone calls the first war on record. That older claim is not repeated. Years offered for the stele also fail to agree, so none is narrated. The shared result is the monument of Eannatum’s victory over Umma.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Stele_of_the_Vultures', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261104223911/https://www.worldhistory.org/Mesopotamian_Warfare/',
+      publisher: 'World History Encyclopedia',
+    },
+    {
+      url: 'https://web.archive.org/web/20260906164545/https://www.britannica.com/place/Lagash',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+export const eannatum: EraFigure = {
+  id: 'eannatum',
+  name: 'Eannatum',
+  role: 'King of Lagash',
+  country: 'Lagash',
+  allegiance: 'Lagash',
+  note: 'One chronology writes Eanatum. The stele is dated about 2475 BCE, about 2460 BCE, and about 2450 BCE in a single account’s own lines, and a catalogue gives the period as about 2500–2340 BCE. The life uses no one of those years.',
+  bio: {
+    primary: 'Eannatum was king of Lagash. He defeated Ush, king of Umma, and the victory was carved on the Stele of the Vultures.',
+    secondary: 'Eannatum, king of Lagash, defeated Ush, king of Umma. The Stele of the Vultures was set up to celebrate that victory, and its fragments were found at Girsu. One account calls the stone the earliest known war monument. Another calls it the first monument to a military victory and says Ush had entered Lagash land. A museum account names him king and the neighbouring state Umma. The man they share is the king who won and had the stele carved.',
+    university: 'Eannatum was the king of Lagash who defeated Ush of Umma and had the victory cut on the Stele of the Vultures. One account places the work in Early Dynastic IIIb, calls it the earliest known war monument, and says the pieces were found at Tello, ancient Girsu, and are now in the Louvre. Another dates Early Dynastic III to the same broad span, calls the stone the first monument of a military victory, and shows the king leading troops over Umma’s dead. A museum notice says the stele celebrates his victory over the neighbouring state, and that the mound of Telloh was ancient Girsu. Single years given for the carving do not agree, so the life does not choose one. What the pages share is his kingship, the defeat of Ush, and the stele.',
+  },
+  sources: eannatumUmma.sources,
+};
+
+export const megiddoThutmose: EraEvent = {
+  id: 'megiddo_thutmose',
+  date: '-1479',
+  precision: 'year',
+  title: 'Battle of Megiddo',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Egypt', 'Canaan'],
+  figures: ['thutmose_iii'],
+  note: 'One account calls this the first battle recorded in reliable detail and says the city was besieged for seven months. It mentions 16 April 1457 BCE, and also 1482 BCE and 1479 BCE. Another page of that account gives 9 May 1457 BCE. The life of the king says the siege lasted eight months and gives no year for the battle. Both say his reign began in 1479. One dates his death to 1426 BCE and the other to 1425 BCE. The year used here is 1479 BCE, the start of the reign both give. The year of the fighting is not stated in the account of the battle.',
+  mapNote: 'Megiddo is the town in Israel beside the Carmel ridge, where Thutmose III met an encamped enemy and afterwards took the city.',
+  levels: {
+    primary: {
+      cause: 'Thutmose III, king of Egypt, led his army against enemies who were camped at Megiddo.',
+      what: 'He surprised them, won the battle, and then besieged the city. The campaign was written down in detail.',
+      consequence: 'Egypt defeated the force at Megiddo and afterwards took the city from those who held it.',
+    },
+    secondary: {
+      cause: 'Thutmose III was king of Egypt when he took the field against a force gathered at Megiddo. One account calls that force a coalition of Canaanite vassals led by the king of Kadesh. The other says the enemy was encamped at Megiddo, northeast of Carmel, and that the king chose a narrow pass over the mountain in order to surprise them. The cause they share is his march on that camp.',
+      what: 'The surprise approach succeeded and the enemy was defeated. Megiddo was then besieged and taken. One account says the siege lasted seven months and that the king of Kadesh escaped. The other says eight months and does not name that escape. One calls this the first battle written up in reliable detail, from annals on a temple wall at Karnak. The other says the first campaign is recorded in some detail on those walls. The shared course is the victory and the taking of the city.',
+      consequence: 'Egypt held the field and the city. One account adds prisoners and spoil taken home, and it offers more than one year for the day of the battle. The other gives no year for the fighting and goes on to later campaigns that are told more briefly. Because the day, the year, and the length of the siege are not printed alike, they are left out. What both leave standing is an Egyptian victory at Megiddo and the capture of the city.',
+    },
+    university: {
+      cause: 'Thutmose III, king of Egypt, opened a campaign whose first object was an enemy encamped at Megiddo. A battle narrative calls the opponents a coalition of Canaanite vassal states under the king of Kadesh, and it says every detail comes from Egyptian writings, above all the hieroglyphs in the Hall of Annals at Karnak. A life of the king says he marched by way of Gaza to a point south of the Carmel range, held a council, and chose the unexpected route, a narrow defile, so as to surprise the camp northeast of Carmel. The coalition’s membership and the council are not in both. The cause is the decision to strike that camp.',
+      what: 'The unexpected road worked. The enemy was beaten, and Megiddo fell after a siege. The battle narrative says the siege ran seven months, that the king of Kadesh got away, and that this is the first battle preserved in relatively reliable detail. The royal life says the siege ran eight months and that later campaigns are told more briefly. Those lengths do not match. Years printed for the fighting also fail to match, and the life of the king gives none, so no year of the battle is stated. The action both describe is the defeat outside Megiddo and the taking of the city.',
+      consequence: 'The Egyptian army won, and the city was taken. The battle narrative goes on to prisoners, a moat, and a wooden palisade, and it treats the written detail as a landmark in military record-keeping. The life moves on to Phoenician ports and to Kadesh in a later year of the reign, and it does not repeat the palisade or the prisoner count. Those extras stay aside. No shared year for the fighting can be taken from the clash of dates, so the day is not dated. The result they share is Thutmose’s victory at Megiddo and the fall of the city.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Thutmose-III',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+export const thutmoseIii: EraFigure = {
+  id: 'thutmose_iii',
+  name: 'Thutmose III',
+  role: 'King of Egypt',
+  country: 'Egypt',
+  allegiance: 'Egypt',
+  note: 'Both accounts open his reign in 1479. One dates his death to 1425 BCE and the other to 1426 BCE. The siege of Megiddo is seven months in one account and eight in the other.',
+  bio: {
+    primary: 'Thutmose III was king of Egypt. He defeated an enemy camped at Megiddo and afterwards took the city.',
+    secondary: 'Thutmose III ruled Egypt and led the army that fought at Megiddo. He surprised the enemy, won, and took the city after a siege. One account calls the campaign the first battle recorded in reliable detail. The other says the first campaign is written in some detail on the temple walls at Karnak, and that Megiddo lies northeast of Carmel. Both say his reign began in 1479. The life they share is that king and that victory.',
+    university: 'Thutmose III was the Egyptian king who marched on Megiddo, defeated the enemy there, and took the city after a siege. A battle narrative calls the opponents Canaanite vassals under the king of Kadesh and treats the Karnak annals as an unusually full record. A life of the king says the approach was a narrow mountain defile chosen to surprise a camp northeast of Carmel, and that later campaigns are told more briefly. Both place the start of his reign in 1479. The year of his death is not the same in the two accounts, so it is omitted. The length of the siege is not the same either, so it is omitted. The life is his kingship from 1479 and the Megiddo victory written up at Karnak.',
+  },
+  sources: megiddoThutmose.sources,
+};
+
+const urNansheUmmaPlace: EraLine = {
+  id: 'urnanshe_umma_place',
+  name: 'Girsu',
+  from: '-2600',
+  to: '-2600',
+  domain: 'land',
+  mover: 'Lagash',
+  summary: 'Ur-Nanshe of Lagash defeated Umma and captured Pabilgagaltuku, and the victory was written in his inscription.',
+  waypoints: [{ name: 'Girsu', lat: 31.5635632, lng: 46.1771150 }],
+  sources: urNansheUmma.sources,
+};
+
+const eannatumUmmaPlace: EraLine = {
+  id: 'eannatum_umma_place',
+  name: 'Girsu',
+  from: '-2600',
+  to: '-2600',
+  domain: 'land',
+  mover: 'Lagash',
+  summary: 'Eannatum of Lagash defeated Ush of Umma, and the victory was carved on the Stele of the Vultures at Girsu.',
+  waypoints: [{ name: 'Girsu', lat: 31.5635632, lng: 46.1771150 }],
+  sources: eannatumUmma.sources,
+};
+
+const megiddoThutmosePlace: EraLine = {
+  id: 'megiddo_thutmose_place',
+  name: 'Megiddo',
+  from: '-1479',
+  to: '-1479',
+  domain: 'land',
+  mover: 'Egypt',
+  summary: 'Thutmose III defeated the enemy encamped at Megiddo and afterwards took the city.',
+  waypoints: [{ name: 'Megiddo', lat: 32.5786915, lng: 35.1806937 }],
+  sources: megiddoThutmose.sources,
+};
+
+export const ANTIQUITY_EARLIEST_LINES: EraLine[] = [urNansheUmmaPlace, eannatumUmmaPlace, megiddoThutmosePlace];
+
+export const ANTIQUITY_EARLIEST_LINKS: EraLink[] = [
+  { lineId: 'urnanshe_umma_place', eventId: 'urnanshe_umma', at: 0 },
+  { lineId: 'eannatum_umma_place', eventId: 'eannatum_umma', at: 0 },
+  { lineId: 'megiddo_thutmose_place', eventId: 'megiddo_thutmose', at: 0 },
+];
+

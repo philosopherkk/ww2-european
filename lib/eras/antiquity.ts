@@ -52,7 +52,45 @@ import {
   ANTIQUITY_ROUND3_PLACE_LINKS,
   ANTIQUITY_ROUND4_LINES,
   ANTIQUITY_ROUND4_LINKS,
+  ANTIQUITY_EARLIEST_LINES,
+  ANTIQUITY_EARLIEST_LINKS,
+  eannatum,
+  eannatumUmma,
+  megiddoThutmose,
+  thutmoseIii,
+  urNanshe,
+  urNansheUmma,
 } from '@/lib/eras/fill-antiquity';
+import {
+  ANTIQUITY_2600_2000_EVENTS,
+  ANTIQUITY_2600_2000_FIGURES,
+  ANTIQUITY_2600_2000_LINES,
+  ANTIQUITY_2600_2000_LINKS,
+} from '@/lib/eras/fill-antiquity-2600-2000';
+import {
+  ANTIQUITY_2000_1200_EVENTS,
+  ANTIQUITY_2000_1200_FIGURES,
+  ANTIQUITY_2000_1200_LINES,
+  ANTIQUITY_2000_1200_LINKS,
+} from '@/lib/eras/fill-antiquity-2000-1200';
+import {
+  ANTIQUITY_1200_600_EVENTS,
+  ANTIQUITY_1200_600_FIGURES,
+  ANTIQUITY_1200_600_LINES,
+  ANTIQUITY_1200_600_LINKS,
+} from '@/lib/eras/fill-antiquity-1200-600';
+import {
+  ANTIQUITY_600_300_EVENTS,
+  ANTIQUITY_600_300_FIGURES,
+  ANTIQUITY_600_300_LINES,
+  ANTIQUITY_600_300_LINKS,
+} from '@/lib/eras/fill-antiquity-600-300';
+import {
+  ANTIQUITY_300_1_EVENTS,
+  ANTIQUITY_300_1_FIGURES,
+  ANTIQUITY_300_1_LINES,
+  ANTIQUITY_300_1_LINKS,
+} from '@/lib/eras/fill-antiquity-300-1';
 import { ANTIQUITY_FIGURES } from '@/lib/eras/people';
 import { aetius, attila, catalaunianPlains451, jerusalem70, titus } from '@/lib/eras/sourced-batch-2';
 import type { EraEpisode, EraEvent, EraPeriod } from '@/lib/eras/types';
@@ -182,6 +220,60 @@ export const ANTIQUITY: EraPeriod = {
       lines: ANTIQUITY_ROUND4_LINES,
       figures: [septimiusSeverus, clodiusAlbinus, licinius, shapurIi],
       links: ANTIQUITY_ROUND4_LINKS,
+    },
+    {
+      id: 'antiquity-earliest',
+      title: 'The earliest recorded wars',
+      monthLabel: '2600 BCE – 1479 BCE',
+      events: [urNansheUmma, eannatumUmma, megiddoThutmose],
+      lines: ANTIQUITY_EARLIEST_LINES,
+      figures: [urNanshe, eannatum, thutmoseIii],
+      links: ANTIQUITY_EARLIEST_LINKS,
+    },
+    {
+      id: 'antiquity-2600-2000',
+      title: 'Umma, Lagash, the Lullubi, and Ur',
+      monthLabel: '2400 BCE – 2004 BCE',
+      events: ANTIQUITY_2600_2000_EVENTS,
+      lines: ANTIQUITY_2600_2000_LINES,
+      figures: ANTIQUITY_2600_2000_FIGURES,
+      links: ANTIQUITY_2600_2000_LINKS,
+    },
+    {
+      id: 'antiquity-2000-1200',
+      title: 'Larsa, Mari, Babylon, and Kadesh',
+      monthLabel: '1763 BCE – 1274 BCE',
+      events: ANTIQUITY_2000_1200_EVENTS,
+      lines: ANTIQUITY_2000_1200_LINES,
+      figures: ANTIQUITY_2000_1200_FIGURES,
+      links: ANTIQUITY_2000_1200_LINKS,
+    },
+    {
+      id: 'antiquity-1200-600',
+      title: 'Qarqar, Samaria, Jerusalem, Thebes, Nineveh, and Carchemish',
+      monthLabel: '853 BCE – 605 BCE',
+      events: ANTIQUITY_1200_600_EVENTS,
+      lines: ANTIQUITY_1200_600_LINES,
+      figures: ANTIQUITY_1200_600_FIGURES,
+      links: ANTIQUITY_1200_600_LINKS,
+    },
+    {
+      id: 'antiquity-600-300',
+      title: 'Babylon, Marathon, Thermopylae, Salamis, Plataea, and Gaugamela',
+      monthLabel: '539 BCE – 331 BCE',
+      events: ANTIQUITY_600_300_EVENTS,
+      lines: ANTIQUITY_600_300_LINES,
+      figures: ANTIQUITY_600_300_FIGURES,
+      links: ANTIQUITY_600_300_LINKS,
+    },
+    {
+      id: 'antiquity-300-1',
+      title: 'Ipsus, Cannae, Pydna, Carrhae, Pharsalus, and Actium',
+      monthLabel: '301 BCE – 31 BCE',
+      events: ANTIQUITY_300_1_EVENTS,
+      lines: ANTIQUITY_300_1_LINES,
+      figures: ANTIQUITY_300_1_FIGURES,
+      links: ANTIQUITY_300_1_LINKS,
     },
   ],
 };

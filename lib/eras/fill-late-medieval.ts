@@ -1378,3 +1378,135 @@ export const aljubarrota1385Place: EraLine = {
 export const aljubarrota1385Links: EraLink[] = [
   { lineId: 'aljubarrota_1385_place', eventId: 'aljubarrota_1385', at: 0 },
 ];
+
+export const varna1444: EraEvent = {
+  id: 'varna_1444',
+  date: '1444-11-10',
+  precision: 'day',
+  title: 'Battle of Varna',
+  kind: 'battle',
+  fronts: ['balkans'],
+  countries: ['Poland', 'Hungary', 'Ottoman Empire'],
+  figures: ['wladyslaw_iii', 'john_hunyadi', 'murad_ii'],
+  note: 'One page places the field near Varna in eastern Bulgaria and says the king was reportedly killed and that his body was never recovered. The other says the Janissaries killed him and exhibited his head, and that Hunyadi narrowly escaped. The day, the place-name Varna, the defeat, and the king’s death are shared. The title king of Hungary is in one life.',
+  levels: {
+    primary: {
+      cause: 'A crusading army under King Władysław III and John Hunyadi marched against the Ottomans and met them at Varna.',
+      what: 'On 10 November 1444 Sultan Murad II’s army defeated the crusaders at Varna, and King Władysław was killed.',
+      consequence: 'The crusade broke up in the defeat, and the Ottoman victory ended the campaign.',
+    },
+    secondary: {
+      cause: 'John Hunyadi had already led Christian troops against the Ottoman frontier, and King Władysław III of Poland stood with that war. In 1444 the host advanced toward the Black Sea and came to Varna. Murad II was the sultan whose power that march was meant to challenge. The meeting was the last pitched action of a crusade aimed at stopping a further Ottoman push into the Balkans. The pages agree on the king, on Hunyadi, on the sultan, and on Varna as the place the armies clashed.',
+      what: 'The battle was fought on 10 November 1444. Hunyadi commanded the Christian side. Murad’s Ottomans won. The king, who had left the direction of the army to Hunyadi, then led a charge of his own guards against the sultan’s household troops and was killed. The death threw the Christian ranks into disorder, and they were routed. One page says the field was near Varna in eastern Bulgaria. The other says the army reached Varna and names the Battle of Varna. The dated defeat, the place, and the king’s death are the report they share.',
+      consequence: 'The crusade did not survive the day. Władysław’s death left the Christian host without its king, and the Ottoman army kept the field. Hunyadi escaped the rout, a detail given in one life and not repeated as a shared claim about the battle’s public result. What both narratives leave in place is an Ottoman victory at Varna on 10 November 1444, the failure of that crusade, and a king who did not leave the field alive.',
+    },
+    university: {
+      cause: 'The campaign that ended at Varna was preached and fought as a crusade against further Ottoman advance. John Hunyadi, already known for earlier marches in the Balkans, held the practical command of the Christian soldiers. Władysław III, king of Poland, was the royal head of the host, and one page also calls him king of Hungary. In 1444 the army moved to the Black Sea coast and arrived at Varna. Sultan Murad II was the Ottoman ruler on the other side. A story of a broken truce, told at length in a single life, is not required for the cause. The cause the pages share is a crusader host under that king and that general, brought to Varna to fight Murad’s army.',
+      what: '10 November 1444 is the day both narratives give. The place is Varna, which one page sets in present-day eastern Bulgaria and the other reaches by a march to the Black Sea. Murad’s troops defeated the crusaders. Hunyadi had been conducting the battle. The king then put himself at the head of a charge against the sultan’s guards and was cut down. One narrative says the Janissaries killed him and showed his head. Another says he was reportedly killed in that charge and that the body was never found, so the death is also called presumed. The manner and the missing body stay in the margin. The action both support is the Ottoman victory at Varna that day, with the king dead on the field.',
+      consequence: 'Defeat ended the Crusade of Varna. The Christian army was scattered after the king fell, and the Ottoman side remained in possession of the ground. Later offices held by Hunyadi, including a governorship of Hungary, belong to the years after this battle and are not the result of the day itself. Nor is any count of the dead. The political result these pages can bear together is the failure of the crusade at Varna on 10 November 1444, an Ottoman victory under Murad II, and the death of Władysław III in that defeat.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Varna',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.newworldencyclopedia.org/entry/John_Hunyadi',
+      publisher: 'New World Encyclopedia',
+    },
+  ],
+};
+
+export const johnHunyadi: EraFigure = {
+  id: 'john_hunyadi',
+  name: 'John Hunyadi',
+  role: 'commander',
+  country: 'Hungary',
+  allegiance: 'Hungary',
+  note: 'One life says he narrowly escaped and was briefly imprisoned by Vlad II Dracul. The battle page names him as commander and does not tell that escape. Later offices are left out of the life.',
+  bio: {
+    primary: 'John Hunyadi commanded the Christian army at Varna on 10 November 1444. Sultan Murad II’s Ottomans defeated that army, and King Władysław was killed.',
+    secondary: 'He was the general who led the Christian soldiers of the crusade that ended at Varna. On 10 November 1444 he faced the Ottoman army of Sultan Murad II. The king, Władysław III, had left him the conduct of the fighting and then charged with his own guards. That charge failed, the king was killed, and the Christian host was routed. One life says Hunyadi himself got away. The battle page does not make his escape the result it shares. The life told here is his command at Varna and the defeat of the army he led.',
+    university: 'John Hunyadi is the commander both narratives place over the Christian troops at the Battle of Varna. The day is 10 November 1444. The enemy was the Ottoman army of Murad II, and the royal leader beside him was Władysław III. Hunyadi directed the battle until the king took the head of a charge against the sultan’s guards and was killed. The ranks then broke. A single life adds that Hunyadi escaped and was later imprisoned on the road home, and that he afterwards governed Hungary. Those later chapters are not the common account of this day. His life, as the two pages support it, is the general who commanded at Varna and lost.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Varna',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.newworldencyclopedia.org/entry/John_Hunyadi',
+      publisher: 'New World Encyclopedia',
+    },
+  ],
+};
+
+export const wladyslawIii: EraFigure = {
+  id: 'wladyslaw_iii',
+  name: 'Władysław III',
+  role: 'ruler',
+  country: 'Poland',
+  allegiance: 'Poland',
+  note: 'One page calls him king of Poland and Hungary, says he was reportedly killed, and says the body was never found. The other calls him king of Poland, says the Janissaries killed him, and says his head was shown on a pole.',
+  bio: {
+    primary: 'Władysław III, king of Poland, led the crusaders at Varna on 10 November 1444. He was killed when Murad II’s army defeated them.',
+    secondary: 'He was the king of Poland who took the field with John Hunyadi against the Ottomans. The armies met at Varna on 10 November 1444. Hunyadi had been conducting the battle. Władysław then charged the sultan’s guards with his own men and was killed. The Christian army broke. One page also calls him king of Hungary and says the body was never found. The other says the Janissaries killed him. The life they share is the king who died in the defeat at Varna.',
+    university: 'Władysław III of Poland is the king both accounts name at the head of the crusade which ended at Varna. One of them adds the Hungarian crown and calls his death presumed, because the body was not recovered and the killing is reported rather than witnessed in a single agreed way. The other describes Janissaries cutting him down and displaying his head, and it spells out that he seized the command from Hunyadi for that last charge. Those details of the body are not copied into the life as one story. What both pages do say is that on 10 November 1444, at Varna, the Ottoman army of Murad II defeated the crusaders and that Władysław died in the battle.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Varna',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikipedia.org/wiki/W%C5%82adys%C5%82aw_III_of_Poland',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.newworldencyclopedia.org/entry/John_Hunyadi',
+      publisher: 'New World Encyclopedia',
+    },
+  ],
+};
+
+export const muradIi: EraFigure = {
+  id: 'murad_ii',
+  name: 'Murad II',
+  role: 'ruler',
+  country: 'Ottoman Empire',
+  allegiance: 'Ottoman Empire',
+  note: 'One page says he had abdicated earlier in 1444 and returned to command. The other does not give that resignation. Both place his army at Varna on 10 November 1444 as the force that defeated the crusaders.',
+  bio: {
+    primary: 'Sultan Murad II commanded the Ottoman army that defeated the crusaders at Varna on 10 November 1444. King Władysław was killed in that defeat.',
+    secondary: 'He was the Ottoman sultan whose army met the crusade of Władysław III and John Hunyadi at Varna. The battle fell on 10 November 1444. His troops broke the Christian host after the king charged the guards around the sultan and was killed. One page calls Murad a former sultan who had given up the throne earlier that year and then returned. The other calls him sultan and does not tell that abdication. The life they share is his command of the victory at Varna.',
+    university: 'Murad II is the Ottoman ruler both narratives set against the crusaders at Varna. The Christian leaders were King Władysław III and John Hunyadi. On 10 November 1444 Murad’s army won. The king died in a charge against the troops nearest the sultan, and the crusader ranks gave way. A single page says Murad had abdicated and come back for the campaign, and it calls him a former sultan. The other page names him sultan in the months before the battle and gives the victory to the Ottoman side without that resignation. The abdication is left out. What remains is Murad as the sultan whose army defeated the crusade at Varna and in whose victory the Polish king was killed.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Varna',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.newworldencyclopedia.org/entry/John_Hunyadi',
+      publisher: 'New World Encyclopedia',
+    },
+  ],
+};
+
+
+export const varna1444Place: EraLine = {
+  id: 'varna_1444_place',
+  name: 'Varna',
+  from: '1444-11-10',
+  to: '1444-11-10',
+  domain: 'land',
+  mover: 'Ottoman Empire',
+  summary: 'On 10 November 1444 Murad II’s Ottoman army defeated the crusaders at Varna, and King Władysław III was killed.',
+  waypoints: [{ name: 'Varna', lat: 43.2073873, lng: 27.9166653 }],
+  sources: varna1444.sources,
+};
+
+export const varna1444Links: EraLink[] = [
+  { lineId: 'varna_1444_place', eventId: 'varna_1444', at: 0 },
+];
