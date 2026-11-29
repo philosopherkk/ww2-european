@@ -61,6 +61,17 @@ function eventYear(iso: string): number {
   return Number.isFinite(year) ? year : 0;
 }
 
+/** Antiquity runs from 2600 BCE to 500. Each band is a stretch a reader can name, and the slider shows only the years inside the band so the labels have room. */
+const ANTIQUITY_SPANS: { id: string; label: string; short: string; from: number; to: number }[] = [
+  { id: 'cities', label: 'First cities', short: 'Cities', from: -2600, to: -2001 },
+  { id: 'bronze', label: 'Bronze Age', short: 'Bronze', from: -2000, to: -1201 },
+  { id: 'assyria', label: 'Assyria and Babylon', short: 'Assyria', from: -1200, to: -600 },
+  { id: 'persia', label: 'Persia and Greece', short: 'Persia', from: -599, to: -302 },
+  { id: 'republic', label: 'Roman Republic', short: 'Republic', from: -301, to: -1 },
+  { id: 'empire', label: 'Early Empire', short: 'Empire', from: 1, to: 284 },
+  { id: 'late', label: 'Late Empire', short: 'Late Rome', from: 285, to: 500 },
+];
+
 export default function EraView({
   period,
   catalogue,
@@ -76,6 +87,13 @@ export default function EraView({
     const found = new Set(events.map((event) => eventYear(event.date)));
     return Array.from(found).sort((a, b) => a - b);
   }, [events]);
+  const spans = useMemo(() => {
+    if (period.id !== 'antiquity') return [];
+    return ANTIQUITY_SPANS.map((span) => ({
+      ...span,
+      indices: years.flatMap((item, index) => (item >= span.from && item <= span.to ? [index] : [])),
+    })).filter((span) => span.indices.length > 0);
+  }, [period.id, years]);
   const coverage = useMemo(() => eraCoverage(events, lines, links), [events, lines, links]);
 
   const [yearIdx, setYearIdx] = useState(0);
@@ -104,6 +122,10 @@ export default function EraView({
   const year = years[safeIdx];
   const yearLabel = year != null ? eraYearLabel(year) : '';
   const last = Math.max(years.length - 1, 0);
+  const activeSpan = spans.find((span) => span.indices.includes(safeIdx)) ?? null;
+  const sliderIndices = activeSpan ? activeSpan.indices : years.map((_, index) => index);
+  const sliderPos = Math.max(0, sliderIndices.indexOf(safeIdx));
+  const sliderLast = Math.max(sliderIndices.length - 1, 0);
   const visible = useMemo(
     () => events.filter((event) => year != null && eventYear(event.date) === year),
     [events, year]
@@ -309,7 +331,7 @@ export default function EraView({
     setScrollNonce((n) => n + 1);
   }
 
-  const fill = last === 0 ? 100 : (safeIdx / last) * 100;
+  const fill = sliderLast === 0 ? 100 : (sliderPos / sliderLast) * 100;
 
   return (
     <div className="min-h-screen bg-stone-100 text-stone-900">
@@ -324,7 +346,7 @@ export default function EraView({
             </h1>
             <div className="mt-0.5 flex items-center justify-between gap-2">
               <p className="min-w-0 truncate text-xs leading-snug text-stone-400">
-                {year != null ? year : period.label}
+                {yearLabel || period.label}
                 <span className="text-stone-500"> · </span>
                 {period.label}
               </p>
@@ -378,8 +400,44 @@ export default function EraView({
 
       {years.length > 0 && (
         <div className="sticky top-0 z-[500] border-b border-stone-300 bg-white/95 shadow-sm backdrop-blur">
-          <div className="mx-auto flex max-w-[1400px] flex-wrap items-center gap-x-3 gap-y-0 px-3 pb-1 pt-2 sm:px-4 lg:flex-nowrap lg:gap-x-4 lg:pb-2">
-            <div className="flex flex-1 items-center gap-1.5 lg:flex-none">
+          <div className="mx-auto flex max-w-[1400px] flex-wrap items-center gap-x-3 gap-y-1 px-3 pb-2 pt-2 sm:px-4">
+            {spans.length > 0 && (
+              <div
+                className="order-first flex w-full flex-wrap gap-1.5 pb-1"
+                role="group"
+                aria-label="Parts of this era"
+              >
+                {spans.map((span) => {
+                  const on = span.id === activeSpan?.id;
+                  const first = years[span.indices[0]];
+                  const end = years[span.indices[span.indices.length - 1]];
+                  const range =
+                    first != null && end != null && first !== end
+                      ? `${eraYearLabel(first)} – ${eraYearLabel(end)}`
+                      : first != null
+                        ? eraYearLabel(first)
+                        : span.label;
+                  return (
+                    <button
+                      key={span.id}
+                      type="button"
+                      aria-pressed={on}
+                      aria-label={`${span.label}, ${range}`}
+                      onClick={() => chooseYear(span.indices[0] ?? 0)}
+                      className={`rounded-full border px-2.5 py-1 text-xs font-semibold sm:px-3 sm:text-sm ${
+                        on
+                          ? 'border-stone-900 bg-stone-900 text-white'
+                          : 'border-stone-300 bg-white text-stone-700 hover:bg-stone-100'
+                      }`}
+                    >
+                      <span className="sm:hidden">{span.short}</span>
+                      <span className="hidden sm:inline">{span.label}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
+            <div className="flex w-full items-center gap-1.5">
               <button
                 type="button"
                 onClick={() => go(-1)}
@@ -397,11 +455,21 @@ export default function EraView({
                   onChange={(e) => chooseYear(Number(e.target.value))}
                   className="h-10 w-full cursor-pointer appearance-none rounded-lg border border-stone-300 bg-white pl-3 pr-8 text-center font-serif text-lg font-semibold tabular-nums text-stone-900 hover:bg-stone-50"
                 >
-                  {years.map((item, index) => (
-                    <option key={item} value={index}>
-                      {eraYearLabel(item)}
-                    </option>
-                  ))}
+                  {spans.length > 0
+                    ? spans.map((span) => (
+                        <optgroup key={span.id} label={span.label}>
+                          {span.indices.map((index) => (
+                            <option key={years[index]} value={index}>
+                              {eraYearLabel(years[index] ?? 0)}
+                            </option>
+                          ))}
+                        </optgroup>
+                      ))
+                    : years.map((item, index) => (
+                        <option key={item} value={index}>
+                          {eraYearLabel(item)}
+                        </option>
+                      ))}
                 </select>
                 <ChevronDown
                   size={16}
@@ -432,32 +500,35 @@ export default function EraView({
                 <span className="hidden sm:inline">{playing ? 'Pause' : 'Play'}</span>
               </button>
             </div>
-            <div className="order-last mt-0.5 w-full lg:order-none lg:mt-0 lg:flex-1">
+            <div className="order-last mt-1 w-full">
               <input
                 type="range"
                 min={0}
-                max={last}
-                value={safeIdx}
+                max={sliderLast}
+                value={sliderPos}
                 aria-label="Year on the timeline"
                 aria-valuetext={yearLabel || period.label}
-                onChange={(e) => chooseYear(Number(e.target.value))}
+                onChange={(e) => chooseYear(sliderIndices[Number(e.target.value)] ?? 0)}
                 style={{ '--fill': `${fill}%` } as React.CSSProperties}
                 className="month-slider block w-full"
               />
-              <div className="relative mx-[11px] hidden h-7 sm:block">
-                {years.map((item, index) => (
-                  <button
-                    key={item}
-                    type="button"
-                    onClick={() => chooseYear(index)}
-                    style={{ left: last === 0 ? '0%' : `${(index / last) * 100}%` }}
-                    className={`absolute top-0 h-7 -translate-x-1/2 rounded px-2 text-xs tabular-nums hover:bg-stone-100 hover:text-stone-900 ${
-                      item === year ? 'font-bold text-red-900' : 'text-stone-600'
-                    }`}
-                  >
-                    {eraYearLabel(item)}
-                  </button>
-                ))}
+              <div className="mt-1 hidden w-full items-start justify-between gap-2 sm:flex">
+                {sliderIndices.map((index) => {
+                  const item = years[index];
+                  if (item == null) return null;
+                  return (
+                    <button
+                      key={item}
+                      type="button"
+                      onClick={() => chooseYear(index)}
+                      className={`shrink-0 rounded px-1 text-xs tabular-nums hover:bg-stone-100 hover:text-stone-900 ${
+                        item === year ? 'font-bold text-red-900' : 'text-stone-600'
+                      }`}
+                    >
+                      {eraYearLabel(item)}
+                    </button>
+                  );
+                })}
               </div>
             </div>
           </div>
