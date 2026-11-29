@@ -17,9 +17,10 @@ import {
 import L from 'leaflet';
 import { ChevronDown, Info, ListTree, Maximize2, Minimize2 } from 'lucide-react';
 import type { CampaignLine, Side, TerritoryStatus } from '@/lib/data';
-import { CAMPAIGN_LINES, EVENT_BY_ID, GEOMETRY_NOTE, MARCH_LINES, STATUS_META, STATUS_ORDER, SNAPSHOT_NOTES, statusFor } from '@/lib/data';
+import { CAMPAIGN_LINES, EVENT_BY_ID, EVENTS, GEOMETRY_NOTE, MARCH_LINES, STATUS_META, STATUS_ORDER, SNAPSHOT_NOTES, statusFor } from '@/lib/data';
 import RegionToggle from '@/components/RegionToggle';
-import { LINKS_BY_LINE } from '@/lib/data/campaign-events';
+import { LINKS_BY_EVENT, LINKS_BY_LINE } from '@/lib/data/campaign-events';
+import { preferredRegion, warCoverage } from '@/lib/continents';
 import { REGION_BY_ID, type Region } from '@/lib/regions';
 import { PLACES } from '@/lib/data/places';
 import {
@@ -36,6 +37,7 @@ import {
   longDate,
   MONTH_INDEX,
   MONTHS,
+  monthKeyOf,
   nearestSnapshot,
   SIDE_META,
 } from '@/lib/site';
@@ -189,9 +191,25 @@ export default function MapBrowser({
   const [errorInfo, setErrorInfo] = useState<{ file: string; message: string } | null>(null);
   const [showNote, setShowNote] = useState(false);
   const [zoom, setZoom] = useState(4);
+  const lineById = useMemo(() => new Map(CAMPAIGN_LINES.map((line) => [line.id, line])), []);
+  const monthEvents = useMemo(
+    () => EVENTS.filter((event) => monthKeyOf(event.date) === monthKey),
+    [monthKey],
+  );
+  const coverage = useMemo(
+    () => warCoverage(monthEvents, lineById, LINKS_BY_EVENT),
+    [monthEvents, lineById],
+  );
   const [localRegion, setLocalRegion] = useState<Region>('europe');
-  const region = controlledRegion ?? localRegion;
+  const requested = controlledRegion ?? localRegion;
+  const region = coverage.available.has(requested) ? requested : preferredRegion(coverage.available, 'europe');
   const setRegion = onRegionChange ?? setLocalRegion;
+  useEffect(() => {
+    if (!coverage.available.has(requested)) {
+      const next = preferredRegion(coverage.available, 'europe');
+      if (next !== requested) setRegion(next);
+    }
+  }, [coverage.available, requested, setRegion]);
   // The key is open on wide screens and tucked behind a button on phones and tablets,
   // where an open key would cover a third of the map.
   const [keyOpen, setKeyOpen] = useState(
@@ -641,7 +659,7 @@ export default function MapBrowser({
           </div>
         )}
 
-        <RegionToggle region={region} onChange={setRegion} />
+        <RegionToggle region={region} available={coverage.available} onChange={setRegion} />
 
         <div className="absolute bottom-6 left-2 z-[450] max-w-[min(86%,20rem)] sm:bottom-7">
           {keyOpen && (
@@ -773,9 +791,8 @@ function ViewController({ region }: { region: Region }) {
     };
     lockBounds.current = lock;
     map.on('moveend', lock);
-    if (v.fit) map.fitBounds(v.bounds, { animate: !opening, duration: 0.8, padding: [8, 8] });
-    else if (opening) map.setView(v.center, v.zoom, { animate: false });
-    else map.flyTo(v.center, v.zoom, { duration: 0.8 });
+    if (v.fit) map.fitBounds(v.bounds, { animate: false, padding: [8, 8] });
+    else map.setView(v.center, v.zoom, { animate: false });
     return () => {
       if (lockBounds.current === lock) {
         map.off('moveend', lock);
