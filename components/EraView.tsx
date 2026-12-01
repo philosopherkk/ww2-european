@@ -10,7 +10,7 @@ import ListenButton from '@/components/ListenButton';
 import StorySteps from '@/components/StorySteps';
 import type { EraMapExtent } from '@/components/EraMap';
 import { africaCamera, asiaCamera, eraCoverage, oceaniaCamera } from '@/lib/continents';
-import { ageChangeFor, ageChangeText } from '@/lib/eras/age-changes';
+import { ageChangeFor, ageChangeText, type AgePassage } from '@/lib/eras/age-changes';
 import { eraDateValue, eraKindEmoji, eraKindLabel, eraLongDate, eraYearLabel, eraYearNumber } from '@/lib/eras/format';
 import type { EraSearchRecord } from '@/lib/eras/search';
 import type { EraEvent, EraFigure, EraLevelText, EraPeriod } from '@/lib/eras/types';
@@ -105,7 +105,7 @@ export default function EraView({
   const year = years[safeIdx];
   const yearLabel = year != null ? eraYearLabel(year) : '';
   const last = Math.max(years.length - 1, 0);
-  const change = ageChangeFor(period.id, null);
+  const change = ageChangeFor(period.id);
   const sliderIndices = years.map((_, index) => index);
   const sliderPos = safeIdx;
   const sliderLast = last;
@@ -474,10 +474,21 @@ export default function EraView({
 
       {years.length === 0 ? (
         <main className="mx-auto max-w-3xl px-4 py-10">
-          <p className="text-stone-700">Research for this period is not done yet.</p>
+          {change && <AgePassageBlock passage={change.opening} level={level} />}
+          <p className={`text-stone-700 ${change ? 'mt-6' : ''}`}>Research for this period is not done yet.</p>
+          {change && (
+            <div className="mt-6">
+              <AgePassageBlock passage={change.closing} level={level} />
+            </div>
+          )}
         </main>
       ) : (
       <main className="mx-auto max-w-[1400px] px-3 py-3 sm:px-4 sm:py-4">
+        {change && (
+          <div className="mb-4 max-w-3xl">
+            <AgePassageBlock passage={change.opening} level={level} />
+          </div>
+        )}
         <div className="flex flex-col gap-4 lg:grid lg:grid-cols-[minmax(0,1.15fr)_minmax(340px,0.9fr)] lg:items-start lg:gap-4">
           <section aria-label="Map" className="lg:sticky lg:top-24">
             <div className="relative h-[280px] overflow-hidden rounded-xl border border-stone-300 bg-white sm:h-[360px] lg:h-[520px]">
@@ -563,31 +574,13 @@ export default function EraView({
                 ))}
               </section>
             )}
-            {change && (
-              <section
-                aria-label={change.id === 'world-wars-modern' ? 'Why this age opened' : 'Why the age changes'}
-                className="mt-2 rounded-xl border border-stone-300 bg-stone-50 p-4 shadow-sm"
-              >
-                <p className="text-xs font-semibold uppercase tracking-wide text-stone-500">
-                  {change.id === 'world-wars-modern' ? 'Why this age opened' : 'Why the age changes'}
-                </p>
-                <h2 className="mt-1 font-serif text-xl font-semibold text-stone-900">
-                  {change.id === 'world-wars-modern'
-                    ? 'World wars and the modern world'
-                    : `What follows: ${change.next}`}
-                </h2>
-                <p className="mt-2 text-sm leading-relaxed text-stone-800">{ageChangeText(change, level)}</p>
-                {change.note && (
-                  <p className="mt-3 rounded-lg border border-stone-200 bg-white px-3 py-2.5 text-sm leading-relaxed text-stone-700">
-                    <span className="font-semibold text-stone-700">For the record: </span>
-                    {change.note}
-                  </p>
-                )}
-                <SourceList sources={change.sources} />
-              </section>
-            )}
           </div>
         </div>
+        {change && (
+          <div className="mt-4 max-w-3xl">
+            <AgePassageBlock passage={change.closing} level={level} />
+          </div>
+        )}
       </main>
       )}
 
@@ -911,6 +904,23 @@ function pickContinent(
       return exhaustive;
     }
   }
+}
+
+function AgePassageBlock({ passage, level }: { passage: AgePassage; level: ReadingLevel }) {
+  return (
+    <section aria-label={passage.label} className="rounded-xl border border-stone-300 bg-stone-50 p-4 shadow-sm">
+      <p className="text-xs font-semibold uppercase tracking-wide text-stone-500">{passage.label}</p>
+      <h2 className="mt-1 font-serif text-xl font-semibold text-stone-900">{passage.heading}</h2>
+      <p className="mt-2 text-sm leading-relaxed text-stone-800">{ageChangeText(passage, level)}</p>
+      {passage.note && (
+        <p className="mt-3 rounded-lg border border-stone-200 bg-white px-3 py-2.5 text-sm leading-relaxed text-stone-700">
+          <span className="font-semibold text-stone-700">For the record: </span>
+          {passage.note}
+        </p>
+      )}
+      <SourceList sources={passage.sources} />
+    </section>
+  );
 }
 
 function SourceList({ sources }: { sources: EraEvent['sources'] }) {
