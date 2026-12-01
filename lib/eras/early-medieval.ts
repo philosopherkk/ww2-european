@@ -43,7 +43,7 @@ import {
   guthrum,
   lindisfarne793,
 } from '@/lib/eras/sourced-batch';
-import type { EraEpisode, EraEvent, EraLine, EraLink, EraPeriod } from '@/lib/eras/types';
+import type { EraEpisode, EraEvent, EraLine, EraLink } from '@/lib/eras/types';
 
 const tours: EraEvent = {
   id: 'battle_of_tours',
@@ -304,8 +304,6 @@ const roundFour: EraEpisode = {
   links: [{ lineId: 'tertry_687', eventId: 'battle_of_tertry_687', at: 0 }],
 };
 
-export const EARLY_MEDIEVAL: EraPeriod = {
-  id: 'early-medieval',
-  label: 'Early medieval',
-  episodes: [episode, wider, roundTwo, roundThree, roundFour],
+export const EARLY_MEDIEVAL = {
+  episodes: [episode, wider, roundTwo, roundThree, roundFour] as EraEpisode[],
 };

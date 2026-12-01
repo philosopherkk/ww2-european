@@ -1,11 +1,5 @@
-import { ANTIQUITY } from '@/lib/eras/antiquity';
-import { EARLY_MEDIEVAL } from '@/lib/eras/early-medieval';
-import { EARLY_MODERN } from '@/lib/eras/early-modern';
 import { eraLongDate } from '@/lib/eras/format';
-import { HIGH_MEDIEVAL } from '@/lib/eras/high-medieval';
-import { LATE_MEDIEVAL } from '@/lib/eras/late-medieval';
-import { LONG_NINETEENTH } from '@/lib/eras/long-nineteenth';
-import { SINCE_1945 } from '@/lib/eras/since-1945';
+import { TWELVE_CHAPTER_PERIODS } from '@/lib/eras/twelve-periods';
 import type { EraPeriod, EraPeriodBound, EraPeriodId } from '@/lib/eras/types';
 
 /**
@@ -13,75 +7,112 @@ import type { EraPeriod, EraPeriodBound, EraPeriodId } from '@/lib/eras/types';
  * not by copying a war into 1914–1918 or 1939–1945.
  */
 export const ERA_PERIOD_CATALOGUE: Record<EraPeriodId, EraPeriodBound> = {
-  antiquity: { id: 'antiquity', label: 'Antiquity', start: '-2600-01-01', end: '0500-12-31' },
-  'early-medieval': {
-    id: 'early-medieval',
-    label: 'Early medieval',
+  'first-cities': {
+    id: 'first-cities',
+    label: 'First cities',
+    start: '-2600-01-01',
+    end: '-2000-12-31',
+  },
+  'bronze-kingdoms': {
+    id: 'bronze-kingdoms',
+    label: 'Bronze kingdoms',
+    start: '-2000-01-01',
+    end: '-1200-12-31',
+  },
+  'iron-empires': {
+    id: 'iron-empires',
+    label: 'Iron empires',
+    start: '-1200-01-01',
+    end: '-0539-12-31',
+  },
+  'persia-greece': {
+    id: 'persia-greece',
+    label: 'Persia and Greece',
+    start: '-0539-01-01',
+    end: '-0334-12-31',
+  },
+  'alexanders-world': {
+    id: 'alexanders-world',
+    label: "Alexander's world",
+    start: '-0334-01-01',
+    end: '-0201-12-31',
+  },
+  'romes-rise': {
+    id: 'romes-rise',
+    label: "Rome's rise",
+    start: '-0218-01-01',
+    end: '-0031-12-31',
+  },
+  'roman-empire': {
+    id: 'roman-empire',
+    label: 'The Roman Empire',
+    start: '-0031-01-01',
+    end: '0476-12-31',
+  },
+  'kingdoms-after-rome': {
+    id: 'kingdoms-after-rome',
+    label: 'Kingdoms after Rome',
     start: '0501-01-01',
     end: '1000-12-31',
   },
-  'high-medieval': {
-    id: 'high-medieval',
-    label: 'High medieval',
+  'crusades-kingdoms': {
+    id: 'crusades-kingdoms',
+    label: 'Crusades and kingdoms',
     start: '1001-01-01',
-    end: '1300-12-31',
+    end: '1453-12-31',
   },
-  'late-medieval': {
-    id: 'late-medieval',
-    label: 'Late medieval',
-    start: '1301-01-01',
-    end: '1499-12-31',
+  'oceans-empires': {
+    id: 'oceans-empires',
+    label: 'Oceans and empires',
+    start: '1453-01-01',
+    end: '1789-12-31',
   },
-  'early-modern': {
-    id: 'early-modern',
-    label: 'Early modern',
-    start: '1500-01-01',
-    end: '1788-12-31',
-  },
-  'long-nineteenth': {
-    id: 'long-nineteenth',
-    label: 'Long nineteenth century',
+  'revolutions-industry': {
+    id: 'revolutions-industry',
+    label: 'Revolutions and Industry',
     start: '1789-01-01',
     end: '1914-07-27',
   },
-  'since-1945': {
-    id: 'since-1945',
-    label: 'Since 1945',
-    start: '1945-09-03',
+  'world-wars-modern': {
+    id: 'world-wars-modern',
+    label: 'World wars and the modern world',
+    start: '1914-07-28',
     end: '2026-12-31',
   },
 };
 
 /** Periods a reader can open. An empty episode list means the research is not filed yet. */
-export const ERA_PERIODS: EraPeriod[] = [
-  ANTIQUITY,
-  EARLY_MEDIEVAL,
-  HIGH_MEDIEVAL,
-  LATE_MEDIEVAL,
-  EARLY_MODERN,
-  LONG_NINETEENTH,
-  SINCE_1945,
-];
+export const ERA_PERIODS: EraPeriod[] = TWELVE_CHAPTER_PERIODS;
 
 const MENU_ORDER: EraPeriodId[] = [
-  'antiquity',
-  'early-medieval',
-  'high-medieval',
-  'late-medieval',
-  'early-modern',
-  'long-nineteenth',
-  'since-1945',
+  'first-cities',
+  'bronze-kingdoms',
+  'iron-empires',
+  'persia-greece',
+  'alexanders-world',
+  'romes-rise',
+  'roman-empire',
+  'kingdoms-after-rome',
+  'crusades-kingdoms',
+  'oceans-empires',
+  'revolutions-industry',
+  'world-wars-modern',
 ];
 
 /** Beside the scholarly label. Not a replacement, and not used for the two wars. */
 const PLAIN_NAME: Record<EraPeriodId, string> = {
-  antiquity: 'Ancient World',
-  'early-medieval': 'Early Kingdoms',
-  'high-medieval': 'Knights and Castles',
-  'late-medieval': 'Late Middle Ages',
-  'early-modern': 'Ships and Empires',
-  'long-nineteenth': 'Revolutions and Industry',
-  'since-1945': 'Modern World',
+  'first-cities': 'First cities',
+  'bronze-kingdoms': 'Bronze kingdoms',
+  'iron-empires': 'Iron empires',
+  'persia-greece': 'Persia and Greece',
+  'alexanders-world': "Alexander's world",
+  'romes-rise': "Rome's rise",
+  'roman-empire': 'The Roman Empire',
+  'kingdoms-after-rome': 'Kingdoms after Rome',
+  'crusades-kingdoms': 'Crusades and kingdoms',
+  'oceans-empires': 'Oceans and empires',
+  'revolutions-industry': 'Revolutions and Industry',
+  'world-wars-modern': 'Modern World',
 };
 
 /** Everyday name shown beside the scholarly period in the era menu. */
@@ -107,7 +138,7 @@ function periodDetail(id: EraPeriodId): string {
 export function eraMenuLinks(ww1Base: string): EraMenuLink[] {
   const links: EraMenuLink[] = [];
   for (const id of MENU_ORDER) {
-    if (id === 'since-1945') {
+    if (id === 'world-wars-modern') {
       links.push({
         id: 'ww1',
         label: 'First World War',

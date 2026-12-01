@@ -44,7 +44,7 @@ import {
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
-import type { EraEpisode, EraEvent, EraLine, EraPeriod } from '@/lib/eras/types';
+import type { EraEpisode, EraEvent, EraLine } from '@/lib/eras/types';
 
 const stamford: EraEvent = {
   id: 'stamford_bridge_1066',
@@ -408,9 +408,7 @@ const episode: EraEpisode = {
   ],
 };
 
-export const HIGH_MEDIEVAL: EraPeriod = {
-  id: 'high-medieval',
-  label: 'High medieval',
+export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
     {
@@ -566,5 +564,5 @@ export const HIGH_MEDIEVAL: EraPeriod = {
       figures: [kublaiKhan],
       links: yamenPoint.links,
     },
-  ],
+  ] as EraEpisode[],
 };

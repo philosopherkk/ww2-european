@@ -100,7 +100,6 @@ import type {
   EraKind,
   EraLine,
   EraLink,
-  EraPeriod,
   EraPrecision,
   EraSource,
   EraWaypoint,
@@ -440,8 +439,6 @@ const round5: EraEpisode = {
   links: [...fortSumter1861Links, ...appomattox1865Links, ...concon1891Links],
 };
 
-export const LONG_NINETEENTH: EraPeriod = {
-  id: 'long-nineteenth',
-  label: 'Long nineteenth century',
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5],
+export const LONG_NINETEENTH = {
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5] as EraEpisode[],
 };

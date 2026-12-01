@@ -30,7 +30,7 @@ import {
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
-import type { EraEpisode, EraEvent, EraFigure, EraLine, EraLink, EraPeriod } from '@/lib/eras/types';
+import type { EraEpisode, EraEvent, EraFigure, EraLine, EraLink } from '@/lib/eras/types';
 
 const bannockburn: EraEvent = {
   id: 'bannockburn_1314',
@@ -254,9 +254,7 @@ const episode: EraEpisode = {
   links: bosworthLinks,
 };
 
-export const LATE_MEDIEVAL: EraPeriod = {
-  id: 'late-medieval',
-  label: 'Late medieval',
+export const LATE_MEDIEVAL = {
   episodes: [
     episode,
     {
@@ -313,5 +311,5 @@ export const LATE_MEDIEVAL: EraPeriod = {
       figures: LATE_MEDIEVAL_ROUND4_FIGURES,
       links: LATE_MEDIEVAL_ROUND4_LINKS,
     },
-  ],
+  ] as EraEpisode[],
 };

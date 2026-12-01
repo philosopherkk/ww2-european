@@ -4,8 +4,6 @@ import type { ReadingLevel } from '@/lib/reading-level';
 export interface AgeChange {
   id: string;
   periodId: EraPeriodId;
-  /** Set for a band inside antiquity. The other ages use the period alone. */
-  spanId?: string;
   next: string;
   story: string;
   primary: string;
@@ -17,10 +15,9 @@ export interface AgeChange {
 
 const AGE_CHANGES: AgeChange[] = [
   {
-    id: 'cities',
-    periodId: 'antiquity',
-    spanId: 'cities',
-    next: 'Bronze Age',
+    id: 'first-cities',
+    periodId: 'first-cities',
+    next: 'Bronze kingdoms',
     story: 'Elam destroyed Ur in 2004 BCE. The age of those city-kings ended, and other kingdoms took the plain.',
     primary:
       'In 2004 BCE an Elamite army destroyed Ur and overthrew its Third Dynasty. The city was no longer the seat of that kingdom. The next age is the one of later kingdoms, opening with Hammurabi’s wars.',
@@ -36,9 +33,8 @@ const AGE_CHANGES: AgeChange[] = [
   },
   {
     id: 'bronze',
-    periodId: 'antiquity',
-    spanId: 'bronze',
-    next: 'Assyria and Babylon',
+    periodId: 'bronze-kingdoms',
+    next: 'Iron empires',
     story: 'Kadesh in 1274 BCE is the last bronze battle here. The next age is Assyria and Babylon.',
     primary:
       'Egypt and the Hittites fought their great battle at Kadesh in 1274 BCE. After that, this atlas has a long quiet. The next age opens when Assyria meets the western kings at Qarqar in 853 BCE, and Babylon rises after Assyria.',
@@ -60,8 +56,7 @@ const AGE_CHANGES: AgeChange[] = [
   },
   {
     id: 'assyria',
-    periodId: 'antiquity',
-    spanId: 'assyria',
+    periodId: 'iron-empires',
     next: 'Persia and Greece',
     story: 'Cyrus took Babylon in 539 BCE. Persia replaced Babylon, and then met the Greek cities.',
     primary:
@@ -76,17 +71,16 @@ const AGE_CHANGES: AgeChange[] = [
     ],
   },
   {
-    id: 'persia',
-    periodId: 'antiquity',
-    spanId: 'persia',
-    next: 'The heirs of Alexander, and then Rome',
-    story: 'At Gaugamela in 331 BCE Alexander broke Persia. His generals then fought over the lands he left.',
+    id: 'persia-greece',
+    periodId: 'persia-greece',
+    next: "Alexander's world",
+    story: 'Cyrus took Babylon in 539 BCE. The Greek cities then held Persia off at Marathon and Salamis.',
     primary:
-      'Alexander defeated the Persian king at Gaugamela in 331 BCE, and that empire fell. In 301 his generals fought at Ipsus and divided the lands. Rome’s own great wars, from Cannae on, come later in the same age.',
+      'This age runs from Cyrus at Babylon in 539 BCE to the Greek wars against his successors. Marathon, Thermopylae, Salamis, and Plataea belong here. The next age is Alexander’s march through Persia.',
     secondary:
-      'This age runs from Cyrus at Babylon to the Greek stand against Persia. It ends when Alexander defeats Darius at Gaugamela in 331 BCE and the Persian empire falls. He does not rule it for long. In 301 BCE his generals meet at Ipsus and split the lands. The next stretch begins with that split and runs on until Rome, not Macedon, is the power that matters. The change is the fall of Persia, and the fight over what Alexander left.',
+      'Assyria and Babylon gave way to Persia when Cyrus took Babylon in 539 BCE. The Greek cities then fought his heirs at Marathon in 490, Thermopylae and Salamis in 480, and Plataea in 479. That stand is the close of this age. The next chapter is the world Alexander breaks open in Asia.',
     university:
-      'This age begins when Cyrus takes Babylon in 539 BCE and the Greek cities then fight his successors, at Marathon, Salamis, and Plataea. It ends when Alexander of Macedon defeats Darius III at Gaugamela in 331 BCE, the last Persian defeat filed here, and the finish of the empire Cyrus built. Alexander left no single heir in power. At Ipsus in 301 BCE his generals fought one another and divided the lands. The next age is that world turning Roman. Cannae and the later civil wars sit inside it. The door itself is Gaugamela, and then Ipsus.',
+      'This age begins with the Persian capture of Babylon in October 539 BCE and the wars the Greek cities fought against the empire Cyrus built. Marathon, Salamis, and Plataea are filed here, the resistance of poleis that kept their freedom in the fifth century BCE. The next age belongs to Alexander of Macedon, whose invasion crosses the Hellespont in 334 BCE and ends the Persian hold on the Greek imagination of Asia.',
     sources: [
       { url: 'https://en.wikipedia.org/wiki/Battle_of_Gaugamela', publisher: 'Wikipedia' },
       { url: 'https://www.livius.org/articles/battle/gaugamela-331-bce/', publisher: 'Livius' },
@@ -94,17 +88,32 @@ const AGE_CHANGES: AgeChange[] = [
     ],
   },
   {
-    id: 'republic',
-    periodId: 'antiquity',
-    spanId: 'republic',
-    next: 'Early Empire',
+    id: 'alexanders-world',
+    periodId: 'alexanders-world',
+    next: "Rome's rise",
+    story: 'At Gaugamela in 331 BCE Alexander broke Persia. In 301 his generals split the lands at Ipsus.',
+    primary:
+      'Alexander defeated Darius at Gaugamela in 331 BCE, and the Persian empire fell. In 301 BCE his generals fought at Ipsus and divided his lands. Rome’s wars with Carthage come in the next age.',
+    secondary:
+      'This age opens with Alexander’s march into Asia and closes when his generals meet at Ipsus in 301 BCE and split the kingdom he left. The Hellenistic kings who follow are not the story the atlas pursues next. The next age is Rome’s rise, from the wars against Carthage to the civil wars that end at Actium.',
+    university:
+      'Gaugamela in 331 BCE is the last Persian defeat filed here. Alexander left no single heir. At Ipsus in 301 BCE his generals fought one another and divided the lands. That settlement is the end of this chapter. The next age turns to the western Mediterranean, where Roman commanders fight Carthage at Cannae and each other at Pharsalus and Actium.',
+    sources: [
+      { url: 'https://www.livius.org/articles/battle/gaugamela-331-bce/', publisher: 'Livius' },
+      { url: 'https://www.livius.org/articles/battle/ipsus/', publisher: 'Livius' },
+    ],
+  },
+  {
+    id: 'romes-rise',
+    periodId: 'romes-rise',
+    next: 'The Roman Empire',
     story: 'On 2 September 31 BCE Octavian won at Actium. He was left master of the Roman world.',
     primary:
-      'The republic’s last battle here is Actium, on 2 September 31 BCE. Octavian defeated Antony and Cleopatra and was left master of Rome. The next age is the empire. Its first battle on this atlas is the Teutoburg Forest in the year 9.',
+      'The republic’s last battle here is Actium, on 2 September 31 BCE. Octavian defeated Antony and Cleopatra and was left master of Rome. The next age is the empire under one ruler. Its first battle here is the Teutoburg Forest in the year 9.',
     secondary:
-      'Rome’s rise here runs from the wars with Carthage to the civil wars of the late republic. It ends at sea. On 2 September 31 BCE, off Actium, Octavian’s fleet defeated Antony and Cleopatra, and he was left master of the Roman world. The next age is the empire. The first battle filed in it is not another war of succession. It is the loss of three legions in the Teutoburg Forest in the year 9.',
+      'Rome’s rise here runs from the wars with Carthage to the civil wars of the late republic. It ends at sea. On 2 September 31 BCE, off Actium, Octavian’s fleet defeated Antony and Cleopatra, and he was left master of the Roman world. The next age is the long imperial peace and crisis that follow. The first battle filed in it is the loss of three legions in the Teutoburg Forest in the year 9.',
     university:
-      'Actium is the hinge. Two accounts date the battle to 2 September 31 BCE and agree that Octavian, with Agrippa, defeated Antony and Cleopatra. A history of the battle adds the consequence: by that victory he became the undisputed master of the Roman world. The republic on this atlas is Cannae, Pydna, Carrhae, Pharsalus, and Actium, wars in which Roman commanders fight foreign kings and then each other. After Actium there is one master. The early empire begins with that fact. The atlas next shows the year 9, when Arminius destroyed Varus’s army in Germany.',
+      'Actium is the hinge. Two accounts date the battle to 2 September 31 BCE and agree that Octavian, with Agrippa, defeated Antony and Cleopatra. A history of the battle adds the consequence: by that victory he became the undisputed master of the Roman world. The republic on this atlas is Cannae, Pydna, Carrhae, Pharsalus, and Actium. After Actium there is one master. The next chapter is the empire that single rule made possible, from Teutoburg to the deposition of the last western emperor.',
     note: 'The title Augustus, taken in 27 BCE, is in one account of the battle’s aftermath. The defeat at Actium on 2 September 31 BCE is the fact both battle narratives share.',
     sources: [
       { url: 'https://www.livius.org/articles/battle/actium-31-bce/', publisher: 'Livius' },
@@ -112,26 +121,8 @@ const AGE_CHANGES: AgeChange[] = [
     ],
   },
   {
-    id: 'empire',
-    periodId: 'antiquity',
-    spanId: 'empire',
-    next: 'Late Empire',
-    story: 'Diocletian became emperor in 284 and restored order after a long crisis. The later empire begins there.',
-    primary:
-      'Diocletian ruled from 284 to 305. He restored government after a long run of weak emperors and shared the rule among four men. The next age is that later empire. Its first battle here is Constantine’s, at the Milvian Bridge in 312.',
-    secondary:
-      'The early empire runs from the Teutoburg Forest in the year 9 through the third century, when emperors rose and fell. That crisis is why the age changes. Diocletian ruled from 284 to 305. He restored a working government and divided the rule among four men. The scheme did not last. Constantine reunited the empire at the Milvian Bridge in 312, the first battle of the next age. The change is Diocletian’s repair, and then Constantine’s single rule.',
-    university:
-      'Both accounts agree on the man and the years. Diocletian was emperor from 284 to 305. One says he brought stability after nearly half a century of chaos and shared power among four rulers. The other says that after 249 the empire endured decades of weak rulers, and that in 284 he changed the face of the state. Both describe that four-man rule, and both mark its limit. Constantine reunited the empire at the Milvian Bridge in 312. The early empire ends at Diocletian’s repair. The late empire begins when that repair gives way to a single reign.',
-    sources: [
-      { url: 'https://www.britannica.com/biography/Diocletian', publisher: 'Britannica' },
-      { url: 'https://www.worldhistory.org/Diocletian/', publisher: 'World History Encyclopedia' },
-    ],
-  },
-  {
-    id: 'late',
-    periodId: 'antiquity',
-    spanId: 'late',
+    id: 'roman-empire',
+    periodId: 'roman-empire',
     next: 'Kingdoms after Rome',
     story: 'In 476 the last western emperor was set aside. The next age is the kingdoms after Rome.',
     primary:
@@ -147,9 +138,9 @@ const AGE_CHANGES: AgeChange[] = [
     ],
   },
   {
-    id: 'early-medieval',
-    periodId: 'early-medieval',
-    next: 'Castles and crusades',
+    id: 'kingdoms-after-rome',
+    periodId: 'kingdoms-after-rome',
+    next: 'Crusades and kingdoms',
     story: 'This age ends in the year 1000. The next age is castles, and the crusades called in 1095.',
     primary:
       'The atlas closes this age at the end of the year 1000. The next age holds the crusades, called at Clermont on 27 November 1095, and the wars of castles and kingdoms that surround them.',
@@ -163,28 +154,8 @@ const AGE_CHANGES: AgeChange[] = [
     ],
   },
   {
-    id: 'high-medieval',
-    periodId: 'high-medieval',
-    next: 'The later Middle Ages',
-    story: 'This age ends in 1300. The next one runs on to the fall of Constantinople in 1453.',
-    primary:
-      'The crusades dominate this age, from Clermont in 1095 to the wars of the thirteenth century. The next age begins in 1301. It includes Timur’s victory at Ankara in 1402 and the Ottoman capture of Constantinople in 1453.',
-    secondary:
-      'This is the crusading age, from Clermont in 1095 through Jerusalem and the sack of Constantinople in 1204 by a crusade that never reached the Holy Land. The atlas ends it in 1300. The next age is the later medieval world. Its great eastern wars include Timur’s defeat of the Ottoman sultan at Ankara in July 1402 and the Ottoman capture of Constantinople in 1453. The change is from the crusades to the wars that remade the empire at the straits.',
-    university:
-      'This age is bounded by the crusade. Clermont in November 1095 is the call. Jerusalem falls on 15 July 1099, Acre is recovered in 1191, and Constantinople is taken by the fourth crusade in 1204. The atlas closes the age in 1300. The next age keeps the map and changes the plot. Ankara in July 1402 is Timur’s defeat of the Ottoman sultan, and Constantinople in 1453 is the Ottoman capture of the city the crusaders had once seized. The crusader offensive is no longer the story. The story is the later struggle for the empire at the straits.',
-    sources: [
-      { url: 'https://en.wikipedia.org/wiki/Fall_of_Constantinople', publisher: 'Wikipedia' },
-      { url: 'https://www.newworldencyclopedia.org/entry/Crusades', publisher: 'New World Encyclopedia' },
-      {
-        url: 'https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/beyazid-i',
-        publisher: 'Encyclopedia.com',
-      },
-    ],
-  },
-  {
-    id: 'late-medieval',
-    periodId: 'late-medieval',
+    id: 'crusades-kingdoms',
+    periodId: 'crusades-kingdoms',
     next: 'Oceans and empires',
     story: 'Constantinople fell in 1453. The next age crosses the ocean, and Spain takes Tenochtitlán in 1521.',
     primary:
@@ -205,9 +176,9 @@ const AGE_CHANGES: AgeChange[] = [
     ],
   },
   {
-    id: 'early-modern',
-    periodId: 'early-modern',
-    next: 'Revolutions',
+    id: 'oceans-empires',
+    periodId: 'oceans-empires',
+    next: 'Revolutions and Industry',
     story: 'In 1789 the old order in France was overthrown. The next age is the age of revolutions.',
     primary:
       'This age of oceans and empires ends in 1788. In 1789 the old order in France was overthrown. That revolution opens the next age, the age of revolutions, national wars, and industry, which runs to the eve of 1914.',
@@ -222,8 +193,8 @@ const AGE_CHANGES: AgeChange[] = [
     ],
   },
   {
-    id: 'long-nineteenth',
-    periodId: 'long-nineteenth',
+    id: 'revolutions-industry',
+    periodId: 'revolutions-industry',
     next: 'The First World War',
     story: 'On 28 July 1914 the First World War began. This age of revolutions stops the day before.',
     primary:
@@ -238,8 +209,8 @@ const AGE_CHANGES: AgeChange[] = [
     ],
   },
   {
-    id: 'since-1945',
-    periodId: 'since-1945',
+    id: 'world-wars-modern',
+    periodId: 'world-wars-modern',
     next: 'The world since 1945',
     story: 'The Second World War ended in 1945. This age is the world that came after it.',
     primary:
@@ -256,12 +227,8 @@ const AGE_CHANGES: AgeChange[] = [
   },
 ];
 
-export function ageChangeFor(periodId: EraPeriodId, spanId: string | null): AgeChange | null {
-  if (periodId === 'antiquity') {
-    if (!spanId) return null;
-    return AGE_CHANGES.find((item) => item.periodId === 'antiquity' && item.spanId === spanId) ?? null;
-  }
-  return AGE_CHANGES.find((item) => item.periodId === periodId && !item.spanId) ?? null;
+export function ageChangeFor(periodId: EraPeriodId, _spanId: string | null): AgeChange | null {
+  return AGE_CHANGES.find((item) => item.periodId === periodId) ?? null;
 }
 
 export function ageChangeText(change: AgeChange, level: ReadingLevel): string {

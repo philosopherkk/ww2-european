@@ -49,7 +49,7 @@ import {
   sharpeville1960,
   williamKHarrison,
 } from '@/lib/eras/sourced-batch';
-import type { EraEpisode, EraEvent, EraLine, EraLink, EraPeriod } from '@/lib/eras/types';
+import type { EraEpisode, EraEvent, EraLine, EraLink } from '@/lib/eras/types';
 
 const hungary: EraEvent = {
   id: 'budapest_1956',
@@ -289,8 +289,6 @@ const israelInchonAfghanistan: EraEpisode = {
   links: since1945PlacesFor(['israel_1948', 'inchon_1950', 'afghanistan_1979']).links,
 };
 
-export const SINCE_1945: EraPeriod = {
-  id: 'since-1945',
-  label: 'Since 1945',
-  episodes: [episode, wider, widerWorld, suezBerlinIndia, chinaKoreaKuwait, israelInchonAfghanistan],
+export const SINCE_1945 = {
+  episodes: [episode, wider, widerWorld, suezBerlinIndia, chinaKoreaKuwait, israelInchonAfghanistan] as EraEpisode[],
 };

@@ -101,7 +101,7 @@ import {
 } from '@/lib/eras/fill-early-modern';
 import { plassey1757, robertClive, sirajUdDaulah } from '@/lib/eras/sourced-batch-2';
 import { johnOfAustria, lepanto1571 } from '@/lib/eras/sourced-batch-3';
-import type { EraEpisode, EraEvent, EraLine, EraPeriod } from '@/lib/eras/types';
+import type { EraEpisode, EraEvent, EraLine } from '@/lib/eras/types';
 
 const armada: EraEvent = {
   id: 'spanish_armada_1588',
@@ -287,9 +287,7 @@ const episode: EraEpisode = {
   ],
 };
 
-export const EARLY_MODERN: EraPeriod = {
-  id: 'early-modern',
-  label: 'Early modern',
+export const EARLY_MODERN = {
   episodes: [
     episode,
     {
@@ -365,5 +363,5 @@ export const EARLY_MODERN: EraPeriod = {
       figures: [pedroMenendez, christopherNewport, johnSmith, samuelDeChamplain],
       links: [...stAugustine1565Links, ...jamestown1607Links, ...quebec1608Links],
     },
-  ],
+  ] as EraEpisode[],
 };

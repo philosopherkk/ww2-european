@@ -4,13 +4,18 @@
  * It is not a new page, and it is not a month on either war timeline.
  */
 export type EraPeriodId =
-  | 'antiquity'
-  | 'early-medieval'
-  | 'high-medieval'
-  | 'late-medieval'
-  | 'early-modern'
-  | 'long-nineteenth'
-  | 'since-1945';
+  | 'first-cities'
+  | 'bronze-kingdoms'
+  | 'iron-empires'
+  | 'persia-greece'
+  | 'alexanders-world'
+  | 'romes-rise'
+  | 'roman-empire'
+  | 'kingdoms-after-rome'
+  | 'crusades-kingdoms'
+  | 'oceans-empires'
+  | 'revolutions-industry'
+  | 'world-wars-modern';
 
 export type EraLevel = 'primary' | 'secondary' | 'university';
 

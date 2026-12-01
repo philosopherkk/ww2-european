@@ -93,7 +93,7 @@ import {
 } from '@/lib/eras/fill-antiquity-300-1';
 import { ANTIQUITY_FIGURES } from '@/lib/eras/people';
 import { aetius, attila, catalaunianPlains451, jerusalem70, titus } from '@/lib/eras/sourced-batch-2';
-import type { EraEpisode, EraEvent, EraPeriod } from '@/lib/eras/types';
+import type { EraEpisode, EraEvent } from '@/lib/eras/types';
 
 const teutoburg: EraEvent = {
   id: 'teutoburg_forest',
@@ -171,9 +171,8 @@ const episode: EraEpisode = {
   links: ANTIQUITY_BATTLE_LINKS,
 };
 
-export const ANTIQUITY: EraPeriod = {
-  id: 'antiquity',
-  label: 'Antiquity',
+/** Episode store for the seven ancient chapters. Routed ids live in twelve-periods.ts. */
+export const ANTIQUITY = {
   episodes: [
     episode,
     {
@@ -275,5 +274,5 @@ export const ANTIQUITY: EraPeriod = {
       figures: ANTIQUITY_300_1_FIGURES,
       links: ANTIQUITY_300_1_LINKS,
     },
-  ],
+  ] as EraEpisode[],
 };

@@ -34,27 +34,24 @@ export function foldSearchText(value: string): string {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 }
 
+const PERIOD_RANK: EraPeriodId[] = [
+  'first-cities',
+  'bronze-kingdoms',
+  'iron-empires',
+  'persia-greece',
+  'alexanders-world',
+  'romes-rise',
+  'roman-empire',
+  'kingdoms-after-rome',
+  'crusades-kingdoms',
+  'oceans-empires',
+  'revolutions-industry',
+  'world-wars-modern',
+];
+
 function periodRank(id: EraPeriodId): number {
-  switch (id) {
-    case 'antiquity':
-      return 0;
-    case 'early-medieval':
-      return 1;
-    case 'high-medieval':
-      return 2;
-    case 'late-medieval':
-      return 3;
-    case 'early-modern':
-      return 4;
-    case 'long-nineteenth':
-      return 5;
-    case 'since-1945':
-      return 6;
-    default: {
-      const exhaustive: never = id;
-      return exhaustive;
-    }
-  }
+  const rank = PERIOD_RANK.indexOf(id);
+  return rank >= 0 ? rank : PERIOD_RANK.length;
 }
 
 function byPeriodThenTitle(a: EraSearchRecord, b: EraSearchRecord): number {
