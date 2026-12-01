@@ -10,6 +10,7 @@ import ListenButton from '@/components/ListenButton';
 import StorySteps from '@/components/StorySteps';
 import type { EraMapExtent } from '@/components/EraMap';
 import { africaCamera, asiaCamera, eraCoverage, oceaniaCamera } from '@/lib/continents';
+import { ageChangeFor, ageChangeText } from '@/lib/eras/age-changes';
 import { eraDateValue, eraKindEmoji, eraKindLabel, eraLongDate, eraYearLabel, eraYearNumber } from '@/lib/eras/format';
 import type { EraSearchRecord } from '@/lib/eras/search';
 import type { EraEvent, EraFigure, EraLevelText, EraPeriod } from '@/lib/eras/types';
@@ -123,6 +124,7 @@ export default function EraView({
   const yearLabel = year != null ? eraYearLabel(year) : '';
   const last = Math.max(years.length - 1, 0);
   const activeSpan = spans.find((span) => span.indices.includes(safeIdx)) ?? null;
+  const change = ageChangeFor(period.id, activeSpan?.id ?? null);
   const sliderIndices = activeSpan ? activeSpan.indices : years.map((_, index) => index);
   const sliderPos = Math.max(0, sliderIndices.indexOf(safeIdx));
   const sliderLast = Math.max(sliderIndices.length - 1, 0);
@@ -624,6 +626,27 @@ export default function EraView({
                     active={focusFigureId === figure.id}
                   />
                 ))}
+              </section>
+            )}
+            {change && (
+              <section
+                aria-label={change.id === 'since-1945' ? 'Why this age opened' : 'Why the age changes'}
+                className="mt-2 rounded-xl border border-stone-300 bg-stone-50 p-4 shadow-sm"
+              >
+                <p className="text-xs font-semibold uppercase tracking-wide text-stone-500">
+                  {change.id === 'since-1945' ? 'Why this age opened' : 'Why the age changes'}
+                </p>
+                <h2 className="mt-1 font-serif text-xl font-semibold text-stone-900">
+                  {change.id === 'since-1945' ? 'The world since 1945' : `What follows: ${change.next}`}
+                </h2>
+                <p className="mt-2 text-sm leading-relaxed text-stone-800">{ageChangeText(change, level)}</p>
+                {change.note && (
+                  <p className="mt-3 rounded-lg border border-stone-200 bg-white px-3 py-2.5 text-sm leading-relaxed text-stone-700">
+                    <span className="font-semibold text-stone-700">For the record: </span>
+                    {change.note}
+                  </p>
+                )}
+                <SourceList sources={change.sources} />
               </section>
             )}
           </div>
