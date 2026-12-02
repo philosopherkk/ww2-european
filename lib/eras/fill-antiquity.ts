@@ -1456,11 +1456,24 @@ export const ANTIQUITY_BATTLE_LINKS: EraLink[] = [
   { lineId: 'adrianople_378_point', eventId: 'adrianople_378', at: 0 },
 ];
 
-export const ANTIQUITY_ROUND3_PLACE_LINES: EraLine[] = [mursaPoint, soissons486Point];
+const hormozdgan224Point: EraLine = {
+  id: 'hormozdgan_224_point',
+  name: 'Hormozdgan',
+  from: '0224-04-28',
+  to: '0224-04-28',
+  domain: 'land',
+  mover: 'Sasanian dynasty',
+  summary: 'On 28 April 224 Ardashir I broke the Parthian army of Artabanus at Hormozdgan, a site two accounts place at or near Ram-Hormoz, east of Ahvaz.',
+  waypoints: [{ name: 'Ram-Hormoz', lat: 31.2780254, lng: 49.6020152 }],
+  sources: hormozdgan224.sources,
+};
+
+export const ANTIQUITY_ROUND3_PLACE_LINES: EraLine[] = [mursaPoint, soissons486Point, hormozdgan224Point];
 
 export const ANTIQUITY_ROUND3_PLACE_LINKS: EraLink[] = [
   { lineId: 'mursa_351_point', eventId: 'mursa_351', at: 0 },
   { lineId: 'soissons_486_place', eventId: 'soissons_486', at: 0 },
+  { lineId: 'hormozdgan_224_point', eventId: 'hormozdgan_224', at: 0 },
 ];
 
 const chibi208Point: EraLine = {
