@@ -2389,16 +2389,20 @@ export const maartenTromp: EraFigure = {
 export const goa1510Place: EraLine = {
   id: 'goa_1510_place',
   name: 'Goa',
-  from: '1510-02-17',
+  from: '1510-01',
   to: '1510-02-17',
   domain: 'sea',
   mover: 'Portugal',
-  summary: 'On 17 February 1510 Afonso de Albuquerque occupied Goa on the Indian coast.',
-  waypoints: [{ name: 'Old Goa', lat: 15.5023329, lng: 73.9117432 }],
+  summary:
+    'After the failed attack on Calicut in January 1510 Albuquerque turned south with his fleet and on 17 February occupied Goa on the Indian coast.',
+  waypoints: [
+    { name: 'Calicut', lat: 11.2450558, lng: 75.7754716 },
+    { name: 'Old Goa', lat: 15.5023329, lng: 73.9117432 },
+  ],
   sources: goa1510.sources,
 };
 
-export const goa1510Links: EraLink[] = [{ lineId: 'goa_1510_place', eventId: 'goa_1510', at: 0 }];
+export const goa1510Links: EraLink[] = [{ lineId: 'goa_1510_place', eventId: 'goa_1510', at: 1 }];
 
 export const malacca1511Place: EraLine = {
   id: 'malacca_1511_place',
@@ -2413,3 +2417,53 @@ export const malacca1511Place: EraLine = {
 };
 
 export const malacca1511Links: EraLink[] = [{ lineId: 'malacca_1511_place', eventId: 'malacca_1511', at: 0 }];
+
+export const rhodes1522: EraEvent = {
+  id: 'rhodes_1522',
+  date: '1522',
+  precision: 'year',
+  title: 'Siege of Rhodes',
+  kind: 'siege',
+  fronts: ['greece_and_aegean'],
+  countries: ['Ottoman Empire', 'Knights Hospitaller'],
+  figures: [],
+  note: 'Both sources say Suleiman I took Rhodes from the knights after a siege in 1522 and that the survivors were allowed to leave for Malta. One gives the daily course, the landing, the sultan’s arrival on 28 July, the terms, and the march-out on 1 January 1523. The other gives the year alone, so the card carries the year alone.',
+  mapNote: 'Rhodes is the island fortress of the Knights Hospitaller, reduced by Suleiman I in 1522 after a six months’ siege of guns and mines.',
+  levels: {
+    primary: {
+      cause: 'The Ottomans had taken Belgrade in 1521. The island of Rhodes, held by knights who raided Turkish shipping, lay across the sea road to Egypt, and the new sultan meant to close that road.',
+      what: 'An Ottoman army and fleet landed in the summer of 1522, and the sultan came to direct the siege in person. Guns and mines worked against the walls for six months. The garrison held until December and marched out under honourable terms in January 1523.',
+      consequence: 'The knights lost their island state but kept their fleet and hospital, and in time took Malta. Ottoman rule made the eastern Mediterranean safer for Ottoman shipping, and the sea road to Egypt lay open.',
+    },
+    secondary: {
+      cause: 'The Knights Hospitaller had held Rhodes since the fourteenth century, after losing Acre and the Holy Land, and from its harbours their ships sailed against Turkish trade in the Levant. Suleiman I, who had taken Belgrade in 1521, wanted that menace ended before he turned south to Egypt, and a first Ottoman attempt in 1480 had failed. The fortress was famously strong, the knights had rebuilt its walls to stand against cannon, and both sides understood that a sultan’s own army and fleet would be needed to force a landing and a blockade at once.',
+      what: 'The assault opened in the summer of 1522, when an Ottoman fleet put a great army ashore, and in July the sultan arrived to direct the investment himself. Mines and heavy guns were pressed against the land front while the fleet kept the camp supplied. Grand Master Philippe Villiers de L’Isle-Adam led the defence, and the garrison, few in number but hardened, beat back assault after assault for six months. When the last towers fell, terms were agreed: those within might leave with arms and colours, and did so on the first day of January 1523.',
+      consequence: 'Rhodes passed to Ottoman rule and became a base for later campaigns in the eastern Mediterranean, while the order, still sovereign in name, drifted between ports until Malta was given to it in 1530. That island then faced an Ottoman attack of its own in 1565, so the men expelled from Rhodes returned as the defenders of the next fortress in the same long war.',
+    },
+    university: {
+      cause: 'Historians read the sources against each other on scale and intention. Latin accounts written for readers in Christendom stressed the smallness of the garrison, while Ottoman chronicles served a sultan who came in person; the recorded strengths, running from a hundred thousand men to four hundred ships, belong to that argument rather than to a muster roll. The end is itself double, since the capitulation of December and the embarkation of January sit either side of a calendar change, and the earlier attempt of 1480 is sometimes folded into the same story. Intention divides readers too: some take the island as the object, others as a step toward Egypt and the Red Sea.',
+      what: 'The siege is a case study in the artillery fortress. The walls had been rebuilt by the order’s wealth and by foreign engineers to stand against cannon, and the Ottoman answer was systematic: parallel approaches, sustained bombardment from guns and mortars, and mining under the surviving towers, with countermines dug by the defenders beneath the rubble. Reconstructing the six months means weighing chivalric memoir against Ottoman state chronicles, neither of which kept a modern record of losses. Modern accounts therefore give ranges rather than figures for the besiegers, and treat reports about particular towers with caution, since each side’s narrative moved detail to flatter its own conduct.',
+      consequence: 'The settlement is often judged weightier than the fighting. Under the terms the knights kept their movable property, their order, and their hospital, and their departure turned an expelled garrison into a wandering sovereignty, which found Malta in 1530 and there faced the same Ottoman fleet in 1565. For the Ottoman side the annexation fed directly into the conquest of Egypt the following year, since the water road was now secure along its northern shore. Historians of siegecraft place the fall of Rhodes among the proofs that the modernised fortress, like the one at Constantinople in 1453, had finally lost its old power.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1522)', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Suleiman_the_Magnificent', publisher: 'New World Encyclopedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Knights_Hospitaller', publisher: 'New World Encyclopedia' },
+  ],
+};
+
+export const rhodes1522Place: EraLine = {
+  id: 'rhodes_1522_place',
+  name: 'Rhodes',
+  from: '1522',
+  to: '1522',
+  domain: 'sea',
+  mover: 'Ottoman Empire',
+  summary:
+    'In 1522 an Ottoman army and fleet besieged Rhodes for six months, and the knights withdrew under honourable terms.',
+  waypoints: [{ name: 'Rhodes', lat: 36.4437233, lng: 28.2273690 }],
+  sources: rhodes1522.sources,
+};
+
+export const rhodes1522Links: EraLink[] = [{ lineId: 'rhodes_1522_place', eventId: 'rhodes_1522', at: 0 }];
