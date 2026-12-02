@@ -594,6 +594,22 @@ const lachish701Place: EraLine = {
   sources: lachish701.sources,
 };
 
+const lachishJerusalem701: EraLine = {
+  id: 'lachish_jerusalem_701',
+  name: 'Lachish to Jerusalem',
+  from: '-701',
+  to: '-701',
+  domain: 'land',
+  mover: 'Assyria',
+  summary:
+    'In 701 BCE Sennacherib reduced Lachish in Judah and from there turned on Jerusalem, sending his officers to demand its surrender.',
+  waypoints: [
+    { name: 'Lachish', lat: 31.5655212, lng: 34.8491898 },
+    { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
+  ],
+  sources: lachish701.sources,
+};
+
 const ashur614Place: EraLine = {
   id: 'ashur_614_place',
   name: 'Ashur',
@@ -635,6 +651,7 @@ export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [
 export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   jerusalem701Place,
   lachish701Place,
+  lachishJerusalem701,
   thebes663Place,
   ashur614Place,
   nineveh612Place,
@@ -644,6 +661,8 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
 export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'jerusalem_701_place', eventId: 'jerusalem_701', at: 0 },
   { lineId: 'lachish_701_place', eventId: 'lachish_701', at: 0 },
+  { lineId: 'lachish_jerusalem_701', eventId: 'lachish_701', at: 0 },
+  { lineId: 'lachish_jerusalem_701', eventId: 'jerusalem_701', at: 1 },
   { lineId: 'thebes_663_place', eventId: 'thebes_663', at: 0 },
   { lineId: 'ashur_614_place', eventId: 'ashur_614', at: 0 },
   { lineId: 'nineveh_612_place', eventId: 'nineveh_612', at: 0 },
