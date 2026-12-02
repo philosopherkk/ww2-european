@@ -82,6 +82,19 @@ import {
   pgtBeauregard,
   robertAnderson,
   ulyssesSGrant,
+  inkerman1854,
+  inkerman1854Links,
+  inkerman1854Place,
+  koniggratz1866,
+  koniggratz1866Links,
+  koniggratz1866Place,
+  spionKop1900,
+  spionKop1900Links,
+  spionKop1900Place,
+  helmuthVonMoltke,
+  charlesWarren,
+  pyramidsAlexCairo1798,
+  pyramidsAlexCairo1798Links,
   LONG_NINETEENTH_MAP_LINES,
   LONG_NINETEENTH_MAP_LINKS,
 } from '@/lib/eras/fill-long-nineteenth';
@@ -295,6 +308,26 @@ const later: EraEpisode = {
   links: [...sedan1870Links, ...portArthur1904Links],
 };
 
+const trafalgarCadiz1805: EraLine = {
+  id: 'trafalgar_cadiz_1805',
+  name: 'Cadiz to Cape Trafalgar',
+  from: '1805-10-21',
+  to: '1805-10-21',
+  domain: 'sea',
+  mover: 'Britain',
+  summary: 'On 21 October 1805 the British fleet sailed from off Cádiz to meet the combined fleet west of Cape Trafalgar.',
+  waypoints: [
+    { name: 'Cadiz', lat: 36.5297438, lng: -6.2928976 },
+    { name: 'Cape Trafalgar', lat: 36.181632, lng: -6.0341283 },
+  ],
+  sources: trafalgar1805.sources,
+};
+
+const trafalgarCadiz1805Links: EraLink[] = [
+  { lineId: 'trafalgar_cadiz_1805', eventId: 'trafalgar_1805', at: 0 },
+  { lineId: 'trafalgar_cadiz_1805', eventId: 'trafalgar_1805', at: 1 },
+];
+
 const trafalgar: EraEpisode = {
   id: 'trafalgar-1805',
   title: 'Battle of Trafalgar',
@@ -305,9 +338,9 @@ const trafalgar: EraEpisode = {
       figures: [...trafalgar1805.figures, 'villeneuve', 'cuthbert_collingwood'],
     },
   ],
-  lines: mapFor(['trafalgar_1805']).lines,
+  lines: [...mapFor(['trafalgar_1805']).lines, trafalgarCadiz1805],
   figures: [horatioNelson, villeneuve, cuthbertCollingwood],
-  links: mapFor(['trafalgar_1805']).links,
+  links: [...mapFor(['trafalgar_1805']).links, ...trafalgarCadiz1805Links],
 };
 
 const austerlitz: EraEpisode = {
@@ -392,9 +425,9 @@ const round2: EraEpisode = {
   title: 'The Pyramids, Assaye, and Borodino',
   monthLabel: 'July 1798 – September 1812',
   events: [pyramids1798, assaye1803, borodino1812],
-  lines: [borodinoMoscow1812, pyramids1798Place, assaye1803Place],
+  lines: [borodinoMoscow1812, pyramidsAlexCairo1798, pyramids1798Place, assaye1803Place],
   figures: [muradBey, ibrahimBey, mikhailKutuzov],
-  links: [...borodinoMoscow1812Links, ...pyramids1798Links, ...assaye1803Links],
+  links: [...borodinoMoscow1812Links, ...pyramidsAlexCairo1798Links, ...pyramids1798Links, ...assaye1803Links],
 };
 
 const round3: EraEpisode = {
@@ -439,6 +472,16 @@ const round5: EraEpisode = {
   links: [...fortSumter1861Links, ...appomattox1865Links, ...concon1891Links],
 };
 
+const round6: EraEpisode = {
+  id: 'long-nineteenth-round6',
+  title: 'Inkerman, Königgrätz, and Spion Kop',
+  monthLabel: 'November 1854 – January 1900',
+  events: [inkerman1854, koniggratz1866, spionKop1900],
+  lines: [inkerman1854Place, koniggratz1866Place, spionKop1900Place],
+  figures: [helmuthVonMoltke, charlesWarren],
+  links: [...inkerman1854Links, ...koniggratz1866Links, ...spionKop1900Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6] as EraEpisode[],
 };

@@ -1865,6 +1865,212 @@ export const concon1891Links: EraLink[] = [
   { lineId: 'concon_1891_place', eventId: 'concon_1891', at: 0 },
 ];
 
+export const inkerman1854: EraEvent = {
+  id: 'inkerman_1854',
+  date: '1854-11-05',
+  precision: 'day',
+  title: 'Battle of Inkerman',
+  kind: 'battle',
+  fronts: ['black_sea'],
+  countries: ['Britain', 'France', 'Russia'],
+  figures: ['lord_raglan'],
+  note: 'One account calls FitzRoy Somerset, 1st Baron Raglan, and General Canrobert among the allied commanders. The other calls Lieutenant General the Earl of Raglan and General Canrobert. One says Russians launched a heavy attack on the right of the allied positions outside Sevastopol. The other says the British and the French were left holding the field. Prince Menshikov appears on one page only as Russian commander. Printed strengths and casualty rolls disagree.',
+  mapNote: 'Inkerman lies east of Balaclava in the Crimea, where British and French troops fought off a Russian assault on 5 November 1854.',
+  levels: {
+    primary: {
+      cause: 'During the Crimean War, British and French troops were besieging Sevastopol when a Russian army attacked their positions near Inkerman.',
+      what: 'On 5 November 1854 the Russians launched a heavy assault in the fog, and the British and French held the field at Inkerman.',
+      consequence: 'The allies kept Inkerman after the Russian attack failed, and the siege lines outside Sevastopol held.',
+    },
+    secondary: {
+      cause: 'The allies had landed in the Crimea and were pressing the Russian naval base at Sevastopol. Lord Raglan commanded the British army in the peninsula, and French troops fought beside it. A Russian column came against the allied right wing near the village of Inkerman. Both accounts describe a deliberate assault in mist, not a chance skirmish on the road.',
+      what: 'Fighting belongs to 5 November 1854. In fog, Russian infantry and guns struck the allied positions near Inkerman. Lord Raglan’s British soldiers and their French allies met the attack and retained the ground when the day closed. Totals of men and guns are unlike and stay out.',
+      consequence: 'The Russians withdrew, and the British and French were left holding the field. Wider claims about the siege calendar, the storm of 14 November, and competing casualty tables are not the same on both pages, so they are not copied. What remains is an allied success at Inkerman on 5 November 1854.',
+    },
+    university: {
+      cause: 'Two narratives set the Crimean War at Sevastopol in November 1854 and send a Russian army against the allied flank near Inkerman. They agree that British and French troops faced the attack and that Lord Raglan stood with the British command. Canrobert appears for the French in each account, though styling differs between earl and lieutenant general for Raglan. Prince Menshikov is named on the British Battles page as the Russian commander-in-chief, while the Wikipedia infobox lists other Russian leaders. That higher Russian name is not in both, so it is omitted. The cause kept is the Russian advance on the allied right at Inkerman during the siege of Sevastopol.',
+      what: 'Both narratives date the battle 5 November 1854 and place it at Inkerman in the Crimea, outside Sevastopol. One says Russians launched a heavy attack on the right of the allied positions. The other recounts morning attacks in fog along ridges and ravines and ends with the British and the French left holding the field. They do not narrate the same sequence of assaults, so no minute-by-minute tale is merged. The course both support is a Russian assault near Inkerman on that day and an allied success that kept the position.',
+      consequence: 'Each account treats the day as an allied defensive victory that left British and French troops in possession of the ground near Inkerman. Neither adopts the other’s full roll of the killed, and storm damage to the camps in mid-November is fuller on one page than the other. Those extras are dropped. No shared verdict beyond holding the field is required. The consequence recorded is the failure of the Russian attack at Inkerman on 5 November 1854 and the allies’ retention of the position outside Sevastopol.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Inkerman', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/crimean-war/battle-of-inkerman/', publisher: 'British Battles' },
+  ],
+};
+
+export const koniggratz1866: EraEvent = {
+  id: 'koniggratz_1866',
+  date: '1866-07-03',
+  precision: 'day',
+  title: 'Battle of Königgrätz',
+  kind: 'battle',
+  fronts: ['danube', 'german_lands'],
+  countries: ['Prussia', 'Austria'],
+  figures: ['helmuth_von_moltke'],
+  note: 'One account calls the field near Königgrätz and also names Sadová. The other titles the Austro-Prussian War and places the battle in the German Confederation. Helmuth von Moltke and Ludwig von Benedek appear on the Wikipedia page. The New World Encyclopedia page names Königgrätz in a war summary without printing Benedek’s personal name. Strength and casualty figures differ sharply and are not repeated.',
+  mapNote: 'Königgrätz, near Sadová in Bohemia, was where Prussia beat Austria on 3 July 1866 in the decisive battle of that war.',
+  levels: {
+    primary: {
+      cause: 'In the Austro-Prussian War, Helmuth von Moltke’s Prussian armies closed on Ludwig von Benedek’s Austrian host near Königgrätz.',
+      what: 'On 3 July 1866 the armies fought at Königgrätz, and the Prussians won the decisive battle of that war.',
+      consequence: 'Austria lost the field at Königgrätz, and Prussia gained the victory that settled the brief war.',
+    },
+    secondary: {
+      cause: 'The quarrel was the Austro-Prussian War of 1866 inside the German Confederation. Prussia moved under Helmuth von Moltke’s direction. Austria answered with an army commanded by Ludwig von Benedek. Both accounts bring those armies to the country east of Prague where Königgrätz lies. The meeting was a chosen collision of the main hosts, not a frontier raid.',
+      what: 'Combat is dated 3 July 1866 at Königgrätz. Prussian troops under Moltke’s overall command engaged Benedek’s Austrians and beat them. One page also writes Sadová beside Königgrätz. The other calls the action the decisive battle of the Austro-Prussian War. Gun counts, needle-gun details, and hours of separate corps fights are not told alike and are left aside.',
+      consequence: 'The Austrian army was defeated and could not keep the field. Dissolution of the old German Confederation and a North German Confederation led by Prussia follow in longer narratives and are not merged into this day’s sentence. The result kept is Prussia’s decisive success at Königgrätz on 3 July 1866.',
+    },
+    university: {
+      cause: 'Two narratives set the crisis of the Austro-Prussian War at Königgrätz in Bohemia on 3 July 1866. Wikipedia names Helmuth von Moltke among Prussian leaders and Ludwig von Benedek as the Austrian commander opposite him. The New World Encyclopedia article on the war titles the clash the Battle of Königgrätz and treats it as part of the wars of German unification, without copying Benedek’s name into its summary line. Moltke appears in both. Benedek’s personal name is omitted when the second page does not print it. No strength table is adopted. The cause they share is Moltke’s Prussian advance against Benedek’s Austrian army at Königgrätz.',
+      what: 'Both narratives treat the action as the decisive battle of the Austro-Prussian War on 3 July 1866. Wikipedia places Königgrätz in the Austrian Empire and notes Sadová as an alternative name. The New World Encyclopedia page pairs the battle with Prussian-led German states and Italian victory in the wider war, without repeating the Austrian commander’s name. Timings of the Prussian Second Army’s arrival and the struggle in the Swiepwald are fuller on one page. Those passages are not required for the shared course. What both support is a Prussian victory at Königgrätz on that day.',
+      consequence: 'Each account calls Königgrätz decisive for Prussia in 1866. They part on the peace settlement and on whether Saxony or Austria alone is stressed as the loser. Annexation lists and a later Austro-Hungarian settlement sit beyond the battle and are not one sentence. No casualty total is shared. The consequence recorded is Austria’s defeat at Königgrätz on 3 July 1866 and Prussia’s decisive gain in the Austro-Prussian War.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_K%C3%B6niggr%C3%A4tz', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Austro-Prussian_War', publisher: 'New World Encyclopedia' },
+  ],
+};
+
+export const spionKop1900: EraEvent = {
+  id: 'spion_kop_1900',
+  date: '1900-01-24',
+  precision: 'day',
+  title: 'Battle of Spion Kop',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Britain', 'South African Republic'],
+  figures: ['redvers_buller', 'charles_warren'],
+  note: 'One account dates the action 23 and 24 January 1900 and names General Sir Redvers Buller with Charles Warren. The other calls the day 24 January 1900 and says Charles Warren was nominally in command of the assault on Spion Kop. Louis Botha appears in the Boer counter-attack on the British Battles page. Buller already has a life from Colenso, so only Warren was added. Printed strengths and the exact hour of withdrawal differ.',
+  mapNote: 'Spion Kop is a hill in Natal, west of Ladysmith, where British troops briefly seized the summit on 24 January 1900 before withdrawing.',
+  levels: {
+    primary: {
+      cause: 'General Sir Redvers Buller tried again to cross the Tugela and relieve Ladysmith, and Charles Warren led the assault on the hill of Spion Kop.',
+      what: 'On 24 January 1900 British troops took Spion Kop overnight, then lost it to a Boer counter-attack.',
+      consequence: 'The British abandoned Spion Kop, and Ladysmith remained unrelieved by this attempt.',
+    },
+    secondary: {
+      cause: 'Ladysmith in Natal was still besieged, and Buller’s army was trying to force a crossing of the Tugela. Warren commanded the column ordered to seize Spion Kop, the dominant height west of Ladysmith. Boer riflemen held the ridges opposite. Both accounts open with that relief march and the hill assault, not a chance encounter.',
+      what: 'The fighting spans the night of 23 January into 24 January on one page, and the British Battles page centres on 24 January 1900. British soldiers climbed Spion Kop in mist and dug in on the summit. Boer fire from neighbouring heights then compelled a withdrawal. One page names Louis Botha organising the counter-attack. Totals of dead and wounded refuse to match and are omitted.',
+      consequence: 'The summit was evacuated, and Buller’s second attempt to break through failed. Relief of Ladysmith on a later February day is told on one page only, so it is not stated here. The result both keep is the British failure at Spion Kop and the Boer retention of the Tugela line after 24 January 1900.',
+    },
+    university: {
+      cause: 'Two narratives set the Great Boer War at the Tugela in Natal, with Ladysmith still besieged and General Sir Redvers Buller commanding the British effort to relieve it. They agree Charles Warren led the assault on Spion Kop, though the British Battles page calls him nominally in command while Wikipedia lists him beside Buller in the command box. Botha is named on the British Battles page as organiser of the Boer counter-attack. He is not required for the British command kept here. The cause they share is Buller’s renewed crossing attempt and Warren’s climb against Spion Kop.',
+      what: 'Wikipedia dates the engagement 23 and 24 January 1900 beside Spion Kop, west-southwest of Ladysmith. British Battles prints 24 January 1900 as the iconic defeat and describes Warren’s assault and a night on the summit before withdrawal. Fog, trench lines, and a misreported crest are fuller in anecdote on one side than the other. Those details are not merged. The course both support is a British climb of Spion Kop and a Boer counter-attack that forced abandonment of the height.',
+      consequence: 'Each narrative treats Spion Kop as a British defeat in Buller’s second Tugela attempt. They separate on casualty arithmetic and on whether the mishandled summit left artillery exposed. Later battles toward Ladysmith sit outside this day. No shared death roll is copied. The consequence recorded is evacuation of Spion Kop, failure to relieve Ladysmith on this attempt, and a Boer success on 24 January 1900.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spion_Kop', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/second-boer-war/battle-of-spion-kop/', publisher: 'British Battles' },
+  ],
+};
+
+export const helmuthVonMoltke: EraFigure = {
+  id: 'helmuth_von_moltke',
+  name: 'Helmuth von Moltke',
+  role: 'commander',
+  country: 'Prussia',
+  allegiance: 'Prussia',
+  note: 'The Wikipedia page lists Helmuth von Moltke the Elder among Prussian commanders at Königgrätz. The New World Encyclopedia war article credits Prussian planning to Moltke without printing a lower command list for the day.',
+  bio: {
+    primary: 'Helmuth von Moltke directed Prussian strategy in the Austro-Prussian War and won the decisive battle at Königgrätz on 3 July 1866.',
+    secondary: 'Helmuth von Moltke the Elder stood at the head of Prussian planning in 1866. The armies he helped to direct met Ludwig von Benedek’s Austrians at Königgrätz. On 3 July 1866 the Prussians won that decisive field. One account stresses meticulous preparation. The other titles the victory at Königgrätz within the wider German war. His life here is that command and that July success.',
+    university: 'Moltke enters both narratives of 1866 as the Prussian chief planner whose armies carried the war into Bohemia. Wikipedia names Helmuth von Moltke among the commanders at Königgrätz on 3 July 1866. The New World Encyclopedia article on the Austro-Prussian War treats Prussian success as Moltke’s work and names the Battle of Königgrätz in the outcome, without repeating every corps commander. Benedek is named on one battle page only, so Austrian opposition is not folded into Moltke’s life by personal name. What both support is Moltke’s leadership of Prussian strategy and the decisive victory at Königgrätz on 3 July 1866.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_K%C3%B6niggr%C3%A4tz', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Austro-Prussian_War', publisher: 'New World Encyclopedia' },
+  ],
+};
+
+export const charlesWarren: EraFigure = {
+  id: 'charles_warren',
+  name: 'Charles Warren',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'Wikipedia lists Charles Warren beside Redvers Buller in the command box for Spion Kop. British Battles says he was nominally in command of the assault on Spion Kop on 24 January 1900.',
+  bio: {
+    primary: 'Charles Warren led the British assault on Spion Kop on 24 January 1900, during Buller’s attempt to relieve Ladysmith.',
+    secondary: 'Charles Warren commanded the British column ordered to seize Spion Kop in Natal while Ladysmith remained besieged. The climb and the fight belong to 23 and 24 January 1900 on one account and to 24 January on the other. British troops briefly held the summit, then withdrew. One page calls his command nominal. The other lists him among the British generals. His life is that assault and that failed bid to break the Tugela line.',
+    university: 'Warren is the British officer both narratives name at the Spion Kop assault of January 1900. Wikipedia places Charles Warren in the command list beside General Sir Redvers Buller and dates the battle 23 and 24 January at the hill west-southwest of Ladysmith. British Battles calls Lieutenant General Sir Charles Warren nominally in command of the assault on 24 January 1900 and ties the day to Buller’s second disastrous Tugela crossing. The word nominal sits on one page only and is not adopted as rank. Botha’s counter-attack is fuller on that same page and is not part of this life. What they share is Warren’s leadership of the Spion Kop assault in Buller’s relief attempt.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spion_Kop', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/second-boer-war/battle-of-spion-kop/', publisher: 'British Battles' },
+  ],
+};
+
+export const inkerman1854Place: EraLine = {
+  id: 'inkerman_1854_place',
+  name: 'Inkerman',
+  from: '1854-11-05',
+  to: '1854-11-05',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 5 November 1854 British and French troops defeated a Russian assault in the fog at Inkerman, outside Sevastopol.',
+  waypoints: [{ name: 'Inkerman', lat: 44.6181043, lng: 33.6043271 }],
+  sources: inkerman1854.sources,
+};
+
+export const inkerman1854Links: EraLink[] = [
+  { lineId: 'inkerman_1854_place', eventId: 'inkerman_1854', at: 0 },
+];
+
+export const koniggratz1866Place: EraLine = {
+  id: 'koniggratz_1866_place',
+  name: 'Sadová',
+  from: '1866-07-03',
+  to: '1866-07-03',
+  domain: 'land',
+  mover: 'Prussia',
+  summary: 'On 3 July 1866 the Prussian army defeated Austria at Sadová, the field known as the Battle of Königgrätz.',
+  waypoints: [{ name: 'Sadová', lat: 50.2976846, lng: 15.6975865 }],
+  sources: koniggratz1866.sources,
+};
+
+export const koniggratz1866Links: EraLink[] = [
+  { lineId: 'koniggratz_1866_place', eventId: 'koniggratz_1866', at: 0 },
+];
+
+export const spionKop1900Place: EraLine = {
+  id: 'spion_kop_1900_place',
+  name: 'Spion Kop',
+  from: '1900-01-24',
+  to: '1900-01-24',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 24 January 1900 British troops seized Spion Kop overnight, then abandoned the summit to Boer counter-fire.',
+  waypoints: [{ name: 'Spion Kop', lat: -28.6491929, lng: 29.5190149 }],
+  sources: spionKop1900.sources,
+};
+
+export const spionKop1900Links: EraLink[] = [
+  { lineId: 'spion_kop_1900_place', eventId: 'spion_kop_1900', at: 0 },
+];
+
+export const pyramidsAlexCairo1798: EraLine = {
+  id: 'pyramids_alex_cairo_1798',
+  name: 'Alexandria to Cairo',
+  from: '1798-07',
+  to: '1798-07',
+  domain: 'land',
+  mover: 'France',
+  summary: 'In July 1798 Napoleon’s army marched inland from Alexandria toward Cairo before fighting at Embabeh.',
+  waypoints: [
+    { name: 'Alexandria', lat: 31.1991806, lng: 29.8951716 },
+    { name: 'Cairo', lat: 30.0443879, lng: 31.2357257 },
+  ],
+  sources: pyramids1798.sources,
+};
+
+export const pyramidsAlexCairo1798Links: EraLink[] = [
+  { lineId: 'pyramids_alex_cairo_1798', eventId: 'pyramids_1798', at: 0 },
+  { lineId: 'pyramids_alex_cairo_1798', eventId: 'pyramids_1798', at: 1 },
+];
+
 export const LONG_NINETEENTH_MAP_LINES: EraLine[] = [
   capeTrafalgar1805,
   isandlwana1879Place,
