@@ -19,9 +19,11 @@ const rotation = JSON.parse(readFileSync(rotationPath, 'utf8'));
 const args = process.argv.slice(2);
 let status = 'ok';
 let forceChapter = null;
+let unlimited = false;
 for (let i = 0; i < args.length; i++) {
   if (args[i] === '--status') status = args[++i] || 'ok';
   if (args[i] === '--chapter') forceChapter = args[++i] || null;
+  if (args[i] === '--unlimited') unlimited = true;
 }
 
 const today = new Intl.DateTimeFormat('en-CA', {
@@ -57,7 +59,7 @@ const roundsToday =
   rotation.lastRunDate === today ? Number(rotation.roundsToday || 0) : 0;
 const roundsPerDay = Number(rotation.roundsPerDay || ROUNDS_PER_DAY);
 
-if (roundsToday >= roundsPerDay && (status === 'ok' || status === 'skip')) {
+if (!unlimited && roundsToday >= roundsPerDay && (status === 'ok' || status === 'skip')) {
   console.error(
     `REFUSE advance: already completed ${roundsToday}/${roundsPerDay} rounds today (${today})`
   );
@@ -78,6 +80,12 @@ const updated = {
   updatedAt: new Date().toISOString(),
 };
 writeFileSync(rotationPath, `${JSON.stringify(updated, null, 2)}\n`);
+try {
+  const packRotation = '/Users/ka-kinpoon/Project/WW2/cursor-pack/out/daily-vercel/chapter-rotation.json';
+  writeFileSync(packRotation, `${JSON.stringify(updated, null, 2)}\n`);
+} catch {
+  // ignore when running outside local workspace
+}
 console.log(
   `chapter=${chapter.id} status=${status} nextIndex=${nextIndex} next=${chapters[nextIndex].id} roundsToday=${nextRounds}/${roundsPerDay}`
 );
