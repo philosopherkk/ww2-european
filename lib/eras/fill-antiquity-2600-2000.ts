@@ -10,6 +10,7 @@ export const enmetenaUrlumma: EraEvent = {
   countries: ['Lagash', 'Umma'],
   figures: ['enmetena'],
   note: 'One account dates his reign about 2400 BCE and writes Ur-Lumma. A chronicle writes Urlumma and says Enmetena, not Enanatum, finally defeated him. A museum notice of the foundation cone dates the prince 2404–2375 BC and recounts the border contention without narrating the killing. No single year is printed by both, so none is given in the account of the fight. The year used here is 2400 BCE, the reign date of the first account. Umma’s mound is not fixed: one page sets it at Tell Jokha and also at Umm al-Aqarib.',
+  mapNote: 'The point carries the ancient name Umma, after the mound town of the god Shara whose rulers quarrelled with Lagash; which modern mound it is, Tell Jokha or Umm al-Aqarib, the accounts do not settle.',
   levels: {
     primary: {
       cause: 'Ur-Lumma of Umma crossed into Lagash while Enmetena, the son of Enannatum, held that city.',
@@ -398,9 +399,26 @@ const lugalzagesiLagashPlace: EraLine = {
   to: '-2350',
   domain: 'land',
   mover: 'Umma',
-  summary: 'Lugalzagesi of Umma destroyed Lagash, and Urukagina was left ruling at Girsu.',
-  waypoints: [{ name: 'Lagash', lat: 31.418842, lng: 46.4114032 }],
+  summary:
+    'Lugalzagesi set out from Umma, destroyed Lagash, and left Urukagina ruling at Girsu.',
+  waypoints: [
+    { name: 'Umma', lat: 31.6686617, lng: 45.8875727 },
+    { name: 'Lagash', lat: 31.418842, lng: 46.4114032 },
+  ],
   sources: lugalzagesiLagash.sources,
+};
+
+const enmetenaUrlummaPlace: EraLine = {
+  id: 'enmetena_urlumma_place',
+  name: 'Umma',
+  from: '-2400',
+  to: '-2400',
+  domain: 'land',
+  mover: 'Lagash',
+  summary:
+    'Enmetena of Lagash beat Ur-Lumma in the field, and Ur-Lumma was killed after fleeing back to his capital Umma.',
+  waypoints: [{ name: 'Umma', lat: 31.6686617, lng: 45.8875727 }],
+  sources: enmetenaUrlumma.sources,
 };
 
 const urElamPlace: EraLine = {
@@ -472,6 +490,7 @@ export const ANTIQUITY_2600_2000_FIGURES: EraFigure[] = [
 ];
 
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
+  enmetenaUrlummaPlace,
   lugalzagesiLagashPlace,
   sargonLugalzagesiPlace,
   utuHengalGutiPlace,
@@ -480,7 +499,8 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
-  { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 0 },
+  { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 1 },
+  { lineId: 'enmetena_urlumma_place', eventId: 'enmetena_urlumma', at: 0 },
   { lineId: 'sargon_lugalzagesi_place', eventId: 'sargon_lugalzagesi', at: 0 },
   { lineId: 'utu_hengal_guti_place', eventId: 'utu_hengal_guti', at: 0 },
   { lineId: 'ur_nammu_dynasty_place', eventId: 'ur_nammu_dynasty', at: 0 },
