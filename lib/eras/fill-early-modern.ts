@@ -1734,20 +1734,24 @@ export const nagashino1575Links: EraLink[] = [
   { lineId: "nagashino_1575_place", eventId: "nagashino_1575", at: 0 },
 ];
 
-export const mohacs1526Place: EraLine = {
-  id: "mohacs_1526_place",
-  name: "Mohács",
-  from: "1526-08-29",
+export const constantinopleMohacs1526: EraLine = {
+  id: "constantinople_mohacs_1526",
+  name: "Constantinople to Mohács",
+  from: "1526-04-16",
   to: "1526-08-29",
   domain: "land",
   mover: "Ottoman Empire",
-  summary: "On 29 August 1526 Suleiman’s army defeated Louis and the Hungarian force at Mohács.",
-  waypoints: [{ name: "Mohács", lat: 45.9933836, lng: 18.6821079 }],
+  summary:
+    "Suleiman the Magnificent led the Ottoman army out of Constantinople on 16 April 1526 and brought it to the plain at Mohács, where it met the Hungarians on 29 August.",
+  waypoints: [
+    { name: "Constantinople", lat: 41.0063810, lng: 28.9758715 },
+    { name: "Mohács", lat: 45.9933836, lng: 18.6821079 },
+  ],
   sources: mohacs1526.sources,
 };
 
 export const mohacs1526Links: EraLink[] = [
-  { lineId: "mohacs_1526_place", eventId: "mohacs_1526", at: 0 },
+  { lineId: "constantinople_mohacs_1526", eventId: "mohacs_1526", at: 1 },
 ];
 
 export const santaFe1680Place: EraLine = {
