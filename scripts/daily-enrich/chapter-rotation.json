@@ -1,9 +1,9 @@
 {
-  "nextIndex": 4,
+  "nextIndex": 5,
   "lastRunDate": "2026-12-03",
-  "lastChapterId": "persia-greece",
-  "lastStatus": "ok",
+  "lastChapterId": "alexanders-world",
+  "lastStatus": "skip",
   "roundsPerDay": 7,
-  "roundsToday": 21,
-  "updatedAt": "2026-12-02T18:50:14.504Z"
+  "roundsToday": 22,
+  "updatedAt": "2026-12-02T18:50:50.364Z"
 }
