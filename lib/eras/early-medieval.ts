@@ -12,6 +12,8 @@ import {
   battleOfLechfeld,
   battleOfMaldon991,
   battleOfRiade,
+  battleOfRoncevauxPass778,
+  battleOfSpercheios997,
   battleOfTalas,
   battleOfTertry,
   battleOfYarmouk,
@@ -416,6 +418,43 @@ const roundFive: EraEpisode = {
   ],
 };
 
+const roncevaux778Place: EraLine = {
+  id: 'roncevaux_pass_778_place',
+  name: 'Roncesvalles',
+  from: '0778',
+  to: '0778',
+  domain: 'land',
+  mover: 'Frankish Empire',
+  summary: 'In 778 a Basque attack in the pass destroyed the rearguard of Charlemagne’s army as it withdrew across the Pyrenees from Pamplona.',
+  waypoints: [{ name: 'Roncesvalles', lat: 43.0091669, lng: -1.3201731 }],
+  sources: battleOfRoncevauxPass778.sources,
+};
+
+const spercheios997Place: EraLine = {
+  id: 'spercheios_997_place',
+  name: 'Spercheios',
+  from: '0997',
+  to: '0997',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  summary: 'In 997 Nikephoros Ouranos found a ford over the Spercheios, crossed at night, and broke the army of Tsar Samuil at dawn.',
+  waypoints: [{ name: 'Spercheios', lat: 38.9306934, lng: 22.2232274 }],
+  sources: battleOfSpercheios997.sources,
+};
+
+const roundSix: EraEpisode = {
+  id: 'roncevaux-spercheios',
+  title: 'Roncevaux Pass and the Spercheios',
+  monthLabel: 'Year 778 – 997',
+  events: [battleOfRoncevauxPass778, battleOfSpercheios997],
+  lines: [roncevaux778Place, spercheios997Place],
+  figures: [],
+  links: [
+    { lineId: 'roncevaux_pass_778_place', eventId: 'battle_of_roncevaux_pass_778', at: 0 },
+    { lineId: 'spercheios_997_place', eventId: 'battle_of_spercheios_997', at: 0 },
+  ],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix] as EraEpisode[],
 };

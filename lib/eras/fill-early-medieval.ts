@@ -1173,3 +1173,84 @@ export const siegeOfJerusalem637: EraEvent = {
     { url: 'https://www.encyclopedia.com/places/asia/israeli-political-geography/jerusalem', publisher: 'Encyclopedia.com' },
   ],
 };
+
+export const battleOfRoncevauxPass778: EraEvent = {
+  id: 'battle_of_roncevaux_pass_778',
+  date: '0778',
+  precision: 'year',
+  title: 'Battle of Roncevaux Pass',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Frankish Empire', 'Basques'],
+  figures: [],
+  note: 'Both accounts place the fight at Roncesvalles in the Pyrenees in 778 and set Basques against Charlemagne’s returning army. One gives the day, 15 August, names Roland, and makes the ruined walls of Pamplona the motive. The other gives the year alone in a list of world events. The day is kept out of the date for that reason.',
+  mapNote: 'Roncesvalles is the Pyrenean pass where a Basque attack destroyed the Frankish rearguard in 778, on the road back from Pamplona.',
+  levels: {
+    primary: {
+      cause: 'In 778 Charlemagne led a Frankish army across the Pyrenees into Spain and failed to take the city he came for. On the way home he pulled down the walls of a Basque town, and the army stretched out again through the mountains.',
+      what: 'Basque fighters fell on the rear of the retreating army in the pass. The Frankish rearguard was cut off, held its ground, and was killed to the last man, among them a commander named Roland. The attackers won.',
+      consequence: 'Charlemagne never led an army in Spain again and left later campaigns to his generals. Roland’s death made him a legend, and a French epic poem about the fight was sung long afterwards.',
+    },
+    secondary: {
+      cause: 'Charlemagne crossed the Pyrenees in 778 after envoys from Zaragoza offered submission if he would help them against a rival. The Frankish king came, took no city, and turned back after more than a month before the walls. Before crossing home he pulled down the walls of Pamplona, the Basque capital, an act one account names as the reason the Basques came down on his column. The retreat spread the army out over the passes, and the rear was left with few men and no room to form up.',
+      what: 'The blow fell on the rearguard of Frankish lords as the army moved back across the Pyrenees. That rearguard was cut off, made a stand, and every man in it was killed, among them Roland, a Frankish commander whose name later writers set at the centre of the poem. The attackers were Basques, and one account gives their motive as the ruined walls of Pamplona, their capital. Casualties on the winning side are unknown, and the size of the force that crossed the pass is only a modern estimate, some three thousand men.',
+      consequence: 'The pass became the only serious reverse of Charlemagne’s career, and he is said to have stopped leading armies in Spain himself, leaving such work to generals. Nothing was settled there: Frankish counts were set over border lands to the east in later years. What the field decided was remembered in verse rather than in charters. The Song of Roland, written by an unknown poet in the eleventh century, turned a mountain ambush into a feat of Christian knighthood and shaped how later knights thought of honour.',
+    },
+    university: {
+      cause: 'The campaign of 778 sits inside a quarrel among Muslim rulers of the upper Ebro, and the sources differ over how far Charlemagne was invited, how far he improvised, and what he hoped to gain. One account has envoys from Zaragoza offering submission and gold; the deal struck at the end left him paid and the city untaken. His destruction of the walls of Pamplona is given by one account as the provocation for the rising in the pass, while older notices record only the loss of the rearguard. The character of the attackers is also disputed: later tradition recast the Basques as a vast Saracen host, though the Basques of the period were mainly pagans and Charlemagne had been allied to some Muslim powers.',
+      what: 'Reconstructing the fight means separating an annal note from an epic. Early notices say the rearguard of the Frankish army was killed at Roncevaux on 15 August 778 and name no topography beyond the pass. The Song of Roland, some three centuries later, multiplies the enemy, adds a traitor at its centre, and gives Roland a set-piece action; readers treat its numbers as invention. A modern estimate puts three thousand Franks in the column against an unknown but large force. The tactical account that can be defended is short: a retreating column strung through a defile, a rear party cut off, a stand made where it stood, and annihilation, with no losses reported on the attacking side.',
+      consequence: 'Historiography treats Roncevaux twice over, once as a military episode and once as a memory. As an episode it closed nothing: Charlemagne kept his interest in the northern Spanish border, counts were installed in the March, and a second battle at the same pass followed in 824. As memory it mattered more than the loss, since the eleventh-century poem made Roland the model of the loyal knight, a figure said to have been recited before Hastings and rewritten across Europe as Orlando. Charlemagne’s own practice is the clearest military consequence reported, since he is said to have led no further Spanish campaign in person. Casualty figures for the victors are not given, and the names offered as their leaders remain speculation.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const battleOfSpercheios997: EraEvent = {
+  id: 'battle_of_spercheios_997',
+  date: '0997',
+  precision: 'year',
+  title: 'Battle of the Spercheios',
+  kind: 'battle',
+  fronts: ['balkans'],
+  countries: ['Byzantine Empire', 'Bulgarian Empire'],
+  figures: [],
+  note: 'Both accounts put the battle in central Greece on the Spercheios river and name Samuil against Nikephoros Ouranos. One gives 16 July 997, the year 997, and ground near the city of Lamia. The other enters the fight under the year 996. The card carries the year alone, and the disputed year and the day are recorded here.',
+  mapNote: 'The Spercheios is the river in central Greece where Nikephoros Ouranos crossed at night and broke the Bulgarian army of Samuil in 997.',
+  levels: {
+    primary: {
+      cause: 'Bulgarian raiders had been crossing into Greece for years, and in 996 a Bulgarian army pushed far south. A Byzantine army under the general Nikephoros Ouranos came after them and caught them beside the Spercheios river.',
+      what: 'The two armies faced each other across the river for days. The Bulgarian tsar believed the Byzantines could not cross and left his camp unguarded. Ouranos found a ford, crossed at night, and attacked at dawn. Most of that army was destroyed or captured.',
+      consequence: 'The Bulgarian army was broken, and its raids into southern Greece stopped. The tsar and his son escaped by lying among the dead. Byzantine control of Greece was secure for the next phase of the war.',
+    },
+    secondary: {
+      cause: 'After the Bulgarian victory at the Gates of Trajan in 986 the Byzantine empire fell into civil war, and its Syrian frontier took what strength was left. Tsar Samuil used those years to raid south into Greece. When a Bulgarian army came back in 996, Basil II left the pursuit to Nikephoros Ouranos, a trusted general, who followed the raiders as they withdrew north with their plunder. The two hosts met on the Spercheios, a river in central Greece near the city of Lamia, where an army returning north had to pass.',
+      what: 'The Spercheios divided the two camps, and for several days neither general offered battle. Samuil judged the river impossible to force and stopped guarding his camp. Ouranos searched for a crossing, found a ford, led his army over during the night and fell on the Bulgarian camp at dawn. Resistance collapsed before it could form. The larger part of the Bulgarian army was killed or taken, and around twelve thousand prisoners are reported. Samuil, wounded, escaped with his son Gavril Radomir by pretending to be dead among the bodies until dark.',
+      consequence: 'The victory broke the Bulgarian field army in the south and ended its long raids into Greece and the southern Balkans, a result one account describes as the virtual destruction of that army. It left Basil II free to press the western frontier at his own pace, and the war ran on for another generation. Nothing in the battle ended Bulgarian statehood, and the tsar survived the field, so its weight in the longer war rests on reading rather than on the day’s result.',
+    },
+    university: {
+      cause: 'The date is not settled. The fullest narrative puts the battle on 16 July 997, while a chronology of world events enters it under 996, and the two readings turn on whether the raiding season or the battle is being dated. The strength of either army is not given by any account, and the prisoner count of about twelve thousand is reported as what was said rather than as a settled tally. The grounds of the campaign are better documented: the Bulgarian success at the Gates of Trajan in 986, the civil war that followed for Basil II, and pressure from the Fatimids in Syria, all of which left Greece exposed to raids for a decade.',
+      what: 'Ouranos’ night crossing is the pivot of every account, and its details come from John Skylitzes, whose eleventh-century synopsis is the main narrative. That narrative is compressed and moralising, and the topography cannot now be fixed with confidence, which is why the crossing place goes unnamed in modern discussions. The tactical sequence is consistent: a river line held for days, confidence that a crossing was impossible, a ford found, a dawn assault on an unguarded camp, and a collapse. The reported capture of twelve thousand prisoners has been questioned as inflated, and losses on the Byzantine side are simply not recorded. Samuil’s escape by feigning death is the kind of anecdote that travels between accounts and is repeated with his son.',
+      consequence: 'Readers of the war disagree about what the Spercheios decided. One reading follows the sources’ own language and treats the battle as the end of Bulgarian offensive power in Greece, since the raids that had made Thessaly unsafe for a decade did not begin again. Another stresses continuity: Samuil recovered, held his own in the following years, and accounts still describe hard campaigning deep in Bulgaria afterwards. The institutional consequence is better attested than the battle’s rank, since Ouranos is reported to have been given charge of the Bulgarian lands later conquered, which suggests the field is remembered for the administration it made possible. No count of the dead survives, and the twelve thousand prisoners are handed down as a number said, not measured.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
