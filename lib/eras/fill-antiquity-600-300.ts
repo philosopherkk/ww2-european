@@ -389,15 +389,19 @@ const babylon539Place: EraLine = {
   sources: babylon539.sources,
 };
 
-const marathon490Place: EraLine = {
-  id: 'marathon_490_place',
-  name: 'Marathon',
+const eretriaMarathon490: EraLine = {
+  id: 'eretria_marathon_490',
+  name: 'Eretria to Marathon',
   from: '-490',
   to: '-490',
-  domain: 'land',
-  mover: 'Athens',
-  summary: 'In 490 BCE an Athenian army defeated a Persian force on the plain at Marathon.',
-  waypoints: [{ name: 'Marathon', lat: 38.1532724, lng: 23.9620892 }],
+  domain: 'sea',
+  mover: 'Persia',
+  summary:
+    'In 490 BCE the Persian fleet took Eretria on Euboea and then crossed to the bay at Marathon, the flat ground in Attica best suited to its cavalry.',
+  waypoints: [
+    { name: 'Eretria', lat: 38.3922898, lng: 23.7952709 },
+    { name: 'Marathon', lat: 38.1532724, lng: 23.9620892 },
+  ],
   sources: marathon490.sources,
 };
 
@@ -474,7 +478,7 @@ export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
 
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
   babylon539Place,
-  marathon490Place,
+  eretriaMarathon490,
   thermopylae480Place,
   salamis480Place,
   plataea479Place,
@@ -483,7 +487,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'babylon_539_place', eventId: 'babylon_539', at: 0 },
-  { lineId: 'marathon_490_place', eventId: 'marathon_490', at: 0 },
+  { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 1 },
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 0 },
   { lineId: 'salamis_480_place', eventId: 'salamis_480', at: 0 },
   { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 0 },
