@@ -481,15 +481,19 @@ export const GAZA_MEGIDDO_THUTMOSE_LINKS: EraLink[] = [
   { lineId: 'gaza_megiddo_thutmose', eventId: 'megiddo_thutmose', at: 1 },
 ];
 
-const kadesh1274Place: EraLine = {
-  id: 'kadesh_1274_place',
-  name: 'Kadesh',
+const perRamessesKadesh1274: EraLine = {
+  id: 'per_ramesses_kadesh_1274',
+  name: 'Per-Ramesses to Kadesh',
   from: '-1274',
   to: '-1274',
   domain: 'land',
   mover: 'Egypt',
-  summary: 'In 1274 BCE Ramesses II and Muwatalli II fought at Kadesh in Syria, and neither king won a clear victory.',
-  waypoints: [{ name: 'Kadesh', lat: 34.5574662, lng: 36.5195675 }],
+  summary:
+    'In 1274 BCE Ramesses II marched out of his capital Per-Ramesses, also written Pi-Ramesses, and took the army north to Kadesh in Syria, where he and Muwatalli II fought without either winning a clear victory.',
+  waypoints: [
+    { name: 'Per-Ramesses', lat: 30.8032835, lng: 31.8384171 },
+    { name: 'Kadesh', lat: 34.5574662, lng: 36.5195675 },
+  ],
   sources: kadesh1274.sources,
 };
 
@@ -520,7 +524,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   hammurabiMariPlace,
   thutmoseMitanniPlace,
   mursiliBabylonMarch,
-  kadesh1274Place,
+  perRamessesKadesh1274,
   kadeshTreaty1258Place,
 ];
 
@@ -530,6 +534,6 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'thutmose_mitanni_place', eventId: 'thutmose_mitanni', at: 0 },
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 0 },
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 1 },
-  { lineId: 'kadesh_1274_place', eventId: 'kadesh_1274', at: 0 },
+  { lineId: 'per_ramesses_kadesh_1274', eventId: 'kadesh_1274', at: 1 },
   { lineId: 'kadesh_treaty_1258_place', eventId: 'kadesh_treaty_1258', at: 0 },
 ];
