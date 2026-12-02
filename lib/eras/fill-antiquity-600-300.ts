@@ -241,6 +241,74 @@ export const chaeronea338: EraEvent = {
   ],
 };
 
+export const mycale479: EraEvent = {
+  id: 'mycale_479',
+  date: '-479-08',
+  precision: 'month',
+  title: 'Battle of Mycale',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens', 'Sparta', 'Persia'],
+  figures: [],
+  note: 'One account gives 27 or 28 August 479 BC. The other account gives August 479 and no day. Both say August 479 BC, so the month is used and no day is given in the account of the fight. The site is placed from the coordinates the first account prints for the battle; the second locates it southwest of the modern town Atburgazi near ancient Priene, and calls the promontory the headland facing Samos.',
+  mapNote: 'Mycale is the headland of Mount Mycale on the Ionian coast, opposite the island of Samos, where a Greek landing army beat a Persian camp in August 479 BCE.',
+  levels: {
+    primary: {
+      cause: 'The Persian fleet lay beached under Mount Mycale on the Asia Minor coast, opposite the island of Samos, while the Greek fleet sailed south to find it.',
+      what: 'Greek soldiers landed on the beach and climbed the slopes under arrows. The Spartans came down on the camp from the hills and the Athenians pressed in from the plain, and the Persians broke and ran.',
+      consequence: 'The beached ships were burned. The Greek cities of Asia Minor threw off Persian rule, and Persia lost its hold on the sea.',
+    },
+    secondary: {
+      cause: 'After Xerxes sailed home in 480 BC, he left a Persian fleet and army on the Asiatic coast near Samos to keep the island Greeks in line and guard the road to the Hellespont. The Greek fleet, under the Spartan king Leotychides, sailed from Delos to Samos to challenge it and found the Persians deliberately beached under the Mycale promontory, their land force encamped on the slopes above.',
+      what: 'Leotychides drove his ships onto the beach while other Greeks landed around the headland to the rear. The Athenians and their allies climbed the slopes under fire, and the Spartans, marching inland on a report of a Persian column, fell on the camp from the flank. The Persian line broke, the camp was taken, and the beached triremes were set on fire.',
+      consequence: 'The victory came on the same day as Plataea on the mainland, though neither Greek army knew it. It freed the cities of Ionia, most of which joined the Athenian side within a few years, and it was the first hoplite victory fought in Asia. Persian sea power never recovered from the twin blows.',
+    },
+    university: {
+      cause: 'Herodotus, the principal source, ties the battle to the same day as Plataea, a synchronism modern scholars debate. Xerxes, having withdrawn the bulk of his army across the Hellespont after Salamis, left a combined army and fleet under commanders including Tigranes and Mardontes to hold Samos and the Ionic Greeks. The alliance, uneasy about Spartan motives, accepted the aggressive command of Leotychides, who gathered some hundred and ten ships at Delos and stood south, only to find the Persians beached beneath Mount Mycale with their troops drawn up above a fortified camp.',
+      what: 'The Greek landing was opposed in the ship sheds themselves, while hoplites under the Athenian commander Xenocides pressed toward the camp wall. A detachment marched around the ridge on a false alarm of Persian cavalry and burst down onto the camp from the heights; the Persians, many unarmed or foraging, broke and fled toward Miletus, which denied them entry. Greek losses were light; the camp fell and a reported two hundred ships were fired, and Tigranes was killed riding back from punishing rebellious Ionians.',
+      consequence: 'Mycale and Plataea together ended the second invasion: the land army in Europe was destroyed and the fleet that fed it was gone, so from 478 onward the Greeks took the offensive, first through the Delian League and later through the Peace of Callias. Mycale carried lasting weight in memory as the first Greek victory on Asian soil, with cult and festival at Samos; the freed coast cities entered the Athenian alliance, and Athens turned those connections into an empire Sparta would one day fight.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mycale', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/mycale-479-bce/', publisher: 'Livius' },
+  ],
+};
+
+export const leuctra371: EraEvent = {
+  id: 'leuctra_371',
+  date: '-371-07-06',
+  precision: 'day',
+  title: 'Battle of Leuctra',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Thebes', 'Sparta'],
+  figures: [],
+  note: 'One account prints 6 July 371 BC and the other July 6, 371 BCE, so both agree to the day and the day is used. One account adds that the village lay in Boeotia in the territory of Thespiae; the other calls the modern name Lefktra.',
+  mapNote: 'Leuctra is the village site in Boeotia marked by its tropaion monument near the modern village Lefktra, where the Theban army under Epaminondas beat the Spartans on 6 July 371 BCE.',
+  levels: {
+    primary: {
+      cause: 'Sparta kept the Boeotian towns apart by force, and Thebes rebuilt its league anyway, so a Spartan army marched north to stop it.',
+      what: 'On 6 July 371 BC the Thebans fought at Leuctra in Boeotia with fewer men. Their general Epaminondas massed his best troops fifty deep on one wing and crushed the Spartan right. The Spartan king Cleombrotus was killed fighting over his body.',
+      consequence: 'Sparta lost its claim to rule Greece. Thebes grew strong for a generation, and the helots of Messenia won freedom soon after.',
+    },
+    secondary: {
+      cause: 'The King’s Peace of 386 BC had forced the Boeotian league to dissolve town by town, but Thebes quietly rebuilt it in the 370s and refused to renew the peace in 371. Sparta, its fleet lately beaten at Naxos, sent king Cleombrotus with a large army from Phocis into Boeotia to force the Thebans back into separate towns. Outnumbered and doubting their allies, the Theban generals were argued into battle on the plain at Leuctra by Epaminondas.',
+      what: 'Epaminondas put the sacred band and the picked Boeotian hoplites fifty shields deep on the left, thinned the rest of his line, and sent his cavalry forward to screen the advance. The massed left punched through the Spartan right, killed Cleombrotus near his bodyguard, and rolled the army back; the allies, seeing the best men in Greece run, fled at once without real fighting. Thessalian cavalry, arriving too late, covered the retreat.',
+      consequence: 'The defeat broke the Spartan hegemony that had stood since 404 BC, and Sparta never again fielded a full citizen hoplite army in the open field. Epaminondas invaded the Peloponnese, freed Messenia, and founded Megalopolis; Theban power lasted until Mantinea. The deep column was studied for centuries, and the Macedonian court, where a young prince had once been a hostage, took notes.',
+    },
+    university: {
+      cause: 'The autonomy clause of the King’s Peace, dictated by Persia in 386, had dismantled the Boeotian federation in the name of free cities, and Sparta enforced it through garrisons and factional partisans. By 375 Thebes had rebuilt the league under Boeotarchs elected from four districts, and in 371 the Theban envoy claimed to sign the renewed peace for all Boeotia; Agesilaus refused, and Cleombrotus marched some eleven thousand hoplites and cavalry from Phocis through Thisbe, camping in Thespian territory at Leuctra before the Thebans could concentrate. Epaminondas persuaded a divided board to give battle on the plain rather than let the invaders ravage it.',
+      what: 'Xenophon reports no elaborate stratagem; Diodorus and Pausanias transmit an oblique order: the picked left, including the sacred band of three hundred, formed fifty deep, the centre and right deliberately refused, and the cavalry engaged first, driving the enemy horse back under their own infantry. The depth overwhelmed the Spartan right in the open; Cleombrotus died over his men, and as the Lacedaemonian line gave way, Sparta’s allies bolted for the camp without striking a serious blow. A later tradition of hollowed wings is dismissed by modern critics, but depth on the left and a refused right explain the result well enough.',
+      consequence: 'Leuctra, fixed to 6 July 371 by the calendars and the tradition of the day’s news reaching Sparta at the Gymnopaediae, is treated as a watershed: roughly four hundred of seven hundred Spartans fell, and so did the myth of hoplite invincibility. Theban hegemony followed, made durable by the liberation of Messenia in 369 and the fortification of Megalopolis in 368, which permanently cost Sparta its helot economy; the system collapsed with Epaminondas at Mantinea in 362, leaving Greece open to Macedon, whose king had been a hostage at Thebes during these very years.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Leuctra', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Leuctra', publisher: 'Britannica' },
+  ],
+};
+
 export const cyrusIi: EraFigure = {
   id: 'cyrus_ii',
   name: 'Cyrus',
@@ -488,6 +556,8 @@ const gaugamela331Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
+  mycale479,
+  leuctra371,
   babylon539,
   marathon490,
   thermopylae480,
@@ -523,7 +593,35 @@ export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
   dariusIii,
 ];
 
+const mycale479Place: EraLine = {
+  id: 'mycale_479_place',
+  name: 'Mycale',
+  from: '-479-08',
+  to: '-479-08',
+  domain: 'land',
+  mover: 'Greece',
+  summary:
+    'In August 479 BCE a Greek expedition landed under Mount Mycale opposite Samos and stormed the beached Persian camp.',
+  waypoints: [{ name: 'Mycale', lat: 37.6909, lng: 27.1574 }],
+  sources: mycale479.sources,
+};
+
+const leuctra371Place: EraLine = {
+  id: 'leuctra_371_place',
+  name: 'Leuctra',
+  from: '-371-07-06',
+  to: '-371-07-06',
+  domain: 'land',
+  mover: 'Thebes',
+  summary:
+    'On 6 July 371 BCE the Theban army under Epaminondas broke the Spartan army in the plain of Leuctra in Boeotia.',
+  waypoints: [{ name: 'Leuctra', lat: 38.2646812, lng: 23.1743237 }],
+  sources: leuctra371.sources,
+};
+
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
+  mycale479Place,
+  leuctra371Place,
   babylon539Place,
   eretriaMarathon490,
   thermopylae480Place,
@@ -534,6 +632,8 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
+  { lineId: 'mycale_479_place', eventId: 'mycale_479', at: 0 },
+  { lineId: 'leuctra_371_place', eventId: 'leuctra_371', at: 0 },
   { lineId: 'babylon_539_place', eventId: 'babylon_539', at: 0 },
   { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 1 },
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 0 },
