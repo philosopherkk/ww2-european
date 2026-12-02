@@ -207,6 +207,40 @@ export const gaugamela331: EraEvent = {
   ],
 };
 
+export const chaeronea338: EraEvent = {
+  id: 'chaeronea_338',
+  date: '-338-08',
+  precision: 'month',
+  title: 'Battle of Chaeronea',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Macedon', 'Athens', 'Thebes'],
+  figures: ['alexander_iii'],
+  note: 'One account says Philip reached Phocis in November 339 BCE but that the battle did not come until August 338. The other dates the fighting to August 338 and gives no day. The month and year used here are August 338 BCE.',
+  mapNote: 'Chaeronea is the Boeotian town on the road from Thermopylae to Thebes where the allied Greek army barred Philip II’s way in 338 BCE.',
+  levels: {
+    primary: {
+      cause: 'Philip II brought his army down into central Greece in 338 BCE, and the cities of Athens and Thebes joined forces to stop him on the road that ran through Boeotia.',
+      what: 'In August 338 BCE the Macedonians attacked the allied army near the town of Chaeronea, forced a gap in one wing, and destroyed the picked Theban band that held it.',
+      consequence: 'The two cities had no army left to fight, and Philip settled the peace of Greece at Corinth, where their leaders swore to follow him against Persia.',
+    },
+    secondary: {
+      cause: 'Athens and Thebes had accepted peace with Macedon after the Third Sacred War, but Philip led his army into Phocis in 339 and rebuilt Elatea as a base. The Athenians meant to hold the pass of Thermopylae and keep him out of central Greece; denied that road, they allied with Thebes instead. The allied army then blocked the road near Chaeronea, and for months neither side could drive the other off its ground.',
+      what: 'The fighting turned on a slow giving way by the Macedonian right. The Athenians on the allied left pressed after it and lost touch with the Thebans beside them, and Alexander, leading the Macedonian left, drove his men through the opening into the Sacred Band of Thebes. Over a thousand Athenians were killed and about two thousand taken, and the Boeotian contingent broke as it fell back.',
+      consequence: 'Philip buried the dead, raised a trophy, and marched south, leaving garrisons at Corinth and Thebes and displaying his arms as far as Sparta. He bound the cities into a common peace and the Corinthian League, whose members were to supply regiments for the invasion of Persia. He died before leading it, and the army and the plan passed to his son.',
+    },
+    university: {
+      cause: 'The campaign of 339 to 338 BCE grew out of the settlement that closed the Third Sacred War, when Philip’s arbitration over the Delphic amphictyony gave Macedon a standing voice in central Greece. His army entered Phocis in November 339 and repopulated Elatea, turning a devastated district into a base and a body of allies, while Athens, refused access to Thermopylae by its Phocian partners, kept to the peace named after Philocrates until Demosthenes urged an alliance with Thebes. Accounts of the following year are thin and late: Diodorus survives through epitomes, and the speeches of Demosthenes mention a winter action and a battle by a river for which no other narrative remains.',
+      what: 'Two narrations of the battle cannot be reconciled as they stand. Polyaenus tells of a feigned withdrawal on the Macedonian right pursued recklessly by the Athenian general Stratocles, while Diodorus describes a dawn deployment that placed Alexander on one wing beside seasoned commanders. Harmonised readings have the Macedonian right give ground gradually, the Athenians advance until contact with the Theban right is lost, and Alexander exploit the gap against the Sacred Band, whose dead were buried in one grave marked by a lion statue that Pausanias still saw. Transmitted losses diverge, with one account of a thousand Athenian dead and two thousand prisoners set against the near-annihilation of the Theban picked band.',
+      consequence: 'The field is better read as the end of armed neutrality in central Greece than as the end of Greek political life, since the Sacred War had already redistributed influence over the sanctuaries. Philip’s settlement garrisoned Corinth and Thebes, tied the cities to a common peace, and raised a League army for the Persian war, the instrument Alexander carried into Asia in 334. Judgements of the outcome differ: the Athenian orator Lycurgus called the field the burial of Greek freedom, one modern historian judged it decisive because no army remained to bar Philip, and another has argued that the battle’s weight has been overestimated against the damage done a generation earlier. Absolute troop strengths are omitted here because the figures passed down through the epitomes diverge too widely to be reported as agreed.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Chaeronea_(338_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/chaeronea-338-bce/', publisher: 'Livius' },
+  ],
+};
+
 export const cyrusIi: EraFigure = {
   id: 'cyrus_ii',
   name: 'Cyrus',
@@ -460,7 +494,20 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   salamis480,
   plataea479,
   gaugamela331,
+  chaeronea338,
 ];
+
+const chaeronea338Place: EraLine = {
+  id: 'chaeronea_338_place',
+  name: 'Chaeronea',
+  from: '-338-08',
+  to: '-338-08',
+  domain: 'land',
+  mover: 'Macedon',
+  summary: 'In August 338 BCE Philip II of Macedon broke the army of Athens and Thebes near Chaeronea, on the road that ran from Thermopylae to Thebes.',
+  waypoints: [{ name: 'Chaeronea', lat: 38.5298573, lng: 22.8508080 }],
+  sources: chaeronea338.sources,
+};
 
 export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
   cyrusIi,
@@ -483,6 +530,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   salamis480Place,
   plataea479Place,
   gaugamela331Place,
+  chaeronea338Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -492,4 +540,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'salamis_480_place', eventId: 'salamis_480', at: 0 },
   { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 0 },
   { lineId: 'gaugamela_331_place', eventId: 'gaugamela_331', at: 0 },
+  { lineId: 'chaeronea_338_place', eventId: 'chaeronea_338', at: 0 },
 ];
