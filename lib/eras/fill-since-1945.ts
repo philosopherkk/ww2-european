@@ -1392,20 +1392,6 @@ const placed = [
     afghanistan1979.sources
   ),
   placePoint(
-    'incheon_1950_place',
-    'Incheon',
-    'inchon_1950',
-    '1950-09-15',
-    'United States',
-    'On 15 September 1950 forces landed at Inchon, also called Incheon.',
-    37.456,
-    126.7052,
-    [
-      { url: 'https://www.history.com/this-day-in-history/september-15/u-s-forces-land-at-inchon', publisher: 'History.com' },
-      { url: 'https://en.wikipedia.org/wiki/Battle_of_Inchon', publisher: 'Wikipedia' },
-    ]
-  ),
-  placePoint(
     'jerusalem_1967_place',
     'Jerusalem',
     'six_day_war_1967',
@@ -1463,13 +1449,35 @@ const falklands1982MarchLinks: EraLink[] = [
   { lineId: 'falklands_1982_march', eventId: 'falklands_1982', at: 1 },
 ];
 
+const inchonSeoul1950March: EraLine = {
+  id: 'inchon_seoul_1950_march',
+  name: 'Inchon to Seoul',
+  from: '1950-09-15',
+  to: '1950-09',
+  domain: 'land',
+  mover: 'United Nations Command',
+  summary:
+    'The marines landed at Inchon, also called Incheon, on 15 September 1950, and the United Nations force then pushed inland to retake Seoul.',
+  waypoints: [
+    { name: 'Inchon', lat: 37.456, lng: 126.7052 },
+    { name: 'Seoul', lat: 37.5666791, lng: 126.9782914 },
+  ],
+  sources: inchon1950.sources,
+};
+
+const inchonSeoul1950MarchLinks: EraLink[] = [
+  { lineId: 'inchon_seoul_1950_march', eventId: 'inchon_1950', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
+  inchonSeoul1950March,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
   ...falklands1982MarchLinks,
+  ...inchonSeoul1950MarchLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
