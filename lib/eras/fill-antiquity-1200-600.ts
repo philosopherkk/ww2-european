@@ -553,8 +553,12 @@ const thebes663Place: EraLine = {
   to: '-663',
   domain: 'land',
   mover: 'Assyria',
-  summary: 'In 663 BCE Ashurbanipal’s Assyrians sacked Thebes, whose ruins lie in modern Luxor.',
-  waypoints: [{ name: 'Thebes', lat: 25.702096, lng: 32.647186 }],
+  summary:
+    'In 663 BCE Ashurbanipal’s Assyrians took Memphis, then marched south and sacked Thebes, whose ruins lie in modern Luxor.',
+  waypoints: [
+    { name: 'Memphis', lat: 29.8544582, lng: 31.2615188 },
+    { name: 'Thebes', lat: 25.702096, lng: 32.647186 },
+  ],
   sources: thebes663.sources,
 };
 
@@ -690,7 +694,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'lachish_701_place', eventId: 'lachish_701', at: 0 },
   { lineId: 'lachish_jerusalem_701', eventId: 'lachish_701', at: 0 },
   { lineId: 'lachish_jerusalem_701', eventId: 'jerusalem_701', at: 1 },
-  { lineId: 'thebes_663_place', eventId: 'thebes_663', at: 0 },
+  { lineId: 'thebes_663_place', eventId: 'thebes_663', at: 1 },
   { lineId: 'ashur_614_place', eventId: 'ashur_614', at: 0 },
   { lineId: 'nineveh_612_place', eventId: 'nineveh_612', at: 0 },
   { lineId: 'ashur_nineveh_612', eventId: 'ashur_614', at: 0 },
