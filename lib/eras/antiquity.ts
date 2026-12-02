@@ -91,6 +91,24 @@ import {
   ANTIQUITY_300_1_LINES,
   ANTIQUITY_300_1_LINKS,
 } from '@/lib/eras/fill-antiquity-300-1';
+import {
+  ALEXANDERS_WORLD_EVENTS,
+  ALEXANDERS_WORLD_FIGURES,
+  ALEXANDERS_WORLD_LINES,
+  ALEXANDERS_WORLD_LINKS,
+} from '@/lib/eras/fill-alexanders-world';
+import {
+  ROMES_RISE_EVENTS,
+  ROMES_RISE_FIGURES,
+  ROMES_RISE_LINES,
+  ROMES_RISE_LINKS,
+} from '@/lib/eras/fill-romes-rise';
+import {
+  ROMAN_EMPIRE_EVENTS,
+  ROMAN_EMPIRE_FIGURES,
+  ROMAN_EMPIRE_LINES,
+  ROMAN_EMPIRE_LINKS,
+} from '@/lib/eras/fill-roman-empire';
 import { ANTIQUITY_FIGURES } from '@/lib/eras/people';
 import { aetius, attila, catalaunianPlains451, jerusalem70, titus } from '@/lib/eras/sourced-batch-2';
 import type { EraEpisode, EraEvent } from '@/lib/eras/types';
@@ -273,6 +291,33 @@ export const ANTIQUITY = {
       lines: ANTIQUITY_300_1_LINES,
       figures: ANTIQUITY_300_1_FIGURES,
       links: ANTIQUITY_300_1_LINKS,
+    },
+    {
+      id: 'alexanders-world-fill',
+      title: "Alexander’s world — chapter fill",
+      monthLabel: '334 BCE – 201 BCE',
+      events: ALEXANDERS_WORLD_EVENTS,
+      lines: ALEXANDERS_WORLD_LINES,
+      figures: ALEXANDERS_WORLD_FIGURES,
+      links: ALEXANDERS_WORLD_LINKS,
+    },
+    {
+      id: 'romes-rise-fill',
+      title: "Rome’s rise — chapter fill",
+      monthLabel: '218 BCE – 31 BCE',
+      events: ROMES_RISE_EVENTS,
+      lines: ROMES_RISE_LINES,
+      figures: ROMES_RISE_FIGURES,
+      links: ROMES_RISE_LINKS,
+    },
+    {
+      id: 'roman-empire-fill',
+      title: 'The Roman Empire — chapter fill',
+      monthLabel: '31 BCE – 476',
+      events: ROMAN_EMPIRE_EVENTS,
+      lines: ROMAN_EMPIRE_LINES,
+      figures: ROMAN_EMPIRE_FIGURES,
+      links: ROMAN_EMPIRE_LINKS,
     },
   ] as EraEpisode[],
 };

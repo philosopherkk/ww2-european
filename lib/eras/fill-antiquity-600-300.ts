@@ -401,6 +401,18 @@ const marathon490Place: EraLine = {
   sources: marathon490.sources,
 };
 
+const thermopylae480Place: EraLine = {
+  id: 'thermopylae_480_place',
+  name: 'Thermopylae',
+  from: '-480',
+  to: '-480',
+  domain: 'land',
+  mover: 'Persia',
+  summary: 'In 480 BCE a Persian army broke the Greek stand at the pass of Thermopylae, and Leonidas was killed.',
+  waypoints: [{ name: 'Thermopylae', lat: 38.7956235, lng: 22.5100841 }],
+  sources: thermopylae480.sources,
+};
+
 const salamis480Place: EraLine = {
   id: 'salamis_480_place',
   name: 'Salamis',
@@ -463,6 +475,7 @@ export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
   babylon539Place,
   marathon490Place,
+  thermopylae480Place,
   salamis480Place,
   plataea479Place,
   gaugamela331Place,
@@ -471,6 +484,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'babylon_539_place', eventId: 'babylon_539', at: 0 },
   { lineId: 'marathon_490_place', eventId: 'marathon_490', at: 0 },
+  { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 0 },
   { lineId: 'salamis_480_place', eventId: 'salamis_480', at: 0 },
   { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 0 },
   { lineId: 'gaugamela_331_place', eventId: 'gaugamela_331', at: 0 },

@@ -245,6 +245,177 @@ export const muwatalliIi: EraFigure = {
   ],
 };
 
+export const thutmoseMitanni: EraEvent = {
+  id: 'thutmose_mitanni',
+  date: '-1479',
+  precision: 'year',
+  title: 'Crossing the Euphrates',
+  kind: 'invasion',
+  fronts: ['anatolia_and_levant', 'asia'],
+  countries: ['Egypt', 'Mitanni'],
+  figures: ['thutmose_iii'],
+  note: 'One account places the eighth campaign in year 33 of the reign and spells the surprise crossing with boats hauled from Byblos. The other describes oxcarts for the crossing and counts prisoners taken on the eastern bank, but gives no regnal year. Both set his reign from 1479 BCE. The year kept here is 1479 BCE, the opening year both print. The year of the crossing is not shared.',
+  mapNote: 'Carchemish lies on the Euphrates, where Thutmose III crossed to strike Mitanni.',
+  levels: {
+    primary: {
+      cause: 'Thutmose III, king of Egypt, turned on Mitanni after he had taken Syrian cities.',
+      what: 'He crossed the Euphrates and surprised the Mitannian king. The blow fell near Carchemish.',
+      consequence: 'Egypt had reached Mitanni by the river. The northern power was not yet destroyed, but it had been struck at home.',
+    },
+    secondary: {
+      cause: 'Thutmose III ruled Egypt after Syrian towns had fallen to his arms. One account puts his eighth campaign in year 33 of the reign, with Mitanni as the target beyond the Euphrates. The other says he made his most audacious move against the kingdom of Mitanni after Mitanni had grown stronger again. Year 33 is told in only one account, so no year of the crossing is stated. The cause they share is the decision to attack Mitanni across the Euphrates.',
+      what: 'The army crossed the Euphrates and caught the Mitannian king unprepared. One account has boats carried overland from Byblos past Aleppo and Carchemish. The other describes carts for the crossing and a fight that left the king in precipitate flight and his harem and soldiers taken. The river, the surprise, and the flight are the shared course. The exact length of the haul by land is not in both.',
+      consequence: 'Mitanni survived the raid but had been humiliated. One account adds that Thutmose went freely among its cities after the crossing. The other says the Mitannian king later raised a large army and that the Egyptians may have fought to a stalemate near Aleppo. Those later rounds are left aside. What both leave standing is an Egyptian crossing of the Euphrates and a surprise blow against Mitanni.',
+    },
+    university: {
+      cause: 'Thutmose III opened a campaign aimed at Mitanni once Syria lay under Egyptian pressure. A royal biography names year 33 and treats Mitanni, a Hurrian kingdom with an Indo-Aryan elite, as the obvious target once Syrian cities had fallen, with the Euphrates still to be crossed. A life of the king calls the strike his most audacious move and says Mitanni had revived since Thutmose I had once surprised its army. The year of the crossing is not shared, because only the biography prints a regnal year. The cause in common is the march on Mitanni and the decision to cross the great river.',
+      what: 'The Egyptians crossed the Euphrates and fell on Mitanni before its king could ready a defence. The biography says boats built at Byblos were hauled overland and that the Mitannian king was taken entirely by surprise after the crossing. The royal life has oxcarts carry the craft to the river and records precipitate flight, the capture of women of the court, and hundreds of soldiers taken on the eastern bank. Details of the haul and of the prisoners differ in fullness, yet both name the river, the surprise, and a Mitannian king who did not hold the field. The action they describe together is the Euphrates crossing and the raid into Mitanni.',
+      consequence: 'The raid did not end Mitanni, but it showed that Egypt could strike north of the river. The biography follows Thutmose freely through Mitannian cities after the crossing. The royal life moves on to a later stand near Aleppo in the king’s thirty-fifth year, which only that life dates. Because that later year is not shared, it is not stated. What remains is a proven crossing at the Euphrates and a surprise attack on the Mitannian king, without a shared calendar year for the day.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Thutmose_III', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Thutmose-III', publisher: 'Britannica' },
+  ],
+};
+
+export const kadeshTreaty1258: EraEvent = {
+  id: 'kadesh_treaty_1258',
+  date: '-1258',
+  precision: 'year',
+  title: 'Treaty of Kadesh',
+  kind: 'treaty',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Egypt', 'Hittites'],
+  figures: ['ramesses_ii', 'hattusili_iii'],
+  note: 'Both accounts date the treaty to 1258 BCE. One places it in the twenty-first year of Ramesses II’s reign. The other calls it the Treaty of Kadesh and treats it as the earliest international peace treaty known. Informal peace before the formal pact is told in only one narrative.',
+  mapNote: 'Kadesh is the Syrian city whose stalemate in 1274 BCE led to this peace in 1258 BCE.',
+  levels: {
+    primary: {
+      cause: 'Ramesses II of Egypt and Hattusili III of the Hittites ended fifteen years of tension after the battle at Kadesh.',
+      what: 'They signed a peace treaty in 1258 BCE. Each king pledged not to attack the other’s country.',
+      consequence: 'The treaty closed the border wars that had followed Kadesh. Egypt and the Hittites kept peace with one another.',
+    },
+    secondary: {
+      cause: 'The battle at Kadesh in 1274 BCE had left Egypt and the Hittites without a clear victor. One account says Ramesses later made an informal peace while fighting on. The other follows Hattusili III, who took the Hittite throne after Muwatalli II and chose negotiation. The informal peace is told on one side only. The cause they share is the wish to stop the wars that continued after Kadesh.',
+      what: 'A formal treaty was signed in 1258 BCE. One account dates it to the twenty-first year of Ramesses II’s reign. The other calls it the Treaty of Kadesh of 1258 BCE and treats it as the earliest international peace treaty known. Both name Ramesses and Hattusili. The text pledged mutual non-aggression. The shared act is the treaty of 1258 BCE after years of hostility.',
+      consequence: 'Borderland fighting between Egypt and the Hittites ended for a generation. One account says the treaty was inscribed and calls it the earliest international peace treaty known to historians. The other says peaceful relations let both empires face other threats. Intermarriage between the courts is told in one account only and is left out. The result they share is a lasting peace in 1258 BCE between the two bronze powers.',
+    },
+    university: {
+      cause: 'After the stalemate at Kadesh in 1274 BCE, neither Egypt under Ramesses II nor the Hittites under a new king, Hattusili III, could safely press the war. A battle narrative speaks of an informal peace while Egyptian troops were still campaigning in Syria, and of a later formal pact with Hattusili. A history of the age treats Hattusili’s accession after Muwatalli as the turning point toward negotiation. The informal peace is not named in both. The cause they share is the decision to end the hostilities that had followed Kadesh.',
+      what: 'The kings fixed their quarrel in writing in 1258 BCE. The battle narrative dates the document to the twenty-first year of Ramesses II’s reign and says it concluded borderland conflicts. The longer history of Kadesh calls the agreement the Treaty of Kadesh of 1258 BCE and awards it pride of place as the world’s first peace treaty, quoting the mutual promise of Ramesses and Hattusili not to attack one another’s lands. Bronze spellings of the Hittite king differ, yet both name him beside Ramesses. The deed they record together is that treaty in 1258 BCE.',
+      consequence: 'Egypt and the Hittite Empire kept peace with one another for decades. The battle narrative treats the clay and silver versions as an early international agreement. The history of Kadesh says the two powers then faced other enemies, including peoples north of the Hittite homeland. Royal marriages sealed in the treaty are described on one page only, so they are not stated as common fact. What both leave standing is the end of Egyptian–Hittite war in 1258 BCE through a written peace after Kadesh.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kadesh', publisher: 'Wikipedia' },
+    { url: 'https://www.worldhistory.org/article/78/the-battle-of-kadesh--the-first-peace-treaty/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+export const suppiluliumaWashukanni: EraEvent = {
+  id: 'suppiluliuma_washukanni',
+  date: '-1344',
+  precision: 'year',
+  title: 'Sack of Washukanni',
+  kind: 'invasion',
+  fronts: ['anatolia_and_levant', 'asia'],
+  countries: ['Hittites', 'Mitanni'],
+  figures: ['suppiluliuma_i', 'tushratta'],
+  note: 'Both accounts name the sack of Washukanni, spelled Waššukanni on one page and Washukanni on the other, and say Tušratta fled. One places Suppiluliuma’s accession about 1350 BCE; the other about 1344 BCE. Neither prints one shared year for the sack. The year kept here is 1344 BCE, the accession date one account prints. The day of the sack is not shared.',
+  mapNote: 'Washukanni was the Mitanni capital Suppiluliuma I sacked, though its mound is not fixed on the modern map.',
+  levels: {
+    primary: {
+      cause: 'Suppiluliuma I, king of the Hittites, made war on Mitanni in Syria and Mesopotamia.',
+      what: 'He captured and plundered Washukanni, the Mitanni capital. Tušratta fled rather than hold the city.',
+      consequence: 'Mitanni’s capital fell to the Hittites. The kingdom no longer stood as the power it had been.',
+    },
+    secondary: {
+      cause: 'Mitanni had been a rival to the Hittites in northern Syria. One account says Suppiluliuma prepared for years, then opened the Great Syrian War. The other places his reign at about 1344 BCE and treats him as the king who broke Mitanni’s strength. Reign dates differ slightly between the pages, so no opening year is stated in the account of the cause. The cause they share is Hittite war on Mitanni.',
+      what: 'Washukanni was taken and plundered. One account spells the city Waššukanni and says Tušratta fled. The other says Suppiluliumas I sacked the Mitanni capital Washukanni and installed a new king in the ruins. The installed prince is named in only one account. Both describe the fall of the capital and the flight of Tušratta. No shared year for the sack is printed, so the day is not dated.',
+      consequence: 'Mitanni passed under Hittite control. One account follows with a treaty installing Šattiwaza. The other moves on to later wars in the region. The treaty details are not in both. What remains is a sacked capital, a fugitive Mitannian king, and Hittite mastery of what had been Mitanni’s heart.',
+    },
+    university: {
+      cause: 'The Hittite king Suppiluliuma I, whose accession one narrative places about 1350 BCE and another about 1344 BCE, chose to break Mitanni’s hold on Syria and northern Mesopotamia. A biography of the Hittites says he dominated the Middle East in the fourteenth century and opens his Syrian wars with the sack of Washukanni. A king-list article on Suppiluliuma has him capture and plunder the Mitannian capital after lengthy preparation. Because the accession years do not match, no opening year is adopted in the cause. The cause they share is deliberate Hittite war on Mitanni.',
+      what: 'The Mitanni capital fell. One page says he captured and plundered Waššukanni and that Tušratta fled to rally elsewhere. The other says King Suppiluliumas I sacked Washukanni and installed Artatama II in what remained of the kingdom. The second king’s name and the exact installation are one-sided. Spelling shifts between Waššukanni and Washukanni, yet both mean the same capital. No shared calendar year for the sack appears, so no year is stated for the fighting. The action they agree on is the Hittite sack of that capital and the flight of Tušratta.',
+      consequence: 'Mitanni ceased to be an independent great power. One account preserves a treaty between Suppiluliuma and a Hittite client king in the defeated land. The other sketches a Hittite empire at its peak under Suppiluliuma and his son, with Mitanni reduced. Those sequel treaties are not repeated in the same words. What both leave standing is a plundered Washukanni, a king in flight, and Hittite supremacy over Mitanni’s old domain, without a shared date for the day.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Suppiluliuma_I', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/hittite/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+export const hattusiliIii: EraFigure = {
+  id: 'hattusili_iii',
+  name: 'Hattusili III',
+  role: 'King of the Hittites',
+  country: 'Hittites',
+  allegiance: 'Hittites',
+  note: 'Both accounts pair him with Ramesses II at the Treaty of Kadesh in 1258 BCE. One says he succeeded Muwatalli II. The other treats his reign as the moment peace replaced further battle.',
+  bio: {
+    primary: 'Hattusili III was king of the Hittites. In 1258 BCE he signed a peace treaty with Ramesses II of Egypt after the wars that followed Kadesh.',
+    secondary: 'Hattusili III ruled the Hittites and ended years of hostility with Egypt by signing the Treaty of Kadesh in 1258 BCE. One account says he took the throne after Muwatalli II. The other follows him as the king who chose peace over further battle. The life they share is that king and the treaty with Ramesses in 1258 BCE.',
+    university: 'Hattusili III was the Hittite king who made peace with Ramesses II in 1258 BCE. A battle narrative names him as the new ruler who signed the formal treaty some fifteen years after the fight at Kadesh, in Ramesses’s twenty-first regnal year. A history of Kadesh treats his reign as the moment Egypt and the Hittites chose negotiation and calls the agreement the world’s first known peace treaty. Spellings of his name differ between Hittite and Egyptian copies, yet both accounts pair him with Ramesses at that date. The life is his kingship, the end of Egyptian–Hittite war, and the treaty of 1258 BCE.',
+  },
+  sources: kadeshTreaty1258.sources,
+};
+
+export const suppiluliumaI: EraFigure = {
+  id: 'suppiluliuma_i',
+  name: 'Suppiluliuma I',
+  role: 'King of the Hittites',
+  country: 'Hittites',
+  allegiance: 'Hittites',
+  note: 'One writes Suppiluliuma and places his accession about 1350 BCE. The other writes Suppiluliumas and about 1344 BCE. Both name the sack of Washukanni and Tušratta’s flight.',
+  bio: {
+    primary: 'Suppiluliuma I was king of the Hittites. He captured and plundered Washukanni, the capital of Mitanni, and Tušratta fled.',
+    secondary: 'Suppiluliuma I, spelled Suppiluliumas in one account, ruled the Hittites and made war on Mitanni. Both say he sacked Washukanni, the Mitanni capital, and that Tušratta fled. One adds a treaty with a client king afterward. The other opens a peak of Hittite power with that sack. The life they share is the king, the fallen capital, and the fugitive Mitannian ruler.',
+    university: 'Suppiluliuma I is the Hittite king both narratives credit with the capture and plunder of Mitanni’s capital, called Waššukanni on one page and Washukanni on the other. A biography of the Hittites places his accession about 1344 BCE and treats the sack as the act that broke Mitanni’s independence. A king-list article on Suppiluliuma describes lengthy preparation, the Great Syrian War, and Tušratta’s flight when the city fell. Accession years and the name of the puppet king differ, so they are left in the note. The life is his war on Mitanni, the sack of Washukanni, and Tušratta’s flight, without a shared year for the day.',
+  },
+  sources: suppiluliumaWashukanni.sources,
+};
+
+export const tushratta: EraFigure = {
+  id: 'tushratta',
+  name: 'Tušratta',
+  role: 'King of Mitanni',
+  country: 'Mitanni',
+  allegiance: 'Mitanni',
+  note: 'Both accounts name him king of Mitanni when Suppiluliuma took Washukanni and say he fled. A shared year for the sack is not printed.',
+  bio: {
+    primary: 'Tušratta was king of Mitanni. When Suppiluliuma I sacked Washukanni, he fled rather than hold the capital.',
+    secondary: 'Tušratta ruled Mitanni when the Hittites captured Washukanni. Both accounts say he fled when the city was plundered. One adds that he sought to rally elsewhere. The other mentions a puppet king installed by the Hittites without naming Tušratta’s fate beyond the flight. The life they share is the king who lost his capital and left the field.',
+    university: 'Tušratta was the Mitannian king whom Suppiluliuma I drove from Washukanni when the Hittites captured and plundered the capital. One narrative spells the city Waššukanni and says he fled to rally support. Another says Suppiluliumas I sacked Washukanni and replaced Mitanni’s house with a client ruler. The client’s name is one-sided, and no calendar year for the sack is shared, so the day is not fixed. What both pages give him is kingship at the fall of Washukanni and flight when the Hittites took the city.',
+  },
+  sources: suppiluliumaWashukanni.sources,
+};
+
+const thutmoseMitanniPlace: EraLine = {
+  id: 'thutmose_mitanni_place',
+  name: 'Carchemish',
+  from: '-1479',
+  to: '-1479',
+  domain: 'land',
+  mover: 'Egypt',
+  summary: 'Thutmose III crossed the Euphrates near Carchemish and surprised the king of Mitanni.',
+  waypoints: [{ name: 'Carchemish', lat: 36.8294712, lng: 38.0153987 }],
+  sources: thutmoseMitanni.sources,
+};
+
+const kadeshTreaty1258Place: EraLine = {
+  id: 'kadesh_treaty_1258_place',
+  name: 'Kadesh',
+  from: '-1258',
+  to: '-1258',
+  domain: 'land',
+  mover: 'Egypt',
+  summary: 'In 1258 BCE Ramesses II and Hattusili III signed the Treaty of Kadesh, ending years of Egyptian–Hittite war.',
+  waypoints: [{ name: 'Kadesh', lat: 34.5574662, lng: 36.5195675 }],
+  sources: kadeshTreaty1258.sources,
+};
+
 const hammurabiLarsaPlace: EraLine = {
   id: 'hammurabi_larsa_place',
   name: 'Larsa',
@@ -299,30 +470,40 @@ const kadesh1274Place: EraLine = {
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
+  thutmoseMitanni,
+  suppiluliumaWashukanni,
   mursiliBabylon,
   kadesh1274,
+  kadeshTreaty1258,
 ];
 
 export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
   hammurabi,
   rimSin,
   zimriLim,
+  suppiluliumaI,
+  tushratta,
   mursiliI,
   ramessesIi,
   muwatalliIi,
+  hattusiliIii,
 ];
 
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   hammurabiLarsaPlace,
   hammurabiMariPlace,
+  thutmoseMitanniPlace,
   mursiliBabylonMarch,
   kadesh1274Place,
+  kadeshTreaty1258Place,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'hammurabi_larsa_place', eventId: 'hammurabi_larsa', at: 0 },
   { lineId: 'hammurabi_mari_place', eventId: 'hammurabi_mari', at: 0 },
+  { lineId: 'thutmose_mitanni_place', eventId: 'thutmose_mitanni', at: 0 },
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 0 },
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 1 },
   { lineId: 'kadesh_1274_place', eventId: 'kadesh_1274', at: 0 },
+  { lineId: 'kadesh_treaty_1258_place', eventId: 'kadesh_treaty_1258', at: 0 },
 ];

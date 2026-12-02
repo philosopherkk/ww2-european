@@ -405,6 +405,135 @@ export const nechoIi: EraFigure = {
   sources: carchemish605.sources,
 };
 
+export const jerusalem587: EraEvent = {
+  id: 'jerusalem_587',
+  date: '-587',
+  precision: 'year',
+  title: 'Fall of Jerusalem to Babylon',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Babylonia', 'Judah'],
+  figures: ['nebuchadnezzar_ii', 'zedekiah'],
+  note: 'One account dates the fall to the summer of 587 BCE and also discusses 586 BCE. The other prints 587/586 for the capture. That rival year stays here. Zedekiah’s capture and punishment are told at length in only one account, so they are not stated as common fact.',
+  mapNote: 'Jerusalem was Judah’s capital when Nebuchadnezzar took and destroyed it in 587 BCE.',
+  levels: {
+    primary: {
+      cause: 'Zedekiah, king of Judah, rebelled against Babylon, and Nebuchadnezzar marched to punish that rising.',
+      what: 'In 587 BCE Nebuchadnezzar besieged Jerusalem. The city was taken and its temple was destroyed.',
+      consequence: 'Judah’s capital fell and many of its people were carried away to Babylon.',
+    },
+    secondary: {
+      cause: 'After an earlier siege in 597 BCE, Nebuchadnezzar had put Zedekiah on the throne in Jerusalem as a vassal king. One account says Zedekiah then stopped paying tribute and allied with Egypt. The other says the siege of Jerusalem ended in its capture in 587/586. The cause they share is rebellion and a return of the Babylonian army.',
+      what: 'Jerusalem was besieged and captured. One account says the city fell in the summer of 587 BCE and that the Babylonians destroyed Jerusalem and razed Solomon’s Temple. The other says Nebuchadnezzar destroyed the Temple of Jerusalem and began the Babylonian captivity. The year is also written 586 in some reckonings, so that rival year stays in the note only.',
+      consequence: 'Judah lost its capital. One account says the kingdom was dissolved and prominent citizens were deported. The other links the capture to the captivity of the Jewish population. What they share is Babylonian rule from that fall and the ruin of the temple.',
+    },
+    university: {
+      cause: 'The second war for Jerusalem followed Zedekiah’s kingship after the deportation of 597 BCE. A siege narrative names Zedekiah among the commanders, says he revolted by ceasing tribute, and dates Nebuchadnezzar’s return to Judah. A royal life says the siege of Jerusalem ended in its capture in 587/586. Egypt’s part in encouraging the revolt is fuller in the siege narrative than in the life, and is not required here. The cause both describe is Nebuchadnezzar’s assault on the capital once Judah had broken away.',
+      what: 'The city was invested and taken. The siege narrative places the fall in the summer of 587 BCE and records the systematic destruction of Jerusalem and Solomon’s Temple. The life of Nebuchadnezzar says he destroyed the Temple of Jerusalem and initiated the Babylonian captivity. Scholars still dispute 586 against 587 for the final month; that debate is left in the note. No single exile total is printed alike, so none is copied. The action common to both is capture, ruin of the temple, and deportation.',
+      consequence: 'Judah ceased to stand as an independent kingdom at its old capital. The siege narrative says the state was dissolved and exiles were sent to Babylonia. The royal life treats the captivity as the long result of the same capture. Zedekiah’s fate is told at length in only one account, so it is not repeated as shared fact. The political result they allow is Babylonian control of Jerusalem after 587 BCE and the start of the exile.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261005134210/https://www.britannica.com/biography/Nebuchadnezzar-II',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+export const lachish701: EraEvent = {
+  id: 'lachish_701',
+  date: '-701',
+  precision: 'year',
+  title: 'Siege of Lachish',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Assyria', 'Judah'],
+  figures: ['sennacherib'],
+  note: 'Both accounts date the siege to 701 BCE. One writes 701 BC. The other writes 701 BCE. Both place Sennacherib at the siege. One says Jerusalem was not captured in that same year.',
+  mapNote: 'Lachish was a Judahite town besieged and taken by Sennacherib’s Assyrians in 701 BCE.',
+  levels: {
+    primary: {
+      cause: 'In 701 BCE Judah and Philistine towns rebelled, and Sennacherib of Assyria marched west to crush them.',
+      what: 'Assyrian troops besieged and took the town of Lachish in Judah that year.',
+      consequence: 'Lachish fell to Assyria. Sennacherib went on to besiege Jerusalem without capturing it.',
+    },
+    secondary: {
+      cause: 'A rising in Judah drew Assyria back into the Levant. One account says the Neo-Assyrian Empire besieged and conquered the town of Lachish in 701 BC during Sennacherib’s campaign. The other says that in 701 BCE Sennacherib marched into the region after Ekron and Lachish in Canaan revolted. The cause they share is the revolt and the Assyrian march of 701.',
+      what: 'Lachish was taken by siege. One account calls it the empire’s siege and conquest of the town. The other says Sennacherib concentrated on reducing Lachish by siege, then took the city and slaughtered part of the population while deporting others. The shared course is the Assyrian capture of Lachish in 701 BCE.',
+      consequence: 'Judah lost a fortified town. One account says Sennacherib then sent envoys to Jerusalem while the siege at Lachish was still in hand. The other says he failed to take the capital Jerusalem in the same year. What they share is Assyrian success at Lachish and no capture of Jerusalem in 701.',
+    },
+    university: {
+      cause: 'The 701 BCE campaign belonged to Sennacherib’s answer to western revolts. A siege narrative dates the Neo-Assyrian siege and conquest of Lachish to 701 BC and ties it to his campaign in the Levant. A life of the king says Philistine Ekron and Lachish rebelled, that he marched in 701 BCE, and that he later sent envoys to Jerusalem while busy with the siege of Lachish. The order of towns is not identical in both, so no march is drawn. The cause they share is rebellion and Sennacherib’s return to Judah in 701.',
+      what: 'Assyrian forces stormed Lachish. The siege narrative states plainly that the empire besieged and conquered the town in 701 BC. The royal life says Lachish was taken, that the population was slaughtered or deported, and that reliefs record the siege. It also notes that Jerusalem does not appear among those reliefs as a captured city. Casualty totals are not printed alike, so none is given. The action both describe is the fall of Lachish in 701 BCE.',
+      consequence: 'With Lachish gone, Judah faced Assyria from a weaker frontier. The siege narrative places the event inside the wider Levant campaign of 701. The royal life pairs the sack with the later aborted siege of Jerusalem in the same year. No treaty terms for Lachish are shared, so none is added. The result they allow is Assyrian possession of Lachish in 701 and Jerusalem still uncaptured.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Lachish', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261011013348/https://www.worldhistory.org/sennacherib/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
+export const ashur614: EraEvent = {
+  id: 'ashur_614',
+  date: '-614',
+  precision: 'year',
+  title: 'Sack of Ashur',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Media', 'Assyria'],
+  figures: ['cyaxares'],
+  note: 'Both accounts date the sack to 614 BCE. One writes Ashur. The other writes Assur. Both make the Medes the force that took the city.',
+  mapNote: 'Ashur, equated with Qal’at Sherqat on the Tigris, was sacked by the Medes in 614 BCE.',
+  levels: {
+    primary: {
+      cause: 'In 614 BCE the Medes and Babylonians were at war with Assyria, and their armies moved against the old Assyrian heartland.',
+      what: 'Median forces took the city of Ashur in 614 BCE. The religious centre of Assyria was sacked.',
+      consequence: 'Ashur fell before Nineveh. Assyria lost a sacred capital city in that year.',
+    },
+    secondary: {
+      cause: 'The coalition against Assyria was pressing deeper into its homeland. One life of the Median king says that in 614 the Medes took Ashur. Another account of the Babylonian rise says that in 614 BC the Medes brutally sacked the city of Assur, the religious and ceremonial heart of Assyria. The spelling Ashur and Assur differs. The cause they share is the Median attack of 614.',
+      what: 'Ashur was captured and plundered. One account says the Medes took the city. The other says the Medes sacked Assur before the assault on Nineveh in 612 BC. No length of the fighting is printed by both, so none is given. The shared course is the Median sack of Ashur in 614.',
+      consequence: 'Assyria’s old capital on the Tigris was lost. One account goes on to the sack of Nineveh in 612. The other places the fall of Assur inside Nabopolassar’s war against Assyria. What they share is that Ashur was taken in 614 BCE, two years before Nineveh.',
+    },
+    university: {
+      cause: 'The Medo-Babylonian war had already reached Assyrian territory when the attack on Ashur came. A life of Cyaxares says he renewed the war with Assyria and that in 614 the Medes took Ashur. A life of Nabopolassar says that in 614 BC the Medes brutally sacked Assur, the religious and ceremonial heart of Assyria. The Babylonian army’s part at Ashur in that year is fuller in some narratives than in these two pages, and is not required. The cause both name is the Median sack of Assur in 614.',
+      what: 'The city on the Tigris was taken by the Medes. Cyaxares’s life records the capture in 614. Nabopolassar’s life calls the event a brutal sack of Assur before the 612 assault on Nineveh. A place article equates Assur with Qal’at Sherqat in modern Iraq, and a survey of Mesopotamian cities gives the same modern name; those lines support the map point only. No booty list is shared, so none is copied. The action both describe is the Median taking of Assur in 614 BCE.',
+      consequence: 'Ashur no longer stood as Assyria’s ceremonial centre once the Medes had sacked it. The Median life links that success to later operations, including the occupation of Nineveh in 612 BCE. The Babylonian life treats the sack of Assur as an early stage in the same war that ended with Nineveh’s fall. Neither page restores Assur as a living capital afterward. The political result they share is that Assur passed to the Medes in 614 BCE, two years before Nineveh was lost in 612.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://web.archive.org/web/20261028183030/https://www.britannica.com/biography/Cyaxares',
+      publisher: 'Britannica',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Nabopolassar', publisher: 'Wikipedia' },
+  ],
+};
+
+export const zedekiah: EraFigure = {
+  id: 'zedekiah',
+  name: 'Zedekiah',
+  role: 'King of Judah',
+  country: 'Judah',
+  allegiance: 'Judah',
+  note: 'One account makes him vassal king after the siege of 597 BCE and says he revolted against Nebuchadnezzar. The other records the second capture of Jerusalem in 587 or 586 without naming him as a commander.',
+  bio: {
+    primary: 'Zedekiah was king of Judah. After he rebelled, Nebuchadnezzar besieged Jerusalem in 587 BCE and captured the city.',
+    secondary: 'Zedekiah ruled Judah as a Babylonian vassal until he revolted. One account says Nebuchadnezzar installed him after the siege of 597 BCE and that he later ceased paying tribute. The other mentions a second capture in 587 or 586 without naming him as commander. The life they share is the Judahite king who lost Jerusalem to Nebuchadnezzar.',
+    university: 'Zedekiah is the king of Judah named when Nebuchadnezzar returned to the capital. A siege narrative lists him beside Nebuchadnezzar as a commander, says he was made vassal king after 597 BCE, and dates the fall of Jerusalem to the summer of 587 BCE. A life of Nebuchadnezzar records the capture in 587/586 and the deportation without giving Zedekiah’s personal fate. Details of his escape and punishment appear in only one of those accounts, so they stay out of the life. What both allow is his kingship in Judah and the Babylonian capture of Jerusalem in 587 BCE.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/nebuchadnezzar-ii/', publisher: 'Livius' },
+  ],
+};
+
 const jerusalem701Place: EraLine = {
   id: 'jerusalem_701_place',
   name: 'Jerusalem',
@@ -441,13 +570,52 @@ const nineveh612Place: EraLine = {
   sources: nineveh612.sources,
 };
 
+const jerusalem587Place: EraLine = {
+  id: 'jerusalem_587_place',
+  name: 'Jerusalem',
+  from: '-587',
+  to: '-587',
+  domain: 'land',
+  mover: 'Babylonia',
+  summary: 'In 587 BCE Nebuchadnezzar took Jerusalem and destroyed its temple.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: jerusalem587.sources,
+};
+
+const lachish701Place: EraLine = {
+  id: 'lachish_701_place',
+  name: 'Lachish',
+  from: '-701',
+  to: '-701',
+  domain: 'land',
+  mover: 'Assyria',
+  summary: 'In 701 BCE Sennacherib’s Assyrians besieged and took Lachish in Judah.',
+  waypoints: [{ name: 'Lachish', lat: 31.5655212, lng: 34.8491898 }],
+  sources: lachish701.sources,
+};
+
+const ashur614Place: EraLine = {
+  id: 'ashur_614_place',
+  name: 'Ashur',
+  from: '-614',
+  to: '-614',
+  domain: 'land',
+  mover: 'Media',
+  summary: 'In 614 BCE the Medes sacked Ashur, the Assyrian city at Qal’at Sherqat.',
+  waypoints: [{ name: 'Ashur', lat: 35.4548366, lng: 43.2607784 }],
+  sources: ashur614.sources,
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   qarqar853,
   samaria720,
   jerusalem701,
+  lachish701,
   thebes663,
+  ashur614,
   nineveh612,
   carchemish605,
+  jerusalem587,
 ];
 
 export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [
@@ -461,12 +629,23 @@ export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [
   nabopolassar,
   nebuchadnezzarIi,
   nechoIi,
+  zedekiah,
 ];
 
-export const ANTIQUITY_1200_600_LINES: EraLine[] = [jerusalem701Place, thebes663Place, nineveh612Place];
+export const ANTIQUITY_1200_600_LINES: EraLine[] = [
+  jerusalem701Place,
+  lachish701Place,
+  thebes663Place,
+  ashur614Place,
+  nineveh612Place,
+  jerusalem587Place,
+];
 
 export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'jerusalem_701_place', eventId: 'jerusalem_701', at: 0 },
+  { lineId: 'lachish_701_place', eventId: 'lachish_701', at: 0 },
   { lineId: 'thebes_663_place', eventId: 'thebes_663', at: 0 },
+  { lineId: 'ashur_614_place', eventId: 'ashur_614', at: 0 },
   { lineId: 'nineveh_612_place', eventId: 'nineveh_612', at: 0 },
+  { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
 ];

@@ -1,0 +1,221 @@
+import type { EraEvent, EraFigure, EraLine, EraLink } from '@/lib/eras/types';
+
+/** Chapter `roman-empire` (−31 to 476). Enrichment and marches land here. */
+
+export const watling_street_61: EraEvent = {
+  id: 'watling_street_61',
+  date: '0061',
+  precision: 'year',
+  title: 'Battle of Watling Street',
+  kind: 'battle',
+  fronts: ["british_isles"],
+  countries: ["Roman Empire", "Britain"],
+  figures: ["boudica", "gaius_suetonius_paulinus"],
+  note: "One account gives 60\u201361 for the revolt and does not fix the day of the final fight. The other sets Paulinus\u2019s meeting with the Britons near present-day Fenny Stratford on Watling Street. Both say he defeated Boudicca\u2019s force and regained the province. One adds heavy losses for the Britons. The other adds poison or shock as her death.",
+  mapNote: "Both accounts name Watling Street for Paulinus\u2019s defeat of Boudicca\u2019s rebellion in 60 or 61.",
+  levels: {
+    primary: {
+      cause: "In 60 or 61 Boudicca led a revolt in Britain after Roman abuse of the Iceni, and Gaius Suetonius Paulinus marched to meet her force.",
+      what: "Gaius Suetonius Paulinus defeated Boudicca\u2019s allies in a final battle on Watling Street despite inferior numbers.",
+      consequence: "The Roman governor kept Britain after the defeat of Boudicca\u2019s rebellion on Watling Street in 60 or 61.",
+    },
+    secondary: {
+      cause: "Boudicca raised a rebellion in East Anglia while Suetonius Paulinus governed Britain. One life says Roman violence against the Iceni and the seizure of Prasutagus\u2019s estate started the rising. A battle narrative places the revolt in c. AD 60\u201361 and names Paulinus against Boudicca. Camulodunum, Londinium, and Verulamium burn in both accounts, but their order differs, so only the revolt and Paulinus\u2019s return to meet her army are kept here.",
+      what: "Paulinus defeated the allied tribes in a final battle. A battle narrative says his Roman army, though heavily outnumbered, decisively defeated the allies and inflicted heavy losses on the Britons. A life of Boudicca says he chose the ground and regained the province in a desperate fight near Fenny Stratford on Watling Street. Fenny Stratford appears in only one account. The shared course is Paulinus\u2019s victory over Boudicca\u2019s force on Watling Street.",
+      consequence: "Roman rule in southern Britain was secured after Boudicca\u2019s defeat. One narrative warns that northern Britain stayed troubled. A life says Paulinus later imposed harsher laws until replaced. Those sequels are one-sided. What both leave is Paulinus\u2019s victory on Watling Street and the end of Boudicca\u2019s rising in 60 or 61.",
+    },
+    university: {
+      cause: "The Boudican revolt belongs to the early Roman occupation of Britain. Boudicca led Iceni and other Britons after Roman mistreatment of her household and tribe. Suetonius Paulinus was the provincial governor who returned from campaigning to face her. One account stresses loans, flogging, and the rape of royal women. Another compresses the cause into Celtic tribes rising c. AD 60\u201361 under Boudicca against Paulinus. Those details are not all shared. The cause used here is the revolt in East Anglia and Paulinus\u2019s decision to engage it after the sack of Roman towns.",
+      what: "The decisive clash fell on Watling Street. Tacitus, cited in a battle narrative, has Paulinus choose a defile with woods behind him and win though outnumbered. Cassius Dio\u2019s numbers differ and sit outside the shared core. A Britannica life places the meeting near Fenny Stratford on Watling Street and calls the recovery of the province desperate. Street name, underdog victory, and British losses are the common ground.",
+      consequence: "Boudicca lost her last battle and her power ended. One account has her die by poison or illness. Another records heavy British casualties and a tightened Roman grip in the south while warning that the north stayed restless. Her burial place is unknown in both. The shared consequence is Paulinus\u2019s victory on Watling Street, the suppression of the revolt, and Roman retention of the province after 60 or 61.",
+    },
+  },
+  sources: [{"url": "https://en.wikipedia.org/wiki/Battle_of_Watling_Street", "publisher": "Wikipedia"}, {"url": "https://web.archive.org/web/20261106084115/https://www.britannica.com/biography/Boudicca", "publisher": "Britannica"}],
+};
+
+export const mons_graupius_84: EraEvent = {
+  id: 'mons_graupius_84',
+  date: '0084',
+  precision: 'year',
+  title: 'Battle of Mons Graupius',
+  kind: 'battle',
+  fronts: ["british_isles"],
+  countries: ["Roman Empire", "Caledonia"],
+  figures: ["gnaeus_julius_agricola", "calgacus"],
+  note: "One account gives AD 83 or 84 for the year and north-east Scotland for the region. The other crosses the Forth in 83 and names a decisive battle at Mons Graupius. Both make Agricola the Roman commander and Calgacus the Caledonian leader. One prints a Roman victory. The field\u2019s exact site remains disputed in both.",
+  mapNote: "Mons Graupius lies in north-east Scotland in one battle account; the other fixes only the region.",
+  levels: {
+    primary: {
+      cause: "In the 80s AD Gnaeus Julius Agricola, Roman governor of Britain, pushed into Caledonia and met Calgacus\u2019s confederacy at Mons Graupius.",
+      what: "Agricola\u2019s army defeated the Caledonians under Calgacus at Mons Graupius in the Roman conquest of northern Britain.",
+      consequence: "Rome won at Mons Graupius, and Agricola held the Highland approaches with forts after the battle.",
+    },
+    secondary: {
+      cause: "Agricola commanded Britain after the Boudican war. A battle narrative has Tacitus report his fleet and light infantry reaching occupied ground in the north. A life says he crossed the Forth in 83 and advanced with forts. Year 83 or 84 and the label Mons Graupius appear in both accounts. The cause kept is Agricola\u2019s northern campaign and Calgacus\u2019s coalition opposing it.",
+      what: "The Romans beat the Caledonian host. Both name Agricola and Calgacus. One battle narrative lists Roman auxiliaries leading the frontal attack and claims heavy Caledonian losses. Tacitus\u2019s speech to the Caledonians is richer than the life\u2019s summary. The shared course is Agricola\u2019s victory over Calgacus at Mons Graupius.",
+      consequence: "Agricola kept a Roman presence near the Highlands. A life says he blocked passes and built Inchtuthil after Mons Graupius. A battle narrative ends at the victory itself. Those fort names are one-sided. What both affirm is a Roman victory in north-east Scotland at Mons Graupius under Agricola.",
+    },
+    university: {
+      cause: "The war is part of Rome\u2019s conquest of Britain under Flavian emperors. Gnaeus Julius Agricola, governor and Tacitus\u2019s father-in-law in one account, carried legions and auxiliaries into Caledonia. Calgacus led the Caledonian confederacy opposite him. One text dates the battle AD 83 or 84. Another ties it to the Forth crossing in 83. Archaeology has not pinned the field. The cause here is Agricola\u2019s decision to fight Calgacus at Mons Graupius in that northern war.",
+      what: "The clash ended in a Roman victory. Tacitus, summarised in a battle narrative, describes missiles, auxiliary infantry, and large reported Caledonian dead; he also places the field in north-east Scotland without fixing a village. A Britannica life calls the battle decisive and pairs it with Agricola\u2019s advance beyond the Forth. Disputed map coordinates stay out of the shared course. Both agree Agricola defeated Calgacus at Mons Graupius in the northern war.",
+      consequence: "Northern Britain did not end Roman occupation after Mons Graupius. Agricola\u2019s garrisons and marching camps followed in one telling. The life adds Inchtuthil and pass fortifications along the Highland fringe. Whether the battle halted further conquest is debated in scholarship named only in a battle narrative. The shared consequence is Agricola\u2019s victory at Mons Graupius and continued Roman hold of what had been taken in Britain.",
+    },
+  },
+  sources: [{"url": "https://en.wikipedia.org/wiki/Battle_of_Mons_Graupius", "publisher": "Wikipedia"}, {"url": "https://web.archive.org/web/20261111093957/https://www.britannica.com/biography/Gnaeus-Julius-Agricola", "publisher": "Britannica"}],
+};
+
+export const pollentia_402: EraEvent = {
+  id: 'pollentia_402',
+  date: '0402',
+  precision: 'year',
+  title: 'Battle of Pollentia',
+  kind: 'battle',
+  fronts: ["italy"],
+  countries: ["Roman Empire", "Visigoths"],
+  figures: ["flavius_stilicho", "alaric_i"],
+  note: "One account dates the battle 6 April 402 at Pollentia in Italy and equates the town with modern Pollenzo. The other says Flavius Stilicho defeated Alaric at Pollentia on April 6, 402, and spells the modern town Pollenza. Both commanders and the Roman victory are shared. A later march to Verona appears in only one account.",
+  mapNote: "Pollentia is the town in Italy where Stilicho defeated Alaric on 6 April 402.",
+  levels: {
+    primary: {
+      cause: "In 402 Alaric\u2019s Visigoths invaded Italy and Stilicho gathered Roman forces to block them at Pollentia.",
+      what: "On 6 April 402 Stilicho\u2019s Romans defeated Alaric\u2019s Goths at the Battle of Pollentia in northern Italy.",
+      consequence: "Alaric retreated from the peninsula after his defeat at Pollentia in 402.",
+    },
+    secondary: {
+      cause: "The Gothic War of 401\u2013403 brought Alaric into Italy after Stilicho had governed the west for Honorius. A battle narrative sets Pollentia in the Western Roman Empire and dates the clash 6 April 402. A life of Alaric says he invaded Italy in 401 and met Stilicho at Pollentia the next spring. The day and the town are shared. Earlier Balkan campaigns sit in one account only.",
+      what: "Stilicho won the field. A battle narrative says the Romans under Stilicho fought the Visigoths under Alaric I on Easter Sunday 6 April 402 and were victorious. Alaric\u2019s life agrees Stilicho defeated him there on April 6, 402, and forced withdrawal from the peninsula. Prisoners and Alaric\u2019s wife are named once. The shared course is Stilicho\u2019s victory at Pollentia on that April day.",
+      consequence: "Alaric left Italy for a time. One account has him rally at Verona and fight again. The other jumps to later subsidies and Stilicho\u2019s fall. Those sequels differ. What both record is defeat at Pollentia in 402 and Alaric\u2019s forced retreat from Italy after Stilicho\u2019s victory.",
+    },
+    university: {
+      cause: "Honorius ruled the western empire as a youth while Stilicho acted as magister militum. Alaric\u2019s Visigoths, settled earlier in Illyricum, marched into Italy seeking grain and office. Both sources place the decisive meeting at Pollentia in 402. Modern spellings Pollenzo and Pollenza disagree, so only ancient Pollentia is asserted in the cause. The cause kept is Alaric\u2019s 402 invasion and Stilicho\u2019s decision to attack at Pollentia on 6 April.",
+      what: "The Romans prevailed on the spring field. Claudian\u2019s praise and Easter timing appear in a battle narrative alone. Britannica compresses the fight into Stilicho\u2019s defeat of Alaric at Pollentia on April 6, 402, and spells a different modern town from the battle narrative\u2019s Pollenzo. Strength figures and the capture of Gothic families are not in both. Both agree Stilicho beat Alaric at Pollentia on 6 April 402.",
+      consequence: "The first Gothic invasion of Italy stalled after Pollentia. Alaric would return within a few years, but not immediately after the battle. A battle narrative lists Verona, a further fight, and later Balkan peace; a life lists senate payments, subsidies, and Stilicho\u2019s later fall. Those futures are not identical. The consequence both allow is Alaric\u2019s setback at Pollentia and retreat from Italy after Stilicho\u2019s victory in 402.",
+    },
+  },
+  sources: [{"url": "https://en.wikipedia.org/wiki/Battle_of_Pollentia", "publisher": "Wikipedia"}, {"url": "https://web.archive.org/web/20261106032022/https://www.britannica.com/biography/Alaric", "publisher": "Britannica"}],
+};
+
+export const boudica: EraFigure = {
+  id: 'boudica',
+  name: "Boudicca",
+  role: "leader",
+  country: "Iceni",
+  allegiance: "Britain",
+  note: "One account calls her Boudica and dates the revolt c. AD 60\u201361. A life spells Boudicca and sets her death after Watling Street. Both say Paulinus defeated her final army.",
+  bio: {
+    primary: "In 60 or 61 Boudicca led the Iceni and allies against Rome until Paulinus defeated her at Watling Street.",
+    secondary: "Boudicca ruled the Iceni in East Anglia and raised a revolt against Roman rule in 60 or 61. Both accounts describe burning Roman towns. A life says Paulinus met her on Watling Street and regained the province. A battle narrative says he decisively defeated her allies there. She died after the loss in a life that allows poison or shock. The life they share is queen of the Iceni, revolt, and defeat at Watling Street.",
+    university: "Boudicca was the Iceni queen who led Britons against Suetonius Paulinus. Roman seizure of Prasutagus\u2019s kingdom and violence against her family appear in a life but not in a battle narrative\u2019s lead. Both place her final defeat on Watling Street when Paulinus beat her coalition. Death by poison, illness, or shock is told once. What both affirm is her leadership of the revolt and her defeat by Paulinus at Watling Street in 60 or 61.",
+  },
+  sources: [{"url": "https://en.wikipedia.org/wiki/Battle_of_Watling_Street", "publisher": "Wikipedia"}, {"url": "https://web.archive.org/web/20261106084115/https://www.britannica.com/biography/Boudicca", "publisher": "Britannica"}],
+};
+
+export const gaius_suetonius_paulinus: EraFigure = {
+  id: 'gaius_suetonius_paulinus',
+  name: "Gaius Suetonius Paulinus",
+  role: "governor",
+  country: "Roman Empire",
+  allegiance: "Roman Empire",
+  note: "One account calls him governor and commander at the final battle. The other names him provincial governor on Watling Street. Harsher laws after the win appear in one life only.",
+  bio: {
+    primary: "In 60 or 61 Gaius Suetonius Paulinus, governor of Britain, defeated Boudicca\u2019s rebels at Watling Street.",
+    secondary: "Paulinus commanded Roman forces in Britain during Boudicca\u2019s revolt. A battle narrative says his army, though outnumbered, decisively defeated the allied tribes and inflicted heavy British losses. A life of Boudicca says he regained the province in a desperate fight on Watling Street near Fenny Stratford. Fenny Stratford is one-sided. The life they share is his governorship and victory over Boudicca on Watling Street.",
+    university: "Gaius Suetonius Paulinus was the Roman governor who faced Boudicca\u2019s coalition. Tacitus, echoed in a battle narrative, credits his choice of ground and a decisive win though outnumbered. Britannica\u2019s life compresses the same fight on Watling Street into a desperate recovery of the province. Later harsh edicts after the victory appear only in a life. What both affirm is Paulinus\u2019s command in Britain and his defeat of Boudicca at Watling Street in 60 or 61.",
+  },
+  sources: [{"url": "https://en.wikipedia.org/wiki/Battle_of_Watling_Street", "publisher": "Wikipedia"}, {"url": "https://web.archive.org/web/20261106084115/https://www.britannica.com/biography/Boudicca", "publisher": "Britannica"}],
+};
+
+export const gnaeus_julius_agricola: EraFigure = {
+  id: 'gnaeus_julius_agricola',
+  name: "Gnaeus Julius Agricola",
+  role: "governor",
+  country: "Roman Empire",
+  allegiance: "Roman Empire",
+  note: "One account makes Tacitus his son-in-law and dates Mons Graupius to AD 83 or 84. The other crosses the Forth in 83 and names Mons Graupius. Inchtuthil after the battle is one-sided.",
+  bio: {
+    primary: "In the 80s AD Gnaeus Julius Agricola, governor of Britain, defeated Calgacus at Mons Graupius.",
+    secondary: "Agricola governed Britain and pushed Roman arms into Caledonia. Tacitus, cited in a battle narrative, names him governor and victor over Calgacus at Mons Graupius. A Britannica life says he crossed the Forth in 83 and won a decisive battle there. Forts beyond the battle appear in that life alone. The shared life is his governorship and victory at Mons Graupius.",
+    university: "Gnaeus Julius Agricola commanded Rome\u2019s conquest of northern Britain under the Flavians. A battle narrative leans on Tacitus for his fleet, auxiliaries, and victory at Mons Graupius in AD 83 or 84. A life adds the Forth crossing in 83 and garrisons toward the Highlands. Exact battlefield archaeology is disputed in scholarship named once. What both affirm is Agricola\u2019s defeat of Calgacus at Mons Graupius.",
+  },
+  sources: [{"url": "https://en.wikipedia.org/wiki/Battle_of_Mons_Graupius", "publisher": "Wikipedia"}, {"url": "https://web.archive.org/web/20261111093957/https://www.britannica.com/biography/Gnaeus-Julius-Agricola", "publisher": "Britannica"}],
+};
+
+export const calgacus: EraFigure = {
+  id: 'calgacus',
+  name: "Calgacus",
+  role: "leader",
+  country: "Caledonia",
+  allegiance: "Caledonian Confederacy",
+  note: "Tacitus puts a speech in his mouth in one account. Both name him opposite Agricola at Mons Graupius. His fate after the battle is not shared.",
+  bio: {
+    primary: "Calgacus led the Caledonians against Agricola and was defeated at Mons Graupius in the 80s AD.",
+    secondary: "Calgacus commanded the Caledonian confederacy when Agricola invaded the north. A battle narrative says Tacitus names him leader against Agricola at Mons Graupius and reports heavy losses for his host. A life of Agricola records the same battle without Calgacus\u2019s speech. The life they share is Caledonian command and defeat at Mons Graupius.",
+    university: "Calgacus appears in Tacitus as the Caledonian leader at Mons Graupius, quoted in a battle narrative that pairs him with Agricola and claims heavy losses for his host. A Britannica life of Agricola records the decisive Roman victory at Mons Graupius but does not repeat Tacitus\u2019s oration. Whether Calgacus survived is left open in both. What both affirm is his leadership of the Caledonian force beaten by Agricola at Mons Graupius in the 80s AD.",
+  },
+  sources: [{"url": "https://en.wikipedia.org/wiki/Battle_of_Mons_Graupius", "publisher": "Wikipedia"}, {"url": "https://web.archive.org/web/20261111093957/https://www.britannica.com/biography/Gnaeus-Julius-Agricola", "publisher": "Britannica"}],
+};
+
+export const flavius_stilicho: EraFigure = {
+  id: 'flavius_stilicho',
+  name: "Flavius Stilicho",
+  role: "commander",
+  country: "Roman Empire",
+  allegiance: "Roman Empire",
+  note: "One account calls him magister militum for Honorius. The other names him Roman general Flavius Stilicho. His execution in 408 is outside the Pollentia card.",
+  bio: {
+    primary: "On 6 April 402 Flavius Stilicho defeated Alaric\u2019s Visigoths at the Battle of Pollentia in Italy.",
+    secondary: "Stilicho commanded the western Roman armies for Honorius when Alaric invaded Italy. A battle narrative dates Pollentia to 6 April 402 and says Stilicho\u2019s Romans beat Alaric\u2019s Visigoths. A life of Alaric agrees Stilicho defeated him at Pollentia on April 6, 402, and forced retreat from Italy. Later fall and execution are told once. The life they share is command in 402 and victory at Pollentia.",
+    university: "Flavius Stilicho was the western generalissimo who met Alaric in the first Gothic invasion of Italy. Both sources place his victory at Pollentia on 6 April 402. Easter timing and Claudian\u2019s praise sit in a battle narrative alone. Britannica folds the fight into Alaric\u2019s biography as Stilicho\u2019s defeat of the king at Pollentia. What both affirm is Stilicho\u2019s victory over Alaric at Pollentia on that April day in 402.",
+  },
+  sources: [{"url": "https://en.wikipedia.org/wiki/Battle_of_Pollentia", "publisher": "Wikipedia"}, {"url": "https://web.archive.org/web/20261106032022/https://www.britannica.com/biography/Alaric", "publisher": "Britannica"}],
+};
+
+export const alaric_i: EraFigure = {
+  id: 'alaric_i',
+  name: "Alaric I",
+  role: "leader",
+  country: "Visigoths",
+  allegiance: "Visigoths",
+  note: "One account says Easter 6 April 402 at Pollentia. The other agrees on April 6, 402, and a forced withdrawal. Later sacks of Rome belong to later years.",
+  bio: {
+    primary: "On 6 April 402 Alaric I led the Visigoths at Pollentia and was defeated by Stilicho.",
+    secondary: "Alaric commanded the Visigothic army in Italy during the Gothic War of 401\u2013403. A battle narrative says he fought Stilicho at Pollentia on 6 April 402 and was beaten. His Britannica life agrees he was defeated there on April 6, 402, and withdrew from the peninsula. Captured family members appear once. The life they share is Gothic kingship and defeat at Pollentia in 402.",
+    university: "Alaric I was the Visigothic king who invaded Italy seeking office and supplies for his people. Both accounts record his defeat by Stilicho at Pollentia on 6 April 402 and a retreat from Italy afterward. Verona, later Roman subsidies, and the capture of his family are sequels told unevenly between a battle narrative and his life. What both affirm is Alaric\u2019s command at Pollentia, his loss to Stilicho on 6 April 402, and withdrawal from Italy after that battle.",
+  },
+  sources: [{"url": "https://en.wikipedia.org/wiki/Battle_of_Pollentia", "publisher": "Wikipedia"}, {"url": "https://web.archive.org/web/20261106032022/https://www.britannica.com/biography/Alaric", "publisher": "Britannica"}],
+};
+
+export const pollentia402Place: EraLine = {
+  id: 'pollentia_402_place',
+  name: 'Pollentia',
+  from: '0402',
+  to: '0402',
+  domain: 'land',
+  mover: 'Roman Empire',
+  summary: 'On 6 April 402 Stilicho defeated Alaric’s Visigoths at Pollentia, the town now called Pollenzo in Piedmont.',
+  waypoints: [{ name: 'Pollentia', lat: 44.6828984, lng: 7.8948821 }],
+  sources: pollentia_402.sources,
+};
+
+export const pollentia402Links: EraLink[] = [
+  { lineId: 'pollentia_402_place', eventId: 'pollentia_402', at: 0 },
+];
+
+export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
+  watling_street_61,
+  mons_graupius_84,
+  pollentia_402,
+];
+
+export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
+  boudica,
+  gaius_suetonius_paulinus,
+  gnaeus_julius_agricola,
+  calgacus,
+  flavius_stilicho,
+  alaric_i,
+];
+
+export const ROMAN_EMPIRE_LINES: EraLine[] = [pollentia402Place];
+
+export const ROMAN_EMPIRE_LINKS: EraLink[] = [...pollentia402Links];

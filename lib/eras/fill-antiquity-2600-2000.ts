@@ -126,6 +126,7 @@ export const naramSinLullubi: EraEvent = {
   countries: ['Akkad', 'Lullubi'],
   figures: ['naram_sin'],
   note: 'The stele account and a biographical notice both set the reign, and the stele, at about 2254–2218. The life of the king also prints about 2255–2218 and 2253–2198. The museum notice takes 2254–2218 from the king list and says no contemporary document confirms so long a reign. The year used here is 2254 BCE, the opening of the span the stele account and the biographical notice share. The fighting is not given a day inside that span. The biographical notice says the Lullubi were apparently subjugated. The stone was later carried from Sippar to Susa. That journey is not the battlefield, and no town is named for the fight in the Zagros.',
+  mapNote: 'The stele records a victory in the Zagros, not at a town both accounts name as the field.',
   levels: {
     primary: {
       cause: 'Naram-Sin, king of Akkad, led his army against the Lullubi, a mountain people of the Zagros.',
@@ -231,6 +232,165 @@ export const ibbiSin: EraFigure = {
   sources: urElam2004.sources,
 };
 
+export const sargonLugalzagesi: EraEvent = {
+  id: 'sargon_lugalzagesi',
+  date: '-2334',
+  precision: 'year',
+  title: 'Sargon captures Lugalzagesi',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Akkad', 'Uruk'],
+  figures: ['sargon', 'lugalzagesi'],
+  note: 'One account opens Sargon’s reign about 2334 BCE and quotes an inscription that says he captured Lugal-zage-si, king of Uruk, in battle. The other says Lugalzagesi, king of Uruk, lost his empire to the ascendant dynasty of Sargon after about twenty-five years of rule. The year used here is about 2334 BCE, the opening of Sargon’s reign in the chronicle. No day is stated. The march of the captive to Nippur is told on one side only.',
+  mapNote: 'Uruk is the city of Lugalzagesi’s kingship; one account equates it with modern Warka in Iraq.',
+  levels: {
+    primary: {
+      cause: 'Sargon of Akkad marched against Lugalzagesi, who had united Sumer and ruled from Uruk.',
+      what: 'Sargon defeated Lugalzagesi and captured the king of Uruk in battle, taking him prisoner.',
+      consequence: 'Lugalzagesi lost his united Sumerian empire, and Akkad began to hold southern Mesopotamia.',
+    },
+    secondary: {
+      cause: 'Lugalzagesi had first ruled Umma and then become king at Uruk, gathering Ur, Uruk, and other Sumerian cities under him before Sargon of Akkad rose in the north. One account says Sargon confronted and defeated Lugalzagesi, king of Uruk, and took the city. The other says that after reigning about twenty-five years Lugalzagesi lost his empire to the ascendant dynasty of Sargon, ruler of Akkad. The cause they share is Sargon’s war on that united Sumerian kingship.',
+      what: 'Lugalzagesi was beaten and taken. One account says the walls of Uruk were razed and the defeated king was brought prisoner to Nippur. Another describes the same man as king of Uruk who had overcome Ur and then lost everything to Sargon. The march to Nippur is told on one side only, so it is not drawn on the map. The action both affirm is the capture of Lugalzagesi, king of Uruk, in battle.',
+      consequence: 'The wide Sumerian kingship Lugalzagesi had built did not outlast the defeat. One account treats the triumph as the founding step of the Akkadian Empire. The other stops at the transfer of power to Sargon’s house. Those wider claims differ in wording. The year used here is about 2334 BCE, the opening of Sargon’s reign in the account that names the capture. What remains is the fall of Lugalzagesi and Akkad’s rise.',
+    },
+    university: {
+      cause: 'Southern Mesopotamia had seen Lugalzagesi gather Lagash, Kish, Ur, and Uruk before Sargon of Akkad attacked him. A biography of the defeated ruler says he was ensi of Umma, then king of Uruk, and that after uniting all of Sumer he lost the empire to Sargon of Akkad. A chronicle of the victor says Sargon confronted Lugal-zage-si, king of Uruk, who ruled the land of Sumer, and defeated him. The spelling of the name and the list of earlier conquests are not identical, yet both place the clash between Sargon and the king of Uruk.',
+      what: 'The fight ended with Sargon’s victory and Lugalzagesi’s capture. The chronicle quotes a royal inscription that says Sargon captured Lugal-zage-si, king of Uruk, in battle and led him in a neck stock to Enlil’s sanctuary at Nippur. The biography does not narrate the battle but says the empire passed to Sargon after twenty-five years of rule. The neck stock, the sanctuary, and the length of the reign appear on one side or the other, not together. The course they share is the defeat and capture of Lugalzagesi at Uruk.',
+      consequence: 'Akkad could claim the cities Lugalzagesi had held. The chronicle goes on to Sargon’s wider conquests and the building of Agade. The biography ends with the shift to Sargon’s dynasty. No single year of the battle is printed by both, so the account keeps about 2334 BCE, the start of Sargon’s reign in the chronicle. The durable result is the overthrow of Lugalzagesi’s Sumerian empire and the establishment of Akkadian power.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sargon_of_Akkad', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260818112726/https://www.britannica.com/biography/Lugalzagesi',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+export const sargon: EraFigure = {
+  id: 'sargon',
+  name: 'Sargon',
+  role: 'King of Akkad',
+  country: 'Akkad',
+  allegiance: 'Akkad',
+  note: 'One account opens his reign about 2334 BCE. The other calls him one of the earliest of the world’s great empire builders.',
+  bio: {
+    primary: 'Sargon founded the Akkadian Empire. He defeated Lugalzagesi, king of Uruk, and captured him in battle.',
+    secondary: 'Sargon was ruler of Akkad who built the region’s first Semitic dynasty. He conquered southern Mesopotamia and defeated Lugalzagesi, king of Uruk, who had united Sumer. One account says he captured Lugal-zage-si in battle. The other says Lugalzagesi lost his empire to Sargon’s ascendant dynasty. The life they share is the founder of Akkad and the victor over Lugalzagesi.',
+    university: 'Sargon of Akkad is the ruler the chronicle credits with defeating and capturing Lugal-zage-si, king of Uruk, and the man the biography of Lugalzagesi names as the Semitic ruler who took over his empire. One account opens his reign about 2334 BCE and treats the victory as the step that brought Sumer under Akkadian control. The other measures Lugalzagesi’s reign at about twenty-five years before that transfer of power. No day of the battle is shared, so the life keeps the reign’s opening, about 2334 BCE, and the victory over Lugalzagesi.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sargon_of_Akkad', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Sargon', publisher: 'Britannica' },
+  ],
+};
+
+export const utuHengalGuti: EraEvent = {
+  id: 'utu_hengal_guti',
+  date: '-2119',
+  precision: 'year',
+  title: 'Utu-hengal defeats the Gutians',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Uruk', 'Gutium'],
+  figures: ['utu_hengal'],
+  note: 'One account dates the reign about 2119 to 2112 BCE and spells the defeated king Tirigan. The other credits Utu-hegal of Uruk with vanquishing Tiriqan and two generals. The battlefield is unknown in the chronicle. The year used here is about 2119 BCE, the opening of his reign in that chronicle.',
+  mapNote: 'Utu-hengal ruled at Uruk; one account equates that city with modern Warka in Iraq.',
+  levels: {
+    primary: {
+      cause: 'Utu-hengal of Uruk led the cities of Sumer against Tirigan, the last Gutian king.',
+      what: 'Utu-hengal was victorious in the fighting and overthrew Gutian rule over southern Mesopotamia.',
+      consequence: 'Gutian dominion over the Sumerian cities ended, and Utu-hengal became king of Sumer at Uruk.',
+    },
+    secondary: {
+      cause: 'After Akkadian and Gutian years, the cities of Sumer rose against Gutian rule. Utu-hengal was governor of Uruk who led that revolt. One account says he led the cities of Sumer against the last Gutian king Tirigan. The other credits Utu-hegal of Uruk with overthrowing Gutian rule by vanquishing their king Tiriqan along with two generals. The spelling of the defeated king’s name differs. The cause they share is that Sumerian rising against Gutian kingship.',
+      what: 'Tirigan was beaten and forced from power. One account says the battle was at an unknown location, after which the Gutian king fled and was later made to leave Sumer. The other does not name a battlefield but says the king and two generals were vanquished. A victory stele describes Tirigan with his feet in fetters, but the town of the fight is not fixed by both. The course they affirm is a Sumerian victory that ended Gutian rule.',
+      consequence: 'Utu-hengal ruled Sumer from Uruk and prepared the way for the next dynasty. One account says his governor at Ur, Ur-Nammu, would found the Third Dynasty after his death. The other says he called himself lord of the four quarters. Those details are not all shared. The year kept is about 2119 BCE, the opening of his reign in the account that gives dates. What stands is the expulsion of the Gutians and Utu-hengal’s kingship at Uruk.',
+    },
+    university: {
+      cause: 'Gutian kings had dominated southern Mesopotamia for generations when Utu-hengal of Uruk took the lead in a Sumerian revolt. A history of Mesopotamia says Utu-hegal of Uruk is given credit for having overthrown Gutian rule by vanquishing their king Tiriqan along with two generals. A chronicle of the same ruler says he was governor of Uruk who revolted against the Gutian kings and led the cities of Sumer against the last Gutian king Tirigan. The offices named differ, yet both describe a war of liberation led from Uruk.',
+      what: 'The Gutian dynasty fell before Utu-hengal’s armies. The chronicle places the fight at an unknown location, records victory, and follows Tirigan’s flight. The history stops at the vanquishing of Tiriqan and his generals. Neither page prints a shared battlefield name, so no march is drawn. A royal inscription on stone tells of fetters on Tirigan’s feet, but that text alone does not supply coordinates. The action in common is the defeat of the last Gutian king and the end of Gutian rule.',
+      consequence: 'Sumerian self-rule returned under Utu-hengal at Uruk. The chronicle says he re-established native kingship after two centuries of Akkadian and Gutian rule and died in an accident in the seventh year of his reign. The history reads his victory as the brief interruption before the Third Dynasty of Ur. Reign-length and manner of death are one-sided. Because the battlefield is not named alike, the event stays at Uruk. The result is the overthrow of the Gutians and Utu-hengal’s kingship.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Utu-hengal', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260311015638/https://www.britannica.com/biography/Utu-khegal',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+export const utuHengal: EraFigure = {
+  id: 'utu_hengal',
+  name: 'Utu-hengal',
+  role: 'King of Uruk',
+  country: 'Uruk',
+  allegiance: 'Uruk',
+  note: 'One account writes Utu-Hengal and dates the reign about 2119 to 2112 BCE. The other writes Utu-hegal and spells the defeated king Tiriqan.',
+  bio: {
+    primary: 'Utu-hengal was king of Uruk. He led Sumer against the last Gutian king Tirigan and overthrew Gutian rule.',
+    secondary: 'Utu-hengal ruled Uruk and led the cities of Sumer against Tirigan, the last Gutian king. One account says he was victorious after a battle at an unknown location. The other says he vanquished Tiriqan and two generals and overthrew Gutian rule. The spelling of the defeated king’s name is not the same in both. The life they share is the king of Uruk who ended Gutian dominion.',
+    university: 'Utu-hengal is the Uruk ruler who ended Gutian rule over southern Mesopotamia. A chronicle styles him governor of Uruk who revolted against the Gutian kings and names Tirigan as the last Gutian king he defeated. A history of Mesopotamia credits Utu-hegal of Uruk with vanquishing Tiriqan and two generals. Neither account agrees on a battlefield town. His reign is dated from about 2119 BCE in the chronicle. The life is his kingship at Uruk and the victory that expelled the Gutians.',
+  },
+  sources: utuHengalGuti.sources,
+};
+
+export const urNammuDynasty: EraEvent = {
+  id: 'ur_nammu_dynasty',
+  date: '-2112',
+  precision: 'year',
+  title: 'Ur-Nammu founds the Third Dynasty',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Ur'],
+  figures: ['ur_nammu'],
+  note: 'One account says the dynasty was founded about 2112 BCE with Ur-Namma as founder. The other dates Ur-Nammu’s reign about 2112 to 2095 BCE as first king of the 3rd dynasty of Ur. Both use about 2112 BCE for the founding year.',
+  mapNote: 'Ur is the mound of Tell el-Muqayyar, where Ur-Nammu founded the Third Dynasty about 2112 BCE.',
+  levels: {
+    primary: {
+      cause: 'After Utu-hengal’s reign at Uruk, his governor Ur-Nammu took royal power at Ur.',
+      what: 'Ur-Nammu founded the Third Dynasty of Ur about 2112 BCE and became its first king.',
+      consequence: 'Ur became the seat of a new dynasty that would rule southern Mesopotamia for a century.',
+    },
+    secondary: {
+      cause: 'Utu-hengal’s kingship at Uruk had broken Gutian power, and his officer at Ur was Ur-Nammu. One account says Utu-hengal died and that his governor Ur-Nammu founded the Third Dynasty of Ur. The other treats Ur-Nammu as first king of that dynasty, reigned about 2112 to 2095 BCE, after a brotherly tie to an earlier namesake is explained away. The cause they share is Ur-Nammu’s seizure of kingship at Ur.',
+      what: 'The Third Dynasty of Ur was founded about 2112 BCE with Ur-Nammu as its first king. One account lists the dynasty as founded in that year with Ur-Namma as founder and Ur as its historic seat. The other calls him first king of the 3rd dynasty of Ur and dates his reign about 2112 to 2095 BCE. A law code is named in one history, but the founding year is what both print. The action is the establishment of that dynasty at Ur.',
+      consequence: 'Southern Mesopotamia passed to the house of Ur-Nammu. One account says the dynasty lasted until about 2004 BCE. The other follows his building at Ur and Uruk. Those later years belong to other cards. The shared result is a new royal line at Ur, opened by Ur-Nammu about 2112 BCE.',
+    },
+    university: {
+      cause: 'The fall of Gutian rule left a vacancy that Ur-Nammu filled from Ur. A chronicle of the Third Dynasty says it was founded about 2112 BCE with Ur-Namma as founder, and it places the founding after Utu-hengal’s reign at Uruk. A biography says Ur-Nammu was first king of the 3rd dynasty of Ur, reigned about 2112 to 2095 BCE, and published the earliest law code yet discovered in Mesopotamia. The law code is extra to the founding. The cause kept here is Ur-Nammu’s establishment of that dynasty.',
+      what: 'Ur-Nammu became the first king of the Third Dynasty of Ur at about 2112 BCE. The dynasty chronicle gives that year as the date of foundation and names Ur as its seat. The biography agrees on his place as first king and on the span of the reign’s opening, while adding temple works at Ur and Uruk. No day within 2112 is printed. The course they describe together is the founding of the dynasty and Ur-Nammu’s kingship.',
+      consequence: 'Ur governed the south through Ur-Nammu’s line for generations. One account sets the whole dynasty at about 2112 to 2004 BCE. The other mentions his ziggurat at Ur among later building, and praises the preservation of that work. The full century is not narrated here. The result that stands is the Third Dynasty of Ur, founded by Ur-Nammu about 2112 BCE, with Ur as its capital.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20250807175808/https://www.britannica.com/biography/Ur-Nammu',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+export const urNammu: EraFigure = {
+  id: 'ur_nammu',
+  name: 'Ur-Nammu',
+  role: 'King of Ur',
+  country: 'Ur',
+  allegiance: 'Ur',
+  note: 'One account writes Ur-Namma as founder about 2112 BCE. The other dates the reign about 2112 to 2095 BCE.',
+  bio: {
+    primary: 'Ur-Nammu was first king of the Third Dynasty of Ur, founded about 2112 BCE at Ur.',
+    secondary: 'Ur-Nammu founded the Third Dynasty of Ur and ruled from Ur. One account dates the dynasty from about 2112 BCE with him as founder. The other calls him first king of the 3rd dynasty of Ur and dates his reign about 2112 to 2095 BCE. He followed Utu-hengal’s generation in one chronicle. The life they share is the founder-king of that dynasty at Ur.',
+    university: 'Ur-Nammu is the founder of the Third Dynasty of Ur at about 2112 BCE. A dynasty chronicle lists Ur-Namma as founder and Ur as the historic seat. A biography styles him first king of the 3rd dynasty of Ur, reigned about 2112 to 2095 BCE, and credits him with the earliest law code yet discovered in Mesopotamia, beside temple works at Ur. The law code is told on one side only. What both affirm is his kingship as the dynasty’s first ruler at Ur.',
+  },
+  sources: urNammuDynasty.sources,
+};
+
 const lugalzagesiLagashPlace: EraLine = {
   id: 'lugalzagesi_lagash_place',
   name: 'Lagash',
@@ -255,18 +415,74 @@ const urElamPlace: EraLine = {
   sources: urElam2004.sources,
 };
 
+const sargonLugalzagesiPlace: EraLine = {
+  id: 'sargon_lugalzagesi_place',
+  name: 'Uruk',
+  from: '-2334',
+  to: '-2334',
+  domain: 'land',
+  mover: 'Akkad',
+  summary: 'Sargon of Akkad defeated Lugalzagesi, king of Uruk, and captured him in battle.',
+  waypoints: [{ name: 'Uruk', lat: 31.3231771, lng: 45.6384763 }],
+  sources: sargonLugalzagesi.sources,
+};
+
+const utuHengalGutiPlace: EraLine = {
+  id: 'utu_hengal_guti_place',
+  name: 'Uruk',
+  from: '-2119',
+  to: '-2119',
+  domain: 'land',
+  mover: 'Uruk',
+  summary: 'Utu-hengal of Uruk led Sumer against the last Gutian king and overthrew Gutian rule.',
+  waypoints: [{ name: 'Uruk', lat: 31.3231771, lng: 45.6384763 }],
+  sources: utuHengalGuti.sources,
+};
+
+const urNammuDynastyPlace: EraLine = {
+  id: 'ur_nammu_dynasty_place',
+  name: 'Ur',
+  from: '-2112',
+  to: '-2112',
+  domain: 'land',
+  mover: 'Ur',
+  summary: 'Ur-Nammu founded the Third Dynasty of Ur about 2112 BCE and became its first king at Ur.',
+  waypoints: [{ name: 'Ur', lat: 30.9617072, lng: 46.1051742 }],
+  sources: urNammuDynasty.sources,
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enmetenaUrlumma,
   lugalzagesiLagash,
+  sargonLugalzagesi,
   naramSinLullubi,
+  utuHengalGuti,
+  urNammuDynasty,
   urElam2004,
 ];
 
-export const ANTIQUITY_2600_2000_FIGURES: EraFigure[] = [enmetena, lugalzagesi, naramSin, ibbiSin];
+export const ANTIQUITY_2600_2000_FIGURES: EraFigure[] = [
+  enmetena,
+  lugalzagesi,
+  sargon,
+  naramSin,
+  utuHengal,
+  urNammu,
+  ibbiSin,
+];
 
-export const ANTIQUITY_2600_2000_LINES: EraLine[] = [lugalzagesiLagashPlace, urElamPlace];
+export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
+  lugalzagesiLagashPlace,
+  sargonLugalzagesiPlace,
+  utuHengalGutiPlace,
+  urElamPlace,
+  urNammuDynastyPlace,
+];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 0 },
+  { lineId: 'sargon_lugalzagesi_place', eventId: 'sargon_lugalzagesi', at: 0 },
+  { lineId: 'utu_hengal_guti_place', eventId: 'utu_hengal_guti', at: 0 },
+  { lineId: 'ur_nammu_dynasty_place', eventId: 'ur_nammu_dynasty', at: 0 },
   { lineId: 'ur_elam_place', eventId: 'ur_elam_2004', at: 0 },
 ];
