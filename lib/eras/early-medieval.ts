@@ -1,13 +1,16 @@
 import {
   arabSiege717,
   athelstan,
+  arnulfOfCarinthia,
   battleOfAndernach,
   battleOfBachDang,
   battleOfBrunanburh,
+  battleOfDyle891,
   battleOfFontenoy,
   battleOfGuadalete,
   battleOfHingstonDown,
   battleOfLechfeld,
+  battleOfMaldon991,
   battleOfRiade,
   battleOfTalas,
   battleOfTertry,
@@ -25,12 +28,14 @@ import {
   louisTheGerman,
   louisTheYounger,
   ngoQuyen,
+  odoOfParis,
   odoTheGreat,
   olafOfDublin,
   ottoI,
   owainOfStrathclyde,
   pepinIi,
   roderic,
+  siegeParis885886,
   tariqIbnZiyad,
   ziyadIbnSalih,
 } from '@/lib/eras/fill-early-medieval';
@@ -223,14 +228,29 @@ const yarmouk636Place: EraLine = {
   sources: battleOfYarmouk.sources,
 };
 
+const bachDang938Place: EraLine = {
+  id: 'bach_dang_938_place',
+  name: 'Bạch Đằng',
+  from: '0938-12',
+  to: '0938-12',
+  domain: 'sea',
+  mover: 'Vietnam',
+  summary: 'In December 938 Ngô Quyền defeated a Southern Han fleet on the Bạch Đằng River in Vietnam.',
+  waypoints: [{ name: 'Bạch Đằng', lat: 20.8851717, lng: 106.7535106 }],
+  sources: battleOfBachDang.sources,
+};
+
 const roundTwo: EraEpisode = {
   id: 'yarmouk-brunanburh-bach-dang',
   title: 'Yarmouk, Brunanburh, and Bạch Đằng',
   monthLabel: '15 August 636 – 938',
   events: [battleOfYarmouk, battleOfBrunanburh, battleOfBachDang],
-  lines: [yarmouk636Place],
+  lines: [yarmouk636Place, bachDang938Place],
   figures: [khalidIbnAlWalid, heraclius, athelstan, edmund, constantineIi, owainOfStrathclyde, olafOfDublin, ngoQuyen],
-  links: [{ lineId: 'yarmouk_636_place', eventId: 'battle_of_yarmouk_636', at: 0 }],
+  links: [
+    { lineId: 'yarmouk_636_place', eventId: 'battle_of_yarmouk_636', at: 0 },
+    { lineId: 'bach_dang_938_place', eventId: 'battle_of_bach_dang_938', at: 0 },
+  ],
 };
 
 const andernach876: EraLine = {
@@ -263,14 +283,27 @@ const fontenoy841Place: EraLine = {
   sources: battleOfFontenoy.sources,
 };
 
+const guadalete711Place: EraLine = {
+  id: 'guadalete_711_place',
+  name: 'Guadalete',
+  from: '0711-07',
+  to: '0711-07',
+  domain: 'land',
+  mover: 'Berbers',
+  summary: 'In July 711 Tariq ibn Ziyad defeated Roderic and the Visigoths at the Guadalete in Spain.',
+  waypoints: [{ name: 'Guadalete', lat: 36.7695335, lng: -5.7710556 }],
+  sources: battleOfGuadalete.sources,
+};
+
 const roundThree: EraEpisode = {
   id: 'guadalete-fontenoy-andernach',
   title: 'Guadalete, Fontenoy, and Andernach',
   monthLabel: 'July 711 – 8 October 876',
   events: [battleOfGuadalete, battleOfFontenoy, battleOfAndernach],
-  lines: [andernach876, fontenoy841Place],
+  lines: [guadalete711Place, andernach876, fontenoy841Place],
   figures: [tariqIbnZiyad, roderic, lothairI, charlesTheBald, louisTheGerman, louisTheYounger],
   links: [
+    { lineId: 'guadalete_711_place', eventId: 'battle_of_guadalete_711', at: 0 },
     { lineId: 'andernach_876', eventId: 'battle_of_andernach_876', at: 0 },
     { lineId: 'fontenoy_841_place', eventId: 'battle_of_fontenoy_841', at: 0 },
   ],
@@ -294,16 +327,81 @@ const tertry687: EraLine = {
   ],
 };
 
+const riade933Place: EraLine = {
+  id: 'riade_933_place',
+  name: 'Unstrut',
+  from: '0933',
+  to: '0933',
+  domain: 'land',
+  mover: 'Germany',
+  summary: 'In 933 King Henry the Fowler defeated the Magyars at Riade on the Unstrut.',
+  waypoints: [{ name: 'Unstrut', lat: 51.2347211, lng: 11.1127292 }],
+  sources: battleOfRiade.sources,
+};
+
 const roundFour: EraEpisode = {
   id: 'tertry-hingston-riade',
   title: 'Tertry, Hingston Down, and Riade',
   monthLabel: '687 – 933',
   events: [battleOfTertry, battleOfHingstonDown, battleOfRiade],
-  lines: [tertry687],
+  lines: [tertry687, riade933Place],
   figures: [pepinIi, ecgberht, henryTheFowler],
-  links: [{ lineId: 'tertry_687', eventId: 'battle_of_tertry_687', at: 0 }],
+  links: [
+    { lineId: 'tertry_687', eventId: 'battle_of_tertry_687', at: 0 },
+    { lineId: 'riade_933_place', eventId: 'battle_of_riade_933', at: 0 },
+  ],
+};
+
+const paris885886Place: EraLine = {
+  id: 'paris_885_886_place',
+  name: 'Paris',
+  from: '0885',
+  to: '0886',
+  domain: 'land',
+  mover: 'Franks',
+  summary: 'From 885 to 886 Count Odo held Paris against a Viking siege on the Seine.',
+  waypoints: [{ name: 'Paris', lat: 48.8534951, lng: 2.3483915 }],
+  sources: siegeParis885886.sources,
+};
+
+const maldon991Place: EraLine = {
+  id: 'maldon_991_place',
+  name: 'Maldon',
+  from: '0991-08',
+  to: '0991-08',
+  domain: 'land',
+  mover: 'England',
+  summary: 'In August 991 Viking raiders defeated the English near Maldon in Essex.',
+  waypoints: [{ name: 'Maldon', lat: 51.731198, lng: 0.6791849 }],
+  sources: battleOfMaldon991.sources,
+};
+
+const dyle891Place: EraLine = {
+  id: 'dyle_891_place',
+  name: 'Leuven',
+  from: '0891-09',
+  to: '0891-09',
+  domain: 'land',
+  mover: 'East Francia',
+  summary: 'In September 891 Arnulf defeated Vikings at the Battle of the Dyle near Leuven.',
+  waypoints: [{ name: 'Leuven', lat: 50.879202, lng: 4.7011675 }],
+  sources: battleOfDyle891.sources,
+};
+
+const roundFive: EraEpisode = {
+  id: 'dyle-paris-maldon',
+  title: 'Dyle, Paris, and Maldon',
+  monthLabel: 'September 891 – August 991',
+  events: [battleOfDyle891, siegeParis885886, battleOfMaldon991],
+  lines: [dyle891Place, paris885886Place, maldon991Place],
+  figures: [arnulfOfCarinthia, odoOfParis],
+  links: [
+    { lineId: 'dyle_891_place', eventId: 'battle_of_dyle_891', at: 0 },
+    { lineId: 'paris_885_886_place', eventId: 'siege_of_paris_885_886', at: 0 },
+    { lineId: 'maldon_991_place', eventId: 'battle_of_maldon_991', at: 0 },
+  ],
 };
 
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive] as EraEpisode[],
 };

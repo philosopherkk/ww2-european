@@ -971,3 +971,164 @@ export const odoTheGreat: EraFigure = {
     { url: 'https://www.thecollector.com/battle-of-tours/', publisher: 'TheCollector' },
   ],
 };
+export const siegeParis885886: EraEvent = {
+  id: 'siege_of_paris_885_886',
+  date: '0885',
+  precision: 'year',
+  title: 'Siege of Paris',
+  kind: 'siege',
+  fronts: ['france_and_low_countries'],
+  countries: ['Franks', 'Vikings'],
+  figures: ['odo_of_paris'],
+  levels: {
+    primary: {
+      cause:
+        'From 885 to 886 Vikings, also called Norsemen, besieged Paris. Count Odo, written Eudes in one account, defended the city.',
+      what:
+        'The siege ran through those two years on the Seine. Charles III, called the Fat, failed to aid Odo in one account.',
+      consequence:
+        'Paris held. A later election of Odo as king of the West Franks is told in only one account.',
+    },
+    secondary: {
+      cause:
+        'The years 885 and 886 belong to a Viking siege of Paris on the Seine. One record calls the attackers Norsemen and names Count Eudes, the same man the other prints as Odo, as the defender. Charles III the Fat enters the longer record as a failing relief. A day late in November is printed once, so only the span of years is kept.',
+      what:
+        'Odo refused demands on Paris with only a few hundred men in the longer record, a detail the chronology does not state. Both records still treat the city as defended through the siege. Charles’s failed aid appears in the chronology and in the longer record alike. A payment to buy off raiders later in Kent is unrelated single matter.',
+      consequence:
+        'The city was not taken during the siege. The chronology carries on to Odo’s election as king of the West Franks in 888, a sequel the longer record does not state in that form. Tribute, ships dragged to the Marne, and victories elsewhere are each told once. What remains is the defended capital through 885 and 886.',
+    },
+    university: {
+      cause:
+        'Viking forces closed on Paris across 885 and 886, and the man who met them at the walls is named Odo in one narrative and Eudes in the other. Both tie defence to him as count. Charles III, called the Fat, is the king who fails to help in the chronology and in the longer narrative. Motives of the raiders, counts of ships, and numbered days in November or October are not shared and drop out. The cause kept is the siege of Paris on the Seine through those years, with Odo holding the city.',
+      what:
+        'The course both allow is a long blockade of Paris that Odo’s garrison survived. One narrative adds his refusal of terms with only a few hundred soldiers. The other stresses his return into the city after fighting outside. Those scenes are not the same sentence. Charles’s relief attempt fails in both, though one frames it as a failed march north. No shared tally of Norse dead is printed.',
+      consequence:
+        'Paris remained in Frankish hands when the siege lifted. One narrative says the Parisians and Odo blocked the Seine and forced boats overland to the Marne. The chronology names Odo’s election as king of the West Franks in 888, a sequel the longer siege narrative does not state in that form. Payments, later Kent, and tribute after other fights are each told once. What both allow is a defended capital through 885 and 886.',
+    },
+  },
+  note: 'One account spells the defender Odo and the other Eudes. Both say Vikings, also Norsemen, besieged Paris in 885–886 and that Odo defended the city. Both say Charles III the Fat failed to aid him. A 25 November start is in only one account. Odo’s election as king in 888 is in only one account.',
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Paris_(885%E2%80%93886)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const battleOfMaldon991: EraEvent = {
+  id: 'battle_of_maldon_991',
+  date: '0991-08',
+  precision: 'month',
+  title: 'Battle of Maldon',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England', 'Vikings'],
+  figures: [],
+  levels: {
+    primary: {
+      cause:
+        'In August 991 a Viking invasion met English forces near Maldon in Essex beside the River Blackwater.',
+      what:
+        'The Battle of Maldon is commemorated in an Old English poem in one account. The Viking raiders won.',
+      consequence:
+        'The English were defeated. A numbered day early in August is given in only one account.',
+    },
+    secondary: {
+      cause:
+        'August 991 sets a clash in Essex near Maldon and the Blackwater in the longer record. The shorter record names Essex alone and calls the fight a conflict between Saxons and Viking raiders. Earl Byrhtnoth appears only in the longer record. Because he is not named twice, no commander is listed on the card.',
+      what:
+        'The Vikings, or Viking raiders, took the victory. One account calls the losers Saxons. The other calls them English led by an earl who was killed, a fate the shorter record does not state. An Old English poem about the fight is tied to the shorter record. That poem is not required for the shared course.',
+      consequence:
+        'The English side lost. The longer record moves on to tribute paid to the Danes after the earl’s death. That tribute figure is not in both. A date of 10 or 11 August is single. The result kept is a Viking victory near Maldon in 991.',
+    },
+    university: {
+      cause:
+        'The late summer of 991 brought raiders against defenders in Essex. One narrative places the field near Maldon beside the Blackwater during the reign of Æthelred the Unready. The other calls the same year a conflict between Saxons and victorious Viking raiders without naming a river mouth or a king. Byrhtnoth is confined to the longer narrative, so he is not treated as a commander both records share.',
+      what:
+        'Where the accounts overlap, Viking raiders beat the English, or Saxons, in Essex near Maldon. One narrative names Earl Byrhtnoth and his thegns, says he was killed, and sets the clash by the Blackwater. The other prints no commander, no death, and no river, yet still records a Viking victory in 991. A celebrated Old English poem survives in the shorter tradition and is not part of the shared military description.',
+      consequence:
+        'Defeat fell on the English host. Sequels in a single narrative include tribute paid after the earl’s death and the part of Archbishop Sigeric in deciding that payment. Those figures and sums are not in both. Poem, topography, and a precise numbered day are likewise single. No shared commander is named. The consequence allowed by the pair is a Viking victory at Maldon in August 991.',
+    },
+  },
+  note: 'One account gives 10 or 11 August 991 near Maldon beside the Blackwater in Essex and names Earl Byrhtnoth, killed in the fight. The other calls it a 991 conflict between Saxons and victorious Viking raiders and ties it to an Old English poem. Byrhtnoth is not in both.',
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Maldon', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/20201030174844/https://www.britannica.com/event/Battle-of-Maldon', publisher: 'Britannica' },
+  ],
+};
+
+export const battleOfDyle891: EraEvent = {
+  id: 'battle_of_dyle_891',
+  date: '0891-09',
+  precision: 'month',
+  title: 'Battle of the Dyle',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['East Francia', 'Vikings'],
+  figures: ['arnulf_of_carinthia'],
+  levels: {
+    primary: {
+      cause:
+        'In September 891 East Francia met Viking forces at the Battle of the Dyle in present-day Belgium.',
+      what:
+        'Arnulf commanded the Frankish side. One account calls him Arnulf of Carinthia and the other Arnulf of Germany.',
+      consequence:
+        'The Vikings were defeated. A day in June is told in only one account.',
+    },
+    secondary: {
+      cause:
+        'The fight belongs to September 891 on the Dyle in what is now Belgium, in one record’s wording. The other places a Frankish army against Vikings that month. Arnulf is the leader both name, though one styles him king in Germany and the other Arnulf of Carinthia. A date late in June appears only in the longer record, so September is the month used.',
+      what:
+        'Frankish forces beat the Viking host. The chronology states outright that the Norsemen were defeated at the Dyle by Arnulf. The longer record tells manoeuvres on a swamp edge without a shared sentence of victory, yet it still carries a Frankish victory in its summary line.',
+      consequence:
+        'The Viking army lost on the Dyle. Later raids, Magyar help against Moravia, and revenge motives for earlier Frankish losses are each confined to one narrative. No shared count of standards captured is required. The shared ending is Arnulf’s defeat of the Vikings at the Battle of the Dyle in September 891.',
+    },
+    university: {
+      cause:
+        'September 891 set Arnulf’s East Frankish power against a Viking fleet and army on the Dyle near later Leuven. The chronology equates the ground with present-day Belgium and calls him Arnulf of Germany. The longer record names Arnulf of Carinthia and says the battle is known through several chronicles. A June day before the main clash is single. The cause kept is the September meeting at the Dyle.',
+      what:
+        'Arnulf commanded the winning Franks in September 891. One narrative describes rear guards of mounted soldiers against ambush from a nearby swamp and tells of Viking commanders killed in the fight. The chronology does not narrate those moves and simply records defeat of the Norsemen at the Dyle by Arnulf of Germany. Sigfred and Gotfred appear only in the longer record, so they are not named here.',
+      consequence:
+        'The Vikings were beaten and withdrew from the field. Claims of thousands killed, many standards captured, and a June day before the clash are in the longer record alone. The chronology’s plain sentence of Norse defeat at the Dyle is enough for both. No shared count of the fallen is printed. The result they share is a Frankish victory under Arnulf at the Battle of the Dyle in September 891.',
+    },
+  },
+  note: 'One account says the battle was fought in September 891 between East Francia and the Vikings and names Arnulf of Carinthia. The other says the Vikings are defeated at the Battle of the Dyle in present-day Belgium by Arnulf of Germany. A 26 June day is in only one account.',
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Leuven_(891)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const odoOfParis: EraFigure = {
+  id: 'odo_of_paris',
+  name: 'Odo of Paris',
+  role: 'ruler',
+  country: 'Franks',
+  allegiance: 'Franks',
+  note: 'One account spells him Odo and the other Eudes. Both tie him to the defence of Paris in 885–886 when Charles III the Fat failed to aid him.',
+  bio: {
+    primary: 'Count Odo, also called Eudes, defended Paris when Vikings besieged the city in 885 and 886.',
+    secondary: 'Odo is the Count of Paris, spelled Eudes in the chronology, who held the city when Norsemen laid siege in 885 and 886. Charles III the Fat failed to aid him in both records. One narrative says he refused terms with only a few hundred men. His life here is the defence of Paris through those years.',
+    university: 'The defender of Paris in the Viking siege of 885 and 886 is printed Odo in one account and Count Eudes in the other. Both assign him the successful defence of the capital on the Seine. Charles III the Fat is the king whose relief fails in both. A numbered day in late 885, counts of ships, and Odo’s later kingship in 888 are each told once. What both give is his command of the city through the siege.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Paris_(885%E2%80%93886)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const arnulfOfCarinthia: EraFigure = {
+  id: 'arnulf_of_carinthia',
+  name: 'Arnulf of Carinthia',
+  role: 'ruler',
+  country: 'East Francia',
+  allegiance: 'East Francia',
+  note: 'One account names Arnulf of Carinthia at a battle fought in September 891 between East Francia and the Vikings. The other says Arnulf of Germany defeated the Vikings at the Battle of the Dyle in present-day Belgium.',
+  bio: {
+    primary: 'Arnulf of Carinthia, called Arnulf of Germany in one account, defeated Vikings at the Battle of the Dyle in September 891.',
+    secondary: 'Arnulf led the Frankish side that beat Vikings at the Dyle in September 891. One record calls him Arnulf of Carinthia and the other Arnulf of Germany. The ground is placed in present-day Belgium in the chronology. A June day in the longer record is not in both. His life is that victory at the Dyle.',
+    university: 'The East Frankish commander at the Dyle in September 891 is Arnulf of Carinthia in one narrative and Arnulf of Germany in the chronology. Both record defeat of the Viking force at that battle. Swamp fighting, named Viking commanders, and a June preliminary day belong to the longer record alone. The life they share is command in September 891 and the Viking defeat on the Dyle.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Leuven_(891)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
