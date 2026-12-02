@@ -1132,3 +1132,44 @@ export const arnulfOfCarinthia: EraFigure = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
 };
+export const siegeOfJerusalem637: EraEvent = {
+  id: 'siege_of_jerusalem_637',
+  date: '0637',
+  precision: 'year',
+  title: 'Siege of Jerusalem',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire', 'Arabs'],
+  figures: [],
+  levels: {
+    primary: {
+      cause:
+        'In the winter of 636 a Muslim army marched on Jerusalem and shut the city in. The Byzantine field army had already lost the battle of Yarmouk that year, and no relief came.',
+      what:
+        'The siege lasted about six months. The patriarch Sophronius gave up the city to the caliph Umar, who came to Jerusalem himself to take its surrender. The handover fell in 637 or 638.',
+      consequence:
+        'Jerusalem passed from the Byzantine Empire to the Rashidun Caliphate and stayed there. Muslim armies went on from the city to take the rest of Palestine and Syria.',
+    },
+    secondary: {
+      cause:
+        'Two accounts agree that the fall of Jerusalem followed the battle of Yarmouk in 636, which left the garrison in Palestine without hope of rescue. The longer account names the commander who invested the city, Abu Ubayda, and puts the siege in motion in November 636. The shorter account simply sets the city down as besieged once the Muslim armies had entered Palestine. Neither gives a reason inside the walls for the delay, and the strength of the two hosts is not settled.',
+      what:
+        'The blockade ran for roughly six months, and then the patriarch Sophronius agreed to surrender. Both accounts make him hand the city to the caliph rather than to a general, and the longer account says Umar travelled to Jerusalem in person to receive it. The shorter account dates that act to March or April 638, while the longer one prints 637 or 638, so only the pair of years is kept. One account adds terms about worship and a tax; the other does not print them, so they are left out.',
+      consequence:
+        'The city changed hands without being sacked, and the shorter account finds no sign that the conquest damaged it. The longer account sends other Muslim columns on from Jerusalem to finish the occupation of Palestine, and Caesarea held out until 640. Under the new rulers Jerusalem became a provincial town, and its name in official use stayed the old Roman-Byzantine one for generations.',
+    },
+    university: {
+      cause:
+        'The siege belongs to the first Muslim conquest of the Byzantine Levant, and both accounts tie it to the battle of Yarmouk of 636, which broke the field force that might have relieved the cities of Palestine. The longer account is precise about the investing commander, Abu Ubayda, and dates the blockade from November 636. The shorter one is content with the sequence: invasion of Palestine, siege of Jerusalem, surrender to the caliph. Details that sit inside a single account, such as the size of the host or the condition of the walls, are not carried forward here, and the year of the surrender is left open because the two accounts differ.',
+      what:
+        'The account that keeps the course of the siege gives it about six months and names Patriarch Sophronius as the man who negotiated the surrender, on the condition that he submit to the caliph alone. That condition explains the unusual feature both accounts keep, the caliph Umar crossing from Arabia to Jerusalem to receive the city himself rather than taking it through a deputy. The shorter account, a town history, records the same surrender to the caliph Omar and dates it to March or April 638. Its own chronology elsewhere allows 637, and the longer account prints 637 or 638, so the surrender is kept as an act of those two years, without pressing a season.',
+      consequence:
+        'What the conquest settled was sovereignty, not the shape of the city. The shorter account, writing from excavations, reports no destruction layer for the Muslim conquest of 638, and says the city went on under its Roman-Byzantine name before Arabic usage fixed on Bayt al-Maqdis and later al-Quds. The longer account follows the armies outward instead, with columns completing the occupation of Palestine and Caesarea resisting until 640. Read together the two give a transfer that left the population and the buildings in place while moving the city, and the road north to Syria, into Muslim hands.',
+    },
+  },
+  note: 'One account dates the blockade from November 636 and the surrender to 637 or 638. The other has the city besieged from 637 and surrendered in March or April 638, so the year is kept open and only 637 is used on the timeline, the one year both accounts give the siege. The surrender terms are in the longer account only.',
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(636%E2%80%93637)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/places/asia/israeli-political-geography/jerusalem', publisher: 'Encyclopedia.com' },
+  ],
+};

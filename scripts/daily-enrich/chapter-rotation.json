@@ -1,9 +1,9 @@
 {
-  "nextIndex": 7,
-  "lastRunDate": "2026-12-02",
-  "lastChapterId": "roman-empire",
-  "lastStatus": "ok",
+  "nextIndex": 8,
+  "lastRunDate": "2026-12-03",
+  "lastChapterId": "kingdoms-after-rome",
+  "lastStatus": "skip",
   "roundsPerDay": 7,
-  "roundsToday": 0,
-  "updatedAt": "2026-12-02T13:00:58Z"
+  "roundsToday": 1,
+  "updatedAt": "2026-12-02T16:24:59.753Z"
 }

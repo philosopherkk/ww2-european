@@ -35,6 +35,7 @@ import {
   owainOfStrathclyde,
   pepinIi,
   roderic,
+  siegeOfJerusalem637,
   siegeParis885886,
   tariqIbnZiyad,
   ziyadIbnSalih,
@@ -240,15 +241,28 @@ const bachDang938Place: EraLine = {
   sources: battleOfBachDang.sources,
 };
 
+const jerusalem637Place: EraLine = {
+  id: 'jerusalem_637_place',
+  name: 'Jerusalem',
+  from: '0637',
+  to: '0637',
+  domain: 'land',
+  mover: 'Arabs',
+  summary: 'In 637 the patriarch Sophronius surrendered Jerusalem to the caliph Umar after a siege of about six months.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: siegeOfJerusalem637.sources,
+};
+
 const roundTwo: EraEpisode = {
   id: 'yarmouk-brunanburh-bach-dang',
   title: 'Yarmouk, Brunanburh, and Bạch Đằng',
   monthLabel: '15 August 636 – 938',
-  events: [battleOfYarmouk, battleOfBrunanburh, battleOfBachDang],
-  lines: [yarmouk636Place, bachDang938Place],
+  events: [battleOfYarmouk, siegeOfJerusalem637, battleOfBrunanburh, battleOfBachDang],
+  lines: [yarmouk636Place, jerusalem637Place, bachDang938Place],
   figures: [khalidIbnAlWalid, heraclius, athelstan, edmund, constantineIi, owainOfStrathclyde, olafOfDublin, ngoQuyen],
   links: [
     { lineId: 'yarmouk_636_place', eventId: 'battle_of_yarmouk_636', at: 0 },
+    { lineId: 'jerusalem_637_place', eventId: 'siege_of_jerusalem_637', at: 0 },
     { lineId: 'bach_dang_938_place', eventId: 'battle_of_bach_dang_938', at: 0 },
   ],
 };
