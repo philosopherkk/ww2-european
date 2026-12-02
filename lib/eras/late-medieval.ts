@@ -27,6 +27,9 @@ import {
   poitiers1356Place,
   johnHunyadi,
   muradIi,
+  mohi1241,
+  mohi1241Links,
+  mohi1241Place,
   varna1444,
   varna1444Links,
   varna1444Place,
@@ -261,6 +264,15 @@ const episode: EraEpisode = {
 export const LATE_MEDIEVAL = {
   episodes: [
     episode,
+    {
+      id: 'mohi-1241',
+      title: 'Mongol invasion of Hungary',
+      monthLabel: 'April 1241',
+      events: [mohi1241],
+      lines: [mohi1241Place],
+      figures: [],
+      links: mohi1241Links,
+    },
     {
       id: 'varna-1444',
       title: 'Battle of Varna',

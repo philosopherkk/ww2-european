@@ -1530,3 +1530,61 @@ export const varna1444Place: EraLine = {
 export const varna1444Links: EraLink[] = [
   { lineId: 'varna_1444_place', eventId: 'varna_1444', at: 0 },
 ];
+
+export const mohi1241: EraEvent = {
+  id: 'mohi_1241',
+  date: '1241-04-11',
+  precision: 'day',
+  title: 'Battle of Mohi',
+  kind: 'battle',
+  fronts: ['eastern_europe'],
+  countries: ['Hungary', 'Mongol Empire'],
+  figures: [],
+  note: 'One page dates the fight to 11 April 1241, keeps the crossings of the Sajó river and the destruction of the royal army at Muhi, and follows the hunt for the king through Pest, Esztergom and the island fortress of Trogir. The other says he was routed on the banks of the Sajó River in 1241 by Mongols under Batu Khan and fled to Dalmatia, and that the invasions left three-quarters of Hungary in ruins. The year, the river, the routed royal army and the king’s flight are shared.',
+  mapNote:
+    'Muhi marks the field on the Sajó, where the royal army of Béla IV was destroyed in April 1241. The country left defenceless behind it — Pest, Esztergom, the great plain and the Carpathian slopes — is not drawn here.',
+  levels: {
+    primary: {
+      cause: 'In the spring of 1241 a Mongol army under Batu Khan pushed through the mountain passes into Hungary, and King Béla IV called out the royal host to keep them away from the Danube.',
+      what: 'On 11 April 1241 the Mongols forced the crossings of the Sajó river and destroyed the royal army at Muhi, near the village that gives the battle its name.',
+      consequence:
+        'Béla rode southwest towards the Adriatic, while Pest was taken and burnt and Esztergom was attacked during the hunt for the king.',
+    },
+    secondary: {
+      cause: 'The Mongol sweep westward had already broken the defences of the Rus’ principalities, and it arrived in Hungary through several passes in the Carpathians at once. Béla had counted on the river lines and on the western allies arriving in time; earlier warnings from Mongol envoys had been dismissed, and the royal army gathered slowly and in parts. Batu Khan wanted the Hungarian host brought to battle before it could shelter behind the Danube fortifications, and Subutai pressed for the same outcome.',
+      what: 'The fighting began at the bridge over the Sajó, where Hungarian guards were overwhelmed before the main camp could form up properly. Mongol columns crossed upstream and downstream in the early hours, set fire to the outskirts, and worked round the Hungarians’ wagon defences. The battle ran from the morning into the afternoon, and the royal army was cut up in the ground between the river and the woods. Both accounts keep the same day and the same river, and the shorter one adds that the kingdom was left without a functioning government for about a year.',
+      consequence:
+        'With the host destroyed, the Mongols took and burnt Pest, struck at Esztergom, and hunted the king through the country; the citadel above Esztergom held out because a long siege would have slowed the pursuit. Béla went southwest to the Adriatic and sheltered on the island fortress of Trogir, having earlier been detained by Duke Frederick of Austria. Mongol occupation covered the great plain, the northern Carpathian slopes and Transylvania until the withdrawal of 1242, and the rebuilding of stone castles that followed reshaped Hungarian kingship for generations.',
+    },
+    university: {
+      cause: 'Historians read the campaign of 1241 as the closing movement of the Mongol advance into the western steppe, opened by the destruction of the Rus’ towns and continued through the Carpathian passes into the Hungarian plain. Béla IV inherited a kingdom whose royal castle network was still thin, whose barons served in their own county contingents, and whose king had alienated some of them while banking on the Danube line and on promised western help. The two accounts used here agree that the invasion was a coordinated operation under Batu Khan with Subutai directing the tactical plan, and both present the Hungarian host as slow to assemble and divided over whether to fight openly or shelter behind the rivers. The strength of the two hosts is left out of the telling, since figures offered in modern work differ widely.',
+      what: 'The battle itself has been reconstructed from the Hungarian and Persian narrations and from the shorter summaries that repeat them: a night attack on the bridgehead over the Sajó, a crossing further along the river by fresh columns, then a hard fight inside the camp and its wagon defences during the morning and afternoon of 11 April 1241. The Mongols’ use of screened crossings, signaling, and incendiary devices is described in terms that later writers have read as some of the earliest European evidence for gunpowder weapons, a reading that remains disputed and is not carried into the plain summary. The ground around Muhi, once identified with the river crossing, gives the engagement its name, and the shorter account compresses the whole episode into the rout on the banks of the Sajó and the flight of the king.',
+      consequence:
+        'The consequences were administrative as much as military. The royal army ceased to exist, the king’s course took him through Austria, where Duke Frederick arrested him and extorted a ransom and three western counties, and then to the Dalmatian coast and the island fortress of Trogir until the Mongols withdrew in 1242 after the death of Ögedei Khan. Esztergom was stormed and much of its population killed, yet its citadel resisted because the Mongols preferred pursuit to siege work, and the towns of the plain, Pest above all, were burnt. Béla’s later settlement with his barons, the flood of castle building, and the privileges granted to towns all follow from the collapse of 1241, and the longer account sums up the damage by saying that the invasions left three-quarters of the kingdom in ruins.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mohi', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Bela-IV',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+export const mohi1241Place: EraLine = {
+  id: 'mohi_1241_place',
+  name: 'Muhi',
+  from: '1241-04-11',
+  to: '1241-04-11',
+  domain: 'land',
+  mover: 'Mongol Empire',
+  summary:
+    'On 11 April 1241 the Mongol army of Batu Khan destroyed the royal army of Hungary at the crossings of the Sajó near Muhi.',
+  waypoints: [{ name: 'Muhi', lat: 47.9795924, lng: 20.9288979 }],
+  sources: mohi1241.sources,
+};
+
+export const mohi1241Links: EraLink[] = [
+  { lineId: 'mohi_1241_place', eventId: 'mohi_1241', at: 0 },
+];
