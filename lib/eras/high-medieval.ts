@@ -211,18 +211,24 @@ const tinchebrayPoint = battlePoint(
   tinchebray1106.sources,
 );
 
-const legnanoPoint = battlePoint(
-  'legnano_1176_place',
-  'Legnano',
-  'legnano_1176',
-  '1176-05-29',
-  'Lombard League',
-  'On 29 May 1176 the Lombard League defeated Frederick Barbarossa at Legnano.',
-  45.5946464,
-  8.9181625,
-  'land',
-  legnano1176.sources,
-);
+const legnanoPoint: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'legnano_1176_place',
+    name: 'Legnano',
+    from: '1176-05',
+    to: '1176-05-29',
+    domain: 'land',
+    mover: 'Lombard League',
+    summary:
+      'In May 1176 the League army, most of it Milanese infantry, left Milan and met Frederick Barbarossa on the road to Como. On 29 May the Lombard League defeated him at Legnano.',
+    waypoints: [
+      { name: 'Milan', lat: 45.4641943, lng: 9.1896346 },
+      { name: 'Legnano', lat: 45.5946464, lng: 8.9181625 },
+    ],
+    sources: legnano1176.sources,
+  },
+  links: [{ lineId: 'legnano_1176_place', eventId: 'legnano_1176', at: 1 }],
+};
 
 const bouvinesPoint = battlePoint(
   'bouvines_1214_place',
