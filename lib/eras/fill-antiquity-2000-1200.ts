@@ -455,6 +455,32 @@ const mursiliBabylonMarch: EraLine = {
   sources: mursiliBabylon.sources,
 };
 
+export const gazaMegiddoThutmose: EraLine = {
+  id: 'gaza_megiddo_thutmose',
+  name: 'Gaza to Megiddo',
+  from: '-1479',
+  to: '-1479',
+  domain: 'land',
+  mover: 'Egypt',
+  summary:
+    'Thutmose III brought his army north from Gaza, rested a day there, and crossed the Carmel range to surprise the enemy encamped at Megiddo.',
+  waypoints: [
+    { name: 'Gaza', lat: 31.5128679, lng: 34.4581358 },
+    { name: 'Megiddo', lat: 32.5786915, lng: 35.1806937 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Thutmose-III',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+export const GAZA_MEGIDDO_THUTMOSE_LINKS: EraLink[] = [
+  { lineId: 'gaza_megiddo_thutmose', eventId: 'megiddo_thutmose', at: 1 },
+];
+
 const kadesh1274Place: EraLine = {
   id: 'kadesh_1274_place',
   name: 'Kadesh',

@@ -72,6 +72,8 @@ import {
   ANTIQUITY_2000_1200_FIGURES,
   ANTIQUITY_2000_1200_LINES,
   ANTIQUITY_2000_1200_LINKS,
+  GAZA_MEGIDDO_THUTMOSE_LINKS,
+  gazaMegiddoThutmose,
 } from '@/lib/eras/fill-antiquity-2000-1200';
 import {
   ANTIQUITY_1200_600_EVENTS,
@@ -243,9 +245,9 @@ export const ANTIQUITY = {
       title: 'The earliest recorded wars',
       monthLabel: '2600 BCE – 1479 BCE',
       events: [urNansheUmma, eannatumUmma, megiddoThutmose],
-      lines: ANTIQUITY_EARLIEST_LINES,
+      lines: [...ANTIQUITY_EARLIEST_LINES, gazaMegiddoThutmose],
       figures: [urNanshe, eannatum, thutmoseIii],
-      links: ANTIQUITY_EARLIEST_LINKS,
+      links: [...ANTIQUITY_EARLIEST_LINKS, ...GAZA_MEGIDDO_THUTMOSE_LINKS],
     },
     {
       id: 'antiquity-2600-2000',
