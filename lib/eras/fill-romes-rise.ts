@@ -104,6 +104,40 @@ export const zama202: EraEvent = {
   ],
 };
 
+export const philippi42: EraEvent = {
+  id: 'philippi_42',
+  date: '-42-10',
+  precision: 'month',
+  title: 'Battle of Philippi',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Roman Republic'],
+  figures: ['mark_antony', 'octavian'],
+  note: 'Both accounts date the fighting at Philippi in Macedonia to October 42 BCE, and both name Antony and Octavian against Brutus and Cassius. One account gives two clash days, 3 and 23 October. The other gives the month alone and makes the second clash decisive a couple of days after the first. The month and year used here are October 42 BCE. The days are not shared.',
+  mapNote: 'Philippi is the Macedonian town, near modern Kavala, whose marshes and road held the two Roman armies against each other in October 42 BCE.',
+  levels: {
+    primary: {
+      cause: 'Men who had killed Julius Caesar held the eastern provinces, and his supporters sailed east to fight them. Both armies met near the Macedonian town of Philippi.',
+      what: 'In October 42 BCE the killers held high ground beside a road, with a marsh on one side. Their enemies dug across the marsh to get around them, and fighting broke out in two clashes a few days apart.',
+      consequence: 'Both killers died after the second clash, and their soldiers joined the winners. No army was left in the field to defend the republic, and the two victors divided the Roman world between them.',
+    },
+    secondary: {
+      cause: 'After Caesar’s murder in 44 BCE his killers, Brutus and Cassius, took the eastern provinces and the fleets there, while Antony and Octavian raised legions in Italy. Neither side could compel the other to fight, and both armies came to the same corner of Macedonia. Brutus and Cassius held the high ground on both sides of the Via Egnatia west of Philippi, with marshland on their southern flank and hills on their north, and dug in. Their plan was to wait and starve the invaders.',
+      what: 'Antony, short of supplies, tried to turn the southern end of that position by cutting a passage through the marsh and throwing up a causeway. Cassius noticed and built a transverse wall across Antony’s outstretched wing, so the two lines grew closer. The first engagement began without a set plan: Antony stormed and took Cassius’ camp, while Brutus on the north captured Octavian’s. Cassius, misled about the outcome, killed himself. A second battle followed, in which Brutus was drawn onto ground he should have refused and his army was destroyed.',
+      consequence: 'The resistance of the senatorial cause ended with the field. Antony stayed in the East to reorganise the provinces while Octavian went back to Italy to settle discharged soldiers on land, a task that soured his relations with Italian communities. Veterans who stayed put made Philippi a Roman colony, and its veterans’ land grants bound the western Balkans to the victorious houses. Rivalry between Antony and Octavian continued to open war at Actium, and the settlement that followed ended the republic.',
+    },
+    university: {
+      cause: 'The two armies met in Macedonia because the killers’ command position there protected the line of the Via Egnatia and rested on ground that made assault costly, while their fleet contested the sea passages to Italy. Contemporary and near-contemporary accounts disagree about the strength of the rival armies and about the quality of the triumvirs’ recruits, so figures are reported here only as ranges handed down by the sources rather than as settled counts.',
+      what: 'The battle is a double battle in the sources, and the sequence is disputed. One narration gives Antony a causeway built through the southern marsh to turn the enemy line, detected and blocked by a transverse wall thrown up by Cassius; another treats that work as the trigger for a general engagement begun by Antony’s assault on Cassius’ camp. In both, the first day yields two separate victories, one to each side, with Cassius dead by his own hand on a false report, and Brutus victorious over Octavian’s wing. The second action is dated differently in the accounts, a couple of days later in one reckoning and three weeks in another, and its decision is variously ascribed to a lure drawn against Brutus and to the fatigue of an army blockaded on poor ground.',
+      consequence: 'Interpretation of the field turns on whether it closed a revolution or began one. The older view treats Philippi as the end of the senatorial cause, since the armies that had claimed to act for the republic were destroyed with their commanders. Work on the triumvirs’ settlement stresses what came after: provincial reorganisation in the East under Antony, land for discharged legions in Italy under Octavian, and a colony planted at Philippi itself, so the battle’s significance lies in the disposition of veteran land and provincial revenue. That dispute is not resolved by the field itself, which settled nothing about the form of Roman government, and absolute troop strengths are not reported here because the transmitted figures vary by more than a factor of two.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Philippi', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/philippi-42-bce/', publisher: 'Livius' },
+  ],
+};
+
 export const scipioAfricanus: EraFigure = {
   id: 'scipio_africanus',
   name: 'Scipio Africanus',
@@ -157,14 +191,27 @@ const zama202Place: EraLine = {
   sources: zama202.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [trasimene217, trebia218, zama202];
+const philippi42Place: EraLine = {
+  id: 'philippi_42_place',
+  name: 'Philippi',
+  from: '-42-10',
+  to: '-42-10',
+  domain: 'land',
+  mover: 'Roman Republic',
+  summary: 'In October 42 BCE the armies of Antony and Octavian faced the army of Brutus and Cassius on the ground between Philippi, its marsh and the Via Egnatia.',
+  waypoints: [{ name: 'Philippi', lat: 41.0132841, lng: 24.2839744 }],
+  sources: philippi42.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [trasimene217, trebia218, zama202, philippi42];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [scipioAfricanus];
 
-export const ROMES_RISE_LINES: EraLine[] = [trasimene217Place, trebia218Place, zama202Place];
+export const ROMES_RISE_LINES: EraLine[] = [trasimene217Place, trebia218Place, zama202Place, philippi42Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'trasimene_217_place', eventId: 'trasimene_217', at: 0 },
   { lineId: 'trebia_218_place', eventId: 'trebia_218', at: 0 },
   { lineId: 'zama_202_place', eventId: 'zama_202', at: 0 },
+  { lineId: 'philippi_42_place', eventId: 'philippi_42', at: 0 },
 ];
