@@ -1845,14 +1845,24 @@ export const poltava1709Links: EraLink[] = [
 ];
 
 export const lepanto1571Place: EraLine = {
-  "id": "lepanto_1571_place",
-  "name": "Lepanto",
-  "from": "1571-10-07",
+  "id": "messina_lepanto_1571",
+  "name": "The Holy League fleet from Messina to Lepanto",
+  "from": "1571-09-15",
   "to": "1571-10-07",
   "domain": "sea",
   "mover": "Holy League",
-  "summary": "On 7 October 1571 a Christian fleet commanded by John of Austria defeated the Ottoman fleet off Lepanto.",
+  "summary": "The allied fleet assembled at Messina in September 1571, took on men at Corfu, and met the Ottoman fleet in the Gulf of Patras on 7 October.",
   "waypoints": [
+    {
+      "name": "Messina",
+      "lat": 38.1937571,
+      "lng": 15.5542082
+    },
+    {
+      "name": "Corfu",
+      "lat": 39.6217347,
+      "lng": 19.9180908
+    },
     {
       "name": "Lepanto",
       "lat": 38.3926119,
@@ -1864,9 +1874,9 @@ export const lepanto1571Place: EraLine = {
 
 export const lepanto1571Links: EraLink[] = [
   {
-    "lineId": "lepanto_1571_place",
+    "lineId": "messina_lepanto_1571",
     "eventId": "lepanto_1571",
-    "at": 0
+    "at": 2
   }
 ];
 
