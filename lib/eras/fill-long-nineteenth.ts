@@ -1473,20 +1473,24 @@ export const portArthur1904Links: EraLink[] = [
   { lineId: 'port_arthur_1904_place', eventId: 'port_arthur_1904', at: 0 },
 ];
 
-export const maiwand1880Place: EraLine = {
-  id: 'maiwand_1880_place',
-  name: 'Maiwand',
-  from: '1880-07-27',
+export const kandaharMaiwand1880: EraLine = {
+  id: 'kandahar_maiwand_1880',
+  name: 'Kandahar to Maiwand',
+  from: '1880-07',
   to: '1880-07-27',
   domain: 'land',
-  mover: 'Afghanistan',
-  summary: 'On 27 July 1880 Ayub Khan’s Afghan army defeated Brigadier General Burrows at Maiwand, near Kandahar.',
-  waypoints: [{ name: 'Maiwand', lat: 31.5836300, lng: 64.9933250 }],
+  mover: 'Britain',
+  summary:
+    'Brigadier General Burrows’ brigade was detached from Kandahar in July 1880 to meet Ayub Khan’s advancing army, and was broken at the village of Maiwand on 27 July.',
+  waypoints: [
+    { name: 'Kandahar', lat: 31.6205738, lng: 65.7157573 },
+    { name: 'Maiwand', lat: 31.5836300, lng: 64.9933250 },
+  ],
   sources: maiwand1880.sources,
 };
 
 export const maiwand1880Links: EraLink[] = [
-  { lineId: 'maiwand_1880_place', eventId: 'maiwand_1880', at: 0 },
+  { lineId: 'kandahar_maiwand_1880', eventId: 'maiwand_1880', at: 1 },
 ];
 
 export const pyramids1798Place: EraLine = {
