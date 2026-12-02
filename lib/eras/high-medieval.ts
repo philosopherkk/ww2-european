@@ -315,18 +315,26 @@ const cowtonMoorPoint = battlePoint(
   standard1138.sources,
 );
 
-const arsufPoint = battlePoint(
-  'arsuf_1191_place',
-  'Arsuf',
-  'arsuf_1191',
-  '1191-09-07',
-  'England',
-  'On 7 September 1191 the crusader cavalry defeated Saladin’s army on the plain north of Arsuf.',
-  32.2141274,
-  34.8168147,
-  'land',
-  arsuf1191.sources,
-);
+const acreArsufJaffa1191: EraLine = {
+  id: 'acre_arsuf_jaffa_1191',
+  name: 'Richard’s coast road from Acre to Jaffa',
+  from: '1191-08',
+  to: '1191-09',
+  domain: 'land',
+  mover: 'England',
+  summary:
+    'In August 1191 Richard I led the crusader army south from Acre along the shore road toward Jaffa, and beat Saladin at Arsuf on 7 September.',
+  waypoints: [
+    { name: 'Acre', lat: 32.9281731, lng: 35.0756378 },
+    { name: 'Arsuf', lat: 32.2141274, lng: 34.8168147 },
+    { name: 'Jaffa', lat: 32.0443395, lng: 34.7509908 },
+  ],
+  sources: arsuf1191.sources,
+};
+
+const arsuf1191Links: EraEpisode['links'] = [
+  { lineId: 'acre_arsuf_jaffa_1191', eventId: 'arsuf_1191', at: 1 },
+];
 
 const lasNavasPoint = battlePoint(
   'las_navas_1212_place',
@@ -507,11 +515,11 @@ export const HIGH_MEDIEVAL = {
     {
       id: 'arsuf-1191',
       title: 'Battle of Arsuf',
-      monthLabel: 'September 1191',
+      monthLabel: 'August – September 1191',
       events: [arsuf1191],
-      lines: [arsufPoint.line],
+      lines: [acreArsufJaffa1191],
       figures: [richardI],
-      links: arsufPoint.links,
+      links: arsuf1191Links,
     },
     {
       id: 'constantinople-1204',
