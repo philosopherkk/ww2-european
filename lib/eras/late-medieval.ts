@@ -19,6 +19,10 @@ import {
   LATE_MEDIEVAL_ROUND4_FIGURES,
   LATE_MEDIEVAL_ROUND4_LINES,
   LATE_MEDIEVAL_ROUND4_LINKS,
+  LATE_MEDIEVAL_OPENING_BATTLE_LINES,
+  LATE_MEDIEVAL_OPENING_BATTLE_LINKS,
+  castillon1453Links,
+  castillon1453Place,
   poitiers1356Links,
   poitiers1356Place,
   johnHunyadi,
@@ -249,9 +253,9 @@ const episode: EraEpisode = {
   title: 'Bannockburn, Crécy, Agincourt, and Bosworth',
   monthLabel: 'June 1314 – August 1485',
   events: [bannockburn, crecy, agincourt, bosworth],
-  lines: [bosworthPlace],
+  lines: [...LATE_MEDIEVAL_OPENING_BATTLE_LINES, bosworthPlace],
   figures: [...LATE_MEDIEVAL_FIGURES, edwardIi, philipVi],
-  links: bosworthLinks,
+  links: [...LATE_MEDIEVAL_OPENING_BATTLE_LINKS, ...bosworthLinks],
 };
 
 export const LATE_MEDIEVAL = {
@@ -289,9 +293,9 @@ export const LATE_MEDIEVAL = {
       title: 'Poitiers, Aljubarrota, and Castillon',
       monthLabel: 'September 1356 – July 1453',
       events: LATE_MEDIEVAL_ROUND2_EVENTS,
-      lines: [poitiers1356Place, aljubarrota1385Place],
+      lines: [poitiers1356Place, aljubarrota1385Place, castillon1453Place],
       figures: LATE_MEDIEVAL_ROUND2_FIGURES,
-      links: [...poitiers1356Links, ...aljubarrota1385Links],
+      links: [...poitiers1356Links, ...aljubarrota1385Links, ...castillon1453Links],
     },
     {
       id: 'halidon-formigny-towton',

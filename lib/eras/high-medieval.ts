@@ -354,18 +354,39 @@ const jerusalem1099Point = battlePoint(
   jerusalem1099.sources,
 );
 
-const constantinople1204Point = battlePoint(
-  'constantinople_1204_place',
-  'Constantinople',
-  'constantinople_1204',
-  '1204',
-  'Crusaders',
-  'In 1204 the crusaders sacked Constantinople.',
-  41.006381,
-  28.9758715,
+const clermont1095Point = battlePoint(
+  'clermont_1095_place',
+  'Clermont-Ferrand',
+  'clermont_1095',
+  '1095-11-27',
+  'Papacy',
+  'On 27 November 1095, at the Council of Clermont, Pope Urban II called the First Crusade.',
+  45.7774551,
+  3.0819427,
   'land',
-  constantinople1204.sources,
+  clermont1095.sources,
 );
+
+const zaraToConstantinople1204: EraLine = {
+  id: 'zara_constantinople_1204',
+  name: 'Crusader fleet from Zara to Constantinople',
+  from: '1204',
+  to: '1204',
+  domain: 'sea',
+  mover: 'Crusaders',
+  summary:
+    'Enrico Dandolo turned the Fourth Crusade against Zara, then on to Constantinople, which the crusaders sacked in 1204.',
+  waypoints: [
+    { name: 'Zadar', lat: 44.1168594, lng: 15.2353257 },
+    { name: 'Istanbul', lat: 41.006381, lng: 28.9758715 },
+  ],
+  sources: constantinople1204.sources,
+};
+
+const constantinople1204Links: EraEpisode['links'] = [
+  { lineId: 'zara_constantinople_1204', eventId: 'constantinople_1204', at: 0 },
+  { lineId: 'zara_constantinople_1204', eventId: 'constantinople_1204', at: 1 },
+];
 
 const acre1191Point = battlePoint(
   'acre_1191_place',
@@ -425,9 +446,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Council of Clermont',
       monthLabel: 'November 1095',
       events: [clermont1095],
-      lines: [],
+      lines: [clermont1095Point.line],
       figures: [urbanIi],
-      links: [],
+      links: clermont1095Point.links,
     },
     {
       id: 'jerusalem-1099',
@@ -497,9 +518,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Sack of Constantinople',
       monthLabel: '1204',
       events: [constantinople1204],
-      lines: [constantinople1204Point.line],
+      lines: [zaraToConstantinople1204],
       figures: [enricoDandolo],
-      links: constantinople1204Point.links,
+      links: constantinople1204Links,
     },
     {
       id: 'las-navas-1212',

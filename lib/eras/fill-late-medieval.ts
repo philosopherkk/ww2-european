@@ -795,10 +795,6 @@ const towton1461Links: EraLink[] = [
   { lineId: 'towton_1461_place', eventId: 'towton_1461', at: 0 },
 ];
 
-export const LATE_MEDIEVAL_ROUND3_LINES: EraLine[] = [valognesFormigny1450, towton1461Place];
-
-export const LATE_MEDIEVAL_ROUND3_LINKS: EraLink[] = [...valognesFormignyLinks, ...towton1461Links];
-
 const nevillesCross1346: EraEvent = {
   id: "nevilles_cross_1346",
   date: "1346-10-17",
@@ -1078,7 +1074,7 @@ const saintLoFormigny1450: EraLine = {
   ],
 };
 
-const saintVaastCrecy1346: EraLine = {
+export const saintVaastCrecy1346: EraLine = {
   id: 'saint_vaast_crecy_1346',
   name: 'English chevauchée from Saint-Vaast-la-Hougue to Crécy',
   from: '1346-08-26',
@@ -1097,7 +1093,7 @@ const saintVaastCrecy1346: EraLine = {
   ],
 };
 
-const harfleurAzincourt1415: EraLine = {
+export const harfleurAzincourt1415: EraLine = {
   id: 'harfleur_azincourt_1415',
   name: 'English march from Harfleur to Azincourt',
   from: '1415-10-25',
@@ -1164,7 +1160,7 @@ const earlOfNorthumberland: EraFigure = {
   ],
 };
 
-const bannockburnPlace: EraLine = {
+export const bannockburnPlace: EraLine = {
   id: "bannockburn_1314_place",
   name: "Bannockburn",
   from: "1314-06-23",
@@ -1181,7 +1177,7 @@ const bannockburnPlace: EraLine = {
   ],
 };
 
-const castillonPlace: EraLine = {
+export const castillon1453Place: EraLine = {
   id: "castillon_1453_place",
   name: "Castillon",
   from: "1453-07-17",
@@ -1232,17 +1228,20 @@ const nevillesCrossPlace: EraLine = {
   ],
 };
 
-const round4Links: EraLink[] = [
-  { lineId: 'saint_lo_formigny_1450', eventId: 'formigny_1450', at: 0 },
-  { lineId: 'saint_lo_formigny_1450', eventId: 'formigny_1450', at: 1 },
+export const LATE_MEDIEVAL_OPENING_BATTLE_LINKS: EraLink[] = [
+  { lineId: 'bannockburn_1314_place', eventId: 'bannockburn_1314', at: 0 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 0 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 1 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 2 },
   { lineId: 'harfleur_azincourt_1415', eventId: 'agincourt_1415', at: 0 },
   { lineId: 'harfleur_azincourt_1415', eventId: 'agincourt_1415', at: 1 },
-  { lineId: 'bannockburn_1314_place', eventId: 'bannockburn_1314', at: 0 },
+];
+
+export const castillon1453Links: EraLink[] = [
   { lineId: 'castillon_1453_place', eventId: 'castillon_1453', at: 0 },
-  { lineId: 'halidon_hill_1333_place', eventId: 'halidon_hill_1333', at: 0 },
+];
+
+const round4Links: EraLink[] = [
   { lineId: 'nevilles_cross_1346_place', eventId: 'nevilles_cross_1346', at: 0 },
 ];
 
@@ -1287,10 +1286,31 @@ const barnet1471Links: EraLink[] = [
   { lineId: 'barnet_1471_place', eventId: 'barnet_1471', at: 0 },
 ];
 
+export const LATE_MEDIEVAL_OPENING_BATTLE_LINES: EraLine[] = [
+  bannockburnPlace,
+  saintVaastCrecy1346,
+  harfleurAzincourt1415,
+];
+
+export const LATE_MEDIEVAL_ROUND3_LINES: EraLine[] = [
+  halidonPlace,
+  valognesFormigny1450,
+  saintLoFormigny1450,
+  towton1461Place,
+];
+
+export const LATE_MEDIEVAL_ROUND3_LINKS: EraLink[] = [
+  { lineId: 'halidon_hill_1333_place', eventId: 'halidon_hill_1333', at: 0 },
+  ...valognesFormignyLinks,
+  { lineId: 'saint_lo_formigny_1450', eventId: 'formigny_1450', at: 0 },
+  { lineId: 'saint_lo_formigny_1450', eventId: 'formigny_1450', at: 1 },
+  ...towton1461Links,
+];
+
 export const LATE_MEDIEVAL_ROUND4_LINES: EraLine[] = [
-  saintLoFormigny1450, saintVaastCrecy1346, harfleurAzincourt1415,
-  bannockburnPlace, castillonPlace, halidonPlace, nevillesCrossPlace,
-  tewkesbury1471Place, barnet1471Place,
+  nevillesCrossPlace,
+  tewkesbury1471Place,
+  barnet1471Place,
 ];
 
 export const LATE_MEDIEVAL_ROUND4_LINKS: EraLink[] = [...round4Links, ...tewkesbury1471Links, ...barnet1471Links];
