@@ -570,6 +570,32 @@ const nineveh612Place: EraLine = {
   sources: nineveh612.sources,
 };
 
+const ashurNineveh612: EraLine = {
+  id: 'ashur_nineveh_612',
+  name: 'Ashur to Nineveh',
+  from: '-614',
+  to: '-612',
+  domain: 'land',
+  mover: 'Media',
+  summary:
+    'The Median army took Ashur in 614 BCE and two years later the Medes and Babylonians together stormed Nineveh, the Assyrian capital.',
+  waypoints: [
+    { name: 'Ashur', lat: 35.4548366, lng: 43.2607784 },
+    { name: 'Nineveh', lat: 36.3415843, lng: 43.1291386 },
+  ],
+  sources: [
+    {
+      url: 'https://web.archive.org/web/20261028183030/https://www.britannica.com/biography/Cyaxares',
+      publisher: 'Britannica',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Nabopolassar', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Nineveh_(612_BC)',
+      publisher: 'Wikipedia',
+    },
+  ],
+};
+
 const jerusalem587Place: EraLine = {
   id: 'jerusalem_587_place',
   name: 'Jerusalem',
@@ -655,6 +681,7 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   thebes663Place,
   ashur614Place,
   nineveh612Place,
+  ashurNineveh612,
   jerusalem587Place,
 ];
 
@@ -666,5 +693,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'thebes_663_place', eventId: 'thebes_663', at: 0 },
   { lineId: 'ashur_614_place', eventId: 'ashur_614', at: 0 },
   { lineId: 'nineveh_612_place', eventId: 'nineveh_612', at: 0 },
+  { lineId: 'ashur_nineveh_612', eventId: 'ashur_614', at: 0 },
+  { lineId: 'ashur_nineveh_612', eventId: 'nineveh_612', at: 1 },
   { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
 ];
