@@ -6,7 +6,6 @@ You are the local model (`strata/unsloth-ud-iq4_xs-v31`). Follow these steps str
 ```sh
 cd /Users/ka-kinpoon/Project/WW2/wt-ww2-enrich
 git status --porcelain                      # If non-empty, STOP immediately and report output
-git fetch . world-map:world-map 2>/dev/null || true
 git rebase world-map                        # If conflict: git rebase --abort and STOP
 sh scripts/daily-enrich/agent-run.sh start worldwarpedia <BUDGET_MIN>   # Only proceed on GO
 node scripts/daily-enrich/agent-model-check.mjs                         # Must print MODEL_LOCK_OK
