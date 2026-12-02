@@ -1045,7 +1045,124 @@ export const babrakKarmal: EraFigure = {
   ],
 };
 
-export const SINCE_1945_FILL_EVENTS: EraEvent[] = [dienBienPhu1954, bayOfPigs1961, soweto1976, india1947, suez1956, berlinWall1961, prc1949, koreanWar1950, kuwait1990, israel1948, inchon1950, afghanistan1979];
+export const tetOffensive1968: EraEvent = {
+  id: "tet_offensive_1968",
+  date: "1968-01-31",
+  precision: "day",
+  title: "Tet Offensive begins",
+  kind: "invasion",
+  fronts: ["asia"],
+  countries: ["North Vietnam", "South Vietnam", "United States"],
+  figures: [],
+  note: "One account opens the assault on January 30 and 31. Another says the surprise attack came on 30 and 31 January 1968. The second phase and later casualty totals are not stated above.",
+  levels: {
+    primary: {
+      cause: "Communist forces in Vietnam chose the Tet holiday to strike towns and bases where American and South Vietnamese troops were stationed.",
+      what: "On 30 and 31 January 1968 NLF and North Vietnamese forces launched coordinated attacks across South Vietnam, including Saigon.",
+      consequence: "The attacks shook American confidence, even after the assault was beaten back in the major cities.",
+    },
+    secondary: {
+      cause: "Both records place the blow during the Tet holiday, when leaders in Washington had been told that the communist side was weakening. One record says the North Vietnamese and Viet Cong planned the strikes for that lunar new-year moment. The other describes simultaneous attacks on populated centres. A build-up of weeks is named in only one record, so it is not used. The shared cause is a holiday-season assault planned against South Vietnamese and American positions.",
+      what: "The timing both records give is the night of January 30 into 31, 1968. NLF forces then struck many targets at once. One record says those targets were mostly populated areas and places with heavy United States troop presence, and that strikes hit Huế and Saigon. The other calls the blow a surprise attack on South Vietnamese army, American, and allied forces. Huế, allies, and the phrase surprise are not all printed twice. What both carry is the coordinated attack on those January days.",
+      consequence: "Major cities were mauled before defenders contained the assault. One record says the strikes had a strong psychological impact because they showed that NLF troops were not as weak as the Johnson administration had claimed. The other says American and South Vietnamese forces repelled the assault before it fully achieved its aims. Death totals and a later second phase appear in a single record. The result both support is that the holiday attacks shook confidence in Washington.",
+    },
+    university: {
+      cause: "Each narrative treats the offensive as a test of a war the United States was fighting in South Vietnam. Before the blow, both recall an administration that had said the communist side was near collapse. One narrative credits Ho Chi Minh’s comrades in Hanoi with planning a coordinated assault to coincide with Tet. Another simply opens with NLF forces moving on the same nights against cities and camps. Hanoi’s planning is told once. What the pages share is a surprise wave timed to the holiday against troops and towns in the south.",
+      what: "The calendar point both narratives print is January 30 and 31, 1968. On those days communist forces struck widely in South Vietnam. A diplomatic narrative has the first phase begin then, with simultaneous attacks on targets that were mostly populated areas or carried a heavy American troop presence, and it names Huế and Saigon among the cities hit. A reference narrative calls the blow a surprise attack on 30 and 31 January 1968 against the South Vietnamese army, United States armed forces, and their allies. Allies, surprise, and the full list of services are not common property. The shared course is the coordinated January assault.",
+      consequence: "Neither narrative leaves the fighting as a local flare-up. One says the strikes on Huế and Saigon had a strong psychological impact because they showed NLF troops were not as weak as claimed. The other records hard fighting before the assault was repelled. Later phases, casualty arithmetic, and a March speech by President Johnson belong to single pages. No shared death toll is stated. What remains is an offensive that proved the war was not ending on the timetable Washington had offered.",
+    },
+  },
+  sources: [
+    {
+      url: "https://history.state.gov/milestones/1961-1968/tet",
+      publisher: "Office of the Historian",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Tet_Offensive",
+      publisher: "Wikipedia",
+    },
+  ],
+};
+
+export const sixDayWar1967: EraEvent = {
+  id: "six_day_war_1967",
+  date: "1967-06-05",
+  precision: "day",
+  title: "Six-Day War begins",
+  kind: "invasion",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Israel", "Egypt", "Jordan", "Syria"],
+  figures: [],
+  note: "One account calls the Israeli opening blow a preemptive aerial attack against Egypt. The other counts the fighting from 5 June through 10 June and does not give that wording. Gamal Abdel Nasser already has a life, so none is added here.",
+  levels: {
+    primary: {
+      cause: "Arab armies had massed along Israel’s borders, and Israel chose to strike Egypt’s air force first.",
+      what: "On 5 June 1967 Israel opened the Six-Day War with a preemptive aerial attack against Egypt.",
+      consequence: "Between 5 and 10 June Israel defeated Egypt, Jordan, and Syria and captured new territory.",
+    },
+    secondary: {
+      cause: "Tension around Israel had risen as Arab forces gathered on the frontiers. One record says Israel responded to that build-up by striking Egypt from the air. The other traces American alarm from mid-May, when Soviet reports of Israeli troops on Syria’s border helped push Egypt to close the Gulf of Aqaba. The Soviet message and Aqaba are told once. The cause both share is a dangerous stand-off along Israel’s borders.",
+      what: "The date both records mark for the opening blow is 5 June 1967. Israel then attacked Egypt. A popular record says the response was a preemptive aerial attack against Egypt, and that Jordan entered before the Arab coalition was overrun. A diplomatic record says that between 5 and 10 June Israel defeated Egypt, Jordan, and Syria. Jordan’s entry, the preemptive label, and the six-day span are not each printed twice. The shared action is Israel’s defeat of its Arab neighbours in June 1967.",
+      consequence: "The war redrew the map before the ceasefire. One record lists Gaza, Sinai, the Golan Heights, and the West Bank and Arab East Jerusalem among Israel’s gains in six days of fighting. The other stops with the triple defeat and does not inventory every territory in the same words. A list of panels, towers, and refugee flows belongs to a single narrative. The result both support is an Israeli victory that left Egypt, Jordan, and Syria beaten in June 1967.",
+    },
+    university: {
+      cause: "Both narratives reach the June morning through a spring crisis. One begins with Arab forces along Israel’s borders and treats the Israeli answer as a preemptive air campaign against Egypt. The other lingers on May diplomacy, Soviet warnings to Syria and Egypt, and Egyptian moves that threatened the straits to Eilat. May 13, the Tiran closing, and a Soviet telegram appear once. What the pages agree on is a cornered Israel facing massed Arab armies.",
+      what: "The calendar anchor in both narratives is 5 June 1967, when Israel struck. A popular narrative says Israel launched a preemptive aerial attack against Egypt and that Jordan then joined a fight the Arab coalition still lost. A diplomatic narrative compresses the same week into a sentence: between 5 and 10 June Israel defeated Egypt, Jordan, and Syria. Preemptive, Jordan’s entry, and the ten-day ceiling fail to appear in matching phrases. The course they share is the Israeli victory over those three states in the first week of June.",
+      consequence: "Neither narrative leaves the Arab states in possession of the ground they held on 4 June. One counts the Gaza Strip, Sinai, the Golan, the West Bank, and Arab East Jerusalem among Israel’s prizes after six days. The other records the defeat and speaks of American reluctance to demand an immediate pullback from the new lines. Territory lists and Washington’s stance are not identical. What both sustain is a reshaped frontier after Israel’s June triumph.",
+    },
+  },
+  sources: [
+    {
+      url: "https://www.history.com/this-day-in-history/june-5/six-day-war-begins",
+      publisher: "History.com",
+    },
+    {
+      url: "https://history.state.gov/milestones/1961-1968/arab-israeli-war-1967",
+      publisher: "Office of the Historian",
+    },
+  ],
+};
+
+export const saigon1975: EraEvent = {
+  id: "saigon_1975",
+  date: "1975-04-30",
+  precision: "day",
+  title: "Saigon falls to North Vietnam",
+  kind: "invasion",
+  fronts: ["asia"],
+  countries: ["North Vietnam", "South Vietnam", "United States"],
+  figures: [],
+  note: "One account says Saigon falls to the People’s Army of Vietnam and the Viet Cong. Another says the capture by North Vietnam ended the Vietnam War and drove an evacuation. Helicopter totals and presidential decisions in March 1975 are not stated above.",
+  levels: {
+    primary: {
+      cause: "North Vietnamese armies had advanced through South Vietnam after earlier offensives broke the southern front.",
+      what: "On 30 April 1975 North Vietnamese and Viet Cong forces took Saigon, the capital of South Vietnam.",
+      consequence: "The fall ended the Vietnam War and forced the evacuation of Americans and many South Vietnamese.",
+    },
+    secondary: {
+      cause: "South Vietnam’s defences had been crumbling for months. One record says the most recent fighting began in December 1974 with a northern attack on Phuoc Long, north of Saigon. The other traces an encirclement of the capital in the final week of April. Phuoc Long’s date and President Gerald Ford’s part are told once. The shared background is a northern advance that left Saigon exposed.",
+      what: "Both records date the collapse to 30 April 1975. On that day Saigon was lost to communist forces. A popular record says the city falls to the People’s Army of Vietnam and the Viet Cong. A reference record says the capture by North Vietnam on that date ended the Vietnam War and caused the evacuation of civilians and United States personnel. People’s Army, Viet Cong, and the diplomatic wording differ. The day, the city, and the northern victory are what they share.",
+      consequence: "Southern resistance ended with the capital. One record notes the rapid northern advance that left South Vietnamese forces collapsed. The other stresses the evacuation of thousands of civilians and Americans once the war ended. Refugee counts, helicopter statistics, and the renaming of the city appear in a single narrative. The result both support is the end of the war and a hurried departure from Saigon.",
+    },
+    university: {
+      cause: "Each narrative walks to April through a failing southern state. One opens with a December 1974 northern offensive in Phuoc Long and says Washington did nothing after earlier promises of help. The other describes a final encirclement and political moves that could not halt the armour. Ford, Bunker, and a January 1975 provincial capital are single-page details. What the narratives agree on is a North Vietnamese drive that shattered the southern army before Saigon fell.",
+      what: "The date printed in both narratives is 30 April 1975, when Saigon was taken. A popular narrative has the city fall to the People’s Army of Vietnam and the Viet Cong. A reference narrative says the capture by North Vietnam on that day ended the Vietnam War and caused the evacuation of civilians and United States personnel. The labels differ, but the actors are northern communist forces and the place is the southern capital. Neither narrative leaves the United States still at war after the day.",
+      consequence: "The southern republic did not survive the capture. One narrative lists the northern columns that had overrun provinces on the Cambodian border before racing toward the capital. The other turns immediately to evacuation and the end of the war. Casualty figures, the renaming as Ho Chi Minh City, and later reunification policy are not common property. What both sustain is the collapse of South Vietnam and the closing of America’s Vietnam War on 30 April 1975.",
+    },
+  },
+  sources: [
+    {
+      url: "https://www.history.com/this-day-in-history/april-30/south-vietnam-surrenders",
+      publisher: "History.com",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Fall_of_Saigon",
+      publisher: "Wikipedia",
+    },
+  ],
+};
+
+export const SINCE_1945_FILL_EVENTS: EraEvent[] = [dienBienPhu1954, bayOfPigs1961, soweto1976, india1947, suez1956, berlinWall1961, prc1949, koreanWar1950, kuwait1990, israel1948, inchon1950, afghanistan1979, sixDayWar1967, tetOffensive1968, saigon1975];
 export const SINCE_1945_FILL_FIGURES: EraFigure[] = [hoChiMinh, fidelCastro, dwightDEisenhower, hectorPieterson, hastingsNdlovu, samNzima, tsietsiMashinini, jawaharlalNehru, mahatmaGandhi, gamalAbdelNasser, walterUlbricht, janosKadar, leonidBrezhnev, vladimirPutin, margaretThatcher, leopoldoGaltieri, jeremyMoore, ianMckay, maoZedong, harrySTruman, saddamHussein, davidBenGurion, douglasMacarthur, babrakKarmal];
 
 function placePoint(
@@ -1288,10 +1405,72 @@ const placed = [
       { url: 'https://en.wikipedia.org/wiki/Battle_of_Inchon', publisher: 'Wikipedia' },
     ]
   ),
+  placePoint(
+    'jerusalem_1967_place',
+    'Jerusalem',
+    'six_day_war_1967',
+    '1967-06-05',
+    'Israel',
+    'On 5 June 1967 Israel opened the Six-Day War with a preemptive aerial attack against Egypt.',
+    31.7788472,
+    35.2257856,
+    sixDayWar1967.sources
+  ),
+  placePoint(
+    'saigon_1975_place',
+    'Saigon',
+    'saigon_1975',
+    '1975-04-30',
+    'North Vietnam',
+    'On 30 April 1975 Saigon fell to North Vietnamese and Viet Cong forces.',
+    10.7737261,
+    106.7166008,
+    saigon1975.sources
+  ),
+  placePoint(
+    'saigon_1968_place',
+    'Saigon',
+    'tet_offensive_1968',
+    '1968-01-31',
+    'North Vietnam',
+    'On 30 and 31 January 1968 communist forces struck across South Vietnam, including Saigon.',
+    10.7737261,
+    106.7166008,
+    tetOffensive1968.sources
+  ),
 ];
 
-export const SINCE_1945_PLACE_LINES: EraLine[] = placed.map((item) => item.line);
-export const SINCE_1945_PLACE_LINKS: EraLink[] = placed.map((item) => item.link);
+const falklands1982March: EraLine = {
+  id: 'falklands_1982_march',
+  name: 'San Carlos to Goose Green',
+  from: '1982-04-02',
+  to: '1982-05-28',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'British forces landed at San Carlos, then fought at Goose Green as the task force advanced across East Falkland.',
+  waypoints: [
+    { name: 'San Carlos', lat: -51.5747284, lng: -59.0324012 },
+    { name: 'Goose Green', lat: -51.8276788, lng: -58.9728075 },
+  ],
+  sources: [
+    { url: 'https://www.nam.ac.uk/explore/british-army-and-falklands-war', publisher: 'National Army Museum' },
+    { url: 'https://en.wikipedia.org/wiki/Falklands_War', publisher: 'Wikipedia' },
+  ],
+};
+
+const falklands1982MarchLinks: EraLink[] = [
+  { lineId: 'falklands_1982_march', eventId: 'falklands_1982', at: 0 },
+  { lineId: 'falklands_1982_march', eventId: 'falklands_1982', at: 1 },
+];
+
+export const SINCE_1945_PLACE_LINES: EraLine[] = [
+  ...placed.map((item) => item.line),
+  falklands1982March,
+];
+export const SINCE_1945_PLACE_LINKS: EraLink[] = [
+  ...placed.map((item) => item.link),
+  ...falklands1982MarchLinks,
+];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
   const wanted = new Set(eventIds);

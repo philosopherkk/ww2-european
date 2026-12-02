@@ -30,9 +30,12 @@ import {
   margaretThatcher,
   prc1949,
   saddamHussein,
+  saigon1975,
   samNzima,
+  sixDayWar1967,
   soweto1976,
   suez1956,
+  tetOffensive1968,
   tsietsiMashinini,
   vladimirPutin,
   walterUlbricht,
@@ -216,7 +219,12 @@ const episode: EraEpisode = {
         : event,
     ),
   ],
-  lines: [...SINCE_1945_LINES, ...since1945PlacesFor(['czechoslovakia_1968']).lines, budapest1956Place, ukraine2022Place],
+  lines: [
+    ...SINCE_1945_LINES,
+    ...since1945PlacesFor(['czechoslovakia_1968', 'falklands_1982']).lines,
+    budapest1956Place,
+    ukraine2022Place,
+  ],
   figures: [
     imreNagy,
     alexanderDubcek,
@@ -228,7 +236,12 @@ const episode: EraEpisode = {
     jeremyMoore,
     ianMckay,
   ],
-  links: [...SINCE_1945_LINKS, ...since1945PlacesFor(['czechoslovakia_1968']).links, budapest1956Link, ukraine2022Link],
+  links: [
+    ...SINCE_1945_LINKS,
+    ...since1945PlacesFor(['czechoslovakia_1968', 'falklands_1982']).links,
+    budapest1956Link,
+    ukraine2022Link,
+  ],
 };
 
 const wider: EraEpisode = {
@@ -289,6 +302,16 @@ const israelInchonAfghanistan: EraEpisode = {
   links: since1945PlacesFor(['israel_1948', 'inchon_1950', 'afghanistan_1979']).links,
 };
 
+const vietnam1967_1975: EraEpisode = {
+  id: 'since-1945-vietnam-1967-1975',
+  title: 'The Six-Day War, Tet, and Saigon',
+  monthLabel: 'June 1967 – April 1975',
+  events: [sixDayWar1967, tetOffensive1968, saigon1975],
+  lines: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'saigon_1975']).lines,
+  figures: [],
+  links: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'saigon_1975']).links,
+};
+
 export const SINCE_1945 = {
-  episodes: [episode, wider, widerWorld, suezBerlinIndia, chinaKoreaKuwait, israelInchonAfghanistan] as EraEpisode[],
+  episodes: [episode, wider, widerWorld, suezBerlinIndia, chinaKoreaKuwait, israelInchonAfghanistan, vietnam1967_1975] as EraEpisode[],
 };
