@@ -1529,39 +1529,30 @@ export const culloden1746Links: EraLink[] = [
   }
 ];
 
-export const gravelines1588Place: EraLine = {
-  "id": "gravelines_1588_place",
-  "name": "Gravelines",
-  "from": "1588",
-  "to": "1588",
-  "domain": "sea",
-  "mover": "Spain",
-  "summary": "In 1588 the Spanish Armada, which had sailed from Lisbon in May, was fought off Gravelines.",
-  "waypoints": [
-    {
-      "name": "Gravelines",
-      "lat": 50.9870697,
-      "lng": 2.1273118
-    }
+export const armada1588Voyage: EraLine = {
+  id: 'armada_1588_voyage',
+  name: 'Lisbon to Gravelines',
+  from: '1588-05',
+  to: '1588-08',
+  domain: 'sea',
+  mover: 'Spain',
+  summary:
+    'In May 1588 the Spanish Armada sailed from Lisbon, anchored off Calais in August, and was fought off Gravelines.',
+  waypoints: [
+    { name: 'Lisbon', lat: 38.7077507, lng: -9.1365919 },
+    { name: 'Calais', lat: 50.9524769, lng: 1.8538446 },
+    { name: 'Gravelines', lat: 50.9870697, lng: 2.1273118 },
   ],
-  "sources": [
-    {
-      "url": "https://www.history.com/articles/spanish-armada",
-      "publisher": "History.com"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Spanish_Armada",
-      "publisher": "Wikipedia"
-    }
-  ]
+  sources: [
+    { url: 'https://www.history.com/articles/spanish-armada', publisher: 'History.com' },
+    { url: 'https://en.wikipedia.org/wiki/Spanish_Armada', publisher: 'Wikipedia' },
+  ],
 };
 
-export const gravelines1588Links: EraLink[] = [
-  {
-    "lineId": "gravelines_1588_place",
-    "eventId": "spanish_armada_1588",
-    "at": 0
-  }
+export const armada1588Links: EraLink[] = [
+  { lineId: 'armada_1588_voyage', eventId: 'spanish_armada_1588', at: 0 },
+  { lineId: 'armada_1588_voyage', eventId: 'spanish_armada_1588', at: 1 },
+  { lineId: 'armada_1588_voyage', eventId: 'spanish_armada_1588', at: 2 },
 ];
 
 export const vienna1683Place: EraLine = {
@@ -2217,3 +2208,194 @@ export const quebec1608Links: EraLink[] = [
     "at": 0
   }
 ];
+
+export const goa1510: EraEvent = {
+  id: 'goa_1510',
+  date: '1510-02-17',
+  precision: 'day',
+  title: 'Portuguese conquest of Goa',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Portugal', 'Bijapur'],
+  figures: ['afonso_de_albuquerque'],
+  note: 'One account dates the occupation to 17 February 1510. The other dates 1510 and names Timayya, without the civil day. Both name Afonso de Albuquerque and a Bijapur enemy.',
+  mapNote:
+    'Velha Goa, or Old Goa, is where the Portuguese made their permanent Indian settlement after Albuquerque took the town in 1510.',
+  levels: {
+    primary: {
+      cause: 'Afonso de Albuquerque, governor of Portuguese India, led a Portuguese fleet to take Goa from the Bijapur sultans.',
+      what: 'On 17 February 1510 Albuquerque occupied Goa and began a permanent Portuguese settlement at Velha Goa.',
+      consequence: 'Portugal then held Goa as its chief base on the Indian coast.',
+    },
+    secondary: {
+      cause:
+        'Albuquerque aimed to hold a harbour on the Indian coast against Muslim rulers. One account says he took Goa from the Bijapur sultans with help from a local ruler called Timayya. The other says he stormed the town after the Bijapur garrison had gone to war elsewhere. Timayya’s name is in one account only. The cause both support is Albuquerque’s expedition to capture Goa from Bijapur.',
+      what:
+        'The Portuguese conquest of Goa fell in 1510. One account says Albuquerque formally occupied the town on 17 February, with no resistance. The other says he defeated the Bijapur sultans and set up a permanent settlement at Velha Goa, or Old Goa. A first occupation lost in the same year is told in one account only. The action both record is Albuquerque’s capture of Goa in 1510 and a lasting Portuguese base there.',
+      consequence:
+        'Goa became Portugal’s capital in India in both tellings. One goes on to Malacca and other ports. The other speaks of a Portuguese colony lasting to modern times. Those wider arcs are not one claim. The result both share is Portuguese rule at Goa from 1510.',
+    },
+    university: {
+      cause:
+        'Goa sat on the route Albuquerque wanted for Portuguese trade in the Indian Ocean. Bijapur held the town when his fleet arrived. One narrative names Timayya as the local sovereign on whose behalf Albuquerque struck at the sultans. The other describes spies inside the walls and a weakened garrison after the sultan’s army had marched away. Counts of men and ships stay in a single narrative. What both allow is Albuquerque’s decision to seize Goa from Bijapur in 1510.',
+      what:
+        'Both narratives give the year 1510 and Albuquerque as victor. One fixes the occupation to 17 February and says it met no resistance when he entered. The other says he defeated the Bijapur sultans and founded a permanent settlement at Velha Goa, without repeating the day. A loss and recapture later in 1510 appear only in the battle narrative. The day therefore stays with one publisher, while the year and the place are common. The course stated from both is Albuquerque’s capture of Goa in 1510.',
+      consequence:
+        'Velha Goa served as the Portuguese seat in India thereafter. One narrative ties the port to later conquests across the ocean, including Malacca. The other treats the colony as the start of Estado da Índia and names it the capital once the sultan of Bijapur was beaten. Fort names, inquisition stories, and figures for artillery belong to later pages and are not merged here. The consequence both support is a durable Portuguese settlement at Goa after 1510.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Portuguese_conquest_of_Goa', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Portuguese_India', publisher: 'New World Encyclopedia' },
+  ],
+};
+
+export const malacca1511: EraEvent = {
+  id: 'malacca_1511',
+  date: '1511',
+  precision: 'year',
+  title: 'Capture of Malacca',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Portugal', 'Malacca'],
+  figures: ['afonso_de_albuquerque'],
+  note: 'One account dates the conquest to 15 August 1511. The other says Malacca was taken by 24 August 1511. Both name Afonso de Albuquerque and the year 1511.',
+  mapNote:
+    'Malacca City controlled the Strait of Malacca, where Albuquerque landed his fleet to take the port in 1511.',
+  levels: {
+    primary: {
+      cause: 'Afonso de Albuquerque sailed from Goa with a Portuguese fleet to seize the port of Malacca.',
+      what: 'In 1511 Afonso de Albuquerque’s fleet stormed Malacca and conquered the city after fighting its defenders.',
+      consequence:
+        'Portugal then controlled Malacca and the strait that carried much trade between China and India.',
+    },
+    secondary: {
+      cause:
+        'Malacca commanded the narrow sea road between China and India. Albuquerque, as governor of Portuguese India, aimed to take that port for the crown. One account says he left Goa in April 1511 with more than a thousand men. The other says he sailed from Goa with a smaller force in the spring of that year. Ship counts differ and are not used. The cause both support is his voyage from India to attack Malacca.',
+      what:
+        'The Capture of Malacca belongs to 1511. One account says he conquered the city of Malacca in that year. The other says he took the place by 24 August after a hard fight through July. A day in August on the Malay calendar is in the battle narrative only. The shared result is Albuquerque’s conquest of Malacca in 1511.',
+      consequence:
+        'The Portuguese stayed in Malacca and used it as an eastern base. One account says he prepared the defences before leaving that November. The other lists the port among permanent trading posts. The consequence both record is Portuguese possession of Malacca after 1511.',
+    },
+    university: {
+      cause:
+        'The sultanate at Malacca taxed the strait that linked Indian and Chinese trade. Albuquerque judged that no Portuguese empire in the East could stand without that harbour. Both narratives place him at the head of the expedition from Goa. Diplomatic messages, Chinese merchants, and Gujarati allies are told at length on one side. They are not required for the cause stated here. What both narratives support is his decision to attack Malacca in 1511.',
+      what:
+        'Fighting ran through the summer of 1511. One narrative gives a civil date in August and describes a storming of the bridge and walls. The other says he conquered Malacca by 24 August after severe fighting throughout July, without the Malay date. Strength figures and lists of captives differ. The year 1511 and Albuquerque as conqueror are what remain common. Neither narrative denies that the town fell to his fleet that year.',
+      consequence:
+        'Malacca passed to Portugal and the sultan fled. One narrative treats the sack as orderly and notes later embassies from other Asian rulers who brought gifts to the king of Portugal. The other stresses slaughter ordered against defenders when the town was taken. Those moral judgments are not both printed, so they stay out of the result. The outcome both accept is Portuguese rule at Malacca from 1511.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Capture_of_Malacca_(1511)', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Afonso_de_Albuquerque', publisher: 'New World Encyclopedia' },
+  ],
+};
+
+export const downs1639: EraEvent = {
+  id: 'downs_1639',
+  date: '1639-10-21',
+  precision: 'day',
+  title: 'Battle of the Downs',
+  kind: 'battle',
+  fronts: ['north_sea'],
+  countries: ['Spain', 'Netherlands'],
+  figures: ['maarten_tromp'],
+  note: 'One account dates the battle 21 October 1639 and describes fireships in the Downs. The other names Lieutenant-Admiral Maarten Tromp as victor without repeating the day.',
+  levels: {
+    primary: {
+      cause: 'Spain sent a great fleet to Flanders, and the Dutch under Maarten Tromp sailed to fight it.',
+      what: 'On 21 October 1639 the Dutch attacked the Spanish fleet in the Downs with fireships.',
+      consequence: 'The Dutch won the Battle of the Downs, and Spain lost the fleet.',
+    },
+    secondary: {
+      cause:
+        'The Eighty Years’ War still tied Spain to the southern Netherlands. In 1639 Madrid sent another armada toward Flanders. The Dutch Republic met that fleet at sea. One account compares the Spanish force to the Armada of 1588. The other calls it a second armada bound for Flanders. The cause both support is Spain’s naval expedition and the Dutch decision to attack it.',
+      what:
+        'The Battle of the Downs was fought on 21 October 1639 during the Eighty Years’ War. One account says the Dutch entered the Downs and assailed the Spanish with fireships. The other says the armada was defeated by Lieutenant-Admiral Maarten Tromp in the Battle of the Downs, without repeating the calendar day. Tromp’s rank is spelled out only on that page. The date and the place in the Downs are what both narratives share.',
+      consequence:
+        'Spain’s fleet was broken, and Dutch sea power advanced. One account says the victory ended Spanish dominance in the Atlantic. The other treats it as a turning point in the long revolt. Loss figures differ. The shared result is defeat of the Spanish armada in the Downs.',
+    },
+    university: {
+      cause:
+        'Flanders still needed Spanish reinforcements by sea while the northern provinces fought for independence. The fleet of 1639 was meant to carry men and supplies through the Channel. Tromp commanded the Dutch side in the fight that followed. Spanish commanders, English neutrality, and the anchorage between Dover and Deal are set out on one page. The other keeps to the strategic outline of the war. The cause both allow is a Spanish relief fleet and a Dutch naval response in 1639.',
+      what:
+        'On 21 October 1639 fighting broke out in the Downs, the roadstead off the Kent coast. One narrative has the Dutch enter that anchorage and attack with fireships. The other ascribes victory to Tromp at the Battle of the Downs. Days earlier in the same month appear in a single narrative. Only 21 October is carried here. The action common to both is a Dutch victory over the Spanish fleet in the Downs in 1639.',
+      consequence:
+        'The armada did not reach Flanders intact. One account treats the day as the end of Spain’s naval supremacy in northern waters. The other links it to the Republic’s growing strength at sea and to its wider rivalry with Madrid. English shelter for wounded Spanish ships is told on one side only. The consequence both record is defeat of Spain’s 1639 fleet at the Downs and a blow to Spanish sea power.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Downs', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Eighty_Years%27_War', publisher: 'New World Encyclopedia' },
+  ],
+};
+
+export const afonsoDeAlbuquerque: EraFigure = {
+  id: 'afonso_de_albuquerque',
+  name: 'Afonso de Albuquerque',
+  role: 'commander',
+  country: 'Portugal',
+  allegiance: 'Portugal',
+  note: 'One account dates the occupation of Goa to 17 February 1510. The other gives only 1510. Both name his conquest of Malacca in 1511.',
+  bio: {
+    primary: 'Afonso de Albuquerque, governor of Portuguese India, took Goa in 1510 and conquered Malacca in 1511.',
+    secondary:
+      'Afonso de Albuquerque commanded Portugal’s eastern empire as governor of India. One account says he occupied Goa on 17 February 1510. The other says that in 1510 he defeated the Bijapur sultans and founded Velha Goa. Both say he conquered Malacca in 1511, though one adds a day in August. The life they share is his capture of Goa and Malacca for Portugal.',
+    university:
+      'Albuquerque was the naval officer the Portuguese crown sent to build an Indian Ocean empire. In 1510 he took Goa, dating the occupation to February in one record and to the year alone in another. In 1511 he conquered Malacca, giving a precise August day in one telling and a victory by late August in the other. Timayya, Chinese merchants, and lists of ordnance stay on single pages. What both records support is his governorship, the seizure of Goa in 1510, and the conquest of Malacca in 1511.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Portuguese_conquest_of_Goa', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Afonso_de_Albuquerque', publisher: 'New World Encyclopedia' },
+  ],
+};
+
+export const maartenTromp: EraFigure = {
+  id: 'maarten_tromp',
+  name: 'Maarten Tromp',
+  role: 'admiral',
+  country: 'Netherlands',
+  allegiance: 'Dutch Republic',
+  note: 'One account calls him Lieutenant-Admiral Maarten Tromp at the Battle of the Downs. The other dates the Dutch fireship attack to 21 October 1639 without repeating that rank.',
+  bio: {
+    primary:
+      'Maarten Tromp, as Dutch lieutenant-admiral, defeated Spain’s fleet at the Battle of the Downs on 21 October 1639.',
+    secondary:
+      'Maarten Tromp commanded the Dutch fleet that met Spain’s armada in 1639. One account names him lieutenant-admiral and says the armada was beaten in the Battle of the Downs. The other dates that battle to 21 October 1639 and describes Dutch fireships in the Downs. The rank’s full title is in one account only. Both place him at the Dutch victory of 1639.',
+    university:
+      'Tromp led the Dutch side when Spain tried again to reinforce Flanders by sea. One narrative calls him Lieutenant-Admiral Maarten Tromp and credits him with defeating the armada in the Battle of the Downs. The battle narrative sets the same fight on 21 October 1639 off the Kent coast, with fireships in the Downs, and does not repeat his rank in the same words. Casualty figures and English neutrality belong to that narrative alone. The career both allow is his command in the Dutch victory at the Downs in 1639.',
+  },
+  sources: [
+    { url: 'https://www.newworldencyclopedia.org/entry/Eighty_Years%27_War', publisher: 'New World Encyclopedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Downs', publisher: 'Wikipedia' },
+  ],
+};
+
+export const goa1510Place: EraLine = {
+  id: 'goa_1510_place',
+  name: 'Goa',
+  from: '1510-02-17',
+  to: '1510-02-17',
+  domain: 'sea',
+  mover: 'Portugal',
+  summary: 'On 17 February 1510 Afonso de Albuquerque occupied Goa on the Indian coast.',
+  waypoints: [{ name: 'Old Goa', lat: 15.5023329, lng: 73.9117432 }],
+  sources: goa1510.sources,
+};
+
+export const goa1510Links: EraLink[] = [{ lineId: 'goa_1510_place', eventId: 'goa_1510', at: 0 }];
+
+export const malacca1511Place: EraLine = {
+  id: 'malacca_1511_place',
+  name: 'Malacca',
+  from: '1511',
+  to: '1511',
+  domain: 'sea',
+  mover: 'Portugal',
+  summary: 'In 1511 Afonso de Albuquerque’s fleet conquered Malacca at the Strait of Malacca.',
+  waypoints: [{ name: 'Malacca', lat: 2.1942647, lng: 102.2486651 }],
+  sources: malacca1511.sources,
+};
+
+export const malacca1511Links: EraLink[] = [{ lineId: 'malacca_1511_place', eventId: 'malacca_1511', at: 0 }];
