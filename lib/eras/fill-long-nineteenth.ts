@@ -1512,17 +1512,22 @@ export const pyramids1798Links: EraLink[] = [
 export const assaye1803Place: EraLine = {
   id: 'assaye_1803_place',
   name: 'Assaye',
-  from: '1803-09-23',
+  from: '1803-03',
   to: '1803-09-23',
   domain: 'land',
   mover: 'Britain',
-  summary: 'On 23 September 1803 Arthur Wellesley’s British and Indian troops defeated a Maratha army at Assaye.',
-  waypoints: [{ name: 'Assaye', lat: 20.2468877, lng: 75.8884156 }],
+  summary:
+    'Wellesley marched on Poona in March 1803, took the fort at Ahmednagar in August, and on 23 September 1803 defeated a Maratha army at Assaye.',
+  waypoints: [
+    { name: 'Poona', lat: 18.5213738, lng: 73.8545071 },
+    { name: 'Ahmednagar', lat: 19.0929520, lng: 74.7493451 },
+    { name: 'Assaye', lat: 20.2468877, lng: 75.8884156 },
+  ],
   sources: assaye1803.sources,
 };
 
 export const assaye1803Links: EraLink[] = [
-  { lineId: 'assaye_1803_place', eventId: 'assaye_1803', at: 0 },
+  { lineId: 'assaye_1803_place', eventId: 'assaye_1803', at: 2 },
 ];
 
 export const balaclava1854Place: EraLine = {
