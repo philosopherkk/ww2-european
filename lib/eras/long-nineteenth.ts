@@ -369,6 +369,26 @@ const rorkesDrift1879Links: EraLink[] = [
   { lineId: 'rorkes_drift_1879_place', eventId: 'rorkes_drift_1879', at: 0 },
 ];
 
+const rorkeIsandlwana1879: EraLine = {
+  id: 'rorke_isandlwana_1879',
+  name: 'The Centre Column from Rorke’s Drift to Isandlwana',
+  from: '1879-01-11',
+  to: '1879-01-22',
+  domain: 'land',
+  mover: 'Britain',
+  summary:
+    'The Centre Column crossed the Buffalo River at Rorke’s Drift on 11 January 1879 and came into camp below Isandlwana, where the Zulu army struck on 22 January.',
+  waypoints: [
+    { name: 'Rorke’s Drift', lat: -28.3492446, lng: 30.5323841 },
+    { name: 'Isandlwana', lat: -28.3516815, lng: 30.6516588 },
+  ],
+  sources: isandlwana1879.sources,
+};
+
+const rorkeIsandlwana1879Links: EraLink[] = [
+  { lineId: 'rorke_isandlwana_1879', eventId: 'isandlwana_1879', at: 1 },
+];
+
 const littleBighorn1876Place: EraLine = {
   id: 'little_bighorn_1876_place',
   name: 'Little Bighorn',
@@ -393,9 +413,9 @@ const isandlwana: EraEpisode = {
     isandlwana1879,
     { ...rorkesDrift1879, figures: ['john_chard', 'gonville_bromhead'] },
   ],
-  lines: [...mapFor(['isandlwana_1879']).lines, rorkesDrift1879Place],
+  lines: [...mapFor(['isandlwana_1879']).lines, rorkesDrift1879Place, rorkeIsandlwana1879],
   figures: [johnChard, gonvilleBromhead],
-  links: [...mapFor(['isandlwana_1879']).links, ...rorkesDrift1879Links],
+  links: [...mapFor(['isandlwana_1879']).links, ...rorkesDrift1879Links, ...rorkeIsandlwana1879Links],
 };
 
 const fill: EraEpisode = {
