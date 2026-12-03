@@ -503,6 +503,63 @@ const roundEight: EraEpisode = {
   links: [{ lineId: 'zab_750_place', eventId: 'battle_of_the_zab_750', at: 0 }],
 };
 
+export const pliska811: EraEvent = {
+  id: 'pliska_811',
+  date: '0811-07-26',
+  precision: 'day',
+  title: 'Pliska burned, the Byzantine army destroyed',
+  kind: 'battle',
+  fronts: ['balkans'],
+  countries: ['Byzantine Empire', 'First Bulgarian Empire'],
+  figures: [],
+  note: "The two accounts agree that the capital was burned in 811 and that the emperor died on 26 July, and they differ on the ground of the last fight, which one places at a pass in the eastern Balkans and the other leaves unnamed.",
+  mapNote: "The mark sits on the plain at Pliska, the earthwork capital of Khan Krum north-east of the Balkan Mountains, which Nicephorus I burned in July 811 and from which his army retired into the passes where it was destroyed.",
+  levels: {
+    primary: {
+      cause: "The emperor Nicephorus I wanted Bulgarian territory back inside the empire, so in the summer of 811 he led a great army north across the Balkan Mountains onto the plain where the Bulgar capital stood.",
+      what: "His troops burned Pliska and seized its treasury, then turned for home. Khan Krum blocked the mountain passes, and on 26 July the retreating army was trapped in a valley and cut down, the emperor with it.",
+      consequence: "The army was gone, the emperor’s skull was made into a drinking cup, and for more than a century Byzantine emperors kept their troops south of the Balkans.",
+    },
+    secondary: {
+      cause: "Nicephorus I had come to the throne in 802 with a program of taxation and rearmament, and he treated the Bulgars as a border question to be settled once. A campaign in 807 stopped at Adrianople, and in the spring of 811 he advanced again, this time with the field armies of Thrace and Asia Minor under his own command and his son Staurakios associated as co-emperor. Krum sent envoys offering terms; the emperor refused and pressed into the plains of northeastern Bulgaria, where the Bulgar capital stood undefended.",
+      what: "The sack of Pliska was thorough: the treasury was locked under imperial guard while the army dispersed over the countryside after plunder. That delay proved fatal. Krum called up his forces and closed the passes through the eastern Balkans, and for several days the Romans were struck in the defiles by night and by day. On 26 July the army in the valley was destroyed. Accounts differ about how the emperor died, but his body was identified afterwards.",
+      consequence: "The defeat emptied the treasury and left the frontier bare. Staurakios was carried off crippled and ruled only weeks before Alexios took his place, and Krum raided Thrace for years, dying in April 814 while preparing to invest Constantinople itself.",
+    },
+    university: {
+      cause: "The campaign must be read against the fiscal program of Nicephorus I, whose church policy and new land registers had already made him enemies in Constantinople, and against the Bulgar state under Krum, which had absorbed the Avar remnant after 805. The emperor rejected Krum’s terms, as the Bulgar tradition preserved by later Byzantine writers reports, and marched on the capital without securing the exits. Advancing into an open plain and retiring through defiles with a large unarmed following and heavy loot is the operational core of what followed.",
+      what: "The sources divide between a court tradition that stresses the burning of the capital and a monastic tradition hostile to Nicephorus that reads the disaster as divine judgement. The topography is contested: the fighting is placed at the capital itself and at a pass in the eastern Balkans, most often identified with the Varbitza, and no excavation has fixed the field. What the accounts agree on is the sequence, the sack, the blocked exits, days of attacks in the defile, and the death of the emperor with almost his whole army on 26 July 811.",
+      consequence: "The consequences were structural rather than dynastic. Byzantine campaigning north of the Balkans was suspended for more than a century, the Bulgars filled the vacuum westward and south into Macedonia and Thessaly, and the memory of 811 conditioned later Byzantine strategy on the peninsula. The episode entered Bulgarian memory as a founding victory, while in Byzantine writing it served as a cautionary tale about imperial greed and the peril of retiring through closed ground.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Pliska', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Krum', publisher: 'Britannica' },
+  ],
+};
+
+const pliska811Place: EraLine = {
+  id: 'pliska_811_place',
+  name: 'Pliska',
+  from: '0811-07-26',
+  to: '0811-07-26',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  summary:
+    'In July 811 Nicephorus I burned the earthwork capital of Pliska and retired through the eastern Balkan passes, where Khan Krum destroyed his army.',
+  waypoints: [{ name: 'Pliska', lat: 43.3620649, lng: 27.1248256 }],
+  sources: pliska811.sources,
+};
+
+const roundNine: EraEpisode = {
+  id: 'pliska-811',
+  title: 'The Burning of Pliska',
+  monthLabel: 'Year 811',
+  events: [pliska811],
+  lines: [pliska811Place],
+  figures: [],
+  links: [{ lineId: 'pliska_811_place', eventId: 'pliska_811', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine] as EraEpisode[],
 };
