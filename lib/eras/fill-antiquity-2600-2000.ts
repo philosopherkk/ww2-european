@@ -634,6 +634,52 @@ const ishbiErraIsinPlace: EraLine = {
   sources: ishbiErraIsin.sources,
 };
 
+export const eshnunna2026: EraEvent = {
+  id: 'eshnunna_2026',
+  date: '-2026',
+  precision: 'year',
+  title: 'Eshnunna stops obeying the Third Dynasty of Ur',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Eshnunna'],
+  figures: [],
+  note: "Both accounts give the same sequence and only the longer one prints a year, so the break stands at c. 2026 BC. That account has the city lose its independence within a generation, when Ishbi-Erra of Isin defeated Subartu and set up Nur-ahum, while the shorter account leaves independence standing until Hammurabi took the city; both statements are in print and the card keeps them apart. The fifteen years reckoned for a state named Warum come from later copies of a local list, not from a narrated event. The law tablets that carry the city’s name were found at Abu Harmal near Baghdad, not at the city itself.",
+  mapNote: "Both accounts put this at the same city in the Diyala valley, so the point sits at Eshnunna, now called Tell Asmar. Nothing is drawn to Ur or Isin: neither account gives an ordered march between them and the city, and the break with Ur was made by changing a calendar and a title.",
+  levels: {
+    primary: {
+      cause: "The city of Eshnunna in the Diyala valley was governed for the Third Dynasty of Ur, and when that dynasty collapsed its own governor stopped obeying the south.",
+      what: "Around 2026 BC the ruler Ituria’s son gave up the governor’s title and called himself king, and he swapped Ur’s calendar for a local one. Eshnunna then ruled itself.",
+      consequence: "Eshnunna became one of the small independent kingdoms that took Ur’s place, keeping its own rulers and its own god until Babylon took the city centuries later.",
+    },
+    secondary: {
+      cause: "Eshnunna sat in the Diyala valley north-west of Sumer and belonged to Ur’s world. The shorter account says the city was the seat of a governor during the Third Dynasty of Ur; the longer one names those governors, with Ituria in office late in the reign of Shu-Sin. The break came when Ur lost its outlying cities under Ibbi-Sin. The longer account dates the local step to 2026 BC, when Ituria’s son Šu-ilišu replaced the calendar of Ur with one of the city’s own and stopped styling himself governor.",
+      what: "The change was made in titles and in reckoning rather than in battle. Šu-ilišu took the title of king and the epithet beloved of Tishpak, the god of the city, and rulers after him styled themselves the steward of Eshnunna on behalf of that god. The longer account then has the city hold out as an independent state for about fifteen years under the name Warum before Subartu seized it and probably expelled its ruler. Ishbi-Erra of Isin defeated Subartu and set up Nur-ahum, whose bricks name him governor of Eshnunna.",
+      consequence: "The result was a Diyala kingdom with its own gods and its own dating, one of several that filled the space left by Ur, and the shorter account compresses this to one clause, that after the collapse of Ur the city became independent. Its later history is given the same way, conquest by Hammurabi of Babylonia and then decline. The longer account adds the device by which the city kept its identity, the stewardship of Tishpak, and records that a law code associated with Eshnunna was written down well before the code of Hammurabi.",
+    },
+    university: {
+      cause: "The sources handle a political transition with no battle in it, and their asymmetry is the point. The shorter account supplies the framework in one sentence, a governor’s seat under the Third Dynasty of Ur and independence after that dynasty collapsed, while the longer one supplies dated internal evidence, a calendar substituted in 2026 BC, a change of title from ensi to lugal, and an epithet naming Tishpak. Those are administrative acts datable from local documents, so the episode shows how imperial collapse registered in a provincial town, and the two accounts agree on the sequence even though only one prints a year. The king list of Eshnunna is known from later copies, so the fifteen years of a state named Warum is a chronologist’s construction rather than a narrated event.",
+      what: "Two difficulties belong to the reader rather than being smoothed away. The longer account states that Ishbi-Erra of Isin defeated Subartu in his ninth year and installed Nur-ahum, which ends Eshnunna’s independence within a generation under Isinite pressure, while the shorter account leaves independence standing until the Babylonian conquest centuries later; both statements are in print and they are not the same periodisation. The numbers differ in kind too, since about fifteen years for the state of Warum is calculated from year names, whereas the 2026 BC date rests on similar evidence read by another scholar. Excavation carries part of the weight: the Oriental Institute’s work at Tell Asmar established the sequence of occupation, and the two law tablets bearing the city’s name were found at Abu Harmal near Baghdad.",
+      consequence: "The episode is used in two distinct literatures. Assyriologists treat it as one node in the chronology between Ur III and the Old Babylonian kingdom, where the date of Eshnunna’s independence fixes the relative chronology of Isin, Larsa and the Diyala, and where the law tablets found near Baghdad are read against the code of Hammurabi to trace earlier legal practice, a use the shorter account records when it says the differences between the two codes illuminate that development. Historians of imperial collapse read the same evidence differently, as the record of a provincial seat that kept its administrative vocabulary, its temple-building and its civic god after the centre that had appointed its governors disappeared, with the stewardship of Tishpak standing in for a claim to sovereignty its rulers declined to state as kingship for long.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Eshnunna", publisher: "Wikipedia" },
+    { url: "https://web.archive.org/web/2026/https://www.britannica.com/place/Eshnunna", publisher: "Encyclopaedia Britannica" },
+  ],
+};
+
+const eshnunna2026Place: EraLine = {
+  id: 'eshnunna_2026_place',
+  name: 'Eshnunna',
+  from: '-2026',
+  to: '-2026',
+  domain: 'land',
+  mover: 'Eshnunna',
+  summary: "The Diyala city of Eshnunna stopped reckoning by the calendar of Ur about 2026 BC and took its own title.",
+  waypoints: [{ name: 'Eshnunna', lat: 33.4854617, lng: 44.7286194 }],
+  sources: eshnunna2026.sources,
+};
+
 const ebla2240: EraEvent = {
   id: 'ebla_2240',
   date: '-2240',
@@ -749,6 +795,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   urNammuDynasty,
   naplanumLarsa,
   ishbiErraIsin,
+  eshnunna2026,
   urElam2004,
 ];
 
@@ -775,6 +822,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   urNammuDynastyPlace,
   naplanumLarsaPlace,
   ishbiErraIsinPlace,
+  eshnunna2026Place,
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
@@ -789,4 +837,5 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'ur_elam_place', eventId: 'ur_elam_2004', at: 0 },
   { lineId: 'naplanum_larsa_place', eventId: 'naplanum_larsa', at: 0 },
   { lineId: 'ishbi_erra_isin_place', eventId: 'ishbi_erra_isin', at: 0 },
+  { lineId: 'eshnunna_2026_place', eventId: 'eshnunna_2026', at: 0 },
 ];
