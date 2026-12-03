@@ -274,8 +274,12 @@ const issus333Place: EraLine = {
   to: '-333-11-05',
   domain: 'land',
   mover: 'Macedon',
-  summary: 'On 5 November 333 BCE Alexander defeated Darius III at Issus in southern Anatolia.',
-  waypoints: [{ name: 'Dörtyol', lat: 36.835312, lng: 36.227408 }],
+  summary:
+    'In 333 BCE Alexander marched his army from Tarsus in Cilicia to Issus, and on 5 November there defeated Darius III.',
+  waypoints: [
+    { name: 'Tarsus', lat: 36.9164834, lng: 34.895149 },
+    { name: 'Dörtyol', lat: 36.835312, lng: 36.227408 },
+  ],
   sources: issus333.sources,
 };
 
@@ -286,8 +290,12 @@ const hydaspes326Place: EraLine = {
   to: '-326',
   domain: 'land',
   mover: 'Macedon',
-  summary: 'In 326 BCE Alexander crossed the Hydaspes and defeated Porus on the river now called the Jhelum.',
-  waypoints: [{ name: 'Jhelum', lat: 32.9247256, lng: 73.719388 }],
+  summary:
+    'In 326 BCE Alexander led his army and that of his ally Ambhi of Taxila down to the Hydaspes, and crossed it to defeat Porus near the modern Jhelum.',
+  waypoints: [
+    { name: 'Taxila', lat: 33.7474551, lng: 72.8073364 },
+    { name: 'Jhelum', lat: 32.9247256, lng: 73.719388 },
+  ],
   sources: hydaspes326.sources,
 };
 
@@ -349,8 +357,8 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
 
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'granicus_334_place', eventId: 'granicus_334', at: 0 },
-  { lineId: 'issus_333_place', eventId: 'issus_333', at: 0 },
-  { lineId: 'hydaspes_326_place', eventId: 'hydaspes_326', at: 0 },
+  { lineId: 'issus_333_place', eventId: 'issus_333', at: 1 },
+  { lineId: 'hydaspes_326_place', eventId: 'hydaspes_326', at: 1 },
   { lineId: 'alexander_death_323_place', eventId: 'alexander_death_323', at: 0 },
   { lineId: 'corupedium_281_place', eventId: 'corupedium_281', at: 0 },
   { lineId: 'raphia_217_place', eventId: 'raphia_217', at: 0 },
