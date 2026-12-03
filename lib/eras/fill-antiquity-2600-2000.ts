@@ -469,6 +469,99 @@ const urNammuDynastyPlace: EraLine = {
   sources: urNammuDynasty.sources,
 };
 
+export const ishbiErraIsin: EraEvent = {
+  id: 'ishbi_erra_isin',
+  date: '-2017',
+  precision: 'year',
+  title: 'Ishbi-Erra founds the dynasty of Isin',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Isin'],
+  figures: [],
+  note: 'One account dates the founding to about 2017 BC and the other prints a reign beginning c. 2018 BC, a year earlier; the spread is not resolved, so the founding stands at c. 2017 BC. The seizure by Ibbi-Sin’s eighth year, when regnal year-names began, is printed on one side only, as is the origin at Mari. The Elamite capture of Ur itself belongs to another card’s day.',
+  mapNote: 'Isin, on the middle Euphrates south of Babylon, where Ishbi-Erra founded a dynasty about 2017 BC; its first kings claimed authority over Ur to the south.',
+  levels: {
+    primary: {
+      cause: 'By the reign of Ibbi-Sin of Ur, Elam was at war with the kingdom and a rival was rising among its own officials.',
+      what: 'About 2017 BC Ishbi-Erra gained control of Isin and began dating the years by his own names, founding the dynasty of Isin.',
+      consequence: 'The dynasty of Isin lasted over two centuries, and its first kings claimed authority over Ur to the south.',
+    },
+    secondary: {
+      cause: 'The Third Dynasty of Ur ended under Ibbi-Sin, who was waging war in Elam when an ambitious rival stepped forward. That rival, Ishbi-Erra, came from Mari and had served the kings of Ur. As the war pressed, he made his move at Isin. Both accounts open with the same frame: a kingdom overextended in war, and a high official planting his own flag in a city of that kingdom.',
+      what: 'The takeover is dated in the accounts to about 2017 BC, near the end of Ur’s third dynasty. One account says Ishbi-Erra wrested control of Isin by Ibbi-Sin’s eighth year and began assigning his own regnal year-names, the mark of a ruler in practice. It also prints a reign beginning c. 2018 BC, a year earlier than the founding date the other account gives, so the count is kept to one place: the dynasty of Isin founded by Ishbi-Erra. His origin at Mari sits on these same pages.',
+      consequence: 'The new dynasty of Isin lasted over two centuries. Its first five rulers, a line of Amorite kings, claimed authority over the city of Ur to the south, the old capital whose dynasty had just failed. The fall of Ur itself is another day’s story. What remains here is Ishbi-Erra’s founding of Isin and the long line that began with it.',
+    },
+    university: {
+      cause: 'Two accounts frame the end of the Third Dynasty of Ur from different pages. One states that Ibbi-Sin was waging war in Elam when an ambitious rival came forward in the person of Ishbi-Erra from Mari, presumably a general or high official of the kingdom. The other prints the dynasty of Isin as founded by Ishbi-Erra, with a reign given from c. 2018 to c. 1985 BC, and places the practical seizure of Isin by Ibbi-Sin’s eighth year, when regnal year-names began. Details drawn from a single king-list or archive are not repeated by the other. The cause kept is the Elamite war, the official from Mari, and the city of Isin.',
+      what: 'The shared action is the founding of the first dynasty of Isin by Ishbi-Erra near the end of Ur III rule. One account dates it about 2017 BC; the other prints a reign beginning c. 2018 BC and dates the effective break by Ibbi-Sin’s eighth year. The one-year spread between those printed figures is kept out of the shared story, so the founding stands as c. 2017 BC. Both accounts keep him an Amorite ruler of a line whose first five kings claimed authority over Ur to the south, and both name Mari as his origin. Letters, fortresses, and grain drawn from one chronicle are left there.',
+      consequence: 'Each account carries the founding forward. One records that the First Dynasty of Isin lasted over two centuries. The other notes a line of Amorite rulers, the first five claiming authority over Ur to the south, and sets Ishbi-Erra beside the end of Ur itself, a fall whose own day and Elamite agents are told elsewhere. Those sequel campaigns and kings are not shared sentence for sentence, so they stay beyond this event. The outcome held here is the dynasty of Isin, founded by Ishbi-Erra, succeeding the old kingdom at the middle Euphrates.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ishbi-Erra', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Isin', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Ishbi-Erra', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const naplanumLarsa: EraEvent = {
+  id: 'naplanum_larsa',
+  date: '-2025',
+  precision: 'year',
+  title: 'Naplanum opens the dynasty of Larsa',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Larsa'],
+  figures: [],
+  note: 'The start of the reign, c. 2025 BC, is printed the same in both accounts; the close differs by a year (2004 against 2005 BC) and is not printed. One account notes that no contemporary year-names or inscriptions verify Naplanum as king, since Larsa seems to have remained part of Ibbi-Sin’s kingdom, while the other treats the dynasty as independent. A later Larsa narrative credits a successor with the open break from Ur; that act belongs to another day.',
+  mapNote: 'Larsa, a southern city near the old kingdom’s archives, whose independent line was inaugurated by Naplanum about 2025 BC, a contemporary of Ishbi-Erra at Isin.',
+  levels: {
+    primary: {
+      cause: 'As the Third Dynasty of Ur weakened, its provinces kept their own officials in office, and one of them rose at a southern city.',
+      what: 'About 2025 BC a ruler named Naplanum began the line of Larsa, still recorded in the documents of Ur in his own time.',
+      consequence: 'A long line of kings followed at Larsa, and its rival Isin was founded by his contemporary, Ishbi-Erra.',
+    },
+    secondary: {
+      cause: 'The kingdom of the Third Dynasty of Ur still recorded Naplanum in its administrative texts while he governed at Larsa. In the same generation, Ishbi-Erra founded a rival dynasty at Isin, and the two cities grew up side by side as Ur’s power failed. Both accounts open with that moment: a provincial official at the edge of a failing kingdom, and a southern city whose line would begin under him.',
+      what: 'One account calls Naplanum the first ruler of the city-state of Larsa, c. 2025-2004 BC, and prints the caution that no contemporary year-names or inscriptions verify him as king, since Larsa seems to have remained part of Ibbi-Sin’s kingdom. The other, writing of the city itself, calls the dynasty independent and inaugurated by a king named Naplanum, and later calls him a contemporary of Ishbi-Erra of Isin. The start of the reign agrees in both; the end year and the exact status do not, so only the beginning is kept.',
+      consequence: 'Naplanum was succeeded at Larsa by a long line of kings, many of whom exercised great authority in Babylonia, and the city’s most prosperous period came under that dynasty. The later quarrels of Larsa with Isin, and the city’s final fall, belong to other days. What remains here is the inauguration of the line of Larsa about 2025 BC, under a ruler the documents of Ur still recorded as one of their own.',
+    },
+    university: {
+      cause: 'Two narratives meet in the last generation of the Ur III realm. In the first, a city’s best era is tied to a free royal house begun by Naplanum, whose days ran from roughly 2025 to roughly 2005 BC, and a contemporary of his, Ishbi-Erra, is said to have opened a branch at rival Isin. The second works from king-lists and archives, naming Naplanum first ruler of that settlement yet warning that contemporary year-names and inscriptions are lacking, and that the place probably still sat inside Ibbi-Sin’s realm at the time. Both hold the same generation and the same southern locale. Kept as cause: a southern town starting its own house of rulers while the failing old realm still wrote its governors into documents.',
+      what: 'The action held in common is Naplanum opening the Larsa house around 2025 BC, with the start year identical in both tellings. They differ at the close, 2004 BC against 2005 BC, so that end is left out of the common telling. They differ in status too: one plainly calls him first ruler of the settlement, while the other concedes the house its freedom yet notes missing contemporary records. A later local tradition credits a successor with an outright break from the north, and that deed belongs to another day. What the texts both support is Naplanum founding a house at Larsa while Isin too was founded.',
+      consequence: 'Each text tracks the descendants of Naplanum. One has thirteen successors follow him, many wielding wide power across Babylonia, and says the place enjoyed its richest era under that house. The second runs the sequence on to later masters and their feuds with Isin and Babylon, which the first does not tell in matching sentences. Those expeditions and the eventual ruin of the town are left beyond this event. Held as outcome: the royal house at Larsa, begun near 2025 BC, rising while the house of Ishbi-Erra rose beside it.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Naplanum', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Larsa', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const naplanumLarsaPlace: EraLine = {
+  id: 'naplanum_larsa_place',
+  name: 'Larsa',
+  from: '-2025',
+  to: '-2025',
+  domain: 'land',
+  mover: 'Larsa',
+  summary: 'A ruler named Naplanum opened the independent line of Larsa about 2025 BC, still recorded in the documents of Ur.',
+  waypoints: [{ name: 'Larsa', lat: 31.2826492, lng: 45.8546285 }],
+  sources: naplanumLarsa.sources,
+};
+
+const ishbiErraIsinPlace: EraLine = {
+  id: 'ishbi_erra_isin_place',
+  name: 'Isin',
+  from: '-2017',
+  to: '-2017',
+  domain: 'land',
+  mover: 'Isin',
+  summary: 'Ishbi-Erra gained control of Isin about 2017 BC and founded a dynasty lasting over two centuries.',
+  waypoints: [{ name: 'Isin', lat: 31.8861061, lng: 45.2691131 }],
+  sources: ishbiErraIsin.sources,
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enmetenaUrlumma,
   lugalzagesiLagash,
@@ -476,6 +569,8 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   naramSinLullubi,
   utuHengalGuti,
   urNammuDynasty,
+  naplanumLarsa,
+  ishbiErraIsin,
   urElam2004,
 ];
 
@@ -496,6 +591,8 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   utuHengalGutiPlace,
   urElamPlace,
   urNammuDynastyPlace,
+  naplanumLarsaPlace,
+  ishbiErraIsinPlace,
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
@@ -505,4 +602,6 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'utu_hengal_guti_place', eventId: 'utu_hengal_guti', at: 0 },
   { lineId: 'ur_nammu_dynasty_place', eventId: 'ur_nammu_dynasty', at: 0 },
   { lineId: 'ur_elam_place', eventId: 'ur_elam_2004', at: 0 },
+  { lineId: 'naplanum_larsa_place', eventId: 'naplanum_larsa', at: 0 },
+  { lineId: 'ishbi_erra_isin_place', eventId: 'ishbi_erra_isin', at: 0 },
 ];
