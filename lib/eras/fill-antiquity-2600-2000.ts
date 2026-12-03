@@ -783,6 +783,52 @@ const urukaginaLagashPlace: EraLine = {
   sources: urukaginaLagash.sources,
 };
 
+export const rimushSumerRevolt: EraEvent = {
+  id: 'rimush_sumer_revolt',
+  date: '-2279',
+  precision: 'year',
+  title: 'Rimush reconquers the Sumerian cities',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Akkad', 'Sumer'],
+  figures: [],
+  note: "The year is not recorded. Wikipedia dates the reign c. 2279 to c. 2270 BC and the revolts belong to its opening years, while a single year-name, the year in which Adab was destroyed, survives for an unknown year of that reign. The longer account excerpted by Encyclopaedia Britannica says the surviving reports of Sargon’s son are full of battles fought in Sumer and Iran, as if there had never been a Sargonic empire. The tallies of killed and captives are royal claims set up in a monument, not a census. The city listed as KI.AN ki is thought to lie at Tell Shmet, and Adab, where the fighting was heaviest, has no accepted mound, so it is left unpinned.",
+  mapNote: "Ur is pinned, the first city his inscription names among the revolts he crushed; Adab and Zabalam, where the fighting was heaviest, have no accepted mound, so nothing is drawn east of Ur.",
+  levels: {
+    primary: {
+      cause: "Sargon died and the Sumerian cities rose against Akkad. His son Rimush had to take them back one by one.",
+      what: "He retook Ur, Umma, Adab, Lagash, Der and Kazallu. At Adab and Zabalam his own inscription claims more than fifteen thousand men killed.",
+      consequence: "The rebel governors lost their offices and their walls, and Akkad held Sumer for another generation under his brother and his nephew.",
+    },
+    secondary: {
+      cause: "When Sargon died, the empire he had built in a single lifetime looked as though it had never existed. The governors of city after city in Sumer stopped reckoning by Akkad and made ready to fight, counting on the new king being young. Rimush had no year to settle in: he had to answer each rising before the next one joined it.",
+      what: "His inscriptions list the cities returned to obedience, Ur, Umma, Adab, Lagash, Der and Kazallu, each held by a rebel governor. The bloodiest fighting he records lies at Adab and Zabalam, where he claims 15,718 men struck down and 14,576 taken captive, with Meskigala of Adab and Lugalgalzu of Zabalam captured and the walls of both cities pulled down.",
+      consequence: "The rising was broken as a political act. Governors henceforth held their cities by Akkad’s leave, and with Sumer quiet the army could face east: campaigns against Elam and Marhashi fill the rest of the reign. A stone victory stele carries the day in carved register, an archer in a tufted garment above the fallen.",
+    },
+    university: {
+      cause: "Akkad had bound the Sumerian city-states to a court on the middle Euphrates by force and marriage, and the binding was recent enough to dissolve at the first succession. The royal inscriptions show a reign shaped from its opening year by internal revolt rather than foreign war, and a single year-name for the destruction of Adab survives with no fixed year. Encyclopaedia Britannica notes of the surviving copies of his reports that they are full of battles fought in Sumer and Iran, as though there had never been a Sargonic empire. Every account is Akkadian and courtly, so the motives of the governors who rose are read from the charges brought against them.",
+      what: "The engagement that can be followed most closely is the battle over Adab and Zabalam. The inscription offers a set-piece: 15,718 dead, 14,576 captives, the capture of Meskigala, governor of Adab, and Lugalgalzu, governor of Zabalam, then the demolition of both walls. A companion list names the cities brought back, Ur at their head, and one entry, KI.AN ki, is commonly placed at Tell Shmet, a site still unsettled. The tallies are royal claims and are read as such.",
+      consequence: "Reconquest changed the shape of the state. Holding Sumer meant garrisons, confiscated estates and royal inspectors, and the army that had moved from wall to wall could then turn towards Elam and Marhashi. His brother Manishtushu and his nephew Naram-Sin inherited a Sumer that no longer rose, and Naram-Sin assumed the title of king of the four quarters. Rimush died as the dynasty so often did, killed by his own courtiers, an omen text naming the king so killed.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Rimush", publisher: "Wikipedia" },
+    { url: "https://www.britannica.com/biography/Rimush", publisher: "Encyclopaedia Britannica" },
+  ],
+};
+
+const rimushSumerRevoltPlace: EraLine = {
+  id: 'rimush_sumer_revolt_place',
+  name: 'Rimush reconquers the Sumerian cities',
+  from: '-2279',
+  to: '-2279',
+  domain: 'land',
+  mover: 'Akkad',
+  summary: "Around 2279 BC Rimush crushed the revolt of Ur, Umma, Adab, Lagash, Der and Kazallu, and fought the battle of Adab and Zabalam.",
+  waypoints: [{ name: 'Ur', lat: 30.9617072, lng: 46.1051742 }],
+  sources: rimushSumerRevolt.sources,
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enmetenaUrlumma,
   urukaginaLagash,
@@ -797,6 +843,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   ishbiErraIsin,
   eshnunna2026,
   urElam2004,
+  rimushSumerRevolt,
 ];
 
 export const ANTIQUITY_2600_2000_FIGURES: EraFigure[] = [
@@ -823,6 +870,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   naplanumLarsaPlace,
   ishbiErraIsinPlace,
   eshnunna2026Place,
+  rimushSumerRevoltPlace,
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
@@ -838,4 +886,5 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'naplanum_larsa_place', eventId: 'naplanum_larsa', at: 0 },
   { lineId: 'ishbi_erra_isin_place', eventId: 'ishbi_erra_isin', at: 0 },
   { lineId: 'eshnunna_2026_place', eventId: 'eshnunna_2026', at: 0 },
+  { lineId: 'rimush_sumer_revolt_place', eventId: 'rimush_sumer_revolt', at: 0 },
 ];
