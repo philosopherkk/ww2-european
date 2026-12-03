@@ -434,13 +434,61 @@ const carthagoNovaBaecula208: EraLine = {
   sources: carthagoNova209.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209];
+export const syracuse212: EraEvent = {
+  id: 'syracuse_212',
+  date: '-212',
+  precision: 'year',
+  title: 'Rome takes Syracuse after two hard seasons',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Roman Republic', 'Syracuse'],
+  figures: [],
+  note: 'The pin sits at Syracuse because both accounts fight over that one city and never split it into more than its quarters, and the modern city of Siracusa stands on the same south-east corner of Sicily. The opening year is not shared: the longer account dates the war to 214 while it dates the investment of the city by sea and land to 213, and the shorter accounts likewise begin with the blockade in 213, so the entry keeps 213 for the siege itself and does not count the earlier fighting. The end is hedged in one place only, where the fall of the city is given as the autumn of 212 or the spring of 211; the other accounts end it in 212, which is the year used here. How long the last quarter held out is disputed inside the evidence: one account gives the citadel a lengthy eight-month siege, another only a few weeks. The death of Archimedes is told two ways too, one account having him slain in defiance of Marcellus’ orders, the other refusing to choose between the versions. No account gives a day of the month.',
+  mapNote: 'Syracuse, the Greek city on the south-east corner of Sicily, today Siracusa in Italy. Roman attacks came from the Great Harbour and the Epipolae ridge; the night escalation of 212 took the outer city, and the last resistance came from the citadel quarter of Achradina.',
+  levels: {
+    primary: {
+      cause: 'Rome had long protected Syracuse, a rich Greek city on the coast of Sicily. When its new government made friends with Carthage, the senate sent ships and soldiers to shut it in.',
+      what: 'Roman engines came by sea and by land, but the inventor Archimedes built cranes and throwers that smashed them. Two hard seasons passed before a night party slipped through the walls.',
+      consequence: 'The city was sacked and its people sold into slavery. A legionary killed old Archimedes beside his drawings, and Sicily never governed itself again.',
+    },
+    secondary: {
+      cause: 'Syracuse had kept its freedom by standing beside Rome since the First Punic War, and king Hiero II guarded that bargain for half a century. His death in 214 handed the city to a young council that Hannibal had just flattered with promises. The brothers Epicydes and Hippocrates drove that council into open war. Rome could not suffer an enemy harbour so close to Italy, so the proconsul Marcus Claudius Marcellus arrived with a fleet and a land army.',
+      what: 'Marcellus hauled siege towers and scaling ladders into the Great Harbour, and the engines credited to Archimedes answered them: cranes that seized a ship, lifted it and dropped it upside down, plus torsion pieces spitting darts. Sailors refused to close with the walls, so the blockade dragged on while harvests failed and a Carthaginian relief column melted away from fever. In 212 the Romans learned the Syracusans would drink hard at the festival of Artemis; a picked party climbed the outer works in the dark, then an Iberian prefect inside Achradina let them in at a postern.',
+      consequence: 'The sack of 212 finished Syracuse as a state. Marcellus guarded pro-Roman households, then let his troops strip temples and palaces, and the artwork shipped to Rome reshaped what wealthy Romans collected. Survivors were sold up in large numbers and the island was taxed as one province, feeding Roman armies for the rest of the war. That a common soldier had killed the greatest mathematician alive, over a scratch in the dust, became the story told about the victory.',
+    },
+    university: {
+      cause: 'The Syracusan monarchy survived by doing one thing brilliantly: never fighting Rome. Hiero II bought fifty years of autonomy after the First Punic War and turned his harbour into the grain depot that made Roman Sicily work. His death in 214, weeks after Cannae, shattered that calculation. Hannibal wanted a central Mediterranean base, the Carthaginian faction inside the city offered him one, and the Syracusan council gambled that Rome was far too busy to answer. It was not. The senate handed one commander both the fleet and the land force, an unusual concentration revealing how much weight the west still carried after Italy had been bled.',
+      what: 'Marcellus struck the harbour face and the Epipolae ridge together, and both escalades were broken by machinery ancient writers credit to Archimedes: heavy cranes that hooked boarding vessels and capsized them, short-range torsion engines throwing grapnels and dart-salvos, and perhaps mirrors that set rigging alight, a detail most scholars reject. Facing such losses he abandoned direct assault for a double blockade, the cheaper option, while sickness and famine worked on both camps. In 212 intelligence about the Artemis festival supplied the opening: a night escalation of the outer city, then formal investment of Achradina, whose prefect Moeriscus was bought to open a post during a feint.',
+      consequence: 'The fall closed the Greek political world of the central Mediterranean, since the last autonomous city on Sicily was folded into a provincial system taxing grain for the remainder of the war. The plunder was enormous and culturally transformative, because Marcellus shipped sculpture and panel paintings into Rome and ignited a long argument over whether Hellenising Roman taste softened Roman character. Archimedes died in the confusion, cut down by a soldier ignorant of who he was, and that killing gave the campaign a moral unease ancient authors kept revisiting. Militarily it proved engineered defence could neutralise superior numbers for years, an expensive lesson as the war moved to Iberia and Africa.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Syracuse_(214%E2%80%93212_BC)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Syracuse-214-212-BCE', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2024/https://www.britannica.com/biography/Archimedes', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const syracuse212Place: EraLine = {
+  id: 'syracuse_212_place',
+  name: 'Syracuse',
+  from: '-213',
+  to: '-212',
+  domain: 'land',
+  mover: 'Roman Republic',
+  summary: 'Rome invested the Greek city of Syracuse by sea and land from 213 and took it in 212 BC, the year Archimedes was killed.',
+  waypoints: [{ name: 'Syracuse', lat: 37.0315752, lng: 15.2124277 }],
+  sources: syracuse212.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [scipioAfricanus];
 
-export const ROMES_RISE_LINES: EraLine[] = [trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208];
+export const ROMES_RISE_LINES: EraLine[] = [syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
+  { lineId: 'syracuse_212_place', eventId: 'syracuse_212', at: 0 },
   { lineId: 'trasimene_217_place', eventId: 'trasimene_217', at: 0 },
   { lineId: 'trebia_218_place', eventId: 'trebia_218', at: 0 },
   { lineId: 'zama_202_place', eventId: 'zama_202', at: 0 },
