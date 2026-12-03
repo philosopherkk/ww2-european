@@ -203,7 +203,50 @@ const philippi42Place: EraLine = {
   sources: philippi42.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [trasimene217, trebia218, zama202, philippi42];
+export const cynoscephalae197: EraEvent = {
+  id: 'cynoscephalae_197',
+  title: 'Rome beats Philip V at the Dogs’ Heads',
+  date: '-197-06',
+  precision: 'month',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Roman Republic', 'Macedon'],
+  figures: [],
+  note: 'Two accounts date the fighting to June 197 BC and a third prints the year alone, so the month is used. One account fixes the field about 7 miles west of modern Vólos, another north of Pharsalus on the road to Larisa; the ridge’s exact hill is not agreed between the pages, and the name of the Roman tribune who turned the day is lost on one side.',
+  levels: {
+    primary: {
+      cause: 'Philip V of Macedon kept pushing his power in Greece while Rome was busy with Carthage. In 200 BC Rome declared war and sent legions across the Adriatic.',
+      what: 'In June 197 BC the Romans under Flamininus met the Macedonians in the mist on the ridge of the Dogs’ Heads in Thessaly. The Roman right broke the Macedonian left, and a tribune struck the phalanx in the rear.',
+      consequence: 'The victory ended the Second Macedonian War and left Rome the strongest power in the Greek world.',
+    },
+    secondary: {
+      cause: 'The First Macedonian War had ended in a stalemate while Rome fought Carthage. After that, Philip V fell on the weak Ptolemaic kingdom with Antiochus III of Syria, pressed Rhodes and Pergamum, and took his growing power into the Aegean. Rome could not accept the drift, sent envoys into Greece to gather a coalition against Macedon, and in 200 BC declared war. The Aetolian League joined Rome, and in 197 BC the command came to Titus Quinctius Flamininus.',
+      what: 'The two armies felt their way forward through mist on the ridge of the Cynoscephalae, the Dogs’ Heads. Philip’s right pressed the Roman left back while his own left was still filing up the ridge. A Roman tribune, unnamed in one account, lifted his men from the winning side of the field, wheeled them across, and struck the phalanx in the rear. The close-order pikes could not turn in time, and the Macedonian army broke where it stood.',
+      consequence: 'Two accounts date the fighting to June 197 BC, and a third prints the year alone. Philip begged for terms; the peace stripped Macedon of its fleet and its possessions outside the old homeland, with an indemnity named on two sides. The Second Macedonian War was over, and Macedon kept its king while Rome kept the field of Greece.',
+    },
+    university: {
+      cause: 'The quarrel that produced the battle began while Hannibal was still loose in Italy: Macedon and Carthage had made common cause, and Rome answered with a limited war until 205 BC. After the peace of Phoenice, Philip took advantage of the death of Ptolemy IV in 204 BC to fall on his child heir together with Antiochus III, and the two carved Ptolemaic holdings in Thrace and Coele Syria between them. When Philip pressed Rhodes and Pergamum, both lay within the Roman sphere, and their envoys carried the complaint to the senate. The Senate declared war in 200 BC and gave the command in 198 BC to Titus Quinctius Flamininus, whose handling of the Aetolian League isolated Macedon before a pitched battle was fought.',
+      what: 'Polybius, on whom the modern accounts lean, turns the day on order of battle and ground. The Macedonian line deployed early on the ridge in mist, so the king’s right fought at full depth while his left still filed up. Flamininus led his own wing to the charge, then drew twenty maniples from the winning side across broken ground to take the phalanx in flank and rear. Once the pike carriers had turned and faced away from their enemy, the short swords could not save them, and the flight of the left became a general collapse. The day was decided by order, not by numbers, and the accounts keep the shock of the rear attack.',
+      consequence: 'Cynoscephalae ended the Second Macedonian War on terms that stripped Macedon of its fleet and of the garrisons outside the old homeland, with an indemnity named in two accounts. Philip kept his kingdom and his dynasty, and Rome found that once an army had spoken it could leave a king in place. One account records the herald at the Isthmian Games in 196 BC declaring the Greek cities under Philip once free and independent. The day also left a harder lesson for later readers: the flexible Roman order had beaten the rigid Macedonian pike, and generals in later centuries took the proof seriously.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Cynoscephalae',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Cynoscephalae',
+      publisher: 'Britannica',
+    },
+    {
+      url: 'https://www.livius.org/articles/battle/cynoscephalae-197-bce/',
+      publisher: 'Livius',
+    },
+  ],
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [trasimene217, trebia218, cynoscephalae197, zama202, philippi42];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [scipioAfricanus];
 
