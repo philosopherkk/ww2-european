@@ -1554,12 +1554,16 @@ export const ANTIQUITY_ROUND2_PLACE_LINKS: EraLink[] = [
 const chrysopolis324Place: EraLine = {
   id: 'chrysopolis_324_place',
   name: 'Chrysopolis',
-  from: '0324-09-18',
+  from: '0324',
   to: '0324-09-18',
   domain: 'land',
   mover: 'Roman Empire',
-  summary: 'On 18 September 324 Constantine defeated Licinius at Chrysopolis, the town now called Üsküdar.',
-  waypoints: [{ name: 'Üsküdar', lat: 41.0265498, lng: 29.0151321 }],
+  summary:
+    "Constantine's campaign of 324 beat Licinius twice: first near Adrianople, and then on 18 September at Chrysopolis, the town now called Üsküdar.",
+  waypoints: [
+    { name: 'Adrianople', lat: 41.6759327, lng: 26.5587225 },
+    { name: 'Üsküdar', lat: 41.0265498, lng: 29.0151321 },
+  ],
   sources: chrysopolis324.sources,
 };
 
@@ -1568,7 +1572,7 @@ export const ANTIQUITY_ROUND4_LINES: EraLine[] = [ctesiphonPoint, lugdunum197Poi
 export const ANTIQUITY_ROUND4_LINKS: EraLink[] = [
   { lineId: 'ctesiphon_363_point', eventId: 'julian_persia_363', at: 0 },
   { lineId: 'lugdunum_197_place', eventId: 'lugdunum_197', at: 0 },
-  { lineId: 'chrysopolis_324_place', eventId: 'chrysopolis_324', at: 0 },
+  { lineId: 'chrysopolis_324_place', eventId: 'chrysopolis_324', at: 1 },
 ];
 
 export const urNansheUmma: EraEvent = {
