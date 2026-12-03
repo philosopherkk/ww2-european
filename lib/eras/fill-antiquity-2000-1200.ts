@@ -885,6 +885,53 @@ export const hatshepsutPuntExpedition: EraEvent = {
   ],
 };
 
+export const kaneshKarum: EraEvent = {
+  id: 'kanesh_karum',
+  date: '-1920',
+  precision: 'year',
+  title: 'Assyrian traders settle the karum of Kanesh',
+  kind: 'rising',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Anatolia', 'Assur'],
+  figures: [],
+  note: 'Neither account gives one founding year, so the card keeps a date inside both ranges. Wikipedia dates the tablet level to approximately 1945 to 1835 BCE and, on another line, to 1974 to 1836 BC; the other account begins this occupation c. 1920 to 1850 BCE and ends it in a fire about 1740 BCE. They also disagree on the bargain itself: one says the traders stored goods without paying taxes, the other that the local rulers were the ones to whom taxes were paid. Both name the same mound and the same quarter, and both make it private business paper rather than royal monument.',
+  mapNote: 'Kültepe, the mound of ancient Kaneš (Kanesh, Neša), about twenty kilometres north-east of Kayseri on the central Anatolian plateau. The archive comes from the karum quarter below the mound, not from the palace buildings on top of it.',
+  levels: {
+    primary: {
+      cause: 'Assyrian traders from Ashur wanted the metals of Anatolia, so they bargained with local rulers for ground outside the town walls where they could store tin and textiles.',
+      what: 'Merchant families moved into a trading quarter called the karum at Kaneš, today’s Kültepe near Kayseri, and wrote their accounts on clay.',
+      consequence: 'Fire buried the quarter and its letters. The tablets are the earliest writing from Anatolia and carry the first Indo-European words ever recorded.',
+    },
+    secondary: {
+      cause: 'Northern Mesopotamia had looms but little metal, and the Anatolian plateau offered silver, gold and copper. Around 1945 BCE the merchants of Ashur could not conquer their way in, so they bargained. Anatolian rulers set aside a quarter where foreign goods could lie untaxed while they stayed inside it, and the traders in return owed a share of what passed through. Dozens of stations then linked the Euphrates to the Konya and Kayseri region.',
+      what: 'The biggest of these quarters grew at Kaneš, the town whose mound archaeologists now call Kültepe. Families from Ashur rented houses in it, married local women, and sent donkey caravans loaded with tin and woven cloth in exchange for silver. The quarter settled debts, fixed prices and organised transport, working much like a chamber of commerce with its own court. Private papers, not royal monuments, fill its shelves.',
+      consequence: 'Twice fire destroyed the suburb, and its residents fled so quickly that tablets and their clay envelopes stayed where they had been put down. More than 23,000 of them were later recovered, the largest archive of ordinary households in the ancient Near East. They give the oldest documents from Anatolia and, through names and borrowed words, the earliest trace of any Indo-European language.',
+    },
+    university: {
+      cause: 'Old Assyrian Ashur lived on transit. Its houses financed caravans, and profit came from moving textiles and tin toward markets hungry for both, then bringing silver back. Rival merchant houses spread the network across hundreds of kilometres of steppe and mountain, and the whole structure rested on consent: indigenous rulers levied duties, arbitrated quarrels and could close a road. Kinship and credit, not garrisons, held the system together, which is why correspondence between spouses, agents and in-laws dominates the surviving papers.',
+      what: 'Kaneš, buried under the mound of Kültepe about twenty kilometres from Kayseri, held the principal karum of the Anatolian network, with the archive horizon in its Level II. Houses rather than palaces preserve the tablets, so the record is commercial and domestic: shipments of tin and textiles, loans, marriage payments, disputes over weight and delay. The quarter judged those disputes itself. Letters from women such as Taram-Kubi and Zizizi show them managing credit, workshops and accounts across hundreds of kilometres.',
+      consequence: 'Because these are private papers, historians reconstruct social and economic life for a century otherwise known from king lists and later annals. The same tablets preserve Hittite names and loanwords, the earliest attested Indo-European material in Anatolia, and the Hittites later called their own language Nešili after this very town. Burnt destruction levels at the site, matched by dendrochronology at Acemöhüyök, anchor Middle Bronze Age chronology and keep the dispute between middle and low dating open.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/K%C3%BCltepe', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Kanesh', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Anatolia/Early-Bronze-Age', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const kaneshKarumPlace: EraLine = {
+  id: 'kanesh_karum_place',
+  name: 'Kanes',
+  from: '-1920',
+  to: '-1920',
+  domain: 'land',
+  mover: 'Kanesh',
+  summary: 'Around 1920 BC merchant families from Ashur moved into the karum quarter at Kaneš, today’s Kultepe near Kayseri, and kept their accounts on clay tablets.',
+  waypoints: [{ name: 'Kanes', lat: 38.850645, lng: 35.6346376 }],
+  sources: kaneshKarum.sources,
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -901,6 +948,7 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   ahmoseHyksos,
   suppiluliumaKarkemish,
   hatshepsutPuntExpedition,
+  kaneshKarum,
 ];
 
 export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
@@ -916,6 +964,7 @@ export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
 ];
 
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
+  kaneshKarumPlace,
   hammurabiLarsaPlace,
   hammurabiMariPlace,
   thutmoseMitanniPlace,
@@ -932,6 +981,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
+  { lineId: 'kanesh_karum_place', eventId: 'kanesh_karum', at: 0 },
   { lineId: 'hammurabi_larsa_place', eventId: 'hammurabi_larsa', at: 0 },
   { lineId: 'hammurabi_mari_place', eventId: 'hammurabi_mari', at: 0 },
   { lineId: 'thutmose_mitanni_place', eventId: 'thutmose_mitanni', at: 0 },
