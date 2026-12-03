@@ -1589,6 +1589,64 @@ export const mohi1241Links: EraLink[] = [
   { lineId: 'mohi_1241_place', eventId: 'mohi_1241', at: 0 },
 ];
 
+export const legnica1241: EraEvent = {
+  id: 'legnica_1241',
+  date: '1241-04',
+  precision: 'month',
+  title: 'Battle of Legnica',
+  kind: 'battle',
+  fronts: ['eastern_europe'],
+  countries: ['Poland', 'Mongol Empire'],
+  figures: [],
+  note: 'One account fights the battle at Legnickie Pole, some ten kilometres southeast of the city, on 9 April 1241, names the Mongol princes, divides the Christian host into four parts, and follows the head of Henry II on a spear before the town of Legnica. The other places the fight at the Battle of Liegnitz, or Legnica, on April 15, 1241, and calls the beaten army a Polish one under Henry II, prince of Lower Silesia. Both name Legnica, both name Henry II, both keep the Mongol victory and the month and year. The day is left in April because the two accounts differ by a week.',
+  mapNote: 'Both accounts name Legnica for this battle, so the point sits on the city itself. The field lies a few kilometres southeast at Legnickie Pole, a name only the longer account gives.',
+  levels: {
+    primary: {
+      cause: 'A Mongol army was sweeping through Silesia, so Duke Henry II of Lower Silesia met it with Polish and Moravian troops near Legnica.',
+      what: 'The Mongols defeated the Polish army near Legnica. Henry was struck down and killed, and his head was paraded before the town.',
+      consequence:
+        'Silesia lay open to the raiders, and two days later the same Mongol command crushed the kingdom of Hungary at Mohi.',
+    },
+    secondary: {
+      cause: 'The sweep that reached Silesia had begun further east, when the Cumans fled west into Hungary and King Béla IV refused Batu Khan’s demand to surrender them. A Mongol column then defeated a Polish force at Chmielnik, seized and burnt Kraków on 24 March 1241, and failed to take Wrocław, the Silesian capital. While the Mongol commanders debated whether to besiege that city, word came that King Wenceslaus I of Bohemia was two days away with a much larger host, so they turned to intercept Henry before the two armies could join.',
+      what: 'The two accounts give different days, one naming 9 April 1241 and the other 15 April 1241, while both agree on the Silesian ground and the outcome. Henry divided his force into four parts, among them the Bavarian miners under Boleslav of Moravia, the conscripts of Greater Poland, the men of Opole, and his own Silesians, Moravians and Templars. Silesian cavalry struck the Mongol advance guard first. The attackers then drew the mounted men away from the infantry and destroyed the parts in turn. Henry and Boleslav were killed, and the army was lost almost entire.',
+      consequence:
+        'The defeat scattered what had been assembled to stop the invasion. Wenceslaus fell back to gather more men from Thuringia and Saxony and was overtaken by the Mongol vanguard at Kłodzko. Silesia was given over to plunder, and the Mongol detachment moved on to join the main invasion of Hungary, where the royal army of Béla IV was destroyed at Mohi on 11 April 1241. The Templar master in France reported losses to King Louis IX, and Henry’s head, carried on a spear before Legnica, long served as the image of the day in Silesia.',
+    },
+    university: {
+      cause: 'Scholarship treats Legnica as the western wing of a single operation, a detachment of one or two tumens detached from the army directed by Subutai and led by princes including Baidar and Kadan, whose aim was to keep the Polish and Bohemian forces apart while Batu Khan closed on Hungary. Henry II the Pious had spent his reign pressing the Silesian and Polish duchies towards a single rule, and his army was therefore a feudal assembly rather than a standing host, reinforced by a small contingent of military-order knights recruited under papal pressure from Gregory IX. The strategic logic the two accounts support is identical: a Mongol force operating far from its base chose to defeat the nearest enemy field army before a larger one could arrive.',
+      what: 'The narrative is thin and the sources are late and quarrelsome, which shapes what can be said. The longer account sets the field at Legnickie Pole, some ten kilometres southeast of the city, and assigns a day in early April, while the shorter gazetteer-style notice prints a mid-April date, and the difference is left standing rather than reconciled. Strengths are given as ranges rather than totals. Henry’s line division into four battalions, an initial cavalry shock on the Mongol van, a feigned withdrawal that pulled the horsemen off their infantry, and a piecemeal destruction are the elements that recur. Medieval chroniclers so often conflated the commander Kadan with Kaidu that the leadership is corrected in modern work, and the claim that Hospitallers or Teutonic knights fought is treated as a later fabrication.',
+      consequence:
+        'Interpretation of the result turns on scale. The engagement is read as a rearguard action that failed: it cost Silesia its ruling duke, left the duchy exposed, and did nothing to prevent the Hungarian catastrophe two days later, after which the western wing of the invasion withdrew with the rest of the Mongol armies in 1242. Henry’s death also ended the prospect of a unified Polish principality under his house, and the fragmentation that followed is normally traced to this battlefield. What the shorter notice supplies, and the longer one does not stress, is the later history of the place itself: Legnica took municipal rights in 1252, kept its Piast dynasty until 1675, and carried the German form Liegnitz under Prussian rule from 1741, which is why two names still sit on the same ground.',
+    },
+}
+  ,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Legnica', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Legnica',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+export const legnica1241Place: EraLine = {
+  id: 'legnica_1241_place',
+  name: 'Legnica',
+  from: '1241-04',
+  to: '1241-04',
+  domain: 'land',
+  mover: 'Mongol Empire',
+  summary:
+    'In April 1241 a Mongol column detached from the army directed by Subutai met and destroyed the host of Duke Henry II of Lower Silesia on the ground before Legnica.',
+  waypoints: [{ name: 'Legnica', lat: 51.2081617, lng: 16.1603187 }],
+  sources: legnica1241.sources,
+};
+
+export const legnica1241Links: EraLink[] = [
+  { lineId: 'legnica_1241_place', eventId: 'legnica_1241', at: 0 },
+];
+
 export const nicopolis1396: EraEvent = {
   id: 'nicopolis_1396',
   date: '1396-09-25',
