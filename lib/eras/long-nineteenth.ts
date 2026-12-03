@@ -102,6 +102,9 @@ import {
   charlesWarren,
   pyramidsAlexCairo1798,
   pyramidsAlexCairo1798Links,
+  majuba1881,
+  majuba1881Links,
+  majuba1881Place,
   LONG_NINETEENTH_MAP_LINES,
   LONG_NINETEENTH_MAP_LINKS,
 } from '@/lib/eras/fill-long-nineteenth';
@@ -469,10 +472,15 @@ const round3: EraEpisode = {
 
 const round4: EraEpisode = {
   id: 'long-nineteenth-round4',
-  title: 'Leipzig, Balaclava, Ulundi, and Adwa',
+  title: 'Leipzig, Balaclava, Ulundi, Majuba Hill, and Adwa',
   monthLabel: 'October 1813 – March 1896',
-  events: [leipzig1813, balaclava1854, ulundi1879, adwa1896],
-  lines: [...mapFor(['leipzig_1813', 'ulundi_1879']).lines, balaclava1854Place, adwa1896Place],
+  events: [leipzig1813, balaclava1854, ulundi1879, majuba1881, adwa1896],
+  lines: [
+    ...mapFor(['leipzig_1813', 'ulundi_1879']).lines,
+    balaclava1854Place,
+    majuba1881Place,
+    adwa1896Place,
+  ],
   figures: [
     karlVonSchwarzenberg,
     tsarAlexanderI,
@@ -485,7 +493,12 @@ const round4: EraEpisode = {
     menelikIi,
     oresteBaratieri,
   ],
-  links: [...mapFor(['leipzig_1813', 'ulundi_1879']).links, ...balaclava1854Links, ...adwa1896Links],
+  links: [
+    ...mapFor(['leipzig_1813', 'ulundi_1879']).links,
+    ...balaclava1854Links,
+    ...majuba1881Links,
+    ...adwa1896Links,
+  ],
 };
 
 

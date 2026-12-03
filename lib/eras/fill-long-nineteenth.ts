@@ -2215,6 +2215,63 @@ export const pyramidsAlexCairo1798Links: EraLink[] = [
   { lineId: 'pyramids_alex_cairo_1798', eventId: 'pyramids_1798', at: 1 },
 ];
 
+export const majuba1881: EraEvent = {
+  id: 'majuba_1881',
+  date: '1881-02-27',
+  precision: 'day',
+  title: 'Battle of Majuba Hill',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['South African Republic', 'United Kingdom'],
+  figures: [],
+  note: 'Both accounts give 27 February 1881. The longer one puts 405 men on the summit, from the 58th Regiment, the 92nd Highlanders and a naval brigade from HMS Dido, with two companies of the 60th Rifles left on the slopes, and records 285 British killed, captured or wounded, with one Boer killed and five wounded. The other gives the column that marched as 22 officers and 627 men and prints no losses at all; the two numbers are not the same body of men, and are not reconciled here. The longer account dates a British officer arriving at Durban on 12 February 1881 and the night march out on 26 February, and names the treaty and the Pretoria Convention that followed; the other calls Laing’s Nek Colley’s first defeat without giving a date, dates the Ingogo River engagement to 7 February 1881, and gives the political result in one clause.',
+  mapNote: 'Both accounts name the same hill in northern Natal, so the point sits on Majuba Hill itself. The earlier fighting at Laing’s Nek and the Ingogo River is not drawn: neither account gives an ordered march between those places and the hill.',
+  levels: {
+    primary: {
+      cause: 'Boers in the Transvaal had risen against British rule and wanted self-government. A British general marched from Natal to deal with them, and after two defeats he tried to take a high hill above their camps.',
+      what: 'British soldiers climbed Majuba Hill by night and held the top at dawn. Boer marksmen climbed the hidden side, took the crest, and drove the British off the mountain in a few hours. Their general was shot dead as his men ran.',
+      consequence: 'The battle ended the First Boer War. Britain signed a settlement that gave the Boers self-government, and the defeat was remembered for years by British soldiers.',
+    },
+    secondary: {
+      cause: 'The Boers of the Transvaal were in revolt against British rule and asked for self-rule under British suzerainty. Major General Sir George Colley lay at Newcastle in Natal with too few men, having been beaten at Laing’s Nek and at the Ingogo River earlier that month. A senior general was coming with large reinforcements and would supersede him, so Colley acted first. He had promised an officer who arrived on 12 February to wait, and instead marched out on the night of 26 February with 22 officers and 627 men.',
+      what: 'Colley took the summit during the night of 26 to 27 February 1881 without a fight, the Boers not having thought the hill scalable for military purposes. Some 405 soldiers held the rim, mostly of the 58th Regiment and the 92nd Highlanders with a small naval party, and no guns were taken up. The crest was convex, so a man kneeling behind it saw almost nothing of the ground below, and Boer storming parties under Commandant Nicolaas Smit climbed the last stretch unseen. At daylight the line broke and the general was shot dead during the retreat.',
+      consequence: 'The fighting closed the First Boer War. The longer account records a peace treaty and then the Pretoria Convention with the restored South African Republic, and calls this the first time Britain was defeated in the final engagement of a war. The shorter account gives the result in a sentence, independence for the two Boer states. Losses were 92 killed, 134 wounded and 59 captured, and the defeats of 1881 made a Boer legend recalled in 1899.',
+    },
+    university: {
+      cause: 'The quarrel behind the battle is administrative as much as military. Colley was High Commissioner for South East Africa with a garrison too small to compel the Transvaal, while the Boer demand was self-rule under suzerainty rather than secession, which made a settlement available before the fighting ended and made a battlefield success the only argument he could offer. A senior general arriving with reinforcements gave him a reason to produce a result before he was superseded. The accounts weight the hill differently: the longer one argues from Colley’s mind, an anxiety that the Boers would take it after he saw their trenches dug toward the hill, and a Boer fear that he meant to turn their position at Laing’s Nek; the shorter shows a commander who broke the agreement he had made.',
+      what: 'The engagement is small and has been described at disproportionate length, and the accounts differ on numbers in ways worth printing side by side. The longer puts 405 men on the summit, from the 58th Regiment, the 92nd Highlanders and a naval brigade from HMS Dido, with two companies of the 60th Rifles on the slopes, and records 285 British killed, captured or wounded; the shorter gives the force that marched as 22 officers and 627 men, consistent with pickets left below, but prints no losses. Tactically the decisive fact is the ground. The slopes were convex, so defenders on the rim could not see the nearest ground; an investigation found that a kneeling soldier seldom saw fifty yards to his front, dead ground the storming parties used.',
+      consequence: 'Historians treat the battle as evidence about a military system rather than a campaign. The longer account sets out three claims: the war closed by a treaty and the Pretoria Convention with the restored South African Republic; Boer fire and movement tactics, credited to Commandant Smit’s final assault, were ahead of their time; and the sequence of defeats created a legend carried into the war of 1899, when memory of the hill became a rallying cry. It records an argument that the defeat begins imperial decline and qualifies it at once, since Britain had rarely failed to win decisively in earlier colonial wars. The shorter notice makes the political point only, that the disaster in Natal led to independence for the two Boer states, and adds that the hill was never a British battle honour.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Majuba_Hill',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/first-boer-war/battle-of-majuba-hill/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+export const majuba1881Place: EraLine = {
+  id: 'majuba_1881_place',
+  name: 'Majuba Hill',
+  from: '1881-02-27',
+  to: '1881-02-27',
+  domain: 'land',
+  mover: 'British Army',
+  summary:
+    'On 27 February 1881 a British force taken up the night before was driven off Majuba Hill in northern Natal, ending the First Boer War.',
+  waypoints: [{ name: 'Majuba Hill', lat: -27.4768, lng: 29.8505 }],
+  sources: majuba1881.sources,
+};
+
+export const majuba1881Links: EraLink[] = [
+  { lineId: 'majuba_1881_place', eventId: 'majuba_1881', at: 0 },
+];
+
 export const LONG_NINETEENTH_MAP_LINES: EraLine[] = [
   capeTrafalgar1805,
   isandlwana1879Place,
