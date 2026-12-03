@@ -649,12 +649,62 @@ const saushtatarAshurPlace: EraLine = {
   sources: saushtatarAshur.sources,
 };
 
+export const shalmaneserMitanni: EraEvent = {
+  id: 'shalmaneser_mitanni',
+  date: '-1273',
+  precision: 'year',
+  title: 'Shalmaneser I ends the kingdom of Mitanni',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Assyria', 'Mitanni'],
+  figures: [],
+  note: 'The campaign is dated by regnal year, not by a printed year, so the card sits near the accession of Shalmaneser I; one account holds the reign to about 1274 to about 1245 BC, the other prints 1273 to 1244 BC and then a second scheme of 1265 to 1235 BC, and the spread is not resolved. Only the longer account names Shattuara, the Hittite and Ahlamu allies, the frontier at Carchemish and the deportations; the shorter one prints an office span, a floruit and the founding of Calah, and says nothing about Mitanni. The shorter account’s Mitanni sheet assigns the capture of the territory to Adad-nirari I and to Shalmaneser I in turn, which is a different arrangement of the same two reigns.',
+  mapNote: 'Assyrian ground at Ashur, where the annals recording this campaign were found and where the dust of a destroyed fortress was said to have been deposited. Arinnu cannot be pinned and Carchemish is named by one account only, so nothing is drawn between them.',
+  levels: {
+    primary: {
+      cause: 'The kingdom of Mitanni had been weakened by its own succession quarrels, and its neighbour Assyria had grown strong enough to settle the account under a new king.',
+      what: 'In his second year the Assyrian king Shalmaneser I defeated Shattuara, king of Hanilgalbat, with Hittite and Ahlamu allies present, and folded what was left of Mitanni into an Assyrian province.',
+      consequence: 'Mitanni stopped existing as a kingdom, and the land east of the Euphrates became Assyrian ground, held by Assyrian kings for the rest of the bronze age.',
+    },
+    secondary: {
+      cause: 'Mitanni had come apart through dynastic struggle, and Assyria had spent decades pulling free of it. The longer account prints a king who in his first year took eight countries in north-western Anatolia and destroyed a fortress whose dust he had carried home; in his second he met the king of Hanilgalbat in the field with Hittite and Ahlamu allies beside him.',
+      what: 'The defeat of Shattuara is dated inside the reign rather than by a year of the Common Era, being the second year of Shalmaneser I. The longer account then says the remains of the Mitanni kingdom were incorporated as part of one of the Assyrian provinces, and that he claimed the country from Taidu to Irridu and as far as Carchemish on the Euphrates. The shorter account gives a reign at Assyria, the founding of Calah, and a flourished span, but names none of these towns.',
+      consequence: 'The result was the end of Mitanni as a polity and its replacement by Assyrian government in the same ground. The longer account keeps deportations, blinding, palaces at Assur, Nineveh and Arbela, the refounding of the world-temple at Assur, and the new city of Calhu. The shorter one prints Calah as his foundation and a reign held to run from about 1274 to about 1245 BC.',
+    },
+    university: {
+      cause: 'The evidence is asymmetric in a way worth naming. The longer account works from annals found at Assur, so its chronology is relative, an ordering of regnal years, and it is the only side that narrates the campaign at all. The shorter side supplies only reference apparatus, a reign office dates and a floruit, and an alternate name. A date for the fall of Mitanni therefore cannot be printed from the shared material; it can only be bounded by the accession, which the two sides give as about 1274 and about 1273 BC and which a second scheme inside the longer account moves by roughly a decade.',
+      what: 'Two source-critical problems sit under the sentence that Mitanni ended. First, the campaign is known from one side, so its extent, the eight countries, the allies, the claimed frontier at Carchemish, rest on a single textual tradition read through one modern edition. Second, the shorter side’s facts are not narrative facts: an office span and a floruit come from an editorial box, and the floruit given is far wider than the reign. The reader should see that a claim about territory, taken from royal annals, and a claim about dates, taken from a reference box, are different kinds of assertion, and that the two accounts do not overlap on the campaign itself.',
+      consequence: 'The episode is used in two literatures. Assyriologists cite these annals for the relative chronology of the Middle Assyrian kings and for the practice of deportation, the longer account being among the earliest witnesses to a king claiming captives and resettling them. Historians of the bronze age collapse read the same lines as the disappearance of a Hurrian state from the political map, which matters because the kingdoms that meet at Kadesh a generation later are the ones that filled that space. Both uses depend on a text, not on a shared record, and the site of the Mitanni capital remains unidentified, so the map carries the Assyrian ground and nothing further.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Shalmaneser_I', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Shalmaneser-I',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+const shalmaneserMitanniPlace: EraLine = {
+  id: 'shalmaneser_mitanni_place',
+  name: 'Ashur',
+  from: '-1273',
+  to: '-1273',
+  domain: 'land',
+  mover: 'Assyria',
+  summary: 'Shalmaneser I defeated the last king of Hanilgalbat and folded the remains of Mitanni into an Assyrian province.',
+  waypoints: [{ name: 'Ashur', lat: 35.4548366, lng: 43.2607784 }],
+  sources: shalmaneserMitanni.sources,
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
   thutmoseMitanni,
   idrimiAlalakh,
   saushtatarAshur,
+  shalmaneserMitanni,
   suppiluliumaWashukanni,
   mursiliBabylon,
   kadesh1274,
@@ -680,6 +730,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   thutmoseMitanniPlace,
   idrimiAlalakhPlace,
   saushtatarAshurPlace,
+  shalmaneserMitanniPlace,
   mursiliBabylonMarch,
   perRamessesKadesh1274,
   kadeshTreaty1258Place,
@@ -696,5 +747,6 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'kadesh_treaty_1258_place', eventId: 'kadesh_treaty_1258', at: 0 },
   { lineId: 'idrimi_alalakh_place', eventId: 'idrimi_alalakh', at: 0 },
   { lineId: 'saushtatar_ashur_place', eventId: 'saushtatar_ashur', at: 0 },
+  { lineId: 'shalmaneser_mitanni_place', eventId: 'shalmaneser_mitanni', at: 0 },
   { lineId: 'israel_stele_1208_place', eventId: 'israel_stele_1208', at: 0 },
 ];
