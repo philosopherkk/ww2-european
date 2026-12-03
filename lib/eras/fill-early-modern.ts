@@ -2626,3 +2626,53 @@ export const osaka1615Place: EraLine = {
 export const osaka1615Links: EraLink[] = [
   { lineId: 'osaka_1615_place', eventId: 'osaka_1615', at: 0 },
 ];
+
+export const pavia1525: EraEvent = {
+  id: 'pavia_1525',
+  date: '1525-02-24',
+  precision: 'day',
+  title: 'The Capture of Francis I at Pavia',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['France', 'Holy Roman Empire'],
+  figures: [],
+  note: 'Both families date the fight to 24 February 1525 and both place it at Mirabello, the ducal hunting park just north of the walls of Pavia, so that ground carries the pin. The surrender itself is unsettled: one account states outright that who exactly took the French king prisoner is uncertain, while the other only says he became a prisoner of his archenemy Charles, so no captor is named here. The strength figures are kept apart and not averaged: one family counts the French at 26,200 against 28,300 Imperials, the other prints a French army of 28,000 in the text yet 20,000 French against 23,000 Hapsburgs in the losses table printed on the same page. The road of the captive king through Pizzighettone and Genoa before Madrid appears in one family only; the other goes straight to Madrid. No march is drawn: the French host was already holding the siege lines at the walls, and neither family orders any route to them.',
+  mapNote: 'The fighting lay in the Visconti hunting park of Mirabello, just north of the walls of Pavia in the Duchy of Milan, with the French siege lines facing the town and the breach made at the Porta Pescarina near San Genesio.',
+  levels: {
+    primary: {
+      cause: 'King Francis I of France marched back into Lombardy in late 1524, took Milan, and shut the imperial garrison inside Pavia. Emperor Charles V sent soldiers out of Spain and Germany to reach the blocked town.',
+      what: 'In fog on the morning of 24 February 1525 the emperor’s men slipped through a gap in the wall of the ducal hunting park at Mirabello, beside Pavia. French knights charged with lances, rode across the line of their own guns, and were shot down.',
+      consequence: 'The French army was destroyed and King Francis was captured, shut first in a tower at Pizzighettone and later at Madrid. He surrendered Milan to win his freedom, then took up arms again within the year.',
+    },
+    secondary: {
+      cause: 'Francis I had lost Lombardy after Bicocca in 1522 and watched his counter-invasion of 1524 stall at the Sesia, so in mid-October he led a fresh army over the Alps. He entered Milan, then settled down before the imperial-held town of Pavia, whose garrison answered to Antonio de Leyva, and dug in around the Visconti Park of Mirabello. Charles de Lannoy, viceroy of Naples, judged Milan impossible to hold and fell back on Lodi, then returned with the renegade Duke of Bourbon, the Marquis of Pescara and Georg von Frundsberg, bringing Spanish arquebusiers and German landsknechts.',
+      what: 'On the night of 23 February the imperial army slipped north along the park walls, firing tents to fake a retreat, and engineers cut a gap at the Porta Pescarina. Arquebusiers poured in before dawn. Blind in fog, Francis charged with his gendarmes, couched lances levelled; the blow scattered the imperial horse but masked his own guns and separated him from his infantry. Spanish shot did its work at close range, Frundsberg broke the Swiss spearmen and annihilated the renegade Black Band, and Alençon’s rearguard never fought. The king’s horse fell and enemy soldiers crowded over him.',
+      consequence: 'France lost the flower of her nobility in four hours: La Palice, Lorraine and Richard de la Pole were killed, Montmorency and Bonnivet went into captivity with their king. Francis wrote to his mother that everything was lost except honour and life. Held at Pizzighettone, then carried by Genoa to a tower in Madrid, he signed the Treaty of Madrid in 1526, renouncing Flanders, Milan and Burgundy. He repudiated those terms almost at once and war flared again until 1529, while the victory confirmed Habsburg weight in Italy and the standing of Spanish firearm infantry across Europe.',
+    },
+    university: {
+      cause: 'Pavia grew out of the structural imbalance created by the Habsburg-Burgundian inheritance and Valois insecurity in northern Italy. Francis I treated the recovery of Milan as the hinge of his whole Italian strategy after the reverses of Bicocca and the Sesia, betting that a winter campaign in Lombardy would force a settlement before imperial money could raise another army. It did not. The French siege of Pavia from October 1524 fixed his army in entrenchments around the Visconti Park while Charles de Lannoy, Charles III of Bourbon, Pescara and Frundsberg concentrated a relief force whose pay rested on Fugger credit and Castilian banking. The result was a pitched battle chosen by the besiegers’ enemy, fought on ground where park walls and woodland fractured a numerically superior but coalition-dependent French host of Swiss, German and Black Band mercenaries.',
+      what: 'The engagement is a textbook of early-gunpowder asymmetry. A pre-dawn feint and a breach at the Porta Pescarina delivered the imperial infantry into the park in columns rather than a line, so the French could only engage in detail. Francis’s gendarme charge, tactically orthodox and catastrophically mistimed, masked his artillery, isolated his heavy horse in the woodland, and separated him from the 4,000-strong Black Band and the Swiss pike blocks that should have received the shock. Pescara’s re-formed arquebusiers, Vasto’s column on the castle, and Frundsberg’s landsknechts then compressed the French center. Concentrated hand-fired shot destroyed armored men-at-arms at point-blank range, while the passivity of Alençon’s rearguard turned a defeat of parts into a rout of the whole.',
+      consequence: 'The capture of a reigning king by musketry and pike turned a field engagement into a European constitutional crisis. Captivity gave Charles V a bargaining instrument no ransom scheme had ever supplied: the Treaty of Madrid of 1526 extracted the renunciation of Flanders, Milan and Burgundy, and although Francis denounced the terms within weeks and resumed the war to 1529, the Milanese settlement never really reopened. Contemporaries argued for decades over who had actually seized the king, since Lannoy, Pescara, Bourbon, Cesare Hercolani and several Spanish soldiers all received credit, an argument that itself shows how the battle was mythologised as the birth of Habsburg primacy in Italy and of the Spanish infantry reputation that lasted a century.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Pavia_(1525)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Pavia', publisher: 'Britannica' },
+  ],
+};
+
+export const pavia1525Place: EraLine = {
+  id: 'pavia_1525_place',
+  name: 'Pavia',
+  from: '1525-02-24',
+  to: '1525-02-24',
+  domain: 'land',
+  mover: 'Imperial army',
+  summary: 'On 24 February 1525 the Imperial army surprised the French besieging Pavia in the park of Mirabello north of the walls, and King Francis I was taken prisoner.',
+  waypoints: [{ name: 'Pavia', lat: 45.1860043, lng: 9.1546375 }],
+  sources: pavia1525.sources,
+};
+
+export const pavia1525Links: EraLink[] = [
+  { lineId: 'pavia_1525_place', eventId: 'pavia_1525', at: 0 },
+];
