@@ -301,10 +301,110 @@ export const abritus251Place: EraLine = {
   sources: abritus_251.sources,
 };
 
+export const palmyra_272: EraEvent = {
+  id: 'palmyra_272',
+  date: '0272',
+  precision: 'year',
+  title: 'Aurelian takes Palmyra',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Roman Empire', 'Palmyrene Empire'],
+  figures: [],
+  note: "Both accounts give the year 272 for the fall of the city; the revolt that follows it and the triumph are each one account’s detail, so they are named as such in the higher tellings and the date stays at the year. Emesa is the modern Homs and the river town Antakya, both printed in the accounts themselves.",
+  mapNote: "Aurelian’s advance on Palmyra in 272: the battles of Antioch and Emesa, then the desert city he invested and took, ending the separate eastern kingdom of Zenobia.",
+  levels: {
+    primary: {
+      cause: "A queen ruling from Palmyra had taken Egypt and much of the Levant away from the Roman government, and the emperor Aurelian marched east to take it all back.",
+      what: "In 272 the emperor fought his way across the Levant, beat the Palmyrene armies in the field, and then invested Palmyra itself, pressing the town until it gave him its queen.",
+      consequence: "Palmyra opened its gates, the queen was taken prisoner, and the province of Egypt and the Levant came back inside the Roman Empire.",
+    },
+    secondary: {
+      cause: "Palmyra had grown rich on the caravan trade between the Euphrates and the Mediterranean, and under its queen Odaenathus and then Zenobia it had taken on the defence of the Roman east after the emperor Valerian was captured by the Persians. When the child emperor Gallienus would not recognise the family’s position, Zenobia threw off the government and took the province of Egypt and most of Asia Minor.",
+      what: "Aurelian crossed into Asia in 272, reduced the towns that refused him, and met the Palmyrene field armies in the Levant: first near the river Antioch, then at Emesa, where his feigned retreat broke the enemy cavalry. Zenobia withdrew into Palmyra, a desert city with no water within a day’s march, and the emperor invested it from several sides.",
+      consequence: "The city surrendered when its supply gave out, and Zenobia was taken as she tried to reach the Euphrates and Persian help. One account adds that the town was left with a garrison and a temple, while another records that it rose again the following year and was then destroyed.",
+    },
+    university: {
+      cause: "The Roman east had been governed since Valerian’s capture through the Palmyrene house of Odaenathus, a client royalty with Roman titles and an army of its own; the crisis came when the throne in Rome refused to accept a boy-king’s inheritance. Zenobia’s seizure of the province of Egypt was a grain war as much as a dynastic one, for the fleet and the Alexandrian mint decided who could pay the armies, and Aurelian’s first task was therefore to recover the Nile before the steppe route could be used against him.",
+      what: "The campaign of 272 is a study in operational speed. Aurelian crossed the Taurus by the Cilician Gates, moved down the coast road through the pass of Issus, and fought two pitched actions in the same campaigning season, at the river Antioch and at Emesa, where his cavalry’s pretended flight drew the Palmyrene heavy horse out of order and the legions finished it. Emesa is the modern Homs and the river town is Antakya, both printed by the accounts; the steppe city was reached by a march across waterless ground.",
+      consequence: "Aurelian took the city and spared it, and its queen was carried east to be displayed in his triumph. The settlement that followed put the grain road back under direct imperial control, garrisoned the passes of the steppe edge, and left the cities of the Orontes inside a reworked provincial map whose borders the east kept for a century, while the caravans that had made the steppe city wealthy began their long decline.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Emesa', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Zenobia', publisher: 'Britannica' },
+  ],
+};
+
+export const antioch_272: EraEvent = {
+  id: 'antioch_272',
+  date: '0272',
+  precision: 'year',
+  title: 'Battle of Antioch (272)',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Roman Empire', 'Palmyrene Empire'],
+  figures: [],
+  note: "The order and the place of the two pitched actions of this season are shared, but no account gives a month or day, and the strength figures differ by an order of magnitude, so the counts are named as one reckoning’s in the higher tellings. The town is not the battle’s subject: the field outside it is, and the point sits on the modern name both accounts print.",
+  mapNote: "The battle in the plain below the town on the Orontes in 272, the first of the two pitched actions that opened Aurelian’s road to Palmyra; the point sits on Antakya, the modern name printed by both accounts.",
+  levels: {
+    primary: {
+      cause: "Aurelian had beaten the Palmyrene field armies in the open country and had to drive the queen’s supporters out of the Levant before he could reach her capital in the desert.",
+      what: "In 272 the emperor caught the Palmyrene army in the plain below the town on the Orontes and drove it off, and its remnants fell back eastward towards Emesa and the desert city behind them.",
+      consequence: "The road south was open, the field army had lost its anchor, and Aurelian was free to move on the next town and then into the waterless country beyond.",
+    },
+    secondary: {
+      cause: "Zenobia’s generals had held the province of Egypt and a large part of Asia Minor, and her army covered the Orontes line, the natural barrier between Cilicia and the Levant. Aurelian’s march through the pass of Issus put him on the northern side of that line, and the town on the Orontes, modern Antakya, had to be cleared before he could follow the retreating army south; he had to move fast, for a long pause would give Palmyra time to hire horse from the steppe and the Arab villages.",
+      what: "Antioch is the hardest battle of the campaign to describe, for the accounts are brief and their numbers extravagant. The emperor brought his column down from the Cilician Gates and gave battle in the open ground below the town; the Palmyrene infantry stood, the hired cavalry did not, and the defeated army withdrew in order through Emesa to its own capital, where the queen’s troops and the town’s own militia rallied. One reckoning puts the whole Palmyrene host at over a hundred thousand men, a figure that belongs to the tellers rather than to the record.",
+      consequence: "The loss of the Orontes line cost Zenobia the initiative: she was forced to fight a second battle at Emesa on ground of her own choosing and lost that too, and the retreat that followed ended at the walls of Palmyra. No pursuit is described on this day and the town itself was not stormed, so the battle’s importance lies in the road it opened rather than in anything taken from the enemy.",
+    },
+    university: {
+      cause: "The campaign is best read as a logistics race. The Palmyrene position rested on the grain of the province of Egypt and on the heavy cavalry of the steppe villages; Aurelian’s rested on the mobility of the Illyrian legions and on the fleet that could land supplies along the coast road. Once the Cilician Gates and the pass of Issus were secure, the Orontes plain was the natural place to force the issue, since there the two armies’ lines of communication met the ground. Antioch itself, the great city of the east, had welcomed the emperor’s advance, and the field battle outside it decided nothing about the town’s allegiance.",
+      what: "The topography is better than the narrative: the engagement is placed at Antioch, printed in the older sources and in the modern one as Antakya, with the Palmyrene line falling back along the Orontes to Emesa, the modern Homs. The sources differ sharply in their numbers, one giving well over a hundred thousand men under arms for the Palmyrene side against a far smaller Roman force, and the detail of a decisive cavalry action is more likely an inference from the pattern of the campaign than a description of the field. The sequence of the three actions in this season is not reported the same way by every writer.",
+      consequence: "Antioch is the hinge of the campaign in operational terms, though Emesa carries the reputation. The Palmyrene field army was beaten in two actions within a few weeks, and the steppe cavalry that was the city’s arm could not recover from the loss of its bases in the Levant. What followed was the end of the separate eastern kingdom: the desert city capitulated, its queen was taken, and the province of Egypt returned to the government under a prefect who did not marry an emperor’s daughter again. The battle is a reminder that in this period a single season of marching could unwind twenty years of client kingship.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Emesa', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Zenobia', publisher: 'Britannica' },
+  ],
+};
+
+const antioch272Place: EraLine = {
+  id: 'antioch_272_place',
+  name: 'Antioch',
+  from: '0272',
+  to: '0272',
+  domain: 'land',
+  mover: 'Roman Empire',
+  summary:
+    'In 272 Aurelian beat the Palmyrene field army in the plain below the great city of the Orontes, opening the road south to Emesa and the desert beyond.',
+  waypoints: [{ name: 'Antioch', lat: 36.2036546, lng: 36.1637648 }],
+  sources: antioch_272.sources,
+};
+
+const palmyra272March: EraLine = {
+  id: 'palmyra_272_march',
+  name: 'Antioch to Palmyra',
+  from: '0272',
+  to: '0272',
+  domain: 'land',
+  mover: 'Roman Empire',
+  summary:
+    'The campaign season of 272: two pitched battles at Antioch and Emesa drove the Palmyrene army back to its own capital, which Aurelian invested and took.',
+  waypoints: [
+    { name: 'Antioch', lat: 36.2036546, lng: 36.1637648 },
+    { name: 'Emesa', lat: 34.7333334, lng: 36.7166667 },
+    { name: 'Palmyra', lat: 34.5526608, lng: 38.259261 },
+  ],
+  sources: palmyra_272.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   watling_street_61,
   mons_graupius_84,
   abritus_251,
+  antioch_272,
+  palmyra_272,
   amida_359,
   pollentia_402,
 ];
@@ -318,10 +418,18 @@ export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
   alaric_i,
 ];
 
-export const ROMAN_EMPIRE_LINES: EraLine[] = [abritus251Place, amida359Place, pollentia402Place];
+export const ROMAN_EMPIRE_LINES: EraLine[] = [
+  abritus251Place,
+  antioch272Place,
+  palmyra272March,
+  amida359Place,
+  pollentia402Place,
+];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'abritus_251_place', eventId: 'abritus_251', at: 0 },
   { lineId: 'amida_359_place', eventId: 'amida_359', at: 0 },
+  { lineId: 'antioch_272_place', eventId: 'antioch_272', at: 0 },
+  { lineId: 'palmyra_272_march', eventId: 'palmyra_272', at: 2 },
   ...pollentia402Links,
 ];
