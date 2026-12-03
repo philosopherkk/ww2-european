@@ -928,6 +928,52 @@ const thebesAbydosMarch: EraLine = {
   sources: intefAbydos.sources,
 };
 
+export const kubabaKish: EraEvent = {
+  id: 'kubaba_kish',
+  date: '-2400',
+  precision: 'year',
+  title: 'An innkeeper rules Kish as king',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Kish'],
+  figures: [],
+  note: 'The two accounts pull in different directions and both readings are kept. The longer one treats the reign as legendary, flagging a woman innkeeper crowned as king as folklore and noting a word in her own name that does not fit the period; the other prints an actual reign about 2400 BC while itself doubting the hundred years the list gives her and whether she held a royal title at all. Both print the same circa date and both credit her with the same act at Kish, translated one way as strengthening and the other as making firm, so the point sits at Kish and the year is the agreed circa.',
+  mapNote: 'Kish alone. Both sources name the city whose kingship she took, and one locates it at the mound called Tell Uhaymir. The list then hands kingship to Akshak, whose site is unsettled, and no march is described anywhere in either account, so nothing else can be attached.',
+  levels: {
+    primary: {
+      cause: 'Kish lost its leading place in northern Babylonia to Akshak, and the king list answers that crisis with an innkeeper who seized the throne.',
+      what: 'Kubaba, read earlier as Kug-Bau, ruled at Kish. Scribes gave her the title lugal, king, the only woman the list names in that rank.',
+      consequence: 'Tradition hands kingship from Kish to Akshak after her long rule, then back to Kish under her son Puzur-Suen.',
+    },
+    secondary: {
+      cause: 'The third dynasty of Kish sits in a half-legendary stretch of the king list, where cities rise and fall as kingship is carried from one to another. Rivalry between Kish and Akshak, and pressure from southern cities such as Lagash and Uruk, stand behind that tradition. Scribes writing centuries later shaped these early reigns, so the notice about an innkeeper who became king tells us as much about how the past was built as about any living woman.',
+      what: 'Both accounts present her as a woman holding supreme power at Kish. The list calls her an innkeeper, credits her with strengthening the foundation of the city, and gives her a reign of a hundred years. Because Sumerian had no feminine form of lugal, the record simply calls her king. One version copied at Ur insists there was no king while she ruled, which shows how uneasy scribes felt about a woman wearing the title.',
+      consequence: 'Her dynasty ends the way it began, through a transfer of kingship. Power passes to Akshak and returns to Kish under Puzur-Suen, said to be her son, and he in turn is thought to have fathered Ur-Zababa, the ruler who appointed the young Sargon as cupbearer. No inscription of her own has surfaced, so her standing in Early Dynastic history stays argued rather than settled.',
+    },
+    university: {
+      cause: 'The reign assigned to Kubaba falls in the Early Dynastic horizon that the Sumerian King List organises into dynasties, each holding kingship for a fantastically long span before it is carried to another city. Assyriologists treat that sequence with caution, since the list ignores Lagash, a major power of the Early Dynastic archives, and no contemporary inscription names her. Marchesi observes that personal names beginning with the element ku- are unattested before the Ur III period, making an Early Dynastic bearer of such a name an anachronism, while Stol reads the later texts as speculation woven out of folk tradition.',
+      what: 'Ancient sources describe her with remarkable consistency. The list styles her an innkeeper, says she made firm the foundation of Kish, and assigns a century to her rule. Later summaries credit her with winning the city free of Lagash and Uruk. She is the sole ruler listed for the third dynasty of Kish, and she carries lugal, the word male rulers used, because Sumerian lacked a feminine equivalent. Some versions disagree over whether she held a royal title at all, and a recension from Ur reports that no king existed while she ruled.',
+      consequence: 'Whatever kernel lies behind her, the reception of Kubaba matters more than the reign itself. She is the one woman in the canonical list given the word king, and scribes kept her in the sequence rather than editing her out, even though a hundred-year span strained credibility. Her name survived in scribal name-lists, where a lexical tradition renders it in Akkadian as Baba-ellet. Modern readings range from a real usurper to an invention, and the argument maps how the field weighs later literature against the archive.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Kubaba', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Kish/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+export const kubabaKishPlace: EraLine = {
+  id: 'kubaba_kish_place',
+  name: 'Kish',
+  from: '-2400',
+  to: '-2400',
+  domain: 'land',
+  mover: 'Kish',
+  summary: 'About 2400 BC the Sumerian King List places Kubaba, once an innkeeper, on the throne of Kish as king, the only woman it names in that rank.',
+  waypoints: [{ name: 'Kish', lat: 32.5400426, lng: 44.6046054 }],
+  sources: kubabaKish.sources,
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enmetenaUrlumma,
   urukaginaLagash,
@@ -945,6 +991,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   rimushSumerRevolt,
   heracleopolis2040,
   intefAbydos,
+  kubabaKish,
 ];
 
 export const ANTIQUITY_2600_2000_FIGURES: EraFigure[] = [
@@ -974,6 +1021,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   rimushSumerRevoltPlace,
   heracleopolis2040March,
   thebesAbydosMarch,
+  kubabaKishPlace,
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
@@ -992,4 +1040,5 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'rimush_sumer_revolt_place', eventId: 'rimush_sumer_revolt', at: 0 },
   { lineId: 'heracleopolis_2040_march', eventId: 'heracleopolis_2040', at: 1 },
   { lineId: 'thebes_abydos_march', eventId: 'intef_abydos', at: 1 },
+  { lineId: 'kubaba_kish_place', eventId: 'kubaba_kish', at: 0 },
 ];
