@@ -1588,3 +1588,54 @@ export const mohi1241Place: EraLine = {
 export const mohi1241Links: EraLink[] = [
   { lineId: 'mohi_1241_place', eventId: 'mohi_1241', at: 0 },
 ];
+
+export const nicopolis1396: EraEvent = {
+  id: 'nicopolis_1396',
+  date: '1396-09-25',
+  precision: 'day',
+  title: 'Battle of Nicopolis',
+  kind: 'battle',
+  fronts: ['eastern_europe'],
+  countries: ['Hungary', 'Ottoman Empire'],
+  figures: [],
+  note: "Both accounts give 25 September 1396 and place the fight at the Danube fortress of Nicopolis in modern Bulgaria. The Serbian contingent, the loss figures, and the prisoner count come from one telling only and are named as such in the longer tellings; the Venetian fleet and the end of the Bulgarian tsardom belong to the longer narrative and are kept out of the shorter ones.",
+  mapNote: "The Danube fortress of Nicopolis in Bulgaria, where the last great crusade of the Middle Ages was destroyed by Bayezid I on 25 September 1396; the point sits on the modern town.",
+  levels: {
+    primary: {
+      cause: "The Ottoman sultan had taken most of the Balkans and was pressing down the Danube, and the king of Hungary asked the west for help.",
+      what: "On 25 September 1396 the crusading army of French knights and Hungarians left the siege of the Danube fortress of Nicopolis and attacked the relieving army of sultan Bayezid, and was destroyed.",
+      consequence: "The crusade ended in a rout, most of the prisoners were killed, and no great Christian army came against the Ottomans in the Balkans again for fifty years.",
+    },
+    secondary: {
+      cause: "Bayezid I, called the Thunderbolt for the speed of his marches, had taken most of the Balkans after 1389 and was reducing the lands along the Danube; the last Bulgarian towns fell under his control one after another. Pope Boniface IX called for help in 1394, and nobles from France, Burgundy, Hungary, Bohemia, Croatia and the German lands answered, with the Hospitallers and contingents from Wallachia and Transylvania, to relieve the fortress of Nicopolis.",
+      what: "The crusaders reached Nicopolis in late summer without the means to storm it and sat down before the town. Word came that Bayezid was near with a great army, and the council of war was overruled by the French knights, who insisted on leading the attack. Their first charge drove in the Ottoman front line, but the sultan brought up his reserves and a body of Serbian heavy horse struck the flank while Ottoman light cavalry rode around the Hungarian wing; separated from their support, the French were destroyed, and Sigismund escaped the field.",
+      consequence: "Bayezid had most of his prisoners put to death after the fight, a decision the accounts treat as deliberate rather than hot-blooded. Losses were heavy on either side, but the crusading army ceased to exist, and Sigismund spent the following years rebuilding Hungary’s defences rather than returning to the attack. The defeat closed off large-scale western intervention in the Balkans until the middle of the next century.",
+    },
+    university: {
+      cause: "Nicopolis is a quarrel of two military cultures before it is a battle. The western host carried the tactics of the Hundred Years’ War into the Balkans: mounted men-at-arms seeking a decisive shock, and a command that broke down into disputes of precedence as soon as an Hungarian king tried to direct it. Bayezid commanded a household army that could march fast and fight the same day, and he could count on the heavy cavalry of his Serbian vassals. The local politics gave the crusade a purpose the French contingent never shared: the Bulgarian lands, Vidin’s vassal status, and the fallen tsardom were the reasons Sigismund wanted the Danube line restored.",
+      what: "The ground is well enough described: the crusaders held the rising above the town, the Ottomans came onto the plain in front of it, and the first French charge broke the Ottoman advance line before the reserves and the Serbian flank restored the fighting. The figures are hopeless as they stand, running to twenty-five thousand dead on the Ottoman side and twelve thousand on the crusader side in one account, with other tallies that differ by half, so modern work attends to the shape of the fight rather than the totals. The treatment of the prisoners is the point on which the accounts are least kind.",
+      consequence: "The battle settled the Ottoman conquest of the Balkans for the rest of the century and made the sultanate’s system of vassalage the governing fact of the region; the Bulgarians lost their last prospect of restoration, and Wallachia’s frontier politics were reset. The western failure had a military afterlife as well: the dispute over who led the charge was read as a lesson in unity of command, the ransoms of the captured counts drained France of money and attention, and Sigismund was left to build a Danube defence alone. The killing of the prisoners ended the working assumption that a beaten host would be ransomed.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nicopolis', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/event/Battle-of-Nicopolis', publisher: 'Britannica' },
+  ],
+};
+
+export const nicopolis1396Place: EraLine = {
+  id: 'nicopolis_1396_place',
+  name: 'Nikopol',
+  from: '1396-09-25',
+  to: '1396-09-25',
+  domain: 'land',
+  mover: 'Ottoman Empire',
+  summary:
+    'On 25 September 1396 the army of Bayezid I destroyed the crusaders who had sat down before the Danube fortress of Nicopolis.',
+  waypoints: [{ name: 'Nikopol', lat: 43.7070803, lng: 24.8996563 }],
+  sources: nicopolis1396.sources,
+};
+
+export const nicopolis1396Links: EraLink[] = [
+  { lineId: 'nicopolis_1396_place', eventId: 'nicopolis_1396', at: 0 },
+];
