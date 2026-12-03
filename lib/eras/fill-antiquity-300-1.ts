@@ -516,7 +516,21 @@ export const ANTIQUITY_300_1_FIGURES: EraFigure[] = [
   cleopatraVii,
 ];
 
+const ipsus301Place: EraLine = {
+  id: 'ipsus_301_place',
+  name: 'Ipsus',
+  from: '-301',
+  to: '-301',
+  domain: 'land',
+  mover: 'Diadochi',
+  summary:
+    'In 301 BC the armies of Lysimachus and Seleucus met the army of Antigonus and his son Demetrius at Ipsus in Phrygia.',
+  waypoints: [{ name: 'Ipsus', lat: 38.95, lng: 30.99 }],
+  sources: ipsus301.sources,
+};
+
 export const ANTIQUITY_300_1_LINES: EraLine[] = [
+  ipsus301Place,
   cannae216Place,
   pydna168Place,
   carrhae53Place,
@@ -525,6 +539,7 @@ export const ANTIQUITY_300_1_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_300_1_LINKS: EraLink[] = [
+  { lineId: 'ipsus_301_place', eventId: 'ipsus_301', at: 0 },
   { lineId: 'cannae_216_place', eventId: 'cannae_216', at: 0 },
   { lineId: 'pydna_168_place', eventId: 'pydna_168', at: 0 },
   { lineId: 'carrhae_53_place', eventId: 'carrhae_53', at: 0 },
