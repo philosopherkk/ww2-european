@@ -688,6 +688,52 @@ const tarentumHeraclea280: EraLine = {
   sources: heraclea280.sources,
 };
 
+export const asculum279: EraEvent = {
+  id: 'asculum_279',
+  date: '-279',
+  precision: 'year',
+  title: 'Pyrrhus beats Rome at Asculum and loses his army',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Epirus', 'Rome'],
+  figures: [],
+  note: 'Both accounts give the same year and the same field, and both name the modern village that stands beside it, so the point sits at Ascoli Satriano; one spells the town Asculum, the other Ausculum. The regional label is not shared: the longer article says in its text that the field lay in Lucanian territory while its own table puts the place in Apulia, and the shorter article simply says Apulia. The losses are split inside the longer account too, one ancient tally giving six thousand dead on the king’s side and another more than fifteen thousand, so no single number is stated as fact. Neither account gives a day or a month for the fight, only the year.',
+  mapNote: 'Asculum in Apulia, the Daunian town beside the modern village of Ascoli Satriano in Foggia province, where Pyrrhus met the Roman consular armies in 279 BCE.',
+  levels: {
+    primary: {
+      cause: 'Pyrrhus of Epirus had come at Tarentum’s request to fight Rome. After beating the Romans at Heraclea he led his army into Apulia in the spring of 279 BCE, looking for a decisive battle.',
+      what: 'He met the Roman armies near the town of Asculum. With war elephants behind a long infantry line he pushed the Romans off the field, but his own losses were very heavy.',
+      consequence: 'Pyrrhus is said to have remarked that one more win like it would ruin him. He soon left Apulia for Sicily, and Rome kept fielding new armies.',
+    },
+    secondary: {
+      cause: 'Heraclea in 280 BCE had not finished the war. Cassius Dio says both sides used the winter of 280 to 279 BCE to prepare another campaign. In the spring Pyrrhus invaded Apulia, where plains gave his horse and his nineteen elephants room to work, and many places were captured or gave in. The consuls Publius Decius Mus and Publius Sulpicius Saverrio came upon him near the town of Asculum and encamped directly opposite his camp.',
+      what: 'Ancient accounts disagree about the shape of the fighting. Plutarch tells of two days: an attack over broken ground that gained nothing, then a second day on flatter ground where elephants, pikemen and horse together drove the Romans back. Dionysius of Halicarnassus instead describes one long action in which Roman weight broke through the Epirote centre and the fight ended undecided after dark. Plutarch’s version is judged the steadier one, so Pyrrhus is credited with holding the field, at roughly 3,500 dead to his own tally and 6,000 Roman dead.',
+      consequence: 'He had won, but the victory ate up officers and veterans he could not replace, while Rome drew on fresh citizens and allies. A well-wisher was told that one more such success over the Romans would leave him utterly ruined, and that saying gave the Pyrrhic victory its meaning. Unable to press the war in Italy, he accepted an invitation from the Greek cities of Sicily and crossed to fight Carthage, leaving his Italian allies aggrieved.',
+    },
+    university: {
+      cause: 'The war opened because Tarentum, the strongest Greek city of the Italian south, hired Pyrrhus of Epirus to resist Roman pressure after the Third Samnite War. He landed in 280 BCE with about twenty-five thousand troops and war elephants and beat a Roman army at Heraclea. That success failed to detach Rome’s confederation, and campaigning stalled into manoeuvre and raid. Cassius Dio records a winter of recruitment in 280 to 279 BCE on both sides. In the spring Pyrrhus shifted the war into Apulia, where Daunian open ground suited cavalry and elephants, and took or received the surrender of a number of communities. The consuls for 279, Publius Decius Mus and Publius Sulpicius Saverrio, brought up a very large force and pitched camp within sight of his near Asculum.',
+      what: 'The traditions diverge in ways that matter. Plutarch, working from Pyrrhus’ own commentaries and from Hieronymus of Cardia, describes a two-day action: a first assault across rough ground that achieved nothing, then a second day on open ground where the elephants steadied the line and pikemen, horse and Thessalian cavalry pressed the Romans back toward their camp. Dionysius of Halicarnassus, followed by Dio and Zonaras, prefers a single day in which Roman weight penetrated the Epirote centre and the engagement petered out at nightfall; a patriotic Roman strand even claims a Roman win. Dionysius gives about seventy thousand infantry and eight thousand cavalry per side, figures modern scholars treat as inflated, while Frontinus halves them. Plutarch’s loss figures, 3,505 Epirote and 6,000 Roman dead, are the ones most often quoted.',
+      consequence: 'The result mattered less as terrain than as arithmetic. Pyrrhus had spent much of the force he carried across the Adriatic, could not be reinforced from home, and saw his Italian allies cool, whereas Rome replenished what Plutarch compared to a fountain gushing forth indoors. His reported comment that one further victory of this kind would finish him supplied the phrase Pyrrhic victory and its lesson about attrition against a resilient citizen army. Strategically nothing was settled: he turned to Sicily in 278, took most of the Carthaginian island except Lilybaeum, returned to the mainland, lost at Beneventum in 275, and sailed home, leaving Tarentum to fall in 272.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Asculum', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Pyrrhus', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const asculum279Place: EraLine = {
+  id: 'asculum_279_place',
+  name: 'Asculum',
+  from: '-279',
+  to: '-279',
+  domain: 'land',
+  mover: 'Epirus',
+  summary: 'In 279 BC Pyrrhus of Epirus defeated the Roman consular armies near Asculum in Apulia, at a cost that made the victory worthless.',
+  waypoints: [{ name: 'Asculum', lat: 41.2061199, lng: 15.5616103 }],
+  sources: asculum279.sources,
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   granicus334,
   issus333,
@@ -702,11 +748,13 @@ export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   rhodes305,
   susaWeddings324,
   heraclea280,
+  asculum279,
 ];
 
 export const ALEXANDERS_WORLD_FIGURES: EraFigure[] = [porus, ptolemyIv, antiochusIii];
 
 export const ALEXANDERS_WORLD_LINES: EraLine[] = [
+  asculum279Place,
   granicus334Place,
   issus333Place,
   tyre332Place,
@@ -724,6 +772,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
 ];
 
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
+  { lineId: 'asculum_279_place', eventId: 'asculum_279', at: 0 },
   { lineId: 'granicus_334_place', eventId: 'granicus_334', at: 0 },
   { lineId: 'issus_333_place', eventId: 'issus_333', at: 1 },
   { lineId: 'hydaspes_326_place', eventId: 'hydaspes_326', at: 1 },
