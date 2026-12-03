@@ -106,8 +106,8 @@ case "$1" in
       exit 4
     fi
     echo "LEFT: ${rest}m remaining (${lk_key} used ${lk_age}m)."
-    if [ "${rest}" -le 8 ]; then
-      echo "Under 8m left: finish current verified item and wrap up; do not start a new chapter."
+    if [ "${rest}" -le 4 ]; then
+      echo "Under 4m left: finish current verified item and wrap up; do not start a new chapter."
     fi
     ;;
   end)

@@ -36,8 +36,8 @@ git add -- <OWN_FILES_CHANGED> scripts/daily-enrich/chapter-rotation.json
 git commit -m "era(<chapter-id>): daily enrich round"
 sh scripts/daily-enrich/agent-run.sh left worldwarpedia
 ```
-- If `left` prints `LEFT` and >8m remain, run `node scripts/daily-enrich/queue.mjs` for the next chapter and continue.
-- If `left` prints `TIMEUP`, `STOP`, or `NOT_OWNER` (or <=8m remain), stop edits and finish with:
+- If `left` prints `LEFT` and >4m remain, run `node scripts/daily-enrich/queue.mjs` for the next chapter and continue.
+- If `left` prints `TIMEUP`, `STOP`, or `NOT_OWNER` (or <=4m remain), stop edits and finish with:
 ```sh
 sh scripts/daily-enrich/agent-run.sh end worldwarpedia
 ```
