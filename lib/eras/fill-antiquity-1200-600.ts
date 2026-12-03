@@ -830,6 +830,104 @@ export const elamKassite1158: EraEvent = {
   ],
 };
 
+export const sardis546: EraEvent = {
+  id: 'sardis_546',
+  date: '-546',
+  precision: 'year',
+  title: 'Sardis falls to Cyrus, and Lydia ends',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Lydia', 'Persia'],
+  figures: [],
+  note: 'Wikipedia’s own article on the site says Cyrus conquered Sardis around 547 BC, while the same encyclopaedia ends the reign of Croesus in 546 and the other account prints 546 twice, once in the sentence that describes the assault; the year is kept as 546 and the wobble recorded rather than harmonized. Both accounts name an earlier action at Pteria before the fall of the capital, but neither fixes where it was fought, so nothing is drawn upstream of the city.',
+  mapNote: 'Sardis, ruined Lydian capital about fifty miles east of modern İzmir, stormed by Cyrus after a short siege; the acropolis spur above the Hermus plain is the ground both accounts describe, and the earlier action at Pteria is not fixed.',
+  levels: {
+    primary: {
+      cause: 'Croesus of Lydia feared the growing power of Persia and attacked a town that owed Persia its allegiance, starting a war.',
+      what: 'In 546 BC the Persian king Cyrus marched on Sardis, the Lydian capital, and took the city by storm after a short siege.',
+      consequence: 'The kingdom of Lydia came to an end, and Sardis became a Persian seat; its ruins lie beside the modern village of Sart.',
+    },
+    secondary: {
+      cause: 'Croesus had built a rich kingdom in western Anatolia and was related by marriage to the Median court that Persia overthrew in 550 BC. Alarmed by Cyrus, he struck first at Pteria, a Phrygian town held for Persia. The battle that followed was, in one account’s judgement, inconclusive, and Croesus rode home to Sardis to muster his allies, a decision that handed his enemy the opening.',
+      what: 'Cyrus followed faster than anyone expected. He fell on Sardis by surprise and stormed it after a short siege; another account tells how the Persians pursued the broken Lydian army back to the capital and sacked it after a brief investment, leaving clear traces in the excavated soil. One account dates that end to 547 BC, but the year printed twice, once beside the assault itself, is 546.',
+      consequence: 'Lydia ceased to be an independent kingdom and became a Persian province governed from Sardis, later the western end of the royal road. What became of Croesus was argued over in antiquity, burnt, spared, or given a governorship far away, and the disagreement has never been settled. The city changed hands many times afterwards, and its ruins near Sart are protected today.',
+    },
+    university: {
+      cause: 'The chronology of the Lydian war is bound up with the fall of Media, which both accounts fix at 550 BC and treat as the shock that dissolved the system of alliances Croesus had built. A life of the king stresses his conquest of mainland Ionia and his preference for alliance over conquest in the islands, and then his need to face a Persia that had inherited Median vassals; an article on the city frames the same crisis as a succession of defeats inflicted in open country. Neither narrative depends on the other, and each supplies its motive from a different archive.',
+      what: 'Both accounts agree on the sequence and on the act: an inconclusive action at Pteria, a withdrawal to the capital, a rapid pursuit, and the storming of Sardis after a short siege, followed by a sack. Dating is where they wobble. One publisher prints 546 BC twice, including in the sentence that describes the assault, while the Wikipedia article on the site states that Cyrus conquered the city around 547 BC, even though the same encyclopaedia ends the reign of Croesus in 546. The year kept here is 546, and the discrepancy is recorded rather than smoothed away.',
+      consequence: 'The capture handed the gold-working tradition, the mint and the diplomatic reach of the Lydian court to the Achaemenid chancellery, and made Sardis the anchor of Persian power in western Anatolia, later the western terminus of the royal road. Ancient writers diverge irreconcilably on the fate of Croesus: Bacchylides has him nearly burnt on a pyre, Herodotus has him spared by Apollo, and Ctesias gives him a governorship in Media. The destruction layer excavated at the site is the least contested part of the whole story.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Croesus', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Sardis', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Croesus', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Sardis', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const ecbatana550: EraEvent = {
+  id: 'ecbatana_550',
+  date: '-550',
+  precision: 'year',
+  title: 'Cyrus takes Ecbatana, and the Median kingdom ends',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Media', 'Persia'],
+  figures: [],
+  note: 'The two accounts give the end of Media in different keys: one has the Median troops mutiny after three years of fighting and the king handed over to Cyrus, the other dates the war from 553 and records a rebellion and a capture without the mutiny story. Both fix the year at 550 BC and both name Ecbatana. The Babylonian Chronicle quoted on both sides carries the booty the other way, from Ecbatana back to Anshan, so the direction of the march is disputed and no line is drawn.',
+  mapNote: 'Median capital of Astyages, seized by Cyrus II in 550 BC; the citadel mound lies within modern Hamadān, which the sources equate with the ancient city.',
+  levels: {
+    primary: {
+      cause: 'Astyages was the great king of the Medes, and the Persians obeyed him. Cyrus, a Persian prince said by Greek historians to be his grandson, grew strong and rebelled against his overlord.',
+      what: 'In 550 BC, after three years of war, Astyages’ own troops mutinied and handed him over to Cyrus. Cyrus then captured the Median capital, Ecbatana, and carried off its silver and gold.',
+      consequence: 'The Median kingdom came to an end, and its lands and treasure passed to Persia. Cyrus founded the Achaemenid Empire, which ruled for more than two centuries afterwards.',
+    },
+    secondary: {
+      cause: 'Astyages had ruled the Median kingdom from 585 BC, holding sway over many peoples of western Iran, including the Persians centred on Anshan. Around 553 BC Cyrus II, king of Anshan, refused to submit any longer and rose in revolt. Greek historians claimed Cyrus was Astyages’ grandson through his daughter Mandane, yet modern scholars usually treat that tale as legend, so the quarrel was above all between an overlord and an ambitious vassal.',
+      what: 'Fighting lasted three years. The Babylonian Chronicle records that in 550 BC Astyages called out his army, that his troops revolted against him and delivered him in fetters into Cyrus’ hands, and that Cyrus then marched on Ecbatana, the great Median capital, seized the royal residence and plundered it, carrying its silver, gold and other valuables away to Anshan.',
+      consequence: 'The defeat ended the Median kingdom, and its territory, army and treasury passed to the Persians, while Ecbatana itself became an Achaemenid summer capital and royal storehouse of wealth. Ancient writers agree that Cyrus treated the captive Astyages with clemency, though Herodotus and Ctesias disagree about his later fate. The conquest turned the Achaemenid house from Median subjects into masters of the largest realm the region had yet seen.',
+    },
+    university: {
+      cause: 'Under Astyages, who reigned from 585 BC according to the Median king-list, the Median kingdom exercised hegemony over the Iranian tribes and over the Persian clan of Anshan, whose rulers had long intermarried with the Median house. Herodotus presented Cyrus II as Astyages’ grandson through Mandane; modern scholarship generally rejects the genealogy as dynastic propaganda, and the Neo-Babylonian evidence casts the conflict instead as a revolt of a subordinate ruler. Cyrus broke with Media in 553 BC.',
+      what: 'The fall of Media is fixed by the Nabonidus Chronicle, whose entry for the sixth year of Nabonidus, read as 550/549 BC, records that Astyages mobilised against Cyrus, king of Anshan, that his own army revolted and surrendered him in fetters to Cyrus, and that Cyrus marched against the land of Ecbatana, seized the royal residence, and transported its silver, gold and other valuables as booty to Anshan. Herodotus instead places the decisive mutiny at Pasargadae after three years of fighting, and most modern reconstructions adopt 550 BC for the capture of the Median capital.',
+      consequence: 'The capture of Ecbatana transferred the Median heartland, its accumulated treasury and its military manpower to the Persians, converting an overlord and vassal relationship into a single monarchy that Greek authors long still associated with the Medes. All sources agree the deposed Astyages was spared and treated with clemency, whether retained at Cyrus’ court or appointed as a governor in Parthia, though the circumstances of his death remain unknown. The conquered capital kept lasting fiscal weight as an Achaemenid and later Parthian royal residence and treasury until Alexander seized it in 330 BC.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ecbatana', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Medes', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Astyages', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Ecbatana', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const sardis546Place: EraLine = {
+  id: 'sardis_546_place',
+  name: 'Sardis',
+  from: '-546',
+  to: '-546',
+  domain: 'land',
+  mover: 'Persia',
+  summary:
+    'Sardis, the Lydian capital on the spur above the Hermus plain about fifty miles east of modern Izmir, stormed by Cyrus II of Persia after a short siege; the modern village at the mound is Sart.',
+  waypoints: [{ name: 'Sardis', lat: 38.4884501, lng: 28.0401682 }],
+  sources: sardis546.sources,
+};
+
+const ecbatana550Place: EraLine = {
+  id: 'ecbatana_550_place',
+  name: 'Ecbatana',
+  from: '-550',
+  to: '-550',
+  domain: 'land',
+  mover: 'Persia',
+  summary:
+    'Ecbatana, the Median capital whose citadel mound lies inside modern Hamadan in western Iran, seized by Cyrus II in 550 BC, after which its silver and gold were carried off to Persia.',
+  waypoints: [{ name: 'Ecbatana', lat: 34.80639, lng: 48.51611 }],
+  sources: ecbatana550.sources,
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   qarqar853,
   samaria720,
@@ -844,6 +942,8 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   carchemish605,
   jerusalem587,
   elamKassite1158,
+  sardis546,
+  ecbatana550,
 ];
 
 export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [
@@ -904,6 +1004,8 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   ashurNineveh612,
   jerusalem587Place,
   samaria720Place,
+  sardis546Place,
+  ecbatana550Place,
 ];
 
 export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
@@ -922,4 +1024,6 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 2 },
   { lineId: 'carchemish_605_place', eventId: 'carchemish_605', at: 0 },
   { lineId: 'samaria_720_place', eventId: 'samaria_720', at: 0 },
+  { lineId: 'sardis_546_place', eventId: 'sardis_546', at: 0 },
+  { lineId: 'ecbatana_550_place', eventId: 'ecbatana_550', at: 0 },
 ];
