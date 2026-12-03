@@ -541,7 +541,55 @@ const carnuntum308Place: EraLine = {
   sources: carnuntum308.sources,
 };
 
+export const carthage439: EraEvent = {
+  id: 'carthage_439',
+  date: '0439-10-19',
+  precision: 'day',
+  title: 'The Vandals take Carthage',
+  kind: 'invasion',
+  fronts: ['maghreb'],
+  countries: ['Vandal Kingdom', 'Roman Empire'],
+  figures: [],
+  note: 'Both accounts give the same day, the nineteenth of October in 439, and the same place, the city of Carthage, and both call the attack a surprise. Only the longer account adds what happened next, that the Vandals sacked the city and made it the capital of their kingdom; the shorter account stops at the capture itself and mentions no sacking and no capital. Neither account says the town was taken without bloodshed; the wording is that no war had been declared, which is a different claim. The king’s name is spelled three ways across the sources, and the day is printed as 19 October in one account and Oct. 19 in the other. The longer account also dates the earlier peace that made the position so fragile to 30 January 435, a date the shorter account never prints.',
+  mapNote: 'Carthage, the walled city and harbour on the Gulf of Tunis in modern Tunisia, where the Vandal attack of 19 October 439 fell. Shown as one point: both accounts describe the seizure of the city itself, not a march or a field battle away from the walls.',
+  levels: {
+    primary: {
+      cause: 'The Vandals held western North Africa under a treaty of 435, while Rome kept Carthage and its rich grain province.',
+      what: 'On 19 October 439 the Vandal king Gaiseric fell on Carthage without any declaration of war and took the city.',
+      consequence: 'Gaiseric made Carthage his capital, threw off Roman rule, and built squadrons that dominated the western Mediterranean.',
+    },
+    secondary: {
+      cause: 'A settlement signed on 30 January 435 had split Roman Africa. The emperor Valentinian III retained Carthage together with the small but wealthy proconsular province, while Gaiseric was confirmed in Hippo and six other provinces as a treaty ally. The Vandal king observed the bargain only as long as it suited him. Meanwhile the general Aetius was tied up with troubles in Gaul, so the sea road to Africa lay weakly guarded and the richest grain field still paying the western treasury stood nearly exposed.',
+      what: 'The stroke came on 19 October 439, delivered suddenly and without any declaration of war. Wikipedia states plainly that Gaiseric attacked Carthage and took it, then records that the Vandals sacked the city and made it the new capital of their kingdom, adding that this great city ranked third among the cities of the Roman Empire. Britannica describes the same event as a surprise move and stresses its political weight: Roman overlordship was thrown off and imperial power suffered a devastating blow. Neither account narrates a siege or a pitched fight.',
+      consequence: 'Carthage became the seat of a barbarian kingdom no western emperor could dislodge. Gaiseric counted the years of his sovereignty from the day of capture and turned its harbours into a base from which the Balearic Islands, Sardinia, Corsica and Sicily were seized. For three decades his was the leading maritime force in the Mediterranean, and in 455 his fleets sacked Rome itself for fourteen days, carrying the spoils back across the sea. A treaty of 442 confirmed Vandal rule over proconsular Africa, Byzacena and part of Numidia.',
+    },
+    university: {
+      cause: 'The arrangement of 30 January 435 was a pause rather than a peace. Valentinian III kept Carthage and the proconsular province, the richest remaining source of grain, tax and shipping oil in the western imperial budget, having already lost ground in Spain and Mauretania; Gaiseric received Hippo and the surrounding provinces in the standing of foederati. Neither side wanted that line for long. A Vandal state that was to survive one king needed a capital, a mint, a harbour and a fleet, and Carthage offered all four at once. The western court, dependent on African grain to subsidise Italy and its army, could not spare the warships to hold the crossing. Once Gaiseric judged the field armies pinned north of the Alps, the treaty simply ceased to answer his purpose.',
+      what: 'The sources agree on the manner as well as the day. On 19 October 439 Gaiseric struck Carthage in a surprise move, and Wikipedia records that the assault came without any declaration of war and that he took the city; it further reports a sack and the installation of the city as capital of his realm. Britannica, in wording that runs close to Wikipedia, calls the capture a devastating blow to imperial power and marks the end of Vandal submission. What is missing matters too: no siege, no battle, no list of defenders. The garrison, the fleet and the civilian fortifications of the third city of the empire offered no account worth recording, so the seizure is remembered as a political act rather than a campaign.',
+      consequence: 'Whoever held Carthage now commanded the grain, the coin and the harbours of proconsular Africa, and the settlement of 442 forced the western court to recognise Vandal control of that province, Byzacena and part of Numidia. Gaiseric dated his reign from the capture, governed and minted from the city, and assembled what modern scholars call the only barbarian navy of the century, taking the Balearics, Sardinia, Corsica and Sicily and sacking Rome in June 455 for a fortnight. Later reconquest efforts, under Majorian in 460 and the eastern command of Basiliscus in 468, came to nothing. The loss of African revenue crippled the western treasury long before any emperor was formally removed, and the eastern court continued to treat the African question as the key to restoring the west.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Capture_of_Carthage_(439)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Geiseric', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Gaiseric', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const carthage439Place: EraLine = {
+  id: 'carthage_439_place',
+  name: 'Carthage',
+  from: '0439',
+  to: '0439',
+  domain: 'land',
+  mover: 'Vandal Kingdom',
+  summary: 'On 19 October 439 the Vandal king Gaiseric fell on Carthage without a declaration of war and took the city, the richest port of Roman Africa.',
+  waypoints: [{ name: 'Carthage', lat: 36.8548083, lng: 10.3309924 }],
+  sources: carthage439.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
+  carthage439,
   watling_street_61,
   mons_graupius_84,
   abritus_251,
@@ -564,6 +612,7 @@ export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
 ];
 
 export const ROMAN_EMPIRE_LINES: EraLine[] = [
+  carthage439Place,
   abritus251Place,
   antioch272Place,
   palmyra272March,
@@ -575,7 +624,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
-  { lineId: 'abritus_251_place', eventId: 'abritus_251', at: 0 },
+  { lineId: 'carthage_439_place', eventId: 'carthage_439', at: 0 },  { lineId: 'abritus_251_place', eventId: 'abritus_251', at: 0 },
   { lineId: 'amida_359_place', eventId: 'amida_359', at: 0 },
   { lineId: 'masada_73_place', eventId: 'masada_73', at: 0 },
   { lineId: 'rome_410_place', eventId: 'rome_410', at: 0 },
