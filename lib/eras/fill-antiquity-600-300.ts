@@ -572,6 +572,22 @@ const salamis480Place: EraLine = {
   sources: salamis480.sources,
 };
 
+const artemisionSalamis480: EraLine = {
+  id: 'artemision_salamis_480',
+  name: 'Artemision to Salamis',
+  from: '-480',
+  to: '-480',
+  domain: 'sea',
+  mover: 'Athens',
+  summary:
+    'After the fighting off Artemision, the Greek fleet slipped away in 480 BCE and took station at Salamis opposite Athens, where it met the Persian navy.',
+  waypoints: [
+    { name: 'Artemision', lat: 39.0383309, lng: 23.3177589 },
+    { name: 'Salamis', lat: 37.9383706, lng: 23.5083736 },
+  ],
+  sources: salamis480.sources,
+};
+
 const plataea479Place: EraLine = {
   id: 'plataea_479_place',
   name: 'Plataea',
@@ -780,6 +796,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   eretriaMarathon490,
   thermopylae480Place,
   salamis480Place,
+  artemisionSalamis480,
   plataea479Place,
   gaugamela331Place,
   chaeronea338Place,
@@ -793,6 +810,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 1 },
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 0 },
   { lineId: 'salamis_480_place', eventId: 'salamis_480', at: 0 },
+  { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 1 },
   { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 0 },
   { lineId: 'gaugamela_331_place', eventId: 'gaugamela_331', at: 0 },
   { lineId: 'chaeronea_338_place', eventId: 'chaeronea_338', at: 0 },
