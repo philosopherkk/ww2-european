@@ -734,6 +734,55 @@ const asculum279Place: EraLine = {
   sources: asculum279.sources,
 };
 
+export const beneventum275: EraEvent = {
+  id: 'beneventum_275',
+  date: '-275',
+  precision: 'year',
+  title: 'Pyrrhus loses Italy at Beneventum',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Epirus', 'Rome'],
+  figures: [],
+  note: 'Both families date the fight to 275 and put it at the same town, and neither gives a day or a month; a variant year of 276 in the shorter account belongs to the king’s return to Italy, not to this battle. The name of the place is the longer article’s own correction: it was still called Maleventum in 275 and took the name Beneventum when a Roman colony was planted there in 268, while the shorter accounts simply write Beneventum. The outcome is not settled: the longer article records the field as taken but calls the result inconclusive with a Roman strategic victory and notes that some read the day as a draw, while the shorter accounts treat it as a plain defeat that ended the Italian campaign. A popular detail about war elephants being paraded at Rome for the first time is not supported by either account, so it is not stated here.',
+  mapNote: 'The battle sits at Beneventum, the settlement then named Maleventum and today Benevento in Campania, where the Roman camp stood near ground rough enough to break a night column and opening into a plain below the rampart.',
+  levels: {
+    primary: {
+      cause: 'Pyrrhus came back from Sicily to relieve his hard-pressed Italian allies, but Rome had rebuilt its levies, and the two consuls of 275 BC held the field in Lucania and Samnium.',
+      what: 'He divided his army, slipping one column against the consul Lentulus while leading the rest by night against Manius Curius Dentatus near Beneventum. Lost in the dark among woods and tracks, his men reached the Romans only at dawn, in full view.',
+      consequence: 'A panicked elephant herd crashed back through his own lines, and eight beasts were lost. Pyrrhus withdrew, gave up the Italian campaign, and sailed home to Epirus.',
+    },
+    secondary: {
+      cause: 'Pyrrhus had spent three years away, fighting the Carthaginians in Sicily and ruling its Greek cities so harshly that many revolted. While he was gone the Romans wore down the Samnites and recovered ground in the south, and most of those allies stayed away when he crossed back over in early 276 BC. He returned to rescue a collapsing position rather than to win a new one, facing the consuls Lucius Cornelius Lentulus and Manius Curius Dentatus, whose armies operated in Lucania and Samnium.',
+      what: 'Dentatus lay encamped near Beneventum, then still called Maleventum, waiting for Lentulus to join him. Wanting battle before that junction, Pyrrhus split his force and marched the larger half by night along wooded, rocky tracks. The column lost cohesion, its torches failed, and it stumbled into view on the heights at daybreak. Dentatus struck the advance guard, captured elephants left in the rear, and drew his men onto level ground, where an elephant charge briefly drove him back to his rampart before camp guards repelled the animals with javelins.',
+      consequence: 'Two elephants died and eight more were hemmed in ground with no outlet and taken alive, and the Epirote lines broke in the resulting confusion. Ancient accounts disagree on whether the fighting was a defeat or a draw, and Pyrrhus still commanded a usable force, yet the strategic result was clear. He fell back on Tarentum, abandoned the war in Italy, left a garrison there under his son Helenus, and crossed to Epirus with about eight thousand foot and five hundred horse.',
+    },
+    university: {
+      cause: 'The Epirote king had left Italy in 278 BC for the Sicilian expedition, took most of the Punic interior but failed at Lilybaeum, and antagonised the Greeks whose ships and money he needed. Roman arms went on the offensive in the south between 279 and 276 BC, reclaiming Samnite and Lucanian territory and shrinking his Italian coalition. The epitome of Cassius Dio presents a renewed Tarentine appeal and pressure on the Samnites as the trigger for his return; Plutarch stresses the resentment those Samnites felt at being abandoned. Both the source base and the strategic situation were therefore thinner than they had been in 280 BC.',
+      what: 'The narrative depends almost wholly on Plutarch, supplemented by Dionysius of Halicarnassus and Dio, whose surviving fragments are tainted by a literary commonplace making Pyrrhus’s elephants the cause of his own ruin. Strengths remain uncertain: Plutarch gives roughly twenty thousand for Pyrrhus while Orosius and Dionysius inflate him far above the Romans, whom modern estimates place at twenty to twenty-five thousand. The engagement itself followed a failed nocturnal approach through forest and crags, a dawn Roman attack on the Epirote advance guard, and hard fighting on the plain below the camp. A wounded elephant calf reportedly threw the corps into disorder, the trigger for a rout that ancient and modern readers still weigh sceptically.',
+      consequence: 'Formally the outcome is contested, with some modern scholars arguing the field was a stalemate, and there is no reliable casualty figure for either side. What is not disputed is the operational end: Pyrrhus retained enough troops to sail home but no basis for continuing the war. He held Tarentum with a garrison under Helenus and Milon, then departed, possibly in autumn 275 or early 274 BC. Rome pressed its advantage at once, and Dentatus went on to a fourth consulship and the subjection of the Lucani. In 268 BC a colony was planted on the site, renamed from Maleventum to Beneventum, an auspicious change that fixed the battlefield on the map for later ages.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Beneventum_(275_BC)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Pyrrhic_War', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Manius_Curius_Dentatus', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Pyrrhus', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Manius-Curius-Dentatus', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const beneventum275Place: EraLine = {
+  id: 'beneventum_275_place',
+  name: 'Beneventum',
+  from: '-275',
+  to: '-275',
+  domain: 'land',
+  mover: 'Rome',
+  summary: 'In 275 BC the Roman commander Manius Curius Dentatus beat Pyrrhus of Epirus near Beneventum, ending his Italian campaign.',
+  waypoints: [{ name: 'Beneventum', lat: 41.1295587, lng: 14.7824639 }],
+  sources: beneventum275.sources,
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   granicus334,
   issus333,
@@ -749,12 +798,14 @@ export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   susaWeddings324,
   heraclea280,
   asculum279,
+  beneventum275,
 ];
 
 export const ALEXANDERS_WORLD_FIGURES: EraFigure[] = [porus, ptolemyIv, antiochusIii];
 
 export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   asculum279Place,
+  beneventum275Place,
   granicus334Place,
   issus333Place,
   tyre332Place,
@@ -772,6 +823,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
 ];
 
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
+  { lineId: 'beneventum_275_place', eventId: 'beneventum_275', at: 0 },
   { lineId: 'asculum_279_place', eventId: 'asculum_279', at: 0 },
   { lineId: 'granicus_334_place', eventId: 'granicus_334', at: 0 },
   { lineId: 'issus_333_place', eventId: 'issus_333', at: 1 },
