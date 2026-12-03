@@ -640,6 +640,54 @@ const susaOpis324: EraLine = {
   sources: susaWeddings324.sources,
 };
 
+export const heraclea280: EraEvent = {
+  id: 'heraclea_280',
+  date: '-280',
+  precision: 'year',
+  title: 'Pyrrhus breaks the Romans at Heraclea',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Epirus', 'Rome'],
+  figures: [],
+  note: 'Both families give 280 BC for the battle and both put Tarentum before Heraclea in the same campaign, but they part company on how it began: one dates the Tarentine appeal to 281 and the crossing after it, another lands the king in the spring of 280, and one encyclopaedia periodises the whole war as 281 to 275 while its own battle article says 280. The fight itself is preserved in competing single-day and two-day versions, with the elephants reported as a reserve in one account and nearer the front in another, and those versions are left standing side by side. The field is pinned at the coordinates printed for the battle; the Tarentine stage uses the city row for modern Taranto, which one account equates with Taras.',
+  mapNote: 'Heraclea, the Greek colony on the Lucanian coast where Pyrrhus first broke a Roman army, the road out from Tarentum, whose appeal brought him to Italy.',
+  levels: {
+    primary: {
+      cause: 'The Greek city of Tarentum was afraid of Rome and asked King Pyrrhus of Epirus to come and help. He crossed the sea to Italy with soldiers and war elephants.',
+      what: 'In 280 BC the two armies met near the river Siris by the town of Heraclea. At first the fighting went badly for Pyrrhus, then he sent in his elephants. The Roman horses took fright and the Romans ran away.',
+      consequence: 'Pyrrhus won, but many of his own men died too. The Greek cities of southern Italy now sided with him, yet he could not finish the war against Rome.',
+    },
+    secondary: {
+      cause: 'Tarentum, a wealthy Greek colony in the heel of Italy, resisted Roman pressure after a quarrel over ships in the Tarentine Gulf. The Tarentines called on Pyrrhus, king of Epirus, for help, counting on Samnite, Lucanian and other Italian neighbours hostile to Rome. Pyrrhus, short of money and hungry for conquest, landed in Italy in 280 BC with some 25,000 men and twenty elephants.',
+      what: 'The consul Publius Valerius Laevinus advanced along the Greek coast while Pyrrhus held the left bank of the river Siris, between Pandosia and Heraclea. Legionaries forced the ford at dawn, Roman cavalry pressed his flank, and after stalling infantry attacks the king released his elephants from reserve. Animals unseen in Italy panicked the horses and completed the rout.',
+      consequence: 'Heraclea opened the Italiote Greek cities to Pyrrhus, whose court began to speak of Alexandrian glory, yet the win cost so many officers and soldiers that one more such day would ruin him. The war dragged on through Asculum, Sicily and at last Beneventum, where Rome broke his remaining power in Italy.',
+    },
+    university: {
+      cause: 'Roman garrisons at Rhegium, Croton and Thurii, and a treaty-breaking fleet in the Tarentine Gulf, drove a Tarentine democracy with few chances alone to call in Pyrrhus of Epirus, a king short of cash who owed that city Corcyra and wanted a base for his claims on Macedon. The clock is contested: one modern account periodises the war from 281, another puts the Tarentine appeal in 281 but places the Adriatic crossing, and so the campaign itself, in the spring of 280.',
+      what: 'Pyrrhus chose ground on the left bank of the Siris between Pandosia and Heraclea; Laevinus forced the ford, cavalry charged across the river, and phalanx attacks ground to a halt against the legion, with Dionysius and other authorities preserving competing single-day and two-day versions of the same fight. The reserve elephants, new to Italian eyes, scattered the Roman horses and turned a stalled check into a rout.',
+      consequence: 'Heraclea gave Pyrrhus the field and, briefly, the Italiote Greeks, but Hieronymus and Dionysius already disagree over whether he lost four or thirteen thousand men, and the later phases, Asculum in 279, Sicily, and Beneventum in 275, show that no southern alliance was won for good. The proverb of the ruinously costly victory belongs to the Asculum tradition and should not be smuggled back into the year 280.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Heraclea', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Pyrrhus_of_Epirus', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Pyrrhus', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Pyrrhus/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+const tarentumHeraclea280: EraLine = {
+  id: 'tarentum_heraclea_280',
+  name: 'Pyrrhus from Tarentum to Heraclea',
+  from: '-280',
+  to: '-280',
+  domain: 'land',
+  mover: 'Epirus',
+  summary: 'Tarentum called on Pyrrhus of Epirus against Rome, and his army crossed to Italy and marched out to meet the consul Laevinus near Heraclea in 280 BC, where the elephants decided the day.',
+  waypoints: [{ name: 'Tarentum', lat: 40.4712427, lng: 17.2432278 }, { name: 'Heraclea', lat: 40.22000, lng: 16.66972 }],
+  sources: heraclea280.sources,
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   granicus334,
   issus333,
@@ -653,6 +701,7 @@ export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   raphia217,
   rhodes305,
   susaWeddings324,
+  heraclea280,
 ];
 
 export const ALEXANDERS_WORLD_FIGURES: EraFigure[] = [porus, ptolemyIv, antiochusIii];
@@ -671,6 +720,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   raphia217Place,
   rhodes305Place,
   susaOpis324,
+  tarentumHeraclea280,
 ];
 
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
@@ -687,4 +737,5 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'salamis_306_place', eventId: 'salamis_306', at: 0 },
   { lineId: 'rhodes_305_place', eventId: 'rhodes_305', at: 0 },
   { lineId: 'susa_opis_324', eventId: 'susa_weddings_324', at: 0 },
+  { lineId: 'tarentum_heraclea_280', eventId: 'heraclea_280', at: 1 },
 ];
