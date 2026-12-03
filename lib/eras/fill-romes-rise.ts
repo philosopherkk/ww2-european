@@ -340,11 +340,105 @@ const alesia52Place: EraLine = {
   sources: alesia52.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52];
+export const thermopylae191: EraEvent = {
+  id: 'thermopylae_191',
+  date: '-191',
+  precision: 'year',
+  title: 'Rome breaks Antiochus at Thermopylae',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Roman Republic', 'Seleucid Empire'],
+  figures: ['antiochus_iii'],
+  note: 'Both families give the year 191 BC and the pass of Thermopylae, and both put the king at Demetrias before the battle, so the two towns are joined by one road. One account also gives a day, 24 April, which the other does not print, so the date is kept to the year. The king had landed at Demetrias in the autumn of 192 with about ten thousand men, and the army that reached the pass is given as twelve thousand infantry with elephants in one account; the flight to Chalcis and Ephesus after the defeat is a retreat, and no town on it is drawn. Thermopylae reuses the row already shipped for the earlier battle at the same pass.',
+  mapNote: 'Demetrias in Thessaly, where Antiochus III landed with a small army in 192 BC, and the pass of Thermopylae, where the Romans caught him the following year.',
+  levels: {
+    primary: {
+      cause: 'A king named Antiochus brought his army into Greece. He said he was setting the Greek towns free from Rome, and some Greeks asked him to come.',
+      what: 'In 191 BC the Roman commander Glabrio chased him to a narrow coastal pass called Thermopylae. The Romans slipped around the heights at night and fell on the troops, who ran for their ships.',
+      consequence: 'Antiochus lost his whole army and sailed away. Rome now held Greece, and the war moved east across the sea into Asia.',
+    },
+    secondary: {
+      cause: 'After Rome defeated Macedon, the Aetolian League, unhappy with Roman power, invited king Antiochus III of Syria to lead them and made him their commander in chief. He crossed from Asia with a small force in 192 BC, landed at Demetrias and seized Euboea, hoping a wider rising would follow.',
+      what: 'The two sides met at Thermopylae in April 191 BC, where Antiochus tried to block the pass with his Seleucid pikemen and his Aetolian allies. A Roman column under the consul Manius Acilius Glabrio turned the heights in the darkness, and the Aetolian wing broke first. Outflanked, the royal army collapsed and scattered back to the coast.',
+      consequence: 'Thermopylae ended Seleucid power in mainland Greece within months of the landing at Demetrias. Antiochus escaped by sea, first to Chalcis and then to Ephesus. Rome kept the initiative, carried the war across the Hellespont, and met the same king again at Magnesia in 190 BC.',
+    },
+    university: {
+      cause: 'The chronology is contested. Some accounts date the Roman landings and the fighting at Thermopylae to late 191 or even 190, while the Livian tradition fixes the battle on 24 April 191 BC. Antiochus III had been drawn in by the Aetolian League, which made him strategos after his landing at Demetrias in 192, but he counted on a pan-Hellenic rising that never came, leaving a thin force isolated before Glabrio’s legions arrived.',
+      what: 'At Thermopylae the Seleucid phalanx and its Aetolian allies held the pass itself, yet the position turned on the open ground behind it. A detachment of the consul’s troops scaled the heights that had undone Leonidas generations before, struck the Aetolian contingent, and threw the line into disorder. The Aetolian failure was decisive: their routed levies laid bare the phalanx’s flank and made the pass untenable within hours.',
+      consequence: 'The defeat stripped the Seleucids of Greece and pushed the war into Asia, where Rome and Pergamon fought on to Magnesia. That battle is dated 190 or 189, a split turning on the reckoning of the consulships, and the gap is slight beside its result. Some scholars argue the speed of the collapse owed less to Roman numbers than to the sudden failure of the Aetolian allies, whose panic unbalanced the whole position almost at once.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Thermopylae_(191_BC)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Roman%E2%80%93Seleucid_War', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Antiochus-III-the-Great', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const demetriasThermopylae191: EraLine = {
+  id: 'demetrias_thermopylae191',
+  name: 'Antiochus from Demetrias to the pass',
+  from: '-192',
+  to: '-191',
+  domain: 'land',
+  mover: 'Seleucid Empire',
+  summary: 'Antiochus III landed at Demetrias in 192 BC with a small Seleucid army and brought it south to hold the pass of Thermopylae, where the Romans under the consul Manius Acilius Glabrio turned the position in 191 BC.',
+  waypoints: [{ name: 'Demetrias', lat: 39.34773, lng: 22.91091 }, { name: 'Thermopylae', lat: 38.7956235, lng: 22.5100841 }],
+  sources: thermopylae191.sources,
+};
+
+export const carthagoNova209: EraEvent = {
+  id: 'carthago_nova_209',
+  date: '-209',
+  precision: 'year',
+  title: 'Scipio takes Carthago Nova',
+  kind: 'siege',
+  fronts: ['iberia'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: ['scipio_africanus'],
+  note: 'Both families date the assault to 209 BC and both equate the city with modern Cartagena, and both carry the same next step of the campaign south to Baecula, where one prints the spring of 208 and the other 208, so those two towns are joined. The account that names the Roman base at Tarraco as the starting point of the march is not matched by the other, so Tarraco stays off the road. The site of Baecula is disputed inside the evidence: the battle article printed coordinates put it near Santo Tomé, while another account brackets Baecula with Bailén, some sixty kilometres to the west, so the second pin follows the printed figures and the disagreement is left standing. The waded lagoon and the tide are reported as a story about the assault, not as a route.',
+  mapNote: 'Carthago Nova on the Iberian coast, the Punic capital taken by assault in 209 BC, and the road south to Baecula, where Scipio fought Hasdrubal the next year.',
+  levels: {
+    primary: {
+      cause: 'Rome had lost two heavy battles in Spain. Scipio did not want to fight the Carthaginian armies one at a time, so he aimed instead at their rich capital, New Carthage.',
+      what: 'Early in 209 BC the Romans came by land and by sea. While the gates were pressed, five hundred men waded across the shallow lagoon, climbed the north wall and opened the way in.',
+      consequence: 'Rome took silver, stores, ships and hostages, and treated the captives kindly. Carthage lost its best Spanish base, and within a few years it lost Spain itself.',
+    },
+    secondary: {
+      cause: 'After two Roman defeats in 211 BC, in which his father and his uncle were killed, Scipio took over in Spain with a modest army. Three Carthaginian armies were scattered across the peninsula and too far apart to help one another, so he marked out the capital instead: New Carthage held the treasury, the arsenal, the silver mines of the nearby hills and the hostages taken from Iberian tribes. He told even his own officers nothing of the target.',
+      what: 'The blow fell from two sides at once, against the eastern entrance and from the warships across the harbour. Both assaults were beaten back until the afternoon, when Mago drew men off the northern wall facing the lagoon. Scipio at once sent five hundred picked soldiers wading through that broad, shallow water; they scaled the wall almost unopposed, fought through the streets, forced the entrance from within and let the army in. Mago held the citadel a little longer and then surrendered.',
+      consequence: 'The city gave Rome a deep-water harbour, a full treasury, a working mint, merchant vessels and more than three hundred Iberian hostages, whose generous release won the Romans friends among the tribes. Punic sea communications were cut and the war in Iberia became largely self-supporting for Rome. Scipio then beat Hasdrubal Barca at Baecula in 208 and triumphed at Ilipa in 206, by which year Carthage had lost the peninsula.',
+    },
+    university: {
+      cause: 'Scipio’s command in Iberia carries a chronological problem: modern readings of Livy and Polybius differ over whether the crossing and the stroke against New Carthage belong to 210 or to 209, and the ancient record was written long after the event. Polybius has him gathering intelligence at Tarraco and learning from Spanish fishermen that the water falls daily, which suits an objective chosen deliberately; the wide dispersal of the three Punic armies, together with the secrecy around the march, invites the opposite reading, that a wealthy, weakly held capital simply presented the least costly opening available to a commander short of men.',
+      what: 'The topography is better grasped than the order of events. New Carthage stood on a promontory between a deep south-facing bay and a broad, shallow tidal lagoon, joined to the mainland by a narrow isthmus, so that escalade from ships and assault from the land side could be attempted together. Both were repelled until the garrison thinned its northern wall; a picked force of five hundred then forded the lagoon and took the heights unopposed. Whether that exposure reflects a predictable afternoon ebb, as Polybius implies, a steady north wind, as Livy rationalises two centuries later, or good fortune exploited after the fact, remains unsettled.',
+      consequence: 'The sack yielded metal, materiel, merchant vessels and hostages, and the courtesy shown to the latter is presented by our sources as calculation rather than kindness. Accounts that say the capture broke Carthaginian power in Spain overstate the case: Hasdrubal Barca remained in the field until Baecula in 208, and Punic rule ended only after Ilipa in 206. What the coup undeniably did was transfer the best harbour, mines and treasury of Iberia to Rome, and furnish Scipio with a reputation for divine favour, including a rumoured link with Neptune, that served him through the rest of his career.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_New_Carthage', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Carthago_Nova', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Scipio-Africanus', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const carthagoNovaBaecula208: EraLine = {
+  id: 'carthago_nova_baecula208',
+  name: 'Scipio from Carthago Nova to Baecula',
+  from: '-209',
+  to: '-208',
+  domain: 'land',
+  mover: 'Roman Republic',
+  summary: 'After storming Carthago Nova in 209 BC, Scipio led the same army south against Hasdrubal Barca, who had wintered at Baecula on the Baetis, and fought him there early in 208 BC.',
+  waypoints: [{ name: 'Carthago Nova', lat: 37.6155018, lng: -0.987511 }, { name: 'Baecula', lat: 38.007, lng: -3.119 }],
+  sources: carthagoNova209.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [scipioAfricanus];
 
-export const ROMES_RISE_LINES: EraLine[] = [trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place];
+export const ROMES_RISE_LINES: EraLine[] = [trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'trasimene_217_place', eventId: 'trasimene_217', at: 0 },
@@ -353,4 +447,6 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'philippi_42_place', eventId: 'philippi_42', at: 0 },
   { lineId: 'metaurus_207_place', eventId: 'metaurus_207', at: 0 },
   { lineId: 'alesia_52_place', eventId: 'alesia_52', at: 0 },
+  { lineId: 'demetrias_thermopylae_191', eventId: 'thermopylae_191', at: 1 },
+  { lineId: 'carthago_nova_baecula_208', eventId: 'carthago_nova_209', at: 0 },
 ];
