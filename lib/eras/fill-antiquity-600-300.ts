@@ -626,7 +626,7 @@ export const cunaxa401: EraEvent = {
   countries: ['Persia'],
   figures: [],
   note: 'Both accounts date the battle to 401 BC and place it on the left bank of the Euphrates north of Babylon at Cunaxa. One adds the season, late summer; the other does not, so the season is not carried into the date. The march inland from Sardis is named by only one account and is not drawn as a line.',
-  mapNote: 'Cunaxa, the field seventy kilometres north of Babylon where the two brothers met in 401 BC; the article locates it near present-day Baghdad.',
+  mapNote: 'Cunaxa is the second point on the march of Cyrus the Younger: both accounts give the same order, out of Sardis in the spring of 401 BC and then north to the Euphrates, where the two armies met.',
   levels: {
     primary: {
       cause: 'Artaxerxes II sat on the Persian throne, but his younger brother Cyrus had gathered an army and marched west to take it from him.',
@@ -646,6 +646,7 @@ export const cunaxa401: EraEvent = {
   },
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Cunaxa', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Cyrus_the_Younger', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Cunaxa', publisher: 'Encyclopaedia Britannica' },
   ],
 };
@@ -803,14 +804,17 @@ const leuctra371Place: EraLine = {
 
 const cunaxa401Place: EraLine = {
   id: 'cunaxa_401_place',
-  name: 'Cunaxa',
+  name: 'Cyrus the Younger from Sardis to Cunaxa',
   from: '-401',
   to: '-401',
   domain: 'land',
   mover: 'Persia',
   summary:
-    'In 401 BC the armies of Artaxerxes II and Cyrus the Younger met unexpectedly at Cunaxa, on the left bank of the Euphrates north of Babylon.',
-  waypoints: [{ name: 'Cunaxa', lat: 33.325, lng: 44.08 }],
+    'In the spring of 401 BC Cyrus the Younger brought his army out of Sardis and advanced into Babylonia; in October the two brothers met unexpectedly at Cunaxa, on the left bank of the Euphrates north of Babylon.',
+  waypoints: [
+    { name: 'Sardis', lat: 38.4884501, lng: 28.0401682 },
+    { name: 'Cunaxa', lat: 33.325, lng: 44.08 },
+  ],
   sources: cunaxa401.sources,
 };
 
@@ -869,7 +873,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 0 },
   { lineId: 'gaugamela_331_place', eventId: 'gaugamela_331', at: 0 },
   { lineId: 'chaeronea_338_place', eventId: 'chaeronea_338', at: 0 },
-  { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 0 },
+  { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 1 },
   { lineId: 'aegospotami_405_place', eventId: 'aegospotami_405', at: 0 },
   { lineId: 'syracuse_415_place', eventId: 'syracuse_415', at: 0 },
 ];
