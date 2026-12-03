@@ -2676,3 +2676,56 @@ export const pavia1525Place: EraLine = {
 export const pavia1525Links: EraLink[] = [
   { lineId: 'pavia_1525_place', eventId: 'pavia_1525', at: 0 },
 ];
+
+export const whiteMountain1620: EraEvent = {
+  id: 'battle_of_the_white_mountain_1620',
+  date: '1620-11-08',
+  precision: 'day',
+  title: 'The Battle on the White Mountain',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Holy Roman Empire', 'Bohemia'],
+  figures: [],
+  note: 'Both families print 8 November 1620 and both place the fight on the ridge west of Prague, one naming the Czech Bílá hora and calling it a low plateau rather than a mountain, the other a low plateau 8 miles (13 km) west of the city. The sizes and losses disagree inside Wikipedia itself, a table with 23,000 imperials and 12 guns against 21,000 rebels and 10, prose further down with the rebels 30,000 and Ferdinand 25,000, and losses as 2,800 rebels and 650 imperials or as 4,000 and 700, while Britannica prints no numbers at all. Credit splits too: Britannica names Count Tilly alone, Wikipedia gives Tilly and the imperial commander Bucquoy jointly and counts Spanish, Neapolitan and Walloon contingents with them, setting the future Wallenstein among the victors. Only Wikipedia carries the rebel commander taking the field for unpaid and mutinous troops, the execution of twenty-seven condemned leaders on 21 June 1621, and the estimate that five-sixths of the Bohemian nobility left; only Britannica prints the saint said to have appeared before the attack, the monastery raised on the battleground, and the tie between the outcome and Ferdinand’s wider plan of ruling by his own will and Bohemia’s permanent loss of sovereignty. Only a landform row exists for this ridge, a natural feature named White Mountain in Prague, so the pin sits on the feature both families name rather than on a settlement; the city row for Prague was rejected as the capital behind the field, and the historic row naming the twenty-seven lies in the Old Town Square, where they were executed, not on the battlefield. ',
+  mapNote: 'Bílá hora, the low plateau west of Prague that both accounts call White Mountain in English, one glossing it near Prague and the other a low plateau 8 miles (13 km) west of the city. The fighting was on that ridge, not in the modern Prague district that now carries the Czech name.',
+  levels: {
+    primary: {
+      cause: 'Bohemian estates feared the devoutly Catholic Ferdinand would strip their religion and their privileges, so in 1619 they deposed him and crowned the Calvinist Frederick V of the Palatinate instead.',
+      what: 'On 8 November 1620 the imperial and Catholic League troops under Count Tilly fell on the rebel army holding a low plateau west of Prague and broke it inside an hour.',
+      consequence: 'Prague fell the next day, Frederick ran off into Silesia, and the settlement imposed on Bohemia pulled Denmark and then Sweden into a wider German war.',
+    },
+    secondary: {
+      cause: 'Ferdinand, named heir in 1617, was a Jesuit-trained champion of the Counter-Reformation who called Protestantism inimical to the Empire and wanted Bohemia ruled by his own will. The estates, sheltered by Rudolf’s Letter of Majesty of 1609, feared for their churches, their lands and their elected crown. Two officials and their scribe thrown from a Prague castle window in May 1618 began the rising; by that autumn the Bohemian diet had deposed Ferdinand and crowned Frederick V of the Palatinate.',
+      what: 'Frederick’s commander Christian of Anhalt took up the ridge the Czechs call Bílá hora, a low plateau rather than a mountain, with unpaid mercenaries, no time to dig in, and cold wet weather. On 8 November a small imperial probing force found the rebel flank giving way; Tilly fed in his own cavalry and 2,000 Bavarian hussars, both accounts give the fighting barely an hour, and the surviving tallies differ, from 2,800 rebels and 650 imperials down to 4,000 rebels and 700.',
+      consequence: 'Imperial troops marched into Prague on 9 November. Twenty-seven condemned leaders were executed in the Old Town Square in June 1621, an estimated five-sixths of the Bohemian nobility went into exile and lost their estates, and the ordinance of 1627 reduced the diet to impotence while Bohemia was forcibly recatholicised. Frederick, mocked as the Winter King, ended a landless exile, and his electoral title passed to Maximilian of Bavaria.',
+    },
+    university: {
+      cause: 'The Bohemian succession of 1617 turned a dynastic question into a constitutional one, because the Bohemian crown was elected and its estates held written guarantees of religious liberty running back to the Letter of Majesty of 1609. Ferdinand II, formed at Ingolstadt by Jesuits and already busy suppressing Protestantism in his hereditary lands, read Bohemian confession as disloyalty rather than difference, and he had promised the Spanish Habsburgs Alsace and the imperial fiefs in Italy for their backing. Rebel leaders answered by deposing their king and offering his crown to Frederick V, a Calvinist elector, which bound the Bohemian cause to the German Protestant Union. Accounts open the war at different moments, one at the Prague window-throwing of May 1618 and one at the Bohemian declaration of 1619, and that disagreement is worth keeping in view.',
+      what: 'Anhalt chose ground that looked unattackable in winter, a low plateau west of the capital, and both accounts agree on how brief the fighting was, about an hour from the first probe to a headlong retreat in which whole companies left the field without engaging. The disagreements are in the numbers and the credit. One reckoning gives 23,000 imperials with 12 guns against 21,000 rebels with 10; prose elsewhere gives the rebels 30,000 and Ferdinand 25,000; losses come in two versions, 2,800 rebels and 650 imperials or 4,000 rebels and 700, while an English envoy judged the loss of men small and that of cannon and reputation decisive. Credit splits too: Tilly alone in one telling, Tilly jointly with Bucquoy and with Spanish, Neapolitan and Walloon contingents in the other, which also sets the future Wallenstein with the victors.',
+      consequence: 'The military result was small; the political settlement was not. Prague was occupied the next day, the revolt collapsed, and the rebel leaders were tried and executed, twenty-seven of them in the Old Town Square on 21 June 1621, where crosses set into the paving still mark the spot. Confiscation redistributed the estates of the condemned, about five-sixths of the Bohemian nobility left, and the ordinance of 1627 neutered the diet inside a settlement that lasted until 1918. Expulsion and confessional repression, alongside the transfer of the Palatinate electoral title to Maximilian of Bavaria, widened the war until Denmark and Sweden intervened. Czech memory treats 1620 as the opening of a Dark Age of recatholicisation and declining speech, while the victors celebrated a saint appearing before the battle, a monastery raised on the battleground, and a Prague victory column torn down after 1918.',
+    },
+  },
+  sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_the_White_Mountain', publisher: 'Wikipedia' },
+      { url: 'https://en.wikipedia.org/wiki/Bohemian_Revolt', publisher: 'Wikipedia' },
+      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-White-Mountain', publisher: 'Britannica' },
+      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Ferdinand-II-Holy-Roman-Emperor', publisher: 'Britannica' },
+  ],
+};
+
+export const whiteMountain1620Place: EraLine = {
+  id: 'white_mountain_1620_place',
+  name: 'White Mountain',
+  from: '1620-11-08',
+  to: '1620-11-08',
+  domain: 'land',
+  mover: 'Imperial and Catholic League',
+  summary:
+    'On 8 November 1620 the imperial and Catholic League army under Count Tilly broke the rebel army holding the low plateau the Czechs call Bílá hora, west of Prague, inside about an hour.',
+  waypoints: [{ name: 'White Mountain', lat: 50.0782356, lng: 14.3192415 }],
+  sources: whiteMountain1620.sources,
+};
+
+export const whiteMountain1620Links: EraLink[] = [
+  { lineId: 'white_mountain_1620_place', eventId: 'battle_of_the_white_mountain_1620', at: 0 },
+];
