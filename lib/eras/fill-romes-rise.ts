@@ -481,13 +481,61 @@ const syracuse212Place: EraLine = {
   sources: syracuse212.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209];
+export const gergovia52: EraEvent = {
+  id: 'gergovia_52',
+  date: '-52',
+  precision: 'year',
+  title: 'Vercingetorix holds Gergovia and Caesar withdraws',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Roman Republic', 'Gaul'],
+  figures: ['julius_caesar'],
+  note: 'Both accounts agree on the year, on the place named Gergovia, and on the outcome that the hill-fort was not carried. The pin sits at the small settlement that carries the name today, the hamlet of Gergovie in the commune of La Roche-Blanche, because that is what the longer account equates the site with, and it is not placed at the nearby regional city of Clermont-Ferrand, which is given only as a reference point. That equation is not shared: the shorter account speaks simply of the Arvernian hill-fort of Gergovia and never names a modern town. The scale of the losses is disputed inside the longer account, which reports the tally Caesar himself gives, forty-six centurions and seven hundred legionaries, alongside the modern view that several thousand Romans and Aedui fell; the shorter account gives no numbers. What followed is split too: the longer account has Caesar the better of the next engagement near the Vingeanne, while the shorter one treats the attack that followed as a failure that forced the retreat to Alesia. The longer account also places the day in July or the summer, the shorter only in the year, and the capture of the town is never claimed by either.',
+  mapNote: 'Gergovia, the chief Arvernian hill-fort, on a plateau above the plain south-west of modern Clermont-Ferrand in the Puy-de-Dôme; the site is usually equated with Merdogne, renamed Gergovie, within today’s La Roche-Blanche. The fighting was all at that one oppidum and its slopes.',
+  levels: {
+    primary: {
+      cause: 'In winter 53 BC Vercingetorix took back Gergovia, his own people’s capital, and Caesar had to march at once or lose the Aedui.',
+      what: 'Before Gergovia’s walls a Roman withdrawal order went unheard. The tired legions stormed the hill-fort without ladders, and Vercingetorix’s cavalry broke them.',
+      consequence: 'Caesar raised the siege and marched north to friendly ground. Nearly all free Gaul now backed Vercingetorix, and the war ran on to Alesia.',
+    },
+    secondary: {
+      cause: 'Driven out of Gergovia by its own council, Vercingetorix returned in the winter of 53 BC with country support and was proclaimed king of the Arverni. Caesar faced an unattractive choice: winter quietly and advertise Roman weakness to the Aedui, or advance and stretch his grain. He parked two legions and the baggage at Agedincum, took Avaricum, then sent Labienus north with four legions to pin the tribes there. Vercingetorix shadowed the Allier and burned every bridge, so Caesar feinted south at night below Varennes, rebuilt the crossing, and reunited his column.',
+      what: 'Caesar meant investment, not a storm. A night raid took the hill that fed the defenders, and a trench linked it to his camp, leaving Gergovia one thin stream. Then the 10,000 Aedui he had counted on went over and struck his train; he beat their army and came back with Aedui infantry. One legion served as bait, three camps fell, and a retreat was ordered to lure the Arverni off the heights. The order went unheard. Legionaries climbed without ladders, mistook their own Aedui allies for foes, and a dismounted cavalry charge finished them.',
+      consequence: 'Caesar lifted the siege and withdrew north-east into Aedui land, pursued by a commander hoping to annihilate him, and only steadied after joining Labienus at Agedincum. The Aedui now joined Vercingetorix openly, and their lead pulled the rest of unconquered Gaul into one front for the first time in the war. Maneuver and raiding followed through the summer until the armies met at the Vingeanne and then at Alesia, where the revolt was broken. Gergovia itself stayed influential for generations, until civic life was shifted to Augustonemetum between about AD 10 and 20.',
+    },
+    university: {
+      cause: 'Every narrative of this campaign descends from Caesar’s own Commentaries, since no Gallic account survives, which means the only strategic reasoning on offer is his. Expelled from Gergovia by the Arvernian oligarchy, Vercingetorix spent the winter of 53 BC recruiting among the rural poor and displaced, retook the oppidum, and was proclaimed king. Caesar claims a genuine dilemma: wintering still would advertise weakness to his Aedui allies and cost their support, while advancing meant exposing long communications. He garrisoned Agedincum, reduced Vellaunodunum, Genabum and Noviodunum, resupplied at Avaricum, and detached four legions under Labienus to hold the north. Topography then dictated the shape of the fight, for the heights stand roughly 360 metres above the plain on a plateau about 1,500 by 700 metres with a single practicable entrance, a position a small force could hold.',
+      what: 'Caesar’s method was investment. A night raid put two legions on the height that watered and fed the garrison, and a parapetted double trench linked it to the main camp, cutting the defenders down to one meagre stream. A political failure then nearly undid the blockade: Convictolitavis, an Aeduan chief elevated by Caesar himself, persuaded the 10,000 tribesmen promised as line guards to desert to Vercingetorix. Caesar pulled four legions off the works, encircled and beat the Aeduan force, restored the pro-Roman faction, and resumed the blockade with 10,000 Aeduan infantry. He next offered one legion as a decoy, took three camps on better ground, and ordered a retirement meant to lure the Arverni off the heights. Most of the army never heard it, assaulted the walls without ladders, engaged their own reinforcements as hostile, and a dismounted cavalry charge finished the affair.',
+      consequence: 'The reported loss of 46 centurions and 700 legionaries is widely doubted, since a rout on this scale with tens of thousands of allied troops engaged looks like understatement, especially if auxiliary dead were simply left out; several thousand Romans and Aedui killed is the modern guess. Militarily the war was not decided here. Caesar extricated his army, reunited with Labienus at Agedincum, and later prevailed at the Vingeanne and at Alesia, where Vercingetorix surrendered. Politically the year turned: the aura of invincibility went, the Aedui defected, and for the first and only time most of unconquered Gaul acted as one front, while Vercingetorix withstood rivalry from chiefs such as Eporedorix. Long after, Napoleon III banked excavations, a nearby village was renamed for the site in 1865, a monument rose on the plateau in 1900, and a museum opened there in 2019.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gergovia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Vercingetorix', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Vercingetorix', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const gergovia52Place: EraLine = {
+  id: 'gergovia_52_place',
+  name: 'Gergovia',
+  from: '-52',
+  to: '-52',
+  domain: 'land',
+  mover: 'Gaul',
+  summary: 'In 52 BC Vercingetorix held the Arvernian hill-fort of Gergovia against a direct assault and Caesar lifted the siege and withdrew.',
+  waypoints: [{ name: 'Gergovia', lat: 45.7126616, lng: 3.1255068 }],
+  sources: gergovia52.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [scipioAfricanus];
 
-export const ROMES_RISE_LINES: EraLine[] = [syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208];
+export const ROMES_RISE_LINES: EraLine[] = [gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
+  { lineId: 'gergovia_52_place', eventId: 'gergovia_52', at: 0 },
   { lineId: 'syracuse_212_place', eventId: 'syracuse_212', at: 0 },
   { lineId: 'trasimene_217_place', eventId: 'trasimene_217', at: 0 },
   { lineId: 'trebia_218_place', eventId: 'trebia_218', at: 0 },
