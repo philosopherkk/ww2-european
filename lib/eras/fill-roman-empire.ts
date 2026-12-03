@@ -588,7 +588,55 @@ const carthage439Place: EraLine = {
   sources: carthage439.sources,
 };
 
+export const augustodunum350: EraEvent = {
+  id: 'augustodunum_350',
+  date: '0350-01-18',
+  precision: 'day',
+  title: 'Magnentius proclaimed emperor at Augustodunum',
+  kind: 'succession',
+  fronts: ['france_and_low_countries'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: 'Both accounts give the same day and the same city, the eighteenth of January 350 at Augustodunum, modern Autun, and both call it a proclamation of power. They differ in how it was staged: the longer account makes it a piece of theatre at a banquet, the emperor’s guest leaving the table and returning in a purple robe, while the shorter one simply records that he had himself proclaimed emperor there. Only the longer account names the emperor he replaced and where that man was caught and killed, at Helena near modern Elne, and the shorter account gives the murder without any place at all. The two accounts also disagree about the man’s religion, one calling him a pagan and the other recording the dispute and his officially Christian coinage, and they put his death a day apart in August 353.',
+  mapNote: 'Augustodunum, modern Autun in Saone-et-Loire in eastern France, the city whose banquet hall, garrison and closed roads the accounts describe. One point only, because both accounts put the proclamation there; the pursuit that followed belongs to other places.',
+  levels: {
+    primary: {
+      cause: 'After Constantine the Great died, his youngest son Constans ended up ruling the western empire alone. He was widely disliked at court, and an army officer named Magnentius gathered supporters there.',
+      what: 'On 18 January 350 Magnentius joined a banquet at Augustodunum, slipped out briefly, then walked back in wearing the purple robe of an emperor. The guests, some already part of the plot, cheered him as Augustus.',
+      consequence: 'Magnentius paid off the town guard and locked the city so no news leaked. His men chased down Constans, who was hunting far away, and the western half of the empire passed to a usurper.',
+    },
+    secondary: {
+      cause: 'Constantine the Great left three sons, and by 340 the youngest, Constans, stood as sole ruler in the West. Written sources, possibly echoing Magnentius propaganda, paint him as licentious and incompetent, and ancient gossip dwelt on his unmarried life. Court officials turned against him, among them Marcellinus, the comes rerum privatarum who had been close to the emperor. Their candidate was Magnentius, a soldier of German descent who had risen to command the Jovians and Herculians, elite corps of the field army, and who had earned a reputation for competence in his post.',
+      what: 'The coup was staged as hospitality. At Augustodunum, modern Autun, on 18 January 350, Magnentius attended a dinner party, stepped out of the room for a moment, and re-entered dressed in a purple toga, the traditional garment of an emperor. Guests wholly or partly in on the scheme hailed him Augustus. The fuller account names his backers in the palace, Marcellinus keeper of the emperor’s private estates and Fabius Titianus, a former praetorian prefect of Gaul. He then bribed the city guard and barred residents from leaving, so the acclamation could not outrun him.',
+      consequence: 'The lockdown bought days, and Magnentius spent them hunting the emperor. Constans, away from his troops and distracted by a hunt near the Pyrenees, made for Hispania; supporters of Magnentius cornered him at a fortification at Helena, modern Elne, and killed him after he took sanctuary in a temple. The shorter tradition records only that Magnentius engineered the murder and seized the western half of the empire. Constantius II refused recognition, and on 28 September 351 his armies crushed Magnentius at Mursa, near modern Osijek.',
+    },
+    university: {
+      cause: 'The succession settlement of 337 unravelled within thirteen years. Constans, who held Britain, Gaul, Spain and Africa after overthrowing his brother Constantine II in 340, was the last emperor to cross to Britain before the fifteenth century, yet the literary record, filtered through the propaganda of the faction that replaced him, charges him with misrule, with rabid passion for barbarian hostages, and with homosexuality, claims modern scholars doubt given his legislation of 342. Disaffection crystallised around palace finance rather than the frontier. Marcellinus, holder of the comes rerum privatarum portfolio and apparently liked by colleagues, joined a court circle plotting the overthrow, with Fabius Titianus, once praetorian prefect of Gaul, alongside. Their instrument was Magnentius, a pagan of German descent who had won distinction as a soldier and commanded the Jovians and Herculians.',
+      what: 'The date and the place are firm, and the ceremony is not. On 18 January 350 at Augustodunum, Autun in modern Saone-et-Loire, a banquet doubled as the stage for an acclamation: the conspirator left the hall, returned wearing a purple toga, the traditional dress of an emperor, and was hailed Augustus by guests either all or partly in the plot. The same tradition reports the administrative follow-through, bribes to the city guard and a ban on residents leaving the town, an information quarantine meant to keep the news from outrunning its author. A second tradition compresses the episode into the single phrase “having himself proclaimed emperor”, foregrounding self-aggrandisement over ritual and omitting the banquet entirely.',
+      consequence: 'Securing the town was only the opening move. Magnentius moved on an emperor then hunting near the Pyrenees, well away from loyal troops, and a detachment ran Constans down as he made for Hispania; one account places the killing at a fortification at Helena, modern Elne, where he died after seeking sanctuary in a temple, while the other names no locality and only records that he engineered the murder. Zosimus credits that force to Gaiso, whose consulship of 351 reads as payment. The remote setting generates a scholarly wrinkle: Simon Harries argues it implies Constans knew nothing of the revolt. Magnentius crushed Nepotianus at Rome in June 350, failed to win recognition, leaned on Vetranio, checked Constantius II at Atrans, and fell on 28 September 351 at Mursa, modern Osijek.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Magnentius', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Constans', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Magnentius', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const augustodunum350Place: EraLine = {
+  id: 'augustodunum_350_place',
+  name: 'Augustodunum',
+  from: '0350',
+  to: '0350',
+  domain: 'land',
+  mover: 'Roman Empire',
+  summary: 'On 18 January 350 the general Magnentius had himself proclaimed emperor at Augustodunum, modern Autun, and the western empire fought a decade of civil war over it.',
+  waypoints: [{ name: 'Augustodunum', lat: 46.9510313, lng: 4.2989478 }],
+  sources: augustodunum350.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
+  augustodunum350,
   carthage439,
   watling_street_61,
   mons_graupius_84,
@@ -612,6 +660,7 @@ export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
 ];
 
 export const ROMAN_EMPIRE_LINES: EraLine[] = [
+  augustodunum350Place,
   carthage439Place,
   abritus251Place,
   antioch272Place,
@@ -624,7 +673,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
-  { lineId: 'carthage_439_place', eventId: 'carthage_439', at: 0 },  { lineId: 'abritus_251_place', eventId: 'abritus_251', at: 0 },
+  { lineId: 'augustodunum_350_place', eventId: 'augustodunum_350', at: 0 },  { lineId: 'carthage_439_place', eventId: 'carthage_439', at: 0 },  { lineId: 'abritus_251_place', eventId: 'abritus_251', at: 0 },
   { lineId: 'amida_359_place', eventId: 'amida_359', at: 0 },
   { lineId: 'masada_73_place', eventId: 'masada_73', at: 0 },
   { lineId: 'rome_410_place', eventId: 'rome_410', at: 0 },
