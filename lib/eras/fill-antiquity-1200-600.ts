@@ -772,7 +772,21 @@ export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [
   zedekiah,
 ];
 
+const qarqar853Place: EraLine = {
+  id: 'qarqar_853_place',
+  name: 'Qarqar',
+  from: '-853',
+  to: '-853',
+  domain: 'land',
+  mover: 'Assyria',
+  summary:
+    'Shalmaneser III met the league of twelve kings at Qarqar, a town on the plain of the Orontes; the mound of Tell Qarqur marks the site.',
+  waypoints: [{ name: 'Qarqar', lat: 35.742082, lng: 36.3308454 }],
+  sources: qarqar853.sources,
+};
+
 export const ANTIQUITY_1200_600_LINES: EraLine[] = [
+  qarqar853Place,
   jerusalem701Place,
   lachish701Place,
   lachishJerusalem701,
@@ -798,4 +812,5 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
   { lineId: 'memphis_671_place', eventId: 'memphis_671', at: 0 },
   { lineId: 'susa_647_place', eventId: 'susa_647', at: 0 },
+  { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 0 },
 ];
