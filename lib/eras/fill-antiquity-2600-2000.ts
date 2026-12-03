@@ -879,6 +879,55 @@ const heracleopolis2040March: EraLine = {
   sources: heracleopolis2040.sources,
 };
 
+export const intefAbydos: EraEvent = {
+  id: 'intef_abydos',
+  date: '-2065',
+  precision: 'year',
+  title: 'Intef II takes Abydos',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Thebes', 'Heracleopolitan Kingdom'],
+  figures: [],
+  note: "The absolute year is not agreed. Britannica dates his accession and the opening thrust north to 2065 BC and credits the tomb inscription at Thebes with the acquisition of Abydos, while Wikipedia gives his reign as 2112 to 2063 BC and reports the war for Abydos without a year. Both agree he ruled from Thebes and fought the northern kings of Heracleopolis for the town.",
+  mapNote: "The march runs north from Thebes, whose modern city is Luxor, to Abydos, the sanctuary of Osiris, the town both accounts name as the prize.",
+  levels: {
+    primary: {
+      cause: "A king ruling at Thebes in the south went to war with the kings who held the north, and the town both sides wanted was Abydos.",
+      what: "Theban armies marched north and fought for the town, which changed hands several times. In the end the king of Thebes kept it and pushed his rule further north.",
+      consequence: "Abydos passed to the Theban kingdom, and the southern realm reached farther north. The northern kings lost the religious city they had held.",
+    },
+    secondary: {
+      cause: "Intef II came to power at Thebes as the heir of its powerful nomarch and, according to one account, began his reign by thrusting northward. The rulers of Middle and Lower Egypt, based at Heracleopolis, held the middle country, and Abydos lay between the two courts.",
+      what: "The prize was Abydos in the Thinite nome, chief sanctuary of Osiris and cemetery of the earliest kings. Wikipedia says Intef clashed with the kings of Herakleopolis Magna for possession of the city, and that it changed hands several times before he prevailed, extending Theban rule north to the thirteenth nome. Britannica says his tomb inscription credits him with acquiring that area by conquest.",
+      consequence: "Theban authority now covered the nomes up to the thirteenth, and the northern court at Heracleopolis lost Abydos and the prestige of its sanctuary. The long war between the two courts had tilted decisively south, a shift that later writers date instead to the final reunification under his successors.",
+    },
+    university: {
+      cause: "The First Intermediate Period split Egypt between a Herakleopolitan and a Theban court, and Intef II inherited a Theban nomarchy whose reach south to the First Cataract was settled only after the nomarch Ankhtifi died. His ambition lay north, in the Thinite nome, because control of Abydos decided which court could claim the cult of Osiris and the royal cemetery of the first united kingdom at the foot of the desert.",
+      what: "The war for Abydos was an attrition war rather than a single battle, since the sources agree the city changed hands repeatedly, and Intef set up a biographical stele at the entrance to his own tomb to record the northward expansion. One account dates his accession and the opening thrust to 2065 BCE, while Wikipedia gives a reign from 2112 to 2063 BCE, so the same campaign sits decades earlier there.",
+      consequence: "Abydos became Theban and remained so, which is why the eleventh dynasty could later present itself as the legitimate power of a reunited Egypt and bury its kings in the western desert at home. The frontier fixed at the thirteenth nome gave the court a defensible edge in middle Egypt, and successors at Thebes completed the conquest of Heracleopolis itself, took the northern capital, and wrote a single kingdom back into being after two centuries of divided rule.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Intef_II', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Intef-II', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const thebesAbydosMarch: EraLine = {
+  id: 'thebes_abydos_march',
+  name: 'The northward march on Abydos',
+  from: '-2065',
+  to: '-2065',
+  domain: 'land',
+  mover: 'Thebes',
+  summary: "Intef II began his reign by thrusting north from Thebes, and after a war in which the city changed hands several times, Abydos was his.",
+  waypoints: [
+    { name: 'Thebes', lat: 25.702096, lng: 32.647186 },
+    { name: 'Abydos', lat: 26.1850099, lng: 31.9189273 },
+  ],
+  sources: intefAbydos.sources,
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enmetenaUrlumma,
   urukaginaLagash,
@@ -895,6 +944,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   urElam2004,
   rimushSumerRevolt,
   heracleopolis2040,
+  intefAbydos,
 ];
 
 export const ANTIQUITY_2600_2000_FIGURES: EraFigure[] = [
@@ -923,6 +973,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   eshnunna2026Place,
   rimushSumerRevoltPlace,
   heracleopolis2040March,
+  thebesAbydosMarch,
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
@@ -940,4 +991,5 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'eshnunna_2026_place', eventId: 'eshnunna_2026', at: 0 },
   { lineId: 'rimush_sumer_revolt_place', eventId: 'rimush_sumer_revolt', at: 0 },
   { lineId: 'heracleopolis_2040_march', eventId: 'heracleopolis_2040', at: 1 },
+  { lineId: 'thebes_abydos_march', eventId: 'intef_abydos', at: 1 },
 ];
