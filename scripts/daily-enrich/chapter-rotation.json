@@ -1,9 +1,9 @@
 {
-  "nextIndex": 9,
+  "nextIndex": 10,
   "lastRunDate": "2026-12-03",
-  "lastChapterId": "crusades-kingdoms",
-  "lastStatus": "ok",
+  "lastChapterId": "oceans-empires",
+  "lastStatus": "skip",
   "roundsPerDay": 7,
-  "roundsToday": 110,
-  "updatedAt": "2026-12-03T10:28:49.252Z"
+  "roundsToday": 111,
+  "updatedAt": "2026-12-03T10:31:16.022Z"
 }
