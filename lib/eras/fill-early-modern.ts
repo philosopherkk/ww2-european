@@ -2467,3 +2467,54 @@ export const rhodes1522Place: EraLine = {
 };
 
 export const rhodes1522Links: EraLink[] = [{ lineId: 'rhodes_1522_place', eventId: 'rhodes_1522', at: 0 }];
+
+export const narva1700: EraEvent = {
+  id: 'narva_1700',
+  date: '1700-11-30',
+  precision: 'day',
+  title: 'Battle of Narva',
+  kind: 'battle',
+  fronts: ['baltic'],
+  countries: ['Russia', 'Sweden'],
+  figures: ['charles_xii', 'peter_i'],
+  note: "Both accounts give 30 November 1700 in the western calendar and place the fight at Narva in Estonia; the Swedish and Russian calendars date the same day a fortnight earlier, so the day is kept in the western form and the others are not mixed into the short tellings. The size of the armies, the number of the surrendered, the date of the alliance, the withdrawal of the Saxon-Polish army and the identity of the Russian commander come from one telling only and are named as such in the longer ones.",
+  mapNote: "The fortress town of Narva on the Estonian border, where on 30 November 1700 the relief army of Charles XII broke the much larger Russian siege force of Peter I; the point sits on the modern town.",
+  levels: {
+    primary: {
+      cause: "Czar Peter I of Russia fell on Sweden’s Baltic lands in 1700 with Danish and Saxon help, and his army sat down before the fortress town of Narva in Estonia.",
+      what: "On 30 November 1700 the Swedish king Charles XII, who had just forced Denmark out of the war, came before Narva with a smaller army and attacked the Russian besiegers through a snowstorm.",
+      consequence: "The Russian siege army was broken and a large part of it surrendered, but the war went on: Peter rebuilt his army and took Narva himself four years later.",
+    },
+    secondary: {
+      cause: "Peter I had allied with Denmark and Saxony-Poland-Lithuania against Swedish power on the Baltic, and in 1700 the three partners attacked at once. Denmark lay nearest and was the weakest: Charles XII crossed with help from the British and Dutch navies and forced it out of the war in August, then carried his army across the Baltic to Estonia. The Saxon-Polish army had already withdrawn for the winter, and a Russian army was besieging Narva, which few expected a smaller Swedish force to relieve.",
+      what: "One account makes the Russian army more than four times the size of the Swedish, another three to four times. Charles led the advance in person; the wind changed and the storm blew into the faces of the Russians, and officers who asked to postpone were overruled. The Swedes came on in two dense columns of foot and horse, too quickly for the Russian artillery to be brought into action, and the leading Russian divisions gave way. Peter had left the army shortly before, leaving an experienced foreign officer in command.",
+      consequence: "Thousands of Russians were killed, wounded or drowned in the river, and a large part of the rest surrendered with the guns and the standards. Charles turned south rather than advancing into Russia and spent the following years expelling August the Strong from Livonia and Poland. Peter used the pause to rebuild his infantry, artillery and fleet, and took Narva in a second battle in 1704. The defeat set the terms on which the war would be decided, at Poltava nine years later.",
+    },
+    university: {
+      cause: "Both families date the day twice, since the Swedish and Russian calendars run behind the western one; the western reckoning of 30 November has carried the day into the literature. The coalition that opened the war had been put together in 1699, and its partners wanted different things: a Baltic port for Peter, Livonia for August II, and plain security for Denmark, so the alliance never fought as a single army. Charles’s answer depended on sea power, since the British and Dutch navies covered his crossing to Zealand and then to Estonia, and the Swedish army in the field was small, long-service and well led.",
+      what: "The strengths are argued: a relief force of something over ten thousand with the Narva garrison against Russian returns running from thirty-three to thirty-seven thousand, with losses given as eight or nine thousand killed, wounded and drowned and twenty thousand surrendered. Modern work treats the capitulation as the solid fact and the totals as rough. Both families describe the snowstorm; the notion that it blew by design into the Russian line belongs to contemporary accounts rather than to calculation.",
+      consequence: "Narva fixed the first decade of the Great Northern War. Charles concluded that the Russian army was no menace and turned on Saxony-Poland, while Peter gained the years needed to re-arm on Swedish and Dutch models. The town, with its harbour and its river border, stayed a Russian objective and fell after a second siege in 1704 that a thin Swedish garrison could not relieve. The defeat became the founding argument of Peter’s reformed army.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Narva_(1700)', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/event/Battle-of-Narva', publisher: 'Britannica' },
+  ],
+};
+
+export const narva1700Place: EraLine = {
+  id: 'narva_1700_place',
+  name: 'Narva',
+  from: '1700-11-30',
+  to: '1700-11-30',
+  domain: 'land',
+  mover: 'Sweden',
+  summary:
+    'On 30 November 1700 the relief army of Charles XII surprised and broke the Russian army besieging the Estonian fortress town of Narva.',
+  waypoints: [{ name: 'Narva', lat: 59.3767458, lng: 28.1919315 }],
+  sources: narva1700.sources,
+};
+
+export const narva1700Links: EraLink[] = [
+  { lineId: 'narva_1700_place', eventId: 'narva_1700', at: 0 },
+];
