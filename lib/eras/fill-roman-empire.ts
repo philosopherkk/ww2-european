@@ -399,6 +399,53 @@ const palmyra272March: EraLine = {
   sources: palmyra_272.sources,
 };
 
+export const masada_73: EraEvent = {
+  id: 'masada_73',
+  date: '0073',
+  precision: 'year',
+  title: 'Masada, the last stronghold, falls',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Roman Empire', 'Judaean rebels'],
+  figures: [],
+  note: "The year is given differently by the two accounts and the card keeps the lower one. World History Encyclopedia assigns the siege to 73 CE and dates the revolt itself 66 to 73 CE; Wikipedia’s article on the siege prints 72 CE in one place in its account of the camps and 73 to 75 CE elsewhere, and its infobox places the assault ramp in 72 CE. World History Encyclopedia allows 74 CE for the fall once. Josephus, whose Jewish War is the only account of the last days, was not an eyewitness to them, and modern debate continues over the number of 960 dead he reports; excavation under Yigael Yadin from 1963 traced the camps and the ramp he describes but found little trace of the mass deaths.",
+  mapNote: "The point sits on the plateau of Masada, the flat-topped rock above the south-western shore of the Dead Sea, where the Roman camps are still traced below the wall.",
+  levels: {
+    primary: {
+      cause: "Jerusalem fell to Rome in 70 CE and the last Jewish rebels held the fortress of Masada, high on a plateau far from water in the Judean desert.",
+      what: "A Roman governor brought a legion with auxiliaries and captives, ringed the rock with a wall, and raised a great ramp of earth against its western face.",
+      consequence: "When the wall was breached the defenders were found dead by their own hands, and Rome could say no rebel stronghold was left in the province.",
+    },
+    secondary: {
+      cause: "Jewish rebels had held Masada since 66 CE, when a band seized the stores there and drove out its small guard. Herod had made the plateau a refuge with granaries, cisterns and palaces, so a handful of men could live on it for years. After Rome took Jerusalem in 70 CE and burned the Temple, resistance survived only in a few strongholds, and the Sicarii on the rock raided neighbouring villages for food.",
+      what: "Lucius Flavius Silva, the Roman governor, brought the Tenth Legion with auxiliaries and Jewish prisoners, some thousands of fighting men against about 960 people on the rock. The Romans built a line of camps joined by a wall that sealed every path, then piled half a million tons of earth into a ramp against the western face, where a natural spur of bedrock gave the mound a core. The defenders made no attempt to strike at those works, as they had done at other sieges of the war.",
+      consequence: "Fire destroyed the timbers of the Roman breach and the siege was over; those inside died by their own hands, according to Josephus, and only two women and five children were found alive. Rome had taken its last stronghold in Judaea, and the historian Edward Luttewak has suggested the effort was meant as a warning to anyone thinking of rebellion.",
+    },
+    university: {
+      cause: "Masada had been a Hasmonean refuge and was built out heavily by Herod the Great, who walled the plateau and cut cisterns from its rock, with storehouses and palaces, in part as a retreat for himself and his family. A band of Sicarii took it during the revolt against Rome in 66 CE, and after Jerusalem fell in 70 CE the community there, with families and people who had fled to it, was the last to hold out; Eleazar ben Ya’ir is named as their commander. Raids on En Gedi, recorded by Josephus, show the garrison lived partly on plunder.",
+      what: "The governor Lucius Flavius Silva arrived with Legio X Fretensis, auxiliary units and Jewish captives, reckoned at some 15,000 people and perhaps 8,000 to 9,000 combatants, against 960 occupants. A line of camps has been traced outside a circumvallation wall enclosing the plateau. A ramp of earth and timber, half a million tons moved, was raised against the western face on a bedrock spur; a battering ram breached the wall and fire consumed it. Josephus, who had served with the Romans and wrote the Jewish War, records no counterattack during the works, unusual among his sieges, and was not present for the last scene, so the speech and the mass death he reports carry the usual source-critical problems.",
+      consequence: "Judaea was pacified, the Tenth Legion garrisoned Jerusalem, and the revolt ended as a military event, though the province had already lost its Temple. Josephus’ account of 960 dead became a durable story of refusal, read very differently by later nationalists, by scholars sceptical of the numbers, and by archaeologists whose excavations under Yigael Yadin from 1963 matched his description of the camps and the ramp while finding little trace of the mass deaths. UNESCO listed the site in 2001.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Masada', publisher: 'Wikipedia' },
+    { url: 'https://www.worldhistory.org/masada/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+const masada73Place: EraLine = {
+  id: 'masada_73_place',
+  name: 'Masada',
+  from: '0073',
+  to: '0073',
+  domain: 'land',
+  mover: 'Roman Empire',
+  summary:
+    "The Roman governor Lucius Flavius Silva sealed the plateau of Masada with camps and a circumvallation wall and raised a siege ramp against its western face in 73 CE.",
+  waypoints: [{ name: 'Masada', lat: 31.3156403, lng: 35.3538943 }],
+  sources: masada_73.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   watling_street_61,
   mons_graupius_84,
@@ -407,6 +454,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   palmyra_272,
   amida_359,
   pollentia_402,
+  masada_73,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -424,11 +472,13 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   palmyra272March,
   amida359Place,
   pollentia402Place,
+  masada73Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'abritus_251_place', eventId: 'abritus_251', at: 0 },
   { lineId: 'amida_359_place', eventId: 'amida_359', at: 0 },
+  { lineId: 'masada_73_place', eventId: 'masada_73', at: 0 },
   { lineId: 'antioch_272_place', eventId: 'antioch_272', at: 0 },
   { lineId: 'palmyra_272_march', eventId: 'palmyra_272', at: 2 },
   ...pollentia402Links,
