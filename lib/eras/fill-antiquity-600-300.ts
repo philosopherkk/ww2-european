@@ -783,6 +783,54 @@ const brasidasAcanthusAmphipolis: EraLine = {
   sources: amphipolis422.sources,
 };
 
+export const athens404: EraEvent = {
+  id: 'athens_404',
+  date: '-404',
+  precision: 'year',
+  title: 'Athens starves into surrender',
+  kind: 'siege',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens', 'Sparta'],
+  figures: [],
+  note: 'Both accounts keep the same order - Aegospotami in 405, the blockade, then surrender in 404 - and both put the Piraeus at the centre of the ending, since Lysander sealed the port before the city itself gave in. What they cannot settle is the timetable inside that archon year: one page fixes the surrender to March 404 and calls the peace a spring settlement, another only says the spring of 404 saw the Piraeus cut off, and no page reached gives the archon or the month by which the terms were sworn. The number of deaths under the Thirty is likewise an order of magnitude rather than a count.',
+  mapNote: 'Athens, whose surrender in 404 BC ended the Peloponnesian War and the Athenian empire; the Piraeus, the port blockaded first and the target of the demolition, is named in the same operation.',
+  levels: {
+    primary: {
+      cause: 'In 405 BC the Spartan fleet under Lysander destroyed the Athenian navy at Aegospotami. Athens had no warships left to guard its grain ships, so its enemies soon shut the city in by land and sea.',
+      what: 'For months the people inside Athens went hungry. In 404 BC, starving, the city gave up. It pulled down its great walls, handed over nearly all its ships, and let Sparta set up a new government of thirty men.',
+      consequence: 'The long war ended and Athens lost its empire. The Thirty ruled cruelly for about eight months, until the citizens drove them out and brought back democracy.',
+    },
+    secondary: {
+      cause: 'By 405 BC the Peloponnesian War had ground on for decades. The Spartan navarch Lysander, backed by Persian gold, caught the Athenian fleet beached at Aegospotami in the Hellespont and destroyed almost all of it. With no navy, Athens could not feed itself along the Black Sea grain route, so Lysander blocked the Piraeus from the sea while a Spartan army pressed from Attica, herding refugees inward to speed the famine.',
+      what: 'In 404 BC the starving Athenians sued for peace. The terms Sparta imposed demanded the demolition of the Long Walls, the surrender of all but twelve triremes, the recall of the exiles, and obedience to Sparta in war and peace. Lysander then sailed into the Piraeus and, as flute-girls played, had the fortifications razed and most of the fleet burned, before an assembly supervised by him surrendered democracy to an oligarchic board of thirty.',
+      consequence: 'Athens surrendered its empire and became a dependent of Sparta, paying tribute and keeping only a token fleet. The Thirty executed perhaps one citizen in twenty, confiscated property and exiled democrats, yet their brutality united resistance: Thrasybulus seized Phyle and the Piraeus, and by 403 BC democracy returned under an amnesty, though Athens never again commanded the tribute and navy that had made it great.',
+    },
+    university: {
+      cause: 'The conventional narrative runs from Aegospotami in 405 BC to surrender in 404, yet the sources differ on tempo and mechanism. One tradition dates the decision to capitulate to March 404, while another places the sealing off of the Piraeus in the spring of 404 and leaves the surrender undated, a spread that mirrors the notorious difficulty of matching archon years and festivals to Julian seasons. What both agree on: Persian-subsidised Spartan sea power, annihilation of the fleet at the Hellespont, and Lysander’s deliberate crowding of cleruchs and allies into the city so that starvation became the decisive weapon.',
+      what: 'The settlement reached through Theramenes reduced Athens to twelve triremes, razed the Long Walls and the Piraeus fortifications in a ritualised demolition accompanied by flute-girls, and recalled the exiles. One account stresses that the assembly itself, supervised by Lysander, voted to replace democracy with the Thirty; another simply reports that a new government, the Thirty Tyrants, was established, obscuring the debate over whether the label tyrants was a contemporary constitutional term or a later partisan tag. Whether the regime was a Spartan-imposed junta or a negotiated oligarchic transition remains the live question.',
+      consequence: 'Within eight months the Thirty had killed something like five per cent of the citizen body, a trauma the amnesty of 403 tried to bury. The war’s end therefore marks two separable ruptures: externally, liquidation of the empire, tribute to Sparta, a token fleet; internally, the first serious fracture of democratic legitimacy. The sources also diverge on the fleet’s fate — burning versus handover — and on chronology, since one reckons peace concluded in spring while another has Lysander reducing Samos in the summer of 404 before the regime’s installation, complicating any single date for the fall.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Lysander', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Thirty_Tyrants', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Lysander/', publisher: 'World History Encyclopedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Peloponnesian_War/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+const athens404Place: EraLine = {
+  id: 'athens_404_place',
+  name: 'Athens',
+  from: '-404',
+  to: '-404',
+  domain: 'land',
+  mover: 'Sparta',
+  summary: 'Blockaded from the sea by Lysander after Aegospotami and starved by the investment of the Piraeus, Athens surrendered in 404 BC, razing its Long Walls and handing over the fleet.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: athens404.sources,
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   mycale479,
   leuctra371,
@@ -798,6 +846,7 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   chaeronea338,
   syracuse415,
   amphipolis422,
+  athens404,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -910,6 +959,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   chaeronea338Place,
   syracuse415Place,
   brasidasAcanthusAmphipolis,
+  athens404Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -928,4 +978,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'aegospotami_405_place', eventId: 'aegospotami_405', at: 0 },
   { lineId: 'syracuse_415_place', eventId: 'syracuse_415', at: 0 },
   { lineId: 'brasidas_acanthus_amphipolis_424', eventId: 'amphipolis_422', at: 1 },
+  { lineId: 'athens_404_place', eventId: 'athens_404', at: 0 },
 ];
