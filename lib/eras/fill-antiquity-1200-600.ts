@@ -92,7 +92,8 @@ export const samaria720: EraEvent = {
   countries: ['Assyria', 'Israel'],
   figures: [],
   note: 'Both accounts date the fall of Samaria to 720 BCE. One names Sargon II as the king who closed the siege. The other says the Assyrian army captured the city and does not name him. No king is named by both, so none is credited.',
-  mapNote: 'Samaria was the capital of the northern kingdom of Israel, taken by an Assyrian army in 720 BCE.',
+  mapNote:
+    'The point is at Sebastia, the West Bank village that stands above the mound of ancient Samaria; the two accounts name Samaria itself as the Israelite capital taken in 720 BCE.',
   levels: {
     primary: {
       cause: 'The northern kingdom of Israel still held Samaria, its capital, when an Assyrian army came to finish a siege.',
@@ -112,6 +113,7 @@ export const samaria720: EraEvent = {
   },
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Assyrian_siege_of_Jerusalem', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Samaria', publisher: 'Wikipedia' },
     {
       url: 'https://web.archive.org/web/20261111160523/https://www.britannica.com/biography/Sargon-II',
       publisher: 'Britannica',
@@ -614,6 +616,19 @@ const jerusalem701Place: EraLine = {
   sources: jerusalem701.sources,
 };
 
+const samaria720Place: EraLine = {
+  id: 'samaria_720_place',
+  name: 'Samaria',
+  from: '-720',
+  to: '-720',
+  domain: 'land',
+  mover: 'Assyria',
+  summary:
+    'In 720 BCE an Assyrian army took Samaria, the capital of the northern kingdom of Israel; the ancient mound lies above the West Bank village of Sebastia.',
+  waypoints: [{ name: 'Samaria', lat: 32.2758129, lng: 35.1952115 }],
+  sources: samaria720.sources,
+};
+
 const thebes663Place: EraLine = {
   id: 'thebes_663_place',
   name: 'Thebes',
@@ -853,6 +868,7 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   nineveh612Place,
   ashurNineveh612,
   jerusalem587Place,
+  samaria720Place,
 ];
 
 export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
@@ -870,4 +886,5 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'susa_647_place', eventId: 'susa_647', at: 0 },
   { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 2 },
   { lineId: 'carchemish_605_place', eventId: 'carchemish_605', at: 0 },
+  { lineId: 'samaria_720_place', eventId: 'samaria_720', at: 0 },
 ];
