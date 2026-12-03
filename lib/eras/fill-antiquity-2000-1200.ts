@@ -794,6 +794,63 @@ const ahmoseHyksosMarch: EraLine = {
   sources: ahmoseHyksos.sources,
 };
 
+export const suppiluliumaKarkemish: EraEvent = {
+  id: 'suppiluliuma_karkemish',
+  date: '-1327',
+  precision: 'year',
+  title: 'Carchemish falls to Suppiluliuma I',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant', 'asia'],
+  countries: ['Hittites', 'Mitanni'],
+  figures: ['suppiluliuma_i'],
+  note: 'The absolute year is not agreed. One account prints 1327 BC for the siege, the city’s own page hesitates between 1321 BC and the fourteenth century, and the other account gives no year for the capture at all, so the century is the shared claim.',
+  mapNote: 'Carchemish is the place both accounts fix for the change of rule: a son of Suppiluliuma replaced the Mitannian line on its throne. Only the city itself is secured across both accounts; the sequence of the surrounding Syrian towns is not, so the mark sits on the crossing city alone.',
+  levels: {
+    primary: {
+      cause:
+        'The Hittite king Suppiluliuma wanted to break the Mitanni kingdom, which had grown rich by ruling the trade cities along the Euphrates river.',
+      what: 'His army surrounded the rich trading city of Carchemish. The siege lasted a long time, and when the city fell, Suppiluliuma put his own son on its throne as his governor.',
+      consequence:
+        'Mitanni power west of the Euphrates was finished. Carchemish became a Hittite base, and under Suppiluliuma’s sons it grew rich and powerful for centuries afterwards.',
+    },
+    secondary: {
+      cause:
+        'In the 14th century BC the Hittite king Suppiluliuma I attacked the Mitanni empire to win the wealthy towns of northern Syria. Carchemish guarded one of the few crossings of the Euphrates, so whoever held it controlled the caravan roads linking Anatolia, Mesopotamia and Egypt, and Mitanni had ruled the city for generations.',
+      what:
+        'After subduing Aleppo and winning over the smaller kingdoms that had obeyed Mitanni, Suppiluliuma turned on Carchemish itself. The Mitanni article on Wikipedia dates the capture to 1327 BC after a long siege, while Britannica gives no year for it, calling the king a ruler who flourished in the 14th century BC. Suppiluliuma installed his son Piyassili, named Sarri-Kushu in local usage, as vassal king, and turned the city into a Hittite guard-post facing Assyria, Mitanni and Egypt.',
+      consequence:
+        'Mitanni rule west of the Euphrates ended at Carchemish. A Hittite prince now sat on its throne and managed the Syrian vassals for the great king, and even a rump Mitanni buffer state under Mattiwaza could not undo that change. Long afterwards, when the Hittite empire fell, Carchemish survived as a Neo-Hittite capital still ruled by the house of Suppiluliuma until the Assyrian king Sargon II annexed it in 717 BC.',
+    },
+    university: {
+      cause:
+        'The conquest of Carchemish capped Suppiluliuma I’s strategy of collapsing Mitannian suzerainty in northern Syria by detaching its tributary ring—Aleppo, Mukish, Niya, Qatna and Nuhasse—before investing the strongpoint that kept the Euphrates crossing open, the city the cuneiform sources call Karkamisha. Its tolls, grain and metal traffic had sustained Mitannian power west of the river, and its loss left the rump of the empire dependent on Hatti.',
+      what:
+        'The chronology is contested because absolute dating diverges: the Mitanni article on Wikipedia fixes the fall of Carchemish after a siege to 1327 BC, the article on the city itself hesitates between a 1321 BC foundation of the viceroyalty and a cautious fourteenth-century dating tied to the end of Tutankhamun’s reign, while Encyclopaedia Britannica offers no year for the capture, bracketing the king’s floruit as c. 1400 to 1301 BC and the sack of Wassukkani under Tushratta, whose death it prints c. 1360 BC. Because the siege reportedly spanned years and overlapped the Amarna correspondence, every single-year claim is an inference; the shared datum is the century, not the year.',
+      consequence:
+        'Whatever the exact year, the capture restructured the Late Bronze Age Levant: a Hittite viceroy at Carchemish superseded the Mitannian vassal ring west of the Euphrates, projected Hittite power towards Assyria, and managed the Syrian kingdoms for the great king. The settlement proved more durable than the empire itself—when Hattusa fell, the house of Suppiluliuma survived at Carchemish as a Neo-Hittite dynasty into the seventh century BC, until Sargon II absorbed it in 717 BC. Politically certain, the event is datable only by synchronism, and its chronology remains open.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Mitanni', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Suppiluliuma_I', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/20261106052827/https://www.britannica.com/biography/Suppiluliumas-I', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/20261026114026/https://www.britannica.com/place/Carchemish', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const suppiluliumaKarkemishPlace: EraLine = {
+  id: 'suppiluliuma_karkemish_place',
+  name: 'Carchemish',
+  from: '-1327',
+  to: '-1327',
+  domain: 'land',
+  mover: 'Hittites',
+  summary:
+    'The Hittite king took the Euphrates crossing after a siege and set his son on its throne.',
+  waypoints: [{ name: 'Carchemish', lat: 36.8294712, lng: 38.0153987 }],
+  sources: suppiluliumaKarkemish.sources,
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -808,6 +865,7 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   israelStele1208,
   shamshiAdadMari,
   ahmoseHyksos,
+  suppiluliumaKarkemish,
 ];
 
 export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
@@ -835,6 +893,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   israelStele1208Place,
   shamshiAdadMariPlace,
   ahmoseHyksosMarch,
+  suppiluliumaKarkemishPlace,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -852,4 +911,5 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'shamshi_adad_mari_place', eventId: 'shamshi_adad_mari', at: 0 },
   { lineId: 'ahmose_hyksos_march', eventId: 'ahmose_hyksos', at: 0 },
   { lineId: 'ahmose_hyksos_march', eventId: 'ahmose_hyksos', at: 1 },
+  { lineId: 'suppiluliuma_karkemish_place', eventId: 'suppiluliuma_karkemish', at: 0 },
 ];
