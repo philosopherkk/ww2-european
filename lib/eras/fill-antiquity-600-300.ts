@@ -309,6 +309,47 @@ export const leuctra371: EraEvent = {
   ],
 };
 
+export const nemea394: EraEvent = {
+  id: 'nemea_394',
+  date: '-394',
+  precision: 'year',
+  title: 'Sparta beats the four-city league at Nemea',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Sparta', 'Argos', 'Athens', 'Corinth', 'Thebes'],
+  figures: [],
+  note: 'One account calls the day a decisive victory and pairs it with a second battle at Coronea in the same year, while the other prints a smaller verdict, a success that only temporarily broke the coalition. The place, the year, the four allied cities and the Spartan win are common ground. The end of the war itself is dated 387 BC on one side and 386 BC on the other.',
+  mapNote:
+    'Nemea marks the battlefield in the valley of the Nemea River in Corinthian territory, near the modern village of Neméa.',
+  levels: {
+    primary: {
+      cause: 'In 395 BC an anti-Spartan league of Argos, Athens, Corinth and Thebes opened the Corinthian War. In 394 BC a Spartan army marched north to challenge that league.',
+      what: 'The two armies met in Corinthian territory at the dry bed of the Nemea River. The outnumbered Spartans won, crushing the Athenian wing first and then turning on the rest of the allied line.',
+      consequence:
+        'The victory gave Sparta the advantage in the early fighting on the Greek mainland during the Corinthian War.',
+    },
+    secondary: {
+      cause: 'The Corinthian War broke out in 395 BC, and an early clash at Haliartus went against Sparta. After that battle the four cities of Argos, Athens, Corinth and Thebes joined in an anti-Spartan alliance, and its forces were directed by a council sitting at Corinth. In 394 BC the council gathered its army at Corinth while it argued over the command. One account names Aristodemus, guardian of the boy king Agesipolis, as the Spartan commander sent north.',
+      what: 'The battle was fought in Corinthian territory, at the dry bed of the Nemea River, near the modern village of Neméa. One account reports the outnumbered Spartans using their skill as hoplites to encircle and crush the Athenian troops first, then wheeling against the rest of the allied line. It styles the day a decisive Spartan victory. The other prints a softer reading; the Spartan success only temporarily broke the force of the coalition.',
+      consequence:
+        'The coalition beaten at Nemea did not collapse. One account pairs the day with a second victory at Coronea later in the same year and gives Sparta the advantage in the early fighting on the Greek mainland. The war itself ran to 387 or 386 BC, its end dated a year apart by the two sides, and on one account these two fights were the only pitched battle the war saw on the mainland.',
+    },
+    university: {
+      cause: 'The Corinthian War grew out of Spartan arrogance after the Peloponnesian War, and one account sets the fighting at Nemea inside a wider command quarrel. After Haliartus the four cities formed an alliance whose forces answered to a council at Corinth; in 394 BC that council gathered the allied army at Corinth but stalled over who should lead it. The Spartans marched an army north under Aristodemus, guardian of the boy king Agesipolis, since the king was still a child. The allied army waited inside Corinth while the council argued, and the Spartan force entered Corinthia before a commander was chosen.',
+      what: 'The ground was the waterless channel of the Nemea, in land subject to Corinth, close to the modern Neméa. One account describes hoplite skill on the Spartan side, the outnumbered heavy infantry encircling and crushing the Athenians before the other allied troops were turned upon. It counts the day a decisive victory. The other keeps the same core, the Athenian wing broken first and the turn against the rest, but enters only a temporary check upon the coalition’s force. A naming note divides too: the battle was known in ancient Athens as the battle of Corinth.',
+      consequence:
+        'The two accounts weigh the day differently, and the note carries that difference. One calls Nemea decisive and joins it to Coronea to give Sparta the early advantage on the mainland; the other prints only a temporary check upon the coalition’s force. Both accept the wider frame: the war outlasted both battles and ran to 387 or 386 BC, the end falling a year apart in the two accounts. The Spartans held the field that day, yet one account records that they could not force their way past Corinth into central Greece and went home, while the allied army sat idle for months before Coronea.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nemea', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Nemea',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
 export const cyrusIi: EraFigure = {
   id: 'cyrus_ii',
   name: 'Cyrus',
@@ -626,6 +667,7 @@ export const aegospotami405: EraEvent = {
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   mycale479,
   leuctra371,
+  nemea394,
   babylon539,
   aegospotami405,
   cunaxa401,
@@ -715,8 +757,22 @@ const aegospotami405Place: EraLine = {
   sources: aegospotami405.sources,
 };
 
+const nemea394Place: EraLine = {
+  id: 'nemea_394_place',
+  name: 'Nemea',
+  from: '-394',
+  to: '-394',
+  domain: 'land',
+  mover: 'Sparta',
+  summary:
+    'In 394 BC the four-city league met the Spartan army on the dry bed of the Nemea River in Corinthian territory and lost the field.',
+  waypoints: [{ name: 'Nemea', lat: 37.8089, lng: 22.7103 }],
+  sources: nemea394.sources,
+};
+
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
   mycale479Place,
+  nemea394Place,
   leuctra371Place,
   babylon539Place,
   cunaxa401Place,
@@ -731,6 +787,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'mycale_479_place', eventId: 'mycale_479', at: 0 },
+  { lineId: 'nemea_394_place', eventId: 'nemea_394', at: 0 },
   { lineId: 'leuctra_371_place', eventId: 'leuctra_371', at: 0 },
   { lineId: 'babylon_539_place', eventId: 'babylon_539', at: 0 },
   { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 1 },
