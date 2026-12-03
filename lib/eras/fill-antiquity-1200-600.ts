@@ -332,7 +332,7 @@ export const carchemish605: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Babylonia', 'Egypt'],
   figures: ['nebuchadnezzar_ii', 'necho_ii'],
-  note: 'Both accounts date the battle to 605 BCE. One writes Nebuchadnezzar II and says the armies met at or near Carchemish. The other writes Nebuchadrezzar, calls him the crown prince, and calls Carchemish a Syrian city on the Euphrates. One account also says the city is in what is now southern Turkey, near the border with Syria. The other places the crossing in modern Syria. The country of the ruins is not agreed, so no modern town is chosen.',
+  note: 'Both accounts date the battle to 605 BCE. One writes Nebuchadnezzar II and says the armies met at or near Carchemish. The other writes Nebuchadrezzar, calls him the crown prince, and calls Carchemish a Syrian city on the Euphrates. One account also says the city is in what is now southern Turkey, near the border with Syria, and names the modern town of Jarābulus. The other places the crossing in modern Syria and prints the site’s coordinates. The two pages put the ruins on opposite sides of the modern border, so the map shows the printed crossing point and the name both agree on, Carchemish on the Euphrates near Jarābulus.',
   mapNote: 'Carchemish was the Euphrates city where Nebuchadnezzar defeated Necho II of Egypt in 605 BCE.',
   levels: {
     primary: {
@@ -785,7 +785,21 @@ const qarqar853Place: EraLine = {
   sources: qarqar853.sources,
 };
 
+const carchemish605Place: EraLine = {
+  id: 'carchemish_605_place',
+  name: 'Carchemish',
+  from: '-605',
+  to: '-605',
+  domain: 'land',
+  mover: 'Babylonia',
+  summary:
+    'Carchemish, where the Babylonians under Nebuchadnezzar II broke the last Assyrian field army in 605 BC, was a crossing city on the Euphrates, near the modern town of Jarābulus on the border of Syria and Turkey.',
+  waypoints: [{ name: 'Carchemish', lat: 36.8297, lng: 38.015 }],
+  sources: carchemish605.sources,
+};
+
 export const ANTIQUITY_1200_600_LINES: EraLine[] = [
+  carchemish605Place,
   qarqar853Place,
   jerusalem701Place,
   lachish701Place,
@@ -813,4 +827,5 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'memphis_671_place', eventId: 'memphis_671', at: 0 },
   { lineId: 'susa_647_place', eventId: 'susa_647', at: 0 },
   { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 0 },
+  { lineId: 'carchemish_605_place', eventId: 'carchemish_605', at: 0 },
 ];
