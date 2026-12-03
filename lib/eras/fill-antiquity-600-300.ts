@@ -831,6 +831,53 @@ const athens404Place: EraLine = {
   sources: athens404.sources,
 };
 
+export const thebes335: EraEvent = {
+  id: 'thebes_335',
+  date: '-335',
+  precision: 'year',
+  title: 'Alexander razes Thebes after its revolt',
+  kind: 'rising',
+  fronts: ['greece_and_aegean'],
+  countries: ['Macedon', 'Thebes'],
+  figures: ['alexander_iii'],
+  note: 'Both families agree on what happened and where: the city rose against Macedon in 335 BC and Alexander took it and razed it. The year is printed by the longer account, which says the destruction came in 335 BC; the shorter account puts the campaign in the spring of 335 but prints no year in the sentence about the razing itself. One account dates the founding of Alexanderia in Egypt to 336, a year earlier than the usual chronology here, and that split is left visible rather than resolved. Only one account gives the line of march, naming Pelion as the place Alexander left for Greece; the other names no departure town, so nothing but the city itself is attached to the map. The numbers of dead and enslaved are the longer account’s, and the shorter one prints none of them.',
+  mapNote: 'Thebes in Boeotia, Greece. The marked point is the city Alexander razed in 335 BC; the modern town of Thebes stands over the ancient site.',
+  levels: {
+    primary: {
+      cause: 'While Alexander campaigned in the north in 335 BC, a rumour spread that he had died, and the democrats of Thebes rose against Macedon.',
+      what: 'Alexander hurried south, took the city when its people refused to yield, and razed it, sparing only the temples and the house of Pindar.',
+      consequence: 'Six thousand Thebans died and every survivor was sold as a slave; the other Greek cities, terrified, left Macedon unchallenged.',
+    },
+    secondary: {
+      cause: 'Thebes had fought Philip II and lost at Chaeronea in 338 BC, after which Macedonian troops held a garrison in the city. Two years later Alexander, newly king, led his army far north into Thrace, across the Danube against the Getae, and west against the Illyrians. A rumour of his death reached Boeotia, the democrats of Thebes rose against their occupiers, and other Greek states, the Athenians encouraged by Demosthenes, voted to help them.',
+      what: 'Alexander answered with extreme speed, covering some 240 miles from Pelion in Illyria to Boeotia in fourteen days. The Thebans refused to surrender. His troops forced an entry and razed the city to the ground, killing around six thousand people; all survivors were sold into slavery. Only the sanctuaries and the house where the poet Pindar once lived were spared. Thebes lost its land, divided among the neighbouring Boeotian towns.',
+      consequence: 'The horror of the sack achieved its political purpose at once. Every other Greek state, seeing what a rumour had cost Boeotia, kept quiet under Macedon, and Alexander could afford lenient terms for Athens, whose statesmen had backed the rising. He left Macedonian garrison troops at Corinth, at Chalcis on Euboea, and on the Cadmea, the citadel of Thebes itself, securing Greece behind him before he faced Persia.',
+    },
+    university: {
+      cause: 'After Chaeronea in 338 BC Thebes surrendered its autonomy: its league was dissolved and a Macedonian garrison occupied the city. In 335 BC Alexander, king barely a year, was far from Greece, forcing the Shipka Pass in Thrace, crossing the Danube against the Getae, then shattering Illyrian coalitions to the west. A false report of his death ignited a rising of Theban democrats against the garrison; other Greek communities favoured the revolt, and at Athens the circle of Demosthenes carried a vote of aid. With their army beyond the mountains and their king widely believed dead, the Thebans counted themselves fortunate, and their neighbours hesitated to move.',
+      what: 'Alexander’s response measured both speed and terror. Leaving Illyria he covered about 240 miles in fourteen days, arriving before his rivals could react. Thebes rejected surrender; Macedonian arms and allied contingents forced an entry, and the city was razed, tradition allowing one mercy, the house of the poet Pindar and the sanctuaries. Six thousand perished and the whole surviving population was sold into slavery, while Theban land was carved up among neighbouring Boeotian cities. Contemporaries judged the punishment by its effect: annihilation staged in the centre of Greece as a public lesson for every restless polis.',
+      consequence: 'The cruelty worked at once. Greek opinion, which had tipped toward Thebes while the king seemed dead, froze; the states stayed quiet, and Alexander treated Athens, whose orators had voted help, with deliberate leniency. Garrisons took up stations at Corinth, Chalcis, and the Cadmea, locking central Greece before he crossed into Asia. One account places the uprising and destruction in 336 instead of 335, and records that Cassander rebuilt the city in 316, so the erased name survived only through refoundation after Alexander himself died.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Thebes,_Greece', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Alexander-the-Great', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Thebes-Greece', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const thebes335Place: EraLine = {
+  id: 'thebes_335_place',
+  name: 'Thebes',
+  from: '-335',
+  to: '-335',
+  domain: 'land',
+  mover: 'Macedon',
+  summary: 'In 335 BC Thebes rose against Macedon; Alexander took the city and razed it, sparing only the sanctuaries and the house of Pindar.',
+  waypoints: [{ name: 'Thebes', lat: 38.3200705, lng: 23.3175613 }],
+  sources: thebes335.sources,
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   mycale479,
   leuctra371,
@@ -847,6 +894,7 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   syracuse415,
   amphipolis422,
   athens404,
+  thebes335,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -944,6 +992,7 @@ const nemea394Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
+  thebes335Place,
   mycale479Place,
   nemea394Place,
   leuctra371Place,
@@ -963,6 +1012,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
+  { lineId: 'thebes_335_place', eventId: 'thebes_335', at: 0 },
   { lineId: 'mycale_479_place', eventId: 'mycale_479', at: 0 },
   { lineId: 'nemea_394_place', eventId: 'nemea_394', at: 0 },
   { lineId: 'leuctra_371_place', eventId: 'leuctra_371', at: 0 },
