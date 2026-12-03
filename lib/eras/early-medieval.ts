@@ -1,5 +1,6 @@
 import {
   arabSiege717,
+  abuMuslim,
   athelstan,
   arnulfOfCarinthia,
   battleOfAndernach,
@@ -14,6 +15,7 @@ import {
   battleOfRiade,
   battleOfRoncevauxPass778,
   battleOfSpercheios997,
+  battleOfTheZab750,
   battleOfTalas,
   battleOfTertry,
   battleOfYarmouk,
@@ -29,6 +31,7 @@ import {
   lothairI,
   louisTheGerman,
   louisTheYounger,
+  marwanIi,
   ngoQuyen,
   odoOfParis,
   odoTheGreat,
@@ -478,6 +481,28 @@ const roundSeven: EraEpisode = {
   links: [{ lineId: 'verdun_843_place', eventId: 'verdun_843', at: 0 }],
 };
 
+const zab750Place: EraLine = {
+  id: 'zab_750_place',
+  name: 'Great Zab',
+  from: '0750-01-25',
+  to: '0750-01-25',
+  domain: 'land',
+  mover: 'Abbasid Caliphate',
+  summary: 'On 25 January 750 the Umayyad army crossed the Great Zab to attack, broke, and was cut off by its own destroyed bridge.',
+  waypoints: [{ name: 'Great Zab', lat: 35.99111, lng: 43.34361 }],
+  sources: battleOfTheZab750.sources,
+};
+
+const roundEight: EraEpisode = {
+  id: 'abbasid-zab-750',
+  title: 'The Abbasid Revolt and the Great Zab',
+  monthLabel: 'Year 750',
+  events: [battleOfTheZab750],
+  lines: [zab750Place],
+  figures: [abuMuslim, marwanIi],
+  links: [{ lineId: 'zab_750_place', eventId: 'battle_of_the_zab_750', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight] as EraEpisode[],
 };

@@ -1276,3 +1276,73 @@ export const verdun843: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Treaty-of-Verdun', publisher: 'Britannica' },
   ],
 };
+
+export const battleOfTheZab750: EraEvent = {
+  id: 'battle_of_the_zab_750',
+  date: '0750-01-25',
+  precision: 'day',
+  title: 'Battle of the Zab',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant', 'asia'],
+  countries: ['Abbasid Caliphate', 'Umayyad Caliphate'],
+  figures: ['abu_muslim', 'marwan_ii'],
+  note: 'The longer account gives the day as 25 January 750, a bridge of boats, and a flight to a town in the Egyptian delta before the killing. The other prints the year 750 for the battle, dates the rising to 747, and names the river the Great Zab. The day, the bridge, and the pursuit are told once, and the card is dated on the strength of one account.',
+  mapNote: 'Fought on the Great Zab river, where the larger Umayyad army broke and was cut off on 25 January 750.',
+  levels: {
+    primary: {
+      cause: 'A rival family called the Abbasids wanted the ruling Umayyad family out of power. A commander named Abu Muslim started an open revolt in 747, and his armies fought their way west.',
+      what: 'The two armies met at the Great Zab river on 25 January 750. Caliph Marwan II had the larger army, but his men broke apart and ran toward the river.',
+      consequence: 'The Umayyad family lost the caliphate for good that day, and the Abbasid caliphate began, which went on ruling for five hundred years.',
+    },
+    secondary: {
+      cause: 'Descendants of al-Abbas, an uncle of the prophet Muhammad, had spent years winning support from people unhappy with Umayyad rule, including non-Arab Muslims and Shia partisans in the eastern province of Khurasan. In June 747 a commander named Abu Muslim raised black banners near Merv, and Abbasid armies then pushed west across Iran into Iraq.',
+      what: 'The last Umayyad caliph, Marwan II, moved his base from Harran to Mosul and offered battle near the Great Zab, in what is now Iraq. After several days of small fights he ordered his men across a bridge of boats on 25 January 750. Tribal quarrels split his bigger army, a charge began before it was ordered, and the Abbasid spearmen held their ground on their knees with archers behind them.',
+      consequence: 'Marwan II ran away and was killed months later, which ended the Umayyad caliphate. Abu al-Abbas al-Saffah, already proclaimed at Kufa, became the first Abbasid caliph, and the centre of the caliphate moved east into Iraq, where his family ruled until 1258.',
+    },
+    university: {
+      cause: 'Abbasid agents exploited grievances among non-Arab Muslims, Shia partisans and eastern garrisons that felt second-class in a Syrian-dominated state, and for two decades they circulated propaganda in Khurasan. Abu Muslim, a mawla of Persian origin, raised the black standard in June 747, took Merv in February 748, and sent an army west under Qahtaba ibn Shabib al-Tai, which beat a large Umayyad force near Isfahan and crossed the Euphrates. Kufa came over in 749 and proclaimed Abu al-Abbas, while Marwan II had the movement’s nominal head, Ibrahim al-Imam, die in custody at Harran.',
+      what: 'Marwan II shifted his base from Harran to Mosul and chose the Great Zab to defend the Jazira with Syrian veterans, while Abbasid field command passed to Abd Allah ibn Ali, the new caliph’s uncle, sent so the victory would belong to his family. Skirmishes on 15 and 16 January went now to one side and now to the other, and Marwan opened the general battle on 25 January by throwing his army across a bridge of boats. His units were split by tribal feuding, an unauthorised charge set the fight off early, kneeling Abbasid spearmen with archers behind them stopped the Syrian cavalry, and a distribution of gold turned into a rout that ended at a bridge his own men had cut.',
+      consequence: 'The Zab ended Umayyad rule. Marwan II, possibly wounded in the fighting, fled to Abusir in the Egyptian delta and was killed within months by a small Abbasid pursuit party, while Abd Allah ibn Ali carried the war into Syria. The new caliph ordered the Umayyad family destroyed, and one prince of note escaped to Spain, where he founded a rival dynasty. The caliphate turned eastward, its capital region now Iraqi, and the Abbasids held the title until 1258.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Zab', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/topic/Abbasid-caliphate', publisher: 'Britannica' },
+  ],
+};
+
+export const abuMuslim: EraFigure = {
+  id: 'abu_muslim',
+  name: 'Abu Muslim',
+  role: 'commander',
+  country: 'Khurasan',
+  allegiance: 'Abbasid Caliphate',
+  note: 'One account gives a birth between 718 and 727, either at Merv or near Isfahan, and a death in 755. The other prints only a death in February 755 and calls him a mawla of Persian origin. One says an emissary met him in prison and got him out; the other gives the provinces he won and the governorship he was paid with.',
+  bio: {
+    primary: 'Abu Muslim was a commander from the eastern province of Khurasan. In 747 he raised the revolt that put a new family, the Abbasids, in charge of the caliphate. The new rulers had him killed in 755.',
+    secondary: 'Abu Muslim was a mawla, a Muslim of Persian slave origin, who became the Abbasid family’s agent in Khurasan. He raised the black banners in 747, took Merv, and joined discontented Arabs and Persians into one army that carried the Abbasid cause to Iraq and the caliphate. The success that made him so powerful frightened the second Abbasid caliph, al-Mansur, who stripped him of his province and had him killed.',
+    university: 'Abu Muslim, who died in February 755, rose as a missionary and then a commander in Khurasan, where Abbasid agents had worked on non-Arab Muslims and disgruntled Arabs for twenty years. An Abbasid emissary met him in prison in 741 and arranged his release, and he was sent to Khurasan in 745 or 746 to stir a revolt. Overcoming resentment at his obscure birth, he raised the black standard in June 747 and built a coalition of rebellious Arabs and Persians whose distinctions he blurred on purpose. His armies won him the governorship of his home province, and the second caliph al-Mansur, suspicious of so popular a vassal, removed him from it and murdered him at court; his body was cut up and thrown into the Tigris.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Abu_Muslim', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Abu-Muslim', publisher: 'Britannica' },
+  ],
+};
+
+export const marwanIi: EraFigure = {
+  id: 'marwan_ii',
+  name: 'Marwan II',
+  role: 'ruler',
+  country: 'Umayyad Caliphate',
+  allegiance: 'Umayyad Caliphate',
+  note: 'One account prints a reign from 4 December 744 to 6 August 750 and calls him the fourteenth and last Umayyad caliph. The other gives the reign as 744 to 750, names Egypt as where he died, and dates the battle only to 750. The day of the battle comes from the other account.',
+  bio: {
+    primary: 'Marwan II was the last caliph of the Umayyad family, ruling from 744 until he died in 750. His whole reign was a civil war, and he lost the last battle at the Great Zab and was killed while running away.',
+    secondary: 'Marwan II had governed Armenia for twelve years and rebuilt the Umayyad army into smaller, quicker divisions of paid soldiers before he became caliph in 744. He finished the reconquest of Syria by 746, and then spent his reign on the Abbasid revolt that broke out in 747. A combined enemy army beat him at the Great Zab River in 750, and he died in Egypt while fleeing.',
+    university: 'Marwan II, born about 684 and killed in Egypt in 750, was the fourteenth and last caliph of the Umayyad Caliphate, ruling from 744 to his death, and the last Umayyad to hold the whole caliphate together. As governor of Armenia he had learned war the hard way and replaced clumsy tribal divisions with smaller mobile formations under professional paid commanders. He completed the reconquest of Syria by 746, but the Abbasid rebellion of 747 gathered Abbasids, Persians, Iraqis and Shia into one force that defeated him decisively on the Great Zab River, and he was killed during the flight that followed, which ended his dynasty.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Marwan_II', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Marwan-II', publisher: 'Britannica' },
+  ],
+};
