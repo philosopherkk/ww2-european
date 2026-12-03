@@ -1254,3 +1254,37 @@ export const battleOfSpercheios997: EraEvent = {
   ],
 };
 
+
+export const verdun843: EraEvent = {
+  id: 'verdun_843',
+  date: '0843-08',
+  precision: 'month',
+  title: 'Treaty of Verdun',
+  kind: 'treaty',
+  fronts: ['france_and_low_countries'],
+  countries: ['Frankish Empire'],
+  figures: ['lothair_i', 'louis_the_german', 'charles_the_bald'],
+  note: 'Both accounts agree on August 843 and on the three sons of Louis I; the tenth day of the month is printed by one account only, so the date stays at the month. Fontenoy and Aix-la-Chapelle belong to the war that preceded the meeting and are told by other cards, so no line of advance is drawn here.',
+  mapNote: 'Verdun on the Meuse, in present northeastern France, where the three brothers divided the Carolingian empire in August 843.',
+  levels: {
+    primary: {
+      cause: 'When Emperor Louis I died in 840, his surviving sons fought for his empire, and in August 843 they met at Verdun to divide it.',
+      what: 'The treaty partitioned the Carolingian empire among Lothar I, Louis the German, and Charles the Bald, with Lothar confirmed in the imperial title.',
+      consequence: 'The single realm of Charlemagne was divided into three kingdoms, a first partition that foreshadowed the countries of western Europe.',
+    },
+    secondary: {
+      cause: 'Louis I, called the Pious, had planned inheritances for his elder sons, but from 829 onward his attempts to carve out territory for his younger son Charles led the elder brothers into revolt. After the emperor died in 840, open warfare broke out. Louis the German allied with Charles, and the two defeated the eldest brother, the emperor Lothar I, at Fontenoy in June 841. Driven from Aix-la-Chapelle, Lothar sued for peace, and the settlement took more than a year of negotiating to reach.',
+      what: 'The agreement reached at Verdun in August 843 split the empire into three shares. Lothar I kept the imperial title and received a long central strip of territory, a middle kingdom running from the Low Countries through western Germany and eastern France into much of Italy. Louis the German took the lands east of the Rhine, and Charles the Bald the west. One account dates the signing to the tenth day of the month; the other gives only the month itself.',
+      consequence: 'The treaty was the first stage in the dissolution of the empire Charlemagne had built, and it foreshadowed the formation of the modern countries of western Europe. Further partitions followed at Prüm, Meerssen, and Ribemont, yet the threefold division of 843 left the lasting outline of a western kingdom, an eastern kingdom, and a contested middle strip between them.',
+    },
+    university: {
+      cause: 'The division grew out of the Frankish habit of sharing inheritance among sons, sharpened by one emperor’s attempt to rewrite the shares late in his reign. One account presents the treaty as the formal end of a civil war among the sons of Louis I and dates the agreement to the tenth of August 843. The other locates the same settlement in August of that year, reached after the victory of the younger brothers over Lothar at Fontenoy and his expulsion from Aix-la-Chapelle. Both make the partition a negotiated close to a dynastic war rather than a conquest, and both keep the imperial title with the defeated elder brother.',
+      what: 'The shared act is a three-way partition of a united empire, agreed at Verdun in northeastern France. One account describes it as the first of four treaties that carved the Carolingian realm into pieces, followed by Prüm, Meerssen, and Ribemont, and names the three recipients as the surviving sons of the emperor. The other supplies the geography of the shares in fuller colour: a middle kingdom of imperial dignity, an eastern kingdom beyond the Rhine, and a western kingdom under Charles. The day of the month survives in only one account, while the year, the place, and the three names stand in both.',
+      consequence: 'Both accounts call the treaty the opening stage of dissolution, the first breaking of the empire Charlemagne created, and both see in its lines a foreshadowing of the modern countries of western Europe. That judgment is easy to over-read, since the frontiers shifted at once and Lothar’s middle kingdom soon fractured again; yet the two western and eastern cores proved durable enough to be remembered as beginnings. The middle strip, wealthy and undefended, became the recurring prize and battlefield of later European diplomacy, which is perhaps the sharpest thing the partition bequeathed.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Treaty_of_Verdun', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Treaty-of-Verdun', publisher: 'Britannica' },
+  ],
+};

@@ -40,6 +40,7 @@ import {
   siegeOfJerusalem637,
   siegeParis885886,
   tariqIbnZiyad,
+  verdun843,
   ziyadIbnSalih,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
@@ -455,6 +456,28 @@ const roundSix: EraEpisode = {
   ],
 };
 
+const verdun843Place: EraLine = {
+  id: 'verdun_843_place',
+  name: 'Verdun',
+  from: '0843-08',
+  to: '0843-08',
+  domain: 'land',
+  mover: 'Franks',
+  summary: 'In August 843 the sons of Louis I divided the Carolingian empire at Verdun on the Meuse.',
+  waypoints: [{ name: 'Verdun', lat: 49.1589278, lng: 5.3867277 }],
+  sources: verdun843.sources,
+};
+
+const roundSeven: EraEpisode = {
+  id: 'verdun-843',
+  title: 'The Division at Verdun',
+  monthLabel: 'August 843',
+  events: [verdun843],
+  lines: [verdun843Place],
+  figures: [lothairI, louisTheGerman, charlesTheBald],
+  links: [{ lineId: 'verdun_843_place', eventId: 'verdun_843', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven] as EraEpisode[],
 };
