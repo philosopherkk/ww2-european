@@ -1,9 +1,9 @@
 {
-  "nextIndex": 10,
+  "nextIndex": 11,
   "lastRunDate": "2026-12-03",
-  "lastChapterId": "oceans-empires",
-  "lastStatus": "skip",
+  "lastChapterId": "revolutions-industry",
+  "lastStatus": "ok",
   "roundsPerDay": 7,
-  "roundsToday": 39,
-  "updatedAt": "2026-12-03T01:59:44.718Z"
+  "roundsToday": 40,
+  "updatedAt": "2026-12-03T02:38:00.886Z"
 }

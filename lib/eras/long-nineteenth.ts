@@ -74,6 +74,12 @@ import {
   concon1891,
   concon1891Links,
   concon1891Place,
+  nile1798,
+  nile1798Links,
+  nile1798Place,
+  valmy1792,
+  valmy1792Links,
+  valmy1792March,
   emilKorner,
   fortSumter1861,
   fortSumter1861Links,
@@ -502,6 +508,16 @@ const round6: EraEpisode = {
   links: [...inkerman1854Links, ...koniggratz1866Links, ...spionKop1900Links],
 };
 
+const round7: EraEpisode = {
+  id: 'long-nineteenth-round7',
+  title: 'Valmy and the Nile',
+  monthLabel: 'September 1792 – August 1798',
+  events: [valmy1792, nile1798],
+  lines: [valmy1792March, nile1798Place],
+  figures: [],
+  links: [...valmy1792Links, ...nile1798Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7] as EraEpisode[],
 };

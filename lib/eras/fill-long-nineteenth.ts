@@ -1874,6 +1874,122 @@ export const concon1891Links: EraLink[] = [
   { lineId: 'concon_1891_place', eventId: 'concon_1891', at: 0 },
 ];
 
+export const valmy1792: EraEvent = {
+  id: 'valmy_1792',
+  date: '1792-09-20',
+  precision: 'day',
+  title: 'Battle of Valmy',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France'],
+  figures: [],
+  note: 'One account prints the capture days of Longwy, 23 August, and Verdun, 2 September, and names a small town between one French army and the field that the other never mentions. The other gives no dates for those fortress towns. Both agree on the village, the day, and the halted march on Paris. The Prussian retreat and the battles that followed in the autumn are told beyond this day.',
+  mapNote: 'Brunswick’s army took Longwy and Verdun in August 1792 and marched on Paris; French guns stopped it at the village of Valmy on 20 September.',
+  levels: {
+    primary: {
+      cause: 'In the summer of 1792 a Prussian army under the Duke of Brunswick invaded eastern France, hoping to march on Paris and restore the king’s power.',
+      what: 'On 20 September 1792 the Prussians were stopped near the village of Valmy in Champagne, where French guns answered their long-range fire in a day of artillery duel.',
+      consequence: 'The march on Paris was halted, the invaders withdrew, and the young French Republic survived its first great test.',
+    },
+    secondary: {
+      cause: 'After the French Revolution, Prussia moved against France in 1792. Brunswick’s army took the fortress towns of Longwy and Verdun in August, then pushed on toward Paris through the Argonne passes. Two French armies under Dumouriez and Kellermann drew together to block that road. The quarrel both accounts open with is the invading march itself: a royal army advancing to restore the monarchy, and the republic standing in its way.',
+      what: 'The battle was fought on 20 September 1792 near the village of Valmy. Both accounts agree on the shape of the day: a long artillery duel in the morning mists, with few casualties, while the Prussians tried to reach the heights the French held. One calls the day a cannonade and names the generals who stopped the advance near the village. The other calls it little more than a skirmish, yet ranks it among history’s decisive battles. One prints the capture days of Longwy and Verdun; the other names those fortresses without dates.',
+      consequence: 'The Prussian march on Paris was halted. Brunswick’s army, short of supplies, withdrew from France soon after, and the revolution was saved. One account also marks the day as the first major victory of France’s revolutionary armies. What both agree on is the halt itself: an advance stopped at a village in Champagne, with the outcome of the war left open for the campaigns that followed.',
+    },
+    university: {
+      cause: 'Two accounts frame 1792 as the year the monarchy’s neighbors moved against revolutionary France. In one, an army of Prussians under the Duke of Brunswick invades in August and captures the fortress cities of Longwy and Verdun as preliminaries to a march on Paris. In the other, that same army is heading for Paris when French generals François Kellermann and Charles Dumouriez stop the advance near the northern village of Valmy in Champagne-Ardenne. The first prints the days of those fortress captures, 23 August and 2 September, and adds a small town on the route that the second never names. The kept cause is the invasion, the two fortress towns both accounts share, and the converging march toward Paris.',
+      what: 'Both accounts set the action on 20 September 1792 near Valmy. One describes Prussian troops commanded by Brunswick attempting to march on Paris, and Kellermann taking position on high ground around the village directly in front of them, before a long-range artillery duel opened as the mists cleared, causing few casualties on either side. The other calls the engagement the Cannonade of Valmy and the first major French victory of the Revolutionary Wars, decided by that fire rather than any general engagement. Because a route detail and one general’s movements south of the field appear on only a single page, they are not folded into the shared story. The course both support is the artillery check of the Prussian advance at Valmy on that September day.',
+      consequence: 'Each account treats the halted march as decisive beyond the field. One records that a Prussian attempt to restore the French monarchy was stopped and the Revolution saved, ranking this skirmish among history’s decisive battles. The other places it as the first major victory of France’s revolutionary army and continues into the campaigns that followed the retreat. Those later victories and the fate of the invaders’ supplies sit in sequences that are not the same, so they are left beyond this day. The result held here is the halt: Brunswick’s army turned back from the road to Paris after Valmy, and the French side gained the confidence of a first great check.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Valmy',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Valmy',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+export const nile1798: EraEvent = {
+  id: 'nile_1798',
+  date: '1798-08-01',
+  precision: 'day',
+  title: 'Battle of the Nile',
+  kind: 'battle',
+  fronts: ['mediterranean'],
+  countries: ['Egypt', 'France', 'Britain'],
+  figures: [],
+  note: 'One account runs the battle from 1 to 3 August 1798 and casts it as the climax of a Mediterranean campaign begun three months earlier. The other dates the battle to 1 August and describes the anchored crescent east of Alexandria in detail. The days after the first, and the campaign’s later sieges, sit on single pages and are not repeated. The capital of the expeditionary army, Cairo, appears on only one page and stays out.',
+  mapNote: 'Brueys anchored his fleet in Aboukir Bay, northeast of Alexandria, where Nelson attacked it on 1 August 1798.',
+  levels: {
+    primary: {
+      cause: 'In 1798 a French fleet sailed from Toulon to Egypt, carrying Napoleon’s expeditionary army, and the Royal Navy chased it across the Mediterranean.',
+      what: 'On 1 August 1798 Nelson found the French fleet anchored in Aboukir Bay northeast of Alexandria and attacked at once; the fighting ran on into the following days.',
+      consequence: 'The French fleet was destroyed, his army cut off in Egypt, and Britain’s hold on the sea roads to India was secured.',
+    },
+    secondary: {
+      cause: 'Napoleon’s expedition of 1798 began with a large French fleet sailing from Toulon for Alexandria, carrying an expeditionary force. The British fleet under Nelson hunted it across the Mediterranean and missed it more than once near Malta. Both accounts open with that chase: an invasion convoy racing to Egypt and a British squadron in pursuit, the war at sea decided by finding the enemy before his army settled ashore.',
+      what: 'The action began on 1 August 1798 in Aboukir Bay, northeast of Alexandria. The French transports crowded Alexandria’s port, which forced Admiral Brueys to anchor east of the town in the bay’s crescent shore. Nelson reached the coast that same day, found the enemy at anchor, and ordered an immediate attack. One account counts the fight among the actions of a Mediterranean campaign lasting to 3 August; the other dates the battle to 1 August and describes the anchored crescent in detail. The anchorage, the discovery, and the immediate order stand in both.',
+      consequence: 'The battle broke French sea power in the East: the invasion of Egypt collapsed and the threat to Britain’s hold on India was lifted. The army ashore was left isolated far from France. One account sets this within the wider campaign of 1798 and its later sieges; the other states the strategic result directly. The sequences beyond the bay are not identical, so only the destruction of the fleet and the isolation of the expeditionary army are recorded as the outcome of this day.',
+    },
+    university: {
+      cause: 'The two accounts begin from the same 1798 expedition: a French fleet sailing from Toulon to Alexandria with Napoleon’s expeditionary force, followed across the Mediterranean by Nelson’s squadron. One casts the whole operation as a Mediterranean campaign that had begun three months earlier, with the battle as its climax; the other narrates a pursuit in which Nelson reached Alexandria only after the convoy had slipped in, having earlier found the port empty. Malta and the chase across it appear in both, though the days each prints differ. The cause kept is the convoy’s arrival, the crowded port that pushed the warships out to Aboukir Bay, and the British pursuit that found them there.',
+      what: 'The shared action is the battle fought in Aboukir Bay between 1 and 3 August 1798, as one account has it; the other names 1 August as the day. Around two hundred transports filled Alexandria’s harbor, forcing Admiral Brueys to anchor his ships of the line in the Bay of Aboukir, a shoaling crescent east of the town. Nelson arrived on the first of August, read the French dispositions, and attacked immediately. The account that runs the fighting to 3 August is not contradicted by the other’s emphasis on the first day’s assault; still, the dates later in that span stay on a single page. What both hold is the discovery at anchor and the immediate attack.',
+      consequence: 'Each account ends the day’s consequences with the collapse of French sea power in the eastern Mediterranean. One states it plainly: the immediate result of the battle was the collapse of Napoleon’s invasion of Egypt and the lifting of any threat to Britain’s hold on India. The other locates the same effect within a wider campaign, whose later events, the army’s isolation, the fall of Malta, renewed fighting in Syria, belong to other pages and other days. The shared outcome is the ruin of the French fleet in the bay and the cutting of Napoleon’s expedition off from France.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_the_Nile',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/french-revolutionary-wars/battle-of-the-nile/',
+      publisher: 'BritishBattles',
+    },
+  ],
+};
+
+export const valmy1792March: EraLine = {
+  id: 'valmy_1792_march',
+  name: 'Brunswick’s march on Paris',
+  from: '1792-08',
+  to: '1792-09-20',
+  domain: 'land',
+  mover: 'Prussian army',
+  summary: 'In August 1792 a Prussian army under the Duke of Brunswick captured Longwy and Verdun and marched on Paris, until French guns stopped it at Valmy on 20 September.',
+  waypoints: [
+    { name: 'Longwy', lat: 49.5145564, lng: 5.7679082 },
+    { name: 'Verdun', lat: 49.1589278, lng: 5.3867277 },
+    { name: 'Valmy', lat: 49.0849683, lng: 4.773982 },
+  ],
+  sources: valmy1792.sources,
+};
+
+export const valmy1792Links: EraLink[] = [
+  { lineId: 'valmy_1792_march', eventId: 'valmy_1792', at: 2 },
+];
+
+export const nile1798Place: EraLine = {
+  id: 'nile_1798_place',
+  name: 'Aboukir Bay',
+  from: '1798-08-01',
+  to: '1798-08-01',
+  domain: 'sea',
+  mover: 'French fleet',
+  summary: 'On 1 August 1798 Nelson found the French fleet anchored in Aboukir Bay, northeast of Alexandria, and attacked it at once.',
+  waypoints: [{ name: 'Aboukir Bay', lat: 31.3203016, lng: 30.0641979 }],
+  sources: nile1798.sources,
+};
+
+export const nile1798Links: EraLink[] = [
+  { lineId: 'nile_1798_place', eventId: 'nile_1798', at: 0 },
+];
+
 export const inkerman1854: EraEvent = {
   id: 'inkerman_1854',
   date: '1854-11-05',
