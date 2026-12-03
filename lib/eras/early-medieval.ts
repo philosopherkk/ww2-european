@@ -14,6 +14,7 @@ import {
   battleOfMaldon991,
   battleOfQadisiyyah636,
   vouille507,
+  siegeOfAmorium838,
   battleOfRiade,
   battleOfRoncevauxPass778,
   battleOfSpercheios997,
@@ -594,6 +595,28 @@ const roundEleven: EraEpisode = {
   links: [{ lineId: 'vouille_507_place', eventId: 'vouille_507', at: 0 }],
 };
 
+const siegeOfAmorium838Place: EraLine = {
+  id: 'siege_of_amorium_838_place',
+  name: 'Amorium',
+  from: '0838',
+  to: '0838',
+  domain: 'land',
+  mover: 'Abbasid Caliphate',
+  summary: 'The fortified Byzantine city of Amorium on the plateau of central Asia Minor, invested on 1 August 838 and carried by assault a fortnight later and razed.',
+  waypoints: [{ name: 'Amorium', lat: 39.0225, lng: 31.295 }],
+  sources: siegeOfAmorium838.sources,
+};
+
+const roundTwelve: EraEpisode = {
+  id: 'amorium-838',
+  title: 'The Sack of Amorium',
+  monthLabel: 'Year 838',
+  events: [siegeOfAmorium838],
+  lines: [siegeOfAmorium838Place],
+  figures: [],
+  links: [{ lineId: 'siege_of_amorium_838_place', eventId: 'siege_of_amorium_838', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve] as EraEpisode[],
 };

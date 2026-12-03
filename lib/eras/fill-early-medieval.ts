@@ -1415,3 +1415,39 @@ export const vouille507: EraEvent = {
     { url: 'https://www.britannica.com/biography/Clovis-I', publisher: 'Britannica' },
   ],
 };
+
+
+export const siegeOfAmorium838: EraEvent = {
+  id: 'siege_of_amorium_838',
+  date: '0838',
+  precision: 'year',
+  title: 'The Abbasids take Amorium',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Abbasid Caliphate', 'Byzantine Empire'],
+  figures: [],
+  note: 'Three accounts agree that the Abbasid army took the city by assault in 838 after finding a weak point in its wall, and that it was pulled down afterwards. They do not agree on how long that last stage lasted: one account gives the town about a fortnight under investment, another twelve days, and the day of the fall is printed as the twelfth, thirteenth or fifteenth of August, so the entry keeps only the year. Only the longest account dates the opening of the siege to the first of August; the shorter one fixes the battle that preceded it in July and puts the siege a month later without naming a month for the city itself. The scale of the killing is disputed, a tally of thirty to seventy thousand dead against a more cautious thousands, and one account alone counts forty-four towers and three days of street fighting. The emperor who had been in the field is said to have been at one nearby town in one account and at a differently named one in another. The pin sits on the excavated site named by the longest account, the village of Hisar beside Emirdağ; the other two accounts name the city itself and no modern place.',
+  mapNote: 'The mark sits on Amorium, the walled Byzantine city of the eastern Anatolic plateau, whose excavated site is Hisar beside Emirdağ in Afyonkarahisar, Turkey, where the Abbasid siege of August 838 ended in its destruction.',
+  levels: {
+    primary: {
+      cause: 'The emperor Theophilos had raided deep into Arab territory the year before. In August 838 the caliph al-Mu’tasim marched into Asia Minor after the richest prize he could name, the city of Amorium.',
+      what: 'His army surrounded the walled city on 1 August. A townsman pointed out a weak place in the rampart, the wall was breached, and after savage fighting in the streets Amorium was carried by assault.',
+      consequence: 'The victors killed or enslaved tens of thousands and fired the city. The emperor’s birthplace lay in ruins, and Iconoclasm, which leaned on victory for its credibility, lost its last imperial defender.',
+    },
+    secondary: {
+      cause: 'Amorium stood on the road through western Asia Minor towards Constantinople and had grown rich as the native city of the reigning imperial dynasty; contemporaries ranked it behind no Byzantine town except the capital. When Theophilos led an army across the frontier in 837 and burned a border town almost unopposed, the caliph al-Mu’tasim resolved to answer in kind. Arabic tradition says he asked his advisers which Byzantine stronghold was strongest and most inaccessible, and that they named Amorium, untouched since the rise of Islam.',
+      what: 'Several Arab columns penetrated Cappadocia and joined at Ancyra, which the defenders had evacuated and the attackers plundered. Turning south, the united host appeared before Amorium a week later and opened the siege on 1 August. The garrison under the strategos Aetios held the strong defences for about two weeks until a resident disclosed an unstable sector of the wall, where the assault was concentrated until a breach opened. Fighting then moved into the streets; an embassy offering surrender in exchange for safe conduct was refused, and the place was given over.',
+      consequence: 'The sack was thorough. The treasury was emptied, the population slaughtered or deported, and the city burned, with only the circuit of walls left standing; it never regained its former standing. No relief army arrived, and the humiliation fell personally on Theophilos, since his house took its name from the town. His death in 842 removed the last emperor willing to back Iconoclasm, and within a generation the Church restored the icons.',
+    },
+    university: {
+      cause: 'Theophilos fought the eastern frontier offensively rather than defensively. His 837 expedition up the Chatys into Upper Mesopotamia met no field army and destroyed the border town of Potamoi, a humiliation the Samarra court could not absorb. Al-Mu’tasim, whose power rested on a purchased Turkish infantry rather than the Arab and Iranian aristocracies of his predecessors, needed a retaliation aimed at the symbolic core of Byzantine Asia Minor. Amorium fitted that purpose exactly: capital of the Anatolic theme, seat of the Amorian dynasty, and by most accounts the second city of the empire. Arabic chronicles preserve the tradition that he consulted advisers on which Byzantine fortress stood strongest and most unreachable, receiving Amorium as the answer, unattacked since Islam appeared.',
+      what: 'The invasion of 838 was a coordinated multi-column operation that the Abbasid fiscal and logistical apparatus could sustain only briefly. Ashinas led the van against Kalon-Pegnat; al-Afshin advanced through Cilicia towards Kanithon and Batuas; a further corps moved on Tephrike to mask the eastern approaches; the caliph himself marched by way of Melitene. Theophilos, campaigning with the field army based at Dorylaion, misread the axis of advance, and Anzen collapsed quickly. Ancyra had been emptied. The combined host then crossed the Cappadocian plateau and invested Amorium on 1 August. The strategos Aetios resisted for roughly a fortnight; every surviving account makes betrayal the decisive factor, a local indicating a weak stretch of curtain. Terms were rejected and the population was put to the sword or sold.',
+      consequence: 'Amorium never recovered its urban rank, and destruction levels at the excavated site confirm the scale of the firing. The offensive stalled with the city: al-Mu’tasim had to hurry back to Samarra, leaving the surrounding fortresses intact and the imperial field army intact at Dorylaion. Raiding continued until a truce, possibly with a prisoner exchange that expressly excluded the high captives of Amorium, in 841. The execution of prisoners including Aetios, and the cult of the Forty-two Martyrs of Amorium, gave the disaster a long hagiographic afterlife in Greek and Arabic writing alike. Politically the defeat proved fatal to Iconoclasm, a religious programme that had depended on military success for its legitimacy and was abandoned soon after the emperor died.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sack_of_Amorium', publisher: 'Wikipedia' },
+    { url: 'web/2026/https://www.britannica.com/biography/Theophilus-Byzantine-emperor', publisher: 'Britannica' },
+    { url: 'https://www.encyclopedia.com/arts/culture-magazines/ode-conquest-amorium', publisher: 'Encyclopedia.com' },
+  ],
+};
