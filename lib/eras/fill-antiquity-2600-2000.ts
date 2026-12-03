@@ -469,6 +469,78 @@ const urNammuDynastyPlace: EraLine = {
   sources: urNammuDynasty.sources,
 };
 
+export const gudeaLagash: EraEvent = {
+  id: 'gudea_lagash',
+  date: '-2144',
+  precision: 'year',
+  title: 'Gudea succeeds Ur-Bau at Lagash',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Lagash'],
+  figures: ['gudea'],
+  note: 'One account gives a reign of about 2144 to about 2124 BCE and names Ur-Bau as his predecessor. The other prints no year for the accession, calls him likely a governor rather than an independent king, and names him a contemporary of Ur-Nammu of Ur III. One calls him an independent ruler of Lagash; the other reads him as under Guti control. The year used here, about 2144 BCE, is printed on one side only.',
+  mapNote:
+    'Lagash is the seat of Gudea’s rule; one account identifies the site with the modern mound of al-Hiba in southern Iraq.',
+  levels: {
+    primary: {
+      cause: 'Ur-Bau, ruler of Lagash, died, and the governance of the city passed to his son-in-law Gudea.',
+      what: 'Gudea became ruler of Lagash about 2144 BCE. He held the title ensi, the title of a governor, not the higher title of king.',
+      consequence:
+        'Under Gudea the city prospered and built, above all the great temple Eninnu of the god Ningirsu, whose ruins later made his name famous.',
+    },
+    secondary: {
+      cause: 'The kingdom of Lagash had been raised again under Ur-Bau before Gudea. One account records that Gudea was the son-in-law of his predecessor Ur-Bau, married to his daughter, and took the rule of the city after him, placing the reign about 2144 to about 2124 BCE. The other account prints no year and simply styles him a ruler of Lagash, an important city in ancient Sumer, located in modern-day Iraq. Both agree the man governed that city.',
+      what: 'Gudea held the title ensi, a word used for governors, while the true king’s title was lugal. One account says he likely served as a governor rather than an independent king, nominally under the control of the Guti people. Another describes him as reigning over Lagash and its surrounding region. The office they agree on is the governance of Lagash by Gudea.',
+      consequence:
+        'The rule became famous for building. One account credits him with the reconstruction of the Eninnu temple and an extensive program of temple construction across his realm. The other records inscribed objects by the thousand from his kingdom, many of them statues of himself, dug up in modern times at the mounds of the region. The works both describe kept his name alive for centuries.',
+    },
+    university: {
+      cause: 'The revived kingdom of Lagash placed a series of ensis over the city, and the chronology of Gudea’s accession is argued. One account gives a reign of about 2144 to about 2124 BCE, names Ur-Bau as predecessor, and reaches the throne through marriage to Ur-Bau’s daughter Ninalla. The other account prints no year, calls Gudea a contemporary of Ur-Nammu of Ur III, and reads his office as likely a governor under Guti control. The transfer of power itself is told on one side only; what both affirm is Gudea ruling at Lagash in this window.',
+      what: 'The title was ensi, a governor’s style, since the name of true king was lugal. One account presents Gudea as a ruler who nonetheless reigned independently over Lagash and its region, able to make offerings at Nippur and set up statues in distant cities. The other reads him as likely a governor rather than an independent king under Guti overlordship. The two pull in opposite directions on sovereignty. Neither denies that he commanded vast temple-building resources and left inscriptions by the thousand.',
+      consequence:
+        'The reign stands as a high point of Sumerian temple culture, and both accounts carry the statues: one describes diorite figures recovered from the mounds of the kingdom and now in the Louvre; the other prints the same material as a diorite statue of Gudea of Lagash in the Louvre with a Sumerian inscription. The rebuilding of the Eninnu for Ningirsu is described on both sides. The house did not outlast it by much: his son and successor Ur-Ningirsu II is named on one side, and the power of Lagash faded as the Third Dynasty of Ur grew nearby.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gudea', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Gudea',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+export const gudea: EraFigure = {
+  id: 'gudea',
+  name: 'Gudea',
+  role: 'Ensi of Lagash',
+  country: 'Lagash',
+  allegiance: 'Lagash',
+  note: 'One account gives a reign of about 2144 to about 2124 BCE. The other calls him a ruler of Lagash known above all for temple building.',
+  bio: {
+    primary:
+      'Gudea ruled the city of Lagash as its ensi, a governor’s title, about 2144 BCE. He rebuilt the great temple Eninnu and left hundreds of statues of himself.',
+    secondary:
+      'Gudea was an important ruler of the city of Lagash in ancient Sumer. One account says he was the son-in-law of his predecessor Ur-Bau and reigned about 2144 to about 2124 BCE. The other calls him likely a governor rather than an independent king, famous for the reconstruction of the Eninnu temple and an extensive program of temple construction. The life they share is the ensi who made Lagash a seat of Sumerian temple culture.',
+    university:
+      'Gudea took the title ensi, the style of a governor rather than the lugal who claimed kingship. One account dates his reign about 2144 to about 2124 BCE, makes him the son-in-law and heir of Ur-Bau, and names his son Ur-Ningirsu II as successor; it also concedes that he reigned as an independent ruler over Lagash and its surrounding region. The other reads him as likely a governor under Guti control and a contemporary of Ur-Nammu of Ur III. The building they both record is the decisive fact: the reconstruction of the Eninnu temple for Ningirsu, an extensive program of temple construction, and the diorite statues with Sumerian inscriptions that later excavations carried to the Louvre and made his name a byword for Sumerian art.',
+  },
+  sources: gudeaLagash.sources,
+};
+
+const gudeaLagashPlace: EraLine = {
+  id: 'gudea_lagash_place',
+  name: 'Lagash',
+  from: '-2144',
+  to: '-2144',
+  domain: 'land',
+  mover: 'Lagash',
+  summary:
+    'Gudea became ensi of Lagash about 2144 BCE and governed the city and its territory from there.',
+  waypoints: [{ name: 'Lagash', lat: 31.418842, lng: 46.4114032 }],
+  sources: gudeaLagash.sources,
+};
+
 export const ishbiErraIsin: EraEvent = {
   id: 'ishbi_erra_isin',
   date: '-2017',
@@ -567,6 +639,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   lugalzagesiLagash,
   sargonLugalzagesi,
   naramSinLullubi,
+  gudeaLagash,
   utuHengalGuti,
   urNammuDynasty,
   naplanumLarsa,
@@ -579,6 +652,7 @@ export const ANTIQUITY_2600_2000_FIGURES: EraFigure[] = [
   lugalzagesi,
   sargon,
   naramSin,
+  gudea,
   utuHengal,
   urNammu,
   ibbiSin,
@@ -587,6 +661,7 @@ export const ANTIQUITY_2600_2000_FIGURES: EraFigure[] = [
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   enmetenaUrlummaPlace,
   lugalzagesiLagashPlace,
+  gudeaLagashPlace,
   sargonLugalzagesiPlace,
   utuHengalGutiPlace,
   urElamPlace,
@@ -597,6 +672,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 1 },
+  { lineId: 'gudea_lagash_place', eventId: 'gudea_lagash', at: 0 },
   { lineId: 'enmetena_urlumma_place', eventId: 'enmetena_urlumma', at: 0 },
   { lineId: 'sargon_lugalzagesi_place', eventId: 'sargon_lugalzagesi', at: 0 },
   { lineId: 'utu_hengal_guti_place', eventId: 'utu_hengal_guti', at: 0 },
