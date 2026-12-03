@@ -878,6 +878,52 @@ const thebes335Place: EraLine = {
   sources: thebes335.sources,
 };
 
+export const olynthus348: EraEvent = {
+  id: 'olynthus_348',
+  date: '-348',
+  precision: 'year',
+  title: 'Philip II destroys Olynthus',
+  kind: 'siege',
+  fronts: ['greece_and_aegean'],
+  countries: ['Macedon', 'Chalcidian League'],
+  figures: [],
+  note: 'Both families print the same year and the same town, and both say Philip took Olynthus and enslaved its people: Wikipedia dates the siege to 348 BC and adds that two citizens betrayed the city, the other family folds the capture into the annexation of Chalcidice in 348 and stresses how alarmed other Greeks were. Only the longer account describes the razing street by street and the fate of the Athenian garrison, and only it tells how the site was settled again later under a royal name; neither claim is put on the map. The point sits on the printed coordinates of the excavated town rather than on a modern village, because no gazetteer returns a settlement at this place under the ancient name or the later one.',
+  mapNote: 'Olynthus, leading city of the Chalcidian League in northern Greece, besieged and razed in 348 BC; its South Hill and North Hill ruins are the actual place of the event.',
+  levels: {
+    primary: {
+      cause: 'Philip II of Macedon grew powerful in northern Greece. Olynthus, leading the Chalcidian League, feared him and switched its alliance to Athens.',
+      what: 'In 348 BC Philip besieged Olynthus. Two leading citizens betrayed the city to him. He looted it, razed the buildings, and sold its people, including an Athenian garrison, into slavery.',
+      consequence: 'Olynthus was almost never resettled. Its ruin alarmed the Greek cities and made many of them resist Macedon more fiercely in the years that followed.',
+    },
+    secondary: {
+      cause: 'Olynthus headed the Chalcidian League on the peninsulas of Chalcidice in northern Greece. When the Social War broke out between Athens and its allies in 357 BC, Olynthus first stayed with Philip II of Macedon, then, alarmed at the rapid growth of his power, turned to Athens for help. It sent three embassies there, the occasions of Demosthenes’s famous Olynthiac speeches, and Athens finally sent citizen soldiers. Philip answered by stripping the other League towns away from Olynthus one by one, by force and by the treachery of pro-Macedon factions inside each of them.',
+      what: 'In 348 BC Philip invested Olynthus itself. The siege was short. He bought off the city’s two leading men, Euthycrates and Lasthenes, and they betrayed Olynthus to him. Philip then looted and razed the city and sold the whole population, the Athenian garrison included, into slavery. Only a small area of the North Hill was ever reoccupied, and that ended about 316 BC, when Cassander forced the survivors to his new city of Cassandreia.',
+      consequence: 'Chalcidice became Macedonian territory, and Philip enslaved its leading people. The ruin of so large a city shocked Greeks in the south. Even friends of Macedon wondered whether Philip should be trusted near the heart of Greece. Athens, exhausted by the Social War, could not save Olynthus, and its loss left the Chalcidic peninsulas firmly in Macedon’s hands, a step toward the dominance Philip imposed after Chaeronea ten years later.',
+    },
+    university: {
+      cause: 'The destruction of Olynthus came out of the collapse of peace in the Aegean. When the Social War broke out between Athens and its allies in 357 BC, Olynthus, head of the Chalcidian League on the peninsulas of Chalcidice, was at first in alliance with Philip II of Macedon. Alarmed at the growth of his power, it concluded an alliance with Athens instead. It sent three embassies there, the occasions of Demosthenes’s three Olynthiac Orations, and on the third the Athenians sent soldiers drawn from their own citizens. Philip answered by depriving Olynthus of the rest of the League, working both by force and through sympathetic factions inside the allied towns, until the city stood alone.',
+      what: 'In 348 BC Philip marched against Olynthus itself. The siege was short, because the city’s two foremost citizens, Euthycrates and Lasthenes, took his money and betrayed the place to him. What followed was systematic destruction: Philip looted the town, razed it, and sold its whole population, the Athenian garrison included, into slavery; the Olynthians and the other Chalcidians were enslaved, an act the Greeks found shocking precisely because Olynthus was a large city. Reoccupation never restored it. Only a small area of the North Hill was ever reoccupied, and that ended about 316 BC, when Cassander forced the survivors to his new city of Cassandreia.',
+      consequence: 'The fall of Olynthus annexed Chalcidice to Macedon and emptied its territory of free Greek cities. It also broadcast Philip’s method: bribery of notables, siege, razing, mass enslavement. Southern Greeks debated the morality of the act; a large city had been erased, and Philip’s enemies used the ruin to paint him as a barbarian, while even his friends wondered whether he ought to be allowed into the heart of Greece with an army. Athens, drained by the Social War, made no effective stand. Olynthus itself became a byword for a destroyed place, its name kept alive in the speeches of Demosthenes and in scattered men called Olynthians across the Hellenistic world.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Olynthus', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Philip-II-king-of-Macedonia', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const olynthus348Place: EraLine = {
+  id: 'olynthus_348_place',
+  name: 'Olynthus',
+  from: '-348',
+  to: '-348',
+  domain: 'land',
+  mover: 'Macedon',
+  summary: 'In 348 BC Philip II of Macedon besieged Olynthus, took it, looted and razed it, and sold its people into slavery.',
+  waypoints: [{ name: 'Olynthus', lat: 40.296, lng: 23.354 }],
+  sources: olynthus348.sources,
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   mycale479,
   leuctra371,
@@ -895,6 +941,7 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   amphipolis422,
   athens404,
   thebes335,
+  olynthus348,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -992,6 +1039,7 @@ const nemea394Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
+  olynthus348Place,
   thebes335Place,
   mycale479Place,
   nemea394Place,
@@ -1012,6 +1060,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
+  { lineId: 'olynthus_348_place', eventId: 'olynthus_348', at: 0 },
   { lineId: 'thebes_335_place', eventId: 'thebes_335', at: 0 },
   { lineId: 'mycale_479_place', eventId: 'mycale_479', at: 0 },
   { lineId: 'nemea_394_place', eventId: 'nemea_394', at: 0 },
