@@ -1192,7 +1192,52 @@ function placePoint(
   };
 }
 
+export const entebbe1976: EraEvent = {
+  id: 'entebbe_1976',
+  date: '1976-07-04',
+  precision: 'day',
+  title: 'Commandos raid Entebbe airport',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Israel', 'Uganda'],
+  figures: [],
+  note: 'The assault runs from the night of 3 July into 4 July, so the day follows the name both families put on the operation. The hostage count is printed two ways, 102 of 106 freed in the longer account against 103 in the shorter one, and the shorter account gives the cost flatly as one soldier and three hostages while the longer one adds a hostage murdered in a hospital afterwards. Only the longer account counts the 45 Ugandan soldiers killed, so that figure is credited there. Nairobi appears in both as the refuelling stop, but no line is drawn: the flight is an air crossing, not a march through named towns.',
+  mapNote: 'Marks Entebbe International Airport on the Ugandan shore of Lake Victoria, where a disused passenger terminal held the captives and the airfield apron held the jets that were destroyed. Nairobi in Kenya is the refuelling stop on the flight home.',
+  levels: {
+    primary: {
+      cause: 'In late June 1976 armed hijackers flew an Air France jet to Entebbe and freed everyone they did not read as Israeli. The rest waited in a disused terminal while the president of Uganda sided with their captors.',
+      what: 'Just after nightfall on 3 July about a hundred Israeli commandos landed at the airport from four huge transport planes and ran straight at the terminal where the captives were held, shooting their guards.',
+      consequence: 'Most of the captives flew home by way of Nairobi. One commander was killed, and governments afterwards studied how the raid had reached travellers held so far away.',
+    },
+    secondary: {
+      cause: 'Four hijackers seized Air France Flight 139 after it left Athens for Paris on 27 June 1976, refuelled at Benghazi and landed at Entebbe the next day, where at least four more gunmen joined them under the protection of president Idi Amin. They moved the passengers into the old transit hall and demanded prisoners be freed from jails in Israel and Europe. Nearly all travellers who were not Israeli were released over the following days, leaving about 106 guarded in a separate room while Israeli ministers argued whether to bargain or to strike.',
+      what: 'The force flew roughly 4,000 kilometres and touched down near 23:00 Israeli time on 3 July with its cargo doors already open, a black Mercedes dressed up to look like Amin’s own car leading the convoy to mislead the Ugandan sentries. Commandos stormed the terminal, killed the seven hijackers in brief bursts and carried the released captives back across the apron, while other teams blew up eleven Soviet-built jets on the ground. Forty-five Ugandan soldiers died, and the unit commander Yonatan Netanyahu was shot dead.',
+      consequence: 'The transports lifted out with 102 rescued captives and refuelled at Nairobi, and Israel presented the rescue as proof its soldiers could reach anywhere. Three hostages had already died, and Amin, humiliated, turned his army on civilians from Kenya living in Uganda, killing hundreds and driving thousands out. Security officials elsewhere read the raid as an answer to the hijacking of airliners and built permanent units to copy it.',
+    },
+    university: {
+      cause: 'The seizure of Air France Flight 139 belonged to a campaign in which the External Operations of the Popular Front for the Liberation of Palestine and the West German Revolutionary Cells turned civilian aviation into leverage for freeing imprisoned militants. After a stop at Athens the aircraft was diverted to Benghazi, held on the ground for fuel and then flown to Entebbe, where Idi Amin sheltered the operation openly and let additional accomplices reinforce it. The captors sorted holders of Israeli passports, and several with dual citizenship, out of the other travellers, a selection that made Israeli cabinets unwilling to treat the crisis as routine bargaining. Their published demands named prisoners in Israel, Kenya and West Germany, and a threatened date for executing hostages passed without executions while intelligence officers mapped the terminal for an assault at unprecedented range.',
+      what: 'Codename Operation Thunderbolt, later renamed for the fallen commander, the mission committed four Hercules cargo aircraft carrying perhaps a hundred commandos, escorted by Phantom fighters and served by two Boeing 707s, one fitted as a field hospital and the other circling overhead with the overall commander, General Yekutiel Adam. Mossad photographs of the terminal and a mock-up of the apron had been assembled during the week of captivity. Landing around 23:00 on 3 July, the assault party used a replica of the presidential Mercedes and accompanying Land Rovers to impersonate the dictator’s motorcade. Firefights lasted under an hour; eleven MiG-17 and MiG-21 fighters were destroyed on the ground, and Yonatan Netanyahu, leading the Sayeret Matkal element, was the only Israeli soldier lost.',
+      consequence: 'The rescued travelled home through Nairobi, where Kenyan authorities had granted landing and refuelling rights that Amin repaid by persecuting Kenyan residents of Uganda. Dora Bloch, an elderly hostage taken to a Kampala hospital before the assault, was murdered there by Ugandan agents afterwards, adding a fourth hostage death to the three caused by the raid itself. Historians of security treat the operation as the founding template for long-range hostage rescue and a stimulus to standing counter-terrorism commands in Western capitals, while international lawyers continue to weigh the violation of Ugandan sovereignty against claims of self-defence for nationals abroad, and the episode acquired competing names in Israeli commemoration.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Operation_Entebbe', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Entebbe-raid', publisher: 'Britannica' },
+  ],
+};
+
 const placed = [
+  placePoint(
+    'entebbe_1976_place',
+    'Entebbe',
+    'entebbe_1976',
+    '1976-07-04',
+    'Israel',
+    'On 4 July 1976 Israeli commandos stormed Entebbe airport and freed the hostages held in its terminal, as both accounts relate.',
+    0.0611715,
+    32.4698564,
+    entebbe1976.sources,
+  ),
   placePoint(
     'prague_1968_place',
     'Prague',
