@@ -77,6 +77,7 @@ import {
   nile1798,
   nile1798Links,
   nile1798Place,
+  nile1798Voyage,
   valmy1792,
   valmy1792Links,
   valmy1792March,
@@ -513,7 +514,7 @@ const round7: EraEpisode = {
   title: 'Valmy and the Nile',
   monthLabel: 'September 1792 – August 1798',
   events: [valmy1792, nile1798],
-  lines: [valmy1792March, nile1798Place],
+  lines: [valmy1792March, nile1798Place, nile1798Voyage],
   figures: [],
   links: [...valmy1792Links, ...nile1798Links],
 };

@@ -1986,8 +1986,27 @@ export const nile1798Place: EraLine = {
   sources: nile1798.sources,
 };
 
+export const nile1798Voyage: EraLine = {
+  id: 'nile_1798_voyage',
+  name: 'Toulon to Aboukir Bay',
+  from: '1798-05',
+  to: '1798-08-01',
+  domain: 'sea',
+  mover: 'French fleet',
+  summary:
+    'The French fleet sailed from Toulon in May 1798, took Malta in June, and reached the Egyptian coast in August, anchoring in Aboukir Bay, where Nelson found it.',
+  waypoints: [
+    { name: 'Toulon', lat: 43.1257311, lng: 5.9304919 },
+    { name: 'Malta', lat: 35.9311442, lng: 14.3951627 },
+    { name: 'Alexandria', lat: 31.1991806, lng: 29.8951716 },
+    { name: 'Aboukir Bay', lat: 31.3203016, lng: 30.0641979 },
+  ],
+  sources: nile1798.sources,
+};
+
 export const nile1798Links: EraLink[] = [
   { lineId: 'nile_1798_place', eventId: 'nile_1798', at: 0 },
+  { lineId: 'nile_1798_voyage', eventId: 'nile_1798', at: 3 },
 ];
 
 export const inkerman1854: EraEvent = {
