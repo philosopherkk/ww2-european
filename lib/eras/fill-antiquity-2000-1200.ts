@@ -851,6 +851,40 @@ const suppiluliumaKarkemishPlace: EraLine = {
   sources: suppiluliumaKarkemish.sources,
 };
 
+export const hatshepsutPuntExpedition: EraEvent = {
+  id: 'hatshepsut_punt_expedition',
+  date: '-1470',
+  precision: 'year',
+  title: 'Hatshepsut sends her fleet to Punt',
+  kind: 'diplomacy',
+  fronts: ['africa'],
+  countries: ['Egypt'],
+  figures: [],
+  note: 'The sailing is dated by regnal year, not by a year the sources print. One account puts the mission in her ninth regnal year and renders that year as about 1471 BC; the other fixes her sole reign at 1473 to 1458 BC and gives no year for the voyage at all, so the card keeps the conventional round circa. Both families agree on the cargo and on the return, one naming thirty-one living myrrh trees and the other listing gold, ebony, skins, baboons and rooted trees planted at Dayr al-Bahr, which is the same temple terrace. The destination is left off the map on purpose: the two accounts will not agree where Punt was, and the longer one records the debate openly.',
+  mapNote: 'Neither source fixes the far shore of the voyage. One prints that Punt’s exact location is debated by historians; the other places it loosely on the East African coast beyond the southern end of the Red Sea, so nothing is drawn on the map.',
+  levels: {
+    primary: {
+      cause: 'Queen Hatshepsut wanted the sweet-smelling incense and myrrh that Egypt’s temples burned, and both grew in a faraway place called Punt, so she sent ships to trade for them.',
+      what: 'Around 1470 BC her fleet crossed the sea to Punt and came home heavy with frankincense, myrrh and small myrrh trees, their roots bundled so the trees stayed alive.',
+      consequence: 'Her gardeners planted the little trees near her temple, and carvers set the whole voyage on the temple walls, so visitors could watch her sailors unload the wonders of Punt.',
+    },
+    secondary: {
+      cause: 'Egypt’s temples burned precious resins that grew nowhere near the Nile, and Hatshepsut, who ruled as pharaoh in her own right from around 1479 BC, chose commerce over conquest. She fitted out a seaborne mission to Punt, a distant land praised in Egyptian songs and prized for its fragrant trees.',
+      what: 'The fleet sailed in her ninth regnal year, one account dating that year to about 1471 BC while another dates her reign broadly without naming a year for the voyage. The ships came back with gold, ebony, animal skins, baboons, worked myrrh and thirty-one living myrrh trees, which took root in the terraced gardens of her temple at Deir el-Bahari.',
+      consequence: 'The voyage fed the incense tables of the temples, opened a rich Red Sea trade and advertised a queenship built on exchange rather than arms. Its carved reliefs, showing Punt’s queen Ati and the loading of the trees, turned a trading mission into a monument that still stands above modern Luxor.',
+    },
+    university: {
+      cause: 'The expedition met a cultic and economic need, since Egyptian ritual consumed frankincense and myrrh that Egypt could not grow. Hatshepsut, crowned king by her stepson Thutmose III’s seventh regnal year and ruling in her own right from about 1473 BC, preferred commercial prestige to military display. Her temple texts cast the voyage as the god Amun’s command and her envoy Nehsi’s collection of tribute, framing trade as piety and legitimising an unprecedented female kingship that needed divine endorsement.',
+      what: 'The mission is her most celebrated act of statecraft. One account places it in her ninth regnal year, printed as about 1471 BC; another fixes only her sole reign at 1473–1458 BC and prints no year for the sailing, hence the conventional c. 1470 BC. The cargoes, frankincense, processed myrrh, gold, ebony, skins, baboons and thirty-one rooted myrrh trees, survived transplantation on the terraces of her Deir el-Bahari temple, and the reliefs record the landing in documentary detail, including the unusually heavy Queen Ati of Punt.',
+      consequence: 'The voyage renewed Egyptian access to the Red Sea, stocked the temples of the gods, and became lasting propaganda carved across her mortuary temple. Its chronology stays imperfect: regnal-year dating and contested reign absolutes admit only a soft c. 1470 BC. The farther shore is the deeper problem, with the Horn of Africa, the Eritrean and Sudanese Red Sea coasts and southern Arabia all argued for, so the destination remains one of Egyptology’s most stubborn open questions and no single spot can be fixed with confidence.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hatshepsut', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Hatshepsut', publisher: 'Britannica' },
+  ],
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -866,6 +900,7 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   shamshiAdadMari,
   ahmoseHyksos,
   suppiluliumaKarkemish,
+  hatshepsutPuntExpedition,
 ];
 
 export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
