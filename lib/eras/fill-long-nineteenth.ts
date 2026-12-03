@@ -2293,3 +2293,53 @@ export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
   { lineId: 'leipzig_1813_place', eventId: 'leipzig_1813', at: 0 },
   { lineId: 'ulundi_1879_place', eventId: 'ulundi_1879', at: 0 },
 ];
+
+export const tsushima1905: EraEvent = {
+  id: 'tsushima_1905',
+  date: '1905-05-27',
+  precision: 'day',
+  title: 'The Battle of Tsushima',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Japan', 'Russia'],
+  figures: [],
+  note: 'Both families date the fight to 27 and 28 May 1905 and both name the water it was fought in as the Tsushima Strait, so the marker sits in the strait and the line spans the two days. The parts that carry the story are not evenly printed: the Japanese maneuver of crossing the enemy’s T appears in the shorter biographical account, while the tally of losses, all eleven Russian battleships against 117 Japanese dead, and the wounding and capture of the Russian commander after his flagship burned, appear only in the longer account, so they are credited there and not doubled. The long voyage out of the Baltic to reach the strait is likewise given its length in one account only. No march is drawn: two days of sea fighting inside one named strait, and neither family orders a route across it.',
+  mapNote: 'At sea in the Tsushima Strait, the water joining the Sea of Japan to the East China Sea. The strait itself is the place named by both accounts; no harbour, port or island town was fought over.',
+  levels: {
+    primary: {
+      cause: 'Japan had taken Port Arthur in January 1905, so the tsar sent his Baltic squadron on an enormous voyage to reach Vladivostok and rescue the army stuck in Manchuria. Japan had to destroy it on the way through.',
+      what: 'On 27 and 28 May 1905 Admiral Tōgō turned his line across the oncoming Russian column in the strait off Tsushima, then sent torpedo boats in after dark. Every Russian battleship was lost.',
+      consequence: 'With almost no heavy ships left, St Petersburg could no longer refuse peace, and a treaty followed that autumn. Japan stood revealed as a fearsome modern navy.',
+    },
+    secondary: {
+      cause: 'The surrender of Port Arthur in January 1905 ended any hope of holding the Far East from a Pacific base. Instead of making peace, Nicholas II staked his prestige on a rescue fleet sent from the Baltic under Admiral Zinovy Rozhestvensky. His sailors steamed some 18,000 nautical miles over seven months, coaling in foreign harbours, hoping to reach Vladivostok, seize command of the Far Eastern seas and lift the pressure on the Russian ground army.',
+      what: 'Tōgō caught the exhausted squadron in the Tsushima Strait on 27 May. The Russian flagship was knocked out early and Rozhestvensky was wounded and unconscious, so no one commanded the column. Japanese gunnery concentrated on the leading battleships and sank four before sunset; destroyer and torpedo-boat attacks continued through the darkness. Admiral Nikolai Nebogatov gave up what remained the next morning, and the wounded admiral was taken off his burning flagship only to become a prisoner.',
+      consequence: 'Russian losses ran to roughly five thousand dead and six thousand captured, with just a few small vessels reaching Vladivostok; Japan paid 117 dead and lost no heavy ship. Delegates met at Portsmouth in September 1905. Japan climbed to the sixth naval power in the world, while the Romanov dynasty suffered a blow to its prestige from so public a defeat by an Asian state.',
+    },
+    university: {
+      cause: 'The war grew out of colliding imperial claims over Korea and southern Manchuria, and through 1904 the Japanese tightened a siege ring around the naval base at Port Arthur, whose surrender came in January 1905. Rather than negotiate, the imperial court dispatched the Second Pacific Squadron from the Baltic, a political gamble entrusted to Admiral Zinovy Rozhestvensky. The force steamed roughly 18,000 nautical miles in seven months, coaling at colonial anchorages, and at the Dogger Bank it fired on British trawlers after false alarms about Japanese torpedo boats. It arrived with older, slower hulls than its opponent brought to the meeting. Its object was to make Vladivostok, join the ships based there, contest Japanese sea control and relieve the hard-pressed Russian armies ashore.',
+      what: 'Contact came on the morning of 27 May 1905 in the strait between Korea and Japan. Rozhestvensky’s flagship was disabled early in the action and the admiral was wounded and unconscious, leaving a fleet that could neither concentrate its fire nor turn in company. Tōgō crossed ahead of the Russian line so that his whole broadside could bear on the head of the column, and four battleships had sunk by nightfall. Torpedo craft attacked repeatedly in the darkness, and Admiral Nikolai Nebogatov, inheriting a scattered remnant, surrendered on 28 May. Eleven battleships were lost, seven going to the bottom and four into Japanese hands; a cruiser and a couple of destroyers alone got to Vladivostok. Wireless telegraphy had let Tōgō place his scouting screens in time, and the score became the reference case for naval staffs.',
+      consequence: 'Tsushima removed the naval argument for prolonging the war. With almost every heavy ship of the Baltic gone, thousands dead and thousands more in captivity, St Petersburg agreed to the Treaty of Portsmouth in September 1905. Contemporaries ranked the day with Trafalgar, and it was the first modern defeat of a European power by an Asian nation: future leaders from Atatürk to Sun Yat-sen celebrated it. Imperial Russia’s prestige was badly damaged; Barbara Tuchman later argued that the shaken European balance of power emboldened the Central Powers in 1914. Japan, meanwhile, drew the wrong lesson, convinced by so lopsided a triumph that no navy could resist it.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Tsushima', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Togo-Heihachiro', publisher: 'Britannica' },
+  ],
+};
+
+export const tsushima1905Place: EraLine = {
+  id: 'tsushima_1905_place',
+  name: 'Tsushima Strait',
+  from: '1905-05-27',
+  to: '1905-05-28',
+  domain: 'sea',
+  mover: 'Japan',
+  summary: 'On 27 and 28 May 1905 the Japanese fleet destroyed the Russian Baltic Fleet in the Tsushima Strait, the water between Tsushima Island and the Korean mainland.',
+  waypoints: [{ name: 'Tsushima Strait', lat: 34.0953726, lng: 129.8714728 }],
+  sources: tsushima1905.sources,
+};
+
+export const tsushima1905Links: EraLink[] = [
+  { lineId: 'tsushima_1905_place', eventId: 'tsushima_1905', at: 0 },
+];
