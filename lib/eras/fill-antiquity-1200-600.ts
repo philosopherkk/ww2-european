@@ -796,6 +796,40 @@ export const halys585: EraEvent = {
   ],
 };
 
+export const elamKassite1158: EraEvent = {
+  id: 'elam_kassite_1158',
+  date: '-1158',
+  precision: 'year',
+  title: 'Elam ends the Kassite kingdom',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Elam', 'Babylon'],
+  figures: [],
+  note: 'The chronology is not settled. Wikipedia gives the reign as about 1184 to 1155 BC on the middle chronology and dates the invasion of Kassite Babylonia to 1158 BC, while Britannica dates the destruction of the Kassite dynasty to about 1155 BC. Both accounts agree the campaign was led by Shutruk-Nahhunte and that the Kassite line ended in it.',
+  mapNote: 'The raid fell on the cities of the Babylonian plain, Babylon, Sippar and Eshnunna, carried out from the Elamite highland capital at Susa, whose later burning by Assyria is shown on this map.',
+  levels: {
+    primary: {
+      cause: 'A king of Elam, whose capital was Susa, went to war with the Kassite kings of Babylonia. His wife came from the Kassite royal family, and a change of king in Babylon gave him a reason to march.',
+      what: 'The Elamite army invaded Babylonia in 1158 BC. It took the great cities of the plain, and the soldiers carried off statues and old royal steles back to Elam as offerings to their god.',
+      consequence: 'The Kassite dynasty fell, and Elam held a short empire over Mesopotamia. Babylonian kings recovered the land within about forty years and wrote the Elamite empire out.',
+    },
+    secondary: {
+      cause: 'Shutruk-Nahhunte founded the Shutrukid dynasty of Elam and turned against Kassite Babylonia, whose throne had passed from Meli-Shipak II to Zababa-shuma-iddin. The Elamite royal house had married into the Kassites for decades, so the change of dynasty in Babylon gave a claim of kinship to press.',
+      what: 'Wikipedia dates the invasion of Kassite Babylonia to 1158 BC and says the army carried off monuments from cities including Babylon, Sippar and Eshnunna, among them the victory stele of Naram-Sin, on which the king added his own Elamite inscription. Britannica, in its account of Elam, says the Elamite kings took many ancient monuments and destroyed the Kassite dynasty about 1155 BC.',
+      consequence: 'Elam installed its own rule in Babylonia for a generation, the only time an Elamite king sat over the southern plain. Nebuchadnezzar I of Babylon reversed the conquest within about forty years, and later Babylonian poets lamented the fall of the Kassites as a catastrophe.',
+    },
+    university: {
+      cause: 'The Elamite invasion is the hinge between two weak centuries, and the chronology is built from king lists, economic tablets and a royal genealogy rather than annals. Kassite Babylonia had been exhausted by Assyrian pressure and internal disputes; the Elamite throne under the Shutrukids was newly aggressive, and its kings styled themselves rulers of Anshan and Susa, with the highland grain and manpower behind them.',
+      what: 'Shutruk-Nahhunte invaded in 1158 BC by the middle chronology and defeated the Kassites. The plunder is unusually well documented, because his Elamite dedication on the victory stele of Naram-Sin names the campaign, and Babylonian and Elamite sources preserve the same practice of carrying off divine and royal images. Britannica dates the final destruction of the Kassite dynasty to about 1155 BC. The stele of the law of Hammurabi is named among the same loot, so the campaign is documented by the objects it moved as much as by the battles it won.',
+      consequence: 'The Elamite empire of Mesopotamia lasted only a few decades, since Nebuchadnezzar I of Babylon recovered the south around 1120 BC and, by Babylonian claim, brought back the cult statue of Marduk. What the raid changed was ideology more than borders, because the removal of gods, steles and royal monuments became a standard claim of legitimacy in later Babylonian and Assyrian writing, and the Elamite kings had shown exactly how such a claim was made.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Shutruk-Nahhunte', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Shutruk-Nahhunte', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   qarqar853,
   samaria720,
@@ -809,6 +843,7 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   nineveh612,
   carchemish605,
   jerusalem587,
+  elamKassite1158,
 ];
 
 export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [

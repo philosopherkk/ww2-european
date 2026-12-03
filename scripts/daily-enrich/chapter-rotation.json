@@ -1,9 +1,9 @@
 {
-  "nextIndex": 2,
+  "nextIndex": 3,
   "lastRunDate": "2026-12-03",
-  "lastChapterId": "bronze-kingdoms",
-  "lastStatus": "skip",
+  "lastChapterId": "iron-empires",
+  "lastStatus": "ok",
   "roundsPerDay": 7,
-  "roundsToday": 223,
-  "updatedAt": "2026-12-03T14:48:38.088Z"
+  "roundsToday": 224,
+  "updatedAt": "2026-12-03T14:49:26.274Z"
 }
