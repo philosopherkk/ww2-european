@@ -744,6 +744,43 @@ const susa647Place: EraLine = {
   sources: susa647.sources,
 };
 
+export const halys585: EraEvent = {
+  id: 'halys_585',
+  date: '-585',
+  precision: 'year',
+  title: 'An eclipse stops the Median-Lydian battle',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Media', 'Lydia'],
+  figures: [],
+  note: 'The eclipse date is the longer account’s own reasoning, and it prints the day as 28 May 585 BC; the shorter account gives only the year, which is also the death year of the Median king. The length of the war is stated differently: the longer account has the battle in the sixth year after five years of fighting, the shorter prints five years, 590 to 585 BC. Thales, the marriage, the named bride and groom, and the later retellings are all one-sided. No place is printed by either account for the battle itself, so nothing is pinned.',
+  mapNote: 'Neither account gives a place for this fight: the longer one prints the historian declining to name the battlefield, and the identifications offered elsewhere are not in either text used here. The Halys is a boundary, not a site, so no point is pinned and no line is drawn.',
+  levels: {
+    primary: {
+      cause: 'Media under its king Cyaxares and Lydia under Alyattes had been fighting in Anatolia for years with no advantage to either side, and a battle in the sixth year of the war was still undecided.',
+      what: 'As that battle grew warm, daylight suddenly changed into night and both armies stopped fighting at once. The longer account identifies the darkness with the total solar eclipse of 28 May 585 BC, and says each side then wanted peace.',
+      consequence: 'Peace was sealed by a marriage, Alyattes’ daughter given to Cyaxares’ son, and the Halys River was declared the boundary of the two kingdoms. The Median king died in the same year the war ended.',
+    },
+    secondary: {
+      cause: 'Herodotus’ story is preserved at length on one side. Alyattes refused to hand over suppliants, war broke out, and five years passed with victories for both peoples, including a night engagement. In the sixth year another battle was fought, and this is where the daylight failed. The shorter account gives the same war a span of five years, 590 to 585 BC, ending when both countries accepted the Halys as their boundary.',
+      what: 'The darkness was taken as an omen, and the longer account reports that the loss of daylight had been foretold by Thales of Miletus, who fixed the very year in which it happened; if that is right, it is the earliest eclipse recorded as known in advance. The same account then argues the identification is the total solar eclipse of 28 May 585 BC, the only one matching the place, era and conditions of visibility needed to explain the event, while noting that scholars doubt the prediction and some prefer other dates.',
+      consequence: 'The peace was arranged by marriage and by a frontier: Alyattes’ daughter Aryenis was given to Cyaxares’ son Astyages, and the Halys, the present-day Kızılırmak, became the boundary of the two kingdoms. The shorter account prints the same boundary and the same closing year, since its Median king died in 585 BC. The longer account adds that Cicero and Pliny later repeated the prediction, so the fight survived in writing as a story about an eclipse rather than about territory.',
+    },
+    university: {
+      cause: 'The evidential base of this episode is unusual, because the date rests on an astronomical argument rather than on a document. Herodotus names no place for the battle and, as the longer account notes, no exact date or season either, only the year, and the year he gives is attached to a prediction attributed to Thales that modern scholars doubt. The identification of 28 May 585 BC is reached by asking which total eclipse fits the presumed place, era and visibility; the result is therefore a calculation constrained by an assumption, and a reader should notice that the year both accounts print depends in part on the assumption holding.',
+      what: 'Two asymmetries should be visible. First, the battle is a siteless event: the longer account prints Herodotus declining to name the place, and the alternative identifications that circulate in the literature belong to other traditions, not to either account used here, so the map carries nothing for it. Second, the shorter account is a political biography of the Median king, built on Median expansion, army reform, the fall of Ashur in 614 and of Nineveh in 612, and the settlement of Assyria after 609, and it compresses the Anatolian war into one sentence about the Halys. The eclipse, the prediction and the marriage therefore appear on only one side, and the agreement between the two is narrow and exact.',
+      consequence: 'This episode is used in two literatures for different reasons. Historians of Greek science use it to test whether a sixth-century Ionian could have predicted an eclipse, a claim carried by authors writing centuries later, and the debate over dates and interpretation continues. Historians of Anatolia and the Median kingdom use it as frontier evidence: the Halys boundary and the dynastic marriage explain how the two kingdoms faced each other down to the generation that met Cyrus. Because the eclipse supplies a fixed point in a chronology otherwise built from king lists and eponyms, a battle whose place is unknown still earns a place in the sequence.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Halys', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cyaxares',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   qarqar853,
   samaria720,
@@ -752,6 +789,7 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   memphis671,
   thebes663,
   susa647,
+  halys585,
   ashur614,
   nineveh612,
   carchemish605,
