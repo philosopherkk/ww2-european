@@ -534,6 +534,74 @@ export const zedekiah: EraFigure = {
   ],
 };
 
+export const memphis671: EraEvent = {
+  id: 'memphis_671',
+  date: '-671',
+  precision: 'year',
+  title: 'Esarhaddon takes Memphis',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant', 'asia'],
+  countries: ['Assyria', 'Egypt'],
+  figures: [],
+  note: 'The year, the town, and the fleeing king stand in both accounts with no disagreement to note. The first, failed attempt of 673 BC is printed on both sides as the prelude; Taharqa’s return and the later sack of Thebes belong to the years after this stroke.',
+  mapNote: 'Memphis, the Egyptian capital, seized and plundered by the Assyrian army in 671 BC after two battles won on the march.',
+  levels: {
+    primary: {
+      cause: 'Taharqa of Egypt had beaten back a first attempt by Esarhaddon, but the Assyrian king came again.',
+      what: 'In 671 BC Esarhaddon won two battles, seized and plundered Memphis, the Egyptian capital, and drove Taharqa south out of the country.',
+      consequence: 'For the first time a ruler from Mesopotamia wrote king of Egypt among his titles.',
+    },
+    secondary: {
+      cause: 'The two kings had met before: Taharqa of Egypt defeated Esarhaddon’s planned invasion in 673 BC, and the road into Egypt had cost the Assyrians dear. Two years later Esarhaddon tried the march again, this time with better fortune. Both accounts begin at that failed first attempt, which makes the success of 671 the second stroke, not the first.',
+      what: 'Esarhaddon is most famous for his conquest of Egypt in 671 BC. The army defeated the Egyptians in two additional battles and successfully seized and plundered the Egyptian capital of Memphis, while the parallel telling says he had little success until 671, when he seized Memphis and defeated the Egyptian king Taharqa, who fled south, leaving the entire country to him. The year, the town, and the fleeing king stand in both tellings, with no disagreement to note.',
+      consequence: 'The flight left all Egypt open. For the first time a Mesopotamian ruler included “king of Egypt” among his royal titles, a claim carved into inscriptions as well as printed in modern accounts. Taharqa’s successors and the Assyrian garrisons that later fell out with them belong to the years after this stroke.',
+    },
+    university: {
+      cause: 'Esarhaddon’s first descent on Egypt, planned for 673 BC, ended in rebuff at Taharqa’s hands, an opening both accounts allow. The second attempt, in 671 BC, rested on a changed march and field results: two pitched battles won on the way, and the delta road forced. The essays frame the motive differently, one as fame earned by conquest, the other as a stubborn second effort after little success, yet the train of events is common to both.',
+      what: 'Shared action: the fall of Memphis. One account states plainly the capture and plunder of the Egyptian capital by an Assyrian army that had earlier beaten the Egyptians twice in battle; the other narrates the year as the turn from little success to the seizure of Memphis and the defeat of Taharqa, whose southward flight surrendered the whole land. The regnal year and the town match exactly between the two, with no variant chronology attached to either sentence in their texts.',
+      consequence: 'The title was the novel part: for the first time a Mesopotamian ruler included “king of Egypt” among his royal titles, binding the Nile valley to the crown of Assur on stone for a generation. The next age reversed the picture, with Taharqa’s line returning and Assyria answering again, and the sack of Thebes in 663 BC belongs to that later reckoning, not to this year.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Esarhaddon', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Esarhaddon', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const susa647: EraEvent = {
+  id: 'susa_647',
+  date: '-647',
+  precision: 'year',
+  title: 'Ashurbanipal burns Susa',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Assyria', 'Elam'],
+  figures: ['ashurbanipal'],
+  note: 'Both prose accounts date the leveling of the city to 647 BC; a chronology chart beside one essay prints c. 646 BCE, a year adrift, so the variant is noted rather than harmonized. A further Britannica life of the king gives 639 for the war, a chronology kept out of this pair entirely.',
+  mapNote: 'Susa, the great Elamite city at modern Shush, leveled by Ashurbanipal in 647 BC; its people had joined the war against Assyria.',
+  levels: {
+    primary: {
+      cause: 'Elam and Assyria had been at war for generations, and the king of Assyria now saw his chance to finish the feud.',
+      what: 'In 647 BC Ashurbanipal drove his army into Elam and leveled Susa, the great Elamite city, in a war its people joined.',
+      consequence: 'He left behind a tablet boasting of his triumph over the Elamites, and the ruin was carved into his palace walls.',
+    },
+    secondary: {
+      cause: 'Elam stood on Assyria’s eastern flank, and its quarrels with Assyrian kings ran back through many reigns. When a fresh opening came, Ashurbanipal saw an opportunity to finally defeat his old enemy and drove his army again into Elam. The people of Susa, the great city of that land, apparently took up the war on the losing side.',
+      what: 'In 647 BC the Assyrian king leveled the city, in a war its people joined against him, and the violence of that campaign was later carved into palace relief to boast of it. He left behind a tablet which recorded his triumph over the Elamites, set up to be read centuries later. One site’s chronology chart prints the burning as c. 646 BCE, a year adrift of the two accounts, so the year stands only as 647 with that wobble in view.',
+      consequence: 'The blow did more than burn one city; it broke Elam as a power able to menace Assyria’s eastern road. A chronology page still lists the destruction of the Elamite city of Susa by Ashurbanipal in its timeline of the empire’s height. His campaigns down the Nile at Thebes belong to other years and other pages, and are not folded in here.',
+    },
+    university: {
+      cause: 'Assyrian-Elamite hostility was old, recurrent, and personal to the court at Nineveh. An encyclopedia life tells how the king judged the moment ripe to settle the matter outright and led his troops back into Elam, while an article on the engagement itself reports that the population of Susa sided actively with the resisting Elamites, drawing the city into the reckoning. Neither text depends on the other, and each keeps to its own record of provocation.',
+      what: 'The act both sources share is the fall and burning of Susa under Ashurbanipal of the Neo-Assyrian Empire, dated by both prose accounts to 647 BC. A reference timeline beside one essay prints c. 646 BCE instead; since that is one sidebar against two bodies of text, the year is kept as 647 BC and the variant noted rather than harmonized. A sculpted panel from his palace celebrates the same campaign in triumphal terms, and the king himself set up a tablet to record the triumph over the Elamites.',
+      consequence: 'Susa never again challenged Assyria, and the campaign stands as the signal act of the reign: the destruction of the Elamite city is what later summaries of the empire’s height print among its great deeds, a ruin remembered in brick and tablet. What came after, the sack of Egyptian Thebes and the quarrels of Ashurbanipal’s sons, lies beyond the war with Elam and beyond these sentences.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sack_of_Susa', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Ashurbanipal/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
 const jerusalem701Place: EraLine = {
   id: 'jerusalem_701_place',
   name: 'Jerusalem',
@@ -652,12 +720,38 @@ const ashur614Place: EraLine = {
   sources: ashur614.sources,
 };
 
+const memphis671Place: EraLine = {
+  id: 'memphis_671_place',
+  name: 'Memphis',
+  from: '-671',
+  to: '-671',
+  domain: 'land',
+  mover: 'Assyria',
+  summary: 'Esarhaddon seized and plundered Memphis in 671 BC, and Taharqa fled south, leaving Egypt open.',
+  waypoints: [{ name: 'Memphis', lat: 29.8544582, lng: 31.2615188 }],
+  sources: memphis671.sources,
+};
+
+const susa647Place: EraLine = {
+  id: 'susa_647_place',
+  name: 'Susa',
+  from: '-647',
+  to: '-647',
+  domain: 'land',
+  mover: 'Assyria',
+  summary: 'Ashurbanipal drove his army into Elam in 647 BC and leveled Susa, recording the triumph on tablet and wall.',
+  waypoints: [{ name: 'Susa', lat: 32.2003687, lng: 48.2489839 }],
+  sources: susa647.sources,
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   qarqar853,
   samaria720,
   jerusalem701,
   lachish701,
+  memphis671,
   thebes663,
+  susa647,
   ashur614,
   nineveh612,
   carchemish605,
@@ -682,7 +776,9 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   jerusalem701Place,
   lachish701Place,
   lachishJerusalem701,
+  memphis671Place,
   thebes663Place,
+  susa647Place,
   ashur614Place,
   nineveh612Place,
   ashurNineveh612,
@@ -700,4 +796,6 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'ashur_nineveh_612', eventId: 'ashur_614', at: 0 },
   { lineId: 'ashur_nineveh_612', eventId: 'nineveh_612', at: 1 },
   { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
+  { lineId: 'memphis_671_place', eventId: 'memphis_671', at: 0 },
+  { lineId: 'susa_647_place', eventId: 'susa_647', at: 0 },
 ];
