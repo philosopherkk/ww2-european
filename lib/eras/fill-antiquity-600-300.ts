@@ -734,6 +734,55 @@ const syracuse415Place: EraLine = {
   sources: syracuse415.sources,
 };
 
+export const amphipolis422: EraEvent = {
+  id: 'amphipolis_422',
+  date: '-422',
+  precision: 'year',
+  title: 'Brasidas and Cleon fall at Amphipolis',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens', 'Sparta'],
+  figures: [],
+  note: 'Both accounts give the same skeleton: Brasidas won over Acanthus and took Amphipolis in 424 BC, and in 422 he routed the Athenians outside the walls under Cleon, both commanders dying in the fighting, with the Peace of Nicias following in March 421. Neither can settle how the town actually passed over, persuasion inside the walls or an assault in a snowstorm at dawn, and the ancient reports differ on who killed Cleon, a peltast or men under Clearidas. The field is pinned at the archaeological site near the modern town of the same name; one account prints 40.823681, 23.84705 for the engagement, a few hundred metres off that row, and the difference is left standing rather than averaged.',
+  mapNote: 'Amphipolis on the lower Strymon, where the road from northern Greece to the Hellespont crossed the river below the timber and silver country of Mount Pangaeum.',
+  levels: {
+    primary: {
+      cause: 'Athens depended on the town of Amphipolis for ship timber and silver, and for the road north. Sparta wanted that road back, so it sent the general Brasidas with an army.',
+      what: 'Brasidas took Amphipolis first, and the Athenians later sent Cleon to get it back. In the fighting outside the walls both commanders were killed, and the Spartan side won.',
+      consequence: 'With their two boldest war leaders dead, both cities wanted peace. A year later they signed the Peace of Nicias, and Athens still did not get Amphipolis back.',
+    },
+    secondary: {
+      cause: 'Athens drew ship timber and silver from Mount Pangaeum near Amphipolis, and the road from northern Greece to the Hellespont passed through it, so losing the town was a serious blow. In 424 BC the Spartan Brasidas marched a mixed force of helots and mercenaries north through Thessaly, won over Acanthus by persuasion, and took Amphipolis in winter before the Athenian commander Thucydides could arrive with his ships.',
+      what: 'The truce of 423 BC collapsed, and in 422 BC Athens sent Cleon to Thrace. He recovered Torone, held Eion, and faced Brasidas, who refused a pitched battle until Cleon began a clumsy retreat. Brasidas charged from the city, routed the Athenians, and both commanders died in the struggle, one on the field, the other in the rout.',
+      consequence: 'The double death silenced the loudest voices for war on either side: Cleon at Athens and Brasidas, Sparta’s most gifted commander of the Archidamian War. Athens, already shaken at Delium, and Sparta, eager to recover its prisoners, agreed to the Peace of Nicias in March 421 BC, yet Amphipolis stayed out of Athenian hands, because a Spartan clause blocked its return.',
+    },
+    university: {
+      cause: 'The Athenian stake in Amphipolis rests on a historian with a case to answer and on later summaries: one modern account stresses the forests, the mines and the bridge of the Strymon, Encyclopaedia Britannica the road to the Hellespont and the metal of Pangaeum, while the Athenian foundation of 437 BC explains why surrender stung so badly. Brasidas’ northern march, assigned by Thucydides to the campaigning season of 424 BC, is agreed, but how the town actually passed over, whether persuasion, sympathy inside the walls or a snowstorm assault at dawn, cannot be settled from what survives.',
+      what: 'The renewed war brought Cleon to Thrace in 422 BC with ships and hoplites, and the sequence Torone, Eion, Cerdylion and the crossing of the Strymon is common ground, although briefer accounts compress it into a single effort of recovery. Outnumbered, Brasidas waited for a badly ordered withdrawal before charging with a picked hundred and fifty hoplites. Every account agrees on the outcome and on the deaths of both commanders, yet they differ on who killed Cleon, a peltast or men under Clearidas, and the ancient tally of six hundred lost against seven is plainly rhetorical.',
+      consequence: 'Losing the two most aggressive principals at once made negotiation possible, and the Peace of Nicias of March 421 BC followed, but neither the treaty nor its execution restored the town: a clause obtained by Clearidas voided the transfer, so Amphipolis kept the heroic honours it had voted its Spartan adoptive founder. How far the disaster, and the exile of Thucydides that followed it, redirected Athenian strategy stays contested, since the empire’s later revolts owed at least as much to the catastrophe in Sicily.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Amphipolis', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Brasidas', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Brasidas', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/20230615000000/https://www.britannica.com/place/Amphipolis', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const brasidasAcanthusAmphipolis: EraLine = {
+  id: 'brasidas_acanthus_amphipolis_424',
+  name: 'Brasidas from Acanthus to Amphipolis',
+  from: '-424',
+  to: '-422',
+  domain: 'land',
+  mover: 'Sparta',
+  summary:
+    'In the winter of 424 BC Brasidas won over Acanthus on the Chalcidice and fell on Amphipolis, the main objective, which the Athenian commander Thucydides reached too late; in 422 the same city saw the battle in which Brasidas and Cleon both died.',
+  waypoints: [{ name: 'Acanthus', lat: 40.3947325, lng: 23.8852268 }, { name: 'Amphipolis', lat: 40.8203297, lng: 23.8474614 }],
+  sources: amphipolis422.sources,
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   mycale479,
   leuctra371,
@@ -748,6 +797,7 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   gaugamela331,
   chaeronea338,
   syracuse415,
+  amphipolis422,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -859,6 +909,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   gaugamela331Place,
   chaeronea338Place,
   syracuse415Place,
+  brasidasAcanthusAmphipolis,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -876,4 +927,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 1 },
   { lineId: 'aegospotami_405_place', eventId: 'aegospotami_405', at: 0 },
   { lineId: 'syracuse_415_place', eventId: 'syracuse_415', at: 0 },
+  { lineId: 'brasidas_acanthus_amphipolis_424', eventId: 'amphipolis_422', at: 1 },
 ];
