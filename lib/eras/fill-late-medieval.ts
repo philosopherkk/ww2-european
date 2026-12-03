@@ -1179,13 +1179,16 @@ export const bannockburnPlace: EraLine = {
 
 export const castillon1453Place: EraLine = {
   id: "castillon_1453_place",
-  name: "Castillon",
-  from: "1453-07-17",
+  name: "English relief march from Bordeaux to Castillon",
+  from: "1453-07-16",
   to: "1453-07-17",
   domain: "land",
-  mover: "France",
-  summary: "On 17 July 1453 a French army defeated John Talbot’s Anglo-Gascon force at Castillon, on the Dordogne.",
+  mover: "England",
+  summary:
+    "On 16 July 1453 John Talbot marched his Anglo-Gascon army out of Bordeaux through Libourne to raise the French siege of Castillon, and was defeated there the next day.",
   waypoints: [
+    { name: "Bordeaux", lat: 44.841225, lng: -0.5800364 },
+    { name: "Libourne", lat: 44.9133742, lng: -0.2427217 },
     { name: "Castillon-la-Bataille", lat: 44.8533324, lng: -0.0450873 },
   ],
   sources: [
@@ -1238,7 +1241,7 @@ export const LATE_MEDIEVAL_OPENING_BATTLE_LINKS: EraLink[] = [
 ];
 
 export const castillon1453Links: EraLink[] = [
-  { lineId: 'castillon_1453_place', eventId: 'castillon_1453', at: 0 },
+  { lineId: 'castillon_1453_place', eventId: 'castillon_1453', at: 2 },
 ];
 
 const round4Links: EraLink[] = [
