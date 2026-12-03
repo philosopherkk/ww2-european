@@ -1,9 +1,9 @@
 {
-  "nextIndex": 1,
+  "nextIndex": 2,
   "lastRunDate": "2026-12-03",
-  "lastChapterId": "first-cities",
-  "lastStatus": "ok",
+  "lastChapterId": "bronze-kingdoms",
+  "lastStatus": "skip",
   "roundsPerDay": 7,
-  "roundsToday": 222,
-  "updatedAt": "2026-12-03T14:46:59.727Z"
+  "roundsToday": 223,
+  "updatedAt": "2026-12-03T14:48:38.088Z"
 }
