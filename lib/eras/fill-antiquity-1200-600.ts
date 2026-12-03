@@ -928,6 +928,53 @@ const ecbatana550Place: EraLine = {
   sources: ecbatana550.sources,
 };
 
+export const megiddo609: EraEvent = {
+  id: 'megiddo_609',
+  date: '-609',
+  precision: 'year',
+  title: 'Necho II kills King Josiah at Megiddo',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Egypt', 'Judah'],
+  figures: [],
+  note: 'The year is shared, the month is not. Wikipedia dates the fight to 609 BC and gives June or July in its infobox; the other family gives Josiah’s death in 609 without a year in the sentence about the fight, and dates the Egyptian march itself to a Syrian campaign of 608 BC, so the card keeps the bare year and drops the month. The longer account also records a doubt about whether a pitched battle happened at all, and its other place names, Magdolos and Cadytis, come from Herodotus and appear in only that family, so nothing else is attached to the map. Both families agree on the two things that matter here: the Egyptians met Josiah’s force at Megiddo, and the king of Judah was killed there.',
+  mapNote: 'Megiddo, a town and small rise in the land of Judah, was the place where the Egyptian host of Necho II met the force of King Josiah in 609 BCE and the king was killed. No second town is named by both accounts as part of this fight.',
+  levels: {
+    primary: {
+      cause: 'In 609 BCE the Egyptian army of Pharaoh Necho II marched north through the land of Judah to join its Assyrian allies.',
+      what: 'King Josiah of Judah met that army at Megiddo. The Egyptians won the fight, and Josiah was killed there.',
+      consequence: 'Judah lost its king. Egypt took control of the land and soon set a new king on its throne.',
+    },
+    secondary: {
+      cause: 'The Assyrian empire was coming apart. Babylon had sacked Nineveh, and what was left of Assyria needed help. Necho II of Egypt meant to give it, and the road north ran across territory held by Judah. One telling says he led his army toward Carchemish to join his Assyrian allies against the rising Babylonian power. A second telling says he landed a force in the north to aid the hard-pressed Assyrian armies. Josiah, king of Judah, would not let that host pass.',
+      what: 'The two forces met at Megiddo. One telling says the Judahite troops battled the Egyptians there, that the king died, and that his kingdom then became a vassal state of Egypt. The other telling says Josiah challenged the pharaoh to battle and leans on the old report that Necho slew him at Megiddo when he saw him. One account prints the month as well as the year for the fight, the other prints only the year for the death. No strength figure and no count of the fallen appear in both, so neither is given here.',
+      consequence: 'Judah lost its king and its freedom to act on its own. One telling says the land fell under the control and influence of the twenty-sixth dynasty, and that on his way home the pharaoh captured and deposed the man who had just succeeded Josiah. The other says Necho replaced the chosen successor with his own nominee and imposed a payment on Judah. Both make this defeat the end of independent judgment at Jerusalem for a generation.',
+    },
+    university: {
+      cause: 'The clash belongs to the last years of Assyrian power in the Levant. A campaign narrative states that Necho II led his host to Carchemish in northern Syria in order to join the remnant of the Neo-Assyrian empire against the surging Neo-Babylonian one, that such a movement required passage through territory controlled by the Kingdom of Judah, and that the Judahite king refused that passage. A royal life frames the same advance more widely: after the death of Ashurbanipal Assyria fell into disorder, Egypt was weak as well, and Judah briefly enjoyed unusual independence. In that telling the pharaoh set out to keep Mesopotamia divided, landed a force on the territory of the northern kingdom of Israel, and found Josiah hoping to reunite Judah and Israel under Babylonian protection.',
+      what: 'The fighting itself is thinly attested. The campaign narrative records a battle at Megiddo, the death of the Judahite king, and the descent of his kingdom into vassalage, and its reconstruction of the field speaks of Judahites on high ground with bows, Egyptian chariot charges, archers aiming at the royal standard, and a rout once that standard withdrew. The royal life is briefer, says the king offered battle, and quotes the scriptural report of the killing at Megiddo rather than describing tactics. One page dates the engagement to June or July of 609 BC and calls the outcome an Egyptian victory; the other dates only the royal death, to 609. Casualty figures are absent from both, so none is repeated.',
+      consequence: 'The outcome reordered Judah. The campaign narrative says the land passed under the control and influence of Dynasty XXVI, and that returning from Syria and Mesopotamia the pharaoh captured and deposed Jehoahaz, the son who had just taken the throne, laid a heavy exaction in silver and gold on the population, and installed another son under a new name. The royal life records the same substitution of a nominee and the same tribute, then presses on: Assyria was soon eliminated, the Egyptians fell back, and that client ruler had to submit to Babylon. The length of Egyptian mastery is told differently, so it is not settled here. What stands in both is that Josiah’s reign ended at Megiddo and Judah passed into the Egyptian orbit.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Megiddo_(609_BC)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Josiah', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Necho-II', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const megiddo609Place: EraLine = {
+  id: 'megiddo_609_place',
+  name: 'Megiddo',
+  from: '-609',
+  to: '-609',
+  domain: 'land',
+  mover: 'Egypt',
+  summary: 'In 609 BC the Egyptian host of Necho II met and defeated the force of King Josiah of Judah at Megiddo, where the king was killed.',
+  waypoints: [{ name: 'Megiddo', lat: 32.5786915, lng: 35.1806937 }],
+  sources: megiddo609.sources,
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   qarqar853,
   samaria720,
@@ -944,6 +991,7 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   elamKassite1158,
   sardis546,
   ecbatana550,
+  megiddo609,
 ];
 
 export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [
@@ -991,6 +1039,7 @@ const carchemish605Place: EraLine = {
 };
 
 export const ANTIQUITY_1200_600_LINES: EraLine[] = [
+  megiddo609Place,
   carchemish605Place,
   qarqar853Place,
   jerusalem701Place,
@@ -1009,6 +1058,7 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
+  { lineId: 'megiddo_609_place', eventId: 'megiddo_609', at: 0 },
   { lineId: 'jerusalem_701_place', eventId: 'jerusalem_701', at: 0 },
   { lineId: 'lachish_701_place', eventId: 'lachish_701', at: 0 },
   { lineId: 'lachish_jerusalem_701', eventId: 'lachish_701', at: 0 },
