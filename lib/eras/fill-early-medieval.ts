@@ -1204,12 +1204,6 @@ export const battleOfRoncevauxPass778: EraEvent = {
   },
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
 };
@@ -1243,12 +1237,6 @@ export const battleOfSpercheios997: EraEvent = {
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
