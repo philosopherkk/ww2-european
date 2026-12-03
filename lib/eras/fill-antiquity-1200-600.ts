@@ -10,7 +10,7 @@ export const qarqar853: EraEvent = {
   countries: ['Assyria', 'Hamath', 'Damascus', 'Israel'],
   figures: ['shalmaneser_iii', 'ahab_israel', 'hadadezer'],
   note: 'Both accounts date the battle to 853 BCE. One writes Shalmaneser and also notes that a different copy of the eponym list would put the day in 854 BCE, so that rival year is not used. The other writes Šalmaneser and dates the march to the spring of 853. One calls the king of Damascus Hadadezer, the other Hadad-Ezer. Both give Ahab of Israel 2,000 chariots and 10,000 men.',
-  mapNote: 'Qarqar was a town on the Orontes plain, where Shalmaneser III met the western kings in 853 BCE.',
+  mapNote: 'Both accounts give the same ordered march: Shalmaneser III left Nineveh, reached Aleppo on the way, and fought at Qarqar on the plain of the Orontes, so the card sits at Qarqar.',
   levels: {
     primary: {
       cause: 'Shalmaneser III, king of Assyria, marched to the Orontes in 853 BCE. Kings from Hamath, Damascus, and Israel had joined against him.',
@@ -812,14 +812,18 @@ export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [
 
 const qarqar853Place: EraLine = {
   id: 'qarqar_853_place',
-  name: 'Qarqar',
+  name: 'Shalmaneser III from Nineveh to Qarqar',
   from: '-853',
   to: '-853',
   domain: 'land',
   mover: 'Assyria',
   summary:
-    'Shalmaneser III met the league of twelve kings at Qarqar, a town on the plain of the Orontes; the mound of Tell Qarqur marks the site.',
-  waypoints: [{ name: 'Qarqar', lat: 35.742082, lng: 36.3308454 }],
+    'Both accounts have Shalmaneser III leave Nineveh, receive the submission of Aleppo on the march, and meet the league of twelve kings at Qarqar, a town on the plain of the Orontes; the mound of Tell Qarqur marks the site.',
+  waypoints: [
+    { name: 'Nineveh', lat: 36.3415843, lng: 43.1291386 },
+    { name: 'Aleppo', lat: 36.19924, lng: 37.1637253 },
+    { name: 'Qarqar', lat: 35.742082, lng: 36.3308454 },
+  ],
   sources: qarqar853.sources,
 };
 
@@ -864,6 +868,6 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
   { lineId: 'memphis_671_place', eventId: 'memphis_671', at: 0 },
   { lineId: 'susa_647_place', eventId: 'susa_647', at: 0 },
-  { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 0 },
+  { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 2 },
   { lineId: 'carchemish_605_place', eventId: 'carchemish_605', at: 0 },
 ];
