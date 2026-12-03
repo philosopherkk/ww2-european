@@ -513,6 +513,24 @@ const persianGate330Place: EraLine = {
   sources: persianGate330.sources,
 };
 
+const susaPersepolis330: EraLine = {
+  id: 'susa_persepolis_330',
+  name: 'Susa to Persepolis',
+  from: '-331',
+  to: '-330',
+  domain: 'land',
+  mover: 'Macedon',
+  summary:
+    'Alexander left Susa on the royal road east to Persepolis, and the Persian army tried to stop him at the pass guarding the capital in 330 BCE.',
+  waypoints: [
+    { name: 'Susa', lat: 32.2003687, lng: 48.2489839 },
+    { name: 'Persian Gate', lat: 30.70833, lng: 51.59861 },
+    { name: 'Persepolis', lat: 29.9351669, lng: 52.8904041 },
+  ],
+  sources: persianGate330.sources,
+};
+
+
 const salamis306Place: EraLine = {
   id: 'salamis_306_place',
   name: 'Salamis (Cyprus)',
@@ -547,6 +565,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   tyre332Place,
   gaza332March,
   persianGate330Place,
+  susaPersepolis330,
   salamis306Place,
   hydaspes326Place,
   alexanderDeath323Place,
@@ -564,5 +583,6 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'tyre_332_place', eventId: 'tyre_332', at: 0 },
   { lineId: 'gaza_332_march', eventId: 'gaza_332', at: 1 },
   { lineId: 'persian_gate_330_place', eventId: 'persian_gate_330', at: 0 },
+  { lineId: 'susa_persepolis_330', eventId: 'persian_gate_330', at: 1 },
   { lineId: 'salamis_306_place', eventId: 'salamis_306', at: 0 },
 ];
