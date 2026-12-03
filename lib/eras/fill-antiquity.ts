@@ -1563,7 +1563,7 @@ const chrysopolis324Place: EraLine = {
   domain: 'land',
   mover: 'Roman Empire',
   summary:
-    "Constantine's campaign of 324 beat Licinius twice: first near Adrianople, and then on 18 September at Chrysopolis, the town now called Üsküdar.",
+    "Constantine’s campaign of 324 beat Licinius twice: first near Adrianople, and then on 18 September at Chrysopolis, the town now called Üsküdar.",
   waypoints: [
     { name: 'Adrianople', lat: 41.6759327, lng: 26.5587225 },
     { name: 'Üsküdar', lat: 41.0265498, lng: 29.0151321 },
