@@ -246,15 +246,63 @@ export const cynoscephalae197: EraEvent = {
   ],
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [trasimene217, trebia218, cynoscephalae197, zama202, philippi42];
+export const metaurus207: EraEvent = {
+  id: 'metaurus_207',
+  date: '-207',
+  precision: 'year',
+  title: 'Battle of the Metaurus',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Rome', 'Carthage'],
+  figures: [],
+  note: 'Both accounts date the fight to 207 BC; one prints 24 June and the other only the year, and one dates Hasdrubal’s arrival in the Po valley to May 207, so the date stays at the year. The severed head, the camp at Sena, the strengths and the 360-kilometre measure are each one account’s detail and are named as such in the tellings.',
+  mapNote: "The Metaurus river in the Marches of Italy, where the two Roman armies concentrated and destroyed Hasdrubal’s army in 207 BC; the point sits on the river site printed by the article itself.",
+  levels: {
+    primary: {
+      cause: 'Hasdrubal had led an army out of Spain and over the Alps into northern Italy, hoping to join his brother Hannibal and turn the war against Rome.',
+      what: 'In 207 BC two Roman commands joined near the Metaurus river after one consul force-marched north with picked men, and the Carthaginian army was crushed in the battle that followed.',
+      consequence: 'Hasdrubal was killed in the fighting, the plan to unite the two brothers was over, and Rome was safe from another invasion in Italy.',
+    },
+    secondary: {
+      cause: 'Carthage had to keep the war alive in Italy after sixteen years, and Hasdrubal was to repeat his brother’s route: out of Iberia, across the Pyrenees, the Rhône and the Alps, into the Gallic country of the Po valley with fresh recruits. If he joined Hannibal in the south, the balance of the war could tip at a stroke, so Rome elected two consuls, one to watch Hannibal and one to meet the newcomer.',
+      what: 'The consul guarding Hannibal slipped north at speed with a picked detachment, leaving orders that his camp stay quiet, and joined his colleague’s army at the Metaurus before the Carthaginians knew it. Hasdrubal, informed only too late that enemy forces had concentrated against him, was offered battle with fewer men than he faced and was defeated; he fell while leading a charge.',
+      consequence: 'The destruction of Hasdrubal’s army ended any hope of a junction in Italy, and the survivors scattered into the north. Hannibal’s own position in the south became untenable, and the war in Italy turned decisively in Rome’s favour. Rome celebrated at length, and the two consuls were afterwards accused of quarrelling over the honour of the victory.',
+    },
+    university: {
+      cause: 'The strategy behind the Metaurus campaign was Carthaginian interior lines in reverse: while Hannibal held a bridgehead in Bruttium, his brother was to raise Cisalpine Gaul and Iberia into a second army and effect a junction that Rome’s divided commands could not answer. Rome’s answer was to trust its own lines of communication, accepting risk on one front to mass on the other, and to pick consuls who had served in Spain. The timing mattered as much as the numbers, for the junction depended on messengers reaching Hannibal, and those messengers were intercepted.',
+      what: 'The engagement is remembered less for its tactics than for the march that produced it. One account measures the concentration as some 360 kilometres covered in six days, the shorter one on the ground as the dash of a selected column that reached the other consul’s camp at night; the longer account notes the Roman camp by the town of Sena and the Carthaginian half a mile to the north. When battle was joined the Carthaginian centre gave way and the army was destroyed in its camp, and Hasdrubal died leading a charge rather than surrendering.',
+      consequence: 'The consequences were political and psychological before they were territorial. One tradition has the victor send the dead man’s head south to Hannibal’s camp, a cruelty that belongs to the tellers and not to the record of the fighting, but the effect it is said to have produced is credible: the Carthaginian war effort in Italy lost its last prospect of reinforcement. The honour of the victory became a quarrel between the consuls and their factions, and the battle entered the modern imagination through Byron’s verse on that unequalled march.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Metaurus', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/hasdrubal-3-barca/', publisher: 'Livius.org' },
+  ],
+};
+
+const metaurus207Place: EraLine = {
+  id: 'metaurus_207_place',
+  name: 'Metaurus',
+  from: '-207',
+  to: '-207',
+  domain: 'land',
+  mover: 'Roman Republic',
+  summary:
+    'In 207 BC two Roman armies concentrated at the Metaurus and destroyed Hasdrubal’s force before it could join Hannibal in the south.',
+  waypoints: [{ name: 'Metaurus', lat: 43.7824, lng: 13.0145 }],
+  sources: metaurus207.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [scipioAfricanus];
 
-export const ROMES_RISE_LINES: EraLine[] = [trasimene217Place, trebia218Place, zama202Place, philippi42Place];
+export const ROMES_RISE_LINES: EraLine[] = [trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'trasimene_217_place', eventId: 'trasimene_217', at: 0 },
   { lineId: 'trebia_218_place', eventId: 'trebia_218', at: 0 },
   { lineId: 'zama_202_place', eventId: 'zama_202', at: 0 },
   { lineId: 'philippi_42_place', eventId: 'philippi_42', at: 0 },
+  { lineId: 'metaurus_207_place', eventId: 'metaurus_207', at: 0 },
 ];
