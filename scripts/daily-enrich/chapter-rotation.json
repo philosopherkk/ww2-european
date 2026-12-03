@@ -1,9 +1,9 @@
 {
-  "nextIndex": 11,
+  "nextIndex": 0,
   "lastRunDate": "2026-12-03",
-  "lastChapterId": "revolutions-industry",
-  "lastStatus": "ok",
+  "lastChapterId": "world-wars-modern",
+  "lastStatus": "skip",
   "roundsPerDay": 7,
-  "roundsToday": 40,
-  "updatedAt": "2026-12-03T02:38:00.886Z"
+  "roundsToday": 41,
+  "updatedAt": "2026-12-03T02:38:33.078Z"
 }
