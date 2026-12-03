@@ -1,9 +1,9 @@
 {
-  "nextIndex": 0,
+  "nextIndex": 1,
   "lastRunDate": "2026-12-03",
-  "lastChapterId": "world-wars-modern",
-  "lastStatus": "skip",
+  "lastChapterId": "first-cities",
+  "lastStatus": "ok",
   "roundsPerDay": 7,
-  "roundsToday": 209,
-  "updatedAt": "2026-12-03T14:01:52.538Z"
+  "roundsToday": 210,
+  "updatedAt": "2026-12-03T14:39:44.201Z"
 }

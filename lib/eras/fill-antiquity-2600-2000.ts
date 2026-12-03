@@ -829,6 +829,56 @@ const rimushSumerRevoltPlace: EraLine = {
   sources: rimushSumerRevolt.sources,
 };
 
+export const heracleopolis2040: EraEvent = {
+  id: 'heracleopolis_2040',
+  date: '-2040',
+  precision: 'year',
+  title: 'Thebes takes Heracleopolis and reunites Egypt',
+  kind: 'invasion',
+  fronts: ['africa'],
+  countries: ['Thebes', 'Heracleopolitan Kingdom'],
+  figures: [],
+  note: "The absolute year is not agreed. Wikipedia gives the reign as c. 2060 to c. 2040 BC over Upper Egypt and c. 2040 to c. 2009 BC over all Egypt, and says the exact date the reunification was achieved is unknown, assumed to have fallen shortly before his year 39; Encyclopaedia Britannica gives a reign of 2008 to 1957 BC and places the capture of Heracleopolis by 1968 BC at the latest. The two schemes differ by some seventy years. What both report is the same sequence, a drive opened in his fourteenth year and the northern capital taken by his thirty-ninth. Wikipedia records a regnal year named the year of the crime of Thinis for the northern raid that reached the necropolis at Abydos, and the tomb of the warriors at Deir el-Bahari, with its unwrapped bodies buried with weapons, is assigned to these campaigns.",
+  mapNote: "The line runs north from Thebes, where Mentuhotep II kept his court, to the walled capital of the northern kings at Heracleopolis, whose capture in his thirty-ninth year ended the First Intermediate Period.",
+  levels: {
+    primary: {
+      cause: "Two Egyptian kingdoms faced each other after the old kingdom fell apart. The king Mentuhotep II ruled the south from Thebes, a rival king ruled the north from Heracleopolis, and each of them wanted the whole land.",
+      what: "In his fourteenth year the southern army marched north down the river. Fighting went on for years, and by his thirty-ninth year Mentuhotep had taken Heracleopolis, so the two lands were ruled from one court again.",
+      consequence: "Egypt was one kingdom again, and historians call the long peace that followed the Middle Kingdom. Mentuhotep made Thebes the capital and filled his government with supporters from the south.",
+    },
+    secondary: {
+      cause: "The war ended the First Intermediate Period, when no single court controlled the Nile. The eleventh dynasty held Upper Egypt from Thebes, while the tenth dynasty held Middle and Lower Egypt from Heracleopolis and fought the south for about sixty years. Mentuhotep II came to the throne as a child, and the early years were quiet in the south. The quarrel turned on the great funerary ground at Abydos, which the northern kings raided and desecrated.",
+      what: "In his fourteenth year Mentuhotep sent his armies north, and a change in his royal names that year marks the first successes. The war was slow. The tomb of the warriors at Deir el-Bahari, packed with unwrapped bodies of young men, belongs to these campaigns, and officials were buried holding weapons instead of the usual regalia. The northern court weakened when its king died, and final victory came before his thirty-ninth year, when he changed his names again and celebrated a sed festival as king of the whole land.",
+      consequence: "One court now took the taxes of the whole valley, and kings after Mentuhotep sent expeditions to Punt and to the quarries of the Wadi Hammamat, which still had to be cleared of rebels loyal to the fallen northern house. Northern governors kept their offices, which created the powerful provincial families that later kings had to break. Thebes became the national capital, and its temple and tomb complex on the west bank set the shape of the city for a thousand years.",
+    },
+    university: {
+      cause: "Reunification is a historiographical convenience as much as an event: no annal survives, and the reconstruction rests on regnal-year labels, seal impressions, a mass burial, and two changes of titulary which modern scholarship reads as campaign milestones rather than acts of piety. Absolute chronology is contested. Standard king-list dating places the rule of all Egypt from about 2040, while another widely used scheme gives a reign of 2008 to 1957 and places the capture of the northern capital no later than 1968, a gap of some seventy years that no source resolves. What the schemes agree on is the structure: a Theban state living on the nome of Thebes and the Nubian trade, facing a northern state that held the delta granaries.",
+      what: "The evidence is military-administrative rather than narrative. A regnal year named for the crime of Thinis marks a northern raid that reached Abydos; the royal names were changed a first time immediately afterwards, and again shortly before year thirty-nine, which Egyptological reading treats as the moment the war was won. The famous mass burial at Deir el-Bahari held young men interred with weapons and without mummification, an assemblage that suits hard campaigning rather than a single pitched action. Funerary stelae of officials from the same reign show them holding weapons. After the northern capital fell, the victor took the submission of the middle nomes and left most incumbents in place, a conciliation that explains why provincial houses are already formidable in the early Middle Kingdom record.",
+      consequence: "The results were institutional. Thebes replaced the fallen capital as the seat of government and stayed there until the eighteenth dynasty moved the court to Akhetaten, and the reunification conventionally opens the Middle Kingdom, the second classical phase of Egyptian culture. Northern Nubia was annexed during the same reign and the Red Sea trade reopened, so that voyages to Punt were possible within a generation, although troops still had to clear the Wadi Hammamat of partisans of the old house some twenty years later. The image of the king as unifier outlived his dynasty: later twelfth-dynasty rulers erected commemorative stelae in his mortuary temple, and king lists kept his name among the founders of Egypt.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Mentuhotep_II', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Mentuhotep-II', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const heracleopolis2040March: EraLine = {
+  id: 'heracleopolis_2040_march',
+  name: 'The march on Heracleopolis',
+  from: '-2040',
+  to: '-2040',
+  domain: 'land',
+  mover: 'Thebes',
+  summary:
+    "In his fourteenth year Mentuhotep II sent the Theban army north down the river, and by his thirty-ninth year the northern capital of Heracleopolis was his.",
+  waypoints: [
+    { name: 'Thebes', lat: 25.702096, lng: 32.647186 },
+    { name: 'Heracleopolis', lat: 29.0855154, lng: 30.9345621 },
+  ],
+  sources: heracleopolis2040.sources,
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enmetenaUrlumma,
   urukaginaLagash,
@@ -844,6 +894,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   eshnunna2026,
   urElam2004,
   rimushSumerRevolt,
+  heracleopolis2040,
 ];
 
 export const ANTIQUITY_2600_2000_FIGURES: EraFigure[] = [
@@ -871,6 +922,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   ishbiErraIsinPlace,
   eshnunna2026Place,
   rimushSumerRevoltPlace,
+  heracleopolis2040March,
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
@@ -887,4 +939,5 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'ishbi_erra_isin_place', eventId: 'ishbi_erra_isin', at: 0 },
   { lineId: 'eshnunna_2026_place', eventId: 'eshnunna_2026', at: 0 },
   { lineId: 'rimush_sumer_revolt_place', eventId: 'rimush_sumer_revolt', at: 0 },
+  { lineId: 'heracleopolis_2040_march', eventId: 'heracleopolis_2040', at: 1 },
 ];
