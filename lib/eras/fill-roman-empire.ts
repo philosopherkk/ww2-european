@@ -248,9 +248,63 @@ const amida359Place: EraLine = {
   sources: amida_359.sources,
 };
 
+export const abritus_251: EraEvent = {
+  id: 'abritus_251',
+  date: '0251',
+  precision: 'year',
+  title: 'The Goths kill the emperor Decius',
+  kind: 'battle',
+  fronts: ['danube'],
+  countries: ['Roman Empire', 'Goths'],
+  figures: [],
+  note: 'One account dates the fighting to the summer of 251 and another prints June 251, so the card carries the year alone. One side calls the field Forum Terebronii, names the Gothic king Cniva, and tells how the emperor’s son fell with him in the marsh; the other records only that Decius died at Abrittus in Moesia fighting the Gothic invasion. Both print the same modern town, Razgrad.',
+  mapNote: 'Abritus in Moesia Inferior, where the emperor Decius fell in 251; the Bulgarian town of Razgrad holds the site.',
+  levels: {
+    primary: {
+      cause: 'Gothic warriors crossed into the Roman province of Moesia and the emperor Decius marched against them.',
+      what: 'In 251 the two armies fought near the town of Abritus, today called Razgrad in Bulgaria. The Goths won, and the emperor Decius was killed there with his army.',
+      consequence: 'A Roman emperor had fallen in battle against invaders, and the Goths carried their plunder home.',
+    },
+    secondary: {
+      cause: 'Decius had been emperor since 249 and had spent his reign strengthening the frontier and the army. In 250 or 251 a large Gothic force crossed the Danube into Moesia, sacking towns and moving through the province with captives and booty, and Decius gathered what legions he could to catch them.',
+      what: 'The campaign ended near the town of Abritus in the province of Moesia Inferior, whose site the modern Bulgarian town of Razgrad now holds. The two accounts part on details: one names the Gothic king Cniva, brings the emperor’s son Herennius Etruscus into the fighting, and follows a late historian who says Romans sank into the marshland where the battle turned; the other prints only the year and the place of the emperor’s death.',
+      consequence: 'The Goths won, and Decius died on the field with his army, a defeat later Roman historians laid at his own door. His co-ruler Trebonianus Gallus, raised to the throne in the shock of the loss, was forced to come to terms with the victors, and the blow shook the army’s choice of emperors for a generation.',
+    },
+    university: {
+      cause: 'The Gothic incursions of the mid-third century tested a frontier system stretched thin by civil war and plague. Decius, a Pannonian senator who had seized the throne from Philip in 249 after a military revolt, understood that his dynasty stood or fell on the defence of the Balkans. A Gothic army under the Gothic king Cniva — one account alone keeps the name — crossed into Moesia in force, and after early Roman reverses Decius concentrated legions and detachments to recover the initiative and cut the invaders off as they moved heavily through Moesia Inferior with their captives.',
+      what: 'The battle was fought near Abritus, at today’s Razgrad in north-eastern Bulgaria, in Moesia Inferior. Wikipedia calls it the Battle of Abritus, also known as Forum Terebronii, and dates it to the summer of 251; Britannica, in its biography of the emperor, prints June 251 and Abrittus, Moesia. The fighting turned against the Romans: the account with detail has the emperor’s son Herennius Etruscus killed early, the legions pressed into broken and marshy ground, and Decius losing the army and his life where it stood, so that Zosimus and Zonaras could say his body was never recovered, buried in mud. No such detail appears on the other side, which states simply that Decius died fighting the Gothic invasion.',
+      consequence: 'The defeat cost Rome a reigning emperor on foreign soil and left Trebonianus Gallus to accept a humiliating treaty that let the Goths keep their booty, with one account allowing that an annual tribute may also have been promised. The memory of Abritus shaped how later writers judged the Decian persecution of Christians, which one source ties to the same reign, and it opened a long crisis in which the emperor’s survival in battle became the test of his title.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Abritus',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/20261102073009/https://www.britannica.com/biography/Decius',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+export const abritus251Place: EraLine = {
+  id: 'abritus_251_place',
+  name: 'Razgrad',
+  from: '0251',
+  to: '0251',
+  domain: 'land',
+  mover: 'Roman Empire',
+  summary:
+    'The battle of 251 in which the emperor Decius fell was fought near Abritus in Moesia Inferior, at the modern Bulgarian town of Razgrad.',
+  waypoints: [{ name: 'Razgrad', lat: 43.5258211, lng: 26.5230603 }],
+  sources: abritus_251.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   watling_street_61,
   mons_graupius_84,
+  abritus_251,
   amida_359,
   pollentia_402,
 ];
@@ -264,9 +318,10 @@ export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
   alaric_i,
 ];
 
-export const ROMAN_EMPIRE_LINES: EraLine[] = [amida359Place, pollentia402Place];
+export const ROMAN_EMPIRE_LINES: EraLine[] = [abritus251Place, amida359Place, pollentia402Place];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
+  { lineId: 'abritus_251_place', eventId: 'abritus_251', at: 0 },
   { lineId: 'amida_359_place', eventId: 'amida_359', at: 0 },
   ...pollentia402Links,
 ];
