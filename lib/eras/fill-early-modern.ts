@@ -2518,3 +2518,54 @@ export const narva1700Place: EraLine = {
 export const narva1700Links: EraLink[] = [
   { lineId: 'narva_1700_place', eventId: 'narva_1700', at: 0 },
 ];
+
+export const arcot1751: EraEvent = {
+  id: 'arcot_1751',
+  date: '1751-11',
+  precision: 'month',
+  title: 'Siege of Arcot',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Carnatic', 'France', 'Britain'],
+  figures: [],
+  note: "The two accounts do not share a calendar: one prints the siege as 23 September to 14 November 1751, the other 31 August to 15 November 1751 and says its numbering is Old Style, so the month used here is the last month of the affair. The strength figures also split, one counting a European nucleus of sixty with four hundred Maratha auxiliaries and the other two hundred Europeans and three hundred sepoys with three guns, and the fort’s own garrison at a thousand. Names follow the first account: the claimant appears there as Chanda Sahib and in the other as Chunda Sahib, his son as Raza Sahib and Raju Sahib, and the ally as Muhammad Ali and Mohammed Ali. The Maratha relief column and Pitt’s phrase about a heaven-born general are printed by one account only.",
+  mapNote: "The point sits on the modern town of Arcot in Tamil Nadu, taken from a live place row; the page for the siege prints its own coordinates a short way off at 12.9, 79.33333. The fort stood at the town, capital of the Carnatic claimant whose son invested it.",
+  levels: {
+    primary: {
+      cause: "Rival claimants fought for the Carnatic, one backed by the French and one by the British. The stronger army sat before Trichinopoly, so Clive led a small company force north against its capital Arcot, hoping to pull that army away.",
+      what: "The fort’s defenders took fright and ran, and Arcot was taken without a shot. Weeks later the enemy came back with heavy guns, knocked a breach in the walls, and drove armoured elephants at the defences; wounded, the beasts wheeled and trampled their own foot.",
+      consequence: "The fort held, and the loss among its handful of defenders was counted in single digits against hundreds of attackers. The march did its work: pressure came off Trichinopoly, and Clive became famous.",
+    },
+    secondary: {
+      cause: "The Mughal order had thinned to near-independent nawabs, and the European companies fought their European quarrel in India by arming rival claimants. In 1751 the stronger claimant, Chanda Sahib, backed by French officers, invested Trichinopoly, where his rival Muhammad Ali held out with a British garrison. Clive’s answer was not to march south to the siege but to strike north at Arcot, the enemy’s capital, with a force the two accounts size differently: one counts two hundred Europeans and three hundred sepoys with three guns.",
+      what: "Clive came up in a thunderstorm and the garrison abandoned both fort and town. The relief army arrived in September under the rival’s son, and once heavy guns came up it blew a practicable breach. The last assault fell on a religious festival day, driven by elephants with iron plates on their foreheads. Musket fire maddened the animals and they turned on the men behind them; the storming parties failed at the gap and the entrance they pressed, and after an hour the besiegers fell back. The garrison lost six; the attackers, four hundred.",
+      consequence: "Arcot stayed in Clive’s hands until the siege was raised, and the diversion answered its purpose: pressure came off Trichinopoly and French leverage in the Carnatic weakened. The defence made his name across Europe, on a reputation built without formal training, and it was argued afterwards that a small, carefully handled force with trained sepoys could beat far larger coalitions. One account goes further and dates the beginning of British rule in India to this affair; another records the praise of Pitt, who called him a heaven-born general.",
+    },
+    university: {
+      cause: "The two accounts do not share a calendar. One prints the siege as 23 September to 14 November 1751; the other gives 31 August to 15 November 1751 and states plainly that its numbering is Old Style, so a single operation carries two sets of day-numbers and the date a reader searches for depends on the account followed. Strength splits too: one counts a European nucleus of sixty with four hundred Maratha auxiliaries, the other two hundred Europeans and three hundred sepoys with three guns. Even the names are unstable, the claimant appearing as Chanda Sahib and Chunda Sahib, his son as Raza Sahib and Raju Sahib, the ally as Muhammad Ali and Mohammed Ali.",
+      what: "What the accounts agree on is the shape of the affair. A small British-led force left Madras at the end of August, reached the fort after a few days of forced marching through a storm, and found the garrison gone. A larger army arrived on 23 September, opened a bombardment once its siege guns came up, made a breach by the end of October, and delivered a general assault that failed at the walls, with armoured elephants turned back by musketry and their own crowd trampled behind them. The defended side’s losses in that assault stand at six against four hundred, and one account has Clive himself serving a gun when a raft was put across the wet ditch.",
+      consequence: "The affair is read as a turning point of the Second Carnatic War for two reasons that pull apart. The strategic reading is modest: holding Arcot relieved Trichinopoly and weakened French leverage, and British influence was consolidated later by campaigns and settlements rather than by this one siege. The reputational reading is not modest at all: contemporaries treated the defence as the start of British India, and Clive’s standing across Europe was made by it, resting on the demonstration that a few hundred disciplined men could break larger coalitions. Later accounts add proximate causes for the besiegers’ collapse, among them the death of the assault commander and lost coordination in the camp, which argues against reading the result as numbers alone.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Arcot', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/seven-years-war/siege-of-arcot/', publisher: 'British Battles' },
+  ],
+};
+
+export const arcot1751Place: EraLine = {
+  id: 'arcot_1751_place',
+  name: 'Arcot',
+  from: '1751-08',
+  to: '1751-11',
+  domain: 'land',
+  mover: 'Britain',
+  summary:
+    'Clive seized the fort at Arcot in 1751 when its garrison fled, then held it through a siege raised in November, against an army brought up by his rival’s son.',
+  waypoints: [{ name: 'Arcot', lat: 12.9078949, lng: 79.320393 }],
+  sources: arcot1751.sources,
+};
+
+export const arcot1751Links: EraLink[] = [
+  { lineId: 'arcot_1751_place', eventId: 'arcot_1751', at: 0 },
+];
