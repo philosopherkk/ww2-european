@@ -446,6 +446,53 @@ const masada73Place: EraLine = {
   sources: masada_73.sources,
 };
 
+export const rome_410: EraEvent = {
+  id: 'rome_410',
+  date: '0410-08-24',
+  precision: 'day',
+  title: 'Alaric sacks Rome',
+  kind: 'invasion',
+  fronts: ['italy'],
+  countries: ['Western Roman Empire', 'Visigoths'],
+  figures: ['alaric_i'],
+  note: "Both accounts give the day. Wikipedia prints 24 August 410 in its infobox and in the narrative of the entry, and dates the sack to that day; Britannica dates the sack to August 410 and says allies within the capital opened the gates for Alaric on August 24. Wikipedia puts the Visigothic force at possibly 40,000 soldiers with an unknown number of civilian followers, and says Rome had not fallen to a foreign enemy in almost 800 years; Britannica says nearly 800 years. Wikipedia calls the sack a major landmark in the fall of the Western Roman Empire and Britannica the event that symbolized it. Alaric died later in the same year.",
+  mapNote: "The point is Rome, which Alaric’s Visigoths entered from within on 24 August 410 and held and plundered for three days.",
+  levels: {
+    primary: {
+      cause: "Alaric led the Visigoths, who had settled inside the empire under a treaty and then fought with its leaders. When talks with the emperor Honorius broke down, he marched on Rome.",
+      what: "In August 410 men inside the city let the Visigoths in. They held Rome for three days and took whatever could be carried away, though they left most of the people unharmed.",
+      consequence: "Rome had not been taken by a foreign enemy for close on 800 years, and people across the empire heard the news as the end of an age.",
+    },
+    secondary: {
+      cause: "The Visigoths had been settled as foederati under a treaty of 382 and had served in Roman armies, but they were never given the land or the rank their leaders wanted. After the general Stilicho was murdered in 408 and their families were massacred inside Roman territory, Alaric invaded Italy and pressed the city of Rome itself. He besieged it three times, and in 410 his attempt to carry the war to Africa collapsed when his rival Heraclian held the province and cut off the grain that fed the capital.",
+      what: "Alaric deposed the puppet emperor Attalus in the summer of 410 and invested Rome for a third time, this time blocking the river route so that food failed in the city. On 24 August the Visigoths were let in from inside the walls, whether by treachery or by hunger, and plundered the city for three days. Great buildings were ransacked, including the mausoleums of Augustus and Hadrian, whose contents were scattered. The inhabitants were largely spared and few buildings were fired, and captives of rank were treated with care.",
+      consequence: "This was the first fall of Rome to a foreign enemy in almost 800 years, and contemporaries on both sides took it as a shock that no argument could absorb. The sack is counted as a landmark in the end of the Western Roman Empire, and Honorius, who had been shut in the city and then escaped to Ravenna, was left without the money or armies to recover Italy. Alaric died that year as the Visigoths marched north, and his successors moved on to settle in Gaul and Spain.",
+    },
+    university: {
+      cause: "The settlement of 382 left the Visigoths autonomous inside the empire, liable for military service but not incorporated as provincials, and the failure to convert that service into land and office shaped Alaric’s policy for two decades. He was denied the higher command he sought, and after Stilicho’s death in August 408 the antibarbarian party in Rome organised killings of the families of Gothic soldiers serving in the imperial army, which removed any reason for Alaric to negotiate as a subordinate. His subsequent campaigns in Italy were also bound up with the civil war of 407 to 415, since control of Africa decided whether a claimant could starve the capital or feed it.",
+      what: "The third siege of 410 combined blockade with internal collusion. Alaric had held Ostia and the Tiber route, and the loss of African grain under Heraclian threatened famine in a city whose population depended on imported supply; his puppet emperor Attalus had refused to let Gothic troops take the province, and Alaric removed him at Ariminum. On 24 August the Visigoths were admitted from within, by treachery in one account and want of food in another, and occupied the city for three days. The sack was selective rather than indiscriminate: sacred buildings were respected, few structures were burned, and the physical damage reported in the sources is far smaller than the rhetorical damage.",
+      consequence: "Almost 800 years had passed since Rome had last been taken from outside, and the event became the fixed symbol of imperial decline, with contemporaries such as Jerome reading it as proof that the world was ending. Modern historians argue over its weight, some treating it as a bargaining move by a commander who wanted a place inside the system rather than its destruction, others as the moment the western government lost the means to tax and recruit in Italy. Alaric died within months as his people moved north, and the Visigoths carried on into Gaul and Spain, where they built a kingdom on Roman foundations.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sack_of_Rome_(410)', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Alaric', publisher: 'Britannica' },
+  ],
+};
+
+const rome410Place: EraLine = {
+  id: 'rome_410_place',
+  name: 'Rome',
+  from: '0410',
+  to: '0410',
+  domain: 'land',
+  mover: 'Visigoths',
+  summary:
+    "In August 410 the Visigoths under Alaric were admitted inside the walls of Rome by men within, held the city and plundered it for three days.",
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: rome_410.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   watling_street_61,
   mons_graupius_84,
@@ -455,6 +502,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   amida_359,
   pollentia_402,
   masada_73,
+  rome_410,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -473,12 +521,14 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   amida359Place,
   pollentia402Place,
   masada73Place,
+  rome410Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'abritus_251_place', eventId: 'abritus_251', at: 0 },
   { lineId: 'amida_359_place', eventId: 'amida_359', at: 0 },
   { lineId: 'masada_73_place', eventId: 'masada_73', at: 0 },
+  { lineId: 'rome_410_place', eventId: 'rome_410', at: 0 },
   { lineId: 'antioch_272_place', eventId: 'antioch_272', at: 0 },
   { lineId: 'palmyra_272_march', eventId: 'palmyra_272', at: 2 },
   ...pollentia402Links,
