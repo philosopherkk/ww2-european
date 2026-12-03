@@ -591,11 +591,70 @@ const idrimiAlalakhPlace: EraLine = {
   sources: idrimiAlalakh.sources,
 };
 
+export const saushtatarAshur: EraEvent = {
+  id: 'saushtatar_ashur',
+  date: '-1450',
+  precision: 'year',
+  title: 'Mitanni sacks the capital at Assur',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Mitanni', 'Assyria'],
+  figures: [],
+  note: 'The longer account closes his reign about 1450 BC and opens it about 1465 BC; the other opens it about 1500 BC and reports the plunder as something he is said to have done. Nuzi, the march beyond the Euphrates, and the rivalry with Thutmose III appear on one side only, so the claim both keep is the sack and looting of the Assyrian capital, placed here in the closing years of a reign both end about 1450 BC.',
+  mapNote: 'Both accounts name the same capital that Shaushtatar sacked and plundered.',
+  levels: {
+    primary: {
+      cause:
+        'The kingdom of Mitanni had grown strong in northern Mesopotamia, while the Assyrians were rebuilding their city around the old capital of Assur.',
+      what: 'A king named Shaushtatar marched into Assyria, took the city of Assur, and sacked and looted it, stripping the royal palace there.',
+      consequence:
+        'Assyria came under the rule of Mitanni for a time, and the kingdom now reached the Euphrates and the states of northern Syria.',
+    },
+    secondary: {
+      cause:
+        'Mitanni had spent its early years competing with Egypt for control of Syria, and the campaigns of the Egyptian king Thutmose III kept that rivalry close. When Egyptian pressure eased and the frontier settled, the kingdom no longer needed all of its strength in the west. Its king could turn toward the east, where Assyria was rebuilding itself around Assur on the Tigris, the seat of its kings.',
+      what:
+        'The king is written as Shaushtatar or, in the other spelling, Saustatar, and one account calls him the most outstanding ruler of his line. He invaded Assyria and sacked and looted its capital, an act the shorter account reduces to the plunder of the Assyrian palace at Ashur. After Assur he is credited with the capture of Nuzi in the east, and then he led his army west across the Euphrates, gathering the northern Syrian states beneath his authority as far as the Mediterranean shore.',
+      consequence:
+        'Assyria passed under Mitannian overlordship and stayed there for a generation, its kings content for now to rule their city beneath a farther throne. The realm that emerged reached from the Zagros foothills in the east to the Mediterranean in the west, so its frontier now touched the territory Egypt claimed in Syria. That shared border set the terms of the letters great kings later exchanged, and it gave the house of its king a name in the records of its neighbours.',
+    },
+    university: {
+      cause:
+        'A Hurrian-speaking ruling class organised around the Khabur river basin built Mitanni into a Mesopotamian power during the fifteenth century BC. Its early foreign policy was fixed by competition with Egypt for the allegiance of the Syrian cities, and the campaigns of Thutmose III carried Egyptian arms as far as the Euphrates. That rivalry bound the two states in a long stalemate, and only when the frontier settled could Mitanni employ its strength in another direction, toward the older polities of the Tigris and the Zagros piedmont, including the city of Assur, whose rulers had lately recovered a measure of independence.',
+      what:
+        'The king is attested as Šauštatar, Shaushtatar and Saustatar, and one account dates his reign from about 1500 BC while the other places it between about 1465 and 1450 BC. Both agree on the act itself: he invaded Assyria, sacked and looted its capital, and stripped its palace, a plunder the briefer account reports as hearsay. Tablets found at Alalakh name him alongside Niqmepa of Mukish, and a royal seal of his survives. To the sack of Assur the longer account adds Nuzi in the east and a westward march beyond the Euphrates that brought the northern Syrian states under Mitannian authority as far as the coast.',
+      consequence:
+        'Assyria accepted Mitannian overlordship and remained within that orbit for a generation, its rulers continuing to build at Assur while acknowledging a farther authority. The settlement of the western frontier produced a kingdom running from the Zagros foothills to the Mediterranean, and that shared border with Egypt in Syria became the ground of the diplomatic correspondence later recovered at Tell el-Amarna, where the kings of Mitanni appear as equals of the pharaohs. A Hittite king would end the state a century later by sacking its capital, but the plunder of Assur stayed the deed by which this line was remembered.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Saushtatar', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Mitanni',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+const saushtatarAshurPlace: EraLine = {
+  id: 'saushtatar_ashur_place',
+  name: 'Ashur',
+  from: '-1450',
+  to: '-1450',
+  domain: 'land',
+  mover: 'Mitanni',
+  summary:
+    'The armies of Mitanni took Assyria’s old capital and looted the palace there.',
+  waypoints: [{ name: 'Ashur', lat: 35.4548366, lng: 43.2607784 }],
+  sources: saushtatarAshur.sources,
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
   thutmoseMitanni,
   idrimiAlalakh,
+  saushtatarAshur,
   suppiluliumaWashukanni,
   mursiliBabylon,
   kadesh1274,
@@ -620,6 +679,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   hammurabiMariPlace,
   thutmoseMitanniPlace,
   idrimiAlalakhPlace,
+  saushtatarAshurPlace,
   mursiliBabylonMarch,
   perRamessesKadesh1274,
   kadeshTreaty1258Place,
@@ -635,5 +695,6 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'per_ramesses_kadesh_1274', eventId: 'kadesh_1274', at: 1 },
   { lineId: 'kadesh_treaty_1258_place', eventId: 'kadesh_treaty_1258', at: 0 },
   { lineId: 'idrimi_alalakh_place', eventId: 'idrimi_alalakh', at: 0 },
+  { lineId: 'saushtatar_ashur_place', eventId: 'saushtatar_ashur', at: 0 },
   { lineId: 'israel_stele_1208_place', eventId: 'israel_stele_1208', at: 0 },
 ];
