@@ -744,6 +744,56 @@ const shamshiAdadMariPlace: EraLine = {
   sources: shamshiAdadMari.sources,
 };
 
+export const ahmoseHyksos: EraEvent = {
+  id: 'ahmose_hyksos',
+  date: '-1530',
+  precision: 'year',
+  title: 'Ahmose I takes Avaris and ends Hyksos rule',
+  kind: 'siege',
+  fronts: ['africa', 'anatolia_and_levant'],
+  countries: ['Egypt', 'Hyksos'],
+  figures: [],
+  note: "The closing year of Hyksos rule is disputed and the card keeps an approximation. Wikipedia gives the rulers as c. 1640-1532 BC on Bietak, c. 1639-1521 BC on Schneider, c. 1630-1530 BC on Stiebing and c. 1663-1540 BC on Ryholt, and elsewhere closes their fifteenth dynasty at 1535 BC. The same article puts the conquest in year 18 of Ahmose’s reign on one reckoning, says he would have taken Avaris by his 18th or 19th year at the latest, and treats a quarry graffito at Tura dated to regnal year 22 as the ceiling. Encyclopaedia Britannica dates his reign from c. 1539 BC and assigns no year to either siege. Excavation at the mound of Avaris has found no widespread destruction, and Manetho as preserved in Josephus reports the Asiatics leaving by agreement, so the capture may have been an abandonment.",
+  mapNote: "The line runs from Avaris in the eastern delta, on the mound catalogued as Avaris/Ramesses near Fakous, to Tel Sharuhen in the northern Negev, where the pursuing army sat down for three years.",
+  levels: {
+    primary: {
+      cause: "Egyptian kings at Thebes had lost the delta to Asiatic rulers based at Avaris, and a rebellion further south had to be settled before the north could be attacked.",
+      what: "Ahmose I took Avaris by water and by land siege, drove the Hyksos into Palestine, and ended the war with a three-year siege of their stronghold Sharuhen near Gaza.",
+      consequence: "No Asiatic ruler held Egyptian ground again, and the victorious king turned his armies towards Syria and the gold lands of Nubia.",
+    },
+    secondary: {
+      cause: "For some decades the Nile delta had paid its dues to rulers of West Asian origin who held their capital at Avaris, while Theban kings kept Upper Egypt. Ahmose’s predecessor Kamose had already raided the delta and boasted of burning Nefrusy, but he died soon after, and the new king had to put down a rising in the south before the delta could be invested in earnest.",
+      what: "A flotilla came up a distributary of the delta and a land blockade followed, and a soldier’s first-person record tells of fighting south of the town and of prisoners taken on the water side. One southern rising interrupted the operation, and the king hastened upriver to settle it. Returning, he captured Avaris and followed the enemy to Sharuhen, which surrendered after three years.",
+      consequence: "The eighteenth dynasty now had a secure heartland and an army hardened by a long war. Campaigns pushed north into Syria and south into Nubia, where gold mines opened to Egyptian control and building at Karnak began. Traditions that the Asiatics left under terms were repeated by later writers, and a frontier in Palestine was maintained thereafter.",
+    },
+    university: {
+      cause: "During the Second Intermediate Period the delta and much of Middle Egypt answered to rulers of West Asian origin, the Fifteenth Dynasty, whose capital at Avaris commanded the eastern distributaries and the road into Palestine. Theban kings of the Seventeenth Dynasty held Upper Egypt and seem to have acknowledged the north in some degree. Kamose attacked the delta and boastfully recorded the sack of Nefrusy, but died soon after, and the war passed to a young king whose mother Ahhotep held Thebes while a rebellion further south delayed the final blow.",
+      what: "Ahmose combined arms in a way later Egyptians remembered. A flotilla moved up a distributary to Avaris while a land siege closed the inland side, and a soldier of the age, Ahmose son of Ebana, recorded fighting south of the town and prisoners taken on the water side. A rising in Upper Egypt and pressure from Kerma in the south interrupted the operation; the king returned, the city fell and was despoiled. Survivors withdrew to Sharuhen in southern Palestine, invested for three years, after which no Asiatic prince held Egyptian soil.",
+      consequence: "Expulsion became the founding memory of the eighteenth dynasty. Armies pushed into Syria, where later pharaohs reached the Euphrates, and into Nubia as far as Kerma, so that both frontiers were held thereafter by fortresses and appointed officials rather than by tolerated chiefs. Gold from the south paid for temples at Karnak and for tombs in the valley. Egyptian writing kept the Hyksos as a cautionary tale, and Manetho, as quoted by Josephus, preserved a tradition that the Asiatics departed by agreement.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ahmose_I', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Hyksos', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Ahmose-I', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const ahmoseHyksosMarch: EraLine = {
+  id: 'ahmose_hyksos_march',
+  name: 'Avaris to Sharuhen',
+  from: '-1530',
+  to: '-1530',
+  domain: 'land',
+  mover: 'Egypt',
+  summary: "Ahmose I took the Hyksos capital Avaris in the eastern delta and then pursued its survivors to Sharuhen in Palestine, which fell after a three-year siege.",
+  waypoints: [
+    { name: 'Avaris', lat: 30.7860137, lng: 31.8228480 },
+    { name: 'Sharuhen', lat: 31.2820577, lng: 34.4820813 },
+  ],
+  sources: ahmoseHyksos.sources,
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -757,6 +807,7 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   kadeshTreaty1258,
   israelStele1208,
   shamshiAdadMari,
+  ahmoseHyksos,
 ];
 
 export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
@@ -783,6 +834,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   kadeshTreaty1258Place,
   israelStele1208Place,
   shamshiAdadMariPlace,
+  ahmoseHyksosMarch,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -798,4 +850,6 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'shalmaneser_mitanni_place', eventId: 'shalmaneser_mitanni', at: 0 },
   { lineId: 'israel_stele_1208_place', eventId: 'israel_stele_1208', at: 0 },
   { lineId: 'shamshi_adad_mari_place', eventId: 'shamshi_adad_mari', at: 0 },
+  { lineId: 'ahmose_hyksos_march', eventId: 'ahmose_hyksos', at: 0 },
+  { lineId: 'ahmose_hyksos_march', eventId: 'ahmose_hyksos', at: 1 },
 ];
