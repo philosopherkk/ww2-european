@@ -12,6 +12,7 @@ import {
   battleOfHingstonDown,
   battleOfLechfeld,
   battleOfMaldon991,
+  battleOfQadisiyyah636,
   battleOfRiade,
   battleOfRoncevauxPass778,
   battleOfSpercheios997,
@@ -560,6 +561,16 @@ const roundNine: EraEpisode = {
   links: [{ lineId: 'pliska_811_place', eventId: 'pliska_811', at: 0 }],
 };
 
+const roundTen: EraEpisode = {
+  id: 'qadisiyyah-636',
+  title: 'The Battle of al-Qadisiyyah',
+  monthLabel: 'Year 636',
+  events: [battleOfQadisiyyah636],
+  lines: [],
+  figures: [],
+  links: [],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen] as EraEpisode[],
 };

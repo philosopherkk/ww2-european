@@ -1346,3 +1346,37 @@ export const marwanIi: EraFigure = {
     { url: 'https://www.britannica.com/biography/Marwan-II', publisher: 'Britannica' },
   ],
 };
+
+export const battleOfQadisiyyah636: EraEvent = {
+  id: 'battle_of_qadisiyyah_636',
+  date: '0636',
+  precision: 'year',
+  title: 'The Arabs break Persia at al-Qadisiyyah',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Rashidun Caliphate', 'Sasanian Empire'],
+  figures: [],
+  note: "Both accounts give the battle to the mid 630s and Wikipedia fixes it in November 636, with its article on the battle printing an advance that began on 16 November 636 and fighting over the following days, and its infobox dating the engagement to 636. Britannica prints 636 or 637, so the card keeps the year alone. Wikipedia gives the Sasanian host at about 60,000 with 45,000 infantry in divisions and records 5,000 veterans sent from Syria during the fighting; Britannica gives no figures. Wikipedia dates the fall of Ctesiphon to March 637 after a two-month siege.",
+  mapNote: "The field lies at al-Qadisiyyah in the Iraqi alluvium south-west of the old Arab capital al-Hirah, where no settlement gives the map a point; Britannica locates the battle near al-Hirah and Wikipedia carries coordinates for the site.",
+  levels: {
+    primary: {
+      cause: "Arab armies had taken Iraq from the Sasanian kings, and the shah Yazdegerd III sent a great host with war elephants to take it back. The two armies met at al-Qadisiyyah.",
+      what: "The fighting lasted three or four days in November 636. The Sasanian general Rustam was killed, his troops lost heart and fled across the river, and the camp with its stores fell to the Arabs.",
+      consequence: "With no army left in Iraq the Arabs took the Sasanian capital Ctesiphon the next winter, and Persia lay open to conquest.",
+    },
+    secondary: {
+      cause: "The Sasanians had spent decades at war with Byzantium and had then fought a civil war over the succession, so when the Arab armies pressed into Iraq their answer was slow. Al-Hirah, the old Arab capital of Iraq, had already been lost in 633, and a first Sasanian effort to recover it failed. Yazdegerd III assembled a host, gathering infantry, heavy cavalry and the elephant corps, and the caliph Umar answered by ordering Sa‘d ibn Abi Waqqas to concentrate the Muslim forces in Iraq and give battle before the Sasanians could recover.",
+      what: "Al-Qadisiyyah lay on the edge of the Iraqi alluvium, facing the Sasanian camp. The battle ran over several days in November 636, and the Arabs received a reinforcement of some thousands drawn from the victory in Syria. On one of the last days a sandstorm blew into the Sasanian front, and Rustam was found dead, his death kept secret until the fighting exposed it. Sa‘d then ordered a general assault; the Sasanian line broke, the survivors were cut down at the river crossing, and the camp with its treasury was taken.",
+      consequence: "The Sasanian field army in Iraq was destroyed and its command killed, so nothing stood between the Arabs and Ctesiphon. The capital fell after a two-month siege in March 637, the royal standard and the treasures of the Sasanians went to Medina, and the garrison town of Kufa was founded to hold the province. Later writers counted Qadisiyyah with Yarmouk as the two battles that decided the succession to the old empires of the Near East.",
+    },
+    university: {
+      cause: "The chronology of the campaign is disputed in detail but not in substance: the Sasanian recovery of Iraq failed in 633, and the Rashidun field army concentrated under Sa‘d ibn Abi Waqqas met the host of Rostam Farrokhzad in 636, the Britannica entry allowing 636 or 637. The Sasanian state entered the war with a depleted fiscal base after the Byzantine war of 602 to 628 and the succession fighting that followed, and its Arab policy had depended on the buffer of al-Hirah, which was gone. Umar’s strategy, as the Arabic accounts present it, was to refuse a second front in Syria and move veteran units from there to Iraq, a reinforcement of 5,000 men that reached Qadisiyyah during the battle.",
+      what: "The engagement is reported as a multi-day encounter of attrition rather than a single charge, fought near the canal line that guarded the Sasanian camp, with the sources describing days named for the fighting and a final general attack. Sasanian strength is reported at about 60,000, with the elephant corps central to the tactics of the early days, since the Arab horses would not face the animals; the account also credits Rostam with 45,000 infantry deployed in divisions. The death of the commander, in a sandstorm and under circumstances the sources cannot agree upon, broke the cohesion of an army whose units had been holding their ground. The pursuit at the river did the rest.",
+      consequence: "Qadisiyyah opened Mesopotamia: Ctesiphon was invested within months and taken in March 637, and the Sasanian court moved east to the Iranian plateau, where it fought on until 651. The battle became a fixed point in the historiography of the conquests, treated in Arabic and Persian sources as a decisive sign and by modern scholars as one of a small group of engagements whose dating and scale resist precise reconstruction. Numbers for both armies, the length of the fighting and the topography of the site are all argued, and the campaign’s memory was carried by the veterans of Qadisiyyah, who held standing among the settlers of Kufa.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_al-Qadisiyyah', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/event/Battle-of-al-Qadisiyyah', publisher: 'Britannica' },
+  ],
+};
