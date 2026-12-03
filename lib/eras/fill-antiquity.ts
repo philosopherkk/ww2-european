@@ -673,6 +673,7 @@ export const carthage238: EraEvent = {
     "gordian_i"
   ],
   "note": "One account dates the fight to about April 238 and spells the governor Capelianus. The other dates 12 May 238, spells him Capellianus, and calls the action a skirmish as well as a battle. Gordian I’s death by his own hand follows in both.",
+  "mapNote": "Thysdrus is the town now called El Djem, and Carthage is the second point: both accounts give the march in this order, out of Thysdrus to Carthage, where the rebellion was welcomed.",
   "levels": {
     "primary": {
       "cause": "In 238 Capelianus, governor of Numidia, marched on Carthage, where Gordian II led the defence.",
@@ -1415,13 +1416,16 @@ const ctesiphonPoint: EraLine = {
 
 const carthage238Point: EraLine = {
   id: 'carthage_238_place',
-  name: 'Carthage',
+  name: 'Gordian I from Thysdrus to Carthage',
   from: '0238',
   to: '0238',
   domain: 'land',
   mover: 'Roman Empire',
-  summary: 'In 238 the governor’s troops defeated Gordian’s militia near Carthage, and Gordian II was killed.',
-  waypoints: [{ name: 'Carthage', lat: 36.8548083, lng: 10.3309924 }],
+  summary: 'In 238 Gordian I left his home at Thysdrus and marched to Carthage, where the rebellion was welcomed; the governor’s troops then defeated his militia near Carthage, and Gordian II was killed.',
+  waypoints: [
+    { name: 'Thysdrus', lat: 35.2966435, lng: 10.71284 },
+    { name: 'Carthage', lat: 36.8548083, lng: 10.3309924 },
+  ],
   sources: carthage238.sources,
 };
 
@@ -1546,7 +1550,7 @@ const feiRiver383Place: EraLine = {
 export const ANTIQUITY_ROUND2_PLACE_LINES: EraLine[] = [carthage238Point, strasbourg357Point, feiRiver383Place];
 
 export const ANTIQUITY_ROUND2_PLACE_LINKS: EraLink[] = [
-  { lineId: 'carthage_238_place', eventId: 'carthage_238', at: 0 },
+  { lineId: 'carthage_238_place', eventId: 'carthage_238', at: 1 },
   { lineId: 'strasbourg_357_place', eventId: 'strasbourg_357', at: 0 },
   { lineId: 'fei_river_383_place', eventId: 'fei_river_383', at: 0 },
 ];

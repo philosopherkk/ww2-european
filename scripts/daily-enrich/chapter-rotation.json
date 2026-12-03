@@ -1,9 +1,9 @@
 {
-  "nextIndex": 6,
+  "nextIndex": 7,
   "lastRunDate": "2026-12-03",
-  "lastChapterId": "romes-rise",
-  "lastStatus": "skip",
+  "lastChapterId": "roman-empire",
+  "lastStatus": "ok",
   "roundsPerDay": 7,
-  "roundsToday": 131,
-  "updatedAt": "2026-12-03T11:47:57.038Z"
+  "roundsToday": 132,
+  "updatedAt": "2026-12-03T11:48:50.934Z"
 }
