@@ -555,10 +555,80 @@ const gaugamela331Place: EraLine = {
   sources: gaugamela331.sources,
 };
 
+export const cunaxa401: EraEvent = {
+  id: 'cunaxa_401',
+  date: '-401',
+  precision: 'year',
+  title: 'Battle of Cunaxa',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Persia'],
+  figures: [],
+  note: 'Both accounts date the battle to 401 BC and place it on the left bank of the Euphrates north of Babylon at Cunaxa. One adds the season, late summer; the other does not, so the season is not carried into the date. The march inland from Sardis is named by only one account and is not drawn as a line.',
+  mapNote: 'Cunaxa, the field seventy kilometres north of Babylon where the two brothers met in 401 BC; the article locates it near present-day Baghdad.',
+  levels: {
+    primary: {
+      cause: 'Artaxerxes II sat on the Persian throne, but his younger brother Cyrus had gathered an army and marched west to take it from him.',
+      what: 'In 401 BC the two brothers met at Cunaxa, north of Babylon on the Euphrates, and fought for control of the Achaemenid throne.',
+      consequence: 'Cyrus fell in the fighting, and his Greek soldiers, stranded deep in enemy Asia, had to fight their way home.',
+    },
+    secondary: {
+      cause: 'Cyrus the Younger, satrap of Anatolia, had been plotting against his brother King Artaxerxes II. He raised an army and marched inland from Sardis toward the heart of the empire, and the great battle of that revolt came late in the summer of 401 BC.',
+      what: 'The two armies met unexpectedly at Cunaxa, on the left bank of the Euphrates north of Babylon, in the late summer of 401 BC. The Greek hoplites fighting for Cyrus won their part of the field, but the young claimant was slain in the fighting, and the defeat of his cause followed his death.',
+      consequence: 'Victory kept Artaxerxes II on the throne, and the march of Cyrus became the famous retreat of Greek soldiers stranded far from home in the heart of the empire. Cunaxa is remembered less for the battle line than for the long withdrawal that followed it.',
+    },
+    university: {
+      cause: 'The succession struggle that produced Cunaxa grew from the death of Darius II, when Artaxerxes II took the Great King’s title while Cyrus, satrap of the western provinces, stood accused of plotting before their mother Parysatis. Acquitted yet mistrusted, Cyrus raised forces in Anatolia and crossed toward Babylon, framing a private revolt as a campaign against enemies of the realm. An encyclopedia note stresses the unexpectedness of the meeting at Cunaxa; a longer article places the engagement seventy kilometres north of Babylon on the left bank of the Euphrates in the late summer of 401 BC. Both accounts agree the war was a dynastic quarrel over the Achaemenid throne.',
+      what: 'At Cunaxa the royal army and the rebel army collided almost by accident, both moving along the Euphrates corridor, and the fighting took place on the left bank of the river north of Babylon. The two accounts agree on the essentials: the year 401 BC, the location north of Babylon at Cunaxa, and the contestants, Artaxerxes II against Cyrus the Younger, satrap of Anatolia. Details differ in emphasis, one stressing the Greek hoplites who fought for Cyrus and initially prevailed, the other the surprise of the encounter, but neither disputes the date or the ground, and neither prints a month.',
+      consequence: 'Cyrus died on the field, and his death turned a lost battle into a stranded army: the Greek hoplites who had marched for him, later remembered as the Ten Thousand, had to fight their way out of Mesopotamia toward the sea, a retreat that Xenophon narrated and that laid bare the weakness of the imperial interior. For the Greek world Cunaxa became proof that ten thousand heavy-armed men could march through the heart of Persia and escape, a lesson Macedonian kings later studied. For the empire the outcome confirmed Artaxerxes II, whose long reign followed the dynastic scare.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cunaxa', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Cunaxa', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const aegospotami405: EraEvent = {
+  id: 'aegospotami_405',
+  date: '-405',
+  precision: 'year',
+  title: 'Battle of Aegospotami',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Sparta', 'Athens'],
+  figures: [],
+  note: 'Both accounts give 405 BC, the Hellespont, the anchorage at Aegospotami, and Lysander as the commander who struck; neither prints a fixed calendar day, so the year stands. The bases at Sestos and Lampsacus appear in only one account and are not drawn as a line.',
+  mapNote: 'Aegospotami, the beach in the Hellespont where the Athenian fleet lay at anchor when the Spartans fell on it; the article places it in present-day Çanakkale Province, Turkey.',
+  levels: {
+    primary: {
+      cause: 'Sparta and Athens had been at war for almost thirty years, and by 405 BC the last hope of the Athenian empire was its fleet in the Hellespont, the grain road from the Black Sea.',
+      what: 'In 405 BC the Spartan commander Lysander surprised the Athenian fleet at anchor off Aegospotami and destroyed nearly the whole of it in a single stroke.',
+      consequence: 'Athens lost its navy and its grain road at once. Starved and without allies, the city surrendered the following spring and the war ended.',
+    },
+    secondary: {
+      cause: 'The Athenian fleet had sailed to the Hellespont, the narrow sea that carried grain ships home, and tried to provoke the Spartans under Lysander. For four days the two fleets faced each other across the water without fighting; on the fifth day the Athenians put ashore in disorder, and that carelessness was the opening Lysander had waited for.',
+      what: 'The naval confrontation of 405 BC was the last major battle of the Peloponnesian War. A Spartan fleet under Lysander destroyed the Athenian navy in its anchorage off Aegospotami, surprising the crews after days of facing each other in the strait without battle. The blow cost Athens its fleet and with it the means to continue the war.',
+      consequence: 'The battle left Athens blockaded by sea and dependent on the grain road the Spartans now commanded. The city was starved into surrender in 404 BC, pulled down its long walls, and handed over what remained of its ships, ending the war and the Athenian empire.',
+    },
+    university: {
+      cause: 'The war had reached its logistical end-game in the Hellespont, where the grain that fed Athens passed within reach of a single hostile fleet. The Athenian commanders, camped at Aegospotami on the European shore, rowed out daily to provoke an engagement, while Lysander held his ships across the strait and watched the habits of the enemy crews. The encyclopedia note compresses the prologue, reporting four days of facing across the water before the surprise on the fifth. Neither text needs the other to explain why the strait, rather than the Piraeus, decided the issue.',
+      what: 'The shared action is the surprise of the Athenian fleet lying at Aegospotami. One account presents the fighting as the last major naval engagement of the Peloponnesian War, in which a Spartan fleet under Lysander destroyed the Athenian navy; the other places the rival fleets in the Hellespont for four days without battle until, on the fifth day, the Spartans under Lysander fell upon the Athenians in their anchorage. Both give the year 405 BC, both locate the blow at Aegospotami, and both name Lysander as the commander who struck; neither prints a fixed calendar day.',
+      consequence: 'Aegospotami is remembered as the hour the Athenian empire died: with its hulls captured or burned and its rowers scattered, Athens could neither feed itself nor keep its allies, and Lysander closed the strait at his leisure before marching on the city itself. The terms imposed in 404 BC, the long walls demolished, the fleet surrendered, the alliance dissolved under Spartan direction, drew the Peloponnesian War to its end, while the fate of the captured crews belonged to that settlement rather than to any treaty signed at the water.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Aegospotami', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Aegospotami', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   mycale479,
   leuctra371,
   babylon539,
+  aegospotami405,
+  cunaxa401,
   marathon490,
   thermopylae480,
   salamis480,
@@ -619,10 +689,38 @@ const leuctra371Place: EraLine = {
   sources: leuctra371.sources,
 };
 
+const cunaxa401Place: EraLine = {
+  id: 'cunaxa_401_place',
+  name: 'Cunaxa',
+  from: '-401',
+  to: '-401',
+  domain: 'land',
+  mover: 'Persia',
+  summary:
+    'In 401 BC the armies of Artaxerxes II and Cyrus the Younger met unexpectedly at Cunaxa, on the left bank of the Euphrates north of Babylon.',
+  waypoints: [{ name: 'Cunaxa', lat: 33.325, lng: 44.08 }],
+  sources: cunaxa401.sources,
+};
+
+const aegospotami405Place: EraLine = {
+  id: 'aegospotami_405_place',
+  name: 'Aegospotami',
+  from: '-405',
+  to: '-405',
+  domain: 'sea',
+  mover: 'Sparta',
+  summary:
+    'In 405 BC the Spartan fleet under Lysander surprised the Athenian navy at anchor off Aegospotami in the Hellespont and destroyed it.',
+  waypoints: [{ name: 'Aegospotami', lat: 40.25, lng: 26.55 }],
+  sources: aegospotami405.sources,
+};
+
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
   mycale479Place,
   leuctra371Place,
   babylon539Place,
+  cunaxa401Place,
+  aegospotami405Place,
   eretriaMarathon490,
   thermopylae480Place,
   salamis480Place,
@@ -641,4 +739,6 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 0 },
   { lineId: 'gaugamela_331_place', eventId: 'gaugamela_331', at: 0 },
   { lineId: 'chaeronea_338_place', eventId: 'chaeronea_338', at: 0 },
+  { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 0 },
+  { lineId: 'aegospotami_405_place', eventId: 'aegospotami_405', at: 0 },
 ];
