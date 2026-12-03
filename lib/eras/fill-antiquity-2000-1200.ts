@@ -497,14 +497,110 @@ const perRamessesKadesh1274: EraLine = {
   sources: kadesh1274.sources,
 };
 
+export const israelStele1208: EraEvent = {
+  id: 'israel_stele_1208',
+  date: '-1208',
+  precision: 'year',
+  title: 'Merneptah’s stele claims Canaan',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant', 'asia'],
+  countries: ['Egypt', 'Canaan'],
+  figures: [],
+  note: 'One account dates the war in Canaan to the king’s fifth year, printed 1208 BCE; the other places it only early in a reign begun about 1213 BCE and prints no year for it. The year is therefore one account’s convention, kept here with the shared reign 1213–1203 BCE as the anchor. The Libyan invasion of a later year belongs to another passage of the reign.',
+  mapNote: 'Gezer, one of the Canaan towns named on the victory inscription, midway between Jerusalem and the coast, where the pharaoh’s troops claimed a rising put down.',
+  levels: {
+    primary: {
+      cause: 'Early in the reign of Merneptah, several towns in Palestine rose in revolt against Egyptian rule.',
+      what: 'His troops put down the rising at Ashkelon, Gezer, and Yenoam, and a great victory inscription celebrated the campaign as far as Israel.',
+      consequence: 'The stone carries the earliest known mention of Israel among the peoples the pharaoh claimed to have defeated.',
+    },
+    secondary: {
+      cause: 'Merneptah took the throne of Egypt about 1213 BCE, and early in his reign his troops had to suppress a revolt in Palestine by the cities of Ashkelon, Gezer, and Yenoam. One account dates this war in Canaan to his fifth year, printed as 1208 BCE; the other places it only early in a reign begun about 1213. The towns named as the towns that rose are the same in both tellings, and both keep the pharaoh’s claim that the fighting reached Israel.',
+      what: 'The stele itself, called the Israel Stele or the Victory Stele of Merneptah, is an inscription by the pharaoh who reigned from 1213 to 1203 BCE. Its closing lines recount the Canaan campaign and name Asqaluna, Gezer, Yanoam and Israel among the places he defeated and destroyed; the parallel account writes the same towns as Ashkelon, Gezer, and Yenoam. The year 1208 belongs to one account alone, so the shared story keeps the reign and the towns, and the date stands as about 1208 with that spread in view.',
+      consequence: 'The inscription carries the earliest-known reference to Israel, which Merneptah counted among the peoples that he defeated, and one modern site note still repeats it: Gezer is mentioned in the victory stele of Merneptah, dating from the end of the 13th century BCE. The Libyan invasion that followed in a later year belongs to another passage of the reign.',
+    },
+    university: {
+      cause: 'Scholars read the monument and the reign together from two directions. A full life of the king says his troops had to put down an uprising in Palestine at the start of his rule, naming the cities Ashkelon, Gezer, and Yenoam, while a separate article on the stone itself assigns the fighting in Canaan to year 5 of the reign, printed 1208 BCE. The biographical account gives no such year, anchoring events instead to an accession about 1213 and a death about 1203. What both fix in common are the same three towns and the pharaoh’s own claim of a stroke against a people called Israel.',
+      what: 'The object is a victory inscription of the nineteenth dynasty, known from its closing phrase as the Israel Stele. Its last two lines boast a campaign in Canaan, with Asqaluna, Gezer, Yanoam and Israel said to be defeated and destroyed; the biography spells the first and third of those places Ashkelon and Yenoam, matching the same trio city for city. Since one source alone prints the regnal year and its modern equivalent, the date kept here is 1208 BCE as a scholarly convention, with the reign 1213–1203 BCE as the shared anchor rather than a false agreement on a single number.',
+      consequence: 'The text matters less for what it destroyed than for what it named: it contains the earliest-known reference to Israel, a people set among the defeated, and a modern notice of the excavation mound repeats that Gezer is mentioned in the victory stele of Merneptah, dating from the end of the 13th century BCE. Later quarrels with the Libu and the Sea Peoples, and the fate of the Canaan towns in the next century, stand outside this stone and are left to their own days.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Merneptah_stele', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Gezer', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Merneptah', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const israelStele1208Place: EraLine = {
+  id: 'israel_stele_1208_place',
+  name: 'Gezer',
+  from: '-1208',
+  to: '-1208',
+  domain: 'land',
+  mover: 'Egypt',
+  summary: 'A revolt at Ashkelon, Gezer, and Yenoam was put down by Merneptah’s troops, as his victory inscription boasts.',
+  waypoints: [{ name: 'Gezer', lat: 31.8597202, lng: 34.9224968 }],
+  sources: israelStele1208.sources,
+};
+
+export const idrimiAlalakh: EraEvent = {
+  id: 'idrimi_alalakh',
+  date: '-1450',
+  precision: 'year',
+  title: 'Idrimi takes the throne of Alalakh',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant', 'asia'],
+  countries: ['Alalakh', 'Kizzuwatna'],
+  figures: [],
+  note: 'One account gives a reign of c. 1490–1465 BC, or around 1450 BC; the other records thirty years of rule closing with a death about 1450 BCE. The calendars do not agree, so the shared claim kept is a thirty-year kingship at Alalakh in the fifteenth century, and the year 1450 marks the point both texts touch.',
+  mapNote: 'Alalakh, the border town at modern Tell Atchana in the Amuk plain, where the exiled prince seized the throne and ruled for thirty years.',
+  levels: {
+    primary: {
+      cause: 'A young prince of the royal house of Aleppo lost his throne and spent years in exile among the Habiru in Canaan.',
+      what: 'Idrimi won the city of Alalakh by sea, made himself its king, and held it for about thirty years in the fifteenth century BCE.',
+      consequence: 'His inscribed statue, dug up at Tell Atchana, tells the tale, and later treaties still name him ruler of Alalakh.',
+    },
+    secondary: {
+      cause: 'Alalakh sat on a border and was raided often, yet it was always rebuilt, a rich center waiting for a strong hand. Into that opening stepped Idrimi, a prince of the house of Aleppo who had gone into exile with the Habiru in Canaan, waiting seven years for a chance to take back what he had lost.',
+      what: 'One account calls him king of Alalakh with a reign written c. 1490–1465 BC, or around 1450 BC, and says he is known mainly from an inscription on his statue found at Alalakh by Leonard Woolley in 1939. The other, writing of the town itself, finds in a towered palace the record of several successive rulers, one of whom, Idrimi, ruled for 30 years and probably died about 1450 BCE. The reign lengths match; the two calendars of his days do not, so the shared point is the thirty-year rule, not a fixed accession year.',
+      consequence: 'Alalakh kept its place as a border town under its new house, and its name outlived it in documents: a fugitive slave treaty between Idrimi of Alalakh, now Tell Atchana, and Pillia of Kizzuwatna, now Cilicia, survives beside the statue. The mound’s later burning at the hands of the Sea Peoples falls to the century after his death.',
+    },
+    university: {
+      cause: 'Two bodies of evidence meet on one mound in the Amuk plain. The statue inscription recovered in 1939 dictates a life story: dispossession, seven years with the Habiru of Canaan, then a sea-borne seizure of the town and its throne. The dig report of the settlement speaks more dryly, of a towered palace passed among successive masters, of a place repeatedly plundered for its border situation and rebuilt each time. Neither text is the other’s copy, and the reconstruction of the early fifteenth century behind them differs from school to school.',
+      what: 'The chronology shows the fault line. One tradition places the reign around 1490 to 1465 BC, a second reading inside the same article gives roughly 1450, and the town’s encyclopedia entry records thirty years of rule closing with a death about 1450 BCE. A long reign with a late start and a short reign with an early start both fit those words, so the common claim kept here is a thirty-year kingship seated at Alalakh in the fifteenth century, anchored by a statue that names itself.',
+      consequence: 'The afterlife of his house is documentary. His people’s treaties traveled, as the fugitive slave treaty with Pillia of Kizzuwatna shows, pairing Alalakh with its modern mound Tell Atchana, and the town held its wealth through raiding seasons long after his death, until the Sea Peoples destroyed it shortly after 1200 BCE. That final fire and the empty centuries that follow in the stratigraphy belong to a different chapter.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Idrimi', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Alalakh', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Alalakh', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const idrimiAlalakhPlace: EraLine = {
+  id: 'idrimi_alalakh_place',
+  name: 'Alalakh',
+  from: '-1450',
+  to: '-1450',
+  domain: 'land',
+  mover: 'Alalakh',
+  summary: 'Idrimi, an exile of the house of Aleppo, seized Alalakh and ruled the border town for thirty years.',
+  waypoints: [{ name: 'Alalakh', lat: 36.2383691, lng: 36.3835542 }],
+  sources: idrimiAlalakh.sources,
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
   thutmoseMitanni,
+  idrimiAlalakh,
   suppiluliumaWashukanni,
   mursiliBabylon,
   kadesh1274,
   kadeshTreaty1258,
+  israelStele1208,
 ];
 
 export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
@@ -523,9 +619,11 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   hammurabiLarsaPlace,
   hammurabiMariPlace,
   thutmoseMitanniPlace,
+  idrimiAlalakhPlace,
   mursiliBabylonMarch,
   perRamessesKadesh1274,
   kadeshTreaty1258Place,
+  israelStele1208Place,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -536,4 +634,6 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 1 },
   { lineId: 'per_ramesses_kadesh_1274', eventId: 'kadesh_1274', at: 1 },
   { lineId: 'kadesh_treaty_1258_place', eventId: 'kadesh_treaty_1258', at: 0 },
+  { lineId: 'idrimi_alalakh_place', eventId: 'idrimi_alalakh', at: 0 },
+  { lineId: 'israel_stele_1208_place', eventId: 'israel_stele_1208', at: 0 },
 ];
