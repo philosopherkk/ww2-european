@@ -544,6 +544,55 @@ const salamis306Place: EraLine = {
   sources: salamis306.sources,
 };
 
+export const rhodes305: EraEvent = {
+  id: 'rhodes_305',
+  date: '-305',
+  precision: 'year',
+  title: 'The siege of Rhodes fails and its attacker wins a name',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Rhodes', 'Antigonid Macedon', 'Ptolemaic Egypt'],
+  figures: [],
+  note: 'The shorter account prints the siege in one year, 305, and gives the year 306 for the naval victory at Salamis in Cyprus; the longer account dates the siege 305 to 304 BC, so the card stands at the opening year both print. The strength of about 40,000 men and 170 ships, the named Rhodian defenders, and the erection of the Colossus come from the longer account alone. The two accounts agree on the place, the failure of the assault, and the surname the commander won from it.',
+  mapNote: 'Rhodes is the place both accounts name, pinned to the modern city row on the island. The siege was an investment of that one place, and no march or approach is shared between the two, so nothing is drawn.',
+  levels: {
+    primary: {
+      cause: 'After Alexander died, his generals fought each other for his empire, and one of them sent a great army and fleet to force the island city of Rhodes to join his side against Egypt.',
+      what: 'In 305 BC that army began a long siege of Rhodes. The Rhodians held out with help from Egypt, and in 304 the besiegers gave up and sailed away. The longer account enters the result as a Rhodian victory.',
+      consequence: 'Rhodes kept its own government and stayed out of the general’s hands, and the city later raised the great statue called the Colossus. The commander who failed at the walls became known by a new name meaning the Besieger.',
+    },
+    secondary: {
+      cause: 'The shorter account places the siege inside one general’s career. He was unsuccessful against Ptolemy I Soter, satrap of Egypt, and against the Nabataeans, liberated Athens from the Macedonian Cassander in 307 BC, and in 306 decisively defeated Ptolemy at Salamis in Cyprus. The Rhodian operation follows that victory, and the longer account supplies the parties: the Antigonid side against Rhodes, with the Ptolemaic Kingdom ranged beside the island.',
+      what: 'The siege ran across two years. The longer account dates it 305 to 304 BC, locates it at Rhodes, and lists the force at about 40,000 men with 170 ships under Demetrius, opposed by Rhodian commanders including an architect credited with the city’s defences. The shorter account compresses all of it into a single clause, calling it an unsuccessful siege of Rhodes in 305, and from that failure alone it derives the surname Poliorcetes, meaning the Besieger.',
+      consequence: 'Both accounts agree the assault did not take the city. The longer one records the outcome as a Rhodian victory and notes that the Colossus of Rhodes was erected afterwards, a monument to survival rather than to the attacker. The shorter one keeps the siege as a biographical detail, the source of a nickname, and moves straight on to the battle of Ipsus in 301, where the attacker’s father was killed.',
+    },
+    university: {
+      cause: 'Read together, the two accounts show how a single episode can be dated, sized and explained by different kinds of evidence. The longer is an article on one siege, drawing its strength figures and its list of commanders from an ancient narrative tradition in which the numbers for the Antigonid army and fleet are transmitted with wide variation, so they are quoted with caution. The shorter is a biography built on the careers of the Successors, and its dating device prints the siege in one year, 305, while the siege itself ran into 304. The disagreement is not about the event but about what a date means: an opening year in a career narrative, against a two-year span in a campaign article.',
+      what: 'The asymmetries shape what can be claimed. The nickname is the only interpretive point the two share, and both treat it as earned by failure rather than success, which is itself a judgment about how the siege was remembered. The longer account names commanders, engineers and approximate strengths and assigns the result to the Rhodians with Ptolemaic help; the shorter account names none of them and reduces the fighting to the phrase unsuccessful siege of Rhodes. No assault, machine or night action is shared, so the details of how the defence worked belong to one side, and the Colossus as the city’s monument to survival is likewise one-sided.',
+      consequence: 'Historians of the Successor period use the siege as a fixed point in the war between Antigonus and Ptolemy, and as evidence that Rhodes could keep its own policy by combining its own defence with Ptolemaic sea power. Historians of memory use it for the nickname and for the Colossus, an honorific monument that reframed an attack as a civic triumph. The two uses pull in different directions: one needs the campaign, the other needs the story, and the account that supplies the story supplies almost nothing about the campaign.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Rhodes_(305_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Demetrius-I-Poliorcetes',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+const rhodes305Place: EraLine = {
+  id: 'rhodes_305_place',
+  name: 'Rhodes',
+  from: '-305',
+  to: '-304',
+  domain: 'sea',
+  mover: 'Antigonid Macedon',
+  summary: 'The Antigonid siege of Rhodes ran from 305 to 304 BC and ended with the besiegers withdrawing.',
+  waypoints: [{ name: 'Rhodes', lat: 36.4437233, lng: 28.2273690 }],
+  sources: rhodes305.sources,
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   granicus334,
   issus333,
@@ -555,6 +604,7 @@ export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   alexanderDeath323,
   corupedium281,
   raphia217,
+  rhodes305,
 ];
 
 export const ALEXANDERS_WORLD_FIGURES: EraFigure[] = [porus, ptolemyIv, antiochusIii];
@@ -571,6 +621,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   alexanderDeath323Place,
   corupedium281Place,
   raphia217Place,
+  rhodes305Place,
 ];
 
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
@@ -585,4 +636,5 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'persian_gate_330_place', eventId: 'persian_gate_330', at: 0 },
   { lineId: 'susa_persepolis_330', eventId: 'persian_gate_330', at: 1 },
   { lineId: 'salamis_306_place', eventId: 'salamis_306', at: 0 },
+  { lineId: 'rhodes_305_place', eventId: 'rhodes_305', at: 0 },
 ];
