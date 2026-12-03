@@ -201,9 +201,57 @@ export const pollentia402Links: EraLink[] = [
   { lineId: 'pollentia_402_place', eventId: 'pollentia_402', at: 0 },
 ];
 
+export const amida_359: EraEvent = {
+  id: 'amida_359',
+  date: '0359',
+  precision: 'year',
+  title: 'Siege of Amida',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Roman Empire', 'Sasanian Empire'],
+  figures: [],
+  note: 'Both accounts date the siege to AD 359. The seventy-three-day count of the blockade is printed by only one account, so the date stays at the year. Amida is the only place both name for the event, and neither gives an ordered pair of towns for the advance, so the map takes a single point.',
+  mapNote: 'Amida, the Roman frontier city at modern Diyarbakır in Turkey, where the long Sasanian siege ended in sack and deportation; the article prints the coordinates of the town.',
+  levels: {
+    primary: {
+      cause: 'In AD 359 the Sasanian king Shapur II invaded the eastern Roman provinces, hoping to catch the emperor Constantius II far away in the west.',
+      what: 'Shapur II besieged the fortified frontier city of Amida, the town later called Diyarbakır, and took it after a resistance of more than two months.',
+      consequence: 'The city fell, its people were carried off, and the Roman frontier lost one of its strongest strongholds to Persia.',
+    },
+    secondary: {
+      cause: 'Amida stood on the fortified frontier between Rome and Persia and guarded the routes into Mesopotamia. In AD 359 the Sasanian army under Shapur II invaded the eastern Roman provinces, and one account explains that the king meant to exploit the absence of the emperor Constantius II, who was watching affairs in the west. A second account reaches the same year by a different road, noting a Roman embassy that failed to dissuade Shapur from attacking Mesopotamia at all.',
+      what: 'Shapur attacked Syria and laid siege to Amida. One account counts seventy-three days between the investment and the fall of the city, the longest sustained assault on a Roman frontier town in this war. After the breach the city was pillaged and its population deported, a severity one account ties to the death of the son of King Grumbates, the Xionite chief who had joined the invasion, during the fighting before the walls.',
+      consequence: 'Amida passed out of Roman hands and its people were scattered, a blow the eastern empire remembered for a generation. The fall of so strong a place shaped Roman strategy in the years that followed, and it remained a grievance when Roman armies next crossed the frontier to settle accounts with Persia.',
+    },
+    university: {
+      cause: 'The siege belongs to the war that followed the death of Constantine I, when the eastern frontier was contested town by town. One account frames Shapur II’s decision in strategic terms: the emperor Constantius II was absent superintending affairs in the west, and the frontier armies lacked his direction. The other sets the campaign inside the long struggle between Rome and the Sasanian state and dates the blow to the same year without dwelling on Roman internal politics. Both make the invasion a deliberate choice rather than a border raid, and both place the weight of it on the frontier city that stood in the road into Mesopotamia.',
+      what: 'The shared event is a set-piece siege of a frontier garrison town, and the accounts agree on its outline: a great army under the Great King, a city with a Roman garrison, and a fall followed by sack and removal of the population. One account supplies the calendar of the blockade, seventy-three days from investment to breach, and a motive for the harshness afterward, the death of the son of the Xionite king Grumbates before the walls. The other notes the capture of the city in its survey of the king’s reign. The engineering of the assault, towers and mines and the defenders’ counterworks, is richer in one telling than in the other, yet neither contradicts the shared frame of year, place, commander, and outcome.',
+      consequence: 'The loss of Amida stripped the Roman frontier of its keystone fortress and gave Sasanian strategy a proof that the eastern system could be broken by patience rather than by raid. Deportation peopled Sasanian lands with Roman captives and set a pattern the next campaigns would repeat. Roman memory of the sack lasted until the emperor Julian crossed the same frontier in 363 with revenge as his stated purpose, and Amida, long rebuilt as Diyarbakır, kept its walls as a monument to the siege.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Amida_(359)', publisher: 'Wikipedia' },
+    { url: 'https://www.iranicaonline.org/articles/shapur-ii/', publisher: 'Encyclopaedia Iranica' },
+  ],
+};
+
+const amida359Place: EraLine = {
+  id: 'amida_359_place',
+  name: 'Amida',
+  from: '0359',
+  to: '0359',
+  domain: 'land',
+  mover: 'Sasanian Empire',
+  summary:
+    'In AD 359 the Sasanian army under Shapur II invested the Roman frontier city of Amida and took it after a long blockade.',
+  waypoints: [{ name: 'Amida', lat: 37.917, lng: 40.217 }],
+  sources: amida_359.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   watling_street_61,
   mons_graupius_84,
+  amida_359,
   pollentia_402,
 ];
 
@@ -216,6 +264,9 @@ export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
   alaric_i,
 ];
 
-export const ROMAN_EMPIRE_LINES: EraLine[] = [pollentia402Place];
+export const ROMAN_EMPIRE_LINES: EraLine[] = [amida359Place, pollentia402Place];
 
-export const ROMAN_EMPIRE_LINKS: EraLink[] = [...pollentia402Links];
+export const ROMAN_EMPIRE_LINKS: EraLink[] = [
+  { lineId: 'amida_359_place', eventId: 'amida_359', at: 0 },
+  ...pollentia402Links,
+];
