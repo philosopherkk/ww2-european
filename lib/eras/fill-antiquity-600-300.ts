@@ -522,13 +522,17 @@ export const dariusIii: EraFigure = {
 
 const babylon539Place: EraLine = {
   id: 'babylon_539_place',
-  name: 'Babylon',
+  name: 'Persian advance from Opis to Babylon',
   from: '-539-10',
   to: '-539-10',
   domain: 'land',
   mover: 'Persia',
-  summary: 'In October 539 BCE Cyrus entered Babylon and took Nabonidus, the city’s king.',
-  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  summary:
+    'In October 539 BCE the Persian army defeated the Babylonians at Opis, marched on and took Babylon without a battle, and captured Nabonidus, king of Babylon.',
+  waypoints: [
+    { name: 'Opis', lat: 33.0946356, lng: 44.5229272 },
+    { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
+  ],
   sources: babylon539.sources,
 };
 
@@ -857,7 +861,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'mycale_479_place', eventId: 'mycale_479', at: 0 },
   { lineId: 'nemea_394_place', eventId: 'nemea_394', at: 0 },
   { lineId: 'leuctra_371_place', eventId: 'leuctra_371', at: 0 },
-  { lineId: 'babylon_539_place', eventId: 'babylon_539', at: 0 },
+  { lineId: 'babylon_539_place', eventId: 'babylon_539', at: 1 },
   { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 1 },
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 0 },
   { lineId: 'salamis_480_place', eventId: 'salamis_480', at: 0 },
