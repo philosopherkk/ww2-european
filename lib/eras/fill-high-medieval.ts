@@ -1426,3 +1426,38 @@ export const enricoDandolo: EraFigure = {
     },
   ],
 };
+
+export const antioch1098: EraEvent = {
+  id: "antioch_1098",
+  date: "1098-06-03",
+  precision: "day",
+  title: "The First Crusade Takes Antioch",
+  kind: "siege",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Crusaders", "Seljuk Empire"],
+  figures: [],
+  note: "Both families date the fall of the city to 3 June 1098, so that is the day on the card. One account runs the whole affair from 20 October 1097 to 28 June 1098, because a second siege by the relief army under Kerbogha lasted until the 28th, and it dates the crusader arrival to 21 October while the other prints 20 October. The guard who handed over the tower in the wall is named in only one family, which also wavers on his motive and records money and a title promised to him, so the naming stays reported there rather than asserted here; the scaling of the tower and the nearby postern appear in the same single account. No march is drawn: the siege is the event, and neither family orders the road either host took to the walls.",
+  mapNote: "Antioch, on the slopes above the Orontes valley, the site of modern Antakya in southern Turkey. The fighting stayed inside that circuit and its immediate ground: the Tower of the Two Sisters in the wall, the citadel the garrison held, and the plain outside where Kerbogha’s relief army met defeat in June 1098.",
+  levels: {
+    primary: {
+      cause: "The First Crusade marched toward Jerusalem through Syria. Antioch stood on that road and controlled supplies, reinforcements and retreat. Its Seljuk governor stored food and begged his neighbours for help.",
+      what: "The Crusaders camped outside the walls for eight months and starved alongside the city inside. In June 1098 a guard named Firouz let a small party climb the Tower of the Two Sisters at night, and the defences were opened.",
+      consequence: "A Turkish relief army shut the Crusaders back in, but they beat it off within days. Bohemond kept the city and became its first prince, and the road to Jerusalem opened again.",
+    },
+    secondary: {
+      cause: "Antioch was one of the great cities of the Levant and a patriarchal seat of Christianity, ringed by an enormous circuit of Byzantine walls bristling with towers. An army marching from Constantinople to Jerusalem could not safely leave it behind, because whoever held the place controlled supply, reinforcement and any line of retreat. Yağısıyan, the Seljuk governor, expected a blow, filled his granaries and wrote urgently to the Turkish rulers of Damascus, Aleppo and Mosul. The Crusaders arrived in the autumn of 1097 and sat down outside without the numbers to starve so great a city.",
+      what: "The blockade dragged through winter. Hunger and disease thinned the besiegers almost as badly as the garrison, and desertion spread. Bohemond of Taranto turned despair into a bargain by treating secretly with Firouz, an Armenian guard responsible for the Tower of the Two Sisters, who wanted money and rank. Bohemond extracted a promise of lordship from his colleagues and profited from Kerbogha wasting three weeks before Edessa. On the night of 2 June a scaling party seized the tower, opened a side opening to men hidden in the rocks, and overwhelmed the alerted guard.",
+      consequence: "Taking the walls invited a greater danger. Kerbogha arrived with an enormous Turkish host and invested the city that was already short of food, and only the crusader sortie of 28 June 1098 turned the gamble into a conquest. Then the winners quarrelled over the prize. Alexios I, told the venture was lost, halted his relief army at the frontier, and the Franks judged themselves released from their oaths. Bohemond flew his standard from the citadel, and the main host marched south to Jerusalem early in 1099, leaving him behind as the first Latin prince of Antioch.",
+    },
+    university: {
+      cause: "Antioch was the strategic hinge of the overland road from Constantinople to Palestine, set on the slopes of the Orontes valley and covered by a Byzantine circuit whose several hundred bastions had defeated earlier assaults. Possession of so large a place decided whether a western host could be resupplied, could receive detachments from the coast, or could withdraw in any order. The Seljuk governor read the threat correctly, hoarding grain while soliciting aid from the emirs of Damascus, Aleppo and Mosul, on the calculation that an investiture in winter Syria would exhaust the countryside long before the masonry failed. For the crusading leadership the arithmetic was equally brutal: to march on with the capital unconquered at their rear was to surrender their provisions, their reinforcements and their retreat.",
+      what: "The operation unfolded as two sieges in sequence rather than one. During the first, from October 1097, attrition worked against the investors too, and by spring 1098 starvation was killing one crusader in seven while prominent nobles slipped away. Bohemond converted that collapse into opportunity by opening private negotiations with Firouz, an Armenian guard holding the sector called the Tower of the Two Sisters, and by binding his rivals to a bargain that handed the city to whoever entered it first. Kerbogha detour to Edessa bought the weeks required. In the early hours of 3 June 1098 a scaling party took the tower, a neighbouring postern was unbarred for troops hidden in the spurs, and the garrison was cut down despite having been warned.",
+      consequence: "The breach resolved nothing politically. Kerbogha closed the ring almost at once, and only his defeat in open battle on 28 June 1098 converted a lucky escalade into a durable conquest. The deeper effect was the rupture between the crusade and Byzantium: Alexios I, misled by deserters who judged the enterprise doomed, stopped his column on the frontier, and the leaders argued his abandonment voided every oath sworn at Constantinople. Bohemond therefore retained Antioch under his own hand, a Latin lordship imposed on a Greek, Syrian and Armenian population, while Raymond of Saint-Gilles led the battered host south in January 1099. The settlement of the northern road was postponed to the treaties of 1108.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Antioch", publisher: "Wikipedia" },
+    { url: "https://www.britannica.com/topic/First-Crusade", publisher: "Britannica" },
+    { url: "https://www.britannica.com/biography/Bohemond-I", publisher: "Britannica" },
+  ],
+};

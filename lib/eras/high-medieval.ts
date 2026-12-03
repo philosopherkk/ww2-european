@@ -3,6 +3,7 @@ import {
   ainJalut1260,
   alfonsoViii,
   alpArslan,
+  antioch1098,
   arsuf1191,
   baybars,
   benevento1266,
@@ -443,6 +444,19 @@ const episode: EraEpisode = {
   ],
 };
 
+const antiochPoint = battlePoint(
+  'antioch_1098_place',
+  'Antioch',
+  'antioch_1098',
+  '1098-06-03',
+  'Crusaders',
+  'On 3 June 1098 the First Crusade took Antioch after a siege of nearly eight months, when a guarded tower in the circuit wall was surrendered to Bohemond of Taranto.',
+  36.2025574,
+  36.1640991,
+  'land',
+  antioch1098.sources,
+);
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -598,6 +612,15 @@ export const HIGH_MEDIEVAL = {
       lines: [yamenPoint.line],
       figures: [kublaiKhan],
       links: yamenPoint.links,
+    },
+    {
+      id: 'antioch-1098',
+      title: 'The Siege of Antioch',
+      monthLabel: 'June 1098',
+      events: [antioch1098],
+      lines: [antiochPoint.line],
+      figures: [],
+      links: antiochPoint.links,
     },
   ] as EraEpisode[],
 };
