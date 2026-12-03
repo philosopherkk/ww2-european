@@ -493,6 +493,54 @@ const rome410Place: EraLine = {
   sources: rome_410.sources,
 };
 
+export const carnuntum308: EraEvent = {
+  id: 'carnuntum_308',
+  date: '0308',
+  precision: 'year',
+  title: 'The tetrarchy patched up at Carnuntum',
+  kind: 'diplomacy',
+  fronts: ['danube'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: 'Both families date the meeting to 308 and both agree Galerius summoned his two predecessors to a Danube town to repair the settlement and forced Maximian from power a second time. One page prints the day, 11 November, which the other does not, so the date is kept to the year. The account of the reigns that precedes the meeting dates the fall of Severus to 306 and the other to 307, a disagreement about an emperor already dead before the meeting, so no year for him is asserted. Ranks given afterwards are shared, Licinius raised and Constantine reduced, but one family counts Licinius among those present and the other names only three rulers, so the gathering is described as a meeting of the senior rulers without a roll. The refounded legionary fortress and its rededicated shrine are drawn from the site article and belong to the town, and no march is drawn between the rulers homes.',
+  mapNote: 'Carnuntum, the Danube crossing and legionary town of the Roman province Pannonia Prima, lying at today’s Petronell-Carnuntum in Lower Austria. The meeting and the rededicated Mithraic shrine both belong to the town itself, not to open ground outside its walls.',
+  levels: {
+    primary: {
+      cause: 'The four-ruler system built by Diocletian fell apart. Usurpers seized Rome, and an old emperor came back to claim the throne again. Galerius called a meeting to fix who ruled where.',
+      what: 'Senior and junior rulers met at Carnuntum on 11 November 308. Maximian was made to give up power for the second time. Licinius became Augustus in the West, and Constantine was pushed down to caesar.',
+      consequence: 'Almost no one accepted the deal. Constantine went on calling himself Augustus anyway. Maxentius kept Italy, and quarrels among the rulers dragged on for another four years.',
+    },
+    secondary: {
+      cause: 'Diocletian and Maximian both laid down power in May 305, and the pairing of two senior with two junior emperors unravelled inside eighteen months. Soldiers at York acclaimed Constantine, while Maxentius, Maximian’s own son, took Rome with praetorian backing and drew his father out of retirement to share the title. Expeditions sent by Galerius to recover Italy both failed, and the western senior emperor Severus died in custody. By late 308 several men claimed imperial rank at once, so Galerius invited the two retired founders to a Danube garrison town to settle who was legitimate.',
+      what: 'The gathering opened at Carnuntum, a town of Pannonia Prima standing on the Danube, on 11 November 308. Diocletian came back into public life in person to sit in judgement on his former colleague Maximian, who had taken the purple to back his son. The terms were blunt: Maximian retired permanently, Maxentius was again ruled a usurper, and Constantine dropped back to caesar for a second time. Galerius then raised his old companion Licinius to augustus in the West, handing him Thrace, Pannonia and Illyria together with the task of removing Maxentius.',
+      consequence: 'The settlement satisfied hardly anyone who sat through it. Constantine ignored his demotion and put the higher title on his coinage while his colleagues still wrote him down as caesar. Maximinus Daza, angry at being passed over for Licinius, pressed for promotion too, and by 310 five men carried the full rank. Maxentius kept Italy untouched, because Licinius never marched against him. Maximian, still resentful, attempted one final coup at Arles in 310 and was driven to suicide, bringing Constantine into open war with his son.',
+    },
+    university: {
+      cause: 'Tetrarchic authority rested on a fragile fiction: rank flowed from nomination and acclamation rather than heredity, so every abdication reopened the question of who could name a successor. The retirement of Diocletian and Maximian in 305 produced a neat college of four, but the death of Constantius at York in 306 allowed his soldiers to substitute dynastic claim for appointment, while Maxentius, acclaimed by the praetorians in Rome, held the capital and the African grain. Galerius lost both Italian expeditions, and Severus, the augustus he had imposed on the west, died in captivity in 307. What remained was a college with no agreed procedure for settling precedence, so Galerius summoned the retired founders to a Danube town to reassert nomination over acclamation and isolate Maxentius.',
+      what: 'The conference of 11 November 308 at Carnuntum, a Danubian legionary town in Pannonia Prima, drew weight from theatre rather than arms: coaxing the aged Diocletian out of private life lent the proceedings a founder’s authority instead of Galerius’ pressure alone. Its resolutions then reversed the facts on the ground. Maximian, who had resumed the purple in 307 beside his son, was compelled to abdicate again and for good; Maxentius, who actually governed Italy, was branded a usurper; Constantine, already styling himself augustus, was demoted a second time to caesar; and Licinius, a companion of Galerius from the Danube, was created augustus of the West with Thrace, Pannonia and Illyria plus a commission against Maxentius. The emperors also rededicated a Mithraic shrine to the absent caesars, a cultic claim of concord struck as the settlement was already breached.',
+      consequence: 'Because the arrangement drew its force from the consensus of men whose claims it denied, it failed as a working order almost at once. Constantine treated the demotion as a dead letter, issuing coinage in the style of augustus while Galerius and Licinius still recorded him as caesar; Maximinus Daza, irritated that promotion had gone to Licinius, extracted equal recognition by 310, so the college held five augusti at once, the inflation the meeting meant to prevent. Maxentius survived because Licinius, commissioned to overthrow him, stayed inside his provinces and never crossed the Alps. The last arbitrator vanished with Maximian’s failed coup at Arles in 310 and his death; his son’s quarrel with Constantine was settled by invasion in 312. Carnuntum marks the exhaustion of appointment by retirement and nomination, leaving acclamation by army and dynasty as the operative route to power.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Conference_of_Carnuntum', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Carnuntum', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Galerius', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Maximian', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const carnuntum308Place: EraLine = {
+  id: 'carnuntum_308_place',
+  name: 'Carnuntum on the Danube',
+  from: '0308',
+  to: '0308',
+  domain: 'land',
+  mover: 'Roman Empire',
+  summary: 'Carnuntum, a legionary fortress and Danube crossing in Pannonia, was the meeting place where in 308 the senior Roman rulers reset the tetrarchy after the death of one emperor and the usurpation of another.',
+  waypoints: [{ name: 'Carnuntum', lat: 48.1141485, lng: 16.8657834 }],
+  sources: carnuntum308.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   watling_street_61,
   mons_graupius_84,
@@ -503,6 +551,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   pollentia_402,
   masada_73,
   rome_410,
+  carnuntum308,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -522,6 +571,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   pollentia402Place,
   masada73Place,
   rome410Place,
+  carnuntum308Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
@@ -531,5 +581,6 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'rome_410_place', eventId: 'rome_410', at: 0 },
   { lineId: 'antioch_272_place', eventId: 'antioch_272', at: 0 },
   { lineId: 'palmyra_272_march', eventId: 'palmyra_272', at: 2 },
+  { lineId: 'carnuntum_308_place', eventId: 'carnuntum_308', at: 0 },
   ...pollentia402Links,
 ];
