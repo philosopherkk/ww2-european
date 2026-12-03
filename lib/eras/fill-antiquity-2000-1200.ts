@@ -698,6 +698,52 @@ const shalmaneserMitanniPlace: EraLine = {
   sources: shalmaneserMitanni.sources,
 };
 
+export const shamshiAdadMari: EraEvent = {
+  id: 'shamshi_adad_mari',
+  date: '-1796',
+  precision: 'year',
+  title: 'Mari falls to Shamshi-Adad I of Ekallatum',
+  kind: 'invasion',
+  fronts: ['anatolia_and_levant', 'asia'],
+  countries: ['Mari', 'Assyria'],
+  figures: ['zimri_lim'],
+  note: "The two accounts date this reign differently and neither dates the occupation beyond an approximation. Wikipedia prints a reign of c. 1809 to c. 1776 BC and puts the seizure of Mari at around 1796 BC; Encyclopaedia Britannica gives c. 1813 to c. 1781 BC. The order of the opening years comes from the Mari Eponyms Chronicle, whose notice under 1790 BC records the seizure of Shuprum, a caravan station whose identification is not settled. The year-name evidence gives no fixed year for the march on Mari, so the card keeps the century’s approximation rather than choosing between the two reign lengths. His own title at Assur, governor rather than king, is taken from building inscriptions found near the temple there.",
+  mapNote: "The point sits at Mari, named in the same order with Ekallatum by both accounts as a city where his sons were made viceroys; Ekallatum has no accepted mound to fix, so nothing is drawn north-west of the river.",
+  levels: {
+    primary: {
+      cause: "Mari sat on the caravan road between Anatolia and Mesopotamia, and Shamshi-Adad of Ekallatum wanted it. Its own king was murdered and his heir ran away.",
+      what: "He moved in around 1796 BCE and took the city without annexing it. He put his second son Yasmah-Adad on the throne there, and his eldest son Ishme-Dagan at Ekallatum.",
+      consequence: "A foreigner had built a wide kingdom up the Euphrates. His sons ruled two of its cities, and his grandson lost Mari within a generation.",
+    },
+    secondary: {
+      cause: "Yahdun-Lim of Mari had quarrelled with the new power in Assyria, and around 1798 BC he was murdered by his own servants, possibly on Shamshi-Adad’s orders. His heir Zimri-Lim was driven out to Yamhad, and the city stood divided in the confusion that followed. For Shamshi-Adad, who had inherited a throne at Ekallatum and was no Assyrian by origin, Mari was the prize that turned a march-kingdom into a state, for it held the caravan road running from Anatolia down to Babylonia.",
+      what: "He occupied the city around 1796 BC and left a king in it. His second son Yasmah-Adad took the throne at Mari and his eldest son Ishme-Dagan took Ekallatum, while he himself kept the title of governor at Assur, a city he never claimed as king. This was family rule stretched along the Euphrates and held together by letters, since most of what survives of the kingdom was found in the archives of that very palace at Mari.",
+      consequence: "The kingdom of Upper Mesopotamia ended up bordering Hammurabi’s Babylonia, and it came apart as soon as its founder died. Mari broke away, Babylon took it in turn, and the dynasty was finished. The letters buried in the palace gave the reign its detail, while bricks inside the temple at Assur still call its founder the builder of that temple.",
+    },
+    university: {
+      cause: "The accounts disagree before they say anything at all. Wikipedia dates the reign from about 1809 to about 1776 BC, Encyclopaedia Britannica from about 1813 to about 1781 BC, and the Mari Eponyms Chronicle is the only ground for the order of the opening years, its list of officials carrying a notice under 1790 BC in which Shuprum was seized. The occupation of Mari at about 1796 BC is one chronology’s reading of those lists. The man himself was Amorite by name, had been driven into exile at Babylon, and took the throne of Assyria as a foreigner.",
+      what: "The seizure of Mari is the act both accounts print in the same order, Ekallatum named first and Mari second as the two cities where he established sons as viceroys. Yasmah-Adad’s correspondence shows a young king with no army of his own, steered by his father’s advisers, and Ishme-Dagan’s letters show the same dependence from Ekallatum. Assur ranked third in weight, where he styled himself governor rather than king, and the seat he kept for himself, Ubato-Enlil, has not been located with certainty.",
+      consequence: "Since the state was a family arrangement rather than a bureaucracy, it perished with the family’s capacity for it. Mari seceded, Babylon absorbed the middle Euphrates, and later year-names record the final demolition of the wall. What remains is unusually rich for so short a dominion: tablets from the palace give the administration in its own words, and bricks at Assur carry a building inscription written in the religious register of that older city.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Shamshi-Adad_I", publisher: "Wikipedia" },
+    { url: "https://www.britannica.com/biography/Shamshi-Adad-I", publisher: "Encyclopaedia Britannica" },
+  ],
+};
+
+const shamshiAdadMariPlace: EraLine = {
+  id: 'shamshi_adad_mari_place',
+  name: 'Shamshi-Adad I takes Mari',
+  from: '-1796',
+  to: '-1796',
+  domain: 'land',
+  mover: 'Assyria',
+  summary: "Around 1796 BC Shamshi-Adad I occupied Mari and set his son Yasmah-Adad on its throne, having already placed Ishme-Dagan at Ekallatum.",
+  waypoints: [{ name: 'Mari', lat: 34.5501345, lng: 40.8884266 }],
+  sources: shamshiAdadMari.sources,
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -710,6 +756,7 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   kadesh1274,
   kadeshTreaty1258,
   israelStele1208,
+  shamshiAdadMari,
 ];
 
 export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
@@ -735,6 +782,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   perRamessesKadesh1274,
   kadeshTreaty1258Place,
   israelStele1208Place,
+  shamshiAdadMariPlace,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -749,4 +797,5 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'saushtatar_ashur_place', eventId: 'saushtatar_ashur', at: 0 },
   { lineId: 'shalmaneser_mitanni_place', eventId: 'shalmaneser_mitanni', at: 0 },
   { lineId: 'israel_stele_1208_place', eventId: 'israel_stele_1208', at: 0 },
+  { lineId: 'shamshi_adad_mari_place', eventId: 'shamshi_adad_mari', at: 0 },
 ];
