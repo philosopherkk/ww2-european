@@ -369,6 +369,40 @@ export const tyre332: EraEvent = {
   ],
 };
 
+export const gaza332: EraEvent = {
+  id: 'gaza_332',
+  date: '-332',
+  precision: 'year',
+  title: 'Siege of Gaza',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Macedon', 'Persia'],
+  figures: [],
+  note: 'Both accounts put the siege in 332 BC on the road from Tyre to Egypt; one prints October, the other gives two months of resistance before Egypt in November, so the date is kept to the year. The commander Batis, the Arab mercenaries, and the strength figures come from one account only and are named there, not in the shared retelling.',
+  mapNote: "Gaza, the mound town on the coastal road between Phoenicia and Egypt, besieged by Alexander in 332 BC; the point sits on the modern city that grew over the ancient mound.",
+  levels: {
+    primary: {
+      cause: 'Gaza guarded the coastal road into Egypt, and its Persian commander refused to open the gates after Alexander took Tyre.',
+      what: 'In 332 BC Alexander raised mounds against the city, was wounded in the shoulder during a sortie, and used engines brought from Tyre to breach the walls.',
+      consequence: 'The town was stormed and its people killed or sold, and the road south into Egypt lay open with no hostile garrison left behind him.',
+    },
+    secondary: {
+      cause: 'Gaza stood on a high mound above the caravan road where Egypt met the Mediterranean coast, the last fortified point before the Nile Delta. Its commander, warned that the army was moving south now that Tyre had fallen, drew in supplies and prepared to hold out for a long blockade. He had far fewer men than the army marching against him, and one tradition credits the garrison with Arab mercenaries from the pastoral country to the south and east.',
+      what: 'Alexander pitched camp on the southern side, where the walls looked weakest, and raised mounds although his engineers doubted the ground would carry them. The defenders broke out against the machines and Alexander was hurt in the shoulder while leading his shield bearers into the counterattack. Siege engines from Tyre arrived and were turned on the walls; after three failed attempts the Macedonians forced an entrance and met stubborn fighting inside.',
+      consequence: 'One account says the resistance held Alexander for two months, and the storming ended in a massacre in which the male population was put to the sword and the women and children were sold as slaves. The commander who had refused to yield was put to death. Alexander then went on into Egypt by the coast, secure at his back, and the place never again barred an army passing that way.',
+    },
+    university: {
+      cause: 'The strategic weight of Gaza lay in logistics rather than in its walls: it commanded the only practicable coastal route between Phoenicia and Egypt, and a hostile garrison there threatened the line of communications of an army advancing on the Nile. Its satrap’s commander judged correctly that the Macedonians must come that way after reducing Tyre, and provisioned the place for a long defence. One tradition also stresses that Arab mercenaries fought in the garrison, a sign the Persian satrapy drew on the pastoral country to the south and east, and one reckoning puts the garrison at 15,000 against 45,000 attackers.',
+      what: 'The narrative both accounts preserve is a short coastal campaign that turned into an unusually costly siege. Alexander invested the mound from the south, built siege mounds despite the doubts of his engineers, and lost his momentum to a sortie in which he was wounded in the shoulder; the engines from the Tyre operation arrived late and did the decisive work. One account then adds a piece of theatre absent from the other, the commander Batis dragged alive behind a chariot around the walls, in an episode modelled on Achilles and Hector, provoked by his refusal to kneel.',
+      consequence: 'The fall of Gaza settled the flank and made the entry into Egypt in late 332 BC possible without a hostile force in the rear. The casualty figures transmitted by the two accounts are irreconcilable, with battle losses counted now on the defenders and now on the attackers, so only the outcome is secure. What remained was the reputation of the place: a garrison that chose extermination over surrender, and a king who was willing to make an example of a town that had made him pay for the road.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Gaza_(332_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Alexander-the-Great', publisher: 'Britannica' },
+  ],
+};
+
 export const persianGate330: EraEvent = {
   id: 'persian_gate_330',
   date: '-330',
@@ -403,6 +437,40 @@ export const persianGate330: EraEvent = {
   ],
 };
 
+export const salamis306: EraEvent = {
+  id: 'salamis_306',
+  date: '-306',
+  precision: 'year',
+  title: 'Battle of Salamis (Cyprus)',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Macedon', 'Egypt'],
+  figures: [],
+  note: 'Not the 480 BC fight in the Saronic Gulf: this Salamis is the town on the Cypriot coast, named so by both accounts. One traces the name Besieger to the siege that preceded the battle, the other to Rhodes later, so the title is left out of the shared retelling. The printed coordinates give the town, so the point sits there and the sea fight is left where no source fixes it.',
+  mapNote: "Salamis on the Cypriot east coast, the ancient town whose harbour stood beside the sea fight of 306 BC; the point sits on the historic site rather than on any claim about where the hulls sank.",
+  levels: {
+    primary: {
+      cause: 'Two of Alexander’s generals were fighting for his empire, and one of them held the rich island of Cyprus as a base for raids.',
+      what: 'In 306 BC Demetrius landed on Cyprus with a large fleet and destroyed the relieving armada of Ptolemy off the coast.',
+      consequence: 'Ptolemy lost his fleet, his brother gave up the town, and the whole island passed to the Antigonids.',
+    },
+    secondary: {
+      cause: 'Ptolemy had seized Cyprus and used its harbours to strike at Antigonid ground in Asia Minor and the Levant, so the island had to be wrested from him. Antigonus sent his son against it with a large fleet, and the defence was held by a brother of Ptolemy, who governed the island for him; the ship count is the longer account’s own figure.',
+      what: 'One account gives the land side of the campaign: Demetrius landed on the northeastern shore in 306 BC, marched to Salamis, beat the garrison in a battle, and laid siege to the town. The sea fight is what both accounts keep. Ptolemy arrived with a relief armada and was routed; the longer reckoning counts 80 ships lost, 40 taken, and over a hundred transports with some 8,000 soldiers aboard.',
+      consequence: 'Ptolemy withdrew to Egypt, and Menelaus surrendered the town with its garrison. The Antigonids now held Cyprus and added those crews to their own strength. The longer account adds that the victory gave Antigonus his pretext for taking the royal title, and that the other Successors copied it soon after.',
+    },
+    university: {
+      cause: 'The naval contest of the Successors turned on the islands that fed and armed their fleets, and Cyprus stood first among them. Ptolemy held it and used it as a base against the Antigonid coast of Asia Minor and the Levant; Antigonus answered by sending Demetrius with a fleet around 180 ships. One account stresses the demonstration of siegecraft at Salamis that later earned Demetrius the name Besieger.',
+      what: 'After landing on the northeastern part of the island, Demetrius marched to Salamis, defeated Menelaus in a battle, and laid siege to the city, per one account. The Antigonid fleet then appeared and the engagement at sea followed, and the two texts agree on a decisive Ptolemaic defeat. One account gives the wreckage in detail: eighty ships lost, forty captured intact with their crews, and over a hundred transports carrying some 8,000 troops.',
+      consequence: 'The defeat broke Ptolemaic sea power for a generation; he retired to Egypt and his brother gave up the town and its garrison, and the rest of Cyprus passed to the victors. The ancient reckonings of the wreckage differ, Plutarch saying only eight ships escaped where the other tradition gives eighty lost and twenty Antigonid hulls damaged and repaired. The longer account records the political consequence as well, the victory as Antigonus’s pretext for the royal title, Demetrius raised to share it, and most of the Successors taking the same style soon after.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Salamis_(306_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Demetrius-I-Poliorcetes', publisher: 'Britannica' },
+  ],
+};
+
 const tyre332Place: EraLine = {
   id: 'tyre_332_place',
   name: 'Tyre',
@@ -414,6 +482,22 @@ const tyre332Place: EraLine = {
     'From January to July 332 BC Alexander blockaded the island city of Tyre, built a causeway to it, and took it after seven months.',
   waypoints: [{ name: 'Tyre', lat: 33.2721211, lng: 35.1964023 }],
   sources: tyre332.sources,
+};
+
+const gaza332March: EraLine = {
+  id: 'gaza_332_march',
+  name: 'Tyre to Gaza',
+  from: '-332',
+  to: '-332',
+  domain: 'land',
+  mover: 'Macedon',
+  summary:
+    'After the storming of Tyre in July 332 BC the Macedonian army marched south along the coast and invested Gaza, whose engines from Tyre breached the walls.',
+  waypoints: [
+    { name: 'Tyre', lat: 33.2721211, lng: 35.1964023 },
+    { name: 'Gaza', lat: 31.5128679, lng: 34.4581358 },
+  ],
+  sources: gaza332.sources,
 };
 
 const persianGate330Place: EraLine = {
@@ -429,11 +513,26 @@ const persianGate330Place: EraLine = {
   sources: persianGate330.sources,
 };
 
+const salamis306Place: EraLine = {
+  id: 'salamis_306_place',
+  name: 'Salamis (Cyprus)',
+  from: '-306',
+  to: '-306',
+  domain: 'sea',
+  mover: 'Macedon',
+  summary:
+    'In 306 BC Demetrius landed on Cyprus, besieged Salamis, and destroyed the fleet Ptolemy brought to relieve it off that coast.',
+  waypoints: [{ name: 'Salamis', lat: 35.1793027, lng: 33.9024929 }],
+  sources: salamis306.sources,
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   granicus334,
   issus333,
   tyre332,
+  gaza332,
   persianGate330,
+  salamis306,
   hydaspes326,
   alexanderDeath323,
   corupedium281,
@@ -446,7 +545,9 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   granicus334Place,
   issus333Place,
   tyre332Place,
+  gaza332March,
   persianGate330Place,
+  salamis306Place,
   hydaspes326Place,
   alexanderDeath323Place,
   corupedium281Place,
@@ -461,5 +562,7 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'corupedium_281_place', eventId: 'corupedium_281', at: 0 },
   { lineId: 'raphia_217_place', eventId: 'raphia_217', at: 0 },
   { lineId: 'tyre_332_place', eventId: 'tyre_332', at: 0 },
+  { lineId: 'gaza_332_march', eventId: 'gaza_332', at: 1 },
   { lineId: 'persian_gate_330_place', eventId: 'persian_gate_330', at: 0 },
+  { lineId: 'salamis_306_place', eventId: 'salamis_306', at: 0 },
 ];
