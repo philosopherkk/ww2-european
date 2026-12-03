@@ -687,8 +687,59 @@ const ebla2240Place: EraLine = {
   sources: ebla2240.sources,
 };
 
+const urukaginaLagash: EraEvent = {
+  id: 'urukagina_lagash',
+  date: '-2370',
+  precision: 'year',
+  title: 'Urukagina takes Lagash',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Lagash'],
+  figures: [],
+  note: "The year here is the chapter’s own spacing: one account prints a death in the 24th century, another a reign running in the 2370s and 2350s, and the chronology works with relative year-counts rather than absolute dates. That the inscriptions are a single reform or law code is denied by the account that edits them; they are short claim-lists in three recensions. The place of the recovered cones in a museum collection is printed by one account only.",
+  mapNote: "Lagash proper is the mound of al-Hiba, while the inscriptions of Urukagina and the end of his reign belong to its capital Girsu, the mound called Tello; the point sits on the accepted Lagash row.",
+  levels: {
+    primary: {
+      cause: "Lagash had been ruled for generations from its capital at Girsu, and after Lugalanda its ruler was Urukagina, who took in hand the sanctuaries and the dues of the state.",
+      what: "He recorded what he had changed on clay cones buried at Girsu, and the short lists on them name the officials and the exactions he did away with.",
+      consequence: "His reign ended when Lugalzagesi of Umma defeated him and sacked Lagash, leaving him the lesser title of king of Girsu.",
+    },
+    secondary: {
+      cause: "The rulers of Lagash, resident at Girsu, left a continuous line from Urnanshe down to Urukagina, the first in Mesopotamia that yields a working chronology, because texts from the reigns of Enanatum, Enmetena, Enentarzi, Lugalanda and Urukagina are dated by regnal year. Rivalry with Umma runs through that whole history, and the quarrel over the Gu’edena plain had filled the earlier reigns. By the last of them the management of the sanctuaries and the exactions of officials had become the subject of the ruler’s own inscriptions.",
+      what: "Those claims survive as short lists set into three related recensions, cut on foundation cones and a damaged plaque, mostly found at Girsu, and hard to read; one account states plainly that there is no solid evidence for a single reform or law code. What the lists do is name offices and levies and declare them ended. His titulature marks the turn of the reign: he was king of Lagash until he was defeated by Lugalzagesi in his seventh or eighth year, and after that he called himself king of Girsu, which implies a shrunken territory.",
+      consequence: "The defeat left a lament and a list of the sanctuaries Lugalzagesi had despoiled, in which the guilt of the sacrilege is laid on the invader rather than on Urukagina. Administrative texts at Lagash run on into his tenth year and then stop. His kingdom passed into that of Umma, and Umma’s was destroyed a generation later by Sargon of Akkad, who took Lugalzagesi himself. The cones recovered at Girsu are in the Louvre in one account.",
+    },
+    university: {
+      cause: "The dating of this reign is a technical question rather than a received date. Regnal-year counts give at least forty-three years from Enanatum I to the defeat of Urukagina, and since those counts are minima, the chronicle that works out the length of the dynasty prefers generation counting to arithmetic. Its dating conventions abbreviate the ruler as king of Lagash and then as king of Girsu, which is how the loss of territory is followed through the documents. One account prints a death in the 24th century, another a reign in the 2370s and 2350s, so the year used here sits a generation before the destruction of Lagash in this chapter’s dating rather than following either of them.",
+      what: "The reform texts are both the evidence and the difficulty: three recensions with differing but related wording, a main version styling him king of Lagash and datable to the earlier part of the reign, a second confined to Girsu and its neighbours Tiras and Antasur, and a third on a damaged plaque, with new fragments still surfacing in field survey at the mound. Readings of individual entries differ widely, which is why the older treatment of these lists as statutes has been abandoned. His military history is thinner still: Lagash was besieged by Uruk three times between his fourth and sixth years, and the defeat by Lugalzagesi is known from a lament and from a tablet inventory of burned sanctuaries.",
+      consequence: "Two consequences are firm. The change of title from king of Lagash to king of Girsu shows that the defeat cost him the city itself, and the same year-names fix the relative chronology of a dynasty’s end even while its absolute dates remain unsettled. The other consequence is historiographical: this reign became a favourite in the written history of law and social reform, and the newer reading of the inscriptions as claim-lists rather than legislation has quietly changed what the reign is taken to have meant.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Urukagina', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+  ],
+};
+
+const urukaginaLagashPlace: EraLine = {
+  id: 'urukagina_lagash_place',
+  name: 'Lagash',
+  from: '-2370',
+  to: '-2370',
+  domain: 'land',
+  mover: 'Lagash',
+  summary:
+    'Urukagina ruled Lagash from its capital Girsu, recorded his claims on clay cones there, and was defeated by Lugalzagesi in his seventh or eighth year.',
+  waypoints: [{ name: 'Lagash', lat: 31.418842, lng: 46.4114032 }],
+  sources: urukaginaLagash.sources,
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enmetenaUrlumma,
+  urukaginaLagash,
   lugalzagesiLagash,
   sargonLugalzagesi,
   naramSinLullubi,
@@ -715,6 +766,7 @@ export const ANTIQUITY_2600_2000_FIGURES: EraFigure[] = [
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   ebla2240Place,
   enmetenaUrlummaPlace,
+  urukaginaLagashPlace,
   lugalzagesiLagashPlace,
   gudeaLagashPlace,
   sargonLugalzagesiPlace,
@@ -730,6 +782,7 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 1 },
   { lineId: 'gudea_lagash_place', eventId: 'gudea_lagash', at: 0 },
   { lineId: 'enmetena_urlumma_place', eventId: 'enmetena_urlumma', at: 0 },
+  { lineId: 'urukagina_lagash_place', eventId: 'urukagina_lagash', at: 0 },
   { lineId: 'sargon_lugalzagesi_place', eventId: 'sargon_lugalzagesi', at: 0 },
   { lineId: 'utu_hengal_guti_place', eventId: 'utu_hengal_guti', at: 0 },
   { lineId: 'ur_nammu_dynasty_place', eventId: 'ur_nammu_dynasty', at: 0 },
