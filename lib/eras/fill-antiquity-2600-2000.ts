@@ -634,11 +634,65 @@ const ishbiErraIsinPlace: EraLine = {
   sources: ishbiErraIsin.sources,
 };
 
+const ebla2240: EraEvent = {
+  id: 'ebla_2240',
+  date: '-2240',
+  precision: 'year',
+  title: 'Akkad burns the trading kingdom of Ebla',
+  kind: 'invasion',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Ebla', 'Akkadian Empire'],
+  figures: ['naramSin'],
+  note: 'One page dates the first burning of Ebla to c. 2300 BC and prints several rival theories for who did it; the other prints destruction by Naram-Sin of Akkad around 2240 BC. The card follows the second for the year and names the dispute in the higher tellings. Both pages give the same mound, Tell Mardikh in northwestern Syria, for the city.',
+  mapNote: 'Ebla lies at the mound of Tell Mardikh in northwestern Syria; the article prints the coordinates of the site.',
+  levels: {
+    primary: {
+      cause: 'Akkad was growing strong in Mesopotamia, and the rich trading city of Ebla in Syria stood in the path of its armies.',
+      what: 'An Akkadian army came against Ebla and burned its palaces, and the great trading kingdom of northern Syria came to an end.',
+      consequence: 'The kingdom vanished, and its language and its records stayed buried until modern digs read the mound of Tell Mardikh.',
+    },
+    secondary: {
+      cause: 'Ebla rose in the fertile ridge west of the Orontes, about 33 miles southwest of Aleppo, and grew rich on farming and on the transit trade that crossed northern Syria. Caravans carried its linen and wool goods, its silver and its timber, between Mesopotamia, Egypt, Anatolia and Cyprus, and the city scribes kept treaties and letters with rulers far away. When one power gathered Mesopotamia under Akkad, that web brought the two into collision.',
+      what: 'The end came in a burning: the palaces of Ebla went up in flames, and with them the kingdom that had dominated northern Syria for generations. The pages part on who struck the blow and when. One names Naram-Sin of Akkad and prints around 2240 BC; the other dates the first destruction to around 2300 BC and lists competing theories about the perpetrator, running from Mesopotamian rivals to the Akkadians themselves.',
+      consequence: 'Ebla did not die at once; the town rose again under other masters and flourished once more before a final end. But the archive of the first kingdom was sealed that day in burnt and broken tablets, and when excavators opened them in 1975 at the mound of Tell Mardikh, they yielded a Semitic tongue older than most written records and a picture of a trade world nobody had read before.',
+    },
+    university: {
+      cause: 'The story of Ebla matters because the mound rewrites the third millennium. Digs at Tell Mardikh from 1964 by the University of Rome under Paolo Matthiae brought out more than 17,000 cuneiform tablets and fragments in 1975, and the state archive they formed showed Eblaite, a western Semitic tongue, and a kingdom whose scribes wrote to Egypt, Iran and the Sumerian south. The wealth came from agriculture, from dependent towns, and from the toll of transit trade between Anatolia, Cyprus, Sumer and Egypt. Akkadian arms under Sargon and his successors pushed into the same corridor, and the dating quarrel over the burning — early chronologists once pressed it back toward 2500 BC — is itself a product of reading those tablets.',
+      what: 'Against that background the burning looks less like one named deed than an argument between pages. The longer account prints the first destruction of Ebla at c. 2300 BC, with the palace archive baked in the fire, and gathers several theories about the perpetrator; the shorter states flatly that Ebla was destroyed by Naram-Sin around 2240 BC, the end of a dominion over northern Syria, Lebanon and the edge of Mesopotamia. The two agree on substance, an armed blow out of the Mesopotamian corridor ending the first kingdom, while they differ on the king name and on which turning of the century. The violence was thorough enough to fire the sun-dried clay.',
+      consequence: 'Two legacies followed. Ebla itself was rebuilt and rebuilt again, a Middle Bronze town that perished later still, so the mound keeps several ages stacked; and the archive found near Aleppo in 1975 gave scholars their earliest large documentary kingdom in Syria and pushed back the written history of the Semitic tongues. What the burning destroyed, the clay kept, since one page credits the fire with baking the tablets whole. The ruins near Idlib are open to visitors, and a standing suggestion asks that UNESCO recognise the mound as a world heritage listing.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Ebla',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Ebla',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+const ebla2240Place: EraLine = {
+  id: 'ebla_2240_place',
+  name: 'Tell Mardikh',
+  from: '-2240',
+  to: '-2240',
+  domain: 'land',
+  mover: 'Akkadian Empire',
+  summary:
+    'The Bronze Age kingdom of Ebla lay at the mound of Tell Mardikh in northwestern Syria, about 33 miles southwest of Aleppo, and its first kingdom ended in a burning under Mesopotamian arms.',
+  waypoints: [{ name: 'Tell Mardikh', lat: 35.798, lng: 36.798 }],
+  sources: ebla2240.sources,
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enmetenaUrlumma,
   lugalzagesiLagash,
   sargonLugalzagesi,
   naramSinLullubi,
+  ebla2240,
   gudeaLagash,
   utuHengalGuti,
   urNammuDynasty,
@@ -659,6 +713,7 @@ export const ANTIQUITY_2600_2000_FIGURES: EraFigure[] = [
 ];
 
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
+  ebla2240Place,
   enmetenaUrlummaPlace,
   lugalzagesiLagashPlace,
   gudeaLagashPlace,
@@ -671,6 +726,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
+  { lineId: 'ebla_2240_place', eventId: 'ebla_2240', at: 0 },
   { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 1 },
   { lineId: 'gudea_lagash_place', eventId: 'gudea_lagash', at: 0 },
   { lineId: 'enmetena_urlumma_place', eventId: 'enmetena_urlumma', at: 0 },
