@@ -1380,3 +1380,38 @@ export const battleOfQadisiyyah636: EraEvent = {
     { url: 'https://www.britannica.com/event/Battle-of-al-Qadisiyyah', publisher: 'Britannica' },
   ],
 };
+
+export const vouille507: EraEvent = {
+  id: 'vouille_507',
+  date: '0507',
+  precision: 'year',
+  title: 'Clovis breaks the Visigoths at Vouille',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Franks', 'Visigoths'],
+  figures: ['clovis_i'],
+  note: 'Both families give the year 507 and both name the field the sources call Campus Vogladensis near Poitiers, so the pin follows the traditional identification at Vouille in the modern Vienne. One account reports the field has long been placed at Vouille but is now often held to lie at Voulon, also near Poitiers, and the site article itself prints Vouille, so the older name carries the pin and the revision is left on the record here. The killing of the Visigothic king Alaric by the Frankish king in the melee is printed only as an allegation, so the retelling keeps it as an allegation. The consulship granted from Constantinople afterwards appears in only one family, and no march is drawn: neither account orders the route by which either king reached the field.',
+  mapNote: 'Vouillé, in the modern department of Vienne near Poitiers, the plain the sources call Campus Vogladensis; Toulouse lies to the south. Some modern scholarship places the fighting instead at Voulon, also near Poitiers.',
+  levels: {
+    primary: {
+      cause: 'The Frankish king Clovis wanted the rich land of Aquitaine, which the Visigoths held. He called their faith wrong and marched west with a large army to take it.',
+      what: 'In the spring of 507 the two hosts met near Vouillé, close to Poitiers. The Franks drove straight into the Visigothic line in hard hand-to-hand fighting, and King Alaric went down dead.',
+      consequence: 'The Visigoths lost their best land and gave up Toulouse. Clovis kept the south-west of Gaul, and the emperor far away sent him a great honour.',
+    },
+    secondary: {
+      cause: 'Clovis had already broken the Alemanni and pressed the Burgundians in the Rhône valley, so his growing power menaced the territory Alaric II governed from Toulouse. Alaric tried to keep the treaty his father had made with the Franks, yet Clovis turned Visigothic Arian Christianity into an excuse for invasion, and churchmen later presented the war as an assault on heresy. The Ostrogothic king Theodoric the Great brokered no lasting settlement; his mediation collapsed, and the Frankish army moved into Aquitaine aiming at Alaric’s centre of power.',
+      what: 'The fighting belongs to the spring of 507 on the plain the notices call Campus Vogladensis, near Poitiers in the Vienne. Frankish columns were slowed by a rain-swollen Vienne river, yet they closed with the enemy south of Vouillé. Clovis held his missile troops at the rear and sent the rest forward to fight hand to hand. The Visigothic host was larger and better equipped, but every Auvergnat commander except Apollinaris of Clermont was killed, the line wavered, and Alaric fell in the press, by one account at Clovis’s own hand.',
+      consequence: 'Vouillé handed the Franks the whole of Gallia Aquitania. Clovis pushed on and plundered the royal treasure at Toulouse, while the shattered Visigothic army fell back on Septimania, the narrow Mediterranean strip that they still held. Alaric’s illegitimate son Gesalec tried to organise a counterstrike at Narbonne and was deposed and killed when Burgundian allies of the Franks took the town. In Constantinople the emperor Anastasius I named Clovis an honorary consul and patrician, folding the Frankish court into Roman ceremonial rank.',
+    },
+    university: {
+      cause: 'The campaign of 507 sits where confession and law meet. Alaric II, heir to the arrangements his father Euric had imposed on Gaul, had issued the Lex Romana Visigothorum in 506 and preferred to preserve the Frankish treaty; the Frankish king instead made Visigothic Arianism a pretext for war, a framing Gregory of Tours later moralised into a campaign against heresy, with Clovis giving gifts to churches and invoking St Martin of Tours before the battle. Recent work on Clovis complicates that picture, since he may have leaned toward Arianism before accepting Catholic baptism. Strategic logic was plainer than the pious language: success over the Alemanni in 496 and the humiliation of the Burgundians in 500 had enclosed the Visigothic heartland, whose capital lay at Toulouse, and Ostrogothic diplomacy under Theodoric the Great proved too slow to guard the frontier.',
+      what: 'Gregory of Tours wrote more than fifty years after the event and cast it as a Christian victory, so the tactical record reaches us wrapped in hagiography. Topography is contested: the field was long identified with Vouillé, the Campus Vogladensis of the notices, while recent scholarship relocates the fighting at Voulon near Poitiers. What survives of the operational narrative is comparatively concrete. A rain-swollen Vienne delayed the Frankish approach; missile troops were massed behind the main block; the decision was forced at close quarters. The Visigothic army, superior in numbers and equipment, lost nearly all its Auvergnat officer corps apart from Apollinaris of Clermont, whose survival hints at how contingent the collapse was. Royal death decided the issue: Alaric fell in the melée, and the tradition that Clovis struck the blow is transmitted as allegation rather than fact.',
+      consequence: 'Frankish mastery of Gallia Aquitania redrew the successor map of the west. Toulouse and its movable wealth passed to Clovis; the Visigothic kingdom contracted to Septimania and the Hispanic plateau, and Alaric’s illegitimate son Gesalec failed to rebuild an army at Narbonne before Burgundian auxiliaries in Frankish interest destroyed him. Ostrogothic arms eventually arrested further Frankish expansion, so Vouillé fixed a frontier rather than annulling a rival kingdom. For Constantinople the outcome was diplomatic capital: Anastasius I conferred an honorary consulship and the patriciate, binding the Frankish court into Roman ceremonial hierarchy without conceding territory. The battle then acquired a second life as narrative infrastructure, since modern scholarship has marketed it as the moment France began, a framing resting on later ideas of national origin rather than on the thin Merovingian evidence.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Vouille', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Alaric-II', publisher: 'Britannica' },
+    { url: 'https://www.britannica.com/biography/Clovis-I', publisher: 'Britannica' },
+  ],
+};

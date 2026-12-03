@@ -13,6 +13,7 @@ import {
   battleOfLechfeld,
   battleOfMaldon991,
   battleOfQadisiyyah636,
+  vouille507,
   battleOfRiade,
   battleOfRoncevauxPass778,
   battleOfSpercheios997,
@@ -571,6 +572,28 @@ const roundTen: EraEpisode = {
   links: [],
 };
 
+const vouille507Place: EraLine = {
+  id: 'vouille_507_place',
+  name: 'Vouille',
+  from: '0507',
+  to: '0507',
+  domain: 'land',
+  mover: 'Franks',
+  summary: 'The plain near Poitiers the sources call Campus Vogladensis, where in 507 the Frankish king Clovis I defeated and killed the Visigothic king Alaric II.',
+  waypoints: [{ name: 'Vouille', lat: 46.6390289, lng: 0.1658769 }],
+  sources: vouille507.sources,
+};
+
+const roundEleven: EraEpisode = {
+  id: 'vouille-507',
+  title: 'The Fall of the Visigoths of Toulouse',
+  monthLabel: 'Year 507',
+  events: [vouille507],
+  lines: [vouille507Place],
+  figures: [],
+  links: [{ lineId: 'vouille_507_place', eventId: 'vouille_507', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven] as EraEpisode[],
 };
