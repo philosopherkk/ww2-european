@@ -2569,3 +2569,60 @@ export const arcot1751Place: EraLine = {
 export const arcot1751Links: EraLink[] = [
   { lineId: 'arcot_1751_place', eventId: 'arcot_1751', at: 0 },
 ];
+
+export const osaka1615: EraEvent = {
+  id: 'osaka_1615',
+  date: '1615',
+  precision: 'year',
+  title: 'Siege of Osaka',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Japan'],
+  figures: ['tokugawa_ieyasu'],
+  note: 'One account treats this as two campaigns, a winter one in 1614 and a summer one in 1615, gives the besieging host at some 164,000 men in the winter and 150,000 after, names the temple bell and the two phrases read against Ieyasu, and records that the commissioners dismantling the outer works filled the inner ditch too, past the agreement. The other is a life of the heir: born 29 August 1593 at Ōsaka, died 4 June 1615 there aged twenty-one, an army of more than 90,000 masterless men, walls that held, a truce early in 1615 that filled the outer moats, and a final attack on a defenceless castle. Both give the same pretext, the same truce, the same fall, and the same city. The year 1615 is used because the fighting runs across two seasons and two years.',
+  mapNote: 'Both accounts place this siege at the same city, so the point sits at Osaka. The winter and summer campaigns were fought on the same ground and are one point here; the temple that supplied the quarrel stands in another city and is not drawn.',
+  levels: {
+    primary: {
+      cause: 'Tokugawa Ieyasu wanted the rival house of Toyotomi removed, and in 1614 he took offence at a bronze bell that Hideyori’s family had cast for a rebuilt temple.',
+      what: 'Two campaigns were fought around Osaka Castle. The first ended with its outer ditches filled in; the second took the castle, and Hideyori and his mother died inside it.',
+      consequence: 'The Toyotomi line was gone, and Ieyasu’s own family kept Japan with no great house left to dispute the rule.',
+    },
+    secondary: {
+      cause: 'After the battle of Sekigahara every great lord had sworn himself to Ieyasu, yet many still felt loyalty to the son of the man who had unified Japan. Ieyasu did not strike at once. He let the young heir keep his father’s castle at Osaka and gave him his granddaughter in marriage. Not until 1611, when the last warriors of the old generation had died, did he feel able to move. The opening came in 1614 over a bell hung at the Hōkō-ji temple, whose wording the shogunate read as breaking the name of Ieyasu.',
+      what: 'Ieyasu called for an attack on that castle. No great lord came to help the heir, but he gathered masterless samurai, said by one account to exceed 90,000, and the walls held; the first assault took nothing. Early in 1615 a truce let the outer ditches be filled and the palisades torn down. The longer account names the commissioners of the work and records that it went past the agreement, the inner ditch being filled too, and that the heir protested and was told the men obeyed Ieyasu alone. Months later the shogunate attacked the defenceless castle.',
+      consequence: 'Inside the fall the heir and his mother took their own lives, and among the commanders killed in the final fighting was the samurai who had led the outer works. One account sums the result by saying that his death at twenty-two removed the last obstacle to Ieyasu establishing his own family as the leading power in Japan. The masterless men who had crowded to Osaka were destroyed with him, and the long period of civil war that had opened more than a century earlier was taken as closed by the same fighting.',
+    },
+    university: {
+      cause: 'The quarrel is read as a succession problem rather than a frontier war, since both houses had already accepted the same settlement on paper. Hideyori inherited a claim and a castle but no confederation: his father’s warriors had been redistributed during the Tokugawa consolidation, which is why so many dispossessed men of the sword were available to him later. The accounts agree on the sequence of restraint and then attack, and differ only on how much weight the temple bell carries. One presents the inscription as two phrases interpreted to curse the shogun and to promise a Toyotomi revival; the other compresses this to two characters shared with Ieyasu’s name and an accusation of an attempt to jinx him. Either way the casus belli was manufactured, and the timing is what the episode is really about.',
+      what: 'Operationally the episode is a pair of sieges of one fortress, divided into a winter campaign of 1614 and a summer campaign of 1615, and the sources are uneven. The longer account lists the besieging host at some 164,000 men in the winter and 150,000 the following summer, while the shorter notice gives the garrison as more than 90,000 masterless warriors; those figures belong to different halves of the same field and are not reconciled here. The winter fighting matters because the defences held, so the settlement that followed is the real weapon of the siege: its terms dismantled the outer works, and the longer account preserves a complaint that the inner ditch was filled too. The summer attack therefore opened on a levelled position, and the deaths of the heir, his mother and the leading field commander ended it.',
+      consequence: 'Historians treat the fall of Osaka as the closing act of the age of the great warring houses, and the two accounts frame that closure differently. The shorter notice states the political meaning directly, that the suicide of a twenty-two-year-old removed the last obstacle to a single family’s preeminence. The longer article describes instead a series of battles in Japan at the end of the Sengoku period, which places the same event inside a cultural rather than a dynastic ending. Both readings are supported: the collateral elimination of the Toyotomi line left no house with a comparable claim, the class of masterless warriors that had sustained the resistance was dispersed or destroyed, and the castle itself became a site of memory, marked later on the ground where the heir and his mother died.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Siege_of_Osaka',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Toyotomi-Hideyori',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+export const osaka1615Place: EraLine = {
+  id: 'osaka_1615_place',
+  name: 'Osaka',
+  from: '1614-11',
+  to: '1615-06',
+  domain: 'land',
+  mover: 'Tokugawa clan',
+  summary:
+    'Between November 1614 and June 1615 the armies of Tokugawa Ieyasu took the castle of his rival Toyotomi Hideyori at Osaka, in two campaigns separated by a truce that stripped the outer defences.',
+  waypoints: [{ name: 'Osaka', lat: 34.6937569, lng: 135.5014539 }],
+  sources: osaka1615.sources,
+};
+
+export const osaka1615Links: EraLink[] = [
+  { lineId: 'osaka_1615_place', eventId: 'osaka_1615', at: 0 },
+];
