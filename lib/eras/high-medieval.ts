@@ -444,18 +444,32 @@ const episode: EraEpisode = {
   ],
 };
 
-const antiochPoint = battlePoint(
-  'antioch_1098_place',
-  'Antioch',
-  'antioch_1098',
-  '1098-06-03',
-  'Crusaders',
-  'On 3 June 1098 the First Crusade took Antioch after a siege of nearly eight months, when a guarded tower in the circuit wall was surrendered to Bohemond of Taranto.',
-  36.2025574,
-  36.1640991,
-  'land',
-  antioch1098.sources,
-);
+const antiochPoint: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'antioch_1098_place',
+    name: 'Crusader march from Nicaea to Antioch',
+    from: '1097-06-26',
+    to: '1098-06-03',
+    domain: 'land',
+    mover: 'Crusaders',
+    summary:
+      'The crusader army left Nicaea on 26 June 1097, camped near the ruined town of Dorylaion, whose site is placed at modern Eskişehir, and reached Antioch, which it took on 3 June 1098.',
+    waypoints: [
+      { name: 'Nicaea', lat: 40.4303445, lng: 29.7223732 },
+      { name: 'Dorylaion', lat: 39.7743941, lng: 30.5191160 },
+      { name: 'Antioch', lat: 36.2025574, lng: 36.1640991 },
+    ],
+    sources: [
+      {
+        url: 'https://en.wikipedia.org/wiki/Battle_of_Dorylaeum_(1097)',
+        publisher: 'Wikipedia',
+      },
+      { url: 'https://www.britannica.com/topic/First-Crusade', publisher: 'Britannica' },
+      { url: 'https://www.britannica.com/biography/Bohemond-I', publisher: 'Britannica' },
+    ],
+  },
+  links: [{ lineId: 'antioch_1098_place', eventId: 'antioch_1098', at: 2 }],
+};
 
 export const HIGH_MEDIEVAL = {
   episodes: [
