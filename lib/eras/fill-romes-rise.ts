@@ -293,11 +293,58 @@ const metaurus207Place: EraLine = {
   sources: metaurus207.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42];
+export const alesia52: EraEvent = {
+  id: 'alesia_52',
+  date: '-52',
+  precision: 'year',
+  title: 'Siege of Alesia',
+  kind: 'siege',
+  fronts: ['france_and_low_countries'],
+  countries: ['Roman Republic', 'Gaul'],
+  figures: [],
+  note: 'Wikipedia dates the fighting to September 52 BC and carries modern estimates of 70,000 to 180,000 men engaged, and says some 80,000 men were garrisoned in Alesia. The Britannica account prints the year alone, with 80,000 troops shut in the prepared fortress of Alesia and 60,000 Romans outside, and has Vercingetorix exhibited in a triumph in 52 and executed six years later. The year, the investment of Alesia and the surrender are the shared core; the size of the relief army is not.',
+  mapNote: 'Alesia stands on the hill above Alise-Sainte-Reine in east-central France, the town Caesar ringed about and starved into surrender in 52 BC.',
+  levels: {
+    primary: {
+      cause: 'In 52 BC a Gallic chief named Vercingetorix raised one great rising of the Gallic tribes against Julius Caesar, the Roman commander who had all but finished taking Gaul.',
+      what: 'Caesar shut Vercingetorix and about 80,000 men inside the hill town of Alesia and ringed it with works. A relief army attacked from outside while the men inside attacked from within, and both attacks failed. The town ran out of food and gave up.',
+      consequence: 'Vercingetorix was taken to Rome in chains. The rest of Gaul passed under the Roman Republic, and the long war there was over in all but name.',
+    },
+    secondary: {
+      cause: 'Caesar had spent the previous years wearing the Gallic tribes down one after another, and by 52 BC the country looked settled. Vercingetorix, a chieftain of the Arverni, turned that quiet into a single rebellion. He took command of a confederation of tribes and fell on the Roman garrisons. Caesar recalled his legions and marched north to answer him. Earlier that summer the Gauls had held the hill fort of Gergovia against a Roman assault, so the war had already become a contest of camps and marches before either side had won a decision.',
+      what: 'Vercingetorix withdrew the bulk of his host into Alesia, a fortified town set on a high hill with water on two sides. Caesar judged the place too strong to storm and chose a blockade instead, throwing works around it so that nothing could enter or leave. A relief force of Gallic tribes arrived and pressed the outer line while the defenders fell on the inner line at the same hour. The Roman lines held through the crisis and the relievers dispersed. With eighty thousand mouths and the townspeople shut inside, starvation did the rest, and Alesia surrendered.',
+      consequence: 'The surrender ended organized resistance. Vercingetorix was carried to Rome, shown in a triumph and kept in custody until his death years later. The remaining part of Gaul became territory of the Roman Republic, and no Gallic army again threatened the province on this scale. Caesar had lost the initiative once at Gergovia and recovered it at Alesia, where the works he built decided the war without a set battle in the open.',
+    },
+    university: {
+      cause: 'By 52 BC the Roman province of Gaul had been reduced in a decade of campaigning, and Roman garrisons had gone into winter quarters among the tribes. Vercingetorix of the Arverni engineered a coordinated rising, one that struck the garrisons before the campaigning season opened and momentarily dispersed Roman detachments. Caesar reassembled his legions and moved against the rebel host. The two commanders had already met that summer at Gergovia, an Arvernian hill fort that Vercingetorix held against a direct assault, and a further action followed before the Gauls fell back. Contemporary counts for the forces in the field rest on Roman reporting, so modern scholars treat every figure as an upper bound and disagree about the scale of the relief army by a factor of several.',
+      what: 'The engagement is better described as a blockade than as a pitched battle. Alesia was an oppidum on a high ground with streams on two sides, and after the failure of his assault the Roman commander committed to investment: a line of circumvallation facing the town, and when a relief army approached, a second line of contravallation facing the country, giving the legionaries a work to fight behind on either flank. The relievers came in strength and struck the inner works while the garrison sallied against the same sector, and the pressure told at one point before a counterstroke restored the line and the confederates dispersed. The garrison, holding some eighty thousand fighting men plus the resident population, was consumed by its own shelter and capitulated.',
+      consequence: 'Alesia closed the Gallic War as a field contest. The captured leader was taken to Rome, exhibited at a triumph, and held until his execution several years later, a fate reserved for a foreign commander rather than a provincial enemy. What was left of Gaul passed under the Roman Republic and was organized as territory administered from Rome. The identification of the site above Alise-Sainte-Reine was itself argued for generations, which matters for any map of the campaign, and the ancient figures for besieged and relieving forces remain contested, with modern estimates spanning hundreds of thousands of men.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Alesia', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Vercingetorix', publisher: 'Britannica' },
+  ],
+};
+
+const alesia52Place: EraLine = {
+  id: 'alesia_52_place',
+  name: 'Alesia',
+  from: '-52',
+  to: '-52',
+  domain: 'land',
+  mover: 'Roman Republic',
+  summary:
+    'In 52 BC Caesar ringed the Gallic oppidum of Alesia with works, held off the relief army from behind them, and took the town by starvation.',
+  waypoints: [{ name: 'Alesia', lat: 47.5364014, lng: 4.4915523 }],
+  sources: alesia52.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [scipioAfricanus];
 
-export const ROMES_RISE_LINES: EraLine[] = [trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place];
+export const ROMES_RISE_LINES: EraLine[] = [trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'trasimene_217_place', eventId: 'trasimene_217', at: 0 },
@@ -305,4 +352,5 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'zama_202_place', eventId: 'zama_202', at: 0 },
   { lineId: 'philippi_42_place', eventId: 'philippi_42', at: 0 },
   { lineId: 'metaurus_207_place', eventId: 'metaurus_207', at: 0 },
+  { lineId: 'alesia_52_place', eventId: 'alesia_52', at: 0 },
 ];
