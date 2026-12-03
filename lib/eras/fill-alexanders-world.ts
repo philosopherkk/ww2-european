@@ -335,9 +335,105 @@ const raphia217Place: EraLine = {
   sources: raphia217.sources,
 };
 
+export const tyre332: EraEvent = {
+  id: 'tyre_332',
+  date: '-332',
+  precision: 'year',
+  title: 'Siege of Tyre',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Macedon', 'Persia'],
+  figures: [],
+  note: 'Both accounts date the siege to 332 BC and agree it ran from January to July, seven months; the year stands as the date. Sidon is the only other town named by both, and only as a sender of ships, so no march line is drawn.',
+  mapNote: 'Tyre, the island city Alexander reached by a causeway built from the mainland in 332 BC; the town lies on the Lebanese coast at the modern city row.',
+  levels: {
+    primary: {
+      cause: 'Alexander had beaten the Persians on land, but their navy still held harbours along the Phoenician coast, and Tyre was the strongest of them.',
+      what: 'In 332 BC Alexander blockaded and besieged Tyre for seven months, building a causeway out to the island city because he had no navy of his own.',
+      consequence: 'When the walls were stormed the city fell, its people were slaughtered, and Persia lost its last harbour in the region.',
+    },
+    secondary: {
+      cause: 'Tyre was built on an island, and the Persians still commanded the sea it stood on. Alexander first sought entry by negotiation; when a second attempt ended with his representatives killed and thrown from the walls into the sea, he was enraged and ordered the siege to commence.',
+      what: 'From January to July 332 BC Alexander tried to take the Phoenician city, blockading and besieging it for seven months. Without a navy of his own he resolved to storm the place and deny the Persians their last harbour in the region, and so he ordered a dam built from the mainland toward the island. The causeway was the labour that made the siege famous, and the town was taken at last after the Phoenician city Sidon had sent Alexander naval assistance.',
+      consequence: 'The fall of Tyre stripped Persia of its last harbour in the region and cost the town dear: the extent of the bloodshed, one account notes, can be judged from the fact that 6,000 fighting-men were slaughtered within the fortifications. Egypt lay open to the south, and Alexander marched on with the sea coast quiet behind him.',
+    },
+    university: {
+      cause: 'The siege grew from the naval balance left after Issus: Persia owned the harbours of Phoenicia, and Tyre, an island city with colonies of its own planting, could not simply be ignored by a land power advancing down the coast toward Egypt. One account stresses Alexander’s lack of a fleet of his own as the reason he resolved to take the city and thus deny the Persians their last harbour. Another records the exchange of embassies and the second attempt at negotiation that ended with Alexander’s representatives killed and thrown from the walls into the sea, after which the king, enraged at Tyrian defiance, ordered the siege to commence.',
+      what: 'The shared narrative is the seven-month investment of an island town by an army without ships. One account dates the effort from January to July 332 BCE and describes the dam Alexander ordered built toward the island; the other records the blockade, the seven-month siege, and the causeway itself, framing the assault as the price of Tyrian defiance. Both accounts agree on the year span, on the causeway as the defining device, and on naval help arriving from Sidon before the final assault. What one gives as engineering the other gives as revenge, yet neither text contradicts the other’s sequence of attempt, refusal, dam, and storm.',
+      consequence: 'The sack settled the coast for the invader and emptied Persia’s last regional harbour; the slaughter inside the fortifications, 6,000 fighting-men dead by one reckoning, was recorded as a warning that travelled faster than the army. With Tyre fallen and Sidon cooperating, Alexander could turn south to Egypt without a Phoenician fleet in his wake, and the siege entered the literature of siegecraft as the classic answer to an offshore city: build the ground to reach it. Later ages copied the causeway, and the island, silted over the centuries, has become a peninsula on the Lebanese shore.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/tyre-332-bce', publisher: 'Livius.org' },
+  ],
+};
+
+export const persianGate330: EraEvent = {
+  id: 'persian_gate_330',
+  date: '-330',
+  precision: 'year',
+  title: 'Battle of the Persian Gate',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Macedon', 'Persia'],
+  figures: [],
+  note: 'One account dates the fight to the winter of 330 BC and the other to the first days of 330 BCE, a difference in season-name rather than event, so the date is kept to the year. The Royal Road sentences naming Susa describe the road, not this battle’s advance, and are not drawn as a line.',
+  mapNote: 'The pass in the road from Susa up into Persis where Ariobarzanes held Alexander for a month; the article prints the coordinates of the defile itself.',
+  levels: {
+    primary: {
+      cause: 'After taking Susa, Alexander marched east toward Persepolis, the ceremonial heart of the empire, and its defenders chose the narrow pass that guarded the road.',
+      what: 'In 330 BC the Persian commander Ariobarzanes ambushed the Macedonians in the narrow defile and held them off for a month before Alexander surrounded his position and broke through.',
+      consequence: 'Ariobarzanes escaped but was killed before he reached Persepolis, and the road to the capital lay open.',
+    },
+    secondary: {
+      cause: 'Susa had fallen into Alexander’s hands, and the road from it up into Persis ran through a defile where a small force could stop a large one. There Ariobarzanes gathered an outnumbered Persian army to make a last stand, walling part of the pass behind him. Both accounts place the blow early in 330 BC; one dates it to the winter of 330, the other to the first days of the year.',
+      what: 'In the winter of 330 BC Ariobarzanes of Persis led a last stand with his outnumbered Persian army in the defile known as the Persian Gateway. Alexander had split his army after taking Susa, and the column that entered the defile suffered heavily, losing entire platoons at a time to the missiles from the heights. Ariobarzanes held the pass for a month, until Alexander encircled the Persians in a pincer attack with Ptolemy and Perdiccas and broke through their defenses; the wall the defenders had built was noticed by soldiers of the front line.',
+      consequence: 'The pass opened, and with it the way to Persepolis, which Alexander reached in the last days of January on one reckoning. Ariobarzanes escaped the field but was killed before he could reach the capital, and with his force destroyed no organised army stood between the invader and the treasury of the kings.',
+    },
+    university: {
+      cause: 'The strategic logic both accounts share runs from Susa. After the conquest of that capital Alexander split the Macedonian army, sending one force along the open road and pressing with the other up the shorter route into Persis, where the satrap of that province lay in wait. An outnumbered Persian army at a defile could make the invader pay for every step, and the wall built across the pass was meant to make the month decisive rather than merely costly. The two tellings differ in calendar words, one saying the winter of 330 BC and the other the first days of 330 BCE, which is a difference in season-name rather than in event.',
+      what: 'The shared battle is the last stand in the defile and the turning of the pass. One account gives the sequence as ambush, month-long resistance, and a pincer delivered by divisions under Ptolemy and Perdiccas, with heavy Macedonian losses before the breakthrough. The other preserves the ground of the fight, the wall built by Ariobarzanes noticed by soldiers of the Macedonian front line, and the pursuit that killed the satrap before he reached Persepolis. Neither prints a day; the agreement is on commander, place, duration, and outcome, which is enough to fix the event to the year while the season words remain their own.',
+      consequence: 'Within days of the breakthrough Alexander reached the palace city, dated by one account to the last days of January 330, and the burning that followed has cast the battle as the empire’s last field defeat in its own heartland. Ariobarzanes took his place in the literature of last stands precisely because the odds and the wall were recorded, and the defile keeps its own modern coordinates long after the arrows were buried. What happened next, the treasury and the fire, belongs to Persepolis rather than to this pass.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Persian_Gate', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/persian-gate-330-bce', publisher: 'Livius.org' },
+  ],
+};
+
+const tyre332Place: EraLine = {
+  id: 'tyre_332_place',
+  name: 'Tyre',
+  from: '-332',
+  to: '-332',
+  domain: 'land',
+  mover: 'Macedon',
+  summary:
+    'From January to July 332 BC Alexander blockaded the island city of Tyre, built a causeway to it, and took it after seven months.',
+  waypoints: [{ name: 'Tyre', lat: 33.2721211, lng: 35.1964023 }],
+  sources: tyre332.sources,
+};
+
+const persianGate330Place: EraLine = {
+  id: 'persian_gate_330_place',
+  name: 'Persian Gate',
+  from: '-330',
+  to: '-330',
+  domain: 'land',
+  mover: 'Macedon',
+  summary:
+    'In 330 BC Ariobarzanes of Persis held the defile on the road from Susa to Persepolis for a month before Alexander turned his position.',
+  waypoints: [{ name: 'Persian Gate', lat: 30.70833, lng: 51.59861 }],
+  sources: persianGate330.sources,
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   granicus334,
   issus333,
+  tyre332,
+  persianGate330,
   hydaspes326,
   alexanderDeath323,
   corupedium281,
@@ -349,6 +445,8 @@ export const ALEXANDERS_WORLD_FIGURES: EraFigure[] = [porus, ptolemyIv, antiochu
 export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   granicus334Place,
   issus333Place,
+  tyre332Place,
+  persianGate330Place,
   hydaspes326Place,
   alexanderDeath323Place,
   corupedium281Place,
@@ -362,4 +460,6 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'alexander_death_323_place', eventId: 'alexander_death_323', at: 0 },
   { lineId: 'corupedium_281_place', eventId: 'corupedium_281', at: 0 },
   { lineId: 'raphia_217_place', eventId: 'raphia_217', at: 0 },
+  { lineId: 'tyre_332_place', eventId: 'tyre_332', at: 0 },
+  { lineId: 'persian_gate_330_place', eventId: 'persian_gate_330', at: 0 },
 ];
