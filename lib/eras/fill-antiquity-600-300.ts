@@ -680,6 +680,55 @@ export const aegospotami405: EraEvent = {
   ],
 };
 
+export const syracuse415: EraEvent = {
+  id: 'syracuse_415',
+  date: '-415',
+  precision: 'year',
+  title: 'Athens attacks Syracuse and loses its force in Sicily',
+  kind: 'invasion',
+  fronts: ['africa', 'asia'],
+  countries: ['Athens', 'Syracuse', 'Sparta'],
+  figures: [],
+  note: 'The shorter account prints the fighting at Syracuse under September 413 in its own timeline and gives the year only in its prose, so the card stands at the year and the month is not carried into the date field. The assault opens in 415 in both accounts and the destruction follows in 413, with a winter between them mentioned on one side only. The stages of the campaign, the strengths in men and ships, the debate at Athens, and the fate of the generals belong to the longer account alone and are not attributed to both.',
+  mapNote: 'Syracuse is the one place both accounts locate here, pinned to the modern row at Siracusa in south-east Sicily. Athens and Sparta are the actors rather than stages, and no route between them and the city is shared, so nothing is drawn.',
+  levels: {
+    primary: {
+      cause: 'Athens and Sparta had been at war for ten years and had settled into an uneasy peace, and a call for help from a city in Sicily drew Athens into a far-off quarrel.',
+      what: 'In 415 BC the Athenians launched a great assault against Sicily and besieged Syracuse. Helped by Spartans, Syracuse broke the blockade, and in 413 the Athenian army and then their navy were defeated and destroyed as they tried to retreat.',
+      consequence: 'Athens lost its army and fleet in Sicily and fell into political turmoil within four years, while the war ground on for another decade in the Aegean and near the Hellespont. Syracuse stayed independent and out of Athenian hands.',
+    },
+    secondary: {
+      cause: 'The shorter account gives the frame in three moves. The so-called Peace of Nicias began in 421 and lasted six years, a period in which diplomatic manoeuvres gave way to small-scale operations as each side courted smaller states. That uncertain peace was finally shattered when, in 415, the Athenians launched a massive assault against Sicily, and the next eleven years made up the war’s second period of fighting.',
+      what: 'Syracuse was the prize and the obstacle. The shorter account reports that the Syracusans, aided by a force of Spartans, were able to break an Athenian blockade, and that even after gaining reinforcements in 413 the Athenian army was defeated again; soon afterwards the navy was beaten too, and the Athenians were utterly destroyed as they tried to retreat. The shorter account’s own timeline enters the fighting under September 413 as a siege of Syracuse.',
+      consequence: 'The consequences ran through the rest of the war. The destruction in Sicily left Athens fighting on weaker footing, and by 411 the city itself was in political turmoil as a consequence of wartime pressures, with democracy overthrown. The shorter account carries the war onward through further naval fighting to the battle that ended it. Syracuse emerged intact, and the Sicilian business was settled on terms Athens had not intended to dictate.',
+    },
+    university: {
+      cause: 'This episode is a useful test of how two accounts of one war work together, because they are unequal in kind. The shorter one is a war-level narrative with a timeline widget attached, and its dating for the campaign comes from that component, which enters the siege of Syracuse under September 413 BC. The longer one is the history of the single expedition and carries the internal order of the campaign. Both print 415 as the year Athens attacked Sicily, and both print 413 as the year the Athenian force was destroyed, so the frame is shared while the mechanism is not, and a reader should know which kind of page printed which date.',
+      what: 'The asymmetries are worth listing. The longer account divides the campaign into named stages, including two separate battles before Syracuse, a winter in the field, Spartan intervention, the arrival of reinforcements, and a final victory; the shorter account compresses all of this into one catastrophe, so any sequence is one-sided. Strengths in hoplites, horse and triremes, and the number of ships lost, rest on a single ancient narrative tradition and are debated in modern scholarship, so none of those figures belongs in a shared text. The shorter account supplies the war’s structure, the longer the expedition’s detail, and the two cannot be merged without importing material from one page only.',
+      consequence: 'The episode is used in two literatures for different ends. Historians of the Peloponnesian War treat the catastrophe in Sicily as the turning point at which Athens lost the initiative, a judgment the shorter account makes explicitly when it calls the disaster the decisive event of the war’s second period. Historians of warfare use the campaign as a case study in overreach, a distant amphibious operation supported across open sea against a wealthy Greek city with its own harbours, and they argue over whether the failure was strategic, tactical, or simply a matter of numbers and time. For the map, the case settles more easily: one place is named by both, and the fighting is located there.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sicilian_Expedition', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Peloponnesian-War',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+const syracuse415Place: EraLine = {
+  id: 'syracuse_415_place',
+  name: 'Syracuse',
+  from: '-415',
+  to: '-413',
+  domain: 'sea',
+  mover: 'Athens',
+  summary: 'The Athenian assault on Sicily opened in 415 and ended with the destruction of their force at Syracuse in 413.',
+  waypoints: [{ name: 'Syracuse', lat: 37.0315752, lng: 15.2124277 }],
+  sources: syracuse415.sources,
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   mycale479,
   leuctra371,
@@ -693,6 +742,7 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   plataea479,
   gaugamela331,
   chaeronea338,
+  syracuse415,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -800,6 +850,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   plataea479Place,
   gaugamela331Place,
   chaeronea338Place,
+  syracuse415Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -816,4 +867,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'chaeronea_338_place', eventId: 'chaeronea_338', at: 0 },
   { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 0 },
   { lineId: 'aegospotami_405_place', eventId: 'aegospotami_405', at: 0 },
+  { lineId: 'syracuse_415_place', eventId: 'syracuse_415', at: 0 },
 ];
