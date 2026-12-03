@@ -593,6 +593,53 @@ const rhodes305Place: EraLine = {
   sources: rhodes305.sources,
 };
 
+export const susaWeddings324: EraEvent = {
+  id: 'susa_weddings_324',
+  date: '-324',
+  precision: 'year',
+  title: 'The great marriages at Susa',
+  kind: 'diplomacy',
+  fronts: ['asia'],
+  countries: ['Macedon', 'Persia'],
+  figures: [],
+  note: 'Both families place the ceremonies at Susa in 324 BC, one in the spring and one without a season, and both give Alexander and about eighty of his officers Persian brides. The second queen, Parysatis, and the dowries paid to more than ten thousand soldier marriages come through Aristobulus and are reported as a count rather than a census. One encyclopaedia is split inside itself on the order of the year, since its Opis article has the army leaving Susa for Opis after the weddings while its Alexander narrative puts the quarrel at Opis before them, so the march is drawn only on the movement both families share in the same year. Susa reuses the row already shipped for the road east to Persepolis; the page marker for Opis lies about twenty kilometres from the ruins row used here.',
+  mapNote: 'Susa, the lowland Achaemenid treasury town below the Zagros where the army married in 324 BC, and the stage from which it moved on that year to Opis on the Tigris.',
+  levels: {
+    primary: {
+      cause: 'Alexander had just taken over the Persian empire and wanted Persians and Macedonians to trust one another, so he planned a huge wedding festival.',
+      what: 'In 324 BC he held it at Susa. He married Persian princesses, and about eighty of his officers married noblewomen there on the same day. Soldiers who already had Persian wives were given gifts too.',
+      consequence: 'Their children would have Persian and Macedonian grandparents, so the two peoples might grow together. After Alexander died, though, most officers left their Persian wives.',
+    },
+    secondary: {
+      cause: 'By 324 BC Alexander had overthrown the Achaemenid empire but still governed it through a small Macedonian elite. He needed Persian nobles to accept him as a legitimate successor of Darius rather than a foreign conqueror, and he needed his own troops, many of whom had already married Asian women, to accept a court that now wore Persian dress and kept Persian ranks. Marrying daughters of Darius and of Artaxerxes III answered both needs at once.',
+      what: 'Ancient accounts place the ceremony at Susa in 324 BC. Alexander took Stateira, daughter of Darius, and, in one version, Parysatis, daughter of Artaxerxes III; Hephaestion received Drypetis, Seleucus received Apama, and Ptolemy received Artakama. Bridegrooms sat in order of precedence, brides entered after the toasts and were kissed by each groom, and every couple received a dowry. Over 10,000 Macedonians already married to Asian women had their names enrolled and were given gifts, and the army then moved on to Opis on the Tigris.',
+      consequence: 'The unions were meant to produce heirs of both civilizations and to root Macedonian rule in Persian households. In practice few lasted. Within months the army mutinied at Opis over Persian customs and Persian officers, and after Alexander died at Babylon in June 323 BC the commanders set their Persian wives aside, so the settlement collapsed almost as quickly as it had been arranged.',
+    },
+    university: {
+      cause: 'Whether the Susa ceremonies amount to a policy of fusion remains disputed. The arithmetic of the accounts is stubborn: some eighty Companion couples drawn from the most notable Median and Persian houses, alongside a register of more than 10,000 Macedonian soldiers already married to Asian women who were then endowed. A dynastic accommodation requires a handful of unions; the register implies a state recognising a demography already mixed, and one modern account folds the two figures together as though 10,000 couples had married, which shows how easily the numbers merge.',
+      what: 'The chronology is firmer than the interpretation. The weddings are dated to 324 BC and placed at Susa, Alexander taking Stateira and, on Aristobulus’ testimony, Parysatis also, with brides assigned to Hephaestion, Seleucus and Ptolemy and precedence observed in Persian fashion. The sequence of towns is equally traceable: the mass marriage at Susa fell just before Alexander came to Opis, where his European troops revolted in 324 BC, and he died at Babylon in June 323 BC. A treatment of the city itself grants only that he married there, without year or number.',
+      consequence: 'Interpretation turns on the dowries paid to soldiers. If a deliberate fusion of ruling households was intended, the Opis mutiny measures how little it convinced the army, which resented Persian dress, Persian officers and command posts given to Persians, and conciliation ended in a banquet of 9,000 guests rather than concord. The divorces after 323 BC and the absence of any sustained mechanism for mixed heirs leave the verdict open: Susa can be read as a long programme or as one political settlement, contracted briskly to bind an army that had already taken Asian wives.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Susa_weddings', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Opis', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Alexander-the-Great', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const susaOpis324: EraLine = {
+  id: 'susa_opis_324',
+  name: 'The army from Susa to Opis',
+  from: '-324',
+  to: '-324',
+  domain: 'land',
+  mover: 'Macedon',
+  summary: 'Alexander married Persian noblewomen at Susa in 324 BC and gave eighty of his officers brides there, then led the same army north-west to Opis on the Tigris, where the veterans refused to go on.',
+  waypoints: [{ name: 'Susa', lat: 32.2003687, lng: 48.2489839 }, { name: 'Opis', lat: 33.0946356, lng: 44.5229272 }],
+  sources: susaWeddings324.sources,
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   granicus334,
   issus333,
@@ -605,6 +652,7 @@ export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   corupedium281,
   raphia217,
   rhodes305,
+  susaWeddings324,
 ];
 
 export const ALEXANDERS_WORLD_FIGURES: EraFigure[] = [porus, ptolemyIv, antiochusIii];
@@ -622,6 +670,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   corupedium281Place,
   raphia217Place,
   rhodes305Place,
+  susaOpis324,
 ];
 
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
@@ -637,4 +686,5 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'susa_persepolis_330', eventId: 'persian_gate_330', at: 1 },
   { lineId: 'salamis_306_place', eventId: 'salamis_306', at: 0 },
   { lineId: 'rhodes_305_place', eventId: 'rhodes_305', at: 0 },
+  { lineId: 'susa_opis_324', eventId: 'susa_weddings_324', at: 0 },
 ];
