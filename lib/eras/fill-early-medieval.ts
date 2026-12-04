@@ -1184,7 +1184,7 @@ export const battleOfRoncevauxPass778: EraEvent = {
   countries: ['Frankish Empire', 'Basques'],
   figures: [],
   note: 'Both accounts place the fight at Roncesvalles in the Pyrenees in 778 and set Basques against Charlemagne’s returning army. One gives the day, 15 August, names Roland, and makes the ruined walls of Pamplona the motive. The other gives the year alone in a list of world events. The day is kept out of the date for that reason.',
-  mapNote: 'Roncesvalles is the Pyrenean pass where a Basque attack destroyed the Frankish rearguard in 778, on the road back from Pamplona.',
+  mapNote: 'Roncesvalles is the Pyrenean pass where a Basque attack destroyed the Frankish rearguard in 778, as Charlemagne’s army withdrew across the mountains.',
   levels: {
     primary: {
       cause: 'In 778 Charlemagne led a Frankish army across the Pyrenees into Spain and failed to take the city he came for. On the way home he pulled down the walls of a Basque town, and the army stretched out again through the mountains.',

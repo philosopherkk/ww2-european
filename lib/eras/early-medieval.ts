@@ -245,13 +245,17 @@ const bachDang938Place: EraLine = {
 
 const jerusalem637Place: EraLine = {
   id: 'jerusalem_637_place',
-  name: 'Jerusalem',
-  from: '0637',
+  name: 'Yarmouk to Jerusalem',
+  from: '0636',
   to: '0637',
   domain: 'land',
   mover: 'Arabs',
-  summary: 'In 637 the patriarch Sophronius surrendered Jerusalem to the caliph Umar after a siege of about six months.',
-  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  summary:
+    'After the Arab victory at the Yarmouk in 636, a Muslim army besieged Jerusalem, and in 637 the city was surrendered to the caliph.',
+  waypoints: [
+    { name: 'Yarmouk', lat: 32.7184645, lng: 35.8871734 },
+    { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
+  ],
   sources: siegeOfJerusalem637.sources,
 };
 
@@ -265,6 +269,7 @@ const roundTwo: EraEpisode = {
   links: [
     { lineId: 'yarmouk_636_place', eventId: 'battle_of_yarmouk_636', at: 0 },
     { lineId: 'jerusalem_637_place', eventId: 'siege_of_jerusalem_637', at: 0 },
+    { lineId: 'jerusalem_637_place', eventId: 'siege_of_jerusalem_637', at: 1 },
     { lineId: 'bach_dang_938_place', eventId: 'battle_of_bach_dang_938', at: 0 },
   ],
 };
@@ -425,7 +430,7 @@ const roncevaux778Place: EraLine = {
   to: '0778',
   domain: 'land',
   mover: 'Frankish Empire',
-  summary: 'In 778 a Basque attack in the pass destroyed the rearguard of Charlemagne’s army as it withdrew across the Pyrenees from Pamplona.',
+  summary: 'In 778 a Basque attack in the pass destroyed the rearguard of Charlemagne’s army as it withdrew across the Pyrenees.',
   waypoints: [{ name: 'Roncesvalles', lat: 43.0091669, lng: -1.3201731 }],
   sources: battleOfRoncevauxPass778.sources,
 };

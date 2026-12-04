@@ -1348,13 +1348,17 @@ const aliwal1846Place: EraLine = {
 
 const omdurman1898Place: EraLine = {
   id: 'omdurman_1898_place',
-  name: 'Omdurman',
-  from: '1898-09-02',
+  name: 'Atbara to Omdurman',
+  from: '1898-04',
   to: '1898-09-02',
   domain: 'land',
   mover: 'Britain',
-  summary: 'On 2 September 1898 Herbert Kitchener’s British and Egyptian army defeated the Khalifa’s army north of Omdurman.',
-  waypoints: [{ name: 'Omdurman', lat: 15.6445536, lng: 32.4777311 }],
+  summary:
+    'After the fight at the Atbara in April 1898, Kitchener’s army advanced up the Nile and on 2 September defeated the Khalifa’s army at Omdurman.',
+  waypoints: [
+    { name: 'Atbara', lat: 17.690719, lng: 33.98073 },
+    { name: 'Omdurman', lat: 15.6445536, lng: 32.4777311 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Omdurman', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/egypt-and-sudan/battle-of-omdurman/', publisher: 'British Battles' },
@@ -2080,6 +2084,22 @@ export const pyramidsAlexCairo1798Links: EraLink[] = [
   { lineId: 'pyramids_alex_cairo_1798', eventId: 'pyramids_1798', at: 1 },
 ];
 
+const telElKebir1882Place: EraLine = {
+  id: 'tel_el_kebir_1882_place',
+  name: 'Ismailia to Tel-el-Kebir',
+  from: '1882-08',
+  to: '1882-09-13',
+  domain: 'land',
+  mover: 'Britain',
+  summary:
+    'In August 1882 Wolseley’s army occupied Ismailia and advanced along the canal. On 13 September it defeated the Egyptian army at Tel-el-Kebir.',
+  waypoints: [
+    { name: 'Ismailia', lat: 30.6043775, lng: 32.2770825 },
+    { name: 'Tel-el-Kebir', lat: 30.5628778, lng: 31.7835625 },
+  ],
+  sources: telElKebir1882.sources,
+};
+
 export const LONG_NINETEENTH_MAP_LINES: EraLine[] = [
   capeTrafalgar1805,
   isandlwana1879Place,
@@ -2089,6 +2109,7 @@ export const LONG_NINETEENTH_MAP_LINES: EraLine[] = [
   colenso1899Place,
   leipzig1813Place,
   ulundi1879Place,
+  telElKebir1882Place,
 ];
 
 export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
@@ -2096,8 +2117,11 @@ export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
   { lineId: 'isandlwana_1879_place', eventId: 'isandlwana_1879', at: 0 },
   { lineId: 'aliwal_1846_place', eventId: 'aliwal_1846', at: 0 },
   { lineId: 'omdurman_1898_place', eventId: 'omdurman_1898', at: 0 },
+  { lineId: 'omdurman_1898_place', eventId: 'omdurman_1898', at: 1 },
   { lineId: 'alma_1854_place', eventId: 'alma_1854', at: 0 },
   { lineId: 'colenso_1899_place', eventId: 'colenso_1899', at: 0 },
+  { lineId: 'tel_el_kebir_1882_place', eventId: 'tel_el_kebir_1882', at: 0 },
+  { lineId: 'tel_el_kebir_1882_place', eventId: 'tel_el_kebir_1882', at: 1 },
   { lineId: 'leipzig_1813_place', eventId: 'leipzig_1813', at: 0 },
   { lineId: 'ulundi_1879_place', eventId: 'ulundi_1879', at: 0 },
 ];

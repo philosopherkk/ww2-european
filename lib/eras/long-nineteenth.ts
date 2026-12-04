@@ -455,9 +455,9 @@ const round3: EraEpisode = {
   title: 'The Alma, Tel-el-Kebir, and Colenso',
   monthLabel: 'September 1854 – December 1899',
   events: [alma1854, telElKebir1882, colenso1899],
-  lines: mapFor(['alma_1854', 'colenso_1899']).lines,
+  lines: mapFor(['alma_1854', 'colenso_1899', 'tel_el_kebir_1882']).lines,
   figures: [lordRaglan, saintArnaud, princeMenshikov, garnetWolseley, redversBuller, botha],
-  links: mapFor(['alma_1854', 'colenso_1899']).links,
+  links: mapFor(['alma_1854', 'colenso_1899', 'tel_el_kebir_1882']).links,
 };
 
 const round4: EraEpisode = {

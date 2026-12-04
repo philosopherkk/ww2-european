@@ -92,7 +92,7 @@ export const hydaspes326: EraEvent = {
     },
     university: {
       cause: 'The Hydaspes, in 326 BCE, was the main battle of Alexander’s Indian campaign. Both histories name the river by its ancient form and equate it with the modern Jhelum in Pakistan. Porus held the south bank; Alexander camped north of the water. One narrative sets the clash in May with meltwater widening the stream. The other insists on a concealed march and a dawn crossing away from the main camp. Month, night march, and weather are therefore not common cause. The cause is Alexander’s decision to cross the Hydaspes and fight Porus.',
-      what: 'Porus’s army, with elephants, was beaten. Alexander crossed and won. A detailed campaign history follows the hidden valley and the charge of the Macedonian cavalry against the elephants. A shorter battle page states simply that the ally of Taxila and the king who would not surrender before the river met in defeat. Taxila, Ambhi, and casualty figures belong to one account or the other. The action both describe is Alexander’s defeat of Porus at the Hydaspes in 326 BCE.',
+      what: 'Porus’s army, with elephants, was beaten. Alexander crossed and won. A detailed campaign history follows the hidden valley and the charge of the Macedonian cavalry against the elephants. A shorter battle page states simply that the ally of Taxila and the king who would not surrender before the river met in defeat. Both name Ambhi of Taxila as Alexander’s ally. Casualty figures are not shared. The action both describe is Alexander’s defeat of Porus at the Hydaspes in 326 BCE.',
       consequence: 'The Indian king who had blocked the river had lost, yet he remained alive in both stories. One adds that Alexander let him keep his kingdom as a dependent ally. The other moves quickly to the difficulty of going further east and to the soldiers’ reluctance to continue. The Hyphasis, the Gedrosian march, and the size of Porus’s realm are not in both. The shared consequence is victory for Alexander and defeat for Porus at the Hydaspes in 326 BCE.',
     },
   },
@@ -216,7 +216,7 @@ export const porus: EraFigure = {
     secondary:
       'Porus ruled the country beyond the Hydaspes and opposed Alexander’s crossing in 326 BCE. Both accounts say the Macedonian king defeated him in battle on that river. One notes elephants in his army. The other records that Alexander asked how he wished to be treated and then allowed him to keep his kingdom. The wording of that exchange is not shared. The life they share is the king who lost at the Hydaspes in 326 BCE.',
     university:
-      'Porus is the raja whom both histories place on the south bank of the Hydaspes in 326 BCE, blocking Alexander’s advance into India. A campaign narrative describes swollen water, a secret crossing, and a hard fight against elephants. A battle article equates the stream with the Jhelum and calls the encounter the famous battle of Alexander on that river. Month, night march, and the name Ambhi of Taxila appear on one side only. What both affirm is his command of the force defeated at the Hydaspes in 326 BCE.',
+      'Porus is the raja whom both histories place on the south bank of the Hydaspes in 326 BCE, blocking Alexander’s advance into India. A campaign narrative describes swollen water, a secret crossing, and a hard fight against elephants. A battle article equates the stream with the Jhelum and calls the encounter the famous battle of Alexander on that river. The month and the night march appear on one side only. Both name Ambhi of Taxila. What both affirm is his command of the force defeated at the Hydaspes in 326 BCE.',
   },
   sources: hydaspes326.sources,
 };
@@ -269,25 +269,32 @@ const granicus334Place: EraLine = {
 
 const issus333Place: EraLine = {
   id: 'issus_333_place',
-  name: 'Issus',
+  name: 'Tarsus to Issus',
   from: '-333-11-05',
   to: '-333-11-05',
   domain: 'land',
   mover: 'Macedon',
-  summary: 'On 5 November 333 BCE Alexander defeated Darius III at Issus in southern Anatolia.',
-  waypoints: [{ name: 'Dörtyol', lat: 36.835312, lng: 36.227408 }],
+  summary: 'In 333 BCE Alexander kept his army at Tarsus, then defeated Darius III at Issus on 5 November.',
+  waypoints: [
+    { name: 'Tarsus', lat: 36.9164834, lng: 34.895149 },
+    { name: 'Dörtyol', lat: 36.835312, lng: 36.227408 },
+  ],
   sources: issus333.sources,
 };
 
 const hydaspes326Place: EraLine = {
   id: 'hydaspes_326_place',
-  name: 'Hydaspes',
+  name: 'Taxila to the Hydaspes',
   from: '-326',
   to: '-326',
   domain: 'land',
   mover: 'Macedon',
-  summary: 'In 326 BCE Alexander crossed the Hydaspes and defeated Porus on the river now called the Jhelum.',
-  waypoints: [{ name: 'Jhelum', lat: 32.9247256, lng: 73.719388 }],
+  summary:
+    'In 326 BCE Alexander and his ally, the ruler of Taxila, crossed the Hydaspes and defeated Porus on the river now called the Jhelum.',
+  waypoints: [
+    { name: 'Taxila', lat: 33.7474551, lng: 72.8073364 },
+    { name: 'Jhelum', lat: 32.9247256, lng: 73.719388 },
+  ],
   sources: hydaspes326.sources,
 };
 
@@ -350,7 +357,9 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'granicus_334_place', eventId: 'granicus_334', at: 0 },
   { lineId: 'issus_333_place', eventId: 'issus_333', at: 0 },
+  { lineId: 'issus_333_place', eventId: 'issus_333', at: 1 },
   { lineId: 'hydaspes_326_place', eventId: 'hydaspes_326', at: 0 },
+  { lineId: 'hydaspes_326_place', eventId: 'hydaspes_326', at: 1 },
   { lineId: 'alexander_death_323_place', eventId: 'alexander_death_323', at: 0 },
   { lineId: 'corupedium_281_place', eventId: 'corupedium_281', at: 0 },
   { lineId: 'raphia_217_place', eventId: 'raphia_217', at: 0 },

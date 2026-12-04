@@ -1704,18 +1704,26 @@ export const myeongnyang1597Links: EraLink[] = [
 
 export const tondibi1591Place: EraLine = {
   id: "tondibi_1591_place",
-  name: "Tondibi",
+  name: "Tondibi to Djenné",
   from: "1591",
   to: "1591",
   domain: "land",
   mover: "Morocco",
-  summary: "In 1591 Judar’s army defeated Askia Ishaq II at Tondibi.",
-  waypoints: [{ name: "Tondibi", lat: 16.6563239, lng: -0.2202997 }],
+  summary: "In 1591 Judar’s army defeated the Songhai at Tondibi, then took Gao and looted Timbuktu and Djenné.",
+  waypoints: [
+    { name: "Tondibi", lat: 16.6563239, lng: -0.2202997 },
+    { name: "Gao", lat: 16.2788129, lng: -0.0412392 },
+    { name: "Timbuktu", lat: 16.7719091, lng: -3.0087272 },
+    { name: "Djenné", lat: 13.9051631, lng: -4.5548581 },
+  ],
   sources: tondibi1591.sources,
 };
 
 export const tondibi1591Links: EraLink[] = [
   { lineId: "tondibi_1591_place", eventId: "tondibi_1591", at: 0 },
+  { lineId: "tondibi_1591_place", eventId: "tondibi_1591", at: 1 },
+  { lineId: "tondibi_1591_place", eventId: "tondibi_1591", at: 2 },
+  { lineId: "tondibi_1591_place", eventId: "tondibi_1591", at: 3 },
 ];
 
 export const nagashino1575Place: EraLine = {
@@ -2273,19 +2281,19 @@ export const malacca1511: EraEvent = {
   fronts: ['asia'],
   countries: ['Portugal', 'Malacca'],
   figures: ['afonso_de_albuquerque'],
-  note: 'One account dates the conquest to 15 August 1511. The other says Malacca was taken by 24 August 1511. Both name Afonso de Albuquerque and the year 1511.',
+  note: 'One account dates the conquest to 15 August 1511. The other says Malacca was taken by 24 August 1511. Both name Afonso de Albuquerque and the year 1511. The accounts do not name the same port of departure: one says Goa and the other Cochin.',
   mapNote:
     'Malacca City controlled the Strait of Malacca, where Albuquerque landed his fleet to take the port in 1511.',
   levels: {
     primary: {
-      cause: 'Afonso de Albuquerque sailed from Goa with a Portuguese fleet to seize the port of Malacca.',
+      cause: 'Afonso de Albuquerque sailed from India with a Portuguese fleet to seize the port of Malacca.',
       what: 'In 1511 Afonso de Albuquerque’s fleet stormed Malacca and conquered the city after fighting its defenders.',
       consequence:
         'Portugal then controlled Malacca and the strait that carried much trade between China and India.',
     },
     secondary: {
       cause:
-        'Malacca commanded the narrow sea road between China and India. Albuquerque, as governor of Portuguese India, aimed to take that port for the crown. One account says he left Goa in April 1511 with more than a thousand men. The other says he sailed from Goa with a smaller force in the spring of that year. Ship counts differ and are not used. The cause both support is his voyage from India to attack Malacca.',
+        'Malacca commanded the narrow sea road between China and India. Albuquerque, as governor of Portuguese India, aimed to take that port for the crown. One account says he left Goa in April 1511 with more than a thousand men. The other says the fleet started from Cochin in that same April. The Indian port is not the same in both, so neither port is named as the departure. The cause both support is his voyage from India in the spring of 1511 to attack Malacca.',
       what:
         'The Capture of Malacca belongs to 1511. One account says he conquered the city of Malacca in that year. The other says he took the place by 24 August after a hard fight through July. A day in August on the Malay calendar is in the battle narrative only. The shared result is Albuquerque’s conquest of Malacca in 1511.',
       consequence:
@@ -2293,7 +2301,7 @@ export const malacca1511: EraEvent = {
     },
     university: {
       cause:
-        'The sultanate at Malacca taxed the strait that linked Indian and Chinese trade. Albuquerque judged that no Portuguese empire in the East could stand without that harbour. Both narratives place him at the head of the expedition from Goa. Diplomatic messages, Chinese merchants, and Gujarati allies are told at length on one side. They are not required for the cause stated here. What both narratives support is his decision to attack Malacca in 1511.',
+        'The sultanate at Malacca taxed the strait that linked Indian and Chinese trade. Albuquerque judged that no Portuguese empire in the East could stand without that harbour. One narrative has him sail from Goa in April 1511. The other has the fleet start from Cochin that April. The port is not shared, so it is not named as the departure. What both narratives support is his decision to sail from India and attack Malacca in 1511.',
       what:
         'Fighting ran through the summer of 1511. One narrative gives a civil date in August and describes a storming of the bridge and walls. The other says he conquered Malacca by 24 August after severe fighting throughout July, without the Malay date. Strength figures and lists of captives differ. The year 1511 and Albuquerque as conqueror are what remain common. Neither narrative denies that the town fell to his fleet that year.',
       consequence:
