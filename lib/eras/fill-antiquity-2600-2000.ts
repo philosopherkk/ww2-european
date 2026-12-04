@@ -1008,6 +1008,53 @@ export const kubabaKishPlace: EraLine = {
   sources: kubabaKish.sources,
 };
 
+export const sharKaliSharriAkkad: EraEvent = {
+  id: 'shar_kali_sharri_akkad',
+  date: '-2193',
+  precision: 'year',
+  title: 'Death of Shar-kali-sharri ends strong rule at Akkad',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Akkad', 'Gutium'],
+  figures: ['naram_sin'],
+  note:
+    'The reign dates used here, about 2218 to about 2193 BC, come from the longer record, which gives 25 years and is matched by his own year names. The shorter record is not certain which king was reigning when the Guti swept down into Babylonia, naming either his father or him, and it puts that inroad near 2230 BC rather than at the end of his rule. It also counts him among kings said to have died violent deaths, a tradition his quiet year names do not confirm, and the records he left speak of rebellions and victorious battles. No settlement carries this card: the capital Akkad has not been identified with a mound, and the religious city where the longer record crowns him is described by the other record as the place where any king had to be sanctioned, not as a place in his story.',
+  mapNote:
+    'No point is drawn. His capital Akkad has not been found, and the religious city the longer record crowns him in is tied to kingship in general, not to him, by the other record.',
+  levels: {
+    primary: {
+      cause:
+        'King Naram-Sin died and his son Shar-kali-sharri became ruler of Akkad. He held the throne for about 25 years, and a later king list agrees with the years counted in his own records.',
+      what:
+        'His long rule kept the empire together through small fights with neighbouring peoples, while a mountain people grew stronger at its edge. After he died, no ruler held Akkad for long.',
+      consequence:
+        'Akkad fell into anarchy, and only much later did the land resume some resemblance of order under two rulers who reigned for 21 and 15 years.',
+    },
+    secondary: {
+      cause:
+        'Shar-kali-sharri was the son and successor of Naram-Sin and took the throne of Akkad around 2218 BC. The Sumerian King List gives his reign 25 years, and year names from his own rule match that length closely. He completed the establishment of direct Akkadian rule.',
+      what:
+        'His year names point to a fairly peaceful reign, with the usual scuffles with nomadic groups and with the Elamites. Yet the Gutians were growing in influence, and a later tradition held that the Akkadian Empire began to unravel during his rule. Records left by his line speak time and again of rebellions and victorious battles.',
+      consequence:
+        'After his death in about 2193 BC the region fell into anarchy, with no king able to achieve dominance for long. Akkad resumed some resemblance of order only with the 21-year reign of Dudu, followed by the 15-year reign of Shu-turul.',
+    },
+    university: {
+      cause:
+        'Shar-kali-sharri was the son and successor of Naram-Sin, the king who had deified himself during his lifetime, and he completed the establishment of direct Akkadian rule over the conquered cities. Records left by him and two of his predecessors speak time and again of rebellions and victorious battles, and tradition said he died a violent death like earlier kings of the dynasty. Later accounts also made him governor of Nippur before assuming the crown, where his sister had been named high priestess of Enlil.',
+      what:
+        'Year names make the reign look fairly peaceful: scuffles with nomadic groups and the Elamites, the foundations of the temple of Enlil laid at Nippur, and a royal journey to Sumer that lasted at least six months and took in Umma, Zabala, Isin, Girsu and Nippur. Yet the Guti were a strong political force, and a shorter account puts their sweep down into Babylonia near 2230 BC, when Akkad was ruled either by his father or by him.',
+      consequence:
+        'Later literary compositions recast the end of his line as a warning: the land slipped into a state where it was unclear who ruled at all, and the Gutians made Adab their capital, though whether as vassals of Akkad is unknown. Only with the 21-year reign of Dudu, and then the 15-year reign of Shu-turul, did Akkad again look like a kingdom, and it was left to the cities of Sumer to end Gutian rule.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Shar-Kali-Sharri', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Shar-kali-sharri', publisher: 'Britannica' },
+    { url: 'https://web.archive.org/web/20260320072021/https://www.britannica.com/topic/Guti', publisher: 'Britannica' },
+    { url: 'https://web.archive.org/web/2023/https://www.britannica.com/place/Nippur', publisher: 'Britannica' },
+  ],
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enmetenaUrlumma,
   urukaginaLagash,
@@ -1015,6 +1062,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   sargonLugalzagesi,
   naramSinLullubi,
   naramSinDeified,
+  sharKaliSharriAkkad,
   ebla2240,
   gudeaLagash,
   utuHengalGuti,
