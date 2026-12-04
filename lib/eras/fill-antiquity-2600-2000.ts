@@ -117,6 +117,40 @@ export const lugalzagesi: EraFigure = {
   sources: lugalzagesiLagash.sources,
 };
 
+export const naramSinDeified: EraEvent = {
+  id: 'naram_sin_deified',
+  date: '-2240',
+  precision: 'year',
+  title: 'Naram-Sin proclaimed god of Akkad',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Akkad'],
+  figures: ['naram_sin'],
+  note: 'The claim itself is printed by both, Britannica that the Akkadian king Naram-Sin, who ruled about 2254 to about 2218, prefixed the sign for divinity before his name and was officially a god, and Wikipedia that he became God of Akkad, the capital, and was worshipped as such, with the Bassetki Statue recording that his city asked the great gods for this and erected his temple in the midst of Akkade. Wikipedia alone carries the clock and the order, and its own pages do not agree on the reign, printing about 2255 to about 2218 in one place and lists of 2253 to 2198 and 2261 to 2206 in another, so the year given here is taken from the sequence rather than from a dated proclamation: the deification came after the revolt at the start of the reign and before the northern campaigns, and Britannica dates one of those campaigns, the attack on Ebla, to about 2240. The poem about what followed is named differently by the two, Wikipedia calling it the Curse of Akkad or Curse of Agade and Britannica The Fall of Akkad, and Wikipedia adds that it is historical fiction composed within the scholarly circles of a sanctuary, while Britannica says the blame laid on the ruler by later writers is wrongly attributed. So the curse is told here as what the poem says, Enlil answering the destroyed temple of Nippur, which only Wikipedia names. The idea that the honors were copied is one-sided too: Britannica records the same usage among the kings of the Third Dynasty of Ur, and Wikipedia says nothing of it here. Akkad is the settlement both families connect to the claim, but no mound has given up the city, so the card carries no point.',
+  mapNote: 'Akkad housed the cult. The star-sign entered the royal name there, the Bassetki text plants a temple to the god-king in the midst of the capital, and the reckoning later shifts to Nippur, where Enlil defended his Ekur. No mound has yielded the city itself, so nothing pins this claim to a spot.',
+  levels: {
+    primary: {
+      cause: 'Early in his reign a vast coalition of Sumerian cities rose against Akkad. Naram-Sin broke it in battle and flooded Kish. The victory left him master of a sprawling, fragile realm that needed a new bond of loyalty.',
+      what: 'The citizens of Akkad asked the great gods to make their king a god of their city. Scribes set a star before his name, sculptors crowned him with the horned cap of divinity, and builders raised him a temple in the capital.',
+      consequence: 'Kings of Ur later copied the divine name. Sumerian poets told the collapse of Akkad as revenge by Enlil, whose temple at Nippur the god-king had destroyed.',
+    },
+    secondary: {
+      cause: 'The empire Naram-Sin inherited reached from the highlands to the Gulf yet leaned on garrisons and personal loyalty. His first years brought a general revolt, a coalition of city-states led from Kish and Uruk and joined by Nippur. He crushed the uprising after several battles, then razed the rebel towns and drowned Kish under diverted water. Out of this survival crisis grew a program of reform, and its centerpiece was the king himself.',
+      what: 'The Bassetki Statue records the citizens of Akkad petitioning eight gods in their own sanctuaries to grant divine rank to the man who had saved their city. Once consent arrived, they built a temple to him in the heart of Akkad. An unspoken star-sign now preceded his name in writing; carvings gave him the horned tiara, the sure mark of godhead, and priests installed a cult that offered rites to a living sovereign.',
+      consequence: 'A later age recast the god-king as tragedy. A Sumerian poem tells how Enlil withdrew favor, how a dream of doom left Naram-Sin mute for seven years, and how the king, denied omens, clenched his fist at the Ekur and moved to destroy it. Enlil answered with Gutian hordes. Copies kept the poem alive, and late Babylonian kings still repaired the temple of Ishtar that Naram-Sin raised at Akkad.',
+    },
+    university: {
+      cause: 'The reign sits between roughly 2254 and 2218 in the middle chronology, with rival spans of 2253 to 2198 and 2261 to 2206, and its internal order stays unsettled: the Great Revolt, the foreign campaigns, and the adoption of divinity cannot be sequenced with confidence. One school places the royal cult after the revolt and reads the first appearance of the divine determinative in dated inscriptions as a watershed, an inference rivals judge unreliable. What remains clear is the inheritance, a kingdom holding all of Lower Mesopotamia yet weakly structured beyond the plain, held by garrisons, trade routes, and the persona of its king. The Syrian campaigns that reached Ebla near 2240 came after the cult began.',
+      what: 'Three streams of evidence mark the change. Dated texts begin writing the royal name under DINGIR, the silent star-determinative otherwise reserved for gods. Statues and reliefs dress the king in the horned tiara, standard iconography of godship. The Bassetki inscription, whose later copies hung in the temple of Enlil at Nippur, narrates a civic petition running from Inana at Eana to Nergal at Kutha, then the erection of the royal temple in the midst of Akkad. Steinkeller argues that rituals performed for a living ruler carried more weight than private conviction: the cult manufactured a socio-political reality in which the king stood lawfully above everyone. The epithet dannum, earlier borne only by the deified hero Gilgamesh, framed the same claim in words.',
+      consequence: 'Divine honors outlived the dynasty, since the rulers of the Third Dynasty of Ur prefixed the same star-sign to their names. Sumerian letters recast the god-king as the archetypal offender. The poem modern scholarship names the Curse of Akkad, composed within scholarly circles of the Ekur in the late third millennium, makes his fate a warning to the Ur III court, and its Gutian hordes became the accepted story of the empire end. Nabonidus rebuilt the temple of Shamash at Sippar and the temple of Ishtar at Akkad that the king had founded. Specialists read the epic as historical fiction, yet for how later Mesopotamia weighed kingship, ambition, and divine anger, it remains the fullest verdict on him.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Naram-Sin_of_Akkad', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Naram-Sin', publisher: 'Britannica' },
+  ],
+};
+
 export const naramSinLullubi: EraEvent = {
   id: 'naram_sin_lullubi',
   date: '-2254',
@@ -980,6 +1014,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   lugalzagesiLagash,
   sargonLugalzagesi,
   naramSinLullubi,
+  naramSinDeified,
   ebla2240,
   gudeaLagash,
   utuHengalGuti,
