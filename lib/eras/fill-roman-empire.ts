@@ -635,6 +635,51 @@ const augustodunum350Place: EraLine = {
   sources: augustodunum350.sources,
 };
 
+
+/**
+ * Emesa, 272: the second and decisive pitched battle of Aurelian’s campaign against the
+ * Palmyrene kingdom, linked onto the existing Antioch-to-Palmyra march line at its middle
+ * waypoint. Wikipedia 'Battle_of_Emesa' and the Britannica life of Zenobia are both cached;
+ * the first carries the general Zabdas, the feigned flight and the numbers credited to
+ * Zosimus, the second the order Antioch then Emesa then the siege of the desert capital.
+ */
+export const emesa_272: EraEvent = {
+  id: 'emesa_272',
+  date: '0272',
+  precision: 'year',
+  title: 'Battle of Emesa (272), Zenobia’s army broken',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Roman Empire', 'Palmyrene Empire'],
+  figures: [],
+  note: 'Both pages put the battle at Emesa in 272, both set Aurelian against Zenobia, both make it the second pitched battle of the march east after Antioch, and both end with Palmyra invested and surrendered. They differ in what they carry. Only the battle article prints figures, and it attributes them to Zosimus: 180,000 Romans, 60,000 infantry and 5,000 cavalry engaged, 70,000 Palmyrenes, Roman losses unknown and probably light against heavy Palmyrene losses; the queen’s life gives no numbers at all, so the counts and the casualty line rest on one page alone. Zabdas as commander, the feigned retreat, the treasury left at Emesa and the repelled assaults are likewise single-page detail. The pages also disagree about the previous action: the longer article calls it Immae, the shorter one places the first defeat at Antioch, so no name is given here. The queen’s fate after capture is left out, since the longer article calls it unknown while the shorter records a procession at Rome in 274.',
+  mapNote: 'Emesa, the modern Homs: the second pitched battle of Aurelian’s march east in 272, fought on open ground where Zabdas posted his heavy cavalry. The defeat ended the field war and opened the road on to Palmyra, which the emperor invested next.',
+  levels: {
+    primary:
+    {
+      cause: 'Empress Zenobia had seized Egypt and much of Asia Minor and declared her independence from Rome, so the emperor Aurelian marched east to make her give it back.',
+      what: 'In 272 Aurelian met his rivals on a flat plain near Emesa, where their general Zabdas had drawn up his heavy horse. He told his cavalry to pretend to run away; the enemy chased them, broke its order, and was cut down.',
+      consequence: 'The beaten army fell back on its own capital, Zenobia fled so quickly that she left her treasury behind, and Aurelian came after her and then began to besiege the city.',
+    },
+    secondary:
+    {
+      cause: 'Empress Zenobia’s government at Palmyra had thrown off its dependence on Rome: in 269 it seized Egypt, then conquered much of Asia Minor. Aurelian answered by marching east in 272, and the season became a race to refit. He rested and reinforced his army during a pause in the pursuit, and the same pause let the empress take up residence at Emesa, assemble the remnants of her army and bring in auxiliaries from her allies.',
+      what: 'Zabdas, the general who led her forces alongside the empress, had cavalry thought better than the emperor’s in quality and in numbers, and he chose a flat plain near Emesa so that he could use it. Aurelian accepted on that ground and tried the trick of the previous action again, ordering his horse to give way as if fleeing; the heavy riders chased, scattered in the excitement of a win already certain, and the Roman infantry and the Palestinian clubmen killed them.',
+      consequence: 'What was left of the Palmyrene field army gave up the plain and fell back on the city that was its capital. Where her earlier retreat from Antioch had been orderly, Zenobia now fled in such haste that the imperial treasury stayed at Emesa. Aurelian invested the town and was pushed back from its walls more than once; the empress slipped out towards the Euphrates, was taken before she could cross it, and her people then asked for peace.',
+    },
+    university:
+    {
+      cause: 'The eastern campaign of 272 turns on remounting and time rather than on fortifications. Zenobia’s war effort rested on heavy cavalry whose quality and numbers are reported as superior to the emperor’s, and on open country where that arm could deploy at full stretch; Emesa offered precisely such ground, and Zabdas chose it. Aurelian’s answer was administrative before it was tactical. He spent a pause in the pursuit refitting, while the empress used the same weeks to reassemble broken units and draft auxiliaries from her allies, so the two armies met at Emesa strengthened rather than exhausted.',
+      what: 'The engagement reads as a problem in controlling pursuit. The emperor took battle on ground selected for his opponent’s strongest arm and answered weight with movement: a simulated headlong withdrawal, the hope that the heavier horse would break formation in the chase, then closing with foot on dispersed riders. It worked a second time, and the rout became a slaughter. The tally Zosimus hands down gives 180,000 on the Roman side, 60,000 infantry and 5,000 cavalry actually engaged; the Palmyrene strength stands at 70,000, Roman losses unknown and thought light, Palmyrene losses heavy.',
+      consequence: 'The strategic weight lay in momentum. After the defeats at Antioch and then Emesa the Palmyrene field army had lost the capacity to fight in the open, and the headlong pullback from Emesa surrendered the imperial treasury along with ground. Palmyra was therefore blockaded rather than relieved: assaults on its walls failed, yet a city with no relief coming had to yield, and the attempt to slip out eastwards ended with the empress seized on the far bank of the Euphrates and her capital asking for terms.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Emesa', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Zenobia', publisher: 'Britannica' },
+  ],
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   augustodunum350,
   carthage439,
@@ -643,6 +688,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   abritus_251,
   antioch_272,
   palmyra_272,
+  emesa_272,
   amida_359,
   pollentia_402,
   masada_73,
@@ -679,6 +725,7 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'rome_410_place', eventId: 'rome_410', at: 0 },
   { lineId: 'antioch_272_place', eventId: 'antioch_272', at: 0 },
   { lineId: 'palmyra_272_march', eventId: 'palmyra_272', at: 2 },
+  { lineId: 'palmyra_272_march', eventId: 'emesa_272', at: 1 },
   { lineId: 'carnuntum_308_place', eventId: 'carnuntum_308', at: 0 },
   ...pollentia402Links,
 ];
