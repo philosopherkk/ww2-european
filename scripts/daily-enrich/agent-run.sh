@@ -1,6 +1,6 @@
 #!/bin/sh
 # agent-run.sh — Shared mutex lock & time budget with historyfirst ($HOME/.historyfirst-agent.lock).
-# Guarantees at most ONE local-model (ollama/qwen4-35b-a3b-q8) agent runs at any time across both projects.
+# Guarantees at most ONE local-model (strata/unsloth-ud-iq4_xs-v31) agent runs at any time across both projects.
 #
 #   sh scripts/daily-enrich/agent-run.sh start worldwarpedia [minutes]
 #   sh scripts/daily-enrich/agent-run.sh left worldwarpedia

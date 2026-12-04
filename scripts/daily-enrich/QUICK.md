@@ -1,13 +1,13 @@
 # Worldwarpedia Local Agent Quick Card
 
-You are the local model (`ollama/qwen4-35b-a3b-q8`). Keep each round small: **max 12 minutes, one chapter, ≤2 tool-heavy lookups**. Follow these steps strictly in order without skipping.
+You are the local model (`strata/unsloth-ud-iq4_xs-v31`). Follow these steps strictly in order without skipping.
 
 ## 1. Preflight (exact order)
 ```sh
 cd /Users/ka-kinpoon/Project/WW2/wt-ww2-enrich
 git status --porcelain                      # If non-empty, STOP immediately and report output
 git rebase world-map                        # If conflict: git rebase --abort and STOP
-sh scripts/daily-enrich/agent-run.sh start worldwarpedia 12   # Only proceed on GO
+sh scripts/daily-enrich/agent-run.sh start worldwarpedia <BUDGET_MIN>   # Only proceed on GO
 node scripts/daily-enrich/agent-model-check.mjs                         # Must print MODEL_LOCK_OK
 node scripts/daily-enrich/queue.mjs                                     # Read your chapter & targets
 ```
@@ -21,11 +21,9 @@ node scripts/daily-enrich/queue.mjs                                     # Read y
   Check `/Users/ka-kinpoon/Project/WW2/cursor-pack/out/cache/geocode/` first; for new lookups run:
   `node /Users/ka-kinpoon/Project/WW2/.opencode/skills/place-identifier/scripts/nominatim.mjs "<Query>"`
   Never invent coordinates. Copy `lat` and `lng` from an accepted Nominatim row.
-- **Type A (preferred, at most 2 upgrades):** Upgrade existing single-point events to 2+ waypoint marches ONLY when BOTH independent publisher families share the ordered towns, or place unplaced events if newly proven.
+- **Type A (preferred, 3–6 attempts):** Upgrade existing single-point events to 2+ waypoint marches ONLY when BOTH independent publisher families share the ordered towns, or place unplaced events if newly proven.
 - **Type B (when Type A finds <2 upgrades or chapter <15 events, max 3 new events):**
-  Read **only** the small `queue.mjs` output (never a whole `fill-*.ts` file). Fetch at most 2 pages with `era_fetch.mjs` and make at most 2 `nominatim.mjs` lookups per round; if sources do not prove the second town, log it and stop.
-
-Write a gate JSON payload under `/Users/ka-kinpoon/Project/WW2/cursor-pack/out/world/<era>/` and run:
+  Write a gate JSON payload under `/Users/ka-kinpoon/Project/WW2/cursor-pack/out/world/<era>/` and run:
   `python3 /Users/ka-kinpoon/Project/WW2/cursor-pack/scripts/era_gate.py <payload.json>` (MUST exit 0 BEFORE editing `lib/eras/`).
   Word caps per slot: primary 12–45w, secondary 40–97w, university 65–143w; adjacent Jaccard < 0.45; en-GB spelling; typographic `’` `—` `“…”`; no banned audit jargon (`family`, `body text`, `this entry`, `this card`, `card note`, `this atlas`, `gate`, `provenance`, `placeholder`, `unverified`, `mapnote`, `waypoint`, `geocode`).
 
