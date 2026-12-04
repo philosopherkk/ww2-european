@@ -932,6 +932,61 @@ export const kaneshKarumPlace: EraLine = {
   sources: kaneshKarum.sources,
 };
 
+/**
+ * Anitta of Kussara takes Hattusa (c. -1700), sourced from Wikipedia Anitta (king)
+ * and World History Encyclopedia "Hattusa and its Environs". The city's own
+ * coordinates appear on neither page; the pin is the modern settlement row for
+ * Boğazkale, returned as a town by the geocoder.
+ */
+export const anittaHattusa: EraEvent = {
+  id: 'anitta_hattusa_1700',
+  date: '-1700',
+  precision: 'year',
+  title: 'Anitta of Kussara takes and destroys Hattusa',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Anatolia', 'Hatti'],
+  figures: ['anitta'],
+  note: 'The two pages agree that a king of Kussara named Anitta took Hattusa and destroyed it, and that the ground was cursed against resettlement. They differ on what followed. Wikipedia gives the reign as c. 1700 BC in its infobox while its prose offers 1740 to 1725 BC on the middle chronology or c. 1730 to 1715 BC on the low middle chronology, with the Samsu-Iluna synchronism pulling the reign down toward 1700 BC; the other page prints only In 1700 BCE. Wikipedia stops at the destruction, the sowing of weeds and the curse, and names Hattusili I separately as one of the earliest Hittite kings of Hattusa without saying he rebuilt it; the other page states that excavations show the city burned to the ground and that a later king of Kussara called himself Hattusili after re-building and re-populating it, and adds that it is not known whether the site was rebuilt before or after Hattusili took it. Only that second page reports the burning as archaeological fact, and only Wikipedia names Piyusti, Huzziya, Zalpuwa, Purushanda and Nesa. No march is drawn: Wikipedia alone places Anitta’s army at Kanesh or Nesa, and the other page names Kanesh once, as a Hattic trade station around 2000 BCE, with no connection to Anitta.',
+  mapNote: 'Boğazkale in Çorum province, the mound that carried Hattusa, high on a fortified plateau in central Anatolia. Hattusa was the seat of the Hatti and later the Hittite capital. Kussara, the kingdom Anitta ruled, has still not been identified, so the taking of the city is fixed to the mound alone.',
+  levels: {
+    primary:
+    {
+      cause: 'Kussara under Pithana and his son Anitta had already taken the trade towns of central Anatolia, and the great prize to the north was the Hattic capital.',
+      what: 'Anitta, king of Kussara, came against Hattusa, took the city in a night assault, burned it and sowed weeds over the ground where it had stood.',
+      consequence: 'The leading Hattic city lay in ruins under a curse, and a later king of Kussara named himself after the place and made it the seat of the later Hittite kingdom.',
+    },
+    secondary:
+    {
+      cause: 'By 1700 BCE the Assyrian trading network that had enriched the towns of central Anatolia had broken up, and its stations lay open to whoever could hold the roads. Kussara, a kingdom whose own city has never been found, had already seized Kanesh under Pithana, the father of Anitta, and Anitta went on taking neighbouring centres to secure the same routes. North of these towns rose Hattusa, capital of the Hatti, set high on a fortified plateau that even Sargon of Akkad had failed to force. Its king Piyusti stood between Anitta and the whole interior.',
+      what: 'The Anitta text, the oldest composition in the Hittite language, tells the assault in the first person. Hattusa had plotted against Anitta and then suffered famine, and the king credited his goddess for handing the city over. He entered it by force during the night, razed what stood and sowed weeds where the streets had run. He then laid a curse on the site, calling down the Stormgod of Heaven on any king who resettled it. Zalpuwa had already fallen, its king Huzziya carried off alive to Nesa, and Purushanda surrendered when the army approached.',
+      consequence: 'Hattusa, the greatest of the Hattic cities, ended in fire, and its people passed under the rule of speakers of the language later called Hittite. A burned Middle Bronze city does lie under the later remains at the site. Not long afterwards a ruler of Kussara who named himself Hattusili, one from Hattusa, rebuilt the place as his capital and founded the state that later rivalled Egypt and Babylon. The curse that was laid on the ground in the eighteenth century BCE was never kept.',
+    },
+    university:
+    {
+      cause: 'Anitta rules a century from which almost nothing else survives in its own words, so his chronology is assembled from synchronisms. His father Pithana is tied to Samsu-Iluna of Babylon, and the Assyrian merchant archive at Kanesh supplies the fixed points behind that link. Middle chronology assigns the reign to 1740 to 1725 BCE, low middle chronology to about 1730 to 1715 BCE, and the Babylonian synchronism pulls the whole reign downward toward 1700 BCE, the round figure traditionally given for the sack of the city. Kussara itself has never been identified on the ground, so the campaigns are read from the towns they reached rather than from the territory that produced them.',
+      what: 'The text, catalogued as CTH 1 and cut on the cushion-shaped tablet KBo 3.22, is a proclamation rather than an annal, and it opens by styling Anitta, son of Pithana, king of Kussara. It recounts his father taking Nesa in a night assault and sparing its inhabitants, treating them as mothers and fathers. Anitta then recovered a stolen cult statue from Zalpuwa, deported its king Huzziya to Nesa, and turned north against Hattusa, whose people had, in his own words, contrived against him. Famine ended the resistance. He took the town by force in the night, destroyed it, sowed the ground with weeds, and bound future kings by an oath of divine punishment if they repopulated it.',
+      consequence: 'Two results outlast the campaign. First, the composition is the oldest attested text in an Indo-European language, and it reached later readers as palace history from Hattusa, possibly compiled by Hattusili I. Second, the emptied site became the deliberate origin myth of the Hittite kingdom, since a later king of Kussara resettled it, took the name Hattusili and built his dynasty there, while the Hattic population dissolved into the culture of its conquerors. Anitta himself survives only through this text, a dagger inscription from Kültepe, and tablets naming his father; the destruction he boasted of became the ground on which the greatest capital of Hatti was raised.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Anitta_%28king%29', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/hatti/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+export const anittaHattusaPlace: EraLine = {
+  id: 'anitta_hattusa_place',
+  name: 'Hattusa',
+  from: '-1700',
+  to: '-1700',
+  domain: 'land',
+  mover: 'Kussara',
+  summary: 'Boğazkale in Çorum province, the mound that carried Hattusa, high on a fortified plateau in central Anatolia. Anitta, king of Kussara, came against Hattusa, took the city in a night assault, burned it and sowed weeds over the ground where it had stood.',
+  waypoints: [{ name: 'Hattusa', lat: 40.0215368, lng: 34.6092255 }],
+  sources: anittaHattusa.sources,
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -949,6 +1004,7 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   suppiluliumaKarkemish,
   hatshepsutPuntExpedition,
   kaneshKarum,
+  anittaHattusa,
 ];
 
 export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
@@ -965,6 +1021,7 @@ export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
 
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   kaneshKarumPlace,
+  anittaHattusaPlace,
   hammurabiLarsaPlace,
   hammurabiMariPlace,
   thutmoseMitanniPlace,
@@ -982,6 +1039,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'kanesh_karum_place', eventId: 'kanesh_karum', at: 0 },
+  { lineId: 'anitta_hattusa_place', eventId: 'anitta_hattusa_1700', at: 0 },
   { lineId: 'hammurabi_larsa_place', eventId: 'hammurabi_larsa', at: 0 },
   { lineId: 'hammurabi_mari_place', eventId: 'hammurabi_mari', at: 0 },
   { lineId: 'thutmose_mitanni_place', eventId: 'thutmose_mitanni', at: 0 },
