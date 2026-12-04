@@ -1461,3 +1461,47 @@ export const antioch1098: EraEvent = {
     { url: "https://www.britannica.com/biography/Bohemond-I", publisher: "Britannica" },
   ],
 };
+
+
+/**
+ * Ascalon, 1099: the pitched battle that closed the First Crusade, fought outside the last
+ * Fatimid city on the coast. Wikipedia's article on the battle carries the day, the surprise
+ * at dawn, the vizier al-Afdal Shahanshah and the contested troop figures; the Britannica life
+ * of Godfrey of Bouillon supplies the campaign shape, the truces with the maritime cities and
+ * the refusal of the royal title. The life never dates the fight and does not call it a battle,
+ * so the card is dated by year and the day is discussed in the note.
+ *
+ * The pin is the modern settlement the sources call Ascalon: an OSM place node for Ashkelon,
+ * not the neighbouring administrative boundary row, and not the coordinate printed on the page.
+ */
+export const askalon1099: EraEvent = {
+  id: "askalon_1099",
+  date: "1099",
+  precision: "year",
+  title: "The Fatimid relief army is destroyed outside Ascalon",
+  kind: "battle",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Crusaders", "Fatimid Caliphate"],
+  figures: ["godfreyOfBouillon"],
+  note: "The size of the two armies is reported very differently. The Fatimid host is set at 20,000 by sober reckoning, while the Gesta Francorum shouted 200,000, and Raymond of Aguilers gives the Crusaders 1,200 knights and 9,000 infantry. No count of the dead is firm: the figure of 12,700 Fatimid dead comes from Ibn al-Qalanisi, writing long after. The day, 12 August 1099, is printed by the battle narrative and its fact box; the life of Godfrey used here records only that he beat off an Egyptian attack near Ascalon and gives no date, calling the city one of several maritime places he truced with rather than a battlefield. Left out of the card here are the quarrel between Godfrey and Raymond of Toulouse over the city, the role of relics in the march, the disputed size of the Crusader force, and the long struggle for the Ascalon frontier in the following decades.",
+  mapNote: "Ascalon lay on the sea road south from Jerusalem, with the Fatimid camp pitched in open ground outside its walls and Egyptian ships lying at the harbour for the vizier to reach when the fight was lost.",
+  levels: {
+    primary: {
+      cause: "The Crusaders had only just taken Jerusalem when a large Fatimid army marched north from Egypt to take the city back.",
+      what: "Godfrey of Bouillon led the Crusader army out of Jerusalem, fell on the Fatimid camp outside Ascalon at dawn, and broke it in less than an hour.",
+      consequence: "The Fatimid vizier fled by ship to Egypt, the First Crusade ended in Crusader victory, and only Ascalon stayed in Fatimid hands.",
+    },
+    secondary: {
+      cause: "Jerusalem had only just fallen and the Crusader host had no rest before news arrived of a Fatimid army of some 20,000 men moving north from Egypt under vizier al-Afdal Shahanshah. That army was meant to retake the city and besiege the Crusaders in it. Al-Afdal assembled troops and fleet at Ascalon, then pushed toward Jerusalem without siege machinery, apparently unaware that the Crusaders had already marched out to meet him.",
+      what: "Under Godfrey’s command the 10,200-strong Crusader army left Jerusalem on 10 August to protect the newly established Kingdom of Jerusalem. Captured Egyptian spies gave the Crusaders the dispositions and strength of the Fatimid camp the night before. At dawn on 12 August the attack fell on troops still sleeping outside the defensive walls of Ascalon, with guards too few for the whole host to fight. The Fatimid infantry broke at once while the cavalry contributed almost nothing.",
+      consequence: "The battle ended in less than an hour, with the vizier’s standard and baggage taken. Al-Afdal fled by ship to Egypt, and the first attempt by Egypt to recapture Jerusalem ended in complete defeat for the Fatimid army. Godfrey failed to exploit the victory and take Ascalon, because its garrison would surrender only to Raymond of Toulouse, a condition he would not accept, so the city remained a hostile base on the flank of the Kingdom of Jerusalem.",
+    },
+    university: {
+      cause: "Egyptian planning in the summer of 1099 rested on a misreading of Crusader aims. The Fatimid chancery had tried to bargain with the western host on its march and evidently expected it to abandon Jerusalem, a city the Fatimids themselves had occupied only the previous year. When no bargain followed, outright reconquest became the aim, and vizier al-Afdal Shahanshah assembled an army together with a fleet at Ascalon without any machinery for a siege, then advanced confidently toward a city whose garrison had in fact marched out to intercept him.",
+      what: "The engagement was decided by reconnaissance and timing rather than by numbers. Questioning captured Egyptian spies told Godfrey where the Fatimid camp lay and how little of it stood ready to fight. A dawn assault turned a host reported at 20,000 into a sequence of small uncoordinated fights, with infantry cut off before the cavalry could form, and the vizier’s standard and baggage passing into Crusader hands inside the first hour. The disparity between the 10,200 attackers and the force they routed measures how much of the result rested on surprise.",
+      consequence: "Strategically the outcome fixed a frontier instead of ending a war. The field army of Egypt was destroyed, yet the port of Ascalon stayed under Fatimid command, its garrison willing to yield only to Raymond of Toulouse, and Godfrey refused that terms. An Egyptian bridgehead therefore survived on the southern margin of the Kingdom of Jerusalem for generations, and the memory of a near-total victory sharpened disputes among the Crusader leaders over who would hold the conquered coast.",
+    },
+  },
+  sources: [{ url: "https://en.wikipedia.org/wiki/Battle_of_Ascalon", publisher: "Wikipedia" }, { url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Godfrey-of-Bouillon", publisher: "Britannica" },],
+};
+

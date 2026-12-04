@@ -5,6 +5,7 @@ import {
   alpArslan,
   antioch1098,
   arsuf1191,
+  askalon1099,
   baybars,
   benevento1266,
   charlesOfAnjou,
@@ -471,6 +472,19 @@ const antiochPoint: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'antioch_1098_place', eventId: 'antioch_1098', at: 2 }],
 };
 
+const askalon1099Point = battlePoint(
+  'askalon_1099_place',
+  'Ascalon',
+  'askalon_1099',
+  '1099',
+  'Crusaders',
+  "In August 1099 the Crusader army under Godfrey of Bouillon defeated the Fatimid force sent from Egypt outside Ascalon.",
+  31.6738510,
+  34.5752428,
+  'land',
+  askalon1099.sources,
+);
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -635,6 +649,15 @@ export const HIGH_MEDIEVAL = {
       lines: [antiochPoint.line],
       figures: [],
       links: antiochPoint.links,
+    },
+    {
+      id: 'askalon-1099',
+      title: 'The Battle of Ascalon',
+      monthLabel: 'August 1099',
+      events: [askalon1099],
+      lines: [askalon1099Point.line],
+      figures: [godfreyOfBouillon],
+      links: askalon1099Point.links,
     },
   ] as EraEpisode[],
 };
