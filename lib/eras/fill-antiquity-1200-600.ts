@@ -975,6 +975,61 @@ const megiddo609Place: EraLine = {
   sources: megiddo609.sources,
 };
 
+/**
+ * The first recorded Olympic festival, -776, from Wikipedia "Ancient Olympic Games" and
+ * Britannica "ancient-Olympic-Games" (Wayback capture; the live URL 403s). Neither page
+ * prints coordinates, so the pin is the Nominatim place=town node for Ancient Olympia, the
+ * settlement that grew beside the sanctuary; the archaeological-park polygon was rejected.
+ */
+export const olympia776: EraEvent = {
+  id: 'olympia_776',
+  date: '-776',
+  precision: 'year',
+  title: 'First Recorded Olympic Festival at Olympia',
+  kind: 'treaty',
+  fronts: ['greece_and_aegean'],
+  countries: ['Elis'],
+  figures: [],
+  note: 'Both pages print 776 BCE and both name Coroebus of Elis as the first champion on the list. Wikipedia calls 776 the traditional date and prints the view that major games at the sanctuary arose around 700 BCE; Britannica calls any earlier start myth rather than evidence. The truce in both is the ekecheiria proclaimed from Elis, which granted safe passage rather than a general peace; the truce is carried here because the agreement proclaimed from Elis is the documented institution that made the meeting possible. Britannica alone calls Coroebus a cook. Wikipedia alone names the town of Pisa as a rival for the sanctuary and credits Pheidon of Argos with seizing the games in 668 BCE, so those details stay out of the reader text. The pin is the bare settlement node at Ancient Olympia, the town beside the sanctuary; the archaeological park polygon is not a settlement row and neither page prints coordinates. No lines are drawn: every account places the meeting at one fixed ground.',
+  mapNote: 'Ancient Olympia in Elis, in the northwestern Peloponnese, is the town beside the sanctuary where the festival ran every four years. Elis sent its truce runners out from here toward the cities beyond. No army route belongs to a season of meetings: every account places the contest on this single ground.',
+  levels: {
+    primary:
+    {
+      cause: 'Greek city-states met at the sanctuary of Olympia in Elis to honor Zeus with contests, and the truce of the festival kept the roads open for travelers.',
+      what: 'In 776 BCE the record names one victor: Coroebus of Elis, who won the stade, a short straight sprint run at Olympia. One race, one name, the first on the list.',
+      consequence: 'Four years became a counting block. Greeks later dated treaties, wars, and histories by the Olympiad, so 776 BCE became the calendar anchor for Greek chronology.',
+    },
+    secondary:
+    {
+      cause: 'Olympia lay in the territory of Elis, in the northwestern Peloponnese, and the Eleans ran the sanctuary festival held for Zeus. Rival towns fought over that sanctuary, so control of the games carried prestige. Before each festival, runners went out from Elis to announce the truce, which let athletes and pilgrims cross hostile territory safely and without armed interference. That proclaimed truce bound the participating city-states around the meeting.',
+      what: 'The recorded meeting of 776 BCE had a single contest: the stade, a straight sprint of about 192 meters along one length of the track. Coroebus of Elis, described by one source as a cook, is the first champion carried in the victor list. He is the earliest name there, the entry that opens the dating system. The truce closed the sacred ground to armies and suspended lawsuits and executions while the contests ran.',
+      consequence: 'The four-year interval became the Olympiad, and historians measured Greek time by it, naming whole eras after the victor of each opening race. More contests joined later, the diaulos, the long-distance race, wrestling, and chariot events, but the count always ran back to 776 BCE. The festival and its truce kept the road open between fighting cities, a shared season inside a divided Greece.',
+    },
+    university:
+    {
+      cause: 'The festival at the sanctuary of Olympia stood in the territory of Elis, which kept administrative control of the site, and the Games formed part of a religious observance for Zeus. The truce tradition is documented as procedure: three spondophoroi carried the announcement of the ekecheiria from Elis to the participating cities, forbidding armies from entering the sanctuary and halting legal proceedings during the festival. This truce granted safe passage to competitors and pilgrims rather than a general peace; one account records that it did not halt every war. The chronographic tradition fixes the opening of the reliable victor record at 776 BCE.',
+      what: 'The earliest entry in the victor list, on which Greek chronography depends, names Coroebus of Elis as winner of the stade at the first recorded Olympiad. The stade measured roughly 192 meters, a single length of the track, and it remained the only event listed for the first thirteen Olympiads. Later sources add that Elis and the neighboring town of Pisa competed for control of the sanctuary, and that Pheidon of Argos briefly seized the games for Pisa in 668 BCE. The Games carried political weight throughout their history: city-states announced alliances at Olympia and treated the contests as standing argument between rivals.',
+      consequence: 'Because the Olympiad cycle was anchored to the stadion victor of 776 BCE, that year became the fixed point of Greek historical reckoning, and later writers dated archives, treaties, and wars by numbered Olympiads. The sanctuary programme expanded steadily: the diaulos in 724, the dolichos and pentathlon soon after, boxing and chariot racing in the seventh century. The truce, narrowly enforced, protected travelers and the sacred ground but did not restrain armies in the field, a limit visible in the fines imposed for attacks during the truce season. The record itself begins only with 776; archaeology of the sanctuary points to large-scale competition developing later, around 700 BCE, so the date marks the surviving chronology rather than a certain foundation.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ancient_Olympic_Games', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/sports/ancient-Olympic-Games', publisher: 'Britannica' },
+  ],
+};
+
+export const olympia776Place: EraLine = {
+  id: 'olympia_776_place',
+  name: 'Olympia',
+  from: '-776',
+  to: '-776',
+  domain: 'land',
+  mover: 'Elis',
+  summary: 'In 776 BCE the record names one victor: Coroebus of Elis, who won the stade, a short straight sprint run at Olympia. One race, one name, the first on the list. Four years became a counting block. Greeks later dated treaties, wars, and histories by the Olympiad, so 776 BCE became the calendar anchor for Greek chronology.',
+  waypoints: [{ name: 'Olympia', lat: 37.6441431, lng: 21.6252677 }],
+  sources: olympia776.sources,
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   qarqar853,
   samaria720,
@@ -984,6 +1039,7 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   thebes663,
   susa647,
   halys585,
+  olympia776,
   ashur614,
   nineveh612,
   carchemish605,
@@ -1038,7 +1094,32 @@ const carchemish605Place: EraLine = {
   sources: carchemish605.sources,
 };
 
+/**
+ * Elam ends the Kassite kingdom (-1158), pinned at Babylon. Wikipedia's Shutruk-Nahhunte
+ * page speaks of his invasion of Babylon and his defeat of the Kassites; the World History
+ * Encyclopedia Elam page has him defeat the Kassites who controlled Babylonia and place his
+ * eldest son on Babylon's throne. Sippar and Eshnunna are named only as places he stripped of
+ * monuments, so no march is drawn. Coordinates reuse the Babylon row already shipped in two
+ * other chapters of this atlas.
+ */
+export const elamKassitePlace: EraLine = {
+  id: 'elam_kassite_place',
+  name: 'Babylon',
+  from: '-1158',
+  to: '-1158',
+  domain: 'land',
+  mover: 'Elam',
+  summary: "The Elamite army under Shutruk-Nahhunte fell on the Babylonian plain and the Kassite line ended at Babylon, where he set his eldest son on the throne.",
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Shutruk-Nahhunte', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2023/https://www.worldhistory.org/Elam/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
 export const ANTIQUITY_1200_600_LINES: EraLine[] = [
+  olympia776Place,
+  elamKassitePlace,
   megiddo609Place,
   carchemish605Place,
   qarqar853Place,
@@ -1058,6 +1139,8 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
+  { lineId: 'olympia_776_place', eventId: 'olympia_776', at: 0 },
+  { lineId: 'elam_kassite_place', eventId: 'elam_kassite_1158', at: 0 },
   { lineId: 'megiddo_609_place', eventId: 'megiddo_609', at: 0 },
   { lineId: 'jerusalem_701_place', eventId: 'jerusalem_701', at: 0 },
   { lineId: 'lachish_701_place', eventId: 'lachish_701', at: 0 },
