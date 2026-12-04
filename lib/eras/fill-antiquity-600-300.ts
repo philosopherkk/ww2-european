@@ -350,6 +350,86 @@ export const nemea394: EraEvent = {
   ],
 };
 
+/**
+ * The siege of Plataea, -429, from Wikipedia 'Siege of Plataea' and the Britannica place
+ * article 'Plataea'. The two disagree on the year of the first Theban attack, on the year of
+ * the surrender and on which city pulled the town down, so the card is dated to the Spartan
+ * investment alone, the one year both give. The pin reuses the node already shipped for the
+ * battle of 479 BCE, two generations earlier on the same ledge.
+ */
+export const plataea429: EraEvent = {
+  id: 'plataea_429',
+  date: '-429',
+  precision: 'year',
+  title: 'Siege of Plataea',
+  kind: 'siege',
+  fronts: ['greece_and_aegean'],
+  countries: ['Sparta', 'Thebes', 'Athens'],
+  figures: [],
+  note: 'The siege account dates the blockade 429 to 427 BC and puts the surrender in 428 BC, while its own surrender chapter dates that event to the summer after the breakout. The place account dates the Theban attack to 431, the Spartan investment to 429, and the razing to 427. On the destruction, the siege account makes the Thebans the party that razed the town and the Spartans the party that killed the prisoners, while the place account credits the Spartans with razing it. The siege account records a rebuilding in 386 and a second destruction in 373; the place account mentions the occupation to 387 and the wreck of 373, and assigns the refounding after 338 to Philip II and Alexander III together. The date 429 BCE is the year the Spartan siege began, which both pages give alike.',
+  mapNote: 'Plataea was the Boeotian town on the northern flank of Mount Cithaeron, holding the road from Thebes toward the Isthmus of Corinth. It is the same settlement as the battle of 479 BCE, taken in by Thebes by night and then blockaded by Sparta from 429 BCE.',
+  levels: {
+    primary:
+    {
+      cause: 'Theban fighters slipped into Plataea by night and failed to take it. Thebes called on Sparta, and in 429 BCE a Spartan army under king Archidamus II came against the town.',
+      what: 'The Peloponnesian force wasted the crops and ringed the town with fortifications. The Plataeans held out through a night breakout and a final surrender, and more than two hundred of them were put to death.',
+      consequence: 'Thebes levelled the town and kept the ground for a century. Athens sheltered the survivors, and Plataea stood again only after Philip II of Macedon refounded it following 338 BCE.',
+    },
+    secondary:
+    {
+      cause: 'Plataea stood on a ledge north of Mount Cithaeron, watching the road from Thebes to the Isthmus of Corinth. Its refusal to join the Boeotian league had driven it to Athens by 519 BCE, and its full levy had fought at Marathon. Three hundred Thebans were taken in after dark on a stormy moonless night and were destroyed in the streets. Two summers later King Archidamus II arrived, offered protection in exchange for neutrality, and began the blockade when Plataea refused.',
+      what: 'Archidamus wasted the harvest, then closed the town inside a line of fortifications, because his devices against the defences had all failed. A stormy winter night let some two hundred men force the works, and most of them escaped. The rest gave themselves up the next summer, once every store was empty, trusting a promise of fair judgement; each prisoner was asked whether he had done Sparta any service in the war, each had to answer no, and the prisoners were killed, Athenians among them.',
+      consequence: 'Over two hundred Plataeans died, twenty-five of them Athenians. The Thebans razed the settlement, worked its timber into a large inn beside the precinct of Hera, and turned the metal of the walls into couches for the goddess. Thebes kept the site until 387 BCE and wrecked the rebuilt town again in 373 BCE, and Plataea stood only after Philip II of Macedon raised it following 338 BCE.',
+    },
+    university:
+    {
+      cause: 'Plataea was a Boeotian question before an Athenian one. A ledge about 300 metres above the sea, north of Mount Cithaeron and below the modern village of Plataiaí, commanded the road from Thebes to the Isthmus. Refusal of the sixth-century Boeotian league brought an Athenian guarantee from 519 BCE; the full Plataean levy of roughly a thousand men marched to Marathon in 490 BCE, and after the victory of 479 BCE Pausanias declared the ground inviolable. Three hundred Thebans, admitted after dark by two citizens on a stormy moonless night, were killed by a citizenry that included women and slaves, and a Boeotian relief column was held off by the flooded Asopos. King Archidamus II then took the harvest, demanded neutrality as the price of Spartan protection, and invested the town in 429 BCE.',
+      what: 'The investment of 429 BCE found Archidamus II working against a town he could not storm. The Peloponnesian army cut the crops, tried several new devices against the defences, all of them unsuccessful, and settled at last on a line of fortifications drawn around the city with a guard upon the works. That blockade succeeded where escalade had not. Inside the walls the stores ran low, and in the winter of the next year a breakout was planned; of the men willing to risk it, 212 reached safety on a dark, stormy night. Those who stayed behind trusted a promise of fair trial and surrendered in the following summer. Each prisoner was asked one question, whether he had done the Lacedaemonians or their allies any service in the war, and each had to answer no. Over 200 were killed, 25 of them Athenians.',
+      consequence: 'The killing ended a town rather than a campaign. The Thebans pulled Plataea down and spent its timber on an inn two hundred feet square attached to the precinct of Hera, and made couches of the brass and iron of the walls, dedicated to the same goddess beside a stone chapel of a hundred feet square. The cult of Hera outlived the war and later held sculpture by Callimachus. Thebes held the site until 387 BCE, when the Peace of Antalcidas broke its league and rebuilding followed in 386 BCE; the rise of Epaminondas allowed a second destruction in 373 BCE. Athens sheltered the survivors. After Chaeronea, Philip II of Macedon refounded Plataea as a symbol of Greek courage in resisting Persia, and Theban land was shared among the Boeotian cities after Alexander destroyed Thebes in 335 BCE.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Plataea', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/place/Plataea', publisher: 'Britannica' },
+  ],
+};
+
+export const plataea429Place: EraLine = {
+  id: 'plataea_429_place',
+  name: 'Plataea',
+  from: '-429',
+  to: '-429',
+  domain: 'land',
+  mover: 'Sparta',
+  summary: 'A Spartan army under King Archidamus II invested Plataea in 429 BCE, ringed it with fortifications, and after a breakout and a surrender the town was pulled down and its land kept by Thebes.',
+  waypoints: [{ name: 'Plataea', lat: 38.2208936, lng: 23.2737305 }],
+  sources: plataea429.sources,
+};
+
+/**
+ * Philip II of Macedon, the king behind `olynthus_348`. Wikipedia's own life of him and the
+ * Britannica article by a named classicist are both cached; only Britannica's article body is
+ * quoted, never its Top Questions block, and the two disagree on his birth year, on the spelling
+ * of the royal capital and on whether half-brothers were inside Olynthus.
+ */
+export const philipIiMacedon: EraFigure = {
+  id: 'philip_ii_macedon',
+  name: 'Philip II',
+  role: 'king of Macedon',
+  country: 'Macedon',
+  allegiance: 'Macedon',
+  note: 'The two accounts differ on the small facts. Wikipedia gives his birth as either 383 or 382 BCE and his death in October 336 BCE at Aigai, and it says he held the crown as regent for his infant nephew Amyntas IV before taking it. Britannica dates only the accession, to 359, on the death of Perdiccas meeting an Illyrian invasion, and it spells the royal capital Aegae. Wikipedia also says two half-brothers claiming the throne were inside Olynthus when it fell; Britannica does not mention them.',
+  bio: {
+    primary: 'Philip II was king of Macedon from 359 to 336 BCE. He took the throne after his brother Perdiccas III was killed fighting the Illyrians, and he made the Macedonian army the strongest in Greece.',
+    secondary: 'Philip came to the throne of Macedon in 359 BCE after his brother Perdiccas III died in battle against an Illyrian invasion. One account says he had been regent for his infant nephew and kept the crown for himself. He rebuilt the army with longer pikes, drilled troops and siege engines, and used alliances as relentlessly as he used force. In 348 BCE he destroyed Olynthus, the head of the Chalcidian League, and annexed its territory, selling much of its people into slavery.',
+    university: 'Philip II (born 383 or 382 BCE, killed 336 BCE) turned Macedon from a threatened frontier kingdom into the leading power in Greece. He inherited the throne suddenly in 359 after Perdiccas III fell to the Illyrians; one account casts him as regent for the boy king Amyntas IV. His innovations were the sarissa-armed phalanx, combined arms, artillery and permanent drilling, together with marriages and treaties that isolated each opponent. Against Olynthus in 348 he first stripped the league’s outlying towns, then took the capital, whose defenders included two half-brothers claiming Macedon’s throne. He was killed at Aegae, the old Macedonian capital, and his son Alexander inherited the army and the claim on Greece. One author sums up the anxiety he caused south of Olympus: even his friends wondered whether he should be admitted into the heart of Greece with an army.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Philip_II_of_Macedon', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Philip-II-king-of-Macedonia', publisher: 'Britannica' },
+  ],
+};
+
 export const cyrusIi: EraFigure = {
   id: 'cyrus_ii',
   name: 'Cyrus',
@@ -886,7 +966,7 @@ export const olynthus348: EraEvent = {
   kind: 'siege',
   fronts: ['greece_and_aegean'],
   countries: ['Macedon', 'Chalcidian League'],
-  figures: [],
+  figures: ['philip_ii_macedon'],
   note: 'Both families print the same year and the same town, and both say Philip took Olynthus and enslaved its people: Wikipedia dates the siege to 348 BC and adds that two citizens betrayed the city, the other family folds the capture into the annexation of Chalcidice in 348 and stresses how alarmed other Greeks were. Only the longer account describes the razing street by street and the fate of the Athenian garrison, and only it tells how the site was settled again later under a royal name; neither claim is put on the map. The point sits on the printed coordinates of the excavated town rather than on a modern village, because no gazetteer returns a settlement at this place under the ancient name or the later one.',
   mapNote: 'Olynthus, leading city of the Chalcidian League in northern Greece, besieged and razed in 348 BC; its South Hill and North Hill ruins are the actual place of the event.',
   levels: {
@@ -925,6 +1005,7 @@ const olynthus348Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
+  plataea429,
   mycale479,
   leuctra371,
   nemea394,
@@ -957,6 +1038,7 @@ const chaeronea338Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
+  philipIiMacedon,
   cyrusIi,
   nabonidus,
   dariusI,
@@ -1039,6 +1121,7 @@ const nemea394Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
+  plataea429Place,
   olynthus348Place,
   thebes335Place,
   mycale479Place,
@@ -1060,6 +1143,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
+  { lineId: 'plataea_429_place', eventId: 'plataea_429', at: 0 },
   { lineId: 'olynthus_348_place', eventId: 'olynthus_348', at: 0 },
   { lineId: 'thebes_335_place', eventId: 'thebes_335', at: 0 },
   { lineId: 'mycale_479_place', eventId: 'mycale_479', at: 0 },
