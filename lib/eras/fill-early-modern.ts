@@ -2729,3 +2729,67 @@ export const whiteMountain1620Place: EraLine = {
 export const whiteMountain1620Links: EraLink[] = [
   { lineId: 'white_mountain_1620_place', eventId: 'battle_of_the_white_mountain_1620', at: 0 },
 ];
+
+
+/**
+ * Havana, 1762: the last great British expedition of the Seven Years' War, taken at the moment Spain
+ * entered the fight. Wikipedia's siege article carries the dates of the blockade, the strength returned
+ * for the armament, the unfortified hill, the fall of Morro Castle and the 13 August surrender, and it
+ * also carries the economic aftermath of the occupation. The British Battles account gives the capture a
+ * day of its own (14 August), a much smaller return for the troops landed, and the prize money and the
+ * dispute over it; its figure for the dead, 5,366 of whom 4,708 by disease, is the only one printed.
+ * Nothing here reconciles those figures and the card is dated by year because no day is shared.
+ *
+ * One point only. Earlier rounds refused a march line for this event: the two accounts share Havana, the
+ * Island of Cuba and Morro Castle, and the fortress is the harbour of the same city, not a second
+ * settlement. The pin is the bare city row from the geocoder.
+ */
+export const havana1762: EraEvent = {
+  id: 'havana_1762',
+  date: '1762',
+  precision: 'year',
+  title: 'Capture of Havana',
+  kind: 'siege',
+  fronts: ['americas'],
+  countries: ['Britain', 'Spain'],
+  figures: [],
+  note: 'The two narratives part on the day and on the numbers. One runs the siege from 6 June to the surrender of the city and its garrison on 13 August 1762; the other names 14 August 1762 as the capture and never prints 13 August. Strength differs: a British return gives 12,500 troops before the landing, while another reckons the force at 31,000, and the Spanish garrison is set between 5,000 and 10,000 men, not known precisely, in one telling but a fixed total in the other. Disease is counted differently, one reaching 4,708 dead of disease out of 5,366 British deaths, while Spanish losses are left to guesswork and given fixed totals elsewhere. The loot, the sums raised, and the uneven division of prize money rest on a single telling and caused years of dispute. Command is clear in both: Albemarle on land, Pocock at sea, Juan de Prado the Spanish governor, and Luis Vicente de Velasco holding Morro Castle. Any ordered march beyond the place is left aside.',
+  mapNote: 'Havana, on the north-west coast of the Island of Cuba, where the British capture of 1762 began at Morro Castle and ended with the surrender of the city and its garrison on 13 August.',
+  levels: {
+    primary: {
+      cause: 'In 1762 Britain declared war on Spain and turned on Havana, the capital of Spanish Cuba and Spain’s most important naval base in the Americas.',
+      what: 'A large British force reached Havana and, from a hill the Spanish had neglected to fortify, bombarded Morro Castle until it fell; the city and its garrison then surrendered.',
+      consequence: 'Havana stayed under British occupation until the Treaty of Paris in 1763 returned it to Spain, ending the Seven Years’ War.',
+    },
+    secondary: {
+      cause: 'The cause was Spain’s entry into the war against Britain. In 1762 Britain declared war on Spain and its ministers fixed on Havana, the capital of Spanish Cuba and Spain’s most important naval base in the Americas. A British expedition was made ready, and its planners counted on taking the place before the hurricane season could break.',
+      what: 'The fleet came into sight off Havana on 6 June and pressed the siege at once. The British landed and trained their batteries on Morro Castle from a hill the Spanish had neglected to fortify. Daily shelling told, the fortress fell after its commander, Luis Vicente de Velasco, was mortally wounded, and the capture of Morro Castle forced the surrender of the city and its garrison on 13 August.',
+      consequence: 'Havana remained under British occupation until the 1763 Treaty of Paris returned it to Spain and ended the Seven Years’ War. The prize money and the captured warships enriched the senior officers and gave rise to years of dispute over how the sum was shared out.',
+    },
+    university: {
+      cause: 'The place mattered for what it carried and what it guarded. Havana was the capital of Spanish Cuba, Spain’s most important naval base in the Americas, and a port whose tobacco and sugar gave the island its wealth. A British declaration of war on Spain in 1762 let the British ministry send a great expedition against it, reckoned at 31,000 troops and sailors aboard 160 troopships with 42 warships.',
+      what: 'The operation was slow and it was costly. The siege ran from 6 June to the surrender on 13 August, and the army was worn down by malaria and yellow fever until it stood at half strength; British deaths in the campaign came to 5,366, of which 4,708 were by disease. Morro Castle, held by Luis Vicente de Velasco, fell only after the British installed batteries on a hill the Spanish had neglected to fortify and bombarded it daily with heavy shelling.',
+      consequence: 'The months of occupation left marks upon the island. The occupying authorities abolished several Spanish colonial taxes, implemented free trade reforms, and opened the importation of slaves, and that significantly boosted Cuba’s tobacco and sugar industries. Havana’s port, its warships, and the tobacco and sugar that moved through it were the wealth that drew a fleet across the sea. The surrender came before the hurricane season began, and Havana remained under British occupation until February 1763.',
+    },
+  },
+  sources: [
+      { url: 'https://en.wikipedia.org/wiki/Siege_of_Havana', publisher: 'Wikipedia' },
+      { url: 'https://www.britishbattles.com/seven-years-war/capture-of-havana/', publisher: 'British Battles' },
+  ],
+};
+
+export const havana1762Place: EraLine = {
+  id: 'havana_1762_place',
+  name: 'Havana',
+  from: '1762-06',
+  to: '1762-08',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 13 August 1762 the city of Havana and its garrison surrendered to the British force that had taken Morro Castle after batteries planted on a hill the Spanish had neglected to fortify.',
+  waypoints: [{ name: 'Havana', lat: 23.1597566, lng: -82.3478839 }],
+  sources: havana1762.sources,
+};
+
+export const havana1762Links: EraLink[] = [
+  { lineId: 'havana_1762_place', eventId: 'havana_1762', at: 0 },
+];
