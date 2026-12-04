@@ -192,7 +192,7 @@ export const pollentia402Place: EraLine = {
   to: '0402',
   domain: 'land',
   mover: 'Roman Empire',
-  summary: 'On 6 April 402 Stilicho defeated Alaric’s Visigoths at Pollentia, the town now called Pollenzo in Piedmont.',
+  summary: 'On 6 April 402 Stilicho defeated Alaric’s Visigoths at Pollentia in northern Italy.',
   waypoints: [{ name: 'Pollentia', lat: 44.6828984, lng: 7.8948821 }],
   sources: pollentia_402.sources,
 };
