@@ -1451,3 +1451,48 @@ export const siegeOfAmorium838: EraEvent = {
     { url: 'https://www.encyclopedia.com/arts/culture-magazines/ode-conquest-amorium', publisher: 'Encyclopedia.com' },
   ],
 };
+
+
+/**
+ * The Synod of Whitby, 664: the Northumbrian assembly at the monastery of Streanæshalch where
+ * King Oswiu settled which Easter table and which tonsure his kingdom would keep, with Wilfrid
+ * arguing for Rome and Colman for Iona. Wikipedia's account of the assembly and the Britannica
+ * article on it are both cached, the first carrying the participants and the Ionan background,
+ * the second the wider English and continental consequences of the decision.
+ *
+ * The site is the one weak point in the record: the identification of Streanæshalch with Whitby
+ * is generally accepted rather than certain, and Strensall near York has been offered instead.
+ * The pin is therefore placed at Whitby itself, a bare settlement row, and the alternative is
+ * recorded only in the card note.
+ */
+export const synodOfWhitby664: EraEvent = {
+  id: 'synod_of_whitby_664',
+  date: '0664',
+  precision: 'year',
+  title: 'Oswiu chooses the Roman Easter at the Synod of Whitby',
+  kind: 'diplomacy',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: [],
+  note: 'The two narratives split on the year. One puts the meeting in 664; the other prints 663/664, so the year used is 664 and the earlier possibility is left standing. They part company on the site too: Streanæshalch, the monastery of Hilda that later became Whitby Abbey in Yorkshire, is generally accepted, yet Strensall near York remains a candidate. Spelling varies as well, since one narrative writes Colmán with an accent and the other Colman, and the plainer form is kept. Cedd, a bishop on the Celtic side, is named by one narrative only, as are the 84-year and 19-year reckonings, the relics of Aidan carried back to Iona, the choice of new clerics from Ireland, and the method Wilfrid upheld being the one used in Alexandria rather than the one used in Rome. The monastic tonsure is named as part of the question but never described, and no ruling on it is recorded.',
+  mapNote: 'The meeting took place at the double monastery of Hilda at Streonshalh, the house later called Whitby Abbey in Yorkshire. That identification is accepted but not absolute, and Strensall near York is another candidate for the same ground.',
+  levels: {
+    primary: {
+      cause: 'In Northumbria two ways of keeping Easter had grown up side by side: one taught by monks from Iona, the other kept in Rome. The royal household was itself divided.',
+      what: 'In 664 the king met the bishops and the abbess Hilda at her monastery. Wilfrid argued for Rome; Colman defended Iona. Oswiu heard both sides and chose Rome.',
+      consequence: 'Northumbria kept the Roman Easter after that, the bishop’s seat moved from Lindisfarne to York, and Colman with his supporters withdrew to Iona.',
+    },
+    secondary: {
+      cause: 'Northumbria had been mainly converted by Celtic missionaries, yet by 662 a Roman party had formed there, counting Queen Eanfled and Bishop Wilfrid among its supporters. Eanfled of Bernicia kept Easter on another day than Oswiu, so one faction feasted while the other fasted through Lent. When Colman, the third Ionan monk elected bishop of Northumbria, held that see, the quarrel needed a king’s ruling.',
+      what: 'The meeting was held at Streanæshalch, a monastery of Hilda, herself a powerful Northumbrian noble who kept the Ionan Easter. Colman rested his case on the practice of Columba and of the apostle John; Wilfrid answered for the churches that remembered Peter and Paul. Oswiu presided, asked whether both sides accepted that Peter held the keys of heaven, and gave his judgment to the holder of the keys.',
+      consequence: 'The Roman reckoning became the norm in Northumbria. The see was transferred from Lindisfarne to York, and Wilfrid later held it. Colman was allowed to carry relics of Aidan back to Iona, and the Ionan supporters who would not change went with him. Oswiu filled the vacant places mostly from those parts of Ireland that already kept the Roman Easter.',
+    },
+    university: {
+      cause: 'The disagreement was arithmetic before it was devotion. The monks of Iona and its daughter-houses still worked from an 84-year cycle, while the reckoning kept in Rome used a 19-year cycle adopted from the church of Alexandria, and tables that differed produced Easters on different days. Both reckonings had found royal encouragement in Northumbria, so a divided household followed: one party at feast while the other still fasted. Leaving the question to monks was no longer possible once a third monk from Iona held the Northumbrian see.',
+      what: 'The debate itself ran on two sides while the king weighed them. Colman appealed to the standing of Columba and to the tradition of the apostle John; Wilfrid answered with the universal practice of the churches, and with the burial place of Peter and Paul. Oswiu then asked whether both parties agreed that Peter had been given the keys of the kingdom of heaven, heard that they did agree, and awarded the decision to the holder of the keys.',
+      consequence: 'The consequences were institutional rather than spiritual. The Northumbrian see moved from Lindisfarne to York, and Wilfrid, who had argued the Roman case, later filled it. Colman retired to Iona, taking relics of Aidan, followed by monks unwilling to alter their practice. New clerics came largely from Irish communities that already kept the Roman Easter, which suggests that Iona’s influence was receding by the 660s. One detail complicates the triumph: the method Wilfrid upheld was the one used in Alexandria, not the one used in Rome.',
+    },
+  },
+  sources: [{ url: 'https://en.wikipedia.org/wiki/Synod_of_Whitby', publisher: 'Wikipedia' }, { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Synod-of-Whitby', publisher: 'Britannica' },],
+};
+

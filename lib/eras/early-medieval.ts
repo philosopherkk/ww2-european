@@ -15,6 +15,7 @@ import {
   battleOfQadisiyyah636,
   vouille507,
   siegeOfAmorium838,
+  synodOfWhitby664,
   battleOfRiade,
   battleOfRoncevauxPass778,
   battleOfSpercheios997,
@@ -617,6 +618,28 @@ const roundTwelve: EraEpisode = {
   links: [{ lineId: 'siege_of_amorium_838_place', eventId: 'siege_of_amorium_838', at: 0 }],
 };
 
+const synodOfWhitby664Place: EraLine = {
+  id: 'synod_of_whitby_664_place',
+  name: 'Whitby',
+  from: '0664',
+  to: '0664',
+  domain: 'land',
+  mover: 'Northumbria',
+  summary: 'The coastal monastery of Streanæshalch, later Whitby in Yorkshire, where the Northumbrian assembly of 664 settled the kingdom’s Easter reckoning and clerical tonsure.',
+  waypoints: [{ name: 'Whitby', lat: 54.4866202, lng: -0.6135859 }],
+  sources: synodOfWhitby664.sources,
+};
+
+const roundThirteen: EraEpisode = {
+  id: 'whitby-664',
+  title: 'The Synod of Whitby',
+  monthLabel: 'Year 664',
+  events: [synodOfWhitby664],
+  lines: [synodOfWhitby664Place],
+  figures: [],
+  links: [{ lineId: 'synod_of_whitby_664_place', eventId: 'synod_of_whitby_664', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen] as EraEpisode[],
 };
