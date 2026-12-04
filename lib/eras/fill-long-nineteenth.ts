@@ -2343,3 +2343,54 @@ export const tsushima1905Place: EraLine = {
 export const tsushima1905Links: EraLink[] = [
   { lineId: 'tsushima_1905_place', eventId: 'tsushima_1905', at: 0 },
 ];
+
+export const navarino1827: EraEvent = {
+  id: 'navarino_1827',
+  date: '1827-10-20',
+  precision: 'day',
+  title: 'The Battle of Navarino',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Britain', 'France', 'Russia', 'Ottoman Empire'],
+  figures: [],
+  note: 'Both families date the fight to 20 October 1827 and both put it in Navarino Bay on the west coast of the Peloponnese, and only Wikipedia adds the Old Style day, 8 October. The counts run by family: Wikipedia’s body gives 22 allied ships with 1,258 guns against 78 Ottoman ships with 2,180, while its own infobox counts ten ships of the line and ten frigates for the allies; Britannica gives 11 ships of the line and 9 frigates with four more against three ships of the line, 15 frigates and more than 50 other vessels. Losses are further apart, Wikipedia carrying 181 allied killed and 480 wounded against about 3,000 Ottoman dead, a figure Codrington himself doubted, and its infobox carrying 4,000 killed or wounded, 4,000 captured and 55 ships lost, while Britannica prints 700 allied dead and wounded, 6,000 Turko-Egyptian and 60 ships destroyed; the figures are kept apart rather than averaged. Whether the battle was intended divides them too: Wikipedia says it came about more by accident than by design and that Whitehall judged Codrington to have grossly exceeded his instructions, while Britannica calls the order a friendly demonstration of force that was itself confusing and holds that Codrington had agreed beforehand to force an armistice or destroy the fleet. The first shot is put differently as well, Wikipedia recording that Codrington claimed the Ottomans fired first and Britannica stating flatly that the Turks fired on a boat carrying a British message. Only Wikipedia carries the smoke that masked the ceasefire signals, the fireship alongside the Scipion, the estimate that three quarters of the Ottoman fleet was burned by its own crews, that no allied ship was sunk, and that the 40,000 Ottoman troops in the Morea were left untouched; only Britannica puts the Egyptian evacuation at within ten months. Nothing is claimed here about transports burned at Sphacteria, because neither page carries one. ',
+  mapNote: 'One point at Pylos, the modern name of the town these accounts call Navarino, on the west coast of the Peloponnese. The fighting was inside the harbour, between the shore battery at Navarino fort and Sphacteria island, so the town point carries it; no march is drawn, since the fleets lay at anchor.',
+  levels: {
+    primary: {
+      cause: 'Britain, France and Russia had signed a treaty at London demanding an armistice in the Greek war of independence, and each sent a squadron east to make the Ottomans accept it.',
+      what: 'On 20 October 1827 the allied fleet under Admiral Sir Edward Codrington sailed into Navarino Bay and anchored among the Ottoman-Egyptian ships. Within two hours almost the whole Ottoman fleet was sunk or burning.',
+      consequence: 'The allied victory destroyed the Ottoman-Egyptian fleet and saved the Greek republic from collapse, but the three powers had wanted pressure rather than a battle, and Codrington was blamed in London for bringing one about.',
+    },
+    secondary: {
+      cause: 'The Greek revolt had outlasted years of fighting, and Ottoman forces reinforced by Egyptian squadrons under Ibrahim Pasha had gained the upper hand by 1827. Popular sympathy for the Greeks ran high in Britain and France, while Russia was traditionally hostile to the Ottoman Empire and well disposed to its Orthodox coreligionists. Faced with reports of massacres, the three courts each sent a squadron to back their demand for an armistice, an instruction Codrington read as permission to fight if he was fired upon.',
+      what: 'The allied columns filed through the southern entrance and anchored in the free water inside the crescent, which ran in three lines from the shore battery at Navarino fort to the southern tip of Sphacteria island. Fighting began at the entrance over an Ottoman fireship being made ready against the British frigate Dartmouth, and spread along the line within minutes. Allied gunnery was heavier, faster and more accurate, and the allies counted ten ships of the line to three.',
+      consequence: 'Just eight of the 78 Ottoman-Egyptian vessels were left seaworthy, and the survivors were burned or blown up by their own crews rather than surrendered. The Greek cause was saved, yet the Sultan still held central and southern Greece with some 40,000 troops. A Russian declaration of war in April 1828, a French expeditionary force in the Peloponnese and further diplomacy were needed before the allies accepted Greek independence at the London Protocol of 1830.',
+    },
+    university: {
+      cause: 'The intervention grew out of a settlement problem: Britain and France wanted an intact Ottoman Empire as a check on Russia, yet feared that Nicholas I, who came to the throne in December 1825, would act alone for his Orthodox coreligionists. The Treaty of London of 6 July 1827 therefore coupled an armistice demand with Greek autonomy under Ottoman suzerainty, backed by squadrons. Codrington’s orders to coerce the Ottoman commander have been read two ways, as a close-range display meant to intimidate and as an open-ended instruction he exceeded; a further reading is that he hoped the Ottomans would fire first and hand him an excuse to destroy their fleet.',
+      what: 'The action was an anchored knife-fight rather than a battle of manoeuvre: the allied squadrons took station inside the Ottoman crescent, Britain facing the centre and France and Russia the wings, and most ships fought at anchor, packed close. The allies mustered 22 warships with about 1,258 guns against 78 Ottoman vessels with some 2,180, yet their weight of metal and their gunnery were better, and the Ottoman fireships, the arm most feared, struck nothing after one attempt on the French Scipion. Codrington twice signalled for a ceasefire and could not be seen through the smoke. About three quarters of the armada went down, much of it destroyed by its own crews; his own return gave allied losses as 181 killed and 480 wounded.',
+      consequence: 'Navarino settled nothing by itself and left everybody with a problem. Codrington was a hero to the British public and a menace in Whitehall, where it was held that he had grossly exceeded his instructions and wrecked Ottoman resistance to Russia; George IV called the outcome an untoward event, the Admiralty withheld prize money, and he was relieved in June 1828. Russia’s war of 1828-29, the Morea expedition and the Egyptian evacuation did the work the guns had begun. The London Protocol of 1830 abandoned Ottoman suzerainty, the Treaty of Constantinople of 1832 brought recognition, and the Ottoman withdrawal had already begun within ten months of the battle.',
+    },
+  },
+  sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Navarino', publisher: 'Wikipedia' },
+      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-Of-Navarino', publisher: 'Britannica' },
+  ],
+};
+
+export const navarino1827Place: EraLine = {
+  id: 'navarino_1827_place',
+  name: 'Navarino Bay',
+  from: '1827-10-20',
+  to: '1827-10-20',
+  domain: 'sea',
+  mover: 'Allied fleet',
+  summary:
+    'On 20 October 1827 the British, French and Russian squadrons anchored in the harbour of Navarino, the town now called Pylos, destroyed the Ottoman and Egyptian fleet lying at anchor there.',
+  waypoints: [{ name: 'Navarino (Pylos)', lat: 36.9137968, lng: 21.6963888 }],
+  sources: navarino1827.sources,
+};
+
+export const navarino1827Links: EraLink[] = [
+  { lineId: 'navarino_1827_place', eventId: 'navarino_1827', at: 0 },
+];

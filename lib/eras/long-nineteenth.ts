@@ -10,6 +10,9 @@ import { aliwal1846, rorkesDrift1879 } from '@/lib/eras/sourced-batch-5';
 import {
   adwa1896,
   adwa1896Links,
+  navarino1827,
+  navarino1827Links,
+  navarino1827Place,
   adwa1896Place,
   alma1854,
   assaye1803,
@@ -475,11 +478,12 @@ const round3: EraEpisode = {
 
 const round4: EraEpisode = {
   id: 'long-nineteenth-round4',
-  title: 'Leipzig, Balaclava, Ulundi, Majuba Hill, Adwa, and Tsushima',
+  title: 'Leipzig, Navarino, Balaclava, Ulundi, Majuba Hill, Adwa, and Tsushima',
   monthLabel: 'October 1813 – May 1905',
-  events: [leipzig1813, balaclava1854, ulundi1879, majuba1881, adwa1896, tsushima1905],
+  events: [leipzig1813, navarino1827, balaclava1854, ulundi1879, majuba1881, adwa1896, tsushima1905],
   lines: [
     ...mapFor(['leipzig_1813', 'ulundi_1879']).lines,
+    navarino1827Place,
     balaclava1854Place,
     majuba1881Place,
     adwa1896Place,
@@ -499,6 +503,7 @@ const round4: EraEpisode = {
   ],
   links: [
     ...mapFor(['leipzig_1813', 'ulundi_1879']).links,
+    ...navarino1827Links,
     ...balaclava1854Links,
     ...majuba1881Links,
     ...tsushima1905Links,
