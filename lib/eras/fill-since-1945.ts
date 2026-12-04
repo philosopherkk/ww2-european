@@ -1295,6 +1295,73 @@ export const baghdad2003: EraEvent = {
   ],
 };
 
+
+/**
+ * Kirkuk and Mosul, 10 and 11 April 2003: the northern axis of the same invasion whose capital card sits above.
+ * Britannica's Iraq War article gives both cities in one signed sentence, "Kirkuk on April 10 and Mosul on
+ * April 11", and Wikipedia's invasion article dates the fall of Kirkuk to 10 April and has an advanced element
+ * of FOB 102 enter Mosul on 11 April, so the ordered pair and both dates are held by both families. That is the
+ * test the Baghdad card could not pass: its own note records that the advance on the capital through Najaf and
+ * Karbala is Wikipedia-side alone, which is why that card stays a single point while this one is a march.
+ *
+ * Two waypoints, one per city, and the event is linked at both, since the card covers two separate captures
+ * rather than one fight at the end of a march. Both pins are bare place=city nodes from the geocoder: Kirkuk,
+ * Kirkuk Central Subdistrict, Kirkuk Governorate; Mosul, Mosul Central Subdistrict, Nineveh Governorate. The
+ * first Mosul row back was a landuse=residential area of the same name and was rejected for it.
+ */
+export const kirkukMosul2003: EraEvent = {
+  id: 'kirkuk_mosul_2003',
+  date: '2003-04-11',
+  precision: 'day',
+  title: 'Kirkuk and Mosul fall in northern Iraq',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Iraq', 'United States', 'Britain'],
+  figures: [],
+  note: 'The two records date the two cities the same way, Kirkuk on 10 April and Mosul on 11 April, and they diverge only in what surrounds those days. The longer record reconstructs the fighting for Kirkuk as roughly two weeks of operations that included the Green Line and the Kani Domlan Ridge, preceded by the capture of the nearby city of Tuz, and credits the entry into Mosul to an advanced element of no more than thirty Green Berets. The shorter record gives both cities in one sentence, with no commander, ridge or skirmish, and nowhere says so small a force entered Mosul. Northern strength is given in kinds that do not match, 13 Iraqi divisions located near Kirkuk and Mosul against the three Iraqi divisions struck by airstrikes before Mosul, and neither record prints a casualty figure for either city, so no losses appear above. The longer record also supplies a planned assault by the 173rd Airborne Brigade that the fall of Kirkuk brought forward and the brigade never fought.',
+  mapNote: 'Two points joined by a short northern axis: Kirkuk, taken on 10 April, and Mosul, entered the next day by an advanced element of Special Forces, both cities held against Kurdish peshmerga fighters and American advisors.',
+  levels: {
+    primary: {
+      cause: 'The 2003 invasion of Iraq was not only the drive on Baghdad. In the north, Special Forces soldiers and CIA officers worked with Kurdish peshmerga fighters against the Iraqi divisions positioned near Kirkuk and Mosul.',
+      what: 'Kirkuk fell on 10 April, and on 11 April an advanced element of no more than thirty Green Berets entered Mosul, a city that several days of heavy airstrikes had already struck.',
+      consequence: 'The fall of Kirkuk brought a planned assault by the 173rd Airborne Brigade forward, and Tikrit was taken on 15 April, two days after resistance in Baghdad had collapsed.',
+    },
+    secondary: {
+      cause: 'The northern front of the invasion did not open with the two cities, and it rested on an older arrangement between the Kurdish parties and the CIA. On 26 March the 173rd Airborne Brigade was airdropped near Kirkuk, where its soldiers joined Kurdish rebels in several actions against the Iraqi Army to secure the north. The Kurdish side was made up of the Patriotic Union of Kurdistan and the Kurdistan Democratic Party, described as the de facto rulers of Iraqi Kurdistan, and it was to be employed against the 13 Iraqi divisions located near Kirkuk and Mosul.',
+      what: 'Kirkuk was taken on 10 April, after the earlier capture of the nearby city of Tuz had broken the will of the Iraqi Army there and only the Fedayeen remained. Mosul followed on 11 April, when an advanced element from FOB 102, numbering no more than thirty Green Berets, advanced into the city after several days of heavy airstrikes on the three Iraqi divisions defending it. Both seizures came after resistance in Baghdad had collapsed on April 9, and while British forces around Basra were still working their way into that southern city.',
+      consequence: 'Kirkuk had been the objective of a planned assault by the 173rd Airborne Brigade, and its fall brought that assault forward so that the brigade saw no combat in the invasion. Mosul passed to a handful of Green Berets the next day, Tikrit fell on 15 April, and reinforcements reached the north by air: a battalion of the 10th Mountain Division was ordered to Mosul on 13 April to relieve the 10th SFG and its Peshmerga allies. A defence of the north by 13 Iraqi divisions was over within two days of Baghdad resisting no longer.',
+    },
+    university: {
+      cause: 'The two records of the northern campaign differ in scale rather than in fact, and the fuller one reconstructs an apparatus rather than a battle. It counts the successful occupation of Kirkuk as roughly two weeks of fighting that included the Battle of the Green Line, the unofficial border of the Kurdish autonomous zone, and the Battle of Kani Domlan Ridge to the northwest, fought by one battalion of the 10th SFG and Kurdish peshmerga against the Iraqi 1st Corps. It also records the earlier capture of the nearby city of Tuz, which had largely broken the will of the Iraqi Army, leaving only the Fedayeen in Kirkuk. The shorter record moves through the same two cities in a single sentence, naming no commander, ridge or skirmish.',
+      what: 'The two sets of dates can be checked against each other. The shorter one dates both seizures inside one movement of the wider war: Kirkuk on April 10 and Mosul on April 11, following the collapse of resistance in Baghdad on April 9. The longer one agrees on both days and supplies the machinery behind them, an advanced element of no more than thirty Green Berets entering Mosul on 11 April, preceded by several days of heavy airstrikes on three Iraqi divisions defending it. That record then widens the picture in the other direction, placing the 13 Iraqi divisions near Kirkuk and Mosul under a plan to employ two Kurdish parties against them, and setting the southern axis advancing northwestward up the Tigris-Euphrates river valley, halted briefly on March 25 within 60 miles of Baghdad.',
+      consequence: 'The endings diverge by how far they run. The longer record does not stop at the two cities: the 173rd Brigade eventually took responsibility for Kirkuk days later and stayed in counterinsurgency work for a year, a battalion of the 10th Mountain Division was ordered to Mosul on 13 April to relieve the 10th SFG and its Peshmerga allies, and the fall of Kirkuk on 10 April had already precipitated a planned assault the brigade never fought. The shorter record compresses the north into its list of cities and runs on to the end of the war itself, a formal declaration in Baghdad on December 15, 2011. What neither record gives is a strength figure for the northern cities beyond the divisions they name.',
+    },
+  },
+  sources: [
+      { url: 'https://en.wikipedia.org/wiki/2003_invasion_of_Iraq', publisher: 'Wikipedia' },
+      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Iraq-War', publisher: 'Britannica' },
+  ],
+};
+export const kirkukMosul2003March: EraLine = {
+  id: 'kirkuk_mosul_2003_march',
+  name: 'Kirkuk to Mosul',
+  from: '2003-04-10',
+  to: '2003-04-11',
+  domain: 'land',
+  mover: 'United States forces and Kurdish peshmerga',
+  summary: 'Special Forces soldiers and CIA officers worked with Kurdish peshmerga fighters against the 13 Iraqi divisions near Kirkuk and Mosul, taking Kirkuk on 10 April 2003 and Mosul on 11 April.',
+  waypoints: [
+    { name: 'Kirkuk', lat: 35.4719308, lng: 44.3953896 },
+    { name: 'Mosul', lat: 36.3415843, lng: 43.1291386 },
+  ],
+  sources: kirkukMosul2003.sources,
+};
+
+const kirkukMosul2003MarchLinks: EraLink[] = [
+  { lineId: 'kirkuk_mosul_2003_march', eventId: 'kirkuk_mosul_2003', at: 0 },
+  { lineId: 'kirkuk_mosul_2003_march', eventId: 'kirkuk_mosul_2003', at: 1 },
+];
+
 const placed = [
   placePoint(
     'entebbe_1976_place',
@@ -1609,11 +1676,13 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
   inchonSeoul1950March,
+  kirkukMosul2003March,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
   ...falklands1982MarchLinks,
   ...inchonSeoul1950MarchLinks,
+  ...kirkukMosul2003MarchLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {

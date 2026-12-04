@@ -4,6 +4,7 @@ import {
   babrakKarmal,
   bayOfPigs1961,
   baghdad2003,
+  kirkukMosul2003,
   berlinWall1961,
   davidBenGurion,
   dienBienPhu1954,
@@ -207,6 +208,7 @@ const episode: EraEpisode = {
     hungary,
     czechoslovakia,
     baghdad2003,
+    kirkukMosul2003,
     ukraine,
     ...SINCE_1945_AMERICAS.map((event) =>
       event.id === 'falklands_1982'
@@ -225,7 +227,7 @@ const episode: EraEpisode = {
   ],
   lines: [
     ...SINCE_1945_LINES,
-    ...since1945PlacesFor(['baghdad_2003', 'czechoslovakia_1968', 'falklands_1982']).lines,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'falklands_1982']).lines,
     budapest1956Place,
     ukraine2022Place,
   ],
@@ -242,7 +244,7 @@ const episode: EraEpisode = {
   ],
   links: [
     ...SINCE_1945_LINKS,
-    ...since1945PlacesFor(['baghdad_2003', 'czechoslovakia_1968', 'falklands_1982']).links,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'falklands_1982']).links,
     budapest1956Link,
     ukraine2022Link,
   ],
