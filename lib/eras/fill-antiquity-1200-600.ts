@@ -1018,6 +1018,69 @@ export const olympia776: EraEvent = {
   ],
 };
 
+export const pheidonOlympia668: EraEvent = {
+  id: 'pheidon_olympia_668',
+  date: '-668',
+  precision: 'year',
+  title: 'Pheidon of Argos seizes the games at Olympia',
+  kind: 'invasion',
+  fronts: ['greece_and_aegean'],
+  countries: ['Argos', 'Elis'],
+  figures: ['pheidon'],
+  note:
+    'The longer record dates the reign to the first half of the 7th century BC, perhaps 680 to 660, resting on a story in Herodotus that carries no date, with the later Eusebius and Pausanias argued to show control of the festival passing to the Pisatans in 668 BC. The shorter record prints flourished in the 7th century BC, notes that Herodotus implied about 600 BC and that some later writers gave the 8th century BC, then places most scholars in the early 7th century, and dates the seizure of the games to perhaps 672 or 668 BC. The year used here, 668 BC, is where those two lines of argument meet; the older claim that Pheidon struck the first silver coinage is printed only to be rejected, since mainland coinage begins late in the 7th century BC.',
+  mapNote:
+    'Olympia in Elis, in the northwestern Peloponnese, the town beside the sanctuary where the games were run and where he took the presidency.',
+  levels: {
+    primary: {
+      cause: 'Argos grew strong under Pheidon and pushed outward over the Argolid, while Sparta rose beside it.',
+      what:
+        'Pheidon marched across the Peloponnese and seized Olympia, taking the presidency of the games away from the officials of Elis.',
+      consequence:
+        'He set standard weights and measures across the Peloponnese, and later Greeks called them Pheidonian after him.',
+    },
+    secondary: {
+      cause:
+        'Pheidon ruled Argos in the first half of the 7th century BC. Argive expansion ran into Sparta, and in 669/8 the Argives won at Hysiae and took the plain of Thyrea on the frontier, possibly the farthest edge of his reach southwards.',
+      what:
+        'Herodotus reports that Pheidon expelled the Elean officers who presided at Olympia and judged the contests himself. Later writers are read to show that in 668 BC control of the festival passed to the Pisatans, and historians tie that takeover to him. The shorter record adds that he united the region of Temenus and marched across the Peloponnese to seize Olympia.',
+      consequence:
+        'The Elean presidency slipped only briefly, but the measures lasted: they remained in effect in the Peloponnese long after his death and were used at Athens before the reforms of Solon. Aristotle kept the memory of a king who became a tyrant, perhaps for the display of power at the festival.',
+    },
+    university: {
+      cause:
+        'Every dating of this reign is argued. The reign sits near 680 to 660 BC where the takeover falls in 668, yet Herodotus implied about 600 BC and some later writers gave the 8th century BC. Ephorus set Pheidon ten generations after Temenus, founder of the line, the Dorian dynasty claiming Heraclid descent; Tomlinson reads an anti-Spartan coalition behind the growth, answering the Spartan conquest of Messenia.',
+      what:
+        'He expelled the Elean presiding officers and judged the games himself, an act Herodotus handed down as the peak of pride among the Greeks. The seizure sits with the win at Hysiae in 669/8 BC and the taking of Thyrea toward Sparta. The shorter record dates it to perhaps 672 or 668 BC, stresses the march across the Peloponnese, and calls him ruler of the whole Argolid peninsula, tenth in descent from Temenus.',
+      consequence:
+        'Two legacies outlasted the rule: weights and measures kept in the Peloponnese and used at Athens before Solon, and a name for tyranny, read by some as a memory of display like Gyges of Lydia. Ephorus called him first to strike silver money, a claim now set aside since mainland coinage begins late in the 7th century BC, and the Argive recovery broke against an alliance of Sparta and Elis.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Pheidon_of_Argos', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Pheidon', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const pheidon: EraFigure = {
+  id: 'pheidon',
+  name: 'Pheidon',
+  role: 'King of Argos',
+  country: 'Argos',
+  allegiance: 'Argos',
+  note:
+    'The two records part on dates and stay together on deeds. The longer one places the reign in the first half of the 7th century BC, perhaps 680 to 660, on a story in Herodotus that gives no date, with Eusebius and Pausanias used to fix the takeover of the festival at 668 BC. The shorter one prints flourished in the 7th century BC, rejects the 600 BC implied by Herodotus and the 8th century of some later writers, sides with most scholars in the early 7th century, and dates the seizure to perhaps 672 or 668 BC. Both hand down the tyranny reputation and the measures; only the shorter one preserves the coinage claim, and only to reject it.',
+  bio: {
+    primary:
+      'Pheidon was a strong king of Argos in the 7th century BC. He marched across the Peloponnese, seized the games at Olympia, and fixed the weights and measures later Greeks called Pheidonian.',
+    secondary:
+      'Pheidon ruled Argos, probably near 680 to 660 BC. He reunited the Argolid, held the line of descent from Temenus, and won over Sparta at Hysiae in 669/8, taking the plain of Thyrea. He expelled the Elean officers at Olympia and judged the games himself, in most readings in 668 BC. His measures outlived him, and Aristotle remembered a king who turned to tyranny.',
+    university:
+      'Pheidon, tenth after Temenus in Ephorus, led the Dorian dynasty of Argos, which claimed Heraclid descent. His chronology rests on an undated story in Herodotus, corrected toward 668 BC by Eusebius and Pausanias, against the 600 BC implied by Herodotus and the 8th century of later writers; most scholars keep him in the early 7th century. At Olympia he expelled the Elean presiding officers and judged the contests, an act Herodotus handed down as the peak of pride among the Greeks. Ephorus named him first to strike silver money, rejected now because mainland coinage begins late in the 7th century BC. Some read his tyranny as a memory of display like Gyges of Lydia, and the Argive recovery ended against the alliance of Sparta and Elis.',
+  },
+  sources: pheidonOlympia668.sources,
+};
+
 export const olympia776Place: EraLine = {
   id: 'olympia_776_place',
   name: 'Olympia',
@@ -1040,6 +1103,7 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   susa647,
   halys585,
   olympia776,
+  pheidonOlympia668,
   ashur614,
   nineveh612,
   carchemish605,
@@ -1051,6 +1115,7 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
 ];
 
 export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [
+  pheidon,
   shalmaneserIii,
   ahabIsrael,
   hadadezer,
@@ -1140,6 +1205,7 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
 
 export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'olympia_776_place', eventId: 'olympia_776', at: 0 },
+  { lineId: 'olympia_776_place', eventId: 'pheidon_olympia_668', at: 0 },
   { lineId: 'elam_kassite_place', eventId: 'elam_kassite_1158', at: 0 },
   { lineId: 'megiddo_609_place', eventId: 'megiddo_609', at: 0 },
   { lineId: 'jerusalem_701_place', eventId: 'jerusalem_701', at: 0 },
