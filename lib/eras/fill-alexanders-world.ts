@@ -783,7 +783,64 @@ const beneventum275Place: EraLine = {
   sources: beneventum275.sources,
 };
 
+
+/**
+ * Demetrius Poliorcetes ends the garrison at Athens, -307. Wikipedia 'Demetrius I Poliorcetes'
+ * and the Britannica life of him are both cached, and the second is short: only Wikipedia gives
+ * the fleet, the garrison commander and Munychia, so the card says which side carries what.
+ * Neither page dates a settlement of the city's institutions to 307, so the card claims none.
+ */
+export const athens307: EraEvent = {
+  id: 'athens_307',
+  date: '-307',
+  precision: 'year',
+  title: 'Demetrius ends the garrison at Athens',
+  kind: 'siege',
+  fronts: ['greece_and_aegean'],
+  countries: ['Macedon', 'Egypt'],
+  figures: [],
+  note: 'Both families agree on the year, the man and the result: Demetrius, son of Antigonus I Monophthalmus, took Athens in 307 BC and ended Cassander’s power there, and both give him the sea victory over Ptolemy in 306 BC and a return in 294 BC. Wikipedia is far fuller: it gives the fleet of 250 ships, the garrison stationed under Demetrius of Phalerum, the siege of Munychia, the honours paid to Demetrius as Soter, his marriage to the Athenian Eurydike, and the building work at the city in 307 and 306 BC, so all of that rests on Wikipedia alone. Britannica names only the liberation from the Macedonian Cassander. Wikipedia also frees the city from the power of Cassander and Ptolemy together, while Britannica names Cassander alone, so Ptolemy’s share is left out. Neither page says what government followed in 307 BC: the end of rotation among the council secretaries and of election by allotment is tied to the capitulation of 294 BC, so no settlement of the city’s institutions is claimed.',
+  mapNote: 'Athens on the Attic plain, holding a Macedonian garrison until 307 BC, when a fleet came in from the Aegean, the garrison was expelled and Munychia was taken. The road and harbour it commands is the same one Demetrius held again in 294 BC.',
+  levels: {
+    primary:
+    {
+      cause: 'Cassander held power over Athens and had soldiers stationed in the city. Demetrius, the son of Antigonus I Monophthalmus, came against it with a fleet out of the war with Ptolemy.',
+      what: 'In 307 BC the fleet came in. The governor was driven out, the garrison was expelled, and Munychia was taken after a siege, ending the power Cassander had held over the city.',
+      consequence: 'Athens was free of Cassander. The Athenians honoured Demetrius as their Saviour, and in the next year he beat Ptolemy in a great sea fight off Cyprus.',
+    },
+    secondary:
+    {
+      cause: 'Demetrius was the son of Antigonus I Monophthalmus, one of the men who carved up Alexander’s empire, and before turning west he had fought Ptolemy along the shores of Cilicia and Cyprus. Cassander kept Athens under a garrison held in the city, and one tradition gives Ptolemy a share in that control. Antigonid business in Greece had to be done from the sea, and in 307 BC a great fleet came in on the Athenian coast.',
+      what: 'Demetrius came in with the fleet and drove out the man Cassander had left in charge. Troops held in the city under Demetrius of Phalerum were expelled, and Munychia was besieged and taken, so the year closes with a single deed: the city was free of the power Cassander had built there. The ships are counted at 250, and the effort just before them had gone badly, against Ptolemy I Soter, satrap of Egypt, and against the Nabataeans.',
+      consequence: 'The city paid Demetrius extraordinary honours, worshipping him as a guardian god with the name Soter, and he married into an old Athenian family. Building work on the defences followed at once. Nothing is told about a new form of government for the freed city. In the next year he defeated Ptolemy in a great sea fight off Salamis in Cyprus, and his command of the Aegean was made.',
+    },
+    university:
+    {
+      cause: 'Athens in 307 BC was an occupied city, and what survives about the ending of that occupation comes in two streams of very different length. The longer one preserves machinery: a governor left by Cassander, troops held in the city under the politician Demetrius of Phalerum, a statement that Ptolemy shared in that control, and a tally of 250 ships arriving after operations against Ptolemy on the coasts of Cilicia and Cyprus. The shorter one gives only the political kernel, that Demetrius the son of Antigonus I Monophthalmus delivered Athens from the Macedonian Cassander in that same year, out of an unhappy season against Ptolemy I Soter, satrap of Egypt, and against the Nabataeans.',
+      what: 'The record for the year is concrete rather than general. A fleet reached the Athenian coast; the man Cassander had left in authority was expelled from his post; the occupying troops, commanded by Demetrius of Phalerum, were driven from the city; and the fort of Munychia fell after a siege. What every side states is the bare political fact, that Athens was freed from the Macedonian Cassander in 307 BC. The following year brought the sea battle off Salamis in Cyprus, where Demetrius defeated Ptolemy and his command of the Aegean was made.',
+      consequence: 'What came after the release was honour rather than institutions. Demetrius received worship as a tutelary deity and the name Soter; his marriage to Eurydike bound him to a house reputed to descend from Miltiades and lately the widow of Ophellas, Ptolemy’s governor of Cyrene. Fortification work at the city in 307 and 306 BC is counted among the most significant in its history. No constitution is recorded for the freed city: the abolition of rotation among the council secretaries and of election of archons by allotment is attached to the hostile capitulation of 294 BC, so the arrangement made in 307 BC remains unwritten.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Demetrius_I_Poliorcetes', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Demetrius-I-Poliorcetes', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const athens307Place: EraLine = {
+  id: 'athens_307_place',
+  name: 'Athens',
+  from: '-307',
+  to: '-307',
+  domain: 'land',
+  mover: 'Macedon',
+  summary: 'A fleet out of the Antigonid war with Ptolemy came in on the Athenian coast in 307 BC; the governor and the garrison Cassander kept in the city were expelled and Munychia was taken, and Demetrius held the city again after a blockade in 294 BC.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: athens307.sources,
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
+  athens307,
   granicus334,
   issus333,
   tyre332,
@@ -804,6 +861,7 @@ export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
 export const ALEXANDERS_WORLD_FIGURES: EraFigure[] = [porus, ptolemyIv, antiochusIii];
 
 export const ALEXANDERS_WORLD_LINES: EraLine[] = [
+  athens307Place,
   asculum279Place,
   beneventum275Place,
   granicus334Place,
@@ -823,6 +881,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
 ];
 
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
+  { lineId: 'athens_307_place', eventId: 'athens_307', at: 0 },
   { lineId: 'beneventum_275_place', eventId: 'beneventum_275', at: 0 },
   { lineId: 'asculum_279_place', eventId: 'asculum_279', at: 0 },
   { lineId: 'granicus_334_place', eventId: 'granicus_334', at: 0 },
