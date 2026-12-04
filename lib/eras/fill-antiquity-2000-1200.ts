@@ -1007,10 +1007,30 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   anittaHattusa,
 ];
 
+export const anitta: EraFigure = {
+  id: 'anitta',
+  name: 'Anitta',
+  role: 'King of Kussara',
+  country: 'Kussara',
+  allegiance: 'Kussara',
+  note:
+    'The dating is unsettled on the longer record\'s own terms: it prints 1740 to 1725 BC on the middle chronology and about 1730 to 1715 BC on the low middle chronology, then favours about 1700 BC because his father is associated with Samsu-Iluna of Babylon. The shorter record prints 1700 BCE flatly. The longer record alone names Huzziya of Zalpuwa, Piyusti, Neša and the tablet numbers; the shorter record alone reports the curse as falling on whoever rebuilds, and it is also the only one that asks whether the city was rebuilt before Hattusili I took it. Neither identifies the city of Kussara, so the seat of his homeland stays unknown. The longer record also preserves an address naming him dear to the Stormgod of Heaven, and it prints no regnal year for any campaign.',
+  bio: {
+    primary:
+      'Anitta was king of Kussara in Anatolia about 1700 BC. His father Pithana had taken the trading city of Kanesh, and Anitta destroyed the city of Hattusa.',
+    secondary:
+      'Anitta, son of Pithana and king of Kussara, is usually placed near 1700 BC, though earlier chronologies give him the years between 1740 and 1715 BC. He defeated Huzziya, the last recorded king of Zalpuwa, and the Hattic king Piyusti, whose capital stood on the site of the future Hittite capital of Hattusa. He destroyed that city, sowed the ground with weeds, and laid a curse on the site; a second record says he cursed whoever should rebuild Hattusa and rule there.',
+    university:
+      'Anitta is the author of the Anitta text, CTH 1, a proclamation preserved on the cushion-shaped tablet KBo 3.22 and the oldest known text in Hittite, indeed the oldest known text in an Indo-European language altogether. It reports how his father conquered Nža, also called Kanesh or Kültepe, and his own moves to secure trade hubs; Alfonso Archi holds it was first written in Akkadian and Old Assyrian script when Anitta ruled from Kanesh, while the copy that survives may have been compiled by Hattusili I, an early king of Hattusa. His dating turns on his father\'s association with Samsu-Iluna of Babylon, which pulls the reign down to about 1700 BC, and his career belongs to the collapse of the Assyrian trade network that had flourished under Shamshi-Adad I.',
+  },
+  sources: anittaHattusa.sources,
+};
+
 export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
   hammurabi,
   rimSin,
   zimriLim,
+  anitta,
   suppiluliumaI,
   tushratta,
   mursiliI,
