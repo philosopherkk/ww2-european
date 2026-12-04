@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * queue.mjs — Print the current Worldwarpedia chapter target & concrete Type A/B queue
- * for the local model (strata/unsloth-ud-iq4_xs-v31).
+ * for the local model (ollama/qwen4-35b-a3b-q8).
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, rmSync } from 'node:fs';
