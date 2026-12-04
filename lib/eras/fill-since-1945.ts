@@ -1226,6 +1226,75 @@ export const entebbe1976: EraEvent = {
   ],
 };
 
+export const yomKippur1973: EraEvent = {
+  id: 'yom_kippur_1973',
+  date: '1973-10-06',
+  precision: 'day',
+  title: 'Egypt and Syria attack on Yom Kippur',
+  kind: 'invasion',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Egypt', 'Syria', 'Israel'],
+  figures: [],
+  note: 'Both accounts date the attack to 6 October 1973 and both have Egyptian forces crossing the Suez Canal while Syrian forces moved into the Golan Heights on the same afternoon, though only Wikipedia prints the clock, 2:00 pm for the opening airstrike and 14:00 for the Syrians. When the war ended is not settled between them: Wikipedia brackets the fighting 6 to 25 October in its lead while carrying 26 October elsewhere on the same page, and the Britannica account runs to 26 October. The fortifications are named on one side only, Wikipedia calling them the Bar Lev Line and Britannica describing seemingly impenetrable works along the canal without naming them. Casualties are one-sided as well, Wikipedia carrying figures for all three armies and Britannica giving none. Both agree the attack took Israel by surprise, and only Wikipedia adds that warnings had been dismissed beforehand. The ceasefires divide them too, Wikipedia recording mutual accusations over the 22 October truce, while Britannica holds that the offensives did not immediately alter the dynamics and Wikipedia counts Ismailia as an Egyptian tactical and strategic victory. The nuclear alert and the American airlift appear on Wikipedia alone. For the outcome, Wikipedia routes the war through the Camp David talks, Britannica dates the Egyptian-Israeli treaty to March 26, 1979.',
+  mapNote: 'The Suez Canal, the water barrier both accounts have Egyptian forces crossing on the afternoon of 6 October 1973, when Egypt and Syria attacked together. The point sits on the canal, where the opening assault on the Israeli fortifications along it began; the Syrian advance into the Golan Heights lay far to the north-east.',
+  levels: {
+    primary: {
+      cause: 'Egypt and Syria wanted the Sinai and the Golan back, and each concluded that Israel would bargain only after being struck.',
+      what: 'On the afternoon of 6 October 1973 Egyptian forces crossed the Suez Canal and Syrian forces attacked the Golan Heights, falling on Israel during its holiest day.',
+      consequence: 'The blow gave the Arab armies ground they had not held since 1967, and the war that followed opened the road to Egypt’s peace treaty with Israel.',
+    },
+    secondary: {
+      cause: 'Israel had held the Sinai Peninsula and the Golan Heights since 1967, and the shelling that smouldered along the canal afterwards settled nothing. Anwar Sadat wanted the occupied land returned on United Nations terms and met an Israeli refusal. One account presents the attack as a way of persuading a still undefeated Israel to negotiate on kinder terms; the other only records Egyptian and Syrian troops crossing the ceasefire lines to advance. Neither treats the chosen date as an accident.',
+      what: 'Both records put the opening blow on 6 October 1973, and one of them gives the hour: aircraft over at 2:00 pm, a huge artillery barrage, then infantry over the water in twelve waves from 14:05, with a Syrian assault on the Golan at 14:00. The other rests on the afternoon and the two fronts, reporting that the canal was crossed more easily than expected and that Syrian troops broke through onto the heights.',
+      consequence: 'Israel steadied both fronts within days and struck back, throwing forces across the water to surround an Egyptian army while pushing the Syrians toward Damascus. Soviet resupply of Egypt and Syria pulled Washington into an emergency airlift, and the longer record adds a nuclear alert the shorter one omits. Resolution 338 demanded a halt on 22 October, yet fighting ran on until late that month.',
+    },
+    university: {
+      cause: 'The two pages reach the same morning by different roads. One works through intelligence and miscalculation: Soviet warnings in the spring, Egyptian drills that forced costly Israeli mobilisations, a false alarm in May that made the true warning harder to credit, and a doctrine holding that Egypt would not move before Soviet weapons landed. The other keeps the build-up short and political, opening with the 1967 occupations, the attrition fighting of 1969 to 1970, and Sadat’s offer of a settlement under Resolution 242, which Israel rejected. Only the first argues at length over how much of the blow was truly a shock.',
+      what: 'Both accounts mark 6 October 1973, and the fuller one supplies the mechanics: over two hundred aircraft opening the strike, some two thousand guns hammering the fortified bank its text names the Bar Lev line, thirty-two thousand infantry crossing in twelve waves between 14:05 and 17:30, and Syria joining at 14:00 with about a hundred aircraft and a fifty-minute bombardment. The shorter account compresses that into the afternoon of October 6 on two fronts, credits the element of surprise, and notes the crossing cost a fraction of expected losses. Its counterattack then names Sharon’s crossing, the encirclement of the Third Army, and heavy Israeli advances to the plateau edge on the road to Damascus.',
+      consequence: 'The endings differ in tone as much as detail. The longer page argues the Arab world, humiliated in 1967, felt psychologically vindicated while Israel learned its dominance was not permanent, and it draws a line from that shock to the Camp David Accords and the first Arab recognition of Israel. The shorter one insists the war changed nothing at once yet bent the path toward an Egyptian peace, the return of the whole Sinai, and formal ceasefires with Egypt and then Syria. Losses are counted on one page only: between 2,521 and 2,800 Israeli dead, Arab losses anywhere from 8,000 to 18,500.',
+    },
+  },
+  sources: [
+      { url: 'https://en.wikipedia.org/wiki/Yom_Kippur_War', publisher: 'Wikipedia' },
+      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Yom-Kippur-War', publisher: 'Britannica' },
+  ],
+};
+
+
+export const baghdad2003: EraEvent = {
+  id: 'baghdad_2003',
+  date: '2003-04-09',
+  precision: 'day',
+  title: 'Baghdad falls to coalition forces',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Iraq', 'United States', 'Britain'],
+  figures: ['saddam_hussein'],
+  note: 'Both accounts put the fall of Baghdad on 9 April 2003, Britannica printing that resistance in the city collapsed that day and United States soldiers took control of it, while Wikipedia counts twenty-two days from the first day of the invasion and calls the fighting the six-day-long Battle of Baghdad. They part company over the edges of the fight: Britannica dates the airport to 4 April, Wikipedia puts the armored run on the airport on 5 April, and where Britannica treats the capital as taken on the ninth, Wikipedia says organized fighting ceased only on 12 April. The casualties and the statue are Wikipedia-side alone, thirty-four American and about 2,320 Iraqi dead, and the crowd at the Firdos Square statue, which its caption has American soldiers pulling down while Iraqi civilians cheer; the Britannica page carries neither the square nor the statue, and nothing here averages the two casualty counts. Wikipedia alone also narrates the advance through Najaf and Karbala before the drive on the capital, so no march is drawn from the two accounts together. On what the war was fought for, both agree the case rested on weapons that were never found, Britannica that the claim proved erroneous and Wikipedia that the inspectors before the war found no evidence, and they frame what followed differently, Britannica closing on the end of major combat on 1 May and Wikipedia on the occupation that opened.',
+  mapNote: 'Baghdad, Iraqi capital. Its defenses collapsed on 9 April 2003 when coalition forces entered; the Saddam statue in a central square came down, a scene one account alone records.',
+  levels: {
+    primary: {
+      cause: 'The 2003 Iraq War began when a United States-led coalition invaded from Kuwait to overthrow Saddam Hussein, on claims about his weapons that were later proved erroneous.',
+      what: 'After a heavy air campaign and tank fighting at the airport, resistance in Baghdad collapsed on 9 April 2003, and U.S. soldiers took control of the capital.',
+      consequence: 'Saddam Hussein fled into hiding and his government fell. The coalition soon declared major combat over, opening a long occupation in which an insurgency grew.',
+    },
+    secondary: {
+      cause: 'President George W. Bush argued that American vulnerability after the attacks of 11 September 2001, together with Iraq’s alleged weapons of mass destruction, made disarming Iraq a priority; the accusation was later proved erroneous. Diplomacy ended on 17 March 2003, and on 20 March a first wave of precision strikes hit Baghdad, followed by a coalition invasion from Kuwait. In the south, Iraqi irregulars resisted hard, especially around Basra, while Republican Guard units were posted to defend the capital.',
+      what: 'The drive on the capital paused for resupply while aircraft pounded the Republican Guard around it. Britannica says U.S. forces took the airport on 4 April; Wikipedia dates the armored Thunder Run to 5 April and the securing to heavy fighting the next day. Raids pushed into the city center, and on 9 April 2003 resistance collapsed and coalition troops controlled Baghdad. British forces took Basra the same day; Kirkuk, Mosul and Tikrit fell within days. Only Wikipedia describes a Saddam statue being toppled in Firdos Square.',
+      consequence: 'Saddam and his senior figures vanished and became the targets of an intensive American search; he was captured on 13 December 2003. The American president declared an end to major combat on 1 May, which Wikipedia marks as the start of the occupation phase and its insurgency. United Nations inspectors had already found no evidence of Iraqi weapons programs before the war, and none were produced afterwards. Wikipedia records fierce Baghdad fighting ending on 12 April with 34 American and about 2,300 Iraqi fighters killed, figures no other account confirms.',
+    },
+    university: {
+      cause: 'The fall of Baghdad closed the invasion phase of a war whose justification remains contested in the sources themselves. Britannica presents the administration’s case — post-9/11 vulnerability, alleged continued possession and manufacture of weapons of mass destruction, and claimed support for al-Qaeda — and then states flatly that the weapons accusation was later proved erroneous. Wikipedia adds that UN inspectors had found no evidence of such programs before the invasion, while US and UK officials still insisted the weapons were hidden. Coalition planning, including a shock and awe air campaign, assumed rapid maneuver past cities toward the capital.',
+      what: 'The last fifty kilometers turn on an unresolved chronology. Britannica has the international airport taken on 4 April, raids over the following days, and resistance collapsing on 9 April. Wikipedia places the 29-tank Thunder Run on 5 April, the palace seizure the next day, formal occupation on 9 April, the end of organized fighting on 12 April, and calls the capture a six-day Battle of Baghdad fought 22 days after the invasion. The statue at Firdos Square appears only in Wikipedia, whose own photo caption shows American soldiers pulling it down while Iraqi civilians cheer, a detail later historians have argued about. Britannica carries no statue passage at all, so the scene must be read as one account’s memory of the day.',
+      consequence: 'Both accounts agree the regime ended here, yet they frame the closure differently. Britannica records isolated loyalist fighting after a president who declared an end to major combat on 1 May and leaders who fled into hiding; Wikipedia treats 1 May as the opening of an occupation phase defined by insurgency, notes the Mission Accomplished banner’s later notoriety, and records immediate inter-city and sectarian violence after the city fell. Neither source finds the weapons the war was launched over: Britannica calls the accusation erroneous, Wikipedia cites prewar inspections that found nothing. Casualty totals for the Baghdad fight rest on Wikipedia alone, and its numbers are the only per-battle figures either account prints.',
+    },
+  },
+  sources: [
+      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Iraq-War', publisher: 'Britannica' },
+      { url: 'https://en.wikipedia.org/wiki/2003_invasion_of_Iraq', publisher: 'Wikipedia' },
+  ],
+};
+
 const placed = [
   placePoint(
     'entebbe_1976_place',
@@ -1468,6 +1537,28 @@ const placed = [
     10.7737261,
     106.7166008,
     tetOffensive1968.sources
+  ),
+  placePoint(
+    'yom_kippur_1973_place',
+    'Suez Canal',
+    'yom_kippur_1973',
+    '1973-10-06',
+    'Egypt and Syria',
+    'Egypt and Syria attacked Israel on 6 October 1973, Egyptian forces crossing the Suez Canal against the fortifications along it and Syrian forces moving into the Golan Heights.',
+    30.6052767,
+    32.3331003,
+    yomKippur1973.sources
+  ),
+  placePoint(
+    'baghdad_2003_place',
+    'Baghdad',
+    'baghdad_2003',
+    '2003-04-09',
+    'Coalition forces',
+    'Coalition forces entered Baghdad on 9 April 2003 and resistance collapsed, ending the government’s rule of the capital.',
+    33.3061701,
+    44.3872213,
+    baghdad2003.sources
   ),
 ];
 

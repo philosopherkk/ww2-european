@@ -3,6 +3,7 @@ import {
   afghanistan1979,
   babrakKarmal,
   bayOfPigs1961,
+  baghdad2003,
   berlinWall1961,
   davidBenGurion,
   dienBienPhu1954,
@@ -37,6 +38,7 @@ import {
   soweto1976,
   suez1956,
   tetOffensive1968,
+  yomKippur1973,
   tsietsiMashinini,
   vladimirPutin,
   walterUlbricht,
@@ -199,11 +201,12 @@ const ukraine2022Link: EraLink = {
 
 const episode: EraEpisode = {
   id: 'since-1945-wars',
-  title: 'Hungary, Czechoslovakia, and Ukraine',
+  title: 'Hungary, Czechoslovakia, Iraq, and Ukraine',
   monthLabel: 'November 1956 – February 2022',
   events: [
     hungary,
     czechoslovakia,
+    baghdad2003,
     ukraine,
     ...SINCE_1945_AMERICAS.map((event) =>
       event.id === 'falklands_1982'
@@ -222,7 +225,7 @@ const episode: EraEpisode = {
   ],
   lines: [
     ...SINCE_1945_LINES,
-    ...since1945PlacesFor(['czechoslovakia_1968', 'falklands_1982']).lines,
+    ...since1945PlacesFor(['baghdad_2003', 'czechoslovakia_1968', 'falklands_1982']).lines,
     budapest1956Place,
     ukraine2022Place,
   ],
@@ -239,7 +242,7 @@ const episode: EraEpisode = {
   ],
   links: [
     ...SINCE_1945_LINKS,
-    ...since1945PlacesFor(['czechoslovakia_1968', 'falklands_1982']).links,
+    ...since1945PlacesFor(['baghdad_2003', 'czechoslovakia_1968', 'falklands_1982']).links,
     budapest1956Link,
     ukraine2022Link,
   ],
@@ -305,12 +308,12 @@ const israelInchonAfghanistan: EraEpisode = {
 
 const vietnam1967_1975: EraEpisode = {
   id: 'since-1945-vietnam-1967-1975',
-  title: 'The Six-Day War, Tet, Saigon, and Entebbe',
+  title: 'The Six-Day War, Tet, Yom Kippur, Saigon, and Entebbe',
   monthLabel: 'June 1967 – July 1976',
-  events: [sixDayWar1967, tetOffensive1968, saigon1975, entebbe1976],
-  lines: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'saigon_1975', 'entebbe_1976']).lines,
+  events: [sixDayWar1967, tetOffensive1968, yomKippur1973, saigon1975, entebbe1976],
+  lines: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'yom_kippur_1973', 'saigon_1975', 'entebbe_1976']).lines,
   figures: [],
-  links: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'saigon_1975', 'entebbe_1976']).links,
+  links: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'yom_kippur_1973', 'saigon_1975', 'entebbe_1976']).links,
 };
 
 export const SINCE_1945 = {
