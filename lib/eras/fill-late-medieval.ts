@@ -1167,9 +1167,11 @@ export const bannockburnPlace: EraLine = {
   to: "1314-06-24",
   domain: "land",
   mover: "Scotland",
-  summary: "On 23 and 24 June 1314 Robert the Bruce’s Scots defeated King Edward II’s English army at Bannockburn, south of Stirling.",
+  summary:
+    "On 23 and 24 June 1314 an English army marching to relieve Stirling Castle was defeated by Robert the Bruce at Bannockburn, south of the castle.",
   waypoints: [
     { name: "Bannockburn", lat: 56.0908921, lng: -3.9132272 },
+    { name: "Stirling Castle", lat: 56.1240308, lng: -3.9480115 },
   ],
   sources: [
     { url: "https://en.wikipedia.org/wiki/Battle_of_Bannockburn", publisher: "Wikipedia" },
@@ -1230,6 +1232,7 @@ const nevillesCrossPlace: EraLine = {
 
 export const LATE_MEDIEVAL_OPENING_BATTLE_LINKS: EraLink[] = [
   { lineId: 'bannockburn_1314_place', eventId: 'bannockburn_1314', at: 0 },
+  { lineId: 'bannockburn_1314_place', eventId: 'bannockburn_1314', at: 1 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 0 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 1 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 2 },
