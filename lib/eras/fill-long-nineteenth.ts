@@ -2272,6 +2272,65 @@ export const majuba1881Links: EraLink[] = [
   { lineId: 'majuba_1881_place', eventId: 'majuba_1881', at: 0 },
 ];
 
+
+/**
+ * Plevna, 1877: the siege that stalled the Russo-Romanian advance for five months. Wikipedia's siege
+ * article carries the four assaults, the investment and the capitulation of 10 December with its
+ * casualty totals. The second family here is Britannica's town page for Pleven, which names the siege
+ * and gives its modern name, supported by the Britannica account of the war, which dates only the war
+ * (1877-78) and never a day for the siege itself; that is why the card is dated to the year and why no
+ * strength figure from the first page is adopted.
+ *
+ * One point only. The chapter log records no ordered pair beyond Plevna itself, and the pin is the
+ * bare city row from the geocoder, display_name Pleven, 5801, Bulgaria.
+ */
+export const plevna1877: EraEvent = {
+  id: 'plevna_1877',
+  date: '1877',
+  precision: 'year',
+  title: 'The Siege of Plevna',
+  kind: 'siege',
+  fronts: ['balkans'],
+  countries: ['Russia', 'Romania', 'Ottoman Empire'],
+  figures: [],
+  note: 'One page dates this fighting from July 1877 into December of the same year and fixes a capitulation day, printing the surrender on 10 December 1877 and the failed breakout that preceded it on the night of 9 December; the other page dates only the war, printing 1877-78, and calls the siege lengthy without naming a day at all. Since no month is held in common, the card is dated to the year. The casualty totals rest on the first page alone, 20,600 lost in the September assault and 43,340 surrendered including non-combatants, figures the second page nowhere approaches. That first page also carries strength tables and gun counts for both sides, which the second nowhere gives, so no strength figure is used above, and its account of who commanded each assault is likewise left aside. Also left out are the volunteer troops mustered in Bulgaria, the fighting at the outlying works, the terms handed over at the capitulation, and the monument and museum material one article describes.',
+  mapNote: 'One point at Pleven, the modern spelling of Plevna, a fortified town in northern Bulgaria a few miles east of the Vit River, ringed by the besieging Russian and Romanian armies until its capitulation in December 1877.',
+  levels: {
+    primary: {
+      cause: 'A Russian advance from the Danube toward Constantinople stalled at Plevna, where an Ottoman army had dug in, and the first attacks in July 1877 failed.',
+      what: 'Osman Pasha held Plevna behind earthworks, redoubts and gun emplacements, a large assault on 11 September was beaten back, and the Russians and Romanians closed the ring on 24 October.',
+      consequence: 'The surrender on 10 December 1877 let the Russian armies attack the Shipka Pass and open their way to Constantinople, and the settlement that followed freed Romania, Serbia and Montenegro.',
+    },
+    secondary: {
+      cause: 'The Russian army entered the war of 1877 with Bulgaria at stake, hoping for a fast march from the Danube to Constantinople, and that march stopped at a fortified town on the Vit River. Osman Pasha had put his army into prepared earthworks on ground the attackers had to cross in the open, and his troops were dug in with German artillery and American repeaters. The early attacks were made straight against that position by troops arriving piecemeal, so they were beaten back with heavy loss and the town stayed Ottoman.',
+      what: 'The months spent on works around the town produced earthworks, redoubts, trenches and gun emplacements rather than a stormable wall. A large-scale assault by Russians and Romanians on 11 September was pushed back by dug-in fire, and that one day cost the attackers 20,600 casualties. After it the besieging armies stopped assaulting and closed the ring on 24 October, cutting off food and ammunition, until Osman Pasha tried to break out north-west toward Opanets, crossing the Vit River and forcing the first line of trenches before he was wounded and the attempt collapsed.',
+      consequence: 'The capitulation on 10 December 1877 cleared the road for the Russian armies, so the Shipka Pass was carried and Thrace opened, and Adrianople fell in January 1878. The surrender left the Ottomans with 43,340 prisoners, a total no other single loss of that war approached. Its wider effect fell on timing: the campaign lost the months needed to invest one fortified town, and the peace that followed freed Romania, Serbia and Montenegro from Turkish rule.',
+    },
+    university: {
+      cause: 'The tactical problem at Plevna was the one every army of the day was about to meet: fire had outrun the assault. Defenders held prepared ground while attacking infantry advanced in dense waves across open country, and the troops here carried steel breech-loading artillery and repeaters of American manufacture. That equipment let dug-in Ottoman infantry answer wave after wave, while the men coming forward had nothing that could reply at the same rate. Assault doctrine offered no remedy, and no heavy siege artillery had been brought up in time, so the first attempts were made with whatever force was at hand.',
+      what: 'The shape of the works decides the shape of the fighting. Earthworks crowned by redoubts, joined by trenches and cut through with gun emplacements, covered the approaches and forced the attackers to take each work on its own; the garrison threw up more redoubts after the first failure and filled up with reinforcements, and the besieging armies did the same over the autumn. Yet no battery had been sited to silence the redoubts before the infantry of the September assault moved off, and dug-in fire settled that day. What the direct attacks could not do, blockade did: the ring closed, supplies failed, and the breakout across the Vit was broken in the fighting itself.',
+      consequence: 'Prepared ground of this kind buys time rather than ground, and the arithmetic of that delay is where the campaign turned. One assault left 20,600 casualties among the attackers, and the investment that replaced it took the remainder of the season: the ring closed on 24 October, the garrison broke toward Opanets on 9 December, and the capitulation followed on 10 December 1877 with 43,340 prisoners taken. Read that way, the town is a case in point for what fieldworks do to an offensive built on numbers and morale, and for how the loss of one campaigning season settles when a war ends rather than who wins it.',
+    },
+  },
+  sources: [
+      { url: 'https://en.wikipedia.org/wiki/Siege_of_Plevna', publisher: 'Wikipedia' },
+      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/topic/Russo-Turkish-wars', publisher: 'Britannica' },
+      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Pleven', publisher: 'Britannica' },
+  ],
+};
+
+export const plevna1877Place: EraLine = {
+  id: 'plevna_1877_place',
+  name: 'Plevna',
+  from: '1877-07-20',
+  to: '1877-12-10',
+  domain: 'land',
+  mover: 'Russia and Romania',
+  summary: 'From 20 July to 10 December 1877 the Russian and Romanian army closed on Plevna and took the surrender of the Ottoman garrison.',
+  waypoints: [{ name: 'Plevna', lat: 43.409022, lng: 24.6180123 }],
+  sources: plevna1877.sources,
+};
+
 export const LONG_NINETEENTH_MAP_LINES: EraLine[] = [
   capeTrafalgar1805,
   isandlwana1879Place,
@@ -2281,6 +2340,7 @@ export const LONG_NINETEENTH_MAP_LINES: EraLine[] = [
   colenso1899Place,
   leipzig1813Place,
   ulundi1879Place,
+  plevna1877Place,
 ];
 
 export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
@@ -2292,6 +2352,7 @@ export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
   { lineId: 'colenso_1899_place', eventId: 'colenso_1899', at: 0 },
   { lineId: 'leipzig_1813_place', eventId: 'leipzig_1813', at: 0 },
   { lineId: 'ulundi_1879_place', eventId: 'ulundi_1879', at: 0 },
+  { lineId: 'plevna_1877_place', eventId: 'plevna_1877', at: 0 },
 ];
 
 export const tsushima1905: EraEvent = {

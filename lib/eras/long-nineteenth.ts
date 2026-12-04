@@ -15,6 +15,7 @@ import {
   navarino1827Place,
   adwa1896Place,
   alma1854,
+  plevna1877,
   assaye1803,
   assaye1803Links,
   assaye1803Place,
@@ -468,12 +469,12 @@ const round2: EraEpisode = {
 
 const round3: EraEpisode = {
   id: 'long-nineteenth-round3',
-  title: 'The Alma, Tel-el-Kebir, and Colenso',
+  title: 'The Alma, Plevna, Tel-el-Kebir, and Colenso',
   monthLabel: 'September 1854 – December 1899',
-  events: [alma1854, telElKebir1882, colenso1899],
-  lines: mapFor(['alma_1854', 'colenso_1899']).lines,
+  events: [alma1854, plevna1877, telElKebir1882, colenso1899],
+  lines: mapFor(['alma_1854', 'plevna_1877', 'colenso_1899']).lines,
   figures: [lordRaglan, saintArnaud, princeMenshikov, garnetWolseley, redversBuller, botha],
-  links: mapFor(['alma_1854', 'colenso_1899']).links,
+  links: mapFor(['alma_1854', 'plevna_1877', 'colenso_1899']).links,
 };
 
 const round4: EraEpisode = {
