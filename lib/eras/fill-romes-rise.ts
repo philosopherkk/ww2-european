@@ -528,13 +528,71 @@ const gergovia52Place: EraLine = {
   sources: gergovia52.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209];
+
+/**
+ * Magnesia, -190: Rome and Pergamon end the Seleucid hold on Asia Minor. Wikipedia
+ * 'Battle_of_Magnesia' and the Britannica life of Antiochus III are both cached. The shorter
+ * one prints no year for the fight, so the winter of 190/189 is left to the note; the longer
+ * one alone carries the days before the engagement and the elephant panic, and the shorter one
+ * alone carries the terms imposed at Apamea.
+ */
+export const magnesia190: EraEvent = {
+  id: 'magnesia_190',
+  date: '-190',
+  precision: 'year',
+  title: 'Rome and Pergamon end the Seleucid hold on Asia Minor at Magnesia',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Roman Republic', 'Seleucid Empire'],
+  figures: ['antiochus_iii'],
+  note: 'The two pages agree that a Roman army and its Pergamene allies beat the army of Antiochus III near Magnesia in Asia Minor, and that the peace of Apamea followed. They disagree about the calendar: the Wikipedia article dates the fighting to December 190 or January 189, while the Britannica article prints no year for the fight itself and dates only the Roman crossing of the Hellespont to 190. Since one page alone prints 189, the year 190 is used and the winter split is recorded here rather than in the reader text. Losses are omitted, because ancient totals and modern estimates diverge by an order of magnitude. The Thermopylae campaign of 191 rests on Britannica alone; the days spent before the engagement, the named consul, the elephant panic and the judgement about the phalanx rest on Wikipedia alone; the 15,000 talents, the surrendered fleet and the hostage son rest on Britannica alone.',
+  mapNote: 'Magnesia ad Sipylum, the town now covered by the city of Manisa in western Turkey, where the two armies lay encamped and fought in the winter of 190 or 189, the royal host to its northeast.',
+  levels: {
+    primary:
+    {
+      cause: 'Rome and the Seleucid king Antiochus III were at war. He had brought his army into Greece, and the Romans drove him back across the water into Asia Minor.',
+      what: 'Near the town of Magnesia in Asia Minor, a Roman army and its Pergamene allies met the host of Antiochus. The king had far more men, and still he lost the field.',
+      consequence: 'The defeat ended Seleucid power in Asia Minor, and the peace that followed took from Antiochus every land west of the Taurus, his fleet, his elephants, and a heavy payment.',
+    },
+    secondary:
+    {
+      cause: 'Rome went to war against the Seleucid kingdom of Antiochus III after his expedition landed in Greece. In 191 a Roman army of more than 20,000 men cut him off from his reinforcements and outflanked his position at the pass of Thermopylae. Meeting no resistance, the legions crossed the Hellespont into Asia Minor in 190. The two sides then lay northeast of the town of Magnesia ad Sipylum, each trying to draw the other onto ground it preferred, and the king gave battle there.',
+      what: 'Ancient writers made the royal host far larger than the Roman one, about 30,000 men against something near 72,000, and a modern estimate gives 70,000 against 30,000 Romans and their allies. The consul Lucius Cornelius Scipio Asiaticus led the Romans with Eumenes II of Pergamon as their ally. A Macedonian pike phalanx held the Seleucid centre with war elephants posted in the gaps between its divisions; the animals panicked under missiles and the formation broke.',
+      consequence: 'Antiochus kept his throne, but he gave up every claim he had made in Europe and to the lands of Asia Minor west of the Taurus. At the peace of Apamea he surrendered his fleet and his war elephants, undertook to pay 15,000 talents over twelve years, and handed over his own son as a hostage. The defeat ended Seleucid domination in Asia Minor.',
+    },
+    university:
+    {
+      cause: 'The road to Magnesia opened with a diplomatic failure. A Seleucid expedition in Greece had been turned out after the pass of Thermopylae was outflanked in 191, and in 190 the legions crossed into Asia Minor without meeting resistance, so the two sides negotiated from positions that could not be reconciled: Rome wanted the king out of every settlement west of the Taurus, and Antiochus III argued from older claims to the same ground. What followed was not a border raid but an attempt to decide by battle whether a Seleucid army could still contest Asia Minor, and the record of that day rests on the two main historical accounts, which come from Livy and Appian.',
+      what: 'The numbers are transmitted twice over and the shape of the fighting once. Ancient authors agree on about 30,000 men for the Romans and roughly 72,000 for the Seleucids; a modern estimate puts the king at 70,000 against 30,000 Romans and their allies. The consul Lucius Cornelius Scipio Asiaticus commanded, with Eumenes II of Pergamon leading allied horse. When the engagement opened, Eumenes threw the royal left into disorder; Antiochus himself drove the troops opposite him before him but could not return in time; and in the centre, elephants posted between the divisions of the phalanx bolted under missile fire, so the pike block came apart from within.',
+      consequence: 'The terms imposed after the battle turned a defeat into a settlement with lasting teeth. Antiochus III renounced his conquests in Europe and every claim in Asia Minor west of the Taurus, surrendered his war elephants and his fleet, accepted an indemnity of 15,000 talents payable over twelve years, and furnished hostages including his son, later Antiochus IV. The peace was made at Apamea, and Seleucid domination of Asia Minor did not recover. The day is sometimes treated as the proof that the Macedonian pike phalanx was finished as the decisive formation of Hellenistic battlefields.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Magnesia', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Antiochus-III', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const magnesia190Place: EraLine = {
+  id: 'magnesia_190_place',
+  name: 'Magnesia ad Sipylum',
+  from: '-190',
+  to: '-190',
+  domain: 'land',
+  mover: 'Seleucid Empire',
+  summary: 'The two armies lay encamped northeast of this town below Mount Sipylus in the winter of 190 or 189 BC; the king lost the field there, and the peace made afterwards at Apamea gave Rome everything in Asia Minor west of the Taurus.',
+  waypoints: [{ name: 'Magnesia ad Sipylum', lat: 38.6125793, lng: 27.4333969 }],
+  sources: magnesia190.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [scipioAfricanus];
 
-export const ROMES_RISE_LINES: EraLine[] = [gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208];
+export const ROMES_RISE_LINES: EraLine[] = [gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
+  { lineId: 'magnesia_190_place', eventId: 'magnesia_190', at: 0 },
   { lineId: 'gergovia_52_place', eventId: 'gergovia_52', at: 0 },
   { lineId: 'syracuse_212_place', eventId: 'syracuse_212', at: 0 },
   { lineId: 'trasimene_217_place', eventId: 'trasimene_217', at: 0 },
