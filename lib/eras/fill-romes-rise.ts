@@ -193,13 +193,17 @@ const zama202Place: EraLine = {
 
 const philippi42Place: EraLine = {
   id: 'philippi_42_place',
-  name: 'Philippi',
+  name: 'Neapolis to Philippi',
   from: '-42-10',
   to: '-42-10',
   domain: 'land',
   mover: 'Roman Republic',
-  summary: 'In October 42 BCE the armies of Antony and Octavian faced the army of Brutus and Cassius on the ground between Philippi, its marsh and the Via Egnatia.',
-  waypoints: [{ name: 'Philippi', lat: 41.0132841, lng: 24.2839744 }],
+  summary:
+    'In October 42 BCE the armies fought at Philippi in Macedonia, and the camp on the high ground drew its supplies from Neapolis.',
+  waypoints: [
+    { name: 'Neapolis', lat: 40.9369224, lng: 24.4122766 },
+    { name: 'Philippi', lat: 41.0132841, lng: 24.2839744 },
+  ],
   sources: philippi42.sources,
 };
 
@@ -214,4 +218,5 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'trebia_218_place', eventId: 'trebia_218', at: 0 },
   { lineId: 'zama_202_place', eventId: 'zama_202', at: 0 },
   { lineId: 'philippi_42_place', eventId: 'philippi_42', at: 0 },
+  { lineId: 'philippi_42_place', eventId: 'philippi_42', at: 1 },
 ];
