@@ -1016,7 +1016,7 @@ export const sharKaliSharriAkkad: EraEvent = {
   kind: 'succession',
   fronts: ['asia'],
   countries: ['Akkad', 'Gutium'],
-  figures: ['naram_sin'],
+  figures: ['naram_sin', 'shar_kali_sharri'],
   note:
     'The reign dates used here, about 2218 to about 2193 BC, come from the longer record, which gives 25 years and is matched by his own year names. The shorter record is not certain which king was reigning when the Guti swept down into Babylonia, naming either his father or him, and it puts that inroad near 2230 BC rather than at the end of his rule. It also counts him among kings said to have died violent deaths, a tradition his quiet year names do not confirm, and the records he left speak of rebellions and victorious battles. No settlement carries this card: the capital Akkad has not been identified with a mound, and the religious city where the longer record crowns him is described by the other record as the place where any king had to be sanctioned, not as a place in his story.',
   mapNote:
@@ -1077,6 +1077,32 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   kubabaKish,
 ];
 
+/**
+ * Round 45 (5 Dec 2026), chapter 1 first-cities. Banked by the 5 Dec roman-empire round. Two publisher families
+ * name him king of Akkad in the same house: Wikipedia's Shar-kali-sharri article ("reigned c. 2218-2193 BC ... as
+ * the ruler of Akkad"; "succeeded his father Naram-Sin around 2218 BC"; "after Shar-kali-Sharri's death in c. 2193
+ * BC, the region fell into anarchy") and the encyclopedia's article excerpt on the same name ("left by Manishtusu,
+ * Naram-Sin, and Shar-kali-sharri speak time and again of rebellions and victorious battles and since Rimush,
+ * Manishtusu, and Shar-kali-sharri are themselves said to have died violent deaths, the problem of what remained of
+ * Akkad's greatness obtrudes"). No coordinate is introduced here: the figure is attached to the already-shipped
+ * shar_kali_sharri_akkad card, which stays deliberately unplaced because no survey names a mound for Akkad, and
+ * Nippur is dropped from the reader tiers beyond its crowning role, since the encyclopedia excerpt never names it.
+ */
+export const sharKaliSharri: EraFigure = {
+  id: 'shar_kali_sharri',
+  name: 'Shar-kali-sharri',
+  role: 'King of Akkad',
+  country: 'Akkad',
+  allegiance: 'Akkad',
+  note: "Wikipedia dates the reign c. 2218 to c. 2193 BC in the middle chronology, reads 25 years from the Sumerian King List, names Naram-Sin as his father, Nippur as the place of crowning, and Tuta-sar-libbis as queen from three majordomo sealings, and it tells of the anarchy after the death, four rulers in 3 years before Dudu. The encyclopedia page is an article excerpt: it prints no reign dates, styles him king of Akkad, groups him with Rimush and Manishtusu among kings said to have died violent deaths, and frames what follows as the problem of what remained of Akkad’s greatness. The suggestion that he was governor of Nippur before assuming the crown is printed there as a suggestion only and is not used here, and Puzer-Mama’s seizure of Lagash is tied to this death only with a possibly. The crowning at Nippur is kept because the same page prints the texts about it without a hedge.",
+  bio: {
+    primary: "Shar-kali-sharri was king of Akkad and reigned for 25 years after his father Naram-Sin. His inscriptions tell of four quarters that revolted against him and of battles in which he left mercy to no one. After his death the region fell into anarchy.",
+    secondary: "Shar-kali-sharri held the kingship of Akkad in the dynasty raised by Sargon, and the inscriptions left by Manishtusu, Naram-Sin and Shar-kali-sharri speak time and again of rebellions and victorious battles. He faced a widespread revolt which he overcame, the four quarters rose against him at one point, and the Gutians grew in influence while he reigned. He is counted among the kings of Akkad said to have died violent deaths, and after his death the region fell into anarchy, with no king able to achieve dominance for long.",
+    university: "Shar-kali-sharri succeeded his father Naram-Sin around 2218 BC and, according to the Sumerian King List, reigned 25 years. Texts show that he was crowned at Nippur, where his sister Tudanapšum had been named high priestess of Enlil, and the sealings of the queen Tuta-sar-libbis and her officials carry both names. One inscription says the four quarters together revolted against him, and that he reached the sources of the Tigris and the Euphrates and cut down cedar wood in the Amanus. Work on the Ekur temple, initiated by Naram-Sin, was completed under his rule. A later composition groups him with Rimush and Manishtusu as kings said to have died violent deaths, and after his death four rulers held the kingship for only 3 years before order returned for a time.",
+  },
+  sources: sharKaliSharriAkkad.sources,
+};
+
 export const ANTIQUITY_2600_2000_FIGURES: EraFigure[] = [
   enmetena,
   lugalzagesi,
@@ -1086,6 +1112,7 @@ export const ANTIQUITY_2600_2000_FIGURES: EraFigure[] = [
   utuHengal,
   urNammu,
   ibbiSin,
+  sharKaliSharri,
 ];
 
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
