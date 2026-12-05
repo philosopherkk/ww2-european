@@ -1192,6 +1192,53 @@ function placePoint(
   };
 }
 
+/**
+ * Round 44 (5 Dec 2026), chapter 12 world-wars-modern. Two publisher families tie Tehran to this event:
+ * Wikipedia's Iranian Revolution article says that on 1 February 1979 Khomeini returned "following an invitation
+ * by the government; several million greeted him as he landed in Tehran", and the encyclopedia's Iranian Revolution
+ * article has him "arrived in Iran amid wild rejoicing on February 1" after "Crowds in excess of one million
+ * demonstrated in Tehran". The geocoder gives only two rows for the name, a province and the city; the city row
+ * (35.6892523, 51.3896004) is the one settlement row and the coordinate printed on the cached article for that
+ * city, 35.6889 N 51.3897 E, lies 0.04 km from it, so that row carries the point and the city article is carried as
+ * a third source row. No coordinate was interpolated. The event is a single point: the only other settlement either
+ * family names near it is Qom, which appears only in the January 1978 protest passage and never as a stage of the
+ * 1979 return, so no march is drawn.
+ */
+export const iran1979: EraEvent = {
+  id: 'iran_1979',
+  date: '1979-02-01',
+  precision: 'day',
+  title: 'Khomeini returns to Tehran',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Iran'],
+  figures: [],
+  note: "Dates and numbers are not printed the same way twice. Wikipedia gives 16 January 1979 for the shah leaving Iran, the encyclopedia only says January 1979, so the shared claim is the month. Wikipedia says several million greeted Khomeini as he landed, the encyclopedia puts crowds in excess of one million in the capital. Wikipedia spells the prime minister Shapour Bakhtiar, the encyclopedia spells him Shahpur Bakhtiar. Wikipedia dates the fall of the monarchy to 11 February 1979 with the armed forces declaring neutrality; the encyclopedia gives the same day for the toppling. The 98 percent figure for the March 1979 referendum, the 1953 overthrow of Mohammad Mosaddegh, the September 1978 martial law decree and the October 1978 oil strike are each printed once and are not folded into the shared account. Khomeini is not given a life here because the two accounts describe his role in the return in different terms.",
+  mapNote: "Tehran, where Khomeini landed on 1 February 1979.",
+  levels: {
+    primary: {
+      cause: "Iranian protests against the shah had gone on through 1978, and troops had opened fire on demonstrators in Tehran.",
+      what: "On 1 February 1979 Ruhollah Khomeini came back from exile and landed in Tehran, where very large crowds greeted him.",
+      consequence: "The landing at Tehran came after the shah left Iran in January 1979 and before the monarchy fell on February 11.",
+    },
+    secondary: {
+      cause: "By late 1978 the discontent had become a broad-based uprising that paralyzed the country. Troops had opened fire on demonstrators in Tehran in September, and hundreds of thousands of protesters took to the streets in Tehran alone in December. In January 1979 the shah and his family fled Iran in what was officially described as a vacation, and the Regency Council left to run the country proved unable to function.",
+      what: "On 1 February 1979 Khomeini ended his exile and landed in Tehran, having been invited back by the government. Several million greeted him there, and crowds in excess of one million demonstrated in the capital. His arrival came two weeks after the shah left Iran on 16 January 1979, leaving his duties to the Regency Council and to Prime Minister Shapour Bakhtiar.",
+      consequence: "Guerrillas and rebel troops overwhelmed the troops loyal to the shah in armed fighting, and on 11 February 1979 the armed forces declared their neutrality, ending the monarchy. Khomeini assumed leadership, and the March 1979 referendum replaced the Imperial State of Iran with the Islamic Republic of Iran.",
+    },
+    university: {
+      cause: "The revolution that brought down the Pahlavi dynasty drew together clergy, landowners, intellectuals and merchants, groups whose earlier alliances had already been broken once before, and its roots reach back into Iran’s long history of foreign intervention. The nearer causes named for 1978 are discontent with the rule of Mohammad Reza Pahlavi, the repression and torture of dissidents, and the exile of Ruhollah Khomeini, who directed opposition first from Iraq and after 1978 from France. Street protests, strikes and civil resistance followed, with demonstrators killed at College Bridge, Tehran, on the day of Ashura in December 1978.",
+      what: "The opening move of the final phase was the departure of the shah. He left Iran for exile on 16 January 1979, handing his duties to the Regency Council and to Prime Minister Shapour Bakhtiar, while the council proved unable to function. Khomeini then returned on 1 February 1979, at an invitation from the government, and landed in Tehran, where several million greeted him; crowds in excess of one million had demonstrated in the capital in the days before his arrival, and wild rejoicing marked the landing itself.",
+      consequence: "The regime did not survive the contact. Guerrillas and rebel troops overwhelmed Pahlavi loyalists in armed combat, and on February 11, 1979, Iran’s armed forces declared their neutrality, effectively ousting the government; Bakhtiar went into hiding and eventually into exile in France. Khomeini assumed leadership of a state that a March 1979 referendum recast as the Islamic Republic of Iran, in place of the Imperial State of Iran that had stood before it.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Iranian_Revolution", publisher: "Wikipedia" },
+    { url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Iranian-Revolution", publisher: "Britannica" },
+    { url: "https://en.wikipedia.org/wiki/Tehran", publisher: "Wikipedia" },
+  ],
+};
+
 export const entebbe1976: EraEvent = {
   id: 'entebbe_1976',
   date: '1976-07-04',
@@ -1626,6 +1673,17 @@ const placed = [
     33.3061701,
     44.3872213,
     baghdad2003.sources
+  ),
+  placePoint(
+    'iran_1979_place',
+    'Tehran',
+    'iran_1979',
+    '1979-02-01',
+    'Iran',
+    'On 1 February 1979 Khomeini ended his exile and landed at Tehran, where very large crowds greeted him.',
+    35.6892523,
+    51.3896004,
+    iran1979.sources
   ),
 ];
 

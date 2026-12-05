@@ -11,6 +11,7 @@ import {
   douglasMacarthur,
   dwightDEisenhower,
   entebbe1976,
+  iran1979,
   fidelCastro,
   gamalAbdelNasser,
   harrySTruman,
@@ -310,12 +311,12 @@ const israelInchonAfghanistan: EraEpisode = {
 
 const vietnam1967_1975: EraEpisode = {
   id: 'since-1945-vietnam-1967-1975',
-  title: 'The Six-Day War, Tet, Yom Kippur, Saigon, and Entebbe',
-  monthLabel: 'June 1967 – July 1976',
-  events: [sixDayWar1967, tetOffensive1968, yomKippur1973, saigon1975, entebbe1976],
-  lines: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'yom_kippur_1973', 'saigon_1975', 'entebbe_1976']).lines,
+  title: 'The Six-Day War, Tet, Yom Kippur, Saigon, Entebbe, and Tehran',
+  monthLabel: 'June 1967 – February 1979',
+  events: [sixDayWar1967, tetOffensive1968, yomKippur1973, saigon1975, entebbe1976, iran1979],
+  lines: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'yom_kippur_1973', 'saigon_1975', 'entebbe_1976', 'iran_1979']).lines,
   figures: [],
-  links: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'yom_kippur_1973', 'saigon_1975', 'entebbe_1976']).links,
+  links: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'yom_kippur_1973', 'saigon_1975', 'entebbe_1976', 'iran_1979']).links,
 };
 
 export const SINCE_1945 = {
