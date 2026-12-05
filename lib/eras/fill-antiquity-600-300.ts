@@ -793,7 +793,7 @@ export const athens404: EraEvent = {
   countries: ['Athens', 'Sparta'],
   figures: [],
   note: 'Both accounts keep the same order - Aegospotami in 405, the blockade, then surrender in 404 - and both put the Piraeus at the centre of the ending, since Lysander sealed the port before the city itself gave in. What they cannot settle is the timetable inside that archon year: one page fixes the surrender to March 404 and calls the peace a spring settlement, another only says the spring of 404 saw the Piraeus cut off, and no page reached gives the archon or the month by which the terms were sworn. The number of deaths under the Thirty is likewise an order of magnitude rather than a count.',
-  mapNote: 'Athens, whose surrender in 404 BC ended the Peloponnesian War and the Athenian empire; the Piraeus, the port blockaded first and the target of the demolition, is named in the same operation.',
+  mapNote: 'Both accounts keep this order: Lysander sealed the Piraeus, and only then did Athens surrender.',
   levels: {
     primary: {
       cause: 'In 405 BC the Spartan fleet under Lysander destroyed the Athenian navy at Aegospotami. Athens had no warships left to guard its grain ships, so its enemies soon shut the city in by land and sea.',
@@ -821,13 +821,17 @@ export const athens404: EraEvent = {
 
 const athens404Place: EraLine = {
   id: 'athens_404_place',
-  name: 'Athens',
+  name: 'Piraeus to Athens',
   from: '-404',
   to: '-404',
   domain: 'land',
   mover: 'Sparta',
-  summary: 'Blockaded from the sea by Lysander after Aegospotami and starved by the investment of the Piraeus, Athens surrendered in 404 BC, razing its Long Walls and handing over the fleet.',
-  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  summary:
+    'Lysander sealed the Piraeus before the city itself gave in, and in 404 BC starving Athens surrendered.',
+  waypoints: [
+    { name: 'Piraeus', lat: 37.9431594, lng: 23.6470593 },
+    { name: 'Athens', lat: 37.9755648, lng: 23.7348324 },
+  ],
   sources: athens404.sources,
 };
 
@@ -1077,5 +1081,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'aegospotami_405_place', eventId: 'aegospotami_405', at: 0 },
   { lineId: 'syracuse_415_place', eventId: 'syracuse_415', at: 0 },
   { lineId: 'brasidas_acanthus_amphipolis_424', eventId: 'amphipolis_422', at: 1 },
-  { lineId: 'athens_404_place', eventId: 'athens_404', at: 0 },
+  { lineId: 'athens_404_place', eventId: 'athens_404', at: 1 },
 ];

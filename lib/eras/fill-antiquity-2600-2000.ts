@@ -10,7 +10,7 @@ export const enmetenaUrlumma: EraEvent = {
   countries: ['Lagash', 'Umma'],
   figures: ['enmetena'],
   note: 'One account dates his reign about 2400 BCE and writes Ur-Lumma. A chronicle writes Urlumma and says Enmetena, not Enanatum, finally defeated him. A museum notice of the foundation cone dates the prince 2404–2375 BC and recounts the border contention without narrating the killing. No single year is printed by both, so none is given in the account of the fight. The year used here is 2400 BCE, the reign date of the first account. Umma’s mound is not fixed: one page sets it at Tell Jokha and also at Umm al-Aqarib.',
-  mapNote: 'The point carries the ancient name Umma, after the mound town of the god Shara whose rulers quarrelled with Lagash; which modern mound it is, Tell Jokha or Umm al-Aqarib, the accounts do not settle.',
+  mapNote: 'Ur-Lumma crossed into Lagash, the city Enmetena held, and fled home to Umma, where he was killed. Umma’s mound is still not settled between Tell Jokha and Umm al-Aqarib, so the older pin for that city is kept.',
   levels: {
     primary: {
       cause: 'Ur-Lumma of Umma crossed into Lagash while Enmetena, the son of Enannatum, held that city.',
@@ -410,14 +410,17 @@ const lugalzagesiLagashPlace: EraLine = {
 
 const enmetenaUrlummaPlace: EraLine = {
   id: 'enmetena_urlumma_place',
-  name: 'Umma',
+  name: 'Lagash to Umma',
   from: '-2400',
   to: '-2400',
   domain: 'land',
-  mover: 'Lagash',
+  mover: 'Umma',
   summary:
-    'Enmetena of Lagash beat Ur-Lumma in the field, and Ur-Lumma was killed after fleeing back to his capital Umma.',
-  waypoints: [{ name: 'Umma', lat: 31.6686617, lng: 45.8875727 }],
+    'Ur-Lumma of Umma crossed into Lagash, was beaten by Enmetena, and fled home to Umma, where he was killed.',
+  waypoints: [
+    { name: 'Lagash', lat: 31.418842, lng: 46.4114032 },
+    { name: 'Umma', lat: 31.6686617, lng: 45.8875727 },
+  ],
   sources: enmetenaUrlumma.sources,
 };
 
@@ -1028,7 +1031,7 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'ebla_2240_place', eventId: 'ebla_2240', at: 0 },
   { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 1 },
   { lineId: 'gudea_lagash_place', eventId: 'gudea_lagash', at: 0 },
-  { lineId: 'enmetena_urlumma_place', eventId: 'enmetena_urlumma', at: 0 },
+  { lineId: 'enmetena_urlumma_place', eventId: 'enmetena_urlumma', at: 1 },
   { lineId: 'urukagina_lagash_place', eventId: 'urukagina_lagash', at: 0 },
   { lineId: 'sargon_lugalzagesi_place', eventId: 'sargon_lugalzagesi', at: 0 },
   { lineId: 'utu_hengal_guti_place', eventId: 'utu_hengal_guti', at: 0 },
