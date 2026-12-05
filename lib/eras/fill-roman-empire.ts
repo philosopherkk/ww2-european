@@ -680,7 +680,110 @@ export const emesa_272: EraEvent = {
   ],
 };
 
+
+export const verona_402: EraEvent = {
+  id: 'verona_402',
+  date: '0402',
+  precision: 'year',
+  title: 'Stilicho traps Alaric in the valleys near Verona',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Western Roman Empire', 'Visigoths'],
+  figures: ['flavius_stilicho', 'alaric_i'],
+  note: 'Wikipedia dates the battle to June 402, while the companion account of Pollentia has Alaric rallying to fight again in the following year, so the year is treated as certain and the month is not. The road to the battlefield is told two ways: one account has the Goths ambushed in the passes from Gaul into Rhaetia after planning to cross the Rhine, the other has them halted during a northward retreat when Alaric tried to take the city itself. The capture of Alaric’s wife at Pollentia appears only in the World History Encyclopedia account, and that source dates the move of the capital from Milan to Ravenna to 404.',
+  mapNote: 'Gothic army trapped in the valleys near Verona in 402 after the retreat from Pollentia; the march runs from Pollentia in Piedmont east to Verona on the Adige.',
+  levels: {
+    primary: {
+      cause: 'Alaric and his Visigoths had overrun northern Italy. They shut the emperor Honorius up in a town. Stilicho hurried back from Gaul with fresh soldiers.',
+      what: 'The two armies met near Verona in the summer of 402. Stilicho closed the passes and surrounded the Goths. Alaric broke out with his bravest men and escaped over the Alps.',
+      consequence: 'The defeat ended the invasion of Italy. Alaric left for good, and his Goths returned to the Balkans. Rome had bought a few years of peace.',
+    },
+    secondary: {
+      cause: 'Alaric had crossed the Alps into Italy in late 401 and taken the emperor’s court city of Mediolanum, while Honorius himself was driven into a town of Liguria. Stilicho came back from Gaul with reinforcements and forced the Goths to raise the siege and fall back westwards into Piedmont. There the two armies fought at Pollentia in April 402. The Goths lost their baggage but kept their cavalry, marched south on an apparently undefended Rome, and were stopped north of the capital by a subsidy rather than a battle.',
+      what: 'The Goths moved north again, crossed the Po and began to plan a crossing of the Rhine into Gaul. Stilicho, informed by spies inside the Gothic camp, treated the subsidy agreement as void and laid an ambush in the mountain passes leading from Gaul into Rhaetia, the route the Gothic army intended to take. The Visigoths were caught in the valleys near Verona and surrounded on all sides, and the fighting took its name from that city. Alaric lost heavily but cut his way out with his bravest men and reformed on a nearby hill.',
+      consequence: 'What survived of the Gothic army staggered over the Alps back into Illyricum, and the invasion of Italy was over. Alaric soon accepted terms from Stilicho’s government, returning to imperial allegiance in exchange for a subsidy and a military command. The victories of 402 impressed the Roman public, but they were followed by the usurpation of Constantine III, the loss of Britain, Gaul and Spain, and the execution of Stilicho himself in 408. Alaric crossed the Alps again in 409 and sacked Rome in 410.',
+    },
+    university: {
+      cause: 'The campaign in Italy of 401 to 403 turns on mobility and intelligence rather than on pitched battle. Alaric entered Italy in late 401, crossed the Alps and the Adige, and took Mediolanum before Stilicho could return from Gaul with the legions of Gaul and the recruits he had gathered on the way. The dry season left the rivers of northern Italy too shallow to slow the Gothic march, so the emperor had to be moved to a town of Liguria. Stilicho’s relief of that siege pushed Alaric westward into Piedmont, where he camped near Pollentia and was fought on 6 April 402, a day chosen because the Arian Goths were at worship. The Romans took the train of plunder the Goths had collected in Greece and Italy, and the Alan contingent in Roman service lost its king.',
+      what: 'Pollentia settled nothing decisive, and what followed was decided by movement. The Gothic cavalry survived intact; Alaric turned south towards a Rome left open by the celebration of the victory, and was intercepted north of the city, where a subsidy bought his departure. He led his army north across the Po into Gallia Transpadana and began to plan a crossing of the Rhine into Gaul. Stilicho, kept informed by spies within the Gothic camp, considered himself released from the agreement and laid an ambush in the mountain passes running from Gaul into Rhaetia, the route Alaric intended to use. The Visigoths were trapped in the valleys near Verona and surrounded on every side; the engagement is named after the neighbouring city. Gothic losses are reported as heavy, though the king broke through with his bravest men and reformed on an adjacent hill,.',
+      consequence: 'The escape preserved both the man and the threat. Alaric withdrew over the Alps into Illyricum with the survivors, then made terms with Honorius’ government, exchanging allegiance for a subsidy and a command, and by 403 the Visigoths were back in the Balkans as a minor problem. Stilicho’s triumph produced celebration in the capital and no durable settlement. Within six years a usurper had taken Britain, Gaul and Spain, a second great invasion from the north had been turned aside only at great cost, and Stilicho himself was executed in 408. With him went the only policy that had kept Alaric supplied and outside Italy; the Gothic king crossed the Alps in 409 and sacked Rome in 410, an event no contemporary generation expected.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Verona_(402)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Pollentia', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/20260509225954/https://www.worldhistory.org/Stilicho/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+export const verona402March: EraLine = {
+  id: 'verona_402_march',
+  name: 'Pollentia to Verona',
+  from: '0402',
+  to: '0402',
+  domain: 'land',
+  mover: 'Visigoths',
+  summary: 'Retreat of the Gothic army from Pollentia in Piedmont east to Verona on the Adige, April to June 402. Stilicho shadowed the march, blocked the passes out of Italy and closed on the Goths in the valleys below the city, where the fighting took the city’s name.',
+  waypoints: [
+    { name: 'Pollentia', lat: 44.6828984, lng: 7.8948821 },
+    { name: 'Verona', lat: 45.4384958, lng: 10.9924122 },
+  ],
+  sources: verona_402.sources,
+};
+
+
+export const florentia_406: EraEvent = {
+  id: 'florentia_406',
+  date: '0406',
+  precision: 'year',
+  title: 'Stilicho relieves Florentia and destroys Radagaisus',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Western Roman Empire', 'Goths'],
+  figures: ['flavius_stilicho'],
+  note: 'Wikipedia dates the invasion to late 405 and the first half of 406 and gives the execution as 23 August 406, while the companion account puts the capture and execution in August of 406; the day is printed by only one of them, so the card stays at the year. Florentia is named for the fighting by both, and the modern city of Florence is given in parentheses by the World History Encyclopedia. The hills of Fiesole, 8 km off, are named by only one of them, so the redoubt where the king was caught is not marked separately. The strength figures, and the claim that the blockade cost a third of the Gothic force, appear in the Wikipedia article alone, and that article calls the invaders Goths where the other calls them Ostrogoths under a Gothic king.',
+  mapNote: 'Bridgehead community of Florentia, later Florence, blockaded by the Gothic invasion and relieved by Stilicho in 406; the king was caught in the hills of Fiesole 8 km away.',
+  levels: {
+    primary: {
+      cause: 'A Gothic king named Radagaisus brought a huge force into northern Italy from the north. Rome had no army near at hand, so the invaders had the country to themselves for months.',
+      what: 'Stilicho gathered what soldiers he could, with Gothic and Hunnic auxiliaries, and came up to Florentia, the town later called Florence. The invaders had blockaded the place when the Roman army arrived.',
+      consequence: 'The blockade was broken and Radagaisus fled into nearby hills, where he was caught. He was put to death in 406, and many of his fighters were drafted into the Roman army.',
+    },
+    secondary: {
+      cause: 'His earlier career and ultimate origins are unknown. He was pressed westward by the Huns, and his invasion did not pass through the Balkans, which suggests it began further north. Coin hoards buried by residents who knew an invasion was coming trace a route through southeastern Noricum and western Pannonia. His following was large: perhaps 20,000 fighting men, with families and other noncombatants bringing the total close to 100,000. Italy could at first answer with only thirty numeri, about 15,000 men, so the invader had the north of the peninsula to himself while Rome mobilized.',
+      what: 'Relief came as a concentration. Stilicho pulled together thirty numeri of Italy, about 15,000 men, and added Gothic auxiliaries under Sarus and Hunnic riders under Uldin, a coalition he had little choice about making. By then Radagaisus had reached Florentia, a bridgehead community, and had blockaded it. The Roman army arrived while the town was approaching surrender, relieved it, and turned the blockade into a battle. No less than a third of the Gothic troops and their allies were killed there, and the king fell back into the hills of Fiesole, about 8 km away.',
+      consequence: 'Fiesole was the end of the affair. Radagaisus abandoned his own followers, tried to escape, and was taken alive. He was executed on 23 August 406, a public death for a man who had had the north of Italy to himself for six months. The victors then drafted some 12,000 of his higher-status fighters into the Roman army, absorbing the manpower they had just fought rather than destroying it, while others were sold into slavery. Stilicho had saved Italy by borrowing Huns and Goths, and the method fed the resentment that later destroyed him.',
+    },
+    university: {
+      cause: 'The invasion of 405 and 406 exposes the arithmetic of the western Roman field army after the Gothic war that had just ended in Italy. Stilicho had committed the Italian garrisons against Alaric, and the force he could raise against Radagaisus is reported as thirty numeri, about 15,000 men, drawn from an Italian field army already stretched. Against that stood a Gothic following of perhaps 20,000 fighters accompanied by families and noncombatants, a migration in arms approaching 100,000 people, whose route through southeastern Noricum and western Pannonia is traced from buried coin hoards. That the incursion did not pass through the Balkans suggests a northern assembly point under Hunnic pressure, which also explains the Huns in Roman service.',
+      what: 'The campaign is a study in improvised coalition and interior lines. The Roman response combined the thirty numeri of Italy with Gothic foederati under Sarus, and Hunnic riders under Uldin, so the fighting was settled by barbarian arms as much as Roman ones. Radagaisus chose Florentia, a bridgehead community, and blockaded it; the besiegers lost no less than a third of their own troops and allies there. Stilicho arrived before the town capitulated, relieved it, and forced the Gothic king back into the hills of Fiesole, 8 km distant, where formation counted for little. The terrain and the collapse of Gothic cohesion, rather than any tactical masterpiece, finished the business.',
+      consequence: 'The settlement after the fighting matters more than the fighting. Radagaisus was executed on 23 August 406, and the victors drafted about 12,000 of his higher-status fighters into the Roman army, converting the men who had invaded Italy into recruits while the rest dispersed or were sold into slavery in such numbers that the slave market briefly collapsed. The episode set the pattern of the next decades: the west relied on barbarian arms to defeat barbarian arms and absorbed survivors rather than destroying them. His dependence on Huns and Goths became evidence of treason in the argument at the imperial court, and his removal left nobody who had kept both Alaric and the northern tribes outside Italy.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Radagaisus', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/20260509225954/https://www.worldhistory.org/Stilicho/', publisher: 'World History Encyclopedia' },
+    { url: 'https://en.wikipedia.org/wiki/Florence', publisher: 'Wikipedia' },
+  ],
+};
+
+export const florentia406Place: EraLine = {
+  id: 'florentia_406_place',
+  name: 'Florentia, 406',
+  from: '0406',
+  to: '0406',
+  domain: 'land',
+  mover: 'Goths',
+  summary: 'Gothic invasion force under Radagaisus in northern Italy, 405 to 406, closing on the bridgehead community of Florentia and blockading it until the Roman army under Stilicho relieved the town and drove the king into the hills of Fiesole.',
+  waypoints: [
+    { name: 'Florentia', lat: 43.7697955, lng: 11.2556404 },
+  ],
+  sources: florentia_406.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
+  florentia_406,
+  verona_402,
   augustodunum350,
   carthage439,
   watling_street_61,
@@ -706,6 +809,8 @@ export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
 ];
 
 export const ROMAN_EMPIRE_LINES: EraLine[] = [
+  florentia406Place,
+  verona402March,
   augustodunum350Place,
   carthage439Place,
   abritus251Place,
@@ -727,5 +832,7 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'palmyra_272_march', eventId: 'palmyra_272', at: 2 },
   { lineId: 'palmyra_272_march', eventId: 'emesa_272', at: 1 },
   { lineId: 'carnuntum_308_place', eventId: 'carnuntum_308', at: 0 },
+  { lineId: 'verona_402_march', eventId: 'verona_402', at: 1 },
+  { lineId: 'florentia_406_place', eventId: 'florentia_406', at: 0 },
   ...pollentia402Links,
 ];
