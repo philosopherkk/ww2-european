@@ -10,7 +10,7 @@ export const hammurabiLarsa: EraEvent = {
   countries: ['Babylon', 'Larsa'],
   figures: ['hammurabi', 'rim_sin'],
   note: 'One account says Hammurabi annexed Rim-Sin’s kingdom in 1763 BC, and a letter from that war speaks of the besieged city of Larsa. The other says he moved against Rim-Sin of Larsa in 1763 BCE, and that the final siege of Larsa, Rim-Sin’s last stronghold, lasted several months and was the last step to victory. The year 1763 BCE, the siege, and the fall of Larsa are the shared core.',
-  mapNote: 'Larsa is the southern city Rim-Sin ruled until Hammurabi besieged it and took the kingdom for Babylon.',
+  mapNote: 'The line runs from Babylon, where Hammurabi ruled, to Larsa, the southern city he besieged and took in 1763 BCE.',
   levels: {
     primary: {
       cause: 'In 1763 BCE Hammurabi, king of Babylon, went to war with Rim-Sin, the king who ruled Larsa.',
@@ -418,13 +418,17 @@ const kadeshTreaty1258Place: EraLine = {
 
 const hammurabiLarsaPlace: EraLine = {
   id: 'hammurabi_larsa_place',
-  name: 'Larsa',
+  name: 'Babylon to Larsa',
   from: '-1763',
   to: '-1763',
   domain: 'land',
   mover: 'Babylon',
-  summary: 'In 1763 BCE Hammurabi of Babylon besieged Larsa, Rim-Sin’s last stronghold, and the city fell.',
-  waypoints: [{ name: 'Larsa', lat: 31.2826492, lng: 45.8546285 }],
+  summary:
+    'In 1763 BCE Hammurabi marched from Babylon, besieged Larsa, Rim-Sin’s last stronghold, and the city fell.',
+  waypoints: [
+    { name: 'Babylon', lat: 32.5377918, lng: 44.4270029 },
+    { name: 'Larsa', lat: 31.2826492, lng: 45.8546285 },
+  ],
   sources: hammurabiLarsa.sources,
 };
 
@@ -982,7 +986,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'kanesh_karum_place', eventId: 'kanesh_karum', at: 0 },
-  { lineId: 'hammurabi_larsa_place', eventId: 'hammurabi_larsa', at: 0 },
+  { lineId: 'hammurabi_larsa_place', eventId: 'hammurabi_larsa', at: 1 },
   { lineId: 'hammurabi_mari_place', eventId: 'hammurabi_mari', at: 0 },
   { lineId: 'thutmose_mitanni_place', eventId: 'thutmose_mitanni', at: 0 },
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 0 },
