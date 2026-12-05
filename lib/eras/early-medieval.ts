@@ -17,6 +17,13 @@ import {
   siegeOfAmorium838,
   synodOfWhitby664,
   pavia774,
+  battleOfNahavand642,
+  numanIbnMuqarrin,
+  battleOfPoson863,
+  petronas,
+  umarAlAqta,
+  battleOfAchelous917,
+  simeonI,
   battleOfRiade,
   battleOfRoncevauxPass778,
   battleOfSpercheios997,
@@ -599,13 +606,16 @@ const roundEleven: EraEpisode = {
 
 const siegeOfAmorium838Place: EraLine = {
   id: 'siege_of_amorium_838_place',
-  name: 'Amorium',
+  name: 'Ancyra to Amorium',
   from: '0838',
   to: '0838',
   domain: 'land',
   mover: 'Abbasid Caliphate',
-  summary: 'The fortified Byzantine city of Amorium on the plateau of central Asia Minor, invested on 1 August 838 and carried by assault a fortnight later and razed.',
-  waypoints: [{ name: 'Amorium', lat: 39.0225, lng: 31.295 }],
+  summary: 'In 838 an Abbasid army took Ancyra and afterwards captured Amorium.',
+  waypoints: [
+    { name: 'Ancyra', lat: 39.9207759, lng: 32.8540497 },
+    { name: 'Amorium', lat: 39.0225, lng: 31.295 },
+  ],
   sources: siegeOfAmorium838.sources,
 };
 
@@ -616,7 +626,10 @@ const roundTwelve: EraEpisode = {
   events: [siegeOfAmorium838],
   lines: [siegeOfAmorium838Place],
   figures: [],
-  links: [{ lineId: 'siege_of_amorium_838_place', eventId: 'siege_of_amorium_838', at: 0 }],
+  links: [
+    { lineId: 'siege_of_amorium_838_place', eventId: 'siege_of_amorium_838', at: 0 },
+    { lineId: 'siege_of_amorium_838_place', eventId: 'siege_of_amorium_838', at: 1 },
+  ],
 };
 
 const synodOfWhitby664Place: EraLine = {
@@ -664,6 +677,48 @@ const roundFourteen: EraEpisode = {
   links: [{ lineId: 'pavia_774_place', eventId: 'pavia_774', at: 0 }],
 };
 
+const nahavand642Place: EraLine = {
+  id: 'nahavand_642_place',
+  name: 'Nahavand',
+  from: '0642',
+  to: '0642',
+  domain: 'land',
+  mover: 'Rashidun Caliphate',
+  summary: 'In 642 an Arab army under Numan destroyed a Sasanian host at Nahavand in Iran.',
+  waypoints: [{ name: 'Nahavand', lat: 34.1896877, lng: 48.3716218 }],
+  sources: battleOfNahavand642.sources,
+};
+
+const roundFifteen: EraEpisode = {
+  id: 'nahavand-642',
+  title: 'The Battle of Nahavand',
+  monthLabel: 'Year 642',
+  events: [battleOfNahavand642],
+  lines: [nahavand642Place],
+  figures: [numanIbnMuqarrin],
+  links: [{ lineId: 'nahavand_642_place', eventId: 'battle_of_nahavand_642', at: 0 }],
+};
+
+const roundSixteen: EraEpisode = {
+  id: 'poson-863',
+  title: 'The Battle of Poson',
+  monthLabel: '3 September 863',
+  events: [battleOfPoson863],
+  lines: [],
+  figures: [petronas, umarAlAqta],
+  links: [],
+};
+
+const roundSeventeen: EraEpisode = {
+  id: 'achelous-917',
+  title: 'The Battle of Achelous',
+  monthLabel: 'Year 917',
+  events: [battleOfAchelous917],
+  lines: [],
+  figures: [simeonI],
+  links: [],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen] as EraEpisode[],
 };

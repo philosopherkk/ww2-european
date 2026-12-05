@@ -1427,7 +1427,7 @@ export const siegeOfAmorium838: EraEvent = {
   countries: ['Abbasid Caliphate', 'Byzantine Empire'],
   figures: [],
   note: 'Three accounts agree that the Abbasid army took the city by assault in 838 after finding a weak point in its wall, and that it was pulled down afterwards. They do not agree on how long that last stage lasted: one account gives the town about a fortnight under investment, another twelve days, and the day of the fall is printed as the twelfth, thirteenth or fifteenth of August, so the entry keeps only the year. Only the longest account dates the opening of the siege to the first of August; the shorter one fixes the battle that preceded it in July and puts the siege a month later without naming a month for the city itself. The scale of the killing is disputed, a tally of thirty to seventy thousand dead against a more cautious thousands, and one account alone counts forty-four towers and three days of street fighting. The emperor who had been in the field is said to have been at one nearby town in one account and at a differently named one in another. The pin sits on the excavated site named by the longest account, the village of Hisar beside Emirdağ; the other two accounts name the city itself and no modern place.',
-  mapNote: 'The mark sits on Amorium, the walled Byzantine city of the eastern Anatolic plateau, whose excavated site is Hisar beside Emirdağ in Afyonkarahisar, Turkey, where the Abbasid siege of August 838 ended in its destruction.',
+  mapNote: 'Ancyra, the city now called Ankara, was taken in 838, and the Abbasid army afterwards captured Amorium.',
   levels: {
     primary: {
       cause: 'The emperor Theophilos had raided deep into Arab territory the year before. In August 838 the caliph al-Mu’tasim marched into Asia Minor after the richest prize he could name, the city of Amorium.',
@@ -1525,4 +1525,178 @@ export const pavia774: EraEvent = {
     },
   },
   sources: [{ url: 'https://en.wikipedia.org/wiki/Siege_of_Pavia_(773%E2%80%93774)', publisher: 'Wikipedia' }, { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Desiderius', publisher: 'Britannica' }, { url: 'https://en.wikipedia.org/wiki/Pavia', publisher: 'Wikipedia' },],
+};
+
+export const battleOfNahavand642: EraEvent = {
+  id: 'battle_of_nahavand_642',
+  date: '0642',
+  precision: 'year',
+  title: 'The Arabs break the Sasanian army at Nahavand',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Rashidun Caliphate', 'Sasanian Empire'],
+  figures: ['numan_ibn_muqarrin'],
+  note: 'One page spells the Arab commander An-Numan ibn Muqarrin and gives the Sasanian army to King Yazdegerd, who escaped toward Merv. The other calls the Arab commander Numan and names Firuzan as the man in the fortified camp. Both say about thirty thousand Arabs fought, and both say Numan and Firuzan died. A Sasanian total of one hundred and fifty thousand is called alleged in the shorter page and is only the top of a range in the longer one. The shorter page dates the king’s death to 651, after the conquest, and that year is not the year of this battle.',
+  mapNote: 'Nahavand, in the Iranian province of Hamadan, the town where an Arab army under Numan destroyed a Sasanian host in 642.',
+  levels: {
+    primary: {
+      cause: 'After Iraq had fallen, the Sasanian court still held the Iranian plateau and gathered a host to stop any further Arab advance. In 642 that host and an Arab army met at Nahavand.',
+      what: 'Numan, who commanded the Arabs, drew the Sasanian troops out of a fortified position by retiring. Their pursuit lost its order, the Arabs turned, and the Sasanian host was destroyed. Numan and the Sasanian commander Firuzan were killed.',
+      consequence: 'The Sasanian army was destroyed. The Arab conquest of Iran followed from the victory, and the plateau lay open to the armies that had won at Nahavand.',
+    },
+    secondary: {
+      cause: 'The loss of Iraq had pushed the Sasanian king back onto the plateau, where a fresh army was assembled to bar the roads into central Iran. Arab forces under Numan came up to Nahavand in 642. Both accounts give that Arab force about thirty thousand men. The Sasanian side waited in a strong position rather than offering battle on open ground.',
+      what: 'Numan would not storm the position. He skirmished, then fell back as if beaten, and the Sasanian commander Firuzan left the defences to chase him. The chase stretched the horsemen through rough ground and narrow passes. The Arabs rallied, closed in, and cut the pursuers down. Numan died in the fighting, and so did Firuzan.',
+      consequence: 'The host that had stood on the plateau was gone, and the Arab advance into Iran continued from the victory. One telling calls the battle the opening of a lasting religious change in the country. The other stresses the disastrous defeat of the army and the conquest that followed. The king’s own end is not placed on this field by both, so it is left aside. What the day settled was the loss of that army.',
+    },
+    university: {
+      cause: 'Nahavand sits in the second stage of the Arab conquest, once the war had moved off the Iraqi plain and onto the Iranian plateau. Both pages date the clash to 642 and place it at Nahavand in Iran. Arab command is given to Numan. The man opposite him in the fighting, in both tactical accounts, is Firuzan, posted inside a fortified camp that the Arabs did not try to carry by assault.',
+      what: 'The shared operational picture is a deliberate retirement. Firuzan’s troops held favourable ground. Numan skirmished, then withdrew in order, and the Sasanian horse left the camp to follow. Once that column was extended through broken country and between defiles, the Arab force turned about and attacked from the flanks. Neither page supports a settled Sasanian headcount: one calls a very large figure alleged, and the other prints a range, so the only strength kept is the Arab thirty thousand. The melee killed Numan and Firuzan alike.',
+      consequence: 'The political result is the collapse of the field army that had shielded the plateau. Later fighting in outlying provinces is a separate story and is not required to explain the day. What both pages allow is narrower: a pitched battle won by drawing the enemy off strong ground, the death of both commanders, and a victory from which the Arab conquest of Iran went on.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nahavand', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Nahavand', publisher: 'Britannica' },
+  ],
+};
+
+export const numanIbnMuqarrin: EraFigure = {
+  id: 'numan_ibn_muqarrin',
+  name: 'Numan',
+  role: 'commander',
+  country: 'Rashidun Caliphate',
+  allegiance: 'Rashidun Caliphate',
+  note: 'One page spells him An-Numan ibn Muqarrin and the other Numan. Both give him the Arab command at Nahavand in 642, about thirty thousand men, and death in the fighting beside Firuzan.',
+  bio: {
+    primary: 'Numan commanded the Arab army at Nahavand in 642. He drew a fortified Sasanian host into a disordered pursuit, and he was killed as that host was destroyed.',
+    secondary: 'Numan led the Arab troops who fought at Nahavand in 642. One page spells him with the Arabic form Numan and the other An-Numan ibn Muqarrin. Both give him about thirty thousand men and the same ruse: a retirement that pulled Firuzan’s Sasanian army off strong ground and into a pursuit. When the pursuers lost their order he counterattacked. He died in the final fighting, and Firuzan died with him.',
+    university: 'The Arab general at Nahavand is the commander both accounts credit with refusing a frontal attack on a fortified Sasanian camp. He is called Numan in the shorter article and An-Numan ibn Muqarrin in the longer one, and he is given some thirty thousand men. He skirmished, retired as though beaten, and struck once Firuzan’s horsemen had abandoned their defences and were stretched through the passes. The tradition that he fell in the closing melee is in both pages, as is Firuzan’s death beside him. No shared sentence makes him a caliph or the governor of a named city, so the life stops at the battle he won and did not survive.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nahavand', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Nahavand', publisher: 'Britannica' },
+  ],
+};
+
+export const battleOfPoson863: EraEvent = {
+  id: 'battle_of_poson_863',
+  date: '0863-09-03',
+  precision: 'day',
+  title: 'Petronas destroys the army of Melitene near Poson',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire', 'Emirate of Melitene'],
+  figures: ['petronas', 'umar_al_aqta'],
+  note: 'Both pages give 3 September 863, Petronas, and the emir of Melitene, also called Malatya, and both say the Arab army was destroyed and the emir killed. The longer page also calls the battle the Lalakaon, says the site has not been identified, and places it near the Halys about 130 kilometres south-east of Amisos. The shorter page calls the ground Poson, west of the Halys, which it names as the river now called the Kızıl, and says the emir had taken Amisus, now Samsun, on the way. Those modern town-names and the distance are in one page only.',
+  mapNote: 'The fight of 3 September 863 is placed near Poson, by the Halys in northern Asia Minor. The exact ground has not been identified, so no town is marked.',
+  levels: {
+    primary: {
+      cause: 'Umar, emir of Melitene, led an Arab army as far as the Black Sea. On the march home in 863 a Byzantine force under the general Petronas stood in his way near the Halys.',
+      what: 'On 3 September the Byzantines surrounded the smaller Arab army near Poson and annihilated it. Umar was killed on the field.',
+      consequence: 'Melitene lost its emir and the army he had brought to the sea. The border war then turned, and Byzantine forces carried the fighting back toward the Arab lands.',
+    },
+    secondary: {
+      cause: 'Melitene, the city one account also calls Malatya, was the base of the emir Umar, who in 863 pushed an Arab raid through Asia Minor until the Black Sea stopped him. Byzantine forces were gathered under Petronas and moved to cut the raiders off as they withdrew. The meeting ground lies near the Halys, at a place called Poson.',
+      what: 'The engagement fell on 3 September. Petronas had the larger host and closed the roads around the Arab column. The army was surrounded and destroyed in the fighting. Umar died there. Both pages set that fight near Poson, by the Halys.',
+      consequence: 'The raid that had reached the sea ended with the death of the emir and the loss of his men. Byzantine arms then took the war back toward the frontier. One account calls the victory a turning point that prepared later conquests. The other follows it with a counterstroke across the border. The shared result is the destruction of that army on 3 September 863.',
+    },
+    university: {
+      cause: 'The campaign of 863 is a raid that outran its retreat. Umar of Melitene reached the Black Sea, which both accounts treat as the furthest point of the incursion, and turned back into a countryside the Byzantines had had time to fill with troops. Petronas is the general both name at the head of that concentration. The ground they name is Poson, near the Halys. Neither page identifies a modern town on that ground.',
+      what: 'The battle itself was an encirclement, not a meeting of equal lines. On 3 September Petronas’s forces had already joined and held the exits. The Arab column, smaller and coming back from the coast, was surrounded and then annihilated. Umar was killed in the action. A report that the emperor stood with the army in person belongs to one tradition only and is left out. What the two pages share is the date, the name Poson, the Byzantine general, and the death of the emir inside a destroyed army.',
+      consequence: 'The day removed the principal raiding army of this frontier and the emir who had led it. Both pages treat the victory as more than a local repulse: one as the start of a counteroffensive across the border, the other as the opening of Byzantine gains later in the century. Those horizons are not the same sentence, so neither list of later gains is adopted. The consequence retained is the annihilation at Poson and the shift of the frontier war onto the attack.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lalakaon', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Poson', publisher: 'Britannica' },
+  ],
+};
+
+export const petronas: EraFigure = {
+  id: 'petronas',
+  name: 'Petronas',
+  role: 'commander',
+  country: 'Byzantine Empire',
+  allegiance: 'Byzantine Empire',
+  note: 'Both pages name him as the Byzantine general at Poson on 3 September 863. Kinship with the emperor is in the longer page only.',
+  bio: {
+    primary: 'Petronas commanded the Byzantine army that surrounded and destroyed Umar’s Arab force near Poson on 3 September 863.',
+    secondary: 'Petronas is the Byzantine general both accounts place at Poson on 3 September 863. He commanded the army that met Umar of Melitene as that emir withdrew from the Black Sea, closed the roads around the smaller Arab force, and annihilated it. Umar was killed in the fighting. The life they share is that command and the victory on the Halys.',
+    university: 'Petronas is remembered for a single encirclement. In 863 he gathered the Byzantine field forces against Umar, emir of Melitene, who had reached the Black Sea and was marching home. On 3 September, near Poson by the Halys, those forces surrounded the Arab column and destroyed it, and the emir died in the fighting. Kinship with the reigning emperor is claimed in only one of the pages, so it is not part of the life. What remains is the general who turned a deep raid into a surrounded army and ended it on that September day.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lalakaon', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Poson', publisher: 'Britannica' },
+  ],
+};
+
+export const umarAlAqta: EraFigure = {
+  id: 'umar_al_aqta',
+  name: 'Umar',
+  role: 'commander',
+  country: 'Emirate of Melitene',
+  allegiance: 'Emirate of Melitene',
+  note: 'Both pages call him emir of Melitene, also Malatya, and both say he was killed near Poson on 3 September 863 after reaching the Black Sea.',
+  bio: {
+    primary: 'Umar, emir of Melitene, led the Arab army that reached the Black Sea in 863 and was killed when Petronas destroyed that army near Poson on 3 September.',
+    secondary: 'Umar was emir of Melitene, the city also called Malatya, and in 863 he took an Arab army through Asia Minor to the Black Sea. On the return he met the Byzantine general Petronas near Poson, by the Halys. On 3 September his smaller force was surrounded and annihilated, and he was killed. The life is the raid to the sea and the death on the way home, not a longer reign.',
+    university: 'The emir who carried the 863 raid to the coast is Umar of Melitene, identified in both accounts with the city also called Malatya. Both send him to the Black Sea and then onto the road home, where Petronas was waiting near Poson by the Halys. The battle of 3 September surrounded his army and killed him. A patronymic and a count of years on the throne are not printed by both pages, so they are omitted. The life is the emir whose march to the sea ended in the destruction of his men and in his own death.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lalakaon', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Poson', publisher: 'Britannica' },
+  ],
+};
+
+export const battleOfAchelous917: EraEvent = {
+  id: 'battle_of_achelous_917',
+  date: '0917',
+  precision: 'year',
+  title: 'Simeon breaks a Byzantine landing near Pomorie',
+  kind: 'battle',
+  fronts: ['balkans'],
+  countries: ['Bulgarian Empire', 'Byzantine Empire'],
+  figures: ['simeon_i'],
+  note: 'Both pages put the battle in 917 near Pomorie on the Bulgarian Black Sea, after a Byzantine fleet landed Leo Phocas at Anchialos, and both give the victory to the Bulgarian ruler, spelled Simeon in one page and Symeon in the other. The longer page dates the morning to 20 August, sets the fight on the Achelous near the fortress Tuthom, and names a village eight kilometres north of Anchialus, which it calls modern Pomorie. The Byzantine general is Phokas in that page and Phocas in the other. The day, the river, and the village are not in both.',
+  mapNote: 'Both accounts put the fighting of 917 near Pomorie on the Bulgarian Black Sea. One alone names a river and a village north of the town, so the field itself is not marked.',
+  levels: {
+    primary: {
+      cause: 'In 917 Bulgaria and Byzantium were at war again. A Byzantine army came ashore on the Black Sea, and the Bulgarian ruler Simeon brought his own army down to meet it.',
+      what: 'The battle was fought near Pomorie. Simeon’s Bulgarians broke the Byzantine force. The general who had landed that force was Leo Phocas.',
+      consequence: 'The victory left Simeon the stronger ruler in the Balkans. The Byzantine army that had come by sea was beaten, and the landing on that coast had failed.',
+    },
+    secondary: {
+      cause: 'Peace between the two powers had failed before 917. Tribute and a proposed marriage, which both accounts mention, had been repudiated, and Bulgarian troops had already been raiding in Thrace. Byzantium answered by sea. A fleet put an army under Leo Phocas ashore at Anchialos, while Simeon kept his own host in the hills above the landing. The fight that followed is placed by both accounts near the modern town of Pomorie.',
+      what: 'Simeon came down from the heights against the army that had just landed. The battle near Pomorie ended in a Bulgarian victory and a heavy loss for the Byzantine side. Leo Phocas is the Byzantine commander both name. A numbered day in August, and a village north of the town, appear in only one account, so neither is part of the battle as both tell it.',
+      consequence: 'The landing failed, and the army brought to the coast was broken. Simeon, whose name the other account spells Symeon, remained the dominant power in the Balkans after the battle. One page goes on to an advance toward Constantinople. That march is not in the shorter account. The result both pages support is the defeat of the seaborne army near Pomorie in 917.',
+    },
+    university: {
+      cause: 'The war of 917 grew out of a broken settlement. Tribute and a proposed marriage had held the Bulgarian and Byzantine courts together after the previous fighting, and both were repudiated before this campaign. Simeon, spelled Symeon in the shorter account, then faced a Byzantine attempt to land a field army on his Black Sea coast. Leo Phocas commanded that landing at Anchialos. Simeon did not wait inland. He held the high ground above the beach and chose the moment to come down.',
+      what: 'Topography is only partly shared. Both pages put the fighting near modern Pomorie after the landing at Anchialos, and both date the war to 917. The longer page also names a river, a fortress, and a village to the north, and it prints a morning in August. None of those four details is in the other page. The action both support is a battle beside that coast in which the Bulgarian army defeated the force Leo Phocas had put ashore, with Simeon in command of the winners.',
+      consequence: 'The defeat removed the Byzantine field army from the coastal campaign and confirmed Simeon’s advantage in the Balkan wars of these years. How far the victory made him master of the whole peninsula, and whether he marched on the capital afterwards, is argued in the longer narrative and absent from the shorter one. Those claims stay out of the result. The shared sequel is a failed landing and a Bulgarian victory near Pomorie, with Leo Phocas’s army broken and Simeon still in the field.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Achelous_(917)', publisher: 'Wikipedia' },
+    { url: 'https://www.balkanhistory.org/anchialos-917.html', publisher: 'Balkan Military History' },
+  ],
+};
+
+export const simeonI: EraFigure = {
+  id: 'simeon_i',
+  name: 'Simeon',
+  role: 'ruler',
+  country: 'Bulgarian Empire',
+  allegiance: 'Bulgarian Empire',
+  note: 'One page spells him Simeon and the Byzantine general Phokas. The other spells him Symeon and the general Phocas. Both put his victory near Pomorie in 917.',
+  bio: {
+    primary: 'Simeon, ruler of Bulgaria, defeated the Byzantine army of Leo Phocas near Pomorie on the Black Sea in 917.',
+    secondary: 'Simeon, spelled Symeon in one account, was the Bulgarian ruler who met a Byzantine landing on the Black Sea in 917. Leo Phocas had brought that army ashore at Anchialos. Simeon kept to the heights, then fought near Pomorie and broke the landed force. A day within August is printed only once, so the life is tied to the year. The victory left him the stronger power in the Balkans.',
+    university: 'Simeon is the Bulgarian ruler, Symeon in the other spelling, whose army destroyed a Byzantine landing force near Pomorie in 917. The Byzantine commander was Leo Phocas, put ashore at Anchialos. Simeon’s choice of ground, holding the hills before he came down, is the manoeuvre both accounts allow. A calendar day in August, a river name, and a village north of the town appear in a single narrative and are not part of the life. What remains is the ruler who turned a seaborne invasion into a defeat on the coast and kept the advantage in the Balkan war.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Achelous_(917)', publisher: 'Wikipedia' },
+    { url: 'https://www.balkanhistory.org/anchialos-917.html', publisher: 'Balkan Military History' },
+  ],
 };
