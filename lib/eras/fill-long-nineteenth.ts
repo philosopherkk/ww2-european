@@ -2331,6 +2331,67 @@ export const plevna1877Place: EraLine = {
   sources: plevna1877.sources,
 };
 
+/**
+ * Round 43 (5 Dec 2026), chapter 11 revolutions-industry. Two publisher families tie Sinop to this battle:
+ * Wikipedia's Battle of Sinop says the fight "took place at Sinop, a sea port on the southern shore of the Black
+ * Sea (the northern shore of Anatolian Turkey)", and the encyclopedia's Crimean War article says the Russian Black
+ * Sea fleet "destroyed a Turkish squadron at Sinope, on the Turkish side of the Black Sea". The geocoder gives only
+ * two rows for the name, a province and the city; the city row (42.0265798, 35.1511512) is the one settlement row and
+ * the coordinate printed on the cached battle page, 42.02 N 35.15 E, lies 0.74 km from it, so that row carries the
+ * point. No coordinate was interpolated. The battle is a single point: no ordered pair of towns is shared by both
+ * families, so no march is drawn.
+ *
+ * Refused this round for this chapter: tel_el_kebir_1882 stays unplaced again, since every query for Tell El Kebir
+ * still returns only the railway station at Al Tall al Kebir and never a town or village row. The march candidates
+ * named by the queue all carry full reads in this log — inkerman_1854, fort_sumter_1861, gettysburg_1863,
+ * appomattox_1865 and koniggratz_1866 — and none of that evidence has changed.
+ */
+export const sinope1853: EraEvent = {
+  id: 'sinope_1853',
+  date: '1853-11-30',
+  precision: 'day',
+  title: 'Battle of Sinop',
+  kind: 'battle',
+  fronts: ['black_sea'],
+  countries: ['Russian Empire', 'Ottoman Empire'],
+  figures: [],
+  note: "Russian reports of the day gave the date as 18 November 1853, the calendar then used in Russia; the western calendar gives 30 November 1853. Ottoman loss is given as nearly 3,000 killed, and the firing on the town after the battle is described unevenly.",
+  mapNote: "A sea port on the southern shore of the Black Sea",
+  levels: {
+    primary: {
+      cause: "An Ottoman squadron came back into the harbour of Sinop, and Russian ships closed the harbour so that it could not be reinforced.",
+      what: "On 30 November 1853 a Russian squadron attacked the Ottoman squadron anchored in the harbour of Sinop. Only one steamer escaped, and the Russians lost no ships.",
+      consequence: "Ottoman sailors and people in the town were killed in large numbers, and the battle moved Britain and France nearer to the war.",
+    },
+    secondary: {
+      cause: "The quarrel that became the Crimean War began in the principalities: in July 1853 Russian forces occupied several Ottoman principalities and forts along the Danube, mediation of the disputes broke down, and Sultan Abdulmecid I responded with a declaration of war. A Russian squadron cruising the Anatolian shore then watched an Ottoman squadron return and enter the harbour at Sinop, and closed that harbour before additional ships could reinforce it.",
+      what: "Admiral Pavel Nakhimov closed the harbour of Sinop in a loose semi-circle and attacked on 30 November 1853. The Russian force consisted of six ships of the line, two frigates and three armed steamers; the Ottoman defenders were seven frigates, three corvettes and two armed steamers commanded by Vice Admiral Osman Pasha. All the Ottoman frigates and corvettes were either sunk or forced to run aground to avoid destruction; only one steamer escaped, and the Russians lost no ships. Nearly 3,000 Turks were killed when the town was fired on after the battle.",
+      consequence: "In Russia the reaction was jubilant, since a navy that had been widely hated at home had proven victorious. In Britain and France the attack strengthened the pro-war factions, and by March 1854 war hawks in the National Government won out and Sinop was seen as a just cause for war, although the deeper motive was to curb Russian expansion.",
+    },
+    university: {
+      cause: "The battle belonged to the wider contest over the Ottoman principalities and the Danube. Russian occupation of Ottoman principalities and forts along the Danube in July 1853 ended mediation, Sultan Abdulmecid I answered with a declaration of war, and a Russian squadron then lay off the Anatolian shore, where an Ottoman squadron returning to Sinop shut itself in a harbour that the Russians closed before additional ships could reinforce it.",
+      what: "Nakhimov gathered ships through late November until his blockade of the harbour was complete, and struck on 30 November 1853 before additional ships could reinforce the Ottoman vessels inside. Ships of the line brought shell fire onto wooden hulls at anchor: the squadron was sunk or driven ashore, one steamer alone got out, and Russian loss fell on men rather than timber. The firing then reached the town itself, and nearly 3,000 Turks died.",
+      consequence: "Sinop was a triumph at home and a scandal abroad, since the attack strengthened the pro-war factions in Britain and France and gave their governments a cause they took up by March 1854. British and French fleets then entered the Black Sea to protect Turkish transports. The engagement also settled a standing argument about shell fire against wooden frigates, leading to widespread adoption of explosive naval artillery and indirectly to ironclad warships.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Sinop", publisher: "Wikipedia" },
+    { url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Crimean-War", publisher: "Britannica" },
+  ],
+};
+
+export const sinope1853Place: EraLine = {
+  id: 'sinope_1853_place',
+  name: 'Sinop',
+  from: '1853-11-30',
+  to: '1853-11-30',
+  domain: 'sea',
+  mover: 'Russia',
+  summary: "On 30 November 1853 a Russian squadron attacked and destroyed the Ottoman squadron anchored in the harbour of Sinop.",
+  waypoints: [{ name: 'Sinop', lat: 42.0265798, lng: 35.1511512 }],
+  sources: sinope1853.sources,
+};
+
 export const LONG_NINETEENTH_MAP_LINES: EraLine[] = [
   capeTrafalgar1805,
   isandlwana1879Place,
@@ -2341,6 +2402,7 @@ export const LONG_NINETEENTH_MAP_LINES: EraLine[] = [
   leipzig1813Place,
   ulundi1879Place,
   plevna1877Place,
+  sinope1853Place,
 ];
 
 export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
@@ -2353,6 +2415,7 @@ export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
   { lineId: 'leipzig_1813_place', eventId: 'leipzig_1813', at: 0 },
   { lineId: 'ulundi_1879_place', eventId: 'ulundi_1879', at: 0 },
   { lineId: 'plevna_1877_place', eventId: 'plevna_1877', at: 0 },
+  { lineId: 'sinope_1853_place', eventId: 'sinope_1853', at: 0 },
 ];
 
 export const tsushima1905: EraEvent = {

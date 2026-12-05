@@ -109,6 +109,7 @@ import {
   majuba1881,
   majuba1881Links,
   majuba1881Place,
+  sinope1853,
   tsushima1905,
   tsushima1905Links,
   tsushima1905Place,
@@ -543,6 +544,16 @@ const round7: EraEpisode = {
   links: [...valmy1792Links, ...nile1798Links],
 };
 
+const round8: EraEpisode = {
+  id: 'long-nineteenth-round8',
+  title: 'Sinop',
+  monthLabel: 'November 1853',
+  events: [sinope1853],
+  lines: mapFor(['sinope_1853']).lines,
+  figures: [],
+  links: mapFor(['sinope_1853']).links,
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8] as EraEpisode[],
 };
