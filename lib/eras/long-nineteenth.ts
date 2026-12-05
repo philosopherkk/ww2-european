@@ -115,6 +115,19 @@ import {
   tsushima1905Place,
   LONG_NINETEENTH_MAP_LINES,
   LONG_NINETEENTH_MAP_LINKS,
+  solferino1859,
+  solferino1859Place,
+  solferino1859Links,
+  victorEmmanuelIi,
+  francisJoseph,
+  manilaBay1898,
+  manilaBay1898Voyage,
+  manilaBay1898Links,
+  georgeDewey,
+  ayacucho1824,
+  ayacucho1824Place,
+  ayacucho1824Links,
+  antonioJoseDeSucre,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -554,6 +567,16 @@ const round8: EraEpisode = {
   links: mapFor(['sinope_1853']).links,
 };
 
+const round9: EraEpisode = {
+  id: 'long-nineteenth-round9',
+  title: 'Ayacucho, Solferino, and Manila Bay',
+  monthLabel: 'December 1824 – May 1898',
+  events: [ayacucho1824, solferino1859, manilaBay1898],
+  lines: [ayacucho1824Place, solferino1859Place, manilaBay1898Voyage],
+  figures: [antonioJoseDeSucre, victorEmmanuelIi, francisJoseph, georgeDewey],
+  links: [...ayacucho1824Links, ...solferino1859Links, ...manilaBay1898Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9] as EraEpisode[],
 };

@@ -1361,6 +1361,22 @@ const omdurman1898Place: EraLine = {
   ],
 };
 
+const atbaraOmdurman1898: EraLine = {
+  id: 'atbara_omdurman_1898',
+  name: 'Atbara to Omdurman',
+  from: '1898-04',
+  to: '1898-09-02',
+  domain: 'land',
+  mover: 'Britain',
+  summary:
+    'After the fight at Atbara in April 1898, the British and Egyptian army marched up the Nile and defeated the Khalifa’s army at Omdurman on 2 September.',
+  waypoints: [
+    { name: 'Atbara', lat: 17.690719, lng: 33.98073 },
+    { name: 'Omdurman', lat: 15.6445536, lng: 32.4777311 },
+  ],
+  sources: omdurman1898.sources,
+};
+
 const alma1854Place: EraLine = {
   id: 'alma_1854_place',
   name: 'The Alma',
@@ -2397,6 +2413,7 @@ export const LONG_NINETEENTH_MAP_LINES: EraLine[] = [
   isandlwana1879Place,
   aliwal1846Place,
   omdurman1898Place,
+  atbaraOmdurman1898,
   alma1854Place,
   colenso1899Place,
   leipzig1813Place,
@@ -2410,6 +2427,8 @@ export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
   { lineId: 'isandlwana_1879_place', eventId: 'isandlwana_1879', at: 0 },
   { lineId: 'aliwal_1846_place', eventId: 'aliwal_1846', at: 0 },
   { lineId: 'omdurman_1898_place', eventId: 'omdurman_1898', at: 0 },
+  { lineId: 'atbara_omdurman_1898', eventId: 'omdurman_1898', at: 0 },
+  { lineId: 'atbara_omdurman_1898', eventId: 'omdurman_1898', at: 1 },
   { lineId: 'alma_1854_place', eventId: 'alma_1854', at: 0 },
   { lineId: 'colenso_1899_place', eventId: 'colenso_1899', at: 0 },
   { lineId: 'leipzig_1813_place', eventId: 'leipzig_1813', at: 0 },
@@ -2518,3 +2537,230 @@ export const navarino1827Place: EraLine = {
 export const navarino1827Links: EraLink[] = [
   { lineId: 'navarino_1827_place', eventId: 'navarino_1827', at: 0 },
 ];
+
+export const solferino1859: EraEvent = {
+  id: "solferino_1859",
+  date: "1859-06-24",
+  precision: "day",
+  title: "Battle of Solferino",
+  kind: "battle",
+  fronts: ["italy"],
+  countries: ["France","Sardinia","Austria"],
+  figures: ["napoleon_iii","victor_emmanuel_ii","francis_joseph"],
+  note: "One page prints Victor Emmanuel II and Emperor Franz Joseph I, and it also spells the Austrian emperor Franz Josef. The other prints Victor Emanuel and Francis Joseph II. The numbers and the spellings are not the same, so no number is used above. One page says the Austrians retired over the Mincio after the contest. The other describes the armies moving toward the Mincio before the fighting and does not print that retirement. Troop strengths and gun totals are on one page only.",
+  mapNote: "The Lombard village of Solferino, south of Lake Garda, where the French wing fought, with the Sardinian wing at the hamlet of San Martino the same day.",
+  levels: {
+    primary: {
+      cause: "Napoleon III and Victor Emmanuel led a French and Sardinian army into Lombardy against the Austrian army commanded by Francis Joseph.",
+      what: "On 24 June 1859 the armies fought at Solferino, and the French and Sardinian soldiers defeated the Austrians.",
+      consequence: "The allied victory at Solferino left the Austrian army beaten on that field in Lombardy.",
+    },
+    secondary: {
+      cause: "During June 1859 French columns and Sardinian columns pushed into the Lombard country Austria then held. Napoleon III headed the French columns. Victor Emmanuel headed the Sardinian columns. Francis Joseph headed the Austrian host that marched out to meet them. Their meeting ground was the country by Solferino, south of Lake Garda, and the day was a collision of those hosts rather than a raid on a lonely post.",
+      what: "Fighting began on 24 June 1859 around the village of Solferino. French troops pressed the ground beside that village. Sardinian troops fought the other wing near the hamlet of San Martino. By evening the Austrian line had given way. The work of the day was that allied success on a single dated field, not a siege and not a fight at sea.",
+      consequence: "Austria lost the contest, and the French and Sardinian soldiers held what they had taken. A later peace and a dye named for the village are not told in the same words on both sides, so neither is added. The result kept is the allied success at Solferino on 24 June 1859.",
+    },
+    university: {
+      cause: "Three monarchs brought their own contingents onto one Lombard landscape. Napoleon III exercised personal direction of the French contingent. Victor Emmanuel exercised personal direction of the Sardinian contingent. Francis Joseph exercised personal direction of the Austrian contingent. That shared fact of personal royal direction is the opening both narratives support. Lists of corps, counts of guns and the formal name of the wider war are set out on one side only, and they are omitted from the cause.",
+      what: "The dated engagement is 24 June 1859, split across two neighbouring sectors. French effort fell on the sector of the village called Solferino. Sardinian effort fell on the sector of the hamlet called San Martino, which one narrative treats as a separate title for the left of the allied array. The Austrian centre gave way under that pressure. Tactical timings inside the afternoon, and any tally of the fallen, are not printed alike and are left out.",
+      consequence: "Defeat on this field ended Austria’s chance of holding the Lombard ground that day, and the allied monarchs kept the success. What followed in diplomacy is not a shared sequel: one narrative stops at the retirement after a severe contest, and the other goes on to political consequences that the shorter account never prints. No casualty table is copied. The consequence they share is the allied success over Francis Joseph’s army at Solferino on 24 June 1859.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Solferino", publisher: "Wikipedia" },
+    { url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solferino", publisher: "Encyclopaedia Britannica (1911)" },
+  ],
+};
+
+export const victorEmmanuelIi: EraFigure = {
+  id: "victor_emmanuel_ii",
+  name: "Victor Emmanuel",
+  role: "commander",
+  country: "Sardinia",
+  allegiance: "Sardinia",
+  note: "One page styles him Victor Emmanuel II and king of the Piedmont-Sardinian army. The other styles him Victor Emanuel and places him with Napoleon III at the head of the Franco-Sardinian army. The numeral is not shared.",
+  bio: {
+    primary: "Victor Emmanuel commanded the Sardinian army beside Napoleon III and defeated the Austrians at Solferino on 24 June 1859.",
+    secondary: "Victor Emmanuel headed the Sardinian columns that entered Lombardy with the French in June 1859. On 24 June those columns fought near San Martino while the French fought at Solferino. The Austrian host under Francis Joseph was beaten. His part in these pages is that command and that dated success beside Napoleon III.",
+    university: "Victor Emmanuel is the Sardinian monarch both narratives place at Solferino on 24 June 1859, sharing the allied direction with Napoleon III. One narrative calls him Victor Emmanuel II and assigns him the Piedmont-Sardinian army. The other calls him Victor Emanuel and includes him in the Franco-Sardinian command. The numeral and the compound titles are not identical, so they are not merged. What they support is his personal direction of the Sardinian contingent in the allied success of that day.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Solferino", publisher: "Wikipedia" },
+    { url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solferino", publisher: "Encyclopaedia Britannica (1911)" },
+  ],
+};
+
+export const francisJoseph: EraFigure = {
+  id: "francis_joseph",
+  name: "Francis Joseph",
+  role: "commander",
+  country: "Austria",
+  allegiance: "Austria",
+  note: "One page calls him Emperor Franz Joseph I and also spells him Franz Josef. The other calls him Francis Joseph II. The spellings and the numbers differ, so the life uses the shared name without a number.",
+  bio: {
+    primary: "Francis Joseph commanded the Austrian army that the French and Sardinians defeated at Solferino on 24 June 1859.",
+    secondary: "Francis Joseph headed the Austrian host that met the French and Sardinian columns in Lombardy. The collision came on 24 June 1859 at Solferino. His army was beaten there. The life recorded from both accounts is that command and that defeat, not a later reign or a treaty town.",
+    university: "Francis Joseph is the Austrian ruler both narratives put in personal direction of the army at Solferino. One names Emperor Franz Joseph I and says the Austrian forces were personally led by him. The other says the Austrian army was commanded by Francis Joseph II. Regnal numbers and the imperial title are not printed the same way, so the life keeps the command and drops the number. The shared passage is his conduct of the Austrian contingent on 24 June 1859 and the defeat of that contingent.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Solferino", publisher: "Wikipedia" },
+    { url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solferino", publisher: "Encyclopaedia Britannica (1911)" },
+  ],
+};
+
+export const manilaBay1898: EraEvent = {
+  id: "manila_bay_1898",
+  date: "1898-05-01",
+  precision: "day",
+  title: "Battle of Manila Bay",
+  kind: "battle",
+  fronts: ["asia"],
+  countries: ["United States","Spain"],
+  figures: ["george_dewey"],
+  note: "Loss totals are not the same. One page gives nearly 400 Spanish sailors killed, ten Spanish warships wrecked or captured, and six Americans wounded. The other page does not print that set, so no total is repeated above. One page dates a sighting of Luzon to 30 April and a night passage by Corregidor. The other dates a report that the squadron had left Hong Kong by 28 April. The battle day, 1 May 1898, is shared. Ship counts for the two squadrons are not the same and are omitted.",
+  mapNote: "The American squadron left its anchorage at Hong Kong and fought in Manila Bay, where the Spanish ships lay off Cavite.",
+  levels: {
+    primary: {
+      cause: "Commodore George Dewey’s United States squadron lay at Hong Kong when war with Spain sent it toward the Philippines.",
+      what: "On 1 May 1898 Dewey’s ships entered Manila Bay and destroyed the Spanish squadron that was lying there.",
+      consequence: "The Spanish ships at Manila Bay were lost, and the United States squadron held the bay.",
+    },
+    secondary: {
+      cause: "War between the United States and Spain in the spring of 1898 put the Asiatic Squadron, under Commodore George Dewey, under orders to capture or destroy Spain’s Pacific ships. Those ships were in Philippine waters. Dewey’s squadron was then anchored off Hong Kong, and from that anchorage it sailed for the bay where the Spanish ships lay.",
+      what: "On the night that led into 1 May 1898 the squadron entered Manila Bay. At daylight it found the Spanish ships off the Cavite naval station and opened fire. The Spanish squadron was destroyed. The day was a sea fight inside the bay, not a landing and not a siege of the city.",
+      consequence: "Spain’s Pacific squadron ceased to exist as a fighting force, and Dewey’s ships remained in control of Manila Bay. Later occupation of the city, and the treaty that transferred the islands, are a longer story than this morning. The result both accounts give for the day itself is the destruction of the Spanish squadron.",
+    },
+    university: {
+      cause: "The voyage belonged to the opening of the Spanish conflict in the Pacific, not to a quarrel that began inside the bay. Commodore George Dewey commanded the United States Asiatic Squadron. He was ordered to capture or destroy the Spanish Pacific squadron, then known to be in Philippine coastal waters. Before that order was carried out the squadron lay at anchor off Hong Kong, which both narratives treat as the point of departure.",
+      what: "The squadron left that anchorage, raised the Philippine coast, and on 1 May 1898 steamed into Manila Bay. The Spanish ships were found at anchor off Cavite. American gunnery destroyed them in the course of the morning. One narrative pauses the firing for a second breakfast and resumes it against vessels trapped in the little harbour at Cavite. The other summarises a one-sided action. Those inner timings are not required for the shared course, which is the destruction of the Spanish squadron in the bay that day.",
+      consequence: "With the Spanish squadron gone, the United States ships controlled Manila Bay. Political transfer of the Philippines, and the later fighting ashore, sit beyond the morning both narratives describe. Counts of the dead are not the same figure on the two pages and are not repeated. The consequence kept is Dewey’s naval success on 1 May 1898 and the loss of Spain’s ships in that bay.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Manila_Bay", publisher: "Wikipedia" },
+    { url: "https://www.history.com/this-day-in-history/may-1/the-battle-of-manila-bay", publisher: "History.com" },
+  ],
+};
+
+export const georgeDewey: EraFigure = {
+  id: "george_dewey",
+  name: "George Dewey",
+  role: "commander",
+  country: "United States",
+  allegiance: "United States",
+  note: "Both pages call him Commodore George Dewey and place him in command of the Asiatic Squadron at Manila Bay on 1 May 1898. A birth year and a death year are not in these two pages.",
+  bio: {
+    primary: "Commodore George Dewey led the United States Asiatic Squadron from Hong Kong into Manila Bay and destroyed the Spanish squadron on 1 May 1898.",
+    secondary: "George Dewey commanded the Asiatic Squadron in the spring of 1898. His ships lay off Hong Kong until they sailed for the Philippines. On 1 May they entered Manila Bay and destroyed the Spanish squadron off Cavite. The command recorded here is that voyage and that morning’s success.",
+    university: "Dewey is the American officer both narratives name at the head of the Asiatic Squadron for the Manila Bay action. One calls him commodore and says the squadron steamed into the bay on 1 May and destroyed the Spanish Pacific squadron. The other calls him Commodore George Dewey, places the squadron at anchor north of Hong Kong, and says it was ordered to capture or destroy the Spanish Pacific fleet, which it then did in the bay. Ranks above commodore, and any later political career, are outside these two accounts of the day. What they share is his conduct of the squadron from the Hong Kong anchorage to the victory of 1 May 1898.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Manila_Bay", publisher: "Wikipedia" },
+    { url: "https://www.history.com/this-day-in-history/may-1/the-battle-of-manila-bay", publisher: "History.com" },
+  ],
+};
+
+export const ayacucho1824: EraEvent = {
+  id: "ayacucho_1824",
+  date: "1824-12-09",
+  precision: "day",
+  title: "Battle of Ayacucho",
+  kind: "battle",
+  fronts: ["americas"],
+  countries: ["Peru","Spain"],
+  figures: ["antonio_jose_de_sucre"],
+  note: "One page calls the ground Pampa de Ayacucho, or Quinua, a few kilometres from the city, and it uses the spelling kilometers. The other calls it the plains of Quinua, outside Ayacucho. One page adds that Sucre was Venezuelan by birth and a brigadier in 1819. Those details are not repeated above. Casualty tables differ and are omitted. One page says the viceroy was wounded and that a second royalist general signed the capitulation. The other says the Spanish commander was captured. Capture and the signature are not merged.",
+  mapNote: "The plain by the town of Quinua, outside the city of Ayacucho in the Peruvian highlands, where Sucre’s army beat the royalists.",
+  levels: {
+    primary: {
+      cause: "Antonio José de Sucre, lieutenant of Simón Bolívar, led an independence army against Spanish royalists in the highlands of Peru.",
+      what: "On 9 December 1824 Sucre’s army defeated the royalists on the plain of Quinua, outside Ayacucho.",
+      consequence: "The victory secured Peru’s independence and was a turning point for the independence of the rest of South America.",
+    },
+    secondary: {
+      cause: "By the end of 1824 Spanish royalists still held much of highland Peru, and an independence army had come up to meet them. Simón Bolívar’s lieutenant, Antonio José de Sucre, commanded that army. The ground chosen for the trial was the plain of Quinua, outside the city of Ayacucho. The quarrel was the war for Peru, not a private feud.",
+      what: "On 9 December 1824 the two forces fought on that plain. Sucre’s troops broke the royalist line and won the field. The town of Quinua gives the plain its name, and the city of Ayacucho gives the battle the name by which it is known. The day’s work was that single victory.",
+      consequence: "Royalist power in Peru did not survive the defeat. Both accounts treat the day as decisive for Peruvian independence and as a turning point for the independence of the rest of South America. Later sieges of coastal forts are a sequel told more fully on one side, so they are not part of this result.",
+    },
+    university: {
+      cause: "The last great royalist army in Peru stood in the highlands, and the independence campaign had to beat it in the open. Command of the patriot force had passed to Antonio José de Sucre, whom both narratives describe as Simón Bolívar’s lieutenant. Sucre brought that force onto the plain of Quinua, a short distance outside the city of Ayacucho. The cause they share is that highland trial between his army and the royalists, not the earlier coastal manoeuvres.",
+      what: "The engagement fell on 9 December 1824. Sucre’s infantry and horse carried the plain, and the royalist army was routed. One narrative names the ground Pampa de Ayacucho and equates it with Quinua. The other names the plains of Quinua outside Ayacucho. Those are one field. Strengths, the count of guns and the inner sequence of charges are not the same on the two pages, so none of those figures is adopted. The course both describe is Sucre’s victory on that plain.",
+      consequence: "The rout settled Peru’s independence and, in both narratives, marked a turning point for Spanish rule across the rest of South America. A wounded viceroy, a signed capitulation and a captured commander are told differently and are not combined. Coastal forts that held out into a later year belong to one account’s sequel. The consequence kept is the independence victory at Quinua on 9 December 1824.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Ayacucho", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/south-american-wars-independence-nineteenth-century", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const antonioJoseDeSucre: EraFigure = {
+  id: "antonio_jose_de_sucre",
+  name: "Antonio José de Sucre",
+  role: "commander",
+  country: "Peru",
+  allegiance: "Independence army",
+  note: "One page calls him a Bolivian general of thirty-two and says he was Venezuelan by birth. The battle narrative beside it calls him Bolívar’s lieutenant and Antonio de Sucre. The age, the birthplace and the Bolivian label are not shared, so they are not in the life.",
+  bio: {
+    primary: "Antonio José de Sucre, Simón Bolívar’s lieutenant, commanded the independence army that won at Quinua on 9 December 1824.",
+    secondary: "Sucre led the patriot troops on the plain of Quinua, outside Ayacucho, on 9 December 1824. Both accounts call him Simón Bolívar’s lieutenant and credit him with the victory over the Spanish royalists. That command, and that highland success, are the life recorded here.",
+    university: "Sucre is the officer both narratives put in command on the plain of Quinua. One calls him Antonio José de Sucre, a close friend of Simón Bolívar and his lieutenant, and says he led the republican troops to victory there. The other calls him Bolívar’s lieutenant Antonio José de Sucre and says the independentist forces under him fought the royalists at Quinua on 9 December 1824. A birthplace, an age and a Bolivian rank appear on one side only and are omitted. What remains is his conduct of the army that won the independence battle that day.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Ayacucho", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/south-american-wars-independence-nineteenth-century", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const solferino1859Place: EraLine = {
+  id: 'solferino_1859_place',
+  name: 'Solferino',
+  from: '1859-06-24',
+  to: '1859-06-24',
+  domain: 'land',
+  mover: 'France',
+  summary: 'On 24 June 1859 the French and Sardinian armies defeated the Austrian army at the village of Solferino.',
+  waypoints: [{ name: 'Solferino', lat: 45.368581, lng: 10.566679 }],
+  sources: solferino1859.sources,
+};
+
+export const solferino1859Links: EraLink[] = [
+  { lineId: 'solferino_1859_place', eventId: 'solferino_1859', at: 0 },
+];
+
+export const manilaBay1898Voyage: EraLine = {
+  id: 'manila_bay_1898_voyage',
+  name: 'Hong Kong to Manila Bay',
+  from: '1898-04',
+  to: '1898-05-01',
+  domain: 'sea',
+  mover: 'United States',
+  summary: 'In late April 1898 Commodore George Dewey’s squadron left Hong Kong, and on 1 May it destroyed the Spanish squadron in Manila Bay.',
+  waypoints: [
+    { name: 'Hong Kong', lat: 22.2818333, lng: 114.1582831 },
+    { name: 'Manila Bay', lat: 14.5830475, lng: 120.7728411 },
+  ],
+  sources: manilaBay1898.sources,
+};
+
+export const manilaBay1898Links: EraLink[] = [
+  { lineId: 'manila_bay_1898_voyage', eventId: 'manila_bay_1898', at: 0 },
+  { lineId: 'manila_bay_1898_voyage', eventId: 'manila_bay_1898', at: 1 },
+];
+
+export const ayacucho1824Place: EraLine = {
+  id: 'ayacucho_1824_place',
+  name: 'Quinua',
+  from: '1824-12-09',
+  to: '1824-12-09',
+  domain: 'land',
+  mover: 'Independence army',
+  summary: 'On 9 December 1824 Antonio José de Sucre’s army defeated the Spanish royalists on the plain of Quinua, outside Ayacucho.',
+  waypoints: [{ name: 'Quinua', lat: -13.0489862, lng: -74.139323 }],
+  sources: ayacucho1824.sources,
+};
+
+export const ayacucho1824Links: EraLink[] = [
+  { lineId: 'ayacucho_1824_place', eventId: 'ayacucho_1824', at: 0 },
+];
+
