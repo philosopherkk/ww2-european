@@ -6,9 +6,11 @@ import {
   antioch1098,
   arsuf1191,
   askalon1099,
+  baldwinIv,
   baybars,
   benevento1266,
   charlesOfAnjou,
+  conradin,
   clermont1095,
   constantinople1204,
   davidIScotland,
@@ -29,16 +31,21 @@ import {
   lewes1264,
   manfredOfSicily,
   manzikert1071,
+  montgisard1177,
+  muret1213,
   ottoIv,
   philipIiAugustus,
   princeEdward,
+  peterIiAragon,
   qutuz,
   richardI,
   robertCurthose,
   romanusIv,
   saladin,
   simonDeMontfort,
+  simonDeMontfortElder,
   standard1138,
+  tagliacozzo1268,
   thurstanOfYork,
   tinchebray1106,
   urbanIi,
@@ -271,18 +278,33 @@ const lewesPoint = battlePoint(
   lewes1264.sources,
 );
 
-const eveshamPoint = battlePoint(
-  'evesham_1265_place',
-  'Evesham',
-  'evesham_1265',
-  '1265-08-04',
-  'England',
-  'On 4 August 1265 the royal army caught Montfort at Evesham, and the earl was killed.',
-  52.0940158,
-  -1.9483083,
-  'land',
-  evesham1265.sources,
-);
+const eveshamPoint: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'evesham_1265_place',
+    name: 'Royal march from Kenilworth to Evesham',
+    from: '1265-08',
+    to: '1265-08-04',
+    domain: 'land',
+    mover: 'England',
+    summary:
+      'Prince Edward broke the army that had come to rescue Simon de Montfort at Kenilworth, then moved south and trapped the earl at Evesham on 4 August 1265.',
+    waypoints: [
+      { name: 'Kenilworth', lat: 52.3450526, lng: -1.5816028 },
+      { name: 'Evesham', lat: 52.0940158, lng: -1.9483083 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Evesham', publisher: 'Wikipedia' },
+      {
+        url: 'https://www.britannica.com/biography/Simon-de-Montfort-earl-of-Leicester',
+        publisher: 'Britannica',
+      },
+    ],
+  },
+  links: [
+    { lineId: 'evesham_1265_place', eventId: 'evesham_1265', at: 0 },
+    { lineId: 'evesham_1265_place', eventId: 'evesham_1265', at: 1 },
+  ],
+};
 
 const beneventoPoint = battlePoint(
   'benevento_1266_place',
@@ -472,6 +494,32 @@ const antiochPoint: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'antioch_1098_place', eventId: 'antioch_1098', at: 2 }],
 };
 
+const muret1213Point = battlePoint(
+  'muret_1213_place',
+  'Muret',
+  'muret_1213',
+  '1213',
+  'France',
+  'In 1213 Simon de Montfort’s crusaders defeated Peter II of Aragon at Muret, and the king was killed.',
+  43.4606049,
+  1.3257504,
+  'land',
+  muret1213.sources,
+);
+
+const tagliacozzo1268Point = battlePoint(
+  'tagliacozzo_1268_place',
+  'Tagliacozzo',
+  'tagliacozzo_1268',
+  '1268',
+  'Anjou',
+  'In 1268 Charles of Anjou defeated Conradin at Tagliacozzo.',
+  42.0693270,
+  13.2546920,
+  'land',
+  tagliacozzo1268.sources,
+);
+
 const askalon1099Point = battlePoint(
   'askalon_1099_place',
   'Ascalon',
@@ -658,6 +706,33 @@ export const HIGH_MEDIEVAL = {
       lines: [askalon1099Point.line],
       figures: [godfreyOfBouillon],
       links: askalon1099Point.links,
+    },
+    {
+      id: 'montgisard-1177',
+      title: 'Battle of Montgisard',
+      monthLabel: '1177',
+      events: [montgisard1177],
+      lines: [],
+      figures: [baldwinIv, saladin],
+      links: [],
+    },
+    {
+      id: 'muret-1213',
+      title: 'Battle of Muret',
+      monthLabel: '1213',
+      events: [muret1213],
+      lines: [muret1213Point.line],
+      figures: [simonDeMontfortElder, peterIiAragon],
+      links: muret1213Point.links,
+    },
+    {
+      id: 'tagliacozzo-1268',
+      title: 'Battle of Tagliacozzo',
+      monthLabel: '1268',
+      events: [tagliacozzo1268],
+      lines: [tagliacozzo1268Point.line],
+      figures: [charlesOfAnjou, conradin],
+      links: tagliacozzo1268Point.links,
     },
   ] as EraEpisode[],
 };

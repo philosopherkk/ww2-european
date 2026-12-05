@@ -1505,3 +1505,180 @@ export const askalon1099: EraEvent = {
   sources: [{ url: "https://en.wikipedia.org/wiki/Battle_of_Ascalon", publisher: "Wikipedia" }, { url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Godfrey-of-Bouillon", publisher: "Britannica" },],
 };
 
+export const montgisard1177: EraEvent = {
+  id: "montgisard_1177",
+  date: "1177",
+  precision: "year",
+  title: "Battle of Montgisard",
+  kind: "battle",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Jerusalem", "Ayyubid Sultanate"],
+  figures: ["baldwin_iv", "saladin"],
+  note: "The day 25 November 1177 is printed by the battle narrative, which also places the field between Ramla and Yibna and says Montgisard is possibly Gezer. The chronology dates the fight to 1177, names Montgisard, and calls Baldwin the Leper King. It says Saladin was surprised. The battle narrative hedges that point, so the surprise is not stated as fact. No modern town is given by both pages.",
+  levels: {
+    primary: {
+      cause: "In 1177 Saladin brought his army against the kingdom of Jerusalem, where Baldwin IV was king.",
+      what: "Baldwin, called the Leper King, met that army at Montgisard and defeated Saladin.",
+      consequence: "Saladin’s attack failed at Montgisard, and he did not take Jerusalem from Baldwin in 1177.",
+    },
+    secondary: {
+      cause: "Baldwin IV ruled Jerusalem and was already known as the Leper King when Saladin turned against the kingdom in 1177. The sultan’s move was aimed at that realm, not at a distant frontier. Baldwin was the king who had to answer. What drew the hosts together was Saladin’s attack on the kingdom and the king’s decision to fight him rather than let the blow pass.",
+      what: "The fight is Montgisard, in 1177. Baldwin commanded the Jerusalem side. Saladin commanded the army that had come against the kingdom. The king’s men defeated that army. A short chronology calls the result a defeat of Saladin at Montgisard. A longer life of the king says Baldwin and his nobles repelled the sultan there. The year, the place-name, the leper king, and Saladin beaten are what those pages share.",
+      consequence: "The invasion did not carry Jerusalem. Saladin left the field defeated, and Baldwin was still king in the realm he had defended. No lasting truce is required to state the result of the year. The consequence the pages support is a failed attack on the kingdom and a king who had turned Saladin back at Montgisard.",
+    },
+    university: {
+      cause: "Jerusalem in 1177 was ruled by Baldwin IV, the king whom writers call the Leper King because of the disease he carried. Saladin, master of the Muslim power pressing the crusader states, chose that year to attack the kingdom. The throne Baldwin held was the prize such an attack threatened, whether or not the walls of the holy city itself were reached. A king already marked by illness still had to put an army in the field. The cause these pages allow is that assault on his realm and his choice to meet it.",
+      what: "Montgisard is the name both pages give the battle. The year is 1177. A battle narrative dates a November morning and sets the ground between two other towns, which a chronology does not. Baldwin led the Jerusalem host. Saladin led the other. The chronology says the sultan was defeated at Montgisard. The king’s life says the attack was repelled there. Leprosy is part of the name he carries in both. What stands is his success against Saladin at that place in that year.",
+      consequence: "The kingdom Baldwin ruled was not taken in 1177. Saladin’s offensive failed on the ground called Montgisard, and the leper king remained the ruler who had beaten him. The attack aimed at Jerusalem stopped short of seizing the realm. Baldwin was still its king after the fight, and Saladin did not carry the city that year. Nothing in the shared report hands the kingdom over, or ends the wider war. The result that stands is a failed offensive and a king who had turned the sultan back at Montgisard.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Montgisard", publisher: "Wikipedia" },
+    { url: "https://en.wikipedia.org/wiki/Baldwin_IV_of_Jerusalem", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const baldwinIv: EraFigure = {
+  id: "baldwin_iv",
+  name: "Baldwin IV",
+  role: "ruler",
+  country: "Jerusalem",
+  allegiance: "Jerusalem",
+  note: "His life calls him the Leper King, king of Jerusalem, and says he repelled Saladin at Montgisard in 1177. The chronology uses the same title and the same year and place. Reign dates from 1174 to 1185, and the November day of the battle, are in the longer pages only.",
+  bio: {
+    primary: "Baldwin IV, the leper king of Jerusalem, defeated Saladin at Montgisard in 1177, when the sultan attacked his kingdom.",
+    secondary: "He was king of Jerusalem, and illness gave him the name Leper King, when Saladin attacked the realm in 1177. Baldwin met that army at Montgisard and beat it. A short chronology says the sultan was defeated there by the leper king. The king’s life says he and his nobles repelled Saladin. The life they share is the leper king who turned the attack back at Montgisard.",
+    university: "Baldwin IV is the Jerusalem king these pages set opposite Saladin in 1177. They call him the Leper King, tying the reign to the disease he lived with, and they still give him the command at Montgisard. Saladin had brought an army against the kingdom. Baldwin answered at that place and won. A chronicle records a defeat inflicted on the attacker. The narrative of his reign records a repulse. A November day and a count of soldiers appear in longer battle pages and are not required here. What remains is the king who, leprosy and all, defeated Saladin at Montgisard in 1177.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Baldwin_IV_of_Jerusalem", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const muret1213: EraEvent = {
+  id: "muret_1213",
+  date: "1213",
+  precision: "year",
+  title: "Battle of Muret",
+  kind: "battle",
+  fronts: ["france_and_low_countries"],
+  countries: ["France", "Aragon"],
+  figures: ["simon_de_montfort_elder", "peter_ii_aragon"],
+  note: "The day 12 September 1213 is printed by the battle narrative and by Peter’s life. The chronology dates the fight to 1213 and says Peter II of Aragon was killed in action. This Simon is the crusader of the Albigensian war, whom his own life calls the Elder, not the earl killed at Evesham in 1265. His death at the siege of Toulouse in 1218 is in that life only.",
+  levels: {
+    primary: {
+      cause: "During the Albigensian Crusade, Peter II of Aragon brought an army against Simon de Montfort’s French crusaders.",
+      what: "In 1213 Montfort defeated that army at Muret, and Peter II was killed in the fighting.",
+      consequence: "Peter’s death ended his intervention, and the crusaders held the field at Muret.",
+    },
+    secondary: {
+      cause: "Simon de Montfort was leading French crusaders in the Albigensian war in the south of France. Peter II, king of Aragon, came with a combined force of his own men and of the southern party the crusade was fighting. The king’s arrival turned a regional war into a battle between a crowned ruler and the crusader captain. Muret was the town where that choice was fought out.",
+      what: "The battle fell at Muret in 1213. Montfort’s crusaders defeated the army Peter had brought. Peter II was killed in the action. A chronology states the death in those words. His life and the battle narrative add a September day that the chronology does not. No common total of soldiers is printed, and none is repeated. The shared report is the town, the year, a crusader victory, and a dead king of Aragon.",
+      consequence: "With Peter dead, Aragon’s armed part in that campaign stopped on the field. Montfort’s crusaders had won a pitched battle against a king, not merely against a local garrison. The southern allies who had marched with Peter shared the defeat. What the pages support together is the end of his intervention and a crusader success at Muret in 1213.",
+    },
+    university: {
+      cause: "The Albigensian Crusade had already drawn French crusaders into the lands of the counts of the south, and Simon de Montfort was the captain of that effort. In 1213 the war ceased to be only a fight with local lords. Peter II of Aragon, a crowned king, brought an army to face him, joining his Aragonese following to the southern cause the crusade opposed. A chronology calls that host Aragonese and Albigensian. The battle narrative names Peter and the count of Toulouse among those who stood against Montfort. The cause the pages share is a king’s decision to fight the crusaders in the field.",
+      what: "Muret, in 1213, is the battle in which those crusaders won and Peter II died. No common figure for either host is secure enough to repeat. The chronology says French crusaders under Simon de Montfort defeated the combined army and that Peter was killed in action. The king’s life says he was thrown down and killed when the battle began, and that his men broke once he was slain. A September date is in those longer pages and not in the chronology. What stands is the year, the town, Montfort’s victory, and the death of the Aragonese king.",
+      consequence: "Peter’s death removed the crowned ally of the southern party from the war. The crusaders were left with the victory at Muret, and the intervention he had led did not continue as a royal campaign. Later settlements of the Albigensian lands, and Montfort’s own death at a siege five years on, are each told in a single life and are not used as the result of this day. The consequence the pages can bear together is a king killed at Muret and a crusader victory that outlived him on that field.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Muret", publisher: "Wikipedia" },
+    { url: "https://en.wikipedia.org/wiki/Simon_de_Montfort,_5th_Earl_of_Leicester", publisher: "Wikipedia" },
+    { url: "https://en.wikipedia.org/wiki/Peter_II_of_Aragon", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const simonDeMontfortElder: EraFigure = {
+  id: "simon_de_montfort_elder",
+  name: "Simon de Montfort the Elder",
+  role: "commander",
+  country: "France",
+  allegiance: "Crusaders",
+  note: "His life calls him Simon de Montfort the Elder, leader of the Albigensian Crusade, and says he defeated Peter II at Muret in 1213 and died at the siege of Toulouse in 1218. The chronology names Simon de Montfort as the leader of the French crusaders at Muret in 1213, when Peter II was killed, and does not give the Toulouse death. He is not the earl killed at Evesham in 1265.",
+  bio: {
+    primary: "Simon de Montfort the Elder led the French crusaders who defeated Peter II of Aragon at Muret in 1213, where the king was killed.",
+    secondary: "He commanded French crusaders in the Albigensian war. In 1213 King Peter II of Aragon brought an army against him, and the two hosts met at Muret. Montfort’s side won, and Peter was killed in the action. A short chronology names him as the crusader leader and records the king’s death. His own life centres the same victory. The man these pages share is the captain who beat and killed Peter at Muret, not the later earl of the English civil war.",
+    university: "This Simon de Montfort is the French noble his own life calls the Elder, so that he is not confused with the earl who died at Evesham in 1265. He led crusaders in the Albigensian campaign. When Peter II of Aragon intervened, Montfort fought him at Muret in 1213 and won, and the king was killed. A year-by-year notice says French crusaders under Simon de Montfort defeated a combined Aragonese and Albigensian army there and that Peter died in action. The life adds that the battle completed a wide defeat of the southern party and that Montfort himself later died at a siege, which that notice does not print. What remains is his command at Muret and the death of the Aragonese king on that field.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Simon_de_Montfort,_5th_Earl_of_Leicester", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const peterIiAragon: EraFigure = {
+  id: "peter_ii_aragon",
+  name: "Peter II of Aragon",
+  role: "ruler",
+  country: "Aragon",
+  allegiance: "Aragon",
+  note: "His life says he was king of Aragon and was killed at Muret on 12 September 1213. The chronology says Peter II of Aragon was killed in action at the Battle of Muret in 1213, and does not print the September day.",
+  bio: {
+    primary: "Peter II, king of Aragon, was killed at Muret in 1213 when Simon de Montfort’s crusaders defeated his army.",
+    secondary: "He wore the crown of Aragon and, in 1213, led an army into the Albigensian war against the French crusaders of Simon de Montfort. The hosts met at Muret. Montfort won, and Peter was killed in the fighting. A short chronology records that death in action. His own life says he was thrown down and slain, and that his men broke when he fell. The life they share is the king who died at Muret.",
+    university: "Peter II is the Aragonese king these pages place at Muret opposite Simon de Montfort. He had brought his army to the side the Albigensian Crusade was fighting, so a crowned ruler stood in a war that had begun against the counts of the south. In 1213 the battle went against him. The chronology says he was killed in action when the crusaders defeated the combined host. His life says the fight began, that he was thrown to the ground and killed, and that panic followed the sight of his death. A September day is in that life and in the battle narrative, not in the chronology, so the year is enough. What remains is the king of Aragon who fell at Muret in 1213.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Peter_II_of_Aragon", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const tagliacozzo1268: EraEvent = {
+  id: "tagliacozzo_1268",
+  date: "1268",
+  precision: "year",
+  title: "Battle of Tagliacozzo",
+  kind: "battle",
+  fronts: ["italy"],
+  countries: ["Anjou", "Hohenstaufen"],
+  figures: ["charles_of_anjou", "conradin"],
+  note: "The day 23 August 1268 is printed by the battle narrative. A life of Charles and the crusades survey date the fight only to 1268. The chronology says Conradin was captured at Tagliacozzo and executed. His own life says the attempt failed and that he was captured and beheaded, and it places the death at Naples on 29 October 1268, so that city and that October day are not stated with the battle. Benevento in 1266 is the earlier victory both the life and the survey name.",
+  levels: {
+    primary: {
+      cause: "Conradin, last of the Hohenstaufen line, tried to take the kingdom of Sicily back from Charles of Anjou.",
+      what: "In 1268 Charles of Anjou defeated Conradin at Tagliacozzo, and Conradin was captured and afterwards executed.",
+      consequence: "That defeat ended the Hohenstaufen bid for Sicily, and Charles remained king in the realm he had taken from Manfred.",
+    },
+    secondary: {
+      cause: "Charles of Anjou already ruled Naples and Sicily, a crown settled when he beat Manfred at Benevento in 1266, the papacy standing behind his expedition. Conradin, duke of Swabia, was the last Hohenstaufen ruler still able to contest that settlement. He set himself to recover the kingdom. The meeting at Tagliacozzo grew from that unfinished claim to a crown Charles already wore.",
+      what: "Fighting came at Tagliacozzo in 1268. Charles’s soldiers overcame Conradin’s host. The duke was taken prisoner, and execution followed the defeat. No strength in thousands is copied, because the pages do not print one common total. What they share is the year, the town, Charles as the victor, and a captive who did not outlive the loss.",
+      consequence: "Once Conradin was dead, the house of Hohenstaufen had no remaining ruler to overturn Benevento. Charles kept Naples and Sicily. His march through Italy is described as beating Manfred first and Conradin second, two years apart. Angevin possession of the southern kingdom stood after Tagliacozzo, the rival line closed by capture and execution.",
+    },
+    university: {
+      cause: "The southern realm had changed hands before this battle. Charles of Anjou, brother of Louis IX and an ally of the papacy, had destroyed Manfred at Benevento in 1266 and taken Naples with Sicily. Conradin held Swabia as its duke and was the last Hohenstaufen ruler with a claim on the crown Manfred had lost. His march was an attempt to reverse that conquest. Charles, already king, met the challenge rather than leave a rival heir free to gather towns against him.",
+      what: "Tagliacozzo, in 1268, is where Charles defeated Conradin. The morning is not agreed: one narrative prints 23 August, while the life of Charles and a wider crusades narrative print the year alone. Prison followed the rout. A year-by-year notice says he was taken at the town and executed. The life written under his own name says the bid to reclaim Sicily failed, that he was captured and beheaded, and that the death came later. The course they allow together is Charles’s victory at that town in 1268, and a prisoner who was afterwards put to death.",
+      consequence: "Hohenstaufen kingship in the south closed with this failure. Manfred’s fall in 1266 had opened the Angevin hold. Conradin’s loss removed the remaining heir of that dynasty from the contest, and Charles continued as king of Naples and Sicily. The second victory confirmed the first. Wars that later shook Sicily are not required to state the result. What remains is an executed rival and a French prince left in possession of the kingdom they had fought over.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Tagliacozzo", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/crusades", publisher: "Encyclopedia.com" },
+    { url: "https://www.britannica.com/biography/Charles-I-king-of-Naples-and-Sicily", publisher: "Britannica" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const conradin: EraFigure = {
+  id: "conradin",
+  name: "Conradin",
+  role: "ruler",
+  country: "Hohenstaufen",
+  allegiance: "Hohenstaufen",
+  note: "One life calls him the last direct heir of the Hohenstaufen house, duke of Swabia, and says he was beheaded after the attempt to reclaim Sicily failed. The chronology calls him duke of Swabia and the last Hohenstaufen ruler, and says he was captured at Tagliacozzo and executed. A life of Charles names him among the last representatives of that dynasty, defeated at Tagliacozzo in 1268. The October day and Naples are in his own life only.",
+  bio: {
+    primary: "Conradin, duke of Swabia and the last Hohenstaufen ruler, was defeated by Charles of Anjou at Tagliacozzo in 1268, then captured and executed.",
+    secondary: "He was duke of Swabia and the last ruler of the Hohenstaufen line who still claimed the kingdom of Sicily. Charles of Anjou had taken that crown by beating Manfred at Benevento in 1266. In 1268 Conradin met Charles at Tagliacozzo and lost. Capture followed, and he was put to death. The life shared here is the heir whose defeat and execution closed that dynasty’s bid for the southern kingdom.",
+    university: "Conradin stands in these pages as duke of Swabia and as the last Hohenstaufen ruler set against Charles of Anjou. Charles already held Naples and Sicily, won when Manfred fell at Benevento in 1266, and he was allied with the papacy. Conradin tried to take the kingdom back. At Tagliacozzo in 1268 Charles defeated him. A chronicle places the capture at that town and says he was executed. His own life says the reclaiming of Sicily failed and that he was captured and beheaded, without using the battle’s August day as the day of death. Titles of Jerusalem and a birth in Bavaria sit in that life alone. What remains is the duke who lost at Tagliacozzo and did not survive the defeat.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Conradin", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+    { url: "https://www.britannica.com/biography/Charles-I-king-of-Naples-and-Sicily", publisher: "Britannica" },
+  ],
+};
+
