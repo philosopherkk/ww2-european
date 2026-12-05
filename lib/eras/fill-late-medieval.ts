@@ -1700,3 +1700,52 @@ export const nicopolis1396Place: EraLine = {
 export const nicopolis1396Links: EraLink[] = [
   { lineId: 'nicopolis_1396_place', eventId: 'nicopolis_1396', at: 0 },
 ];
+
+export const kosovo1389: EraEvent = {
+  id: 'kosovo_1389',
+  date: '1389',
+  precision: 'year',
+  title: "Both armies are destroyed at the Kosovo field",
+  kind: 'battle',
+  fronts: ['balkans'],
+  countries: ['Serbia', 'Ottoman Empire'],
+  figures: [],
+  note: "The date is unsettled. The longer telling names 15 June 1389 and notes that anniversaries are still kept on that day in the Julian calendar, while adding that anniversaries are kept on 15 June in the Julian calendar, which answers to 28 June now. The shorter life gives the sultan’s death as 20 or 28 June, or as 28 August, so the card keeps the year alone. One reading concludes that the day was a draw because both sides withdrew; another says the Ottomans prevailed late in the day and routed the Serbian infantry. The flight of Vuk Brankovic is treated as a practical saving of his men in the narrative of the fighting and as betrayal in a later oral tradition first written down in 1601, which most readers now reject. No first-hand report from anyone present survives.",
+  levels: {
+    primary: {
+      cause: "Sultan Murad I had spent a reign of taking Serbian and Bulgarian towns, and the Serbian prince Lazar now faced an army marching into the lands of his neighbours. The two forces met on the Kosovo field in June 1389.",
+      what: "Lazar led the Serb centre, and Murad led the Ottoman centre behind the Janissaries. The Serbian charge broke the Ottoman left, but the wings gave way, and the sultan was killed by a noble who had pretended to go over to his camp.",
+      consequence: "Both armies were destroyed, and their survivors walked off the field. Lazar’s land lost the men to defend itself, the Serbian lords who were not already subjects became subjects in the following years, and Bayezid stood sole heir to the throne.",
+    },
+    secondary: {
+      cause: "Murad I had ruled the Ottomans since 1360 and had taken Adrianople and Philippopolis, crushed Serbian princes at the Maritsa in 1371, and taken Sofia and Nish. In 1389 he led an army to Kosovo, a crossroads of the Balkans, from which the lands of either Prince Lazar or his neighbour Vuk Brankovic could be attacked.",
+      what: "The Serbian host came up to the field and took position about three miles from Pristina, Lazar in the centre, Brankovic on the right and the Bosnians of Vlatko Vukovic on the left. Murad put Janissaries in the middle with his own cavalry behind them and his sons on the wings. The Serb charge broke the Ottoman left and did heavy damage there, yet the armour slowed the horsemen once the counterattack came, and Bayezid turned the day. A Serbian noble who had feigned desertion was brought before the sultan and killed him with a dagger.",
+      consequence: "Each army was destroyed on the day it met. Serbia was left with too few men to hold its lands while the Ottomans had reserves in the east, and the campaign was renewed within two years. Lazar’s son Stefan Lazarevic grew up a loyal ally of Bayezid; Bayezid had his brother Yakub killed and stood alone as heir. One retelling made Brankovic a betrayer, which later readers largely reject.",
+    },
+    university: {
+      cause: "Kosovo was not a border skirmish but the collision of a mature Ottoman state with the last capable Serbian lord. Murad I had governed from Adrianople shortly after his accession, had forced the Byzantine emperor to become a vassal, had made northern Serbian princes his subjects, and had been checked only at Plocnik and Bileca. Lazar ruled Moravian Serbia as the strongest of the regional lords and gathered at Nish on the South Morava once he learned which way the Ottoman army had moved.",
+      what: "Both armies reached the same crossroads and neither declined the fight. Reports written on either side differ enough that the sequence is unsettled: a wedge-shaped cavalry charge that broke the Ottoman left and wounded Yakub’s wing, a counterattack by light cavalry and infantry in which heavy armour became a liability, and a hold in the centre where Bayezid barely kept his ground against the Bosnians. The sultan’s death is reported as a feigned deserter with a hidden dagger, though another telling has him stabbed while walking over the field, and the moment of the killing is itself disputed.",
+      consequence: "The result was ruin for both sides rather than decision. The Serbian feudal class divided between a northern party that courted the Ottomans and a southern party that looked to Hungary; lords were married into the new sultan’s household, and Lazar’s son Stefan Lazarevic became an ally whose lands eventually exceeded his father’s. Bayezid made himself sole heir by killing his brother. Because an Ottoman sultan died on the field, the battle was remembered as a national story long after its political results had been reversed.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Kosovo", publisher: "Wikipedia" },
+    { url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Murad-I", publisher: "Britannica" },
+  ],
+};
+
+export const kosovo1389Place: EraLine = {
+  id: 'kosovo_1389_place',
+  name: 'Kosovo field',
+  from: '1389',
+  to: '1389',
+  domain: 'land',
+  mover: 'Ottoman Empire',
+  summary: "Kosovo field, a crossroads of the Balkans about five kilometres northwest of Pristina, held by the Serbian nobleman Vuk Brankovic in 1389; the Ottoman army reached it from the south through Kratovo and Gjilan.",
+  waypoints: [{ name: 'Kosovo field', lat: 42.6374516, lng: 21.0931456 }],
+  sources: kosovo1389.sources,
+};
+
+export const kosovo1389Links: EraLink[] = [
+  { lineId: 'kosovo_1389_place', eventId: 'kosovo_1389', at: 0 },
+];
