@@ -2793,3 +2793,70 @@ export const havana1762Place: EraLine = {
 export const havana1762Links: EraLink[] = [
   { lineId: 'havana_1762_place', eventId: 'havana_1762', at: 0 },
 ];
+
+/**
+ * Round 42 (5 Dec 2026), chapter 10 oceans-empires. Two publisher families tie the same ordered pair to 1535.
+ * Wikipedia's Conquest of Tunis (1535) runs the campaign as 'His first goal was to conquer La Goulette' and then
+ * 'Charles entered Tunis on July 21', and the encyclopedia article on Charles V says his 'capture of La Goulette
+ * (Ḥalq al-Wādī) and Tunis (1535)'. Both name La Goulette before Tunis, so the line is a two-point march.
+ * La Goulette is the bare town row from the geocoder (36.8159278, 10.3042378) and Tunis the bare city row
+ * (36.8002068, 10.1857757), about ten kilometres apart. No coordinate was interpolated.
+ *
+ * Refused this round for this chapter: downs_1639 stays unplaced. The Downs is an anchorage at sea, not a
+ * settlement; the geocoder returns only a park and a road called The Downs inland at Canterbury, and the second
+ * family names the battle in a single caption line with no town and no coordinate. quebec_1759, saratoga_1777 and
+ * yorktown_1781 are in lib/eras/americas.ts, owned by no chapter, so they cannot be edited from here.
+ */
+export const tunis1535: EraEvent = {
+  id: 'tunis_1535',
+  date: '1535-07-21',
+  precision: 'day',
+  title: 'Conquest of Tunis',
+  kind: 'siege',
+  fronts: ['mediterranean'],
+  countries: ['Spain', 'Holy Roman Empire', 'Ottoman Empire'],
+  figures: [],
+  note: 'The campaign ran from June to August 1535, and Charles entered Tunis on July 21. Tunis remained under Spanish control until 1569.',
+  mapNote: 'The harbour fortress of La Goulette and the city of Tunis, taken in that order in 1535.',
+  levels: {
+    primary: {
+      cause: 'Barbarossa had made Tunis the base of his fleet, and the emperor Charles V came to take it.',
+      what: 'In 1535 the emperor first took the harbour fortress of La Goulette, then entered Tunis on July 21.',
+      consequence: 'Tunis stayed under Spanish control until 1569, although Barbarossa managed to escape.',
+    },
+    secondary: {
+      cause: 'Hayreddin Barbarossa had turned Tunis into a naval base for future invasions of Italy and Spain. In 1535 the emperor Charles V brought a great fleet to the coast of North Africa, with the admirals Andrea Doria and Bazán the Elder, to take the city from the Ottomans.',
+      what: 'La Goulette was the first goal, where Barbarossa had posted 5,000 soldiers behind strong works and a boom across the harbour which the great São João Baptista was summoned to break. The siege was tightened day after day until the place fell, and the road to Tunis lay open. Charles entered that city on July 21, when the revoltees handed him the keys of the kasbah.',
+      consequence: 'Barbarossa slipped away, and the victory left the Ottoman forces in North Africa limited to the usual actions of the Barbary corsairs. Tunis remained under Spanish control until its Ottoman recapture in 1569, and a garrison held rebuilt La Goulette.',
+    },
+    university: {
+      cause: 'The operation of 1535, called the Jornada de Túnez in Spanish sources, was one of the largest amphibious undertakings of the 16th century. It grew out of the long contest for North Africa: Hayreddin Barbarossa had made Tunis his base, and from it raids toward Italy and Spain were planned. Fights at the Catholic camp were under way from June 17, and the campaign lasted until August.',
+      what: 'The fortress at the harbour was reduced first, its garrison of some 5,000 men holding out through sorties and naval bombardment until the boom fell and the works were carried. The army then moved on Tunis itself, where a rising inside the city opened the way: Charles entered on July 21 and took the keys of the kasbah, after which he had to call a halt to the killing.',
+      consequence: 'The triumph settled nothing for long. The capture of La Goulette and Tunis in 1535 left the strength of Süleyman untouched, and Barbarossa himself was never caught, although the Catholic fleet did capture his fleet. Tunis was kept for Spain until 1569, Muley Hasan was restored to his throne and signed a treatise restoring Tunis’ vassalage to Spain, and engineer Antonio Ferramolino rebuilt the harbour fortress and left a garrison in it.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Conquest_of_Tunis_(1535)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Charles-V-Holy-Roman-Emperor', publisher: 'Britannica' },
+  ],
+};
+
+export const tunis1535March: EraLine = {
+  id: 'tunis_1535_march',
+  name: 'La Goulette to Tunis',
+  from: '1535-06',
+  to: '1535-07',
+  domain: 'land',
+  mover: 'Spain',
+  summary: 'La Goulette, the fortress that held the harbour of Tunis, was carried first; Charles V entered Tunis on July 21, 1535, and ordered the harbour fortress rebuilt with a garrison.',
+  waypoints: [
+    { name: 'La Goulette', lat: 36.8159278, lng: 10.3042378 },
+    { name: 'Tunis', lat: 36.8002068, lng: 10.1857757 },
+  ],
+  sources: tunis1535.sources,
+};
+
+export const tunis1535Links: EraLink[] = [
+  { lineId: 'tunis_1535_march', eventId: 'tunis_1535', at: 0 },
+  { lineId: 'tunis_1535_march', eventId: 'tunis_1535', at: 1 },
+];
