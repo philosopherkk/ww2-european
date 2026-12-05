@@ -1133,6 +1133,7 @@ export const saigon1975: EraEvent = {
   countries: ["North Vietnam", "South Vietnam", "United States"],
   figures: [],
   note: "One account says Saigon falls to the People’s Army of Vietnam and the Viet Cong. Another says the capture by North Vietnam ended the Vietnam War and drove an evacuation. Helicopter totals and presidential decisions in March 1975 are not stated above.",
+  mapNote: "Both accounts name the same towns in this order: Hue, then Da Nang, then Xuan Loc, then Saigon. Highland towns that appear on only one page are left off the line.",
   levels: {
     primary: {
       cause: "North Vietnamese armies had advanced through South Vietnam after earlier offensives broke the southern front.",
@@ -1448,17 +1449,6 @@ const placed = [
     sixDayWar1967.sources
   ),
   placePoint(
-    'saigon_1975_place',
-    'Saigon',
-    'saigon_1975',
-    '1975-04-30',
-    'North Vietnam',
-    'On 30 April 1975 Saigon fell to North Vietnamese and Viet Cong forces.',
-    10.7737261,
-    106.7166008,
-    saigon1975.sources
-  ),
-  placePoint(
     'saigon_1968_place',
     'Saigon',
     'tet_offensive_1968',
@@ -1514,15 +1504,39 @@ const inchonSeoul1950MarchLinks: EraLink[] = [
   { lineId: 'inchon_seoul_1950_march', eventId: 'inchon_1950', at: 0 },
 ];
 
+const hueSaigon1975March: EraLine = {
+  id: 'hue_saigon_1975_march',
+  name: 'Hue to Saigon',
+  from: '1975-03',
+  to: '1975-04-30',
+  domain: 'land',
+  mover: 'North Vietnam',
+  summary:
+    'In March 1975 northern troops took Hue and then Da Nang, and in April they took Xuan Loc before entering Saigon on 30 April.',
+  waypoints: [
+    { name: 'Hue', lat: 16.4639321, lng: 107.5863388 },
+    { name: 'Da Nang', lat: 16.068501, lng: 108.2240242 },
+    { name: 'Xuan Loc', lat: 10.9305924, lng: 107.2479324 },
+    { name: 'Saigon', lat: 10.7737261, lng: 106.7166008 },
+  ],
+  sources: saigon1975.sources,
+};
+
+const hueSaigon1975MarchLinks: EraLink[] = [
+  { lineId: 'hue_saigon_1975_march', eventId: 'saigon_1975', at: 3 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
   inchonSeoul1950March,
+  hueSaigon1975March,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
   ...falklands1982MarchLinks,
   ...inchonSeoul1950MarchLinks,
+  ...hueSaigon1975MarchLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
