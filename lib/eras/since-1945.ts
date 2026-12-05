@@ -1,6 +1,11 @@
 import { SINCE_1945_AMERICAS, SINCE_1945_LINES, SINCE_1945_LINKS } from '@/lib/eras/americas';
 import {
   afghanistan1979,
+  ashrafGhani,
+  chosin1950,
+  kabul2021,
+  osamaBinLaden,
+  september112001,
   babrakKarmal,
   bayOfPigs1961,
   baghdad2003,
@@ -203,13 +208,15 @@ const ukraine2022Link: EraLink = {
 
 const episode: EraEpisode = {
   id: 'since-1945-wars',
-  title: 'Hungary, Czechoslovakia, Iraq, and Ukraine',
+  title: 'Hungary, Czechoslovakia, New York, Iraq, Kabul, and Ukraine',
   monthLabel: 'November 1956 – February 2022',
   events: [
     hungary,
     czechoslovakia,
+    september112001,
     baghdad2003,
     kirkukMosul2003,
+    kabul2021,
     ukraine,
     ...SINCE_1945_AMERICAS.map((event) =>
       event.id === 'falklands_1982'
@@ -228,7 +235,7 @@ const episode: EraEpisode = {
   ],
   lines: [
     ...SINCE_1945_LINES,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'falklands_1982']).lines,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'falklands_1982', 'september_11_2001', 'kabul_2021']).lines,
     budapest1956Place,
     ukraine2022Place,
   ],
@@ -238,6 +245,8 @@ const episode: EraEpisode = {
     janosKadar,
     leonidBrezhnev,
     vladimirPutin,
+    ashrafGhani,
+    osamaBinLaden,
     margaretThatcher,
     leopoldoGaltieri,
     jeremyMoore,
@@ -245,7 +254,7 @@ const episode: EraEpisode = {
   ],
   links: [
     ...SINCE_1945_LINKS,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'falklands_1982']).links,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'falklands_1982', 'september_11_2001', 'kabul_2021']).links,
     budapest1956Link,
     ukraine2022Link,
   ],
@@ -283,10 +292,10 @@ const chinaKoreaKuwait: EraEpisode = {
   id: 'since-1945-china-korea-kuwait',
   title: 'China, Korea, and Kuwait',
   monthLabel: 'October 1949 – August 1990',
-  events: [prc1949, koreanWar1950, kuwait1990],
-  lines: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'kuwait_1990']).lines,
+  events: [prc1949, koreanWar1950, chosin1950, kuwait1990],
+  lines: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'chosin_1950', 'kuwait_1990']).lines,
   figures: [maoZedong, harrySTruman, saddamHussein],
-  links: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'kuwait_1990']).links,
+  links: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'chosin_1950', 'kuwait_1990']).links,
 };
 
 const suezBerlinIndia: EraEpisode = {

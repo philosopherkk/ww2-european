@@ -1409,7 +1409,179 @@ const kirkukMosul2003MarchLinks: EraLink[] = [
   { lineId: 'kirkuk_mosul_2003_march', eventId: 'kirkuk_mosul_2003', at: 1 },
 ];
 
+export const chosin1950: EraEvent = {
+  id: 'chosin_1950',
+  date: '1950-11',
+  precision: 'month',
+  title: 'Marines fight at the Chosin Reservoir',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['United States', 'China', 'North Korea'],
+  figures: [],
+  note: 'One account dates the fight from 27 November to 13 December 1950. The other gives November and December 1950 and does not print those days. The port of Hungnam, and the figures of about 30,000 United Nations troops and about 120,000 Chinese, are in the longer account only. The other account has the marines reach ships at the coast and calls the lake’s proper name Changjin. It also names 15 November for the arrival at Hagaru-ri, and Yudam-ni as the next village west, which the longer account treats as a garrison already surrounded. Those days, that port, those strengths, and that village-to-village order are not used above. No march is drawn.',
+  mapNote: 'Hagaru-ri, the village beside the Chosin Reservoir where the marines kept a camp and an airfield during the winter battle of 1950.',
+  levels: {
+    primary: {
+      cause: 'Chinese forces attacked United Nations troops in North Korea through November and December 1950, around the mountain reservoir called Chosin.',
+      what: 'American marines at the village of Hagaru-ri, beside that reservoir, took the hardest of the blow, and they held a camp and an airfield there.',
+      consequence: 'They broke out of the trap and went down the road towards the sea, where ships were waiting.',
+    },
+    secondary: {
+      cause: 'The Chinese blow was meant to destroy the United Nations force posted in the interior, above all the United States 1st Marine Division of X Corps. Those marines had gone inland in severe winter weather and halted at Hagaru-ri, the village that became their camp on the reservoir road. An airfield was laid out there so the position could be supplied.',
+      what: 'Chinese troops then surrounded the division and tried to wipe it out in the freezing weeks of the battle. The marines cut a path through opposing lines instead of staying hemmed in. Their exit turned into an evacuation by sea once the column reached open water.',
+      consequence: 'The Chinese armies failed to annihilate the division. Survivors reached the coast and were taken off by ship, and X Corps had to abandon the north it had occupied. The country around the reservoir stayed in Chinese hands after the ships sailed.',
+    },
+    university: {
+      cause: 'By late autumn of 1950 the Korean fighting had carried allied columns deep into the north, and a Chinese winter offensive then ran from November into December against the men holding that ground. The formation singled out for destruction was the American marine division attached to X Corps, already among the mountains beside the reservoir. Cold belonged to the campaign itself: the march inland met severe winter weather, and the later fighting was conducted in freezing conditions. On the road that skirted the water, the village of Hagaru-ri contained both a garrison camp and a rough airfield, which made it a depot as well as a place of arms.',
+      what: 'When the attackers closed the approaches, the marines had to turn about and fight downhill. They forced a passage along one narrow and vulnerable track, through high passes and across a bridged chasm, rather than wait to be isolated in the hills. Transport was waiting at the end of that track. What had begun as an inland advance finished as a movement of ships, the encircled division having broken the ring that was supposed to finish it.',
+      consequence: 'The aim of wiping that marine division out was not achieved. X Corps left by sea, and with that evacuation the United Nations gave up the interior it had just been holding. Chinese armies remained on the ground around the reservoir. The winter battle closed with the marines taken off by ship and the reservoir country no longer in United Nations hands before December was out.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-the-Chosin-Reservoir', publisher: 'Britannica' },
+  ],
+};
+
+export const kabul2021: EraEvent = {
+  id: 'kabul_2021',
+  date: '2021-08-15',
+  precision: 'day',
+  title: 'The Taliban take Kabul',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Afghanistan'],
+  figures: ['ashraf_ghani'],
+  note: 'One account calls 15 August 2021 the final action of the war and the overthrow of the Islamic Republic, and it says government officials fled, including the president. The other says Taliban fighters entered Kabul that day, that President Ashraf Ghani fled the country, and that the Afghan government collapsed, and it places the day before an American withdrawal deadline. The deadline, the phrase Islamic Republic, and a claim that the war itself ended are not stated above. A bombing at the airport on 26 August is not used, because the accounts do not give it the same weight.',
+  mapNote: 'Kabul, the Afghan capital Taliban fighters entered on 15 August 2021, the day President Ashraf Ghani fled and the government collapsed.',
+  levels: {
+    primary: {
+      cause: 'A Taliban offensive had been taking towns across Afghanistan before the fighters reached the capital.',
+      what: 'On 15 August 2021 Taliban fighters entered Kabul, and President Ashraf Ghani fled the country.',
+      consequence: 'The Afghan government collapsed the same day, and the Taliban held the capital.',
+    },
+    secondary: {
+      cause: 'Populated places had already been falling to the insurgents before the capital was reached. Their push was a major offensive across Afghanistan, not a sudden raid on one palace. Kabul, the seat of government, was the city still standing at the end of that advance.',
+      what: 'The day of the entry was 15 August 2021. Taliban fighters came into Kabul. President Ashraf Ghani did not stay to meet them: he fled the country. Behind that flight the Afghan government collapsed, and the insurgents held the capital.',
+      consequence: 'Rule from Kabul changed hands on 15 August 2021. The government headed by Ghani fell as the fighters entered, and he left the country. The Taliban possessed the city after that collapse, and the president was already out of Afghanistan.',
+    },
+    university: {
+      cause: 'The loss of the Afghan capital did not begin on the morning of the entry. A major insurgent offensive had already been taking towns in succession, and Kabul was the city from which the government still ruled. By the time fighters reached its streets, the balance inside the country had swung toward the Taliban, and the government’s hold on the capital was the last thing to give way.',
+      what: 'On 15 August 2021 Taliban fighters entered Kabul. President Ashraf Ghani fled abroad, and the government that had sat in the capital collapsed with his departure. The capture of the city was complete the same day. Fighters who had been moving through the country now held the place where the president had governed that morning, and Taliban control of the capital was settled before the day ended.',
+      consequence: 'Ghani left Afghanistan as the Taliban entered Kabul, and the government he had headed collapsed on that same day, 15 August 2021. The insurgents held the capital after he had gone. His presidency in the city ended with the flight. The Taliban’s possession of Kabul, and the president’s absence from the country, are the result the day produced. The city was in Taliban hands by the end of 15 August.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Fall_of_Kabul_(2021)', publisher: 'Wikipedia' },
+    { url: 'https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan', publisher: 'Council on Foreign Relations' },
+  ],
+};
+
+export const september112001: EraEvent = {
+  id: 'september_11_2001',
+  date: '2001-09-11',
+  precision: 'day',
+  title: 'Hijacked aircraft strike the United States',
+  kind: 'battle',
+  fronts: ['americas'],
+  countries: ['United States'],
+  figures: ['osama_bin_laden'],
+  note: 'Death totals are not the same. One account gives some 2,750 killed in New York, 184 at the Pentagon, and 40 in Pennsylvania. The other gives 125 military personnel and civilians killed in the Pentagon along with 59 passengers and crew, and it says hundreds died in the towers, with 44 killed on the aircraft that fell in Pennsylvania. Clocks in the longer popular account, about 8:46 a.m. in New York, 9:37 a.m. at the Pentagon, and 10:03 a.m. in Pennsylvania, are not printed in the other. One account allows the White House as well as the Capitol as the last aircraft’s aim. The Capitol alone is the aim used above. No line is drawn through New York, the Pentagon, and Shanksville: the aircraft struck separately, and they were not an army marching from one town to the next.',
+  mapNote: 'New York, where hijacked airliners struck the World Trade Center on 11 September 2001. Other aircraft hit the Pentagon and a field near Shanksville the same morning.',
+  levels: {
+    primary: {
+      cause: 'On 11 September 2001, nineteen al-Qaeda militants hijacked airliners in the United States.',
+      what: 'Two aircraft struck the World Trade Center in New York, and another struck the Pentagon in Washington.',
+      consequence: 'A fourth crashed in a field near Shanksville, Pennsylvania, after the passengers fought the hijackers.',
+    },
+    secondary: {
+      cause: 'The plot was the work of al-Qaeda, and Osama bin Laden led that organisation. Nineteen militants boarded four aircraft and turned them into weapons against people on the ground. The morning was 11 September 2001, and the targets lay in the eastern United States.',
+      what: 'In New York the hijackers flew airliners into both towers of the World Trade Center. A third aircraft struck the Pentagon, the military headquarters by Washington. The fourth, United Airlines Flight 93, never reached a building in the capital: passengers and crew fought back, and the aircraft crashed in a field near Shanksville, Pennsylvania.',
+      consequence: 'People were killed in New York, at the Pentagon, and near Shanksville. Flight 93 did not reach Washington. The destination it was believed to be making for was the Capitol. The hijackers died aboard the aircraft they had seized, and the morning shook the United States.',
+    },
+    university: {
+      cause: 'Osama bin Laden led al-Qaeda when nineteen men boarded civilian airliners and turned the flights into suicide attacks. The operation was not an army crossing a frontier. It was aimed at the United States on one morning, 11 September 2001. One narrative dwells on beliefs he held about American power, and the other on grievances he cited, including Israel and a military presence in Saudi Arabia. Those motives are each told once. His leadership of the group that carried out the hijackings is the point they have in common.',
+      what: 'Two flights were driven into the World Trade Center in New York City, and a third into the Pentagon. United Airlines Flight 93, delayed before departure and then hijacked, crashed near Shanksville in Pennsylvania after passengers and surviving crew tried to retake the cabin. Calls from the aircraft had told those passengers what had already been done in New York and Washington. The Capitol in Washington was the aim that aircraft did not reach.',
+      consequence: 'Destruction in New York and at the Pentagon, and the crash in the Pennsylvania field, made the morning a national disaster. One narrative calls the strikes the deadliest terrorist attacks on American soil and says they prompted a vast effort against terrorism. The other stays with the hours at the towers and aboard the fourth aircraft. The result they both mark is the attacks themselves, and the failure of the last aircraft to come down on Washington.',
+    },
+  },
+  sources: [
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/September-11-attacks', publisher: 'Britannica' },
+    { url: 'https://www.history.com/this-day-in-history/september-11/attack-on-america', publisher: 'History.com' },
+  ],
+};
+
+export const ashrafGhani: EraFigure = {
+  id: 'ashraf_ghani',
+  name: 'Ashraf Ghani',
+  role: 'president',
+  country: 'Afghanistan',
+  allegiance: 'Afghanistan',
+  note: 'One page says the Islamic Republic was overthrown under his presidency and that officials fled with him. The other says he fled the country and the government collapsed, without that constitutional name. The life keeps the president, the day, the flight, and the collapse.',
+  bio: {
+    primary: 'Ashraf Ghani was president of Afghanistan on 15 August 2021, when he fled as Taliban fighters entered Kabul and his government collapsed.',
+    secondary: 'Ashraf Ghani is the Afghan president named for the fall of Kabul on 15 August 2021. Taliban fighters entered the capital that day. He fled the country, and the government collapsed behind him. One page also says the Islamic Republic was overthrown under his presidency. The other stops at the flight and the collapse. This life keeps the president, the day, the flight, and the fall of his government.',
+    university: 'Ghani’s part, as far as these narratives walk together, is the presidency in Kabul on the day the Taliban entered. On 15 August 2021 fighters took the capital. He fled the country rather than remain, and the Afghan government collapsed. A longer narrative says that flight and that collapse overthrew the Islamic Republic. A shorter one states the flight, the collapse, and the takeover, without a constitutional name for the republic. Earlier offices and the later years are not told twice, so this life stops at the president who left as the capital fell.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Fall_of_Kabul_(2021)', publisher: 'Wikipedia' },
+    { url: 'https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan', publisher: 'Council on Foreign Relations' },
+  ],
+};
+
+export const osamaBinLaden: EraFigure = {
+  id: 'osama_bin_laden',
+  name: 'Osama bin Laden',
+  role: 'leader',
+  country: 'al-Qaeda',
+  allegiance: 'al-Qaeda',
+  note: 'One page calls him the leader of the militant organisation and speaks of beliefs he held about the United States. The other says he led al-Qaeda, which orchestrated the attacks, and lists grievances he cited. His nationality and his death are not told in both, so they are left out.',
+  bio: {
+    primary: 'Osama bin Laden led al-Qaeda, the organisation whose militants hijacked airliners in the United States on 11 September 2001.',
+    secondary: 'Osama bin Laden is the al-Qaeda leader named for the attacks of 11 September 2001. Nineteen militants hijacked airliners and struck the United States. One page calls him the leader of that militant organisation and ties him to the plot. The other says the attacks were orchestrated by al-Qaeda, led by him. His death and his nationality are not in both pages, so they are left out. This life keeps the leader and the morning of the attacks.',
+    university: 'Bin Laden’s role in the record these pages will support is leadership of al-Qaeda at the moment of the hijackings, not a biography of his years before or after. On 11 September 2001 men of that organisation seized airliners and attacked the United States. One narrative calls him the leader of the militant Islamic organisation and says the plot grew from beliefs he held about American power. The other says he led al-Qaeda, which orchestrated the attacks, and lists grievances he cited. Those grievances and those beliefs are each told once. What remains is the man who led the group that carried out the hijackings.',
+  },
+  sources: [
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/September-11-attacks', publisher: 'Britannica' },
+    { url: 'https://www.history.com/this-day-in-history/september-11/attack-on-america', publisher: 'History.com' },
+  ],
+};
+
 const placed = [
+  placePoint(
+    'chosin_1950_place',
+    'Hagaru-ri',
+    'chosin_1950',
+    '1950-11',
+    'China',
+    'In November and December 1950 Chinese forces attacked the 1st Marine Division near the Chosin Reservoir, and the marines fought their way out from Hagaru-ri towards the sea.',
+    40.3952567,
+    127.2605046,
+    chosin1950.sources,
+  ),
+  placePoint(
+    'kabul_2021_place',
+    'Kabul',
+    'kabul_2021',
+    '2021-08-15',
+    'Taliban',
+    'On 15 August 2021 Taliban fighters entered Kabul, President Ashraf Ghani fled, and the Afghan government collapsed.',
+    34.5269503,
+    69.1850584,
+    kabul2021.sources,
+  ),
+  placePoint(
+    'september_11_2001_place',
+    'New York',
+    'september_11_2001',
+    '2001-09-11',
+    'al-Qaeda',
+    'On 11 September 2001 hijacked airliners struck the World Trade Center in New York.',
+    40.7127281,
+    -74.0060152,
+    september112001.sources,
+  ),
+
   placePoint(
     'entebbe_1976_place',
     'Entebbe',
