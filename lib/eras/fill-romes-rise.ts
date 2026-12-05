@@ -585,13 +585,61 @@ export const magnesia190Place: EraLine = {
   sources: magnesia190.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190];
+
+export const numantia133: EraEvent = {
+  id: 'numantia_133',
+  date: '-133',
+  precision: 'year',
+  title: 'Scipio Aemilianus starves out Numantia',
+  kind: 'siege',
+  fronts: ['iberia'],
+  countries: ['Roman Republic', 'Celtiberians'],
+  figures: [],
+  note: 'Wikipedia dates the siege to 134 to 133 BC and records that it lasted either eight or sixteen months, while Britannica has the blockade in 133 and an eight-month siege. The end is described differently: Wikipedia says all defenders were killed by their own hand and the whole city destroyed, Britannica that the survivors capitulated once hunger had finished them. The strengths, the Numantine leader Avarus and the province Hispania Citerior come from Wikipedia; the sequence of earlier Roman attacks with their dates, the capture of Mancinus in 137 BC, the rampart line, the identification with Garray and the surname Numantius come from Britannica. Wikipedia names the besieger Scipio Aemilianus Africanus, hero of the Third Punic War, and Britannica gives him the surname Numantius; both names denote the same Roman commander.',
+  mapNote: 'Celtiberian oppidum on the upper Douro, identified with Garray near Soria, ringed by six miles of Roman ramparts in 133 BC.',
+  levels: {
+    primary: {
+      cause: 'Rome had fought the Celtiberians for decades, and Numantia, a town near modern Soria, was the centre of their resistance. The Numantine War broke out in 143 BC.',
+      what: 'In 133 BC the Roman commander Scipio Aemilianus enclosed the town with continuous ramparts and waited. After an eight-month siege hunger decided the outcome.',
+      consequence: 'Numantia was destroyed and no serious resistance to Rome remained in Celtiberia. The town was rebuilt under Augustus and abandoned in the 4th century AD.',
+    },
+    secondary: {
+      cause: 'The Celtiberian highlands had bloodied Roman armies long before Numantia was blockaded. Repeated attacks are recorded from 195 BC: Cato the Censor, Quintus Fulvius Nobilior in 153, Marcus Claudius Marcellus in 152, Quintus Pompeius in 140, and Popillius Laenas in 139 and 138 BC. In 137 the Numantines defeated and captured the army of Gaius Hostilius Mancinus. A treaty saved that army, and the Senate rejected it on the motion of the man who would take the town.',
+      what: 'The final command was given to Scipio Aemilianus, and the investment was engineering rather than assault. Six miles of continuous ramparts ringed the oppidum, and the place was starved out instead of carried by storm. Roman strength is given as 20,000 legionaries with 40,000 allies and mercenaries and twelve war elephants, facing about 4,000 Numantine militia under a leader named Avarus. The campaign ran from 134 to 133 BC, and the fighting inside ended in hunger.',
+      consequence: 'The fall of Numantia closed the Numantine War, the third of the Celtiberian Wars, and no serious resistance to Rome remained in Celtiberia. The town disappeared as a political place. It was rebuilt under the emperor Augustus, kept little importance, and was abandoned in the 4th century AD, so the oppidum that had stopped consular armies for a generation left only a site behind.',
+    },
+    university: {
+      cause: 'Numantia stood on the upper Douro, a Celtiberian oppidum later identified with Garray near modern Soria, founded on the site of earlier settlements by Iberians who had penetrated the Celtic highlands about 300 BC. Its military value was modest; its record was not. Four generations of Roman commanders had been turned back before its walls, and in 137 BC the Numantines had trapped an entire army under Gaius Hostilius Mancinus and imposed terms the Senate then repudiated by handing the commander back to the town. That repudiation made a final settlement a matter of Roman prestige, which is why the command went to the hero of the Third Punic War and why the town was invested systematically rather than assaulted again.',
+      what: 'The operation is the classical case of starvation as a decisive method. Six miles, about 10 km, of continuous ramparts ringed the oppidum and relief became impossible; after an eight-month siege the place was reduced by hunger. The force committed is given as 20,000 legionaries, 40,000 allies and mercenaries and twelve war elephants against a Numantine militia of some 4,000 whose leader Avarus died in the fighting. The siege is dated to 134 to 133 BC, with a duration recorded as either eight or sixteen months, so the investment may have run on through a winter. Neither a successful assault nor a negotiated surrender is described as the decisive act; the town was starved out and then destroyed.',
+      consequence: 'The destruction ended all serious resistance to Rome in Celtiberia. Numantia was rebuilt under the emperor Augustus, kept little importance, and was abandoned in the 4th century AD, so the town that had beaten Roman armies vanished as a place rather than becoming a provincial city. Scipio Aemilianus, surnamed Numantius after this town, had earlier persuaded the Senate to reject the treaty made with Mancinus, and the siege completed that policy by starvation. After 133 BC the Celtiberian highlands produced no further resistance that Rome thought serious, and the frontier of the province settled down to garrisons rather than field armies.',
+    },
+  },
+  sources: [
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Numantia', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Numantia', publisher: 'Wikipedia' },
+  ],
+};
+
+export const numantia133Place: EraLine = {
+  id: 'numantia_133_place',
+  name: 'Numantia',
+  from: '-133',
+  to: '-133',
+  domain: 'land',
+  mover: 'Rome',
+  summary: 'Celtiberian oppidum on the upper Douro, later identified with Garray near modern Soria. Scipio Aemilianus ringed it with six miles of continuous ramparts in 133 BC, and the place was reduced by hunger rather than taken by assault.',
+  waypoints: [{ name: 'Numantia', lat: 41.8150617, lng: -2.4460875 }],
+  sources: numantia133.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [scipioAfricanus];
 
-export const ROMES_RISE_LINES: EraLine[] = [gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place];
+export const ROMES_RISE_LINES: EraLine[] = [numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
+  { lineId: 'numantia_133_place', eventId: 'numantia_133', at: 0 },
   { lineId: 'magnesia_190_place', eventId: 'magnesia_190', at: 0 },
   { lineId: 'gergovia_52_place', eventId: 'gergovia_52', at: 0 },
   { lineId: 'syracuse_212_place', eventId: 'syracuse_212', at: 0 },
