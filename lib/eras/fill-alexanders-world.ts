@@ -698,7 +698,7 @@ export const asculum279: EraEvent = {
   countries: ['Epirus', 'Rome'],
   figures: [],
   note: 'Both accounts give the same year and the same field, and both name the modern village that stands beside it, so the point sits at Ascoli Satriano; one spells the town Asculum, the other Ausculum. The regional label is not shared: the longer article says in its text that the field lay in Lucanian territory while its own table puts the place in Apulia, and the shorter article simply says Apulia. The losses are split inside the longer account too, one ancient tally giving six thousand dead on the king’s side and another more than fifteen thousand, so no single number is stated as fact. Neither account gives a day or a month for the fight, only the year.',
-  mapNote: 'Asculum in Apulia, the Daunian town beside the modern village of Ascoli Satriano in Foggia province, where Pyrrhus met the Roman consular armies in 279 BCE.',
+  mapNote: 'Both accounts put Heraclea first and Asculum next: the victory of 280 BC, then the costly fight at Ausculum, modern Ascoli Satriano, in 279 BC.',
   levels: {
     primary: {
       cause: 'Pyrrhus of Epirus had come at Tarentum’s request to fight Rome. After beating the Romans at Heraclea he led his army into Apulia in the spring of 279 BCE, looking for a decisive battle.',
@@ -724,13 +724,17 @@ export const asculum279: EraEvent = {
 
 const asculum279Place: EraLine = {
   id: 'asculum_279_place',
-  name: 'Asculum',
-  from: '-279',
+  name: 'Heraclea to Asculum',
+  from: '-280',
   to: '-279',
   domain: 'land',
   mover: 'Epirus',
-  summary: 'In 279 BC Pyrrhus of Epirus defeated the Roman consular armies near Asculum in Apulia, at a cost that made the victory worthless.',
-  waypoints: [{ name: 'Asculum', lat: 41.2061199, lng: 15.5616103 }],
+  summary:
+    'After his victory at Heraclea in 280 BC, Pyrrhus led his army into Apulia and in 279 BC met the Romans at Asculum.',
+  waypoints: [
+    { name: 'Heraclea', lat: 40.2196531, lng: 16.6703351 },
+    { name: 'Asculum', lat: 41.2061199, lng: 15.5616103 },
+  ],
   sources: asculum279.sources,
 };
 
@@ -824,7 +828,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
 
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'beneventum_275_place', eventId: 'beneventum_275', at: 0 },
-  { lineId: 'asculum_279_place', eventId: 'asculum_279', at: 0 },
+  { lineId: 'asculum_279_place', eventId: 'asculum_279', at: 1 },
   { lineId: 'granicus_334_place', eventId: 'granicus_334', at: 0 },
   { lineId: 'issus_333_place', eventId: 'issus_333', at: 1 },
   { lineId: 'hydaspes_326_place', eventId: 'hydaspes_326', at: 1 },
