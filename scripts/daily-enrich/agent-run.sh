@@ -1,6 +1,7 @@
 #!/bin/sh
-# agent-run.sh — Shared mutex lock & time budget with historyfirst ($HOME/.historyfirst-agent.lock).
-# Guarantees at most ONE local-model (strata/unsloth-ud-iq4_xs-v31) agent runs at any time across both projects.
+# agent-run.sh — Mutex lock and time budget.
+# The default lock ($HOME/.historyfirst-agent.lock) is the local GPU slot shared with historyfirst.
+# Cloud era rounds set HF_AGENT_LOCK=$HOME/.worldwarpedia-enrich.lock and do not take that slot.
 #
 #   sh scripts/daily-enrich/agent-run.sh start worldwarpedia [minutes]
 #   sh scripts/daily-enrich/agent-run.sh left worldwarpedia
@@ -48,11 +49,15 @@ case "$1" in
     esac
     [ "$budget" -lt 5 ] && budget=5
     [ "$budget" -gt "$HARD" ] && budget=$HARD
-    cli_n=$(pgrep -f 'opencode-cli run' 2>/dev/null | wc -l | tr -d ' ')
-    case "$cli_n" in ''|*[!0-9]*) cli_n=0 ;; esac
-    if [ "${cli_n}" -gt 1 ]; then
-      echo "BUSY: ${cli_n} opencode-cli run processes already active; skipping to avoid local-model contention."
-      exit 3
+    # The opencode-cli count only protects the shared local-GPU lock.
+    # A cloud round on its own lock must not stop because historyfirst is running.
+    if [ "$LOCK" = "$HOME/.historyfirst-agent.lock" ]; then
+      cli_n=$(pgrep -f 'opencode-cli run' 2>/dev/null | wc -l | tr -d ' ')
+      case "$cli_n" in ''|*[!0-9]*) cli_n=0 ;; esac
+      if [ "${cli_n}" -gt 1 ]; then
+        echo "BUSY: ${cli_n} opencode-cli run processes already active; skipping to avoid local-model contention."
+        exit 3
+      fi
     fi
     WF="${LOCK}.wait.${key}"
     if [ -s "${LOCK}" ]; then
