@@ -839,7 +839,134 @@ export const athens307Place: EraLine = {
   sources: athens307.sources,
 };
 
+
+export const sellasia222: EraEvent = {
+  id: 'sellasia_222',
+  date: '-222',
+  precision: 'year',
+  title: 'Antigonus ends the independence of Sparta at Sellasia',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Macedon', 'Sparta'],
+  figures: ['cleomenes_iii', 'philopoemen'],
+  note: 'The counts belong to writers who were close to the events or well after them: the strength of the invading army is put at 29,200 men by Polybius, the king of Macedon is credited with 20,000 infantry and 1,300 cavalry on the march south, and the survival of 200 out of 6,000 Spartiates is a figure handed down by Plutarch rather than a roll call. The hills the Spartan army held are spelled Evas and Euas in the same telling, and the modern village that carries the name Sellasia stands in Laconia near the pass rather than on the heights themselves. The shorter record names no hills at all, places the fighting north of Sparta in 222 BC, and adds that Cleomenes was dead by 219 BC after an attempted revolt in Alexandria, which agrees with the flight by way of Gythium three years earlier. It also sets the reforms in 227 BC: debts cancelled, land redivided into 4,000 holdings, the Ephorate abolished, the older training restored, a longer pike issued, and the helots and perioikoi left out of the rebuilt society. Only one telling describes the fortified line across the Isthmus of Corinth and the rising at Argos that ended it, so nothing is drawn here but the battlefield itself.',
+  mapNote: 'Sellasia in Laconia, Greece, on the northern approach to Spartan territory, where the Oenous runs between two hills. The marked point is the modern village that keeps the ancient name.',
+  levels: {
+    primary: {
+      cause: 'Cleomenes III of Sparta had beaten the Achaean League in battle after battle, and Aratus of Sicyon called on Antigonus III Doson of Macedon for help.',
+      what: 'The two armies met at Sellasia, on the northern edge of Laconia, in the summer of 222 BC. Antigonus carried the two hills the Spartans held and their army was destroyed.',
+      consequence: 'A foreign commander occupied Sparta for the first time, and Cleomenes sailed from Gythium into exile in Alexandria.',
+    },
+    secondary: {
+      cause: 'Cleomenes opened the war in 229 BC and beat the Achaeans at Mount Lycaeum and at Ladoceia near Megalopolis, and again near Dyme. He took Pellene, Phlius and Argos, and Aratus asked Antigonus for help on one condition: the fortress of Acrocorinth had to be handed over. The Macedonian army was stopped at the Isthmus of Corinth until Argos rose against Sparta, and Cleomenes fell back into Arcadia. When Antigonus sent his Macedonians home for the winter, Cleomenes sold helots their freedom for money and took Megalopolis by night and razed it.',
+      what: 'Cleomenes blocked every pass into Laconia except one and waited at Sellasia with about 20,650 men. Antigonus brought up an army that Polybius puts at 29,200: Macedonian phalangists, Illyrians under Demetrius of Pharos, Galatians, Agrianians, and contingents of Achaeans, Arcadians, Boeotians, Acarnanians and Epirotes. The Spartans held the hills of Olympus and Euas with the Oenous River between them and cavalry and mercenaries on the flat ground. The attack on Euas nearly collapsed until the Arcadian cavalryman Philopoemen charged against orders, the Illyrians cleared the hill and Eucleidas was killed there.',
+      consequence: 'Almost the whole Spartan army died; Plutarch says 200 out of 6,000 Spartiates came back. Cleomenes left the field with a handful of companions, took ship at Gythium for Alexandria, and died there after a failed revolt. Antigonus entered Sparta as the first non-Spartan to do so, and Macedon and the Achaean League settled the Peloponnese between them.',
+    },
+    university: {
+      cause: 'The quarrel starts as an Arcadian one. Cleomenes seized Arcadian cities, the Achaeans under Aratus of Sicyon failed to take them back, and the money Ptolemy III of Egypt had paid to the League was switched to Sparta. Antigonus was paid for his intervention with Acrocorinth and revived the league of Philip II under a new name. The war was also a contest of reforms: debts cancelled, land redivided into 4,000 holdings, the ephors abolished with four of five put to death, the older training of youth restored, a longer pike issued, and helots and perioikoi left outside the rebuilt citizen body. The shorter record calls the parallel attempt of Agis IV, dead in 241 BC, the earlier model.',
+      what: 'Sellasia lies where the passes out of Laconia narrow, and the Oenous runs between the hills of Olympus and Euas; the Spartan army waited behind barricades and trenches at the one open way. Antigonus attacked both heights at once. On Euas the allied wing was turned in flank and pressed from front and rear until Philopoemen of Megalopolis, disregarding orders, charged with the men who would follow and saved the light infantry from annihilation; Eucleidas, leading the perioeci there, was killed. On Olympus the two phalanxes closed for longer and gave way only when reinforcements from Euas took the Spartans in the flank. The losses are reported as a moral: 200 survivors out of 6,000 Spartiates.',
+      consequence: 'A king of Macedon garrisoned Sparta, which had kept its own government for centuries, and Cleomenes, sheltered by Ptolemy Euergetes, was imprisoned by his successor Ptolemy Philopator, escaped, failed to raise a revolt in Alexandria and took his own life. Macedon kept Acrocorinth and its influence in the Peloponnese was restored, and Antigonus was succeeded by his stepson Philip V. The Arcadian who charged at Sellasia spent the following decades making the Achaean League a military power, and he ended Sparta as a separate state.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Antigonus-III-Doson', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Antigonus-III-Doson', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Antigonus-III-Doson', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Antigonus-III-Doson', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Antigonus-III-Doson', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const cleomenesIii: EraFigure = {
+  id: 'cleomenes_iii',
+  name: 'Cleomenes III',
+  role: 'King of Sparta',
+  country: 'Sparta',
+  allegiance: 'Sparta',
+  note: 'The two tellings agree on the defeat and differ on the man. The shorter one gives a reign of 235 to 222 BC, a death in 219 BC, an Agiad descent and a father in King Leonidas II, and treats the reform programme as its subject: debts cancelled, 4,000 new citizen holdings, the Ephorate abolished with four of five ephors executed, the powers of the council probably curtailed, a board of six elders probably introduced, and a longer pike issued to the army, with helots and perioikoi left out of the design. The longer one is a campaign narrative, names the hills and the river, and ends with exile in Alexandria and a death three years after the battle, which lands on the same year. Where the shorter one summarises the early victories as Mount Lycaeum and Ladoceia near Megalopolis, the longer one also counts Dyme as the victory that forced the League to ask for peace.',
+  bio: {
+    primary: 'Cleomenes III was a king of Sparta who rebuilt its army and its society and then fought the Achaean League. He won battle after battle, was defeated at Sellasia in 222 BC by Antigonus Doson of Macedon, and spent his last years in Egypt.',
+    secondary: 'Cleomenes III, of the Agiad house and son of King Leonidas II, held the Spartan throne from 235 to 222 BC. His war with the Achaean League under Aratus of Sicyon began in 229 BC. In 227 he beat the Achaeans at Mount Lycaeum and at Ladoceia near Megalopolis, and the next year he took Mantineia and crushed them again near Dyme; after he took Pellene, Phlius and Argos, Aratus called in Antigonus Doson of Macedon. The reforms of 227 cancelled debts, redivided the land into 4,000 holdings, abolished the Ephorate and restored the older training of youth, with the army drilled in a longer pike.',
+    university: 'Cleomenes III is the last Spartan king to try to rebuild the citizen body, and the shorter record measures him against Agis IV, who died in 241 BC. Four of the five ephors were put to death, the powers of the council were probably curtailed, a board of six elders called patronomoi was probably introduced, and the design aimed at a society of aristocrats while leaving helots and perioeci out of it. Antigonus failed to pierce his lines near Corinth in 224 BC, but the rising at Argos put Sparta on the defensive, and the defeat at Sellasia in 222 BC ended Spartan independence. Cleomenes fled to Ptolemy Euergetes in Egypt, was imprisoned by Ptolemy Philopator, escaped, failed to raise a revolt in Alexandria and took his own life, in the shorter record in 219 BC.',
+  },
+  sources: [
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cleomenes-III', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sellasia', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Antigonus-III-Doson', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const philopoemen: EraFigure = {
+  id: 'philopoemen',
+  name: 'Philopoemen',
+  role: 'General of the Achaean League',
+  country: 'Achaea',
+  allegiance: 'Achaean League',
+  note: 'The two tellings disagree about his beginning and his end, and about who taught him: one gives a birth at Megalopolis in 253 BC and a death in 183 BC, the other about 252 BC and 182 BC; the philosophers who trained him are named Ecdemus and Demophanes in one and Ecdelus and Demophanes in the other. Only the longer telling puts him at Sellasia at all, with his horse shot down under him, a javelin wound, and a fight continued behind the enemy lines; the shorter one opens his career with the cavalry command of 210 or 209 BC and says nothing about the battle. The years in Crete are counted as about ten on both sides. The end is told twice in the same shape: Messene rebelled, he was taken after his horse threw him, and he was given poison, after which Polybius carried the urn at his funeral and wrote his life, and Pausanias said Greece ceased to bear good men after him.',
+  bio: {
+    primary: 'Philopoemen was a general from Megalopolis who served the Achaean League as commander eight times. He fought at Sellasia, where his charge saved the day, and he turned the League into a military power in Greece.',
+    secondary: 'Philopoemen was educated by Academic philosophers at Megalopolis and spent about ten years as a mercenary in Crete before returning to Achaea. Elected federal cavalry commander for 210 or 209 BC, he reorganised the horse and beat the Aetolians on the Elean frontier. As general for 208 or 207 BC he introduced heavier Macedonian armour and phalanx tactics and crushed the Spartans under Machanidas at Mantineia in 207 BC. He held the command again in 206 and 201 BC, expelled Nabis of Sparta from Messene and routed him at Tegea, and in a fourth generalship nearly destroyed the army of Nabis near Gythium.',
+    university: 'Philopoemen of Megalopolis is the figure around whom the last act of Greek independence is told, and the record of him depends on Polybius, who carried the urn at his funeral and wrote his life, on Plutarch, and on Pausanias, who said that Greece ceased to bear good men after him. At Sellasia he led a cavalry force including men from Megalopolis, and when the Illyrian infantry with him was surrounded he launched his own attack; his horse fell, a javelin wounded him, and he went on fighting behind the enemy lines. The Roman general Flamininus prevented his taking Sparta, but after Nabis was assassinated in 192 BC he incorporated Sparta into the League, abolished its law and its education and pulled down the wall Nabis had built. Dinocrates having encouraged Messene to revolt against the League, he was captured when his horse threw him and was invited to drink poison, an honourable death in the eyes of his time.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Philopoemen', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Philopoemen', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const sellasia222Place: EraLine = {
+  id: 'sellasia_222_place',
+  name: 'Sellasia',
+  from: '-222',
+  to: '-222',
+  domain: 'land',
+  mover: 'Macedon',
+  summary: 'Cleomenes III blocked every pass into Laconia except one and waited at Sellasia on the northern frontier of Spartan territory, where the Oenus runs between the hills of Olympus and Euas; the army that broke his line came down from the north in the summer of 222 BC and Sparta was occupied afterwards.',
+  waypoints: [{ name: 'Sellasia', lat: 37.1672318, lng: 22.4158544 }],
+  sources: sellasia222.sources,
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
+  sellasia222,
   athens307,
   granicus334,
   issus333,
@@ -858,9 +985,10 @@ export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   beneventum275,
 ];
 
-export const ALEXANDERS_WORLD_FIGURES: EraFigure[] = [porus, ptolemyIv, antiochusIii];
+export const ALEXANDERS_WORLD_FIGURES: EraFigure[] = [porus, ptolemyIv, antiochusIii, cleomenesIii, philopoemen];
 
 export const ALEXANDERS_WORLD_LINES: EraLine[] = [
+  sellasia222Place,
   athens307Place,
   asculum279Place,
   beneventum275Place,
@@ -881,6 +1009,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
 ];
 
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
+  { lineId: 'sellasia_222_place', eventId: 'sellasia_222', at: 0 },
   { lineId: 'athens_307_place', eventId: 'athens_307', at: 0 },
   { lineId: 'beneventum_275_place', eventId: 'beneventum_275', at: 0 },
   { lineId: 'asculum_279_place', eventId: 'asculum_279', at: 0 },
