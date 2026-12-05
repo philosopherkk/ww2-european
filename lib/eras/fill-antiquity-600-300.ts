@@ -490,6 +490,84 @@ export const miltiades: EraFigure = {
   sources: marathon490.sources,
 };
 
+export const pelusium525: EraEvent = {
+  id: 'pelusium_525',
+  date: '-525',
+  precision: 'year',
+  title: 'Cambyses wins at Pelusium and takes Egypt',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Persia', 'Egypt'],
+  figures: ['cambyses_ii'],
+  note:
+    'The longer record dates little in this passage precisely and leans on Greek writers: it puts the fighting at Pelusium in 525 BC, gives the flight to Memphis, the capture of the pharaoh after Memphis fell, and his suicide after a failed revolt, with the losses taken from Ctesias, fifty thousand against seven thousand. The shorter record prints 525 BC as the year of the conquest, places the battle in the Nile Delta, adds the capture of Heliopolis and Memphis, and credits the plan to Cyrus. It also sets aside the cruelty story: Herodotus attributed many atrocities in Egypt to madness, while contemporary Egyptian sources suggest those accusations must largely be discounted, and early rule was conciliatory. Sacred animals in the front line come from a later writer and are handed down as an allegation. Only one writer names the desert road from Gaza, so the place shown is the battlefield town itself.',
+  mapNote:
+    'Pelusium, the eastern approach to the Nile Delta in Egypt, reached along the desert road from Gaza. The marked point sits on the archaeological site of the ancient town, at the edge of the modern shore line.',
+  levels: {
+    primary: {
+      cause:
+        'Cambyses II of Persia wanted Egypt, and an Arabian king who hated the pharaoh Amasis opened the desert road to its eastern town.',
+      what:
+        'The fighting that decided Egypt fell at Pelusium in 525 BC. The Persians broke the Egyptian force there, and the survivors fled in disorder toward Memphis.',
+      consequence:
+        'Egyptian resistance collapsed. Cambyses took the Delta and the Nile, and Egypt passed under a Persian master.',
+    },
+    secondary: {
+      cause:
+        'Behind the war the longer record places a tricked marriage, an insulted Persian king, and a Greek commander named Phanes of Halicarnassus, who had served the pharaoh and escaped to Persia to advise the invasion. The shorter record credits the planning to Cyrus and names three helpers: Polycrates of Samos, Phanes, and Arabs, who provided water for the crossing of the Sinai Desert. Cambyses also asked the King of Arabia for safe passage along the desert road from Gaza to Pelusium, and the Arabian king granted it and supplied troops.',
+      what:
+        'The struggle that settled Egypt came at Pelusium in 525 BC. Ctesias gives fifty thousand Egyptians fallen against seven thousand on the Persian side. After a short fight the troops of Psamtik fled, the retreat turned into a rout, and the men who escaped took shelter in Memphis, where they were besieged in their stronghold. Pelusium probably surrendered itself immediately after the battle. Cambyses then held Heliopolis and Memphis, and resistance collapsed.',
+      consequence:
+        'The pharaoh was captured after the fall of Memphis and allowed to live under Persian watch; he later committed suicide after attempting a revolt. Cambyses kept Egypt and planned expeditions against Ethiopia, the Oasis of Amon, and Carthage. He reached the northern part of Ethiopia before running short of supplies, and a detachment sent out from Thebes captured al-Kharijah Oasis but perished in a sandstorm.',
+    },
+    university: {
+      cause:
+        'The motive story is handed down, not given. Herodotus builds the quarrel out of a physician demanded from Amasis, a substituted bride, and an oath of revenge; Polybius records that only Gaza resisted on the frontier; and Phanes of Halicarnassus, once a councillor of Amasis, was pursued to Lydia and escaped through Lycia to counsel the invader. The shorter record strips the romance: the conquest of Egypt was planned by Cyrus, executed in 525 BC, and made possible by Polycrates of Samos, by Phanes, and by Arab water for the crossing of the Sinai Desert.',
+      what:
+        'Pelusium stood on the eastern approach to the Nile Delta, and the army reached it along the desert road with Arabian guides. Ctesias reports fifty thousand Egyptian dead and seven thousand Persian, a ratio no other record carries. Herodotus, walking the ground later, found the fields strewn with bones and judged Egyptian skulls harder than Persian ones, which he ascribed to Egyptian head shaving and Persian coverings. Polyaenus adds that cats, among other sacred Egyptian animals, were set against the Egyptian army. Psamtik lost, fled, and was besieged at Memphis.',
+      consequence:
+        'Egypt passed to a Persian master, and the victory carried Cambyses further south than any Persian king had marched: the northern part of Ethiopia annexed, a detachment at al-Kharijah Oasis, a plan against Carthage never attempted. Conquest did not settle his house. Before going to Egypt he had killed his brother Bardiya, whom Herodotus called Smerdis; Gaumata the Magian seized the Achaemenid throne in March 522, and Cambyses died in Syria in the summer of that year, by his own hand or by accident.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Pelusium', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cambyses-II', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const pelusium525Place: EraLine = {
+  id: 'pelusium_525_place',
+  name: 'Pelusium',
+  from: '-525',
+  to: '-525',
+  domain: 'land',
+  mover: 'Persia',
+  summary:
+    'In 525 BC the Persian army under Cambyses II crossed the desert road from Gaza and broke the Egyptian force at Pelusium, the eastern approach to the Nile Delta; the survivors fled to Memphis, which fell soon after.',
+  waypoints: [{ name: 'Pelusium', lat: 31.0427961, lng: 32.540289 }],
+  sources: pelusium525.sources,
+};
+
+export const cambysesII: EraFigure = {
+  id: 'cambyses_ii',
+  name: 'Cambyses II',
+  role: 'King of Persia',
+  country: 'Persia',
+  allegiance: 'Achaemenid Persia',
+  note:
+    'The two records agree on the conquest and part on the man. The shorter one gives reign dates of 529 to 522 BC, the regency at Babylon in 530, the New Year ritual of 538, and a death in Syria in 522, by his own hand or by accident; it calls the planning Cyrus and the achievement Cambyses. The longer one builds the quarrel from a physician, a substituted bride, and an oath, and charges him with atrocities attributed to madness, which contemporary Egyptian sources suggest must largely be discounted. Sacred animals in the front line are carried by a later writer and are reported as an allegation. Arab water and Greek helpers belong to the shorter record; the substituted bride and the oath belong to the longer one.',
+  bio: {
+    primary:
+      'Cambyses II was the Persian king who conquered Egypt in 525 BC. Eldest son of Cyrus the Great, he won the battle of Pelusium, then took Heliopolis and Memphis.',
+    secondary:
+      'Cambyses II held the Persian throne from 529 to 522 BC and began with Babylon: in 538 he performed the ritual duties of a Babylonian king at the New Year festival, and in 530 he was appointed regent there. The conquest of Egypt, planned by Cyrus, was his own achievement, helped by Polycrates of Samos, by Phanes, a Greek general in the Egyptian army, and by Arabs who provided water for the crossing of the Sinai Desert. He died in Syria in 522, on the way home, when reports of a revolt reached him.',
+    university:
+      'Cambyses II, eldest son of Cyrus II the Great by Cassandane, ran Babylonian affairs before the Egyptian war, and the shorter record keeps the New Year ritual of 538 and the regency of 530 as its anchors. The longer record personalises the quarrel: a physician demanded from Amasis, a bride substituted, an oath to avenge the insult, and Phanes of Halicarnassus counselling the march after an escape through Lycia. The shorter one lists helpers and water instead, and dates the battle of Pelusium to 525 BC, followed by Heliopolis and Memphis. Herodotus charged him with atrocities in Egypt and attributed them to madness, yet contemporary Egyptian sources suggest those accusations must largely be discounted, and at the beginning of his rule he pursued a conciliatory policy. He died in Syria in the summer of 522, by his own hand or by accident.',
+  },
+  sources: pelusium525.sources,
+};
+
+
 export const xerxesI: EraFigure = {
   id: 'xerxes_i',
   name: 'Xerxes',
@@ -1005,6 +1083,7 @@ const olynthus348Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
+  pelusium525,
   plataea429,
   mycale479,
   leuctra371,
@@ -1038,6 +1117,7 @@ const chaeronea338Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
+  cambysesII,
   philipIiMacedon,
   cyrusIi,
   nabonidus,
@@ -1121,6 +1201,7 @@ const nemea394Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
+  pelusium525Place,
   plataea429Place,
   olynthus348Place,
   thebes335Place,
@@ -1146,6 +1227,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'plataea_429_place', eventId: 'plataea_429', at: 0 },
   { lineId: 'olynthus_348_place', eventId: 'olynthus_348', at: 0 },
   { lineId: 'thebes_335_place', eventId: 'thebes_335', at: 0 },
+  { lineId: 'pelusium_525_place', eventId: 'pelusium_525', at: 0 },
   { lineId: 'mycale_479_place', eventId: 'mycale_479', at: 0 },
   { lineId: 'nemea_394_place', eventId: 'nemea_394', at: 0 },
   { lineId: 'leuctra_371_place', eventId: 'leuctra_371', at: 0 },
