@@ -987,6 +987,231 @@ export const anittaHattusaPlace: EraLine = {
   sources: anittaHattusa.sources,
 };
 
+export const hattusiliHattusa: EraEvent = {
+  id: 'hattusili_hattusa_1650',
+  date: '-1650',
+  precision: 'year',
+  title: 'Hattusili I makes Hattusa the Hittite capital',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Hittites'],
+  figures: ['hattusili_i'],
+  note: 'One account dates the reign to about 1650–1620 BCE on the middle chronology and also prints about 1640–1610 BCE on the low middle chronology. The other prints about 1650 to about 1620 BCE and does not offer the lower pair. He is called the son of Labarnas I in the shorter account, while the longer one says he used the Labarna title and will not decide whether he is Labarna II or the same man as Labarna I. The city he left is Kussara in the shorter account and Nesa, also Kanesh near Kültepe, in the longer one, which also places Hattusa near Boğazkale. Those starting cities are not the same, so no road is drawn. The shorter account has him invade northern Syria and attack Yamhad, disown three sons, and address the pankus. The longer account has him subdue Alalakh and other Syrian cities allied to Yamhad in his second year. Both name his grandson Mursili I, also spelled Mursilis, as the successor he designated.',
+  mapNote: 'Hattusa is the capital he adopted when he left the name Labarnas and called himself Hattusili. The city he departed is not the same in the two accounts, so the mark sits on Hattusa alone.',
+  levels: {
+    primary: {
+      cause: 'An early Hittite king, still called Labarnas, shifted the seat of the kingdom to Hattusa and took the name Hattusili.',
+      what: 'The change belongs to a reign dated about 1650 to 1620 BCE. He transferred the capital to Hattusa and assumed that throne name to mark it.',
+      consequence: 'Hattusa stood as the Hittite capital under the name he had taken, and his grandson Mursili I was designated to follow him as king.',
+    },
+    secondary: {
+      cause: 'While the Hittite realm in Anatolia was still young, its ruler was known by the older royal style Labarnas and stood in the generation after Labarnas I. The two records do not describe that kinship with the same words, so the kinship is left aside. They do agree on a decision near the opening of the Old Kingdom: he would set that style aside, fix the capital at Hattusa, and reign as Hattusili. Both date those years to about 1650 to 1620 BCE.',
+      what: 'The deed is the transfer itself. He moved the seat of power to Hattusa and took the throne name Hattusili so that the city and the king would share one title. He named his grandson Mursili I to follow him on the throne. Campaigning in Syria, toward the kingdom of Yamhad or toward cities tied to it, is told more fully on one side than the other and is not part of the move.',
+      consequence: 'From this reign onward the Hittite court had its centre at Hattusa, and the royal name he assumed remained the one by which the king is known. His grandson Mursili I was chosen to succeed him. Whatever he later did as king belongs to his own reign, not to this transfer. What this reign leaves in common is the capital at Hattusa and Mursili I named as the next king.',
+    },
+    university: {
+      cause: 'Hittite kingship in the seventeenth century BCE still carried the ancestral style Labarna, a title this ruler used before he remade the state around a new seat. He follows Labarnas I in both sequences of the Old Kingdom, yet one calls him that king’s son and the other will not fix the relationship, so no kinship is asserted. The decision they both record is institutional rather than genealogical: the capital would stand at Hattusa, and the king would drop the older style for the name Hattusili. The years they share for the reign run from about 1650 to about 1620 BCE.',
+      what: 'Relocation and renaming are presented as a single act. He transferred the capital to Hattusa and assumed the throne name that advertised the city. He settled the succession by naming his grandson Mursili I, the heir both records designate. Northern Syria enters the same reign, whether as an attack on Yamhad or as the reduction of towns allied to it, but those operations are not described in one shared order of cities and are not treated as part of the transfer. Annals of the reign survive only in a later copy and are not required for the capital claim.',
+      consequence: 'The political centre of the Old Kingdom is thereafter Hattusa, and the king’s new name is the one later lists preserve. Succession was settled on his grandson Mursili I, the heir both accounts name. What that grandson did once he was king belongs to a later reign. A lower chronological scheme, printed beside the dates used here, is noted rather than adopted. The durable result is a capital fixed at Hattusa and a designated grandson on the path to the throne.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Hattusili_I',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Hattusilis-I',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+export const hattusiliI: EraFigure = {
+  id: 'hattusili_i',
+  name: 'Hattusili I',
+  role: 'King of the Hittites',
+  country: 'Hittites',
+  allegiance: 'Hittites',
+  note: 'One account dates the reign to about 1650–1620 BCE on the middle chronology and also prints about 1640–1610 BCE on the low middle chronology. The other prints about 1650 to about 1620 BCE and does not offer the lower pair. He is called the son of Labarnas I in the shorter account, while the longer one says he used the Labarna title and will not decide whether he is Labarna II or the same man as Labarna I. The city he left is Kussara in the shorter account and Nesa, also Kanesh near Kültepe, in the longer one, which also places Hattusa near Boğazkale. Those starting cities are not the same, so no road is drawn. The shorter account has him invade northern Syria and attack Yamhad, disown three sons, and address the pankus. The longer account has him subdue Alalakh and other Syrian cities allied to Yamhad in his second year. Both name his grandson Mursili I, also spelled Mursilis, as the successor he designated.',
+  bio: {
+    primary: 'Hattusili I was an early Hittite king. First called Labarnas, he made Hattusa his capital in a reign of about 1650 to 1620 BCE, and named his grandson Mursili I to succeed him.',
+    secondary: 'Hattusili I ruled the Hittites in the Old Kingdom and had first borne the royal style Labarnas. He transferred the capital to Hattusa and took the name Hattusili to mark that move, in a reign both accounts place at about 1650 to 1620 BCE. He designated his grandson Mursili I as the king who would follow him. The city he is said to have left, and the exact kinship with Labarnas I, are not told the same way and stay out of this life.',
+    university: 'Hattusili I is the Old Kingdom ruler who converted an ancestral royal style into a city-name. He began as Labarnas, transferred the capital to Hattusa, and assumed the throne name that announced the new seat, within the years about 1650 to 1620 BCE that both accounts print. He named his grandson Mursili I as successor. One page calls him the son of Labarnas I and has him depart from Kussara. The other leaves the kinship open and has him depart from Nesa. Those disagreements are not resolved here. The life is the king who fixed the capital at Hattusa and chose Mursili I to follow him.',
+  },
+  sources: hattusiliHattusa.sources,
+};
+
+const hattusiliHattusaPlace: EraLine = {
+  id: 'hattusili_hattusa_place',
+  name: 'Hattusa',
+  from: '-1650',
+  to: '-1650',
+  domain: 'land',
+  mover: 'Hittites',
+  summary: 'Hattusili I, first called Labarnas, made Hattusa his capital in a reign of about 1650 to 1620 BCE and named his grandson Mursili I to succeed him.',
+  waypoints: [{ name: 'Hattusa', lat: 40.0215368, lng: 34.6092255 }],
+  sources: hattusiliHattusa.sources,
+};
+
+export const akhenatenAmarna: EraEvent = {
+  id: 'akhenaten_amarna',
+  date: '-1353',
+  precision: 'year',
+  title: 'Akhenaten founds Akhetaten and leaves Thebes',
+  kind: 'succession',
+  fronts: ['africa'],
+  countries: ['Egypt'],
+  figures: ['akhenaten'],
+  note: 'Both accounts print a reign of 1353 to 1336 BCE. The longer one also prints 1351 to 1334 BCE as an alternate scheme, so that pair is not used. The longer account says he changed his name to Akhenaten in the fifth year. The shorter one says the reign as Amenhotep IV lasted five years and that in the fifth year he underwent a religious transformation toward the Aten, and it separately says he changed his name to Akhenaten when he moved his seat. Neither page prints one shared calendar year for the day the capital moved, so 1353 to 1336 BCE is the reign, not a foundation date. The shorter account alone calls the new cult the first monotheistic state religion and names a lesser wife Kiya as the mother of Tutankhamun. Thebes is named by both as the capital he left, but it is not given a second point: the settlement returned for that name is New Thebes, a different town, and the ancient necropolis is not a town row.',
+  mapNote: 'Amarna, also called Tell el-Amarna, is the city he founded as Akhetaten and made the capital in place of Thebes. The older seat is not marked, because the town now called New Thebes is not that city.',
+  levels: {
+    primary: {
+      cause: 'Akhenaten, king of Egypt in the reign dated 1353 to 1336 BCE, turned away from the old capital at Thebes.',
+      what: 'He founded a new city, Akhetaten, later called Amarna and also Tell el-Amarna, and moved the royal capital there from Thebes.',
+      consequence: 'Egypt was ruled from Akhetaten for the rest of that reign, and he ruled under the name Akhenaten rather than Amenhotep.',
+    },
+    secondary: {
+      cause: 'Amenhotep IV came to the throne of Egypt in the eighteenth dynasty, in the reign dated 1353 to 1336 BCE. For a time he kept the customs of his father and the cult centred on Amun at Thebes, the long-standing royal seat. Then he broke with that pattern. He shifted his devotion toward the sun disk, the Aten, and he prepared a city that would belong to that worship rather than to the temples of Thebes.',
+      what: 'The new foundation was Akhetaten. He moved the capital of Egypt from the traditional site at Thebes to the city he had founded, and that city came to be known as Amarna, also written Tell el-Amarna. He also changed his name to Akhenaten. The court, the palace, and the business of kingship moved with the name. Boundary stones later marked the ground he had chosen, but the shared claim is the move itself, not the survey of the cliffs.',
+      consequence: 'For the years that remained to him, kingship was exercised from Akhetaten rather than from Thebes. The period took its name from Amarna, the later name of the city. After his death the court did not stay, and later rulers restored the older cult, but those reversals belong to the next reigns. What this reign leaves is a capital founded by the king and a royal name taken for the Aten.',
+    },
+    university: {
+      cause: 'The eighteenth-dynasty succession brought Amenhotep IV to a throne whose ceremonial home was Thebes and whose great cult was Amun. The reign dated 1353 to 1336 BCE is the span both accounts print, and within it he ceased to govern as a conventional successor. Devotion moved from Amun to the Aten, the disk of the sun, and the political expression of that change was not a reform written over the old temples alone. He required a seat that was his own foundation, away from the priesthood and the palace routine of Thebes.',
+      what: 'Akhetaten was laid out as that seat. He transferred the royal capital from Thebes to the city he founded, and the place passed into later use under the names Amarna and Tell el-Amarna. The same transformation included a change of the king’s name to Akhenaten, advertising the new god in the royal style. One narrative ties a dramatic religious turn to an early year of the reign and then describes the long notoriety that followed. The other places the renaming early as well, without assigning the foundation to one shared numeral. The action common to both is the founding of Akhetaten and the removal of the capital from Thebes.',
+      consequence: 'Kingship in this reign was thereafter identified with Akhetaten and with the name Akhenaten, and the episode is remembered as the Amarna period because of that city. The experiment did not survive him in the form he gave it: a son restored the older divine order and the court eventually left the new foundation. Those sequels are recorded, yet they are not the act itself. The result that both accounts fix is a capital created by the king, removed from Thebes, and known afterwards as Amarna.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Akhenaten',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Akhenaten/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
+export const akhenaten: EraFigure = {
+  id: 'akhenaten',
+  name: 'Akhenaten',
+  role: 'King of Egypt',
+  country: 'Egypt',
+  allegiance: 'Egypt',
+  note: 'Both accounts print a reign of 1353 to 1336 BCE. The longer one also prints 1351 to 1334 BCE as an alternate scheme, so that pair is not used. The longer account says he changed his name to Akhenaten in the fifth year. The shorter one says the reign as Amenhotep IV lasted five years and that in the fifth year he underwent a religious transformation toward the Aten, and it separately says he changed his name to Akhenaten when he moved his seat. Neither page prints one shared calendar year for the day the capital moved, so 1353 to 1336 BCE is the reign, not a foundation date. The shorter account alone calls the new cult the first monotheistic state religion and names a lesser wife Kiya as the mother of Tutankhamun. Thebes is named by both as the capital he left, but it is not given a second point: the settlement returned for that name is New Thebes, a different town, and the ancient necropolis is not a town row.',
+  bio: {
+    primary: 'Akhenaten was king of Egypt from 1353 to 1336 BCE. He left Thebes, founded Akhetaten, later called Amarna, and ruled from that new capital under his changed name.',
+    secondary: 'Akhenaten, earlier Amenhotep IV, ruled Egypt in the eighteenth dynasty during the reign dated 1353 to 1336 BCE. He moved the royal capital from Thebes to Akhetaten, the city he founded, which came to be known as Amarna and also as Tell el-Amarna. He changed his name to Akhenaten as his devotion turned from Amun toward the Aten. The life they share is that king, the new capital, and the name he took.',
+    university: 'Akhenaten is the eighteenth-dynasty king whose reign both accounts date 1353 to 1336 BCE. As Amenhotep IV he inherited a Theban kingship tied to Amun, then founded Akhetaten and moved the capital there from Thebes. The city is the place later called Amarna, or Tell el-Amarna, and the king’s new name advertised the Aten. An early religious crisis is described on one page and an early renaming on the other, so no single numeral is given for the foundation. The life is his reign, the capital he created, and the name Akhenaten.',
+  },
+  sources: akhenatenAmarna.sources,
+};
+
+const akhenatenAmarnaPlace: EraLine = {
+  id: 'akhenaten_amarna_place',
+  name: 'Amarna',
+  from: '-1353',
+  to: '-1353',
+  domain: 'land',
+  mover: 'Egypt',
+  summary: 'Akhenaten left Thebes and founded Akhetaten, later called Amarna, as the royal capital in the reign dated 1353 to 1336 BCE.',
+  waypoints: [{ name: 'Amarna', lat: 27.6597030, lng: 30.9039095 }],
+  sources: akhenatenAmarna.sources,
+};
+
+export const tukultiBabylon: EraEvent = {
+  id: 'tukulti_babylon_1225',
+  date: '-1225',
+  precision: 'year',
+  title: 'Tukulti-Ninurta I takes Babylon',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Assyria', 'Babylon'],
+  figures: ['tukulti_ninurta_i', 'kashtiliash_iv'],
+  note: 'The sack is dated about 1225 BCE on one page only, inside a reign that page gives as 1244 to 1208 BCE. The other page gives the reign as 1243 to 1207 BCE in its high chronology and does not print 1225. A further account gives about 1243 to about 1207 BCE and says he asserted supremacy over Kashtiliashu IV and, for a time, over Babylonia, without naming a capture of the city, so that page is not used for the taking of Babylon. The longer Assyrian page alone says he set himself up as king of Babylon and took the title King of Sumer and Akkad, and that he captured Kashtiliash single-handed. The other page alone says he plundered the sacred temple and identifies him with Nimrod. No ordered pair of towns is shared for the road to the city, so the mark is Babylon alone.',
+  mapNote: 'Babylon is the city Tukulti-Ninurta I took after he defeated Kashtiliash IV, the Kassite king. The year of the fall is not printed alike, so the mark sits on the city rather than on a dated road.',
+  levels: {
+    primary: {
+      cause: 'Tukulti-Ninurta I, king of Assyria, went to war with Kashtiliash IV, the Kassite king who held Babylon.',
+      what: 'He defeated Kashtiliash IV and took Babylon, the rival city, in a blow one account calls a capture and the other a sack.',
+      consequence: 'Babylon passed to the Assyrian king, and the Kassite ruler no longer held the city he had defended.',
+    },
+    secondary: {
+      cause: 'Assyria under Tukulti-Ninurta I faced a Kassite neighbour whose king, Kashtiliash IV, held Babylon. The border between the two powers had been a standing quarrel, and the Babylonian side pressed on territory Assyria claimed. The Assyrian king answered that pressure with a campaign aimed at the southern city rather than at a frontier fort alone. The cause they share is his war on Kashtiliash and on Babylon.',
+      what: 'The campaign ended in the city. He defeated Kashtiliash IV, the Kassite king, and took Babylon. One account says he captured the rival city and then styled himself its king. The other says he sacked Babylon and plundered the sacred temple, and that he marched down to do it. The royal title he may have assumed, and the stripping of the temple, are each fuller than the overlap. The action in common is the defeat of Kashtiliash and the taking of Babylon.',
+      consequence: 'With Babylon taken, Assyrian power reached the Kassite capital and the king who had held it was beaten. One account follows him into a new royal style built on the old southern titles. The other remembers the sack and the looted temple, and it offers a calendar year for the fall that the Assyrian narrative does not print. Because the numerals do not agree, none is adopted as the result. What remains is a captured Babylon and a defeated Kassite king.',
+    },
+    university: {
+      cause: 'Middle Assyrian expansion under Tukulti-Ninurta I met the Kassite kingdom whose ruler was Kashtiliash IV of Babylon. The two courts had lived with a disputed border, and the southern king is described as having moved on Assyrian ground while the Assyrian army was busy elsewhere. Whether that move broke an older treaty is argued from epic and chronicle, not from a sentence both pages share, so the treaty story is left out. The cause that remains is a deliberate Assyrian war on the Kassite king and on the city of Babylon.',
+      what: 'The decisive act was urban, not a skirmish on the frontier. Tukulti-Ninurta defeated Kashtiliash IV and took Babylon. The Assyrian narrative says he captured the rival city in order to secure supremacy over Mesopotamia. The other narrative calls the same blow a sack, adds the plundering of the sacred temple, and has him march down from the north to do it. A claim that he seized the king with his own hands, and a biblical identification of the victor, appear on one side only. The deed both fix is the defeat of the Kassite king and the fall of Babylon to Assyria.',
+      consequence: 'Babylon’s capture rearranged the balance between Assyria and the Kassite realm, at least for the length of this king’s ascendancy. One page has him take the ancient southern titles after the victory. The other stresses the sack and the looted sanctuary, and it prints a year for the fall that the king-list page does not share. Because those numerals do not match, none of them is stated as the common date. The outcome they share is Assyrian possession of Babylon after the defeat of Kashtiliash IV.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Tukulti-Ninurta_I',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Tukulti-Ninurta_I/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
+const tukultiBabylonPlace: EraLine = {
+  id: 'tukulti_babylon_place',
+  name: 'Babylon',
+  from: '-1225',
+  to: '-1225',
+  domain: 'land',
+  mover: 'Assyria',
+  summary: 'Tukulti-Ninurta I of Assyria defeated Kashtiliash IV and took Babylon, the Kassite city.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: tukultiBabylon.sources,
+};
+
+export const tukultiNinurtaI: EraFigure = {
+  id: 'tukulti_ninurta_i',
+  name: 'Tukulti-Ninurta I',
+  role: 'King of Assyria',
+  country: 'Assyria',
+  allegiance: 'Assyria',
+  note: 'The sack is dated about 1225 BCE on one page only, inside a reign that page gives as 1244 to 1208 BCE. The other page gives the reign as 1243 to 1207 BCE in its high chronology and does not print 1225. A further account gives about 1243 to about 1207 BCE and says he asserted supremacy over Kashtiliashu IV and, for a time, over Babylonia, without naming a capture of the city, so that page is not used for the taking of Babylon. The longer Assyrian page alone says he set himself up as king of Babylon and took the title King of Sumer and Akkad, and that he captured Kashtiliash single-handed. The other page alone says he plundered the sacred temple and identifies him with Nimrod. No ordered pair of towns is shared for the road to the city, so the mark is Babylon alone.',
+  bio: {
+    primary: 'Tukulti-Ninurta I was king of Assyria. He defeated Kashtiliash IV, the Kassite king, and took the city of Babylon.',
+    secondary: 'Tukulti-Ninurta I ruled Assyria and made war on Kashtiliash IV, the Kassite king of Babylon. He defeated that king and took the city, called a capture in one account and a sack in the other. The pages do not print one shared year for the fall, so none is fixed in this life. What they share is the Assyrian king who beat Kashtiliash and took Babylon, and the Kassite capital that changed hands.',
+    university: 'Tukulti-Ninurta I is the Middle Assyrian king who carried a border war into Babylon itself and defeated the Kassite ruler Kashtiliash IV. One narrative has him capture the rival city and assume southern royal titles. The other calls the blow a sack and records the plundering of the temple. The two pages do not print the same numerals for his reign or for the fall, so no chronology is collapsed into one date. What the life keeps is his kingship, the defeat of Kashtiliash IV, and the taking of Babylon.',
+  },
+  sources: tukultiBabylon.sources,
+};
+
+export const kashtiliashIv: EraFigure = {
+  id: 'kashtiliash_iv',
+  name: 'Kashtiliash IV',
+  role: 'King of Babylon',
+  country: 'Babylon',
+  allegiance: 'Babylon',
+  note: 'Kashtiliash IV is the Kassite king of Babylon whom Tukulti-Ninurta I defeated when Babylon was taken. One page tells the war from an epic in which a preemptive attack provoked Assyria. The other says he took and fortified the border and that the Assyrian king then marched down and plundered the temples. No shared year is printed for his reign.',
+  bio: {
+    primary: 'Kashtiliash IV was the Kassite king of Babylon. Tukulti-Ninurta I of Assyria defeated him and took the city.',
+    secondary: 'Kashtiliash IV ruled Babylon for the Kassite dynasty when Tukulti-Ninurta I of Assyria made war on him. He had pressed the border between Babylon and Assyria, and the Assyrian king then defeated him and took the city. One account calls the blow a capture of the rival city. The other calls it a sack and says the temple was plundered. The life they share is the Kassite king who lost Babylon to Tukulti-Ninurta.',
+    university: 'Kashtiliash IV is the Kassite ruler of Babylon whose clash with Tukulti-Ninurta I ended in the loss of the city. An Assyrian epic, reported on one page, casts his earlier stroke against Assyrian territory as the provocation. The other page says he seized and fortified the borderlands and misjudged the king who then marched down on Babylon. Neither the epic’s treaty-breach nor the judgement on his character is in both, so both stay out of the shared claim. The life is his Kassite kingship at Babylon and his defeat when Tukulti-Ninurta took the city.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Kashtiliash_IV',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Tukulti-Ninurta_I/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -1005,6 +1230,9 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hatshepsutPuntExpedition,
   kaneshKarum,
   anittaHattusa,
+  hattusiliHattusa,
+  akhenatenAmarna,
+  tukultiBabylon,
 ];
 
 export const anitta: EraFigure = {
@@ -1037,6 +1265,10 @@ export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
   ramessesIi,
   muwatalliIi,
   hattusiliIii,
+  hattusiliI,
+  akhenaten,
+  tukultiNinurtaI,
+  kashtiliashIv,
 ];
 
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
@@ -1055,6 +1287,9 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   shamshiAdadMariPlace,
   ahmoseHyksosMarch,
   suppiluliumaKarkemishPlace,
+  hattusiliHattusaPlace,
+  akhenatenAmarnaPlace,
+  tukultiBabylonPlace,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -1075,4 +1310,7 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'ahmose_hyksos_march', eventId: 'ahmose_hyksos', at: 0 },
   { lineId: 'ahmose_hyksos_march', eventId: 'ahmose_hyksos', at: 1 },
   { lineId: 'suppiluliuma_karkemish_place', eventId: 'suppiluliuma_karkemish', at: 0 },
+  { lineId: 'hattusili_hattusa_place', eventId: 'hattusili_hattusa_1650', at: 0 },
+  { lineId: 'akhenaten_amarna_place', eventId: 'akhenaten_amarna', at: 0 },
+  { lineId: 'tukulti_babylon_place', eventId: 'tukulti_babylon_1225', at: 0 },
 ];
