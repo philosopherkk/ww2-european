@@ -750,14 +750,16 @@ const archibaldDouglas: EraFigure = {
 
 const valognesFormigny1450: EraLine = {
   id: 'valognes_formigny_1450',
-  name: 'English march from Valognes to Formigny',
+  name: 'English march from Cherbourg to Formigny',
   from: '1450-04-15',
   to: '1450-04-15',
   domain: 'land',
   mover: 'England',
-  summary: 'Sir Thomas Kyriell’s English army took Valognes, then marched toward Bayeux and reached Formigny, where the French defeated it on 15 April 1450.',
+  summary: 'Sir Thomas Kyriell’s English army landed at Cherbourg, took Valognes, passed Carentan, and was defeated at Formigny on 15 April 1450.',
   waypoints: [
+    { name: 'Cherbourg', lat: 49.6425343, lng: -1.6249565 },
     { name: 'Valognes', lat: 49.5090696, lng: -1.4706243 },
+    { name: 'Carentan', lat: 49.2947660, lng: -1.2523119 },
     { name: 'Formigny', lat: 49.3326678, lng: -0.8925427 },
   ],
   sources: [
@@ -769,6 +771,8 @@ const valognesFormigny1450: EraLine = {
 const valognesFormignyLinks: EraLink[] = [
   { lineId: 'valognes_formigny_1450', eventId: 'formigny_1450', at: 0 },
   { lineId: 'valognes_formigny_1450', eventId: 'formigny_1450', at: 1 },
+  { lineId: 'valognes_formigny_1450', eventId: 'formigny_1450', at: 2 },
+  { lineId: 'valognes_formigny_1450', eventId: 'formigny_1450', at: 3 },
 ];
 
 export const LATE_MEDIEVAL_ROUND3_EVENTS: EraEvent[] = [
@@ -781,18 +785,22 @@ export const LATE_MEDIEVAL_ROUND3_FIGURES: EraFigure[] = [
 
 const towton1461Place: EraLine = {
   id: 'towton_1461_place',
-  name: 'Towton',
+  name: 'Lancastrian march from Tadcaster to Towton',
   from: '1461-03-29',
   to: '1461-03-29',
   domain: 'land',
   mover: 'England',
-  summary: 'On 29 March 1461 the Yorkist army won the battle at Towton in Yorkshire.',
-  waypoints: [{ name: 'Towton', lat: 53.8498331, lng: -1.26347 }],
+  summary: 'The Lancastrian army moved from Tadcaster to Towton, where the Yorkists defeated it on 29 March 1461.',
+  waypoints: [
+    { name: 'Tadcaster', lat: 53.8852975, lng: -1.2595975 },
+    { name: 'Towton', lat: 53.8498331, lng: -1.26347 },
+  ],
   sources: towton1461.sources,
 };
 
 const towton1461Links: EraLink[] = [
   { lineId: 'towton_1461_place', eventId: 'towton_1461', at: 0 },
+  { lineId: 'towton_1461_place', eventId: 'towton_1461', at: 1 },
 ];
 
 const nevillesCross1346: EraEvent = {
@@ -1241,6 +1249,8 @@ export const LATE_MEDIEVAL_OPENING_BATTLE_LINKS: EraLink[] = [
 ];
 
 export const castillon1453Links: EraLink[] = [
+  { lineId: 'castillon_1453_place', eventId: 'castillon_1453', at: 0 },
+  { lineId: 'castillon_1453_place', eventId: 'castillon_1453', at: 1 },
   { lineId: 'castillon_1453_place', eventId: 'castillon_1453', at: 2 },
 ];
 
@@ -1259,18 +1269,24 @@ export const LATE_MEDIEVAL_ROUND4_FIGURES: EraFigure[] = [
 
 const tewkesbury1471Place: EraLine = {
   id: 'tewkesbury_1471_place',
-  name: 'Tewkesbury',
+  name: 'Lancastrian march from Bristol to Tewkesbury',
   from: '1471-05-04',
   to: '1471-05-04',
   domain: 'land',
   mover: 'England',
-  summary: 'On 4 May 1471 Edward IV’s army defeated the Lancastrians at Tewkesbury, and the Prince of Wales died.',
-  waypoints: [{ name: 'Tewkesbury', lat: 51.9937857, lng: -2.1549574 }],
+  summary: 'Margaret’s Lancastrian army left Bristol, was refused the crossing at Gloucester, and was defeated at Tewkesbury on 4 May 1471.',
+  waypoints: [
+    { name: 'Bristol', lat: 51.4538022, lng: -2.5972985 },
+    { name: 'Gloucester', lat: 51.8653705, lng: -2.2458192 },
+    { name: 'Tewkesbury', lat: 51.9937857, lng: -2.1549574 },
+  ],
   sources: tewkesbury1471.sources,
 };
 
 const tewkesbury1471Links: EraLink[] = [
   { lineId: 'tewkesbury_1471_place', eventId: 'tewkesbury_1471', at: 0 },
+  { lineId: 'tewkesbury_1471_place', eventId: 'tewkesbury_1471', at: 1 },
+  { lineId: 'tewkesbury_1471_place', eventId: 'tewkesbury_1471', at: 2 },
 ];
 
 const barnet1471Place: EraLine = {
