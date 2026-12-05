@@ -16,6 +16,7 @@ import {
   vouille507,
   siegeOfAmorium838,
   synodOfWhitby664,
+  pavia774,
   battleOfRiade,
   battleOfRoncevauxPass778,
   battleOfSpercheios997,
@@ -640,6 +641,29 @@ const roundThirteen: EraEpisode = {
   links: [{ lineId: 'synod_of_whitby_664_place', eventId: 'synod_of_whitby_664', at: 0 }],
 };
 
+
+const pavia774Place: EraLine = {
+  id: 'pavia_774_place',
+  name: 'Pavia',
+  from: '0774',
+  to: '0774',
+  domain: 'land',
+  mover: 'Franks',
+  summary: 'The Lombard capital on the Ticino, called Ticinum in the older name, encircled by the Frankish army from September 773 and surrendered in June 774 after a year of siege; the royal refuge of Verona lay east across the plain.',
+  waypoints: [{ name: 'Pavia', lat: 45.1860043, lng: 9.1546375 }],
+  sources: pavia774.sources,
+};
+
+const roundFourteen: EraEpisode = {
+  id: 'pavia-774',
+  title: 'The Fall of the Lombard Kingdom',
+  monthLabel: 'Year 774',
+  events: [pavia774],
+  lines: [pavia774Place],
+  figures: [],
+  links: [{ lineId: 'pavia_774_place', eventId: 'pavia_774', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen] as EraEpisode[],
 };

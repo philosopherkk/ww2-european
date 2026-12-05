@@ -1496,3 +1496,33 @@ export const synodOfWhitby664: EraEvent = {
   sources: [{ url: 'https://en.wikipedia.org/wiki/Synod_of_Whitby', publisher: 'Wikipedia' }, { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Synod-of-Whitby', publisher: 'Britannica' },],
 };
 
+export const pavia774: EraEvent = {
+  id: 'pavia_774',
+  date: '0774',
+  precision: 'year',
+  title: 'A year of siege ends the Lombard kingdom at Pavia',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Franks', 'Lombards'],
+  figures: [],
+  note: 'The dates sit two ways. One account gives the reign of Desiderius as 757 to 774 and another as 756 to 774 in the same place, and the card keeps both. The long account prints the fall of the city as 5 June 774 in its table and says in the narrative that Desiderius opened the gates on some Tuesday in June, so the month is taken as certain and the day is not. The statement that the river Ticino rose and flooded the Frankish camp, forcing the siege to be given up, belongs to a painted cycle commissioned at Pavia in 1514 and is recorded here as a later memory of the town, not as anything that happened. Verona is named as the refuge of Adelchis and the household of Carloman, and it is the only other settlement the longer account names in order.',
+  mapNote: 'Lombard capital on the Ticino, the older name being Ticinum, encircled from September 773 and surrendered in June 774 after a year of siege; the royal refuge of Verona lay east across the plain.',
+  levels: {
+    primary: {
+      cause: 'The Lombard king Desiderius pressed the papacy, and Pope Hadrian called on the Franks. Charlemagne entered Italy in 773 and shut the Lombard capital at Pavia.',
+      what: 'The siege lasted ten months. The defenders were cut off from food, famine bit hard inside the walls, and no Lombard duke came to relieve the city. Desiderius opened the gates and surrendered.',
+      consequence: 'Charlemagne took the title King of the Franks and Lombards, a ruling conqueror keeping the name of the conquered people. Franks filled offices in Italy, and the papacy was freed from its nearest threat.',
+    },
+    secondary: {
+      cause: 'Desiderius had held the Lombard kingdom from 756 or 757, keeping the southern duchies in hand and tying his family to the Franks by marriage. In 772 Pope Hadrian I expelled the Lombard officials from the papal curia, and Desiderius answered by invading papal territory and taking Otriculum, modern Otricoli, only a day apart from Rome. Hadrian called on Charlemagne, whose alliance with the Lombards had already come apart when he put aside the daughter of Desiderius. The Frankish army entered Italy in 773.',
+      what: 'Pavia was strong and the Frankish king did not storm it. He drew lines of encirclement and held the countryside, so starvation and disease did the work an assault could not. Desiderius stayed inside; his son Adelchis had gone before him to the stronger Verona with the family of Carloman, and a small Frankish force took that city too while Adelchis ran to Constantinople. Through the early months of 774 the country around Pavia was subdued, and the conqueror kept Easter at Rome with the pope. In the tenth month the king opened the gates and surrendered.',
+      consequence: 'Desiderius was captured and Charlemagne had himself declared King of the Lombards, the first current ruler in the Germanic west to take the title of a conquered people. He also stood as protector of the Church, and his recognition of temporal papal authority in central Italy helped lay the foundation of medieval papal power. Franks entered positions of power in Italy, while Lombards willing to make peace kept what they held. The Lombard state declined swiftly and the changes in Italy were great, clearing Rome of its most persistent threat.',
+    },
+    university: {
+      cause: 'The end of the Lombard kingdom turns on invitations rather than on arms. Two generations of Frankish intervention had already been paid for by papal appeal, and in 772 the expulsion of Lombard officials from the papal curia and the capture of Otriculum, a day apart from Rome, brought a third appeal to Charlemagne, who had succeeded jointly with his brother Carloman in 768 and had just dissolved his marriage to the daughter of Desiderius. That marriage had been the settlement holding the two kingdoms together, so its collapse removed the only restraint on a Frankish descent into Italy. The Lombard royal line itself was compromised: the household of the dead king Carloman had been sheltered by the Lombards at Verona.',
+      what: 'The operation is remarkable for what the attacker declined to do. Against a heavily fortified position the Frankish army relied on vallation and contra-vallation rather than assault, holding the countryside and letting hunger and sickness collapse the garrison. Desiderius remained in the capital while Adelchis withdrew to Verona, the stronger place, with the household of Carloman; a detached Frankish force invested Verona as well, and the prince fled to Constantinople, surrendering both the city and the household. Over the winter and the spring the districts around Pavia were subdued and the king kept Easter at Rome with the pope. In the tenth month, with famine inside the walls and no duke or count attempting relief, the surrender was negotiated.',
+      consequence: 'The settlement reorganised kingship, not merely territory. Charlemagne was declared rex Langobardorum and thenceforward titled King of the Franks and Lombards, the first ruling conqueror in the Germanic west to keep the name of the defeated people, the title of the defeated kept alongside that of the victors. Recognition of papal authority in central Italy turned the conquest into the foundation of medieval papal power, and Frankish landholders replaced Lombard ones in office, though those Lombards who accepted Frankish rule kept their standing. The Lombard kingdom ended inside a single year, and the memory of it outlived the kingdom: a painted cycle commissioned at Pavia in 1514 still claimed that the river Ticino had flooded the Frankish camp and forced the siege to be abandoned.',
+    },
+  },
+  sources: [{ url: 'https://en.wikipedia.org/wiki/Siege_of_Pavia_(773%E2%80%93774)', publisher: 'Wikipedia' }, { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Desiderius', publisher: 'Britannica' }, { url: 'https://en.wikipedia.org/wiki/Pavia', publisher: 'Wikipedia' },],
+};
