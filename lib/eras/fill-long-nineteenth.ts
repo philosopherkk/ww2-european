@@ -1493,6 +1493,26 @@ export const maiwand1880Links: EraLink[] = [
   { lineId: 'kandahar_maiwand_1880', eventId: 'maiwand_1880', at: 1 },
 ];
 
+export const heratMaiwand1880: EraLine = {
+  id: 'herat_maiwand_1880',
+  name: 'Herat to Maiwand',
+  from: '1880',
+  to: '1880-07-27',
+  domain: 'land',
+  mover: 'Afghanistan',
+  summary:
+    'In the summer of 1880 Ayub Khan led an Afghan army out of Herat, and on 27 July it defeated Burrows’s column at Maiwand.',
+  waypoints: [
+    { name: 'Herat', lat: 34.3491443, lng: 62.2163252 },
+    { name: 'Maiwand', lat: 31.5836300, lng: 64.9933250 },
+  ],
+  sources: maiwand1880.sources,
+};
+
+export const heratMaiwand1880Links: EraLink[] = [
+  { lineId: 'herat_maiwand_1880', eventId: 'maiwand_1880', at: 1 },
+];
+
 export const pyramids1798Place: EraLine = {
   id: 'pyramids_1798_place',
   name: 'Embabeh',

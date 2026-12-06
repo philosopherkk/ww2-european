@@ -750,13 +750,14 @@ const archibaldDouglas: EraFigure = {
 
 const valognesFormigny1450: EraLine = {
   id: 'valognes_formigny_1450',
-  name: 'English march from Valognes to Formigny',
-  from: '1450-04-15',
+  name: 'English march from Cherbourg to Formigny',
+  from: '1450-03-15',
   to: '1450-04-15',
   domain: 'land',
   mover: 'England',
-  summary: 'Sir Thomas Kyriell’s English army took Valognes, then marched toward Bayeux and reached Formigny, where the French defeated it on 15 April 1450.',
+  summary: 'Sir Thomas Kyriell landed at Cherbourg on 15 March 1450, took Valognes, and marched on to Formigny, where the French defeated him on 15 April.',
   waypoints: [
+    { name: 'Cherbourg', lat: 49.6425343, lng: -1.6249565 },
     { name: 'Valognes', lat: 49.5090696, lng: -1.4706243 },
     { name: 'Formigny', lat: 49.3326678, lng: -0.8925427 },
   ],
@@ -767,8 +768,8 @@ const valognesFormigny1450: EraLine = {
 };
 
 const valognesFormignyLinks: EraLink[] = [
-  { lineId: 'valognes_formigny_1450', eventId: 'formigny_1450', at: 0 },
   { lineId: 'valognes_formigny_1450', eventId: 'formigny_1450', at: 1 },
+  { lineId: 'valognes_formigny_1450', eventId: 'formigny_1450', at: 2 },
 ];
 
 export const LATE_MEDIEVAL_ROUND3_EVENTS: EraEvent[] = [
