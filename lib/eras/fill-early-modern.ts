@@ -2198,29 +2198,26 @@ export const jamestown1607Links: EraLink[] = [
 ];
 
 export const quebec1608Place: EraLine = {
-  "id": "quebec_1608_place",
-  "name": "Quebec",
-  "from": "1608-07-03",
-  "to": "1608-07-03",
-  "domain": "land",
-  "mover": "France",
-  "summary": "On 3 July 1608 Samuel de Champlain founded the city of Quebec, and the French settlement there began.",
-  "waypoints": [
-    {
-      "name": "Quebec",
-      "lat": 46.8137431,
-      "lng": -71.2084061
-    }
+  id: 'honfleur_quebec_1608',
+  name: 'Honfleur to Quebec',
+  from: '1608',
+  to: '1608-07-03',
+  domain: 'sea',
+  mover: 'France',
+  summary:
+    'In the spring of 1608 Samuel de Champlain’s ships left Honfleur, called at Tadoussac in June, and on 3 July he founded Quebec.',
+  waypoints: [
+    { name: 'Honfleur', lat: 49.4197222, lng: 0.2338889 },
+    { name: 'Tadoussac', lat: 48.1433429, lng: -69.7174574 },
+    { name: 'Quebec', lat: 46.8137431, lng: -71.2084061 },
   ],
-  "sources": quebec1608.sources
+  sources: quebec1608.sources,
 };
 
 export const quebec1608Links: EraLink[] = [
-  {
-    "lineId": "quebec_1608_place",
-    "eventId": "quebec_1608",
-    "at": 0
-  }
+  { lineId: 'honfleur_quebec_1608', eventId: 'quebec_1608', at: 0 },
+  { lineId: 'honfleur_quebec_1608', eventId: 'quebec_1608', at: 1 },
+  { lineId: 'honfleur_quebec_1608', eventId: 'quebec_1608', at: 2 },
 ];
 
 export const goa1510: EraEvent = {
@@ -2859,4 +2856,136 @@ export const tunis1535March: EraLine = {
 export const tunis1535Links: EraLink[] = [
   { lineId: 'tunis_1535_march', eventId: 'tunis_1535', at: 0 },
   { lineId: 'tunis_1535_march', eventId: 'tunis_1535', at: 1 },
+];
+
+export const malta1565: EraEvent = {
+  id: 'malta_1565',
+  date: '1565-09-08',
+  precision: 'day',
+  title: 'Great Siege of Malta',
+  kind: 'siege',
+  fronts: ['mediterranean'],
+  countries: ['Ottoman Empire', 'Knights Hospitaller'],
+  figures: ['jean_parisot_de_valette'],
+  note: 'One account opens the siege on 18 May and times it at nearly four months. The other closes it on 8 September, with August assaults and a last effort on 1 September, and does not print 18 May. A host of about 40,000 against 700 knights and 8,000 soldiers is in the order’s history alone. Il Borgo is that history’s name beside Senglea; the other narrative’s veto speaks of the town. The belief that a Sicilian landing was mistaken for a great army is in one account only.',
+  mapNote: 'Senglea is the harbour town on Malta named in both accounts of the 1565 siege, and the point sits on that town.',
+  levels: {
+    primary: {
+      cause: 'In 1565 Sultan Suleiman sent an Ottoman army and fleet to drive the Knights Hospitaller off Malta.',
+      what: 'Grand Master Jean Parisot de Valette held Senglea. On 8 September the Ottoman force left the island.',
+      consequence: 'The knights kept Malta, and the city of Valletta was built there after the Ottomans had gone.',
+    },
+    secondary: {
+      cause: 'The order had lost Rhodes to this same sultan in 1522 and had since made Malta its home. In 1565 he sent a fresh expedition to expel them. One narrative sizes that host at about 40,000, against 700 knights and 8,000 soldiers. The other calls the operation an attempt to conquer the island, then the order’s headquarters. The cause they share is Suleiman’s descent on Malta in that year.',
+      what: 'The harbour towns were the ground of the siege. Valette refused a proposal to fall back on Fort St. Angelo. One narrative names the ground to be given up as Il Borgo and Senglea. The other records the same veto against leaving the town for that fort. Fort St. Elmo was lost earlier, a collapse told at length on one side only. On 8 September the besiegers embarked and sailed.',
+      consequence: 'Malta remained with the knights. One narrative says the Ottomans broke off because they mistook a small Sicilian landing for a great relief. The other has them already loading guns and preparing to quit, after heavy loss to fighting and disease. Both then place a new city, Valletta, on the island once the enemy had gone.',
+    },
+    university: {
+      cause: 'By 1565 the knights had held Malta since 1530, the island given them after the Ottomans drove them from Rhodes in 1522. Direction of the defence sat with Grand Master Jean Parisot de Valette. The size of the attacking host is not a shared figure: a history of the order prints about 40,000 men against 700 knights and 8,000 soldiers, while the siege narrative withholds one agreed muster and instead follows the forts. What the narratives establish is the sultan’s decision to remove the order from Malta in that year, and Valette’s decision to stand rather than take ship.',
+      what: 'The summer turned on whether the garrison would abandon the outer town. A proposal to retire on Fort St. Angelo was refused by Valette in both narratives, one naming Il Borgo and Senglea as the ground to be given up, the other speaking only of the town. Fort St. Elmo, at the harbour mouth, was the earlier loss, and only the longer siege narrative follows its reduction week by week. The closing day is shared: on 8 September the Ottoman camp embarked and left. A Sicilian relief is the occasion in one telling and a fleet under a named Spanish admiral in the other, so that name stays out of the common account.',
+      consequence: 'The result was negative for the sultan: the island was not taken, and the order remained in place. Counts of the dead are not printed twice, so none is stated as common fact. After the enemy departed, both narratives record the raising of Valletta. One ties the name to the grand master’s memory and to how many men could still bear arms. The other ties the works to money that arrived once the defence had been seen, and to a wish to deny the high ground to a later landing. The consequence they allow is that the knights still held Malta on 8 September 1565, and that Valletta was raised afterwards.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Great_Siege_of_Malta', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Knights_Hospitaller', publisher: 'New World Encyclopedia' },
+  ],
+};
+
+export const jeanParisotDeValette: EraFigure = {
+  id: 'jean_parisot_de_valette',
+  name: 'Jean Parisot de Valette',
+  role: 'commander',
+  country: 'Knights Hospitaller',
+  allegiance: 'Knights Hospitaller',
+  note: 'One account writes him de la Valette and names Il Borgo with Senglea. The other writes de Valette and records a veto against abandoning the town for Fort St. Angelo. Both make him Grand Master during the siege of Malta that ended on 8 September 1565.',
+  bio: {
+    primary: 'Jean Parisot de Valette, Grand Master of the Knights Hospitaller, refused to abandon the harbour town for Fort St. Angelo during Suleiman’s siege of Malta in 1565.',
+    secondary: 'Jean Parisot de Valette was Grand Master of the Knights Hospitaller when Suleiman sent an army and fleet against Malta in 1565. He refused a proposal to abandon Senglea and fall back on Fort St. Angelo. One account names the ground to be given up as Il Borgo and Senglea. The other records the same veto when the town was to be left for that fort. On 8 September the Ottoman force left, and Valletta was built afterwards. His part in both accounts is that refusal, and the holding of Malta through the siege.',
+    university: 'The grand master of the 1565 siege is Jean Parisot de Valette, also written de la Valette. Both accounts put him over the knights on Malta when Suleiman’s expedition came to expel them, and both record that he vetoed a retirement on Fort St. Angelo. One account sets that proposal against Il Borgo and Senglea together. The other speaks of abandoning the town. Fort St. Elmo’s earlier fall, a week-by-week bombardment, and a count of cannonballs are confined to the longer siege narrative, so they are not this life. Nor is a figure for how many of the order could still bear arms when the enemy sailed on 8 September. What the accounts support is his command during the siege, his refusal to quit the harbour town, and the later city of Valletta raised once the Ottomans had gone.',
+  },
+  sources: malta1565.sources,
+};
+
+export const malta1565Place: EraLine = {
+  id: 'malta_1565_place',
+  name: 'Senglea',
+  from: '1565-09-08',
+  to: '1565-09-08',
+  domain: 'land',
+  mover: 'Ottoman Empire',
+  summary:
+    'On 8 September 1565 the Ottoman force left Malta after failing to drive the Knights Hospitaller from the harbour town of Senglea.',
+  waypoints: [{ name: 'Senglea', lat: 35.8871750, lng: 14.5173070 }],
+  sources: malta1565.sources,
+};
+
+export const malta1565Links: EraLink[] = [
+  { lineId: 'malta_1565_place', eventId: 'malta_1565', at: 0 },
+];
+
+export const lutzen1632: EraEvent = {
+  id: 'lutzen_1632',
+  date: '1632-11-16',
+  precision: 'day',
+  title: 'Battle of Lützen',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Sweden', 'Holy Roman Empire'],
+  figures: ['gustavus_adolphus'],
+  note: 'One account prints 16 November 1632 and calls the result a narrow Swedish victory. The other prints 16 November and, beside it, 6 November old style, and has Wallenstein draw off in good order after the imperial artillery was taken. Pappenheim’s separate mission and mortal wound are in the shorter account. The road toward Leipzig is in the longer account only. Bernhard of Saxe-Weimar is named in both, but only one says he took command when the king fell.',
+  mapNote: 'Lützen in Saxony is the town outside which Gustavus Adolphus was killed on 16 November 1632, and the point sits on the modern town.',
+  levels: {
+    primary: {
+      cause: 'During the Thirty Years’ War, King Gustavus Adolphus led a Swedish army against the imperial general Wallenstein.',
+      what: 'On 16 November 1632 they fought at Lützen, and Gustavus Adolphus was killed.',
+      consequence: 'Wallenstein drew off in good order, leaving the imperial guns on the field.',
+    },
+    secondary: {
+      cause: 'Sweden had entered the German war to support its northern Protestant allies against the emperor Ferdinand II. In November 1632 Gustavus Adolphus offered battle to Albrecht von Wallenstein outside Lützen in Saxony. One account adds that Wallenstein had detached Pappenheim on a separate mission and that the king struck while that cavalry was away. The other opens on a Swedish host, with Saxon and Hessian help, facing the imperial army. The cause they share is Gustavus seeking a fight with Wallenstein at Lützen.',
+      what: 'Fog held up the Swedish advance in one telling. The other begins with frontal attacks by the Swedish foot, thrown back by imperial cavalry under Pappenheim, during which the king was killed. Both place his death on 16 November 1632, on that field. Bernhard of Saxe-Weimar is named with the Swedish side in each account, though they do not give him the same part after the king fell.',
+      consequence: 'Wallenstein left the field in good order. The imperial artillery was lost to the Swedes: one account says the whole of it was captured, the other that many guns and most of the supply train were abandoned with the wounded. One account calls the day a narrow Swedish victory. The war did not stop with the king’s death.',
+    },
+    university: {
+      cause: 'Lützen belongs to the Swedish phase of the Thirty Years’ War, not to a quarrel that began on the morning of the fight. Gustavus Adolphus is the king who brought the Swedish army. Albrecht von Wallenstein is the imperial commander opposite him, in the service of Ferdinand II. One narrative stresses help already given to North German allies. The other stresses Saxon and Hessian troops beside the Swedes, and a king who had been drawn deep into Germany after earlier victories. A detached imperial cavalry column under Pappenheim is the opening circumstance of one page only. The cause retained is the king’s decision to fight Wallenstein outside Lützen in November 1632.',
+      what: 'The day both narratives print is 16 November 1632. One of them sets 6 November beside it and marks that figure old style, so the day kept is the later numeral. Fog delayed the Swedish onset in the shorter account. The longer account follows infantry attacks along a road toward Leipzig, a repulse by Pappenheim’s horse, and the king’s death as his men fell back. Bernhard of Saxe-Weimar appears in both, once as the officer who then took the army in hand and once as a commander whose wing made little progress. Those roles are not merged. The action common to both is the fight at Lützen and the death of Gustavus Adolphus there.',
+      consequence: 'An orderly imperial withdrawal is the military sequel both narratives give. Wallenstein left the ground, and the guns did not go with him: captured entire in one telling, abandoned with the wounded and most of the train in the other. Only the longer narrative uses the words of a narrow Swedish victory, and only that narrative carries the war on to a league the next spring and to Wallenstein’s murder in 1634. Those sequels are not stated here. The consequence the narratives support together is his death on the field and an imperial army that nevertheless drew off in good order, its artillery lost.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Lutzen', publisher: 'Britannica' },
+  ],
+};
+
+export const gustavusAdolphus: EraFigure = {
+  id: 'gustavus_adolphus',
+  name: 'Gustavus Adolphus',
+  role: 'king',
+  country: 'Sweden',
+  allegiance: 'Sweden',
+  note: 'One account styles him Gustavus II Adolphus and prints 6 November 1632 beside 16 November, marking the earlier numeral old style. The other prints 16 November and calls the day a narrow Swedish victory. Both say he was killed at Lützen while leading the Swedish army against Wallenstein.',
+  bio: {
+    primary: 'Gustavus Adolphus, king of Sweden, was killed on 16 November 1632 leading his army against Wallenstein at Lützen.',
+    secondary: 'Gustavus Adolphus was the Swedish king in the Thirty Years’ War who brought his army to Lützen to fight Albrecht von Wallenstein. On 16 November 1632 he was killed there. One account calls the action a narrow victory for his army even so, and has Wallenstein withdraw in good order after abandoning guns and stores. The other says that once the king had fallen, the imperial artillery was taken and Wallenstein retreated in good order. His life here is that command, that field, and that death.',
+    university: 'The king killed at Lützen is Gustavus Adolphus of Sweden, also styled Gustavus II Adolphus. Both accounts put him at the head of the Swedish army against Wallenstein’s imperial host on 16 November 1632, and both record his death that day. A calendar disagreement belongs to one page only, which prints 6 November beside the shared day and marks it old style, so the life keeps the western date. Pappenheim’s detachment, the fog, and Bernhard of Saxe-Weimar’s part after the king fell are not told the same way twice and are left out of this life. What the accounts support is his decision to fight at Lützen and his death there, while the imperial army still left the field in good order and its guns were lost.',
+  },
+  sources: lutzen1632.sources,
+};
+
+export const lutzen1632Place: EraLine = {
+  id: 'lutzen_1632_place',
+  name: 'Lützen',
+  from: '1632-11-16',
+  to: '1632-11-16',
+  domain: 'land',
+  mover: 'Sweden',
+  summary:
+    'On 16 November 1632 Gustavus Adolphus was killed at Lützen, and Wallenstein drew the imperial army off in good order.',
+  waypoints: [{ name: 'Lützen', lat: 51.2585623, lng: 12.1459521 }],
+  sources: lutzen1632.sources,
+};
+
+export const lutzen1632Links: EraLink[] = [
+  { lineId: 'lutzen_1632_place', eventId: 'lutzen_1632', at: 0 },
 ];
