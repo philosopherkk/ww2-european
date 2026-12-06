@@ -1832,3 +1832,130 @@ export const avignonNarbonne737: EraEvent = {
     },
   ],
 };
+
+
+export const battleOfCovadonga722: EraEvent = {
+  id: 'battle_of_covadonga_722',
+  date: '0722',
+  precision: 'year',
+  title: 'Pelayo holds Covadonga',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Asturias', 'Umayyad Caliphate'],
+  figures: ['pelayo'],
+  note: 'A battle narrative and a survey of the Islamic centuries both place the fight in 722. Another account says it occurred in about 720, and it dates the Moorish force sent into Asturias to that year. That account estimates some 20,000 Moorish fighters against fewer than 500 Asturians. The survey treats an army of around 200,000 as chronicle legend. One page spells the Asturian leader Pelagius. The others spell him Pelayo. Commanders named Alqama and Munuza, a gorge, a cave, and a death in 737 are not in every account.',
+  mapNote: 'Covadonga, in the mountains of Asturias, where Pelayo’s Asturians defeated a Moorish force in 722.',
+  levels: {
+    primary: {
+      cause: 'In 722 Pelayo led Asturian fighters against a Moorish force in the mountains of northern Spain, and the fight took its name from Covadonga.',
+      what: 'The Asturians defeated that Moorish force at Covadonga. Pelayo’s men kept the mountains, and the attackers were driven off.',
+      consequence: 'Asturias remained a Christian foothold in the peninsula. Later memory in Spain treated Covadonga as the beginning of the recovery from the Moors.',
+    },
+    secondary: {
+      cause: 'Muslim governors held most of Iberia after the conquest of 711, and the mountains of Asturias withheld tribute. Pelayo, called Pelagius in one telling, led the Asturians who had gathered there. In 722 he met a Moorish force at Covadonga, and that meeting is the fight named for the place.',
+      what: 'The Moorish detachment was defeated. Steep slopes kept the attackers from using their numbers, and the Asturians drove them back down the valley. No strength is steady enough to give: one telling invents a vast host and a tiny band of defenders, while another calls the clash a small encounter that later chronicles enlarged.',
+      consequence: 'The northern mountains stayed outside Muslim government, and Asturias remained a district of its own. Spanish tradition afterwards named Covadonga the cradle of the reconquest, the first move toward taking Iberia back. The fame of the day outgrew the clash, which is why later writers still argue over what it settled.',
+    },
+    university: {
+      cause: 'The encounter sits at the edge of the written record. Narratives composed long afterwards in Christian Spain made Covadonga the origin of Asturias and of the long effort to reverse the conquest of 711. A survey of those centuries still heads the episode 722 and still names Pelayo, a nobleman from the Asturian mountains, while judging the enormous armies of the chronicles to be impossible. A separate account places the sending of a Moorish force in about 720 and describes a gorge and a cave. The shared core is narrower than the legend: an Asturian leader, a Moorish opponent, and a fight at Covadonga in the north of the peninsula.',
+      what: 'What can be said of the combat itself is short. The Asturians won. One telling has arrows from the heights, a counter-charge, and a rout in which the Moorish leader was killed. Another treats divine arrows, a heavenly cross, and an avalanche that buried the pursuers as the shape of a good story rather than of a report. The action retained is a mountain fight that went against the Moorish side, whatever size later tellers gave it.',
+      consequence: 'The political result claimed for the day is the survival of an independent Asturias, a Christian district that later kings enlarged. Whether that year was truly the first act of a reconquest is a question the narratives do not settle in the same way. What they do settle is the memory: Covadonga became the name Spaniards used for the beginning of that recovery. The leader’s later capital, a death in the 730s, and the spelling of his name shift from page to page and are left aside. The consequence kept is the foothold, and the story that was built upon it.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Covadonga', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/topic/Battle-of-Covadonga', publisher: 'Britannica' },
+  ],
+};
+
+
+export const pelayo: EraFigure = {
+  id: 'pelayo',
+  name: 'Pelayo',
+  role: 'ruler',
+  country: 'Asturias',
+  allegiance: 'Asturias',
+  note: 'One account spells him Pelagius and dates the fight to 722, with his election in 718. Another spells him Pelayo, dates his election around 718, and places the clash in about 720. A survey heads the episode 722 and treats huge chronicle numbers as legend.',
+  bio: {
+    primary: 'Pelayo led the Asturians of the northern mountains. Chosen in 718, he defeated a Moorish force at Covadonga in 722 and kept a Christian foothold in Spain.',
+    secondary: 'Pelayo is the Asturian leader whom one account calls Pelagius, a nobleman elected in 718, and whom another calls Don Pelayo, king of Asturias from about that year. He refused tribute to the Moorish rulers and in 722 fought them at Covadonga. The Asturians won. The mountains of the north stayed outside Muslim government, and later Spanish memory treated his victory as the start of the recovery of the peninsula.',
+    university: 'Pelayo stands at the join between a small mountain war and a national legend. Two narratives place his election in 718, one among Visigoths who named him princeps, the other as king of Asturias, already set against Moorish tribute. Both then put him at Covadonga, where his fighters beat a Moorish force. A wider survey dates that fight to 722, names him a nobleman of the Asturian mountains, and strips the chronicle of its impossible hosts, its heavenly cross, and its avalanche, while still granting a real encounter between Asturians and a Moorish company. A third dating, about 720, belongs to the account that also describes a gorge and a cave. His life, on the points the narratives repeat, is the elected leader who won at Covadonga and left Asturias unconquered.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Covadonga', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/topic/Battle-of-Covadonga', publisher: 'Britannica' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+
+export const battleOfAkroinon740: EraEvent = {
+  id: 'battle_of_akroinon_740',
+  date: '0740',
+  precision: 'year',
+  title: 'Leo III defeats the Arabs at Akroinon',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire', 'Umayyad Caliphate'],
+  figures: ['leo_iii'],
+  note: 'One page spells the place Akroinon or Akroinos and says it lies near modern Afyon. Another spells it Akroïnos and equates it with Afyonkarahisar. A third names Akroinon and the year 740 and does not give the modern name. A strength of 20,000 for one Arab division, and Constantine V beside his father on the day, appear in the battle narrative only. His own reign is counted from 741.',
+  mapNote: 'Afyonkarahisar, the modern name of Akroinon, where the emperor Leo III defeated an Arab army in 740.',
+  levels: {
+    primary: {
+      cause: 'Arab raiding parties had been pressing into Asia Minor for decades. In 740 the emperor Leo III met one of their armies at Akroinon.',
+      what: 'Leo won a clear victory over the Arabs. The ground of the fight is the city now called Afyonkarahisar.',
+      consequence: 'The raid did not open Asia Minor to an Arab conquest. After 740 the Byzantine hold on that land was steadier.',
+    },
+    secondary: {
+      cause: 'Umayyad columns had crossed into Byzantine Asia Minor year after year. Leo III, who had held the throne through the Arab siege of Constantinople, met an Arab army inland in 740. The place was Akroinon, in Phrygia, on the western side of the Anatolian plateau.',
+      what: 'Imperial troops broke the Arab army there. The ancient name of the ground is written Akroinon, Akroinos, and Akroïnos. Two of the accounts identify it with Afyon, or with Afyonkarahisar, the city that stands on the site. The result they describe together is a heavy defeat of the raiders.',
+      consequence: 'Asia Minor ceased to face an immediate threat of being overrun. The plateau stayed the country from which the empire drew soldiers and taxes. Leo’s son campaigned there in the following reign, after 741, and that later offensive is a different war from the victory of 740.',
+    },
+    university: {
+      cause: 'The Arab war on the Anatolian frontier was a habit of decades, not a single invasion, and Leo III had already spent the opening of his reign keeping Constantinople from an Umayyad fleet and army. With the capital no longer besieged, he could meet a land raid in the interior. The battle narrative places a large expedition in 740 and splits the Arab force into three columns, only one of which it brings to the field. His biographies put the victory in that same year, at the place whose older name is Akroinon.',
+      what: 'The engagement was a Byzantine success against the column that arrived. Command on the Arab side, and the presence of Leo’s son on the day itself, are particulars of the battle narrative alone. What the pages allow together is the emperor’s victory over an Arab army at Akroinon in 740. The modern name is Afyonkarahisar in one life, and Afyon in the battle narrative, which adds that the ancient site lies near the present city.',
+      consequence: 'The practical effect was to lift the near-term danger of an Arab occupation of Asia Minor. One life says the victory freed the region from any immediate serious threat and opened the way for a counter-offensive under Constantine V, who reigned from 741. Another says it crippled the Arab position and let the son take the offensive. Those sequels belong to the next reign. For 740 itself the consequence is the failed raid and a plateau that remained in Byzantine hands.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Akroinon', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Leo-III', publisher: 'Britannica' },
+    { url: 'https://www.encyclopedia.com/people/history/ancient-history-late-roman-and-byzantine-biographies/leo-iii', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+
+export const battleOfNineveh627: EraEvent = {
+  id: 'battle_of_nineveh_627',
+  date: '0627-12',
+  precision: 'month',
+  title: 'Heraclius defeats the Persians near Nineveh',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Byzantine Empire', 'Sasanian Empire'],
+  figures: ['heraclius'],
+  note: 'Both accounts put the battle in December 627 near the ruins of Nineveh. One gives the day as 12 December, names the Persian general Rhahzadh, and says he was slain. The other describes single combats from horseback and a march from the Armenian highlands. Khosrow’s overthrow by his son, a restored cross in Jerusalem in 630, and a civil war in Persia are each told once.',
+  mapNote: 'The ruins of Nineveh, where Heraclius defeated a Persian army in December 627 and the Persian commander was killed.',
+  levels: {
+    primary: {
+      cause: 'Heraclius had carried the war onto Persian ground. In December 627 he met a Persian army near the ruins of Nineveh.',
+      what: 'The emperor defeated that army beside the ruins. The Persian commander was killed, and the rest of the host retreated.',
+      consequence: 'The Persian force that stood at Nineveh was broken. Heraclius held the advantage in the war after the battle.',
+    },
+    secondary: {
+      cause: 'The war with Persia was still open when Heraclius invaded the Tigris plain late in 627. He met a Persian army near the ruins of Nineveh. One narrative has him cross a river and camp by those ruins at the start of December. The other brings the march down from the Armenian highlands. The meeting place named in both is Nineveh.',
+      what: 'The battle was fought near those ruins in December 627. Heraclius’s men defeated the Persian host. The enemy commander was slain in the fighting, and the survivors fell back. One account adds single combats fought from horseback. The other names the slain general and gives the twelfth day of the month. The action described in common is the December battle and the Persian retreat.',
+      consequence: 'The Persian host that fought at Nineveh was scattered, and its commander was dead. One account follows the emperor, a month later, into a royal seat rich in treasure, and then to Jerusalem to restore a cross. The other speaks of civil war in Persia and a Roman frontier in western Asia set back in place for a time. Those sequels are not the same story. The result held in common is the broken army at the ruins.',
+    },
+    university: {
+      cause: 'Heraclius brought the Persian war to a head in the winter of 627 by invading Mesopotamia, a risk one narrative calls surprising, and by coming onto the Tigris plain. A Persian army drew up near the ruins of Nineveh. The month given for the collision is December of that year. One page names the general and says Khosrow II sent him. The other has the emperor kill the Persian commander in the press of the fighting, along with other generals, from horseback.',
+      what: 'The fight broke the Persian line of battle. Their commander fell, and the remainder withdrew. Details that travel in only one book stay outside the common account: a feigned retreat, three divisions, and a numbered day inside December. The ground is the ruins rather than a living town. Neither narrative offers a counted strength for either host that the other repeats, so no figure for the armies is stated. The event is the defeat beside Nineveh.',
+      consequence: 'The victory left the Persian field force shattered and the road into the royal cities open. One narrative follows Heraclius to a treasure-house a month later and then to the restoration of a holy cross in Jerusalem in 630. The other stresses civil war in Persia and a short-lived return of the Roman frontier in western Asia. Those endings diverge. What remains common is a broken Persian army and an emperor who left Nineveh with the war turned in his favour.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Heraclius-Byzantine-emperor', publisher: 'Britannica' },
+  ],
+};

@@ -28,6 +28,10 @@ import {
   battleOfKarbala680,
   husaynIbnAli,
   avignonNarbonne737,
+  battleOfCovadonga722,
+  pelayo,
+  battleOfAkroinon740,
+  battleOfNineveh627,
   battleOfRiade,
   battleOfRoncevauxPass778,
   battleOfSpercheios997,
@@ -795,6 +799,73 @@ const roundTwenty: EraEpisode = {
   ],
 };
 
+
+const covadonga722Place: EraLine = {
+  id: 'covadonga_722_place',
+  name: 'Covadonga',
+  from: '0722',
+  to: '0722',
+  domain: 'land',
+  mover: 'Asturias',
+  summary: 'In 722 Pelayo’s Asturians defeated a Moorish force at Covadonga, in the mountains of northern Spain.',
+  waypoints: [{ name: 'Covadonga', lat: 43.3079850, lng: -5.0518003 }],
+  sources: battleOfCovadonga722.sources,
+};
+
+const roundTwentyOne: EraEpisode = {
+  id: 'covadonga-722',
+  title: 'Pelayo at Covadonga',
+  monthLabel: 'Year 722',
+  events: [battleOfCovadonga722],
+  lines: [covadonga722Place],
+  figures: [pelayo],
+  links: [{ lineId: 'covadonga_722_place', eventId: 'battle_of_covadonga_722', at: 0 }],
+};
+
+const akroinon740Place: EraLine = {
+  id: 'akroinon_740_place',
+  name: 'Akroinon',
+  from: '0740',
+  to: '0740',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  summary: 'In 740 Leo III defeated an Arab army at Akroinon, the place now called Afyonkarahisar.',
+  waypoints: [{ name: 'Afyonkarahisar', lat: 38.7568597, lng: 30.5387044 }],
+  sources: battleOfAkroinon740.sources,
+};
+
+const roundTwentyTwo: EraEpisode = {
+  id: 'akroinon-740',
+  title: 'The Battle of Akroinon',
+  monthLabel: 'Year 740',
+  events: [battleOfAkroinon740],
+  lines: [akroinon740Place],
+  figures: [],
+  links: [{ lineId: 'akroinon_740_place', eventId: 'battle_of_akroinon_740', at: 0 }],
+};
+
+const nineveh627Place: EraLine = {
+  id: 'nineveh_627_place',
+  name: 'Nineveh',
+  from: '0627-12',
+  to: '0627-12',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  summary: 'In December 627 Heraclius defeated a Persian army near the ruins of Nineveh, and the Persian commander was killed.',
+  waypoints: [{ name: 'Nineveh', lat: 36.3564339, lng: 43.1621647 }],
+  sources: battleOfNineveh627.sources,
+};
+
+const roundTwentyThree: EraEpisode = {
+  id: 'nineveh-627',
+  title: 'Heraclius at Nineveh',
+  monthLabel: 'December 627',
+  events: [battleOfNineveh627],
+  lines: [nineveh627Place],
+  figures: [],
+  links: [{ lineId: 'nineveh_627_place', eventId: 'battle_of_nineveh_627', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree] as EraEpisode[],
 };
