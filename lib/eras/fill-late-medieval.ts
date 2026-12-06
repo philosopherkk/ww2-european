@@ -785,15 +785,16 @@ export const LATE_MEDIEVAL_ROUND3_FIGURES: EraFigure[] = [
 
 const towton1461Place: EraLine = {
   id: 'towton_1461_place',
-  name: 'Lancastrian march from Tadcaster to Towton',
+  name: 'Lancastrian march from Tadcaster to the field at Towton',
   from: '1461-03-29',
   to: '1461-03-29',
   domain: 'land',
   mover: 'England',
-  summary: 'The Lancastrian army moved from Tadcaster to Towton, where the Yorkists defeated it on 29 March 1461.',
+  summary: 'The Lancastrian army came south from Tadcaster, and on 29 March 1461 the Yorkists defeated it between Towton and Saxton.',
   waypoints: [
     { name: 'Tadcaster', lat: 53.8852975, lng: -1.2595975 },
     { name: 'Towton', lat: 53.8498331, lng: -1.26347 },
+    { name: 'Saxton', lat: 53.8254783, lng: -1.2770117 },
   ],
   sources: towton1461.sources,
 };
@@ -801,6 +802,7 @@ const towton1461Place: EraLine = {
 const towton1461Links: EraLink[] = [
   { lineId: 'towton_1461_place', eventId: 'towton_1461', at: 0 },
   { lineId: 'towton_1461_place', eventId: 'towton_1461', at: 1 },
+  { lineId: 'towton_1461_place', eventId: 'towton_1461', at: 2 },
 ];
 
 const nevillesCross1346: EraEvent = {
@@ -1089,10 +1091,11 @@ export const saintVaastCrecy1346: EraLine = {
   to: '1346-08-26',
   domain: 'land',
   mover: 'England',
-  summary: 'Edward III’s English army landed at Saint-Vaast-la-Hougue, took Caen, and fought at Crécy-en-Ponthieu, where it defeated the French on 26 August 1346.',
+  summary: 'Edward III’s English army landed at Saint-Vaast-la-Hougue, took Caen, reached Poissy on the Seine, and on 26 August 1346 defeated the French at Crécy-en-Ponthieu.',
   waypoints: [
     { name: 'Saint-Vaast-la-Hougue', lat: 49.5877016, lng: -1.2662184 },
     { name: 'Caen', lat: 49.1813403, lng: -0.3635615 },
+    { name: 'Poissy', lat: 48.9274192, lng: 2.0426301 },
     { name: 'Crécy-en-Ponthieu', lat: 50.2521463, lng: 1.8840662 },
   ],
   sources: [
@@ -1247,6 +1250,7 @@ export const LATE_MEDIEVAL_OPENING_BATTLE_LINKS: EraLink[] = [
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 0 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 1 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 2 },
+  { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 3 },
   { lineId: 'harfleur_azincourt_1415', eventId: 'agincourt_1415', at: 0 },
   { lineId: 'harfleur_azincourt_1415', eventId: 'agincourt_1415', at: 1 },
 ];

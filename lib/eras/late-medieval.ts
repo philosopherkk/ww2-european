@@ -252,6 +252,27 @@ const bosworthLinks: EraLink[] = [
   { lineId: 'bosworth_1485_place', eventId: 'bosworth_1485', at: 3 },
 ];
 
+const leicesterBosworth1485: EraLine = {
+  id: 'leicester_bosworth_1485',
+  name: 'Richard III’s march from Leicester to Bosworth',
+  from: '1485-08-22',
+  to: '1485-08-22',
+  domain: 'land',
+  mover: 'England',
+  summary:
+    'King Richard III advanced from Leicester and on 22 August 1485 was defeated and killed by Henry Tudor at Bosworth Field.',
+  waypoints: [
+    { name: 'Leicester', lat: 52.6362000, lng: -1.1331969 },
+    { name: 'Market Bosworth', lat: 52.6239908, lng: -1.4018137 },
+  ],
+  sources: bosworth.sources,
+};
+
+const leicesterBosworth1485Links: EraLink[] = [
+  { lineId: 'leicester_bosworth_1485', eventId: 'bosworth_1485', at: 0 },
+  { lineId: 'leicester_bosworth_1485', eventId: 'bosworth_1485', at: 1 },
+];
+
 const constantinople1453Place: EraLine = {
   id: 'constantinople_1453_place',
   name: 'Constantinople',
@@ -273,9 +294,9 @@ const episode: EraEpisode = {
   title: 'Bannockburn, Crécy, Agincourt, and Bosworth',
   monthLabel: 'June 1314 – August 1485',
   events: [bannockburn, crecy, agincourt, bosworth],
-  lines: [...LATE_MEDIEVAL_OPENING_BATTLE_LINES, bosworthPlace],
+  lines: [...LATE_MEDIEVAL_OPENING_BATTLE_LINES, bosworthPlace, leicesterBosworth1485],
   figures: [...LATE_MEDIEVAL_FIGURES, edwardIi, philipVi],
-  links: [...LATE_MEDIEVAL_OPENING_BATTLE_LINKS, ...bosworthLinks],
+  links: [...LATE_MEDIEVAL_OPENING_BATTLE_LINKS, ...bosworthLinks, ...leicesterBosworth1485Links],
 };
 
 export const LATE_MEDIEVAL = {
