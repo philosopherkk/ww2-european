@@ -5,6 +5,12 @@ import {
   chosin1950,
   kabul2021,
   osamaBinLaden,
+  phnomPenh1975,
+  grenada1983,
+  chile1973,
+  ronaldReagan,
+  augustoPinochet,
+  salvadorAllende,
   september112001,
   babrakKarmal,
   bayOfPigs1961,
@@ -208,11 +214,13 @@ const ukraine2022Link: EraLink = {
 
 const episode: EraEpisode = {
   id: 'since-1945-wars',
-  title: 'Hungary, Czechoslovakia, New York, Iraq, Kabul, and Ukraine',
+  title: 'Hungary, Czechoslovakia, Chile, Grenada, New York, Iraq, Kabul, and Ukraine',
   monthLabel: 'November 1956 – February 2022',
   events: [
     hungary,
     czechoslovakia,
+    chile1973,
+    grenada1983,
     september112001,
     baghdad2003,
     kirkukMosul2003,
@@ -235,7 +243,7 @@ const episode: EraEpisode = {
   ],
   lines: [
     ...SINCE_1945_LINES,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'falklands_1982', 'september_11_2001', 'kabul_2021']).lines,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'falklands_1982', 'september_11_2001', 'kabul_2021']).lines,
     budapest1956Place,
     ukraine2022Place,
   ],
@@ -247,6 +255,9 @@ const episode: EraEpisode = {
     vladimirPutin,
     ashrafGhani,
     osamaBinLaden,
+    augustoPinochet,
+    salvadorAllende,
+    ronaldReagan,
     margaretThatcher,
     leopoldoGaltieri,
     jeremyMoore,
@@ -254,7 +265,7 @@ const episode: EraEpisode = {
   ],
   links: [
     ...SINCE_1945_LINKS,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'falklands_1982', 'september_11_2001', 'kabul_2021']).links,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'falklands_1982', 'september_11_2001', 'kabul_2021']).links,
     budapest1956Link,
     ukraine2022Link,
   ],
@@ -320,12 +331,12 @@ const israelInchonAfghanistan: EraEpisode = {
 
 const vietnam1967_1975: EraEpisode = {
   id: 'since-1945-vietnam-1967-1975',
-  title: 'The Six-Day War, Tet, Yom Kippur, Saigon, Entebbe, and Tehran',
+  title: 'The Six-Day War, Tet, Yom Kippur, Phnom Penh, Saigon, Entebbe, and Tehran',
   monthLabel: 'June 1967 – February 1979',
-  events: [sixDayWar1967, tetOffensive1968, yomKippur1973, saigon1975, entebbe1976, iran1979],
-  lines: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'yom_kippur_1973', 'saigon_1975', 'entebbe_1976', 'iran_1979']).lines,
+  events: [sixDayWar1967, tetOffensive1968, yomKippur1973, phnomPenh1975, saigon1975, entebbe1976, iran1979],
+  lines: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'yom_kippur_1973', 'phnom_penh_1975', 'saigon_1975', 'entebbe_1976', 'iran_1979']).lines,
   figures: [],
-  links: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'yom_kippur_1973', 'saigon_1975', 'entebbe_1976', 'iran_1979']).links,
+  links: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'yom_kippur_1973', 'phnom_penh_1975', 'saigon_1975', 'entebbe_1976', 'iran_1979']).links,
 };
 
 export const SINCE_1945 = {

@@ -1547,7 +1547,221 @@ export const osamaBinLaden: EraFigure = {
   ],
 };
 
+export const phnomPenh1975: EraEvent = {
+  id: 'phnom_penh_1975',
+  date: '1975-04-17',
+  precision: 'day',
+  title: 'Khmer Rouge take Phnom Penh',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Cambodia'],
+  figures: [],
+  note: 'One account says Premier Lon Nol resigned on 1 April and flew into exile, and it names Pol Pot among the commanders. The other keeps Lon Nol as the general whose army had fought since 1970 and does not name Pol Pot or that flight. A toll of about a tenth of the population in five years of fighting, and a later toll of hundreds of thousands, appear in the shorter account only. Those names, that departure, and those tolls are not used above.',
+  mapNote: 'Phnom Penh, the Cambodian capital that Khmer Rouge troops captured on 17 April 1975, when government forces surrendered.',
+  levels: {
+    primary: {
+      cause: 'From 1970 a civil war in Cambodia set the Khmer Rouge against the army of the Khmer Republic.',
+      what: 'On 17 April 1975 Khmer Rouge troops captured Phnom Penh, and the government’s forces surrendered.',
+      consequence: 'After the surrender the Khmer Rouge evacuated Phnom Penh and kept the capital in their hands.',
+    },
+    secondary: {
+      cause: 'Cambodia’s long internal war is the setting both pages give for the fall of the capital. From 1970 the Khmer Republic fought the communist insurgents who called themselves the Khmer Rouge. One page dates a March coup that year, names the republic’s general, and follows his army through five years of foreign military aid. The other page arrives in the last month, with the city already hemmed in and living on supplies flown in. What they share is a civil war that by April 1975 had brought the insurgents to the capital.',
+      what: 'The calendar day printed in each page is 17 April 1975. On that day Khmer Rouge troops took Phnom Penh. Soldiers of the government surrendered, and the republic lost its capital. One page calls the city a last stronghold and describes defences overrun after the ministers had tried to leave. The other states the capture and the surrender in a single stroke. Ministers, the attempted move, and the word stronghold are not common property. The action both pages carry is the fall of Phnom Penh, with a surrender the same day.',
+      consequence: 'The population was not left in the captured city. The Khmer Rouge evacuated Phnom Penh. One page says the order emptied the streets, apart from foreigners who sheltered in an embassy until the end of April. The other says the victors set about reordering society, and that a mass killing followed. The embassy, the later murders, and any count of the dead are not in both pages. The result they support is an emptied capital under the insurgents who had just accepted the surrender.',
+    },
+    university: {
+      cause: 'Two narratives reach 17 April through a war that had already lasted years, and they do not sketch that war with the same pencil. The shorter one opens in March 1970, when a general ousted a prince, proclaimed a republic, and with outside arms fought a communist movement for the whole country until his soldiers gave way. The longer one begins in the dry season of 1975, when the capital and a string of river towns were all the republic still held, and when food and munitions came up the Mekong until that route was cut. A prince, a March date, foreign weapons, and the river convoys each fail to appear twice. Stripped of those extras, the background is a Cambodian civil war in which communist insurgents pressed a republican army until the capital itself was the prize.',
+      what: 'Both narratives date the collapse to 17 April 1975, and both place it in the capital. Insurgent troops entered, and the forces that had held the city gave up. Beyond that sentence the detail splits. One narrative has the ministers evacuate in the hope of a new seat near the Thai frontier, then has the last ring of defence overrun, with prisoners taken to a stadium. The other does not name a frontier, a stadium, or a flight of ministers. It records troops of the communist movement taking the city and the government’s soldiers laying down their arms. The Thai border, the stadium, and the ministerial departure stay out. What remains is the capture of the capital on that April day, sealed by surrender.',
+      consequence: 'Neither narrative leaves the inhabitants in place once the arms had been laid down. The captors cleared the city. One narrative follows an order that sent the people out, with a foreign community penned in an embassy and sent on to Thailand at the end of the month, and it stops the civil war at the capture. The other turns from the evacuation to a remaking of society and to deaths from violence, hunger, and disease, numbered only there. Embassy, Thailand, the closing of the wider war, and those deaths are not a shared sentence. The outcome both will bear is the evacuated capital, held by the insurgents after the government’s surrender on 17 April 1975.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Fall_of_Phnom_Penh',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.history.com/this-day-in-history/april-17/cambodia-falls-to-the-khmer-rouge',
+      publisher: 'History.com',
+    },
+  ],
+};
+
+export const grenada1983: EraEvent = {
+  id: 'grenada_1983',
+  date: '1983-10-25',
+  precision: 'day',
+  title: 'United States forces invade Grenada',
+  kind: 'invasion',
+  fronts: ['americas'],
+  countries: ['United States', 'Grenada'],
+  figures: ['ronald_reagan'],
+  note: 'One account says the president ordered the troops in, and it gives about 1,000 Americans on the island, nearly 2,000 soldiers at the start, and a later combined total near 7,600 with Jamaica. The other gives 600 medical students, sets the landing at dawn, and says several Caribbean states joined. One names Bernard Coard as the man who had Maurice Bishop killed. The other names Hudson Austin among those removed. The counts, the dawn hour, and those two names are not used above.',
+  mapNote: 'Grenada, the Caribbean island that United States forces invaded on 25 October 1983.',
+  levels: {
+    primary: {
+      cause: 'Grenada had a new government after violent strife, and Americans on the island were said to be in danger.',
+      what: 'On 25 October 1983 United States forces invaded Grenada while Ronald Reagan was president.',
+      consequence: 'American troops occupied the island, and the government they had come against did not remain.',
+    },
+    secondary: {
+      cause: 'The invasion sits on a political rupture inside a small Caribbean state. One page says a Marxist successor had the previous leader killed and then faced protests. The other says strife inside the revolutionary government led to the house arrest and execution of the man who had held office. Both treat Americans on the island, students at a medical school among them, as the danger cited for action. Who killed whom, and how large the student group was, are not the same statement twice.',
+      what: 'The day both pages mark is 25 October 1983. United States forces invaded Grenada. One page says the president ordered them in to secure American nationals. The other says a coalition that included Caribbean partners landed, and that the operation carried an American codename. The order, the partners, and the codename are each printed once. President Ronald Reagan is named on both pages for that day, in the order to invade or in a meeting on the invasion. The course they share is the American landing on Grenada.',
+      consequence: 'The landing did not leave the old rulers in place. One page says the operation overthrew the government within a little more than a week. The other says it produced a military occupation within a few days, and that the coup’s leading figure was removed. The week, the few days, and that figure’s name do not match, so none is adopted. What both support is American troops on the island and a government that did not survive their arrival.',
+    },
+    university: {
+      cause: 'Each narrative explains the October landing by a crisis already under way on the island, and the crises are not copies. One begins in 1979, follows a leftist seizure of power and a growing tie to Cuba, then a further coup in which the new strongman had his predecessor assassinated and protesters met the regime with violence. The other starts from internal strife in the revolutionary government, an execution of the previous leader, and an appeal that brought neighbouring states to ask for help. Cuba, the year 1979, the appeal, and the neighbours are single-narrative details. Medical students, or American nationals more broadly, appear in both as the people whose danger was given as the reason to move. The prelude they sustain together is a violent change of rule in Grenada, with Americans on the island held out as being at risk.',
+      what: 'The shared date is 25 October 1983, when forces of the United States went into Grenada. One narrative has the president cite the threat to American nationals and order the troops to invade and secure them. The other has the landing at dawn, a codename, helicopters from Barbados, and paratroops, and it shows the president with Congress on the day of the invasion after he had said he felt compelled to act for the students. Dawn, Barbados, paratroops, and the codename fail to appear in both. The presidential order is the shorter narrative’s verb. The longer one attaches him to the decision and to the day. The action that survives the cut is the American invasion of the island on that October morning, under the president who had made the danger to Americans his reason.',
+      consequence: 'No narrative leaves the rulers who had just seized the island still governing after the troops were ashore. One says the operation succeeded in overthrowing the government, then turns to casualties and to a debate at home about why force had been used so soon after a disaster in Lebanon. The other speaks of occupation within a few days, of a deposed coup leader, and of Cuban personnel expelled. Lebanon, the casualty arithmetic, the expelled Cubans, and the exact span of days are not shared, so they stay out of the result. President Reagan’s part ends, in the common record, with the invasion he had justified by the danger to Americans. What remains is United States troops in occupation of Grenada, and a government that did not outlast their landing.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/United_States_invasion_of_Grenada',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.history.com/this-day-in-history/october-25/united-states-invades-grenada',
+      publisher: 'History.com',
+    },
+  ],
+};
+
+export const chile1973: EraEvent = {
+  id: 'chile_1973',
+  date: '1973-09-11',
+  precision: 'day',
+  title: 'Armed forces overthrow Allende',
+  kind: 'rising',
+  fronts: ['americas'],
+  countries: ['Chile'],
+  figures: ['augusto_pinochet', 'salvador_allende'],
+  note: 'One account says Allende apparently shot himself, and that a later autopsy found a single shot. The other says he died in the palace and that the circumstances remain disputed, though suicide is generally accepted. The manner is not stated above. A covert American effort to unseat him, and seventeen years of military rule, are each told in one account only.',
+  mapNote: 'Santiago, where Chile’s armed forces attacked the presidential palace of La Moneda on 11 September 1973.',
+  levels: {
+    primary: {
+      cause: 'President Salvador Allende led Chile, and the country’s armed forces turned against his government.',
+      what: 'On 11 September 1973 they attacked La Moneda, the presidential palace in Santiago.',
+      consequence: 'Allende died in the palace, and General Augusto Pinochet took power over Chile.',
+    },
+    secondary: {
+      cause: 'The September blow fell on an elected president. Both pages call Salvador Allende the president of Chile and describe a coup by the armed forces against his government. One page stresses that he had been the first elected Marxist leader in Latin America, and it spends many paragraphs on a foreign covert campaign to unseat him. The other page sets the coup inside a cold-war quarrel and names the movement that had supported him. The cause they share is the armed forces moving against President Allende.',
+      what: 'The day both pages give is 11 September 1973. Chile’s armed forces attacked the government in Santiago. Allende went to La Moneda, the presidential palace, which tanks and aircraft struck. One page has him inspect the defences with a rifle, then die as troops stormed the burning building. The other says he died in the palace during the coup and that the manner is still argued. The action both pages carry is the assault on La Moneda in Santiago, and the president’s death there.',
+      consequence: 'The elected government did not survive the day. A military junta took over, and General Augusto Pinochet stood at its head. One page calls him commander in chief of the armed forces and says he became dictator. The other says the junta government he led assumed power, and that political life was then suppressed. Dictator, the suppression, and the length of his rule are not in both pages. What they support is Pinochet in power in Chile after Allende’s death in the coup.',
+    },
+    university: {
+      cause: 'The narratives agree that the target of the September attack was the sitting president, and they disagree about how much of the back-story belongs in the frame. One follows Salvador Allende from a medical career and repeated campaigns to a plurality in 1970, then a foreign president’s order to stop him, with money and a secret service assigned to the task. The other treats the day as the overthrow of a popular-unity government in a wider cold-war setting, and it names outside patrons on the president’s side as well as on the officers’. A plurality, a secret budget, and those patrons each appear once. Allende’s office is the fact they share: he was president, and the armed forces rose against the government he headed.',
+      what: 'Printed in both narratives is 11 September 1973, and the place of the blow is Santiago. The armed forces put the country under military control and struck the presidential palace, La Moneda. One narrative has the president gather a loyal guard, walk the defences with a rifle, and die when the building was bombed and then stormed, the shot later tied to a weapon given by a foreign leader. The other says the only armed resistance in the capital was scattered, that he refused to surrender once he had reached the palace, and that he died there, with the exact circumstances still disputed. The guard, the rifle, the foreign weapon, and the dispute are single-narrative. The assault on La Moneda, and Allende’s death in it, are what both will carry.',
+      consequence: 'Power did not return to the elected ministers. A junta of the armed forces assumed control, with General Augusto Pinochet at its head. One narrative calls him commander in chief and dictator, and it alone gives the long span of that rule and the rounding up of supporters. The other says the junta suspended political activity and suppressed the parties that had stood with the fallen president. The span of years, the arrests, and the party names are not matched. Pinochet’s leadership of the military government, beginning as the coup succeeded and Allende lay dead, is the result the two narratives share.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/1973_Chilean_coup_d%27%C3%A9tat',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.history.com/this-day-in-history/september-11/allende-dies-in-coup',
+      publisher: 'History.com',
+    },
+  ],
+};
+
+export const ronaldReagan: EraFigure = {
+  id: 'ronald_reagan',
+  name: 'Ronald Reagan',
+  role: 'president',
+  country: 'United States',
+  allegiance: 'United States',
+  note: 'One page says he ordered the invasion to protect American nationals. The other says he felt compelled to act for the medical students, and that his administration mounted the intervention. The life keeps the president, the day, and the invasion.',
+  bio: {
+    primary: 'Ronald Reagan was president of the United States when its forces invaded Grenada on 25 October 1983.',
+    secondary: 'Ronald Reagan is the American president named for the invasion of Grenada on 25 October 1983. One page says he ordered the forces in, citing danger to American nationals on the island. The other says he felt compelled to act because of medical students there, and that his administration mounted the intervention. The life keeps the president, the day, and the landing. It does not choose between an order and a wider administration.',
+    university: 'Reagan’s part, as far as these pages walk together, is the presidency on the day United States forces went into Grenada. On 25 October 1983 the invasion took place. One narrative has him cite a threat to American nationals and order the troops to secure them. The other has him say he felt compelled to act for the students, and it shows him with Congress as the landing went ahead under his administration. The verb of command and the meeting are each told once. What remains is the president under whom the United States invaded Grenada that day.',
+  },
+  sources: [
+    {
+      url: 'https://www.history.com/this-day-in-history/october-25/united-states-invades-grenada',
+      publisher: 'History.com',
+    },
+    {
+      url: 'https://en.wikipedia.org/wiki/United_States_invasion_of_Grenada',
+      publisher: 'Wikipedia',
+    },
+  ],
+};
+
+export const augustoPinochet: EraFigure = {
+  id: 'augusto_pinochet',
+  name: 'Augusto Pinochet',
+  role: 'general',
+  country: 'Chile',
+  allegiance: 'Chile',
+  note: 'One page calls him commander in chief and dictator, and it gives him seventeen years. The other says the junta he led assumed power. The life keeps the general at the head of the military government after the coup.',
+  bio: {
+    primary: 'General Augusto Pinochet took power in Chile after the armed forces overthrew President Salvador Allende on 11 September 1973.',
+    secondary: 'Augusto Pinochet is the general both pages place at the head of Chile after the coup of 11 September 1973. One calls him commander in chief and says he became dictator when Allende died. The other says the military junta he led assumed power. The title of dictator and the length of his rule are not in both. This life keeps the general who led the military government that replaced Allende.',
+    university: 'Pinochet’s role in the record these pages share is the general who headed Chile once the coup had succeeded. On 11 September 1973 the armed forces overthrew President Salvador Allende, who died in the palace. One narrative names Pinochet commander in chief and says he became dictator. The other says a junta government led by him assumed power and then closed ordinary politics. Arrests after the day are left aside, because only one narrative speaks of rounding people up. What remains is the general at the head of the military government born of that coup.',
+  },
+  sources: [
+    {
+      url: 'https://www.history.com/this-day-in-history/september-11/allende-dies-in-coup',
+      publisher: 'History.com',
+    },
+    {
+      url: 'https://en.wikipedia.org/wiki/1973_Chilean_coup_d%27%C3%A9tat',
+      publisher: 'Wikipedia',
+    },
+  ],
+};
+
+export const salvadorAllende: EraFigure = {
+  id: 'salvador_allende',
+  name: 'Salvador Allende',
+  role: 'president',
+  country: 'Chile',
+  allegiance: 'Chile',
+  note: 'One page says he apparently shot himself. The other says the circumstances of his death are still disputed, though suicide is generally accepted. The life keeps the president who died in La Moneda during the coup.',
+  bio: {
+    primary: 'Salvador Allende was president of Chile on 11 September 1973, when he died in the palace as the armed forces took Santiago.',
+    secondary: 'Salvador Allende is the Chilean president both pages name for the coup of 11 September 1973. He went to La Moneda, the presidential palace in Santiago, and he died there as the armed forces attacked. One page says he shot himself. The other says the manner is still disputed. This life keeps the president, the palace, and his death. It does not settle how he died.',
+    university: 'Allende’s part, where the narratives agree, is the presidency that the September coup destroyed. On 11 September 1973 Chile’s armed forces attacked his government in Santiago. He was at La Moneda, and he died in the palace. One narrative has him take his own life as troops stormed the building. The other says he died there and that the circumstances remain disputed, even while suicide is widely accepted. The manner is told differently, so it stays out. What remains is the president who died in La Moneda when the armed forces took the capital.',
+  },
+  sources: [
+    {
+      url: 'https://www.history.com/this-day-in-history/september-11/allende-dies-in-coup',
+      publisher: 'History.com',
+    },
+    {
+      url: 'https://en.wikipedia.org/wiki/1973_Chilean_coup_d%27%C3%A9tat',
+      publisher: 'Wikipedia',
+    },
+  ],
+};
+
 const placed = [
+  placePoint(
+    'phnom_penh_1975_place',
+    'Phnom Penh',
+    'phnom_penh_1975',
+    '1975-04-17',
+    'Khmer Rouge',
+    'On 17 April 1975 Khmer Rouge troops captured Phnom Penh, and government forces surrendered.',
+    11.5682710,
+    104.9224426,
+    phnomPenh1975.sources,
+  ),
+  placePoint(
+    'santiago_1973_place',
+    'Santiago',
+    'chile_1973',
+    '1973-09-11',
+    'Chile',
+    'On 11 September 1973 Chile’s armed forces attacked La Moneda, the presidential palace in Santiago.',
+    -33.4376995,
+    -70.6510671,
+    chile1973.sources,
+  ),
   placePoint(
     'chosin_1950_place',
     'Hagaru-ri',
@@ -1861,15 +2075,16 @@ const placed = [
 
 const falklands1982March: EraLine = {
   id: 'falklands_1982_march',
-  name: 'San Carlos to Goose Green',
+  name: 'San Carlos to Stanley',
   from: '1982-04-02',
-  to: '1982-05-28',
+  to: '1982-06-14',
   domain: 'land',
   mover: 'Britain',
-  summary: 'British forces landed at San Carlos, then fought at Goose Green as the task force advanced across East Falkland.',
+  summary: 'British forces landed at San Carlos, fought at Goose Green, and then took Stanley.',
   waypoints: [
     { name: 'San Carlos', lat: -51.5747284, lng: -59.0324012 },
     { name: 'Goose Green', lat: -51.8276788, lng: -58.9728075 },
+    { name: 'Stanley', lat: -51.6930616, lng: -57.8565250 },
   ],
   sources: [
     { url: 'https://www.nam.ac.uk/explore/british-army-and-falklands-war', publisher: 'National Army Museum' },
@@ -1880,6 +2095,7 @@ const falklands1982March: EraLine = {
 const falklands1982MarchLinks: EraLink[] = [
   { lineId: 'falklands_1982_march', eventId: 'falklands_1982', at: 0 },
   { lineId: 'falklands_1982_march', eventId: 'falklands_1982', at: 1 },
+  { lineId: 'falklands_1982_march', eventId: 'falklands_1982', at: 2 },
 ];
 
 const inchonSeoul1950March: EraLine = {
