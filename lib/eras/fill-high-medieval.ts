@@ -1800,3 +1800,177 @@ export const alKamil: EraFigure = {
   ],
 };
 
+
+export const toledo1085: EraEvent = {
+  id: "toledo_1085",
+  date: "1085",
+  precision: "year",
+  title: "Conquest of Toledo",
+  kind: "siege",
+  fronts: ["iberia"],
+  countries: ["León"],
+  figures: ["alfonso_vi"],
+  note: "The siege narrative dates a surrender on 6 May 1085 and Alfonso’s entry on 25 May, names Yahya al-Qadir, and calls Alfonso king of León and Castile. The year list dates the occupation only to 1085, calls him Alfonso VI of Leon, and says he took the title Emperor of Toledo. The month, the defender’s name, Castile, and that title are not in both.",
+  mapNote: "Toledo is the city Alfonso VI conquered in 1085, so the point sits on the city itself.",
+  levels: {
+    primary: {
+      cause: "Alfonso VI, king of León, set out to take Toledo, the Muslim capital that stood against him.",
+      what: "In 1085 he conquered Toledo. The city fell, and Alfonso held it under his own rule.",
+      consequence: "Muslim rule in Toledo ended. The city passed to Alfonso VI, and the old holders lost it.",
+    },
+    secondary: {
+      cause: "Alfonso VI, monarch of León, turned his power against Toledo, a Muslim capital he meant to seize. The effort reached its end in 1085, when the city could no longer be kept from him. No common list of companions is printed, so none is repeated. A month, a second royal title, and the personal name of the last defender are each told in one notice only. The step the notices share is his decision, as monarch of León, to conquer that capital.",
+      what: "Possession changed in 1085. Alfonso took Toledo, and Muslim command of the capital ceased. One notice tells a wearing siege, and the other tells defeat followed by occupation, two wordings of a single result. No total of soldiers is copied. The course that stands is his conquest of Toledo in that year, with the city in his hands.",
+      consequence: "After the conquest the Muslim hold was finished and the monarch of León kept Toledo. Anything claimed as an extra title, and the personal fate of the defender, are not in both notices and are not used. Later fighting he met is a sequel, not this result. What remains is a capital that had left Muslim hands and rested with Alfonso.",
+    },
+    university: {
+      cause: "Alfonso VI is the sovereign of León whom the records set over the taking of Toledo. Muslim rulers still possessed that capital, and he resolved to seize it. The longer narrative calls the effort a campaign that closed in 1085. The year-by-year list says he defeated the Muslims and occupied the same city in that year. How many helpers rode with him, what the defender was called, and which extra style he took from the victory are not printed in both, so they are not the cause. What both records support is his choice, as sovereign of León, to take the Muslim capital of Toledo in 1085.",
+      what: "The operation closed when the capital changed hands. Alfonso came into control of Toledo in 1085, and Muslim possession ended. One narrative stresses a long reduction of the city, while the shorter list stresses defeat and occupation, and neither wording is discarded for the other. Days within the year, engines, and the size of either host stay out because they are not shared. The action both records will bear is the transfer of Toledo to Alfonso in 1085, the conquest completed and Muslim command gone.",
+      consequence: "Losing Toledo cost the Muslim rulers a capital, and Alfonso’s hold is the gain both records describe. A wider name for the peninsula struggle, and a dignity he is said to have drawn from the city, are each printed once and are not required here. Fighting in the next year is another story. The result that remains is narrower: Toledo had passed to the sovereign of León, and Muslim rule there had ended, in 1085.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Toledo_(1085)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const alnwick1174: EraEvent = {
+  id: "alnwick_1174",
+  date: "1174",
+  precision: "year",
+  title: "Battle of Alnwick",
+  kind: "battle",
+  fronts: ["british_isles"],
+  countries: ["Scotland", "England"],
+  figures: ["william_the_lion", "henry_ii"],
+  note: "The battle narrative dates the capture to 13 July 1174 and says Ranulf de Glanvill led the English party. The year list says English king Henry II captured William at Alnwick and released him when he recognised Henry’s authority. The July day and Ranulf’s name are not in both. The Treaty of Falaise, and the road home through Newcastle, are named in the battle narrative only.",
+  mapNote: "Alnwick is the town where William the Lion was captured in 1174, so the point sits on that town.",
+  levels: {
+    primary: {
+      cause: "William the Lion, king of Scotland, and Henry II, king of England, were the rulers whose men met at Alnwick.",
+      what: "In 1174 William was captured at Alnwick. An English force took the Scottish king prisoner.",
+      consequence: "He was afterwards released, once he had accepted the authority of Henry II.",
+    },
+    secondary: {
+      cause: "The Scottish monarch William the Lion and the English monarch Henry II are the two rulers named for the fight at Alnwick. In 1174 that fight made William a prisoner. Who stood at the head of the English party is not the same man in both notices, so no single officer is asserted. A day within the year, and castles visited on the way, belong to one notice only. The setting the notices share is Alnwick in 1174, with those two monarchs on opposite sides.",
+      what: "Capture is the event the notices agree on. At Alnwick in 1174 an English party took William prisoner. One notice puts a named knight in front of that party, and the year list puts Henry II there, so the English side is named and not a chosen officer. No total of men is copied. The course that stands is William’s capture at Alnwick in that year, while Henry II was king of England.",
+      consequence: "Prison ended in release. William was set free once he had acknowledged the English monarch’s authority. A titled settlement, and the road he took afterwards, appear in the battle narrative only. The year list says he was released when he recognised Henry’s authority. Submission, then freedom, is the result both notices give. The Scottish king’s bid closed when he accepted that authority and left captivity.",
+    },
+    university: {
+      cause: "William the Lion is the Scottish sovereign these records name at Alnwick, and Henry II is the English sovereign they name opposite him. The year is 1174. Nothing here depends on a route of castles or on a quarrel inside the English court, because those preliminaries are not in both records. The longer narrative builds a campaign and then a surprise at the town. The year list opens on the capture itself. The cause both records support is the meeting of the Scottish sovereign and the English crown at Alnwick in 1174.",
+      what: "Alnwick is where William was made a prisoner. An English force took him in 1174. Who should be called the captor is not agreed, and the disagreement is left standing rather than smoothed: one record names an officer of the party, and the other names the English sovereign. Because they do not name the same man, the capture is told as the work of an English force during Henry II’s reign, not as the deed of one officer. No tally of either host is copied. The action that remains is William’s capture at Alnwick in 1174.",
+      consequence: "Captivity ended when William yielded to Henry II. He accepted that sovereign’s authority and was then freed. One record gives a formal name to the settlement and a road home. The other says only that release followed recognition of Henry’s authority. The name of the settlement and the road are therefore left aside. What both records affirm is release after submission to Henry II. The Scottish effort that had brought William to Alnwick closed when he left captivity on those terms.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Alnwick_(1174)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const jerusalem1229: EraEvent = {
+  id: "jerusalem_1229",
+  date: "1229",
+  precision: "year",
+  title: "The recovery of Jerusalem",
+  kind: "diplomacy",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Holy Roman Empire", "Egypt"],
+  figures: ["frederick_ii"],
+  note: "The crusade narrative says the recovery involved very little fighting, names a treaty signing in February 1229 with al-Kamil, and speaks of about fifteen years of restored control. The year list says Frederick captured Jerusalem in 1229, made a peace with the Egyptians, fell ill, and went home. February, al-Kamil’s name, the fifteen years, and the illness are not in both.",
+  mapNote: "Jerusalem is the city Frederick II obtained in 1229, so the point sits on the city itself.",
+  levels: {
+    primary: {
+      cause: "Frederick II, Holy Roman emperor, led crusaders to the Holy Land to recover Jerusalem, which he claimed through marriage.",
+      what: "In 1229 Frederick obtained the city of Jerusalem and made a peace with the Egyptians.",
+      consequence: "Jerusalem returned to crusader rule under that peace, and the expedition had gained the city.",
+    },
+    secondary: {
+      cause: "The emperor Frederick II claimed Jerusalem’s crown through marriage and gathered crusaders for an expedition to the Holy Land. He went east to recover the city. A delay on the road is told in one list and not in the other, so the pause is not part of the cause used here. The bride’s name and a quarrel with the pope belong to one narrative only. The shared cause is his decision to lead crusaders east for Jerusalem.",
+      what: "The year 1229 is when Jerusalem changed hands again. Frederick obtained the city and concluded a peace with the Egyptians. One narrative stresses talk more than combat, and the year list speaks of capture together with the peace. A month, a coastal town, and the sultan’s personal name stay out. The course that stands is his acquisition of Jerusalem in 1229 together with that Egyptian peace.",
+      consequence: "Crusader authority returned to Jerusalem under the peace Frederick had made. How long the restored hold lasted, and whether sickness sent him home, are each printed once and are not used. Later loss of the city is another event. The result that remains is Jerusalem back in crusader hands in 1229, on the terms of the peace with the Egyptians.",
+    },
+    university: {
+      cause: "Frederick II is the Holy Roman emperor whom these records send toward Jerusalem. He asserted a claim to that crown through marriage and gathered crusaders for the passage to the Holy Land. Opposition that slowed him before he sailed is named in the year list alone. Negotiators and a dispute with the papacy belong to the longer narrative. The cause both records support is his choice to lead crusaders east so that Jerusalem, claimed through marriage, might be recovered.",
+      what: "Recovery and peace came together in 1229. The emperor secured Jerusalem and an agreement with the Egyptian side. The longer narrative calls the method diplomatic dealing. The year list uses the language of capture and then of a peace with the Egyptians. A month, the place of the signing, and the ruler’s personal name on the Egyptian side are not in both, so they are omitted. No strength is copied. The action that remains is Frederick’s acquisition of Jerusalem in 1229, bound up with peace with the Egyptians.",
+      consequence: "The holy city was once more under crusader authority. Frederick’s peace is what both records treat as part of that return, beside whatever verb they choose for the transfer itself. A term of years for the restored hold appears in only one narrative, and a sickness that sent the emperor home appears in only the other, so neither duration nor illness is stated. A later loss of the city is a different event. What stands is the restoration of crusader rule in Jerusalem in 1229 through the peace Frederick concluded with the Egyptians.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Sixth_Crusade", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const alfonsoVi: EraFigure = {
+  id: "alfonso_vi",
+  name: "Alfonso VI",
+  role: "ruler",
+  country: "León",
+  allegiance: "León",
+  note: "The year list calls him Alfonso VI the Valiant of Leon and says he took the title Emperor of Toledo. The siege narrative calls him Alfonso VI of León and Castile and dates the fall to May 1085. The nickname, Castile, the month, and the imperial title are not in both.",
+  bio: {
+    primary: "Alfonso VI, king of León, conquered the Muslim capital of Toledo in 1085 and took the city into his own hands.",
+    secondary: "He was monarch of León when Toledo, a Muslim capital, fell to him. In 1085 he conquered the city and held it. The Muslim rulers lost the place. A second kingdom in his title, and a style drawn from the city, are not in both notices. The life they share is the monarch of León who took Toledo in 1085.",
+    university: "Alfonso VI is the sovereign of León whom both records credit with the conquest of Toledo in 1085. One says he defeated the Muslims and occupied the city. The other sets a Leónese conquest of that capital in the same year. A nickname, a second kingdom, a month, and an older name for the city’s past are each single wordings and are not used. What both affirm is his royal command in León and his taking of Toledo in 1085, the act that moved the city out of Muslim hands.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Toledo_(1085)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const williamTheLion: EraFigure = {
+  id: "william_the_lion",
+  name: "William the Lion",
+  role: "ruler",
+  country: "Scotland",
+  allegiance: "Scotland",
+  note: "The battle narrative dates the capture to 13 July 1174, names Ranulf de Glanvill, and calls the settlement the Treaty of Falaise. The year list names the Battle of Alnwick, Henry II, and a release when William recognised Henry’s authority. The day, Ranulf, and the treaty’s name are not in both.",
+  bio: {
+    primary: "William the Lion, king of Scotland, was captured at Alnwick in 1174 and later released after he accepted Henry II’s authority.",
+    secondary: "He was the Scottish monarch taken prisoner at Alnwick in 1174. An English force made the capture while Henry II wore the English crown. William was afterwards released, once he had recognised that monarch’s authority. A day within the year, the officer named at the head of the party, and a titled compact belong to single notices. The life they share is the monarch who was captured at Alnwick and then freed after submission.",
+    university: "William the Lion is the name both records use for the Scottish sovereign captured at Alnwick in 1174. The longer narrative builds a campaign up to a surprise at that town. The year list compresses the war into the capture itself, which it attributes to Henry II, and into a release once William recognised that sovereign’s authority. Who rode at the head of the English party, the day, and the formal name of the settlement are not common. What both affirm is his capture at Alnwick in 1174 and his release after he accepted Henry II’s authority.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Alnwick_(1174)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const henryIi: EraFigure = {
+  id: "henry_ii",
+  name: "Henry II",
+  role: "ruler",
+  country: "England",
+  allegiance: "England",
+  note: "The year list says Henry II captured William at Alnwick. The battle narrative says Ranulf de Glanvill led the party that took William, and that Henry II was the English king whose authority William later accepted. Personal command on the field is not in both.",
+  bio: {
+    primary: "Henry II was king of England when William the Lion was captured at Alnwick in 1174 and later released under his authority.",
+    secondary: "He wore the English crown when the Scottish monarch was taken at Alnwick. In 1174 William the Lion was made a prisoner there. One notice says Henry himself made the capture, and the battle narrative gives the lead of the party to another man, so no captor is picked. William’s later release rested on accepting Henry’s authority. The life they share is the English monarch under whom that capture and that submission took place.",
+    university: "Henry II is the English sovereign named in both records of the Alnwick capture. One record assigns the seizure to a party under another leader. The year list says William was captured by Henry II at Alnwick and released when he recognised Henry’s authority. Personal presence on the field is therefore not asserted, because the records do not agree on it. A birth year and other fields of his reign are outside this life. What both affirm is that he was sovereign of England in 1174, that William was captured at Alnwick during his reign, and that release followed William’s acceptance of his authority.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Alnwick_(1174)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const frederickIi: EraFigure = {
+  id: "frederick_ii",
+  name: "Frederick II",
+  role: "ruler",
+  country: "Holy Roman Empire",
+  allegiance: "Holy Roman Empire",
+  note: "The year list calls him Holy Roman emperor, says he claimed Jerusalem through marriage, captured the city in 1229, made peace with the Egyptians, and fell ill. The crusade narrative also calls him king of Sicily and says the recovery involved very little fighting. Sicily, the illness, and the scarcity of combat are not in both.",
+  bio: {
+    primary: "Frederick II, Holy Roman emperor, obtained Jerusalem in 1229, claimed through marriage, and made a peace with the Egyptians.",
+    secondary: "He was Holy Roman emperor when he led crusaders toward Jerusalem, a crown he claimed through marriage. In 1229 he obtained the city and concluded a peace with the Egyptians. A delay on the road and a later sickness are not in both notices. The life they share is the emperor who restored Jerusalem to crusader hands in 1229 by that peace.",
+    university: "Frederick II is the Holy Roman emperor both records place at the centre of the recovery of Jerusalem in 1229. The year list says he claimed the city’s crown through marriage, led crusaders to the Holy Land, captured Jerusalem, and made peace with the Egyptians. The crusade narrative credits his dealing with the Egyptian side for the kingdom’s renewed hold on the city. A sickness after the peace, and a scarcity of combat, are not in both, so the life does not depend on them. What both affirm is his imperial leadership of the expedition, the marriage claim, and his acquisition of Jerusalem in 1229 together with peace with the Egyptians.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Sixth_Crusade", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};

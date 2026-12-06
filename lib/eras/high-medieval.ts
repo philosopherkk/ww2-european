@@ -2,7 +2,9 @@ import {
   acre1191,
   ainJalut1260,
   alKamil,
+  alfonsoVi,
   alfonsoViii,
+  alnwick1174,
   alpArslan,
   antioch1098,
   arsuf1191,
@@ -19,13 +21,16 @@ import {
   enricoDandolo,
   evesham1265,
   frederickBarbarossa,
+  frederickIi,
   godfreyOfBouillon,
   guyOfLusignan,
   hattin1187,
   henryIEngland,
+  henryIi,
   henryIii,
   hulagu,
   jerusalem1099,
+  jerusalem1229,
   kitbuqa,
   kublaiKhan,
   lasNavas1212,
@@ -52,7 +57,9 @@ import {
   tagliacozzo1268,
   thurstanOfYork,
   tinchebray1106,
+  toledo1085,
   urbanIi,
+  williamTheLion,
   yamen1279,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
@@ -572,6 +579,45 @@ const acreDamietta1221: { line: EraLine; links: EraEpisode['links'] } = {
   ],
 };
 
+const toledo1085Point = battlePoint(
+  'toledo_1085_place',
+  'Toledo',
+  'toledo_1085',
+  '1085',
+  'León',
+  'In 1085 Alfonso VI, king of León, conquered Toledo and took the Muslim capital into his own hands.',
+  39.8558913,
+  -4.0242650,
+  'land',
+  toledo1085.sources,
+);
+
+const alnwick1174Point = battlePoint(
+  'alnwick_1174_place',
+  'Alnwick',
+  'alnwick_1174',
+  '1174',
+  'England',
+  'In 1174 William the Lion was captured at Alnwick and later released after he accepted Henry II’s authority.',
+  55.4133398,
+  -1.7072354,
+  'land',
+  alnwick1174.sources,
+);
+
+const jerusalem1229Point = battlePoint(
+  'jerusalem_1229_place',
+  'Jerusalem',
+  'jerusalem_1229',
+  '1229',
+  'Crusaders',
+  'In 1229 Frederick II obtained Jerusalem, which he claimed through marriage, and made a peace with the Egyptians.',
+  31.7788472,
+  35.2257856,
+  'land',
+  jerusalem1229.sources,
+);
+
 const askalon1099Point = battlePoint(
   'askalon_1099_place',
   'Ascalon',
@@ -812,6 +858,33 @@ export const HIGH_MEDIEVAL = {
       lines: [acreDamietta1221.line],
       figures: [alKamil],
       links: acreDamietta1221.links,
+    },
+    {
+      id: 'toledo-1085',
+      title: 'Conquest of Toledo',
+      monthLabel: '1085',
+      events: [toledo1085],
+      lines: [toledo1085Point.line],
+      figures: [alfonsoVi],
+      links: toledo1085Point.links,
+    },
+    {
+      id: 'alnwick-1174',
+      title: 'Battle of Alnwick',
+      monthLabel: '1174',
+      events: [alnwick1174],
+      lines: [alnwick1174Point.line],
+      figures: [williamTheLion, henryIi],
+      links: alnwick1174Point.links,
+    },
+    {
+      id: 'jerusalem-1229',
+      title: 'The recovery of Jerusalem',
+      monthLabel: '1229',
+      events: [jerusalem1229],
+      lines: [jerusalem1229Point.line],
+      figures: [frederickIi],
+      links: jerusalem1229Point.links,
     },
   ] as EraEpisode[],
 };
