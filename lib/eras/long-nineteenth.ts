@@ -53,6 +53,8 @@ import {
   maiwand1880,
   maiwand1880Links,
   kandaharMaiwand1880,
+  heratMaiwand1880,
+  heratMaiwand1880Links,
   menelikIi,
   mikhailKutuzov,
   muradBey,
@@ -440,9 +442,9 @@ const fill: EraEpisode = {
   title: 'The Little Bighorn, Maiwand, and Omdurman',
   monthLabel: 'June 1876 – September 1898',
   events: [littleBighorn1876, maiwand1880, omdurman1898],
-  lines: [...mapFor(['omdurman_1898']).lines, littleBighorn1876Place, kandaharMaiwand1880],
+  lines: [...mapFor(['omdurman_1898']).lines, littleBighorn1876Place, kandaharMaiwand1880, heratMaiwand1880],
   figures: [georgeCuster, sittingBull, crazyHorse, ayubKhan, burrows, herbertKitchener],
-  links: [...mapFor(['omdurman_1898']).links, ...littleBighorn1876Links, ...maiwand1880Links],
+  links: [...mapFor(['omdurman_1898']).links, ...littleBighorn1876Links, ...maiwand1880Links, ...heratMaiwand1880Links],
 };
 
 const aliwal: EraEpisode = {
