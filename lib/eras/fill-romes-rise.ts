@@ -715,13 +715,191 @@ export const ticinus218: EraEvent = {
   ],
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [saguntum219, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190];
 
-export const ROMES_RISE_FIGURES: EraFigure[] = [scipioAfricanus];
+/**
+ * Ilipa, -206. Wikipedia Battle of Ilipa and the Britannica life of Scipio Africanus
+ * both print 206 and Alcalá del Río. Spring, Esquivel, and Gades are one page each.
+ */
+export const ilipa206: EraEvent = {
+  id: 'ilipa_206',
+  date: '-206',
+  precision: 'year',
+  title: 'Scipio destroys the Carthaginian armies at Ilipa',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: ['scipio_africanus'],
+  note: 'Both pages date the battle to 206 BC and place Ilipa at Alcalá del Río, near Seville. Spring, a camp near Esquivel, and the claim that the victory permanently ended Carthaginian rule in Iberia are in the battle narrative. A dawn deployment, veterans on the wings, and the taking of Gades are in the life of Scipio. Infantry and elephant totals are in the battle narrative only.',
+  mapNote: 'Ilipa, at the town now called Alcalá del Río near Seville, where Scipio Africanus destroyed the Carthaginian armies in Spain in 206 BC.',
+  levels: {
+    primary: {
+      cause: 'In 206 BC two Carthaginian armies still stood in Spain, under Hasdrubal, son of Gisco, and Mago. Scipio Africanus fought them at Ilipa.',
+      what: 'After several days of skirmishing he broke their line. The armies of Hasdrubal, son of Gisco, and of Mago were destroyed, and both commanders fled.',
+      consequence: 'Carthage no longer had a field army in Spain. The defeat at Ilipa closed the Spanish war Scipio had set himself to finish.',
+    },
+    secondary: {
+      cause: 'In 206 BC Scipio brought two Carthaginian armies to battle at Ilipa. They were commanded by Hasdrubal, son of Gisco, and by Mago. Both pages place that ground at Alcalá del Río, near Seville. One page says he had declined to chase the commander who had already left for Italy. The longer battle narrative adds Iberian and Numidian allies on the Carthaginian side. The shared cause is Scipio’s decision to fight those armies in Spain.',
+      what: 'The armies watched one another for several days and fought only lightly. Then the Romans changed the pattern and won. One page has Scipio come up at dawn, put veterans on the wings, and leave Spanish allies to hold the centre. The battle narrative says he surprised the host and routed it. Hasdrubal and Mago escaped. Dawn, the wing attack, and the Spanish allies are one page’s tactics. Surprise after days of skirmishing, and the ruin of both armies, are told by both.',
+      consequence: 'Those armies did not fight again in Spain. One page says the victory permanently ended Carthaginian rule in Iberia and cut off silver and recruits for Italy. The other says Scipio afterwards secured Gades. Silver, the word permanently, and Gades each sit on a single page. What both allow is the destruction of the Carthaginian armies at Ilipa in 206 BC.',
+    },
+    university: {
+      cause: 'Two Carthaginian armies were still in Spain after Hasdrubal Barca had left for Italy. Scipio’s task, in the life of the general, was to defeat the forces that remained. The battle page reaches Ilipa after that departure and after fresh troops had come from Carthage. The year both pages print is 206 BC, and the place both name is Ilipa, identified with Alcalá del Río beside Seville. A battle sketch adds the season spring and a camp near Esquivel. A life of the general does not. Season and village stay with the sketch. The cause in common is the decision to fight the armies still in Spain.',
+      what: 'Contact lasted several days before the decision. Light fighting and a show of routine gave way to a sudden Roman assault. The biographical page describes a dawn deployment, veterans thrown wide, and unreliable local allies pinning the enemy mass. The battle page records surprise and a decisive beating, then the flight of Hasdrubal and Mago. Elephant counts, infantry totals, and the dawn diagram are not printed twice, so they are not treated as common fact. The action both describe is the breaking of those two armies at Ilipa.',
+      consequence: 'Spain ceased to be a Carthaginian base for the Italian war. The battle page calls the result the permanent end of Carthaginian rule in Iberia. The life says the armies were destroyed and that Gades was then secured. Neither claim is copied into the other page, and neither numeral of strength is shared. Setting those extras aside, both leave Scipio victorious at Ilipa and the Carthaginian field forces in Spain finished in 206 BC.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ilipa', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Scipio-Africanus', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
 
-export const ROMES_RISE_LINES: EraLine[] = [saguntum219Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place];
+const ilipa206Place: EraLine = {
+  id: 'ilipa_206_place',
+  name: 'Ilipa',
+  from: '-206',
+  to: '-206',
+  domain: 'land',
+  mover: 'Roman Republic',
+  summary: 'In 206 BC Scipio Africanus destroyed the remaining Carthaginian field armies at Ilipa, the town now called Alcalá del Río near Seville.',
+  waypoints: [{ name: 'Alcalá del Río', lat: 37.5180979, lng: -5.9820180 }],
+  sources: ilipa206.sources,
+};
+
+/**
+ * Thapsus, -46. Wikipedia Battle of Thapsus and Britannica Battle of Thapsus both
+ * print 46 BC, the siege, Metellus Scipio, and Cato’s death at Utica. The day and
+ * the modern town are not shared, so no point is attached.
+ */
+export const thapsus46: EraEvent = {
+  id: 'thapsus_46',
+  date: '-46',
+  precision: 'year',
+  title: 'Caesar defeats Metellus Scipio at Thapsus',
+  kind: 'battle',
+  fronts: ['maghreb'],
+  countries: ['Roman Republic'],
+  figures: ['julius_caesar'],
+  note: 'Both pages set the battle in 46 BC at the seaport of Thapsus and say Caesar defeated the army of Metellus Scipio, and that Cato at Utica killed himself. They do not agree the day. The battle narrative prints 6 April 46 BC on the Julian calendar, and a footnote on that page moves the Julian day to 7 February, while the encyclopaedia prints 6 February 46 BC and also calls it Julian. The year alone is used. Ras Dimas is the battle narrative’s modern name. The encyclopaedia places the port about five miles east of Teboulba, so the two modern descriptions are not one town. Troop totals, the number killed, and the three weeks are encyclopaedia only.',
+  mapNote: 'Thapsus, a seaport on the African coast, where Caesar defeated Metellus Scipio in 46 BC. One account calls the site modern Ras Dimas. The other places the harbour east of present-day Teboulba.',
+  levels: {
+    primary: {
+      cause: 'In 46 BC, in the Roman civil war, Julius Caesar besieged the African seaport of Thapsus. Metellus Scipio brought an army to relieve the port.',
+      what: 'Caesar’s army defeated the force Scipio had brought up. The relieving line failed, and Caesar held the field at Thapsus.',
+      consequence: 'The defeat left Caesar the winner of the African fighting. Cato, who held Utica, killed himself rather than surrender.',
+    },
+    secondary: {
+      cause: 'The civil war between Caesar’s side and the opposing Roman party had reached Africa. Caesar invested the seaport of Thapsus. Metellus Scipio brought an army to raise that siege. One page dates the battle to 6 April 46 BC on the Julian calendar. The other dates it to 6 February 46 BC, also called Julian. The year 46 BC is the date both print. The cause they share is Caesar’s siege and Scipio’s attempt to break it.',
+      what: 'The relieving army drew up to approach the city, and Caesar’s men went forward. One page says officers could not restrain their soldiers, who then overwhelmed the enemy and killed about 10,000. The battle narrative describes marshes and a forced choice of approach, and elephants that panicked. Troop totals, the marsh, and the elephants are one page or the other. What both record is that Caesar’s army beat Metellus Scipio’s at Thapsus in 46 BC.',
+      consequence: 'Resistance in Roman Africa collapsed after the field was lost. Cato, who commanded at Utica, took his own life rather than yield. One page says Caesar had conquered Roman Africa within three weeks. The other follows Cato’s death and Scipio’s attempt to reach Spain. The three weeks and the Spanish flight are single pages. The result both support is Caesar’s victory and Cato’s suicide at Utica.',
+    },
+    university: {
+      cause: 'Africa was the theatre of the civil war still being fought in 46 BC. Caesar sat down before Thapsus, a seaport on that coast, and Metellus Scipio marched to relieve the town. The calendar is not agreed. A battle article prints 6 April 46 BC and calls it Julian, while an encyclopaedia article prints 6 February 46 BC and also calls it Julian. A footnote on the battle article even shifts the Julian day to 7 February. No day is therefore used. The year both articles print, 46 BC, is the date of the siege and of the relief attempt.',
+      what: 'Scipio meant to break the blockade along a narrow approach to the port. Caesar’s army did not wait out a long standoff, and the opposing line failed. The encyclopaedia gives large legionary totals and a slaughter after the officers lost control. The battle article spends its space on walls of circumvallation, a marsh, and elephants that turned on their own ranks. Those arrangements and those numerals are not common text. The engagement both describe is Caesar’s men beating the army Scipio had brought to Thapsus.',
+      consequence: 'Utica did not outlast the news from the field. Cato commanded there and chose death over surrender, a fact both articles state. The encyclopaedia then gives Caesar three weeks in which Roman Africa was conquered. The battle article follows the suicide and a failed escape toward Spain. Timing of the conquest and the escape route stay on the page that prints them. What remains is a defeat of Scipio at Thapsus and the end of Cato’s resistance at Utica in 46 BC.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Thapsus', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Thapsus', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+/**
+ * Arausio, 6 October 105 BC. Wikipedia Battle of Arausio and Britannica Battle of Arausio
+ * both print that day and Orange. Caepio’s attack during Mallius’s talks is in both.
+ */
+export const arausio105: EraEvent = {
+  id: 'arausio_105',
+  date: '-105-10-06',
+  precision: 'day',
+  title: 'The Cimbri and the Teutoni destroy two Roman armies at Arausio',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Roman Republic', 'Cimbri'],
+  figures: ['quintus_servilius_caepio', 'gnaeus_mallius_maximus'],
+  note: 'Both pages date the defeat to 6 October 105 BC and identify Arausio with Orange in southern France. Both name Quintus Servilius Caepio and Gnaeus Mallius Maximus, and both say Caepio attacked during Mallius’s negotiations. The battle narrative places the field between the town and the Rhône, calls the loss worse than Cannae, and gives totals as high as 80,000 legionaries. The encyclopaedia says Mallius was sent from Italy and gives no totals. Both pages say the Cimbri and the Teutoni did not march into Italy at once, and both link the disaster to Marius’s consulships and his army reforms.',
+  mapNote: 'Arausio, the town now called Orange in southern France, where the Cimbri and the Teutoni destroyed two Roman armies on 6 October 105 BC.',
+  levels: {
+    primary: {
+      cause: 'In 105 BC the Cimbri and the Teutoni met two Roman armies at Arausio, now Orange in southern France.',
+      what: 'On 6 October the proconsul Caepio attacked the Cimbri while the consul Mallius was still negotiating. Both Roman armies were destroyed.',
+      consequence: 'The invaders did not march on into Italy at once. The disaster brought Gaius Marius repeated consulships and a reform of the army.',
+    },
+    secondary: {
+      cause: 'The Cimbri and the Teutoni were in Gaul. Rome answered with two separate armies near Arausio, the town both pages identify with Orange in southern France. Proconsul Quintus Servilius Caepio commanded one. Consul Gnaeus Mallius Maximus commanded the other. One page says Mallius had been sent from Italy that year to reinforce Caepio. The other says he led legions north. The reinforcement and the word Italy belong to one page. The cause both print is two Roman armies facing those tribes at Arausio in 105 BC.',
+      what: 'Mallius opened talks with the invaders. While the talks continued, Caepio attacked the Cimbri on 6 October. His force was destroyed, and the consul’s army was pulled into the same defeat. One page calls the blow a unilateral assault on the camp and blames haste. The other says simply that he attacked during the negotiations and was overwhelmed. Camp, haste, and any count of dead are one page’s additions. The course both give is Caepio’s attack on 6 October and the loss of both armies.',
+      consequence: 'The victors did not go straight into Italy, and Rome had time to recover. The scale of the loss forced new commands. Both pages connect the disaster with the repeated consulships of Gaius Marius and with his army reforms. One page calls Arausio worse than Cannae and doubts how sudden the reforms were. The other names no comparison and no doubt. Cannae and the doubt stay aside. The consequence they share is a pause before Italy and Marius’s reformed army.',
+    },
+    university: {
+      cause: 'The crisis sat on the Rhône only in the longer telling. What both pages establish is a collision in southern Gaul in 105 BC, at Arausio, now Orange. Migratory Cimbri and Teutoni were already in Gaul. Rome’s reply was divided: a proconsul, Quintus Servilius Caepio, and a consul, Gnaeus Mallius Maximus, each with an army, and no single command. An encyclopaedia has the consul sent from Italy as a reinforcement. A battle narrative has him leading legions north while another magistrate stayed in Rome. Those journeys are not the same sentence. The cause in common is the divided Roman force in front of the migrants.',
+      what: 'Negotiation and assault fell on the same day and undid both camps. Mallius was treating with the tribes. Caepio struck the Cimbri anyway, on 6 October 105 BC, and the strike failed. The consul’s troops were then drawn in and destroyed with the proconsul’s. A battle narrative speaks of a hasty charge against a camp and of annihilation. An encyclopaedia speaks of an attack during talks and of an overwhelmed column. Neither version’s dead-count is printed by the other, so no total is given. The shared action is the mistimed attack and the loss of the two armies.',
+      consequence: 'Italy was not entered on the heels of the victory. That pause is explicit in both pages, and it is what let Rome elect again. The wreckage at Orange produced the successive consulships of Marius and the rebuilding of the legions associated with his name. A comparison with Cannae, and a doubt about how abrupt the reforms were, appear in the battle narrative alone. They are not repeated as fact. The lasting result both pages allow is Marius’s run of consulships and the army reform that followed Arausio.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Arausio', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Arausio', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const arausio105Place: EraLine = {
+  id: 'arausio_105_place',
+  name: 'Arausio',
+  from: '-105-10-06',
+  to: '-105-10-06',
+  domain: 'land',
+  mover: 'Cimbri',
+  summary: 'On 6 October 105 BC the Cimbri and the Teutoni destroyed two Roman armies near Arausio, the town now called Orange in southern France.',
+  waypoints: [{ name: 'Orange', lat: 44.1371311, lng: 4.8078783 }],
+  sources: arausio105.sources,
+};
+
+export const quintusServiliusCaepio: EraFigure = {
+  id: 'quintus_servilius_caepio',
+  name: 'Quintus Servilius Caepio',
+  role: 'proconsul',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Both pages name him proconsul at Arausio on 6 October 105 BC and say he attacked the Cimbri while Mallius was negotiating, and that his army was destroyed. A hasty assault on a camp is the battle narrative’s detail. The encyclopaedia says he was overwhelmed and that the consul’s army was then destroyed as well.',
+  bio: {
+    primary: 'Quintus Servilius Caepio was proconsul in Gaul. On 6 October 105 BC he attacked the Cimbri at Arausio during his colleague’s negotiations, and his army was destroyed.',
+    secondary: 'Caepio held a proconsular command when the Cimbri and the Teutoni were in southern Gaul. At Arausio, now Orange, he had one Roman army and the consul Gnaeus Mallius Maximus had another. Mallius was negotiating. On 6 October 105 BC Caepio attacked the Cimbri anyway. The attack failed, and his force was wiped out. One page calls it a hasty assault on a camp. The other says he was overwhelmed while talks were still open. The life both support is the proconsul whose blow on that day began the destruction of both armies.',
+    university: 'He is the proconsul of 105 BC whose name both pages set beside the disaster at Arausio. The town is the place now called Orange. A consul, Mallius, was treating with the Cimbri. Caepio would not wait. He attacked on 6 October, and the column he led was destroyed. The battle narrative stresses haste and a camp. The encyclopaedia stresses that negotiations were still under way and that the consul’s army was then dragged into the same ruin. No shared numeral of his dead is printed. What both affirm is his decision to fight on that October day and the loss of the army he commanded.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Arausio', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Arausio', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const gnaeusMalliusMaximus: EraFigure = {
+  id: 'gnaeus_mallius_maximus',
+  name: 'Gnaeus Mallius Maximus',
+  role: 'consul',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Both pages name him consul and say his army was destroyed at Arausio on 6 October 105 BC after Caepio attacked during negotiations. The encyclopaedia says he was sent from Italy to reinforce Caepio. The battle narrative says he led the legions north and calls him inexperienced. Those extras are not printed in both pages.',
+  bio: {
+    primary: 'Gnaeus Mallius Maximus was consul in 105 BC. He was negotiating with the Cimbri at Arausio when his colleague attacked, and his own army was destroyed with the other.',
+    secondary: 'Mallius was the consul paired with the proconsul Caepio against the Cimbri and the Teutoni. Both pages put him at Arausio, now Orange, on 6 October 105 BC. He opened negotiations with the invaders. Caepio attacked during those talks, and Mallius’s army was drawn into the defeat and destroyed. One page says he had been sent from Italy to reinforce Caepio. The other says he led the legions north. The march is not told the same way. The life both allow is the consul who was still talking when the armies were lost.',
+    university: 'The consul of 105 BC is the second Roman commander at Arausio, and both pages name him Gnaeus Mallius Maximus. His part was talk, not the first blow. He negotiated with the Cimbri while Caepio struck them on 6 October. Once that attack collapsed, the consul’s troops were pulled into the fighting and destroyed. An encyclopaedia has him sent from Italy as a reinforcement. A battle narrative has an inexperienced consul leading legions north. Italy, inexperience, and reinforcement are not one shared sentence. The career both pages give him is command of the army that died because the proconsul would not wait.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Arausio', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Arausio', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105];
+
+export const ROMES_RISE_FIGURES: EraFigure[] = [scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
+
+export const ROMES_RISE_LINES: EraLine[] = [saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
+  { lineId: 'ilipa_206_place', eventId: 'ilipa_206', at: 0 },
+  { lineId: 'arausio_105_place', eventId: 'arausio_105', at: 0 },
   { lineId: 'saguntum_219_place', eventId: 'saguntum_219', at: 0 },
   { lineId: 'numantia_133_place', eventId: 'numantia_133', at: 0 },
   { lineId: 'magnesia_190_place', eventId: 'magnesia_190', at: 0 },
