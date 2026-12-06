@@ -1082,7 +1082,75 @@ const olynthus348Place: EraLine = {
   sources: olynthus348.sources,
 };
 
+export const mantinea362: EraEvent = {
+  id: 'mantinea_362',
+  date: '-362',
+  precision: 'year',
+  kind: 'battle',
+  title: 'Epaminondas is killed at Mantinea',
+  fronts: ['greece_and_aegean'],
+  countries: ['Thebes', 'Sparta'],
+  figures: ['epaminondas'],
+  note: 'The year 362 is printed by both records. The battle narrative alone gives the day as 4 July, and it alone calls the result a strategic draw and names the heirs who died with him. The short life calls Mantinea a repeated success and says that, once he had been killed, Sparta was no longer a great power. The mortal wound, the spear, and the halted pursuit belong to the longer battle and life narratives.',
+  mapNote:
+    'Mantinea in Arcadia, in the central Peloponnese, where the Theban army fought in 362 and Epaminondas was killed. The marked ground is the municipal unit that still carries that name. No second town is shared as a stage of this fight.',
+  levels: {
+    primary: {
+      cause: 'Sparta had long led the cities of Greece, and Thebes under Epaminondas had already broken a Spartan army. He then brought a Theban force into the Peloponnese.',
+      what: 'In 362 that force fought at Mantinea. Epaminondas was killed in the battle.',
+      consequence: 'His death left Sparta weaker than before his wars, and Thebes lost the man who had led the army.',
+    },
+    secondary: {
+      cause: 'Greek politics changed once the Theban wing won at Leuctra. During the summer of 371 Cleombrotus brought a large host into Boeotia and met that wing on the field, where the slanted mass broke his ranks. The same commander afterwards crossed south into Messenia, and came again for another campaign on that peninsula.',
+      what: 'The later action is Mantinea in 362, a second battle in the short life and a great engagement in the longer narrative. Both record that the Theban leader died there. The life calls the result a success he repeated and did not survive. The narrative records a mortal wound while he pressed forward with the troops, after which the pursuit stopped.',
+      consequence: 'Readers are left with a dead Theban leader and a Spartan polity that could no longer claim its old primacy. One telling treats that loss of rank as his lasting inheritance. The other adds that the winning city also lost its drive once the general and the men meant to follow him were gone.',
+    },
+    university: {
+      cause: 'The Boeotian ascendancy that reached Mantinea had been built on a tactical innovation and a social rupture. At Leuctra in the summer of 371 the Theban formation was drawn up at an angle so that weight fell on one section of the opposing line, and the Spartan ranks gave way. The sequel was not another pitched meeting in Boeotia but a southern policy: an invasion of the peninsula and a settlement of Messenia. Those two acts are what made a further campaign in the central peninsula possible.',
+      what: 'Mantinea in 362 is the last action. A biographical sketch says he repeated his earlier success and was killed during that second battle. A campaign narrative says that, pressing forward with the troops, he was hit and mortally wounded, and that the side he had led then made no effort to pursue. The weapon and the names of men marked to succeed him are carried by the longer pages alone, so they stay outside the shared course. What both pages affirm is the place, the year, his command, and his death on the field.',
+      consequence: 'The political result is told in two registers that do not cancel each other. The sketch treats his death as closing a career whose inheritance was that Sparta ceased to be a great power. The campaign narrative stresses the other loss: without him, Thebes could not keep the initiative its victories had created, and the Spartan side was weakened by yet another defeat. Neither page offers a shared count of the dead. The durable point is that the man who had broken Spartan ranks at Leuctra died at Mantinea, and that Spartan primacy did not return.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mantinea_(362_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/epaminondas/', publisher: 'Livius' },
+  ],
+};
+
+export const epaminondas: EraFigure = {
+  id: 'epaminondas',
+  name: 'Epaminondas',
+  role: 'general',
+  country: 'Thebes',
+  allegiance: 'Thebes',
+  note: 'The short life prints no day. The longer life prints 4 July 362 and a birth around 419 or 411, and it describes a spear wound in the chest. Those details stay out of the shared life. Both records give Leuctra in 371, the freeing of the Messenian helots, and his death at Mantinea in 362.',
+  bio: {
+    primary: 'Epaminondas, a Theban general, defeated Sparta at Leuctra in 371, freed the Messenian helots, and died at Mantinea in 362.',
+    secondary:
+      'Epaminondas commanded Thebes in the years when Spartan primacy in Greece was broken. In the summer of 371 his angled formation defeated the army of Cleombrotus at Leuctra. He then invaded the Peloponnese and liberated the helots of Messenia from servitude. In 362 he fought again at Mantinea and was killed there. A longer life adds the day of that death and the weapon. The life they share is the general who won at Leuctra, freed Messenia, and died at Mantinea.',
+    university:
+      'Epaminondas is the Boeotian commander whose career joins a tactical change to a social one. At Leuctra in 371 he drew the phalanx up at an angle, concentrated weight on part of the Spartan line, and broke it. The biographical tradition then sends him into the Peloponnese, where he freed the Messenian helots, a population held in bondage since an earlier war. His last campaign ended at Mantinea in 362, where he was killed. One page calls that action a repeated success and treats the inheritance as the end of Sparta as a great power. Another page, pressing the same death, has him struck while advancing with the troops and mortally wounded. What both affirm is Leuctra, the freeing of Messenia, and death at Mantinea in 362.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Epaminondas', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/epaminondas/', publisher: 'Livius' },
+  ],
+};
+
+const mantinea362Place: EraLine = {
+  id: 'mantinea_362_place',
+  name: 'Mantinea',
+  from: '-362',
+  to: '-362',
+  domain: 'land',
+  mover: 'Thebes',
+  summary: 'In 362 the Theban army fought at Mantinea, in Arcadia, and Epaminondas was killed there.',
+  waypoints: [{ name: 'Mantinea', lat: 37.6268282, lng: 22.3996190 }],
+  sources: mantinea362.sources,
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
+  mantinea362,
   pelusium525,
   plataea429,
   mycale479,
@@ -1117,6 +1185,7 @@ const chaeronea338Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
+  epaminondas,
   cambysesII,
   philipIiMacedon,
   cyrusIi,
@@ -1201,6 +1270,7 @@ const nemea394Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
+  mantinea362Place,
   pelusium525Place,
   plataea429Place,
   olynthus348Place,
@@ -1224,6 +1294,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
+  { lineId: 'mantinea_362_place', eventId: 'mantinea_362', at: 0 },
   { lineId: 'plataea_429_place', eventId: 'plataea_429', at: 0 },
   { lineId: 'olynthus_348_place', eventId: 'olynthus_348', at: 0 },
   { lineId: 'thebes_335_place', eventId: 'thebes_335', at: 0 },

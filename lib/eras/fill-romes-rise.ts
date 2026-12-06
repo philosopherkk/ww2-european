@@ -632,13 +632,97 @@ export const numantia133Place: EraLine = {
   sources: numantia133.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190];
+export const saguntum219: EraEvent = {
+  id: 'saguntum_219',
+  date: '-219',
+  precision: 'year',
+  kind: 'siege',
+  title: 'Hannibal takes Saguntum',
+  fronts: ['iberia'],
+  countries: ['Carthage', 'Rome'],
+  figures: ['hannibal'],
+  note: 'The lead of the siege narrative and the town article both place the capture in 219. The same siege narrative later says that in 218, after eight months, the last defences were overrun, so the year of the fall is not uniform inside that one narrative. The life dates the siege to the year after 220 and gives eight months, without printing 219 as a numeral. The demand that Hannibal be handed over is in the town article and the life. The wound in the thigh, the funeral pyre, and the claim that he was Hasdrubal’s brother are each one narrative only.',
+  mapNote:
+    'Saguntum, the coastal town Hannibal took after an eight-month blockade, is the modern town of Sagunto in Valencia. The marked point sits on that town. No second town is shared as a stage of the siege.',
+  levels: {
+    primary: {
+      cause: 'Hannibal commanded Carthage in Iberia and laid siege to Saguntum, a coastal town in Spain whose capture Rome would treat as an injury.',
+      what: 'The blockade ran for eight months. In 219 the town fell to the besiegers.',
+      consequence: 'Rome asked Carthage to give Hannibal up. The request was rejected, and the Second Punic War followed.',
+    },
+    secondary: {
+      cause: 'Hannibal was the Carthaginian commander in Iberia when he invested Saguntum. A life of the general calls the town a Roman ally and says Rome, occupied elsewhere, sent no help. A town article recalls an earlier bargain that had promised the place its independence and had kept Punic forces from crossing the Ebro. The siege narrative simply has the Carthaginians at the town near modern Sagunto.',
+      what: 'The investment lasted eight months, and the capture is placed in 219. The life says the town fell after that blockade. The town article says it was taken in 219 after a hard resistance. The siege narrative’s opening gives the same year and the same span of months. No strength is printed in common, so none is repeated here.',
+      consequence: 'Rome treated the capture as an offence. The town article says Carthage was asked to surrender Hannibal and refused, and that the Second Punic War then began. The life says the Romans demanded that he be extradited. The siege narrative marks the fall as the opening of that war. What the pages share is the refusal and the war that followed the loss of Saguntum.',
+    },
+    university: {
+      cause: 'The siege sits at the join between a Spanish command and a Roman complaint. Hannibal, the Carthaginian general in Iberia, invested Saguntum. A biographical sketch calls the town a Roman ally and notes that Rome, busy with the Second Illyrian War, sent no help. A geographical article remembers a prior understanding that had guaranteed Saguntine independence and had required Punic armies to stay south of the Ebro. Those two framings, alliance and frontier bargain, are not the same document, but both make the town a place Rome had undertaken to regard as outside a free Punic advance.',
+      what: 'Duration is the point on which the pages can be laid side by side. The biographical sketch says Saguntum fell after a blockade of eight months. The siege narrative’s opening dates the operation to 219 and marks the same span of months. The geographical article states that in 219 the town was taken after a hard resistance. A later sentence inside the siege narrative shifts the final overrun by a year, and that shift is recorded apart from the shared course. No strength or casualty figure is printed in common, so the fighting is left without numbers. The shared course is an eight-month blockade and a capture placed in 219.',
+      consequence: 'The diplomatic sequel is clearer than the tactics. Rome complained, and two of the pages say the complaint took the form of a demand that Hannibal be given up, whether worded as surrender or as extradition. The demand was rejected. The siege narrative and the town article then both make the capture the start of the Second Punic War. Later Roman recovery of the town, citizenship, and the theatre belong to the geographical article alone and are not part of this siege. What stands in more than one page is the refused demand and the war that began once Saguntum had fallen.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Saguntum', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/place/Sagunto', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
+  ],
+};
+
+const saguntum219Place: EraLine = {
+  id: 'saguntum_219_place',
+  name: 'Saguntum',
+  from: '-219',
+  to: '-219',
+  domain: 'land',
+  mover: 'Carthage',
+  summary: 'In 219 Hannibal took Saguntum, the coastal town now called Sagunto, after a blockade of eight months, and the Second Punic War followed.',
+  waypoints: [{ name: 'Sagunto', lat: 39.6792916, lng: -0.2786451 }],
+  sources: saguntum219.sources,
+};
+
+export const ticinus218: EraEvent = {
+  id: 'ticinus_218',
+  date: '-218',
+  precision: 'year',
+  kind: 'battle',
+  title: 'Hannibal’s cavalry wins at the Ticinus',
+  fronts: ['italy'],
+  countries: ['Carthage', 'Rome'],
+  figures: ['hannibal'],
+  note: 'The year 218 is shared. The battle narrative alone prints late November, names Publius Cornelius Scipio, and places the fight on the west bank near modern Pavia. The life places a cavalry engagement at the Ticinus east of Turin, after the army had reached the Po plains in October 218, and it dates a second victory at the Trebia to December 218. Those months and the two towns are not in both, so the year is kept and the ground is left unpinned. Strengths are printed by the battle narrative only.',
+  mapNote:
+    'The fight was a cavalry action on the river Ticinus in 218. One narrative places that river east of Turin, and the other places the west bank near Pavia, so the two towns are not one shared site and nothing is pinned.',
+  levels: {
+    primary: {
+      cause: 'In 218 Hannibal’s Carthaginian army was campaigning in northern Italy, and Rome sent a force to meet it.',
+      what: 'The meeting was a cavalry action beside the river Ticinus. The Carthaginian horse defeated the Romans.',
+      consequence: 'Hannibal remained in Italy with a winning mounted arm, and the land war against Rome continued.',
+    },
+    secondary: {
+      cause: 'The Italian campaign of 218 brought a Carthaginian army onto the northern plains, and Rome sent troops to meet it before the local peoples could join the invader. A life of the general sets that march on the Po. A battle narrative sets the meeting in the same year and treats it as part of the war that had just begun. The Roman leader’s name is given in only one of those pages.',
+      what: 'What both describe is a cavalry engagement at the river Ticinus in which the Carthaginians won. The life locates that river east of Turin. The battle narrative locates the flat country on the west bank, not far from modern Pavia. Those are different reference towns for the same river, and neither page prints a village both will accept, so no point is given for the field. Counts of horse are in the battle narrative alone.',
+      consequence: 'The defeat did not end the invasion. The life goes on to allies who joined the camp and to a later victory on another river. The battle narrative keeps its attention on the Ticinus itself and on the Roman leader’s wound. The sequel they do not tell in the same words is left aside. What both allow is a Carthaginian cavalry success in 218 and an army that was still in Italy afterwards.',
+    },
+    university: {
+      cause: 'The action belongs to the opening season of the Italian war, after Hannibal had brought his army onto the northern plains and before the larger fights that followed. A biographical narrative says Rome sent troops because the peoples of the plain might throw off their subjection. A battle narrative, written around this engagement rather than around the whole march, sets the meeting in 218 and names the Roman leader, who was wounded. The month, the Alpine timetable, and that leader’s name are not a single shared calendar, so the year alone is used. The cause kept here is Hannibal’s presence in northern Italy in 218 and Rome’s decision to meet him.',
+      what: 'The engagement itself is thin once the disagreed geography is set aside. Both pages make it a cavalry fight on the Ticinus, and both give it to the Carthaginians. One situates the river east of Turin. The other situates the west bank of the lower Ticino near Pavia, and adds that the precise spot is unknown. East of one city and west of another can describe one stretch of river, but the pages do not name that stretch by a common town, and a point on either city would belong to only one page. Nothing in either text is copied as a coordinate. Strengths and the rescue of a wounded father appear in the battle narrative only.',
+      consequence: 'The skirmish mattered because it was an early Roman reverse and because it did not drive the invaders out of Italy. The biographical narrative continues to allies who then joined and to a further victory on another river. The battle narrative does not need that sequel to establish the Ticinus result, and it spends its aftermath on the Roman leader. Those continuations stay with the page that prints them. The consequence both pages support is narrower: Hannibal’s cavalry beat a Roman force on the Ticinus in 218, and the Carthaginian army remained in the field in Italy.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Ticinus', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
+  ],
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [saguntum219, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [scipioAfricanus];
 
-export const ROMES_RISE_LINES: EraLine[] = [numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place];
+export const ROMES_RISE_LINES: EraLine[] = [saguntum219Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
+  { lineId: 'saguntum_219_place', eventId: 'saguntum_219', at: 0 },
   { lineId: 'numantia_133_place', eventId: 'numantia_133', at: 0 },
   { lineId: 'magnesia_190_place', eventId: 'magnesia_190', at: 0 },
   { lineId: 'gergovia_52_place', eventId: 'gergovia_52', at: 0 },
