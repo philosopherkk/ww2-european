@@ -128,6 +128,17 @@ import {
   ayacucho1824Place,
   ayacucho1824Links,
   antonioJoseDeSucre,
+  sobraon1846,
+  sobraon1846Place,
+  sobraon1846Links,
+  hughGough,
+  tejSingh,
+  gujrat1849,
+  gujrat1849Place,
+  gujrat1849Links,
+  paardeberg1900,
+  lordRoberts,
+  pietCronje,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -577,6 +588,16 @@ const round9: EraEpisode = {
   links: [...ayacucho1824Links, ...solferino1859Links, ...manilaBay1898Links],
 };
 
+const round10: EraEpisode = {
+  id: 'long-nineteenth-round10',
+  title: 'Sobraon, Gujrat, and Paardeberg',
+  monthLabel: 'February 1846 – February 1900',
+  events: [sobraon1846, gujrat1849, paardeberg1900],
+  lines: [sobraon1846Place, gujrat1849Place],
+  figures: [hughGough, tejSingh, lordRoberts, pietCronje, herbertKitchener],
+  links: [...sobraon1846Links, ...gujrat1849Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10] as EraEpisode[],
 };

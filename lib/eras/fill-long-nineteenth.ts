@@ -2764,3 +2764,209 @@ export const ayacucho1824Links: EraLink[] = [
   { lineId: 'ayacucho_1824_place', eventId: 'ayacucho_1824', at: 0 },
 ];
 
+export const sobraon1846: EraEvent = {
+  id: 'sobraon_1846',
+  date: '1846-02-10',
+  precision: 'day',
+  title: 'Battle of Sobraon',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Britain', 'Sikh Empire'],
+  figures: ['hugh_gough', 'tej_singh'],
+  note: 'One page calls the war the First Anglo-Sikh War and the day its decisive battle. The other calls it the First Sikh War and says the victory ended that war. Those closings are not the same, so neither is used above. One page says Tej Singh left the battlefield early. The other does not. Troop strengths and gun totals are not the same on the two pages, so no number is used above.',
+  mapNote: 'The Punjab village of Sobraon, on the Sutlej, where Sir Hugh Gough’s East India Company army defeated Tej Singh’s Sikhs on 10 February 1846.',
+  levels: {
+    primary: {
+      cause: 'Sir Hugh Gough brought an East India Company army to the Sutlej to fight Tej Singh’s Sikh army at Sobraon in the Punjab.',
+      what: 'On 10 February 1846 Gough’s troops broke the Sikh entrenchment at Sobraon and defeated the army Tej Singh commanded.',
+      consequence: 'The Sikh army lost Sobraon, and the success on the Sutlej that day rested with Sir Hugh Gough.',
+    },
+    secondary: {
+      cause: 'Company regiments had been campaigning along the river, and the Khalsa had fortified a bridgehead at the village called Sobraon. Sir Hugh Gough directed the Company side. Tej Singh directed the Sikh side. Their collision was a prepared action on that bank, rather than a patrol that stumbled into an ambush. Rolls of soldiers and cannon are not the same on the two pages, so no roll is copied into the opening.',
+      what: 'The date both pages give is 10 February 1846. At that village the Company soldiers under Gough attacked the fortified camp and overcame it. Tej Singh’s men did not keep the ground. One telling adds a pontoon and a flight to the far shore. The other stresses a hard fight and calls the day the finish of the First Sikh War. Those extra scenes are not required for the shared course, which is Gough’s defeat of the Sikh army there.',
+      consequence: 'Resistance on that field ended in defeat for the Khalsa. The Company host kept what it had taken. A formal title for the wider struggle is not printed alike, so it is not fixed here. No shared table of the dead is given. The result both accounts support is Sir Hugh Gough’s victory over Tej Singh’s army at Sobraon on 10 February 1846.',
+    },
+    university: {
+      cause: 'Two narratives send Sir Hugh Gough, as the Company commander-in-chief, against a Sikh army under Tej Singh at a fortified camp beside the Sutlej. They agree the ground is Sobraon in the Punjab. They do not agree a title for the war or a count of either host. One calls the struggle the First Anglo-Sikh War and prints Sikh numbers far below the other page. The other calls it the First Sikh War and prints a larger Sikh host with a different gun total. Those labels and those figures stay out. What both support is Gough’s advance on the entrenched Sikhs at that village.',
+      what: 'The shared calendar day is 10 February 1846. Company infantry and guns, under Gough, carried the Sikh works. Tej Singh is named on both pages as the officer opposite him. One narrative describes the destruction of a single pontoon and a collapse into the river. The other summarises a hard-fought victory on the bank and does not narrate that bridge. Because the bridge scene is not in both, it is omitted. The course they describe together is the storm of the position and the defeat of the Sikh army.',
+      consequence: 'Each narrative makes the day a Company success that broke the Sikh army in the field. They part company on what the success closed. One calls Sobraon the decisive battle of its war. The other says the victory ended that war. Decisive and ended are not the same claim, so neither wording is adopted as a formal close. Later cessions and a resident at Lahore appear on one page only. No casualty line is shared. The consequence kept is Gough’s defeat of Tej Singh’s army at Sobraon on 10 February 1846.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sobraon', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/first-sikh-war/battle-of-sobraon/', publisher: 'British Battles' },
+  ],
+};
+
+export const hughGough: EraFigure = {
+  id: 'hugh_gough',
+  name: 'Sir Hugh Gough',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'One page calls him the Bengal Army’s commander-in-chief, Sir Hugh Gough. The other calls him Major General Sir Hugh Gough. The rank and the wish to replace him are not in both, so the life keeps the name and the command at Sobraon.',
+  bio: {
+    primary: 'Sir Hugh Gough commanded the East India Company army that defeated Tej Singh’s Sikhs at Sobraon on 10 February 1846.',
+    secondary: 'Sir Hugh Gough directed the Company troops on the Sutlej. On 10 February 1846 those troops stormed the Sikh camp at Sobraon and beat the army Tej Singh commanded. Both accounts give him that command and that victory. A governor-general’s wish to replace him is printed on one page and is not part of the command recorded here.',
+    university: 'Gough is the Company commander-in-chief both narratives place over the army at Sobraon. One calls him Sir Hugh Gough and describes dismay at his head-on tactics. The other calls him Major General Sir Hugh Gough and credits him with the hard-fought victory of 10 February 1846 on the bank of the Sutlej, against Tej Singh. The wish to remove him, and the rank of major general, are not printed on both pages, so the life keeps the command and the victory and drops the quarrel and the exact rank. What remains is his conduct of the Company army that defeated the Sikhs at Sobraon that day.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sobraon', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/first-sikh-war/battle-of-sobraon/', publisher: 'British Battles' },
+  ],
+};
+
+export const tejSingh: EraFigure = {
+  id: 'tej_singh',
+  name: 'Tej Singh',
+  role: 'commander',
+  country: 'Sikh Empire',
+  allegiance: 'Sikh Empire',
+  note: 'Both pages name Tej Singh as a Sikh commander at Sobraon. One adds Lal Singh beside him and says Tej Singh left the battlefield early. The other names Tej Singh alone and does not print that departure. The life keeps the shared command.',
+  bio: {
+    primary: 'Tej Singh commanded the Sikh army that Sir Hugh Gough’s troops defeated at Sobraon on 10 February 1846.',
+    secondary: 'Tej Singh is named on both pages as a Sikh commander at Sobraon. The Company army under Sir Hugh Gough attacked his camp on 10 February 1846 and defeated it. The life recorded here is that command and that defeat. A claim that he left the field early is printed on one page only, so it is not part of the life.',
+    university: 'Both accounts of Sobraon place Tej Singh over the Sikh army opposite Sir Hugh Gough. One calls him, with another officer, a commander of the Sikh army and later says he had left the battlefield early. The other names him alone as the Sikh commander against Major General Sir Hugh Gough on 10 February 1846 and does not print an early departure. The second officer and the early departure are therefore omitted. The life keeps his command of the Sikh army at Sobraon and the defeat of that army by Gough’s troops.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sobraon', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/first-sikh-war/battle-of-sobraon/', publisher: 'British Battles' },
+  ],
+};
+
+export const gujrat1849: EraEvent = {
+  id: 'gujrat_1849',
+  date: '1849-02-21',
+  precision: 'day',
+  title: 'Battle of Gujrat',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Britain', 'Sikh Empire'],
+  figures: ['hugh_gough'],
+  note: 'One page spells the city Gujrat, calls the war the Second Anglo-Sikh War, and names the Sikh general Sher Singh. The other spells the city Goojerat, calls the war the Second Sikh War, and names Shere Singh. The personal name is not the same string, so it is not used above. One page says Gough had been told of his dismissal and had not yet been relieved. The other does not. Strengths diverge and are omitted.',
+  mapNote: 'The Punjab city of Gujrat, which one account spells Goojerat, where Sir Hugh Gough’s army defeated the Sikh army on 21 February 1849.',
+  levels: {
+    primary: {
+      cause: 'Sir Hugh Gough led a British and Indian army in the Punjab against a Sikh army gathered at Gujrat.',
+      what: 'On 21 February 1849 Gough’s British and Indian troops defeated that Sikh army at Gujrat.',
+      consequence: 'The Sikh army lost Gujrat, and the victory in the Punjab that day belonged to Gough.',
+    },
+    secondary: {
+      cause: 'A Sikh army remained in the Punjab, and Sir Hugh Gough brought British regiments and Indian regiments against it. The ground of the meeting was the city those pages call Gujrat or Goojerat. The Sikh commander’s personal name is not spelled the same way on the two pages, so no opponent is named. The opening they share is Gough’s deliberate advance on that city, not a raid that found an enemy by accident.',
+      what: 'The action is dated 21 February 1849. At Gujrat, Gough’s British and Indian soldiers attacked the Sikh position and defeated it. One account calls the place Gujrat and the war the Second Anglo-Sikh War. The other calls the place Goojerat and the war the Second Sikh War. Those titles are not identical, so the city is given under the spelling Gujrat and the war’s formal name is not fixed. Gun totals and the size of the Sikh host diverge sharply and are omitted. The day’s work is Gough’s defeat of the Sikh army.',
+      consequence: 'The Sikh army was beaten, and Gough’s command held the success. One page calls the beaten host the last Sikh army and says it was destroyed. The other says the Sikh army was defeated and then capitulated. Destroyed and capitulated are not the same verb, so the shared fact is the defeat. No common casualty table exists. The result recorded is Sir Hugh Gough’s victory at Gujrat on 21 February 1849.',
+    },
+    university: {
+      cause: 'Two narratives place Sir Hugh Gough at the head of British troops and Indian troops in the Punjab in February 1849, facing a Sikh army at the city one page spells Gujrat and the other spells Goojerat. They agree he remained the officer who fought the action. They do not agree the Sikh general’s name: one prints Sher Singh and the other prints Shere Singh. Those strings differ, so neither is used. One page also notes that Gough had already been told of his removal and had not yet been relieved. The other does not print that letter. The cause kept is his advance, with British and Indian soldiers, against the Sikh army at that city.',
+      what: 'Both narratives date the engagement 21 February 1849 and give the British and Indian troops the victory under Gough. One describes a methodical destruction of the Sikh line by his Army of the Punjab. The other describes a decisive battle of the wider war and a Sikh force in rebellion against Company control of the empire, with the child maharaja already in custody at Lahore. Method, rebellion, and the captive ruler are not a single shared scene, so they stay out of the course. Strengths disagree by a wide margin and are not adopted. The course both describe is the defeat of the Sikh army at Gujrat that day.',
+      consequence: 'The day ended as Gough’s success against the Sikh army in the Punjab. One narrative treats it as the end of the last Sikh field army. The other treats it as a defeat followed by capitulation, inside a war it calls the Second Anglo-Sikh War. Those framings are not one sentence, so the war’s closing title is not copied. A dismissal already signed in London is on one page and is not this day’s result on the other. No toll of the killed is shared. The consequence they support is the victory of Sir Hugh Gough at Gujrat on 21 February 1849.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gujrat', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/second-sikh-war/battle-of-goojerat/', publisher: 'British Battles' },
+  ],
+};
+
+export const paardeberg1900: EraEvent = {
+  id: 'paardeberg_1900',
+  date: '1900-02-27',
+  precision: 'day',
+  title: 'Battle of Paardeberg',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Britain', 'Boers'],
+  figures: ['lord_roberts', 'piet_cronje', 'herbert_kitchener'],
+  note: 'One page prints Field Marshal Lord Roberts and Piet Cronjé, with an accent, and places the fighting at Paardeberg Drift on the Modder near Kimberley. The other prints Lord Roberts and Piet Cronje, without the accent, and places the battle on the Cape Colony border with the Orange Free State. The accent and the drift are not in both, so the battle uses the shared spelling and the name Paardeberg. Both date the fighting from 18 February 1900 to a surrender on 27 February 1900. One page dates a retirement from Magersfontein toward Bloemfontein. The other does not, so that march is not drawn. Strengths are printed differently and are omitted.',
+  mapNote: 'Paardeberg, on the Orange Free State side of the Cape Colony border, where Piet Cronje’s Boer army surrendered to Lord Roberts on 27 February 1900.',
+  levels: {
+    primary: {
+      cause: 'Lord Roberts directed the British offensive in the Orange Free State, and Piet Cronje’s Boer army stood at Paardeberg.',
+      what: 'Fighting at Paardeberg ran from 18 February 1900 until 27 February, when Cronje surrendered to Roberts.',
+      consequence: 'The surrender at Paardeberg gave the British the Boer army that Piet Cronje had commanded.',
+    },
+    secondary: {
+      cause: 'A British offensive in the western theatre had Lord Roberts at its head, with Lord Kitchener beside him. The Boer force opposite them was commanded by Piet Cronje. He had taken position in riverside works at Paardeberg, on the Orange Free State side of the Cape Colony border. This was a set action against an entrenched commando, not a chance meeting of patrols. Strengths printed on the two pages are not repeated, because the accounts do not need them to name the commanders or the place.',
+      what: 'Both accounts span the action from 18 February 1900 to 27 February 1900. British infantry attacked the Boer entrenchments at Paardeberg, and Kitchener pressed those assaults. On the last of those days Cronje gave up his army to Roberts. One page calls the ground Paardeberg Drift on the Modder. The other places it on the colonial border and speaks of riverside works. The drift’s name and the river’s name are not in both, so the place kept is Paardeberg. The course they share is the February fight and the surrender.',
+      consequence: 'Cronje’s Boer army left the field as prisoners of the British success. Roberts held the advantage that surrender conferred. A retreat from an earlier ridge, and a march toward Bloemfontein, are told on one page and are not the other page’s story of this action, so they are left out. No toll of the wounded is repeated. The result both support is the surrender of Piet Cronje at Paardeberg on 27 February 1900.',
+    },
+    university: {
+      cause: 'Two narratives open the western campaign of early 1900 with Lord Roberts in personal direction of a reinforced British offensive, and with Piet Cronje commanding the Boer force that the offensive then pinned. Lord Kitchener is named with Roberts on both pages. One adds the rank of field marshal and sets the Boer column on a retreat from a previous entrenched camp. The other does not print that rank or that retreat, and it calls the opponent simply General Cronje. The accent on the surname is printed on one page only. No headcount enters the cause. What both support is Roberts’s offensive and Cronje’s command at Paardeberg.',
+      what: 'The dated span both narratives print is 18 February 1900 through 27 February 1900. British troops attacked Boer entrenchments beside the water, and the assaults associated with Kitchener were costly. The action closed when Cronje surrendered to Roberts. One narrative locates the fighting at a drift on the Modder in the Orange Free State, near Kimberley. The other locates it on the north-western border of Cape Colony with that same state, and it does not print the drift. Those finer place-names are not merged. The course held in common is the February battle at Paardeberg and the surrender that ended it.',
+      consequence: 'Each narrative treats the surrender as a British success that removed Cronje’s army from the war in the field. They do not tell the same sequel. One follows the column’s earlier march and the road toward the Free State capital. The other stops at the surrender to the Highlanders and does not print that capital. The capital and the earlier march therefore stay out. Loss tables are not the same figure and are omitted. The consequence they share is Lord Roberts’s receipt of Piet Cronje’s surrender at Paardeberg on 27 February 1900.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Paardeberg', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/second-boer-war/battle-of-paardeberg/', publisher: 'British Battles' },
+  ],
+};
+
+export const lordRoberts: EraFigure = {
+  id: 'lord_roberts',
+  name: 'Lord Roberts',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'One page calls him Field Marshal Lord Roberts. The other calls him Lord Roberts. The field marshal’s rank is not shared, so the life uses Lord Roberts.',
+  bio: {
+    primary: 'Lord Roberts commanded the British offensive to which Piet Cronje surrendered at Paardeberg on 27 February 1900.',
+    secondary: 'Lord Roberts took personal direction of the British offensive in February 1900. At Paardeberg that offensive brought Piet Cronje’s Boer army to surrender on 27 February. Both accounts give Roberts that command and that surrender. A field marshal’s rank is printed on one page and is not used here.',
+    university: 'Roberts is the British officer both narratives put over the offensive that ended with Piet Cronje’s surrender at Paardeberg. One calls him Field Marshal Lord Roberts and says that in February 1900 he assumed personal command of a reinforced offensive. The other calls him Lord Roberts and says Cronje surrendered to him on 27 February 1900. The field marshal’s rank is not on both pages, so it is dropped. Lord Kitchener is named beside him on both pages and already has a life, so he is not retold. What remains is Roberts’s command and his receipt of the surrender on 27 February 1900.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Paardeberg', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/second-boer-war/battle-of-paardeberg/', publisher: 'British Battles' },
+  ],
+};
+
+export const pietCronje: EraFigure = {
+  id: 'piet_cronje',
+  name: 'Piet Cronje',
+  role: 'commander',
+  country: 'Boers',
+  allegiance: 'Boers',
+  note: 'One page prints Piet Cronjé, with an accent, and calls him a Boer general. The other prints Piet Cronje and General Cronje. The accent is not shared, so the life uses Piet Cronje.',
+  bio: {
+    primary: 'Piet Cronje commanded the Boer army that surrendered to Lord Roberts at Paardeberg on 27 February 1900.',
+    secondary: 'Piet Cronje led the Boer force that held the works at Paardeberg. British troops under Lord Roberts attacked that force from 18 February 1900, and on 27 February Cronje surrendered. Both accounts give him that command and that surrender. One page accents his surname and the other does not, so the life uses the letters they share.',
+    university: 'Cronje is the Boer commander both narratives place at Paardeberg opposite Lord Roberts. One calls him Boer General Piet Cronjé and describes a column caught while retiring. The other calls him Piet Cronje and General Cronje, and says his army surrendered to Roberts on 27 February 1900. The accent and the retirement are not shared, so they are omitted. A second British officer, Lord Kitchener, appears in the assaults and already has a life. The life kept here is Cronje’s command of the Boer army and his surrender at Paardeberg on that February day.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Paardeberg', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/second-boer-war/battle-of-paardeberg/', publisher: 'British Battles' },
+  ],
+};
+
+export const sobraon1846Place: EraLine = {
+  id: 'sobraon_1846_place',
+  name: 'Sobraon',
+  from: '1846-02-10',
+  to: '1846-02-10',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 10 February 1846 Sir Hugh Gough’s East India Company army defeated Tej Singh’s Sikh army at the village of Sobraon on the Sutlej.',
+  waypoints: [{ name: 'Sobraon', lat: 31.1798362, lng: 74.8521709 }],
+  sources: sobraon1846.sources,
+};
+
+export const sobraon1846Links: EraLink[] = [
+  { lineId: 'sobraon_1846_place', eventId: 'sobraon_1846', at: 0 },
+];
+
+export const gujrat1849Place: EraLine = {
+  id: 'gujrat_1849_place',
+  name: 'Gujrat',
+  from: '1849-02-21',
+  to: '1849-02-21',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 21 February 1849 Sir Hugh Gough’s army defeated the Sikh army at Gujrat in the Punjab.',
+  waypoints: [{ name: 'Gujrat', lat: 32.5686782, lng: 74.0714810 }],
+  sources: gujrat1849.sources,
+};
+
+export const gujrat1849Links: EraLink[] = [
+  { lineId: 'gujrat_1849_place', eventId: 'gujrat_1849', at: 0 },
+];
+
