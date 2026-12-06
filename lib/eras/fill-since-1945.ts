@@ -1877,6 +1877,126 @@ export const jagjitSinghAurora: EraFigure = {
   ],
 };
 
+export const desertStorm1991: EraEvent = {
+  id: 'desert_storm_1991',
+  date: '1991-01',
+  precision: 'month',
+  title: 'Coalition aircraft strike Baghdad',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['United States', 'Iraq'],
+  figures: [],
+  note: 'The pages do not date the opening night the same way. One is headed 16 January 1991. The other dates the bombing campaign to 17 January 1991. January 1991 is what they share, and neither day is used above. A count of participating states, 32 against 42, and a figure of more than 1,000 sorties, are each printed once. A span of a hundred hours and a span of four days are likewise each printed once.',
+  mapNote: 'Baghdad, where coalition aircraft struck targets when the air offensive against Iraq opened in January 1991.',
+  levels: {
+    primary: {
+      cause: 'Iraq had held Kuwait since the invasion of August 1990, and a United Nations deadline to leave had expired.',
+      what: 'In January 1991 aircraft of a United States-led coalition bombed Iraq, and Baghdad was among the cities they struck.',
+      consequence: 'A ground offensive opened on 24 February 1991, Kuwait was liberated, and a cease-fire followed on 28 February.',
+    },
+    secondary: {
+      cause: 'Kuwait was still under Iraqi occupation when 1991 opened, months after the August seizure that had drawn a wide coalition together. The United Nations had required Iraq to withdraw. One account sets a January limit and says force was then allowed. The other says the withdrawal deadline expired at midnight and that offensive operations were prepared at once. A resolution number and that midnight are not in both. The background they share is an occupied Kuwait and a lapsed demand that Iraqi forces leave.',
+      what: 'January 1991 is the month both accounts give for the first blows. Aircraft of the coalition then bombed Iraq, and targets in Baghdad were among those hit. One account calls this the start of a bombing campaign and says many missions on the opening day were flown against the capital. The other says the coalition pounded targets in and around Baghdad through the evening the offensive was announced. A sortie figure and a live television picture are each printed once. The action they share is that January air attack, with Baghdad under bombardment.',
+      consequence: 'Air attacks did not finish the occupation by themselves. One account follows the bombing through to a ground offensive on 24 February 1991 and the liberation of Kuwait on 28 February. The other says the ground offensive began on 24 February, that Kuwait was liberated soon afterwards, and that a cease-fire was declared on 28 February. How many weeks the aircraft flew, and who announced the cease-fire, are not the same sentence twice. The result both support is Kuwait’s liberation and a cease-fire at the end of February 1991.',
+    },
+    university: {
+      cause: 'The two narratives do not open the winter of 1991 in the same register, yet both are already past the moment of invasion. Iraq’s troops had been in Kuwait since August 1990, and outside governments had spent the autumn assembling an alliance and issuing demands that those troops depart. A longer narrative lingers on a Security Council ultimatum and on the months of embargo and deployment that preceded any bomb. A shorter narrative starts on the night the deadline lapsed and moves at once to aircraft leaving their bases. Embargo arithmetic, a named resolution, and the clock time of expiry belong to single narratives. What remains is a small state still occupied, and a diplomatic demand for withdrawal that had failed, before the coalition turned to force.',
+      what: 'The calendar the narratives will share is January 1991, not a single numbered night. In that month the coalition’s aircraft attacked Iraq, and Baghdad was a city those attacks reached. Beyond that sentence the detail splits. One narrative dates a bombing campaign from a day it alone prints and counts more than a thousand sorties in the first day, many of them against the capital. The other places the launches on an American evening, names the code Desert Storm as it was announced, and says targets in and around Baghdad were hit while cameras watched. The numbered night, the sortie total, and the broadcast are not common property, which is why none of them is treated as the agreed date. Stripped of those extras, the action is an air offensive against Iraq in January 1991, with Baghdad among the places struck.',
+      consequence: 'Neither narrative lets the air offensive be the last word. Armour moved on 24 February 1991 into occupied Kuwait. Kuwait was then liberated, and the fighting was closed by a cease-fire on 28 February. One narrative times that cease-fire inside a hundred hours of the ground attack and has coalition columns go on into Iraq. The other has the liberation inside four days and a cease-fire spoken by the American president on 28 February. The hundred hours, the four days, the advance beyond Kuwait, and the president’s voice are each a single telling. No shared sentence counts the armies or the dead. What both sustain is the end of Iraq’s occupation of Kuwait, and a cease-fire, on 28 February 1991.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gulf_War', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/january-17/the-persian-gulf-war-begins', publisher: 'History.com' },
+  ],
+};
+
+export const panama1989: EraEvent = {
+  id: 'panama_1989',
+  date: '1989-12-20',
+  precision: 'day',
+  title: 'United States invades Panama',
+  kind: 'invasion',
+  fronts: ['americas'],
+  countries: ['United States', 'Panama'],
+  figures: ['manuel_noriega'],
+  note: 'One account says 9,000 troops joined 12,000 already in Panama and that the defence forces were crushed by 24 December. The other says those forces were rapidly overwhelmed, that operations continued for several weeks, and it prints casualty totals the first account does not. Those strengths and tolls are not used above. Refuge is worded as the Vatican’s representative in one account and the Holy See’s diplomatic mission in the other. Endara is sworn in on one page and made president by American forces on the other.',
+  mapNote: 'Panama City, where Manuel Noriega sought refuge after the invasion of 20 December 1989 and surrendered on 3 January 1990.',
+  levels: {
+    primary: {
+      cause: 'Manuel Noriega ruled Panama, and the United States moved to overthrow him after he was charged over drug trafficking.',
+      what: 'On 20 December 1989 United States forces invaded Panama, and Noriega’s defence forces were rapidly overcome.',
+      consequence: 'Noriega sought refuge in Panama City and surrendered on 3 January 1990, and Guillermo Endara was installed as president.',
+    },
+    secondary: {
+      cause: 'The general who ran Panama had already fallen out with Washington. He had been charged in the United States over drugs, and in 1989 he had cancelled an election. One account stresses indictments in Florida and a marine killed at a roadblock. The other stresses racketeering charges, a voided vote, and a declaration of war passed in Panama. The roadblock killing and that declaration are not told the same way twice. The cause they share is a ruler the United States had resolved to remove.',
+      what: 'The day both accounts mark is 20 December 1989. United States forces then invaded Panama. One account says thousands of extra troops joined those already there, met scattered resistance, and crushed the defence forces within a few days. The other says Panamanian forces were rapidly overwhelmed, though operations continued for weeks. Troop totals and the length of the fighting are not the same. The course they share is the invasion of Panama on that December day, and the defeat of Noriega’s forces.',
+      consequence: 'Noriega did not keep power after the invasion. He sought refuge in Panama City and surrendered on 3 January 1990. One account places that refuge with the Vatican’s representative. The other places it at the Holy See’s diplomatic mission in the same city. The mission’s title is not identical, so it is not fixed here. Guillermo Endara was put in as president. One page says he was sworn in. The other says American forces made him president. The verb differs. The result both support is Noriega’s surrender in Panama City and Endara’s installation.',
+    },
+    university: {
+      cause: 'Each narrative reaches the December morning through a ruler whose usefulness to Washington had ended. Noriega had consolidated power in Panama in the early 1980s and had long had ties to United States intelligence, a past one narrative tells at length and the other only sketches. By 1989 he had been charged over drugs, and he had annulled an election that the opposition appeared to have won. One narrative adds Florida grand juries, a double agent’s rumour, and a marine shot dead at a roadblock the day before the order was given. The other adds racketeering, a formal state of war, and unsuccessful talks under an earlier president. Juries, the rumour, the roadblock, and those talks are single narratives. What both will bear is a dictator the United States had decided to topple.',
+      what: 'The date printed in both narratives is 20 December 1989, when United States forces entered Panama to seize the man at the head of its armed forces. A popular narrative counts the troops who flew in that morning, adds them to the garrison already in the Canal Zone, and has resistance flicker and then collapse before Christmas. A reference narrative compresses the opening into a rapid defeat of the Panamanian forces and lets later operations run on for weeks. Strengths, Christmas, and those extra weeks fail to appear in matching phrases. The course they share is the invasion itself, on that day, and the breaking of Noriega’s army.',
+      consequence: 'Neither narrative leaves Noriega in command once the invasion had begun. He avoided capture for several days, took shelter in Panama City, and surrendered on 3 January 1990. One narrative has him ask asylum of a Vatican representative and later die in a city hospital years on. The other has him enter the Holy See’s mission and prints a prison term. Asylum’s wording, the later death, and the sentence are not shared, so they stay out of the result. Guillermo Endara was installed. One narrative says American forces made him president. The other says he was sworn in as the invasion started. The manner of that installation is not one sentence. What remains is Noriega’s surrender in Panama City on 3 January 1990, and Endara in office.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/United_States_invasion_of_Panama', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/december-20/the-u-s-invades-panama', publisher: 'History.com' },
+  ],
+};
+
+export const hongKong1997: EraEvent = {
+  id: 'hong_kong_1997',
+  date: '1997-07-01',
+  precision: 'day',
+  title: 'Hong Kong returns to China',
+  kind: 'diplomacy',
+  fronts: ['asia'],
+  countries: ['United Kingdom', 'China'],
+  figures: [],
+  note: 'One page dates the 1984 agreement to September and names Tony Blair, Jiang Zemin, and Madeleine Albright at the ceremony. The other dates the signature to 19 December 1984. A British prince is named in both, but the rest of the guest list is not, so no life is added. Kowloon, a Japanese occupation, and a term of fifty years are printed once. The words one country, two systems appear in both, attached once to a pledge and once to the new chief executive.',
+  mapNote: 'Hong Kong, transferred from British rule to China at midnight on 1 July 1997.',
+  levels: {
+    primary: {
+      cause: 'Britain had ruled Hong Kong since 1841, and in 1984 London and Beijing agreed that the territory would pass to China in 1997.',
+      what: 'At midnight on 1 July 1997 a handover ceremony transferred Hong Kong from British rule to China.',
+      consequence: 'British administration ended that night, and Hong Kong was thereafter a territory of China.',
+    },
+    secondary: {
+      cause: 'The transfer closed a long colonial holding. Britain had taken Hong Kong in 1841, and an 1898 lease extended the rule. In 1984 the two governments agreed that the territory would pass to China in 1997. One account dates that agreement to September and dwells on the opium war. The other calls it a declaration signed in December and adds Kowloon, ceded in 1860. The month of the signature and Kowloon are not printed twice. The cause they share is British rule since 1841, the 1898 lease, and a 1984 promise of a 1997 handover.',
+      what: 'The instant both accounts mark is midnight on 1 July 1997. Hong Kong then passed from Britain to China at a ceremony. One account names several guests and says a few thousand people protested while the night was otherwise festive. The other says a British prince attended and that the ceremony was broadcast around the world. The guest list, the protest, and the broadcast are not all printed twice. The course they share is the midnight ceremony that moved Hong Kong from British rule to China.',
+      consequence: 'Colonial government did not survive the night. China received Hong Kong, and a separate economic life was meant to continue. One account says the new chief executive spoke of one country with two systems. The other says China had pledged that formula for fifty years. The fifty years and the chief executive’s office are not in both. The result they support is Chinese rule in Hong Kong after the midnight handover, with its distinct system left in place.',
+    },
+    university: {
+      cause: 'Two narratives walk a long colonial span to reach one midnight, and they do not inventory the empire in the same order. Both begin the British hold in 1841, after a war over opium, and both record an 1898 lease that lengthened it. One narrative dwells on trade through the colony and on a September signing in 1984. The other names Kowloon in 1860 and the New Territories under the lease, notes a wartime occupation by Japan, and dates the 1984 signature to December. Kowloon, the New Territories, Japan, and the month of signature are not a shared list. What the narratives sustain together is a British colony, lengthened by the 1898 lease, whose return in 1997 had already been agreed in 1984.',
+      what: 'The clock time both narratives print is midnight, and the date is 1 July 1997. At that hour a ceremony transferred Hong Kong from the United Kingdom to China. A popular narrative fills the hall with named guests, a prime minister, a prince, a Chinese president, and an American secretary of state, and it sets a small protest against an otherwise celebratory night. A reference narrative keeps the prince, identified as the heir, and the fact of a worldwide broadcast, and it treats the ceremony as the visible mark of the transfer. Named guests beyond the prince, the protest, and the broadcast fail to match. Stripped of the seating plan, the action is the midnight ceremony that ended British rule and placed Hong Kong under China.',
+      consequence: 'Neither narrative leaves a British governor in charge after the ceremony. Sovereignty rested with China. Both also keep a promise that Hong Kong would not be folded flat into the mainland’s ordinary system: the phrase they share is one country with two systems. One narrative puts that phrase in the mouth of the new chief executive and stresses a capitalist centre preserved. The other puts it in the 1984 pledge, adds a term of fifty years, and says Hong Kong became China’s first special administrative region, with Macau following later. The executive, the fifty years, the new legal title, and Macau are single narratives. What remains is Chinese sovereignty from that midnight, and a stated intention to leave Hong Kong’s distinct arrangements standing.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Handover_of_Hong_Kong', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/july-1/hong-kong-returned-to-china', publisher: 'History.com' },
+  ],
+};
+
+export const manuelNoriega: EraFigure = {
+  id: 'manuel_noriega',
+  name: 'Manuel Noriega',
+  role: 'general',
+  country: 'Panama',
+  allegiance: 'Panama',
+  note: 'One page calls him a military dictator indicted for drug trafficking. The other calls him the de facto ruler, wanted for racketeering and drug trafficking. Florida juries, a CIA payroll, and a later prison term are each printed once, so the life keeps the ruler, the invasion of 20 December 1989, and the surrender of 3 January 1990.',
+  bio: {
+    primary: 'Manuel Noriega was Panama’s military ruler when United States forces invaded on 20 December 1989 to overthrow him. He surrendered on 3 January 1990.',
+    secondary: 'Manuel Noriega is the Panamanian general both pages name as the man the December invasion came to remove. On 20 December 1989 United States troops entered Panama and his forces were beaten. He took shelter in Panama City and gave himself up on 3 January 1990. One page calls him a military dictator indicted for drug trafficking. The other calls him the de facto ruler, wanted on racketeering and drug charges. The charges are not worded alike. This life keeps the ruler, the invasion, and the surrender.',
+    university: 'Noriega’s part, where these narratives will stand together, is the rule of Panama at the moment the United States struck, not the intelligence career that came before or the prison years that followed. On 20 December 1989 American forces invaded to depose him. His armed forces were defeated. He avoided capture, sought refuge in Panama City, and surrendered on 3 January 1990. One narrative calls him a dictator long ago on an American payroll and later indicted in Florida. The other calls him a de facto ruler wanted for racketeering and drugs, and it alone follows him into a courtroom sentence. Payroll, Florida, racketeering, and the sentence are each told once. What remains is the general who held Panama until the invasion, and who surrendered in its capital in January 1990.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/United_States_invasion_of_Panama', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/december-20/the-u-s-invades-panama', publisher: 'History.com' },
+  ],
+};
+
 const placed = [
   placePoint(
     'berlin_1989_place',
@@ -2188,17 +2308,6 @@ const placed = [
     sixDayWar1967.sources
   ),
   placePoint(
-    'saigon_1975_place',
-    'Saigon',
-    'saigon_1975',
-    '1975-04-30',
-    'North Vietnam',
-    'On 30 April 1975 Saigon fell to North Vietnamese and Viet Cong forces.',
-    10.7737261,
-    106.7166008,
-    saigon1975.sources
-  ),
-  placePoint(
     'saigon_1968_place',
     'Saigon',
     'tet_offensive_1968',
@@ -2242,6 +2351,63 @@ const placed = [
     51.3896004,
     iran1979.sources
   ),
+  placePoint(
+    'baghdad_1991_place',
+    'Baghdad',
+    'desert_storm_1991',
+    '1991-01',
+    'United States-led coalition',
+    'In January 1991 aircraft of a United States-led coalition bombed Iraq, and Baghdad was among the cities they struck.',
+    33.3061701,
+    44.3872213,
+    desertStorm1991.sources,
+  ),
+  placePoint(
+    'panama_city_1989_place',
+    'Panama City',
+    'panama_1989',
+    '1989-12-20',
+    'United States',
+    'On 20 December 1989 United States forces invaded Panama, and Noriega’s defence forces were rapidly overcome.',
+    8.9714493,
+    -79.5341802,
+    panama1989.sources,
+  ),
+  placePoint(
+    'hong_kong_1997_place',
+    'Hong Kong',
+    'hong_kong_1997',
+    '1997-07-01',
+    'China',
+    'At midnight on 1 July 1997 a handover ceremony transferred Hong Kong from British rule to China.',
+    22.2818333,
+    114.1582831,
+    hongKong1997.sources,
+  ),
+];
+
+
+const saigon1975March: EraLine = {
+  id: 'hue_danang_saigon_1975_march',
+  name: 'Huế to Saigon',
+  from: '1975-03',
+  to: '1975-04-30',
+  domain: 'land',
+  mover: 'North Vietnam',
+  summary:
+    'In March 1975 North Vietnamese forces took Huế and Da Nang, and on 30 April they took Saigon.',
+  waypoints: [
+    { name: 'Huế', lat: 16.4639321, lng: 107.5863388 },
+    { name: 'Đà Nẵng', lat: 16.0685010, lng: 108.2240242 },
+    { name: 'Saigon', lat: 10.7737261, lng: 106.7166008 },
+  ],
+  sources: saigon1975.sources,
+};
+
+const saigon1975MarchLinks: EraLink[] = [
+  { lineId: 'hue_danang_saigon_1975_march', eventId: 'saigon_1975', at: 0 },
+  { lineId: 'hue_danang_saigon_1975_march', eventId: 'saigon_1975', at: 1 },
+  { lineId: 'hue_danang_saigon_1975_march', eventId: 'saigon_1975', at: 2 },
 ];
 
 const falklands1982March: EraLine = {
@@ -2296,12 +2462,14 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   falklands1982March,
   inchonSeoul1950March,
   kirkukMosul2003March,
+  saigon1975March,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
   ...falklands1982MarchLinks,
   ...inchonSeoul1950MarchLinks,
   ...kirkukMosul2003MarchLinks,
+  ...saigon1975MarchLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
