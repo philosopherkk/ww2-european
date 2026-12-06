@@ -1700,3 +1700,135 @@ export const simeonI: EraFigure = {
     { url: 'https://www.balkanhistory.org/anchialos-917.html', publisher: 'Balkan Military History' },
   ],
 };
+
+export const siegeOfConstantinople626: EraEvent = {
+  id: 'siege_of_constantinople_626',
+  date: '0626',
+  precision: 'year',
+  title: 'The Avars attack Constantinople',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire', 'Avars'],
+  figures: [],
+  note: 'Both accounts place an Avar attack on Constantinople in 626 and say the city was not taken: one says the Avars nearly succeeded in occupying the capital, the other that the failure of the siege saved the empire. June and July, a Persian army at Chalcedon, and the names Patriarch Sergius and the patrician Bonus are in the longer account only.',
+  mapNote: 'Constantinople, capital of the Byzantine Empire, which an Avar army attacked in 626 and failed to occupy.',
+  levels: {
+    primary: {
+      cause: 'In 626 the Avars came from eastern Europe against Constantinople, the capital of the Byzantine Empire.',
+      what: 'They attacked the city and nearly occupied it. The siege failed, and the capital remained in Byzantine hands.',
+      consequence: 'The attack did not give the Avars the city. Constantinople was still the Byzantine capital after 626.',
+    },
+    secondary: {
+      cause: 'Avar warriors came from eastern Europe and in 626 struck at Constantinople. The shorter account calls them nomads and says the assault nearly occupied the Byzantine capital. The longer account sets their camp on the European side of the walls. The cause the two pages share is that Avar attack on the capital in 626.',
+      what: 'The fighting took the form of a siege of the city. Avar troops pressed Constantinople and came close to breaking in. They did not take it. One page reads the failure as the saving of the empire. The other stops at how near the occupation came. Both record an Avar siege in 626 that left the capital unconquered.',
+      consequence: 'Byzantine government in Constantinople outlasted the attack. The Avars went away without the city. A Persian army on the Asian shore, named officers inside the walls, and the emperor’s own campaigns are set down in a single account, so they stay out of the result. The result the pair support is the failed Avar assault of 626.',
+    },
+    university: {
+      cause: 'The year 626 brought an Avar offensive to the Byzantine seat of power. A short chronology describes the attackers as nomads out of the east of Europe and credits them with almost seizing Constantinople. A longer narrative adds a Persian host waiting at Chalcedon, across the water, and dates the crisis to June and July. Those extras have no partner sentence. What both authorities establish is narrower: Avars assailed the capital during 626.',
+      what: 'Operations were conducted against the fortifications, not on an open field away from the town. The Avar host stood before Constantinople and approached a successful entry. Entry did not follow. Where one writer says the repulse preserved the state, the other is content with how near the city came to falling. The difference is emphasis. Command of the defence, given in one telling to a patriarch and a patrician, is not repeated and is omitted. The action held in common is an unsuccessful Avar siege.',
+      consequence: 'No transfer of the capital followed. An occupation that had looked close did not occur, and the Byzantine government kept Constantinople. Subsequent operations by the emperor in the Persian war, and any claim that the city was saved for a later recovery of lost provinces, appear in one narrative only. Those horizons are dropped. The sequel both authorities allow is the survival of the capital after the Avar attack in 626.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Constantinople_(626)', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const battleOfKarbala680: EraEvent = {
+  id: 'battle_of_karbala_680',
+  date: '0680-10-10',
+  precision: 'day',
+  title: 'Husayn is killed at Karbala',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Umayyad Caliphate'],
+  figures: ['husayn_ibn_ali'],
+  note: 'Both accounts give 10 October 680, a march towards Kufa, interception at Karbala in Iraq, and the death of Husayn. One says he and his supporters were all dead and vastly outnumbered, and it prints a distance of twenty miles from Kufa. The other says most of his family and close companions were killed, that some of the family were taken captive, and it prints numbered contingents and a camp date of 2 October. Those counts and that earlier day are not part of the battle as both tell it.',
+  mapNote: 'Karbala in Iraq, where a Umayyad force intercepted Husayn on 10 October 680 and where he was killed.',
+  levels: {
+    primary: {
+      cause: 'Husayn marched towards Kufa to press his family’s claim to rule. Yazid sent a Umayyad force to intercept him.',
+      what: 'That force met him at Karbala in Iraq. On 10 October 680 Husayn was killed in the fight.',
+      consequence: 'His march never reached Kufa. The killing at Karbala on 10 October 680 ended the attempt.',
+    },
+    secondary: {
+      cause: 'Yazid’s accession pushed Husayn to assert the claim of his house, and he set off towards Kufa with a few followers. The Umayyad ruler heard of the journey and dispatched a large body of troops to cut it off. They caught him at Karbala, in Iraq, before he could enter the city he had been making for.',
+      what: 'The meeting became a battle on 10 October 680. Husayn was killed at Karbala. One page says every supporter died with him and that his side was vastly outnumbered. The other says most of his kin and close companions fell, while some relatives were led away alive. No common sentence settles the number of the dead or the size of either host. The death both fix is his.',
+      consequence: 'The bid to raise Kufa collapsed when Husayn fell. One account turns at once to a sect and a day of mourning. The other turns to later avengers in Kufa. Those paths diverge, and neither is taken as the result. The result retained is his death at Karbala on 10 October 680.',
+    },
+    university: {
+      cause: 'The quarrel was over who should rule. Husayn held that his house, not Yazid’s, ought to govern, and with a handful of followers he took the road for Kufa. Yazid answered by sending troops to stop that journey. Interception came at Karbala in Iraq, a place both pages name, short of the city he sought. A distance in miles is printed once and is not used. The cause kept is the march on Kufa and the decision to cut it off before he arrived.',
+      what: 'Combat followed on 10 October 680. Husayn died on the ground at Karbala. How many died around him is not agreed: total destruction of his party in the shorter account, most of the relatives and companions in the longer one, with captives carried off. Strengths are likewise unsettled, a large force and a claim of being vastly outnumbered against numbered contingents that the other page alone prints. No figure for either side enters the account. What the day contains, on both pages, is his death in that fight.',
+      consequence: 'Kufa was not raised, and the man who would have led that rising was dead. Later memory, a holiday, a new religious identity, and campaigns of revenge are each developed on a single page. They explain how the killing was remembered, not what the two narratives jointly make the outcome. The outcome they jointly make is the failure of the march and the death of Husayn at Karbala on 10 October 680.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Karbala', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const husaynIbnAli: EraFigure = {
+  id: 'husayn_ibn_ali',
+  name: 'Husayn',
+  role: 'commander',
+  country: 'House of Ali',
+  allegiance: 'House of Ali',
+  note: 'One page calls him Husayn ibn Ali and the other Husayn. Both send him towards Kufa against Yazid and have him killed at Karbala on 10 October 680. Whether every supporter died with him is not agreed.',
+  bio: {
+    primary: 'Husayn led a small following towards Kufa to claim the rule Yazid held, and he was killed at Karbala in Iraq on 10 October 680.',
+    secondary: 'Husayn refused Yazid’s succession and marched towards Kufa with a few followers. A Umayyad force sent to stop him caught the party at Karbala. On 10 October 680 he was killed. One page has every supporter die with him. The other has most of his family and companions fall, and some of the family taken captive. The life they share is the march, the interception, and his death that day.',
+    university: 'Husayn is the leader both accounts send towards Kufa once Yazid was in power, at the head of a small company, to press his house’s claim. The interception at Karbala in Iraq and his death on 10 October 680 are the same in both. A count of his men, a count of the army sent against him, and the claim that none of his supporters survived are not printed twice, so they are left out. Captives taken onwards appear in one narrative only. The life stops at the man who made that march and died at Karbala when the march was cut off.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Karbala', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const avignonNarbonne737: EraEvent = {
+  id: 'avignon_narbonne_737',
+  date: '0737',
+  precision: 'year',
+  title: 'Charles Martel from Avignon to Narbonne',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Franks', 'Umayyad Caliphate'],
+  figures: ['charles_martel'],
+  note: 'Both accounts give 737, Charles Martel, Avignon and then Narbonne, and a defeat of Muslim armies. One says he recaptured Avignon and also defeated them at Corbieres. The other says he took Avignon but did not retain it, besieged Narbonne, beat a relieving force on the river Berre, and calls the political result inconclusive. Corbieres and the Berre are each named once, so neither is marked.',
+  mapNote: 'Avignon, then Narbonne, the towns Charles Martel reached in that order in 737 when he defeated Muslim armies.',
+  levels: {
+    primary: {
+      cause: 'In 737 Charles Martel opened a campaign in the south against Muslim armies, and he came first to Avignon.',
+      what: 'He took Avignon, then moved on to Narbonne, where those Muslim armies were defeated.',
+      consequence: 'The Muslim forces he met at Narbonne lost. His attack along that road in 737 had succeeded.',
+    },
+    secondary: {
+      cause: 'Muslim armies were established in the south of Gaul when Charles Martel campaigned in 737. He began by taking Avignon. One account says he recaptured it. The other says he took it and did not keep it. From Avignon he went on to Narbonne, still in that same year, against the Muslim forces there.',
+      what: 'At Narbonne he defeated Muslim armies. The shorter account says that in one clause, and adds a further defeat at Corbieres. The longer account says he besieged the city and that a relieving force was beaten, and it calls the political outcome inconclusive. The beating of Muslim troops in the Narbonne operation is what both records give. The extra town and the unfinished politics are not.',
+      consequence: 'Martel’s campaign of 737 beat the Muslim armies he fought between Avignon and Narbonne. Whether Narbonne itself was occupied, and whether Avignon stayed in his hands, is not agreed, so neither claim is made. The consequence the two accounts allow is the defeat of those armies on that road in 737.',
+    },
+    university: {
+      cause: 'The operations of 737 belong to Charles Martel’s pressure on Muslim power in southern Gaul. Both accounts put Avignon first and Narbonne after it, in that year. One verb for Avignon is recaptured, the other is took, and only the second adds that he did not retain the place. The order of the towns does not depend on that argument. He reached Avignon, and he then carried the war to Narbonne. A third town, named only after Narbonne and only once, is not a stage both pages share.',
+      what: 'The engagement at the second town is told in two shapes. A brief chronology has Muslim armies defeated at Narbonne. A fuller page has a siege of the city, a relief column beaten on a river it alone names, and a success that was militarily real and politically unfinished. Troop lists and the names of the Muslim governors are likewise on one page. None of those particulars is required for the shared event, which is Martel’s defeat of Muslim forces at Narbonne after Avignon.',
+      consequence: 'The road from Avignon to Narbonne was a Frankish success against the Muslim armies engaged there in 737. Holding either city afterwards is a separate question, answered differently or not at all, and it is left open. A further place named in a single chronology is omitted from the result. What stands is the defeat itself, won by Charles Martel, along that road from Avignon to Narbonne in the year 737.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Narbonne_(737)', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};

@@ -24,6 +24,10 @@ import {
   umarAlAqta,
   battleOfAchelous917,
   simeonI,
+  siegeOfConstantinople626,
+  battleOfKarbala680,
+  husaynIbnAli,
+  avignonNarbonne737,
   battleOfRiade,
   battleOfRoncevauxPass778,
   battleOfSpercheios997,
@@ -719,6 +723,78 @@ const roundSeventeen: EraEpisode = {
   links: [],
 };
 
+const siegeOfConstantinople626Place: EraLine = {
+  id: 'siege_of_constantinople_626_place',
+  name: 'Constantinople',
+  from: '0626',
+  to: '0626',
+  domain: 'land',
+  mover: 'Avars',
+  summary: 'In 626 an Avar army attacked Constantinople and failed to take the city.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: siegeOfConstantinople626.sources,
+};
+
+const roundEighteen: EraEpisode = {
+  id: 'constantinople-626',
+  title: 'The Avar Siege of Constantinople',
+  monthLabel: 'Year 626',
+  events: [siegeOfConstantinople626],
+  lines: [siegeOfConstantinople626Place],
+  figures: [],
+  links: [{ lineId: 'siege_of_constantinople_626_place', eventId: 'siege_of_constantinople_626', at: 0 }],
+};
+
+const karbala680Place: EraLine = {
+  id: 'karbala_680_place',
+  name: 'Karbala',
+  from: '0680-10-10',
+  to: '0680-10-10',
+  domain: 'land',
+  mover: 'Umayyad Caliphate',
+  summary: 'On 10 October 680 a Umayyad force intercepted Husayn at Karbala in Iraq, and he was killed.',
+  waypoints: [{ name: 'Karbala', lat: 32.5984057, lng: 44.0157931 }],
+  sources: battleOfKarbala680.sources,
+};
+
+const roundNineteen: EraEpisode = {
+  id: 'karbala-680',
+  title: 'The Battle of Karbala',
+  monthLabel: '10 October 680',
+  events: [battleOfKarbala680],
+  lines: [karbala680Place],
+  figures: [husaynIbnAli],
+  links: [{ lineId: 'karbala_680_place', eventId: 'battle_of_karbala_680', at: 0 }],
+};
+
+const avignonNarbonne737Line: EraLine = {
+  id: 'avignon_narbonne_737_line',
+  name: 'Avignon to Narbonne',
+  from: '0737',
+  to: '0737',
+  domain: 'land',
+  mover: 'Franks',
+  summary: 'In 737 Charles Martel took Avignon and then defeated Muslim armies at Narbonne.',
+  waypoints: [
+    { name: 'Avignon', lat: 43.9492493, lng: 4.8059012 },
+    { name: 'Narbonne', lat: 43.1837757, lng: 3.0041906 },
+  ],
+  sources: avignonNarbonne737.sources,
+};
+
+const roundTwenty: EraEpisode = {
+  id: 'avignon-narbonne-737',
+  title: 'From Avignon to Narbonne',
+  monthLabel: 'Year 737',
+  events: [avignonNarbonne737],
+  lines: [avignonNarbonne737Line],
+  figures: [],
+  links: [
+    { lineId: 'avignon_narbonne_737_line', eventId: 'avignon_narbonne_737', at: 0 },
+    { lineId: 'avignon_narbonne_737_line', eventId: 'avignon_narbonne_737', at: 1 },
+  ],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty] as EraEpisode[],
 };
