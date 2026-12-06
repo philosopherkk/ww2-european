@@ -267,13 +267,17 @@ const culloden: EraEvent = {
 
 const naseby1645Place: EraLine = {
   id: 'naseby_1645_place',
-  name: 'Naseby',
-  from: '1645-06-14',
+  name: 'Oxford to Naseby',
+  from: '1645-06-05',
   to: '1645-06-14',
   domain: 'land',
   mover: 'England',
-  summary: 'On 14 June 1645 Fairfax’s army destroyed the royalist army at Naseby in Northamptonshire.',
-  waypoints: [{ name: 'Naseby', lat: 52.3965517, lng: -0.9888121 }],
+  summary:
+    'On 5 June 1645 Fairfax left the siege of Oxford and marched north, and on 14 June his army destroyed the royalist army at Naseby.',
+  waypoints: [
+    { name: 'Oxford', lat: 51.7520131, lng: -1.2578499 },
+    { name: 'Naseby', lat: 52.3965517, lng: -0.9888121 },
+  ],
   sources: naseby.sources,
 };
 
@@ -312,7 +316,7 @@ const episode: EraEpisode = {
     ...EARLY_MODERN_LINKS,
     ...culloden1746Links,
     ...armada1588Links,
-    { lineId: 'naseby_1645_place', eventId: 'naseby_1645', at: 0 },
+    { lineId: 'naseby_1645_place', eventId: 'naseby_1645', at: 1 },
     { lineId: 'blenheim_1704_place', eventId: 'blenheim_1704', at: 0 },
   ],
 };
