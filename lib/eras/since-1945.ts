@@ -1,7 +1,9 @@
 import { SINCE_1945_AMERICAS, SINCE_1945_LINES, SINCE_1945_LINKS } from '@/lib/eras/americas';
 import {
   afghanistan1979,
+  amirNiazi,
   ashrafGhani,
+  berlinWall1989,
   chosin1950,
   kabul2021,
   osamaBinLaden,
@@ -18,11 +20,13 @@ import {
   kirkukMosul2003,
   berlinWall1961,
   davidBenGurion,
+  dhaka1971,
   dienBienPhu1954,
   douglasMacarthur,
   dwightDEisenhower,
   entebbe1976,
   iran1979,
+  jagjitSinghAurora,
   fidelCastro,
   gamalAbdelNasser,
   harrySTruman,
@@ -51,6 +55,7 @@ import {
   soweto1976,
   suez1956,
   tetOffensive1968,
+  tiananmen1989,
   yomKippur1973,
   tsietsiMashinini,
   vladimirPutin,
@@ -283,10 +288,10 @@ const wider: EraEpisode = {
 
 const widerWorld: EraEpisode = {
   id: 'since-1945-asia-africa-americas',
-  title: 'Dien Bien Phu, the Bay of Pigs, and Soweto',
+  title: 'Dien Bien Phu, the Bay of Pigs, Dhaka, and Soweto',
   monthLabel: 'May 1954 – June 1976',
-  events: [dienBienPhu1954, bayOfPigs1961, soweto1976],
-  lines: since1945PlacesFor(['dien_bien_phu_1954', 'bay_of_pigs_1961', 'soweto_1976']).lines,
+  events: [dienBienPhu1954, bayOfPigs1961, dhaka1971, soweto1976],
+  lines: since1945PlacesFor(['dien_bien_phu_1954', 'bay_of_pigs_1961', 'dhaka_1971', 'soweto_1976']).lines,
   figures: [
     hoChiMinh,
     fidelCastro,
@@ -295,28 +300,30 @@ const widerWorld: EraEpisode = {
     hastingsNdlovu,
     samNzima,
     tsietsiMashinini,
+    amirNiazi,
+    jagjitSinghAurora,
   ],
-  links: since1945PlacesFor(['dien_bien_phu_1954', 'bay_of_pigs_1961', 'soweto_1976']).links,
+  links: since1945PlacesFor(['dien_bien_phu_1954', 'bay_of_pigs_1961', 'dhaka_1971', 'soweto_1976']).links,
 };
 
 const chinaKoreaKuwait: EraEpisode = {
   id: 'since-1945-china-korea-kuwait',
-  title: 'China, Korea, and Kuwait',
+  title: 'China, Korea, Beijing, and Kuwait',
   monthLabel: 'October 1949 – August 1990',
-  events: [prc1949, koreanWar1950, chosin1950, kuwait1990],
-  lines: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'chosin_1950', 'kuwait_1990']).lines,
+  events: [prc1949, koreanWar1950, chosin1950, tiananmen1989, kuwait1990],
+  lines: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'chosin_1950', 'tiananmen_1989', 'kuwait_1990']).lines,
   figures: [maoZedong, harrySTruman, saddamHussein],
-  links: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'chosin_1950', 'kuwait_1990']).links,
+  links: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'chosin_1950', 'tiananmen_1989', 'kuwait_1990']).links,
 };
 
 const suezBerlinIndia: EraEpisode = {
   id: 'since-1945-suez-berlin-india',
-  title: 'India, Suez, and the Berlin Wall',
-  monthLabel: 'August 1947 – August 1961',
-  events: [india1947, suez1956, berlinWall1961],
-  lines: since1945PlacesFor(['india_1947', 'suez_1956', 'berlin_wall_1961']).lines,
+  title: 'India, Suez, and Berlin',
+  monthLabel: 'August 1947 – November 1989',
+  events: [india1947, suez1956, berlinWall1961, berlinWall1989],
+  lines: since1945PlacesFor(['india_1947', 'suez_1956', 'berlin_wall_1961', 'berlin_wall_1989']).lines,
   figures: [jawaharlalNehru, mahatmaGandhi, gamalAbdelNasser, walterUlbricht],
-  links: since1945PlacesFor(['india_1947', 'suez_1956', 'berlin_wall_1961']).links,
+  links: since1945PlacesFor(['india_1947', 'suez_1956', 'berlin_wall_1961', 'berlin_wall_1989']).links,
 };
 
 const israelInchonAfghanistan: EraEpisode = {

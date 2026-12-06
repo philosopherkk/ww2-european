@@ -1739,7 +1739,178 @@ export const salvadorAllende: EraFigure = {
   ],
 };
 
+export const berlinWall1989: EraEvent = {
+  id: 'berlin_wall_1989',
+  date: '1989-11-09',
+  precision: 'day',
+  title: 'East Germany opens the Berlin Wall',
+  kind: 'diplomacy',
+  fronts: ['german_lands'],
+  countries: ['East Germany'],
+  figures: [],
+  note: 'One page says East German officials opened the wall on 9 November 1989 and that celebrating Germans began to tear it down the following day. The other says that on 9 November the East German government announced the opening of all East German borders and that the wall came down, with thousands of jubilant Germans bringing it down. The day the concrete started to fall is not the same, so it is not used above. Shoot-to-kill orders for border guards, Erich Honecker’s resignation, and a reminder of Soviet tanks in 1953 appear in only the diplomatic page. Mikhail Gorbachev is named in both, but not for the same act, so he is not given a life.',
+  mapNote: 'Berlin, where East Germany opened the Berlin Wall on 9 November 1989 and the border through the city ceased to be closed.',
+  levels: {
+    primary: {
+      cause: 'The Berlin Wall was the barrier that marked a closed border through the divided city.',
+      what: 'On 9 November 1989 East Germany opened the Berlin Wall, and people were no longer kept from crossing.',
+      consequence: 'The border through Berlin was open, and the wall no longer sealed one part of the city from the other.',
+    },
+    secondary: {
+      cause: 'Before that November night the wall was the hard edge of a closed border in Berlin. One page calls it the most visible symbol of division, and it recalls guards ordered to shoot anyone who tried to get out. The other page calls the barrier an infamous symbol of the Cold War and does not retell the shootings. Guards, escapes, and that label are each told once. The background both pages share is a shut border in Berlin.',
+      what: 'The calendar day printed in each page is 9 November 1989. East German officials then opened the Berlin Wall. One page says the government announced the opening of all eastern borders, and that the wall came down while the world watched. The other says officials opened the wall that date and allowed travel from the east toward the west of the city. A televised announcement and the phrase about every border are not printed twice. The course they share is the opening of the wall on that November day.',
+      consequence: 'Passage through Berlin was possible once the wall had been opened. One page says thousands of jubilant Germans brought the barrier down on 9 November itself. The other says celebrating Germans began to tear the wall down on the following day. The demolition is therefore not pinned to a single date. A Soviet leader is mentioned in each page for a different reason, and a resignation sits in only one. The result both support is an open border in Berlin after the wall was opened on 9 November 1989.',
+    },
+    university: {
+      cause: 'Each narrative reaches the November night through a city whose crossing had been forbidden. The diplomatic narrative treats the wall as the physical face of the Iron Curtain, a line guards were told to enforce with lethal force against anyone who tried to leave. The popular narrative treats it as an ugly emblem of the wider Cold War and spends no sentence on those orders. Lethal force, the curtain, and the emblem are each a single telling, so none of them is the cause adopted here. What the narratives sustain together is a Berlin whose border stayed shut, the wall itself the obstacle, until the eastern authorities chose to let people through.',
+      what: 'Both narratives date the change to 9 November 1989, and both place it at the Berlin Wall. Eastern authorities ended the closure. Beyond that sentence the verbs diverge. One narrative has the government declare every eastern border open and then has the wall fall in the confusion of that announcement. The other has officials open the wall and thereby permit movement toward the western half of the city. A declaration covering every frontier, the confusion, and the name of the western half fail to appear in matching phrases. Stripped of those extras, the action is the opening of the Berlin Wall by East Germany on that day.',
+      consequence: 'Neither narrative leaves the border sealed after the opening. People were at the wall, and the city could be crossed. One narrative has a jubilant crowd pull the barrier down on the same date as the announcement. The other waits until the next morning before the celebrating public starts to take the wall apart. That gap in the calendar is left standing, and so is a Soviet statesman whom the pages attach to different deeds, and a party chief whose departure is told once. No shared sentence dates the last block of concrete. What remains is Berlin with its wall opened on 9 November 1989, the closed border at an end.',
+    },
+  },
+  sources: [
+    { url: 'https://www.history.com/this-day-in-history/november-9/east-germany-opens-the-berlin-wall', publisher: 'History.com' },
+    { url: 'https://history.state.gov/milestones/1989-1992/fall-of-communism', publisher: 'Office of the Historian' },
+  ],
+};
+
+export const tiananmen1989: EraEvent = {
+  id: 'tiananmen_1989',
+  date: '1989-06-04',
+  precision: 'day',
+  title: 'Troops attack protesters in Beijing',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['China'],
+  figures: [],
+  note: 'One page dates the assault to 4 June 1989 and says troops and security police stormed through Tiananmen Square, firing into the crowds. It estimates at least 300 dead, perhaps thousands, and as many as 10,000 arrested, and it says nearly a million people had crowded into central Beijing in May. The other page dates bloody clashes to 4 June, after a decision on 1 June to clear the square, and it says the vast majority of killings were along Chang’an Avenue in the western suburbs, with a death toll from several hundreds to the low thousands. Those counts, the May million, the avenue, and the 1 June decision are not used above. Hu Yaobang’s death in April is printed once. No commander is named in both pages, so none is given a life.',
+  mapNote: 'Beijing, where Chinese troops advanced into the centre on 4 June 1989 and clashed with protesters at Tiananmen Square.',
+  levels: {
+    primary: {
+      cause: 'In the spring of 1989 large crowds filled central Beijing and called for a more open government.',
+      what: 'On 4 June 1989 Chinese troops advanced into central Beijing and clashed with protesters at Tiananmen Square.',
+      consequence: 'Protesters were killed, and others were seized, after the troops had entered the centre of the city.',
+    },
+    secondary: {
+      cause: 'The blow fell on a protest that had already filled the middle of Beijing. One page says that in May 1989 students crowded into the centre to demand greater democracy and the resignation of harsh leaders. The other traces the demonstrations to a death in April and to a hunger strike that carried the movement far beyond one city. A headcount, a resignation demand, an April death, and a hunger strike are each printed once. The cause both pages give is a mass protest in central Beijing in the spring of 1989.',
+      what: 'The day both pages mark for the assault is 4 June 1989. Chinese troops then moved into the centre of Beijing and met the protesters with force. One page says troops and security police stormed through Tiananmen Square and fired into the crowds. The other says the troops advanced into the inner city and clashed with demonstrators, killing protesters, bystanders, and soldiers. Security police and the list of who fell are not common property. The action they share is the armed entry into central Beijing on that June day, at Tiananmen Square.',
+      consequence: 'The protest did not survive the entry of the troops. People were killed, and others were taken into custody. One page says the assault shocked the West and brought denunciations from the United States. The other says leaders were later exiled or imprisoned, and that most of the dead lay along an avenue in the western suburbs. Sanctions, exile, and that avenue are not in both pages. The result they support is a crushed protest in Beijing, with dead and prisoners, after the troops came in on 4 June 1989.',
+    },
+    university: {
+      cause: 'Two narratives set the June morning against weeks of occupation in the capital. A popular narrative opens in May, when students and others packed the centre and asked for a looser political order and for senior party men to step aside. A longer narrative begins with the April funeral of a reform-minded party secretary, then a fast that drew sympathy far beyond one plaza, until the State Council had called out soldiers and civilians had blocked them. The funeral, the fast, the council, and any headcount of the May throng are single-narrative details. What both will bear is a popular occupation of central Beijing, already under way when the army was sent in.',
+      what: 'The date the narratives share is 4 June 1989. Soldiers of the Chinese state moved on the occupied centre and fought the people who would not leave. A popular narrative has those soldiers, with the security police, drive through the great square and shoot into the mass. A reference narrative has them push into the inner districts and fall into killing clashes with the demonstrators, a fight that also cut down people who were only passing and men in uniform. Police beside the soldiers, the verb of storming, and the mixture of the dead are not repeated in the same words. The course both sustain is an armed clearing of central Beijing on that day, the square the place both name.',
+      consequence: 'Neither narrative leaves the occupation standing once the soldiers had passed. Death and custody followed. A popular narrative turns at once to foreign shock, to condemnation in Washington, and to penalties later voted by the American legislature. A reference narrative turns to trials, banishment, and a map of the dead that lies mostly on the western approach rather than on the paving of the square. Washington, those penalties, banishment, and the western approach are not a shared sentence, and no toll is treated as agreed. What remains is the breaking of the Beijing protest on 4 June 1989, with people killed and others held.',
+    },
+  },
+  sources: [
+    { url: 'https://www.history.com/this-day-in-history/june-4/tiananmen-square-massacre-takes-place', publisher: 'History.com' },
+    { url: 'https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre', publisher: 'Wikipedia' },
+  ],
+};
+
+export const dhaka1971: EraEvent = {
+  id: 'dhaka_1971',
+  date: '1971-12-16',
+  precision: 'day',
+  title: 'Pakistani forces surrender at Dhaka',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['India', 'Pakistan', 'Bangladesh'],
+  figures: ['amir_niazi', 'jagjit_singh_aurora'],
+  note: 'Both pages use Dhaka and the older spelling Dacca for the same capital. One page calls Jagjit Singh Aurora chief of staff of the Indian Army in the caption of the signing. The other calls him general officer commanding-in-chief of Eastern Command and says he led the Indian thrust, while the surrender was signed in his presence. The office and the claim that he led the thrust are not used in his life. A toll running from 300,000 to 3,000,000 dead is printed once and is not used above. The war’s opening strikes on 3 December are the shared prelude, not a second card.',
+  mapNote: 'Dhaka, the capital of East Pakistan, where Pakistani forces surrendered on 16 December 1971.',
+  levels: {
+    primary: {
+      cause: 'India and Pakistan were at war from 3 December 1971, and the fighting in the east closed on the capital.',
+      what: 'On 16 December 1971 Pakistani forces surrendered at Dhaka, and East Pakistan’s capital was taken.',
+      consequence: 'The surrender at Dhaka ended the war in the east and left Bangladesh an independent country.',
+    },
+    secondary: {
+      cause: 'The campaign that ended at the capital had opened less than two weeks earlier. Both pages date open war to 3 December 1971, when Pakistan struck and India entered the fighting in the east. One page calls the first blows an air operation against named stations. The other calls them aerial strikes on Indian air stations. The operation’s name and the count of stations are not in both. The cause they share is a war between India and Pakistan, begun on 3 December and fought in East Pakistan.',
+      what: 'The day both pages give for the end in the east is 16 December 1971. Pakistani forces then surrendered at Dhaka, the capital. One page says the final blow was the capture of that city, and that the two generals signed papers which ended the war. The other says the capitulation in Dhaka fell on that day, and that the instrument was signed in the Indian general’s presence. Who held the pen, and a racecourse as the setting, are not agreed. The action both carry is the surrender of the Pakistani forces at Dhaka on 16 December.',
+      consequence: 'The eastern war stopped with that surrender. One page says the capitulation gave birth to Bangladesh as an independent country. The other says the fall of the eastern capital was followed the next day by a ceasefire in the west. A ceasefire, a judgement about regional power, and any count of the dead are not in both pages. The result they support is the end of Pakistani rule in the east and the independence of Bangladesh.',
+    },
+    university: {
+      cause: 'Each narrative reaches the middle of December through a short war, not a long siege. The encyclopedic narrative has Pakistan open the fighting on 3 December with an air operation, after which India declared war and invaded the east, where it had already been arming a Bengali guerrilla movement. The reference narrative has the same date as the start of a confrontation inside the Bangladesh Liberation War, begun by Pakistani strikes on Indian airfields and by India’s decision to join the Bengali side. Guerrilla aid, the declaration, and the number of airfields are single-narrative extras. The prelude both sustain is an India–Pakistan war that started on 3 December 1971 and was decided in East Pakistan.',
+      what: 'The calendar point in both narratives is 16 December 1971, and the place is Dhaka. Pakistani forces in the east capitulated, and the capital was in Indian hands. One narrative pictures the signing at a racecourse, an Indian general and the Pakistani commander putting their names to papers that closed the war and cleared the way for a new state. The other narrative states the capitulation in Dhaka and shows the Pakistani commander signing an instrument of surrender while the Indian general stood by. A racecourse, the question of whose signature made the act, and an older spelling of the city fail to travel as one sentence. What remains is the surrender at Dhaka on that December day.',
+      consequence: 'Pakistani authority in the east does not survive the capitulation in either narrative. A new country is the political result. One narrative says Bangladesh was born independent and that the victory lifted India in the region, with a ceasefire accepted in the west on the following day. The other ties the fall of the eastern capital and an unconditional surrender to a ceasefire along the western border the next day. Regional rank, the word unconditional, and the western ceasefire are not worded alike, and no death toll is shared. The outcome both will bear is independent Bangladesh, and the close of the war in the east, once Dhaka had surrendered on 16 December 1971.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Indo-Pakistani_War_of_1971', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/1971-India-Pakistan-War', publisher: 'Britannica' },
+  ],
+};
+
+export const amirNiazi: EraFigure = {
+  id: 'amir_niazi',
+  name: 'Amir Abdullah Khan Niazi',
+  role: 'general',
+  country: 'Pakistan',
+  allegiance: 'Pakistan',
+  note: 'One page shows him signing the instrument of surrender in Dacca. The other names him as the Pakistani general who signed the papers that ended the war. His exact command title is not worded the same way in both, so the life keeps the general and the signature at Dhaka.',
+  bio: {
+    primary: 'Amir Abdullah Khan Niazi was the Pakistani general who signed the surrender at Dhaka on 16 December 1971.',
+    secondary: 'Amir Abdullah Khan Niazi is the Pakistani general both pages name at the surrender in Dhaka on 16 December 1971. Pakistani forces in East Pakistan gave up that day. One page shows him signing the instrument of surrender in the capital. The other says he signed the papers that ended the war between the two countries. This life keeps the general and the signature. It does not add a rank that only one page spells out.',
+    university: 'Niazi’s part, as far as these narratives walk together, is the Pakistani general at the capitulation in Dhaka. On 16 December 1971 the forces in the east surrendered and the capital was taken. One narrative shows him signing the instrument in the city, with an Indian general present. The other names him as the Pakistani officer who signed the papers that closed the war and opened the way to a new state. A staff title and a racecourse appear once each, so they stay out. What remains is the general who signed the surrender at Dhaka.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Indo-Pakistani_War_of_1971', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/1971-India-Pakistan-War', publisher: 'Britannica' },
+  ],
+};
+
+export const jagjitSinghAurora: EraFigure = {
+  id: 'jagjit_singh_aurora',
+  name: 'Jagjit Singh Aurora',
+  role: 'general',
+  country: 'India',
+  allegiance: 'India',
+  note: 'One page calls him chief of staff and says he signed the papers. The other calls him general officer commanding-in-chief of Eastern Command, says he led the thrust into East Pakistan, and places him at the signing rather than as the man who signed. The life keeps the Indian general named at the Dhaka surrender, and it leaves the office and the signature unsettled.',
+  bio: {
+    primary: 'Jagjit Singh Aurora was the Indian general named when Pakistani forces surrendered at Dhaka on 16 December 1971.',
+    secondary: 'Jagjit Singh Aurora is the Indian general both pages place at the surrender in Dhaka on 16 December 1971. One page shows him signing the papers beside the Pakistani commander. The other shows the surrender signed in his presence and calls him the officer who led the Indian thrust into East Pakistan. The signature, the thrust, and a staff title are not all in both. This life keeps the Indian general at the Dhaka surrender.',
+    university: 'Aurora’s role, where the two narratives will stand together, is the Indian general attached to the capitulation at Dhaka. On 16 December 1971 Pakistani forces in the east surrendered. One narrative puts his name on the papers that ended the war, and it gives him a staff appointment the other narrative never uses. The other narrative has him command the eastern thrust and stand by while the Pakistani commander signed. Appointment, command of the thrust, and the question of his own signature are each told once. What remains is the Indian general named at Dhaka when the surrender was made.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Indo-Pakistani_War_of_1971', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/1971-India-Pakistan-War', publisher: 'Britannica' },
+  ],
+};
+
 const placed = [
+  placePoint(
+    'berlin_1989_place',
+    'Berlin',
+    'berlin_wall_1989',
+    '1989-11-09',
+    'East Germany',
+    'On 9 November 1989 East Germany opened the Berlin Wall, and the border through Berlin was no longer closed.',
+    52.5173885,
+    13.3951309,
+    berlinWall1989.sources,
+  ),
+  placePoint(
+    'beijing_1989_place',
+    'Beijing',
+    'tiananmen_1989',
+    '1989-06-04',
+    'China',
+    'On 4 June 1989 Chinese troops advanced into central Beijing and clashed with protesters at Tiananmen Square.',
+    39.9057136,
+    116.3912972,
+    tiananmen1989.sources,
+  ),
+  placePoint(
+    'dhaka_1971_place',
+    'Dhaka',
+    'dhaka_1971',
+    '1971-12-16',
+    'India',
+    'On 16 December 1971 Pakistani forces surrendered at Dhaka, and East Pakistan’s capital was taken.',
+    23.7643863,
+    90.3890144,
+    dhaka1971.sources,
+  ),
   placePoint(
     'phnom_penh_1975_place',
     'Phnom Penh',
@@ -2080,10 +2251,11 @@ const falklands1982March: EraLine = {
   to: '1982-06-14',
   domain: 'land',
   mover: 'Britain',
-  summary: 'British forces landed at San Carlos, fought at Goose Green, and then took Stanley.',
+  summary: 'British forces landed at San Carlos, fought at Goose Green, took Fitzroy, and then captured Stanley.',
   waypoints: [
     { name: 'San Carlos', lat: -51.5747284, lng: -59.0324012 },
     { name: 'Goose Green', lat: -51.8276788, lng: -58.9728075 },
+    { name: 'Fitzroy', lat: -51.7867390, lng: -58.2306992 },
     { name: 'Stanley', lat: -51.6930616, lng: -57.8565250 },
   ],
   sources: [
@@ -2096,6 +2268,7 @@ const falklands1982MarchLinks: EraLink[] = [
   { lineId: 'falklands_1982_march', eventId: 'falklands_1982', at: 0 },
   { lineId: 'falklands_1982_march', eventId: 'falklands_1982', at: 1 },
   { lineId: 'falklands_1982_march', eventId: 'falklands_1982', at: 2 },
+  { lineId: 'falklands_1982_march', eventId: 'falklands_1982', at: 3 },
 ];
 
 const inchonSeoul1950March: EraLine = {
