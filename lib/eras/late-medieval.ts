@@ -230,18 +230,26 @@ const philipVi: EraFigure = {
 
 const bosworthPlace: EraLine = {
   id: 'bosworth_1485_place',
-  name: 'Bosworth',
-  from: '1485-08-22',
+  name: 'Henry Tudor’s march from Milford Haven to Bosworth',
+  from: '1485-08-07',
   to: '1485-08-22',
   domain: 'land',
   mover: 'England',
-  summary: 'On 22 August 1485 Henry Tudor defeated King Richard III south of Market Bosworth.',
-  waypoints: [{ name: 'Market Bosworth', lat: 52.6239908, lng: -1.4018137 }],
+  summary: 'Henry Tudor landed at Milford Haven on 7 August 1485, marched by Shrewsbury to Atherstone, and on 22 August defeated King Richard III at Bosworth Field.',
+  waypoints: [
+    { name: 'Milford Haven', lat: 51.7117492, lng: -5.0293161 },
+    { name: 'Shrewsbury', lat: 52.7077550, lng: -2.7540658 },
+    { name: 'Atherstone', lat: 52.5772439, lng: -1.5433954 },
+    { name: 'Market Bosworth', lat: 52.6239908, lng: -1.4018137 },
+  ],
   sources: bosworth.sources,
 };
 
 const bosworthLinks: EraLink[] = [
   { lineId: 'bosworth_1485_place', eventId: 'bosworth_1485', at: 0 },
+  { lineId: 'bosworth_1485_place', eventId: 'bosworth_1485', at: 1 },
+  { lineId: 'bosworth_1485_place', eventId: 'bosworth_1485', at: 2 },
+  { lineId: 'bosworth_1485_place', eventId: 'bosworth_1485', at: 3 },
 ];
 
 const constantinople1453Place: EraLine = {

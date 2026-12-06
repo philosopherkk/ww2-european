@@ -1207,13 +1207,14 @@ export const castillon1453Place: EraLine = {
 
 const halidonPlace: EraLine = {
   id: "halidon_hill_1333_place",
-  name: "Halidon Hill",
+  name: "English move from Berwick to Halidon Hill",
   from: "1333-07-19",
   to: "1333-07-19",
   domain: "land",
   mover: "England",
-  summary: "On 19 July 1333 King Edward III’s English army defeated Sir Archibald Douglas at Halidon Hill, by Berwick-upon-Tweed.",
+  summary: "Edward III’s English army, besieging Berwick-upon-Tweed, took position on Halidon Hill and defeated Sir Archibald Douglas there on 19 July 1333.",
   waypoints: [
+    { name: "Berwick-upon-Tweed", lat: 55.7692442, lng: -2.0026472 },
     { name: "Halidon Hill", lat: 55.7869057, lng: -2.0513887 },
   ],
   sources: [
@@ -1224,13 +1225,15 @@ const halidonPlace: EraLine = {
 
 const nevillesCrossPlace: EraLine = {
   id: "nevilles_cross_1346_place",
-  name: "Neville’s Cross",
+  name: "Scottish march from Carlisle to Neville’s Cross",
   from: "1346-10-17",
   to: "1346-10-17",
   domain: "land",
-  mover: "England",
-  summary: "On 17 October 1346 an English army defeated King David II at Neville’s Cross, by Durham, and captured him.",
+  mover: "Scotland",
+  summary: "King David II’s Scottish army spared Carlisle for an indemnity, halted at Hexham, and was defeated at Neville’s Cross, by Durham, on 17 October 1346.",
   waypoints: [
+    { name: "Carlisle", lat: 54.8948478, lng: -2.9362311 },
+    { name: "Hexham", lat: 54.9714780, lng: -2.1017927 },
     { name: "Neville’s Cross", lat: 54.7720023, lng: -1.5941791 },
   ],
   sources: [
@@ -1256,6 +1259,8 @@ export const castillon1453Links: EraLink[] = [
 
 const round4Links: EraLink[] = [
   { lineId: 'nevilles_cross_1346_place', eventId: 'nevilles_cross_1346', at: 0 },
+  { lineId: 'nevilles_cross_1346_place', eventId: 'nevilles_cross_1346', at: 1 },
+  { lineId: 'nevilles_cross_1346_place', eventId: 'nevilles_cross_1346', at: 2 },
 ];
 
 export const LATE_MEDIEVAL_ROUND4_EVENTS: EraEvent[] = [
@@ -1320,6 +1325,7 @@ export const LATE_MEDIEVAL_ROUND3_LINES: EraLine[] = [
 
 export const LATE_MEDIEVAL_ROUND3_LINKS: EraLink[] = [
   { lineId: 'halidon_hill_1333_place', eventId: 'halidon_hill_1333', at: 0 },
+  { lineId: 'halidon_hill_1333_place', eventId: 'halidon_hill_1333', at: 1 },
   ...valognesFormignyLinks,
   { lineId: 'saint_lo_formigny_1450', eventId: 'formigny_1450', at: 0 },
   { lineId: 'saint_lo_formigny_1450', eventId: 'formigny_1450', at: 1 },
