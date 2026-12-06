@@ -1495,14 +1495,19 @@ export const aliPasha: EraFigure = {
 };
 
 export const culloden1746Place: EraLine = {
-  "id": "culloden_1746_place",
-  "name": "Culloden",
-  "from": "1746-04-16",
+  "id": "derby_culloden_1746",
+  "name": "Derby to Culloden",
+  "from": "1745",
   "to": "1746-04-16",
   "domain": "land",
-  "mover": "Britain",
-  "summary": "On 16 April 1746 the Duke of Cumberland defeated Prince Charles Edward Stuart’s Jacobite army at Culloden in the Highlands.",
+  "mover": "Jacobites",
+  "summary": "The Jacobite army reached Derby in the invasion of 1745 and turned back, and on 16 April 1746 the Duke of Cumberland defeated it at Culloden.",
   "waypoints": [
+    {
+      "name": "Derby",
+      "lat": 52.9233008,
+      "lng": -1.4765491
+    },
     {
       "name": "Culloden",
       "lat": 57.4891455,
@@ -1523,9 +1528,14 @@ export const culloden1746Place: EraLine = {
 
 export const culloden1746Links: EraLink[] = [
   {
-    "lineId": "culloden_1746_place",
+    "lineId": "derby_culloden_1746",
     "eventId": "culloden_1746",
     "at": 0
+  },
+  {
+    "lineId": "derby_culloden_1746",
+    "eventId": "culloden_1746",
+    "at": 1
   }
 ];
 
@@ -1885,14 +1895,19 @@ export const lepanto1571Links: EraLink[] = [
 ];
 
 export const boyne1690Place: EraLine = {
-  "id": "boyne_1690_place",
-  "name": "Oldbridge",
-  "from": "1690-07-01",
+  "id": "carrickfergus_boyne_1690",
+  "name": "Carrickfergus to Oldbridge",
+  "from": "1690-06",
   "to": "1690-07-01",
   "domain": "land",
   "mover": "England",
-  "summary": "On 1 July 1690 the armies of William III and James II fought at Oldbridge on the Boyne.",
+  "summary": "In June 1690 William III landed at Carrickfergus and marched south, and on 1 July the armies fought at Oldbridge on the Boyne.",
   "waypoints": [
+    {
+      "name": "Carrickfergus",
+      "lat": 54.7136165,
+      "lng": -5.8073112
+    },
     {
       "name": "Oldbridge",
       "lat": 53.7155670,
@@ -1904,9 +1919,14 @@ export const boyne1690Place: EraLine = {
 
 export const boyne1690Links: EraLink[] = [
   {
-    "lineId": "boyne_1690_place",
+    "lineId": "carrickfergus_boyne_1690",
     "eventId": "boyne_1690",
     "at": 0
+  },
+  {
+    "lineId": "carrickfergus_boyne_1690",
+    "eventId": "boyne_1690",
+    "at": 1
   }
 ];
 
