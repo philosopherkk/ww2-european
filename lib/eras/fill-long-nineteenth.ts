@@ -2970,3 +2970,207 @@ export const gujrat1849Links: EraLink[] = [
   { lineId: 'gujrat_1849_place', eventId: 'gujrat_1849', at: 0 },
 ];
 
+
+export const talavera1809: EraEvent = {
+  id: 'talavera_1809',
+  date: '1809-07-28',
+  precision: 'day',
+  title: 'Battle of Talavera',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Britain', 'Spain', 'France'],
+  figures: ['duke_of_wellington', 'joseph_bonaparte', 'cuesta'],
+  note: 'One page dates the fighting 27–28 July 1809 and names the town Talavera de la Reina, with General Gregorio García de la Cuesta. The other dates the victory 28 July 1809, calls the place the town of Talavera, and names General Cuesta. The fuller personal name and the words de la Reina are not in both. One page says the French withdrew a short distance and the allies did not pursue. The other calls the day a British victory. Strengths differ and are omitted.',
+  mapNote: 'The town of Talavera, south-west of Madrid on the Tagus, where Sir Arthur Wellesley’s army and General Cuesta’s Spaniards met Joseph Bonaparte’s French army on 28 July 1809.',
+  levels: {
+    primary: {
+      cause: 'Sir Arthur Wellesley and General Cuesta brought British and Spanish troops to the town of Talavera against Joseph Bonaparte’s French army.',
+      what: 'On 28 July 1809 the armies fought at Talavera, and the French attacks did not break the allied line.',
+      consequence: 'Joseph Bonaparte’s army did not take Talavera, and the allied troops under Wellesley and Cuesta kept their ground.',
+    },
+    secondary: {
+      cause: 'In the summer of 1809 Sir Arthur Wellesley led a British army out of Portugal into Spain to act with General Cuesta’s Spanish troops. Joseph Bonaparte commanded the French army they went to meet. The ground was the town of Talavera, south-west of Madrid, on the Tagus. This was a set action on that bank, not a skirmish that found an enemy by chance. Strengths printed on the two pages are not the same, so no strength is repeated.',
+      what: 'Both accounts include 28 July 1809 as the day of the battle at Talavera. British troops under Wellesley and Spanish troops under Cuesta held a line based on the town, and Joseph Bonaparte’s French army attacked it. The attacks did not break that line. One page also dates fighting on 27 July and names the town Talavera de la Reina. The other dates the victory to the 28th alone. The extra day and the longer town name are not required for the shared course.',
+      consequence: 'The allied line at Talavera remained, and Joseph Bonaparte’s army did not carry the town. One page says the French withdrew a short distance after their attacks were repulsed, and that the allies did not pursue. The other calls the day a British victory south of Madrid. Withdrew and victory are not the same close, so neither label is fixed. No shared toll of the wounded is given. The result both support is that the allies under Wellesley and Cuesta held Talavera on 28 July 1809.',
+    },
+    university: {
+      cause: 'Two narratives send Sir Arthur Wellesley from Portugal into Spain in 1809, to join a Spanish army under General Cuesta and to face the French army of Joseph Bonaparte. They agree the meeting town is Talavera, south-west of Madrid, beside the Tagus. They do not agree the town’s full style: one prints Talavera de la Reina and the other prints the town of Talavera. They do not agree Cuesta’s full name: one prints Gregorio García de la Cuesta and the other prints General Cuesta. Those longer forms stay out. What both support is the allied advance to that town against Joseph’s army.',
+      what: 'The dated engagement both narratives print for the battle is 28 July 1809, though one of them also counts the previous day inside the same fight. Wellesley’s British troops and Cuesta’s Spanish troops stood on a line that used the town, and the French army attacked. The attack did not break the line. One narrative describes a night assault on a hill and a brook between the armies. The other describes the French withdrawal after several attacks had been repulsed. Hill, brook, and the night hour are not merged. The course held in common is the fight at Talavera and the failure of the French attack.',
+      consequence: 'Each narrative leaves the allies in possession of their line at Talavera after the fighting of 28 July 1809. They do not tell the same ending. One says the French army withdrew a short distance, that the losses were comparable, and that the allies made no pursuit. The other calls the day a British victory over Joseph Bonaparte south of Madrid and does not print that short withdrawal. Comparable losses and the victory label are therefore omitted. The consequence they share is that Wellesley and Cuesta held the town against Joseph Bonaparte’s army on 28 July 1809.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Talavera', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-talavera/', publisher: 'British Battles' },
+  ],
+};
+
+export const cuesta: EraFigure = {
+  id: 'cuesta',
+  name: 'General Cuesta',
+  role: 'commander',
+  country: 'Spain',
+  allegiance: 'Spain',
+  note: 'One page calls him General Gregorio García de la Cuesta. The other calls him General Cuesta. The personal names are not in both, so the life uses General Cuesta, the style both pages print for the Spanish commander at Talavera.',
+  bio: {
+    primary: 'General Cuesta commanded the Spanish army that stood with Sir Arthur Wellesley’s troops at Talavera on 28 July 1809.',
+    secondary: 'General Cuesta led the Spanish troops who joined Sir Arthur Wellesley’s British army at the town of Talavera. On 28 July 1809 those troops held a line against Joseph Bonaparte’s French army. Both accounts give Cuesta that Spanish command and that day. A longer personal name printed on one page is not used in this life.',
+    university: 'Cuesta is the Spanish general both narratives place beside Sir Arthur Wellesley at Talavera on 28 July 1809. One calls him General Gregorio García de la Cuesta and says his army fought in operations against the French who held Madrid. The other calls him General Cuesta and says his army formed a defensive line from the town of Talavera while Wellesley faced King Joseph Bonaparte. The fuller name and the Madrid wording are not shared, so they are omitted. The life kept here is his command of the Spanish army on that line and on that July day.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Talavera', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-talavera/', publisher: 'British Battles' },
+  ],
+};
+
+export const salamanca1812: EraEvent = {
+  id: 'salamanca_1812',
+  date: '1812-07-22',
+  precision: 'day',
+  title: 'Battle of Salamanca',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Britain', 'Portugal', 'Spain', 'France'],
+  figures: ['duke_of_wellington', 'marmont'],
+  note: 'One page spells the French commander Marshal Auguste Marmont and places the field at Arapiles, south of Salamanca. The other calls him Marshal Marmont and calls the fight the Battle of Los Arapiles, in Spain between Ciudad Rodrigo and Madrid. The personal name Auguste, and the words south of Salamanca, are not in both, so the battle uses Marmont and Arapiles. One page says the allies liberated Madrid for two months. The other says the victory led to the re-capture of Madrid. Troop strengths are not the same and are omitted.',
+  mapNote: 'Arapiles in Spain, also called Los Arapiles, where the Earl of Wellington’s allied army defeated Marshal Marmont’s French army on 22 July 1812.',
+  levels: {
+    primary: {
+      cause: 'During the Peninsular War the Earl of Wellington led an allied army in Spain against Marshal Marmont’s French army.',
+      what: 'On 22 July 1812 Wellington’s troops defeated Marmont at Arapiles, the field one account also calls Los Arapiles.',
+      consequence: 'Marmont’s French army lost the field, and that success was followed by an allied advance on Madrid.',
+    },
+    secondary: {
+      cause: 'An allied army was already campaigning in Spain when the Earl of Wellington brought it against a French army under Marshal Marmont. The ground they contested was Arapiles, and one account also gives that fight the name Los Arapiles. The meeting was a prepared battle between those two hosts. Printed strengths are not the same figure, so no strength is repeated in this opening.',
+      what: 'The date both pages give is 22 July 1812. At Arapiles the allied soldiers under Wellington attacked Marmont’s French army and defeated it. One telling adds the personal name Auguste and places the ground south of Salamanca. The other calls the same day the Battle of Los Arapiles and sets it in Spain between Ciudad Rodrigo and Madrid. Those extra place-lines are not required for the shared course, which is Wellington’s defeat of Marmont’s army.',
+      consequence: 'The French army under Marmont was beaten. Wellington’s command held the success. One page says the allies then liberated Madrid and stayed two months. The other says the victory led to the re-capture of Madrid. Liberated and re-capture, and the two months, are not one claim, so the time in the city is not fixed. The result both support is the defeat of Marmont at Arapiles on 22 July 1812, with Madrid the sequel both name.',
+    },
+    university: {
+      cause: 'Two narratives send the Earl of Wellington, during the Peninsular War, against a French field army commanded by Marshal Marmont. They agree the struggle belongs to that war in Spain and that the collision carries the name Salamanca as well as Arapiles. One narrative prints the forename Auguste and locates the ground south of the city of Salamanca. The other withholds the forename and describes the country lying between Ciudad Rodrigo and Madrid, while also titling the day Los Arapiles. Forename, city-quarter, and the border town stay outside the cause. What remains is Wellington’s decision to fight Marmont’s army on that Spanish field.',
+      what: 'Both narratives date the engagement 22 July 1812 and give the allied troops the advantage under Wellington. The French host, still under Marmont, did not keep the ground. One account pauses on a wound to the French marshal and on a Spanish division that stood aside. The other summarises a hard victory in the Peninsular sequence and does not print that wound or that idle division. Because those scenes are not shared, they are omitted. The course described together is the overthrow of Marmont’s army at Arapiles on that July day.',
+      consequence: 'Each narrative treats the day as an allied success that unseated Marmont’s army and pointed the campaign toward Madrid. They part company on the capital. One says the allies liberated Madrid and remained about two months before falling back toward Portugal. The other says the victory led to the re-capture of Madrid and does not print the two months or the later retirement. Those sequels are not one sentence, so the duration and the retreat are dropped. No casualty table is shared. The consequence kept is Wellington’s defeat of Marmont at Arapiles on 22 July 1812.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Salamanca', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-salamanca/', publisher: 'British Battles' },
+  ],
+};
+
+export const marmont: EraFigure = {
+  id: 'marmont',
+  name: 'Marshal Marmont',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One page calls him Marshal Auguste Marmont. The other calls him Marshal Marmont. The forename is not in both, so the life keeps the rank and the surname shared by the two accounts of Salamanca.',
+  bio: {
+    primary: 'Marshal Marmont commanded the French army that the Earl of Wellington’s allied troops defeated at Arapiles on 22 July 1812.',
+    secondary: 'Marshal Marmont directed the French army at Arapiles, also called Los Arapiles, during the Peninsular War. On 22 July 1812 the Earl of Wellington’s allied troops defeated that army. Both accounts give Marmont the French command and the defeat. A forename printed on one page, and a wound printed on one page, are not part of the life recorded here.',
+    university: 'Marmont is the French marshal both narratives place over the army opposite the Earl of Wellington at Arapiles on 22 July 1812. One calls him Marshal Auguste Marmont and notes that he was wounded. The other calls him Marshal Marmont and credits Wellington with a victory over his army, without the forename and without the wound. Those extras are omitted. The life keeps his command of the French army in Spain and the defeat of that army at Arapiles on that July day.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Salamanca', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-salamanca/', publisher: 'British Battles' },
+  ],
+};
+
+export const vitoria1813: EraEvent = {
+  id: 'vitoria_1813',
+  date: '1813-06-21',
+  precision: 'day',
+  title: 'Battle of Vitoria',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Britain', 'Portugal', 'Spain', 'France'],
+  figures: ['duke_of_wellington', 'joseph_bonaparte'],
+  note: 'One page styles the allied commander the Marquess of Wellington and names Marshal Jean-Baptiste Jourdan beside King Joseph Bonaparte. The other styles him the Marquis of Wellington and calls Jourdan chief of staff. The title spelling and Jourdan’s office are not the same, so neither is fixed above. One page says the day led toward victory in the wider war. The other calls it a decisive defeat in north-eastern Spain, south of Bilbao. Strengths differ and are omitted.',
+  mapNote: 'Vitoria in Spain, where Wellington’s army defeated Joseph Bonaparte’s French army on 21 June 1813.',
+  levels: {
+    primary: {
+      cause: 'Wellington led an allied army in Spain against Joseph Bonaparte’s French army, which had gathered at Vitoria.',
+      what: 'On 21 June 1813 Wellington’s army defeated Joseph Bonaparte’s French army at Vitoria.',
+      consequence: 'Joseph Bonaparte’s French army lost the field at Vitoria, and the day’s success belonged to Wellington.',
+    },
+    secondary: {
+      cause: 'By June 1813 an allied army under Wellington was pressing the French forces that Joseph Bonaparte still directed in Spain. Those forces had come together at Vitoria, in the north-east of the country. The quarrel was the Peninsular War, and the meeting was a set battle, not a raid that stumbled on a convoy by accident. Rolls of soldiers and guns are not the same on the two pages, so no roll is copied here.',
+      what: 'The date both pages give is 21 June 1813. At Vitoria the allied troops under Wellington broke Joseph Bonaparte’s French army and drove it from the field. One account names a second French officer as marshal beside the king. The other names that officer as chief of staff and places the ground south of Bilbao. Those offices and that town are not required for the shared course, which is Wellington’s defeat of Joseph’s army at Vitoria.',
+      consequence: 'The French army Joseph Bonaparte commanded was beaten, and Wellington’s allies held the success. One page ties the day to the coming end of the war in the peninsula. The other calls the defeat decisive and does not print that wider ending. Those judgements are not the same sentence, so neither is adopted. No common table of the dead is given. The result both support is Wellington’s victory over Joseph Bonaparte at Vitoria on 21 June 1813.',
+    },
+    university: {
+      cause: 'Two narratives open the summer of 1813 with Wellington’s allied host moving against the French army Joseph Bonaparte still headed in Spain. They agree the French concentration stood at Vitoria. They do not agree the allied commander’s title: one prints Marquess and the other prints Marquis. They do not agree the second French name. One lists Marshal Jean-Baptiste Jourdan as a commander beside the king. The other calls Jean Baptiste Jourdan chief of staff. Title and office stay out. What both support is Wellington’s advance on Joseph Bonaparte’s army at that Spanish town.',
+      what: 'The shared calendar day is 21 June 1813. Allied infantry and the troops with them, under Wellington, carried the ground at Vitoria and the French army gave way. One narrative speaks of a collapse of morale and of guns left on the road. The other speaks of handicaps among armies that had long operated apart, and of a plain bounded by the River Zadorra. Morale, abandoned guns, and the river are not in both, so they are omitted. The course they describe together is the defeat of Joseph Bonaparte’s army at Vitoria that day.',
+      consequence: 'Each narrative makes the day Wellington’s success against the French army Joseph Bonaparte commanded. They part company on what the success closed. One carries the story on toward victory in the Peninsular War. The other stops at a decisive defeat in north-eastern Spain and does not print that war’s end. Decisive and the war’s end are not the same claim, so neither wording is adopted as a formal close. Loss tables disagree and are left out. The consequence kept is the defeat of Joseph Bonaparte at Vitoria on 21 June 1813.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Vitoria', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-vitoria/', publisher: 'British Battles' },
+  ],
+};
+
+export const josephBonaparte: EraFigure = {
+  id: 'joseph_bonaparte',
+  name: 'Joseph Bonaparte',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Both pages name Joseph Bonaparte at the head of the French army defeated at Vitoria on 21 June 1813. One calls him King Joseph Bonaparte. The other calls him Joseph Bonaparte, brother of the French emperor, and says he had been imposed on Spain as king. The kingship is not worded alike, so the life keeps the name and the command.',
+  bio: {
+    primary: 'Joseph Bonaparte commanded the French army that Wellington’s allied troops defeated at Vitoria on 21 June 1813.',
+    secondary: 'Joseph Bonaparte directed the French army that had gathered at Vitoria in Spain. On 21 June 1813 Wellington’s allied troops defeated that army and drove it from the field. Both accounts give him that command and that defeat. A royal title printed in different words on the two pages is not part of the command recorded here.',
+    university: 'Joseph Bonaparte is the French leader both narratives put over the army Wellington beat at Vitoria on 21 June 1813. One calls him King Joseph Bonaparte and pairs him with a marshal. The other calls him Joseph Bonaparte, brother of the French emperor, and says he had been imposed on the Spanish people as their king, with a chief of staff beside him. The kingship’s wording and the staff officer are not identical, so they are dropped. What remains is his conduct of the French army and its defeat at Vitoria on that June day.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Vitoria', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-vitoria/', publisher: 'British Battles' },
+  ],
+};
+
+export const talavera1809Place: EraLine = {
+  id: 'talavera_1809_place',
+  name: 'Talavera',
+  from: '1809-07-28',
+  to: '1809-07-28',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 28 July 1809 Sir Arthur Wellesley’s army and General Cuesta’s Spanish troops held the town of Talavera against Joseph Bonaparte’s French army.',
+  waypoints: [{ name: 'Talavera', lat: 39.9522413, lng: -4.8901772 }],
+  sources: talavera1809.sources,
+};
+
+export const talavera1809Links: EraLink[] = [
+  { lineId: 'talavera_1809_place', eventId: 'talavera_1809', at: 0 },
+];
+
+export const salamanca1812Place: EraLine = {
+  id: 'salamanca_1812_place',
+  name: 'Arapiles',
+  from: '1812-07-22',
+  to: '1812-07-22',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 22 July 1812 the Earl of Wellington’s allied army defeated Marshal Marmont’s French army at Arapiles.',
+  waypoints: [{ name: 'Arapiles', lat: 40.8938024, lng: -5.6454046 }],
+  sources: salamanca1812.sources,
+};
+
+export const salamanca1812Links: EraLink[] = [
+  { lineId: 'salamanca_1812_place', eventId: 'salamanca_1812', at: 0 },
+];
+
+export const vitoria1813Place: EraLine = {
+  id: 'vitoria_1813_place',
+  name: 'Vitoria',
+  from: '1813-06-21',
+  to: '1813-06-21',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 21 June 1813 Wellington’s allied army defeated Joseph Bonaparte’s French army at Vitoria.',
+  waypoints: [{ name: 'Vitoria', lat: 42.8465088, lng: -2.6724025 }],
+  sources: vitoria1813.sources,
+};
+
+export const vitoria1813Links: EraLink[] = [
+  { lineId: 'vitoria_1813_place', eventId: 'vitoria_1813', at: 0 },
+];
