@@ -3174,3 +3174,207 @@ export const vitoria1813Place: EraLine = {
 export const vitoria1813Links: EraLink[] = [
   { lineId: 'vitoria_1813_place', eventId: 'vitoria_1813', at: 0 },
 ];
+
+export const copenhagen1801: EraEvent = {
+  id: 'copenhagen_1801',
+  date: '1801-04-02',
+  precision: 'day',
+  title: 'Battle of Copenhagen',
+  kind: 'battle',
+  fronts: ['scandinavia'],
+  countries: ['Britain', 'Denmark'],
+  figures: ['hyde_parker', 'horatio_nelson'],
+  note: 'One page styles the British commanders Admiral of the White Sir Hyde Parker and Vice-Admiral Lord Nelson. The other styles them Admiral Sir Hyde Parker and Vice Admiral Lord Nelson. Those fuller ranks are not printed alike, so the battle keeps the names both pages share. One page names Olfert Fischer and Steen Andersen Bille on the Danish side. The other names the Danish Crown Prince. Those Danish names are not the same, so no Danish commander is named above. Long lists of ships are not repeated.',
+  mapNote: 'The water off Copenhagen, the Danish capital, where Sir Hyde Parker’s British fleet, with Lord Nelson as his second, defeated the Danish fleet on 2 April 1801.',
+  levels: {
+    primary: {
+      cause: 'Sir Hyde Parker brought a British fleet to Copenhagen, with Lord Nelson as his second, against the Danish fleet lying off the capital.',
+      what: 'On 2 April 1801 that British fleet fought the Danish fleet off Copenhagen and defeated it.',
+      consequence: 'The Danish fleet was beaten off Copenhagen, and the success of the day rested with the British.',
+    },
+    secondary: {
+      cause: 'During the spring of 1801 Britain sent a fleet to the Danish capital, and Sir Hyde Parker held command of it. Lord Nelson sailed in the same fleet as second-in-command. Danish warships already lay near Copenhagen, ready for a set action rather than a chance meeting of cruisers. The opening both accounts share is that command, that subordinate station, and those anchored ships.',
+      what: 'Fighting fell on 2 April 1801 in the water off Copenhagen. Parker’s ships, with Nelson beside him, engaged the Danish fleet and overcame it. One account speaks of a harbour roadstead and of bastions by the inlet. The other speaks of the coast of the capital. Roadstead and coast are not one phrase, so the place kept is off Copenhagen. The day’s work is the British success against the Danish fleet.',
+      consequence: 'Danish ships did not hold their station, and the British fleet kept the advantage. A fuller style of each admiral’s rank is printed differently on the two pages, so neither rank is fixed. Named Danish officers on one page, and a crown prince on the other, are not the same men, and they are omitted. The result they support is a British success off Copenhagen on 2 April 1801.',
+    },
+    university: {
+      cause: 'Two accounts open the spring of 1801 by sending British warships towards Denmark, with Sir Hyde Parker named over the whole and Lord Nelson named next to him rather than over him. They agree the Danish ships were already in place by Copenhagen, defending the capital from the water. They do not agree the precise form of either British rank, and they do not agree the officer opposite: one lists Danish captains and the other a crown prince. Those styles and those opposing names stay outside the cause. What remains is Parker’s direction, Nelson’s subordinate place, and a deliberate attack on the Danish ships at the capital.',
+      what: 'The calendar day both accounts print is 2 April 1801. In the water beside Copenhagen the British ships came against the Danish fleet and carried the action. One narrative sets the Danish ships in a roadstead, with bastions along the harbour inlet. The other sets the same fight on the coast of the capital city and does not print that inlet. Inlet, bastions, and the coastal wording are therefore not merged. No tally of hulls or of guns is adopted. The course held in common is the defeat of the Danish fleet off Copenhagen on that April day, under Parker, with Nelson in the second place.',
+      consequence: 'Each account leaves the British fleet with the success and the Danish fleet beaten. They part company on what to call the men who led it and on whom they faced. One prints an admiral of the white and a vice-admiral of the blue. The other prints admiral and vice admiral, and it names a crown prince on the Danish side where the first names two captains. Those titles and those captains are not this result. No table of the dead is copied. The consequence kept is the British success against the Danish fleet off Copenhagen on 2 April 1801, under Sir Hyde Parker, with Lord Nelson as his second.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Copenhagen_(1801)', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/napoleonic-wars/battle-of-copenhagen/', publisher: 'British Battles' },
+  ],
+};
+
+export const hydeParker: EraFigure = {
+  id: 'hyde_parker',
+  name: 'Sir Hyde Parker',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'One page calls him Admiral of the White Sir Hyde Parker. The other calls him Admiral Sir Hyde Parker. The squadron colour is not in both, so the life keeps Sir Hyde Parker and the command at Copenhagen.',
+  bio: {
+    primary: 'Sir Hyde Parker commanded the British fleet, with Lord Nelson as his second, that defeated the Danish fleet off Copenhagen on 2 April 1801.',
+    secondary: 'Sir Hyde Parker stood over the British fleet sent against Danish ships at Copenhagen. Lord Nelson served in that fleet as second-in-command, not as the admiral in the first place. On 2 April 1801 the fleet defeated the Danish ships lying off the capital. Both accounts give Parker that command and Nelson that station beside him. The life recorded here is the command and the dated success.',
+    university: 'Hyde Parker is the senior British officer each account names when the warships reached the Danish capital in April 1801. One styles him Admiral of the White and places Horatio Nelson, a vice-admiral of the blue, next to him. The other styles him Admiral Sir Hyde Parker and places Vice Admiral Lord Nelson in the post that was not the first, opposite the Danish ships. Coloured squadron titles do not match and are left aside. The record kept is his direction of those warships on the day they beat the Danes beside their capital.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Copenhagen_(1801)', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/napoleonic-wars/battle-of-copenhagen/', publisher: 'British Battles' },
+  ],
+};
+
+export const wagram1809: EraEvent = {
+  id: 'wagram_1809',
+  date: '1809-07-05',
+  precision: 'day',
+  title: 'Battle of Wagram',
+  kind: 'battle',
+  fronts: ['danube'],
+  countries: ['France', 'Austria'],
+  figures: ['napoleon_bonaparte'],
+  note: 'One page places the fighting at Wagram, northeast of Vienna, and styles the Austrian commander Archduke Charles. The other calls an escarpment the Wagram, lying between the villages of Deutsch-Wagram and Markgrafneusiedl, and names the Austrian commander Charles. Vienna, as the place of the battle, and the archducal title are not in both, so the battle uses Deutsch-Wagram and does not name the Austrian general. One page calls the result a French victory. The other says the battle turned against Charles and that he ordered a withdrawal, after which the French remained on the field. Strengths are not repeated.',
+  mapNote: 'The village of Deutsch-Wagram, on the Marchfeld, where Napoleon’s French army fought the Austrian army on 5 and 6 July 1809.',
+  levels: {
+    primary: {
+      cause: 'Napoleon led a French army onto the Marchfeld to meet the Austrian army at the village of Deutsch-Wagram.',
+      what: 'On 5 and 6 July 1809 the armies fought at Deutsch-Wagram, and the Austrian army was brought to withdraw.',
+      consequence: 'The Austrian army left the field, and Napoleon’s French troops remained at Deutsch-Wagram.',
+    },
+    secondary: {
+      cause: 'In the summer of 1809 Napoleon brought a French army across the country called the Marchfeld, meaning to fight the Austrian army gathered there. The ground of the meeting was the village of Deutsch-Wagram. This was a set battle between those hosts, not a raid on an outpost. The Austrian commander’s title is not printed in the same words on the two pages, so no opponent is named. The opening they share is Napoleon’s advance to that village.',
+      what: 'Both accounts include 5 July 1809 and 6 July 1809 in the fighting at Deutsch-Wagram. French troops under Napoleon pressed the Austrian army, and that army was driven to give up its line. One telling places the village northeast of a great city and styles the opposing general an archduke. The other calls a low escarpment the Wagram and sets it between Deutsch-Wagram and another village. The city and the second village are not required for the shared course, which is the fight at Deutsch-Wagram and the Austrian withdrawal.',
+      consequence: 'The Austrian army did not keep Deutsch-Wagram. Napoleon’s troops held the ground when the fighting ended. One page calls the day a French victory and prints a costly struggle. The other says the battle turned against the Austrian commander and that he ordered his corps away, after which contact was broken and the French remained, too spent to follow. Victory and a broken contact are not the same sentence, so the formal label is not fixed. The result both support is the Austrian withdrawal from Deutsch-Wagram on 6 July 1809, after two days of fighting.',
+    },
+    university: {
+      cause: 'Two narratives bring Napoleon, at the head of a French army, onto the open country of the Marchfeld in July 1809, against an Austrian army standing by the village of Deutsch-Wagram. They agree he directed the French side in person. They do not agree a style for the man opposite: one prints Archduke Charles and the other prints Charles. Those forms are not identical, so neither enters the cause. One also sets the village northeast of Vienna. The other sets an escarpment called the Wagram between Deutsch-Wagram and a second village, and it never uses the city as the place of the battle. City and escarpment stay out. What both support is Napoleon’s advance to Deutsch-Wagram against the Austrian army.',
+      what: 'The dated span both narratives print runs through 5 July 1809 and 6 July 1809. On those days the French army under Napoleon fought the Austrian army at Deutsch-Wagram and forced it from its line. One narrative pauses on a night crossing of the river before the first morning and on a costly close. The other follows corps, villages, and a square of infantry through the second afternoon, then a phased withdrawal. River crossing, square, and the afternoon hour are not in both, so they are omitted. No strength is adopted. The course they describe together is the two-day fight at Deutsch-Wagram and the Austrian retreat from that village.',
+      consequence: 'Each narrative ends with the Austrian army leaving the field and the French army still on it. They do not use one word for that end. One calls the whole a French victory, costly to the winner. The other says the battle had turned against the Austrian command, that a withdrawal was ordered, and that by nightfall the armies were no longer in contact, the French being too exhausted to pursue. Cost, nightfall, and pursuit are not a shared sentence, so they are dropped. The consequence kept is Napoleon’s hold on Deutsch-Wagram after the Austrian withdrawal of 6 July 1809.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Wagram', publisher: 'Wikipedia' },
+    { url: 'https://www.napoleon.org/en/history-of-the-two-empires/articles/the-battle-of-wagram/', publisher: 'Fondation Napoléon' },
+  ],
+};
+
+export const newOrleans1815: EraEvent = {
+  id: 'new_orleans_1815',
+  date: '1815-01-08',
+  precision: 'day',
+  title: 'Battle of New Orleans',
+  kind: 'battle',
+  fronts: ['americas'],
+  countries: ['United States', 'Britain'],
+  figures: ['andrew_jackson', 'edward_pakenham'],
+  note: 'One page calls the ground the current suburb of Chalmette and places it roughly five miles southeast of the French Quarter. The other calls it Chalmette Plantation, about five miles southeast of New Orleans. The miles and the French Quarter are not the same wording, so the battle uses Chalmette, southeast of New Orleans. One page dates Sir Edward Pakenham’s death to 8 January 1815. The other says he was carried from the field and later died of his wounds. The calendar day of the death is not in both. One page says Andrew Jackson left Mobile for the city in November. The other does not, so that journey is not drawn. Strengths are not repeated.',
+  mapNote: 'Chalmette, southeast of New Orleans, where Andrew Jackson’s United States army defeated Sir Edward Pakenham’s British army on 8 January 1815.',
+  levels: {
+    primary: {
+      cause: 'Andrew Jackson led a United States army at Chalmette, southeast of New Orleans, against Sir Edward Pakenham’s British army.',
+      what: 'On 8 January 1815 Jackson’s troops defeated Pakenham’s British army at Chalmette.',
+      consequence: 'The British attack at Chalmette failed, and Jackson’s United States army held the ground.',
+    },
+    secondary: {
+      cause: 'A British army had been sent against New Orleans, and Sir Edward Pakenham held command of it when the assault was launched. Andrew Jackson had drawn up a United States army at Chalmette, southeast of the city, on ground chosen before the attack. The meeting was a set assault on that position, not a skirmish that a patrol found on the road. No roll of soldiers is copied here.',
+      what: 'The date both pages give is 8 January 1815. At Chalmette the United States troops under Jackson met Pakenham’s assault and defeated it. One account calls the ground a suburb and measures it from the old quarter of the city. The other calls it a plantation and measures it from the city itself. Suburb, plantation, and those measures are not one line, so the place kept is Chalmette, southeast of New Orleans. The day’s work is Jackson’s defeat of the British army.',
+      consequence: 'Pakenham’s attack did not carry Chalmette, and the United States army remained. Pakenham himself was wounded and died of the wounds. One page dates that death to the battle day. The other says he was taken from the field and died later. The day of the death is therefore not fixed. No shared toll of the fallen is given. The result both support is the defeat of the British army at Chalmette on 8 January 1815.',
+    },
+    university: {
+      cause: 'Two narratives place Sir Edward Pakenham over the British troops who attacked towards New Orleans, and Andrew Jackson over the United States troops who waited at Chalmette, southeast of the city. They agree the position was a prepared line, not a meeting found by chance. They do not agree a further name for that ground: one says a suburb and the other a plantation. They do not agree the landmark from which a distance to the city is taken. Those labels stay out. A coastal town Jackson had left before the battle is told on one side only and is omitted. What both support is his stand at Chalmette against Pakenham’s army.',
+      what: 'The shared calendar day is 8 January 1815. United States troops under Jackson received the British assault at Chalmette and broke it. One narrative calls that assault poorly executed. The other calls the British move a forward attack against earthworks and does not use the same words for the failure. Those descriptions are not one scene, so they stay out. No strength is adopted. The course they describe together is the defeat of Pakenham’s army at Chalmette that day.',
+      consequence: 'Each narrative makes the day an American success that stopped the British army short of New Orleans. They also agree that Sir Edward Pakenham did not survive the wounds he received there. They do not agree when he died. One dates the death to 8 January. The other says he was carried off and died afterwards. Afterwards and the battle day are not one claim, so the death is kept and its date is not. Loss tables are far apart and are omitted. The consequence kept is Jackson’s defeat of the British army at Chalmette on 8 January 1815, and Pakenham’s death from the wounds of that fight.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_New_Orleans', publisher: 'Wikipedia' },
+    { url: 'https://www.battlefields.org/learn/war-1812/battles/new-orleans', publisher: 'American Battlefield Trust' },
+  ],
+};
+
+export const andrewJackson: EraFigure = {
+  id: 'andrew_jackson',
+  name: 'Andrew Jackson',
+  role: 'commander',
+  country: 'United States',
+  allegiance: 'United States',
+  note: 'One page calls him Brevet Major General Andrew Jackson. The other calls him Maj. Gen. Andrew Jackson. The brevet is not in both, so the life uses Andrew Jackson.',
+  bio: {
+    primary: 'Andrew Jackson commanded the United States army that defeated Sir Edward Pakenham’s British troops at Chalmette on 8 January 1815.',
+    secondary: 'Andrew Jackson directed the United States troops who stood at Chalmette, southeast of New Orleans. On 8 January 1815 those troops defeated the British army commanded by Sir Edward Pakenham. Both accounts give Jackson that command and that success. A journey from another Gulf port, printed on one page, is not part of the command recorded here.',
+    university: 'Jackson is the United States officer both narratives place over the army at Chalmette on 8 January 1815. One calls him Brevet Major General Andrew Jackson and says the American forces defeated the British assault. The other calls him Maj. Gen. Andrew Jackson and says his hastily assembled army won the day against the British force under Sir Edward Pakenham. The brevet, the major-general’s exact style, and any earlier post he had left are not printed alike, so they are omitted. The life kept is his command at Chalmette and the defeat of the British army there that January day.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_New_Orleans', publisher: 'Wikipedia' },
+    { url: 'https://www.battlefields.org/learn/war-1812/battles/new-orleans', publisher: 'American Battlefield Trust' },
+  ],
+};
+
+export const edwardPakenham: EraFigure = {
+  id: 'edward_pakenham',
+  name: 'Sir Edward Pakenham',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'One page calls him Major General Sir Edward Pakenham and dates his death to 8 January 1815. The other calls him Gen. Sir Edward Pakenham and says he later died of his wounds. The rank and the death date are not the same wording, so the life keeps the name, the command, and the death from those wounds.',
+  bio: {
+    primary: 'Sir Edward Pakenham commanded the British army that Andrew Jackson’s troops defeated at Chalmette on 8 January 1815.',
+    secondary: 'Sir Edward Pakenham directed the British army at Chalmette, southeast of New Orleans. On 8 January 1815 Andrew Jackson’s United States troops defeated that army. Pakenham was wounded in the battle and died of those wounds. Both accounts give him the command, the defeat, and that death. The calendar day of the death is printed on one page only, so the life does not date it.',
+    university: 'Pakenham is the British officer both narratives place over the army opposite Andrew Jackson at Chalmette. One calls him Major General Sir Edward Pakenham and records his death on the day of the battle. The other calls him Gen. Sir Edward Pakenham, says he had assumed command of the expedition, and says he was hit, carried from the field, and later died of his wounds. The major-general’s rank and the day of the death are not the same wording, so they are dropped. What remains is his command of the British army at Chalmette on 8 January 1815, its defeat, and his death from wounds received there.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_New_Orleans', publisher: 'Wikipedia' },
+    { url: 'https://www.battlefields.org/learn/war-1812/battles/new-orleans', publisher: 'American Battlefield Trust' },
+  ],
+};
+
+export const copenhagen1801Place: EraLine = {
+  id: 'copenhagen_1801_place',
+  name: 'Copenhagen',
+  from: '1801-04-02',
+  to: '1801-04-02',
+  domain: 'sea',
+  mover: 'Britain',
+  summary: 'On 2 April 1801 a British fleet under Sir Hyde Parker, with Lord Nelson as his second, defeated the Danish fleet off Copenhagen.',
+  waypoints: [{ name: 'Copenhagen', lat: 55.6867243, lng: 12.5700724 }],
+  sources: copenhagen1801.sources,
+};
+
+export const copenhagen1801Links: EraLink[] = [
+  { lineId: 'copenhagen_1801_place', eventId: 'copenhagen_1801', at: 0 },
+];
+
+export const wagram1809Place: EraLine = {
+  id: 'wagram_1809_place',
+  name: 'Deutsch-Wagram',
+  from: '1809-07-05',
+  to: '1809-07-06',
+  domain: 'land',
+  mover: 'France',
+  summary: 'On 5 and 6 July 1809 Napoleon’s French army fought the Austrian army at the village of Deutsch-Wagram on the Marchfeld.',
+  waypoints: [{ name: 'Deutsch-Wagram', lat: 48.2959872, lng: 16.5568452 }],
+  sources: wagram1809.sources,
+};
+
+export const wagram1809Links: EraLink[] = [
+  { lineId: 'wagram_1809_place', eventId: 'wagram_1809', at: 0 },
+];
+
+export const newOrleans1815Place: EraLine = {
+  id: 'new_orleans_1815_place',
+  name: 'Chalmette',
+  from: '1815-01-08',
+  to: '1815-01-08',
+  domain: 'land',
+  mover: 'United States',
+  summary: 'On 8 January 1815 Andrew Jackson’s United States army defeated Sir Edward Pakenham’s British army at Chalmette, southeast of New Orleans.',
+  waypoints: [{ name: 'Chalmette', lat: 29.9427892, lng: -89.9629372 }],
+  sources: newOrleans1815.sources,
+};
+
+export const newOrleans1815Links: EraLink[] = [
+  { lineId: 'new_orleans_1815_place', eventId: 'new_orleans_1815', at: 0 },
+];

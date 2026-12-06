@@ -151,6 +151,18 @@ import {
   vitoria1813Place,
   vitoria1813Links,
   josephBonaparte,
+  copenhagen1801,
+  copenhagen1801Place,
+  copenhagen1801Links,
+  hydeParker,
+  wagram1809,
+  wagram1809Place,
+  wagram1809Links,
+  newOrleans1815,
+  newOrleans1815Place,
+  newOrleans1815Links,
+  andrewJackson,
+  edwardPakenham,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -620,6 +632,16 @@ const round11: EraEpisode = {
   links: [...talavera1809Links, ...salamanca1812Links, ...vitoria1813Links],
 };
 
+const round12: EraEpisode = {
+  id: 'long-nineteenth-round12',
+  title: 'Copenhagen, Wagram, and New Orleans',
+  monthLabel: 'April 1801 – January 1815',
+  events: [copenhagen1801, wagram1809, newOrleans1815],
+  lines: [copenhagen1801Place, wagram1809Place, newOrleans1815Place],
+  figures: [hydeParker, andrewJackson, edwardPakenham],
+  links: [...copenhagen1801Links, ...wagram1809Links, ...newOrleans1815Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12] as EraEpisode[],
 };
