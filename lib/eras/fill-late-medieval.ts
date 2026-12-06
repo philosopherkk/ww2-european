@@ -805,6 +805,29 @@ const towton1461Links: EraLink[] = [
   { lineId: 'towton_1461_place', eventId: 'towton_1461', at: 2 },
 ];
 
+const ferrybridgeTowton1461: EraLine = {
+  id: 'ferrybridge_towton_1461',
+  name: 'Yorkist march from Ferrybridge to Towton',
+  from: '1461-03-29',
+  to: '1461-03-29',
+  domain: 'land',
+  mover: 'England',
+  summary:
+    'The Yorkist army crossed the Aire at Ferrybridge and at Castleford, and on 29 March 1461 fought the Lancastrians at Towton.',
+  waypoints: [
+    { name: 'Ferrybridge', lat: 53.7106701, lng: -1.2751652 },
+    { name: 'Castleford', lat: 53.7262305, lng: -1.3517218 },
+    { name: 'Towton', lat: 53.8498331, lng: -1.26347 },
+  ],
+  sources: towton1461.sources,
+};
+
+const ferrybridgeTowton1461Links: EraLink[] = [
+  { lineId: 'ferrybridge_towton_1461', eventId: 'towton_1461', at: 0 },
+  { lineId: 'ferrybridge_towton_1461', eventId: 'towton_1461', at: 1 },
+  { lineId: 'ferrybridge_towton_1461', eventId: 'towton_1461', at: 2 },
+];
+
 const nevillesCross1346: EraEvent = {
   id: "nevilles_cross_1346",
   date: "1346-10-17",
@@ -1245,6 +1268,29 @@ const nevillesCrossPlace: EraLine = {
   ],
 };
 
+const richmondNevillesCross1346: EraLine = {
+  id: 'richmond_nevilles_cross_1346',
+  name: 'English march from Richmond to Neville’s Cross',
+  from: '1346-10-17',
+  to: '1346-10-17',
+  domain: 'land',
+  mover: 'England',
+  summary:
+    'An English army assembled at Richmond, marched by Barnard Castle, and on 17 October 1346 met the Scots at Neville’s Cross.',
+  waypoints: [
+    { name: 'Richmond', lat: 54.4030680, lng: -1.7374542 },
+    { name: 'Barnard Castle', lat: 54.5448091, lng: -1.9246420 },
+    { name: 'Neville’s Cross', lat: 54.7720023, lng: -1.5941791 },
+  ],
+  sources: nevillesCross1346.sources,
+};
+
+const richmondNevillesCross1346Links: EraLink[] = [
+  { lineId: 'richmond_nevilles_cross_1346', eventId: 'nevilles_cross_1346', at: 0 },
+  { lineId: 'richmond_nevilles_cross_1346', eventId: 'nevilles_cross_1346', at: 1 },
+  { lineId: 'richmond_nevilles_cross_1346', eventId: 'nevilles_cross_1346', at: 2 },
+];
+
 export const LATE_MEDIEVAL_OPENING_BATTLE_LINKS: EraLink[] = [
   { lineId: 'bannockburn_1314_place', eventId: 'bannockburn_1314', at: 0 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 0 },
@@ -1300,18 +1346,22 @@ const tewkesbury1471Links: EraLink[] = [
 
 const barnet1471Place: EraLine = {
   id: 'barnet_1471_place',
-  name: 'Barnet',
+  name: 'Edward IV’s march from London to Barnet',
   from: '1471-04-14',
   to: '1471-04-14',
   domain: 'land',
   mover: 'England',
-  summary: 'On 14 April 1471 Edward IV’s Yorkists defeated the Earl of Warwick at Barnet, north of London.',
-  waypoints: [{ name: 'Chipping Barnet', lat: 51.65309, lng: -0.2002261 }],
+  summary: 'Edward IV entered London and on 14 April 1471 defeated the Earl of Warwick at Barnet.',
+  waypoints: [
+    { name: 'London', lat: 51.5156177, lng: -0.0919983 },
+    { name: 'Chipping Barnet', lat: 51.65309, lng: -0.2002261 },
+  ],
   sources: barnet1471.sources,
 };
 
 const barnet1471Links: EraLink[] = [
   { lineId: 'barnet_1471_place', eventId: 'barnet_1471', at: 0 },
+  { lineId: 'barnet_1471_place', eventId: 'barnet_1471', at: 1 },
 ];
 
 export const LATE_MEDIEVAL_OPENING_BATTLE_LINES: EraLine[] = [
@@ -1325,6 +1375,7 @@ export const LATE_MEDIEVAL_ROUND3_LINES: EraLine[] = [
   valognesFormigny1450,
   saintLoFormigny1450,
   towton1461Place,
+  ferrybridgeTowton1461,
 ];
 
 export const LATE_MEDIEVAL_ROUND3_LINKS: EraLink[] = [
@@ -1334,15 +1385,22 @@ export const LATE_MEDIEVAL_ROUND3_LINKS: EraLink[] = [
   { lineId: 'saint_lo_formigny_1450', eventId: 'formigny_1450', at: 0 },
   { lineId: 'saint_lo_formigny_1450', eventId: 'formigny_1450', at: 1 },
   ...towton1461Links,
+  ...ferrybridgeTowton1461Links,
 ];
 
 export const LATE_MEDIEVAL_ROUND4_LINES: EraLine[] = [
   nevillesCrossPlace,
+  richmondNevillesCross1346,
   tewkesbury1471Place,
   barnet1471Place,
 ];
 
-export const LATE_MEDIEVAL_ROUND4_LINKS: EraLink[] = [...round4Links, ...tewkesbury1471Links, ...barnet1471Links];
+export const LATE_MEDIEVAL_ROUND4_LINKS: EraLink[] = [
+  ...round4Links,
+  ...richmondNevillesCross1346Links,
+  ...tewkesbury1471Links,
+  ...barnet1471Links,
+];
 
 export const ankara1402Place: EraLine = {
   id: 'ankara_1402_place',
