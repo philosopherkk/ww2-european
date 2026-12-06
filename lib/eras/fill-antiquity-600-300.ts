@@ -1117,6 +1117,111 @@ export const mantinea362: EraEvent = {
   ],
 };
 
+export const himera480: EraEvent = {
+  id: 'himera_480',
+  date: '-480',
+  precision: 'year',
+  kind: 'battle',
+  title: 'Gelon defeats Carthage at Himera',
+  fronts: ['italy'],
+  countries: ['Syracuse', 'Carthage'],
+  figures: ['gelon'],
+  note: 'Both pages date the battle to 480 BC. One prints a landing at Panormus, a pause of three days, an army of 300,000, and Carthaginian dead estimated at 150,000, including Hamilcar, who dies in the sacrificial fire. The other names no figures and no port. A legend that the victory fell on the day of Thermopylae or Salamis is in the shorter page only. The course in common is the siege, the camp deception, the Syracusan victory, a temple raised afterwards, and a Syracusan advantage of about seventy years.',
+  mapNote:
+    'Himera in Sicily, the city Hamilcar besieged in 480 BC until Gelon of Syracuse broke the Carthaginian force. The mark sits on the ancient site that still bears that name.',
+  levels: {
+    primary: {
+      cause: 'Theron of Acragas had taken Himera, and Carthage sent Hamilcar with soldiers and ships to put the town’s old ruler back.',
+      what: 'In 480 BC that commander besieged the city. Gelon of Syracuse brought his own force up, and troops allowed inside the enemy camp were his. Syracuse carried the day.',
+      consequence: 'For some seventy years Syracuse was the leading city of Sicily, and the victors raised a temple where the fight had been.',
+    },
+    secondary: {
+      cause: 'The Sicilian city had a new master before the expedition sailed. Terillus, its former tyrant, had been driven out by Theron and appealed to Carthage to be restored. Hamilcar, the commander Carthage chose, assembled soldiers and a navy and began the investment. Theron kept the defence going. Gelon, ruler of Syracuse and Theron’s ally, called his men out. The shared cause is a bid to recover one city and a decision in Syracuse to resist it.',
+      what: 'The fighting turned on a deception at the camp. The besiegers expected help from Selinus and let a body of men through. Those men were enemies. Once they were inside, the Syracusan army attacked. One telling follows Herodotus into the struggle in the camp. The other follows Diodorus and the same admission of false friends. Neither page prints a calendar day. The result both record is a Syracusan victory in 480 BC.',
+      consequence: 'After the defeat, Carthage did not soon return to a great war on the island. One page gives Syracusan superiority as some seven decades and records a commemorative temple. The other gives seventy years in which Carthage left Sicily alone, and a temple built from the spoils. The particular dedication and the later museum are each a single page. The consequence both support is a long Syracusan lead in Sicily and a temple raised for the victory.',
+    },
+    university: {
+      cause: 'Read as a coalition rather than as a single assault, the campaign joins a Sicilian tyranny to a sea power. Theron at Acragas had removed Terillus from the coastal city. The exile’s appeal gave Carthage a pretext, and Hamilcar used it, collecting troops and hulls before investing the walls. Gelon’s call to arms is the Syracusan half of the same choice: an ally was under blockade, and the ruler in Syracuse elected to fight. One narrative adds a landing at Panormus and a pause of three days. The other compresses the approach into the western part of the island. Those itineraries stay with the page that prints them. The cause that survives comparison is the expulsion, the appeal, the siege, and Syracuse’s choice to answer.',
+      what: 'The tactical core is the false reinforcement. Selinus was expected to send help, and a party allowed into the encampment was hostile. From that admission the assault followed, and the investing army collapsed. One account, leaning on Herodotus, keeps its attention on the struggle among the tents. The other, leaning on Diodorus, stresses how late the defenders of the camp understood whom they had admitted. A death in the sacrificial fire, and any count of the slain, appear in only one of the modern pages, so they are not narrated as common fact. No shared day is printed. The action in common is the ruse, the assault, and a Syracusan success in 480 BC.',
+      consequence: 'The aftermath is a change in the balance of the island, not a change of dynasty overseas. Predominance is timed, in one account, at about seven decades, with a shrine whose foundations still mark the ground. The parallel account times a withdrawal at seventy years and credits public building to the plunder. A legend that the Sicilian success fell on the same day as Thermopylae or Salamis is carried by the shorter page alone. Setting that legend aside, both pages leave a victorious Syracuse and a monument raised because of this field.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Himera_(480_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/himera-480-bce/', publisher: 'Livius' },
+  ],
+};
+
+export const allia387: EraEvent = {
+  id: 'allia_387',
+  date: '-387',
+  precision: 'year',
+  kind: 'battle',
+  title: 'The Gauls rout Rome at the Allia',
+  fronts: ['italy'],
+  countries: ['Rome', 'Senones'],
+  figures: ['brennus'],
+  note: 'One page dates the defeat to about 387 BC and calls 390 BC the traditional year. The other prints 387 or 386 BCE, and adds 390 on the Varronian chronology. The year used here is 387 BC, which both pages include. The distance of eleven Roman miles, the flight to a neighbouring town, the geese on the Capitol, a seven-month siege, a ransom in gold, and 18 July are each one page’s detail. Troop numbers are not printed in both.',
+  mapNote:
+    'Rome, the city the Gauls occupied after routing a Roman army at the Allia brook in 387 BC. The brook is not given as a town, so the mark sits on the city that was taken.',
+  levels: {
+    primary: {
+      cause: 'Brennus, chieftain of the Senones, brought a Gallic army against Rome in 387 BC.',
+      what: 'The armies met at the Allia, a brook near the city. The Romans were routed there.',
+      consequence: 'The Gauls then took Rome. The day of that defeat stayed an unlucky day in the Roman calendar.',
+    },
+    secondary: {
+      cause: 'The Senones were the Gallic people who came down the Tiber valley and met a Roman force outside the city. Their chieftain was Brennus. One page sets the meeting in about 387 BC and still records 390 as the traditional year. The other allows 387 or 386, and mentions 390 only on an older Roman count. The quarrel both describe is that Gallic advance and Rome’s attempt to stop it at a brook.',
+      what: 'Contact at the Allia was brief and the Romans were beaten. One page has the commanders draw a thin line and order a retreat almost as soon as the fighting started, with a flight that preferred a neighbouring town to the road home. The other states the rout and moves straight to the sack. No strength is printed in both, so none is given. The action they share is a Gallic victory on that brook in 387 BC.',
+      consequence: 'With the field lost, the city itself was taken. One page says the Gauls occupied it, adds a seven-month defence of the Capitol, sacred geese, and a ransom in gold, and calls 18 July the unlucky day of the Allia. The other says the Senones sacked Rome and that the dies Alliensis was an ill-omened day. The geese, the ransom, the month of siege, and the July date are one page’s extras. What both allow is a Gallic occupation of Rome and a day afterwards treated as unlucky.',
+    },
+    university: {
+      cause: 'The political setting is a Gallic war on the Tiber, not a quarrel inside the Latin towns. The Senones are the people named, and Brennus is the chieftain who directed them. Chronology is the point on which the pages can be laid side by side without pretending they print one numeral only. About 387 BC is the probable year in the longer battle narrative, which still notes a traditional 390. The shorter battle narrative offers 387 or 386, with 390 reserved for the Varronian scheme. Those alternatives are real, and the year kept for the event is the one both pages include. The cause that remains is a Senonian advance on Rome under Brennus.',
+      what: 'The engagement itself is told as a collapse rather than as a long struggle. A brook north-east of the city, meeting the Tiber in the longer account, is the ground. One telling has the officers extend a weak centre and order a retreat at the first shock, and it dwells on a camp never dug and on auspices never taken. The other states the rout without that ritual failure. Flight toward another city, and the distance of eleven Roman miles, are each a single page. Nothing in either text names one village as the field. The shared course is the rout of a Roman army at the Allia.',
+      consequence: 'Occupation of the capital is the sequel both pages require. The shorter narrative has the Gauls inside the city after the withdrawal, then a famous defence of one hill and a purchase of safety. The longer narrative has a sack by the Senones and a later taboo on the anniversary. Between a purchase of safety and a taboo, the common residue is smaller: the victors held Rome, and Romans afterwards treated the day as unlucky. Later arguments about how complete the destruction was, and about whether the memory was continuous, belong to the longer page alone and are not part of this consequence.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Allia', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/allia/', publisher: 'Livius' },
+  ],
+};
+
+export const lade494: EraEvent = {
+  id: 'lade_494',
+  date: '-494',
+  precision: 'year',
+  kind: 'battle',
+  title: 'Persia breaks the Ionian fleet at Lade',
+  fronts: ['greece_and_aegean'],
+  countries: ['Ionia', 'Persia'],
+  figures: [],
+  note: 'Both pages date the battle to 494 BC. The shorter page alone prints 20 October, calls Miletus the largest Greek city of Asia Minor, and says the island of Lade has been joined to the mainland by the river Meander. The longer page alone names the contingents that fled or stood, and the killing and enslavement after the city fell. No ship total is printed in both.',
+  mapNote:
+    'Miletus, the city the Persians captured after defeating the Ionian fleet off the island of Lade in 494 BC. The island is not a separate town beside the city, so the mark sits on Miletus.',
+  levels: {
+    primary: {
+      cause: 'In 494 BC Persia moved to crush the Ionian revolt, and the rebel cities put a fleet between the attackers and Miletus.',
+      what: 'The fleets met off the island of Lade, beside that city. The Persians defeated the Ionians.',
+      consequence: 'Miletus was taken soon afterwards, and the revolt was at an end.',
+    },
+    secondary: {
+      cause: 'Miletus stood at the centre of the Ionian rising against Persia. By 494 BC a Persian fleet and army had turned toward it. A small island just off the shore controlled the approach, and the rebel squadrons gathered there. One page calls that city the greatest in Asia Minor and stresses the island’s command of the sea lane. The other dates the choice to defend the town by water. The cause they share is a Persian bid for Miletus and an Ionian fleet assembled to stop it.',
+      what: 'The battle was a fight between those fleets off Lade. The Persians won. One page gives 20 October and describes how the loss of the sea left the coastal towns without supply. The other describes contingents that gave way, a hard stand by one squadron, and a collapse of the line. The day and the squadron names are not in both, so they stay out of the common telling. No total of ships is shared. The action both pages record is a Persian naval victory off Lade in 494 BC.',
+      consequence: 'The city the island had covered was then captured. One page says the capture followed not much later, once the Ionians could no longer supply their towns. The other says the revolt was effectively over, that Miletus was invested until it fell, and that the men were killed and the women and children were enslaved. The fate of the inhabitants is that page’s own report. What both support is the fall of Miletus after the defeat and the end of the Ionian revolt.',
+    },
+    university: {
+      cause: 'The naval action belongs to the last season of a revolt that had begun when the Greek cities of Asia Minor rejected the rulers Persia had set over them. Miletus, called in one geographical sketch the greatest of those cities, was the place the counter-attack had to reach. In 494 BC Persian forces made for it, and the island lying to the north-west, or simply off the coast in the other telling, became the anchorage of the defending fleet. The two descriptions of where the island sat are compatible, and both make it the key to the city. Aristagoras, the earlier Milesian leader, and the opening raids on Sardis are the longer revolt narrative’s own prologue. The cause kept here is Persia’s move on Miletus and the Ionian decision to meet that move at sea.',
+      what: 'Once the squadrons were in contact, the result was a Persian victory. The geographical sketch prints 20 October and treats the loss as the moment the rebels ceased to command the water. The battle narrative spends its length on defections, on one contingent that stood, and on the flight of the rest. Those details of who broke and who remained are not repeated on the other page, and a calendar day printed once is not narrated. Ship counts, where they appear, are likewise single. The shared course is short and exact: off Lade, in 494 BC, the Persian fleet beat the Ionian fleet.',
+      consequence: 'Capture of the city is the necessary sequel, and the two pages order it the same way, after the battle and not before. One says the town was taken not much later. The other says the walls were mined and every device used until the place was utterly captured, with a killing and an enslavement that the geographical sketch does not repeat. A further Persian war against Athens and Eretria is the battle narrative’s own horizon. Setting that later invasion aside, both pages end this revolt at Miletus, taken because the fleet off Lade had already been lost.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lade', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/lade-494-bce/', publisher: 'Livius' },
+  ],
+};
+
 export const epaminondas: EraFigure = {
   id: 'epaminondas',
   name: 'Epaminondas',
@@ -1137,6 +1242,42 @@ export const epaminondas: EraFigure = {
   ],
 };
 
+export const gelon: EraFigure = {
+  id: 'gelon',
+  name: 'Gelon',
+  role: 'ruler',
+  country: 'Syracuse',
+  allegiance: 'Syracuse',
+  note: 'One page gives a reign at Syracuse from 485 BC and a death there in 478, a birth about 540, and a cavalry command under Hippocrates of Gela. The other page does not print those years. Both make him tyrant of Syracuse, ally of Theron of Acragas, and the victor, with Theron, over Hamilcar’s army at Himera in 480 BC.',
+  bio: {
+    primary: 'Gelon was tyrant of Syracuse. Allied with Theron of Acragas, he defeated a Carthaginian army under Hamilcar at Himera in 480 BC.',
+    secondary: 'Gelon ruled Syracuse while his power in Sicily was still widening. His ally Theron of Acragas captured Himera and expelled its tyrant, Terillus, who asked Carthage to restore him. Hamilcar brought soldiers and a fleet and opened a siege. Gelon mobilised, and the men admitted to the Carthaginian camp were his own. In 480 BC the besiegers were beaten. One page calls the result a decisive victory for Gelon and Theron. The other calls it the beginning of a long Syracusan superiority. The career both describe is the tyrant who answered that siege and won.',
+    university: 'The agreement on this ruler is narrower than either page alone. Both make him tyrant of Syracuse and the ally of Theron of Acragas. Both set him against the Carthaginian expedition of 480 BC, led by Hamilcar, which had come to recover Himera. Both treat hostile troops let into the besiegers’ camp as the turn of the fighting, and both give the success to his side. A reign dated from 485, a death in 478, a cavalry command at Gela, and a huge list of dead are one biography’s additions. Temples raised later, and a superiority of some seven decades, are the battle sketch’s additions, and that sketch prints no death year. Those extras stay beside the life. What remains is a Syracusan tyrant whose alliance and whose camp attack decided Himera.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gelon', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/himera-480-bce/', publisher: 'Livius' },
+  ],
+};
+
+export const brennus: EraFigure = {
+  id: 'brennus',
+  name: 'Brennus',
+  role: 'chieftain',
+  country: 'Senones',
+  allegiance: 'Senones',
+  note: 'One page prints the defeat as about 387 BC and says he later captured most of Rome. The other dates the battle to 387 or 386 BCE, or 390 on the Varronian count, and names him as the chieftain who directed the attack, while the occupation of the city is told of the Gauls. Geese, a gold ransom, and 18 July are in that shorter page only. The life uses 387 BC because both pages include it.',
+  bio: {
+    primary: 'Brennus, a Gallic chieftain of the Senones, commanded the army that defeated the Romans at the Allia in 387 BC.',
+    secondary: 'Brennus led the Senones, the Gallic people who fought a Roman army at a brook called the Allia. One page dates the defeat to about 387 BC and notes a traditional 390. The other allows 387 or 386, and mentions 390 as an older count. He directed the attack that broke the Roman line, and the city was afterwards in Gallic hands. Sacred geese, a seven-month defence of the Capitol, and a gold ransom belong to the shorter page alone. The life both support is the chieftain who beat Rome at the Allia in 387 BC.',
+    university: 'He is the Gallic chieftain of the Senones, and he is the man who directed the attack when those warriors met the Romans at the Allia. The year both can bear is 387 BC, whether printed as a probable date or as one of two neighbouring seasons. What followed the rout, the holding of Rome by his side, is told without always repeating his name, yet the army he had just commanded is the army that entered. Stories of birds on a hill, a purchased relief, and an unlucky 18 July enlarge one narrative only. A claim that this occupation was the city’s only foreign capture for many centuries enlarges the other. The life that remains is command at the Allia and a Gallic entry into Rome in 387 BC.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Brennus_(4th_century_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/allia/', publisher: 'Livius' },
+  ],
+};
+
 const mantinea362Place: EraLine = {
   id: 'mantinea_362_place',
   name: 'Mantinea',
@@ -1150,6 +1291,9 @@ const mantinea362Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
+  himera480,
+  allia387,
+  lade494,
   mantinea362,
   pelusium525,
   plataea429,
@@ -1185,6 +1329,8 @@ const chaeronea338Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
+  gelon,
+  brennus,
   epaminondas,
   cambysesII,
   philipIiMacedon,
@@ -1269,7 +1415,47 @@ const nemea394Place: EraLine = {
   sources: nemea394.sources,
 };
 
+
+const himera480Place: EraLine = {
+  id: 'himera_480_place',
+  name: 'Himera',
+  from: '-480',
+  to: '-480',
+  domain: 'land',
+  mover: 'Syracuse',
+  summary: 'In 480 BC Gelon of Syracuse defeated the Carthaginian army besieging Himera, and the victors raised a temple on the field.',
+  waypoints: [{ name: 'Himera', lat: 37.9681844, lng: 13.8214149 }],
+  sources: himera480.sources,
+};
+
+const allia387Place: EraLine = {
+  id: 'allia_387_place',
+  name: 'Rome',
+  from: '-387',
+  to: '-387',
+  domain: 'land',
+  mover: 'Senones',
+  summary: 'In 387 BC the Senones under Brennus routed the Romans at the Allia brook and then occupied Rome.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: allia387.sources,
+};
+
+const lade494Place: EraLine = {
+  id: 'lade_494_place',
+  name: 'Miletus',
+  from: '-494',
+  to: '-494',
+  domain: 'land',
+  mover: 'Persia',
+  summary: 'In 494 BC a Persian fleet defeated the Ionian Greeks off Lade, and Miletus was taken soon afterwards.',
+  waypoints: [{ name: 'Miletus', lat: 37.5318313, lng: 27.2798246 }],
+  sources: lade494.sources,
+};
+
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
+  himera480Place,
+  allia387Place,
+  lade494Place,
   mantinea362Place,
   pelusium525Place,
   plataea429Place,
@@ -1294,6 +1480,9 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
+  { lineId: 'himera_480_place', eventId: 'himera_480', at: 0 },
+  { lineId: 'allia_387_place', eventId: 'allia_387', at: 0 },
+  { lineId: 'lade_494_place', eventId: 'lade_494', at: 0 },
   { lineId: 'mantinea_362_place', eventId: 'mantinea_362', at: 0 },
   { lineId: 'plataea_429_place', eventId: 'plataea_429', at: 0 },
   { lineId: 'olynthus_348_place', eventId: 'olynthus_348', at: 0 },
