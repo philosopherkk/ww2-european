@@ -1682,3 +1682,121 @@ export const conradin: EraFigure = {
   ],
 };
 
+
+export const lincoln1217: EraEvent = {
+  id: "lincoln_1217",
+  date: "1217",
+  precision: "year",
+  title: "Battle of Lincoln",
+  kind: "battle",
+  fronts: ["british_isles"],
+  countries: ["England","France"],
+  figures: [],
+  note: "The day 20 May 1217, Lincoln Castle, William Marshal’s command, and the death of the Count of Perche are in the battle narrative. The chronology dates the fight only to 1217 and says it was near London, which that narrative does not. A French fleet and the peace that followed sit in the same chronology sentence and are told with the naval battle.",
+  levels: {
+    primary: {
+      cause: "English barons at odds with their king brought French troops into England in 1216.",
+      what: "In 1217 those French troops were defeated at the Battle of Lincoln.",
+      consequence: "That loss removed the foreign army from the barons’ quarrel with the crown.",
+    },
+    secondary: {
+      cause: "Nobles in England who resented the monarch summoned soldiers from France to take their part. The host crossed the water in 1216, so a rift inside the realm became a war against men raised abroad. Their landing set the scene for a later collision with whoever still stood by the king.",
+      what: "The collision came in 1217 on ground called Lincoln. Soldiers who had sailed from France were beaten there. No common total of men is printed, so none is repeated. The year, the place-name, and a French reverse are the course that stands.",
+      consequence: "Beaten men could no longer sustain the nobles’ rising. An invitation issued in 1216 had placed a French host on English soil, and that host failed at Lincoln in the following year. The crown’s opponents were left without the army they had called in.",
+    },
+    university: {
+      cause: "Resistance to the English monarch had divided his nobility, and one party looked outside the kingdom for armed assistance. In 1216 that party obtained a contingent from France, which entered England at the nobles’ wish. A protest among subjects thereby gained a foreign wing. The landing did not yet award the crown. It did decide that the next serious encounter would set those newcomers against the side that remained with the king.",
+      what: "Lincoln in 1217 is the encounter in which the contingent from France was overcome. A morning in May and the names of captains are not part of what both tellings give, and no strength in thousands is secure enough to repeat. Streets inside the walls, and any fair held after the rout, stay out of this telling. The course that remains is a defeat, at Lincoln, of the soldiers who had come from France, in that year.",
+      consequence: "The party that had sent for help was left without its French contingent. A rising propped up by soldiers from overseas lost that prop at Lincoln. Peace talks and a later fight at sea are a sequel, not the result of this field. The monarch’s supporters kept the advantage on that ground. What stands is the failure of the expedition the nobles had brought across the water, and a rebellion that could no longer count on those men.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Lincoln_(1217)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const sandwich1217: EraEvent = {
+  id: "sandwich_1217",
+  date: "1217",
+  precision: "year",
+  title: "Battle of Sandwich",
+  kind: "battle",
+  fronts: ["british_isles"],
+  countries: ["England","France"],
+  figures: [],
+  note: "The day 24 August 1217, the alias Battle of Dover, and the names Hubert de Burgh and Eustace the Monk are in the battle narrative. The chronology names the Battle of Sandwich, the defeat of the French fleet, and the peace, and does not give the day or those captains. The Treaty of Lambeth is named in the battle narrative only.",
+  levels: {
+    primary: {
+      cause: "A French fleet was still tied to the war in England after the fighting on land in 1217.",
+      what: "That fleet was defeated in the naval Battle of Sandwich during the same year.",
+      consequence: "The French then sued for peace and gave up their claim on England.",
+    },
+    secondary: {
+      cause: "Success ashore had not ended France’s effort to keep a stake in England. A fleet remained at sea in 1217, part of the same intervention as the soldiers already overcome on land. The next blow fell on those ships rather than on another column of infantry.",
+      what: "In 1217 the French fleet was overcome at sea in the fight called the Battle of Sandwich. The engagement was naval, not another action on shore. France lost the ships that had been bound up with its effort in England.",
+      consequence: "After the ships were lost, France asked for peace. It abandoned the claim it had pressed upon English territory. The intervention that had put both an army and a fleet into the war closed when that claim was dropped and the venture ended.",
+    },
+    university: {
+      cause: "The attempt to hold a position in England did not end when soldiers were beaten on land. Through 1217 a French fleet was still committed to that attempt, carrying the struggle on the water. Sea power, rather than a fresh march inland, was what remained of the venture. Supply and reinforcement, if they were to come at all, had to come by ship. Sandwich is the name of the fight in which that fleet was met.",
+      what: "Sandwich, in 1217, was a battle of fleets off the English coast. The French ships were defeated, and the squadron that had served the intervention was broken up. No tally of hulls is common enough to repeat, and no officer’s personal fate is asserted here. Captains known from a single telling are left unnamed. The course that remains is a French naval defeat at Sandwich in that year, followed by the collapse of the wider venture.",
+      consequence: "Losing the fleet left France unable to continue the venture or to keep men in England supplied from the sea. Peace followed the defeat, and the claim on English territory was given up. Army and fleet had been one intervention, begun when troops were invited over and unfinished until the ships were gone. That intervention ended when the claim was surrendered after Sandwich, and the foreign bid for the realm was closed.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Sandwich_(1217)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const damietta1221: EraEvent = {
+  id: "damietta_1221",
+  date: "1221",
+  precision: "year",
+  title: "The loss of Damietta",
+  kind: "siege",
+  fronts: ["africa"],
+  countries: ["Crusaders","Egypt"],
+  figures: ["al_kamil"],
+  note: "The capture in 1219, the September ending in 1221, and an offer to restore Jerusalem are in the crusade narrative. The chronology places the start in 1218, the capture of the town of Damietta, and the withdrawal in 1221, and spells the sultan Al-Malik alKamil. The Nile mouth is in the siege narrative only.",
+  levels: {
+    primary: {
+      cause: "German crusaders and Frisian sailors of the Fifth Crusade went to Acre and then on to Egypt.",
+      what: "They captured Damietta, but in 1221 they were forced to leave the town and quit Egypt.",
+      consequence: "After that withdrawal the crusade no longer held Damietta or any foothold in Egypt.",
+    },
+    secondary: {
+      cause: "The Fifth Crusade turned toward Egypt, and the people who travelled included German crusaders and sailors from Frisia. They reached Acre first and only afterwards went on. Damietta was the Egyptian town at the end of that passage, the place the expedition meant to take.",
+      what: "The town was captured, and the occupation did not last. In 1221 the crusaders were compelled to withdraw and to give Damietta up. No common figure for either host is repeated. The year of the withdrawal, the town, and the loss of it are the points that stand.",
+      consequence: "Egypt was not conquered. The crusaders departed in 1221, and Damietta was no longer theirs. A sultan ruled the country through the crisis. The hope of keeping a town on that coast ended with the withdrawal, and the expedition went home without it.",
+    },
+    university: {
+      cause: "Western expeditions had failed to recover Jerusalem by striking the holy city itself, and this one chose Egypt as the way in. Germans formed a large part of the host, and Frisian sailors came with the ships. The route ran to Acre before it ran to Egypt. Damietta, on that coast, was the town the expedition set out to seize once it had left Acre.",
+      what: "Capture came, and then a forced departure. By 1221 the crusaders had to leave Egypt and surrender Damietta. A day in September, a fight further inland, and a bargain over Jerusalem appear in longer tellings and are not used here. No shared total of soldiers is copied. The course that remains is possession of Damietta followed by its loss in 1221, occupation first and evacuation after.",
+      consequence: "The expedition’s Egyptian design collapsed with the withdrawal. Damietta returned to the power that ruled Egypt, and the crusaders had no town left on that shore. Nothing in the result hands Jerusalem over, or ends every later voyage east. The coast they had seized was given back. What stands is an abandoned occupation and a crusade that quit Egypt in 1221, its Egyptian plan spent.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Fifth_Crusade", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const alKamil: EraFigure = {
+  id: "al_kamil",
+  name: "Al-Kamil",
+  role: "ruler",
+  country: "Egypt",
+  allegiance: "Egypt",
+  note: "The chronology says Al-Malik alKamil becomes sultan of Egypt during the Fifth Crusade, in the same sentence as the capture of Damietta and the withdrawal in 1221. The crusade narrative calls him Al-Kamil, sultan of Egypt, while the crusaders still held the town and before they left. A birth year and the Jerusalem offer are not in both.",
+  bio: {
+    primary: "Al-Kamil was sultan of Egypt during the Fifth Crusade, when crusaders took Damietta and then left it in 1221.",
+    secondary: "He ruled Egypt as sultan while the Fifth Crusade held Damietta and then lost it. Crusaders had come by way of Acre, taken the town, and in 1221 been forced out. His sultanate is the authority set over Egypt in that crisis. The life here is the sultan who saw Damietta occupied and then quit by the crusaders.",
+    university: "Al-Kamil was the sultan of Egypt during the Fifth Crusade. That expedition reached Acre, went on to the Egyptian coast, captured Damietta, and in 1221 had to withdraw. He is the ruler named over Egypt while this ran its course. A style with an extra title, a bargain about Jerusalem, and the day the ships left are each told in a single place and are not used. What remains is his rule in Egypt through the occupation of Damietta and the crusaders’ departure in 1221.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Fifth_Crusade", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+

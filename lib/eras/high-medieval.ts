@@ -1,6 +1,7 @@
 import {
   acre1191,
   ainJalut1260,
+  alKamil,
   alfonsoViii,
   alpArslan,
   antioch1098,
@@ -13,6 +14,7 @@ import {
   conradin,
   clermont1095,
   constantinople1204,
+  damietta1221,
   davidIScotland,
   enricoDandolo,
   evesham1265,
@@ -27,6 +29,7 @@ import {
   kitbuqa,
   kublaiKhan,
   lasNavas1212,
+  lincoln1217,
   legnano1176,
   lewes1264,
   manfredOfSicily,
@@ -42,6 +45,7 @@ import {
   robertCurthose,
   romanusIv,
   saladin,
+  sandwich1217,
   simonDeMontfort,
   simonDeMontfortElder,
   standard1138,
@@ -520,6 +524,54 @@ const tagliacozzo1268Point = battlePoint(
   tagliacozzo1268.sources,
 );
 
+const lincoln1217Point = battlePoint(
+  'lincoln_1217_place',
+  'Lincoln',
+  'lincoln_1217',
+  '1217',
+  'England',
+  'In 1217 French troops who had entered England at the barons’ call were defeated at Lincoln.',
+  53.2293545,
+  -0.5404819,
+  'land',
+  lincoln1217.sources,
+);
+
+const sandwich1217Point = battlePoint(
+  'sandwich_1217_place',
+  'Sandwich',
+  'sandwich_1217',
+  '1217',
+  'England',
+  'In 1217 a French fleet was defeated in the naval Battle of Sandwich, and France gave up its claim on England.',
+  51.2752527,
+  1.3408309,
+  'sea',
+  sandwich1217.sources,
+);
+
+const acreDamietta1221: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'acre_damietta_1221',
+    name: 'Crusader passage from Acre to Damietta',
+    from: '1218',
+    to: '1221',
+    domain: 'sea',
+    mover: 'Crusaders',
+    summary:
+      'Crusaders of the Fifth Crusade travelled to Acre and then on to Egypt, captured Damietta, and in 1221 had to leave it.',
+    waypoints: [
+      { name: 'Acre', lat: 32.9281731, lng: 35.0756378 },
+      { name: 'Damietta', lat: 31.4167427, lng: 31.8213657 },
+    ],
+    sources: damietta1221.sources,
+  },
+  links: [
+    { lineId: 'acre_damietta_1221', eventId: 'damietta_1221', at: 0 },
+    { lineId: 'acre_damietta_1221', eventId: 'damietta_1221', at: 1 },
+  ],
+};
+
 const askalon1099Point = battlePoint(
   'askalon_1099_place',
   'Ascalon',
@@ -733,6 +785,33 @@ export const HIGH_MEDIEVAL = {
       lines: [tagliacozzo1268Point.line],
       figures: [charlesOfAnjou, conradin],
       links: tagliacozzo1268Point.links,
+    },
+    {
+      id: 'lincoln-1217',
+      title: 'Battle of Lincoln',
+      monthLabel: '1217',
+      events: [lincoln1217],
+      lines: [lincoln1217Point.line],
+      figures: [],
+      links: lincoln1217Point.links,
+    },
+    {
+      id: 'sandwich-1217',
+      title: 'Battle of Sandwich',
+      monthLabel: '1217',
+      events: [sandwich1217],
+      lines: [sandwich1217Point.line],
+      figures: [],
+      links: sandwich1217Point.links,
+    },
+    {
+      id: 'damietta-1221',
+      title: 'The loss of Damietta',
+      monthLabel: '1221',
+      events: [damietta1221],
+      lines: [acreDamietta1221.line],
+      figures: [alKamil],
+      links: acreDamietta1221.links,
     },
   ] as EraEpisode[],
 };
