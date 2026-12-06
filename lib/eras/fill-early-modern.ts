@@ -1379,17 +1379,22 @@ export const princeRupert: EraFigure = {
 
 export const aschaffenburgHanau1743: EraLine = {
   "id": "aschaffenburg_hanau_1743",
-  "name": "Allied march from Aschaffenburg to Hanau",
+  "name": "Aschaffenburg, Dettingen, and Hanau",
   "from": "1743-06",
   "to": "1743-06-27",
   "domain": "land",
   "mover": "Britain",
-  "summary": "In June 1743 George II’s allied army was at Aschaffenburg and moved towards Hanau. On 27 June it defeated the French at Dettingen, on that movement.",
+  "summary": "On 27 June 1743 George II’s allied army left Aschaffenburg, defeated the French at Dettingen, and went on to Hanau.",
   "waypoints": [
     {
       "name": "Aschaffenburg",
       "lat": 49.9706701,
       "lng": 9.1384857
+    },
+    {
+      "name": "Dettingen",
+      "lat": 50.0400264,
+      "lng": 9.0359868
     },
     {
       "name": "Hanau",
@@ -1419,6 +1424,11 @@ export const aschaffenburgHanauLinks: EraLink[] = [
     "lineId": "aschaffenburg_hanau_1743",
     "eventId": "dettingen_1743",
     "at": 1
+  },
+  {
+    "lineId": "aschaffenburg_hanau_1743",
+    "eventId": "dettingen_1743",
+    "at": 2
   }
 ];
 
@@ -1713,19 +1723,27 @@ export const myeongnyang1597Links: EraLink[] = [
 ];
 
 export const tondibi1591Place: EraLine = {
-  id: "tondibi_1591_place",
-  name: "Tondibi",
+  id: "tondibi_djenne_1591",
+  name: "Tondibi to Djenné",
   from: "1591",
   to: "1591",
   domain: "land",
   mover: "Morocco",
-  summary: "In 1591 Judar’s army defeated Askia Ishaq II at Tondibi.",
-  waypoints: [{ name: "Tondibi", lat: 16.6563239, lng: -0.2202997 }],
+  summary: "In 1591 Judar’s army defeated Askia Ishaq II at Tondibi, then sacked Gao, Timbuktu, and Djenné.",
+  waypoints: [
+    { name: "Tondibi", lat: 16.6563239, lng: -0.2202997 },
+    { name: "Gao", lat: 16.2788129, lng: -0.0412392 },
+    { name: "Timbuktu", lat: 16.7719091, lng: -3.0087272 },
+    { name: "Djenné", lat: 13.9051631, lng: -4.5548581 },
+  ],
   sources: tondibi1591.sources,
 };
 
 export const tondibi1591Links: EraLink[] = [
-  { lineId: "tondibi_1591_place", eventId: "tondibi_1591", at: 0 },
+  { lineId: "tondibi_djenne_1591", eventId: "tondibi_1591", at: 0 },
+  { lineId: "tondibi_djenne_1591", eventId: "tondibi_1591", at: 1 },
+  { lineId: "tondibi_djenne_1591", eventId: "tondibi_1591", at: 2 },
+  { lineId: "tondibi_djenne_1591", eventId: "tondibi_1591", at: 3 },
 ];
 
 export const nagashino1575Place: EraLine = {
@@ -2571,20 +2589,24 @@ export const arcot1751: EraEvent = {
 };
 
 export const arcot1751Place: EraLine = {
-  id: 'arcot_1751_place',
-  name: 'Arcot',
-  from: '1751-08',
+  id: 'madras_arcot_1751',
+  name: 'Madras to Arcot',
+  from: '1751-08-26',
   to: '1751-11',
   domain: 'land',
   mover: 'Britain',
   summary:
-    'Clive seized the fort at Arcot in 1751 when its garrison fled, then held it through a siege raised in November, against an army brought up by his rival’s son.',
-  waypoints: [{ name: 'Arcot', lat: 12.9078949, lng: 79.320393 }],
+    'On 26 August 1751 Clive marched from Madras to Arcot, seized the fort when its garrison fled, and held it through the siege raised in November.',
+  waypoints: [
+    { name: 'Madras', lat: 13.0800915, lng: 80.2807978 },
+    { name: 'Arcot', lat: 12.9078949, lng: 79.320393 },
+  ],
   sources: arcot1751.sources,
 };
 
 export const arcot1751Links: EraLink[] = [
-  { lineId: 'arcot_1751_place', eventId: 'arcot_1751', at: 0 },
+  { lineId: 'madras_arcot_1751', eventId: 'arcot_1751', at: 0 },
+  { lineId: 'madras_arcot_1751', eventId: 'arcot_1751', at: 1 },
 ];
 
 export const osaka1615: EraEvent = {
