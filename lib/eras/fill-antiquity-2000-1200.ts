@@ -1564,6 +1564,180 @@ const durKurigalzuPlace: EraLine = {
   waypoints: [{ name: 'Aqar Quf', lat: 33.3612801, lng: 44.1902275 }],
   sources: durKurigalzu.sources,
 };
+
+export const tutankhamunMemphis: EraEvent = {
+  id: 'tutankhamun_memphis',
+  date: '-1332',
+  precision: 'year',
+  title: 'Tutankhamun leaves Amarna for Memphis',
+  kind: 'succession',
+  fronts: ['africa'],
+  countries: ['Egypt'],
+  figures: ['tutankhamun'],
+  note: 'The reign is not one span. Wikipedia prints around 1332 to 1323 BC. Britannica prints about 1333 to 1324 BCE, and says that by his third year he had left Akhetaton for Memphis. World History Encyclopedia prints about 1336 to 1327 BCE, and says the court left Amarna at some point. Wikipedia’s lead sends the court from Amarna to Memphis almost at once, and a later sentence on that page sends the capital back to Thebes. The encyclopedia names Thebes and Memphis together as the old capitals where he resided. Memphis is the residence named in each account. Thebes is not a stop they order alike, so it is not on the line. Amarna and Akhetaten are the same city: the encyclopedia says Akhetaten was later known as Amarna, and Britannica says Akhetaton is Tell el-Amarna.',
+  mapNote: 'Amarna, the city Akhenaten founded as Akhetaten, is the capital Tutankhamun left. Memphis is the residence he took. Thebes is named beside Memphis in some of the same pages and is not a further stop they order alike, so Amarna and then Memphis are the places shown.',
+  levels: {
+    primary: {
+      cause: 'Akhenaten had kept the Egyptian court at Amarna and had set the older cults aside.',
+      what: 'Tutankhamun, born Tutankhaten, left that city and moved the royal residence to Memphis.',
+      consequence: 'He restored the temples and the cult of Amun, and he ruled under the name Tutankhamun.',
+    },
+    secondary: {
+      cause: 'The reign after Akhenaten still had its court at Amarna, the city raised as a new capital, while the older gods had been pushed aside. Tutankhamun came to the throne under the name Tutankhaten. Undoing that religious settlement, and deciding where the court would sit, was the work of his first years.',
+      what: 'He left Amarna and moved the royal residence to Memphis, the administrative seat. With the move his public name became Tutankhamun. A decree of the reign restored the temples of the older gods, and the cult of Amun was brought back to prominence.',
+      consequence: 'Government was conducted from Memphis rather than from the city Akhenaten had founded. The neglected temples were returned to use, and the king’s name honoured Amun. The single cult of the previous reign did not remain the religion of the court.',
+    },
+    university: {
+      cause: 'Amarna, the capital Akhenaten had founded and called Akhetaten, was a break with Egypt’s older sacred centres. The worship he advanced lowered the standing of the established gods. His successor therefore inherited both a residence and a cult that the priesthoods of those gods would not leave untouched for long. Tutankhamun’s opening problem was where the court would live, and which gods the crown would honour.',
+      what: 'The step the accounts share is a departure from Amarna and a residence at Memphis. He dropped the name Tutankhaten and ruled as Tutankhamun. Restoration of the sanctuaries of the older gods accompanies that change of seat, and Amun is the deity named when a cult is specified. How soon the court departed, and whether Thebes was a seat beside Memphis, do not make one story.',
+      consequence: 'The kingdom’s working capital was no longer the city built for Akhenaten’s god. Memphis held the residence, and the repaired sanctuaries announced that the older gods, Amun among them, were again in public worship. Arguments about a second seat at Thebes, about the king’s age, and about which adviser guided him, are not required for the result. A court had left Amarna, a king had been renamed for Amun, and the temples had been restored.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Tutankhamun', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Tutankhamun',
+      publisher: 'Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Tutankhamun/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
+export const tutankhamun: EraFigure = {
+  id: 'tutankhamun',
+  name: 'Tutankhamun',
+  role: 'King of Egypt',
+  country: 'Egypt',
+  allegiance: 'Egypt',
+  note: 'Wikipedia dates the reign around 1332 to 1323 BC and says the court moved from Amarna to Memphis almost at once, while another sentence on that page returns the capital to Thebes. Britannica dates it about 1333 to 1324 BCE and says that by the third year he had abandoned Akhetaton, which it calls Tell el-Amarna, for Memphis. World History Encyclopedia dates it about 1336 to 1327 BCE, equates Akhetaten with Amarna, and seats him at Thebes and Memphis together. The age at accession, nine on the Britannica page, stays here.',
+  bio: {
+    primary: 'Tutankhamun, earlier Tutankhaten, was a king of Egypt. He left Amarna for Memphis, restored the older temples, and ruled under a name that honoured Amun.',
+    secondary: 'Tutankhamun came to the Egyptian throne still called Tutankhaten, after the years Akhenaten had spent at Amarna. He moved the residence to Memphis and took the name Tutankhamun. The temples of the older gods were repaired in his reign, and Amun was restored among them. That change of city, that change of name, and that repair of worship are the life they share.',
+    university: 'The king known as Tutankhamun began as Tutankhaten, successor to a court seated at Amarna. His reign is remembered for leaving that city, for making Memphis the residence, and for a public return of the older cult, with Amun named where a god is specified. The length of the reign, and whether Thebes shared the new seat, is not a single account. The life that remains is the departure, the residence, the new name, and the restored temples.',
+  },
+  sources: tutankhamunMemphis.sources,
+};
+
+const tutankhamunMemphisMarch: EraLine = {
+  id: 'tutankhamun_memphis_march',
+  name: 'Amarna to Memphis',
+  from: '-1332',
+  to: '-1332',
+  domain: 'land',
+  mover: 'Egypt',
+  summary: 'Early in his reign Tutankhamun left Amarna and moved the royal residence to Memphis.',
+  waypoints: [
+    { name: 'Amarna', lat: 27.6597030, lng: 30.9039095 },
+    { name: 'Memphis', lat: 29.8544582, lng: 31.2615188 },
+  ],
+  sources: tutankhamunMemphis.sources,
+};
+
+export const thutmoseIEuphrates: EraEvent = {
+  id: 'thutmose_i_euphrates',
+  date: '-1506',
+  precision: 'year',
+  title: 'Thutmose I reaches the Euphrates',
+  kind: 'invasion',
+  fronts: ['africa', 'anatolia_and_levant'],
+  countries: ['Egypt'],
+  figures: ['thutmose_i'],
+  note: 'Wikipedia dates the reign about 1506 to 1493 BC, and a minority scheme on that page gives 1526 to 1513 BC. Britannica calls him an 18th-dynasty king who flourished in the 2nd millennium BCE and does not print those years. Wikipedia says he campaigned in the Levant and in Nubia and set the Euphrates as Egypt’s northern border. Britannica says that after the Nubian war he reached the Euphrates near Carchemish in Syria, and that a Nubian text already claimed that river as his border. Carchemish is not on the other page, so it is not marked. The Nubian sites are not the same town: Wikipedia names a fortress at Tombos, and Britannica names a boundary at Kurgus. Neither town is used.',
+  levels: {
+    primary: {
+      cause: 'Thutmose I became king of Egypt after Amenhotep I and led the army past the frontiers he inherited.',
+      what: 'He campaigned in Nubia and carried Egypt’s northern border to the Euphrates.',
+      consequence: 'The river he reached stood as the northern limit claimed for the Egyptian realm.',
+    },
+    secondary: {
+      cause: 'Amenhotep I was followed by Thutmose I, a king of the 18th dynasty. The frontiers of that inheritance did not bound the reign. Egypt already stood in Nubia and looked north, and the new king spent his army on pushing both edges farther out.',
+      what: 'In the south he waged a Nubian war, going up the Nile beyond the line his predecessor had held. Towards the north he reached the Euphrates and treated that river as Egypt’s border. The southern war and the northern march are the two expansions the reign is known for.',
+      consequence: 'Egypt under this king claimed a northern limit on the Euphrates and a hold in Nubia deeper than the frontier he found. The river is the mark both narratives give the reign, with the Nubian campaign beside it. The realm he left ran to that water.',
+    },
+    university: {
+      cause: 'Accession after Amenhotep I opened an 18th-dynasty reign remembered for the distance of its wars. Power along the Nubian Nile, and a road towards the north, were already open to a king willing to use them. Thutmose I put the army onto both, treating the southern country and the northern river as one question of frontier rather than as a season of building at home.',
+      what: 'Southward, the reign went past the Nubian frontier it inherited. Northward, it reached the Euphrates. One narrative states the outcome as a northern border fixed on that river after campaigns in Nubia and in the lands beyond Egypt. The other places the march to the river after the Nubian war. No town on the bank is named alike. The deed in common is arrival at the Euphrates and the claim that the river bounded Egypt on the north.',
+      consequence: 'The reign stretched Egypt from a deeper Nubian frontier to the Euphrates. Which fort or which town beside that river belonged to the march is not common to the narratives, so those sites stay out of the result. What both leave standing is the king, the Nubian campaign, and a northern border on the Euphrates, the limit he claimed for the realm he handed on.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Thutmose_I', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Thutmose-I',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+export const thutmoseI: EraFigure = {
+  id: 'thutmose_i',
+  name: 'Thutmose I',
+  role: 'King of Egypt',
+  country: 'Egypt',
+  allegiance: 'Egypt',
+  note: 'Wikipedia dates him about 1506 to 1493 BC, with a minority span of 1526 to 1513 BC, and says he set the Euphrates as the northern border after campaigns in the Levant and Nubia. Britannica gives no regnal years, places the Euphrates near Carchemish, and names a Nubian boundary at Kurgus. Wikipedia’s Nubian fort is Tombos. Those towns stay here.',
+  bio: {
+    primary: 'Thutmose I was an 18th-dynasty king of Egypt after Amenhotep I. He campaigned in Nubia and set the northern border on the Euphrates.',
+    secondary: 'Thutmose I succeeded Amenhotep I as king of Egypt in the 18th dynasty. His wars took him through Nubia, past the frontier he inherited, and on to the Euphrates, which he claimed as the northern border. The life they share is that succession and those two directions of war.',
+    university: 'Thutmose I belongs to the 18th dynasty as the king who followed Amenhotep I and extended Egypt in two directions. A Nubian war carried him beyond the older southern frontier. A northern march carried him to the Euphrates, treated as the border of the realm. Towns along those roads are not agreed, so they are not part of this life. The king, the southern war, and the river border are.',
+  },
+  sources: thutmoseIEuphrates.sources,
+};
+
+export const mursiliArzawa: EraEvent = {
+  id: 'mursili_arzawa',
+  date: '-1321',
+  precision: 'year',
+  title: 'Mursili II campaigns against Arzawa',
+  kind: 'invasion',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Hittites'],
+  figures: ['mursili_ii'],
+  note: 'The reign is not one span. Wikipedia prints about 1321 to 1295 BC on the short chronology and about 1330 to 1295 BC on the middle chronology. Britannica prints about 1346 to about 1320 BC. Wikipedia names Uhhaziti as the king of Arzawa whom Mursili resisted, and a fight at Ganuvara in his ninth year. Those names are not on the Britannica page. Both call him a son of Suppiluliuma who fought the Kaska in the north and campaigned against Arzawa in the west. Arzawa is a kingdom, not a town both pages pin, so no place is marked. Carchemish appears as a brother’s viceroyalty, not as the field of this campaign.',
+  levels: {
+    primary: {
+      cause: 'Mursili II, son of Suppiluliuma, took the Hittite throne while hostile neighbours pressed the kingdom.',
+      what: 'He made war on the Kaska in the north and campaigned against Arzawa, the western kingdom.',
+      consequence: 'The western campaign met a serious threat to the Hittite realm, and the northern fighting went on with it.',
+    },
+    secondary: {
+      cause: 'Suppiluliuma’s son Mursili II became king of the Hittites when the realm’s enemies did not wait on a new reign. In the north the Kaska were a standing danger. In the west the kingdom of Arzawa was strong enough to rank among the gravest troubles of his early years.',
+      what: 'He answered the north with campaign after campaign against the Kaska. He answered the west with a war on Arzawa. That western effort is called a success against the kingdom, and it is also told as resistance to Arzawan aggression. The action in common is a Hittite campaign in the west, aimed at Arzawa, while the Kaska remained a northern war.',
+      consequence: 'Arzawa did not stay an unanswered danger on the western side of the Hittite kingdom. Mursili’s campaign there is the western half of a reign also spent on the Kaska. No town is named alike as the field, so the outcome is the campaign: the western kingdom was fought, and the northern hills were not left quiet.',
+    },
+    university: {
+      cause: 'Mursili II entered the Hittite kingship as Suppiluliuma’s son, and the borders he received were already under strain. The Kaska along the northern edge required force as a habit of rule. Arzawa, to the west, stood among the powers that could challenge Hatti near the start of the reign. A king in that position faced two wars, and both belong to the military character of his years.',
+      what: 'Against the Kaska the reign is a run of northern operations. Against Arzawa it is a western campaign. One narrative calls that western effort successful and ranks Arzawa among the chief dangers to the realm. The other has him turn west to resist aggression from Arzawa after the north had been taken in hand. A personal name for the Arzawan ruler appears on one page only. The overlap is the western campaign and the northern struggle with the Kaska.',
+      consequence: 'As the two narratives fix it, Arzawa was met by a campaign and the Kaska were not ignored. Hittite authority in the west was pressed by war rather than by a treaty these pages describe. Where inside Arzawa the armies stood is not a shared town, so the consequence stays with the peoples: a western rival fought, and a northern people fought, under the same king.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Mursili_II', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Mursilis-II',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+export const mursiliIi: EraFigure = {
+  id: 'mursili_ii',
+  name: 'Mursili II',
+  role: 'King of the Hittites',
+  country: 'Hittites',
+  allegiance: 'Hittites',
+  note: 'Wikipedia dates the reign about 1321 to 1295 BC, or about 1330 to 1295 BC, and names Uhhaziti of Arzawa and a battle at Ganuvara. Britannica dates it about 1346 to about 1320 BC and does not print those names. Both make him Suppiluliuma’s son, a fighter of the Kaska, and the king who campaigned against Arzawa. No town is shared for that western war.',
+  bio: {
+    primary: 'Mursili II, son of Suppiluliuma, was a Hittite king. He fought the Kaska in the north and campaigned against the western kingdom of Arzawa.',
+    secondary: 'Mursili II ruled the Hittites as Suppiluliuma’s son. His wars ran in two directions, against the Kaska in the north and against Arzawa in the west, a kingdom counted among the serious dangers of the reign. The life they share is that parentage and those two campaigns.',
+    university: 'Mursili II is remembered as Suppiluliuma’s son and as a Hittite king whose years were military. He kept up the struggle with the Kaska along the northern edge, and he took an army west against Arzawa. The length of the reign is not one pair of years, and no town is agreed as the western field. What the life can hold is the father, the northern war, and the campaign against Arzawa.',
+  },
+  sources: mursiliArzawa.sources,
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -1591,6 +1765,9 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   ashurUballitBabylon,
   uluburun1320,
   durKurigalzu,
+  tutankhamunMemphis,
+  thutmoseIEuphrates,
+  mursiliArzawa,
 ];
 
 export const anitta: EraFigure = {
@@ -1630,6 +1807,9 @@ export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
   setiI,
   senusretIii,
   ashurUballitI,
+  tutankhamun,
+  thutmoseI,
+  mursiliIi,
 ];
 
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
@@ -1656,6 +1836,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   ashurUballitBabylonPlace,
   uluburun1320Place,
   durKurigalzuPlace,
+  tutankhamunMemphisMarch,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -1684,4 +1865,6 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'ashur_uballit_babylon_place', eventId: 'ashur_uballit_babylon', at: 0 },
   { lineId: 'uluburun_1320_place', eventId: 'uluburun_1320', at: 0 },
   { lineId: 'dur_kurigalzu_place', eventId: 'dur_kurigalzu', at: 0 },
+  { lineId: 'tutankhamun_memphis_march', eventId: 'tutankhamun_memphis', at: 0 },
+  { lineId: 'tutankhamun_memphis_march', eventId: 'tutankhamun_memphis', at: 1 },
 ];
