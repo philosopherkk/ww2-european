@@ -1212,6 +1212,180 @@ export const kashtiliashIv: EraFigure = {
   ],
 };
 
+export const rimSinIsin: EraEvent = {
+  id: 'rim_sin_isin',
+  date: '-1792',
+  precision: 'year',
+  title: 'Rim-Sin of Larsa takes Isin',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Larsa', 'Isin'],
+  figures: ['rim_sin'],
+  note: "The year Isin fell is not one numeral. One account has him invade Isin’s territory around 1797 BC and seize the capital around 1792 BC, and it says later year-names recalled the sack. The other prints 1794 for the union of southern Babylonia, Nippur included, under Larsa, and says he conquered Isin in “that same year” without repeating a numeral, calling Isin a buffer toward Babylon. One account gives his father as Kudur-Mabuk and his predecessor as Warad-Sin. The other calls him Warad-Sin’s son. Both print a reign touching 1822 and 1763. One also prints about 1823 to about 1763. Hammurabi’s taking of Larsa is 1763 in the shorter account and a siege around 1764 in the longer one, with the king’s death about 1763.",
+  mapNote: "Isin, the ancient mound in Al-Qadisiyah in Iraq, is the city Rim-Sin of Larsa conquered. Larsa itself is his capital, not a second stage the accounts put in order, so the mark sits on Isin alone.",
+  levels: {
+    primary: {
+      cause: "Rim-Sin was king of Larsa from 1822 to 1763, and during that reign he made war on the neighbouring city of Isin.",
+      what: "He invaded Isin’s territory, seized the capital, and brought the conquered city into the kingdom of Larsa.",
+      consequence: "Hammurabi of Babylon later defeated Rim-Sin and replaced him at Larsa, the kingdom that had taken Isin.",
+    },
+    secondary: {
+      cause: "Early in the eighteenth century the southern plain still had more than one royal seat, and Larsa under Rim-Sin was pressing the others. His reign is printed as 1822 to 1763. Isin, a city with its own kings, lay toward Babylon. Bringing that city under Larsa would leave one southern crown where several had stood.",
+      what: "The capture is told in both places, though not with one calendar. A long reign narrative has him invade Isin’s lands and seize the capital after other towns had already fallen. The shorter account says Rim-Sin of Larsa, already master of the entire south, conquered Isin, and it calls the city a buffer between his realm and Babylon. Either way the city passed to Larsa.",
+      consequence: "That success made him the opponent Hammurabi could not leave standing. Babylon’s king afterwards defeated Rim-Sin, ended his rule at Larsa, and put his own authority there instead. The enlarged southern kingdom did not survive the man who had conquered Isin.",
+    },
+    university: {
+      cause: "Rim-Sin’s Larsa belongs to the last generation in which a southern dynasty could still rival Babylon on equal terms. Both accounts set his reign across 1822 to 1763. Within it, the political question was no longer whether Larsa existed, but whether the remaining southern seats, Isin above all, would keep courts of their own or be gathered into his. The war on Isin is that question answered by arms.",
+      what: "On the conquest the accounts agree and then diverge in detail. One follows a sequence: an invasion of Isin’s territory, then the seizure of its capital, important enough that later year-names looked back to the sack. The other states the result in a single clause, that the king who ruled the entire south conquered Isin, the city that had buffered Babylon from Larsa. The sack, on either telling, made Isin a city of Larsa.",
+      consequence: "The durable outcome is a south consolidated under Larsa and a rivalry that Babylon then won. Hammurabi defeated Rim-Sin and substituted Babylonian rule for his at Larsa. What the reign leaves behind is therefore double: Isin ceased to be an independent check, and the kingdom that had absorbed it fell in turn to Babylon. Hammurabi’s victory closed the age in which Larsa could still balance Babylon.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Rim-Sin_I",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Rim-Sin",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+const rimSinIsinPlace: EraLine = {
+  id: 'rim_sin_isin_place',
+  name: 'Isin',
+  from: '-1792',
+  to: '-1792',
+  domain: 'land',
+  mover: 'Larsa',
+  summary: 'Rim-Sin of Larsa conquered Isin and brought that city into his own kingdom.',
+  waypoints: [{ name: 'Isin', lat: 31.8861061, lng: 45.2691131 }],
+  sources: rimSinIsin.sources,
+};
+
+export const setiKadesh: EraEvent = {
+  id: 'seti_kadesh',
+  date: '-1290',
+  precision: 'year',
+  title: 'Seti I’s northern war reaches Kadesh',
+  kind: 'battle',
+  fronts: ['africa', 'anatolia_and_levant'],
+  countries: ['Egypt', 'Hittites'],
+  figures: ['seti_i'],
+  note: "One account calls the capture of the Syrian town of Kadesh, and of Amurru, his greatest foreign success, says he defeated a Hittite army defending the town, entered it with his son, and thinks a formal peace unlikely. The other says he fought at least one battle with the Hittite king Muwatallis, and that a peace may have fixed the frontier at Kadesh on the Orontes, between the Lebanon and the Anti-Lebanon. It also places the march in the early years and speaks of prestige lost in the late 18th dynasty, which the longer account does not. Spellings differ: Muwatalli and Muwatallis, Ramesses and Ramses. Both date a reign that includes 1290 to 1279 BC. The longer account also allows 1294 as a start. The card year is that shared 1290, not a day of the fight. His father is Ramses I in the shorter life.",
+  mapNote: "Kadesh, also called Qadesh, in the Homs countryside of Syria, is the Orontes town named for Seti’s war with the Hittites. One account has him take the city. The other may fix a frontier there. Only the town is marked.",
+  levels: {
+    primary: {
+      cause: "Seti I was king of Egypt from about 1290 to 1279 BC, and he led an army north into Syria.",
+      what: "He fought the Hittites, and Kadesh on the Orontes is the town named for the limit of that northern war.",
+      consequence: "Kadesh remained the town by which that war was remembered, and his son Ramses II followed him as king.",
+    },
+    secondary: {
+      cause: "Seti I took the throne of the nineteenth dynasty after his father Ramses I, and the reign is dated about 1290 to 1279 BC. Egypt’s hold on Syria had weakened, and this king answered in person rather than by a deputy. He marched an army north. That march is the campaign both accounts attach to Kadesh on the Orontes.",
+      what: "On that road he met the Hittite king in battle. One account has him capture the Syrian town of Kadesh, together with the neighbouring land of Amurru, after defeating the army that tried to hold the town. The other has at least one battle with the Hittite king Muwatallis, then a peace that may have fixed the frontier at Kadesh on the Orontes, between the Lebanon and the Anti-Lebanon.",
+      consequence: "However the fight is told, Kadesh is the town both accounts attach to the result. Seti did not destroy the Hittite kingdom, but he put Egypt back on that frontier. His son Ramses II followed him on the throne, and the northern campaign remains the military mark of Seti’s own reign.",
+    },
+    university: {
+      cause: "Seti I’s kingship, dated about 1290 to 1279 BC, belongs to the nineteenth dynasty that followed Ramses I. Syria was the theatre in which Egyptian power had to be shown again by an army, not assumed from a distance. He marched north and fought the Hittites, and the reign is military first because that campaign, rather than a list of temples, is what both accounts use to measure him against his neighbours.",
+      what: "The Hittite contact is the shared core, and Kadesh on the Orontes is the shared place-name. A detailed war narrative presents the capture of that Syrian town, and of Amurru, as the greatest foreign achievement, with a defending army beaten and the king entering the city. A shorter royal life records a battle with the Hittite king and allows that a subsequent treaty may have drawn the frontier at Kadesh, between the Lebanon ranges. The two mechanisms are not forced into one story.",
+      consequence: "What survives the disagreement is the town and the dynasty’s northern claim. Kadesh marks how far Seti’s Syrian effort reached, whether as a city taken or as a border named in a peace. The Hittite state was not removed. His son Ramses II followed him as king, while this reign kept the credit for putting Egypt back on the Orontes frontier during his own years.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Seti_I",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Seti-I",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const setiI: EraFigure = {
+  id: 'seti_i',
+  name: 'Seti I',
+  role: 'King of Egypt',
+  country: 'Egypt',
+  allegiance: 'Egypt',
+  note: "One account spells the Hittite king Muwatalli and the son Ramesses II, and it allows the reign to open in 1294 or 1290. The other spells them Muwatallis and Ramses, dates the reign about 1290 to 1279, calls the father Ramses I, and says the son became the more famous king. The life keeps the shared reign years, the Syrian war, Kadesh, and the son who followed.",
+  bio: {
+    primary: "Seti I was king of Egypt from about 1290 to 1279 BC. He marched north, fought the Hittites, and Kadesh on the Orontes was the town named for that war.",
+    secondary: "Seti I ruled Egypt from about 1290 to 1279 BC, after the short reign of his father Ramses I, and he is counted among the kings of the nineteenth dynasty. He led an army north into Syria and fought the Hittite king. Kadesh on the Orontes is the town attached to that effort, whether as a city taken or as a frontier named afterwards. His son Ramses II followed him as king.",
+    university: "Seti I’s reign, about 1290 to 1279 BC, is the military rebuilding of Egyptian power in the nineteenth dynasty, after Ramses I. He took the field in Syria against the Hittites, and both accounts fasten that war to Kadesh on the Orontes: one as the capture of the Syrian town, the other as a battle with the Hittite king and a peace that may have drawn the frontier there. He did not end the Hittite kingdom. The life that remains is the king who put Egypt back on that Orontes town, and the father of Ramses II.",
+  },
+  sources: setiKadesh.sources,
+};
+
+const setiKadeshPlace: EraLine = {
+  id: 'seti_kadesh_place',
+  name: 'Kadesh',
+  from: '-1290',
+  to: '-1290',
+  domain: 'land',
+  mover: 'Egypt',
+  summary: 'Seti I fought the Hittites, and Kadesh on the Orontes is the town named for that northern war.',
+  waypoints: [{ name: 'Kadesh', lat: 34.5574662, lng: 36.5195675 }],
+  sources: setiKadesh.sources,
+};
+
+export const senusretSemna: EraEvent = {
+  id: 'senusret_semna',
+  date: '-1878',
+  precision: 'year',
+  title: 'Senusret III sets his Nubian boundary at Semna',
+  kind: 'invasion',
+  fronts: ['africa'],
+  countries: ['Egypt'],
+  figures: ['senusret_iii'],
+  note: "Both date the reign about 1878 to 1839 BC and call him the fifth king of the twelfth dynasty, also Senwosret III and Sesostris III. Both set a stela at Semna, in Nubia, in which he says he made his boundary further south than his fathers, and both count four Nubian campaigns and forts on the southern border. One account alone dates the campaigns to years 8, 10, 16 and 19, quotes a year-16 text that puts the southern boundary at Heh, and names Buhen, Shalfak and Uronarti beside Semna. The other alone says the campaigns opened gold mines. A canal at the First Cataract, enlarged at Sehel, is told in both and is not the event marked here. Semna is not tied to a modern town.",
+  mapNote: "Semna, in Nubia, is the fort where his boundary stela stood. Neither account gives that fort a modern town, so nothing is drawn on the map.",
+  levels: {
+    primary: {
+      cause: "Senusret III, fifth king of the twelfth dynasty, reigned about 1878 to 1839 BC and turned his armies south into Nubia.",
+      what: "He waged four campaigns there, raised forts along the southern approach, and set up a victory stela at Semna that moved his boundary further south than his fathers’.",
+      consequence: "Nubia then had an Egyptian boundary published at Semna, and he was given a cult while he still lived.",
+    },
+    secondary: {
+      cause: "Middle Kingdom Egypt reached a confident height under the twelfth dynasty, and Senusret III, also called Senwosret and Sesostris, was its fifth king. His dates are given as about 1878 to 1839 BC. He spent the weight of the reign on the south, where Nubia lay beyond the forts along Egypt’s edge, and where the boundary still had to be pushed and held.",
+      what: "Four campaigns carried Egyptian arms into Nubia. He built forts to hold what the army had won, and at Semna, in Nubia, a victory stela spoke in his own voice. He had made his boundary further south than his fathers, he said, and he had added to what they left him. The fort and the inscription together published the new line.",
+      consequence: "The frontier at Semna became the southern mark of the reign, held by the forts he had built along the Nubian approach. Egypt also gave him a rare honour while he lived, a cult of the kind usually reserved for gods and for kings already dead. Nubia, not a domestic quarrel, is the work these accounts leave attached to his name.",
+    },
+    university: {
+      cause: "Senusret III belongs to the phase of the Middle Kingdom in which the twelfth dynasty turned expansion into a governed frontier. He was the fifth king of that house, known also as Senwosret III and as Sesostris III, and both accounts place the reign at about 1878 to 1839 BC. The south, not the Nile valley’s internal quarrels, is the theatre they both give him.",
+      what: "The Nubian record is a run of campaigns, four of them, rather than one pitched day. Forts held the ground between seasons. At Semna he published the new line on a stela: the southern boundary stood further on than his fathers’, and what had been bequeathed was enlarged by his own action. That inscription is how the frontier was announced, at the fort which carried the name Semna.",
+      consequence: "Politically, the reign turned a direction of march into a line fixed at Semna and announced in his own words. The honour that followed was unusual: he was given a cult while he still lived, the recognition both accounts record. Four southern campaigns, the forts beside them, and that Semna boundary are the deeds on which the reign stands. Later kings inherited a published southern edge instead of an unmarked Nubian approach.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Senusret_III",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.worldhistory.org/Senusret_III/",
+      publisher: "World History Encyclopedia",
+    },
+  ],
+};
+
+export const senusretIii: EraFigure = {
+  id: 'senusret_iii',
+  name: 'Senusret III',
+  role: 'King of Egypt',
+  country: 'Egypt',
+  allegiance: 'Egypt',
+  note: "One account dates the Nubian campaigns to regnal years 8, 10, 16 and 19, and it quotes a charge that later kings must keep the Semna border. The other says the four campaigns opened gold mines, and that Nubians venerated him as a god. Those extras stay here. The life keeps the shared reign, the four campaigns, the Semna boundary, and the cult in his lifetime.",
+  bio: {
+    primary: "Senusret III, also Senwosret or Sesostris, was the fifth king of Egypt’s twelfth dynasty, about 1878 to 1839 BC. He campaigned four times in Nubia and set his boundary at Semna.",
+    secondary: "Senusret III, called Senwosret and Sesostris as well, was fifth king of the twelfth dynasty and reigned about 1878 to 1839 BC. His public work was in Nubia: four campaigns, forts to hold the ground, and a stela at Semna declaring that he had carried the southern boundary further than his fathers. Egypt granted him a cult while he was still alive, an honour usually kept for the dead.",
+    university: "Senusret III is the twelfth-dynasty king, fifth of that house, whom both accounts also name Senwosret and Sesostris, and whom both date to about 1878 to 1839 BC. The biography they share is a frontier, not a temple inventory: four Nubian campaigns, forts along the southern approach, and the Semna stela in which the boundary moves south of his fathers’. A cult begun while he still lived completed the honour paid to that reign.",
+  },
+  sources: senusretSemna.sources,
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -1233,6 +1407,9 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hattusiliHattusa,
   akhenatenAmarna,
   tukultiBabylon,
+  rimSinIsin,
+  setiKadesh,
+  senusretSemna,
 ];
 
 export const anitta: EraFigure = {
@@ -1269,6 +1446,8 @@ export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
   akhenaten,
   tukultiNinurtaI,
   kashtiliashIv,
+  setiI,
+  senusretIii,
 ];
 
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
@@ -1290,6 +1469,8 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   hattusiliHattusaPlace,
   akhenatenAmarnaPlace,
   tukultiBabylonPlace,
+  rimSinIsinPlace,
+  setiKadeshPlace,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -1313,4 +1494,6 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'hattusili_hattusa_place', eventId: 'hattusili_hattusa_1650', at: 0 },
   { lineId: 'akhenaten_amarna_place', eventId: 'akhenaten_amarna', at: 0 },
   { lineId: 'tukulti_babylon_place', eventId: 'tukulti_babylon_1225', at: 0 },
+  { lineId: 'rim_sin_isin_place', eventId: 'rim_sin_isin', at: 0 },
+  { lineId: 'seti_kadesh_place', eventId: 'seti_kadesh', at: 0 },
 ];
