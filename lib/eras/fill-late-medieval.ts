@@ -775,6 +775,30 @@ const valognesFormignyLinks: EraLink[] = [
   { lineId: 'valognes_formigny_1450', eventId: 'formigny_1450', at: 3 },
 ];
 
+const portsmouthCherbourg1450: EraLine = {
+  id: 'portsmouth_cherbourg_1450',
+  name: 'English crossing from Portsmouth to Cherbourg',
+  from: '1450-03-15',
+  to: '1450-03-15',
+  domain: 'sea',
+  mover: 'England',
+  summary:
+    'Sir Thomas Kyriell’s English army assembled at Portsmouth and on 15 March 1450 landed at Cherbourg.',
+  waypoints: [
+    { name: 'Portsmouth', lat: 50.8000310, lng: -1.0906023 },
+    { name: 'Cherbourg', lat: 49.6425343, lng: -1.6249565 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Formigny', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-formigny/', publisher: 'British Battles' },
+  ],
+};
+
+const portsmouthCherbourg1450Links: EraLink[] = [
+  { lineId: 'portsmouth_cherbourg_1450', eventId: 'formigny_1450', at: 0 },
+  { lineId: 'portsmouth_cherbourg_1450', eventId: 'formigny_1450', at: 1 },
+];
+
 export const LATE_MEDIEVAL_ROUND3_EVENTS: EraEvent[] = [
   halidon1333, formigny1450, towton1461,
 ];
@@ -1394,6 +1418,7 @@ export const LATE_MEDIEVAL_ROUND3_LINES: EraLine[] = [
   halidonPlace,
   valognesFormigny1450,
   saintLoFormigny1450,
+  portsmouthCherbourg1450,
   towton1461Place,
   ferrybridgeTowton1461,
 ];
@@ -1404,6 +1429,7 @@ export const LATE_MEDIEVAL_ROUND3_LINKS: EraLink[] = [
   ...valognesFormignyLinks,
   { lineId: 'saint_lo_formigny_1450', eventId: 'formigny_1450', at: 0 },
   { lineId: 'saint_lo_formigny_1450', eventId: 'formigny_1450', at: 1 },
+  ...portsmouthCherbourg1450Links,
   ...towton1461Links,
   ...ferrybridgeTowton1461Links,
 ];
@@ -1426,18 +1452,28 @@ export const LATE_MEDIEVAL_ROUND4_LINKS: EraLink[] = [
 
 export const ankara1402Place: EraLine = {
   id: 'ankara_1402_place',
-  name: 'Ankara',
-  from: '1402-07',
+  name: 'Timur’s march from Sivas to Ankara',
+  from: '1400',
   to: '1402-07',
   domain: 'land',
   mover: 'Timurid Empire',
-  summary: 'In July 1402 Timur’s army defeated the Ottoman force of Bayezid I at Ankara.',
-  waypoints: [{ name: 'Ankara', lat: 39.9207759, lng: 32.8540497 }],
-  sources: ankara1402.sources,
+  summary: 'Timur took Sivas, and in July 1402 his army defeated Bayezid I at Ankara.',
+  waypoints: [
+    { name: 'Sivas', lat: 39.7503574, lng: 37.0145173 },
+    { name: 'Ankara', lat: 39.9207759, lng: 32.8540497 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ankara', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20161012002735/https://www.britannica.com/event/Battle-of-Ankara',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 export const ankara1402Links: EraLink[] = [
   { lineId: 'ankara_1402_place', eventId: 'ankara_1402', at: 0 },
+  { lineId: 'ankara_1402_place', eventId: 'ankara_1402', at: 1 },
 ];
 
 export const granada1492Place: EraLine = {
@@ -1674,7 +1710,7 @@ export const mohi1241: EraEvent = {
   figures: [],
   note: 'One page dates the fight to 11 April 1241, keeps the crossings of the Sajó river and the destruction of the royal army at Muhi, and follows the hunt for the king through Pest, Esztergom and the island fortress of Trogir. The other says he was routed on the banks of the Sajó River in 1241 by Mongols under Batu Khan and fled to Dalmatia, and that the invasions left three-quarters of Hungary in ruins. The year, the river, the routed royal army and the king’s flight are shared.',
   mapNote:
-    'Muhi marks the field on the Sajó, where the royal army of Béla IV was destroyed in April 1241. The country left defenceless behind it — Pest, Esztergom, the great plain and the Carpathian slopes — is not drawn here.',
+    'Muhi marks the field on the Sajó, where Béla IV’s army was destroyed in April 1241. The march continues to Esztergom. Pest, on the same pursuit, is not drawn here.',
   levels: {
     primary: {
       cause: 'In the spring of 1241 a Mongol army under Batu Khan pushed through the mountain passes into Hungary, and King Béla IV called out the royal host to keep them away from the Danube.',
@@ -1706,19 +1742,29 @@ export const mohi1241: EraEvent = {
 
 export const mohi1241Place: EraLine = {
   id: 'mohi_1241_place',
-  name: 'Muhi',
+  name: 'Mongol march from Muhi to Esztergom',
   from: '1241-04-11',
   to: '1241-04-11',
   domain: 'land',
   mover: 'Mongol Empire',
   summary:
-    'On 11 April 1241 the Mongol army of Batu Khan destroyed the royal army of Hungary at the crossings of the Sajó near Muhi.',
-  waypoints: [{ name: 'Muhi', lat: 47.9795924, lng: 20.9288979 }],
-  sources: mohi1241.sources,
+    'After the royal army was destroyed at Muhi, the Mongols went on to Esztergom.',
+  waypoints: [
+    { name: 'Muhi', lat: 47.9795924, lng: 20.9288979 },
+    { name: 'Esztergom', lat: 47.7856939, lng: 18.7403377 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mohi', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261011191018/https://www.worldhistory.org/article/1453/the-mongol-invasion-of-europe/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
 };
 
 export const mohi1241Links: EraLink[] = [
   { lineId: 'mohi_1241_place', eventId: 'mohi_1241', at: 0 },
+  { lineId: 'mohi_1241_place', eventId: 'mohi_1241', at: 1 },
 ];
 
 export const legnica1241: EraEvent = {
