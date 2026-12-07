@@ -13,11 +13,14 @@ import {
   baybars,
   benevento1266,
   charlesOfAnjou,
+  conradIii,
   conradin,
   clermont1095,
   constantinople1204,
+  damascus1148,
   damietta1221,
   davidIScotland,
+  edessa1144,
   enricoDandolo,
   evesham1265,
   frederickBarbarossa,
@@ -31,10 +34,12 @@ import {
   hulagu,
   jerusalem1099,
   jerusalem1229,
+  jerusalem1244,
   kitbuqa,
   kublaiKhan,
   lasNavas1212,
   lincoln1217,
+  louisVii,
   legnano1176,
   lewes1264,
   manfredOfSicily,
@@ -63,6 +68,7 @@ import {
   yamen1279,
   sagrajas1086,
   yusufIbnTashfin,
+  zengi,
   kiev1240,
   batuKhan,
   baghdad1258,
@@ -662,6 +668,54 @@ const askalon1099Point = battlePoint(
   askalon1099.sources,
 );
 
+const edessa1144Point = battlePoint(
+  'edessa_1144_place',
+  'Edessa',
+  'edessa_1144',
+  '1144-12-24',
+  'Zengids',
+  'On 24 December 1144 Zengi’s army took Edessa after the wall failed.',
+  37.1596239,
+  38.7919290,
+  'land',
+  edessa1144.sources,
+);
+
+const jerusalemDamascus1148: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'jerusalem_damascus_1148',
+    name: 'Crusader march from Jerusalem to Damascus',
+    from: '1148-07',
+    to: '1148-07',
+    domain: 'land',
+    mover: 'Crusaders',
+    summary:
+      'In July 1148 Louis VII and Conrad III left Jerusalem and attacked Damascus, and the siege failed.',
+    waypoints: [
+      { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
+      { name: 'Damascus', lat: 33.5130695, lng: 36.3095814 },
+    ],
+    sources: damascus1148.sources,
+  },
+  links: [
+    { lineId: 'jerusalem_damascus_1148', eventId: 'damascus_1148', at: 0 },
+    { lineId: 'jerusalem_damascus_1148', eventId: 'damascus_1148', at: 1 },
+  ],
+};
+
+const jerusalem1244Point = battlePoint(
+  'jerusalem_1244_place',
+  'Jerusalem',
+  'jerusalem_1244',
+  '1244',
+  'Khwarezmians',
+  'In 1244 Khwarezmian allies of an Ayyubid ruler took Jerusalem from the Crusaders.',
+  31.7788472,
+  35.2257856,
+  'land',
+  jerusalem1244.sources,
+);
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -943,6 +997,33 @@ export const HIGH_MEDIEVAL = {
       lines: [baghdad1258Point.line],
       figures: [],
       links: baghdad1258Point.links,
+    },
+    {
+      id: 'edessa-1144',
+      title: 'Fall of Edessa',
+      monthLabel: 'December 1144',
+      events: [edessa1144],
+      lines: [edessa1144Point.line],
+      figures: [zengi],
+      links: edessa1144Point.links,
+    },
+    {
+      id: 'damascus-1148',
+      title: 'Siege of Damascus',
+      monthLabel: 'July 1148',
+      events: [damascus1148],
+      lines: [jerusalemDamascus1148.line],
+      figures: [louisVii, conradIii],
+      links: jerusalemDamascus1148.links,
+    },
+    {
+      id: 'jerusalem-1244',
+      title: 'Loss of Jerusalem',
+      monthLabel: '1244',
+      events: [jerusalem1244],
+      lines: [jerusalem1244Point.line],
+      figures: [],
+      links: jerusalem1244Point.links,
     },
   ] as EraEpisode[],
 };

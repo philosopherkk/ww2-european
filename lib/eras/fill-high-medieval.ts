@@ -2111,3 +2111,162 @@ export const baghdad1258: EraEvent = {
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
 };
+
+export const edessa1144: EraEvent = {
+  id: "edessa_1144",
+  date: "1144-12-24",
+  precision: "day",
+  title: "Fall of Edessa",
+  kind: "siege",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Zengids", "Edessa"],
+  figures: ["zengi"],
+  note: "The siege page dates the wall’s collapse to 24 December and the citadel’s surrender to 26 December, and it spells the attacker Zengi. It also calls the city present-day Sanliurfa. The crusade survey says the city fell on December 24, 1144, after a month. The year list says that on Christmas Eve a Seljuq leader, Zangi, broke the walls, and it gives a toll of thousands. The same year list calls Edessa modern Urfa. The 26 December handover, the spelling Zangi, and that toll are not in every page. The day used here is 24 December 1144.",
+  mapNote: "Edessa, the city Zengi took on 24 December 1144, is the place now called Şanlıurfa, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "Zengi brought his army against Edessa, the Crusader city in the north.",
+      what: "On 24 December 1144 the wall failed and his troops entered. Edessa fell that day.",
+      consequence: "Crusader rule in Edessa ended. Zengi held the city after the breach.",
+    },
+    secondary: {
+      cause: "Edessa was the northern Crusader city, and in 1144 Zengi moved against it. He is the leader these pages set over the attack. A count who had marched away with the soldiers, and the neighbour that count had gone to help, are printed in the longer pages and missing from the year list, so they are not the cause. The step the pages share is Zengi’s attack on Edessa.",
+      what: "The city fell on 24 December 1144, when the wall gave way and Zengi’s troops came in. One page spells him Zangi and speaks of Christmas Eve, and it counts the dead in thousands. Another dates a handover of the citadel two days later. Those extras stay out. No strength of either side is copied. The course that stands is the fall of Edessa on that December day.",
+      consequence: "The northern Crusader city was lost, and Zengi kept it. A summons to another crusade, and a figure for people sent into slavery, belong to single pages and are not used. Later wars around the county are a sequel. What remains is Crusader rule ended at Edessa, with the city in Zengi’s hands.",
+    },
+    university: {
+      cause: "Zengi is the commander these records name when Edessa was attacked in 1144. The city was a Crusader possession in the north, the earliest of those states and the one most open to a blow from the Muslim powers inland. How the count came to leave, and which neighbour he had gone to join, are told at length in the siege pages and omitted from the year list, so neither the count nor that neighbour is the cause. The year list calls the attacker a Seljuq leader and spells him Zangi. The siege pages spell Zengi and follow him to the walls. Spelling and the empty streets are not required to state why the attack came. What the siege pages and the year list support together is his decision to throw an army against Edessa in 1144.",
+      what: "The breach and the fall belong to 24 December 1144. Zengi’s men entered Edessa when the wall failed, and Crusader possession of the city ended. A siege page builds the mining, a named opening in the wall, and a rush through the gap, then a citadel handed over on 26 December. A crusade survey compresses the same month to a fall on that December day. The year list puts the breach on Christmas Eve and adds a toll of thousands killed or enslaved. That opening, the later handover, the spelling Zangi, and the toll are each missing from at least one page, so none of them is asserted. No tally of the army is copied. The action the pages will bear together is Zengi’s capture of Edessa on 24 December 1144.",
+      consequence: "Edessa’s fall took the northern Crusader city out of Latin hands and left it with Zengi. The year list treats the breach as a catastrophe that stirred a French cleric to preach another crusade, and it dwells on slaughter and slavery. The siege pages turn instead to what remained of the county west of the Euphrates and to Zengi’s death two years later. The preacher, the enslaved thousands, the river frontier, and that later death are not common, so they stay aside. A wider holy war is another story. The result that remains is narrower: on 24 December 1144 Edessa had fallen to Zengi, and Crusader command of the city had ended.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Edessa_(1144)", publisher: "Wikipedia" },
+    { url: "https://www.newworldencyclopedia.org/entry/Second_Crusade", publisher: "New World Encyclopedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const zengi: EraFigure = {
+  id: "zengi",
+  name: "Zengi",
+  role: "ruler",
+  country: "Zengids",
+  allegiance: "Zengids",
+  note: "The siege pages spell him Zengi and date the fall of Edessa to 24 December 1144. The year list spells him Zangi, calls him a Seljuq leader, and puts the breach on Christmas Eve. The spelling and the Seljuq title are not in both.",
+  bio: {
+    primary: "Zengi took the Crusader city of Edessa on 24 December 1144, when the wall failed and his army entered.",
+    secondary: "He was the commander who attacked Edessa in 1144 and took it on 24 December, after the wall gave way. One page spells him Zangi and calls him a Seljuq leader. The siege pages spell Zengi. A count of the dead, and a citadel handed over two days later, are not in both. The life they share is the commander who captured Edessa on that December day.",
+    university: "Zengi is the name the siege pages use for the commander who captured Edessa on 24 December 1144. The year list spells him Zangi, calls him a Seljuq leader, and sets the breach on Christmas Eve, with thousands killed or enslaved. A crusade survey keeps the December day and the month-long siege, and it praises him in the Muslim world before recording his death in 1146. The spelling, the Seljuq title, the toll, and that later death are not common. What the pages affirm is his command of the army that broke into Edessa on 24 December 1144 and left the city in his hands.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Edessa_(1144)", publisher: "Wikipedia" },
+    { url: "https://www.newworldencyclopedia.org/entry/Second_Crusade", publisher: "New World Encyclopedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const damascus1148: EraEvent = {
+  id: "damascus_1148",
+  date: "1148-07",
+  precision: "month",
+  title: "Siege of Damascus",
+  kind: "siege",
+  fronts: ["anatolia_and_levant"],
+  countries: ["France", "Germany"],
+  figures: ["louis_vii", "conrad_iii"],
+  note: "The crusade narratives place Louis VII and Conrad III at Jerusalem in 1148 and then at a failed attack on Damascus. One dates the fighting 24–28 July. The other has 23 July and a retreat on 28 July, and it names Darayya. The first approach is south in one page and west in the other, so no side of the city is stated. A year list files the crusade under 1147, calls Louis a Spanish king, and numbers the German king Conrad II. Those three wordings are not used.",
+  mapNote: "In July 1148 the crusaders left Jerusalem and failed before Damascus, so the march runs from Jerusalem to that city.",
+  levels: {
+    primary: {
+      cause: "Louis VII of France and Conrad III of Germany had brought their crusade as far as Jerusalem.",
+      what: "In July 1148 they left Jerusalem and attacked Damascus. The siege failed.",
+      consequence: "Damascus was not taken. The army retreated, and the attack on the city was over.",
+    },
+    secondary: {
+      cause: "Louis VII, king of France, and Conrad III, the German king, carried a crusade into the east and reached Jerusalem in 1148. Their hosts had already been worn down on the road. A year list dates the whole enterprise a year earlier and gives Conrad a different numeral, so neither that year nor that numeral is used. The setting the crusade pages share is the two kings at Jerusalem, ready to strike a Muslim city.",
+      what: "In July 1148 the army left Jerusalem and attacked Damascus. The siege did not take the city, and the attackers retreated. One page spreads the fighting across the last days of July and argues about which side of the walls they chose first. Another names a village on the approach and a bribe. Those details are not in both and are not used. No total of soldiers is copied. The course that stands is a failed attack on Damascus in that July, begun after Jerusalem.",
+      consequence: "The crusade did not gain Damascus. Louis and Conrad drew off, and the city stayed with its defenders. Iberian victories in the same years, and a quarrel between the French king and his wife, belong to single pages. What remains is a retreat from Damascus in July 1148, with the attack abandoned.",
+    },
+    university: {
+      cause: "Louis VII is the French king, and Conrad III the German king, whom the crusade narratives bring to Jerusalem in 1148. They had crossed Europe and Anatolia at the head of separate hosts, and those hosts arrived thinned by defeat. A short year list files the same expedition under 1147, calls Louis a Spanish king, and numbers Conrad as the second of that name. Those three slips are not the cause. The council that chose the target, whether held at Jerusalem or at Acre, is likewise told differently and is not asserted. What the narratives support is the arrival of those two kings at Jerusalem, and their choice to spend the army that remained on an attack against Damascus.",
+      what: "July 1148 is when the attack was made. The army went from Jerusalem to Damascus and failed to take the city. A siege page dates the fighting from the 24th to the 28th and has the host approach from the south before shifting. A crusade survey has an arrival on the 23rd at a village outside the walls, then a move to the eastern plain, and a retreat on the 28th. Days inside the month, the village, and the side of the city first chosen are not the same in both, so the action is told by the month alone. No headcount is copied. The operation both narratives will bear is the failed assault on Damascus in July 1148, after the kings had reached Jerusalem.",
+      consequence: "Damascus stayed untaken, and the crusade in the east closed in retreat. Louis and Conrad left the siege. One narrative then sends the German king toward Ascalon and keeps the French king in Jerusalem into the next year. The other stresses mutual blame and the preacher’s humiliation in Europe. Ascalon, the extra year in Jerusalem, and that humiliation are not required here. The result that remains is the abandonment of the attack on Damascus in July 1148, the city still in Muslim hands and the crusade without that prize.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Second_Crusade", publisher: "Wikipedia" },
+    { url: "https://www.newworldencyclopedia.org/entry/Second_Crusade", publisher: "New World Encyclopedia" },
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Damascus_(1148)", publisher: "Wikipedia" },
+  ],
+};
+
+export const louisVii: EraFigure = {
+  id: "louis_vii",
+  name: "Louis VII",
+  role: "ruler",
+  country: "France",
+  allegiance: "France",
+  note: "The crusade narratives call him Louis VII, king of France, and place him at the failed attack on Damascus in July 1148. A year list calls him a Spanish king and files that failure under 1147. The kingdom and the year in that list are not used.",
+  bio: {
+    primary: "Louis VII, king of France, reached Jerusalem with the crusade and failed in the attack on Damascus in July 1148.",
+    secondary: "He was the French king who led one of the hosts on the crusade of 1148. The army reached Jerusalem and, in July, attacked Damascus. The city was not taken, and the attackers retreated. A year list calls him a Spanish king and files the failure a year earlier. Those slips are not in the crusade narratives. The life they share is the French king whose attack on Damascus failed in July 1148.",
+    university: "Louis VII is the king of France whom the crusade narratives set over the expedition that reached Jerusalem and attacked Damascus in July 1148. He had announced a journey of his own before the papal call, and he marched separately from the German king. The attack failed and the army retreated. A short year list misnames his kingdom and the year. One narrative keeps him in Jerusalem into 1149 and dwells on his marriage. The misnaming, the extra year, and the marriage are not the life asserted here. What both crusade narratives affirm is his command of the French host and the failed attack on Damascus in July 1148.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Second_Crusade", publisher: "Wikipedia" },
+    { url: "https://www.newworldencyclopedia.org/entry/Second_Crusade", publisher: "New World Encyclopedia" },
+  ],
+};
+
+export const conradIii: EraFigure = {
+  id: "conrad_iii",
+  name: "Conrad III",
+  role: "ruler",
+  country: "Germany",
+  allegiance: "Germany",
+  note: "The crusade narratives call him Conrad III of Germany and place him at Damascus in July 1148. A year list calls him Conrad II and dates the crusade 1147. The numeral and the year in that list are not used.",
+  bio: {
+    primary: "Conrad III, the German king, reached Jerusalem with the crusade and failed with it at Damascus in July 1148.",
+    secondary: "He was the German king who brought a host on the same crusade as Louis VII. They reached Jerusalem, and in July 1148 their army attacked Damascus and then retreated. A year list numbers him as Conrad II and dates the enterprise a year earlier. The crusade narratives call him Conrad III and place the attack in 1148. The life they share is the German king who failed at Damascus in that July.",
+    university: "Conrad III is the German king the crusade narratives name beside Louis VII at Jerusalem in 1148, and at the failed attack on Damascus that July. His host crossed Anatolia apart from the French army and arrived already reduced. The siege did not take the city, and he left with the retreat. A year list calls him Conrad II and files the crusade under 1147. One narrative then points him toward Ascalon. The numeral in that list, the earlier year, and Ascalon are not common. What the narratives affirm is his part in the crusade that reached Jerusalem and abandoned Damascus in July 1148.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Second_Crusade", publisher: "Wikipedia" },
+    { url: "https://www.newworldencyclopedia.org/entry/Second_Crusade", publisher: "New World Encyclopedia" },
+  ],
+};
+
+export const jerusalem1244: EraEvent = {
+  id: "jerusalem_1244",
+  date: "1244",
+  precision: "year",
+  title: "Loss of Jerusalem",
+  kind: "siege",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Ayyubids", "Khwarezmians"],
+  figures: [],
+  note: "The siege page spells the allies Khwarazmians, dates the assault 15 July 1244 and a tower’s surrender 23 August, and describes tombs in the Church of the Holy Sepulchre. The year list spells them Khwarezmians, names Salih Ayyub, and says only that Jerusalem was recaptured from the Crusaders in 1244. The days, the church, and the personal name are not in both.",
+  mapNote: "Jerusalem is the city Khwarezmian allies took from the Crusaders in 1244, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "An Ayyubid ruler allied with Khwarezmian soldiers and sent them against Jerusalem.",
+      what: "In 1244 those allies attacked the city. Jerusalem fell and was taken from the Crusaders.",
+      consequence: "The Crusader hold on Jerusalem ended. The city had been recaptured by that allied force.",
+    },
+    secondary: {
+      cause: "Jerusalem was again a Crusader city when, in 1244, an Ayyubid ruler joined with Khwarezmian soldiers and turned them against it. The longer page spells those soldiers Khwarazmians and says their own empire had already been destroyed. The year list spells Khwarezmians and names the Ayyubid ruler. The personal name and the older empire are not in both, so they are not the cause. The step the pages share is that alliance, and the decision to attack Jerusalem.",
+      what: "The city was taken in 1244. Khwarezmian allies of the Ayyubid ruler attacked Jerusalem, and it fell. One page dates a day in July for the siege and a later surrender in August, and it describes tombs broken in a church. The year list says only that the city was recaptured from the Crusaders. No total of the dead is copied. The course that stands is the loss of Jerusalem in that year to the allied attack.",
+      consequence: "Crusader possession of Jerusalem ended with the attack. The allied force held the city. A massacre of people who had marched out, and a promise of safe conduct that was broken, are told once and are not used. Later battles in the same war are a sequel. What remains is Jerusalem recaptured in 1244, no longer in Crusader hands.",
+    },
+    university: {
+      cause: "Jerusalem in 1244 was the city an Ayyubid ruler chose to retake, and he did it with Khwarezmian allies. The siege page calls those allies the remnant of a realm the Mongols had already ruined, and it recalls how a treaty of 1229 had put the city in Christian hands without a fight. The year list names the Ayyubid ruler Salih Ayyub and says he allied with the Khwarezmians. The Mongol ruin, the old treaty, and that personal name are not printed in both, so they are not the cause. Spelling of the allies’ name also differs, and the form used here is the year list’s. What both pages support is his alliance with those soldiers and their attack on Crusader Jerusalem in 1244.",
+      what: "The capture is the work of 1244. The allied soldiers attacked Jerusalem and the city fell out of Crusader hands. A siege page times the assault to 15 July and a tower’s surrender to 23 August, then dwells on a plundered quarter and royal tombs opened in the Church of the Holy Sepulchre. The year list has no day and no church. Because the days are not shared, the loss is told by the year alone. No figure for the people killed is copied. The action both pages will bear is the allied capture of Jerusalem in 1244.",
+      consequence: "Losing Jerusalem cost the Crusaders the city they had recovered in the previous generation. The allied force kept it. One page follows the fall with a broken promise and a killing of those who left, and with a few hundred who reached Jaffa. The year list stops at the recapture. The promise, the killing, Jaffa, and any later field battle are left aside. What both pages affirm is that in 1244 Jerusalem had been taken back from the Crusaders by the Ayyubid ruler’s Khwarezmian allies.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1244)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
