@@ -28,6 +28,8 @@ import {
   castillon1453Place,
   poitiers1356Links,
   poitiers1356Place,
+  poitiersBordeaux1356,
+  poitiersBordeaux1356Links,
   kosovo1389,
   kosovo1389Links,
   kosovo1389Place,
@@ -254,15 +256,17 @@ const bosworthLinks: EraLink[] = [
 
 const leicesterBosworth1485: EraLine = {
   id: 'leicester_bosworth_1485',
-  name: 'Richard III’s march from Leicester to Bosworth',
+  name: 'Richard III’s march from Nottingham to Bosworth',
   from: '1485-08-22',
   to: '1485-08-22',
   domain: 'land',
   mover: 'England',
   summary:
-    'King Richard III advanced from Leicester and on 22 August 1485 was defeated and killed by Henry Tudor at Bosworth Field.',
+    'King Richard III left Nottingham, came by Leicester and Sutton Cheney, and on 22 August 1485 was defeated and killed by Henry Tudor at Bosworth Field.',
   waypoints: [
+    { name: 'Nottingham', lat: 52.9534193, lng: -1.1496461 },
     { name: 'Leicester', lat: 52.6362000, lng: -1.1331969 },
+    { name: 'Sutton Cheney', lat: 52.6009786, lng: -1.3854023 },
     { name: 'Market Bosworth', lat: 52.6239908, lng: -1.4018137 },
   ],
   sources: bosworth.sources,
@@ -271,6 +275,8 @@ const leicesterBosworth1485: EraLine = {
 const leicesterBosworth1485Links: EraLink[] = [
   { lineId: 'leicester_bosworth_1485', eventId: 'bosworth_1485', at: 0 },
   { lineId: 'leicester_bosworth_1485', eventId: 'bosworth_1485', at: 1 },
+  { lineId: 'leicester_bosworth_1485', eventId: 'bosworth_1485', at: 2 },
+  { lineId: 'leicester_bosworth_1485', eventId: 'bosworth_1485', at: 3 },
 ];
 
 const constantinople1453Place: EraLine = {
@@ -352,9 +358,9 @@ export const LATE_MEDIEVAL = {
       title: 'Poitiers, Aljubarrota, and Castillon',
       monthLabel: 'September 1356 – July 1453',
       events: LATE_MEDIEVAL_ROUND2_EVENTS,
-      lines: [poitiers1356Place, aljubarrota1385Place, castillon1453Place],
+      lines: [poitiers1356Place, poitiersBordeaux1356, aljubarrota1385Place, castillon1453Place],
       figures: LATE_MEDIEVAL_ROUND2_FIGURES,
-      links: [...poitiers1356Links, ...aljubarrota1385Links, ...castillon1453Links],
+      links: [...poitiers1356Links, ...poitiersBordeaux1356Links, ...aljubarrota1385Links, ...castillon1453Links],
     },
     {
       id: 'halidon-formigny-towton',

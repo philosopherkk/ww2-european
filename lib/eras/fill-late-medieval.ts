@@ -1364,6 +1364,26 @@ const barnet1471Links: EraLink[] = [
   { lineId: 'barnet_1471_place', eventId: 'barnet_1471', at: 1 },
 ];
 
+const windsorTewkesbury1471: EraLine = {
+  id: 'windsor_tewkesbury_1471',
+  name: 'Edward IV’s march from Windsor to Tewkesbury',
+  from: '1471-05-04',
+  to: '1471-05-04',
+  domain: 'land',
+  mover: 'England',
+  summary: 'Edward IV’s army left Windsor and on 4 May 1471 defeated the Lancastrians at Tewkesbury.',
+  waypoints: [
+    { name: 'Windsor', lat: 51.4800285, lng: -0.6125716 },
+    { name: 'Tewkesbury', lat: 51.9937857, lng: -2.1549574 },
+  ],
+  sources: tewkesbury1471.sources,
+};
+
+const windsorTewkesbury1471Links: EraLink[] = [
+  { lineId: 'windsor_tewkesbury_1471', eventId: 'tewkesbury_1471', at: 0 },
+  { lineId: 'windsor_tewkesbury_1471', eventId: 'tewkesbury_1471', at: 1 },
+];
+
 export const LATE_MEDIEVAL_OPENING_BATTLE_LINES: EraLine[] = [
   bannockburnPlace,
   saintVaastCrecy1346,
@@ -1392,6 +1412,7 @@ export const LATE_MEDIEVAL_ROUND4_LINES: EraLine[] = [
   nevillesCrossPlace,
   richmondNevillesCross1346,
   tewkesbury1471Place,
+  windsorTewkesbury1471,
   barnet1471Place,
 ];
 
@@ -1399,6 +1420,7 @@ export const LATE_MEDIEVAL_ROUND4_LINKS: EraLink[] = [
   ...round4Links,
   ...richmondNevillesCross1346Links,
   ...tewkesbury1471Links,
+  ...windsorTewkesbury1471Links,
   ...barnet1471Links,
 ];
 
@@ -1468,6 +1490,29 @@ export const poitiers1356Place: EraLine = {
 
 export const poitiers1356Links: EraLink[] = [
   { lineId: 'poitiers_1356_place', eventId: 'poitiers_1356', at: 0 },
+];
+
+export const poitiersBordeaux1356: EraLine = {
+  id: 'poitiers_bordeaux_1356',
+  name: 'March from Poitiers to Bordeaux',
+  from: '1356-09-19',
+  to: '1356-09-19',
+  domain: 'land',
+  mover: 'England',
+  summary: 'After the battle on 19 September 1356 the Black Prince’s army marched on from Poitiers to Bordeaux.',
+  waypoints: [
+    { name: 'Poitiers', lat: 46.5802596, lng: 0.340196 },
+    { name: 'Bordeaux', lat: 44.841225, lng: -0.5800364 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Poitiers', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-poitiers/', publisher: 'British Battles' },
+  ],
+};
+
+export const poitiersBordeaux1356Links: EraLink[] = [
+  { lineId: 'poitiers_bordeaux_1356', eventId: 'poitiers_1356', at: 0 },
+  { lineId: 'poitiers_bordeaux_1356', eventId: 'poitiers_1356', at: 1 },
 ];
 
 export const aljubarrota1385Place: EraLine = {
