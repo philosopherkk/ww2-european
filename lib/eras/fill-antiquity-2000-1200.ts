@@ -1386,6 +1386,184 @@ export const senusretIii: EraFigure = {
   sources: senusretSemna.sources,
 };
 
+export const ashurUballitBabylon: EraEvent = {
+  id: 'ashur_uballit_babylon',
+  date: '-1365',
+  precision: 'year',
+  title: 'Ashur-uballit I marches into Babylonia',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Assyria', 'Babylon'],
+  figures: ['ashur_uballit_i'],
+  note: 'The reign is not one pair of years. World History Encyclopedia and Encyclopaedia Britannica print about 1365 to 1330 BC. Wikipedia prints about 1364 to 1328 BC and calls him the first king of the Middle Assyrian period, the label the Britannica life also uses when it says he initiated that period. The march is told two ways. Wikipedia says that after Burna-Buriash II died, a revolt killed his grandson Kara-hardash, that he invaded Babylon, and that he set Kurigalzu II on the throne. It also names a fight at Sugagu, south of Assur, before a further invasion. The other narrative says he had married his daughter to the Kassite ruler, that the Kassite faction murdered the king and raised a pretender, and that he marched into Babylonia to avenge his son-in-law. Britannica does not describe that march. It says he was later allied with the Kassite successors, influenced them by intermarriage, and dominated Babylonia. The ravaging of Nineveh, and the sending of Ishtar’s image to Egypt, are in that life alone. Sugagu is not in the other accounts, so no second point is drawn.',
+  mapNote: 'Babylon, in Babil Governorate in Iraq, is the city named for the murder and for the march into Babylonia. No second town is given in both accounts, so only Babylon is marked.',
+  levels: {
+    primary: {
+      cause: 'Ashur-uballit I ruled Assyria from about 1365 to 1330 BC, and marriage tied his house to the Kassite kings of Babylon.',
+      what: 'A king in Babylon was murdered, a pretender took the throne, and Ashur-uballit marched into Babylonia.',
+      consequence: 'That march carried Assyria into the Kassite succession, with Babylon the city the crisis turned upon.',
+    },
+    secondary: {
+      cause: 'Assyria in the fourteenth century was rising out of a long subordination to Mitanni. Ashur-uballit I is the king set over that change, and his reign is printed as about 1365 to 1330 BC. He was also tied to the south. Marriage connected him with the Kassite line that ruled Babylon, which meant a violent change of king there could not stay a purely local quarrel.',
+      what: 'The break came in Babylon. A king was murdered there and a pretender was placed on the throne. Ashur-uballit then marched into Babylonia. A second telling calls that movement an invasion of the city. Between them the action is the same: after the killing and the new claimant, the Assyrian king took his army south into Babylonia.',
+      consequence: 'Babylon’s succession was no longer settled only among the Kassites. An Assyrian king had marched in because the throne had been seized after a murder, and the city remained the place by which that intervention was remembered. He did not erase the Kassite kingdom. What changed was that Assyria could reach into Babylon and treat its crown as a matter for war.',
+    },
+    university: {
+      cause: 'Ashur-uballit I is remembered as the king who opened the Middle Assyrian period, and the reign printed for him runs about 1365 to 1330 BC. That label marks Assyria’s emergence from under Mitanni into a kingdom able to deal with the other great powers as a principal, not a dependant. The same life is tied to Babylon by marriage with the Kassite dynasty. A bond of that kind turned a change of ruler in the southern capital into a question Assyria would answer with an army.',
+      what: 'The occasion was a murder in Babylon, after which a pretender occupied the throne. Ashur-uballit marched into Babylonia. One narrative stretches the crisis across an invasion of the city and a later return. The other compresses it into one prompt march against the pretender. Nothing in the overlap requires those extra stages. The common deed is the march into Babylonia once the king had been killed and replaced.',
+      consequence: 'The lasting change was that Assyria could impose itself on a Kassite crisis in Babylon. The southern kingdom continued, but its crown had been the object of an Assyrian march, and that precedent belonged to the new Middle Assyrian kingdom rather than to the years of Mitanni oversight. Later arguments about how completely he mastered Babylonia go beyond the march itself. The outcome held in common is the intervention after the murder.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Ashur-uballit_I',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/article/106/history-of-assyria/',
+      publisher: 'World History Encyclopedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Ashur-uballit-I',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+export const ashurUballitI: EraFigure = {
+  id: 'ashur_uballit_i',
+  name: 'Ashur-uballit I',
+  role: 'King of Assyria',
+  country: 'Assyria',
+  allegiance: 'Assyria',
+  note: 'Wikipedia dates the reign about 1364 to 1328 BC. The other two accounts print about 1365 to 1330 BC, which is the span used here. Wikipedia alone names the grandson Kara-hardash, the fight at Sugagu, and Kurigalzu II. One account says he marched to avenge a son-in-law. Britannica, instead of the march, says he dominated Babylonia by intermarriage and a later alliance. Those extras stay here.',
+  bio: {
+    primary: 'Ashur-uballit I was king of Assyria from about 1365 to 1330 BC. Marriage linked him to the Kassite rulers of Babylon, and he marched into Babylonia after a king there was murdered and a pretender enthroned.',
+    secondary: 'Ashur-uballit I ruled Assyria in the years given as about 1365 to 1330 BC, the reign in which that kingdom is said to have entered its Middle Assyrian age. He was connected by marriage to the Kassite dynasty at Babylon. When a king in the city was killed and a pretender took the throne, he marched into Babylonia. The life they share is that king, that marriage, and that march.',
+    university: 'Historians place Ashur-uballit I at the opening of Assyria’s stronger age, the Middle Assyrian kingdom, on a throne dated about 1365 to 1330 BC. What can be said without preferring one chronicle is deliberately narrow. A marriage alliance fastened him to the Kassite court at Babylon. When that court killed its king and seated a rival, he answered by leading an army into Babylonia. Those three points, the dated reign, the alliance, and the southern campaign, are the whole of this life.',
+  },
+  sources: ashurUballitBabylon.sources,
+};
+
+const ashurUballitBabylonPlace: EraLine = {
+  id: 'ashur_uballit_babylon_place',
+  name: 'Babylon',
+  from: '-1365',
+  to: '-1365',
+  domain: 'land',
+  mover: 'Assyria',
+  summary: 'Ashur-uballit I marched into Babylonia after a king in Babylon was murdered and a pretender took the throne.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: ashurUballitBabylon.sources,
+};
+
+export const uluburun1320: EraEvent = {
+  id: 'uluburun_1320',
+  date: '-1320',
+  precision: 'year',
+  title: 'A trading ship sinks off Kaş',
+  kind: 'diplomacy',
+  fronts: ['mediterranean', 'anatolia_and_levant'],
+  countries: ['Anatolia'],
+  figures: [],
+  note: 'The year is not one numeral in every account. Wikipedia reports a study that rounds the sinking to 1320 plus or minus 15 years, and it also discusses a tree-ring reading near 1305 BC and a later suggestion near 1327 BC. The Institute of Nautical Archaeology prints about 1320 plus or minus 15 BC. World History Encyclopedia prints 1330 to 1300 BCE. About 1320 BC is used because that figure is the one two of the accounts print. Wikipedia places the wreck in the Mediterranean south of Kaş. The encyclopedia spells the town Kas and says the ship, perhaps from Phoenicia or Canaan, may have left a port in southern Lycia on the way to the Greek mainland. The institute says the wreck lay off the Mediterranean coast near Kaş and was found in 1982 by a sponge diver. Excavation from 1984 to 1994 is in the Wikipedia account and in the institute’s. The encyclopedia says the dig began in 1984, and that the largest cargo was copper ingots, 348 of them, about 10 tons, from Cyprus. Those weights are not repeated on the other pages. No ancient captain is named.',
+  mapNote: 'Kaş, on the Turkish coast, is the town named for the wreck, which lay in the Mediterranean just off that shore. One account spells the town Kas. The mark is the town.',
+  levels: {
+    primary: {
+      cause: 'Bronze Age merchants sent ships across the Mediterranean with cargoes of copper, and one of those ships never reached a harbour.',
+      what: 'About 1320 BC a trading ship sank in the sea off Kaş, a town on the coast of Turkey.',
+      consequence: 'The copper ingots in the hull show a cargo moving between the eastern lands and the Greek world.',
+    },
+    secondary: {
+      cause: 'By the fourteenth century the eastern Mediterranean carried merchant ships as well as armies. Copper for bronze moved along that sea toward the Greek mainland, and the coast of Turkey lay on the way. Kaş, spelled Kas in one account, is the town named where one of those ships was lost. The sinking is a trading voyage that ended in the water, not a battle between fleets.',
+      what: 'About 1320 BC the ship sank off Kaş, in the Mediterranean along the Turkish coast. The accounts call it a trading vessel of the Bronze Age, heavy with goods, and they send it toward the Greek mainland rather than home to a harbour in the east. Where it had loaded is told more fully on one page than on the other. The town, the sea, and the year of the loss are what the accounts fix together.',
+      consequence: 'What the sea kept was a cargo, and copper ingots were the largest part of it. They are the kind of raw metal eastern workshops shipped toward bronze-working lands in the Aegean. The ancient fact is the voyage: a single hull off Kaş was carrying the metal of the age between the eastern ports and Greece.',
+    },
+    university: {
+      cause: 'The Late Bronze Age economy depended on moving copper by sea, because bronze could not be made from what every coast already had. A wreck froze one such voyage in place. Off Kaş, on the Turkish shore of the Mediterranean, a merchant ship of that century went down with the cargo still aboard. No king’s name is attached to the hull. The event is the ship and the shore.',
+      what: 'About 1320 BC is the year attached to the sinking where the studies print a single figure, and it falls in the late fourteenth century in which the accounts place the wreck. The position is the Mediterranean water off Kaş, Turkey. One narrative has the ship perhaps calling at a port in ancient Lycia before heading for the Greek mainland. The other has it sailing west toward a Mycenaean city. Greece is the direction they share. A home port is not named alike, so the voyage is left without one.',
+      consequence: 'The yield is the cargo rather than a list of the dead. Copper ingots formed the bulk of what the ship carried, the raw material of bronze, and they tie an unnamed crew off the Turkish coast to the metal trade of the eastern Mediterranean. For the fourteenth century itself the fact is plain: a laden trader sank off Kaş and took a cargo of copper down with it.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Uluburun_shipwreck',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Uluburun_Shipwreck/',
+      publisher: 'World History Encyclopedia',
+    },
+    {
+      url: 'https://nauticalarch.org/projects/uluburun-late-bronze-age-shipwreck-excavation/',
+      publisher: 'Institute of Nautical Archaeology',
+    },
+  ],
+};
+
+const uluburun1320Place: EraLine = {
+  id: 'uluburun_1320_place',
+  name: 'Kaş',
+  from: '-1320',
+  to: '-1320',
+  domain: 'sea',
+  mover: 'traders',
+  summary: 'About 1320 BC a trading ship sank off Kaş on the Turkish coast, carrying a cargo of copper.',
+  waypoints: [{ name: 'Kaş', lat: 36.1993752, lng: 29.6413365 }],
+  sources: uluburun1320.sources,
+};
+
+export const durKurigalzu: EraEvent = {
+  id: 'dur_kurigalzu',
+  date: '-1375',
+  precision: 'year',
+  title: 'Kurigalzu founds Dur-Kurigalzu',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Babylon'],
+  figures: [],
+  note: 'The founder is not one king. Wikipedia says Kurigalzu I, a Kassite king of Babylon who died about 1375 BC, founded the city, and that it was abandoned about 1155 BC after the Kassite dynasty fell. It places the mound in Baghdad Governorate, about 30 kilometres west of central Baghdad, near the Tigris and the Diyala. Britannica says the city was founded either by Kurigalzu I, about 1400 to about 1375 BC, or by Kurigalzu II, about 1332 to 1308 BC, and it calls the place a fortified royal residence near Babylon. Both give the modern name Aqar Quf. The year 1375 BC is the numeral both attach to Kurigalzu I, not a foundation day they print in common, and neither king is chosen over the other. Excavation years differ, 1942 to 1945 on one page and 1943 to 1945 on the other.',
+  mapNote: 'Aqar Quf, in Iraq, is the modern name both accounts give for Dur-Kurigalzu, the city a Kassite king named Kurigalzu founded in southern Mesopotamia. The mark sits on that site.',
+  levels: {
+    primary: {
+      cause: 'Kassite kings ruled in southern Mesopotamia, and a king of that line named Kurigalzu founded a city of his own.',
+      what: 'He called it Dur-Kurigalzu. The same place is Aqar Quf, in the south of Mesopotamia, in what is now Iraq.',
+      consequence: 'The new city held a ziggurat and a palace, a Kassite foundation raised by a king whose dynasty ruled Babylon.',
+    },
+    secondary: {
+      cause: 'Kassite kings were the rulers of Babylon in this age, and one of them bore the name Kurigalzu. In southern Mesopotamia, in the land that is now Iraq, he founded a city. The foundation gave the dynasty a place that carried his name, distinct in the record from Babylon itself even though its builder was a king of that realm.',
+      what: 'The foundation was called Dur-Kurigalzu, and it is also Aqar Quf, in southern Mesopotamia in Iraq. Builders gave it a ziggurat and a palace, so the place reads as a royal centre and not as a wayside fort. One account credits Kurigalzu I. The other allows that king or Kurigalzu II. The shared founder is a Kassite king named Kurigalzu.',
+      consequence: 'Southern Mesopotamia thereby gained a Kassite city that still carries Kurigalzu’s name at Aqar Quf. Babylon remained the great capital, while this foundation showed the dynasty planting a new seat in the same land. The ziggurat and the palace are what the ruins are known for. The choice between two kings of the same name does not remove the city.',
+    },
+    university: {
+      cause: 'Kassite rule in Babylonia is often told as a long occupation of an older capital. Dur-Kurigalzu shows another gesture. A king of that dynasty, Kurigalzu, founded a city in southern Mesopotamia and put his name on it. The foundation belongs to the centuries when Kassite kings held the south, and it is remembered in Iraq under the name Aqar Quf. A new royal centre is itself a political act.',
+      what: 'The toponym is double. Dur-Kurigalzu is the ancient name, and Aqar Quf is the name the site carries now. Both place it in southern Mesopotamia, now Iraq. Inside it stood a ziggurat and a palace, the monumental pair associated with the foundation. Attribution of the founder splits. One narrative specifies Kurigalzu I. The other leaves the work to Kurigalzu I or to Kurigalzu II. The pages support a founder named Kurigalzu.',
+      consequence: 'The result is a Kassite landmark that outlasts the argument about its founder. Aqar Quf still names Dur-Kurigalzu, and the ziggurat and palace identify it as a built seat of that dynasty rather than as a battlefield. Babylon was not replaced. The south acquired another royal city, founded by Kurigalzu, and that city is the event. What remains is a named foundation, a tower, and a palace, which is as much as the accounts fix between them.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Dur-Kurigalzu',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Dur-Kurigalzu',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+const durKurigalzuPlace: EraLine = {
+  id: 'dur_kurigalzu_place',
+  name: 'Aqar Quf',
+  from: '-1375',
+  to: '-1375',
+  domain: 'land',
+  mover: 'Kassites',
+  summary: 'A Kassite king named Kurigalzu founded Dur-Kurigalzu, the city also called Aqar Quf, in southern Mesopotamia.',
+  waypoints: [{ name: 'Aqar Quf', lat: 33.3612801, lng: 44.1902275 }],
+  sources: durKurigalzu.sources,
+};
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -1410,6 +1588,9 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   rimSinIsin,
   setiKadesh,
   senusretSemna,
+  ashurUballitBabylon,
+  uluburun1320,
+  durKurigalzu,
 ];
 
 export const anitta: EraFigure = {
@@ -1448,6 +1629,7 @@ export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
   kashtiliashIv,
   setiI,
   senusretIii,
+  ashurUballitI,
 ];
 
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
@@ -1471,6 +1653,9 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   tukultiBabylonPlace,
   rimSinIsinPlace,
   setiKadeshPlace,
+  ashurUballitBabylonPlace,
+  uluburun1320Place,
+  durKurigalzuPlace,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -1496,4 +1681,7 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'tukulti_babylon_place', eventId: 'tukulti_babylon_1225', at: 0 },
   { lineId: 'rim_sin_isin_place', eventId: 'rim_sin_isin', at: 0 },
   { lineId: 'seti_kadesh_place', eventId: 'seti_kadesh', at: 0 },
+  { lineId: 'ashur_uballit_babylon_place', eventId: 'ashur_uballit_babylon', at: 0 },
+  { lineId: 'uluburun_1320_place', eventId: 'uluburun_1320', at: 0 },
+  { lineId: 'dur_kurigalzu_place', eventId: 'dur_kurigalzu', at: 0 },
 ];
