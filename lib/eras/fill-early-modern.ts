@@ -3031,3 +3031,202 @@ export const lutzen1632Place: EraLine = {
 export const lutzen1632Links: EraLink[] = [
   { lineId: 'lutzen_1632_place', eventId: 'lutzen_1632', at: 0 },
 ];
+
+export const marstonMoor1644: EraEvent = {
+  id: 'marston_moor_1644',
+  date: '1644-07-02',
+  precision: 'day',
+  title: 'Battle of Marston Moor',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England', 'Scotland'],
+  figures: ['prince_rupert', 'thomas_fairfax'],
+  note: 'One account calls Newcastle a marquess. The other calls him an earl. One calls the field Little Marston and places it between Long Marston and Tockwith. The other names Long Marston and Marston Moor, and does not print Tockwith. Both give 2 July 1644, Skipton on 26 June, and Knaresborough on 30 June. Army totals are not printed the same way twice, so none is stated.',
+  mapNote: 'The march runs from Skipton to Knaresborough and on to Long Marston, where both accounts place the moor on which the royalist army was beaten on 2 July 1644.',
+  levels: {
+    primary: {
+      cause: 'During the English Civil War, Prince Rupert brought a royalist army north to relieve the garrison holding York for the king.',
+      what: 'On 2 July 1644 that army was beaten on the moor beside the village of Long Marston.',
+      consequence: 'Rupert’s royalist army was defeated, and the relief he had marched to give York was not won.',
+    },
+    secondary: {
+      cause: 'York was shut in, held for the king by Newcastle, while parliamentary troops and a Scottish army lay before the city. Prince Rupert marched to raise that siege. Both accounts place him at Skipton on 26 June 1644, after a crossing of the Pennines, and at Knaresborough on 30 June. One has him arrive at Skipton Castle and pause. The other has him halt there to repair arms. The cause they share is that June march toward the besieged city.',
+      what: 'On 2 July 1644 the royalist army fought on the moor by Long Marston and lost. One account says Rupert broke camp outside York that morning and marched for Little Marston, while the other army had started toward Tadcaster and then turned back. The other account says his men advanced onto Marston Moor after a crossing near Poppleton, and that infantry already on the road to Tadcaster were called back. Sir Thomas Fairfax is named with the parliamentary horse in each.',
+      consequence: 'The royalists lost the field. One account calls the day a heavy defeat for the king’s cause. The other says Rupert had been decisively beaten for the first time in the war, and that he got away from York before he could be caught. A later surrender of the city is printed in that longer account alone. The result kept here is the defeat on the moor.',
+    },
+    university: {
+      cause: 'This collision sits in the civil war in England, in a summer when a royalist city was closed up by enemies drawn from two kingdoms. Newcastle’s garrison held York. A parliamentary force and a Scottish one camped against it. The commander coming to break the ring was Prince Rupert. Both narratives date his approach at two towns before the fighting: Skipton on 26 June 1644, once the Pennines were behind him, and Knaresborough on 30 June. One narrative ends the mountain crossing at Skipton Castle and gives him a pause. The other spreads a halt there so that weapons could be mended, then sets the next stop at Knaresborough. Those particulars are not merged. What both narratives establish is the purpose of the march and the two towns that marked the last days of June.',
+      what: 'The day both narratives print is 2 July 1644. One opens it from a royalist camp outside the city and a move toward a place it calls Little Marston, the opposing columns having set off for Tadcaster and reversed when the royalists were seen. The other has allied foot already on the way to Tadcaster when word arrived that Rupert had crossed by Poppleton and was coming onto the moor, so those foot were recalled. Fairfax stands on the parliamentary side in each telling. The ground is Long Marston in both. A neighbouring village is added in a single telling and left out. The action common to both is the battle of that day and the beating of the royalist host.',
+      consequence: 'Loss of the field is the sequel both narratives give the royalist soldiers. One calls the result a heavy defeat for the king’s cause and stops at the moor. The other follows Rupert away, treats the blow as his first decisive loss of the war, and carries York on to a capitulation later in July. That later surrender, and the claim of a first defeat, are each confined to one narrative. They are not the result stated here. What the two narratives support together is that the royalist army was beaten on 2 July 1644 by Long Marston, and that the siege was not raised on the field.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Marston_Moor', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/battle-of-marston-moor/', publisher: 'British Battles' },
+  ],
+};
+
+export const skiptonMarston1644: EraLine = {
+  id: 'skipton_marston_1644',
+  name: 'Skipton, Knaresborough, and Long Marston',
+  from: '1644-06-26',
+  to: '1644-07-02',
+  domain: 'land',
+  mover: 'Royalists',
+  summary:
+    'In June 1644 Prince Rupert came by Skipton and Knaresborough, and on 2 July his army was beaten on the moor by Long Marston.',
+  waypoints: [
+    { name: 'Skipton', lat: 53.9618497, lng: -2.0160287 },
+    { name: 'Knaresborough', lat: 54.0079228, lng: -1.4668254 },
+    { name: 'Long Marston', lat: 53.9544241, lng: -1.2365961 },
+  ],
+  sources: marstonMoor1644.sources,
+};
+
+export const skiptonMarston1644Links: EraLink[] = [
+  { lineId: 'skipton_marston_1644', eventId: 'marston_moor_1644', at: 0 },
+  { lineId: 'skipton_marston_1644', eventId: 'marston_moor_1644', at: 1 },
+  { lineId: 'skipton_marston_1644', eventId: 'marston_moor_1644', at: 2 },
+];
+
+export const fontenoy1745: EraEvent = {
+  id: 'fontenoy_1745',
+  date: '1745-05-11',
+  precision: 'day',
+  title: 'Battle of Fontenoy',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Britain', 'Austria'],
+  figures: ['duke_of_cumberland', 'maurice_de_saxe'],
+  note: 'One account dates the battle 11 May 1745 only. The other prints 30 April 1745 old style beside 11 May new style. One calls Cumberland captain-general. The other calls him the son of George II. One sizes each army at 50,000. The other does not, so no strength is given. Mons is a feint in one account and the highway of the advance in the other.',
+  mapNote: 'The march runs from Tournai, the city under French siege, to Fontenoy, where the armies fought on 11 May 1745.',
+  levels: {
+    primary: {
+      cause: 'In 1745 Marshal Maurice de Saxe led a French army to besiege the city of Tournai.',
+      what: 'On 11 May the Duke of Cumberland’s allied army met that force at Fontenoy and was beaten.',
+      consequence: 'The allied army left the field, and Saxe’s army afterwards took Tournai.',
+    },
+    secondary: {
+      cause: 'Marshal Maurice de Saxe opened the campaign by laying siege to Tournai. The Duke of Cumberland commanded the allied army sent to relieve the city. One account calls him captain-general. The other calls him the son of George II and gives him the command on that rank. Both call the allied host the Pragmatic Army and name British, Dutch, Austrian, and Hanoverian troops in it. The cause they share is Saxe’s siege of Tournai and Cumberland’s march to break it.',
+      what: 'On 11 May 1745 the armies fought at Fontenoy, opposite Tournai. One account says Saxe left part of his men on the siege and posted the rest among Antoing, Vezon, and Fontenoy. The other says the French held Vezon and Fontenoy, and that Cumberland had come up a highway from Mons, which the first account treats as a feint rather than the road of the battle. The civil day is 11 May in both. One of them also prints 30 April and marks that numeral old style.',
+      consequence: 'Cumberland’s army drew off. One account says the allies retreated toward Brussels and abandoned Tournai, which fell shortly afterwards. The other says they left the field to the French, that there was no pursuit, and that Saxe captured Tournai later in the same year. Brussels, and a claim that the city fell at once, are not in both. The result they share is an allied retreat, a field held by the French, and Tournai taken by Saxe after the battle.',
+    },
+    university: {
+      cause: 'The campaign of 1745, in the war over the Austrian succession, opened for the French with a siege. Maurice de Saxe, a marshal of France, sat down before Tournai. The officer sent to raise that siege was the Duke of Cumberland, at the head of a mixed allied force both narratives call the Pragmatic Army. British, Dutch, Austrian, and Hanoverian contingents are named in each. One narrative styles him captain-general. The other stresses that he was George II’s son and that the command followed from that birth. The formal style and the dynastic sentence are not copied from one page onto the other. The cause retained is Saxe’s investment of Tournai and Cumberland’s advance to relieve it.',
+      what: 'Both narratives place the battle on 11 May 1745 at Fontenoy, on ground opposite Tournai. One of them sets 30 April beside that day and labels the earlier figure old style, so the day kept is the later numeral. In the longer deployment, Saxe detached a body to keep the siege and arranged his battle among Antoing, Vezon, and Fontenoy. The shorter deployment says the French already held Vezon and Fontenoy when the allied commanders looked over the ground, and it brings Cumberland along the Mons road, a direction the other narrative has called a diversion. Those approaches are not forced into one itinerary. The fight they both describe is the action at Fontenoy on the shared day, while Tournai remained the city under siege.',
+      consequence: 'The allied army left the ground. One narrative sends the retreat toward Brussels and says Tournai, abandoned, fell shortly afterwards. The other says the Pragmatic Army drew off, that there was no pursuit, and that Saxe took Tournai in the remainder of 1745. Direction of the retreat, the speed of the city’s fall, and the absence of a chase are each single-narrative details. The consequence the narratives allow is that Cumberland was beaten at Fontenoy, that the French kept the field, and that Tournai passed to Saxe after the battle.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Fontenoy', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/war-of-the-austrian-succession/the-battle-of-fontenoy/', publisher: 'British Battles' },
+  ],
+};
+
+export const mauriceDeSaxe: EraFigure = {
+  id: 'maurice_de_saxe',
+  name: 'Maurice de Saxe',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One account prints 30 April 1745 old style beside 11 May. The other prints 11 May. One posts his battle line among Antoing, Vezon, and Fontenoy. The other has the French already holding Vezon and Fontenoy. Both give him command of the French army that besieged Tournai and fought at Fontenoy on 11 May 1745.',
+  bio: {
+    primary: 'Marshal Maurice de Saxe commanded the French army that beat the Duke of Cumberland’s allies at Fontenoy on 11 May 1745, while Tournai was under siege.',
+    secondary: 'Maurice de Saxe was the French marshal who opened the 1745 campaign by besieging Tournai. On 11 May his army fought the Duke of Cumberland’s allied force at Fontenoy and held the field when that force drew off. One account posts part of his men on the siege and the rest in the villages before the city. The other brings him to the same field opposite Tournai and says he captured the city later that year. His part in both is the siege, the command at Fontenoy, and the city taken afterwards.',
+    university: 'The French commander at Fontenoy is Marshal Maurice de Saxe. Both accounts put him over the army that besieged Tournai and then fought the Duke of Cumberland’s allies on 11 May 1745. One account has him detach troops to keep the siege and draw the rest up at Fontenoy. The other has the French already holding that village when the allies came on, and it dates the capture of Tournai to the rest of the year, after the allies had left the field. A calendar disagreement, 30 April beside 11 May, belongs to one page and is not this life. What the accounts support is his command of the French army at that siege and at Fontenoy, and Tournai passing to him after the allies retreated.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Fontenoy', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/war-of-the-austrian-succession/the-battle-of-fontenoy/', publisher: 'British Battles' },
+  ],
+};
+
+export const tournaiFontenoy1745: EraLine = {
+  id: 'tournai_fontenoy_1745',
+  name: 'Tournai and Fontenoy',
+  from: '1745',
+  to: '1745-05-11',
+  domain: 'land',
+  mover: 'France',
+  summary:
+    'In 1745 Maurice de Saxe besieged Tournai, and on 11 May the Duke of Cumberland’s allied army was beaten at Fontenoy.',
+  waypoints: [
+    { name: 'Tournai', lat: 50.6056458, lng: 3.3878179 },
+    { name: 'Fontenoy', lat: 50.5678870, lng: 3.4733730 },
+  ],
+  sources: fontenoy1745.sources,
+};
+
+export const tournaiFontenoy1745Links: EraLink[] = [
+  { lineId: 'tournai_fontenoy_1745', eventId: 'fontenoy_1745', at: 0 },
+  { lineId: 'tournai_fontenoy_1745', eventId: 'fontenoy_1745', at: 1 },
+];
+
+export const ramillies1706: EraEvent = {
+  id: 'ramillies_1706',
+  date: '1706-05-23',
+  precision: 'day',
+  title: 'Battle of Ramillies',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Britain', 'France', 'Austria'],
+  figures: ['duke_of_marlborough', 'marshal_villeroi'],
+  note: 'One account prints 12 May 1706 old style beside 23 May. The other prints 23 May. Both number the allied army at 62,000. A French total is in one account only. Maastricht is the place of assembly in one account and is absent from the other. Taviers is a flank village of the same field.',
+  mapNote: 'Ramillies is the village where the Duke of Marlborough’s allied army defeated Marshal Villeroi on 23 May 1706.',
+  levels: {
+    primary: {
+      cause: 'In the War of the Spanish Succession, the Duke of Marlborough led an allied army against Marshal Villeroi’s French army.',
+      what: 'On 23 May 1706 they fought at the village of Ramillies, and Marlborough’s army won.',
+      consequence: 'Villeroi’s army was beaten, and the allies carried the day at Ramillies.',
+    },
+    secondary: {
+      cause: 'The Duke of Marlborough sought a battle with the French army of Marshal Villeroi. One account has him assemble about 62,000 men near Maastricht and march on. The other prints the same allied figure, 62,000, and has his quartermaster go ahead to mark a camp at Ramillies. A French total is printed once only and is not used. The cause they share is Marlborough bringing that allied army against Villeroi in the War of the Spanish Succession.',
+      what: 'On 23 May 1706 the armies met at the village of Ramillies and the allies won. One account also prints 12 May and marks it old style, beside the shared day. The ground is described once as a dry gap between two rivers, close to Ramillies and Taviers, and once as Flanders. Taviers is named again when Dutch foot attacked that flank while other foot struck the centre at Ramillies. The village, the day, and Marlborough’s victory over Villeroi are what both accounts give.',
+      consequence: 'The French army was defeated. One account calls the day Marlborough’s second great victory in the field over the French of Louis XIV. The other says his troops overwhelmed Villeroi. The result they share is the allied victory at Ramillies on 23 May 1706.',
+    },
+    university: {
+      cause: 'Ramillies belongs to the war of the Spanish succession, not to a quarrel that began on the morning of the fight. Marlborough commanded the allied army. Villeroi commanded the French army opposite him. One narrative picks the story up near Maastricht, with an allied host it numbers at about 62,000, already marching. The other prints that same allied number and sends a quartermaster forward to lay out the next camp at the village itself. A French head-count sits in one narrative and is not required. The cause retained is Marlborough’s decision to bring his army against Villeroi, and the number both narratives print for the allies.',
+      what: 'The day both narratives print is 23 May 1706. One of them sets 12 May beside it and marks that figure old style, so the day kept is the later numeral. One narrative puts the meeting on dry ground between two small rivers, by the villages of Ramillies and Taviers. The other names Flanders and then, in the fighting, has Dutch battalions attack Taviers while a larger body of foot attacks Ramillies. The rivers are not told twice in one form. The action common to both is a single day’s battle at Ramillies, won by Marlborough against Villeroi.',
+      consequence: 'An allied victory is the sequel both narratives give. One calls it Marlborough’s second great success in the field against Louis XIV’s army. The other says the allied troops overwhelmed the French marshal’s army. The ranking of the day against an earlier battle, and the hours the fight lasted, are not printed in both, so neither is asserted. The consequence the narratives support together is the defeat of Villeroi’s army at Ramillies on 23 May 1706.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ramillies', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-ramillies/', publisher: 'British Battles' },
+  ],
+};
+
+export const marshalVilleroi: EraFigure = {
+  id: 'marshal_villeroi',
+  name: 'Marshal Villeroi',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One account prints 12 May 1706 old style beside 23 May, and a French total that the other does not. Both print 23 May 1706 and an allied strength of 62,000. Both give him command of the French army the Duke of Marlborough defeated at Ramillies.',
+  bio: {
+    primary: 'Marshal Villeroi commanded the French army that the Duke of Marlborough defeated at Ramillies on 23 May 1706.',
+    secondary: 'Marshal Villeroi was the French commander opposite the Duke of Marlborough at Ramillies. On 23 May 1706 his army was defeated there. One account numbers the allied host he faced at 62,000 and has that host overwhelm him. The other prints the same allied figure and calls the day a victory in the field for Marlborough. A French total, and an old-style numeral for the day, are each in one account. The life they share is his command of the army Marlborough beat at Ramillies.',
+    university: 'Villeroi is the marshal both accounts set over the French army at Ramillies. Marlborough commanded the allies opposite him. The day they print together is 23 May 1706, and the result they print together is an allied victory. One account gives the allies about 62,000 men and says they overwhelmed Villeroi’s army. The other prints that allied figure and treats the day as Marlborough’s success against this marshal. Where the wings stood, and a second village on the flank, are not required for the life. Nor is a numeral marked old style. What the two accounts support is that Villeroi commanded the French army Marlborough defeated at Ramillies on 23 May 1706.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ramillies', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-ramillies/', publisher: 'British Battles' },
+  ],
+};
+
+export const ramillies1706Place: EraLine = {
+  id: 'ramillies_1706_place',
+  name: 'Ramillies',
+  from: '1706-05-23',
+  to: '1706-05-23',
+  domain: 'land',
+  mover: 'Britain',
+  summary:
+    'On 23 May 1706 the Duke of Marlborough’s allied army defeated Marshal Villeroi at the village of Ramillies.',
+  waypoints: [{ name: 'Ramillies', lat: 50.6366892, lng: 4.9148994 }],
+  sources: ramillies1706.sources,
+};
+
+export const ramillies1706Links: EraLink[] = [
+  { lineId: 'ramillies_1706_place', eventId: 'ramillies_1706', at: 0 },
+];
