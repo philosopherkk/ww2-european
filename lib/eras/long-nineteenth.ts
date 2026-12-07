@@ -176,6 +176,17 @@ import {
   bussacoTorresVedras1810,
   bussaco1810Links,
   andreMassena,
+  vimeiro1808,
+  vimeiro1808Place,
+  vimeiro1808Links,
+  junot,
+  douro1809,
+  gaiaPorto1809,
+  douro1809Links,
+  badajoz1812,
+  badajoz1812Place,
+  badajoz1812Links,
+  philippon,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -665,6 +676,16 @@ const round13: EraEpisode = {
   links: [...corunna1809Links, ...bussaco1810Links, ...albuera1811Links],
 };
 
+const round14: EraEpisode = {
+  id: 'long-nineteenth-round14',
+  title: 'Vimeiro, the Douro, and Badajoz',
+  monthLabel: 'August 1808 – April 1812',
+  events: [vimeiro1808, douro1809, badajoz1812],
+  lines: [vimeiro1808Place, gaiaPorto1809, badajoz1812Place],
+  figures: [junot, philippon],
+  links: [...vimeiro1808Links, ...douro1809Links, ...badajoz1812Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14] as EraEpisode[],
 };

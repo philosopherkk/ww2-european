@@ -3604,3 +3604,193 @@ export const bussaco1810Links: EraLink[] = [
   { lineId: 'bussaco_torres_vedras_1810', eventId: 'bussaco_1810', at: 0 },
   { lineId: 'bussaco_torres_vedras_1810', eventId: 'bussaco_1810', at: 1 },
 ];
+
+export const vimeiro1808: EraEvent = {
+  id: 'vimeiro_1808',
+  date: '1808-08-21',
+  precision: 'day',
+  title: 'Battle of Vimeiro',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Britain', 'Portugal', 'France'],
+  figures: ['duke_of_wellington', 'junot'],
+  note: 'One page styles the French commander Major-General Jean-Andoche Junot. The other styles him Marshal Junot. The rank and the personal name are not printed alike, so the battle keeps Junot. One page sends the beaten army towards Torres Vedras and says no pursuit followed. The other does not print that retirement or that missing pursuit. Strengths are not repeated.',
+  mapNote: 'The village of Vimeiro in Portugal, where Sir Arthur Wellesley’s British and Portuguese army defeated Junot’s French army on 21 August 1808.',
+  levels: {
+    primary: {
+      cause: 'During the Peninsular War Sir Arthur Wellesley commanded British and Portuguese troops at Vimeiro, in Portugal, against Junot’s French army.',
+      what: 'On 21 August 1808 Wellesley’s army defeated Junot’s French attack at the village of Vimeiro.',
+      consequence: 'The French attack failed, and Junot’s army was beaten at Vimeiro in Portugal.',
+    },
+    secondary: {
+      cause: 'A British and Portuguese force under Sir Arthur Wellesley had taken post at the village of Vimeiro to meet the French army which Junot still kept in Portugal. The collision was a prepared fight on the road towards Lisbon, not a chance encounter of foraging parties. One telling calls that French leader a major-general and gives him a personal name. The other calls him a marshal and uses the surname alone. Rank and the personal name are omitted. What the accounts share is Wellesley’s stand against Junot.',
+      what: 'Both accounts set the fighting on 21 August 1808 at Vimeiro. Wellesley’s men drove off the assault. One page follows separate columns, a move around the flank, and a tally of cannon lost. The other sums up attacks on the hills and names the day a victory for the British and Portuguese. Columns, the flank, and those tallies are not copied. The course they describe together is the repulse of Junot’s assault.',
+      consequence: 'Junot did not take the position, and his soldiers were thrown back. One page has him retire towards Torres Vedras, and says senior officers who had just arrived refused a chase. The other records the French defeat and does not print that town or that refusal. The retirement and the missing chase stay out. The result kept is the failure of the attack at Vimeiro.',
+    },
+    university: {
+      cause: 'Two narratives place Sir Arthur Wellesley, with British and Portuguese soldiers, at Vimeiro in Portugal in the Peninsular War, opposite a French army commanded by Junot. They agree he chose to fight there while moving on Lisbon. They do not agree a rank, one printing major-general with a personal name and the other printing marshal with the surname only. A list of brigades appears on one side and is not the cause. What both support is Wellesley’s decision to meet Junot at Vimeiro.',
+      what: 'The calendar day printed in each narrative is 21 August 1808. French troops attacked and were defeated. One narrative walks through a redeployment onto a ridge, grenadier reserves, and a break into the houses. The other summarises failed assaults along the high ground and does not repeat that sequence of reserves. Ridge, reserves, and houses are omitted. No count of men is adopted. The course held in common is Wellesley’s defeat of Junot’s attack on that August day.',
+      consequence: 'Each narrative leaves Junot’s army beaten at Vimeiro. They part company on the sequel. One sends the French back on Torres Vedras and explains that Sir Harry Burrard, then Sir Hew Dalrymple, stopped any pursuit. The other stops at the defeat and at a cartoon of the later convention, without narrating that road or those orders. Because the sequel is not the same, it is not stated. The consequence kept is the defeat of the French attack.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Vimeiro', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-vimeiro/', publisher: 'British Battles' },
+  ],
+};
+
+export const junot: EraFigure = {
+  id: 'junot',
+  name: 'Junot',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One page calls him Major-General Jean-Andoche Junot. The other calls him Marshal Junot. The rank and the personal name are not in both, so the life keeps Junot and the defeat at Vimeiro.',
+  bio: {
+    primary: 'Junot commanded the French army that Sir Arthur Wellesley’s British and Portuguese troops defeated at Vimeiro on 21 August 1808.',
+    secondary: 'Junot directed the French army which attacked the British and Portuguese force posted at Vimeiro during the Peninsular War. On 21 August 1808 the attack failed and his men were beaten. Both accounts give him that command. A personal name and a rank, printed differently on each page, are not part of the life recorded here.',
+    university: 'Junot is the French officer both narratives place over the army Wellesley defeated at Vimeiro on 21 August 1808. One styles him Major-General Jean-Andoche Junot and follows his columns into the village. The other styles him Marshal Junot and records the defeat of his assaults on the hills. The personal name, the two ranks, and the columns are not in both, so they are dropped. What remains is his command of the attack the British and Portuguese troops repulsed.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Vimeiro', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-vimeiro/', publisher: 'British Battles' },
+  ],
+};
+
+export const douro1809: EraEvent = {
+  id: 'douro_1809',
+  date: '1809-05-12',
+  precision: 'day',
+  title: 'Battle of the Douro',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Britain', 'Portugal', 'France'],
+  figures: ['duke_of_wellington', 'soult'],
+  note: 'One page spells the south-bank town Vila Nova de Gaia and the city Porto. The other spells them Villa Nova and Oporto, and places Villa Nova on the south bank beside the Serra convent. The battle uses Vila Nova de Gaia and Porto for that pair. One page says the French left in a disorderly retreat and that the day ended a French invasion. The other describes the army leaving in disorder and does not call the day the end of an invasion. The invasion is omitted. Strengths are not repeated.',
+  mapNote: 'The crossing from Vila Nova de Gaia, on the south bank of the Douro, into Porto, which Sir Arthur Wellesley’s army took from Marshal Soult on 12 May 1809.',
+  levels: {
+    primary: {
+      cause: 'Sir Arthur Wellesley led an Anglo-Portuguese army to the south bank of the Douro, opposite Porto, which Marshal Soult’s French troops held.',
+      what: 'On 12 May 1809 those troops crossed from Vila Nova de Gaia and entered the city of Porto.',
+      consequence: 'Soult’s French army left Porto in disorder after Wellesley’s men had crossed the river.',
+    },
+    secondary: {
+      cause: 'In the Peninsular War Sir Arthur Wellesley advanced with British and Portuguese soldiers against Marshal Soult, who was holding Porto on the north bank of the Douro. The army gathered on the south bank at Vila Nova before trying the river, a deliberate crossing rather than a fight found by chance. One page spells the south-bank town Vila Nova de Gaia and the city Porto. The other spells them Villa Nova and Oporto. Those are the spellings of that bank and of that city. The opening they share is Wellesley’s approach to Soult’s garrison.',
+      what: 'Both accounts date the passage 12 May 1809. Wellesley’s men crossed the Douro from the south bank and got into Porto. One telling pauses on wine barges, a seminary outside the walls, and battalions ferried over. The other tells of barges brought back to Villa Nova and of troops brought across into Oporto. Barges and the seminary are the mechanism, not a second battle. The course they describe together is the crossing into the city.',
+      consequence: 'Soult’s soldiers quit Porto once the crossing had succeeded, and the departure was disorderly. One page calls that exit a headlong retreat and says the day ended a French invasion of Portugal. The other describes the army streaming away from Oporto in disorder and does not use the word invasion. The invasion is omitted. The result they support is the French departure from the city in disorder.',
+    },
+    university: {
+      cause: 'Two narratives bring Sir Arthur Wellesley’s Anglo-Portuguese army up to the Douro in May 1809, with Marshal Soult’s French troops inside Porto on the northern bank. They agree the allies formed on the opposite bank, at the place one calls Vila Nova de Gaia and the other Villa Nova, beside the Serra convent, before attempting a passage. They do not agree the English spelling of either town. Orders to gather at Coimbra are narrated on one page only, so that city is not taken as a stage. What both support is Wellesley’s decision to cross against Soult at Porto.',
+      what: 'The shared calendar day is 12 May 1809. Allied soldiers passed the river and entered the city. One narrative follows a first boatload into an empty seminary and then a ferrying of battalions from the south-bank wharves into the heart of Porto. The other follows barges recovered from the north bank and the subsequent march of Wellesley’s men into Oporto. Seminary, wharves, and the order of boatloads are not merged. No strength is adopted. The course held in common is the crossing from the south bank into Porto.',
+      consequence: 'Each narrative has Soult’s army leave Porto in disorder after the allies were inside. They do not share a label for the campaign. One says the battle ended the second French invasion of Portugal and that guns and baggage were destroyed on a blocked eastern road. The other shows the French streaming off in a mob and abandoning a battery, without that invasion sentence. Invasion, the eastern road, and the battery are dropped. The consequence kept is the disorderly French departure from Porto.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Second_Battle_of_Porto', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-the-douro/', publisher: 'British Battles' },
+  ],
+};
+
+export const badajoz1812: EraEvent = {
+  id: 'badajoz_1812',
+  date: '1812-04-06',
+  precision: 'day',
+  title: 'Siege of Badajoz',
+  kind: 'siege',
+  fronts: ['iberia'],
+  countries: ['Britain', 'Portugal', 'France'],
+  figures: ['duke_of_wellington', 'philippon'],
+  note: 'One page styles the allied commander Arthur Wellesley as well as Wellington. The other styles him Lord Wellington. The battle keeps Wellington. Both date the opening of the siege to 16 March 1812 and the storm to 6 April 1812. One page narrates a sack of the city after the fall. The other does not. The sack is omitted. Garrison strengths are not the same, so none is repeated.',
+  mapNote: 'The Spanish city of Badajoz, stormed by Wellington’s British and Portuguese troops on 6 April 1812, after which General Armand Philippon’s French garrison surrendered.',
+  levels: {
+    primary: {
+      cause: 'Wellington led British and Portuguese troops against Badajoz, a Spanish city held by General Armand Philippon’s French garrison.',
+      what: 'The siege began on 16 March 1812, and on 6 April the allies stormed the city of Badajoz.',
+      consequence: 'Philippon’s French garrison surrendered after Wellington’s British and Portuguese troops had stormed Badajoz.',
+    },
+    secondary: {
+      cause: 'In the Peninsular War Wellington brought a British and Portuguese army against the fortified Spanish city of Badajoz, whose French garrison was under General Armand Philippon. The operation was a siege of that border city, not an open-field meeting. One page also styles the allied commander Arthur Wellesley. The other styles him Lord Wellington. The extra styles are left out. The opening they share is the attack on Philippon’s garrison.',
+      what: 'Both accounts open the siege on 16 March 1812 and date the storm 6 April 1812. On that April day the British and Portuguese troops broke into Badajoz. One telling walks through breaches, a night hour, and a foothold in the castle. The other summarises a hard capture of the fortified city. Breaches, the hour, and the castle are not required for the shared course, which is the storm of Badajoz.',
+      consequence: 'The French garrison surrendered once the city had fallen. Philippon could not hold Badajoz after the storm. One page then describes soldiers running wild through the streets. The other does not narrate that disorder in the town. The later violence is omitted. The result they support is the surrender of the garrison.',
+    },
+    university: {
+      cause: 'Two narratives set Wellington over British and Portuguese soldiers in the Peninsular War, and General Armand Philippon over the French garrison of Badajoz in Spain. They agree the allies sat down to besiege the city rather than fight for it in open country. They do not agree how to style Wellington, one adding Arthur Wellesley and the other adding Lord. A Portuguese base named on one page only is not part of the cause. What both support is Wellington’s decision to take Badajoz from Philippon.',
+      what: 'Each narrative dates the start of the siege to 16 March 1812 and the assault to 6 April 1812. The city was stormed and entered. One account follows gaps in the wall, a stated night hour, and a lodgement in the castle. The other records the storm of the fortified place and the defenders giving way, without that sequence of gaps. Wall, hour, and castle are omitted. No table of losses is copied. The course they describe together is the April storm of Badajoz.',
+      consequence: 'Each narrative ends with the French garrison giving up Badajoz after the storm, Philippon’s defence having failed. They do not share what followed inside the city. One prints a sack, with drink and violence in the houses once the place had fallen. The other does not describe a sack. The sack is left out. A count of civilians is printed on one page only, so no such number is given. The consequence kept is the surrender of Philippon’s garrison on 6 April 1812.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Badajoz_(1812)', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/storming-of-badajoz/', publisher: 'British Battles' },
+  ],
+};
+
+export const philippon: EraFigure = {
+  id: 'philippon',
+  name: 'Armand Philippon',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Both pages call him General Armand Philippon. One also calls him the town commander and has him withdraw to an outwork. The other calls him the governor. The outwork and the title of governor are not one style, so the life keeps the command and the surrender.',
+  bio: {
+    primary: 'General Armand Philippon commanded the French garrison of Badajoz, which surrendered after Wellington’s storm on 6 April 1812.',
+    secondary: 'General Armand Philippon directed the French troops who defended the Spanish city of Badajoz in the Peninsular War. Wellington’s British and Portuguese army besieged the place from 16 March 1812 and stormed it on 6 April. The garrison then surrendered. Both accounts give Philippon that command and that surrender. A note of his resourcefulness, printed on one page, is not part of the life recorded here.',
+    university: 'Philippon is the French officer both narratives place over the garrison of Badajoz when Wellington besieged the city in 1812. One calls him General Armand Philippon, the town commander, and has him fall back on an outwork before giving up. The other calls him General Philippon, governor of the city, and records the garrison’s surrender after the storm of 6 April. The outwork and the word governor are not one close, so the life does not choose them. What remains is his command of the defence and the surrender that followed the April storm.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Badajoz_(1812)', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/storming-of-badajoz/', publisher: 'British Battles' },
+  ],
+};
+
+export const vimeiro1808Place: EraLine = {
+  id: 'vimeiro_1808_place',
+  name: 'Vimeiro',
+  from: '1808-08-21',
+  to: '1808-08-21',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 21 August 1808 Sir Arthur Wellesley’s British and Portuguese army defeated Junot’s French army at the village of Vimeiro in Portugal.',
+  waypoints: [{ name: 'Vimeiro', lat: 39.1769850, lng: -9.3168515 }],
+  sources: vimeiro1808.sources,
+};
+
+export const vimeiro1808Links: EraLink[] = [
+  { lineId: 'vimeiro_1808_place', eventId: 'vimeiro_1808', at: 0 },
+];
+
+export const gaiaPorto1809: EraLine = {
+  id: 'gaia_porto_1809',
+  name: 'Vila Nova de Gaia to Porto',
+  from: '1809-05-12',
+  to: '1809-05-12',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 12 May 1809 Sir Arthur Wellesley’s Anglo-Portuguese army crossed from Vila Nova de Gaia into Porto, and Marshal Soult’s French troops left the city.',
+  waypoints: [
+    { name: 'Vila Nova de Gaia', lat: 41.1292264, lng: -8.6057396 },
+    { name: 'Porto', lat: 41.1502195, lng: -8.6103497 },
+  ],
+  sources: douro1809.sources,
+};
+
+export const douro1809Links: EraLink[] = [
+  { lineId: 'gaia_porto_1809', eventId: 'douro_1809', at: 0 },
+  { lineId: 'gaia_porto_1809', eventId: 'douro_1809', at: 1 },
+];
+
+export const badajoz1812Place: EraLine = {
+  id: 'badajoz_1812_place',
+  name: 'Badajoz',
+  from: '1812-04-06',
+  to: '1812-04-06',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 6 April 1812 Wellington’s British and Portuguese troops stormed Badajoz, and General Armand Philippon’s French garrison surrendered.',
+  waypoints: [{ name: 'Badajoz', lat: 38.8781870, lng: -6.9701115 }],
+  sources: badajoz1812.sources,
+};
+
+export const badajoz1812Links: EraLink[] = [
+  { lineId: 'badajoz_1812_place', eventId: 'badajoz_1812', at: 0 },
+];
