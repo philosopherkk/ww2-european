@@ -1,9 +1,9 @@
 {
-  "nextIndex": 5,
+  "nextIndex": 6,
   "lastRunDate": "2026-12-07",
-  "lastChapterId": "alexanders-world",
-  "lastStatus": "skip",
+  "lastChapterId": "romes-rise",
+  "lastStatus": "ok",
   "roundsPerDay": 7,
-  "roundsToday": 4,
-  "updatedAt": "2026-12-07T00:08:35.689Z"
+  "roundsToday": 5,
+  "updatedAt": "2026-12-07T00:08:35.778Z"
 }
