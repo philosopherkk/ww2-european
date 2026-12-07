@@ -1365,18 +1365,18 @@ export const kirkukMosul2003: EraEvent = {
   fronts: ['asia'],
   countries: ['Iraq', 'United States', 'Britain'],
   figures: [],
-  note: 'The two records date the two cities the same way, Kirkuk on 10 April and Mosul on 11 April, and they diverge only in what surrounds those days. The longer record reconstructs the fighting for Kirkuk as roughly two weeks of operations that included the Green Line and the Kani Domlan Ridge, preceded by the capture of the nearby city of Tuz, and credits the entry into Mosul to an advanced element of no more than thirty Green Berets. The shorter record gives both cities in one sentence, with no commander, ridge or skirmish, and nowhere says so small a force entered Mosul. Northern strength is given in kinds that do not match, 13 Iraqi divisions located near Kirkuk and Mosul against the three Iraqi divisions struck by airstrikes before Mosul, and neither record prints a casualty figure for either city, so no losses appear above. The longer record also supplies a planned assault by the 173rd Airborne Brigade that the fall of Kirkuk brought forward and the brigade never fought.',
-  mapNote: 'Two points joined by a short northern axis: Kirkuk, taken on 10 April, and Mosul, entered the next day by an advanced element of Special Forces, both cities held against Kurdish peshmerga fighters and American advisors.',
+  note: 'The two records date the two cities the same way, Kirkuk on 10 April and Mosul on 11 April, and they diverge only in what surrounds those days. The longer record reconstructs the fighting for Kirkuk as roughly two weeks of operations that included the Green Line and the Kani Domlan Ridge, preceded by the capture of the nearby city of Tuz, and credits the entry into Mosul to an advanced element of no more than thirty Green Berets. The shorter record gives both cities in one sentence, with no commander, ridge or skirmish, and nowhere says so small a force entered Mosul. Northern strength is given in kinds that do not match, 13 Iraqi divisions located near Kirkuk and Mosul against the three Iraqi divisions struck by airstrikes before Mosul, and neither record prints a casualty figure for either city, so no losses appear above. The longer record also supplies a planned assault by the 173rd Airborne Brigade that the fall of Kirkuk brought forward and the brigade never fought. Tikrit is named after those cities in both accounts. One dates the fall to 15 April and the other to 13 April, so neither day is used above.',
+  mapNote: 'Kirkuk on 10 April 2003, Mosul on 11 April, and Tikrit later that month. The day Tikrit fell is not the same in both accounts.',
   levels: {
     primary: {
       cause: 'The 2003 invasion of Iraq was not only the drive on Baghdad. In the north, Special Forces soldiers and CIA officers worked with Kurdish peshmerga fighters against the Iraqi divisions positioned near Kirkuk and Mosul.',
       what: 'Kirkuk fell on 10 April, and on 11 April an advanced element of no more than thirty Green Berets entered Mosul, a city that several days of heavy airstrikes had already struck.',
-      consequence: 'The fall of Kirkuk brought a planned assault by the 173rd Airborne Brigade forward, and Tikrit was taken on 15 April, two days after resistance in Baghdad had collapsed.',
+      consequence: 'The fall of Kirkuk brought a planned assault by the 173rd Airborne Brigade forward, and Tikrit fell later in April, after resistance in Baghdad had collapsed.',
     },
     secondary: {
       cause: 'The northern front of the invasion did not open with the two cities, and it rested on an older arrangement between the Kurdish parties and the CIA. On 26 March the 173rd Airborne Brigade was airdropped near Kirkuk, where its soldiers joined Kurdish rebels in several actions against the Iraqi Army to secure the north. The Kurdish side was made up of the Patriotic Union of Kurdistan and the Kurdistan Democratic Party, described as the de facto rulers of Iraqi Kurdistan, and it was to be employed against the 13 Iraqi divisions located near Kirkuk and Mosul.',
       what: 'Kirkuk was taken on 10 April, after the earlier capture of the nearby city of Tuz had broken the will of the Iraqi Army there and only the Fedayeen remained. Mosul followed on 11 April, when an advanced element from FOB 102, numbering no more than thirty Green Berets, advanced into the city after several days of heavy airstrikes on the three Iraqi divisions defending it. Both seizures came after resistance in Baghdad had collapsed on April 9, and while British forces around Basra were still working their way into that southern city.',
-      consequence: 'Kirkuk had been the objective of a planned assault by the 173rd Airborne Brigade, and its fall brought that assault forward so that the brigade saw no combat in the invasion. Mosul passed to a handful of Green Berets the next day, Tikrit fell on 15 April, and reinforcements reached the north by air: a battalion of the 10th Mountain Division was ordered to Mosul on 13 April to relieve the 10th SFG and its Peshmerga allies. A defence of the north by 13 Iraqi divisions was over within two days of Baghdad resisting no longer.',
+      consequence: 'Kirkuk had been the objective of a planned assault by the 173rd Airborne Brigade, and its fall brought that assault forward so that the brigade saw no combat in the invasion. Mosul passed to a handful of Green Berets the next day, Tikrit fell later in April, and reinforcements reached the north by air: a battalion of the 10th Mountain Division was ordered to Mosul on 13 April to relieve the 10th SFG and its Peshmerga allies. A defence of the north by 13 Iraqi divisions was over within two days of Baghdad resisting no longer.',
     },
     university: {
       cause: 'The two records of the northern campaign differ in scale rather than in fact, and the fuller one reconstructs an apparatus rather than a battle. It counts the successful occupation of Kirkuk as roughly two weeks of fighting that included the Battle of the Green Line, the unofficial border of the Kurdish autonomous zone, and the Battle of Kani Domlan Ridge to the northwest, fought by one battalion of the 10th SFG and Kurdish peshmerga against the Iraqi 1st Corps. It also records the earlier capture of the nearby city of Tuz, which had largely broken the will of the Iraqi Army, leaving only the Fedayeen in Kirkuk. The shorter record moves through the same two cities in a single sentence, naming no commander, ridge or skirmish.',
@@ -1391,15 +1391,17 @@ export const kirkukMosul2003: EraEvent = {
 };
 export const kirkukMosul2003March: EraLine = {
   id: 'kirkuk_mosul_2003_march',
-  name: 'Kirkuk to Mosul',
+  name: 'Kirkuk to Tikrit',
   from: '2003-04-10',
-  to: '2003-04-11',
+  to: '2003-04',
   domain: 'land',
   mover: 'United States forces and Kurdish peshmerga',
-  summary: 'Special Forces soldiers and CIA officers worked with Kurdish peshmerga fighters against the 13 Iraqi divisions near Kirkuk and Mosul, taking Kirkuk on 10 April 2003 and Mosul on 11 April.',
+  summary:
+    'In April 2003 Kurdish fighters and American special forces took Kirkuk on 10 April and Mosul on 11 April, and Tikrit fell later that month.',
   waypoints: [
     { name: 'Kirkuk', lat: 35.4719308, lng: 44.3953896 },
     { name: 'Mosul', lat: 36.3415843, lng: 43.1291386 },
+    { name: 'Tikrit', lat: 34.6158070, lng: 43.6786060 },
   ],
   sources: kirkukMosul2003.sources,
 };
@@ -1407,6 +1409,7 @@ export const kirkukMosul2003March: EraLine = {
 const kirkukMosul2003MarchLinks: EraLink[] = [
   { lineId: 'kirkuk_mosul_2003_march', eventId: 'kirkuk_mosul_2003', at: 0 },
   { lineId: 'kirkuk_mosul_2003_march', eventId: 'kirkuk_mosul_2003', at: 1 },
+  { lineId: 'kirkuk_mosul_2003_march', eventId: 'kirkuk_mosul_2003', at: 2 },
 ];
 
 export const chosin1950: EraEvent = {
@@ -1418,7 +1421,7 @@ export const chosin1950: EraEvent = {
   fronts: ['asia'],
   countries: ['United States', 'China', 'North Korea'],
   figures: [],
-  note: 'One account dates the fight from 27 November to 13 December 1950. The other gives November and December 1950 and does not print those days. The port of Hungnam, and the figures of about 30,000 United Nations troops and about 120,000 Chinese, are in the longer account only. The other account has the marines reach ships at the coast and calls the lake’s proper name Changjin. It also names 15 November for the arrival at Hagaru-ri, and Yudam-ni as the next village west, which the longer account treats as a garrison already surrounded. Those days, that port, those strengths, and that village-to-village order are not used above. No march is drawn.',
+  note: 'One account dates the fight from 27 November to 13 December 1950. The other gives November and December 1950 and does not print those days. The port of Hungnam, and the figures of about 30,000 United Nations troops and about 120,000 Chinese, are in the longer account only. The other account has the marines reach ships at the coast and calls the lake’s proper name Changjin. It also names 15 November for the arrival at Hagaru-ri, and Yudam-ni as the next village west, which the longer account treats as a garrison already surrounded. Those days, that port, those strengths, and the order onward to Yudam-ni are not used above. Both accounts name Kot’o-ri on the road before Hagaru-ri. Hungnam is only in the longer account, so the point stays at Hagaru-ri.',
   mapNote: 'Hagaru-ri, the village beside the Chosin Reservoir where the marines kept a camp and an airfield during the winter battle of 1950.',
   levels: {
     primary: {
@@ -1997,6 +2000,126 @@ export const manuelNoriega: EraFigure = {
   ],
 };
 
+export const iaDrang1965: EraEvent = {
+  id: 'ia_drang_1965',
+  date: '1965-11-14',
+  precision: 'day',
+  title: 'Americans fight in the Ia Drang Valley',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['United States', 'North Vietnam'],
+  figures: ['harold_moore'],
+  note: 'One page calls the fight three days and counts 834 North Vietnamese dead, with another 1,000 assumed, and it gives 150 killed out of 500 at Albany. The other dates the landing-zone fight 14 to 16 November and the wider battle 14 to 18 November, and it does not print those Albany totals. Pleiku is named only in the longer account, as a campaign. Chu Pong is hills in one account and a massif in the other.',
+  mapNote: 'The Ia Drang Valley in Vietnam’s Central Highlands, where United States and North Vietnamese troops fought from 14 November 1965.',
+  levels: {
+    primary: {
+      cause: 'American and North Vietnamese regulars had not yet met in a large battle, and the Central Highlands became the ground where they did.',
+      what: 'On 14 November 1965 Harold G. Moore’s cavalry battalion landed by helicopter in the Ia Drang Valley and fought at Landing Zone X-Ray.',
+      consequence: 'The valley fight ran past that first day, and both accounts also set a second clash at Landing Zone Albany.',
+    },
+    secondary: {
+      cause: 'The war in Vietnam had already drawn in American advisers and aircraft, yet a pitched meeting of regular armies was still ahead. One account calls the Ia Drang fight the first major engagement between regular United States and North Vietnamese forces. The other calls it the first major battle between the United States Army and the People’s Army of Vietnam. Advisers and aircraft are not the shared point. What both mark is that this valley clash was the first large fight of those regulars.',
+      what: 'The morning both pages give is 14 November 1965. Harold G. Moore, a lieutenant colonel, took the 1st Battalion of the 7th Cavalry into the Ia Drang Valley by helicopter. They landed at Landing Zone X-Ray, by Chu Pong, and North Vietnamese troops attacked. One page calls Chu Pong hills and names the 33rd Regiment at noon. The other calls it a massif and speaks of a numerically superior force around the landing zone. The regiment’s number is not in both. The course they share is Moore’s helicopter landing and the fight at that zone.',
+      consequence: 'Neither account ends the story on the afternoon of the landing. The fight at Landing Zone X-Ray continued, and a second action followed at Landing Zone Albany, farther along the valley. One page counts dead and wounded at Albany. The other records heavy loss in that column. Those tolls are not the same, so none is repeated here. The result both support is a battle of more than one day, with Albany as well as X-Ray inside it.',
+    },
+    university: {
+      cause: 'Two narratives reach the same November morning from different shelves of the war, and they do not inventory the earlier years in matching language. A popular narrative opens on the first time regular American formations and regular northern troops stood in a full engagement. An encyclopedic narrative opens on the first large meeting of the United States Army and the army of North Vietnam, early in the conflict, at the foot of a massif. Earlier campaigns, named operations, and provincial towns belong to single narratives. What the two sustain together is that regulars of the two armies had their first large battle in that highland valley.',
+      what: 'The calendar date printed across both narratives is 14 November 1965. On that morning a cavalry battalion under Harold G. Moore went onto a clearing called X-Ray from helicopters. A shorter narrative places the clearing near the Chu Pong hills in the Central Highlands and has northern regiments join the attack through the night and the next day. A longer narrative places the clearing at the eastern foot of the Chu Pong massif and has the battalion surrounded. Night, the following morning, and the word surrounded are not one shared sentence. Stripped of those extras, the action is Moore’s battalion on the ground in the Ia Drang, fighting from the day it landed.',
+      consequence: 'No narrative treats the landing morning as the close. The clearing fight lasted beyond 14 November, and both narratives then turn to a further clash at Albany, northward in the same valley. One narrative gives a count of men killed on that march and a count of enemy dead. The other speaks of heavy casualties before the column was pulled out, and of each side claiming victory. Counts, the claim of victory, and the manner of the ambush are not worded alike, so none of them is adopted. What remains is a highland battle that outlasted its first day and that included Albany as well as the original clearing.',
+    },
+  },
+  sources: [
+    { url: 'https://www.history.com/this-day-in-history/november-14/major-battle-erupts-in-the-ia-drang-valley', publisher: 'History.com' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ia_Drang', publisher: 'Wikipedia' },
+  ],
+};
+
+export const haroldMoore: EraFigure = {
+  id: 'harold_moore',
+  name: 'Harold G. Moore',
+  role: 'colonel',
+  country: 'United States',
+  allegiance: 'United States',
+  note: 'Both pages name him Harold G. Moore and Hal Moore, a lieutenant colonel commanding the 1st Battalion, 7th Cavalry, on 14 November 1965. One page also calls him a retired lieutenant general beside a later book. That later rank is not used above.',
+  bio: {
+    primary: 'Harold G. Moore commanded the 1st Battalion, 7th Cavalry, when it landed in the Ia Drang Valley on 14 November 1965 and fought North Vietnamese troops there.',
+    secondary: 'Harold G. Moore is the lieutenant colonel both pages name at the Ia Drang. On 14 November 1965 he took the 1st Battalion of the 7th Cavalry into the valley by helicopter, and the men landed at Landing Zone X-Ray. Both pages use Harold G. Moore and also the shorter name Hal Moore. A later rank of lieutenant general is printed once, beside a book, so this life keeps the colonel who led that battalion on the morning of the landing.',
+    university: 'Moore’s part, where these narratives will stand together, is command of one cavalry battalion at the opening of the valley battle, not a career before it or a book written long after. On 14 November 1965 the 1st Battalion, 7th Cavalry, under Harold G. Moore, came in by helicopter and fought. One narrative has his soldiers hold through repeated assaults with guns and aircraft helping. The other has them surrounded by a larger force and still on the clearing for three days. Aircraft, the surround, and those three days are each told once. What remains is the officer who brought that battalion to the Ia Drang and kept it in the fight.',
+  },
+  sources: [
+    { url: 'https://www.history.com/this-day-in-history/november-14/major-battle-erupts-in-the-ia-drang-valley', publisher: 'History.com' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ia_Drang', publisher: 'Wikipedia' },
+  ],
+};
+
+export const abbottabad2011: EraEvent = {
+  id: 'abbottabad_2011',
+  date: '2011-05-02',
+  precision: 'day',
+  title: 'United States forces kill Osama bin Laden',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['United States', 'Pakistan'],
+  figures: ['osama_bin_laden'],
+  note: 'One page times the raid at about 1 a.m. local time, says 23 SEALs went in, that one helicopter crash-landed, that five people were killed, and that the body was buried at sea. The other names Operation Neptune Spear and says the helicopters set out from near Jalalabad. Those counts, the crash, the codename, Jalalabad, and the burial are not used above. Barack Obama announced the death in one account and approved the raid in the other.',
+  mapNote: 'Abbottabad, the Pakistani city where United States forces killed Osama bin Laden on 2 May 2011.',
+  levels: {
+    primary: {
+      cause: 'Osama bin Laden had directed the attacks of 11 September 2001, and the United States had been seeking him ever since.',
+      what: 'On 2 May 2011 United States forces raided a compound in Abbottabad and killed Osama bin Laden there.',
+      consequence: 'Bin Laden was dead after the raid, and the house in Abbottabad was no longer his refuge.',
+    },
+    secondary: {
+      cause: 'The raid closed a search that both accounts treat as long. One calls bin Laden the mastermind of the September 2001 attacks and the object of a manhunt lasting nearly ten years. The other says he founded al-Qaeda, orchestrated those attacks, and had been sought by the United States. A ten-year span and the word founded are not in both. The background they share is that the man behind the 2001 attacks was still being hunted in the spring of 2011.',
+      what: 'The date both pages print for the raid is 2 May 2011. United States Navy SEALs came by helicopter to a compound in Abbottabad, in Pakistan, and killed Osama bin Laden. One page says the aircraft arrived about one in the morning, local time, and that one of them crash-landed. The other names the raid and says it set out from near Jalalabad. The hour, the crash, the codename, and Jalalabad are not in both. The course they share is the helicopter raid in Abbottabad that killed him.',
+      consequence: 'Bin Laden did not leave the compound alive. One page says five people died, including an adult son, and that the body was buried at sea within a day. The other says he was shot and killed, and it follows the team away by helicopter. The son, the count of five, and a sea burial are not printed twice. Barack Obama is named in both, once for a broadcast and once for approving the mission. The result both support is that bin Laden was killed in Abbottabad on 2 May 2011.',
+    },
+    university: {
+      cause: 'Each narrative has already spent years on the hunt before any rotor turns. A news narrative calls the dead man the planner of the 2001 attacks and says an international search had run for nearly a decade. A reference narrative calls him the founder of al-Qaeda and the organiser of those attacks, and it reconstructs how a courier was traced to a walled house. Couriers, the decade, and the word founder are single narratives. What both will bear is a search, still open in 2011, for the man who had directed the 2001 attacks.',
+      what: 'The night the narratives share is dated 2 May 2011 in Pakistan. American special troops in helicopters struck a residential compound at Abbottabad and killed Osama bin Laden. One narrative counts twenty-three SEALs, two aircraft, a crash inside the walls, and a fight of about forty minutes. The other names a special team, a mission title, a start near an Afghan city, and that same span of minutes. Headcount, the crash, the title, and the Afghan city fail to match. The minute-count is printed in both, yet the rest of the timetable is not, so the duration is left aside. What remains is the assault on the Abbottabad compound and bin Laden’s death inside it.',
+      consequence: 'Neither narrative leaves him alive once the shooting in the house had finished. Death at Abbottabad on 2 May 2011 is the end they share. One narrative adds a son among the dead, a burial in the Arabian Sea, and a speech from Washington that night. The other adds a military dog, a flight back toward Afghanistan, and a president who had authorised the mission beforehand. Sons, the sea, the dog, the return flight, and the speech are not a common list. Obama’s name appears in each narrative for a different deed. What remains is bin Laden killed at Abbottabad, the refuge in that city at an end.',
+    },
+  },
+  sources: [
+    { url: 'https://www.history.com/this-day-in-history/may-2/osama-bin-laden-killed-by-u-s-forces', publisher: 'History.com' },
+    { url: 'https://en.wikipedia.org/wiki/Killing_of_Osama_bin_Laden', publisher: 'Wikipedia' },
+  ],
+};
+
+export const mazarKabul2001: EraEvent = {
+  id: 'mazar_kabul_2001',
+  date: '2001-11-13',
+  precision: 'day',
+  title: 'Mazar-e-Sharif and Kabul fall',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Afghanistan', 'United States'],
+  figures: [],
+  note: 'One timetable records special forces at Kandahar in October and a cave battle at Tora Bora in December, and it does not name towns between Mazar-e-Sharif and Kabul. The other names Taloqan, Bamiyan, Herat, and Jalalabad between those two cities, and it names Abdul Rashid Dostum at Mazar-e-Sharif. Those intermediate towns and Dostum are not used above.',
+  mapNote: 'Mazar-e-Sharif, taken on 9 November 2001, and Kabul, which fell on 13 November, in that order.',
+  levels: {
+    primary: {
+      cause: 'After the attacks of September 2001, American force and the Afghan Northern Alliance moved against the Taliban.',
+      what: 'On 9 November 2001 the Northern Alliance captured Mazar-e-Sharif, and on 13 November Kabul fell.',
+      consequence: 'The Taliban lost those two cities in one week, and their hold on the capital was broken.',
+    },
+    secondary: {
+      cause: 'The autumn campaign followed the attacks of 11 September 2001. One account sets the capture of Mazar-e-Sharif and the fall of Kabul on a timetable of air and ground blows by the United States and the Afghan Northern Alliance. The other says the Taliban regime came apart after Mazar-e-Sharif, as coalition and Northern Alliance offensives took city after city. A list of those further cities is not in both. The background they share is an allied push, American power with the Northern Alliance, against towns the Taliban held.',
+      what: 'Both pages give the same two days in November 2001. On 9 November the Northern Alliance captured Mazar-e-Sharif, called a Taliban stronghold in one account and a loss that made the regime unravel in the other. On 13 November Kabul fell. One page says the capital fell after American airstrikes and ground attacks together with the Northern Alliance. The other places Kabul among several offensives and names towns the timetable does not. Those extra towns are not adopted. The course they share is Mazar-e-Sharif on 9 November, then Kabul on 13 November.',
+      consequence: 'Taliban rule in the two cities did not survive that week. Mazar-e-Sharif was taken first, and Kabul followed on 13 November. One account goes on to a cave battle in the eastern mountains in December. The other goes on to a United Nations resolution and to more cities the day after the capital. The cave battle, the resolution, and those further cities are not in both. The result both support is the loss of Mazar-e-Sharif and of Kabul during that November week.',
+    },
+    university: {
+      cause: 'The two narratives do not open the Afghan autumn in the same register, yet both are already past the September attacks and inside a war to unseat the Taliban. A timeline narrative pairs bombing with later ground action, then marks northern fighters taking a stronghold and, days afterward, the capital. A policy narrative stresses how fast the regime came apart once a northern city fell to local fighters and to the alliance opposing the Taliban. A commander’s name, British aircraft, and an assassination in September are single narratives. What remains is a joint offensive, outside power with Afghan opponents of the Taliban, moving on cities that regime still held.',
+      what: 'The dates that survive in both narratives are 9 November and 13 November 2001, in that order. First the northern fighters took Mazar-e-Sharif. Then Kabul fell. A shorter narrative states the two captures as lines of a timetable, the stronghold and then the capital after strikes from the air and attacks on the ground. A longer narrative sets the first loss as the moment the regime began to unravel, then walks through other towns before it reaches the capital on the 13th. Those intermediate towns are not a shared itinerary. Stripped of them, the action is the fall of Mazar-e-Sharif and, after it, the fall of Kabul.',
+      consequence: 'Neither narrative leaves the Taliban in possession of the capital after 13 November 2001. The stretch that began at Mazar-e-Sharif ended with Kabul in other hands. One narrative continues toward a cave fight in December. The other continues toward diplomats, a transitional administration, and an invitation to peacekeepers. Caves, December, diplomats, and peacekeepers are not the same sequel. No shared sentence names one general for both cities. What both sustain is that the Taliban had lost Mazar-e-Sharif and Kabul before that November was over.',
+    },
+  },
+  sources: [
+    { url: 'https://www.history.com/articles/war-on-terror-timeline', publisher: 'History.com' },
+    { url: 'https://www.cfr.org/articles/us-war-afghanistan', publisher: 'Council on Foreign Relations' },
+  ],
+};
+
 const placed = [
   placePoint(
     'berlin_1989_place',
@@ -2384,6 +2507,17 @@ const placed = [
     114.1582831,
     hongKong1997.sources,
   ),
+  placePoint(
+    'abbottabad_2011_place',
+    'Abbottabad',
+    'abbottabad_2011',
+    '2011-05-02',
+    'United States',
+    'On 2 May 2011 United States forces raided a compound in Abbottabad and killed Osama bin Laden.',
+    34.1436136,
+    73.2132747,
+    abbottabad2011.sources,
+  ),
 ];
 
 
@@ -2457,18 +2591,41 @@ const inchonSeoul1950MarchLinks: EraLink[] = [
   { lineId: 'inchon_seoul_1950_march', eventId: 'inchon_1950', at: 0 },
 ];
 
+const mazarKabul2001March: EraLine = {
+  id: 'mazar_kabul_2001_march',
+  name: 'Mazar-e-Sharif to Kabul',
+  from: '2001-11-09',
+  to: '2001-11-13',
+  domain: 'land',
+  mover: 'Northern Alliance',
+  summary:
+    'On 9 November 2001 the Northern Alliance took Mazar-e-Sharif, and on 13 November Kabul fell.',
+  waypoints: [
+    { name: 'Mazar-e-Sharif', lat: 36.7090366, lng: 67.1114085 },
+    { name: 'Kabul', lat: 34.5269503, lng: 69.1850584 },
+  ],
+  sources: mazarKabul2001.sources,
+};
+
+const mazarKabul2001MarchLinks: EraLink[] = [
+  { lineId: 'mazar_kabul_2001_march', eventId: 'mazar_kabul_2001', at: 0 },
+  { lineId: 'mazar_kabul_2001_march', eventId: 'mazar_kabul_2001', at: 1 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
   inchonSeoul1950March,
   kirkukMosul2003March,
   saigon1975March,
+  mazarKabul2001March,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
   ...falklands1982MarchLinks,
   ...inchonSeoul1950MarchLinks,
   ...kirkukMosul2003MarchLinks,
+  ...mazarKabul2001MarchLinks,
   ...saigon1975MarchLinks,
 ];
 

@@ -1,5 +1,6 @@
 import { SINCE_1945_AMERICAS, SINCE_1945_LINES, SINCE_1945_LINKS } from '@/lib/eras/americas';
 import {
+  abbottabad2011,
   afghanistan1979,
   amirNiazi,
   ashrafGhani,
@@ -27,10 +28,12 @@ import {
   douglasMacarthur,
   dwightDEisenhower,
   entebbe1976,
+  iaDrang1965,
   iran1979,
   jagjitSinghAurora,
   fidelCastro,
   gamalAbdelNasser,
+  haroldMoore,
   harrySTruman,
   hastingsNdlovu,
   hectorPieterson,
@@ -49,6 +52,7 @@ import {
   leopoldoGaltieri,
   mahatmaGandhi,
   manuelNoriega,
+  mazarKabul2001,
   maoZedong,
   margaretThatcher,
   prc1949,
@@ -223,7 +227,7 @@ const ukraine2022Link: EraLink = {
 
 const episode: EraEpisode = {
   id: 'since-1945-wars',
-  title: 'Hungary, Czechoslovakia, Chile, Grenada, Panama, New York, Iraq, Kabul, and Ukraine',
+  title: 'Hungary, Czechoslovakia, Chile, Grenada, Panama, New York, Abbottabad, Iraq, Kabul, and Ukraine',
   monthLabel: 'November 1956 – February 2022',
   events: [
     hungary,
@@ -232,6 +236,7 @@ const episode: EraEpisode = {
     grenada1983,
     panama1989,
     september112001,
+    abbottabad2011,
     baghdad2003,
     kirkukMosul2003,
     kabul2021,
@@ -253,7 +258,7 @@ const episode: EraEpisode = {
   ],
   lines: [
     ...SINCE_1945_LINES,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989']).lines,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'abbottabad_2011']).lines,
     budapest1956Place,
     ukraine2022Place,
   ],
@@ -276,7 +281,7 @@ const episode: EraEpisode = {
   ],
   links: [
     ...SINCE_1945_LINKS,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989']).links,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'abbottabad_2011']).links,
     budapest1956Link,
     ukraine2022Link,
   ],
@@ -334,21 +339,21 @@ const suezBerlinIndia: EraEpisode = {
 
 const israelInchonAfghanistan: EraEpisode = {
   id: 'since-1945-israel-inchon-afghanistan',
-  title: 'Israel, Inchon, and Afghanistan',
-  monthLabel: 'May 1948 – December 1979',
-  events: [israel1948, inchon1950, afghanistan1979],
-  lines: since1945PlacesFor(['israel_1948', 'inchon_1950', 'afghanistan_1979']).lines,
+  title: 'Israel, Inchon, Afghanistan, and Kabul',
+  monthLabel: 'May 1948 – November 2001',
+  events: [israel1948, inchon1950, afghanistan1979, mazarKabul2001],
+  lines: since1945PlacesFor(['israel_1948', 'inchon_1950', 'afghanistan_1979', 'mazar_kabul_2001']).lines,
   figures: [davidBenGurion, douglasMacarthur, babrakKarmal],
-  links: since1945PlacesFor(['israel_1948', 'inchon_1950', 'afghanistan_1979']).links,
+  links: since1945PlacesFor(['israel_1948', 'inchon_1950', 'afghanistan_1979', 'mazar_kabul_2001']).links,
 };
 
 const vietnam1967_1975: EraEpisode = {
   id: 'since-1945-vietnam-1967-1975',
-  title: 'The Six-Day War, Tet, Yom Kippur, Phnom Penh, Saigon, Entebbe, and Tehran',
-  monthLabel: 'June 1967 – February 1979',
-  events: [sixDayWar1967, tetOffensive1968, yomKippur1973, phnomPenh1975, saigon1975, entebbe1976, iran1979],
+  title: 'Ia Drang, the Six-Day War, Tet, Yom Kippur, Phnom Penh, Saigon, Entebbe, and Tehran',
+  monthLabel: 'November 1965 – February 1979',
+  events: [iaDrang1965, sixDayWar1967, tetOffensive1968, yomKippur1973, phnomPenh1975, saigon1975, entebbe1976, iran1979],
   lines: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'yom_kippur_1973', 'phnom_penh_1975', 'saigon_1975', 'entebbe_1976', 'iran_1979']).lines,
-  figures: [],
+  figures: [haroldMoore],
   links: since1945PlacesFor(['six_day_war_1967', 'tet_offensive_1968', 'yom_kippur_1973', 'phnom_penh_1975', 'saigon_1975', 'entebbe_1976', 'iran_1979']).links,
 };
 
