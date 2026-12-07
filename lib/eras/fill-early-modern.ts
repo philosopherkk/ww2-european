@@ -3230,3 +3230,236 @@ export const ramillies1706Place: EraLine = {
 export const ramillies1706Links: EraLink[] = [
   { lineId: 'ramillies_1706_place', eventId: 'ramillies_1706', at: 0 },
 ];
+
+export const malplaquet1709: EraEvent = {
+  id: 'malplaquet_1709',
+  date: '1709-09-11',
+  precision: 'day',
+  title: 'Battle of Malplaquet',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Britain', 'France', 'Austria'],
+  figures: ['duke_of_marlborough', 'prince_eugene', 'marshal_villars'],
+  note: 'One account prints Tournai and the other Tournay. One places the armies across the gap of Malplaquet near Taisnières-sur-Hon. The other places Villars between La Folie and the village of Malplaquet. La Folie is not in both, so the march ends at Malplaquet. Printed strengths do not agree, so none are stated. One account has the armies meet on 10 September and fight the next morning. The other dates the battle 11 September 1709.',
+  mapNote: 'The march runs from Mons, the fortress the Allies were attacking, to Malplaquet, where the armies fought on 11 September 1709.',
+  levels: {
+    primary: {
+      cause: 'After Tournai had fallen, the Allies besieged Mons, and Louis XIV ordered Marshal Villars to prevent the city from being lost.',
+      what: 'On 11 September 1709 the armies fought at Malplaquet, and the Allies defeated the French.',
+      consequence: 'Villars could not keep Mons, and the Allies took that fortress after the battle.',
+    },
+    secondary: {
+      cause: 'Mons was the fortress this stretch of the 1709 campaign turned on. One account has the Allies, just after taking Tournai at the start of September, sitting down before Mons, because the city opened a way into France, and has Louis XIV order Villars to stop the loss. The other has Marlborough, once Tournay was his, advance on Mons, and has Villars move to protect the city. The king’s order is not in that second account. The opening they share is the attack on Mons and Villars sent to cover it.',
+      what: 'The battle was fought on 11 September 1709 at Malplaquet. One account sets the hosts opposite one another across the gap of that name, near Taisnières-sur-Hon, close to the border between France and the Low Countries. The other sets Villars between the villages of La Folie and Malplaquet, in a clearing of the woods, in northern France near the Belgian border. La Folie is named on that page only. Both give Marlborough the Allied command, Villars the French command, and an Allied victory on that day.',
+      consequence: 'Mons was lost to France after the fighting. One account says Villars failed to prevent that loss, and that the Allies went forward again in 1710. The other says the fortress surrendered to the allied armies in the following month, and that the cost of the day was held against Marlborough. The year 1710, and the blame, each belong to a single telling. The shared result is that the Allies took Mons after winning at Malplaquet.',
+    },
+    university: {
+      cause: 'By the late summer of 1709 the war over the Spanish succession had come to a fortress that could open France. Tournai was already taken, a fact both narratives set down before they name the next objective. That objective was Mons. The longer narrative has the Allies invest the city early in September, explains that its capture would let them pass into France, and records an order from Louis XIV that Villars was to stop the loss. The shorter narrative moves faster: Marlborough has taken Tournay, he advances on Mons, and Villars shifts so as to stand in defence of the place. No royal order is printed there. A spelling, Tournai beside Tournay, is the same city. What the narratives establish together is an Allied effort against Mons and Villars as the marshal placed in its way.',
+      what: 'Both narratives date the battle 11 September 1709 and call it Malplaquet. One describes the ground as a gap of that name near Taisnières-sur-Hon, the hosts facing each other there, close to the border then running between France and the southern Netherlands. The other describes a French and Bavarian position pegged in a woodland gap, Villars having chosen to stand between the village of La Folie and the village of Malplaquet, in northern France by the Belgian frontier. The woods, and La Folie, are not a stage both narratives name, so they are not drawn as further towns. Marlborough commanded the Allies and Villars the French in each telling, and each telling gives the day to the Allies. The action retained is that single battle.',
+      consequence: 'Victory on the field did not preserve Mons for France. The longer narrative allows that Villars, having saved his army, may have helped Louis toward better terms later, and still says he failed to prevent the city’s loss, with the Allies moving again in 1710. The shorter narrative states that the fortress surrendered in the next month, and adds that Marlborough was attacked at home for the number of men the day had consumed. Saving the army, the quarrel in London, and the campaign of 1710 are each kept to the narrative that prints them. The consequence both support is an Allied success at Malplaquet followed by the loss of Mons.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Malplaquet', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-malplaquet/', publisher: 'British Battles' },
+  ],
+};
+
+export const marshalVillars: EraFigure = {
+  id: 'marshal_villars',
+  name: 'Marshal Villars',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One account says he was wounded and passed the command on. The other places his line between La Folie and Malplaquet. Both give him command of the French army the Duke of Marlborough defeated at Malplaquet on 11 September 1709, while Mons was the fortress at stake.',
+  bio: {
+    primary: 'Marshal Villars commanded the French army that the Duke of Marlborough defeated at Malplaquet on 11 September 1709.',
+    secondary: 'Marshal Villars was the French commander opposite Marlborough at Malplaquet. He had been sent to stop the Allies taking Mons, and he drew his army up at Malplaquet to cover the city. On 11 September 1709 the Allies defeated him. One account says he was wounded and handed on the command, and that Mons was lost all the same. The other has him stand between two villages in the woods, and has the fortress surrender in the next month. His part in both is the command of the army beaten at Malplaquet while Mons was the prize.',
+    university: 'Villars is the marshal both accounts set over the French at Malplaquet. Marlborough commanded the Allies against him, with Prince Eugene named beside Marlborough in each. One account has Louis XIV order Villars to prevent the loss of Mons after Tournai had fallen, and then has the two armies face each other across the gap of Malplaquet on 11 September 1709. The other has Villars move to protect Mons and take a post between La Folie and Malplaquet. A wound, and the hour at which he gave up the command, are printed once. So is the month in which Mons later surrendered. What the accounts support is that Villars commanded the French army Marlborough defeated at Malplaquet on 11 September 1709, in the fight for Mons.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Malplaquet', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-malplaquet/', publisher: 'British Battles' },
+  ],
+};
+
+export const monsMalplaquet1709: EraLine = {
+  id: 'mons_malplaquet_1709',
+  name: 'Mons to Malplaquet',
+  from: '1709-09',
+  to: '1709-09-11',
+  domain: 'land',
+  mover: 'Britain',
+  summary:
+    'In September 1709 the Allies attacked Mons, and on 11 September they defeated Marshal Villars at Malplaquet.',
+  waypoints: [
+    { name: 'Mons', lat: 50.4549568, lng: 3.9519580 },
+    { name: 'Malplaquet', lat: 50.3197883, lng: 3.8657452 },
+  ],
+  sources: malplaquet1709.sources,
+};
+
+export const monsMalplaquet1709Links: EraLink[] = [
+  { lineId: 'mons_malplaquet_1709', eventId: 'malplaquet_1709', at: 0 },
+  { lineId: 'mons_malplaquet_1709', eventId: 'malplaquet_1709', at: 1 },
+];
+
+export const oudenarde1708: EraEvent = {
+  id: 'oudenarde_1708',
+  date: '1708-07-11',
+  precision: 'day',
+  title: 'Battle of Oudenarde',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Britain', 'France', 'Austria'],
+  figures: ['duke_of_marlborough', 'prince_eugene', 'duke_of_vendome'],
+  note: 'One account dates the battle 11 July 1708 only. The other prints 30 June 1708 old style and equates it with 11 July new style, and its own narrative uses the old-style day. The city is Oudenaarde in one account and Oudenarde in the other. One sends the beaten army toward Ghent. The other follows the pursuit toward Arras. Those later towns are not added to the march. Strengths are not the same figures in both, so none are given.',
+  mapNote: 'The march runs from Ghent, which the French had taken, to Oudenarde, where the armies fought on 11 July 1708.',
+  levels: {
+    primary: {
+      cause: 'In 1708 a French army that had taken Ghent moved on Oudenarde, a crossing of the Scheldt.',
+      what: 'On 11 July 1708 Marlborough’s army met that force near the city and defeated it.',
+      consequence: 'The French were beaten at Oudenarde, and the Allies held the field.',
+    },
+    secondary: {
+      cause: 'The French came to this battle from Ghent, which they had already taken. One account says they seized Bruges and Ghent in a sudden westward move, after which Oudenaarde was the Allied fortress still standing on the Scheldt. The other says that when the citadel of Ghent surrendered, Vendôme could move on Oudenarde, a town that mattered because of its crossing of the Scheldt. Bruges is taken in the same breath as Ghent and is not a later halt. The cause they share is the French advance from Ghent upon Oudenarde.',
+      what: 'The meeting came on 11 July 1708, near the city. One account uses that date alone and has Marlborough force-march to the defence, the armies then meeting close to Oudenaarde. The other prints 30 June 1708, marks the numeral old style, and sets 11 July beside it as new style, with the French crossing the Scheldt north of the town. Vendôme commanded the French, with the Duke of Burgundy, in both. The old-style day is not the date kept here. Both describe Marlborough’s victory at Oudenarde.',
+      consequence: 'The French army lost. One account has it fall back toward Ghent in disorder, the generals disputing the blame, and says night kept it from ruin. The other has it leave the field as darkness came, and sends cavalry after it the next morning as far as the edge of Arras. A retreat on Ghent, and a pursuit to Arras, are not the same road, so neither town is added. The result they share is the French defeat at Oudenarde.',
+    },
+    university: {
+      cause: 'This action sits in the war of the Spanish succession, in a summer when the French had taken the initiative in Flanders. Both narratives begin the approach from Ghent. One has the French strike west and seize Bruges and Ghent, a blow that left Oudenaarde as the remaining Allied stronghold on the Scheldt and so the next object of attack. The other picks up the story at the surrender of Ghent’s citadel and has Vendôme free, from that moment, to move on Oudenarde, which it values as the crossing of the Scheldt. Bruges belongs with the capture of Ghent, not to a further march, and is left off the road. Marlborough is the Allied commander in each narrative. The cause retained is the French movement from Ghent to Oudenarde.',
+      what: 'The day printed in common is 11 July 1708. One narrative gives only that civil date, has Marlborough reach the threatened town by a forced march, and has the armies meet near Oudenaarde. The other narrative is written throughout in old style, so it dates the French crossing of the Scheldt, north of the town, to 30 June 1708, and it states that 11 July is the same day new style. Vendôme and the Duke of Burgundy are the French commanders in both. A village struggle north of the city is told in detail on one page and is not required here. The engagement both narratives give is Marlborough’s defeat of the French at Oudenarde on the shared day.',
+      consequence: 'Defeat of the French is the sequel both narratives allow. One follows the broken army toward Ghent, has the Duke of Burgundy and Vendôme quarrel over fault, and credits nightfall, with broken bridges, for saving the host. The other ends the day in darkness on the field itself and, next morning, has a pursuit that reaches the outskirts of Arras. Those two directions are not combined into one road. What the narratives support together is that the French were beaten at Oudenarde on 11 July 1708.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Oudenarde', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-oudenarde/', publisher: 'British Battles' },
+  ],
+};
+
+export const dukeOfVendome: EraFigure = {
+  id: 'duke_of_vendome',
+  name: 'Duke of Vendôme',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One account dates the battle 11 July 1708 only. The other prints 30 June 1708 old style beside 11 July. Both give him command, with the Duke of Burgundy, of the French army the Duke of Marlborough defeated at Oudenarde.',
+  bio: {
+    primary: 'The Duke of Vendôme commanded the French army that the Duke of Marlborough defeated at Oudenarde on 11 July 1708.',
+    secondary: 'The Duke of Vendôme was a French commander at Oudenarde, beside the Duke of Burgundy. After Ghent had fallen he moved on Oudenarde, and on 11 July 1708 Marlborough’s army defeated the French there. One account has the beaten army fall back toward Ghent, with the two French commanders quarrelling. The other dates the same day 30 June old style and has the army leave the field at nightfall. The life they share is his command of the French whom Marlborough beat at Oudenarde.',
+    university: 'Vendôme is named in both accounts over the French army at Oudenarde, together with the Duke of Burgundy, who is called the nominal commander in one of them. The approach both describe starts from Ghent. One account has that city already taken, and has the French aim next at Oudenaarde, where Marlborough met them on 11 July 1708 and won. The other has Vendôme free to move on Oudenarde once Ghent’s citadel had surrendered, and it equates 30 June 1708 old style with 11 July new style. A quarrel after the defeat, and a pursuit the next morning, are each told once. What the accounts support is that Vendôme commanded on the French side of the army Marlborough defeated at Oudenarde on 11 July 1708.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Oudenarde', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-oudenarde/', publisher: 'British Battles' },
+  ],
+};
+
+export const ghentOudenarde1708: EraLine = {
+  id: 'ghent_oudenarde_1708',
+  name: 'Ghent to Oudenarde',
+  from: '1708',
+  to: '1708-07-11',
+  domain: 'land',
+  mover: 'France',
+  summary:
+    'In 1708 a French army that had taken Ghent moved on Oudenarde, where the Duke of Marlborough defeated it on 11 July.',
+  waypoints: [
+    { name: 'Ghent', lat: 51.0538286, lng: 3.7250121 },
+    { name: 'Oudenarde', lat: 50.8433705, lng: 3.6041443 },
+  ],
+  sources: oudenarde1708.sources,
+};
+
+export const ghentOudenarde1708Links: EraLink[] = [
+  { lineId: 'ghent_oudenarde_1708', eventId: 'oudenarde_1708', at: 0 },
+  { lineId: 'ghent_oudenarde_1708', eventId: 'oudenarde_1708', at: 1 },
+];
+
+export const minden1759: EraEvent = {
+  id: 'minden_1759',
+  date: '1759-08-01',
+  precision: 'day',
+  title: 'Battle of Minden',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Britain', 'France', 'Hanover'],
+  figures: ['ferdinand_of_brunswick', 'marquis_de_contades'],
+  note: 'One account calls Ferdinand a Prussian field marshal. The other calls him Prince Ferdinand of Brunswick and says his first duty was to his king in Prussia while he commanded for Hanover. One places Contades along the Weser around Minden. The other has him reach the Weser and lie at Minden, and has him recross the Weser after the defeat. A village north of the city is named in the second account only, so it is left off. Strengths differ and are not given.',
+  mapNote: 'Minden is the city where Prince Ferdinand of Brunswick defeated Marshal Contades on 1 August 1759.',
+  levels: {
+    primary: {
+      cause: 'In 1759 Marshal Contades held Minden with a French army, and Prince Ferdinand of Brunswick came to fight him.',
+      what: 'On 1 August 1759 Prince Ferdinand of Brunswick defeated Marshal Contades at the city of Minden.',
+      consequence: 'The allied army won the battle, and Contades’s French army was defeated.',
+    },
+    secondary: {
+      cause: 'Contades had brought the French army to Minden before the battle. One account has him in a strong post along the Weser around the city, pausing there before he meant to go on, with Ferdinand the commander who chose to force a fight. The other has him, by the end of July, through to the Weser and lying at Minden, while Hanover was under threat, and has Prince Ferdinand of Brunswick to the north of the city. A threat to Hanover is named once. The cause they share is Contades at Minden and Ferdinand opposed to him.',
+      what: 'The battle was fought on 1 August 1759 at Minden. One account calls Ferdinand a Prussian field marshal and says his allied army defeated the Franco-Saxon army of the Marquis de Contades. The other calls the day an allied victory of British and German regiments over French and Saxon troops, and names the same two generals. A story of roses worn in British hats is told once. Both place the victory at Minden on that day, Ferdinand against Contades.',
+      consequence: 'Contades was beaten. One account records the enemy retiring after the victory, in a letter written from the field. The other says that after the battle he crossed the Weser and withdrew. A town taken in his rear during the approach is named once and is not part of this result. The consequence they share is Ferdinand’s victory and a French departure from Minden.',
+    },
+    university: {
+      cause: 'Minden belongs to the Seven Years’ War, not to a quarrel that began on the morning of the fight. Both narratives find Marshal Contades already at the city with the French army. One has him posted along the Weser, where he had halted to gather the army before pressing his advance, and has Ferdinand decide to bring on a battle rather than wait. The other has the French, by the close of July, fought their way to the Weser, taken towns on the way, and lain down at Minden, with the city of Hanover threatened and Ferdinand’s army camped to the north. The danger to Hanover, and the list of towns taken on the road, are not printed twice, so no earlier town is made a stage. The cause retained is Contades’s occupation of Minden and Ferdinand’s arrival against him.',
+      what: 'The date both narratives print is 1 August 1759, and the place both name is Minden. One narrative styles Ferdinand a field marshal in Prussian service and the Duke of Brunswick, and it gives him the defeat of a Franco-Saxon army under the Marquis de Contades. The other styles him Prince Ferdinand of Brunswick, sets him over British, Hanoverian, Hessian and Prussian troops, and sets Contades over the French and the Saxons. Roses in the hats of certain British regiments, and the names of those regiments, appear in that second narrative alone. Where the wings stood is not told in one form by both. The action common to both is Ferdinand’s victory over Contades at Minden on the shared day.',
+      consequence: 'An allied victory is the end both narratives give the day. One includes a letter from an officer in a British regiment, written on 1 August, which says the enemy retired in haste and calls the result a victory over the French army. The other, in a short sequel, has Contades cross the Weser after the battle and withdraw, and it notes a detachment that had taken a town in the French rear while the battle was fought. That town, and the river crossing of the retreat, are not in both narratives. They are not added. What the two narratives support is that Ferdinand defeated Contades at Minden on 1 August 1759, and that the French army did not stay.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Minden', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-minden/', publisher: 'British Battles' },
+  ],
+};
+
+export const ferdinandOfBrunswick: EraFigure = {
+  id: 'ferdinand_of_brunswick',
+  name: 'Prince Ferdinand of Brunswick',
+  role: 'commander',
+  country: 'Brunswick',
+  allegiance: 'Allies',
+  note: 'One account calls him a Prussian field marshal. The other calls him Prince Ferdinand of Brunswick and places his camp north of Minden. Both give him command of the allied army that defeated Marshal Contades at Minden on 1 August 1759.',
+  bio: {
+    primary: 'Prince Ferdinand of Brunswick commanded the allied army that defeated Marshal Contades at Minden on 1 August 1759.',
+    secondary: 'Prince Ferdinand of Brunswick commanded the allies at Minden. On 1 August 1759 his army defeated the French army of Marshal Contades. One account calls him a Prussian field marshal and has him force the battle while Contades lay along the Weser. The other places his camp north of the city and calls the day his victory. A threat to Hanover is told once. The life they share is his command of the army that beat Contades at Minden.',
+    university: 'Ferdinand is the allied commander both accounts name at Minden. One styles him Prince Ferdinand and a Prussian field marshal, Duke of Brunswick, and gives him the defeat of Contades on 1 August 1759. The other styles him Prince Ferdinand of Brunswick, camps him north of Minden, and credits his army with the victory over Contades’s French and Saxon host. Hanover’s danger is printed in that second account and is not required for the life. Nor is a list of British regiments. What the accounts support is that Ferdinand commanded the allied army which defeated Contades at Minden on 1 August 1759.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Minden', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-minden/', publisher: 'British Battles' },
+  ],
+};
+
+export const marquisDeContades: EraFigure = {
+  id: 'marquis_de_contades',
+  name: 'Marshal Contades',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One account has him posted along the Weser around Minden. The other has him withdraw across the Weser after the defeat. Both give him command of the French army Prince Ferdinand of Brunswick defeated at Minden on 1 August 1759.',
+  bio: {
+    primary: 'Marshal Contades commanded the French army that Prince Ferdinand of Brunswick defeated at Minden on 1 August 1759.',
+    secondary: 'Marshal Contades commanded the French army at Minden. He had brought that army to the city, and on 1 August 1759 Prince Ferdinand of Brunswick defeated him. One account has him posted along the Weser around Minden before the battle. The other has him reach the Weser, lie at Minden, and, after the defeat, cross the river and withdraw. A town taken in his rear is named once. The life they share is his command of the army Ferdinand beat at Minden.',
+    university: 'Contades is the French marshal both accounts set opposite Ferdinand at Minden. One has him halt on the Weser around the city, then lose the battle of 1 August 1759 to an allied army under Ferdinand. The other has him arrive on the Weser by the end of July, threaten Hanover from that position, and withdraw across the river once the day was lost. The threat to Hanover, and the crossing after the battle, are not both required to name his command. Strengths printed for his army do not match and are left out. What the accounts support is that Contades commanded the French army Ferdinand defeated at Minden on 1 August 1759.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Minden', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-minden/', publisher: 'British Battles' },
+  ],
+};
+
+export const minden1759Place: EraLine = {
+  id: 'minden_1759_place',
+  name: 'Minden',
+  from: '1759-08-01',
+  to: '1759-08-01',
+  domain: 'land',
+  mover: 'Brunswick',
+  summary:
+    'On 1 August 1759 Prince Ferdinand of Brunswick defeated Marshal Contades at Minden.',
+  waypoints: [{ name: 'Minden', lat: 52.2881045, lng: 8.9168852 }],
+  sources: minden1759.sources,
+};
+
+export const minden1759Links: EraLink[] = [
+  { lineId: 'minden_1759_place', eventId: 'minden_1759', at: 0 },
+];
