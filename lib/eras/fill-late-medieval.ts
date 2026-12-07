@@ -1764,19 +1764,31 @@ export const legnica1241: EraEvent = {
 
 export const legnica1241Place: EraLine = {
   id: 'legnica_1241_place',
-  name: 'Legnica',
+  name: 'Mongol march from Kraków to Legnica',
   from: '1241-04',
   to: '1241-04',
   domain: 'land',
   mover: 'Mongol Empire',
   summary:
-    'In April 1241 a Mongol column detached from the army directed by Subutai met and destroyed the host of Duke Henry II of Lower Silesia on the ground before Legnica.',
-  waypoints: [{ name: 'Legnica', lat: 51.2081617, lng: 16.1603187 }],
-  sources: legnica1241.sources,
+    'A Mongol column took Kraków, came on to Wrocław, and in April 1241 destroyed Duke Henry II’s army near Legnica.',
+  waypoints: [
+    { name: 'Kraków', lat: 50.0619474, lng: 19.9368564 },
+    { name: 'Wrocław', lat: 51.1089776, lng: 17.0326689 },
+    { name: 'Legnica', lat: 51.2081617, lng: 16.1603187 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Legnica', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261011191018/https://www.worldhistory.org/article/1453/the-mongol-invasion-of-europe/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
 };
 
 export const legnica1241Links: EraLink[] = [
   { lineId: 'legnica_1241_place', eventId: 'legnica_1241', at: 0 },
+  { lineId: 'legnica_1241_place', eventId: 'legnica_1241', at: 1 },
+  { lineId: 'legnica_1241_place', eventId: 'legnica_1241', at: 2 },
 ];
 
 export const nicopolis1396: EraEvent = {
@@ -1815,19 +1827,31 @@ export const nicopolis1396: EraEvent = {
 
 export const nicopolis1396Place: EraLine = {
   id: 'nicopolis_1396_place',
-  name: 'Nikopol',
+  name: 'Crusader march from Vidin to Nicopolis',
   from: '1396-09-25',
   to: '1396-09-25',
   domain: 'land',
-  mover: 'Ottoman Empire',
+  mover: 'Hungary',
   summary:
-    'On 25 September 1396 the army of Bayezid I destroyed the crusaders who had sat down before the Danube fortress of Nicopolis.',
-  waypoints: [{ name: 'Nikopol', lat: 43.7070803, lng: 24.8996563 }],
-  sources: nicopolis1396.sources,
+    'The crusaders received the surrender of Vidin and then of Oryahovo, and were destroyed before the Danube fortress of Nicopolis.',
+  waypoints: [
+    { name: 'Vidin', lat: 43.9857242, lng: 22.8772194 },
+    { name: 'Oryahovo', lat: 43.7346254, lng: 23.9591325 },
+    { name: 'Nikopol', lat: 43.7070803, lng: 24.8996563 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nicopolis', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.medievalists.net/2025/11/le-boucicaut-medieval-french-marshal-byzantium/',
+      publisher: 'Medievalists.net',
+    },
+  ],
 };
 
 export const nicopolis1396Links: EraLink[] = [
   { lineId: 'nicopolis_1396_place', eventId: 'nicopolis_1396', at: 0 },
+  { lineId: 'nicopolis_1396_place', eventId: 'nicopolis_1396', at: 1 },
+  { lineId: 'nicopolis_1396_place', eventId: 'nicopolis_1396', at: 2 },
 ];
 
 export const kosovo1389: EraEvent = {
@@ -1877,4 +1901,31 @@ export const kosovo1389Place: EraLine = {
 
 export const kosovo1389Links: EraLink[] = [
   { lineId: 'kosovo_1389_place', eventId: 'kosovo_1389', at: 0 },
+];
+
+export const kumanovoPristina1389: EraLine = {
+  id: 'kumanovo_pristina_1389',
+  name: 'Ottoman march from Kumanovo to Pristina',
+  from: '1389',
+  to: '1389',
+  domain: 'land',
+  mover: 'Ottoman Empire',
+  summary:
+    'Sultan Murad I’s army marched through Kumanovo to Pristina before the armies met on the Kosovo field.',
+  waypoints: [
+    { name: 'Kumanovo', lat: 42.1359130, lng: 21.7185474 },
+    { name: 'Pristina', lat: 42.6638771, lng: 21.1640849 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kosovo', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.medievalists.net/2026/12/battle-kosovo-ottoman-conquest-balkans/',
+      publisher: 'Medievalists.net',
+    },
+  ],
+};
+
+export const kumanovoPristina1389Links: EraLink[] = [
+  { lineId: 'kumanovo_pristina_1389', eventId: 'kosovo_1389', at: 0 },
+  { lineId: 'kumanovo_pristina_1389', eventId: 'kosovo_1389', at: 1 },
 ];
