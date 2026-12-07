@@ -163,6 +163,19 @@ import {
   newOrleans1815Links,
   andrewJackson,
   edwardPakenham,
+  corunna1809,
+  corunna1809Place,
+  corunna1809Links,
+  johnMoore,
+  soult,
+  albuera1811,
+  albuera1811Place,
+  albuera1811Links,
+  beresford,
+  bussaco1810,
+  bussacoTorresVedras1810,
+  bussaco1810Links,
+  andreMassena,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -642,6 +655,16 @@ const round12: EraEpisode = {
   links: [...copenhagen1801Links, ...wagram1809Links, ...newOrleans1815Links],
 };
 
+const round13: EraEpisode = {
+  id: 'long-nineteenth-round13',
+  title: 'Corunna, Bussaco, and Albuera',
+  monthLabel: 'January 1809 – May 1811',
+  events: [corunna1809, bussaco1810, albuera1811],
+  lines: [corunna1809Place, bussacoTorresVedras1810, albuera1811Place],
+  figures: [johnMoore, soult, beresford, andreMassena],
+  links: [...corunna1809Links, ...bussaco1810Links, ...albuera1811Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13] as EraEpisode[],
 };

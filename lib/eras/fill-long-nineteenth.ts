@@ -3378,3 +3378,229 @@ export const newOrleans1815Place: EraLine = {
 export const newOrleans1815Links: EraLink[] = [
   { lineId: 'new_orleans_1815_place', eventId: 'new_orleans_1815', at: 0 },
 ];
+
+export const corunna1809: EraEvent = {
+  id: 'corunna_1809',
+  date: '1809-01-16',
+  precision: 'day',
+  title: 'Battle of Corunna',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Britain', 'France'],
+  figures: ['john_moore', 'soult'],
+  note: 'One page styles the British commander Lieutenant-General Sir John Moore and the French commander Marshal of the Empire Jean de Dieu Soult. The other styles them Major-General Sir John Moore and Marshal Soult. Those ranks and the personal name are not printed alike, so the battle keeps Sir John Moore and Marshal Soult. One page calls the day a defensive victory. The other says the battle ensured the army’s escape and does not print victory. Strengths are not repeated.',
+  mapNote: 'Elviña, by the Galician port of Corunna, where Marshal Soult’s French corps attacked Sir John Moore’s British army on 16 January 1809.',
+  levels: {
+    primary: {
+      cause: 'Sir John Moore commanded the British army at Corunna, in Galicia, when Marshal Soult brought a French corps against it.',
+      what: 'On 16 January 1809 the fighting was at Elviña, and Sir John Moore died in the battle.',
+      consequence: 'After the battle at Elviña the British army left Corunna by sea, and the general was dead.',
+    },
+    secondary: {
+      cause: 'During the Peninsular War a British army under Sir John Moore retreated to Corunna in Galicia, and Marshal Soult followed with a French corps. The collision was the set battle that closed that retreat, not a patrol met by chance on an inland road. One account gives the French leader a personal name and a longer title. The other stops at Marshal Soult. Those styles are left out. Printed strengths are not the same, so no strength is copied into this opening.',
+      what: 'Both accounts date the action 16 January 1809 and set the fighting at Elviña, a second name each page also gives the battle. Soult’s corps attacked the British line, and Moore died in the course of the fight. One telling calls the wound mortal and says he heard, before he died, that the line had held. The other says he was killed at the moment of success. The hour and the word success are not shared, so only the death is kept.',
+      consequence: 'Transports took the surviving British troops off from Corunna once the fighting ended. One narrative calls that end a defensive success which saved the army at the price of its commander. The other says the action let the army escape from Spain and that the ships afterwards sailed. Success and a completed voyage to a named country are not one claim. The result they support is the departure by sea, together with the death of Sir John Moore.',
+    },
+    university: {
+      cause: 'Two narratives open this Peninsular campaign with Sir John Moore’s British army already fallen back on Corunna in Galicia, and with Marshal Soult’s French corps coming up to attack it. They agree the meeting was a chosen battle at the end of a retreat, not a roadside accident. They do not agree the British rank, one printing lieutenant-general and the other major-general, and they do not agree how far to spell the French title. A list of earlier halts is not the same itinerary on the two sides, so no road is taken from those towns. What both support is Moore’s command at Corunna and Soult’s attack upon that army.',
+      what: 'The calendar day both narratives print is 16 January 1809. Fighting concentrated at Elviña, and the British commander died there while the armies were still fighting. One account walks through a mortal wound, a last order about the village, and news that the French had been held until night. The other records the death at the moment the escape was secured, and it uses Elviña as the battle’s other name rather than narrating the same last order. Night, the last order, and the moment are not merged. No count of guns is adopted. The course held in common is Soult’s attack at Elviña and the death of Sir John Moore.',
+      consequence: 'Each narrative leaves the British army able to quit Corunna by water, and leaves Sir John Moore dead from that battle. They part company on the label. One historian’s sentence, quoted on one page, calls the fight a defensive victory that redeemed the retreat. The other page’s own summary says the battle ensured the escape and does not choose the word victory. A later judgement that neither side gained a great victory appears on one page only. Because those verdicts diverge, none is stated as the close. The consequence kept is the army’s departure by sea from Corunna and Moore’s death on 16 January 1809.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Corunna', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/napoleonic-wars/battle-of-corunna/', publisher: 'British Battles' },
+  ],
+};
+
+export const johnMoore: EraFigure = {
+  id: 'john_moore',
+  name: 'Sir John Moore',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'One page calls him Lieutenant-General Sir John Moore and says he was mortally wounded. The other calls him Major-General Sir John Moore and says he was killed. The rank and the manner of the death are not the same wording, so the life keeps Sir John Moore, the command, and the death at Corunna.',
+  bio: {
+    primary: 'Sir John Moore commanded the British army at Corunna on 16 January 1809, and he died in the battle against Marshal Soult.',
+    secondary: 'Sir John Moore directed the British troops who had retreated to Corunna in Galicia. On 16 January 1809 Marshal Soult’s French corps attacked those troops at Elviña, and Moore died in the battle. The army he had led then left by sea. Both accounts give him the command and the death. A rank printed as lieutenant-general on one page and major-general on the other is not part of the life recorded here.',
+    university: 'Moore is the British officer both narratives place over the army Soult attacked at Corunna on 16 January 1809. One calls him Lieutenant-General Sir John Moore and says a mortal wound killed him after he had learned that his men had withstood the French. The other calls him Major-General Sir John Moore and records his death at the moment the army’s escape was made good, in the fight also named Elviña. The two ranks are not one title, and the last news he is said to have heard is not on both pages, so they are dropped. What remains is his command of that army, his death in the battle, and the troops’ later departure by sea.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Corunna', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/napoleonic-wars/battle-of-corunna/', publisher: 'British Battles' },
+  ],
+};
+
+export const soult: EraFigure = {
+  id: 'soult',
+  name: 'Marshal Soult',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One page calls him Marshal of the Empire Jean de Dieu Soult. The other calls him Marshal Soult. The personal name is not in both, so the life keeps Marshal Soult and the attack at Corunna.',
+  bio: {
+    primary: 'Marshal Soult commanded the French corps that attacked Sir John Moore’s British army at Corunna on 16 January 1809.',
+    secondary: 'Marshal Soult directed the French corps which came against the British army at Corunna. On 16 January 1809 that corps attacked at Elviña, and Sir John Moore died in the battle. The British troops nevertheless left by sea. Both accounts give Soult the attack. A longer personal name, printed on one page, is not part of the command recorded here.',
+    university: 'Soult is the French officer both narratives place over the corps that attacked Sir John Moore at Corunna on 16 January 1809. One styles him Marshal of the Empire Jean de Dieu Soult and follows the attack into the village of Elviña. The other styles him Marshal Soult and pairs him with Moore as the general opposite, in the battle also called Elviña. The personal name and the imperial title’s extra words are not on both pages, so they are omitted. The British army’s departure by sea is kept, because both accounts carry it, and no claim is made that his corps stopped that departure. The life is his command of the attack in which Moore died.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Corunna', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/napoleonic-wars/battle-of-corunna/', publisher: 'British Battles' },
+  ],
+};
+
+export const albuera1811: EraEvent = {
+  id: 'albuera_1811',
+  date: '1811-05-16',
+  precision: 'day',
+  title: 'Battle of Albuera',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Britain', 'Portugal', 'Spain', 'France'],
+  figures: ['beresford', 'soult'],
+  note: 'One page styles the allied commander General Sir William Beresford and calls the result inconclusive. The other styles him Marshal Beresford and calls the day a victory. The rank and that label are not the same, so the battle uses Beresford and does not call the day a victory or a draw. One page names General Joaquín Blake. The other names General Blake. The personal name is not in both, so no Spanish commander is named above. One page dates the French withdrawal to 18 May. The other does not. Strengths are not repeated.',
+  mapNote: 'The village of Albuera, near Badajoz, where Beresford’s British, Portuguese, and Spanish army fought Marshal Soult’s French army on 16 May 1811.',
+  levels: {
+    primary: {
+      cause: 'Beresford led British, Portuguese, and Spanish troops at the village of Albuera, near Badajoz, against Marshal Soult’s French army.',
+      what: 'On 16 May 1811 those armies fought at Albuera during the Peninsular War.',
+      consequence: 'Soult withdrew after the battle and did not relieve the siege of Badajoz.',
+    },
+    secondary: {
+      cause: 'In the Peninsular War Marshal Soult brought a French army toward Badajoz, which a mixed allied force was trying to recover. Beresford commanded the British, Portuguese, and Spanish troops who met him at the village of Albuera. One page styles that commander a general and prints a personal name. The other styles him a marshal and uses the surname alone. The rank is not fixed. The opening they share is that stand against Soult.',
+      what: 'The day both pages give is 16 May 1811. At the village of Albuera the troops under Beresford fought Soult’s army. One account calls the field inconclusive and mentions a Spanish general by a personal name. The other calls the day a victory for the three allied contingents and names that Spaniard only by a surname. Those labels and that personal name are omitted. The course both describe is the battle at the village.',
+      consequence: 'Soult’s army drew off and Badajoz was not relieved by him. Beresford’s troops were still before Badajoz after the fighting. One page dates the French departure to 18 May and says the allies were too worn to pursue. The other sends Soult away to a different city and dates a later raising of the siege to June. Those days and that city are not shared. The result they support is the failed relief and Soult’s withdrawal.',
+    },
+    university: {
+      cause: 'Two narratives set Beresford over a body of British, Portuguese, and Spanish soldiers in the Peninsular War, and Marshal Soult over the French army that marched to relieve Badajoz. They agree the armies met at the village of Albuera, near Badajoz. They do not agree a rank for Beresford, one printing general and a personal name, the other printing marshal and the surname. A Spanish colleague is named in full on one page and by surname on the other, so he is not given a place in the cause. What both support is Beresford’s decision to fight Soult at that village rather than let the relief pass unfought.',
+      what: 'Both narratives date the engagement 16 May 1811 and put it at the village of Albuera, near Badajoz. The allied contingents under Beresford and the French army under Soult fought there. One narrative pauses on a flank march, a thin Spanish line, and heavy loss in particular brigades. The other summarises a hard fight and does not repeat that sequence of brigades. Flank, brigades, and the thin line are therefore omitted. No strength is adopted. The course they describe together is the battle at Albuera on that May day.',
+      consequence: 'Each narrative ends with Soult leaving and with Badajoz still unrelieved by his march. They do not share a word for the day. One prints an inconclusive result and a withdrawal on 18 May, after which the allies were too battered to chase and yet could resume the investment. The other treats the day as a victory, says Soult abandoned the attempt, and dates the raising of the siege to a June day when other French forces drew near. Inconclusive, victory, 18 May, and June are not one close, so they are dropped. The consequence kept is Soult’s withdrawal and his failure to relieve Badajoz.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Albuera', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-albuera/', publisher: 'British Battles' },
+  ],
+};
+
+export const beresford: EraFigure = {
+  id: 'beresford',
+  name: 'Beresford',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'One page calls him General Sir William Beresford. The other calls him Marshal Beresford. The rank and the personal name are not in both, so the life keeps Beresford and the command at Albuera.',
+  bio: {
+    primary: 'Beresford commanded the British, Portuguese, and Spanish army that fought Marshal Soult at Albuera on 16 May 1811.',
+    secondary: 'Beresford directed the mixed army which stood at the village of Albuera, near Badajoz, in the Peninsular War. On 16 May 1811 those British, Portuguese, and Spanish troops fought Marshal Soult’s French army. Soult withdrew and did not relieve Badajoz. Both accounts give Beresford that command. A personal name and a rank, each printed on only one page, are not part of the life recorded here.',
+    university: 'Beresford is the allied officer both narratives place over the British, Portuguese, and Spanish troops at Albuera on 16 May 1811. One calls him General Sir William Beresford and sends him to retake Badajoz before Soult marched to relieve it. The other calls him Marshal Beresford and sets his hard fight against Soult on that May day, with the same three contingents. General and marshal, and the personal name, are not one style, so they are omitted. No table of his losses is copied. What remains is his command at the village and Soult’s failure to relieve Badajoz after the battle.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Albuera', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-albuera/', publisher: 'British Battles' },
+  ],
+};
+
+export const bussaco1810: EraEvent = {
+  id: 'bussaco_1810',
+  date: '1810-09-27',
+  precision: 'day',
+  title: 'Battle of Bussaco',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Britain', 'Portugal', 'France'],
+  figures: ['duke_of_wellington', 'andre_massena'],
+  note: 'One page spells the place Buçaco and Bussaco, and the French commander André Masséna. The other spells the place Busaco and the commander André Massena. The battle uses Bussaco and Massena, and does not treat the accent or the single s as a second man or a second ridge. One page says Wellington was forced off after his flank was turned. The other calls the day his victory and says the retreat to the Lines went on at once. The forcing and the victory are not the same sentence, so the card keeps the failed French attacks and the withdrawal. Strengths are not repeated.',
+  mapNote: 'Bussaco in Portugal, where Wellington’s British and Portuguese army defeated André Massena’s French attacks on 27 September 1810, and the road on toward the Lines of Torres Vedras.',
+  levels: {
+    primary: {
+      cause: 'Wellington placed a British and Portuguese army at Bussaco, in Portugal, against Marshal André Massena’s French army.',
+      what: 'On 27 September 1810 Wellington’s army defeated Massena’s French attacks at Bussaco.',
+      consequence: 'After that fight the British and Portuguese army withdrew to the Lines of Torres Vedras.',
+    },
+    secondary: {
+      cause: 'In the Peninsular War Wellington had drawn a British and Portuguese army onto the high ground at Bussaco, in Portugal, to meet a French invasion under Marshal André Massena. The position was a chosen stand on a ridge, not a meeting found by a foraging party. One page spells the ridge and the marshal with marks the other page does not use. The opening they share is Wellington’s stand against that French army.',
+      what: 'Both accounts include 27 September 1810. At Bussaco the French attacks failed, and Wellington’s army beat them off. One telling counts several assaults up a reverse slope and names subordinate French officers who led them. The other says every attack on the ridge failed and calls the day Wellington’s victory. The slope, the subordinates, and the word victory are not required for the shared course, which is the defeat of Massena’s attacks.',
+      consequence: 'Massena did not break the allied line, and Wellington’s army then left the ridge for the Lines of Torres Vedras. One page says the position was afterwards outflanked, so the withdrawal was forced. The other says the retreat toward Lisbon and those Lines continued as soon as the battle ended, the holding action having done its work. Forced and planned are not one motive. The result they support is the failed attack and the move on to Torres Vedras.',
+    },
+    university: {
+      cause: 'Two narratives bring Wellington, at the head of British and Portuguese troops, onto the ridge of Bussaco in Portugal in the Peninsular War, opposite a French army commanded by Marshal André Massena. They agree he chose that ground and that Massena’s men attacked it. They do not agree the spelling of the ridge or of the marshal’s surname, one page using an accent and a Portuguese form, the other a plainer English form. Subordinate French names appear on one side in the order of the assaults and are not the cause. What both support is Wellington’s decision to fight Massena at Bussaco.',
+      what: 'The shared calendar day is 27 September 1810. French troops attacked the allied line and were defeated. One narrative sets the defenders on a reverse slope, where guns could not easily reach them, and follows two French corps up the hill. The other summarises failed attacks along the ridge and does not print that slope. Corps, slope, and the number of assaults are omitted. No strength is adopted. The course they describe together is Wellington’s defeat of Massena’s attacks at Bussaco on that September day.',
+      consequence: 'Each narrative moves the British and Portuguese army from Bussaco to the Lines of Torres Vedras after the fighting. They do not agree why the move came when it did. One says Massena later outflanked the ridge and that Wellington was forced to withdraw. The other calls Busaco a victory and says the army continued a retreat already aimed at Lisbon and the Lines. Outflanked, forced, and victory are not a shared sentence, so the motive is not fixed. The consequence kept is the failure of the French attacks and the withdrawal to Torres Vedras.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Bussaco', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-busaco/', publisher: 'British Battles' },
+  ],
+};
+
+export const andreMassena: EraFigure = {
+  id: 'andre_massena',
+  name: 'André Massena',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One page spells him Marshal André Masséna. The other spells him Marshal André Massena. The accent is not on both, so the life uses André Massena and the attack at Bussaco.',
+  bio: {
+    primary: 'André Massena commanded the French army whose attacks Wellington’s British and Portuguese troops defeated at Bussaco on 27 September 1810.',
+    secondary: 'André Massena directed the French army that invaded Portugal and attacked Wellington at Bussaco. On 27 September 1810 those attacks failed. Wellington’s British and Portuguese army then withdrew toward the Lines of Torres Vedras. Both accounts give Massena the command of the army that was repulsed. A princely title printed on one page is not part of the life recorded here.',
+    university: 'Massena is the French commander both narratives place over the army that attacked Wellington’s British and Portuguese troops at Bussaco on 27 September 1810. One spells him André Masséna and says the defenders stood on a reverse slope his guns could not easily search. The other spells him André Massena, Prince of Essling, and says the attacks on the ridge failed. The princely title and the slope are not in both, so they are dropped. The accent on the surname is not treated as a different officer. What remains is his command of the attacks Wellington defeated, and the allied withdrawal that followed toward Torres Vedras.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Bussaco', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-busaco/', publisher: 'British Battles' },
+  ],
+};
+
+export const corunna1809Place: EraLine = {
+  id: 'corunna_1809_place',
+  name: 'Elviña',
+  from: '1809-01-16',
+  to: '1809-01-16',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 16 January 1809 Marshal Soult’s French corps attacked Sir John Moore’s British army at Elviña, by Corunna, and Moore died in the battle.',
+  waypoints: [{ name: 'Elviña', lat: 43.3343975, lng: -8.4040300 }],
+  sources: corunna1809.sources,
+};
+
+export const corunna1809Links: EraLink[] = [
+  { lineId: 'corunna_1809_place', eventId: 'corunna_1809', at: 0 },
+];
+
+export const albuera1811Place: EraLine = {
+  id: 'albuera_1811_place',
+  name: 'Albuera',
+  from: '1811-05-16',
+  to: '1811-05-16',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 16 May 1811 Beresford’s British, Portuguese, and Spanish army fought Marshal Soult’s French army at the village of Albuera, near Badajoz.',
+  waypoints: [{ name: 'Albuera', lat: 38.7172388, lng: -6.8239901 }],
+  sources: albuera1811.sources,
+};
+
+export const albuera1811Links: EraLink[] = [
+  { lineId: 'albuera_1811_place', eventId: 'albuera_1811', at: 0 },
+];
+
+export const bussacoTorresVedras1810: EraLine = {
+  id: 'bussaco_torres_vedras_1810',
+  name: 'Bussaco to Torres Vedras',
+  from: '1810-09',
+  to: '1810-09',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'In September 1810 Wellington’s British and Portuguese army defeated André Massena’s French attacks at Bussaco, then withdrew to the Lines of Torres Vedras.',
+  waypoints: [
+    { name: 'Bussaco', lat: 40.3782691, lng: -8.3570931 },
+    { name: 'Torres Vedras', lat: 39.0930856, lng: -9.2607410 },
+  ],
+  sources: bussaco1810.sources,
+};
+
+export const bussaco1810Links: EraLink[] = [
+  { lineId: 'bussaco_torres_vedras_1810', eventId: 'bussaco_1810', at: 0 },
+  { lineId: 'bussaco_torres_vedras_1810', eventId: 'bussaco_1810', at: 1 },
+];
