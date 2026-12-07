@@ -32,6 +32,10 @@ import {
   pelayo,
   battleOfAkroinon740,
   battleOfNineveh627,
+  battleOfCarthage698,
+  siegeOfConstantinople860,
+  battleOfUhud625,
+  muhammad,
   battleOfRiade,
   battleOfRoncevauxPass778,
   battleOfSpercheios997,
@@ -866,6 +870,73 @@ const roundTwentyThree: EraEpisode = {
   links: [{ lineId: 'nineveh_627_place', eventId: 'battle_of_nineveh_627', at: 0 }],
 };
 
+
+const carthage698Place: EraLine = {
+  id: 'carthage_698_place',
+  name: 'Carthage',
+  from: '0698',
+  to: '0698',
+  domain: 'land',
+  mover: 'Muslims',
+  summary: 'In 698 Muslim forces captured Carthage, the last major Byzantine stronghold in North Africa.',
+  waypoints: [{ name: 'Carthage', lat: 36.8548083, lng: 10.3309924 }],
+  sources: battleOfCarthage698.sources,
+};
+
+const roundTwentyFour: EraEpisode = {
+  id: 'carthage-698',
+  title: 'The Fall of Carthage',
+  monthLabel: 'Year 698',
+  events: [battleOfCarthage698],
+  lines: [carthage698Place],
+  figures: [],
+  links: [{ lineId: 'carthage_698_place', eventId: 'battle_of_carthage_698', at: 0 }],
+};
+
+const siegeOfConstantinople860Place: EraLine = {
+  id: 'siege_of_constantinople_860_place',
+  name: 'Constantinople',
+  from: '0860',
+  to: '0860',
+  domain: 'sea',
+  mover: 'Rus',
+  summary: 'In 860 a Russian fleet attacked Constantinople from the sea and failed to take the city.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: siegeOfConstantinople860.sources,
+};
+
+const roundTwentyFive: EraEpisode = {
+  id: 'constantinople-860',
+  title: 'The Rus at Constantinople',
+  monthLabel: 'Year 860',
+  events: [siegeOfConstantinople860],
+  lines: [siegeOfConstantinople860Place],
+  figures: [],
+  links: [{ lineId: 'siege_of_constantinople_860_place', eventId: 'siege_of_constantinople_860', at: 0 }],
+};
+
+const uhud625Place: EraLine = {
+  id: 'uhud_625_place',
+  name: 'Uhud',
+  from: '0625',
+  to: '0625',
+  domain: 'land',
+  mover: 'Mecca',
+  summary: 'In 625 Khalid ibn al-Walid’s Meccan counterattack defeated Muhammad’s army at Mount Uhud, near Medina.',
+  waypoints: [{ name: 'Mount Uhud', lat: 24.5227316, lng: 39.6182613 }],
+  sources: battleOfUhud625.sources,
+};
+
+const roundTwentySix: EraEpisode = {
+  id: 'uhud-625',
+  title: 'The Battle of Uhud',
+  monthLabel: 'Year 625',
+  events: [battleOfUhud625],
+  lines: [uhud625Place],
+  figures: [muhammad],
+  links: [{ lineId: 'uhud_625_place', eventId: 'battle_of_uhud_625', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix] as EraEpisode[],
 };

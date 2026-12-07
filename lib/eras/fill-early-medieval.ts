@@ -1959,3 +1959,123 @@ export const battleOfNineveh627: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Heraclius-Byzantine-emperor', publisher: 'Britannica' },
   ],
 };
+
+export const battleOfCarthage698: EraEvent = {
+  id: 'battle_of_carthage_698',
+  date: '0698',
+  precision: 'year',
+  title: 'The Muslims take Carthage',
+  kind: 'siege',
+  fronts: ['maghreb'],
+  countries: ['Umayyad Caliphate', 'Byzantine Empire'],
+  figures: [],
+  note: 'Both accounts place the fall of Carthage in 698 and say Muslim forces took it from the Byzantines. One calls it the last major stronghold in North Africa. The other names Hasan ibn al-Nu’man, a Byzantine return under John the Patrician, a second siege, and the razing of the walls. A strength of 40,000 is printed once.',
+  mapNote: 'Carthage, on the African coast, the Byzantine city that Muslim forces captured in 698.',
+  levels: {
+    primary: {
+      cause: 'Byzantine power in North Africa still stood on Carthage. In 698 Muslim forces took that city, the last major stronghold on the coast.',
+      what: 'The city fell. Arab troops captured Carthage, and the Byzantine side lost the place that had held the African shore.',
+      consequence: 'Muslim hands held Carthage after 698. Byzantine rule no longer had its last major city in North Africa.',
+    },
+    secondary: {
+      cause: 'The Muslim advance into Africa reached the coast while Carthage was still a Byzantine city. A dated list of world events calls it the last major stronghold of that empire and places the fall in 698. A battle narrative sets the same year at Carthage and records that Arab forces captured it. The cause both pages allow is the decision to take that city from the Byzantines in 698.',
+      what: 'The capture itself is told at two lengths. The short notice says the city falls to the Muslims. The longer page says Arab troops took the walls and opened the gates, and that the old city was then destroyed. A named Arab general, a Byzantine officer who retook the harbour and then abandoned it, and a fight at a neighbouring town are all in that longer page alone. The action kept is the Muslim capture of Carthage in 698.',
+      consequence: 'Byzantine Africa lost the city that one page calls its last major stronghold. The other page calls the fall the end of control over Carthage and, with it, over North Africa. Those two endings are not worded alike, and the destruction of walls, water, and harbours is told once. What remains is a city that had been Byzantine and was Muslim after 698.',
+    },
+    university: {
+      cause: 'The loss of Carthage belongs to 698, when the city was still the Byzantine holding in North Africa that Muslim forces came to take. A chronology of the wider world dates 698 and describes Carthage as the last major Byzantine stronghold in North Africa, then says it falls to the Muslims. A narrative of the fighting dates the same year, locates the city, and records an Arab capture after a siege. Names of the Arab commander and of the Byzantine officer sent to recover the place, a first yielding of the town, a return by sea, and a second investment are particulars of that narrative alone. None of them is required for the shared cause. The cause is the Muslim effort, in 698, to take the Byzantine city of Carthage.',
+      what: 'How the city changed hands is fuller in one book than in the other. The short notice is a single clause: Carthage falls to the Muslims. The battle narrative has Arab forces at the gates, a population that yielded, a Byzantine squadron that broke back in, and a later assault in which the defenders left by ship and the attackers took the walls. Troop totals, the chaining of the harbour, and the order to level the city travel with that narrative and have no partner sentence. They are left out of the common account. What both authorities describe is the capture of Carthage by Muslim forces in 698.',
+      consequence: 'The result is the end of Byzantine possession of the city. One page stops at the fall of the last major stronghold in North Africa. The other follows the capture with the destruction of the old city and treats the day as the close of imperial authority there and across that coast. A later completion of the inland conquest, dated years afterwards, is likewise on one page. Those sequels are not adopted. The consequence the two accounts support is that Carthage, Byzantine at the start of 698, was in Muslim hands when the year was done, and that North Africa no longer had that stronghold.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Carthage_(698)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const siegeOfConstantinople860: EraEvent = {
+  id: 'siege_of_constantinople_860',
+  date: '0860',
+  precision: 'year',
+  title: 'The Rus attack Constantinople',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire', 'Rus'],
+  figures: [],
+  note: 'Both accounts give 860 and an unsuccessful Russian attack on Constantinople by sea. One sends the fleet down the Dnieper from Kiev. The other dates the raid from 18 June to 4 August, counts about 200 vessels, and treats Askold and Dir, with a Kievan start in 866, as a later chronicle error. Those days, that count, and Kiev stay out of the year.',
+  mapNote: 'Constantinople, the Byzantine capital, which a Russian fleet attacked from the sea in 860 and failed to take.',
+  levels: {
+    primary: {
+      cause: 'In 860 a Russian fleet came by sea against Constantinople, the capital of the Byzantine Empire.',
+      what: 'The attackers pillaged the suburbs of the city. The naval assault did not take Constantinople, and it failed.',
+      consequence: 'The capital remained Byzantine. The Russian attack of 860 ended without the fall of Constantinople.',
+    },
+    secondary: {
+      cause: 'Constantinople was the Byzantine capital when a seaborne attack arrived in 860. A chronology says the Russians launched an unsuccessful naval attack on the city after reaching the Black Sea. A siege narrative dates the same year and describes a fleet that entered the straits and began to plunder the suburbs. A departure from Kiev, and a pair of named captains, are not stable across the two pages, so they are not the cause. The cause is the Russian decision to strike the capital from the sea in 860.',
+      what: 'The fighting was a raid on the city rather than a battle in an open field. One page calls the attack unsuccessful. The other has the fleet burn and kill in the suburbs, pass on beyond the city, and then withdraw, with a thanksgiving that the capital had been relieved. A count of ships, the emperor’s absence, and the dates inside June and August are printed once. The action both allow is a naval assault on Constantinople in 860 that did not capture it.',
+      consequence: 'Byzantine government in the capital outlasted the raid. The Russians left without the city. One account is content to call the attack unsuccessful. The other thanks heaven for the city’s relief and does not settle why the fleet went. Later legend about a storm is on that page alone. The result retained is the failed naval attack of 860 and a capital that stayed Byzantine.',
+    },
+    university: {
+      cause: 'The raid of 860 is a naval stroke against the Byzantine seat of power, not a march from a province both pages name. A short chronology has the Russians launch an unsuccessful attack on Constantinople in that year, after a voyage that reached the Black Sea. A longer account of the siege has a fleet in the straits at the opening of the summer, with the emperor and the navy away, and with the suburbs exposed. The route from Kiev, the names attached to the captains, and a rival year in a later chronicle are arguments of single pages, and the longer account itself treats the Kievan names as a faulty memory. Those disputes are not the cause. What both pages establish is that a Russian fleet attacked Constantinople by sea in 860.',
+      what: 'Operations stayed on the water and in the outskirts. The chronology’s word for the outcome is unsuccessful. The siege page narrates pillage of houses, a move into the sea beyond the city, and a withdrawal, then records a sermon of thanks that the capital had been relieved of the threat. No shared sentence gives the size of the fleet, the weapons of the absent navy, or a calendar day. Islands, a patriarch in exile, and the cruelty of the raid are likewise told once. The event held in common is the naval attack on Constantinople and the failure to take the city.',
+      consequence: 'No change of capital followed. Constantinople was still the Byzantine city it had been, and the Russian fleet was gone. One page needs only the word unsuccessful. The other ends the invasion when the threat was lifted and leaves the reason for the retreat open, while later writers supply a storm. That later explanation is not treated as the result. Nor is any claim that the raid began a lasting war, which neither page settles in the same words. The consequence both support is the survival of Constantinople after the naval attack of 860.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Constantinople_(860)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const battleOfUhud625: EraEvent = {
+  id: 'battle_of_uhud_625',
+  date: '0625',
+  precision: 'year',
+  title: 'Khalid defeats Muhammad at Uhud',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Mecca', 'Medina'],
+  figures: ['muhammad', 'khalid_ibn_al_walid'],
+  note: 'Both accounts put the battle in 625 at Uhud, near Medina, with Muhammad leading the Muslims and Khalid ibn al-Walid counterattacking for Mecca. One dates January and gives him seven hundred men against three thousand Meccans. The other dates 23 March and places the camp in a valley north of the city. The month, the day, and those strengths stay out of the year.',
+  mapNote: 'Mount Uhud, north of Medina, where Khalid ibn al-Walid’s Meccan counterattack defeated Muhammad’s army in 625.',
+  levels: {
+    primary: {
+      cause: 'In 625 Muhammad led a Muslim army out from Medina to meet a Meccan force at Uhud.',
+      what: 'Khalid ibn al-Walid rallied the Meccans, counterattacked, and defeated the Muslims. The victory at Uhud went to Mecca.',
+      consequence: 'The Muslims lost at Uhud. Muhammad was wounded and lived, and the Meccan side left with the victory.',
+    },
+    secondary: {
+      cause: 'After an earlier success against Mecca, Muslim fighters wanted an open battle. In 625 Muhammad led them to Uhud, near Medina, against a Meccan army. One page dates the meeting to January and gives him a numbered band of his own. The other dates a Saturday in March and sets the ground in a valley north of the city, beside the mount. The month is not agreed, so the year alone is kept. The cause is his decision to fight the Meccans at Uhud in 625.',
+      what: 'The Meccan line was checked, and then the Muslim order broke. Khalid ibn al-Walid, on the Meccan side, counterattacked and defeated the Muslims. One page says victory went to Mecca and that Muhammad suffered wounds before he reached the safety of the mount. The other says the Muslims did not win, that he was injured, and that the Meccans failed to destroy him and his followers. The fight both describe is Khalid’s counterattack and a Muslim defeat at Uhud.',
+      consequence: 'Mecca had the victory, and Muhammad’s army did not. He survived, wounded, and his community was not wiped out. One account follows him into further raids and a ban on mutilating the dead. The other notes later skirmishes and the Meccan withdrawal. Those sequels differ. The result retained is the defeat at Uhud in 625 and a leader who lived through it.',
+    },
+    university: {
+      cause: 'Uhud sits in the war between Medina and Mecca, after the Muslims had already beaten a Meccan force and while that war was still open. Both accounts put the battle in 625 at Uhud, near Medina, and both give Muhammad command of the Muslim side. A survey dates the day to January and speaks of young fighters who insisted on leaving the safety of the town. A battle narrative dates a Saturday in March and places the camp in a valley north of Medina, under the mount. A count of either army, and the personal name of the Meccan chief who set out, are not printed in both. The cause that survives is Muhammad’s choice to meet the Meccans at Uhud in 625 rather than to stay behind the walls.',
+      what: 'The combat turned on a counterattack. Both pages put Khalid ibn al-Walid on the Meccan side and credit him with the blow that defeated the Muslims. A survey has the Muslim archers leave their post to loot, and then Khalid rallying the Meccans. A battle page has the flank uncovered once the archers moved, and then the same commander’s emergence as the man who turned the day. Muhammad was hurt: wounds in one telling, an injury that took him aside to rest in the other. No common sentence fixes how many fell or how long the melee lasted. The action kept is the Muslim defeat at Uhud and Khalid’s counterattack in 625.',
+      consequence: 'The political result was a Meccan victory that did not end Muhammad’s leadership. One page says victory went to Mecca, that he escaped to the mount, and that he afterwards swore revenge for a kinsman and went on raiding. The other says the Muslims did not win, yet the Meccans had not destroyed him or his followers, and that they withdrew. A kinsman’s death and a dispute over mutilation are developed on a single page. They explain the memory of the day, not a result both narratives state. What they state together is a beaten Muslim force, a wounded leader who survived, and the advantage left with Mecca in 625.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Uhud', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const muhammad: EraFigure = {
+  id: 'muhammad',
+  name: 'Muhammad',
+  role: 'commander',
+  country: 'Medina',
+  allegiance: 'Muslims',
+  note: 'One page dates 23 March 625 and says he was taken aside after an injury. The other dates January 625 and says he suffered multiple wounds. Both have him lead the Muslims at Uhud and survive Khalid’s counterattack.',
+  bio: {
+    primary: 'Muhammad led the Muslims who fought at Uhud, near Medina, in 625. Khalid’s counterattack defeated them. Muhammad was wounded and survived the loss.',
+    secondary: 'Muhammad is the leader both accounts send out from Medina to Uhud in 625, at the head of the Muslim force, against a Meccan army. He chose the open fight rather than the walls of the town. Khalid ibn al-Walid counterattacked for Mecca and beat that force. Muhammad was wounded in the combat and lived. One page dates January. The other dates March. The life they share is his command at Uhud, the defeat, and his survival.',
+    university: 'Muhammad stands in these pages as the commander who took a Muslim army to Uhud in 625 and did not die there. Both accounts place the battle near Medina and give him the decision to leave the town’s protection. Both then put Khalid ibn al-Walid’s counterattack against him and record a Muslim defeat. A survey has him wounded and escaped onto the mount, then raiding again. A battle narrative has him injured and rested, with the Meccans gone and his following not destroyed. Months and strengths are not repeated in a form both pages share, so they stay out of the life. What remains is the man who fought at Uhud, lost the day, and kept his leadership.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Uhud', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+  ],
+};
