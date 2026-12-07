@@ -2240,7 +2240,131 @@ export const mosul2014: EraEvent = {
   ],
 };
 
+export const portSaid1956: EraEvent = {
+  id: 'port_said_1956',
+  date: '1956-11-05',
+  precision: 'day',
+  title: 'British and French forces land at Port Said',
+  kind: 'invasion',
+  fronts: ['africa'],
+  countries: ['United Kingdom', 'France', 'Egypt'],
+  figures: [],
+  note: 'Wikipedia names El Gamil airfield, Raswa, and the officers Butler, Chateau-Jobert, and Moguy, and it prints small casualty counts for the first morning. Britannica’s landing paragraph names only Port Said and Port Fuad on 5 and 6 November. The airfield, Raswa, those officers, and the counts stay out of the account above. Britannica dates a United Nations evacuation of the British and French troops to 22 December; that day is not used above.',
+  mapNote: 'Port Said and Port Fuad, the canal towns where British and French forces landed on 5 and 6 November 1956.',
+  levels: {
+    primary: {
+      cause: 'Egypt had nationalised the Suez Canal, and Israeli forces had already advanced toward the waterway.',
+      what: 'On 5 and 6 November 1956 British and French forces landed at Port Said and at Port Fuad.',
+      consequence: 'The occupation of the canal zone was halted, and those troops did not remain to hold it.',
+    },
+    secondary: {
+      cause: 'The landing had a longer quarrel behind it than a single morning on the beach. Egypt had taken the canal company into its own hands in the summer, and Britain and France moved to regain a say over the waterway. Israel then invaded and pushed toward the canal. The two European governments had demanded a cease-fire, and they then put men ashore. Summer’s seizure, the Israeli advance, and that demand are the setting both accounts give before any soldier reached Port Said.',
+      what: 'The days both pages give for the landing are 5 and 6 November 1956. British and French forces came ashore at Port Said and at Port Fuad and started to occupy the canal zone. One page follows paratroops toward Port Said on the fifth, an attack on Port Fuad that same morning, and marines storming beaches at first light on the sixth. The other states the two towns and the two days in a single sentence. Named officers are not printed twice. The course they share is the landing at those two canal towns.',
+      consequence: 'The foothold did not become a lasting hold on the canal. Opposition grew quickly, abroad and at home, and the Anglo-French action was stopped. One page has a cease-fire announced while men were still moving in Port Said. The other has United Nations resolutions putting a stop to the operation, with the troops taken out in December. The announcement’s hour, the December day, and any count of the wounded are not shared. What remains is a landing that was halted, and a canal zone the two armies did not keep.',
+    },
+    university: {
+      cause: 'Two narratives reach the November shore from the same summer crisis, and they do not inventory that crisis in the same words. One dwells on petroleum moving to Europe and on money refused for a dam. The other dwells on a headquarters in Cyprus and on the decision to drop men a day before the ships arrived. Petroleum, Cyprus, and that change of timetable are each told once. What the narratives sustain together is an Egypt that had seized the canal, an Israeli thrust already moving on it, and a British and French decision to put troops ashore at its northern entrance.',
+      what: 'The calendar both narratives print for the assault is 5 and 6 November 1956. In that span British and French forces landed at Port Said and at Port Fuad. A longer narrative separates the fifth, when parachutists moved on Port Said and a French column struck Port Fuad, from the sixth, when marines came off the beaches into the town and a further French drop fell near Port Fuad in the afternoon. A shorter narrative does not split the hours: it has the two forces landing at the two towns on those two days and beginning to occupy the canal zone. Parachute battalions, helicopter lifts, and the names of colonels are not common property. The shared course is the seizure of Port Said and Port Fuad at the canal’s northern mouth.',
+      consequence: 'Neither narrative leaves the Anglo-French force in possession as a settled fact. The operation was stopped. One narrative has the prime minister call a cease-fire on the sixth, with troops still inside Port Said and the military view that the town had been overrun. The other has domestic opposition and American-backed votes at the United Nations ending the action, then a December withdrawal of the same troops, and an Israeli departure only the following March. Cease-fire wording, the December date, and that later Israeli exit are each told once. What both sustain is that the landing was halted and that Britain and France did not keep the canal zone.',
+    },
+  },
+  sources: [
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Suez-Crisis', publisher: 'Britannica' },
+    { url: 'https://en.wikipedia.org/wiki/Suez_Crisis', publisher: 'Wikipedia' },
+  ],
+};
+
+export const sarajevo1992: EraEvent = {
+  id: 'sarajevo_1992',
+  date: '1992-04-05',
+  precision: 'day',
+  title: 'Bosnian Serb forces besiege Sarajevo',
+  kind: 'siege',
+  fronts: ['balkans'],
+  countries: ['Bosnia and Herzegovina'],
+  figures: [],
+  note: 'Wikipedia also dates shelling to 6 April 1992, the day it gives for international recognition, and it calls 29 February 1996 the day the Bosnian government declared the siege over. Britannica prints one span, 5 April 1992 to 29 February 1996. Death tolls are not the same figure twice and are not used above. Ratko Mladić is named on one page for later command of the besieging army, and he already has a life for Srebrenica, so no second life is added.',
+  mapNote: 'Sarajevo, the capital Bosnian Serb forces surrounded from 5 April 1992 until 29 February 1996.',
+  levels: {
+    primary: {
+      cause: 'Bosnia and Herzegovina was leaving Yugoslavia, and Bosnian Serb forces held the hills above Sarajevo.',
+      what: 'On 5 April 1992 those forces began the siege of Sarajevo and surrounded the capital.',
+      consequence: 'A blockade cut the city off from food and water, and the siege lasted until 29 February 1996.',
+    },
+    secondary: {
+      cause: 'The siege was prepared before the first shells, not improvised on the morning it is dated. Bosnian Serb forces held positions in the hills over Sarajevo as Bosnia and Herzegovina broke from Yugoslavia. One page says the guns were sited before the fighting, on the view that crushing the capital might crush resistance everywhere. The other has those positions already ringing the city when the blockade began. That bet about the rest of the country is not printed twice. What both mark is a capital already under guns in the hills when the siege is dated.',
+      what: 'The opening day both pages give is 5 April 1992. Bosnian Serb forces surrounded Sarajevo and the siege of the city began. One page calls it a prolonged blockade of the capital and has the city encircled from that morning. The other calls it a siege by those forces from that day, after they had occupied the hills and some suburbs. A later day’s shelling, and the names of particular suburbs, are not printed twice. The course they share is the surrounding of Sarajevo by Bosnian Serb forces on 5 April 1992.',
+      consequence: 'The capital was not stormed and finished in a day. The besiegers imposed a blockade that denied Sarajevo food and water, and the militia inside could not break out. One page adds medicine and heating to the list of what was cut. The other names power alongside food and water. Medicine, heating, and power as a separate word are not a common list. Both carry the siege through to 29 February 1996. What remains is a city sealed off, and a siege that ran until that February day.',
+    },
+    university: {
+      cause: 'Two narratives open the siege by looking up at the same hills, and they do not tell the political rupture in the same inventory. One stresses a republic declaring itself out of Yugoslavia, a capital already famous, and gunmen on the streets even before April. The other stresses reinforced artillery built before the fighting, and a bet that if the capital fell the rest of the country might fall with it. Fame, the earlier gunmen, and that bet are each told once. What the narratives sustain together is a Bosnian Serb force already posted above Sarajevo when the war in Bosnia and Herzegovina began.',
+      what: 'The date printed across both narratives is 5 April 1992. From that day Bosnian Serb forces besieged Sarajevo and surrounded the capital. A longer narrative has the blockade begin then, the army of the besiegers ringing the city, and access roads closed. A shorter narrative has the same forces occupy the hills and some suburbs once the conflict started, and settle in because they lacked the numbers to storm the streets. Roads, suburbs, and the shortage of storming troops are not common property. The shared course is the siege of Sarajevo opening on that April day, with the capital surrounded.',
+      consequence: 'Neither narrative lets the city eat and drink as before. Food and water were cut off, and the defenders could not break the ring. One narrative lingers on utilities, on snipers, and on a government declaration that 29 February 1996 was the official end. The other states the close as 29 February 1996 in the same breath as the opening day, and calls the contest one of endurance after the hills had been occupied. Snipers, the declaration, and the word endurance are each told once. What both sustain is a blockade of Sarajevo that lasted until 29 February 1996.',
+    },
+  },
+  sources: [
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Siege-of-Sarajevo', publisher: 'Britannica' },
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Sarajevo', publisher: 'Wikipedia' },
+  ],
+};
+
+export const kigali1994: EraEvent = {
+  id: 'kigali_1994',
+  date: '1994-04-06',
+  precision: 'day',
+  title: 'The president’s aircraft is shot down at Kigali',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Rwanda'],
+  figures: [],
+  note: 'Wikipedia spells the president Juvénal and says everyone aboard was killed. The BBC spells him Juvenal. A French inquiry’s blame of Paul Kagame, and his denial, are not the same finding on both pages, so no commander is named here. The BBC’s count of about 800,000 dead, and a span of 100 days, are not used above.',
+  mapNote: 'Kigali, where President Habyarimana’s aircraft was shot down on 6 April 1994 as it came in to land.',
+  levels: {
+    primary: {
+      cause: 'Rwanda’s Hutu president was flying back to Kigali while Hutu and Tutsi were already bitterly divided.',
+      what: 'On 6 April 1994 his aircraft was shot down above Kigali as it came in to land.',
+      consequence: 'The crash was followed by the genocide of Tutsis, which Hutu extremists then carried through the country.',
+    },
+    secondary: {
+      cause: 'The aircraft did not fall on a quiet country. Rwanda’s president, a Hutu, was returning to the capital while Hutu and Tutsi were already divided, and a peace accord had failed to end the unrest. One page stresses colonial origins of that hatred and a 1993 accord. The other stresses a war in the north and talks held in Tanzania. Colonial origins, the accord’s year, and Tanzania are not printed twice. What both mark is a divided Rwanda, and a Hutu president due to land at Kigali.',
+      what: 'The day both pages give is 6 April 1994. The president’s aircraft was shot down at Kigali. One page says it was hit above Kigali airport. The other says it was shot down as it prepared to land in Kigali, and names the Burundian president aboard. An airport word, a second president, and who fired the missile are not agreed. The course they share is the shooting down of President Habyarimana’s aircraft at Kigali on that day.',
+      consequence: 'The crash did not stay an air disaster. It sparked the genocide against the Tutsi. One page says violence spread from the capital within hours and ran on for months. The other says Hutu extremists used the moment to target Tutsi and moderate Hutu leaders. Hours, the moderate leaders, and any single death toll are not a common list. What remains is the killing of Tutsis that followed the crash at Kigali.',
+    },
+    university: {
+      cause: 'Two narratives bring the president’s aircraft home through a country already divided, and they do not catalogue that quarrel in the same shelf of facts. One dwells on a majority and a minority whose enmity had deepened since colonial rule, and on a peace signed the year before that failed to hold. The other dwells on an invasion from Uganda, a rebel army in the north, and negotiations far from the capital. Colonial rule, Uganda, and the place of the talks are each told once. What the narratives sustain together is a Hutu president returning to Kigali while Hutu and Tutsi power was still in dispute.',
+      what: 'The calendar point printed in both narratives is 6 April 1994. On that day the aircraft carrying President Habyarimana was shot down at Kigali. A shorter narrative has the plane hit above the airport and everyone in the political quarrel blamed for the rocket. A longer narrative has the aircraft preparing to land in the capital, a Burundian president killed with him, and later inquiries that do not agree on who ordered the shot. Airports, the second passenger, and those inquiries are not common property. The shared action is the destruction of the president’s aircraft at Kigali.',
+      consequence: 'Neither narrative treats the wreck as the end of the story. The genocide of the Tutsi followed. One narrative has a campaign of violence leave the capital and run through the country until it subsided months later, and it counts the dead in a figure the other page does not repeat as the same total. The other has extremists fill a power vacuum and strike Tutsi civilians and Hutu opponents of the killing. Months, that total, and the opponents’ label are each told once. What both sustain is a genocide of Tutsis set off by the crash at Kigali.',
+    },
+  },
+  sources: [
+    { url: 'https://www.bbc.com/news/world-africa-13431486', publisher: 'BBC' },
+    { url: 'https://en.wikipedia.org/wiki/Rwandan_genocide', publisher: 'Wikipedia' },
+  ],
+};
+
 const placed = [
+  placePoint(
+    'sarajevo_1992_place',
+    'Sarajevo',
+    'sarajevo_1992',
+    '1992-04-05',
+    'Bosnian Serb forces',
+    'On 5 April 1992 Bosnian Serb forces began the siege of Sarajevo and surrounded the capital.',
+    43.8570713,
+    18.4126147,
+    sarajevo1992.sources,
+  ),
+  placePoint(
+    'kigali_1994_place',
+    'Kigali',
+    'kigali_1994',
+    '1994-04-06',
+    'Rwanda',
+    'On 6 April 1994 President Habyarimana’s aircraft was shot down at Kigali as it came in to land.',
+    -1.9534357,
+    30.1140089,
+    kigali1994.sources,
+  ),
   placePoint(
     'berlin_1989_place',
     'Berlin',
@@ -2765,6 +2889,27 @@ const mazarKabul2001MarchLinks: EraLink[] = [
   { lineId: 'mazar_kabul_2001_march', eventId: 'mazar_kabul_2001', at: 1 },
 ];
 
+
+const portSaid1956March: EraLine = {
+  id: 'port_said_fuad_1956_march',
+  name: 'Port Said to Port Fuad',
+  from: '1956-11-05',
+  to: '1956-11-06',
+  domain: 'land',
+  mover: 'Britain and France',
+  summary: 'On 5 and 6 November 1956 British and French forces landed at Port Said and at Port Fuad.',
+  waypoints: [
+    { name: 'Port Said', lat: 31.2632350, lng: 32.3055050 },
+    { name: 'Port Fuad', lat: 31.2466570, lng: 32.3199019 },
+  ],
+  sources: portSaid1956.sources,
+};
+
+const portSaid1956MarchLinks: EraLink[] = [
+  { lineId: 'port_said_fuad_1956_march', eventId: 'port_said_1956', at: 0 },
+  { lineId: 'port_said_fuad_1956_march', eventId: 'port_said_1956', at: 1 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -2772,6 +2917,7 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   kirkukMosul2003March,
   saigon1975March,
   mazarKabul2001March,
+  portSaid1956March,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -2780,6 +2926,7 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...kirkukMosul2003MarchLinks,
   ...mazarKabul2001MarchLinks,
   ...saigon1975MarchLinks,
+  ...portSaid1956MarchLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
