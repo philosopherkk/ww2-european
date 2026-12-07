@@ -36,6 +36,15 @@ import {
   siegeOfConstantinople860,
   battleOfUhud625,
   muhammad,
+  battleOfToulouse721,
+  battleOfTheCamel656,
+  battleOfTaginae552,
+  aliIbnAbiTalib,
+  aisha,
+  talha,
+  zubayr,
+  narses,
+  totila,
   battleOfRiade,
   battleOfRoncevauxPass778,
   battleOfSpercheios997,
@@ -937,6 +946,66 @@ const roundTwentySix: EraEpisode = {
   links: [{ lineId: 'uhud_625_place', eventId: 'battle_of_uhud_625', at: 0 }],
 };
 
+const toulouse721Place: EraLine = {
+  id: 'toulouse_721_place',
+  name: 'Toulouse',
+  from: '0721',
+  to: '0721',
+  domain: 'land',
+  mover: 'Umayyad Caliphate',
+  summary: 'In 721 a Muslim army was defeated at Toulouse, in the south of France.',
+  waypoints: [{ name: 'Toulouse', lat: 43.6044638, lng: 1.4442433 }],
+  sources: battleOfToulouse721.sources,
+};
+
+const roundTwentySeven: EraEpisode = {
+  id: 'toulouse-721',
+  title: 'The Defeat at Toulouse',
+  monthLabel: 'Year 721',
+  events: [battleOfToulouse721],
+  lines: [toulouse721Place],
+  figures: [],
+  links: [{ lineId: 'toulouse_721_place', eventId: 'battle_of_toulouse_721', at: 0 }],
+};
+
+const camel656Line: EraLine = {
+  id: 'camel_656_line',
+  name: 'Mecca to Basra',
+  from: '0656',
+  to: '0656',
+  domain: 'land',
+  mover: 'Mecca',
+  summary: 'In 656 rebels left Mecca and marched on Basra, where Ali defeated them near the city at the Battle of the Camel.',
+  waypoints: [
+    { name: 'Mecca', lat: 21.4208470, lng: 39.8268690 },
+    { name: 'Basra', lat: 30.4952371, lng: 47.8090981 },
+  ],
+  sources: battleOfTheCamel656.sources,
+};
+
+const roundTwentyEight: EraEpisode = {
+  id: 'camel-656',
+  title: 'The Battle of the Camel',
+  monthLabel: 'Year 656',
+  events: [battleOfTheCamel656],
+  lines: [camel656Line],
+  figures: [aliIbnAbiTalib, aisha, talha, zubayr],
+  links: [
+    { lineId: 'camel_656_line', eventId: 'battle_of_the_camel_656', at: 0 },
+    { lineId: 'camel_656_line', eventId: 'battle_of_the_camel_656', at: 1 },
+  ],
+};
+
+const roundTwentyNine: EraEpisode = {
+  id: 'taginae-552',
+  title: 'Narses at Taginae',
+  monthLabel: 'Year 552',
+  events: [battleOfTaginae552],
+  lines: [],
+  figures: [narses, totila],
+  links: [],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine] as EraEpisode[],
 };

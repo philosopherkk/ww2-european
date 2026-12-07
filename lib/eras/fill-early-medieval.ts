@@ -2079,3 +2079,222 @@ export const muhammad: EraFigure = {
     { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
   ],
 };
+
+
+export const battleOfToulouse721: EraEvent = {
+  id: 'battle_of_toulouse_721',
+  date: '0721',
+  precision: 'year',
+  title: 'A Muslim army is defeated at Toulouse',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Aquitaine', 'Umayyad Caliphate'],
+  figures: [],
+  note: 'One account names Duke Odo, also called Eudes, and says he broke the siege on 9 June 721 and that al-Samh died soon after. The other records a Moorish defeat at Toulouse in 721 and then a governor named Anbasa. The day, the duke, and the slain governor stay out of the year.',
+  mapNote: 'Toulouse, in the south of France, where a Muslim army was defeated in 721.',
+  levels: {
+    primary: {
+      cause: 'Muslim forces had carried a war into the south of France. In 721 that effort met a defeat at the city of Toulouse.',
+      what: 'The Muslim army was defeated at Toulouse. The fight in 721 went against the attackers, and the Moorish force lost.',
+      consequence: 'Toulouse remained beyond that Muslim army after 721. The defeat halted the attempt on the city.',
+    },
+    secondary: {
+      cause: 'A Moorish campaign was pressing through the south of France when the year 721 brought a reverse at Toulouse. One record is a full battle narrative of an army outside the walls. The other is a later survey that mentions the Moorish defeat in a single clause, while explaining why a governor then looked for a victory somewhere else. The cause both allow is the Muslim presence at Toulouse in 721.',
+      what: 'The result at the city was a defeat of the Muslim force. The longer page describes a siege that was broken and names a duke and a slain governor. The shorter page says only that the Moors were defeated at Toulouse. Those extra names and the day inside June are not repeated, so they are not the action. What both pages give is the Moorish defeat at Toulouse in 721.',
+      consequence: 'The Muslim attempt on Toulouse failed. One page follows the survivors and a new governor who wanted to restore morale by a different fight. The other stops once the defeat has been noted, and turns to a rebellion in the mountains. Those sequels are not the same story. The result they both support is that the Muslim army lost at Toulouse in 721.',
+    },
+    university: {
+      cause: 'The clash belongs to the Muslim push out of Iberia into the lands north of the Pyrenees, and both authorities locate a defeat at Toulouse during 721. A battle write-up sets an Umayyad host against the city and treats the year as the moment that host was stopped. A survey of the Islamic centuries uses the same year and the same city as the moment Moorish arms failed, then moves on to a governor’s search for a success that would lift his troops. Command of the defence, a three-month investment, and a calendar day are developed on the battle page alone. They are not required for the cause. The cause is the Muslim operation against Toulouse in 721 and its failure.',
+      what: 'How the day was fought is full in one book and almost bare in the other. The battle narrative has engines, a camp grown careless, and a return that struck the besiegers from outside and from the walls. The survey needs only the clause that the Moors were defeated. Troop tales running into the hundreds of thousands, a letter to a pope, and a miracle of blessed bread travel with the longer book and have no partner sentence. They stay out. The action retained is the defeat of the Muslim army at Toulouse in 721.',
+      consequence: 'Politically the loss closed that road for the attackers. The battle page says the expansion northwards was halted and that raids still touched the south of Gaul afterwards, while serious campaigns toward the north-west were avoided. The survey treats the defeat as the reason a governor sought an easier victory over a mountain revolt. Those endings diverge, and neither is adopted as the whole result. What remains is a Muslim army beaten at Toulouse in 721.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Toulouse_(721)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+
+export const battleOfTheCamel656: EraEvent = {
+  id: 'battle_of_the_camel_656',
+  date: '0656',
+  precision: 'year',
+  title: 'Ali wins the Battle of the Camel',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Rashidun Caliphate', 'Mecca'],
+  figures: ['ali_ibn_abi_talib', 'aisha', 'talha', 'zubayr'],
+  note: 'One page dates 8 December 656 and gives the Meccan rebels about six to nine hundred men. The other dates Ali’s march to the autumn of 656 and gives the rebels three thousand. The day, the autumn, and those strengths stay out of the year. One page has Talha killed in the fight and Zubayr assassinated after he left the field. The other says both men died. Aisha is returned to Medina in one account and escorted toward the Hejaz in the other.',
+  mapNote: 'Mecca, then Basra, the road rebels took in 656 before Ali defeated them near Basra at the Battle of the Camel.',
+  levels: {
+    primary: {
+      cause: 'Rebels set out from Mecca toward Basra in 656. Ali marched to face them, and the quarrel became a battle near the city.',
+      what: 'The Battle of the Camel was fought near Basra. Aisha was with the rebels on the camel that names the day. Ali defeated them, and Talha and Zubayr died in the course of the revolt.',
+      consequence: 'Ali’s victory ended the revolt near Basra. The march from Mecca had failed, and he remained the victor in 656.',
+    },
+    secondary: {
+      cause: 'Companions who had turned against Ali left Mecca and made for Basra in 656. A survey of the Islamic centuries dates his own move toward Iraq to the autumn of that year. A battle narrative places the fighting outside Basra and gives a day in December. The month is not agreed, so the year alone is kept. The cause both pages allow is that rebel march from Mecca toward Basra, and Ali’s choice to meet it.',
+      what: 'The combat takes its name from the camel. Both pages put Aisha with the rebels and connect her with that animal: one says she encouraged the troops from a litter, and the other says she rode the camel for which the day is named. Talks failed and the fighting began. Ali won. Talha and Zubayr died in the course of the revolt, though the pages do not tell the same death for Zubayr. The action kept is Ali’s victory near Basra in 656.',
+      consequence: 'The revolt that had started at Mecca collapsed once Ali had won near Basra. Aisha was sent off afterwards. One page returns her to Medina. The other escorts her toward the Hejaz, so the destination is not one place. A survey says the fall of the camel marked the end of the rebellion. The result they share is Ali’s victory in 656 and a march from Mecca that did not unseat him.',
+    },
+    university: {
+      cause: 'The Battle of the Camel sits inside the crisis that followed Uthman’s killing, when Ali was caliph and a party of companions refused to leave that death unavenged. Both accounts name Zubayr, Talha, and Aisha among those who opposed him, and both send the rebels out of Mecca toward Basra in 656. A survey speaks of an autumn march and of additional supporters waiting in southern Iraq. A battle narrative speaks of Meccan rebels marching on the garrison city, and of the ground outside Basra. Strengths differ sharply and are not repeated, so no figure for either host is stated. The cause that survives is the decision to carry a revolt from Mecca to Basra and Ali’s decision to fight it there in 656.',
+      what: 'The engagement is a civil battle, not a siege of the town. Both authorities place it near or outside Basra, name it for the camel, and give Ali the victory. Aisha’s presence on that animal is common, whether as a woman encouraging her side from a litter or as the rider of the beast the day is called after. Negotiations are said to have failed. Talha’s death and Zubayr’s death are both recorded, yet one narrative has Zubayr leave the field and die afterwards, while the other simply has both men die. Those particulars of the killing stay in the margin. The action held in common is Ali’s defeat of the rebels near Basra in 656.',
+      consequence: 'No change of caliph followed. Ali remained the victor, and the Meccan march on Basra had not removed him. One account sends Aisha back to Medina and treats the hamstrung camel as the signal that the rebellion was over. The other escorts her toward the Hejaz after the fighting and does not use that signal. A later capital at Kufa is developed on the battle page alone. Those sequels are not adopted. What the two authorities support together is a failed revolt, a victory for Ali near Basra, and the year 656.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Camel', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+
+export const battleOfTaginae552: EraEvent = {
+  id: 'battle_of_taginae_552',
+  date: '0552',
+  precision: 'year',
+  title: 'Narses defeats Totila at Taginae',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Byzantine Empire', 'Ostrogoths'],
+  figures: ['narses', 'totila'],
+  note: 'One page dates July 552 and calls the ground Busta Gallorum, near a village of Taginae somewhere north of modern Gualdo Tadino, and says the exact spot is unknown. The other dates the summer of 552 and places the battle in the Apennines near present-day Fabriano. The month and the modern town are not agreed, so the year alone is kept and no town is marked.',
+  mapNote: 'The Battle of Taginae in 552, where Narses defeated the Gothic army and Totila was mortally wounded.',
+  levels: {
+    primary: {
+      cause: 'In 552 Justinian’s general Narses led an army into Italy against Totila, king of the Ostrogoths.',
+      what: 'At the Battle of Taginae the Gothic army was defeated. Totila was mortally wounded in the fighting.',
+      consequence: 'The Gothic force that stood at Taginae was broken. Totila did not survive his wound, and the battle belonged to Narses.',
+    },
+    secondary: {
+      cause: 'Totila had recovered much of Italy for the Ostrogoths when Justinian sent Narses against him. A battle narrative dates the collision to July 552 and has Narses come south after reaching Ravenna. A life of the king dates a decisive engagement to the summer of 552. The month is narrower in one book than in the other, so the year alone is kept. The cause both allow is Narses’s campaign against Totila in 552.',
+      what: 'The fight is the Battle of Taginae. Narses’s army defeated the Goths, and Totila was mortally wounded. One page also calls the ground Busta Gallorum, near a village of Taginae. The other places the same battle in the Apennines near a present-day town that the first page does not use. The modern spot is therefore not the action. What both describe is the Gothic defeat and the king’s mortal wound in 552.',
+      consequence: 'The Gothic army that fought at Taginae did not hold. Totila’s wound was mortal. One page follows Narses on to Rome, which then fell with little resistance, and speaks of the Gothic kingdom dissolving. The other stops at the defeat and the wound. Those sequels are not told twice. The result retained is a broken Gothic host and a king who did not survive Taginae.',
+    },
+    university: {
+      cause: 'Taginae is the engagement that ended Totila’s recovery of Italy. Both accounts give 552, name Narses as the general Justinian sent, and name Totila as the Ostrogoth king on the other side. A battle history has the imperial army assembled on the Adriatic and brought down the peninsula after Ravenna. A royal biography has Narses march around that sea to approach Ravenna from the north, and then fight in the summer. July is printed once. The approaches are not worded as one itinerary, so no road is treated as settled. The cause is Justinian’s decision to send Narses against Totila, and the battle that followed in 552.',
+      what: 'The combat broke the Gothic line. Both pages say the Gothic army was defeated and that Totila was mortally wounded. A longer narrative adds cavalry, a panic in the infantry, and a pursuit. It also offers a second name, Busta Gallorum, and a village of Taginae lying somewhere north of one modern town, while admitting that the exact ground is unknown. The biography instead sets the field in the Apennines near a different present-day town. Because those modern names are not the same, neither is used as the place of the fighting. The event kept is the defeat at Taginae and the mortal wound.',
+      consequence: 'The victory left the Gothic field army shattered and the king dying of his wound. One narrative opens the road to Rome and treats the day as a step toward the end of the Gothic kingdom in Italy. The biography is content with the defeat and the mortal wound, after a reign that had begun when the Goths chose Totila king. Rome’s later fall, a counted slaughter in the pursuit, and the dissolution of the kingdom are not repeated in both books. They stay outside the result. What remains is Narses’s victory at Taginae in 552 and a king who did not leave the field alive.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Taginae', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Totila', publisher: 'Britannica' },
+  ],
+};
+
+
+export const aliIbnAbiTalib: EraFigure = {
+  id: 'ali_ibn_abi_talib',
+  name: 'Ali',
+  role: 'commander',
+  country: 'Rashidun Caliphate',
+  allegiance: 'Ali',
+  note: 'One page calls him the fourth Rashidun caliph and dates 8 December 656. The other calls him the fourth caliph and dates his march to the autumn of 656. Both have him defeat the rebels near Basra at the Battle of the Camel. Strengths stay out of the life.',
+  bio: {
+    primary: 'Ali defeated the rebels near Basra in 656 at the Battle of the Camel, after they had marched from Mecca. He was the victor.',
+    secondary: 'Ali is the caliph both accounts send against rebels who had left Mecca for Basra in 656. The fight near that city is the Battle of the Camel. He tried to avoid a battle between Muslims, and the talks failed. He then defeated Aisha, Talha, and Zubayr. One page dates a day in December and calls him the fourth Rashidun caliph. The other dates his march to the autumn. The life they share is his command at that victory.',
+    university: 'Ali stands in these pages as the caliph who kept his office when companions carried a revolt from Mecca to Basra in 656. Both accounts place the Battle of the Camel near Basra and give him the victory over the party of Aisha, Talha, and Zubayr. A survey has him march in the autumn with a host that slightly outnumbered the rebels, and has him try to avoid a fight of Muslim against Muslim. A battle narrative has him emerge victorious outside the city, with Talha killed in the engagement. Months and strengths are not printed in a form both pages share, so they stay out of the life. What remains is the man who met that march and won at the Camel.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Camel', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+
+export const aisha: EraFigure = {
+  id: 'aisha',
+  name: 'Aisha',
+  role: 'commander',
+  country: 'Mecca',
+  allegiance: 'Rebels',
+  note: 'One page says she encouraged the troops from a camel litter and was sent back to Medina. The other says she rode a red camel and was escorted toward the Hejaz. Both place her with the rebels at the Battle of the Camel near Basra in 656, which Ali won.',
+  bio: {
+    primary: 'Aisha was with the rebels at the Battle of the Camel near Basra in 656, on the camel that gives the day its name. Ali defeated that side.',
+    secondary: 'Aisha is the woman both accounts place with the rebels who left Mecca for Basra in 656. The battle is named for her camel. One page says she encouraged the troops from a litter. The other says she rode a red camel and was escorted away after Ali won. She was not killed. The life they share is her place on that camel, on the side Ali defeated near Basra.',
+    university: 'Aisha is the companion both narratives set on the camel at the battle near Basra in 656, against Ali. A survey says she disliked him, rode in a litter to encourage her troops, and was sent back to Medina after a warrior hamstrung the animal. A battle narrative says the day is named for the red camel she rode, that the rebel army fought to defend her, and that she was escorted toward the Hejaz once Ali had won. The litter, the hamstringing, and the city she returned to are not worded alike, so none of those details is the life. What both affirm is her presence with the rebels on the camel, and her survival of Ali’s victory.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Camel', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+
+export const talha: EraFigure = {
+  id: 'talha',
+  name: 'Talha',
+  role: 'commander',
+  country: 'Mecca',
+  allegiance: 'Rebels',
+  note: 'One page says he was killed in the engagement. The other says he died, with Zubayr, when Ali had won. Both send him from Mecca toward Basra with the rebels in 656.',
+  bio: {
+    primary: 'Talha left Mecca with the rebels who marched on Basra, and he died in the course of the Battle of the Camel in 656.',
+    secondary: 'Talha is one of the companions both accounts name in the revolt against Ali. He left Mecca and went toward Basra with Zubayr and Aisha. At the Battle of the Camel in 656 he died. One page says he was killed in the engagement. The other says he died, without a separate scene. The life they share is that march and his death in the course of the revolt.',
+    university: 'Talha stands with Zubayr and Aisha among the companions who carried a rebellion from Mecca toward Basra in 656. Both accounts include him in that party and record his death in the course of the Battle of the Camel, which Ali won near the city. A battle narrative says he was killed in the engagement, and later discussion on that page disputes who struck him. A survey simply says that he died, together with Zubayr, once the fighting was over. The killer, and any claim that he had pledged to Ali under threat, are not in both books. The life is the man who marched from Mecca and died in that revolt.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Camel', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+
+export const zubayr: EraFigure = {
+  id: 'zubayr',
+  name: 'Zubayr',
+  role: 'commander',
+  country: 'Mecca',
+  allegiance: 'Rebels',
+  note: 'One page says he left the field and was assassinated afterwards. The other says he died with Talha at Ali’s victory. Both include him in the march from Mecca toward Basra in 656.',
+  bio: {
+    primary: 'Zubayr marched with the rebels from Mecca toward Basra and died in the course of the Battle of the Camel in 656, which Ali won.',
+    secondary: 'Zubayr is named with Talha and Aisha in the revolt that left Mecca for Basra. Both accounts say he died in the course of the Battle of the Camel in 656. One says he left the field before the fighting and was assassinated afterwards. The other says he died, with Talha, when Ali had won. The manner is not agreed. The life they share is the march and his death in that revolt.',
+    university: 'Zubayr is one of the companions both pages send from Mecca toward Basra against Ali in 656. The Battle of the Camel near the city ended in Ali’s victory, and both pages include Zubayr among the dead of that revolt. A battle narrative has him leave the field early and die by assassination after he had gone. A survey has him die with Talha at the end, and does not describe a departure. Because those endings disagree, the life does not choose one. What both affirm is that he helped lead the march from Mecca and that he did not survive the revolt of 656.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Camel', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+
+export const narses: EraFigure = {
+  id: 'narses',
+  name: 'Narses',
+  role: 'commander',
+  country: 'Byzantine Empire',
+  allegiance: 'Byzantine Empire',
+  note: 'One page dates July 552 and a road south from Ravenna. The other dates the summer of 552 and a march around the Adriatic. Both have Justinian send him, and both have his army defeat Totila at Taginae, where the king was mortally wounded.',
+  bio: {
+    primary: 'Narses was the general Justinian sent against Totila. In 552 he defeated the Gothic army at the Battle of Taginae, where Totila was mortally wounded.',
+    secondary: 'Narses is the commander both accounts credit with the victory at Taginae in 552. Justinian sent him into Italy against Totila, king of the Ostrogoths. His army defeated the Goths, and Totila was mortally wounded. One page dates July and a road south from Ravenna. The other dates the summer and a march around the Adriatic. The life they share is his command at that defeat.',
+    university: 'Narses is the general both books place at the head of the army Justinian sent against Totila. The Battle of Taginae in 552 is his victory: the Gothic host was defeated and the king was mortally wounded. A campaign narrative has him gather men on the Adriatic, reach Ravenna, and come south. A biography of the king he beat has him march around that sea and fight in the summer near a town the campaign page does not name. Those roads are not one itinerary, and the month is not printed twice, so the life keeps neither. What both affirm is that Narses commanded the winning army at Taginae and that Totila’s wound was mortal.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Taginae', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Totila', publisher: 'Britannica' },
+  ],
+};
+
+
+export const totila: EraFigure = {
+  id: 'totila',
+  name: 'Totila',
+  role: 'commander',
+  country: 'Ostrogoths',
+  allegiance: 'Ostrogoths',
+  note: 'One page dates July 552 and calls the ground Busta Gallorum near Taginae, north of Gualdo Tadino, with the exact spot unknown. The other dates the summer of 552 near Fabriano and says he died in 552. Both have him mortally wounded when Narses defeated the Goths at Taginae.',
+  bio: {
+    primary: 'Totila was the Ostrogoth king defeated at the Battle of Taginae in 552. Narses’s army beat his Goths, and Totila was mortally wounded.',
+    secondary: 'Totila is the Ostrogoth king both accounts place opposite Narses at Taginae in 552. He had won back much of Italy before that battle. The Gothic army was defeated, and he was mortally wounded. One page says the fight was in July. The other says it was in the summer, and that he died in 552. The life they share is his kingship, the defeat, and the mortal wound.',
+    university: 'Totila is the king the Goths chose, and the man both accounts show losing the Battle of Taginae in 552. A battle history has him restore Gothic control, march to meet Narses, and fall mortally wounded when the cavalry attack failed. A biography has him recover central and southern Italy after 541, occupy almost the whole peninsula by the end of 550, and then suffer the defeat in which he was mortally wounded. The month, the village, and the present-day town beside the field are not the same in both books, so the life does not locate him more narrowly than Taginae. What both affirm is the Ostrogoth king whom Narses defeated, and who did not survive that wound.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Taginae', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Totila', publisher: 'Britannica' },
+  ],
+};
