@@ -2120,6 +2120,126 @@ export const mazarKabul2001: EraEvent = {
   ],
 };
 
+export const srebrenica1995: EraEvent = {
+  id: 'srebrenica_1995',
+  date: '1995-07-11',
+  precision: 'day',
+  title: 'Bosnian Serb forces take Srebrenica',
+  kind: 'battle',
+  fronts: ['balkans'],
+  countries: ['Bosnia and Herzegovina'],
+  figures: ['ratko_mladic'],
+  note: 'One page counts more than 20,000 civilians expelled and names Potočari as the village they first fled to. The other gives a range of 25,000 to 30,000 people moved out, a list of 8,372 names, and 370 Dutch peacekeepers, against about 200 in the first account. Those figures are not used above. The village is where civilians took refuge. It is not a second town of the capture.',
+  mapNote: 'Srebrenica, the eastern Bosnian town Ratko Mladić’s forces entered on 11 July 1995.',
+  levels: {
+    primary: {
+      cause: 'Bosnian Serb forces were closing on Srebrenica, a town the United Nations had named a safe area.',
+      what: 'On 11 July 1995 Ratko Mladić entered Srebrenica at the head of those forces.',
+      consequence: 'More than 8,000 Bosniak men and boys were killed, and many other civilians were driven out of the town.',
+    },
+    secondary: {
+      cause: 'The town was under pressure before that July. Both pages treat Srebrenica as a place the United Nations had set apart for protection, and both have Bosnian Serb forces moving against it in the summer of 1995. One page follows an offensive that opened from the south several days earlier. The other compresses the background into a besieged enclave whose defenders could not hold. The opening day of that push, and a code name for it, are not in both. The cause they share is a protected town that Bosnian Serb forces were about to take.',
+      what: 'The date both pages print for the entry is 11 July 1995. Ratko Mladić then came into Srebrenica with the Bosnian Serb army. One page calls him the military leader and has him walk through the town that day. The other calls him a general and has him walk the streets late that afternoon, with the residents already gone. A filmed sentence, and the names of officers beside him, are printed once. The course they share is Mladić inside Srebrenica on 11 July, and the town in his army’s hands.',
+      consequence: 'The capture was followed by mass killing. Both pages say more than 8,000 Bosniak men and boys were slain in and around the town. Civilians were also forced away. One page counts more than 20,000 expelled. The other gives a higher range and a list of names. Those counts are not the same, so none is repeated here. The result both support is the killing of more than 8,000 men and boys, and the expulsion of other civilians from Srebrenica.',
+    },
+    university: {
+      cause: 'Each narrative has already spent the spring on a town that outside powers had promised to shield. A reference narrative traces a cordon, a shortage of food, and an order to make life in the town impossible, then an attack that began from the south. A longer narrative stresses a lightly armed United Nations contingent that could not stop the advance once observation posts fell. Food, the order’s wording, and those posts are single narratives. What both will bear is a designated refuge in eastern Bosnia that Bosnian Serb troops were determined to take.',
+      what: 'The day the narratives share is 11 July 1995, and the place is the town itself. The Bosnian Serb commander, Ratko Mladić, was in Srebrenica. One narrative has him stroll through it and address a camera. The other has a walk through streets that the inhabitants had left, with subordinate commanders in his party. Cameras, subordinates, and the hour of late afternoon fail to appear in matching phrases. The action they share is his entry, and the passing of the town to the force he led.',
+      consequence: 'No narrative leaves the men and boys of the town unharmed after that entry. The killing that followed is put at more than 8,000 by both. Women, children, and the old were sent out of the area. One narrative names a nearby village as the first refuge and then the buses that carried people away. The other stresses handover at a United Nations base and a column that tried to escape through forest. Villages, buses, the base, and the forest are not one itinerary. What remains is a massacre of more than 8,000, and civilians forced from Srebrenica.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Srebrenica_massacre', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Srebrenica-genocide', publisher: 'Britannica' },
+  ],
+};
+
+export const ratkoMladic: EraFigure = {
+  id: 'ratko_mladic',
+  name: 'Ratko Mladić',
+  role: 'general',
+  country: 'Bosnia and Herzegovina',
+  allegiance: 'Bosnian Serb forces',
+  note: 'One page calls him the Bosnian Serb military leader and records a filmed remark as he walked through Srebrenica. The other calls him a general and names officers who walked with him. The remark and those officers are not used above.',
+  bio: {
+    primary: 'Ratko Mladić commanded the Bosnian Serb forces that entered Srebrenica on 11 July 1995, and the killing of Bosniak men and boys followed.',
+    secondary: 'Ratko Mladić is the Bosnian Serb commander both pages place in Srebrenica on 11 July 1995. One calls him the military leader and has him walk through the town that day. The other calls him a general and has him walk streets the residents had already left. A filmed remark, and the officers who walked with him, are each printed once. This life keeps the commander, the town, and the day he entered it.',
+    university: 'Mladić’s part, where these narratives will stand together, is command at the fall of Srebrenica, not a courtroom years later. On 11 July 1995 he was in the town at the head of the Bosnian Serb force. One narrative has him move through it before a camera. The other has the walk take place in streets already emptied, with other generals beside him. Cameras, those generals, and any later sentence are each told once. What remains is the commander who entered Srebrenica that day, as the killing of Bosniak men and boys began.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Srebrenica_massacre', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Srebrenica-genocide', publisher: 'Britannica' },
+  ],
+};
+
+export const fallujah2004: EraEvent = {
+  id: 'fallujah_2004',
+  date: '2004-11-07',
+  precision: 'day',
+  title: 'Coalition forces assault Fallujah',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['United States', 'Iraq', 'United Kingdom'],
+  figures: [],
+  note: 'One page says about 12,000 troops went in on 8 November, after 300,000 civilians had fled, and that shelling came first. The other says the offensive lasted about six weeks and prints casualty totals the first page does not. Those strengths, the flight of civilians, and the tolls are not used above. Both date the campaign from 7 November to 23 December 2004.',
+  mapNote: 'Fallujah, the Iraqi city a United States-led force set out to retake on 7 November 2004.',
+  levels: {
+    primary: {
+      cause: 'Insurgents had held Fallujah since a battle there in the spring of 2004, and the coalition meant to retake the city.',
+      what: 'On 7 November 2004 American, Iraqi, and British forces opened an assault on Fallujah.',
+      consequence: 'The operation ran until 23 December 2004, and the coalition defeated the insurgents inside the city.',
+    },
+    secondary: {
+      cause: 'Fallujah was not a fresh problem in November. A fight that spring had left armed opponents of the occupation in possession of the city, and both pages treat the autumn campaign as the attempt to take it back. One page says foreign volunteers had gathered there after that earlier battle. The other says a local force left in charge had stockpiled weapons and built defences. Volunteers, stockpiles, and the defences are not described twice. The cause they share is a city in insurgent hands, and a coalition decision to assault it.',
+      what: 'The opening day both pages give is 7 November 2004. Forces of the United States, Iraq, and Britain then attacked Fallujah. One page calls the effort a joint campaign and says the assault troops went in the next morning, after shelling. The other calls it an American-led offensive that began on the seventh and names the same three partners. The next morning and the preparatory shelling are not in both. The course they share is the assault on Fallujah opening on 7 November, by American, Iraqi, and British forces.',
+      consequence: 'The city did not stay in insurgent hands. Both pages carry the campaign through to 23 December 2004. One says the insurgents there were crushed, and that they did not again meet the coalition in open combat. The other records a coalition victory and says the operation was officially concluded on that December day. Open combat afterwards, and any count of the dead, are not the same sentence twice. The result they support is the coalition’s defeat of the insurgents in Fallujah by 23 December 2004.',
+    },
+    university: {
+      cause: 'Two narratives open the autumn battle by looking back to the spring, and they do not inventory that earlier fight in the same words. One dwells on fighters and volunteers who remained after a first attempt to clear the city, and on the fear that revolt would spread. The other dwells on a handover to an Iraqi security force that then prepared the streets for a defence. Volunteers, the fear of a spreading revolt, and that handover are each told once. What the narratives sustain together is an occupied country, a city its opponents still held, and a decision to attack.',
+      what: 'The date printed across both narratives is 7 November 2004. From that day a force of the United States, Iraq, and the United Kingdom fought inside Fallujah. A shorter narrative has checkpoints close the city, civilians leave, and the assault begin after bombardment, with the street battle lasting many days. A longer narrative stresses marines and soldiers in the heaviest urban combat they had known in decades. Checkpoints, the departure of civilians, and the bombardment are not common property. The shared course is the November assault on the city by those three partners.',
+      consequence: 'Neither narrative leaves the insurgents in possession at the close. The span they both print runs to 23 December 2004. One narrative says the fighters in the city were largely destroyed, then notes that smaller attacks elsewhere in Iraq went on, and that the city was lost again years later. The other calls the finish a coalition victory on the day the operation was declared over. Later loss of the city, attacks elsewhere, and the victory’s label are not identical. What both sustain is that this assault had beaten the insurgents in Fallujah by 23 December 2004.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Second_Battle_of_Fallujah', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Second-Battle-of-Fallujah', publisher: 'Britannica' },
+  ],
+};
+
+export const mosul2014: EraEvent = {
+  id: 'mosul_2014',
+  date: '2014-06-10',
+  precision: 'day',
+  title: 'Islamic State fighters take Mosul',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Iraq'],
+  figures: [],
+  note: 'One page dates the fighting from 4 June and names Lieutenant General Mahdi al-Gharrawi and Abu Abdulrahman al-Bilawi. The other page is dated 10 June 2014 and speaks of hundreds of jihadists, and of a clash at Rashad near Kirkuk. The opening day, those names, the hundreds, and Rashad are not used above. One page writes ISIL and the other ISIS.',
+  mapNote: 'Mosul, the Iraqi city Islamist fighters overran on 10 June 2014 after government troops fled.',
+  levels: {
+    primary: {
+      cause: 'Islamist fighters had already been striking towns in northern Iraq, and Mosul lay on that path.',
+      what: 'On 10 June 2014 those fighters overran Mosul, and Iraqi troops fled the city.',
+      consequence: 'The army did not keep Mosul, and the government asked parliament to treat the loss as an emergency.',
+    },
+    secondary: {
+      cause: 'The loss of Mosul closed a drive through the north of Iraq, not a raid on one street. One account says the same fighters had been active in the surrounding province for months and had struck other towns in the days before. The other sets the combat inside the city across several days that ended on the tenth. A provincial name, a count of months, and the first of those days are not printed twice. What both mark is an Islamist force already moving in the north, with this city as the place it then seized.',
+      what: 'The day both pages give is 10 June 2014. Fighters of the Islamic State overran Mosul, and soldiers of the Iraqi army left. One page says hundreds of jihadists poured in and that troops fled. The other says the militants controlled much of the city by midday, after the army had been ordered away. Headcounts and the hour of midday are not shared. The course they share is the overrun of Mosul that day, and the flight of the troops who had held it.',
+      consequence: 'Government authority in the city did not survive the flight. One account has the prime minister ask parliament for a state of emergency once vital districts had been seized. The other has the government say parliament would declare that emergency, and that civilians would be armed. Arming civilians, and which districts were called vital, are not in both. The result they support is an emergency declared over the loss, with the fighters left in possession of Mosul.',
+    },
+    university: {
+      cause: 'Two narratives reach the June morning from different shelves of the same northern war. A news narrative has jihadist columns already loose in the province, hitting lesser towns through the preceding week, before they turned on the great city. A reference narrative opens on a six-day combat that began inside the city and ended when its garrison gave way. The province, the lesser towns, and the first morning of that combat are single narratives. What the pages sustain together is an Islamist offensive in northern Iraq that had Mosul as its prize.',
+      what: 'The calendar point printed in both narratives is 10 June 2014. On that day the Islamic State took Mosul. A shorter narrative has troops abandon the city as the attackers overran it, and it names the group in the form used by the day’s bulletins. A longer narrative has soldiers receive an order to retreat and has militants holding much of the streets by the middle of the day. Orders, midday, and the spelling of the group’s name fail to match. Stripped of those extras, the action is the capture of Mosul and the departure of the Iraqi army.',
+      consequence: 'Neither narrative leaves the Iraqi army in charge once the city had fallen. Possession passed to the fighters. Both also record an emergency: one has the prime minister seek it from parliament after saying that vital ground inside the city was gone, and the other has the government promise that parliament would declare it. The prime minister’s verb, the promise to arm residents, and a clash in another town are not a common list. What remains is Mosul in the hands of the Islamic State, and a government treating that loss as an emergency.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Fall_of_Mosul', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-middle-east-27778112', publisher: 'BBC' },
+  ],
+};
+
 const placed = [
   placePoint(
     'berlin_1989_place',
@@ -2517,6 +2637,39 @@ const placed = [
     34.1436136,
     73.2132747,
     abbottabad2011.sources,
+  ),
+  placePoint(
+    'srebrenica_1995_place',
+    'Srebrenica',
+    'srebrenica_1995',
+    '1995-07-11',
+    'Bosnian Serb forces',
+    'On 11 July 1995 Ratko Mladić’s Bosnian Serb forces entered Srebrenica.',
+    44.1063188,
+    19.2952783,
+    srebrenica1995.sources,
+  ),
+  placePoint(
+    'fallujah_2004_place',
+    'Fallujah',
+    'fallujah_2004',
+    '2004-11-07',
+    'United States',
+    'On 7 November 2004 a United States-led force opened an assault on Fallujah that ran until 23 December.',
+    33.3532137,
+    43.7875674,
+    fallujah2004.sources,
+  ),
+  placePoint(
+    'mosul_2014_place',
+    'Mosul',
+    'mosul_2014',
+    '2014-06-10',
+    'Islamic State',
+    'On 10 June 2014 Islamist fighters overran Mosul, and Iraqi troops fled the city.',
+    36.3415843,
+    43.1291386,
+    mosul2014.sources,
   ),
 ];
 

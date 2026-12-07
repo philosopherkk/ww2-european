@@ -53,6 +53,10 @@ import {
   mahatmaGandhi,
   manuelNoriega,
   mazarKabul2001,
+  fallujah2004,
+  mosul2014,
+  srebrenica1995,
+  ratkoMladic,
   maoZedong,
   margaretThatcher,
   prc1949,
@@ -227,7 +231,7 @@ const ukraine2022Link: EraLink = {
 
 const episode: EraEpisode = {
   id: 'since-1945-wars',
-  title: 'Hungary, Czechoslovakia, Chile, Grenada, Panama, New York, Abbottabad, Iraq, Kabul, and Ukraine',
+  title: 'Hungary, Czechoslovakia, Chile, Grenada, Panama, Srebrenica, New York, Fallujah, Mosul, Abbottabad, Iraq, Kabul, and Ukraine',
   monthLabel: 'November 1956 – February 2022',
   events: [
     hungary,
@@ -235,10 +239,13 @@ const episode: EraEpisode = {
     chile1973,
     grenada1983,
     panama1989,
+    srebrenica1995,
     september112001,
     abbottabad2011,
     baghdad2003,
     kirkukMosul2003,
+    fallujah2004,
+    mosul2014,
     kabul2021,
     ukraine,
     ...SINCE_1945_AMERICAS.map((event) =>
@@ -258,7 +265,7 @@ const episode: EraEpisode = {
   ],
   lines: [
     ...SINCE_1945_LINES,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'abbottabad_2011']).lines,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014']).lines,
     budapest1956Place,
     ukraine2022Place,
   ],
@@ -274,6 +281,7 @@ const episode: EraEpisode = {
     salvadorAllende,
     ronaldReagan,
     manuelNoriega,
+    ratkoMladic,
     margaretThatcher,
     leopoldoGaltieri,
     jeremyMoore,
@@ -281,7 +289,7 @@ const episode: EraEpisode = {
   ],
   links: [
     ...SINCE_1945_LINKS,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'abbottabad_2011']).links,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014']).links,
     budapest1956Link,
     ukraine2022Link,
   ],
