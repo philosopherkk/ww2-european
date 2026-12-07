@@ -1974,3 +1974,140 @@ export const frederickIi: EraFigure = {
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
 };
+
+export const sagrajas1086: EraEvent = {
+  id: "sagrajas_1086",
+  date: "1086",
+  precision: "year",
+  title: "Battle of Sagrajas",
+  kind: "battle",
+  fronts: ["iberia"],
+  countries: ["León", "Almoravids"],
+  figures: ["alfonso_vi", "yusuf_ibn_tashfin"],
+  note: "The battle narrative dates the fight to 23 October 1086, also calls it Zalaca or Zallaqah, and places it north of Badajoz. It styles Alfonso VI king of Castile as well as of León, and spells the Almoravid king Yusuf ibn Tashfin. The year list dates only 1086, spells him Yusuf ibn Tashfm, and says Arab princes of Spain helped. The October day, Badajoz, Zalaca, Castile, and the carts of heads are not in both.",
+  levels: {
+    primary: {
+      cause: "Alfonso VI of León met Yusuf, the Almoravid king, who had the help of Muslim rulers in Spain.",
+      what: "In 1086 Yusuf’s Almoravids defeated Alfonso VI at the Battle of Sagrajas.",
+      consequence: "Alfonso VI was beaten at Sagrajas. The victory belonged to Yusuf and the Almoravids.",
+    },
+    secondary: {
+      cause: "A monarch of León, Alfonso VI, came against Muslim rulers in Spain who stood with the Almoravids of North Africa. That help put Yusuf, their king, on the same ground. A day within the year, a town said to lie north of the fighting, and a second kingdom in Alfonso’s title are each printed once. The step the notices share is his meeting, in 1086, with the Almoravid king those rulers supported.",
+      what: "The Battle of Sagrajas is where the defeat fell. Yusuf’s host beat Alfonso VI in 1086. One notice tells a long fight and a second name for the ground. The year list tells the defeat and then a display of heads, which the other notice does not require. No total of men is copied. The course that stands is Yusuf’s victory over Alfonso VI at Sagrajas in that year, with the Muslim rulers of Spain on his side.",
+      consequence: "The field remained with the Almoravids. Alfonso VI had been defeated, and the push he had made was checked at Sagrajas. Anything claimed about carts of heads, or about a town just north of the ground, belongs to a single notice. Later campaigns are a sequel. What remains is a lost battle for Alfonso and a gained one for Yusuf’s Almoravids in 1086.",
+    },
+    university: {
+      cause: "Alfonso VI is the sovereign of León whom these records set opposite the Almoravids in 1086. Muslim rulers in Spain, pressed by his success, gave their help to that North African power, and its king, Yusuf, came. The longer narrative calls those rulers taifas and builds the correspondence that brought the host across. The year list speaks of Arab princes and of help given on the day. Those labels are not the same, so neither label is the cause. What both records support is his collision, as sovereign of León, with an Almoravid king whom Muslim rulers in Spain supported.",
+      what: "Sagrajas is the battle in which Alfonso VI was defeated. The year is 1086, and Yusuf commanded the Almoravid side. One narrative dates an October day, offers further names for the ground, and sets the field north of a city the year list never mentions. The shorter list stresses the defeat itself and a spectacle afterwards that the battle narrative does not print. Strengths of either host stay out. The action both records will bear is Yusuf’s defeat of Alfonso VI at Sagrajas in 1086, Muslim rulers from Spain standing with the Almoravids.",
+      consequence: "Losing Sagrajas cost Alfonso VI the field and stopped the advance those pages have been following. Yusuf’s Almoravids held the ground. A display meant to advertise the victory, and a claim that the dynasty already ruled much of Spain, are each printed once and are not required here. Fighting in later years is another story. The result that remains is narrower: at Sagrajas in 1086 the Almoravid king had beaten Alfonso VI, and the Muslim rulers who had given that help had their champion’s victory.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Sagrajas", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const yusufIbnTashfin: EraFigure = {
+  id: "yusuf_ibn_tashfin",
+  name: "Yusuf ibn Tashfin",
+  role: "ruler",
+  country: "Almoravids",
+  allegiance: "Almoravids",
+  note: "The battle narrative spells him Yusuf ibn Tashfin and calls him king of the Almoravid army. The year list spells him Yusuf ibn Tashfm, says he became king of the Almoravids, and records the defeat of Alfonso VI at Sagrajas. The last letters of the name are not the same. The life uses the battle narrative’s spelling and the deed both pages give.",
+  bio: {
+    primary: "Yusuf, king of the Almoravids, defeated Alfonso VI of León at the Battle of Sagrajas in 1086.",
+    secondary: "He was the Almoravid king brought against Alfonso VI when Muslim rulers in Spain asked his power in North Africa for help. In 1086 he defeated that monarch at Sagrajas. A day within the year and a second spelling of his name belong to single notices. The life they share is the Almoravid king who beat Alfonso VI at Sagrajas in 1086.",
+    university: "Yusuf is the Almoravid king both records set over the victory at Sagrajas in 1086. One spells the name in the form used on the battle narrative and calls him king of the army that crossed from North Africa. The year list spells the ending of the name differently and says he defeated Alfonso VI with help from princes in Spain. The letters that differ, a spectacle after the fight, and an October day are not common. What both affirm is his command of the Almoravids and his defeat of Alfonso VI at Sagrajas in 1086.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Sagrajas", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const kiev1240: EraEvent = {
+  id: "kiev_1240",
+  date: "1240",
+  precision: "year",
+  title: "Sack of Kiev",
+  kind: "siege",
+  fronts: ["eastern_europe"],
+  countries: ["Mongols", "Kiev"],
+  figures: ["batu_khan"],
+  note: "The siege narrative dates the operation from 28 November to 6 December 1240, names Subutai and a garrison commander, and says the sack let Batu Khan go on toward central Europe. The year list says only that in 1240 the Mongol general Batu Khan, under Ogodei, sacked Kiev, and it adds conquests in Russia, Hungary, and Poland. The days, Subutai, Ogodei, and those wider conquests are not in both.",
+  mapNote: "Kiev is the city Batu Khan’s Mongols sacked in 1240, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "Batu Khan, a Mongol general, brought his army against the city of Kiev.",
+      what: "In 1240 the Mongols under Batu Khan sacked Kiev and took the city.",
+      consequence: "Kiev fell to the Mongols. Batu Khan’s army had sacked it, and the city was theirs.",
+    },
+    secondary: {
+      cause: "The Mongol general Batu Khan is the commander these notices name against Kiev. In 1240 his army reached that city. A span of days inside the year, a prince said to stand above him, and the lands his host is said to have mastered already are not the same in both notices, so none of those extras is the cause. The setting they share is Batu Khan’s Mongol attack on Kiev in 1240.",
+      what: "Sack is the event the notices agree on. At Kiev in 1240 a Mongol army under Batu Khan took the city. One notice tells a siege of several weeks and a plundered town. The year list says he sacked Kiev. No total of the fallen is copied. The course that stands is the Mongol capture of Kiev in that year, with Batu Khan in command.",
+      consequence: "The city did not hold. Kiev passed to the Mongols when Batu Khan’s army sacked it in 1240. A westward road after the sack, and a list of countries already overrun, appear in single notices and are not used. What remains is a city taken. The Mongol attack closed when Kiev fell to Batu Khan.",
+    },
+    university: {
+      cause: "Batu Khan is the Mongol general these records name at the head of the attack on Kiev. The year is 1240. Nothing here depends on a senior khan said to authorise him, or on a tally of realms already overrun, because those preliminaries are not in both records. The longer narrative builds a siege that opened late in the year. The year list opens on the sack itself. The cause both records support is his decision, as that Mongol general, to throw his army against Kiev in 1240.",
+      what: "Kiev is where the city was taken. A Mongol army under Batu Khan sacked it in 1240. One record stretches the operation across the last days of November and the first days of December, and it speaks of plunder. The other compresses the same blow into a sack and does not print those days. Because the days are not shared, the capture is told by the year alone. No tally of either host is copied. The action that remains is Batu Khan’s sack of Kiev in 1240.",
+      consequence: "The city’s fall is the result both records affirm. Kiev was sacked, and the Mongols held it, with Batu Khan the general named for the blow. One record then sends him on toward central Europe. The other attaches a wide conquest of neighbouring lands to the same sentence. The onward march and that wider list are left aside. What both records affirm is the loss of Kiev to the Mongols in 1240 under Batu Khan, the sack completed and the city in their hands.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const batuKhan: EraFigure = {
+  id: "batu_khan",
+  name: "Batu Khan",
+  role: "commander",
+  country: "Mongols",
+  allegiance: "Mongols",
+  note: "The siege narrative calls him Batu Khan and dates the fall of Kiev between 28 November and 6 December 1240. The year list calls him a Mongol general and says that in 1240, under Ogodei, he sacked Kiev. The days and Ogodei’s authority are not in both.",
+  bio: {
+    primary: "Batu Khan, a Mongol general, sacked the city of Kiev in 1240 and took it for the Mongols.",
+    secondary: "He was the Mongol general whose army took Kiev in 1240. The city was sacked, and it passed to the Mongols under his command. A prince said to stand above him, and a list of lands already overrun, are not in both notices. The life they share is the general who sacked Kiev in 1240.",
+    university: "Batu Khan is the name both records use for the Mongol general who sacked Kiev in 1240. The longer narrative builds a siege that closed in December and then a road toward central Europe. The year list compresses the war into the sack itself and into conquests it attaches to the same sentence. The days, the senior name, and those wider conquests are not common. What both affirm is his command of the Mongol army that sacked Kiev in 1240 and left the city in Mongol hands.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const baghdad1258: EraEvent = {
+  id: "baghdad_1258",
+  date: "1258",
+  precision: "year",
+  title: "Sack of Baghdad",
+  kind: "siege",
+  fronts: ["asia"],
+  countries: ["Mongols"],
+  figures: [],
+  note: "The siege narrative dates the fall to early 1258, names Hulegu, calls the city the Abbasid capital, and gives a winter span of days. The year list says that in 1258 the Mongols captured Baghdad and ended Seljuk rule in Iraq. Hulegu, the Abbasids, the Seljuks, and the days are not in both.",
+  mapNote: "Baghdad is the city the Mongols captured in 1258, so the point sits on the city itself.",
+  levels: {
+    primary: {
+      cause: "A Mongol army came against Baghdad, the great city that still stood in their path.",
+      what: "In 1258 the Mongols captured Baghdad. The city fell and was sacked.",
+      consequence: "Baghdad was in Mongol hands. The capture ended the city’s defence, and the sack followed.",
+    },
+    secondary: {
+      cause: "Mongol power had reached the region of Baghdad by 1258, and an army was sent against the city. The captain’s personal name is printed in one notice only, so no officer is asserted. A day within the year, and the dynasty said to have ended, belong to one notice only. The setting the notices share is a Mongol attack on Baghdad in 1258.",
+      what: "Capture is the event the notices agree on. In 1258 a Mongol army took Baghdad and sacked it. One notice tells a siege of a few weeks and then the fall. The year list says the Mongols captured the city. No total of soldiers or of the dead is copied. The course that stands is the Mongol capture and sack of Baghdad in that year.",
+      consequence: "The city did not survive as it had been. Baghdad fell to the Mongols in 1258, and the sack followed the capture. Which older realm is said to have ended with the city, and the fate of its ruler, are each printed once and are not used. What remains is Baghdad taken and sacked by the Mongols in 1258.",
+    },
+    university: {
+      cause: "Baghdad in 1258 was the city a Mongol army was sent to take. These records do not share a captain’s name, and they do not agree on which dynasty fell with the walls, so neither the officer nor the dynasty is the cause. The longer narrative builds provocations and a march that closed on the capital. The year list opens on the capture itself. The cause both records support is the Mongol decision to attack Baghdad in 1258 and to carry that attack through to the city.",
+      what: "The operation closed when Baghdad changed hands. A Mongol army captured the city in 1258 and sacked it. One narrative stresses a siege measured in weeks, a winter day, and a ruler put to death. The year list stresses capture and does not print that day or that death. Because they do not share those details, the capture is told as the work of a Mongol army in 1258, not as the deed of one named officer. No tally of the host is copied. The action that remains is the Mongol capture and sack of Baghdad in 1258.",
+      consequence: "Losing Baghdad cost the city its independence under the blow both records describe. The Mongol army held it after the sack. A wider claim about which realm ended, and a count of the people killed, are each printed once and are not required here. Later campaigns are another story. The result that remains is narrower: Baghdad had been captured and sacked by the Mongols in 1258, and the defence of the city had failed.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};

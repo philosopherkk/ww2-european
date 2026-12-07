@@ -61,6 +61,11 @@ import {
   urbanIi,
   williamTheLion,
   yamen1279,
+  sagrajas1086,
+  yusufIbnTashfin,
+  kiev1240,
+  batuKhan,
+  baghdad1258,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -618,6 +623,32 @@ const jerusalem1229Point = battlePoint(
   jerusalem1229.sources,
 );
 
+const kiev1240Point = battlePoint(
+  'kiev_1240_place',
+  'Kiev',
+  'kiev_1240',
+  '1240',
+  'Mongols',
+  'In 1240 the Mongol general Batu Khan sacked Kiev.',
+  50.4500336,
+  30.5241361,
+  'land',
+  kiev1240.sources,
+);
+
+const baghdad1258Point = battlePoint(
+  'baghdad_1258_place',
+  'Baghdad',
+  'baghdad_1258',
+  '1258',
+  'Mongols',
+  'In 1258 a Mongol army captured Baghdad and sacked the city.',
+  33.3061701,
+  44.3872213,
+  'land',
+  baghdad1258.sources,
+);
+
 const askalon1099Point = battlePoint(
   'askalon_1099_place',
   'Ascalon',
@@ -885,6 +916,33 @@ export const HIGH_MEDIEVAL = {
       lines: [jerusalem1229Point.line],
       figures: [frederickIi],
       links: jerusalem1229Point.links,
+    },
+    {
+      id: 'sagrajas-1086',
+      title: 'Battle of Sagrajas',
+      monthLabel: '1086',
+      events: [sagrajas1086],
+      lines: [],
+      figures: [alfonsoVi, yusufIbnTashfin],
+      links: [],
+    },
+    {
+      id: 'kiev-1240',
+      title: 'Sack of Kiev',
+      monthLabel: '1240',
+      events: [kiev1240],
+      lines: [kiev1240Point.line],
+      figures: [batuKhan],
+      links: kiev1240Point.links,
+    },
+    {
+      id: 'baghdad-1258',
+      title: 'Sack of Baghdad',
+      monthLabel: '1258',
+      events: [baghdad1258],
+      lines: [baghdad1258Point.line],
+      figures: [],
+      links: baghdad1258Point.links,
     },
   ] as EraEpisode[],
 };
