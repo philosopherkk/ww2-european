@@ -187,6 +187,16 @@ import {
   badajoz1812Place,
   badajoz1812Links,
   philippon,
+  rolica1808,
+  rolica1808Place,
+  rolica1808Links,
+  delaborde,
+  fuentes1811,
+  fuentes1811Place,
+  fuentes1811Links,
+  orthez1814,
+  orthez1814Place,
+  orthez1814Links,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -686,6 +696,16 @@ const round14: EraEpisode = {
   links: [...vimeiro1808Links, ...douro1809Links, ...badajoz1812Links],
 };
 
+const round15: EraEpisode = {
+  id: 'long-nineteenth-round15',
+  title: 'Roliça, Fuentes de Oñoro, and Orthez',
+  monthLabel: 'August 1808 – February 1814',
+  events: [rolica1808, fuentes1811, orthez1814],
+  lines: [rolica1808Place, fuentes1811Place, orthez1814Place],
+  figures: [delaborde],
+  links: [...rolica1808Links, ...fuentes1811Links, ...orthez1814Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15] as EraEpisode[],
 };

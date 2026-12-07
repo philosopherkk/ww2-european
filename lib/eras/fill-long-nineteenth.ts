@@ -3794,3 +3794,171 @@ export const badajoz1812Place: EraLine = {
 export const badajoz1812Links: EraLink[] = [
   { lineId: 'badajoz_1812_place', eventId: 'badajoz_1812', at: 0 },
 ];
+
+export const rolica1808: EraEvent = {
+  id: 'rolica_1808',
+  date: '1808-08-17',
+  precision: 'day',
+  title: 'Battle of Roliça',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Britain', 'Portugal', 'France'],
+  figures: ['duke_of_wellington', 'delaborde'],
+  note: 'One page styles the French commander General of Division Henri François Delaborde. The other styles him General Henri-François Delaborde and also General Delaborde. The rank and the personal name are not printed alike, so the battle keeps Delaborde. One page says the French retired in good order until their discipline broke. The other says they were forced to retreat. Those closes are not the same. Strengths are not repeated.',
+  mapNote: 'The village of Roliça in Portugal, where Sir Arthur Wellesley’s Anglo-Portuguese army defeated Delaborde’s French division on 17 August 1808.',
+  levels: {
+    primary: {
+      cause: 'During the Peninsular War Sir Arthur Wellesley led British and Portuguese troops against Delaborde’s French division at the village of Roliça.',
+      what: 'On 17 August 1808 Wellesley’s army defeated that French division at Roliça in Portugal.',
+      consequence: 'Delaborde’s men did not hold the village, and the French division left the field at Roliça.',
+    },
+    secondary: {
+      cause: 'A British and Portuguese force under Sir Arthur Wellesley had taken post to meet the French division which Delaborde still kept in Portugal, on the road toward Lisbon. The collision was a prepared fight at a village, not a chance encounter of foraging parties. One telling calls that French leader a general of division and gives him a personal name. The other calls him a general and prints the surname with a hyphenated given name. Rank and the personal name are omitted. What the accounts share is Wellesley’s stand against Delaborde.',
+      what: 'Both accounts set the fighting on 17 August 1808 at Roliça. Wellesley’s men drove off the French division. One page has Delaborde begin on ground to the north of the village. The other has him fall back from Obidos onto that ground before the attack. Those earlier moves are not the day’s fighting. The course they describe together is the repulse of Delaborde’s division.',
+      consequence: 'Delaborde did not keep the position, and his soldiers were thrown back. One page has the French retire in good order until their discipline failed. The other records that they were forced off the field and does not print that good order. The manner of the departure stays out. The result kept is the failure of the French stand at Roliça.',
+    },
+    university: {
+      cause: 'Two narratives place Sir Arthur Wellesley, with British and Portuguese soldiers, opposite a French division commanded by Delaborde in Portugal during the Peninsular War. They agree he chose to fight while moving on Lisbon, at a village on that road. They do not agree a rank, one printing general of division with a personal name and the other printing general beside a hyphenated form. A list of battalions appears on one side and is not the cause. What both support is Wellesley’s decision to meet Delaborde at Roliça.',
+      what: 'The calendar day printed in each narrative is 17 August 1808. French troops were attacked and defeated. One narrative follows a retirement that began in good order and then lost its discipline. The other summarises a forced retreat from the field and does not use that phrase about order. No count of men is adopted. The course held in common is Wellesley’s defeat of Delaborde’s division on that August day.',
+      consequence: 'Each narrative leaves Delaborde’s division beaten at Roliça. They part company on how the French left. One says they retired in good order and then lost their discipline. The other stops at a forced retreat from the field, without that phrase about order. Because the leaving is not the same, its manner is not stated. The consequence kept is the defeat of the French division on 17 August 1808.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roli%C3%A7a', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-rolica/', publisher: 'British Battles' },
+  ],
+};
+
+export const delaborde: EraFigure = {
+  id: 'delaborde',
+  name: 'Delaborde',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One page calls him General of Division Henri François Delaborde. The other calls him General Henri-François Delaborde and also General Delaborde. The rank and the personal name are not printed alike, so the life keeps Delaborde and the defeat at Roliça.',
+  bio: {
+    primary: 'Delaborde commanded the French division that Sir Arthur Wellesley’s British and Portuguese troops defeated at Roliça on 17 August 1808.',
+    secondary: 'Delaborde directed the French division which stood at the village of Roliça during the Peninsular War. On 17 August 1808 the British and Portuguese attack succeeded and his men were beaten. Both accounts give him that command. A personal name and a rank, printed differently on each page, are not part of the life recorded here.',
+    university: 'Delaborde is the French officer both narratives place over the division Wellesley defeated at Roliça on 17 August 1808. One styles him a general of division and gives a personal name, then follows his men back from a hill. The other styles him a general and records the retreat from the field, with a hyphen in the given name. The personal name, the ranks, and the hill are not printed alike, so they are dropped. What remains is his command of the division the British and Portuguese troops repulsed.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roli%C3%A7a', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-rolica/', publisher: 'British Battles' },
+  ],
+};
+
+export const fuentes1811: EraEvent = {
+  id: 'fuentes_1811',
+  date: '1811-05-03',
+  precision: 'day',
+  title: 'Battle of Fuentes de Oñoro',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Britain', 'Portugal', 'France'],
+  figures: ['duke_of_wellington', 'andre_massena'],
+  note: 'One page spells the French commander Marshal André Masséna. The other spells him Marshal André Massena. The accent is not on both, so the battle uses Massena. One page calls the allied army Anglo-Portuguese. The other adds a Spanish contingent to the British and Portuguese. That contingent is not in both. One page says Wellington left his line of retreat exposed. The other says a later escape from Almeida undid much of the success. Strengths are not repeated.',
+  mapNote: 'The village of Fuentes de Oñoro, where Wellington’s army fought Marshal André Massena from 3 to 5 May 1811 and checked a French attempt to relieve Almeida.',
+  levels: {
+    primary: {
+      cause: 'Wellington placed an Anglo-Portuguese army at the village of Fuentes de Oñoro to stop Marshal André Massena relieving the fortress of Almeida.',
+      what: 'From 3 to 5 May 1811 the armies fought at Fuentes de Oñoro, and the French did not break through to Almeida.',
+      consequence: 'Massena’s attempt to relieve Almeida failed, and Wellington’s army still held the village.',
+    },
+    secondary: {
+      cause: 'In the Peninsular War Wellington drew British and Portuguese troops onto a border village to block a French army under Marshal André Massena. The object of that army was the fortress of Almeida, still held by a French garrison. The meeting was a chosen stand, not a collision of patrols. One page spells the marshal’s surname with an accent the other page omits. The accent is not treated as a second officer. The opening they share is Wellington’s decision to fight Massena at Fuentes de Oñoro.',
+      what: 'Both accounts include 3 May 1811 and 5 May 1811 in the fighting at the village. Massena’s men attacked, and they did not open a road through to Almeida. One telling walks through a walled church and named brigades in the streets. The other summarises a hard fight to prevent the relief and does not repeat those streets. The church and the brigades are omitted. The course they describe together is the check on the relief.',
+      consequence: 'Almeida was not relieved by the attack, and the French army did not carry the village. One page says Wellington had accepted a risk to his line of retreat in order to cover every road to the fortress. The other records his anger that a later escape from Almeida undid much of the success, without that sentence about the roads. The risk and the later escape stay out. The result kept is the failed relief.',
+    },
+    university: {
+      cause: 'Two narratives set Wellington over British and Portuguese soldiers in the Peninsular War, and Marshal André Massena over the French army that marched to relieve Almeida. They agree the allies stood at the village of Fuentes de Oñoro, on the border, rather than let that march pass unfought. They do not agree the spelling of the marshal’s surname, one page using an accent. A Spanish contingent is named on one page only, so it is not part of the cause. What both support is Wellington’s stand against Massena’s attempt on the fortress.',
+      what: 'The dated span both narratives print runs from 3 May 1811 to 5 May 1811. On those days the French army attacked the village and failed to reach Almeida. One narrative pauses on light companies in the streets, a walled church, and Scottish regiments sent to restore the line. The other records the position on a stream and the purpose of stopping the relief, without that sequence of regiments. Streets, church, and regiments are therefore omitted. No strength is adopted. The course they describe together is the battle at Fuentes de Oñoro and the check on Almeida.',
+      consequence: 'Each narrative ends with Almeida still unrelieved by Massena’s attack. They do not share a word for the day. One prints a check on the French and a line of retreat left exposed. The other treats the fight as hard and says a garrison’s later escape from the fortress took away much of what the battle had gained. Exposed, escape, and that judgement are not one close, so they are dropped. The consequence kept is the failure of the relief.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Fuentes_de_O%C3%B1oro', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-fuentes-de-onoro/', publisher: 'British Battles' },
+  ],
+};
+
+export const orthez1814: EraEvent = {
+  id: 'orthez_1814',
+  date: '1814-02-27',
+  precision: 'day',
+  title: 'Battle of Orthez',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Britain', 'Portugal', 'France'],
+  figures: ['duke_of_wellington', 'soult'],
+  note: 'One page styles the allied commander Field Marshal Lord Wellington and gives the French commander the personal name Jean-de-Dieu. The other styles Wellington a marquess and the French commander Marshal Soult. The extra styles and the personal name are not in both. One page says the retreat began in good order and ended in a scramble. The other says the French army was defeated and driven back across the Adour. Strengths are not repeated.',
+  mapNote: 'The town of Orthez, on the Gave de Pau in south-western France, where Wellington’s army defeated Marshal Soult on 27 February 1814.',
+  levels: {
+    primary: {
+      cause: 'Wellington led British and Portuguese troops against Marshal Soult’s French army at the town of Orthez, in south-western France.',
+      what: 'On 27 February 1814 those armies fought at Orthez, and Soult’s army was defeated.',
+      consequence: 'The French army was driven from its ground at Orthez after Wellington’s attack.',
+    },
+    secondary: {
+      cause: 'In the Peninsular War Wellington brought British and Portuguese soldiers against Marshal Soult, who had drawn a French army to the town of Orthez on the Gave de Pau. The operation was a set battle for that town, not an open skirmish on the march. One page also styles the allied commander a field marshal and a lord. The other styles him a marquess. The extra styles are left out. The opening they share is the attack on Soult’s army.',
+      what: 'Both accounts date the battle 27 February 1814 and place it at Orthez. Wellington’s troops attacked, and the French army was beaten. One telling says Soult was compelled to retreat. The other says his army was defeated and driven back. The wording of that departure is not one sentence. The course they describe together is the defeat at Orthez.',
+      consequence: 'Soult’s army did not hold Orthez. Wellington’s attack drove the French from the town. One page says Soult was compelled to retreat, at first in good order and then in a scramble. The other says the French army was defeated and driven back across another river. The good order, the scramble, and that second river are omitted. The result they support is the French defeat at Orthez.',
+    },
+    university: {
+      cause: 'Two narratives set Wellington over British and Portuguese soldiers, and Marshal Soult over the French army standing at Orthez in south-western France. They agree the allies attacked the town rather than leave Soult’s line unfought. They do not agree a personal name for Soult, one printing Jean-de-Dieu and the other the title and surname alone. A longer allied style, field marshal and lord on one page and marquess on the other, is likewise not one form. What both support is Wellington’s decision to fight Soult at Orthez.',
+      what: 'Each narrative dates the action to 27 February 1814 and puts it at the town of Orthez, beside the Gave de Pau. The French army was attacked and defeated. One account follows a withdrawal that began in good order and ended in a scramble. The other records a defeat and a drive away from the town, without that scramble. Order and the scramble are omitted. No table of losses is copied. The course they describe together is Wellington’s defeat of Soult at Orthez.',
+      consequence: 'Each narrative ends with Soult’s army beaten and no longer holding the town of Orthez. They do not share the shape of the departure. One prints prisoners taken after the retreat lost its cohesion. The other sends the beaten army back across the Adour. Prisoners and that further river are left out. The consequence kept is the French defeat at Orthez on 27 February 1814.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Orthez', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-orthez/', publisher: 'British Battles' },
+  ],
+};
+
+export const rolica1808Place: EraLine = {
+  id: 'rolica_1808_place',
+  name: 'Roliça',
+  from: '1808-08-17',
+  to: '1808-08-17',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 17 August 1808 Sir Arthur Wellesley’s British and Portuguese army defeated Delaborde’s French division at the village of Roliça in Portugal.',
+  waypoints: [{ name: 'Roliça', lat: 39.3136813, lng: -9.1838008 }],
+  sources: rolica1808.sources,
+};
+
+export const rolica1808Links: EraLink[] = [
+  { lineId: 'rolica_1808_place', eventId: 'rolica_1808', at: 0 },
+];
+
+export const fuentes1811Place: EraLine = {
+  id: 'fuentes_1811_place',
+  name: 'Fuentes de Oñoro',
+  from: '1811-05-03',
+  to: '1811-05-05',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'From 3 to 5 May 1811 Wellington’s army fought Marshal André Massena at the village of Fuentes de Oñoro and stopped the French relief of Almeida.',
+  waypoints: [{ name: 'Fuentes de Oñoro', lat: 40.5885229, lng: -6.8132385 }],
+  sources: fuentes1811.sources,
+};
+
+export const fuentes1811Links: EraLink[] = [
+  { lineId: 'fuentes_1811_place', eventId: 'fuentes_1811', at: 0 },
+];
+
+export const orthez1814Place: EraLine = {
+  id: 'orthez_1814_place',
+  name: 'Orthez',
+  from: '1814-02-27',
+  to: '1814-02-27',
+  domain: 'land',
+  mover: 'Britain',
+  summary: 'On 27 February 1814 Wellington’s British and Portuguese troops defeated Marshal Soult’s French army at the town of Orthez.',
+  waypoints: [{ name: 'Orthez', lat: 43.4874963, lng: -0.7738363 }],
+  sources: orthez1814.sources,
+};
+
+export const orthez1814Links: EraLink[] = [
+  { lineId: 'orthez_1814_place', eventId: 'orthez_1814', at: 0 },
+];
