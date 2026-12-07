@@ -78,6 +78,12 @@ import {
   tariqIbnZiyad,
   verdun843,
   ziyadIbnSalih,
+  battleOfDara530,
+  belisarius,
+  siegeOfSyracuse878,
+  battleOfGarigliano915,
+  johnX,
+  albericOfSpoleto,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -926,13 +932,16 @@ const roundTwentyFive: EraEpisode = {
 
 const uhud625Place: EraLine = {
   id: 'uhud_625_place',
-  name: 'Uhud',
+  name: 'Medina to Uhud',
   from: '0625',
   to: '0625',
   domain: 'land',
-  mover: 'Mecca',
-  summary: 'In 625 Khalid ibn al-Walid’s Meccan counterattack defeated Muhammad’s army at Mount Uhud, near Medina.',
-  waypoints: [{ name: 'Mount Uhud', lat: 24.5227316, lng: 39.6182613 }],
+  mover: 'Medina',
+  summary: 'In 625 Muhammad led his army from Medina to Mount Uhud, where Khalid ibn al-Walid’s counterattack defeated the Muslims.',
+  waypoints: [
+    { name: 'Medina', lat: 24.4711530, lng: 39.6111216 },
+    { name: 'Mount Uhud', lat: 24.5227316, lng: 39.6182613 },
+  ],
   sources: battleOfUhud625.sources,
 };
 
@@ -943,7 +952,10 @@ const roundTwentySix: EraEpisode = {
   events: [battleOfUhud625],
   lines: [uhud625Place],
   figures: [muhammad],
-  links: [{ lineId: 'uhud_625_place', eventId: 'battle_of_uhud_625', at: 0 }],
+  links: [
+    { lineId: 'uhud_625_place', eventId: 'battle_of_uhud_625', at: 0 },
+    { lineId: 'uhud_625_place', eventId: 'battle_of_uhud_625', at: 1 },
+  ],
 };
 
 const toulouse721Place: EraLine = {
@@ -1006,6 +1018,60 @@ const roundTwentyNine: EraEpisode = {
   links: [],
 };
 
+const dara530Place: EraLine = {
+  id: 'dara_530_place',
+  name: 'Dara',
+  from: '0530',
+  to: '0530',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  summary: 'In 530 Belisarius defeated a Sasanian army at Dara.',
+  waypoints: [{ name: 'Dara', lat: 37.1779497, lng: 40.9528942 }],
+  sources: battleOfDara530.sources,
+};
+
+const roundThirty: EraEpisode = {
+  id: 'dara-530',
+  title: 'Belisarius at Dara',
+  monthLabel: 'Year 530',
+  events: [battleOfDara530],
+  lines: [dara530Place],
+  figures: [belisarius],
+  links: [{ lineId: 'dara_530_place', eventId: 'battle_of_dara_530', at: 0 }],
+};
+
+const syracuse878Place: EraLine = {
+  id: 'syracuse_878_place',
+  name: 'Syracuse',
+  from: '0878',
+  to: '0878',
+  domain: 'land',
+  mover: 'Arabs',
+  summary: 'In 878 the Arabs captured Syracuse, on the east coast of Sicily.',
+  waypoints: [{ name: 'Syracuse', lat: 37.0315752, lng: 15.2124277 }],
+  sources: siegeOfSyracuse878.sources,
+};
+
+const roundThirtyOne: EraEpisode = {
+  id: 'syracuse-878',
+  title: 'The Fall of Syracuse',
+  monthLabel: 'Year 878',
+  events: [siegeOfSyracuse878],
+  lines: [syracuse878Place],
+  figures: [],
+  links: [{ lineId: 'syracuse_878_place', eventId: 'siege_of_syracuse_878', at: 0 }],
+};
+
+const roundThirtyTwo: EraEpisode = {
+  id: 'garigliano-915',
+  title: 'The Garigliano',
+  monthLabel: 'August 915',
+  events: [battleOfGarigliano915],
+  lines: [],
+  figures: [johnX, albericOfSpoleto],
+  links: [],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo] as EraEpisode[],
 };

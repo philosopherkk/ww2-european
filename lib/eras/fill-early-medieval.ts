@@ -2038,7 +2038,7 @@ export const battleOfUhud625: EraEvent = {
   countries: ['Mecca', 'Medina'],
   figures: ['muhammad', 'khalid_ibn_al_walid'],
   note: 'Both accounts put the battle in 625 at Uhud, near Medina, with Muhammad leading the Muslims and Khalid ibn al-Walid counterattacking for Mecca. One dates January and gives him seven hundred men against three thousand Meccans. The other dates 23 March and places the camp in a valley north of the city. The month, the day, and those strengths stay out of the year.',
-  mapNote: 'Mount Uhud, north of Medina, where Khalid ibn al-Walid’s Meccan counterattack defeated Muhammad’s army in 625.',
+  mapNote: 'Medina, then Mount Uhud, the road Muhammad’s army took in 625 before Khalid’s Meccan counterattack.',
   levels: {
     primary: {
       cause: 'In 625 Muhammad led a Muslim army out from Medina to meet a Meccan force at Uhud.',
@@ -2296,5 +2296,166 @@ export const totila: EraFigure = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Taginae', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Totila', publisher: 'Britannica' },
+  ],
+};
+
+export const battleOfDara530: EraEvent = {
+  id: 'battle_of_dara_530',
+  date: '0530',
+  precision: 'year',
+  title: 'Belisarius wins at Dara',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire', 'Sasanian Empire'],
+  figures: ['belisarius'],
+  note: 'One account dates the battle to June 530 and places Dara in Mardin Province. The other gives the year 530 and the victory, without a month or a province. A stated size of the Persian host, two days of skirmishing, and the general Perozes are told once. Both record a Byzantine defeat the following year.',
+  mapNote: 'Dara, where Belisarius won a Byzantine victory over a Sasanian army in 530.',
+  levels: {
+    primary: {
+      cause: 'Sasanian Persia and the Byzantines were already at war. In 530 Belisarius met a Sasanian army at Dara and commanded the Byzantine side.',
+      what: 'The battle ended as a Byzantine victory. Belisarius defeated the Sasanian army at Dara.',
+      consequence: 'That success did not end the Persian war. The next year Belisarius was defeated, and Justinian later negotiated a finish to the fighting.',
+    },
+    secondary: {
+      cause: 'War against Sasanian Persia had already drawn Belisarius onto the empire’s eastern frontier when 530 produced a battle at Dara. About twenty-five, and holding a senior command for the first time, he faced a Persian host that advanced on the fortified city. One account lingers on trenches outside the walls. The other only places his opening laurels on the Mesopotamian front against that rival. Both support the clash at Dara in 530.',
+      what: 'The engagement went to the Byzantines. Belisarius defeated the Sasanian army at Dara, called a brilliant victory in one telling and a Byzantine success after the main fighting in the other. A named Persian general, a counted host, and the work of the ditches are each printed once, so none of them is the action. What remains is his defeat of that Sasanian force at Dara in 530.',
+      consequence: 'Dara left the Persian struggle unfinished. The following year Belisarius suffered a defeat, placed at Callinicum in one account and at Sura, also called Callinicum, in the other. Justinian afterwards negotiated an end. A named treaty, and a summer in 532, appear on a single page. The shared result is an unfinished war, a reverse the next year, and a later negotiated close.',
+    },
+    university: {
+      cause: 'Justinian’s war with Sasanian Persia supplies the setting, and Belisarius supplies the commander, but the two books do not build the same approach to the field. The longer one has talks that failed, a fortified city under a second ancient name, and a young general sent back to the frontier with colleagues ordered to obey him. The shorter one has a man of about twenty-five given a command, then a brilliant success on the Mesopotamian front against the eastern rival. June, a province, and the trench line are not common property. The cause that survives is Belisarius at Dara in 530, facing a Sasanian army.',
+      what: 'How the hours were spent is full in one narrative and almost bare in the other. Trenches, a refused courtesy, mounted squadrons, and a named enemy general belong to the battle history alone, together with a counted host and a rout of the wings. The life of the victor needs only the victory at Dara in 530, and a defeat the next year at a place it also calls Sura. No strength is steady enough to repeat. The action held in common is a Byzantine success at Dara under Belisarius, against the Sasanian army, in 530.',
+      consequence: 'Politically the day made a reputation and did not make a peace. One account follows the Sasanians back onto the offensive and ends the war with a treaty in the summer of 532, after payment bought an indefinite truce. The other has the same general beaten at Sura the next year and then emerging as the hero by the time Justinian negotiated the finish. The payment, the treaty’s name, and the summer are single-page matter. What both leave standing is a victory that did not close the war, a defeat in the following year, and a negotiated ending afterwards.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Dara', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Belisarius', publisher: 'Britannica' },
+  ],
+};
+
+
+export const belisarius: EraFigure = {
+  id: 'belisarius',
+  name: 'Belisarius',
+  role: 'commander',
+  country: 'Byzantine Empire',
+  allegiance: 'Byzantine Empire',
+  note: 'One page calls him about twenty-five and on his first senior campaign, and names a Persian general. The other appoints him to a command at about that age and calls the Dara success his first laurels, then a defeat at Sura the next year. The general’s name and the ditches stay out of the life.',
+  bio: {
+    primary: 'Belisarius was about twenty-five when he commanded at Dara in 530. He defeated the Sasanian army there, in the first great success of his career.',
+    secondary: 'Belisarius is the general both accounts credit with the victory at Dara in 530. He was about twenty-five, on the Mesopotamian front against Sasanian Persia, and the Byzantine army defeated the Persian force. One page makes him a young officer whose colleagues were told to obey, and describes trenches before the walls. The other calls the success brilliant and the opening laurels of his command. The life they share is that first victory at Dara.',
+    university: 'Belisarius stands in these pages as the commander who won at Dara in 530 and was not yet finished with the Persian war. Both give him about twenty-five years and a senior command on the eastern front, and both give him the victory over the Sasanian army. A campaign narrative adds a colleague sent to enforce his orders, a Persian general, and a defensive ditch. A biography adds the historian who served on his staff, a later defeat at Sura, and the marriage that tied him to the court. Staff, marriage, and the ditch are not in both books. The life is the young general who beat the Sasanians at Dara.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Dara', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Belisarius', publisher: 'Britannica' },
+  ],
+};
+
+
+export const siegeOfSyracuse878: EraEvent = {
+  id: 'siege_of_syracuse_878',
+  date: '0878',
+  precision: 'year',
+  title: 'The Arabs take Syracuse',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Byzantine Empire', 'Arabs'],
+  figures: [],
+  note: 'One account dates the siege from August 877 to 21 May 878, calls Syracuse the Byzantine capital of Sicily, and names the governor who opened it. The other dates the Arab capture to 878, calls the city Siracusa, and does not name a day or a governor. The day, the start in 877, and the governor stay out of the year.',
+  mapNote: 'Syracuse, on the east coast of Sicily, the city the Arabs captured in 878.',
+  levels: {
+    primary: {
+      cause: 'Syracuse stood on the east coast of Sicily in Byzantine hands. In 878 the Arabs captured the city.',
+      what: 'The city fell to the Arabs. Their capture of Syracuse in 878 ended Byzantine possession of that place.',
+      consequence: 'After 878 Syracuse was no longer Byzantine. The Arab capture left the city in their hands.',
+    },
+    secondary: {
+      cause: 'The city on Sicily’s eastern shore had remained a Byzantine place into the later ninth century. In 878 the Arabs took Syracuse. One account calls it the island’s Byzantine capital and begins a siege in August of the previous year. The other speaks only of a prosperity that lasted until the Arab capture in 878, and gives the city its Italian name. The cause they share is that capture of Syracuse.',
+      what: 'Arab forces took the city. One narrative has a breach in the seaward wall, a day in May, and a governor who had opened the siege and then left it to his son. The other needs none of that machinery, only the fact of the capture in 878. Famine inside the walls, a delayed fleet, and the execution of the defenders are told once. The action retained is the Arab taking of Syracuse in 878.',
+      consequence: 'Byzantine Syracuse ended with the capture. One page follows the city into decline and a later shift of weight toward Palermo. The other turns to Norman, Swabian, and Spanish centuries and an earthquake long afterwards, without a word on who governed next. Those sequels are not the same story. The result both support is that the Arabs held Syracuse after 878 and Byzantine possession had ceased.',
+    },
+    university: {
+      cause: 'The fall of Syracuse belongs to the Arab conquest of Sicily, and the two authorities do not tell the approach in the same way. A siege history has repeated failures against the city, a new governor appointed a few years before, and an investment opened in the summer of the previous year while the capital still held the east of the island. A city history has earlier damage, a recovery, and then the Arab capture in 878, during centuries it also calls late Roman and Byzantine. Governors, the opening month, and a fleet busy elsewhere are not shared. The cause kept is the Arab capture of Syracuse in 878.',
+      what: 'The taking of the city is a siege in one book and a date in the other. The siege book has hunger, a wall broken on the seaward side, and a May day on which the attackers entered, with the commander of the defence killed after a week. The city book has the Arab capture in 878 and does not describe a wall, a fleet, or a day. No common sentence names the governor or counts the dead. The action held in common is that the Arabs took Syracuse in 878.',
+      consequence: 'What changed is possession of the city. The siege narrative treats the fall as the moment Syracuse declined and Palermo rose in its place, and it follows prisoners carried away. The urban history moves on through later rulers of the island and a modern earthquake, and it does not name the next government. Prisoners, Palermo, and the later centuries are not a shared ending. What remains is an Arab capture in 878 that ended Byzantine Syracuse.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Syracuse_(877%E2%80%93878)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Syracuse-Italy', publisher: 'Britannica' },
+  ],
+};
+
+
+export const battleOfGarigliano915: EraEvent = {
+  id: 'battle_of_garigliano_915',
+  date: '0915-08',
+  precision: 'month',
+  title: 'John X defeats the Saracens on the Garigliano',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Rome', 'Saracens'],
+  figures: ['john_x', 'alberic_of_spoleto'],
+  note: 'One account calls the target an Arab fortress whose site has not been identified, and runs a siege from June into August. The other dates the defeat to August 915 and names Theophylactus beside the pope and Alberic. June, the senator, and the unidentified fort stay out of the month.',
+  mapNote: 'The Garigliano River, where Pope John X’s army defeated the Saracens in August 915.',
+  levels: {
+    primary: {
+      cause: 'Saracens held a place on the Garigliano River. In August 915 Pope John X led a Christian army against them.',
+      what: 'John’s forces defeated the Saracens on the Garigliano. Duke Alberic of Spoleto was with the pope in that fight.',
+      consequence: 'The defeat broke the Saracen hold on the river in August 915. Pope John X’s army had won.',
+    },
+    secondary: {
+      cause: 'An Arab presence on the Garigliano River had threatened central Italy. In August 915 Pope John X personally led a Christian army against it. One account calls the target a fortress near an old coastal city and gathers a long list of southern dukes. The other names the pope with the duke of Spoleto and a Roman senator, and dates the defeat to that August. The cause both allow is John’s attack on the Saracens along the river in August 915.',
+      what: 'The Christian army won. John’s forces defeated the Saracens on the Garigliano, and Duke Alberic of Spoleto was with him. One page adds a siege of several months, earlier skirmishes at named towns, and a sally toward the coast in which the defenders were killed. The other stops at the August victory on the river. Those extra scenes are not repeated. The action kept is the defeat of the Saracens on the Garigliano in August 915.',
+      consequence: 'The river fight removed that Saracen foothold. One account says central Italy was rid of the raiders, and then follows honours granted to allies. The other has John crown a king emperor in December of the same year, a sequel it alone dates. That crowning, and the pope’s later imprisonment, are not the result of the battle. What both support is the August victory on the Garigliano under John X.',
+    },
+    university: {
+      cause: 'The Garigliano fight of August 915 is the moment a Christian league, with the pope at its head, struck a Saracen base on that river. The battle narrative assembles Lombard and Greek princes, a force from Spoleto, and a Byzantine contingent, and it calls the base a fortified settlement whose exact site is still unknown. The papal biography names John with Theophylactus and Duke Alberic I, allied also to an emperor and a king, and it does not list those southern princes. The roll of allies is therefore not one list. The cause that both pages will bear is Pope John X leading an army to victory over the Saracens on the Garigliano in August 915.',
+      what: 'The combat itself is told at length once and in a sentence once. The longer account has preliminary victories farther north, a siege through the summer, resistance on the nearby hills under Alberic and another prince, and an August sally that ended in capture and execution. The biography has the August victory and the names of the pope, the senator, and the duke of Spoleto, and it does not describe hills or a sally. Executions and the northern skirmishes stay aside. The action retained is the defeat of the Saracens on the Garigliano, with John and Alberic present, in August 915.',
+      consequence: 'The political harvest is not the same in the two books. One sends the duke of Gaeta a Byzantine title and gives the victor of the hills a future in Rome, and it says the raid on central Italy was over. The other crowns Berengar in December 915 and, years later, has the pope imprisoned. December, the imperial coronation, and the prison are not a result both state. What they state together is that John’s army, with Alberic of Spoleto, defeated the Saracens on the Garigliano in August 915.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Garigliano_(915)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/John-X', publisher: 'Britannica' },
+  ],
+};
+
+
+export const johnX: EraFigure = {
+  id: 'john_x',
+  name: 'John X',
+  role: 'commander',
+  country: 'Rome',
+  allegiance: 'Rome',
+  note: 'One page surrounds him with southern princes and a siege from June to August. The other names a senator beside him and a coronation in December. Both have him lead the army that defeated the Saracens on the Garigliano in August 915.',
+  bio: {
+    primary: 'Pope John X led the Christian forces that defeated the Saracens on the Garigliano River in August 915. Duke Alberic of Spoleto was beside him.',
+    secondary: 'John X is the pope both accounts place at the head of the army that beat the Saracens on the Garigliano in August 915. He led the Christian forces in person. Duke Alberic of Spoleto was with him. One page surrounds him with a crowd of southern princes and a three-month siege. The other names a Roman senator beside him and moves on to a coronation in December. The life they share is his command at that August victory.',
+    university: 'John X stands here as the pope who took the field, not only the man who later crowned an emperor. Both accounts give him the leadership of the Christian army that defeated the Saracens on the Garigliano in August 915, and both place Duke Alberic of Spoleto with that army. A battle history multiplies the allied princes and keeps him at the head of the men from Rome and the north. A short life of the pope adds a senator, an imperial ally, and a December coronation, then a prison years afterwards. The coronation and the prison are not the battle. The life is the pope who won on the Garigliano in August 915.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Garigliano_(915)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/John-X', publisher: 'Britannica' },
+  ],
+};
+
+
+export const albericOfSpoleto: EraFigure = {
+  id: 'alberic_of_spoleto',
+  name: 'Alberic',
+  role: 'commander',
+  country: 'Spoleto',
+  allegiance: 'Spoleto',
+  note: 'One page has a king send him from Spoleto and then has him attack on the hills. The other includes him, with a senator, in the forces that won. Both put the duke with John X at the August 915 defeat on the Garigliano.',
+  bio: {
+    primary: 'Alberic, duke of Spoleto, was with Pope John X when the Saracens were defeated on the Garigliano in August 915.',
+    secondary: 'Alberic is the duke of Spoleto both accounts name in the Christian army on the Garigliano in August 915. He came with the force that fought beside Pope John X, and the Saracens were defeated. One page has him lead attacks on the hills after the camp was forced. The other simply includes him, with a senator, in the forces that won. The life they share is his place in that August victory.',
+    university: 'Alberic of Spoleto is one of the lay commanders the two pages will both put on the Garigliano in August 915. The battle narrative has a king send him from Spoleto and the Marche, and then has him attack the Saracens who had fallen back to the hills. The papal biography sets him beside John and a Roman senator at the victory, and does not give him a separate hill fight. The king’s orders and the hill attacks are not shared, so the life does not rest on them. What both affirm is that the duke was with John’s army when the Saracens were defeated on the river.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Garigliano_(915)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/John-X', publisher: 'Britannica' },
   ],
 };
