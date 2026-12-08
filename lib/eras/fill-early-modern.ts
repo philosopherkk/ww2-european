@@ -3854,3 +3854,175 @@ export const warburg1760Place: EraLine = {
 export const warburg1760Links: EraLink[] = [
   { lineId: 'warburg_1760_place', eventId: 'warburg_1760', at: 0 },
 ];
+
+export const edgehill1642: EraEvent = {
+  id: 'edgehill_1642',
+  date: '1642-10-23',
+  precision: 'day',
+  title: 'Battle of Edgehill',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['earl_of_essex', 'charles_i'],
+  note: 'Wikipedia places the battle near Edge Hill and Kineton in southern Warwickshire. British Battles places it at Kineton, near Banbury, and calls the county Oxfordshire. Both have the royalist army leave Edgehill for the ground by Radway. Wikipedia calls the result inconclusive. British Battles reports a contemporary view that the day was a royalist victory, while also saying both sides remained on the ground.',
+  mapNote: 'The royalist army came down from Edgehill and formed by Radway, where it met the Earl of Essex’s army on 23 October 1642.',
+  levels: {
+    primary: {
+      cause: 'In the English Civil War, King Charles I’s royalists and Parliament’s army under the Earl of Essex closed on one another near Banbury.',
+      what: 'On 23 October 1642 the royalist army came down from Edgehill and fought Essex’s soldiers on the ground by Radway.',
+      consequence: 'Both armies were still on that ground when the day ended. Essex’s men had not been scattered, and the king’s army had not been driven off.',
+    },
+    secondary: {
+      cause: 'The first autumn of the English Civil War put King Charles I at the head of a royalist host and the Earl of Essex at the head of Parliament’s field army. Those columns drew into one district in October 1642. The royalists occupied Edgehill. Essex halted nearer Kineton, with the village of Radway on the slope between the ridge and his own line. Their meeting was the business of 23 October.',
+      what: 'The royalists left the ridge and formed on the north-west side of Radway, facing Essex. That engagement is the Battle of Edgehill, fought on 23 October 1642. Essex directed Parliament’s regiments. Charles I was with the royalist side that had come down the slope. The clash was fought beside Radway rather than inside a walled town.',
+      consequence: 'Night left both forces in being. Parliament’s regiments under Essex were still a formed army, and the royalist host was still on the scene. Edgehill did not finish the civil war in an afternoon. Each side could move again after the clash by Radway.',
+    },
+    university: {
+      cause: 'Charles I spent that autumn seeking a decision against the army raised for the Commons. Command of the parliamentary troops sat with Essex. Orders for the royalist side were to gather along the escarpment. Below it, toward Kineton, stood Essex’s men. Radway, a small village on that face of the hill, was where the two bodies would meet. The approach was a meeting of field armies, not the investment of a fortress.',
+      what: 'The descent from the escarpment began after midday on 23 October 1642. Royalist foot and horse formed facing Essex, on the side of Radway that looks toward Kineton. Essex had drawn his line part of the way up from the village where his people had halted. The king was present with his followers and Essex with his. Edgehill is the ridge they left. Radway is the village beside the ground on which they fought.',
+      consequence: 'When the firing stopped, neither commander had lost his force as a body. Essex could still shift his men, and the king could still shift his. The war between Crown and Commons did not close on that slope. Later weeks carried both hosts away from the village, which is a sequel. The result of the day is that the clash left two armies standing. Neither banner was hauled down for good.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Edgehill', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/the-battle-of-edgehill/', publisher: 'British Battles' },
+  ],
+};
+
+export const earlOfEssex: EraFigure = {
+  id: 'earl_of_essex',
+  name: 'Earl of Essex',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia and British Battles both give him command of Parliament’s army at Edgehill on 23 October 1642. British Battles also calls him Parliament’s captain general. He commanded again at Newbury on 20 September 1643, which is a later battle and not part of this life’s sources.',
+  bio: {
+    primary: 'The Earl of Essex commanded Parliament’s army that fought King Charles I’s royalists at Edgehill on 23 October 1642.',
+    secondary: 'The Earl of Essex was the general set over Parliament’s field army in the first autumn of the English Civil War. On 23 October 1642 he commanded the troops who met Charles I’s royalists when they came down from Edgehill and formed by Radway. The life is that command on the day of the battle.',
+    university: 'Essex is the parliamentary commander opposite Charles I at the first great battle of the civil war. His army stood below the escarpment while the royalists came down from Edgehill onto the ground by Radway. He was there in person on 23 October 1642, and his force was still a body when the firing ended. What this life keeps is that day’s command, not a later campaign.',
+  },
+  sources: edgehill1642.sources,
+};
+
+export const edgehillRadway1642: EraLine = {
+  id: 'edgehill_radway_1642',
+  name: 'Edgehill and Radway',
+  from: '1642-10-23',
+  to: '1642-10-23',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'On 23 October 1642 the royalist army came down from Edgehill and formed by Radway to fight the Earl of Essex.',
+  waypoints: [
+    { name: 'Edgehill', lat: 52.1228634, lng: -1.4553162 },
+    { name: 'Radway', lat: 52.1310726, lng: -1.4589144 },
+  ],
+  sources: edgehill1642.sources,
+};
+
+export const edgehillRadway1642Links: EraLink[] = [
+  { lineId: 'edgehill_radway_1642', eventId: 'edgehill_1642', at: 0 },
+  { lineId: 'edgehill_radway_1642', eventId: 'edgehill_1642', at: 1 },
+];
+
+export const newbury1643: EraEvent = {
+  id: 'newbury_1643',
+  date: '1643-09-20',
+  precision: 'day',
+  title: 'First Battle of Newbury',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['earl_of_essex', 'charles_i'],
+  note: 'British Battles heads the day as inconclusive, and adds that the royalists left during the night and that Essex went on toward London the next day. Wikipedia records a parliamentary victory at Newbury in Berkshire on 20 September 1643 and names Charles I and the Earl of Essex among the commanders. The London march stays out of the narrative.',
+  mapNote: 'Newbury in Berkshire, where the Earl of Essex’s parliamentary army and King Charles I’s royalists fought on 20 September 1643.',
+  levels: {
+    primary: {
+      cause: 'A year after Edgehill, the Earl of Essex still commanded Parliament’s army and King Charles I still commanded the royalists.',
+      what: 'On 20 September 1643 those armies fought at Newbury in Berkshire, Essex on Parliament’s side and Charles on the royalist side.',
+      consequence: 'The royalists did not defeat the army Essex commanded. The day at Newbury went to Parliament.',
+    },
+    secondary: {
+      cause: 'The English Civil War was still open in September 1643. The Earl of Essex remained the general of Parliament’s army in the field. King Charles I remained the leader of the royalist forces. Their courses met at Newbury, a town in Berkshire, rather than at a fortress they were both besieging.',
+      what: 'The engagement called the First Battle of Newbury was fought on 20 September 1643. Essex led the parliamentary troops into it. Charles led the royalists. The place given for the fight is Newbury in Berkshire. It was a battle of those two armies at that town, on that September day.',
+      consequence: 'The result was a parliamentary victory. Charles’s royalists failed to beat the force Essex had brought to Newbury. The town marks that success for Parliament and that failure for the royalist army which had tried to stop it. Essex kept command of the men who had stood there.',
+    },
+    university: {
+      cause: 'By the second autumn of the war between Crown and Commons, Essex was still the officer over the parliamentary host and Charles was still the sovereign with the royalist one. Neither command had been replaced. The place where those hosts crossed was Newbury, in the county of Berkshire, not a river crossing or a castle under siege. September 1643 is the month in which that crossing became a battle.',
+      what: '20 September 1643 is the date of the First Battle of Newbury. Essex stood with the troops of the Commons. The king stood with the royalist troops. The fight was at that Berkshire town. The action is the collision of those two commands there, on the September day named above. The sovereign and the parliamentary general were the two heads present, and the calendar day is the twentieth of that month in 1643.',
+      consequence: 'Victory belonged to the parliamentary side. The royalist effort to break Essex’s host failed. Newbury is remembered for that outcome: Essex’s army remained the one that had won, and the king’s men were the ones who had not carried the day. The wider war continued, but this day’s decision was the parliamentary success. That Berkshire town marks the success, and the royalist blow failed to scatter the host Essex led.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/First_Battle_of_Newbury', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/first-battle-of-newbury/', publisher: 'British Battles' },
+  ],
+};
+
+export const newbury1643Place: EraLine = {
+  id: 'newbury_1643_place',
+  name: 'Newbury',
+  from: '1643-09-20',
+  to: '1643-09-20',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Parliament',
+  summary: 'On 20 September 1643 the Earl of Essex’s army and King Charles I’s royalists fought at Newbury in Berkshire.',
+  waypoints: [{ name: 'Newbury', lat: 51.4020243, lng: -1.3242212 }],
+  sources: newbury1643.sources,
+};
+
+export const newbury1643Links: EraLink[] = [
+  { lineId: 'newbury_1643_place', eventId: 'newbury_1643', at: 0 },
+];
+
+export const torgau1760: EraEvent = {
+  id: 'torgau_1760',
+  date: '1760-11-03',
+  precision: 'day',
+  title: 'Battle of Torgau',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Prussia', 'Austria'],
+  figures: ['frederick_ii_prussia', 'marshal_daun'],
+  note: 'Wikipedia dates a costly Prussian victory on 3 November 1760 and places Daun on the Süptitzer Höhen just west of Torgau. British Battles dates the same day, calls the win Prussian with very heavy losses, and describes the attack to the west of the village of Süptitz. Wikipedia adds that Daun still held Dresden afterwards. Strengths are not stated, because the two pages do not print the same totals.',
+  mapNote: 'Süptitz, the village just west of Torgau in Saxony, where Frederick the Great attacked Marshal Daun’s army on 3 November 1760.',
+  levels: {
+    primary: {
+      cause: 'Late in the Seven Years War, Frederick the Great led a Prussian army against Marshal Daun’s Austrians in Saxony.',
+      what: 'On 3 November 1760 Frederick attacked the Austrian position at Süptitz, just west of Torgau, and the Prussians won the fight.',
+      consequence: 'The Prussian win at Torgau was paid for in heavy losses. Daun’s army was beaten on that day.',
+    },
+    secondary: {
+      cause: 'The Seven Years War was still being fought in Saxony in the autumn of 1760. Frederick II of Prussia brought his army against the Austrians commanded by Marshal Daun. Daun had chosen ground just west of the town of Torgau, at the village of Süptitz. That choice set the place of the battle.',
+      what: 'The Battle of Torgau was fought on 3 November 1760. Frederick led the Prussian attack. Daun commanded the Austrian army on the heights by Süptitz. The fighting belonged to that village and to the town immediately east of it. The Prussian army won the engagement.',
+      consequence: 'Victory went to Frederick, and it was not a cheap one. The losses on the Prussian side were heavy even though Daun had been defeated. Torgau and Süptitz mark a beaten Austrian position and a Prussian success bought at a high price in men.',
+    },
+    university: {
+      cause: 'Saxony in the last years of this war was a theatre of marches between a Prussian king and an Austrian marshal who rarely offered battle on the king’s terms. In November 1760 Daun did stand. He posted his host on the high ground west of Torgau, at Süptitz, with the Elbe town behind that village. Frederick came against that post rather than against a distant fortress.',
+      what: '3 November 1760 is the day of the attack. Frederick’s columns struck the position Daun had taken. The village of Süptitz is where the assault was pressed, immediately west of Torgau. Daun’s Austrians received it. The king’s men carried the decision. The action is that assault and that result, not a siege of the town itself. Daun’s choice of ground, and the king’s decision to strike it, are the whole of the day’s movement.',
+      consequence: 'Prussia held the advantage when the day closed, and the price was severe. Daun’s army had lost the position it had chosen. Frederick’s success did not erase a very great cost in dead and wounded. What Süptitz records is a hard-won beating of the Austrian marshal, not an easy parade into the town. The marshal left the heights he had chosen, and the king’s men paid dearly for taking them.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Torgau', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/the-battle-of-torgau/', publisher: 'British Battles' },
+  ],
+};
+
+export const torgau1760Place: EraLine = {
+  id: 'torgau_1760_place',
+  name: 'Süptitz',
+  from: '1760-11-03',
+  to: '1760-11-03',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Prussia',
+  summary: 'On 3 November 1760 Frederick the Great attacked Marshal Daun’s army at Süptitz, just west of Torgau.',
+  waypoints: [{ name: 'Süptitz', lat: 51.5666504, lng: 12.9186912 }],
+  sources: torgau1760.sources,
+};
+
+export const torgau1760Links: EraLink[] = [
+  { lineId: 'torgau_1760_place', eventId: 'torgau_1760', at: 0 },
+];
