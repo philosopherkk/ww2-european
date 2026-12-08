@@ -209,6 +209,17 @@ import {
   ferozeshah1845Links,
   henryHardinge,
   lalSingh,
+  mudki1845,
+  mudki1845Place,
+  mudki1845Links,
+  chillianwala1849,
+  chillianwala1849Place,
+  chillianwala1849Links,
+  magersfontein1899,
+  magersfontein1899Place,
+  magersfontein1899Links,
+  lordMethuen,
+  deLaRey,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -728,6 +739,16 @@ const round16: EraEpisode = {
   links: [...ciudadRodrigo1812Links, ...toulouse1814Links, ...ferozeshah1845Links],
 };
 
+const round17: EraEpisode = {
+  id: 'long-nineteenth-round17',
+  title: 'Mudki, Chillianwala, and Magersfontein',
+  monthLabel: 'December 1845 – December 1899',
+  events: [mudki1845, chillianwala1849, magersfontein1899],
+  lines: [mudki1845Place, chillianwala1849Place, magersfontein1899Place],
+  figures: [lordMethuen, deLaRey],
+  links: [...mudki1845Links, ...chillianwala1849Links, ...magersfontein1899Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17] as EraEpisode[],
 };

@@ -4169,3 +4169,193 @@ export const ferozeshah1845Place: EraLine = {
 export const ferozeshah1845Links: EraLink[] = [
   { lineId: 'ferozeshah_1845_place', eventId: 'ferozeshah_1845', at: 0 },
 ];
+
+export const mudki1845: EraEvent = {
+  id: 'mudki_1845',
+  date: '1845-12-18',
+  precision: 'day',
+  title: 'Battle of Mudki',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Britain', 'Sikh Empire'],
+  figures: ['hugh_gough', 'henry_hardinge', 'lal_singh'],
+  note: 'One page spells the place Moodkee and calls it a small town on the south bank of the Sutlej. The other spells it Mudki, in the Punjab, and speaks of a village. The south bank is not in both, so the account keeps Mudki in the Punjab. One page says Hardinge waived his right to command. The other names him with Gough among the commanders. Printed strengths do not match and are omitted. Ambala is joined to Meerut on one page and to Ludhiana on the other, so those towns are not a march.',
+  mapNote: 'Mudki, in the Punjab, where Sir Hugh Gough, with Sir Henry Hardinge present, defeated Lal Singh’s Sikh army on 18 December 1845.',
+  levels: {
+    primary: {
+      cause: 'Sir Hugh Gough commanded British and Bengal troops at Mudki in the Punjab, with Sir Henry Hardinge present, against Lal Singh’s Sikh army.',
+      what: 'On 18 December 1845 those troops fought Lal Singh’s men at Mudki, and the struggle ran on into the night.',
+      consequence: 'The British and Bengal army defeated the Sikh force and won the battle at Mudki.',
+    },
+    secondary: {
+      cause: 'The first battle of the Sikh war placed Gough’s British and Bengal column, Hardinge travelling with it, opposite a Sikh contingent under Lal Singh. Their meeting ground was Mudki in the Punjab. Gough chose to attack rather than let that contingent slip away. The opening was a deliberate engagement, not an accidental encounter of outposts.',
+      what: 'Fighting occupied 18 December 1845. Gough sent his infantry against the Sikh position at Mudki, and the guns fired as darkness came on. Lal Singh’s soldiers received that attack. The action of the day is the assault and the night that closed over it.',
+      consequence: 'When the firing died away, the British and Bengal side had the victory. Lal Singh’s men were no longer the force in possession at Mudki. Gough remained with the winning army, and Hardinge was still present. The result of 18 December 1845 is that British success on the Punjab ground.',
+    },
+    university: {
+      cause: 'December 1845 brought the first pitched collision of this war on the Punjab frontier. Gough stood at the head of the British and Bengal regiments. Hardinge, Governor-General of Bengal, had come forward with the column and was on the field. Opposite them Lal Singh had a Sikh body in position at Mudki. The decision to attack that body, rather than pass it by, is what produced the battle.',
+      what: 'The column reached Mudki on 18 December 1845 and went into action the same afternoon. Gough pressed the assault, the guns replied, and the contest outlasted the daylight. Hardinge remained with the British and Bengal side while the fight ran on. Smoke hung over the village ground. What the date amounts to is a single battle that became a night action, with the soldiers still engaged after sunset.',
+      consequence: 'By the time the night ended, the attacking regiments had beaten the Sikh body. Mudki stayed with Gough’s men. Lal Singh did not reverse that result, and Hardinge was still with the successful force. The outcome is a British victory on that Punjab ground. The Sikh stand at the village had failed. Gough’s column was the side left holding the place when the firing stopped.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mudki', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/first-sikh-war/battle-of-moodkee/', publisher: 'British Battles' },
+  ],
+};
+
+export const mudki1845Place: EraLine = {
+  id: 'mudki_1845_place',
+  name: 'Mudki',
+  from: '1845-12-18',
+  to: '1845-12-18',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Britain',
+  summary: 'On 18 December 1845 Sir Hugh Gough’s British and Bengal army, with Sir Henry Hardinge present, defeated Lal Singh at Mudki in the Punjab.',
+  waypoints: [{ name: 'Mudki', lat: 30.7800562, lng: 74.8817217 }],
+  sources: mudki1845.sources,
+};
+
+export const mudki1845Links: EraLink[] = [
+  { lineId: 'mudki_1845_place', eventId: 'mudki_1845', at: 0 },
+];
+
+export const chillianwala1849: EraEvent = {
+  id: 'chillianwala_1849',
+  date: '1849-01-13',
+  precision: 'day',
+  title: 'Battle of Chillianwala',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Britain', 'Sikh Empire'],
+  figures: ['hugh_gough'],
+  note: 'One page spells the village Chillianwallah and the Sikh general Shere Singh. The other spells the village Chillianwala and the general Sher Singh. The personal name is not the same string, so neither spelling is given a commander’s life, and the battle uses Chillianwala. One page says both armies held their ground and both claimed victory. The other says the Sikh army left the field and Gough’s men drew back to the village. Those endings are not merged. Both print rain that stopped a renewal of the battle. Strengths differ and are omitted.',
+  mapNote: 'The village of Chillianwala in the Punjab, where Sir Hugh Gough’s British and Bengal troops fought a Sikh army on 13 January 1849.',
+  levels: {
+    primary: {
+      cause: 'Sir Hugh Gough led British and Bengal troops against a Sikh army at the village of Chillianwala in the Punjab.',
+      what: 'On 13 January 1849 Gough’s soldiers fought that Sikh army through the day at Chillianwala.',
+      consequence: 'Rain set in after the fighting, and the armies did not renew the battle at Chillianwala.',
+    },
+    secondary: {
+      cause: 'During the second Sikh war Gough took the Army of the Punjab, formed of British and Bengal regiments, up to the village of Chillianwala. A Sikh army stood near that village. He attacked so as to strike it before another Sikh body could join. The meeting was a set battle, not a chance clash of patrols.',
+      what: 'The action fell on 13 January 1849. Gough’s regiments attacked the Sikh line at the village, and the Sikh soldiers answered through the afternoon. Darkness brought the day’s firing to a close. The course of 13 January is that attack and that ending of the light.',
+      consequence: 'Once rain arrived, neither army renewed the struggle at Chillianwala. The village had seen a full day’s battle, and the following weather kept the two forces apart. Gough’s British and Bengal troops stayed in the Punjab. The result is a fight that was not begun again on that ground.',
+    },
+    university: {
+      cause: 'Chillianwala was the January trial of the second war along the Punjab frontier. Gough commanded the Army of the Punjab, British battalions beside Bengal ones, and he chose to force a battle at the village. A Sikh host was posted there, and a further Sikh body was expected to join it. Striking before that junction is the reason the armies met on 13 January 1849.',
+      what: 'Fighting filled 13 January 1849 around Chillianwala. The British and Bengal battalions went against the Sikh line, and the Sikh troops stood to receive them. As the light failed, the firing of that day died down. It was a long engagement rather than a short charge across open ground. The village remained the name of the field, and Gough kept direction of the attack until that light was gone.',
+      consequence: 'Rain then settled over the country and kept either force from opening the battle afresh. The day of 13 January 1849 stands as one engagement at the village, closed by that weather rather than by a second assault. Gough’s Army of the Punjab was still in the field. The Sikh host he had fought was not brought to a fresh action on the same ground.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Chillianwala', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/second-sikh-war/battle-of-chillianwallah/', publisher: 'British Battles' },
+  ],
+};
+
+export const chillianwala1849Place: EraLine = {
+  id: 'chillianwala_1849_place',
+  name: 'Chillianwala',
+  from: '1849-01-13',
+  to: '1849-01-13',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Britain',
+  summary: 'On 13 January 1849 Sir Hugh Gough’s British and Bengal troops fought a Sikh army at the village of Chillianwala in the Punjab.',
+  waypoints: [{ name: 'Chillianwala', lat: 32.6583921, lng: 73.6056035 }],
+  sources: chillianwala1849.sources,
+};
+
+export const chillianwala1849Links: EraLink[] = [
+  { lineId: 'chillianwala_1849_place', eventId: 'chillianwala_1849', at: 0 },
+];
+
+export const magersfontein1899: EraEvent = {
+  id: 'magersfontein_1899',
+  date: '1899-12-11',
+  precision: 'day',
+  title: 'Battle of Magersfontein',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Britain', 'Boers'],
+  figures: ['lord_methuen', 'piet_cronje', 'de_la_rey'],
+  note: 'One page dates the action 11 December 1899. The other dates it 11th December 1899 and also prints 10th and 11th December on a map caption. The day used is 11 December. One page prints Koos de la Rey in a list of leaders and De la Rey in the narrative. The other prints General De la Rey and does not print Koos. The life uses De la Rey. One page accents Cronjé in the narrative and also prints Piet Cronje. The other prints Piet Cronje without an accent. Strengths differ and are omitted. A distance from the Modder River is on one page only, so it is not a second point.',
+  mapNote: 'Magersfontein, in the Cape Colony on the road towards Kimberley, where Piet Cronje and De la Rey defeated Lord Methuen on 11 December 1899.',
+  levels: {
+    primary: {
+      cause: 'Lord Methuen led a British army towards Kimberley and met Piet Cronje and De la Rey at Magersfontein in the Cape Colony.',
+      what: 'On 11 December 1899 Methuen’s troops attacked the Boer position at Magersfontein and were defeated.',
+      consequence: 'Piet Cronje and De la Rey defeated Lord Methuen, and his advance did not relieve Kimberley.',
+    },
+    secondary: {
+      cause: 'Methuen’s orders were to push a British column north and raise the siege of Kimberley. Boer generals Cronje and De la Rey had prepared a position at Magersfontein, in the Cape Colony, to stop that column. The collision was a chosen defence of the road, not a meeting of lost patrols.',
+      what: 'The attack was delivered on 11 December 1899. British infantry went in against the Boer works at Magersfontein, and those works held. Methuen’s assault did not break the line Cronje and De la Rey stood on. The day’s fighting is that failed attack.',
+      consequence: 'The Boer position remained in the hands of Cronje and De la Rey. Methuen’s column was beaten, and Kimberley stayed under siege. No relief reached the town from this battle. The result of 11 December 1899 is a Boer success that blocked the British advance.',
+    },
+    university: {
+      cause: 'In December 1899 Lord Methuen was sent to relieve Kimberley, which the Boers had under siege. Piet Cronje commanded the Boer troops on that approach, and De la Rey was a general with him at Magersfontein in the Cape Colony. They had a prepared position waiting across the road. The British advance had to pass that position or stop short of the town. That necessity brought on the battle of 11 December.',
+      what: 'On 11 December 1899 the British regiments assaulted the Boer position and did not carry it. Methuen directed the attack. Cronje and De la Rey were the Boer leaders opposite him. The firing ran through the day without a British breakthrough. What the date records is a failed assault at Magersfontein, not a passage through to the besieged town of Kimberley. The column remained short of that town when the firing ended.',
+      consequence: 'Magersfontein stayed with the Boer commanders. Methuen’s assault had failed, and Kimberley was still besieged when the day ended. The check on 11 December 1899 left the relief column short of the town. Cronje and De la Rey had the success. The British advance on Kimberley did not pass the position, and the siege was not raised by anything done on that December day in the Cape Colony.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Magersfontein', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/boer-war/battle-of-magersfontein/', publisher: 'British Battles' },
+  ],
+};
+
+export const lordMethuen: EraFigure = {
+  id: 'lord_methuen',
+  name: 'Lord Methuen',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'Both pages style him Lieutenant General Lord Methuen. One gives the personal name Paul Sanford Methuen. The other does not. The life keeps Lord Methuen and his defeat at Magersfontein.',
+  bio: {
+    primary: 'Lord Methuen commanded the British army that Piet Cronje and De la Rey defeated at Magersfontein on 11 December 1899.',
+    secondary: 'Methuen was the British lieutenant general ordered to relieve Kimberley. On 11 December 1899 he attacked the Boer position at Magersfontein, where Piet Cronje and De la Rey commanded, and his attack failed. His part in the battle is that command and that defeat in the Cape Colony.',
+    university: 'As the officer at the head of the relief column, Methuen took his regiments against a prepared Boer stand at Magersfontein on 11 December 1899. Piet Cronje and De la Rey were the generals opposite him. The assault did not break their position, and Kimberley was not freed that day. The work attached to his name is the failed attack on the road to the besieged town.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Magersfontein', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/boer-war/battle-of-magersfontein/', publisher: 'British Battles' },
+  ],
+};
+
+export const deLaRey: EraFigure = {
+  id: 'de_la_rey',
+  name: 'De la Rey',
+  role: 'commander',
+  country: 'Boers',
+  allegiance: 'Boers',
+  note: 'One page prints Koos de la Rey in a list of leaders and De la Rey in the narrative. The other prints General De la Rey and does not print Koos. The life uses De la Rey. He is named with Piet Cronje over the Boer side at Magersfontein.',
+  bio: {
+    primary: 'De la Rey was a Boer general with Piet Cronje at Magersfontein, where they defeated Lord Methuen on 11 December 1899.',
+    secondary: 'De la Rey stood with Cronje on the Boer side at Magersfontein in the Cape Colony. Lord Methuen attacked that position on 11 December 1899 while trying to reach Kimberley, and the attack failed. De la Rey’s part is his command in the success that stopped the British column.',
+    university: 'De la Rey is named beside Piet Cronje among the Boer generals who held Magersfontein. On 11 December 1899 they faced Lord Methuen’s assault and kept the ground that lay on the road to Kimberley. The British column did not pass that ground. His share of the day is that command in a Boer success in the Cape Colony, alongside Cronje, against the relief force sent to raise the siege.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Magersfontein', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/boer-war/battle-of-magersfontein/', publisher: 'British Battles' },
+  ],
+};
+
+export const magersfontein1899Place: EraLine = {
+  id: 'magersfontein_1899_place',
+  name: 'Magersfontein',
+  from: '1899-12-11',
+  to: '1899-12-11',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Britain',
+  summary: 'On 11 December 1899 Piet Cronje and De la Rey defeated Lord Methuen’s British army at Magersfontein, on the road towards Kimberley.',
+  waypoints: [{ name: 'Magersfontein', lat: -28.9718436, lng: 24.6942849 }],
+  sources: magersfontein1899.sources,
+};
+
+export const magersfontein1899Links: EraLink[] = [
+  { lineId: 'magersfontein_1899_place', eventId: 'magersfontein_1899', at: 0 },
+];
+
