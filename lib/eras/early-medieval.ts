@@ -89,6 +89,13 @@ import {
   battleOfSoissons923,
   robertI,
   charlesTheSimple,
+  battleOfSimancas939,
+  ramiroIi,
+  abdAlRahmanIii,
+  siegeOfChandax961,
+  nikephorosIi,
+  abdAlAzizCrete,
+  ottoRome962,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -1147,6 +1154,75 @@ const roundThirtyFive: EraEpisode = {
   links: [{ lineId: 'soissons_923_place', eventId: 'battle_of_soissons_923', at: 0 }],
 };
 
+const simancas939Place: EraLine = {
+  id: 'simancas_939_place',
+  name: 'Simancas',
+  from: '0939',
+  to: '0939',
+  domain: 'land',
+  mover: 'León',
+  routeKind: 'site',
+  summary: 'In 939 Ramiro II defeated Abd al-Rahman III at Simancas in León.',
+  waypoints: [{ name: 'Simancas', lat: 41.5902895, lng: -4.8268115 }],
+  sources: battleOfSimancas939.sources,
+};
+
+const roundThirtySix: EraEpisode = {
+  id: 'simancas-939',
+  title: 'Ramiro at Simancas',
+  monthLabel: 'Year 939',
+  events: [battleOfSimancas939],
+  lines: [simancas939Place],
+  figures: [ramiroIi, abdAlRahmanIii],
+  links: [{ lineId: 'simancas_939_place', eventId: 'battle_of_simancas_939', at: 0 }],
+};
+
+const chandax961Place: EraLine = {
+  id: 'chandax_961_place',
+  name: 'Heraklion',
+  from: '0961-03',
+  to: '0961-03',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  routeKind: 'site',
+  summary: 'In March 961 Nikephoros Phokas captured Chandax, the Cretan city now called Heraklion.',
+  waypoints: [{ name: 'Heraklion', lat: 35.3390800, lng: 25.1332843 }],
+  sources: siegeOfChandax961.sources,
+};
+
+const roundThirtySeven: EraEpisode = {
+  id: 'chandax-961',
+  title: 'The Fall of Chandax',
+  monthLabel: 'March 961',
+  events: [siegeOfChandax961],
+  lines: [chandax961Place],
+  figures: [nikephorosIi, abdAlAzizCrete],
+  links: [{ lineId: 'chandax_961_place', eventId: 'siege_of_chandax_961', at: 0 }],
+};
+
+const ottoRome962Place: EraLine = {
+  id: 'otto_rome_962_place',
+  name: 'Rome',
+  from: '0962-02-02',
+  to: '0962-02-02',
+  domain: 'land',
+  mover: 'Germany',
+  routeKind: 'site',
+  summary: 'On 2 February 962 Otto I was crowned emperor in Rome.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: ottoRome962.sources,
+};
+
+const roundThirtyEight: EraEpisode = {
+  id: 'otto-rome-962',
+  title: 'Otto Crowned in Rome',
+  monthLabel: '2 February 962',
+  events: [ottoRome962],
+  lines: [ottoRome962Place],
+  figures: [ottoI],
+  links: [{ lineId: 'otto_rome_962_place', eventId: 'otto_rome_962', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight] as EraEpisode[],
 };

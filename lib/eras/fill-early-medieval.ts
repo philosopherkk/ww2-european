@@ -2600,3 +2600,181 @@ export const charlesTheSimple: EraFigure = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
 };
+
+export const battleOfSimancas939: EraEvent = {
+  id: 'battle_of_simancas_939',
+  date: '0939',
+  precision: 'year',
+  title: 'Ramiro defeats the caliph at Simancas',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['León', 'Córdoba'],
+  figures: ['ramiro_ii', 'abd_al_rahman_iii'],
+  note: 'The battle page dates the opening to 19 July 939, near the walls of Simancas, and names Ramiro II of León against Abd al-Rahman III. The caliph’s life gives 939 at the ditch of Simancas, says Ramiro severely defeated the Muslims, and says the caliph escaped and resolved never to take personal charge of another expedition. A survey of Islamic expansion dates the victory to 1 August 939 and says he never again led an army in person. The day is not shared, so the year alone is kept.',
+  mapNote: 'Simancas, the Leonese town where Ramiro II defeated Abd al-Rahman III in 939.',
+  levels: {
+    primary: {
+      cause: 'In 939 Abd al-Rahman III, caliph of Córdoba, marched against León. Ramiro II met that advance at Simancas.',
+      what: 'The battle was fought at Simancas. Ramiro’s army defeated the caliph, and León held the victory.',
+      consequence: 'Abd al-Rahman afterwards refused to lead an expedition in person. The defeat at Simancas in 939 ended that command.',
+    },
+    secondary: {
+      cause: 'Córdoba’s power in Spain was still on the offensive when 939 opened. Abd al-Rahman III held the caliphate. Opposite him stood Ramiro II, king of León. The campaign of that year brought the caliph to Simancas, a town of the Leonese kingdom, and Ramiro was there with his own host. The cause of the battle is that meeting, a caliphal advance stopped at a town in León.',
+      what: 'Fighting at Simancas went against Córdoba. Ramiro II overcame the caliph’s soldiers, and the town saw a Leonese success. Abd al-Rahman had come as the attacker and left beaten. Ramiro’s kingdom kept the ground. Córdoba’s ruler had opened the campaign, and Simancas closed it against him. The year of that result is 939.',
+      consequence: 'The caliph drew a personal conclusion from the loss. He would not again take charge of an expedition himself. That resolve is the political sequel of Simancas, beyond the beaten ranks on the day. León had shown it could throw back the ruler of Córdoba in 939, and the caliph’s own later wars were left to other hands.',
+    },
+    university: {
+      cause: 'Simancas sits inside the contest between the caliphate of Córdoba and the northern Christian kingdoms. Abd al-Rahman III had been pressing that frontier for years before 939. In that year his offensive reached the Leonese town of Simancas. Ramiro II, king of León, chose to meet him there rather than let the advance pass the town. The caliph brought the army of Córdoba. The king brought the defence of his own realm. Their arrival at Simancas, in 939, is why the armies stood on that ground. Earlier raids do not have to be rehearsed to explain this collision.',
+      what: 'The action was a defeat inflicted on the caliph. At Simancas, Ramiro II’s host overcame the soldiers Abd al-Rahman III had led north. The town gives the fight its name, and the year is 939. Córdoba had opened the campaign. León finished it on the field. The military result is the failure of his army in front of Simancas and the success of the Leonese king who opposed him. The place of the victory is the town itself.',
+      consequence: 'The sequel is personal as well as military. Abd al-Rahman III, beaten at Simancas, determined that he would not again take personal charge of an expedition. The army of 939 had failed under his own eye, and he declined to repeat that role. León’s victory therefore did more than clear a town. It removed the caliph from the head of later campaigns. Ramiro II remained the king who had produced that result. The year stays 939, and the place stays Simancas.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Simancas', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Abd-al-Rahman-III', publisher: 'Britannica' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const ramiroIi: EraFigure = {
+  id: 'ramiro_ii',
+  name: 'Ramiro II',
+  role: 'king',
+  country: 'León',
+  allegiance: 'León',
+  note: 'The battle page calls him king of León and places his victory at Simancas in 939. The caliph’s life calls him Ramiro II, king of Leon, and says he severely defeated the Muslims there in 939. A death in 950 is in the caliph’s life alone.',
+  bio: {
+    primary: 'Ramiro II, king of León, defeated the caliph Abd al-Rahman III at Simancas in 939. The victory on that field was his.',
+    secondary: 'Ramiro II ruled León when the caliph of Córdoba carried the war to Simancas. In 939 he met Abd al-Rahman III at that town and defeated him. The battle is the centre of his part in this war. He is the Leonese king named for the victory, and Simancas is the ground where his army prevailed.',
+    university: 'Ramiro II was the king of León who stood against Abd al-Rahman III in 939. The caliph’s offensive reached Simancas, and Ramiro fought it there. His army defeated the Córdoba host. The result attached to his name is that success, not a later reign or a counted host. Simancas is the town of the victory, and 939 is the year. He is the Christian ruler the defeat of the caliph requires.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Simancas', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Abd-al-Rahman-III', publisher: 'Britannica' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abd-al-rahman-iii', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const abdAlRahmanIii: EraFigure = {
+  id: 'abd_al_rahman_iii',
+  name: 'Abd al-Rahman III',
+  role: 'commander',
+  country: 'Córdoba',
+  allegiance: 'Córdoba',
+  note: 'The battle page names the Cordovan caliph Abd al-Rahman III at Simancas. The caliph’s life says that in 939, at the ditch of Simancas, Ramiro severely defeated the Muslims, that the caliph escaped, and that he resolved never to take personal charge of another expedition. The expansion survey says he was defeated at Simancas in 939 and never again led an army in person. The day is 19 July in the battle page and 1 August in the survey.',
+  bio: {
+    primary: 'Abd al-Rahman III, caliph of Córdoba, was defeated by Ramiro II at Simancas in 939. He then refused to lead another expedition in person.',
+    secondary: 'Abd al-Rahman III ruled Córdoba when he marched against León. At Simancas, in 939, Ramiro II defeated him. The caliph came away from that field alive, and afterwards he would not take personal charge of another expedition. The loss at Simancas is the battle attached to his name, and the refusal to command again is the sequel he drew from it.',
+    university: 'Abd al-Rahman III was the caliph whose offensive reached Simancas in 939 and failed there. Ramiro II of León defeated the army he had brought. The town and the year fix the defeat. After it, he resolved never again to take personal charge of an expedition, so later campaigns of Córdoba were not his to lead in the field. His part in this war is the advance, the loss, and that withdrawal from command. Escape from the field is recorded with the defeat, and it does not undo it.',
+  },
+  sources: [
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Abd-al-Rahman-III', publisher: 'Britannica' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Simancas', publisher: 'Wikipedia' },
+  ],
+};
+
+export const siegeOfChandax961: EraEvent = {
+  id: 'siege_of_chandax_961',
+  date: '0961-03',
+  precision: 'month',
+  title: 'Nikephoros takes Chandax',
+  kind: 'siege',
+  fronts: ['greece_and_aegean'],
+  countries: ['Byzantine Empire', 'Emirate of Crete'],
+  figures: ['nikephoros_ii', 'abd_al_aziz_crete'],
+  note: 'The siege history dates the fall to 6 March 961, opens the operation in autumn 960, and calls the general Nikephoros Phokas. It equates Chandax with modern Heraklion. The imperial life dates the capture of Chandax, now Iráklion, to 7 March 961, spells the name Nicephorus, and says the last emir, Abd al-Aziz, was taken to Constantinople. A host of about 24,000 and a massacre after the fall are in that life alone. The day is not shared. March 961 is.',
+  mapNote: 'Heraklion, once Chandax, the Cretan capital Nikephoros Phokas captured in March 961.',
+  levels: {
+    primary: {
+      cause: 'Crete was still a Muslim island in 961, and its capital was Chandax. Nikephoros Phokas brought a Byzantine force to take the city.',
+      what: 'In March 961 Phokas captured Chandax, the city now called Heraklion. The emir of Crete was taken prisoner in the fall.',
+      consequence: 'The capture returned Crete to the Byzantine Empire. Chandax, once the Muslim capital, was an imperial city after March 961.',
+    },
+    secondary: {
+      cause: 'Muslim rule on Crete had its seat at Chandax, the capital on the north shore, long before 961. Nikephoros Phokas undertook the recovery of the island in that year. The city he came to take is the one now called Heraklion. A Byzantine expedition was aimed at the capital itself, not at an unnamed stretch of coast. Chandax was the reason for the voyage.',
+      what: 'The city fell in March 961. Phokas took Chandax, the capital, now called Heraklion. The emir of Crete was taken prisoner as the place changed hands. Byzantine soldiers held the city that had anchored Muslim power on the island. The capture of that capital is the action of the campaign.',
+      consequence: 'Crete returned to Byzantine rule when its capital fell. After March 961 the empire held Chandax, the city now called Heraklion, and the emir was a prisoner. The island’s years as a Muslim stronghold ended with that capture. What changed was possession of the capital, and with it the island.',
+    },
+    university: {
+      cause: 'The expedition of 961 was a decision to end Muslim possession of Crete by taking its capital. Chandax, later Heraklion, was that capital, and Nikephoros Phokas was the general sent against it. The island had served as a base off the Aegean approaches. Recovering it meant recovering the city that governed it. Phokas did not come for a skirmish in the countryside. He came for Chandax. The cause is that choice, in 961, to put a Byzantine force against the Cretan capital.',
+      what: 'March 961 is when the capital fell. Phokas captured Chandax and, with the city, the centre of Muslim rule on Crete. Heraklion is the modern name of the ground. The emir was taken prisoner in the same collapse. The operation is a siege brought to a capture, not a battle in an open field away from the walls. The general’s success and the emir’s captivity are the two facts of the fall. The city changed hands inside that month.',
+      consequence: 'Once Chandax was imperial, Crete was no longer a Muslim island with its own capital. Byzantine possession of Heraklion, the old Chandax, is the result dated to March 961. The captured emir marks the end of the regime that had held the city. Phokas’s name is attached to the recovery because he took the place on which that regime stood. The island’s return follows the capital’s fall, and the capital’s fall is the event.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Chandax', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Nicephorus-II-Phocas', publisher: 'Britannica' },
+  ],
+};
+
+export const nikephorosIi: EraFigure = {
+  id: 'nikephoros_ii',
+  name: 'Nikephoros Phokas',
+  role: 'commander',
+  country: 'Byzantine Empire',
+  allegiance: 'Byzantine Empire',
+  note: 'The siege history calls him Nikephoros Phokas, general and future emperor, and dates the fall of Chandax to 6 March 961. The imperial life spells him Nicephorus, says he was born in 912 in Cappadocia, was emperor from 963 to 969, and died in Constantinople on 10 or 11 December 969. It dates the capture of Chandax, now Iráklion, to 7 March 961.',
+  bio: {
+    primary: 'Nikephoros Phokas captured Chandax, now Heraklion, in March 961 and took the emir of Crete prisoner. He later ruled as Byzantine emperor.',
+    secondary: 'Nikephoros Phokas was the Byzantine general who took Crete’s capital in March 961. Chandax, the city now called Heraklion, fell to him, and the emir was taken prisoner. The capture is the campaign attached to his name. He afterwards ruled as emperor. The general who recovered the island and the emperor he became are the same man.',
+    university: 'Nikephoros Phokas commanded the force that captured Chandax in March 961. The city, now Heraklion, was the capital of Muslim Crete, and its fall gave the island back to the empire. The emir was among the prisoners of that success. Phokas was not only a general of this one siege. He later held the imperial throne. The life that belongs with the capture is the generalship at Chandax and the emperorship that followed it. March 961 is the date of the city, and Heraklion is its modern name.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Chandax', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Nicephorus-II-Phocas', publisher: 'Britannica' },
+  ],
+};
+
+export const abdAlAzizCrete: EraFigure = {
+  id: 'abd_al_aziz_crete',
+  name: 'Abd al-Aziz',
+  role: 'commander',
+  country: 'Emirate of Crete',
+  allegiance: 'Emirate of Crete',
+  note: 'The siege history names Abd al-Aziz ibn Shuayb among the commanders and marks him a prisoner. The patronymic is in that history alone. The imperial life calls him Abd al-Aziz, the last emir of Crete, and says he was taken to Constantinople as a captive after Chandax fell.',
+  bio: {
+    primary: 'Abd al-Aziz ruled Muslim Crete when Nikephoros Phokas took Chandax in March 961. He was made a prisoner in that capture.',
+    secondary: 'Abd al-Aziz was the emir of Crete at the fall of its capital. In March 961 Nikephoros Phokas captured Chandax, now Heraklion, and Abd al-Aziz was taken prisoner. His rule ended with the city. The captivity, not a later exile or a counted ransom, is what the capture attaches to his name.',
+    university: 'Abd al-Aziz was the Muslim ruler of Crete whose capital fell in March 961. Chandax, the city now called Heraklion, was taken by Nikephoros Phokas, and Abd al-Aziz passed into captivity with it. He is not a general who fought on and withdrew. The fall of the city and his own capture are the same event. Crete’s emirate lost its capital and its ruler together. That is the life the siege supports: an emir present at Chandax, and a prisoner when the city was no longer his.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Chandax', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Nicephorus-II-Phocas', publisher: 'Britannica' },
+  ],
+};
+
+export const ottoRome962: EraEvent = {
+  id: 'otto_rome_962',
+  date: '0962-02-02',
+  precision: 'day',
+  title: 'Otto is crowned emperor in Rome',
+  kind: 'succession',
+  fronts: ['italy'],
+  countries: ['Germany'],
+  figures: ['otto_i'],
+  note: 'The emperor’s page and the imperial life both place the crowning on 2 February 962, in Rome, by Pope John XII. The life says Otto had come to Italy a second time on the pope’s appeal, and that he arrived in Rome that day. A chronology prints 962 and a papal crowning without the day or the city.',
+  mapNote: 'Rome, where Pope John XII crowned Otto I emperor on 2 February 962.',
+  levels: {
+    primary: {
+      cause: 'Otto I, king of Germany, entered Italy on the appeal of Pope John XII. In February 962 he arrived in Rome.',
+      what: 'On 2 February 962 Pope John XII crowned Otto I emperor in the city of Rome.',
+      consequence: 'The ceremony in Rome gave Otto the imperial title. A German king left the city as emperor.',
+    },
+    secondary: {
+      cause: 'Otto I already wore the German crown when Pope John XII asked him into Italy. He came a second time, and the journey ended at Rome. The pope’s appeal is why the king crossed the mountains in 962. Rome, not a German palace, was the city waiting at the end of that road. The cause of the ceremony is that summons and that arrival.',
+      what: 'The crowning fell on 2 February 962. In Rome, Pope John XII placed the imperial title on Otto I. The king who had entered Italy stood in the city as emperor. The day, the pope, and Rome belong together in the act. Nothing about the rite is set in another town.',
+      consequence: 'Otto left the ceremony as emperor as well as German king. The title was conferred in Rome on 2 February 962, by Pope John XII. His rule now carried an imperial name that the visit had been undertaken to receive. The consequence is that new rank, fixed to the city and the day.',
+    },
+    university: {
+      cause: 'The imperial crowning of 962 grew out of a papal appeal and a second Italian journey. Otto I was king of Germany. Pope John XII, under pressure in Italy, called him south. Otto answered, and the road brought him to Rome. The cause is not a battle outside the walls. It is the king’s decision to come when the pope asked, and to come as far as the city where emperors were made. February 962 is when that journey reached Rome.',
+      what: 'On 2 February 962 the appeal became a ceremony. Pope John XII crowned Otto I emperor in Rome. The king was present in the city, and the pope performed the crowning there. The date is the day of the arrival and of the rite, not a season spread across the year. Rome is the setting. The act is the grant of the imperial title to the German king who had come at the pope’s call.',
+      consequence: 'From that day Otto held the empire as well as the German kingdom. The crowning in Rome on 2 February 962, at the hands of Pope John XII, is what added the higher title. He had entered Italy as a king answering a summons. He stood, after the rite, as emperor. The political result is that rank, tied to this city and this date, rather than to a later war or a second coronation.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Otto_I,_Holy_Roman_Emperor', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Otto-I', publisher: 'Britannica' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
