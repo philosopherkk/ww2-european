@@ -144,6 +144,7 @@ const toursPoitiers732: EraLine = {
   from: '0732-10',
   to: '0732-10',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Franks',
   summary: 'In October 732 Charles Martel’s army defeated the Umayyad force between Tours and Poitiers.',
   waypoints: [

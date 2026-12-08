@@ -495,6 +495,7 @@ export default function EraView({
               <EraMap
                 lines={lines}
                 links={links}
+                events={events}
                 activeEventId={activeId}
                 yearEventIds={yearEventIds}
                 extent={extent}

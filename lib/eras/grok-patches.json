@@ -1,0 +1,261 @@
+{
+  "stories": {
+    "urnanshe_umma": {
+      "cause": "Ur-Nanshe’s men walked out of Lagash. They headed for Umma.",
+      "what": "Clay tells how his fighters seized Umma’s chief. A second clash hit Ur.",
+      "consequence": "Umma’s chief stayed a prisoner. The towns kept quarrelling afterwards."
+    },
+    "eannatum_umma": {
+      "cause": "Brave Eannatum left Lagash to face Ush. Ush’s people lived at Umma.",
+      "what": "Eannatum’s side won. Artists chipped the tale onto a pillar showing birds.",
+      "consequence": "They stood that pillar at Girsu. Children still learn it as the first battle picture."
+    },
+    "enmetena_urlumma": {
+      "cause": "Ur-Lumma sneaked his troops inside Lagash. Enmetena, Enannatum’s boy, guarded it.",
+      "what": "Enmetena drove Ur-Lumma off. Back in Umma, someone slew him.",
+      "consequence": "Lagash celebrated. Trouble between the towns continued once Umma’s boss was gone."
+    },
+    "kubaba_kish": {
+      "cause": "Kish slipped behind Akshak up in Babylonia. An alehouse keeper grabbed the crown.",
+      "what": "Kubaba, once spelled Kug-Bau, sat as ruler. Writers called her lugal. No other lady got that word.",
+      "consequence": "Old tales move the crown from Kish to Akshak. It returns under her boy Puzur-Suen."
+    },
+    "urukagina_lagash": {
+      "cause": "For many years Girsu ran Lagash. Following Lugalanda, Urukagina grabbed temples and payments.",
+      "what": "He pressed fresh rules onto clay cones. Workers hid them under Girsu. Those lines drop harsh fees.",
+      "consequence": "Lugalzagesi from Umma beat him and looted Lagash. Urukagina kept only Girsu’s smaller crown."
+    },
+    "lugalzagesi_lagash": {
+      "cause": "Boss Lugalzagesi of Umma pointed his fighters at Lagash. Urukagina held it.",
+      "what": "His fighters smashed Lagash flat. Urukagina could sit just inside Girsu.",
+      "consequence": "Umma had cracked Lagash apart. Urukagina’s lands dwindled until Girsu alone remained."
+    },
+    "sargon_lugalzagesi": {
+      "cause": "Sargon left Akkad and went after Lugalzagesi. That man had joined Sumer and sat at Uruk.",
+      "what": "Sargon beat him and grabbed Uruk’s boss during the clash. The boss became a captive.",
+      "consequence": "Lugalzagesi dropped the big Sumerian realm he had built. Akkad then gripped the south."
+    },
+    "naram_sin_lullubi": {
+      "cause": "Naram-Sin of Akkad sent fighters toward the Lullubi. Those folk lived in the Zagros hills.",
+      "what": "His side came out on top. Artists cut him striding up those hills.",
+      "consequence": "Akkad kept a rock picture of that win. It remembers how he beat the Lullubi."
+    },
+    "naram_sin_deified": {
+      "cause": "Soon after Naram-Sin began, many Sumerian towns rebelled. He smashed them and drowned Kish. Huge shaky Akkad wanted a tighter promise.",
+      "what": "Townsfolk begged the gods to bless him as divine. Writers drew a star beside his name. Makers built a holy house.",
+      "consequence": "Later Ur bosses borrowed that holy title. Poets blamed Enlil, angry that Nippur’s shrine was wrecked."
+    }
+  },
+  "eventRewrites": {
+    "india_1947": {
+      "levels": {
+        "primary": {
+          "cause": "Nationalist campaigning had made colonial rule of the subcontinent impossible to keep, and Jawaharlal Nehru stood ready to head a sovereign ministry.",
+          "what": "Independence was proclaimed on 15 August 1947, and that statesman accepted the inaugural premiership, ending direct administration from the empire.",
+          "consequence": "Authority passed to an Indian cabinet. The handover of sovereignty was complete, and an Indian ministry now spoke for the state."
+        },
+        "secondary": {
+          "cause": "By the mid-1940s mass politics had rendered governance from Whitehall untenable. Jawaharlal Nehru had become the public spokesman of the self-rule campaign, so any settlement had to place him at the head of a ministry once legal authority changed hands.",
+          "what": "The transfer fell on 15 August 1947. When that morning came, Nehru assumed office as first prime minister, so the public announcement of independence was matched by a named head of government.",
+          "consequence": "Thereafter India conducted politics under his premiership. Colonial command yielded to a ministry answerable to Indians. Ministers issued decisions in the state’s own name, without sending them back to London."
+        },
+        "university": {
+          "cause": "Historians of decolonisation treat the late 1940s as the moment when Britain could no longer administer South Asia against organised nationalist opposition. HISTORY.com frames Jawaharlal Nehru as Mahatma Gandhi’s political heir and recalls the Quit India resolution of 8 August 1942, after which the colonial authorities arrested Congress leaders, including Nehru and Gandhi. The BBC opens with his birth in Allahabad and his schooling at Harrow, Trinity College, Cambridge, and the Inner Temple, then presents the statesman who would take office. The biographical route into 1947 differs. The destination, a nationalist leader entering the premiership, does not.",
+          "what": "On 15 August 1947 Nehru became prime minister of independent India, a calendar point given by the BBC and by HISTORY.com. The BBC adds that Louis Mountbatten, the last viceroy, urged division as the fastest workable course and that Nehru agreed with reluctance. HISTORY.com emphasises the celebration of newly acquired freedom together with considerable turmoil, and it does not name Mountbatten. The open question is which political bargain belongs beside the oath. The oath itself, and the date of it, are not in dispute.",
+          "consequence": "The BBC states that Nehru kept the premiership until his death in 1964, introduced moderate socialist reform and industrialisation, served as foreign minister, and in October 1947 sent troops into Kashmir during a dispute with Pakistan. A United Nations ceasefire followed, yet the BBC says the territory stayed deeply unstable. HISTORY.com does not record that October deployment or the 1964 death in its sketch of the handover. It leaves the scene as turmoil amid celebration. Scholarship therefore keeps the founding of the premiership apart from the frontier crisis and from the length of Nehru’s life in office."
+        }
+      },
+      "story": {
+        "cause": "Britain still held India. Nehru wanted its people to be free.",
+        "what": "On 15 August 1947 India became independent. Nehru was prime minister.",
+        "consequence": "He began to lead the new country. British control had finished."
+      },
+      "note": "HISTORY.com links Nehru to Gandhi and to the Quit India arrests that followed 8 August 1942, and it notes turmoil beside the celebrations. The BBC records Mountbatten’s case for partition, Nehru’s reluctant agreement, the October 1947 Kashmir deployment, a United Nations ceasefire, socialist reform, and his death in 1964. His premiership on 15 August 1947 is the point they share.",
+      "sources": [
+        {
+          "url": "https://www.history.com/articles/jawaharlal-nehru",
+          "publisher": "History.com"
+        },
+        {
+          "url": "https://www.bbc.com/history/historic_figures/nehru_jawaharlal.shtml",
+          "publisher": "BBC"
+        }
+      ]
+    },
+    "israel_1948": {
+      "levels": {
+        "primary": {
+          "cause": "David Ben-Gurion led the Jewish Agency and was prepared to issue a formal declaration of statehood in its name.",
+          "what": "On 14 May 1948 he proclaimed the State of Israel, and that speech brought the state into public existence.",
+          "consequence": "Israel stood as a proclaimed polity from that day, and Ben-Gurion remained the official who had founded it by declaration."
+        },
+        "secondary": {
+          "cause": "In the spring of 1948 the Jewish Agency faced a decision it could no longer delay, the decision to declare sovereignty. David Ben-Gurion possessed the leadership to deliver that announcement himself, and no colleague is presented as its voice.",
+          "what": "The proclamation came on 14 May 1948. Ben-Gurion established the State of Israel in a founding address, converting the Agency’s political claim into a state with a date and a name.",
+          "consequence": "From that hour the State of Israel existed as a declared polity. The Agency’s project had become a government whose origin was a spoken act of foundation, rather than a slow change of title."
+        },
+        "university": {
+          "cause": "The Office of the Historian describes growing conflict between Palestinian Arabs and Palestinian Jews before the proclamation, and it records that the Department of State still favoured a trusteeship. HISTORY.com does not narrate that trusteeship proposal. It presents Chairman David Ben-Gurion and the Jewish Agency as the authors of a state. Diplomatic historians ask whether the declaration answered the failure of an international alternative or completed a plan the Agency already intended. The State Department milestone supplies the trusteeship dispute. The popular chronicle supplies the Agency’s readiness to act.",
+          "what": "On 14 May 1948 Ben-Gurion proclaimed the State of Israel. HISTORY.com locates the act in Tel Aviv, calls him chairman of the Jewish Agency, says he became the first premier, and describes the result as the first Jewish state in 2,000 years. The Office of the Historian calls him the head of the Jewish Agency and does not mention Tel Aviv, the premiership, or the long span of centuries. Title, place, and the claim of ancient continuity therefore vary. The May date and the establishment of the state do not.",
+          "consequence": "The Office of the Historian adds that President Harry S. Truman recognised the new state even though his department had preferred trusteeship. That same-day recognition is absent from the HISTORY.com sketch of the proclamation. Historians of 1948 therefore treat Washington’s decision as a separate diplomatic sequel, while the founding sentence is the act HISTORY.com and the Office of the Historian each record."
+        }
+      },
+      "story": {
+        "cause": "The Jewish Agency had a plan. Ben-Gurion would announce a state.",
+        "what": "On 14 May 1948 he proclaimed Israel. The new country existed.",
+        "consequence": "People could point to a state named Israel. His words had created it."
+      },
+      "note": "HISTORY.com places the proclamation in Tel Aviv, styles Ben-Gurion chairman, and says he became Israel’s first premier of the first Jewish state in 2,000 years. The Office of the Historian calls him head of the Jewish Agency and records Truman’s recognition against a State Department trusteeship. The shared fact is the 14 May 1948 proclamation.",
+      "sources": [
+        {
+          "url": "https://www.history.com/this-day-in-history/may-14/state-of-israel-proclaimed",
+          "publisher": "History.com"
+        },
+        {
+          "url": "https://history.state.gov/milestones/1945-1952/creation-israel",
+          "publisher": "Office of the Historian"
+        }
+      ]
+    },
+    "prc_1949": {
+      "levels": {
+        "primary": {
+          "cause": "Mao Zedong had become the Communist leader who would give a reconstituted China its public name and its claim to govern.",
+          "what": "On 1 October 1949 he proclaimed the People’s Republic of China, and the announcement itself was the founding act of that regime.",
+          "consequence": "The republic he named thereby claimed to be China’s government, and Communist authority presented itself as the state."
+        },
+        "secondary": {
+          "cause": "Autumn 1949 found the Communist movement with a political chief able to speak for a new order. Mao’s personal authority meant the founding words would be his, delivered as the head of a revolution rather than as the clerk of a committee.",
+          "what": "The ceremony fell on 1 October 1949, when Mao declared the creation of the People’s Republic. A revolutionary party then presented a named regime to the country and treated the speech as the start of its rule.",
+          "consequence": "The Communist government dated its birth from that October proclamation. Foreign capitals had to judge whether this republic, and not its predecessor, spoke for China in diplomacy, commerce, and war."
+        },
+        "university": {
+          "cause": "The Office of the Historian sets the proclamation after a string of military victories and describes Washington’s fear of being charged with the loss of China. Aid to Chiang Kai-shek’s Nationalists continued, though below the scale he sought, and in August 1949 the Truman administration published the China White Paper to explain earlier policy. HISTORY.com does not retell that aid argument. It introduces Mao Zedong as the communist revolutionary about to announce a state. Scholars of recognition policy therefore read the declaration as the close of a civil-war campaign and as a crisis for American diplomacy. Only the Department of State milestone sets out the military and financial prelude.",
+          "what": "On 1 October 1949 Mao proclaimed the People’s Republic of China. HISTORY.com says he named himself head of state and that Zhou Enlai was named premier. The Office of the Historian calls him the Chinese Communist leader, uses the initials PRC, and does not mention Zhou or a premiership in the founding sentence. It adds that Chiang and his forces fled to Taiwan to regroup and to plan a return to the mainland. The offices filled that day, and the rival’s flight, are therefore recorded with different fullness. HISTORY.com and the Office of the Historian both place that proclamation on 1 October 1949.",
+          "consequence": "The Office of the Historian records that for more than twenty years the United States recognised the Republic of China on Taiwan, kept few contacts and no diplomatic ties with the People’s Republic, and backed Taipei’s seat at the United Nations until the 1970s. HISTORY.com’s sketch of the founding ceremony does not carry that long refusal of recognition. Work on 1949 therefore separates the October ceremony from the diplomatic isolation that followed. The ceremony is attested by HISTORY.com and by the Office of the Historian. The isolation is a State Department subject."
+        }
+      },
+      "story": {
+        "cause": "Mao Zedong led China’s communists. He was ready to found a state.",
+        "what": "On 1 October 1949 he proclaimed a people’s republic. China had a new name.",
+        "consequence": "Mao headed the government he announced. Communist rule was now public."
+      },
+      "note": "HISTORY.com says Mao named himself head of state and names Zhou Enlai as premier. The Office of the Historian adds Chiang Kai-shek’s flight to Taiwan, the August 1949 China White Paper, and American recognition of the Republic of China on Taiwan until the 1970s. The 1 October 1949 proclamation is the shared event.",
+      "sources": [
+        {
+          "url": "https://www.history.com/this-day-in-history/october-1/mao-zedong-proclaims-peoples-republic-of-china",
+          "publisher": "History.com"
+        },
+        {
+          "url": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+          "publisher": "Office of the Historian"
+        }
+      ]
+    },
+    "korean_war_1950": {
+      "levels": {
+        "primary": {
+          "cause": "A tense frontier already separated the northern Korean state from the southern republic, and northern troops were poised to cross it.",
+          "what": "On 25 June 1950 those forces struck the south, surprised its army, and turned the clash into open war.",
+          "consequence": "Washington carried the crisis to the Security Council and committed American help, so a local invasion became an international conflict."
+        },
+        "secondary": {
+          "cause": "Partition had left two armed governments facing one another across the peninsula. Northern commanders treated the boundary as a military target, and June 1950 was the moment their offensive moved south.",
+          "what": "North Korean formations crossed that boundary on 25 June 1950, caught the southern army unprepared, and opened the Korean War. The Security Council took up the assault, and the United States shifted from alarm to armed support.",
+          "consequence": "Chinese armies entered late in 1950 after United Nations forces had pushed north, and the campaign sank into stalemate. An armistice in 1953 halted the battles and left the two Korean states divided."
+        },
+        "university": {
+          "cause": "HISTORY.com calls the 38th parallel the line that divides the peninsula and dates the attack to 25 June 1950, when northern soldiers surprised the southern army and drove toward Seoul. Wikipedia’s contents date a division of Korea to 1945 and a joint American–Soviet occupation to 1945–1948, and they file the offensive as a North Korean invasion in June 1950. The day, the parallel, and the drive on the capital are set out in the HISTORY.com article. The occupation background appears as section headings. The Soviet-zone story is not part of that June sketch.",
+          "what": "HISTORY.com makes 25 June 1950 the opening of the Korean War. It says Washington pushed a Security Council resolution while Moscow was boycotting the council, and that President Harry S. Truman then dispatched land, air, and sea forces in what he termed a police action. Wikipedia’s contents list Security Council resolutions and a United States response in July and August 1950, without the police-action phrase or the boycott. HISTORY.com spells out more of that diplomatic machinery than the Wikipedia contents do. The invasion dated 25 June 1950 remains the event under discussion.",
+          "consequence": "HISTORY.com follows the fighting through a march into the north, Chinese intervention late in 1950, a bloody stalemate, and a 1953 cease-fire that left a division close to the pre-war line. It also calls Korea the first hot war of the Cold War. Wikipedia’s contents place the Chinese entry from October to December 1950, a stalemate beginning in July 1951, and an armistice running from July 1953 into November 1954, then a continued division. The cease-fire calendar is sharper in those headings than in the popular sketch. HISTORY.com and the Wikipedia contents both leave two Korean states still in place."
+        }
+      },
+      "story": {
+        "cause": "Korea stood divided. The northern army was ready to attack.",
+        "what": "On 25 June 1950 the north invaded. That attack started the war.",
+        "consequence": "America and the United Nations helped the south. The fighting spread."
+      },
+      "note": "HISTORY.com dates the attack to 25 June 1950, mentions the drive toward Seoul, Truman’s police action, and a 1953 cease-fire. Wikipedia’s contents list the invasion under June 1950, a United States response in July and August, Chinese intervention from October to December 1950, and an armistice from July 1953 to November 1954. The day of the week-long cease-fire signing is not fixed here.",
+      "sources": [
+        {
+          "url": "https://www.history.com/this-day-in-history/june-25/korean-war-begins",
+          "publisher": "History.com"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Korean_War",
+          "publisher": "Wikipedia"
+        }
+      ]
+    },
+    "inchon_1950": {
+      "levels": {
+        "primary": {
+          "cause": "Douglas MacArthur judged that an amphibious stroke at Inchon could fall behind the North Korean army and loosen its hold on the south.",
+          "what": "On 15 September 1950 troops under his command came ashore at the port and broke the resistance they met.",
+          "consequence": "United Nations units then pushed inland, a battle for Seoul followed, and the northern grip on southern Korea started to fail."
+        },
+        "secondary": {
+          "cause": "As United Nations commander in Korea, General Douglas MacArthur insisted on an assault at Inchon. He wanted a seaborne blow in the enemy rear while the southern front remained under heavy pressure.",
+          "what": "The operation was launched on 15 September 1950. Forces under MacArthur secured the port, assault troops held the waterfront, and the action counted as a United Nations success against the North Korean army.",
+          "consequence": "With the harbour taken, United Nations columns advanced inland and the struggle to retake Seoul began. Northern resistance across the south then started to collapse, and the enemy could no longer treat that region as a secure base."
+        },
+        "university": {
+          "cause": "HISTORY.com presents Supreme Commander Douglas MacArthur as the officer who insisted on carrying out the landing. Wikipedia lists him among the commanders, beside Admiral Arthur Dewey Struble, and spends its prelude on keeping surprise, infiltration, bombardment of Wolmi-do, and clearing naval mines in the approaches. The popular article offers a portrait of one determined commander. The encyclopaedia offers a staff plan and a naval problem. MacArthur’s ownership of the decision is the point they do not dispute.",
+          "what": "HISTORY.com dates the landing to 15 September 1950 and says the Marines had overcome moderate resistance and secured Inchon by early evening. Wikipedia dates bombardments of Wolmi-do and Incheon from 10 September and the landing itself from 15 to 19 September, then divides the assault into Green Beach, Red Beach, and Blue Beach. Spelling, duration, and the claim about that evening are the points of difference. A successful mid-September landing at the port is not among them.",
+          "consequence": "HISTORY.com argues that the landing cut the North Korean army in two, that the United Nations force then recaptured Seoul, and that converging columns devastated the northern army and took 125,000 prisoners. Wikipedia calls the result a United Nations victory, the beginning of the North Korean withdrawal from South Korea, and the start of an offensive into the north, with Kimpo airfield, the Han River, and the battle of Seoul as following steps. The prisoner total belongs to HISTORY.com. The withdrawal and the northward offensive are set out on Wikipedia. HISTORY.com and Wikipedia each carry the recovery of Seoul."
+        }
+      },
+      "story": {
+        "cause": "MacArthur chose a daring landing. Inchon sat behind the enemy army.",
+        "what": "On 15 September 1950 his men landed. They captured the port.",
+        "consequence": "The blow hit the northern army from behind. The fight turned toward Seoul."
+      },
+      "note": "HISTORY.com says Marines secured Inchon by early evening on 15 September, that the landing cut the North Korean army in two, and that 125,000 prisoners were taken. Wikipedia dates the Incheon landing from 15 to 19 September, names Admiral Struble beside MacArthur, and calls the result a United Nations victory that began a northern withdrawal and a drive into the north. The landing under MacArthur on 15 September 1950 is the shared core.",
+      "sources": [
+        {
+          "url": "https://www.history.com/this-day-in-history/september-15/u-s-forces-land-at-inchon",
+          "publisher": "History.com"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Inchon",
+          "publisher": "Wikipedia"
+        }
+      ]
+    }
+  },
+  "lineUpgrades": {
+    "rim_sin_isin_place": {
+      "name": "Rim-Sin’s march on Isin",
+      "from": "-1792",
+      "to": "-1792",
+      "domain": "land",
+      "routeKind": "march",
+      "mover": "Larsa",
+      "summary": "In 1792 BC Rim-Sin of Larsa invaded Isin and seized its capital.",
+      "waypoints": [
+        {
+          "name": "Larsa",
+          "lat": 31.282649,
+          "lng": 45.854628
+        },
+        {
+          "name": "Isin",
+          "lat": 31.886106,
+          "lng": 45.269113
+        }
+      ],
+      "eventId": "rim_sin_isin",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rim-Sin_I",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://web.archive.org/web/2026/https://www.britannica.com/biography/Rim-Sin",
+          "publisher": "Encyclopaedia Britannica"
+        }
+      ]
+    }
+  },
+  "additions": {}
+}

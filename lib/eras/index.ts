@@ -1,3 +1,4 @@
+import { applyEraPatches } from '@/lib/eras/apply-patches';
 import { eraLongDate } from '@/lib/eras/format';
 import { TWELVE_CHAPTER_PERIODS } from '@/lib/eras/twelve-periods';
 import type { EraPeriod, EraPeriodBound, EraPeriodId } from '@/lib/eras/types';
@@ -82,7 +83,7 @@ export const ERA_PERIOD_CATALOGUE: Record<EraPeriodId, EraPeriodBound> = {
 };
 
 /** Periods a reader can open. An empty episode list means the research is not filed yet. */
-export const ERA_PERIODS: EraPeriod[] = TWELVE_CHAPTER_PERIODS;
+export const ERA_PERIODS: EraPeriod[] = applyEraPatches(TWELVE_CHAPTER_PERIODS);
 
 const MENU_ORDER: EraPeriodId[] = [
   'first-cities',
