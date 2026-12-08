@@ -994,6 +994,761 @@
       "cause": "An enemy chief kept a town. A foreign leader arrived to challenge him.",
       "what": "On the first of late summer the foreign leader beat him.",
       "consequence": "The foreign leader’s friends triumphed. The enemy chief’s soldiers lost."
+    },
+    "hattusili_hattusa_1650": {
+      "cause": "A tired chief wanted a safer home on a rocky hill.",
+      "what": "He moved his people there and chose a fresh title.",
+      "consequence": "That hill town stayed their home. A boy in the family ruled next."
+    },
+    "mursili_babylon": {
+      "cause": "A fierce warrior left home to smash two far cities.",
+      "what": "He burned tall houses after crushing the nearer town.",
+      "consequence": "Old chiefs there lost their power. Smoke rose over broken walls."
+    },
+    "thutmose_i_euphrates": {
+      "cause": "A new ruler pushed his fighters beyond the old edge.",
+      "what": "They marched south, then north, until a wide water stopped them.",
+      "consequence": "That wide water marked how far his land could stretch."
+    },
+    "megiddo_thutmose": {
+      "cause": "Enemy tents sat waiting outside a strong walled town.",
+      "what": "Rushing fighters scattered the camp, then locked the gates.",
+      "consequence": "The walled town opened its gates. Its old holders left."
+    },
+    "thutmose_mitanni": {
+      "cause": "After grabbing riverside towns, he hunted a rival land.",
+      "what": "Boats and men slipped across the water and startled a ruler.",
+      "consequence": "The far land shook. Its people still lived afterwards."
+    },
+    "hatshepsut_punt_expedition": {
+      "cause": "A woman ruler needed fragrant smoke for holy rooms.",
+      "what": "Her boats sailed far and returned with sticky resin and saplings.",
+      "consequence": "Workers put the saplings beside her shrine. Stone pictures showed the trip."
+    },
+    "idrimi_alalakh": {
+      "cause": "A boy from a great family fled and hid with wanderers.",
+      "what": "He sailed in, seized a coastal town, and stayed many seasons.",
+      "consequence": "A carved figure retells his adventure. Old promises remember him as chief."
+    },
+    "saushtatar_ashur": {
+      "cause": "A mighty neighbour saw a weaker folk mending their home town.",
+      "what": "His fighters stormed the great house and carried off its riches.",
+      "consequence": "The weaker folk obeyed him. His lands touched a wide river and far towns."
+    },
+    "dur_kurigalzu": {
+      "cause": "Rulers from a foreign clan wanted a town of their own.",
+      "what": "They built houses in the hot south. A tall brick tower stood beside them.",
+      "consequence": "That fresh town kept a tower and a grand house."
+    },
+    "ashur_uballit_babylon": {
+      "cause": "A northern ruler had wed into a rich southern family.",
+      "what": "Someone killed the crowned man. A stranger sat down, so soldiers came.",
+      "consequence": "His soldiers stepped into the quarrel over who should rule."
+    },
+    "akhenaten_amarna": {
+      "cause": "A sun-loving ruler grew tired of the ancient holy place.",
+      "what": "He built a fresh home far off. The court left the ancient place.",
+      "consequence": "He stayed there under a changed title until his days ended."
+    },
+    "suppiluliuma_washukanni": {
+      "cause": "A mountain chief marched against a rich rival realm.",
+      "what": "His men grabbed the rival’s main town. Its leader ran away.",
+      "consequence": "The rich realm lost its heart and never felt so mighty again."
+    },
+    "tutankhamun_memphis": {
+      "cause": "The last ruler had parked everyone in a lonely desert town.",
+      "what": "A young boy quit the desert. He shifted home beside a broad river.",
+      "consequence": "Holy houses opened again. People called him by a different title."
+    },
+    "suppiluliuma_karkemish": {
+      "cause": "A northern chief hoped to smash a wealthy neighbour’s market towns.",
+      "what": "Fighters circled a busy port for ages. Then his child took charge there.",
+      "consequence": "Western strength faded. The port stayed a strong nest for his children."
+    },
+    "mursili_arzawa": {
+      "cause": "A young heir sat down as angry foes pushed hard.",
+      "what": "He struck mountain folk above and a sunset land farther west.",
+      "consequence": "Both fights answered real danger to his people’s hill country."
+    },
+    "uluburun_1320": {
+      "cause": "Traders loaded boats with red metal and hoped for a safe landing.",
+      "what": "A laden boat dropped under the waves beside a Turkish cape.",
+      "consequence": "Chunks of red metal lay in the wreck. They reveal goods travelling toward far shores."
+    },
+    "seti_kadesh": {
+      "cause": "A pharaoh walked his fighters up toward distant hills.",
+      "what": "They clashed with mountain folk. A riverside settlement marked the farthest point.",
+      "consequence": "People recalled that settlement. His child wore the crown afterwards."
+    },
+    "kadesh_1274": {
+      "cause": "Two great rulers brought huge hosts to a Syrian river town.",
+      "what": "They clashed by the water. Nobody earned a plain win.",
+      "consequence": "No ruler could boast a plain win when the dust settled."
+    },
+    "shalmaneser_mitanni": {
+      "cause": "Family fights made a proud realm shaky. A nearby power then grew bold.",
+      "what": "The fresh northern chief beat their leader and his helpers. He swallowed the remaining country.",
+      "consequence": "That proud realm vanished. Soil beyond the great river stayed in northern hands."
+    },
+    "kadesh_treaty_1258": {
+      "cause": "Long worry came after a huge clash between two crowns.",
+      "what": "They swore a friendly pact. Both promised not to strike a rival land.",
+      "consequence": "Frontier fighting ceased. The two crowns stayed apart quietly."
+    },
+    "tukulti_babylon_1225": {
+      "cause": "A northern chief picked a fight with a southern master.",
+      "what": "He beat that master and seized the famous houses.",
+      "consequence": "The southern master lost the place he had guarded."
+    },
+    "israel_stele_1208": {
+      "cause": "Many hillside villages refused a distant ruler’s orders.",
+      "what": "Soldiers crushed the unrest in three places. A huge carved rock praised the march.",
+      "consequence": "That rock names a people called Israel sooner than any older writing."
+    },
+    "ecbatana_550": {
+      "cause": "A subject noble turned on the master his folk once served.",
+      "what": "His soldiers switched sides and gave him up. The winner seized the hill city.",
+      "consequence": "The old realm finished. Its soil and shining hoard went to fresh rulers."
+    },
+    "sardis_546": {
+      "cause": "A wealthy ruler dreaded a rising neighbour and struck a loyal settlement.",
+      "what": "The neighbour’s chief stormed the hill stronghold after a brief blockade.",
+      "consequence": "The wealthy realm finished. Winners kept the stronghold as their base."
+    },
+    "babylon_539": {
+      "cause": "In autumn a foreign ruler set out for a famous walled city.",
+      "what": "His men triumphed in a fight upstream. Then he walked in and caught the old ruler.",
+      "consequence": "He kept the walled city. The old ruler did not sit there again."
+    },
+    "verdun_843": {
+      "cause": "The brothers wanted one huge land after their father was gone.",
+      "what": "They split the wide land into separate pieces and shared the crown.",
+      "consequence": "The big land became several smaller ones across the west."
+    },
+    "siege_of_constantinople_860": {
+      "cause": "Boatloads of northern fighters sailed toward the emperor’s great walls.",
+      "what": "They grabbed goods from homes outside the walls. They could not break inside.",
+      "consequence": "The strong walls stayed standing. Those boatloads sailed away empty-handed."
+    },
+    "battle_of_poson_863": {
+      "cause": "A raiding chief took his men out to the coast.",
+      "what": "Enemy captains trapped the raiders and wiped the whole band out.",
+      "consequence": "The raiding chief died there. Afterwards his foes pushed into his homeland."
+    },
+    "battle_of_andernach_876": {
+      "cause": "A young prince faced his parent’s brother on a field.",
+      "what": "The young prince won the clash and the older man fled.",
+      "consequence": "The older man went away beaten. The winner’s parent was long gone."
+    },
+    "edington_878": {
+      "cause": "Sea-raiders had shoved the local ruler until he hid.",
+      "what": "He turned and smashed those raiders in a muddy field.",
+      "consequence": "The raider chief agreed to a holy washing. The local ruler had won."
+    },
+    "siege_of_syracuse_878": {
+      "cause": "A seaside town on a big island still belonged to distant rulers.",
+      "what": "Newcomers stormed that town and took it for themselves.",
+      "consequence": "From then the town stayed with the newcomers. The old rulers were gone."
+    },
+    "siege_of_paris_885_886": {
+      "cause": "Boat-raiders camped outside a riverside town for many months.",
+      "what": "Its brave leader guarded the gates during the long wait.",
+      "consequence": "The riverside town stayed safe. Its brave leader kept the people inside."
+    },
+    "battle_of_dyle_891": {
+      "cause": "As autumn began, fighters clashed with boat-raiders nearby.",
+      "what": "A strong chief led the local men against the boat-raiders.",
+      "consequence": "The boat-raiders lost the clash and many of them fell."
+    },
+    "battle_of_garigliano_915": {
+      "cause": "Raiders from the south kept a camp beside a fast stream.",
+      "what": "A holy leader and a local lord drove those raiders off.",
+      "consequence": "The camp by the stream was broken. Those raiders lost their spot."
+    },
+    "battle_of_achelous_917": {
+      "cause": "Ships put enemy fighters onto a beach. The local chief hurried there.",
+      "what": "Beside a coastal town the local fighters smashed the ship-borne men.",
+      "consequence": "The local chief grew mightier. The ship-borne men went home beaten."
+    },
+    "battle_of_riade_933": {
+      "cause": "Horse-riders swept in, and a local ruler stood against them.",
+      "what": "He beat the horse-riders beside a quiet waterway nearby.",
+      "consequence": "Those horse-riders broke and rode away from his land."
+    },
+    "battle_of_brunanburh_937": {
+      "cause": "A southern ruler stood up to three northern and seaborne chiefs.",
+      "what": "His men and his sibling broke the joined chiefs there.",
+      "consequence": "The southern ruler stayed in charge. The joined chiefs could not throw him down."
+    },
+    "battle_of_bach_dang_938": {
+      "cause": "A local captain met northern fighters beside the wide water.",
+      "what": "He led the home fighters and beat the northern men.",
+      "consequence": "Foreign control in that land stopped after his win."
+    },
+    "battle_of_lechfeld_955": {
+      "cause": "A mighty ruler led his men across a flat meadow.",
+      "what": "That clash is remembered there. The mighty ruler directed his men.",
+      "consequence": "The horse-riders lost on that meadow. Years later he received a higher crown."
+    },
+    "battle_of_maldon_991": {
+      "cause": "At summer’s end, sea-borne fighters found local men nearby.",
+      "what": "The sea-borne fighters triumphed in a bloody clash by that stream.",
+      "consequence": "The local men were beaten by the dark stream."
+    },
+    "battle_of_spercheios_997": {
+      "cause": "Raiding fighters had gone deep inland. A chasing captain found them.",
+      "what": "They waited on opposite banks. He slipped over in darkness and struck.",
+      "consequence": "The raiding band was shattered and later trips ended. The chiefs pretended to be fallen."
+    },
+    "jerusalem_1229": {
+      "cause": "A far-off ruler took cross-bearing men to reclaim a wedding-linked town.",
+      "what": "He got the sacred town and struck a quiet deal nearby.",
+      "consequence": "Cross-bearing men held the sacred town again because of that deal."
+    },
+    "kiev_1240": {
+      "cause": "A fierce steppe captain marched his riders up to a wooden town.",
+      "what": "During that year his riders stormed the wooden town and looted it.",
+      "consequence": "The wooden town now belonged to the steppe captain and his riders."
+    },
+    "legnica_1241": {
+      "cause": "Riders raced across a border land, so a local prince gathered men.",
+      "what": "The riders beat his men, slew him, and showed his skull.",
+      "consequence": "That border land stood bare. Soon those riders smashed another realm."
+    },
+    "mohi_1241": {
+      "cause": "When the snows melted, steppe riders crossed high gaps. The royal leader summoned his men.",
+      "what": "They broke across the water and smashed the royal men.",
+      "consequence": "The royal leader fled toward the sunset sea. Towns behind him were burned during the chase."
+    },
+    "jerusalem_1244": {
+      "cause": "A desert ruler joined paid warriors and aimed them at a shrine.",
+      "what": "That year the joined band struck the shrine and seized it.",
+      "consequence": "Cross-bearing holders lost the shrine. The joined band kept it."
+    },
+    "baghdad_1258": {
+      "cause": "Steppe riders marched on a famous walled town that blocked their road.",
+      "what": "That year the riders broke in and looted the walled town.",
+      "consequence": "The walled town belonged to the riders once its guards failed."
+    },
+    "ain_jalut_1260": {
+      "cause": "Steppe riders had passed neighbouring lands, so river-land fighters set out.",
+      "what": "Early in autumn those fighters, including a bold captain, beat the riders.",
+      "consequence": "The steppe riders were pushed back. Their push across that land stopped."
+    },
+    "lewes_1264": {
+      "cause": "Anger over a written promise drove the ruler and nobles to clash.",
+      "what": "On a spring day the noble’s little band beat the ruler’s men.",
+      "consequence": "The ruler was seized. The noble ran things, then was slain."
+    },
+    "evesham_1265": {
+      "cause": "Following a great win, a noble kept the ruler. The ruler’s boy then slipped free.",
+      "what": "Late that summer the boy’s men slew the noble and his followers.",
+      "consequence": "The noble’s band was wiped away. Strength returned to the ruler’s people."
+    },
+    "pelusium_525": {
+      "cause": "A far-away ruler longed for a rich river land.",
+      "what": "Soldiers clashed at the river mouth. Losers ran home to a big city.",
+      "consequence": "The river land gained a new ruler. Old fighters gave up."
+    },
+    "lade_494": {
+      "cause": "Sea folk rose up against a great empire.",
+      "what": "Boats fought near a tiny isle. The empire’s sailors won.",
+      "consequence": "The nearby harbour town fell. The rising stopped."
+    },
+    "marathon_490": {
+      "cause": "A distant emperor ordered men across the water.",
+      "what": "Town fighters met them on flat ground. The home side beat them.",
+      "consequence": "Invaders could not stay. Their sea trip came to nothing."
+    },
+    "himera_480": {
+      "cause": "A coastal people wanted their former chief returned.",
+      "what": "A neighbour king rushed in with his men. His side won the clash.",
+      "consequence": "That winning place led the island for a long time. They built a holy house."
+    },
+    "thermopylae_480": {
+      "cause": "A huge emperor marched towards a narrow mountain gap.",
+      "what": "Brave guards blocked the gap. Enemies got past, and the chief died.",
+      "consequence": "The gap belonged to the invaders. Their march continued south."
+    },
+    "salamis_480": {
+      "cause": "A great emperor sent wooden boats to trap coastal sailors.",
+      "what": "A clever captain drew them into a tight channel. Home boats won.",
+      "consequence": "Enemy boats failed to chase farther. The water attack stalled."
+    },
+    "plataea_479": {
+      "cause": "A foreign general brought fighters to a small town.",
+      "what": "Allied towns answered together. They beat the visitors on open ground.",
+      "consequence": "The visitors lost the fight. Their general’s host was finished."
+    },
+    "mycale_479": {
+      "cause": "Enemy boats sat ashore beneath a high ridge.",
+      "what": "Home fighters stormed uphill. Hill men and town men crashed the tents together.",
+      "consequence": "Wooden boats went up in flames. Coastal towns escaped a foreign master."
+    },
+    "plataea_429": {
+      "cause": "Neighbours sneaked inside a small city, then lost.",
+      "what": "A bigger ally built a wall around the fields. People inside finally gave up.",
+      "consequence": "The winners flattened every house. Friends far away hid the living."
+    },
+    "amphipolis_422": {
+      "cause": "One city needed wood, metal, and a northern path.",
+      "what": "A bold captain seized the place. A rival died trying to retake it.",
+      "consequence": "Each camp grew tired of battle. They agreed to stop the quarrel soon after."
+    },
+    "syracuse_415": {
+      "cause": "A distant plea pulled a mighty sea power into an island fight.",
+      "what": "Ships and men surrounded a rich harbour. Allies aided the defenders, who smashed them.",
+      "consequence": "The attackers forfeited every soldier and boat. The harbour place kept its freedom."
+    },
+    "aegospotami_405": {
+      "cause": "After a very long fight, one people still trusted its boats.",
+      "what": "A rival captain caught those boats resting. He smashed the greater part.",
+      "consequence": "No food ships could arrive. Hunger forced a surrender next season."
+    },
+    "athens_404": {
+      "cause": "Enemy sailors had already ruined the home boats’ food route.",
+      "what": "Hunger lasted many weeks. The trapped folk yielded and tore their stone barriers. They accepted a small band of rulers.",
+      "consequence": "Cruel bosses held power briefly. Townsfolk later expelled them and restored self-rule."
+    },
+    "cunaxa_401": {
+      "cause": "A prince wanted his older sibling’s crown, so he hired fighters.",
+      "what": "They clashed beside a great river. The prince died during the clash.",
+      "consequence": "Hired men from afar were stuck. They battled back towards their own country."
+    },
+    "nemea_394": {
+      "cause": "Four towns joined against one proud city and began a struggle.",
+      "what": "Fewer soldiers still beat the bigger side beside a waterless stream.",
+      "consequence": "That win handed the proud city a starting lead on land."
+    },
+    "allia_387": {
+      "cause": "A tribal chief led northern warriors towards the famous capital.",
+      "what": "They crushed the defenders beside a small stream.",
+      "consequence": "The warriors entered the capital. People remembered that loss as a cursed date."
+    },
+    "leuctra_371": {
+      "cause": "A proud city tried to split its neighbours, but they reunited.",
+      "what": "Their captain packed his finest fighters very thick upon the left. The enemy ruler died.",
+      "consequence": "The proud city no longer led the neighbours. Slave folk nearby later walked free."
+    },
+    "mantinea_362": {
+      "cause": "A famous captain had smashed one city’s soldiers, then marched south.",
+      "what": "During the southern clash he took a mortal wound.",
+      "consequence": "Without him the winners grew less feared. His own city mislaid its guide."
+    },
+    "olynthus_348": {
+      "cause": "A rising king frightened a hill town, so it sought new friends.",
+      "what": "Traitors opened the gates. He stripped the houses and enslaved the inhabitants.",
+      "consequence": "Few ever lived there again. Other towns became extra eager to oppose him."
+    },
+    "chaeronea_338": {
+      "cause": "A northern king marched south. Rival great towns stood together blocking him.",
+      "what": "His men broke a chosen company upon the flank. They wiped that company out.",
+      "consequence": "No soldiers remained for another battle. Chiefs later promised to obey him."
+    },
+    "thebes_335": {
+      "cause": "A false story said the young king was dead. A proud town rebelled.",
+      "what": "He raced back and burned the town. He kept the shrines plus one poet’s home.",
+      "consequence": "Thousands perished and the living were enslaved. Neighbours were too afraid to resist."
+    },
+    "raphia_217": {
+      "cause": "Two kings brought their soldiers to a border fight.",
+      "what": "The southern ruler’s men beat the northern crowd.",
+      "consequence": "The southern realm kept the prize. The other king gained no fresh land then."
+    },
+    "cannae_216": {
+      "cause": "A clever general marched his men to meet the enemy in summer.",
+      "what": "His lines curled around the foe and wiped them out.",
+      "consequence": "The general’s plan succeeded. Almost none of the other soldiers escaped."
+    },
+    "syracuse_212": {
+      "cause": "A harbour town changed sides, so attackers arrived to close it off.",
+      "what": "A wise builder wrecked their machines. Much later, men crept in after dark.",
+      "consequence": "Houses were looted and families enslaved. The grey thinker died over his sketches. The island lost self-rule."
+    },
+    "carthago_nova_209": {
+      "cause": "A young commander skipped the enemy hosts and struck their treasure port.",
+      "what": "Attackers blocked the doors. Others splashed over a low pool and scaled the rampart.",
+      "consequence": "They seized coin, supplies, boats, and prisoners, and were gentle. The enemy soon surrendered that country."
+    },
+    "benevento_1266": {
+      "cause": "A grown sibling set out to seize a southern crown.",
+      "what": "His fighters beat the rival ruler beside the town. The rival died there.",
+      "consequence": "The winner kept the southern crown. His family stayed in charge."
+    },
+    "tagliacozzo_1268": {
+      "cause": "The final heir hoped to win his crown again. He came from an old family.",
+      "what": "The sitting ruler crushed him and then had him put to death.",
+      "consequence": "The claim of that old family collapsed. The sitting ruler kept the crown."
+    },
+    "yamen_1279": {
+      "cause": "Riders from the north were finishing their takeover of the south.",
+      "what": "Ships of the old court lost a fight on the water.",
+      "consequence": "The old court vanished. One northern ruler now held the whole land."
+    },
+    "bannockburn_1314": {
+      "cause": "A northern ruler faced the southern monarch who wanted his land.",
+      "what": "Across a pair of summer days his fighters won the ground.",
+      "consequence": "The southern host went away. The northern ruler kept his ground."
+    },
+    "halidon_hill_1333": {
+      "cause": "A young southern monarch stood by a border town. Northern fighters came at him.",
+      "what": "His fighters smashed the northern charge on the slope.",
+      "consequence": "The northern captain perished. The young monarch kept the slope."
+    },
+    "crecy_1346": {
+      "cause": "A southern monarch had crossed the water when the other host arrived.",
+      "what": "His fighters crushed the waiting host in the coastal district.",
+      "consequence": "The waiting host broke. The visitors’ triumph that afternoon remained."
+    },
+    "nevilles_cross_1346": {
+      "cause": "A northern monarch marched south. Local lords stood ready near a city.",
+      "what": "Those lords beat his fighters and seized the monarch himself.",
+      "consequence": "The raid collapsed. The seized monarch stayed a captive while the lords kept the ground."
+    },
+    "aljubarrota_1385": {
+      "cause": "A neighbouring crown marched in. Bowmen from overseas stood with the smaller realm.",
+      "what": "Together they beat the invading monarch beside a village.",
+      "consequence": "The smaller realm stayed free. One local captain became its champion."
+    },
+    "kosovo_1389": {
+      "cause": "An eastern ruler had grabbed several places. He confronted a local leader on open ground.",
+      "what": "The local rush smashed one wing. The other side folded soon after.",
+      "consequence": "Each host was wrecked. Later chiefs had to obey. One son was the only successor."
+    },
+    "ankara_1402": {
+      "cause": "A steppe conqueror marched to confront the eastern monarch.",
+      "what": "In midsummer his fighters smashed the other host and seized its ruler.",
+      "consequence": "The seized ruler perished while still a captive."
+    },
+    "grunwald_1410": {
+      "cause": "A crowned ally and a northern cousin brought their peoples. They faced warrior monks.",
+      "what": "On a midsummer day they crushed the chief of the monks.",
+      "consequence": "The allied peoples triumphed. The chief of the monks perished where he stood."
+    },
+    "agincourt_1415": {
+      "cause": "A young monarch had landed abroad. Leaving a port town, he headed onward toward the coast.",
+      "what": "His smaller band crushed the host of the local monarch.",
+      "consequence": "The local host broke. The smaller band of visitors had triumphed."
+    },
+    "formigny_1450": {
+      "cause": "A knight guided island fighters in a coastal duchy. He faced the local captains.",
+      "what": "Those captains crushed his band and seized him.",
+      "consequence": "The final island band in that duchy was wiped out. The local triumph remained."
+    },
+    "constantinople_1453": {
+      "cause": "A young eastern ruler surrounded the old imperial seat.",
+      "what": "Late in spring his fighters entered the walls. The sitting ruler was inside.",
+      "consequence": "The old realm vanished. Eastern control started in that seat."
+    },
+    "castillon_1453": {
+      "cause": "An island noble brought mixed fighters into the southwest. A specialist ran the cannon.",
+      "what": "The cannon side beat him, and he perished where he stood.",
+      "consequence": "The southwest slipped from the islanders. People mark this clash as the finish of the long quarrel."
+    },
+    "quebec_1759": {
+      "cause": "An island commander faced the other noble at the river fortress.",
+      "what": "His fighters beat the fortress garrison one early autumn morning.",
+      "consequence": "Each commander perished during the clash at that fortress."
+    },
+    "havana_1762": {
+      "cause": "A new quarrel began. One sea power struck the chief harbour of the sugar island.",
+      "what": "From an ignored ridge its guns broke the harbour fort. Then the town gave up.",
+      "consequence": "The occupiers remained until a peace pact handed the harbour back. That closed the wide quarrel."
+    },
+    "saratoga_1777": {
+      "cause": "A redcoat commander pushed through the northern colony toward rebel fighters.",
+      "what": "Early that autumn the sides clashed, and the rebels came out ahead.",
+      "consequence": "The clash changed the revolt. The host of the redcoat commander was beaten."
+    },
+    "yorktown_1781": {
+      "cause": "A redcoat noble sat in a coastal village. Rebel and allied fighters shut him in.",
+      "what": "Midway through autumn his men walked forth and gave themselves up.",
+      "consequence": "The redcoat host had yielded. The trapping of that village was finished."
+    },
+    "solferino_1859": {
+      "cause": "Rulers from Paris and the island realm entered the northern plain. An emperor awaited them.",
+      "what": "One summer day the visitors beat the men of the emperor.",
+      "consequence": "The visitors triumphed. The host of the emperor lay broken on that plain."
+    },
+    "fort_sumter_1861": {
+      "cause": "A union officer kept a small post on a sea isle. It stood in the coastal state.",
+      "what": "Rebel guns pounded the post. Next morning the officer gave it up.",
+      "consequence": "Those shots and the handover started the great domestic quarrel."
+    },
+    "gettysburg_1863": {
+      "cause": "A rebel commander and the national host gathered. This happened in a northern state.",
+      "what": "For three midsummer days they clashed. On the closing afternoon a rebel rush broke.",
+      "consequence": "The rebel rush broke. The clash finished with the national side ahead."
+    },
+    "appomattox_1865": {
+      "cause": "By early spring a rebel commander was pushed onward. He reached a tiny courthouse hamlet.",
+      "what": "He yielded that host to the national chief inside the hamlet.",
+      "consequence": "Yielding there finished his march. That host never clashed again."
+    },
+    "sedan_1870": {
+      "cause": "The western realm and several northern countries were quarrelling. Their hosts gathered by a riverside place.",
+      "what": "Early that autumn the northern coalition smashed the western host.",
+      "consequence": "The western emperor was seized. His regime could not outlast the disaster."
+    },
+    "little_bighorn_1876": {
+      "cause": "The national horse troops rode toward plains peoples under a bold officer.",
+      "what": "Beside a prairie stream those peoples swamped his men. He had taken them into the low ground.",
+      "consequence": "The bold officer perished. His detachment lost, and folks still call it his final clash."
+    },
+    "plevna_1877": {
+      "cause": "Men from the north wanted a far city. A walled town stopped them.",
+      "what": "A brave captain kept that town. Big charges could not break in.",
+      "consequence": "When that town gave up, northern men could march on. Three lands went free."
+    },
+    "isandlwana_1879": {
+      "cause": "A queen’s warriors faced strangers who had walked into their land.",
+      "what": "Spears crashed into the camp. The visitors’ line broke apart.",
+      "consequence": "Almost none of those visitors left alive. The home fighters had won."
+    },
+    "rorkes_drift_1879": {
+      "cause": "Angry warriors came next to a little riverside house.",
+      "what": "A handful of soldiers barred the doors and fought all night.",
+      "consequence": "They kept the house. Brave medals were given for that stand."
+    },
+    "ulundi_1879": {
+      "cause": "A chief marched his men to the royal town. He wanted one last clash.",
+      "what": "Guns and riders broke the warriors drawn up outside the huts.",
+      "consequence": "The royal town’s fighters were beaten. The visitors kept the day."
+    },
+    "maiwand_1880": {
+      "cause": "A prince left his far city and marched toward the southern fort.",
+      "what": "On a hot day his bigger crowd smashed the smaller band.",
+      "consequence": "The smaller band ran. The prince’s crowd owned the field."
+    },
+    "majuba_1881": {
+      "cause": "Farmers asked to govern themselves. A red-coat chief went up past their tents.",
+      "what": "Red coats stood on the summit at sunrise. Sharp shooters crept up and pushed them down.",
+      "consequence": "The clash stopped. Farmers gained a free homeland. Red coats recalled that loss for ages."
+    },
+    "tel_el_kebir_1882": {
+      "cause": "A famous captain brought outside soldiers to put the local ruler back.",
+      "what": "They crept close after dark and smashed the defenders at sunrise.",
+      "consequence": "The defenders fled the ground. The famous captain’s side had won."
+    },
+    "concon_1891": {
+      "cause": "Lawmakers and the country’s leader were quarrelling at home.",
+      "what": "Beside the port, the lawmakers’ fighters beat the leader’s men.",
+      "consequence": "That beating was a win for the lawmakers in the quarrel."
+    },
+    "adwa_1896": {
+      "cause": "A proud ruler gathered his people to face outsiders by a market.",
+      "what": "His huge crowd crushed the outsiders’ column. It happened as spring began.",
+      "consequence": "The outsiders lost. The ruler’s land stayed free."
+    },
+    "manila_bay_1898": {
+      "cause": "An admiral waited in a harbour. Fresh fighting sent him sailing.",
+      "what": "His vessels slipped into the wide water and sank the other fleet.",
+      "consequence": "The other fleet was gone. His vessels kept that water."
+    },
+    "omdurman_1898": {
+      "cause": "A stern leader brought two nations’ soldiers to face a desert ruler.",
+      "what": "Above the city the crowds clashed. The stern leader’s crowd came out on top.",
+      "consequence": "The desert ruler’s crowd was beaten. The two nations took his land."
+    },
+    "colenso_1899": {
+      "cause": "A red-coat chief tried to reach a trapped town. Farmers blocked the river.",
+      "what": "The crowds met by the river. Farmers beat the red coats.",
+      "consequence": "The trapped town stayed cut off. Farmers owned the clash."
+    },
+    "spion_kop_1900": {
+      "cause": "The red-coat chief made one more push to reach the trapped town.",
+      "what": "Soldiers seized the height before dawn. Farmers snatched it back.",
+      "consequence": "The height was given up. The trapped town still waited."
+    },
+    "paardeberg_1900": {
+      "cause": "A great chief sent his men through open country. A farmer leader waited.",
+      "what": "The clash lasted many days. At the end the farmer leader yielded.",
+      "consequence": "Yielding handed the farmer leader’s whole crowd to the great chief."
+    },
+    "port_arthur_1904": {
+      "cause": "Two empires quarrelled over neighbouring lands. Quarrels became fighting.",
+      "what": "One empire struck the other’s ships without warning and won quickly.",
+      "consequence": "Fighting later closed with a peace deal a distant president guided."
+    },
+    "tsushima_1905": {
+      "cause": "The emperor’s far fleet sailed a huge journey to save trapped soldiers.",
+      "what": "A sharp captain crossed the path. Night craft finished each big warship.",
+      "consequence": "Few big warships remained. A bargain came before winter. A new sea power looked mighty."
+    },
+    "hong_kong_1997": {
+      "cause": "Outsiders had governed the harbour city. Both capitals promised it would change hands.",
+      "what": "At the middle of darkness a solemn rite gave the city over.",
+      "consequence": "Outside control finished before morning. The city belonged to the other country."
+    },
+    "september_11_2001": {
+      "cause": "On a clear morning, a band of plotters seized passenger planes.",
+      "what": "A pair of planes hit tall towers. One more hit the war office.",
+      "consequence": "Riders on a last plane resisted. It fell in open country."
+    },
+    "mazar_kabul_2001": {
+      "cause": "Following a terrible strike, outside soldiers and local allies advanced.",
+      "what": "Allies took a big city. The chief city followed a few days later.",
+      "consequence": "Those rulers dropped both places quickly. Their grip on the chief city snapped."
+    },
+    "baghdad_2003": {
+      "cause": "A big group of countries crossed from the south. They meant to remove a ruler.",
+      "what": "Bombs fell and armour fought. On the ninth day the chief city gave way.",
+      "consequence": "The ruler ran and hid. A lengthy stay began, and a bitter rising spread."
+    },
+    "kirkuk_mosul_2003": {
+      "cause": "The march was wider than a single capital. Quiet helpers joined local allies farther up.",
+      "what": "A hill-country town yielded. Sky strikes had pounded the next town. A tiny band walked in.",
+      "consequence": "A prepared jump moved sooner. Another town folded once the chief place had broken."
+    },
+    "fallujah_2004": {
+      "cause": "Gunmen had kept a town from the warm months. Visitors planned to win it back.",
+      "what": "In late autumn, soldiers from three lands began a hard push.",
+      "consequence": "The push lasted into winter. Visitors beat the gunmen within the town."
+    },
+    "abbottabad_2011": {
+      "cause": "A hunted man had ordered a dreadful strike. Searchers kept looking.",
+      "what": "Searchers burst into a walled home and the hunted man died.",
+      "consequence": "He did not live on. That home was not a hiding place."
+    },
+    "mosul_2014": {
+      "cause": "Hard-line gunmen kept hitting places along a high road.",
+      "what": "Those gunmen swamped the great place. Its soldiers ran away.",
+      "consequence": "Soldiers did not hold it. Leaders begged lawmakers to name a crisis."
+    },
+    "kabul_2021": {
+      "cause": "Gunmen had been seizing places as they neared the chief city.",
+      "what": "Those gunmen walked in. The leader left the land.",
+      "consequence": "The old rulers fell apart by dusk. The gunmen kept the chief city."
+    },
+    "ukraine_2022": {
+      "cause": "A large neighbour started a huge attack and pushed its soldiers across.",
+      "what": "On the first winter morning those soldiers crossed the border.",
+      "consequence": "Those soldiers stood on that soil. The fighting did not finish that morning."
+    },
+    "metaurus_207": {
+      "cause": "A bold sibling crossed icy peaks. He hoped to find his kin.",
+      "what": "Soldier groups met beside flowing water. The visitors were smashed.",
+      "consequence": "The visitor chief died there. His meeting dream ended. Home stayed unhurt."
+    },
+    "ilipa_206": {
+      "cause": "Far-off camps waited in a hot land. A young chief went to clash.",
+      "what": "Small fights ended when he snapped their row. The bosses ran away.",
+      "consequence": "Visiting fighters left the open ground. His chosen task was done."
+    },
+    "zama_202": {
+      "cause": "Two famous captains gathered fighters on a dusty African plain.",
+      "what": "One captain’s fighters beat the other captain’s men on that plain.",
+      "consequence": "The long struggle’s last clash went to the city. The famous enemy lost."
+    },
+    "cynoscephalae_197": {
+      "cause": "A northern ruler seized those towns. A far city dispatched boats of soldiers.",
+      "what": "Fog hid a rocky spine. Fighters hit one side. A helper smashed the back.",
+      "consequence": "That win stopped the quarrel among those towns. The far city grew mightiest around."
+    },
+    "thermopylae_191": {
+      "cause": "A rich ruler marched into those lands. He promised freedom. Locals invited him.",
+      "what": "Chasers pinned him in a tight shore gap. Dark climbers dropped on his men. They fled to boats.",
+      "consequence": "The ruler’s followers vanished and he left by water. The far city kept those lands. Fighting shifted onward."
+    },
+    "magnesia_190": {
+      "cause": "A mighty ruler had crossed the sea. Chasers pushed him home again.",
+      "what": "Beside a settlement, fewer visitors and friends faced a giant crowd. The giant failed anyway.",
+      "consequence": "His grip on that region closed. The bargain stripped western lands, ships, beasts, and gold."
+    },
+    "pydna_168": {
+      "cause": "One summer day a far city clashed with a proud ruler. They met beside his home.",
+      "what": "The visitors smashed the ruler’s fighters. Huge numbers of his people died.",
+      "consequence": "The far city held the ground. The ruler’s fighters were shattered."
+    },
+    "numantia_133": {
+      "cause": "For many years hill people defied a great city. Their stronghold led the stand.",
+      "what": "A stern chief built walls all around. He sat through many moons. Empty stomachs settled it.",
+      "consequence": "The stronghold was wrecked. Hill-country defiance faded. Much later people left the new spot."
+    },
+    "arausio_105": {
+      "cause": "Wandering peoples faced a pair of soldier hosts in the sunny south.",
+      "what": "One boss charged during talks. The other boss was not ready. Each host was wiped out.",
+      "consequence": "The wanderers paused before the peninsula. Shock gave one man many terms and a changed host."
+    },
+    "carrhae_53": {
+      "cause": "A wealthy chief marched his fighters towards a desert realm. He faced its sharp horseman.",
+      "what": "Horse archers smashed the visitors. The wealthy chief died.",
+      "consequence": "The desert realm had the victory. Its enemy chief never lived on."
+    },
+    "gergovia_52": {
+      "cause": "In the cold months a rebel reclaimed his hill town. The invader had to hurry.",
+      "what": "A recall shout never reached them. Weary soldiers rushed the hilltop barehanded. Horse riders scattered them.",
+      "consequence": "The invader quit and walked towards friends. Almost every tribe cheered the rebel. Fighting continued."
+    },
+    "pharsalus_48": {
+      "cause": "One late-summer day two rival chiefs clashed. They stood in a Greek valley.",
+      "what": "The bolder chief’s fighters beat the rival’s men.",
+      "consequence": "The bolder chief took the day. His rival’s fighters lost the valley."
+    },
+    "thapsus_46": {
+      "cause": "A famous fighter trapped a seaside town. Another chief came to save it.",
+      "what": "The famous fighter beat the rescue row. He kept the ground.",
+      "consequence": "He became master of that land’s fights. A stubborn man in another town took his own life."
+    },
+    "philippi_42": {
+      "cause": "Stabbers of a dead leader kept the sunrise lands. His friends crossed the water to meet them.",
+      "what": "The stabbers perched above a soggy path. Rivals trenched through the mud. Separate bursts of combat came several sunsets later.",
+      "consequence": "When the later burst ended the stabbers were dead. Their men changed sides. The pair of champions split the whole realm."
+    },
+    "adrianople_378": {
+      "cause": "An eastern ruler guided his fighters towards angry runaways and their chief.",
+      "what": "The hosts clashed by a city. The ruler’s men lost. He perished amid the blows.",
+      "consequence": "The runaway chief’s people held the ground. The ruler who fetched those fighters was gone."
+    },
+    "fei_river_383": {
+      "cause": "A northern lord pushed into a lower realm. Two named defenders stood against him.",
+      "what": "By a waterway the defending side gained a huge success.",
+      "consequence": "The northern push collapsed. The defending side kept the ground afterward."
+    },
+    "frigidus_394": {
+      "cause": "A ruling chief clashed with a rival and that rival’s general.",
+      "what": "The ruling chief took the day. The rival was slain. His general took his own life.",
+      "consequence": "The rival’s dare was over. The ruling chief’s fighters had succeeded."
+    },
+    "verona_402": {
+      "cause": "Wild riders flooded the north and trapped a boy ruler. A helper raced home with new fighters.",
+      "what": "They clashed by a valley town in warm weather. The helper shut the gaps. The boldest burst across high peaks.",
+      "consequence": "The raid on the land stopped. The riders went home to eastern hills. The city gained quiet seasons."
+    },
+    "pollentia_402": {
+      "cause": "Riders from the east poured into the boot-shaped land. A guardian massed men to stop them.",
+      "what": "On a spring day the guardian’s men beat the riders. They fought in the north.",
+      "consequence": "The rider chief fell back from the boot-shaped land following that loss."
+    },
+    "florentia_406": {
+      "cause": "A foreign chief led a giant crowd down from above. Nobody nearby was ready for a long while.",
+      "what": "A helper collected men and extra riders. He reached a shut settlement while it was ringed.",
+      "consequence": "The ring broke. The chief ran to neighbouring slopes, was seized, and slain. Crowds of his men entered service."
+    },
+    "carthage_439": {
+      "cause": "Sea raiders already ruled the sunset side by a promise. The distant power still owned the wheat harbour.",
+      "what": "One autumn day their boss rushed the port. He gave no warning. He seized it.",
+      "consequence": "He chose the port as his home base. He shook loose from the old masters. His fleets ruled the sunset sea."
+    },
+    "catalaunian_plains_451": {
+      "cause": "A feared horseman guided his riders into a wide land. A city chief barred his path.",
+      "what": "The hosts clashed on open grassland. Friends from another people waited with the city men.",
+      "consequence": "The friends kept their place. The riders’ push into that land was halted."
+    },
+    "battle_of_hingston_down_838": {
+      "cause": "A western ruler faced ship raiders and local partners. They met on a hill.",
+      "what": "The ship raiders fought the western ruler’s men. His side won a huge success.",
+      "consequence": "The locals and the ship raiders lost. Their clash on the hill was finished."
+    },
+    "siege_of_amorium_838": {
+      "cause": "A crowned man had struck far into enemy country. Next warm season a desert ruler advanced for the great reward.",
+      "what": "His host ringed the walls. A local showed a soft spot. Fighters broke in and tore through the lanes.",
+      "consequence": "Winners slew or chained vast crowds and burned his hometown. A fierce belief missed its final royal backer."
+    },
+    "battle_of_fontenoy_841": {
+      "cause": "Three siblings quarrelled. A lone man faced the remaining pair at a country place.",
+      "what": "The pair beat the lone man. Each winner had a well-known nickname.",
+      "consequence": "His loss did not finish their quarrel. A following peace split their lands."
     }
   },
   "eventRewrites": {
