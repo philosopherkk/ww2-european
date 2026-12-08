@@ -4,6 +4,7 @@ import {
   afghanistan1979,
   amirNiazi,
   ashrafGhani,
+  aleppo2016,
   berlinWall1989,
   chosin1950,
   kabul2021,
@@ -13,6 +14,7 @@ import {
   panama1989,
   phnomPenh1975,
   grenada1983,
+  grozny1995,
   chile1973,
   ronaldReagan,
   augustoPinochet,
@@ -22,6 +24,7 @@ import {
   bayOfPigs1961,
   baghdad2003,
   beirut1982,
+  lebanon2006,
   belgrade1999,
   kirkukMosul2003,
   berlinWall1961,
@@ -240,7 +243,7 @@ const ukraine2022Link: EraLink = {
 
 const episode: EraEpisode = {
   id: 'since-1945-wars',
-  title: 'Hungary, Czechoslovakia, Chile, Grenada, Panama, Sarajevo, Belgrade, Kargil, Kigali, Srebrenica, New York, Fallujah, Mosul, Abbottabad, Iraq, Kabul, Ukraine, and Gaza',
+  title: 'Hungary, Czechoslovakia, Chile, Grenada, Panama, Sarajevo, Grozny, Belgrade, Kargil, Kigali, Srebrenica, New York, Fallujah, Mosul, Aleppo, Abbottabad, Iraq, Kabul, Ukraine, and Gaza',
   monthLabel: 'November 1956 – October 2023',
   events: [
     hungary,
@@ -252,6 +255,7 @@ const episode: EraEpisode = {
     belgrade1999,
     kargil1999,
     kigali1994,
+    grozny1995,
     srebrenica1995,
     september112001,
     abbottabad2011,
@@ -259,6 +263,7 @@ const episode: EraEpisode = {
     kirkukMosul2003,
     fallujah2004,
     mosul2014,
+    aleppo2016,
     kabul2021,
     ukraine,
     october72023,
@@ -279,7 +284,7 @@ const episode: EraEpisode = {
   ],
   lines: [
     ...SINCE_1945_LINES,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'kargil_1999']).lines,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999']).lines,
     budapest1956Place,
     ukraine2022Place,
   ],
@@ -303,7 +308,7 @@ const episode: EraEpisode = {
   ],
   links: [
     ...SINCE_1945_LINKS,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'kargil_1999']).links,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999']).links,
     budapest1956Link,
     ukraine2022Link,
   ],
@@ -361,12 +366,12 @@ const suezBerlinIndia: EraEpisode = {
 
 const israelInchonAfghanistan: EraEpisode = {
   id: 'since-1945-israel-inchon-afghanistan',
-  title: 'Israel, Inchon, Beirut, Afghanistan, and Kabul',
-  monthLabel: 'May 1948 – November 2001',
-  events: [israel1948, inchon1950, beirut1982, afghanistan1979, mazarKabul2001],
-  lines: since1945PlacesFor(['israel_1948', 'inchon_1950', 'beirut_1982', 'afghanistan_1979', 'mazar_kabul_2001']).lines,
+  title: 'Israel, Inchon, Beirut, Lebanon in 2006, Afghanistan, and Kabul',
+  monthLabel: 'May 1948 – August 2006',
+  events: [israel1948, inchon1950, beirut1982, lebanon2006, afghanistan1979, mazarKabul2001],
+  lines: since1945PlacesFor(['israel_1948', 'inchon_1950', 'beirut_1982', 'lebanon_2006', 'afghanistan_1979', 'mazar_kabul_2001']).lines,
   figures: [davidBenGurion, douglasMacarthur, babrakKarmal],
-  links: since1945PlacesFor(['israel_1948', 'inchon_1950', 'beirut_1982', 'afghanistan_1979', 'mazar_kabul_2001']).links,
+  links: since1945PlacesFor(['israel_1948', 'inchon_1950', 'beirut_1982', 'lebanon_2006', 'afghanistan_1979', 'mazar_kabul_2001']).links,
 };
 
 const vietnam1967_1975: EraEpisode = {

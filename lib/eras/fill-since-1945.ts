@@ -2546,6 +2546,108 @@ export const october72023: EraEvent = {
   ],
 };
 
+export const lebanon2006: EraEvent = {
+  id: 'lebanon_2006',
+  date: '2006-07-12',
+  precision: 'day',
+  title: 'Israel and Hezbollah fight in Lebanon',
+  kind: 'invasion',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Israel', 'Lebanon'],
+  figures: [],
+  note: 'Wikipedia dates the end of the naval blockade to 8 September 2006, after the 14 August ceasefire, and it names Rafic Hariri International Airport among the targets in Beirut. Britannica dates a sweeping ground offensive to 22 July and names United Nations Resolution 1701. It says Hassan Nasrallah hoped the seizure would open a prisoner exchange, while Wikipedia records his public pledge to seize soldiers and swap them. Those later dates, the resolution number, and the two wordings of his aim are not used above. Ehud Olmert is named as prime minister on the Wikipedia page. The Britannica narrative does not give him that act, so no life is added.',
+  mapNote: 'Beirut, where Israeli aircraft struck Hezbollah’s headquarters on 12 July 2006.',
+  levels: {
+    primary: {
+      cause: 'Hezbollah chose to cross from Lebanon into Israel and seize soldiers serving on the border.',
+      what: 'On 12 July 2006 the raid captured two Israeli soldiers and killed eight more, and aircraft struck Hezbollah’s headquarters in Beirut.',
+      consequence: 'Ground forces then moved into southern Lebanon, and a United Nations truce stopped the fighting on 14 August 2006.',
+    },
+    secondary: {
+      cause: 'Hezbollah meant the border blow to put Israeli soldiers in its hands so that a prisoner exchange could be forced. Its leader sought to seize men and trade them for Lebanese prisoners. Rockets were launched into the north while armed parties went over the line. The quarrel that opened the thirty-four days was that planned capture, not a dispute at a customs post.',
+      what: 'The morning of the incursion was 12 July 2006. Fighters snatched a pair of men and left eight dead beside them. The reply was an air campaign against the militia’s command compound and rocket stores in the Lebanese capital, and against the airport there. Further strikes hit positions farther south. What began as a capture became a war across the south of the country.',
+      consequence: 'Infantry followed the bombing. Columns pushed into the southern districts to drive the militia back from the frontier. Neither the air campaign nor that push silenced the rockets falling on northern towns. Hostilities closed on 14 August 2006, when a ceasefire arranged through the United Nations took effect. The war that had opened with the seizure of two men was then halted.',
+    },
+    university: {
+      cause: 'The summer war grew from a calculated capture, not from an accident at a fence. Hezbollah set out to seize Israeli servicemen and trade them for Lebanese prisoners held on the other side. On the morning the war opened, rockets rose into northern Israel while a party crossed the line. The design was to create captives who could be swapped. That design is the cause of the blow on 12 July 2006, before any argument about how far the answering campaign should run.',
+      what: 'Operations opened on 12 July 2006 with rockets into the north and a party sent across the boundary. Eight men were killed and two were taken away. The same day brought a heavy air offensive. Its targets included the command centre and rocket stocks in the capital, and the international airport, the aim being to strike the organisation that had carried out the capture. Short-range fire into the north did not stop when those targets were hit.',
+      consequence: 'A land offensive into the south followed those air attacks and tried to push the militia away from the boundary. Rocket fire into the north went on in spite of that push. Combat ended on 14 August 2006 when a halt arranged at the United Nations came into force. The men taken on the opening morning were still held when the guns stopped. Their return waited on a later exchange, not on the day the halt began.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/2006_Lebanon_War', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/2006-Lebanon-War', publisher: 'Britannica' },
+  ],
+};
+
+export const grozny1995: EraEvent = {
+  id: 'grozny_1995',
+  date: '1995-03',
+  precision: 'month',
+  title: 'Russian forces take Grozny',
+  kind: 'battle',
+  fronts: ['eastern_europe'],
+  countries: ['Russia'],
+  figures: [],
+  note: 'Wikipedia dates the attack on Grozny from December 1994 to March 1995, the first shelling to 22 December, and the entry of federal troops to 31 December. Britannica dates the invasion of Chechnya to 11 December 1994 and the capture of Grozny, also called Dzhokhar, to March 1995. Those days are not used above. Dzhokhar Dudayev is the president whose government the defenders rallied around in the Wikipedia account, and Britannica says he declared independence and was killed by Russian shelling in 1996. Those are not the same act, so no life is added. Casualty figures on the Wikipedia page are not used above.',
+  mapNote: 'Grozny, the Chechen capital that Russian forces occupied in March 1995.',
+  levels: {
+    primary: {
+      cause: 'Russia sent its army to take Grozny, the capital of Chechnya, in the war then opening.',
+      what: 'From December 1994 Russian troops fought for the city, and in March 1995 they occupied it.',
+      consequence: 'The Russian army held the Chechen capital after the street fighting of that winter and spring.',
+    },
+    secondary: {
+      cause: 'The Russian Army opened an invasion whose object was the Chechen capital. Grozny was the city the federal force set out to conquer in the first months of the war. Local fighters held it and resisted the entry. The decision these histories share is that Moscow would take the city by military assault rather than leave it in their hands.',
+      what: 'Fighting for the capital lasted from December 1994 to March 1995. Russian troops pressed into Grozny against hard resistance, and the conquest was not finished in the first days. The struggle inside the city continued through the winter. In March 1995 the army occupied Grozny. The Chechen capital was then in Russian hands after those months of combat.',
+      consequence: 'What March settled was possession of the capital itself. The army that had gone in during December now held Grozny. The conquest of the city was complete, and federal troops were the force in its streets. Control of that one city, not a paper settlement, is the outcome these histories share.',
+    },
+    university: {
+      cause: 'The campaign belongs to the opening of the war in Chechnya, when Moscow chose troops for the capital. Local forces held Grozny and would not yield it. Federal commanders therefore prepared an assault on the city as the way to break that hold. The decision these accounts share is the dispatch of the army against Grozny in the winter of 1994, with occupation of the capital as the object of the attack.',
+      what: 'The assault on the city ran from December 1994 into March 1995. Russian troops attempted to enter and met a hard defence in the urban grid, so the first thrusts did not finish the work. Heavy combat continued for weeks inside the capital. By March 1995 the federal army had taken Grozny and placed it under military occupation. The span both records give is those months, from the December opening to the March conquest.',
+      consequence: 'Occupation, not a treaty, closed the battle for the city. Russian troops held Grozny once the assault that had begun in December reached its end in March 1995. The capital was no longer in the hands of the force that had defended it through the winter. That change of control inside the city is the result these histories carry together, after months of fighting in its streets.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Grozny_(1994%E2%80%931995)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Chechnya', publisher: 'Britannica' },
+  ],
+};
+
+export const aleppo2016: EraEvent = {
+  id: 'aleppo_2016',
+  date: '2016-12',
+  precision: 'month',
+  title: 'Syrian government forces retake Aleppo',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Syria', 'Russia'],
+  figures: [],
+  note: 'The BBC timeline says that by 9 December 2016 the government had retaken at least 75 percent of the eastern districts, that by 12 December the rebels had lost more than 90 percent, and that on the next day Russia announced a deal for them to leave. It also names Iranian-backed militias. Wikipedia dates the completed evacuation, and the army’s declaration of full control, to 22 December 2016, and it names Kurdish YPG fighters beside the government force. Those days, percentages, and extra forces are not used above. Bashar al-Assad appears in the BBC account of the 2011 protests. He is not given a shared command of the December recapture, so no life is added.',
+  mapNote: 'Aleppo, where Syrian government forces retook the rebel-held east in December 2016.',
+  levels: {
+    primary: {
+      cause: 'Rebel fighters held eastern Aleppo, and the Syrian government meant to take that half of the city back.',
+      what: 'In December 2016 government forces, with Russian support, recaptured the rebel-held east of Aleppo.',
+      consequence: 'The rebels who had kept those districts left them, and the government held the city.',
+    },
+    secondary: {
+      cause: 'For years the northern city had been split, insurgents in the eastern quarters and the authorities in the west. During 2016 a siege closed on the insurgent side. The Syrian government, helped by Russia, prepared a last push to end that enclave. The cause of the winter battle was the decision to finish the division of Aleppo by force.',
+      what: 'Through December 2016 the army and its partners advanced through the eastern districts. Russian assistance accompanied the offensive. The insurgents lost the ground they had kept, and the fighters still there left the last streets in their hands. The month ended with the authorities in possession of the quarters that had faced them across the city.',
+      consequence: 'The split city was whole again under the government. Fighters who had held the east were gone. Aleppo was no longer a city with two armed camps inside it. The winter of 2016 closed the battle for the eastern quarters, and the government that had lost them held them once more.',
+    },
+    university: {
+      cause: 'Eastern Aleppo had been an insurgent stronghold since the city broke in two during the civil war. Government troops, with foreign help, had already drawn a ring around that enclave. The people and the fighters inside were under siege. What these histories share as the cause of the final month is that encirclement, and the choice to reduce the remaining eastern districts rather than leave them in insurgent hands.',
+      what: 'December 2016 was the month of the reduction. Formations loyal to the Syrian government, aided by Russia, seized successive neighbourhoods in the east. The share of the enclave still held by the insurgents shrank as the month went on. Those fighters then quit the last streets they occupied. The recapture of all of Aleppo, east as well as west, was complete before the month was out.',
+      consequence: 'When that departure was finished, one authority again controlled the whole city. The enclave that had faced the government across a broken line no longer stood as a separate hold. Russia’s part in the offensive ended, for this battle, with Aleppo back in the hands of the government that had lost its eastern half. The close of the fight is that restoration in December 2016.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Aleppo_(2012%E2%80%932016)', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-middle-east-38294488', publisher: 'BBC' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -3199,6 +3301,57 @@ const iranHostage1979PlaceLinks: EraLink[] = [
   { lineId: 'iran_hostage_1979_place', eventId: 'iran_hostage_1979', at: 0 },
 ];
 
+const beirut2006Place: EraLine = {
+  id: 'beirut_2006_place',
+  name: 'Beirut',
+  from: '2006-07-12',
+  to: '2006-08-14',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Israel',
+  summary: 'On 12 July 2006 Israeli aircraft struck Hezbollah’s headquarters in Beirut, and the war ran until 14 August.',
+  waypoints: [{ name: 'Beirut', lat: 33.8959203, lng: 35.47843 }],
+  sources: lebanon2006.sources,
+};
+
+const beirut2006PlaceLinks: EraLink[] = [
+  { lineId: 'beirut_2006_place', eventId: 'lebanon_2006', at: 0 },
+];
+
+const grozny1995Place: EraLine = {
+  id: 'grozny_1995_place',
+  name: 'Grozny',
+  from: '1994-12',
+  to: '1995-03',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Russia',
+  summary: 'From December 1994 to March 1995 Russian forces fought for Grozny and occupied the Chechen capital.',
+  waypoints: [{ name: 'Grozny', lat: 43.3197031, lng: 45.6934308 }],
+  sources: grozny1995.sources,
+};
+
+const grozny1995PlaceLinks: EraLink[] = [
+  { lineId: 'grozny_1995_place', eventId: 'grozny_1995', at: 0 },
+];
+
+const aleppo2016Place: EraLine = {
+  id: 'aleppo_2016_place',
+  name: 'Aleppo',
+  from: '2016-12',
+  to: '2016-12',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Syria',
+  summary: 'In December 2016 Syrian government forces, with Russian support, retook rebel-held Aleppo.',
+  waypoints: [{ name: 'Aleppo', lat: 36.19924, lng: 37.1637253 }],
+  sources: aleppo2016.sources,
+};
+
+const aleppo2016PlaceLinks: EraLink[] = [
+  { lineId: 'aleppo_2016_place', eventId: 'aleppo_2016', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -3212,6 +3365,9 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   beirut1982Place,
   kargil1999Place,
   iranHostage1979Place,
+  beirut2006Place,
+  grozny1995Place,
+  aleppo2016Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -3226,6 +3382,9 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...beirut1982PlaceLinks,
   ...kargil1999PlaceLinks,
   ...iranHostage1979PlaceLinks,
+  ...beirut2006PlaceLinks,
+  ...grozny1995PlaceLinks,
+  ...aleppo2016PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
