@@ -194,6 +194,306 @@
       "cause": "Highland folk and a western realm kept clashing across many seasons. Neither gained ground, while one clash stayed unfinished.",
       "what": "Mid-fight, sunshine flipped to gloom. Every fighter froze. Later writers tie that gloom to a full sun-hiding.",
       "consequence": "A wedding locked the truce. A girl wed the other ruler’s boy. A stream split the lands, and the highland ruler perished."
+    },
+    "stamford_bridge_1066": {
+      "cause": "A tall sea-raider wanted the island throne. His brother sailed beside him.",
+      "what": "Beside a wooden river crossing, the island ruler smashed the raiders.",
+      "consequence": "The sea-raid stopped. Almost every longship stayed behind, empty of fighters."
+    },
+    "hastings_1066": {
+      "cause": "A bold count crossed the sea. He wanted another ruler’s land.",
+      "what": "Shields met on a hill. The island chief’s men lost the clash.",
+      "consequence": "The chief died. The winner built a church where the clash happened."
+    },
+    "manzikert_1071": {
+      "cause": "Horse-riders kept striking a huge old realm. Its ruler rode out to stop them.",
+      "what": "The horse-riders won. They caught the realm’s ruler alive.",
+      "consequence": "Afterwards those riders spread across the high country. The old realm grew much weaker."
+    },
+    "toledo_1085": {
+      "cause": "A strong southern ruler marched on a walled hill town.",
+      "what": "After a long wait, his soldiers walked inside. The town became his.",
+      "consequence": "The earlier people no longer ran that town. A new master kept it."
+    },
+    "sagrajas_1086": {
+      "cause": "Desert fighters crossed into the peninsula. Local chiefs stood with them.",
+      "what": "Those fighters beat the northern ruler on a dry plain.",
+      "consequence": "The northern ruler lost that clash. Desert fighters kept the glory."
+    },
+    "askalon_1099": {
+      "cause": "Holy-war visitors had grabbed a sacred town. A huge Egyptian host hurried to reclaim it.",
+      "what": "Their leader burst from the sacred town at sunrise. He smashed the resting host very quickly.",
+      "consequence": "The Egyptian chief escaped by boat. Holy-war visitors kept the sacred town. One coastal stronghold remained Egyptian."
+    },
+    "tinchebray_1106": {
+      "cause": "Two royal brothers quarrelled over two lands. A third brother had already died.",
+      "what": "During a stone-fort blockade, one brother’s fighters won and seized the other.",
+      "consequence": "The loser stayed locked away across the water. The winner ruled both lands."
+    },
+    "standard_1138": {
+      "cause": "Two cousins fought for a crown. A northern king marched south.",
+      "what": "Local fighters beat the northern men on open grassland.",
+      "consequence": "The northern march failed. Church flags above the winners gave the clash its title."
+    },
+    "edessa_1144": {
+      "cause": "A powerful war-leader marched towards a holy-war town.",
+      "what": "One winter morning the stone barrier broke. His soldiers poured through.",
+      "consequence": "Holy-war masters lost the town. The war-leader kept it once the barrier split."
+    },
+    "alnwick_1174": {
+      "cause": "The northern realm’s boss and the southern realm’s boss had quarrelsome soldiers.",
+      "what": "During that year, enemy fighters grabbed the northern boss.",
+      "consequence": "They let him go. He promised to obey the southern boss."
+    },
+    "legnano_1176": {
+      "cause": "A far-off crowned boss squeezed proud towns. Those towns joined together against him.",
+      "what": "One spring morning the townsfolk beat his soldiers beside a small market.",
+      "consequence": "He asked for a truce. Years later a treaty let the towns keep their freedoms."
+    },
+    "montgisard_1177": {
+      "cause": "A mighty sultan marched towards a sacred realm. A sick young ruler lived there.",
+      "what": "The sick boy-ruler faced those soldiers and beat them.",
+      "consequence": "The sultan’s push collapsed. He left without the sacred town that year."
+    },
+    "hattin_1187": {
+      "cause": "A powerful eastern lord struck a lakeside town. Knights rode out to answer him.",
+      "what": "The knights lost the clash. Their leader was caught but kept alive.",
+      "consequence": "The knightly host broke apart. Months later the sacred city opened its gates."
+    },
+    "arsuf_1191": {
+      "cause": "A bold king walked his host down the coast. An enemy sultan tried to block the road.",
+      "what": "On a sandy flat, horsemen suddenly rushed and beat the sultan’s soldiers.",
+      "consequence": "The sultan pulled away. The coastal walk started again towards the port."
+    },
+    "las_navas_1212": {
+      "cause": "A noble Castilian ruler gathered many friends. They faced desert-empire fighters.",
+      "what": "Midsummer heat saw those friends crush the desert-empire host.",
+      "consequence": "Desert-empire strength in the peninsula snapped. People later called it a great change."
+    },
+    "muret_1213": {
+      "cause": "An Iberian king rode to help friends facing northern holy-war men.",
+      "what": "The northern captain won the clash. The Iberian king died there.",
+      "consequence": "His meddling stopped. The holy-war men stayed masters of the ground."
+    },
+    "bouvines_1214": {
+      "cause": "A troubled island ruler had lost ground across the water. Then came a huge clash.",
+      "what": "Mainland fighters beat the island ruler’s friends that summer.",
+      "consequence": "After the loss, angry lords at home rose up."
+    },
+    "lincoln_1217": {
+      "cause": "Unhappy lords invited outside soldiers while they quarrelled with their ruler.",
+      "what": "Next year those outside soldiers lost inside a hilltop stronghold.",
+      "consequence": "The visiting fighters left the lords’ argument with the throne."
+    },
+    "sandwich_1217": {
+      "cause": "Enemy ships kept serving the struggle once ground fights ended.",
+      "what": "Those ships lost a sea fight beside the shore.",
+      "consequence": "The losers begged to stop. They dropped their demand for the island."
+    },
+    "damietta_1221": {
+      "cause": "Northern holy-war men and flat-coast boatmen sailed out. They aimed first at a sacred harbour, then at a southern land.",
+      "what": "The visitors seized a delta port. Later they had to abandon it and go home.",
+      "consequence": "Once they withdrew, nothing remained for them in that river country."
+    },
+    "actium_31": {
+      "cause": "A Roman boss brought war-boats. A rival arrived with Egypt’s queen.",
+      "what": "The boats clashed on the water. The queen’s side broke and ran.",
+      "consequence": "One captain kept his boats. The rival pair could not sail home."
+    },
+    "teutoburg_forest": {
+      "cause": "A guide who knew the woods tricked marching soldiers. Secret friends waited with him.",
+      "what": "Those friends wiped out the marching columns. Their chief fell on his sword.",
+      "consequence": "The columns never came back. Nobody took that chief’s place there."
+    },
+    "watling_street_61": {
+      "cause": "A British queen rose after cruel treatment. An officer hurried to stop her crowd.",
+      "what": "Her huge crowd faced a thin line. That thin line still carried the day.",
+      "consequence": "The rising died on a Roman road. The officer kept the island."
+    },
+    "jerusalem_70": {
+      "cause": "Fighters shut in a holy city. A war against outside rule was underway.",
+      "what": "The attackers’ chief kept pushing. Flames damaged part of the town.",
+      "consequence": "This blockade marked a great change. The struggle shifted because of it."
+    },
+    "mons_graupius_84": {
+      "cause": "A governor pushed deep into the far north. Hill tribes gathered under one chief.",
+      "what": "His column beat those hill tribes. The fight happened on high ground.",
+      "consequence": "He planted strongposts along the highland tracks after that."
+    },
+    "lugdunum_197": {
+      "cause": "Two claimants wanted the same throne. They clashed beside a town later called Lyon.",
+      "what": "One claimant’s fighters triumphed. The loser took his own life in that town.",
+      "consequence": "The rival who held that place was gone. The winner’s fighters owned the field."
+    },
+    "red_cliffs_208": {
+      "cause": "A northern lord set out to grab the south. Two southern lords joined to resist.",
+      "what": "They fought beside cliffs above a river. The joined lords beat him.",
+      "consequence": "He never seized the southern lands. Their bond outlasted his attack."
+    },
+    "hormozdgan_224": {
+      "cause": "A rising lord met the older empire’s king. The clash came on an April day.",
+      "what": "The older king died before sunset. A new royal house stood in his place.",
+      "consequence": "He did not ride away from that field alive. The winner’s new house had just started."
+    },
+    "carthage_238": {
+      "cause": "A Numidian governor marched on a famous African city. A son led its raw defenders.",
+      "what": "The governor’s troops crushed that raw crowd near the city. The son was struck down.",
+      "consequence": "The father heard what happened. He then ended his own life."
+    },
+    "abritus_251": {
+      "cause": "Warriors from outside crossed a border. The crown-wearer set out against them.",
+      "what": "They clashed beside a town in today’s Bulgaria. The crown-wearer died with his column.",
+      "consequence": "Raiders had slain a ruler in the open. They hauled their loot back home."
+    },
+    "edessa_260": {
+      "cause": "Persia’s king faced Rome’s ruler by a town called Edessa.",
+      "what": "He won the clash and seized the Roman ruler.",
+      "consequence": "The captive ruler was the sign of a lost fight."
+    },
+    "emesa_272": {
+      "cause": "A queen seized Egypt and broke from Rome. The emperor marched east to reclaim it.",
+      "what": "On a flat plain his riders pretended to run. The foe chased, lost order, and fell.",
+      "consequence": "Her host fled toward its capital. She dropped the treasure and ran. He followed and began a blockade."
+    },
+    "carnuntum_308": {
+      "cause": "Shared rule by four men cracked. Grabbers seized Rome, and an old ruler came back.",
+      "what": "Rulers met on a November day. One man was forced to step down again.",
+      "consequence": "Almost nobody accepted the bargain. Fights among them lasted four more years."
+    },
+    "milvian_bridge_312": {
+      "cause": "Two rivals for Rome stood against each other. They met beside a river crossing.",
+      "what": "One side’s fighters triumphed. The man facing them died in the struggle.",
+      "consequence": "The survivor took the prize. His rival did not leave that crossing alive."
+    },
+    "chrysopolis_324": {
+      "cause": "One ruler had already been beaten once. Soon the pair clashed at another place.",
+      "what": "The first ruler’s men smashed the other line.",
+      "consequence": "The loser quit the struggle. Others afterwards had him killed."
+    },
+    "augustodunum_350": {
+      "cause": "The young ruler of the west was disliked. An officer gathered friends against him.",
+      "what": "At a feast he stepped out, then returned wearing purple. The guests cheered him ruler.",
+      "consequence": "He paid the guard and sealed the city. His men caught the old ruler while hunting."
+    },
+    "mursa_351": {
+      "cause": "One master ruled the sunrise lands. He faced the master of the sunset lands.",
+      "what": "Their hosts clashed beside a river town. The sunrise side triumphed.",
+      "consequence": "The sunset claimant failed that day. Credit for the field went to his foe."
+    },
+    "strasbourg_357": {
+      "cause": "A captain faced a band of German tribesmen. Their chief headed the host.",
+      "what": "The captain’s column smashed that host. The bold chief was overcome.",
+      "consequence": "Rome’s column left in triumph. The tribal host was scattered."
+    },
+    "amida_359": {
+      "cause": "A Persian king struck the eastern provinces. He hoped the emperor was far off in the west.",
+      "what": "He ringed a stout border town. It held beyond two months, then fell.",
+      "consequence": "Its people were carried off. Rome lost a mighty border fort."
+    },
+    "julian_persia_363": {
+      "cause": "Rome’s ruler led his column to the Persian capital.",
+      "what": "That city was never taken. A wound killed him while the march continued.",
+      "consequence": "The next ruler bought peace. A border town passed to the Persians."
+    },
+    "granicus_334": {
+      "cause": "A young king from the north crossed into a foreign land. Enemy riders waited by a stream.",
+      "what": "He charged the waiting horsemen. His fighters broke their line beside the water.",
+      "consequence": "The riders fled. The young king could march farther across the wide country."
+    },
+    "issus_333": {
+      "cause": "Two rulers stood where a narrow valley opened onto the sea.",
+      "what": "The younger ruler’s men smashed the older ruler’s huge host. The older ruler ran.",
+      "consequence": "The shore path now lay open. Ships and towns along it could not stop him."
+    },
+    "tyre_332": {
+      "cause": "Enemy boats kept using a rocky offshore town. The young king had no ships.",
+      "what": "His workmen piled stones into the waves for half a year. Then fighters climbed the ramparts.",
+      "consequence": "The offshore town was taken. Families died, and enemy boats quit their final cove."
+    },
+    "gaugamela_331": {
+      "cause": "Far inland, the great emperor drew up every soldier he still owned.",
+      "what": "The younger chief struck the emperor’s centre. The emperor’s guards scattered and he fled.",
+      "consequence": "The emperor never again stood against him in open country. His huge realm began to crack."
+    },
+    "persian_gate_330": {
+      "cause": "The conqueror left a rich palace. He headed for the old crown city. Guards blocked a tight mountain gap.",
+      "what": "For weeks the guards stopped every rush. Then the conqueror slipped behind them and burst past.",
+      "consequence": "The guard captain died short of the crown city. The uphill track stood clear."
+    },
+    "hydaspes_326": {
+      "cause": "A proud raja waited beyond a swollen stream with huge beasts. The young king waded anyway.",
+      "what": "He fooled the raja and struck at dawn. The great beasts could not save the raja’s line.",
+      "consequence": "The raja yielded on the muddy shore. The young king kept the win beside that stream."
+    },
+    "susa_weddings_324": {
+      "cause": "The conqueror hoped both nations would feel like kin. He arranged a giant party.",
+      "what": "At the palace he wed royal daughters. Dozens of his captains wed noble girls that afternoon.",
+      "consequence": "Their babies would share both bloodlines. Afterwards many captains abandoned the brides."
+    },
+    "alexander_death_323": {
+      "cause": "The famous conqueror lay sick inside his chosen capital. He wore the crown there.",
+      "what": "He stopped breathing in early summer. Some say the day was the eleventh.",
+      "consequence": "No heir was ready to govern. His chiefs quarrelled over the huge realm."
+    },
+    "athens_307": {
+      "cause": "Another boss kept troops inside the marble town. A bold sailor brought warships toward that hold.",
+      "what": "The ships arrived. The boss fled and the troops were thrown clear. The harbour fort fell after a hard struggle.",
+      "consequence": "Townsfolk hailed the sailor as their rescuer. The following season he crushed a rival admiral near an island."
+    },
+    "rhodes_305": {
+      "cause": "Rival heirs quarrelled once the great conqueror was gone. A fierce heir launched ships to bully a sea port.",
+      "what": "The attack lasted many months. Port folk resisted, helped by the Nile kingdom. At last the ships went home.",
+      "consequence": "The sea port kept independent rulers. Citizens built a giant bronze figure. The beaten attacker earned a fresh title for pounding ramparts."
+    },
+    "ipsus_301": {
+      "cause": "An ageing one-eyed lord and his boy stood ready. Several rivals waited on a Phrygian plain.",
+      "what": "The rivals won. The one-eyed lord was slain in the clash. His boy was driven away.",
+      "consequence": "The ageing lord was gone. His boy lost, and the rivals shared the prize."
+    },
+    "corupedium_281": {
+      "cause": "A pair of old kings once served the same dead hero. They gathered fighters on a wide plain at sunset.",
+      "what": "The Asian king won. The other king died on that plain.",
+      "consequence": "One crown survived the clash. The slain king’s lands would not stay his."
+    },
+    "heraclea_280": {
+      "cause": "A worried harbour begged a foreign prince for aid. He sailed over with fighters and huge beasts.",
+      "what": "They clashed beside a stream by a small settlement. The beasts scared the enemy mounts, and the enemy fled.",
+      "consequence": "The prince triumphed, yet plenty of his fighters fell. Coastal ports joined him, but the struggle dragged on."
+    },
+    "asculum_279": {
+      "cause": "The same foreign prince was already a winner. He marched into hill country seeking a final clash.",
+      "what": "Huge beasts waited in the rear of a foot-soldier row. He shoved the enemy from the ground, but his cost was awful.",
+      "consequence": "He groaned that another such success would wreck him. He departed for a far island. Fresh levies continued forming."
+    },
+    "beneventum_275": {
+      "cause": "The prince returned from the island to aid suffering friends. The enemy had fresh troops under chiefs picked for a single year.",
+      "what": "He split his host. A part crept toward a leader after dark. Thickets and paths delayed them until sunrise.",
+      "consequence": "Terrified animals bolted through his ranks. He quit the peninsula and voyaged to his homeland."
+    },
+    "sellasia_222": {
+      "cause": "A bold Spartan lord kept thrashing a union of towns. Its leader begged a highland king for aid.",
+      "what": "The hosts clashed beside a pair of ridges. The highland king seized both crests. The Spartan host was wrecked.",
+      "consequence": "A stranger’s soldiers entered his capital. Nothing like that had happened before. The beaten lord fled by ship to a distant city."
+    },
+    "saguntum_219": {
+      "cause": "The African captain in the west surrounded a shore settlement. Its loss would anger the great city across the water.",
+      "what": "The ring of soldiers lasted many moons. In that year the settlement was taken.",
+      "consequence": "The great city demanded the captain be handed over. The demand was refused, and a long struggle began."
+    },
+    "ticinus_218": {
+      "cause": "A Punic host was already marching in the north of the peninsula. The great city dispatched men to stop it.",
+      "what": "Riders clashed along a watercourse. The Punic riders beat the enemy horsemen.",
+      "consequence": "The Punic chief stayed on the peninsula with triumphant riders. The ground struggle went onwards."
+    },
+    "trebia_218": {
+      "cause": "In midwinter an African chief faced a host from a northern camp.",
+      "what": "On the sunset side of the stream his fighters crushed that host.",
+      "consequence": "The African chief triumphed there. The host that stood against him was broken."
+    },
+    "trasimene_217": {
+      "cause": "An African chief led his host toward a lakeside in the peninsula. A giant struggle was underway.",
+      "what": "On the twenty-first he trapped an enemy host. He wiped it out along the upper bank.",
+      "consequence": "The African chief triumphed by the water. The enemy leader and his host did not live through the trap."
     }
   },
   "eventRewrites": {
@@ -579,6 +879,578 @@
         {
           "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/the-battle-of-austerlitz/",
           "publisher": "Fondation Napoléon"
+        }
+      ]
+    },
+    "korean_armistice_1953": {
+      "levels": {
+        "primary": {
+          "cause": "Years of battle had failed to make one country, so each command sent a senior officer to agree a military stop rather than fight on.",
+          "what": "William Harrison and Nam Il wrote their names on the truce papers that July morning, in the huts put up for the ceremony, and they barely looked at one another.",
+          "consequence": "Those signatures closed the conflict. Each Korean state stayed on its own ground, and no reunion of the peninsula followed the meeting."
+        },
+        "secondary": {
+          "cause": "United Nations soldiers and the northern coalition had fought to a stalemate that neither army could convert into rule of the whole country. A commanders’ instrument was the remaining way to silence the front. It would not choose a single government, and it would not pretend the political quarrel was over.",
+          "what": "Eighteen multilingual copies were completed in the signing hut. The United Nations delegate and the communist delegate scarcely acknowledged each other. No speech carried the work. The documents themselves, prepared as a military instrument between the opposing commands, were the whole of the morning’s public act.",
+          "consequence": "Active warfare on the peninsula stopped because of that instrument. Northern and southern authorities kept nearly the ground each had held when the invasion war opened. What the morning produced was a pause in killing, not a merged republic and not a map drawn as one nation."
+        },
+        "university": {
+          "cause": "Diplomatic history treats this ceasefire as the product of exhaustion inside a Cold War limit. Washington and Moscow would not enlarge the conflict merely to break a positional deadlock, and neither coalition could impose one Korean government at an acceptable risk. Walter G. Hermes, in Truce Tent and Fighting Front, and Mark W. Clark, in From the Danube to the Yalu, describe the last hours as combat still underway while envoys finished paper. The cause of the signature was therefore strategic, not triumphal. A frozen line was the settlement both high commands would accept, because reunion by force had already failed.",
+          "what": "At twelve minutes past ten on 27 July 1953, Harrison and Nam Il finished inside a structure raised for that single ceremony at Panmunjom, and they exchanged no words. The instrument bound the United Nations commander-in-chief to the commanders of the Korean People’s Army and the Chinese People’s Volunteers. Clark added his countersignature later the same afternoon at Munsan-ni, with senior advisers and a Republic of Korea officer present. Burial data for the dead of each side were to be exchanged, a clause that marks the settlement as an accounting of losses as well as a halt.",
+          "consequence": "Ink did not bring instant quiet. For twelve hours guns and mortars still worked the front, United Nations aircraft struck northern targets, and United States ships shelled the coast. Only at ten that night did the ceasefire take effect. The invasion war was over, yet two republics remained divided on nearly the territory each had occupied at the start. The South Korean state was restored in the narrow sense that the attack upon it had stopped. No peace treaty united the peninsula, and the demarcation line outlived the morning’s ceremony."
+        }
+      },
+      "story": {
+        "cause": "Korea was still at war. Two generals came to end it.",
+        "what": "On 27 July 1953 they signed an armistice at Panmunjom.",
+        "consequence": "The war ended that day. The paper halt had begun."
+      },
+      "note": "The National Archives dates the signing to 10 a.m. on 27 July 1953 at Panmunjom, says the war officially ended that day, and records that the two Korean states remained separate. The Foreign Relations volume dates the ceremony to 10:12 a.m., records that Harrison and Nam Il exchanged no words, and places Clark’s countersignature at Munsan-ni, with the ceasefire at 10 p.m. after twelve further hours of fire. Hermes and Clark are the books cited there for that last day.",
+      "sources": [
+        {
+          "url": "https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state",
+          "publisher": "National Archives"
+        },
+        {
+          "url": "https://history.state.gov/historicaldocuments/frus1952-54v15p2/d723",
+          "publisher": "Office of the Historian"
+        }
+      ]
+    },
+    "dien_bien_phu_1954": {
+      "levels": {
+        "primary": {
+          "cause": "French troops had planted a base in a valley beside the Laotian frontier, and Vietnamese fighters cut every road that could feed the position.",
+          "what": "On 7 May 1954 Ho Chi Minh’s Viet Minh overran the garrison after holding it under siege, and the defenders could not be saved by aircraft.",
+          "consequence": "With the mountain camp lost, France abandoned the struggle and pulled its forces out of Indochina."
+        },
+        "secondary": {
+          "cause": "From 1949 a nationalist guerrilla campaign, strengthened by aid from newly communist China, wore down a European expedition that also received weapons and money from the United States. Weary of jungle combat, that expedition in November 1953 seized a small mountain outpost on the Vietnamese border near Laos and trusted aeroplanes to keep it alive.",
+          "what": "The occupiers soon found every track blocked. Supply from the air was a hope, not a road. In the northwest the encircled stronghold then fell to the communist nationalist army. The date of the collapse was 7 May 1954, and the place was the outpost the French had chosen because they were tired of fighting under the trees.",
+          "consequence": "Paris left the region after the outpost surrendered. A colonial effort to hold Vietnam, Laos, and Cambodia closed on that valley floor. The victory belonged to the movement that had accepted a long encirclement rather than a single open battle in the lowlands."
+        },
+        "university": {
+          "cause": "The valley battle sits inside two linked crises: a late colonial war, and an American decision to treat Southeast Asia as one strategic board. President Eisenhower argued that if Vietnam passed to communism, neighbouring countries would follow like falling dominoes. Support for the failing French regime was also the price of French help with the North Atlantic Treaty and with the rebuilding of West Germany. By the Korean armistice of 1953, aid from Washington had already tied the United States to a defence it did not know how to leave. Chinese help for the guerrilla movement and American help for the expedition made the bowl a proxy battlefield before the last assault.",
+          "what": "The camp was heavily fortified and sat deep in a bowl, astride communications that ran towards the Laotian border. Besiegers closed the tracks while the garrison still believed aircraft could keep it fed. Chronologies of the ordeal differ: fifty-seven days of encirclement, or four months. Command is ascribed both to Ho Chi Minh himself and to the Viet Minh as a collective force. On 7 May 1954 the fortified position fell. Neither the span nor the naming of the commander changes the military result. The colonial garrison was finished.",
+          "consequence": "France then withdrew from Vietnam, Cambodia, and Laos. The United States did not copy that exit. Fear of regional instability, expressed in Eisenhower’s domino image, drew Washington further in against communist nationalists. American policy would not leave Vietnam for another twenty years. Logistics had decided the fight: a fort without an open road, supplied in theory by air, could not outlast an army that owned the surrounding hills. Diplomacy decided the sequel. Colonial administration ended, and a different outside power picked up the commitment."
+        }
+      },
+      "story": {
+        "cause": "France held a fort near Laos. Fighters had it surrounded.",
+        "what": "On 7 May 1954 the fort at Dien Bien Phu fell.",
+        "consequence": "French soldiers lost the battle. Their rule in that land was ending."
+      },
+      "note": "History.com times the siege at 57 days, dates the French occupation of the outpost to November 1953, and stresses Chinese aid, American military aid, and the hope of supply by air. The Office of the Historian times a four-month siege led by Ho Chi Minh, states that France then left the region, and links Eisenhower’s domino image to a further twenty years of American involvement. The fall of the garrison on 7 May 1954 is the point they share.",
+      "sources": [
+        {
+          "url": "https://www.history.com/this-day-in-history/may-7/french-defeated-at-dien-bien-phu",
+          "publisher": "History.com"
+        },
+        {
+          "url": "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
+          "publisher": "Office of the Historian"
+        }
+      ]
+    },
+    "suez_1956": {
+      "levels": {
+        "primary": {
+          "cause": "A foreign company had run the waterway since it was built, and oil for Europe moved along it cheaply, while Egyptian leaders wanted the route under their own flag.",
+          "what": "President Gamal Abdel Nasser took the canal company into Egyptian hands on 26 July 1956 and ended British and French control of the ditch.",
+          "consequence": "Israeli units then crossed the Sinai, British and French forces occupied the canal zone, and pressure from the United States and the United Nations made those armies stop."
+        },
+        "secondary": {
+          "cause": "Cairo, London, and Paris had been growing angrier for months. The Egyptian president resented what he regarded as a European attempt to keep colonial authority alive. British and French ministers already suspected that challenge, and they heard the seizure of their joint enterprise as an assault on interests they still meant to defend.",
+          "what": "On 26 July 1956 he announced that Egypt would own and operate the company which had held the waterway since 1869. A shipping route that carried inexpensive Middle Eastern oil towards Europe left the hands of the two capitals. The decree was a claim of sovereignty over the ditch, not a change of flag on a single ship, and he said the former owners would be paid in full.",
+          "consequence": "Israeli formations entered the Sinai in late October and pushed towards the waterway. British and French units landed a few days later and occupied the canal belt, claiming they stood between the belligerents. Soviet, American, and United Nations pressure then compelled London and Paris to accept a ceasefire. The occupiers did not remain to govern Egypt."
+        },
+        "university": {
+          "cause": "The decree belongs to decolonisation as much as to the history of oil. Nationalisation of a company opened in 1869 was, on one reading, a fiscal stroke: tolls were to finance a massive dam on the Nile. On another reading it was a political rejection of residual European power, and the offer of full economic compensation did not cool cabinets that heard an insult to their influence. The two motives sit together without difficulty. What opened the crisis was the decree itself. Invasion came later, after London and Paris decided that talks would not restore the old regime of the canal.",
+          "what": "Israeli forces attacked across the Sinai on 29 October 1956 and advanced to within ten miles of the waterway. Under the pretext of protecting the canal from both belligerents, Britain and France landed their own troops a few days afterwards. The pretext covered a prepared intervention. Eisenhower’s administration, unwilling to be tied to a colonial expedition in the same week it denounced Soviet intervention in Hungary, and worried that Moscow might assist Cairo if Washington blessed the attack, pressed the allies towards a United Nations ceasefire.",
+          "consequence": "That ceasefire was accepted on 6 November. The military venture stopped short of restoring the company to its old owners. British and French troops withdrew in December, and Israeli forces departed in March 1957. Nationalisation survived the expedition. The canal remained an Egyptian waterway, and a late imperial use of force had failed in public, under American, Soviet, and United Nations constraint. The crisis reordered prestige more than it reordered the ditch itself."
+        }
+      },
+      "story": {
+        "cause": "Britain and France still ran the canal. Egypt wanted it back.",
+        "what": "On 26 July 1956 Nasser nationalised the Suez Canal.",
+        "consequence": "Israel attacked. Then British and French soldiers landed. Pressure sent them home."
+      },
+      "note": "History.com stresses tolls for a Nile dam, an Israeli invasion in late October, landings in early November, British and French withdrawal in December, and an Israeli departure in March 1957. The Office of the Historian records the offer of compensation, the Israeli advance of 29 October to within ten miles of the canal, the protecting-the-canal pretext, and American pressure for a United Nations ceasefire on 6 November, shaped by the Hungarian crisis of the same week. The nationalisation on 26 July 1956 is common to both.",
+      "sources": [
+        {
+          "url": "https://www.history.com/this-day-in-history/july-26/egypt-nationalizes-the-suez-canal",
+          "publisher": "History.com"
+        },
+        {
+          "url": "https://history.state.gov/milestones/1953-1960/suez",
+          "publisher": "Office of the Historian"
+        }
+      ]
+    },
+    "budapest_1956": {
+      "levels": {
+        "primary": {
+          "cause": "A countrywide revolt had broken out against the people’s republic and against policy imposed from Moscow, and the capital had become the heart of that defiance.",
+          "what": "On 4 November 1956 Soviet armour entered Budapest, and Prime Minister Imre Nagy told the nation that Hungarian units were fighting while his ministry was still in place.",
+          "consequence": "Street combat could not match the invasion. The revolt failed, and a government acceptable to Moscow took the place of the rebellious cabinet."
+        },
+        "secondary": {
+          "cause": "The November blow was meant to end an uprising that had already seized streets, symbols, and parts of the army. Nagy’s ministry had come to stand for that break with subordination to the Soviet Union. Moscow treated the break as something to be closed by force, not bargained away in the capital.",
+          "what": "At 5:20 a.m. Nagy used a grim broadcast of about thirty-five seconds: Hungarian troops were fighting, and the government remained. Within hours he sought asylum at the Yugoslav embassy. János Kádár, flown in secret from Moscow to Szolnok, sixty miles southeast of the capital, prepared to replace him with Soviet backing. Vicious fighting in the streets followed the armoured entry.",
+          "consequence": "The great weight of the intervening army secured victory. Roughly thirty thousand Hungarian refugees were later allowed into the United States. Washington offered public sympathy and did not intervene with troops as the columns finished the uprising. Kádár’s cabinet, installed from outside, became the government that remained."
+        },
+        "university": {
+          "cause": "The revolution of 1956 was an attempt, across Hungary, to throw off the People’s Republic and the subordination of its policy to the Soviet Union. It opened on 23 October. Demonstrators, defecting soldiers, and revived parties faced the state security police, loyal army units, and Soviet formations already in the country. The main phase ran to 3 November. Nikita Khrushchev’s leadership, with Yuri Andropov, Ivan Konev, and Georgy Zhukov among the figures tied to the intervention, treated the revolt as a challenge that could not be conceded inside the bloc. Suppression, not a negotiated exit, was the chosen answer.",
+          "what": "The suppression phase is dated from 4 November to 11 November 1956 and ended in Soviet victory. Order-of-battle figures list 31,550 soldiers and 1,130 tanks on the intervening side. Hungarian losses are estimated at 2,000 to 3,000 dead, about 13,000 wounded, and some 200,000 driven into exile. A separate tally gives Soviet dead as 722 and wounded as 1,540. Pál Maléter stood with Nagy on the revolutionary side, beside armed civilians and soldiers who had changed allegiance. Ruins in the capital after the bombing became the image of the defeat.",
+          "consequence": "The ledger is argued at its edges and stable in its shape: Hungarian dead in the low thousands, a much larger exile, and a smaller Soviet toll. Nagy was executed two years later, a political sequel distinct from the street fighting of November. The rebellious ministry did not survive. A replacement cabinet loyal to Moscow governed in its stead, so the week changed personnel without taking Hungary out of the bloc. Armoured counter-attack, not reform, decided the result."
+        }
+      },
+      "story": {
+        "cause": "Hungarians rose against Soviet rule. They filled the streets of Budapest.",
+        "what": "On 4 November 1956 Soviet tanks entered Budapest.",
+        "consequence": "The uprising was crushed in the streets. The revolt had failed."
+      },
+      "note": "History.com records Nagy’s 5:20 a.m. broadcast, his asylum at the Yugoslav embassy, his execution two years later, Kádár’s secret flight to Szolnok, and about 30,000 refugees admitted to the United States. The Wikipedia compilation dates the revolution from 23 October to 11 November 1956, gives Soviet strength as 31,550 troops and 1,130 tanks, and lists deaths in the ranges above. Both place a Soviet victory over the uprising, with 4 November as the start of the final suppression.",
+      "sources": [
+        {
+          "url": "https://www.history.com/this-day-in-history/november-4/soviets-put-brutal-end-to-hungarian-revolution",
+          "publisher": "History.com"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956",
+          "publisher": "Wikipedia"
+        }
+      ]
+    },
+    "port_said_1956": {
+      "levels": {
+        "primary": {
+          "cause": "Egypt had taken the waterway, diplomatic efforts had failed, and Israeli brigades had already routed Egyptian forces while moving towards the canal.",
+          "what": "On 5 and 6 November 1956 British and French soldiers came ashore at Port Said and at Port Fuad and started to occupy the canal zone.",
+          "consequence": "Anger at home and American resolutions in the United Nations stopped the operation, so the landing forces did not remain in possession of the waterway."
+        },
+        "secondary": {
+          "cause": "London and Paris had already decided, in secret, to regain the ditch and to unseat Nasser if they could. Israel, hostile after raids and after the closure of the Straits of Tiran, was ready to move first. The political design needed an Israeli blow so that a European intervention could be announced as a separation of the fighters.",
+          "what": "From 22 to 24 October 1956 the three governments settled that design at Sèvres. Israel would strike Egypt on 29 October. A joint appeal would then demand withdrawal ten miles from the waterway. If Cairo refused, French and British forces would open their own attack on 31 October. The refusal was assumed in advance, because Israel already knew the script.",
+          "consequence": "The protocol aimed at overthrow and at reversing nationalisation, not at a neutral rescue of shipping. Richard Nixon later caught the diplomatic cost: Washington could not denounce Soviet intervention in Hungary and bless this expedition in the same breath. Eisenhower, fearing that Arab anger would deliver the region to Moscow, had the Treasury prepare to sell sterling bonds. The plot’s success was political only until the beaches were actually taken."
+        },
+        "university": {
+          "cause": "Once talks could not restore the company, military action was prepared to retake the canal and, if possible, to bring the Egyptian president down. Ten Israeli brigades supplied the opening move. On 29 October 1956 they invaded and advanced towards the canal, routing the forces in front of them. Britain and France then demanded that both armies leave the canal and said they would enforce a United Nations ceasefire. The demand was the public face of a landing that the timetable had already fixed. Strategy, not a sudden emergency on the water, brought European troops to the Mediterranean end of the ditch.",
+          "what": "On 5 and 6 November the expedition landed at Port Said and at Port Fuad and began occupying the canal zone. British soldiers were soon supervising civilians at Port Said while food was distributed, a scene recorded on 12 November, which shows an occupation trying to look like administration within a week of the first boats. The beaches were a gateway, not the whole canal. Holding the ports was meant to open the zone mile by mile. Egyptian command faced a landing it had been told to evacuate the waterway to avoid.",
+          "consequence": "The occupation met growing opposition in Britain and France and United States-sponsored resolutions at the United Nations, framed in part to answer Soviet threats of intervention. Those pressures ended the Anglo-French action quickly. On 22 December the United Nations evacuated the British and French troops. Israeli forces withdrew in March 1957. The ports were not kept. A landing that had seized Port Said and Port Fuad became a short occupation, closed by diplomacy rather than by a battle for the length of the canal."
+        }
+      },
+      "story": {
+        "cause": "Israeli units had advanced on the canal. Britain and France prepared to intervene.",
+        "what": "Landings came on 5 and 6 November 1956. The beaches were Port Said and Port Fuad.",
+        "consequence": "Occupation of the canal zone began. Outside pressure forced a halt."
+      },
+      "note": "Britannica dates ten Israeli brigades to 29 October and the landings at Port Said and Port Fuad to 5 and 6 November, and it dates the United Nations evacuation of British and French troops to 22 December, with the Israeli withdrawal in March 1957. Wikipedia records the Protocol of Sèvres of 22 to 24 October, an Israeli attack on 29 October, a planned Anglo-French strike on 31 October, and Eisenhower’s financial pressure, with Nixon tying the expedition to Hungary. The November landings at the two ports are the operational core.",
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/2026/https://www.britannica.com/event/Suez-Crisis",
+          "publisher": "Encyclopaedia Britannica"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Suez_Crisis",
+          "publisher": "Wikipedia"
+        }
+      ]
+    },
+    "sharpeville_1960": {
+      "levels": {
+        "primary": {
+          "cause": "Harsh pass laws controlled where people could live and walk, and a crowd gathered at Sharpeville to show opposition to those documents.",
+          "what": "On 21 March 1960 police shot dead 69 unarmed protesters at that anti-pass demonstration.",
+          "consequence": "The gathering became a massacre. Sharpeville was afterwards remembered for those deaths, not for a quiet petition against the passes."
+        },
+        "secondary": {
+          "cause": "At the African National Congress conference in Durban on 16 December 1959, President General Albert Luthuli declared the coming year the Year of the Pass. The organisation intended a nationwide campaign against the pass laws on 31 March 1960, echoing a protest of 1919. The documents governed movement and work, and they were a central grievance of the liberation struggle.",
+          "what": "The demonstration at Sharpeville fell on 21 March, ten days before that announced national day. Crowds confronted the same pass system. Gunfire killed 69 people who had come unarmed. A massacre, not a negotiated suspension of the documents, was the immediate result in the township.",
+          "consequence": "Luthuli’s December announcement and the township dead belong to one season of resistance, and they were not the same meeting. The end-of-March campaign date did not absorb the earlier killing. After the shooting, the pass laws were no longer only an administrative subject. They were tied to a death toll that the country could not treat as routine policing."
+        },
+        "university": {
+          "cause": "Pass legislation stood at the centre of apartheid’s control of labour and movement. Matthew Chaskalson’s 1986 seminar paper, The Road to Sharpeville, is one study that treats those documents as daily machinery of racial rule. The African National Congress, meeting at Durban in December 1959, chose 1960 as the year of a public challenge, with 31 March recalling the anti-pass effort of 1919. The political cause of protest that spring was the pass itself: a paper that decided who might walk, work, and remain in a town. Administrative language had not hidden the coercion inside the booklet.",
+          "what": "On 21 March 1960 the challenge became a killing at Sharpeville. Sixty-nine unarmed protesters were shot dead during an anti-pass demonstration. Contemporary notice was quick. Time magazine carried a report dated 4 April 1960. Later lists name victims of police action that day at Sharpeville and at Langa, and a funeral is recorded on 13 April 1960. The gap between the announced campaign date and this earlier demonstration is part of the chronology. The death toll on the 21st does not depend on closing that gap. Unarmed people were killed at a protest against the passes.",
+          "consequence": "Sharpeville fixed the pass system in the moral record of apartheid. A practice defended as administration was now bound to a death toll of 69 and to a township others could locate. The Durban decision for 31 March neither prevented the earlier shooting nor folded it into a single party action. Studies can hold the December conference, the Langa list, and the April funeral in one season while keeping them distinct events. The state’s exposure was political. For the dead, the consequence was final, and the pass laws could no longer be discussed as paperwork alone."
+        }
+      },
+      "story": {
+        "cause": "Pass laws restricted daily movement. People gathered to resist them.",
+        "what": "The date was 21 March 1960. At Sharpeville, 69 unarmed protesters were shot dead.",
+        "consequence": "The demonstration ended in death. None of the dead were armed."
+      },
+      "note": "South African History Online records Luthuli’s announcement at Durban on 16 December 1959 that 1960 would be the Year of the Pass, and an ANC campaign planned for 31 March, and it points to Time of 4 April 1960, Chaskalson’s The Road to Sharpeville, a victims list covering Sharpeville and Langa, and a funeral on 13 April. The Nelson Mandela Foundation records that 69 unarmed protesters were shot dead at an anti-pass demonstration at Sharpeville on 21 March 1960.",
+      "sources": [
+        {
+          "url": "https://sahistory.org.za/article/sharpeville-massacre-21-march-1960",
+          "publisher": "South African History Online"
+        },
+        {
+          "url": "https://www.nelsonmandela.org/on-this-day/entry/69-unarmed-protesters-shot-dead-in-anti-pass-demonstration-at-sharpeville",
+          "publisher": "Nelson Mandela Foundation"
+        }
+      ]
+    },
+    "bay_of_pigs_1961": {
+      "levels": {
+        "primary": {
+          "cause": "A secret landing, prepared by the CIA and approved by President Kennedy, was meant to overthrow Fidel Castro, whose government had broken Cuba’s old ties with the United States.",
+          "what": "On 17 April 1961 the exile force came ashore at the Bay of Pigs and ran into a rapid Cuban counter-attack directed by Castro himself.",
+          "consequence": "The invaders lost. Castro’s hold on Cuba grew firmer, and his government moved openly towards socialism and towards Moscow."
+        },
+        "secondary": {
+          "cause": "Planners hoped a lightly armed exile contingent would be the spark for an ordinary rising against the new regime. Many military advisers thought an amphibious assault of that kind had little chance, yet the operation went ahead. The political bet was that Cubans on the island would join the beachhead and finish the regime from within.",
+          "what": "About 1,200 exiles, carrying American weapons and using American landing craft, waded onto the beach in April 1961. The tiny Cuban air force sank most of the supply ships. Air cover from the United States, which the landing needed, was withheld. The popular rising did not come. Castro’s military answered faster than the plan allowed, and the beachhead collapsed.",
+          "consequence": "Over 100 of the attackers were killed, and more than 1,100 were captured. The premier called the raiders agents of Yankee imperialism and used the episode to tighten his control. He also asked for further Soviet military aid. A landing designed as a rallying point became a gift of legitimacy to the government it had tried to remove."
+        },
+        "university": {
+          "cause": "A left-wing revolution had in 1959 driven out Fulgencio Batista and installed Fidel Castro as premier. The new regime expropriated United States economic assets and built links with the Soviet Union, which Washington read as the loss of a client and as a threat across Latin America. Kennedy learned of a CIA scheme for a clandestine invasion, consulted advisers, and let it proceed. The force, Brigade 2506, was launched from Guatemala. Skyhawks from the carrier Essex flew sorties over the combat area, a naval detail that shows how closely American ships sat to a landing still presented as an exile affair.",
+          "what": "Components of Brigade 2506 landed at the Bay of Pigs on 17 April 1961. Cuban armed forces under Castro’s direct command defeated them within two days. The failure was not a long campaign. It was a collapsed assault, over almost from the first contact, once the hoped-for rising failed to appear and the exile brigade met regular troops. The premier did not delegate the battle. His personal command became part of the political story of the victory, and the brigade’s name entered the record of the defeat.",
+          "consequence": "The administration in Havana was stronger after the beaches were lost than it had been before the boats left Guatemala. It proceeded to proclaim, in public, an intention to adopt socialism and to pursue closer ties with the Soviet Union. What had been a drift away from Washington became an open alignment. The invasion also fixed, for later crisis, the belief in both capitals that Cuba was now a Soviet partner in the Caribbean. The exile project did not reverse 1959. It confirmed it."
+        }
+      },
+      "story": {
+        "cause": "Kennedy allowed an exile attack. The aim was to topple Castro.",
+        "what": "On 17 April 1961 the exiles landed. The place was the Bay of Pigs.",
+        "consequence": "Castro’s men defeated the attackers. His government survived."
+      },
+      "note": "History.com gives about 1,200 exiles, the loss of supply ships to the Cuban air force, withheld American air support, the absence of an uprising, more than 100 killed, and more than 1,100 captured. The Office of the Historian names Brigade 2506, the launch from Guatemala, defeat within two days under Castro’s direct command, and the later public turn to socialism and to the Soviet Union. Both record Kennedy’s approval and the landing on 17 April 1961.",
+      "sources": [
+        {
+          "url": "https://www.history.com/this-day-in-history/april-17/the-bay-of-pigs-invasion-begins",
+          "publisher": "History.com"
+        },
+        {
+          "url": "https://history.state.gov/milestones/1961-1968/bay-of-pigs",
+          "publisher": "Office of the Historian"
+        }
+      ]
+    },
+    "berlin_wall_1961": {
+      "levels": {
+        "primary": {
+          "cause": "Refugees were using open Berlin to leave the east for a better life in the west, and Walter Ulbricht meant to shut that route before the outflow emptied his state.",
+          "what": "On 13 August 1961 East German soldiers and police threw barbed wire around West Berlin and split the city into two sides that people could not cross.",
+          "consequence": "Movement between the halves stopped at the wire. The barrier was the start of the Berlin Wall, the line that kept the eastern sector sealed from the western sectors."
+        },
+        "secondary": {
+          "cause": "After 1945, Germany and Berlin were each split among American, French, British, and Soviet occupation zones. West Berlin stayed under western authority while sitting deep inside the eastern state. In 1948 a land blockade forced a year of air supply. By the late 1950s the city was too populous and too prosperous for another airlift, and a new crisis could not be fed from the sky.",
+          "what": "Unwilling to risk nuclear escalation over the city, Nikita Khrushchev let the eastern leadership act on the ground. Tens of thousands of soldiers and police encircled the western sectors overnight. Armed guards closed the crossings. Hope Harrison, a historian of the division, has described the earlier Berlin as one city. That description ended when the wire made two cities of it.",
+          "consequence": "Anyone who tried to cross the new barrier was shot. The refugee stream that had angered the eastern leadership was cut. Western governments kept their sectors, but they lost the open door through which the east had been leaking people. The wire was an immediate political success for the government that had demanded it, and a permanent scar across streets that families had used the day before."
+        },
+        "university": {
+          "cause": "The barrier was a demographic and ideological fix. Migration out of the communist sector, through an open western island, threatened the workforce and the credibility of the eastern state. Ulbricht wanted the door shut. Khrushchev, having faced the possibility that a grab for the whole city might become a nuclear crisis, accepted a local seal instead of a march on the western garrisons. The 1948 airlift had shown that starving the island could fail. Sealing it from the surrounding territory was a different instrument: it did not try to evict the western powers, and it did stop the daily loss of people.",
+          "what": "On the morning of 13 August 1961, residents found that a barbed-wire fence had gone up overnight on Ulbricht’s orders, separating the two halves and preventing movement. The operation used the National People’s Army and the police in construction gangs as well as in guard lines. The fence was soon expanded with cement walls and watchtowers. Anyone attempting to cross was shot on sight. The order and the closure both belong to 13 August 1961, when the two halves of the city ceased to be one open place.",
+          "consequence": "The wall stopped further western influence on the east and stopped the flow of migrants out of the communist sector. It became the most familiar image of the Cold War in Europe, more than the blockade that had preceded it, because it was visible, permanent, and lethal. Diplomacy did not take it down in 1961. Western forces stayed in their sectors, and the eastern state kept its people by concrete and by guards. The strategic bargain was stability bought by immobility: no shot between the superpowers, and no lawful path from one Berlin to the other."
+        }
+      },
+      "story": {
+        "cause": "People were fleeing East Germany through Berlin. The rulers wanted it stopped.",
+        "what": "On 13 August 1961 wire cut the city. Soldiers stood guard on the line.",
+        "consequence": "East and West were separated. The wire became a wall."
+      },
+      "note": "History.com dates an overnight closure on 13 August 1961 by tens of thousands of East German soldiers and police, says crossers were shot on sight, and cites Hope Harrison’s remark that Berlin had been one city. The Office of the Historian dates the discovery to the morning of 13 August, attributes the order to Ulbricht, links Khrushchev’s choice to the wish to avoid nuclear escalation, and states that the wire became cement walls and guard towers in order to stop migrants and western influence. Both place the barbed wire on 13 August 1961.",
+      "sources": [
+        {
+          "url": "https://www.history.com/articles/berlin-wall-construction",
+          "publisher": "History.com"
+        },
+        {
+          "url": "https://history.state.gov/milestones/1953-1960/berlin-crises",
+          "publisher": "Office of the Historian"
+        }
+      ]
+    },
+    "clermont_1095": {
+      "levels": {
+        "primary": {
+          "cause": "Seljuk Turks had taken much of Asia Minor, and Emperor Alexios I Komnenos asked Pope Urban II for western soldiers.",
+          "what": "In November 1095 Urban gathered clergy and laymen at Clermont and urged them to rescue the Holy Land.",
+          "consequence": "The sermon launched the First Crusade, and armed bands soon left France bound for Jerusalem."
+        },
+        "secondary": {
+          "cause": "Manzikert had already shaken Byzantine hold on Anatolia. Alexios sent envoys while Urban toured France, and the pope folded help for eastern Christians into a reform of noble violence. His synod renewed the Peace of God so local feuds would not swallow the march.",
+          "what": "Bishops from southern France, with a thinner attendance from the north, met in Auvergne. Urban, a Frenchman, spoke in the open air to knights as well as clergy, and offered spiritual reward for service in the east. The crowd answered with the cry that became the expedition’s slogan.",
+          "consequence": "A reform meeting turned into the recruiting ground of the First Crusade. No single king commanded the companies that moved off in 1096. Their road ran toward Constantinople and, three years later, Jerusalem."
+        },
+        "university": {
+          "cause": "Fulcher of Chartres, Robert the Monk, Guibert de Nogent and Balderic of Dol each left a report of Urban’s address. The Fordham Medieval Sourcebook prints those reports beside his December 1095 letter to Flanders. Dana Carleton Munro’s 1906 comparison showed how far the wording drifts. The political frame is steadier than the sentences. Alexios I Komnenos had requested troops, and Urban turned that embassy into a public summons on French soil.",
+          "what": "Clermont was a reform synod as well as a recruiting rally. Canons renewed the Peace of God and granted a plenary indulgence to volunteers for the east. Urban addressed a large outdoor crowd of bishops, abbots and knights. Hearers remembered the cry God wills it, though the surviving reports do not match word for word. The council’s later fame as a crusading moment overshadowed its ordinary church business.",
+          "consequence": "Companies left in 1096, some around Peter the Hermit and some under great lords, without a royal captain. The road passed Constantinople, then Antioch, and reached Jerusalem in July 1099. Later papal wars copied the indulgence tested here. Pilgrimage, reform and sanctioned violence had been joined in one public act, and that joining shaped Latin expeditions for two centuries."
+        }
+      },
+      "story": {
+        "cause": "The emperor asked the pope for soldiers against the Turks.",
+        "what": "In November 1095 Urban II called knights at Clermont to go east.",
+        "consequence": "Many answered, and the First Crusade set out for Jerusalem."
+      },
+      "note": "Encyclopaedia Britannica dates the council Urban called to 18 November 1095, records an outdoor speech to French knights, and quotes the cry God wills it. World History Encyclopedia places the gathering in November 1095 at Clermont in central France and describes a session of 18–28 November. The council article dates the sitting 17–27 November 1095 and Urban’s crusading speech to 27 November, the final day. That speech date is the day given here.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Council_of_Clermont",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://web.archive.org/web/2020/https://www.worldhistory.org/Council_of_Clermont/",
+          "publisher": "World History Encyclopedia"
+        },
+        {
+          "url": "https://web.archive.org/web/2020/https://www.britannica.com/event/Council-of-Clermont",
+          "publisher": "Encyclopaedia Britannica"
+        }
+      ]
+    },
+    "jerusalem_1099": {
+      "levels": {
+        "primary": {
+          "cause": "The First Crusade had come south to Jerusalem, which Fatimid troops had taken from their rivals the year before.",
+          "what": "On 15 July 1099 Godfrey of Bouillon’s men forced a stretch of wall, and other knights followed them into the streets.",
+          "consequence": "The city fell and the march reached its goal. Godfrey governed, but he refused a royal title."
+        },
+        "secondary": {
+          "cause": "Shiʿi Cairo, not the Sunni Seljuks, held the holy city when the princes arrived. Raymond of Toulouse had led the column south from Antioch after the rank and file refused to wait. Godfrey of Lower Lorraine joined that last approach.",
+          "what": "Siege towers went up to the ramparts on 13 and 14 July. On the next morning Godfrey’s sector gave way. Tancred and Raymond entered once the nearest entrance opened, and the Fatimid governor yielded the Tower of David to Raymond, then left under escort.",
+          "consequence": "Raymond declined the crown. Godfrey accepted power as Advocatus Sancti Sepulchri, defender of the Holy Sepulchre, and would not be styled king. A Fatimid counter-stroke at Ascalon failed the following month, and the new Latin hold on Jerusalem was secure for the moment."
+        },
+        "university": {
+          "cause": "The last stage of the 1096–1099 expedition was a war against the Fatimid caliphate, which had occupied Jerusalem in August 1098, rather than a continuation of the Seljuk campaign fought in Anatolia and at Antioch. Oaths sworn to Alexios at Constantinople frayed once Bohemond stayed behind. Leadership on the Judean approach was a coalition, with Raymond of Saint-Gilles the first to move and Godfrey closing up.",
+          "what": "Contemporary praise and later painting both fix 15 July 1099 as the morning of the storm. Ladders and a rolling tower, not a long blockade, decided it. Protection promised inside al-Aqsa was not kept, and the killing of inhabitants became part of crusade memory. Counts of the dead diverge so widely that the figure is a problem in the sources, not a settled return.",
+          "consequence": "Refusal of the royal name was a political theology as well as modesty. Godfrey would rule where Christ had worn a crown of thorns, under a title tied to the Sepulchre, while the patriarch still claimed a share of authority. The Latin kingdom’s later kings abandoned that restraint. In July 1099 the expedition’s stated aim, possession of Jerusalem, had been met."
+        }
+      },
+      "story": {
+        "cause": "The crusaders reached Jerusalem while Fatimid soldiers held it.",
+        "what": "On 15 July 1099 they climbed the walls and took the city.",
+        "consequence": "Godfrey ruled there and would not be called king."
+      },
+      "note": "Encyclopaedia Britannica dates the storm to 15 July 1099, names Godfrey’s sector of the wall, Raymond’s receipt of the Tower of David, and Godfrey’s refusal of the royal title in favour of Advocatus Sancti Sepulchri. It describes hundreds killed after the assault. The siege article dates the operation 7 June–15 July 1099. Godfrey’s life dates the main attack to 14 and 15 July and the title Advocate of the Holy Sepulchre. The wide casualty range on the siege article is not used as a toll.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godfrey_of_Bouillon",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://web.archive.org/web/2026/https://www.britannica.com/topic/First-Crusade",
+          "publisher": "Encyclopaedia Britannica"
+        },
+        {
+          "url": "https://web.archive.org/web/2026/https://www.britannica.com/biography/Godfrey-of-Bouillon",
+          "publisher": "Encyclopaedia Britannica"
+        }
+      ]
+    },
+    "edessa_1144": {
+      "levels": {
+        "primary": {
+          "cause": "Edessa, the northern crusader county, lay open to the ruler of Mosul and Aleppo.",
+          "what": "On 24 December 1144 Imad al-Din Zengi’s soldiers entered the city, and the crusader capital fell.",
+          "consequence": "The county was lost. News of the fall brought calls in Europe for the Second Crusade."
+        },
+        "secondary": {
+          "cause": "Edessa stood on the edge of the Syrian steppe, rich as a market and weak as a garrison. Its count drew his field army away toward Aleppo. Zengi, atabeg of Mosul, used that absence and the death of King Fulk to march north.",
+          "what": "The siege closed in late November and lasted into Christmas week. On 24 December the wall was lost, troops poured through, and people who could not reach the citadel were cut down in the crush. The Muslim ruler of Aleppo as well as Mosul now held the first crusader capital.",
+          "consequence": "Latin Outremer had lost its furthest city. Pope Eugenius III answered with a crusading appeal, and Conrad III and Louis VII took the cross. Retaking Edessa, not a fresh march on Jerusalem, was the stated aim of that second expedition."
+        },
+        "university": {
+          "cause": "Edessa’s fall is best read as the failure of a distant county that lived by alliance with neighbouring Turkish princes. Joscelin II’s march to support an Artuqid partner stripped the city of its army. Zengi, already expanding from Mosul into Aleppo, did not need a long war of conquest once the field force had left. Fulk’s death in 1143 had removed the Jerusalem king who might have answered faster.",
+          "what": "The assault of 24 December 1144 is dated alike by the county’s narrative and by surveys of the Second Crusade. Panic at the breach killed many before any orderly surrender of the citadel. Later memory called the capture a decisive Muslim victory because it was the first loss of a crusader capital, not because the garrison had been large.",
+          "consequence": "Eugenius III’s bull framed a general defence of the Latin East rather than a named war on Zengi alone. Conrad III and Louis VII led armies in person, the first such royal crusade. Their subsequent choice of Damascus, and the failure there, grew from this December loss. Edessa itself was not restored. Papal letters, not a royal council, carried the appeal through France and the German lands."
+        }
+      },
+      "story": {
+        "cause": "Edessa was a crusader city far to the north.",
+        "what": "On 24 December 1144 Zengi’s men broke in and took it.",
+        "consequence": "Crusader rule ended there, and a new crusade was preached."
+      },
+      "note": "The siege article dates the fall to 24 December 1144 and names Imad al-Din Zengi, atabeg of Mosul and Aleppo, and it places his arrival on 28 November. World History Encyclopedia uses Imad ad-Din Zangi and the same day, 24 December 1144. A civilian toll in the thousands, and a citadel surrender two days later, are not stated in both.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Edessa_(1144)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://web.archive.org/web/2020/https://www.worldhistory.org/Second_Crusade/",
+          "publisher": "World History Encyclopedia"
+        }
+      ]
+    },
+    "damascus_1148": {
+      "levels": {
+        "primary": {
+          "cause": "The Second Crusade, led by King Louis VII and King Conrad III, had come to the kingdom of Jerusalem after heavy losses on the road.",
+          "what": "On 24 July 1148 the crusaders opened a siege of Damascus. Fighting lasted only a few days.",
+          "consequence": "The army abandoned the siege. Damascus stayed in Muslim hands, and the expedition’s eastern campaign failed."
+        },
+        "secondary": {
+          "cause": "Edessa’s loss had been the sermon’s cause, yet the princes did not march back to that ruined county. Damascus, nearer Jerusalem and only lately an ally of the kingdom, was chosen instead. Louis VII and Conrad III, both short of the men lost in Anatolia, joined the host of the kingdom.",
+          "what": "The column reached the orchards outside Damascus on 24 July 1148 and at once invested the place. Water failed the besiegers. Within four days, and by 28 July at the latest, the attack was broken off. Losses were heavy and no lodgement was held.",
+          "consequence": "The Second Crusade’s eastern aim ended in retreat. Muslim Damascus was not added to the Latin states, and the reputation of royal crusading suffered. Conrad suspected bad faith among local Christians. The city remained a power between Jerusalem and Aleppo."
+        },
+        "university": {
+          "cause": "Choosing Damascus rather than Edessa has been called a strategic puzzle. The Burid city had fought beside Jerusalem against Zengi only a few years earlier, and Usama ibn Munqidh had helped arrange that older understanding. By 1148 the alignment had shifted, and a council of newly arrived princes preferred a prestigious target close to Jerusalem over a march back to a county already lost.",
+          "what": "Operations ran from 24 July and collapsed inside four days, the siege article closing the dates at 28 July. Thirst, not a storm of the walls, is the reason given for the withdrawal. Accusations of bribery, aimed by Conrad III at local Christians, show how quickly a short failure was politicised. No source used here fixes which side of the city was attacked first.",
+          "consequence": "The defeat confirmed that a royal expedition could not repair the 1144 loss. Damascus drifted toward Nur al-Din, and the Latin states stayed on the defensive. Military prestige gained in 1099 was measured, unkindly, against a siege measured in days. Later crusade planning treated Egypt, not inland Syria, as the softer approach. Royal leadership had been tested and found wanting."
+        }
+      },
+      "story": {
+        "cause": "Louis of France and Conrad of Germany had reached the east.",
+        "what": "On 24 July 1148 their army started a siege of Damascus.",
+        "consequence": "The attack failed within days, and the city was not taken."
+      },
+      "note": "The siege article dates the attack 24–28 July 1148 and names Louis VII of France and Conrad III. World History Encyclopedia dates the arrival 24 July 1148 and says the siege was abandoned after four days for lack of water, under the same two kings. A May council is placed in Jerusalem in the siege article and at Acre in the crusade survey, so the meeting-place is left open.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Damascus_(1148)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://web.archive.org/web/2020/https://www.worldhistory.org/Second_Crusade/",
+          "publisher": "World History Encyclopedia"
+        }
+      ]
+    },
+    "acre_1191": {
+      "levels": {
+        "primary": {
+          "cause": "After Saladin took Jerusalem in 1187, Richard I of England and Philip II of France joined the fight to recover the coast.",
+          "what": "On 12 July 1191 the crusaders captured Acre, ending a siege that had run since 1189.",
+          "consequence": "The port returned to crusader hands. The kings did not go on to retake Jerusalem itself."
+        },
+        "secondary": {
+          "cause": "Guy of Lusignan had opened the siege in August 1189, caught between Saladin’s field army and a garrison supplied by sea. Frederick Barbarossa died on the road. Philip II and Richard I arrived in 1191 with the men and ships the stalled camp lacked.",
+          "what": "The double blockade, Christian by land and Muslim relief outside, lasted until 12 July 1191. Acre then surrendered, and with the city went a large part of Saladin’s fleet. Richard and Philip shared the credit for a victory Guy had not been able to finish.",
+          "consequence": "Acre became the crusader base on the Palestinian shore. Philip soon left for France. Richard marched south, won at Arsuf, and still made no assault on Jerusalem. A later truce let pilgrims visit the city without restoring the kingdom’s old capital."
+        },
+        "university": {
+          "cause": "Acre’s siege was the military centre of the Third Crusade because Jerusalem could not be approached while Saladin held the best harbour. Guy’s camp from 1189 proved that a local king could pin a garrison and still not close the port. Only the arrival of Philip II and Richard I, after Barbarossa’s death in Cilicia, gave the besiegers the numbers and the naval cover to finish the work.",
+          "what": "The capture falls on 12 July 1191 in both the siege chronology and the wider crusade survey. The prize included ships as well as walls, which mattered because every earlier phase had been a contest of seaborne supply. A claim that Richard killed thousands of prisoners after a stalled ransom has no agreed toll, so the executions stay outside the settled facts of the surrender.",
+          "consequence": "Recovering Acre did not recover Jerusalem. The crusade’s strategic failure, a three-year truce and pilgrim access without the holy city, sits beside this tactical success. Acre remained the kingdom’s chief port until 1291. The 1191 surrender is the hinge between Saladin’s 1187 victories and an unfinished royal crusade that never stormed the holy city itself."
+        }
+      },
+      "story": {
+        "cause": "Saladin held Jerusalem, so western kings sailed to the coast.",
+        "what": "On 12 July 1191 their army captured the port of Acre.",
+        "consequence": "Acre was a crusader harbour again. Jerusalem stayed Muslim."
+      },
+      "note": "The siege article dates the operation 28 August 1189–12 July 1191 and names Richard I of England and Philip II of France. World History Encyclopedia dates the capture to 12 July 1191 and names the same kings, with Saladin as the Muslim commander. It also says Richard ordered 2,500 prisoners killed after a delayed ransom. That figure is not repeated as established.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Acre_(1189-1191)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://web.archive.org/web/2020/https://www.worldhistory.org/Third_Crusade/",
+          "publisher": "World History Encyclopedia"
+        }
+      ]
+    },
+    "constantinople_1204": {
+      "levels": {
+        "primary": {
+          "cause": "The Fourth Crusade had been hired to sail against Egypt, but Venetian leaders diverted it, first to Zara and then to Constantinople.",
+          "what": "On 12 April 1204 the crusaders stormed the Byzantine capital and sacked it.",
+          "consequence": "Constantinople was plundered and divided with Venice. The army never went on to Jerusalem."
+        },
+        "secondary": {
+          "cause": "Doge Enrico Dandolo contracted a fleet the crusaders could not pay for. Passage was bought by an attack on Zara, a Christian port on the Adriatic that had left Venetian control. Alexios Angelos then offered money and troops if the host would restore his father in Constantinople.",
+          "what": "Zara fell in November 1202, and the pope excommunicated the attackers. In April 1204 a second assault carried the sea walls by the Golden Horn. On 12 April crusaders and Venetians entered, and the city was stripped of relics, treasure and works of art.",
+          "consequence": "A Latin regime replaced the Byzantine court, and Venice took a commercial share of the empire. The diversion from Egypt and Jerusalem was complete. Byzantine successor states kept the name of the empire alive until Constantinople was recovered in 1261."
+        },
+        "university": {
+          "cause": "Innocent III had preached a crusade against the Ayyubid hold on Jerusalem, with Egypt as the first military object. The transport treaty with Venice, Geoffrey of Villehardouin’s own subject as a leader and memoirist, created a debt the army could not meet. Zara was the first Christian city sacrificed to that contract. Alexios IV’s promise of silver and reunion with Rome then made Constantinople look like a paying detour rather than a betrayal.",
+          "what": "The assault of 12 April 1204 succeeded when wind let Venetian ships close the Golden Horn wall. Varangian resistance broke once towers were taken. Historians still argue how far Dandolo’s rivalry with Pisa and Genoa, as against the crusaders’ bankruptcy, explains the turn. The plunder itself is not in dispute: churches and palaces were looted, and relics went west.",
+          "consequence": "The Latin occupation, the Frankokratia, partitioned Byzantine lands between Venetian merchants and feudal captains. Orthodox memory treated 1204 as a western sack of Christian Constantinople, sharper than the failure to reach Jerusalem. The restored Byzantine state of 1261 never fully replaced the wealth and trust lost in April. Trade through the straits stayed marked by that Venetian share."
+        }
+      },
+      "story": {
+        "cause": "Venetian ships took the crusade to Zara, then onward.",
+        "what": "On 12 April 1204 the army broke into Constantinople.",
+        "consequence": "The city was plundered. The Holy Land was not reached."
+      },
+      "note": "The Fourth Crusade article places a siege of Zara in 1202 and the sack of Constantinople in 1204. The sack article dates the successful assault to 12 April 1204. World History Encyclopedia dates the sack of Zara to 24 November 1202 and the sack of Constantinople to 12 April 1204, and it names Doge Enrico Dandolo. It says historians still debate why the fleet turned on the Byzantine capital.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sack_of_Constantinople",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fourth_Crusade",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://web.archive.org/web/2020/https://www.worldhistory.org/Fourth_Crusade/",
+          "publisher": "World History Encyclopedia"
+        }
+      ]
+    },
+    "poitiers_1356": {
+      "levels": {
+        "primary": {
+          "cause": "In the Hundred Years’ War, Edward the Black Prince campaigned in western France with English and Gascon troops, and King John II came to stop him.",
+          "what": "On 19 September 1356 the Black Prince’s army defeated the French near Poitiers.",
+          "consequence": "King John II was taken prisoner. The English and Gascons kept the field."
+        },
+        "secondary": {
+          "cause": "The Black Prince’s chevauchée had burned its way north from Aquitaine. John II gathered a larger host and caught the raiders south of Poitiers before they could slip away toward Bordeaux. Talks failed, and the king chose battle.",
+          "what": "Anglo-Gascon men-at-arms and archers held a prepared position. French knights came on in succession, many on foot, and the attacks broke. John, with his young son Philip beside him, was surrounded and surrendered. The pursuit reached the closed gates of Poitiers.",
+          "consequence": "France lost its king to an English camp. The Black Prince entertained John and Philip, then marched the prisoners toward Bordeaux. Ransom and political crisis, not a march on Paris, followed the victory."
+        },
+        "university": {
+          "cause": "Poitiers belongs to the Edwardian phase of the Hundred Years’ War, a raid grown into a pitched battle because John II could not let the Black Prince leave Aquitaine unpunished. The chevauchée’s logic was economic: burn, ransom and humiliate, then withdraw. Interception south of the city turned a raid into a fight the smaller army did not have to seek.",
+          "what": "Froissart’s huge French total, 60,000, still circulates beside later estimates near 35,000 or 14,000 to 16,000, against roughly 6,000 or 7,000 Anglo-Gascons. The tactical picture is stabler than the arithmetic. Archers and a hedge of dismounted men broke successive French divisions, and the king’s own division was the last to fail. Capture, not death, was the day’s political fact.",
+          "consequence": "John’s imprisonment shifted authority onto the Dauphin Charles and fed the constitutional crisis of the later 1350s, through to the treaty that followed. Ransom demands far beyond ready revenue exposed how a battlefield capture could govern a kingdom. English warfare in these years kept proving that a raiding column, well posted, could unseat a larger host."
+        }
+      },
+      "story": {
+        "cause": "The Black Prince led English and Gascon men in western France.",
+        "what": "On 19 September 1356 they defeated King John near Poitiers.",
+        "consequence": "John was captured, and the English held the field."
+      },
+      "note": "The battle article dates Poitiers to 19 September 1356, names Edward the Black Prince and King John II, and places the field about five miles south of Poitiers, with roughly 6,000 Anglo-Gascons against 14,000 to 16,000 French. British Battles gives the same day and commanders, an English and Gascon victory, the king’s surrender, and a march toward Bordeaux, and it cites Froissart’s 60,000 French against its own guess of about 35,000 and a Black Prince’s force of some 7,000.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Poitiers",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.britishbattles.com/one-hundred-years-war/battle-of-poitiers/",
+          "publisher": "British Battles"
+        }
+      ]
+    },
+    "varna_1444": {
+      "levels": {
+        "primary": {
+          "cause": "A crusading army under King Władysław III of Poland and Hungary, with John Hunyadi, marched against the Ottomans and met them at Varna.",
+          "what": "On 10 November 1444 Sultan Murad II’s army defeated the crusaders at Varna.",
+          "consequence": "Władysław was killed. The campaign broke up, and the Ottoman victory stood."
+        },
+        "secondary": {
+          "cause": "Pope Eugene IV had called a crusade after Murad II renewed Ottoman pressure in the Balkans. Hunyadi won earlier fights, then a truce was sworn. The Christian princes broke it in 1444, counting on galleys to stop Murad recrossing from Anatolia. The blockade failed.",
+          "what": "Near Varna, on the Black Sea, the crusaders faced a larger Ottoman host on 10 November 1444. Władysław charged the centre against advice, trying to reach the sultan. Elite guards threw the charge back and the king was killed. Hunyadi could not hold the field.",
+          "consequence": "The Crusade of Varna ended on that shore. Poland lacked a king for years afterwards. Ottoman control of the Balkans was confirmed, and the road toward Constantinople lay clearer than it had before the battle."
+        },
+        "university": {
+          "cause": "Varna closed the last large papal attempt to break Ottoman Europe before 1453. The campaign’s diplomacy was already compromised: a truce sworn on the Gospels was set aside as void because it had been made with a non-Christian ruler, a casuistry associated with Cardinal Cesarini. Venetian and papal ships were supposed to seal the straits. They did not, and Murad returned with the army the plan had hoped to isolate.",
+          "what": "The fighting on 10 November turned when the king left the defensive line Hunyadi had formed and rode at the Ottoman centre. Guards around Murad stopped him. Ottoman court memory has the royal head raised on a pike. A report from the Christian side says neither head nor body was ever found. Both traditions agree that Władysław died in the charge and that the crusader host then collapsed.",
+          "consequence": "Without the Jagiellon king, Poland waited three years for a successor, and Hungary’s defence passed more fully to Hunyadi, who won at Belgrade in 1456 and died soon after. Ottoman narrative treated Varna as the end of a dangerous coalition. The fall of Constantinople nine years later sits in that shadow, even though the 1444 battle did not itself take the city."
+        }
+      },
+      "story": {
+        "cause": "King Władysław and John Hunyadi led a crusade to the coast.",
+        "what": "On 10 November 1444 Murad’s army defeated them at Varna.",
+        "consequence": "The king was killed, and the crusade ended in defeat."
+      },
+      "note": "The battle article dates Varna to 10 November 1444 near Varna in eastern Bulgaria, names Murad II, King Władysław III of Poland and Hungary, and John Hunyadi, and says neither the king’s head nor his body was ever found. Encyclopaedia Britannica dates a Turkish victory over a Hungarian force to 10 November 1444 and says the king was killed and his head displayed on a pike. The death is used. The pike is not stated as fact.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Varna",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://web.archive.org/web/2020/https://www.britannica.com/event/Battle-of-Varna",
+          "publisher": "Encyclopaedia Britannica"
         }
       ]
     }
