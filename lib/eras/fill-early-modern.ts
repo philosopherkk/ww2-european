@@ -3463,3 +3463,207 @@ export const minden1759Place: EraLine = {
 export const minden1759Links: EraLink[] = [
   { lineId: 'minden_1759_place', eventId: 'minden_1759', at: 0 },
 ];
+
+export const prestonpans1745: EraEvent = {
+  id: 'prestonpans_1745',
+  date: '1745-09-21',
+  precision: 'day',
+  title: 'Battle of Prestonpans',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Britain', 'Jacobites'],
+  figures: ['john_cope'],
+  note: 'British Battles marks 21 September 1745 as old style and prints 2 October as the new-style day. The Wikipedia page prints 21 September and does not give 2 October. Lord George Murray is named with Charles on both pages and is not given a separate life here. Troop numbers differ and are not stated. A court-martial that cleared Cope is on the Wikipedia page. A song and a wager are on the British Battles page.',
+  mapNote: 'The march runs from Dunbar, where Sir John Cope brought his army by sea, to Prestonpans, where the Jacobites defeated him on 21 September 1745.',
+  levels: {
+    primary: {
+      cause: 'In the Jacobite rising of 1745, Sir John Cope brought the government army in Scotland by sea to Dunbar and came on towards Edinburgh.',
+      what: 'On 21 September 1745 Prince Charles Edward Stuart’s army defeated Cope at Prestonpans after a Highland charge.',
+      consequence: 'Cope’s force was beaten. Edinburgh Castle stayed in government hands, and the Jacobite rising continued.',
+    },
+    secondary: {
+      cause: 'Charles Edward Stuart entered Edinburgh with the Jacobite army on 17 September 1745, and only the castle remained to the government. Cope, commanding the royal troops in Scotland, put his infantry on ships and set them ashore at Dunbar, where the dragoons joined him. He advanced from that landing towards the capital. The Jacobites stood in the way at Prestonpans.',
+      what: 'The battle was fought at Prestonpans on 21 September 1745. Charles led the Jacobites and Cope the government side. Highlanders charged the royal line. Cope’s soldiers lacked experience, and the line gave way under the charge. The government guns were left when their crews ran.',
+      consequence: 'The government army lost the field. Charles held Edinburgh while its castle stayed garrisoned against him. A victory over formed troops, rather than a hillside skirmish, made the rising a serious threat to the government in Scotland, and the campaign did not end that afternoon.',
+    },
+    university: {
+      cause: 'The collision belongs to the exiled Stuart prince’s bid for the British throne, not to a roadside quarrel. Clan supporters had occupied the Scottish capital on 17 September 1745, and the fortress above the town remained in government hands. The officer in charge of the small royal contingent tried to return by water: infantry went aboard transports and came ashore at Dunbar, where horsemen who had already fallen back were waiting. That landing put the two hosts on the road toward a fight.',
+      what: 'Fighting opened on 21 September 1745 outside Prestonpans. A marsh lay before the first royal posting, and the Highlanders came through it onto the open flank. They closed at a run, the raw infantry did not hold, and the gunners deserted the pieces. Lord George Murray stood with the Jacobite leaders. Cope was the government general on the ground. The day ended as a Jacobite success there.',
+      consequence: 'Nothing in the beaten force restored control of the capital. The prince kept the city, the citadel excepted. Cope reached Berwick after the defeat, without retrieving the town or the campaign. What had begun in the Highlands now stood as a revolt that had overcome a body of troops and still held the Scottish capital, while the fortress above it stayed against him for the rest of the autumn.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Prestonpans', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/jacobite-rebellion/battle-of-prestonpans/', publisher: 'British Battles' },
+  ],
+};
+
+export const johnCope: EraFigure = {
+  id: 'john_cope',
+  name: 'Sir John Cope',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'One page records a court-martial that cleared him of blame and ended his senior career. The other makes him a figure of ridicule and tells of a wager. Both make him the government commander defeated by Prince Charles at Prestonpans on 21 September 1745.',
+  bio: {
+    primary: 'Sir John Cope commanded the government army that Prince Charles Edward Stuart defeated at Prestonpans on 21 September 1745.',
+    secondary: 'Sir John Cope was the royal commander in Scotland during the Jacobite rising of 1745. He brought his infantry by sea to Dunbar, joined the dragoons, and marched towards Edinburgh. On 21 September 1745 Charles Edward Stuart’s army defeated him at Prestonpans. The Highland charge broke his inexperienced troops. His part in the rising is that command and that defeat.',
+    university: 'Cope is the general set over the government’s small force in Scotland when the Stuart prince’s supporters took the field in 1745. He tried to reach the capital by water, landing foot soldiers at Dunbar and picking up horsemen there, then moving inland to the ground at Prestonpans. On 21 September the prince’s Highland rush overran the raw battalions he had brought. Whatever later inquiry said of his conduct, the life these pages support is his command of the army beaten that day.',
+  },
+  sources: prestonpans1745.sources,
+};
+
+export const dunbarPrestonpans1745: EraLine = {
+  id: 'dunbar_prestonpans_1745',
+  name: 'Dunbar and Prestonpans',
+  from: '1745-09',
+  to: '1745-09-21',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Britain',
+  summary: 'In September 1745 Sir John Cope brought his army by sea to Dunbar, and on 21 September the Jacobites defeated him at Prestonpans.',
+  waypoints: [
+    { name: 'Dunbar', lat: 56.0021385, lng: -2.5158237 },
+    { name: 'Prestonpans', lat: 55.9593948, lng: -2.9842401 },
+  ],
+  sources: prestonpans1745.sources,
+};
+
+export const dunbarPrestonpans1745Links: EraLink[] = [
+  { lineId: 'dunbar_prestonpans_1745', eventId: 'prestonpans_1745', at: 0 },
+  { lineId: 'dunbar_prestonpans_1745', eventId: 'prestonpans_1745', at: 1 },
+];
+
+export const rossbach1757: EraEvent = {
+  id: 'rossbach_1757',
+  date: '1757-11-05',
+  precision: 'day',
+  title: 'Battle of Rossbach',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Prussia', 'France', 'Holy Roman Empire'],
+  figures: ['frederick_ii_prussia', 'prince_de_soubise'],
+  note: 'Wikipedia has Frederick leave Leipzig on 30 October toward Lützen. British Battles has him concentrated at Leipzig by 28 October and at Weissenfels on 31 October. Weissenfels is not a shared halt of his own army in the same role, so the line keeps Leipzig and Rossbach. Strengths differ: one page gives 22,000 Prussians against 41,110, and the other splits the allied host into French and imperial totals and gives a Prussian figure of some 25,000 in the narrative. Prince Joseph of Saxe-Hildburghausen is named as the imperial commander beside Soubise and is not given a separate life here.',
+  mapNote: 'The march runs from Leipzig, where Frederick gathered the Prussian army in late October 1757, to Rossbach, where he defeated Prince Soubise on 5 November.',
+  levels: {
+    primary: {
+      cause: 'Late in October 1757 Frederick the Great gathered his Prussian army at Leipzig against Prince Soubise and an imperial contingent.',
+      what: 'On 5 November 1757 Frederick defeated Soubise at the village of Rossbach in Saxony.',
+      consequence: 'The French and imperial army was beaten, and Frederick then took the war on into Silesia.',
+    },
+    secondary: {
+      cause: 'During the Seven Years War a French army under Prince Soubise, with troops of the Holy Roman Empire, stood in Saxony against Prussia. In the closing days of October 1757 Frederick drew the Prussian army together at Leipzig. He led it out from that city before the month ended. By 5 November the Prussians were camped at the village of Rossbach.',
+      what: 'The armies fought at Rossbach on 5 November 1757. Frederick commanded the Prussians. Soubise commanded the French, and an imperial force was with them. The Prussian camp lay between that village and Bedra. The Prussian army won the engagement on that ground.',
+      consequence: 'Soubise was defeated and his army left the field. Frederick did not linger in Saxony. He marched into Silesia and in December beat the Austrians at Leuthen, so the November victory opened a further campaign rather than closing the year.',
+    },
+    university: {
+      cause: 'Rossbach is a collision of the Seven Years War in the Electorate of Saxony, where a Franco-imperial host had come to threaten Frederick’s kingdom. The king’s answer was to mass his own soldiers at Leipzig during the last week of October 1757 and then to move them. The village he chose for the camp, and for the fight, was Rossbach. An imperial prince marched with the French, but the commander named over the French corps is Soubise.',
+      what: 'Daylight on 5 November 1757 found the Prussian camp beside Rossbach, facing Soubise, with Bedra on the other side of the camp. Frederick’s horse and foot, drilled to shift faster than the heavy columns opposite them, swung onto the allied flank and broke it. The allied columns were still forming when the blow landed, and the larger number did not save them. Soubise had the French. The imperial contingent shared the field and shared the defeat.',
+      consequence: 'Driving Soubise off did not close Frederick’s year of campaigning. He quit the Saxon village, carried the army into Silesia, and in December won again at Leuthen against the Austrians. The November day had removed the Franco-imperial threat on that road and freed the king to turn east before winter. Rossbach and Leuthen belong to the same season of the Seven Years War, one victory feeding the next.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Rossbach', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-rossbach/', publisher: 'British Battles' },
+  ],
+};
+
+export const frederickIiPrussia: EraFigure = {
+  id: 'frederick_ii_prussia',
+  name: 'Frederick the Great',
+  role: 'king',
+  country: 'Prussia',
+  allegiance: 'Prussia',
+  note: 'The day he left Leipzig is 30 October on the Wikipedia page and the concentration at Leipzig is dated 28 October on the British Battles page. Both place him at Leipzig before the victory at Rossbach on 5 November 1757, and both send him on to Leuthen in December.',
+  bio: {
+    primary: 'Frederick the Great, king of Prussia, defeated Prince Soubise at Rossbach on 5 November 1757.',
+    secondary: 'Frederick II of Prussia commanded the Prussian army in the Seven Years War. Late in October 1757 he gathered that army at Leipzig and led it to Rossbach in Saxony. On 5 November he defeated Prince Soubise and the imperial troops with the French. He then marched into Silesia and in December beat the Austrians at Leuthen. His life here is that autumn command.',
+    university: 'The king who won at Rossbach is Frederick of Prussia, called Frederick the Great on these pages. He massed his soldiers at Leipzig in the last days of October 1757, moved them to the Saxon village of Rossbach, and on 5 November broke the French army of Soubise and the imperial contingent beside it. A larger allied host did not save Soubise. Frederick left the field for Silesia rather than rest on the victory, and December added Leuthen to the same season of command.',
+  },
+  sources: rossbach1757.sources,
+};
+
+export const princeDeSoubise: EraFigure = {
+  id: 'prince_de_soubise',
+  name: 'Prince Soubise',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia styles him Charles, the Prince Soubise, commanding the French, with the Prince of Saxe-Hildburghausen over the imperial troops. British Battles has him commanding the joint army, and names Prince Joseph over the Reichsarmee. The life keeps the shared part: he commanded the French at Rossbach on 5 November 1757 and was defeated.',
+  bio: {
+    primary: 'Prince Soubise commanded the French army that Frederick the Great defeated at Rossbach on 5 November 1757.',
+    secondary: 'Prince Soubise led the French in Saxony during the Seven Years War, with an imperial contingent alongside. Frederick the Great came against him from Leipzig and fought him at Rossbach. On 5 November 1757 the Prussians defeated that army. Soubise left the field with the beaten host. The life is his command of the French at that defeat.',
+    university: 'Soubise is the French prince set opposite Frederick at Rossbach. An imperial corps shared the allied order of battle under its own commander. Soubise’s part is command of the French on 5 November 1757, on the ground at Rossbach, and the defeat Frederick inflicted there. He left with the broken host. Court favour and the quality of his regiments stay out of the life, which keeps the command and the loss.',
+  },
+  sources: rossbach1757.sources,
+};
+
+export const leipzigRossbach1757: EraLine = {
+  id: 'leipzig_rossbach_1757',
+  name: 'Leipzig and Rossbach',
+  from: '1757-10',
+  to: '1757-11-05',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Prussia',
+  summary: 'Late in October 1757 Frederick the Great gathered his army at Leipzig, and on 5 November he defeated Prince Soubise at Rossbach.',
+  waypoints: [
+    { name: 'Leipzig', lat: 51.3406321, lng: 12.3747329 },
+    { name: 'Rossbach', lat: 51.2607, lng: 11.892161 },
+  ],
+  sources: rossbach1757.sources,
+};
+
+export const leipzigRossbach1757Links: EraLink[] = [
+  { lineId: 'leipzig_rossbach_1757', eventId: 'rossbach_1757', at: 0 },
+  { lineId: 'leipzig_rossbach_1757', eventId: 'rossbach_1757', at: 1 },
+];
+
+export const leuthen1757: EraEvent = {
+  id: 'leuthen_1757',
+  date: '1757-12-05',
+  precision: 'day',
+  title: 'Battle of Leuthen',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Prussia', 'Austria'],
+  figures: ['charles_of_lorraine'],
+  note: 'Wikipedia writes Leuthen, now Lutynia, northwest of Breslau, now Wrocław. British Battles writes Leuthen in central Silesia, on the road toward Breslau, and does not give a modern name. One page writes Borne and the other Borna for the village passed on the way in. Breslau’s surrender is dated 19–20 December on the Wikipedia page and 21 December on the British Battles page. Count Daun is named beside Prince Charles on the Wikipedia page only.',
+  mapNote: 'Leuthen, in Silesia, is the town where Frederick defeated Prince Charles of Lorraine on 5 December 1757.',
+  levels: {
+    primary: {
+      cause: 'In December 1757 Frederick the Great marched into Silesia against an Austrian army under Prince Charles of Lorraine.',
+      what: 'On 5 December 1757 Frederick defeated Prince Charles at Leuthen by an oblique attack on the Austrian flank.',
+      consequence: 'The Austrian army was beaten, and Breslau, which Prince Charles had held, surrendered afterwards.',
+    },
+    secondary: {
+      cause: 'Prince Charles of Lorraine commanded the Austrians in Silesia, and Breslau was in their hands. Frederick, coming from the victory at Rossbach, brought the Prussian army east to meet him. Prince Charles stood in the open with Leuthen in his line, near that city, and waited for the Prussian approach.',
+      what: 'They fought on 5 December 1757 in and around Leuthen. Frederick hid the weight of his march and struck the Austrian flank in oblique order. Prince Charles’s line, stretched across the plain, did not turn in time. The Prussians broke the Austrian army on that ground.',
+      consequence: 'Prince Charles lost the field and fell back from Leuthen. Breslau surrendered to Frederick later in December. The Austrian army did not take the city back in this campaign, and the defeat cost Prince Charles the command he had held over it.',
+    },
+    university: {
+      cause: 'Leuthen closes Frederick’s fighting year in the Seven Years War, after Rossbach had already scattered a Franco-imperial army. The opponent in Silesia was Prince Charles of Lorraine, brother-in-law of the Empress Maria Theresa, with Breslau under Austrian occupation. Frederick came east with the Prussian army. Prince Charles arrayed a long front on the open ground near that city, and Leuthen itself stood in the position he chose.',
+      what: 'On 5 December 1757 the king used the oblique attack his infantry had drilled: a showing toward one wing, then the real blow against the Austrian left. Low rises hid the columns until they were past that flank, and Prince Charles was slow to see where the weight lay. Once the Prussian foot reached the village, the extended Austrian order came apart under the pressure.',
+      consequence: 'Rout of the Austrian host is the military end of the day. Breslau, the Silesian capital they had taken, was given up before December ended. Prince Charles did not remain the army’s commander after this defeat. Frederick’s hold on Silesia was the stake the victory secured, and the Austrian field army drew off rather than stand for another battle before the month closed.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Leuthen', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-leuthen/', publisher: 'British Battles' },
+  ],
+};
+
+export const charlesOfLorraine: EraFigure = {
+  id: 'charles_of_lorraine',
+  name: 'Prince Charles of Lorraine',
+  role: 'commander',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'Wikipedia names Count Daun beside him at Leuthen. British Battles gives him the Austrian command and calls him brother-in-law of Maria Theresa. Both say he commanded the army Frederick defeated on 5 December 1757, and that he did not keep that command afterwards.',
+  bio: {
+    primary: 'Prince Charles of Lorraine commanded the Austrian army that Frederick the Great defeated at Leuthen on 5 December 1757.',
+    secondary: 'Prince Charles of Lorraine led the Austrians in Silesia in December 1757, with Breslau in their possession. He drew the army up at Leuthen to meet Frederick the Great. On 5 December Frederick’s oblique attack broke that line. Breslau was given up afterwards, and Prince Charles did not remain the commander of the army. His life here is that command and that defeat.',
+    university: 'The Austrian commander at Leuthen is Prince Charles of Lorraine, brother-in-law of the Empress Maria Theresa. He held Breslau and set a long front on the open ground, the village of Leuthen in the position, against Frederick’s Prussians. On 5 December 1757 the oblique blow on his flank ruined the army. After the defeat he ceased to command that field army. The life is his command in Silesia and the loss at Leuthen.',
+  },
+  sources: leuthen1757.sources,
+};
