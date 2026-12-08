@@ -2459,3 +2459,144 @@ export const albericOfSpoleto: EraFigure = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/John-X', publisher: 'Britannica' },
   ],
 };
+
+export const battleOfCallinicum531: EraEvent = {
+  id: 'battle_of_callinicum_531',
+  date: '0531',
+  precision: 'year',
+  title: 'Belisarius is defeated at Callinicum',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire', 'Sasanian Empire'],
+  figures: ['belisarius'],
+  note: 'The battle page dates 19 April 531 and, in the same article, both Easter Saturday and Easter Sunday. The life of Belisarius places the defeat in the year after Dara in 530 and calls the place Sura as well as Callinicum. The town history calls the Roman market Callinicus and sets it at Al-Raqqah. The day, the general Azarethes, and a counted host stay out of the year.',
+  mapNote: 'Callinicum, on the Euphrates and now called Raqqa, where Belisarius was defeated in 531.',
+  levels: {
+    primary: {
+      cause: 'Sasanian Persia and the Byzantines were still at war after Dara. In 531 Belisarius fought them again at Callinicum, on the Euphrates.',
+      what: 'The Sasanian side won. Belisarius was defeated near Callinicum, the town now called Raqqa.',
+      consequence: 'The victory at Callinicum belonged to the Sasanian army. Belisarius left that field defeated.',
+    },
+    secondary: {
+      cause: 'Justinian’s Persian war had already given Belisarius a success at Dara when the next year brought him to the Euphrates. In 531 he fought at Callinicum, a Roman market town in northern Syria. The ground of that town is the modern city of Raqqa. Persian troops and his own command met there, and the clash reversed the result of the earlier battle.',
+      what: 'Belisarius did not repeat his success. The Sasanian army beat him at Callinicum, beside the river, at the site now occupied by Raqqa. The general who had won on the Mesopotamian front the year before lost this second encounter. The defeat is the action, and the city is the place.',
+      consequence: 'Callinicum handed the Sasanian army a victory and left Belisarius defeated, a reversal of what he had gained at Dara. The town of that loss is the one now called Raqqa. This field did not, by itself, have to carry the whole later course of the Persian war.',
+    },
+    university: {
+      cause: 'Callinicum sits inside Justinian’s struggle with Sasanian Persia and comes straight after Belisarius won at Dara. That earlier success belongs to 530. The defeat belongs to 531, when the Persian force and the army he commanded met at a Roman fortress and market on the Euphrates in northern Syria. Geography identifies that ground with Raqqa, the city also written Al-Raqqah. The site is therefore a known town, not an unnamed bend of the river, and the Byzantine commander is the same man who had prevailed twelve months earlier.',
+      what: 'The Sasanian host won and Belisarius lost. Fighting took place at Callinicum in 531, on the Euphrates, where the Roman market stood and where Raqqa stands now. A year before, the same officer had beaten a Persian army at Dara. This meeting turned that result around. The city has also been called Callinicus, and the defeat has been labelled Sura under the Callinicum name. The label does not change the outcome. He was beaten, and the Sasanians carried the day, at that river town.',
+      consequence: 'Fortune on this field ran against the Byzantine commander. Belisarius, successful at Dara, was the beaten general at Callinicum, and the Sasanian army held the success. Raqqa, under those older names, is where the loss is set. The empire’s quarrel with Persia was larger than one afternoon, so the battle is not asked to finish that quarrel. Its own result is enough: a Sasanian victory over Belisarius at Callinicum in 531.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Callinicum', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Belisarius', publisher: 'Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Al-Raqqah', publisher: 'Britannica' },
+  ],
+};
+
+export const siegeOfConstantinople674: EraEvent = {
+  id: 'siege_of_constantinople_674',
+  date: '0674',
+  precision: 'year',
+  title: 'Arab ships besiege Constantinople',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire', 'Arabs'],
+  figures: [],
+  note: 'The chronology prints 674–678 and a truce of thirty years. The siege history prints those years and marks them disputed, and its narrative also speaks of 672–673 and of 677 or 678. It calls the ending a peace treaty and a Byzantine victory. Greek fire, Constantine IV, and Muawiya are in that history alone. The thirty-year length is in the chronology alone.',
+  mapNote: 'Constantinople, which Arab naval forces besieged from 674 to 678.',
+  levels: {
+    primary: {
+      cause: 'Arab fleets came against the Byzantine capital. They besieged Constantinople in the years 674 to 678.',
+      what: 'The attack was a naval siege of the city. Arab ships kept up the effort against Constantinople through those years.',
+      consequence: 'A peace ended the siege. The Arab naval attack on Constantinople had run from 674 to 678.',
+    },
+    secondary: {
+      cause: 'In the later seventh century an Arab seaborne offensive closed on the imperial capital. The years given for the operation against Constantinople are 674 to 678. Ships, rather than a single column of infantry, carried the offensive. The place they threatened was the Byzantine seat itself.',
+      what: 'Warships pressed the capital across that span. Constantinople endured an Arab blockade by sea from 674 until 678. The instrument was the fleet. The target remained the imperial city, and the operation lasted through the years rather than ending in a single assault.',
+      consequence: 'An agreement brought the naval campaign to a close. Once that peace was made, the Arab siege of Constantinople in 674 to 678 was over. The capital had been the object of the attack, and the settlement is the finish of those years on the water.',
+    },
+    university: {
+      cause: 'The maritime offensive belongs to the long contest between the Arab power and the eastern empire, and its object was the imperial city. Constantinople was besieged from the sea. The stretch of years attached to that investment is 674 to 678. The attack did not depend on an army marching overland, because the forces named for it are naval. The capital on the water was the point of the effort, and the dating of the effort is that span from 674 to 678.',
+      what: 'Throughout those years the city lay under naval pressure. Arab fleets besieged Constantinople from 674 to 678, returning the threat to the capital by sea. The action is the siege itself, sustained across the span, with ships as the means. It is not a change of government inside the opening season, and it is not a raid that departed in a week. The capital remained the target while the fleets kept the attack alive.',
+      consequence: 'The finish was a peace. After 674 to 678 the Arab naval siege of Constantinople ended by agreement. Ships had carried the attack against the imperial city, and the settlement closed that operation. What stands is a sea siege of the capital across those years, brought to an end when peace was made. The fleet ceased to be the instrument of an ongoing assault once the agreement stood. The consequence is that close: a naval siege of Constantinople, dated across those years, finished by peace.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Constantinople_(674%E2%80%93678)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const battleOfSoissons923: EraEvent = {
+  id: 'battle_of_soissons_923',
+  date: '0923-06-15',
+  precision: 'day',
+  title: 'Robert is killed at Soissons',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['West Francia'],
+  figures: ['robert_i', 'charles_the_simple'],
+  note: 'The battle page dates 15 June 923 at Soissons, says Robert’s army won though he was killed, and says Herbert II of Vermandois imprisoned Charles until 929. The royal life dates Robert’s death to 15 June 923 at Soissons and says Charles’s army was routed. The chronology says Charles the Simple killed Robert at Soissons in 923 and was then captured by Hebert, count of Vermandois, dying in that custody in 929. The byname the Simple is not in the battle page.',
+  mapNote: 'Soissons, where Robert I was killed on 15 June 923 in battle against Charles III.',
+  levels: {
+    primary: {
+      cause: 'Charles III, called the Simple, faced Robert I at the head of a rebel host. On 15 June 923 their armies met at Soissons.',
+      what: 'Robert was killed in the fighting. Charles’s army was routed at Soissons on that June day.',
+      consequence: 'Robert’s death did not leave Charles free. He was held captive until he died in 929.',
+    },
+    secondary: {
+      cause: 'A short-lived kingship stood behind the collision. Robert I had been raised against Charles III, the Carolingian also called the Simple, and on 15 June 923 the two met at Soissons in France. The quarrel was over the West Frankish crown. The town, the day, and the two leaders are the cause of the fight.',
+      what: 'The killing and the rout fell together. Robert died at Soissons while Charles’s men were broken. The king who lost his life had the winning side on the field, and the king who survived the day lost the battle. The day was 15 June 923, and the ground was the town itself.',
+      consequence: 'Captivity followed the defeat. Charles was taken by the count of Vermandois and remained a prisoner until his death in 929. Robert’s fall at Soissons ended his own brief reign, and the crown he had held did not pass back to the man his army had beaten.',
+    },
+    university: {
+      cause: 'West Frankish politics in the early tenth century set a newly made king against the Carolingian he had displaced. Robert I reigned only from 922 into 923. Charles III, called the Simple, was the ruler he fought. Their armies met at Soissons on 15 June 923. The place is the town in France, and the date is the day Robert died. The cause is that meeting of the two kings, one of them only a year on the throne.',
+      what: 'Death and victory split apart. Robert was killed at Soissons on 15 June 923, and on the same day Charles’s army was routed. The military result favoured the side whose leader fell. The political result did not restore the beaten king to safety, because the fight itself is the killing and the rout, not the later prison. Soissons is where that double outcome occurred. West Francia was the realm at stake.',
+      consequence: 'The survivor of the day did not survive as a free king. Charles was imprisoned by the count of Vermandois and died in captivity in 929. Robert’s reign, begun the year before, ended on the field even though his men had broken the opposing host. The battle’s harvest was a dead king, a routed army, and a captive who lived on until 929. The town of the fight was Soissons.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Soissons_(923)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Robert-I-king-of-France', publisher: 'Britannica' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const robertI: EraFigure = {
+  id: 'robert_i',
+  name: 'Robert I',
+  role: 'commander',
+  country: 'West Francia',
+  allegiance: 'West Francia',
+  note: 'The battle page says he was elected king the year before 923, was killed, and that his army won. The royal life says he was king of France, or West Francia, from 922 to 923, died on 15 June 923 at Soissons, and that Charles’s army was routed.',
+  bio: {
+    primary: 'Robert I, king of West Francia, fought Charles III at Soissons on 15 June 923. He was killed there, and Charles’s army was routed.',
+    secondary: 'Robert was the king raised against Charles III, and he held the West Frankish crown only from 922 into 923. On 15 June he met Charles at Soissons. The battle killed him. Charles’s army was still put to rout, so the king who died had the winning side. His death in that town ended the short reign.',
+    university: 'Robert I took the throne in opposition to Charles III and wore it only across 922 and 923. The reign closed on the field at Soissons. On 15 June 923 he was killed while the army opposite him was routed, so success and death arrived together. France is the kingdom, and Soissons is the town given for the death. A year of kingship brought him to the fight, and the fight killed him even as Charles’s men broke.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Soissons_(923)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Robert-I-king-of-France', publisher: 'Britannica' },
+  ],
+};
+
+export const charlesTheSimple: EraFigure = {
+  id: 'charles_the_simple',
+  name: 'Charles III',
+  role: 'commander',
+  country: 'West Francia',
+  allegiance: 'West Francia',
+  note: 'The battle page names King Charles III, dates 15 June 923, and says he was imprisoned by Herbert II until his death in 929. The chronology calls him Charles III the Simple, says he killed Robert at Soissons, and says Hebert of Vermandois held him until 929. The royal life of Robert calls him Charles III the Simple and says his army was routed.',
+  bio: {
+    primary: 'Charles III, called the Simple, fought Robert I at Soissons on 15 June 923. Robert was killed, and Charles was held captive until he died in 929.',
+    secondary: 'Charles the Simple was the Carolingian king on the field against Robert I. At Soissons, on 15 June 923, Robert was killed and Charles’s army was routed. The rout did not save the king’s liberty. The count of Vermandois took him, and he died a prisoner in 929.',
+    university: 'Charles III, known as the Simple, was the ruler Robert I opposed for the West Frankish crown. Their collision at Soissons on 15 June 923 killed Robert and broke Charles’s host. Military defeat was followed by imprisonment. The count of Vermandois kept him, and the captivity lasted until his death in 929. The day cost him the battle and, in the years that followed, his freedom.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Soissons_(923)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Robert-I-king-of-France', publisher: 'Britannica' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};

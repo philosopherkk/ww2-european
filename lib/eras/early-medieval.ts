@@ -84,6 +84,11 @@ import {
   battleOfGarigliano915,
   johnX,
   albericOfSpoleto,
+  battleOfCallinicum531,
+  siegeOfConstantinople674,
+  battleOfSoissons923,
+  robertI,
+  charlesTheSimple,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -1073,6 +1078,75 @@ const roundThirtyTwo: EraEpisode = {
   links: [],
 };
 
+const callinicum531Place: EraLine = {
+  id: 'callinicum_531_place',
+  name: 'Callinicum',
+  from: '0531',
+  to: '0531',
+  domain: 'land',
+  mover: 'Sasanian Empire',
+  routeKind: 'site',
+  summary: 'In 531 Belisarius was defeated at Callinicum, the Euphrates town now called Raqqa.',
+  waypoints: [{ name: 'Raqqa', lat: 35.9496780, lng: 39.0089212 }],
+  sources: battleOfCallinicum531.sources,
+};
+
+const roundThirtyThree: EraEpisode = {
+  id: 'callinicum-531',
+  title: 'Belisarius at Callinicum',
+  monthLabel: 'Year 531',
+  events: [battleOfCallinicum531],
+  lines: [callinicum531Place],
+  figures: [belisarius],
+  links: [{ lineId: 'callinicum_531_place', eventId: 'battle_of_callinicum_531', at: 0 }],
+};
+
+const siegeOfConstantinople674Place: EraLine = {
+  id: 'siege_of_constantinople_674_place',
+  name: 'Constantinople',
+  from: '0674',
+  to: '0678',
+  domain: 'sea',
+  mover: 'Arabs',
+  routeKind: 'site',
+  summary: 'From 674 to 678 Arab naval forces besieged Constantinople, and the attack ended in a peace.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: siegeOfConstantinople674.sources,
+};
+
+const roundThirtyFour: EraEpisode = {
+  id: 'constantinople-674',
+  title: 'The Arab Siege of Constantinople',
+  monthLabel: '674–678',
+  events: [siegeOfConstantinople674],
+  lines: [siegeOfConstantinople674Place],
+  figures: [],
+  links: [{ lineId: 'siege_of_constantinople_674_place', eventId: 'siege_of_constantinople_674', at: 0 }],
+};
+
+const soissons923Place: EraLine = {
+  id: 'soissons_923_place',
+  name: 'Soissons',
+  from: '0923-06-15',
+  to: '0923-06-15',
+  domain: 'land',
+  mover: 'West Francia',
+  routeKind: 'site',
+  summary: 'On 15 June 923 Robert I was killed at Soissons, and Charles III’s army was routed.',
+  waypoints: [{ name: 'Soissons', lat: 49.3837621, lng: 3.3276130 }],
+  sources: battleOfSoissons923.sources,
+};
+
+const roundThirtyFive: EraEpisode = {
+  id: 'soissons-923',
+  title: 'Robert at Soissons',
+  monthLabel: '15 June 923',
+  events: [battleOfSoissons923],
+  lines: [soissons923Place],
+  figures: [robertI, charlesTheSimple],
+  links: [{ lineId: 'soissons_923_place', eventId: 'battle_of_soissons_923', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive] as EraEpisode[],
 };
