@@ -2444,6 +2444,108 @@ export const beirut1982: EraEvent = {
   ],
 };
 
+export const kargil1999: EraEvent = {
+  id: 'kargil_1999',
+  date: '1999-05',
+  precision: 'month',
+  title: 'India and Pakistan fight at Kargil',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['India', 'Pakistan'],
+  figures: [],
+  note: 'Wikipedia names Operation Vijay, Operation Safed Sagar, Dras, and Batalik, and it calls Kargil a town on the road from Srinagar. Britannica’s dated timeline runs to 26 July 1999, names Tololing and Tiger Hill, and records Prime Minister Nawaz Sharif’s 4 July meeting with President Bill Clinton. Those operation names, that closing day, the peaks, Dras, and the Washington meeting are not used above. Sharif is only a name in a list of commanders on the Wikipedia page, so no life is added.',
+  mapNote: 'Kargil in Ladakh, where Indian and Pakistani forces fought from May to July 1999.',
+  levels: {
+    primary: {
+      cause: 'Pakistani soldiers had occupied high ground on the Indian side of the line of control in the Kashmir mountains.',
+      what: 'From May to July 1999 India and Pakistan fought in the Kargil district of Kashmir.',
+      consequence: 'Indian troops took back the ground the intruders had occupied, and the Pakistani force then withdrew from those heights.',
+    },
+    secondary: {
+      cause: 'Kashmir’s dividing line was meant to keep the two armies on their own ground after earlier wars. In 1999 Pakistani troops crossed that line in the Kargil sector and held ridges above the road that runs towards Ladakh. India still administered the slopes they had taken. The summer campaign began because those soldiers were sitting on ground India counted as its own, where they could watch the supply road into the high country.',
+      what: 'Fighting lasted from May to July 1999 inside Kargil district, along the line that splits the disputed region. The posts stood about 5,000 metres up, and the cold made every approach slow. Indian units attacked the positions Pakistani troops had seized and worked to clear the Indian side of the line. By July the intruders were being driven off the heights. Governments abroad pressed Pakistan to step back, and the remaining men were pulled out.',
+      consequence: 'Recovering the heights did not shift the line of control. India again held the ground lost at the start of the summer, and Pakistani soldiers had left the posts they had seized. The clash showed how fast a mountain intrusion could become a war between two nuclear powers. Diplomatic pressure from abroad accompanied the withdrawal. Kashmir stayed disputed, and the same line still divided the two administrations when the fighting stopped.',
+    },
+    university: {
+      cause: 'Nothing in the formal arrangement on this frontier required a summer battle. Each army was supposed to remain on its own side of Kashmir’s dividing line, yet an infiltration from Pakistan placed troops on ground India was administering, in the sector named Kargil. The crests they occupied looked down on the only practical highway towards Ladakh, so the move threatened a lifeline as well as a border. The intruders were found in May, already dug in. India’s reply was a military effort to expel them and to reassert control of terrain it had been governing.',
+      what: 'Between the opening of May and the close of July 1999 the struggle was fought out in that sector of the Kashmir dispute. Combat took place on very high crests, near five thousand metres, under weather that punished any force trying to climb. Indian formations assaulted the captured posts and gradually cleared the side of the line they claimed. Pakistan’s detachment, facing that pressure and urging from foreign capitals, gave up the remaining lodgements. The clearance took weeks of close fighting on the crests rather than a single charge.',
+      consequence: 'Expulsion of the infiltration restored the ground India had been administering, without any agreed change to the dividing line. The episode remained a conventional fight between two states that had already tested nuclear weapons, and it ended by withdrawal rather than by a treaty that redrew Kashmir. Foreign capitals had urged Pakistan to leave. Once the posts were empty, each army went back to watching the same line. The highway towards Ladakh was no longer overlooked by the intruding force.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Kargil_War', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Kargil-War', publisher: 'Britannica' },
+  ],
+};
+
+export const iranHostage1979: EraEvent = {
+  id: 'iran_hostage_1979',
+  date: '1979-11-04',
+  precision: 'day',
+  title: 'Militants seize the United States embassy in Tehran',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Iran', 'United States'],
+  figures: [],
+  note: 'Wikipedia says 66 Americans were taken on 4 November 1979 and that 52 were held until 20 January 1981, and it names the Muslim Student Followers of the Imam’s Line. Britannica’s narrative says a mob took 63 people at the embassy and three more at the Foreign Ministry, while a summary on the same page says 66 were seized and 52 held. Those counts are not used above. Khomeini is credited with support for the captors in the Wikipedia account and, in Britannica, with failing to order a release. Jimmy Carter is named as the American president. The two accounts do not give either man the same act, so neither life is added.',
+  mapNote: 'Tehran, where militants seized the United States embassy on 4 November 1979.',
+  levels: {
+    primary: {
+      cause: 'Iran’s revolution had removed the shah, and the United States had given him shelter, which inflamed his opponents.',
+      what: 'On 4 November 1979 militants seized the United States embassy in Tehran and took the Americans inside hostage.',
+      consequence: 'Fifty-two of the captives were held until 20 January 1981, when they were at last released.',
+    },
+    secondary: {
+      cause: 'The seizure followed the revolution that ended the rule of Mohammad Reza Shah Pahlavi. After he left Iran, the United States allowed him in for medical treatment. The captors treated that shelter as proof that it would not abandon the fallen king, and they demanded that he be sent back. The embassy in Tehran stood for the quarrel. Revolutionary anger at American protection for the deposed ruler is the cause these events share.',
+      what: 'On 4 November 1979 militants attacked the United States embassy in Tehran and seized the Americans there. The compound was the whole scene of the capture. Most of the prisoners were not freed in the first days. Fifty-two of them stayed in captivity for the long stretch that followed, while Iran insisted that the shah be returned. Diplomats and other staff were among the people held inside the mission.',
+      consequence: 'No quick rescue ended the seizure. Fifty-two Americans were still prisoners through the next year, and they were freed on 20 January 1981. The crisis had lasted 444 days. Relations between Iran and the United States were left badly damaged, and the enmity the embassy attack expressed outlasted the day the prisoners came home.',
+    },
+    university: {
+      cause: 'The monarchy’s collapse set the quarrel in motion. Mohammad Reza Shah Pahlavi had gone abroad, and American officials then admitted him so that he could receive medical care. For the revolution’s partisans, that admission showed the United States still standing behind a ruler they had driven out. Their demand was extradition: send the former king home. Tehran’s American mission became the place where that demand was enforced by seizure, after a revolution that had already made the embassy a focus of suspicion.',
+      what: 'The date of the capture is 4 November 1979. Militants entered the United States embassy in the capital and made prisoners of the Americans they found there. The mission, rather than a field outside the city, was the site. Release did not follow within days. Fifty-two people from that group remained captive while the captors held out for the shah’s return to Iran. The episode was a seizure of a diplomatic compound and a long holding of its staff.',
+      consequence: 'Freedom for the remaining fifty-two came on 20 January 1981, after 444 days, not after a successful raid in the first week. The prisoners left Tehran only when that long confinement ended. The attack had already driven Iran and the United States into a hostility that the homecoming did not repair. What closed in January was the captivity. The political breach the seizure opened stayed in place.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Iran_hostage_crisis', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Iran-hostage-crisis', publisher: 'Britannica' },
+  ],
+};
+
+export const october72023: EraEvent = {
+  id: 'october_7_2023',
+  date: '2023-10-07',
+  precision: 'day',
+  title: 'Hamas attacks Israel from the Gaza Strip',
+  kind: 'invasion',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Israel'],
+  figures: [],
+  note: 'Wikipedia names Be’eri, Kfar Aza, Nir Oz, Netiv Haasara, and Alumim, and it prints a rocket figure and a later revision of how many people crossed into Israel. Britannica names kibbutzim and an outdoor music festival, and it says more than 1,200 people were killed. Those place names, the festival, the rocket figure, and the death toll are not used above. Yahya Sinwar appears in a list of key people and in later fighting, not as the commander of this assault in both narratives. No life is added.',
+  mapNote: 'Israel, which Hamas fighters from the Gaza Strip attacked on 7 October 2023.',
+  levels: {
+    primary: {
+      cause: 'Hamas and other Palestinian militants in the Gaza Strip chose to make a coordinated assault on Israel.',
+      what: 'On 7 October 2023 Hamas launched that assault on Israel from the Gaza Strip.',
+      consequence: 'Israel answered with a military campaign in the Gaza Strip, and the assault opened a wider war.',
+    },
+    secondary: {
+      cause: 'The blow was prepared in the Gaza Strip, where Hamas and other Palestinian militants were based. They aimed a coordinated strike at Israel, with fighters crossing out of the territory and rockets fired as the attack opened. The launch ground was the Gaza side of the border. Israel was the target. The cause these records share is that planned assault, not a raid by a handful of men at a single fence post.',
+      what: 'On 7 October 2023 the attack began. Hamas carried it into Israel from the Gaza Strip, and other militant groups joined. Rockets were launched, and armed men went across into Israel. It was a broad incursion, not a clash at one outpost. The organisation and its partners struck on that day from the territory they held, and people inside Israel came under attack.',
+      consequence: 'Israel treated the day as the opening of a war. It sent a military operation into the Gaza Strip against Hamas. People seized in Israel were taken back into that territory as hostages. The fighting that followed was waged in the Strip, between Israel and the militants who had crossed out of it. That day’s incursion had become a campaign.',
+    },
+    university: {
+      cause: 'Planning, not a sudden brawl, lay behind the crossing. Hamas, with other armed Palestinian factions inside the Gaza Strip, had decided on a coordinated blow against Israel. The design joined rocket fire with men sent across the frontier from that enclave. Israel was the object of the design. Whatever longer grievances the belligerents nursed, the decision these histories share is the choice to attack from the Strip on a set day.',
+      what: 'That day was 7 October 2023. From the Gaza Strip, Hamas opened a coordinated incursion into Israel, and other militant factions took part. Rockets rose as armed parties crossed. The stroke fell widely, on civilians inside Israel, rather than on one garrison. The territory the attackers left was the Strip. The country they entered was Israel. The operation’s first hours were an assault, not a siege of a border fort.',
+      consequence: 'The incursion did not remain a one-day raid. Israel replied with a military campaign inside the Gaza Strip, and the war between Israel and Hamas dates from this attack. Captives taken in Israel were carried back into the Strip. The struggle then ran on in that territory. What began as an assault across the frontier became an extended war, with the hostages held on the Gaza side of the line.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/October_7_attacks', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Israel-Hamas-War', publisher: 'Britannica' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -3063,6 +3165,40 @@ const beirut1982PlaceLinks: EraLink[] = [
   { lineId: 'beirut_1982_place', eventId: 'beirut_1982', at: 0 },
 ];
 
+const kargil1999Place: EraLine = {
+  id: 'kargil_1999_place',
+  name: 'Kargil',
+  from: '1999-05',
+  to: '1999-07',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'India',
+  summary: 'From May to July 1999 Indian and Pakistani forces fought in the Kargil district of Kashmir.',
+  waypoints: [{ name: 'Kargil', lat: 34.5593048, lng: 76.1255767 }],
+  sources: kargil1999.sources,
+};
+
+const kargil1999PlaceLinks: EraLink[] = [
+  { lineId: 'kargil_1999_place', eventId: 'kargil_1999', at: 0 },
+];
+
+const iranHostage1979Place: EraLine = {
+  id: 'iran_hostage_1979_place',
+  name: 'Tehran',
+  from: '1979-11-04',
+  to: '1981-01-20',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Iran',
+  summary: 'On 4 November 1979 militants seized the United States embassy in Tehran and held Americans there until 20 January 1981.',
+  waypoints: [{ name: 'Tehran', lat: 35.6892523, lng: 51.3896004 }],
+  sources: iranHostage1979.sources,
+};
+
+const iranHostage1979PlaceLinks: EraLink[] = [
+  { lineId: 'iran_hostage_1979_place', eventId: 'iran_hostage_1979', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -3074,6 +3210,8 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   khorramshahr1980Place,
   belgrade1999Place,
   beirut1982Place,
+  kargil1999Place,
+  iranHostage1979Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -3086,6 +3224,8 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...khorramshahr1980PlaceLinks,
   ...belgrade1999PlaceLinks,
   ...beirut1982PlaceLinks,
+  ...kargil1999PlaceLinks,
+  ...iranHostage1979PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
