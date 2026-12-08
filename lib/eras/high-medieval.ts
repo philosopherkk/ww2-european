@@ -78,6 +78,14 @@ import {
   kiev1240,
   batuKhan,
   baghdad1258,
+  antoku,
+  bremule1119,
+  danNoUra1185,
+  kirina1235,
+  louisVi,
+  sumanguru,
+  sundiata,
+  yoritomo,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -757,6 +765,22 @@ const palermo1072Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'palermo_1072_place', eventId: 'palermo_1072', at: 0 }],
 };
 
+const kirina1235Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'kirina_1235_place',
+    name: 'Kirina',
+    from: '1235',
+    to: '1235',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Mali',
+    summary: 'In 1235 Sundiata defeated Sumanguru at Kirina, the town in Mali where their armies met.',
+    waypoints: [{ name: 'Kirina', lat: 12.3082653, lng: -8.1514478 }],
+    sources: kirina1235.sources,
+  },
+  links: [{ lineId: 'kirina_1235_place', eventId: 'kirina_1235', at: 0 }],
+};
+
 const jerusalem1244Point = battlePoint(
   'jerusalem_1244_place',
   'Jerusalem',
@@ -1105,6 +1129,33 @@ export const HIGH_MEDIEVAL = {
       lines: [palermo1072Point.line],
       figures: [],
       links: palermo1072Point.links,
+    },
+    {
+      id: 'kirina-1235',
+      title: 'Battle of Kirina',
+      monthLabel: '1235',
+      events: [kirina1235],
+      lines: [kirina1235Point.line],
+      figures: [sundiata, sumanguru],
+      links: kirina1235Point.links,
+    },
+    {
+      id: 'dan-no-ura-1185',
+      title: 'Battle of Dan-no-ura',
+      monthLabel: '1185',
+      events: [danNoUra1185],
+      lines: [],
+      figures: [antoku, yoritomo],
+      links: [],
+    },
+    {
+      id: 'bremule-1119',
+      title: 'Battle of Brémule',
+      monthLabel: '1119',
+      events: [bremule1119],
+      lines: [],
+      figures: [henryIEngland, louisVi],
+      links: [],
     },
   ] as EraEpisode[],
 };

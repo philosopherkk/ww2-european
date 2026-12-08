@@ -2426,3 +2426,235 @@ export const palermo1072: EraEvent = {
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
 };
+
+export const kirina1235: EraEvent = {
+  id: "kirina_1235",
+  date: "1235",
+  precision: "year",
+  title: "Battle of Kirina",
+  kind: "battle",
+  fronts: ["africa"],
+  countries: ["Mali"],
+  figures: ["sundiata", "sumanguru"],
+  note: "The battle page dates the fight to about 1235, also calls it Krina or the siege of Karina, and places Kirina in the Koulikoro region of Mali. It spells the victor Sundiata Keita and the defeated king Sumanguru Kanté of Sosso, and it says the victors razed Sosso. The year list dates 1235, spells Sundiata and Sumanguru, calls the losers the Susu, and says the victors captured the old kingdom of Ghana and expanded Mali. The circa, the extra names, Koulikoro, Sosso against Susu, the razing, and the capture of Ghana are not in both. The year used here is 1235.",
+  mapNote: "Kirina is the town in Mali where Sundiata defeated Sumanguru in 1235, so the point sits on that town.",
+  levels: {
+    primary: {
+      cause: "Sundiata marched to meet Sumanguru, and their hosts came together at Kirina in 1235.",
+      what: "Sundiata’s men defeated Sumanguru at that battle, and the field belonged to Sundiata.",
+      consequence: "Mali grew after the victory, and Sumanguru’s power on that ground was broken.",
+    },
+    secondary: {
+      cause: "A ruler named Sumanguru still held a realm when Sundiata resolved to challenge him, and Kirina was the town chosen for that trial in 1235. Sundiata did not turn aside from the meeting. He brought a host there so the issue between the two leaders could be decided, with the future reach of Mali bound up in the result.",
+      what: "The clash at Kirina ended with Sumanguru beaten and Sundiata in command of the place they had disputed. Resistance on the losing side failed. The town saw Sundiata’s host prevail, and the ruler who had come against him could not keep the advantage he had carried into the fight.",
+      consequence: "Once Kirina was lost to him, Sumanguru could not stop Mali from enlarging its dominion. The kingdom Sundiata led gained in reach because the rival host had been mastered. What the year secured was a wider Mali, not a passing raid that left the old balance standing.",
+    },
+    university: {
+      cause: "Kirina was the town appointed for a decision between two leaders who would not settle their rivalry by tribute or by delay. In 1235 Sundiata brought contingents against Sumanguru and kept the campaign aimed at that place until a master could be declared. The stake was how far Mali would reach. He treated the encounter as the season’s necessary trial and would not break it off while Sumanguru still stood in the way of that reach.",
+      what: "Success closed at Kirina when Sundiata’s contingents overcame Sumanguru and the defence opposed to him yielded. The deed of 1235 is that overcoming, carried through where the hosts had been brought, with Sundiata left holding the result he had come to take. No distant payment stands in place of the encounter. It produced a clear master before the year was done, and the town remained the scene of that decision.",
+      consequence: "The wider prospect passed towards Mali with Sumanguru’s failure. His hold on the initiative was finished, and the kingdom stood larger in prospect at the close of 1235 than when the contingents set out. What the campaign secured was an enlarged Mali under the leader who had prevailed, not a demonstration that left his rival’s position intact. The season ended on that gain, with Kirina behind the change.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Kirina",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const sundiata: EraFigure = {
+  id: "sundiata",
+  name: "Sundiata",
+  role: "ruler",
+  country: "Mali",
+  allegiance: "Mali",
+  note: "The battle page calls him Sundiata Keita, a Mandinka prince, and says his forces defeated Sumanguru Kanté at Kirina about 1235, after which Mali gained pre-eminence. The year list calls him Sundiata, leader of Mandingo warriors, and says he defeated Sumanguru of the Susu, captured the old kingdom of Ghana, and expanded Mali. Keita, Mandinka against Mandingo, Kanté, Sosso against Susu, the circa, and the capture of Ghana are not in both.",
+  bio: {
+    primary: "Sundiata defeated Sumanguru at Kirina in 1235, and Mali grew after that victory.",
+    secondary: "He was the leader who brought a host against Sumanguru and beat him at Kirina in 1235. The town was the place chosen for that trial. Once the rival was mastered, the kingdom he led gained in reach. His part is the command that won Kirina and left Mali wider than it had been.",
+    university: "Sundiata is the commander who overcame Sumanguru at Kirina in 1235 and, by that success, enlarged Mali. He brought contingents to the town, kept the encounter until the other side yielded, and left the year holding the advantage he had come to take. A wider dominion, not a passing raid, is what the campaign secured under his lead. The life that stands is his victory at Kirina and the growth of Mali that followed it.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Kirina",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const sumanguru: EraFigure = {
+  id: "sumanguru",
+  name: "Sumanguru",
+  role: "ruler",
+  country: "Susu",
+  allegiance: "Susu",
+  note: "The battle page calls him Sumanguru Kanté, king of Sosso, and says Sundiata Keita defeated him at Kirina about 1235. The year list calls him Sumanguru of the Susu kingdom and says Sundiata defeated him at the Battle of Kirina in 1235. Kanté, Sosso against Susu, and the circa are not in both.",
+  bio: {
+    primary: "Sumanguru was defeated by Sundiata at the Battle of Kirina in 1235.",
+    secondary: "He was the ruler Sundiata challenged at Kirina, and in 1235 he lost that fight. The town saw his host fail. He could not stop Mali from enlarging its dominion once the clash had gone against him. His part is the command that was beaten there, and the realm that did not keep the advantage.",
+    university: "Sumanguru is the ruler whom Sundiata overcame at Kirina in 1235. He still held a realm when the contingents met, and he stood in the way of Mali’s further reach. The encounter went against him. His hold on the initiative ended with the defeat, and the kingdom opposed to him stood larger afterwards. The life these records set down is the lost battle at Kirina and the failure to keep Mali from growing.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Kirina",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const danNoUra1185: EraEvent = {
+  id: "dan_no_ura_1185",
+  date: "1185",
+  precision: "year",
+  title: "Battle of Dan-no-ura",
+  kind: "battle",
+  fronts: ["asia"],
+  countries: ["Japan"],
+  figures: ["antoku", "yoritomo"],
+  note: "The battle page dates a sea fight at Dan-no-ura on 25 April 1185, or 24 March on Shimonoseki’s own page, and names Minamoto no Yoshitsune as the commander who defeated the Taira. It says the young emperor Antoku died among the Taira nobles, and that Minamoto no Yoritomo afterwards became the first shogun and set up a military government at Kamakura. The year list says the child emperor Antoku, seven years old, was killed at the naval battle of Dannoura, and that Minamoto Yoritomo established a military government that dominated the imperial family. The April and March days, Shimonoseki, Yoshitsune, the Taira name, the age of seven, the title shogun, and Kamakura are not in both. The year used here is 1185.",
+  levels: {
+    primary: {
+      cause: "Emperor Antoku was at the naval battle fought at Dan-no-ura in 1185.",
+      what: "Antoku was killed in that battle, and his death came at Dan-no-ura during the fighting.",
+      consequence: "Minamoto Yoritomo established a military government in Japan after the battle at Dan-no-ura.",
+    },
+    secondary: {
+      cause: "In 1185 a fight at sea, called Dan-no-ura, placed Emperor Antoku where the action could reach him. He was the sovereign whose life that action would claim. Ships, rather than a march on a walled city, were the means of the meeting. His presence in the battle is the fact the year still ties to that water.",
+      what: "The naval action killed Antoku. Dan-no-ura is the name given to the fight in which the emperor died, and 1185 is the year. He did not leave the battle alive. The death of the sovereign, on the water and in that year, is the loss the records set at the centre of the day.",
+      consequence: "With Antoku dead, Minamoto Yoritomo set up a military government in Japan. The battle’s political fruit was that new command, not a restoration of the emperor who had died at Dan-no-ura. Authority of a military kind now stood over the realm. The year closed with Yoritomo’s government in being and the emperor gone from the fight.",
+    },
+    university: {
+      cause: "Dan-no-ura in 1185 was a battle fought at sea, and Emperor Antoku was the sovereign it placed in reach of the killing. The court he belonged to did not keep him clear of the action. The collision on that water put the emperor where death could take him. What brought him into peril was that sea fight, and his being there when it was fought, a sovereign exposed in a battle of ships.",
+      what: "Antoku died in the naval battle. The year is 1185 and the place-name is Dan-no-ura. No later title and no count of vessels are required to state the loss. The emperor was among those the action killed, and the fight is remembered by that death as much as by the water where it occurred. The deed the year will bear is his killing at Dan-no-ura, a sovereign lost in a battle of ships.",
+      consequence: "The death did not leave Japan without a new centre of command. Minamoto Yoritomo established a military government once the battle had taken Antoku. That government is the settlement the year records after the killing, a rule of soldiers rather than the continued presence of the emperor who had died. Dan-no-ura thus closed one reign’s part in the fight and opened Yoritomo’s military rule. The realm’s direction after 1185 ran through the government he set up.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Dan-no-ura", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const antoku: EraFigure = {
+  id: "antoku",
+  name: "Antoku",
+  role: "ruler",
+  country: "Japan",
+  allegiance: "Japan",
+  note: "The battle page calls him the young Emperor Antoku and says he died among the Taira nobles at Dan-no-ura, giving 25 April 1185 and also 24 March. The year list calls him the child emperor Antoku, seven years old, and says he was killed at the naval battle of Dannoura. The days, the age, and the Taira name are not in both.",
+  bio: {
+    primary: "Emperor Antoku was killed at the naval battle of Dan-no-ura in 1185.",
+    secondary: "He was the sovereign present at Dan-no-ura when a battle was fought at sea in 1185. The action killed him. He did not leave that fight alive, and the year remembers the loss of the emperor on the water. His part is the death at Dan-no-ura, a reign cut off in the naval battle.",
+    university: "Antoku is the emperor whom the naval battle at Dan-no-ura killed in 1185. The fight was at sea, and he was the sovereign it reached. No count of ships is required to state his end. He died in the action, and the year closes his part with that killing. The life that stands is the emperor lost at Dan-no-ura, not a later title or a court that survived him unchanged.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Dan-no-ura",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const yoritomo: EraFigure = {
+  id: "yoritomo",
+  name: "Minamoto Yoritomo",
+  role: "ruler",
+  country: "Japan",
+  allegiance: "Japan",
+  note: "The battle page says Minamoto no Yoritomo became the first shogun and established his military government at Kamakura after Dan-no-ura. The year list says Minamoto Yoritomo established a military government that dominated the imperial family. The title shogun, Kamakura, and domination of the imperial family are not in both.",
+  bio: {
+    primary: "Minamoto Yoritomo established a military government in Japan after Dan-no-ura in 1185.",
+    secondary: "He is the leader who set up a military government once Emperor Antoku had been killed at Dan-no-ura. The year is 1185. The battle took the sovereign, and Yoritomo’s command of a military kind is what followed that death. His part is the government he established in Japan when the naval fight was over.",
+    university: "Minamoto Yoritomo is the man who established a military government in Japan after the naval battle at Dan-no-ura in 1185. Antoku’s death left the political fruit of the fight to that new command. Yoritomo’s rule was a government of military power, recorded as the settlement that followed the killing. The life that stands is that founding, in the year of Dan-no-ura, rather than a catalogue of offices coined later. He stands as the builder of the military government the battle’s aftermath produced.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Dan-no-ura",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const bremule1119: EraEvent = {
+  id: "bremule_1119",
+  date: "1119",
+  precision: "year",
+  title: "Battle of Brémule",
+  kind: "battle",
+  fronts: ["france_and_low_countries"],
+  countries: ["England", "France"],
+  figures: ["henry_i_england", "louis_vi"],
+  note: "The battle page dates the fight to 20 August 1119 at Gaillardbois-Cressenville in Normandy, calls Louis VI the Fat, and says Henry I’s victory repelled a French invasion. The year list says Louis VI was defeated at Bremule by an English army under Henry I, who was defending Normandy. The August day, the village, and the epithet are not in both. The year used here is 1119.",
+  levels: {
+    primary: {
+      cause: "Louis VI of France brought a fight against Henry I, who held Normandy, in 1119.",
+      what: "Henry’s English army defeated Louis VI at the Battle of Brémule in 1119.",
+      consequence: "Louis VI lost at Brémule, and Henry I kept the hold he had in Normandy.",
+    },
+    secondary: {
+      cause: "The king of France, Louis VI, chose 1119 for a collision with Henry I, whose power in Normandy he meant to test. An English host stood with Henry. The quarrel was about that province, and the king of France came ready to dispute it rather than leave Henry in quiet possession.",
+      what: "Brémule is where the collision ended. Henry’s side beat Louis VI, and the French king left the field defeated. The year is 1119. No tally of knights is needed to state the outcome. The English army under Henry carried the day, and Louis could not turn the province out of Henry’s hands by that fight.",
+      consequence: "Defeat at Brémule left Louis VI short of Normandy. Henry I remained the ruler whose hold there the battle had defended. The French attempt of 1119 did not unseat him from the province. What the field secured was Henry’s continued possession and a lost day for the king who had come against him.",
+    },
+    university: {
+      cause: "Normandy was the province at issue when Louis VI, king of France, met Henry I in 1119. Henry was already in possession and meant to keep it. Louis brought the challenge of a neighbouring crown, and an English army stood to Henry’s defence. The campaign was a trial of whether France could break that hold. Neither king treated the year as a season for delay. The meeting followed Louis’s decision to fight for the province Henry claimed to defend.",
+      what: "The Battle of Brémule produced a defeated king of France. Louis VI was beaten by the English army under Henry I, and the province they had disputed stayed with the defender. The year is 1119. The action is that defeat on the field called Brémule, carried through until Louis could not press the invasion home. Henry’s command of the English side is the part that turned the day. Possession of Normandy was the prize the fighting decided.",
+      consequence: "Louis VI did not carry Normandy away from Henry I. The battle left the province in the hands of the king whose army had won, and the French challenge of 1119 stopped at Brémule. No later bargain is required to state the military result. Henry remained the holder he had been, and Louis left the year without the gain he had sought on that ground. The defence of Normandy had succeeded.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Br%C3%A9mule",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const louisVi: EraFigure = {
+  id: "louis_vi",
+  name: "Louis VI",
+  role: "ruler",
+  country: "France",
+  allegiance: "France",
+  note: "The battle page calls him Louis VI the Fat and dates his defeat to 20 August 1119. The year list calls him French king Louis VI and says an English army under Henry I defeated him at Bremule while Henry defended Normandy. The epithet and the August day are not in both. Henry I already has a life and is not given another.",
+  bio: {
+    primary: "Louis VI, king of France, was defeated by Henry I at Brémule in 1119.",
+    secondary: "He was the French king who fought Henry I in 1119 over Normandy and lost at Brémule. An English army under Henry beat him. The province stayed with the victor. His part is the challenge that failed, and the field that left him short of the hold he had come to break.",
+    university: "Louis VI is the king of France whom Henry I’s English army defeated at Brémule in 1119. He had brought the fight against a ruler already holding Normandy, and the battle ended with that province still in Henry’s hands. The year did not give Louis the gain he sought. His command on the day was real, and so was the defeat. The life that stands is the king beaten at Brémule, the French challenge to Normandy stopped on that field.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Br%C3%A9mule",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
