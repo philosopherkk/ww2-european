@@ -1414,8 +1414,34 @@ export const LATE_MEDIEVAL_OPENING_BATTLE_LINES: EraLine[] = [
   harfleurAzincourt1415,
 ];
 
+const bamburghHalidon1333: EraLine = {
+  id: 'bamburgh_halidon_1333',
+  name: 'Scottish march from Bamburgh to Halidon Hill',
+  from: '1333-07-19',
+  to: '1333-07-19',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Scotland',
+  summary:
+    'Douglas marched to Bamburgh, then brought the Scottish army to Halidon Hill, where Edward III defeated the Scots on 19 July 1333.',
+  waypoints: [
+    { name: 'Bamburgh', lat: 55.6074722, lng: -1.7141346 },
+    { name: 'Halidon Hill', lat: 55.7869057, lng: -2.0513887 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Halidon_Hill', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/scottish-war-of-independence/battle-of-halidon-hill/', publisher: 'British Battles' },
+  ],
+};
+
+const bamburghHalidon1333Links: EraLink[] = [
+  { lineId: 'bamburgh_halidon_1333', eventId: 'halidon_hill_1333', at: 0 },
+  { lineId: 'bamburgh_halidon_1333', eventId: 'halidon_hill_1333', at: 1 },
+];
+
 export const LATE_MEDIEVAL_ROUND3_LINES: EraLine[] = [
   halidonPlace,
+  bamburghHalidon1333,
   valognesFormigny1450,
   saintLoFormigny1450,
   portsmouthCherbourg1450,
@@ -1426,6 +1452,7 @@ export const LATE_MEDIEVAL_ROUND3_LINES: EraLine[] = [
 export const LATE_MEDIEVAL_ROUND3_LINKS: EraLink[] = [
   { lineId: 'halidon_hill_1333_place', eventId: 'halidon_hill_1333', at: 0 },
   { lineId: 'halidon_hill_1333_place', eventId: 'halidon_hill_1333', at: 1 },
+  ...bamburghHalidon1333Links,
   ...valognesFormignyLinks,
   { lineId: 'saint_lo_formigny_1450', eventId: 'formigny_1450', at: 0 },
   { lineId: 'saint_lo_formigny_1450', eventId: 'formigny_1450', at: 1 },
@@ -1549,6 +1576,56 @@ export const poitiersBordeaux1356: EraLine = {
 export const poitiersBordeaux1356Links: EraLink[] = [
   { lineId: 'poitiers_bordeaux_1356', eventId: 'poitiers_1356', at: 0 },
   { lineId: 'poitiers_bordeaux_1356', eventId: 'poitiers_1356', at: 1 },
+];
+
+export const toursPoitiers1356: EraLine = {
+  id: 'tours_poitiers_1356',
+  name: 'English retreat from Tours to Poitiers',
+  from: '1356-09-19',
+  to: '1356-09-19',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'England',
+  summary:
+    'The Black Prince’s army reached the Loire at Tours, marched south, and on 19 September 1356 was brought to battle near Poitiers.',
+  waypoints: [
+    { name: 'Tours', lat: 47.3900474, lng: 0.6889268 },
+    { name: 'Poitiers', lat: 46.5802596, lng: 0.340196 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Poitiers', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Battle_of_Poitiers', publisher: 'New World Encyclopedia' },
+  ],
+};
+
+export const toursPoitiers1356Links: EraLink[] = [
+  { lineId: 'tours_poitiers_1356', eventId: 'poitiers_1356', at: 0 },
+  { lineId: 'tours_poitiers_1356', eventId: 'poitiers_1356', at: 1 },
+];
+
+export const chartresPoitiers1356: EraLine = {
+  id: 'chartres_poitiers_1356',
+  name: 'French pursuit from Chartres to Poitiers',
+  from: '1356-09-19',
+  to: '1356-09-19',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'France',
+  summary:
+    'King John II’s army gathered at Chartres, pursued the Black Prince south, and caught the English near Poitiers on 19 September 1356.',
+  waypoints: [
+    { name: 'Chartres', lat: 48.4438601, lng: 1.4881434 },
+    { name: 'Poitiers', lat: 46.5802596, lng: 0.340196 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Poitiers', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Battle_of_Poitiers', publisher: 'New World Encyclopedia' },
+  ],
+};
+
+export const chartresPoitiers1356Links: EraLink[] = [
+  { lineId: 'chartres_poitiers_1356', eventId: 'poitiers_1356', at: 0 },
+  { lineId: 'chartres_poitiers_1356', eventId: 'poitiers_1356', at: 1 },
 ];
 
 export const aljubarrota1385Place: EraLine = {
