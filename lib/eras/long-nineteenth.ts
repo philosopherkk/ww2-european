@@ -197,6 +197,18 @@ import {
   orthez1814,
   orthez1814Place,
   orthez1814Links,
+  toulouse1814,
+  toulouse1814Place,
+  toulouse1814Links,
+  ciudadRodrigo1812,
+  ciudadRodrigo1812Place,
+  ciudadRodrigo1812Links,
+  barrie,
+  ferozeshah1845,
+  ferozeshah1845Place,
+  ferozeshah1845Links,
+  henryHardinge,
+  lalSingh,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -706,6 +718,16 @@ const round15: EraEpisode = {
   links: [...rolica1808Links, ...fuentes1811Links, ...orthez1814Links],
 };
 
+const round16: EraEpisode = {
+  id: 'long-nineteenth-round16',
+  title: 'Ciudad Rodrigo, Toulouse, and Ferozeshah',
+  monthLabel: 'January 1812 – December 1845',
+  events: [ciudadRodrigo1812, toulouse1814, ferozeshah1845],
+  lines: [ciudadRodrigo1812Place, toulouse1814Place, ferozeshah1845Place],
+  figures: [barrie, henryHardinge, lalSingh],
+  links: [...ciudadRodrigo1812Links, ...toulouse1814Links, ...ferozeshah1845Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16] as EraEpisode[],
 };

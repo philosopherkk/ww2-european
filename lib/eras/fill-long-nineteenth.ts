@@ -3962,3 +3962,210 @@ export const orthez1814Place: EraLine = {
 export const orthez1814Links: EraLink[] = [
   { lineId: 'orthez_1814_place', eventId: 'orthez_1814', at: 0 },
 ];
+
+export const toulouse1814: EraEvent = {
+  id: 'toulouse_1814',
+  date: '1814-04-10',
+  precision: 'day',
+  title: 'Battle of Toulouse',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Britain', 'Portugal', 'Spain', 'France'],
+  figures: ['duke_of_wellington', 'soult'],
+  note: 'One page dates the battle April 10, 1814, and says Soult retreated from that city. The other dates it 10 April 1814 and says he marched his army out of Toulouse to join Suchet at Carcassonne. Carcassonne, a wounded count, and a royalist welcome are not shared. Strengths differ and are not repeated.',
+  mapNote: 'Toulouse, in south-western France, where the Marquess of Wellington’s British, Portuguese, and Spanish troops fought Marshal Soult on 10 April 1814.',
+  levels: {
+    primary: {
+      cause: 'During the Peninsular War the Marquess of Wellington brought British, Portuguese, and Spanish soldiers against Marshal Soult at the French city of Toulouse.',
+      what: 'On 10 April 1814 those soldiers and Soult’s French army fought at Toulouse in south-western France.',
+      consequence: 'Soult’s army left Toulouse after the battle and no longer held the city.',
+    },
+    secondary: {
+      cause: 'Allied columns under Wellington had carried the fighting out of Spain and up to Toulouse by the spring of 1814, while Soult still kept an army at that southern place. British, Portuguese, and Spanish regiments formed the attacking host. The opening was a chosen engagement on the approaches, rather than a patrol clash along a highway.',
+      what: 'The engagement fell on 10 April 1814. Wellington’s regiments attacked around Toulouse, and Soult’s men stood to receive them along the edge of the city. The French army met that attack, and the fighting ran through the day. The action on that date is that attack and that stand.',
+      consequence: 'Once the engagement ended, Soult did not remain in possession of Toulouse. His army marched off from the place. Wellington’s host was left as the force there. The result is the French departure from the city they had defended through that April day.',
+    },
+    university: {
+      cause: 'The April fighting at Toulouse sits in the last season of the war Wellington was waging in the south-west of France. He chose to attack the army Soult commanded, instead of leaving that army in possession of a major southern city. British, Portuguese, and Spanish contingents made up the attacking side, and the French command remained the defending side. The decision to force a battle there, on 10 April 1814, is what brought the armies together.',
+      what: 'Fighting occupied 10 April 1814 and was centred on Toulouse. Wellington directed the attack. Soult directed the defence. The French army was brought to action beside the city and did not turn the attacking troops back. Redoubts and suburbs framed the ground on which the corps closed, and the contest ran until the light failed. What the day amounted to was a pitched battle at Toulouse between those two commanders.',
+      consequence: 'Soult’s command gave up Toulouse after the action. The French army moved away, and the city was no longer held by the side that had defended it that morning. Wellington’s troops were the force associated with the place once that withdrawal was complete. South-western France no longer had Soult’s men standing in the city. The close of 10 April 1814 is that French loss of Toulouse.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Toulouse_(1814)', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-toulouse/', publisher: 'British Battles' },
+  ],
+};
+
+export const toulouse1814Place: EraLine = {
+  id: 'toulouse_1814_place',
+  name: 'Toulouse',
+  from: '1814-04-10',
+  to: '1814-04-10',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Britain',
+  summary: 'On 10 April 1814 the Marquess of Wellington’s British, Portuguese, and Spanish troops fought Marshal Soult at Toulouse in south-western France.',
+  waypoints: [{ name: 'Toulouse', lat: 43.6044638, lng: 1.4442433 }],
+  sources: toulouse1814.sources,
+};
+
+export const toulouse1814Links: EraLink[] = [
+  { lineId: 'toulouse_1814_place', eventId: 'toulouse_1814', at: 0 },
+];
+
+export const ciudadRodrigo1812: EraEvent = {
+  id: 'ciudad_rodrigo_1812',
+  date: '1812-01-19',
+  precision: 'day',
+  title: 'Siege of Ciudad Rodrigo',
+  kind: 'siege',
+  fronts: ['iberia'],
+  countries: ['Britain', 'Portugal', 'France'],
+  figures: ['duke_of_wellington', 'barrie'],
+  note: 'One page dates an investment from 7 to 20 January 1812 and gives the French commander the personal name Jean Léonard. The other dates the storm on 19 January 1812 and calls him General Barrié. The shared day is the storm. Strengths are not the same and are not repeated.',
+  mapNote: 'Ciudad Rodrigo, in western Spain near the Portuguese border, where Lord Wellington’s British and Portuguese troops stormed General Barrié’s French garrison on 19 January 1812.',
+  levels: {
+    primary: {
+      cause: 'Lord Wellington led British and Portuguese troops against General Barrié’s French garrison in the fortified city of Ciudad Rodrigo.',
+      what: 'On 19 January 1812 those troops stormed Ciudad Rodrigo, in western Spain near the Portuguese border.',
+      consequence: 'The French garrison surrendered the city, and Wellington’s army held Ciudad Rodrigo.',
+    },
+    secondary: {
+      cause: 'Wellington chose to invest a walled Spanish city close to Portugal, rather than leave a French garrison across his road. General Barrié commanded the men inside Ciudad Rodrigo. British and Portuguese soldiers were the troops he brought up for the operation. The undertaking was a siege that would end in an assault, not an encounter in open country.',
+      what: 'The assault was delivered on the evening of 19 January 1812. British infantry went in against the defenders Barrié commanded, and those defenders were overcome. The walled city was entered that night, and the French hold on the walls failed. Wellington’s soldiers were inside Ciudad Rodrigo before the night was out.',
+      consequence: 'Barrié’s men did not keep Ciudad Rodrigo. The garrison gave up the fortress, and the place ceased to be a French-held post on the Portuguese frontier. Wellington’s British and Portuguese soldiers were in possession after the night of 19 January 1812.',
+    },
+    university: {
+      cause: 'The operation against Ciudad Rodrigo was Wellington’s decision to reduce a border stronghold in western Spain before pushing deeper into the peninsula. An Anglo-Portuguese force was assembled for that purpose outside the walls, and the imperial officer inside was Barrié. Leaving the stronghold untaken would have left a hostile post on the road from Portugal. The cause is that choice to attack the walled town in January 1812.',
+      what: 'On 19 January 1812 the attack became a night assault. Wellington’s men entered Ciudad Rodrigo through the works and overcame the imperial troops under Barrié. The city, which had been held for France, was taken in the course of that evening. Columns passed the broken masonry and reached the streets. The action was the capture of the city from its French defenders. The fortress changed hands that night.',
+      consequence: 'France no longer held Ciudad Rodrigo once the night assault of 19 January 1812 had succeeded. Barrié’s command inside the walls ended in surrender, and the Anglo-Portuguese army occupied the stronghold. The border post that had covered the road from Portugal passed to Wellington. That change of hands is the result of the siege, and the fortress was no longer French. British and Portuguese troops remained in the captured city.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Ciudad_Rodrigo_(1812)', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/storming-of-ciudad-rodrigo/', publisher: 'British Battles' },
+  ],
+};
+
+export const barrie: EraFigure = {
+  id: 'barrie',
+  name: 'Barrié',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One page gives the personal name Jean Léonard Barrié. The other calls him General Barrié. The life keeps the surname and the command of the garrison that lost Ciudad Rodrigo.',
+  bio: {
+    primary: 'General Barrié commanded the French garrison of Ciudad Rodrigo when Lord Wellington’s British and Portuguese troops stormed the city on 19 January 1812.',
+    secondary: 'The officer over the imperial troops shut inside the Spanish border fortress was Barrié. Wellington sent British and Portuguese soldiers against those walls, and on the evening of 19 January 1812 the assault carried the place. Defence of the works failed, and the men he led gave the city up.',
+    university: 'Barrié is the imperial commander whose soldiers held Ciudad Rodrigo until Wellington’s night attack on 19 January 1812 broke in. The Anglo-Portuguese columns entered the streets and the French defence collapsed. His authority ended when the stronghold surrendered. What remains of his part in the war is that lost command of the border fortress. Wellington’s soldiers held the streets after the garrison gave way, and France no longer possessed the city.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Ciudad_Rodrigo_(1812)', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/storming-of-ciudad-rodrigo/', publisher: 'British Battles' },
+  ],
+};
+
+export const ciudadRodrigo1812Place: EraLine = {
+  id: 'ciudad_rodrigo_1812_place',
+  name: 'Ciudad Rodrigo',
+  from: '1812-01-19',
+  to: '1812-01-19',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Britain',
+  summary: 'On 19 January 1812 Lord Wellington’s British and Portuguese troops stormed Ciudad Rodrigo and took the city from General Barrié’s French garrison.',
+  waypoints: [{ name: 'Ciudad Rodrigo', lat: 40.5974852, lng: -6.5337192 }],
+  sources: ciudadRodrigo1812.sources,
+};
+
+export const ciudadRodrigo1812Links: EraLink[] = [
+  { lineId: 'ciudad_rodrigo_1812_place', eventId: 'ciudad_rodrigo_1812', at: 0 },
+];
+
+export const ferozeshah1845: EraEvent = {
+  id: 'ferozeshah_1845',
+  date: '1845-12-21',
+  precision: 'day',
+  title: 'Battle of Ferozeshah',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Britain', 'Sikh Empire'],
+  figures: ['hugh_gough', 'henry_hardinge', 'lal_singh', 'tej_singh'],
+  note: 'One page heads the date as 21–22 December 1845. The other heads it as 22 December 1845 and also describes the fighting on 21 December. Both name the village of Ferozeshah in the Punjab and the same four commanders. Strengths differ widely and are not repeated.',
+  mapNote: 'The village of Ferozeshah in the Punjab, where Sir Hugh Gough and Sir Henry Hardinge fought Lal Singh and Tej Singh on 21 and 22 December 1845.',
+  levels: {
+    primary: {
+      cause: 'Sir Hugh Gough and Sir Henry Hardinge led British and Bengal troops against Lal Singh and Tej Singh at Ferozeshah in the Punjab.',
+      what: 'On 21 and 22 December 1845 the armies fought at the village of Ferozeshah.',
+      consequence: 'The British and Bengal army defeated the Sikh force and remained in possession of Ferozeshah.',
+    },
+    secondary: {
+      cause: 'In the opening campaign of the Sikh war, Gough and Hardinge brought a British and Bengal army to the village of Ferozeshah, where Lal Singh and Tej Singh had drawn up their camp. The Sikh commanders stood on fortified ground in the Punjab. The meeting was a set battle for that camp, not a brush between patrols on the road.',
+      what: 'The fighting covered 21 December 1845 and the following day. Gough opened an attack on the Sikh position at Ferozeshah, with Hardinge present in the direction of the army. Lal Singh’s men and Tej Singh’s men received that attack across two days. The course of the battle is that two-day assault on the village camp.',
+      consequence: 'The Sikh army did not keep Ferozeshah. Gough’s British and Bengal troops won the field, and the village remained with them when the second day’s fighting closed on 22 December 1845. The Sikh commanders left the attacking army in possession. The result is a British success at that village.',
+    },
+    university: {
+      cause: 'Ferozeshah was the second collision of the war on the Punjab frontier in December 1845. Gough, commander of the Bengal force, and Hardinge, the Governor-General, took their British and Bengal regiments against a Sikh camp held by Lal Singh and Tej Singh. The Sikh side had fortified the village. The cause of the battle is that decision to attack the camp rather than wait it out.',
+      what: 'Action began on 21 December 1845 and continued into 22 December. The British and Bengal regiments assaulted the fortified camp at the village, and the Sikh troops answered through both afternoons. Hardinge shared the direction of the attacking army with Gough. Lal Singh and Tej Singh were the Sikh leaders opposite them. Smoke and close fighting hung over the village. The engagement was a two-day fight rather than a single short charge.',
+      consequence: 'By the close of 22 December 1845 the attacking army had the better of the field at Ferozeshah. The Sikh leaders did not retain the village, and the British and Bengal force was the side left holding it. Gough and Hardinge remained with that victorious force on the Punjab ground. The outcome of the two days is a British victory at the village. The Sikh camp was lost.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ferozeshah', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/first-sikh-war/battle-of-ferozeshah/', publisher: 'British Battles' },
+  ],
+};
+
+export const henryHardinge: EraFigure = {
+  id: 'henry_hardinge',
+  name: 'Sir Henry Hardinge',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'One page styles him Governor-General Sir Henry Hardinge. The other styles him General Sir Henry Hardinge and also calls him Governor General. The life keeps Sir Henry Hardinge and his part with Gough at Ferozeshah.',
+  bio: {
+    primary: 'Sir Henry Hardinge served with Sir Hugh Gough over the British and Bengal army that fought Lal Singh and Tej Singh at Ferozeshah on 21 and 22 December 1845.',
+    secondary: 'Hardinge stood beside Gough while a British and Bengal force attacked the Sikh camp at the Punjab village of Ferozeshah. The struggle ran through 21 December 1845 and the next day, against Lal Singh and Tej Singh, and ended with the attackers still on the ground. His share was that joint direction of the winning side.',
+    university: 'As Governor-General, Hardinge went to the December collision in the Punjab with the Bengal commander-in-chief. He took part in handling the regiments that assaulted an entrenched Sikh position on the first afternoon and again after dawn next morning. The opposing chiefs were Lal Singh and Tej Singh. When the firing died away, the attackers still occupied Ferozeshah, and that success is the work attached to his name for those two days.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ferozeshah', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/first-sikh-war/battle-of-ferozeshah/', publisher: 'British Battles' },
+  ],
+};
+
+export const lalSingh: EraFigure = {
+  id: 'lal_singh',
+  name: 'Lal Singh',
+  role: 'commander',
+  country: 'Sikh Empire',
+  allegiance: 'Sikh Empire',
+  note: 'Both pages name Lal Singh with Tej Singh over the Sikh side at Ferozeshah. A count of his men appears on one page only and is not repeated.',
+  bio: {
+    primary: 'Lal Singh commanded Sikh troops at the village of Ferozeshah, where Sir Hugh Gough and Sir Henry Hardinge attacked on 21 and 22 December 1845.',
+    secondary: 'Lal Singh was a Sikh commander at Ferozeshah in the Punjab, with Tej Singh also named over the camp. On 21 and 22 December 1845 the British and Bengal army under Gough and Hardinge attacked that camp and defeated it. His part was command on the side that lost the village.',
+    university: 'Lal Singh is named among the Sikh chiefs who tried to hold a fortified camp at Ferozeshah against the December attack. Tej Singh is named with him. The assault opened on 21 December 1845 and continued the next morning, and the British and Bengal regiments under Gough and Hardinge won the ground. The camp was not recovered. His part in the war at that village is the command that failed to keep it.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ferozeshah', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/first-sikh-war/battle-of-ferozeshah/', publisher: 'British Battles' },
+  ],
+};
+
+export const ferozeshah1845Place: EraLine = {
+  id: 'ferozeshah_1845_place',
+  name: 'Ferozeshah',
+  from: '1845-12-21',
+  to: '1845-12-22',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Britain',
+  summary: 'On 21 and 22 December 1845 Sir Hugh Gough and Sir Henry Hardinge fought Lal Singh and Tej Singh at the village of Ferozeshah in the Punjab.',
+  waypoints: [{ name: 'Ferozeshah', lat: 30.8794539, lng: 74.7876219 }],
+  sources: ferozeshah1845.sources,
+};
+
+export const ferozeshah1845Links: EraLink[] = [
+  { lineId: 'ferozeshah_1845_place', eventId: 'ferozeshah_1845', at: 0 },
+];
