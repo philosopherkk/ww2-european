@@ -781,7 +781,228 @@ export const florentia406Place: EraLine = {
   sources: florentia_406.sources,
 };
 
+export const rome455: EraEvent = {
+  id: 'rome_455',
+  date: '0455-06',
+  precision: 'month',
+  title: 'Gaiseric sacks Rome',
+  kind: 'invasion',
+  fronts: ['italy'],
+  countries: ['Western Roman Empire', 'Vandals'],
+  figures: ['gaiseric'],
+  note: 'Wikipedia dates the sack from 2 to 16 June 455 and says the Vandals looted the city for two weeks. Britannica dates the capture and plundering to June 455 and does not print those days. Petronius Maximus, the broken betrothal, and the sailing from Carthage are on the battle page. Both name Gaiseric, the Vandals, and the plunder of Rome in that June.',
+  mapNote: 'Rome is the city Gaiseric captured and plundered in June 455. He already held Carthage, so the mark sits on the capital he took, not on a road from Africa.',
+  levels: {
+    primary: {
+      cause: 'Gaiseric, king of the Vandals and the Alans, held Roman Africa from Carthage after the treaty of 442.',
+      what: 'In June 455 the Vandal king captured Rome and his men plundered the city.',
+      consequence: 'The old capital was left stripped, and the African kingdom he already ruled was not given back.',
+    },
+    secondary: {
+      cause: 'A treaty in 442 had named the Vandals masters across a wide stretch of Roman Africa, with Carthage as the harbour from which their king could put ships to sea. That African base, not a first landing, is what stood behind the voyage to Italy.',
+      what: 'June 455 is the month of the capture. Rome was entered and plundered, valuables were stripped from the city, and residents were taken away with the loot. The month, the taking of the city, and the plundering are the raid itself.',
+      consequence: 'Nothing in the sack restored Africa to imperial control. The king kept the kingdom based on Carthage, and the capital he had stripped stayed the proof of how far those ships could reach, take a city, and cross back over the sea.',
+    },
+    university: {
+      cause: 'By the time ships left Africa for Italy, Vandal power was already a settled kingdom rather than a migrating band. The treaty of 442 had recognised their mastery over the proconsular province and neighbouring districts, and Carthage was the city they held. Gaiseric, king of the Vandals and the Alans, therefore brought against Rome a state that already possessed land, a capital, and a reason to cross the sea. The raid belongs to that established power.',
+      what: 'The action in June 455 was a capture followed by plundering. Rome was taken, stripped of valuables, and made to give up residents who were carried off. Days inside that month, the quarrel over a marriage, and the emperor who failed to hold the walls are not required for the course of the raid. What the taking contains is the entry, the loot, and the departure with what the city yielded.',
+      consequence: 'Africa did not change hands because Rome had been plundered. Carthage remained the Vandal seat, and the June raid became the exploit attached to the king who ruled from there. The western capital carried the loss. The African kingdom carried the spoils, and the proof that its ships could reach Italy and come home again. Later memory dated his fame from that month in 455.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sack_of_Rome_(455)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Gaiseric', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const gaiseric: EraFigure = {
+  id: 'gaiseric',
+  name: 'Gaiseric',
+  role: 'King of the Vandals and Alans',
+  country: 'Vandals',
+  allegiance: 'Vandals',
+  note: 'The day span 2 to 16 June, and the claim that the loot took two weeks, are on the battle page. Britannica and the life of Gaiseric give June 455 for the capture and plundering, the reign 428 to 477, the death at Carthage, and the defeats of Majorian in 460 and Basiliscus in 468.',
+  bio: {
+    primary: 'Gaiseric, king of the Vandals and the Alans from 428 to 477, took Roman Africa, plundered Rome in June 455, and died at Carthage.',
+    secondary: 'Gaiseric ruled the Vandals and the Alans from 428 until his death in 477. He conquered a large part of Roman Africa, captured Carthage, and in June 455 carried out the plunder of Rome. He then defeated Majorian in 460 and Basiliscus in 468. His son Huneric succeeded him.',
+    university: 'The kingship of Gaiseric runs from 428 to 477, and it is the reign in which the Vandals and the Alans became masters of Roman Africa. Carthage was the capital he took and the city in which he died. June 455 brought the capture and plundering of Rome, the exploit for which the reign was famous. Two later Roman efforts to overthrow him, Majorian’s in 460 and that of Basiliscus in 468, both failed. Huneric, his son, followed him on the throne. The life that those deeds make is an African king who struck the old capital and kept his kingdom.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Geiseric', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Gaiseric', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const rome455Place: EraLine = {
+  id: 'rome_455_place',
+  name: 'Rome',
+  from: '0455-06',
+  to: '0455-06',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Vandals',
+  summary: 'In June 455 Gaiseric’s Vandals captured Rome and plundered the city.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: rome455.sources,
+};
+
+export const naissus269: EraEvent = {
+  id: 'naissus_269',
+  date: '0269',
+  precision: 'year',
+  title: 'Claudius II defeats the Goths at Naissus',
+  kind: 'battle',
+  fronts: ['balkans'],
+  countries: ['Roman Empire', 'Goths'],
+  figures: ['claudius_ii'],
+  note: 'Britannica dates a Gothic defeat near Naissus to 269 and credits Claudius II. Livius records a decisive victory over the Visigoths at Naissus in 269 in the deeds of that emperor. The battle page allows 268 or 269 and leaves the command between Gallienus and Claudius II. The year used here is 269. Niš is the modern name given for Naissus. The day of Claudius’s birth and the brief reign of Quintillus stay out of the battle.',
+  mapNote: 'Niš, in Serbia, is the modern name of Naissus, where Claudius II destroyed a Gothic force in 269. The mark is that city in Moesia.',
+  levels: {
+    primary: {
+      cause: 'Claudius II, emperor from 268, faced a Gothic invasion of the Balkans.',
+      what: 'In 269 he destroyed a vast Gothic force near Naissus, the city now called Niš, in Moesia.',
+      consequence: 'The Gothic invaders of the Balkans were beaten, and the victory gave Claudius the name Gothicus.',
+    },
+    secondary: {
+      cause: 'The middle of the third century had left the Danube and the Balkan provinces open to migrating Goths. Claudius, an officer who took the throne in 268, made their defeat the main work of his short reign in those provinces.',
+      what: 'Near Naissus, modern Niš in Serbia, he broke a vast migratory host in 269. The fight is remembered as a decisive Roman success against those invaders, and it was fought in Moesia rather than on the Italian side of the empire.',
+      consequence: 'Gothic pressure on the Balkan frontier was smashed in that battle. The emperor’s surname Gothicus records the victory, and the threat those migrants posed inside his own territories was lifted for what remained of the reign. He died of the plague at Sirmium in 270.',
+    },
+    university: {
+      cause: 'Claudius II came to the purple in 268, in a generation when tribal invasion had already wasted much of the Roman world. His authority ran in the central territories, and the Balkans were the country he could actually defend. A Gothic migration into that country was therefore his war, not a distant frontier he could ignore. The reign was brief, and this was the campaign that filled it.',
+      what: 'The destruction of that migratory force took place near Naissus, the city now called Niš, in Moesia, in 269. Ancient and modern names meet on the same town. The result was a decisive defeat of the Gothic invaders, the achievement for which the emperor was called Gothicus. Who else stood on the Roman side, and whether a neighbouring year has also been proposed, do not change the place, the people beaten, or the year this victory carries.',
+      consequence: 'The Balkans, rather than a recovered west, were what the victory secured. A vast Gothic host had been destroyed near Niš, and the emperor’s own territories were cleared of that migration. The name Gothicus is the public memory of the battle. His reign ended soon afterwards, but the defeat of those invaders remained the deed for which the short reign was known. That surname outlived the campaign.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Naissus', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Claudius-II-Gothicus', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://www.livius.org/articles/person/claudius-ii/', publisher: 'Livius' },
+  ],
+};
+
+export const claudiusIi: EraFigure = {
+  id: 'claudius_ii',
+  name: 'Claudius II',
+  role: 'Roman emperor',
+  country: 'Roman Empire',
+  allegiance: 'Roman Empire',
+  note: 'Livius gives the birth as 10 May 214 and puts Quintillus, his brother, between Claudius and Aurelian. Britannica gives May 214, death at Sirmium in 270 of the plague, and succession by Aurelian, without the intervening name. The battle page still allows Gallienus as the commander in 268 or 269.',
+  bio: {
+    primary: 'Claudius II, Roman emperor from 268 to 270, destroyed a Gothic force at Naissus in 269 and died of the plague at Sirmium in 270.',
+    secondary: 'Born in May 214, Claudius II took the throne in 268 after Gallienus was killed. In 269 he won a decisive victory over the Goths at Naissus. The plague killed him at Sirmium in 270. Aurelian held the empire after that death.',
+    university: 'Claudius II belongs to the short imperial generation of 268 to 270. A birth in May 214, a proclamation once Gallienus had been killed, and a reign measured in two years are the frame. Inside that frame the public deed is the Gothic defeat at Naissus in 269, the victory that attached the name Gothicus to the emperor. The end is the plague at Sirmium in 270. Aurelian is the ruler who held the empire afterwards. The life is that span, that battle, and that death.',
+  },
+  sources: [
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Claudius-II-Gothicus', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://www.livius.org/articles/person/claudius-ii/', publisher: 'Livius' },
+  ],
+};
+
+export const naissus269Place: EraLine = {
+  id: 'naissus_269_place',
+  name: 'Naissus',
+  from: '0269',
+  to: '0269',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Empire',
+  summary: 'In 269 Claudius II destroyed a Gothic force near Naissus, the city now called Niš.',
+  waypoints: [{ name: 'Naissus', lat: 43.3211301, lng: 21.8959232 }],
+  sources: naissus269.sources,
+};
+
+export const betar135: EraEvent = {
+  id: 'betar_135',
+  date: '0135',
+  precision: 'year',
+  title: 'Bar Kokhba is slain at Bethar',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Roman Empire', 'Judaea'],
+  figures: ['bar_kokhba', 'julius_severus', 'hadrian'],
+  note: 'Britannica dates the revolt 132 to 135 and says Bar Kokhba was slain at Bethar, a fortress southwest of Jerusalem, after the city had fallen. Wikipedia dates the revolt 132 to 136, with the main phase ending in the summer of 135, and says the stronghold of Betar fell in 135 when Simon bar Kokhba was killed. The village of Battir is named only on the Wikipedia page, so no point is marked. Aelia Capitolina and a ban on circumcision are not stated alike.',
+  levels: {
+    primary: {
+      cause: 'In 132 Jews in Judaea rose against Roman rule under Bar Kokhba, after years of clashes with Rome.',
+      what: 'Hadrian’s plan for a Roman colony on the site of Jerusalem fed the revolt, which Roman forces then crushed.',
+      consequence: 'In 135 Jerusalem had fallen, and Bar Kokhba was slain at Bethar, the fortress southwest of the city.',
+    },
+    secondary: {
+      cause: 'Judaea had lived through clashes between Jews and Romans before the outbreak became a war. In 132 those clashes turned into open rebellion, and Bar Kokhba stood at the head of it against the empire that still held the province.',
+      what: 'The emperor Hadrian meant to plant a Roman colony where Jerusalem stood, and that intention sat among the causes of the rising. Julius Severus then directed a Roman campaign whose weight the rebel armies in the field could not match.',
+      consequence: 'The war closed in 135. Jerusalem fell first, and the fortress of Bethar, southwest of the city, fell after it. Bar Kokhba was killed there, and the rebellion he had led in Judaea was finished. Roman rule in the province resumed.',
+    },
+    university: {
+      cause: 'The rebellion of 132 was the last great Jewish rising against Rome in Judaea, and it grew out of clashes that had already run for years. Bar Kokhba became its leader. Hadrian’s intention to found a Roman colony on the site of Jerusalem gave the revolt a centre it could not ignore. The province, the year, and that imperial plan are the setting of the war.',
+      what: 'Roman method, under the general Julius Severus, proved heavier than the rebel armies. Towns were reduced in turn. Jerusalem fell, and the last fortress was Bethar, southwest of that city, where Bar Kokhba himself was slain. The fighting that matters for the end of the war is that pair of falls, the city and then the fortress, in the hands of a general the rebels could not outlast.',
+      consequence: 'By 135 the rebellion had been crushed. Bar Kokhba was dead at Bethar, Jerusalem was no longer a rebel seat, and Judaea’s rising was over. Reports of a ban on Jewish rites, and the later question of who might enter the city, are not needed to state the result. The result is a revolt that began in 132 and ended, at that fortress, in 135.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Bar_Kokhba_revolt', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Bar-Kokhba-Revolt', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const barKokhba: EraFigure = {
+  id: 'bar_kokhba',
+  name: 'Bar Kokhba',
+  role: 'Leader of the revolt',
+  country: 'Judaea',
+  allegiance: 'Judaea',
+  note: 'Wikipedia uses Simon bar Kokhba and Betar, and dates the revolt 132 to 136. Britannica uses Bar Kokhba and Bethar, and dates the revolt 132 to 135. The death at that fortress in 135 is in both.',
+  bio: {
+    primary: 'Bar Kokhba led the Jewish revolt in Judaea from 132. In 135 he was slain at Bethar after Jerusalem fell, and the rebellion ended.',
+    secondary: 'Bar Kokhba was the leader of the Jewish rebellion against Rome in Judaea. The rising began in 132. In 135, after Jerusalem had fallen, he was killed at the fortress of Bethar, southwest of the city, and the revolt was crushed.',
+    university: 'The name Bar Kokhba is tied to one war and one death. He led the Jewish revolt that broke out in Judaea in 132, against Roman rule and against Hadrian’s plan for a colony on the site of Jerusalem. The war’s end, in 135, was the fall of Jerusalem and then of Bethar, the fortress southwest of that city, where he was slain. Julius Severus commanded the Roman campaign he could not survive. No other reign or office is required for the life. He is the leader who began the revolt and died at its last fortress.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Bar_Kokhba_revolt', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Bar-Kokhba-Revolt', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const juliusSeverus: EraFigure = {
+  id: 'julius_severus',
+  name: 'Julius Severus',
+  role: 'Roman general',
+  country: 'Roman Empire',
+  allegiance: 'Roman Empire',
+  note: 'Wikipedia gives the full name Sextus Julius Severus and says he was transferred from Britannia, arriving in 133. Britannica calls him Julius Severus and describes his tactics as methodical, without the province or the year of arrival.',
+  bio: {
+    primary: 'Julius Severus was the Roman general sent against the revolt of Bar Kokhba. The rebellion was crushed, and its leader was slain at Bethar in 135.',
+    secondary: 'Julius Severus commanded the Roman forces in the Jewish revolt in Judaea. Hadrian himself sent him against Bar Kokhba. The rebel armies could not match the campaign he directed, Jerusalem fell, and in 135 Bar Kokhba was slain at Bethar.',
+    university: 'Julius Severus is the Roman general of the revolt’s last phase, not a governor whose earlier posts belong in this life. Hadrian dispatched him against Bar Kokhba, and the campaign he conducted was the one the rebels could not withstand. Jerusalem fell under that pressure, and Bethar, the fortress southwest of the city, fell in 135 with the rebel leader slain there. The crushing of the rebellion is the deed attached to his name. The general, the falls, and the death at that fortress are what this life keeps.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Bar_Kokhba_revolt', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Bar-Kokhba-Revolt', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const hadrian: EraFigure = {
+  id: 'hadrian',
+  name: 'Hadrian',
+  role: 'Roman emperor',
+  country: 'Roman Empire',
+  allegiance: 'Roman Empire',
+  note: 'Wikipedia dates the plan for Aelia Capitolina to about 130 and treats a ban on circumcision as disputed. Britannica places the colony on the site of Jerusalem among the causes of the outbreak in 132 and states the ban as fact. The colony and the revolt are the shared core. Aelia and the year 130 stay here.',
+  bio: {
+    primary: 'Hadrian was the Roman emperor who meant to found a colony on the site of Jerusalem. The revolt of Bar Kokhba in Judaea began under him in 132 and was crushed in 135.',
+    secondary: 'Hadrian ruled as Roman emperor when Judaea rose in 132. He intended a Roman colony where Jerusalem stood, and that plan fed the revolt Bar Kokhba led. By 135 the rising had been crushed, Jerusalem had fallen, and the rebel leader was dead at Bethar.',
+    university: 'Hadrian’s part in the Jewish revolt is the imperial decision and the reign in which the war ran, not a full life of the emperor. He intended to found a Roman colony on the site of Jerusalem. In 132 Bar Kokhba led Judaea into rebellion against Roman rule. The fighting ended in 135, when Jerusalem fell and Bar Kokhba was slain at Bethar, southwest of the city, under the general Julius Severus. Those are the points this life keeps: the emperor, the colony he intended, the revolt of 132, and the crushing of it in 135.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Bar_Kokhba_revolt', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Bar-Kokhba-Revolt', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
+  betar135,
+  naissus269,
+  rome455,
   florentia_406,
   verona_402,
   augustodunum350,
@@ -800,6 +1021,11 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
+  gaiseric,
+  claudiusIi,
+  barKokhba,
+  juliusSeverus,
+  hadrian,
   boudica,
   gaius_suetonius_paulinus,
   gnaeus_julius_agricola,
@@ -809,6 +1035,8 @@ export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
 ];
 
 export const ROMAN_EMPIRE_LINES: EraLine[] = [
+  rome455Place,
+  naissus269Place,
   florentia406Place,
   verona402March,
   augustodunum350Place,
@@ -834,5 +1062,7 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'carnuntum_308_place', eventId: 'carnuntum_308', at: 0 },
   { lineId: 'verona_402_march', eventId: 'verona_402', at: 1 },
   { lineId: 'florentia_406_place', eventId: 'florentia_406', at: 0 },
+  { lineId: 'rome_455_place', eventId: 'rome_455', at: 0 },
+  { lineId: 'naissus_269_place', eventId: 'naissus_269', at: 0 },
   ...pollentia402Links,
 ];
