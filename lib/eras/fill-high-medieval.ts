@@ -2270,3 +2270,159 @@ export const jerusalem1244: EraEvent = {
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
 };
+
+export const zaragoza1118: EraEvent = {
+  id: "zaragoza_1118",
+  date: "1118",
+  precision: "year",
+  title: "Conquest of Zaragoza",
+  kind: "siege",
+  fronts: ["iberia"],
+  countries: ["Aragon"],
+  figures: ["alfonso_i_aragon"],
+  note: "The conquest page dates a siege from May to 18 December 1118, calls him Alfonso the Battler, king of Aragon and Pamplona, and says Zaragoza was taken from the Almoravids. The year list calls the place Saragossa, a Moorish stronghold in northeast Spain, and says he made it the capital of Aragon. The December day, the epithet, Pamplona, the Almoravid name, the Moorish label, and the capital claim are not in both. The year used here is 1118.",
+  mapNote: "Zaragoza is the city Alfonso I captured in 1118, the stronghold the English notice calls Saragossa, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "Alfonso I, king of Aragon, brought an army to take the city of Zaragoza.",
+      what: "In 1118 he besieged Zaragoza, and the city fell to his soldiers.",
+      consequence: "Zaragoza passed into his hands once that siege had come to an end.",
+    },
+    secondary: {
+      cause: "During 1118 the ruler of Aragon fixed upon Zaragoza, a stronghold still outside his dominion, and sent a host to invest its walls. He wanted the place itself, not a raid through the surrounding district. That choice of objective opened the operation against the stronghold.",
+      what: "The investment closed when Zaragoza was occupied in 1118. Resistance inside the stronghold ceased, and Alfonso I held what he had come to seize. The outcome of that year’s effort was capture, with the ruler of Aragon in control of the place.",
+      consequence: "Possession of the stronghold changed after the investment. Zaragoza now belonged to the ruler of Aragon, and the men who had defended it no longer kept the walls. Authority in the place had shifted with the capture. The prize secured in 1118 was Zaragoza under Alfonso I.",
+    },
+    university: {
+      cause: "Zaragoza ranked among the great cities still beyond Aragonese rule when its king resolved to annex it. He gathered contingents and settled before the ramparts for the campaign of 1118, treating the attempt as a prolonged leaguer rather than a sudden storm. The political aim was lasting possession of that city. The military means was pressure kept up until a defence could not continue. He would not break off until Zaragoza yielded.",
+      what: "Occupation closed the leaguer of 1118. Alfonso I kept his contingents before Zaragoza until the defence yielded and his men could enter. The city changed masters during that campaign. The deed is his entry into Zaragoza and the collapse of resistance there before the year ended, with the king of Aragon in possession of the place he had set out to annex. Entry, not a tribute paid at the ramparts, was the end he obtained.",
+      consequence: "Control of Zaragoza passed to Aragon’s king with the occupation. The former garrison’s hold was finished, and the city stood among his possessions at the close of 1118. What the campaign secured was incorporation of that city, not a mere show of force outside the ramparts. Alfonso I left the year holding Zaragoza, and the old defence had ceased. The season closed on that possession.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Zaragoza_(1118)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const alfonsoIAragon: EraFigure = {
+  id: "alfonso_i_aragon",
+  name: "Alfonso I",
+  role: "ruler",
+  country: "Aragon",
+  allegiance: "Aragon",
+  note: "The conquest page calls him Alfonso the Battler, king of Aragon and Pamplona, and credits him with the capture of Zaragoza in 1118. The year list calls him Alfonso I and says he took Saragossa. The epithet and Pamplona are not in both.",
+  bio: {
+    primary: "Alfonso I, king of Aragon, besieged Zaragoza in 1118 and captured the city.",
+    secondary: "He ruled Aragon and, in 1118, fixed upon Zaragoza as the stronghold he would invest. A host went to the walls, resistance ceased, and he held the place. Capture, not a tribute, was the end of that year’s effort. He is the ruler who took Zaragoza.",
+    university: "Alfonso I is the king of Aragon who annexed Zaragoza by a prolonged leaguer in 1118. He gathered contingents, kept them before the ramparts until the defence yielded, and entered the city when resistance collapsed. The campaign left him in possession at the year’s close. His command is the part that took Zaragoza and held it once the occupation was complete, with the city among the gains of that season.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Zaragoza_(1118)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const lincoln1141: EraEvent = {
+  id: "lincoln_1141",
+  date: "1141",
+  precision: "year",
+  title: "Battle of Lincoln",
+  kind: "battle",
+  fronts: ["british_isles"],
+  countries: ["England"],
+  figures: ["stephen_of_england", "matilda_england"],
+  note: "The battle page dates the fight to 2 February 1141, calls her Empress Matilda, and says Stephen was imprisoned and later exchanged for Robert of Gloucester, which ended her brief ascendancy. The year list says forces loyal to Matilda captured Stephen, that she did not win over the Londoners, and that he was released and made king. The February day, the title Empress, Robert, and the Londoners are not in both. The year used here is 1141.",
+  mapNote: "Lincoln is the English city where forces loyal to Matilda captured King Stephen in 1141, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "Forces loyal to Matilda met King Stephen of England while he was at Lincoln.",
+      what: "In 1141 those forces captured King Stephen at the Battle of Lincoln.",
+      consequence: "Stephen was taken prisoner. Matilda did not keep the English crown after that capture.",
+    },
+    secondary: {
+      cause: "Matilda’s supporters chose Lincoln in 1141 as the ground on which to confront Stephen, then king in England. Her party came to settle the struggle for the crown by combat, not by a parley. Lincoln was the town where that choice was carried through against him.",
+      what: "The fighting at Lincoln in 1141 ended with Stephen a captive. Men loyal to Matilda took the king during the battle and held him. Capture, rather than a drawn combat left unfinished, is what the field produced for her cause.",
+      consequence: "Captivity at Lincoln did not make Matilda secure on the throne. Stephen was afterwards set free, and her advantage passed. The battle had given her his person for a time without giving her a lasting reign in England. Release put him back in power.",
+    },
+    university: {
+      cause: "England’s crown was the prize when Matilda’s supporters brought Stephen to battle at Lincoln in 1141. He was the king they meant to unseat, and she was the claimant in whose name they fought. They did not postpone the collision to another campaign. Lincoln was the town they chose, and the meeting was meant to decide who held his person and, with it, the realm.",
+      what: "The Battle of Lincoln in 1141 produced a captive king. Stephen was taken by men loyal to Matilda while the fighting was still the business of that field. Her party held his person and he could no longer direct his own side. The deed of the battle is that capture, at Lincoln, in that year, with the king a prisoner of the claimant’s supporters. His person was the trophy that field yielded.",
+      consequence: "Holding Stephen did not install Matilda for good. He was afterwards set free and returned to kingship, and the advantage she had drawn from Lincoln faded. The battle’s fruit was a prisoner and a passing upper hand, not a settled reign. England’s crown stayed a contest after the capture, with Stephen again king and Matilda without a lasting rule. Restoration followed the captivity at once.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Lincoln_(1141)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const stephenOfEngland: EraFigure = {
+  id: "stephen_of_england",
+  name: "Stephen",
+  role: "ruler",
+  country: "England",
+  allegiance: "England",
+  note: "The battle page calls him King Stephen of England and says he was captured at Lincoln on 2 February 1141, then imprisoned and later exchanged. The year list says he was captured by forces loyal to Matilda and afterwards released and made king. The February day and the exchange are not in both.",
+  bio: {
+    primary: "Stephen, king of England, was captured at the Battle of Lincoln in 1141 by forces loyal to Matilda.",
+    secondary: "He was king in England when Matilda’s supporters fought him at Lincoln in 1141 and took him captive. The battle put his person in their hands. He was afterwards set free and returned to kingship, so the captivity did not end his reign for good.",
+    university: "Stephen is the king of England whom Matilda’s supporters captured at Lincoln in 1141. They brought him to battle in the struggle for the crown, took him on the field, and held him for a time. He was later set free and restored to kingship, and her advantage faded. The life that stands is the king taken at Lincoln and afterwards returned to the throne, the captivity real and the restoration real as well.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Lincoln_(1141)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const matildaEngland: EraFigure = {
+  id: "matilda_england",
+  name: "Matilda",
+  role: "ruler",
+  country: "England",
+  allegiance: "England",
+  note: "The battle page calls her Empress Matilda and says forces loyal to her captured Stephen at Lincoln on 2 February 1141, after which she ruled only a short time. The year list calls her Matilda and says she did not win the Londoners, and that Stephen was released and made king. The title Empress, the February day, and the Londoners are not in both.",
+  bio: {
+    primary: "Matilda’s forces captured King Stephen at the Battle of Lincoln in 1141, in her struggle for the crown.",
+    secondary: "She was the claimant whose supporters fought Stephen at Lincoln in 1141 and took the king captive. The battle gave her party his person. It did not give her a lasting reign, and he was afterwards set free. Her part is the challenge that captured a king and did not keep the throne.",
+    university: "Matilda is the claimant in whose name an army captured King Stephen at Lincoln in 1141. Her supporters chose that town, fought him there, and held him after the battle. The advantage did not become a settled reign. He was set free and returned to kingship, and her hold on the crown faded. What remains of her part is the Lincoln capture, real for a time and insufficient to keep England’s throne.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Lincoln_(1141)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const palermo1072: EraEvent = {
+  id: "palermo_1072",
+  date: "1072",
+  precision: "year",
+  title: "Fall of Palermo",
+  kind: "siege",
+  fronts: ["italy"],
+  countries: ["Normans"],
+  figures: [],
+  note: "The conquest narrative says the Normans began a siege in August 1071, entered Palermo on 7 January 1072, and received the inner city’s surrender three days later. It names Robert and Roger. The year list says only that in 1072 Palermo fell to the Normans. The days, the two names, and the inner city are not in both. The year used here is 1072.",
+  mapNote: "Palermo is the city the Normans took in 1072, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "A Norman force had reached Palermo, the city it meant to take.",
+      what: "In 1072 the Normans took Palermo, and the city fell into their hands.",
+      consequence: "Palermo was in Norman hands. The city had fallen, and they held it.",
+    },
+    secondary: {
+      cause: "Palermo stood as the city a Norman host meant to seize, and in 1072 that aim was pressed against the town itself. They did not leave it aside. The operation opened because they had resolved to make the place theirs.",
+      what: "The effort of 1072 ended when Palermo fell. Norman soldiers took the city and occupied it. Collapse of the defence, not a tribute left in local hands, was the outcome. The Normans held Palermo when the fighting at last stopped.",
+      consequence: "Possession of Palermo changed with the fall. The city now lay with the Normans, and the men who had held it no longer kept it. The gain of 1072 was that city in Norman control, the attack having reached its end.",
+    },
+    university: {
+      cause: "Palermo was the city a Norman force determined to take. By 1072 that aim had become an attack pressed against the town itself, not a march that left the place untouched. The Normans closed on Palermo until entry was possible. What opened the operation was their resolve to seize that city and to stay with the attempt until it yielded. The town was the whole objective.",
+      what: "The attack of 1072 closed in occupation. Norman contingents took Palermo, the defence yielded, and the city changed masters. The deed of the year is their entry and the end of resistance there, with the place in Norman possession before the campaign was done. Capture, carried through to holding the city, is what the operation obtained. They remained inside the town afterwards as its occupiers.",
+      consequence: "Control of Palermo passed to the Normans with the fall. The former holders’ grip was finished, and the city stood as a Norman possession at the close of 1072. What the campaign secured was incorporation of that city, not a demonstration outside the walls. The Normans left the year holding Palermo, and the old defence had ceased. The gain was that city, and they kept it.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Norman_conquest_of_Sicily", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
