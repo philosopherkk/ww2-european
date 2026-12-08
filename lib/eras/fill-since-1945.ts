@@ -2342,6 +2342,108 @@ export const kigali1994: EraEvent = {
   ],
 };
 
+export const iranIraq1980: EraEvent = {
+  id: 'iran_iraq_1980',
+  date: '1980-09-22',
+  precision: 'day',
+  title: 'Iraq invades Iran',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Iraq', 'Iran'],
+  figures: [],
+  note: 'Wikipedia dates the battle in Khorramshahr to 22 September and prints about 7,000 dead on each side. Britannica places the capture in the opening offensive, says Abadan was not taken, and puts the Iraqi advance stalled by December 1980 some 50–75 miles inside Iran. Those casualty and distance figures are not used above. The Wikipedia page names the 1975 Algiers Agreement. Britannica records a 1975 concession without that place name. Saddam Hussein already has a life, so none is added here.',
+  mapNote: 'Khorramshahr, the Iranian port Iraqi troops captured after they invaded on 22 September 1980.',
+  levels: {
+    primary: {
+      cause: 'A long argument over the border lay behind Iraq’s decision to attack Iran in 1980.',
+      what: 'On 22 September 1980 Iraqi forces invaded Iran and began a battle for the port of Khorramshahr.',
+      consequence: 'Iraqi troops captured Khorramshahr and also attacked Abadan, and the war did not end with that port.',
+    },
+    secondary: {
+      cause: 'The autumn attack grew from a quarrel much older than a single morning. Baghdad and Tehran had contested the Shatt al-Arab, the tidal channel marking their southern boundary beside the Gulf. A settlement in 1975 had made Iraq yield along that channel. Saddam Hussein, ruling in Baghdad, treated Iran’s 1979 revolution as weakness he could exploit. Khuzestan, the province on the Iranian bank, was the ground his soldiers were sent to enter.',
+      what: 'Hostilities opened on 22 September 1980 as Iraqi soldiers crossed into Iran. The offensive drove toward Khuzestan and its ports. Khorramshahr became the city of the hardest early fighting, and Abadan was pressed at the same time. After that fight Khorramshahr fell into Iraqi hands. The neighbouring port remained under attack, and the frontier was not cleared.',
+      consequence: 'Loss of the port left the campaign unfinished. Iranian units stayed in the field once Khorramshahr had fallen, so the capture was not a concluding blow. Abadan, named with that city as a port under Iraqi pressure, remained inside the same incomplete offensive. The struggle then lengthened far beyond the first weeks, with no completed conquest of the province.',
+    },
+    university: {
+      cause: 'Territorial resentment, not a border incident, set the invasion in motion. Five years before the crossing, Baghdad had accepted a boundary along the Shatt al-Arab that left the main channel favourable to Tehran, and Saddam Hussein regarded the concession as unfinished business. Revolution in 1979 swept away the shah and shook the new republic’s army, which Baghdad judged unable to hold its south-western province. Khuzestan’s oil ports sat on that bank. The ruler in the Iraqi capital chose force while his neighbour was still reorganising, and he aimed the blow at that province rather than at a symbolic raid.',
+      what: 'The invasion opened on 22 September 1980. Iraqi formations passed the frontier on a broad approach and made Khuzestan their objective. Inside Khorramshahr the combat became a prolonged urban struggle, begun as the invasion opened, and the defenders’ delay kept the columns from a rapid clear-out of the province. Abadan, the second port, was invested rather than overrun in that opening effort. When Khorramshahr at last passed to Iraq, the wider province was still contested ground, and the columns had not broken Iranian resistance.',
+      consequence: 'Possession of one port did not deliver the province or peace. Iranian resistance outlasted the street battle, and Abadan was not taken in those opening months. It stayed outside the cities Baghdad could count as secured. The offensive lost its early pace without a surrender of the republic. What began as a bid to seize Khuzestan became a grinding war between the two states, still open after the port had changed hands and the first rush had failed.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Iran%E2%80%93Iraq_War', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Iran-Iraq-War', publisher: 'Britannica' },
+  ],
+};
+
+export const belgrade1999: EraEvent = {
+  id: 'belgrade_1999',
+  date: '1999-03-24',
+  precision: 'day',
+  title: 'NATO begins bombing Yugoslavia',
+  kind: 'battle',
+  fronts: ['balkans'],
+  countries: ['NATO', 'Yugoslavia'],
+  figures: [],
+  note: 'Wikipedia ends the strikes on 10 June 1999 and names Operation Allied Force, cruise missiles, and Pristina beside Belgrade. Britannica says the campaign lasted 11 weeks, expanded to Belgrade, and prints a return of nearly one million ethnic Albanians. The day 10 June, the operation name, the missiles, Pristina, the eleven weeks, and the million are not used above. Slobodan Milošević appears in a list of key people and is not given a life from that list.',
+  mapNote: 'Belgrade, a city NATO’s bombing struck after air strikes began on 24 March 1999.',
+  levels: {
+    primary: {
+      cause: 'Diplomacy at Rambouillet had failed, and NATO turned to force against Serbian troops in Kosovo.',
+      what: 'On 24 March 1999 NATO began air strikes, and the bombing hit targets in Belgrade.',
+      consequence: 'The strikes continued until a June 1999 accord, and Yugoslav troops then left Kosovo.',
+    },
+    secondary: {
+      cause: 'Negotiators met at Rambouillet over Kosovo’s future, and the talks broke down before any agreement could be signed. NATO then chose air power. The strikes were directed at Serbian military targets after that diplomatic failure, in a war that had already drawn outside governments in. From the first day the instrument was the aircraft, sent against Belgrade’s military power and the forces holding Kosovo.',
+      what: 'Air operations opened on 24 March 1999 and ran against Serbian military targets. Bombs struck installations the defenders had tried to protect, and Belgrade was among the cities hit as the target list widened. The campaign lasted weeks rather than a single night, and damage to the Serbian capital’s infrastructure became severe. On the ground, Yugoslav and Serbian forces drove Kosovo’s Albanians from their homes while the aircraft stayed overhead.',
+      consequence: 'The bombing ended when NATO and Yugoslavia signed a peace accord in June 1999. The accord required Yugoslav troops to leave Kosovo. A United Nations administration was then established in the province, and peacekeepers followed the withdrawing army. The capital had been bombed. It had not been taken by foreign infantry, and the soldiers who left were Yugoslavia’s own.',
+    },
+    university: {
+      cause: 'The path to the first bombs ran through a failed conference, not through an attack launched without talks. At Rambouillet the parties could not settle Kosovo’s future, and the breakdown was followed by NATO’s decision to coerce from the air. Serbian forces in the province were the military target of that decision. Albanians were already being forced from their homes, and the strikes were the answer once the Rambouillet talks had failed. The choice in March was to fight with aircraft, and to keep that pressure up until the troops on the ground left the province.',
+      what: 'From 24 March 1999 NATO aircraft attacked Yugoslavia. Early blows fell on military targets. As the weeks passed, the bombing reached Belgrade, and the capital’s infrastructure was badly hit. The effort stayed in the sky for the whole campaign. Serbian and Yugoslav troops remained in Kosovo while the bombs fell, and they used that time to expel Albanian civilians. The capital was struck from above and was not entered by a foreign army marching in from a captured town.',
+      consequence: 'The air campaign closed on a June 1999 accord between NATO and Yugoslavia. Under that settlement Yugoslav troops withdrew from Kosovo, and the United Nations set up an interim administration in the province, with an international peacekeeping presence taking the place of the departing army. Belgrade’s infrastructure was left badly damaged. No foreign ground force occupied the capital. June marked the end of the bombing and the end of Yugoslavia’s military hold on Kosovo, which passed to the interim administration.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/NATO_bombing_of_Yugoslavia', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Kosovo-conflict', publisher: 'Britannica' },
+  ],
+};
+
+export const beirut1982: EraEvent = {
+  id: 'beirut_1982',
+  date: '1982-06-06',
+  precision: 'day',
+  title: 'Israel invades Lebanon',
+  kind: 'invasion',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Israel', 'Lebanon'],
+  figures: [],
+  note: 'Wikipedia names Operation Peace for Galilee, the attack on ambassador Shlomo Argov, and Ariel Sharon’s direction of the army. Britannica does not give that operation name, that ambassador, or Sharon. The Office of the Historian records the attack on Argov in London on 3 June 1982 and the invasion on 6 June. Those details are not used above. Bashir Gemayel’s assassination, and the camps at Sabra and Shatila, appear in both accounts.',
+  mapNote: 'Beirut, the capital Israeli forces besieged after invading Lebanon on 6 June 1982.',
+  levels: {
+    primary: {
+      cause: 'Palestinian fighters based in southern Lebanon had been striking Israel, and Israel set out to stop those raids.',
+      what: 'On 6 June 1982 Israeli forces invaded Lebanon and laid siege to Beirut.',
+      consequence: 'The capital was besieged, and Palestinian fighters there were cut off inside the city.',
+    },
+    secondary: {
+      cause: 'For years the Palestine Liberation Organization had operated from southern Lebanon, and raids across the frontier kept Israel and those fighters in a cycle of attack and reply. In 1982 the Israeli government described a limited aim: to clear a belt north of the border so the raids would stop. The army that crossed was not sized for a mere border strip. It was built to drive deep into Lebanon and to reach the capital, where the Palestinian leadership sat.',
+      what: 'The invasion began on 6 June 1982. Israeli columns entered southern Lebanon and moved north. They did not stop at a narrow strip above the frontier. Within a short time they had reached the suburbs of Beirut and put the capital, above all its western half, under siege. Palestinian forces in West Beirut were surrounded. The June operation was the drive to the city and the sealing of it.',
+      consequence: 'Siege, not a one-day skirmish, was the result of the June advance. The Palestine Liberation Organization in Beirut was pressed toward withdrawal, and a multinational force later supervised the fighters’ departure, with their headquarters eventually moved to Tunis. Syrian troops pulled back toward the Bekaa for a time. New Shiite groups, among them Hezbollah, grew in the war’s wake, and Israel did not convert the siege into a stable peace.',
+    },
+    university: {
+      cause: 'Israel’s June decision sat inside a civil war that had already broken Lebanon, and it was aimed at the Palestinian armed presence lodged in the south. The stated purpose was a belt of ground above the frontier, wide enough to stop raids by the Palestine Liberation Organization. The army that crossed was an invasion force, not a patrol sent to watch a fence. It was ordered to break that organization’s military position in Lebanon. Beirut, where the Palestinian leadership was concentrated, lay on the line of the advance, and the operation was built to reach the capital rather than to stop at the first ridgeline.',
+      what: 'On 6 June 1982 Israeli forces crossed into southern Lebanon and drove toward the capital. The advance overran the south and reached Beirut’s outskirts, where the western districts were sealed under siege. Palestinian fighters and their allies, surrounded in those districts, faced an army that had come up from the frontier in a few days. The military weight of the operation sat on that city: a capital cut off from relief, rather than a meeting of two hosts in open country. Once the siege closed, it defined the campaign the June crossing had begun.',
+      consequence: 'The siege produced a negotiated exit rather than the destruction of every fighter in place. Under a multinational peacekeeping force the Palestine Liberation Organization left Beirut, and its headquarters shifted to Tunis. Syrian units drew back toward the Bekaa. The assassination of the newly elected president, Bashir Gemayel, and the killings that followed in the Sabra and Shatila camps, showed how little the invasion had settled. Hezbollah and other Shiite movements gained strength from the occupation, and Israel’s hold on the capital proved temporary.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/1982_Lebanon_War', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Lebanese-Civil-War', publisher: 'Britannica' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -2910,6 +3012,57 @@ const portSaid1956MarchLinks: EraLink[] = [
   { lineId: 'port_said_fuad_1956_march', eventId: 'port_said_1956', at: 1 },
 ];
 
+const khorramshahr1980Place: EraLine = {
+  id: 'khorramshahr_1980_place',
+  name: 'Khorramshahr',
+  from: '1980-09-22',
+  to: '1980-09-22',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Iraq',
+  summary: 'On 22 September 1980 Iraq invaded Iran, and Iraqi forces fought at Khorramshahr.',
+  waypoints: [{ name: 'Khorramshahr', lat: 30.4748457, lng: 48.2428548 }],
+  sources: iranIraq1980.sources,
+};
+
+const khorramshahr1980PlaceLinks: EraLink[] = [
+  { lineId: 'khorramshahr_1980_place', eventId: 'iran_iraq_1980', at: 0 },
+];
+
+const belgrade1999Place: EraLine = {
+  id: 'belgrade_1999_place',
+  name: 'Belgrade',
+  from: '1999-03-24',
+  to: '1999-03-24',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'NATO',
+  summary: 'On 24 March 1999 NATO began air strikes on Serbian targets, and the bombing struck Belgrade.',
+  waypoints: [{ name: 'Belgrade', lat: 44.8178131, lng: 20.4568974 }],
+  sources: belgrade1999.sources,
+};
+
+const belgrade1999PlaceLinks: EraLink[] = [
+  { lineId: 'belgrade_1999_place', eventId: 'belgrade_1999', at: 0 },
+];
+
+const beirut1982Place: EraLine = {
+  id: 'beirut_1982_place',
+  name: 'Beirut',
+  from: '1982-06-06',
+  to: '1982-06-06',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Israel',
+  summary: 'On 6 June 1982 Israel invaded Lebanon and besieged Beirut.',
+  waypoints: [{ name: 'Beirut', lat: 33.8959203, lng: 35.47843 }],
+  sources: beirut1982.sources,
+};
+
+const beirut1982PlaceLinks: EraLink[] = [
+  { lineId: 'beirut_1982_place', eventId: 'beirut_1982', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -2918,6 +3071,9 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   saigon1975March,
   mazarKabul2001March,
   portSaid1956March,
+  khorramshahr1980Place,
+  belgrade1999Place,
+  beirut1982Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -2927,6 +3083,9 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...mazarKabul2001MarchLinks,
   ...saigon1975MarchLinks,
   ...portSaid1956MarchLinks,
+  ...khorramshahr1980PlaceLinks,
+  ...belgrade1999PlaceLinks,
+  ...beirut1982PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
