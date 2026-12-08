@@ -2658,3 +2658,194 @@ export const louisVi: EraFigure = {
     },
   ],
 };
+
+export const constantinople1261: EraEvent = {
+  id: "constantinople_1261",
+  date: "1261",
+  precision: "year",
+  title: "Recovery of Constantinople",
+  kind: "battle",
+  fronts: ["greece_and_aegean"],
+  countries: ["Byzantine Empire"],
+  figures: ["michael_viii"],
+  note: "Michael’s page says he recovered Constantinople from the Latin Empire in 1261, names the Empire of Nicaea, and dates his reign as Byzantine emperor from that year. The reconquest narrative on the same publisher dates the entry to 25 July 1261 under Alexios Strategopoulos and Michael’s own entry to 15 August. The year list says that after a short regency for John IV he became Byzantine co-emperor and in 1261 attacked Latin control of Constantinople and forced the Latins out. The July and August days, Strategopoulos, Nicaea, the regency, and John IV are not in both. The year used here is 1261.",
+  mapNote: "Constantinople is the city Michael VIII took back from the Latins in 1261, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "Michael VIII, Byzantine co-emperor, moved against the Latins who still held Constantinople.",
+      what: "In 1261 he forced the Latins out and recovered Constantinople from their control.",
+      consequence: "Latin control of Constantinople ended, and the city was no longer in their hands.",
+    },
+    secondary: {
+      cause: "Michael VIII resolved to break a Latin grip on the capital during 1261. He directed the effort at that city and did not turn aside. The obstacle was an occupying presence he meant to clear, and Constantinople stayed the prize in view until those occupiers were gone.",
+      what: "Success arrived when the capital changed masters. He brought Constantinople back, and the occupiers had to leave. The prize he had kept in view was secured in that same year. The deed is a capital regained and an occupying side sent away from it.",
+      consequence: "With the occupiers gone, the capital was no longer a Latin seat. The ruler who had pressed the effort now kept Constantinople. Their former grip closed when the city changed masters. What 1261 left was a capital cleared of that occupying power.",
+    },
+    university: {
+      cause: "Possession of the imperial city was still denied while outsiders kept Constantinople. In 1261 Michael VIII, already styled Byzantine co-emperor, treated restoration of that city as the season’s necessary task. He would not postpone the attempt. Authority over Constantinople was the stake, and he aimed the campaign at the Latin occupants rather than leave them seated there through another year. Delay would have left the occupiers in possession, which he refused.",
+      what: "The transfer was accomplished in 1261. Constantinople passed back, and the Latin occupants were removed. Expulsion completed the military result Michael VIII had sought from the outset. The operation is the city’s return together with that removal, finished before the year closed. Masters of the capital had changed, and the Latins were no longer the people who held it. The year records that change of masters and nothing less.",
+      consequence: "Restoration followed the expulsion. Latin authority in Constantinople was finished, and the city stood with Michael VIII. A programme of later rebuilding is not required to state the result of the year. The season closed on a capital no longer governed by the Latins, its control shifted by the recovery he had carried through. Outsiders no longer dictated affairs inside the capital he had regained.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Michael_VIII_Palaiologos",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const michaelViii: EraFigure = {
+  id: "michael_viii",
+  name: "Michael VIII",
+  role: "ruler",
+  country: "Byzantine Empire",
+  allegiance: "Byzantine Empire",
+  note: "Michael’s page spells him Michael VIII Palaiologos, says he recovered Constantinople from the Latin Empire in 1261, and dates his reign as emperor from that year. The year list spells him Michael VIII Palaeologus, calls him Byzantine co-emperor, and says he forced the Latins out of Constantinople in 1261. The spellings, Nicaea, and the emperor-from-1261 wording are not in both.",
+  bio: {
+    primary: "Michael VIII, Byzantine co-emperor, forced the Latins out of Constantinople in 1261.",
+    secondary: "He was the ruler who broke a Latin grip on the capital. During 1261 he cleared Constantinople of the occupiers, and the city changed masters under his lead. His part is that clearance, and a capital no longer kept by the side he had removed from it.",
+    university: "Michael VIII is the Byzantine co-emperor associated with the restoration of Constantinople. In 1261 the Latin occupants were removed, and the city passed back under the effort he had pressed. He had treated recovery of that capital as his task, and the season accomplished it. The life that stands is his part in that expulsion and in the city’s return. Constantinople was the capital that marked his rise.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Michael_VIII_Palaiologos",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const acre1104: EraEvent = {
+  id: "acre_1104",
+  date: "1104",
+  precision: "year",
+  title: "Capture of Acre",
+  kind: "siege",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Jerusalem"],
+  figures: ["baldwin_i"],
+  note: "The siege page dates the operation to May 1104, says a Genoese fleet helped, and gives a siege of 20 days, with a second siege opening on 6 May and the town surrendering on 26 May. The year list says Baldwin I of Boulogne, made king of Jerusalem, captured Acre in 1104. The month, the fleet, Boulogne, the length of the siege, and the May days are not in both. The year used here is 1104.",
+  mapNote: "Acre is the city Baldwin I captured in 1104, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "Baldwin I, king of Jerusalem, set out to take the city of Acre.",
+      what: "In 1104 he captured Acre, and the city passed into his hands.",
+      consequence: "Acre was his. Baldwin I, king of Jerusalem, held the city after that capture.",
+    },
+    secondary: {
+      cause: "The king of Jerusalem, Baldwin I, chose Acre as the city he would take in 1104. He did not leave that place in other hands. The attempt was his, and Acre was the city he marked for it. Taking Acre was the task he kept before him until the capture was complete.",
+      what: "Acre was taken in 1104. Baldwin I captured the city, and possession came to him with that capture. The king of Jerusalem had the town he had marked. The year closed on a capture completed, with Acre no longer kept from him.",
+      consequence: "Once the capture was done, Acre rested with Baldwin I as king of Jerusalem. The city he had set out to take was no longer withheld. What 1104 secured was that city in his keeping, the capture finished and the former hold displaced.",
+    },
+    university: {
+      cause: "Acre was the city Baldwin I, king of Jerusalem, determined to seize in 1104. He treated the operation as the season’s necessary gain and would not break it off while the city remained outside his hold. The stake was possession of Acre. No distant payment stood in place of taking the city itself, and he kept the campaign aimed there until it could be called his.",
+      what: "The seizure closed when Baldwin I captured Acre in 1104. King of Jerusalem already, he added that city to the power he exercised. The people who had kept Acre could not deny him the place. The deed is the capture itself, carried through at Acre and finished in that year. He could then treat Acre as a city under its king, which is the gain the year records.",
+      consequence: "Possession of Acre passed to Baldwin I, king of Jerusalem. The city was no longer outside his rule after 1104. Later places he sought belong to other years. What the capture secured was Acre in the king’s hands, the operation finished and the city held under the king who had taken it. The king’s rule there is the settlement 1104 produced. That holding is what the capture left in place.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Acre_(1104)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const baldwinI: EraFigure = {
+  id: "baldwin_i",
+  name: "Baldwin I",
+  role: "ruler",
+  country: "Jerusalem",
+  allegiance: "Jerusalem",
+  note: "The siege page calls him King Baldwin I and says he forced Acre to surrender in May 1104 with Genoese help. The year list calls him Baldwin I of Boulogne, king of Jerusalem, and says he captured Acre in 1104. Boulogne, the fleet, and the May date are not in both.",
+  bio: {
+    primary: "Baldwin I, king of Jerusalem, captured the city of Acre in 1104.",
+    secondary: "He was the king who took Acre in 1104 and brought the city into his keeping. Possession passed to him with the capture. His part is that taking, a city no longer withheld from the king of Jerusalem who had come to seize it.",
+    university: "Baldwin I is the king of Jerusalem who seized Acre in 1104. He kept the operation aimed at that city until the capture was complete, and Acre then rested with him. The gain enlarged the hold he already exercised as king. The life that stands is this seizure of Acre, completed in 1104, rather than a list of gains in other years. Acre is the city that marks the life.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Acre_(1104)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const peipus1242: EraEvent = {
+  id: "peipus_1242",
+  date: "1242",
+  precision: "year",
+  title: "Battle of Lake Peipus",
+  kind: "battle",
+  fronts: ["eastern_europe"],
+  countries: ["Novgorod"],
+  figures: ["alexander_nevsky"],
+  note: "The battle page dates the fight to 5 April 1242 on the frozen Lake Peipus, calls Alexander Nevsky a prince, and says forces of Novgorod and Vladimir-Suzdal beat the Livonian Order and the Bishopric of Dorpat under Bishop Hermann. The year list places the Battle of Lake Peipus, also called the Battle of the Ice, under 1242, and says German crusaders were defeated by a Russian army he led, in Estonia. The April day, the princely title, Novgorod, Vladimir, the Livonian names, the word German, and Estonia are not in both. The year used here is 1242.",
+  levels: {
+    primary: {
+      cause: "Alexander Nevsky led an army to the Battle of Lake Peipus in 1242.",
+      what: "His army won the Battle of the Ice, fought on Lake Peipus that year.",
+      consequence: "The opposing army was defeated, and Nevsky’s side kept the result of the day.",
+    },
+    secondary: {
+      cause: "In 1242 Alexander Nevsky brought his host to a meeting on Lake Peipus, the fight also called the Battle of the Ice. He did not refuse the encounter. The lake was the place chosen for the trial, and he kept his men there until a master of the day could be known.",
+      what: "The clash went to Nevsky. At Lake Peipus his host beat the army sent against it, and the Battle of the Ice ended with his side in command of the result. The other host failed. Victory in 1242 belonged to the leader who had come to that lake for the decision.",
+      consequence: "Defeat on Lake Peipus left the opposing host short of the prize it had sought. Alexander Nevsky’s success at the Battle of the Ice closed the encounter. The year 1242 finished with his side ahead and the beaten army unable to overturn the result.",
+    },
+    university: {
+      cause: "Lake Peipus was the place appointed for a decision in 1242, and Alexander Nevsky was the leader who brought contingents to the Battle of the Ice. He treated the meeting as the season’s necessary trial and would not withdraw while the other side still stood for that fight. The stake was which host would leave as master. He kept the campaign aimed at that decision until it could be given.",
+      what: "Success closed when Nevsky’s contingents overcame the army opposite them. Lake Peipus remained the scene, and the Battle of the Ice is the name of that overcoming. The deed of 1242 is his victory where the hosts had been brought, the other side yielding and his own side left with the result. The lake stayed the scene of a clear decision between the two hosts.",
+      consequence: "The prospect of the day passed to Alexander Nevsky with the failure of the army he had met. Their hold on the initiative ended at Lake Peipus. The Battle of the Ice left his contingents the masters of the result, and 1242 closed on that gain rather than on a reverse he would have had to repair on the same ground. No second meeting was required to confirm which leader left with the advantage.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_on_the_Ice",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const alexanderNevsky: EraFigure = {
+  id: "alexander_nevsky",
+  name: "Alexander Nevsky",
+  role: "commander",
+  country: "Novgorod",
+  allegiance: "Novgorod",
+  note: "The battle page calls him Prince Alexander Nevsky and places his victory on 5 April 1242. The year list calls him Alexander Nevsky and says he led the Russian army that defeated German crusaders at the Battle of Lake Peipus in 1242. The princely title, the April day, and the word German are not in both.",
+  bio: {
+    primary: "Alexander Nevsky led the army that won the Battle of Lake Peipus, also called the Battle of the Ice, in 1242.",
+    secondary: "He was the leader who brought a host to the lake and beat the army opposite him. Lake Peipus in 1242, the Battle of the Ice, is where that success fell. His part is the command that mastered the encounter and left the other host defeated.",
+    university: "Alexander Nevsky is the commander who overcame the opposing army on Lake Peipus in 1242. The fight, also called the Battle of the Ice, was the trial he kept until the other side yielded. A victory there, not a later title, is what the year secured under his lead. The life that stands is his success at the Battle of the Ice. That decision on the ice is the memory the year keeps of him.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_on_the_Ice",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};

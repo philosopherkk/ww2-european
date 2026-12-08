@@ -86,6 +86,12 @@ import {
   sumanguru,
   sundiata,
   yoritomo,
+  acre1104,
+  alexanderNevsky,
+  baldwinI,
+  constantinople1261,
+  michaelViii,
+  peipus1242,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -781,6 +787,39 @@ const kirina1235Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'kirina_1235_place', eventId: 'kirina_1235', at: 0 }],
 };
 
+const constantinople1261Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'constantinople_1261_place',
+    name: 'Constantinople',
+    from: '1261',
+    to: '1261',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Byzantine Empire',
+    summary:
+      'In 1261 Michael VIII, Byzantine co-emperor, forced the Latins out of Constantinople.',
+    waypoints: [{ name: 'Constantinople', lat: 41.006381, lng: 28.9758715 }],
+    sources: constantinople1261.sources,
+  },
+  links: [{ lineId: 'constantinople_1261_place', eventId: 'constantinople_1261', at: 0 }],
+};
+
+const acre1104Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'acre_1104_place',
+    name: 'Acre',
+    from: '1104',
+    to: '1104',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Jerusalem',
+    summary: 'In 1104 Baldwin I, king of Jerusalem, captured Acre.',
+    waypoints: [{ name: 'Acre', lat: 32.9281731, lng: 35.0756378 }],
+    sources: acre1104.sources,
+  },
+  links: [{ lineId: 'acre_1104_place', eventId: 'acre_1104', at: 0 }],
+};
+
 const jerusalem1244Point = battlePoint(
   'jerusalem_1244_place',
   'Jerusalem',
@@ -1155,6 +1194,33 @@ export const HIGH_MEDIEVAL = {
       events: [bremule1119],
       lines: [],
       figures: [henryIEngland, louisVi],
+      links: [],
+    },
+    {
+      id: 'constantinople-1261',
+      title: 'Recovery of Constantinople',
+      monthLabel: '1261',
+      events: [constantinople1261],
+      lines: [constantinople1261Point.line],
+      figures: [michaelViii],
+      links: constantinople1261Point.links,
+    },
+    {
+      id: 'acre-1104',
+      title: 'Capture of Acre',
+      monthLabel: '1104',
+      events: [acre1104],
+      lines: [acre1104Point.line],
+      figures: [baldwinI],
+      links: acre1104Point.links,
+    },
+    {
+      id: 'peipus-1242',
+      title: 'Battle of Lake Peipus',
+      monthLabel: '1242',
+      events: [peipus1242],
+      lines: [],
+      figures: [alexanderNevsky],
       links: [],
     },
   ] as EraEpisode[],
