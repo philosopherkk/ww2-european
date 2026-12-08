@@ -3667,3 +3667,190 @@ export const charlesOfLorraine: EraFigure = {
   },
   sources: leuthen1757.sources,
 };
+
+export const kolin1757: EraEvent = {
+  id: 'kolin_1757',
+  date: '1757-06-18',
+  precision: 'day',
+  title: 'Battle of Kolín',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Prussia', 'Austria'],
+  figures: ['frederick_ii_prussia', 'marshal_daun'],
+  note: 'Wikipedia dates the king’s departure from the siege to 13 June. British Battles does not print that day, so the line carries the month. Strengths differ and are not stated. Wikipedia adds a planned march on Vienna. British Battles dates the abandonment of the siege to 20 June and a withdrawal into northern Bohemia.',
+  mapNote: 'The march runs from Prague, where Frederick was besieging the city, to Kolín in central Bohemia, where Marshal Daun defeated him on 18 June 1757.',
+  levels: {
+    primary: {
+      cause: 'Frederick the Great was besieging Prague when Marshal Daun brought an Austrian army through central Bohemia to relieve the city.',
+      what: 'On 18 June 1757 Daun defeated Frederick at Kolín after the king moved east from that siege to meet the Austrian army.',
+      consequence: 'The Austrians won the field at Kolín, and Frederick abandoned the siege of Prague he had opened in May.',
+    },
+    secondary: {
+      cause: 'In the Seven Years War Frederick II of Prussia beat an Austrian army at Prague on 6 May 1757 and settled down to besiege the city. Field Marshal Daun then advanced from eastern Bohemia with a second Austrian army, aiming to raise the siege. Frederick left troops before the walls and took the rest east toward Kolín, the Elbe-side town in central Bohemia, to fight Daun before help could reach the garrison.',
+      what: 'The collision came at Kolín on 18 June 1757. Frederick commanded the Prussians he had brought from the siege. Daun commanded the Austrians who had taken position by the town. The king’s attack failed, and the Austrian army won the day on that ground in central Bohemia.',
+      consequence: 'Defeat at Kolín ended the siege. Frederick abandoned Prague, which he had been trying to take since the May battle, and the Austrian army remained in possession of the city. The summer campaign in Bohemia turned against the Prussians who had opened it with a victory outside the capital.',
+    },
+    university: {
+      cause: 'Prague’s fall was the prize of the Bohemian campaign in 1757. After beating Charles of Lorraine there on 6 May, the Prussian king invested the city and waited for hunger or a breach to finish the work. Vienna answered by sending Marshal Daun up from the eastern districts with a fresh host, large enough to make a double duty impossible: Frederick could not keep a ring around the capital and also hold off a relieving column. He chose to go and meet that column, leaving a detachment on the siege lines.',
+      what: 'Kolín, east of the capital on the Elbe side of central Bohemia, is where the two hosts met on 18 June 1757. The king led the Prussian wing of the march in person. Daun had already posted the Austrians on the hills by the town and received the attack. What had been planned as a blow against an exposed flank became a costly frontal fight, and the Austrian line held through the afternoon.',
+      consequence: 'The siege could not survive a beaten field army. Frederick quit Prague, and with that decision the road onward that the May success had seemed to open was closed for the year. Daun’s Austrians kept the Bohemian capital. The king who had not yet been stopped in this war left the theatre he had entered in the spring, and the empire’s army in Bohemia was no longer the one being hunted.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kolin', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-kolin/', publisher: 'British Battles' },
+  ],
+};
+
+export const marshalDaun: EraFigure = {
+  id: 'marshal_daun',
+  name: 'Marshal Daun',
+  role: 'commander',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'Wikipedia gives Leopold Josef Graf Daun, lieutenant field marshal. British Battles calls him Field Marshal Daun and Marshal Daun. Both give him command of the Austrian army that defeated Frederick at Kolín on 18 June 1757. He also commanded the Austrians at Hochkirch in October 1758, which is a later battle and not part of this life’s sources.',
+  bio: {
+    primary: 'Marshal Daun commanded the Austrian army that defeated Frederick the Great at Kolín on 18 June 1757.',
+    secondary: 'Marshal Daun led the Austrian army sent to relieve Prague in June 1757, while Frederick the Great besieged the city after his victory there on 6 May. Frederick came east from the siege to meet him. On 18 June Daun’s army defeated the Prussians at Kolín in central Bohemia. Frederick then abandoned the siege. The life is that command and that victory.',
+    university: 'Daun is the Austrian marshal set to save Prague in the summer of 1757. The Prussian king had beaten Charles of Lorraine on 6 May and closed a ring around the city. Daun brought a second host out of eastern Bohemia, posted it by Kolín, and on 18 June received Frederick’s attack and broke it. The siege was given up afterwards. His command of the army that stopped the king outside Prague is the deed this life keeps.',
+  },
+  sources: kolin1757.sources,
+};
+
+export const pragueKolin1757: EraLine = {
+  id: 'prague_kolin_1757',
+  name: 'Prague and Kolín',
+  from: '1757-06',
+  to: '1757-06-18',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Prussia',
+  summary: 'In June 1757 Frederick the Great left the siege of Prague and marched east, and on 18 June Marshal Daun defeated him at Kolín.',
+  waypoints: [
+    { name: 'Prague', lat: 50.0874654, lng: 14.4212535 },
+    { name: 'Kolín', lat: 50.0288894, lng: 15.2011571 },
+  ],
+  sources: kolin1757.sources,
+};
+
+export const pragueKolin1757Links: EraLink[] = [
+  { lineId: 'prague_kolin_1757', eventId: 'kolin_1757', at: 0 },
+  { lineId: 'prague_kolin_1757', eventId: 'kolin_1757', at: 1 },
+];
+
+export const hochkirch1758: EraEvent = {
+  id: 'hochkirch_1758',
+  date: '1758-10-14',
+  precision: 'day',
+  title: 'Battle of Hochkirch',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Prussia', 'Austria'],
+  figures: ['frederick_ii_prussia', 'marshal_daun'],
+  note: 'Wikipedia names Leopold Josef Graf Daun and prints 80,000 Austrians against 30,000 to 36,000 Prussians. British Battles calls him Marshal Daun and splits the armies into infantry and cavalry totals that do not match those figures. The assault is pre-dawn on the Wikipedia page and timed for five in the morning on the British Battles page. Bautzen is a supply town in one and a distance marker in the other, so it is not a stage of the march.',
+  mapNote: 'Hochkirch, the Saxon village where Marshal Daun’s Austrians surprised Frederick the Great’s camp on 14 October 1758.',
+  levels: {
+    primary: {
+      cause: 'In October 1758 Frederick the Great had camped his Prussian army at the Saxon village of Hochkirch, with Marshal Daun’s Austrians close by.',
+      what: 'On 14 October 1758 Daun’s army struck the Prussian camp at dawn and defeated Frederick at Hochkirch.',
+      consequence: 'The Prussians were driven out of their camp, and Frederick lost the field at Hochkirch to Daun.',
+    },
+    secondary: {
+      cause: 'During the Seven Years War in Saxony, Frederick II of Prussia brought his army to the village of Hochkirch and camped there while he waited on the next move into Silesia. Marshal Daun lay near him with the Austrian army. Frederick did not expect the usually cautious marshal to attack the camp he had chosen.',
+      what: 'Before daylight on 14 October 1758 the Austrians fell on the Prussian camp at Hochkirch. Daun led the assault. Fog covered the ground as the attack came in. Frederick’s army was surprised in its tents and beaten. The fighting wrecked the camp the king had occupied.',
+      consequence: 'Frederick’s force was pushed off the ground at Hochkirch. The Austrian surprise had done what a set-piece battle in the open might not have done against his infantry. Daun did not turn the morning’s success into the destruction of the whole Prussian army, which got away from the village.',
+    },
+    university: {
+      cause: 'Saxony in the autumn of 1758 had become a waiting game between a Prussian king who wanted to draw the Austrians into a fight on his own terms and a marshal who usually refused that invitation. Frederick planted his soldiers at Hochkirch, a village with a new church, and treated Daun’s nearness as a reason to stay rather than as a reason to dig in. The camp stretched away from the houses. Advice from his own officers that the marshal might finally strike was set aside.',
+      what: 'The blow came in the dark of 14 October 1758. Austrian columns left their own fires burning, used the fog, and arrived on the Prussian right and the batteries by the village. Daun himself was with the main body. Men who were still in camp had to form under musketry. By the time the sun was up the position around the church was lost and the king’s guns with it.',
+      consequence: 'Hochkirch was a defeat of the camp, not the end of the Saxon campaign. The beaten regiments left the village. Daun, having achieved the surprise, did not catch the retreating columns and finish them. Frederick joined another corps and was still in the field when winter came. The morning belongs to the marshal who had been thought too slow to try it. The Austrians held the ground the Prussian camp had occupied.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Hochkirch', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-hochkirch/', publisher: 'British Battles' },
+  ],
+};
+
+export const hochkirch1758Place: EraLine = {
+  id: 'hochkirch_1758_place',
+  name: 'Hochkirch',
+  from: '1758-10-14',
+  to: '1758-10-14',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Austria',
+  summary: 'On 14 October 1758 Marshal Daun’s Austrians surprised Frederick the Great’s camp at Hochkirch and defeated him.',
+  waypoints: [{ name: 'Hochkirch', lat: 51.1490082, lng: 14.5689564 }],
+  sources: hochkirch1758.sources,
+};
+
+export const hochkirch1758Links: EraLink[] = [
+  { lineId: 'hochkirch_1758_place', eventId: 'hochkirch_1758', at: 0 },
+];
+
+export const warburg1760: EraEvent = {
+  id: 'warburg_1760',
+  date: '1760-07-31',
+  precision: 'day',
+  title: 'Battle of Warburg',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Britain', 'Hanover', 'France'],
+  figures: ['ferdinand_of_brunswick', 'chevalier_du_muy'],
+  note: 'Wikipedia styles the French commander Louis de Muy. British Battles styles him Lieutenant General Le Chevalier du Muy. The Marquess of Granby led the British cavalry and is not given a separate life here. Strengths differ and are not stated. Wikipedia adds that the allies blocked a crossing of the Diemel and later lost Kassel. Those sequels are not on the British Battles page of the day’s fight.',
+  mapNote: 'Warburg, in north-west Germany, where Prince Ferdinand of Brunswick’s allied army defeated du Muy’s French on 31 July 1760.',
+  levels: {
+    primary: {
+      cause: 'In the Seven Years War Prince Ferdinand of Brunswick led British and Hanoverian troops in north-west Germany against a French army under du Muy.',
+      what: 'On 31 July 1760 Ferdinand’s army defeated du Muy at Warburg, and the Marquess of Granby’s cavalry charged with the attack.',
+      consequence: 'The French were beaten at Warburg. Ferdinand’s allied force held the field in north-west Germany.',
+    },
+    secondary: {
+      cause: 'Prince Ferdinand of Brunswick commanded the allied army in north-west Germany in the summer of 1760, with British regiments beside Hanoverian and other German troops. Opposite him the French were led by du Muy. The campaign had pushed Ferdinand’s people into that corner of Germany, and Warburg lay on the ground where the two forces could meet.',
+      what: 'They fought at Warburg on 31 July 1760. Ferdinand directed the allied side. Du Muy commanded the French. The Marquess of Granby took the British cavalry into the charge and became the figure the day is remembered for, hat and wig lost as he rode. The allied army won the engagement.',
+      consequence: 'Du Muy’s French left the field at Warburg. The victory belonged to Ferdinand’s mixed force of British and German troops, not to a siege or a river crossing fought out in the reports of the battle itself. Granby’s charge was the stroke that carried the allied horse into the French.',
+    },
+    university: {
+      cause: 'Western Germany in 1760 was the theatre where a French host and an allied army of Hanoverians, Hessians and British regiments manoeuvred for the roads toward the Weser. Prince Ferdinand of Brunswick held the allied command. The French detachment he met in July stood under du Muy. Warburg, in the north-west of that country, was the town where their courses crossed. British horse rode with the Hanoverian regiments in Ferdinand’s army.',
+      what: '31 July 1760 is the day. Ferdinand’s infantry and horse, Granby at the head of the British cavalry, closed on du Muy’s line at the town. The charge became the picture of the battle: Granby rode so hard that hat and wig went, and the French could not keep their order under it. Allied victory closed the day, Granby’s horsemen beating the French body on that ground.',
+      consequence: 'Warburg did not decide the whole western campaign, but it stopped du Muy on that day. Ferdinand remained the allied commander in the field. The French loss was the detachment that had come against him, not the distant army of Broglie in its entirety. What the town marks is a cavalry victory inside a war of marches across north-west Germany. Granby’s horsemen were the arm that broke the French line.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Warburg', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-warburg/', publisher: 'British Battles' },
+  ],
+};
+
+export const chevalierDuMuy: EraFigure = {
+  id: 'chevalier_du_muy',
+  name: 'du Muy',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia gives Louis de Muy, from the longer name Louis Nicolas Victor de Félix d’Ollières. British Battles gives Lieutenant General Le Chevalier du Muy. Both make him the French commander defeated by Prince Ferdinand at Warburg on 31 July 1760. Granby led the cavalry and is not this life.',
+  bio: {
+    primary: 'Du Muy commanded the French army that Prince Ferdinand of Brunswick defeated at Warburg on 31 July 1760.',
+    secondary: 'Du Muy was the French general opposite Prince Ferdinand of Brunswick in north-west Germany in the summer of 1760. On 31 July the allied army, British cavalry among it, fought his troops at Warburg. Ferdinand’s side won. Du Muy left the field with the beaten French. The life is his command of that army and the defeat at the town.',
+    university: 'The officer set over the French corps at this German town is du Muy. Midsummer 1760 brought him against the Hanoverian prince who directed the mixed allied host, and the British horse under Granby rode into his order of battle. That charge shattered the line he had drawn up. He quit the ground with the men who could still march. What remains of him here is the lost command on that July afternoon outside Warburg.',
+  },
+  sources: warburg1760.sources,
+};
+
+export const warburg1760Place: EraLine = {
+  id: 'warburg_1760_place',
+  name: 'Warburg',
+  from: '1760-07-31',
+  to: '1760-07-31',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Hanover',
+  summary: 'On 31 July 1760 Prince Ferdinand of Brunswick’s allied army defeated the French under du Muy at Warburg.',
+  waypoints: [{ name: 'Warburg', lat: 51.4886533, lng: 9.1488385 }],
+  sources: warburg1760.sources,
+};
+
+export const warburg1760Links: EraLink[] = [
+  { lineId: 'warburg_1760_place', eventId: 'warburg_1760', at: 0 },
+];
