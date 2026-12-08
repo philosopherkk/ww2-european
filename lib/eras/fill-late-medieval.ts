@@ -2052,3 +2052,336 @@ export const kumanovoPristina1389Links: EraLink[] = [
   { lineId: 'kumanovo_pristina_1389', eventId: 'kosovo_1389', at: 0 },
   { lineId: 'kumanovo_pristina_1389', eventId: 'kosovo_1389', at: 1 },
 ];
+
+const sluys1340: EraEvent = {
+  id: 'sluys_1340',
+  date: '1340-06-24',
+  precision: 'day',
+  title: 'Battle of Sluys',
+  kind: 'battle',
+  fronts: ['france_and_low_countries', 'north_sea'],
+  countries: ['England', 'France'],
+  figures: ['edward_iii', 'hugues_quieret', 'nicolas_behuchet'],
+  note: 'Ship counts differ, so none is given. Wikipedia says Quiéret was beheaded after capture. British Battles records Béhuchet as captured and hanged and does not describe Quiéret’s death. The sailing from the Orwell is in the Wikipedia account only.',
+  mapNote: 'Sluis marks the harbour of Sluys, now inland in Zeeland, where Edward III’s fleet defeated the French on 24 June 1340.',
+  levels: {
+    primary: {
+      cause: 'Edward III brought an English fleet to the harbour of Sluys, where Hugues Quiéret and Nicolas Béhuchet held a French fleet across the roadstead.',
+      what: 'On 24 June 1340 Edward III’s seamen defeated that French fleet in the harbour of Sluys.',
+      consequence: 'The English victory was decisive, and Nicolas Béhuchet was hanged when the fighting ended.',
+    },
+    secondary: {
+      cause: 'England and France were already at war when their fleets met in an inlet between Zeeland and West Flanders. The port, called Sluys and later Sluis, could still take a large gathering of ships. Quiéret served as admiral on the French side and Béhuchet as constable, and Castilian and Genoese craft lay with them. Edward came to force that anchorage. The collision was fought afloat, inside the harbour, rather than on a beach.',
+      what: 'The day of the action was 24 June 1340. Edward’s line of ships closed on the French formation in the roadstead and broke it. Quiéret and Béhuchet had drawn their vessels up to bar the entrance, and the English attack carried the anchorage. The fight stayed on the water until the French order of ships gave way. Sluys remained the name of the harbour in which that fleet was beaten.',
+      consequence: 'Edward left the inlet with a clear win. Béhuchet, taken in the defeat, was hanged. French control of that roadstead did not outlast the day. The harbour fight closed the opening naval clash of the war in England’s favour, with the constable dead by the rope.',
+    },
+    university: {
+      cause: 'England and France met at sea because Edward’s fleet had to pass a hostile gathering of ships. Sluys, the Flemish harbour on a silted inlet between Zeeland and West Flanders, was the anchorage where that gathering waited. Quiéret held the admiral’s rank and Béhuchet the constable’s, and ships from Castile and Genoa rode with the French line. Edward’s purpose was to break that block and take the roadstead. The battle grew from that closed harbour and from the fleet waiting inside it.',
+      what: 'Fighting fell on 24 June 1340. The English came into the roadstead and closed on the French ships. Those ships had been bound into a defensive line inside the harbour, and they were then struck and boarded. Edward commanded the attacking fleet in person. The French formation was destroyed as a fighting force, and the inlet passed into English hands. The action is the Battle of Sluys, fought in the harbour later called Sluis.',
+      consequence: 'Victory gave Edward command of the crossing he had come to force. Béhuchet was captured and hanged. The wider war did not end in the inlet, and coastal raids returned in later months, yet those raids sit outside this day’s result. What the day itself settled is narrower. The French fleet at Sluys was destroyed as a battle line, and the constable died by hanging after the defeat.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Sluys',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-sluys/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const shrewsbury1403: EraEvent = {
+  id: 'shrewsbury_1403',
+  date: '1403-07-21',
+  precision: 'day',
+  title: 'Battle of Shrewsbury',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['henry_iv', 'henry_hotspur'],
+  note: 'Wikipedia sets part of the fighting at Battlefield, three miles north of Shrewsbury, and sends Hotspur through Chester. British Battles names the battle at Shrewsbury and has him raise his army in Cheshire. The arrow in Hotspur’s face is the British Battles wording. Wikipedia says he was killed by an arrow, and says the prince was hit in the face.',
+  mapNote: 'Shrewsbury is the western English town where King Henry IV’s army defeated Henry Hotspur Percy on 21 July 1403.',
+  levels: {
+    primary: {
+      cause: 'Henry Hotspur Percy rose against King Henry IV and brought a rebel army to meet the king at Shrewsbury.',
+      what: 'On 21 July 1403 Henry IV’s army defeated Hotspur at Shrewsbury, and Hotspur was killed by an arrow.',
+      consequence: 'The royal victory ended Hotspur’s rising, and King Henry IV remained on the throne.',
+    },
+    secondary: {
+      cause: 'The Percy family turned against the king they had once supported. In July 1403 Sir Henry Percy, called Hotspur, raised men in Cheshire and came to fight. King Henry IV, with his son Henry of Monmouth, reached Shrewsbury to face that rebel host. The Earl of Worcester, Hotspur’s uncle, stood on the rebel side. The cause is Hotspur’s armed challenge to the crown, brought to a battle at that western town.',
+      what: 'The armies fought on 21 July 1403 at Shrewsbury, in the west of England. Henry IV commanded the royal side, with the prince beside him. Hotspur commanded the rebels and was killed by an arrow while the struggle was still being decided. The rebel line broke once his death was known. The king’s soldiers kept the field.',
+      consequence: 'Hotspur’s death ended the immediate Percy challenge in the field. Henry IV’s victory kept him on the throne. The Earl of Douglas, who had come with the rebels, was taken prisoner. The rising gathered in Cheshire did not pull the crown from Henry IV.',
+    },
+    university: {
+      cause: 'Henry IV’s hold on the crown was challenged in 1403 by Sir Henry Percy, known as Hotspur, a lord of the north whose family had turned against the king. Hotspur came south into Cheshire and raised a rebel army there. His uncle the Earl of Worcester was joined to the project, and Archibald, Earl of Douglas, was among the men who stood with the rebels. The king did not wait in the midlands. He and Prince Henry of Monmouth brought a royal army to Shrewsbury, the western town where the two hosts met. The cause is that armed bid to pull Henry IV from the throne.',
+      what: '21 July 1403 is the day of the battle. The place is Shrewsbury. Henry IV directed the royal army. Hotspur directed the rebels until an arrow killed him. Prince Henry of Monmouth fought on his father’s side and was wounded in the face during the struggle. Once Hotspur fell, the rebel ranks lost heart and left the ground. The royal army remained in possession. The killing of the rebel leader is the action the day contains.',
+      consequence: 'The victory settled the rising in Henry IV’s favour. Hotspur was dead, brought down by an arrow, and his army dissolved. Douglas was captured on the field. Worcester did not escape the aftermath, for he was executed for treason after the battle. Henry of Monmouth survived his wound and stayed beside the king. The throne remained with Henry IV, and the challenge carried out of Cheshire finished on the field at Shrewsbury.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Shrewsbury',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/wars-of-the-roses/battle-of-shrewsbury/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const bauge1421: EraEvent = {
+  id: 'bauge_1421',
+  date: '1421-03-22',
+  precision: 'day',
+  title: 'Battle of Baugé',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['England', 'France', 'Scotland'],
+  figures: ['duke_of_clarence', 'john_stewart_buchan'],
+  note: 'Wikipedia places the fight at Baugé, east of Angers. British Battles places it at Baugé, north of Tours, and sends Clarence past Le Mans on the way toward Angers. Those relative towns are not one shared march. The personal name Thomas is in the Wikipedia account. Troop numbers differ.',
+  mapNote: 'Baugé is the town in France where the Earl of Buchan’s Franco-Scottish army defeated the Duke of Clarence on 22 March 1421.',
+  levels: {
+    primary: {
+      cause: 'The Duke of Clarence, younger brother of King Henry V, led an English army against the Franco-Scottish force of the Earl of Buchan.',
+      what: 'On 22 March 1421 that Franco-Scottish army defeated the English at Baugé, and the Duke of Clarence was killed.',
+      consequence: 'The defeat was a heavy English loss in the Hundred Years’ War, and Clarence did not survive the field.',
+    },
+    secondary: {
+      cause: 'Henry V’s campaigns had left an English army deep in France, and in 1421 his younger brother Clarence took a column into the country. John Stewart, Earl of Buchan, commanded Scots who were serving with the Dauphin’s host, and French soldiers stood with them. The two sides met at Baugé. Clarence was seeking a fight with that Franco-Scottish army, and Buchan was already in the field to stop the English advance.',
+      what: 'The battle was fought on 22 March 1421 at Baugé. Buchan’s Franco-Scottish soldiers broke Clarence’s men in a sharp fight. The duke was killed during the action, and the English attack failed. The town gives the engagement its name. What the day contains is that defeat and the death of Henry V’s brother at the head of the English column.',
+      consequence: 'Buchan’s victory stopped that English column. Clarence’s death removed the king’s brother from the war in France. The Hundred Years’ War did not end at Baugé, but the field was a clear reverse for the English and a success for the Franco-Scottish army the earl commanded.',
+    },
+    university: {
+      cause: 'By 1421 the English war in France was being carried by captains who answered to Henry V, and the Duke of Clarence was the brother sent with a field force into the country south of the English holdings. The Dauphin’s defence drew on Scottish soldiers as well as French ones. John Stewart, Earl of Buchan, was the Scot placed over that combined army. Clarence’s march brought him against Buchan at Baugé. The cause is that meeting of an English column with a Franco-Scottish army already posted to resist it.',
+      what: '22 March 1421 is the date of the collision. The ground is the town of Baugé. Clarence led the English into the fight and was killed before it ended. Buchan’s soldiers held and turned the attack back on the column that had offered it. The duke’s death and the failure of his assault are the course of the day. The engagement takes its name from the town where the two hosts met.',
+      consequence: 'The reverse cost England the duke who had been conducting this southern stroke, and it heartened the Dauphin’s party, whose Scottish contingent under Buchan had beaten a royal brother. Henry V remained king, and the war in France continued under other English captains, but those later campaigns are not the result of this afternoon. The result is the Franco-Scottish victory at Baugé on 22 March 1421 and the death of the Duke of Clarence in that defeat.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Baug%C3%A9',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-bauge/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const huguesQuieret: EraFigure = {
+  id: 'hugues_quieret',
+  name: 'Hugues Quiéret',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia says he was beheaded after capture. British Battles names him as a French commander and does not describe that death.',
+  bio: {
+    primary: 'Hugues Quiéret, admiral of France, commanded the French fleet with Nicolas Béhuchet at Sluys on 24 June 1340. Edward III’s English fleet defeated them.',
+    secondary: 'Quiéret held the French admiral’s place in the harbour fight at Sluys. On 24 June 1340 he and Béhuchet, the constable, had a fleet lying in the inlet between Zeeland and West Flanders when Edward III attacked. The English broke that fleet. Quiéret’s command is the part of the day that belongs to him: he was the admiral of the force Edward defeated in the roadstead.',
+    university: 'Hugues Quiéret was the Breton knight who served as Admiral of France when the fleets met at Sluys. The harbour, later called Sluis, stands on the old inlet between Zeeland and West Flanders. On 24 June 1340 he shared the French command with Nicolas Béhuchet, and Edward III brought the English ships into the roadstead against them. The French line was broken and the English kept the anchorage. He is the admiral who lost that opening naval battle of the war.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Sluys',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-sluys/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const nicolasBehuchet: EraFigure = {
+  id: 'nicolas_behuchet',
+  name: 'Nicolas Béhuchet',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  bio: {
+    primary: 'Nicolas Béhuchet commanded the French fleet with Hugues Quiéret at Sluys on 24 June 1340. He was captured and hanged after Edward III’s victory.',
+    secondary: 'Béhuchet was constable of France and one of the two French leaders in the harbour at Sluys. On 24 June 1340 the English fleet under Edward III defeated the ships he and Admiral Quiéret had drawn up in the inlet. Béhuchet was taken in that defeat and hanged. That command, and the hanging that followed it, are the life that belongs to the day.',
+    university: 'Nicolas Béhuchet held the constable’s rank in the French fleet that waited at Sluys, the harbour between Zeeland and West Flanders which later ages call Sluis. He shared the command with Admiral Hugues Quiéret. On 24 June 1340 Edward III attacked in the roadstead and destroyed the French battle line. Béhuchet was captured and hanged after the fight, a punishment set down for the constable who had lost the anchorage. The life these accounts share is the commander who was hanged when the English fleet won at Sluys.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Sluys',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-sluys/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const henryIv: EraFigure = {
+  id: 'henry_iv',
+  name: 'Henry IV',
+  role: 'ruler',
+  country: 'England',
+  allegiance: 'England',
+  bio: {
+    primary: 'King Henry IV defeated the rebel army of Henry Hotspur Percy at Shrewsbury on 21 July 1403. Hotspur was killed by an arrow.',
+    secondary: 'Henry IV was the king Hotspur rose against in 1403. He brought a royal army to Shrewsbury, with his son Henry of Monmouth beside him, and on 21 July fought the rebels Hotspur had raised in Cheshire. The king’s side won, and Hotspur was killed by an arrow. Henry IV kept the throne. The win at Shrewsbury is what this day adds to his reign.',
+    university: 'Henry IV met the Percy rising at Shrewsbury, in the west of England, on 21 July 1403. Hotspur had raised a rebel army in Cheshire, with the Earl of Worcester and the Earl of Douglas among those who stood against the crown. The king commanded the royal host in person, and Prince Henry of Monmouth fought with him and was wounded. Hotspur fell to an arrow, the rebel army broke, and Henry IV remained king. His life in this battle is the monarch who crushed that rising and kept his crown.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Shrewsbury',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/wars-of-the-roses/battle-of-shrewsbury/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const henryHotspur: EraFigure = {
+  id: 'henry_hotspur',
+  name: 'Henry Hotspur Percy',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  bio: {
+    primary: 'Henry Hotspur Percy led a rebel army against King Henry IV at Shrewsbury on 21 July 1403. He was killed by an arrow, and the rising failed.',
+    secondary: 'Hotspur, Sir Henry Percy, turned against Henry IV and raised men in Cheshire in July 1403. He brought that rebel army to Shrewsbury, where the king and Prince Henry of Monmouth met him on 21 July. An arrow killed Hotspur during the battle, and his men gave way. The life is the rebel captain who died at Shrewsbury and did not unseat the king.',
+    university: 'Sir Henry Percy, called Hotspur, was the Percy lord who challenged Henry IV in 1403. He came south, raised a rebel army in Cheshire, and stood at Shrewsbury with his uncle the Earl of Worcester and with Archibald, Earl of Douglas. On 21 July the king’s army brought him to battle. Hotspur was killed by an arrow, the rebel ranks dissolved, and the bid to pull Henry from the throne failed. He is the captain who died by that arrow on the field at Shrewsbury.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Shrewsbury',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/wars-of-the-roses/battle-of-shrewsbury/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const dukeOfClarence: EraFigure = {
+  id: 'duke_of_clarence',
+  name: 'Duke of Clarence',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  note: 'Wikipedia names him Thomas, Duke of Clarence, the king’s brother. British Battles calls him the Duke of Clarence, King Henry V’s younger brother. Both record his death at Baugé.',
+  bio: {
+    primary: 'The Duke of Clarence, younger brother of King Henry V, led the English at Baugé on 22 March 1421. He was killed when the Earl of Buchan’s army defeated them.',
+    secondary: 'Clarence was the brother Henry V sent with an English column into France in 1421. On 22 March he met the Franco-Scottish army of John Stewart, Earl of Buchan, at Baugé. The attack failed, and Clarence was killed on the field. His command and that death are the loss of a royal brother in the defeat at Baugé.',
+    university: 'The Duke of Clarence was King Henry V’s younger brother and the English captain at Baugé. In 1421 he carried a field force against the Dauphin’s defenders, among them the Scottish soldiers commanded by the Earl of Buchan. The armies fought on 22 March 1421. Clarence was killed before the day ended, and his column was beaten. The Hundred Years’ War went on under other English leaders, but those later years are not this life. The life is the duke who died at Baugé when Buchan’s Franco-Scottish army won.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Baug%C3%A9',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-bauge/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const johnStewartBuchan: EraFigure = {
+  id: 'john_stewart_buchan',
+  name: 'John Stewart, Earl of Buchan',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Scotland',
+  bio: {
+    primary: 'John Stewart, Earl of Buchan, commanded the Franco-Scottish army that defeated the English at Baugé on 22 March 1421. The Duke of Clarence was killed in that defeat.',
+    secondary: 'Buchan led Scots who were serving with the Dauphin when the Duke of Clarence brought an English column to Baugé. On 22 March 1421 his Franco-Scottish army broke that column and killed the duke. The victory was his as commander of the side that held the field. The life told of him is that command and that success against Henry V’s brother.',
+    university: 'John Stewart, Earl of Buchan, was the Scottish lord placed over the Franco-Scottish army at Baugé. He commanded men who had come to strengthen the Dauphin’s defence of France against the English. On 22 March 1421 the Duke of Clarence, Henry V’s younger brother, attacked, and Buchan’s soldiers defeated him. Clarence died in the fight. Buchan’s life on that day is the commander whose army won at Baugé and ended the duke’s campaign.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Baug%C3%A9',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-bauge/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const sluys1340Place: EraLine = {
+  id: 'sluys_1340_place',
+  name: 'Sluys',
+  from: '1340-06-24',
+  to: '1340-06-24',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'England',
+  summary: 'On 24 June 1340 Edward III’s English fleet defeated the French fleet in the harbour of Sluys, later called Sluis.',
+  waypoints: [
+    { name: 'Sluis', lat: 51.3083996, lng: 3.3874159 },
+  ],
+  sources: sluys1340.sources,
+};
+
+const sluys1340Links: EraLink[] = [
+  { lineId: 'sluys_1340_place', eventId: 'sluys_1340', at: 0 },
+];
+
+const shrewsbury1403Place: EraLine = {
+  id: 'shrewsbury_1403_place',
+  name: 'Shrewsbury',
+  from: '1403-07-21',
+  to: '1403-07-21',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'England',
+  summary: 'On 21 July 1403 King Henry IV’s army defeated Henry Hotspur Percy at Shrewsbury, and Hotspur was killed by an arrow.',
+  waypoints: [
+    { name: 'Shrewsbury', lat: 52.707755, lng: -2.7540658 },
+  ],
+  sources: shrewsbury1403.sources,
+};
+
+const shrewsbury1403Links: EraLink[] = [
+  { lineId: 'shrewsbury_1403_place', eventId: 'shrewsbury_1403', at: 0 },
+];
+
+const bauge1421Place: EraLine = {
+  id: 'bauge_1421_place',
+  name: 'Baugé',
+  from: '1421-03-22',
+  to: '1421-03-22',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Scotland',
+  summary: 'On 22 March 1421 the Franco-Scottish army of the Earl of Buchan defeated the Duke of Clarence at Baugé, and Clarence was killed.',
+  waypoints: [
+    { name: 'Baugé', lat: 47.5422732, lng: -0.1040831 },
+  ],
+  sources: bauge1421.sources,
+};
+
+const bauge1421Links: EraLink[] = [
+  { lineId: 'bauge_1421_place', eventId: 'bauge_1421', at: 0 },
+];
+
+export const LATE_MEDIEVAL_ROUND11_EVENTS: EraEvent[] = [
+  sluys1340, shrewsbury1403, bauge1421,
+];
+
+export const LATE_MEDIEVAL_ROUND11_FIGURES: EraFigure[] = [
+  huguesQuieret, nicolasBehuchet, henryIv, henryHotspur, dukeOfClarence, johnStewartBuchan,
+];
+
+export const LATE_MEDIEVAL_ROUND11_LINES: EraLine[] = [
+  sluys1340Place, shrewsbury1403Place, bauge1421Place,
+];
+
+export const LATE_MEDIEVAL_ROUND11_LINKS: EraLink[] = [
+  ...sluys1340Links, ...shrewsbury1403Links, ...bauge1421Links,
+];

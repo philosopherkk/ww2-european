@@ -51,6 +51,10 @@ import {
   varna1444Links,
   varna1444Place,
   wladyslawIii,
+  LATE_MEDIEVAL_ROUND11_EVENTS,
+  LATE_MEDIEVAL_ROUND11_FIGURES,
+  LATE_MEDIEVAL_ROUND11_LINES,
+  LATE_MEDIEVAL_ROUND11_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -385,6 +389,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND4_LINES,
       figures: LATE_MEDIEVAL_ROUND4_FIGURES,
       links: LATE_MEDIEVAL_ROUND4_LINKS,
+    },
+    {
+      id: 'sluys-shrewsbury-bauge',
+      title: 'Sluys, Shrewsbury, and Baugé',
+      monthLabel: 'June 1340 – March 1421',
+      events: LATE_MEDIEVAL_ROUND11_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND11_LINES,
+      figures: LATE_MEDIEVAL_ROUND11_FIGURES,
+      links: LATE_MEDIEVAL_ROUND11_LINKS,
     },
     {
       id: 'kosovo-1389',
