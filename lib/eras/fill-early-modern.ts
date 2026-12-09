@@ -4244,3 +4244,243 @@ export const vellinghausen1761Place: EraLine = {
 export const vellinghausen1761Links: EraLink[] = [
   { lineId: 'vellinghausen_1761_place', eventId: 'vellinghausen_1761', at: 0 },
 ];
+
+export const dunbar1650: EraEvent = {
+  id: 'dunbar_1650',
+  date: '1650-09-03',
+  precision: 'day',
+  title: 'Battle of Dunbar',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England', 'Scotland'],
+  figures: ['oliver_cromwell', 'david_leslie'],
+  note: 'Wikipedia and British Battles both date the battle 3 September 1650 and send Cromwell’s army from Musselburgh to Dunbar, where it defeated David Leslie. Both say about 5,000 Scottish prisoners were marched south, and that Edinburgh was taken afterwards. British Battles prints about 11,000 English and about 23,000 Scots. Wikipedia’s army totals differ, so no strength is given here. British Battles once dates the entry into Scotland 22 July 1649. Wikipedia dates that crossing 22 July 1650. The day stays out. Each account gives a different later date for the surrender of Edinburgh Castle, so those dates stay out.',
+  mapNote: 'Cromwell’s English army left Musselburgh for Dunbar, and on 3 September 1650 it defeated David Leslie’s Scots at that port.',
+  levels: {
+    primary: {
+      cause: 'In September 1650 Oliver Cromwell’s English army left Musselburgh for the port of Dunbar, and David Leslie’s Scottish army followed that retreat.',
+      what: 'On 3 September 1650 the armies fought at Dunbar. Cromwell’s soldiers defeated Leslie’s Scots, and about 5,000 of the Scots were taken prisoner.',
+      consequence: 'Leslie’s army was broken beside the port. Cromwell held Dunbar, then moved on and took Edinburgh.',
+    },
+    secondary: {
+      cause: 'The summer invasion had stuck fast before the Scottish capital. Leslie kept his Covenanters behind earthworks and cleared the countryside of provisions, so the invaders lived from their ships. Their shore station was Musselburgh. At the start of September that station was abandoned. The column filed east along the coast until the fleet could meet it again at Dunbar, and the pursuing host stayed on its heels the whole way.',
+      what: 'Arrival at the harbour fell on the first, and the collision on the third. Leslie first occupied the ridge, then brought his regiments down onto the plain where a burn cuts the road. English horse and foot went over the burn and struck the Scottish front. That front gave way. When the clash ended, the ground by the town was no longer a Scottish position.',
+      consequence: 'The coast road was open again. A mass of captives went south under escort, and the remainder of Leslie’s host slipped inland. Cromwell did not make a long halt at the harbour. His regiments continued to the capital and occupied the city. The day’s decision was the destruction of the army that had shadowed the retreat.',
+    },
+    university: {
+      cause: 'Before the withdrawal, Cromwell’s regiments had stood outside Edinburgh and tried the port of Leith, without drawing Leslie into the open. The Scots held a fortified line and stripped the farms between that line and the invaders. Stores came off the ships at Musselburgh. Sickness and want of stores then ended the halt. The march followed the shore to Dunbar, with Scottish riders pressing it, while Leslie’s main body closed the Berwick road at the Cockburnspath defile so the column could not slip back into England.',
+      what: 'The anchorage filled on the first day of the month. Leslie’s people held the hill called Doon, then left its crest and crowded onto the shelf beside the burn. Cromwell took that descent as the opening he had lacked all summer. English cavalry cleared the crossings, and infantry followed over the water. Brigades still jammed against the slope never got into the fight. The Scottish order broke, and men ran back up the hill or away along the roads.',
+      consequence: 'Fugitives and formed parties left the field. Captives in large numbers were escorted south. Leslie gathered what he could farther inland. Cromwell’s next march was to Edinburgh, and the city fell to him, while the castle was not taken in the same stroke. The men who had blocked the border road were no longer an army across it. South of the Forth the host that had stood against him was gone.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1650)', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/battle-of-dunbar/', publisher: 'British Battles' },
+  ],
+};
+
+export const musselburghDunbar1650: EraLine = {
+  id: 'musselburgh_dunbar_1650',
+  name: 'Musselburgh to Dunbar',
+  from: '1650-09',
+  to: '1650-09-03',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'In September 1650 Oliver Cromwell’s English army retreated from Musselburgh to Dunbar, and on 3 September it defeated David Leslie’s Scots there.',
+  waypoints: [
+    { name: 'Musselburgh', lat: 55.9421202, lng: -3.0538516 },
+    { name: 'Dunbar', lat: 56.0021385, lng: -2.5158237 },
+  ],
+  sources: dunbar1650.sources,
+};
+
+export const musselburghDunbar1650Links: EraLink[] = [
+  { lineId: 'musselburgh_dunbar_1650', eventId: 'dunbar_1650', at: 0 },
+  { lineId: 'musselburgh_dunbar_1650', eventId: 'dunbar_1650', at: 1 },
+];
+
+export const cheriton1644: EraEvent = {
+  id: 'cheriton_1644',
+  date: '1644-03-29',
+  precision: 'day',
+  title: 'Battle of Cheriton',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['william_waller', 'ralph_hopton', 'earl_of_forth'],
+  note: 'Wikipedia and British Battles both date the battle 29 March 1644 at Cheriton in Hampshire, and both send the royalist army from Winchester. Wikipedia dates that march 27 March. British Battles dates the march out of Winchester 26 March, so the opening day is not stated. Both give the royalists about 3,500 foot and 2,500 horse. Parliament’s totals differ, 6,500 infantry in Wikipedia and about 5,000 foot in British Battles, so they are not used. Wikipedia writes New Alresford. British Battles writes Alresford. That town is not a point on the march.',
+  mapNote: 'Hopton and Forth marched from Winchester to Cheriton, and on 29 March 1644 Waller’s army defeated them in Hampshire.',
+  levels: {
+    primary: {
+      cause: 'In March 1644 Lord Hopton and the Earl of Forth led a royalist army out of Winchester to stand between Sir William Waller and London.',
+      what: 'On 29 March 1644 Waller’s parliamentary army met them at Cheriton in Hampshire. The royalists had about 3,500 foot and 2,500 horse.',
+      consequence: 'Waller’s army defeated the royalists. Hopton and Forth fell back, and their hope of retaking south-east England ended at Cheriton.',
+    },
+    secondary: {
+      cause: 'Hampshire was the prize. Hopton’s western men, stiffened by Forth’s detachment from the king’s Oxford army, used Winchester as their base. Waller, with the Southern Association, was pushing in from the east. The royalist generals chose to put themselves across his road to the capital, and they marched out of Winchester towards Cheriton.',
+      what: 'The meeting came on 29 March, east of Winchester, at the village of Cheriton. Forth and Hopton shared the royalist direction. Waller directed the parliamentary host, which had the larger part of the horse. Royalist foot and cavalry, about three and a half thousand and two and a half thousand, came onto the ridge by Cheriton Wood. Waller’s musketeers and horse broke that deployment.',
+      consequence: 'The king’s men could not renew the attack. They left the field and made for Basing House, then went on towards Oxford. Waller had won the day in Hampshire. The separate western campaign was finished, and the royalist bid for the south-east died with the defeat at the village.',
+    },
+    university: {
+      cause: 'After the winter around Winchester and Alton, the two royalist chiefs still hoped to keep Waller from slipping past them into the west. Forth had joined Hopton with men drawn from Charles’s main army. Their answer was a march from Winchester, timed to reach the high ground before the parliamentary horse. The village they made for sits in Hampshire, on the road that would have left Waller shut off from London.',
+      what: 'Fighting opened on the twenty-ninth. Waller’s musketeers took the wood, and the royalist foot sent against it could not keep the trees. A charge by Bard’s regiment was destroyed. Hopton’s horse, sent in afterwards, fared no better against Waller’s cavalry. Forth and Hopton saw that another assault would fail, and as evening came they drew the army off the ridge. The parliamentary line was left holding the ground it had taken.',
+      consequence: 'Retreat did not stop at the first halt. The beaten force passed by Basing House and was pulled back towards the king’s army at Oxford, Forth and Hopton with it. Cheriton ended the separate royalist effort in the south-east. The two chiefs who had marched from Winchester did not keep a campaign of their own after the village. Waller had the victory, and the royalist hope of holding that part of England died on the field.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cheriton', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/battle-of-cheriton/', publisher: 'British Battles' },
+  ],
+};
+
+export const williamWaller: EraFigure = {
+  id: 'william_waller',
+  name: 'Sir William Waller',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia and British Battles both give him command of the parliamentary army, the Army of the Southern Association, that defeated Hopton and Forth at Cheriton on 29 March 1644.',
+  bio: {
+    primary: 'Sir William Waller commanded the parliamentary army that defeated Hopton and Forth at Cheriton in Hampshire on 29 March 1644.',
+    secondary: 'Waller led the Army of the Southern Association in the spring of 1644. He brought it against the royalist force based at Winchester, and on 29 March he fought that force at Cheriton. Hopton and the Earl of Forth shared the royalist command. Waller’s men won the field. The life is his direction of the parliamentary army on the day the royalist march out of Winchester failed.',
+    university: 'The parliamentary general in Hampshire that March was Sir William Waller. His army met a royalist host which Forth and Hopton had led from Winchester, and the collision was at Cheriton on the twenty-ninth. He kept the wood and then the ridge. The enemy left for Basing House. What this life keeps is that command, that village fight, and the defeat he inflicted on the two royalist chiefs.',
+  },
+  sources: cheriton1644.sources,
+};
+
+export const ralphHopton: EraFigure = {
+  id: 'ralph_hopton',
+  name: 'Lord Hopton',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia calls him Sir Ralph Hopton. British Battles calls him Lord Ralph Hopton. Both give him command of the royalist army with the Earl of Forth at Cheriton on 29 March 1644, and both give that army about 3,500 foot and 2,500 horse.',
+  bio: {
+    primary: 'Lord Hopton, with the Earl of Forth, led the royalist army from Winchester to Cheriton, where Waller defeated it on 29 March 1644.',
+    secondary: 'Ralph Hopton commanded the royalist western army in Hampshire, and the Earl of Forth joined him for the March campaign. They left Winchester and fought Sir William Waller at Cheriton on 29 March 1644. Their foot numbered about 3,500 and their horse about 2,500. The day went against them, and they fell back towards Basing House. The life is his share of that lost command.',
+    university: 'Hopton is the royalist officer who held the western contingent when Forth arrived from Oxford with a detachment of the king’s army. Together they tried to bar Waller’s road by marching from Winchester into Hampshire. Cheriton, on 29 March 1644, is where that attempt ended. Waller broke the deployment by the wood. Hopton left the field with Forth. The beaten army did not keep a separate campaign in the south-east after that village.',
+  },
+  sources: cheriton1644.sources,
+};
+
+export const earlOfForth: EraFigure = {
+  id: 'earl_of_forth',
+  name: 'Earl of Forth',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Royalists',
+  note: 'Wikipedia calls him the Earl of Forth. British Battles names him Patrick Ruthven, Lord Forth, and says he brought troops from the king’s Oxford army. Both give him joint command with Hopton of the royalists defeated at Cheriton on 29 March 1644.',
+  bio: {
+    primary: 'The Earl of Forth jointly commanded the royalist army with Hopton at Cheriton, and Waller defeated them on 29 March 1644.',
+    secondary: 'Patrick Ruthven, Earl of Forth, came from the king’s Oxford army to join Hopton in Hampshire. On 29 March 1644 he shared the royalist command at Cheriton against Sir William Waller. The royalists were defeated and drew off towards Basing House. The life is his joint command on the day that Hampshire fight was lost.',
+    university: 'Forth is the officer Charles sent to Hopton when the western army needed a senior colleague. He marched with that army from Winchester and stood with Hopton on 29 March 1644 at Cheriton. Waller commanded the parliamentary side and won. Forth left the ridge with the men he had helped to direct. His part in the record of this day is that shared royalist command, and the defeat which closed the southern bid.',
+  },
+  sources: cheriton1644.sources,
+};
+
+export const winchesterCheriton1644: EraLine = {
+  id: 'winchester_cheriton_1644',
+  name: 'Winchester to Cheriton',
+  from: '1644-03',
+  to: '1644-03-29',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'In March 1644 Hopton and Forth marched from Winchester to Cheriton, and on 29 March Waller’s army defeated them there.',
+  waypoints: [
+    { name: 'Winchester', lat: 51.0612766, lng: -1.3131692 },
+    { name: 'Cheriton', lat: 51.0527816, lng: -1.1697809 },
+  ],
+  sources: cheriton1644.sources,
+};
+
+export const winchesterCheriton1644Links: EraLink[] = [
+  { lineId: 'winchester_cheriton_1644', eventId: 'cheriton_1644', at: 0 },
+  { lineId: 'winchester_cheriton_1644', eventId: 'cheriton_1644', at: 1 },
+];
+
+export const klosterKamp1760: EraEvent = {
+  id: 'kloster_kamp_1760',
+  date: '1760-10-15',
+  precision: 'day',
+  title: 'Battle of Kloster Kamp',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Britain', 'Hanover', 'France'],
+  figures: ['hereditary_prince_brunswick', 'marquis_de_castries'],
+  note: 'Wikipedia and British Battles both date the battle 15 October 1760 and send the hereditary prince from the siege of Wesel to Kloster Kamp, where the Marquis de Castries defeated him. Wikipedia also records a death on the night of 14 October. Wikipedia’s summary table gives the allies 26,000 and the French 25,000, while its narrative says Ferdinand dispatched 20,000. British Battles prints 20,000 allied and 25,000 French. The allied total is not stable, so no strength is stated. Wikipedia gives the prince the personal name Charles William Ferdinand. British Battles calls him the hereditary prince, or Erbprinz. British Battles adds that he had a fall. That detail is not repeated here.',
+  mapNote: 'The hereditary prince left the siege of Wesel to fight Castries at Kloster Kamp, and the French held the convent on 15 October 1760.',
+  levels: {
+    primary: {
+      cause: 'In October 1760 Ferdinand of Brunswick sent the hereditary prince with an allied force to seize Wesel on the Rhine.',
+      what: 'The prince left that siege to fight the Marquis de Castries at the convent of Kloster Kamp. The attack opened in the night of 15 October 1760.',
+      consequence: 'Castries’s French troops beat the allied attack. The hereditary prince retreated, and Wesel stayed out of allied hands.',
+    },
+    secondary: {
+      cause: 'Hanover was the worry that autumn. Ferdinand, directing the allied army, looked for a blow on the lower Rhine that would pull French corps westward. He gave the hereditary prince a detached command and pointed it at Wesel, where the Lippe meets the river. The bridge there had already been destroyed. Castries was hurrying up to save the garrison.',
+      what: 'The prince laid siege to Wesel on the Rhine. Castries did not wait inside the walls. He posted his men by the convent of Kloster Kamp, west of the river, behind a canal. On 15 October the allied vanguard went in by night, cleared the convent and took the canal bridge. French reserves then counter-attacked, and the allied foot gave way.',
+      consequence: 'The hereditary prince ordered a withdrawal back towards the Rhine. Castries did not press the retiring columns. The diversion had failed. Wesel remained French, and the night fight at the convent was a French success. The allied detachment left the field without being destroyed.',
+    },
+    university: {
+      cause: 'Western Germany in the later months of 1760 still held an allied army under Ferdinand, with French forces threatening the electorate he was there to cover. A detached stroke towards the Rhine was his way of shifting those forces. The officer he chose was the hereditary prince of Brunswick, not himself. The objective town was Wesel. Opposite the detachment, the Marquis de Castries moved to protect that place and to meet the allies in the open.',
+      what: 'Investment of Wesel came first, after the French had broken the bridge where the Lippe meets the Rhine. Castries declined a passive defence and occupied the ground from the canal line up to the hilltop convent. The allied approach on 15 October began late and struck after dark. Eliott’s advanced troops drove the French from the cloister and seized the crossing. Castries brought up reserves, rallied the men who had fallen back, and threw them forward again. Allied infantry could not hold what the vanguard had taken.',
+      consequence: 'The prince told his men to retire towards the Rhine. French troops let the retreat finish. No pursuit turned the repulse into a destruction of the detachment. The convent stayed with Castries. The town that had drawn the expedition was not captured. What the night decided was a French defensive success on the lower Rhine, and an allied column back on the bank from which it had come to attack.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kloster_Kampen', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-kloster-kamp/', publisher: 'British Battles' },
+  ],
+};
+
+export const hereditaryPrinceBrunswick: EraFigure = {
+  id: 'hereditary_prince_brunswick',
+  name: 'Hereditary Prince of Brunswick',
+  role: 'commander',
+  country: 'Brunswick',
+  allegiance: 'Hanover',
+  note: 'Wikipedia names him Charles William Ferdinand, Erbprinz of Brunswick, and British Battles calls him the hereditary prince. Both give him the allied command at Kloster Kamp on 15 October 1760, sent by Ferdinand of Brunswick against the Marquis de Castries. He is not the Ferdinand of Brunswick already recorded for Minden.',
+  bio: {
+    primary: 'The hereditary prince of Brunswick led the allied attack at Kloster Kamp on 15 October 1760, and Castries’s French troops defeated him.',
+    secondary: 'Ferdinand of Brunswick gave the hereditary prince a detached allied force and sent him to seize Wesel. On 15 October 1760 the prince attacked the Marquis de Castries at the convent of Kloster Kamp. The night assault failed, and he ordered a retreat towards the Rhine. The life is his command of that failed attack.',
+    university: 'The hereditary prince, not Ferdinand himself, commanded the detachment aimed at Wesel in October 1760. He invested the town, then struck Castries at Kloster Kamp after dark on the fifteenth. French reserves recovered the convent. He pulled his men back towards the Rhine, and the place he had been sent to take remained in French hands. What this life keeps is that detached command and the repulse at the convent.',
+  },
+  sources: klosterKamp1760.sources,
+};
+
+export const marquisDeCastries: EraFigure = {
+  id: 'marquis_de_castries',
+  name: 'Marquis de Castries',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia and British Battles both give the Marquis de Castries command of the French army that defeated the hereditary prince at Kloster Kamp on 15 October 1760.',
+  bio: {
+    primary: 'The Marquis de Castries commanded the French at Kloster Kamp and defeated the hereditary prince’s night attack on 15 October 1760.',
+    secondary: 'Castries was the French lieutenant-general who marched to protect Wesel. On 15 October 1760 he met the hereditary prince of Brunswick at Kloster Kamp, counter-attacked after the allies took the convent, and drove them off. He did not pursue them to the Rhine. The life is his command of that French success.',
+    university: 'The Marquis de Castries covered Wesel when an allied detachment came down the Rhine in October 1760. He posted his army by the convent of Kloster Kamp rather than shut himself in the town. On the fifteenth the allies broke into the cloister by night, and he brought up his reserves and took the ground back. The hereditary prince retreated. Castries’s part is the defence that kept both the convent and the town.',
+  },
+  sources: klosterKamp1760.sources,
+};
+
+export const weselKlosterKamp1760: EraLine = {
+  id: 'wesel_kloster_kamp_1760',
+  name: 'Wesel to Kloster Kamp',
+  from: '1760-10',
+  to: '1760-10-15',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Hanover',
+  summary: 'In October 1760 the hereditary prince of Brunswick left the siege of Wesel to attack Castries at Kloster Kamp, and the French defeated him there on 15 October.',
+  waypoints: [
+    { name: 'Wesel', lat: 51.6576909, lng: 6.617087 },
+    { name: 'Kloster Kamp', lat: 51.502525, lng: 6.5163537 },
+  ],
+  sources: klosterKamp1760.sources,
+};
+
+export const weselKlosterKamp1760Links: EraLink[] = [
+  { lineId: 'wesel_kloster_kamp_1760', eventId: 'kloster_kamp_1760', at: 0 },
+  { lineId: 'wesel_kloster_kamp_1760', eventId: 'kloster_kamp_1760', at: 1 },
+];
