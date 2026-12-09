@@ -96,6 +96,9 @@ import {
   kalka1223,
   tunisia1270,
   louisIx,
+  worms1096,
+  cairo1171,
+  damietta1250,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -853,6 +856,54 @@ const jerusalem1244Point = battlePoint(
   jerusalem1244.sources,
 );
 
+const worms1096Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'worms_1096_place',
+    name: 'Worms',
+    from: '1096',
+    to: '1096',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Crusaders',
+    summary: 'In 1096 German crusaders massacred Jews in the city of Worms.',
+    waypoints: [{ name: 'Worms', lat: 49.6302618, lng: 8.3620898 }],
+    sources: worms1096.sources,
+  },
+  links: [{ lineId: 'worms_1096_place', eventId: 'worms_1096', at: 0 }],
+};
+
+const cairo1171Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'cairo_1171_place',
+    name: 'Cairo',
+    from: '1171',
+    to: '1171',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Egypt',
+    summary: 'In 1171 Saladin ended the Fatimid caliphate in Cairo and restored Sunni Islam.',
+    waypoints: [{ name: 'Cairo', lat: 30.0443879, lng: 31.2357257 }],
+    sources: cairo1171.sources,
+  },
+  links: [{ lineId: 'cairo_1171_place', eventId: 'cairo_1171', at: 0 }],
+};
+
+const damietta1250Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'damietta_1250_place',
+    name: 'Damietta',
+    from: '1250',
+    to: '1250',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Mamluks',
+    summary: 'In 1250 crusaders gave up Damietta, and the Mamluks ended Ayyubid rule in Egypt.',
+    waypoints: [{ name: 'Damietta', lat: 31.4167427, lng: 31.8213657 }],
+    sources: damietta1250.sources,
+  },
+  links: [{ lineId: 'damietta_1250_place', eventId: 'damietta_1250', at: 0 }],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -1269,6 +1320,33 @@ export const HIGH_MEDIEVAL = {
       lines: [],
       figures: [louisIx],
       links: [],
+    },
+    {
+      id: 'worms-1096',
+      title: 'Massacre at Worms',
+      monthLabel: '1096',
+      events: [worms1096],
+      lines: [worms1096Point.line],
+      figures: [],
+      links: worms1096Point.links,
+    },
+    {
+      id: 'cairo-1171',
+      title: 'End of the Fatimid caliphate',
+      monthLabel: '1171',
+      events: [cairo1171],
+      lines: [cairo1171Point.line],
+      figures: [saladin],
+      links: cairo1171Point.links,
+    },
+    {
+      id: 'damietta-1250',
+      title: 'Loss of Damietta',
+      monthLabel: '1250',
+      events: [damietta1250],
+      lines: [damietta1250Point.line],
+      figures: [louisIx],
+      links: damietta1250Point.links,
     },
   ] as EraEpisode[],
 };

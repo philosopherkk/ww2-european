@@ -2991,3 +2991,123 @@ export const louisIx: EraFigure = {
     },
   ],
 };
+
+export const worms1096: EraEvent = {
+  id: "worms_1096",
+  date: "1096",
+  precision: "year",
+  title: "Massacre at Worms",
+  kind: "battle",
+  fronts: ["german_lands"],
+  countries: ["Germany"],
+  figures: [],
+  note: "The massacre narrative also names Speyer, Mainz, Cologne, Metz, and Trier, and it calls the attacks the Rhineland massacres and the German Crusade of 1096. The chronology names Worms and other German cities, and it does not list those further cities. Those further cities are left out of the text. The year is 1096.",
+  mapNote: "Worms is the German city where crusaders massacred Jews in 1096, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "German crusaders preparing to leave for the Middle East turned on Jewish people in the cities of Germany.",
+      what: "In 1096 those German crusaders massacred Jews living in the city of Worms.",
+      consequence: "The Jewish community of Worms was wiped out by the massacre, and the crusaders’ journey east still lay ahead.",
+    },
+    secondary: {
+      cause: "Companies sworn to an armed pilgrimage were still inside Germany when they chose Jewish inhabitants of the towns as their prey. The road they intended ran toward the eastern Mediterranean, yet the killing started before any long departure from home. Worms lay on that path. What arrived there was slaughter aimed at civilians, not a contest between princely hosts.",
+      what: "The killings belong to 1096. Inside Worms the Jewish community was massacred by those German companies. Other cities of Germany were struck in the same opening season, and Worms remains the city fixed by name for this attack. No figure for the number of dead is repeated. The act itself is the massacre in Worms during that year.",
+      consequence: "Jewish life as it had stood in Worms did not survive the attack. The perpetrators did not remain as rulers of the place. They were travellers whose destruction of that community was already complete in 1096, with the eastern journey still in front of them. Later campaigns abroad belong to other years. Worms, for this year, is a city whose Jewish community had been destroyed.",
+    },
+    university: {
+      cause: "Religious mobilisation at the start of the expedition to the Levant spilled into violence against non-combatants before the companies ever left Latin Europe. In the German lands the victims were Jewish townspeople, and the attackers were men already committed to the eastern voyage. Hatred and the fever of departure travelled together. Worms was one city where that combination became murder rather than a siege of a rival fortress.",
+      what: "The date of the murders is 1096. At Worms the blow fell on the Jewish townspeople and annihilated their community. The perpetrators were the German companies then mustering for the Levant, and the city is the place this killing is fixed. Counts of corpses differ and are left aside. Nothing in the episode turns it into a pitched engagement of armies. It remains a massacre in Worms in that year of departure.",
+      consequence: "The community that had lived in Worms was extinguished by the murders of 1096. No new dynasty was seated in the city by the deed, and the companies moved on toward the purpose for which they had mustered. The eastern war they sought is not this event. What 1096 did in Worms was to destroy its Jewish townspeople before that war had properly begun. The city remained, but that community did not.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Rhineland_massacres",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const cairo1171: EraEvent = {
+  id: "cairo_1171",
+  date: "1171",
+  precision: "year",
+  title: "End of the Fatimid caliphate",
+  kind: "succession",
+  fronts: ["africa"],
+  countries: ["Egypt"],
+  figures: ["saladin"],
+  note: "The caliph’s life dates a proclamation of Abbasid suzerainty to September 1171 and his death in Cairo a few days later, on 13 September. The chronology says Saladin put an end to the Fatimid caliphate in Cairo in 1171 and reestablished Sunnism, and that he became sovereign of Egypt and Syria. September, the Abbasid proclamation, and the day of the death are narrower than the year. The year used is 1171.",
+  mapNote: "Cairo is the city where Saladin ended the Fatimid caliphate in 1171, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "Saladin, holding power in Egypt, set out to finish the Fatimid caliphate he had come to dominate.",
+      what: "In 1171 he ended that caliphate in Cairo and restored Sunni Islam in the city.",
+      consequence: "Cairo no longer had a Fatimid caliph, and Sunni rule under Saladin stood in its place.",
+    },
+    secondary: {
+      cause: "Egypt’s old Fatimid dynasty had become a shell, and the soldier who directed Cairo was no longer content to leave a caliph on the throne beside him. Saladin had the government in his hands. The remaining task was to close the Fatimid house and to put the public religion back on a Sunni footing. Cairo was the capital where that change had to be made.",
+      what: "The change came in 1171. In Cairo, Saladin brought the Fatimid caliphate to an end and restored Sunni Islam. The capital, not a distant court, was where the dynasty was closed. No army total is attached to the act. The year, the city, the end of Fatimid rule, and the return of Sunni worship are the substance of what he did.",
+      consequence: "After 1171 Cairo was no longer the seat of a Fatimid caliph. Saladin’s Sunni authority occupied the place the old dynasty had held. Egypt and Syria lay open to the house he founded, which is a wider realm than the city alone. What this year settled inside Cairo was the extinction of the Fatimid caliphate and the restoration of Sunni Islam.",
+    },
+    university: {
+      cause: "Political authority in the Nile capital had already passed to a Kurdish commander serving a Syrian patron, while a youthful caliph remained the ceremonial head of an exhausted Fatimid state. Saladin treated that arrangement as temporary. He meant to replace the Fatimid religious order, not merely to guard it. Cairo, the seat of the dynasty, was where the replacement would be declared. He would not leave the old caliphate standing beside his own power.",
+      what: "1171 is the year the replacement was carried through. Saladin terminated the Fatimid caliphate at Cairo and reinstated Sunni Islam as the public faith. The capital witnessed the close of the old religious order and the installation of the new one. The completed act is the end of Fatimid rule in Cairo and the Sunni restoration under Saladin, finished in the capital before that year closed.",
+      consequence: "The Fatimid caliphate that had ruled from Cairo ceased in 1171. Saladin’s new regime, Sunni in worship and Ayyubid in the dynasty he established, held the capital. Later wars with the crusader states are a sequel, not this deed. The capital he secured was Fatimid no longer. Cairo entered the year as the seat of that caliphate and left it under his Sunni power. The change was religious and political at once.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Al-Adid",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const damietta1250: EraEvent = {
+  id: "damietta_1250",
+  date: "1250",
+  precision: "year",
+  title: "Loss of Damietta",
+  kind: "siege",
+  fronts: ["africa"],
+  countries: ["Crusaders", "Egypt"],
+  figures: ["louis_ix"],
+  note: "The crusade narrative dates the handover of Damietta to 30 April 1250 and says the army had set out to advance on Cairo. It also dates a coup on 2 May 1250, after which Egypt remained a Mamluk sultanate. The chronology says the crusaders were turned back from Cairo, removed from Damietta, and that the Mamluks ended Ayyubid rule, all under 1250. The April and May days are narrower than the year, and the two tellings do not share a route through Cairo. The year used is 1250. The place kept is Damietta.",
+  mapNote: "Damietta is the Egyptian town the crusaders gave up in 1250, so the point sits on that town.",
+  levels: {
+    primary: {
+      cause: "Crusaders who held the Egyptian town of Damietta faced defeat during the campaign of 1250.",
+      what: "That year they gave up Damietta, and the Mamluks ended Ayyubid rule in Egypt.",
+      consequence: "Damietta was lost to the crusaders, and Egypt passed from the Ayyubids to the Mamluks.",
+    },
+    secondary: {
+      cause: "A western host had taken the port of Damietta and meant to press deeper into Egypt. By 1250 that design had failed. The crusaders could not keep the town they had seized, and the soldiers who had served the Ayyubid sultan were ready to take the state for themselves. Damietta was the place the expedition still held when the collapse came.",
+      what: "The collapse is dated 1250. The crusaders were removed from Damietta, and Ayyubid government in Egypt was ended by the Mamluks. No common total of the fallen is repeated. The course of the year is the loss of that town together with the passing of Ayyubid rule into Mamluk hands.",
+      consequence: "Egypt’s Ayyubid line did not survive the year in power. The Mamluks held the country after the crusaders left Damietta. The port that had been the expedition’s foothold was gone from crusader hands. Later bargains in the Levant belong elsewhere. What 1250 closed was crusader possession of Damietta and Ayyubid rule in Egypt.",
+    },
+    university: {
+      cause: "Louis IX’s Egyptian expedition had opened by seizing a delta port and then stalled short of conquering the country. The Ayyubid sultanate, already under strain, faced both the invaders and its own military household. In 1250 those two pressures met at once. Damietta was still the crusaders’ base on the Nile, and the Mamluk soldiers were the instrument that would finish the reigning house. The port had not yet been given back.",
+      what: "During 1250 the base was surrendered and the reigning house fell. Crusader forces gave up Damietta, and Mamluk soldiers ended Ayyubid sovereignty over Egypt. The port and the dynasty are the two losses the year contains. No narrower calendar day is required to state them. The paired result is the evacuation of Damietta and a military regime in place of the Ayyubids. Egypt’s rulers changed with that port.",
+      consequence: "Possession of the delta port returned to Egypt’s rulers, who were no longer Ayyubids. The Mamluk sultanate is what followed the crusaders’ departure from Damietta in 1250. The French king’s later stay on the Syrian coast is a different chapter of the same voyage. This chapter ends with the port lost and the Ayyubid dynasty displaced in Egypt by the soldiers who had served it.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Seventh_Crusade",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
