@@ -2499,8 +2499,8 @@ const patay1429: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['England', 'France'],
   figures: ['la_hire', 'john_fastolf', 'john_talbot'],
-  note: 'Wikipedia says Joan of Arc was not present at the fighting and stayed with the main body. British Battles places her in the rear-guard and spells La Hire’s companion Xantrailles. Army sizes differ, so none is given. Fastolf joined Talbot at Meung-sur-Loire in the Wikipedia account and at Janville in the British Battles account.',
-  mapNote: 'The line runs from Jargeau to Beaugency and on to Patay, north of Orléans, where a French vanguard defeated the English on 18 June 1429.',
+  note: 'Wikipedia says Joan of Arc was not present at the fighting and stayed with the main body. British Battles places her in the rear-guard and spells La Hire’s companion Xantrailles. Army sizes differ, so none is given. Fastolf joined Talbot at Meung-sur-Loire in the Wikipedia account and at Janville in the British Battles account. Both have him leave Paris before the fight at Patay.',
+  mapNote: 'A French army took Jargeau and Beaugency, and on 18 June 1429 defeated the English near Patay. Sir John Fastolf’s men had left Paris and were brought to that fight.',
   levels: {
     primary: {
       cause: 'After the English siege of Orléans failed, the Duke of Alençon led a French army against the Loire towns the English still held.',
@@ -2539,8 +2539,8 @@ const orleans1429: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['England', 'France'],
   figures: ['joan_of_arc', 'dunois', 'john_talbot'],
-  note: 'Wikipedia dates the siege from 12 October 1428. British Battles has an English force at Orléans on 7 October and the Earl of Salisbury joining on 12 October. The relief left Blois on 27 or 28 April in the Wikipedia account and on 17 April in the British Battles account. Salisbury’s death is dated 3 November 1428 only in the British Battles account.',
-  mapNote: 'A French relief set out from Blois for Orléans, and on 8 May 1429 the English abandoned their siege of the city.',
+  note: 'Wikipedia dates the siege from 12 October 1428. British Battles has an English force at Orléans on 7 October and the Earl of Salisbury joining on 12 October. The relief left Blois on 27 or 28 April in the Wikipedia account and on 17 April in the British Battles account. Salisbury’s death is dated 3 November 1428 only in the British Battles account. Both put his camp at Olivet. Wikipedia has him there on 7 October 1428 and British Battles on 12 October. De la Pole took Jargeau on 5 October in both, then Châteauneuf, which Wikipedia names Châteauneuf-sur-Loire. Wikipedia has Salisbury recover the area around Chartres and does not say the army entered the city.',
+  mapNote: 'A French relief set out from Blois for Orléans, and on 8 May 1429 the English abandoned the siege. Salisbury’s army took Janville, Meung and Beaugency, and camped at Olivet. Another column took Jargeau and Châteauneuf.',
   levels: {
     primary: {
       cause: 'In October 1428 an English army besieged Orléans, the Loire city held for the Dauphin and defended by Dunois.',
@@ -2804,6 +2804,73 @@ const bloisOrleans1429Links: EraLink[] = [
   { lineId: 'blois_orleans_1429', eventId: 'orleans_1429', at: 1 },
 ];
 
+const janvilleOlivetOrleans1428: EraLine = {
+  id: 'janville_olivet_orleans_1428',
+  name: 'English approach from Janville to Olivet',
+  from: '1428',
+  to: '1428-10',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'England',
+  summary: 'In 1428 the Earl of Salisbury’s English army took Janville, then Meung and Beaugency, and camped at Olivet for the siege of Orléans.',
+  waypoints: [
+    { name: 'Janville', lat: 48.2002444, lng: 1.8820510 },
+    { name: 'Meung-sur-Loire', lat: 47.8268972, lng: 1.6968055 },
+    { name: 'Beaugency', lat: 47.7778775, lng: 1.6311944 },
+    { name: 'Olivet', lat: 47.8650984, lng: 1.9015752 },
+  ],
+  sources: orleans1429.sources,
+};
+
+const janvilleOlivetOrleans1428Links: EraLink[] = [
+  { lineId: 'janville_olivet_orleans_1428', eventId: 'orleans_1429', at: 0 },
+  { lineId: 'janville_olivet_orleans_1428', eventId: 'orleans_1429', at: 1 },
+  { lineId: 'janville_olivet_orleans_1428', eventId: 'orleans_1429', at: 2 },
+  { lineId: 'janville_olivet_orleans_1428', eventId: 'orleans_1429', at: 3 },
+];
+
+const jargeauChateauneuf1428: EraLine = {
+  id: 'jargeau_chateauneuf_1428',
+  name: 'English column from Jargeau to Châteauneuf',
+  from: '1428-10-05',
+  to: '1428-10',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'England',
+  summary: 'On 5 October 1428 an English column took Jargeau and went on to Châteauneuf.',
+  waypoints: [
+    { name: 'Jargeau', lat: 47.8649447, lng: 2.1242805 },
+    { name: 'Châteauneuf-sur-Loire', lat: 47.8641162, lng: 2.2192237 },
+  ],
+  sources: orleans1429.sources,
+};
+
+const jargeauChateauneuf1428Links: EraLink[] = [
+  { lineId: 'jargeau_chateauneuf_1428', eventId: 'orleans_1429', at: 0 },
+  { lineId: 'jargeau_chateauneuf_1428', eventId: 'orleans_1429', at: 1 },
+];
+
+const parisPatay1429: EraLine = {
+  id: 'paris_patay_1429',
+  name: 'English march from Paris to Patay',
+  from: '1429-06',
+  to: '1429-06-18',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'England',
+  summary: 'In June 1429 Sir John Fastolf’s English army left Paris and was brought to battle near Patay on 18 June.',
+  waypoints: [
+    { name: 'Paris', lat: 48.8534951, lng: 2.3483915 },
+    { name: 'Patay', lat: 48.0485312, lng: 1.6938455 },
+  ],
+  sources: patay1429.sources,
+};
+
+const parisPatay1429Links: EraLink[] = [
+  { lineId: 'paris_patay_1429', eventId: 'patay_1429', at: 0 },
+  { lineId: 'paris_patay_1429', eventId: 'patay_1429', at: 1 },
+];
+
 export const LATE_MEDIEVAL_ROUND12_EVENTS: EraEvent[] = [
   verneuil1424, orleans1429, patay1429,
 ];
@@ -2814,10 +2881,14 @@ export const LATE_MEDIEVAL_ROUND12_FIGURES: EraFigure[] = [
 
 export const LATE_MEDIEVAL_ROUND12_LINES: EraLine[] = [
   verneuil1424Place, jargeauBeaugencyPatay1429, bloisOrleans1429,
+  janvilleOlivetOrleans1428, jargeauChateauneuf1428, parisPatay1429,
 ];
 
 export const LATE_MEDIEVAL_ROUND12_LINKS: EraLink[] = [
   ...verneuil1424PlaceLinks,
   ...jargeauBeaugencyPatay1429Links,
   ...bloisOrleans1429Links,
+  ...janvilleOlivetOrleans1428Links,
+  ...jargeauChateauneuf1428Links,
+  ...parisPatay1429Links,
 ];
