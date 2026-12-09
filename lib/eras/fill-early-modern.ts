@@ -4484,3 +4484,224 @@ export const weselKlosterKamp1760Links: EraLink[] = [
   { lineId: 'wesel_kloster_kamp_1760', eventId: 'kloster_kamp_1760', at: 0 },
   { lineId: 'wesel_kloster_kamp_1760', eventId: 'kloster_kamp_1760', at: 1 },
 ];
+
+export const roundway1643: EraEvent = {
+  id: 'roundway_1643',
+  date: '1643-07-13',
+  precision: 'day',
+  title: 'Battle of Roundway Down',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['lord_wilmot', 'ralph_hopton', 'william_waller'],
+  note: 'Wikipedia and British Battles both date the battle 13 July 1643 at Roundway Down, north of Devizes in Wiltshire, and both send Lord Wilmot’s cavalry from Oxford to relieve Sir Ralph Hopton. Both give that mounted force about 1,800 horse, and both give Hopton about 3,000 Cornish foot inside Devizes. British Battles gives Waller 2,000 horse and 2,500 foot. Wikipedia’s foot for Waller is about 2,500, while its horse total differs, so Waller’s horse is not stated. Wikipedia calls Wilmot Henry Wilmot. British Battles does not print that personal name.',
+  mapNote: 'Wilmot’s royalist cavalry left Oxford for Roundway Down, and on 13 July 1643 it defeated Waller’s army north of Devizes.',
+    levels: {
+      primary: {
+        cause: 'In July 1643 Lord Wilmot led royalist cavalry from Oxford to relieve Sir Ralph Hopton, whose Cornish foot were besieged in Devizes.',
+        what: 'On 13 July 1643 his 1,800 horse fought Sir William Waller’s army on Roundway Down, north of Devizes. Hopton held the town with about 3,000 Cornish foot.',
+        consequence: 'Wilmot’s horsemen defeated Waller. The siege of Devizes ended, and the royalists kept control of that part of Wiltshire.',
+      },
+      secondary: {
+        cause: 'After the struggle on Lansdown the Cornish infantry had fallen back into a Wiltshire market town, powder nearly spent and Waller’s pursuit close behind them. A mounted party slipped away to the king’s headquarters. The column that returned along that road was Wilmot’s, and it made for the ridge just outside the place where those regiments waited.',
+        what: 'Waller had been battering the barricaded streets and the castle. On the thirteenth Wilmot did not pause for a long deployment. Byron’s wing and Crawford’s reserve came on with him, and the parliamentary troopers on the slope were driven off. The men still inside the walls then had a beaten enemy in front of the gates.',
+        consequence: 'Waller left the ridge. Investment of the town was over, and the western royalist force was free to move once more. The mounted relief from the capital had decided the day before the guns could finish the assault on the walls.',
+      },
+      university: {
+        cause: 'Cornwall’s veteran foot, under Hopton, had been roughly handled near Bath and then pressed into Wiltshire by an opponent newly filled out from the Bristol garrison. Powder was almost gone. The halt was made at Devizes, streets blocked and the castle occupied, while Maurice took horsemen off by night to ask the king’s headquarters for aid. About three thousand Cornish soldiers stayed to keep the circuit. Waller drew up on the high ground to the north, came down, and opened a bombardment. The officer appointed to bring mounted help back from that headquarters was Wilmot.',
+        what: 'On the thirteenth the bombardment had scarcely begun when royalist horse were reported coming from the north. Waller abandoned the assault on the walls and faced about on the down. Wilmot’s own brigade led, Byron followed, and Crawford’s troopers formed the rear, the whole relief counted at about 1,800. Hesilrige’s regiment, posted forward, was scattered. Parliamentary cavalry left the slope. The Cornish infantry who had held the circuit were no longer faced by an intact enemy on the down.',
+        consequence: 'The parliamentary army did not renew the attack on the town. Its horse had been driven off the hill, and the foot could not restore the fight. Waller quit the field. Devizes remained in royalist hands, and the separate western campaign, which the siege had been meant to finish, continued. The ride from the king’s headquarters to the down north of the town is what turned the day.',
+      },
+    },
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Roundway_Down', publisher: 'Wikipedia' },
+      { url: 'https://www.britishbattles.com/english-civil-war/the-battle-of-roundway-down/', publisher: 'British Battles' },
+    ],
+};
+
+export const lordWilmot: EraFigure = {
+  id: 'lord_wilmot',
+  name: 'Lord Wilmot',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and British Battles both give him command of the royalist cavalry, about 1,800 horse, that rode from Oxford and defeated Waller at Roundway Down on 13 July 1643. Wikipedia gives the personal name Henry Wilmot. British Battles calls him Lord Wilmot.',
+    bio: {
+      primary: 'Lord Wilmot led about 1,800 royalist horse from Oxford to Roundway Down, and on 13 July 1643 he defeated Sir William Waller’s army there.',
+      secondary: 'Wilmot commanded the mounted relief sent toward Devizes, where Hopton’s Cornish infantry were shut up. Byron and Crawford rode in the same column. On 13 July 1643 he struck the parliamentary host on the down north of the town and broke its horse. The life is that relief and the victory on the hill.',
+      university: 'The royalist officer who reached the down from the king’s headquarters was Lord Wilmot. His column, counted at about 1,800 mounted men, had come to raise the investment of Devizes. Waller commanded the army that faced him. On 13 July 1643 Wilmot attacked without a long halt, and the enemy cavalry were driven off the slope. What this life keeps is his command of that relief and the defeat he inflicted north of the town.',
+    },
+  sources: roundway1643.sources,
+};
+
+export const oxfordRoundway1643: EraLine = {
+  id: 'oxford_roundway_1643',
+  name: 'Oxford to Roundway',
+  from: '1643-07',
+  to: '1643-07-13',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'In July 1643 Lord Wilmot’s royalist cavalry rode from Oxford to Roundway Down, and on 13 July they defeated Waller’s army north of Devizes.',
+  waypoints: [
+    { name: 'Oxford', lat: 51.7520131, lng: -1.2578499 },
+    { name: 'Roundway', lat: 51.3680653, lng: -1.9798752 },
+  ],
+  sources: roundway1643.sources,
+};
+
+export const oxfordRoundway1643Links: EraLink[] = [
+  { lineId: 'oxford_roundway_1643', eventId: 'roundway_1643', at: 0 },
+  { lineId: 'oxford_roundway_1643', eventId: 'roundway_1643', at: 1 },
+];
+
+export const adwalton1643: EraEvent = {
+  id: 'adwalton_1643',
+  date: '1643-06-30',
+  precision: 'day',
+  title: 'Battle of Adwalton Moor',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['earl_of_newcastle', 'lord_fairfax'],
+  note: 'Wikipedia and British Battles both date the battle 30 June 1643 at Adwalton Moor, south-east of Bradford in West Yorkshire. Both send Lord Fairfax’s army out of Bradford onto the old Roman road, and both give the Earl of Newcastle command of the royalists. Both give Newcastle 4,000 foot and 3,000 horse, and Fairfax 6,000 foot and 1,500 horse. Both say about 500 parliamentary soldiers were killed and about 1,500 captured. Royalist losses are not stable between the two, so they are not stated. British Battles names the earl William Cavendish and the parliamentary commander Ferdinando. Those personal names are not in the Wikipedia battle narrative.',
+  mapNote: 'Lord Fairfax marched out of Bradford to Adwalton Moor, and on 30 June 1643 the Earl of Newcastle defeated him there.',
+    levels: {
+      primary: {
+        cause: 'On 22 June 1643 the Earl of Newcastle took Howley Hall, then led his royalists toward the parliament garrison at Bradford.',
+        what: 'On 30 June Lord Fairfax marched out of Bradford and met him at Adwalton Moor. Newcastle had 4,000 foot and 3,000 horse. Fairfax had 6,000 foot and 1,500 horse.',
+        consequence: 'Newcastle’s army defeated Fairfax. About 500 of the parliamentary soldiers were killed and about 1,500 captured, and Bradford then surrendered.',
+      },
+      secondary: {
+        cause: 'Yorkshire was the prize that summer. The royalist host of the north, after a check at Wakefield, came on again, seized the fortified house at Batley, and pointed itself at Bradford. The parliamentary commander chose not to wait inside that borough.',
+        what: 'His column left Bradford on the thirtieth and took the old paved way across the moor. The two hosts met while still moving, an encounter rather than a ground either had chosen beforehand. A body of pikemen, and then a mounted swing against one flank, turned a fight that had been going the other way.',
+        consequence: 'The broken regiments ran back into the borough they had left. Guns were brought up, and Bradford gave in the next day. Leeds was lost as well. The parliamentary remnant fell away toward Hull, and West Yorkshire passed to Newcastle.',
+      },
+      university: {
+        cause: 'Control of West Yorkshire was still open in June 1643. Newcastle, at the head of the royalist northern army, had been thrown back after Wakefield and had then resumed his approach. On the twenty-second he took Howley Hall, the fortified mansion on the road, and pushed on for Bradford with an artillery train. Lord Fairfax, who commanded the parliamentary Army of the North, heard that the column was coming and left the town to meet it in the open. His son Thomas and Major-General Gifford served under him.',
+        what: 'The parliamentary march of 30 June went out along the Roman road. Contact came at Adwalton, short of Bradford, and the meeting was an encounter, the hosts still on the move. Fairfax had the larger infantry, about 6,000, with 1,500 horse. Newcastle brought 4,000 foot and 3,000 horse. Enclosed fields covered part of the parliamentary line at first. A body of royalist pike then drove one wing, and horse got onto that flank.',
+        consequence: 'Once the flank went, the parliamentary order dissolved and the survivors poured back toward Bradford. Newcastle followed with his cannon and opened on the town the next day. The commanders got away with a small mounted party. The rest of the garrison yielded. Leeds was given up soon after, and the army that had marched onto the moor ended at Hull. The moor fight is what cleared West Yorkshire for the royalist north.',
+      },
+    },
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Adwalton_Moor', publisher: 'Wikipedia' },
+      { url: 'https://www.britishbattles.com/english-civil-war/battle-of-adwalton-moor/', publisher: 'British Battles' },
+    ],
+};
+
+export const earlOfNewcastle: EraFigure = {
+  id: 'earl_of_newcastle',
+  name: 'Earl of Newcastle',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'British Battles names him William Cavendish, Earl of Newcastle. Wikipedia’s battle narrative calls him the Earl of Newcastle. Both give him command of the royalist army, 4,000 foot and 3,000 horse, that defeated Lord Fairfax at Adwalton Moor on 30 June 1643.',
+    bio: {
+      primary: 'The Earl of Newcastle commanded the royalist army that defeated Lord Fairfax at Adwalton Moor on 30 June 1643.',
+      secondary: 'Newcastle led the king’s northern army in the summer fight for West Yorkshire. He took Howley Hall on 22 June and marched toward Bradford. On 30 June, with 4,000 foot and 3,000 horse, he met Fairfax at Adwalton and won the field. The life is that command and the moor victory.',
+      university: 'The royalist commander in Yorkshire that June was the Earl of Newcastle. After the reverse at Wakefield he resumed the approach on Bradford, took the fortified house on the twenty-second, and brought 4,000 foot and 3,000 horse against Lord Fairfax. The meeting at Adwalton on 30 June went his way. Bradford yielded the next day, and the parliamentary army fell back on Hull. What this life keeps is his direction of that northern army and the victory on the moor.',
+    },
+  sources: adwalton1643.sources,
+};
+
+export const lordFairfax: EraFigure = {
+  id: 'lord_fairfax',
+  name: 'Lord Fairfax',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'British Battles gives the personal name Ferdinando and calls him the father of Sir Thomas Fairfax. Wikipedia calls him Lord Fairfax and says Sir Thomas Fairfax was his son. Both give him command of the parliamentary army, 6,000 foot and 1,500 horse, defeated at Adwalton Moor on 30 June 1643. He is not the Sir Thomas Fairfax already recorded.',
+    bio: {
+      primary: 'Lord Fairfax commanded the parliamentary army that marched from Bradford to Adwalton Moor and was defeated there on 30 June 1643.',
+      secondary: 'Fairfax directed the Army of the North when Newcastle came on toward Bradford. He took his men out of the town on 30 June, with 6,000 foot and 1,500 horse, and fought on the moor. The day went against him, and the borough he had left then surrendered. The life is his command of that lost march.',
+      university: 'The parliamentary general at Adwalton was Lord Fairfax, father of the Sir Thomas who led a wing under him. He chose to leave Bradford rather than wait for Newcastle’s cannon inside it. On 30 June 1643 his column, about 6,000 foot and 1,500 horse, met the royalist northern army on the Roman road. The fight turned, and his men were driven back into the town, which yielded the next day. He later fell away toward Hull. What this life keeps is that command and the defeat on the moor.',
+    },
+  sources: adwalton1643.sources,
+};
+
+export const bradfordAdwalton1643: EraLine = {
+  id: 'bradford_adwalton_1643',
+  name: 'Bradford to Adwalton',
+  from: '1643-06-30',
+  to: '1643-06-30',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'On 30 June 1643 Lord Fairfax marched out of Bradford and met the Earl of Newcastle at Adwalton Moor.',
+  waypoints: [
+    { name: 'Bradford', lat: 53.7944229, lng: -1.7519186 },
+    { name: 'Adwalton', lat: 53.7538336, lng: -1.6555358 },
+  ],
+  sources: adwalton1643.sources,
+};
+
+export const bradfordAdwalton1643Links: EraLink[] = [
+  { lineId: 'bradford_adwalton_1643', eventId: 'adwalton_1643', at: 0 },
+  { lineId: 'bradford_adwalton_1643', eventId: 'adwalton_1643', at: 1 },
+];
+
+export const stratton1643: EraEvent = {
+  id: 'stratton_1643',
+  date: '1643-05-16',
+  precision: 'day',
+  title: 'Battle of Stratton',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['ralph_hopton', 'earl_of_stamford'],
+  note: 'Wikipedia and British Battles both date the battle 16 May 1643 at Stratton in Cornwall, on the hill also called Stamford Hill. Both give Sir Ralph Hopton the royalist command and the Earl of Stamford, Henry Grey, the parliamentary command. Both give Hopton 2,400 foot, 500 horse and 8 guns, and Stamford 5,400 foot. Both say about 90 royalists were killed, and about 300 parliamentary soldiers killed and about 1,700 taken. Parliamentary horse totals differ, so they are not stated. British Battles sends Stamford from Okehampton. Wikipedia does not name that town.',
+  mapNote: 'On 16 May 1643 Sir Ralph Hopton’s Cornish army defeated the Earl of Stamford on the hill at Stratton in Cornwall.',
+    levels: {
+      primary: {
+        cause: 'In May 1643 the Earl of Stamford brought a parliament army into Cornwall to break Sir Ralph Hopton’s royalists before they could join other forces.',
+        what: 'On 16 May Hopton attacked Stamford’s men on the hill at Stratton. Hopton had 2,400 foot, 500 horse and 8 guns. Stamford had 5,400 foot.',
+        consequence: 'The Cornish foot took the hill. About 300 of Stamford’s soldiers were killed and about 1,700 captured. Hopton’s dead were about 90.',
+      },
+      secondary: {
+        cause: 'Devon and Somerset leaned to parliament, while the county to the west was mostly for the king. Letters taken in April showed that the Cornish commander was ordered to unite with a force coming into Somerset. Stamford stripped garrisons to get in first, and he sent the bulk of his mounted men off on a raid against Bodmin.',
+        what: 'He reached the north-coast village and camped on the rectangular hill above it. At five in the morning on the sixteenth the Cornish came up in four widely spaced columns, each of 600 infantry with two cannon, and a mounted reserve behind them. The climb lasted through the day. A pike stand against Grenville’s column was beaten, and the defenders on the crest gave way.',
+        consequence: 'Stamford fled toward Exeter. The field army raised in Devon and Cornwall to stop the Cornish was gone. Hopton had the county, and the war in the west had swung to the king. The prisoners taken on the crest were the measure of how complete that break was.',
+      },
+      university: {
+        cause: 'Hopton commanded the king’s Cornish army, and Stamford held parliament’s western command. After Sourton Down, Stamford gathered men by emptying Devon garrisons and calling in help, then crossed into Cornwall to destroy that Cornish army before it could unite with other royalists. Most of his cavalry went with Sir George Chudleigh against Bodmin, so the men who camped above Stratton were chiefly foot. Hopton could gather only a smaller Cornish body to meet that invasion.',
+        what: 'Stamford reached Stratton on 15 May and posted his infantry along a rectangular crest, later called Stamford Hill, facing the Cornish approach. At five in the morning on the sixteenth Hopton split his 2,400 foot into four assaults of 600, each with two guns, and kept 500 horse in reserve. He led one column himself. Grenville and Slanning led others. The climb went on until afternoon. Chudleigh’s pike charge against one column failed, and he was taken. The four columns met on the top as the line there broke.',
+        consequence: 'About 300 of the defenders were dead on the crest and about 1,700 were prisoners, James Chudleigh among the officers taken. Royalist dead were about 90. Stamford blamed his deputy and made for Exeter. George Chudleigh abandoned Bodmin. Cornwall stayed with the king, and the army that had been meant to destroy Hopton before he could unite with other royalists no longer existed in the field.',
+      },
+    },
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Stratton', publisher: 'Wikipedia' },
+      { url: 'https://www.britishbattles.com/english-civil-war/battle-of-stratton/', publisher: 'British Battles' },
+    ],
+};
+
+export const earlOfStamford: EraFigure = {
+  id: 'earl_of_stamford',
+  name: 'Earl of Stamford',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia and British Battles both name Henry Grey, Earl of Stamford, as the parliamentary commander defeated by Hopton at Stratton on 16 May 1643. Both give him 5,400 foot. His horse total differs between the two, so it is not stated.',
+    bio: {
+      primary: 'The Earl of Stamford commanded the parliamentary army that Hopton defeated on the hill at Stratton in Cornwall on 16 May 1643.',
+      secondary: 'Henry Grey, Earl of Stamford, was given parliament’s western command and led the invasion of Cornwall in May 1643. He camped above Stratton with 5,400 foot. On 16 May Hopton’s smaller Cornish force took the hill, and Stamford fled toward Exeter. The life is his command of that lost army.',
+      university: 'Stamford is the parliamentary general who tried to destroy Hopton’s Cornish army before it could unite with other royalists. He gathered foot from the Devon garrisons, sent most of his horse to Bodmin, and on 15 May occupied the crest at Stratton. The attack on 16 May broke that post. About 300 of his men were killed and about 1,700 taken. He left the hill and made for Exeter, and the western command he held did not survive that day. What this life keeps is that invasion and its defeat.',
+    },
+  sources: stratton1643.sources,
+};
+
+export const stratton1643Place: EraLine = {
+  id: 'stratton_1643_place',
+  name: 'Stratton',
+  from: '1643-05-16',
+  to: '1643-05-16',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Royalists',
+  summary: 'On 16 May 1643 Sir Ralph Hopton’s Cornish army defeated the Earl of Stamford on the hill at Stratton in Cornwall.',
+  waypoints: [{ name: 'Stratton', lat: 50.8310785, lng: -4.5128919 }],
+  sources: stratton1643.sources,
+};
+
+export const stratton1643Links: EraLink[] = [
+  { lineId: 'stratton_1643_place', eventId: 'stratton_1643', at: 0 },
+];
