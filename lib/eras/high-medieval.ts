@@ -92,6 +92,10 @@ import {
   constantinople1261,
   michaelViii,
   peipus1242,
+  milan1162,
+  kalka1223,
+  tunisia1270,
+  louisIx,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -820,6 +824,22 @@ const acre1104Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'acre_1104_place', eventId: 'acre_1104', at: 0 }],
 };
 
+const milan1162Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'milan_1162_place',
+    name: 'Milan',
+    from: '1162',
+    to: '1162',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Holy Roman Empire',
+    summary: 'In 1162 Frederick I captured Milan after the city surrendered.',
+    waypoints: [{ name: 'Milan', lat: 45.4641943, lng: 9.1896346 }],
+    sources: milan1162.sources,
+  },
+  links: [{ lineId: 'milan_1162_place', eventId: 'milan_1162', at: 0 }],
+};
+
 const jerusalem1244Point = battlePoint(
   'jerusalem_1244_place',
   'Jerusalem',
@@ -1221,6 +1241,33 @@ export const HIGH_MEDIEVAL = {
       events: [peipus1242],
       lines: [],
       figures: [alexanderNevsky],
+      links: [],
+    },
+    {
+      id: 'milan-1162',
+      title: 'Capture of Milan',
+      monthLabel: '1162',
+      events: [milan1162],
+      lines: [milan1162Point.line],
+      figures: [frederickBarbarossa],
+      links: milan1162Point.links,
+    },
+    {
+      id: 'kalka-1223',
+      title: 'Battle of the Kalka River',
+      monthLabel: '1223',
+      events: [kalka1223],
+      lines: [],
+      figures: [],
+      links: [],
+    },
+    {
+      id: 'tunisia-1270',
+      title: 'Death of Louis IX before Tunisia',
+      monthLabel: '1270',
+      events: [tunisia1270],
+      lines: [],
+      figures: [louisIx],
       links: [],
     },
   ] as EraEpisode[],

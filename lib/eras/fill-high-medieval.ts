@@ -2849,3 +2849,145 @@ export const alexanderNevsky: EraFigure = {
     },
   ],
 };
+
+export const milan1162: EraEvent = {
+  id: "milan_1162",
+  date: "1162",
+  precision: "year",
+  title: "Capture of Milan",
+  kind: "siege",
+  fronts: ["italy"],
+  countries: ["Holy Roman Empire", "Milan"],
+  figures: ["frederick_barbarossa"],
+  note: "The emperor’s page says Frederick had to deal with another rebellion at Milan, and that the city surrendered on 6 March 1162, with much of it destroyed three weeks later on his orders. The year list, under 1162, says Frederick I captures Milan. The March day and the destruction are not in both. The year used here is 1162. Brescia and Placentia are named only on the emperor’s page, after the surrender.",
+  mapNote: "Milan is the city Frederick I captured in 1162, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "Frederick I turned his strength on Milan after that city rebelled against the emperor’s authority.",
+      what: "In 1162 Milan surrendered to Frederick I, and he captured the city he had come against.",
+      consequence: "Milan lay in Frederick I’s hands, and the rebellion inside that city was finished.",
+    },
+    secondary: {
+      cause: "Obedience had broken down inside a proud north Italian commune, and the emperor refused to leave that breach open through another season. The commune was Milan. He chose 1162 for the reckoning and kept an armed host directed at its walls. Citizens who had defied him were to be brought to submission. A distant bargain would not do. Only the yielding of Milan itself would close what he had opened.",
+      what: "The reckoning ended in surrender. During 1162 the commune gave itself up, and the emperor took possession of the place. Capture, not a negotiated truce written far away, is what finished the defiance inside those walls. When the year closed, Milan was no longer a city holding out against him.",
+      consequence: "Possession followed the yielding. The emperor held the commune he had come to master, and the rising that had defied him there could not go on. What 1162 secured was Milan in his keeping, the campaign finished and the former independence of that commune displaced.",
+    },
+    university: {
+      cause: "Imperial order in Lombardy was insecure while Milan remained outside it. Frederick I treated the recovery of that city as the necessary work of 1162 and would not postpone the attempt. Authority over Milan was the stake. He aimed the operation at the rebels rather than leave them masters of so great a city through another year of open resistance. Delay would have left those rebels seated inside the strongest town of the region.",
+      what: "The transfer of the city was accomplished when Milan surrendered and Frederick I captured it. Rebels who had kept the place could not deny him entry. The deed of 1162 is that capture, carried through at Milan and finished before the year ended. He could then treat the city as his, which is the gain the season records for the emperor who had pressed the operation.",
+      consequence: "Recovery of Milan left the rebels without their stronghold. Frederick I’s hold on the city dates from that capture. Later Italian wars belong to other years. What the operation secured was Milan under the emperor who had taken it, the rebellion finished and the city no longer a centre of resistance to him. Defiance inside the walls had no stronghold left from which to challenge the man who now held the place.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Frederick_I,_Holy_Roman_Emperor",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const kalka1223: EraEvent = {
+  id: "kalka_1223",
+  date: "1223",
+  precision: "year",
+  title: "Battle of the Kalka River",
+  kind: "battle",
+  fronts: ["eastern_europe"],
+  countries: ["Mongols", "Rus"],
+  figures: [],
+  note: "The battle page dates the fight to 31 May 1223, printed there as May 31, on the banks of the Kalka River in present-day Donetsk Oblast, Ukraine, and names Jebe, Subutai, and the Rus princes. It calls the result a decisive Mongol victory. The year list, under 1223, says Mongol invaders crushed a much larger force of Russian soldiers at the Battle of Kalka River. The day, Ukraine, the commanders, and the claim that the Russian force was much larger are not in both. The year used here is 1223. Neither publisher names a town, so the river is not pinned.",
+  levels: {
+    primary: {
+      cause: "Mongol invaders and a Russian army met at the Kalka River in 1223.",
+      what: "The Mongols defeated those Russian soldiers at the Battle of the Kalka River.",
+      consequence: "The Russian army lost, and the Mongol side kept the victory of that year.",
+    },
+    secondary: {
+      cause: "Beside a river known as the Kalka, two hosts were brought to a meeting in 1223. Mongol riders made one host. Soldiers described as Russian made the other. Neither side declined the encounter, and the bank of that river became the ground on which a winner would be declared before the season ended.",
+      what: "Victory fell to the Mongol riders. At the Battle of the Kalka River they broke the Russian soldiers and left that host defeated. The year is 1223. No tally of the fallen is copied into the result. The Mongol side carried the day, and the Russian force could not overturn what had been done to it.",
+      consequence: "Defeat on the Kalka left the Russian soldiers short of any prize they had sought there. The Mongol success closed the encounter. The year 1223 finished with the invaders ahead and the beaten host unable to reverse the result on that river.",
+    },
+    university: {
+      cause: "The Kalka was the watercourse appointed for a decision in 1223, and Mongol invaders were the army that brought the fight to Russian soldiers gathered there. They treated the meeting as the season’s necessary trial and would not break it off. The stake was which force would leave as master. The invaders kept the operation aimed at that decision until it could be given. Withdrawal before a winner was known was refused.",
+      what: "Success closed when the Mongol host overcame the Russian soldiers opposite it. The Battle of the Kalka River remained the scene of that overcoming. The deed of 1223 is the invaders’ victory, the Russian side yielding and the Mongols left with the result. Between those two forces the watercourse stayed the scene of a clear decision. Nothing about the day left the outcome uncertain once the Russian soldiers had given way.",
+      consequence: "The prospect of the day passed to the Mongol invaders with the failure of the Russian soldiers they had met. Initiative no longer belonged to the beaten side. The battle left the invaders masters of the result, and 1223 closed on that gain rather than on a reverse they would have had to repair on the same bank. No second meeting was required to show which army departed with the advantage.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Kalka_River",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const tunisia1270: EraEvent = {
+  id: "tunisia_1270",
+  date: "1270",
+  precision: "year",
+  title: "Death of Louis IX before Tunisia",
+  kind: "invasion",
+  fronts: ["maghreb"],
+  countries: ["France", "Tunisia"],
+  figures: ["louis_ix"],
+  note: "The crusade page calls the expedition the Eighth Crusade, says Louis IX died of dysentery on 25 August 1270 after arriving on the shores of Tunisia, and also names Tunis. The year list, under 1270, says the French king Louis IX died of plague on the Seventh Crusade against Tunisia. The crusade’s number, the illness, the August day, and the city name Tunis are not in both. The year used here is 1270. Tunisia is the land both name. Tunis the city is not.",
+  levels: {
+    primary: {
+      cause: "Louis IX, king of France, led a crusade against Tunisia in 1270.",
+      what: "He died that year while the crusade was still directed against Tunisia.",
+      consequence: "The French king was dead, and the crusade against Tunisia had lost its leader.",
+    },
+    secondary: {
+      cause: "France sent its king across the sea in 1270, and the land he made his object was Tunisia. Louis IX would not hand that venture to a deputy. The season was a crusade, and he kept himself at its head. Death, rather than a change of plan, is what took him out of the command he had insisted on holding.",
+      what: "His part closed in death, not in a conquered country. Louis IX died in 1270 with the crusade against Tunisia still unfinished. The monarch who had led the French host did not live to see the venture through. That dying is the event the year records against the land he had chosen.",
+      consequence: "With Louis IX dead, the crusade against Tunisia no longer had the French king who had led it. The year 1270 ended on that loss. Command of the venture could pass to survivors, but the king who had opened it was gone from the expedition.",
+    },
+    university: {
+      cause: "A French crusade aimed at Tunisia was the undertaking Louis IX chose for 1270. He treated his own presence as necessary and went as king rather than send a substitute to press the object. Tunisia remained the goal. He would not abandon the venture while he still lived to conduct it, and the year was spent on that choice. A substitute ruler was not the instrument he trusted for the work.",
+      what: "The monarch’s life ended before the crusade did. In 1270 Louis IX died, and the expedition against Tunisia lost the ruler who had conducted it. No captured fortress is required to state the result for him. The year removed the French leader and left the crusade without the king who had brought the host. The soldiers he had conducted remained, but their royal leader did not.",
+      consequence: "France’s crusade against Tunisia continued only without Louis IX. His death in 1270 is what the season did to the man who had led it. Later bargains made by survivors belong to other hands. What remains is a king dead on the venture he had opened against Tunisia. The expedition outlived him only as an unfinished campaign deprived of the monarch who had launched it.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Eighth_Crusade",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const louisIx: EraFigure = {
+  id: "louis_ix",
+  name: "Louis IX",
+  role: "ruler",
+  country: "France",
+  allegiance: "France",
+  note: "The crusade page spells the expedition the Eighth Crusade and the illness dysentery, and it dates the death to 25 August 1270 at Tunis. The year list spells him French king Louis IX and says he died of plague in 1270 on the Seventh Crusade against Tunisia. The number of the crusade, the illness, the August day, and Tunis are not in both.",
+  bio: {
+    primary: "Louis IX, king of France, died in 1270 while leading a crusade against Tunisia.",
+    secondary: "He was the French king who took a crusade as far as Tunisia and died in 1270 before that venture was finished. The expedition was his own to command. Death removed him while Tunisia was still the land the host had been sent against. His part is the leadership that ended there, not a conquest he lived to complete.",
+    university: "Louis IX is the king of France whose crusade against Tunisia closed, for him, in death. The year was 1270. He had carried the expedition as its leader, and he did not survive it. No subsequent bargain is needed to name what the year did. The life that stands is this French king dead on a crusade against Tunisia, the campaign left without the monarch who had brought it to that land.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Eighth_Crusade",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
