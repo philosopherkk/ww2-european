@@ -99,6 +99,12 @@ import {
   worms1096,
   cairo1171,
   damietta1250,
+  brianBoru,
+  clontarf1014,
+  civitate1053,
+  dandanaqan1040,
+  leoIx,
+  masud,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -904,6 +910,39 @@ const damietta1250Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'damietta_1250_place', eventId: 'damietta_1250', at: 0 }],
 };
 
+const clontarf1014Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'clontarf_1014_place',
+    name: 'Clontarf',
+    from: '1014',
+    to: '1014',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Ireland',
+    summary:
+      'In 1014 Brian Boru was killed at Clontarf while the army he led defeated Viking rebels from Dublin.',
+    waypoints: [{ name: 'Clontarf', lat: 53.3608138, lng: -6.1968538 }],
+    sources: clontarf1014.sources,
+  },
+  links: [{ lineId: 'clontarf_1014_place', eventId: 'clontarf_1014', at: 0 }],
+};
+
+const civitate1053Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'civitate_1053_place',
+    name: 'Civitate',
+    from: '1053',
+    to: '1053',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Normans',
+    summary: 'In 1053 the Normans defeated Pope Leo IX’s army at Civitate and took him prisoner.',
+    waypoints: [{ name: 'Civitate', lat: 41.7383360, lng: 15.2602410 }],
+    sources: civitate1053.sources,
+  },
+  links: [{ lineId: 'civitate_1053_place', eventId: 'civitate_1053', at: 0 }],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -1347,6 +1386,33 @@ export const HIGH_MEDIEVAL = {
       lines: [damietta1250Point.line],
       figures: [louisIx],
       links: damietta1250Point.links,
+    },
+    {
+      id: 'clontarf-1014',
+      title: 'Battle of Clontarf',
+      monthLabel: '1014',
+      events: [clontarf1014],
+      lines: [clontarf1014Point.line],
+      figures: [brianBoru],
+      links: clontarf1014Point.links,
+    },
+    {
+      id: 'civitate-1053',
+      title: 'Battle of Civitate',
+      monthLabel: '1053',
+      events: [civitate1053],
+      lines: [civitate1053Point.line],
+      figures: [leoIx],
+      links: civitate1053Point.links,
+    },
+    {
+      id: 'dandanaqan-1040',
+      title: 'Battle of Dandanaqan',
+      monthLabel: '1040',
+      events: [dandanaqan1040],
+      lines: [],
+      figures: [masud],
+      links: [],
     },
   ] as EraEpisode[],
 };

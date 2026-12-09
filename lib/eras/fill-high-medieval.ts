@@ -3111,3 +3111,158 @@ export const damietta1250: EraEvent = {
     },
   ],
 };
+
+export const clontarf1014: EraEvent = {
+  id: "clontarf_1014",
+  date: "1014",
+  precision: "year",
+  title: "Battle of Clontarf",
+  kind: "battle",
+  fronts: ["british_isles"],
+  countries: ["Ireland"],
+  figures: ["brian_boru"],
+  note: "The battle narrative dates the fight to 23 April 1014 and says it was at Clontarf, near Dublin. It names several allied kings and prints casualty totals. The year list says Irish king Brian Boru was killed at the Battle of Clontarf fighting Viking rebels from Dublin and their Scandinavian allies, and that the Irish triumphed. The April day, the phrase near Dublin, the allied kings, the casualty totals, and the word Scandinavian are not in both. The year used is 1014.",
+  mapNote: "Clontarf is where Brian Boru was killed in 1014 while his army defeated Viking rebels from Dublin, so the point sits on that place.",
+  levels: {
+    primary: {
+      cause: "Brian Boru, high king of Ireland, led his men against Viking rebels from Dublin and the allies who had joined those rebels.",
+      what: "In 1014 the fight took place at Clontarf. Brian Boru was killed, and the Irish nevertheless won.",
+      consequence: "Clontarf left the Irish victorious, their king dead, and the Viking party from Dublin defeated.",
+    },
+    secondary: {
+      cause: "Dublin still sheltered a Viking party strong enough to worry the ruler of Ireland. Brian Boru treated that party, and the helpers it had summoned from overseas, as the enemy he meant to face. He did not plan a raid along some distant shore. He meant to break the combination gathered against him, and he brought his followers to Clontarf for that purpose in 1014. The rebels’ city and the ground he chose are the two places that year turns on.",
+      what: "The collision came at Clontarf during 1014. Brian Boru fell in the fighting, yet the men he had led did not lose the day. Fighters who had come out of Dublin, together with the allies standing beside them, were beaten. No tally of the slain is repeated here. What the year records is a fallen ruler and success for the side he had brought to that shore.",
+      consequence: "After Clontarf the Viking party based at Dublin no longer held the advantage it had sought. Ireland’s ruler was dead, which robbed the winners of the man who had led them, but the success itself stood. Later stories about a nation freed from every foreigner go beyond what this year shows. The result that remains is a beaten Viking force, a king slain at Clontarf, and an Irish success in 1014.",
+    },
+    university: {
+      cause: "Supreme authority in Ireland rested with Brian Boru when the danger of 1014 took shape at Dublin. Viking power in that city had drawn helpers from overseas, so the threat was a prepared combination rather than a street quarrel. He treated the combination as a matter that had to be settled in the open. Delay would have left the Dublin party free to pick its own moment. Clontarf became the ground appointed for the trial, and the season’s effort was organised around meeting the enemy there. Kingship supplied his claim to act. The alliance seated at Dublin supplied the danger he refused to ignore.",
+      what: "Combat in 1014 was decided on the shore at Clontarf. Brian Boru did not survive the day, but the host he commanded carried the result. The Viking contingent tied to Dublin, and the companions who had joined it, failed to hold the field. Counts of corpses differ from telling to telling and are left aside. Nothing in the shared record turns the day into a siege of the city itself. It remains a pitched fight at Clontarf, a dead high king, and a result that favoured the men who had followed him into that fight.",
+      consequence: "Dublin’s Viking interest came out of 1014 without the victory it had risked the battle to win. The death of Brian Boru meant the winning side lost its leader in the same hour as its success, a double outcome rather than a simple triumph of one dynasty over another. No new capital was founded by the day’s work, and no foreign crown was seated in Ireland because of it. What closed with Clontarf was the particular challenge mounted from Dublin that year, beaten on the field where the high king also fell.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Clontarf", publisher: "Wikipedia" },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const brianBoru: EraFigure = {
+  id: "brian_boru",
+  name: "Brian Boru",
+  role: "ruler",
+  country: "Ireland",
+  allegiance: "Ireland",
+  note: "The battle narrative calls him High King of Ireland and dates his death to 23 April 1014 at Clontarf, near Dublin. The year list calls him Irish king Brian Boru and says he was killed at the Battle of Clontarf fighting Viking rebels from Dublin, and that the Irish triumphed. The April day and the phrase near Dublin are not in both.",
+  bio: {
+    primary: "Brian Boru, high king of Ireland, was killed at Clontarf in 1014, and the army he led still defeated the Viking rebels from Dublin.",
+    secondary: "He was the ruler of Ireland who took the field at Clontarf in 1014 against Viking rebels from Dublin and the allies with them. He died in the fighting. The men he had brought nevertheless carried the day, so his death and their success belong to the same battle. The life they share is the king who fell at Clontarf while his side won.",
+    university: "Brian Boru is the high king whom the records of 1014 place at Clontarf, dead in a battle his own followers won. Viking rebels from Dublin and their allies were the enemy he had come to fight, and that enemy was beaten. His kingship is what gave him the host. His death is what the day cost him. No count of his years, and no tale of a nation suddenly freed, is required for the life. What stands is his command at Clontarf and his fall there in the hour of an Irish victory.",
+  },
+  sources: clontarf1014.sources,
+};
+
+export const civitate1053: EraEvent = {
+  id: "civitate_1053",
+  date: "1053",
+  precision: "year",
+  title: "Battle of Civitate",
+  kind: "battle",
+  fronts: ["italy"],
+  countries: ["Papacy", "Normans"],
+  figures: ["leo_ix"],
+  note: "The battle narrative dates the fight to 18 June 1053, names Humphrey of Hauteville, and calls the modern town San Paolo di Civitate. It says the pope was taken prisoner after a siege of Civitate itself, and it also says the armies met near Civitella. The year list says the Normans defeated the Italians and captured the pope at the Battle of Civitella (Civitate), and that Leo IX had gathered an Italian and Greek army. The June day, Humphrey, San Paolo, and the siege of the town are not in both. The year used is 1053.",
+  mapNote: "Civitate is the town where Normans captured Pope Leo IX in 1053 after defeating his army, so the point sits on that town.",
+  levels: {
+    primary: {
+      cause: "Pope Leo IX gathered an Italian and Greek army against the Normans who dominated southern Italy.",
+      what: "In 1053 those Normans defeated the Italians at Civitate and captured the pope.",
+      consequence: "Leo IX was a prisoner, and the Norman victory at Civitate stood.",
+    },
+    secondary: {
+      cause: "Norman war-bands already held most of the south of Italy and kept raiding the lands around them. Pope Leo IX would not leave that pressure unanswered. He assembled an Italian and Greek host and sent it against the Normans. The quarrel was over who would master the south, with the papal court putting an army into the field in 1053. Civitate was the place where that army met the men it had been raised to stop.",
+      what: "The meeting in 1053 went against the pope’s host. At Civitate, also called Civitella, the Normans defeated the Italians and took Leo IX prisoner. The capture and the defeat belong to the same fight. No count of horsemen is copied. The course of the year is a Norman success at that town and a pope in the victors’ hands.",
+      consequence: "With Leo IX a captive, the army he had gathered could not finish the work he had set it. Norman power in the south was not broken at Civitate. The pope’s capture marked how completely the day had gone against him. Later bargains between Rome and the Norman leaders belong to other years. What 1053 settled was a defeat at Civitate and a pope held by the winners.",
+    },
+    university: {
+      cause: "Control of the Italian south had slipped toward Norman captains, whose raids had angered the papal court. Leo IX answered by raising a mixed host of Italians and Greeks and aiming it at those captains. He treated the campaign as necessary if the south were not to be left in their hands. The stake was mastery of that region, not a private feud with one named baron. In 1053 the host he had called together was ready to fight, and Civitate lay on the path of the collision he had chosen.",
+      what: "The collision of 1053 ended in a Norman success. At Civitate the Italians were beaten, and Pope Leo IX was taken. Civitella is the other name given to that same fight. The pope’s captivity and the failure of his host are the two facts the year will bear together. Strengths printed for either side are not repeated. The action is the defeat at Civitate and the capture of the pontiff who had organised the army that lost it.",
+      consequence: "Papal policy in the south did not survive the day in the form Leo IX had intended. A captive pope could not turn a lost field into a restored hold over the Norman captains. Civitate therefore closed a challenge rather than opening a conquest for Rome. Subsequent recognition of Norman titles is a later chapter. The season itself ended with the pontiff in Norman hands and the army he had sent against them defeated at Civitate.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Civitate", publisher: "Wikipedia" },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const leoIx: EraFigure = {
+  id: "leo_ix",
+  name: "Leo IX",
+  role: "ruler",
+  country: "Papacy",
+  allegiance: "Papacy",
+  note: "The battle narrative calls him Pope Leo IX, dates the fight to 18 June 1053, and says the victorious Normans took him prisoner. The year list says he gathered an Italian and Greek army and that the Normans captured the pope at Civitella (Civitate). The June day is not in both.",
+  bio: {
+    primary: "Pope Leo IX gathered an Italian and Greek army in 1053, and the Normans defeated it at Civitate and took him prisoner.",
+    secondary: "He was the pope who raised an Italian and Greek host against the Normans of southern Italy. In 1053 that host was beaten at Civitate, and he was captured there. The defeat and the captivity are the pair the year fixes on him. His part is the pontiff who brought the army and then fell into the winners’ hands.",
+    university: "Leo IX is the pope associated with the challenge to Norman power that failed at Civitate in 1053. He assembled Italians and Greeks and sent them against captains who already dominated the south. The battle ended with those captains victorious and with the pope their prisoner. Later settlements between Rome and the Normans are not this life. What it contains is his decision to fight, the loss at Civitate, and his capture on that field.",
+  },
+  sources: civitate1053.sources,
+};
+
+export const dandanaqan1040: EraEvent = {
+  id: "dandanaqan_1040",
+  date: "1040",
+  precision: "year",
+  title: "Battle of Dandanaqan",
+  kind: "battle",
+  fronts: ["asia"],
+  countries: ["Seljuks", "Ghaznavids"],
+  figures: ["masud"],
+  note: "The battle narrative dates the fight to 23 May 1040, spells the field Dandanaqan and the ruler Mas’ud, and places the battle near Merv in Turkmenistan. The year list spells the field Dandanqan and the ruler Ma’sud, and it says the Seljuk Turks defeated the Ghaznavids he led. The May day, Merv, Turkmenistan, and any count of soldiers are not in both. The year used is 1040.",
+  levels: {
+    primary: {
+      cause: "The Seljuk Turks met the Ghaznavid army of Ma’sud, who led that empire’s host.",
+      what: "In 1040 the Seljuks defeated Ma’sud’s Ghaznavids at the Battle of Dandanaqan.",
+      consequence: "Ma’sud’s army lost the field, and the Seljuk Turks held the victory at Dandanaqan.",
+    },
+    secondary: {
+      cause: "Ghaznavid power, with Ma’sud at its head, still claimed the lands the Seljuk Turks were determined to contest. He led the army that would have to meet them. The Seljuks did not wait for a siege of some distant capital. They forced a battle, and the place fixed for it is Dandanaqan. The year of that meeting was 1040. Ma’sud is the ruler set over the Ghaznavid side.",
+      what: "Fighting in 1040 went to the Seljuk Turks. They defeated the Ghaznavids at Dandanaqan, and Ma’sud was the leader whose host was beaten there. His soldiers did not keep the ground they had come to hold. No total of elephants or soldiers is copied. The course that stands is a Seljuk victory over Ma’sud’s army at that battle.",
+      consequence: "After Dandanaqan the Ghaznavid host Ma’sud had led no longer possessed the result of the day. The Seljuk Turks came away as the victors of 1040. Wider claims about a whole province changing hands are not required to state what the fight itself did. What remains is a defeated Ghaznavid army and a Seljuk success at Dandanaqan.",
+    },
+    university: {
+      cause: "A Ghaznavid sultanate under Ma’sud still stood in the path of Seljuk advance when the campaigning season of 1040 opened. He was the ruler who brought the imperial army to the trial. The Seljuk Turks treated a pitched battle as the means of breaking that army, rather than a slow blockade of a named city. Dandanaqan was the field appointed for the trial. The quarrel was between a reigning Ghaznavid house and a Turkmen power ready to fight it in the open.",
+      what: "The trial of 1040 was decided at Dandanaqan. Seljuk forces defeated the Ghaznavid army Ma’sud commanded, and the battle takes its name from that field. The Ghaznavid line gave way, and the Seljuk side kept the ground it had forced. Counts of war-elephants and of men in the ranks are left aside. The result is the Seljuk defeat of Ma’sud’s host at the battle named for that ground.",
+      consequence: "Ghaznavid fortunes on the day did not recover once the Seljuk Turks had won at Dandanaqan. Ma’sud’s command ended the fight on the losing side, and 1040 closed on that loss. No catalogue of later conquests is required to name the result of the battle. The season left a beaten imperial army and a Seljuk victory attached to Dandanaqan, the fight that marked the turn against the house he ruled.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Dandanaqan", publisher: "Wikipedia" },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const masud: EraFigure = {
+  id: "masud",
+  name: "Ma’sud",
+  role: "ruler",
+  country: "Ghaznavids",
+  allegiance: "Ghaznavids",
+  note: "The battle narrative spells him Mas’ud and Ma’sud, calls him a Ghaznavid sultan, and dates the defeat to 23 May 1040 near Merv. The year list spells him Ma’sud and says he led the Ghaznavids defeated by the Seljuk Turks at Dandanqan. The May day and Merv are not in both.",
+  bio: {
+    primary: "Ma’sud led the Ghaznavid army that the Seljuk Turks defeated at Dandanaqan in 1040.",
+    secondary: "He was the Ghaznavid ruler at the head of the army beaten by the Seljuk Turks in 1040. The field was Dandanaqan. His command is what stands over the losing side, and the Seljuk victory is what that command met. The life they share is the leader whose host failed at that battle.",
+    university: "Ma’sud is the Ghaznavid sultan in command of the army the Seljuk Turks defeated at Dandanaqan in 1040. He brought that host to the battle and left it on the losing side. The sultanate he led did not keep the field once the Seljuks had broken it. His part in the year is that command and that loss, the battle that marked him as the ruler who failed to stop them.",
+  },
+  sources: dandanaqan1040.sources,
+};
