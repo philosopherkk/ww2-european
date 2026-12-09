@@ -96,6 +96,9 @@ import {
   nikephorosIi,
   abdAlAzizCrete,
   ottoRome962,
+  strasbourgOaths842,
+  barcelona801,
+  ravenna751,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -1223,6 +1226,75 @@ const roundThirtyEight: EraEpisode = {
   links: [{ lineId: 'otto_rome_962_place', eventId: 'otto_rome_962', at: 0 }],
 };
 
+const strasbourgOaths842Place: EraLine = {
+  id: 'strasbourg_oaths_842_place',
+  name: 'Strasbourg',
+  from: '0842',
+  to: '0842',
+  domain: 'land',
+  mover: 'Franks',
+  routeKind: 'site',
+  summary: 'In 842 Charles the Bald and Louis the German swore their alliance against Lothair at Strasbourg.',
+  waypoints: [{ name: 'Strasbourg', lat: 48.584614, lng: 7.7507127 }],
+  sources: strasbourgOaths842.sources,
+};
+
+const roundThirtyNine: EraEpisode = {
+  id: 'strasbourg-842',
+  title: 'The Strasbourg Oaths',
+  monthLabel: 'Year 842',
+  events: [strasbourgOaths842],
+  lines: [strasbourgOaths842Place],
+  figures: [charlesTheBald, louisTheGerman, lothairI],
+  links: [{ lineId: 'strasbourg_oaths_842_place', eventId: 'strasbourg_oaths_842', at: 0 }],
+};
+
+const barcelona801Place: EraLine = {
+  id: 'barcelona_801_place',
+  name: 'Barcelona',
+  from: '0801',
+  to: '0801',
+  domain: 'land',
+  mover: 'Franks',
+  routeKind: 'site',
+  summary: 'In 801 Charlemagne’s forces took Barcelona from Muslim Spain.',
+  waypoints: [{ name: 'Barcelona', lat: 41.3825802, lng: 2.1770730 }],
+  sources: barcelona801.sources,
+};
+
+const roundForty: EraEpisode = {
+  id: 'barcelona-801',
+  title: 'The Fall of Barcelona',
+  monthLabel: 'Year 801',
+  events: [barcelona801],
+  lines: [barcelona801Place],
+  figures: [charlemagne],
+  links: [{ lineId: 'barcelona_801_place', eventId: 'barcelona_801', at: 0 }],
+};
+
+const ravenna751Place: EraLine = {
+  id: 'ravenna_751_place',
+  name: 'Ravenna',
+  from: '0751',
+  to: '0751',
+  domain: 'land',
+  mover: 'Lombards',
+  routeKind: 'site',
+  summary: 'In 751 the Lombards took Ravenna and ended the Byzantine exarchate.',
+  waypoints: [{ name: 'Ravenna', lat: 44.4161414, lng: 12.2017617 }],
+  sources: ravenna751.sources,
+};
+
+const roundFortyOne: EraEpisode = {
+  id: 'ravenna-751',
+  title: 'The Lombards Take Ravenna',
+  monthLabel: 'Year 751',
+  events: [ravenna751],
+  lines: [ravenna751Place],
+  figures: [],
+  links: [{ lineId: 'ravenna_751_place', eventId: 'ravenna_751', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne] as EraEpisode[],
 };

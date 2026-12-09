@@ -2778,3 +2778,105 @@ export const ottoRome962: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
 };
+
+export const strasbourgOaths842: EraEvent = {
+  id: 'strasbourg_oaths_842',
+  date: '0842',
+  precision: 'year',
+  title: 'Charles and Louis swear the Strasbourg Oaths',
+  kind: 'diplomacy',
+  fronts: ['france_and_low_countries', 'german_lands'],
+  countries: ['Franks'],
+  figures: ['charles_the_bald', 'louis_the_german', 'lothair_i'],
+  note: 'The oaths page dates the pact to 14 February 842 and says Charles and Louis met in February near modern Strasbourg. The chronology gives the year 842 and the name Strasbourg Oaths, without the day or the month. It spells the opponent Lothar. The oaths page spells him Lothair and calls him the older brother. The pages also differ on which man spoke the Romance declaration and which the German one, so the retelling keeps the two tongues and not the assignment.',
+  mapNote: 'Strasbourg, where Charles the Bald and Louis the German swore their alliance against Lothair in 842.',
+  levels: {
+    primary: {
+      cause: 'In 842 Charles the Bald and Louis the German renewed their alliance against Lothair, and they swore it at Strasbourg.',
+      what: 'The Strasbourg Oaths were a military pact of 842. Charles and Louis each pledged himself against Lothair near that city.',
+      consequence: 'The pact left the two allies facing Lothair together. Strasbourg is where that choice was sworn in 842.',
+    },
+    secondary: {
+      cause: 'Quarrels over the Frankish inheritance had already divided the generation that survived Louis the Pious. Lothair held the senior claim. Charles the Bald and Louis the German answered by meeting, rather than by fighting him apart, and the ground they chose was Strasbourg. A spoken alliance, witnessed by their men, was the remedy they wanted before the year went further.',
+      what: 'What happened at Strasbourg was a swearing, not a pitched field. Each man gave a pledge against Lothair, and the words were kept. The pact used both a Romance declaration and a German declaration, so soldiers of either tongue could hear it. The meeting of 842 is the pact later called the Strasbourg Oaths. No town was stormed and no border was drawn on that ground.',
+      consequence: 'Lothair thereafter faced a coalition instead of two isolated rivals. Charles and Louis had bound themselves in public, and the civil quarrel continued with that bond in force. The oaths settled companionship, not a map of provinces. The division of the inheritance came afterwards, and it belongs to a later settlement.',
+    },
+    university: {
+      cause: 'Carolingian custom split a realm among adult heirs, and by 842 that custom had produced an armed coalition against the man who claimed the first share. Private promises would not carry troops who did not share a vernacular. Charles the Bald and Louis the German therefore staged their renewal where the armies could hear it. Strasbourg was chosen because the pact had to be public, audible, and tied to a named city.',
+      what: 'The written document remembered from that meeting records two vernacular declarations, Romance and German, each aimed so that soldiers of the other tongue could follow the promise. Resistance to Lothair is the political content. The linguistic content is incidental to the alliance and famous afterwards because so few early vernacular texts of this kind survive. The place-name Strasbourg is part of the event’s own title.',
+      consequence: 'Once the coalition had been heard, Lothair could not treat his rivals as men who might still be peeled apart. The oaths of 842 shaped the last year of the civil war, which ended in a partition the following year. They did not themselves assign the shares. Their durable interest is double: a military friendship, and a rare pair of vernacular texts kept from that city.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Oaths_of_Strasbourg', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const barcelona801: EraEvent = {
+  id: 'barcelona_801',
+  date: '0801',
+  precision: 'year',
+  title: 'Charlemagne’s forces take Barcelona',
+  kind: 'siege',
+  fronts: ['iberia'],
+  countries: ['Franks', 'Córdoba'],
+  figures: ['charlemagne'],
+  note: 'The siege page dates the surrender to 4 April 801, after operations that began in October 800, and names Louis the Pious, son of Charlemagne, and Harun, the commander who yielded. It also speaks of hunger in the city. The chronology gives the year 801, Charlemagne’s forces, and a Spanish March between the Frankish Empire and Muslim Spain, without the day or those names. The siege page calls the border the Marca Hispanica and records a County of Barcelona.',
+  mapNote: 'Barcelona, the city Charlemagne’s forces took from Muslim Spain in 801.',
+  levels: {
+    primary: {
+      cause: 'Charlemagne’s forces were pressing Muslim Spain, and in 801 that pressure reached Barcelona.',
+      what: 'Barcelona fell in 801. The Frankish army took the city out of Muslim hands.',
+      consequence: 'The capture widened a border march between the Frankish Empire and Muslim Spain. Barcelona anchored that frontier.',
+    },
+    secondary: {
+      cause: 'Barcelona was a city of Muslim Spain when 801 opened. Charlemagne’s forces set themselves to take it, and the Frankish Empire needed a held place between its own lands and the rest of that Muslim territory. The campaign exists because a border without a city will not stand. Barcelona was the city chosen for the attempt, and the year of the attempt is 801.',
+      what: 'The Frankish army took Barcelona in 801. Muslim possession of the city ended with that capture. Charlemagne’s soldiers occupied a place that had answered to Muslim Spain, and they kept it. The action is a taking, not a raid that withdrew. Barcelona changed hands inside that year, and the Frankish side was the side that received it.',
+      consequence: 'A buffer now lay between the Frankish Empire and Muslim Spain, with Barcelona as its held city. The gain is the march along that border, not a conquest of the whole peninsula. Muslim rule continued beyond the new line. What changed in 801 was the city and the frontier built on its fall. The Frankish realm had a foothold it had not held before.',
+    },
+    university: {
+      cause: 'The contest between the Frankish Empire and Muslim Spain was a border problem as much as a problem of a single field. A realm that only passed through could not keep what it touched. Charlemagne’s forces, in 801, were applied to Barcelona because a city can be occupied and a stretch of open country cannot be kept in the same way. The cause is that choice of object: the place that faced the Frankish lands, rather than a deeper prize with no hope of staying. Muslim Spain still held the peninsula. Barcelona was the piece the Franks could hope to turn into a lasting march.',
+      what: 'The capture itself is the military report, stated here as a taking. In 801 Charlemagne’s forces took Barcelona, and the city left Muslim control. The Frankish army remained in possession, so the operation reads as the conquest of a city rather than a passing sack. From that possession a border march was drawn between the Frankish Empire and the Muslim lands beyond it. Barcelona is the seat of the gain as well as the scene of the taking. The year does not stretch. It is 801.',
+      consequence: 'The political result is a buffer, not a new kingdom over all of Spain. Barcelona, once taken, gave the Frankish Empire a fixed point on the Muslim frontier and gave that frontier the form of a march. Inland Spain stayed outside the new arrangement. The importance of 801 is therefore local and structural at once: one city changed rulers, and a border zone took its shape from the city. Later wars would press the same coast. They would be pressing a line this capture had already drawn.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Barcelona_(801)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const ravenna751: EraEvent = {
+  id: 'ravenna_751',
+  date: '0751',
+  precision: 'year',
+  title: 'The Lombards take Ravenna',
+  kind: 'invasion',
+  fronts: ['italy'],
+  countries: ['Lombards', 'Byzantine Empire'],
+  figures: [],
+  note: 'The exarchate page names King Aistulf as the Lombard who took Ravenna, and it says the last exarch, Eutychius, was killed in 751. The chronology says the Lombards invaded Ravenna and ended the Byzantine exarchate, and it does not name the king or the exarch. The death and the king’s name stay out of the retelling.',
+  mapNote: 'Ravenna, the Byzantine capital the Lombards conquered in 751, ending the exarchate.',
+  levels: {
+    primary: {
+      cause: 'Ravenna was the seat of the Byzantine exarchate in Italy. In 751 the Lombards invaded that city.',
+      what: 'The Lombards conquered Ravenna in 751. With the city taken, the exarchate ended.',
+      consequence: 'Byzantine government based at Ravenna did not outlast the capture. The year 751 closed the exarchate.',
+    },
+    secondary: {
+      cause: 'For generations an exarch at Ravenna had been the emperor’s officer in Italy, holding the capital the Lombards meant to finish. Their pressure on the remaining Byzantine towns came to a head in 751. That year they invaded Ravenna itself. The cause is the Lombard decision to end the exarchate by taking the city it stood in, rather than by wearing it down from a distance.',
+      what: 'The invasion succeeded in the same year it was launched. Lombard forces took Ravenna, and the exarchate fell with the capital. Byzantine command in the city stopped. What had been the imperial headquarters in Italy passed to the Lombards. The date of that passage is 751, and the city of the passage is Ravenna.',
+      consequence: 'The fall of the capital was the fall of the government. An exarchate seated at Ravenna could not continue once Ravenna was Lombard. Byzantine Italy lost the city from which that Italy had been directed. The conquest of 751 is the end of the institution, not a temporary occupation. After it, the exarchate is a former government.',
+    },
+    university: {
+      cause: 'Imperial Italy in the eighth century was a remnant, and Ravenna was the remnant’s capital. An exarch there represented the emperor to whatever towns the Lombards had not yet absorbed. That arrangement depended on holding one city. When the Lombards invaded Ravenna in 751, they struck the arrangement at its only centre. The cause of the collapse is the loss of the seat, not a defeat in some other province. Constantinople’s authority in the north of Italy had an address, and the address was Ravenna.',
+      what: 'Lombard soldiers conquered the capital, and the exarchate fell in the conquest. The year is 751. Ravenna changed rulers. The office that had governed Byzantine Italy from that city ended when the city did. This was absorption, not a raid that gathered plunder and left. The Lombards remained the holders. The imperial government that had used Ravenna as its Italian capital ceased to have that capital. The event is the coincidence of a captured city and an extinguished office.',
+      consequence: 'Northern Italy no longer answered to a Byzantine capital at Ravenna. The exarchate, which had been the empire’s way of holding the region, closed in 751 with the Lombard conquest. The institution that had directed imperial Italy from that city was gone. The conquest rearranged the peninsula by removing its imperial headquarters. Later claimants could argue over the lands only because this year had emptied the capital. The vacancy is the consequence, and Ravenna is where it opened.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Exarchate_of_Ravenna', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
