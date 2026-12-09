@@ -2449,3 +2449,375 @@ export const LATE_MEDIEVAL_ROUND11_LINES: EraLine[] = [
 export const LATE_MEDIEVAL_ROUND11_LINKS: EraLink[] = [
   ...sluys1340Links, ...shrewsbury1403Links, ...chesterBerwick1403Links, ...bauge1421Links, ...lemansVieilBauge1421Links,
 ];
+
+const verneuil1424: EraEvent = {
+  id: 'verneuil_1424',
+  date: '1424-08-17',
+  precision: 'day',
+  title: 'Battle of Verneuil',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['England', 'France', 'Scotland'],
+  figures: ['duke_of_bedford', 'archibald_earl_douglas', 'john_stewart_buchan'],
+  note: 'British Battles calls Henry V’s son Richard II. Wikipedia names him Henry VI. Troop numbers differ, so none is given. British Battles sends Bedford from Ivry through Évreux and Damville. Wikipedia has him march to Verneuil after the siege of Ivry and does not name Évreux or Damville.',
+  mapNote: 'Verneuil-sur-Avre is the Norman town where the Duke of Bedford’s English army defeated a Franco-Scottish army on 17 August 1424.',
+  levels: {
+    primary: {
+      cause: 'John, Duke of Bedford, led an English army in France against a Franco-Scottish army whose Scots were commanded by the Earl of Douglas and the Earl of Buchan.',
+      what: 'On 17 August 1424 Bedford’s men defeated that Franco-Scottish army at Verneuil, and Douglas and Buchan were killed.',
+      consequence: 'The English victory destroyed the Scottish contingent, and Bedford’s army held the field at Verneuil.',
+    },
+    secondary: {
+      cause: 'Henry V’s brother John, Duke of Bedford, stayed in France as regent and carried the war against the Dauphin. Through the summer of 1424 a Franco-Scottish army came up against him. Archibald, Earl of Douglas, and John Stewart, Earl of Buchan, led the Scots in that host. Bedford’s soldiers had been pressing the siege of Ivry. The allies seized Verneuil, and Bedford marched his army there to fight them.',
+      what: 'The armies fought on 17 August 1424 at Verneuil. Bedford commanded the English on the field. The Franco-Scottish host was beaten on the open ground beside the town, and the struggle ended with Douglas dead and Buchan dead beside him. English soldiers remained in possession when the allied ranks broke.',
+      consequence: 'Bedford’s success cost the Dauphin the Scottish earls who had headed that contingent, and it scattered the Scots who had marched with them. Fighting in France continued under other captains after this day. What the day itself left was an English army still at Verneuil, and two Scottish earls slain.',
+    },
+    university: {
+      cause: 'After Henry V died, the English effort in France rested with his brother John, Duke of Bedford, who ruled as regent for the king’s young son and was expected to hold Normandy. The Dauphin’s party drew on Scottish soldiers who had already been serving in France. In 1424 those Scots were headed by Archibald, Earl of Douglas, and by John Stewart, Earl of Buchan, inside a larger Franco-Scottish host. Bedford’s campaign that summer included the siege of Ivry. The allies did not bring him to battle there. They occupied Verneuil instead, and he turned his field army against that town. The move from Ivry to Verneuil is how the two hosts came to fight.',
+      what: 'The date of the collision is 17 August 1424, and the place is Verneuil. Bedford directed the English battle. The allies stood in open country by the town and were defeated there. Douglas fell during the fighting, and Buchan was killed in the same defeat, so the Scottish command did not outlast the day. The allied army had occupied Verneuil only a short time before, after Bedford had been at the siege of Ivry and had brought his men on. The action is his victory on that August day, and the deaths of the two earls.',
+      consequence: 'The result stripped the Dauphin of the Scottish captains who had given him this field army. Douglas was dead, Buchan was dead, and the Scottish contingent ceased to be a formed body of troops. Bedford was still the English commander in France when the fighting stopped, and Verneuil was no longer an allied possession. Later sieges and later battles belong to other campaigns. The settlement of 17 August 1424 is the English win at Verneuil and the loss of those two earls.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Verneuil',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-verneuil/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const patay1429: EraEvent = {
+  id: 'patay_1429',
+  date: '1429-06-18',
+  precision: 'day',
+  title: 'Battle of Patay',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['England', 'France'],
+  figures: ['la_hire', 'john_fastolf', 'john_talbot'],
+  note: 'Wikipedia says Joan of Arc was not present at the fighting and stayed with the main body. British Battles places her in the rear-guard and spells La Hire’s companion Xantrailles. Army sizes differ, so none is given. Fastolf joined Talbot at Meung-sur-Loire in the Wikipedia account and at Janville in the British Battles account.',
+  mapNote: 'The line runs from Jargeau to Beaugency and on to Patay, north of Orléans, where a French vanguard defeated the English on 18 June 1429.',
+  levels: {
+    primary: {
+      cause: 'After the English siege of Orléans failed, the Duke of Alençon led a French army against the Loire towns the English still held.',
+      what: 'On 18 June 1429 La Hire’s vanguard defeated the English near Patay, north of Orléans, and Lord Talbot was captured.',
+      consequence: 'Sir John Fastolf’s men were driven off the field, and the French held the ground by Patay.',
+    },
+    secondary: {
+      cause: 'The English siege of Orléans collapsed in May 1429, and English garrisons remained in Loire towns that included Jargeau and Beaugency. The Duke of Alençon’s army then went against those places. On 12 June the French stormed Jargeau. On 18 June the garrison of Beaugency surrendered. Sir John Fastolf had brought up an English reinforcement, and Lord Talbot was with that force when Beaugency was not saved.',
+      what: 'That same day the French followed the retreating English and caught them near Patay, a town north of Orléans. La Hire led the mounted vanguard that struck the English archers. Talbot was taken prisoner in the fight. Fastolf’s portion of the army left the ground. Joan of Arc was with the French and was kept to the rear, so the charge that broke the English line was La Hire’s.',
+      consequence: 'French soldiers held the field near Patay, Talbot was a prisoner, and the English battle order had gone. Jargeau and Beaugency were already in French hands during that June. The Loire fighting that followed the relief of Orléans now included a victory in the open. Fastolf did not keep his men standing on the ground at Patay.',
+    },
+    university: {
+      cause: 'When the English siege of Orléans ended in May 1429, English garrisons still held posts along the Loire and a French army was free to attack them. The Duke of Alençon commanded that army. Its first town in this run was Jargeau, stormed on 12 June 1429. The French then moved on Beaugency, and the English garrison there surrendered on 18 June, the morning of the battle that followed. Sir John Fastolf had come with a relieving column, and Lord Talbot joined the attempt to save the Loire posts, but Beaugency was not recovered. Once the English turned away, the French pursued. The fight at Patay came out of that pursuit, hard on the loss of Jargeau and the surrender at Beaugency.',
+      what: 'The battle was fought on 18 June 1429 at Patay, north of Orléans. A mounted French advanced guard under La Hire, with Poton de Xaintrailles beside him, charged the English archers and broke their line. Talbot, who had been posted in front of the English main body, was captured. When that English order collapsed, Fastolf’s men quit the field. Joan of Arc stayed with the French rear and did not lead the vanguard that struck. The day’s action is that charge, Talbot’s capture, and the English flight from Patay.',
+      consequence: 'Patay set a field victory beside the relief of Orléans and the taking of Jargeau and Beaugency. Talbot’s capture took a senior English captain out of the Loire fighting. Fastolf’s column did not restore the posts he had marched to support. Alençon’s army was the force left with the ground. The outcome on 18 June 1429 is a French victory near Patay, an English army beaten in the open, and Talbot a prisoner of the French.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Patay',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-patay/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const orleans1429: EraEvent = {
+  id: 'orleans_1429',
+  date: '1429-05-08',
+  precision: 'day',
+  title: 'Siege of Orléans',
+  kind: 'siege',
+  fronts: ['france_and_low_countries'],
+  countries: ['England', 'France'],
+  figures: ['joan_of_arc', 'dunois', 'john_talbot'],
+  note: 'Wikipedia dates the siege from 12 October 1428. British Battles has an English force at Orléans on 7 October and the Earl of Salisbury joining on 12 October. The relief left Blois on 27 or 28 April in the Wikipedia account and on 17 April in the British Battles account. Salisbury’s death is dated 3 November 1428 only in the British Battles account.',
+  mapNote: 'A French relief set out from Blois for Orléans, and on 8 May 1429 the English abandoned their siege of the city.',
+  levels: {
+    primary: {
+      cause: 'In October 1428 an English army besieged Orléans, the Loire city held for the Dauphin and defended by Dunois.',
+      what: 'Joan of Arc came with a relief that set out from Blois, and on 8 May 1429 the English abandoned the siege.',
+      consequence: 'The English failed to take Orléans, and the city remained in French hands under Dunois.',
+    },
+    secondary: {
+      cause: 'Orléans stood on the Loire between the English hold on northern France and the Dauphin’s country south of the river. In October 1428 an English army invested the city, with the Earl of Salisbury at the opening of the operation. Dunois commanded the defenders inside the walls. The blockade ran through the winter. In the spring a French relief was gathered to break it.',
+      what: 'That relief set out from Blois with Joan of Arc in the army, and she reached Orléans while the English were still outside. French attacks then loosened the ring of forts. On the morning of 8 May 1429 the English drew up beyond the walls. The French stayed inside the city and did not accept a battle. The English marched away, and the siege ended.',
+      consequence: 'Orléans was still a French city when the English left. The withdrawal on 8 May 1429 closed a siege that had begun the previous October. Joan’s arrival with the column from Blois, and Dunois’s command of the defence, are the French leadership of that relief. The wider war went on, but the attempt to take Orléans had failed.',
+    },
+    university: {
+      cause: 'Orléans was the crossing of the Loire that lay between English power in northern France and the Dauphin’s lands to the south. In October 1428 an English army opened a siege. The Earl of Salisbury conducted the first weeks, and he was wounded and died before the operation was over. Other English captains, among them Lord Talbot, carried the siege on through the winter while forts closed the approaches to the city. Inside the walls, Dunois prepared the defence and watched the ring tighten. The crisis was that siege: an English army determined to take Orléans, and a French garrison determined to keep it.',
+      what: 'Joan of Arc joined the relief column that left Blois to reach the besieged city. Dunois was already the captain of the defence she came to strengthen. After the relief reached Orléans, the French pressed the English works around the city. On the morning of 8 May 1429 the English assembled outside the fortifications and offered battle. The French remained within the city. The English then marched away and gave up the siege. The action of the day is the relief that had come from Blois and the English departure on 8 May.',
+      consequence: 'The siege had failed, and Orléans stayed French once the English were no longer camped about it. Joan left the city with the credit of the leader who had come from Blois and seen the besiegers depart. Dunois remained the captain who had held the defence. English commanders who had stood outside on that last morning, Talbot among them, left with the withdrawing army. Later fighting along the Loire is another campaign. What this siege decided is the English abandonment of Orléans on 8 May 1429.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Siege_of_Orléans_(1428–1429)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/siege-of-orleans/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const dukeOfBedford: EraFigure = {
+  id: 'duke_of_bedford',
+  name: 'John, Duke of Bedford',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  note: 'British Battles calls Henry V’s son Richard II. Wikipedia names him Henry VI.',
+  bio: {
+    primary: 'John, Duke of Bedford, brother of Henry V, commanded the English at Verneuil on 17 August 1424 and defeated the Franco-Scottish army.',
+    secondary: 'Bedford was Henry V’s brother and the regent who kept the English war in France. On 17 August 1424 he led the army that fought a Franco-Scottish host at Verneuil, after campaigning at the siege of Ivry. Douglas and Buchan were killed in the defeat. His part in the battle is that command and that victory.',
+    university: 'John, Duke of Bedford, is the English regent who fought at Verneuil. He was Henry V’s brother, and after the king’s death he directed the war in France for the young heir. In the summer of 1424 his army was at the siege of Ivry, then marched to Verneuil when the allies occupied the town. On 17 August he defeated them. The Earl of Douglas and the Earl of Buchan died in that defeat. Bedford’s life in this battle is the regent who won the field and survived as the English commander in France.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Verneuil',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-verneuil/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const archibaldEarlDouglas: EraFigure = {
+  id: 'archibald_earl_douglas',
+  name: 'Archibald, Earl of Douglas',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Scotland',
+  note: 'British Battles calls him the fourth earl. Wikipedia calls him Earl of Douglas.',
+  bio: {
+    primary: 'Archibald, Earl of Douglas, led the Scots in the Franco-Scottish army at Verneuil on 17 August 1424 and was killed in the defeat.',
+    secondary: 'Douglas brought a Scottish contingent to the Dauphin’s side in France. On 17 August 1424 he stood with the Earl of Buchan in the army Bedford defeated at Verneuil. He was killed on the field. The life is the Scottish earl who died in that English victory.',
+    university: 'Archibald, Earl of Douglas, was a Scottish lord serving with the Dauphin when the armies met at Verneuil. He and John Stewart, Earl of Buchan, headed the Scots in the Franco-Scottish host. Bedford’s English army brought them to battle on 17 August 1424, after the allies had taken the town and the English had come on from Ivry. Douglas was killed before the day ended, and the Scottish contingent was destroyed with him. His life here is the earl who fell at Verneuil in the service of that French cause.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Verneuil',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-verneuil/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const laHire: EraFigure = {
+  id: 'la_hire',
+  name: 'La Hire',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'British Battles spells his companion at Patay Xantrailles. Wikipedia spells the name Xaintrailles.',
+  bio: {
+    primary: 'La Hire led the French vanguard at Patay on 18 June 1429, defeated the English, and saw Lord Talbot captured.',
+    secondary: 'La Hire commanded the mounted advanced guard in the Duke of Alençon’s army during the Loire fighting of June 1429. On 18 June, after Jargeau had been stormed and Beaugency had surrendered, he led the charge near Patay that broke the English archers. Talbot was captured. La Hire’s life in the battle is that vanguard command and that blow.',
+    university: 'La Hire is the captain of the French vanguard at Patay. He served in the army the Duke of Alençon led along the Loire after Orléans was relieved. The French took Jargeau on 12 June 1429 and received Beaugency’s surrender on 18 June, then pursued the English. At Patay, north of Orléans, La Hire’s mounted men struck the English line. Lord Talbot was taken, and Sir John Fastolf’s men left the field. Joan of Arc remained with the rear and did not lead this charge. La Hire’s part is the attack that decided the day.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Patay',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-patay/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const johnFastolf: EraFigure = {
+  id: 'john_fastolf',
+  name: 'Sir John Fastolf',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  note: 'Wikipedia has him join Talbot at Meung-sur-Loire. British Battles has the join at Janville.',
+  bio: {
+    primary: 'Sir John Fastolf commanded English troops at Patay on 18 June 1429. La Hire’s vanguard defeated them, and Fastolf’s men left the field.',
+    secondary: 'Fastolf brought an English reinforcement toward the Loire towns after the siege of Orléans failed. He was with Lord Talbot when Beaugency surrendered on 18 June 1429 and the French pursued. At Patay his men did not hold. They quit the ground after La Hire’s charge, while Talbot was captured. The life is the English commander whose troops were driven off that day.',
+    university: 'Sir John Fastolf is the English captain who tried to support the Loire garrisons in June 1429 and lost at Patay. He had marched with a relieving force after Orléans fell to the French relief. Lord Talbot joined him, and together they failed to save Beaugency, which surrendered on 18 June. The French pursuit caught the English near Patay. When La Hire’s vanguard broke the archers, Fastolf’s men left the field and Talbot was taken. His life in this fight is the commander who could not hold the English line.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Patay',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-patay/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const joanOfArc: EraFigure = {
+  id: 'joan_of_arc',
+  name: 'Joan of Arc',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia has the relief leave Blois on 27 or 28 April 1429. British Battles dates that departure 17 April 1429.',
+  bio: {
+    primary: 'Joan of Arc came with the French relief from Blois to Orléans, and on 8 May 1429 the English abandoned the siege.',
+    secondary: 'Joan joined the army that set out from Blois to relieve Orléans in the spring of 1429. She reached the city while the English were still encamped outside. On 8 May the English drew up for battle, the French stayed within the walls, and the besiegers marched away. Her life in this siege is the relief she accompanied and the English departure that ended it.',
+    university: 'Joan of Arc is the French leader who arrived with the column from Blois during the English siege of Orléans. The siege had been open since October 1428, with Dunois commanding the defence inside the city. Joan’s company reached Orléans, and in the first days of May the French pressed the English works. On the morning of 8 May 1429 the English offered battle outside the walls. The French did not come out. The English then abandoned the siege and marched off. Joan’s part is the relief from Blois and the failure of the English to take the city.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Siege_of_Orléans_(1428–1429)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/siege-of-orleans/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const dunois: EraFigure = {
+  id: 'dunois',
+  name: 'Dunois',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia also calls him Jean de Dunois and the Bastard of Orléans. British Battles calls him the Bastard of Orléans.',
+  bio: {
+    primary: 'Dunois commanded the French defence of Orléans during the English siege, which the English abandoned on 8 May 1429.',
+    secondary: 'Dunois was the captain inside Orléans when the English invested the city in October 1428. He held the defence through the winter. Joan of Arc then arrived with a relief that had set out from Blois. On 8 May 1429 the English marched away. His life in the siege is that command of the city and the survival of Orléans.',
+    university: 'Dunois is the French commander who prepared Orléans for siege and held it until the English left. From October 1428 an English army, opened under the Earl of Salisbury, closed the city with forts. Dunois watched that ring from inside the walls and kept the garrison in the field of the defence. The relief column that included Joan of Arc came from Blois. On 8 May 1429 the English formed outside the fortifications, were not fought in the open, and abandoned the siege. Dunois’s life here is the captain whose city was still French when they departed.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Siege_of_Orléans_(1428–1429)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/siege-of-orleans/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const verneuil1424Place: EraLine = {
+  id: 'verneuil_1424_place',
+  name: 'Verneuil',
+  from: '1424-08-17',
+  to: '1424-08-17',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'England',
+  summary: 'On 17 August 1424 the Duke of Bedford’s English army defeated a Franco-Scottish army at Verneuil, and the earls of Douglas and Buchan were killed.',
+  waypoints: [
+    { name: 'Verneuil-sur-Avre', lat: 48.7373168, lng: 0.9434229 },
+  ],
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Verneuil',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-verneuil/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const verneuil1424PlaceLinks: EraLink[] = [
+  { lineId: 'verneuil_1424_place', eventId: 'verneuil_1424', at: 0 },
+];
+
+const jargeauBeaugencyPatay1429: EraLine = {
+  id: 'jargeau_beaugency_patay_1429',
+  name: 'French march from Jargeau to Patay',
+  from: '1429-06-12',
+  to: '1429-06-18',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'France',
+  summary: 'In June 1429 a French army took Jargeau, received the surrender of Beaugency, and on 18 June defeated the English near Patay.',
+  waypoints: [
+    { name: 'Jargeau', lat: 47.8649447, lng: 2.1242805 },
+    { name: 'Beaugency', lat: 47.7778775, lng: 1.6311944 },
+    { name: 'Patay', lat: 48.0485312, lng: 1.6938455 },
+  ],
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Patay',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-patay/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const jargeauBeaugencyPatay1429Links: EraLink[] = [
+  { lineId: 'jargeau_beaugency_patay_1429', eventId: 'patay_1429', at: 0 },
+  { lineId: 'jargeau_beaugency_patay_1429', eventId: 'patay_1429', at: 1 },
+  { lineId: 'jargeau_beaugency_patay_1429', eventId: 'patay_1429', at: 2 },
+];
+
+const bloisOrleans1429: EraLine = {
+  id: 'blois_orleans_1429',
+  name: 'French relief from Blois to Orléans',
+  from: '1429-04',
+  to: '1429-05-08',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'France',
+  summary: 'A French relief set out from Blois for Orléans, and on 8 May 1429 the English abandoned the siege of the city.',
+  waypoints: [
+    { name: 'Blois', lat: 47.5876861, lng: 1.3337639 },
+    { name: 'Orléans', lat: 47.9030936, lng: 1.9085115 },
+  ],
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Siege_of_Orléans_(1428–1429)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/siege-of-orleans/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const bloisOrleans1429Links: EraLink[] = [
+  { lineId: 'blois_orleans_1429', eventId: 'orleans_1429', at: 0 },
+  { lineId: 'blois_orleans_1429', eventId: 'orleans_1429', at: 1 },
+];
+
+export const LATE_MEDIEVAL_ROUND12_EVENTS: EraEvent[] = [
+  verneuil1424, orleans1429, patay1429,
+];
+
+export const LATE_MEDIEVAL_ROUND12_FIGURES: EraFigure[] = [
+  dukeOfBedford, archibaldEarlDouglas, laHire, johnFastolf, joanOfArc, dunois,
+];
+
+export const LATE_MEDIEVAL_ROUND12_LINES: EraLine[] = [
+  verneuil1424Place, jargeauBeaugencyPatay1429, bloisOrleans1429,
+];
+
+export const LATE_MEDIEVAL_ROUND12_LINKS: EraLink[] = [
+  ...verneuil1424PlaceLinks,
+  ...jargeauBeaugencyPatay1429Links,
+  ...bloisOrleans1429Links,
+];

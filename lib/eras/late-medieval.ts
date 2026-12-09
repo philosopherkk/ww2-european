@@ -55,6 +55,10 @@ import {
   LATE_MEDIEVAL_ROUND11_FIGURES,
   LATE_MEDIEVAL_ROUND11_LINES,
   LATE_MEDIEVAL_ROUND11_LINKS,
+  LATE_MEDIEVAL_ROUND12_EVENTS,
+  LATE_MEDIEVAL_ROUND12_FIGURES,
+  LATE_MEDIEVAL_ROUND12_LINES,
+  LATE_MEDIEVAL_ROUND12_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -407,6 +411,15 @@ export const LATE_MEDIEVAL = {
       lines: [kosovo1389Place, kumanovoPristina1389],
       figures: [],
       links: [...kosovo1389Links, ...kumanovoPristina1389Links],
+    },
+    {
+      id: 'verneuil-orleans-patay',
+      title: 'Verneuil, the siege of Orléans, and Patay',
+      monthLabel: 'August 1424 – June 1429',
+      events: LATE_MEDIEVAL_ROUND12_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND12_LINES,
+      figures: LATE_MEDIEVAL_ROUND12_FIGURES,
+      links: LATE_MEDIEVAL_ROUND12_LINKS,
     },
   ] as EraEpisode[],
 };
