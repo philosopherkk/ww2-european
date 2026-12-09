@@ -2648,6 +2648,109 @@ export const aleppo2016: EraEvent = {
   ],
 };
 
+
+export const cyprus1974: EraEvent = {
+  id: 'cyprus_1974',
+  date: '1974-07-20',
+  precision: 'day',
+  title: 'Turkey invades Cyprus',
+  kind: 'invasion',
+  fronts: ['mediterranean'],
+  countries: ['Turkey', 'Cyprus', 'Greece'],
+  figures: [],
+  note: 'Wikipedia dates a ceasefire to 22 July and says Turkish forces then held a narrow path between Kyrenia and Nicosia. The BBC page also dates a ceasefire to 22 July, and it says Nicosia saw most of the fighting on the day of the landing, including a battle for the airport. That airport fight and the path between the towns are not the same statement, so no march is drawn. Shares of the island taken in August are printed differently and are not used above. Nikos Sampson is the man the coup installed. He is not given a life, because he is not the commander of the defence that day. Archbishop Makarios is the president who was removed, not a commander of the landing.',
+  mapNote: 'Kyrenia, on the northern coast of Cyprus, where Turkish troops landed on 20 July 1974.',
+  levels: {
+    primary: {
+      cause: 'A coup backed by Greece had removed President Makarios in Cyprus, and Turkey treated that seizure as a danger to Turkish Cypriots.',
+      what: 'On 20 July 1974 Turkish troops landed at Kyrenia on the northern coast and opened the invasion of the island.',
+      consequence: 'The landing left Turkish forces in the north, and a ceasefire was declared within days of the first troops coming ashore.',
+    },
+    secondary: {
+      cause: 'Archbishop Makarios lost the presidency only days before the ships sailed. Officers who took his place had support from Greece, and the Turkish Cypriot community feared a drive towards union with the Greek state. That fear sent an army across the water to the northern shore. The quarrel was a fresh overthrow, not a routine scrap between patrols.',
+      what: 'Shortly before sunrise the invaders came onto the beach beside the northern port. Local soldiers were already defending that coastline and met the incoming parties with resistance. The morning was 20 July 1974, and the port was Kyrenia. A foreign army stood on Cypriot soil before the day was old.',
+      consequence: 'On 22 July a ceasefire halted the shooting, yet the soldiers who had arrived by sea were not removed from the island. Diplomats then tried to mend the political damage. The July operation left Turkey with a military foothold that the pause in fire did not cancel.',
+    },
+    university: {
+      cause: 'Strain between the two communities was already long-standing when the head of the republic was forced out. A seizure sponsored in Greece pushed Archbishop Makarios aside and put Nikos Sampson in the presidential office. Residents of the Turkish Cypriot community read the installation as a step to union with Greece and a slight to their own standing. Turkey described the dispatch of soldiers as protection for that community after the overthrow. The chain is the coup, the alarm, and then an armed reply five days after Makarios fell.',
+      what: 'The assault opened on a Saturday morning. Heavily armed parties came ashore at the northern harbour town before daylight and at once met Greek and Greek Cypriot resistance. A flotilla had carried the men and their vehicles to that coast. Kyrenia is the town where the beach landing is fixed, and 20 July 1974 is the date. The action was an invasion of the island, not a police measure inside a single neighbourhood.',
+      consequence: 'Fighting paused on 22 July, when a ceasefire was obtained, and the men who had landed still held ground in the north. Later conversations among the governments did not restore the position that existed before the flotilla sailed. The figure installed by the coup did not become a lasting settlement. What remained after the pause was a Turkish military presence on Cyprus, begun by the July landing.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus', publisher: 'Wikipedia' },
+    { url: 'https://news.bbc.co.uk/onthisday/hi/dates/stories/july/20/newsid_3866000/3866521.stm', publisher: 'BBC' },
+  ],
+};
+
+export const berlinAirlift1948: EraEvent = {
+  id: 'berlin_airlift_1948',
+  date: '1948-06-26',
+  precision: 'day',
+  title: 'Allies begin the Berlin Airlift',
+  kind: 'siege',
+  fronts: ['german_lands'],
+  countries: ['Soviet Union', 'United States', 'United Kingdom'],
+  figures: [],
+  note: 'The Office of the Historian dates Operation Vittles to 26 June 1948 and Britain’s Operation Plainfare to two days later, and it ends the blockade on 12 May 1949. Wikipedia dates the airlift from 26 June 1948 to 30 September 1949 and the blockade from 24 June 1948 to 12 May 1949. The September date is the end of the extra flights, so the card stops when the roads reopened. The currency is called the Deutschmark on one history and the Deutsche Mark on the other, so the card says only a new currency. Tonnage is not the same and is not used above. General Lucius D. Clay is named on both pages, once as the officer who reported that the western powers must stay, and once in a list of commanders. Those are not the same act, so no life is added. Tempelhof is an airfield inside Berlin, not a second town.',
+  mapNote: 'Berlin, where Allied aircraft supplied the western sectors after the Soviet Union closed the land routes in June 1948.',
+  levels: {
+    primary: {
+      cause: 'Western authorities introduced a new currency in their German zones, and the Soviet Union then closed the roads and railways into Berlin.',
+      what: 'On 26 June 1948 the United States began flying food and fuel into the western sectors, and Britain joined the supply flights.',
+      consequence: 'Those flights kept the western sectors supplied, and on 12 May 1949 the Soviet Union lifted the blockade of the land routes.',
+    },
+    secondary: {
+      cause: 'A new currency was put into circulation in the western occupation zones, including the western part of the old capital. The Soviet government treated that money as a challenge and shut the roads, the rail lines, and the water links that fed the city. The closure was meant to make the western presence impossible to maintain. The quarrel was over currency and control, not over a single checkpoint.',
+      what: 'American crews opened an air bridge on 26 June 1948 under the name Operation Vittles, carrying food and fuel to the cut-off districts. British crews followed within two days under their own operation. Aircraft, not lorries, became the means of supply. The cargo was everyday provision for the people inside the western sectors.',
+      consequence: 'Through the winter the planes continued, and the districts did not starve. On 12 May 1949 Soviet authorities reopened the land approaches and the blockade ended. The western presence in the city survived the attempt to squeeze it out. The air bridge had done what the closed roads could not.',
+    },
+    university: {
+      cause: 'Postwar Berlin sat deep inside the Soviet occupation zone, while three western powers held sectors of the city itself. In June 1948 those powers extended a new currency into their zones and into West Berlin without Soviet consent. The reply was a stop on rail, road, and canal traffic into the western sectors, begun on 24 June. Electricity and regular coal deliveries were also put at risk by that closure. The blockade was a test of whether the western sectors could be supplied at all once the surface routes were shut.',
+      what: 'Two days after the routes closed, the United States started flying provisions in. The first American flights, called Operation Vittles, left on 26 June 1948 with food and fuel. The United Kingdom began its own flights, Operation Plainfare, two days after that. Over the months that followed, the airlift grew into a continuous service to the isolated sectors. The method was aerial supply, organised to replace the trains and barges the blockade had stopped.',
+      consequence: 'The aerial service lasted through the cold months and kept the western sectors stocked. Soviet forces ended the land blockade on 12 May 1949 and surface traffic could move again. The flights themselves went on after that date in order to build a reserve, but the crisis of the closed city ended when the roads reopened. Western administration of its sectors had not been abandoned.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Berlin_Blockade', publisher: 'Wikipedia' },
+    { url: 'https://history.state.gov/milestones/1945-1952/berlin-airlift', publisher: 'Office of the Historian' },
+  ],
+};
+
+export const mogadishu1993: EraEvent = {
+  id: 'mogadishu_1993',
+  date: '1993-10-03',
+  precision: 'day',
+  title: 'American raid in Mogadishu',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['United States', 'Somalia'],
+  figures: [],
+  note: 'Wikipedia dates the battle 3 to 4 October 1993 and spells the Somali leader Mohamed Farrah Aidid. The BBC spells him Mohamed Farah Aideed, dates the fighting from 3 October 1993, and says the operation ran for 17 hours, with the helicopters down at 16:20 and 16:40. The second calendar day, the clock times, and the two spellings are not used above. Eighteen American dead appear in both histories and are stated above. William F. Garrison is in the Wikipedia list of commanders and not in the BBC narrative, so no life is added. Michael Durant is named as a pilot on one page and as a captive on the other, which is not the same command.',
+  mapNote: 'Mogadishu, where a United States raid on 3 October 1993 ended with two helicopters shot down and eighteen Americans killed.',
+  levels: {
+    primary: {
+      cause: 'United States troops in Somalia set out to seize associates of a Mogadishu faction leader after United Nations peacekeepers had been killed.',
+      what: 'On 3 October 1993 the raid in Mogadishu went wrong, Somali fighters shot down two helicopters, and eighteen American soldiers were killed.',
+      consequence: 'The fighting lasted far longer than a quick arrest, and those American deaths became the cost of the battle.',
+    },
+    secondary: {
+      cause: 'A Somali faction in the capital had been blamed for the deaths of peacekeepers earlier that summer, and American special units were sent to catch men close to its leader. The target of the October raid was that circle, inside a hostile quarter of the city. The mission sat inside a wider United Nations effort that had already turned from famine relief towards armed pursuit.',
+      what: 'The airborne strike opened on 3 October 1993 and was expected to finish in about an hour and a half. It ran on for many hours instead. Fighters on the ground brought down two Black Hawk helicopters, and the soldiers around the wrecks were pinned in the streets. Eighteen Americans died in the fighting before a relief column reached the survivors.',
+      consequence: 'What had been planned as a short grab became an urban battle watched around the world. The losses in the capital damaged support for keeping American forces in Somalia. In the months that followed, those forces were withdrawn. The October raid is the event that broke the mission.',
+    },
+    university: {
+      cause: 'The Somali capital was already a battlefield of clan militias when foreign troops shifted from feeding the hungry to hunting a faction chief. After Pakistani soldiers were killed at a weapons site in June, the United Nations blamed the Somali National Alliance and its leader. American rangers were then committed to seize people around that leader. The October plan grew from that hunt, and from a belief that a small daylight raid could lift the wanted men out of a crowded neighbourhood.',
+      what: 'On 3 October 1993 helicopters put the assault teams onto their targets in Mogadishu. The arrest itself was not the whole story. Ground fire knocked down two of the Black Hawks, one after the other, and the crash sites became the fight. A rescue force had to fight through the city into the next morning. Eighteen American soldiers were dead by the time the survivors were taken out of the streets.',
+      consequence: 'The episode ended the confidence that elite units could police Mogadishu at small cost. Political support in Washington for staying in Somalia weakened once the dead were known. American forces left the country in the months after the raid, and the United Nations mission they had backed also drew down. The battle of 3 October 1993 is remembered for the helicopters lost over the city and for that departure.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mogadishu_(1993)', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/articles/c4gx0jw5v1lo', publisher: 'BBC' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -3352,6 +3455,58 @@ const aleppo2016PlaceLinks: EraLink[] = [
   { lineId: 'aleppo_2016_place', eventId: 'aleppo_2016', at: 0 },
 ];
 
+
+const kyrenia1974Place: EraLine = {
+  id: 'kyrenia_1974_place',
+  name: 'Kyrenia',
+  from: '1974-07-20',
+  to: '1974-07-20',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Turkey',
+  summary: 'On 20 July 1974 Turkish troops landed at Kyrenia and opened the invasion of Cyprus.',
+  waypoints: [{ name: 'Kyrenia', lat: 35.3396291, lng: 33.3205287 }],
+  sources: cyprus1974.sources,
+};
+
+const kyrenia1974PlaceLinks: EraLink[] = [
+  { lineId: 'kyrenia_1974_place', eventId: 'cyprus_1974', at: 0 },
+];
+
+const berlinAirlift1948Place: EraLine = {
+  id: 'berlin_airlift_1948_place',
+  name: 'Berlin',
+  from: '1948-06-26',
+  to: '1949-05-12',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'On 26 June 1948 the United States began an airlift of food and fuel into Berlin, and the Soviet blockade ended on 12 May 1949.',
+  waypoints: [{ name: 'Berlin', lat: 52.5173885, lng: 13.3951309 }],
+  sources: berlinAirlift1948.sources,
+};
+
+const berlinAirlift1948PlaceLinks: EraLink[] = [
+  { lineId: 'berlin_airlift_1948_place', eventId: 'berlin_airlift_1948', at: 0 },
+];
+
+const mogadishu1993Place: EraLine = {
+  id: 'mogadishu_1993_place',
+  name: 'Mogadishu',
+  from: '1993-10-03',
+  to: '1993-10-03',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'On 3 October 1993 American troops raided Mogadishu, two helicopters were shot down, and eighteen American soldiers were killed.',
+  waypoints: [{ name: 'Mogadishu', lat: 2.0349312, lng: 45.3419183 }],
+  sources: mogadishu1993.sources,
+};
+
+const mogadishu1993PlaceLinks: EraLink[] = [
+  { lineId: 'mogadishu_1993_place', eventId: 'mogadishu_1993', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -3368,6 +3523,9 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   beirut2006Place,
   grozny1995Place,
   aleppo2016Place,
+  kyrenia1974Place,
+  berlinAirlift1948Place,
+  mogadishu1993Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -3385,6 +3543,9 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...beirut2006PlaceLinks,
   ...grozny1995PlaceLinks,
   ...aleppo2016PlaceLinks,
+  ...kyrenia1974PlaceLinks,
+  ...berlinAirlift1948PlaceLinks,
+  ...mogadishu1993PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
