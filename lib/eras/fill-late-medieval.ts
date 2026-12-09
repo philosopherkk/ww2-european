@@ -2315,14 +2315,16 @@ const johnStewartBuchan: EraFigure = {
 
 const sluys1340Place: EraLine = {
   id: 'sluys_1340_place',
-  name: 'Sluys',
+  name: 'English approach from Blankenberge to Sluys',
   from: '1340-06-24',
   to: '1340-06-24',
   domain: 'sea',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'England',
-  summary: 'On 24 June 1340 Edward III’s English fleet defeated the French fleet in the harbour of Sluys, later called Sluis.',
+  summary:
+    'Edward III’s fleet came off Blankenberge and on 24 June 1340 defeated the French fleet in the harbour of Sluys.',
   waypoints: [
+    { name: 'Blankenberge', lat: 51.3112589, lng: 3.1323429 },
     { name: 'Sluis', lat: 51.3083996, lng: 3.3874159 },
   ],
   sources: sluys1340.sources,
@@ -2330,6 +2332,7 @@ const sluys1340Place: EraLine = {
 
 const sluys1340Links: EraLink[] = [
   { lineId: 'sluys_1340_place', eventId: 'sluys_1340', at: 0 },
+  { lineId: 'sluys_1340_place', eventId: 'sluys_1340', at: 1 },
 ];
 
 const shrewsbury1403Place: EraLine = {
@@ -2370,6 +2373,67 @@ const bauge1421Links: EraLink[] = [
   { lineId: 'bauge_1421_place', eventId: 'bauge_1421', at: 0 },
 ];
 
+const chesterBerwick1403: EraLine = {
+  id: 'chester_berwick_1403',
+  name: 'Hotspur’s march from Chester to Berwick',
+  from: '1403-07-21',
+  to: '1403-07-21',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'England',
+  summary:
+    'In July 1403 Hotspur marched south from Chester, found Shrewsbury held against him, and fought near the village of Berwick.',
+  waypoints: [
+    { name: 'Chester', lat: 53.1908873, lng: -2.8908955 },
+    { name: 'Shrewsbury', lat: 52.707755, lng: -2.7540658 },
+    { name: 'Berwick', lat: 52.7281619, lng: -2.7808323 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Shrewsbury', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/shrewsbury-battle',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+const chesterBerwick1403Links: EraLink[] = [
+  { lineId: 'chester_berwick_1403', eventId: 'shrewsbury_1403', at: 0 },
+  { lineId: 'chester_berwick_1403', eventId: 'shrewsbury_1403', at: 1 },
+  { lineId: 'chester_berwick_1403', eventId: 'shrewsbury_1403', at: 2 },
+];
+
+const lemansVieilBauge1421: EraLine = {
+  id: 'lemans_vieil_bauge_1421',
+  name: 'Clarence’s march from Le Mans to Vieil-Baugé',
+  from: '1421-03-22',
+  to: '1421-03-22',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'England',
+  summary:
+    'In March 1421 the Duke of Clarence marched past Le Mans to Angers, turned to Beaufort-en-Vallée, and rode on through Baugé to Vieil-Baugé, where he was killed.',
+  waypoints: [
+    { name: 'Le Mans', lat: 48.0073849, lng: 0.1967849 },
+    { name: 'Angers', lat: 47.4739884, lng: -0.5515588 },
+    { name: 'Beaufort-en-Vallée', lat: 47.4399966, lng: -0.216218 },
+    { name: 'Baugé', lat: 47.5422732, lng: -0.1040831 },
+    { name: 'Vieil-Baugé', lat: 47.5315105, lng: -0.1199307 },
+  ],
+  sources: [
+    { url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-bauge/', publisher: 'British Battles' },
+    { url: 'https://www.historyofwar.org/articles/battles_bauge.html', publisher: 'History of War' },
+  ],
+};
+
+const lemansVieilBauge1421Links: EraLink[] = [
+  { lineId: 'lemans_vieil_bauge_1421', eventId: 'bauge_1421', at: 0 },
+  { lineId: 'lemans_vieil_bauge_1421', eventId: 'bauge_1421', at: 1 },
+  { lineId: 'lemans_vieil_bauge_1421', eventId: 'bauge_1421', at: 2 },
+  { lineId: 'lemans_vieil_bauge_1421', eventId: 'bauge_1421', at: 3 },
+  { lineId: 'lemans_vieil_bauge_1421', eventId: 'bauge_1421', at: 4 },
+];
+
 export const LATE_MEDIEVAL_ROUND11_EVENTS: EraEvent[] = [
   sluys1340, shrewsbury1403, bauge1421,
 ];
@@ -2379,9 +2443,9 @@ export const LATE_MEDIEVAL_ROUND11_FIGURES: EraFigure[] = [
 ];
 
 export const LATE_MEDIEVAL_ROUND11_LINES: EraLine[] = [
-  sluys1340Place, shrewsbury1403Place, bauge1421Place,
+  sluys1340Place, shrewsbury1403Place, chesterBerwick1403, bauge1421Place, lemansVieilBauge1421,
 ];
 
 export const LATE_MEDIEVAL_ROUND11_LINKS: EraLink[] = [
-  ...sluys1340Links, ...shrewsbury1403Links, ...bauge1421Links,
+  ...sluys1340Links, ...shrewsbury1403Links, ...chesterBerwick1403Links, ...bauge1421Links, ...lemansVieilBauge1421Links,
 ];
