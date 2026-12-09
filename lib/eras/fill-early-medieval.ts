@@ -2880,3 +2880,143 @@ export const ravenna751: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
 };
+
+export const conquestOfMecca630: EraEvent = {
+  id: 'conquest_of_mecca_630',
+  date: '0630',
+  precision: 'year',
+  title: 'Muhammad takes Mecca',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Mecca', 'Medina'],
+  figures: ['muhammad'],
+  note: 'A survey of the expansion of Islam dates the march to early 630 and says Mecca surrendered without a fight, then that idols around the Kaaba were smashed. The campaign page allows December 629 or January 630 for the advance, and it names the Quraysh. The bloodless surrender, the idols, and the December alternative stay out of the year.',
+  mapNote: 'Mecca, the city Muhammad marched on at the opening of 630, which then passed into his hands.',
+  levels: {
+    primary: {
+      cause: 'Muhammad led the Muslim force against Mecca at the opening of 630, marching on the city himself.',
+      what: 'The city fell. Mecca passed to Muhammad in 630, and the march ended in his possession of it.',
+      consequence: 'Holding Mecca ended the conflict over that city. Muhammad kept the place his march had been sent to gain.',
+    },
+    secondary: {
+      cause: 'A long quarrel had stood between Muhammad and Mecca when he chose, at the opening of 630, to settle it by going there in person. The Muslim host went with its leader. This was not a message sent ahead, nor a raid that turned aside. The object of the movement was the city itself, and the season of the movement is the start of that year. Everything later hangs on that choice to march.',
+      what: 'Possession changed inside the same year. Muhammad’s host arrived, and Mecca became his. The capture is the whole of the action: a city taken by the man who had led the march, in 630. No further town is needed to name the result, because the result is the city. What the year records is that transfer of Mecca into his hands.',
+      consequence: 'The quarrel that had kept Muhammad outside Mecca did not survive the capture. He held the city the march had aimed at, and the conflict over it was finished. The political gain of 630 is that possession, not a later war in some other country. Mecca, once his, closed the struggle that the march had been raised to end.',
+    },
+    university: {
+      cause: 'The campaign belongs to the opening of 630 and to a decision taken by Muhammad himself. Mecca was the city at issue. Rather than leave the quarrel to proxies, he put himself at the head of the Muslim host and made the city the destination. A march with that destination is the cause. The year is early 630, when the movement is placed, and the leader is the same man the host followed. Nothing in the cause depends on a battle fought somewhere else, or on a deputy sent in his place.',
+      what: 'Arrival and possession are the same report. The host reached Mecca, the city passed to Muhammad, and the advance stopped there. 630 is the year of that passage. The action reads as a taking of the city by the leader who had brought the force, not as a passing blow that left the place in other hands. Mecca is both the scene and the prize. The military fact is the transfer of the city during that year.',
+      consequence: 'With the city in his hands, the conflict that had defined his relations with Mecca was over. The consequence is local and final at once: the place he had marched against was his, and the quarrel attached to it did not continue. 630 is remembered for that change of possession. Wider campaigns after the capture belong to later seasons. The result that stands on its own is Muhammad holding Mecca, and the end of the struggle over the city.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Conquest_of_Mecca', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const saintClair911: EraEvent = {
+  id: 'saint_clair_911',
+  date: '0911',
+  precision: 'year',
+  title: 'Rollo and Charles make terms at Saint-Clair-sur-Epte',
+  kind: 'treaty',
+  fronts: ['france_and_low_countries'],
+  countries: ['Franks', 'Vikings'],
+  figures: ['rollo', 'charles_the_simple'],
+  note: 'The treaty page calls him Charles III, king of West Francia, and the first duke of Normandy, and it dates a Viking settlement at Rouen to 900, before the grant. A narrative of the raids calls him Charles the Simple, has the two men meet and sign at Saint-Clair-sur-Epte, and has Rollo marry the king’s daughter. A chronology writes Charles III (the Simple), the Duchy of the Northmen, baptism as Robert, and the vassal bond, and it does not name the meeting-town. The ducal title, the marriage, and the year 900 stay out of the retelling. Baptism as Robert is kept because the treaty page and the chronology both give it.',
+  mapNote: 'Saint-Clair-sur-Epte, where Rollo and Charles the Simple made their treaty in 911.',
+  levels: {
+    primary: {
+      cause: 'In 911 King Charles III, called the Simple, met the Viking leader Rollo to settle the raids by a grant of land.',
+      what: 'At Saint-Clair-sur-Epte they made a treaty. Rollo received land that became Normandy and gave Charles his loyalty.',
+      consequence: 'Rollo’s new land was Normandy, and he accepted Christianity. The Viking leader was now the king’s man.',
+    },
+    secondary: {
+      cause: 'Raids from the north had worn at the West Frankish coast when Charles III, called the Simple, chose talk instead of another campaign. In 911 he dealt with Rollo, a Viking leader who already held ground by the Seine. The king’s aim was a bargain: land, in return for an end to attacks and for service. Saint-Clair-sur-Epte is where that bargain was made. The cause is the decision to buy peace by a grant.',
+      what: 'The two men met and signed. The treaty of Saint-Clair-sur-Epte, in 911, gave Rollo territory that came to be called Normandy, a duchy of the Northmen. In return he pledged allegiance to Charles and agreed to keep the peace. He also accepted Christianity, and in baptism took the name Robert. The act is a grant and an oath, not a field fought over for a day.',
+      consequence: 'Normandy, as a duchy under Rollo, is what the grant left behind. Charles had a vassal where he had faced raiders, and Rollo had a recognised land and a Christian name. The settlement of 911 did not invent a kingdom over all of Gaul. It fixed one Viking leader, at Saint-Clair-sur-Epte, as the king’s man on the lower Seine.',
+    },
+    university: {
+      cause: 'By 911 the West Frankish answer to northern raiding had worn thin, and Charles III, called the Simple, tried a different instrument. He treated with Rollo, the Viking leader whose men sat on the Seine, and he offered land rather than another season of pursuit. The meeting that sealed the offer is the treaty named for Saint-Clair-sur-Epte. The cause is therefore political: a king buying quiet on a coast he could not clear, from a leader strong enough to be worth the price. The year is 911, and the place of the bargain is that town.',
+      what: 'What was signed was a grant with conditions. Rollo received territory that the age came to call Normandy, the duchy of the Northmen, and he gave Charles allegiance, with a promise to keep other raiders off the river. Baptism belonged to the same settlement. He accepted Christianity and took the baptismal name Robert. Saint-Clair-sur-Epte is the town of the signing. The content is land, loyalty, and a change of religion, recorded as one accord in 911.',
+      consequence: 'The coast that had been a raiding ground became a duchy with Rollo at its head and Charles as his lord. Normandy is the name that stuck to the land. The Viking leader who had been an enemy left the treaty as a vassal and a Christian, baptised Robert. Nothing in the accord handed Charles the whole of the north. It did hand him a sworn holder of the lower Seine, and it handed Rollo a country. That double result is the meaning of 911 at Saint-Clair-sur-Epte.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Treaty_of_Saint-Clair-sur-Epte', publisher: 'Wikipedia' },
+    { url: 'https://www.thecollector.com/viking-raids-northern-france-duchy-normandy/', publisher: 'TheCollector' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const rollo: EraFigure = {
+  id: 'rollo',
+  name: 'Rollo',
+  role: 'ruler',
+  country: 'Normandy',
+  allegiance: 'Franks',
+  note: 'The treaty page gives a baptismal name Robert, after Robert, count of Paris, and calls Rollo the first duke. The raid narrative says he was born in Denmark or Norway, married Charles’s daughter, and fortified Rouen. The chronology gives the baptismal name Robert and the vassal bond, and it spells the king Charles III (the Simple). Birthplace, the marriage, and the ducal title stay out of the life. The baptismal name is kept.',
+  bio: {
+    primary: 'Rollo was a Viking leader. In 911, at Saint-Clair-sur-Epte, he took land from King Charles III, called the Simple, land that became Normandy. He gave the king his loyalty and accepted Christianity.',
+    secondary: 'Rollo is the Viking leader who, in 911, treated with Charles III, called the Simple, at Saint-Clair-sur-Epte. The king ceded him territory that came to be known as Normandy, the duchy of the Northmen. Rollo pledged allegiance, promised peace, and accepted Christianity, taking at baptism the name Robert. The life they share is that bargain: a raider become the king’s vassal, holding Normandy from 911.',
+    university: 'Rollo stands here as the Viking leader of the 911 settlement, not as a duke invented by a later title and not as a man with a settled birthplace. At Saint-Clair-sur-Epte he dealt with Charles III, called the Simple, and received the land that became Normandy. Allegiance to the king, and baptism into Christianity under the name Robert, belong to the same accord. What the life keeps is the leader who stopped being only a raider on the Seine and became Charles’s sworn holder of that duchy in 911.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Treaty_of_Saint-Clair-sur-Epte', publisher: 'Wikipedia' },
+    { url: 'https://www.thecollector.com/viking-raids-northern-france-duchy-normandy/', publisher: 'TheCollector' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const hughCapet987: EraEvent = {
+  id: 'hugh_capet_987',
+  date: '0987',
+  precision: 'year',
+  title: 'Hugh Capet becomes king of the Franks',
+  kind: 'succession',
+  fronts: ['france_and_low_countries'],
+  countries: ['France'],
+  figures: ['hugh_capet'],
+  note: 'The royal life dates a crowning on 1 June 987 at Noyon and another on 3 July 987 at Paris, and it says he was elected successor of Louis V. The chronology gives the year 987, the death of Louis V, the last Carolingian king of the West Franks, and Hugh Capet as the first Capetian king of France, without a town or a day. The days, the election, and the two towns stay out of the year.',
+  mapNote: 'Hugh Capet succeeded Louis V as king of the Franks in 987.',
+  levels: {
+    primary: {
+      cause: 'In 987 Louis V, the last Carolingian king of the West Franks, died, and the crown passed on.',
+      what: 'Hugh Capet succeeded him. He became king of the Franks in 987, the first king of the Capetian line.',
+      consequence: 'Carolingian kingship in the west ended with Louis V. Hugh Capet’s accession in 987 opened the Capetian line.',
+    },
+    secondary: {
+      cause: 'The West Frankish crown was still Carolingian when 987 opened, and it was worn by Louis V. His death in that year left the kingship empty. Hugh Capet was the man who followed. The cause of the change is that death, not a battle fought to seize a town. A dynasty that had held the Franks reached its last king, and the year of the vacancy is 987.',
+      what: 'Hugh Capet became king of the Franks in 987, following Louis V. The death and the accession belong to the same year. He is the first of the Capetian kings, founder of that royal house. The act is a succession: one king died, and Hugh wore the crown. Who followed whom is the whole of the event.',
+      consequence: 'The Carolingian line of West Frankish kings stopped at Louis V. From 987 the king was Hugh Capet, and the house that took the crown was the Capetian house. The political result is a new dynasty on the same throne, not a conquest of a fresh country. France had a different royal family because Louis had died and Hugh had succeeded.',
+    },
+    university: {
+      cause: 'West Frankish kingship in 987 was still a Carolingian inheritance, and Louis V was the last man to hold it in that line. His death is what opened the throne. Hugh Capet did not have to conquer a foreign realm to become king. He followed a king who had died. The cause is therefore a vacancy at the top of the Frankish kingdom, dated to 987, and a successor ready to fill it. Dynastic exhaustion, not a siege, is the setting.',
+      what: 'The accession itself is plain. Hugh Capet succeeded Louis V and became king of the Franks in 987. He counts as the first Capetian king, the founder of the third royal house of the Franks. The act is a succession in that year: Louis dead, Hugh king, and a new line begun under Hugh’s name. The content is that name on the throne after the last Carolingian.',
+      consequence: 'Carolingian rule over the West Franks ended when Louis V died and Hugh Capet took the crown. The Capetian house, which he founded, is the dynasty that follows. The consequence for the kingdom is a change of family on the throne in 987, with Hugh as its first king. Later Capetian reigns are a sequel. The result that belongs to this year is the ending of the old line and the start of the new one under Hugh.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hugh_Capet', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const hughCapet: EraFigure = {
+  id: 'hugh_capet',
+  name: 'Hugh Capet',
+  role: 'ruler',
+  country: 'France',
+  allegiance: 'France',
+  note: 'The royal life adds a birth about 941, a death on 24 October 996, a father Hugh the Great, and crownings at Noyon and Paris. The chronology has the death of Louis V and the succession in 987, and calls Hugh the first Capetian king of France. The birth, the death-day, the father, and the churches stay out of the life.',
+  bio: {
+    primary: 'Hugh Capet became king of the Franks in 987, when Louis V, the last Carolingian king of the West Franks, died. Hugh was the first king of the Capetian line.',
+    secondary: 'Hugh Capet is the man who followed Louis V in 987. Louis was the last Carolingian king of the West Franks, and his death left the crown to Hugh. Hugh became king of the Franks and the first of the Capetian kings, founder of that royal house. The life they share is the accession of 987, not a birth year or a later reign.',
+    university: 'The Frankish throne changed hands in 987. Louis V’s death ended the older dynasty’s hold on the West Frankish kingdom, and Hugh Capet was the successor who took it. His reign opens the Capetian dynasty, so the king of that year is also the start of a new royal family. Kinship before the crown, and the churches of any rite, are not this life. It is the successor who received the kingdom when the Carolingian holder died.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hugh_Capet', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};

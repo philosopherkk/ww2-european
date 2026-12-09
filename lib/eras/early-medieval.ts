@@ -99,6 +99,11 @@ import {
   strasbourgOaths842,
   barcelona801,
   ravenna751,
+  conquestOfMecca630,
+  saintClair911,
+  rollo,
+  hughCapet987,
+  hughCapet,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -1295,6 +1300,62 @@ const roundFortyOne: EraEpisode = {
   links: [{ lineId: 'ravenna_751_place', eventId: 'ravenna_751', at: 0 }],
 };
 
+const mecca630Place: EraLine = {
+  id: 'mecca_630_place',
+  name: 'Mecca',
+  from: '0630',
+  to: '0630',
+  domain: 'land',
+  mover: 'Muslims',
+  routeKind: 'site',
+  summary: 'In 630 Muhammad marched on Mecca, and the city passed into his hands.',
+  waypoints: [{ name: 'Mecca', lat: 21.4208470, lng: 39.8268690 }],
+  sources: conquestOfMecca630.sources,
+};
+
+const roundFortyTwo: EraEpisode = {
+  id: 'mecca-630',
+  title: 'Muhammad Takes Mecca',
+  monthLabel: 'Year 630',
+  events: [conquestOfMecca630],
+  lines: [mecca630Place],
+  figures: [muhammad],
+  links: [{ lineId: 'mecca_630_place', eventId: 'conquest_of_mecca_630', at: 0 }],
+};
+
+const saintClair911Place: EraLine = {
+  id: 'saint_clair_911_place',
+  name: 'Saint-Clair-sur-Epte',
+  from: '0911',
+  to: '0911',
+  domain: 'land',
+  mover: 'Vikings',
+  routeKind: 'site',
+  summary: 'In 911 Rollo and Charles the Simple made their treaty at Saint-Clair-sur-Epte.',
+  waypoints: [{ name: 'Saint-Clair-sur-Epte', lat: 49.2063895, lng: 1.6789660 }],
+  sources: saintClair911.sources,
+};
+
+const roundFortyThree: EraEpisode = {
+  id: 'saint-clair-911',
+  title: 'The Treaty of Saint-Clair-sur-Epte',
+  monthLabel: 'Year 911',
+  events: [saintClair911],
+  lines: [saintClair911Place],
+  figures: [rollo, charlesTheSimple],
+  links: [{ lineId: 'saint_clair_911_place', eventId: 'saint_clair_911', at: 0 }],
+};
+
+const roundFortyFour: EraEpisode = {
+  id: 'hugh-capet-987',
+  title: 'Hugh Capet Becomes King',
+  monthLabel: 'Year 987',
+  events: [hughCapet987],
+  lines: [],
+  figures: [hughCapet],
+  links: [],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour] as EraEpisode[],
 };
