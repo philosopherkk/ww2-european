@@ -489,6 +489,162 @@ const actium31Place: EraLine = {
   sources: actium31.sources,
 };
 
+export const mylae260: EraEvent = {
+  id: 'mylae_260',
+  date: '-260',
+  precision: 'year',
+  title: 'Battle of Mylae',
+  kind: 'battle',
+  fronts: ['mediterranean'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: ['gaius_duilius'],
+  note: 'Livius writes C. Duillius and says he wins the naval battle of Mylae in the consulship of 260 BCE, after Scipio was captured at the Aeolian Islands. The battle page writes Gaius Duilius, places the fight offshore at Mylae, present-day Milazzo, in northern Sicily, and names Hannibal Gisco and the corvus. Those modern and personal details are not in the Livius chronology. The only place returned for Mylae was a parking amenity in Milazzo, not a town, so no point was taken.',
+  mapNote: 'Mylae is the place in Sicily where Duilius won a naval battle against Carthage in 260 BCE.',
+  levels: {
+    primary: {
+      cause: 'In 260 BCE Rome and Carthage were at war, and Rome had built a fleet to fight for Sicily.',
+      what: 'The consul Duilius won the naval battle of Mylae against the Carthaginian fleet.',
+      consequence: 'Carthage lost that fight at sea, and Rome held the victory at Mylae.',
+    },
+    secondary: {
+      cause: 'Rome and Carthage were locked in the First Punic War, with Sicily the ground of their quarrel. The Romans had chosen to construct a fleet before they fought at sea. In 260 BCE the consuls were Cornelius Scipio Asina and Duilius. Scipio was captured during that consulship. Duilius is the consul who won at Mylae.',
+      what: 'Mylae was a battle of ships. Duilius beat Carthage there in 260 BCE. The enemy was the Carthaginian fleet, and the Roman side prevailed. The result recorded for the day is a Roman success on the water at Mylae, won by the consul Duilius.',
+      consequence: 'A Punic fleet had been beaten by a Roman consul in Sicilian waters. The wider war did not stop on that day. Rome nonetheless possessed a sea victory, won by Duilius at Mylae, to carry forward against Carthage. Sicily was still the island in dispute.',
+    },
+    university: {
+      cause: 'The First Punic War set the Roman Republic against Carthage, and Sicily was the island over which their forces contended. Rome’s answer to Carthaginian strength at sea was to construct a fleet of its own. In 260 BCE the consulship was shared by Cornelius Scipio Asina and Duilius. Scipio was captured in the course of that year. Duilius is the colleague who won the naval battle of Mylae. A newly built fleet, a consul lost to the enemy, and another consul still able to fight at sea are what brought Rome to that battle.',
+      what: 'The engagement at Mylae was a naval battle fought in 260 BCE. Duilius commanded on the Roman side and defeated the Carthaginian fleet. Carthage was the enemy power, and Mylae, in the Sicilian war, was the place. Scipio’s capture belonged to the same consulship, while the victory itself belonged to Duilius. The action to keep is that defeat of a Carthaginian fleet by the Roman consul at Mylae.',
+      consequence: 'Victory at Mylae gave Rome a proven success against a Carthaginian fleet, under a consul of 260 BCE, in the war fought for Sicily. It did not close the wider conflict with Carthage. What the year left on record was a sea fight won by Duilius after Scipio had been captured, and a Roman fleet that had beaten Carthage at Mylae. Sicily remained the island those two powers were fighting over.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mylae', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius' },
+  ],
+};
+
+export const panormus250: EraEvent = {
+  id: 'panormus_250',
+  date: '-250',
+  precision: 'year',
+  title: 'Battle of Panormus',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: ['lucius_caecilius_metellus'],
+  note: 'Wikipedia dates the battle to late summer 250 BC, calls Hasdrubal the son of Hanno, equates Panormus with modern Palermo, and prints legion and elephant figures. Livius places the defeat under the year 250, names Metellus and Hasdrubal at Panormus, and lists L. Caecilius L.f. Metellus as a consul of 251. Livius does not print Palermo. A city row for Palermo was not used, because that modern name is not in both accounts.',
+  mapNote: 'Panormus is the city in Sicily where Metellus defeated Hasdrubal in 250 BCE, during the First Punic War.',
+  levels: {
+    primary: {
+      cause: 'In 250 BCE the First Punic War was still being fought in Sicily, and Rome and Carthage met at Panormus.',
+      what: 'Lucius Caecilius Metellus defeated Hasdrubal at Panormus, and the Roman side won there.',
+      consequence: 'Hasdrubal was beaten at Panormus, and Rome held the victory in Sicily in 250 BCE.',
+    },
+    secondary: {
+      cause: 'The First Punic War had commenced in 264 BCE, and in 250 BCE Rome and Carthage were still opposed in Sicily. Panormus was a city of that island. Hasdrubal led the Carthaginian force that came against it. Lucius Caecilius Metellus was the Roman commander who faced him at the city.',
+      what: 'Metellus defeated Hasdrubal at Panormus in 250 BCE. The fight belongs to the First Punic War, and it was fought in Sicily. Rome{AP}s commander carried the day at the city. The result is a Roman victory over Hasdrubal at Panormus, with Metellus in command.',
+      consequence: 'The Carthaginian leader did not win at Panormus. Metellus had defeated him, and Rome could count a victory in Sicily in 250 BCE. The war that began in 264 BCE continued after this defeat. The city itself had seen the Roman side prevail.',
+    },
+    university: {
+      cause: 'By 250 BCE the First Punic War, which had commenced in 264 BCE, had already kept Rome and Carthage in arms on and around Sicily for more than a decade. Panormus was one of the cities of that island. Hasdrubal brought a Carthaginian force against it. Lucius Caecilius Metellus stood for Rome at the same place. The meeting was not a new war. It was another season of the struggle that had opened in 264 BCE, concentrated now on one Sicilian city and on the two commanders who fought there.',
+      what: 'The battle at Panormus was the defeat of Hasdrubal by Lucius Caecilius Metellus. It fell in 250 BCE, in Sicily, in the First Punic War. Rome’s commander won, and the Carthaginian leader lost. No common figure for the size of either force is set down here. What the two accounts give together is the place, the year, the war, and the names of the winner and the loser: Metellus, Hasdrubal, Panormus, 250 BCE.',
+      consequence: 'Panormus stayed a Roman success in the middle of a war that had begun in 264 BCE and had not yet ended. Hasdrubal’s defeat did not finish Carthage, and it did not finish the fighting in Sicily. It did fix the result at that city in 250 BCE: Metellus had beaten the Carthaginian commander, and the victory of the day belonged to Rome. Later seasons of the same war would have to be told on their own ground.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Panormus', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius' },
+  ],
+};
+
+export const aegates241: EraEvent = {
+  id: 'aegates_241',
+  date: '-241-03-10',
+  precision: 'day',
+  title: 'Battle of the Aegates',
+  kind: 'battle',
+  fronts: ['mediterranean'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: ['gaius_lutatius_catulus'],
+  note: 'Wikipedia says Quintus Valerius Falto commanded during the battle, while Gaius Lutatius Catulus held overall authority, and it places the fighting off Aegusa, modern Favignana, and west of Phorbantia, modern Levanzo. Livius writes that Lutatius Catulus defeats Hanno at the Aegates Islands on 10 March, then negotiates peace with Gesco, and calls Sicily the first Roman province. Those modern island names and Falto’s role on the day are not in the Livius chronology. The archipelago centre was not used as a town.',
+  mapNote: 'The Aegates Islands are where Lutatius Catulus’s fleet defeated Hanno on 10 March 241 BCE, after which Sicily passed to Rome.',
+  levels: {
+    primary: {
+      cause: 'On 10 March 241 BCE the fleets of Rome and Carthage met at the Aegates Islands, in the last year of the First Punic War.',
+      what: 'Lutatius Catulus and the Roman fleet defeated Hanno and the Carthaginian fleet at those islands.',
+      consequence: 'After the defeat Carthage made peace, and Sicily passed from Carthage to Rome.',
+    },
+    secondary: {
+      cause: 'The First Punic War had run from 264 BCE towards its close. In 242 BCE Lutatius Catulus was sent to Sicily in command of a new Roman fleet. On 10 March 241 BCE that struggle reached the Aegates Islands, where the fleets of Rome and Carthage fought. Hanno commanded the Carthaginian side.',
+      what: 'The battle at the Aegates Islands was fought by fleets. Lutatius Catulus is the Roman named for the victory, and Hanno is the Carthaginian he defeated. The day was 10 March 241 BCE. Rome’s ships won, and Carthage lost the fight among the islands. The action is that naval decision in the war’s last year.',
+      consequence: 'Defeat at the islands was followed by peace. Carthage surrendered Sicily to Rome. The war that had begun in 264 BCE ended with the island in Roman hands. The victory of Lutatius Catulus over Hanno on 10 March 241 BCE is the battle attached to that close.',
+    },
+    university: {
+      cause: 'The First Punic War between Rome and Carthage ran from 264 BCE to 241 BCE, and Sicily was the great prize of those years. Late in the war Lutatius Catulus was sent to Sicily in command of a new fleet. On 10 March 241 BCE the Roman and Carthaginian fleets met at the Aegates Islands. Hanno led the Carthaginian contingent. The cause of the battle is that last fleet action of a war already more than twenty years old, fought where the islands stand, with Catulus the Roman name and Hanno the Carthaginian.',
+      what: 'Lutatius Catulus’s fleet defeated Hanno at the Aegates Islands on 10 March 241 BCE. The fight was a battle of fleets in the First Punic War, Rome against Carthage. Catulus is the Roman to whom the victory is given, and Hanno is the commander who was beaten. The islands are the place named for the fight. The day, the year, the two fleets, and the two names are the battle.',
+      consequence: 'Peace followed the defeat of Hanno. Carthage gave Sicily over to Rome, and the war that had opened in 264 BCE reached its end in 241 BCE. The Aegates Islands are where that ending was decided at sea, on 10 March, by the fleet associated with Lutatius Catulus. What Rome carried away was Sicily. What Carthage carried away was the loss of the island and of the fleet action that had forced the peace.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Aegates', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius' },
+  ],
+};
+
+export const gaiusDuilius: EraFigure = {
+  id: 'gaius_duilius',
+  name: 'Gaius Duilius',
+  role: 'consul',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Livius spells the consul C. Duillius and Duillius, and records the capture of Scipio at the Aeolian Islands before the victory at Mylae. The battle page spells him Gaius Duilius, names Hannibal Gisco, and describes the corvus and present-day Milazzo. The praenomen Gaius and those extras stay with the page that prints them. Both identify the consul of 260 BCE who won the naval battle of Mylae.',
+  bio: {
+    primary: 'Gaius Duilius, consul in 260 BCE with Cornelius Scipio Asina, won the naval battle of Mylae for Rome against Carthage.',
+    secondary: 'Duilius shared the consulship of 260 BCE with Cornelius Scipio Asina, in the First Punic War between Rome and Carthage. Scipio was captured. Duilius won the naval battle of Mylae. Rome had built a fleet for the war in Sicily, and this consul is the one who beat the Carthaginian fleet at that place.',
+    university: 'The consul of 260 BCE who beat a Punic fleet at Mylae was Gaius Duilius. He shared that year’s office with Cornelius Scipio Asina while Rome and Carthage were at war and Sicily was the island in dispute. A Roman fleet had been built for the fighting. Scipio was captured before the sea fight. Duilius is the colleague who won it, defeating the Carthaginian ships at Mylae. Office, a lost partner, a new navy, and the victory at Mylae.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mylae', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius' },
+  ],
+};
+
+export const luciusCaeciliusMetellus: EraFigure = {
+  id: 'lucius_caecilius_metellus',
+  name: 'Lucius Caecilius Metellus',
+  role: 'consul',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Livius lists L. Caecilius L.f. Metellus among the consuls of 251 and, under 250, writes that Metellus defeats Hasdrubal at Panormus. The battle page gives Lucius Caecilius Metellus, late summer 250 BC, Hasdrubal son of Hanno, and the elephants taken at the city it equates with Palermo. The consulship of 251 and the elephant story are not both printed in the same form, so the shared life is the victory at Panormus in 250 BCE.',
+  bio: {
+    primary: 'Lucius Caecilius Metellus defeated Hasdrubal at Panormus in 250 BCE, during the First Punic War in Sicily.',
+    secondary: 'Metellus is the Roman who defeated Hasdrubal at Panormus in 250 BCE. The battle was fought in Sicily in the First Punic War, a war that had commenced in 264 BCE between Rome and Carthage. His part in that year is the victory at the city over the Carthaginian commander.',
+    university: 'Lucius Caecilius Metellus is the Roman commander who beat Hasdrubal at Panormus in 250 BCE. The setting was Sicily, and the war was the First Punic War, begun in 264 BCE, in which Rome and Carthage contended for the island. He is not given here a longer reign or a second campaign. The life these accounts share is the man who won at that city, against that Carthaginian leader, in that year of the war.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Panormus', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius' },
+  ],
+};
+
+export const gaiusLutatiusCatulus: EraFigure = {
+  id: 'gaius_lutatius_catulus',
+  name: 'Gaius Lutatius Catulus',
+  role: 'consul',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Wikipedia gives him overall authority and says Quintus Valerius Falto commanded during the battle. Livius writes C. Lutatius C.f. Catulus, sends him to Sicily with a new fleet, and has Lutatius Catulus defeat Hanno on 10 March and negotiate peace with Gesco. Falto and Gesco are each on one page. Both name Catulus as the Roman of the Aegates victory in 241 BCE.',
+  bio: {
+    primary: 'Gaius Lutatius Catulus defeated Hanno at the Aegates Islands on 10 March 241 BCE, and peace then gave Sicily to Rome.',
+    secondary: 'Lutatius Catulus was sent to Sicily in command of a new Roman fleet in 242 BCE, during the First Punic War. On 10 March 241 BCE he defeated Hanno at the Aegates Islands. Peace followed, and Carthage surrendered Sicily to Rome. The life is that fleet command, that victory, and the peace that handed the island over.',
+    university: 'Gaius Lutatius Catulus closed Rome’s long war with Carthage at sea. In 242 BCE a newly completed squadron sailed under this consul to the Sicilian station. On the tenth of March in 241 BCE his ships broke Hanno among that island group. Once the Punic commander had lost, a settlement followed and the great island changed masters, passing into Roman hands. His record is the voyage of 242 BCE, the March victory afloat, and the handover of Sicily afterwards.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Aegates', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius' },
+  ],
+};
+
 export const ANTIQUITY_300_1_EVENTS: EraEvent[] = [
   ipsus301,
   cannae216,
@@ -496,6 +652,9 @@ export const ANTIQUITY_300_1_EVENTS: EraEvent[] = [
   carrhae53,
   pharsalus48,
   actium31,
+  mylae260,
+  panormus250,
+  aegates241,
 ];
 
 export const ANTIQUITY_300_1_FIGURES: EraFigure[] = [
@@ -514,6 +673,9 @@ export const ANTIQUITY_300_1_FIGURES: EraFigure[] = [
   markAntony,
   marcusAgrippa,
   cleopatraVii,
+  gaiusDuilius,
+  luciusCaeciliusMetellus,
+  gaiusLutatiusCatulus,
 ];
 
 const ipsus301Place: EraLine = {
