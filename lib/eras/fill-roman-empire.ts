@@ -999,7 +999,95 @@ export const hadrian: EraFigure = {
   ],
 };
 
+export const bedriacum69: EraEvent = {
+  id: 'bedriacum_69',
+  date: '0069',
+  precision: 'year',
+  title: 'Vitellius’s army defeats Otho near Bedriacum',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Roman Empire'],
+  figures: ['marcus_otho', 'aulus_vitellius'],
+  note: 'Wikipedia dates the first battle to 14 April 69 and places it nearer Cremona than Bedriacum, on the Via Postumia. Livius dates Otho’s suicide to 16 April 69 and says the defeat was near Cremona. Tacitus, in the Loeb Histories, has Otho end his life in his thirty-seventh year and does not print either day. The battle day and the suicide day are not the same numeral, so the year alone is used. Thayer’s note on the Bedriacum passage says the village lies near present Calvatone, which is the modern name in the battle article. The figure of 40,000 killed is on the battle article only.',
+  mapNote: 'Bedriacum, the village now called Calvatone, in the province of Cremona, where Vitellius’s army defeated Otho in 69, after which Otho took his own life.',
+  levels: {
+    primary: {
+      cause: 'In 69 Otho had taken the throne after Galba’s death, and Vitellius had already claimed it and was marching on Rome.',
+      what: 'Vitellius’s army defeated Otho’s soldiers near Bedriacum, the village now called Calvatone, by Cremona.',
+      consequence: 'Otho chose to die rather than keep the civil war going. Vitellius was then the emperor who held Rome.',
+    },
+    secondary: {
+      cause: 'The year 69 opened with more than one claim to the purple. Otho’s soldiers killed Galba, and Otho took the vacant place. Vitellius, already in arms, inherited a war that had been aimed at Galba and turned it on the new emperor. The armies met in northern Italy.',
+      what: 'The defeat is placed at Bedriacum, a village between the roads that run toward Cremona, and the modern name of that village is Calvatone. One telling puts the clash on the Via Postumia, nearer Cremona than the village. Another says only that Vitellius’s army beat Otho’s soldiers near Cremona. The shared ground is that stretch of country, and the shared result is a Vitellian victory.',
+      consequence: 'News of the defeat reached Otho while more troops were still on the road. Men around him wanted another battle. He refused, and he ended his life so that the killing would stop. He had been emperor for a short spring. Vitellius marched on and was accepted at Rome. A second disaster later in the same year, at the same village, belongs to a different pair of claimants.',
+    },
+    university: {
+      cause: 'The first Bedriacum is a succession crisis fought by armies that had not yet seen the man they were crowning. Otho reached the throne by the praetorians’ murder of Galba. Vitellius had been proclaimed on the Rhine and was already moving when the victim of his revolt changed. Livius puts the suicide on 16 April 69. The battle article puts the fighting on 14 April 69. Tacitus records the death without either numeral and gives the age as thirty-seven. The year is the only date those texts share, and it is the year used here.',
+      what: 'Topography is firmer than the calendar. Tacitus calls Bedriacum a village between Verona and Cremona, and the note on that sentence places it near present Calvatone, where Vitellius defeated Otho. The battle article uses the same modern name and adds that the fighting in fact lay between Bedriacum and Cremona, sometimes under the label First Cremona. Livius compresses the event to a defeat near Cremona. No text printed here gives a single field with a surveyed point inside the village, so the mark sits on Calvatone, the settlement both the article and the note equate with Bedriacum.',
+      consequence: 'Otho’s death closed his claim without a second Italian battle under his name. Tacitus says he ended his life, and that at the funeral the soldiers’ grief broke out again, with some of them pressing Verginius to make another man emperor. Livius records the suicide, a condemnation of memory, and Vitellius as successor. The battle article has Vitellius enter Rome and receive the Senate’s recognition. The later fight at the same village, in which Vespasian’s side beat Vitellius, is a different engagement and is not this one.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Bedriacum', publisher: 'Wikipedia' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Histories/2A*.html', publisher: 'University of Chicago' },
+    { url: 'https://www.livius.org/articles/person/otho/', publisher: 'Livius' },
+  ],
+};
+
+export const marcusOtho: EraFigure = {
+  id: 'marcus_otho',
+  name: 'Marcus Otho',
+  role: 'emperor',
+  country: 'Roman Empire',
+  allegiance: 'Roman Empire',
+  note: 'Livius dates the suicide to 16 April 69 and the reign to the spring of that year. Wikipedia has him choose suicide after the defeat, having been emperor for fewer than three months. Tacitus gives the thirty-seventh year and no day. The days stay here.',
+  bio: {
+    primary: 'Marcus Otho was emperor in the spring of 69. After his soldiers lost near Cremona he took his own life.',
+    secondary: 'Otho reached the throne when his soldiers killed Galba. Vitellius was already in the field, and that army defeated Otho’s men near Cremona, at the village of Bedriacum. Otho then ended his life rather than continue the war. Livius dates the suicide to 16 April 69. He had ruled for one short spring.',
+    university: 'Otho’s reign is the short claim between Galba and Vitellius in 69. He bribed the praetorian guard, the soldiers killed Galba, and he seized the consulship that was empty. The war he inherited had been launched against Galba. It ended for him when Vitellius’s army beat his soldiers near Cremona. He chose suicide. Tacitus says he ended his life in his thirty-seventh year, and that the troops at the funeral tried to make another man emperor. Livius records a condemnation of his memory and names Vitellius as the successor. The battle day and the suicide day are not one numeral in these texts, so the life keeps the year and the manner of death.',
+  },
+  sources: [
+    { url: 'https://www.livius.org/articles/person/otho/', publisher: 'Livius' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Bedriacum', publisher: 'Wikipedia' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Histories/2A*.html', publisher: 'University of Chicago' },
+  ],
+};
+
+export const aulusVitellius: EraFigure = {
+  id: 'aulus_vitellius',
+  name: 'Aulus Vitellius',
+  role: 'emperor',
+  country: 'Roman Empire',
+  allegiance: 'Roman Empire',
+  note: 'Livius calls him emperor in the year 69 and says his army defeated Otho near Cremona. Wikipedia calls him legate and governor of Germania Inferior, and says the Senate recognised him after the victory. The hostile portraits in the Livius life are not used.',
+  bio: {
+    primary: 'Aulus Vitellius was a Roman general who became emperor in 69, after his army defeated Otho near Cremona.',
+    secondary: 'Vitellius claimed the throne while he governed on the Rhine, and he marched on Rome. His army defeated Otho’s soldiers near Cremona, at Bedriacum. Otho killed himself. Vitellius entered the city and was accepted as emperor. His own fall, later in the same year, is a different battle.',
+    university: 'Vitellius is the emperor of 69 whose claim was settled, for a season, by the first fight at Bedriacum. Livius calls him a senator and general, emperor in that single long year of civil war, and says his army defeated Otho’s soldiers near Cremona. The battle article makes him governor of Germania Inferior, names the generals Caecina and Valens under him, and has the Senate recognise him after a triumphal entry. Tacitus’s note on the village says that here Vitellius defeated Otho. The later defeat, when Vespasian’s side won on the same ground, ended the reign and is not part of this life.',
+  },
+  sources: [
+    { url: 'https://www.livius.org/articles/person/vitellius/', publisher: 'Livius' },
+    { url: 'https://www.livius.org/articles/person/otho/', publisher: 'Livius' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Bedriacum', publisher: 'Wikipedia' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Histories/2A*.html', publisher: 'University of Chicago' },
+  ],
+};
+
+const bedriacum69Place: EraLine = {
+  id: 'bedriacum_69_place',
+  name: 'Bedriacum',
+  from: '0069',
+  to: '0069',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Empire',
+  summary: 'In 69 Vitellius’s army defeated Otho’s soldiers near Bedriacum, the village now called Calvatone, and Otho then took his own life.',
+  waypoints: [{ name: 'Calvatone', lat: 45.128574, lng: 10.441281 }],
+  sources: bedriacum69.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
+  bedriacum69,
   betar135,
   naissus269,
   rome455,
@@ -1021,6 +1109,8 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
+  marcusOtho,
+  aulusVitellius,
   gaiseric,
   claudiusIi,
   barKokhba,
@@ -1035,6 +1125,7 @@ export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
 ];
 
 export const ROMAN_EMPIRE_LINES: EraLine[] = [
+  bedriacum69Place,
   rome455Place,
   naissus269Place,
   florentia406Place,
@@ -1052,6 +1143,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
+  { lineId: 'bedriacum_69_place', eventId: 'bedriacum_69', at: 0 },
   { lineId: 'augustodunum_350_place', eventId: 'augustodunum_350', at: 0 },  { lineId: 'carthage_439_place', eventId: 'carthage_439', at: 0 },  { lineId: 'abritus_251_place', eventId: 'abritus_251', at: 0 },
   { lineId: 'amida_359_place', eventId: 'amida_359', at: 0 },
   { lineId: 'masada_73_place', eventId: 'masada_73', at: 0 },

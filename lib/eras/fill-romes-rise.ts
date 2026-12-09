@@ -891,13 +891,149 @@ export const gnaeusMalliusMaximus: EraFigure = {
   ],
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105];
+export const forumGallorum43: EraEvent = {
+  id: 'forum_gallorum_43',
+  date: '-43',
+  precision: 'year',
+  title: 'Antony meets the Senate’s column at Forum Gallorum',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: ['mark_antony', 'aulus_hirtius', 'gaius_vibius_pansa'],
+  note: 'Wikipedia places the ambush on the Via Aemilia and says Pansa was mortally wounded, six days before 21 April 43 BC. Appian names the village Forum Gallorum, says Antony and Pansa each lost about half their men, and has the armies withdraw to the camps at Mutina the next day. The half, the Via Aemilia, and the mortal wound are not in both texts. Neither text names a modern town for the village, so no point is marked.',
+  mapNote: 'Forum Gallorum, the village on the plain where Antony met the senatorial column in 43 BC, before the armies fell back on the camps at Mutina.',
+  levels: {
+    primary: {
+      cause: 'Antony was already besieging Mutina when a senatorial column came north under the consul Pansa, with Hirtius and Octavian also in the field.',
+      what: 'The armies met at a village called Forum Gallorum. The fighting was costly for Antony and for Pansa, and Hirtius’s own loss that day was slight.',
+      consequence: 'The next day the forces drew off to the camps at Mutina. The siege was still in place, and a second battle there followed.',
+    },
+    secondary: {
+      cause: 'The relief of Mutina did not begin at the walls. A senatorial force moving north along the road was caught before it joined the camps. Antony chose the ground at a village on the plain, Forum Gallorum, and fought there without waiting for the whole relieving army to assemble.',
+      what: 'He camped in the open, with no trench round the village. The consul Pansa was in the fight, and so was Hirtius, who arrived and wrecked the success Antony had begun. Losses were heavy on the senatorial side and on Antony’s. Hirtius himself lost few men that day. Octavian’s praetorian cohort was wiped out.',
+      consequence: 'Nobody stayed on that plain. The next day they all went back to the camps outside Mutina. Antony then refused a general action and tried to wait until hunger ended the siege. Hirtius and Octavian decided the opposite, which is why the village fight is the step before the battle at the city, not a separate war.',
+    },
+    university: {
+      cause: 'Forum Gallorum belongs to the same consular year as the siege of Mutina, and it explains why that siege was broken in a hurry. A column under Pansa was still on the road when Antony struck it. The battle article calls the stroke an ambush on the Via Aemilia. Appian sets the camp in a village near the plain, without entrenchments. The two descriptions agree on the village name, on Antony as the attacker, and on a senatorial consul being present. They do not agree a modern name for the village.',
+      what: 'The tactical picture is a meeting engagement that changed hands in a day. Antony’s first blow hurt Pansa’s troops. Hirtius then came up and destroyed the advantage. Appian counts about half the men lost on each of those two commands, and says Hirtius’s own loss was slight, while Octavian’s praetorian cohort perished entire. The battle article speaks only of heavy losses and of Pansa mortally wounded. The half and the mortal wound are therefore not treated as shared. What both texts keep is a bloody check on the plain, not a siege.',
+      consequence: 'The operational result is movement, not occupation. Appian says that the next day everyone withdrew to the camps at Mutina, and that Antony, after so severe a disaster, would not offer battle even if attacked. He meant to nibble with cavalry until Decimus starved. The relieving commanders drew the opposite lesson and pushed for a fight at the city. The village therefore sits on the road into the siege, and it is left unmarked because neither text equates it with a town that can be found under a later name.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mutina', publisher: 'Wikipedia' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/3*.html', publisher: 'University of Chicago' },
+  ],
+};
 
-export const ROMES_RISE_FIGURES: EraFigure[] = [scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
+export const mutina43: EraEvent = {
+  id: 'mutina_43',
+  date: '-43',
+  precision: 'year',
+  title: 'The Senate breaks Antony’s siege of Mutina',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: ['mark_antony', 'octavian', 'aulus_hirtius', 'decimus_brutus'],
+  note: 'Wikipedia dates the fight to 21 April 43 BC. Appian, in the Loeb text, places the consuls Hirtius and Pansa at the start of that year and does not print the April day, so the day stays here. Bill Thayer’s note on that text equates Mutina with modern Modena, as the battle article does. Wikipedia has Antony retreat west along the Via Aemilia. Appian has him break camp and make for the Alps. The road is not the same, so neither road is asserted.',
+  mapNote: 'Mutina, the city now called Modena, where the siege Antony had drawn round Decimus Brutus was broken in 43 BC, and where consul Hirtius was killed in the camp.',
+  levels: {
+    primary: {
+      cause: 'Mark Antony had shut Decimus Brutus inside Mutina, the city now called Modena, and the Senate sent its consuls to break that siege.',
+      what: 'In 43 BC Hirtius and Octavian forced a fight at the camp. Hirtius was killed there, and Octavian carried his body away.',
+      consequence: 'Antony gave up the siege and left. The consuls were gone, and the army that had beaten him stayed with Octavian.',
+    },
+    secondary: {
+      cause: 'Decimus Brutus, one of the men who had killed Caesar, held Mutina with troops of his own. Antony drew works around the city and waited for hunger to finish the defence. The consuls Hirtius and Pansa, with Octavian, came up in 43 BC to raise that siege before the town gave in.',
+      what: 'Antony would not offer a set battle, so the relieving army shifted toward a weaker side of the blockade and drew him out. His men were slow to come up from the other camps. Hirtius broke into the headquarters and was killed beside the general’s tent. Octavian went in, took the body, and held the camp for a time before he was pushed out.',
+      consequence: 'Friends urged Antony to stay and starve the city, since the losses looked even and one consul was dead. He would not. He broke camp at once and marched off, fearing that a second attempt would pen his cavalry and that other commanders would treat him as beaten. Decimus was free, and he was afraid of the young man who now led the relieving army.',
+    },
+    university: {
+      cause: 'The siege of Mutina is the moment when a consular army, a besieged assassin, and Caesar’s heir occupied the same plain. Decimus Brutus held the wealthy city, salted meat for a long defence, and waited. Antony ringed him with a circumvallation. At Rome the consuls Hirtius and Pansa opened the year by asking the Senate what to do about an armed seizure of Cisalpine Gaul. Cicero pressed for a declaration that Antony was a public enemy. The relief column was the Senate’s answer, and it arrived while famine inside the walls was already the besieger’s best weapon.',
+      what: 'The engagement was forced, not accepted. When Antony refused a general action, the relieving army moved as if it meant to enter the town on the side where the ground was bad and the cordon thin. Antony had to draw two legions out of his trenches or lose the city. The rest of his force came late. Hirtius reached the tent and died there. Octavian recovered the corpse and took the camp, then lost it again the same night. Both sides remained under arms. Appian calls this Antony’s second defeat of the campaign, after the earlier fight on the plain.',
+      consequence: 'The counsel after the fight was to keep the blockade, because Mutina was near surrender and the cavalry still favoured Antony. He rejected it and left for the Alps, counting on Ventidius and on not appearing vanquished to Lepidus and Plancus. Decimus, once released, distrusted Octavian, broke a bridge, and was told that the relief had been aimed at Antony, not at saving an assassin. The senatorial victory therefore handed the surviving legions to the heir, which is why the autumn that followed could undo the spring.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mutina', publisher: 'Wikipedia' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/3*.html', publisher: 'University of Chicago' },
+  ],
+};
 
-export const ROMES_RISE_LINES: EraLine[] = [saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
+export const aulusHirtius: EraFigure = {
+  id: 'aulus_hirtius',
+  name: 'Aulus Hirtius',
+  role: 'consul',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Both texts name him consul with Pansa in 43 BC and say he was killed in Antony’s camp at Mutina, and that Octavian carried the body off. Appian adds that he died near the general’s tent. The April day is Wikipedia only.',
+  bio: {
+    primary: 'Aulus Hirtius was consul in 43 BC. He was killed in Antony’s camp at Mutina, and Octavian carried his body from the field.',
+    secondary: 'Hirtius held the consulship with Pansa in the year the Senate fought Antony at Mutina, now Modena. He broke into the besieger’s camp and was killed there. Octavian recovered the body. At the earlier fight on the plain his own loss had been slight. The life these texts share is the consul who died in the camp and left the army with Octavian.',
+    university: 'Hirtius is the consul of 43 BC whose death transferred a senatorial army to Caesar’s heir. With Pansa he opened the year against Antony’s siege of Mutina. On the plain at Forum Gallorum his troops suffered little, while Pansa’s did not. At the city he entered Antony’s camp and was killed near the headquarters tent. Octavian rushed in and carried the body out. Appian then has Antony’s friends count that death, with Pansa’s wound, as a reason to stay and starve the town. The consul himself was already gone, and the legions he had led did not stay leaderless for long.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mutina', publisher: 'Wikipedia' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/3*.html', publisher: 'University of Chicago' },
+  ],
+};
+
+export const decimusBrutus: EraFigure = {
+  id: 'decimus_brutus',
+  name: 'Decimus Brutus',
+  role: 'commander',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Wikipedia calls him one of Caesar’s assassins and says he held Mutina. Appian says Antony ringed the city, that Decimus was besieged, and that after the siege he feared Octavian. The flight and execution on the road are in the battle article and are not copied into the life as a shared ending.',
+  bio: {
+    primary: 'Decimus Brutus was one of Caesar’s assassins. He held Mutina against Antony until the siege was broken in 43 BC.',
+    secondary: 'Decimus Brutus shut himself in Mutina, the city now called Modena, with gladiators and legions, and prepared for a long siege. Antony drew a line around the walls. Hunger was the weapon. When the relieving army won, Decimus was free and at once afraid of Octavian, who had come to fight Antony rather than to save him.',
+    university: 'Decimus is the assassin who turned a Cisalpine city into the Senate’s fortress in 43 BC. Appian has him close the gates of Mutina, seize the inhabitants’ property for his army, and salt the cattle for a long defence. His force mixed gladiators with three legions, two of them veterans. Antony’s circumvallation left famine as the deciding arm. Delivery from the siege did not make him safe. He broke the bridge and asked for a parley. Octavian refused to look at him, and said the campaign had been against Antony, with whom terms might someday be possible, not a rescue of Decimus.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mutina', publisher: 'Wikipedia' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/3*.html', publisher: 'University of Chicago' },
+  ],
+};
+
+export const gaiusVibiusPansa: EraFigure = {
+  id: 'gaius_vibius_pansa',
+  name: 'Gaius Vibius Pansa',
+  role: 'consul',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Wikipedia names him consul with Hirtius and says he was mortally wounded at Forum Gallorum. Appian says he and Antony each lost about half their men there, and later calls him wounded while Hirtius was killed. The mortal result is not in both texts, so the life keeps the wound and the consulship.',
+  bio: {
+    primary: 'Gaius Vibius Pansa was consul with Hirtius in 43 BC. He was wounded when Antony fought the senatorial column at Forum Gallorum.',
+    secondary: 'Pansa shared the consulship of 43 BC with Hirtius in the war against Antony. He was with the column that met Antony at the village of Forum Gallorum, before the armies fell back on Mutina. The fight cost his men dearly. He was wounded there. Hirtius, who came up during the same action, was killed later at the city, not on that plain.',
+    university: 'Pansa is the consul of 43 BC who was wounded on the plain, not the consul who died in the camp. With Hirtius he opened the year by bringing the Senate’s case against Antony. The battle article has Antony ambush the column on the Via Aemilia and mortally wound Pansa. Appian sets the same village, Forum Gallorum, and says Antony and Pansa each lost about half their men, then notes Pansa as wounded when the friends of Antony counted the cost beside Hirtius’s death. The half and the mortal end are not both printed, so they stay out of the life. What both texts give him is the consulship and a wound taken at that village before the siege of Mutina was broken.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mutina', publisher: 'Wikipedia' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/3*.html', publisher: 'University of Chicago' },
+  ],
+};
+
+const mutina43Place: EraLine = {
+  id: 'mutina_43_place',
+  name: 'Mutina',
+  from: '-43',
+  to: '-43',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 43 BC Hirtius and Octavian broke Antony’s siege of Mutina, now Modena, and Hirtius was killed in the camp.',
+  waypoints: [{ name: 'Modena', lat: 44.6458885, lng: 10.9255707 }],
+  sources: mutina43.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105];
+
+export const ROMES_RISE_FIGURES: EraFigure[] = [aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
+
+export const ROMES_RISE_LINES: EraLine[] = [mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
+  { lineId: 'mutina_43_place', eventId: 'mutina_43', at: 0 },
   { lineId: 'ilipa_206_place', eventId: 'ilipa_206', at: 0 },
   { lineId: 'arausio_105_place', eventId: 'arausio_105', at: 0 },
   { lineId: 'saguntum_219_place', eventId: 'saguntum_219', at: 0 },
