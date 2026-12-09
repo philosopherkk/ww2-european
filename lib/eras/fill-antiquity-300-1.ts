@@ -645,6 +645,156 @@ export const gaiusLutatiusCatulus: EraFigure = {
   ],
 };
 
+export const sentinum295: EraEvent = {
+  id: 'sentinum_295',
+  date: '-295',
+  precision: 'year',
+  title: 'Battle of Sentinum',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Rome', 'Samnites'],
+  figures: ['publius_decius_mus', 'quintus_fabius_rullianus'],
+  note: 'Wikipedia places Sentinum next to modern Sassoferrato in the Marches, and names the consuls Publius Decius Mus and Quintus Fabius Maximus Rullianus. Livius calls the town Umbrian, equates it with modern Sassoferrato, and writes Quintus Fabius Rullianus. The fight is 295 BC, in the Third Samnite War, against Samnites and Celtic allies, with Etruscans and Umbrians kept off that field. Wikipedia’s lead also lists those peoples inside the coalition that was overcome. The devotio, Decius’s death, and Fabius finishing the battle are in both texts. Strengths and the figures of 20,000 and 8,700 dead are on the Wikipedia page only. The village of Sassoferrato is the place marked.',
+  mapNote: 'Sentinum, the ancient town at modern Sassoferrato, where Rome defeated Samnites and Celtic allies in 295 BC during the Third Samnite War.',
+  levels: {
+    primary: {
+      cause: 'In 295 BC, during the Third Samnite War, Rome met Samnites and Celtic allies near Sentinum, the town now called Sassoferrato.',
+      what: 'Consul Publius Decius Mus dedicated himself to the gods and died in the charge. Consul Quintus Fabius Rullianus then finished the battle, and the Romans won.',
+      consequence: 'The victory at Sentinum broke that Samnite and Celtic stand and left Rome stronger in central Italy.',
+    },
+    secondary: {
+      cause: 'The Third Samnite War was already old when 295 BC began, and a broad coalition had formed against the Republic. Etruscans and Umbrians belonged to it, but they were kept off the ground where the armies actually met. Those who stood at Sentinum were Samnites and Celtic allies. The ancient town is the modern Sassoferrato.',
+      what: 'Two consuls divided the Roman command. Publius Decius Mus vowed his life to the gods and fell at the head of his men. Quintus Fabius Rullianus held the remaining wing, pressed on after that death, and turned the day into a Roman success on the same field.',
+      consequence: 'Sentinum ended the hope that Samnites and Celts would break Rome together that year. The Samnite war itself ran on, yet the host gathered at Sassoferrato did not reassemble there. Later Roman control in central Italy rested in part on this decision.',
+    },
+    university: {
+      cause: 'Samnite communities and Celtic bands had been pulled into one hostile combination against the city on the Tiber before the consular year 295 BC. Etruscan and Umbrian contingents belonged to that combination, yet they were detained away from the plain and never formed the line that was engaged. Opposite the legions stood a Samnite array joined to Celtic allies, posted beside the settlement whose present name is Sassoferrato. The Third Samnite War was the quarrel. The plain was the ground.',
+      what: 'Ritual and command decided the meeting. Publius Decius Mus, holding one consulship, pronounced a self-dedication known as the devotio and rode into the opposing ranks, where he was cut down. The vow was meant to fasten divine anger upon the enemy. Quintus Fabius Rullianus, the consul who remained, refused to let the Roman order dissolve. He carried the surviving formations forward, broke the Samnite and Celtic line, and left the Republic in possession of the field.',
+      consequence: 'Writers on early Rome treat 295 BC as the season in which a dangerous Italian coalition lost its best chance to crush the Republic in a single meeting. Samnite resistance did not cease at once, so Sentinum was not the closing blow of the Third Samnite War. It was the blow that scattered the Celtic partnership on that ground and showed that a consular army could outlive the death of one of its commanders. Sassoferrato still identifies the town beside which that survival was won.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sentinum', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/place/sentinum/', publisher: 'Livius' },
+  ],
+};
+
+export const corinth146: EraEvent = {
+  id: 'corinth_146',
+  date: '-146',
+  precision: 'year',
+  title: 'Mummius sacks Corinth',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Rome', 'Achaean League'],
+  figures: ['lucius_mummius'],
+  note: 'Wikipedia calls the fight the Battle of Corinth, or Leucapetra, in 146 BC, names Lucius Mummius, and describes a sack in which the city was burned and the survivors enslaved. Livius records that in 146 BCE the Romans sacked Corinth, which was not completely deserted but was essentially abandoned, and does not print Mummius’s name. World History Encyclopedia names Lucius Mummius and the sack in 146 BCE, and places Corinth on the isthmus between mainland Greece and the Peloponnese. The colony of 44 BC is in that encyclopedia and on the Wikipedia battle page. Scarpheia, Diaeus, and a wait of three days are on the Wikipedia page only.',
+  mapNote: 'Corinth, on the isthmus between the Peloponnese and mainland Greece, sacked in 146 BC by the Roman commander Lucius Mummius.',
+  levels: {
+    primary: {
+      cause: 'In 146 BC Rome and the Achaean League were at war, and the fighting came to Corinth, a city on the isthmus of Greece.',
+      what: 'Lucius Mummius, the Roman commander, sacked the city of Corinth in 146 BC.',
+      consequence: 'The sack left Corinth ruined, and the Achaean League lost its great city on the isthmus.',
+    },
+    secondary: {
+      cause: 'Corinth occupied the isthmus joining the Peloponnese to the rest of mainland Greece, and it had risen to be a chief city of the Achaean League. During 146 BC a Roman army under Lucius Mummius reached that city. The League could not hold its famous crossroads against him.',
+      what: 'Mummius sacked Corinth in 146 BC. He is the Roman commander named for that sack. The city was an Achaean capital on the isthmus, and the deed of that year is the sack itself, not a later rebuilding of the town.',
+      consequence: 'The city did not soon regain its old rank. In 44 BC a Roman colony was founded on the same site, long after the sack. What 146 BC settled was the ruin of Achaean Corinth under Mummius, on the neck of land between the Peloponnese and the mainland.',
+    },
+    university: {
+      cause: 'Geography made Corinth hard to bypass. It sat where the Peloponnese meets the Greek mainland, and it had become a leading city of the Achaean League before Rome turned against that league. The crisis year was 146 BC. Lucius Mummius arrived as the Roman commander. The league had made the city its capital. Rome could not leave that capital standing. The military object was this city on the isthmus.',
+      what: 'The action remembered under his name is the sack of the city. In 146 BC Lucius Mummius, commanding the Roman force, sacked Corinth, then a leading city of the Achaean League on the isthmus. That neck of land, between the Peloponnese and the rest of mainland Greece, is where the city stood and where the sack fell. The league lost the place that had anchored it. A commander, a sacked city, and the year 146 BC are what the episode holds.',
+      consequence: 'Achaean power on the isthmus did not survive that sack. Corinth remained a broken site until 44 BC, when a Roman colony was planted there and urban life began again. Between those dates the ruins marked a break in the civic story of that Greek city. Mummius’s name stayed tied to the sack of 146 BC, and the isthmus city is where that name was made.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Corinth_(146_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.worldhistory.org/Corinth/', publisher: 'World History Encyclopedia' },
+    { url: 'https://www.livius.org/articles/place/corinth/', publisher: 'Livius' },
+  ],
+};
+
+export const publiusDeciusMus: EraFigure = {
+  id: 'publius_decius_mus',
+  name: 'Publius Decius Mus',
+  role: 'consul',
+  country: 'Rome',
+  allegiance: 'Rome',
+  note: 'Wikipedia names him consul with Quintus Fabius Maximus Rullianus and says he performed the devotio at Sentinum in 295 BC. Livius names consul Publius Decius Mus, says he dedicated himself to the gods, and says the enemy killed him. The longer style of his colleague, and the casualty totals, stay on the Wikipedia page.',
+  bio: {
+    primary: 'Publius Decius Mus was consul in 295 BC. At Sentinum he dedicated himself to the gods, charged the enemy, and was killed.',
+    secondary: 'Decius Mus shared the consulship of 295 BC with Quintus Fabius Rullianus in the Third Samnite War. At Sentinum, the town now called Sassoferrato, Samnites and Celtic allies stood against Rome. He vowed his life to the gods and died leading the charge. Fabius completed the victory after that death. The office, the vow, and the fatal charge are the career to keep.',
+    university: 'The consul of 295 BC who bound his own death to a religious vow is Publius Decius Mus. At the plain of Sentinum, beside modern Sassoferrato, he faced Samnites and Celtic allies while the Third Samnite War was still open. Etruscan and Umbrian contingents of the hostile combination had been kept off that plain. He spoke the devotio, rode into the ranks opposite him, and was slain there. Quintus Fabius Rullianus, his fellow consul, then carried the remaining Roman formations to a victory. What remains is the man, the vow, the year, and the field.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sentinum', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/place/sentinum/', publisher: 'Livius' },
+  ],
+};
+
+export const quintusFabiusRullianus: EraFigure = {
+  id: 'quintus_fabius_rullianus',
+  name: 'Quintus Fabius Rullianus',
+  role: 'consul',
+  country: 'Rome',
+  allegiance: 'Rome',
+  note: 'Livius writes Quintus Fabius Rullianus and says he rounded off the battle successfully after Decius Mus was killed. Wikipedia writes Quintus Fabius Maximus Rullianus and describes him finishing the fight at Sentinum in 295 BC. The added name Maximus is the Wikipedia form.',
+  bio: {
+    primary: 'Quintus Fabius Rullianus was the other Roman consul at Sentinum in 295 BC. After Decius Mus was killed, he finished the battle and Rome won.',
+    secondary: 'Fabius Rullianus held a consulship in 295 BC beside Publius Decius Mus during the Third Samnite War. The enemy at Sentinum, now Sassoferrato, were Samnites and Celtic allies. When Decius fell after dedicating himself, Fabius kept the army in hand, pressed the fight, and completed the Roman success. His part is the recovery of the day, not the vow.',
+    university: 'Quintus Fabius Rullianus is the consul who remained alive at Sentinum and closed the engagement. The year was 295 BC, inside the Third Samnite War, on ground now called Sassoferrato. His colleague Publius Decius Mus had already devoted himself and died in the charge against Samnites and Celtic allies. Fabius did not repeat that ritual. He directed the surviving troops, broke the opposing line, and secured the field for Rome. The consulship, his survival, and the completed victory after the other consul’s death are the acts to retain.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sentinum', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/place/sentinum/', publisher: 'Livius' },
+  ],
+};
+
+export const luciusMummius: EraFigure = {
+  id: 'lucius_mummius',
+  name: 'Lucius Mummius',
+  role: 'commander',
+  country: 'Rome',
+  allegiance: 'Rome',
+  note: 'Wikipedia and World History Encyclopedia name Lucius Mummius as the Roman who sacked Corinth in 146 BC. Livius records the Roman sack of Corinth in 146 BCE and does not print his name. The fire, the killings, and the enslavements are on the Wikipedia battle page. The encyclopedia also dates a colony on the site to 44 BCE.',
+  bio: {
+    primary: 'Lucius Mummius was the Roman commander who sacked Corinth in 146 BC. The city stood on the isthmus between the Peloponnese and mainland Greece.',
+    secondary: 'Mummius commanded the Roman army that reached Corinth in 146 BC. The city lay on the isthmus joining the Peloponnese to the rest of Greece, and it was a chief place of the Achaean League. He sacked it. His name is the one attached to that destruction, and the sack is the act that defines him here.',
+    university: 'Lucius Mummius is the Roman commander of 146 BC whose name is joined to the sack of Corinth. The city occupied the isthmus where the Peloponnese meets mainland Greece, and it had been a leading city of the Achaean League. He took it by sack. A Roman colony was founded on the site in 44 BC, long after that year. His reputation rested on the sack of the isthmus city. The commander, the year 146 BC, and Corinth are the three points to retain.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Corinth_(146_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.worldhistory.org/Corinth/', publisher: 'World History Encyclopedia' },
+    { url: 'https://www.livius.org/articles/place/corinth/', publisher: 'Livius' },
+  ],
+};
+
+const sentinum295Place: EraLine = {
+  id: 'sentinum_295_place',
+  name: 'Sentinum',
+  from: '-295',
+  to: '-295',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rome',
+  summary: 'In 295 BC the consuls Decius Mus and Fabius Rullianus defeated Samnites and Celtic allies at Sentinum, the town now called Sassoferrato.',
+  waypoints: [{ name: 'Sassoferrato', lat: 43.4326191, lng: 12.8572255 }],
+  sources: sentinum295.sources,
+};
+
+const corinth146Place: EraLine = {
+  id: 'corinth_146_place',
+  name: 'Corinth',
+  from: '-146',
+  to: '-146',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rome',
+  summary: 'In 146 BC the Roman commander Lucius Mummius sacked Corinth, on the isthmus between the Peloponnese and mainland Greece.',
+  waypoints: [{ name: 'Corinth', lat: 37.9385413, lng: 22.9273768 }],
+  sources: corinth146.sources,
+};
+
 export const ANTIQUITY_300_1_EVENTS: EraEvent[] = [
   ipsus301,
   cannae216,
@@ -655,6 +805,8 @@ export const ANTIQUITY_300_1_EVENTS: EraEvent[] = [
   mylae260,
   panormus250,
   aegates241,
+  sentinum295,
+  corinth146,
 ];
 
 export const ANTIQUITY_300_1_FIGURES: EraFigure[] = [
@@ -676,6 +828,9 @@ export const ANTIQUITY_300_1_FIGURES: EraFigure[] = [
   gaiusDuilius,
   luciusCaeciliusMetellus,
   gaiusLutatiusCatulus,
+  publiusDeciusMus,
+  quintusFabiusRullianus,
+  luciusMummius,
 ];
 
 const ipsus301Place: EraLine = {
@@ -698,6 +853,8 @@ export const ANTIQUITY_300_1_LINES: EraLine[] = [
   carrhae53Place,
   pharsalus48Place,
   actium31Place,
+  sentinum295Place,
+  corinth146Place,
 ];
 
 export const ANTIQUITY_300_1_LINKS: EraLink[] = [
@@ -707,4 +864,6 @@ export const ANTIQUITY_300_1_LINKS: EraLink[] = [
   { lineId: 'carrhae_53_place', eventId: 'carrhae_53', at: 0 },
   { lineId: 'pharsalus_48_place', eventId: 'pharsalus_48', at: 0 },
   { lineId: 'actium_31_place', eventId: 'actium_31', at: 0 },
+  { lineId: 'sentinum_295_place', eventId: 'sentinum_295', at: 0 },
+  { lineId: 'corinth_146_place', eventId: 'corinth_146', at: 0 },
 ];

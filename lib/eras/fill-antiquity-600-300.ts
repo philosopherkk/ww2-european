@@ -1290,7 +1290,75 @@ const mantinea362Place: EraLine = {
   sources: mantinea362.sources,
 };
 
+export const veii396: EraEvent = {
+  id: 'veii_396',
+  date: '-396',
+  precision: 'year',
+  title: 'Rome takes Veii',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Rome', 'Veii'],
+  figures: ['marcus_furius_camillus'],
+  note: 'Wikipedia’s battle page dates the siege approximately to 396 BC and says the Romans, led by the dictator Marcus Furius Camillus, dug a tunnel beneath Veii. Livius dates the capture to 396 on the Varronian chronology, names the same dictator, and says the city was entered through a tunnel. The distance from Rome is not the same figure: the city article prints about 16 km north-northwest, and Livius prints eighteen kilometres north. Isola Farnese is the modern name in the Wikipedia city article and in the Livius article. The village of Isola Farnese is the place marked.',
+  mapNote: 'Veii, the Etruscan city at modern Isola Farnese, taken in 396 BC by the dictator Marcus Furius Camillus, who entered it through a tunnel.',
+  levels: {
+    primary: {
+      cause: 'Veii was an Etruscan city that had long resisted Rome. In 396 BC the dictator Marcus Furius Camillus led the Romans against it.',
+      what: 'The Romans besieged Veii and dug a tunnel under the city. They entered by that tunnel and captured Veii.',
+      consequence: 'The fall of Veii in 396 BC removed a nearby Etruscan rival and enlarged the power of Rome.',
+    },
+    secondary: {
+      cause: 'An Etruscan city north of Rome had traded victories with Rome for a long time. That city was Veii, and it now lies at Isola Farnese. In 396 BC the Romans appointed a dictator, Marcus Furius Camillus, and sent him to end the resistance.',
+      what: 'The taking of Veii was a siege rather than a meeting in open country. Roman soldiers dug a tunnel beneath the city. Men passed through that underground way while the rest of the force held the defenders at the walls, and the city fell. Camillus is the dictator named for the capture.',
+      consequence: 'After 396 BC the Etruscan city was in Roman hands. Isola Farnese is the ground where Veii stood. A tunnel had let the attackers inside, and Camillus had directed the siege. The old rival north of Rome no longer stood apart from the Republic.',
+    },
+    university: {
+      cause: 'Roman growth in southern Etruria turned on a few walled towns, and Veii was one of them, set in the south of that land. A long uneven struggle, with gains and losses on either side, came before the final season. In 396 BC an emergency magistrate was named to finish it. He was the dictator Marcus Furius Camillus. The town he was ordered to reduce is the place called Isola Farnese today. The year is the one printed for the capture. The target was the city itself.',
+      what: 'Memory of the operation is a blockade completed from underneath. Besiegers opened a tunnel under Veii and sent picked men through it into the interior, while the rest of the force pressed the circuit so the defenders would watch the ramparts rather than the breach forming within. Camillus receives the credit for directing that scheme and for the surrender of the town that followed. The military kernel is small and firm: a dictator, an underground entry, and a city taken in 396 BC.',
+      consequence: 'The loss of Veii shifted the balance north of the Tiber. Rome had taken the Etruscan stronghold that stood in that direction and could treat the captured district as its own. Isola Farnese is the village name that still sits on that district. The dictator Marcus Furius Camillus is the man named for the capture, and a tunnel is the means named for the entry. What 396 BC fixed was the end of Veii as an independent Etruscan city.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Veii', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Veii', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/place/veii/', publisher: 'Livius' },
+  ],
+};
+
+export const marcusFuriusCamillus: EraFigure = {
+  id: 'marcus_furius_camillus',
+  name: 'Marcus Furius Camillus',
+  role: 'dictator',
+  country: 'Rome',
+  allegiance: 'Rome',
+  note: 'Wikipedia’s battle page says Marcus Furius Camillus was elected dictator and led the Romans at the siege of Veii, approximately 396 BC, and that a tunnel was dug beneath the city. Livius says the city was captured in 396 by the Romans, led by the dictator Marcus Furius Camillus, and entered through a tunnel. Isola Farnese is the modern name in both the city article and the Livius article.',
+  bio: {
+    primary: 'Marcus Furius Camillus was dictator in 396 BC. He led the Romans who took the Etruscan city of Veii, now Isola Farnese, through a tunnel.',
+    secondary: 'Camillus was the dictator Rome appointed in 396 BC against Veii, an Etruscan city north of Rome and now at Isola Farnese. The operation was a siege. A tunnel was dug beneath the city, and the attackers entered by it. He is the magistrate named for that capture. The life to keep is the dictatorship, the year, and the fall of Veii.',
+    university: 'Marcus Furius Camillus is the emergency magistrate of 396 BC whose name is tied to the capture of Veii. The city was Etruscan, stood north of Rome, and is the place called Isola Farnese. He took on a blockade already under way rather than a fresh battle in the open. Under his direction a tunnel was driven beneath the walls, and Roman soldiers passed through it into the town. The independent life of that Etruscan centre ended with the capture. The office, the year, the tunnel, and Isola Farnese are the points that stay fixed.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Veii', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Veii', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/place/veii/', publisher: 'Livius' },
+  ],
+};
+
+const veii396Place: EraLine = {
+  id: 'veii_396_place',
+  name: 'Veii',
+  from: '-396',
+  to: '-396',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rome',
+  summary: 'In 396 BC the dictator Marcus Furius Camillus took the Etruscan city of Veii, now Isola Farnese, after his men entered through a tunnel.',
+  waypoints: [{ name: 'Isola Farnese', lat: 42.0194575, lng: 12.3933055 }],
+  sources: veii396.sources,
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
+  veii396,
   himera480,
   allia387,
   lade494,
@@ -1329,6 +1397,7 @@ const chaeronea338Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
+  marcusFuriusCamillus,
   gelon,
   brennus,
   epaminondas,
@@ -1453,6 +1522,7 @@ const lade494Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
+  veii396Place,
   himera480Place,
   allia387Place,
   lade494Place,
@@ -1480,6 +1550,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
+  { lineId: 'veii_396_place', eventId: 'veii_396', at: 0 },
   { lineId: 'himera_480_place', eventId: 'himera_480', at: 0 },
   { lineId: 'allia_387_place', eventId: 'allia_387', at: 0 },
   { lineId: 'lade_494_place', eventId: 'lade_494', at: 0 },
