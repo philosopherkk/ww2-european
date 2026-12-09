@@ -228,6 +228,9 @@ import {
   sanSebastian1813,
   thomasGraham,
   louisEmmanuelRey,
+  tarbes1814,
+  tarbesToulouse1814,
+  tarbes1814Links,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -767,6 +770,16 @@ const round18: EraEpisode = {
   links: [...gingindlovu1879Links],
 };
 
+const round19: EraEpisode = {
+  id: 'long-nineteenth-round19',
+  title: 'Tarbes',
+  monthLabel: 'March 1814',
+  events: [tarbes1814],
+  lines: [tarbesToulouse1814],
+  figures: [],
+  links: [...tarbes1814Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19] as EraEpisode[],
 };

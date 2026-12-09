@@ -3999,19 +3999,25 @@ export const toulouse1814: EraEvent = {
 
 export const toulouse1814Place: EraLine = {
   id: 'toulouse_1814_place',
-  name: 'Toulouse',
-  from: '1814-04-10',
+  name: 'Orthez to Toulouse',
+  from: '1814-02',
   to: '1814-04-10',
   domain: 'land',
-  routeKind: 'site',
-  mover: 'Britain',
-  summary: 'On 10 April 1814 the Marquess of Wellington’s British, Portuguese, and Spanish troops fought Marshal Soult at Toulouse in south-western France.',
-  waypoints: [{ name: 'Toulouse', lat: 43.6044638, lng: 1.4442433 }],
+  routeKind: 'march',
+  mover: 'France',
+  summary: 'After his defeat at Orthez, Marshal Soult marched by Saint-Gaudens to Toulouse, where the Marquess of Wellington fought him on 10 April 1814.',
+  waypoints: [
+    { name: 'Orthez', lat: 43.4874963, lng: -0.7738363 },
+    { name: 'Saint-Gaudens', lat: 43.1077682, lng: 0.7247218 },
+    { name: 'Toulouse', lat: 43.6044638, lng: 1.4442433 },
+  ],
   sources: toulouse1814.sources,
 };
 
 export const toulouse1814Links: EraLink[] = [
   { lineId: 'toulouse_1814_place', eventId: 'toulouse_1814', at: 0 },
+  { lineId: 'toulouse_1814_place', eventId: 'toulouse_1814', at: 1 },
+  { lineId: 'toulouse_1814_place', eventId: 'toulouse_1814', at: 2 },
 ];
 
 export const ciudadRodrigo1812: EraEvent = {
@@ -4155,19 +4161,23 @@ export const lalSingh: EraFigure = {
 
 export const ferozeshah1845Place: EraLine = {
   id: 'ferozeshah_1845_place',
-  name: 'Ferozeshah',
-  from: '1845-12-21',
-  to: '1845-12-22',
+  name: 'Mudki to Ferozeshah',
+  from: '1845-12-18',
+  to: '1845-12-21',
   domain: 'land',
-  routeKind: 'site',
-  mover: 'Britain',
-  summary: 'On 21 and 22 December 1845 Sir Hugh Gough and Sir Henry Hardinge fought Lal Singh and Tej Singh at the village of Ferozeshah in the Punjab.',
-  waypoints: [{ name: 'Ferozeshah', lat: 30.8794539, lng: 74.7876219 }],
+  routeKind: 'march',
+  mover: 'Sikh Empire',
+  summary: 'After the fight at Mudki on 18 December 1845, Lal Singh’s Sikh army left that field and was next at Ferozeshah, where the British attack opened on 21 December.',
+  waypoints: [
+    { name: 'Mudki', lat: 30.7800562, lng: 74.8817217 },
+    { name: 'Ferozeshah', lat: 30.8794539, lng: 74.7876219 },
+  ],
   sources: ferozeshah1845.sources,
 };
 
 export const ferozeshah1845Links: EraLink[] = [
   { lineId: 'ferozeshah_1845_place', eventId: 'ferozeshah_1845', at: 0 },
+  { lineId: 'ferozeshah_1845_place', eventId: 'ferozeshah_1845', at: 1 },
 ];
 
 export const mudki1845: EraEvent = {
@@ -4536,3 +4546,58 @@ export const louisEmmanuelRey: EraFigure = {
     { url: 'https://www.britishbattles.com/peninsular-war/storming-of-san-sebastian/', publisher: 'British Battles' },
   ],
 };
+
+export const tarbes1814: EraEvent = {
+  id: 'tarbes_1814',
+  date: '1814-03-20',
+  precision: 'day',
+  title: 'Battle of Tarbes',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Britain', 'Portugal', 'Spain', 'France'],
+  figures: ['duke_of_wellington', 'soult'],
+  note: 'One page calls the fight a rearguard action and places Tarbes in Basses-Pyrénées. The other calls it an action at Tarbes in south-western France and does not print that department. Troop counts differ and are omitted. Both date the action 20 March 1814 and send Soult on from Tarbes toward Toulouse.',
+  mapNote: 'Tarbes in south-western France, where Marshal Soult’s army fought the Marquess of Wellington on 20 March 1814 and then headed toward Toulouse.',
+  levels: {
+    primary: {
+      cause: 'The Marquess of Wellington led British, Portuguese, and Spanish troops against Marshal Soult’s French army at Tarbes in south-western France.',
+      what: 'On 20 March 1814 those troops fought Soult’s army at Tarbes, and the French force then moved on toward Toulouse.',
+      consequence: 'Soult withdrew through Tarbes and headed for Toulouse, so Wellington’s advance had pushed the French army off that town.',
+    },
+    secondary: {
+      cause: 'In the closing season of the Peninsular War, Wellington’s British, Portuguese, and Spanish regiments were pressing the French army Soult still directed in the south-west of France. Tarbes lay on the route that army was using. Wellington brought his host up to the town rather than leave the French to pass it unfought. The collision was a chosen action on that route, not a chance meeting of stray patrols.',
+      what: 'The fighting belonged to 20 March 1814, in and around Tarbes. Wellington’s regiments closed on the French positions Soult had drawn up there. French soldiers answered, and the struggle occupied the day. When the firing died, those soldiers were no longer holding the town as a standing defence. The day’s course is that attack, and the French movement that followed it toward Toulouse.',
+      consequence: 'By nightfall on 20 March the French army had passed through Tarbes and turned east for Toulouse. Wellington’s host was the side that had forced the action. Soult did not come back to defend the town. The result is a French departure from Tarbes and a continued march toward Toulouse. The war in the south-west of France did not finish on that evening.',
+    },
+    university: {
+      cause: 'Wellington’s coalition had already carried the fighting out of Spain and into southern France, and Soult was the marshal expected to slow that advance. Tarbes gave him a town at which a French force could stand across the line of march. On 20 March 1814 Wellington chose to bring on a battle there instead of slipping past the place. British, Portuguese, and Spanish contingents formed the attacking side, and the French command remained Soult’s. Forcing a fight at the town, rather than leaving the road uncontested, is the decision that produced the action.',
+      what: 'Throughout 20 March 1814 the coalition regiments pressed the French array at Tarbes. Wellington directed the attack and Soult directed the defence. It was a day’s battle at a town, neither a siege of a fortress nor a brush of a few files. As the light failed, the French troops were giving ground. The date records that engagement and the opening of Soult’s movement away from Tarbes toward Toulouse, the next city on the road his army then took.',
+      consequence: 'Soult did not keep Tarbes. His army left the town and took the road east toward Toulouse, getting clear of the stronger coalition force for the moment. Wellington had the success of the day, and the French stand had failed. That success is not the capture of Toulouse, which still lay ahead of the column. What 20 March 1814 stores is the loss of Tarbes and the French march toward the city. The campaign in southern France went on after the town was given up.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Tarbes', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-tarbes/', publisher: 'British Battles' },
+  ],
+};
+
+export const tarbesToulouse1814: EraLine = {
+  id: 'tarbes_toulouse_1814',
+  name: 'Tarbes to Toulouse',
+  from: '1814-03-20',
+  to: '1814-03-20',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'France',
+  summary: 'On 20 March 1814 Marshal Soult’s French army fought the Marquess of Wellington at Tarbes and then headed east toward Toulouse.',
+  waypoints: [
+    { name: 'Tarbes', lat: 43.2328580, lng: 0.0781021 },
+    { name: 'Toulouse', lat: 43.6044638, lng: 1.4442433 },
+  ],
+  sources: tarbes1814.sources,
+};
+
+export const tarbes1814Links: EraLink[] = [
+  { lineId: 'tarbes_toulouse_1814', eventId: 'tarbes_1814', at: 0 },
+  { lineId: 'tarbes_toulouse_1814', eventId: 'tarbes_1814', at: 1 },
+];
