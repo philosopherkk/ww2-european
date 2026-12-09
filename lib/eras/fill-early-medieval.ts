@@ -3020,3 +3020,148 @@ export const hughCapet: EraFigure = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
 };
+
+
+export const siegeOfParis845: EraEvent = {
+  id: 'siege_of_paris_845',
+  date: '0845',
+  precision: 'year',
+  title: 'Vikings sack Paris',
+  kind: 'siege',
+  fronts: ['france_and_low_countries'],
+  countries: ['Franks', 'Vikings'],
+  figures: [],
+  note: 'The siege narrative dates a start to 28 or 29 March, names a chieftain Reginherus, possibly the saga figure Ragnar, gives 120 ships, and says Charles the Bald paid 7,000 livres before the raiders withdrew. The chronology records only that Vikings, called Norsemen, sacked Paris in 845. The day, the chieftain, the ships, the ransom, and the king stay out of the year.',
+  mapNote: 'Paris, the city Vikings, also called Norsemen, sacked in 845.',
+  levels: {
+    primary: {
+      cause: 'In 845 Viking raiders, also called Norsemen, struck Paris and sacked the city in the course of that raid.',
+      what: 'The sack of Paris is the event of 845. Norsemen took the city, and the Viking attack ended with Paris in their hands for the raid.',
+      consequence: 'Paris stood sacked after the raid. Viking force had entered the city in 845, and the Norsemen had carried the sack through.',
+    },
+    secondary: {
+      cause: 'During 845 a band of Norse warriors fell on the town of Paris and seized it. Those warriors are the Vikings of the year, and the notice of the sack also gives them the name Norsemen. The action is local and urban. The town itself was the object of the attack, and the seizure of Paris is what that year records. Norsemen and Vikings are the raiders, and the sack is their deed in the city.',
+      what: 'Seizure took the form of a sack. Paris was plundered once the attackers were inside, and the town passed under them for the raid. Viking strength, named also as Norsemen, was spent on the city rather than on an empty field outside it. By the end of 845 the sack had been carried through, and Paris was a city that had been taken and stripped.',
+      consequence: 'The outcome is a plundered town. Paris in 845 had undergone a Norse sack, and the raiders had completed the taking. The year stands for that blow to the city. Viking success at Paris is the result, with Norsemen holding the town for the attack and the sack finished.',
+    },
+    university: {
+      cause: 'The attack remembered for 845 is a Viking sack of Paris, carried out by raiders whom the year also calls Norsemen. Its weight lies in the target. They struck the city. Urban seizure is the character of the event: warriors entered Paris and the sack followed. The report that fixes this year names the town itself as the place taken. Paris is therefore both scene and prize, and 845 is the date of that taking.',
+      what: 'What the year contains is the sack. Norsemen plundered Paris, and the city passed into the hands of the Viking force for the length of the raid. The action reads as occupation joined to pillage, a town stripped because the attackers had got inside it. No field battle outside the walls is required to name the event. The military fact is the seizure of Paris in 845, completed as a sack by the same Norse warriors the year calls Vikings.',
+      consequence: 'Once the sack was finished, Paris had been plundered and the raid had done its work. The consequence is the condition of the city after Norsemen took it in 845: a town that had suffered a Viking sack. The attackers’ success is local to that raid. Paris is the place the success marks, and the year is the date attached to the blow. Later seasons of war at the same city are another story. This result stands on the sack alone.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Siege_of_Paris_(845)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const siegeOfConstantinople941: EraEvent = {
+  id: 'siege_of_constantinople_941',
+  date: '0941',
+  precision: 'year',
+  title: 'Igor attacks Constantinople',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire', 'Rus'],
+  figures: ['igor_of_kiev'],
+  note: 'The chronology calls him Duke of Kiev and says a second attempt in 944 failed as well. The war page calls him Igor of Kiev, places the fighting at Constantinople, equates that city with modern Istanbul, and treats a further offensive in 944 as a success that ended in a treaty. Greek fire, a landing in Bithynia, the month of May, and counted ships are in the war page only. The year kept here is the defeated attack of 941.',
+  mapNote: 'Constantinople, where Igor of Kiev’s fleet was defeated in a naval attack in 941.',
+  levels: {
+    primary: {
+      cause: 'In 941 Igor of Kiev launched a naval attack on the city of Constantinople.',
+      what: 'Greek forces defeated his fleet. The naval assault on Constantinople was driven off in 941, and the attack failed.',
+      consequence: 'Constantinople was not taken. Igor’s fleet had been beaten, and the city remained beyond the raiders in 941.',
+    },
+    secondary: {
+      cause: 'The sea attack of 941 was Igor’s. He ruled from Kiev, and he sent a fleet against Constantinople. The offensive was naval, directed at that city, and it belongs to 941. Greeks held the place he attacked, and the ships he launched were the instrument of the assault.',
+      what: 'Defenders met the fleet and beat it. The ships were driven off, and the naval attack failed to break into Constantinople. Igor’s assault ended as a repulse. Greeks defeated the force he brought to the city in 941, and the fighting did not hand him the city he had come to take.',
+      consequence: 'Constantinople remained untaken when the fleet had been turned back. The failure of 941 belongs to Igor: a naval offensive defeated, and the city still holding. The Greeks kept Constantinople. His attack had been repulsed, and the year closed on that defeat at the city.',
+    },
+    university: {
+      cause: 'Command of the offensive sits with Igor of Kiev. In 941 he launched ships against Constantinople, and the attack was a naval one aimed at the city. The cause is that decision to strike Constantinople from the water, with a fleet as the weapon and the year 941 as the season. Kiev marks the ruler who sent the force. Constantinople marks the city he meant to reach. The season of the assault is 941, and the weapon is the fleet he launched.',
+      what: 'The fleet was defeated. Greeks drove the ships off, and the naval assault on Constantinople failed. Igor did not take the city. The engagement of 941 is a repulse before the city he had attacked, a beating of the force he had brought by sea. Defenders held. The action is the failure of that assault. What the year shows is a fleet turned back from Constantinople.',
+      consequence: 'The political result is a city that stayed in Greek hands. Constantinople was not conquered in 941, and Igor’s naval attack ended in defeat. The city he had assailed stayed out of his hands. A beaten fleet is the military residue of the year. His rule at Kiev continued without this prize. The consequence that stands alone is the failed assault and an untaken Constantinople.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Siege_of_Constantinople_(941)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const igorOfKiev: EraFigure = {
+  id: 'igor_of_kiev',
+  name: 'Igor',
+  role: 'ruler',
+  country: 'Kiev',
+  allegiance: 'Rus',
+  note: 'The chronology styles him Duke of Kiev. The war page styles him Igor of Kiev. A second voyage in 944 is a failure in the chronology and a success that ended in a treaty on the war page, so the life omits it.',
+  bio: {
+    primary: 'Igor of Kiev led the naval attack on Constantinople in 941. The Greeks defeated his fleet, and the city was not taken.',
+    secondary: 'Igor of Kiev commanded the fleet that attacked Constantinople in 941. He is the ruler behind that naval offensive, and the Greeks defeated the ships he had sent. The assault did not take the city. His part in the year is the launch of the attack and the failure that followed, when the defenders drove his fleet away from Constantinople.',
+    university: 'Igor stands as the Kievan ruler who sent a fleet against Constantinople in 941 and did not take it. The attack was naval. Greeks defeated the ships, and the city stayed untaken. His life, on the points the year repeats, is command of that failed assault: he launched the offensive, the defenders drove the fleet off, and Constantinople remained beyond him. The life is that command, that defeat, and the city he did not take.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Siege_of_Constantinople_(941)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const arnulfRome896: EraEvent = {
+  id: 'arnulf_rome_896',
+  date: '0896',
+  precision: 'year',
+  title: 'Arnulf is crowned emperor in Rome',
+  kind: 'succession',
+  fronts: ['italy'],
+  countries: ['East Francia'],
+  figures: ['arnulf_of_carinthia'],
+  note: 'The royal life dates the crowning to 22 February 896 and calls the title emperor, conferred in Rome after he invaded Italy again. The chronology calls him Arnulf of Germany, says he captured Rome, and styles the title Holy Roman Emperor. The day, the capture, and the words Holy Roman stay out of the year.',
+  mapNote: 'Rome, where Pope Formosus crowned Arnulf emperor in 896.',
+  levels: {
+    primary: {
+      cause: 'In 896 Arnulf invaded Italy and reached Rome, where an imperial crowning awaited him.',
+      what: 'Pope Formosus crowned Arnulf emperor in the city of Rome during 896, after the invasion of Italy.',
+      consequence: 'Arnulf held the imperial title from that crowning. Rome in 896 was where Pope Formosus made him emperor.',
+    },
+    secondary: {
+      cause: 'Arnulf brought an invasion of Italy to Rome in 896. The road ended in the city, and the act the year records there is an imperial crowning. Pope Formosus was the pope who performed it. Italy was the land he entered, and Rome was the city at the end of that invasion.',
+      what: 'The rite took place in Rome. Pope Formosus crowned Arnulf emperor in 896, inside the city the invasion had reached. The man who had entered Italy received the imperial title from the pope there. The act is a crowning, and the setting is Rome in that year.',
+      consequence: 'From the crowning, Arnulf was emperor. The title was conferred in Rome in 896, by Pope Formosus. An Italian invasion had produced an imperial rank. The political result is that new dignity, fixed to the city and to the year of the rite.',
+    },
+    university: {
+      cause: 'The imperial crowning of 896 grew out of an invasion of Italy. Arnulf entered that country and the road brought him to Rome. The cause is the arrival in the city where the pope could crown him. Pope Formosus is the bishop attached to the rite. Rome is the setting the year requires. The event is Arnulf’s Italian campaign reaching Rome in 896, with the crowning as its point.',
+      what: 'On the ground of that arrival, Pope Formosus crowned Arnulf emperor. The ceremony belongs to 896 and to Rome. The man who had invaded Italy stood in the city as the person the pope crowned. The date is the year of the rite. Rome is the city of the act. The content is the grant of the imperial title to Arnulf by Pope Formosus. The bishop performed that crowning inside the city.',
+      consequence: 'From that rite Arnulf held the empire. The crowning in Rome in 896, at the hands of Pope Formosus, is what added the higher title. He had entered Italy as an invader. He stood, after the ceremony, as emperor. The political result is that rank, tied to this city and this year. The dignity and the place are the consequence. Rome in that year is where the new rank began.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Arnulf_of_Carinthia',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};

@@ -104,6 +104,10 @@ import {
   rollo,
   hughCapet987,
   hughCapet,
+  siegeOfParis845,
+  siegeOfConstantinople941,
+  igorOfKiev,
+  arnulfRome896,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -1356,6 +1360,75 @@ const roundFortyFour: EraEpisode = {
   links: [],
 };
 
+const paris845Place: EraLine = {
+  id: 'paris_845_place',
+  name: 'Paris',
+  from: '0845',
+  to: '0845',
+  domain: 'land',
+  mover: 'Vikings',
+  routeKind: 'site',
+  summary: 'In 845 Vikings, also called Norsemen, sacked the city of Paris.',
+  waypoints: [{ name: 'Paris', lat: 48.8534951, lng: 2.3483915 }],
+  sources: siegeOfParis845.sources,
+};
+
+const roundFortyFive: EraEpisode = {
+  id: 'paris-845',
+  title: 'The Viking Sack of Paris',
+  monthLabel: 'Year 845',
+  events: [siegeOfParis845],
+  lines: [paris845Place],
+  figures: [],
+  links: [{ lineId: 'paris_845_place', eventId: 'siege_of_paris_845', at: 0 }],
+};
+
+const constantinople941Place: EraLine = {
+  id: 'constantinople_941_place',
+  name: 'Constantinople',
+  from: '0941',
+  to: '0941',
+  domain: 'sea',
+  mover: 'Rus',
+  routeKind: 'site',
+  summary: 'In 941 Igor’s fleet attacked Constantinople and the Greeks drove it off.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: siegeOfConstantinople941.sources,
+};
+
+const roundFortySix: EraEpisode = {
+  id: 'constantinople-941',
+  title: 'Igor at Constantinople',
+  monthLabel: 'Year 941',
+  events: [siegeOfConstantinople941],
+  lines: [constantinople941Place],
+  figures: [igorOfKiev],
+  links: [{ lineId: 'constantinople_941_place', eventId: 'siege_of_constantinople_941', at: 0 }],
+};
+
+const rome896Place: EraLine = {
+  id: 'rome_896_place',
+  name: 'Rome',
+  from: '0896',
+  to: '0896',
+  domain: 'land',
+  mover: 'East Francia',
+  routeKind: 'site',
+  summary: 'In 896 Pope Formosus crowned Arnulf emperor in Rome.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: arnulfRome896.sources,
+};
+
+const roundFortySeven: EraEpisode = {
+  id: 'rome-896',
+  title: 'Arnulf Crowned in Rome',
+  monthLabel: 'Year 896',
+  events: [arnulfRome896],
+  lines: [rome896Place],
+  figures: [arnulfOfCarinthia],
+  links: [{ lineId: 'rome_896_place', eventId: 'arnulf_rome_896', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven] as EraEpisode[],
 };
