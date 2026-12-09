@@ -4026,3 +4026,221 @@ export const torgau1760Place: EraLine = {
 export const torgau1760Links: EraLink[] = [
   { lineId: 'torgau_1760_place', eventId: 'torgau_1760', at: 0 },
 ];
+
+
+export const worcester1651: EraEvent = {
+  id: 'worcester_1651',
+  date: '1651-09-03',
+  precision: 'day',
+  title: 'Battle of Worcester',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England', 'Scotland'],
+  figures: ['oliver_cromwell', 'charles_ii', 'david_leslie'],
+  note: 'Wikipedia and British Battles both date the battle 3 September 1651 and place it in and around Worcester. Both give Cromwell about 28,000 men and Charles II about 16,000. Wikipedia says Charles escaped capture. British Battles adds a flight towards France. British Battles names Sir David Leslie as commander of the Scottish contingent. Wikipedia calls him the commander of the Scots and says he preferred to fight in Scotland while Charles insisted on England. The casualty totals differ, so none are stated here.',
+  mapNote: 'Worcester, the Severn city in the west of England where Cromwell’s parliamentary army defeated Charles II’s royalists on 3 September 1651.',
+  levels: {
+    primary: {
+      cause: 'Charles II led a largely Scottish royalist army into England, and Oliver Cromwell brought a parliamentary army against it.',
+      what: 'On 3 September 1651 the armies fought in and around the city of Worcester. Cromwell had about 28,000 men, and Charles about 16,000.',
+      consequence: 'Cromwell’s army defeated the royalists and took the city. Charles II escaped, and his campaign in England was over.',
+    },
+    secondary: {
+      cause: 'Charles II entered England in 1651 at the head of a host raised chiefly among Scots. That host remained the smaller one, about 16,000 against the parliamentary numbers under Cromwell. Parliamentary commanders did not wait. Cromwell carried the contest into the west and brought it to a halt at Worcester, on the Severn.',
+      what: 'The meeting fell on the third day of September. Defenders occupied Worcester and the ground immediately outside it. The incoming force was the larger, some 28,000 beside some 16,000. Its leader directed the pressure on the town. By the end of the day the smaller body had been beaten, and the town was no longer in royalist hands.',
+      consequence: 'The attempt to raise England from that western town had failed. The king got clear of the field, yet the host he had brought south did not survive as an army. Parliamentary regiments remained in possession, and the march out of Scotland had no second chapter.',
+    },
+    university: {
+      cause: 'The 1651 campaign put Charles II on the road into England with men recruited in Scotland. He did not collect a following large enough to match the parliamentary regiments. Cromwell, the senior parliamentary commander then in the field, shifted those regiments westward and compelled a fight before the incomers could grow. Worcester, on the Severn in the west of the country, was where that fight opened. The king stood with the smaller number. Cromwell stood with the larger.',
+      what: 'The third of September opened the combat in and about the town. Royalist parties held the city and the ground around it. Parliamentary troops, counted near 28,000 against a royalist return near 16,000, were handled by Cromwell in person, while the king stayed with the lesser number. The pressure fell on Worcester itself. When the day closed, the lesser number had lost the place, and the town was no longer a royalist post.',
+      consequence: 'Worcester passed to the parliamentary army. The king slipped away, so Charles himself was not taken, but the armed following that had carried him into England ceased to be a force in the field. Cromwell kept the town his regiments had attacked. The march which had left Scotland ended in that loss of the city, with the leader alive and his men no longer an army.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Worcester', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/battle-of-worcester/', publisher: 'British Battles' },
+  ],
+};
+
+export const charlesIi: EraFigure = {
+  id: 'charles_ii',
+  name: 'Charles II',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and British Battles both give him command of the army of about 16,000 defeated at Worcester on 3 September 1651, and both say he was not captured. British Battles adds that he fled towards France.',
+  bio: {
+    primary: 'Charles II led the royalist army of about 16,000 that Oliver Cromwell defeated at Worcester on 3 September 1651, and he escaped after the defeat.',
+    secondary: 'Charles II was the king at the head of the largely Scottish host which entered England in 1651. On 3 September he stood with that host at Worcester, about 16,000 men against Cromwell’s larger parliamentary force. The city was lost. He himself was not taken. The life is his command of the beaten army and his escape from the city.',
+    university: 'The king who carried a Scottish-raised following into England in 1651 is Charles II. Worcester, on 3 September, is where Cromwell’s larger force, about 28,000, broke the smaller one he had brought, about 16,000. He remained with his men through the day and left the city once resistance inside it had fallen. Capture did not follow. What this life keeps is that command, that loss, and his getting clear of Worcester.',
+  },
+  sources: worcester1651.sources,
+};
+
+export const davidLeslie: EraFigure = {
+  id: 'david_leslie',
+  name: 'David Leslie',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Royalists',
+  note: 'British Battles says Sir David Leslie commanded the Scottish contingent at Worcester. Wikipedia calls him the commander of the Scots and says he wanted to fight in Scotland, while Charles insisted on invading England.',
+  bio: {
+    primary: 'David Leslie commanded the Scottish contingent with Charles II at Worcester, where Cromwell won on 3 September 1651.',
+    secondary: 'David Leslie commanded the Scots in the army Charles II led to Worcester. On 3 September 1651 that army was defeated there by Cromwell’s parliamentary force. Leslie’s place was at the head of the Scottish contingent beside the king. The city was lost and the king was not taken. This life is that command on the day the royalist army ceased to hold Worcester.',
+    university: 'Leslie is the officer set over the Scots who stood with Charles II in the 1651 campaign. At Worcester on 3 September he was named with that army when Cromwell’s regiments took the city. The day left the force he served beaten, and the king free of capture. This life is his place at the head of those Scots in the city fight, beside the king who led the whole royalist body and then got away.',
+  },
+  sources: worcester1651.sources,
+};
+
+export const worcester1651Place: EraLine = {
+  id: 'worcester_1651_place',
+  name: 'Worcester',
+  from: '1651-09-03',
+  to: '1651-09-03',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Parliament',
+  summary: 'On 3 September 1651 Oliver Cromwell’s parliamentary army defeated Charles II’s royalists in and around the city of Worcester.',
+  waypoints: [{ name: 'Worcester', lat: 52.1911849, lng: -2.2206585 }],
+  sources: worcester1651.sources,
+};
+
+export const worcester1651Links: EraLink[] = [
+  { lineId: 'worcester_1651_place', eventId: 'worcester_1651', at: 0 },
+];
+
+export const falkirk1746: EraEvent = {
+  id: 'falkirk_1746',
+  date: '1746-01-17',
+  precision: 'day',
+  title: 'Battle of Falkirk',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Britain', 'Jacobites'],
+  figures: ['charles_edward_stuart', 'henry_hawley'],
+  note: 'Wikipedia and British Battles both date the battle 17 January 1746 and send Hawley’s army from Edinburgh to Falkirk while the Jacobites besieged Stirling Castle. British Battles marks 17 January as old style and equates it with 28 January new style. Wikipedia calls the result a Jacobite victory. British Battles describes the royal army leaving for Edinburgh. Wikipedia also mentions snow. British Battles mentions heavy rain. The printed strengths differ, so none are stated here.',
+  mapNote: 'Hawley’s royal army marched from Edinburgh to Falkirk, and on 17 January 1746 it met Prince Charles’s Jacobites there.',
+  levels: {
+    primary: {
+      cause: 'Jacobites were besieging Stirling Castle, and Henry Hawley marched a royal army north from Edinburgh to relieve it.',
+      what: 'On 17 January 1746 Hawley’s men met Prince Charles’s Jacobites at Falkirk, after the march from Edinburgh.',
+      consequence: 'Hawley’s army left the moor and went back towards Edinburgh. The Jacobites were not driven off Falkirk.',
+    },
+    secondary: {
+      cause: 'Early in 1746 Prince Charles’s army sat before Stirling Castle. Henry Hawley, commanding the royal troops in Scotland, drew his column out of Edinburgh and took the road towards that siege. Falkirk lay on the approach, and the collision came there rather than under the castle itself. The relief column and the Jacobite host met at the town.',
+      what: 'The day was 17 January 1746. Prince Charles was with the Jacobite army. Hawley commanded the royal troops who had come up from Edinburgh. They met on the ground by Falkirk in heavy rain and late in the day. A Jacobite charge broke part of the royal line. Another part kept its order and then stepped back.',
+      consequence: 'The royal column left its camp and made for Edinburgh, Hawley with it. Cumberland afterwards took the command Hawley had held. The Jacobites were not driven off the ground by the town, and they did not destroy the column on the road back.',
+    },
+    university: {
+      cause: 'Stirling Castle was under Jacobite siege in the first weeks of 1746, and that siege was the reason a royal column moved at all. Hawley, the officer then set over the government troops in Scotland, left Edinburgh and marched north to raise it. He did not reach the castle. The town where Prince Charles’s army found him was Falkirk, on the way. The battle is that interrupted relief, not an assault on the fortress.',
+      what: '17 January 1746 is the day. Charles’s followers and Hawley’s infantry and dragoons met beside Falkirk. Rain and the late hour hampered the royal formation. A Jacobite charge drove part of Hawley’s line. Other royal battalions stood their ground and then retired in order. The fighting was brief. Visibility was poor, and the royal army did not stay on the field. Prince Charles stood with the Jacobite army, and Hawley stood with the royal troops.',
+      consequence: 'The royal column set off again for Edinburgh, this time returning rather than advancing. Hawley led that return. Cumberland was soon given the command Hawley left. The Jacobite army did not scatter the retiring column on the road. Falkirk marks a failed relief, and the rising was not finished by the fight at the town. Cumberland took over only after that return to the capital.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Falkirk_Muir', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/jacobite-rebellion/battle-of-falkirk/', publisher: 'British Battles' },
+  ],
+};
+
+export const henryHawley: EraFigure = {
+  id: 'henry_hawley',
+  name: 'Henry Hawley',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'Wikipedia and British Battles both give him command of the royal army that marched from Edinburgh and fought at Falkirk on 17 January 1746, then returned towards Edinburgh. British Battles marks that day as old style.',
+  bio: {
+    primary: 'Henry Hawley led the royal army from Edinburgh to Falkirk and met Prince Charles’s Jacobites there on 17 January 1746.',
+    secondary: 'Henry Hawley commanded the royal troops in Scotland in January 1746. He marched them from Edinburgh towards the Jacobite siege of Stirling Castle and met Prince Charles’s army at Falkirk on the 17th. After the fight he took his men back to Edinburgh. Cumberland soon held the command that had been his. The life is that march, that day, and the return.',
+    university: 'Hawley is the lieutenant-general who held the government command in Scotland when the Jacobites besieged Stirling Castle. His column left Edinburgh to raise that siege and was brought to battle at Falkirk on 17 January 1746, before it reached the castle. Heavy rain and a late hour, and a Jacobite charge, undid much of his line, though part of it retired in order. He then led the survivors back to Edinburgh. Cumberland’s arrival ended his tenure of that command. What remains is the relieving march he began and did not complete.',
+  },
+  sources: falkirk1746.sources,
+};
+
+export const edinburghFalkirk1746: EraLine = {
+  id: 'edinburgh_falkirk_1746',
+  name: 'Edinburgh to Falkirk',
+  from: '1746-01',
+  to: '1746-01-17',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Britain',
+  summary: 'In January 1746 Henry Hawley marched from Edinburgh to Falkirk, and on 17 January his royal army met Prince Charles’s Jacobites there.',
+  waypoints: [
+    { name: 'Edinburgh', lat: 55.9533456, lng: -3.1883749 },
+    { name: 'Falkirk', lat: 55.9991959, lng: -3.7843760 },
+  ],
+  sources: falkirk1746.sources,
+};
+
+export const edinburghFalkirk1746Links: EraLink[] = [
+  { lineId: 'edinburgh_falkirk_1746', eventId: 'falkirk_1746', at: 0 },
+  { lineId: 'edinburgh_falkirk_1746', eventId: 'falkirk_1746', at: 1 },
+];
+
+export const vellinghausen1761: EraEvent = {
+  id: 'vellinghausen_1761',
+  date: '1761-07-15',
+  precision: 'day',
+  title: 'Battle of Vellinghausen',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Britain', 'Hanover', 'France'],
+  figures: ['ferdinand_of_brunswick', 'prince_de_soubise', 'duc_de_broglie'],
+  note: 'Wikipedia dates the fighting 15 and 16 July 1761 at Vellinghausen, and also spells the village Villinghausen. British Battles heads the day as 15 July and describes a renewal at dawn on the 16th. Both place the fight by the Lippe and name Broglie and Soubise against Ferdinand of Brunswick. Both give allied losses of 1,400, Broglie’s of 4,700, and Soubise’s of 300. Wikipedia puts the allied strength near 65,000 and the French near 90,000. British Battles prints 65,000 against 92,000. British Battles styles Ferdinand an archduke. Wikipedia styles him prince and duke.',
+  mapNote: 'Vellinghausen, beside the Lippe in north-west Germany, where Ferdinand of Brunswick’s allied army defeated Broglie and Soubise in July 1761.',
+  levels: {
+    primary: {
+      cause: 'In July 1761 the Duc de Broglie and Soubise brought French armies against Ferdinand of Brunswick’s allies near the Lippe, hoping to push him off Lippstadt.',
+      what: 'The armies fought at Vellinghausen on 15 July, and Broglie renewed the attack the next morning. The two French generals did not act as one.',
+      consequence: 'The allied army held its ground. It lost about 1,400 men. Broglie’s loss was about 4,700, and Soubise lost about 300.',
+    },
+    secondary: {
+      cause: 'Western Germany in the summer of 1761 held an allied camp under Ferdinand of Brunswick, with British and Hanoverian regiments in it. Two French marshals, Broglie and Soubise, joined in order to make that camp give up an important town on their front. The town was Lippstadt. Their approach followed the Lippe, and the ground they chose to strike was the village of Vellinghausen.',
+      what: 'Broglie’s wing moved on the evening of 15 July. He struck the allied left between the Lippe and the Ahse. Soubise did not throw his own wing in with the same weight. At dawn the next day Broglie tried again and still waited for a full effort from his colleague. That effort did not come. Allied reinforcements crossed to the threatened flank and the French push stopped.',
+      consequence: 'Ferdinand remained on the ground he had chosen. Losses were uneven: about 1,400 on the allied side, about 4,700 in Broglie’s command, and about 300 with Soubise. The two French armies did not keep a single attack going. Lippstadt was not taken from the allies in this fight.',
+    },
+    university: {
+      cause: 'North-west Germany was the theatre, and the Lippe the river that framed it. Ferdinand of Brunswick kept an allied mixture of British, Hanoverian, Hessian and other German regiments in that country through 1761. Opposite him stood two French armies whose chiefs, the Duc de Broglie and Soubise, were marshals of the same grade. They did not combine their attacks. Their purpose, before the village fight, was to lever Ferdinand away from Lippstadt, the town they meant his camp to abandon.',
+      what: 'The first contact came on the evening of 15 July, when Broglie sent his people towards Vellinghausen and made progress against the allied left. Granby’s British troops, posted near that flank, kept their place and the evening push stalled. Through the night both sides fed more men into the line, and Ferdinand thinned his right to stiffen the left. Dawn on the 16th brought Broglie’s second attempt. Soubise answered with only a small effort on the far wing. A fresh allied body under Wolff then struck Broglie’s flank from beyond the Lippe, and the French on that wing gave way.',
+      consequence: 'The French attack ended without taking the village. Ferdinand’s army, about 65,000 and the smaller host, still held Vellinghausen. Losses fell heaviest on Broglie, about 4,700, beside about 300 in Soubise’s command, against about 1,400 allied casualties. The two marshals did not turn the day into a joint success. The village by the Lippe marks that missed cooperation, and the allied army was not forced off its river line.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Vellinghausen', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-vellinghausen/', publisher: 'British Battles' },
+  ],
+};
+
+export const ducDeBroglie: EraFigure = {
+  id: 'duc_de_broglie',
+  name: 'Duc de Broglie',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia and British Battles both give him command of a French army at Vellinghausen beside Soubise, and both give his loss as about 4,700. Ferdinand of Brunswick’s allies defeated that attack on 15 and 16 July 1761.',
+  bio: {
+    primary: 'The Duc de Broglie led a French army at Vellinghausen in July 1761, and Ferdinand of Brunswick’s allies defeated his attack.',
+    secondary: 'The Duc de Broglie was one of two French marshals before Vellinghausen in July 1761, the other being Soubise. He opened the fight on the evening of 15 July and renewed it at dawn on the 16th. Soubise did not match that effort. Ferdinand of Brunswick’s allies stopped the attack. Broglie’s loss was about 4,700 men. The life is his command of that failed wing.',
+    university: 'Broglie shared the French direction at Vellinghausen with Soubise, a marshal of equal rank. On 15 July 1761 he pushed towards the village by the Lippe and made ground against the allied left. The next morning he tried to finish the work, and Soubise still withheld a full attack. Wolff’s arrival on the flank, with Ferdinand’s strengthened left, drove his men back. About 4,700 of his command were casualties. The allied army was still at the village when his attack ended.',
+  },
+  sources: vellinghausen1761.sources,
+};
+
+export const vellinghausen1761Place: EraLine = {
+  id: 'vellinghausen_1761_place',
+  name: 'Vellinghausen',
+  from: '1761-07-15',
+  to: '1761-07-16',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Hanover',
+  summary: 'On 15 and 16 July 1761 Ferdinand of Brunswick’s allied army defeated the French under Broglie and Soubise at Vellinghausen on the Lippe.',
+  waypoints: [{ name: 'Vellinghausen', lat: 51.6651475, lng: 7.9833679 }],
+  sources: vellinghausen1761.sources,
+};
+
+export const vellinghausen1761Links: EraLink[] = [
+  { lineId: 'vellinghausen_1761_place', eventId: 'vellinghausen_1761', at: 0 },
+];
