@@ -68,13 +68,16 @@ import {
   manuelNoriega,
   mazarKabul2001,
   mogadishu1993,
+  nicolaeCeausescu,
   fallujah2004,
   mosul2014,
   srebrenica1995,
   ratkoMladic,
+  romania1989,
   maoZedong,
   margaretThatcher,
   portSaid1956,
+  pusan1950,
   prc1949,
   saddamHussein,
   saigon1975,
@@ -88,6 +91,7 @@ import {
   tiananmen1989,
   yomKippur1973,
   tsietsiMashinini,
+  vukovar1991,
   vladimirPutin,
   walterUlbricht,
   since1945PlacesFor,
@@ -249,7 +253,7 @@ const ukraine2022Link: EraLink = {
 
 const episode: EraEpisode = {
   id: 'since-1945-wars',
-  title: 'Hungary, Czechoslovakia, Cyprus, Chile, Grenada, Panama, Mogadishu, Sarajevo, Grozny, Belgrade, Kargil, Kigali, Srebrenica, New York, Fallujah, Mosul, Aleppo, Abbottabad, Iraq, Kabul, Ukraine, and Gaza',
+  title: 'Hungary, Czechoslovakia, Cyprus, Chile, Grenada, Panama, Mogadishu, Vukovar, Bucharest, Sarajevo, Grozny, Belgrade, Kargil, Kigali, Srebrenica, New York, Fallujah, Mosul, Aleppo, Abbottabad, Iraq, Kabul, Ukraine, and Gaza',
   monthLabel: 'November 1956 – October 2023',
   events: [
     hungary,
@@ -259,6 +263,8 @@ const episode: EraEpisode = {
     grenada1983,
     panama1989,
     mogadishu1993,
+    vukovar1991,
+    romania1989,
     sarajevo1992,
     belgrade1999,
     kargil1999,
@@ -292,7 +298,7 @@ const episode: EraEpisode = {
   ],
   lines: [
     ...SINCE_1945_LINES,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999']).lines,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'vukovar_1991', 'romania_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999']).lines,
     budapest1956Place,
     ukraine2022Place,
   ],
@@ -308,6 +314,7 @@ const episode: EraEpisode = {
     salvadorAllende,
     ronaldReagan,
     manuelNoriega,
+    nicolaeCeausescu,
     ratkoMladic,
     margaretThatcher,
     leopoldoGaltieri,
@@ -316,7 +323,7 @@ const episode: EraEpisode = {
   ],
   links: [
     ...SINCE_1945_LINKS,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999']).links,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'vukovar_1991', 'romania_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999']).links,
     budapest1956Link,
     ukraine2022Link,
   ],
@@ -354,12 +361,12 @@ const widerWorld: EraEpisode = {
 
 const chinaKoreaKuwait: EraEpisode = {
   id: 'since-1945-china-korea-kuwait',
-  title: 'China, Korea, Vietnam, Kuwait, the Gulf, and Hong Kong',
+  title: 'China, Korea, the Pusan Perimeter, Vietnam, Kuwait, the Gulf, and Hong Kong',
   monthLabel: 'October 1949 – July 1997',
-  events: [prc1949, koreanWar1950, chosin1950, sinoVietnamese1979, tiananmen1989, kuwait1990, desertStorm1991, hongKong1997],
-  lines: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'chosin_1950', 'tiananmen_1989', 'kuwait_1990', 'desert_storm_1991', 'hong_kong_1997']).lines,
+  events: [prc1949, koreanWar1950, pusan1950, chosin1950, sinoVietnamese1979, tiananmen1989, kuwait1990, desertStorm1991, hongKong1997],
+  lines: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'pusan_1950', 'chosin_1950', 'tiananmen_1989', 'kuwait_1990', 'desert_storm_1991', 'hong_kong_1997']).lines,
   figures: [maoZedong, harrySTruman, saddamHussein],
-  links: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'chosin_1950', 'tiananmen_1989', 'kuwait_1990', 'desert_storm_1991', 'hong_kong_1997']).links,
+  links: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'pusan_1950', 'chosin_1950', 'tiananmen_1989', 'kuwait_1990', 'desert_storm_1991', 'hong_kong_1997']).links,
 };
 
 const suezBerlinIndia: EraEpisode = {

@@ -2853,6 +2853,124 @@ export const sinoVietnamese1979: EraEvent = {
   ],
 };
 
+export const pusan1950: EraEvent = {
+  id: 'pusan_1950',
+  date: '1950-08',
+  precision: 'month',
+  title: 'United Nations forces hold the Pusan Perimeter',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['North Korea', 'South Korea', 'United States'],
+  figures: [],
+  note: 'Wikipedia dates the battle from 4 August to 18 September 1950 and gives strengths of about 140,000 United Nations troops and 98,000 North Korean troops. It also names Taegu, Masan, Pohang, and the Naktong River. The History.com account says the allies had been pushed to the Pusan Perimeter by early August and that they held through August and into September, and it does not print those days, strengths, or towns. Walton Walker is named on the Wikipedia page only, so no life is added. Douglas MacArthur already has a life. Wikipedia says the port is Busan, then spelled Pusan. History.com prints Pusan and does not print Busan.',
+  mapNote: 'Pusan, the south-eastern Korean city around which United Nations forces held a defensive line in August and September 1950.',
+  levels: {
+    primary: {
+      cause: 'North Korean columns had driven United Nations troops down the Korean peninsula in the weeks after the invasion of June 1950.',
+      what: 'In August 1950 the retreat ended on the Pusan Perimeter, a defence in the south-eastern corner of Korea around Pusan.',
+      consequence: 'Further attacks through August and into September failed to break that line, which held until the landing at Inchon on 15 September.',
+    },
+    secondary: {
+      cause: 'The summer drive from the north had pushed the allied army into a corner of the peninsula, the sea close behind it and little open ground left to trade for time. Reinforcement was still arriving, but the front itself had run out of room to fall back without giving up the last large foothold in the south.',
+      what: 'August 1950 is when that corner became the Pusan Perimeter, a defensive belt around Pusan. American, South Korean, and other United Nations units met repeated North Korean blows along it and stopped the advance from going any farther. The northern columns did not pass the belt.',
+      consequence: 'September did not bring a collapse of the belt. Northern attacks continued and still failed to punch through. The line stayed intact until a landing at Inchon on 15 September changed the campaign, after which the force inside the belt was no longer shut in.',
+    },
+    university: {
+      cause: 'By the opening of August the northern army’s long drive down the peninsula had crowded United Nations formations into the south-east. That was the ground on which they turned from retreat to a stand, with the campaign’s remaining room measured in a small corner of Korea rather than in the width of the country they had crossed since June. The June invasion had driven them into that corner.',
+      what: 'The stand is known as the Pusan Perimeter. Through the rest of August, and on into the following month, northern assaults struck that belt again and again. They did not break it, and they did not reach past Pusan. The defensive fight in that corner is the battle’s substance, a refusal to be pushed off the last ground. Pusan itself stayed in United Nations hands.',
+      consequence: 'Relief came from a landing elsewhere, not from a slow march back up the roads already lost. On 15 September forces came ashore at Inchon, and the shape of the campaign changed. The troops who had held the south-eastern belt were no longer contained by it, and the northern advance that had made the belt necessary was at an end. The belt had served its purpose.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Pusan_Perimeter', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/articles/inchon', publisher: 'History.com' },
+  ],
+};
+
+export const vukovar1991: EraEvent = {
+  id: 'vukovar_1991',
+  date: '1991-11-18',
+  precision: 'day',
+  title: 'Vukovar falls',
+  kind: 'siege',
+  fronts: ['balkans'],
+  countries: ['Croatia', 'Yugoslavia'],
+  figures: [],
+  note: 'Wikipedia dates the siege from 25 August to 18 November 1991 and calls the length 87 days. The encyclopedia page says the army had surrounded the town by late August and that the artillery assault lasted eighty-six days before the fall on 18 November. Those lengths are not used above. Wikipedia gives about 1,800 defenders and as many as 36,000 attackers, and it names Slobodan Milošević and Franjo Tuđman. The encyclopedia page does not give those strengths or those two presidents, so no life is added. People taken from the hospital and killed at a farm appear in both, but the counts of the dead are not the same, so no figure is used above. Osijek is the city police had come from on 2 May, not a stage of the assault.',
+  mapNote: 'Vukovar, the Danube town in eastern Croatia that fell on 18 November 1991 after the Yugoslav army and Serb paramilitaries took it.',
+  levels: {
+    primary: {
+      cause: 'As Yugoslavia split in 1991, the Yugoslav army and Serb paramilitary units pressed into eastern Slavonia, where Vukovar stood.',
+      what: 'On 18 November 1991 the siege ended. Vukovar fell, and the Croatian soldiers holding the town centre surrendered.',
+      consequence: 'Bombardment had ruined the town. People removed from the hospital were afterwards killed at a farm outside it.',
+    },
+    secondary: {
+      cause: 'Croatia’s separation from the federation had already turned the Danube frontier into a theatre of war by the late summer. Federal regulars ringed the river city and opened a long cannonade, with Serb paramilitary forces beside them. What had begun as a border crisis was now a full siege of a living municipality, and the guns did not lift.',
+      what: 'Local defenders kept the inner streets through the autumn weeks. On 18 November that resistance in the central quarter stopped. Croatian combatants there gave up their arms, and the attacking columns came in and occupied the city before the day was out.',
+      consequence: 'Little of the older streetscape was left standing after the cannonade. Captives who had sheltered in the medical wards were led away once the occupation began, and they were shot at a rural site just beyond the last buildings of the town.',
+    },
+    university: {
+      cause: 'Dissolution of the wider federation supplied the quarrel, yet this particular community on the Danube had a clock of its own. Federal troops, helped by armed parties raised in Serbia, invested the municipality in the late summer and kept artillery upon it week after week. Holding the eastern river bank mattered to the campaign they were running through Slavonia, so the place was not bypassed or left for later.',
+      what: 'The investment closed on 18 November 1991. Fighting inside the municipal centre ceased on that day. The Croatian combatants who were still there laid down their weapons, and the attackers stood in possession of Vukovar rather than halted on its outskirts. Occupation of the municipality, completed before nightfall, was the result, not a truce short of the houses. The surrender itself happened inside the town that day.',
+      consequence: 'A shattered municipality was what the bombardment left behind, with whole blocks reduced to wreckage. In the days after the capitulation, persons who had been inside the clinic were carried off and put to death on farmland past the houses. The killing belongs to the aftermath of the fall, once possession of the city had already passed to the attacking force. The clinic killings followed that change of possession.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Vukovar', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/vukovar', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const romania1989: EraEvent = {
+  id: 'romania_1989',
+  date: '1989-12-22',
+  precision: 'day',
+  title: 'Ceaușescu’s government falls',
+  kind: 'rising',
+  fronts: ['eastern_europe'],
+  countries: ['Romania'],
+  figures: ['nicolae_ceausescu'],
+  note: 'History.com dates the Timișoara shooting as three days before 22 December, which would be 19 December. Wikipedia places the army in Timișoara’s streets on 17 December, with gunfire that night. Neither day is used above. History.com says the couple were executed by a firing squad after a conviction for mass murder. Wikipedia says they were tried on charges of genocide and executed on Christmas Day 1989, and it names Târgoviște as the place of capture. The squad, the charges, and that town are not used above. Elena is named on the Wikipedia page. History.com says his wife, so the life does not depend on her given name. Victor Stănculescu is on the Wikipedia page only.',
+  mapNote: 'Bucharest, the capital Nicolae Ceaușescu fled by helicopter on 22 December 1989, the day his government fell.',
+  levels: {
+    primary: {
+      cause: 'The rising began in Timișoara, where the authorities fired on crowds, and the trouble then ran on towards Bucharest.',
+      what: 'On 22 December 1989 the army took the demonstrators’ side. Nicolae Ceaușescu’s government collapsed, and he left Bucharest by helicopter with his wife.',
+      consequence: 'The pair were captured and tried, then executed on 25 December 1989, closing 42 years of communist rule in Romania.',
+    },
+    secondary: {
+      cause: 'Unrest in the western city had been met with gunfire from the forces of order, and the deaths there did not stay a local story. Word of the shooting travelled across the country. The capital soon filled with people who had decided the regime must go, and the crisis moved from the provinces to the seat of power.',
+      what: 'The decisive day was 22 December 1989. Rank and file soldiers abandoned the dictator instead of dispersing the crowds. Demonstrators took the party headquarters in the capital, Nicolae Ceaușescu’s administration came apart, and he left Bucharest by helicopter with his wife.',
+      consequence: 'Flight from the capital did not save the couple. They were caught and brought before a court. After that swift trial they were put to death on Christmas Day 1989, and Romania’s communist government, in place for forty-two years, was finished.',
+    },
+    university: {
+      cause: 'What opened the December crisis was a provincial confrontation, armed authority against street protests in Timișoara. Shooting there produced casualties and did not exhaust the anger. Within a few days the same revolt had reached the city from which the country was governed, so that a local clash became a national rising against the man at the top. Bucharest, not the western city alone, decided the outcome.',
+      what: 'On 22 December 1989 the military in the capital changed sides and stood with the demonstrators. Crowds occupied the party building. The administration disintegrated on that day, and the ruler left with his wife aboard a helicopter from Bucharest. The government that had met the morning did not survive it. By nightfall the ruler was already gone from the party headquarters in the capital city.',
+      consequence: 'Capture followed the departure from the capital. A tribunal condemned the couple, and the sentence was carried out on 25 December 1989. Those deaths closed communist rule in Romania, a system that had lasted 42 years. The rising that had started in the west of the country ended, for the ruler and his wife, before that Christmas Day was over. His wife died with him.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Romanian_revolution', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/december-22/romanian-government-falls', publisher: 'History.com' },
+  ],
+};
+
+export const nicolaeCeausescu: EraFigure = {
+  id: 'nicolae_ceausescu',
+  name: 'Nicolae Ceaușescu',
+  role: 'ruler',
+  country: 'Romania',
+  allegiance: 'Romania',
+  note: 'History.com calls him ruler of Romania since 1965 and says he and his wife fled Bucharest by helicopter, were captured, and were executed by a firing squad on 25 December. Wikipedia says he became the country’s leader in 1965, that he fled the party headquarters in Bucharest by helicopter on 22 December, and that the couple were executed on Christmas Day 1989. The firing squad, the charges, and Târgoviște are not used above.',
+  bio: {
+    primary: 'Nicolae Ceaușescu had ruled Romania since 1965. On 22 December 1989 his government fell. He fled Bucharest by helicopter with his wife and was executed on 25 December.',
+    secondary: 'Nicolae Ceaușescu is the Romanian ruler the December collapse names. He had held power since 1965, through the last years of communist government. On 22 December 1989 the army abandoned him, his administration in Bucharest fell, and he left the capital by helicopter with his wife. A court then had the couple put to death on Christmas Day 1989.',
+    university: 'Ceaușescu’s role in this record is the leadership that ended in December 1989. He had been Romania’s ruler since 1965. On 22 December his administration in the capital disintegrated, he and his wife left Bucharest aboard a helicopter, and on 25 December 1989 they were executed. That flight and that death are the acts attached to his name. The rising removed the man who had governed the country, and communist rule of forty-two years ended with him.',
+  },
+  sources: romania1989.sources,
+};
+
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -3647,6 +3765,57 @@ const havana1959PlaceLinks: EraLink[] = [
   { lineId: 'havana_1959_place', eventId: 'havana_1959', at: 0 },
 ];
 
+const pusan1950Place: EraLine = {
+  id: 'pusan_1950_place',
+  name: 'Pusan',
+  from: '1950-08',
+  to: '1950-09',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United Nations',
+  summary: 'In August 1950 United Nations forces held a defensive line at Pusan, and they kept it until the landing at Inchon on 15 September.',
+  waypoints: [{ name: 'Pusan', lat: 35.1799528, lng: 129.0752365 }],
+  sources: pusan1950.sources,
+};
+
+const pusan1950PlaceLinks: EraLink[] = [
+  { lineId: 'pusan_1950_place', eventId: 'pusan_1950', at: 0 },
+];
+
+const vukovar1991Place: EraLine = {
+  id: 'vukovar_1991_place',
+  name: 'Vukovar',
+  from: '1991-11-18',
+  to: '1991-11-18',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Yugoslavia',
+  summary: 'On 18 November 1991 the Yugoslav army and Serb paramilitaries took Vukovar, and the Croatian soldiers in the town surrendered.',
+  waypoints: [{ name: 'Vukovar', lat: 45.3444094, lng: 19.0023760 }],
+  sources: vukovar1991.sources,
+};
+
+const vukovar1991PlaceLinks: EraLink[] = [
+  { lineId: 'vukovar_1991_place', eventId: 'vukovar_1991', at: 0 },
+];
+
+const bucharest1989Place: EraLine = {
+  id: 'bucharest_1989_place',
+  name: 'Bucharest',
+  from: '1989-12-22',
+  to: '1989-12-22',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Romania',
+  summary: 'On 22 December 1989 Nicolae Ceaușescu’s government fell, and he fled Bucharest by helicopter.',
+  waypoints: [{ name: 'Bucharest', lat: 44.4361414, lng: 26.1026840 }],
+  sources: romania1989.sources,
+};
+
+const bucharest1989PlaceLinks: EraLink[] = [
+  { lineId: 'bucharest_1989_place', eventId: 'romania_1989', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -3668,6 +3837,9 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   mogadishu1993Place,
   diliBaucau1975March,
   havana1959Place,
+  pusan1950Place,
+  vukovar1991Place,
+  bucharest1989Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -3690,6 +3862,9 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...mogadishu1993PlaceLinks,
   ...diliBaucau1975MarchLinks,
   ...havana1959PlaceLinks,
+  ...pusan1950PlaceLinks,
+  ...vukovar1991PlaceLinks,
+  ...bucharest1989PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
