@@ -220,6 +220,14 @@ import {
   magersfontein1899Links,
   lordMethuen,
   deLaRey,
+  kambula1879,
+  evelynWood,
+  gingindlovu1879,
+  gingindlovuEshowe1879,
+  gingindlovu1879Links,
+  sanSebastian1813,
+  thomasGraham,
+  louisEmmanuelRey,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -749,6 +757,16 @@ const round17: EraEpisode = {
   links: [...mudki1845Links, ...chillianwala1849Links, ...magersfontein1899Links],
 };
 
+const round18: EraEpisode = {
+  id: 'long-nineteenth-round18',
+  title: 'San Sebastián, Kambula, and Gingindlovu',
+  monthLabel: 'August 1813 – April 1879',
+  events: [sanSebastian1813, kambula1879, gingindlovu1879],
+  lines: [gingindlovuEshowe1879],
+  figures: [thomasGraham, louisEmmanuelRey, evelynWood],
+  links: [...gingindlovu1879Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18] as EraEpisode[],
 };

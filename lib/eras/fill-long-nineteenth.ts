@@ -4359,3 +4359,180 @@ export const magersfontein1899Links: EraLink[] = [
   { lineId: 'magersfontein_1899_place', eventId: 'magersfontein_1899', at: 0 },
 ];
 
+
+export const kambula1879: EraEvent = {
+  id: 'kambula_1879',
+  date: '1879-03-29',
+  precision: 'day',
+  title: 'Battle of Kambula',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Britain', 'Zulu Kingdom'],
+  figures: ['evelyn_wood'],
+  note: 'One page spells the camp Kambula and places it in South Africa. The other spells it Khambula and places the fight in northern Zululand. The account uses Kambula. One page prints VC beside Colonel Evelyn Wood. The other does not, so that decoration is omitted. The Zulu commander is not the same name on the two pages, so no Zulu life is added. Strengths differ and are omitted.',
+  mapNote: 'Kambula in Zululand, where Colonel Evelyn Wood’s British camp defeated a Zulu attack on 29 March 1879.',
+  levels: {
+    primary: {
+      cause: 'Colonel Evelyn Wood kept a British force in a camp at Kambula, and a Zulu army came up to attack that camp.',
+      what: 'On 29 March 1879 the Zulu army struck Wood’s camp at Kambula, and his soldiers beat the attack back.',
+      consequence: 'The camp at Kambula remained in British hands, and the attacking Zulu army left the field defeated.',
+    },
+    secondary: {
+      cause: 'Wood had halted his column on a plateau and turned the wagons into a camp at Kambula, with trenches and an earthwork inside the line. A Zulu army then came against that camp. He chose to receive the warriors from behind the works. The fight was a set attack on a standing camp, not a collision of patrols who had lost their way.',
+      what: 'The assault fell on 29 March 1879. Zulu regiments pressed the camp at Kambula, and the British infantry and guns answered from the trenches and the earthwork. Wood kept direction of the defence until the attack slackened. The day’s work is that repulse of the assault on the camp.',
+      consequence: 'Kambula was still held when the firing died. The Zulu army had not carried the camp, and Wood’s column remained on the plateau. The reverse belonged to the attackers. No later march of the campaign is folded into this result. What stands is the failure of the assault on 29 March 1879.',
+    },
+    university: {
+      cause: 'The northern British column of the Zulu war had paused at Kambula and spent its halt on fortification rather than on a further advance. Wagon walls, ditches and a small bastion on a rise gave Colonel Evelyn Wood a position he meant to defend, not a bivouac he meant to quit at the first alarm. Against that position a mass of Zulu regiments advanced. Standing to receive them, instead of offering battle on open ground away from the wagons, is the choice that produced the action.',
+      what: 'Fighting filled 29 March 1879 around the laager. The warriors closed on the wagon wall and on the guns posted to sweep the approaches, and the infantry answered from cover. Wood remained the officer over the camp throughout the attack. Smoke and close range did not shift the defence out of its works. The engagement is that single day’s assault and its failure to break in, not a running fight across the countryside.',
+      consequence: 'By the close of 29 March the camp was still British and the Zulu regiments had drawn off. Wood’s decision to fight from the wagons had held. The attackers did not convert their numbers into possession of the plateau. Kambula therefore counts as a defensive success for the column and a sharp check for the army that had tried to overrun it. Nothing in the shared record turns that check into the end of the wider war.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kambula', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/zulu-war/battle-of-khambula/', publisher: 'British Battles' },
+  ],
+};
+
+export const evelynWood: EraFigure = {
+  id: 'evelyn_wood',
+  name: 'Evelyn Wood',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'Both pages call him Colonel Evelyn Wood at Kambula on 29 March 1879. One page also prints VC. The other does not, so the life omits that decoration. One page spells the camp Khambula.',
+  bio: {
+    primary: 'Colonel Evelyn Wood commanded the British camp at Kambula that a Zulu army attacked on 29 March 1879, and his troops defeated the attack.',
+    secondary: 'Evelyn Wood was the colonel over the British column camped at Kambula. On 29 March 1879 a Zulu army assaulted that camp, and the soldiers under him drove the assault off. His part in the day is that command and that defence of the wagons. The repulse belongs to the troops he directed.',
+    university: 'Wood is the colonel who had halted at Kambula and turned the pause into a fortified camp before a Zulu army arrived. On 29 March 1879 he kept his infantry and guns inside those works and received the assault there. The warriors did not break in, and the plateau stayed with his column. The life attached to his name is that defence: the decision to stand, the day of the attack, and the failure of the attempt to overrun the camp. No personal tally of casualties is given.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kambula', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/zulu-war/battle-of-khambula/', publisher: 'British Battles' },
+  ],
+};
+
+export const gingindlovu1879: EraEvent = {
+  id: 'gingindlovu_1879',
+  date: '1879-04-02',
+  precision: 'day',
+  title: 'Battle of Gingindlovu',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Britain', 'Zulu Kingdom'],
+  figures: ['lord_chelmsford', 'cetshwayo'],
+  note: 'One page calls the war the Anglo-Zulu War and prints uMgungundlovu beside Gingindlovu. The other calls it the Zulu War and does not print that second name. The battle is called Gingindlovu. One page says the column left Fort Tenedos and crossed the Tugela. The other says it crossed the Buffalo River. Those crossings are not combined. Both place the fight at Gingindlovu and the besieged garrison at Eshowe, and both say Chelmsford afterwards raised that siege. The Zulu officer named in field command is not the same person on the two pages. Strengths differ and are omitted.',
+  mapNote: 'Gingindlovu in Zululand, where Lord Chelmsford’s relief column defeated a Zulu army on 2 April 1879 on the way to Eshowe.',
+  levels: {
+    primary: {
+      cause: 'Lord Chelmsford led a British relief column through Zululand toward the besieged garrison at Eshowe.',
+      what: 'On 2 April 1879 a Zulu army attacked that column at Gingindlovu, and Chelmsford’s troops defeated it.',
+      consequence: 'The victory at Gingindlovu opened the road, and Chelmsford went on to raise the siege of Eshowe.',
+    },
+    secondary: {
+      cause: 'A British garrison lay cut off at Eshowe, and Lord Chelmsford brought a relief column inland to reach it. Zulu forces gathered to stop that column before it arrived. The march was a deliberate relief, not a raid that happened upon an enemy by chance. Chelmsford expected the road to be contested.',
+      what: 'On 2 April 1879 the column was attacked at Gingindlovu. Chelmsford’s infantry and guns met the Zulu assault and broke it. The fighting belonged to that day and to that place on the road toward Eshowe. The column was not turned back.',
+      consequence: 'With the attack beaten, Chelmsford could continue toward the besieged post. He advanced and raised the siege of Eshowe. The garrison there was no longer cut off by the army he had just defeated. The result of 2 April 1879 is that relief.',
+    },
+    university: {
+      cause: 'Pearson’s garrison had been shut inside a mission station at Eshowe, deep in the coastal country, and the high command treated its rescue as urgent. Lord Chelmsford assembled a fresh column and took it across country toward that station. Scouts and bad weather slowed the approach, and a Zulu force was known to be waiting. The purpose of the march was rescue, and the likelihood of a battle on the way was part of the plan rather than a surprise added later.',
+      what: 'At dawn on 2 April 1879 the column, laagered at Gingindlovu, met the Zulu attack. Infantry, guns and a naval party held the square of wagons while the assault came in. Chelmsford directed the defence. The attack did not overrun the laager. That place-name is the one used for the fight, and the mission station at Eshowe was still ahead of the column when the firing began.',
+      consequence: 'Once the assault had failed, nothing in arms stood between the relief column and Pearson’s garrison. Chelmsford advanced and the siege of Eshowe was raised. The coastal column was reunited with the men who had gone in to fetch it. Gingindlovu is therefore both a battlefield success on 2 April 1879 and the opening of the last stretch of that relief. The wider Zulu war did not end on that morning.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gingindlovu', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/zulu-war/battle-of-gingindlovu/', publisher: 'British Battles' },
+  ],
+};
+
+export const gingindlovuEshowe1879: EraLine = {
+  id: 'gingindlovu_eshowe_1879',
+  name: 'Gingindlovu to Eshowe',
+  from: '1879-04-02',
+  to: '1879-04-02',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Britain',
+  summary: 'On 2 April 1879 Lord Chelmsford’s relief column defeated a Zulu army at Gingindlovu and then advanced to raise the siege of Eshowe.',
+  waypoints: [
+    { name: 'Gingindlovu', lat: -29.0280556, lng: 31.5836111 },
+    { name: 'Eshowe', lat: -28.8891910, lng: 31.4704425 },
+  ],
+  sources: gingindlovu1879.sources,
+};
+
+export const gingindlovu1879Links: EraLink[] = [
+  { lineId: 'gingindlovu_eshowe_1879', eventId: 'gingindlovu_1879', at: 0 },
+  { lineId: 'gingindlovu_eshowe_1879', eventId: 'gingindlovu_1879', at: 1 },
+];
+
+export const sanSebastian1813: EraEvent = {
+  id: 'san_sebastian_1813',
+  date: '1813-08-31',
+  precision: 'day',
+  title: 'Storming of San Sebastián',
+  kind: 'siege',
+  fronts: ['iberia'],
+  countries: ['Britain', 'Portugal', 'France'],
+  figures: ['thomas_graham', 'louis_emmanuel_rey'],
+  note: 'One page dates the siege from 7 July 1813 to a formal surrender on 8 September. The other dates the operations from 11 July to 9 September. The day both give for the successful storm is 31 August 1813. One page prints Donostia beside San Sebastián. The other spells the city San Sebastian and does not print Donostia. One page styles the besieger Sir Thomas Graham. The other also styles him Lieutenant General. That extra rank is omitted. One page calls the defender General Louis Emmanuel Rey. The other prints Louis Emmanuel Rey without the word General in the same sentence. Strengths differ and are omitted.',
+  mapNote: 'San Sebastián, the fortified city on the Bay of Biscay that Sir Thomas Graham’s troops stormed on 31 August 1813.',
+  levels: {
+    primary: {
+      cause: 'Sir Thomas Graham directed the siege of San Sebastián, whose French garrison was under Louis Emmanuel Rey.',
+      what: 'On 31 August 1813 Graham’s troops stormed the city and broke through the defences.',
+      consequence: 'Rey’s garrison lost San Sebastián, and the French hold on the city failed.',
+    },
+    secondary: {
+      cause: 'During the Peninsular War the allied army put San Sebastián under siege. Sir Thomas Graham took charge of the operations against the port, and Louis Emmanuel Rey commanded the French troops inside. The city stood on a tongue of land in the bay, with strong works facing the besiegers. Reducing it was a formal siege, not a skirmish outside the walls.',
+      what: 'The successful storm was delivered on 31 August 1813. Graham’s infantry assaulted the breach and entered San Sebastián. Rey’s garrison could not keep the town. The day’s action is that storm and the loss of the city to the besiegers.',
+      consequence: 'San Sebastián passed out of French hands. Graham had the success of the assault, and Rey no longer held the town. A later surrender of the castle is not given the same day in every telling, so that sequel is left aside. The result kept is the storm of 31 August 1813.',
+    },
+    university: {
+      cause: 'After the summer campaign in the north of Spain, San Sebastián remained a fortified port that an army moving toward the French frontier could not leave untaken. Sir Thomas Graham was given the siege. Louis Emmanuel Rey, who had come into the place with a convoy escort and stayed to direct the defence, held the garrison. Walls, a hornwork and the tide on the seaward side shaped how any assault would have to be made. The operation was a siege of a city, with a named commander on each side.',
+      what: 'On 31 August 1813 the besiegers exploded a mine and sent the infantry at the breach as the tide fell. Graham’s troops crossed the open ground and broke into San Sebastián. Rey’s men did not hold the town. The storm is the shared event of that day. Fire and disorder inside the streets followed the entry, but the course recorded here is the military capture, not a catalogue of what civilians suffered once the troops were in.',
+      consequence: 'The city was no longer a French fortress on the bay. Graham’s assault of 31 August 1813 had succeeded, and Rey’s garrison had lost the town. Survivors still held the castle for a few days, and the day they finally marched out is not one shared date, so it is not stored. What remains is the fall of San Sebastián to the storm Graham directed against the garrison Rey commanded.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_San_Sebasti%C3%A1n', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/storming-of-san-sebastian/', publisher: 'British Battles' },
+  ],
+};
+
+export const thomasGraham: EraFigure = {
+  id: 'thomas_graham',
+  name: 'Sir Thomas Graham',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'Both pages name Sir Thomas Graham at the siege of San Sebastián and at the storm of 31 August 1813. One page also calls him Lieutenant General. That rank is not printed on both pages.',
+  bio: {
+    primary: 'Sir Thomas Graham directed the siege of San Sebastián and the storm of 31 August 1813 that took the city from Louis Emmanuel Rey.',
+    secondary: 'Sir Thomas Graham took over the operations against San Sebastián during the Peninsular War. On 31 August 1813 the troops under him stormed the city and broke in. Louis Emmanuel Rey commanded the French garrison that lost the town. Graham’s part is the direction of that siege and of the assault that captured the place.',
+    university: 'Graham is the general who conducted the siege of San Sebastián after the summer fighting in northern Spain. He set the batteries and, on 31 August 1813, sent the infantry at the breach as the tide fell. The city fell to that assault. Opposite him, Louis Emmanuel Rey held the French garrison and could not keep the town. The work recorded here is Graham’s conduct of the siege and the storm, not a later argument about how the troops behaved once they were inside the streets.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_San_Sebasti%C3%A1n', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/storming-of-san-sebastian/', publisher: 'British Battles' },
+  ],
+};
+
+export const louisEmmanuelRey: EraFigure = {
+  id: 'louis_emmanuel_rey',
+  name: 'Louis Emmanuel Rey',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Both pages name Louis Emmanuel Rey as the French commander at San Sebastián. One page styles him General. The other calls him the French commander and does not print General in that sentence.',
+  bio: {
+    primary: 'Louis Emmanuel Rey commanded the French garrison of San Sebastián that lost the city when Sir Thomas Graham stormed it on 31 August 1813.',
+    secondary: 'Inside the harbour fortress the defender was Rey. While siege guns and assaulting infantry closed on the walls, he conducted the men who still held them. The entry on the final day of that August did not leave him in possession. What attaches to his name is a lost stronghold, not a parade and not the later hour when a remnant left the castle.',
+    university: 'Rey arrived at San Sebastián in charge of an escort and remained to conduct the French defence of the port. Through the siege he held the garrison against Sir Thomas Graham’s batteries and infantry. On 31 August 1813 the besiegers broke in and the town was lost. The life kept for him is that command and that defeat: the officer who tried to hold a fortress on the bay and failed to keep it against the storm of 31 August.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_San_Sebasti%C3%A1n', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/storming-of-san-sebastian/', publisher: 'British Battles' },
+  ],
+};
