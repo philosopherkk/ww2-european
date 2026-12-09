@@ -950,8 +950,8 @@ export const athens404: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Athens', 'Sparta'],
   figures: [],
-  note: 'Both accounts keep the same order - Aegospotami in 405, the blockade, then surrender in 404 - and both put the Piraeus at the centre of the ending, since Lysander sealed the port before the city itself gave in. What they cannot settle is the timetable inside that archon year: one page fixes the surrender to March 404 and calls the peace a spring settlement, another only says the spring of 404 saw the Piraeus cut off, and no page reached gives the archon or the month by which the terms were sworn. The number of deaths under the Thirty is likewise an order of magnitude rather than a count.',
-  mapNote: 'Athens, whose surrender in 404 BC ended the Peloponnesian War and the Athenian empire; the Piraeus, the port blockaded first and the target of the demolition, is named in the same operation.',
+  note: 'Both accounts keep the same order — Aegospotami in 405, the blockade, then surrender in 404 — and both put the Piraeus at the centre of the ending, since Lysander sailed there and sealed the port before the city itself gave in. What they cannot settle is the timetable inside that archon year: one page fixes the surrender to March 404 and calls the peace a spring settlement, another only says the spring of 404 saw the Piraeus cut off, and no page reached gives the archon or the month by which the terms were sworn. The number of deaths under the Thirty is likewise an order of magnitude rather than a count. Towns between the straits and Attica are not named in both, so the drawn course is only Aegospotami, then the Piraeus.',
+  mapNote: 'Aegospotami, in the Hellespont, where Lysander destroyed the Athenian fleet in 405 BC, and the Piraeus, the port he then sailed to and sealed so that Athens surrendered in 404 BC.',
   levels: {
     primary: {
       cause: 'In 405 BC the Spartan fleet under Lysander destroyed the Athenian navy at Aegospotami. Athens had no warships left to guard its grain ships, so its enemies soon shut the city in by land and sea.',
@@ -979,13 +979,17 @@ export const athens404: EraEvent = {
 
 const athens404Place: EraLine = {
   id: 'athens_404_place',
-  name: 'Athens',
-  from: '-404',
+  name: 'Aegospotami to the Piraeus',
+  from: '-405',
   to: '-404',
-  domain: 'land',
+  domain: 'sea',
   mover: 'Sparta',
-  summary: 'Blockaded from the sea by Lysander after Aegospotami and starved by the investment of the Piraeus, Athens surrendered in 404 BC, razing its Long Walls and handing over the fleet.',
-  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  summary:
+    'After destroying the Athenian fleet at Aegospotami in 405 BC, Lysander sailed to the Piraeus and cut Athens off from its port until the city surrendered in 404 BC.',
+  waypoints: [
+    { name: 'Aegospotami', lat: 40.25, lng: 26.55 },
+    { name: 'Piraeus', lat: 37.9431594, lng: 23.6470593 },
+  ],
   sources: athens404.sources,
 };
 
@@ -1504,4 +1508,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'syracuse_415_place', eventId: 'syracuse_415', at: 0 },
   { lineId: 'brasidas_acanthus_amphipolis_424', eventId: 'amphipolis_422', at: 1 },
   { lineId: 'athens_404_place', eventId: 'athens_404', at: 0 },
+  { lineId: 'athens_404_place', eventId: 'athens_404', at: 1 },
 ];
