@@ -33,6 +33,7 @@ import {
   davidBenGurion,
   desertStorm1991,
   dhaka1971,
+  dili1975,
   dienBienPhu1954,
   douglasMacarthur,
   dwightDEisenhower,
@@ -45,6 +46,7 @@ import {
   fidelCastro,
   gamalAbdelNasser,
   haroldMoore,
+  havana1959,
   harrySTruman,
   hastingsNdlovu,
   hectorPieterson,
@@ -79,6 +81,7 @@ import {
   sarajevo1992,
   samNzima,
   sixDayWar1967,
+  sinoVietnamese1979,
   soweto1976,
   suez1956,
   tetOffensive1968,
@@ -321,20 +324,20 @@ const episode: EraEpisode = {
 
 const wider: EraEpisode = {
   id: 'since-1945-wider',
-  title: 'Korea, Sharpeville, and Cuba',
+  title: 'Korea, Havana, Sharpeville, and Cuba',
   monthLabel: 'July 1953 – October 1962',
-  events: [koreanArmistice1953, sharpeville1960, cubaQuarantine1962],
-  lines: since1945PlacesFor(['korean_armistice_1953', 'sharpeville_1960', 'cuba_quarantine_1962']).lines,
+  events: [koreanArmistice1953, havana1959, sharpeville1960, cubaQuarantine1962],
+  lines: since1945PlacesFor(['korean_armistice_1953', 'havana_1959', 'sharpeville_1960', 'cuba_quarantine_1962']).lines,
   figures: [williamKHarrison, namIl, johnFKennedy, nikitaKhrushchev],
-  links: since1945PlacesFor(['korean_armistice_1953', 'sharpeville_1960', 'cuba_quarantine_1962']).links,
+  links: since1945PlacesFor(['korean_armistice_1953', 'havana_1959', 'sharpeville_1960', 'cuba_quarantine_1962']).links,
 };
 
 const widerWorld: EraEpisode = {
   id: 'since-1945-asia-africa-americas',
-  title: 'Dien Bien Phu, the Bay of Pigs, Dhaka, and Soweto',
+  title: 'Dien Bien Phu, the Bay of Pigs, East Timor, Dhaka, and Soweto',
   monthLabel: 'May 1954 – June 1976',
-  events: [dienBienPhu1954, bayOfPigs1961, dhaka1971, soweto1976],
-  lines: since1945PlacesFor(['dien_bien_phu_1954', 'bay_of_pigs_1961', 'dhaka_1971', 'soweto_1976']).lines,
+  events: [dienBienPhu1954, bayOfPigs1961, dili1975, dhaka1971, soweto1976],
+  lines: since1945PlacesFor(['dien_bien_phu_1954', 'bay_of_pigs_1961', 'dili_1975', 'dhaka_1971', 'soweto_1976']).lines,
   figures: [
     hoChiMinh,
     fidelCastro,
@@ -346,14 +349,14 @@ const widerWorld: EraEpisode = {
     amirNiazi,
     jagjitSinghAurora,
   ],
-  links: since1945PlacesFor(['dien_bien_phu_1954', 'bay_of_pigs_1961', 'dhaka_1971', 'soweto_1976']).links,
+  links: since1945PlacesFor(['dien_bien_phu_1954', 'bay_of_pigs_1961', 'dili_1975', 'dhaka_1971', 'soweto_1976']).links,
 };
 
 const chinaKoreaKuwait: EraEpisode = {
   id: 'since-1945-china-korea-kuwait',
-  title: 'China, Korea, Kuwait, the Gulf, and Hong Kong',
+  title: 'China, Korea, Vietnam, Kuwait, the Gulf, and Hong Kong',
   monthLabel: 'October 1949 – July 1997',
-  events: [prc1949, koreanWar1950, chosin1950, tiananmen1989, kuwait1990, desertStorm1991, hongKong1997],
+  events: [prc1949, koreanWar1950, chosin1950, sinoVietnamese1979, tiananmen1989, kuwait1990, desertStorm1991, hongKong1997],
   lines: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'chosin_1950', 'tiananmen_1989', 'kuwait_1990', 'desert_storm_1991', 'hong_kong_1997']).lines,
   figures: [maoZedong, harrySTruman, saddamHussein],
   links: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'chosin_1950', 'tiananmen_1989', 'kuwait_1990', 'desert_storm_1991', 'hong_kong_1997']).links,

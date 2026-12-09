@@ -2751,6 +2751,108 @@ export const mogadishu1993: EraEvent = {
   ],
 };
 
+export const dili1975: EraEvent = {
+  id: 'dili_1975',
+  date: '1975-12-07',
+  precision: 'day',
+  title: 'Indonesia invades East Timor',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Indonesia', 'East Timor'],
+  figures: [],
+  note: 'History.com says the Portuguese left in August 1975, that a republic was proclaimed on 28 November, and that more than 100,000 East Timorese died in the early occupation. Wikipedia dates the operation from 7 December 1975 and prints a wider death range, plus later landings at Liquisa and Maubara on Christmas Day. Those earlier days, the death figures, and Liquisa and Maubara are not used above. Suharto is the man History.com says ordered the invasion. On the Wikipedia page he is listed among commanders and is the president who spoke with American leaders on 6 December about possible action. Those are not the same act, so no life is added.',
+  mapNote: 'Dili, where Indonesian forces landed on 7 December 1975, and Baucau, which a second force captured on 10 December.',
+  levels: {
+    primary: {
+      cause: 'A local government held East Timor, and Indonesia decided that government would be removed by an armed invasion.',
+      what: 'On 7 December 1975 Indonesian forces bombarded Dili and landed troops in the city, and on 10 December they captured Baucau.',
+      consequence: 'Indonesian troops held Dili and Baucau, and those landings opened an occupation of East Timor that lasted years.',
+    },
+    secondary: {
+      cause: 'Authorities formed inside East Timor were the rulers Indonesia meant to overthrow. The instrument was a prepared assault, with warships, parachute soldiers, and men sent onto the beaches, rather than talks left to run. What produced the December operation was that choice to end their rule by force. The territory’s government was the target of the landing.',
+      what: 'Naval gunfire hit Dili on 7 December 1975. Indonesian soldiers came into the city from the water, and paratroopers dropped on it from aircraft. That city was where the invasion began. On 10 December another body of troops captured Baucau, the next large town. The order is Dili on the first date and Baucau on the second.',
+      consequence: 'Soldiers of Indonesia stayed after Baucau fell. Resistance in the territory did not finish during that December week, and the occupation begun by the landings continued for many years. Capturing the two towns opened Indonesian rule. It was not a raid that packed up and left.',
+    },
+    university: {
+      cause: 'The assault belongs to a decision in Indonesia that the authorities then standing in East Timor had to be destroyed. Those authorities were the obstacle. Clearing them required a seaborne and airborne attack in strength, because anything smaller would have left them governing the territory. The shared cause is that decision to overthrow them by direct military force in December 1975, carried out as an invasion rather than as a police measure.',
+      what: 'Hostilities at the city opened on 7 December 1975 with shells fired into Dili from the sea. Airborne parties descended while other units came off the water, so the blow arrived by two routes together. Dili is the first city of the operation. On 10 December the next prize was Baucau, taken by a further formation. From Dili to Baucau is the order of the invasion across those dates.',
+      consequence: 'Once Baucau was in Indonesian hands, garrisons sat in both towns and the landing had turned into foreign rule. Armed opposition continued past that week, and Indonesian control of East Timor ran on for years after December 1975. The coastal captures did not close the conflict. They began the period in which an outside army held the towns and local fighters kept up the struggle beyond them.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Indonesian_invasion_of_East_Timor', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/december-7/indonesia-invades-east-timor', publisher: 'History.com' },
+  ],
+};
+
+export const havana1959: EraEvent = {
+  id: 'havana_1959',
+  date: '1959-01-01',
+  precision: 'day',
+  title: 'Batista flees Cuba',
+  kind: 'rising',
+  fronts: ['americas'],
+  countries: ['Cuba'],
+  figures: [],
+  note: 'History.com dates Castro’s entry into Havana to 7 January 1959. Wikipedia dates Guevara and Cienfuegos entering Havana to about 2 January, and Castro’s own arrival to 8 January, after a march from Santiago de Cuba. Those days, and Santiago, are not used above. Che Guevara is named for the 1956 landing on the History.com page and for Santa Clara on the Wikipedia page, which is not the same act, so no life is added. Fidel Castro already has a life for the Bay of Pigs. Manuel Urrutia is the new president on both pages. He is not a commander of the fighting, so no life is added.',
+  mapNote: 'Havana, the Cuban capital rebel forces entered after Fulgencio Batista fled the country on 1 January 1959.',
+  levels: {
+    primary: {
+      cause: 'Fidel Castro’s rebels had been fighting to end Fulgencio Batista’s hold on power in Cuba.',
+      what: 'On 1 January 1959 Batista fled Cuba for the Dominican Republic as that rebellion prevailed.',
+      consequence: 'Rebel forces entered Havana after the flight, and a new president took office in Cuba.',
+    },
+    secondary: {
+      cause: 'A guerrilla challenge associated with Fidel Castro had been wearing down Fulgencio Batista’s government. By the time of the flight that challenge was strong enough to make the ruler’s position impossible. The New Year departure follows from the rebellion’s success against the government he headed. Batista left because the insurgents were winning the country.',
+      what: 'The day of the exit was 1 January 1959. Fulgencio Batista departed Cuba by aircraft, and the state that received him was the Dominican Republic. The rebellion identified with Fidel Castro was the force that had made the island untenable for him. His going is the event the date marks.',
+      consequence: 'With the dictator gone, rebel units moved into Havana, the capital. Manuel Urrutia became president in the place Batista had left. The old government did not come back. Cuba passed to the revolutionary side that had driven him out, and the capital was in rebel hands after the flight.',
+    },
+    university: {
+      cause: 'The flight sits at the end of an insurgency, not at the start of one. Armed opposition linked to Fidel Castro had spent years against Fulgencio Batista, and by the eve of the flight that opposition had the upper hand. The rebellion’s success made the ruler’s continuance impossible. The cause of 1 January is the rebellion’s victory over the government he headed. No foreign expedition is required to explain why he went.',
+      what: 'Departure came on 1 January 1959. Fulgencio Batista left the island for the Dominican Republic, quitting the office the rebellion had been raised to destroy. The movement around Fidel Castro was the challenge that produced the exit. The act dated that day is the flight from Cuba. The Dominican Republic is the refuge he reached, and staying had become impossible once the rebellion had the upper hand.',
+      consequence: 'After the ruler had gone, fighters of the rebellion came into Havana and a successor president, Manuel Urrutia, was put in office. The dictatorship did not survive the departure. What the day opened was revolutionary government in Cuba, with the capital entered by the side that had won and the man who had ruled already out of the country. The presidency changed hands in the wake of the flight.',
+    },
+  },
+  sources: [
+    { url: 'https://www.history.com/this-day-in-history/january-1/batista-forced-out-by-castro-led-revolution', publisher: 'History.com' },
+    { url: 'https://en.wikipedia.org/wiki/Cuban_Revolution', publisher: 'Wikipedia' },
+  ],
+};
+
+export const sinoVietnamese1979: EraEvent = {
+  id: 'sino_vietnamese_1979',
+  date: '1979-02-17',
+  precision: 'day',
+  title: 'China invades Vietnam',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['China', 'Vietnam'],
+  figures: [],
+  note: 'Wikipedia dates the fighting from 17 February to 16 March 1979, gives a Chinese force of about 200,000, and names Lạng Sơn, Cao Bằng, Đồng Đăng, and Lào Cai. History.com says the invaders were repulsed in nine days and names no town. The length, the troop figure, and those towns are not used above. Deng Xiaoping is named only on the Wikipedia page, so no life is added. No town is shared, so no line is drawn.',
+  mapNote: 'Vietnam, which Chinese forces invaded on 17 February 1979 after Vietnam had gone to war in Cambodia.',
+  levels: {
+    primary: {
+      cause: 'Vietnam had invaded Cambodia and brought down the government there, and China treated that campaign as a reason to strike.',
+      what: 'On 17 February 1979 China sent troops into Vietnam and opened the invasion.',
+      consequence: 'Chinese forces did not stay in possession of Vietnam after the fighting of that invasion ended.',
+    },
+    secondary: {
+      cause: 'The attack grew out of Vietnam’s war in Cambodia. Vietnamese soldiers had entered that country and ended the rule they found there, and China regarded the Cambodian campaign as an injury that required a military reply. Invading Vietnam was the reply. The cause is that prior war, not a dispute that began on the morning the columns moved.',
+      what: 'Fighting opened on 17 February 1979, when Chinese soldiers went into Vietnam in force. The stroke was an invasion by a national army, aimed at Vietnam, in the period after the Cambodian campaign. It was a committed offensive, not a patrol stepped across a fence and called back the same hour.',
+      consequence: 'China did not keep the country it had entered. The formations that crossed into Vietnam were not left there as a standing army of occupation. When the attack had run its course, Chinese possession of Vietnamese ground did not remain. Vietnam was still a separate state at the end.',
+    },
+    university: {
+      cause: 'Cambodia is the earlier conflict placed before China’s blow. Vietnam had marched into that country and destroyed the administration in power, and China treated that overthrow as a provocation. The answer was soldiers rather than a protest alone. The February invasion of Vietnam follows from the Cambodian campaign. The grievance that explains the offensive is Vietnam’s war in the neighbouring country, and the instrument was a Chinese army.',
+      what: 'The offensive began on 17 February 1979. Chinese formations entered Vietnam, and the scale was a national army committed against a neighbouring state. The ground of the attack was Vietnamese territory. This was the military expression of the anger over Cambodia, carried by troops in the field. The calendar day is the opening of that invasion, and the deed is the entry of those formations.',
+      consequence: 'No lasting Chinese administration of Vietnam came out of the attack. Units that had gone in did not remain to govern the country, and the invasion closed without a permanent hold on its soil. Vietnam was independent of China when the guns stopped. The invasion ended without Chinese rulers left in charge of the state they had struck. Possession of Vietnam was not the outcome.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sino-Vietnamese_War', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/february-17/china-invades-vietnam', publisher: 'History.com' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -3507,6 +3609,44 @@ const mogadishu1993PlaceLinks: EraLink[] = [
   { lineId: 'mogadishu_1993_place', eventId: 'mogadishu_1993', at: 0 },
 ];
 
+const diliBaucau1975March: EraLine = {
+  id: 'dili_baucau_1975_march',
+  name: 'Dili to Baucau',
+  from: '1975-12-07',
+  to: '1975-12-10',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Indonesia',
+  summary: 'On 7 December 1975 Indonesian forces landed at Dili, and on 10 December they captured Baucau.',
+  waypoints: [
+    { name: 'Dili', lat: -8.5536809, lng: 125.5784093 },
+    { name: 'Baucau', lat: -8.4789378, lng: 126.4526942 },
+  ],
+  sources: dili1975.sources,
+};
+
+const diliBaucau1975MarchLinks: EraLink[] = [
+  { lineId: 'dili_baucau_1975_march', eventId: 'dili_1975', at: 0 },
+  { lineId: 'dili_baucau_1975_march', eventId: 'dili_1975', at: 1 },
+];
+
+const havana1959Place: EraLine = {
+  id: 'havana_1959_place',
+  name: 'Havana',
+  from: '1959-01-01',
+  to: '1959-01-01',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Cuba',
+  summary: 'On 1 January 1959 Fulgencio Batista fled Cuba, and rebel forces afterwards entered Havana.',
+  waypoints: [{ name: 'Havana', lat: 23.1353050, lng: -82.3589631 }],
+  sources: havana1959.sources,
+};
+
+const havana1959PlaceLinks: EraLink[] = [
+  { lineId: 'havana_1959_place', eventId: 'havana_1959', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -3526,6 +3666,8 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   kyrenia1974Place,
   berlinAirlift1948Place,
   mogadishu1993Place,
+  diliBaucau1975March,
+  havana1959Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -3546,6 +3688,8 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...kyrenia1974PlaceLinks,
   ...berlinAirlift1948PlaceLinks,
   ...mogadishu1993PlaceLinks,
+  ...diliBaucau1975MarchLinks,
+  ...havana1959PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
