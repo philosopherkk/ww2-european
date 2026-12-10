@@ -1333,13 +1333,18 @@ const isandlwana1879Place: EraLine = {
 
 const aliwal1846Place: EraLine = {
   id: 'aliwal_1846_place',
-  name: 'Aliwal',
-  from: '1846-01-28',
+  name: 'Ludhiana to Bhundri',
+  from: '1846-01-21',
   to: '1846-01-28',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 28 January 1846 Sir Harry Smith’s British force defeated Ranjodh Singh’s Sikh army at Aliwal.',
-  waypoints: [{ name: 'Aliwal', lat: 31.8918323, lng: 74.7680132 }],
+  summary: 'In January 1846 Sir Harry Smith reached Ludhiana, advanced to Baddowal, and fought where the Sikh line stood between Aliwal and Bhundri.',
+  waypoints: [
+    { name: 'Ludhiana', lat: 30.9090157, lng: 75.8516010 },
+    { name: 'Baddowal', lat: 30.8600777, lng: 75.7450644 },
+    { name: 'Bhundri', lat: 30.9437606, lng: 75.5776033 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Aliwal', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/first-sikh-war/battle-of-aliwal/', publisher: 'British Battles' },
@@ -2426,6 +2431,8 @@ export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
   { lineId: 'cape_trafalgar_1805', eventId: 'trafalgar_1805', at: 0 },
   { lineId: 'isandlwana_1879_place', eventId: 'isandlwana_1879', at: 0 },
   { lineId: 'aliwal_1846_place', eventId: 'aliwal_1846', at: 0 },
+  { lineId: 'aliwal_1846_place', eventId: 'aliwal_1846', at: 1 },
+  { lineId: 'aliwal_1846_place', eventId: 'aliwal_1846', at: 2 },
   { lineId: 'omdurman_1898_place', eventId: 'omdurman_1898', at: 0 },
   { lineId: 'atbara_omdurman_1898', eventId: 'omdurman_1898', at: 0 },
   { lineId: 'atbara_omdurman_1898', eventId: 'omdurman_1898', at: 1 },
@@ -3571,18 +3578,23 @@ export const corunna1809Links: EraLink[] = [
 
 export const albuera1811Place: EraLine = {
   id: 'albuera_1811_place',
-  name: 'Albuera',
-  from: '1811-05-16',
+  name: 'Badajoz to Albuera',
+  from: '1811-05',
   to: '1811-05-16',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 16 May 1811 Beresford’s British, Portuguese, and Spanish army fought Marshal Soult’s French army at the village of Albuera, near Badajoz.',
-  waypoints: [{ name: 'Albuera', lat: 38.7172388, lng: -6.8239901 }],
+  summary: 'In May 1811 Cole’s division left Badajoz and joined Beresford’s army at Albuera, where it fought Marshal Soult on 16 May.',
+  waypoints: [
+    { name: 'Badajoz', lat: 38.8781870, lng: -6.9701115 },
+    { name: 'Albuera', lat: 38.7172388, lng: -6.8239901 },
+  ],
   sources: albuera1811.sources,
 };
 
 export const albuera1811Links: EraLink[] = [
   { lineId: 'albuera_1811_place', eventId: 'albuera_1811', at: 0 },
+  { lineId: 'albuera_1811_place', eventId: 'albuera_1811', at: 1 },
 ];
 
 export const bussacoTorresVedras1810: EraLine = {
@@ -3781,18 +3793,23 @@ export const douro1809Links: EraLink[] = [
 
 export const badajoz1812Place: EraLine = {
   id: 'badajoz_1812_place',
-  name: 'Badajoz',
-  from: '1812-04-06',
+  name: 'Ciudad Rodrigo to Badajoz',
+  from: '1812-01',
   to: '1812-04-06',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 6 April 1812 Wellington’s British and Portuguese troops stormed Badajoz, and General Armand Philippon’s French garrison surrendered.',
-  waypoints: [{ name: 'Badajoz', lat: 38.8781870, lng: -6.9701115 }],
+  summary: 'In January 1812, after Ciudad Rodrigo fell, Wellington’s army moved south and besieged Badajoz.',
+  waypoints: [
+    { name: 'Ciudad Rodrigo', lat: 40.5974852, lng: -6.5337192 },
+    { name: 'Badajoz', lat: 38.8781870, lng: -6.9701115 },
+  ],
   sources: badajoz1812.sources,
 };
 
 export const badajoz1812Links: EraLink[] = [
   { lineId: 'badajoz_1812_place', eventId: 'badajoz_1812', at: 0 },
+  { lineId: 'badajoz_1812_place', eventId: 'badajoz_1812', at: 1 },
 ];
 
 export const rolica1808: EraEvent = {
@@ -4546,6 +4563,23 @@ export const louisEmmanuelRey: EraFigure = {
     { url: 'https://www.britishbattles.com/peninsular-war/storming-of-san-sebastian/', publisher: 'British Battles' },
   ],
 };
+
+export const sanSebastian1813Place: EraLine = {
+  id: 'san_sebastian_1813_place',
+  name: 'San Sebastián',
+  from: '1813-08-31',
+  to: '1813-08-31',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Britain',
+  summary: 'On 31 August 1813 Sir Thomas Graham’s troops stormed San Sebastián, the fortified city Louis Emmanuel Rey held.',
+  waypoints: [{ name: 'San Sebastián', lat: 43.3224219, lng: -1.9838889 }],
+  sources: sanSebastian1813.sources,
+};
+
+export const sanSebastian1813Links: EraLink[] = [
+  { lineId: 'san_sebastian_1813_place', eventId: 'san_sebastian_1813', at: 0 },
+];
 
 export const tarbes1814: EraEvent = {
   id: 'tarbes_1814',
