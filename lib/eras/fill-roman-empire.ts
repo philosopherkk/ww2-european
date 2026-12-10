@@ -345,7 +345,7 @@ export const antioch_272: EraEvent = {
   countries: ['Roman Empire', 'Palmyrene Empire'],
   figures: [],
   note: "The order and the place of the two pitched actions of this season are shared, but no account gives a month or day, and the strength figures differ by an order of magnitude, so the counts are named as one reckoning’s in the higher tellings. The town is not the battle’s subject: the field outside it is, and the point sits on the modern name both accounts print.",
-  mapNote: "The battle in the plain below the town on the Orontes in 272, the first of the two pitched actions that opened Aurelian’s road to Palmyra; the point sits on Antakya, the modern name printed by both accounts.",
+  mapNote: "The battle in the plain below Antioch in 272, the first of the two pitched actions both accounts order before Emesa. The point sits on Antakya and is the first stop of the march that continues to Emesa and Palmyra.",
   levels: {
     primary: {
       cause: "Aurelian had beaten the Palmyrene field armies in the open country and had to drive the queen’s supporters out of the Levant before he could reach her capital in the desert.",
@@ -1057,6 +1057,7 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'masada_73_place', eventId: 'masada_73', at: 0 },
   { lineId: 'rome_410_place', eventId: 'rome_410', at: 0 },
   { lineId: 'antioch_272_place', eventId: 'antioch_272', at: 0 },
+  { lineId: 'palmyra_272_march', eventId: 'antioch_272', at: 0 },
   { lineId: 'palmyra_272_march', eventId: 'palmyra_272', at: 2 },
   { lineId: 'palmyra_272_march', eventId: 'emesa_272', at: 1 },
   { lineId: 'carnuntum_308_place', eventId: 'carnuntum_308', at: 0 },
