@@ -2675,8 +2675,8 @@ export const pavia1525: EraEvent = {
   fronts: ['italy'],
   countries: ['France', 'Holy Roman Empire'],
   figures: [],
-  note: 'Both families date the fight to 24 February 1525 and both place it at Mirabello, the ducal hunting park just north of the walls of Pavia, so that ground carries the pin. The surrender itself is unsettled: one account states outright that who exactly took the French king prisoner is uncertain, while the other only says he became a prisoner of his archenemy Charles, so no captor is named here. The strength figures are kept apart and not averaged: one family counts the French at 26,200 against 28,300 Imperials, the other prints a French army of 28,000 in the text yet 20,000 French against 23,000 Hapsburgs in the losses table printed on the same page. The road of the captive king through Pizzighettone and Genoa before Madrid appears in one family only; the other goes straight to Madrid. No march is drawn: the French host was already holding the siege lines at the walls, and neither family orders any route to them.',
-  mapNote: 'The fighting lay in the Visconti hunting park of Mirabello, just north of the walls of Pavia in the Duchy of Milan, with the French siege lines facing the town and the breach made at the Porta Pescarina near San Genesio.',
+  note: 'Both families date the fight to 24 February 1525 and both place it at Mirabello, the ducal hunting park just north of the walls of Pavia, so that ground carries the pin. The surrender itself is unsettled: one account states outright that who exactly took the French king prisoner is uncertain, while the other only says he became a prisoner of his archenemy Charles, so no captor is named here. The strength figures are kept apart and not averaged: one family counts the French at 26,200 against 28,300 Imperials, the other prints a French army of 28,000 in the text yet 20,000 French against 23,000 Hapsburgs in the losses table printed on the same page. The road of the captive king through Pizzighettone and Genoa before Madrid appears in one family only; the other goes straight to Madrid. Francis entered Milan and then advanced on Pavia. The day of that advance is October in the longer telling and late 1524 in the shorter.',
+  mapNote: 'In late 1524 Francis I occupied Milan and then besieged Pavia, where he was captured on 24 February 1525.',
   levels: {
     primary: {
       cause: 'King Francis I of France marched back into Lombardy in late 1524, took Milan, and shut the imperial garrison inside Pavia. Emperor Charles V sent soldiers out of Spain and Germany to reach the blocked town.',
@@ -2701,19 +2701,24 @@ export const pavia1525: EraEvent = {
 };
 
 export const pavia1525Place: EraLine = {
-  id: 'pavia_1525_place',
-  name: 'Pavia',
-  from: '1525-02-24',
+  id: 'milan_pavia_1525',
+  name: 'Milan to Pavia',
+  from: '1524',
   to: '1525-02-24',
   domain: 'land',
-  mover: 'Imperial army',
-  summary: 'On 24 February 1525 the Imperial army surprised the French besieging Pavia in the park of Mirabello north of the walls, and King Francis I was taken prisoner.',
-  waypoints: [{ name: 'Pavia', lat: 45.1860043, lng: 9.1546375 }],
+  routeKind: 'march',
+  mover: 'France',
+  summary: 'In late 1524 Francis I occupied Milan and then besieged Pavia, where he was captured on 24 February 1525.',
+  waypoints: [
+    { name: 'Milan', lat: 45.4641943, lng: 9.1896346 },
+    { name: 'Pavia', lat: 45.1860043, lng: 9.1546375 },
+  ],
   sources: pavia1525.sources,
 };
 
 export const pavia1525Links: EraLink[] = [
-  { lineId: 'pavia_1525_place', eventId: 'pavia_1525', at: 0 },
+  { lineId: 'milan_pavia_1525', eventId: 'pavia_1525', at: 0 },
+  { lineId: 'milan_pavia_1525', eventId: 'pavia_1525', at: 1 },
 ];
 
 export const whiteMountain1620: EraEvent = {
@@ -2792,8 +2797,8 @@ export const havana1762: EraEvent = {
   fronts: ['americas'],
   countries: ['Britain', 'Spain'],
   figures: [],
-  note: 'The two narratives part on the day and on the numbers. One runs the siege from 6 June to the surrender of the city and its garrison on 13 August 1762; the other names 14 August 1762 as the capture and never prints 13 August. Strength differs: a British return gives 12,500 troops before the landing, while another reckons the force at 31,000, and the Spanish garrison is set between 5,000 and 10,000 men, not known precisely, in one telling but a fixed total in the other. Disease is counted differently, one reaching 4,708 dead of disease out of 5,366 British deaths, while Spanish losses are left to guesswork and given fixed totals elsewhere. The loot, the sums raised, and the uneven division of prize money rest on a single telling and caused years of dispute. Command is clear in both: Albemarle on land, Pocock at sea, Juan de Prado the Spanish governor, and Luis Vicente de Velasco holding Morro Castle. Any ordered march beyond the place is left aside.',
-  mapNote: 'Havana, on the north-west coast of the Island of Cuba, where the British capture of 1762 began at Morro Castle and ended with the surrender of the city and its garrison on 13 August.',
+  note: 'The two narratives part on the day and on the numbers. One runs the siege from 6 June to the surrender of the city and its garrison on 13 August 1762; the other names 14 August 1762 as the capture and never prints 13 August. Strength differs: a British return gives 12,500 troops before the landing, while another reckons the force at 31,000, and the Spanish garrison is set between 5,000 and 10,000 men, not known precisely, in one telling but a fixed total in the other. Disease is counted differently, one reaching 4,708 dead of disease out of 5,366 British deaths, while Spanish losses are left to guesswork and given fixed totals elsewhere. The loot, the sums raised, and the uneven division of prize money rest on a single telling and caused years of dispute. Command is clear in both: Albemarle on land, Pocock at sea, Juan de Prado the Spanish governor, and Luis Vicente de Velasco holding Morro Castle. The fleet called at Martinique and then sailed for Havana. British Battles dates the sailing from Martinique 6 May 1762. Wikipedia places the fleet at Martinique in late April and off Havana on 6 June, so the voyage is dated from April to August 1762. The surrender is 13 August in one telling and 14 August in the other.',
+  mapNote: 'In 1762 a British fleet that had called at Martinique sailed on to Havana and took the city in August.',
   levels: {
     primary: {
       cause: 'In 1762 Britain declared war on Spain and turned on Havana, the capital of Spanish Cuba and Spain’s most important naval base in the Americas.',
@@ -2818,19 +2823,24 @@ export const havana1762: EraEvent = {
 };
 
 export const havana1762Place: EraLine = {
-  id: 'havana_1762_place',
-  name: 'Havana',
-  from: '1762-06',
+  id: 'martinique_havana_1762',
+  name: 'Martinique to Havana',
+  from: '1762-04',
   to: '1762-08',
-  domain: 'land',
+  domain: 'sea',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 13 August 1762 the city of Havana and its garrison surrendered to the British force that had taken Morro Castle after batteries planted on a hill the Spanish had neglected to fortify.',
-  waypoints: [{ name: 'Havana', lat: 23.1597566, lng: -82.3478839 }],
+  summary: 'In 1762 a British fleet that had called at Martinique sailed on to Havana and took the city in August.',
+  waypoints: [
+    { name: 'Martinique', lat: 14.6367927, lng: -61.0158269 },
+    { name: 'Havana', lat: 23.1597566, lng: -82.3478839 },
+  ],
   sources: havana1762.sources,
 };
 
 export const havana1762Links: EraLink[] = [
-  { lineId: 'havana_1762_place', eventId: 'havana_1762', at: 0 },
+  { lineId: 'martinique_havana_1762', eventId: 'havana_1762', at: 0 },
+  { lineId: 'martinique_havana_1762', eventId: 'havana_1762', at: 1 },
 ];
 
 /**
@@ -4893,4 +4903,85 @@ export const bodminLostwithiel1644: EraLine = {
 export const bodminLostwithiel1644Links: EraLink[] = [
   { lineId: 'bodmin_lostwithiel_1644', eventId: 'lostwithiel_1644', at: 0 },
   { lineId: 'bodmin_lostwithiel_1644', eventId: 'lostwithiel_1644', at: 1 },
+];
+
+export const secondNewbury1644: EraEvent = {
+  id: 'second_newbury_1644',
+  date: '1644-10-27',
+  precision: 'day',
+  title: 'Second Battle of Newbury',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['charles_i', 'william_waller', 'earl_of_manchester', 'prince_maurice'],
+  note: 'Wikipedia and British Battles both date the fight 27 October 1644 at Speen, adjoining Newbury in Berkshire. Both name King Charles I, Prince Maurice, the Earl of Manchester and Sir William Waller. Wikipedia calls the result indecisive. British Battles says the decisive victory parliament sought did not materialise. Strengths differ, so none are stated. British Battles says the Earl of Essex was ill and left at Reading. Wikipedia lists him among the commanders, so he is not treated as the commander of the day. British Battles calls Maurice’s men Cornish. Wikipedia calls them a detachment from the west country.',
+  mapNote: 'Speen, the Berkshire village beside Newbury, is where Waller and Manchester fought Charles I’s army on 27 October 1644.',
+  levels: {
+    primary: {
+      cause: 'King Charles I lay with his army at Newbury. The Earl of Manchester and Sir William Waller brought the parliamentary hosts up against that royalist post.',
+      what: 'On 27 October 1644 the fight was at Speen, a Berkshire village beside the town. Prince Maurice’s soldiers held that village, and Waller’s wing struck it.',
+      consequence: 'Charles’s men were not surrounded. The parliamentary blow failed to become the crushing success its generals had wanted.',
+    },
+    secondary: {
+      cause: 'The return from the western campaign left the king’s soldiers quartered around the Berkshire market town, with Donnington Castle on its northern edge still in royalist hands. Manchester and Waller closed on that concentration with the combined forces of parliament.',
+      what: 'The twenty-seventh of October saw the assault fall on the western village. Maurice had posted his foot and horse there. Waller’s column was the arm sent against that village, while Manchester’s men were meant to press the far flank at the same hour.',
+      consequence: 'The struggle ended before the king’s host could be caught between the two wings. No ruin of the royalist field army followed. Charles remained at the head of a force that had not been broken. The Commons left the field without a victory that would have ended his army.',
+    },
+    university: {
+      cause: 'October 1644 brought a king, fresh from campaigning in the far west, face to face with the troops raised to stop any further move. The castle just north of the market town was the stronghold he had come to relieve. Two parliamentary generals, acting for the Commons, had massed their regiments for an attack rather than a blockade. A royalist detachment under Maurice was set on the western approach, so that any stroke from that quarter would meet formed soldiers.',
+      what: 'The plan for the twenty-seventh was a pair of strokes delivered together. One wing was directed against the western village. The other was to fall upon the opposite face of the position, so the king would be caught between them. Maurice’s detachment received the western stroke. The second stroke did not complete the enclosure the generals had drawn, and the royalist army was not shut in.',
+      consequence: 'The king’s soldiers had not been rounded up. The generals had wanted a battle that finished the royalist field force, and that finish did not come. Charles was still at the head of an army that had not surrendered. The western village had seen a hard fight, not a capitulation. Parliament left the ground without the destruction of the royalist host it had come to inflict.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Second_Battle_of_Newbury', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/second-battle-of-newbury/', publisher: 'British Battles' },
+  ],
+};
+
+export const earlOfManchester: EraFigure = {
+  id: 'earl_of_manchester',
+  name: 'Earl of Manchester',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia and British Battles both give the Earl of Manchester a parliamentary command, with Sir William Waller, at Speen on 27 October 1644. Wikipedia names the Eastern Association army he brought. British Battles says he had come south from Yorkshire after Marston Moor. Those earlier stations are not the same, so neither is stated here.',
+  bio: {
+    primary: 'The Earl of Manchester led a parliamentary army beside Sir William Waller at the fight in Speen on 27 October 1644.',
+    secondary: 'Manchester shared direction of the Commons’ attack with Waller. He had brought his own soldiers to the Berkshire field, and on 27 October 1644 those soldiers were sent against the flank Waller was not assaulting. King Charles’s army survived the day. The life kept here is that joint command, and the attack that failed to enclose the royalists.',
+    university: 'Manchester is the parliamentary general who stood with Waller over the assault at this Berkshire village. His regiments were the wing assigned to the face of the royalist line that Waller’s column did not strike. The design was to catch Charles between the two. A defence that did not collapse left the king still at the head of his host when fighting stopped. What this life holds is Manchester’s part in that unfinished encirclement, and the survival of the army he had come to destroy.',
+  },
+  sources: secondNewbury1644.sources,
+};
+
+export const princeMaurice: EraFigure = {
+  id: 'prince_maurice',
+  name: 'Prince Maurice',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and British Battles both place Prince Maurice’s troops at Speen on 27 October 1644, where Waller’s wing attacked them. British Battles calls those troops Cornish foot and horse. Wikipedia calls them a mixed detachment from the west country. The king’s army was not destroyed that day.',
+  bio: {
+    primary: 'Prince Maurice commanded the royalist troops who held Speen when the parliamentary attack reached that village on 27 October 1644.',
+    secondary: 'Maurice was the royalist officer set over the troops on the western edge of the Newbury position. On 27 October 1644 Waller’s column struck those troops at Speen. They met the assault and were pushed back, yet the king’s army as a whole was not taken. The life is his command of that western post during the fight.',
+    university: 'Maurice’s command at this action was the body of royalist soldiers posted where the western approach meets the town. Waller’s wing came against that body on 27 October 1644. The post was contested, and his men gave ground, but the larger royalist host under the king was not captured. The record that remains is of the officer who received the first stroke and did not see his sovereign’s army destroyed that afternoon.',
+  },
+  sources: secondNewbury1644.sources,
+};
+
+export const speen1644Place: EraLine = {
+  id: 'speen_1644_place',
+  name: 'Speen',
+  from: '1644-10-27',
+  to: '1644-10-27',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Parliament',
+  summary: 'On 27 October 1644 Waller and Manchester fought King Charles I’s army at Speen, the Berkshire village beside Newbury.',
+  waypoints: [{ name: 'Speen', lat: 51.4108503, lng: -1.3439493 }],
+  sources: secondNewbury1644.sources,
+};
+
+export const speen1644Links: EraLink[] = [
+  { lineId: 'speen_1644_place', eventId: 'second_newbury_1644', at: 0 },
 ];
