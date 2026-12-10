@@ -3341,3 +3341,125 @@ export const anLushan: EraFigure = {
     },
   ],
 };
+
+export const battleOfArdabil730: EraEvent = {
+  id: 'battle_of_ardabil_730',
+  date: '0730',
+  precision: 'year',
+  title: 'Khazars defeat an Arab army at Ardabil',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Khazars', 'Arabs'],
+  figures: [],
+  note: 'The battle page dates the fighting from 7 December 730, names Barjik and al-Jarrah ibn Abdallah, calls the beaten army Umayyad, and has the Khazars sack Ardabil and reach Mosul. The chronology calls the beaten side an Arab army, gives the fight three days, and then has the Khazars conquer Azerbaijan, Armenia, and northern Iraq. The December day, those two names, the Umayyad label, the sack, Mosul, and Armenia stay out of the year.',
+  mapNote: 'Ardabil, where a Khazar host defeated an Arab army in 730 after three days of fighting.',
+  levels: {
+    primary: {
+      cause: 'In 730 a Khazar host and an Arab army met at Ardabil and fought across three days.',
+      what: 'The Khazars broke that Arab army on the field. Ardabil was a Khazar victory.',
+      consequence: 'After the victory the Khazars pushed into Azerbaijan and on into northern Iraq.',
+    },
+    secondary: {
+      cause: 'During 730 a Khazar host stood against an Arab army at the city of Ardabil. The struggle was not over in a morning. It filled three days, and the city, rather than an unnamed stretch of road, is where the fighting belongs. The Arab force had come into that country, and the Khazar side met it there in a pitched battle that gives the year its name.',
+      what: 'By the end of those three days the Arab army was broken. The Khazar host remained in possession of the field at Ardabil, and the success was plainly theirs. The fight does not read as a stalemate or as a withdrawal by the side that had answered the Arab advance. Ardabil saw a decided Khazar success against the soldiers who had stood to meet them.',
+      consequence: 'Victory did not remain inside the city. From Ardabil the Khazars carried the war into Azerbaijan and onward into northern Iraq, so the result of the three days reached lands the Arab army could no longer defend. The year 730 holds that sequence together: battle at the city, then a Khazar advance beyond it.',
+    },
+    university: {
+      cause: 'The engagement of 730 is fixed at Ardabil, where a Khazar host and an Arab army chose to fight. Duration is part of the cause of its fame: the contest lasted three days, long enough that neither side could treat it as a skirmish. No second town is required to explain why the armies met, because the city itself is the place the battle takes its name from. What opened the year, on this ground, was the decision to settle the quarrel by arms at Ardabil.',
+      what: 'Across those three days the Arab army was destroyed and the Khazar host kept the field. The action is a defeat, not a pause and not a bargain. Ardabil is the scene of that destruction. When the fighting stopped, the Arab side no longer had an army on that ground, and the Khazar victory was complete. The military content of 730 is that finished battle, fought at the city and decided for the Khazars.',
+      consequence: 'From the city the victors moved on. Azerbaijan lay in their path, and northern Iraq beyond it, so the gain of Ardabil was a wider advance and not a trophy left on one field. The Arab army that had fought there could not bar that road. 730 therefore closes on two linked facts: a Khazar victory at Ardabil after three days, and the spread of that victory into Azerbaijan and northern Iraq.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Ardabil',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+
+export const councilOfNicaea787: EraEvent = {
+  id: 'council_of_nicaea_787',
+  date: '0787',
+  precision: 'year',
+  title: 'Irene’s council at Nicaea restores icons',
+  kind: 'diplomacy',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire'],
+  figures: [],
+  note: 'The council page assembles the meeting in 787 at Nicaea, equates that city with present-day İznik in Bursa, and names Constantine VI beside Irene, with Tarasios presiding. It also names Leo III and the Council of Hieria. The chronology dates 787, names Empress Irene as the person who brought the council about, and says icons may be revered and venerated but not worshipped. İznik, Constantine, Tarasios, Leo III, Hieria, and the refusal of worship stay out of the year.',
+  mapNote: 'Nicaea, where Empress Irene’s council in 787 restored the veneration of icons.',
+  levels: {
+    primary: {
+      cause: 'In 787 Empress Irene brought a council to Nicaea to settle whether Byzantine churches might venerate icons.',
+      what: 'The council restored the veneration of icons. Holy images were received back into the churches.',
+      consequence: 'After 787, Byzantine churches could venerate icons again, by the decision taken at Nicaea.',
+    },
+    secondary: {
+      cause: 'Empress Irene caused a council to meet at Nicaea in 787 because the place of icons in Byzantine churches had still to be judged. The gathering was hers to bring about. Nicaea, not some other city, was the seat of that judgement, and the year is the year of the meeting. The question before the bishops was whether holy images might be venerated once more.',
+      what: 'The council answered by restoring veneration. Icons were to be honoured in the churches again, and the suppression that had kept them out was lifted at Nicaea. 787 is the date of that restoration. What the meeting did was to put holy images back into the churches of the empire, under Irene’s summons.',
+      consequence: 'Churches that had been without icons could show them and venerate them after the council rose. The decision taken at Nicaea in 787 is the turning of that policy. Irene’s gathering did not leave the question open. Veneration of icons, restored by the council, is the change the year keeps, and Nicaea is the city where it was made.',
+    },
+    university: {
+      cause: 'The meeting of 787 belongs to Empress Irene and to the city of Nicaea. She brought the council into being so that the Byzantine church could judge the veneration of icons. The cause is that summons and that place. No army is required to explain the year: a ruler called the bishops to Nicaea, and the subject they were to decide was whether holy images might be honoured in the churches. The year, the empress, and the city are the whole of the cause.',
+      what: 'The council restored veneration. Icons, kept out of the churches, were received again, and the act of honouring them was approved at Nicaea. 787 is the year of the approval. The work of the meeting was a ruling on images, given in the city Irene had chosen. What stands as the act itself is the return of icons to veneration in Byzantine churches.',
+      consequence: 'Once the council had spoken, Byzantine churches were free to venerate icons. The policy that had excluded the images gave way at Nicaea in 787, and the restoration is the result Irene’s gathering produced. Later quarrels over images belong to other years. This year ends with the council’s decision in force: holy images might be venerated, and the city of Nicaea is where that leave was given.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Second_Council_of_Nicaea',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+
+export const alfredLondon886: EraEvent = {
+  id: 'alfred_london_886',
+  date: '0886',
+  precision: 'year',
+  title: 'Alfred takes London',
+  kind: 'invasion',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['alfred_of_wessex'],
+  note: 'The royal life says that in 886 Alfred began to style himself King of the Anglo-Saxons after reoccupying London from the Vikings. The chronology says that after he repelled a Danish invasion of Kent in 885 he captured London and was acknowledged as king of all England south of the Danelaw. The new style, the Vikings, Kent, 885, and the Danelaw stay out of the year.',
+  mapNote: 'London, the city Alfred captured in 886.',
+  levels: {
+    primary: {
+      cause: 'In 886 Alfred set himself to take London, and the city was the prize of that year.',
+      what: 'London passed to Alfred. He captured the city during 886 and held it.',
+      consequence: 'The taking of London in 886 left the city in Alfred’s hands. That capture is the year’s result.',
+    },
+    secondary: {
+      cause: 'Alfred’s business in 886 was the city of London. He moved to possess it, and the year is dated by that aim. No other town has to be named before the action makes sense, because London itself was what he went to gain. The cause is a king turning his strength on the city, in that single year, with possession of London as the point of the effort.',
+      what: 'Possession changed inside 886. Alfred captured London, and the city was his. The action is that capture, not a raid that passed on and left the place to someone else. When the year is described, the deed in it is his taking of London. The city changed hands, and the man who took it was Alfred.',
+      consequence: 'London remained with Alfred after the capture. 886 is remembered for that holding of the city, which the effort of the year had been raised to secure. The result is local and plain: the city he had set out to take was in his hands. The capture achieved the possession he had sought.',
+    },
+    university: {
+      cause: 'The year 886 has its centre in Alfred’s design upon London. He made the city his object, and the effort of the year was to take it. A king moving to take London is the shape of the cause, and the date does not stretch beyond that year. London is both the destination and the reason the year is marked. The cause stops at his decision to possess it.',
+      what: 'Alfred captured London in 886. The transfer of the city is the action, complete in that year, and it is told as a taking rather than as a visit. He held what he had come to take. No second city shares the report. What the year records is that London passed into Alfred’s hands during 886 and stayed there as his.',
+      consequence: 'With London in his possession, the aim of 886 was reached. The city he had moved against was his, and the capture did not have to be repeated for the year to count. What remains is a king holding London because he had taken it. The consequence is that possession, dated to 886, and it stands without a later title or a war fought somewhere else.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Alfred_the_Great',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};

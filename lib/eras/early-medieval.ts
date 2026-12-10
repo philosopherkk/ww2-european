@@ -113,6 +113,9 @@ import {
   sackOfRome846,
   anLushanChangan755,
   anLushan,
+  battleOfArdabil730,
+  councilOfNicaea787,
+  alfredLondon886,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -1503,6 +1506,62 @@ const roundFifty: EraEpisode = {
   links: [{ lineId: 'changan_755_place', eventId: 'an_lushan_changan_755', at: 0 }],
 };
 
+const ardabil730Place: EraLine = {
+  id: 'ardabil_730_place',
+  name: 'Ardabil',
+  from: '0730',
+  to: '0730',
+  domain: 'land',
+  mover: 'Khazars',
+  routeKind: 'site',
+  summary: 'In 730 a Khazar host defeated an Arab army at Ardabil after three days of fighting.',
+  waypoints: [{ name: 'Ardabil', lat: 38.2402188, lng: 48.2907724 }],
+  sources: battleOfArdabil730.sources,
+};
+
+const roundFiftyOne: EraEpisode = {
+  id: 'ardabil-730',
+  title: 'The Khazars at Ardabil',
+  monthLabel: 'Year 730',
+  events: [battleOfArdabil730],
+  lines: [ardabil730Place],
+  figures: [],
+  links: [{ lineId: 'ardabil_730_place', eventId: 'battle_of_ardabil_730', at: 0 }],
+};
+
+const roundFiftyTwo: EraEpisode = {
+  id: 'nicaea-787',
+  title: 'The Council of Nicaea',
+  monthLabel: 'Year 787',
+  events: [councilOfNicaea787],
+  lines: [],
+  figures: [],
+  links: [],
+};
+
+const london886Place: EraLine = {
+  id: 'london_886_place',
+  name: 'London',
+  from: '0886',
+  to: '0886',
+  domain: 'land',
+  mover: 'Wessex',
+  routeKind: 'site',
+  summary: 'In 886 Alfred captured London.',
+  waypoints: [{ name: 'London', lat: 51.5156177, lng: -0.0919983 }],
+  sources: alfredLondon886.sources,
+};
+
+const roundFiftyThree: EraEpisode = {
+  id: 'london-886',
+  title: 'Alfred Takes London',
+  monthLabel: 'Year 886',
+  events: [alfredLondon886],
+  lines: [london886Place],
+  figures: [alfredOfWessex],
+  links: [{ lineId: 'london_886_place', eventId: 'alfred_london_886', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree] as EraEpisode[],
 };
