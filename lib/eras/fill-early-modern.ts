@@ -4705,3 +4705,184 @@ export const stratton1643Place: EraLine = {
 export const stratton1643Links: EraLink[] = [
   { lineId: 'stratton_1643_place', eventId: 'stratton_1643', at: 0 },
 ];
+
+
+export const lansdown1643: EraEvent = {
+  id: 'lansdown_1643',
+  date: '1643-07-05',
+  precision: 'day',
+  title: 'Battle of Lansdown Hill',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['ralph_hopton', 'william_waller'],
+  note: 'Wikipedia and British Battles both date the battle 5 July 1643 on Lansdown Hill, north of Bath, and both send Hopton’s royalists from Marshfield to that hill on the day. Both name Sir Ralph Hopton with the royalists and Sir William Waller with parliament. British Battles treats Prince Maurice as a nominal royalist commander and Hopton as the officer in day-to-day charge. Wikipedia names Hopton as the royalist commander. Strengths differ, so none are stated. Both say Sir Bevil Grenville was mortally wounded, that a powder cart exploded as the royalists drew off, and that Hopton was wounded.',
+  mapNote: 'On 5 July 1643 Sir Ralph Hopton’s royalists left Marshfield and attacked Sir William Waller’s post on Lansdown Hill, north of Bath.',
+  levels: {
+    primary: {
+      cause: 'Sir William Waller held Bath with Parliament’s western army. Sir Ralph Hopton’s royalists, finding the crest too strong, drew off to Marshfield, north-east of Lansdown Hill.',
+      what: 'On 5 July 1643 the royalists left Marshfield and attacked the works Waller had raised at the north end of Lansdown Hill, north of Bath.',
+      consequence: 'They took the hill. Powder was then nearly spent, so Hopton’s army could not stay and had to leave the ground it had just won.',
+    },
+    secondary: {
+      cause: 'Bath stood in the way of any further royalist move through the west. On 4 July Hopton’s army looked at Waller’s entrenched crest, found it too strong for a climb that day, and drew off to Marshfield, the market town several miles to the north-east.',
+      what: 'Before daylight on the fifth, Waller fortified the northern lip of the hill, and mounted men went forward to alarm the outposts. The column that had drawn off to Marshfield then came on by the road that crosses the crest towards Bath, and the fighting settled on the slope rather than in the city below.',
+      consequence: 'The crest changed hands. Cornish foot had paid heavily for it, Sir Bevil Grenville among those mortally hurt, and the powder was almost gone. A force that had stormed the top could not risk another action, and it quit the ridge.',
+    },
+    university: {
+      cause: 'The western campaign was still open in the first days of July. Waller, serving the Commons, had planted his field force in Bath so that Hopton’s royalist host, moving east, would have to pass him. Hopton directed those troops in practice. After seeing how firmly the height was held, they declined a frontal ascent on 4 July and retired to Marshfield, the small town on the road behind the hill. The Cornish foot were the men any climb would fall to.',
+      what: 'Morning on 5 July found parliamentary foot behind fresh banks at the northern lip. Parties of horse went forward against the pickets. Hopton’s column left Marshfield and took the lane over the height towards Bath. Hedges filled with skirmishers as the two sides closed. The Cornish regiments then climbed, and the line posted on the summit gave way under that assault on the height itself.',
+      consequence: 'Owning the summit did not become a lasting occupation. Little powder remained, most of the horse had gone, and Waller was back in Bath. As the royalists drew off, a cart of powder exploded and Hopton was wounded. The men who had climbed marched away in poor spirits. What the day produced was a captured crest and a retreat the victors could not avoid after the cart blew.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lansdowne', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/battle-of-lansdown/', publisher: 'British Battles' },
+  ],
+};
+
+export const marshfieldLansdown1643: EraLine = {
+  id: 'marshfield_lansdown_1643',
+  name: 'Marshfield to Lansdown',
+  from: '1643-07-04',
+  to: '1643-07-05',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'On 5 July 1643 Sir Ralph Hopton’s royalists left Marshfield and attacked Sir William Waller’s post on Lansdown Hill, north of Bath.',
+  waypoints: [
+    { name: 'Marshfield', lat: 51.4620719, lng: -2.3182405 },
+    { name: 'Lansdown', lat: 51.3952731, lng: -2.3665969 },
+  ],
+  sources: lansdown1643.sources,
+};
+
+export const marshfieldLansdown1643Links: EraLink[] = [
+  { lineId: 'marshfield_lansdown_1643', eventId: 'lansdown_1643', at: 0 },
+  { lineId: 'marshfield_lansdown_1643', eventId: 'lansdown_1643', at: 1 },
+];
+
+export const cropredy1644: EraEvent = {
+  id: 'cropredy_1644',
+  date: '1644-06-29',
+  precision: 'day',
+  title: 'Battle of Cropredy Bridge',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['charles_i', 'william_waller'],
+  note: 'Wikipedia and British Battles both date the battle 29 June 1644 at Cropredy Bridge, north of Banbury in Oxfordshire. Both send King Charles I’s army north from Banbury that day, with Sir William Waller attacking across the River Cherwell. Both say Waller’s army lost about 700 men. The gun totals differ, eleven in one account and fourteen in the other, so no gun figure is stated. Foot totals also differ, so they are not stated.',
+  mapNote: 'On 29 June 1644 King Charles I marched north from Banbury, and Sir William Waller was beaten at Cropredy Bridge.',
+  levels: {
+    primary: {
+      cause: 'In June 1644 King Charles I and Sir William Waller were both near Banbury, each seeking a fight on ground of his own choosing.',
+      what: 'On 29 June the king marched his army north from Banbury. Waller struck the royalist rear at Cropredy Bridge on the River Cherwell.',
+      consequence: 'Royalist horse drove Waller’s men back across the bridge. About 700 of his soldiers were lost, and his army left the field beaten.',
+    },
+    secondary: {
+      cause: 'The king’s Oxford army and Waller’s separate column had shadowed one another for weeks. By 28 June Charles was at Banbury and Waller was close by, the two hosts posted so that neither would leave a strong bank of the Cherwell without a reason. A battle still wanted a mistake.',
+      what: 'On the twenty-ninth the royalist column set off north from Banbury. Waller sent foot and horse across the Cherwell at Cropredy Bridge to strike the rear of that column, and took another party over a ford about a mile farther south.',
+      consequence: 'The rear guard turned and threw the attackers back over the water. About 700 of Waller’s soldiers were lost, and guns that had crossed the river were taken. He drew off from the bridge. The king kept the road north of the town.',
+    },
+    university: {
+      cause: 'Charles commanded the royalist army in person, with Waller opposite him for parliament. Neither wished to quit a strong bank of the Cherwell, which offered few crossings. On 28 June they lay about Banbury in Oxfordshire, skirmishing for a chance to pull the other onto worse ground. The next morning gave Charles the chance to march and Waller the chance to strike a stretched column.',
+      what: 'Charles ordered the march north from Banbury. A party was left to hold Cropredy Bridge until the column had passed. Waller, from Bourton Hill, saw the royalists level with that village and sent Middleton over the bridge with horse and foot, while he himself took musketeers to Slat Mill ford. The aim was to pinch the rearmost brigade before it could close up on the rest.',
+      consequence: 'Cleveland’s horse did not wait. They charged the foot that had crossed, and a second charge pushed Middleton back onto the west bank. About 700 of Waller’s soldiers were gone from the ranks. He abandoned the attack and kept the crossings with a thinner guard. The royalist success at the bridge left his column unfit to force another action that week. Banbury lay behind the king.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cropredy_Bridge', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/battle-of-cropredy-bridge/', publisher: 'British Battles' },
+  ],
+};
+
+export const banburyCropredy1644: EraLine = {
+  id: 'banbury_cropredy_1644',
+  name: 'Banbury to Cropredy',
+  from: '1644-06-29',
+  to: '1644-06-29',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'On 29 June 1644 King Charles I marched north from Banbury, and Sir William Waller was beaten at Cropredy Bridge.',
+  waypoints: [
+    { name: 'Banbury', lat: 52.0601807, lng: -1.3402795 },
+    { name: 'Cropredy', lat: 52.1156836, lng: -1.3167431 },
+  ],
+  sources: cropredy1644.sources,
+};
+
+export const banburyCropredy1644Links: EraLink[] = [
+  { lineId: 'banbury_cropredy_1644', eventId: 'cropredy_1644', at: 0 },
+  { lineId: 'banbury_cropredy_1644', eventId: 'cropredy_1644', at: 1 },
+];
+
+export const lostwithiel1644: EraEvent = {
+  id: 'lostwithiel_1644',
+  date: '1644-09-02',
+  precision: 'day',
+  title: 'Battle of Lostwithiel',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['charles_i', 'earl_of_essex', 'philip_skippon'],
+  note: 'Wikipedia opens the fighting on 21 August 1644. British Battles opens the campaign on 11 August. Both date the surrender 2 September 1644 at Lostwithiel in Cornwall, and both send the Earl of Essex south from Bodmin to that town. Both say he then left by boat for Plymouth and that Philip Skippon surrendered the troops who remained. Both date Sir William Balfour’s cavalry breakout 31 August. Army strengths differ, so none are stated.',
+  mapNote: 'The Earl of Essex marched south from Bodmin to Lostwithiel, and on 2 September 1644 Philip Skippon surrendered the army left there.',
+  levels: {
+    primary: {
+      cause: 'The Earl of Essex led his parliamentary army into Cornwall and marched south from Bodmin to Lostwithiel, meaning to keep touch with the fleet at Fowey.',
+      what: 'King Charles I closed round that town. Essex escaped. On 2 September 1644 Philip Skippon surrendered the troops who remained.',
+      consequence: 'The Cornish campaign ended with the parliamentary foot given up at Lostwithiel. Their horse had already broken out and got away.',
+    },
+    secondary: {
+      cause: 'Essex had come into the south-west and found Cornwall would not fill his ranks. From Bodmin he shifted the army south to Lostwithiel, on the Fowey, so that ships of the parliamentary fleet could still reach him. Charles, bringing the Oxford army together with the Cornish royalists, meant to shut that valley.',
+      what: 'The royalists took the heights about the town and blocked the estuary. Essex left by boat for Plymouth and put Skippon over the infantry who stayed. On 2 September 1644 that officer yielded the men still in his hands, the mounted regiments having already ridden clear.',
+      consequence: 'A formed parliamentary army ceased to exist in Cornwall. The king took the surrendered weapons and let the disarmed men march off towards Southampton. The western blow to the Commons was the loss of the foot Essex had brought into the county.',
+    },
+    university: {
+      cause: 'Parliament had split its generals, and the task that carried Essex into Cornwall left him without the recruits he expected. He camped at Bodmin, then moved his force south to Lostwithiel, posting men at Restormel and on Beacon Hill and a detachment in Fowey so the Earl of Warwick’s ships would have a harbour. Charles joined the Cornish royalists and set himself to seal the river valley against any escape except by sea.',
+      what: 'High ground north and east of the town passed to the royalists, and the harbour mouth was stopped. On 31 August Sir William Balfour took the cavalry out across the river. Essex followed by water towards Plymouth, and the infantry woke under Skippon. They tried to fall back towards the port, were pushed back towards Castle Dore, and on 2 September Skippon yielded. Charles accepted the surrender that same day.',
+      consequence: 'Skippon’s men handed over their arms and were allowed to leave for Southampton under escort. The horse Essex had counted on were already gone with Balfour, who had broken out on 31 August. Essex himself had left by boat for Plymouth. What remained of his command in Cornwall was a disarmed column, not an army. The king’s campaign in the west closed on that surrender at Lostwithiel.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lostwithiel', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/battle-of-lostwithiel/', publisher: 'British Battles' },
+  ],
+};
+
+export const philipSkippon: EraFigure = {
+  id: 'philip_skippon',
+  name: 'Philip Skippon',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia calls Philip Skippon Essex’s commander of the infantry and says the earl fled by boat, leaving Skippon in command. British Battles calls him major-general and says he commanded the parliamentary rearguard. Both say the force he then led surrendered at Lostwithiel on 2 September 1644.',
+  bio: {
+    primary: 'Philip Skippon commanded the parliamentary troops who surrendered at Lostwithiel on 2 September 1644, after the Earl of Essex had left them.',
+    secondary: 'Skippon commanded parliamentary troops under Essex during the stand at Lostwithiel. When the earl escaped by boat, the foot stayed with Skippon. On 2 September 1644 he yielded those men to King Charles I. The life kept here is that last command and the surrender in Cornwall.',
+    university: 'The officer who remained once Essex had gone was Philip Skippon. He directed the parliamentary soldiers through the defence of Lostwithiel, and they were still his after the horse broke out on 31 August. On 2 September 1644 the men with him gave themselves up to the king and were marched away disarmed. What this life keeps is his direction of that surrendered force, not the flight of the general who left it.',
+  },
+  sources: lostwithiel1644.sources,
+};
+
+export const bodminLostwithiel1644: EraLine = {
+  id: 'bodmin_lostwithiel_1644',
+  name: 'Bodmin to Lostwithiel',
+  from: '1644-08',
+  to: '1644-09-02',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'The Earl of Essex marched south from Bodmin to Lostwithiel, and on 2 September 1644 the army he left there surrendered to King Charles I.',
+  waypoints: [
+    { name: 'Bodmin', lat: 50.4707250, lng: -4.7243205 },
+    { name: 'Lostwithiel', lat: 50.4074780, lng: -4.6678178 },
+  ],
+  sources: lostwithiel1644.sources,
+};
+
+export const bodminLostwithiel1644Links: EraLink[] = [
+  { lineId: 'bodmin_lostwithiel_1644', eventId: 'lostwithiel_1644', at: 0 },
+  { lineId: 'bodmin_lostwithiel_1644', eventId: 'lostwithiel_1644', at: 1 },
+];
