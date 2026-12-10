@@ -1,9 +1,9 @@
 {
-  "nextIndex": 3,
+  "nextIndex": 4,
   "lastRunDate": "2026-12-10",
-  "lastChapterId": "iron-empires",
-  "lastStatus": "skip",
+  "lastChapterId": "persia-greece",
+  "lastStatus": "ok",
   "roundsPerDay": 7,
-  "roundsToday": 2,
-  "updatedAt": "2026-12-10T00:10:57.828Z"
+  "roundsToday": 3,
+  "updatedAt": "2026-12-10T00:10:57.907Z"
 }
