@@ -2892,3 +2892,379 @@ export const LATE_MEDIEVAL_ROUND12_LINKS: EraLink[] = [
   ...jargeauChateauneuf1428Links,
   ...parisPatay1429Links,
 ];
+
+const auray1364: EraEvent = {
+  id: "auray_1364",
+  date: "1364-09-29",
+  precision: 'day',
+  title: "Battle of Auray",
+  kind: 'battle',
+  fronts: ["france_and_low_countries"],
+  countries: ["England", "France", "Brittany"],
+  figures: ["john_de_montfort", "charles_of_blois", "bertrand_du_guesclin"],
+  note: "Wikipedia records that John de Montfort’s father had already died, and treats the victor as John IV. British Battles calls the commander John de Montfort. Both date the fight to 29 September 1364, record the death of Charles of Blois, and record that Bertrand du Guesclin was taken. Strengths differ, so none is given.",
+  mapNote: "On 29 September 1364 John de Montfort’s army defeated and killed Charles of Blois at Auray, and Bertrand du Guesclin was captured.",
+  levels: {
+    primary: {
+      cause: "John de Montfort, with English captains beside him, besieged Auray in the struggle over who should rule Brittany.",
+      what: "On 29 September 1364 his army defeated Charles of Blois outside Auray, and Charles was killed.",
+      consequence: "Bertrand du Guesclin was taken prisoner, and Montfort’s side held the field.",
+    },
+    secondary: {
+      cause: "Brittany’s ducal succession had already divided the duchy between John de Montfort and Charles of Blois. In 1364 Montfort, helped by English soldiers, attacked Auray and besieged it. Charles marched to the relief with French troops under Bertrand du Guesclin. The two hosts met outside the town when the relief came up and the besiegers turned out to face it.",
+      what: "The battle was fought on 29 September 1364 outside Auray. Charles of Blois led the Franco-Breton line and was struck down and killed when that line broke. Du Guesclin, who had commanded French troops in Charles’s army, surrendered and was taken. John de Montfort’s Anglo-Breton army remained in possession when the fighting stopped.",
+      consequence: "Charles of Blois was dead, and the captain who had brought the French contingent was a prisoner of the winners. John de Montfort’s claim to Brittany had the victory of that day behind it. The killing of Charles and the capture of du Guesclin are the losses the Franco-Breton side took at Auray.",
+    },
+    university: {
+      cause: "The duchy of Brittany was contested by John de Montfort and by Charles of Blois, and each drew soldiers from the Anglo-French war. Montfort’s attack on Auray in 1364 was backed by English captains. Charles answered with a Franco-Breton army that included French troops under Bertrand du Guesclin. He came to raise the siege. Montfort, who had been pressing Auray, drew his men out to meet that relief. The battle grew out of the siege and out of the army that arrived to break it.",
+      what: "On 29 September 1364 the armies fought outside the town of Auray. Charles of Blois arrayed his men and ordered the attack. The struggle went against him. His line broke, he was struck down, and he was killed on the field. Bertrand du Guesclin, fighting with the French contingent, was forced to surrender and was taken prisoner. John de Montfort’s men, with their English companions, held the ground when the Franco-Breton ranks fled.",
+      consequence: "The day ended the open fight for Auray in Montfort’s favour. Charles of Blois, the rival claimant, was dead and could not renew the battle. Du Guesclin’s capture removed the French captain who had come with the relief. Montfort’s army was the force left outside the town. The settlement of 29 September 1364 is a victory for John de Montfort, the death of Charles of Blois, and Bertrand du Guesclin in enemy hands.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Auray",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-auray/",
+      publisher: "British Battles",
+    },
+  ],
+};
+
+const najera1367: EraEvent = {
+  id: "najera_1367",
+  date: "1367-04-03",
+  precision: 'day',
+  title: "Battle of Nájera",
+  kind: 'battle',
+  fronts: ["iberia"],
+  countries: ["England", "Castile", "France"],
+  figures: ["edward_the_black_prince", "peter_of_castile", "henry_of_trastamara", "bertrand_du_guesclin"],
+  note: "British Battles spells the king Pedro and the rival Henry of Trastamara, and spells the French captain Guescelin. Wikipedia uses Peter of Castile, Henry of Trastámara, and Bertrand du Guesclin. British Battles says du Guesclin was captured. Wikipedia says men who fought for Henry were captured and later ransomed, without naming him in that sentence, so his capture is not stated for this battle. A dawn move is dated 1467 in one sentence of the British Battles page, while that page and Wikipedia date the battle to 3 April 1367. Troop numbers differ, so none is given.",
+  mapNote: "The Black Prince crossed the Ebro at Logroño, moved on to Navarrete, and on 3 April 1367 defeated Henry of Trastámara at Nájera.",
+  levels: {
+    primary: {
+      cause: "Edward, the Black Prince, brought an English army into Castile to uphold King Peter against Henry of Trastámara, his half-brother.",
+      what: "On 3 April 1367 that army defeated Henry at Nájera, after crossing the Ebro at Logroño and moving on through Navarrete.",
+      consequence: "Henry escaped the defeat, and the English victory at Nájera did not put him in King Peter’s hands.",
+    },
+    secondary: {
+      cause: "Castile’s crown was disputed by King Peter and by Henry of Trastámara, the sibling who had French troops at his side. Bertrand du Guesclin led those troops. The prince of Wales brought an army for Peter over the Ebro at Logroño, then along the road to the village of Navarrete. Henry left the Najerilla to face that column. The meeting was the clash of the king’s party with the challenger’s French men.",
+      what: "The fight fell on 3 April 1367 at Nájera. From Navarrete the prince’s column left the straight road before dawn and came upon Henry’s host. His men broke that French and Castilian line. Du Guesclin had commanded the challenger’s French contingent in the front of the host. Henry himself was not taken.",
+      consequence: "The field belonged to the prince of Wales and to King Peter’s side. Henry of Trastámara left the ground a free man. The French contingent that had stood with him was broken with the rest of his host. What this April day decided was a beaten army at Nájera and a challenger who had slipped away.",
+    },
+    university: {
+      cause: "King Peter of Castile and Henry of Trastámara were half-brothers at war for the same realm, and the wider Anglo-French struggle supplied each of them with outside soldiers. Peter’s ally was Edward, prince of Wales, who brought an army into Castile. Henry’s ally was Bertrand du Guesclin, whose French soldiers stood with him. When the invaders crossed the Ebro at Logroño they were making for the interior. Henry answered by leaving the river line of the Najerilla and offering battle rather than letting them pass. The cause of the day is that choice: a prince’s army on the road from Logroño through Navarrete, and a challenger who came out to stop it.",
+      what: "Navarrete lay on that road, short of the ground where Henry had drawn up, and the prince formed his men there before the final move. On the morning of 3 April 1367 he did not march straight at the waiting line. He took his soldiers by a flanking path and struck Henry’s army near Nájera. The French men-at-arms under du Guesclin met the attack and were overcome. By the end of the fighting the challenger’s order had collapsed. Henry was neither killed nor captured. The action is that flanking march from Navarrete, the collapse at Nájera, and the escape of the man who had claimed the crown.",
+      consequence: "Nájera was a clear success for the prince of Wales and for the king he had come to support, and a clear defeat for Henry of Trastámara. Because the challenger got away, the victory did not put him in Peter’s hands. Du Guesclin’s French contingent did not save the day, and the host it had stiffened was routed. The result that stands from 3 April 1367 is the rout at Nájera, the freedom of the man who had come out from the Najerilla, and an English-led army still in possession of the ground.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_N%C3%A1jera",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-najera/",
+      publisher: "British Battles",
+    },
+  ],
+};
+
+const cravant1423: EraEvent = {
+  id: "cravant_1423",
+  date: "1423-07-31",
+  precision: 'day',
+  title: "Battle of Cravant",
+  kind: 'battle',
+  fronts: ["france_and_low_countries"],
+  countries: ["England", "France", "Burgundy", "Scotland"],
+  figures: ["thomas_montagu", "john_stewart_of_darnley"],
+  note: "Wikipedia’s background names John Stewart, Earl of Buchan, as commander of the mixed Franco-Scottish force. The same page’s account of the fighting, and British Battles, name Sir John Stewart of Darnley, who was captured and lost an eye. Salisbury is Thomas Montagu on the British Battles page. Wikipedia also spells him Montacute. Strengths differ, so none is given. British Battles names a captured Comte de Ventadour where Wikipedia names the Comte de Vendôme, so that prisoner is not stated here.",
+  mapNote: "An English and Burgundian army assembled at Auxerre and on 31 July 1423 defeated a Franco-Scottish force at Cravant on the Yonne.",
+  levels: {
+    primary: {
+      cause: "Thomas Montagu, Earl of Salisbury, led an English and Burgundian army to relieve Cravant from a Franco-Scottish siege.",
+      what: "The allies left Auxerre, and on 31 July 1423 they defeated that force at Cravant on the Yonne.",
+      consequence: "Sir John Stewart of Darnley was captured and lost an eye, and Salisbury’s army held the town.",
+    },
+    secondary: {
+      cause: "In the summer of 1423 a Franco-Scottish army besieged the town of Cravant on the River Yonne, south of Auxerre. Thomas Montagu, Earl of Salisbury, came with English troops, and Burgundian soldiers joined him. The two contingents assembled at Auxerre on 29 July. Their errand was to break the siege and reach the garrison.",
+      what: "On 30 July Salisbury’s army marched south from Auxerre toward Cravant. The next day, 31 July 1423, the allies crossed the Yonne and defeated the besiegers. Sir John Stewart of Darnley, who commanded the Franco-Scottish host, was taken and lost an eye in the fight. The relief then held the town it had marched to save.",
+      consequence: "Cravant stayed with the English and Burgundian side. Darnley was a prisoner, and the Franco-Scottish siege had failed. Salisbury’s relief, begun at Auxerre and finished on the Yonne, is the success of 31 July 1423. The captain who had invested the town did not leave it free.",
+    },
+    university: {
+      cause: "Cravant stood on the Yonne south of Auxerre, and in 1423 a Franco-Scottish army sat down before it for the Dauphin. Sir John Stewart of Darnley commanded that besieging host. Thomas Montagu, Earl of Salisbury, brought the English soldiers of the relief, while Burgundy added a contingent of its own. Auxerre was the meeting place. On 29 July the two allied bodies were there together, and a council in the cathedral settled how they would fight. The cause of the march is that siege, and the decision at Auxerre to go and raise it.",
+      what: "The army left Auxerre on 30 July 1423 and marched along the Yonne toward the besieged town. On 31 July it found the Franco-Scottish host between the river and Cravant. Salisbury took his men across the Yonne and broke the besiegers on the far bank. Darnley was captured in the defeat and lost an eye. The allies went into the town they had come to save. The day’s action is that march from Auxerre, the crossing, and the capture of the Scottish commander.",
+      consequence: "The siege of Cravant was over. An English and Burgundian army under the Earl of Salisbury held the town, and the Franco-Scottish force that had invested it was beaten. Sir John Stewart of Darnley did not leave a free man: he was a prisoner and he had lost an eye. The relief that had mustered at Auxerre on 29 July had done what it came to do. The result of 31 July 1423 is the rescue of Cravant and the loss of the captain who had besieged it.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Cravant",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-cravant/",
+      publisher: "British Battles",
+    },
+  ],
+};
+
+const henryOfTrastamara: EraFigure = {
+  id: "henry_of_trastamara",
+  name: "Henry of Trastámara",
+  role: "commander",
+  country: "Castile",
+  allegiance: "Castile",
+  note: "British Battles spells him Henry of Trastamara and calls him king. Wikipedia calls him Count Henry of Trastámara.",
+  bio: {
+    primary: "Henry of Trastámara led the host that Edward, the Black Prince, defeated at Nájera on 3 April 1367, and he escaped the field.",
+    secondary: "Henry of Trastámara was the half-brother who fought King Peter of Castile for the crown, with French troops under Bertrand du Guesclin beside him. He left the Najerilla to meet the prince of Wales. On 3 April 1367 his army was beaten at Nájera after the prince came on from Logroño and Navarrete. Henry was not killed and he was not taken.",
+    university: "Henry of Trastámara is the challenger for Castile at Nájera. He had French soldiers commanded by Bertrand du Guesclin, and he chose to come out from the Najerilla rather than let the prince of Wales pass into the interior. The prince had crossed the Ebro at Logroño and formed at Navarrete. Before dawn on 3 April 1367 that column left the straight road and struck Henry’s host near Nájera. The line collapsed. Henry got away, so the defeat did not make him a prisoner. His part in the battle is the decision to fight, the loss of the field, and the escape.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_N%C3%A1jera",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-najera/",
+      publisher: "British Battles",
+    },
+  ],
+};
+
+const peterOfCastile: EraFigure = {
+  id: "peter_of_castile",
+  name: "Peter of Castile",
+  role: "commander",
+  country: "Castile",
+  allegiance: "Castile",
+  note: "British Battles calls him Pedro and Pedro the Cruel, and describes him as displaced. Wikipedia calls him King Peter of Castile.",
+  bio: {
+    primary: "King Peter of Castile was the ruler the Black Prince came to support, and on 3 April 1367 their army defeated Henry of Trastámara at Nájera.",
+    secondary: "Peter was king of Castile and the half-brother of Henry of Trastámara, who fought him with French help. Edward, prince of Wales, brought an army onto Peter’s side, crossed the Ebro at Logroño, and went on by Navarrete. At Nájera on 3 April 1367 that army broke Henry’s host. Peter’s rival escaped, so the day was a victory without a captured challenger.",
+    university: "King Peter of Castile is the monarch for whom the prince of Wales fought at Nájera. His rival was his half-brother Henry of Trastámara, whose French contingent was led by Bertrand du Guesclin. Peter’s allies entered by the Ebro crossing at Logroño and took the road through Navarrete. On 3 April 1367 they defeated Henry near Nájera after leaving the straight approach. The challenger fled the field. Peter’s life in this battle is the king whose army won the ground and whose rival was not brought back a prisoner.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_N%C3%A1jera",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-najera/",
+      publisher: "British Battles",
+    },
+  ],
+};
+
+const bertrandDuGuesclin: EraFigure = {
+  id: "bertrand_du_guesclin",
+  name: "Bertrand du Guesclin",
+  role: "commander",
+  country: "France",
+  allegiance: "France",
+  note: "British Battles spells the name Guescelin. Wikipedia spells it Guesclin. His capture is stated for Auray. At Nájera, British Battles names him among the captured captains, and Wikipedia does not name him in that sentence.",
+  bio: {
+    primary: "Bertrand du Guesclin commanded French troops for Henry of Trastámara at Nájera and for Charles of Blois at Auray, and he was captured in the defeat at Auray.",
+    secondary: "Du Guesclin led the French contingent that stood with Henry of Trastámara when the Black Prince defeated that host at Nájera on 3 April 1367. He later commanded French troops in the army of Charles of Blois. On 29 September 1364, outside Auray, that army was beaten, Charles was killed, and du Guesclin surrendered and was taken prisoner.",
+    university: "Bertrand du Guesclin is the French commander who served Henry of Trastámara at Nájera and Charles of Blois at Auray. At Nájera, on 3 April 1367, his contingent met the army the prince of Wales had brought from Logroño through Navarrete, and Henry’s host was routed. At Auray, on 29 September 1364, he fought in the relief of the town John de Montfort was besieging. Charles of Blois was killed there, and du Guesclin was forced to surrender. His life in these two fields is the captain whose men lost at Nájera and who himself became a prisoner at Auray.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_N%C3%A1jera",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-najera/",
+      publisher: "British Battles",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Auray",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-auray/",
+      publisher: "British Battles",
+    },
+  ],
+};
+
+const johnDeMontfort: EraFigure = {
+  id: "john_de_montfort",
+  name: "John de Montfort",
+  role: "commander",
+  country: "Brittany",
+  allegiance: "Brittany",
+  note: "Wikipedia says his father had already died and calls this commander John IV. British Battles calls him John de Montfort.",
+  bio: {
+    primary: "John de Montfort besieged Auray and on 29 September 1364 defeated Charles of Blois there, in the struggle for Brittany.",
+    secondary: "John de Montfort claimed Brittany against Charles of Blois. In 1364 he attacked Auray with English captains in his army and pressed the siege. Charles came to relieve the town with French troops under Bertrand du Guesclin. On 29 September the armies fought outside Auray. Montfort’s side won, Charles was killed, and du Guesclin was captured.",
+    university: "John de Montfort is the Breton claimant who took Auray by siege and by battle in 1364. English soldiers served with him. Charles of Blois marched to raise the siege, bringing Bertrand du Guesclin and a Franco-Breton host. Montfort drew his men out and fought on 29 September outside the town. Charles was struck down and killed. Du Guesclin surrendered. Montfort’s life in this action is the besieger who turned to meet the relief and left the field as the winner.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Auray",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-auray/",
+      publisher: "British Battles",
+    },
+  ],
+};
+
+const charlesOfBlois: EraFigure = {
+  id: "charles_of_blois",
+  name: "Charles of Blois",
+  role: "commander",
+  country: "France",
+  allegiance: "France",
+  note: "Wikipedia says he was finished off by an English soldier after a lance strike. British Battles says he was killed when his army was routed.",
+  bio: {
+    primary: "Charles of Blois led the Franco-Breton army at Auray on 29 September 1364, was defeated by John de Montfort, and was killed.",
+    secondary: "Charles of Blois was John de Montfort’s rival for Brittany. He brought an army, with Bertrand du Guesclin among the French captains, to relieve Auray in September 1364. On 29 September he attacked outside the town. His line broke. He was struck down and killed, and du Guesclin was taken prisoner in the same defeat.",
+    university: "Charles of Blois is the claimant who died at Auray. He opposed John de Montfort for the duchy and answered the siege of Auray with a Franco-Breton army that included French troops under Bertrand du Guesclin. On 29 September 1364 he ordered the attack outside the town. The fight turned against him. He was killed on the field after his ranks broke, and the French captain who had come with him surrendered. His life here is the leader of that relief, and the man who did not survive the day.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Auray",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-auray/",
+      publisher: "British Battles",
+    },
+  ],
+};
+
+const thomasMontagu: EraFigure = {
+  id: "thomas_montagu",
+  name: "Thomas Montagu, Earl of Salisbury",
+  role: "commander",
+  country: "England",
+  allegiance: "England",
+  note: "Wikipedia spells him Thomas Montacute. British Battles spells him Thomas Montagu and also Montague.",
+  bio: {
+    primary: "Thomas Montagu, Earl of Salisbury, led the English and Burgundian army from Auxerre and defeated a Franco-Scottish force at Cravant on 31 July 1423.",
+    secondary: "Salisbury commanded the English soldiers sent to relieve Cravant, a town on the Yonne south of Auxerre that a Franco-Scottish army was besieging. Burgundian troops joined him. They assembled at Auxerre on 29 July 1423, marched on 30 July, and on 31 July crossed the river and beat the besiegers. Sir John Stewart of Darnley, who led that host, was captured.",
+    university: "Thomas Montagu, Earl of Salisbury, is the English commander of the relief of Cravant. A Franco-Scottish army under Sir John Stewart of Darnley had invested the town on the Yonne. Salisbury’s men and a Burgundian contingent met at Auxerre on 29 July 1423 and held their council there. They left the next day and on 31 July fought their way across the river into the face of the besiegers. Darnley was taken and lost an eye. Salisbury’s life in this campaign is the march from Auxerre and the victory that raised the siege.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Cravant",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-cravant/",
+      publisher: "British Battles",
+    },
+  ],
+};
+
+const johnStewartOfDarnley: EraFigure = {
+  id: "john_stewart_of_darnley",
+  name: "Sir John Stewart of Darnley",
+  role: "commander",
+  country: "Scotland",
+  allegiance: "Scotland",
+  note: "Wikipedia’s background also names John Stewart, Earl of Buchan, as commander of the mixed force. The battle narrative names Darnley, as does British Battles.",
+  bio: {
+    primary: "Sir John Stewart of Darnley commanded the Franco-Scottish army at Cravant on 31 July 1423, where he was defeated, captured, and lost an eye.",
+    secondary: "Darnley led the Franco-Scottish host that besieged Cravant on the Yonne in the summer of 1423. Thomas Montagu, Earl of Salisbury, brought an English and Burgundian relief from Auxerre. On 31 July that relief crossed the river and broke Darnley’s army. He was taken prisoner and he lost an eye in the fighting.",
+    university: "Sir John Stewart of Darnley is the commander of the Franco-Scottish siege of Cravant. His army sat before the town, south of Auxerre, until an allied relief under the Earl of Salisbury came down the Yonne. The allies had mustered at Auxerre on 29 July 1423 and marched on 30 July. On 31 July they crossed the river and defeated the besiegers. Darnley was captured and lost an eye. His life in the battle is the captain who invested Cravant and did not keep either his army or his freedom.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Cravant",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-cravant/",
+      publisher: "British Battles",
+    },
+  ],
+};
+
+const auray1364Place: EraLine = {
+  id: 'auray_1364_place',
+  name: 'Auray',
+  from: '1364-09-29',
+  to: '1364-09-29',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Brittany',
+  summary: "On 29 September 1364 John de Montfort’s army defeated Charles of Blois outside Auray, and Charles was killed.",
+  waypoints: [
+    { name: 'Auray', lat: 47.6664485, lng: -2.9833718 },
+  ],
+  sources: auray1364.sources,
+};
+
+const auray1364Links: EraLink[] = [
+  { lineId: 'auray_1364_place', eventId: 'auray_1364', at: 0 },
+];
+
+const logronoNajera1367: EraLine = {
+  id: 'logrono_najera_1367',
+  name: 'Logroño to Nájera',
+  from: '1367-04-03',
+  to: '1367-04-03',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'England',
+  summary: "In 1367 the Black Prince’s army crossed the Ebro at Logroño, went on to Navarrete, and on 3 April defeated Henry of Trastámara at Nájera.",
+  waypoints: [
+    { name: 'Logroño', lat: 42.4661196, lng: -2.4396676 },
+    { name: 'Navarrete', lat: 42.4289697, lng: -2.5616234 },
+    { name: 'Nájera', lat: 42.4167450, lng: -2.7336874 },
+  ],
+  sources: najera1367.sources,
+};
+
+const logronoNajera1367Links: EraLink[] = [
+  { lineId: 'logrono_najera_1367', eventId: 'najera_1367', at: 0 },
+  { lineId: 'logrono_najera_1367', eventId: 'najera_1367', at: 1 },
+  { lineId: 'logrono_najera_1367', eventId: 'najera_1367', at: 2 },
+];
+
+const auxerreCravant1423: EraLine = {
+  id: 'auxerre_cravant_1423',
+  name: 'Auxerre to Cravant',
+  from: '1423-07-30',
+  to: '1423-07-31',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'England',
+  summary: "An English and Burgundian army left Auxerre on 30 July 1423 and on 31 July defeated a Franco-Scottish force at Cravant.",
+  waypoints: [
+    { name: 'Auxerre', lat: 47.7961287, lng: 3.5705790 },
+    { name: 'Cravant', lat: 47.6839937, lng: 3.6897071 },
+  ],
+  sources: cravant1423.sources,
+};
+
+const auxerreCravant1423Links: EraLink[] = [
+  { lineId: 'auxerre_cravant_1423', eventId: 'cravant_1423', at: 0 },
+  { lineId: 'auxerre_cravant_1423', eventId: 'cravant_1423', at: 1 },
+];
+
+export const LATE_MEDIEVAL_ROUND13_EVENTS: EraEvent[] = [
+  auray1364, najera1367, cravant1423,
+];
+
+export const LATE_MEDIEVAL_ROUND13_FIGURES: EraFigure[] = [
+  henryOfTrastamara, peterOfCastile, bertrandDuGuesclin, johnDeMontfort, charlesOfBlois, thomasMontagu, johnStewartOfDarnley,
+];
+
+export const LATE_MEDIEVAL_ROUND13_LINES: EraLine[] = [
+  auray1364Place, logronoNajera1367, auxerreCravant1423,
+];
+
+export const LATE_MEDIEVAL_ROUND13_LINKS: EraLink[] = [
+  ...auray1364Links, ...logronoNajera1367Links, ...auxerreCravant1423Links,
+];
+

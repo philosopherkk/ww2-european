@@ -59,6 +59,10 @@ import {
   LATE_MEDIEVAL_ROUND12_FIGURES,
   LATE_MEDIEVAL_ROUND12_LINES,
   LATE_MEDIEVAL_ROUND12_LINKS,
+  LATE_MEDIEVAL_ROUND13_EVENTS,
+  LATE_MEDIEVAL_ROUND13_FIGURES,
+  LATE_MEDIEVAL_ROUND13_LINES,
+  LATE_MEDIEVAL_ROUND13_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -420,6 +424,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND12_LINES,
       figures: LATE_MEDIEVAL_ROUND12_FIGURES,
       links: LATE_MEDIEVAL_ROUND12_LINKS,
+    },
+    {
+      id: 'auray-najera-cravant',
+      title: 'Auray, Nájera, and Cravant',
+      monthLabel: 'September 1364 – July 1423',
+      events: LATE_MEDIEVAL_ROUND13_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND13_LINES,
+      figures: LATE_MEDIEVAL_ROUND13_FIGURES,
+      links: LATE_MEDIEVAL_ROUND13_LINKS,
     },
   ] as EraEpisode[],
 };
