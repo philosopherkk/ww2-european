@@ -112,6 +112,13 @@ import {
   rome1084,
   henryIvEmperor,
   gregoryVii,
+  messina1061,
+  rogerI,
+  lyrskov1043,
+  magnusTheGood,
+  assandun1016,
+  cnut,
+  edmundIronside,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -967,6 +974,22 @@ const rome1084Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'rome_1084_place', eventId: 'rome_1084', at: 0 }],
 };
 
+const messina1061Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'messina_1061_place',
+    name: 'Messina',
+    from: '1061',
+    to: '1061',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Normans',
+    summary: 'In 1061 Norman raiders led by Roger I captured Messina.',
+    waypoints: [{ name: 'Messina', lat: 38.1937571, lng: 15.5542082 }],
+    sources: messina1061.sources,
+  },
+  links: [{ lineId: 'messina_1061_place', eventId: 'messina_1061', at: 0 }],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -1464,6 +1487,33 @@ export const HIGH_MEDIEVAL = {
       lines: [rome1084Point.line],
       figures: [henryIvEmperor, gregoryVii],
       links: rome1084Point.links,
+    },
+    {
+      id: 'messina-1061',
+      title: 'Capture of Messina',
+      monthLabel: '1061',
+      events: [messina1061],
+      lines: [messina1061Point.line],
+      figures: [rogerI],
+      links: messina1061Point.links,
+    },
+    {
+      id: 'lyrskov-1043',
+      title: 'Battle of Lyrskov',
+      monthLabel: '1043',
+      events: [lyrskov1043],
+      lines: [],
+      figures: [magnusTheGood],
+      links: [],
+    },
+    {
+      id: 'assandun-1016',
+      title: 'Battle of Assandun',
+      monthLabel: '1016',
+      events: [assandun1016],
+      lines: [],
+      figures: [cnut, edmundIronside],
+      links: [],
     },
   ] as EraEpisode[],
 };

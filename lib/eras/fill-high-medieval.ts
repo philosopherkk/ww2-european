@@ -3426,3 +3426,163 @@ export const gregoryVii: EraFigure = {
   },
   sources: rome1084.sources,
 };
+
+export const messina1061: EraEvent = {
+  id: "messina_1061",
+  date: "1061",
+  precision: "year",
+  title: "Capture of Messina",
+  kind: "siege",
+  fronts: ["italy"],
+  countries: ["Normans"],
+  figures: ["roger_i"],
+  note: "The life of Roger I dates the capture to May 1061 and says the brothers crossed from Reggio. It names Robert beside Roger. The year list puts the opening of the attacks in 1060 and the capture of Messina in the following year, and it calls Roger I the leader of the Norman raiders. May, Reggio, and Robert are not in both. The year used is 1061.",
+  mapNote: "Messina is the Sicilian city Norman raiders under Roger I captured in 1061, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "Roger I’s Norman raiders had begun to attack Sicily, and Messina stood in their way.",
+      what: "In 1061 the raiders led by Roger I captured the Sicilian city of Messina.",
+      consequence: "Messina passed to the Normans, and their attack on Sicily now had that city.",
+    },
+    secondary: {
+      cause: "A Norman campaign against Sicily was already in motion when Roger I sent his raiders against Messina. The port was the town on the island that those men had to seize if the raids were to become more than sudden visits. He treated that city as the place the enterprise had to occupy. Leaving it untaken would have kept his followers outside Sicily.",
+      what: "The seizure belongs to 1061. Roger I’s raiders took Messina and held the town. No count of vessels is copied into the telling. What the year records is the fall of that Sicilian city to the men he led, and their remaining in possession of it.",
+      consequence: "Once Messina had fallen, the Normans possessed a city on Sicily. The raids had produced a lasting gain rather than a blow that vanished. Fighting for other towns on the island belongs to later years. The result fixed in 1061 is Norman possession of Messina.",
+    },
+    university: {
+      cause: "Sicily’s rulers still controlled the island when Roger I carried Norman force against Messina. He is the leader the campaign names over those raiders, and the city was the point at which repeated strikes could turn into occupation. A harbour left in hostile hands would have confined the Normans to arrivals and departures. Taking the city was how he proposed to stay.",
+      what: "During 1061 Messina changed masters. The raiders under Roger I captured it, so a Norman foothold on Sicily became a town they occupied rather than a shore they touched and left. Strengths of either side are left aside. The completed act is the capture of Messina, achieved in that year by the raiders he commanded.",
+      consequence: "Possession of Messina altered what the Norman enterprise could claim on Sicily. Roger I’s men were no longer only visitors who struck and withdrew. The city they held is the mark of 1061, while the broader reduction of the island is a sequel. The season ended with that city in Norman hands and with the old defenders no longer its masters.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Roger_I_of_Sicily", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const rogerI: EraFigure = {
+  id: "roger_i",
+  name: "Roger I",
+  role: "commander",
+  country: "Normans",
+  allegiance: "Normans",
+  note: "The life of Roger I dates the capture of Messina to May 1061 and names a brother beside him. The year list calls him Roger I, leader of the Norman raiders who captured Messina the year after 1060. May and the brother are not in both.",
+  bio: {
+    primary: "Roger I led the Norman raiders who captured Messina in 1061, and that Sicilian city passed into Norman hands.",
+    secondary: "He was the Norman leader at the head of the raiders who took Messina in 1061. The city on Sicily fell to the men he commanded, and they held it. His part is the captain of that capture, and the gain is the town they kept. The life they share is the raider-chief whose followers seized Messina.",
+    university: "Roger I is the Norman leader in command of the raiders who captured Messina in 1061. He carried their attack onto Sicily and left that city in their possession. The campaign he led did not stop short of the town. His part in the year is that command and that capture, the deed that put Messina into Norman hands.",
+  },
+  sources: messina1061.sources,
+};
+
+export const lyrskov1043: EraEvent = {
+  id: "lyrskov_1043",
+  date: "1043",
+  precision: "year",
+  title: "Battle of Lyrskov",
+  kind: "battle",
+  fronts: ["scandinavia"],
+  countries: ["Denmark", "Norway"],
+  figures: ["magnus_the_good"],
+  note: "The battle narrative dates the fight to 28 September 1043, places it at Lyrskov, and says up to 15,000 of the Wends were killed. It calls the ground Lyrskov Heath and gives the German name Lürschau for the modern municipality and town. The year list calls the fight the Battle of Lyrskog, styles the victor Magnus I Olafsson (the Good), and says more than fifteen thousand of the enemy were killed and that their raids into Denmark ended. The September day, the German town-name, the two casualty wordings, and the end of the raids are not in both. The year used is 1043.",
+  levels: {
+    primary: {
+      cause: "Magnus the Good, king of the Danes and the Norwegians, faced a Wend army that had come against his lands.",
+      what: "In 1043 Magnus the Good defeated the Wends at Lyrskov, the battle also called Lyrskog.",
+      consequence: "The Wend army was beaten, and the victory at Lyrskov, also called Lyrskog, remained with Magnus the Good.",
+    },
+    secondary: {
+      cause: "A Wend host had moved against the lands of Magnus the Good, who ruled both Danes and Norwegians. He met that invasion with the army he commanded. The ground of the meeting took two names, Lyrskov and Lyrskog, for a single fight. What drew him there was the need to stop the Wend advance before it settled into his realm.",
+      what: "The decision came in 1043. Magnus the Good defeated the Wend army at the place called Lyrskov and Lyrskog. The victory was his, and the invaders did not keep the field. No figure for the dead is repeated. The course of the year is that defeat of the Wends under the king who led the Danish and Norwegian force.",
+      consequence: "With the field lost, the Wend army could not finish the invasion it had opened. Magnus the Good left Lyrskov, also called Lyrskog, as the victor. Later troubles on those borders belong to other seasons. What 1043 settled was a beaten Wend host and a king whose army had held.",
+    },
+    university: {
+      cause: "Royal authority over Danes and Norwegians rested with Magnus the Good when a Wend invasion tested it. He was the king who had to put an army in the invaders’ path, and the trial took the names Lyrskov and Lyrskog rather than two separate wars. The quarrel was between his double crown and a Wend host pressing into his territory. He did not leave the response to a deputy in the record of the fight. Kingship supplied the army. The Wends supplied the enemy that army met.",
+      what: "The trial of 1043 was decided against the invaders. Magnus the Good’s soldiers overcame the Wend army on the ground called Lyrskov and Lyrskog. The defeat belongs with that place, as one battle under two names, rather than as a siege of a capital. Counts of the slain are left aside. The action remains a pitched victory for the king and a broken invasion.",
+      consequence: "Wend fortunes on the day did not recover once Magnus the Good had won at Lyrskov, also called Lyrskog. The invasion failed to displace him, and 1043 closed on that loss for the attackers. No catalogue of later frontier wars is required to name the result. The season left a beaten Wend army and a king who had kept the field his enemies had come to take.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Lyrskov_Heath", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const magnusTheGood: EraFigure = {
+  id: "magnus_the_good",
+  name: "Magnus the Good",
+  role: "ruler",
+  country: "Denmark",
+  allegiance: "Denmark",
+  note: "The battle narrative calls him Magnus the Good and dates the victory to 28 September 1043. The year list calls him Magnus I Olafsson (the Good), Norwegian and Danish king, and places the victory at Lyrskog in 1043. The September day and the patronymic are not in both.",
+  bio: {
+    primary: "Magnus the Good, king of the Danes and the Norwegians, defeated a Wend army in 1043 at Lyrskov, also called Lyrskog.",
+    secondary: "He was the Danish and Norwegian king at the head of the army that beat the Wends in 1043. The battle is called Lyrskov and also Lyrskog. His command is what stands over the winning side, and the Wend defeat is what that command achieved. The life they share is the king whose host won that fight.",
+    university: "Magnus the Good is the king of the Danes and the Norwegians whose army defeated the Wends at the battle named both Lyrskov and Lyrskog in 1043. He stood over the force that kept the field, and the invasion he met failed to break him. His part in the year is that command and that victory, the fight that marked him as the king who stopped the Wend army.",
+  },
+  sources: lyrskov1043.sources,
+};
+
+export const assandun1016: EraEvent = {
+  id: "assandun_1016",
+  date: "1016",
+  precision: "year",
+  title: "Battle of Assandun",
+  kind: "battle",
+  fronts: ["british_isles"],
+  countries: ["England", "Denmark"],
+  figures: ["cnut", "edmund_ironside"],
+  note: "The battle narrative dates the fight to 18 October 1016, spells the Danish king Cnut, and says the field may be Ashdon or Ashingdon in Essex. It adds a treaty that divided England, Edmund’s death soon afterwards, and Cnut’s becoming undisputed king. The year list spells him Canute (the Great), styles the English leader Edmund II Ironside, and says Canute becomes king of England and Denmark and rules until 1035. The October day, the two Essex villages, the treaty, the death, Denmark as a second crown, and the year 1035 are not in both. The year used is 1016.",
+  levels: {
+    primary: {
+      cause: "Edmund Ironside led the English army against the Danes of Cnut, also called Canute.",
+      what: "In 1016 Cnut, also called Canute, defeated Edmund Ironside’s English army at Assandun.",
+      consequence: "The Danish victory left Cnut, also called Canute, as king after the fight at Assandun.",
+    },
+    secondary: {
+      cause: "England’s leadership was split when Edmund Ironside took the field against Cnut, the Danish king also called Canute. Each man claimed the realm, and Assandun was where their armies met. The English host stood with Edmund. The Danes stood with Cnut. The year of that collision was 1016, and the kingdom was the prize.",
+      what: "The meeting went to the Danes. At Assandun, Cnut, also called Canute, defeated the English army Edmund Ironside had led. The victory was Danish. No list of the fallen is copied. The course of the year is that defeat of Edmund and the success of the king who commanded the Danes.",
+      consequence: "Edmund Ironside did not keep the advantage after Assandun. Cnut, also called Canute, became king once the Danish victory was won. Later years of his reign belong elsewhere. What 1016 left was a beaten English army and a Danish king seated by that battle.",
+    },
+    university: {
+      cause: "The English crown was contested when Edmund Ironside and Cnut, also called Canute, brought armies to Assandun. Edmund led the English side. Cnut led the Danes. The stake was which of them would be king, not a private feud on a distant frontier. Assandun was the ground appointed for that trial in 1016. Neither man is recorded as having sent a substitute to stand for him in the battle that decided the claim.",
+      what: "The trial of 1016 was decided at Assandun in favour of the Danes. Cnut, also called Canute, defeated Edmund Ironside and the English army Edmund had brought. The English line gave way, and the Danish side kept the success it had forced. Counts of men in the ranks are left aside. The result is a Danish victory at Assandun over the English king who had offered battle there.",
+      consequence: "English fortunes on the day did not recover once the Danes had won at Assandun. Edmund Ironside left the fight on the losing side, and Cnut, also called Canute, became king. The battle is what raised him, and 1016 closed on that change of ruler. Subsequent years of the reign are a later chapter. The season itself ended with a Danish king and an English army that had failed to stop him.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Assandun", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const cnut: EraFigure = {
+  id: "cnut",
+  name: "Cnut",
+  role: "ruler",
+  country: "Denmark",
+  allegiance: "Denmark",
+  note: "The battle narrative spells him King Cnut and says he became undisputed king after Assandun. The year list spells him Canute (the Great) and says he becomes king of England and Denmark. The October day and the year 1035 are not in both.",
+  bio: {
+    primary: "Cnut, also called Canute, led the Danes who defeated Edmund Ironside at Assandun in 1016, and he became king.",
+    secondary: "He was the Danish king, called Cnut and also Canute, at the head of the army that beat Edmund Ironside in 1016. The battle was Assandun. His command is what stands over the winning side, and the crown is what followed the victory. The life they share is the king whose host won and who then ruled.",
+    university: "Cnut, also called Canute, is the Danish leader in command of the army that defeated Edmund Ironside at Assandun in 1016. He left that fight as the victor and became king. The challenge Edmund had led did not keep the field once the Danes had broken it. His part in the year is that command, that victory, and the kingship the battle brought him.",
+  },
+  sources: assandun1016.sources,
+};
+
+export const edmundIronside: EraFigure = {
+  id: "edmund_ironside",
+  name: "Edmund Ironside",
+  role: "ruler",
+  country: "England",
+  allegiance: "England",
+  note: "The battle narrative calls him King Edmund Ironside and says his English army was defeated at Assandun. The year list calls him Edmund II Ironside. The numeral, the October day, and his death soon afterwards are not in both.",
+  bio: {
+    primary: "Edmund Ironside led the English army that Cnut, also called Canute, defeated at Assandun in 1016.",
+    secondary: "He was the English leader at the head of the army the Danes defeated in 1016. Cnut, also called Canute, won at Assandun, and Edmund’s host did not. His command is what stands over the losing side, and the Danish victory is what that command met. The life they share is the king whose army failed at that battle.",
+    university: "Edmund Ironside is the English commander who offered battle at Assandun in 1016 and lost it to Cnut, also called Canute. The host he brought was broken there, and the day ended with the Danes holding the field he had hoped to keep. Kingship on his side did not survive that reverse as a victory. What belongs to him in this season is the failed stand, the army that could not hold, and the rival who left Assandun as king.",
+  },
+  sources: assandun1016.sources,
+};
