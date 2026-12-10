@@ -1026,13 +1026,247 @@ const mutina43Place: EraLine = {
   sources: mutina43.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105];
 
-export const ROMES_RISE_FIGURES: EraFigure[] = [aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
+/**
+ * Aquae Sextiae, 102 BC, and Vercellae, 101 BC. Wikipedia’s battle pages,
+ * the 1911 Encyclopaedia Britannica life of Marius, and Plutarch’s life
+ * on LacusCurtius. The modern towns are Aix-en-Provence and Vercelli.
+ * Porta Collina, 82 BC. Wikipedia’s battle page, the 1911 life of Sulla,
+ * and Plutarch’s life of Sulla. The fight is the city of Rome.
+ */
+export const aquaeSextiae102: EraEvent = {
+  id: 'aquae_sextiae_102',
+  date: '-102',
+  precision: 'year',
+  title: 'Marius defeats the Teutones at Aquae Sextiae',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Roman Republic', 'Teutones'],
+  figures: ['gaius_marius'],
+  note: 'Wikipedia and the 1911 life both give 102 BC and identify Aquae Sextiae with Aix. The encyclopaedia adds that Aix lies 18 miles north of Marseilles. Wikipedia’s distance from the field to Massalia is 23 Roman miles, so no mileage is asserted. The capture of King Teutobod, the counts of the dead, and a detached force of 3,000 men are in the battle narrative only. Plutarch names the warm springs, the Ambrones, and the fencing of Massalia’s vineyards with bones.',
+  mapNote: 'Aquae Sextiae, the town now called Aix-en-Provence, where Marius defeated the Teutones and the Ambrones in 102 BC, within a short march of the Alps.',
+  levels: {
+    primary: {
+      cause: 'The Teutones and the Ambrones were marching toward the Alps. Gaius Marius, given command against the Cimbri and the Teutones, followed them with a Roman army.',
+      what: 'In 102 BC he fought them at Aquae Sextiae, the town now called Aix-en-Provence, and defeated the Teutones and the Ambrones.',
+      consequence: 'The Teutones were stopped short of Italy. In the next year Marius defeated the Cimbri on the plain of Vercellae.',
+    },
+    secondary: {
+      cause: 'Rome had already lost armies to the northern migrants, and Marius was given the command against the Cimbri and the Teutones. He camped in strength beside the Rhône and would not be drawn into a battle on their terms. The Teutones and the Ambrones then left that position and moved on. Marius followed, fortifying each halt, until both hosts reached Aquae Sextiae, only a short march from the Alps.',
+      what: 'Warm springs rise at Aquae Sextiae, and the Ambrones were bathing and eating when Roman servants came down to the water. A fight opened, Ligurian auxiliaries closed with them, and the legions drove the Ambrones back to the river. The Teutones were still in the field, and Marius defeated them on the same ground. The town is the modern Aix-en-Provence.',
+      consequence: 'The Teutones did not enter Italy. Marius was elected consul again, and the next year he defeated the Cimbri at Vercellae, with Quintus Lutatius Catulus beside him. Near Massalia the people fenced their vineyards with the bones of the slain, and after the winter rains the soil was said to crop more richly.',
+    },
+    university: {
+      cause: 'The Senate turned to Gaius Marius after earlier defeats by the Cimbri and the Teutones, and gave him the war against those peoples. He would not fight on ground or on a day he had not chosen. Beside the Rhône he built a fortified camp and filled it with stores, so that want of food could not push him into battle. When the Teutones and the Ambrones moved on, he followed at their side and fortified every halt. The march ended at Aquae Sextiae, a short distance from the Alps, and there he prepared to fight.',
+      what: 'Aix-en-Provence stands where that march stopped. Warm water breaks from the ground, and the Ambrones were bathing and at their meal when servants from the Roman camp went down to the river. The noise brought the tribe into a line. Ligurians who claimed the same ancestral name shouted it back, and the legions then drove the Ambrones into the water. The Ambrones were not the whole enemy. The Teutones were still a formed host, and the fight that followed destroyed them on the same field.',
+      consequence: 'Gaul’s coastal road no longer carried a Teutonic army toward Italy. The report of the victory was enough for Rome to return Marius to the consulship while he was still with the troops. One enemy column was left, the Cimbri, who had taken the inland approach and were facing Catulus. The following season Marius joined that struggle and won at Vercellae. Massalia, a short way off, ringed its vines with bones from the field, and the ground beneath them was remembered as unusually fertile after the rains.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Aquae_Sextiae',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marius,_Gaius',
+      publisher: '1911 Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Marius*.html',
+      publisher: 'University of Chicago',
+    },
+  ],
+};
 
-export const ROMES_RISE_LINES: EraLine[] = [mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
+const aquaeSextiae102Place: EraLine = {
+  id: 'aquae_sextiae_102_place',
+  name: 'Aquae Sextiae',
+  from: '-102',
+  to: '-102',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 102 BC Gaius Marius defeated the Teutones and the Ambrones at Aquae Sextiae, the town now called Aix-en-Provence.',
+  waypoints: [{ name: 'Aix-en-Provence', lat: 43.5298424, lng: 5.4474738 }],
+  sources: aquaeSextiae102.sources,
+};
+
+export const vercellae101: EraEvent = {
+  id: 'vercellae_101',
+  date: '-101',
+  precision: 'year',
+  title: 'Marius and Catulus defeat the Cimbri at Vercellae',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Roman Republic', 'Cimbri'],
+  figures: ['gaius_marius'],
+  note: 'Wikipedia dates the battle to 30 July 101 BC. Plutarch places it after the summer solstice, three days before the new moon of the month then called Sextilis, and the editor’s note on that page gives the Roman dating a.d. III Kalendas Augusti. The day stays here. Wikipedia says most historians put the field in or near modern Vercelli, while some argue that the word is not a town name. The 1911 life states the Raudian plain near Vercellae, that is Vercelli, midway between Turin and Milan. The pin follows that town. Wikipedia has the dust blowing into the Cimbri’s eyes. Plutarch has the dust hiding their numbers from the Romans. Heat is in both. Strengths differ widely and are omitted.',
+  mapNote: 'The Raudian plain beside Vercellae, the town now called Vercelli in Piedmont, where Marius and Catulus defeated the Cimbri in 101 BC and ended the Cimbrian War.',
+  levels: {
+    primary: {
+      cause: 'The Cimbri were still in northern Italy after the Teutones had been beaten in Gaul. In 101 BC they met a Roman army on a plain they could deploy across.',
+      what: 'On the plain of Vercellae, beside the town now called Vercelli, Marius and Quintus Lutatius Catulus defeated the Cimbri.',
+      consequence: 'The Cimbrian War ended on that plain. The northern peoples who had beaten earlier Roman armies did not go on to take Rome.',
+    },
+    secondary: {
+      cause: 'Aquae Sextiae had destroyed the Teutones and the Ambrones, but the Cimbri had taken another road into the north of Italy. Marius, consul again, joined the proconsul Quintus Lutatius Catulus against them. The ground agreed for the battle was the plain of Vercellae, open enough for cavalry and wide enough for the Cimbric host to spread.',
+      what: 'The fight is also called the battle of the Raudine plain. Summer heat lay on the field, and dust hung in the air. The Cimbri, used to colder country, suffered in it. The Roman line held, and the engagement became a rout. Marius and Catulus shared the command that day.',
+      consequence: 'Vercellae ended the Cimbrian War. It was Marius’s second victory, in the year after Aquae Sextiae, on the Raudian plain near that town. For some centuries afterwards Rome was not molested by northern barbarians. The town beside the plain is the modern Vercelli, in Piedmont, between Turin and Milan.',
+    },
+    university: {
+      cause: 'One column of the migration had already been broken in southern Gaul. The Cimbri remained, and they were the enemy Catulus had been set to watch while Marius fought in the south. In 101 the consul came north and the two Roman forces stood together. The plain of Vercellae was the field, broad enough for the Roman horse and for a barbarian front measured in miles. The modern name of the neighbouring town is Vercelli.',
+      what: 'Heat lay on the plain, and dust rose as the hosts moved. The Cimbri came on slowly, their foot in a deep formation and their horse numerous and strangely helmeted. Roman soldiers, trained to close fighting, met them in the glare. The Cimbri, brought up in colder country, suffered in the heat. The engagement did not stay a standing battle. It broke, and the pursuit ran on until that host had ceased to be an army.',
+      consequence: 'With the Teutones already gone, this rout closed the war that had begun with Roman disasters in the north. Marius was returned to the consulship and given a triumph. He and Catulus were soon at odds over who deserved the credit. The Cimbri were nonetheless defeated at Vercellae, and the road they had hoped to open into Italy was shut.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Vercellae',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marius,_Gaius',
+      publisher: '1911 Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Marius*.html',
+      publisher: 'University of Chicago',
+    },
+  ],
+};
+
+const vercellae101Place: EraLine = {
+  id: 'vercellae_101_place',
+  name: 'Vercellae',
+  from: '-101',
+  to: '-101',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 101 BC Gaius Marius and Quintus Lutatius Catulus defeated the Cimbri on the plain of Vercellae, beside the town now called Vercelli.',
+  waypoints: [{ name: 'Vercelli', lat: 45.3251557, lng: 8.4227666 }],
+  sources: vercellae101.sources,
+};
+
+export const colline82: EraEvent = {
+  id: 'colline_82',
+  date: '-82',
+  precision: 'year',
+  title: 'Sulla routs the Samnites at Porta Collina',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Roman Republic', 'Samnites'],
+  figures: ['lucius_cornelius_sulla'],
+  note: 'Wikipedia dates the fight to 1 November 82 BC and names the place Porta Collina, on the north-eastern side of Rome. The 1911 life puts the rout of Pontius Telesinus at Rome in 82, in the same year as the victory near Praeneste. Plutarch has the Samnite camp nine furlongs from that entrance, Crassus successful on the right, and Sulla’s left driven into camp, then the greater part of the enemy destroyed. Wikipedia has the prisoners killed in the Villa Publica. Plutarch has six thousand killed in the circus while the senate met in the temple of Bellona. Those places are not the same, so neither killing-ground is asserted. The November day is Wikipedia’s alone.',
+  mapNote: 'Porta Collina, on the north-eastern side of Rome, where Sulla routed the Samnite army of Pontius Telesinus in 82 BC and took control of the city.',
+  levels: {
+    primary: {
+      cause: 'In 82 BC a Samnite army under Pontius Telesinus marched on Rome while Sulla was campaigning in Italy against the Marian party.',
+      what: 'Sulla met him at Porta Collina, on the north-eastern side of the city. The battle was hard, and Sulla routed the Samnites.',
+      consequence: 'The civil war ended with that victory. Sulla was master of Rome, and the proscription of his enemies followed.',
+    },
+    secondary: {
+      cause: 'Sulla had come back to Italy to fight the government that still stood in the name of Marius. In 82 he beat the younger Marius near Praeneste and marched on the capital. At the same time a Samnite army under Pontius Telesinus, with Lucanian allies, was making for Rome itself, hoping to break in before Sulla could arrive.',
+      what: 'The armies met at Porta Collina. Sulla’s left was driven back into camp. Marcus Licinius Crassus, on the right, routed the men opposite him and sent word of it. The struggle went on until the greater part of the Samnite host was destroyed and Telesinus’s attack had failed.',
+      consequence: 'Rome was saved from the Samnites, and Sulla was master of the city and of the Roman world. The younger Marius died after Praeneste surrendered. What followed in Rome was the proscription, a published list of enemies, and a terror through Italy. The civil war was over.',
+    },
+    university: {
+      cause: 'The last danger of 82 was not only the siege Sulla was conducting, but a Samnite decision to leave that operation and strike the capital. Pontius Telesinus, with Lamponius and the Lucanians, had been moving to relieve the younger Marius at Praeneste. Finding himself pressed, he broke camp by night and marched on Rome. He halted a little short of the unguarded city, at Porta Collina, and at dawn the young men of Rome rode out and were overrun.',
+      what: 'Sulla came up the same morning and would not wait for his men to rest. Toward late afternoon he ordered the charge against Samnites and Lucanians, peoples long hostile to Rome. The fight was long and hard. The right, where Crassus stood, swept its opponents away and pursued them. The left collapsed, and Sulla went back into camp with the fugitives. Messengers from Crassus, asking supper after the pursuit, brought word that the larger part of the enemy was already destroyed.',
+      consequence: 'Daylight showed Sulla the victor. He was master of Rome, the civil war closed when Praeneste fell and the younger Marius died, and the proscription then published the names of men who could be killed with impunity. Antiquity remembered the afternoon at Porta Collina less for tactics than for that turn, from a battle that looked fatal to the city into the power Sulla held over Rome and Italy afterwards.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_the_Colline_Gate',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sulla,_Lucius_Cornelius',
+      publisher: '1911 Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Sulla*.html',
+      publisher: 'University of Chicago',
+    },
+  ],
+};
+
+const colline82Place: EraLine = {
+  id: 'colline_82_place',
+  name: 'Porta Collina',
+  from: '-82',
+  to: '-82',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 82 BC Lucius Cornelius Sulla routed Pontius Telesinus at Porta Collina, on the north-eastern side of Rome.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: colline82.sources,
+};
+
+export const gaiusMarius: EraFigure = {
+  id: 'gaius_marius',
+  name: 'Gaius Marius',
+  role: 'consul',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'The 1911 life gives his birth as 155 BC and Wikipedia as about 157 BC, so no birth year is asserted. Both give his death in 86 BC and place his family at Cereatae near Arpinum. The 1911 life calls the consulship of 101 his fifth. Wikipedia says he held the office every year from 104 to 100. The repeated consulships are the shared fact.',
+  bio: {
+    primary: 'Gaius Marius came from a farming family near Arpinum. He defeated the Teutones at Aquae Sextiae in 102 BC and the Cimbri at Vercellae in 101 BC.',
+    secondary: 'Marius was born among smallholders at Cereatae, in the district of Arpinum, and rose as a soldier before he held high office. After the war with Jugurtha he received the command against the Cimbri and the Teutones. In 102 BC he defeated the Teutones and the Ambrones at Aquae Sextiae. In the following year he defeated the Cimbri on the Raudian plain near Vercellae. Rome elected him consul again for the year of that second victory.',
+    university: 'He is the new man from Arpinum whom Rome trusted with the northern war after a run of defeats. A small farmer’s son, he had already made a consulship out of the Jugurthine campaign and out of popularity with the soldiers. The two fields that fixed his name came in successive years: Aquae Sextiae, where the Teutones and the Ambrones were broken, and Vercellae, where the Cimbri were broken and the migration ceased to threaten the city. The elections kept returning him to the consulship through those years. Later politics undid the glory, but the life that belongs with these battles is the general who stopped the Cimbri and the Teutones.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Gaius_Marius',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marius,_Gaius',
+      publisher: '1911 Encyclopaedia Britannica',
+    },
+  ],
+};
+
+export const luciusCorneliusSulla: EraFigure = {
+  id: 'lucius_cornelius_sulla',
+  name: 'Lucius Cornelius Sulla',
+  role: 'commander',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Wikipedia dates Porta Collina to 1 November 82 BC. The 1911 life dates the year’s campaign, including that rout, to 82, and does not print the day. Plutarch tells the afternoon and the night without a calendar date. The killing of prisoners is placed differently, in the Villa Publica and in the circus, and is left out of the life.',
+  bio: {
+    primary: 'Lucius Cornelius Sulla routed Pontius Telesinus at Porta Collina in 82 BC. The victory made him master of Rome.',
+    secondary: 'Sulla returned from the East to fight the Marian government in Italy. In 82, after beating the younger Marius near Praeneste, he marched on Rome and met a Samnite army under Pontius Telesinus at Porta Collina. The battle was hard. His left wing was driven in, and Crassus carried the right. By the end of the fight the Samnites were routed, the civil war was over, and Sulla was master of Rome and of the Roman world.',
+    university: 'The afternoon at Porta Collina is the moment Sulla’s Italian war turned into personal rule. Telesinus the Samnite had slipped past the siege of Praeneste and camped just short of the city, close enough that Rome thought itself taken. Sulla refused to let exhausted legions wait. Crassus destroyed the enemy opposite the right. The left broke and fell back into camp. Word then came that most of the Samnite host was already destroyed. From that victory he was master of Rome, and the proscription that followed named the men his victory had put outside the law.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_the_Colline_Gate',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sulla,_Lucius_Cornelius',
+      publisher: '1911 Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Sulla*.html',
+      publisher: 'University of Chicago',
+    },
+  ],
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105];
+
+export const ROMES_RISE_FIGURES: EraFigure[] = [gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
+
+export const ROMES_RISE_LINES: EraLine[] = [aquaeSextiae102Place, vercellae101Place, colline82Place, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
+  { lineId: 'aquae_sextiae_102_place', eventId: 'aquae_sextiae_102', at: 0 },
+  { lineId: 'vercellae_101_place', eventId: 'vercellae_101', at: 0 },
+  { lineId: 'colline_82_place', eventId: 'colline_82', at: 0 },
   { lineId: 'mutina_43_place', eventId: 'mutina_43', at: 0 },
   { lineId: 'ilipa_206_place', eventId: 'ilipa_206', at: 0 },
   { lineId: 'arausio_105_place', eventId: 'arausio_105', at: 0 },
