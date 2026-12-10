@@ -2555,7 +2555,7 @@ export const solferino1859: EraEvent = {
   countries: ["France","Sardinia","Austria"],
   figures: ["napoleon_iii","victor_emmanuel_ii","francis_joseph"],
   note: "One page prints Victor Emmanuel II and Emperor Franz Joseph I, and it also spells the Austrian emperor Franz Josef. The other prints Victor Emanuel and Francis Joseph II. The numbers and the spellings are not the same, so no number is used above. One page says the Austrians retired over the Mincio after the contest. The other describes the armies moving toward the Mincio before the fighting and does not print that retirement. Troop strengths and gun totals are on one page only.",
-  mapNote: "The Lombard village of Solferino, south of Lake Garda, where the French wing fought, with the Sardinian wing at the hamlet of San Martino the same day.",
+  mapNote: "Solferino and San Martino, south of Lake Garda, where the French and Sardinian wings fought the Austrians on 24 June 1859.",
   levels: {
     primary: {
       cause: "Napoleon III and Victor Emmanuel led a French and Sardinian army into Lombardy against the Austrian army commanded by Francis Joseph.",
@@ -2721,18 +2721,23 @@ export const antonioJoseDeSucre: EraFigure = {
 
 export const solferino1859Place: EraLine = {
   id: 'solferino_1859_place',
-  name: 'Solferino',
+  name: 'Solferino to San Martino',
   from: '1859-06-24',
   to: '1859-06-24',
   domain: 'land',
-  mover: 'France',
-  summary: 'On 24 June 1859 the French and Sardinian armies defeated the Austrian army at the village of Solferino.',
-  waypoints: [{ name: 'Solferino', lat: 45.368581, lng: 10.566679 }],
+  routeKind: 'corridor',
+  mover: 'France and Sardinia',
+  summary: 'On 24 June 1859 the French and Sardinian armies fought the Austrians at Solferino and at San Martino, the two places of that day’s field.',
+  waypoints: [
+    { name: 'Solferino', lat: 45.368581, lng: 10.566679 },
+    { name: 'San Martino della Battaglia', lat: 45.4386608, lng: 10.5979528 },
+  ],
   sources: solferino1859.sources,
 };
 
 export const solferino1859Links: EraLink[] = [
   { lineId: 'solferino_1859_place', eventId: 'solferino_1859', at: 0 },
+  { lineId: 'solferino_1859_place', eventId: 'solferino_1859', at: 1 },
 ];
 
 export const manilaBay1898Voyage: EraLine = {
@@ -3822,7 +3827,7 @@ export const rolica1808: EraEvent = {
   countries: ['Britain', 'Portugal', 'France'],
   figures: ['duke_of_wellington', 'delaborde'],
   note: 'One page styles the French commander General of Division Henri François Delaborde. The other styles him General Henri-François Delaborde and also General Delaborde. The rank and the personal name are not printed alike, so the battle keeps Delaborde. One page says the French retired in good order until their discipline broke. The other says they were forced to retreat. Those closes are not the same. Strengths are not repeated.',
-  mapNote: 'The village of Roliça in Portugal, where Sir Arthur Wellesley’s Anglo-Portuguese army defeated Delaborde’s French division on 17 August 1808.',
+  mapNote: 'Óbidos, then Roliça, where Sir Arthur Wellesley’s army met the French in Portugal and defeated Delaborde’s division on 17 August 1808.',
   levels: {
     primary: {
       cause: 'During the Peninsular War Sir Arthur Wellesley led British and Portuguese troops against Delaborde’s French division at the village of Roliça.',
@@ -3908,7 +3913,7 @@ export const orthez1814: EraEvent = {
   countries: ['Britain', 'Portugal', 'France'],
   figures: ['duke_of_wellington', 'soult'],
   note: 'One page styles the allied commander Field Marshal Lord Wellington and gives the French commander the personal name Jean-de-Dieu. The other styles Wellington a marquess and the French commander Marshal Soult. The extra styles and the personal name are not in both. One page says the retreat began in good order and ended in a scramble. The other says the French army was defeated and driven back across the Adour. Strengths are not repeated.',
-  mapNote: 'The town of Orthez, on the Gave de Pau in south-western France, where Wellington’s army defeated Marshal Soult on 27 February 1814.',
+  mapNote: 'From Orthez through Sault-de-Navailles to Hagetmau, the road Marshal Soult’s beaten army took on 27 February 1814 after Wellington’s attack.',
   levels: {
     primary: {
       cause: 'Wellington led British and Portuguese troops against Marshal Soult’s French army at the town of Orthez, in south-western France.',
@@ -3934,18 +3939,23 @@ export const orthez1814: EraEvent = {
 
 export const rolica1808Place: EraLine = {
   id: 'rolica_1808_place',
-  name: 'Roliça',
-  from: '1808-08-17',
+  name: 'Óbidos to Roliça',
+  from: '1808-08',
   to: '1808-08-17',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 17 August 1808 Sir Arthur Wellesley’s British and Portuguese army defeated Delaborde’s French division at the village of Roliça in Portugal.',
-  waypoints: [{ name: 'Roliça', lat: 39.3136813, lng: -9.1838008 }],
+  summary: 'In August 1808 Sir Arthur Wellesley’s army met the French at Óbidos and then fought Delaborde’s division at Roliça on 17 August.',
+  waypoints: [
+    { name: 'Óbidos', lat: 39.3619514, lng: -9.1571530 },
+    { name: 'Roliça', lat: 39.3136813, lng: -9.1838008 },
+  ],
   sources: rolica1808.sources,
 };
 
 export const rolica1808Links: EraLink[] = [
   { lineId: 'rolica_1808_place', eventId: 'rolica_1808', at: 0 },
+  { lineId: 'rolica_1808_place', eventId: 'rolica_1808', at: 1 },
 ];
 
 export const fuentes1811Place: EraLine = {
@@ -3966,18 +3976,25 @@ export const fuentes1811Links: EraLink[] = [
 
 export const orthez1814Place: EraLine = {
   id: 'orthez_1814_place',
-  name: 'Orthez',
+  name: 'Orthez to Hagetmau',
   from: '1814-02-27',
   to: '1814-02-27',
   domain: 'land',
-  mover: 'Britain',
-  summary: 'On 27 February 1814 Wellington’s British and Portuguese troops defeated Marshal Soult’s French army at the town of Orthez.',
-  waypoints: [{ name: 'Orthez', lat: 43.4874963, lng: -0.7738363 }],
+  routeKind: 'march',
+  mover: 'France',
+  summary: 'On 27 February 1814 Marshal Soult’s French army was beaten at Orthez and withdrew through Sault-de-Navailles to Hagetmau.',
+  waypoints: [
+    { name: 'Orthez', lat: 43.4874963, lng: -0.7738363 },
+    { name: 'Sault-de-Navailles', lat: 43.5501900, lng: -0.6734917 },
+    { name: 'Hagetmau', lat: 43.6550600, lng: -0.5939300 },
+  ],
   sources: orthez1814.sources,
 };
 
 export const orthez1814Links: EraLink[] = [
   { lineId: 'orthez_1814_place', eventId: 'orthez_1814', at: 0 },
+  { lineId: 'orthez_1814_place', eventId: 'orthez_1814', at: 1 },
+  { lineId: 'orthez_1814_place', eventId: 'orthez_1814', at: 2 },
 ];
 
 export const toulouse1814: EraEvent = {
