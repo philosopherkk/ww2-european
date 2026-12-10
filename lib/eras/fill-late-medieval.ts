@@ -3356,3 +3356,251 @@ export const LATE_MEDIEVAL_ROUND14_LINES: EraLine[] = [homildon1402Place];
 
 export const LATE_MEDIEVAL_ROUND14_LINKS: EraLink[] = [...homildon1402Links];
 
+const otterburn1388: EraEvent = {
+  id: 'otterburn_1388',
+  date: '1388-08',
+  precision: 'month',
+  title: 'Battle of Otterburn',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England', 'Scotland'],
+  figures: ['james_douglas_1388', 'henry_hotspur'],
+  note: 'Wikipedia dates the battle to 5 August 1388 from Scottish sources and to 19 August 1388 from English sources. British Battles dates it 5 August 1388, so only the month is kept. Strengths differ, so none is stated. British Battles calls Hotspur Earl of Northumberland. Wikipedia calls him Sir Henry Percy, a son of the earl.',
+  mapNote: 'In August 1388 James, Earl of Douglas, was killed at Otterburn in Northumberland, and Henry Hotspur was captured.',
+  levels: {
+    primary: {
+      cause: 'James, 2nd Earl of Douglas, led a Scottish army into Northumberland in August 1388, and Henry Hotspur brought English soldiers from Newcastle to meet that raid.',
+      what: 'The two forces fought at Otterburn. Douglas was killed there, and Hotspur was wounded and taken prisoner.',
+      consequence: 'Scotland held the ground after its earl was killed, and the English captain of that day was a captive.',
+    },
+    secondary: {
+      cause: 'Border war in the summer of 1388 sent a Scots host south under James Douglas, the second earl of that house. His raiders pressed on until they had passed the town where Sir Henry Percy kept the English garrison. Percy, long called Hotspur, would not let the column slip home unfought, and he rode with his men to bar the road back toward Scotland.',
+      what: 'Otterburn, in Northumberland near the Scottish border, was the ground where the two hosts clashed. James Douglas was slain while the fighting still went on. Hotspur was wounded, fell prisoner to the Earl of Moray, and what remained of the English army fled the field.',
+      consequence: 'The ground stayed with the invaders, but the earl who had brought them south was dead. Percy’s captivity was the English loss set beside that death. A raid which had reached Newcastle closed with its pursuer in Scottish hands and with no English victory to carry home.',
+    },
+    university: {
+      cause: 'August 1388 found the Anglo-Scottish frontier in one of its sharper seasons of invasion. James Douglas, second earl of his line, was the noble who took a Scottish army across that frontier and drove the destruction of the countryside onward until Newcastle lay behind the column. Sir Henry Percy, the captain whom soldiers called Hotspur, commanded the English garrison of that town. He chose pursuit. Rather than remain behind the walls while the raiders turned for home, he led his men out to cut the road by which they meant to regain Scotland. The meeting that followed was the result of that choice, a garrison riding after an army already on its return.',
+      what: 'Otterburn is the Northumberland village where the pursuers came up with the men they had followed. The struggle there cost the Scottish command its leader: Douglas was killed before the fighting had finished. His fall did not hand the ground to the English. Percy was wounded in the same fight, the Earl of Moray took him prisoner, and the English ranks broke and ran. What the village saw was a beaten pursuit and a dead earl, not a siege and not a parade of counted spears.',
+      consequence: 'When the fighting stopped, the Scottish army was the force still in possession, and the English effort to turn the raid had failed. Possession of the field did not restore the man who had led the invasion, because Douglas was dead. Nor did it leave Percy free: the captain who had ridden from Newcastle was a wounded prisoner. The border war kept both of those facts. A successful Scottish stand at Otterburn, a slain earl, and Hotspur in enemy hands are the close of August 1388.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Otterburn', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-otterburn/', publisher: 'British Battles' },
+  ],
+};
+
+const northampton1460: EraEvent = {
+  id: 'northampton_1460',
+  date: '1460-07-10',
+  precision: 'day',
+  title: 'Battle of Northampton',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['earl_of_warwick_1460', 'edward_iv', 'duke_of_buckingham_1460'],
+  note: 'Wikipedia has Warwick enter London on 2 July. British Battles has him march north from London on 4 July. The day he left the city is not shared, so it is not stated above. The battle on 10 July 1460 is in both. Strengths differ, so none is stated. Rain spoiled the Lancastrian guns in both accounts. British Battles spells Lord Egremont as Egrement.',
+  mapNote: 'On 10 July 1460 the Earl of Warwick came from London, defeated the Duke of Buckingham at Northampton, and captured King Henry VI.',
+  levels: {
+    primary: {
+      cause: 'Richard Neville, Earl of Warwick, and Edward, Earl of March, brought a Yorkist army from London toward the Lancastrian camp at Northampton.',
+      what: 'On 10 July 1460 they defeated the Duke of Buckingham there. Buckingham was killed, and King Henry VI was captured.',
+      consequence: 'The Yorkists held both the field and the king, and the Lancastrian commander of the day was dead.',
+    },
+    secondary: {
+      cause: 'In July 1460 Warwick and the Earl of March were already inside London with a Yorkist host, and the king’s men under Humphrey Stafford, Duke of Buckingham, stood at Northampton. Warwick advanced from the capital toward that town. Buckingham was the lord who refused him a peaceful meeting with Henry VI and kept the royal army in its lines by the River Nene.',
+      what: 'The battle fell on 10 July 1460 at Northampton. Rain put the Lancastrian cannon out of use as Warwick’s men closed. Buckingham, the Earl of Shrewsbury, Lord Egremont and Lord Beaumont were killed trying to keep the king from the attackers. Henry VI was taken, and the royal line gave way.',
+      consequence: 'A Yorkist army that had come from London left Northampton with the king in its hands. Buckingham’s death removed the captain who had barred the way to Henry. The day did not end in a negotiation. It ended in a captured monarch, a broken Lancastrian camp, and Warwick’s side in possession of the ground.',
+    },
+    university: {
+      cause: 'The Yorkist return of 1460 put Warwick and Edward, Earl of March, in London before it put them in front of the king. From that city Warwick advanced on Northampton, where Humphrey Stafford, Duke of Buckingham, commanded the Lancastrian army and held Henry VI in camp. Buckingham would not let the earl into the royal presence, and he answered the offer of talks by keeping his soldiers in the fortified lines they had built on the edge of the town, beside the River Nene. The march from the capital and that refusal are what made a battle instead of an audience.',
+      what: 'On 10 July 1460 the attack went in at Northampton. A squall of rain soaked the powder and left the guns along the Lancastrian fence useless, so the defence depended on men and not on cannon. Warwick’s soldiers broke the position. Buckingham died in the struggle to shield Henry, and with him the Earl of Shrewsbury, Lord Egremont and Lord Beaumont. The king himself was captured. The day’s work is that assault from the London road, the failure of the guns, the death of the royal commander, and Henry VI taken alive.',
+      consequence: 'Northampton handed the Yorkists the person of the king and the ground on which his army had stood. Buckingham, who had commanded that army and had blocked every approach to Henry, was dead and could not rally it. Warwick and the Earl of March were the leaders left with a captive monarch and a dispersed royal camp. The result of 10 July 1460 is a Yorkist victory at Northampton, a Lancastrian captain killed in defence of his king, and Henry VI no longer free.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Northampton_(1460)', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/wars-of-the-roses/battle-of-northampton/', publisher: 'British Battles' },
+  ],
+};
+
+const wakefield1460: EraEvent = {
+  id: 'wakefield_1460',
+  date: '1460-12',
+  precision: 'month',
+  title: 'Battle of Wakefield',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['richard_duke_of_york', 'earl_of_salisbury_1460'],
+  note: 'Wikipedia’s revised account dates the deaths to 29 December 1460 and treats the action as an ambush as the duke left the town, not a pitched fight at Sandal Castle. History of War dates a battle on 30 December 1460 and places York at Sandal, south of Wakefield. The month and the town are kept. Strengths differ, so none is stated.',
+  mapNote: 'In December 1460 a Lancastrian victory at Wakefield killed Richard, Duke of York, together with Edmund of Rutland and the Earl of Salisbury.',
+  levels: {
+    primary: {
+      cause: 'Richard, Duke of York, marched north in December 1460 against Lancastrian forces and made for his manor at Wakefield.',
+      what: 'A Lancastrian army defeated him there. York was killed, and so were Edmund, Earl of Rutland, and the Earl of Salisbury.',
+      consequence: 'The Lancastrian side held the ground, and York’s claim was left without the duke who had marched to Wakefield.',
+    },
+    secondary: {
+      cause: 'Late in 1460 the duke who had been pressing a claim to England’s crown took the road north to face Lancastrian power. Pontefract was already in Lancastrian hands. York’s own move was toward Wakefield, the manor he made for once that castle stood against him, and a larger royalist host was gathering in the same part of Yorkshire.',
+      what: 'December 1460 is the month of the Lancastrian success at Wakefield. Richard of York was killed in the defeat. His son Edmund, Earl of Rutland, died as well, and Richard Neville, Earl of Salisbury, the ally who had come with the duke, did not survive the collapse of that side.',
+      consequence: 'Yorkist hopes in the north broke with the duke’s death. The royalist army remained the force in possession at Wakefield, and the three men who had stood at the head of the losing side were gone. What December decided was a Lancastrian field and a house of York stripped of its duke, his son, and Salisbury.',
+    },
+    university: {
+      cause: 'The winter campaign of 1460 grew out of a crown that York meant to secure and that the Lancastrian lords meant to deny him. He marched north to deal with their strength. Because Pontefract Castle was held for the king, he did not try to lodge himself there. He made instead for the manor at Wakefield, in Yorkshire, and the royalist army that opposed him was based a short way off, at Pontefract. The approach is that northern march and that choice of Wakefield, with the enemy already posted in the same district and ready to fight.',
+      what: 'Wakefield is the town both reports give for the disaster. A Lancastrian force defeated the duke’s men there in December 1460. Richard of York was killed. Edmund, Earl of Rutland, his son, died in the same ruin. Richard Neville, Earl of Salisbury, who had shared the campaign, was also among the dead. The action is that defeat in the town’s name, and the killing of the three leaders, without a troop total and without a single agreed morning for the slaughter.',
+      consequence: 'The political wreck of the month was the removal of York himself. A duke who had marched north to settle the quarrel was dead at Wakefield, and the Lancastrian army had the success. Rutland’s death took his son with him. Salisbury’s death took the ally who had stood beside the claim. Nothing in the result restored the marchers to the ground they had lost. December 1460 left a Lancastrian victory at Wakefield and three corpses where a Yorkist command had been.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Wakefield', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_wakefield.html', publisher: 'History of War' },
+  ],
+};
+
+const jamesDouglas1388: EraFigure = {
+  id: 'james_douglas_1388',
+  name: 'James, 2nd Earl of Douglas',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Scotland',
+  note: 'Wikipedia calls him James, 2nd Earl of Douglas. British Battles calls him James, Second Earl of Douglas. Both say he was killed at Otterburn.',
+  bio: {
+    primary: 'James, 2nd Earl of Douglas, led the Scottish army at Otterburn in August 1388 and was killed there, while Henry Hotspur was captured.',
+    secondary: 'Douglas was the earl who brought a Scottish army south in August 1388, past Newcastle, and met Sir Henry Percy at Otterburn in Northumberland. He was slain in that fight. The Scottish side still won the ground, and Percy left it as a wounded prisoner rather than as the man who had saved the border.',
+    university: 'James Douglas, second earl of his house, is the Scottish commander at Otterburn. In August 1388 he led the invasion that reached Newcastle and then turned for home, and it was on that return that Hotspur caught him in Northumberland. Douglas was killed while the armies were still engaged. His death did not reverse the field: the Scots remained the victors, and the English captain was taken. The life that belongs to this battle is the earl who carried the raid to Otterburn and did not survive the clash that stopped it.',
+  },
+  sources: otterburn1388.sources,
+};
+
+const richardDukeOfYork: EraFigure = {
+  id: 'richard_duke_of_york',
+  name: 'Richard, Duke of York',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'York',
+  note: 'Wikipedia calls him Richard of York, 3rd Duke of York. History of War calls him Richard, duke of York. Both record his death at Wakefield in December 1460.',
+  bio: {
+    primary: 'Richard, Duke of York, marched to Wakefield in December 1460, was defeated by a Lancastrian army, and was killed.',
+    secondary: 'York was the duke who took an army north in December 1460 and made for Wakefield once Pontefract was held against him. A Lancastrian force defeated his men there. He was killed in the ruin, and his son Edmund of Rutland died with the same collapse, as did the Earl of Salisbury.',
+    university: 'Richard, Duke of York, is the Yorkist leader whose northern march ended at Wakefield. In December 1460 he left the south to confront Lancastrian strength, found Pontefract already in royal hands, and made for his manor at the town where the disaster is named. The royalist army defeated him. He was killed, and the command he had brought north died with him in the persons of Rutland and Salisbury as well. His life in this campaign is the duke who marched to Wakefield and was killed in the Lancastrian victory there.',
+  },
+  sources: wakefield1460.sources,
+};
+
+const earlOfSalisbury1460: EraFigure = {
+  id: 'earl_of_salisbury_1460',
+  name: 'Richard Neville, Earl of Salisbury',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'York',
+  note: 'Wikipedia calls him Richard Neville, 5th Earl of Salisbury, and records his death with York’s. History of War calls him Richard Neville, earl of Salisbury, and says he was executed at Pontefract the day after the battle. The execution place and the next day are not in the life.',
+  bio: {
+    primary: 'Richard Neville, Earl of Salisbury, stood with the Duke of York at Wakefield in December 1460 and was killed after the Lancastrian victory.',
+    secondary: 'Salisbury was the earl who shared York’s northern campaign and was with him when a Lancastrian army won at Wakefield in December 1460. The duke was killed. Salisbury did not outlive that defeat, and Edmund of Rutland was lost in the same collapse of the Yorkist command.',
+    university: 'Richard Neville, Earl of Salisbury, is the ally who accompanied Richard of York on the march that ended at Wakefield. He was not a spectator of the duke’s quarrel. He was in the force the Lancastrians defeated in December 1460, and he died because of that defeat, as York died and as Rutland died. Later offices and the separate career of his son Warwick belong to other days. The life kept here is Salisbury’s place beside York at Wakefield and his death in the Lancastrian success.',
+  },
+  sources: wakefield1460.sources,
+};
+
+const earlOfWarwick1460: EraFigure = {
+  id: 'earl_of_warwick_1460',
+  name: 'Richard Neville, Earl of Warwick',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'York',
+  note: 'Wikipedia and British Battles both call him Richard Neville, Earl of Warwick. British Battles also calls him Warwick the Kingmaker. Edward, Earl of March, already has a life as Edward IV and is not given another.',
+  bio: {
+    primary: 'Richard Neville, Earl of Warwick, led the Yorkist army from London and on 10 July 1460 defeated the Duke of Buckingham at Northampton, capturing King Henry VI.',
+    secondary: 'Warwick commanded the Yorkists who advanced from London against the Lancastrian camp at Northampton. On 10 July 1460 his army broke Buckingham’s lines in the rain, killed the duke who held them, and took Henry VI. Edward, Earl of March, was with that army. The success of the day was Warwick’s capture of the king.',
+    university: 'Richard Neville, Earl of Warwick, is the Yorkist captain of the march from London to Northampton and of the victory on 10 July 1460. Edward, Earl of March, served beside him, but the advance on the town, the attack through the rain that spoiled the royal guns, and the seizure of Henry VI are the work placed under Warwick’s command. Humphrey Stafford, Duke of Buckingham, died trying to keep the king. Warwick left the field with Henry in Yorkist hands. His life in this battle is that march from the capital and the capture which followed the duke’s death.',
+  },
+  sources: northampton1460.sources,
+};
+
+const dukeOfBuckingham1460: EraFigure = {
+  id: 'duke_of_buckingham_1460',
+  name: 'Humphrey Stafford, Duke of Buckingham',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Lancaster',
+  note: 'History of War and the Wikipedia infobox name him Humphrey Stafford. British Battles and the Wikipedia narrative call him the Duke of Buckingham. Both narratives say he was killed at Northampton on 10 July 1460.',
+  bio: {
+    primary: 'Humphrey Stafford, Duke of Buckingham, commanded the Lancastrian army at Northampton on 10 July 1460, was killed there, and failed to keep King Henry VI from capture.',
+    secondary: 'Buckingham led the king’s army at Northampton and refused Warwick a meeting with Henry VI. On 10 July 1460 the Yorkists who had come from London broke his camp. He was killed trying to save the king, and Henry was captured when the line collapsed.',
+    university: 'Humphrey Stafford, Duke of Buckingham, is the Lancastrian commander at Northampton. He kept Henry VI in the lines by the River Nene and turned away the attempt to speak with the king before the fighting. On 10 July 1460 Warwick’s army, advancing from London, stormed that position after rain had silenced the guns. Buckingham died in the effort to protect Henry, and the king was taken. The life is the duke who barred the road from the capital, fell in the defence of his monarch, and left Northampton as a Yorkist victory.',
+  },
+  sources: northampton1460.sources,
+};
+
+const otterburn1388Place: EraLine = {
+  id: 'otterburn_1388_place',
+  name: 'Otterburn',
+  from: '1388-08',
+  to: '1388-08',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Scotland',
+  summary: 'In August 1388 James, Earl of Douglas, was killed at Otterburn in Northumberland, and Henry Hotspur was captured.',
+  waypoints: [{ name: 'Otterburn', lat: 55.2319953, lng: -2.1809191 }],
+  sources: otterburn1388.sources,
+};
+
+const otterburn1388Links: EraLink[] = [
+  { lineId: 'otterburn_1388_place', eventId: 'otterburn_1388', at: 0 },
+];
+
+const londonNorthampton1460: EraLine = {
+  id: 'london_northampton_1460',
+  name: 'London to Northampton',
+  from: '1460-07-10',
+  to: '1460-07-10',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'England',
+  summary: 'On 10 July 1460 the Earl of Warwick’s army came from London, defeated the Duke of Buckingham at Northampton, and captured King Henry VI.',
+  waypoints: [
+    { name: 'London', lat: 51.5156177, lng: -0.0919983 },
+    { name: 'Northampton', lat: 52.2378853, lng: -0.8963639 },
+  ],
+  sources: northampton1460.sources,
+};
+
+const londonNorthampton1460Links: EraLink[] = [
+  { lineId: 'london_northampton_1460', eventId: 'northampton_1460', at: 0 },
+  { lineId: 'london_northampton_1460', eventId: 'northampton_1460', at: 1 },
+];
+
+const wakefield1460Place: EraLine = {
+  id: 'wakefield_1460_place',
+  name: 'Wakefield',
+  from: '1460-12',
+  to: '1460-12',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'England',
+  summary: 'In December 1460 a Lancastrian army defeated Richard, Duke of York, at Wakefield, and York was killed.',
+  waypoints: [{ name: 'Wakefield', lat: 53.6829541, lng: -1.4967286 }],
+  sources: wakefield1460.sources,
+};
+
+const wakefield1460Links: EraLink[] = [
+  { lineId: 'wakefield_1460_place', eventId: 'wakefield_1460', at: 0 },
+];
+
+export const LATE_MEDIEVAL_ROUND18_EVENTS: EraEvent[] = [
+  otterburn1388, northampton1460, wakefield1460,
+];
+
+export const LATE_MEDIEVAL_ROUND18_FIGURES: EraFigure[] = [
+  jamesDouglas1388, earlOfWarwick1460, dukeOfBuckingham1460, richardDukeOfYork, earlOfSalisbury1460,
+];
+
+export const LATE_MEDIEVAL_ROUND18_LINES: EraLine[] = [
+  otterburn1388Place, londonNorthampton1460, wakefield1460Place,
+];
+
+export const LATE_MEDIEVAL_ROUND18_LINKS: EraLink[] = [
+  ...otterburn1388Links, ...londonNorthampton1460Links, ...wakefield1460Links,
+];
+

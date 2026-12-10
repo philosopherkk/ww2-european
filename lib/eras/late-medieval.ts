@@ -67,6 +67,10 @@ import {
   LATE_MEDIEVAL_ROUND14_FIGURES,
   LATE_MEDIEVAL_ROUND14_LINES,
   LATE_MEDIEVAL_ROUND14_LINKS,
+  LATE_MEDIEVAL_ROUND18_EVENTS,
+  LATE_MEDIEVAL_ROUND18_FIGURES,
+  LATE_MEDIEVAL_ROUND18_LINES,
+  LATE_MEDIEVAL_ROUND18_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -446,6 +450,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND14_LINES,
       figures: LATE_MEDIEVAL_ROUND14_FIGURES,
       links: LATE_MEDIEVAL_ROUND14_LINKS,
+    },
+    {
+      id: 'otterburn-wakefield-northampton',
+      title: 'Otterburn, Northampton, and Wakefield',
+      monthLabel: 'August 1388 – December 1460',
+      events: LATE_MEDIEVAL_ROUND18_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND18_LINES,
+      figures: LATE_MEDIEVAL_ROUND18_FIGURES,
+      links: LATE_MEDIEVAL_ROUND18_LINKS,
     },
   ] as EraEpisode[],
 };
