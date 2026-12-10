@@ -324,7 +324,8 @@ const blenheim: EraEvent = {
   fronts: ['german_lands'],
   countries: ['England', 'France'],
   figures: ['duke_of_marlborough', 'louis_xiv', 'prince_eugene'],
-  note: 'One account dates the battle 13 August 1704. Another dates it 2 August 1704. A third prints 13 August and, beside it, O.S. 2 August 1704.',
+  note: 'One account dates the battle 13 August 1704. Another dates it 2 August 1704. A third prints 13 August and, beside it, O.S. 2 August 1704. Wikipedia and the National Army Museum place the army at Donauwörth in July and the fight at Blenheim in August. British Battles has the crossing at Donauworth on 31 July and the battle on 2 August. Wikipedia calls the village Blindheim and says the English name Blenheim is derived from it.',
+  mapNote: 'In July 1704 Marlborough’s army moved on from Donauwörth, and in August it defeated the French at Blenheim.',
   levels: {
     primary: {
       cause: 'The Duke of Marlborough led an allied army against a French army of Louis XIV.',
@@ -399,14 +400,18 @@ const naseby1645Place: EraLine = {
 };
 
 const blenheim1704Place: EraLine = {
-  id: 'blenheim_1704_place',
-  name: 'Blenheim',
-  from: '1704-08',
+  id: 'donauworth_blenheim_1704',
+  name: 'Donauwörth to Blenheim',
+  from: '1704-07',
   to: '1704-08',
   domain: 'land',
+  routeKind: 'march',
   mover: 'England',
-  summary: 'In August 1704 the Duke of Marlborough’s army defeated the French at Blenheim.',
-  waypoints: [{ name: 'Blenheim', lat: 48.631766, lng: 10.6185962 }],
+  summary: 'In July 1704 Marlborough’s army moved on from Donauwörth, and in August it defeated the French at Blenheim.',
+  waypoints: [
+    { name: 'Donauwörth', lat: 48.7180364, lng: 10.7807299 },
+    { name: 'Blenheim', lat: 48.631766, lng: 10.6185962 },
+  ],
   sources: blenheim.sources,
 };
 
@@ -435,7 +440,8 @@ const episode: EraEpisode = {
     ...armada1588Links,
     { lineId: 'oxford_naseby_1645', eventId: 'naseby_1645', at: 0 },
     { lineId: 'oxford_naseby_1645', eventId: 'naseby_1645', at: 1 },
-    { lineId: 'blenheim_1704_place', eventId: 'blenheim_1704', at: 0 },
+    { lineId: 'donauworth_blenheim_1704', eventId: 'blenheim_1704', at: 0 },
+    { lineId: 'donauworth_blenheim_1704', eventId: 'blenheim_1704', at: 1 },
   ],
 };
 

@@ -3934,8 +3934,8 @@ export const newbury1643: EraEvent = {
   fronts: ['british_isles'],
   countries: ['England'],
   figures: ['earl_of_essex', 'charles_i'],
-  note: 'British Battles heads the day as inconclusive, and adds that the royalists left during the night and that Essex went on toward London the next day. Wikipedia records a parliamentary victory at Newbury in Berkshire on 20 September 1643 and names Charles I and the Earl of Essex among the commanders. The London march stays out of the narrative.',
-  mapNote: 'Newbury in Berkshire, where the Earl of Essex’s parliamentary army and King Charles I’s royalists fought on 20 September 1643.',
+  note: 'British Battles heads the day as inconclusive, and adds that the royalists left during the night and that Essex went on towards London the next day. Wikipedia records a parliamentary victory at Newbury in Berkshire on 20 September 1643 and names Charles I and the Earl of Essex among the commanders. Essex had relieved Gloucester and was marching back when the king caught him at Newbury. London, beyond that fight, is not on the march.',
+  mapNote: 'After relieving Gloucester, the Earl of Essex marched back towards London, and on 20 September 1643 King Charles I fought him at Newbury.',
   levels: {
     primary: {
       cause: 'A year after Edgehill, the Earl of Essex still commanded Parliament’s army and King Charles I still commanded the royalists.',
@@ -3960,20 +3960,24 @@ export const newbury1643: EraEvent = {
 };
 
 export const newbury1643Place: EraLine = {
-  id: 'newbury_1643_place',
-  name: 'Newbury',
-  from: '1643-09-20',
+  id: 'gloucester_newbury_1643',
+  name: 'Gloucester to Newbury',
+  from: '1643-09',
   to: '1643-09-20',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Parliament',
-  summary: 'On 20 September 1643 the Earl of Essex’s army and King Charles I’s royalists fought at Newbury in Berkshire.',
-  waypoints: [{ name: 'Newbury', lat: 51.4020243, lng: -1.3242212 }],
+  summary: 'After relieving Gloucester, the Earl of Essex marched back towards London, and on 20 September 1643 King Charles I fought him at Newbury.',
+  waypoints: [
+    { name: 'Gloucester', lat: 51.8653705, lng: -2.2458192 },
+    { name: 'Newbury', lat: 51.4020243, lng: -1.3242212 },
+  ],
   sources: newbury1643.sources,
 };
 
 export const newbury1643Links: EraLink[] = [
-  { lineId: 'newbury_1643_place', eventId: 'newbury_1643', at: 0 },
+  { lineId: 'gloucester_newbury_1643', eventId: 'newbury_1643', at: 0 },
+  { lineId: 'gloucester_newbury_1643', eventId: 'newbury_1643', at: 1 },
 ];
 
 export const torgau1760: EraEvent = {
@@ -4037,8 +4041,8 @@ export const worcester1651: EraEvent = {
   fronts: ['british_isles'],
   countries: ['England', 'Scotland'],
   figures: ['oliver_cromwell', 'charles_ii', 'david_leslie'],
-  note: 'Wikipedia and British Battles both date the battle 3 September 1651 and place it in and around Worcester. Both give Cromwell about 28,000 men and Charles II about 16,000. Wikipedia says Charles escaped capture. British Battles adds a flight towards France. British Battles names Sir David Leslie as commander of the Scottish contingent. Wikipedia calls him the commander of the Scots and says he preferred to fight in Scotland while Charles insisted on England. The casualty totals differ, so none are stated here.',
-  mapNote: 'Worcester, the Severn city in the west of England where Cromwell’s parliamentary army defeated Charles II’s royalists on 3 September 1651.',
+  note: 'Wikipedia and British Battles both date the battle 3 September 1651 and place it in and around Worcester. Both give Cromwell about 28,000 men and Charles II about 16,000. Wikipedia says Charles escaped capture. British Battles adds a flight towards France. British Battles names Sir David Leslie as commander of the Scottish contingent. Wikipedia calls him the commander of the Scots and says he preferred to fight in Scotland while Charles insisted on England. The casualty totals differ, so none are stated here. Lambert crossed the Severn at Upton and the parliamentary army then advanced on the city. Wikipedia dates that crossing 28 August. British Battles dates Lambert’s arrival the night of 29 August, and calls the town Upton-on-Severn.',
+  mapNote: 'Parliamentary troops crossed the Severn at Upton and advanced on Worcester, where Cromwell’s army defeated Charles II on 3 September 1651.',
   levels: {
     primary: {
       cause: 'Charles II led a largely Scottish royalist army into England, and Oliver Cromwell brought a parliamentary army against it.',
@@ -4093,20 +4097,24 @@ export const davidLeslie: EraFigure = {
 };
 
 export const worcester1651Place: EraLine = {
-  id: 'worcester_1651_place',
-  name: 'Worcester',
-  from: '1651-09-03',
+  id: 'upton_worcester_1651',
+  name: 'Upton to Worcester',
+  from: '1651-08',
   to: '1651-09-03',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Parliament',
-  summary: 'On 3 September 1651 Oliver Cromwell’s parliamentary army defeated Charles II’s royalists in and around the city of Worcester.',
-  waypoints: [{ name: 'Worcester', lat: 52.1911849, lng: -2.2206585 }],
+  summary: 'Parliamentary troops crossed the Severn at Upton and advanced on Worcester, where Cromwell’s army defeated Charles II on 3 September 1651.',
+  waypoints: [
+    { name: 'Upton', lat: 52.0611191, lng: -2.2151396 },
+    { name: 'Worcester', lat: 52.1911849, lng: -2.2206585 },
+  ],
   sources: worcester1651.sources,
 };
 
 export const worcester1651Links: EraLink[] = [
-  { lineId: 'worcester_1651_place', eventId: 'worcester_1651', at: 0 },
+  { lineId: 'upton_worcester_1651', eventId: 'worcester_1651', at: 0 },
+  { lineId: 'upton_worcester_1651', eventId: 'worcester_1651', at: 1 },
 ];
 
 export const falkirk1746: EraEvent = {
