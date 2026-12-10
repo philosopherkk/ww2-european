@@ -3586,3 +3586,128 @@ export const edmundIronside: EraFigure = {
   },
   sources: assandun1016.sources,
 };
+
+export const harran1104: EraEvent = {
+  id: "harran_1104",
+  date: "1104",
+  precision: "year",
+  title: "Battle of Harran",
+  kind: "battle",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Edessa"],
+  figures: [],
+  note: "The battle narrative dates the fight to 7 May 1104, names Baldwin II of Edessa, Bohemond, Tancred, and Joscelin, and says Baldwin had besieged the city of Harran. It places the field on the plain opposite Raqqa, about two days from Harran, and says Baldwin and Joscelin were captured. The year list says Turks defeated a Christian army at Harran and were unable to capture Edessa. The May day, the named captains, the siege of the city, Raqqa, the captures, and the failure to take Edessa are not in both. The year used is 1104.",
+  levels: {
+    primary: {
+      cause: "Crusaders from the county of Edessa faced a Turkish army in the fight named for Harran.",
+      what: "In 1104 the Turks defeated that Crusader army at the Battle of Harran.",
+      consequence: "The Crusader army lost the day, and the victory stayed with the Turks.",
+    },
+    secondary: {
+      cause: "Edessa was still a Crusader county when Turkish soldiers and the men of that county came to the trial carrying Harran’s name. The collision belongs to 1104. It was a meeting with a name, not a raid left untitled. The county is the Crusader land the fight concerns, and the Turks are the host that met it. Named captains and any tally of horsemen stay out of this telling. What opens the year is that meeting of a Crusader force from Edessa with Turks, under the name of Harran.",
+      what: "The result in 1104 went to the Turks. They beat the Crusader army in the Battle of Harran, the fight attached to that county of Edessa. The men who had come from the Crusader side did not keep the ground. No count of the fallen is repeated. The course that stands is a Turkish success over the Crusader force at the battle called Harran, in that year.",
+      consequence: "Once the Battle of Harran was over, the Crusader army from Edessa no longer held the advantage it had sought in 1104. The Turks came away as the victors. Later quarrels over Antioch, and a ransom for captured lords, belong elsewhere. What remains is a beaten Crusader force and a Turkish success at the fight named for Harran.",
+    },
+    university: {
+      cause: "A Crusader county at Edessa still stood in 1104 when its soldiers and a Turkish army came to the engagement that carries the name of Harran. The county is the Crusader possession attached to the fight. The Turks are the opposing host. The season did not open on a court quarrel or on a voyage. It opened when those two forces met. Named leaders and a count of riders are left aside, because they are not the common matter of the year. The cause that stands is the decision to fight, Crusaders of Edessa against Turks, at the battle called Harran, in 1104.",
+      what: "Combat in 1104 was decided at the Battle of Harran. Turkish forces defeated the Crusader army drawn from the county of Edessa, and the engagement takes its name from that place. The Crusader line gave way, and the Turkish side kept the result. Strengths of either host, and the names of the men who led them, stay out. The action the year will bear is the Turkish defeat of that Crusader army at Harran.",
+      consequence: "Crusader fortunes on the day did not recover once the Turks had won the Battle of Harran. The army that had come from Edessa finished on the losing side, and 1104 closed on that loss. No catalogue of towns taken afterwards is required to name the result. The season left a beaten Crusader force and a Turkish victory attached to Harran, the fight that marked the turn against the men of that county.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Harran", publisher: "Wikipedia" },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const acre1291: EraEvent = {
+  id: "acre_1291",
+  date: "1291",
+  precision: "year",
+  title: "Fall of Acre",
+  kind: "siege",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Jerusalem"],
+  figures: [],
+  note: "The siege narrative dates the fall to 1291 and says that by the night of 18 May Acre was in Mamluk hands, except for a seaside Templar fortress that held out longer. It also says the Latin population was killed or enslaved. The year list says Acre, defended by the Knights Templar, falls to the Muslims, and it gives no day. The May night, the Mamluk name, the fortress holding on, and the fate of the population are not in both. The year used is 1291.",
+  mapNote: "Acre is the city the Muslims took in 1291, with the Knights Templar among the defenders, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "The Knights Templar were among the defenders holding Acre against a Muslim attack.",
+      what: "In 1291 the city of Acre fell, and the Muslims took it.",
+      consequence: "The defenders lost Acre when the city fell to the Muslims in 1291.",
+    },
+    secondary: {
+      cause: "Acre was the city still held when a Muslim host came to take it, and the Knights Templar stood among the men defending the place. The year of that danger was 1291. The order is named with the defence, and the attackers are the Muslims. No sultan’s personal name, and no count of engines, is repeated. What opens the year is a Muslim effort against Acre, with the Templars among those who held the city.",
+      what: "Possession changed in 1291. Acre fell, and the Muslims received the city. The Knights Templar had been among the defenders of the town that was lost. The fall is the deed the year records, a city taken rather than a tribute left in local hands. No tally of the slain is copied. The course that stands is the Muslim capture of Acre in that year.",
+      consequence: "After the fall, Acre no longer remained with the men who had held it. The Muslims held the city, and the defence in which the Knights Templar had taken part was over. A fortress that lingered, and the fate of the people inside the walls, are not part of this result. What remains is the loss of Acre in 1291, the city having passed to the Muslims.",
+    },
+    university: {
+      cause: "Acre was the coastal city a Muslim army determined to seize in 1291, and the Knights Templar were among the military orders holding it. The stake was the city itself. The attackers are named as Muslims, and the Templars are named on the side that kept the walls. No distant payment stood in place of taking Acre, and the season’s effort was aimed at that city until it could be called taken. The cause that stands is the Muslim attack on Acre, with the Knights Templar among its defenders, in 1291.",
+      what: "The seizure closed when Acre fell in 1291 and the Muslims took the city. Knights Templar had shared in the defence, and that defence did not keep the city. The people who had held Acre could not deny the Muslims the place. Days within the year, and the name of the sultan who led the host, stay out. The action that remains is the fall of Acre to the Muslims in 1291, the capture finished and the city lost.",
+      consequence: "Control of Acre passed to the Muslims with the fall. The city was no longer in the hands of its old defenders after 1291, and the part the Knights Templar had played in holding it ended with that loss. Later ports along the same coast belong to other years. What the capture secured was Acre in Muslim hands, the operation finished and the old defence displaced. The holding that 1291 produced is that city under the Muslims who had taken it.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Acre_(1291)", publisher: "Wikipedia" },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const dunbar1296: EraEvent = {
+  id: "dunbar_1296",
+  date: "1296",
+  precision: "year",
+  title: "Battle of Dunbar",
+  kind: "battle",
+  fronts: ["british_isles"],
+  countries: ["Scotland", "England"],
+  figures: ["john_balliol"],
+  note: "The battle narrative dates the fight to 27 April 1296, places it at Spott near Dunbar, and spells the Scottish king John Balliol. It says he later surrendered and was stripped of the vestments of royalty. The year list spells him John de Baliol and says Edward I forced him to relinquish the Scottish crown after defeating his forces at the Battle of Dunbar. The April day, Spott, the ceremony, and the spelling Baliol are not in both. The year used is 1296. This is not the battle of 1650.",
+  mapNote: "Dunbar is the Scottish town named by the battle of 1296, where Edward I defeated John Balliol, so the point sits on that town.",
+  levels: {
+    primary: {
+      cause: "Edward I of England and John Balliol, king of Scots, met as enemies at Dunbar.",
+      what: "In 1296 Edward I defeated Balliol’s forces at the Battle of Dunbar.",
+      consequence: "Balliol gave up the Scottish crown after that defeat, and the English victory stood.",
+    },
+    secondary: {
+      cause: "John Balliol was king of Scots when Edward I brought an English army against him. The ground appointed for the fight was Dunbar, and the year was 1296. Balliol’s crown and Edward’s attack are the two facts the season turns on. A castle along the coast, and a day within the year, belong to a longer telling only. The setting that stands is Dunbar in 1296, with the English king set against the Scottish king.",
+      what: "The collision at Dunbar in 1296 went to Edward I. He defeated the forces of John Balliol, and the English victory is the result the battle carries. Balliol did not keep the field. No tally of knights is copied. The course that stands is Edward’s defeat of Balliol at Dunbar in that year, an English success against the king of Scots.",
+      consequence: "Kingship did not survive the loss. After Dunbar, John Balliol gave up the Scottish crown, and Edward I held the victory of 1296. A later ceremony of humiliation, and a prison in the south, are not required to state the result. What remains is an English success at Dunbar and a Scottish king who had relinquished his crown.",
+    },
+    university: {
+      cause: "John Balliol held the Scottish crown when Edward I of England determined to break that kingship in the field. Dunbar was the battle appointed for the trial, and the year was 1296. The quarrel was between the English king and the king of Scots, not a private raid. Nothing here depends on a coastal siege that preceded the fight, because that approach is not the cause the year itself requires. The cause that stands is Edward’s decision to meet Balliol’s power at Dunbar in 1296.",
+      what: "The trial of 1296 was decided at the Battle of Dunbar. Edward I defeated the army of John Balliol, king of Scots, and the English side kept the field. The engagement takes its name from Dunbar. Counts of horsemen, and the name of a lieutenant who rode in Edward’s place, stay out. The action that remains is Edward’s defeat of Balliol at Dunbar, an English victory in that year over the king who had brought the Scottish host.",
+      consequence: "The Scottish crown did not stay with John Balliol once Edward I had won at Dunbar. He gave up that crown after the defeat, and 1296 closed on an English victory and a kingship surrendered. A stripping of royal clothing, and a journey into captivity, are each a sequel told more fully elsewhere. What the battle produced was the loss of Balliol’s crown and the English success at Dunbar, the fight that ended his hold on the Scottish kingship.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1296)", publisher: "Wikipedia" },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+};
+
+export const johnBalliol: EraFigure = {
+  id: "john_balliol",
+  name: "John Balliol",
+  role: "ruler",
+  country: "Scotland",
+  allegiance: "Scotland",
+  note: "The battle narrative spells him John Balliol, calls him king, and says he surrendered after the English victory at Dunbar in the campaign of 1296. The year list spells him John de Baliol and says Edward I forced him to relinquish the Scottish crown after defeating his forces at the Battle of Dunbar. The spelling Baliol, and the April day of the fight, are not in both.",
+  bio: {
+    primary: "John Balliol, king of Scots, was defeated by Edward I at Dunbar in 1296 and then gave up the Scottish crown.",
+    secondary: "He was the king of Scots whom Edward I defeated at Dunbar in 1296. The English victory took the field from him, and afterwards he relinquished the Scottish crown. His part is that kingship and that loss. The life they share is the Scottish king whose defeat at Dunbar ended with the crown given up.",
+    university: "John Balliol is the king of Scots whom the records of 1296 place at Dunbar, defeated by Edward I of England. The battle went against his forces, and he then gave up the Scottish crown. His kingship is what he brought to the fight. The surrender of that crown is what the defeat cost him. No count of his years on the throne is required for the life. What stands is his command of the Scottish side at Dunbar and his loss of the crown after Edward’s victory.",
+  },
+  sources: dunbar1296.sources,
+};

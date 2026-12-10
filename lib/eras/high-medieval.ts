@@ -119,6 +119,10 @@ import {
   assandun1016,
   cnut,
   edmundIronside,
+  harran1104,
+  acre1291,
+  dunbar1296,
+  johnBalliol,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -974,6 +978,38 @@ const rome1084Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'rome_1084_place', eventId: 'rome_1084', at: 0 }],
 };
 
+const acre1291Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'acre_1291_place',
+    name: 'Acre',
+    from: '1291',
+    to: '1291',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Muslims',
+    summary: 'In 1291 the city of Acre fell to the Muslims, and the Knights Templar were among the men holding it.',
+    waypoints: [{ name: 'Acre', lat: 32.9281731, lng: 35.0756378 }],
+    sources: acre1291.sources,
+  },
+  links: [{ lineId: 'acre_1291_place', eventId: 'acre_1291', at: 0 }],
+};
+
+const dunbar1296Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'dunbar_1296_place',
+    name: 'Dunbar',
+    from: '1296',
+    to: '1296',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'England',
+    summary: 'In 1296 Edward I defeated John Balliol at Dunbar, and Balliol then gave up the Scottish crown.',
+    waypoints: [{ name: 'Dunbar', lat: 56.0021385, lng: -2.5158237 }],
+    sources: dunbar1296.sources,
+  },
+  links: [{ lineId: 'dunbar_1296_place', eventId: 'dunbar_1296', at: 0 }],
+};
+
 const messina1061Point: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
     id: 'messina_1061_place',
@@ -1514,6 +1550,33 @@ export const HIGH_MEDIEVAL = {
       lines: [],
       figures: [cnut, edmundIronside],
       links: [],
+    },
+    {
+      id: 'harran-1104',
+      title: 'Battle of Harran',
+      monthLabel: '1104',
+      events: [harran1104],
+      lines: [],
+      figures: [],
+      links: [],
+    },
+    {
+      id: 'acre-1291',
+      title: 'Fall of Acre',
+      monthLabel: '1291',
+      events: [acre1291],
+      lines: [acre1291Point.line],
+      figures: [],
+      links: acre1291Point.links,
+    },
+    {
+      id: 'dunbar-1296',
+      title: 'Battle of Dunbar',
+      monthLabel: '1296',
+      events: [dunbar1296],
+      lines: [dunbar1296Point.line],
+      figures: [johnBalliol],
+      links: dunbar1296Point.links,
     },
   ] as EraEpisode[],
 };
