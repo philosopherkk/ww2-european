@@ -3463,3 +3463,147 @@ export const alfredLondon886: EraEvent = {
     },
   ],
 };
+
+export const battleOfEllendun825: EraEvent = {
+  id: 'battle_of_ellendun_825',
+  date: '0825',
+  precision: 'year',
+  title: 'Ecgberht defeats Mercia at Ellendun',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Wessex', 'Mercia'],
+  figures: ['ecgberht'],
+  note: 'The battle page dates September 825, names Beornwulf of Mercia, calls the ground the Battle of Wroughton, and places it near Swindon in Wiltshire while saying the exact site has not been determined. The chronology dates 825, spells the winner Egbert, names Beorhtric as king of Mercia, spells the fight Ellendune, and adds that Kent, Sussex, Surrey, and Essex then accepted him. September, Beornwulf, Beorhtric, Wroughton, Swindon, Wiltshire, and those four kingdoms stay out of the year.',
+  mapNote: 'Ellendun, also called Ellendune, where Ecgberht of Wessex defeated the king of Mercia in 825.',
+  levels: {
+    primary: {
+      cause: 'In 825 Ecgberht, also called Egbert, king of Wessex, met the king of Mercia at Ellendun, also called Ellendune.',
+      what: 'The West Saxon host defeated that Mercian king. Their success is the Battle of Ellendun.',
+      consequence: 'Mercia’s dominance was destroyed. The victory of 825 left Wessex the kingdom that had broken it.',
+    },
+    secondary: {
+      cause: 'For years the kings of Mercia had pressed their neighbours, and Wessex was one of the kingdoms living under that pressure. In 825 the pressure became a battle. Ecgberht, also called Egbert, brought the West Saxon army against the king who then ruled Mercia. The meeting-place is Ellendun, written also as Ellendune. Nothing smaller than a fight between those two kingdoms explains why the year is remembered. The field’s name is the battle’s name, and the rulers on it were the king of Wessex and the king of Mercia.',
+      what: 'The Mercian king lost the field. Ecgberht’s soldiers won, and the encounter is called the Battle of Ellendun. Defeat, rather than a struggle left undecided, is what the day contains. The West Saxons kept the success, and Mercia’s ruler was the man who had been beaten. The year 825 is dated by that result. A clear West Saxon success against the Mercian king is the whole of the fighting.',
+      consequence: 'Once the Mercian king had been beaten, the dominance Mercia had exercised was destroyed. Wessex under Ecgberht came out of the battle as the kingdom whose army had done the breaking. The political change is that collapse of an older superiority. What 825 hands on is a West Saxon victory that ended Mercia’s dominance, with Ellendun as the field where the change was made.',
+    },
+    university: {
+      cause: 'The engagement of 825 belongs to a long contest between Mercia and Wessex. Ecgberht, also called Egbert, was the king in Wessex when he faced the king of Mercia. Their armies met at Ellendun, a name also spelled Ellendune. The cause of the meeting is that contest for supremacy, brought at last onto open ground. No invader from outside the Anglo-Saxon kingdoms is required to explain the year. Two neighbouring rulers chose battle, and the place of their choice is the ground that gives the fight its name. The year opens on that decision to settle mastery by arms.',
+      what: 'On that ground the West Saxon army defeated the Mercian king. The action is a victory for Ecgberht and a loss for Mercia, and it is known as the Battle of Ellendun. The fighting decided the day rather than leaving the rivals still matched when the armies drew apart. When it ended, the Mercian ruler had been beaten and the West Saxons held the success. The military content of 825 is that finished defeat. The name of the field and the name of the victory are one name, and the beaten side is Mercia.',
+      consequence: 'The defeat destroyed Mercia’s dominance. Wessex, led by Ecgberht, left the field as the kingdom that had broken a neighbour’s hold. What 825 keeps is that political reversal, a West Saxon victory standing where Mercian supremacy had stood. The battle is remembered at Ellendun, and the end of Mercia’s dominance is the result the year carries forward. Later lists of subject realms are a sequel. The consequence that belongs with the fighting itself is the collapse of the power Mercia had wielded.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Ellendun',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const cluny910: EraEvent = {
+  id: 'cluny_910',
+  date: '0910',
+  precision: 'year',
+  title: 'William founds the abbey of Cluny',
+  kind: 'diplomacy',
+  fronts: ['france_and_low_countries'],
+  countries: ['Aquitaine'],
+  figures: ['william_i_aquitaine'],
+  note: 'The abbey page calls him William I, Duke of Aquitaine, adds the epithet the Pious and the title Count of Auvergne, and names Berno as first abbot under Pope Sergius III. The chronology says he donates land to found the Benedictine abbey of Cluny in France. The epithet, Auvergne, Berno, and Sergius stay out of the year.',
+  mapNote: 'Cluny, in France, where Duke William I of Aquitaine founded a Benedictine abbey in 910.',
+  levels: {
+    primary: {
+      cause: 'In 910 Duke William I of Aquitaine founded a Benedictine abbey at Cluny in France.',
+      what: 'The new house followed the Benedictine rule. Cluny, in France, was the place William chose for it.',
+      consequence: 'From 910 Cluny stood as that Benedictine abbey. Duke William I of Aquitaine was the man who had founded it.',
+    },
+    secondary: {
+      cause: 'Duke William I of Aquitaine used the year 910 to plant a monastery on his own land in France. The place he chose is Cluny. The house was to live by the Benedictine rule, so the foundation was an abbey of that order rather than a church of some other kind. A duke setting monks on his estate is the shape of the cause. The year, the man, and the French town are enough to explain why Cluny begins when it does.',
+      what: 'Cluny received its abbey in 910. William, duke of Aquitaine, was the founder, and the monks were Benedictine. The act is a foundation, not a battle and not a treaty signed between kings. France is the country of the new house. What the year records is that an abbey came into being at Cluny because the duke established it there under the Benedictine rule.',
+      consequence: 'After the foundation, Cluny in France was a Benedictine abbey with Duke William I of Aquitaine as its founder. The result of 910 is that house, standing where he had placed it. No later reform has to be added before the year counts. The abbey he established is the change the year keeps, and Cluny is the town that holds it.',
+    },
+    university: {
+      cause: 'The foundation of 910 belongs to Duke William I of Aquitaine and to the town of Cluny in France. He established a Benedictine abbey there, and the cause is that decision to set a monastic house on his land. No army explains the year. A ruler of Aquitaine chose Cluny, chose the Benedictine rule for the monks, and made the abbey his foundation. The year, the duke, and the town are the whole of the cause. What opened 910, on this ground, was his will to found that house.',
+      what: 'The abbey was founded at Cluny in 910, and the order of its life was Benedictine. Duke William I of Aquitaine is the founder both the year and the place require. The work of the year is the making of the monastery, not a campaign and not a council. France holds the town. What stands as the act itself is the arrival of a Benedictine abbey at Cluny by the duke’s foundation, dated to that single year.',
+      consequence: 'Once the abbey stood, Cluny was a Benedictine house founded by Duke William I of Aquitaine. The policy of a battlefield is not the result here. The result is a monastery in France that began in 910 because he founded it. Later fame of the congregation belongs to other years. This year ends with the abbey in being, the duke as founder, and Cluny as the town where the Benedictine life he established had its seat.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Cluny_Abbey',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const williamIAquitaine: EraFigure = {
+  id: 'william_i_aquitaine',
+  name: 'William I of Aquitaine',
+  role: 'ruler',
+  country: 'Aquitaine',
+  allegiance: 'Aquitaine',
+  note: 'The abbey page calls him the Pious and Count of Auvergne, and names Berno and Pope Sergius III. The chronology calls him Duke William I of Aquitaine and says he donates land for the abbey. The epithet, Auvergne, Berno, and Sergius stay out of the life.',
+  bio: {
+    primary: 'Duke William I of Aquitaine founded the Benedictine abbey of Cluny in France in 910.',
+    secondary: 'William I is the duke of Aquitaine who, in 910, established a Benedictine abbey at Cluny in France. The life is that foundation. He chose the town, he chose the Benedictine rule for the house, and the abbey dates from his act in that year. No campaign is attached to him here. What remains is the ruler who planted a monastery on his land and left Cluny as a Benedictine abbey.',
+    university: 'Duke William I of Aquitaine stands as the founder of the abbey at Cluny. In 910 he established a Benedictine house in that French town, and the life does not reach past the foundation. Monks under the Benedictine rule are the community he set there. Titles beyond the ducal name, and the names of the first abbot and of any pope, are not this life. It is the man who, in 910, made Cluny the seat of the abbey he founded in France.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Cluny_Abbey',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const luoyang762: EraEvent = {
+  id: 'luoyang_762',
+  date: '0762',
+  precision: 'year',
+  title: 'The eastern capital at Luoyang is taken',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Tang dynasty'],
+  figures: [],
+  note: 'The rebellion page says that in the winter of 762 Tang forces retook the eastern capital Luoyang for the second time, and earlier in that campaign it names Huige allies beside the Tang. The chronology dates 762–763 and says Uighur Turks sacked the eastern capital at Loyang while attacking Chinese rebel forces. Winter, the second taking, the Tang name, the Huige allies, and the Uighur sack stay out of the year.',
+  mapNote: 'Luoyang, also called Loyang, the eastern capital of China taken by force in 762.',
+  levels: {
+    primary: {
+      cause: 'In 762 the eastern capital of China, called Luoyang and also Loyang, was the city an army came to take.',
+      what: 'The capital was taken by force. Luoyang passed out of the hands that had been holding it.',
+      consequence: 'The eastern capital had been seized. 762 is the year of that taking of Luoyang, also called Loyang.',
+    },
+    secondary: {
+      cause: 'China’s eastern capital stood at a city written Luoyang and also Loyang. In 762 that city was the object of a forcible taking, during the war then being fought inside China. The cause is the decision to seize the capital, not a raid on an unnamed fort. No other town has to be named before the action makes sense, because the eastern capital itself was what the year turned on. The struggle inside the country had reached the seat of power in the east.',
+      what: 'Possession of the eastern capital changed in 762. The city was taken by force, and Luoyang, also called Loyang, was the place that changed hands. The action is a seizure of the capital, not a parade and not a peaceful entry. When the year is described, the deed in it is that taking. The eastern capital passed to the side that had come against it, and the name of the city is the name of the event.',
+      consequence: 'With the eastern capital taken, the aim of the blow in 762 was reached. Luoyang, also written Loyang, was no longer in the hands that had held it at the start of the seizure. The result is local and plain: the capital had been taken by force. What the year keeps is that loss of the city, dated to 762, inside the war China was then fighting.',
+    },
+    university: {
+      cause: 'The year 762 has its centre in the eastern capital of China. The city is Luoyang, a name also written Loyang, and the effort of the year was to take it by force. A capital under armed seizure is the shape of the cause, and the date does not stretch past that year for the taking itself. Luoyang is both the destination and the reason the year is marked. The cause stops at the armed approach to the eastern seat and at the fact that the city was the prize. Internal war in China is the setting, and the capital in the east is the point of it.',
+      what: 'Luoyang was taken by force in 762. The transfer of the eastern capital is the action, complete in that year, and it is told as a seizure rather than as a surrender arranged in quiet. The city, also called Loyang, changed hands because it was taken. No second city shares the report of the taking. What the year records is that the eastern capital passed by force during 762. The military content is that finished seizure of the city that served as China’s capital in the east.',
+      consequence: 'Once the eastern capital had been taken, the blow of 762 had done what it was raised to do. Luoyang, also called Loyang, was in new hands, and the seizure did not have to be renamed before the year could count. What remains is a capital lost to force in the course of China’s internal war. The consequence is that possession, dated to 762. The eastern seat had been taken, and the city that bore the names Luoyang and Loyang is where the loss fell.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/An_Lushan_Rebellion',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};

@@ -116,6 +116,10 @@ import {
   battleOfArdabil730,
   councilOfNicaea787,
   alfredLondon886,
+  battleOfEllendun825,
+  cluny910,
+  williamIAquitaine,
+  luoyang762,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -1562,6 +1566,62 @@ const roundFiftyThree: EraEpisode = {
   links: [{ lineId: 'london_886_place', eventId: 'alfred_london_886', at: 0 }],
 };
 
+const roundFiftyFour: EraEpisode = {
+  id: 'ellendun-825',
+  title: 'Ecgberht at Ellendun',
+  monthLabel: 'Year 825',
+  events: [battleOfEllendun825],
+  lines: [],
+  figures: [ecgberht],
+  links: [],
+};
+
+const cluny910Place: EraLine = {
+  id: 'cluny_910_place',
+  name: 'Cluny',
+  from: '0910',
+  to: '0910',
+  domain: 'land',
+  mover: 'Aquitaine',
+  routeKind: 'site',
+  summary: 'In 910 Duke William I of Aquitaine founded a Benedictine abbey at Cluny in France.',
+  waypoints: [{ name: 'Cluny', lat: 46.4339446, lng: 4.6576358 }],
+  sources: cluny910.sources,
+};
+
+const roundFiftyFive: EraEpisode = {
+  id: 'cluny-910',
+  title: 'The Abbey of Cluny',
+  monthLabel: 'Year 910',
+  events: [cluny910],
+  lines: [cluny910Place],
+  figures: [williamIAquitaine],
+  links: [{ lineId: 'cluny_910_place', eventId: 'cluny_910', at: 0 }],
+};
+
+const luoyang762Place: EraLine = {
+  id: 'luoyang_762_place',
+  name: 'Luoyang',
+  from: '0762',
+  to: '0762',
+  domain: 'land',
+  mover: 'China',
+  routeKind: 'site',
+  summary: 'In 762 the eastern capital Luoyang, also called Loyang, was taken by force.',
+  waypoints: [{ name: 'Luoyang', lat: 34.6196539, lng: 112.4477046 }],
+  sources: luoyang762.sources,
+};
+
+const roundFiftySix: EraEpisode = {
+  id: 'luoyang-762',
+  title: 'The Taking of Luoyang',
+  monthLabel: 'Year 762',
+  events: [luoyang762],
+  lines: [luoyang762Place],
+  figures: [],
+  links: [{ lineId: 'luoyang_762_place', eventId: 'luoyang_762', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix] as EraEpisode[],
 };
