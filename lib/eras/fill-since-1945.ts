@@ -3205,6 +3205,123 @@ export const kashmir1965: EraEvent = {
   ],
 };
 
+export const amman1970: EraEvent = {
+  id: 'amman_1970',
+  date: '1970-09-17',
+  precision: 'day',
+  title: 'Jordan’s army attacks the Palestinian guerrillas',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Jordan'],
+  figures: ['king_hussein'],
+  note: 'Wikipedia says Hussein ordered the Jordanian Army and that on 17 September 1970 it surrounded Amman and Irbid. Encyclopedia.com says he appointed a military cabinet to confront the guerrillas, that the army’s assault on PLO targets began on 17 September, and that a Cairo accord of 27 September called for Palestinian forces to leave Amman. Irbid, the cabinet, the Syrian tanks of 19 September, and the Cairo day are not used above. Yasser Arafat is the PLO chairman on the Wikipedia page. Encyclopedia.com calls him Yasir Arafat and places him at the later Cairo signing after he had left Jordan, which is not the same act, so no life is added for him.',
+  mapNote: 'Amman, the Jordanian capital where the army and Palestinian guerrillas fought, and where the assault of 17 September 1970 fell.',
+  levels: {
+    primary: {
+      cause: 'Palestinian guerrillas in Jordan had become a rival to the monarchy, and hijackings in early September pushed King Hussein to confront them.',
+      what: 'On 17 September 1970 the Jordanian army began a major assault on Palestine Liberation Organization forces, and Amman was a centre of that fight.',
+      consequence: 'The guerrillas were defeated, and the Palestine Liberation Organization did not remain in Jordan.',
+    },
+    secondary: {
+      cause: 'Armed Palestinians tied to the Palestine Liberation Organization had built a force inside the kingdom that could defy the palace. Raids and street power made them more than guests. When airliners were seized in the first days of September and destroyed where cameras could watch, the humiliation was public. King Hussein stopped treating the guerrillas as a faction he could bargain past. The danger to his throne, not a quarrel on a distant frontier, is what sent the soldiers in.',
+      what: 'Jordanian troops opened their attack on 17 September 1970. The targets were the guerrillas’ strongholds, and the capital stood in the middle of the struggle. Amman had already seen the army and the fighters trade blows, and the September assault pressed the fight in that city. This was a prepared blow by the national army, running for days rather than a single morning’s riot.',
+      consequence: 'The palace survived the attack. Jordan’s soldiers defeated the guerrillas in the September fighting, and the liberation movement was afterwards driven out of the kingdom. It was not left in place as a second government beside the throne. The king who had sent the army against them was still the ruler when those fighters were gone from Jordan.',
+    },
+    university: {
+      cause: 'The September decision grew out of a state that had lost its monopoly of force. Palestinian fighters, organised under the liberation movement, used Jordanian ground for their own war and answered the government as if it were optional. Their weight in the towns, and the spectacle of seized airliners blown apart before the press, turned a chronic rivalry into a choice the crown would not postpone. What Hussein faced was not a protest that police could disperse. It was an armed body inside the realm, and the hijacking week convinced him that coexistence had run out.',
+      what: 'The offensive itself is dated 17 September 1970. Formations of the Jordanian army struck the guerrillas’ posts and put the cities where those fighters were thick under military pressure. The capital, Amman, belonged to that battle: soldiers and guerrillas had already fought there, and the assault put the city under the army’s hand. The day opened a set-piece effort to break the guerrillas’ hold, not a scuffle at a single checkpoint.',
+      consequence: 'Victory in that phase stayed with the throne. The fighters did not install their own rule, and the liberation movement was afterwards expelled from the kingdom. Amman did not pass to a Palestinian government. Hussein’s state was still the authority when the guerrillas were gone. The armed challenge inside Jordan was what the September campaign had been raised to end, and defeat followed by departure is how that challenge closed.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Black_September', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jordanian-civil-war-1970-1971', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const kingHussein: EraFigure = {
+  id: 'king_hussein',
+  name: 'King Hussein',
+  role: 'king',
+  country: 'Jordan',
+  allegiance: 'Jordan',
+  note: 'Wikipedia says he ordered the Jordanian Army to take action. Encyclopedia.com says the hijacking spectacle drove him to appoint a military cabinet, signalling his intent to confront the guerrillas, and that the assault began on 17 September. The life keeps the king, the day, and the army’s attack. It does not choose between an order and a cabinet.',
+  bio: {
+    primary: 'King Hussein ruled Jordan when its army attacked Palestine Liberation Organization forces on 17 September 1970, and the fighting took in the capital, Amman.',
+    secondary: 'Hussein was the king who faced an armed Palestinian movement inside his own kingdom. Hijackings in early September 1970, carried out in public, pushed him from bargaining to confrontation. On 17 September the army opened a major assault on the guerrillas. Amman was the capital at the centre of that struggle, a city where soldiers and fighters had already clashed. His part is the decision that turned the rivalry into an attack by the national army, and the defeat that followed drove the movement out of Jordan.',
+    university: 'The life is the crown’s choice of war, not a tale of a monarch in a rifle pit. Palestinian guerrillas had become a power Jordan’s government could not ignore, and the seizure of airliners at the start of September, staged for the press, was the episode that ended delay. Hussein answered by sending the army against them. On 17 September 1970 that assault began. The capital, Amman, lay in the path of the struggle, and the fighters were later driven from the kingdom they had tried to dominate. He remains the king who committed the army, and the September attack is the act that commitment produced.',
+  },
+  sources: amman1970.sources,
+};
+
+export const sinoIndian1962: EraEvent = {
+  id: 'sino_indian_1962',
+  date: '1962-10',
+  precision: 'month',
+  title: 'China attacks India in the eastern Himalayas',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['China', 'India'],
+  figures: [],
+  note: 'Wikipedia dates the opening offensive to 20 October 1962 and a ceasefire to 20 November, and it names Namka Chu, Se La, and Aksai Chin. The BBC dates Chinese entry into the North-East Frontier Agency to 23 October 1962 and a ceasefire to 21 November. Those days, and the towns named on only one page, are not used above. Jawaharlal Nehru already has a life. The line runs from Tawang to Bomdila, the order both pages give.',
+  mapNote: 'Tawang and Bomdila, the eastern Himalayan towns Chinese forces took in that order in October and November 1962.',
+  levels: {
+    primary: {
+      cause: 'India and China disputed their Himalayan border, and Chinese commanders chose to settle the quarrel with an offensive.',
+      what: 'In October 1962 Chinese forces took Tawang in the eastern mountains, and by mid-November they had reached Bomdila.',
+      consequence: 'China afterwards declared a ceasefire and drew its troops back from ground it had crossed, and the border stayed disputed.',
+    },
+    secondary: {
+      cause: 'India and China did not share one accepted line through the high mountains. In the east, Indian forces held posts in the North-East Frontier Agency, the Himalayan tract in the east, and Chinese troops stood against that claim. The quarrel was about who owned the crest. In October 1962 China turned the dispute into an invasion and sent soldiers onto ground India was holding.',
+      what: 'Chinese soldiers entered the eastern sector in October 1962 and seized Tawang, a monastery town in a valley of those hills. They then marched south. By the middle of November the same advance had reached Bomdila, another town on that road towards the plains. Tawang fell first and Bomdila afterwards, in a campaign that opened in October and was still moving in November.',
+      consequence: 'The offensive did not become a lasting occupation of the ground just crossed. China announced a ceasefire and withdrew. India had been driven from Tawang and from Bomdila during the advance, yet the political quarrel over the mountains was not closed when the soldiers pulled back. The frontier the two states still argued over outlived the shooting.',
+    },
+    university: {
+      cause: 'Nothing sudden in a single valley explains why two large armies met in these mountains. Each government kept its own map of the Himalayas, and the eastern sector, administered by India as the North-East Frontier Agency, was a stretch China refused to treat as settled. Outposts on the ridges showed that the paper claims were backed by soldiers. The decision of autumn 1962 was to let infantry decide who stood on the ground. An unresolved boundary is the cause, and an invasion of the sector India held is what that decision became.',
+      what: 'Chinese troops took Tawang and then Bomdila. They overran Indian positions at the monastery town and pressed south through the hills. Mid-November found them at Bomdila, farther down the same eastern approach. October is the month the offensive opened, and November is the month the second town was reached. The campaign is that advance, from the first town to the second, along the eastern road.',
+      consequence: 'Possession of those towns did not outlast the campaign. A ceasefire followed, and the invading formations withdrew. The eastern road from Tawang down to Bomdila had been taken by a Chinese army during the offensive. The argument over the high frontier outlived the shooting. Two states still claimed the same mountains after a war that had shown how quickly towns in that sector could fall.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sino-Indian_War', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-asia-india-63969040', publisher: 'BBC' },
+  ],
+};
+
+export const dominican1965: EraEvent = {
+  id: 'dominican_1965',
+  date: '1965-04-28',
+  precision: 'day',
+  title: 'United States marines land in Santo Domingo',
+  kind: 'invasion',
+  fronts: ['americas'],
+  countries: ['United States', 'Dominican Republic'],
+  figures: [],
+  note: 'Wikipedia dates the civil war from 24 April to 3 September 1965 and says a Marine battalion landed at Haina on 28 April. The Office of the Historian dates the insurrection in Santo Domingo to 24 April and says marines were sent ashore on 28 April after the ambassador asked for them to protect an evacuation. Haina, the figure of 400, and later troop totals are not used above. Lyndon B. Johnson appears in a list of leaders on the Wikipedia page. The memorandum is addressed to him and does not give him the landing in the same words, so no life is added.',
+  mapNote: 'Santo Domingo, where a civil war was being fought in April 1965 and where United States marines landed on 28 April.',
+  levels: {
+    primary: {
+      cause: 'A civil war had started in Santo Domingo, and the United States sent troops into that fighting.',
+      what: 'On 28 April 1965 United States marines landed while the civil war in Santo Domingo was under way.',
+      consequence: 'American forces were ashore in the Dominican Republic after that landing, and the battle for the capital went on.',
+    },
+    secondary: {
+      cause: 'The capital of the Dominican Republic was already at war with itself before any foreign battalion stepped onto the beach. An insurrection against the government had broken out in the streets of Santo Domingo. The rising opened on 24 April 1965. Four days of that urban fight passed before the United States put its own men into the city.',
+      what: 'Marines of the United States came ashore on 28 April 1965. Santo Domingo was the city of the crisis. The insurrection against the sitting government had begun there on 24 April, and the landing came four days later while Dominicans were still fighting in the streets. Foreign troops were now inside a capital that had already taken up arms against itself.',
+      consequence: 'The landing did not freeze the city into quiet. United States forces remained in the Dominican Republic as the civil war in Santo Domingo continued, and more troops followed the first marines in the days after 28 April. The April rising was not settled on the afternoon the boats touched land. Foreign soldiers were now inside a capital whose factions had already taken up arms.',
+    },
+    university: {
+      cause: 'The intervention sits on a war that Dominicans had already started. In Santo Domingo an insurrection against the government opened on 24 April 1965, and loyalist force was used inside the same city. The capital was the battlefield before any foreign ship put men on the beach. The United States then chose to enter that civil war. The landing is the foreign step, taken after the rising was already under way in the streets.',
+      what: 'The calendar day of the landing is 28 April 1965. Marines were sent ashore while the fight for the Dominican capital was in progress. Santo Domingo is the city of the insurrection and of the American arrival. The rising against the government had started there, and the first foreign troops came in during that same month of street battle. The act dated the 28th is the marine landing in the middle of the civil war.',
+      consequence: 'The Dominican crisis did not end on the evening of the first landing. United States strength in the republic grew in the days that followed, and the factions in Santo Domingo kept fighting after the marines were ashore. The capital remained the stage. What the 28 April landing changed was the presence of a foreign army inside a civil war, not the instant victory of either Dominican side. The struggle for the city outlasted the day the marines came ashore.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Dominican_Civil_War', publisher: 'Wikipedia' },
+    { url: 'https://history.state.gov/historicaldocuments/frus1964-68v32/d99', publisher: 'Office of the Historian' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -4123,6 +4240,62 @@ const tskhinvali2008PlaceLinks: EraLink[] = [
   { lineId: 'tskhinvali_2008_place', eventId: 'georgia_2008', at: 0 },
 ];
 
+
+const amman1970Place: EraLine = {
+  id: 'amman_1970_place',
+  name: 'Amman',
+  from: '1970-09-17',
+  to: '1970-09-17',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Jordan',
+  summary: 'On 17 September 1970 the Jordanian army assaulted Palestine Liberation Organization forces, and Amman was a centre of that fight.',
+  waypoints: [{ name: 'Amman', lat: 31.9515694, lng: 35.9239625 }],
+  sources: amman1970.sources,
+};
+
+const amman1970PlaceLinks: EraLink[] = [
+  { lineId: 'amman_1970_place', eventId: 'amman_1970', at: 0 },
+];
+
+const tawangBomdila1962March: EraLine = {
+  id: 'tawang_bomdila_1962_march',
+  name: 'Tawang to Bomdila',
+  from: '1962-10',
+  to: '1962-11',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'China',
+  summary: 'In October 1962 Chinese forces took Tawang, and by mid-November they had reached Bomdila.',
+  waypoints: [
+    { name: 'Tawang', lat: 27.5949170, lng: 91.8717153 },
+    { name: 'Bomdila', lat: 27.2644450, lng: 92.4206519 },
+  ],
+  sources: sinoIndian1962.sources,
+};
+
+const tawangBomdila1962MarchLinks: EraLink[] = [
+  { lineId: 'tawang_bomdila_1962_march', eventId: 'sino_indian_1962', at: 0 },
+  { lineId: 'tawang_bomdila_1962_march', eventId: 'sino_indian_1962', at: 1 },
+];
+
+const santoDomingo1965Place: EraLine = {
+  id: 'santo_domingo_1965_place',
+  name: 'Santo Domingo',
+  from: '1965-04-28',
+  to: '1965-04-28',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'On 28 April 1965 United States marines landed during the civil war in Santo Domingo.',
+  waypoints: [{ name: 'Santo Domingo', lat: 18.4713858, lng: -69.8918436 }],
+  sources: dominican1965.sources,
+};
+
+const santoDomingo1965PlaceLinks: EraLink[] = [
+  { lineId: 'santo_domingo_1965_place', eventId: 'dominican_1965', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -4151,6 +4324,9 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   moscow1991Place,
   homsDamascus2024March,
   tskhinvali2008Place,
+  amman1970Place,
+  tawangBomdila1962March,
+  santoDomingo1965Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -4180,6 +4356,9 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...moscow1991PlaceLinks,
   ...homsDamascus2024MarchLinks,
   ...tskhinvali2008PlaceLinks,
+  ...amman1970PlaceLinks,
+  ...tawangBomdila1962MarchLinks,
+  ...santoDomingo1965PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
