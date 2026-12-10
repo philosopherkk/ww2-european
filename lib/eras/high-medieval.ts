@@ -105,6 +105,13 @@ import {
   dandanaqan1040,
   leoIx,
   masud,
+  kleidion1014,
+  samuelOfBulgaria,
+  cannae1018,
+  melus,
+  rome1084,
+  henryIvEmperor,
+  gregoryVii,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -943,6 +950,23 @@ const civitate1053Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'civitate_1053_place', eventId: 'civitate_1053', at: 0 }],
 };
 
+const rome1084Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'rome_1084_place',
+    name: 'Rome',
+    from: '1084',
+    to: '1084',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Holy Roman Empire',
+    summary:
+      'In 1084 Henry IV attacked Rome, Pope Gregory VII returned with Norman allies, and the city was plundered.',
+    waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+    sources: rome1084.sources,
+  },
+  links: [{ lineId: 'rome_1084_place', eventId: 'rome_1084', at: 0 }],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -1413,6 +1437,33 @@ export const HIGH_MEDIEVAL = {
       lines: [],
       figures: [masud],
       links: [],
+    },
+    {
+      id: 'kleidion-1014',
+      title: 'Battle of Kleidion',
+      monthLabel: '1014',
+      events: [kleidion1014],
+      lines: [],
+      figures: [samuelOfBulgaria],
+      links: [],
+    },
+    {
+      id: 'cannae-1018',
+      title: 'Battle of Cannae',
+      monthLabel: '1018',
+      events: [cannae1018],
+      lines: [],
+      figures: [melus],
+      links: [],
+    },
+    {
+      id: 'rome-1084',
+      title: 'Sack of Rome',
+      monthLabel: '1084',
+      events: [rome1084],
+      lines: [rome1084Point.line],
+      figures: [henryIvEmperor, gregoryVii],
+      links: rome1084Point.links,
     },
   ] as EraEpisode[],
 };

@@ -3266,3 +3266,163 @@ export const masud: EraFigure = {
   },
   sources: dandanaqan1040.sources,
 };
+
+export const kleidion1014: EraEvent = {
+  id: "kleidion_1014",
+  date: "1014",
+  precision: "year",
+  title: "Battle of Kleidion",
+  kind: "battle",
+  fronts: ["balkans"],
+  countries: ["Bulgaria", "Byzantine Empire"],
+  figures: ["samuel_of_bulgaria"],
+  note: "The battle narrative dates the fight to 29 July 1014, names Basil II, and places the field near the village of Klyuch in the Belasitsa mountains in Bulgaria. It says thousands of Bulgarian soldiers were blinded by Basil’s order, and that Samuel died of a heart attack two months later. The year list calls the field the Battle of Belasica (Cleidon Pass) in southeast Macedonia, says thousands of defeated soldiers were blinded and sent to their king, and says he dies at Prilep soon after seeing them. The July day, Basil’s name, Klyuch, the modern province, the heart attack, and Prilep are not in both. The year used is 1014.",
+  levels: {
+    primary: {
+      cause: "Samuel, tsar of Bulgaria, was at war with the Byzantines, and his forces were the army that empire still had to face.",
+      what: "In 1014 the Byzantines defeated Samuel’s forces at Kleidion, also called Belasica, and thousands of soldiers were blinded.",
+      consequence: "Samuel died soon after he saw those blinded men, and the Bulgarian defeat at Kleidion stood.",
+    },
+    secondary: {
+      cause: "The Bulgarian crown under Samuel was still engaged in warfare with the Byzantine Empire when the fighting season of 1014 opened. He was the tsar whose host would have to meet the imperial army. The collision took its names from the ground itself, Kleidion and Belasica. Those names mark one battle, not two separate campaigns. What brought the armies together was that unfinished war between his realm and the empire.",
+      what: "Imperial soldiers won the day. The men Samuel had led were beaten, and thousands of them were blinded after the defeat. The same fight is called Kleidion and Belasica. No further tally of dead is repeated here. The course of the year is an imperial success under those names and a mass blinding of the soldiers who had lost.",
+      consequence: "The tsar did not live long past the return of the blinded soldiers. He died soon after seeing what had been done to them. Bulgaria’s host had lost, and its ruler’s death followed that loss. Later fighting between the two powers belongs to other years. What 1014 left was an imperial victory at Kleidion, also called Belasica, and a tsar dead after that sight.",
+    },
+    university: {
+      cause: "Supreme authority among the Bulgarians rested with Samuel while warfare with the Byzantine Empire was still open. He was the tsar who had to put an army in the way of that empire, and 1014 was the year the trial came. The ground of the trial is remembered as Kleidion and as Belasica, two names for the battle rather than two battles. He did not send a deputy to stand in his place in the record of the defeat. The quarrel was between his throne and the imperial power, and the season turned on whether his host could hold. Kingship supplied the army. The empire supplied the enemy that army met.",
+      what: "The decision of 1014 went to the Byzantines. Samuel’s soldiers were overcome on the ground called Kleidion and Belasica, and thousands of those soldiers were blinded once the fighting had gone against them. The blinding belongs with the defeat, as the fate of men already beaten, rather than as a separate war. Strengths printed for either side beyond those thousands are left aside. The action is not described here as the fall of a capital. It remains a pitched battle, a Byzantine victory, and a mass blinding attached to the names Kleidion and Belasica.",
+      consequence: "Samuel’s life ended soon after the blinded soldiers were brought back into his sight. The loss of the battle and the death of the tsar sit together in 1014, a double outcome rather than a simple exchange of one fortress. No new capital was founded by the day’s work, and no complete annexation of Bulgaria is required to state the result. What closed with Kleidion, also called Belasica, was a beaten Bulgarian host, captives blinded in the thousands, and a ruler who died after he saw them. The names of the battle are the place the year gives to that fall.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Kleidion", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const cannae1018: EraEvent = {
+  id: "cannae_1018",
+  date: "1018",
+  precision: "year",
+  title: "Battle of Cannae",
+  kind: "battle",
+  fronts: ["italy"],
+  countries: ["Lombards", "Byzantine Empire"],
+  figures: ["melus"],
+  note: "The battle narrative dates the fight to 1018 or 1019, names Basil Boioannes and Gilbert Buatère, and says Melus escaped after the rout. The year list gives 1018 only, calls Melus a Lombard nobleman, and says Norman mercenaries and the Varangian Guard were present at Cannae. The alternative year, Boioannes, Gilbert, and the escape are not in both. The year used is 1018.",
+  levels: {
+    primary: {
+      cause: "Melus, a Lombard nobleman, invaded Italy in 1018 and brought Norman mercenaries to fight beside him.",
+      what: "Byzantine forces, with the Varangian Guard among them, defeated Melus and those Norman mercenaries at Cannae.",
+      consequence: "The invasion Melus had led failed at Cannae, and the Byzantine victory of 1018 stood.",
+    },
+    secondary: {
+      cause: "A Lombard noble set himself against Byzantine rule in Italy and did not come alone. Melus hired Norman mercenaries and brought those hired soldiers into the quarrel. The aim was to break the hold imperial officers kept. Cannae was the place where that attempt would be tested in 1018. The combination was his own following reinforced by mercenaries, and the year of the test was fixed.",
+      what: "The meeting went against the invaders. Byzantine soldiers, and the Varangian Guard serving with them, defeated Melus at Cannae. The Norman mercenaries who had taken his pay did not save his host. No count of horsemen is copied. The course of the year is an imperial success at that place and a failed Lombard attack beside hired men.",
+      consequence: "With the field lost, the invasion could not finish the work Melus had set it. Byzantine authority was not overthrown at Cannae. The hired Normans had met the Varangian Guard and had not carried the day. Later conquests by other Norman leaders belong to other years. What 1018 settled was a defeat at Cannae for the Lombard noble and the mercenaries beside him.",
+    },
+    university: {
+      cause: "Control of Italy still drew a challenge from Melus, a Lombard nobleman, when the campaigning season of 1018 opened. He treated an invasion as the means of breaking Byzantine power, and he strengthened his following with Norman mercenaries hired for the war. Cannae was the place appointed for the trial. The quarrel was between a Lombard leader willing to buy swords and an imperial government ready to meet him in the field. He did not wait on a siege of some distant capital. The season’s effort was organised around the battle he forced, with the mercenaries as part of the host he brought.",
+      what: "The trial of 1018 was decided at Cannae. Byzantine forces defeated Melus, and the Varangian Guard was among the imperial troops who beat him. The Norman mercenaries on his side failed to turn the result. The Lombard line gave way, and the imperial side kept the success it had forced. Counts of men in the ranks are left aside. The result is the Byzantine defeat of Melus and of the hired Normans at the battle named for that ground, a victory for the empire and for the guard that served in it.",
+      consequence: "Lombard fortunes on the day did not recover once the Byzantines had won at Cannae. Melus left the fight on the losing side, and 1018 closed on that loss. The mercenaries he had hired did not convert the battle into a lasting overthrow of imperial rule. No catalogue of later Norman gains is required to name the result. The season left a beaten invading army and a Byzantine victory attached to Cannae, the fight that marked the failure of the noble who had led the mercenaries there.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Cannae_(1018)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const rome1084: EraEvent = {
+  id: "rome_1084",
+  date: "1084",
+  precision: "year",
+  title: "Sack of Rome",
+  kind: "siege",
+  fronts: ["italy"],
+  countries: ["Holy Roman Empire", "Papacy"],
+  figures: ["henry_iv_emperor", "gregory_vii"],
+  note: "The sack narrative dates a Norman sack of Rome to May 1084, says Henry IV had besieged Pope Gregory VII from June 1083, and names Robert Guiscard as the duke who came when the pope called. The year list says Henry IV attacks Rome in 1084, deposes Gregory, and puts Clement III on the papal throne, and that Clement crowns Henry emperor. It says Gregory returns with Norman allies and that the city is plundered. The May and June days, Guiscard, the deposition, and Clement are not in both. The year used is 1084.",
+  mapNote: "Rome is where Henry IV’s attack and the arrival of Pope Gregory VII’s Norman allies ended in plunder in 1084, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "Henry IV, Holy Roman emperor, pressed his quarrel with Pope Gregory VII as far as the city of Rome.",
+      what: "In 1084 Henry attacked Rome. Gregory returned with Norman allies, and the city was plundered.",
+      consequence: "Rome did not pass through 1084 unharmed, and the plunder marked how violent Henry’s quarrel with Gregory had become.",
+    },
+    secondary: {
+      cause: "The quarrel between Henry IV and Pope Gregory VII had reached the point of an attack on Rome itself. Henry was the emperor who brought that attack to the city in 1084. Gregory was the pope who held Rome when the emperor came against it. The dispute was over the standing of pope and emperor, and the capital was where the dispute turned violent. Norman allies would enter before the year was out.",
+      what: "Rome was attacked in 1084 and then plundered. Gregory returned with Norman allies while Henry IV was engaged against the city. The plunder and the allies belong to the same crisis. No list of churches burned is copied. The course of the year is an imperial attack on Rome, a papal return with Norman help, and a city that was looted.",
+      consequence: "Gregory did not keep an unharmed capital, and Henry did not leave Rome untouched by the quarrel. The plunder of 1084 is the damage the year records. Later settlements between empire and papacy belong to other seasons. What remains is a looted Rome, an emperor who had attacked it, and a pope whose Norman allies had come in during that attack.",
+    },
+    university: {
+      cause: "Relations between the imperial court and the papal court had already broken down when Henry IV carried the dispute into Rome. He was the Holy Roman emperor, and Gregory VII was the pope whose city he attacked in 1084. The stake was the authority each claimed over the other, not a private feud with a baron in the countryside. Henry treated an attack on the capital as the way to press that claim. Gregory’s answer was not a flight with no allies. The season opened on an emperor at the walls of the papal city and on a pope who would call Norman help before the crisis ended.",
+      what: "The crisis of 1084 was decided in Rome by violence rather than by a treaty. Henry IV attacked the city. Gregory VII returned with Norman allies, and Rome was plundered while that struggle was under way. The loot of the city and the presence of those allies are the two facts the year will bear together. Counts of houses destroyed are left aside. The action is the imperial attack, the papal recourse to Norman allies, and the plunder that followed inside Rome, the capital both the emperor and the pope were contesting.",
+      consequence: "Papal Rome did not survive 1084 in the condition Gregory VII had hoped to preserve. A plundered capital could not be presented as an untouched seat of the pope, and Henry IV’s attack was the pressure that had brought the crisis to that point. The Norman allies who came with Gregory did not prevent the loot. Subsequent bargains between empire and papacy are a later chapter. The season itself ended with Rome plundered, the emperor still the man who had attacked it, and the pope tied to the allies who had entered during the sack.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Sack_of_Rome_(1084)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const samuelOfBulgaria: EraFigure = {
+  id: "samuel_of_bulgaria",
+  name: "Samuel",
+  role: "ruler",
+  country: "Bulgaria",
+  allegiance: "Bulgaria",
+  note: "The battle narrative calls him the Bulgarian emperor Samuel, dates the fight to 29 July 1014, and says he died of a heart attack two months later after his soldiers were blinded. The year list calls him Bulgarian tsar Samuel and says he dies at Prilep soon after seeing the blinded men. The July day, the heart attack, and Prilep are not in both.",
+  bio: {
+    primary: "Samuel, tsar of Bulgaria, lost to the Byzantines at Kleidion in 1014. Thousands of his soldiers were blinded, and he died soon after he saw them.",
+    secondary: "He was the Bulgarian tsar at the head of the army the Byzantines defeated in 1014. The battle is called Kleidion and also Belasica. Thousands of his soldiers were blinded and sent back, and he died soon after that sight. His command is what stands over the losing side, and his death is what followed the victory. The life they share is the ruler whose host failed and who did not survive the news of that blinding.",
+    university: "The Bulgarian crown in 1014 belongs to Samuel, the man whose ranks the imperial army overcame at the fight named both Kleidion and Belasica. Captives from those ranks, counted in the thousands, lost their sight, and his own end followed quickly once the ruined men were brought before him. He had stood over the cause that collapsed, and the imperial success closed over him as well as over the people he had led. What remains of him in this season is a throne that could not hold its ground, a punishment inflicted on his captured followers, and an end that arrived with the news of their ruin.",
+  },
+  sources: kleidion1014.sources,
+};
+
+export const melus: EraFigure = {
+  id: "melus",
+  name: "Melus",
+  role: "commander",
+  country: "Lombards",
+  allegiance: "Lombards",
+  note: "The battle narrative calls him Melus of Bari and dates the defeat to 1018, with 1019 also offered. The year list calls him Lombard nobleman Melus and says he was defeated at Cannae in 1018. Bari and the alternative year are not in both.",
+  bio: {
+    primary: "Melus, a Lombard nobleman, led Norman mercenaries into Italy in 1018 and was defeated by Byzantine forces, including the Varangian Guard, at Cannae.",
+    secondary: "He was the Lombard noble at the head of an invasion the Byzantines defeated in 1018. Norman mercenaries fought beside him, and the Varangian Guard was among the imperial troops who beat him at Cannae. His command is what stands over the losing side, and the imperial victory is what that command met. The life they share is the leader whose host failed at that battle.",
+    university: "Melus is the Lombard nobleman in command of the invasion the Byzantines defeated at Cannae in 1018. He brought Norman mercenaries into that host and left it on the losing side, against forces that included the Varangian Guard. The challenge he led did not keep the field once the imperial army had broken it. His part in the year is that command and that loss, the battle that marked him as the noble who failed to overthrow Byzantine rule with hired swords.",
+  },
+  sources: cannae1018.sources,
+};
+
+export const henryIvEmperor: EraFigure = {
+  id: "henry_iv_emperor",
+  name: "Henry IV",
+  role: "ruler",
+  country: "Holy Roman Empire",
+  allegiance: "Holy Roman Empire",
+  note: "The sack narrative calls him Henry IV, Holy Roman Emperor, and says he besieged Pope Gregory VII. The year list says Henry IV attacks Rome in 1084 and is crowned Holy Roman Emperor by Clement III. The coronation and the deposition are not in both.",
+  bio: {
+    primary: "Henry IV, Holy Roman emperor, attacked Rome in 1084 during his quarrel with Pope Gregory VII. Norman allies entered, and the city was plundered.",
+    secondary: "He was the emperor who carried a quarrel with Pope Gregory VII into an attack on Rome in 1084. Gregory returned with Norman allies while that attack was under way, and the city was plundered. Henry’s part is the ruler who brought the crisis to the capital. The plunder is what the year attaches to the attack he made.",
+    university: "Henry IV is the Holy Roman emperor who attacked Rome in 1084 in the course of his struggle with Pope Gregory VII. He brought imperial pressure to the papal city, and the year records a plunder of Rome while Norman allies of the pope were also there. His command is the attack, not a separate war in another land. The life that belongs to him here is the emperor who forced the quarrel into Rome and left the city looted before the crisis closed.",
+  },
+  sources: rome1084.sources,
+};
+
+export const gregoryVii: EraFigure = {
+  id: "gregory_vii",
+  name: "Gregory VII",
+  role: "ruler",
+  country: "Papacy",
+  allegiance: "Papacy",
+  note: "The sack narrative calls him Pope Gregory VII and says Normans sacked Rome after he called for aid. The year list says Henry IV deposes Pope Gregory VII, then Gregory returns with Norman allies and the city is plundered. The deposition is not in both.",
+  bio: {
+    primary: "Pope Gregory VII met Henry IV’s attack on Rome in 1084 by returning with Norman allies, and the city was plundered.",
+    secondary: "He was the pope in Rome when Henry IV attacked the city in 1084. He returned with Norman allies, and the capital was plundered during that crisis. His part is the pontiff who faced the emperor inside Rome and who brought those allies in. The plunder is the damage the year sets beside that return.",
+    university: "Gregory VII is the pope associated with the crisis at Rome in 1084, when Henry IV attacked the city. Gregory returned with Norman allies, and Rome was plundered while emperor and pope were both bound up in the struggle. His papacy in this year is that defence of the capital and that recourse to Norman help, not a later settlement with the empire. What the life contains is his presence in Rome, the allies he brought, and the plunder that marked the city before the crisis ended.",
+  },
+  sources: rome1084.sources,
+};
