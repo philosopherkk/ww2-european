@@ -2971,6 +2971,123 @@ export const nicolaeCeausescu: EraFigure = {
 };
 
 
+export const phnomPenh1979: EraEvent = {
+  id: 'phnom_penh_1979',
+  date: '1979-01-07',
+  precision: 'day',
+  title: 'Vietnamese forces take Phnom Penh',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Vietnam', 'Cambodia'],
+  figures: [],
+  note: 'History.com says Vietnamese troops invaded in 1978 and gives an estimated two million Cambodian deaths between 1975 and 1978. Wikipedia dates a full-scale invasion from 23 December 1978 and says the country was occupied in two weeks. Those earlier days, the death figure, and the two-week length are not used above. History.com names Pol Pot as the ruler toppled on 7 January 1979. Wikipedia names the Khmer Rouge government. Pol Pot is not given a life. Svay Rieng appears on the Wikipedia page only, so the line stays at Phnom Penh.',
+  mapNote: 'Phnom Penh, the Cambodian capital Vietnamese troops entered on 7 January 1979, bringing down the Khmer Rouge government.',
+  levels: {
+    primary: {
+      cause: 'Vietnam went to war with the Khmer Rouge government that held Cambodia, and sent its army to overthrow that rule.',
+      what: 'On 7 January 1979 Vietnamese troops entered the capital, Phnom Penh, and brought that government down.',
+      consequence: 'Khmer Rouge rule in the capital ended with the entry, and that government did not keep the city.',
+    },
+    secondary: {
+      cause: 'The regime in Cambodia and the state next door had already fallen into open hostilities before the new year. Vietnam chose to finish the rulers in Phnom Penh by committing formations, not by a protest or a border skirmish that could be recalled.',
+      what: 'Soldiers from Vietnam came into the city on that January day in 1979. With the columns inside the capital, the administration the Khmer Rouge had built there lost its hold. The capture of the city is the act the date marks.',
+      consequence: 'Once the capital was in Vietnamese hands, the former rulers no longer governed from it. Their authority in Phnom Penh was finished by the seizure, and a different administration was put in place afterwards. The occupation of the capital had begun.',
+    },
+    university: {
+      cause: 'What produced the January blow was Vietnam’s choice to destroy the government then ruling Cambodia. That government was the obstacle. Removing it required an invasion in strength, because a smaller blow would have left the Khmer Rouge in possession of the country. The reason for the attack is that choice, carried out by the Vietnamese army as an invasion rather than as a raid across a frontier.',
+      what: 'Hostilities at the city reached their decisive hour on 7 January 1979, when Vietnamese units entered Phnom Penh. The capital is the prize of the operation. From the arrival of those units, the Khmer Rouge administration ceased to be the government of the city. The calendar day is the entry, and the deed is the loss of the capital to the army that had invaded.',
+      consequence: 'No Khmer Rouge administration of the capital survived the entry. The people who had ruled from Phnom Penh did not remain in possession of it. A successor authority was set up after the city changed hands. The invasion turned a hostile government out of its own capital and left Vietnamese forces holding the seat of power. Cambodia’s capital was no longer theirs after that January day.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Cambodian–Vietnamese_War', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/january-7/pol-pot-overthrown', publisher: 'History.com' },
+  ],
+};
+
+export const moscow1991: EraEvent = {
+  id: 'moscow_1991',
+  date: '1991-08-18',
+  precision: 'day',
+  title: 'Hard-liners detain Gorbachev',
+  kind: 'rising',
+  fronts: ['eastern_europe'],
+  countries: ['Soviet Union'],
+  figures: ['boris_yeltsin'],
+  note: 'History.com dates the house arrest to 18 August 1991 at a vacation villa in the Crimea and says the coup collapsed after three days. Wikipedia records that communications to the dacha were cut on the afternoon of 18 August, that a state of emergency was to begin on 19 August, and that the committee capitulated within two days. The emergency day, the three-day and two-day lengths, and Foros, which History.com does not name, are not used above. Gennady Yanayev is named on the History.com page as the man who headed the coup leaders. He is not given a life. Mikhail Gorbachev is the president who was detained. He is not a commander of the resistance, so no life is added for him.',
+  mapNote: 'Moscow, the city Mikhail Gorbachev was flown to after his release, when the August 1991 coup had failed.',
+  levels: {
+    primary: {
+      cause: 'Hard-line figures in the Soviet government set out to stop Mikhail Gorbachev and to hold him.',
+      what: 'On 18 August 1991 they detained Gorbachev in the Crimea, while Boris Yeltsin climbed onto a tank and addressed a crowd.',
+      consequence: 'The coup failed. Gorbachev was released from detention and flown back to Moscow.',
+    },
+    secondary: {
+      cause: 'Reform inside the Soviet state had angered senior men in the ministry, the armed services, and the security police. They meant to halt the man at the top and to take the machinery of state for themselves. The plot was an attempt from inside the government, not an invasion by a foreign army.',
+      what: 'The day the detention began was 18 August 1991. Mikhail Gorbachev was held at a holiday villa on the Crimean peninsula and pressed to resign. Boris Yeltsin got up on a tank and spoke to the crowd that had gathered against the plot.',
+      consequence: 'The committee that had seized the initiative could not make the seizure stick. Gorbachev was let go, put on an aircraft, and brought to Moscow. The putsch was over, and the president they had confined was back in the capital.',
+    },
+    university: {
+      cause: 'The quarrel that explains the August crisis sat inside one state. Mikhail Gorbachev’s changes had split the leadership. Men in the cabinet and the high command judged that those changes were wrecking the union, and they answered by confining their own president. No outside power is required to explain why he was held. The plot was domestic, aimed at the man who had been steering the reforms.',
+      what: 'Confinement opened on 18 August 1991 at the holiday house in Crimea, where the president was held and pressed to step down. Boris Yeltsin mounted a tank and spoke to the people around it, defying the committee that had tried to take power. The crowd heard him defy that committee. The public act and the detention belong to the same crisis. He refused the men who had confined the president.',
+      consequence: 'Release followed the collapse of the plot. The president was flown to the capital he had been kept from, and that capital was Moscow. The committee lost its claim, and the man it had confined was back in the city. What the crisis destroyed was the authority of the men who had locked him up, not the person they had seized. Crimea was where the detention had been.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/1991_Soviet_coup_d%27%C3%A9tat_attempt', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/august-19/soviet-hard-liners-launch-coup-against-gorbachev', publisher: 'History.com' },
+  ],
+};
+
+export const borisYeltsin: EraFigure = {
+  id: 'boris_yeltsin',
+  name: 'Boris Yeltsin',
+  role: 'ruler',
+  country: 'Russia',
+  allegiance: 'Russia',
+  note: 'History.com calls him president of Russia and says he climbed aboard a tank, spoke through a megaphone, and urged the troops not to turn against the people. Wikipedia says he climbed one of the tanks and addressed the crowd, and that protesters in Moscow resisted the coup. The megaphone, the office of president, and the placing of the speech inside Moscow are not all printed twice, so the life keeps the climb onto the tank and the address to the crowd.',
+  bio: {
+    primary: 'Boris Yeltsin led the resistance to the August 1991 coup. He climbed onto a tank, addressed the crowd, and the attempt to remove Mikhail Gorbachev failed.',
+    secondary: 'Boris Yeltsin is the Russian leader the August crisis names. While Mikhail Gorbachev was held in the Crimea, Yeltsin climbed onto a tank and spoke to the crowd. The committee’s seizure failed, and the president they had detained was released and flown to Moscow.',
+    university: 'Yeltsin’s part in this record is the public defiance that met the August plot. He mounted a tank and addressed the people while the Soviet president was confined in Crimea. That stand is the act attached to his name. The coup did not hold. Mikhail Gorbachev was released from detention and flown to Moscow, the city the crisis returned him to. The committee that had confined him did not remain in power.',
+  },
+  sources: moscow1991.sources,
+};
+
+export const damascus2024: EraEvent = {
+  id: 'damascus_2024',
+  date: '2024-12-08',
+  precision: 'day',
+  title: 'Opposition forces enter Damascus',
+  kind: 'invasion',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Syria'],
+  figures: [],
+  note: 'The Council on Foreign Relations dates Aleppo’s capture, then Hama on 5 December, Daraa on 6 December, Homs on 7 December, and Damascus on 8 December. Wikipedia dates Homs to 7 December and the end of the Assad government to 8 December, and it describes the entry into Damascus, but it does not give those earlier days for Aleppo, Hama, or Daraa. Those three towns are not on the line. Wikipedia says Bashar al-Assad left from Latakia for Moscow. The Council page does not name that flight, so it is not used above. Ahmed al-Sharaa is the later transitional leader on the Council page. On the Wikipedia page the same name appears in a 6 December interview. Those are not one command of the advance, so no life is added.',
+  mapNote: 'Homs, taken by opposition forces on 7 December 2024, and Damascus, which they entered as Bashar al-Assad’s government ended on 8 December.',
+  levels: {
+    primary: {
+      cause: 'Opposition forces were already advancing through Syria against the army of Bashar al-Assad.',
+      what: 'On 7 December 2024 they took Homs. They entered Damascus, and on 8 December his government ceased to exist.',
+      consequence: 'The administration that had ruled from the capital was gone, and opposition forces held Damascus.',
+    },
+    secondary: {
+      cause: 'A rebel offensive had been breaking the Syrian army’s remaining cities one after another. Homs still stood between that drive and the capital. Taking the city opened the way to Damascus, where Bashar al-Assad’s government still claimed to rule. The drive was already under way.',
+      what: 'Control of Homs passed to the opposition on 7 December 2024, after a day of fighting. The columns then came into Damascus. On 8 December Bashar al-Assad’s government came to an end in the capital those columns had entered. That end came in Damascus.',
+      consequence: 'With the capital entered and the old administration dissolved, Bashar al-Assad no longer governed Syria from Damascus. The seat of power had changed hands across those two December days. Opposition forces held the city the government had just lost. Holding it completed the advance.',
+    },
+    university: {
+      cause: 'The December advance belongs to a campaign that had already been taking cities before it reached the capital. Homs was the last great city before Damascus. Opposition forces treated that city as the place they had to take before the final move on the seat of government. The cause of the week’s last blows is that drive to finish Bashar al-Assad’s rule by taking the cities in that order.',
+      what: 'On 7 December 2024 the opposition secured Homs. From that city they turned toward the capital and entered Damascus. On 8 December Bashar al-Assad’s government ceased to exist. Homs on the seventh and Damascus on the eighth are the two stages of the advance. The capital’s fall is the end of the move that began when Homs was taken the day before. Nothing in that sequence is a siege still open.',
+      consequence: 'Possession of Damascus, and the end of the administration that had issued orders from it, closed the offensive. What remained was a capital in opposition hands and a ruler whose government had stopped. The long war that had kept Bashar al-Assad in the capital did not survive that week of December 2024. The city he had governed was no longer his. December closed his rule in the city.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Fall_of_the_Assad_regime', publisher: 'Wikipedia' },
+    { url: 'https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria', publisher: 'Council on Foreign Relations' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -3816,6 +3933,62 @@ const bucharest1989PlaceLinks: EraLink[] = [
   { lineId: 'bucharest_1989_place', eventId: 'romania_1989', at: 0 },
 ];
 
+
+const phnomPenh1979Place: EraLine = {
+  id: 'phnom_penh_1979_place',
+  name: 'Phnom Penh',
+  from: '1979-01-07',
+  to: '1979-01-07',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Vietnam',
+  summary: 'On 7 January 1979 Vietnamese troops entered Phnom Penh and the Khmer Rouge government fell.',
+  waypoints: [{ name: 'Phnom Penh', lat: 11.5682710, lng: 104.9224426 }],
+  sources: phnomPenh1979.sources,
+};
+
+const phnomPenh1979PlaceLinks: EraLink[] = [
+  { lineId: 'phnom_penh_1979_place', eventId: 'phnom_penh_1979', at: 0 },
+];
+
+const moscow1991Place: EraLine = {
+  id: 'moscow_1991_place',
+  name: 'Moscow',
+  from: '1991-08-18',
+  to: '1991-08-18',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Soviet Union',
+  summary: 'On 18 August 1991 Mikhail Gorbachev was detained in the Crimea, and after the coup failed he was flown to Moscow.',
+  waypoints: [{ name: 'Moscow', lat: 55.7505412, lng: 37.6174782 }],
+  sources: moscow1991.sources,
+};
+
+const moscow1991PlaceLinks: EraLink[] = [
+  { lineId: 'moscow_1991_place', eventId: 'moscow_1991', at: 0 },
+];
+
+const homsDamascus2024March: EraLine = {
+  id: 'homs_damascus_2024_march',
+  name: 'Homs to Damascus',
+  from: '2024-12-07',
+  to: '2024-12-08',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Syrian opposition',
+  summary: 'On 7 December 2024 opposition forces took Homs, then entered Damascus, where Bashar al-Assad’s government ended on 8 December.',
+  waypoints: [
+    { name: 'Homs', lat: 34.7333334, lng: 36.7166667 },
+    { name: 'Damascus', lat: 33.5130695, lng: 36.3095814 },
+  ],
+  sources: damascus2024.sources,
+};
+
+const homsDamascus2024MarchLinks: EraLink[] = [
+  { lineId: 'homs_damascus_2024_march', eventId: 'damascus_2024', at: 0 },
+  { lineId: 'homs_damascus_2024_march', eventId: 'damascus_2024', at: 1 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -3840,6 +4013,9 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   pusan1950Place,
   vukovar1991Place,
   bucharest1989Place,
+  phnomPenh1979Place,
+  moscow1991Place,
+  homsDamascus2024March,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -3865,6 +4041,9 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...pusan1950PlaceLinks,
   ...vukovar1991PlaceLinks,
   ...bucharest1989PlaceLinks,
+  ...phnomPenh1979PlaceLinks,
+  ...moscow1991PlaceLinks,
+  ...homsDamascus2024MarchLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
