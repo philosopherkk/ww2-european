@@ -795,7 +795,74 @@ const corinth146Place: EraLine = {
   sources: corinth146.sources,
 };
 
+export const carthage146: EraEvent = {
+  id: 'carthage_146',
+  date: '-146',
+  precision: 'year',
+  title: 'Rome destroys Carthage',
+  kind: 'siege',
+  fronts: ['africa'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: ['scipio_aemilianus'],
+  note: 'Wikipedia places Carthage a little northeast of Tunis and dates the final assault to early 146 BC, after which the Romans destroyed the city over one week and sold 50,000 prisoners. It says Scipio Aemilianus was appointed commander in Africa in 147 BC. The 1911 article says the Romans destroyed Carthage for the first time in 146 BC, in the Gulf of Tunis, that P. Scipio Africanus the younger dismantled Byrsa that year, and that the destruction of the city was the work of Scipio Aemilianus. Livius says the Romans sacked Carthage in 146 BCE after a Third Punic War, close to modern Tunis, and that they later refounded it. The week, the 50,000, the landing at Utica, and the appointment in 147 are on the Wikipedia page only.',
+  mapNote: 'Carthage, on the Gulf of Tunis and close to the modern city, destroyed by Rome in 146 BC at the end of the Third Punic War.',
+  levels: {
+    primary: {
+      cause: 'The Third Punic War brought Rome to Carthage, a city on the Gulf of Tunis, close to the modern town of that name.',
+      what: 'In 146 BC the Romans destroyed Carthage. Scipio Aemilianus is the commander named for the destruction of the city.',
+      consequence: 'The sack ended Carthage as a Punic capital and closed the Third Punic War. A later city was founded on the site.',
+    },
+    secondary: {
+      cause: 'Rome and Carthage were locked in the Third Punic War, and the struggle gathered on the city itself. Carthage stood on the north coast of Africa in the Gulf of Tunis, a short way from the modern city. A Roman army had sat down before the walls to besiege the place.',
+      what: 'The investment ran on until 146 BC. In that year the Romans destroyed the city and sacked what had been the Punic capital. Scipio Aemilianus is the Roman whose name is joined to that destruction. The fall of the city is the event the year is remembered for on this coast.',
+      consequence: 'Carthage did not survive 146 BC as the city it had been. The Third Punic War ended with the sack. Romans later planted a new city on the same ground, but that refounding belongs to a later age. What this year settled was the destruction.',
+    },
+    university: {
+      cause: 'Carthage, founded by Phoenicians on the African shore, had fought Rome through two earlier wars and now faced a third. The city lay in the Gulf of Tunis, close to the modern town. Roman forces came to besiege it. The war that contains the siege is the Third Punic War, and the capital itself was the prize. Ships and walls, rather than an inland plain, defined the ground.',
+      what: 'The siege closed in 146 BC, when a Roman assault destroyed Carthage. Scipio Aemilianus is named as the commander of that destruction. The Punic city ceased to stand on the Gulf of Tunis, close to the modern town. Commander, year, and sack belong together. The gulf town did not outlast the assault that ended the Third Punic War between Rome and Carthage on that African shore.',
+      consequence: 'With the capital destroyed, the Third Punic War was over and the African coast no longer had a Punic Carthage. The Romans sacked the city in 146 BC and only afterwards refounded a town on the site. Scipio Aemilianus remained the name attached to the destruction. The gulf and the modern neighbour, Tunis, still locate the ground where that Punic city had stood before the sack.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Carthage', publisher: '1911 Encyclopaedia Britannica' },
+    { url: 'https://www.livius.org/articles/place/carthage/', publisher: 'Livius' },
+  ],
+};
+
+export const scipioAemilianus: EraFigure = {
+  id: 'scipio_aemilianus',
+  name: 'Scipio Aemilianus',
+  role: 'commander',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Wikipedia places Carthage a little northeast of Tunis and dates the final assault to early 146 BC, after which the Romans destroyed the city over one week and sold 50,000 prisoners. It says Scipio Aemilianus was appointed commander in Africa in 147 BC. The 1911 article says the Romans destroyed Carthage for the first time in 146 BC, in the Gulf of Tunis, that P. Scipio Africanus the younger dismantled Byrsa that year, and that the destruction of the city was the work of Scipio Aemilianus. Livius says the Romans sacked Carthage in 146 BCE after a Third Punic War, close to modern Tunis, and that they later refounded it. The week, the 50,000, the landing at Utica, and the appointment in 147 are on the Wikipedia page only.',
+  bio: {
+    primary: 'Scipio Aemilianus commanded the Roman destruction of Carthage in 146 BC, at the end of the Third Punic War.',
+    secondary: 'Scipio Aemilianus is the Roman named for the fall of Carthage in 146 BC. The city stood on the Gulf of Tunis, and the siege belonged to the Third Punic War. In that year the capital was destroyed. His name stays joined to the sack that ended Punic Carthage.',
+    university: 'The commander remembered for the destruction of Carthage is Scipio Aemilianus. He is the Roman attached to the sack of 146 BC, when the Third Punic War closed on the city in the Gulf of Tunis. The capital, close to modern Tunis, was destroyed rather than merely beaten in the field. A later foundation rose on the site, but that was another city’s story. His place in this war is the destruction of the Punic city in 146 BC.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Carthage', publisher: '1911 Encyclopaedia Britannica' },
+  ],
+};
+
+const carthage146Place: EraLine = {
+  id: 'carthage_146_place',
+  name: 'Carthage',
+  from: '-146',
+  to: '-146',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 146 BC Rome destroyed Carthage, on the Gulf of Tunis, and Scipio Aemilianus is the commander named for that destruction.',
+  waypoints: [{ name: 'Carthage', lat: 36.8548083, lng: 10.3309924 }],
+  sources: carthage146.sources,
+};
+
 export const ANTIQUITY_300_1_EVENTS: EraEvent[] = [
+  carthage146,
   ipsus301,
   cannae216,
   pydna168,
@@ -810,6 +877,7 @@ export const ANTIQUITY_300_1_EVENTS: EraEvent[] = [
 ];
 
 export const ANTIQUITY_300_1_FIGURES: EraFigure[] = [
+  scipioAemilianus,
   antigonusI,
   demetriusI,
   cassander,
@@ -847,6 +915,7 @@ const ipsus301Place: EraLine = {
 };
 
 export const ANTIQUITY_300_1_LINES: EraLine[] = [
+  carthage146Place,
   ipsus301Place,
   cannae216Place,
   pydna168Place,
@@ -858,6 +927,7 @@ export const ANTIQUITY_300_1_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_300_1_LINKS: EraLink[] = [
+  { lineId: 'carthage_146_place', eventId: 'carthage_146', at: 0 },
   { lineId: 'ipsus_301_place', eventId: 'ipsus_301', at: 0 },
   { lineId: 'cannae_216_place', eventId: 'cannae_216', at: 0 },
   { lineId: 'pydna_168_place', eventId: 'pydna_168', at: 0 },

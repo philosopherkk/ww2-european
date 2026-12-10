@@ -1257,13 +1257,80 @@ export const luciusCorneliusSulla: EraFigure = {
   ],
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105];
+export const athens86: EraEvent = {
+  id: 'athens_86',
+  date: '-86-03-01',
+  precision: 'day',
+  title: 'Sulla takes Athens',
+  kind: 'siege',
+  fronts: ['greece_and_aegean'],
+  countries: ['Roman Republic', 'Athens'],
+  figures: ['lucius_cornelius_sulla', 'aristion'],
+  note: 'Wikipedia dates the capture to the Kalends of March, in the consulate of Marius and Cinna, and also prints 12 February 86 BC. Plutarch says Sulla took Athens on the Calends of March. The 1911 life says Athens, headquarters of the Mithradatic cause, was taken and sacked in 86. The February day is Wikipedia’s alone. Plutarch has Aristion compel the city to side with Mithridates, and has him hold out on the acropolis after the capture until thirst drove him to surrender. Wikipedia has him in command of Athens while Archelaus held the Piraeus, and it alone sends Sulla ashore at Dyrrachium before the march southeast.',
+  mapNote: 'Athens, the city Sulla took on the Kalends of March in 86 BC, while his army also invested the port at Piraeus.',
+  levels: {
+    primary: {
+      cause: 'In the war with Mithridates, Aristion the tyrant held Athens for Pontus, and Sulla brought a Roman army to take the city.',
+      what: 'Sulla invested the Piraeus and besieged Athens. He took the city on the Kalends of March in 86 BC, and the sack followed.',
+      consequence: 'Athens was taken and sacked in 86 BC. Aristion lost the city, and the Greek base of Mithridates in that war was gone.',
+    },
+    secondary: {
+      cause: 'Rome’s quarrel with Mithridates had already drawn the Greek cities away from the Republic. Athens stood with him, and the tyrant Aristion held the city. Sulla came with the legions to recover the place. The harbour at Piraeus stood beside the upper city, still open to a Pontic fleet that could feed the defenders.',
+      what: 'He put the weight of the siege on the Piraeus, with engines at the walls and assault after assault. Above the harbour, Athens lacked the supplies the port already held. On the Kalends of March in 86 BC he took the upper city. The capture was followed by a sack of Athens.',
+      consequence: 'The city that had anchored Mithridates in Greece was in Roman hands. Aristion, who had kept Athens on the Pontic side, no longer ruled there. Harbour and town had been invested in the same operation. Sulla could leave the streets and take the wider war onward. This siege closed when the sack of Athens was done.',
+    },
+    university: {
+      cause: 'Mithridates had seized the Greek cities, and Athens stood with Pontus under the tyrant Aristion. Sulla, the Roman sent against that coalition, gathered his forces for a siege of the upper city and of the Piraeus, the harbour that still kept Athens supplied from the sea. Leaving either place alone would have left the other able to hold out. The campaign made the famous city its object in 86 BC.',
+      what: 'The harbour took the engineering. Engines were brought up and assaults were driven against the walls of the Piraeus, while the upper city sat short of supplies behind its own walls. On the Kalends of March in 86 BC Sulla took Athens. The capture was followed by a sack of the town. That sack belongs to 86 BC, the year the city fell to the Roman army.',
+      consequence: 'Athens passed out of Aristion’s hands and into Sulla’s. The tyrant who had held the city for Mithridates lost it on the day it was taken. The Piraeus, invested through the same siege, no longer kept a Pontic harbour at the city’s door. Rome held the place that had stood with Mithridates in Greece. The wider war continued after the sack, but the siege itself ended with Athens taken and plundered in 86 BC.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Athens_and_Piraeus_(87%E2%80%9386_BC)', publisher: 'Wikipedia' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Sulla*.html', publisher: 'University of Chicago' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sulla,_Lucius_Cornelius', publisher: '1911 Encyclopaedia Britannica' },
+  ],
+};
 
-export const ROMES_RISE_FIGURES: EraFigure[] = [gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
+const athens86Place: EraLine = {
+  id: 'athens_86_place',
+  name: 'Athens',
+  from: '-86-03-01',
+  to: '-86-03-01',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 86 BC Sulla took Athens on the Kalends of March, after investing the Piraeus, and the city was sacked.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: athens86.sources,
+};
 
-export const ROMES_RISE_LINES: EraLine[] = [aquaeSextiae102Place, vercellae101Place, colline82Place, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
+export const aristion: EraFigure = {
+  id: 'aristion',
+  name: 'Aristion',
+  role: 'tyrant',
+  country: 'Athens',
+  allegiance: 'Pontus',
+  note: 'Wikipedia dates the capture to the Kalends of March, in the consulate of Marius and Cinna, and also prints 12 February 86 BC. Plutarch says Sulla took Athens on the Calends of March. The 1911 life says Athens, headquarters of the Mithradatic cause, was taken and sacked in 86. The February day is Wikipedia’s alone. Plutarch has Aristion compel the city to side with Mithridates, and has him hold out on the acropolis after the capture until thirst drove him to surrender. Wikipedia has him in command of Athens while Archelaus held the Piraeus, and it alone sends Sulla ashore at Dyrrachium before the march southeast.',
+  bio: {
+    primary: 'Aristion was tyrant of Athens in the war with Mithridates. He held the city until Sulla took it on the Kalends of March in 86 BC.',
+    secondary: 'Aristion ruled Athens as its tyrant while the city stood with Mithridates. Sulla brought his forces against that choice, invested the Piraeus, and shut the upper city in. Food there was already failing. On the Kalends of March in 86 BC he took Athens, and the sack followed. Aristion’s hold on the city ended with that capture.',
+    university: 'The tyrant who held Athens for Mithridates was Aristion. His rule put the city on the Pontic side, and that choice made the town the place Sulla had to take. The Roman commander brought up his army, invested the neighbouring Piraeus with engines and assaults, and closed the upper city, which was already short of food. Aristion remained tyrant until the Kalends of March in 86 BC, the day Sulla captured Athens. The city was sacked in that same year, and his hold on it ended.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Athens_and_Piraeus_(87%E2%80%9386_BC)', publisher: 'Wikipedia' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Sulla*.html', publisher: 'University of Chicago' },
+  ],
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105];
+
+export const ROMES_RISE_FIGURES: EraFigure[] = [aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
+
+export const ROMES_RISE_LINES: EraLine[] = [athens86Place, aquaeSextiae102Place, vercellae101Place, colline82Place, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
+  { lineId: 'athens_86_place', eventId: 'athens_86', at: 0 },
   { lineId: 'aquae_sextiae_102_place', eventId: 'aquae_sextiae_102', at: 0 },
   { lineId: 'vercellae_101_place', eventId: 'vercellae_101', at: 0 },
   { lineId: 'colline_82_place', eventId: 'colline_82', at: 0 },

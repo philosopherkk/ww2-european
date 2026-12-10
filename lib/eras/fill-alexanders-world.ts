@@ -965,7 +965,42 @@ export const sellasia222Place: EraLine = {
   sources: sellasia222.sources,
 };
 
+export const caudine321: EraEvent = {
+  id: 'caudine_321',
+  date: '-321',
+  precision: 'year',
+  title: 'The Romans are trapped at the Caudine Forks',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Roman Republic', 'Samnites'],
+  figures: [],
+  note: 'Wikipedia dates the trap to 321 BC in the Second Samnite War, says there was no fighting and no casualties, and sends the army from Calatia to the relief of Lucera through the Caudine Forks near Benevento. The 1911 article calls the place Furculae Caudinae, a pass in Samnium, and has the Romans march from Calatia to the relief of Luceria, then find both gorges blocked. It equates Caudium with Montesarchio and allows a host of as many as 40,000. Wikipedia does not print Montesarchio. The encyclopaedia does not print Lucera, the yoke, or Gaius Pontius. Those stay out of the shared telling. No modern town is named by both, so nothing is pinned.',
+  mapNote: 'The Caudine Forks, a pass in Samnium, where a Roman army marching from Calatia to relieve Luceria was trapped in 321 BC with both exits blocked.',
+  levels: {
+    primary: {
+      cause: 'In 321 BC, during the Second Samnite War, a Roman army left Calatia to bring relief to Luceria.',
+      what: 'In the Caudine Forks, a pass in Samnium, the enemy blocked the way out. The Romans found the entrance held as well, and the valley was a trap.',
+      consequence: 'There was no way of escape. The army that had marched from Calatia was shut inside the pass, and the advance on Luceria stopped.',
+    },
+    secondary: {
+      cause: 'The second war between Rome and the Samnites was still being fought in 321 BC. Roman troops were at Calatia when they set off to relieve a besieged town. The road they chose ran through a narrow pass later called the Caudine Forks, where a plain sat enclosed by mountains.',
+      what: 'They entered the valley with no one opposing them and found the far gorge barred. Turning back, they discovered the way they had come was now occupied, and the hills around the plain were held. Furculae Caudinae, the Latin name of that pass in Samnium, had closed on the army.',
+      consequence: 'A force that had meant to relieve Luceria could not leave the enclosed ground. The Samnites had the exits. The disaster of 321 BC was this trap in the pass, and the Roman march ended there instead of at the town it had hoped to save.',
+    },
+    university: {
+      cause: 'Samnium’s mountain roads decided the campaign of 321 BC. Rome and the Samnites were in their second war, and a Roman army moved from Calatia toward the relief of Luceria. Between those aims the country narrowed into two gorges with a plain between them, shut in by mountains. The later Via Appia would use that same corridor. The soldiers took the pass and walked into the valley.',
+      what: 'Nothing met them at the mouth of the valley. They walked in, reached the further entrance, and found it blocked. The return to the first entrance showed that way occupied too, with the surrounding heights in enemy hands. The pass, the Furculae Caudinae, had become a pen. Mountains enclosed the plain, and the army that had come from Calatia had no second road. Samnium’s hills closed every side.',
+      consequence: 'Relief never reached Luceria. The men who had left Calatia remained inside the forks, with every exit denied. The disaster of 321 BC, in the Second Samnite War, was this trapping of a Roman army in the pass. Samnium held them. The march could not go on to the town it had set out to save, and the enclosed valley kept the force that had hoped to get through.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Caudine_Forks', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Caudine_Forks', publisher: '1911 Encyclopaedia Britannica' },
+  ],
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
+  caudine321,
   sellasia222,
   athens307,
   granicus334,
