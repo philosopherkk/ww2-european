@@ -1323,13 +1323,196 @@ export const aristion: EraFigure = {
   ],
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105];
+export const munda45: EraEvent = {
+  id: 'munda_45',
+  date: '-45-03-17',
+  precision: 'day',
+  title: 'Caesar crushes the sons of Pompey at Munda',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Roman Republic'],
+  figures: ['julius_caesar'],
+  note: 'Wikipedia dates the battle to 17 March 45 BC in southern Hispania Ulterior and calls it the final battle of Caesar’s civil war, after which he could return in triumph to Rome. The 1911 life dates the defeat of Pompey’s sons to 17 March 45 BC in Spain and has Caesar back in Rome in September. Plutarch places the fight near the city of Munda, calls it Caesar’s last war, and dates it to the festival of Bacchus. The modern site is not shared: Wikipedia lists La Lantejuela, Montilla, Ronda, and Osuna as rival guesses, and neither the 1911 life nor Plutarch names a modern town. Plutarch’s figures of thirty thousand enemy dead and one thousand of Caesar’s best men are his alone.',
+  mapNote: 'Caesar crushed the sons of Pompey at Munda in Spain on 17 March 45 BC. The field has no agreed modern town.',
+  levels: {
+    primary: {
+      cause: 'The sons of Pompey still held Spain against Julius Caesar. He left Rome for that country and met their army at Munda on 17 March 45 BC.',
+      what: 'Caesar’s army crushed the sons of Pompey at Munda. Their force was beaten on 17 March 45 BC.',
+      consequence: 'The victory at Munda closed Caesar’s last war. He returned to Rome after the sons of Pompey had been crushed.',
+    },
+    secondary: {
+      cause: 'Spain was still armed for the sons of Pompey. Julius Caesar had to deal with them himself. He left Rome for that country to face their army in person. The city where the two forces met was Munda, and the day of the battle was 17 March 45 BC.',
+      what: 'The fighting at Munda went to Caesar. The army raised by Pompey’s sons was crushed, and the Spanish campaign ended in his victory on that March day. He had come from Rome for this decision, and the field gave it to him.',
+      consequence: 'With the sons of Pompey beaten, Caesar could leave Spain. He went back to Rome after Munda. The battle was the last war he fought, and the army that had held out there did not survive it. He did not have to fight those sons again.',
+    },
+    university: {
+      cause: 'Spain was the country where Pompey’s sons still kept an army against Julius Caesar. Their stand required him to leave Rome and go to them, rather than finish the civil war at a distance. The city appointed for the collision was Munda. The action is dated 17 March in the year 45 BC, and it is the battle that closed his wars. The country of that army was Spain.',
+      what: 'Munda was the engagement that destroyed the army of Pompey’s sons. Caesar’s soldiers carried the day, and the force which had held Spain was crushed on 17 March 45 BC. He had come from Rome for that result. The victory is his, and the Pompeian side does not leave the field in good order. Their defeat at the city of Munda is the Spanish decision of 45 BC.',
+      consequence: 'Once the sons of Pompey had lost at Munda, Spain no longer gave them an army. Caesar’s return to Rome followed the victory, and the war just finished was his last. The capital saw him after the Spanish decision. What remains is a beaten Pompeian force and a commander free to go home to Rome. The sons of Pompey do not hold an army in Spain after that day.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Munda',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Caesar,_Gaius_Julius',
+      publisher: '1911 Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html',
+      publisher: 'University of Chicago',
+    },
+  ],
+};
 
-export const ROMES_RISE_FIGURES: EraFigure[] = [aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
+export const dyrrhachium48: EraEvent = {
+  id: 'dyrrhachium_48',
+  date: '-48',
+  precision: 'year',
+  title: 'Pompey defeats Caesar at Dyrrhachium',
+  kind: 'battle',
+  fronts: ['balkans', 'greece_and_aegean'],
+  countries: ['Roman Republic'],
+  figures: ['julius_caesar', 'pompey'],
+  note: 'Wikipedia places the fighting from April to late July 48 BC at Dyrrachium, modern Durrës, and says Pompey broke Caesar’s lines, after which Caesar retreated into Thessaly and Pompey pursued him towards Pharsalus. The infobox day 10 July is on that page alone. The 1911 life has Caesar sail from Brundisium on 4 January in his consulship of 48 BC, invest Pompey’s lines at Dyrrhachium (Durazzo), suffer a defeat, march eastwards, and meet the decisive battle on the plain of Thessaly at Pharsalus. The 1911 Durazzo article equates Durazzo with ancient Dyrrachium and gives the Albanian name Durresi. Durazzo and Durrës are that one port. Casualty totals are not the same in the two long accounts, so none is stated.',
+  mapNote: 'Dyrrhachium, the Adriatic port of Durrës, where Pompey defeated Caesar in 48 BC, before the armies went on to Pharsalus.',
+  levels: {
+    primary: {
+      cause: 'In 48 BC Julius Caesar tried to shut Pompey’s army inside its lines at Dyrrhachium, the port later called Durrës.',
+      what: 'Caesar was defeated at Dyrrhachium. He marched east, and the campaign continued towards the plain of Thessaly.',
+      consequence: 'The loss at Dyrrhachium did not stop the campaign. Both armies went on to Pharsalus, where the Greek war was decided.',
+    },
+    secondary: {
+      cause: 'In 48 BC Caesar sailed from Brundisium to the position Pompey held at Dyrrhachium. He tried to invest that place, although the army opposite him was the larger one. The port is the Adriatic town whose Albanian name is Durrës.',
+      what: 'The attempt to shut Pompey in did not succeed. Caesar was defeated at Dyrrhachium and left the coast. He marched east from that port, and the war was carried into the plain of Thessaly, with Pharsalus as the battle that followed.',
+      consequence: 'Dyrrhachium was Pompey’s success and Caesar’s reverse, not the finish of operations in Greece. After the defeat, the campaign continues to the Thessalian plain and then to Pharsalus. The movement runs eastwards from the Adriatic port to that later field.',
+    },
+    university: {
+      cause: 'Caesar’s Greek campaign in 48 BC began with a crossing from Brundisium to the Adriatic station where Pompey’s army lay. That station is Dyrrhachium, the port whose Albanian name is Durrës. He tried to close the position in, although Pompey’s army was the larger one on the ground. The fighting around that port belongs to the year 48 BC. Pompey held the lines that Caesar tried to close.',
+      what: 'The lines around Dyrrhachium did not produce a victory for Caesar. Pompey’s army defeated him there, and the loss sent the march inland instead of back across the Adriatic. East of the port lay Thessaly. Pharsalus is the next battlefield. Durrës is the port left behind, and Pharsalus is the field ahead of the marching army. The year of that inland march east is 48 BC.',
+      consequence: 'A defeat on the Adriatic therefore opened the road to the later battle, rather than ending the war. Caesar left Durrës beaten. Pompey came down into Thessaly after him. Pharsalus stands second, and it is the field on which the Greek campaign was settled. The port and that battlefield are the pair this march joins. Dyrrhachium comes first, and Pharsalus comes after it in Greece.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Dyrrhachium_(48_BC)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Caesar,_Gaius_Julius',
+      publisher: '1911 Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Durazzo',
+      publisher: '1911 Encyclopaedia Britannica',
+    },
+  ],
+};
 
-export const ROMES_RISE_LINES: EraLine[] = [athens86Place, aquaeSextiae102Place, vercellae101Place, colline82Place, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
+const dyrrhachium48March: EraLine = {
+  id: 'dyrrhachium_48_march',
+  name: 'Dyrrhachium to Pharsalus',
+  from: '-48',
+  to: '-48',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Roman Republic',
+  summary: 'In 48 BC Caesar was defeated at Dyrrhachium, the port of Durrës, and the armies went on to Pharsalus.',
+  waypoints: [
+    { name: 'Durrës', lat: 41.3132550, lng: 19.4462348 },
+    { name: 'Pharsalus', lat: 39.3627108, lng: 22.2835063 },
+  ],
+  sources: dyrrhachium48.sources,
+};
+
+export const zela47: EraEvent = {
+  id: 'zela_47',
+  date: '-47-08-02',
+  precision: 'day',
+  title: 'Caesar defeats Pharnaces at Zela',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Roman Republic', 'Pontus'],
+  figures: ['julius_caesar', 'pharnaces'],
+  note: 'Wikipedia dates the battle to 2 August 47 BC at Zela, modern Zile in Tokat, and prints 40.300 N, 35.883 E. Livius dates it to 2 August 47 on the Roman calendar, also offers 21 May on the modern calendar, and equates Zela with modern Zile in Turkey. The 1911 life says that in June 47 BC Caesar went to Asia Minor and conquered Pharnaces, son of Mithradates, at Zela. Plutarch has the battle near the city of Zela and the three words to Amantius. June and the May conversion are not the shared day. The Roman date 2 August 47 is the one used. Livius adds that the campaign itself had been difficult.',
+  mapNote: 'Zela is the town of Zile in Turkey, where Julius Caesar defeated Pharnaces of Pontus on 2 August 47 BC.',
+  levels: {
+    primary: {
+      cause: 'Pharnaces of Pontus, son of Mithridates, was at large in Asia Minor. Julius Caesar marched against him in 47 BC.',
+      what: 'On 2 August 47 BC Caesar defeated Pharnaces at Zela, the town now called Zile, and the Pontic army lost the field.',
+      consequence: 'Caesar reported the victory at Zela in three words: he came, he saw, and he conquered.',
+    },
+    secondary: {
+      cause: 'After Egypt, Caesar turned to Asia Minor, where Pharnaces, a son of Mithridates, had been pressing Roman interests. Pontus is the kingdom named for this enemy. Caesar brought an army to Zela, the town of Zile in Turkey, to fight him in 47 BC.',
+      what: 'The battle fell on 2 August 47 BC. Caesar defeated Pharnaces near Zela, and the Pontic force did not keep the ground. He sent the news in a single short message. The town of that fight is Zile in Turkey.',
+      consequence: 'The message to Rome was that he had come, seen, and conquered. Pharnaces’ attempt to enlarge his power in Asia Minor ended at Zile. Caesar then left the East and made for Italy, with the three words as the public account of Zela.',
+    },
+    university: {
+      cause: 'Pontus supplied Caesar’s eastern enemy in 47 BC. Pharnaces, whose father was Mithridates, had pushed into Asia Minor, and Caesar, done with Egypt, went to meet him. The town fixed for the collision is Zela, the hill town of Zile in Turkey. The ancient name and the modern town mark one site in Pontus, and the battle was fought there. Caesar came from Egypt to fight.',
+      what: 'On 2 August 47 BC the armies fought near Zela, and the Roman side won. Pharnaces was defeated. His soldiers did not remain masters of the field. The day of the victory is 2 August 47 BC, and the place is the town of Zile in Turkey. What was remembered afterwards was the brevity of the words he chose for the news. Pontus lost the day.',
+      consequence: 'Caesar’s dispatch used three words only: came, saw, conquered. They announced Zela to Rome as a finished success in 47 BC. The Pontic bid in Asia Minor collapsed with the defeat of Pharnaces, and the victor did not stay in the East. He set off towards Italy once Pharnaces had been beaten, and the three words remained the summary of the campaign at Zela itself.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Zela_(47_BC)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.livius.org/articles/place/zela/',
+      publisher: 'Livius',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Caesar,_Gaius_Julius',
+      publisher: '1911 Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html',
+      publisher: 'University of Chicago',
+    },
+  ],
+};
+
+const zela47Place: EraLine = {
+  id: 'zela_47_place',
+  name: 'Zela',
+  from: '-47-08-02',
+  to: '-47-08-02',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'On 2 August 47 BC Julius Caesar defeated Pharnaces of Pontus at Zela, the town of Zile.',
+  waypoints: [{ name: 'Zile', lat: 40.3005345, lng: 35.8823475 }],
+  sources: zela47.sources,
+};
+
+export const pharnaces: EraFigure = {
+  id: 'pharnaces',
+  name: 'Pharnaces',
+  role: 'king',
+  country: 'Pontus',
+  allegiance: 'Pontus',
+  note: 'Wikipedia and Livius call him a son of Mithridates and place his defeat at Zela, modern Zile, on 2 August 47 BC. The 1911 life spells the father Mithradates and does not print the day. Plutarch has the battle near Zela and the three words. The Roman day is kept. Livius also prints 21 May on the modern calendar.',
+  bio: {
+    primary: 'Pharnaces of Pontus, son of Mithridates, was defeated by Julius Caesar at Zela on 2 August 47 BC.',
+    secondary: 'Pharnaces, a son of Mithridates, led the Pontic side that met Julius Caesar at Zela. The town is modern Zile in Turkey. On 2 August 47 BC Caesar defeated him there, after coming east into Asia Minor. The loss ended the effort Pharnaces had made against Roman holdings in that region.',
+    university: 'The Pontic commander in this eastern campaign was Pharnaces, son of Mithridates. He is the man Caesar fought at Zela, the town identified with Zile, on 2 August 47 BC. The Roman victory was announced in three words, that the victor had come, seen, and conquered. Pharnaces did not reverse that result, and the battle closed his bid to widen Pontic power in Asia Minor.',
+  },
+  sources: zela47.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105];
+
+export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
+
+export const ROMES_RISE_LINES: EraLine[] = [dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82Place, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
+  { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
+  { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 1 },
+  { lineId: 'zela_47_place', eventId: 'zela_47', at: 0 },
   { lineId: 'athens_86_place', eventId: 'athens_86', at: 0 },
   { lineId: 'aquae_sextiae_102_place', eventId: 'aquae_sextiae_102', at: 0 },
   { lineId: 'vercellae_101_place', eventId: 'vercellae_101', at: 0 },
