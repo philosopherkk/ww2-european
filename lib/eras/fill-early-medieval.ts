@@ -1659,7 +1659,7 @@ export const battleOfAchelous917: EraEvent = {
   countries: ['Bulgarian Empire', 'Byzantine Empire'],
   figures: ['simeon_i'],
   note: 'Both pages put the battle in 917 near Pomorie on the Bulgarian Black Sea, after a Byzantine fleet landed Leo Phocas at Anchialos, and both give the victory to the Bulgarian ruler, spelled Simeon in one page and Symeon in the other. The longer page dates the morning to 20 August, sets the fight on the Achelous near the fortress Tuthom, and names a village eight kilometres north of Anchialus, which it calls modern Pomorie. The Byzantine general is Phokas in that page and Phocas in the other. The day, the river, and the village are not in both.',
-  mapNote: 'Both accounts put the fighting of 917 near Pomorie on the Bulgarian Black Sea. One alone names a river and a village north of the town, so the field itself is not marked.',
+  mapNote: 'Pomorie, on the Bulgarian Black Sea, is the town both accounts name for the fighting in 917. A river and a village north of the town appear in only one account, so the mark sits on the town.',
   levels: {
     primary: {
       cause: 'In 917 Bulgaria and Byzantium were at war again. A Byzantine army came ashore on the Black Sea, and the Bulgarian ruler Simeon brought his own army down to meet it.',

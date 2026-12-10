@@ -749,14 +749,26 @@ const roundSixteen: EraEpisode = {
   links: [],
 };
 
+const achelous917Place: EraLine = {
+  id: 'achelous_917_place',
+  name: 'Pomorie',
+  from: '0917',
+  to: '0917',
+  domain: 'land',
+  mover: 'Bulgarian Empire',
+  summary: 'In 917 Simeon defeated a Byzantine army that had landed near Pomorie on the Black Sea.',
+  waypoints: [{ name: 'Pomorie', lat: 42.5684133, lng: 27.6167754 }],
+  sources: battleOfAchelous917.sources,
+};
+
 const roundSeventeen: EraEpisode = {
   id: 'achelous-917',
   title: 'The Battle of Achelous',
   monthLabel: 'Year 917',
   events: [battleOfAchelous917],
-  lines: [],
+  lines: [achelous917Place],
   figures: [simeonI],
-  links: [],
+  links: [{ lineId: 'achelous_917_place', eventId: 'battle_of_achelous_917', at: 0 }],
 };
 
 const siegeOfConstantinople626Place: EraLine = {
