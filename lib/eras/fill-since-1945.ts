@@ -3088,6 +3088,123 @@ export const damascus2024: EraEvent = {
   ],
 };
 
+export const imjin1951: EraEvent = {
+  id: 'imjin_1951',
+  date: '1951-04-22',
+  precision: 'day',
+  title: 'Chinese forces cross the Imjin',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['United Kingdom', 'China'],
+  figures: ['james_carne'],
+  note: 'Wikipedia dates the battle 22–25 April 1951, calls it the Battle of Solma-ri, and says Lieutenant-Colonel James P. Carne ordered the Gloucestershire companies towards the British lines on the morning of 25 April, after which the rest of the battalion surrendered and were taken prisoner, including Carne. The National Army Museum gives the same span of dates, says Chinese infantry waded the Imjin on the night of 22 April, and says that after the other battalions withdrew the Glosters, still encircled, received permission to break out and that most were captured. The morning order, Carne’s own capture, and the Korean place-name are not in both, so the life keeps the command of the battalion. Hill 235 is a hill, not a town. Seoul is the city the offensive was meant to reach. No line is drawn.',
+  mapNote: 'The Imjin River in Korea, which Chinese infantry crossed on the night of 22 April 1951 during an offensive aimed at Seoul.',
+  levels: {
+    primary: {
+      cause: 'A Chinese spring offensive in Korea was meant to break the United Nations line and push the front back towards Seoul.',
+      what: 'On the night of 22 April 1951 Chinese infantry crossed the Imjin River, and the fighting continued until 25 April.',
+      consequence: 'The Gloucestershire battalion was surrounded and most of its soldiers were captured, and the offensive aimed at Seoul was checked.',
+    },
+    secondary: {
+      cause: 'United Nations columns had carried the front northwards in the first months of 1951, close enough that a further enemy success could threaten the South Korean capital. Chinese commanders answered with a broad counter-stroke, meant to smash that front and open a road to the city. A British brigade, with a Belgian battalion attached, held the hills beside the river where the blow would fall. The attack was a set-piece offensive by a large Chinese force.',
+      what: 'Infantry struck the south bank on the night of 22 April 1951. The Gloucestershire battalion on the left took the heaviest pressure and was forced onto one hill, while fusiliers and riflemen fought along the same stretch. A Belgian battalion in the brigade was also in the fight and had to shift its ground. Guns and tanks, including the Hussars’ Centurions, tried to keep a path open behind the infantry. The engagement ran on through 25 April.',
+      consequence: 'Neighbouring battalions left the forward hills and got clear under the cover of armour. The Gloucestershire soldiers were still ringed in. They were allowed to try to break out, and most of them were taken prisoner. The drive on the capital failed. Holding that river sector had given the wider front time to steady itself.',
+    },
+    university: {
+      cause: 'The operational problem in April 1951 was a front that had climbed back up the peninsula after the winter disasters and now sat within a short march of the South Korean capital. A Chinese army was committed to crack that line in a spring attack and to recover the initiative lost in the earlier United Nations advances. One wing of the blow fell on a British brigade whose battalions, with a Belgian unit among them, held hilltops beside the Imjin. That river sector lay on the approach the attackers needed if they were to rupture the line and reach Seoul. The offensive was prepared as a massed assault.',
+      what: 'The action opened at night on 22 April 1951. Chinese infantry closed on the British companies along the Imjin. On the left the Gloucestershire battalion was compressed onto a single feature and then surrounded, while the fusiliers and the riflemen fought to keep a withdrawal road. The Belgian detachment changed position under pressure as the brigade’s line bent. Centurion tanks of the Hussars and the brigade’s guns spent the following days trying to cover the infantry. It was not a clash that ended before dawn. The fighting continued until 25 April, with repeated assaults on the encircled battalion.',
+      consequence: 'When the order to leave came, the battalions that could still move marched off under tank cover, carrying wounded with them. The Gloucestershire battalion remained inside the ring. A breakout was then permitted, and most of those men were captured. The larger aim, a rupture of the United Nations line and a path to the capital, was not achieved on this sector. The price was a brigade badly hurt, and a battalion largely in enemy hands, in exchange for time on a front that reformed behind the river.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Imjin_River', publisher: 'Wikipedia' },
+    { url: 'https://www.nam.ac.uk/explore/battle-imjin', publisher: 'National Army Museum' },
+  ],
+};
+
+export const jamesCarne: EraFigure = {
+  id: 'james_carne',
+  name: 'James Carne',
+  role: 'colonel',
+  country: 'United Kingdom',
+  allegiance: 'United Kingdom',
+  note: 'Wikipedia gives his name as James P. Carne and James Power Carne, says he ordered the companies to make for the British lines on the morning of 25 April, and says he was among those taken prisoner. The National Army Museum calls him Lieutenant-Colonel James Carne and says he commanded the 1st Battalion The Gloucestershire Regiment. The morning order, the Victoria Cross, and his own capture are not stated in the museum’s prose, so the life keeps the command.',
+  bio: {
+    primary: 'James Carne commanded the 1st Battalion of the Gloucestershire Regiment when Chinese infantry crossed the Imjin on the night of 22 April 1951.',
+    secondary: 'Lieutenant-Colonel James Carne led the Gloucestershire battalion in the British brigade posted along the Imjin. Chinese infantry waded that river on the night of 22 April 1951, and the engagement continued until 25 April. His battalion was pressed onto a hill and then surrounded, while other units of the same brigade eventually left the forward ground. He is the officer named in command of those soldiers through the days of the crossing.',
+    university: 'Carne’s part in the battle is command of the Gloucestershire battalion on the Imjin. He led the 1st Battalion inside the British brigade that held the hills south of the river. Chinese infantry opened the attack on the night of 22 April 1951, and the fighting ran through 25 April. Other battalions of the brigade eventually left the forward hills. The Gloucestershire soldiers stayed encircled, and most of them were taken prisoner. Carne is the lieutenant-colonel named at the head of that battalion for the length of the battle, from the night of the crossing to the last day on the hill.',
+  },
+  sources: imjin1951.sources,
+};
+
+export const georgia2008: EraEvent = {
+  id: 'georgia_2008',
+  date: '2008-08-08',
+  precision: 'day',
+  title: 'Russia and Georgia fight over South Ossetia',
+  kind: 'invasion',
+  fronts: ['black_sea'],
+  countries: ['Russia', 'Georgia'],
+  figures: [],
+  note: 'Wikipedia says Georgian army units entered the South Ossetian conflict zone on 7 August and took most of Tskhinvali within hours, and that Russia began a full-scale invasion on 8 August. History.com dates the shooting war to 8 August 2008, places the Georgian attack on Tskhinvali just before midnight after a ceasefire declared on 7 August, and dates a ceasefire to the early hours of 13 August. Wikipedia dates a ceasefire negotiated on 12 August. Those clocks and ceasefire days are not used above. Gori, Zugdidi, Senaki, and Poti are named only on the Wikipedia page, so the point stays at Tskhinvali. Mikheil Saakashvili is named on both pages, but the order to strike Tskhinvali is not given to him in the same words, so no life is added.',
+  mapNote: 'Tskhinvali, the South Ossetian city Georgian forces struck as the fighting of August 2008 became a war between Russia and Georgia.',
+  levels: {
+    primary: {
+      cause: 'Georgia and the separatist region of South Ossetia were already exchanging fire when Russian troops joined the fighting.',
+      what: 'On 8 August 2008 the clash became a war between Russia and Georgia, after Georgian forces had attacked Tskhinvali.',
+      consequence: 'Russian forces pushed beyond the disputed region into Georgia, and a ceasefire followed within days.',
+    },
+    secondary: {
+      cause: 'South Ossetia had been outside Tbilisi’s practical control since the wars that followed Georgian independence, with Russian backing for the separatist authorities. Shelling between Georgian troops and South Ossetian fighters rose through the first days of August. Georgia then sent soldiers into the conflict zone and struck the regional capital. Moscow treated that blow as the occasion for a military intervention.',
+      what: 'The day the confrontation became a war between the two states was 8 August 2008. Georgian units had already gone into Tskhinvali, the main town of South Ossetia. Russian troops answered, and the fighting spread out of the disputed territory into Georgia itself. Violence also opened in Abkhazia. The campaign was a short invasion, measured in days rather than months.',
+      consequence: 'Russian columns moved through South Ossetia and on into undisputed Georgian ground. The shooting did not run on for weeks. A ceasefire was agreed within a few days. Russia afterwards recognised South Ossetia and Abkhazia, and it kept forces in the territories it had entered. Georgia did not recover the region whose capital had been fought over.',
+    },
+    university: {
+      cause: 'The August crisis grew out of a frozen territorial quarrel, not out of a sudden border incident with no past. After Georgia left the Soviet Union, South Ossetia and Abkhazia slipped from Tbilisi’s hold, and Moscow sustained the separatist administrations. In 2008 Georgian leaders still spoke of bringing those regions back, while Russian leaders treated Western talk of Georgian membership in the Atlantic alliance as a threat on their frontier. Artillery duels in the first days of August broke a brittle truce. The decision to send Georgian troops against the South Ossetian stronghold turned that local fire into a war with Russia.',
+      what: 'Georgian soldiers entered the South Ossetian conflict zone and took most of Tskhinvali, the separatist capital. On 8 August 2008 Russia answered by invading Georgia. The fighting around that town was only the opening. The war spread to Abkhazia as well, and Russian forces advanced beyond the disputed region into the rest of the country. What had been a clash over one provincial capital became a war between a great power and its smaller neighbour, fought on Georgian territory as well as inside South Ossetia.',
+      consequence: 'The campaign was over within days. A ceasefire stopped the advance, yet Russian recognition of South Ossetia and Abkhazia followed, and Russian troops remained in the lands they had occupied. Georgia’s hope of restoring control over the region was not realised. The war displaced large numbers of people and left the 1990s separation in place, now under open Russian protection. Tskhinvali, the town where the Georgian attack had fallen, stayed outside Tbilisi’s rule when the shooting ended.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Russo-Georgian_War', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/august-8/5-day-long-russo-georgian-war-begins', publisher: 'History.com' },
+  ],
+};
+
+export const kashmir1965: EraEvent = {
+  id: 'kashmir_1965',
+  date: '1965-08',
+  precision: 'month',
+  title: 'Pakistan and India fight over Kashmir',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['India', 'Pakistan'],
+  figures: [],
+  note: 'Wikipedia dates Pakistani soldiers crossing the Line of Control on 5 August 1965 and the Tashkent Declaration on 10 January 1966, and it names Lal Bahadur Shastri and Muhammad Ayub Khan at that signing. The Office of the Historian says hostilities intensified in August when the Pakistani Army tried to take Kashmir by force, that India accepted a ceasefire on 21 September and Pakistan on 22 September, and that negotiations in Tashkent concluded in January 1966. The day in August, the September days, the January day, and those two names are not used above. Lahore and other Punjab towns are on the Wikipedia page only. Kashmir is not a town, and Tashkent is the later conference, not a stage of the August advance, so no line is drawn.',
+  mapNote: 'Kashmir, which Pakistani forces entered in August 1965 when the dispute with India became open war.',
+  levels: {
+    primary: {
+      cause: 'Pakistan and India still disputed Kashmir, and the Pakistani army set out to take the territory by force.',
+      what: 'In August 1965 Pakistani soldiers went into Kashmir, and the clash grew into open war with India.',
+      consequence: 'The Security Council called for a halt in Resolution 211, and the two sides later negotiated a withdrawal at Tashkent.',
+    },
+    secondary: {
+      cause: 'The quarrel over Jammu and Kashmir had already produced a war at the partition of the subcontinent, and it had never been closed. Pakistan held that the Muslim-majority territory ought to belong to it. India held the portion it administered. In the summer of 1965 troops of the two states were again fighting along the disputed border, and Pakistan chose to press the issue with soldiers.',
+      what: 'August 1965 is the month the fighting intensified. Pakistani forces attempted to seize Kashmir. Indian troops met them, and the encounter widened into a war between the two countries, fought in Kashmir and along their frontier. A single raid did not contain it. Armies were engaged, and the Security Council took up the danger of a longer conflict in South Asia.',
+      consequence: 'Resolution 211 demanded that the shooting stop and that the Kashmir question be negotiated. The appeal, backed by a cut in arms supplies from Washington and London, was followed by a ceasefire. The status of the territory was still unsettled. In January 1966 the two governments negotiated at Tashkent and agreed that their armies would withdraw. The conference ended the campaign. It did not award Kashmir to either capital.',
+    },
+    university: {
+      cause: 'Kashmir remained the undecided prize of the 1947 partition, a Muslim-majority princely state whose ruler had acceded to India while Pakistan refused to accept that outcome. A first war, closed by United Nations mediation, left the territory divided and the claim alive. By 1965 Pakistan’s leaders judged that force could reopen the question. Indian governments treated the land they held as settled. The summer clashes along the ceasefire line were the spark. The decision to send Pakistani troops to take the state converted a chronic dispute into the second India–Pakistan war.',
+      what: 'The escalation belongs to August 1965. Pakistani soldiers crossed into Kashmir in an attempt to seize it, and India fought back. What began as infiltration and border combat became a war of regular armies, with fighting in the mountains and, as the weeks passed, along the international frontier. The Security Council took up the war. Outside governments that had been drawn into the quarrel pressed for the shooting to stop. The weeks were decided by national armies engaged across the disputed territory and the frontier beside it.',
+      consequence: 'The Council’s Resolution 211 called for an end to the fighting and for talks on Kashmir. An embargo on weapons from the United States and Britain gave that call weight, and a ceasefire followed. The territorial argument survived the silence. In January 1966 Soviet mediation produced negotiations at Tashkent, where the two governments agreed to pull their armies back. Withdrawal was a military settlement. It left the political status of Kashmir where the war had found it, still disputed, and still divided.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Indo-Pakistani_War_of_1965', publisher: 'Wikipedia' },
+    { url: 'https://history.state.gov/milestones/1961-1968/india-pakistan-war', publisher: 'Office of the Historian' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -3989,6 +4106,23 @@ const homsDamascus2024MarchLinks: EraLink[] = [
   { lineId: 'homs_damascus_2024_march', eventId: 'damascus_2024', at: 1 },
 ];
 
+const tskhinvali2008Place: EraLine = {
+  id: 'tskhinvali_2008_place',
+  name: 'Tskhinvali',
+  from: '2008-08-08',
+  to: '2008-08-08',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Georgia',
+  summary: 'On 8 August 2008 Georgian forces had struck Tskhinvali, and the fighting was a war between Russia and Georgia.',
+  waypoints: [{ name: 'Tskhinvali', lat: 42.2256645, lng: 43.9700211 }],
+  sources: georgia2008.sources,
+};
+
+const tskhinvali2008PlaceLinks: EraLink[] = [
+  { lineId: 'tskhinvali_2008_place', eventId: 'georgia_2008', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -4016,6 +4150,7 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   phnomPenh1979Place,
   moscow1991Place,
   homsDamascus2024March,
+  tskhinvali2008Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -4044,6 +4179,7 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...phnomPenh1979PlaceLinks,
   ...moscow1991PlaceLinks,
   ...homsDamascus2024MarchLinks,
+  ...tskhinvali2008PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
