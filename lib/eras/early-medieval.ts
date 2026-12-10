@@ -108,6 +108,11 @@ import {
   siegeOfConstantinople941,
   igorOfKiev,
   arnulfRome896,
+  battleOfSiffin657,
+  muawiya,
+  sackOfRome846,
+  anLushanChangan755,
+  anLushan,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -1429,6 +1434,75 @@ const roundFortySeven: EraEpisode = {
   links: [{ lineId: 'rome_896_place', eventId: 'arnulf_rome_896', at: 0 }],
 };
 
+const siffin657Place: EraLine = {
+  id: 'siffin_657_place',
+  name: 'Siffin',
+  from: '0657',
+  to: '0657',
+  domain: 'land',
+  mover: 'Syria',
+  routeKind: 'site',
+  summary: 'In 657 Ali and Mu’awiya fought at Siffin, near Raqqa, until the battle passed to arbitration.',
+  waypoints: [{ name: 'Raqqa', lat: 35.9496780, lng: 39.0089212 }],
+  sources: battleOfSiffin657.sources,
+};
+
+const roundFortyEight: EraEpisode = {
+  id: 'siffin-657',
+  title: 'Ali and Mu’awiya at Siffin',
+  monthLabel: 'Year 657',
+  events: [battleOfSiffin657],
+  lines: [siffin657Place],
+  figures: [aliIbnAbiTalib, muawiya],
+  links: [{ lineId: 'siffin_657_place', eventId: 'battle_of_siffin_657', at: 0 }],
+};
+
+const rome846Place: EraLine = {
+  id: 'rome_846_place',
+  name: 'Rome',
+  from: '0846',
+  to: '0846',
+  domain: 'land',
+  mover: 'Saracens',
+  routeKind: 'site',
+  summary: 'In 846 Saracen raiders sacked the Basilica of St Peter during their attack on Rome.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: sackOfRome846.sources,
+};
+
+const roundFortyNine: EraEpisode = {
+  id: 'rome-846',
+  title: 'The Saracen Raid on Rome',
+  monthLabel: 'Year 846',
+  events: [sackOfRome846],
+  lines: [rome846Place],
+  figures: [],
+  links: [{ lineId: 'rome_846_place', eventId: 'sack_of_rome_846', at: 0 }],
+};
+
+const changan755Place: EraLine = {
+  id: 'changan_755_place',
+  name: 'Chang’an',
+  from: '0755',
+  to: '0756',
+  domain: 'land',
+  mover: 'An Lushan',
+  routeKind: 'site',
+  summary: 'In 755 An Lushan marched on Chang’an, the Tang capital now called Xi’an, and the emperor fled.',
+  waypoints: [{ name: 'Xi’an', lat: 34.2610040, lng: 108.9423363 }],
+  sources: anLushanChangan755.sources,
+};
+
+const roundFifty: EraEpisode = {
+  id: 'changan-755',
+  title: 'An Lushan Marches on Chang’an',
+  monthLabel: '755–756',
+  events: [anLushanChangan755],
+  lines: [changan755Place],
+  figures: [anLushan],
+  links: [{ lineId: 'changan_755_place', eventId: 'an_lushan_changan_755', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty] as EraEpisode[],
 };

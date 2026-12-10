@@ -3165,3 +3165,179 @@ export const arnulfRome896: EraEvent = {
     },
   ],
 };
+
+export const battleOfSiffin657: EraEvent = {
+  id: 'battle_of_siffin_657',
+  date: '0657',
+  precision: 'year',
+  title: 'Ali and Mu’awiya fight at Siffin',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Rashidun Caliphate', 'Syria'],
+  figures: ['ali_ibn_abi_talib', 'muawiya'],
+  note: 'The battle page dates the fighting to 26–28 July 657 and sets Siffin at Tell Abu Hureyra, near Raqqa in Syria, on the Euphrates. The survey dates a full battle to the middle of summer 657, after a spring crisis, and sets the field near Raqqa in Iraq. It also gives hosts of about fifty thousand, and it has the judges deny the caliphate to both men, a finding Ali then rejected. July, the tell, the river, the country, and those strengths stay out of the year.',
+  mapNote: 'Siffin, near the city of Raqqa, where Ali and Mu’awiya fought in 657 until the quarrel passed to arbitration.',
+  levels: {
+    primary: {
+      cause: 'In 657 the caliph Ali and Mu’awiya brought hostile armies to Siffin, near Raqqa, and stood ready to fight.',
+      what: 'Mu’awiya’s Syrians demanded arbitration while the battle was still undecided. Ali accepted, and the soldiers stopped.',
+      consequence: 'Siffin produced no victor on the ground. The quarrel of 657 left the field and passed to arbitration.',
+    },
+    secondary: {
+      cause: 'Syrian defiance of Ali hardened into a pitched engagement during 657. The ground was Siffin, beside the town of Raqqa. Skirmishes swelled into a general action, and the Syrian side then asked that judges, rather than a final charge, settle who should rule.',
+      what: 'That demand halted the killing. Ali consented to arbitration, so the engagement closed with both leaders still alive and no crown awarded by the sword. Men who had come to blows at Siffin handed their dispute to appointed judges, and the immediate slaughter ceased.',
+      consequence: 'Nothing on that ground crowned a single master. The question Ali and Mu’awiya carried to Siffin in 657 went out of the soldiers’ hands. Arbitration, not a fallen commander, was the ending the armies accepted, and the year closed without a battlefield king.',
+    },
+    university: {
+      cause: 'A crisis over who should rule set Mu’awiya’s Syrian camp against Ali. In 657 the collision took its name from Siffin, a site beside Raqqa. What began as a refusal to accept the caliph became an armed meeting of two hosts on that ground. Allegiance had split, and each party answered with a formed body of troops rather than with letters alone. The neighbourhood of Raqqa thus held a confrontation that politics had failed to prevent.',
+      what: 'Combat did not run on until one leader lay dead. The Syrian contingent called the dispute away from weapons and into arbitration, and Ali agreed to that procedure, closing the engagement. The shift from fighting to judgement is the military fact of the day: a battle interrupted so that others might decide the right to rule. The charge stopped when the call for arbitration overtook the fighting, and the hosts accepted a pause instead of fighting on to a finish.',
+      consequence: 'The interrupted clash left no corpse as proof of victory and no diadem conferred by force of arms. Siffin in 657 ended when arbitration replaced the charge, and the right to rule remained a question for judges rather than a prize seized on the spot. The armies departed an unfinished decision. Authority stayed contested once the weapons had been lowered, and the year closed on a proceeding instead of a massacre.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Siffin',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const muawiya: EraFigure = {
+  id: 'muawiya',
+  name: 'Mu’awiya',
+  role: 'commander',
+  country: 'Syria',
+  allegiance: 'Syria',
+  note: 'The battle page calls him the Umayyad governor of Syria. The survey calls him the threat from the Umayyads and later an unofficial caliph in Damascus after Ali rejected the judges. The governorship, Damascus, and that later rank stay out of the life.',
+  bio: {
+    primary: 'Mu’awiya commanded the Syrians who faced the caliph Ali at Siffin, near Raqqa, in 657. He pressed the fight into arbitration before a victor was slain on the field.',
+    secondary: 'Mu’awiya led the Syrian host at Siffin in 657, near Raqqa, opposite Ali. While the action was unfinished he insisted on arbitration, and the caliph consented. His part that year is the command of those Syrians and the insistence that judges take the quarrel.',
+    university: 'Command of the Syrian army at Siffin belongs to Mu’awiya. The meeting with Ali in 657, beside Raqqa, is his battle. He is the man who moved an open fight into arbitration, and Ali’s agreement ended the killing. Ranks he gathered afterwards, and any verdict announced later, lie outside this life. It keeps the general who brought Syria’s soldiers to Siffin and would not let the sword finish the argument.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Siffin',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const sackOfRome846: EraEvent = {
+  id: 'sack_of_rome_846',
+  date: '0846',
+  precision: 'year',
+  title: 'Saracens sack St Peter’s in Rome',
+  kind: 'invasion',
+  fronts: ['italy'],
+  countries: ['Rome', 'Saracens'],
+  figures: [],
+  note: 'The raid page says the attackers plundered the outskirts, also sacked St Paul’s-Outside-the-Walls, and were kept out of the city itself by the Aurelian Walls. The chronology says they stripped gold and silver from the Basilica of St Peter and names them Saracens. The walls, the second basilica, and the metals stay out of the year.',
+  mapNote: 'Rome, where Saracen raiders sacked the Basilica of St Peter in 846.',
+  levels: {
+    primary: {
+      cause: 'In 846 Saracen raiders attacked Rome, the city that held the great shrine of St Peter.',
+      what: 'During that attack the raiders sacked the Basilica of St Peter and plundered the holy place.',
+      consequence: 'The Basilica of St Peter stood sacked after the raid of 846. Rome had suffered a Saracen blow against that shrine.',
+    },
+    secondary: {
+      cause: 'The year 846 brought a Saracen assault on Rome. Christian shrines were the aim of the raid, and the Basilica of St Peter stood among the buildings the attackers struck and plundered in the course of it, a holy place robbed during the attack on the city.',
+      what: 'Plunder at St Peter’s is the deed. Saracen raiders sacked that basilica while Rome endured the assault of 846. The shrine itself, rather than a distant empty frontier, was what they fell upon and robbed, and the church was left stripped by the raid.',
+      consequence: 'When the raiders had finished, the Basilica of St Peter lay sacked. The Saracen attack of 846 left that famous church plundered, and the city carried the wound of a strike against its greatest shrine, a loss set at the centre of Rome.',
+    },
+    university: {
+      cause: 'Rome in 846 was the object of a Saracen raid. The attackers fell upon Christian sanctuaries, and the Basilica of St Peter was a principal victim of the plunder. The event is an assault on a holy city, dated to that single year, with the church as its prize. No frontier skirmish at a far river is required to name it. The blow landed on the urban shrine that pilgrims knew as St Peter’s.',
+      what: 'What the raiders did at the basilica was sack it. St Peter’s was plundered in the course of the 846 attack, a desecration of a major shrine during a strike on Rome. The military content of the year is that sack, carried through by Saracens against the church. Treasure and reverence alike were violated when the building was robbed, and the raid’s work was the spoliation of that sanctuary.',
+      consequence: 'The shrine did not escape. St Peter’s basilica ended the raid plundered, and the Saracen assault of 846 stands as a blow against Rome’s holiest church. Later work to shelter the Vatican is another season. This result is the sack alone, a despoiled basilica and a city that had endured the outrage. The year keeps that wounded church, not a subsequent wall or a later pope.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Sack_of_Rome_(846)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const anLushanChangan755: EraEvent = {
+  id: 'an_lushan_changan_755',
+  date: '0755',
+  precision: 'year',
+  title: 'An Lushan marches on Chang’an',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Tang dynasty'],
+  figures: ['an_lushan'],
+  note: 'The rebellion page dates a start on 16 December 755, a march out of Fanyang, and the capture of Chang’an in July 756, after the emperor fled to Sichuan. It equates Chang’an with modern Xi’an. The chronology dates 755–756, calls An Lu-shan military governor of three north-western provinces, has him proclaim himself emperor, and names the fleeing emperor Hsüng-tsung. The day, Fanyang, the capture, the proclamation, and Sichuan stay out of the march.',
+  mapNote: 'Chang’an, the Tang capital now called Xi’an, which An Lushan marched against in 755.',
+  levels: {
+    primary: {
+      cause: 'In 755 An Lushan marched his soldiers toward Chang’an, the capital of the Tang.',
+      what: 'During 755 and 756 the emperor fled as that army pressed on Chang’an, the seat of Tang power.',
+      consequence: 'An Lushan was assassinated before the rising ended. The war opened by his march on Chang’an in 755 lasted until 763.',
+    },
+    secondary: {
+      cause: 'A Tang general, An Lushan, turned his soldiers toward the imperial capital in 755. The city was Chang’an. Through 755 and 756 that advance was the blow aimed at the court, and the sovereign left the capital while the movement was under way.',
+      what: 'Flight, not a parade of submission, was the court’s answer. The emperor departed as An Lushan’s host pressed toward Chang’an. The capital he abandoned was the target of the march, and the rising did not stop when the ruler had gone.',
+      consequence: 'An Lushan did not live to see the war’s end. He was assassinated while the rising continued, and the conflict that began with the march on Chang’an ran on until 763. The capital had been the point of the advance, and the emperor’s departure marked the crisis of those years.',
+    },
+    university: {
+      cause: 'The Tang realm in 755 faced a march by An Lushan against its capital, Chang’an. He led soldiers toward that city, and the movement belongs to 755 and 756. The cause of the crisis is that armed approach to the seat of the dynasty, not a foreign invasion from beyond China. A serving commander turned his host inward, and the capital became the object of the campaign he opened that year.',
+      what: 'The sovereign fled while the advance developed. Chang’an remained the city the army was moving against, and the emperor’s departure is the fact joined to the march. No peaceful handover of the palace is claimed. The action is an armed pressure on the capital and a ruler who left it. Flight and approach happened together: the court abandoned the city as the rebel host drew on toward it.',
+      consequence: 'Assassination removed An Lushan before the disorders ceased. The rising that opened with the march on Chang’an in 755 continued until 763. What those years retain is a capital under threat, a fugitive emperor, a rebel leader killed during the war, and a conflict that outlasted him. The dynasty survived the man who had marched on its capital, but only after a struggle that filled the years through 763.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/An_Lushan_Rebellion',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+    {
+      url: 'https://www.encyclopedia.com/places/asia/chinese-political-geography/xian',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const anLushan: EraFigure = {
+  id: 'an_lushan',
+  name: 'An Lushan',
+  role: 'commander',
+  country: 'Tang dynasty',
+  allegiance: 'An Lushan',
+  note: 'The rebellion page makes him jiedushi of Taiyuan and has his own son among those who killed him. The chronology makes him governor of three frontier provinces and has his own men assassinate him in 757. The office, the killer, and 757 stay out of the life.',
+  bio: {
+    primary: 'An Lushan marched on the Tang capital Chang’an in 755, and the emperor fled. He was assassinated while the rising he began continued until 763.',
+    secondary: 'An Lushan is the Tang general who, in 755, led soldiers toward Chang’an. The emperor left the capital during 755 and 756 as that advance developed. An Lushan was assassinated before the war ended, and the rising ran on until 763. The life is that march, that flight, and his death during a conflict that outlasted him.',
+    university: 'An Lushan stands as the commander who turned an army on Chang’an, capital of the Tang, in 755. The sovereign fled while the movement of 755 and 756 pressed toward the city. Assassination cut An Lushan down before the disorders ended, yet the rising continued until 763. Offices he held on the frontier, and the name of the killer, are not this life. It is the man who marched on the capital, outlived by the war he opened.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/An_Lushan_Rebellion',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+    {
+      url: 'https://www.encyclopedia.com/places/asia/chinese-political-geography/xian',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
