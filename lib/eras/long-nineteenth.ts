@@ -233,6 +233,16 @@ import {
   tarbes1814,
   tarbesToulouse1814,
   tarbes1814Links,
+  ulm1805,
+  ulm1805Place,
+  ulm1805Links,
+  mack,
+  puebla1862,
+  puebla1862Place,
+  puebla1862Links,
+  ignacioZaragoza,
+  lorencez,
+  mukden1905,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -782,6 +792,16 @@ const round19: EraEpisode = {
   links: [...tarbes1814Links],
 };
 
+const round20: EraEpisode = {
+  id: 'long-nineteenth-round20',
+  title: 'Ulm, Puebla, and Mukden',
+  monthLabel: 'October 1805 – March 1905',
+  events: [ulm1805, puebla1862, mukden1905],
+  lines: [ulm1805Place, puebla1862Place],
+  figures: [mack, ignacioZaragoza, lorencez],
+  links: [...ulm1805Links, ...puebla1862Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20] as EraEpisode[],
 };

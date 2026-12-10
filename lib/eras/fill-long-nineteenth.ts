@@ -4635,3 +4635,193 @@ export const tarbes1814Links: EraLink[] = [
   { lineId: 'tarbes_toulouse_1814', eventId: 'tarbes_1814', at: 0 },
   { lineId: 'tarbes_toulouse_1814', eventId: 'tarbes_1814', at: 1 },
 ];
+
+export const ulm1805: EraEvent = {
+  id: 'ulm_1805',
+  date: '1805-10',
+  precision: 'month',
+  title: 'Capitulation of Ulm',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France', 'Austria'],
+  figures: ['napoleon_bonaparte', 'mack'],
+  note: 'One page dates the fighting 16–20 October 1805 and styles the Austrian commander Karl Freiherr Mack von Leiberich, with a later surrender counted at 25,000 men. The other says that in October 1805 General Mack with 23,000 Austrians capitulated at Ulm to Napoleon. The days inside the month and the two headcounts are not the same, so the battle uses October 1805 and General Mack. A court-martial is on one page only.',
+  mapNote: 'The Danube city of Ulm, where General Mack’s Austrian army capitulated to Napoleon in October 1805.',
+  levels: {
+    primary: {
+      cause: 'Napoleon led a French army into the German lands in October 1805 and closed on General Mack’s Austrian army at Ulm.',
+      what: 'During that October, General Mack capitulated at Ulm, and the Austrian army he commanded surrendered to Napoleon.',
+      consequence: 'Mack’s surrender took his Austrian army out of the campaign, and the success at Ulm rested with Napoleon’s French army.',
+    },
+    secondary: {
+      cause: 'Autumn 1805 found an Austrian host under General Mack inside the Danube city of Ulm, while Napoleon’s soldiers marched up to meet it. The operation was a chosen advance against that host, rather than a brush between foraging parties on a lane. Mack held the Austrian command. Napoleon directed the French side. Headcounts differ and are omitted. The opening is the French arrival against Mack at Ulm in that October.',
+      what: 'The capitulation belongs to October 1805. At Ulm, Mack handed the Austrian army over to Napoleon, and French troops remained the force in possession. Smaller actions inside the month, and a precise morning for the sword, are finer than the month itself. Cannon and prisoners are numbered apart, so no figure is copied. The course kept is Mack’s surrender of that army at Ulm.',
+      consequence: 'Once Mack had capitulated, his Austrian soldiers ceased to stand as a force in the field. Napoleon’s command held the advantage the surrender conferred. A later march on Vienna, and a court that tried the general afterwards, lie beyond this month. No common toll of the dead is adopted. What remains is the Austrian capitulation at Ulm in October 1805.',
+    },
+    university: {
+      cause: 'Napoleon’s army of 1805, already engaged in the War of the Third Coalition, turned against the Austrian contingent General Mack had posted at the Danube city of Ulm. The French movement aimed at the force holding that city, rather than at a chance meeting on the road. Mack was the Austrian officer in command there. Napoleon directed his own army in person. Rolls of men and guns are not one figure, so none is adopted. The decision that produced the capitulation is that advance on Mack’s army at Ulm during October 1805.',
+      what: 'Through October 1805 the French pressure at Ulm ended in Mack’s capitulation. The Austrian army he had commanded passed into Napoleon’s hands. Fighting around the city during that month belongs to the same operation, yet the month, rather than a single morning, is the span fixed for the surrender. Standards, cannon and a prisoner total sit at different numbers and are dropped. What the month stores is the surrender of Mack’s Austrian army to Napoleon at Ulm.',
+      consequence: 'The capitulation ended Mack’s army as a body able to keep the field. Napoleon left Ulm with the success of having received that surrender. A push towards Vienna, a trial of the defeated general, and any claim about how few French soldiers fell, are later matters and are not this result. The consequence stored for October 1805 is the removal of General Mack’s Austrian army by surrender at Ulm, and Napoleon’s hold on that success.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ulm', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Ulm', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const mack: EraFigure = {
+  id: 'mack',
+  name: 'General Mack',
+  role: 'commander',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'One page calls him Karl Freiherr Mack von Leiberich and Karl Mack von Leiberich, and also “the unfortunate General Mack”. The other calls him General Mack. The life uses General Mack, the style both pages print.',
+  bio: {
+    primary: 'General Mack commanded the Austrian army that surrendered to Napoleon at Ulm in October 1805.',
+    secondary: 'General Mack directed the Austrian army posted at the Danube city of Ulm. In October 1805 that army capitulated to Napoleon, and Mack gave up the command he had held there. The life recorded is that Austrian command and that surrender. A longer personal name, a prisoner total, and a later trial are not part of the life.',
+    university: 'Mack is the Austrian officer placed over the army Napoleon received at Ulm in October 1805. He had held that command in the city when the French army closed on it, and the capitulation ended his conduct of the force. A fuller style of his name appears beside the title General Mack and is not the style kept. Imprisonment after a court, and any count of the men who laid down their arms, stay outside this life. What remains is his command of the Austrian army at Ulm and its surrender to Napoleon in that October.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ulm', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Ulm', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const puebla1862: EraEvent = {
+  id: 'puebla_1862',
+  date: '1862-05-05',
+  precision: 'day',
+  title: 'Battle of Puebla',
+  kind: 'battle',
+  fronts: ['americas'],
+  countries: ['Mexico', 'France'],
+  figures: ['ignacio_zaragoza', 'lorencez'],
+  note: 'One page styles the French commander Charles de Lorencez and dates the battle 5 May 1862 near Puebla de los Ángeles. The other styles him General Charles Latrille de Lorencez and dates the victory May 5, 1862, at Puebla de Los Angeles. Latrille is not in both. One page calls the Mexican commander General Ignacio Zaragoza and mentions a Texas birth. Fort names on the hills, and troop totals, are not the same, so none is used above.',
+  mapNote: 'The city of Puebla, where General Ignacio Zaragoza’s Mexican army stopped Charles de Lorencez’s French assault on 5 May 1862.',
+  levels: {
+    primary: {
+      cause: 'General Ignacio Zaragoza held Puebla with a Mexican army when Charles de Lorencez brought French troops to attack the city.',
+      what: 'On 5 May 1862 Lorencez assaulted Puebla, and the Mexican army under Zaragoza stopped the French attack.',
+      consequence: 'The French assault failed, the attackers retreated, and the city of Puebla remained in Mexican hands.',
+    },
+    secondary: {
+      cause: 'French soldiers pushing inland through Mexico came up to Puebla under Charles de Lorencez. General Ignacio Zaragoza commanded the Mexican troops who had prepared the city to receive them. The collision was a set assault on a defended town, not a meeting of patrols in open country. A formal title for the wider struggle is not fixed here. The opening is Lorencez’s advance on the city Zaragoza held.',
+      what: 'The assault fell on 5 May 1862. French troops under Lorencez attacked Puebla, and Zaragoza’s Mexican soldiers received them without giving way. By evening the effort had failed, and the attackers drew off. Hill forts, a battalion roll, and a town on the road back are omitted. The day’s course is that assault, the Mexican resistance, and the French retreat.',
+      consequence: 'Puebla stayed a Mexican city after the assault collapsed. Zaragoza’s army had the success of the day, and Lorencez’s troops did not take the place. A later French return under another general, and a holiday declared afterwards, sit beyond 5 May 1862. No shared table of the wounded is copied. The result is the failure of the French attack and the Mexican hold on Puebla.',
+    },
+    university: {
+      cause: 'France had already put an army ashore in Mexico when Lorencez was ordered against Puebla, a city in the east of the country. Zaragoza, commanding the Mexican contingent on the spot, stood ready to meet that column. Choosing to strike a prepared city, rather than slip past it, is what brought the two forces to battle on 5 May 1862. Coastal landings and a president’s northern seat are background and are not the cause kept. The cause is Lorencez’s decision to assault the city Zaragoza defended.',
+      what: 'From morning until evening on 5 May 1862 French infantry pressed Puebla and the Mexican line answered. Zaragoza directed the defence. Lorencez directed the attack. The city was not taken as a French possession that day. Artillery accompanied the assault, yet no gun total is shared, so none is stated. The action was a pitched attempt to carry a city, and it ended with the attackers pulling back. What the date records is that failed storm and the resistance under Zaragoza.',
+      consequence: 'When the French troops retreated, Puebla remained with the army Zaragoza commanded. Lorencez did not turn his assault into possession of the city. Rewards, a renamed town, and the Mexican general’s death months later are sequels and are not this result. Loss figures disagree and are omitted. The consequence of 5 May 1862 is the Mexican success at Puebla and the failure of the assault Lorencez led.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Puebla', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/topics/holidays/cinco-de-mayo', publisher: 'History.com' },
+  ],
+};
+
+export const ignacioZaragoza: EraFigure = {
+  id: 'ignacio_zaragoza',
+  name: 'Ignacio Zaragoza',
+  role: 'commander',
+  country: 'Mexico',
+  allegiance: 'Mexico',
+  note: 'Both pages call him General Ignacio Zaragoza and place him over the Mexican army at Puebla on 5 May 1862. One page adds that he was Texas-born, and the other calls him a Texas native. The birthplace is not worded alike, so the life keeps the command.',
+  bio: {
+    primary: 'General Ignacio Zaragoza commanded the Mexican army that stopped the French assault on Puebla on 5 May 1862.',
+    secondary: 'General Ignacio Zaragoza led the Mexican troops who held Puebla against Charles de Lorencez. On 5 May 1862 those troops stopped the French assault, and the attackers retreated. The life is that command and that day’s success. A birthplace, a congressional sword, and a death months later are not part of the command recorded here.',
+    university: 'Zaragoza is the Mexican general who directed the army at Puebla when Lorencez attacked on 5 May 1862. His soldiers received the French assault and kept the city. The life kept is that defence and the failure of the attack he faced. A Texas origin, a renamed city, and his death from illness a few months afterwards appear beyond the day and are omitted. What remains is his conduct of the Mexican army in the successful defence of Puebla on 5 May 1862.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Puebla', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/topics/holidays/cinco-de-mayo', publisher: 'History.com' },
+  ],
+};
+
+export const lorencez: EraFigure = {
+  id: 'lorencez',
+  name: 'Charles de Lorencez',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One page calls him Charles de Lorencez and General Charles de Lorencez. The other calls him General Charles Latrille de Lorencez. Latrille is not in both, so the life uses Charles de Lorencez.',
+  bio: {
+    primary: 'Charles de Lorencez commanded the French troops whose assault on Puebla failed on 5 May 1862.',
+    secondary: 'Charles de Lorencez directed the French troops who attacked Puebla on 5 May 1862. General Ignacio Zaragoza’s Mexican army stopped that assault, and the French force retreated. The life is that command and that failure. An extra personal name, a gun count, and a later dismissal are not part of the command recorded here.',
+    university: 'Lorencez is the French officer who led the assault on Puebla on 5 May 1862. He brought his troops against the city General Ignacio Zaragoza was defending, and the attack did not carry the place. The French force drew off. Dismissal from the command, and any precise strength of the column, stay outside this life. What remains is his conduct of the French assault that failed at Puebla on that May day.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Puebla', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/topics/holidays/cinco-de-mayo', publisher: 'History.com' },
+  ],
+};
+
+export const mukden1905: EraEvent = {
+  id: 'mukden_1905',
+  date: '1905-02-19',
+  precision: 'day',
+  title: 'Battle of Mukden',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Japan', 'Russia'],
+  figures: [],
+  note: 'One page equates Mukden with Shenyang and names Ōyama Iwao and Aleksey Kuropatkin. The other calls the city Mukden, Chinese Shêngking, and does not print those commanders or Shenyang. The battle uses Mukden. Both date the fighting from 19 February 1905 to a Japanese occupation on 10 March. A Russian retreat on 12 March, and troop totals, are on one page only.',
+  mapNote: 'Mukden in Manchuria, where Japanese and Russian armies fought from 19 February 1905 until Japanese forces occupied the city on 10 March.',
+  levels: {
+    primary: {
+      cause: 'In the Russo-Japanese War of 1905, Japanese and Russian armies fought at Mukden in Manchuria.',
+      what: 'The fighting ran from 19 February 1905 until 10 March, when Japanese forces occupied Mukden.',
+      consequence: 'The occupation on 10 March 1905 left Mukden in the hands of the Japanese army.',
+    },
+    secondary: {
+      cause: 'By early 1905 the Russo-Japanese War had brought large Japanese and Russian armies together around Mukden, a major city of Manchuria. The engagement was a set battle for that city, not a raid on a lonely post. Earlier fights in the same war are not this opening. No roll of soldiers is copied. What begins the account is the meeting of those armies at the Manchurian city.',
+      what: 'Operations at Mukden ran from 19 February 1905 through 10 March 1905. The fighting in that span was the battle. On 10 March Japanese forces occupied the city. A clock hour for the entry, and a chase beyond the walls, are omitted. The work of those weeks is the battle at Mukden and the Japanese occupation on 10 March.',
+      consequence: 'Mukden was in Japanese hands on 10 March 1905. The battle that opened on 19 February closed when Japanese forces occupied the Manchurian city. That occupation is the end recorded for the fighting at the city itself. The result is Japan’s hold on Mukden after the battle.',
+    },
+    university: {
+      cause: 'The land war between Japan and Russia had reached Manchuria’s great city of Mukden by February 1905, and both armies were committed to a battle there. This was not a skirmish on a flank road. It was the heavy engagement the war still had to fight in front of that city. The generals’ names and the size of each host are left out of this opening. The cause is the decision of the two armies to fight at Mukden in the Russo-Japanese War.',
+      what: 'From 19 February 1905 the armies stayed in action around Mukden until 10 March, the day Japanese troops entered and occupied the city. The span is a little over two weeks of battle, not a single morning. Village fights along the line, and any pursuit once the city had been entered, sit outside the course kept here. No casualty table is adopted. What those dates store is the battle at Mukden and the Japanese occupation on 10 March 1905.',
+      consequence: 'Occupation on 10 March 1905 transferred the Manchurian city of Mukden to the Japanese army. The Russian force that had stood through the battle did not remain in possession of the city after that day. Japanese troops were the side holding Mukden once the occupation was complete. The fighting that had opened on 19 February reached its close with that change of hands. The consequence kept is Japan’s possession of Mukden at the end of the battle.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mukden', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mukden', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const ulm1805Place: EraLine = {
+  id: 'ulm_1805_place',
+  name: 'Ulm',
+  from: '1805-10',
+  to: '1805-10',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'In October 1805 General Mack’s Austrian army capitulated to Napoleon at the city of Ulm.',
+  waypoints: [{ name: 'Ulm', lat: 48.3984968, lng: 9.9912458 }],
+  sources: ulm1805.sources,
+};
+
+export const ulm1805Links: EraLink[] = [
+  { lineId: 'ulm_1805_place', eventId: 'ulm_1805', at: 0 },
+];
+
+export const puebla1862Place: EraLine = {
+  id: 'puebla_1862_place',
+  name: 'Puebla',
+  from: '1862-05-05',
+  to: '1862-05-05',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Mexico',
+  summary: 'On 5 May 1862 General Ignacio Zaragoza’s Mexican army stopped Charles de Lorencez’s French assault on the city of Puebla.',
+  waypoints: [{ name: 'Puebla', lat: 19.0437975, lng: -98.1981513 }],
+  sources: puebla1862.sources,
+};
+
+export const puebla1862Links: EraLink[] = [
+  { lineId: 'puebla_1862_place', eventId: 'puebla_1862', at: 0 },
+];
