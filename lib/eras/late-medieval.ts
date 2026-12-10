@@ -63,6 +63,10 @@ import {
   LATE_MEDIEVAL_ROUND13_FIGURES,
   LATE_MEDIEVAL_ROUND13_LINES,
   LATE_MEDIEVAL_ROUND13_LINKS,
+  LATE_MEDIEVAL_ROUND14_EVENTS,
+  LATE_MEDIEVAL_ROUND14_FIGURES,
+  LATE_MEDIEVAL_ROUND14_LINES,
+  LATE_MEDIEVAL_ROUND14_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -433,6 +437,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND13_LINES,
       figures: LATE_MEDIEVAL_ROUND13_FIGURES,
       links: LATE_MEDIEVAL_ROUND13_LINKS,
+    },
+    {
+      id: 'homildon-1402',
+      title: 'The Scots stopped at Wooler',
+      monthLabel: '1402',
+      events: LATE_MEDIEVAL_ROUND14_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND14_LINES,
+      figures: LATE_MEDIEVAL_ROUND14_FIGURES,
+      links: LATE_MEDIEVAL_ROUND14_LINKS,
     },
   ] as EraEpisode[],
 };

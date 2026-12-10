@@ -2540,7 +2540,7 @@ const orleans1429: EraEvent = {
   countries: ['England', 'France'],
   figures: ['joan_of_arc', 'dunois', 'john_talbot'],
   note: 'Wikipedia dates the siege from 12 October 1428. British Battles has an English force at Orléans on 7 October and the Earl of Salisbury joining on 12 October. The relief left Blois on 27 or 28 April in the Wikipedia account and on 17 April in the British Battles account. Salisbury’s death is dated 3 November 1428 only in the British Battles account. Both put his camp at Olivet. Wikipedia has him there on 7 October 1428 and British Battles on 12 October. De la Pole took Jargeau on 5 October in both, then Châteauneuf, which Wikipedia names Châteauneuf-sur-Loire. Wikipedia has Salisbury recover the area around Chartres and does not say the army entered the city.',
-  mapNote: 'A French relief set out from Blois for Orléans, and on 8 May 1429 the English abandoned the siege. Salisbury’s army took Janville, Meung and Beaugency, and camped at Olivet. Another column took Jargeau and Châteauneuf.',
+  mapNote: 'Joan of Arc came from Chinon to the relief at Blois, which set out for Orléans, and on 8 May 1429 the English abandoned the siege. Salisbury’s army took Janville, Meung and Beaugency, and camped at Olivet. Another column took Jargeau and Châteauneuf.',
   levels: {
     primary: {
       cause: 'In October 1428 an English army besieged Orléans, the Loire city held for the Dauphin and defended by Dunois.',
@@ -2776,14 +2776,15 @@ const jargeauBeaugencyPatay1429Links: EraLink[] = [
 
 const bloisOrleans1429: EraLine = {
   id: 'blois_orleans_1429',
-  name: 'French relief from Blois to Orléans',
+  name: 'French relief from Chinon to Orléans',
   from: '1429-04',
   to: '1429-05-08',
   domain: 'land',
   routeKind: 'march',
   mover: 'France',
-  summary: 'A French relief set out from Blois for Orléans, and on 8 May 1429 the English abandoned the siege of the city.',
+  summary: 'Joan of Arc came from Chinon to the French relief at Blois, which set out for Orléans, and on 8 May 1429 the English abandoned the siege.',
   waypoints: [
+    { name: 'Chinon', lat: 47.1667182, lng: 0.2402095 },
     { name: 'Blois', lat: 47.5876861, lng: 1.3337639 },
     { name: 'Orléans', lat: 47.9030936, lng: 1.9085115 },
   ],
@@ -2802,6 +2803,7 @@ const bloisOrleans1429: EraLine = {
 const bloisOrleans1429Links: EraLink[] = [
   { lineId: 'blois_orleans_1429', eventId: 'orleans_1429', at: 0 },
   { lineId: 'blois_orleans_1429', eventId: 'orleans_1429', at: 1 },
+  { lineId: 'blois_orleans_1429', eventId: 'orleans_1429', at: 2 },
 ];
 
 const janvilleOlivetOrleans1428: EraLine = {
@@ -2943,7 +2945,7 @@ const najera1367: EraEvent = {
   countries: ["England", "Castile", "France"],
   figures: ["edward_the_black_prince", "peter_of_castile", "henry_of_trastamara", "bertrand_du_guesclin"],
   note: "British Battles spells the king Pedro and the rival Henry of Trastamara, and spells the French captain Guescelin. Wikipedia uses Peter of Castile, Henry of Trastámara, and Bertrand du Guesclin. British Battles says du Guesclin was captured. Wikipedia says men who fought for Henry were captured and later ransomed, without naming him in that sentence, so his capture is not stated for this battle. A dawn move is dated 1467 in one sentence of the British Battles page, while that page and Wikipedia date the battle to 3 April 1367. Troop numbers differ, so none is given.",
-  mapNote: "The Black Prince crossed the Ebro at Logroño, moved on to Navarrete, and on 3 April 1367 defeated Henry of Trastámara at Nájera.",
+  mapNote: "The Black Prince’s army came on from Vitoria, crossed the Ebro at Logroño, moved through Navarrete, and on 3 April 1367 defeated Henry of Trastámara at Nájera.",
   levels: {
     primary: {
       cause: "Edward, the Black Prince, brought an English army into Castile to uphold King Peter against Henry of Trastámara, his half-brother.",
@@ -3210,14 +3212,15 @@ const auray1364Links: EraLink[] = [
 
 const logronoNajera1367: EraLine = {
   id: 'logrono_najera_1367',
-  name: 'Logroño to Nájera',
+  name: 'Vitoria to Nájera',
   from: '1367-04-03',
   to: '1367-04-03',
   domain: 'land',
   routeKind: 'march',
   mover: 'England',
-  summary: "In 1367 the Black Prince’s army crossed the Ebro at Logroño, went on to Navarrete, and on 3 April defeated Henry of Trastámara at Nájera.",
+  summary: "In 1367 the Black Prince’s army came on from Vitoria, crossed the Ebro at Logroño, went on to Navarrete, and on 3 April defeated Henry of Trastámara at Nájera.",
   waypoints: [
+    { name: 'Vitoria', lat: 42.8465088, lng: -2.6724025 },
     { name: 'Logroño', lat: 42.4661196, lng: -2.4396676 },
     { name: 'Navarrete', lat: 42.4289697, lng: -2.5616234 },
     { name: 'Nájera', lat: 42.4167450, lng: -2.7336874 },
@@ -3229,6 +3232,7 @@ const logronoNajera1367Links: EraLink[] = [
   { lineId: 'logrono_najera_1367', eventId: 'najera_1367', at: 0 },
   { lineId: 'logrono_najera_1367', eventId: 'najera_1367', at: 1 },
   { lineId: 'logrono_najera_1367', eventId: 'najera_1367', at: 2 },
+  { lineId: 'logrono_najera_1367', eventId: 'najera_1367', at: 3 },
 ];
 
 const auxerreCravant1423: EraLine = {
@@ -3267,4 +3271,88 @@ export const LATE_MEDIEVAL_ROUND13_LINES: EraLine[] = [
 export const LATE_MEDIEVAL_ROUND13_LINKS: EraLink[] = [
   ...auray1364Links, ...logronoNajera1367Links, ...auxerreCravant1423Links,
 ];
+
+const homildon1402: EraEvent = {
+  id: 'homildon_1402',
+  date: '1402',
+  precision: 'year',
+  title: 'Battle of Homildon Hill',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England', 'Scotland'],
+  figures: ['henry_hotspur', 'archibald_earl_douglas', 'earl_of_northumberland_1402'],
+  note: 'Wikipedia dates the fight 14 September 1402. British Battles dates it 7 May 1402, so the year alone is kept. Wikipedia calls the ground Humbleton Hill, and British Battles calls it Homildon Hill. Both set the fight at Wooler in Northumberland. Strengths differ, so none is stated.',
+  mapNote: 'In 1402 the Earl of Northumberland and Henry Hotspur defeated a Scottish army under the Earl of Douglas at Wooler, and Douglas was captured.',
+  levels: {
+    primary: {
+      cause: 'Archibald, Earl of Douglas, brought a Scottish army into Northumberland in 1402, and an English force moved to meet those raiders as they turned for home.',
+      what: 'At Wooler, Henry Hotspur and the Earl of Northumberland defeated that army. Douglas was taken prisoner.',
+      consequence: 'Douglas had five wounds and had lost an eye. The raid ended with its leader in English hands.',
+    },
+    secondary: {
+      cause: 'A recent reverse on the border gave the Earl of Douglas his pretext for a punitive march into England. The column went as far as Newcastle and burned across the county. On the road back toward Scotland, Northumberland and his son Hotspur had soldiers waiting.',
+      what: 'Contact came at Wooler. Scottish infantry stood in tight ranks on Homildon Hill, where the ground favoured the defenders until the shooting began. English archers broke those ranks, and the men-at-arms then scattered what was left. Douglas was captured in the rout.',
+      consequence: 'The man who had led the invasion left the ground a captive, cut five times and missing an eye. The English commanders kept the field. A raid that had touched Newcastle did not return to Scotland as a formed host.',
+    },
+    university: {
+      cause: 'Scotland’s answer to the slaughter at Nesbit Moor was a retaliatory expedition under Archibald, fourth Earl of Douglas, the soldier on whom Albany’s administration depended. He crossed into England, pushed the wasting of the countryside as far as Newcastle, and only then swung back, burdened with loot, toward the border. Rather than pursue from a distant base, the Percy earl and Hotspur posted a northern host across the homeward road, so the returning column would have to fight before it reached Scottish ground.',
+      what: 'Wooler was where that interception happened. The invaders halted and arrayed themselves on the higher slope. Arrows into the packed ranks tore the formation apart, a small party that charged the archers was destroyed, and the main body, when it finally advanced, met fresh English men-at-arms and was routed. The Scottish commander fell into enemy hands there, bearing five wounds, one of them the loss of an eye.',
+      consequence: 'Captivity removed the raid’s general from the border war, and the nobles taken beside him left Scotland short of experienced captains. The Percy father and son were the English leaders who had closed the road. What 1402 decided at that Northumberland town was the failure of the invasion: a maimed prisoner instead of a successful return, and an English army still in possession of the ground at Wooler when the fighting stopped.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Homildon_Hill',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-homildon-hill/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const earlOfNorthumberland1402: EraFigure = {
+  id: 'earl_of_northumberland_1402',
+  name: 'Earl of Northumberland',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  note: 'Wikipedia names him Henry Percy, 1st Earl of Northumberland. British Battles calls him the Earl of Northumberland and Hotspur’s father, and does not print the personal name. He is that father in 1402, not the earl who died at Towton in 1461.',
+  bio: {
+    primary: 'The Earl of Northumberland, father of Henry Hotspur, led the English army that in 1402 defeated the Scots at Wooler and captured the Earl of Douglas.',
+    secondary: 'Northumberland commanded the northern force raised to intercept Douglas’s raiders on their way back from Newcastle. With Hotspur he brought that force to Wooler, where the Scottish column was broken and its earl taken. The life is the father who shared that command and that success.',
+    university: 'The Earl of Northumberland is the senior English commander at Wooler in 1402, and Hotspur served with him as his son. He assembled the army that barred the Scots after they had wasted the county as far as Newcastle, and he fought the action in which the Earl of Douglas was wounded five times, lost an eye, and was made a prisoner. His part in the battle is that interception on the road home and the victory which ended the raid before the column could regain Scotland.',
+  },
+  sources: homildon1402.sources,
+};
+
+const homildon1402Place: EraLine = {
+  id: 'homildon_1402_place',
+  name: 'Wooler',
+  from: '1402',
+  to: '1402',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'England',
+  summary: 'In 1402 the Earl of Northumberland and Henry Hotspur defeated the Earl of Douglas at Wooler, and Douglas was captured.',
+  waypoints: [
+    { name: 'Wooler', lat: 55.5458505, lng: -2.0147556 },
+  ],
+  sources: homildon1402.sources,
+};
+
+const homildon1402Links: EraLink[] = [
+  { lineId: 'homildon_1402_place', eventId: 'homildon_1402', at: 0 },
+];
+
+export const LATE_MEDIEVAL_ROUND14_EVENTS: EraEvent[] = [homildon1402];
+
+export const LATE_MEDIEVAL_ROUND14_FIGURES: EraFigure[] = [
+  earlOfNorthumberland1402, henryHotspur, archibaldEarlDouglas,
+];
+
+export const LATE_MEDIEVAL_ROUND14_LINES: EraLine[] = [homildon1402Place];
+
+export const LATE_MEDIEVAL_ROUND14_LINKS: EraLink[] = [...homildon1402Links];
 
