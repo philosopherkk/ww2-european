@@ -1149,6 +1149,7 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'masada_73_place', eventId: 'masada_73', at: 0 },
   { lineId: 'rome_410_place', eventId: 'rome_410', at: 0 },
   { lineId: 'antioch_272_place', eventId: 'antioch_272', at: 0 },
+  { lineId: 'palmyra_272_march', eventId: 'antioch_272', at: 0 },
   { lineId: 'palmyra_272_march', eventId: 'palmyra_272', at: 2 },
   { lineId: 'palmyra_272_march', eventId: 'emesa_272', at: 1 },
   { lineId: 'carnuntum_308_place', eventId: 'carnuntum_308', at: 0 },
