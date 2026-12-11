@@ -3915,3 +3915,325 @@ export const LATE_MEDIEVAL_ROUND19_LINES: EraLine[] = [
 export const LATE_MEDIEVAL_ROUND19_LINKS: EraLink[] = [
   ...boroughbridge1322Links, ...dunfermlinePerth1332Links, ...sempach1386Links,
 ];
+
+const stAlbans1455: EraEvent = {
+  id: 'st_albans_1455',
+  date: '1455-05-22',
+  precision: 'day',
+  title: 'First Battle of St Albans',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['richard_duke_of_york', 'earl_of_salisbury_1460', 'earl_of_warwick_1460', 'henry_vi', 'edmund_beaufort', 'lord_clifford_1455'],
+  note: 'Wikipedia and British Battles both date the fight 22 May 1455 and place it in the streets of St Albans in Hertfordshire. Both have the Yorkists at Royston on 20 May, and both bring the royal party from London to the city. The day that party left the capital is 21 May on the Wikipedia page only. Strengths differ. Wikipedia names Henry Percy as the Earl of Northumberland who fell. British Battles lists that earl among the dead and does not print the personal name. He is not the earl of 1402, and not the earl who died at Towton.',
+  mapNote: 'On 22 May 1455 King Henry VI’s army came from London to St Albans, where Richard, Duke of York, defeated it in the streets and the king was captured.',
+  levels: {
+    primary: {
+      cause: 'Richard, Duke of York, marched south with the Earls of Salisbury and Warwick to face King Henry VI and Edmund Beaufort, Duke of Somerset.',
+      what: 'On 22 May 1455 the struggle was fought through the streets of St Albans. York’s soldiers overcame the royal host, Somerset died there, and Henry VI was taken prisoner.',
+      consequence: 'The king remained with the Yorkist lords, and the duke who had stood for the crown at St Albans was dead.',
+    },
+    secondary: {
+      cause: 'Guidance of Henry VI had already ranged Richard, Duke of York, with the Neville earls of Salisbury and Warwick, against Edmund Beaufort. In May 1455 those lords came south in arms and wrote from Royston on the 20th. Henry VI, until then in London with Beaufort, brought the royal household out towards the Hertfordshire city where the companies would meet.',
+      what: 'The collision fell on 22 May 1455 inside St Albans, along lanes the royal soldiers tried to bar. York’s following forced those barriers. When the fighting stopped, Beaufort, the Earl of Northumberland and Lord Clifford were dead. Henry VI had been wounded and was held. The Yorkist lords kept the town and the monarch.',
+      consequence: 'Holding Henry VI, and the deaths of Beaufort, Northumberland and Clifford, left the Yorkist lords with the day’s outcome. The household that had marched from the capital lost the nobles who led it in the lanes. A town fight had moved the king out of his own company and into York’s keeping.',
+    },
+    university: {
+      cause: 'The quarrel behind this fight was a contest for direction of Henry VI’s government. Richard, Duke of York, acted with Richard Neville, Earl of Salisbury, and with Salisbury’s son Richard, Earl of Warwick. Opposite them stood Edmund Beaufort, Duke of Somerset, the noble nearest the king. By the middle of May 1455 York’s company was moving south. A message went from Royston on 20 May. The royal party, until then in the capital, set out for the same Hertfordshire city the Yorkists were approaching, so that the meeting would be at St Albans rather than on the open road.',
+      what: 'Combat on 22 May 1455 stayed inside St Albans. Royal soldiers reached the city first and tried to hold the lanes. York’s men came in from the east and broke that defence in the streets. Edmund Beaufort was slain. So were the Earl of Northumberland and Lord Clifford. Henry VI was wounded and then held. The day’s work was a town fight, with the monarch among the living captives and the three lords who had stiffened the royal side lying dead in the same streets.',
+      consequence: 'After the lanes fell quiet, Henry VI was no longer free to travel with Beaufort’s circle. York held the advantage of possessing the king’s person. The deaths of Somerset, Northumberland and Clifford removed the nobles who had formed the core of that household’s military leadership on the day. The result fixed on 22 May is a Yorkist win inside St Albans, a captive monarch, and three Lancastrian lords dead where the barriers had stood.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/First_Battle_of_St_Albans',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/wars-of-the-roses/first-battle-of-st-albans/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const bloreHeath1459: EraEvent = {
+  id: 'blore_heath_1459',
+  date: '1459-09-23',
+  precision: 'day',
+  title: 'Battle of Blore Heath',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['earl_of_salisbury_1460', 'lord_audley_1459'],
+  note: 'Wikipedia and British Battles both date the battle 23 September 1459. Both set it at Blore Heath, on the road between Newcastle-under-Lyme and Market Drayton, and both say Lord Audley was killed. Wikipedia spells him James Tuchet. British Battles spells him James Touchet. Each gives about 5,000 Yorkists and about 10,000 Lancastrians. The fight lay on the road between those two towns.',
+  mapNote: 'On 23 September 1459 the Earl of Salisbury’s Yorkists met Lord Audley’s Lancastrians at Blore Heath, between Newcastle-under-Lyme and Market Drayton, and Audley was killed.',
+  levels: {
+    primary: {
+      cause: 'The Earl of Salisbury was taking his Yorkist force south-west to join the Duke of York at Ludlow, and Lord Audley led Lancastrians sent to stop that march.',
+      what: 'On 23 September 1459 the two hosts met at Blore Heath, on the road between Newcastle-under-Lyme and Market Drayton. Salisbury’s men won, and Audley was killed.',
+      consequence: 'The heath stayed with the Yorkists, the Lancastrian captain was dead, and Salisbury’s road towards Ludlow was open again.',
+    },
+    secondary: {
+      cause: 'Queen Margaret had ordered Lord Audley to cut off the Earl of Salisbury before that earl could reach the Duke of York at Ludlow. Salisbury was already moving south-west through the Midlands. Audley drew up on the heath beside the road that runs from Newcastle-under-Lyme towards Market Drayton, and waited for the Yorkist column.',
+      what: 'The meeting was on 23 September 1459 at Blore Heath in Staffordshire, near the Shropshire town. A brook lay between the lines, and Audley’s men stood behind a hedge. Salisbury’s smaller company still attacked. The Lancastrian charge failed, Audley himself was killed, and the field remained with the earl who had been marching to Ludlow.',
+      consequence: 'Salisbury was free to continue towards the Duke of York, while the army sent to stop him had lost its commander. Audley’s death on the heath ended the interception. The Yorkist march to Ludlow went on, and the queen’s attempt to take Salisbury on that road had failed.',
+    },
+    university: {
+      cause: 'After the uneasy years that followed St Albans, the Earl of Salisbury still had to bring his retainers from the north to the Duke of York, who lay at Ludlow. Queen Margaret did not mean to let those two Yorkist forces join. She ordered Lord Audley, whose lands lay around Market Drayton, to intercept the column. Audley chose the open heath on the road between Newcastle-under-Lyme and that Shropshire town, so that Salisbury, approaching from the Newcastle side, would have to fight before he could pass.',
+      what: 'On 23 September 1459 the armies met at Blore Heath. Audley’s larger host held rising ground behind a hedge, with a brook in front, facing the direction of Newcastle-under-Lyme. Salisbury did not turn aside. His men crossed to the attack. The Lancastrian horse was driven back, intense fighting followed, and Lord Audley was killed on the heath. Command on that side passed to others, but the Yorkist earl kept the ground.',
+      consequence: 'The interception failed with its commander’s death. Salisbury camped near Market Drayton and then resumed the journey to Ludlow and the Duke of York. Queen Margaret’s order to stop him on that road had not been carried out. A cross was later set up near the spot where Audley fell. Blore Heath left a Yorkist column still moving south-west, a Lancastrian host beaten, and the lord who had waited on the heath dead between Newcastle-under-Lyme and Market Drayton.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Blore_Heath',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/wars-of-the-roses/battle-of-blore-heath/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const mortimersCross1461: EraEvent = {
+  id: 'mortimers_cross_1461',
+  date: '1461-02',
+  precision: 'month',
+  title: 'Battle of Mortimer’s Cross',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['edward_iv', 'owen_tudor', 'jasper_tudor'],
+  note: 'Wikipedia dates the battle 2 February 1461 and places it near Kingsland in Herefordshire. British Battles dates it 3 February 1461 and places it south-west of Ludlow. Only February 1461 is kept. Both name Mortimer’s Cross and the River Lugg. Kingsland is on the Wikipedia page only, and Ludlow is on the British Battles page only. Wikipedia says Owen Tudor was beheaded at Hereford. British Battles says he was executed.',
+  mapNote: 'In February 1461 Edward, Earl of March, defeated Jasper Tudor’s Lancastrians at Mortimer’s Cross on the River Lugg, and Owen Tudor was executed afterwards.',
+  levels: {
+    primary: {
+      cause: 'Edward, Earl of March, set out to meet a Lancastrian army commanded by Jasper Tudor, Earl of Pembroke, in which Jasper’s father, Owen Tudor, also served.',
+      what: 'In February 1461 Edward’s Yorkists broke that army at Mortimer’s Cross, beside the River Lugg. Owen Tudor was taken and afterwards executed.',
+      consequence: 'The Lancastrian column did not pass the crossing, and the elder Tudor did not survive his capture.',
+    },
+    secondary: {
+      cause: 'Jasper Tudor, Earl of Pembroke, brought a Lancastrian force in which his father Owen Tudor and the Earl of Wiltshire also served. Edward, Earl of March, moved forward to intercept that army. The ground of the meeting was Mortimer’s Cross, where the road comes to the River Lugg.',
+      what: 'The battle was in February 1461. Edward’s soldiers defeated the Lancastrians at the crossing. As the sun rose, three suns were seen, and the sight alarmed his men. Owen Tudor was among the leaders taken, and he was later put to death. Jasper’s command did not carry the field.',
+      consequence: 'A Yorkist success at Mortimer’s Cross stopped the column Owen and Jasper had led. Owen’s execution removed the elder Tudor from the war. Edward, Earl of March, kept the victory on the Lugg, and the Lancastrian march he had gone out to bar did not get past him.',
+    },
+    university: {
+      cause: 'Edward, Earl of March, was the Yorkist commander who went to meet a Lancastrian army under Jasper Tudor, Earl of Pembroke. Owen Tudor, Jasper’s father, was with that host, and so was the Earl of Wiltshire. Edward moved forward and intercepted them at Mortimer’s Cross, on the River Lugg. The place of the fight is Mortimer’s Cross on the River Lugg, in February 1461. He chose to fight them there rather than let the column pass unopposed.',
+      what: 'February 1461 is the month the fight at Mortimer’s Cross keeps. Edward arrayed his men by the Lugg. Before the clash, a parhelion showed three suns and frightened the Yorkist ranks. The battle itself went to Edward. The Lancastrian host was broken at the crossing. Owen Tudor was among the leaders taken on the field. He was executed after the defeat, while the day’s victory remained with the Earl of March.',
+      consequence: 'Mortimer’s Cross left Edward’s army in possession and the Lancastrian column from the west broken. Owen Tudor, taken on the field, did not live long after the rout: execution followed the capture. Jasper Tudor had commanded and had not won. The political sequel, a crown for Edward, lies beyond this month. What February settled is the defeat on the Lugg and the death of Owen Tudor after it.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Mortimer%27s_Cross',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/wars-of-the-roses/battle-of-mortimers-cross/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const henryVi: EraFigure = {
+  id: 'henry_vi',
+  name: 'King Henry VI',
+  role: 'ruler',
+  country: 'England',
+  allegiance: 'Lancaster',
+  note: 'Wikipedia and British Battles both call him King Henry VI, place him with the Lancastrian army at St Albans on 22 May 1455, and record that the Yorkists captured him. Both also say he was wounded.',
+  bio: {
+    primary: 'King Henry VI commanded the Lancastrian army at St Albans on 22 May 1455, was defeated by Richard, Duke of York, and was captured.',
+    secondary: 'Henry VI was the Lancastrian king whose household met the Yorkist lords in the Hertfordshire city. He had come from London with Edmund Beaufort. On 22 May 1455 the fighting in the streets went against his soldiers. He was wounded and taken, so the day ended with the monarch in his enemies’ keeping rather than beside his own duke.',
+    university: 'Henry VI is the king present at the First Battle of St Albans. Richard, Duke of York, with the Neville earls, had come south against the influence of Edmund Beaufort, Duke of Somerset. The royal company left the capital and entered the city, where the struggle was fought along the lanes on 22 May 1455. York’s side won. Henry was wounded in that fight and then held. His part is the crown that left London, the loss inside the town, and the captivity that followed once Somerset was dead beside him.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/First_Battle_of_St_Albans',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/wars-of-the-roses/first-battle-of-st-albans/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const edmundBeaufort: EraFigure = {
+  id: 'edmund_beaufort',
+  name: 'Edmund Beaufort, Duke of Somerset',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Lancaster',
+  note: 'Wikipedia calls him Edmund Beaufort, Duke of Somerset, and says he commanded the royal army. British Battles calls him Edmund Beaufort, Second Duke of Somerset, and lists him among the senior commanders killed. He is not the Duke of Somerset who commanded at Towton in 1461.',
+  bio: {
+    primary: 'Edmund Beaufort, Duke of Somerset, led the royal side against Richard, Duke of York, at St Albans on 22 May 1455, and was killed.',
+    secondary: 'Beaufort was the duke beside Henry VI when York, Salisbury and Warwick came south in arms. The royal household left London and stood in the Hertfordshire city. On 22 May 1455 the street fight went to the Yorkists. Beaufort died there, with the Earl of Northumberland and Lord Clifford. His life is the noble who met that advance and did not survive it.',
+    university: 'Edmund Beaufort is the Duke of Somerset at St Albans, a different man from the duke who later commanded at Towton. He stood with Henry VI against Richard, Duke of York, and against the Neville earls who marched south in May 1455. The royal party came from the capital into the city. On 22 May the struggle in the lanes ended in a Yorkist success. Beaufort was killed, and Northumberland and Clifford fell with him. His part is the command on the king’s side and a death in the streets that left Henry a captive.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/First_Battle_of_St_Albans',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/wars-of-the-roses/first-battle-of-st-albans/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const lordClifford1455: EraFigure = {
+  id: 'lord_clifford_1455',
+  name: 'Lord Clifford',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Lancaster',
+  note: 'Wikipedia says Lord Clifford fell during the rout. British Battles says he was killed in the street fighting, and lists him with Somerset and Northumberland. Neither page prints a personal name.',
+  bio: {
+    primary: 'Lord Clifford commanded royal troops in the streets of St Albans on 22 May 1455 and was killed when the Yorkist army broke through.',
+    secondary: 'Clifford was one of the Lancastrian nobles with Henry VI and Edmund Beaufort inside St Albans. He had men on the barriers in the lanes. On 22 May 1455 Richard, Duke of York’s soldiers forced that defence. Clifford was killed before the fighting ended. His life is the lord who held a street and died when the Yorkists took the town.',
+    university: 'Lord Clifford is a royal commander at the First Battle of St Albans, named without a personal name in either telling. He served with Henry VI and Edmund Beaufort when the household came from London and tried to hold the city. On 22 May 1455 the struggle was in the lanes. York’s men broke the barriers. Clifford was killed, as were Somerset and the Earl of Northumberland. His part is that stand in the streets and his death in the same defeat that left the king a captive of the Yorkist lords.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/First_Battle_of_St_Albans',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/wars-of-the-roses/first-battle-of-st-albans/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const lordAudley1459: EraFigure = {
+  id: 'lord_audley_1459',
+  name: 'Lord Audley',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Lancaster',
+  note: 'Wikipedia spells him James Tuchet, Baron Audley. British Battles spells him James Touchet, Lord Audley. Both say he commanded the Lancastrian army at Blore Heath on 23 September 1459 and was killed.',
+  bio: {
+    primary: 'Lord Audley led the Lancastrian army that tried to stop the Earl of Salisbury at Blore Heath on 23 September 1459, and was killed.',
+    secondary: 'Audley was the noble Queen Margaret sent to cut the Earl of Salisbury off from Ludlow. He drew his men up at Blore Heath, on the road between Newcastle-under-Lyme and Market Drayton. On 23 September 1459 Salisbury’s Yorkists defeated that host. Audley died on the heath. His life is the commander of the interception and the death that ended it.',
+    university: 'Lord Audley is the Lancastrian commander at Blore Heath. His estates lay around Market Drayton, and Queen Margaret ordered him to prevent the Earl of Salisbury from joining the Duke of York at Ludlow. He posted his army on the heath beside the Newcastle-under-Lyme road and waited. On 23 September 1459 Salisbury attacked. The larger Lancastrian force was beaten, and Audley was killed in the fighting. His part is that attempt to bar the road and his death on the ground where the two hosts met.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Blore_Heath',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/wars-of-the-roses/battle-of-blore-heath/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const owenTudor: EraFigure = {
+  id: 'owen_tudor',
+  name: 'Owen Tudor',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Lancaster',
+  note: 'Wikipedia says Owen Tudor was captured and beheaded at Hereford. British Battles says the senior Lancastrians taken in the battle were executed, including Owen Tudor, father of Jasper Tudor. The place of the execution is not in both, so it is not stated.',
+  bio: {
+    primary: 'Owen Tudor fought at Mortimer’s Cross in February 1461 in the Lancastrian army of his son Jasper, was defeated by Edward, Earl of March, and was executed.',
+    secondary: 'The elder Tudor stood in the host his son had raised for the Lancastrian king, with the Earl of Wiltshire also named on that side. Edward brought the column to battle where a road meets the Lugg. The Yorkists won the ground. Owen was among the leaders taken, and he was put to death once the field was lost. What remains of him here is that presence in the beaten host and the penalty that followed it.',
+    university: 'Owen Tudor is the Lancastrian leader executed after Mortimer’s Cross. He was Jasper’s father and was with the army Jasper, Earl of Pembroke, commanded, the Earl of Wiltshire being named on that side as well. Edward, Earl of March, fought them by the River Lugg in February 1461 and won. Owen was among the senior men taken. Execution followed. His part is that place in the defeated host and the death after the capture, not a further campaign.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Mortimer%27s_Cross',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/wars-of-the-roses/battle-of-mortimers-cross/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const jasperTudor: EraFigure = {
+  id: 'jasper_tudor',
+  name: 'Jasper Tudor, Earl of Pembroke',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Lancaster',
+  note: 'Wikipedia calls him Jasper, Earl of Pembroke, and Owen Tudor’s son. British Battles calls him Jasper Tudor, Earl of Pembroke, and says he commanded the Lancastrian army. Neither says he was killed at Mortimer’s Cross.',
+  bio: {
+    primary: 'Jasper Tudor, Earl of Pembroke, commanded the Lancastrian army that Edward, Earl of March, defeated at Mortimer’s Cross in February 1461.',
+    secondary: 'Jasper led the Lancastrian host in which his father Owen Tudor also fought, with the Earl of Wiltshire named beside them. Edward, Earl of March, met that host at Mortimer’s Cross on the River Lugg. In February 1461 the Yorkists won. Jasper’s command did not hold the crossing. His life is the earl who brought the army to the Lugg and lost the fight.',
+    university: 'Pembroke is the title Jasper Tudor carried when he headed the Lancastrian soldiers in this February action. Owen, his father, served in that company, and Wiltshire is listed with them. The Earl of March barred their way at the Lugg crossing. Yorkist arms carried the day. The father was afterwards put to death. Jasper’s part is the leadership of a host that could not hold Mortimer’s Cross against Edward, and the defeat that left the crossing in Yorkist hands.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Mortimer%27s_Cross',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/wars-of-the-roses/battle-of-mortimers-cross/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const londonStAlbans1455: EraLine = {
+  id: 'london_st_albans_1455',
+  name: 'London to St Albans',
+  from: '1455-05-22',
+  to: '1455-05-22',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'England',
+  summary: 'On 22 May 1455 King Henry VI’s army came from London to St Albans, where Richard, Duke of York, defeated it in the streets and the king was captured.',
+  waypoints: [
+    { name: 'London', lat: 51.5156177, lng: -0.0919983 },
+    { name: 'St Albans', lat: 51.7530510, lng: -0.3379675 },
+  ],
+  sources: stAlbans1455.sources,
+};
+
+const londonStAlbans1455Links: EraLink[] = [
+  { lineId: 'london_st_albans_1455', eventId: 'st_albans_1455', at: 0 },
+  { lineId: 'london_st_albans_1455', eventId: 'st_albans_1455', at: 1 },
+];
+
+const newcastleDrayton1459: EraLine = {
+  id: 'newcastle_drayton_1459',
+  name: 'Newcastle-under-Lyme to Market Drayton',
+  from: '1459-09-23',
+  to: '1459-09-23',
+  domain: 'land',
+  routeKind: 'corridor',
+  mover: 'England',
+  summary: 'On 23 September 1459 the Earl of Salisbury’s Yorkists met Lord Audley’s Lancastrians at Blore Heath, between Newcastle-under-Lyme and Market Drayton, and Audley was killed.',
+  waypoints: [
+    { name: 'Newcastle-under-Lyme', lat: 53.0102824, lng: -2.2261012 },
+    { name: 'Market Drayton', lat: 52.9045385, lng: -2.4918410 },
+  ],
+  sources: bloreHeath1459.sources,
+};
+
+const newcastleDrayton1459Links: EraLink[] = [
+  { lineId: 'newcastle_drayton_1459', eventId: 'blore_heath_1459', at: 0 },
+  { lineId: 'newcastle_drayton_1459', eventId: 'blore_heath_1459', at: 1 },
+];
+
+export const LATE_MEDIEVAL_ROUND20_EVENTS: EraEvent[] = [
+  stAlbans1455, bloreHeath1459, mortimersCross1461,
+];
+
+export const LATE_MEDIEVAL_ROUND20_FIGURES: EraFigure[] = [
+  henryVi, edmundBeaufort, lordClifford1455, lordAudley1459, owenTudor, jasperTudor,
+];
+
+export const LATE_MEDIEVAL_ROUND20_LINES: EraLine[] = [
+  londonStAlbans1455, newcastleDrayton1459,
+];
+
+export const LATE_MEDIEVAL_ROUND20_LINKS: EraLink[] = [
+  ...londonStAlbans1455Links, ...newcastleDrayton1459Links,
+];

@@ -75,6 +75,10 @@ import {
   LATE_MEDIEVAL_ROUND19_FIGURES,
   LATE_MEDIEVAL_ROUND19_LINES,
   LATE_MEDIEVAL_ROUND19_LINKS,
+  LATE_MEDIEVAL_ROUND20_EVENTS,
+  LATE_MEDIEVAL_ROUND20_FIGURES,
+  LATE_MEDIEVAL_ROUND20_LINES,
+  LATE_MEDIEVAL_ROUND20_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -472,6 +476,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND19_LINES,
       figures: [...LATE_MEDIEVAL_ROUND19_FIGURES, edwardIi],
       links: LATE_MEDIEVAL_ROUND19_LINKS,
+    },
+    {
+      id: 'st-albans-blore-mortimer',
+      title: 'St Albans, Blore Heath, and Mortimer’s Cross',
+      monthLabel: 'May 1455 – February 1461',
+      events: LATE_MEDIEVAL_ROUND20_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND20_LINES,
+      figures: LATE_MEDIEVAL_ROUND20_FIGURES,
+      links: LATE_MEDIEVAL_ROUND20_LINKS,
     },
   ] as EraEpisode[],
 };
