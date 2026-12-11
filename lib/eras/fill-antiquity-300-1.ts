@@ -532,8 +532,8 @@ export const panormus250: EraEvent = {
   fronts: ['italy'],
   countries: ['Roman Republic', 'Carthage'],
   figures: ['lucius_caecilius_metellus'],
-  note: 'Wikipedia dates the battle to late summer 250 BC, calls Hasdrubal the son of Hanno, equates Panormus with modern Palermo, and prints legion and elephant figures. Livius places the defeat under the year 250, names Metellus and Hasdrubal at Panormus, and lists L. Caecilius L.f. Metellus as a consul of 251. Livius does not print Palermo. A city row for Palermo was not used, because that modern name is not in both accounts.',
-  mapNote: 'Panormus is the city in Sicily where Metellus defeated Hasdrubal in 250 BCE, during the First Punic War.',
+  note: 'Wikipedia dates the battle to late summer 250 BC, calls Hasdrubal the son of Hanno, and places it at Panormus, present-day Palermo. The 1911 account of Palermo gives the Latin name Panormus. Livius places the defeat under the year 250, names Metellus and Hasdrubal at Panormus, and lists L. Caecilius L.f. Metellus as a consul of 251. Livius does not print Palermo. Legion and elephant figures are on the Wikipedia page. The city marked is Palermo.',
+  mapNote: 'Panormus, the Sicilian city now called Palermo, is where Lucius Caecilius Metellus defeated Hasdrubal in 250 BC.',
   levels: {
     primary: {
       cause: 'In 250 BCE the First Punic War was still being fought in Sicily, and Rome and Carthage met at Panormus.',
@@ -542,7 +542,7 @@ export const panormus250: EraEvent = {
     },
     secondary: {
       cause: 'The First Punic War had commenced in 264 BCE, and in 250 BCE Rome and Carthage were still opposed in Sicily. Panormus was a city of that island. Hasdrubal led the Carthaginian force that came against it. Lucius Caecilius Metellus was the Roman commander who faced him at the city.',
-      what: 'Metellus defeated Hasdrubal at Panormus in 250 BCE. The fight belongs to the First Punic War, and it was fought in Sicily. Rome{AP}s commander carried the day at the city. The result is a Roman victory over Hasdrubal at Panormus, with Metellus in command.',
+      what: 'Metellus defeated Hasdrubal at Panormus in 250 BCE. The fight belongs to the First Punic War, and it was fought in Sicily. Rome’s commander carried the day at the city. The result is a Roman victory over Hasdrubal at Panormus, with Metellus in command.',
       consequence: 'The Carthaginian leader did not win at Panormus. Metellus had defeated him, and Rome could count a victory in Sicily in 250 BCE. The war that began in 264 BCE continued after this defeat. The city itself had seen the Roman side prevail.',
     },
     university: {
@@ -554,6 +554,7 @@ export const panormus250: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Panormus', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Palermo', publisher: '1911 Encyclopaedia Britannica' },
   ],
 };
 
@@ -964,8 +965,8 @@ export const agrigentum262: EraEvent = {
   fronts: ['italy'],
   countries: ['Roman Republic', 'Carthage'],
   figures: ['lucius_postumius_megellus', 'quintus_mamilius_vitulus', 'hannibal_agrigentum', 'hanno_ecnomus'],
-  note: 'Wikipedia dates the battle to 262 BC, calls the defender Hannibal Gisco, son of Gisgo, and the city modern Agrigento, and says the Romans occupied Agrigentum after forcing Hanno to retreat. Livius puts the siege under the consuls of 262, L. Postumius Megellus and Q. Mamilius Vitulus, with Hannibal defending Acragas, and puts the defeat of Hanno and the fall of the city in 261. The Loeb Polybius names Lucius Postumius and Quintus Mamilius, the shutting of the Carthaginians within the walls, and Hannibal stealing out by night. Troop numbers, the sale of the population, and the claim that this was the first pitched battle of the war are on the Wikipedia page. The fall year 261 is the Livius chronology. The city marked is Agrigento.',
-  mapNote: 'Agrigentum, the city now called Agrigento, is where Rome besieged Hannibal in 262 BC and took the place after Hanno’s relief army was beaten.',
+  note: 'Wikipedia dates the battle to 262 BC, calls the defender Hannibal Gisco, son of Gisgo, and the city modern Agrigento, and says Hanno concentrated at Heraclea Minoa before marching on the siege. Livius puts the siege under the consuls of 262, L. Postumius Megellus and Q. Mamilius Vitulus, with Hannibal defending Acragas, and puts the defeat of Hanno and the fall of the city in 261. The same Livius place article says Hanno used Heraclea Minoa in the war for Acragas, citing Polybius. The Loeb Polybius has Hanno concentrate his troops at Heraclea, then names Lucius Postumius and Quintus Mamilius, the shutting of the Carthaginians within the walls, and Hannibal stealing out by night. The Wikipedia place article gives the Italian name Eraclea Minoa, in the comune of Cattolica Eraclea. Troop numbers, the sale of the population, and the claim that this was the first pitched battle of the war are on the Wikipedia page. The fall year 261 is the Livius chronology. Herbesus is named between the two towns and has no modern name in these accounts.',
+  mapNote: 'Hanno brought his relief army from Heraclea Minoa to Agrigentum, now Agrigento, in 262 BC, and Rome took the city after he was beaten.',
   levels: {
     primary: {
       cause: 'In 262 BC, during the First Punic War, Rome and Carthage were fighting in Sicily, and the consuls closed on the city of Agrigentum.',
@@ -988,6 +989,8 @@ export const agrigentum262: EraEvent = {
     { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius' },
     { url: 'https://www.livius.org/articles/place/acragas-agrigento/', publisher: 'Livius' },
     { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1*.html', publisher: 'Loeb Classical Library' },
+    { url: 'https://www.livius.org/articles/place/heraclea-minoa/', publisher: 'Livius' },
+    { url: 'https://en.wikipedia.org/wiki/Heraclea_Minoa', publisher: 'Wikipedia' },
   ],
 };
 
@@ -1036,8 +1039,8 @@ export const drepana249: EraEvent = {
   fronts: ['mediterranean'],
   countries: ['Roman Republic', 'Carthage'],
   figures: ['publius_claudius_pulcher', 'adherbal'],
-  note: 'Wikipedia places the naval battle in 249 BC off Drepana, modern Trapani, between Adherbal and Publius Claudius Pulcher, and says the Roman fleet sailed by night from the siege of Lilybaeum, modern Marsala. Livius says P. Claudius Pulcher lost the battle off Drepana in 249. The Loeb Polybius has Pulcher leave the siege of Lilybaeum to attack Drepana, and Adherbal lead his ships out at daybreak. ToposText equates Drepanum with Trapani and says the Romans were defeated by Aderbal near Drepana in the summer of 249 B.C. Ship counts and the night sailing are not in every account. Marsala is named on the Wikipedia page, and the Polybius page does not equate Lilybaeum with Marsala, so that departure town was not marked. The city marked is Trapani.',
-  mapNote: 'Drepana, the port now called Trapani, is where Adherbal defeated Publius Claudius Pulcher’s fleet in 249 BC.',
+  note: 'Wikipedia places the naval battle in 249 BC off Drepana, modern Trapani, between Adherbal and Publius Claudius Pulcher, and says the Roman fleet sailed by night from the siege of Lilybaeum, modern Marsala. Livius says P. Claudius Pulcher lost the battle off Drepana in 249. The Loeb Polybius has Pulcher leave the siege of Lilybaeum to attack Drepana, and Adherbal lead his ships out at daybreak. The 1911 account of Marsala says the town occupies the site of Lilybaeum. ToposText equates Drepanum with Trapani and says the Romans were defeated by Aderbal near Drepana in the summer of 249 B.C. Ship counts and the night sailing are not in every account.',
+  mapNote: 'Drepana, the port now called Trapani, is where Adherbal defeated Publius Claudius Pulcher in 249 BC, after the Roman fleet sailed from Lilybaeum, now Marsala.',
   levels: {
     primary: {
       cause: 'In 249 BC, during the First Punic War, the consul Publius Claudius Pulcher took the Roman fleet from the siege of Lilybaeum to attack Drepana.',
@@ -1060,6 +1063,7 @@ export const drepana249: EraEvent = {
     { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius' },
     { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1*.html', publisher: 'Loeb Classical Library' },
     { url: 'https://topostext.org/place/380125UDre', publisher: 'ToposText' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marsala', publisher: '1911 Encyclopaedia Britannica' },
   ],
 };
 
@@ -1220,17 +1224,33 @@ const ipsus301Place: EraLine = {
   sources: ipsus301.sources,
 };
 
-const agrigentum262Place: EraLine = {
-  id: 'agrigentum_262_place',
-  name: 'Agrigentum',
+const agrigentum262March: EraLine = {
+  id: 'agrigentum_262_march',
+  name: 'Heraclea Minoa to Agrigentum',
   from: '-262',
   to: '-262',
   domain: 'land',
+  mover: 'Carthage',
+  routeKind: 'march',
+  summary: 'In 262 BC Hanno gathered his relief army at Heraclea Minoa, marched on Agrigentum, now Agrigento, and was beaten outside the city.',
+  waypoints: [
+    { name: 'Eraclea Minoa', lat: 37.3929767, lng: 13.2906854 },
+    { name: 'Agrigento', lat: 37.3122991, lng: 13.5746500 },
+  ],
+  sources: agrigentum262.sources,
+};
+
+const panormus250Place: EraLine = {
+  id: 'panormus_250_place',
+  name: 'Panormus',
+  from: '-250',
+  to: '-250',
+  domain: 'land',
   mover: 'Roman Republic',
   routeKind: 'site',
-  summary: 'In 262 BC the Roman consuls besieged Agrigentum, beat Hanno’s relief army, and took the city now called Agrigento.',
-  waypoints: [{ name: 'Agrigento', lat: 37.3122991, lng: 13.5746500 }],
-  sources: agrigentum262.sources,
+  summary: 'In 250 BC Lucius Caecilius Metellus defeated Hasdrubal at Panormus, the Sicilian city now called Palermo.',
+  waypoints: [{ name: 'Palermo', lat: 38.1112268, lng: 13.3524434 }],
+  sources: panormus250.sources,
 };
 
 const tunes255Place: EraLine = {
@@ -1246,23 +1266,27 @@ const tunes255Place: EraLine = {
   sources: tunes255.sources,
 };
 
-const drepana249Place: EraLine = {
-  id: 'drepana_249_place',
-  name: 'Drepana',
+const drepana249March: EraLine = {
+  id: 'drepana_249_march',
+  name: 'Lilybaeum to Drepana',
   from: '-249',
   to: '-249',
   domain: 'sea',
-  mover: 'Carthage',
-  routeKind: 'site',
-  summary: 'In 249 BC Adherbal led the Carthaginian fleet out of Drepana, now Trapani, and defeated Publius Claudius Pulcher.',
-  waypoints: [{ name: 'Trapani', lat: 38.0173961, lng: 12.5160225 }],
+  mover: 'Roman Republic',
+  routeKind: 'march',
+  summary: 'In 249 BC Publius Claudius Pulcher sailed from Lilybaeum, now Marsala, to Drepana, now Trapani, and Adherbal defeated him there.',
+  waypoints: [
+    { name: 'Marsala', lat: 37.7979221, lng: 12.4342091 },
+    { name: 'Trapani', lat: 38.0173961, lng: 12.5160225 },
+  ],
   sources: drepana249.sources,
 };
 
 export const ANTIQUITY_300_1_LINES: EraLine[] = [
-  agrigentum262Place,
+  agrigentum262March,
+  panormus250Place,
   tunes255Place,
-  drepana249Place,
+  drepana249March,
   carthage146Place,
   ipsus301Place,
   cannae216Place,
@@ -1275,9 +1299,12 @@ export const ANTIQUITY_300_1_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_300_1_LINKS: EraLink[] = [
-  { lineId: 'agrigentum_262_place', eventId: 'agrigentum_262', at: 0 },
+  { lineId: 'agrigentum_262_march', eventId: 'agrigentum_262', at: 0 },
+  { lineId: 'agrigentum_262_march', eventId: 'agrigentum_262', at: 1 },
+  { lineId: 'panormus_250_place', eventId: 'panormus_250', at: 0 },
   { lineId: 'tunes_255_place', eventId: 'tunes_255', at: 0 },
-  { lineId: 'drepana_249_place', eventId: 'drepana_249', at: 0 },
+  { lineId: 'drepana_249_march', eventId: 'drepana_249', at: 0 },
+  { lineId: 'drepana_249_march', eventId: 'drepana_249', at: 1 },
   { lineId: 'carthage_146_place', eventId: 'carthage_146', at: 0 },
   { lineId: 'ipsus_301_place', eventId: 'ipsus_301', at: 0 },
   { lineId: 'cannae_216_place', eventId: 'cannae_216', at: 0 },

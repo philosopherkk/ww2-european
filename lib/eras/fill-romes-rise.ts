@@ -1157,8 +1157,8 @@ export const colline82: EraEvent = {
   fronts: ['italy'],
   countries: ['Roman Republic', 'Samnites'],
   figures: ['lucius_cornelius_sulla'],
-  note: 'Wikipedia dates the fight to 1 November 82 BC and names the place Porta Collina, on the north-eastern side of Rome. The 1911 life puts the rout of Pontius Telesinus at Rome in 82, in the same year as the victory near Praeneste. Plutarch has the Samnite camp nine furlongs from that entrance, Crassus successful on the right, and Sulla’s left driven into camp, then the greater part of the enemy destroyed. Wikipedia has the prisoners killed in the Villa Publica. Plutarch has six thousand killed in the circus while the senate met in the temple of Bellona. Those places are not the same, so neither killing-ground is asserted. The November day is Wikipedia’s alone.',
-  mapNote: 'Porta Collina, on the north-eastern side of Rome, where Sulla routed the Samnite army of Pontius Telesinus in 82 BC and took control of the city.',
+  note: 'Wikipedia dates the fight to 1 November 82 BC and names the place Porta Collina, on the north-eastern side of Rome. It sends Pontius Telesinus from the siege of Praeneste, which it equates with Palestrina, on a night march towards Rome. The 1911 life equates Praeneste with modern Palestrina, puts Sulla’s victory over the younger Marius near that town, and then his march upon Rome, where he routed Telesinus at the Colline gate in 82. Plutarch has Telesinus break camp by night after failing to relieve Praeneste, and march against Rome, camping nine furlongs from the Colline gate. Wikipedia has the prisoners killed in the Villa Publica. Plutarch has six thousand killed in the circus while the senate met in the temple of Bellona. Those places are not the same, so neither killing-ground is asserted. The November day is Wikipedia’s alone.',
+  mapNote: 'Pontius Telesinus left the siege of Praeneste, now Palestrina, and marched on Rome, where Sulla routed him at Porta Collina in 82 BC.',
   levels: {
     primary: {
       cause: 'In 82 BC a Samnite army under Pontius Telesinus marched on Rome while Sulla was campaigning in Italy against the Marian party.',
@@ -1192,16 +1192,19 @@ export const colline82: EraEvent = {
   ],
 };
 
-const colline82Place: EraLine = {
-  id: 'colline_82_place',
-  name: 'Porta Collina',
+const colline82March: EraLine = {
+  id: 'colline_82_march',
+  name: 'Praeneste to Rome',
   from: '-82',
   to: '-82',
   domain: 'land',
-  routeKind: 'site',
-  mover: 'Roman Republic',
-  summary: 'In 82 BC Lucius Cornelius Sulla routed Pontius Telesinus at Porta Collina, on the north-eastern side of Rome.',
-  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  routeKind: 'march',
+  mover: 'Samnites',
+  summary: 'In 82 BC Pontius Telesinus left the siege of Praeneste, now Palestrina, marched on Rome, and was routed by Sulla at Porta Collina.',
+  waypoints: [
+    { name: 'Palestrina', lat: 41.8389656, lng: 12.8912487 },
+    { name: 'Rome', lat: 41.8933203, lng: 12.4829321 },
+  ],
   sources: colline82.sources,
 };
 
@@ -1507,7 +1510,7 @@ export const ROMES_RISE_EVENTS: EraEvent[] = [munda45, dyrrhachium48, zela47, at
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82Place, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
+export const ROMES_RISE_LINES: EraLine[] = [dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -1516,7 +1519,8 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'athens_86_place', eventId: 'athens_86', at: 0 },
   { lineId: 'aquae_sextiae_102_place', eventId: 'aquae_sextiae_102', at: 0 },
   { lineId: 'vercellae_101_place', eventId: 'vercellae_101', at: 0 },
-  { lineId: 'colline_82_place', eventId: 'colline_82', at: 0 },
+  { lineId: 'colline_82_march', eventId: 'colline_82', at: 0 },
+  { lineId: 'colline_82_march', eventId: 'colline_82', at: 1 },
   { lineId: 'mutina_43_place', eventId: 'mutina_43', at: 0 },
   { lineId: 'ilipa_206_place', eventId: 'ilipa_206', at: 0 },
   { lineId: 'arausio_105_place', eventId: 'arausio_105', at: 0 },
