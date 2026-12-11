@@ -3604,3 +3604,314 @@ export const LATE_MEDIEVAL_ROUND18_LINKS: EraLink[] = [
   ...otterburn1388Links, ...londonNorthampton1460Links, ...wakefield1460Links,
 ];
 
+
+const boroughbridge1322: EraEvent = {
+  id: 'boroughbridge_1322',
+  date: '1322-03-16',
+  precision: 'day',
+  title: 'Battle of Boroughbridge',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['edward_ii', 'andrew_harclay', 'thomas_of_lancaster'],
+  note: 'Wikipedia calls the royal commander Sir Andrew Harclay and places the fight near Boroughbridge, north-west of York. History of War calls him Andrew Harclay. Both date the battle 16 March 1322, name Thomas, Earl of Lancaster, as the rebel leader, record his defeat, and record his execution afterwards. Strengths differ, so none is stated.',
+  mapNote: 'On 16 March 1322 Andrew Harclay’s royal army defeated Thomas, Earl of Lancaster, at Boroughbridge, and Lancaster was executed afterwards.',
+  levels: {
+    primary: {
+      cause: 'Thomas, Earl of Lancaster, led barons opposed to King Edward II and was drawing his men north. Andrew Harclay brought royal soldiers to Boroughbridge to stop that column.',
+      what: 'On 16 March 1322 Harclay’s force defeated Lancaster’s army at Boroughbridge. The earl was executed after the fighting ended.',
+      consequence: 'The rebel earl was dead, and the army he had led against Edward II had lost at Boroughbridge.',
+    },
+    secondary: {
+      cause: 'Edward II’s cousin, Thomas, Earl of Lancaster, stood at the head of the lords who resisted the crown. In the days before the battle those rebels were moving north, away from the king, rather than closing with the royal army. Andrew Harclay led soldiers loyal to Edward and met that column at Boroughbridge.',
+      what: 'The date of the action was 16 March 1322, and the ground was Boroughbridge. Harclay’s loyal troops defeated the rebel army Lancaster had brought there. Once the engagement was over, the earl was executed, so the rising lost both the field and the man who had led it.',
+      consequence: 'Edward II’s side kept Boroughbridge, and Lancaster did not live to rally another host. Execution after the defeat removed the cousin who had given the revolt its noble leader. The king’s soldiers were the force left in possession when that earl was dead.',
+    },
+    university: {
+      cause: 'Thomas, Earl of Lancaster, was Edward II’s cousin and the noble who led resistance to the king. In March 1322 the followers still with him were moving north and away from the royal army, not closing the distance. Andrew Harclay met that movement with troops loyal to Edward and brought them to Boroughbridge, where the road the rebels were taking could be barred. The fight did not begin as a siege or as a chase across the whole kingdom. It began because a loyal commander stood in the path of a column that was trying to leave the king behind. Boroughbridge is the town where that path was closed and the two forces had to meet.',
+      what: 'On 16 March 1322 Harclay’s loyal soldiers and Lancaster’s rebels fought at Boroughbridge. The king’s men won the action. Lancaster, who had led the opposition, was not left alive to repair the loss: he was executed after the battle. The result is therefore both a battlefield defeat and the death of the earl who had given the rising its head. Edward II’s authority faced that day without this cousin still in arms against him.',
+      consequence: 'The political effect of Boroughbridge was the removal of Thomas, Earl of Lancaster, from the struggle against Edward II. A rebel army had been defeated on 16 March 1322, and the noble who commanded it was afterwards put to death. Harclay’s loyal troops were the soldiers who had won the ground. With Lancaster dead, the rising no longer had the cousin of the king at its head, and the royal side held the town where the column had been stopped. The reign continued with that opponent gone.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Boroughbridge',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_boroughbridge.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const andrewHarclay: EraFigure = {
+  id: 'andrew_harclay',
+  name: 'Andrew Harclay',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  note: 'Wikipedia calls him Sir Andrew Harclay. History of War calls him Andrew Harclay. Both say he led the troops loyal to Edward II who defeated Thomas, Earl of Lancaster, at Boroughbridge on 16 March 1322.',
+  bio: {
+    primary: 'Andrew Harclay led the royal army that on 16 March 1322 defeated Thomas, Earl of Lancaster, at Boroughbridge.',
+    secondary: 'Harclay commanded soldiers loyal to Edward II and brought them against Lancaster’s rebels, who were moving north away from the king. On 16 March 1322 he defeated that army at Boroughbridge. The earl was executed after the loss. Harclay’s part is the loyal command that stopped the column and won the fight.',
+    university: 'Andrew Harclay is the royal commander at Boroughbridge. He did not wear the crown. He led the troops who stayed with Edward II and placed them on the road Thomas, Earl of Lancaster, was using as the rebels moved north. On 16 March 1322 those soldiers defeated Lancaster’s army. The earl was afterwards executed. Harclay’s life in this battle is that interception, the victory over the rebel host, and the defeat which ended with the earl’s death.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Boroughbridge',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_boroughbridge.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const thomasOfLancaster: EraFigure = {
+  id: 'thomas_of_lancaster',
+  name: 'Thomas, Earl of Lancaster',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  note: 'Wikipedia calls him Thomas, Earl of Lancaster, and the king’s most powerful subject. History of War calls him Thomas, earl of Lancaster, and the king’s cousin. Both record his defeat at Boroughbridge on 16 March 1322 and his execution afterwards.',
+  bio: {
+    primary: 'Thomas, Earl of Lancaster, led the rebels against Edward II, was defeated at Boroughbridge on 16 March 1322, and was executed.',
+    secondary: 'Lancaster, cousin of Edward II, headed the lords who resisted the king and was moving north with his men when Andrew Harclay barred the way. On 16 March 1322 the royal army defeated him at Boroughbridge. He was executed after the battle. The life is the rebel earl who lost that field and then his life.',
+    university: 'Thomas, Earl of Lancaster, is the noble who led the opposition to Edward II into the fight at Boroughbridge. He was the king’s cousin, and the men still with him were drawing north, away from the royal army, when Harclay’s loyal troops met them. On 16 March 1322 that army was beaten. Execution followed the defeat, so the earl did not survive the failure of his rising. His life here is the command of the rebel column, the loss at Boroughbridge, and the death that came after it.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Boroughbridge',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_boroughbridge.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const sempach1386: EraEvent = {
+  id: 'sempach_1386',
+  date: '1386-07-09',
+  precision: 'day',
+  title: 'Battle of Sempach',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Switzerland', 'Austria'],
+  figures: ['leopold_iii'],
+  note: 'Wikipedia calls him Leopold III, Duke of Austria, and the victors the Old Swiss Confederacy. History of War calls him Duke Leopold of Hapsburg and the victors the Swiss Confederation. Both date the battle 9 July 1386, set it at Sempach, and record that Leopold was killed. Wikipedia gives unequal strengths. History of War says the two sides appear to have had similar numbers. Neither figure is stated.',
+  mapNote: 'On 9 July 1386 a Swiss army defeated Duke Leopold near Sempach, and the duke was killed.',
+  levels: {
+    primary: {
+      cause: 'Duke Leopold led an Austrian army against the Swiss, and the two hosts met near the town of Sempach.',
+      what: 'On 9 July 1386 the Swiss defeated Leopold’s men near Sempach. The duke was killed in that fight.',
+      consequence: 'The Swiss held the field. Leopold’s death left the Austrian army without the duke who had brought it there.',
+    },
+    secondary: {
+      cause: 'Conflict between the Swiss confederacy and Duke Leopold’s Austrians was already open when both armies took the road. Leopold brought his host forward, and the Swiss moved to meet him. The collision came near Sempach, the town whose name the battle still carries, on the day the two forces met.',
+      what: 'The fighting fell on 9 July 1386. Confederate soldiers defeated the Austrians near Sempach. Duke Leopold was killed among the Austrian dead, and other nobles of his army fell with him. The action is that Swiss success and the death of the duke who had marched against them.',
+      consequence: 'Sempach left the confederacy in possession of the ground and the Austrian command without its duke. Leopold’s death was the loss set beside the defeat of his men. A meeting of two armies on the road ended with the Swiss still there and Leopold dead.',
+    },
+    university: {
+      cause: 'The quarrel that produced Sempach was the clash of the Swiss confederacy with the Austrian power Duke Leopold led. He gathered troops and put them on the road. The confederates came out rather than let that host pass unfought. The meeting came near the town of Sempach, with Leopold’s Austrians on one side and the Swiss on the other, and a battle followed because those two bodies of men had found each other on the road.',
+      what: 'On 9 July 1386 the struggle was decided near Sempach. The Swiss won. Duke Leopold did not survive the defeat: he was killed, and Austrian nobles died with him. The confederate victory fell on that July day, in the shadow of the town, with the duke who had led the Austrians among the dead. No later rally restored him to the army he had led onto that road.',
+      consequence: 'When the fighting stopped, the Swiss were the army still in possession, and the Austrian enterprise had lost its leader. Leopold’s death removed the duke who had brought the host to Sempach. The confederacy’s success was not only a field held for an afternoon. It was a victory joined to the killing of the man who had commanded the other side. July 1386 closed with that pair of facts: a Swiss win near Sempach, and Duke Leopold dead.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Sempach',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_sempach.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const leopoldIii: EraFigure = {
+  id: 'leopold_iii',
+  name: 'Duke Leopold',
+  role: 'commander',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'Wikipedia calls him Leopold III, Duke of Austria. History of War calls him Duke Leopold of Hapsburg. Both say he was killed at Sempach on 9 July 1386.',
+  bio: {
+    primary: 'Duke Leopold led the Austrian army at Sempach on 9 July 1386, was defeated by the Swiss, and was killed.',
+    secondary: 'Leopold commanded the Austrians who met the Swiss confederacy near Sempach. On 9 July 1386 his army was beaten. He was killed in the defeat, and nobles of his following died with him. The life is the duke who brought that host to the town and did not leave the field alive.',
+    university: 'Duke Leopold is the Austrian commander at Sempach. He gathered the army that took the road against the Swiss confederacy, and the meeting near the town on 9 July 1386 was the battle that army fought. The Swiss won. Leopold was killed, so the defeat took the leader as well as the field. His life in this action is the decision to march against the confederates, the loss near Sempach, and his death among the Austrian fallen.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Sempach',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_sempach.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const dupplin1332: EraEvent = {
+  id: 'dupplin_1332',
+  date: '1332-08',
+  precision: 'month',
+  title: 'Battle of Dupplin Moor',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Scotland', 'England'],
+  figures: ['edward_balliol', 'donald_earl_of_mar'],
+  note: 'Wikipedia dates the battle 11 August 1332 and places it a little to the south-west of Perth. British Battles dates it 9 August 1332 and places it south of Perth, so only August 1332 is kept. Both say Edward Balliol’s force marched from Dunfermline towards Perth, defeated Donald, Earl of Mar, and that Mar was killed. Wikipedia calls the landing Wester Kinghorn and equates it with Burntisland. British Battles says the army landed near Kinghorn. Strengths differ, so none is stated.',
+  mapNote: 'In August 1332 Edward Balliol marched from Dunfermline towards Perth and defeated Donald, Earl of Mar, who was killed south of the town.',
+  levels: {
+    primary: {
+      cause: 'Edward Balliol brought an English-backed army into Scotland, marched from Dunfermline, and made towards Perth. Donald, Earl of Mar, led a Scottish army to face him.',
+      what: 'In August 1332 Balliol’s soldiers defeated Mar’s Scots south of Perth. The earl who commanded that army was killed.',
+      consequence: 'The invaders held the victory. Scotland’s host had been beaten south of Perth, and Mar was dead.',
+    },
+    secondary: {
+      cause: 'Edward Balliol, a claimant to the Scottish throne with English backing, landed in Fife and carried his small army on to Dunfermline. From that town he marched north towards Perth. Donald, Earl of Mar, gathered the Scottish host and stood south of the town, where the newcomers would have to be met.',
+      what: 'August 1332 is the month of the fight south of Perth. The men who had come from Dunfermline under Balliol defeated the Scottish army Mar commanded. The earl was killed on the ground. The invaders were the winners, and the leader of the army that had tried to stop them did not survive.',
+      consequence: 'Dupplin left Balliol’s force with the victory and left Scotland without the earl who had commanded against him. The march from Dunfermline ended in a Scottish defeat south of Perth. Mar’s death was the centre of that loss, and the invaders remained the side that had won the ground.',
+    },
+    university: {
+      cause: 'Edward Balliol returned to Scotland at the head of an English-backed company, pressing his claim to the Scottish throne. The landing was in Fife. The army then reached Dunfermline and turned north towards Perth. Donald, Earl of Mar, did not wait inside the town. He brought the Scottish host out and arrayed it to the south of Perth, on the approach the invaders were using. The battle grew from that march and from the decision to fight the column before it could enter the city.',
+      what: 'The collision came in August 1332, south of Perth. Balliol’s soldiers, fewer than the host in front of them, defeated Mar’s army. The earl was killed in the fighting, so the Scottish command died on the same ground where its men were beaten. The force that had marched from Dunfermline held the victory, and Donald, Earl of Mar, was among the dead south of the town.',
+      consequence: 'The campaign’s first great shock went to Balliol. An army that had come ashore in Fife, passed through Dunfermline, and pointed itself at Perth had beaten the Scottish host sent to stop it. Mar’s death meant the realm’s commander on that day was gone. The invaders held a victory south of the town they had been marching towards. August 1332 is remembered for that defeat and for the killing of the earl who had tried to prevent it.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Dupplin_Moor',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/scottish-war-of-independence/battle-of-dupplin-moor/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const edwardBalliol: EraFigure = {
+  id: 'edward_balliol',
+  name: 'Edward Balliol',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Scotland',
+  note: 'Wikipedia calls him Edward Balliol, son of King John I of Scotland. British Battles calls him Edward Balliol, claimant to the Scottish throne. Both say his army marched from Dunfermline towards Perth in August 1332 and defeated Donald, Earl of Mar.',
+  bio: {
+    primary: 'Edward Balliol led an English-backed army from Dunfermline towards Perth in August 1332 and defeated Donald, Earl of Mar, who was killed.',
+    secondary: 'Balliol claimed the Scottish throne and landed in Fife with English backing. He took his men to Dunfermline and then north towards Perth. In August 1332 he defeated the Scottish army under Donald, Earl of Mar, south of the town. Mar was killed. The life is the invader who won that march and that field.',
+    university: 'Edward Balliol is the commander of the English-backed invasion that fought at Dupplin. He brought a small force ashore in Fife, moved it to Dunfermline, and from there marched towards Perth. Donald, Earl of Mar, arrayed a larger Scottish army south of the town. In August 1332 Balliol’s men defeated that host, and Mar was killed. Balliol’s life in the campaign is the landing, the road from Dunfermline, and the victory south of Perth in which the opposing earl died.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Dupplin_Moor',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/scottish-war-of-independence/battle-of-dupplin-moor/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const donaldEarlOfMar: EraFigure = {
+  id: 'donald_earl_of_mar',
+  name: 'Donald, Earl of Mar',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Scotland',
+  note: 'Wikipedia calls him Donald, Earl of Mar, and says he died on the field. British Battles calls him the Scottish regent, Donald, Earl of Mar, and lists him among the slain. The day is 11 August on the Wikipedia page and 9 August on the British Battles page.',
+  bio: {
+    primary: 'Donald, Earl of Mar, commanded the Scottish army south of Perth in August 1332, was defeated by Edward Balliol, and was killed.',
+    secondary: 'Mar led the Scots who stood south of Perth against Balliol’s invaders. Those invaders had come from Dunfermline. In August 1332 Balliol defeated Mar’s army, and the earl was killed. The life is the commander who tried to stop the march on Perth and died in the attempt.',
+    university: 'Donald, Earl of Mar, is the Scottish commander at Dupplin. He brought the host out of the approach to Perth and faced Edward Balliol’s English-backed column, which had marched from Dunfermline and was making for the town. The fight came in August 1332, south of Perth. Balliol’s men won. Mar was killed on the field, so the army and its leader fell together. His life in the battle is that stand on the southern side of the town and his death in the defeat.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Dupplin_Moor',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/scottish-war-of-independence/battle-of-dupplin-moor/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const boroughbridge1322Place: EraLine = {
+  id: 'boroughbridge_1322_place',
+  name: 'Boroughbridge',
+  from: '1322-03-16',
+  to: '1322-03-16',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'England',
+  summary: 'On 16 March 1322 Andrew Harclay’s royal army defeated Thomas, Earl of Lancaster, at Boroughbridge, and Lancaster was executed afterwards.',
+  waypoints: [{ name: 'Boroughbridge', lat: 54.0943398, lng: -1.3947113 }],
+  sources: boroughbridge1322.sources,
+};
+
+const boroughbridge1322Links: EraLink[] = [
+  { lineId: 'boroughbridge_1322_place', eventId: 'boroughbridge_1322', at: 0 },
+];
+
+const sempach1386Place: EraLine = {
+  id: 'sempach_1386_place',
+  name: 'Sempach',
+  from: '1386-07-09',
+  to: '1386-07-09',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Switzerland',
+  summary: 'On 9 July 1386 a Swiss army defeated Duke Leopold near Sempach, and the duke was killed.',
+  waypoints: [{ name: 'Sempach', lat: 47.1353737, lng: 8.1920262 }],
+  sources: sempach1386.sources,
+};
+
+const sempach1386Links: EraLink[] = [
+  { lineId: 'sempach_1386_place', eventId: 'sempach_1386', at: 0 },
+];
+
+const dunfermlinePerth1332: EraLine = {
+  id: 'dunfermline_perth_1332',
+  name: 'Dunfermline to Perth',
+  from: '1332-08',
+  to: '1332-08',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Scotland',
+  summary: 'In August 1332 Edward Balliol marched from Dunfermline towards Perth and defeated Donald, Earl of Mar, who was killed south of the town.',
+  waypoints: [
+    { name: 'Dunfermline', lat: 56.0713724, lng: -3.4616183 },
+    { name: 'Perth', lat: 56.3958757, lng: -3.4303103 },
+  ],
+  sources: dupplin1332.sources,
+};
+
+const dunfermlinePerth1332Links: EraLink[] = [
+  { lineId: 'dunfermline_perth_1332', eventId: 'dupplin_1332', at: 0 },
+  { lineId: 'dunfermline_perth_1332', eventId: 'dupplin_1332', at: 1 },
+];
+
+export const LATE_MEDIEVAL_ROUND19_EVENTS: EraEvent[] = [
+  boroughbridge1322, dupplin1332, sempach1386,
+];
+
+export const LATE_MEDIEVAL_ROUND19_FIGURES: EraFigure[] = [
+  andrewHarclay, thomasOfLancaster, edwardBalliol, donaldEarlOfMar, leopoldIii,
+];
+
+export const LATE_MEDIEVAL_ROUND19_LINES: EraLine[] = [
+  boroughbridge1322Place, dunfermlinePerth1332, sempach1386Place,
+];
+
+export const LATE_MEDIEVAL_ROUND19_LINKS: EraLink[] = [
+  ...boroughbridge1322Links, ...dunfermlinePerth1332Links, ...sempach1386Links,
+];

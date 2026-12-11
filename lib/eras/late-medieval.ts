@@ -71,6 +71,10 @@ import {
   LATE_MEDIEVAL_ROUND18_FIGURES,
   LATE_MEDIEVAL_ROUND18_LINES,
   LATE_MEDIEVAL_ROUND18_LINKS,
+  LATE_MEDIEVAL_ROUND19_EVENTS,
+  LATE_MEDIEVAL_ROUND19_FIGURES,
+  LATE_MEDIEVAL_ROUND19_LINES,
+  LATE_MEDIEVAL_ROUND19_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -459,6 +463,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND18_LINES,
       figures: LATE_MEDIEVAL_ROUND18_FIGURES,
       links: LATE_MEDIEVAL_ROUND18_LINKS,
+    },
+    {
+      id: 'boroughbridge-dupplin-sempach',
+      title: 'Boroughbridge, Dupplin Moor, and Sempach',
+      monthLabel: 'March 1322 – July 1386',
+      events: LATE_MEDIEVAL_ROUND19_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND19_LINES,
+      figures: [...LATE_MEDIEVAL_ROUND19_FIGURES, edwardIi],
+      links: LATE_MEDIEVAL_ROUND19_LINKS,
     },
   ] as EraEpisode[],
 };
