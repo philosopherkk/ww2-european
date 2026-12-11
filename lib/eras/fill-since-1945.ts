@@ -3322,6 +3322,123 @@ export const dominican1965: EraEvent = {
   ],
 };
 
+export const wagner2023: EraEvent = {
+  id: 'wagner_2023',
+  date: '2023-06-24',
+  precision: 'day',
+  title: 'Wagner fighters seize Rostov-on-Don',
+  kind: 'rising',
+  fronts: ['eastern_europe'],
+  countries: ['Russia'],
+  figures: ['yevgeny_prigozhin'],
+  note: 'Wikipedia dates the uprising’s start to 23 June 2023 and the stand-down to a day later, and it says fighters drove past Voronezh without entering important cities while also recording fighting in Voronezh proper. The BBC page is dated 24 June 2023, says the convoy went via Voronezh, and has Prigozhin claim the city was taken without a shot. The line keeps the shared order, Rostov-on-Don then Voronezh, and does not say Voronezh was held. Both say the push towards Moscow was called off before the capital was entered, so Moscow is not a third point. A figure of 25,000 men and a distance of 200 kilometres are on the BBC page only. Vladimir Putin already has a life, so his denunciation that morning adds none.',
+  mapNote: 'Rostov-on-Don, seized by Wagner fighters on 24 June 2023, and Voronezh, the city they drove past while heading towards Moscow.',
+  levels: {
+    primary: {
+      cause: 'Yevgeny Prigozhin led Wagner’s mercenaries in the Ukraine war, and a quarrel with Russia’s generals pushed him to turn those fighters against the military command.',
+      what: 'On 24 June 2023 his fighters seized Rostov-on-Don and drove on past Voronezh, heading towards Moscow.',
+      consequence: 'Before that day ended he halted the column, and Moscow was not entered.',
+    },
+    secondary: {
+      cause: 'Prigozhin had spent months attacking the generals who ran the Ukraine campaign and supplied his private army. He would not accept a plan to fold Wagner into the regular forces. Late on 23 June he broke with them in public and sent his men out of occupied Ukraine across the Russian border.',
+      what: 'On 24 June 2023 those men took Rostov-on-Don, the southern city that houses the headquarters running the war. An armoured convoy then rolled north along the motorway. It went by Voronezh and kept on in the direction of the capital. This was a rebellion on Russian roads, opened and still moving that day.',
+      consequence: 'The capital stayed out of their hands. Prigozhin ordered the fighters back before the evening was over, and the men who had remained in Rostov-on-Don started to pull out. A bargain ended the armed show of defiance on the same day it had filled those streets. Moscow was never reached.',
+    },
+    university: {
+      cause: 'The break came from inside a war Russia was already fighting, not from a barrack mutiny with no past. Wagner had been Moscow’s hired spear in Ukraine, and its chief had made a public enemy of the defence minister and the general staff, blaming them for shortages and for a design to swallow his company into the army by July. When that pressure peaked he rejected the official reason for the invasion itself. The night of 23 June is when the hired force stopped arguing and started to move.',
+      what: 'Daylight on 24 June found the mercenaries inside Rostov-on-Don, where the headquarters running the southern war sits. From that city an armoured line took the highway north, passed Voronezh, and pointed itself at Moscow. The journey was inside Russia, from a command city towards the seat of government, and it was still under way while the date was 24 June. Seizure of the southern city came first. The drive past Voronezh came after.',
+      consequence: 'Possession of the capital was never achieved, and the chief who had launched the column was the man who stopped it. By the late hours of 24 June the drive on Moscow was abandoned, a Belarusian mediation having given him a way to call his soldiers off, and the detachment still in Rostov-on-Don began to leave. The rebellion’s armed phase closed where it had been most visible, in the south, with the northern objective untouched.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Wagner_Group_mutiny', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-europe-66006880', publisher: 'BBC' },
+  ],
+};
+
+export const yevgenyPrigozhin: EraFigure = {
+  id: 'yevgeny_prigozhin',
+  name: 'Yevgeny Prigozhin',
+  role: 'commander',
+  country: 'Russia',
+  allegiance: 'Wagner Group',
+  note: 'Wikipedia calls him a Russian oligarch who had been leading Wagner in Ukraine and says he stood down a day after the uprising began on 23 June. The BBC calls him the mercenary leader who sent an armoured convoy towards Moscow and, by the end of Saturday, ordered his men back. The life keeps the chief, the 24 June seizure of Rostov-on-Don, the drive past Voronezh, and the order to stop. It does not use oligarch, a troop total, or the later flight to Belarus.',
+  bio: {
+    primary: 'Yevgeny Prigozhin led the Wagner fighters who seized Rostov-on-Don on 24 June 2023, drove past Voronezh, and then halted short of Moscow.',
+    secondary: 'Prigozhin was the Wagner chief who broke with Russia’s generals and put his own men on Russian roads. On 24 June 2023 they took Rostov-on-Don. A column went north past Voronezh towards the capital. He then ordered them to stop, and the day ended with Moscow unentered and the armed challenge called off.',
+    university: 'His act in this record is the hired commander turning his company against the ministry that had employed it. The quarrel was already public before the Saturday of the march. On 24 June 2023 the soldiers who answered to Yevgeny Prigozhin occupied Rostov-on-Don and sent an armoured force north past Voronezh. He did not carry that force into the capital. The same day he accepted a halt, and the rebellion he had started on the road was over before Moscow saw it.',
+  },
+  sources: wagner2023.sources,
+};
+
+export const crimea2014: EraEvent = {
+  id: 'crimea_2014',
+  date: '2014-03-18',
+  precision: 'day',
+  title: 'Russia incorporates Crimea',
+  kind: 'treaty',
+  fronts: ['black_sea'],
+  countries: ['Russia', 'Ukraine'],
+  figures: [],
+  note: 'Wikipedia says Putin signed the treaty of accession in Moscow and gave a speech that day to mark the annexation, and it dates a military takeover of buildings in Simferopol to 27 February. Jamestown says that on March 18 he addressed parliament, announced the incorporation, and that the founding documents were signed the same day. It calls Moscow the Russian state, not the hall of the ceremony. The signing city is not shared, so no line is drawn. Putin already has a life for 2022, so none is added here. A referendum percentage is not used.',
+  mapNote: 'Crimea, incorporated into Russia on 18 March 2014, when Vladimir Putin presented that step and the documents were signed.',
+  levels: {
+    primary: {
+      cause: 'Russian force had already taken hold of Crimea, and Moscow moved to turn that seizure into a formal incorporation.',
+      what: 'On 18 March 2014 President Vladimir Putin publicly presented Crimea’s entry into Russia, and the documents were signed that day.',
+      consequence: 'Russia then treated the peninsula as its own, and the March signing was the paper form of that claim.',
+    },
+    secondary: {
+      cause: 'The peninsula was not empty of soldiers when the documents appeared. Russian armed force had seized Crimea from Ukraine, and the Kremlin wanted a legal costume for a hold it had already taken. Neighbours were meant to see a treaty, not only men with guns in the streets.',
+      what: 'The day of the ceremony was 18 March 2014. Vladimir Putin, Russia’s president, announced Crimea’s incorporation into the Russian state and stood as the figure of that act. The founding papers were signed before the day closed. Annexation and signature belong to the same date.',
+      consequence: 'After those signatures Crimea was counted, on Russia’s terms, as part of the federation. The seizure by soldiers was no longer left as a fact without a document. What the day produced was an official claim of ownership, tied to the president who presented it and to papers signed in the same sitting.',
+    },
+    university: {
+      cause: 'Nothing in a single morning’s speech explains the loss of the peninsula. Armed Russian power had already displaced Ukrainian authority in Crimea, and the March ceremony was the attempt to dress that displacement as admission to another state. A referendum days earlier, recognised by Russia alone, was offered as popular cover. The cause of the signing is the prior seizure, and the wish to make it look like law.',
+      what: 'On 18 March 2014 Vladimir Putin put Crimea’s incorporation into words for Russia and for anyone listening. He announced that the peninsula was entering the federation. The founding documents of that admission were signed on the same day, with Putin the Russian principal of the act. The date covers both the announcement and the signature. Nothing in that wording left the peninsula outside the state he was describing.',
+      consequence: 'From that day Russia treated Crimea, including the naval city of Sevastopol, as its own territory. The paper changed the claim from a hold by soldiers into an open assertion of sovereignty. Ukrainian agreement was not what the instrument recorded. The men who had opened the crisis were already on the peninsula when the signatures were made. Ownership, as Moscow stated it, now rested on a signed admission rather than on silence.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Annexation_of_Crimea_by_the_Russian_Federation', publisher: 'Wikipedia' },
+    { url: 'https://jamestown.org/russia-completes-the-annexation-of-crimea/', publisher: 'Jamestown' },
+  ],
+};
+
+export const hue1968: EraEvent = {
+  id: 'hue_1968',
+  date: '1968-01-31',
+  precision: 'day',
+  title: 'The battle for Huế begins',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['North Vietnam', 'South Vietnam', 'United States'],
+  figures: [],
+  note: 'Wikipedia dates the battle from 31 January to 2 March 1968 and says the city was recaptured after a little over one month. History.com says forces burst in on January 31, that the fight lasted more than three weeks, and that the city was regained on February 26. The closing day is not shared, so it is not used above. The battle inside Huế stands apart from the Tet offensive, which records the coordinated attacks and does not follow the fight in this city. No commander is given the same act on both pages, so no life is added.',
+  mapNote: 'Huế, the city on the Perfume River where North Vietnamese and Viet Cong forces opened a battle on 31 January 1968.',
+  levels: {
+    primary: {
+      cause: 'North Vietnamese and Viet Cong forces used the Tet holiday to strike Huế, the old imperial city on the Perfume River.',
+      what: 'On 31 January 1968 they burst into the city, overwhelmed its defenders, and took the ancient citadel.',
+      consequence: 'Weeks of close fighting followed, and American and South Vietnamese troops later won the city back.',
+    },
+    secondary: {
+      cause: 'Huế was a revered city, not a jungle camp, and it stood on the river road south of the border between the two Vietnams. The lunar new year was the moment chosen for a blow across the south. Here that blow was aimed at the imperial enclosure and at the troops meant to hold it.',
+      what: 'The attack opened on 31 January 1968. Northern regulars and Viet Cong fighters entered Huế, swept aside the government garrison, and planted themselves in the citadel. The battle then ran for weeks of street and wall fighting, among the longest urban struggles of the war, with marines and southern troops pushing back block by block.',
+      consequence: 'The occupiers did not keep Huế. After weeks of that grinding fight, United States and South Vietnamese forces retook the city. Much of it was ruined, and the shock of the battle deepened American doubt about the war. The citadel, once seized, was not the end of the story.',
+    },
+    university: {
+      cause: 'The choice of target says what kind of offensive this was. Huế carried the old imperial compound, a walled square on the north bank of the Perfume River, and a population that treated the place as a cultural capital. Striking it during Tết put conventional northern regiments into a city the Saigon government was supposed to hold in safety. The holiday timing was meant to catch that garrison unready, and the city itself was the prize, not a hamlet on the way to somewhere else.',
+      what: 'Combat inside Huế began on 31 January 1968, when northern troops and Viet Cong cadres flooded the streets, broke the first resistance, and occupied the citadel. What followed was not a raid that left at dawn. House-to-house fighting, artillery, and slow advances by marines and Army of the Republic of Vietnam units filled the weeks after the entry. The walled city and the newer quarters south of the river were both battlefields.',
+      consequence: 'Recovery of Huế took those weeks and left the place shattered. Southern and American units did drive the attackers out, so the opening seizure was reversed, yet the pictures of the ruins and of the bodies found afterwards weighed on opinion in the United States. A city taken and then retaken at that cost could not be filed as a minor incident of a wider holiday assault. The battle’s length is the fact that outlasts the morning of the entry.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Hu%E1%BA%BF', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/articles/tet-offensive', publisher: 'History.com' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -4296,6 +4413,44 @@ const santoDomingo1965PlaceLinks: EraLink[] = [
   { lineId: 'santo_domingo_1965_place', eventId: 'dominican_1965', at: 0 },
 ];
 
+const rostovVoronezh2023March: EraLine = {
+  id: 'rostov_voronezh_2023_march',
+  name: 'Rostov-on-Don to Voronezh',
+  from: '2023-06-24',
+  to: '2023-06-24',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Wagner Group',
+  summary: 'On 24 June 2023 Wagner fighters seized Rostov-on-Don and drove past Voronezh on the way towards Moscow.',
+  waypoints: [
+    { name: 'Rostov-on-Don', lat: 47.2222596, lng: 39.7198736 },
+    { name: 'Voronezh', lat: 51.6605982, lng: 39.2005858 },
+  ],
+  sources: wagner2023.sources,
+};
+
+const rostovVoronezh2023MarchLinks: EraLink[] = [
+  { lineId: 'rostov_voronezh_2023_march', eventId: 'wagner_2023', at: 0 },
+  { lineId: 'rostov_voronezh_2023_march', eventId: 'wagner_2023', at: 1 },
+];
+
+const hue1968Place: EraLine = {
+  id: 'hue_1968_place',
+  name: 'Huế',
+  from: '1968-01-31',
+  to: '1968-01-31',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'North Vietnam',
+  summary: 'On 31 January 1968 North Vietnamese and Viet Cong forces entered Huế, and the battle for the city then lasted for weeks.',
+  waypoints: [{ name: 'Huế', lat: 16.4639321, lng: 107.5863388 }],
+  sources: hue1968.sources,
+};
+
+const hue1968PlaceLinks: EraLink[] = [
+  { lineId: 'hue_1968_place', eventId: 'hue_1968', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -4327,6 +4482,8 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   amman1970Place,
   tawangBomdila1962March,
   santoDomingo1965Place,
+  rostovVoronezh2023March,
+  hue1968Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -4359,6 +4516,8 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...amman1970PlaceLinks,
   ...tawangBomdila1962MarchLinks,
   ...santoDomingo1965PlaceLinks,
+  ...rostovVoronezh2023MarchLinks,
+  ...hue1968PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
