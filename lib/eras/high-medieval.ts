@@ -338,18 +338,34 @@ const hattinPoint = battlePoint(
   hattin1187.sources,
 );
 
-const lewesPoint = battlePoint(
-  'lewes_1264_place',
-  'Lewes',
-  'lewes_1264',
-  '1264-05-14',
-  'England',
-  'On 14 May 1264 Montfort’s smaller army defeated the king’s forces at Lewes.',
-  50.8741265,
-  0.0121129,
-  'land',
-  lewes1264.sources,
-);
+const lewesPoint: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'lewes_1264_place',
+    name: 'Montfort’s march from Fletching to Lewes',
+    from: '1264-05-14',
+    to: '1264-05-14',
+    domain: 'land',
+    routeKind: 'march',
+    mover: 'England',
+    summary:
+      'On 14 May 1264 Simon de Montfort moved his men from Fletching to Lewes and there defeated Henry III.',
+    waypoints: [
+      { name: 'Fletching', lat: 50.9927116, lng: 0.0337855 },
+      { name: 'Lewes', lat: 50.8741265, lng: 0.0121129 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Lewes', publisher: 'Wikipedia' },
+      {
+        url: 'https://historynet.com/the-barons-wars-battle-of-lewes/',
+        publisher: 'HistoryNet',
+      },
+    ],
+  },
+  links: [
+    { lineId: 'lewes_1264_place', eventId: 'lewes_1264', at: 0 },
+    { lineId: 'lewes_1264_place', eventId: 'lewes_1264', at: 1 },
+  ],
+};
 
 const eveshamPoint: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
@@ -593,18 +609,34 @@ const tagliacozzo1268Point = battlePoint(
   tagliacozzo1268.sources,
 );
 
-const lincoln1217Point = battlePoint(
-  'lincoln_1217_place',
-  'Lincoln',
-  'lincoln_1217',
-  '1217',
-  'England',
-  'In 1217 French troops who had entered England at the barons’ call were defeated at Lincoln.',
-  53.2293545,
-  -0.5404819,
-  'land',
-  lincoln1217.sources,
-);
+const lincoln1217Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'lincoln_1217_place',
+    name: 'Marshal’s march from Newark to Lincoln',
+    from: '1217',
+    to: '1217',
+    domain: 'land',
+    routeKind: 'march',
+    mover: 'England',
+    summary:
+      'In 1217 William Marshal mustered at Newark and marched his army to Lincoln, where the French force was defeated.',
+    waypoints: [
+      { name: 'Newark', lat: 53.0761693, lng: -0.8092339 },
+      { name: 'Lincoln', lat: 53.2293545, lng: -0.5404819 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Lincoln_(1217)', publisher: 'Wikipedia' },
+      {
+        url: 'https://www.historic-uk.com/HistoryUK/HistoryofEngland/Second-Battle-Of-Lincoln/',
+        publisher: 'Historic UK',
+      },
+    ],
+  },
+  links: [
+    { lineId: 'lincoln_1217_place', eventId: 'lincoln_1217', at: 0 },
+    { lineId: 'lincoln_1217_place', eventId: 'lincoln_1217', at: 1 },
+  ],
+};
 
 const sandwich1217Point = battlePoint(
   'sandwich_1217_place',
@@ -1026,6 +1058,35 @@ const messina1061Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'messina_1061_place', eventId: 'messina_1061', at: 0 }],
 };
 
+const tunisia1270March: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'aigues_mortes_tunis_1270',
+    name: 'Louis IX’s voyage from Aigues-Mortes to Tunis',
+    from: '1270',
+    to: '1270',
+    domain: 'sea',
+    routeKind: 'march',
+    mover: 'France',
+    summary:
+      'In 1270 Louis IX sailed from Aigues-Mortes, and the crusade went on to Tunis, where he died.',
+    waypoints: [
+      { name: 'Aigues-Mortes', lat: 43.5661521, lng: 4.1915400 },
+      { name: 'Tunis', lat: 36.800207, lng: 10.185776 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Eighth_Crusade', publisher: 'Wikipedia' },
+      {
+        url: 'https://www.newworldencyclopedia.org/entry/Crusades',
+        publisher: 'New World Encyclopedia',
+      },
+    ],
+  },
+  links: [
+    { lineId: 'aigues_mortes_tunis_1270', eventId: 'tunisia_1270', at: 0 },
+    { lineId: 'aigues_mortes_tunis_1270', eventId: 'tunisia_1270', at: 1 },
+  ],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -1439,9 +1500,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Death of Louis IX before Tunisia',
       monthLabel: '1270',
       events: [tunisia1270],
-      lines: [],
+      lines: [tunisia1270March.line],
       figures: [louisIx],
-      links: [],
+      links: tunisia1270March.links,
     },
     {
       id: 'worms-1096',
