@@ -129,6 +129,9 @@ import {
   treatyOfOrihuela713,
   alexandria646,
   amrIbnAlAs,
+  hijrah622,
+  baghdadBuyid945,
+  nara710,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -1769,6 +1772,81 @@ const roundSixtyTwo: EraEpisode = {
   links: [{ lineId: 'alexandria_646_place', eventId: 'alexandria_646', at: 0 }],
 };
 
+const hijrah622Line: EraLine = {
+  id: 'hijrah_622_line',
+  name: 'Mecca to Medina',
+  from: '0622',
+  to: '0622',
+  domain: 'land',
+  mover: 'Muhammad',
+  routeKind: 'march',
+  summary: 'In 622 Muhammad and his followers left Mecca and settled at Medina.',
+  waypoints: [
+    { name: 'Mecca', lat: 21.4208470, lng: 39.8268690 },
+    { name: 'Medina', lat: 24.4711530, lng: 39.6111216 },
+  ],
+  sources: hijrah622.sources,
+};
+
+const roundSixtyThree: EraEpisode = {
+  id: 'hijrah-622',
+  title: 'Muhammad’s journey to Medina',
+  monthLabel: 'Year 622',
+  events: [hijrah622],
+  lines: [hijrah622Line],
+  figures: [muhammad],
+  links: [
+    { lineId: 'hijrah_622_line', eventId: 'hijrah_622', at: 0 },
+    { lineId: 'hijrah_622_line', eventId: 'hijrah_622', at: 1 },
+  ],
+};
+
+const baghdad945Place: EraLine = {
+  id: 'baghdad_945_place',
+  name: 'Baghdad',
+  from: '0945',
+  to: '0945',
+  domain: 'land',
+  mover: 'Buyids',
+  routeKind: 'site',
+  summary: 'In 945 the Buyids seized Baghdad.',
+  waypoints: [{ name: 'Baghdad', lat: 33.3061701, lng: 44.3872213 }],
+  sources: baghdadBuyid945.sources,
+};
+
+const roundSixtyFour: EraEpisode = {
+  id: 'baghdad-945',
+  title: 'The Buyids take Baghdad',
+  monthLabel: 'Year 945',
+  events: [baghdadBuyid945],
+  lines: [baghdad945Place],
+  figures: [],
+  links: [{ lineId: 'baghdad_945_place', eventId: 'baghdad_buyid_945', at: 0 }],
+};
+
+const nara710Place: EraLine = {
+  id: 'nara_710_place',
+  name: 'Nara',
+  from: '0710',
+  to: '0710',
+  domain: 'land',
+  mover: 'Japan',
+  routeKind: 'site',
+  summary: 'In 710 Nara was made the capital of Japan.',
+  waypoints: [{ name: 'Nara', lat: 34.6845445, lng: 135.8048359 }],
+  sources: nara710.sources,
+};
+
+const roundSixtyFive: EraEpisode = {
+  id: 'nara-710',
+  title: 'Nara becomes Japan’s capital',
+  monthLabel: 'Year 710',
+  events: [nara710],
+  lines: [nara710Place],
+  figures: [],
+  links: [{ lineId: 'nara_710_place', eventId: 'nara_710', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive] as EraEpisode[],
 };

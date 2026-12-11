@@ -3919,3 +3919,105 @@ export const amrIbnAlAs: EraFigure = {
     },
   ],
 };
+
+export const hijrah622: EraEvent = {
+  id: 'hijrah_622',
+  date: '0622',
+  precision: 'year',
+  title: 'Muhammad leaves Mecca for Medina',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Mecca', 'Medina'],
+  figures: ['muhammad'],
+  note: 'The journey page equates the Hijrah with 16 July 622 in the Julian calendar and says Muhammad left his home in Mecca in May 622, with Abu Bakr. The chronology files the migration under 622, calls it the Hegira, and says he was forced to leave Mecca in 619. The day, the May departure, Abu Bakr, and the year 619 stay out of the retelling, which keeps the move from Mecca to Medina in 622 and the calendar that begins there.',
+  mapNote: 'Mecca, which Muhammad left in 622, and Medina, also called Yathrib, where he and his followers settled.',
+  levels: {
+    primary: {
+      cause: 'Muhammad and his followers were no longer safe in Mecca. In 622 they left that city for Medina.',
+      what: 'The journey ran from Mecca to Medina. Muhammad travelled with his followers, and the move is remembered as their flight.',
+      consequence: 'Medina took in Muhammad and his followers. The year 622 is counted as the start of the Muslim calendar.',
+    },
+    secondary: {
+      cause: 'Hostility in Mecca had closed every ordinary path for Muhammad by the opening of 622. The people who adhered to him went too. North of Mecca stood Yathrib, the town afterwards styled Medina, and that town was the refuge they sought. Leaving was an emigration under threat, undertaken because the old city would not keep them.',
+      what: 'During 622 the company finished the road and came into Medina, Muhammad among them. Companions made the same passage. Memory later gave the passage the name Hegira. No shared record makes the arrival a storming of gates. The deed is an emigration completed, and a town entered without a sack.',
+      consequence: 'Medina thereafter housed Muhammad and the people who had come with him, so the breach with Mecca no longer left them without a home. Muslims reckoned their era from this year. The gain is a community installed at Medina, with 622 as the year of that installation.',
+    },
+    university: {
+      cause: 'The relocation of 622 turns on Muhammad’s own choice of refuge. Mecca had stopped being a place where he and his companions could stay. Medina was selected as the town that would receive the whole company. Fame attaches to the year because a community changed its seat, not because a deputy carried a message or a pitched combat decided a field. The cause is that collective removal, led in person, toward a city willing to shelter them. Nothing in the cause depends on a coronation or on a fortress carried by assault. The destination explains the year.',
+      what: 'Settlement and arrival are reported together. The company reached Medina with Muhammad present, and the removal from Mecca ended there. 622 dates that change of address. Readers should see a migration of a leader and his companions, rather than a ruinous capture of the city they had quit. Medina is the scene of the arrival and the base it created. The historical content is the transfer of a living community within a single year, accomplished by travel, and closed when the town received them. No further city has to be conquered before the move is complete.',
+      consequence: 'Once the community was installed at Medina, relations with Mecca entered another phase. Muhammad now had a base, and the town he had chosen stood as the home of his following. The year is kept because the Muslim era is reckoned from it, so 622 is not an ordinary date on a king-list. Campaigns that came after the arrival belong to later seasons and do not have to be folded back into this removal. What stands alone is a leader established in Medina, a following gathered around him there, and a calendar that still begins from their coming. The old city remained behind them.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hijrah', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const baghdadBuyid945: EraEvent = {
+  id: 'baghdad_buyid_945',
+  date: '0945',
+  precision: 'year',
+  title: 'The Buyids seize Baghdad',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Buyids'],
+  figures: [],
+  note: 'The dynasty page names Ahmad ibn Buya, the youngest brother, and says that in 945 he conquered Iraq and made Baghdad his capital, receiving the title Mu’izz al-Dawla. The chronology says the Buyids seized Baghdad, established a Shiite state over central Iraq, and ruled until 1055, while Abbasid caliphs remained as puppets. The personal name, the title, the creed, the puppet caliphs, and the closing year stay out of the retelling, which keeps the Buyid seizure of Baghdad in 945.',
+  mapNote: 'Baghdad, seized by the Buyids in 945, the city from which they held Iraq.',
+  levels: {
+    primary: {
+      cause: 'Baghdad was the great city of Iraq when 945 opened. The Buyids came to take it.',
+      what: 'The Buyids seized Baghdad in 945. Possession of the city changed inside that year.',
+      consequence: 'From 945 Baghdad lay in Buyid hands. The seizure gave them the chief city of Iraq.',
+    },
+    secondary: {
+      cause: 'Urban Iraq in the middle of the tenth century still turned on Baghdad, and the Buyid house was strong enough to demand that city. They did not pause for a negotiated handover. Their aim was to enter by force and to plant a new mastery where the former government had sat, rather than to leave the metropolis untouched.',
+      what: 'The capture itself is the military report of 945. Buyid troops occupied Baghdad, and the metropolis answered to them. This was absorption of a city, not a raid that gathered plunder and withdrew. The year does not stretch past that taking. Baghdad changed masters inside it.',
+      consequence: 'Once the occupation stood, Baghdad was a Buyid metropolis in Iraq. The dynasty had a fixed urban base it had not held at the opening of the year. Former authority in the city did not survive the entry. What lasts from 945 is that installed power, seated in the town the troops had taken.',
+    },
+    university: {
+      cause: 'The contest for Iraq in 945 was a problem of headquarters. Armies that only crossed the plain could not govern what they touched. Buyid power was applied to Baghdad because the city contained the offices, the magazines, and the audience from which the region was directed. Choosing that address, rather than a frontier fort with no chancery, is the cause. Prestige of the older court still hung over the Tigris. The town was the instrument by which newcomers could convert a victory into administration.',
+      what: 'The operation of 945 is a taking that stayed. Buyid forces received Baghdad and did not march off with loot. From that possession a dominion was drawn over central Iraq, with the city as its hinge. Inland districts remained a separate question. The importance of the year is local and structural at once: one city changed rulers, and a government took its shape from the city. The date does not blur into the next decade. Walls were kept, and the newcomers remained.',
+      consequence: 'Central Iraq no longer answered to the arrangements that had preceded the Buyid entry. Baghdad gave them a fixed point and gave their dominion the form of a governed region. An older title could linger in the palace while command sat with the newcomers. Later wars would press the same river. They would be pressing a settlement this year had already assigned. The loss that matters is the older command, and Baghdad is where it closed. Administration, not a passing camp, is what 945 left behind.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Buyid_dynasty', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const nara710: EraEvent = {
+  id: 'nara_710',
+  date: '0710',
+  precision: 'year',
+  title: 'Nara becomes the capital of Japan',
+  kind: 'diplomacy',
+  fronts: ['asia'],
+  countries: ['Japan'],
+  figures: [],
+  note: 'The period page says Empress Genmei established the capital of Heijō-kyō, present-day Nara, and that in 710 the capital moved from Fujiwara-kyō. It also says the court later went to Nagaoka-kyō in 784. The chronology calls Nara a Buddhist centre made the capital of Japan in 710, an honour it held until 784. The empress, the older capitals, and the Buddhist wording stay out of the retelling, which keeps Nara as Japan’s capital from 710 until 784.',
+  mapNote: 'Nara, made the capital of Japan in 710 and kept until 784.',
+  levels: {
+    primary: {
+      cause: 'Japan needed a fixed royal seat. In 710 that seat was placed at Nara.',
+      what: 'Nara was made the capital of Japan. The choice belongs to the year 710.',
+      consequence: 'From 710 until 784, Nara remained Japan’s capital. The city held the court through those years.',
+    },
+    secondary: {
+      cause: 'For generations the Japanese court had shifted its residence. In 710 the shift stopped at Nara, and the town was declared the royal capital. The cause is that decision to settle the government in one city, rather than to keep moving the palace whenever a reign changed. Japan’s political life gained an address.',
+      what: 'The founding of the capital succeeded in the same year it was announced. Nara received the court, and the title of capital attached to the town. Imperial business was thereafter conducted from that city. What had been a wandering palace became a fixed headquarters. The date of the change is 710, and the city of the change is Nara.',
+      consequence: 'The new capital outlasted the year of its creation. Nara kept the court until 784, so the choice of 710 was not a brief encampment. Japanese government had a home that subjects could name. The institution of a stable capital begins here, and the town is where it opened.',
+    },
+    university: {
+      cause: 'Classical Japan before 710 governed from residences that could be abandoned. A permanent seat required a planned city, avenues, and offices that would not travel with the sovereign. Nara was raised to be that seat, and the year marks the moment the court accepted it. The era takes its character from the city, not from a clash in another province. Authority in the islands had an address, and the address was Nara. Without that acceptance, later law codes and temple works would have lacked a centre.',
+      what: 'Officials and households shifted into Nara, and the capital operated from 710. The city acquired a role it had not carried. Direction of the realm now had streets, gates, and a palace that stayed when a sovereign died. This was foundation, not a progress that collected tribute and departed. The court remained in occupation. Provincial messengers who had chased a moving camp ceased to have that camp. The occurrence is a founded city joined to a settled crown.',
+      consequence: 'Thereafter the islands answered to a capital at Nara. Temporary palaces, the older pattern, gave way in 710 to an installation that lasted until 784. Direction of Japan from that city was new, and it proved durable. Subsequent sovereigns could transfer the seat only because this year had shown a capital could endure. Durability is the result, and Nara is where it was shown. Subjects could name the royal city, which is the political change the decades rest on.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nara_period', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
