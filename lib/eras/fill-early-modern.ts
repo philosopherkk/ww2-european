@@ -5212,3 +5212,190 @@ export const oxfordChalgrove1643Links: EraLink[] = [
   { lineId: 'oxford_chalgrove_1643', eventId: 'chalgrove_1643', at: 1 },
   { lineId: 'oxford_chalgrove_1643', eventId: 'chalgrove_1643', at: 2 },
 ];
+
+export const wakefield1643: EraEvent = {
+  id: 'wakefield_1643',
+  date: '1643-05',
+  precision: 'month',
+  title: 'Capture of Wakefield',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['thomas_fairfax', 'george_goring'],
+  note: 'Wikipedia dates the storm 21 May 1643 and places Howley Hall to the northeast of Wakefield. British Battles dates the attack 20 May 1643 and places the hall about seven miles to the north-west. Both send Sir Thomas Fairfax from Howley Hall against the town, and both name George Goring with the royalist garrison. Troop totals and the count of prisoners differ, so none are stated. Goring in his nightshirt is on the Wikipedia page only.',
+  mapNote: 'In May 1643 Sir Thomas Fairfax’s men left Howley Hall and stormed the royalist garrison at Wakefield.',
+  levels: {
+    primary: {
+      cause: 'Sir Thomas Fairfax meant to strike the royalist garrison of Wakefield and to free men taken at Seacroft.',
+      what: 'In May 1643 his soldiers left Howley Hall, attacked the town, and forced a way into Wakefield.',
+      consequence: 'The royalist garrison was overrun. George Goring, who commanded it for the king, lost the town.',
+    },
+    secondary: {
+      cause: 'A parliamentary reverse in the West Riding had left a batch of their riders in enemy hands. The local general wanted captives he could trade, so that those riders might come home. A market town packed with a royalist garrison was the place he picked for a night rush.',
+      what: 'Foot and horse met at a country house after dark and went on toward the borough. The blow fell in the small hours, before the defenders had stood to arms. Streets were forced house by house. Men caught in their quarters never formed a line that stood, and the marketplace was taken.',
+      consequence: 'The borough passed to the Commons. Its royalist commander did not save the men he had inside the streets, and the captives wanted for an exchange were taken. A district that had looked royalist after the earlier defeat had a parliamentary town again.',
+    },
+    university: {
+      cause: 'Spring in that part of Yorkshire had already swung twice, and a body of troopers raised for the Commons was still shut up after a lost fight on open moor. Their general chose not to wait on help from further south. He drew foot and mounted men out of the clothing towns, brought them together at a gentleman’s house once night had fallen, and pointed the whole party at the borough where the king’s horse commander lay with the garrison.',
+      what: 'The rendezvous was midnight. From the house the column took the road and came against the borough while most of the defenders were still in bed. Two hours of street fighting opened a way through. A countercharge, led by a man who had only just risen, did not restore the line. The borough’s gates and its marketplace were no longer in royalist keeping. The surprise, begun from that midnight meeting, was complete before the garrison could rally.',
+      consequence: 'What the night produced was a town that changed hands, and a bag of prisoners large enough to bargain with. The horse commander who had been asleep at the start was among those who could not get the garrison clear. Men taken on the moor earlier in the year now had a chance of exchange. The district’s balance, which that moor fight had seemed to settle, was open again.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Capture_of_Wakefield', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/battle-of-wakefield/', publisher: 'British Battles' },
+  ],
+};
+
+export const howleyWakefield1643: EraLine = {
+  id: 'howley_wakefield_1643',
+  name: 'Howley Hall to Wakefield',
+  from: '1643-05',
+  to: '1643-05',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'In May 1643 Sir Thomas Fairfax’s men left Howley Hall and stormed the royalist garrison at Wakefield.',
+  waypoints: [
+    { name: 'Howley Hall', lat: 53.7221492, lng: -1.6150276 },
+    { name: 'Wakefield', lat: 53.6829541, lng: -1.4967286 },
+  ],
+  sources: wakefield1643.sources,
+};
+
+export const howleyWakefield1643Links: EraLink[] = [
+  { lineId: 'howley_wakefield_1643', eventId: 'wakefield_1643', at: 0 },
+  { lineId: 'howley_wakefield_1643', eventId: 'wakefield_1643', at: 1 },
+];
+
+export const prague1757: EraEvent = {
+  id: 'prague_1757',
+  date: '1757-05-06',
+  precision: 'day',
+  title: 'Battle of Prague',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Prussia', 'Austria'],
+  figures: ['frederick_ii_prussia', 'charles_of_lorraine', 'schwerin'],
+  note: 'Wikipedia and British Battles both date the battle 6 May 1757. Wikipedia calls the village Štěrboholy and also Sterbohol, beside Prague. British Battles spells it Sterbohol. Strengths differ, so none are stated. Wikipedia says Count Browne died of his wounds. British Battles says he was already ill with tuberculosis. He is not given a separate life here. The Prussian columns did not leave one shared town, so the line is the village of the fight. Prague itself is the city the beaten army fell back on, not a second stage.',
+  mapNote: 'On 6 May 1757 Frederick the Great’s Prussians defeated the Austrians at Štěrboholy, the village beside Prague, and Field Marshal Schwerin was killed.',
+  levels: {
+    primary: {
+      cause: 'Frederick the Great brought a Prussian army against the Austrians who had gathered to cover Prague.',
+      what: 'On 6 May 1757 they fought at Štěrboholy, the village beside the city, and the Prussians won the field.',
+      consequence: 'It was a costly Prussian victory. Field Marshal Schwerin was killed, and the Austrians fell back toward Prague.',
+    },
+    secondary: {
+      cause: 'Charles of Lorraine stood with the Austrian host on the eastern side of the Bohemian capital, Browne beside him, while a Prussian king who had come down out of Saxony closed the distance. The ground they were about to dispute was not the streets inside the walls. It was a village a short way off, where the Austrian flank could be reached.',
+      what: 'The collision of 6 May fell on that village. Prussian foot and horse were pushed in against grenadiers and guns. Schwerin, the senior Prussian marshal after the king, was killed by fire as the attack went in. The Austrian line on that side gave way, and the greater part of it streamed back on the capital.',
+      consequence: 'A king’s victory had been bought with a marshal. The beaten host was inside the cover of the city, not destroyed on the village ground. What the morning decided was possession of the field outside the walls, and the death of the officer who had urged the blow. The capital itself had not been stormed.',
+    },
+    university: {
+      cause: 'Bohemia in the first spring of this war was the ground a Prussian king chose for a blow before his enemies could gather. Several corps, raised in different provinces, were pointed at the same capital. The Austrian answer was a position east of the houses, under Charles of Lorraine, with Browne still in the field though already a sick man. The village in front of that position, not the bridge or the square, was where a battle could be forced.',
+      what: 'Daylight on the sixth of May put Prussian columns onto the village and the ground between it and the next hamlets. Guns on the rise punished the first infantry push. The marshal who had pressed for speed was hit and killed while the attack was still being driven home. Cavalry then broke the flank that had been hurried across to meet them, and the defenders’ order on that wing collapsed back toward the walls.',
+      consequence: 'The field outside the capital belonged to the king, and the price was printed in the loss of a marshal as much as in the lists of the dead. Charles got the remainder of his host into the city. No storm of the streets followed that morning. The siege came afterwards, and it is another story. What ended on the village ground was an Austrian line, and the life of the Prussian officer who had insisted on striking it at once.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Prague_(1757)', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-prague/', publisher: 'British Battles' },
+  ],
+};
+
+export const schwerin: EraFigure = {
+  id: 'schwerin',
+  name: 'Field Marshal Schwerin',
+  role: 'commander',
+  country: 'Prussia',
+  allegiance: 'Prussia',
+  note: 'Wikipedia says Kurt Christoph Graf von Schwerin was killed by enemy fire at the battle on 6 May 1757. British Battles says Field Marshal Schwerin was killed while leading his own regiment into the attack, after seizing the colours. The regiment and the colours are on that page only. Browne, the Austrian marshal, is not this life.',
+  bio: {
+    primary: 'Field Marshal Schwerin was killed on 6 May 1757 in the Prussian attack at Štěrboholy, beside Prague.',
+    secondary: 'Schwerin was the senior Prussian marshal with Frederick at the village east of the Bohemian capital. On 6 May 1757, as the attack went in, enemy fire killed him. The king’s army still took the field. The life kept here is that command beside the king, and his death in the attack.',
+    university: 'The officer killed outside the Bohemian capital on 6 May 1757 is Field Marshal Schwerin, also named Kurt Christoph Graf von Schwerin. He stood with Frederick over the Prussian host, and he was among those who pressed for a blow at the village rather than a delay. Fire cut him down while the attack was being driven in. The army he had helped to bring there still won the ground. What this life holds is his place that morning, and his death on it, not a later siege and not the Austrian marshal who was also hit.',
+  },
+  sources: prague1757.sources,
+};
+
+export const sterboholy1757Place: EraLine = {
+  id: 'sterboholy_1757_place',
+  name: 'Štěrboholy',
+  from: '1757-05-06',
+  to: '1757-05-06',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Prussia',
+  summary: 'On 6 May 1757 Frederick the Great’s Prussians defeated the Austrians at Štěrboholy, beside Prague, and Schwerin was killed.',
+  waypoints: [{ name: 'Štěrboholy', lat: 50.0735698, lng: 14.5526409 }],
+  sources: prague1757.sources,
+};
+
+export const sterboholy1757Links: EraLink[] = [
+  { lineId: 'sterboholy_1757_place', eventId: 'prague_1757', at: 0 },
+];
+
+export const wilhelmsthal1762: EraEvent = {
+  id: 'wilhelmsthal_1762',
+  date: '1762-06-24',
+  precision: 'day',
+  title: 'Battle of Wilhelmsthal',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Britain', 'Hanover', 'France'],
+  figures: ['ferdinand_of_brunswick', 'prince_de_soubise', 'duc_destrees'],
+  note: 'Wikipedia spells the place Wilhelmsthal and dates the battle 24 June 1762, near Calden. British Battles spells it Wilhelmstahl, dates the same day, and places it in north-west Germany. Calden is not on the British Battles page, so the line uses the shared name. Both give Ferdinand 50,000 men and the French 70,000. Wikipedia adds that only 18,000 of the French were engaged, and it prints casualty figures British Battles does not match, so those figures are omitted. Grebenstein is named on the British Battles page only. Cassel, taken in November, is a later capture on the Wikipedia page. The French flight toward Kassel is not the same road, so it is not drawn.',
+  mapNote: 'On 24 June 1762 Prince Ferdinand of Brunswick, with 50,000 men, defeated a French army of 70,000 at Wilhelmsthal.',
+  levels: {
+    primary: {
+      cause: 'A French army under Soubise and the Duc d’Estrées pushed once more to take Hanover before the war could end.',
+      what: 'On 24 June 1762 Prince Ferdinand of Brunswick, with 50,000 men, defeated those 70,000 French at Wilhelmsthal.',
+      consequence: 'The French were beaten and drew off. Their chance of occupying Hanover was gone, and Ferdinand’s army kept the field.',
+    },
+    secondary: {
+      cause: 'France had spent the war trying to lay hands on the electorate, so that captured colonies might be bargained home. By the summer of 1762 that hope was wearing thin, and Soubise with d’Estrées was given one more thrust. Ferdinand of Brunswick, the allied commander, had 50,000 men in front of them. The French total was 70,000.',
+      what: 'The meeting was on 24 June, at Wilhelmsthal. Ferdinand worked around both flanks. A column in front and another in rear broke the French centre under Stainville. Soubise and d’Estrées could not keep the mass of their army in the fight.',
+      consequence: 'Allied victory closed the day. The larger French host left the ground, and the electorate they had come to occupy stayed out of their hands. Ferdinand was still the commander in the field when this last large action of his army was over. Peace was a later paper. The hamlet marks the defeat that ended the French push.',
+    },
+    university: {
+      cause: 'The western theatre in 1762 was no longer a struggle either court expected to reopen for many seasons. Paris wanted one success on the Weser side, enough to trade against islands already lost at sea. Two French marshals, Soubise and d’Estrées, were the men set to get it, at the head of 70,000. Opposite them Ferdinand of Brunswick kept an allied mix of British, Hanoverian, Hessian and Prussian regiments, counted at 50,000, and he did not mean to receive their thrust sitting still.',
+      what: 'The twenty-fourth of June is the day. Ferdinand’s columns passed the enemy flanks and came in on a centre held by Stainville, one body at the front and another at the back. That double blow took thousands out of the fight as prisoners and broke the stand. The rest of the French host, too large to have been all engaged, could not repair the hole. Wilhelmsthal is the name of that ground.',
+      consequence: 'No French occupation of the electorate followed. The army that had come for that occupation left the field and made for the Fulda. Ferdinand remained in command of the allies who had stopped them. A later capture of the regional city, and the treaty that closed the war, sit after this morning. What the ground records is the last large defeat of that French push, inflicted by an allied force smaller than the host it faced, and enough to finish the campaign.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Wilhelmsthal', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-wilhelmstahl/', publisher: 'British Battles' },
+  ],
+};
+
+export const ducDestrees: EraFigure = {
+  id: 'duc_destrees',
+  name: 'Duc d’Estrées',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia styles him Duc d’Estrées. British Battles styles him the Duc D’Estrées. Both name him, with Prince Soubise, over the French army of 70,000 that Prince Ferdinand of Brunswick defeated at Wilhelmsthal on 24 June 1762. Soubise already has a life and is not repeated here.',
+  bio: {
+    primary: 'The Duc d’Estrées commanded, with Soubise, the French army of 70,000 that Ferdinand defeated at Wilhelmsthal on 24 June 1762.',
+    secondary: 'D’Estrées was one of the two French commanders sent, in the last summer of the war, to occupy Hanover. Soubise stood with him over an army of 70,000. On 24 June 1762 Prince Ferdinand of Brunswick, with 50,000 allies, defeated them at Wilhelmsthal. The life is his share of that lost command.',
+    university: 'The marshal set beside Soubise over the last French push against the electorate is the Duc d’Estrées. Their combined host was counted at 70,000. Ferdinand of Brunswick met them on 24 June 1762 at Wilhelmsthal with 50,000 men, worked around the flanks, and broke the centre. The army d’Estrées had helped to bring there left the field. What this life keeps is that joint command and that defeat, not Soubise’s earlier battles and not the peace that followed.',
+  },
+  sources: wilhelmsthal1762.sources,
+};
+
+export const wilhelmsthal1762Place: EraLine = {
+  id: 'wilhelmsthal_1762_place',
+  name: 'Wilhelmsthal',
+  from: '1762-06-24',
+  to: '1762-06-24',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Brunswick',
+  summary: 'On 24 June 1762 Prince Ferdinand of Brunswick, with 50,000 men, defeated a French army of 70,000 at Wilhelmsthal.',
+  waypoints: [{ name: 'Wilhelmsthal', lat: 51.3904531, lng: 9.4148428 }],
+  sources: wilhelmsthal1762.sources,
+};
+
+export const wilhelmsthal1762Links: EraLink[] = [
+  { lineId: 'wilhelmsthal_1762_place', eventId: 'wilhelmsthal_1762', at: 0 },
+];
