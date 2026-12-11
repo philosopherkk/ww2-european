@@ -5399,3 +5399,231 @@ export const wilhelmsthal1762Place: EraLine = {
 export const wilhelmsthal1762Links: EraLink[] = [
   { lineId: 'wilhelmsthal_1762_place', eventId: 'wilhelmsthal_1762', at: 0 },
 ];
+
+export const emsdorf1760: EraEvent = {
+  id: 'emsdorf_1760',
+  date: '1760-07',
+  precision: 'month',
+  title: 'Battle of Emsdorf',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Britain', 'Hanover', 'France'],
+  figures: ['hereditary_prince_hesse', 'glaubitz'],
+  note: 'Wikipedia dates the fight 16 July 1760 at Emsdorf in Hesse. British Battles heads the day as 14 July 1760, and also says the column left Fritzlar on 15 July and found Glaubitz at Emsdorf the next day. The day is not used. Prince Ferdinand is named on the British Battles page only. Both name the hereditary prince of Hesse-Kassel, called the Erbprinz on that page, against Marechal de Camp Glaubitz, and both put each force at about 3,000.',
+  mapNote: 'In July 1760 the hereditary prince of Hesse-Kassel, with about 3,000 men, defeated Glaubitz’s French force of about the same size at Emsdorf.',
+  levels: {
+    primary: {
+      cause: 'A French depot at Marburg still fed the army on that front, and a raid was sent to break the line that supplied it.',
+      what: 'In July 1760 the hereditary prince of Hesse-Kassel, with about 3,000 men, caught Glaubitz and about 3,000 French troops at Emsdorf.',
+      consequence: 'Glaubitz was beaten off the village. The prince’s column kept the ground, and that French detachment did not form there again.',
+    },
+    secondary: {
+      cause: 'The French communications in Hesse still ran through a magazine town, and a blow there was worth more than another meeting of the main hosts. The heir of Hesse-Kassel gathered Hanoverian battalions, Hessian foot, jägers and the new British light dragoons, about 3,000 together, and aimed them at Marburg.',
+      what: 'They found the French-paid German regiments at their meal in a Hessian village, quite unsuspecting. Musketry from the Hessian battalions struck the companies that managed to stand. Light parties closed the side lanes. The British dragoons then rode into the files that tried to get clear of the houses.',
+      consequence: 'The village stayed with the raiders. A posted body of that strength ceased to be a formed corps on the road that led towards the magazine. The heir’s column kept the ground it had taken, and Glaubitz did not restore a line.',
+    },
+    university: {
+      cause: 'High summer in 1760 left the war in western Germany a struggle over roads and magazines as much as over the main hosts. An inland depot at Marburg, on the French communications, was the target of a raid. The detachment picked for the errand mixed Hanoverian foot with men raised in Hesse, jägers, and one British mounted regiment formed for this sort of work. Their chief was the heir of the Hessian house, and the whole party numbered about 3,000, matching the guard it would meet.',
+      what: 'Contact came while the opposing German battalions, serving for France, were at food in a village of that same district, with scarcely a sentry out. The first minutes belonged to surprise. Companies that got into line met a heavy fire from the Hessian half of the attack, and parties that tried the side paths found them already stopped by the light troops. British dragoons then struck the retirement, so that a withdrawal which had begun in ranks finished as a scatter over the fields beyond the houses.',
+      consequence: 'Glaubitz’s posted body was broken, and the heir who led the mixed column still held the village when the firing died. About 3,000 French-paid soldiers had been taken off the communications that ran towards the magazine at Marburg. The guard that had sat down to eat in Emsdorf was no longer a formed body on that road, which was the military point of the afternoon.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Emsdorf', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-emsdorf/', publisher: 'British Battles' },
+  ],
+};
+
+export const hereditaryPrinceHesse: EraFigure = {
+  id: 'hereditary_prince_hesse',
+  name: 'Hereditary Prince of Hesse-Kassel',
+  role: 'commander',
+  country: 'Hesse-Kassel',
+  allegiance: 'Hanover',
+  note: 'Wikipedia calls him the Prince of Hesse-Kassel and, in the summary line, the Hereditary Prince of Hesse-Kassel. British Battles calls him the Erbprinz of Hesse-Kassel. Both give him about 3,000 men against Glaubitz at Emsdorf in July 1760. Ferdinand of Brunswick, who sent the raid on the British Battles page, is not given a second life here.',
+  bio: {
+    primary: 'The hereditary prince of Hesse-Kassel led about 3,000 men who defeated Glaubitz at Emsdorf in July 1760.',
+    secondary: 'He led the column aimed at the French magazine at Marburg. In July 1760 he took Hanoverian and Hessian battalions, jägers and British dragoons, about 3,000 in all, and caught Glaubitz’s men at their meal in Emsdorf. The French-paid detachment was broken, and he kept the village.',
+    university: 'The officer at the head of the raid on the inland magazine was the heir of Hesse-Kassel, the hereditary prince. His column mixed Hanoverian foot, Hessian battalions, jägers and one new British light-dragoon regiment, and it was counted at about 3,000, the same size as the guard it was about to meet. In July 1760 that guard, German regiments in French pay under Glaubitz, was surprised at Emsdorf. The prince’s attack broke it. What this life keeps is that command, that village, and the defeat he inflicted there.',
+  },
+  sources: emsdorf1760.sources,
+};
+
+export const glaubitz: EraFigure = {
+  id: 'glaubitz',
+  name: 'Glaubitz',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia styles him Marechal de Camp von Glaubitz and, in the summary line, Baron von Glaubitz. British Battles styles him Marechal de Camp Glaubitz. Both put his force at about 3,000 and both place his defeat at Emsdorf in July 1760.',
+  bio: {
+    primary: 'Glaubitz commanded the French force of about 3,000 that the hereditary prince of Hesse-Kassel defeated at Emsdorf in July 1760.',
+    secondary: 'Marechal de Camp Glaubitz held the German regiments in French pay that were posted by the magazine road. In July 1760, with about 3,000 men, he was caught at Emsdorf while his soldiers were at their meal. Hessian fire and British dragoons broke the detachment, and he did not keep the village.',
+    university: 'The officer on the French side of this village fight was Glaubitz, a marechal de camp set over German battalions hired into French service, with hussars and light troops, about 3,000 altogether. They were the local guard on the communications that ran towards the magazine at Marburg. In July 1760 the hereditary prince of Hesse-Kassel came on them at Emsdorf before they had stood to arms. Glaubitz got some companies into line and tried to get the rest away. He failed. The life recorded here is that lost command, and the afternoon on which his detachment ceased to be a formed body on that road.',
+  },
+  sources: emsdorf1760.sources,
+};
+
+export const emsdorf1760Place: EraLine = {
+  id: 'emsdorf_1760_place',
+  name: 'Emsdorf',
+  from: '1760-07',
+  to: '1760-07',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Hesse-Kassel',
+  summary: 'In July 1760 the hereditary prince of Hesse-Kassel defeated a French force of about 3,000 at Emsdorf in Hesse.',
+  waypoints: [{ name: 'Emsdorf', lat: 50.8670706, lng: 8.9854002 }],
+  sources: emsdorf1760.sources,
+};
+
+export const emsdorf1760Links: EraLink[] = [
+  { lineId: 'emsdorf_1760_place', eventId: 'emsdorf_1760', at: 0 },
+];
+
+export const kesselsdorf1745: EraEvent = {
+  id: 'kesselsdorf_1745',
+  date: '1745-12-15',
+  precision: 'day',
+  title: 'Battle of Kesselsdorf',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Prussia', 'Saxony', 'Austria'],
+  figures: ['leopold_of_anhalt', 'field_marshal_rutowsky'],
+  note: 'Wikipedia and British Battles both date the battle 15 December 1745 and place it at Kesselsdorf in Saxony, in front of Dresden. A picture caption on the British Battles page prints 1747, while the date line and the account print 1745, so 1745 is the year used. Strengths differ, 32,000 on the Wikipedia summary against 21,000 foot and 9,000 horse on the British Battles page, so none are stated. Leipzig and Meissen are in the Wikipedia advance only. The Treaty of Dresden is on the British Battles page only.',
+  mapNote: 'On 15 December 1745 Leopold of Anhalt-Dessau defeated Field Marshal Rutowsky’s Saxon army at Kesselsdorf, near Dresden.',
+  levels: {
+    primary: {
+      cause: 'In the Second Silesian War a Saxon army under Field Marshal Rutowsky, with an Austrian contingent, held Kesselsdorf to cover Dresden.',
+      what: 'On 15 December 1745 Leopold of Anhalt-Dessau, the Old Dessauer, attacked that position and took the town.',
+      consequence: 'The Prussians won the field. Rutowsky’s Saxons were defeated and did not keep Kesselsdorf.',
+    },
+    secondary: {
+      cause: 'Saxony was still in the war beside Austria, and its capital was the point a Prussian army was closing on. Field Marshal Rutowsky put the Saxon army, and the Austrians who had joined him, into a position at Kesselsdorf so that Dresden would not lie open. Leopold of Anhalt-Dessau, already called the Old Dessauer, was the veteran coming against that post.',
+      what: 'The meeting was on 15 December 1745. The Saxons stood on a line that ran from the town towards the Elbe, with the Austrian contingent on the riverward side. Leopold attacked them at Kesselsdorf. The Saxon formation in the town gave way, and the post that had covered the way to Dresden was lost.',
+      consequence: 'A Prussian victory closed the day. The army Rutowsky had posted at Kesselsdorf was beaten on the field it had chosen. Dresden is the city that position had been meant to shield, and the shield failed on the ground outside the capital. The covering stand was over.',
+    },
+    university: {
+      cause: 'Late in 1745 the Second Silesian War had narrowed to whether Saxony could still keep a field army between the Prussians and its own capital. Austria had put a contingent beside the Saxons, and Field Marshal Rutowsky was the officer over that combined post. He chose ground at Kesselsdorf, a town in Saxony on the Dresden side of the advance, and he drew his line from the houses out towards the Elbe. The Prussian general coming up was Leopold of Anhalt-Dessau, long in service and known to his own men as the Old Dessauer.',
+      what: 'On 15 December 1745 the armies met at that town. Rutowsky’s Saxons held the line running from Kesselsdorf towards the river, and the Austrians who had joined him stood on the riverward part of it. Leopold sent his infantry against the town. The Saxon hold there was broken. Once that end of the line was gone, the rest of the position, stretched towards the Elbe, could not be kept as a covering stand in front of Dresden.',
+      consequence: 'Leopold had the field. The post Rutowsky had placed at Kesselsdorf, meant to stand between a Prussian army and Dresden, did not survive the day. The Austrian contingent beside the Saxons did not alter that result. What 15 December 1745 decided in Saxony was the loss of the covering position and a clear Prussian victory over the Saxon army on the ground it had chosen that morning.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kesselsdorf', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/the-battle-of-kesselsdorf/', publisher: 'British Battles' },
+  ],
+};
+
+export const leopoldOfAnhalt: EraFigure = {
+  id: 'leopold_of_anhalt',
+  name: 'Leopold of Anhalt-Dessau',
+  role: 'commander',
+  country: 'Prussia',
+  allegiance: 'Prussia',
+  note: 'Wikipedia names him Leopold I, Prince of Anhalt-Dessau, and the Old Dessauer. British Battles names him Prinz Leopold of Anhalt-Dessau, the Old Dessauer. Both give him the Prussian command that defeated Rutowsky at Kesselsdorf on 15 December 1745.',
+  bio: {
+    primary: 'Leopold of Anhalt-Dessau, the Old Dessauer, commanded the Prussians who defeated the Saxons at Kesselsdorf on 15 December 1745.',
+    secondary: 'He was the veteran Prussian prince sent against the Saxon army that Field Marshal Rutowsky had posted at Kesselsdorf to cover Dresden. On 15 December 1745 he attacked the town and broke the Saxon hold there, and he won the field. The life is that command and that victory over the covering army.',
+    university: 'The Prussian general at Kesselsdorf was Leopold, prince of Anhalt-Dessau, whom his army called the Old Dessauer. In the Second Silesian War he was the officer closing on the Saxon post that covered Dresden. On 15 December 1745 he attacked the town where Rutowsky had made his stand, and his foot broke the Saxon hold. The position between his army and the Saxon capital was gone by the end of the day. What is kept here is his command that morning and the defeat he inflicted, not the king’s separate column and not the peace that followed the campaign.',
+  },
+  sources: kesselsdorf1745.sources,
+};
+
+export const fieldMarshalRutowsky: EraFigure = {
+  id: 'field_marshal_rutowsky',
+  name: 'Field Marshal Rutowsky',
+  role: 'commander',
+  country: 'Saxony',
+  allegiance: 'Saxony',
+  note: 'Wikipedia and British Battles both name Field Marshal Rutowsky as the Saxon commander at Kesselsdorf on 15 December 1745, with an Austrian contingent beside him. British Battles also gives him the personal name Frederick. The personal name is not required for the life.',
+  bio: {
+    primary: 'Field Marshal Rutowsky commanded the Saxon army, with an Austrian contingent, that Leopold of Anhalt-Dessau defeated at Kesselsdorf on 15 December 1745.',
+    secondary: 'Rutowsky posted the Saxons at Kesselsdorf so that Dresden would stay covered, and an Austrian contingent stood with him on the line towards the Elbe. On 15 December 1745 the Old Dessauer attacked the town and broke that post. Rutowsky did not keep the field, and the covering position was lost.',
+    university: 'The officer set over the Saxon army in front of Dresden was Field Marshal Rutowsky. He had Austrian troops beside his own, and he made Kesselsdorf the town end of a line meant to stop the Prussians short of the capital, the line running on towards the Elbe. On 15 December 1745 Leopold of Anhalt-Dessau struck that town. The Saxon hold did not last. Rutowsky’s men lost the position they had taken up to shield Dresden. This life is that covering command and its loss on that December day.',
+  },
+  sources: kesselsdorf1745.sources,
+};
+
+export const kesselsdorf1745Place: EraLine = {
+  id: 'kesselsdorf_1745_place',
+  name: 'Kesselsdorf',
+  from: '1745-12-15',
+  to: '1745-12-15',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Prussia',
+  summary: 'On 15 December 1745 Leopold of Anhalt-Dessau defeated Field Marshal Rutowsky’s Saxon army at Kesselsdorf.',
+  waypoints: [{ name: 'Kesselsdorf', lat: 51.0326735, lng: 13.5881471 }],
+  sources: kesselsdorf1745.sources,
+};
+
+export const kesselsdorf1745Links: EraLink[] = [
+  { lineId: 'kesselsdorf_1745_place', eventId: 'kesselsdorf_1745', at: 0 },
+];
+
+export const basingHouse1645: EraEvent = {
+  id: 'basing_house_1645',
+  date: '1645-10-14',
+  precision: 'day',
+  title: 'Storming of Basing House',
+  kind: 'siege',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['oliver_cromwell', 'marquess_of_winchester'],
+  note: 'Wikipedia and British Battles both date the storm 14 October 1645 and name Oliver Cromwell against John Paulet, fifth Marquess of Winchester, at Basing House by Basingstoke in Hampshire. Both record the later order that the house be totally slighted and demolished. British Battles calls the marquess a senior Catholic. Wikipedia records Roman Catholics and priests among the garrison. Garrison strengths and the number of dead are not the same, so they are omitted. Heavy guns on the British Battles page belong to Waller’s earlier attempt, not to this storm.',
+  mapNote: 'On 14 October 1645 Oliver Cromwell’s men stormed Basing House at Basingstoke, and parliament ordered the house slighted and demolished.',
+  levels: {
+    primary: {
+      cause: 'The Marquess of Winchester had held Basing House for the king through repeated attacks by parliament’s armies.',
+      what: 'On 14 October 1645 Oliver Cromwell’s soldiers stormed the house at Basingstoke in Hampshire.',
+      consequence: 'The garrison was overcome. Parliament ordered what remained of the house to be slighted and demolished.',
+    },
+    secondary: {
+      cause: 'A great Hampshire seat, owned by John Paulet, fifth Marquess of Winchester, had been turned into a royalist stronghold on the road from London towards the west, and it had already survived more than one attempt to take it. By the autumn of 1645 parliament could send Oliver Cromwell to finish a house the king’s field forces could no longer keep.',
+      what: 'Cromwell brought his men up to the works at Basingstoke. On the morning of 14 October 1645 the house was stormed. The men inside could not hold the circuit once the storm broke in. Winchester’s garrison was overrun in the buildings he had defended from the war’s early years.',
+      consequence: 'Possession passed to parliament. By a later order the house was slighted and demolished, and the materials were free to anyone who would carry them off. A royalist seat that had outlasted earlier attacks did not outlast the storm of 14 October.',
+    },
+    university: {
+      cause: 'From the opening autumn of the civil war a nobleman’s palace in Hampshire had been filled with a royal garrison. It stood on the main road from London towards the west country, and parties from the house could trouble that road. John Paulet, Marquess of Winchester, owned the seat and stayed with its defence. Parliamentary columns had tried the place more than once and had been kept out. In 1645 those outlying posts could be taken in turn, and Oliver Cromwell was given the last attack on Basing House.',
+      what: 'The last attack fell in October. On the morning of 14 October 1645 Cromwell’s soldiers stormed the house at Basingstoke. Fighting through the buildings overran the defenders who had held them. Winchester, owner of the seat as well as its commander, could not keep a formed body inside. The parliamentary foot were through the works before that morning ended, and the long defence of the Hampshire house was finished.',
+      consequence: 'Parliament resolved that the house and its walls be totally slighted and demolished, the materials free to anyone who would carry them off. The military post was not rebuilt. A seat that had been a royalist stronghold through earlier attacks ended as a demolished house, and the marquess who had defended it lost both the garrison and the building. Cromwell’s men had taken Basing House on 14 October 1645.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Basing_House', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/siege-of-basing-house/', publisher: 'British Battles' },
+  ],
+};
+
+export const marquessOfWinchester: EraFigure = {
+  id: 'marquess_of_winchester',
+  name: 'Marquess of Winchester',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and British Battles both name John Paulet, fifth Marquess of Winchester, as the owner who defended Basing House until Oliver Cromwell stormed it on 14 October 1645. Both record the order to slight and demolish the house.',
+  bio: {
+    primary: 'John Paulet, Marquess of Winchester, owned Basing House and held it for the king until Cromwell stormed it on 14 October 1645.',
+    secondary: 'Winchester turned his Hampshire seat into a royalist garrison on the London road and defended it through earlier attacks. On 14 October 1645 Oliver Cromwell’s men stormed the house. The marquess lost the post, and parliament ordered the building slighted and demolished. The life is that long defence and the storm that ended it.',
+    university: 'The owner who stayed inside Basing House was John Paulet, fifth Marquess of Winchester. He garrisoned the Hampshire seat for King Charles and held it when earlier parliamentary forces drew off. On 14 October 1645 Oliver Cromwell’s soldiers stormed the house at Basingstoke, and the garrison Paulet had kept there was overrun. Parliament afterwards ordered the remains slighted and demolished. What this life keeps is his ownership, his defence, and the loss of the house on that October morning.',
+  },
+  sources: basingHouse1645.sources,
+};
+
+export const basingHouse1645Place: EraLine = {
+  id: 'basing_house_1645_place',
+  name: 'Basing House',
+  from: '1645-10-14',
+  to: '1645-10-14',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Parliament',
+  summary: 'On 14 October 1645 Oliver Cromwell’s men stormed Basing House, and parliament ordered the house slighted and demolished.',
+  waypoints: [{ name: 'Basing House', lat: 51.2697937, lng: -1.0522522 }],
+  sources: basingHouse1645.sources,
+};
+
+export const basingHouse1645Links: EraLink[] = [
+  { lineId: 'basing_house_1645_place', eventId: 'basing_house_1645', at: 0 },
+];
