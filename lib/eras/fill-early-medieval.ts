@@ -3775,3 +3775,147 @@ export const hamburg808: EraEvent = {
     },
   ],
 };
+
+export const battleOfOstia849: EraEvent = {
+  id: 'battle_of_ostia_849',
+  date: '0849',
+  precision: 'year',
+  title: 'Muslim raiders defeated at Ostia',
+  kind: 'battle',
+  fronts: ['italy', 'mediterranean'],
+  countries: ['Italy', 'Muslims'],
+  figures: [],
+  note: "The battle page dates 849 and says another attack towards Rome led to the Battle of Ostia. It names Caesar, son of Sergius I of Naples, in command off Ostia, and it names Pope Leo IV and a storm. The chronology dates 849, calls the fight the Battle of Ostia, and says Muslim raiders were defeated by a fleet and army from united Italian seaport cities led by the Duke of Naples. Caesar, the pope, the storm, the fleet, and the ducal title stay out of the year, which keeps Naples and the Italian victory at Ostia.",
+  mapNote: "Ostia, where Muslim raiders were defeated in 849 by an Italian force with Naples at its head.",
+  levels: {
+    primary: {
+      cause: "In 849 Muslim raiders were met at Ostia. An Italian force, with Naples at its head, stood against them there.",
+      what: "The fight at Ostia went against the Muslim raiders. The Italian force, with Naples at its head, won the battle.",
+      consequence: "The raid failed at Ostia in 849. Naples and the Italian force had beaten the Muslim attack.",
+    },
+    secondary: {
+      cause: "Italy in 849 had to answer Muslim raiders, and the answer gathered at Ostia. Naples stood at the head of the Italian force that met them. The cause is that meeting: raiders who had come in aggression, an Italian body of men under Naples, and the place Ostia where the two sides closed. The year holds the decision to fight there rather than to leave the raiders unopposed along the shore.",
+      what: "Ostia became a defeat for the Muslim raiders. The Italian force, Naples at its head, carried the day and did not let the attack break through. What 849 records is a won battle, not a landing left standing, and the name of the fight is the Battle of Ostia. The men who had sailed out with Naples were the winners.",
+      consequence: "Once the raiders had lost at Ostia, Italy could count 849 as a year the attack failed. Naples had led the force that beat them. The result is plain: a Muslim raid was stopped, and the Italian side that had gone out to meet it was the side left with the victory at that place.",
+    },
+    university: {
+      cause: "The engagement belongs to a year when Muslim raiders tested Italy and found a collected reply. Towns did not wait apart. They gathered a force, and the city that directed it was Naples. The place where that force met the incoming raid is Ostia. The cause is the decision to fight together, under Naples, against those raiders in 849, at the spot the battle name still carries. No further town is required to see why the sides closed.",
+      what: "Combat at Ostia ended as a clear loss for the Muslim raiders. The Italian force, Naples supplying its head, was the side that prevailed. No foothold is what the year leaves behind. The military content is that finished beating, given at Ostia and given to the men Naples had led. The fight has kept the name Battle of Ostia, and 849 is its date. That name stays with the battle.",
+      consequence: "The shore stayed with the Italian side that had fought. A Muslim raid was turned back at Ostia, and 849 keeps the date of the check. Naples stands as the city that had headed the winning force. The consequence that belongs with the battle itself is the failed raid and the Italian victory at Ostia. Later building elsewhere is another year. This year ends with the raiders beaten.",
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Ostia',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const treatyOfOrihuela713: EraEvent = {
+  id: 'treaty_of_orihuela_713',
+  date: '0713',
+  precision: 'year',
+  title: 'A treaty is signed at Orihuela',
+  kind: 'treaty',
+  fronts: ['iberia'],
+  countries: ['Muslims', 'Visigoths'],
+  figures: [],
+  note: "The treaty page dates 713, places the accord in the city of Orihuela in the Iberian Peninsula, and names Abd al-Aziz and the Visigoth Theodemir. It also lists further towns in the south of Spain. The chronology dates 713, names Orihuela in Spain, and says a treaty between Muslim invaders and Visigoth defenders was signed. It adds that Christians and Jews kept property and religion, paid fairer taxes, and retained local leadership. The personal names, the further towns, and those terms stay out of the year.",
+  mapNote: "Orihuela, in Spain, where Muslim invaders and Visigoth defenders signed a treaty in 713.",
+  levels: {
+    primary: {
+      cause: "Muslim invaders had entered Spain. In 713 they and the Visigoth defenders of Orihuela signed a treaty there.",
+      what: "The agreement made at Orihuela in 713 bound the Muslim newcomers and the Visigoth defenders of that Spanish town.",
+      consequence: "Orihuela, in Spain, had a treaty from 713. Muslim invaders and Visigoth defenders had settled the town by that accord.",
+    },
+    secondary: {
+      cause: "Southern Spain in 713 was no longer only a Visigoth field. Muslim armies had come in, and at Orihuela the defenders of the town chose a written peace rather than a further fight. The cause is that choice: invaders who had arrived, Visigoth holders of the place, and a town in Spain where they agreed to sign.",
+      what: "What was signed is the treaty of Orihuela. The year is 713. Muslim invaders and the Visigoth defenders of the town put their agreement into an accord in Spain. The act is a pact, not a siege left open and not a battle told as the main deed. Orihuela is the city of the signing.",
+      consequence: "After the signing, Orihuela stood as a Spanish town governed by a treaty between Muslim invaders and Visigoth defenders. The result of 713 is that accord. Later arguments about houses and payments are not required for the outcome. What the year keeps is a peace made in the town.",
+    },
+    university: {
+      cause: "The pact of 713 sits where conquest met a town that still had Visigoth defenders. Muslim invaders were already in Spain, and Orihuela was the place they dealt with those defenders by agreement instead of by a continued assault. The cause is political: newcomers strong enough to demand terms, and local holders who answered with a treaty. No second city has to be named before the aim is clear. The aim is Orihuela, and the year of the bargain is 713.",
+      what: "The instrument itself is a treaty signed at Orihuela. Muslim invaders and Visigoth defenders are the parties, Spain is the country, and 713 is the date. Nothing in the record turns the day into a pitched battle or a crowning. The content is the accord: a written settlement made in that town between the invaders and the defenders who still held it. Orihuela is where the document belongs.",
+      consequence: "Once the treaty existed, Orihuela was a town in Spain whose relation to the Muslim invaders had been fixed with the Visigoth defenders. The consequence of 713 is that settlement, not a catalogue of every later due. The town remained the place of the bargain, and the two sides remained the parties to it. What lasts from the year is the peace they signed there.",
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Treaty_of_Orihuela',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const alexandria646: EraEvent = {
+  id: 'alexandria_646',
+  date: '0646',
+  precision: 'year',
+  title: 'Amr defeats the enemy at Alexandria',
+  kind: 'battle',
+  fronts: ['africa', 'mediterranean'],
+  countries: ['Arabs'],
+  figures: ['amr_ibn_al_as'],
+  note: "The commander’s life says he besieged and captured Alexandria in the summer of 646, after a Byzantine expedition under Manuel had occupied the city in 645. It calls him an Arab commander and a governor of Egypt. The chronology dates 646 and says the Arab general ’Amr ibn al-’As defeats an uprising in Alexandria. A nearby line dates the Arab conquest of Egypt to 643. The summer, Manuel, the year 645, the governorship, and the word uprising stay out of the year.",
+  mapNote: "Alexandria, where Amr ibn al-As defeated the force opposed to him in 646.",
+  levels: {
+    primary: {
+      cause: "In 646 the Arab Amr ibn al-As faced opposition inside Alexandria and moved to put it down.",
+      what: "Amr ibn al-As defeated the force opposed to him at Alexandria. The victory belongs to 646.",
+      consequence: "Alexandria, after 646, was a city where Amr ibn al-As had beaten the enemy who stood against him.",
+    },
+    secondary: {
+      cause: "Alexandria in 646 was not a quiet port. Opposition had risen inside the city, and the Arab Amr ibn al-As took the task of breaking it. The cause is his decision to fight that resistance where it stood, in Alexandria, during that year. No earlier road has to be drawn before the aim is clear.",
+      what: "The action of 646 is the defeat Amr ibn al-As inflicted at Alexandria. He overcame the force that opposed him there. The deed is a victory in the city, dated to that year, and tied to his name. What the record keeps is the beating, not a catalogue of arrivals from the year before.",
+      consequence: "With the opposition broken, Alexandria in 646 was a city Amr ibn al-As had mastered by arms. The result is his victory there. What this year keeps is the Arab’s success against the force that had stood against him in the city, a success dated to 646 and located in Alexandria.",
+    },
+    university: {
+      cause: "The crisis of 646 is local to Alexandria and personal to Amr ibn al-As. Resistance inside the city had to be met, and he was the Arab who met it. The cause is not a distant frontier skirmish and not a sermon. It is his decision to crush opposition in the city during that single year. Alexandria is the setting, and it is the reason the year is marked.",
+      what: "Fighting produced a clear result. At Alexandria, Amr ibn al-As defeated the force drawn up against him, and 646 is the year of that defeat. The military content is the completed beating, given in the city and given to him. Nothing in the record reads as a drawn bargain. Those who opposed him were beaten, and he left as the victor in Alexandria. The city names the victory.",
+      consequence: "Authority in the city shifted towards the winner. Amr ibn al-As came away from the struggle of 646 able to treat Alexandria as a place he had subdued. The year keeps that shift, and the city’s name keeps its place. Open resistance there had failed. The gain is his victory, won in the fight and dated to that year, with Alexandria as the city it changed.",
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Amr_ibn_al-As',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const amrIbnAlAs: EraFigure = {
+  id: 'amr_ibn_al_as',
+  name: 'Amr ibn al-As',
+  role: 'commander',
+  country: 'Arabs',
+  allegiance: 'Arabs',
+  note: "The life page calls him an Arab commander, dates the capture of Alexandria to the summer of 646, and names Manuel’s expedition of 645. The chronology calls him an Arab general, spells him ’Amr ibn al-’As, and says that in 646 he defeats an uprising in Alexandria. The summer, Manuel, the governorship, and the two titles stay out of the life, which keeps the Arab victory at Alexandria in 646.",
+  bio: {
+    primary: "Amr ibn al-As was the Arab who, in 646, defeated the force opposed to him at Alexandria.",
+    secondary: "Amr ibn al-As is the Arab who broke the opposition at Alexandria in 646. The life is that victory in the city. He took the fight to the force that stood against him, he won it, and the year dates the success. Alexandria is where the enemy faced him. What remains is the man who turned resistance in that city into his own triumph.",
+    university: "Amr ibn al-As stands as the Arab whose arms decided Alexandria in 646. He defeated the force opposed to him there, and the life does not reach past that victory. It is the man who, in 646, made Alexandria the place where opposition to him failed, and who is remembered for that success in the city. The year and the city are the whole of the life.",
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Amr_ibn_al-As',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};

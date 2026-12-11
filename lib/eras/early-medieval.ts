@@ -125,6 +125,10 @@ import {
   kiev882,
   olegOfKiev,
   hamburg808,
+  battleOfOstia849,
+  treatyOfOrihuela713,
+  alexandria646,
+  amrIbnAlAs,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -1696,6 +1700,75 @@ const roundFiftyNine: EraEpisode = {
   links: [{ lineId: 'hamburg_808_place', eventId: 'hamburg_808', at: 0 }],
 };
 
+const ostia849Place: EraLine = {
+  id: 'ostia_849_place',
+  name: 'Ostia',
+  from: '0849',
+  to: '0849',
+  domain: 'sea',
+  mover: 'Naples',
+  routeKind: 'site',
+  summary: 'In 849 an Italian force, with Naples at its head, defeated Muslim raiders at Ostia.',
+  waypoints: [{ name: 'Ostia', lat: 41.7318483, lng: 12.2779645 }],
+  sources: battleOfOstia849.sources,
+};
+
+const roundSixty: EraEpisode = {
+  id: 'ostia-849',
+  title: 'The Battle of Ostia',
+  monthLabel: 'Year 849',
+  events: [battleOfOstia849],
+  lines: [ostia849Place],
+  figures: [],
+  links: [{ lineId: 'ostia_849_place', eventId: 'battle_of_ostia_849', at: 0 }],
+};
+
+const orihuela713Place: EraLine = {
+  id: 'orihuela_713_place',
+  name: 'Orihuela',
+  from: '0713',
+  to: '0713',
+  domain: 'land',
+  mover: 'Muslims',
+  routeKind: 'site',
+  summary: 'In 713 Muslim invaders and Visigoth defenders signed a treaty at Orihuela in Spain.',
+  waypoints: [{ name: 'Orihuela', lat: 38.0856891, lng: -0.9448805 }],
+  sources: treatyOfOrihuela713.sources,
+};
+
+const roundSixtyOne: EraEpisode = {
+  id: 'orihuela-713',
+  title: 'The Treaty of Orihuela',
+  monthLabel: 'Year 713',
+  events: [treatyOfOrihuela713],
+  lines: [orihuela713Place],
+  figures: [],
+  links: [{ lineId: 'orihuela_713_place', eventId: 'treaty_of_orihuela_713', at: 0 }],
+};
+
+const alexandria646Place: EraLine = {
+  id: 'alexandria_646_place',
+  name: 'Alexandria',
+  from: '0646',
+  to: '0646',
+  domain: 'land',
+  mover: 'Arabs',
+  routeKind: 'site',
+  summary: 'In 646 the Arab Amr ibn al-As defeated the force opposed to him at Alexandria.',
+  waypoints: [{ name: 'Alexandria', lat: 31.1991806, lng: 29.8951716 }],
+  sources: alexandria646.sources,
+};
+
+const roundSixtyTwo: EraEpisode = {
+  id: 'alexandria-646',
+  title: 'Amr at Alexandria',
+  monthLabel: 'Year 646',
+  events: [alexandria646],
+  lines: [alexandria646Place],
+  figures: [amrIbnAlAs],
+  links: [{ lineId: 'alexandria_646_place', eventId: 'alexandria_646', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo] as EraEpisode[],
 };
