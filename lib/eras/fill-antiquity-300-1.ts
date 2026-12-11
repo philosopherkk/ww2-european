@@ -955,7 +955,208 @@ export const hamilcarEcnomus: EraFigure = {
   sources: ecnomus256.sources,
 };
 
+export const agrigentum262: EraEvent = {
+  id: 'agrigentum_262',
+  date: '-262',
+  precision: 'year',
+  title: 'Siege of Agrigentum',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: ['lucius_postumius_megellus', 'quintus_mamilius_vitulus', 'hannibal_agrigentum', 'hanno_ecnomus'],
+  note: 'Wikipedia dates the battle to 262 BC, calls the defender Hannibal Gisco, son of Gisgo, and the city modern Agrigento, and says the Romans occupied Agrigentum after forcing Hanno to retreat. Livius puts the siege under the consuls of 262, L. Postumius Megellus and Q. Mamilius Vitulus, with Hannibal defending Acragas, and puts the defeat of Hanno and the fall of the city in 261. The Loeb Polybius names Lucius Postumius and Quintus Mamilius, the shutting of the Carthaginians within the walls, and Hannibal stealing out by night. Troop numbers, the sale of the population, and the claim that this was the first pitched battle of the war are on the Wikipedia page. The fall year 261 is the Livius chronology. The city marked is Agrigento.',
+  mapNote: 'Agrigentum, the city now called Agrigento, is where Rome besieged Hannibal in 262 BC and took the place after Hanno’s relief army was beaten.',
+  levels: {
+    primary: {
+      cause: 'In 262 BC, during the First Punic War, Rome and Carthage were fighting in Sicily, and the consuls closed on the city of Agrigentum.',
+      what: 'Lucius Postumius Megellus and Quintus Mamilius Vitulus shut Hannibal’s garrison inside the walls, while Hanno brought a relief army up from Africa.',
+      consequence: 'Hanno was forced to retreat. Rome occupied Agrigentum, the city now called Agrigento, and Hannibal escaped with the garrison.',
+    },
+    secondary: {
+      cause: 'Carthage had filled a southern Sicilian stronghold with hired soldiers and stores, ready to strike from there. The next pair of Roman magistrates reached the island with their legions, dropped every side task, and drew a ring around that stronghold while the harvest still stood.',
+      what: 'Want pressed the men inside and the men outside the ditch. Hannibal, holding the town, signalled that his people could not last. Hanno, the general who had come to save them, at last stood for a fight and was driven back. Under cover of night the garrison commander led his troops out through the Roman lines.',
+      consequence: 'The stronghold passed into Roman hands. What the Senate had begun as a Sicilian campaign now looked wider, because so large a Punic city had been taken. The place they occupied is the modern Agrigento, on the south coast of the island.',
+    },
+    university: {
+      cause: 'The war that opened in 264 BC had already put Roman legions on Sicily when 262 BC began. Carthage treated Agrigentum, later Agrigento, as the depot of its island army, the most useful city it still held there. Postumius and Mamilius, the consuls of that year, answered by abandoning the rest of their operations and camping against the walls, so that a blockade, not a raid, would decide who kept the south.',
+      what: 'The investment ran on until food failed on both sides of the trench. From within, Hannibal kept calling for rescue as his stores gave out. From Africa, Hanno arrived with the relieving force and, after a long standoff with the besiegers, accepted battle. He lost that fight and fell away. The following night the commander who had stayed in the city got his men clear of the trenches and left the town behind.',
+      consequence: 'Occupation followed the flight. A major overseas city, taken in the course of this war, now belonged to Rome, and the defenders who had held it were gone. Later readers meet the same city under the name Agrigento, on the southern shore. The capture did not end the struggle with Carthage, yet it fixed a Roman victory on that Sicilian ground in the consular year of the siege.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Agrigentum', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius' },
+    { url: 'https://www.livius.org/articles/place/acragas-agrigento/', publisher: 'Livius' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1*.html', publisher: 'Loeb Classical Library' },
+  ],
+};
+
+export const tunes255: EraEvent = {
+  id: 'tunes_255',
+  date: '-255',
+  precision: 'year',
+  title: 'Defeat of Regulus near Tunis',
+  kind: 'battle',
+  fronts: ['maghreb'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: ['xanthippus', 'marcus_atilius_regulus'],
+  note: 'Wikipedia calls the fight the Battle of the Bagradas River, the ancient name of the Medjerda, and also the Battle of Tunis, and dates it to the spring of 255 BC, with Xanthippus capturing Regulus. Livius, under 255, says Regulus was defeated and captured near Tunes, and the place article equates Tunes with modern Tunis. That place article also prints a spring defeat in 355, which is not the year in the chronology, so 355 is left aside. The Loeb Polybius names Xanthippus of Lacedaemon, the town Tunis, and Regulus among the prisoners. Strengths and the river name Bagradas are not in the Livius chronology. The city marked is Tunis. Regulus already has a life from the sea fight of 256 BC.',
+  mapNote: 'Tunis, the modern name of ancient Tunes, is where Xanthippus defeated and captured Marcus Atilius Regulus in 255 BC.',
+  levels: {
+    primary: {
+      cause: 'In 255 BC, during the First Punic War, a Roman army under Marcus Atilius Regulus was still in Africa, near the city of Tunis.',
+      what: 'The Spartan Xanthippus led the Carthaginian army and defeated Regulus near Tunis. Regulus was taken prisoner.',
+      consequence: 'Rome’s African commander was a captive, and the expedition he had led against Carthage had failed.',
+    },
+    secondary: {
+      cause: 'After the sea fight that opened the way from Sicily, Regulus stayed on with a Roman force in the Carthaginian homeland. He had already beaten a Punic army and seized Tunes, the town beside the capital. Harsh terms then ended any talk of peace, and Carthage handed its remaining soldiers to a Spartan officer.',
+      what: 'That officer was Xanthippus. In 255 BC he gave battle near Tunes, which is modern Tunis, and broke the Roman army. Regulus, who got away from the field with a few men, was caught soon afterwards and held as a prisoner.',
+      consequence: 'The African landing, which had carried a consul to the edge of Carthage, ended in his captivity. Xanthippus’s victory near Tunis threw the war back towards Sicily. Rome would have to rebuild the campaign that this defeat had undone.',
+    },
+    university: {
+      cause: 'Regulus was the consul left behind when the fleet sailed for home, with orders to keep a foothold in Africa. From that foothold he stormed open towns, sat down before Adys, and then made Tunes his base, within reach of Carthage itself. Peace talks collapsed because the demands he set were too hard for the Punic senate to bear, and a Spartan with experience of war was given the army.',
+      what: 'Xanthippus of Lacedaemon drew that army up outside the capital and fought there in the open field. The year was 255 BC, and the ground lay near Tunes, the same city that is now called Tunis. The Roman line failed under his command. Those who fled with their general were overtaken after the rout, and Regulus himself was among the prisoners taken off the field.',
+      consequence: 'A consul who had expected to receive the surrender of Carthage left the field as a captive instead. The town he had seized, Tunes, remained the landmark of the defeat, and later ages know it as Tunis. Carthage, spared the peace he had offered, fought on. The long war for Sicily was not finished by this disaster in Africa, and the invasion he had led was over.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Bagradas_River_(255_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius' },
+    { url: 'https://www.livius.org/articles/place/tunes/', publisher: 'Livius' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1*.html', publisher: 'Loeb Classical Library' },
+  ],
+};
+
+export const drepana249: EraEvent = {
+  id: 'drepana_249',
+  date: '-249',
+  precision: 'year',
+  title: 'Battle of Drepana',
+  kind: 'battle',
+  fronts: ['mediterranean'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: ['publius_claudius_pulcher', 'adherbal'],
+  note: 'Wikipedia places the naval battle in 249 BC off Drepana, modern Trapani, between Adherbal and Publius Claudius Pulcher, and says the Roman fleet sailed by night from the siege of Lilybaeum, modern Marsala. Livius says P. Claudius Pulcher lost the battle off Drepana in 249. The Loeb Polybius has Pulcher leave the siege of Lilybaeum to attack Drepana, and Adherbal lead his ships out at daybreak. ToposText equates Drepanum with Trapani and says the Romans were defeated by Aderbal near Drepana in the summer of 249 B.C. Ship counts and the night sailing are not in every account. Marsala is named on the Wikipedia page, and the Polybius page does not equate Lilybaeum with Marsala, so that departure town was not marked. The city marked is Trapani.',
+  mapNote: 'Drepana, the port now called Trapani, is where Adherbal defeated Publius Claudius Pulcher’s fleet in 249 BC.',
+  levels: {
+    primary: {
+      cause: 'In 249 BC, during the First Punic War, the consul Publius Claudius Pulcher took the Roman fleet from the siege of Lilybaeum to attack Drepana.',
+      what: 'Adherbal, who commanded the Carthaginian ships at Drepana, led them out and defeated the Roman fleet off the city.',
+      consequence: 'Claudius lost the battle at sea. Drepana, the port now called Trapani, stayed in Carthaginian hands.',
+    },
+    secondary: {
+      cause: 'Rome was already investing Lilybaeum, the last great Punic harbour on Sicily besides Drepana, when fresh crews reached the consular camp. Pulcher judged the moment right to strike the fleet that Adherbal kept in the neighbouring port, and he sailed against it with the ships he had.',
+      what: 'At Drepana the Carthaginian commander did not wait to be shut in. He took his galleys out into open water and turned on the Romans, whose line was still tangled from the approach. The fight went against Claudius, and the Roman fleet was beaten.',
+      consequence: 'The naval defeat off Drepana was a sharp reverse for Rome in 249 BC. Adherbal’s success left the western port, modern Trapani, in Carthaginian hands. Claudius had lost the fleet action he had begun from the siege of Lilybaeum.',
+    },
+    university: {
+      cause: 'The siege of Lilybaeum had worn down the blockading crews, and Rome sent new oarsmen across to Sicily to fill the ships. Once they arrived, Publius Claudius Pulcher told his officers that Adherbal, the Carthaginian general at Drepana, was unready for a sudden blow. The consul then embarked the fleet and steered for that harbour, hoping to catch the enemy before they could put to sea.',
+      what: 'Adherbal was surprised at daybreak and still chose to fight rather than suffer a blockade. He led his ships out past the entering Romans, formed them with the open sea at his back, and outsailed the heavier line. The attackers were still in disorder as they arrived. Claudius, who had come to trap a fleet in port, found his own squadrons pinned against the shore.',
+      consequence: 'The Roman fleet, pinned against that shore, was beaten, and the consul who had brought it there had lost. Adherbal kept the harbour he had been attacked in. The place of the fight is ancient Drepana, the modern city of Trapani, on the western tip of Sicily, and the year of the loss was 249 BC, in the same Punic war that had drawn Rome to the island.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Drepana', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1*.html', publisher: 'Loeb Classical Library' },
+    { url: 'https://topostext.org/place/380125UDre', publisher: 'ToposText' },
+  ],
+};
+
+export const luciusPostumiusMegellus: EraFigure = {
+  id: 'lucius_postumius_megellus',
+  name: 'Lucius Postumius Megellus',
+  role: 'consul',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Wikipedia gives Lucius Postumius Megellus as a consul who focused his forces on Agrigentum in 262 BC. Livius lists L. Postumius L.f. Megellus among the consuls of 262, who lay siege to Acragas. The Loeb Polybius names Lucius Postumius as the successor who shut the Carthaginians up within the walls. The fall of the city in 261 is the Livius year.',
+  bio: {
+    primary: 'Lucius Postumius Megellus, consul in 262 BC with Quintus Mamilius Vitulus, led the Roman force that besieged Agrigentum and took the city from Carthage.',
+    secondary: 'Postumius shared the consulship of 262 BC with Quintus Mamilius Vitulus while Rome and Carthage fought the First Punic War. The two magistrates brought their legions to Sicily and closed on Agrigentum, the city Hannibal was holding. Hanno’s relief army was beaten, and the place fell. His record for that year is the siege he shared and the capture that ended it.',
+    university: 'This consul of 262 BC carried a Roman army against the chief Punic depot on the south coast of Sicily. With his colleague Mamilius he invested Agrigentum, later Agrigento, and kept the ring closed until hunger and a lost relief battle broke the defence. Hannibal, who had commanded inside, got away by night after Hanno was driven off. The walls then belonged to the besiegers. Postumius is named for that investment and for the city it delivered.',
+  },
+  sources: agrigentum262.sources,
+};
+
+export const quintusMamiliusVitulus: EraFigure = {
+  id: 'quintus_mamilius_vitulus',
+  name: 'Quintus Mamilius Vitulus',
+  role: 'consul',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Wikipedia names Quintus Mamilius Vitulus beside Postumius at Agrigentum. Livius lists Q. Mamilius Q.f. Vitulus as his colleague in 262. The Loeb Polybius calls him Quintus Mamilius. The shared life is that consulship and the siege.',
+  bio: {
+    primary: 'Quintus Mamilius Vitulus, consul in 262 BC with Lucius Postumius Megellus, joined in the siege that took Agrigentum from Hannibal and Carthage.',
+    secondary: 'Mamilius was the other consul of 262 BC. Beside Postumius he led the legions that shut Agrigentum in during the First Punic War. Hannibal held the city for Carthage until Hanno’s attempt to relieve it failed. The town, now Agrigento, was then occupied by Rome. Mamilius’s share is that joint siege and that capture.',
+    university: 'The colleague who stood with Postumius before Agrigentum was Quintus Mamilius Vitulus. Their consular year was 262 BC, and the enemy holding the southern city was Hannibal, with Hanno marching to its rescue from Africa. The rescue failed. After the garrison slipped out, Roman soldiers occupied the town later ages call Agrigento. Vitulus’s part is that shared command on the Sicilian campaign, not a separate victory of his own.',
+  },
+  sources: agrigentum262.sources,
+};
+
+export const hannibalAgrigentum: EraFigure = {
+  id: 'hannibal_agrigentum',
+  name: 'Hannibal',
+  role: 'commander',
+  country: 'Carthage',
+  allegiance: 'Carthage',
+  note: 'Wikipedia calls him Hannibal Gisco, son of Gisgo, commander of Agrigentum, and says he escaped after Hanno was forced to retreat. Livius says Acragas was defended by Hannibal. The Loeb Polybius has Hannibal signal from the city and later steal out of Agrigentum by night. Gisco and Gisgo are on the Wikipedia page. This is not the Hannibal who later fought in Italy.',
+  bio: {
+    primary: 'Hannibal commanded the Carthaginian garrison of Agrigentum in 262 BC, and he escaped when Rome took the city after defeating Hanno.',
+    secondary: 'Hannibal was the Punic commander inside Agrigentum when the consuls Postumius and Mamilius began the siege in 262 BC. He held the walls while food ran short and called on Carthage for help. Hanno’s relief army was beaten. Hannibal then led the garrison out by night and got clear, leaving the city to Rome.',
+    university: 'The man who kept Agrigentum for Carthage through the long blockade was Hannibal, not the later general of the same name who fought Rome in Italy. In 262 BC he was shut inside by Postumius and Mamilius, signalled for rescue, and watched Hanno’s relieving force lose the battle outside. When that hope failed he took his mercenaries through the Roman lines after dark and abandoned the town. The occupation that followed was Rome’s, and his escape is the end of his command there.',
+  },
+  sources: agrigentum262.sources,
+};
+
+export const xanthippus: EraFigure = {
+  id: 'xanthippus',
+  name: 'Xanthippus',
+  role: 'commander',
+  country: 'Carthage',
+  allegiance: 'Carthage',
+  note: 'Wikipedia calls him a Spartan mercenary general who defeated and captured Regulus in the spring of 255 BC near Tunis. The Loeb Polybius calls him Xanthippus of Lacedaemon, brought up in the Spartan discipline, and puts Regulus among the prisoners. Livius records the defeat and capture near Tunes and does not print the Spartan’s name. The mercenary label and the spring are on the Wikipedia page.',
+  bio: {
+    primary: 'Xanthippus, a Spartan in Carthaginian service, defeated Marcus Atilius Regulus near Tunis in 255 BC and took him prisoner.',
+    secondary: 'Xanthippus of Lacedaemon was the soldier to whom Carthage gave its army after Regulus had seized Tunes and refused an easy peace. In 255 BC, near that city, now Tunis, he defeated the Roman force. Regulus was captured. The victory undid the African expedition and is the deed for which this Spartan is named.',
+    university: 'A recruiting officer brought this Lacedaemonian to Carthage with a band of hired troops, at the moment when a Roman consul was camped within reach of the capital. Xanthippus told the Punic generals that their earlier losses came from how they had fought, not from want of courage, and they gave him the command. He then beat Regulus near Tunes in 255 BC. The consul who fled the field was caught and held. That battle, beside the city now called Tunis, is his place in the war.',
+  },
+  sources: tunes255.sources,
+};
+
+export const publiusClaudiusPulcher: EraFigure = {
+  id: 'publius_claudius_pulcher',
+  name: 'Publius Claudius Pulcher',
+  role: 'consul',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Wikipedia names Publius Claudius Pulcher as the Roman commander in 249 BC who sailed from Lilybaeum to Drepana. Livius writes P. Claudius Ap.f. Pulcher and says he lost the battle off Drepana. The Loeb Polybius has the consul call his officers and attack Drepana with the whole fleet. The story of the sacred chickens is not in these shared lines.',
+  bio: {
+    primary: 'Publius Claudius Pulcher, consul in 249 BC, led the Roman fleet from Lilybaeum to Drepana and lost the naval battle to Adherbal.',
+    secondary: 'Pulcher was the consul who, in 249 BC, judged that Adherbal’s ships at Drepana could be surprised. He sailed from the siege of Lilybaeum and attacked. The Carthaginian commander put to sea instead and defeated him. The port is the modern Trapani. The loss was the naval reverse of that consular year.',
+    university: 'This Roman consul of 249 BC took the blockading fleet off Lilybaeum and steered it against Drepana, expecting Adherbal to be trapped in harbour. Daybreak showed the Punic crews still able to sail. Adherbal led them out, gained the open water, and defeated the attacking squadrons against the shore. Pulcher had lost the fleet action. The harbour he failed to close is ancient Drepana, today’s Trapani, on the west of Sicily.',
+  },
+  sources: drepana249.sources,
+};
+
+export const adherbal: EraFigure = {
+  id: 'adherbal',
+  name: 'Adherbal',
+  role: 'commander',
+  country: 'Carthage',
+  allegiance: 'Carthage',
+  note: 'Wikipedia names Adherbal as the Carthaginian commander at Drepana. The Loeb Polybius calls him the Carthaginian general who commanded there and led the ships out. ToposText spells him Aderbal and says he defeated the Romans near Drepana in the summer of 249 B.C. Livius does not print his name in the 249 line. Summer is the ToposText detail.',
+  bio: {
+    primary: 'Adherbal commanded the Carthaginian fleet at Drepana in 249 BC and defeated the Roman consul Publius Claudius Pulcher at sea.',
+    secondary: 'Adherbal was the Punic admiral stationed at Drepana, the port now called Trapani, when Pulcher sailed to attack him in 249 BC. He refused to be shut inside the harbour, led his ships out, and beat the Roman fleet. The victory kept that western base in Carthaginian hands.',
+    university: 'The general who held Drepana for Carthage met Pulcher’s sudden approach at dawn and chose a sortie over a siege. He put the crews aboard, slipped out of the harbour, and formed his line towards the open sea. The Roman squadrons, still disordered from the entry, were then beaten and largely taken. Adherbal’s reputation at Carthage rested on that boldness. The city of the fight is the modern Trapani.',
+  },
+  sources: drepana249.sources,
+};
+
 export const ANTIQUITY_300_1_EVENTS: EraEvent[] = [
+  agrigentum262,
+  tunes255,
+  drepana249,
   ecnomus256,
   carthage146,
   ipsus301,
@@ -972,6 +1173,12 @@ export const ANTIQUITY_300_1_EVENTS: EraEvent[] = [
 ];
 
 export const ANTIQUITY_300_1_FIGURES: EraFigure[] = [
+  luciusPostumiusMegellus,
+  quintusMamiliusVitulus,
+  hannibalAgrigentum,
+  xanthippus,
+  publiusClaudiusPulcher,
+  adherbal,
   marcusAtiliusRegulus,
   luciusManliusVulso,
   hannoEcnomus,
@@ -1013,7 +1220,49 @@ const ipsus301Place: EraLine = {
   sources: ipsus301.sources,
 };
 
+const agrigentum262Place: EraLine = {
+  id: 'agrigentum_262_place',
+  name: 'Agrigentum',
+  from: '-262',
+  to: '-262',
+  domain: 'land',
+  mover: 'Roman Republic',
+  routeKind: 'site',
+  summary: 'In 262 BC the Roman consuls besieged Agrigentum, beat Hanno’s relief army, and took the city now called Agrigento.',
+  waypoints: [{ name: 'Agrigento', lat: 37.3122991, lng: 13.5746500 }],
+  sources: agrigentum262.sources,
+};
+
+const tunes255Place: EraLine = {
+  id: 'tunes_255_place',
+  name: 'Tunes',
+  from: '-255',
+  to: '-255',
+  domain: 'land',
+  mover: 'Carthage',
+  routeKind: 'site',
+  summary: 'In 255 BC Xanthippus defeated Marcus Atilius Regulus near Tunes, the city now called Tunis, and Regulus was captured.',
+  waypoints: [{ name: 'Tunis', lat: 36.8002068, lng: 10.1857757 }],
+  sources: tunes255.sources,
+};
+
+const drepana249Place: EraLine = {
+  id: 'drepana_249_place',
+  name: 'Drepana',
+  from: '-249',
+  to: '-249',
+  domain: 'sea',
+  mover: 'Carthage',
+  routeKind: 'site',
+  summary: 'In 249 BC Adherbal led the Carthaginian fleet out of Drepana, now Trapani, and defeated Publius Claudius Pulcher.',
+  waypoints: [{ name: 'Trapani', lat: 38.0173961, lng: 12.5160225 }],
+  sources: drepana249.sources,
+};
+
 export const ANTIQUITY_300_1_LINES: EraLine[] = [
+  agrigentum262Place,
+  tunes255Place,
+  drepana249Place,
   carthage146Place,
   ipsus301Place,
   cannae216Place,
@@ -1026,6 +1275,9 @@ export const ANTIQUITY_300_1_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_300_1_LINKS: EraLink[] = [
+  { lineId: 'agrigentum_262_place', eventId: 'agrigentum_262', at: 0 },
+  { lineId: 'tunes_255_place', eventId: 'tunes_255', at: 0 },
+  { lineId: 'drepana_249_place', eventId: 'drepana_249', at: 0 },
   { lineId: 'carthage_146_place', eventId: 'carthage_146', at: 0 },
   { lineId: 'ipsus_301_place', eventId: 'ipsus_301', at: 0 },
   { lineId: 'cannae_216_place', eventId: 'cannae_216', at: 0 },
