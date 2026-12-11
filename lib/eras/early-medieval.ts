@@ -120,6 +120,11 @@ import {
   cluny910,
   williamIAquitaine,
   luoyang762,
+  battleOfHafrsfjord872,
+  haroldI,
+  kiev882,
+  olegOfKiev,
+  hamburg808,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -1622,6 +1627,75 @@ const roundFiftySix: EraEpisode = {
   links: [{ lineId: 'luoyang_762_place', eventId: 'luoyang_762', at: 0 }],
 };
 
+const hafrsfjord872Place: EraLine = {
+  id: 'hafrsfjord_872_place',
+  name: 'Hafrsfjord',
+  from: '0872',
+  to: '0872',
+  domain: 'sea',
+  mover: 'Norway',
+  routeKind: 'site',
+  summary: 'In 872 Harold I, also called Harald, defeated his rivals at Hafrsfjord.',
+  waypoints: [{ name: 'Hafrsfjord', lat: 58.9239676, lng: 5.6534956 }],
+  sources: battleOfHafrsfjord872.sources,
+};
+
+const roundFiftySeven: EraEpisode = {
+  id: 'hafrsfjord-872',
+  title: 'Harold at Hafrsfjord',
+  monthLabel: 'Year 872',
+  events: [battleOfHafrsfjord872],
+  lines: [hafrsfjord872Place],
+  figures: [haroldI],
+  links: [{ lineId: 'hafrsfjord_872_place', eventId: 'battle_of_hafrsfjord_872', at: 0 }],
+};
+
+const kiev882Place: EraLine = {
+  id: 'kiev_882_place',
+  name: 'Kiev',
+  from: '0882',
+  to: '0882',
+  domain: 'land',
+  mover: 'Rus',
+  routeKind: 'site',
+  summary: 'In 882 Oleg captured Kiev and made the town his capital.',
+  waypoints: [{ name: 'Kiev', lat: 50.4500336, lng: 30.5241361 }],
+  sources: kiev882.sources,
+};
+
+const roundFiftyEight: EraEpisode = {
+  id: 'kiev-882',
+  title: 'Oleg Takes Kiev',
+  monthLabel: 'Year 882',
+  events: [kiev882],
+  lines: [kiev882Place],
+  figures: [olegOfKiev],
+  links: [{ lineId: 'kiev_882_place', eventId: 'kiev_882', at: 0 }],
+};
+
+const hamburg808Place: EraLine = {
+  id: 'hamburg_808_place',
+  name: 'Hamburg',
+  from: '0808',
+  to: '0808',
+  domain: 'land',
+  mover: 'Franks',
+  routeKind: 'site',
+  summary: 'In 808 Charlemagne had a fortress raised at Hamburg against the Slavs.',
+  waypoints: [{ name: 'Hamburg', lat: 53.5501721, lng: 10.0013165 }],
+  sources: hamburg808.sources,
+};
+
+const roundFiftyNine: EraEpisode = {
+  id: 'hamburg-808',
+  title: 'The Fortress at Hamburg',
+  monthLabel: 'Year 808',
+  events: [hamburg808],
+  lines: [hamburg808Place],
+  figures: [charlemagne],
+  links: [{ lineId: 'hamburg_808_place', eventId: 'hamburg_808', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine] as EraEpisode[],
 };

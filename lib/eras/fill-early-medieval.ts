@@ -3607,3 +3607,171 @@ export const luoyang762: EraEvent = {
     },
   ],
 };
+
+export const battleOfHafrsfjord872: EraEvent = {
+  id: 'battle_of_hafrsfjord_872',
+  date: '0872',
+  precision: 'year',
+  title: 'Harold I defeats his rivals at Hafrsfjord',
+  kind: 'battle',
+  fronts: ['scandinavia'],
+  countries: ['Norway'],
+  figures: ['harold_i'],
+  note: 'The battle page calls the fight a naval battle in Hafrsfjord in Rogaland, sometime between 872 and 900, and says the year 872 is a later estimate. It names Harald Fairhair, also King Harald I, and says he proclaimed himself the first king of the Norwegians. It adds that many scholars treat unification as a long process rather than one battle. The chronology dates 872, calls him King Harold I, and says he consolidates control of Norway by defeating his rivals at the Battle of Hafrsfjord. The span to 900, the naval label, Rogaland, Fairhair, the proclamation, and the scholarly caution stay out of the year.',
+  mapNote: 'Hafrsfjord, where Harold I, also called Harald, defeated his rivals in 872.',
+  levels: {
+    primary: {
+      cause: 'Rival rulers still shared Norway in 872. Harold I, also called Harald, met them in battle at Hafrsfjord.',
+      what: 'Harold’s followers won at Hafrsfjord. The rivals who had come against him were beaten there.',
+      consequence: 'The victory left Harold with a firmer hold on Norway. Hafrsfjord is the battle named for that gain in 872.',
+    },
+    secondary: {
+      cause: 'Local chiefs still kept separate followings when Harold, known also as Harald, chose to meet his rivals at Hafrsfjord. Chroniclers set that meeting in 872. The struggle lay inside Norway, the land he meant to bring under a firmer hold, and the fjord was where those rivals faced him. Defeating them there was how he pressed his control of the country.',
+      what: 'Harold’s party carried the fighting. Chiefs who opposed him lost the encounter, and the day took the name Battle of Hafrsfjord. What followed was defeat, not a truce left hanging. The man who had sought the clash came off the water as the winner, and the year records his success.',
+      consequence: 'Once those chiefs had been beaten, Harold’s command in Norway reached further than it had before the clash. The change kept for 872 is that wider command, with Hafrsfjord as its battle. Norway under Harold was more nearly under one ruler than it had been when the chiefs still stood against him.',
+    },
+    university: {
+      cause: 'Sole command among the Norse is what 872 puts at stake. Harold I, also named Harald, confronted leaders who still governed their own districts and who would not give up that freedom without fighting. The water of the meeting is Hafrsfjord. The cause is a ruler set on replacing several commands with his own, and a fjord where that aim was tested. The name of the water and the date given for the meeting locate the decision. The leaders of those districts brought their forces to Hafrsfjord to resist him, and he met them there.',
+      what: 'The fighting produced a clear defeat. At Hafrsfjord Harold’s force overcame the chiefs drawn up against him, and the encounter has been known ever since by the water’s name. Nothing in the day reads as a drawn bargain. Those who opposed him were beaten, and he left as the victor. The military content of 872 is that completed beating, given on the fjord and given to Harold, also named Harald. He was the victor on that water, and the year is the year of the beating.',
+      consequence: 'Authority inside Norway shifted towards the winner. Harold came away from Hafrsfjord able to press one rule where several district leaders had stood. The year 872 keeps that shift, and the fjord’s name keeps its place. Open resistance on that water had failed, and his command was larger because it had failed. Norway after the battle was not the Norway of equal chiefs that had entered it. The gain is his enlarged authority, won in the fight and dated to that year.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Hafrsfjord',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const haroldI: EraFigure = {
+  id: 'harold_i',
+  name: 'Harold I',
+  role: 'ruler',
+  country: 'Norway',
+  allegiance: 'Norway',
+  note: 'The battle page calls him Harald Fairhair and King Harald I, and says he proclaimed himself the first king of the Norwegians after Hafrsfjord. The chronology calls him King Harold I and says the battle let him consolidate control of Norway. Fairhair and the proclamation stay out of the life.',
+  bio: {
+    primary: 'Harold I, also called Harald, defeated his rivals at Hafrsfjord in 872 and left with a stronger hold on Norway.',
+    secondary: 'Harold I is the ruler, also called Harald, who in 872 broke the chiefs opposed to him at Hafrsfjord. The life is that victory and the wider command in Norway which it brought him. He forced the meeting, he won it, and the year dates the success. The fjord is where the rivals faced him, and the country he strengthened is Norway. What remains is the man who turned a clash with those chiefs into his own stronger rule.',
+    university: 'Harold I stands as the man who forced a decision at Hafrsfjord and won it. In 872 he defeated leaders who still kept separate districts, and the victory enlarged his authority in Norway. He is also called Harald. The life stops at that battle and at the stronger rule which followed. It does not draw a later map of provinces. He is the ruler who made that fjord the place where divided power in Norway gave ground to a single command, dated to 872 and remembered with the water’s name.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Hafrsfjord',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const kiev882: EraEvent = {
+  id: 'kiev_882',
+  date: '0882',
+  precision: 'year',
+  title: 'Oleg takes Kiev',
+  kind: 'siege',
+  fronts: ['eastern_europe'],
+  countries: ['Rus'],
+  figures: ['oleg_of_kiev'],
+  note: 'The prince’s life dates the seizure to 881–882, names an earlier taking of Smolensk, and says Oleg tricked and slew Askold and Dir before setting himself up as prince in Kiev. It also calls him Oleg the Wise and a Varangian. The chronology dates 882, calls him the Rus king Oleg, successor of Rurik, and says he captured Kiev and made the town his capital. Smolensk, Askold, Dir, the ruse, the byname, and the opening year 881 stay out of the year.',
+  mapNote: 'Kiev, the town Oleg captured in 882 and made his capital.',
+  levels: {
+    primary: {
+      cause: 'In 882 Oleg, a Rus ruler who had succeeded Rurik, set out to take the town of Kiev.',
+      what: 'Oleg captured Kiev and made himself prince there. The taking of the town belongs to 882.',
+      consequence: 'Kiev became the capital of the Rus ruler who had taken it. From 882 the town was Oleg’s seat.',
+    },
+    secondary: {
+      cause: 'Rurik’s successor among the Rus was Oleg, and in 882 his aim was the town of Kiev. He did not arrive as a visitor hoping for shelter. He arrived in order to possess the place and to rule from it. The year holds that design, and Kiev is the prize the design required. A capital taken, rather than a camp left behind, is the shape of the cause.',
+      what: 'Kiev fell to Oleg in 882. He captured the town and established himself as its prince, so the action is a seizure of a city rather than a passing raid. The Rus ruler who had succeeded Rurik was the man in possession when the year closed on that town. Capture, and the princely seat that followed it, are the whole of the deed.',
+      consequence: 'With Kiev in his hands, Oleg made the town his capital. The result of 882 is that new seat, not a wandering camp. Rus power now had a town it could call its centre, and the man who had taken it was the ruler there. What the year keeps is the capture and the capital founded upon it.',
+    },
+    university: {
+      cause: 'The year 882 belongs to a change of seat among the Rus. Oleg, already the successor of Rurik, turned towards Kiev and treated that town as the place from which rule should be exercised. The cause is not a border skirmish and not a pilgrimage. It is the decision of a Rus ruler to possess a city and to make possession the basis of his government. Kiev is both the destination and the reason the year is marked. No second city has to be named before the aim is clear. The aim is the town, and the man who wanted it was Oleg.',
+      what: 'Oleg captured Kiev in 882 and set himself up as prince in the town he had taken. The transfer is a seizure, complete in that year, and it is told as a capture rather than as a peaceful entry arranged in quiet. When the year is described, the deed in it is that taking. The Rus ruler who had followed Rurik was the prince of Kiev because he had captured it. The military content is that finished seizure of the town, dated to 882 and tied to his name.',
+      consequence: 'Once the town had been taken, Oleg made Kiev his capital, and the blow of 882 had done what it was raised to do. Rus government had a fixed seat, and the man who held it was the ruler who had seized the place. Later wars along the river are a sequel. The consequence that belongs with the capture itself is the new capital and the prince installed in it. Kiev, from that year, was Oleg’s town, and the Rus realm he headed had its centre there.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Oleg_of_Novgorod',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const olegOfKiev: EraFigure = {
+  id: 'oleg_of_kiev',
+  name: 'Oleg',
+  role: 'ruler',
+  country: 'Rus',
+  allegiance: 'Rus',
+  note: 'The prince’s life calls him Oleg the Wise, a Varangian, and dates the Kiev seizure to 881–882 after Smolensk. The chronology calls him the Rus king Oleg, successor of Rurik, and dates the capture to 882. The byname, Smolensk, and the opening year 881 stay out of the life.',
+  bio: {
+    primary: 'Oleg, a Rus ruler who succeeded Rurik, captured Kiev in 882 and made that town his capital.',
+    secondary: 'Oleg is the Rus ruler who, having succeeded Rurik, took Kiev in 882 and made the town his capital. The life is that capture and the seat he founded on it. He came to possess the city, he held it as prince, and the year dates the change. No earlier northern residence is required for the life. What remains is the man who turned Kiev into the capital of his rule.',
+    university: 'Oleg stands as the Rus ruler, successor of Rurik, whose capture of Kiev in 882 gave his government a capital. He seized the town and set himself up as its prince, and the life does not reach past that taking and that seat. A patronymic, a byname, and any town he passed on the way are not this life. It is the man who, in 882, made Kiev the place from which he ruled, and who is remembered as the prince that capture installed.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Oleg_of_Novgorod',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const hamburg808: EraEvent = {
+  id: 'hamburg_808',
+  date: '0808',
+  precision: 'year',
+  title: 'Charlemagne raises a fortress at Hamburg',
+  kind: 'diplomacy',
+  fronts: ['german_lands'],
+  countries: ['Franks'],
+  figures: ['charlemagne'],
+  note: 'The city history says that in 808 Charlemagne ordered a castle built against Slavic and Viking intrusions, and that his son Louis built it in 810. It names the fortress Hammaburg and says the city was named after the castle. The chronology says Charlemagne founds a fortress on the Elbe in 808 and that the citadel becomes the town of Hamburg. Louis, the year 810, Hammaburg, the Vikings, and the Elbe stay out of the year.',
+  mapNote: 'Hamburg, where Charlemagne had a fortress raised against the Slavs in 808.',
+  levels: {
+    primary: {
+      cause: 'In 808 Charlemagne had a fortress raised at Hamburg, as a defence against the Slavs.',
+      what: 'The fortress was set up at Hamburg in that year. Charlemagne was the ruler who provided for the work.',
+      consequence: 'From 808 Hamburg held the fortress he had raised. The town and that castle belong to the same year.',
+    },
+    secondary: {
+      cause: 'Slavic pressure gave 808 its military task for Charlemagne. He had a fortress raised at Hamburg so that the town would stand against that danger. The cause is his decision to plant a castle there in that year. A ruler, the Slavs he meant to resist, and the town of Hamburg are what the year contains. The fortress was his answer to them.',
+      what: 'Hamburg received its fortress in 808 because Charlemagne had it raised. The work was a castle against the Slavs, not a church and not a treaty. What the year records is the appearance of that fortress, with Hamburg as the place and Charlemagne as the man who caused it to be built. The town is the site of the work, and the year is the year of the building.',
+      consequence: 'After 808 the fortress stood at Hamburg, and the town was marked by the castle Charlemagne had raised against the Slavs. The result is local and plain: a strongpoint existed where he had planted it. What this year keeps is the fortress in the town, dated to 808, and the ruler who had it raised. The castle and the town are the joint result.',
+    },
+    university: {
+      cause: 'The foundation of 808 belongs to Charlemagne and to the town of Hamburg. Slavic neighbours pressed his lands, and he answered by having a fortress raised at that town. The cause is that decision: a ruler, the Slavs he meant to resist, and a town chosen to hold a castle. What opened 808 was his will to plant a strongpoint at Hamburg against them. The year, the man, and the town are the whole of the cause. Hamburg is where the fortress was to stand, and Charlemagne is the man who had it raised.',
+      what: 'The fortress was raised at Hamburg in 808, and Charlemagne is the man who had it raised. The work of the year is the making of that castle. The town holds the strongpoint. What stands as the act itself is the arrival of a fortress at Hamburg by his provision, dated to that single year, and aimed at the Slavic danger. A church or a market charter would be a different act. The act kept for 808 is the castle he had raised in the town.',
+      consequence: 'Once the fortress stood, Hamburg was a town marked by the castle Charlemagne had raised in 808 against the Slavs. The result is that strongpoint, not a new empire and not a treaty line. Later trade and later walls belong to other years. This year ends with the fortress in being, the ruler as the man who had provided for it, and Hamburg as the town where the defence he established had its seat. The Slavs were the danger the castle was meant to meet, and the town was where it stood.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/History_of_Hamburg',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
