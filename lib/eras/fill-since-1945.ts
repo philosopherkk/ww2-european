@@ -3439,6 +3439,123 @@ export const hue1968: EraEvent = {
   ],
 };
 
+export const managua1979: EraEvent = {
+  id: 'managua_1979',
+  date: '1979-07-19',
+  precision: 'day',
+  title: 'Sandinista forces enter Managua',
+  kind: 'rising',
+  fronts: ['americas'],
+  countries: ['Nicaragua'],
+  figures: ['anastasio_somoza'],
+  note: 'Wikipedia dates Somoza Debayle’s resignation to 17 July and the FSLN entry into Managua to 19 July, and says he fled to Miami. The Office of the Historian dates his departure for the United States to 17 July and the Sandinista entry into Managua to 19 July. Miami is not used above. A provisional government is named on both pages. Francisco Urcuyo is on the Office page only. Daniel Ortega is not given the 19 July entry on both pages, so no life is added for him.',
+  mapNote: 'Managua, the Nicaraguan capital Sandinista forces entered on 19 July 1979 after Anastasio Somoza had resigned and left.',
+  levels: {
+    primary: {
+      cause: 'Anastasio Somoza was president of Nicaragua, and the Sandinista movement was fighting to bring his government down.',
+      what: 'On 17 July 1979 he resigned and left the country, and on 19 July Sandinista forces entered Managua.',
+      consequence: 'Somoza’s presidency ended, and the Sandinistas held the capital they had entered.',
+    },
+    secondary: {
+      cause: 'The man at the head of Nicaragua was Anastasio Somoza, and an armed Sandinista campaign had set itself against his rule. July 1979 is the month that campaign prevailed. Managua, where the presidency was seated, stood at the centre of the crisis. What had been a revolt against his government was about to be settled inside the capital itself, not in a communiqué issued from abroad.',
+      what: 'The exit and the entry are two dated steps. On 17 July 1979 Somoza resigned and departed Nicaragua. On 19 July fighters of the Sandinista front came into Managua. The city his administration had been governing passed to the movement that opposed him. Those two July dates, and that change of possession, are the course of the fall.',
+      consequence: 'His presidency did not outlast the rebels’ arrival in the capital. A provisional government was put in to replace the administration he had run, and the Sandinista movement was the force now inside Managua. The old ruler was out of the country. The city belonged to the people who had entered it on 19 July.',
+    },
+    university: {
+      cause: 'A presidency and an insurgent front had been on a collision course long before the July crisis in the capital. Anastasio Somoza still claimed Nicaragua, while the Sandinista National Liberation Front treated his continuance in office as the obstacle to be removed. The summer of 1979 is when that opposition stopped being a running fight and became the overthrow of the man in power. The setting is the capital, because that is where a government either stands or ceases.',
+      what: 'Seventeen July is the day the president’s own tenure snapped. He resigned, and he left Nicaragua. Nineteen July is the day the opposing force entered Managua. Between the resignation and the entry lay a capital without the man who had ruled it, and then a capital with Sandinista soldiers in its streets. No third date is required to see the sequence: departure first, entry second.',
+      consequence: 'Occupation of Managua finished the Somoza presidency. The administration that had answered to him was replaced by a provisional government, and the revolutionary movement held the city it had just taken. What changed across those two July days was who commanded Nicaragua’s capital. The entry, coming after his resignation and departure, is the act that made the change. His rule in the city was over once that force had come in.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nicaraguan_Revolution', publisher: 'Wikipedia' },
+    { url: 'https://history.state.gov/milestones/1977-1980/central-america-carter', publisher: 'Office of the Historian' },
+  ],
+};
+
+export const anastasioSomoza: EraFigure = {
+  id: 'anastasio_somoza',
+  name: 'Anastasio Somoza Debayle',
+  role: 'president',
+  country: 'Nicaragua',
+  allegiance: 'Nicaragua',
+  note: 'Wikipedia says that on 17 July Somoza Debayle resigned, that on 19 July the FSLN entered Managua, and that he fled to Miami. The Office of the Historian says Somoza departed for the United States on July 17 and that Sandinista forces entered Managua on July 19. The life uses the resignation and the departure as the shared exit on 17 July, and it does not name Miami.',
+  bio: {
+    primary: 'Anastasio Somoza resigned and left Nicaragua on 17 July 1979, and Sandinista forces entered Managua two days later.',
+    secondary: 'Somoza was the president the Sandinista revolt was determined to remove. On 17 July 1979 he resigned and departed the country. On 19 July the movement he had been fighting entered Managua, and the presidency he had held did not continue. This life is that exit, and the capital’s change of hands that followed it, not a history of his years in office.',
+    university: 'His part in the record is the ruler who did not keep Nicaragua once the revolt reached the capital. Anastasio Somoza resigned on 17 July 1979 and left the country. Two days later Sandinista forces entered Managua. The provisional government that replaced his administration belonged to the victory of that movement, not to any further act of his. The life stops at the July departure and at the entry that made the departure final.',
+  },
+  sources: managua1979.sources,
+};
+
+export const kabul1996: EraEvent = {
+  id: 'kabul_1996',
+  date: '1996-09-27',
+  precision: 'day',
+  title: 'Taliban seize Kabul',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Afghanistan'],
+  figures: [],
+  note: 'Encyclopedia.com dates the seizure of Kabul to 27 September 1996 and names President Burhan al-Din Rabbani as the man ousted. The Wikipedia civil-war page ends on 27 September 1996 with the Taliban taking control of Kabul, and it also places Kandahar, then Herat, then Jalalabad, then Kabul. Jalalabad is not on the encyclopedia page, so it is not a second place. Rabbani is not named in the account above. Mullah Omar’s April proclamation is not the September seizure, so no life is added.',
+  mapNote: 'Kabul, the Afghan capital the Taliban seized on 27 September 1996.',
+  levels: {
+    primary: {
+      cause: 'The Taliban had already taken Kandahar and then Herat, and their campaign was closing on Afghanistan’s capital.',
+      what: 'On 27 September 1996 Taliban forces seized Kabul and took control of the city.',
+      consequence: 'Kabul was in Taliban hands, and the capital of Afghanistan had changed rulers.',
+    },
+    secondary: {
+      cause: 'Before the autumn of 1996 the Taliban were already a conquering militia, not a faction confined to one valley. They had captured Kandahar, and afterwards Herat. Those earlier seizures left the road of their rise pointed at the principal city. The unfinished business of that rise was Kabul.',
+      what: 'The day is 27 September 1996. On that day the Taliban seized Kabul. Control of the capital passed to them, and the government that had been sitting there was no longer the authority in the city. The act is the capture itself, dated to that September day, in the place that had been Afghanistan’s seat of government.',
+      consequence: 'Possession of Kabul made the Taliban masters of the capital. The capture was not a raid that withdrew at dawn. It was the moment their forces took charge of the city and kept it. Afghanistan’s political centre had a new holder, and the September day is the date of that change.',
+    },
+    university: {
+      cause: 'The militia’s path to the principal city can be read from the towns it had already won. Kandahar fell to the Taliban first, and the city of Herat fell after that. Each of those gains enlarged the ground they governed and shortened the distance to the capital. By the time September 1996 opened, the remaining prize of that sequence was Kabul, still under another government.',
+      what: 'Twenty-seven September 1996 is the day the sequence reached its capital. Taliban fighters took Kabul. The seizure put their men in control of the city, and the authority that had governed from there did not survive the day as the master of the streets. Capture, not a parley, is the verb the day will bear. The place is the Afghan capital, and the date is that September day.',
+      consequence: 'Once Kabul had been taken, the Taliban were no longer a militia waiting outside the seat of government. They held the capital. The September capture turned a run of earlier city seizures into command of Kabul itself. Whatever remained outside the city does not erase the capture. From 27 September 1996 the Afghan capital was in Taliban hands.',
+    },
+  },
+  sources: [
+    { url: 'https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/taliban', publisher: 'Encyclopedia.com' },
+    { url: 'https://en.wikipedia.org/wiki/Afghan_Civil_War_(1992%E2%80%931996)', publisher: 'Wikipedia' },
+  ],
+};
+
+export const khartoum2023: EraEvent = {
+  id: 'khartoum_2023',
+  date: '2023-04-15',
+  precision: 'day',
+  title: 'Fighting begins in Khartoum',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Sudan'],
+  figures: [],
+  note: 'Wikipedia dates an attack by the Rapid Support Forces on army bases, including in Khartoum, to 15 April 2023. The BBC page is dated 24 April 2023 and says the shooting began on 15 April, with fighting in the Sudanese capital, Khartoum, between the army and the Rapid Support Forces. A civilian toll and a figure for the size of that force are on the BBC page only. Gen Abdel Fattah al-Burhan and Gen Mohamed Hamdan Dagalo are named there as the two leaders. The Wikipedia sentence that dates the outbreak names the forces, not an order each man gave, so neither is given a life.',
+  mapNote: 'Khartoum, the Sudanese capital where the army and the Rapid Support Forces began fighting on 15 April 2023.',
+  levels: {
+    primary: {
+      cause: 'Sudan’s army and the Rapid Support Forces were rivals inside the country’s military leadership, and that rivalry broke into open fighting.',
+      what: 'On 15 April 2023 the two forces fought in Khartoum, and the capital was a battlefield.',
+      consequence: 'The fighting in Khartoum did not stop on the day it began, and the rivals kept up the battle for the city.',
+    },
+    secondary: {
+      cause: 'A quarrel inside the armed leadership of Sudan had been building before any shot was fired in the streets. The regular army and a paramilitary body, the Rapid Support Forces, were the two sides of that quarrel. Each wanted a different settlement of who would command the soldiers. The quarrel was about power at the top, and it was about to be argued with guns.',
+      what: 'The morning is 15 April 2023. Shooting then began, and Khartoum, the Sudanese capital, was one of the places it consumed. Army units and Rapid Support Forces fighters were the opponents. The capital’s streets, not a remote desert post, were part of the first day’s battle. A power struggle had become urban combat.',
+      consequence: 'Nightfall on 15 April did not restore quiet. The clash escalated, and the army and the paramilitary force went on contesting the capital. Khartoum remained a city at war with itself. What the opening day started was a fight for control of the seat of government, and that fight outran the afternoon on which it started.',
+    },
+    university: {
+      cause: 'Sudan was being steered by soldiers, and those soldiers were not one chain of command. The standing army and the Rapid Support Forces had fallen out over how the state would be run and over who would give orders to the men with weapons. That split is the cause. It sat inside the leadership, among generals and formations that had shared a government, until it could no longer be contained by talks.',
+      what: 'Combat opened on 15 April 2023, and the Sudanese capital was in it from the start. Khartoum heard the gunfire of a contest between the army and the Rapid Support Forces. The city was drawn into the eruption that began that morning. This was not a frontier skirmish reported from far away. It was a battle inside the capital, dated to that April day, between the two forces that had shared the state and then divided it.',
+      consequence: 'The first day did not decide the city. Fighting grew, and the contest for Khartoum ran on past 15 April, with the army and the paramilitary force still opposed. The capital stayed the stage. A leadership split had produced a war in the streets of Khartoum, and the date of the outbreak is not the date of any settlement. The afternoon the guns opened was only the beginning of the battle for the city.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-africa-65284948', publisher: 'BBC' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -4451,6 +4568,57 @@ const hue1968PlaceLinks: EraLink[] = [
   { lineId: 'hue_1968_place', eventId: 'hue_1968', at: 0 },
 ];
 
+export const managua1979Place: EraLine = {
+  id: 'managua_1979_place',
+  name: 'Managua',
+  from: '1979-07-19',
+  to: '1979-07-19',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Sandinista National Liberation Front',
+  summary: 'On 19 July 1979 Sandinista forces entered Managua, two days after Anastasio Somoza resigned and left Nicaragua.',
+  waypoints: [{ name: 'Managua', lat: 12.1100000, lng: -86.2500000 }],
+  sources: managua1979.sources,
+};
+
+const managua1979PlaceLinks: EraLink[] = [
+  { lineId: 'managua_1979_place', eventId: 'managua_1979', at: 0 },
+];
+
+export const kabul1996Place: EraLine = {
+  id: 'kabul_1996_place',
+  name: 'Kabul',
+  from: '1996-09-27',
+  to: '1996-09-27',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Taliban',
+  summary: 'On 27 September 1996 the Taliban seized Kabul and took control of the Afghan capital.',
+  waypoints: [{ name: 'Kabul', lat: 34.5269503, lng: 69.1850584 }],
+  sources: kabul1996.sources,
+};
+
+const kabul1996PlaceLinks: EraLink[] = [
+  { lineId: 'kabul_1996_place', eventId: 'kabul_1996', at: 0 },
+];
+
+export const khartoum2023Place: EraLine = {
+  id: 'khartoum_2023_place',
+  name: 'Khartoum',
+  from: '2023-04-15',
+  to: '2023-04-15',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rapid Support Forces',
+  summary: 'On 15 April 2023 the army and the Rapid Support Forces began fighting in Khartoum.',
+  waypoints: [{ name: 'Khartoum', lat: 15.5635972, lng: 32.5349123 }],
+  sources: khartoum2023.sources,
+};
+
+const khartoum2023PlaceLinks: EraLink[] = [
+  { lineId: 'khartoum_2023_place', eventId: 'khartoum_2023', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -4484,6 +4652,9 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   santoDomingo1965Place,
   rostovVoronezh2023March,
   hue1968Place,
+  managua1979Place,
+  kabul1996Place,
+  khartoum2023Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -4518,6 +4689,9 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...santoDomingo1965PlaceLinks,
   ...rostovVoronezh2023MarchLinks,
   ...hue1968PlaceLinks,
+  ...managua1979PlaceLinks,
+  ...kabul1996PlaceLinks,
+  ...khartoum2023PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
