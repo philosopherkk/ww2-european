@@ -3157,18 +3157,23 @@ export const talavera1809Links: EraLink[] = [
 
 export const salamanca1812Place: EraLine = {
   id: 'salamanca_1812_place',
-  name: 'Arapiles',
-  from: '1812-07-22',
+  name: 'Salamanca to Arapiles',
+  from: '1812-06',
   to: '1812-07-22',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 22 July 1812 the Earl of Wellington’s allied army defeated Marshal Marmont’s French army at Arapiles.',
-  waypoints: [{ name: 'Arapiles', lat: 40.8938024, lng: -5.6454046 }],
+  summary: 'In June 1812 the Earl of Wellington’s army advanced to Salamanca, and on 22 July it defeated Marshal Marmont at Arapiles.',
+  waypoints: [
+    { name: 'Salamanca', lat: 40.9651572, lng: -5.6640182 },
+    { name: 'Arapiles', lat: 40.8938024, lng: -5.6454046 },
+  ],
   sources: salamanca1812.sources,
 };
 
 export const salamanca1812Links: EraLink[] = [
   { lineId: 'salamanca_1812_place', eventId: 'salamanca_1812', at: 0 },
+  { lineId: 'salamanca_1812_place', eventId: 'salamanca_1812', at: 1 },
 ];
 
 export const vitoria1813Place: EraLine = {
@@ -3345,34 +3350,44 @@ export const edwardPakenham: EraFigure = {
 
 export const copenhagen1801Place: EraLine = {
   id: 'copenhagen_1801_place',
-  name: 'Copenhagen',
-  from: '1801-04-02',
+  name: 'The Sound to Copenhagen',
+  from: '1801-03-30',
   to: '1801-04-02',
   domain: 'sea',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 2 April 1801 a British fleet under Sir Hyde Parker, with Lord Nelson as his second, defeated the Danish fleet off Copenhagen.',
-  waypoints: [{ name: 'Copenhagen', lat: 55.6867243, lng: 12.5700724 }],
+  summary: 'On 30 March 1801 a British fleet passed the Sound, and on 2 April it defeated the Danish fleet off Copenhagen.',
+  waypoints: [
+    { name: 'Sound', lat: 55.8344054, lng: 12.6810138 },
+    { name: 'Copenhagen', lat: 55.6867243, lng: 12.5700724 },
+  ],
   sources: copenhagen1801.sources,
 };
 
 export const copenhagen1801Links: EraLink[] = [
   { lineId: 'copenhagen_1801_place', eventId: 'copenhagen_1801', at: 0 },
+  { lineId: 'copenhagen_1801_place', eventId: 'copenhagen_1801', at: 1 },
 ];
 
 export const wagram1809Place: EraLine = {
   id: 'wagram_1809_place',
-  name: 'Deutsch-Wagram',
+  name: 'Deutsch-Wagram to Markgrafneusiedl',
   from: '1809-07-05',
   to: '1809-07-06',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'France',
-  summary: 'On 5 and 6 July 1809 Napoleon’s French army fought the Austrian army at the village of Deutsch-Wagram on the Marchfeld.',
-  waypoints: [{ name: 'Deutsch-Wagram', lat: 48.2959872, lng: 16.5568452 }],
+  summary: 'On 5 and 6 July 1809 Napoleon’s French army fought the Austrian army on the ground between Deutsch-Wagram and Markgrafneusiedl.',
+  waypoints: [
+    { name: 'Deutsch-Wagram', lat: 48.2959872, lng: 16.5568452 },
+    { name: 'Markgrafneusiedl', lat: 48.2666667, lng: 16.6333333 },
+  ],
   sources: wagram1809.sources,
 };
 
 export const wagram1809Links: EraLink[] = [
   { lineId: 'wagram_1809_place', eventId: 'wagram_1809', at: 0 },
+  { lineId: 'wagram_1809_place', eventId: 'wagram_1809', at: 1 },
 ];
 
 export const newOrleans1815Place: EraLine = {
