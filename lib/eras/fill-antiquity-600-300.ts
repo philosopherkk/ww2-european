@@ -1357,7 +1357,138 @@ const veii396Place: EraLine = {
   sources: veii396.sources,
 };
 
+export const sphacteria425: EraEvent = {
+  id: 'sphacteria_425',
+  date: '-425',
+  precision: 'year',
+  title: 'Athens takes the Spartans on Sphacteria',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens', 'Sparta'],
+  figures: ['demosthenes_general', 'cleon'],
+  note: 'Wikipedia and Livius both date the capture to 425 BC on the island of Sphacteria at Pylos, under Demosthenes and Cleon, with 292 prisoners of whom 120 were Spartans or Spartiates. Wikipedia calls Sphacteria a small island at the entrance to the bay of Pylos and says Athens threatened to execute the prisoners if Sparta invaded Attica. Livius has Demosthenes land at Pylos, the Spartans use the isle as a base, and Cleon attack until they surrendered, after which Sparta could no longer attack Athens because the hostages would be executed. Beachfront tactics, Epitadas, and Styphon are on the Wikipedia page only.',
+  mapNote: 'In 425 BC Demosthenes and Cleon left Pylos and took the Spartan force on the island of Sphacteria, at the mouth of the bay.',
+  levels: {
+    primary: {
+      cause: 'Sparta’s soldiers were cut off on the island of Sphacteria, in the bay of Pylos. Athens held the nearby shore, and the trapped men could not leave.',
+      what: 'In 425 BC Demosthenes and Cleon put men ashore on Sphacteria. The Spartans on the island gave up the fight and surrendered to Athens.',
+      consequence: 'Athens took 292 prisoners, and 120 of them were Spartans. While those captives lived, Sparta did not march into Attica.',
+    },
+    secondary: {
+      cause: 'During the Peloponnesian War an Athenian garrison occupied a point on the Messenian coast called Pylos. Enemy hoplites, using the offshore isle as a base, were stranded there after their vessels lost the channel. Cleon, who had brushed aside a peace offer, was pushed into sailing out himself to join the general already posted on that coast.',
+      what: 'Cleon joined Demosthenes at that post. Together they stormed the isle. The company holding it could not keep the ground, and in the end it yielded. The operation was a landing fight, not a battle of fleets, and it closed with the defenders in the attackers’ hands.',
+      consequence: 'The haul was 292 soldiers, 120 of them from Sparta itself. The captors warned that a fresh invasion of their country would be paid for with those lives. Yearly inroads ceased. The city that had offered a truce to save its men had now lost them, and it would not risk their execution.',
+    },
+    university: {
+      cause: 'The long quarrel of the two powers had already shown that a foothold in the southwest of the peninsula could threaten a subject district and its servile workforce. A commander walled such a foothold. The opposing navy came up, stationed itself on the isle at the harbour mouth, and was shut in once its galleys were beaten. The company on the isle could not get away. At home, regret over a brushed-aside peace pushed a reluctant politician into carrying extra forces out in person.',
+      what: 'That politician met the commander already on the spot, and the assault he had been dared to promise was delivered. The men on the isle were attacked until they laid down their arms. No rescue reached them. The surrender, not a pursuit across the mainland, is what ended the day. The year of that surrender is 425 BC. The isle is Sphacteria, and the harbour they sailed from is Pylos.',
+      consequence: 'Over 292 of the defeated were prisoners, and 120 of those prisoners were Spartans. Holding them let the victors threaten death if the enemy entered their countryside. The annual attacks stopped. A reputation for never yielding had been dented, because the trapped men had given themselves up rather than die where they stood. The quiet that followed rested on those hostages. Pylos stayed the port of the force that had taken them.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sphacteria', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/sphacteria/', publisher: 'Livius' },
+  ],
+};
+
+export const demosthenesGeneral: EraFigure = {
+  id: 'demosthenes_general',
+  name: 'Demosthenes',
+  role: 'general',
+  country: 'Athens',
+  allegiance: 'Athens',
+  note: 'Wikipedia and Livius both name him as the Athenian general at Pylos who, with Cleon, took the Spartans on Sphacteria in 425 BC. The Messenian flanking party is on the Wikipedia page only.',
+  bio: {
+    primary: 'Demosthenes, an Athenian general, fortified Pylos and in 425 BC took the Spartans trapped on Sphacteria with Cleon.',
+    secondary: 'Demosthenes commanded the Athenians who seized a headland at Pylos in the southwest of the Peloponnese during the war with Sparta. He saw that the place could be held and used against a subject population. Enemy soldiers were then shut on the nearby isle of Sphacteria. In 425 BC he and the statesman Cleon attacked them, and the men on the isle surrendered.',
+    university: 'The general who opened this episode is Demosthenes. He picked a coastal point at Pylos, walled it, and drew the other power’s fleet onto the isle of Sphacteria, which then became a trap. A politician, pushed to make good a rejected peace, brought more men. Together they attacked the men shut on that isle, and those men surrendered. The capture, in 425 BC, of a company that included Spartans is the act for which this command is remembered.',
+  },
+  sources: sphacteria425.sources,
+};
+
+export const cleon: EraFigure = {
+  id: 'cleon',
+  name: 'Cleon',
+  role: 'statesman',
+  country: 'Athens',
+  allegiance: 'Athens',
+  note: 'Wikipedia and Livius both name him as the Athenian who joined Demosthenes and captured the Spartans on Sphacteria in 425 BC, 292 men including 120 Spartans. His death at Amphipolis is not on these pages.',
+  bio: {
+    primary: 'Cleon, an Athenian statesman, went to Pylos in 425 BC and with Demosthenes forced the Spartans on Sphacteria to surrender.',
+    secondary: 'Cleon refused Sparta’s peace offer while its soldiers were cut off on Sphacteria. He was then pushed into taking the command himself and sailed to Pylos with fresh troops. There he joined Demosthenes. Their attack ended with the surrender of the men on the island, 292 of them, 120 Spartans among the prisoners.',
+    university: 'The politician associated with this capture is Cleon. He brushed aside a peace that would have recovered the marooned company, because he wanted a firmer guarantee. He was then pushed to go and win a greater success. He met the general already at Pylos, and the assault was carried through. Hostages in the captors’ hands then stopped attacks on Athens, which is the gain attached to his name.',
+  },
+  sources: sphacteria425.sources,
+};
+
+export const eurymedon466: EraEvent = {
+  id: 'eurymedon_466',
+  date: '-466',
+  precision: 'year',
+  title: 'Cimon’s double victory at the Eurymedon',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Athens', 'Persia'],
+  figures: ['cimon'],
+  note: 'Wikipedia dates the battle to 469 or 466 BCE, at the mouth of the Eurymedon, now the Köprüçay, in Pamphylia, near Aspendos, and calls it a double battle on water and land under the Athenian general Cimon. Livius dates it about 468, at the estuary of the Eurymedon near Aspendus, south of that city, with the navy beaten and the camp attacked afterwards. The year is not shared. The card date uses 466, one of the years the Wikipedia page prints, and the account does not state a year. Ship counts and the names Tithraustes and Pherendatis are on the Wikipedia page only. The Livius passage from Diodorus names Pheredates. A search for Aspendos, Turkey returned a single leisure nature-reserve row, not a town, city, or village, so no coordinate was copied.',
+  mapNote: 'Cimon beat the Persian fleet and then the camp at the mouth of the Eurymedon, near Aspendos.',
+  levels: {
+    primary: {
+      cause: 'Persia gathered ships and soldiers at the mouth of the Eurymedon, near the city of Aspendos.',
+      what: 'Cimon destroyed the Persian fleet at that river mouth, then landed and routed the camp on the bank.',
+      consequence: 'The Persians lost both the fight on the water and the fight on land beside the Eurymedon.',
+    },
+    secondary: {
+      cause: 'Athens was still at war with the Persian empire when a large enemy force, navy and army together, assembled by the estuary of the river Eurymedon, close to the city called Aspendus. The Athenian admiral sailed to meet that concentration before it could move.',
+      what: 'Cimon’s ships broke the Persian navy in the estuary. Crews who escaped ran to the soldiers waiting on shore. He followed them, struck the encampment, and defeated that army as well. One day’s work therefore held a sea action and a land action, in that order, beside the same river.',
+      consequence: 'The defeat was a serious blow. The camp was overrun and the fleet that had gathered there was no longer a threat on the water. The admiral’s name is tied to that twin success, naval first and military immediately after, at the Eurymedon near Aspendus.',
+    },
+    university: {
+      cause: 'A Persian concentration of warships and a land force had formed at the outlet of the Eurymedon, the river that runs by Aspendos. Athens sent the admiral Cimon against it. The place of the collision is that river mouth and the ground beside it, not a city taken by siege. The city name fixes the district: Aspendos, also spelled Aspendus. He went to break the gathering before it sailed.',
+      what: 'The first blow fell on the water that day. Cimon scattered the hulls gathered in the estuary. Men from those hulls fled toward the troops posted on the bank. The second blow fell on that camp, which was overrun. The admiral had beaten the hulls and then the soldiers who stood with them. The sequence is fleet, then camp. Both blows belong to this single meeting.',
+      consequence: 'Persia’s gathered force did not survive the day as a fighting body. Ships and soldiers had both been beaten at the Eurymedon. The result is that double defeat under Cimon, near Aspendos, and the fame that attached to winning in both elements before the sun had finished its course. The river and the neighbouring city are enough to place the blow. The camp fell once the ships had been broken.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Eurymedon', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/eurymedon/', publisher: 'Livius' },
+  ],
+};
+
+export const cimon: EraFigure = {
+  id: 'cimon',
+  name: 'Cimon',
+  role: 'admiral',
+  country: 'Athens',
+  allegiance: 'Athens',
+  note: 'Wikipedia calls him the Athenian general who won the double battle at the Eurymedon near Aspendos. Livius calls him the Athenian admiral who defeated the Persian navy at the estuary near Aspendus and then attacked the camp. The year is not shared.',
+  bio: {
+    primary: 'Cimon, the Athenian admiral, defeated the Persians at the mouth of the Eurymedon near Aspendos, first the fleet and then the camp.',
+    secondary: 'Cimon led the allied navy when a Persian armament gathered by a Pamphylian estuary close to Aspendus. He took the ships into the river mouth, scattered the enemy hulls, and drove the crews onto the bank. He then attacked the encampment and broke the army that had been waiting there. The day is remembered as a victory on the water followed at once by a victory on land.',
+    university: 'The league’s commander in this operation is the admiral Cimon. A concentration of warships and soldiers had formed beside the river Eurymedon, near the city spelled Aspendos or Aspendus. He destroyed the naval force at the outlet and overran the camp on shore afterwards. Ancient writers marked the rarity of winning afloat and ashore in a single operation. The offensive that the Persian court had been preparing against Greek waters did not proceed.',
+  },
+  sources: eurymedon466.sources,
+};
+
+const sphacteria425March: EraLine = {
+  id: 'sphacteria_425_march',
+  name: 'Pylos to Sphacteria',
+  from: '-425',
+  to: '-425',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Athens',
+  summary: 'In 425 BC Demosthenes and Cleon left their base at Pylos and took the Spartan force on the island of Sphacteria.',
+  waypoints: [
+    { name: 'Pylos', lat: 36.9137968, lng: 21.6963888 },
+    { name: 'Sphacteria', lat: 36.9297579, lng: 21.6667893 },
+  ],
+  sources: sphacteria425.sources,
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
+  sphacteria425,
+  eurymedon466,
   veii396,
   himera480,
   allia387,
@@ -1397,6 +1528,9 @@ const chaeronea338Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
+  demosthenesGeneral,
+  cleon,
+  cimon,
   marcusFuriusCamillus,
   gelon,
   brennus,
@@ -1522,6 +1656,7 @@ const lade494Place: EraLine = {
 };
 
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
+  sphacteria425March,
   veii396Place,
   himera480Place,
   allia387Place,
@@ -1550,6 +1685,8 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
+  { lineId: 'sphacteria_425_march', eventId: 'sphacteria_425', at: 0 },
+  { lineId: 'sphacteria_425_march', eventId: 'sphacteria_425', at: 1 },
   { lineId: 'veii_396_place', eventId: 'veii_396', at: 0 },
   { lineId: 'himera_480_place', eventId: 'himera_480', at: 0 },
   { lineId: 'allia_387_place', eventId: 'allia_387', at: 0 },

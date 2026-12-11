@@ -861,7 +861,102 @@ const carthage146Place: EraLine = {
   sources: carthage146.sources,
 };
 
+export const ecnomus256: EraEvent = {
+  id: 'ecnomus_256',
+  date: '-256',
+  precision: 'year',
+  title: 'Rome wins at sea off southern Sicily',
+  kind: 'battle',
+  fronts: ['mediterranean'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: ['marcus_atilius_regulus', 'lucius_manlius_vulso', 'hanno_ecnomus', 'hamilcar_ecnomus'],
+  note: 'Wikipedia places the interception east of Heraclea Minoa after the Romans left Licata, and says the label Cape Ecnomus is a modern convention not supported by Polybius. Livius places the fight not far from modern Licata, at Ecnomus, a city founded by refugees from Gela. Those are not one town, so no coordinate was copied. Both print 256 BC, a Roman fleet of 330 ships, a Carthaginian fleet of 350, the consuls Marcus Atilius Regulus and Lucius Manlius, the Carthaginian commanders Hanno and Hamilcar, and a Roman victory that let the fleet continue toward Africa. Crew totals differ and stay out of the account. Wing assignments are in the Livius translation of Polybius only.',
+  mapNote: 'In 256 BC Rome’s fleet of 330 ships beat Carthage’s fleet of 350 off southern Sicily, and the victors sailed on toward Africa.',
+  levels: {
+    primary: {
+      cause: 'In 256 BC Rome sent 330 warships from Sicily toward Africa. Carthage met them with 350 ships off the south coast.',
+      what: 'The consuls Marcus Atilius Regulus and Lucius Manlius Vulso beat the Carthaginian fleet, led by Hanno and Hamilcar.',
+      consequence: 'Rome won the sea fight, and the fleet sailed on to carry the war into Africa.',
+    },
+    secondary: {
+      cause: 'The First Punic War still centred on Sicily when the republic chose to strike the enemy’s own shore. An armada of 330 decked vessels left the island carrying the army that was meant to land in Africa. Carthage, aware of that plan, placed 350 warships along the southern coast to stop the crossing.',
+      what: 'Regulus and his colleague Lucius Manlius led the Roman ships. Hanno and Hamilcar led the Carthaginian ships. The fleets met off the south coast of Sicily in 256 BC. When the fighting ended, the Roman consuls had beaten the Punic commanders, and Carthage had not stopped the crossing.',
+      consequence: 'The road to Africa lay open. The expedition went on, while the beaten navy drew back to prepare a later battle in home waters. Sicily was no longer the only coast in danger. Carthage now had to fear a landing on its own ground.',
+    },
+    university: {
+      cause: 'Command of the sea was the prize in 256 BC. Rome fitted out 330 ships, put legionaries aboard, and shaped a course from Sicily toward Carthaginian territory. The African city answered with 350 ships, set on preventing that passage. Both powers understood that a successful crossing would move the danger from the island onto African soil. The fleets therefore had to meet before any landing could begin.',
+      what: 'Marcus Atilius Regulus and Lucius Manlius, the consuls, sailed at the head of the Roman force. Hanno and Hamilcar commanded the force sent to intercept them off the south coast of Sicily. The meeting was the battle that would decide whether Rome could cross to Africa. When the day closed, Rome had won a clear success. The Punic interceptors had not turned the armada back.',
+      consequence: 'The consuls could rest their crews and continue toward Africa. Carthage had failed to keep the war confined to Sicily. What this day decided is the naval victory itself and the opening of the African coast to a Roman landing. The size of the two fleets, 330 and 350, is why later memory treats the clash as one of the greatest fights of the ancient sea.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cape_Ecnomus', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/ecnomus-256-bce/', publisher: 'Livius' },
+  ],
+};
+
+export const marcusAtiliusRegulus: EraFigure = {
+  id: 'marcus_atilius_regulus',
+  name: 'Marcus Atilius Regulus',
+  role: 'consul',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Wikipedia and Livius both name him as a consul of 256 BC who commanded the Roman fleet with Lucius Manlius against Hanno and Hamilcar. His later capture in Africa is not the shared account of this battle.',
+  bio: {
+    primary: 'Marcus Atilius Regulus, consul in 256 BC, commanded the Roman fleet with Lucius Manlius and defeated Carthage off southern Sicily.',
+    secondary: 'Regulus was one of the two consuls of 256 BC, when Rome sent 330 warships from Sicily toward Africa. He and Lucius Manlius led the armada that met 350 Carthaginian ships off the south coast. Hanno and Hamilcar commanded the Punic fleet. The Roman side won, and the expedition was able to continue toward the Carthaginian homeland.',
+    university: 'The consul Marcus Atilius Regulus shared this naval command with his colleague Lucius Manlius. Their republic was trying to shift the Punic war from the island onto African soil. The intercepting fleet, under Hanno and Hamilcar, was beaten off the south coast of Sicily. His part in this fight is that consulship, the sea victory of 256 BC, and the opening of the route toward Africa. The expedition could continue once the enemy fleet had been defeated.',
+  },
+  sources: ecnomus256.sources,
+};
+
+export const luciusManliusVulso: EraFigure = {
+  id: 'lucius_manlius_vulso',
+  name: 'Lucius Manlius Vulso',
+  role: 'consul',
+  country: 'Roman Republic',
+  allegiance: 'Roman Republic',
+  note: 'Wikipedia gives him the full name Lucius Manlius Vulso Longus and pairs him with Regulus. Livius names him Lucius Manlius, consul beside Marcus Atilius Regulus, in the leading galleys. The triumph after the battle is on the Wikipedia page only.',
+  bio: {
+    primary: 'Lucius Manlius Vulso, consul with Regulus in 256 BC, helped command the Roman fleet that defeated Carthage off southern Sicily.',
+    secondary: 'Lucius Manlius was the other consul of 256 BC. With Marcus Atilius Regulus he led 330 Roman warships against a Carthaginian fleet of 350, under Hanno and Hamilcar, off the south coast of Sicily. The Roman formation prevailed. The armada could then sail on toward Africa instead of being turned back at the island.',
+    university: 'Lucius Manlius Vulso is the colleague named beside Regulus for the great sea fight of 256 BC. The two consuls sailed in the leading galleys of a fleet built to force a crossing from Sicily. Opposite them were the Punic commanders Hanno and Hamilcar. When the action ended, Rome had won. Manlius’s part in the shared story is that joint command and that victory, which left the African coast open to a landing.',
+  },
+  sources: ecnomus256.sources,
+};
+
+export const hannoEcnomus: EraFigure = {
+  id: 'hanno_ecnomus',
+  name: 'Hanno',
+  role: 'commander',
+  country: 'Carthage',
+  allegiance: 'Carthage',
+  note: 'Wikipedia says the Carthaginian fleet was commanded by Hanno and Hamilcar. Livius puts the right wing under the same Hanno who had been worsted near Agrigentum. The Agrigentum detail is Livius only.',
+  bio: {
+    primary: 'Hanno commanded part of the Carthaginian fleet of 350 ships that Rome defeated off southern Sicily in 256 BC.',
+    secondary: 'Hanno was one of the two Punic commanders at the great naval battle of 256 BC. With Hamilcar he led the 350 ships sent to stop a Roman armada of 330 from crossing out of Sicily toward Africa. The consuls Regulus and Lucius Manlius beat that fleet. Hanno’s side lost the day, and the Roman expedition continued.',
+    university: 'On the Carthaginian side of this fight, Hanno is named as a commander of the intercepting fleet. The African power had put 350 warships in the path of Rome’s 330, hoping to keep the war from leaving Sicily. He and Hamilcar failed to stop the consuls. The shared record gives him that command and that defeat, after which the enemy could sail on toward Africa.',
+  },
+  sources: ecnomus256.sources,
+};
+
+export const hamilcarEcnomus: EraFigure = {
+  id: 'hamilcar_ecnomus',
+  name: 'Hamilcar',
+  role: 'commander',
+  country: 'Carthage',
+  allegiance: 'Carthage',
+  note: 'Wikipedia names Hamilcar with Hanno in command of the Carthaginian fleet. Livius puts the left wing under Hamilcar, the man who had commanded at Tyndaris. The Tyndaris detail is Livius only. This is not Hamilcar Barca.',
+  bio: {
+    primary: 'Hamilcar commanded part of the Carthaginian fleet that lost to Regulus and Lucius Manlius off southern Sicily in 256 BC.',
+    secondary: 'Hamilcar shared the Punic command with Hanno when Carthage met Rome at sea in 256 BC. Their 350 ships faced 330 Roman warships under the consuls Regulus and Lucius Manlius, off the south coast of Sicily. The Roman side won the battle. The crossing toward Africa, which this fleet had been sent to prevent, went ahead.',
+    university: 'Hamilcar is the other Carthaginian leader named for the naval action of 256 BC. Together with Hanno he had the ships that tried to block a Roman passage from Sicily to Africa. The consuls Marcus Atilius Regulus and Lucius Manlius defeated them. What the two accounts agree to give Hamilcar is that command and that loss, not a later campaign. The immediate result was a Roman victory at sea and an open route toward the Punic homeland.',
+  },
+  sources: ecnomus256.sources,
+};
+
 export const ANTIQUITY_300_1_EVENTS: EraEvent[] = [
+  ecnomus256,
   carthage146,
   ipsus301,
   cannae216,
@@ -877,6 +972,10 @@ export const ANTIQUITY_300_1_EVENTS: EraEvent[] = [
 ];
 
 export const ANTIQUITY_300_1_FIGURES: EraFigure[] = [
+  marcusAtiliusRegulus,
+  luciusManliusVulso,
+  hannoEcnomus,
+  hamilcarEcnomus,
   scipioAemilianus,
   antigonusI,
   demetriusI,
