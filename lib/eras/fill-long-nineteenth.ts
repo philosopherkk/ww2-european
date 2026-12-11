@@ -5066,3 +5066,222 @@ export const gravelotte1870Place: EraLine = {
 export const gravelotte1870Links: EraLink[] = [
   { lineId: 'gravelotte_1870_place', eventId: 'gravelotte_1870', at: 0 },
 ];
+
+export const jena1806: EraEvent = {
+  id: 'jena_1806',
+  date: '1806-10-14',
+  precision: 'day',
+  title: 'Battle of Jena',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France', 'Prussia'],
+  figures: ['napoleon_bonaparte', 'davout', 'duke_of_brunswick'],
+  note: 'One page dates the fighting 14 October 1806 at Jena and Auerstedt. The other, in the Jena campaign of 1806, sets daybreak on the 14th after the 13th of October, and spells the second field Auerstädt. Both say the duke of Brunswick was mortally wounded. Troop totals are not the same and are not repeated. Napoleon already has a life. The duke’s personal name is on one page only.',
+  mapNote: 'Jena and the village of Auerstedt, where French troops fought the Prussian army on 14 October 1806 and the duke of Brunswick was mortally wounded.',
+  levels: {
+    primary: {
+      cause: 'Napoleon led French troops against the Prussian army at the town of Jena, while Davout’s corps met the duke of Brunswick on the field at Auerstedt.',
+      what: 'On 14 October 1806 the French overcame the Prussians at Jena, and at Auerstedt the duke of Brunswick was carried from the field mortally wounded.',
+      consequence: 'Prussia lost both fields that day, and the mortal wound ended the duke of Brunswick’s command of the army Davout had fought.',
+    },
+    secondary: {
+      cause: 'In October 1806 a French host pressed into the country held by the Prussian king and forced a general action. Napoleon’s collision took its name from the town of Jena. A separate corps under Davout met the principal Prussian body, still directed by the duke of Brunswick, at the village of Auerstedt. The meetings were deliberate battles, not a chance clash of wanderers on a by-road.',
+      what: 'The fourteenth opened with the French engaged at Jena, and the defenders there were overcome. At Auerstedt Davout’s soldiers received the Prussian attack. Before that morning had gone far, the duke of Brunswick was borne away with a mortal wound, and direction of his army failed once he had left the ground. The two fights, rather than a single short clash, make up the day.',
+      consequence: 'French troops kept the advantage at Jena when the firing stopped, and the Prussian host at Auerstedt had lost the duke who led it. No shared tally of the fallen is kept. The date stores a defeat of that army and a wound from which the duke of Brunswick did not resume command.',
+    },
+    university: {
+      cause: 'October 1806 brought Napoleon’s army upon a Prussian force posted to bar the French advance. Jena named the action he fought in person beside that town. Auerstedt, a village to the north, was the ground where Davout encountered the main enemy body. The duke of Brunswick was with those troops. What produced the collision was the decision to fight on the fourteenth at those two places, rather than to slip past either force.',
+      what: 'French infantry overcame the opposition at Jena. At Auerstedt Davout’s corps stood to the Prussian onset, and the fight turned when the duke of Brunswick was mortally wounded and taken off the field. Direction of that enemy body then broke. The labour of 14 October is that pair of actions, one under Napoleon and one under Davout, together with the failure that followed the duke’s wound. No single hour is made to stand for the whole day.',
+      consequence: 'By the close of the day the French held the upper hand on both grounds. The Prussian army had been struck as a force able to keep the field, and the duke of Brunswick’s mortal wound removed the officer at the head of the body Davout had met. Later surrenders of fortresses are a further story. The result kept for 14 October 1806 is that defeat, and the end of the duke’s command.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Jena%E2%80%93Auerstedt', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const dukeOfBrunswick: EraFigure = {
+  id: 'duke_of_brunswick',
+  name: 'Duke of Brunswick',
+  role: 'commander',
+  country: 'Prussia',
+  allegiance: 'Prussia',
+  note: 'One page gives the personal name Charles William Ferdinand. The other says the duke of Brunswick. Both say he was mortally wounded on 14 October 1806 at Auerstedt, which the campaign article spells Auerstädt.',
+  bio: {
+    primary: 'The duke of Brunswick commanded the Prussian army at Auerstedt on 14 October 1806, and he was mortally wounded in that battle.',
+    secondary: 'The duke of Brunswick headed the Prussian army that Davout’s corps met at Auerstedt. On 14 October 1806 he was in the fight and was carried from the field with a mortal wound. Command of that army failed when he left it. The life is that direction of the troops and the wound that took him out of the battle. A longer personal name is not the style kept here.',
+    university: 'Brunswick is the duke who, on 14 October 1806, headed the Prussian body engaged at Auerstedt. He was present while Davout’s corps received the attack, and he was mortally wounded before that morning’s crisis had passed. Once he had been borne away, the army he directed no longer had its chief on the ground. The French success at Jena, fought the same day, belongs to the wider defeat and is not a second command. What remains is his conduct of the Auerstedt army and the mortal wound that removed him from it.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Jena%E2%80%93Auerstedt', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const davout: EraFigure = {
+  id: 'davout',
+  name: 'Davout',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One page lists Louis-Nicolas Davout among the commanders at Auerstedt. The other says Davout. The life keeps Davout and his corps against the duke of Brunswick on 14 October 1806.',
+  bio: {
+    primary: 'Davout commanded the French corps that met the duke of Brunswick’s Prussian army at Auerstedt on 14 October 1806.',
+    secondary: 'Davout led the corps which, on 14 October 1806, encountered the main Prussian body at the village of Auerstedt. The duke of Brunswick directed that body and was mortally wounded in the fight. Davout’s men received the attack and were still in the field when the duke was carried off. The life is that command against Brunswick’s army on that October day. A longer personal name is omitted.',
+    university: 'Davout is the French officer whose corps struck the principal Prussian army at Auerstedt while Napoleon fought at Jena. The day was 14 October 1806. He brought his men into the action against the body the duke of Brunswick directed. That duke was mortally wounded and taken from the field. The corps Davout led remained engaged through the crisis. The life keeps his command at Auerstedt and the army he met there, not a roll of battalions or a personal name beyond Davout.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Jena%E2%80%93Auerstedt', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const jenaAuerstedt1806: EraLine = {
+  id: 'jena_auerstedt_1806',
+  name: 'Jena and Auerstedt',
+  from: '1806-10-14',
+  to: '1806-10-14',
+  domain: 'land',
+  routeKind: 'corridor',
+  mover: 'France',
+  summary: 'On 14 October 1806 French troops under Napoleon defeated the Prussians at Jena, while Davout’s corps fought the duke of Brunswick at Auerstedt.',
+  waypoints: [
+    { name: 'Jena', lat: 50.9281717, lng: 11.5879359 },
+    { name: 'Auerstedt', lat: 51.0992211, lng: 11.5891831 },
+  ],
+  sources: jena1806.sources,
+};
+
+export const jena1806Links: EraLink[] = [
+  { lineId: 'jena_auerstedt_1806', eventId: 'jena_1806', at: 0 },
+  { lineId: 'jena_auerstedt_1806', eventId: 'jena_1806', at: 1 },
+];
+
+export const magenta1859: EraEvent = {
+  id: 'magenta_1859',
+  date: '1859-06-04',
+  precision: 'day',
+  title: 'Battle of Magenta',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['France', 'Sardinia', 'Austria'],
+  figures: ['napoleon_iii', 'macmahon'],
+  note: 'Both place the battle at Magenta on 4 June 1859, in the Italian war of that year. One page spells the Austrian commander Ferenc Gyulay. The other spells him Franz Gyulai. Those spellings are not one name, so he is not given a life. Napoleon III already has a life. Strengths are omitted.',
+  mapNote: 'The town of Magenta in Lombardy, where French troops under Napoleon III and MacMahon, coming from Turbigo, defeated an Austrian army on 4 June 1859.',
+  levels: {
+    primary: {
+      cause: 'Napoleon III sent French troops, with MacMahon among the commanders, from the crossing at Turbigo against an Austrian army at Magenta.',
+      what: 'On 4 June 1859 those troops fought the Austrians at Magenta, and French soldiers advanced into the town.',
+      consequence: 'The French victory left Magenta in their hands, and the Austrian army did not keep the town.',
+    },
+    secondary: {
+      cause: 'During the Italian war of 1859 the emperor of the French gathered men on the Ticino and pointed them at an Austrian force covering the road. MacMahon was the general whose column had come through Turbigo. Magenta, a town of Lombardy, lay ahead of that column. The advance was a chosen stroke at the Austrian line, not a meeting of couriers who had lost their way.',
+      what: 'On the morning of 4 June the French attack developed against the defenders of Magenta. MacMahon’s men pressed in from Turbigo, and the struggle ran on into the streets of the town. Austrian troops answered, yet they could not hold the place. By the end of the afternoon French soldiers had entered Magenta and the day’s success belonged to them.',
+      consequence: 'Magenta remained with the French when the action closed. The Austrian army drew off, and the victory was recorded as Napoleon III’s. MacMahon’s part was the column that had started from Turbigo and arrived in the town. No table of the wounded is copied. The result of 4 June 1859 is that French success at Magenta.',
+    },
+    university: {
+      cause: 'The war of 1859 carried a French army, with Napoleon III present, across the approaches to Milan. An Austrian host stood to block that road. MacMahon had been posted at Turbigo, on the river, and from there his troops were sent against the town of Magenta. Sardinian regiments belonged to the wider campaign, yet the blow that fell on 4 June was the French advance from that crossing. The cause is the decision to force Magenta rather than wait on the bank.',
+      what: 'Fighting filled 4 June 1859 in and about the town. French infantry came on from Turbigo, MacMahon directing that wing, and worked through the country into Magenta itself. Austrian battalions resisted at the edge of the streets. The pressure told. Before evening the attackers were inside the town, and the defence could not push them out again. The course of the date is that entry, not a siege of many days.',
+      consequence: 'The town stayed in French hands, and the Austrian attempt to bar the road had failed. Napoleon III was the sovereign attached to the winning side, and MacMahon was the general whose men had made the approach from Turbigo. Counts of killed and missing disagree and are left aside. What 4 June 1859 stores is the French capture of Magenta and the defeat of the army that had tried to hold it.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Magenta', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Italian_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const macmahon: EraFigure = {
+  id: 'macmahon',
+  name: 'MacMahon',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One page prints Patrice de MacMahon and says he was created Duke of Magenta. The other calls him General MacMahon. The life keeps MacMahon and his command at Magenta on 4 June 1859. The dukedom is not in both.',
+  bio: {
+    primary: 'MacMahon commanded French troops who advanced from Turbigo and fought at Magenta on 4 June 1859.',
+    secondary: 'MacMahon was a French general in the army Napoleon III brought against the Austrians in the war of 1859. His column had been posted at Turbigo and advanced from there upon Magenta. On 4 June 1859 his men took part in the attack that entered the town. The French victory at Magenta is the success attached to that advance. The life is his command in that day’s fight, not a title granted later.',
+    university: 'MacMahon is the general who led a French column from Turbigo against Magenta during the Italian war of 1859. Napoleon III directed the wider army, and the Austrian force stood at the town. On 4 June MacMahon’s troops pressed the attack and were among the soldiers who entered Magenta. The town remained in French hands when the firing ended. A title granted afterwards is outside this record. What remains is his conduct of that column and his part in the victory of 4 June 1859.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Magenta', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Italian_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const turbigoMagenta1859: EraLine = {
+  id: 'turbigo_magenta_1859',
+  name: 'Turbigo to Magenta',
+  from: '1859-06-04',
+  to: '1859-06-04',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'France',
+  summary: 'On 4 June 1859 MacMahon’s French troops came from Turbigo and defeated an Austrian army at the town of Magenta.',
+  waypoints: [
+    { name: 'Turbigo', lat: 45.5291504, lng: 8.7366656 },
+    { name: 'Magenta', lat: 45.4653931, lng: 8.8838429 },
+  ],
+  sources: magenta1859.sources,
+};
+
+export const magenta1859Links: EraLink[] = [
+  { lineId: 'turbigo_magenta_1859', eventId: 'magenta_1859', at: 0 },
+  { lineId: 'turbigo_magenta_1859', eventId: 'magenta_1859', at: 1 },
+];
+
+export const marsLaTour1870: EraEvent = {
+  id: 'mars_la_tour_1870',
+  date: '1870-08-16',
+  precision: 'day',
+  title: 'Battle of Mars-la-Tour',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Prussia', 'France'],
+  figures: ['bazaine'],
+  note: 'One page dates the battle 16 August 1870 and also calls it Vionville and Rezonville. The other calls it the battle of Vionville-Mars-la-Tour and sets the fight at daybreak on the 16th, with the next morning titled the 17th of August, in the war of 1870–1871. Rezonville is not a third point. One page styles the Prussian prince Friedrich Karl. The other styles him Prince Frederick Charles. Those forms are not one name, so he is not given a life. Bazaine already has a life. Losses are omitted.',
+  mapNote: 'Mars-la-Tour and Vionville, the villages where a Prussian corps fought Bazaine’s French army on 16 August 1870.',
+  levels: {
+    primary: {
+      cause: 'A Prussian corps came upon Bazaine’s French army near the villages of Mars-la-Tour and Vionville.',
+      what: 'On 16 August 1870 the armies fought through the day at Mars-la-Tour and at Vionville.',
+      consequence: 'After the fighting the French army withdrew, and it did not keep those villages as its position.',
+    },
+    secondary: {
+      cause: 'In the war of 1870 the French army under Bazaine was still in the field when a Prussian corps struck it near Mars-la-Tour. The same day’s fighting is also named for the village of Vionville. The meeting was a battle brought on by that contact, not a patrol that stumbled into a farm by accident. Bazaine was the officer over the French side.',
+      what: 'From the morning of 16 August the Prussian attack was pressed, and the French army stood to receive it around those two villages. The firing lasted through the daylight. Neither a short cannonade nor a single rush settled the field. When dark ended the combat, the ground of the day was still known by the names Mars-la-Tour and Vionville.',
+      consequence: 'After the battle the French army withdrew, and the villages did not remain a French post. Bazaine’s men left the position they had held during the fighting. A later action farther east is not this result. No common list of the dead is repeated. The close of 16 August 1870 is that French departure from Mars-la-Tour and Vionville.',
+    },
+    university: {
+      cause: 'August 1870 found Bazaine’s French army met by a Prussian corps at Mars-la-Tour. The fight is also named for the village of Vionville, so the two settlements mark one day’s battle rather than two unrelated actions. Bazaine commanded the French side. Contact between that corps and the army he led produced the engagement. The cause is that meeting on 16 August 1870, not a review arranged in a distant capital before the armies had seen each other.',
+      what: 'Prussian infantry attacked and kept up the attack while the French host, the larger body of men, stood opposite. Mars-la-Tour and Vionville gave the day its two names, and the fighting clung to the villages and the open country where the hosts met. Darkness, rather than a signed pause, stopped the firing. The work of 16 August is that long encounter under those two village names, with Bazaine’s soldiers still the army the corps had found in its path.',
+      consequence: 'When the battle was over the French army left the ground. Bazaine’s command did not hold Mars-la-Tour or Vionville as a lasting post, and the Prussian corps was the side that had not been driven off. Losses on each side were heavy and are not stated as one figure. The consequence kept is the French withdrawal after 16 August 1870 from the villages that name the fight.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mars-la-Tour', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Franco-German_War', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const marsVionville1870: EraLine = {
+  id: 'mars_vionville_1870',
+  name: 'Mars-la-Tour and Vionville',
+  from: '1870-08-16',
+  to: '1870-08-16',
+  domain: 'land',
+  routeKind: 'corridor',
+  mover: 'Prussia',
+  summary: 'On 16 August 1870 a Prussian corps fought Bazaine’s French army at the villages of Mars-la-Tour and Vionville.',
+  waypoints: [
+    { name: 'Mars-la-Tour', lat: 49.0998620, lng: 5.8859834 },
+    { name: 'Vionville', lat: 49.0923010, lng: 5.9480650 },
+  ],
+  sources: marsLaTour1870.sources,
+};
+
+export const marsLaTour1870Links: EraLink[] = [
+  { lineId: 'mars_vionville_1870', eventId: 'mars_la_tour_1870', at: 0 },
+  { lineId: 'mars_vionville_1870', eventId: 'mars_la_tour_1870', at: 1 },
+];

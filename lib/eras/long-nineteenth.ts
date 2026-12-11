@@ -254,6 +254,18 @@ import {
   bailen1808Place,
   bailen1808Links,
   dupont,
+  jena1806,
+  jenaAuerstedt1806,
+  jena1806Links,
+  dukeOfBrunswick,
+  davout,
+  magenta1859,
+  turbigoMagenta1859,
+  magenta1859Links,
+  macmahon,
+  marsLaTour1870,
+  marsVionville1870,
+  marsLaTour1870Links,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -823,6 +835,16 @@ const round21: EraEpisode = {
   links: [...bailen1808Links, ...gravelotte1870Links],
 };
 
+const round22: EraEpisode = {
+  id: 'long-nineteenth-round22',
+  title: 'Jena, Magenta, and Mars-la-Tour',
+  monthLabel: 'October 1806 – August 1870',
+  events: [jena1806, magenta1859, marsLaTour1870],
+  lines: [jenaAuerstedt1806, turbigoMagenta1859, marsVionville1870],
+  figures: [dukeOfBrunswick, davout, macmahon],
+  links: [...jena1806Links, ...magenta1859Links, ...marsLaTour1870Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22] as EraEpisode[],
 };
