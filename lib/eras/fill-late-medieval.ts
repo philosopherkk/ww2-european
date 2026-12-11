@@ -3535,19 +3535,25 @@ const dukeOfBuckingham1460: EraFigure = {
 
 const otterburn1388Place: EraLine = {
   id: 'otterburn_1388_place',
-  name: 'Otterburn',
+  name: 'Durham to Otterburn',
   from: '1388-08',
   to: '1388-08',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Scotland',
-  summary: 'In August 1388 James, Earl of Douglas, was killed at Otterburn in Northumberland, and Henry Hotspur was captured.',
-  waypoints: [{ name: 'Otterburn', lat: 55.2319953, lng: -2.1809191 }],
+  summary: 'In August 1388 James, Earl of Douglas, marched from Durham to Ponteland and on to Otterburn, where he was killed and Henry Hotspur was captured.',
+  waypoints: [
+    { name: 'Durham', lat: 54.7770139, lng: -1.5756205 },
+    { name: 'Ponteland', lat: 55.0498798, lng: -1.7435142 },
+    { name: 'Otterburn', lat: 55.2319953, lng: -2.1809191 },
+  ],
   sources: otterburn1388.sources,
 };
 
 const otterburn1388Links: EraLink[] = [
   { lineId: 'otterburn_1388_place', eventId: 'otterburn_1388', at: 0 },
+  { lineId: 'otterburn_1388_place', eventId: 'otterburn_1388', at: 1 },
+  { lineId: 'otterburn_1388_place', eventId: 'otterburn_1388', at: 2 },
 ];
 
 const londonNorthampton1460: EraLine = {
@@ -3864,19 +3870,35 @@ const boroughbridge1322Links: EraLink[] = [
 
 const sempach1386Place: EraLine = {
   id: 'sempach_1386_place',
-  name: 'Sempach',
+  name: 'Brugg to Sempach',
   from: '1386-07-09',
   to: '1386-07-09',
   domain: 'land',
-  routeKind: 'site',
-  mover: 'Switzerland',
-  summary: 'On 9 July 1386 a Swiss army defeated Duke Leopold near Sempach, and the duke was killed.',
-  waypoints: [{ name: 'Sempach', lat: 47.1353737, lng: 8.1920262 }],
-  sources: sempach1386.sources,
+  routeKind: 'march',
+  mover: 'Austria',
+  summary: 'Duke Leopold marched from Brugg through Zofingen and Willisau to Sursee and on to Sempach, where on 9 July 1386 a Swiss army defeated him and he was killed.',
+  waypoints: [
+    { name: 'Brugg', lat: 47.4824633, lng: 8.2085662 },
+    { name: 'Zofingen', lat: 47.2884910, lng: 7.9458259 },
+    { name: 'Willisau', lat: 47.1215184, lng: 7.9965900 },
+    { name: 'Sursee', lat: 47.1725301, lng: 8.1067781 },
+    { name: 'Sempach', lat: 47.1353737, lng: 8.1920262 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sempach', publisher: 'Wikipedia' },
+    {
+      url: 'https://hls-dhs-dss.ch/de/articles/008871/2012-12-18/',
+      publisher: 'Historical Dictionary of Switzerland',
+    },
+  ],
 };
 
 const sempach1386Links: EraLink[] = [
   { lineId: 'sempach_1386_place', eventId: 'sempach_1386', at: 0 },
+  { lineId: 'sempach_1386_place', eventId: 'sempach_1386', at: 1 },
+  { lineId: 'sempach_1386_place', eventId: 'sempach_1386', at: 2 },
+  { lineId: 'sempach_1386_place', eventId: 'sempach_1386', at: 3 },
+  { lineId: 'sempach_1386_place', eventId: 'sempach_1386', at: 4 },
 ];
 
 const dunfermlinePerth1332: EraLine = {
@@ -4005,7 +4027,7 @@ const mortimersCross1461: EraEvent = {
   fronts: ['british_isles'],
   countries: ['England'],
   figures: ['edward_iv', 'owen_tudor', 'jasper_tudor'],
-  note: 'Wikipedia dates the battle 2 February 1461 and places it near Kingsland in Herefordshire. British Battles dates it 3 February 1461 and places it south-west of Ludlow. Only February 1461 is kept. Both name Mortimer’s Cross and the River Lugg. Kingsland is on the Wikipedia page only, and Ludlow is on the British Battles page only. Wikipedia says Owen Tudor was beheaded at Hereford. British Battles says he was executed.',
+  note: 'Wikipedia dates the battle 2 February 1461 and places it near Kingsland in Herefordshire. British Battles dates it 3 February 1461 and places it south-west of Ludlow. Only February 1461 is kept. Wikipedia and British Battles both name Mortimer’s Cross and the River Lugg. BBC also sets the fight between Mortimer’s Cross and Kingsland. Ludlow is on the British Battles page only. Wikipedia says Owen Tudor was beheaded at Hereford. British Battles says he was executed.',
   mapNote: 'In February 1461 Edward, Earl of March, defeated Jasper Tudor’s Lancastrians at Mortimer’s Cross on the River Lugg, and Owen Tudor was executed afterwards.',
   levels: {
     primary: {
@@ -4222,6 +4244,29 @@ const newcastleDrayton1459Links: EraLink[] = [
   { lineId: 'newcastle_drayton_1459', eventId: 'blore_heath_1459', at: 1 },
 ];
 
+const mortimersCross1461Place: EraLine = {
+  id: 'mortimers_cross_1461_place',
+  name: 'Kingsland',
+  from: '1461-02',
+  to: '1461-02',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'England',
+  summary: 'In February 1461 Edward, Earl of March, defeated the Lancastrian army of Jasper Tudor and Owen Tudor at Kingsland.',
+  waypoints: [{ name: 'Kingsland', lat: 52.2495981, lng: -2.8146415 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mortimer%27s_Cross', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.bbc.com/herefordandworcester/content/articles/2008/06/09/mortimer_event.shtml',
+      publisher: 'BBC',
+    },
+  ],
+};
+
+const mortimersCross1461Links: EraLink[] = [
+  { lineId: 'mortimers_cross_1461_place', eventId: 'mortimers_cross_1461', at: 0 },
+];
+
 export const LATE_MEDIEVAL_ROUND20_EVENTS: EraEvent[] = [
   stAlbans1455, bloreHeath1459, mortimersCross1461,
 ];
@@ -4231,9 +4276,9 @@ export const LATE_MEDIEVAL_ROUND20_FIGURES: EraFigure[] = [
 ];
 
 export const LATE_MEDIEVAL_ROUND20_LINES: EraLine[] = [
-  londonStAlbans1455, newcastleDrayton1459,
+  londonStAlbans1455, newcastleDrayton1459, mortimersCross1461Place,
 ];
 
 export const LATE_MEDIEVAL_ROUND20_LINKS: EraLink[] = [
-  ...londonStAlbans1455Links, ...newcastleDrayton1459Links,
+  ...londonStAlbans1455Links, ...newcastleDrayton1459Links, ...mortimersCross1461Links,
 ];
