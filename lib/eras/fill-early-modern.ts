@@ -4985,3 +4985,230 @@ export const speen1644Place: EraLine = {
 export const speen1644Links: EraLink[] = [
   { lineId: 'speen_1644_place', eventId: 'second_newbury_1644', at: 0 },
 ];
+
+
+export const bristol1643: EraEvent = {
+  id: 'bristol_1643',
+  date: '1643-07-26',
+  precision: 'day',
+  title: 'Storming of Bristol',
+  kind: 'siege',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['prince_rupert', 'prince_maurice', 'nathaniel_fiennes'],
+  note: 'Wikipedia dates the storm from 23 to 26 July 1643 and the march-out on 27 July. British Battles dates the capture 26 July and the articles at 10 that evening. Both send Prince Rupert from Oxford and Prince Maurice against the southern side. Bath is named on the British Battles page only, so it is not a stage of the march. Both give the garrison as 300 horse and 1,500 foot. Royalist totals of about 4,500 horse and 6,000 foot sit in the summary figures of each page. A count of guns, and the town militia, are not the same in both, so they are omitted. Both record a death sentence for the surrender and a later clearance.',
+  mapNote: 'The march runs from Oxford, the royalist capital Rupert left, to Bristol, the port his army stormed on 26 July 1643.',
+
+  levels: {
+    primary: {
+      cause: 'Prince Rupert marched from Oxford to take Bristol after the royalists had broken Waller’s western army at Roundway Down.',
+      what: 'On 26 July 1643 they stormed the port. Colonel Nathaniel Fiennes, who held it for parliament, asked for terms.',
+      consequence: 'The city fell to the king. Fiennes was tried and sentenced to death for yielding it, and he was afterwards cleared.',
+    },
+    secondary: {
+      cause: 'A wealthy harbour on the Avon still flew the Commons’ flag after Roundway. The prince set out from the royal headquarters and aimed at the northern works. His brother Maurice was ordered to bring the Cornish contingent against the far bank, so the circuit of forts could be struck from two sides at once. Inside the walls were 300 horse and 1,500 foot.',
+      what: 'The blow fell on the twenty-sixth. Outer forts were carried. The governor beat for a parley. Written conditions let the defenders leave with personal belongings, and officers were to keep mounts and blades. Those conditions were broken, and the outgoing ranks were plundered.',
+      consequence: 'Shipping in the anchorage, and the town itself, were now royalist. The officer who had handed the place over was accused of cowardice and condemned to die for the loss. A later clearance removed that sentence and left him free of blame.',
+    },
+    university: {
+      cause: 'Midsummer left the parliamentary grip on the western approaches brittle. The field force that had been borrowed to stiffen Waller did not return from the down where it was ruined, and the circuit of self-contained forts was too long for the men who remained. Two royal columns were then pointed at that circuit. One had its base in the royalist capital. The other was the body Maurice already commanded in the west country, and it was sent onto the southern side of the river so the defenders could not slide men from one face to the other while the northern face was under attack.',
+      what: 'A formal summons at the start of the investment was refused, and the two royal leaders agreed to strike both banks together. When the blow came, the outer line of forts did not hold. The governor asked to treat. The paper that was agreed promised free passage and private goods, with mounts and blades kept by the officers. At the gates that paper was ignored, and the outgoing files were robbed by soldiers of the winning side before they could get clear of the town.',
+      consequence: 'Possession of this Atlantic harbour gave the king’s party a naval base and a door into the west. The governor’s conduct was turned into a political trial: he was condemned, then spared, and a later clearance declared him free of blame. The military result of the storm itself was simpler than the lawsuit that followed. A parliamentary stronghold had become a royalist one, and the men who marched away did so without the property the agreement had promised them.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Storming_of_Bristol', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/storming-of-bristol/', publisher: 'British Battles' },
+  ],
+};
+
+
+export const nathanielFiennes: EraFigure = {
+  id: 'nathaniel_fiennes',
+  name: 'Nathaniel Fiennes',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia and British Battles both name Colonel Nathaniel Fiennes as the officer who held Bristol and asked for terms on 26 July 1643. Both give his garrison as 300 horse and 1,500 foot. Both say he was sentenced to death for the surrender and was later cleared.',
+
+  bio: {
+    primary: 'Colonel Nathaniel Fiennes held Bristol for parliament until it was stormed on 26 July 1643, and he was later sentenced to death for the surrender.',
+    secondary: 'Fiennes was the colonel parliament had set over the harbour town. On 26 July 1643 a royalist storm under Prince Rupert broke the outer forts, and he asked for terms. The garrison he had, 300 horse and 1,500 foot, could not hold the long circuit. He was condemned for giving the place up, and a later clearance lifted that sentence.',
+    university: 'The officer inside the walls when the king’s men came from their capital was Nathaniel Fiennes. He refused the first summons, then asked to treat once the outer works had gone. The paper he accepted was not kept, and his soldiers were robbed as they left. A court afterwards condemned him to die for the loss of the harbour. That sentence did not stand: a later clearance declared him free of blame. What this life keeps is the defence, the surrender on 26 July 1643, and the condemnation that followed it.',
+  },
+  sources: bristol1643.sources,
+};
+
+
+export const oxfordBristol1643: EraLine = {
+  id: 'oxford_bristol_1643',
+  name: 'Oxford to Bristol',
+  from: '1643-07',
+  to: '1643-07-26',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'In July 1643 Prince Rupert marched from Oxford, and on 26 July his army stormed Bristol.',
+  waypoints: [
+    { name: 'Oxford', lat: 51.7520131, lng: -1.2578499 },
+    { name: 'Bristol', lat: 51.4538022, lng: -2.5972985 },
+  ],
+  sources: bristol1643.sources,
+};
+
+export const oxfordBristol1643Links: EraLink[] = [
+  { lineId: 'oxford_bristol_1643', eventId: 'bristol_1643', at: 0 },
+  { lineId: 'oxford_bristol_1643', eventId: 'bristol_1643', at: 1 },
+];
+
+
+export const seacroft1643: EraEvent = {
+  id: 'seacroft_1643',
+  date: '1643-03-30',
+  precision: 'day',
+  title: 'Battle of Seacroft Moor',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['thomas_fairfax', 'george_goring'],
+  note: 'Wikipedia and British Battles both date the fight 30 March 1643 and place it on the road from Tadcaster toward Leeds, by the village of Seacroft. Both name George Goring and Sir Thomas Fairfax. Both give about 1,000 prisoners. Wikipedia estimates as many as 200 killed. British Battles says 100 killed. The dead are not stated. Both call the ground Whinmoor and the battle Seacroft Moor. Selby is named in one telling of the gun move and not in the other.',
+  mapNote: 'Fairfax left Tadcaster for Leeds on 30 March 1643 and was caught at Seacroft, the village north-east of Leeds.',
+
+  levels: {
+    primary: {
+      cause: 'Sir Thomas Fairfax seized Tadcaster as a diversion, then marched his foot toward Leeds to rejoin his father.',
+      what: 'On 30 March 1643 George Goring’s horse caught that column at Seacroft, north-east of Leeds, and broke it on the moor.',
+      consequence: 'About 1,000 of Fairfax’s soldiers were taken prisoner. The royalist cavalry kept the field.',
+    },
+    secondary: {
+      cause: 'The elder commander wanted his guns shifted without the earl of Newcastle falling on the slow train. The son was sent with infantry and a few mounted troops to threaten York by occupying the town on that road. The garrison there fled before he arrived, and he spent some hours slighting the works.',
+      what: 'The column then set off west. A royalist cavalry general, with about twenty troops, followed and struck the rear and then the main body as it crossed the open ground. Men who had broken ranks to look for drink in the houses were ridden down. A handful of officers got clear. The rest were killed, captured or scattered.',
+      consequence: 'The captives numbered about 1,000. Loss on the winning side was small. What had been a formed body of infantry was no longer a force that could stand on the open ground, and the moor stayed with the horsemen who had broken it.',
+    },
+    university: {
+      cause: 'Northern England that spring was a war of small garrisons and slow ordnance. Ferdinando, the parliamentary lord in the West Riding, needed his cannon moved and feared a pursuit if the move were seen. He therefore sent his heir, with a detachment of pike and musket and only a thin mounted escort, to make a show against the royalist city on the Ouse. The post they were to snap up emptied itself. Hours went on pulling down banks and ditches, which used up the daylight the column would need on the road home.',
+      what: 'The return leg ran west across open moor. Newcastle’s cavalry chief, twenty troops strong, found the rear before the first stretch was crossed, was driven off once, and came again when the files had straggled into cottages looking for drink. A second onset, swung round the enclosures, hit the column in flank as well as from behind. The heir and a few mounted men rode clear. The pike and shot did not.',
+      consequence: 'Prisoners from that rout were reckoned at a thousand. The horsemen who had done the damage lost little. The heir got away with a few mounted men. The infantry he had led out did not come off the moor as a formed body, and the day closed with those captives in royalist hands and the open ground behind them was lost before the morning was out.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Seacroft_Moor', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/battle-of-seacroft-moor/', publisher: 'British Battles' },
+  ],
+};
+
+
+export const georgeGoring: EraFigure = {
+  id: 'george_goring',
+  name: 'George Goring',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and British Battles both name George Goring as the royalist cavalry commander who defeated Sir Thomas Fairfax at Seacroft on 30 March 1643. Both give about 1,000 prisoners. The number of dead is not the same, so it is omitted.',
+
+  bio: {
+    primary: 'George Goring led the royalist horse that broke Sir Thomas Fairfax’s foot on Seacroft Moor on 30 March 1643.',
+    secondary: 'Goring commanded the mounted troops the earl of Newcastle sent after the parliamentary column. On 30 March 1643 he caught that column on the moor by Seacroft, on the road from Tadcaster toward Leeds, and rode it down. About 1,000 men were taken. The life is that pursuit and the rout he inflicted.',
+    university: 'The cavalry chief Newcastle sent to deal with the diversion was George Goring. He had about twenty troops. On 30 March 1643 he found the parliamentary foot on the open ground by the village they would call Seacroft, struck them once, and struck them again when they had straggled. The heir who commanded them got away. About a thousand of his men did not. What remains of Goring here is the mounted command that turned a march back toward Leeds into a rout.',
+  },
+  sources: seacroft1643.sources,
+};
+
+
+export const tadcasterSeacroft1643: EraLine = {
+  id: 'tadcaster_seacroft_1643',
+  name: 'Tadcaster to Seacroft',
+  from: '1643-03-30',
+  to: '1643-03-30',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'On 30 March 1643 Sir Thomas Fairfax marched out of Tadcaster toward Leeds and was defeated at Seacroft.',
+  waypoints: [
+    { name: 'Tadcaster', lat: 53.8852975, lng: -1.2595975 },
+    { name: 'Seacroft', lat: 53.8221189, lng: -1.4579864 },
+  ],
+  sources: seacroft1643.sources,
+};
+
+export const tadcasterSeacroft1643Links: EraLink[] = [
+  { lineId: 'tadcaster_seacroft_1643', eventId: 'seacroft_1643', at: 0 },
+  { lineId: 'tadcaster_seacroft_1643', eventId: 'seacroft_1643', at: 1 },
+];
+
+
+export const chalgrove1643: EraEvent = {
+  id: 'chalgrove_1643',
+  date: '1643-06-18',
+  precision: 'day',
+  title: 'Battle of Chalgrove Field',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['prince_rupert', 'john_hampden'],
+  note: 'Wikipedia and British Battles both date the raid’s departure from Oxford on 17 June 1643 and the fight at Chalgrove on 18 June. Both send the column by Chinnor. Wikipedia says Hampden died six days later. British Battles says he died on 24 June at Thame. The day and place of the death are not stated. Strengths differ, so none are stated. Stapleton’s larger force from Thame arrived too late to change the fight in both tellings.',
+  mapNote: 'Rupert left Oxford on 17 June 1643, struck Chinnor, and the next day fought the pursuit at Chalgrove.',
+
+  levels: {
+    primary: {
+      cause: 'Prince Rupert left Oxford on 17 June 1643 with horse, dragoons and foot to raid the parliamentary outposts.',
+      what: 'He struck Chinnor, then turned and fought the pursuit at Chalgrove on 18 June.',
+      consequence: 'The royalists scattered the chase. John Hampden was mortally wounded there and died of that wound.',
+    },
+    secondary: {
+      cause: 'Essex had pushed his quarters toward the royalist capital, and a night stroke was meant to snap up outlying companies and any stores that could be carried off. The column quitted the city in the late afternoon, and it was inside the target parish before the guards were properly posted.',
+      what: 'Sleeping companies were surprised. Prisoners and supplies were taken, and the raiders turned for home. A scratch pursuit under the colonel and a major of horse closed up on the road. The raiders halted, faced about, and drove that pursuit off before a larger body could join it.',
+      consequence: 'The raid was a sharp royalist success, and the chase did not rally. The colonel who had led it was fatally hurt in the melee and did not survive the wound. Parliament lost the man, more than it lost the skirmish itself.',
+    },
+    university: {
+      cause: 'June found the earl’s army quartered forward of its own base, with companies scattered through the villages south-east of the king’s wartime seat. A royal mounted stroke, leaving that seat late on the seventeenth, was aimed at those scattered companies and at whatever carted goods the outposts held. The route ran out across the country lanes until, in the early hours, it reached a parish whose men had come back exhausted from a march the day before and had set almost no watch.',
+      what: 'The surprise at that parish took men in their beds. Stores and captives were swept up, and the column faced about for the return. On the way back a small mounted party, the colonel among them, caught the rear. The raiders stopped, turned, and broke that party with a charge before the reinforcements riding from the earl’s quarters could arrive and make a stand. The field of that turn is the ground the day is named for.',
+      consequence: 'Royalist loss was slight, and the moral gain was not. The colonel who had joined the chase was hit in the shoulder, was carried off the ground, and died of the hurt. His removal, more than the handful of captives, was what the skirmish cost the parliamentary side. The raiders reached their own quarters. The man who had led the pursuit did not return with them.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Chalgrove_Field', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/battle-of-chalgrove/', publisher: 'British Battles' },
+  ],
+};
+
+
+export const johnHampden: EraFigure = {
+  id: 'john_hampden',
+  name: 'John Hampden',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia and British Battles both name John Hampden as mortally wounded in the pursuit at Chalgrove on 18 June 1643, and both say he died of the wound. Wikipedia says six days later. British Battles says 24 June at Thame. Those details of the death are omitted.',
+
+  bio: {
+    primary: 'John Hampden was mortally wounded on 18 June 1643 pursuing Prince Rupert’s raiders, and he died of that wound after Chalgrove.',
+    secondary: 'Hampden rode with the small party that chased the royalist raid back from Chinnor. At Chalgrove on 18 June 1643 the raiders turned and broke that chase. He was mortally wounded in the fight and died of it. The life is his place at the head of the pursuit, and his death from the wound he took there.',
+    university: 'The parliamentary officer who closed on the returning raiders, and who did not survive the meeting, was John Hampden. The fight was at Chalgrove on 18 June 1643, after the stroke against Chinnor. He was hit in the shoulder and carried off, and the wound killed him. Rupert’s men got home. The record kept here is the officer who led that pursuit and died of what he received when the raiders turned.',
+  },
+  sources: chalgrove1643.sources,
+};
+
+
+export const oxfordChalgrove1643: EraLine = {
+  id: 'oxford_chalgrove_1643',
+  name: 'Oxford to Chalgrove',
+  from: '1643-06-17',
+  to: '1643-06-18',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'On 17 June 1643 Prince Rupert left Oxford, raided Chinnor, and the next day fought the pursuit at Chalgrove.',
+  waypoints: [
+    { name: 'Oxford', lat: 51.7520131, lng: -1.2578499 },
+    { name: 'Chinnor', lat: 51.7013543, lng: -0.9111593 },
+    { name: 'Chalgrove', lat: 51.6679467, lng: -1.0800624 },
+  ],
+  sources: chalgrove1643.sources,
+};
+
+export const oxfordChalgrove1643Links: EraLink[] = [
+  { lineId: 'oxford_chalgrove_1643', eventId: 'chalgrove_1643', at: 0 },
+  { lineId: 'oxford_chalgrove_1643', eventId: 'chalgrove_1643', at: 1 },
+  { lineId: 'oxford_chalgrove_1643', eventId: 'chalgrove_1643', at: 2 },
+];
