@@ -3556,6 +3556,108 @@ export const khartoum2023: EraEvent = {
   ],
 };
 
+export const gao2013: EraEvent = {
+  id: 'gao_2013',
+  date: '2013-01-26',
+  precision: 'day',
+  title: 'French and Malian forces take Gao',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['France', 'Mali'],
+  figures: [],
+  note: 'Wikipedia says that on the morning of 26 January French forces captured the airport at Gao and the bridge into the town, and that a Malian spokesman dated control of the city to 27 January. The VOA report is dated 26 January 2013 and says French-backed Malian forces had recaptured the city after regaining the airport and a bridge earlier that day. The 27 January wording is not in the VOA report, so the day used is 26 January. Timbuktu is not named as a town taken in that report, so no second place is drawn. Jean-Yves Le Drian is named in the VOA report and not for that morning on the Wikipedia page, so no life is added.',
+  mapNote: 'Gao, the northern Malian city that French and Malian forces recaptured on 26 January 2013.',
+  levels: {
+    primary: {
+      cause: 'Islamist fighters had held Gao, the main city of northern Mali, and French troops had been sent to stop their hold on the north.',
+      what: 'On 26 January 2013 French and Malian forces recaptured Gao, after taking the airport and a bridge into the town.',
+      consequence: 'Gao was no longer an Islamist stronghold, and the largest city of northern Mali was back with the government side.',
+    },
+    secondary: {
+      cause: 'Armed Islamist groups had spent the previous year in possession of Mali’s desert towns, and Gao was the most populous of them. France had opened a military operation that January because the same groups were pushing towards the south. The northern city was the prize that operation had still to take. Leaving it in their hands would have left the largest population centre of the occupied region untouched.',
+      what: 'The day of the recapture is 26 January 2013. French and Malian soldiers took Gao. Before they held the streets they had the airport and a bridge that carried the road into the town. The assault was a ground operation backed from the air, and by the end of that day the city the Islamists had used as a stronghold was in the hands of the force that had come to retake it.',
+      consequence: 'Possession of Gao changed who controlled northern Mali’s principal city. The Islamist movement lost the town it had treated as a capital of its own. Malian authorities, with French troops beside them, were the side inside the city. The January recapture did not finish every fight in the desert, but it ended Islamist rule in Gao itself.',
+    },
+    university: {
+      cause: 'The expedition belongs to a wider collapse of state control across Mali’s north, where several armed factions had planted themselves in the river towns and imposed their own order. Gao, sitting on the Niger and larger than the other occupied centres, had become the practical seat of that order. Paris committed soldiers once those factions began to move out of the desert towards the populated south. Recovering the river city was therefore not a side action. It was the blow aimed at the place from which the occupation of the north had been most visible.',
+      what: 'Hostilities at Gao reached their turn on 26 January 2013. A French and Malian column took the airfield and a crossing into the built-up area, then carried the assault into the town. Aircraft supported the men on the ground. What the day produced was a change of possession: the city that had served the Islamist factions was entered and held by the force sent to remove them. The calendar day is that January date, and the deed is the recapture of Gao rather than a raid that withdrew at dusk.',
+      consequence: 'Once the river city had changed hands, the occupation of northern Mali no longer included its largest town. Islamist fighters did not keep Gao. The authority that returned was the Malian one, present with French troops who had made the assault possible. Further desert towns remained to be contested, and the war did not close on that day. The result that belongs to the day is narrower and firm: Gao itself was no longer theirs.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Operation_Serval', publisher: 'Wikipedia' },
+    { url: 'https://www.voanews.com/a/french-backed-malian-forces-advance-on-gao/1591355.html', publisher: 'Voice of America' },
+  ],
+};
+
+export const tripoli2011: EraEvent = {
+  id: 'tripoli_2011',
+  date: '2011-08-20',
+  precision: 'day',
+  title: 'Rebels open the battle for Tripoli',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Libya'],
+  figures: [],
+  note: 'The History.com timeline dates a rebel battle for control of Tripoli to 20 August 2011. Wikipedia dates the start of the battle to the same day and describes an uprising inside the city, and it places an advance from Zawiya on the following night. Zawiya and 21 August are not in the timeline line, so no march is drawn. Colonel Muammar Qaddafi is named for his capture and death on 20 October 2011, which is not this battle, so no life is added.',
+  mapNote: 'Tripoli, the Libyan capital where rebels launched a battle for control on 20 August 2011.',
+  levels: {
+    primary: {
+      cause: 'A revolt against Libya’s rulers had already split the country, and the rebels still needed the capital if that revolt was to reach the seat of power.',
+      what: 'On 20 August 2011 those rebels launched a battle to take control of Tripoli.',
+      consequence: 'The fight for the Libyan capital had opened, and Tripoli was the city that battle was meant to decide.',
+    },
+    secondary: {
+      cause: 'Months of civil war had left Libya divided, with a rebel movement holding ground away from the capital and the government still seated in Tripoli. Taking the city where that government sat was the step the revolt had not yet completed. August 2011 is when the rebels chose to open that step by force rather than leave the capital unassailed. The quarrel was about who would hold Tripoli, not about a frontier post.',
+      what: 'The date is 20 August 2011. On that day rebels in Libya launched a battle to take control of Tripoli. The action was an assault on the capital, begun inside the war that had already been running, and aimed at the city itself. What the day marks is the opening of that battle, not a later claim that every district had already fallen.',
+      consequence: 'From 20 August the capital was a battlefield of the revolt. The rebels had carried the war into Tripoli, and the struggle for control of the city had started. Nothing in the shared account treats that morning as the hour the whole capital changed hands. The result of the day is the battle begun, with Tripoli the place it was launched to take.',
+    },
+    university: {
+      cause: 'Libya’s 2011 revolt had begun far from a finished victory. Armed opponents of the government held stretches of the country, yet the administration they meant to overturn still had its seat in the capital on the coast. A war that never reached that seat would have left the old authority in possession of the city that embodied it. The August decision was to stop waiting. The rebels moved to contest Tripoli directly, which is why the battle belongs to the capital and not to a distant front that could be reported and forgotten.',
+      what: 'Twenty August 2011 is the day the contest for the capital opened. Rebels in Libya launched a battle to take control of Tripoli. The verb the day will bear is the launching of that battle, an uprising and an assault directed at the city, rather than a communiqué issued from another town. Tripoli is the place named for the operation. The calendar date is that August day, and the deed is the start of the fight for the capital.',
+      consequence: 'Opening the battle did not, by itself, have to be narrated as the hour the city was fully secured. What changed on 20 August is that Tripoli was no longer outside the fighting. The revolt had a battle for the capital on its hands, and the government that had ruled from there faced that battle in its own city. Later gains, and the fate of the man who had ruled Libya, belong to other days. This day is the start of the fight for Tripoli.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Tripoli_(2011)', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/articles/arab-spring', publisher: 'History.com' },
+  ],
+};
+
+export const raqqa2017: EraEvent = {
+  id: 'raqqa_2017',
+  date: '2017-10-17',
+  precision: 'day',
+  title: 'Syrian Democratic Forces take Raqqa',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Syria'],
+  figures: [],
+  note: 'Wikipedia says the battle concluded on 17 October 2017 with the Syrian Democratic Forces fully capturing Raqqa. The BBC report of that day says those forces declared full control, and it also records a United States spokesman who would confirm only that about 90 percent of the city had been cleared. That percentage is not used above. Talal Sello is the spokesman named on the BBC report. He is not given that declaration on the Wikipedia page, so no life is added.',
+  mapNote: 'Raqqa, the Syrian city the Syrian Democratic Forces captured on 17 October 2017.',
+  levels: {
+    primary: {
+      cause: 'The Islamic State had held Raqqa as a capital, and the Syrian Democratic Forces had been fighting to take the city from them.',
+      what: 'On 17 October 2017 those forces captured Raqqa and brought the battle for the city to an end.',
+      consequence: 'Islamic State rule in Raqqa ended with the capture, and the group no longer held the city.',
+    },
+    secondary: {
+      cause: 'Since 2014 the Islamic State had made Raqqa the seat of the authority it claimed, a city on the Euphrates where its rule was concentrated. A Syrian alliance, the Syrian Democratic Forces, took on the work of seizing that seat, with air support from a coalition led by the United States. By the autumn of 2017 the battle for the city was the fight that would decide whether that seat survived. The cause is the decision to take Raqqa away from the group that had ruled it.',
+      what: 'The day is 17 October 2017. On that day the Syrian Democratic Forces captured Raqqa. The battle that had been fought through the city’s streets concluded with their men in control of it. The act is the capture of the city the Islamic State had treated as its capital, dated to that October day, and carried out by the Syrian force that had besieged it.',
+      consequence: 'Raqqa did not remain an Islamic State capital after the capture. The group that had ruled the city lost it. The Syrian Democratic Forces held what they had taken, and the October day is the date that loss became the end of the battle. Whatever clearing still waited in the ruins does not restore the rule that the capture had finished.',
+    },
+    university: {
+      cause: 'Raqqa’s importance was political as well as military. From 2014 the Islamic State had presented the Euphrates city as the headquarters of a realm it said it governed, so that losing a desert outpost would not have equalled losing Raqqa. The Syrian Democratic Forces, an alliance raised inside Syria, accepted the task of taking that headquarters, and aircraft of a United States-led coalition struck in support of the ground fight. The reason for pressing the battle to a conclusion was that the city was still the symbol and the seat of the claim. A force that stopped short of Raqqa would have left that claim standing in its own capital.',
+      what: 'Seventeen October 2017 is the day the siege reached its end. The Syrian Democratic Forces captured Raqqa, and the battle for the city concluded. Fighters of that alliance were the ones who took the streets the Islamic State had been holding. The operation was the last phase of a campaign aimed at this one city, not a general advance across the whole country told in the same breath. The place is Raqqa. The date is that October day. The deed is the capture that closed the battle.',
+      consequence: 'With the city taken, the Islamic State no longer possessed the capital it had advertised. Rule from Raqqa was over. The Syrian Democratic Forces stood in the place the group had lost, and the date of the capture is the date that chapter closed. Later arguments about how much of the rubble had been searched do not put the group back in possession. From 17 October 2017 Raqqa was no longer the city they held, and the battle that had been fought to take it was finished.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Raqqa_(2017)', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-middle-east-41646802', publisher: 'BBC' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -4619,6 +4721,57 @@ const khartoum2023PlaceLinks: EraLink[] = [
   { lineId: 'khartoum_2023_place', eventId: 'khartoum_2023', at: 0 },
 ];
 
+const gao2013Place: EraLine = {
+  id: 'gao_2013_place',
+  name: 'Gao',
+  from: '2013-01-26',
+  to: '2013-01-26',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 26 January 2013 French and Malian forces recaptured Gao, the main city of northern Mali.',
+  waypoints: [{ name: 'Gao', lat: 16.2788129, lng: -0.0412392 }],
+  sources: gao2013.sources,
+};
+
+const gao2013PlaceLinks: EraLink[] = [
+  { lineId: 'gao_2013_place', eventId: 'gao_2013', at: 0 },
+];
+
+const tripoli2011Place: EraLine = {
+  id: 'tripoli_2011_place',
+  name: 'Tripoli',
+  from: '2011-08-20',
+  to: '2011-08-20',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Libyan rebels',
+  summary: 'On 20 August 2011 rebels in Libya launched a battle to take control of Tripoli.',
+  waypoints: [{ name: 'Tripoli', lat: 32.8966720, lng: 13.1777923 }],
+  sources: tripoli2011.sources,
+};
+
+const tripoli2011PlaceLinks: EraLink[] = [
+  { lineId: 'tripoli_2011_place', eventId: 'tripoli_2011', at: 0 },
+];
+
+const raqqa2017Place: EraLine = {
+  id: 'raqqa_2017_place',
+  name: 'Raqqa',
+  from: '2017-10-17',
+  to: '2017-10-17',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Syrian Democratic Forces',
+  summary: 'On 17 October 2017 the Syrian Democratic Forces captured Raqqa and ended the battle for the city.',
+  waypoints: [{ name: 'Raqqa', lat: 35.9496780, lng: 39.0089212 }],
+  sources: raqqa2017.sources,
+};
+
+const raqqa2017PlaceLinks: EraLink[] = [
+  { lineId: 'raqqa_2017_place', eventId: 'raqqa_2017', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -4655,6 +4808,9 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   managua1979Place,
   kabul1996Place,
   khartoum2023Place,
+  gao2013Place,
+  tripoli2011Place,
+  raqqa2017Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -4692,6 +4848,9 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...managua1979PlaceLinks,
   ...kabul1996PlaceLinks,
   ...khartoum2023PlaceLinks,
+  ...gao2013PlaceLinks,
+  ...tripoli2011PlaceLinks,
+  ...raqqa2017PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
