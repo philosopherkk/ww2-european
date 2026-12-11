@@ -123,6 +123,11 @@ import {
   acre1291,
   dunbar1296,
   johnBalliol,
+  qalawun,
+  stirlingBridge1297,
+  tripoli1289,
+  williamWallace,
+  zara1202,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -1087,6 +1092,60 @@ const tunisia1270March: { line: EraLine; links: EraEpisode['links'] } = {
   ],
 };
 
+const zara1202March: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'venice_zara_1202',
+    name: 'Crusader voyage from Venice to Zara',
+    from: '1202',
+    to: '1202',
+    domain: 'sea',
+    routeKind: 'march',
+    mover: 'Crusaders',
+    summary: 'In 1202 a crusader fleet left Venice and captured Zara.',
+    waypoints: [
+      { name: 'Venice', lat: 45.4371908, lng: 12.3345898 },
+      { name: 'Zara', lat: 44.1168594, lng: 15.2353257 },
+    ],
+    sources: zara1202.sources,
+  },
+  links: [
+    { lineId: 'venice_zara_1202', eventId: 'zara_1202', at: 0 },
+    { lineId: 'venice_zara_1202', eventId: 'zara_1202', at: 1 },
+  ],
+};
+
+const tripoli1289Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'tripoli_1289_place',
+    name: 'Tripoli',
+    from: '1289',
+    to: '1289',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Egypt',
+    summary: 'In 1289 Qalawun, Mamluk sultan of Egypt, took the city of Tripoli.',
+    waypoints: [{ name: 'Tripoli', lat: 34.4373616, lng: 35.8348551 }],
+    sources: tripoli1289.sources,
+  },
+  links: [{ lineId: 'tripoli_1289_place', eventId: 'tripoli_1289', at: 0 }],
+};
+
+const stirlingBridge1297Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'stirling_bridge_1297_place',
+    name: 'Stirling',
+    from: '1297',
+    to: '1297',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Scotland',
+    summary: 'In 1297 William Wallace defeated an English force at the Battle of Stirling Bridge.',
+    waypoints: [{ name: 'Stirling', lat: 56.1181242, lng: -3.9360012 }],
+    sources: stirlingBridge1297.sources,
+  },
+  links: [{ lineId: 'stirling_bridge_1297_place', eventId: 'stirling_bridge_1297', at: 0 }],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -1638,6 +1697,33 @@ export const HIGH_MEDIEVAL = {
       lines: [dunbar1296Point.line],
       figures: [johnBalliol],
       links: dunbar1296Point.links,
+    },
+    {
+      id: 'zara-1202',
+      title: 'Capture of Zara',
+      monthLabel: '1202',
+      events: [zara1202],
+      lines: [zara1202March.line],
+      figures: [],
+      links: zara1202March.links,
+    },
+    {
+      id: 'tripoli-1289',
+      title: 'Fall of Tripoli',
+      monthLabel: '1289',
+      events: [tripoli1289],
+      lines: [tripoli1289Point.line],
+      figures: [qalawun],
+      links: tripoli1289Point.links,
+    },
+    {
+      id: 'stirling-bridge-1297',
+      title: 'Battle of Stirling Bridge',
+      monthLabel: '1297',
+      events: [stirlingBridge1297],
+      lines: [stirlingBridge1297Point.line],
+      figures: [williamWallace],
+      links: stirlingBridge1297Point.links,
     },
   ] as EraEpisode[],
 };

@@ -3711,3 +3711,141 @@ export const johnBalliol: EraFigure = {
   },
   sources: dunbar1296.sources,
 };
+
+export const zara1202: EraEvent = {
+  id: "zara_1202",
+  date: "1202",
+  precision: "year",
+  title: "Capture of Zara",
+  kind: "siege",
+  fronts: ["mediterranean", "balkans"],
+  countries: ["Crusaders", "Venice"],
+  figures: [],
+  note: "The siege narrative dates the attack from 10 November to the fall on 24 November 1202, names Enrico Dandolo, and says most of the crusader forces left Venice on 8 October, met near Pula, and sailed towards Zadar. It equates Zadar with Zara. The year list says a Fourth Crusade fleet leaves Venice and captures Zara on the Dalmatian coast, and it gives no day and no doge. The October and November days, Pula, and Dandolo are not in both. The year used is 1202. This is the capture of Zara, not the sack of Constantinople in 1204.",
+  mapNote: "In 1202 the crusader fleet left Venice and captured Zara, so the voyage runs from that city to Zara.",
+  levels: {
+    primary: {
+      cause: "In 1202 a crusading host boarded ships at Venice, and that fleet put to sea for the Fourth Crusade.",
+      what: "The ships left Venice and captured the city of Zara before the voyage went farther.",
+      consequence: "Zara was taken by the crusaders who had sailed from Venice, and the city was theirs.",
+    },
+    secondary: {
+      cause: "Finding hulls for an armed pilgrimage opened the year. Crews and timber came from the lagoon, and the men who had sworn to go east boarded there. Their first passage was a crossing toward a harbour the carriers themselves intended to seize, with the pilgrims travelling in those same vessels rather than choosing a shrine as the landfall.",
+      what: "The passage closed when that harbour town fell. Zara was seized by the men who had embarked beside the lagoon, and the walls did not keep the place. The year of the seizure is the same year the ships had cleared the quay. No second harbour is needed to name the prize. The deed is the taking of Zara by the fleet that started from Venice.",
+      consequence: "Once the town had fallen, its old holders no longer kept it. Pilgrims and lagoon crews were inside Zara. An expedition still aimed, in its larger purpose, at a distant holy war had already stormed a city at the start of the sailing. What the season secured was that captured harbour.",
+    },
+    university: {
+      cause: "An oath to fight for eastern holy places still required a European departure. Venice was the quay, and the vessels that lifted the host were of that city. Carriage turned into a stroke against a town the carriers wanted taken. The pilgrims did not select the first landfall as a sanctuary. They were borne toward Zara because the fleet set on that capture was the only way across. The year of the embarkation was 1202, and the town they were carried against was the one the sailors meant to have.",
+      what: "Resistance at Zara ended when the place was occupied. The fleet that had cleared the lagoon reached the Dalmatian shore, and the city passed to the men on the ships. The year is 1202. A doge’s personal name and any tally of galleys stay aside. What the fighting produced was possession. The action that remains is a crusading fleet, begun at Venice, holding Zara after the town had yielded.",
+      consequence: "Occupation of Zara altered the expedition’s opening season. A coastal city had been stormed by men enlisted for a war farther off, and the carriers from Venice shared the gain. Distant shrines were not the prize of this year. The prize was the captured town. The crusade’s first success was that seizure, a harbour won at the outset rather than a landing already made in the eastern holy places.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Zara", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const tripoli1289: EraEvent = {
+  id: "tripoli_1289",
+  date: "1289",
+  precision: "year",
+  title: "Fall of Tripoli",
+  kind: "siege",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Egypt", "Tripoli"],
+  figures: ["qalawun"],
+  note: "The siege narrative dates the operation to March and April 1289, places Tripoli in present-day Lebanon, and also names Tartus. It spells the Mamluk leader Qalawun. The year list spells him Qala’un, calls him Mamluk sultan of Egypt, and says Tripoli falls to his forces. The months, Tartus, Lebanon, and the spelling Qalawun against Qala’un are not in both. The year used is 1289.",
+  mapNote: "Tripoli is the city Qalawun, Mamluk sultan of Egypt, took in 1289, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "Qalawun, the Mamluk sultan of Egypt, brought his power against the city of Tripoli.",
+      what: "In 1289 the city of Tripoli fell, and Qalawun’s forces took it.",
+      consequence: "Tripoli lay in Mamluk hands after the fall, held by the sultan of Egypt.",
+    },
+    secondary: {
+      cause: "A coastal town still outside Egyptian control drew the sultan’s effort. Qalawun ruled Egypt as its Mamluk sovereign and turned that power on Tripoli. The year of the danger was 1289. No count of engines, and no list of allied orders inside the walls, is required to state why the host came. The setting is his attack on that city.",
+      what: "The effort closed in occupation. Tripoli fell in 1289, and the men Qalawun led received the town. Capture, not a tribute left with the former holders, was the outcome. The sultan’s army had carried the siege through until the place changed masters.",
+      consequence: "After the fall, Tripoli no longer remained with the side that had held it. Mamluk authority, under the Egyptian sultan, stood in the city. Later ports along the same shore are another season. What 1289 produced was Tripoli taken by Qalawun.",
+    },
+    university: {
+      cause: "Egyptian military power under a Mamluk sovereign had a remaining coastal objective in Tripoli. Qalawun was that sovereign, and 1289 was the year he pressed the objective to a decision. The stake was the city itself, not a payment extracted outside the walls. He determined to throw an army against Tripoli and to keep that effort aimed at the town until it could be called taken. Nothing short of the city satisfied the season’s purpose.",
+      what: "The operation finished when Tripoli passed to the attackers. Qalawun’s host took the city in 1289, and the defence that had kept it could not refuse him. Days inside the year, and the names of subordinate captains, stay out of the telling. Occupation followed the assault. The action that remains is his capture of Tripoli, completed in that year and left in the hands of the army he commanded.",
+      consequence: "Mastery of Tripoli rested with Egypt once the city had yielded. The Mamluk sultan held what his army had seized, and the former command of the town was finished. A wider clearance of neighbouring harbours is not required to name the result of this year. The result is Tripoli in Qalawun’s possession after 1289, the coastal city having changed masters under his attack. The holders who had kept the walls no longer commanded the city.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Tripoli_(1289)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const qalawun: EraFigure = {
+  id: "qalawun",
+  name: "Qalawun",
+  role: "ruler",
+  country: "Egypt",
+  allegiance: "Egypt",
+  note: "The sultan’s life spells him Qalawun and says he captured lands of the County of Tripoli and defeated the Crusaders there in 1289. The year list spells him Qala’un and calls him the Mamluk sultan of Egypt whose forces took Tripoli. The spelling and the county’s name are not in both. Reign dates from 1279 to 1290 are in the life only.",
+  bio: {
+    primary: "Qalawun, Mamluk sultan of Egypt, captured the city of Tripoli in 1289 with the army he led.",
+    secondary: "He was the Mamluk sovereign of Egypt who turned his army on Tripoli and took the city in 1289. The capture is the deed that marks his command. His part is the sultan who seized that city, and the realm he ruled while he did it.",
+    university: "Qalawun stands as Egypt’s Mamluk sultan in the year Tripoli fell. He brought the host that captured the city in 1289, and the town passed to the power he led. A count of his years on the throne is not required for the life, nor is a catalogue of later sieges. What remains is his sultanate and his taking of Tripoli, the coastal city his army seized in that year.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Al-Mansur_Qalawun", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const stirlingBridge1297: EraEvent = {
+  id: "stirling_bridge_1297",
+  date: "1297",
+  precision: "year",
+  title: "Battle of Stirling Bridge",
+  kind: "battle",
+  fronts: ["british_isles"],
+  countries: ["Scotland", "England"],
+  figures: ["william_wallace"],
+  note: "The battle narrative dates the fight to 11 September 1297 and names Andrew Moray with Wallace, and John de Warenne and Hugh de Cressingham on the English side. It places the fight near Stirling on the River Forth. The year list calls Wallace a Scottish noble and says his army defeated an English force at the Battle of Stirling Bridge, with no day and no second Scottish captain. The September day, Moray, Warenne, and Cressingham are not in both. The year used is 1297.",
+  mapNote: "Stirling is the town of the Battle of Stirling Bridge, where William Wallace defeated an English force in 1297.",
+  levels: {
+    primary: {
+      cause: "William Wallace brought a Scottish army against an English force at Stirling in 1297.",
+      what: "In 1297 Wallace defeated that English force at the Battle of Stirling Bridge.",
+      consequence: "The English force lost, and the victory at Stirling Bridge belonged to Wallace.",
+    },
+    secondary: {
+      cause: "A Scottish host under William Wallace met English soldiers at the river town of Stirling. The year was 1297. The fight takes the name of the bridge there. Wallace is the leader named over the Scottish side, and the men opposite him are the English. No lieutenant’s name is required to open the season.",
+      what: "The collision went to Wallace. At Stirling Bridge in 1297 he beat the English force, and the Scottish side kept the result. The bridge is the feature that names the battle. No tally of bowmen is copied. The course that stands is Wallace’s defeat of the English at that bridge.",
+      consequence: "English hopes on the day did not recover. Wallace held the victory at Stirling Bridge, and 1297 closed on a Scottish success against the force that had come against him. Later fights in the same kingdom are a sequel. What remains is his win at the bridge.",
+    },
+    university: {
+      cause: "Scotland’s resistance in 1297 had a leader in William Wallace and a meeting place at Stirling. An English army stood on the other side of that meeting. The season did not open on a court bargain or on a siege already won. It opened when Wallace chose to fight the English beside the river, at the bridge which gives the battle its name, and to keep his host there until the issue was decided.",
+      what: "Fighting in 1297 was decided at Stirling Bridge. Wallace overcame the English army there, and the Scottish command he led kept the field. The engagement is remembered by the bridge beside the town of Stirling. Strengths of either host, and the names of English earls, stay out. The action the year will bear is Wallace’s victory over the English at Stirling Bridge, a defeat inflicted on the force that had come to the river.",
+      consequence: "The English army did not leave Stirling Bridge as the winner. Wallace’s success settled the day, and the Scottish side finished in possession of the advantage. A later reverse in another year is not this result, and no treaty is required to state it. What the battle produced was an English defeat and a Scottish victory under Wallace in 1297, won at the bridge that names the fight.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const williamWallace: EraFigure = {
+  id: "william_wallace",
+  name: "William Wallace",
+  role: "commander",
+  country: "Scotland",
+  allegiance: "Scotland",
+  note: "The battle narrative and his own life place him at the Battle of Stirling Bridge in 1297, defeating an English army. His life calls him a member of the lesser nobility. The year list calls him a Scottish noble and says his army defeated an English force at Stirling Bridge. The September day, Andrew Moray, and the phrase lesser nobility are not in both.",
+  bio: {
+    primary: "William Wallace, a Scottish noble, defeated an English force at the Battle of Stirling Bridge in 1297.",
+    secondary: "He was the Scottish noble who led the host that beat an English force at Stirling Bridge in 1297. The bridge gives the battle its name, and the victory is his. His part is that command and that success against the English army.",
+    university: "William Wallace is the Scottish noble whom the notices of 1297 place at Stirling Bridge, victorious over an English army. He led the side that won, and the bridge gives the fight its name. His leadership is what those notices set over the victory. A later capture and a death in another year are not this life. What stands is his command at Stirling Bridge and the English defeat he inflicted there.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/William_Wallace", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
