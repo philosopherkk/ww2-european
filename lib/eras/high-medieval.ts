@@ -128,6 +128,11 @@ import {
   tripoli1289,
   williamWallace,
   zara1202,
+  bari1071,
+  falkirk1298,
+  robertGuiscard,
+  rodrigoDiaz,
+  valencia1094,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -1034,17 +1039,24 @@ const acre1291Point: { line: EraLine; links: EraEpisode['links'] } = {
 const dunbar1296Point: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
     id: 'dunbar_1296_place',
-    name: 'Dunbar',
+    name: 'Berwick to Dunbar',
     from: '1296',
     to: '1296',
     domain: 'land',
-    routeKind: 'site',
+    routeKind: 'march',
     mover: 'England',
-    summary: 'In 1296 Edward I defeated John Balliol at Dunbar, and Balliol then gave up the Scottish crown.',
-    waypoints: [{ name: 'Dunbar', lat: 56.0021385, lng: -2.5158237 }],
+    summary:
+      'In 1296 Edward I’s invasion took Berwick and then defeated a Scottish force at Dunbar.',
+    waypoints: [
+      { name: 'Berwick', lat: 55.7692442, lng: -2.0026472 },
+      { name: 'Dunbar', lat: 56.0021385, lng: -2.5158237 },
+    ],
     sources: dunbar1296.sources,
   },
-  links: [{ lineId: 'dunbar_1296_place', eventId: 'dunbar_1296', at: 0 }],
+  links: [
+    { lineId: 'dunbar_1296_place', eventId: 'dunbar_1296', at: 0 },
+    { lineId: 'dunbar_1296_place', eventId: 'dunbar_1296', at: 1 },
+  ],
 };
 
 const messina1061Point: { line: EraLine; links: EraEpisode['links'] } = {
@@ -1144,6 +1156,55 @@ const stirlingBridge1297Point: { line: EraLine; links: EraEpisode['links'] } = {
     sources: stirlingBridge1297.sources,
   },
   links: [{ lineId: 'stirling_bridge_1297_place', eventId: 'stirling_bridge_1297', at: 0 }],
+};
+
+const falkirk1298Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'falkirk_1298_place',
+    name: 'Falkirk',
+    from: '1298',
+    to: '1298',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'England',
+    summary: 'In 1298 Edward I’s English army defeated the Scots at Falkirk.',
+    waypoints: [{ name: 'Falkirk', lat: 55.9991959, lng: -3.784376 }],
+    sources: falkirk1298.sources,
+  },
+  links: [{ lineId: 'falkirk_1298_place', eventId: 'falkirk_1298', at: 0 }],
+};
+
+const bari1071Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'bari_1071_place',
+    name: 'Bari',
+    from: '1071',
+    to: '1071',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Normans',
+    summary:
+      'In 1071 Robert Guiscard’s Normans captured Bari and ended Byzantine rule in that southern Italian city.',
+    waypoints: [{ name: 'Bari', lat: 41.1257843, lng: 16.8620293 }],
+    sources: bari1071.sources,
+  },
+  links: [{ lineId: 'bari_1071_place', eventId: 'bari_1071', at: 0 }],
+};
+
+const valencia1094Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'valencia_1094_place',
+    name: 'Valencia',
+    from: '1094',
+    to: '1094',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Spain',
+    summary: 'In 1094 Rodrigo Díaz de Vivar captured Valencia from the Muslims.',
+    waypoints: [{ name: 'Valencia', lat: 39.4697065, lng: -0.3763353 }],
+    sources: valencia1094.sources,
+  },
+  links: [{ lineId: 'valencia_1094_place', eventId: 'valencia_1094', at: 0 }],
 };
 
 export const HIGH_MEDIEVAL = {
@@ -1724,6 +1785,33 @@ export const HIGH_MEDIEVAL = {
       lines: [stirlingBridge1297Point.line],
       figures: [williamWallace],
       links: stirlingBridge1297Point.links,
+    },
+    {
+      id: 'falkirk-1298',
+      title: 'Battle of Falkirk',
+      monthLabel: '1298',
+      events: [falkirk1298],
+      lines: [falkirk1298Point.line],
+      figures: [],
+      links: falkirk1298Point.links,
+    },
+    {
+      id: 'bari-1071',
+      title: 'Siege of Bari',
+      monthLabel: '1071',
+      events: [bari1071],
+      lines: [bari1071Point.line],
+      figures: [robertGuiscard],
+      links: bari1071Point.links,
+    },
+    {
+      id: 'valencia-1094',
+      title: 'Capture of Valencia',
+      monthLabel: '1094',
+      events: [valencia1094],
+      lines: [valencia1094Point.line],
+      figures: [rodrigoDiaz],
+      links: valencia1094Point.links,
     },
   ] as EraEpisode[],
 };

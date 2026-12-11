@@ -3670,7 +3670,7 @@ export const dunbar1296: EraEvent = {
   countries: ["Scotland", "England"],
   figures: ["john_balliol"],
   note: "The battle narrative dates the fight to 27 April 1296, places it at Spott near Dunbar, and spells the Scottish king John Balliol. It says he later surrendered and was stripped of the vestments of royalty. The year list spells him John de Baliol and says Edward I forced him to relinquish the Scottish crown after defeating his forces at the Battle of Dunbar. The April day, Spott, the ceremony, and the spelling Baliol are not in both. The year used is 1296. This is not the battle of 1650.",
-  mapNote: "Dunbar is the Scottish town named by the battle of 1296, where Edward I defeated John Balliol, so the point sits on that town.",
+  mapNote: "In 1296 Edward I’s invasion took Berwick and then defeated the Scots at Dunbar, so the campaign runs from Berwick to Dunbar.",
   levels: {
     primary: {
       cause: "Edward I of England and John Balliol, king of Scots, met as enemies at Dunbar.",
@@ -3678,12 +3678,12 @@ export const dunbar1296: EraEvent = {
       consequence: "Balliol gave up the Scottish crown after that defeat, and the English victory stood.",
     },
     secondary: {
-      cause: "John Balliol was king of Scots when Edward I brought an English army against him. The ground appointed for the fight was Dunbar, and the year was 1296. Balliol’s crown and Edward’s attack are the two facts the season turns on. A castle along the coast, and a day within the year, belong to a longer telling only. The setting that stands is Dunbar in 1296, with the English king set against the Scottish king.",
+      cause: "John Balliol was king of Scots when Edward I brought an English army against him. The ground appointed for the fight was Dunbar, and the year was 1296. Balliol’s crown and Edward’s attack are the two facts the season turns on. Berwick had already been taken, and Dunbar was the fight that followed. The setting that stands is Dunbar in 1296, with the English king set against the Scottish king.",
       what: "The collision at Dunbar in 1296 went to Edward I. He defeated the forces of John Balliol, and the English victory is the result the battle carries. Balliol did not keep the field. No tally of knights is copied. The course that stands is Edward’s defeat of Balliol at Dunbar in that year, an English success against the king of Scots.",
       consequence: "Kingship did not survive the loss. After Dunbar, John Balliol gave up the Scottish crown, and Edward I held the victory of 1296. A later ceremony of humiliation, and a prison in the south, are not required to state the result. What remains is an English success at Dunbar and a Scottish king who had relinquished his crown.",
     },
     university: {
-      cause: "John Balliol held the Scottish crown when Edward I of England determined to break that kingship in the field. Dunbar was the battle appointed for the trial, and the year was 1296. The quarrel was between the English king and the king of Scots, not a private raid. Nothing here depends on a coastal siege that preceded the fight, because that approach is not the cause the year itself requires. The cause that stands is Edward’s decision to meet Balliol’s power at Dunbar in 1296.",
+      cause: "John Balliol held the Scottish crown when Edward I of England determined to break that kingship in the field. Dunbar was the battle appointed for the trial, and the year was 1296. The quarrel was between the English king and the king of Scots, not a private raid. Before that trial the same invasion had taken Berwick, and Dunbar was the battle that followed. The cause that stands is Edward’s decision to meet Balliol’s power at Dunbar in 1296.",
       what: "The trial of 1296 was decided at the Battle of Dunbar. Edward I defeated the army of John Balliol, king of Scots, and the English side kept the field. The engagement takes its name from Dunbar. Counts of horsemen, and the name of a lieutenant who rode in Edward’s place, stay out. The action that remains is Edward’s defeat of Balliol at Dunbar, an English victory in that year over the king who had brought the Scottish host.",
       consequence: "The Scottish crown did not stay with John Balliol once Edward I had won at Dunbar. He gave up that crown after the defeat, and 1296 closed on an English victory and a kingship surrendered. A stripping of royal clothing, and a journey into captivity, are each a sequel told more fully elsewhere. What the battle produced was the loss of Balliol’s crown and the English success at Dunbar, the fight that ended his hold on the Scottish kingship.",
     },
@@ -3692,6 +3692,10 @@ export const dunbar1296: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1296)", publisher: "Wikipedia" },
     {
       url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world",
       publisher: "Encyclopedia.com",
     },
   ],
@@ -3847,5 +3851,143 @@ export const williamWallace: EraFigure = {
   sources: [
     { url: "https://en.wikipedia.org/wiki/William_Wallace", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const falkirk1298: EraEvent = {
+  id: "falkirk_1298",
+  date: "1298",
+  precision: "year",
+  title: "Battle of Falkirk",
+  kind: "battle",
+  fronts: ["british_isles"],
+  countries: ["England", "Scotland"],
+  figures: [],
+  note: "The battle narrative dates the fight to 22 July 1298, names William Wallace as the Scottish leader, and says he resigned as Guardian of Scotland soon after. The year list says Edward I sent another army against the Scots, who were defeated at the Battle of Falkirk, and it gives no day and no Scottish captain. The July day, Wallace, and the resignation are not in both. The year used is 1298. This is not the battle of 1746.",
+  mapNote: "Falkirk is the Scottish town where Edward I’s army defeated the Scots in 1298, so the point sits on that town.",
+  levels: {
+    primary: {
+      cause: "Edward I of England brought another army against the Scots in 1298.",
+      what: "At the Battle of Falkirk that year, the English army defeated the Scots.",
+      consequence: "The Scots lost the field at Falkirk, and the victory of 1298 belonged to Edward I.",
+    },
+    secondary: {
+      cause: "The English king did not leave the northern war unfinished. Edward I of England ordered a further expedition, and in 1298 that host went against the Scots. Falkirk was the town fixed for the meeting. He was the king who sent the men. They were the people who had to stand and receive them. No roll of noble banners is required. The opening fact is a renewed English campaign directed at Falkirk.",
+      what: "The collision went to the invaders. At Falkirk in 1298 the English host beat the Scots, and Edward I kept the result. The town’s name is the name of the battle. No figure for the dead is copied. The course that stands is an English success on that ground, won by the army he had brought north.",
+      consequence: "Scottish hopes on the day did not recover. Edward I held a victory at Falkirk, and 1298 closed on an English success against the force that had faced him. Later resistance in the same kingdom is a sequel. What remains is his win at Falkirk and a Scottish defeat in that year.",
+    },
+    university: {
+      cause: "Edward I of England still had a war on his hands in the north when 1298 opened. A previous season had not made Scotland obedient, so he gathered another royal army and sent it into that kingdom. Falkirk was where he meant the issue to be tried. The stake was a field victory over the Scots, not a payment taken outside a town. The cause is the decision to fight at Falkirk in 1298 with the army of England.",
+      what: "The decision was given at Falkirk. Edward I’s soldiers overcame the Scottish host, and the engagement is remembered by that town. The calendar’s exact day, and every estimate of numbers, stay aside. What the fighting produced was an English mastery of the field, achieved in 1298 by the host the English king had led to Falkirk. Horsemen and foot soldiers are not numbered here. The town alone names the fight.",
+      consequence: "The Scots did not depart Falkirk in possession of the advantage. Edward I’s success settled the day, and England finished the battle as the winner. The name of the town is the name of the fight, and that success is the result the year records. What 1298 produced was a Scottish defeat at Falkirk and an English victory under the king who had brought the army there.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Falkirk_(1298)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const bari1071: EraEvent = {
+  id: "bari_1071",
+  date: "1071",
+  precision: "year",
+  title: "Siege of Bari",
+  kind: "siege",
+  fronts: ["italy"],
+  countries: ["Normans", "Byzantine Empire"],
+  figures: ["robert_guiscard"],
+  note: "The siege narrative dates the operation from 5 August 1068 and gives the fall as 15 April in one place and 16 April in another. It says Robert Guiscard entered the city. His own life says the people of Bari surrendered in 1071 after he had besieged the city for four years. The year list says a three-year siege and a Norman fleet he commanded conquered Bari, the last important Byzantine stronghold in southern Italy. The August start, the April days, and three years against four are not in both. The year used is 1071.",
+  mapNote: "Bari is the southern Italian city Robert Guiscard’s Normans took in 1071, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "Robert Guiscard led Norman forces against Bari, a Byzantine city in southern Italy.",
+      what: "In 1071 the Normans under Robert Guiscard captured the city of Bari.",
+      consequence: "Byzantine power in Bari ended with that capture, and the Normans held the city.",
+    },
+    secondary: {
+      cause: "A Byzantine port in the south of Italy had remained outside Norman hands. Robert Guiscard turned a fleet and an army upon Bari. The year of the danger was 1071. He was the commander named over the attackers. The city was the prize. No count of ships is required to say why the host came. The setting is his siege of that stronghold.",
+      what: "The effort closed in occupation. Bari fell in 1071, and the men Robert Guiscard led received the town. Capture, not a tribute left with the old garrison, was the outcome. The Norman commander had kept the pressure on until the place changed masters.",
+      consequence: "After the fall, Bari no longer remained a Byzantine capital in Italy. Norman authority stood in the city under Robert Guiscard. Fighting for other towns belongs to later years. What 1071 produced was Bari taken, and an end to Byzantine rule there.",
+    },
+    university: {
+      cause: "Norman power in southern Italy still faced a major Byzantine city when Robert Guiscard moved on Bari. He brought both ships and soldiers, and he meant to keep them there until the town could be called taken. The stake was Bari itself. Nothing short of the city satisfied the season. A start several years earlier is not required to name the decision. The decision is his attack on that Byzantine stronghold, pressed through to 1071.",
+      what: "The operation finished when Bari passed to the attackers. Robert Guiscard’s host took the city in 1071, and the defence that had kept it could not refuse him. Days inside the year stay out of the telling. Occupation followed the long pressure. The action that remains is his capture of Bari, completed in that year and left in Norman hands. Ships in the harbour are not numbered. The city alone is the prize that changed hands.",
+      consequence: "Mastery of Bari rested with the Normans once the city had yielded. Robert Guiscard held what his army had seized, and Byzantine government of the town was finished. A wider clearance of every neighbouring harbour is not required to name the result. The result is Bari in Norman possession after 1071, the southern Italian city having changed masters under his attack. The holders who had kept the walls no longer commanded Bari.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Bari", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const robertGuiscard: EraFigure = {
+  id: "robert_guiscard",
+  name: "Robert Guiscard",
+  role: "commander",
+  country: "Normans",
+  allegiance: "Normans",
+  note: "The siege narrative places Robert Guiscard in command at Bari and dates the siege from 1068 to 1071. His own life says he besieged Bari until the people surrendered in 1071, after four years. The year list says a Norman fleet he commanded conquered Bari after a three-year siege. The length of the siege and the April day of the fall are not in both. The year used is 1071.",
+  bio: {
+    primary: "Robert Guiscard was the Norman commander whose fleet and army captured Bari in 1071.",
+    secondary: "He was the Norman commander who turned ships and soldiers on Bari and took the city in 1071. Bari had been a Byzantine stronghold in southern Italy. The capture is the deed that marks his command. His part is the leader who seized that city, and the attack he kept up until it fell.",
+    university: "Robert Guiscard stands as the Norman leader in the year Bari fell. He brought the host that captured the city in 1071, and the town passed out of Byzantine hands. A count of his other lands is not required for the life, nor is a catalogue of later sieges along the same coast. What remains is his command and his taking of Bari, the southern Italian city his forces seized in that year.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Bari", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const valencia1094: EraEvent = {
+  id: "valencia_1094",
+  date: "1094",
+  precision: "year",
+  title: "Capture of Valencia",
+  kind: "siege",
+  fronts: ["iberia"],
+  countries: ["Spain"],
+  figures: ["rodrigo_diaz"],
+  note: "The life dates a reign in Valencia from 17 June 1094 and also says the siege ended in May 1094. It calls him El Cid and spells the name with an accent. The year list spells him Rodrigo Diaz, calls him a Spanish mercenary soldier, and says he captured Valencia from the Muslims in Spain, with no month. The June day, the May ending, El Cid, and the accent are not in both. The year used is 1094.",
+  mapNote: "Valencia is the Spanish city Rodrigo Díaz de Vivar captured in 1094, so the point sits on that city.",
+  levels: {
+    primary: {
+      cause: "Rodrigo Díaz de Vivar, a Spanish soldier, brought his power against the city of Valencia.",
+      what: "In 1094 Rodrigo Díaz de Vivar captured Valencia from the Muslims who had held it.",
+      consequence: "Valencia lay in the hands of Rodrigo Díaz de Vivar after 1094, taken from the Muslims.",
+    },
+    secondary: {
+      cause: "A Spanish soldier still outside the walls of a great eastern city turned his effort on Valencia. Rodrigo Díaz de Vivar was that soldier, and 1094 was the year he pressed the city. The holders he faced were Muslims. No list of engines is required to state why he came. The setting is his attack on Valencia, kept up until the town could be taken.",
+      what: "The effort closed when the city fell. Valencia was captured in 1094 by Rodrigo Díaz de Vivar, and Muslim rule did not keep the place. Occupation, not a payment left outside the gates, was the outcome. He had carried the attack through until the town changed masters.",
+      consequence: "After the fall, Valencia no longer remained with the Muslims who had held it. The Spanish soldier stood in the city. Later years of his rule, and the return of other masters, are another season. What 1094 produced was Valencia taken by Rodrigo Díaz de Vivar.",
+    },
+    university: {
+      cause: "Muslim government of a Mediterranean city in Spain still stood when Rodrigo Díaz de Vivar determined to take Valencia. He was a soldier, not a king already crowned inside those walls, and 1094 was the year he forced the question. The stake was the city itself. He kept an armed effort aimed at Valencia until possession could be claimed. Nothing short of the town satisfied the season’s purpose.",
+      what: "Resistance at Valencia ended in capture. Rodrigo Díaz de Vivar took the city in 1094, and the Muslim defence could not refuse him. A month inside the year stays aside. What the fighting produced was possession. The action that remains is his capture of Valencia, completed in that year and left in his hands. Gates and towers are not catalogued. The city alone is the prize he took.",
+      consequence: "Mastery of Valencia rested with Rodrigo Díaz de Vivar once the city had yielded. Muslim authority no longer commanded the town. A wider war along the same coast is not required to name the result of this year. The result is Valencia in his possession after 1094, the Spanish city having changed masters under the soldier who had attacked it. The holders who had kept Valencia no longer commanded it.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/El_Cid", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const rodrigoDiaz: EraFigure = {
+  id: "rodrigo_diaz",
+  name: "Rodrigo Díaz de Vivar",
+  role: "commander",
+  country: "Spain",
+  allegiance: "Spain",
+  note: "The life spells him Rodrigo Díaz de Vivar, calls him El Cid, and places his capture of Valencia in 1094. The year list spells him Rodrigo Diaz, calls him a Spanish mercenary soldier, and says he captured Valencia from the Muslims. The accent, El Cid, and the month are not in both. The year used is 1094.",
+  bio: {
+    primary: "Rodrigo Díaz de Vivar, a Spanish soldier, captured the city of Valencia from the Muslims in 1094.",
+    secondary: "He was the Spanish soldier who turned his arms on Valencia and took the city in 1094. The capture is the deed that marks his command. His part is the man who seized that city from Muslim rule, and the attack he kept up until the walls failed.",
+    university: "Rodrigo Díaz de Vivar stands as the Spanish soldier in the year Valencia fell. He brought the host that captured the city in 1094, and the town passed out of Muslim hands. A count of his years before this capture is not required for the life. What remains is his command and his taking of Valencia, the city his forces seized in that year.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/El_Cid", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
   ],
 };
