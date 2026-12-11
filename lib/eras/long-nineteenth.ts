@@ -243,6 +243,17 @@ import {
   ignacioZaragoza,
   lorencez,
   mukden1905,
+  aspernEssling1809,
+  archdukeCharles,
+  lannes,
+  gravelotte1870,
+  gravelotte1870Place,
+  gravelotte1870Links,
+  bazaine,
+  bailen1808,
+  bailen1808Place,
+  bailen1808Links,
+  dupont,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -802,6 +813,16 @@ const round20: EraEpisode = {
   links: [...ulm1805Links, ...puebla1862Links],
 };
 
+const round21: EraEpisode = {
+  id: 'long-nineteenth-round21',
+  title: 'Bailén, Aspern-Essling, and Gravelotte',
+  monthLabel: 'July 1808 – August 1870',
+  events: [bailen1808, aspernEssling1809, gravelotte1870],
+  lines: [bailen1808Place, gravelotte1870Place],
+  figures: [dupont, archdukeCharles, lannes, bazaine],
+  links: [...bailen1808Links, ...gravelotte1870Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21] as EraEpisode[],
 };

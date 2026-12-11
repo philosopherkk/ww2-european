@@ -4857,3 +4857,212 @@ export const puebla1862Place: EraLine = {
 export const puebla1862Links: EraLink[] = [
   { lineId: 'puebla_1862_place', eventId: 'puebla_1862', at: 0 },
 ];
+
+export const bailen1808: EraEvent = {
+  id: 'bailen_1808',
+  date: '1808-07',
+  precision: 'month',
+  title: 'Battle of Bailén',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Spain', 'France'],
+  figures: ['dupont'],
+  note: 'One page dates the fighting from 16 to 19 July 1808 near Bailén in Jaén. The other dates the capitulation of Bailén, signed at Andújar by General Dupont, on 23 July 1808. The days are not the same, so the battle uses July 1808. Both give 17,000 for the French soldiers who surrendered. One page prints Pierre Dupont de l’Étang. The other says French general Dupont. A Spanish general’s name is on one page only.',
+  mapNote: 'The town of Bailén, in the province of Jaén, where a Spanish army defeated General Dupont’s French corps in July 1808.',
+  levels: {
+    primary: {
+      cause: 'General Dupont led a French corps in the province of Jaén, where a Spanish army stood near the town of Bailén.',
+      what: 'In July 1808 the hardest fighting fell near Bailén, and Dupont’s corps was brought to a capitulation.',
+      consequence: 'The Spanish army defeated the French corps, and Dupont surrendered the soldiers he still commanded.',
+    },
+    secondary: {
+      cause: 'During the Peninsular fighting of 1808 a French corps under General Dupont was stretched along the country of Jaén, in southern Spain. A Spanish army gathered to strike that corps near the town of Bailén. The collision was a chosen battle on that ground, not a raid that stumbled on a convoy. Dupont’s corps was already in that province, and the Spanish army chose to fight him there.',
+      what: 'The shared time is July 1808. Near Bailén the Spanish troops attacked the French positions, and the struggle went against Dupont’s corps. The heaviest of the action belonged to the neighbourhood of that town. A clock of separate village fights is finer than the month and is not kept. The course of July is the battle at Bailén and the French capitulation that closed it.',
+      consequence: 'Dupont did not bring his corps off as a force still able to march. The Spanish army had the victory, and the French soldiers laid down their arms. Seventeen thousand of them were surrendered. A signature town named only beside the capitulation is not stored. The result of July 1808 is the defeat of Dupont at Bailén and the Spanish hold on that success.',
+    },
+    university: {
+      cause: 'The rising against the French occupation of Spain in 1808 left Dupont’s corps deep in Andalusia, far from a friendly garrison and tied to the roads of Jaén. Bailén, a town of that province beside the Guadalquivir, became the point around which a Spanish army could close. He had occupied ground along the river and could not simply step past the force collecting against him. The cause of the battle is that exposure in southern Spain and the Spanish choice to fight the corps at Bailén rather than let it slip north.',
+      what: 'July 1808 brought the attack. Spanish troops struck the French line near Bailén, and the fighting there was the heaviest of the operation. Dupont’s soldiers, already strung along villages of the river, could not reform into a single front that held. Confusion in the command followed the first shocks. No hour of a particular column is adopted. What the month stores is the battle beside that town and the collapse of the corps into capitulation.',
+      consequence: 'The capitulation handed over 17,000 French soldiers, and Dupont’s name is the one attached to that surrender. The Spanish army remained the winner of the fight near Bailén, the town in Jaén beside the Guadalquivir. Speculation about a later road out of Spain is not this result. What July 1808 stores is the Spanish victory at Bailén and the removal, by that surrender, of the French corps Dupont had led into the south.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Bail%C3%A9n', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bail%C3%A9n', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const dupont: EraFigure = {
+  id: 'dupont',
+  name: 'Dupont',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One page calls him Divisional-General Pierre Dupont de l’Étang. The other calls him the French general Dupont. The life uses Dupont and the capitulation at Bailén. The longer personal name is not in both.',
+  bio: {
+    primary: 'Dupont commanded the French corps that a Spanish army defeated near Bailén in July 1808, and he surrendered the men he led.',
+    secondary: 'Dupont was the French general whose corps stood in the province of Jaén when a Spanish army brought him to battle near Bailén. In July 1808 that corps was beaten and he capitulated. Seventeen thousand soldiers were given up. The life is that command and that loss. A longer personal name is omitted.',
+    university: 'Dupont is the French officer who led the corps that failed at Bailén. He had carried that force into southern Spain, and in July 1808 a Spanish army fought him near the town and forced a capitulation. The surrender covered 17,000 men. Personal names before the surname, and a divisional rank, are omitted. What remains is his conduct of the corps and the surrender that took it out of the field.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Bail%C3%A9n', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bail%C3%A9n', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const bailen1808Place: EraLine = {
+  id: 'bailen_1808_place',
+  name: 'Bailén',
+  from: '1808-07',
+  to: '1808-07',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Spain',
+  summary: 'In July 1808 a Spanish army defeated General Dupont’s French corps near Bailén, in the province of Jaén, and Dupont surrendered.',
+  waypoints: [{ name: 'Bailén', lat: 38.096787, lng: -3.7765601 }],
+  sources: bailen1808.sources,
+};
+
+export const bailen1808Links: EraLink[] = [
+  { lineId: 'bailen_1808_place', eventId: 'bailen_1808', at: 0 },
+];
+
+export const aspernEssling1809: EraEvent = {
+  id: 'aspern_essling_1809',
+  date: '1809-05-21',
+  precision: 'day',
+  title: 'Battle of Aspern-Essling',
+  kind: 'battle',
+  fronts: ['danube'],
+  countries: ['France', 'Austria'],
+  figures: ['napoleon_bonaparte', 'andre_massena', 'archduke_charles', 'lannes'],
+  note: 'Both pages date the battle 21 and 22 May 1809 and place the French flanks in the villages of Aspern and Essling, near Vienna on the Danube. One page prints Gross-Aspern beside Aspern, and Esslingen beside Essling. Troop totals are 40,000 on one page and 25,000 on the other, and the killed are numbered apart, so no strength is repeated. One page says Lannes was killed. The other says he was mortally wounded at Essling. Napoleon and Masséna already have lives.',
+  mapNote: 'Aspern and Essling, the Danube villages near Vienna where the archduke Charles stopped Napoleon’s crossing on 21 and 22 May 1809.',
+  levels: {
+    primary: {
+      cause: 'Napoleon led a French army across the Danube near Vienna, where the archduke Charles commanded the Austrian army on the opposite bank.',
+      what: 'On 21 and 22 May 1809 the armies fought in the villages of Aspern and Essling, and the French were forced back across the river.',
+      consequence: 'The archduke Charles kept the Austrian success, and Napoleon’s beaten army withdrew to the island of Lobau.',
+    },
+    secondary: {
+      cause: 'Vienna was already in French hands, yet the Danube still divided that host from the Austrians waiting on the far shore. The archduke Charles allowed a crossing to begin and then attacked the body that had landed. Aspern and Essling stood close to the water and marked the two flanks of the men who had come over. Broken bridges left those men short of the comrades still behind them. The meeting was a chosen blow against a bridgehead, not a stray encounter of foragers on a lane.',
+      what: 'Fighting occupied 21 May 1809 and continued through the following day. Austrian troops pressed the houses at Aspern and at Essling, and French soldiers tried to keep both places. Horsemen rode in the open ground between the villages without settling the issue. At dawn on the second day the struggle opened again, and a push into the Austrian middle was answered by a last reserve. Once the river crossings failed, the attack could not be fed. The two dates record that paired assault and the loss of the footing on the bank.',
+      consequence: 'Night on 22 May found the defeated French troops back on Lobau, the Danube island, rather than in quarters inside Vienna. Charles’s Austrians were the side that had stopped the passage. A greater trial on the same plain came later and is not folded into this ending. No common list of the dead is copied. What remains is Napoleon’s defeat among those villages and the Austrian possession of the ground.',
+    },
+    university: {
+      cause: 'The spring campaign of 1809 had carried the French emperor into Vienna without removing the army posted beyond the great river. Charles, directing that army, did not try to forbid the first boats and bridges. He waited until a large detachment stood on his own shore, between Aspern and Essling, and then threw his columns upon it. Lobau served the invaders as a stepping-stone in the stream. The cause of the collision is that unfinished passage and the decision to smash the advanced detachment before the remainder could join.',
+      what: 'From the morning of the twenty-first until the evening of the twenty-second, infantry struggled inside the two settlements while guns and horse contested the open gap. Masséna’s soldiers were prominent in Aspern, which Austrian troops entered and which the French took back. Essling saw fighting as bitter as its neighbour. A push into the Austrian centre on the second afternoon failed to finish the battle, and the bridges grew unsafe. The dated course is that two-day contest, closed by a forced return across the Danube towards Lobau.',
+      consequence: 'Exhaustion, rather than a tidy parade, ended the firing. The beaten side was drawn back into Lobau and stayed there to await further men, not in the capital it had already occupied. Contemporary memory treated the reverse as the emperor’s first great defeat in person. Counts of fallen men disagree widely and are left out. The consequence retained for those May days is the failure of the crossing, the survival of Charles’s army on the field, and the French withdrawal to the island.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Aspern-Essling', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aspern-Essling,_Battle_of', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const archdukeCharles: EraFigure = {
+  id: 'archduke_charles',
+  name: 'Archduke Charles',
+  role: 'commander',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'Both pages style him the archduke Charles and place him over the Austrian army at Aspern and Essling on 21 and 22 May 1809. A ducal title beyond archduke, and a colour he is said to have carried, appear on one page only.',
+  bio: {
+    primary: 'The archduke Charles commanded the Austrian army that defeated Napoleon at Aspern and Essling on 21 and 22 May 1809.',
+    secondary: 'Charles directed the Austrians who stood beyond the Danube while Napoleon held Vienna. On 21 and 22 May 1809 he attacked the French body that had crossed, and the fighting ran through the villages of Aspern and Essling. The French were forced back, and his army remained on that bank. The life is that command and that May success against Napoleon in person. A later battle on the same plain is not part of this record.',
+    university: 'Charles is the Austrian commander who met the French crossing near Vienna in May 1809. He let a substantial detachment reach the far shore, between the villages of Aspern and Essling, and then sent his columns against it. The struggle filled the twenty-first and the twenty-second. When it ended, the invaders had been driven back to the island of Lobau, and his own army still held the bank. A personal flourish told on one side only is omitted. What remains is his conduct of the army that inflicted Napoleon’s defeat at those two villages.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Aspern-Essling', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aspern-Essling,_Battle_of', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const lannes: EraFigure = {
+  id: 'lannes',
+  name: 'Lannes',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One page calls him Marshal Lannes and Jean Lannes, and says he was mortally wounded at Essling. The other names Lannes among the killed. The life uses Lannes and his death in that battle. A division count is on one page only.',
+  bio: {
+    primary: 'Lannes led French troops at Essling on 21 and 22 May 1809, in the battle against the archduke Charles, and he did not survive the fight.',
+    secondary: 'Lannes was a French commander in the villages of Aspern and Essling while Napoleon tried to hold the far bank of the Danube. Through 21 and 22 May 1809 he took part in the defence of Essling against the Austrian attack directed by the archduke Charles. He was among the dead of that battle. The life is that command and that death. A longer personal name and a marshal’s title are omitted.',
+    university: 'Lannes is the French officer placed in the fighting at Essling during the two May days of 1809. He held on in that village while Austrian columns pressed it, and he was still in the line when a central French advance failed. He did not survive the battle. The precise word for his death is not a single shared term, so the life keeps only the death itself. No count of the men under him is adopted. What remains is his part at Essling and his death in Napoleon’s defeat on the Danube.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Aspern-Essling', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aspern-Essling,_Battle_of', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const gravelotte1870: EraEvent = {
+  id: 'gravelotte_1870',
+  date: '1870-08-18',
+  precision: 'day',
+  title: 'Battle of Gravelotte',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Prussia', 'France'],
+  figures: ['bazaine'],
+  note: 'One page calls the fight the Battle of Gravelotte or Gravelotte–St. Privat and styles the German sovereign King Wilhelm I. The other calls the village Gravelotte, names Saint Privat to the north, and styles the sovereign King William of Prussia. The shared day is 18 August 1870, the shared French commander is Marshal Bazaine, and the sovereign’s two names are not given a life. Troop totals are on one page only.',
+  mapNote: 'The village of Gravelotte in Lorraine, where a German army defeated Marshal Bazaine’s French army on 18 August 1870.',
+  levels: {
+    primary: {
+      cause: 'Marshal Bazaine placed a French army by the Lorraine village of Gravelotte, and a German army came up to attack that position.',
+      what: 'On 18 August 1870 the armies fought at Gravelotte, and the battle also took in St. Privat to the north.',
+      consequence: 'French resistance at St. Privat collapsed, and the day closed as a German victory over Marshal Bazaine’s army.',
+    },
+    secondary: {
+      cause: 'In the summer war of 1870 a French army under Marshal Bazaine had taken post in Lorraine, using the village of Gravelotte as the name of its stand. A German army marched against that post. The northern end of the French line lay at St. Privat. The meeting was a set battle for those villages, not a brush between patrols who had lost the road. No roll of battalions is copied into this opening.',
+      what: 'The fighting fell on 18 August 1870. German troops attacked the French position, and at St. Privat the Guards’ frontal blow brought a sudden collapse of French resistance. Bazaine’s men received the assault through the day. The course of the date is that attack on the Lorraine line and the failure of the northern village to hold. Hours of particular brigades are finer than the day and are left aside.',
+      consequence: 'The collapse at St. Privat was followed by a report of victory on the German side. Marshal Bazaine’s army had not kept that northern village. The evening at Gravelotte itself is not stored as the capture of the village. A sovereign is named in differing forms and is not stored here. What remains is the German victory in the battle and the French loss of St. Privat under the command of Marshal Bazaine.',
+    },
+    university: {
+      cause: 'In August 1870 a French army under Marshal Bazaine stood in Lorraine, near Metz. The battle that followed took its name from Gravelotte and from St. Privat, the village on the northern part of the French line. German corps closed on that line and brought on a general action. The cause is the meeting of those armies on 18 August, on ground the French had set facing west, not a skirmish of stray detachments.',
+      what: 'During 18 August the German attack struck the French line from the neighbourhood of Gravelotte northward to St. Privat. At that northern village a frontal attack by the Guards produced a sudden collapse of French resistance. Bazaine remained the officer over the French army while the northern end of his line gave way. Guns had already opened, and control of the several corps was uneven. No table of battalions is adopted. The work of the day is the assault along that line and the failure of St. Privat to hold.',
+      consequence: 'By midnight a German victory had been reported, after the collapse at St. Privat. Bazaine’s army no longer possessed that northern village. The village of Gravelotte gave the battle its familiar name and is not, by itself, called the place that was stormed. The consequence kept for 18 August 1870 is the German victory in the battle fought at Gravelotte and St. Privat, and the loss of the northern village by the army Marshal Bazaine commanded.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gravelotte', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gravelotte', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Franco-German_War', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const bazaine: EraFigure = {
+  id: 'bazaine',
+  name: 'Marshal Bazaine',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Both pages call him Marshal Bazaine and place him over the French army at Gravelotte on 18 August 1870. One page also prints François Achille Bazaine. Those personal names are not on the other page.',
+  bio: {
+    primary: 'Marshal Bazaine commanded the French army that a German force defeated at Gravelotte in Lorraine on 18 August 1870.',
+    secondary: 'Bazaine was the French marshal over the army posted at Gravelotte. On 18 August 1870 a German army attacked that position, and the fighting also reached St. Privat to the north. His men did not keep the field. The life is that command and that defeat in Lorraine. A longer personal name is omitted.',
+    university: 'Bazaine is the marshal who headed the French army on the Lorraine ground named for Gravelotte. His line ran northward to St. Privat. On 18 August 1870 German troops assaulted that position and carried the northern village. He did not turn the day into a French success, and the army he directed lost the stand it had taken. Extra given names appear beside the title Marshal Bazaine and are not the style kept. What remains is his conduct of the French defence and its failure on that August day.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gravelotte', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gravelotte', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const gravelotte1870Place: EraLine = {
+  id: 'gravelotte_1870_place',
+  name: 'Gravelotte',
+  from: '1870-08-18',
+  to: '1870-08-18',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Prussia',
+  summary: 'On 18 August 1870 the battle at Gravelotte in Lorraine ended as a German victory after French resistance collapsed at St. Privat.',
+  waypoints: [{ name: 'Gravelotte', lat: 49.1104819, lng: 6.0304869 }],
+  sources: gravelotte1870.sources,
+};
+
+export const gravelotte1870Links: EraLink[] = [
+  { lineId: 'gravelotte_1870_place', eventId: 'gravelotte_1870', at: 0 },
+];
