@@ -5627,3 +5627,225 @@ export const basingHouse1645Place: EraLine = {
 export const basingHouse1645Links: EraLink[] = [
   { lineId: 'basing_house_1645_place', eventId: 'basing_house_1645', at: 0 },
 ];
+
+export const langport1645: EraEvent = {
+  id: 'langport_1645',
+  date: '1645-07-10',
+  precision: 'day',
+  title: 'Battle of Langport',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['thomas_fairfax', 'george_goring'],
+  note: 'Wikipedia and the BCW Project both date the battle 10 July 1645 and place Sir Thomas Fairfax against Lord Goring at Langport after the New Model Army had come through Yeovil. Wikipedia dates the taking of Yeovil 8 July. The BCW Project dates the advance on that town 7 July, so the day at Yeovil is not used. The National Army Museum also dates 10 July 1645 and calls the beaten force the last major royalist army in the west. Strengths differ, so none are stated. Barnstaple is on the Wikipedia page only. The BCW Project says the shattered army fled westwards into Devon.',
+  mapNote: 'On 10 July 1645 Sir Thomas Fairfax’s New Model Army, coming on from Yeovil, broke Lord Goring’s royalist army at Langport.',
+  levels: {
+    primary: {
+      cause: 'After Naseby, Lord Goring still had a royalist army in the west, and Sir Thomas Fairfax brought the New Model Army against it.',
+      what: 'Fairfax’s soldiers came on from Yeovil, and on 10 July 1645 they broke Goring’s army at Langport.',
+      consequence: 'That royalist field army was shattered. Goring left the ground and went west into Devon.',
+    },
+    secondary: {
+      cause: 'The king’s main host had already been beaten, yet Lord Goring kept a separate army in Somerset and could still fall back toward Bridgwater. Sir Thomas Fairfax turned the New Model Army into that country. Goring’s men lay along the River Yeo, with Yeovil and Langport at the two ends of the line.',
+      what: 'Fairfax pushed through Yeovil and came on toward the other end of that river line. On 10 July 1645 Goring stood at Langport, covering guns and baggage that were drawing off toward Bridgwater. The New Model Army struck that stand and broke it.',
+      consequence: 'Goring’s soldiers did not leave the field as a formed army. He went west into Devon. The western royalist host that had still been in the field on the morning of 10 July was gone by the end of the day.',
+    },
+    university: {
+      cause: 'Naseby had taken the king’s principal army off the board, and it had not cleared the west. Lord Goring remained there with a host of his own, the Bristol Channel ports still open behind him and the River Yeo offering a line between Yeovil and Langport. Sir Thomas Fairfax, rather than hunt the king’s scattered remnant, turned the New Model Army into Somerset to deal with that second host before it could settle into the port towns.',
+      what: 'The approach ran through Yeovil. Once that town was behind the New Model Army, Goring’s stand was at Langport, where he tried to hold long enough for his guns and baggage to draw off toward Bridgwater. On 10 July 1645 Fairfax attacked that stand. The royalist line did not hold, and the fight became a collapse on the ground Goring had chosen for a rearguard.',
+      consequence: 'What ended was not a garrison but a field army. Goring went west into Devon, and the host he had still commanded that morning was no longer a body that could offer battle. Parliament’s war in the west, after 10 July 1645, was a war against towns that remained, not against an army still marching between them. Langport had removed the last royalist army in that part of the kingdom.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Langport', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/west-country/south-west-1645', publisher: 'BCW Project' },
+    { url: 'https://www.nam.ac.uk/explore/british-civil-wars', publisher: 'National Army Museum' },
+  ],
+};
+
+export const yeovilLangport1645: EraLine = {
+  id: 'yeovil_langport_1645',
+  name: 'Yeovil to Langport',
+  from: '1645-07',
+  to: '1645-07-10',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'In July 1645 Fairfax’s army came on from Yeovil, and on 10 July it broke Goring’s royalist army at Langport.',
+  waypoints: [
+    { name: 'Yeovil', lat: 50.9420451, lng: -2.6318629 },
+    { name: 'Langport', lat: 51.0375727, lng: -2.8280084 },
+  ],
+  sources: langport1645.sources,
+};
+
+export const yeovilLangport1645Links: EraLink[] = [
+  { lineId: 'yeovil_langport_1645', eventId: 'langport_1645', at: 0 },
+  { lineId: 'yeovil_langport_1645', eventId: 'langport_1645', at: 1 },
+];
+
+export const powick1642: EraEvent = {
+  id: 'powick_1642',
+  date: '1642-09-23',
+  precision: 'day',
+  title: 'Battle of Powick Bridge',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['prince_rupert', 'colonel_john_brown', 'sir_john_byron'],
+  note: 'Wikipedia and the BCW Project both date the fight 23 September 1642 at Powick Bridge, south of Worcester. Both send Sir John Byron from Oxford with a convoy of valuables, and both name Colonel John Brown over the parliamentarian detachment that Prince Rupert routed. Wikipedia says each mounted force was around 1,000. The BCW Project gives that figure for Brown’s horse and dragoons. Upton is on the BCW Project page only, so it is not drawn. Rupert already has a life.',
+  mapNote: 'On 23 September 1642 Prince Rupert’s horse routed Colonel John Brown’s detachment at Powick Bridge, south of Worcester.',
+  levels: {
+    primary: {
+      cause: 'Sir John Byron was bringing a convoy of valuables from Oxford toward the king, and he took shelter at Worcester.',
+      what: 'On 23 September 1642 Prince Rupert’s horsemen routed Colonel John Brown’s detachment at Powick Bridge, south of Worcester.',
+      consequence: 'Brown’s men were driven off. The convoy Byron had brought out of Oxford got away, and Rupert’s horse had won the first significant action of the war.',
+    },
+    secondary: {
+      cause: 'Money and plate for the king’s cause were on the road from Oxford, in the care of Sir John Byron, who halted at Worcester when parliament’s army drew near. Prince Rupert came up to cover that convoy. Colonel John Brown, with about 1,000 horse and dragoons, was sent ahead to catch it.',
+      what: 'Brown’s riders came toward the city from the south. On the afternoon of 23 September 1642 they met Rupert at Powick Bridge. The royalist charge broke them before they could form, and they were sent back across the bridge.',
+      consequence: 'The parliamentarian detachment did not recover the ground. Byron’s valuables were not taken. A short action south of Worcester had given the royalist horse a victory at the very start of the fighting between the two field armies, and the convoy went on.',
+    },
+    university: {
+      cause: 'The war’s first weeks were still a matter of escorts and hurried reinforcements. Sir John Byron had left Oxford with valuables given for the king and had made for the royal army, only to stop at Worcester when a larger parliamentarian host came on. Prince Rupert rode to that town to see the convoy clear. Ahead of the main parliamentarian body, Colonel John Brown was given the mounted party that was to intercept it.',
+      what: 'The meeting was not inside the city walls. Brown’s men approached from the south and, on 23 September 1642, ran into Rupert’s horse at Powick Bridge on the Teme. There was no time for those squadrons to shake into line. Rupert charged at once. The lane filled with a retreat, the bridge was the only way back, and Brown’s dragoons could do no more than cover the men who got across.',
+      consequence: 'The valuables went on with Byron. Brown’s party had been beaten in the open, and the tale that left the bridge was of royalist cavalry willing to charge home. Later and larger days would test that name. What 23 September settled was narrower, and it was settled at Powick: the escort was saved, and the men sent to take it were routed before they had formed.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Powick_Bridge', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/edgehill-campaign/powick-bridge', publisher: 'BCW Project' },
+  ],
+};
+
+export const colonelJohnBrown: EraFigure = {
+  id: 'colonel_john_brown',
+  name: 'Colonel John Brown',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia and the BCW Project both name Colonel John Brown as the officer over the parliamentarian mounted detachment routed by Prince Rupert at Powick Bridge on 23 September 1642. Both put that detachment at about 1,000. His later career is not in these two pages.',
+  bio: {
+    primary: 'Colonel John Brown led the parliamentarian horse and dragoons whom Prince Rupert routed at Powick Bridge on 23 September 1642.',
+    secondary: 'Brown was sent ahead of the Earl of Essex with about 1,000 mounted men to catch a royalist convoy that had halted at Worcester. On 23 September 1642 his detachment met Prince Rupert at Powick Bridge and was broken. The life is that command and that defeat south of the city.',
+    university: 'The parliamentarian officer at this first mounted clash was Colonel John Brown. He had been given the advance guard, horse and dragoons together about 1,000, and told to intercept valuables that Sir John Byron had brought to Worcester. On 23 September 1642 he took that party up to Powick Bridge and ran into Prince Rupert’s squadrons. The charge came before his men were formed. What remains of him here is the lost intercept, not a later command.',
+  },
+  sources: powick1642.sources,
+};
+
+export const sirJohnByron: EraFigure = {
+  id: 'sir_john_byron',
+  name: 'Sir John Byron',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and the BCW Project both name Sir John Byron as the officer who brought a convoy of valuables from Oxford and halted at Worcester, where Prince Rupert covered him and the fight at Powick Bridge followed on 23 September 1642. The BCW Project’s count of 150 dragoons is not in the Wikipedia narrative of the escort, so it is omitted.',
+  bio: {
+    primary: 'Sir John Byron brought a convoy of valuables from Oxford to Worcester, and Prince Rupert’s victory at Powick Bridge on 23 September 1642 kept it from being taken.',
+    secondary: 'Byron left Oxford with money and plate for the king and made for the royal army, halting at Worcester when parliament’s forces drew near. On 23 September 1642 the attempt to seize that convoy was broken at Powick Bridge. The valuables he had escorted were not captured.',
+    university: 'Sir John Byron is the officer whose convoy drew the two mounted parties to Worcester. He had come from Oxford with valuables for the king’s cause and had stopped in the city rather than risk the road. Prince Rupert arrived to cover the departure. On 23 September 1642 the parliamentarian attempt to take the convoy failed at Powick Bridge. Byron’s part in the record is the escort he saved, not the charge Rupert led.',
+  },
+  sources: powick1642.sources,
+};
+
+export const powick1642Place: EraLine = {
+  id: 'powick_1642_place',
+  name: 'Powick',
+  from: '1642-09-23',
+  to: '1642-09-23',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Royalists',
+  summary: 'On 23 September 1642 Prince Rupert’s horse routed Colonel John Brown’s detachment at Powick Bridge, south of Worcester.',
+  waypoints: [{ name: 'Powick', lat: 52.1621106, lng: -2.2473196 }],
+  sources: powick1642.sources,
+};
+
+export const powick1642Links: EraLink[] = [
+  { lineId: 'powick_1642_place', eventId: 'powick_1642', at: 0 },
+];
+
+export const stow1646: EraEvent = {
+  id: 'stow_1646',
+  date: '1646-03-21',
+  precision: 'day',
+  title: 'Battle of Stow-on-the-Wold',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['jacob_astley', 'sir_william_brereton'],
+  note: 'Wikipedia and the BCW Project both date the defeat 21 March 1646 and both place it by Stow-on-the-Wold after Astley had halted at Donnington, about two miles off, while trying to reach the king at Oxford. Wikipedia also calls him Sir Jacob Astley and says he marched from Kidderminster to Worcester. The BCW Project says he marched from Bridgnorth to Worcester, so neither of those towns is drawn. Both give his force as about 3,000. Horse totals differ, 500 on the Wikipedia summary and 700 on the BCW Project page, so they are omitted. Wikipedia puts the stand on a low hill west of Donnington. The BCW Project puts it on a hillside north of Stow, so the hillside is not fixed.',
+  mapNote: 'On 21 March 1646 Astley’s army, halted at Donnington, was defeated and fell back into Stow-on-the-Wold.',
+  levels: {
+    primary: {
+      cause: 'In March 1646 Astley was bringing the last royalist field army toward Oxford, and he halted at Donnington, about two miles from Stow-on-the-Wold.',
+      what: 'On 21 March 1646 Sir William Brereton’s men defeated that army, and the royalists fell back into Stow.',
+      consequence: 'Astley did not reach Oxford. His soldiers surrendered, and the last royalist field army was destroyed.',
+    },
+    secondary: {
+      cause: 'By the spring of 1646 the king was waiting at Oxford and had almost no army left in the open. Astley gathered about 3,000 men and brought them to Worcester, meaning to join the king. Parliament’s generals moved to stop that march before it could arrive.',
+      what: 'The halt at Donnington, about two miles short of the town, did not become a clear road to the king. On 21 March 1646 the armies met there. Sir William Brereton’s horse struck the royalist flank, and Astley’s foot were pushed back through the streets of Stow.',
+      consequence: 'The march on Oxford ended in that town. Astley’s soldiers surrendered after the fighting in the streets. No further royalist field army remained to be brought to the king, and the open campaign in England closed with the loss of this force.',
+    },
+    university: {
+      cause: 'Oxford was still the king’s headquarters in March 1646, and a field army that could reach it was the last military hope he had in England. Astley raised that army, about 3,000 men, out of what the midlands and Wales could still spare, and he brought it as far as Worcester. From there the road he wanted ran on to the king. Parliament’s commanders, Sir William Brereton among them, set themselves to cut that road.',
+      what: 'He did not complete it. On 21 March 1646 the intercept came after the halt at Donnington. Brereton’s cavalry broke the royalist horse on one flank and then turned onto the infantry. The beaten foot made a running retreat through the streets of Stow, and the stand ended inside the town rather than on the open ground where it had begun. Parliament’s horse had already turned that flank.',
+      consequence: 'Oxford was not relieved. The army that had been gathered to reach it surrendered in the town, and with that surrender the king lost the last body of royalist troops still able to march as a field force. Later yields of garrisons belonged to a war that no longer had an army in the open. Stow-on-the-Wold is where Astley’s march stopped on 21 March 1646.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Stow-on-the-Wold', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/wales-marches/stow-on-the-wold', publisher: 'BCW Project' },
+  ],
+};
+
+export const lordAstley: EraFigure = {
+  id: 'jacob_astley',
+  name: 'Lord Astley',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia’s opening calls him Sir Jacob Astley. The same page’s list of prisoners, and the BCW Project, call him Lord Astley. Both give him the last royalist field army, about 3,000 men, defeated on 21 March 1646 while he was trying to reach Oxford.',
+  bio: {
+    primary: 'Astley commanded the last royalist field army, about 3,000 men, and Sir William Brereton defeated him near Stow-on-the-Wold on 21 March 1646.',
+    secondary: 'He gathered the remaining royalist field force, brought it to Worcester, and meant to join the king at Oxford. On 21 March 1646 that march was stopped near Stow-on-the-Wold. His men were beaten and laid down their arms. The life is that last command and its loss.',
+    university: 'Astley is the officer who tried to carry a field army to Oxford in the last month of open campaigning. He had about 3,000 men, and he got them as far as Worcester on the way to the king. On 21 March 1646 parliament’s forces caught him near Stow-on-the-Wold. The horse on his flank gave way, his foot were driven into the town, and he ordered the surrender. What this life keeps is the army he raised for that march and the morning on which it ceased to exist.',
+  },
+  sources: stow1646.sources,
+};
+
+export const sirWilliamBrereton: EraFigure = {
+  id: 'sir_william_brereton',
+  name: 'Sir William Brereton',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia and the BCW Project both name Sir William Brereton among the parliamentarian commanders who defeated Astley near Stow-on-the-Wold on 21 March 1646. The BCW Project gives him the right flank, whose cavalry decided the battle. Wikipedia lists him with Colonel Thomas Morgan. Morgan is not given a separate life.',
+  bio: {
+    primary: 'Sir William Brereton commanded parliamentarians who defeated Astley’s last royalist field army near Stow-on-the-Wold on 21 March 1646.',
+    secondary: 'Brereton was one of the parliamentarian generals set to stop Astley from reaching Oxford. On 21 March 1646 his horse struck the royalist flank near Stow-on-the-Wold, and the royalist army was broken. The life is that intercept and the defeat he helped to inflict.',
+    university: 'Sir William Brereton is the parliamentarian officer set against Astley at the end of the march toward Oxford. On 21 March 1646, near Stow-on-the-Wold, his cavalry broke the royalist horse and the infantry in the centre could not stand. Astley’s men were driven into the town and surrendered. Brereton’s part in the record is that flank attack and the loss of the last royalist field army, not the sieges he had fought earlier in the war.',
+  },
+  sources: stow1646.sources,
+};
+
+export const donningtonStow1646: EraLine = {
+  id: 'donnington_stow_1646',
+  name: 'Donnington to Stow-on-the-Wold',
+  from: '1646-03',
+  to: '1646-03-21',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'On 21 March 1646 Astley’s army, halted at Donnington, was defeated and fell back into Stow-on-the-Wold.',
+  waypoints: [
+    { name: 'Donnington', lat: 51.9523703, lng: -1.7201302 },
+    { name: 'Stow-on-the-Wold', lat: 51.9303426, lng: -1.7230154 },
+  ],
+  sources: stow1646.sources,
+};
+
+export const donningtonStow1646Links: EraLink[] = [
+  { lineId: 'donnington_stow_1646', eventId: 'stow_1646', at: 0 },
+  { lineId: 'donnington_stow_1646', eventId: 'stow_1646', at: 1 },
+];
