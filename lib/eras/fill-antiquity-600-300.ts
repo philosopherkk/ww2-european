@@ -1091,9 +1091,9 @@ export const mantinea362: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Thebes', 'Sparta'],
   figures: ['epaminondas'],
-  note: 'The year 362 is printed by both records. The battle narrative alone gives the day as 4 July, and it alone calls the result a strategic draw and names the heirs who died with him. The short life calls Mantinea a repeated success and says that, once he had been killed, Sparta was no longer a great power. The mortal wound, the spear, and the halted pursuit belong to the longer battle and life narratives.',
+  note: 'The year 362 is printed by both records. The battle narrative alone gives the day as 4 July, and it alone calls the result a strategic draw and names the heirs who died with him. The short life calls Mantinea a repeated success and says that, once he had been killed, Sparta was no longer a great power. The mortal wound, the spear, and the halted pursuit belong to the longer battle and life narratives. The battle narrative has the army camp at Tegea and then meet near Mantinea. Xenophon has the camp inside the wall of Tegea and then the advance against the army posted near Mantinea.',
   mapNote:
-    'Mantinea in Arcadia, in the central Peloponnese, where the Theban army fought in 362 and Epaminondas was killed. The marked ground is the municipal unit that still carries that name. No second town is shared as a stage of this fight.',
+    'Epaminondas camped at Tegea in 362 BC and led the Theban army out to the plain near Mantinea, where he was killed.',
   levels: {
     primary: {
       cause: 'Sparta had long led the cities of Greece, and Thebes under Epaminondas had already broken a Spartan army. He then brought a Theban force into the Peloponnese.',
@@ -1114,6 +1114,10 @@ export const mantinea362: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Mantinea_(362_BC)', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/person/epaminondas/', publisher: 'Livius' },
+    {
+      url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0206:book=7:chapter=5',
+      publisher: 'Loeb Classical Library',
+    },
   ],
 };
 
@@ -1163,9 +1167,9 @@ export const allia387: EraEvent = {
   fronts: ['italy'],
   countries: ['Rome', 'Senones'],
   figures: ['brennus'],
-  note: 'One page dates the defeat to about 387 BC and calls 390 BC the traditional year. The other prints 387 or 386 BCE, and adds 390 on the Varronian chronology. The year used here is 387 BC, which both pages include. The distance of eleven Roman miles, the flight to a neighbouring town, the geese on the Capitol, a seven-month siege, a ransom in gold, and 18 July are each one page’s detail. Troop numbers are not printed in both.',
+  note: 'One page dates the defeat to about 387 BC and calls 390 BC the traditional year. The other prints 387 or 386 BCE, and adds 390 on the Varronian chronology. The year used here is 387 BC, which both pages include. The distance of eleven Roman miles, the flight to a neighbouring town, the geese on the Capitol, a seven-month siege, a ransom in gold, and 18 July are each one page’s detail. Troop numbers are not printed in both. The battle narrative and Livy both have the Senones come to Clusium and from there to Rome. Clusium is now Chiusi in that narrative and in the 1911 account of the town.',
   mapNote:
-    'Rome, the city the Gauls occupied after routing a Roman army at the Allia brook in 387 BC. The brook is not given as a town, so the mark sits on the city that was taken.',
+    'The Senones came from Clusium, now Chiusi, and in 387 BC marched on Rome. A Roman army was routed at the Allia brook on that road, and the Gauls then occupied the city.',
   levels: {
     primary: {
       cause: 'Brennus, chieftain of the Senones, brought a Gallic army against Rome in 387 BC.',
@@ -1186,6 +1190,18 @@ export const allia387: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Allia', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/battle/allia/', publisher: 'Livius' },
+    {
+      url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0026:book=5:chapter=35',
+      publisher: 'Perseus Digital Library',
+    },
+    {
+      url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0026:book=5:chapter=37',
+      publisher: 'Perseus Digital Library',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Chiusi',
+      publisher: '1911 Encyclopaedia Britannica',
+    },
   ],
 };
 
@@ -1280,15 +1296,20 @@ export const brennus: EraFigure = {
   ],
 };
 
-const mantinea362Place: EraLine = {
-  id: 'mantinea_362_place',
-  name: 'Mantinea',
+const mantinea362March: EraLine = {
+  id: 'mantinea_362_march',
+  name: 'Tegea to Mantinea',
   from: '-362',
   to: '-362',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Thebes',
-  summary: 'In 362 the Theban army fought at Mantinea, in Arcadia, and Epaminondas was killed there.',
-  waypoints: [{ name: 'Mantinea', lat: 37.6268282, lng: 22.3996190 }],
+  summary:
+    'In 362 BC Epaminondas camped at Tegea and led the Theban army to the plain near Mantinea, where he was killed.',
+  waypoints: [
+    { name: 'Tegea', lat: 37.4645599, lng: 22.4285865 },
+    { name: 'Mantinea', lat: 37.6268282, lng: 22.3996190 },
+  ],
   sources: mantinea362.sources,
 };
 
@@ -1637,15 +1658,20 @@ const himera480March: EraLine = {
   sources: himera480.sources,
 };
 
-const allia387Place: EraLine = {
-  id: 'allia_387_place',
-  name: 'Rome',
+const allia387March: EraLine = {
+  id: 'allia_387_march',
+  name: 'Clusium to Rome',
   from: '-387',
   to: '-387',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Senones',
-  summary: 'In 387 BC the Senones under Brennus routed the Romans at the Allia brook and then occupied Rome.',
-  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  summary:
+    'In 387 BC the Senones left Clusium, now Chiusi, and marched on Rome, routing a Roman army at the Allia brook before they occupied the city.',
+  waypoints: [
+    { name: 'Chiusi', lat: 43.0165150, lng: 11.9477359 },
+    { name: 'Rome', lat: 41.8933203, lng: 12.4829321 },
+  ],
   sources: allia387.sources,
 };
 
@@ -1665,9 +1691,9 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   sphacteria425March,
   veii396Place,
   himera480March,
-  allia387Place,
+  allia387March,
   lade494Place,
-  mantinea362Place,
+  mantinea362March,
   pelusium525Place,
   plataea429Place,
   olynthus348Place,
@@ -1696,9 +1722,11 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'veii_396_place', eventId: 'veii_396', at: 0 },
   { lineId: 'himera_480_march', eventId: 'himera_480', at: 0 },
   { lineId: 'himera_480_march', eventId: 'himera_480', at: 1 },
-  { lineId: 'allia_387_place', eventId: 'allia_387', at: 0 },
+  { lineId: 'allia_387_march', eventId: 'allia_387', at: 0 },
+  { lineId: 'allia_387_march', eventId: 'allia_387', at: 1 },
   { lineId: 'lade_494_place', eventId: 'lade_494', at: 0 },
-  { lineId: 'mantinea_362_place', eventId: 'mantinea_362', at: 0 },
+  { lineId: 'mantinea_362_march', eventId: 'mantinea_362', at: 0 },
+  { lineId: 'mantinea_362_march', eventId: 'mantinea_362', at: 1 },
   { lineId: 'plataea_429_place', eventId: 'plataea_429', at: 0 },
   { lineId: 'olynthus_348_place', eventId: 'olynthus_348', at: 0 },
   { lineId: 'thebes_335_place', eventId: 'thebes_335', at: 0 },

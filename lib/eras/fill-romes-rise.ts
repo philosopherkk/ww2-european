@@ -11,8 +11,9 @@ export const trasimene217: EraEvent = {
   fronts: ['italy'],
   countries: ['Roman Republic', 'Carthage'],
   figures: ['hannibal'],
-  note: 'One account dates the ambush to 21 June 217 BCE on the north shore of Lake Trasimene in Italy. The other says Gaius Flaminius was defeated and killed in an ambush between the hills and the Trasimene lake, and it gives about 25,000 Romans. The month and shore are absent from that life. No strength is stated.',
-  mapNote: 'Lake Trasimene is the lake in Italy where Hannibal ambushed and destroyed a Roman army on 21 June 217 BCE.',
+  note: 'One account dates the ambush to 21 June 217 BCE on the north shore of Lake Trasimene in Italy. The other says Gaius Flaminius was defeated and killed in an ambush between the hills and the Trasimene lake, and it gives about 25,000 Romans. The month and shore are absent from that life. No strength is stated. The battle narrative and the lake article both have Flaminius leave Arretium and meet Hannibal at the lake. The lake article prints 24 June and calls the town modern Arrezo. Arezzo is the 1911 spelling, and the Arezzo page gives the Latin name Arretium. The day kept is 21 June.',
+  mapNote:
+    'Flaminius left Arretium, now Arezzo, and in 217 BC pursued Hannibal to the north shore of Lake Trasimene, where the Roman army was destroyed.',
   levels: {
     primary: {
       cause: 'In 217 BCE, during the Second Punic War, Hannibal brought a Carthaginian army against Rome at Lake Trasimene in Italy.',
@@ -33,6 +34,12 @@ export const trasimene217: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Lake_Trasimene', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
+    { url: 'https://www.livius.org/articles/battle/lake-trasimene/', publisher: 'Livius' },
+    { url: 'https://en.wikipedia.org/wiki/Arezzo', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Arezzo',
+      publisher: '1911 Encyclopaedia Britannica',
+    },
   ],
 };
 
@@ -158,15 +165,20 @@ export const scipioAfricanus: EraFigure = {
   sources: zama202.sources,
 };
 
-const trasimene217Place: EraLine = {
-  id: 'trasimene_217_place',
-  name: 'Lake Trasimene',
+const trasimene217March: EraLine = {
+  id: 'trasimene_217_march',
+  name: 'Arretium to Lake Trasimene',
   from: '-217-06-21',
   to: '-217-06-21',
   domain: 'land',
-  mover: 'Carthage',
-  summary: 'On 21 June 217 BCE Hannibal’s Carthaginian army ambushed and destroyed a Roman army on the north shore of Lake Trasimene.',
-  waypoints: [{ name: 'Lake Trasimene', lat: 43.137693, lng: 12.102642 }],
+  routeKind: 'march',
+  mover: 'Roman Republic',
+  summary:
+    'In 217 BC Flaminius left Arretium, now Arezzo, and pursued Hannibal to the north shore of Lake Trasimene, where the Roman army was destroyed.',
+  waypoints: [
+    { name: 'Arezzo', lat: 43.4628957, lng: 11.8781675 },
+    { name: 'Lake Trasimene', lat: 43.137693, lng: 12.102642 },
+  ],
   sources: trasimene217.sources,
 };
 
@@ -1517,7 +1529,7 @@ export const ROMES_RISE_EVENTS: EraEvent[] = [munda45, dyrrhachium48, zela47, at
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
+export const ROMES_RISE_LINES: EraLine[] = [dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -1536,7 +1548,8 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'magnesia_190_place', eventId: 'magnesia_190', at: 0 },
   { lineId: 'gergovia_52_place', eventId: 'gergovia_52', at: 0 },
   { lineId: 'syracuse_212_place', eventId: 'syracuse_212', at: 0 },
-  { lineId: 'trasimene_217_place', eventId: 'trasimene_217', at: 0 },
+  { lineId: 'trasimene_217_march', eventId: 'trasimene_217', at: 0 },
+  { lineId: 'trasimene_217_march', eventId: 'trasimene_217', at: 1 },
   { lineId: 'trebia_218_place', eventId: 'trebia_218', at: 0 },
   { lineId: 'zama_202_march', eventId: 'zama_202', at: 0 },
   { lineId: 'zama_202_march', eventId: 'zama_202', at: 1 },
