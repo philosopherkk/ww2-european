@@ -3760,6 +3760,138 @@ export const afghanistan1989: EraEvent = {
   ],
 };
 
+export const algeria1962: EraEvent = {
+  id: 'algeria_1962',
+  date: '1962-07-03',
+  precision: 'day',
+  title: 'France recognises Algerian independence',
+  kind: 'diplomacy',
+  fronts: ['maghreb'],
+  countries: ['Algeria', 'France'],
+  figures: [],
+  note: 'Wikipedia says a referendum on 1 July 1962 produced a vote for independence, that de Gaulle pronounced Algeria independent on 3 July, and that a provisional executive proclaimed 5 July as a day of celebration. The Office of the Historian says Algeria opted for independence in a referendum on 1 July 1962 and that France recognised Algeria as an independent state on 3 July 1962. The ballot totals, the 5 July anniversary, and President Kennedy’s message are not used above. Neither page names a town for the 3 July act, so no line is drawn. De Gaulle is named only on the Wikipedia page, so no life is added.',
+  mapNote: 'Algeria, which became independent of France on 3 July 1962 after a referendum on 1 July.',
+  levels: {
+    primary: {
+      cause: 'Algeria was still under French rule when its people were called to vote on independence.',
+      what: 'On 1 July 1962 the referendum chose independence, and on 3 July Algeria became independent of France.',
+      consequence: 'French rule over Algeria ended, and the country stood as an independent state.',
+    },
+    secondary: {
+      cause: 'France had governed Algeria, and the summer of 1962 was the moment that rule was put to a vote. Electors across the territory were asked to accept or refuse a separate future. The question was independence. French administration was what the ballot was meant to end, and the poll was the instrument chosen for the answer, rather than another season of government from abroad.',
+      what: 'Ballots were cast on 1 July 1962, and the choice was independence. Two days later, on 3 July, Algeria became independent of France. The July acts are a vote and then a separation. The electorate’s answer came first. The formal independence followed on the third.',
+      consequence: 'What those two July days produced was a state of Algeria standing outside French rule. The referendum had already selected independence, and the third of the month made that selection the country’s new condition. No further season of French administration is the result these dates carry. The separation was complete as a matter of status.',
+    },
+    university: {
+      cause: 'The ballot sat at the end of a long subordination, not at the start of one. Algeria had remained under French rule into 1962, and the instrument for leaving that rule was a referendum of the people who lived there. Voters were asked whether the territory should be independent. The question was national, not the charter of a single municipality. The act dated here is the consultation itself, a poll on separation from France, rather than a ceremony whose hall is fixed in one coastal town.',
+      what: 'The poll took place on 1 July 1962 and returned a decision for independence. On 3 July Algeria was then treated as a country independent of France, the formal counterpart of the vote just held. Sequence matters: the electorate spoke, and the status followed within two days. July is the month of both acts, and the third is the day independence was in force. The referendum is the popular choice. The later day is the independence that choice produced.',
+      consequence: 'Status, not a march of armies, is what the week changed. Algeria ceased to be a land under French rule and stood as an independent state. The referendum of 1 July had supplied the popular mandate for that change, and 3 July was the day the new standing took effect. The change was national in scale. It was not the capture of one harbour or the fall of a single fortress. The result is a vote for separation, and then independence from France, inside the first week of July 1962.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Algerian_War', publisher: 'Wikipedia' },
+    { url: 'https://history.state.gov/countries/algeria', publisher: 'Office of the Historian' },
+  ],
+};
+
+export const mandela1990: EraEvent = {
+  id: 'mandela_1990',
+  date: '1990-02-11',
+  precision: 'day',
+  title: 'Mandela walks free from Paarl to Cape Town',
+  kind: 'diplomacy',
+  fronts: ['africa'],
+  countries: ['South Africa'],
+  figures: ['nelson_mandela'],
+  note: 'Wikipedia says he left Victor Verster Prison on 11 February after an unconditional release announced in February 1990, and that he was driven to Cape Town’s City Hall. It places the prison near Paarl in the sentence on his move there in December 1988. The BBC On This Day page for 11 February 1990 says he appeared at the gates of Victor-Verster Prison in Paarl and then took a car to Cape Town. The hour, the suit, the forty miles, and a count of the crowd are not used above. The BBC calls him deputy-president of the ANC. That office is not in the Wikipedia sentence on the exit, so it is not used above.',
+  mapNote: 'Paarl, where Nelson Mandela left Victor Verster Prison on 11 February 1990, and Cape Town, where he was driven that day.',
+  levels: {
+    primary: {
+      cause: 'Nelson Mandela had served 27 years in prison, and President F. W. de Klerk freed him.',
+      what: 'On 11 February 1990 he left Victor Verster Prison at Paarl and was driven to Cape Town.',
+      consequence: 'He spoke in Cape Town that day, after the African National Congress had been legalised.',
+    },
+    secondary: {
+      cause: 'The man who walked out had been a prisoner for 27 years, held first on Robben Island and later at Victor Verster. Apartheid was still the law of the land. F. W. de Klerk, the president, had moved to legalise the political movement Mandela belonged to and to let him go. What preceded the prison entrance was that decision, not a raid on the walls.',
+      what: 'At Paarl, on 11 February 1990, Mandela came out of Victor Verster Prison with his wife beside him. A car then carried the couple on to Cape Town. The journey was the day’s movement, from the prison town to the city. He was free when he left, and the drive was how he reached the coast.',
+      consequence: 'In Cape Town he addressed the people who had come to hear him. The African National Congress, long forbidden, had been made legal again as part of the same opening. The speech did not return him to a cell. South Africa’s most famous prisoner was at liberty, and the ban on his organisation had been lifted before he spoke.',
+    },
+    university: {
+      cause: 'Incarceration, not a battlefield command, is what the morning ended. Nelson Mandela had been a captive for 27 years, beginning on Robben Island, off Cape Town, and finishing at Victor Verster Prison near Paarl. Apartheid remained the system he had opposed. President F. W. de Klerk had already chosen to legalise the parties that system had banned, and to release Mandela. The decision to open the prison was the government’s, taken before the prisoner appeared. Nothing in the day was a storming of the walls. It was an official release of a man who had grown old in custody.',
+      what: 'The exit itself was on 11 February 1990. Mandela appeared outside the prison in Paarl, Victor Verster behind him, and then travelled by car to Cape Town. His wife was with him at the departure. The order of the places is the prison town first and the coastal city second, a drive rather than a second ceremony in another country. Freedom began when he came out. Cape Town was where that day’s public journey ended, at the civic building where a crowd waited.',
+      consequence: 'From a balcony in Cape Town he spoke to the assembly outside, a free man addressing the city he had been driven to. The African National Congress was no longer a banned body. That change and the open door belong to the same political turn: a president had unbanned the movement and let its famous prisoner out. The speech confirmed he was at large. What the date produced was liberty after 27 years, a journey from Paarl to the coast, and a public address in the city, not a return to the island prison.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nelson_Mandela', publisher: 'Wikipedia' },
+    { url: 'https://news.bbc.co.uk/onthisday/hi/dates/stories/february/11/newsid_2539000/2539947.stm', publisher: 'BBC' },
+  ],
+};
+
+export const nelsonMandela: EraFigure = {
+  id: 'nelson_mandela',
+  name: 'Nelson Mandela',
+  role: 'campaigner',
+  country: 'South Africa',
+  allegiance: 'African National Congress',
+  note: 'Wikipedia and the BBC both say he was freed on 11 February 1990 after 27 years, that he left Victor Verster Prison at Paarl, and that he went on to Cape Town. The BBC calls him deputy-president of the ANC on the balcony. That office is not in the Wikipedia sentence on the exit, so the life does not use it.',
+  bio: {
+    primary: 'Nelson Mandela left Victor Verster Prison at Paarl on 11 February 1990, after 27 years in prison, and was driven to Cape Town.',
+    secondary: 'Nelson Mandela was freed on 11 February 1990 after 27 years as a prisoner. He walked out of Victor Verster Prison at Paarl, and a car took him to Cape Town, where he spoke. F. W. de Klerk had released him, and the African National Congress had been legalised. The life is that exit, the two towns, and the years just ended.',
+    university: 'Mandela’s act on 11 February 1990 was to leave custody and appear in public as a free man. He had been imprisoned for 27 years, latterly at Victor Verster near Paarl, and he had earlier been held on Robben Island. President F. W. de Klerk’s release of him put him at liberty. From the prison he was driven to Cape Town and spoke there. The African National Congress was legal again. The life that the day will bear is the prisoner who came out, the drive from Paarl to the city, and the speech of a man no longer locked up.',
+  },
+  sources: mandela1990.sources,
+};
+
+export const cairo2011: EraEvent = {
+  id: 'cairo_2011',
+  date: '2011-02-11',
+  precision: 'day',
+  title: 'Mubarak resigns in Cairo',
+  kind: 'rising',
+  fronts: ['africa'],
+  countries: ['Egypt'],
+  figures: ['hosni_mubarak'],
+  note: 'Wikipedia dates the resignation to 11 February 2011 and says the military council was chaired by Muhammad Hussein Tantawy, who on 13 February suspended the constitution. Al Jazeera prints 11 Feb 2011, says Mubarak resigned and handed power to the armed forces, and names Cairo’s Tahrir Square. The 13 February decrees, the chair’s name, and a count of the crowd are not used above. No life is added for the officer heading that council, because the pages do not give him one shared name and one shared act.',
+  mapNote: 'Cairo, where Hosni Mubarak resigned as president on 11 February 2011 after protests in Tahrir Square.',
+  levels: {
+    primary: {
+      cause: 'Hosni Mubarak was president of Egypt, and protesters had filled Cairo’s Tahrir Square.',
+      what: 'On 11 February 2011 he resigned, and Omar Suleiman announced that power passed to the armed forces.',
+      consequence: 'Mubarak was no longer president, and the armed forces held authority in Egypt.',
+    },
+    secondary: {
+      cause: 'Egypt’s presidency was still Hosni Mubarak’s when demonstrators made the capital their arena. They gathered in Tahrir Square, the broad plaza at the heart of Cairo, and they stayed in the open rather than sending a quiet petition. The person they wanted out was the president. The city was the scene. No column of foreign troops had come to remove him, and the pressure was the crowd in that square.',
+      what: 'The announcement fell on 11 February 2011. Vice-president Omar Suleiman told the country that Mubarak had given up the presidency and that authority now lay with the supreme council of the armed forces. Those words were the resignation itself. In the square the crowd received them at once. Cairo heard that the president had left office and that the military council would hold power.',
+      consequence: 'From that night the office was no longer his. Authority sat with the armed forces’ council, not with a civilian successor chosen the same hour. The gathering in the capital had its result: the president was out. What the day settled was his departure and the military council’s receipt of power. The square in Cairo had been the public place of that change.',
+    },
+    university: {
+      cause: 'What ended was a presidency confronted in its own capital, not a garrison taken by an invading army. Hosni Mubarak still occupied the office when people assembled in Cairo and made Tahrir Square the ground of their protest. The plaza was open, central, and full. Those who stood there were demonstrators, not a visiting delegation, and the rule they opposed was his. No expeditionary force had been called in to topple him. The instrument of pressure was the crowd itself, visible in the middle of the city, and it remained there until the announcement of his departure. The challenge was public, urban, and aimed at the man in the presidency.',
+      what: 'Suleiman’s statement on 11 February 2011 was the act that closed the presidency. He told Egypt that Mubarak had resigned and that power had been turned over to the supreme council of the armed forces. The council, not a newly elected cabinet, received that authority. The scene of the reception was Tahrir Square in Cairo, where the crowd had been waiting. Resignation and transfer happened together: the president left office, and the armed forces’ leadership was what remained in charge. The day is that February date, and the deed is the handover announced in the capital.',
+      consequence: 'Once the announcement had been made, Mubarak’s presidency was finished and the armed forces held the authority he had given up. Cairo’s square had heard the news as the result the demonstrators had sought. No elected replacement took the oath in the same hour. The military council was the body left to administer the country. That is the whole of the day’s political result: a president out of office, and the military leadership in possession of the power he surrendered. The crowd in the square had wanted him gone, and the announcement said he was. What remained in charge was the armed forces.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Egyptian_revolution_of_2011', publisher: 'Wikipedia' },
+    { url: 'https://www.aljazeera.com/news/2011/2/11/hosni-mubarak-resigns-as-president', publisher: 'Al Jazeera' },
+  ],
+};
+
+export const hosniMubarak: EraFigure = {
+  id: 'hosni_mubarak',
+  name: 'Hosni Mubarak',
+  role: 'president',
+  country: 'Egypt',
+  allegiance: 'Egypt',
+  note: 'Both pages say he resigned the presidency on 11 February 2011 and that power passed to the armed forces. Al Jazeera names Omar Suleiman as the vice-president who announced it. Wikipedia names the same announcement. A chair of the military council is named only in forms the two pages do not share, so no second life is added.',
+  bio: {
+    primary: 'Hosni Mubarak resigned the Egyptian presidency on 11 February 2011, and power in Cairo passed to the armed forces.',
+    secondary: 'Hosni Mubarak was the president who left office on 11 February 2011. Omar Suleiman announced the resignation, and authority went to the supreme council of the armed forces. The scene of the public response was Tahrir Square in Cairo. The life is that president, that February day, and the handover to the military council in the capital.',
+    university: 'Mubarak’s part on 11 February 2011 is the resignation itself. He had been president of Egypt, and the announcement said he had given the office up. Power passed to the armed forces. Cairo, and the square where protesters had gathered, was where that news landed. The life is the man who quit and the day he quit, together with the military council that received what he surrendered. The public place of the news was Tahrir Square. No later courtroom, and no tally of his years in the palace, is folded into the act.',
+  },
+  sources: cairo2011.sources,
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -4908,6 +5040,45 @@ const libya1986PlaceLinks: EraLink[] = [
   { lineId: 'libya_1986_place', eventId: 'libya_1986', at: 0 },
 ];
 
+
+const cairo2011Place: EraLine = {
+  id: 'cairo_2011_place',
+  name: 'Cairo',
+  from: '2011-02-11',
+  to: '2011-02-11',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Egypt',
+  summary: 'On 11 February 2011 Hosni Mubarak resigned as president, and the news was received in Cairo.',
+  waypoints: [{ name: 'Cairo', lat: 30.0443879, lng: 31.2357257 }],
+  sources: cairo2011.sources,
+};
+
+const cairo2011PlaceLinks: EraLink[] = [
+  { lineId: 'cairo_2011_place', eventId: 'cairo_2011', at: 0 },
+];
+
+const paarlCapeTown1990March: EraLine = {
+  id: 'paarl_cape_town_1990_march',
+  name: 'Paarl to Cape Town',
+  from: '1990-02-11',
+  to: '1990-02-11',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Nelson Mandela',
+  summary: 'On 11 February 1990 Nelson Mandela left Victor Verster Prison at Paarl and was driven to Cape Town.',
+  waypoints: [
+    { name: 'Paarl', lat: -33.7310282, lng: 18.9642117 },
+    { name: 'Cape Town', lat: -33.9288301, lng: 18.4172197 },
+  ],
+  sources: mandela1990.sources,
+};
+
+const paarlCapeTown1990MarchLinks: EraLink[] = [
+  { lineId: 'paarl_cape_town_1990_march', eventId: 'mandela_1990', at: 0 },
+  { lineId: 'paarl_cape_town_1990_march', eventId: 'mandela_1990', at: 1 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -4949,6 +5120,8 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   raqqa2017Place,
   beirut1983Place,
   libya1986Place,
+  cairo2011Place,
+  paarlCapeTown1990March,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -4991,6 +5164,8 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...raqqa2017PlaceLinks,
   ...beirut1983PlaceLinks,
   ...libya1986PlaceLinks,
+  ...cairo2011PlaceLinks,
+  ...paarlCapeTown1990MarchLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
