@@ -137,6 +137,10 @@ import {
   kammu,
   heian794,
   cairo969,
+  muawiyaDamascus661,
+  constansSyracuse668,
+  constansIi,
+  olegConstantinople907,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -1972,6 +1976,75 @@ const roundSixtyEight: EraEpisode = {
   links: [{ lineId: 'cairo_969_place', eventId: 'cairo_969', at: 0 }],
 };
 
+const damascus661Place: EraLine = {
+  id: 'damascus_661_place',
+  name: 'Damascus',
+  from: '0661',
+  to: '0661',
+  domain: 'land',
+  mover: 'Umayyad Caliphate',
+  routeKind: 'site',
+  summary: 'In 661 Mu’awiyah became caliph and made Damascus the capital of the Umayyad dynasty.',
+  waypoints: [{ name: 'Damascus', lat: 33.5130695, lng: 36.3095814 }],
+  sources: muawiyaDamascus661.sources,
+};
+
+const roundSixtyNine: EraEpisode = {
+  id: 'damascus-661',
+  title: 'Damascus becomes the Umayyad capital',
+  monthLabel: 'Year 661',
+  events: [muawiyaDamascus661],
+  lines: [damascus661Place],
+  figures: [muawiya],
+  links: [{ lineId: 'damascus_661_place', eventId: 'muawiya_damascus_661', at: 0 }],
+};
+
+const syracuse668Place: EraLine = {
+  id: 'syracuse_668_place',
+  name: 'Syracuse',
+  from: '0668',
+  to: '0668',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  routeKind: 'site',
+  summary: 'In 668 the emperor Constans II was killed at Syracuse, and his son Constantine IV succeeded him.',
+  waypoints: [{ name: 'Syracuse', lat: 37.0315752, lng: 15.2124277 }],
+  sources: constansSyracuse668.sources,
+};
+
+const roundSeventy: EraEpisode = {
+  id: 'syracuse-668',
+  title: 'Constans II killed at Syracuse',
+  monthLabel: 'Year 668',
+  events: [constansSyracuse668],
+  lines: [syracuse668Place],
+  figures: [constansIi],
+  links: [{ lineId: 'syracuse_668_place', eventId: 'constans_syracuse_668', at: 0 }],
+};
+
+const olegConstantinople907Place: EraLine = {
+  id: 'oleg_constantinople_907_place',
+  name: 'Constantinople',
+  from: '0907',
+  to: '0907',
+  domain: 'land',
+  mover: 'Rus',
+  routeKind: 'site',
+  summary: 'In 907 Oleg of Kiev led a Kievan attack on Constantinople that is counted a success.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: olegConstantinople907.sources,
+};
+
+const roundSeventyOne: EraEpisode = {
+  id: 'oleg-constantinople-907',
+  title: 'Oleg at Constantinople',
+  monthLabel: 'Year 907',
+  events: [olegConstantinople907],
+  lines: [olegConstantinople907Place],
+  figures: [olegOfKiev],
+  links: [{ lineId: 'oleg_constantinople_907_place', eventId: 'oleg_constantinople_907', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne] as EraEpisode[],
 };

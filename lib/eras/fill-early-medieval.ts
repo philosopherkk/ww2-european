@@ -4170,3 +4170,123 @@ export const cairo969: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
 };
+
+export const muawiyaDamascus661: EraEvent = {
+  id: 'muawiya_damascus_661',
+  date: '0661',
+  precision: 'year',
+  title: 'Mu’awiyah makes Damascus the Umayyad capital',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Umayyad Caliphate'],
+  figures: ['muawiya'],
+  note: 'The chronology dates 661, records that Mu’awiyah becomes caliph and establishes the Umayyad dynasty, and says he makes Damascus his capital. The same year-entry also mentions the Khariji break with Ali and Ali’s assassination, and the creation of the Shia, none of which the royal life dates to the founding of the capital. The life gives a reign from January 661, says he established his court in Damascus, and adds that the caliphal treasury was moved there from Kufa. January, Kufa, and the treasury stay out of the year.',
+  mapNote: 'Damascus, which Mu’awiyah made the Umayyad capital when he became caliph in 661.',
+  levels: {
+    primary: {
+      cause: 'In 661 Mu’awiyah became caliph and established the Umayyad dynasty, with Damascus as the capital of his rule.',
+      what: 'His court stood in Damascus. That city held the household and the government of the new caliph.',
+      consequence: 'From 661 the Umayyad caliphate was seated at Damascus. Mu’awiyah ruled from that city.',
+    },
+    secondary: {
+      cause: 'Taking the caliphate in 661 required more than a title. Mu’awiyah founded a dynasty, and a dynasty that means to last must name the city where orders are issued. Damascus was the city he raised to be that capital. The accession and the choice of seat belong together in the same year.',
+      what: 'Government gathered in Damascus. The new caliph kept his court there, so the Umayyad house had a visible home in the same year it began. Subjects who asked where the sovereign lived could be answered with one city. The act is an installation, a court planted in a city already standing, and a dynasty given an address.',
+      consequence: 'Damascus thereafter named the Umayyad centre. Mu’awiyah’s caliphate and the capital he assigned it are the paired result of 661. A reign that might have remained a personal claim now had a city. Later governors would write to that city because this year had made it the seat.',
+    },
+    university: {
+      cause: 'The political problem of 661 was location. Mu’awiyah had become caliph and had founded the Umayyad dynasty, yet a title without a residence is only a claim. Damascus was the city selected to carry the new rank. Choosing a capital is how a fresh dynasty tells subjects where obedience is owed. The year matters because accession and installation happened together, and because the city named for that installation was Damascus rather than a camp that would move with the next season.',
+      what: 'What occurred was an establishment, not a siege and not a field won in an afternoon. The caliph set his court in Damascus and thereby made that city the capital of the dynasty he had just established. Administration, ceremony, and the name of the sovereign collected in one place. The Umayyad house now had a city of its own. A court installed in a standing city is a different deed from a raid that gathers tribute and leaves, and 661 is the date of the installation.',
+      consequence: 'The caliphate Mu’awiyah headed now had a fixed address. Damascus was the Umayyad capital, and the dynasty that began in 661 is remembered from that city. Subsequent holders of the same house inherited a seat as well as a title, which is possible only because this year had joined the two. The result is geographic and dynastic at once: a sovereign, a new ruling house, and a capital that subjects could name.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Muawiyah_I', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const constansSyracuse668: EraEvent = {
+  id: 'constans_syracuse_668',
+  date: '0668',
+  precision: 'year',
+  title: 'Constans II is killed at Syracuse',
+  kind: 'succession',
+  fronts: ['italy'],
+  countries: ['Byzantine Empire'],
+  figures: ['constans_ii'],
+  note: 'The chronology dates 668 and says Constans II is killed during a mutiny of his troops in Syracuse, and that his son Constantine IV succeeds him and reigns until 685. The imperial life dates the death to 15 July 668 at Syracuse in Sicily, and says he was assassinated in his bath by his chamberlain, either with a bucket or a knife. The day, the bath, the chamberlain, and the weapon stay out of the year. The life also says he had moved from Constantinople to Syracuse, with stops at Thessalonica and Athens, which the chronology does not order, so no road is drawn.',
+  mapNote: 'Syracuse, where the emperor Constans II was killed in 668.',
+  levels: {
+    primary: {
+      cause: 'In 668 the Byzantine emperor Constans II was at Syracuse, the city where his reign would end.',
+      what: 'He was killed in that city during the year. The killing ended his reign at Syracuse.',
+      consequence: 'His son Constantine IV succeeded him. The throne passed to the son after the death at Syracuse.',
+    },
+    secondary: {
+      cause: 'The emperor was in Syracuse in 668. Constans II was at that city when the reign was about to close. No distant frontier has to be imagined before the year makes sense. The sovereign was present there, and the danger that ended him was there with him.',
+      what: 'Death came inside Syracuse. Constans II was killed, and the killing is the whole of the action the year contains. A reign stopped in the city where the emperor then was. The setting and the violent end are one event, dated 668, and told as a death rather than as a battle between two hosts.',
+      consequence: 'Constantine IV, his son, took the throne once Constans was dead. Succession followed the killing without a long vacancy in the telling. The empire had a new emperor because the old one had been killed at Syracuse. What 668 leaves is that death and that son on the throne.',
+    },
+    university: {
+      cause: 'Imperial presence, not a foreign army at the gates, explains why 668 is remembered at Syracuse. Constans II, the Byzantine emperor, was in that city when the year turned fatal. A monarch can die where he is staying, and the political system must then name a successor. The cause of the crisis is his being killed where he was, in Syracuse, rather than a defeat on some other shore. The city locates the reign’s last hour.',
+      what: 'The deed is a killing. Constans II died at Syracuse in 668, and the manner of a private murder is less settled than the fact of the death. What the year securely holds is that the emperor was killed in the city. No pitched battle is required. The action is the end of a reign inside Syracuse, sudden enough that the succession becomes the next sentence of the same story.',
+      consequence: 'Constantine IV succeeded his father. The throne did not stay empty after the killing at Syracuse. A son’s accession is the institutional answer to an emperor’s death, and 668 couples those two facts: Constans gone, Constantine IV in his place. Later pressures on the empire belong to the new reign. The consequence that belongs with the killing itself is the transfer of the crown to the son.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Constans_II', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const constansIi: EraFigure = {
+  id: 'constans_ii',
+  name: 'Constans II',
+  role: 'ruler',
+  country: 'Byzantine Empire',
+  allegiance: 'Byzantine Empire',
+  note: 'Both pages name Constans II, the death at Syracuse in 668, and the succession of his son Constantine IV. Kinship details beyond that son, the day 15 July, and the bath stay out of the life.',
+  bio: {
+    primary: 'Constans II, the Byzantine emperor, was killed at Syracuse in 668. His son Constantine IV succeeded him.',
+    secondary: 'Constans II is the emperor whose reign ended at Syracuse in 668, when he was killed there. The life is that death in the city and the son who followed him. Constantine IV took the throne after his father. No earlier campaign is required for the man this year removes from rule.',
+    university: 'Constans II stands as the Byzantine emperor who was killed at Syracuse in 668, and whose son Constantine IV succeeded him on the throne. The life does not need a birth, a private weapon, or a catalogue of earlier wars. It keeps the monarch whose death in that city opened the succession, and the son who received the crown because the father had been killed. Syracuse is the place of the ending, and 668 is its year.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Constans_II', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const olegConstantinople907: EraEvent = {
+  id: 'oleg_constantinople_907',
+  date: '0907',
+  precision: 'year',
+  title: 'Oleg attacks Constantinople',
+  kind: 'invasion',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Rus', 'Byzantine Empire'],
+  figures: ['oleg_of_kiev'],
+  note: 'The chronology dates 907 and says the Kievan prince Oleg defeats Constantinople and obtains an indemnity, then a trade agreement in 911. The prince’s life says that in 907 the Drevlians took part in the Kievan campaign against Constantinople, and that Oleg launched a successful attack on the city. It also records historians who doubt that the chronicle victory was a real defeat of the empire, and it mentions a treaty of 911. The indemnity, the Drevlians, the 911 agreement, and that doubt stay out of the year, which keeps Oleg’s attack on Constantinople in 907.',
+  mapNote: 'Constantinople, which Oleg of Kiev attacked in 907 in a campaign counted a Kievan success.',
+  levels: {
+    primary: {
+      cause: 'In 907 Oleg, prince of Kiev, led a Kievan campaign against the city of Constantinople.',
+      what: 'The attack on Constantinople is counted a success for the Kievan prince. Oleg’s force had come against the city.',
+      consequence: 'The year 907 left Oleg with a remembered victory at Constantinople. The Kievan campaign had struck that city.',
+    },
+    secondary: {
+      cause: 'Kiev’s prince turned toward the great city in 907. Oleg carried a Kievan offensive to Constantinople, the capital his soldiers meant to challenge. The cause is that decision to take the war to the city itself, rather than to linger on a nearer river. A Kievan ruler and the imperial metropolis met in the same year.',
+      what: 'The offensive is remembered as a success. Oleg attacked Constantinople, and the campaign of 907 is told as a blow that went his way. The prince’s soldiers were the instrument. The city was the target. What the year contains is that attack and the credit given to the prince who led it.',
+      consequence: 'Constantinople had been faced by a Kievan host, and the host’s leader kept the fame of the success. Oleg’s name stays tied to 907 because the offensive is counted as his. The imperial city had felt a Kievan campaign, and the prince of Kiev was the man the year names for it.',
+    },
+    university: {
+      cause: 'Distance is the point of 907. Oleg, already prince at Kiev, did not spend the year on a border hamlet. He directed a Kievan campaign at Constantinople, the imperial city. A northern ruler attacking that city is making a claim about reach. The cause is ambition aimed at the capital, dated to 907, and attached to Oleg by name. No lesser harbour has to be conquered in the telling before the aim is clear.',
+      what: 'The operation is an attack that the record counts as a success. Oleg’s men came against Constantinople, and the campaign is not described as a repulse. Credit for the blow stays with the Kievan prince. The military content of the year is that offensive and the favourable result assigned to it. A city challenged by a distant ruler, and a ruler credited with the challenge, are the two halves of the same deed.',
+      consequence: 'What 907 bequeaths is a reputation. Oleg is remembered as the prince whose campaign against Constantinople succeeded. The imperial city had been the object of a Kievan attack, and the attack is kept as a victory on the Kievan side. Later bargains along the same sea are a sequel. The consequence that belongs with the campaign itself is the success attached to Oleg’s name in that year.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Oleg_of_Novgorod', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
