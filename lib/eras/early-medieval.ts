@@ -691,7 +691,6 @@ const roundTwelve: EraEpisode = {
   lines: [siegeOfAmorium838Place],
   figures: [],
   links: [
-    { lineId: 'siege_of_amorium_838_place', eventId: 'siege_of_amorium_838', at: 0 },
     { lineId: 'siege_of_amorium_838_place', eventId: 'siege_of_amorium_838', at: 1 },
   ],
 };
@@ -773,14 +772,27 @@ const roundSixteen: EraEpisode = {
   links: [],
 };
 
+const achelous917Place: EraLine = {
+  id: 'achelous_917_place',
+  name: 'Pomorie',
+  from: '0917',
+  to: '0917',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Bulgarian Empire',
+  summary: 'In 917 Simeon broke the Byzantine army that had landed near Pomorie on the Black Sea.',
+  waypoints: [{ name: 'Pomorie', lat: 42.5684133, lng: 27.6167754 }],
+  sources: battleOfAchelous917.sources,
+};
+
 const roundSeventeen: EraEpisode = {
   id: 'achelous-917',
   title: 'The Battle of Achelous',
   monthLabel: 'Year 917',
   events: [battleOfAchelous917],
-  lines: [],
+  lines: [achelous917Place],
   figures: [simeonI],
-  links: [],
+  links: [{ lineId: 'achelous_917_place', eventId: 'battle_of_achelous_917', at: 0 }],
 };
 
 const siegeOfConstantinople626Place: EraLine = {
@@ -989,10 +1001,7 @@ const roundTwentySix: EraEpisode = {
   events: [battleOfUhud625],
   lines: [uhud625Place],
   figures: [muhammad],
-  links: [
-    { lineId: 'uhud_625_place', eventId: 'battle_of_uhud_625', at: 0 },
-    { lineId: 'uhud_625_place', eventId: 'battle_of_uhud_625', at: 1 },
-  ],
+  links: [{ lineId: 'uhud_625_place', eventId: 'battle_of_uhud_625', at: 1 }],
 };
 
 const toulouse721Place: EraLine = {
@@ -1039,10 +1048,7 @@ const roundTwentyEight: EraEpisode = {
   events: [battleOfTheCamel656],
   lines: [camel656Line],
   figures: [aliIbnAbiTalib, aisha, talha, zubayr],
-  links: [
-    { lineId: 'camel_656_line', eventId: 'battle_of_the_camel_656', at: 0 },
-    { lineId: 'camel_656_line', eventId: 'battle_of_the_camel_656', at: 1 },
-  ],
+  links: [{ lineId: 'camel_656_line', eventId: 'battle_of_the_camel_656', at: 1 }],
 };
 
 const roundTwentyNine: EraEpisode = {

@@ -1267,7 +1267,7 @@ export const athens86: EraEvent = {
   countries: ['Roman Republic', 'Athens'],
   figures: ['lucius_cornelius_sulla', 'aristion'],
   note: 'Wikipedia dates the capture to the Kalends of March, in the consulate of Marius and Cinna, and also prints 12 February 86 BC. Plutarch says Sulla took Athens on the Calends of March. The 1911 life says Athens, headquarters of the Mithradatic cause, was taken and sacked in 86. The February day is Wikipedia’s alone. Plutarch has Aristion compel the city to side with Mithridates, and has him hold out on the acropolis after the capture until thirst drove him to surrender. Wikipedia has him in command of Athens while Archelaus held the Piraeus, and it alone sends Sulla ashore at Dyrrachium before the march southeast.',
-  mapNote: 'Athens, the city Sulla took on the Kalends of March in 86 BC, while his army also invested the port at Piraeus.',
+  mapNote: 'Sulla invested the Piraeus and took Athens on the Kalends of March in 86 BC. The line runs from the port to the city.',
   levels: {
     primary: {
       cause: 'In the war with Mithridates, Aristion the tyrant held Athens for Pontus, and Sulla brought a Roman army to take the city.',
@@ -1294,14 +1294,17 @@ export const athens86: EraEvent = {
 
 const athens86Place: EraLine = {
   id: 'athens_86_place',
-  name: 'Athens',
+  name: 'Piraeus to Athens',
   from: '-86-03-01',
   to: '-86-03-01',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Roman Republic',
-  summary: 'In 86 BC Sulla took Athens on the Kalends of March, after investing the Piraeus, and the city was sacked.',
-  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  summary: 'In 86 BC Sulla invested the Piraeus, took Athens on the Kalends of March, and sacked the city.',
+  waypoints: [
+    { name: 'Piraeus', lat: 37.9431594, lng: 23.6470593 },
+    { name: 'Athens', lat: 37.9755648, lng: 23.7348324 },
+  ],
   sources: athens86.sources,
 };
 
@@ -1513,7 +1516,7 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 1 },
   { lineId: 'zela_47_place', eventId: 'zela_47', at: 0 },
-  { lineId: 'athens_86_place', eventId: 'athens_86', at: 0 },
+  { lineId: 'athens_86_place', eventId: 'athens_86', at: 1 },
   { lineId: 'aquae_sextiae_102_place', eventId: 'aquae_sextiae_102', at: 0 },
   { lineId: 'vercellae_101_place', eventId: 'vercellae_101', at: 0 },
   { lineId: 'colline_82_place', eventId: 'colline_82', at: 0 },
@@ -1531,6 +1534,6 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'philippi_42_place', eventId: 'philippi_42', at: 0 },
   { lineId: 'metaurus_207_place', eventId: 'metaurus_207', at: 0 },
   { lineId: 'alesia_52_place', eventId: 'alesia_52', at: 0 },
-  { lineId: 'demetrias_thermopylae_191', eventId: 'thermopylae_191', at: 1 },
-  { lineId: 'carthago_nova_baecula_208', eventId: 'carthago_nova_209', at: 0 },
+  { lineId: 'demetrias_thermopylae191', eventId: 'thermopylae_191', at: 1 },
+  { lineId: 'carthago_nova_baecula208', eventId: 'carthago_nova_209', at: 0 },
 ];
