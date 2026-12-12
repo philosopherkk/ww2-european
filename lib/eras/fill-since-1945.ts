@@ -3658,6 +3658,108 @@ export const raqqa2017: EraEvent = {
   ],
 };
 
+export const beirut1983: EraEvent = {
+  id: 'beirut_1983',
+  date: '1983-10-23',
+  precision: 'day',
+  title: 'A truck bomb destroys the Marine headquarters in Beirut',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['United States', 'France', 'Lebanon'],
+  figures: [],
+  note: 'History.com says a suicide bomber drove a truck into the Marine barracks and that 58 French soldiers died the same morning in a separate attack two miles away. Wikipedia says two truck bombs hit buildings housing American and French service members and counts 241 American and 58 French dead, plus six civilians and the two bombers. The civilian count and the bombers are not used above. History.com says the bombers’ identities were not determined and that they were suspected of being Shiite terrorists associated with Iran. Wikipedia’s infobox names other organisations. Those names are not used above. Both date the main American departure to 26 February 1984. Ronald Reagan already has a life, so none is added.',
+  mapNote: 'Beirut, where a truck bomb destroyed the United States Marine headquarters on 23 October 1983.',
+  levels: {
+    primary: {
+      cause: 'United States Marines were in Beirut as peacekeepers in Lebanon’s civil war, quartered in a headquarters beside the airport.',
+      what: 'On 23 October 1983 a truck bomb destroyed that headquarters and killed 241 American service members.',
+      consequence: 'That same morning a second bomb killed 58 French soldiers in Beirut, and the main American force left Lebanon on 26 February 1984.',
+    },
+    secondary: {
+      cause: 'Foreign contingents had remained in the Lebanese capital after Palestinian fighters were escorted out, and the American compound sat on open ground beside the airfield. A vehicle blast had already ruined the diplomatic mission in that city during the spring. The contingent’s quarters were still standing in that exposed district when autumn arrived.',
+      what: 'A lorry full of explosives was driven into the American building and detonated, collapsing it onto the men inside. Two hundred and forty-one of them died. A matching explosion at the French contingent’s quarters, still inside the capital, killed fifty-eight soldiers there before the morning was over.',
+      consequence: 'The deployment did not last through the following winter. On 26 February 1984 the principal body of American troops departed the country, and only a small guard was left at the diplomatic mission. The autumn blast had removed the case for keeping a large contingent on that shore.',
+    },
+    university: {
+      cause: 'The contingent belonged to a multinational watch that had outlasted the guerrillas’ evacuation and had been drawn into Lebanon’s factional struggle. Marines occupied a low building near the runways, under orders that left the fence line thin. The spring embassy blast had already shown what a vehicle could do in that city, and the autumn posture did not move the headquarters off that same open ground by the airfield.',
+      what: 'Before dawn a vehicle passed the sentry line and exploded in the lobby. The structure came down. Dead from the three services numbered 241. At the paratroops’ quarters, still inside Beirut, another vehicle explosion killed 58 soldiers the same morning. The two blasts were separate attacks inside one city, not a column moving from one place to another. The city of both blasts was Beirut.',
+      consequence: 'Keeping the contingent in the capital did not survive the political reaction. Withdrawal of the main American party was completed on 26 February 1984. A handful stayed only to watch the embassy. The October destruction of the headquarters, and of the French quarters, is what the departure followed. The peacekeeping role in the city was over once that party had gone. American troops did not stay on in force.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/1983_Beirut_barracks_bombings', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/october-23/beirut-barracks-blown-up', publisher: 'History.com' },
+  ],
+};
+
+export const libya1986: EraEvent = {
+  id: 'libya_1986',
+  date: '1986-04-15',
+  precision: 'day',
+  title: 'United States aircraft strike Tripoli and Benghazi',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['United States', 'Libya'],
+  figures: [],
+  note: 'History.com files the launch on the American evening of 14 April 1986 and states that the hour in Libya was 2 a.m. on 15 April. Wikipedia dates the raid to 15 April 1986 and says it began in the early hours of that day. The day used above is 15 April, the hour both place in Libya. History.com spells one target city Banghazi and also Benghazi. Wikipedia spells it Benghazi. The strikes on Tripoli and that second city were simultaneous, so no line joins them. One F-111 is described as shot down on the Wikipedia page and as lost in unknown circumstances on the History.com page, so the cause of that loss is not used above. History.com reports 15 civilians killed. That toll is not used above. Ronald Reagan already has a life. Muammar al-Qaddafi is the leader whose headquarters was struck, not a commander given the same order in both records, so no life is added.',
+  mapNote: 'Tripoli, which United States aircraft struck on 15 April 1986, in a raid that also hit Benghazi the same hour.',
+  levels: {
+    primary: {
+      cause: 'The United States held Libya responsible for terrorist attacks on Americans and answered with aircraft.',
+      what: 'In the early hours of 15 April 1986 those aircraft struck Tripoli and Benghazi.',
+      consequence: 'Military targets in both cities were hit, among them the headquarters of Libya’s leader in Tripoli.',
+    },
+    secondary: {
+      cause: 'Years of quarrel with the government in the Libyan capital had reached a decision to strike from the air. A discotheque bombing on 5 April 1986, which Washington tied to that government, was the grievance named when the order went out. The means were jets from the sea and from distant bases, not soldiers landed on a beach.',
+      what: 'The blow came before dawn on 15 April 1986. Barracks, the capital’s airport, and an airfield inland of the eastern city were all on the list, and they were struck in the same hour. The capital and that eastern city were one operation, not a force that took the first and then advanced on the second.',
+      consequence: 'Installations linked to the regime’s armed arm were damaged in the capital and at the eastern airfield. The man who ruled the country was not removed. The night’s result was the damage to those installations, and the raids did not become an occupation of either city.',
+    },
+    university: {
+      cause: 'Relations with the regime in Tripoli had worsened through clashes at sea and through the charge that the same regime paid for bombs abroad. A discotheque was bombed on 5 April 1986, and the United States held Libya responsible for that attack. The reply was a single night of bombing, timed so that clocks in Libya stood in the early hours of 15 April, and flown by air force bombers and naval jets. No landing of troops was part of what the raid was sent to do.',
+      what: 'The capital’s list included the leader’s barracks at Tripoli and the city’s main airport. Benghazi’s list included the guard barracks and the Benina airfield. Crews struck those places in one pass on 15 April 1986. The operation did not send a column out of Tripoli toward Benghazi. Both cities were bombed because both held installations the raid had been ordered to hit, and the aircraft did not stay to hold either of them.',
+      consequence: 'When the aircraft turned away, barracks and airfields in Tripoli and Benghazi had been bombed, and one American jet had been lost with its crew. Civilian buildings in Tripoli were hit as well. Libya’s leader was not overthrown, and no foreign army remained to occupy either city. The raid of 15 April 1986 ended when the aircraft left. The government that had been bombed was still in place.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/1986_United_States_bombing_of_Libya', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/april-15/u-s-bombs-libya', publisher: 'History.com' },
+  ],
+};
+
+export const afghanistan1989: EraEvent = {
+  id: 'afghanistan_1989',
+  date: '1989-02-15',
+  precision: 'day',
+  title: 'The last Soviet troops leave Afghanistan',
+  kind: 'diplomacy',
+  fronts: ['asia'],
+  countries: ['Soviet Union', 'Afghanistan'],
+  figures: [],
+  note: 'Wikipedia dates the finish to 15 February 1989 and says General Boris Gromov walked last across the Bridge of Friendship, which a caption also calls the Hairatan Bridge. The BBC On This Day page for 15 February 1989 says a convoy travelled to the USSR border, that snow delayed an airlift from Kabul, and that the road ran by the Salang Pass. It does not name Gromov, Hairatan, or the Friendship Bridge. The pass, the bridge, Kabul, and that officer are not used above. No town is shared as the place the last column crossed, so no line is drawn.',
+  mapNote: 'Afghanistan, which the last Soviet troops left on 15 February 1989.',
+  levels: {
+    primary: {
+      cause: 'The Soviet army had been at war in Afghanistan, and its soldiers were being brought home.',
+      what: 'On 15 February 1989 the last Soviet troops left Afghanistan and the withdrawal was finished.',
+      consequence: 'That army was no longer in the country once the last of its soldiers had gone.',
+    },
+    secondary: {
+      cause: 'Moscow had already begun taking its formations out of the country where they had been fighting, and February found only the final party still to move. The government announced that the remaining soldiers were leaving. What remained was to complete an exit that had been under way, not to open a new campaign on Afghan ground.',
+      what: 'On 15 February 1989 the last Soviet soldiers left Afghanistan. Their going finished the withdrawal. The men who had been at war there crossed back out of the country, and the day is the day that exit was completed rather than the day it had started.',
+      consequence: 'No Soviet garrison remained once those soldiers had gone. The war that army had been fighting in Afghanistan closed with their exit. What followed inside the country was no longer a campaign conducted by that army. The day records a completed departure.',
+    },
+    university: {
+      cause: 'The pull-out was the last act of a commitment that had put a foreign army into Afghanistan and kept it there through a long insurgency. By February 1989 the decision to finish had already been carried almost to its end, and only the tail of the force remained to move. The day in question is not the day the first soldiers had entered, and it is not a battle for a named city. It is the day the remaining soldiers completed their leaving, after years in the country.',
+      what: 'Completion of the exit fell on 15 February 1989. The soldiers still in Afghanistan left on that day. Their destination was their own country, across the frontier they had come from years before. The movement was the last of a withdrawal, not the opening of a fresh offensive, and it ended the presence of that army on Afghan ground. No later garrison of the same force is part of this day. The calendar point is that February date, and the deed is the finished departure.',
+      consequence: 'With the last soldiers gone, the Soviet Union no longer had an army in Afghanistan. The intervention that had lasted for years was over as a military presence. The Afghan government those soldiers had been supporting was still in place when they left, and fighting among Afghans went on after them. Those later struggles are not the act of the day. The result of 15 February 1989 is the completed departure of the foreign army.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Soviet_withdrawal_from_Afghanistan', publisher: 'Wikipedia' },
+    { url: 'https://news.bbc.co.uk/onthisday/hi/dates/stories/february/15/newsid_4160000/4160827.stm', publisher: 'BBC' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -4772,6 +4874,40 @@ const raqqa2017PlaceLinks: EraLink[] = [
   { lineId: 'raqqa_2017_place', eventId: 'raqqa_2017', at: 0 },
 ];
 
+const beirut1983Place: EraLine = {
+  id: 'beirut_1983_place',
+  name: 'Beirut',
+  from: '1983-10-23',
+  to: '1983-10-23',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'On 23 October 1983 a truck bomb destroyed the United States Marine headquarters in Beirut and killed 241 American service members.',
+  waypoints: [{ name: 'Beirut', lat: 33.8959203, lng: 35.47843 }],
+  sources: beirut1983.sources,
+};
+
+const beirut1983PlaceLinks: EraLink[] = [
+  { lineId: 'beirut_1983_place', eventId: 'beirut_1983', at: 0 },
+];
+
+const libya1986Place: EraLine = {
+  id: 'libya_1986_place',
+  name: 'Tripoli',
+  from: '1986-04-15',
+  to: '1986-04-15',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'On 15 April 1986 United States aircraft struck Tripoli, and the same raid hit Benghazi.',
+  waypoints: [{ name: 'Tripoli', lat: 32.8966720, lng: 13.1777923 }],
+  sources: libya1986.sources,
+};
+
+const libya1986PlaceLinks: EraLink[] = [
+  { lineId: 'libya_1986_place', eventId: 'libya_1986', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -4811,6 +4947,8 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   gao2013Place,
   tripoli2011Place,
   raqqa2017Place,
+  beirut1983Place,
+  libya1986Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -4851,6 +4989,8 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...gao2013PlaceLinks,
   ...tripoli2011PlaceLinks,
   ...raqqa2017PlaceLinks,
+  ...beirut1983PlaceLinks,
+  ...libya1986PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {

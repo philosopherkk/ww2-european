@@ -2,6 +2,7 @@ import { SINCE_1945_AMERICAS, SINCE_1945_LINES, SINCE_1945_LINKS } from '@/lib/e
 import {
   abbottabad2011,
   afghanistan1979,
+  afghanistan1989,
   amirNiazi,
   ashrafGhani,
   aleppo2016,
@@ -37,6 +38,7 @@ import {
   baghdad2003,
   borisYeltsin,
   beirut1982,
+  beirut1983,
   berlinAirlift1948,
   lebanon2006,
   belgrade1999,
@@ -87,6 +89,7 @@ import {
   khartoum2023,
   gao2013,
   tripoli2011,
+  libya1986,
   raqqa2017,
   mazarKabul2001,
   mogadishu1993,
@@ -276,7 +279,7 @@ const ukraine2022Link: EraLink = {
 
 const episode: EraEpisode = {
   id: 'since-1945-wars',
-  title: 'Hungary, Czechoslovakia, Cyprus, Chile, Grenada, Panama, Mogadishu, Vukovar, Bucharest, Sarajevo, Grozny, Belgrade, Kargil, Kigali, Srebrenica, New York, Fallujah, Mosul, Aleppo, Abbottabad, Iraq, Kabul, Ukraine, Gaza, Amman, Santo Domingo, Moscow, Damascus, South Ossetia, Crimea, Rostov, Managua, Khartoum, Gao, Tripoli, and Raqqa',
+  title: 'Hungary, Czechoslovakia, Cyprus, Chile, Grenada, Panama, Mogadishu, Vukovar, Bucharest, Sarajevo, Grozny, Belgrade, Kargil, Kigali, Srebrenica, New York, Fallujah, Mosul, Aleppo, Abbottabad, Iraq, Kabul, Ukraine, Gaza, Amman, Santo Domingo, Moscow, Damascus, South Ossetia, Crimea, Rostov, Managua, Khartoum, Gao, Tripoli, Raqqa, Beirut in 1983, and Libya in 1986',
   monthLabel: 'November 1956 – December 2024',
   events: [
     hungary,
@@ -316,6 +319,8 @@ const episode: EraEpisode = {
     gao2013,
     tripoli2011,
     raqqa2017,
+    beirut1983,
+    libya1986,
     ...SINCE_1945_AMERICAS.map((event) =>
       event.id === 'falklands_1982'
         ? {
@@ -333,7 +338,7 @@ const episode: EraEpisode = {
   ],
   lines: [
     ...SINCE_1945_LINES,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'vukovar_1991', 'romania_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999', 'moscow_1991', 'damascus_2024', 'georgia_2008', 'amman_1970', 'dominican_1965', 'wagner_2023', 'managua_1979', 'khartoum_2023', 'gao_2013', 'tripoli_2011', 'raqqa_2017']).lines,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'vukovar_1991', 'romania_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999', 'moscow_1991', 'damascus_2024', 'georgia_2008', 'amman_1970', 'dominican_1965', 'wagner_2023', 'managua_1979', 'khartoum_2023', 'gao_2013', 'tripoli_2011', 'raqqa_2017', 'beirut_1983', 'libya_1986']).lines,
     budapest1956Place,
     ukraine2022Place,
   ],
@@ -362,7 +367,7 @@ const episode: EraEpisode = {
   ],
   links: [
     ...SINCE_1945_LINKS,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'vukovar_1991', 'romania_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999', 'moscow_1991', 'damascus_2024', 'georgia_2008', 'amman_1970', 'dominican_1965', 'wagner_2023', 'managua_1979', 'khartoum_2023', 'gao_2013', 'tripoli_2011', 'raqqa_2017']).links,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'vukovar_1991', 'romania_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999', 'moscow_1991', 'damascus_2024', 'georgia_2008', 'amman_1970', 'dominican_1965', 'wagner_2023', 'managua_1979', 'khartoum_2023', 'gao_2013', 'tripoli_2011', 'raqqa_2017', 'beirut_1983', 'libya_1986']).links,
     budapest1956Link,
     ukraine2022Link,
   ],
@@ -420,9 +425,9 @@ const suezBerlinIndia: EraEpisode = {
 
 const israelInchonAfghanistan: EraEpisode = {
   id: 'since-1945-israel-inchon-afghanistan',
-  title: 'Israel, Inchon, Beirut, Lebanon in 2006, Afghanistan, Kabul in 1996, and Kabul in 2001',
+  title: 'Israel, Inchon, Beirut, Lebanon in 2006, Afghanistan, the 1989 withdrawal, Kabul in 1996, and Kabul in 2001',
   monthLabel: 'May 1948 – August 2006',
-  events: [israel1948, inchon1950, beirut1982, lebanon2006, afghanistan1979, kabul1996, mazarKabul2001],
+  events: [israel1948, inchon1950, beirut1982, lebanon2006, afghanistan1979, afghanistan1989, kabul1996, mazarKabul2001],
   lines: since1945PlacesFor(['israel_1948', 'inchon_1950', 'beirut_1982', 'lebanon_2006', 'afghanistan_1979', 'kabul_1996', 'mazar_kabul_2001']).lines,
   figures: [davidBenGurion, douglasMacarthur, babrakKarmal],
   links: since1945PlacesFor(['israel_1948', 'inchon_1950', 'beirut_1982', 'lebanon_2006', 'afghanistan_1979', 'kabul_1996', 'mazar_kabul_2001']).links,
