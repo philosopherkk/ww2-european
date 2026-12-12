@@ -517,7 +517,7 @@ const roncevaux778Place: EraLine = {
   to: '0778',
   domain: 'land',
   mover: 'Frankish Empire',
-  summary: 'In 778 a Basque attack in the pass destroyed the rearguard of Charlemagne’s army as it withdrew across the Pyrenees from Pamplona.',
+  summary: 'In 778 a Basque attack in the pass destroyed the rearguard of Charlemagne’s army as it withdrew across the Pyrenees.',
   waypoints: [{ name: 'Roncesvalles', lat: 43.0091669, lng: -1.3201731 }],
   sources: battleOfRoncevauxPass778.sources,
 };
@@ -738,7 +738,7 @@ const pavia774Place: EraLine = {
   to: '0774',
   domain: 'land',
   mover: 'Franks',
-  summary: 'The Lombard capital on the Ticino, called Ticinum in the older name, encircled by the Frankish army from September 773 and surrendered in June 774 after a year of siege; the royal refuge of Verona lay east across the plain.',
+  summary: 'The Lombard capital on the Ticino, called Ticinum in the older name, was encircled by the Frankish army from September 773 and surrendered in June 774 after a year of siege.',
   waypoints: [{ name: 'Pavia', lat: 45.1860043, lng: 9.1546375 }],
   sources: pavia774.sources,
 };
