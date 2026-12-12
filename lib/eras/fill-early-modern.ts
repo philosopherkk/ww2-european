@@ -5849,3 +5849,220 @@ export const donningtonStow1646Links: EraLink[] = [
   { lineId: 'donnington_stow_1646', eventId: 'stow_1646', at: 0 },
   { lineId: 'donnington_stow_1646', eventId: 'stow_1646', at: 1 },
 ];
+
+export const nantwich1644: EraEvent = {
+  id: 'nantwich_1644',
+  date: '1644-01-25',
+  precision: 'day',
+  title: 'Battle of Nantwich',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['thomas_fairfax', 'sir_william_brereton', 'sir_john_byron'],
+  note: 'Wikipedia and the BCW Project both date the battle 25 January 1644 and both send Sir Thomas Fairfax from Manchester on 21 January to relieve Nantwich, where he defeated Lord Byron. Those accounts call him Lord Byron. He is the officer already recorded as Sir John Byron. Strengths differ, so none are stated. Delamere and the distance between the bridges are on one account only.',
+  mapNote: 'On 21 January 1644 Sir Thomas Fairfax left Manchester, and on 25 January he defeated Lord Byron at Nantwich.',
+  levels: {
+  primary: {
+    cause: 'Lord Byron was closing on the parliamentarian garrison at Nantwich, and Sir Thomas Fairfax was sent to relieve the town.',
+    what: 'Fairfax left Manchester on 21 January 1644, and on 25 January he defeated Byron’s army at Nantwich.',
+    consequence: 'The royalist advance through Cheshire stopped. Byron did not take the town.',
+  },
+  secondary: {
+    cause: 'Through the winter the king’s men had been clearing parliament’s posts in Cheshire. Lord Byron pressed the last garrison, at Nantwich, with soldiers brought back from Ireland. Parliament ordered Sir Thomas Fairfax, together with Sir William Brereton, to reach that town before it fell.',
+    what: 'The column started from Manchester on 21 January 1644. On the morning of 25 January the River Weaver was in flood and had already divided Byron’s troops. Fairfax struck the part still standing against him, and the defence of Nantwich gave way.',
+    consequence: 'Nantwich remained a parliamentarian garrison. Byron’s push through Cheshire ended with that relief, and the regiments lately brought back from Ireland no longer carried every post before them. The town he had been closing on was still holding at the end of the day.',
+  },
+  university: {
+    cause: 'Cheshire in the winter of 1643 had been falling to the king. Lord Byron, given the command there and in north Wales, used regiments recalled from Ireland to overrun parliament’s smaller posts and to shut in Nantwich, the one garrison still holding. Sir William Brereton’s call for help put Sir Thomas Fairfax on the road to that town before the royalist offensive could finish the county.',
+    what: 'Manchester was the place the relief column left, on 21 January 1644, with Brereton in company. Fairfax was making for the garrison rather than hunting a battle against a body he believed was the larger. On 25 January floodwater on the Weaver had already cut Byron’s army in two. The men who came down from Manchester broke the portion they could reach, and the stand at Nantwich collapsed.',
+    consequence: 'What ended was an offensive, not a brush at a single bridge. Nantwich stayed in parliament’s hands, and the first wave of troops drawn back from Ireland ceased to sweep the county from post to post. After 25 January 1644 the war in that corner of England was again a contest of garrisons and marching columns, rather than the uninterrupted advance Byron had been making since December.',
+  },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nantwich', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/wales-marches/nantwich-campaign', publisher: 'BCW Project' },
+  ],
+};
+
+export const manchesterNantwich1644: EraLine = {
+  id: 'manchester_nantwich_1644',
+  name: 'Manchester to Nantwich',
+  from: '1644-01-21',
+  to: '1644-01-25',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'On 21 January 1644 Fairfax left Manchester, and on 25 January he defeated Lord Byron’s army at Nantwich.',
+  waypoints: [
+    { name: 'Manchester', lat: 53.4794892, lng: -2.2451148 },
+    { name: 'Nantwich', lat: 53.0671376, lng: -2.5221184 },
+  ],
+  sources: nantwich1644.sources,
+};
+
+export const manchesterNantwich1644Links: EraLink[] = [
+  { lineId: 'manchester_nantwich_1644', eventId: 'nantwich_1644', at: 0 },
+  { lineId: 'manchester_nantwich_1644', eventId: 'nantwich_1644', at: 1 },
+];
+
+export const philiphaugh1645: EraEvent = {
+  id: 'philiphaugh_1645',
+  date: '1645-09-13',
+  precision: 'day',
+  title: 'Battle of Philiphaugh',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Scotland'],
+  figures: ['marquis_of_montrose', 'david_leslie'],
+  note: 'Wikipedia and the BCW Project both date the fight 13 September 1645, both quarter Montrose’s officers at Selkirk, and both place the camp at Philiphaugh. Both send him toward Peebles after the defeat. Wikipedia says the royalist army was destroyed and names the Committee of Estates. The BCW Project says he got away with much of the horse, so that escape is not used as a figure. The meadow has no town row.',
+  mapNote: 'On 13 September 1645 Sir David Leslie attacked the Marquis of Montrose at Philiphaugh, after the royalist officers had quartered at Selkirk.',
+  levels: {
+  primary: {
+    cause: 'The Marquis of Montrose had his officers quartered at Selkirk, and the rest of his men camped on the ground at Philiphaugh.',
+    what: 'On the misty morning of 13 September 1645 Sir David Leslie’s Covenanters attacked that camp.',
+    consequence: 'Montrose was beaten. He fell back toward Peebles, and the men on the meadow did not keep the field.',
+  },
+  secondary: {
+    cause: 'Montrose had brought a royalist army into the Scottish Borders and lodged it in two places. His officers lay in the town of Selkirk, while the foot and part of the horse camped on the flat meadow at Philiphaugh, west of the burgh.',
+    what: 'Leslie came against that divided lodging with his Covenanter regiments. In the mist on the morning of 13 September 1645 those regiments struck the meadow at Philiphaugh while many of the royalist officers were still inside Selkirk and not yet with the men outside.',
+    consequence: 'The camp was lost. Montrose left the ground and made toward Peebles, and the army that had been lying west of Selkirk was no longer able to offer a march into England. The fight on the meadow had taken that force off the road.',
+  },
+  university: {
+    cause: 'By September 1645 the Marquis of Montrose was in the Borders with a royalist force that had not yet met David Leslie. The lodging was divided between two places. Officers and some of the horse were in the town of Selkirk. The infantry, and the rest of the cavalry, lay out at Philiphaugh, on the open ground across the water from the burgh, where a camp could be struck if the officers stayed in the town.',
+    what: 'Leslie’s attack arrived with the mist on 13 September. Part of his force came up to the royalist position on the meadow at Philiphaugh before the alarm had fully spread back to Selkirk. Officers who had been quartered in the burgh were not on the ground in time to form the soldiers who had spent the night in the open, and no proper line was made in front of the camp.',
+    consequence: 'Philiphaugh ended the move Montrose had been making toward England. He left the meadow and went toward Peebles, but the soldiers who had camped west of Selkirk were beaten, and a royalist advance from that camp did not follow. The morning of 13 September 1645 left Leslie’s Covenanters in possession of the ground where the royalist army had lain. No second stand was made on that meadow.',
+  },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Philiphaugh', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/montrose-scotland/philiphaugh', publisher: 'BCW Project' },
+  ],
+};
+
+export const marquisOfMontrose: EraFigure = {
+  id: 'marquis_of_montrose',
+  name: 'Marquis of Montrose',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and the BCW Project both name the Marquis of Montrose as the royalist commander whose officers were quartered at Selkirk and whose men were camped at Philiphaugh when Sir David Leslie attacked on 13 September 1645. Both send him toward Peebles afterwards. His commission as lieutenant-general is on the Wikipedia page only.',
+  bio: {
+    primary: 'The Marquis of Montrose commanded the royalists whom Sir David Leslie defeated at Philiphaugh, by Selkirk, on 13 September 1645.',
+    secondary: 'Montrose had brought that royalist force into the Scottish Borders. His officers were quartered in Selkirk and his soldiers camped at Philiphaugh. On 13 September 1645 Leslie attacked the camp in the mist. Montrose was beaten and fell back toward Peebles.',
+    university: 'The royalist commander at this Border fight was the Marquis of Montrose. He had lodged his officers in Selkirk and left the rest of the army on the ground at Philiphaugh. On the misty morning of 13 September 1645 David Leslie’s Covenanters struck that camp. Montrose did not keep the ground. He left it and made toward Peebles, and the force he had camped west of the town was beaten. This life is that command and that defeat.',
+    },
+  sources: philiphaugh1645.sources,
+};
+
+export const philiphaugh1645Place: EraLine = {
+  id: 'philiphaugh_1645_place',
+  name: 'Selkirk',
+  from: '1645-09-13',
+  to: '1645-09-13',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Covenanters',
+  summary: 'On 13 September 1645 David Leslie’s Covenanters attacked Montrose at Philiphaugh, whose officers had been quartered at Selkirk.',
+  waypoints: [{ name: 'Selkirk', lat: 55.5470714, lng: -2.8415411 }],
+  sources: philiphaugh1645.sources,
+};
+
+export const philiphaugh1645Links: EraLink[] = [
+  { lineId: 'philiphaugh_1645_place', eventId: 'philiphaugh_1645', at: 0 },
+];
+
+export const preston1648: EraEvent = {
+  id: 'preston_1648',
+  date: '1648-08-17',
+  precision: 'day',
+  title: 'Battle of Preston',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['oliver_cromwell', 'duke_of_hamilton', 'marmaduke_langdale', 'john_lambert'],
+  note: 'Wikipedia and the BCW Project both date the battle 17 August 1648 at Preston in Lancashire, with Oliver Cromwell against the Duke of Hamilton and Sir Marmaduke Langdale. Both name John Lambert with the parliamentarian command in the north. Strengths and casualty counts differ, so none are stated. The hours of the fight differ, so none are stated. Wigan and Winwick belong to the pursuit after this day.',
+  mapNote: 'On 17 August 1648 Oliver Cromwell’s army defeated the Duke of Hamilton’s Scots at Preston in Lancashire.',
+  levels: {
+  primary: {
+    cause: 'The Duke of Hamilton was leading a Scottish army south through Lancashire, and Sir Marmaduke Langdale’s English royalists marched with it.',
+    what: 'On 17 August 1648 Oliver Cromwell attacked that army at Preston and defeated it.',
+    consequence: 'Hamilton did not hold the town. Infantry were taken prisoner, and the rest of his army drew off.',
+  },
+  secondary: {
+    cause: 'In the summer of 1648 Hamilton brought a Scottish Engager army into England for the king. Langdale’s English royalists came with it and covered the Scottish march. John Lambert had been facing that advance with parliament’s northern troops when Oliver Cromwell came up to strike the column.',
+    what: 'The blow fell at Preston on 17 August 1648. Cromwell’s regiments attacked the royalists who stood in front of the town. Hamilton’s men were beaten there, and much of the infantry was taken prisoner inside Preston before the day ended.',
+    consequence: 'The Engager march stopped at Preston. Horse that got clear went south, but Hamilton no longer had a formed army able to continue, and Cromwell’s men held the Lancashire town. The invasion that had come down the western road was broken on 17 August.',
+  },
+  university: {
+    cause: 'The second civil war brought a Scottish army into England under James Hamilton, Duke of Hamilton, with Sir Marmaduke Langdale’s English royalists beside it. Parliament’s force in the north was John Lambert’s, and it had been giving ground before a larger host. Oliver Cromwell then crossed the hills from Yorkshire and joined the effort to catch Hamilton while the column was still strung out on the road through Lancashire.',
+    what: 'The fight was at Preston on 17 August 1648. Cromwell attacked the royalists covering the town rather than waiting for the whole Scottish army to close up. The men in front of Preston were beaten. Hamilton did not restore that front, and infantry who were still in the town were taken prisoner while other parts of his army were already beyond the river or not yet up.',
+    consequence: 'Preston was the break in Hamilton’s invasion. The horse that remained went south, and the infantry who had been meant to follow were no longer a body on the road. Cromwell could pursue, but the decision of 17 August was already made: the Engager army had failed to pass through Lancashire as a formed host, and the town stayed in parliament’s hands. The road beyond the town was a flight.',
+  },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Preston_(1648)', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/second-civil-war/preston', publisher: 'BCW Project' },
+  ],
+};
+
+export const dukeOfHamilton: EraFigure = {
+  id: 'duke_of_hamilton',
+  name: 'Duke of Hamilton',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and the BCW Project both name James Hamilton, Duke of Hamilton, as the commander of the Scottish Engager army that Oliver Cromwell defeated at Preston on 17 August 1648. Troop totals differ, so none are stated.',
+  bio: {
+    primary: 'James Hamilton, Duke of Hamilton, commanded the Scottish army that Oliver Cromwell defeated at Preston on 17 August 1648.',
+    secondary: 'Hamilton led the Engager army out of Scotland into England in the summer of 1648, with Sir Marmaduke Langdale’s royalists beside him. On 17 August Cromwell struck that march at Preston. Hamilton did not hold the town, and the invasion he had been leading failed there.',
+    university: 'The Scottish commander of this invasion was James Hamilton, Duke of Hamilton. He brought the Engager army south through Lancashire, and on 17 August 1648 he was at Preston when Oliver Cromwell attacked. The royalists in front of the town were beaten, infantry in Preston were taken, and the host he had led out of Scotland ceased to be a formed army on that road. What this life keeps is the march he commanded and the day at Preston on which it broke.',
+    },
+  sources: preston1648.sources,
+};
+
+export const marmadukeLangdale: EraFigure = {
+  id: 'marmaduke_langdale',
+  name: 'Sir Marmaduke Langdale',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and the BCW Project both name Sir Marmaduke Langdale as the English royalist commander with the Duke of Hamilton at Preston on 17 August 1648. Wikipedia’s figure of 4,000 men is not in the BCW Project narrative of the fight, so it is omitted.',
+  bio: {
+    primary: 'Sir Marmaduke Langdale commanded the English royalists who marched with Hamilton and were defeated with them at Preston on 17 August 1648.',
+    secondary: 'Langdale commanded royalists in the north of England and covered the Duke of Hamilton’s Scottish army as it came south. On 17 August 1648 he was with the men Cromwell attacked at Preston. They were beaten, and much of the infantry was taken in the town.',
+    university: 'The English royalist officer beside Hamilton on this march was Sir Marmaduke Langdale. He moved with the Engager army toward Lancashire at the head of the English royalists. On 17 August 1648 Oliver Cromwell’s attack at Preston fell on the force Langdale was with. That stand failed, and infantry were taken in the town. This life is his place with the beaten army at Preston, not the earlier skirmishes of the summer.',
+    },
+  sources: preston1648.sources,
+};
+
+export const johnLambert: EraFigure = {
+  id: 'john_lambert',
+  name: 'John Lambert',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia and the BCW Project both name John Lambert as the parliamentarian commander in the north during the Duke of Hamilton’s invasion, before Oliver Cromwell’s victory at Preston on 17 August 1648. His troop total is not the same in the two accounts, so it is omitted.',
+  bio: {
+    primary: 'John Lambert commanded parliament’s northern troops against the Duke of Hamilton before Oliver Cromwell defeated that army at Preston on 17 August 1648.',
+    secondary: 'Lambert had the parliamentarian command in the north while Hamilton’s Engagers came south. His own numbers were too small for a battle in the open, and he gave ground. Oliver Cromwell joined that northern effort, and on 17 August 1648 their side defeated Hamilton at Preston.',
+    university: 'John Lambert is the parliamentarian general who watched Hamilton’s invasion from the north before Oliver Cromwell arrived. He had been falling back before a larger Scottish army through the summer of 1648. When Cromwell came up, the attack at Preston on 17 August was made with the force Lambert had been holding together in the north. The Engagers were beaten in the town. Lambert’s part in the record is that northern command and the day it met Cromwell’s victory.',
+    },
+  sources: preston1648.sources,
+};
+
+export const preston1648Place: EraLine = {
+  id: 'preston_1648_place',
+  name: 'Preston',
+  from: '1648-08-17',
+  to: '1648-08-17',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Parliament',
+  summary: 'On 17 August 1648 Oliver Cromwell’s army defeated the Duke of Hamilton at Preston.',
+  waypoints: [{ name: 'Preston', lat: 53.7593363, lng: -2.6992717 }],
+  sources: preston1648.sources,
+};
+
+export const preston1648Links: EraLink[] = [
+  { lineId: 'preston_1648_place', eventId: 'preston_1648', at: 0 },
+];
