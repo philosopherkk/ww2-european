@@ -849,8 +849,8 @@ export const sellasia222: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Macedon', 'Sparta'],
   figures: ['cleomenes_iii', 'philopoemen'],
-  note: 'The counts belong to writers who were close to the events or well after them: the strength of the invading army is put at 29,200 men by Polybius, the king of Macedon is credited with 20,000 infantry and 1,300 cavalry on the march south, and the survival of 200 out of 6,000 Spartiates is a figure handed down by Plutarch rather than a roll call. The hills the Spartan army held are spelled Evas and Euas in the same telling, and the modern village that carries the name Sellasia stands in Laconia near the pass rather than on the heights themselves. The shorter record names no hills at all, places the fighting north of Sparta in 222 BC, and adds that Cleomenes was dead by 219 BC after an attempted revolt in Alexandria, which agrees with the flight by way of Gythium three years earlier. It also sets the reforms in 227 BC: debts cancelled, land redivided into 4,000 holdings, the Ephorate abolished, the older training restored, a longer pike issued, and the helots and perioikoi left out of the rebuilt society. Only one telling describes the fortified line across the Isthmus of Corinth and the rising at Argos that ended it, so nothing is drawn here but the battlefield itself.',
-  mapNote: 'Sellasia in Laconia, Greece, on the northern approach to Spartan territory, where the Oenous runs between two hills. The marked point is the modern village that keeps the ancient name.',
+  note: 'The counts belong to writers who were close to the events or well after them: the strength of the invading army is put at 29,200 men by Polybius, the king of Macedon is credited with 20,000 infantry and 1,300 cavalry on the march south, and the survival of 200 out of 6,000 Spartiates is a figure handed down by Plutarch rather than a roll call. The hills the Spartan army held are spelled Evas and Euas in the same telling, and the modern village that carries the name Sellasia stands in Laconia near the pass rather than on the heights themselves. The shorter record names no hills at all, places the fighting north of Sparta in 222 BC, and adds that Cleomenes was dead by 219 BC after an attempted revolt in Alexandria, which agrees with the flight by way of Gythium three years earlier. It also sets the reforms in 227 BC: debts cancelled, land redivided into 4,000 holdings, the Ephorate abolished, the older training restored, a longer pike issued, and the helots and perioikoi left out of the rebuilt society. Only one telling describes the fortified line across the Isthmus of Corinth and the rising at Argos that ended it, so Corinth and Argos are not drawn. Sparta, which fell to the Macedonian king after the battle, is the second point.',
+  mapNote: 'Sellasia, on the northern approach to Laconia, then Sparta, the city that fell to the Macedonian king after the battle in 222 BC. Sellasia is the modern village that keeps the ancient name, and Sparta is the town of Sparti.',
   levels: {
     primary: {
       cause: 'Cleomenes III of Sparta had beaten the Achaean League in battle after battle, and Aratus of Sicyon called on Antigonus III Doson of Macedon for help.',
@@ -955,13 +955,16 @@ export const philopoemen: EraFigure = {
 
 export const sellasia222Place: EraLine = {
   id: 'sellasia_222_place',
-  name: 'Sellasia',
+  name: 'Sellasia to Sparta',
   from: '-222',
   to: '-222',
   domain: 'land',
   mover: 'Macedon',
-  summary: 'Cleomenes III blocked every pass into Laconia except one and waited at Sellasia on the northern frontier of Spartan territory, where the Oenus runs between the hills of Olympus and Euas; the army that broke his line came down from the north in the summer of 222 BC and Sparta was occupied afterwards.',
-  waypoints: [{ name: 'Sellasia', lat: 37.1672318, lng: 22.4158544 }],
+  summary: 'Cleomenes III waited at Sellasia on the northern frontier of Laconia in the summer of 222 BC. Antigonus broke that line and Sparta then fell to the Macedonian king.',
+  waypoints: [
+    { name: 'Sellasia', lat: 37.1672318, lng: 22.4158544 },
+    { name: 'Sparta', lat: 37.0744494, lng: 22.4301778 },
+  ],
   sources: sellasia222.sources,
 };
 
@@ -1045,6 +1048,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
 
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'sellasia_222_place', eventId: 'sellasia_222', at: 0 },
+  { lineId: 'sellasia_222_place', eventId: 'sellasia_222', at: 1 },
   { lineId: 'athens_307_place', eventId: 'athens_307', at: 0 },
   { lineId: 'beneventum_275_place', eventId: 'beneventum_275', at: 0 },
   { lineId: 'asculum_279_place', eventId: 'asculum_279', at: 0 },

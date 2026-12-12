@@ -785,14 +785,26 @@ const roundSixteen: EraEpisode = {
   links: [],
 };
 
+const battleOfAchelous917Place: EraLine = {
+  id: 'battle_of_achelous_917_place',
+  name: 'Pomorie',
+  from: '0917',
+  to: '0917',
+  domain: 'land',
+  mover: 'Bulgarian Empire',
+  summary: 'In 917 a Byzantine fleet put an army ashore near Pomorie, and Simeon broke that force beside the town. A village to the north is not marked.',
+  waypoints: [{ name: 'Pomorie', lat: 42.5684133, lng: 27.6167754 }],
+  sources: battleOfAchelous917.sources,
+};
+
 const roundSeventeen: EraEpisode = {
   id: 'achelous-917',
   title: 'The Battle of Achelous',
   monthLabel: 'Year 917',
   events: [battleOfAchelous917],
-  lines: [],
+  lines: [battleOfAchelous917Place],
   figures: [simeonI],
-  links: [],
+  links: [{ lineId: 'battle_of_achelous_917_place', eventId: 'battle_of_achelous_917', at: 0 }],
 };
 
 const siegeOfConstantinople626Place: EraLine = {
