@@ -115,6 +115,7 @@ import {
   anLushan,
   battleOfArdabil730,
   councilOfNicaea787,
+  irene,
   alfredLondon886,
   battleOfEllendun825,
   cluny910,
@@ -789,14 +790,27 @@ const roundSixteen: EraEpisode = {
   links: [],
 };
 
+const achelous917Place: EraLine = {
+  id: 'achelous_917_place',
+  name: 'Pomorie',
+  from: '0917',
+  to: '0917',
+  domain: 'land',
+  mover: 'Bulgarian Empire',
+  routeKind: 'site',
+  summary: 'In 917 Simeon’s Bulgarians defeated a Byzantine army near Pomorie on the Black Sea.',
+  waypoints: [{ name: 'Pomorie', lat: 42.5684133, lng: 27.6167754 }],
+  sources: battleOfAchelous917.sources,
+};
+
 const roundSeventeen: EraEpisode = {
   id: 'achelous-917',
   title: 'The Battle of Achelous',
   monthLabel: 'Year 917',
   events: [battleOfAchelous917],
-  lines: [],
+  lines: [achelous917Place],
   figures: [simeonI],
-  links: [],
+  links: [{ lineId: 'achelous_917_place', eventId: 'battle_of_achelous_917', at: 0 }],
 };
 
 const siegeOfConstantinople626Place: EraLine = {
@@ -1378,14 +1392,27 @@ const roundFortyThree: EraEpisode = {
   links: [{ lineId: 'saint_clair_911_place', eventId: 'saint_clair_911', at: 0 }],
 };
 
+const hughCapet987Place: EraLine = {
+  id: 'hugh_capet_987_place',
+  name: 'Noyon',
+  from: '0987',
+  to: '0987',
+  domain: 'land',
+  mover: 'France',
+  routeKind: 'site',
+  summary: 'In 987 Hugh Capet was crowned king of the Franks at Noyon.',
+  waypoints: [{ name: 'Noyon', lat: 49.5805561, lng: 3.0000288 }],
+  sources: hughCapet987.sources,
+};
+
 const roundFortyFour: EraEpisode = {
   id: 'hugh-capet-987',
   title: 'Hugh Capet Becomes King',
   monthLabel: 'Year 987',
   events: [hughCapet987],
-  lines: [],
+  lines: [hughCapet987Place],
   figures: [hughCapet],
-  links: [],
+  links: [{ lineId: 'hugh_capet_987_place', eventId: 'hugh_capet_987', at: 0 }],
 };
 
 const paris845Place: EraLine = {
@@ -1549,14 +1576,27 @@ const roundFiftyOne: EraEpisode = {
   links: [{ lineId: 'ardabil_730_place', eventId: 'battle_of_ardabil_730', at: 0 }],
 };
 
+const nicaea787Place: EraLine = {
+  id: 'nicaea_787_place',
+  name: 'Nicaea',
+  from: '0787',
+  to: '0787',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  routeKind: 'site',
+  summary: 'In 787 Empress Irene’s council met at Nicaea, the city now called İznik, and restored the veneration of icons.',
+  waypoints: [{ name: 'İznik', lat: 40.4303445, lng: 29.7223732 }],
+  sources: councilOfNicaea787.sources,
+};
+
 const roundFiftyTwo: EraEpisode = {
   id: 'nicaea-787',
   title: 'The Council of Nicaea',
   monthLabel: 'Year 787',
   events: [councilOfNicaea787],
-  lines: [],
-  figures: [],
-  links: [],
+  lines: [nicaea787Place],
+  figures: [irene],
+  links: [{ lineId: 'nicaea_787_place', eventId: 'council_of_nicaea_787', at: 0 }],
 };
 
 const london886Place: EraLine = {
@@ -1882,14 +1922,17 @@ const roundSixtySix: EraEpisode = {
 
 const heian794Place: EraLine = {
   id: 'heian_794_place',
-  name: 'Kyoto',
+  name: 'Nagaoka to Kyoto',
   from: '0794',
   to: '0794',
   domain: 'land',
   mover: 'Japan',
-  routeKind: 'site',
-  summary: 'In 794 the Japanese court settled at Kyoto, and the Heian period began.',
-  waypoints: [{ name: 'Kyoto', lat: 35.0115754, lng: 135.7681441 }],
+  routeKind: 'march',
+  summary: 'In 794 the Japanese court moved from Nagaoka to Kyoto, and the Heian period began.',
+  waypoints: [
+    { name: 'Nagaoka', lat: 34.9265292, lng: 135.6953718 },
+    { name: 'Kyoto', lat: 35.0115754, lng: 135.7681441 },
+  ],
   sources: heian794.sources,
 };
 
@@ -1900,7 +1943,10 @@ const roundSixtySeven: EraEpisode = {
   events: [heian794],
   lines: [heian794Place],
   figures: [],
-  links: [{ lineId: 'heian_794_place', eventId: 'heian_794', at: 0 }],
+  links: [
+    { lineId: 'heian_794_place', eventId: 'heian_794', at: 0 },
+    { lineId: 'heian_794_place', eventId: 'heian_794', at: 1 },
+  ],
 };
 
 const cairo969Place: EraLine = {

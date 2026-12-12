@@ -1659,7 +1659,7 @@ export const battleOfAchelous917: EraEvent = {
   countries: ['Bulgarian Empire', 'Byzantine Empire'],
   figures: ['simeon_i'],
   note: 'Both pages put the battle in 917 near Pomorie on the Bulgarian Black Sea, after a Byzantine fleet landed Leo Phocas at Anchialos, and both give the victory to the Bulgarian ruler, spelled Simeon in one page and Symeon in the other. The longer page dates the morning to 20 August, sets the fight on the Achelous near the fortress Tuthom, and names a village eight kilometres north of Anchialus, which it calls modern Pomorie. The Byzantine general is Phokas in that page and Phocas in the other. The day, the river, and the village are not in both.',
-  mapNote: 'Both accounts put the fighting of 917 near Pomorie on the Bulgarian Black Sea. One alone names a river and a village north of the town, so the field itself is not marked.',
+  mapNote: 'Pomorie, on the Bulgarian Black Sea, where Simeon defeated the Byzantine army in 917.',
   levels: {
     primary: {
       cause: 'In 917 Bulgaria and Byzantium were at war again. A Byzantine army came ashore on the Black Sea, and the Bulgarian ruler Simeon brought his own army down to meet it.',
@@ -2978,8 +2978,8 @@ export const hughCapet987: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['France'],
   figures: ['hugh_capet'],
-  note: 'The royal life dates a crowning on 1 June 987 at Noyon and another on 3 July 987 at Paris, and it says he was elected successor of Louis V. The chronology gives the year 987, the death of Louis V, the last Carolingian king of the West Franks, and Hugh Capet as the first Capetian king of France, without a town or a day. The days, the election, and the two towns stay out of the year.',
-  mapNote: 'Hugh Capet succeeded Louis V as king of the Franks in 987.',
+  note: 'The royal life dates a crowning on 1 June 987 at Noyon and another on 3 July 987 at Paris, and it says he was elected successor of Louis V. The Catholic Encyclopedia crowns him at Noyon on 3 July 987. The chronology gives the year 987, the death of Louis V, the last Carolingian king of the West Franks, and Hugh Capet as the first Capetian king of France, without a town or a day. The days are not shared, so the year alone is kept. Paris is named only in the life, so it is not a second point.',
+  mapNote: 'Noyon, where Hugh Capet was crowned king of the Franks in 987.',
   levels: {
     primary: {
       cause: 'In 987 Louis V, the last Carolingian king of the West Franks, died, and the crown passed on.',
@@ -3000,6 +3000,7 @@ export const hughCapet987: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Hugh_Capet', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    { url: 'https://www.newadvent.org/cathen/07515c.htm', publisher: 'Catholic Encyclopedia' },
   ],
 };
 
@@ -3391,9 +3392,9 @@ export const councilOfNicaea787: EraEvent = {
   kind: 'diplomacy',
   fronts: ['anatolia_and_levant'],
   countries: ['Byzantine Empire'],
-  figures: [],
-  note: 'The council page assembles the meeting in 787 at Nicaea, equates that city with present-day İznik in Bursa, and names Constantine VI beside Irene, with Tarasios presiding. It also names Leo III and the Council of Hieria. The chronology dates 787, names Empress Irene as the person who brought the council about, and says icons may be revered and venerated but not worshipped. İznik, Constantine, Tarasios, Leo III, Hieria, and the refusal of worship stay out of the year.',
-  mapNote: 'Nicaea, where Empress Irene’s council in 787 restored the veneration of icons.',
+  figures: ['irene'],
+  note: 'The council page assembles the meeting in 787 at Nicaea, equates that city with present-day İznik in Bursa, and names Constantine VI beside Irene, with Tarasios presiding. It also names Leo III and the Council of Hieria. The chronology dates 787, names Empress Irene as the person who brought the council about, and says icons may be revered and venerated but not worshipped. Constantine, Tarasios, Leo III, Hieria, and the refusal of worship stay out of the year. The İslâm Ansiklopedisi calls İznik the Turkish form of Nikaia and records that the city hosted the seventh ecumenical council in 787. The chronology does not use the modern name, so the year keeps Nicaea.',
+  mapNote: 'İznik, the town where Nicaea stood, and where Irene’s council in 787 restored the veneration of icons.',
   levels: {
     primary: {
       cause: 'In 787 Empress Irene brought a council to Nicaea to settle whether Byzantine churches might venerate icons.',
@@ -3420,9 +3421,36 @@ export const councilOfNicaea787: EraEvent = {
       url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
       publisher: 'Encyclopedia.com',
     },
+    {
+      url: 'https://islamansiklopedisi.org.tr/iznik',
+      publisher: 'TDV İslâm Ansiklopedisi',
+    },
   ],
 };
 
+export const irene: EraFigure = {
+  id: 'irene',
+  name: 'Irene',
+  role: 'ruler',
+  country: 'Byzantine Empire',
+  allegiance: 'Byzantine Empire',
+  note: 'The council page and the chronology name Empress Irene as the person who brought the council of 787 at Nicaea, and the İslâm Ansiklopedisi records her initiative behind that meeting. The chronology alone gives her regency from 780, a forced retirement in 790, the blinding of Constantine VI in 797, and her deposition in 802. Those later scenes stay out of the life.',
+  bio: {
+    primary: 'Irene was the Byzantine empress who summoned the council that met at Nicaea in 787. The bishops restored the veneration of icons.',
+    secondary: 'Holy images had been kept out of Byzantine churches when Irene used her authority to call the bishops together. Nicaea was the city of that gathering in 787, and the ruling put icons back into the churches as objects of honour. The life is that summons and that restoration. Later struggles over the throne are a different story.',
+    university: 'Irene stands as the ruler who reopened the question of icons for the Byzantine church. In 787 she caused a council to sit at Nicaea, and the meeting decided that holy images might be venerated again. What the life keeps is that decision and the empress who obtained it. Years of regency, a forced withdrawal, and harm to her son belong to other seasons of her reign. The council is the act that defines her: a sovereign who brought bishops to Nicaea and left the churches free to honour icons once the session had closed.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Second_Council_of_Nicaea',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
 
 export const alfredLondon886: EraEvent = {
   id: 'alfred_london_886',
@@ -4083,8 +4111,8 @@ export const heian794: EraEvent = {
   fronts: ['asia'],
   countries: ['Japan'],
   figures: [],
-  note: 'The period page says the Heian period began in 794 after the capital moved to Heian-kyō, which it calls modern Kyoto, and it names Emperor Kanmu. The chronology says that in 794 the imperial court was moved to Kyoto, the traditional start of the Heian period, and it does not name an emperor. The personal name and the spelling Heian-kyō stay out of the retelling, which keeps the settlement at Kyoto in 794 and the opening of the Heian period.',
-  mapNote: 'Kyoto, where the Japanese court settled in 794, the year the Heian period begins.',
+  note: 'The period page says the Heian period began in 794 after the capital moved to Heian-kyō, which it calls modern Kyoto, and it names Emperor Kanmu. It also orders a first move to Nagaoka-kyō and a second move to Heian. A survey of the Heian age dates 794 to the move from Nagaoka to the site of modern Kyoto. The chronology says that in 794 the imperial court was moved to Kyoto, the traditional start of the Heian period, and it does not name an emperor or Nagaoka. The personal name and the spelling Heian-kyō stay out of the retelling, which keeps the settlement at Kyoto in 794 and the opening of the Heian period.',
+  mapNote: 'Nagaoka, which the court left in 794, and Kyoto, where that move opened the Heian period.',
   levels: {
     primary: {
       cause: 'Japan’s court still needed a lasting home after earlier changes of seat. In 794 that home was placed at Kyoto.',
@@ -4105,6 +4133,7 @@ export const heian794: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Heian_period', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+    { url: 'https://www.educationaboutasia.org/article/id/679/', publisher: 'Education About Asia' },
   ],
 };
 
