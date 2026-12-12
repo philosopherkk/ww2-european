@@ -1633,18 +1633,28 @@ export const chartresPoitiers1356Links: EraLink[] = [
 
 export const aljubarrota1385Place: EraLine = {
   id: 'aljubarrota_1385_place',
-  name: 'Aljubarrota',
+  name: 'Leiria to Alcobaça',
   from: '1385-08-14',
   to: '1385-08-14',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Portugal',
-  summary: 'On 14 August 1385 the Portuguese defeated King John I of Castile at Aljubarrota.',
-  waypoints: [{ name: 'Aljubarrota', lat: 39.5663818, lng: -8.9305256 }],
-  sources: aljubarrota1385.sources,
+  summary: 'On 14 August 1385 the Portuguese defeated King John I of Castile at Aljubarrota, on the road between Leiria and Alcobaça.',
+  waypoints: [
+    { name: 'Leiria', lat: 39.7437902, lng: -8.8071119 },
+    { name: 'Aljubarrota', lat: 39.5663818, lng: -8.9305256 },
+    { name: 'Alcobaça', lat: 39.5519199, lng: -8.9763396 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Aljubarrota', publisher: 'Wikipedia' },
+    { url: 'https://fundacao-aljubarrota.pt/entry-panel/', publisher: 'Fundação Batalha de Aljubarrota' },
+  ],
 };
 
 export const aljubarrota1385Links: EraLink[] = [
   { lineId: 'aljubarrota_1385_place', eventId: 'aljubarrota_1385', at: 0 },
+  { lineId: 'aljubarrota_1385_place', eventId: 'aljubarrota_1385', at: 1 },
+  { lineId: 'aljubarrota_1385_place', eventId: 'aljubarrota_1385', at: 2 },
 ];
 
 export const varna1444: EraEvent = {
@@ -3609,19 +3619,25 @@ const canterburyLondon1460Links: EraLink[] = [
 
 const wakefield1460Place: EraLine = {
   id: 'wakefield_1460_place',
-  name: 'Wakefield',
+  name: 'Wakefield to York',
   from: '1460-12',
   to: '1460-12',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'England',
-  summary: 'In December 1460 a Lancastrian army defeated Richard, Duke of York, at Wakefield, and York was killed.',
-  waypoints: [{ name: 'Wakefield', lat: 53.6829541, lng: -1.4967286 }],
+  summary: 'In December 1460 a Lancastrian army defeated Richard, Duke of York, at Wakefield, the Earl of Salisbury was taken on to Pontefract, and the heads of the dead were set up at York.',
+  waypoints: [
+    { name: 'Wakefield', lat: 53.6829541, lng: -1.4967286 },
+    { name: 'Pontefract', lat: 53.6917422, lng: -1.3105722 },
+    { name: 'York', lat: 53.9590555, lng: -1.0815361 },
+  ],
   sources: wakefield1460.sources,
 };
 
 const wakefield1460Links: EraLink[] = [
   { lineId: 'wakefield_1460_place', eventId: 'wakefield_1460', at: 0 },
+  { lineId: 'wakefield_1460_place', eventId: 'wakefield_1460', at: 1 },
+  { lineId: 'wakefield_1460_place', eventId: 'wakefield_1460', at: 2 },
 ];
 
 export const LATE_MEDIEVAL_ROUND18_EVENTS: EraEvent[] = [
@@ -4323,3 +4339,80 @@ export const LATE_MEDIEVAL_ROUND20_LINES: EraLine[] = [
 export const LATE_MEDIEVAL_ROUND20_LINKS: EraLink[] = [
   ...londonStAlbans1455Links, ...newcastleDrayton1459Links, ...mortimersCross1461Links,
 ];
+
+const hexham1464: EraEvent = {
+  id: 'hexham_1464',
+  date: '1464-05-15',
+  precision: 'day',
+  title: 'Battle of Hexham',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['john_neville_montagu', 'duke_of_somerset'],
+  note: 'Wikipedia says the rebel leaders were executed, and names Henry Beaufort, Duke of Somerset, among them. History of War says Somerset was captured in the pursuit and beheaded. The shared result is that he was captured and put to death. Linnels Bridge and the Devil’s Water are on the Wikipedia page only. Bywell Castle and a later execution at Newcastle are on the History of War page only. Wikipedia gives a Yorkist strength the other page does not, so no figure is stated.',
+  mapNote: 'On 15 May 1464 John Neville, Lord Montagu, defeated Henry Beaufort, Duke of Somerset, at Hexham in Northumberland, and Somerset was captured and put to death.',
+  levels: {
+    primary: {
+      cause: 'Henry Beaufort, Duke of Somerset, led Lancastrian soldiers in Northumberland, and John Neville, Lord Montagu, brought a Yorkist army to meet them.',
+      what: 'On 15 May 1464 Montagu’s soldiers defeated Somerset’s army at Hexham. Somerset was captured and put to death.',
+      consequence: 'The Yorkists held the ground at Hexham, the Lancastrian army was beaten, and Somerset did not survive his capture.',
+    },
+    secondary: {
+      cause: 'Somerset carried a Lancastrian force into Northumberland and gathered men there for a fresh trial of arms. Montagu, serving the Yorkist king, marched to stop that force before it could settle. Hexham was the town where the two bodies of soldiers came face to face, Somerset commanding one and Montagu the other.',
+      what: 'The collision fell on 15 May 1464. Montagu’s Yorkists broke Somerset’s line at Hexham and drove the Lancastrians from the ground. In the pursuit Somerset was taken. He was then put to death, so the duke who had led the army did not leave Northumberland alive.',
+      consequence: 'Hexham ended with a Yorkist army in possession and a Lancastrian captain dead after capture. Somerset’s soldiers had been scattered. Montagu’s success removed the noble who had headed that northern effort, and the field stayed with the side that had won it.',
+    },
+    university: {
+      cause: 'The northern war of the 1460s still had a Lancastrian captain in Henry Beaufort when Montagu came against him. Somerset’s soldiers were operating in Northumberland, and the Yorkist answer was to fight them rather than leave that country in their hands. Hexham became the meeting place because Montagu chose to bring his men onto the Lancastrian position instead of waiting farther off. That choice of ground brought the armies together.',
+      what: '15 May 1464 is the day of the rout. Montagu directed the attack at Hexham. Somerset’s order gave way, and the men he had posted beside the town fled. Pursuit caught the duke himself. Death followed the capture, so his command ended on the same morning the line had broken, with the Yorkist soldiers still standing on the ground they had won. The flight did not save the duke.',
+      consequence: 'What remained after the rout was a Yorkist hold on Hexham and a Lancastrian leadership stripped of Somerset. His death after capture meant the army he had brought into Northumberland no longer had its duke. Montagu left the ground as the winning captain. Later gifts and later castles belong to other weeks. The day’s settlement is the beaten host and the dead duke. Nothing restored him to command.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Hexham', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_hexham.html', publisher: 'History of War' },
+  ],
+};
+
+const johnNevilleMontagu: EraFigure = {
+  id: 'john_neville_montagu',
+  name: 'John Neville, Lord Montagu',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'York',
+  note: 'Wikipedia calls him John Neville, later 1st Marquess of Montagu. History of War calls him John Neville, Lord Montagu, and also spells the title Montague once. Both place him in command of the Yorkists at Hexham on 15 May 1464. The earldom of Northumberland granted on 27 May is on the History of War page only.',
+  bio: {
+    primary: 'John Neville, Lord Montagu, commanded the Yorkist army that on 15 May 1464 defeated the Duke of Somerset at Hexham, where Somerset was captured and put to death.',
+    secondary: 'Montagu was the Yorkist captain who took the field at Hexham against Henry Beaufort, Duke of Somerset. On 15 May 1464 his soldiers broke the Lancastrian line and scattered it. Somerset was caught in the pursuit and put to death. Montagu’s part is that command, that victory, and the capture which ended the duke’s life.',
+    university: 'John Neville is the lord who headed the winning side at Hexham. Somerset had brought Lancastrian soldiers into Northumberland, and Neville met them there on 15 May 1464. The attack he directed broke their order. Flight followed, and the duke was taken and killed. Neville’s reward later in the month, and any new title, is a sequel this life does not carry. What belongs here is the captain who fought at Hexham and left Somerset dead.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Hexham', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_hexham.html', publisher: 'History of War' },
+  ],
+};
+
+const hexham1464Place: EraLine = {
+  id: 'hexham_1464_place',
+  name: 'Hexham',
+  from: '1464-05-15',
+  to: '1464-05-15',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'England',
+  summary: 'On 15 May 1464 John Neville, Lord Montagu, defeated Henry Beaufort, Duke of Somerset, at Hexham, and Somerset was captured and put to death.',
+  waypoints: [{ name: 'Hexham', lat: 54.971478, lng: -2.1017927 }],
+  sources: hexham1464.sources,
+};
+
+const hexham1464Links: EraLink[] = [
+  { lineId: 'hexham_1464_place', eventId: 'hexham_1464', at: 0 },
+];
+
+export const LATE_MEDIEVAL_ROUND21_EVENTS: EraEvent[] = [hexham1464];
+
+export const LATE_MEDIEVAL_ROUND21_FIGURES: EraFigure[] = [johnNevilleMontagu, dukeOfSomerset];
+
+export const LATE_MEDIEVAL_ROUND21_LINES: EraLine[] = [hexham1464Place];
+
+export const LATE_MEDIEVAL_ROUND21_LINKS: EraLink[] = [...hexham1464Links];

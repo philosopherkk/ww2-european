@@ -79,6 +79,10 @@ import {
   LATE_MEDIEVAL_ROUND20_FIGURES,
   LATE_MEDIEVAL_ROUND20_LINES,
   LATE_MEDIEVAL_ROUND20_LINKS,
+  LATE_MEDIEVAL_ROUND21_EVENTS,
+  LATE_MEDIEVAL_ROUND21_FIGURES,
+  LATE_MEDIEVAL_ROUND21_LINES,
+  LATE_MEDIEVAL_ROUND21_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -485,6 +489,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND20_LINES,
       figures: LATE_MEDIEVAL_ROUND20_FIGURES,
       links: LATE_MEDIEVAL_ROUND20_LINKS,
+    },
+    {
+      id: 'hexham-1464',
+      title: 'The Yorkist victory at Hexham',
+      monthLabel: 'May 1464',
+      events: LATE_MEDIEVAL_ROUND21_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND21_LINES,
+      figures: LATE_MEDIEVAL_ROUND21_FIGURES,
+      links: LATE_MEDIEVAL_ROUND21_LINKS,
     },
   ] as EraEpisode[],
 };
