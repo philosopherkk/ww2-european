@@ -3811,7 +3811,7 @@ export const stirlingBridge1297: EraEvent = {
   fronts: ["british_isles"],
   countries: ["Scotland", "England"],
   figures: ["william_wallace"],
-  note: "The battle narrative dates the fight to 11 September 1297 and names Andrew Moray with Wallace, and John de Warenne and Hugh de Cressingham on the English side. It places the fight near Stirling on the River Forth. The year list calls Wallace a Scottish noble and says his army defeated an English force at the Battle of Stirling Bridge, with no day and no second Scottish captain. The September day, Moray, Warenne, and Cressingham are not in both. The year used is 1297.",
+  note: "The battle narrative dates the fight to 11 September 1297 and names Andrew Moray with Wallace, and John de Warenne and Hugh de Cressingham on the English side. It places the fight near Stirling on the River Forth, and says Wallace joined Moray near Dundee and they marched to Stirling. British Battles says Wallace abandoned a siege of Dundee and marched south, and that the armies met just north of Stirling. The year list calls Wallace a Scottish noble and says his army defeated an English force at the Battle of Stirling Bridge, with no day and no second Scottish captain, and it does not name Dundee. The September day, Moray, Warenne, Cressingham, and troop numbers are not in both. The year used is 1297.",
   mapNote: "Stirling is the town of the Battle of Stirling Bridge, where William Wallace defeated an English force in 1297.",
   levels: {
     primary: {
@@ -3833,6 +3833,7 @@ export const stirlingBridge1297: EraEvent = {
   sources: [
     { url: "https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+    { url: "https://www.britishbattles.com/scottish-war-of-independence/battle-of-stirling-bridge/", publisher: "British Battles" },
   ],
 };
 
@@ -3863,7 +3864,7 @@ export const falkirk1298: EraEvent = {
   fronts: ["british_isles"],
   countries: ["England", "Scotland"],
   figures: [],
-  note: "The battle narrative dates the fight to 22 July 1298, names William Wallace as the Scottish leader, and says he resigned as Guardian of Scotland soon after. The year list says Edward I sent another army against the Scots, who were defeated at the Battle of Falkirk, and it gives no day and no Scottish captain. The July day, Wallace, and the resignation are not in both. The year used is 1298. This is not the battle of 1746.",
+  note: "The battle narrative dates the fight to 22 July 1298, names William Wallace as the Scottish leader, and says he resigned as Guardian of Scotland soon after. It gives the English advance as an assembly at Roxburgh, then Kirkliston, then Linlithgow, then the fight at Falkirk. British Battles gives the same order: a review at Roxburgh, a halt at Kirkliston, then Linlithgow, then the attack at Falkirk. The year list says Edward I sent another army against the Scots, who were defeated at the Battle of Falkirk, and it gives no day, no Scottish captain, and none of those earlier towns. The July day, Wallace, the resignation, and Torwood are not in both. The year used is 1298. This is not the battle of 1746.",
   mapNote: "Falkirk is the Scottish town where Edward I’s army defeated the Scots in 1298, so the point sits on that town.",
   levels: {
     primary: {
@@ -3885,6 +3886,7 @@ export const falkirk1298: EraEvent = {
   sources: [
     { url: "https://en.wikipedia.org/wiki/Battle_of_Falkirk_(1298)", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
+    { url: "https://www.britishbattles.com/scottish-war-of-independence/battle-of-falkirk/", publisher: "British Battles" },
   ],
 };
 
@@ -4127,5 +4129,38 @@ export const muizzAlDin: EraFigure = {
   sources: [
     { url: "https://en.wikipedia.org/wiki/First_Battle_of_Tarain", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const skyHill1079: EraEvent = {
+  id: "sky_hill_1079",
+  date: "1079",
+  precision: "year",
+  title: "Battle of Sky Hill",
+  kind: "battle",
+  fronts: ["british_isles"],
+  countries: ["Isle of Man"],
+  figures: [],
+  note: "The battle narrative dates the fight to 1079 at Sky Hill, about one mile west of Ramsey on the Isle of Man, and names Godred Crovan, who took the island from Fingal Godredson on a third invasion. The year list says that on their third attempt Norse invaders captured the Isle of Man from Celtic defenders at the Battle of Sky Hill. Ramsey, the mile, Godred Crovan, Fingal, the word Viking, and the word Celtic are not in both. The year used is 1079.",
+  levels: {
+    primary: {
+      cause: "In 1079 Norse fighters made a third attempt to take the Isle of Man, and the fight was at Sky Hill.",
+      what: "Those Norse invaders captured the Isle of Man at the Battle of Sky Hill on that third attempt.",
+      consequence: "The Isle of Man was in Norse hands after Sky Hill, and the capture of 1079 left them holding the island.",
+    },
+    secondary: {
+      cause: "Sea-borne Norsemen still wanted the Isle of Man when the season of 1079 began. Two earlier landings had failed. Sky Hill became the slope on which a renewed effort would be settled. The men who came were Norsemen. The island’s occupants had to answer them there. No register of hulls is needed to explain the return. What brought them was the decision to master that island before the year ran out.",
+      what: "Occupation followed the clash on the slope. The island passed to the newcomers at Sky Hill, and resistance there did not keep them out. Seizure, rather than a tribute left with the old holders, was the outcome of 1079. They had carried the effort through until the Isle of Man changed masters.",
+      consequence: "Once the shore had yielded, mastery of the Isle of Man rested with the newcomers who had won at Sky Hill. The holders who had kept it no longer commanded that ground. A wider clearance of every neighbouring isle is not required to name the result. What 1079 produced was the island taken, and Norse authority standing where another power had stood.",
+    },
+    university: {
+      cause: "The Isle of Man still lay open to a Norse challenge when the campaigning season of 1079 forced the question on a hillside called Sky Hill. Intruders from overseas had already been turned away twice. They treated a further landing as the trial that would decide the island, and they would not break it off. The stake was which party would leave as master of that shore. Nothing short of the island satisfied the purpose they had set. Hulls in the crossing are not numbered. The decision is their attack on Sky Hill, kept up through that year until the Isle of Man could be claimed.",
+      what: "Resistance at Sky Hill ended in loss for the men who had held the Isle of Man. The intruders entered into possession in 1079, and the island passed to them. Days inside the year stay aside. What the operation produced was possession, completed in that year and left in Norse hands. Gates and towers are not catalogued, because the fight was a hillside collision rather than a siege of a walled port. The island alone is the prize that changed hands.",
+      consequence: "Command of the Isle of Man rested with the Norse intruders once Sky Hill had gone against its defenders. Another government no longer held the island. Later voyages along the same sea roads are a sequel, not the result this year must carry. The result is the Isle of Man in Norse possession after 1079, the island having changed masters under the attack they had pressed on Sky Hill. Neighbours who watched the fall are not named. The island’s new masters are what the year leaves behind.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Skyhill", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
 };

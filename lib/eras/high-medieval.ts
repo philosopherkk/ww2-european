@@ -136,6 +136,7 @@ import {
   ani1064,
   muizzAlDin,
   rugen1169,
+  skyHill1079,
   tarain1191,
   valdemarI,
 } from '@/lib/eras/fill-high-medieval';
@@ -1150,33 +1151,51 @@ const tripoli1289Point: { line: EraLine; links: EraEpisode['links'] } = {
 const stirlingBridge1297Point: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
     id: 'stirling_bridge_1297_place',
-    name: 'Stirling',
+    name: 'Dundee to Stirling',
     from: '1297',
     to: '1297',
     domain: 'land',
-    routeKind: 'site',
+    routeKind: 'march',
     mover: 'Scotland',
-    summary: 'In 1297 William Wallace defeated an English force at the Battle of Stirling Bridge.',
-    waypoints: [{ name: 'Stirling', lat: 56.1181242, lng: -3.9360012 }],
+    summary:
+      'In 1297 William Wallace left Dundee and defeated an English force at Stirling.',
+    waypoints: [
+      { name: 'Dundee', lat: 56.4605938, lng: -2.97019 },
+      { name: 'Stirling', lat: 56.1181242, lng: -3.9360012 },
+    ],
     sources: stirlingBridge1297.sources,
   },
-  links: [{ lineId: 'stirling_bridge_1297_place', eventId: 'stirling_bridge_1297', at: 0 }],
+  links: [
+    { lineId: 'stirling_bridge_1297_place', eventId: 'stirling_bridge_1297', at: 0 },
+    { lineId: 'stirling_bridge_1297_place', eventId: 'stirling_bridge_1297', at: 1 },
+  ],
 };
 
 const falkirk1298Point: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
     id: 'falkirk_1298_place',
-    name: 'Falkirk',
+    name: 'Roxburgh to Falkirk',
     from: '1298',
     to: '1298',
     domain: 'land',
-    routeKind: 'site',
+    routeKind: 'march',
     mover: 'England',
-    summary: 'In 1298 Edward I’s English army defeated the Scots at Falkirk.',
-    waypoints: [{ name: 'Falkirk', lat: 55.9991959, lng: -3.784376 }],
+    summary:
+      'In 1298 Edward I’s army went from Roxburgh to Kirkliston, then to Linlithgow, and defeated the Scots at Falkirk.',
+    waypoints: [
+      { name: 'Roxburgh', lat: 55.5685529, lng: -2.4781358 },
+      { name: 'Kirkliston', lat: 55.9560901, lng: -3.4019208 },
+      { name: 'Linlithgow', lat: 55.977167, lng: -3.6006234 },
+      { name: 'Falkirk', lat: 55.9991959, lng: -3.784376 },
+    ],
     sources: falkirk1298.sources,
   },
-  links: [{ lineId: 'falkirk_1298_place', eventId: 'falkirk_1298', at: 0 }],
+  links: [
+    { lineId: 'falkirk_1298_place', eventId: 'falkirk_1298', at: 0 },
+    { lineId: 'falkirk_1298_place', eventId: 'falkirk_1298', at: 1 },
+    { lineId: 'falkirk_1298_place', eventId: 'falkirk_1298', at: 2 },
+    { lineId: 'falkirk_1298_place', eventId: 'falkirk_1298', at: 3 },
+  ],
 };
 
 const bari1071Point: { line: EraLine; links: EraEpisode['links'] } = {
@@ -1877,6 +1896,15 @@ export const HIGH_MEDIEVAL = {
       lines: [tarain1191Point.line],
       figures: [muizzAlDin],
       links: tarain1191Point.links,
+    },
+    {
+      id: 'sky-hill-1079',
+      title: 'Battle of Sky Hill',
+      monthLabel: '1079',
+      events: [skyHill1079],
+      lines: [],
+      figures: [],
+      links: [],
     },
   ] as EraEpisode[],
 };
