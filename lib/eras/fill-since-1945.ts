@@ -3892,6 +3892,153 @@ export const hosniMubarak: EraFigure = {
   sources: cairo2011.sources,
 };
 
+export const lisbon1974: EraEvent = {
+  id: 'lisbon_1974',
+  date: '1974-04-25',
+  precision: 'day',
+  title: 'The Carnation Revolution in Lisbon',
+  kind: 'rising',
+  fronts: ['iberia'],
+  countries: ['Portugal'],
+  figures: ['antonio_de_spinola'],
+  note: 'Wikipedia says Caetano took refuge at the headquarters of the Lisbon military police in the Largo do Carmo and was pressed to cede power to Spínola. The BBC says tanks entered the centre of Lisbon and that General Spinola, spelled Antoniio de Spinola on that page, received the prime minister’s surrender. Wikipedia places his earlier dismissal in the Guinea command. The BBC says he was sacked as deputy armed forces minister. A civilian death count is on the BBC page only, so it is not used above. The Salazar Bridge, the airport, and the broadcast stations are on the BBC page and are not a second town.',
+  mapNote: 'Lisbon, where rebel troops entered on 25 April 1974 and Marcelo Caetano surrendered power to António de Spínola.',
+  levels: {
+    primary: {
+      cause: 'Portugal had lived nearly fifty years under the Estado Novo, and officers opposed to that dictatorship prepared a coup.',
+      what: 'On 25 April 1974 their troops took Lisbon, and Prime Minister Marcelo Caetano surrendered power to António de Spínola.',
+      consequence: 'The dictatorship ended, and crowds in Lisbon put carnations on the soldiers who had carried out the coup.',
+    },
+    secondary: {
+      cause: 'The Estado Novo still governed Portugal in 1974, nearly fifty years after dictatorship had shut ordinary politics. Colonial wars in Africa had dragged on, and many officers no longer believed those campaigns could be won by force alone. Marcelo Caetano was prime minister. The Armed Forces Movement prepared to remove his cabinet. The motive was that long authoritarian rule and the African wars, not a street quarrel that began at dawn.',
+      what: 'Before sunrise on 25 April 1974 the Movement of the Armed Forces sent troops into Lisbon and took hold of the capital. Marcelo Caetano had sheltered with ministers at a military-police barracks, and there he gave up his office. António de Spínola received that surrender. By morning the rebels, not the old cabinet, controlled the city.',
+      consequence: 'The Estado Novo was finished. People came into the streets of Lisbon and pressed carnations onto uniforms. The day became known as the Carnation Revolution. A junta under Spínola was to manage the passage toward elections. The closed regime that had lasted nearly fifty years did not survive the morning.',
+    },
+    university: {
+      cause: 'What fell was a political order older than Caetano’s own premiership. Portugal had been a dictatorship for nearly fifty years, under the name Estado Novo, and Marcelo Caetano was the prime minister who still headed it. The country’s soldiers were tied down in African wars that senior officers had come to call unwinnable by arms alone. António de Spínola had said as much, and he had been dismissed from his post before the rising. Officers who shared that view built the Armed Forces Movement and aimed it at the government in the capital. They were not a foreign column crossing a border, and they were not answering one neighbourhood riot. The pressure behind the date was internal: a closed regime, and colonial campaigns the officer corps would no longer carry.',
+      what: 'The stroke came on 25 April 1974. Units of the Armed Forces Movement entered Lisbon after midnight and made themselves masters of the capital. Marcelo Caetano did not bargain from his desk. He had gone to a barracks of the military police inside the city, and the insurgents surrounded him until he yielded the government. António de Spínola accepted the surrender. When daylight arrived, the rebels held Lisbon, and the prime minister of the old regime no longer ruled.',
+      consequence: 'That submission was the end of the Estado Novo. A dictatorship measured in decades closed on a single morning. In Lisbon civilians met the soldiers with carnations, the flowers that named the revolution, and they set the blooms on uniforms while the city rejoiced. Spínola headed a junta meant to steer Portugal toward an elected government. The African wars were not concluded on the pavement that day, yet the ministry that had fought them was gone, and the capital belonged to the officers who had demanded another course.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Carnation_Revolution', publisher: 'Wikipedia' },
+    { url: 'https://news.bbc.co.uk/onthisday/hi/dates/stories/april/25/newsid_4754000/4754581.stm', publisher: 'BBC' },
+  ],
+};
+
+export const antonioDeSpinola: EraFigure = {
+  id: 'antonio_de_spinola',
+  name: 'António de Spínola',
+  role: 'general',
+  country: 'Portugal',
+  allegiance: 'Portugal',
+  note: 'Both pages say he received Marcelo Caetano’s surrender in Lisbon on 25 April 1974. The BBC spells him Antoniio de Spinola. Wikipedia places the earlier dismissal in the Guinea command, and the BBC says he was sacked as deputy armed forces minister, so the life does not name the post he lost.',
+  bio: {
+    primary: 'António de Spínola received Marcelo Caetano’s surrender in Lisbon on 25 April 1974, and the Estado Novo fell that morning.',
+    secondary: 'António de Spínola was the general who took Marcelo Caetano’s surrender in Lisbon on 25 April 1974. He had been dismissed from office after arguing that Portugal’s African wars could not be won by arms alone. On the morning of the coup he stood at the head of the junta that was to carry the country out of the Estado Novo. The life is that reception of the surrender, in the capital, on the day the dictatorship ended.',
+    university: 'Spínola’s act on 25 April 1974 was to receive the prime minister’s surrender and to front the junta that replaced the Estado Novo. Marcelo Caetano yielded in Lisbon, and António de Spínola was the officer who accepted that yielding. He had already lost his post for saying the African campaigns were beyond a purely military solution, and the coup then placed him over the transition. The life that the morning will bear is the dismissed general returned as the man to whom the old government handed power, in the capital, while carnations appeared on the soldiers’ uniforms. Later months of the junta are not folded into the act of that day.',
+  },
+  sources: lisbon1974.sources,
+};
+
+export const myanmar2021: EraEvent = {
+  id: 'myanmar_2021',
+  date: '2021-02-01',
+  precision: 'day',
+  title: 'The army seizes power in Naypyidaw',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Myanmar'],
+  figures: ['min_aung_hlaing'],
+  note: 'Wikipedia says Acting President Myint Swe transferred legislation, administration, and the judiciary to Min Aung Hlaing, and that parliament was to be sworn in the next day. The BBC does not name Myint Swe and does not list those three functions. Both place the seizure on 1 February 2021, name the capital Naypyidaw or Nay Pyi Taw, and say power went to Min Aung Hlaing while Aung San Suu Kyi and Win Myint were detained. The BBC also says soldiers blocked roads in Yangon the same morning. That is not an ordered movement out of the capital, so Yangon is not a second point.',
+  mapNote: 'Naypyidaw, where the army seized power on 1 February 2021 and gave it to Min Aung Hlaing.',
+  levels: {
+    primary: {
+      cause: 'Aung San Suu Kyi’s party had won the recent election, and the army rejected that result.',
+      what: 'On 1 February 2021 the military seized power in Naypyidaw and handed it to Min Aung Hlaing.',
+      consequence: 'Suu Kyi and President Win Myint were detained, and a one-year state of emergency was declared.',
+    },
+    secondary: {
+      cause: 'Myanmar had held a general election, and the National League for Democracy, the party of Aung San Suu Kyi, won it by a wide margin. The armed forces would not accept that outcome. They treated the vote as unfit to stand. Civilian government, restored only in the previous decade, was the arrangement they now moved to end.',
+      what: 'In the early hours of 1 February 2021 soldiers took the capital, Naypyidaw. The army’s television said that power had passed to the commander-in-chief, Min Aung Hlaing. A one-year state of emergency was declared as that handover was announced. The takeover was a coup in the capital, carried out by the armed forces against the elected government.',
+      consequence: 'Aung San Suu Kyi and President Win Myint were arrested in the raids, along with other leaders of their party. Roads in Naypyidaw were blocked. The civilian presidency did not continue. Authority sat with Min Aung Hlaing under the emergency declared that morning.',
+    },
+    university: {
+      cause: 'The morning’s target was a civilian government that had just been returned at the ballot box. In the November 2020 election the National League for Democracy, led by Aung San Suu Kyi, won by a wide margin, and the armed forces’ own party was left far behind. The generals would not let that result stand. What they ended was the limited civilian rule begun after 2011, when the long military government had started to give way. The coup was not an invasion from abroad. It was the army closing a political opening it was unwilling to leave in the winners’ hands.',
+      what: 'Before dawn on 1 February 2021 the army struck in Naypyidaw, the capital. Detachments detained the elected leadership. A state of emergency lasting a year was declared, and power was handed to Senior General Min Aung Hlaing, the commander-in-chief. The army’s broadcast told the country of that transfer. The capital woke under military control, and the general named on the broadcast held the emergency authority. No foreign force had entered. The deed was an internal seizure of the state.',
+      consequence: 'Aung San Suu Kyi and Win Myint, the president, were in custody, with other party leaders taken in the same raids. Soldiers blocked roads in Naypyidaw. Phones toward the capital failed, and broadcasts were interrupted. No large battle was reported in the streets that morning. The political result was nonetheless complete: the election was set aside, the armed forces stood in place of the civilian cabinet, and Min Aung Hlaing held the emergency power announced in the capital.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/2021_Myanmar_coup_d%27%C3%A9tat', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-asia-55882489', publisher: 'BBC' },
+  ],
+};
+
+export const minAungHlaing: EraFigure = {
+  id: 'min_aung_hlaing',
+  name: 'Min Aung Hlaing',
+  role: 'general',
+  country: 'Myanmar',
+  allegiance: 'Myanmar',
+  note: 'Both pages say power was handed to him on 1 February 2021 and that Aung San Suu Kyi and Win Myint were detained. Wikipedia alone names Myint Swe as the acting president who transferred legislation, administration, and the judiciary, so those three functions are not in the life.',
+  bio: {
+    primary: 'Min Aung Hlaing received emergency power in Naypyidaw on 1 February 2021, when the army removed Myanmar’s elected leaders.',
+    secondary: 'Min Aung Hlaing was the commander-in-chief to whom Myanmar’s army handed power on 1 February 2021. The transfer was announced in Naypyidaw, and a one-year state of emergency accompanied it. Aung San Suu Kyi and President Win Myint were detained as that authority passed. The life is the general who took the emergency, in the capital, on the morning of the coup.',
+    university: 'What belongs to this officer on the opening day of February 2021 is acceptance of the authority the armed forces had just seized. Senior General Min Aung Hlaing already commanded the defence services when the broadcast named him as the man now in charge. A twelve-month emergency was proclaimed in the capital, Naypyidaw, and troops shut roads there. The elected figures Aung San Suu Kyi and Win Myint were under arrest while that announcement went out. Biography here stops at the handover. Campaigns fought in later months stay outside this portrait of the morning.',
+  },
+  sources: myanmar2021.sources,
+};
+
+export const tunis2011: EraEvent = {
+  id: 'tunis_2011',
+  date: '2011-01-14',
+  precision: 'day',
+  title: 'Ben Ali flees Tunis',
+  kind: 'rising',
+  fronts: ['maghreb'],
+  countries: ['Tunisia'],
+  figures: ['zine_el_abidine_ben_ali'],
+  note: 'Wikipedia dates an official resignation to 14 January 2011, after he fled to Saudi Arabia. Al Jazeera’s report of 15 January 2011 says the flight was a day earlier and that he had ruled since a coup in 1987. It records demands that he resign and describes the departure, so the shared act above is the flight, not a form of words for a signed resignation. Both name Tunis and Saudi Arabia. Wikipedia hands the presidency to parliamentary speaker Fouad Mebazaa. Al Jazeera has the Constitutional Court announce that appointment. Mohamed Bouazizi’s death is on the Wikipedia page and is not in the Al Jazeera report of the flight, so it is not used above.',
+  mapNote: 'Tunis, the capital Zine El Abidine Ben Ali fled on 14 January 2011, when he left Tunisia for Saudi Arabia.',
+  levels: {
+    primary: {
+      cause: 'Zine El Abidine Ben Ali had ruled Tunisia for more than two decades, and protests had filled the streets.',
+      what: 'On 14 January 2011 he fled the country for Saudi Arabia, and the unrest was in the capital, Tunis.',
+      consequence: 'His long presidency ended, and power in Tunisia no longer rested with Ben Ali.',
+    },
+    secondary: {
+      cause: 'For more than two decades Zine El Abidine Ben Ali had been president of Tunisia, in office since 1987. By the winter of 2010–2011 demonstrations against his rule had spread through the country and into Tunis. The crowds wanted him gone. The pressure was civil resistance in the capital, not an army marching in from a neighbouring state.',
+      what: 'On 14 January 2011 Ben Ali left Tunisia. He and his family went to Saudi Arabia. The departure followed weeks of violent protest. In Tunis, the capital, the army was dealing with groups in the streets as the presidency collapsed. The office he had held since 1987 was no longer his once he had gone.',
+      consequence: 'The flight closed a presidency of more than two decades. Saudi Arabia received Ben Ali and his family. Fouad Mebazaa, speaker of parliament, was named to the vacant presidency. The man who had ruled Tunisia was out of the country, and the capital had seen the uprising that drove him there.',
+    },
+    university: {
+      cause: 'Ben Ali’s presidency was already old when the streets turned against it. He had governed Tunisia since 1987, more than two decades, and the political order around him left little room for open opposition. Late in 2010 protests grew into a national campaign of demonstrations. The movement reached Tunis, where a curfew followed clashes. No foreign expedition arrived to topple him. The force at work was the uprising inside the country, concentrated at the end in the capital.',
+      what: 'The break came on 14 January 2011. Zine El Abidine Ben Ali fled, ending the hold he had kept on the presidency since 1987. Saudi Arabia took him and his family in. Violent demonstrations had climaxed in Tunis, with groups in the streets and the army struggling to contain the disorder. The capital, not a distant garrison, was the city of that climax. Exile was the act that closed the office: he left power by leaving the country.',
+      consequence: 'Once he was gone, the presidency he had occupied since 1987 was vacant. Fouad Mebazaa, speaker of parliament, was the figure named to fill it. Saudi Arabia’s welcome confirmed that the former president was outside the country he had ruled. The uprising in Tunis had its result. What the date settled was his flight and the end of that long personal rule, not a treaty and not a change of frontier. The capital remained the place where the crowds had made his departure unavoidable.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Tunisian_revolution', publisher: 'Wikipedia' },
+    { url: 'https://www.aljazeera.com/news/2011/1/14/tunisias-ben-ali-flees-amid-unrest', publisher: 'Al Jazeera' },
+  ],
+};
+
+export const zineElAbidineBenAli: EraFigure = {
+  id: 'zine_el_abidine_ben_ali',
+  name: 'Zine El Abidine Ben Ali',
+  role: 'president',
+  country: 'Tunisia',
+  allegiance: 'Tunisia',
+  note: 'Both pages say he fled to Saudi Arabia after ruling since 1987, and both place the unrest in Tunis. Wikipedia adds that he officially resigned on 14 January 2011. Al Jazeera’s 15 January report calls the flight a day earlier and records demands that he resign, so the life uses the flight rather than a signed resignation.',
+  bio: {
+    primary: 'Zine El Abidine Ben Ali fled Tunisia for Saudi Arabia on 14 January 2011, ending a presidency of more than two decades.',
+    secondary: 'The man who left was Tunisia’s long-serving president. On 14 January 2011 Zine El Abidine Ben Ali departed for Saudi Arabia, closing a tenure that had begun in 1987 and had run more than two decades. Demonstrators had packed Tunis. Troops stood in the capital while his authority broke up. The life is the exit itself, the city abandoned, and the office that shut when he went abroad.',
+    university: 'Ben Ali’s act on 14 January 2011 was to leave the country he governed. He had held Tunisia’s presidency since 1987, more than two decades. Saudi Arabia received him and his family after violent demonstrations climaxed in Tunis. The office did not survive his departure. The life is the ruler who fled, the capital he abandoned, and the day that long personal rule closed. What others did with the vacant chair afterwards is not part of his own act.',
+  },
+  sources: tunis2011.sources,
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -5058,6 +5205,57 @@ const cairo2011PlaceLinks: EraLink[] = [
   { lineId: 'cairo_2011_place', eventId: 'cairo_2011', at: 0 },
 ];
 
+const lisbon1974Place: EraLine = {
+  id: 'lisbon_1974_place',
+  name: 'Lisbon',
+  from: '1974-04-25',
+  to: '1974-04-25',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Portugal',
+  summary: 'On 25 April 1974 rebel troops took Lisbon, and Marcelo Caetano surrendered power to António de Spínola.',
+  waypoints: [{ name: 'Lisbon', lat: 38.7077507, lng: -9.1365919 }],
+  sources: lisbon1974.sources,
+};
+
+const lisbon1974PlaceLinks: EraLink[] = [
+  { lineId: 'lisbon_1974_place', eventId: 'lisbon_1974', at: 0 },
+];
+
+const naypyidaw2021Place: EraLine = {
+  id: 'naypyidaw_2021_place',
+  name: 'Nay Pyi Taw',
+  from: '2021-02-01',
+  to: '2021-02-01',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Myanmar',
+  summary: 'On 1 February 2021 the army seized power in Naypyidaw and gave it to Min Aung Hlaing.',
+  waypoints: [{ name: 'Nay Pyi Taw', lat: 19.7753289, lng: 96.1032552 }],
+  sources: myanmar2021.sources,
+};
+
+const naypyidaw2021PlaceLinks: EraLink[] = [
+  { lineId: 'naypyidaw_2021_place', eventId: 'myanmar_2021', at: 0 },
+];
+
+const tunis2011Place: EraLine = {
+  id: 'tunis_2011_place',
+  name: 'Tunis',
+  from: '2011-01-14',
+  to: '2011-01-14',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Tunisia',
+  summary: 'On 14 January 2011 Zine El Abidine Ben Ali fled Tunisia for Saudi Arabia, and the uprising was in Tunis.',
+  waypoints: [{ name: 'Tunis', lat: 36.8002068, lng: 10.1857757 }],
+  sources: tunis2011.sources,
+};
+
+const tunis2011PlaceLinks: EraLink[] = [
+  { lineId: 'tunis_2011_place', eventId: 'tunis_2011', at: 0 },
+];
+
 const paarlCapeTown1990March: EraLine = {
   id: 'paarl_cape_town_1990_march',
   name: 'Paarl to Cape Town',
@@ -5122,6 +5320,9 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   libya1986Place,
   cairo2011Place,
   paarlCapeTown1990March,
+  lisbon1974Place,
+  naypyidaw2021Place,
+  tunis2011Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -5166,6 +5367,9 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...libya1986PlaceLinks,
   ...cairo2011PlaceLinks,
   ...paarlCapeTown1990MarchLinks,
+  ...lisbon1974PlaceLinks,
+  ...naypyidaw2021PlaceLinks,
+  ...tunis2011PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
