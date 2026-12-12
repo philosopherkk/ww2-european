@@ -6066,3 +6066,209 @@ export const preston1648Place: EraLine = {
 export const preston1648Links: EraLink[] = [
   { lineId: 'preston_1648_place', eventId: 'preston_1648', at: 0 },
 ];
+
+export const brentford1642: EraEvent = {
+  id: 'brentford_1642',
+  date: '1642-11-12',
+  precision: 'day',
+  title: 'Battle of Brentford',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['charles_i', 'prince_rupert'],
+  note: 'Wikipedia and the BCW Project both send King Charles from Reading toward London and both date Prince Rupert’s attack on the parliamentarian post at Brentford to 12 November 1642. Wikipedia encamps the army at Colnbrook on 11 November. The BCW Project musters it on Hounslow Heath that morning and names the Earl of Forth with the infantry, so those details stay out of the narrative. Strengths differ, so none are stated.',
+  mapNote: 'In November 1642 the king’s army left Reading, and on 12 November Prince Rupert took the parliamentarian post at Brentford.',
+  levels: {
+    primary: {
+      cause: 'King Charles was bringing his army on from Reading toward London, and he sent Prince Rupert against the parliamentarian post at Brentford.',
+      what: 'On 12 November 1642 Rupert’s horsemen and foot attacked that post and pushed the defenders back through the town.',
+      consequence: 'Brentford fell. The king’s men held the town on the western road into London.',
+    },
+    secondary: {
+      cause: 'Peace talks had not kept the king from moving his host closer to the capital. He had come through Reading, and the next barrier on the western approaches was the small Middlesex town of Brentford, where foot had been posted to bar the road. Prince Rupert was given that attack.',
+      what: 'The stroke went in on 12 November 1642, under morning mist. Cavalry met musketry from a house on the outskirts and waited until infantry came up. Together they cleared the house, forced the bridge over the tributary, and carried the fighting into Brentford itself.',
+      consequence: 'The garrison did not keep the place. Royalist soldiers held Brentford, and the advance on the capital had passed the last outpost on that road. The barrier meant to stop the column was gone, and London itself was still ahead of the men who had left Reading.',
+    },
+    university: {
+      cause: 'After Edgehill some royalist officers wanted a pause for negotiation, but Charles judged that a nearer camp would press parliament harder than letters could. The army left the talks behind and came down the Thames valley. Reading was already in his hands. Parliament had posted infantry on the roads that enter London from the west, and the town covering that approach, where a bridge crossed a side stream of the Thames, was Brentford. Rupert received the order to clear it.',
+      what: 'Dawn on 12 November 1642 was thick with mist. The first rush of horse was stopped by fire from a fortified house west of the streets. Infantry was then put in, the house was taken, and the barricade at the river crossing was forced. Defending regiments were driven over that crossing and out of the built-up ground into the open fields beyond. Horse and foot were both inside the town once the streets had been cleared.',
+      consequence: 'By the end of the morning the king’s soldiers occupied Brentford. A parliamentarian barrier on the western approach had been removed, and the royalist host that had come out of Reading stood a short way from the capital. The capture did not itself enter London. It placed the army on the last stretch of road before the city.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Brentford_(1642)', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/edgehill-campaign/brentford-turnham-green', publisher: 'BCW Project' },
+  ],
+};
+
+export const readingBrentford1642: EraLine = {
+  id: 'reading_brentford_1642',
+  name: 'Reading to Brentford',
+  from: '1642-11',
+  to: '1642-11-12',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'In November 1642 the king’s army left Reading, and on 12 November Prince Rupert took Brentford on the road into London.',
+  waypoints: [
+    { name: 'Reading', lat: 51.4564242, lng: -0.9700664 },
+    { name: 'Brentford', lat: 51.4863958, lng: -0.3216623 },
+  ],
+  sources: brentford1642.sources,
+};
+
+export const readingBrentford1642Links: EraLink[] = [
+  { lineId: 'reading_brentford_1642', eventId: 'brentford_1642', at: 0 },
+  { lineId: 'reading_brentford_1642', eventId: 'brentford_1642', at: 1 },
+];
+
+export const torrington1646: EraEvent = {
+  id: 'torrington_1646',
+  date: '1646-02-16',
+  precision: 'day',
+  title: 'Battle of Torrington',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['ralph_hopton', 'thomas_fairfax', 'lord_wentworth'],
+  note: 'Wikipedia and the BCW Project both date the fight 16 February 1646 at Torrington in Devon, after Lord Wentworth’s defeat at Bovey Tracey. Both name Sir Ralph Hopton over the royalist army and Sir Thomas Fairfax over the attack from the east, and both leave Wentworth commanding the horse. Sir Richard Grenville was arrested in both narratives and is not given a command here. The BCW Project alone dates Hopton’s entry to 10 February and alone names Exeter and Launceston. Strengths differ, so none are stated.',
+  mapNote: 'In February 1646 Sir Ralph Hopton’s army, which had been at Bovey Tracey, was beaten by Sir Thomas Fairfax at Torrington.',
+  levels: {
+    primary: {
+      cause: 'Sir Ralph Hopton had taken command of the royalist army in the west after its horse had been beaten at Bovey Tracey.',
+      what: 'He occupied Torrington, and on 16 February 1646 Sir Thomas Fairfax attacked that town from the east.',
+      consequence: 'Hopton’s men were driven out. The royalist army did not hold Torrington.',
+    },
+    secondary: {
+      cause: 'Lord Wentworth’s cavalry had been beaten at Bovey Tracey. Sir Ralph Hopton was then named commander in the west, with Wentworth still over the horse. Hopton brought that force into Devon, occupied Torrington, and put defensive works around the town.',
+      what: 'Fairfax followed him. On the rainy evening of 16 February 1646 the parliamentarian regiments came up to Torrington from the east, drove in royalist dragoons outside the works, and the contact grew into a fight for the streets before any formal opening of the assault.',
+      consequence: 'The works did not save the western army. Hopton’s soldiers were pushed out of Torrington, and the host that had stood there did not leave as a formed body. Fairfax held the Devon town at the end of the night.',
+    },
+    university: {
+      cause: 'By the opening of 1646 the royalist war in the south-west had shrunk to a tired army and a handful of towns. Wentworth, who had been commanding, lost his cavalry at Bovey Tracey. Hopton was named in his place, the horse remaining under Wentworth, and the new commander chose a fortified halt. He occupied Torrington and barricaded the roads into that Devon town, throwing up works the approaching regiments would have to break.',
+      what: 'Fairfax came west to meet that halt. Rain was falling on 16 February 1646 when the parliamentarian advance reached the eastern side of Torrington. A dragoon outpost was driven in, more royalist horse and foot came out to support it, and what had been meant as a look at the defences became an assault on the circuit of works in the dark.',
+      consequence: 'Torrington ended that western field army as a body that could offer battle. Once the streets were lost, Hopton no longer held a town he could defend in Devon, and the men who had manned the works were no longer formed on that ground. What 16 February settled was the last open fight of the war in that county, with Fairfax in possession of the place.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Torrington', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/west-country/battle-of-torrington', publisher: 'BCW Project' },
+  ],
+};
+
+export const lordWentworth: EraFigure = {
+  id: 'lord_wentworth',
+  name: 'Lord Wentworth',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and the BCW Project both name Lord Wentworth as the officer whose defeat at Bovey Tracey preceded Hopton’s command, and both keep him over the horse in the army Fairfax beat at Torrington on 16 February 1646. The BCW Project’s rank of lieutenant-general is not the wording on the Wikipedia page, so the life says only that he commanded the horse.',
+  bio: {
+    primary: 'Lord Wentworth commanded the royalist horse under Sir Ralph Hopton when Fairfax beat that army at Torrington on 16 February 1646.',
+    secondary: 'Wentworth had led the western cavalry until the defeat at Bovey Tracey. He then remained over the horse under Hopton, and he was still in that post when the army stood at Torrington. On 16 February 1646 Fairfax broke the force Wentworth’s horse belonged to.',
+    university: 'Lord Wentworth’s part in this last western campaign is the fall from an independent cavalry command to a subordinate one. After the horse at Bovey Tracey was lost, Hopton was named over the army and Wentworth kept the cavalry. The men he still directed were inside the defeat at Torrington on 16 February 1646. This life is that reduced command and that lost field, not his earlier winter quarters.',
+  },
+  sources: torrington1646.sources,
+};
+
+export const boveyTorrington1646: EraLine = {
+  id: 'bovey_torrington_1646',
+  name: 'Bovey Tracey to Torrington',
+  from: '1646-02',
+  to: '1646-02-16',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'In February 1646 Hopton’s royalist army, beaten earlier at Bovey Tracey, stood at Torrington and was driven out by Fairfax.',
+  waypoints: [
+    { name: 'Bovey Tracey', lat: 50.5924367, lng: -3.6761482 },
+    { name: 'Torrington', lat: 50.9520536, lng: -4.1428753 },
+  ],
+  sources: torrington1646.sources,
+};
+
+export const boveyTorrington1646Links: EraLink[] = [
+  { lineId: 'bovey_torrington_1646', eventId: 'torrington_1646', at: 0 },
+  { lineId: 'bovey_torrington_1646', eventId: 'torrington_1646', at: 1 },
+];
+
+export const inverlochy1645: EraEvent = {
+  id: 'inverlochy_1645',
+  date: '1645-02-02',
+  precision: 'day',
+  title: 'Battle of Inverlochy',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Scotland'],
+  figures: ['marquis_of_montrose', 'alasdair_maccolla', 'duncan_campbell_auchinbreck'],
+  note: 'Wikipedia and the BCW Project both date the fight 2 February 1645 at Inverlochy, under Ben Nevis. Both name the Marquis of Montrose and Sir Alasdair MacColla on the royalist side, and both say Argyll retired to a galley on Loch Linnhe and left Sir Duncan Campbell of Auchinbreck in command. The flank each gives MacColla is not the same, so no flank is stated. Kilcumin is on the BCW Project page only. Strengths differ, so none are stated.',
+  mapNote: 'On 2 February 1645 the Marquis of Montrose and Sir Alasdair MacColla defeated the covenanters under Ben Nevis at Inverlochy.',
+  levels: {
+    primary: {
+      cause: 'The Marquis of Montrose and Sir Alasdair MacColla had brought a royalist force over the mountains against the Campbells at Inverlochy.',
+      what: 'At dawn on 2 February 1645 they attacked the covenanter camp under Ben Nevis, where Sir Duncan Campbell of Auchinbreck had been left in command.',
+      consequence: 'The camp was broken. Auchinbreck’s men did not keep the ground in front of Inverlochy Castle.',
+    },
+    secondary: {
+      cause: 'Argyll had gathered Campbell levies and soldiers recalled from Ireland at Inverlochy, meaning to cut off Montrose. The royalists, with MacColla among them, doubled back across the hills and came down on that camp from the slopes of Ben Nevis before the alarm was complete.',
+      what: 'The stroke fell in the early hours of 2 February 1645. Argyll had already retired to a galley on Loch Linnhe, and Auchinbreck drew the covenanters up before the castle. Montrose’s line struck that formation while many of the men were still forming.',
+      consequence: 'Inverlochy was a rout of the Campbell host. The soldiers who had been arrayed in front of the castle were beaten, and the pursuit that Argyll had planned did not begin. Montrose’s small army held the field under Ben Nevis.',
+    },
+    university: {
+      cause: 'Midwinter 1645 found Montrose between two larger hosts, one blocking the road north and Argyll’s Campbells gathered at Inverlochy. Rather than wait, he and MacColla took their men back across the mountains, a march of rough ground that brought them onto the shoulder of Ben Nevis above the castle while the enemy still did not know the whole royalist force was near.',
+      what: 'They lay out through a cold night and attacked at first light on 2 February. Argyll, hurt and unwilling to stay, had gone aboard a galley on Loch Linnhe, leaving Sir Duncan Campbell of Auchinbreck to array the levies and the regiment brought back from Ireland. No steady line was formed before the royalist charge arrived on the ground in front of the castle.',
+      consequence: 'The Campbell position collapsed that morning. Auchinbreck’s array in front of Inverlochy Castle was destroyed as a fighting body, and the pursuit Argyll had hoped to make was never begun. Montrose’s men held the ground they had come down onto from Ben Nevis. A camp gathered to trap the royalists was, before the day was old, a field those royalists already held.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Inverlochy_(1645)', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/montrose-scotland/inverlochy', publisher: 'BCW Project' },
+  ],
+};
+
+export const alasdairMaccolla: EraFigure = {
+  id: 'alasdair_maccolla',
+  name: 'Sir Alasdair MacColla',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and the BCW Project both name Sir Alasdair MacColla with the Marquis of Montrose at Inverlochy on 2 February 1645. Wikipedia puts him on the left of the royalist line and the BCW Project puts him on the right, so the life does not name a flank.',
+  bio: {
+    primary: 'Sir Alasdair MacColla commanded with the Marquis of Montrose at the royalist victory over the Campbells at Inverlochy on 2 February 1645.',
+    secondary: 'MacColla stood in the royalist line with Montrose when that force came down from Ben Nevis onto the Campbell camp at Inverlochy. The attack went in at dawn on 2 February 1645, and the men before the castle were beaten. His part is that command on the morning of the rout.',
+    university: 'The leader beside Montrose on this winter attack was Sir Alasdair MacColla. He fought in the royalist force that came off Ben Nevis and struck the camp at Inverlochy on 2 February 1645. The Campbell array in front of the castle was broken. What this life keeps is that command on the morning the Campbell host was scattered, beside the marquis who led the assault down from the mountain.',
+  },
+  sources: inverlochy1645.sources,
+};
+
+export const duncanCampbellAuchinbreck: EraFigure = {
+  id: 'duncan_campbell_auchinbreck',
+  name: 'Sir Duncan Campbell of Auchinbreck',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Covenanters',
+  note: 'Wikipedia and the BCW Project both name Sir Duncan Campbell of Auchinbreck as the officer left in command at Inverlochy when Argyll retired to his galley, and both place that command on 2 February 1645. His death is not stated in the same way in the two narratives, so it is omitted.',
+  bio: {
+    primary: 'Sir Duncan Campbell of Auchinbreck commanded the covenanters at Inverlochy on 2 February 1645 after Argyll had gone aboard a galley.',
+    secondary: 'Auchinbreck was left with the Campbell levies and the soldiers recalled from Ireland when Argyll retired to Loch Linnhe. On the morning of 2 February 1645 he drew those men up before Inverlochy Castle. Montrose’s attack broke that line.',
+    university: 'The officer who actually arrayed the covenanters that dawn was Sir Duncan Campbell of Auchinbreck. Argyll had left the ground for a galley, and the levies plus the men brought back from Ireland remained under Auchinbreck in front of the castle. He did not get them into a steady formation before the royalists struck on 2 February 1645. The life is that short command and the defeat in which it ended.',
+  },
+  sources: inverlochy1645.sources,
+};
+
+export const inverlochy1645Place: EraLine = {
+  id: 'inverlochy_1645_place',
+  name: 'Inverlochy',
+  from: '1645-02-02',
+  to: '1645-02-02',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Royalists',
+  summary: 'On 2 February 1645 Montrose and MacColla defeated the covenanters at Inverlochy, under Ben Nevis.',
+  waypoints: [{ name: 'Inverlochy', lat: 56.8258874, lng: -5.0940491 }],
+  sources: inverlochy1645.sources,
+};
+
+export const inverlochy1645Links: EraLink[] = [
+  { lineId: 'inverlochy_1645_place', eventId: 'inverlochy_1645', at: 0 },
+];
