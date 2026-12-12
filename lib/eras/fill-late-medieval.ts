@@ -1508,18 +1508,32 @@ export const ankara1402Links: EraLink[] = [
 
 export const granada1492Place: EraLine = {
   id: 'granada_1492_place',
-  name: 'Granada',
+  name: 'Santa Fe to Granada',
   from: '1492-01-02',
   to: '1492-01-02',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Spain',
-  summary: 'On 2 January 1492 King Boabdil surrendered Granada to Ferdinand and Isabella.',
-  waypoints: [{ name: 'Granada', lat: 37.1734995, lng: -3.5995337 }],
-  sources: granada1492.sources,
+  summary: 'A Christian camp was raised at Santa Fe, and on 2 January 1492 the army entered Granada.',
+  waypoints: [
+    { name: 'Santa Fe', lat: 37.1895171, lng: -3.7183561 },
+    { name: 'Granada', lat: 37.1734995, lng: -3.5995337 },
+  ],
+  sources: [
+    {
+      url: 'https://historia.nationalgeographic.com.es/a/conquista-granada-gran-triunfo-reyes-catolicos_6778',
+      publisher: 'National Geographic Historia',
+    },
+    {
+      url: 'https://historiaespana.es/edad-media/guerra-de-granada',
+      publisher: 'Historia de España',
+    },
+  ],
 };
 
 export const granada1492Links: EraLink[] = [
   { lineId: 'granada_1492_place', eventId: 'granada_1492', at: 0 },
+  { lineId: 'granada_1492_place', eventId: 'granada_1492', at: 1 },
 ];
 
 export const grunwald1410Place: EraLine = {
@@ -1775,18 +1789,29 @@ export const muradIi: EraFigure = {
 
 export const varna1444Place: EraLine = {
   id: 'varna_1444_place',
-  name: 'Varna',
+  name: 'Nicopolis to Varna',
   from: '1444-11-10',
   to: '1444-11-10',
   domain: 'land',
-  mover: 'Ottoman Empire',
-  summary: 'On 10 November 1444 Murad II’s Ottoman army defeated the crusaders at Varna, and King Władysław III was killed.',
-  waypoints: [{ name: 'Varna', lat: 43.2073873, lng: 27.9166653 }],
-  sources: varna1444.sources,
+  routeKind: 'march',
+  mover: 'Hungary',
+  summary: 'The crusaders were joined by allies at Nicopolis, and on 10 November 1444 Murad II’s army defeated them at Varna.',
+  waypoints: [
+    { name: 'Nikopol', lat: 43.7070803, lng: 24.8996563 },
+    { name: 'Varna', lat: 43.2073873, lng: 27.9166653 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Crusade_of_Varna', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.hungarianottomanwars.com/1372-1490/varna-1444-were-hunyadi-and-the-king-oathbreakers-part-one/',
+      publisher: 'Hungarian History',
+    },
+  ],
 };
 
 export const varna1444Links: EraLink[] = [
   { lineId: 'varna_1444_place', eventId: 'varna_1444', at: 0 },
+  { lineId: 'varna_1444_place', eventId: 'varna_1444', at: 1 },
 ];
 
 export const mohi1241: EraEvent = {
@@ -4394,19 +4419,29 @@ const johnNevilleMontagu: EraFigure = {
 
 const hexham1464Place: EraLine = {
   id: 'hexham_1464_place',
-  name: 'Hexham',
+  name: 'Newcastle to Hexham',
   from: '1464-05-15',
   to: '1464-05-15',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'England',
-  summary: 'On 15 May 1464 John Neville, Lord Montagu, defeated Henry Beaufort, Duke of Somerset, at Hexham, and Somerset was captured and put to death.',
-  waypoints: [{ name: 'Hexham', lat: 54.971478, lng: -2.1017927 }],
-  sources: hexham1464.sources,
+  summary: 'On 15 May 1464 Lord Montagu led his army from Newcastle along the Tyne and defeated the Duke of Somerset at Hexham.',
+  waypoints: [
+    { name: 'Newcastle upon Tyne', lat: 54.9738474, lng: -1.6131572 },
+    { name: 'Hexham', lat: 54.971478, lng: -2.1017927 },
+  ],
+  sources: [
+    { url: 'https://www.historyofwar.org/articles/battles_hexham.html', publisher: 'History of War' },
+    {
+      url: 'https://richardiii.net/richard-iii-his-world/the-war-of-the-roses/the-battles/the-battle-of-hexham/',
+      publisher: 'Richard III Society',
+    },
+  ],
 };
 
 const hexham1464Links: EraLink[] = [
   { lineId: 'hexham_1464_place', eventId: 'hexham_1464', at: 0 },
+  { lineId: 'hexham_1464_place', eventId: 'hexham_1464', at: 1 },
 ];
 
 export const LATE_MEDIEVAL_ROUND21_EVENTS: EraEvent[] = [hexham1464];
