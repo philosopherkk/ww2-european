@@ -4021,3 +4021,123 @@ export const nara710: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
 };
+
+export const nagaoka784: EraEvent = {
+  id: 'nagaoka_784',
+  date: '0784',
+  precision: 'year',
+  title: 'Kammu moves the capital from Nara to Nagaoka',
+  kind: 'diplomacy',
+  fronts: ['asia'],
+  countries: ['Japan'],
+  figures: ['kammu'],
+  note: 'The emperor’s page says that in 784 Kammu shifted his capital from Nara to Nagaoka-kyō in order to encumber the powerful Buddhist establishments of Nara, and the article title spells him Kanmu. The chronology says the Japanese emperor Kammu moved the capital from Nara to Nagaoka to lessen the influence of the Buddhist priests. The title spelling, the word establishments, and the word priests stay out of the retelling, which keeps Kammu’s move from Nara to Nagaoka in 784 to reduce Buddhist weight on the throne.',
+  mapNote: 'Nara, which Kammu left in 784, and Nagaoka, where he placed Japan’s capital that year.',
+  levels: {
+    primary: {
+      cause: 'Buddhist strength beside the palace at Nara had grown heavy. In 784 Emperor Kammu resolved to take the capital elsewhere.',
+      what: 'The court left Nara and settled at Nagaoka. Kammu made that town Japan’s capital in 784.',
+      consequence: 'Rule now issued from Nagaoka. Nara kept its temples, but it was no longer the city of the court.',
+    },
+    secondary: {
+      cause: 'Clerical institutions inside the old royal metropolis could crowd a sovereign who wanted a freer hand. Kammu chose a transfer of residence in 784, putting ground between government and those foundations rather than fighting them street by street. The motive was political distance from the monks’ quarter.',
+      what: 'Officials, households, and the imperial person shifted north to ground newly called Nagaoka. This was the foundation of a capital, completed within the year, not a campaign of burning or plunder. The emperor who ordered the shift occupied the fresh site while the former metropolis stayed behind.',
+      consequence: 'Decrees afterwards carried a residence at Nagaoka, and the clerical quarter ceased to be the neighbourhood of command. Influence from the monks did not vanish from the islands, yet it no longer leaned on the sovereign’s door. The gain of that year was a government with space around it.',
+    },
+    university: {
+      cause: 'Eighth-century Japanese kingship had a problem armies could not cut through. Monasteries standing inside the royal city had become landlords, patrons, and voices in appointments, so a ruler who remained among them governed in their shadow. Kammu’s remedy in 784 was geographical. He would plant the seat somewhere else, on purpose, and let mileage do what a scolding of the clergy would not. Location itself was the instrument, and the year is when that instrument was taken up. No pitched field is required to explain the decision. The old city had simply become too thick with sacred power.',
+      what: 'What followed was a founding, not a sack. Households, clerks, and the sovereign moved onto a planned ground that received the name Nagaoka, and the apparatus of rule was stood up there before the year closed. The older metropolis was not stormed, looted, or renamed out of spite. It was left in place while business migrated. The historical content is a completed relocation of the administrative heart, dated to 784, with the emperor as the man who ordered the workmen and then lived in the result. A capital, in this telling, is a city occupied by government, and occupation is what the year achieved.',
+      consequence: 'Thereafter the islands took direction from a different address. The clerical landlords of the abandoned metropolis still held estates and ceremonies, but they no longer shared a wall with the audience hall. Later reigns could move again, and within a decade they did, yet that sequel does not erase the political fact of 784: kingship had shown it could pick up its offices and set them down beyond the reach of an over-mighty temple quarter. The gain is institutional mobility, proved by a capital that existed where none had stood at the opening of the year. Subjects who sought the sovereign now travelled to Nagaoka.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Emperor_Kanmu', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const kammu: EraFigure = {
+  id: 'kammu',
+  name: 'Kammu',
+  role: 'ruler',
+  country: 'Japan',
+  allegiance: 'Japan',
+  note: 'The emperor’s page calls the move of 784 his decision and spells the sentence Kammu while the article title reads Kanmu. The chronology calls him the Japanese emperor Kammu and gives the same transfer, from Nara to Nagaoka, to lessen Buddhist influence. Birth, death, and the later shift of 794 stay out of the life, which keeps the emperor who moved the capital in 784.',
+  bio: {
+    primary: 'Kammu was the emperor of Japan who, in 784, moved the capital from Nara to Nagaoka so Buddhist influence would weigh less on the throne.',
+    secondary: 'Kammu is the sovereign who took the Japanese residence out of Nara in 784 and planted it at Nagaoka. He acted to loosen the grip of the Buddhist clergy on government, and the life is that transfer. A later removal, a tomb, and a regnal count of years are not required for the man who ordered this one change of seat.',
+    university: 'Kammu stands as the ruler who treated the location of the capital as a political weapon. In 784 he shifted the Japanese seat from Nara to Nagaoka in order to put distance between the throne and the Buddhist establishments that had crowded the old city. The life does not need a birth year, a death day, or the further removal that came ten years afterward. What it keeps is the emperor who, in a single year, made government travel away from an over-mighty temple quarter and occupy a capital he had chosen.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Emperor_Kanmu', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const heian794: EraEvent = {
+  id: 'heian_794',
+  date: '0794',
+  precision: 'year',
+  title: 'The court settles at Kyoto',
+  kind: 'diplomacy',
+  fronts: ['asia'],
+  countries: ['Japan'],
+  figures: [],
+  note: 'The period page says the Heian period began in 794 after the capital moved to Heian-kyō, which it calls modern Kyoto, and it names Emperor Kanmu. The chronology says that in 794 the imperial court was moved to Kyoto, the traditional start of the Heian period, and it does not name an emperor. The personal name and the spelling Heian-kyō stay out of the retelling, which keeps the settlement at Kyoto in 794 and the opening of the Heian period.',
+  mapNote: 'Kyoto, where the Japanese court settled in 794, the year the Heian period begins.',
+  levels: {
+    primary: {
+      cause: 'Japan’s court still needed a lasting home after earlier changes of seat. In 794 that home was placed at Kyoto.',
+      what: 'The capital moved to Kyoto. The shift opened the Heian period, the age of Japanese history that starts in 794.',
+      consequence: 'From 794 the imperial court lived at Kyoto. The Heian period, named from the new capital, begins in that year.',
+    },
+    secondary: {
+      cause: 'A decade of experiment with royal residences had not yet given the islands a city they would keep. In 794 the household and its officers chose Kyoto and treated the choice as final enough to name an era. The cause is that decision to stop shifting and to let one city carry the crown.',
+      what: 'Occupation and the new age arrive together. Kyoto received the court in 794, and historians mark the Heian period from the same arrival. The deed is a settlement, not a siege and not a raid that gathered tribute and left. Government stayed where it had sat down.',
+      consequence: 'Kyoto thereafter was the city subjects named when they meant the sovereign’s home. The Heian period is the label of the centuries that open here, so 794 is not an ordinary entry on a king-list. A classical age of the islands has a start, and the start is this installation.',
+    },
+    university: {
+      cause: 'Japanese kingship by the last years of the eighth century had already tried more than one address, and a durable metropolis was still the missing institution. Kyoto was selected in 794 because a court that keeps moving cannot build the offices, avenues, and memory a long reign needs. The cause is administrative, not military. No foreign army had to be beaten before the year mattered. What mattered was the willingness to treat one city as the permanent face of the crown, and to let a historical period take its name from that willingness. Earlier experiments had shown the cost of a wandering palace.',
+      what: 'The installation of 794 is a change of address that stuck in the record. The court entered Kyoto, and the Heian period is reckoned from that entry. Readers should see a founded capital and the opening of an era, rather than a battle outside the walls or a dynasty dying in a single afternoon. The city is the scene, and the period-name is the intellectual consequence attached to the scene. Nothing further has to be conquered before the year is complete. Officials who had chased a moving camp now had streets that would still be there when a sovereign died.',
+      consequence: 'Once Kyoto held the court, the political geography of Japan had a centre later centuries could argue with but not easily ignore. The Heian period, which begins in 794, is the name given to the long classical stretch that follows this installation. Subsequent soldiers and regents would rule in the capital’s shadow, which is possible only because this year had made a shadow worth standing in. The result is a city joined to an era. Temporary palaces, the older habit, give way here to a residence that defines the age. Subjects could point to Kyoto and mean the crown.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Heian_period', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const cairo969: EraEvent = {
+  id: 'cairo_969',
+  date: '0969',
+  precision: 'year',
+  title: 'The Fatimids make Cairo their capital',
+  kind: 'invasion',
+  fronts: ['africa'],
+  countries: ['Fatimids'],
+  figures: [],
+  note: 'The conquest page dates the campaign from 6 February to 9 July 969, names the general Jawhar, sets the fighting at Fustat, and lists the foundation of Cairo among the results. The chronology, under 969, says the Fatimids conquered Egypt and made Cairo their capital, in a year-entry that also mentions John Tzimisces and Antioch. The day span, the general, Fustat, and those other sentences stay out of the retelling, which keeps the Fatimid conquest of Egypt in 969 and Cairo as the capital.',
+  mapNote: 'Cairo, which the Fatimids made their capital when they conquered Egypt in 969.',
+  levels: {
+    primary: {
+      cause: 'Egypt in 969 lay open to a new master. The Fatimids came to take the country and to rule it from a city of their own.',
+      what: 'They conquered Egypt that year. Cairo was established as the capital of their government.',
+      consequence: 'From 969 Cairo was the Fatimid seat. Egypt had passed into their hands, and the new city held the power.',
+    },
+    secondary: {
+      cause: 'North African conquerors with a dynasty already formed looked at the Nile valley and judged it ready. The Fatimids did not come to raid and sail away. Their aim in 969 was possession of Egypt and a headquarters grand enough to match that possession. Cairo was the city they meant to build for the purpose.',
+      what: 'The military report of the year is a completed conquest. Fatimid forces took Egypt, and the foundation of Cairo belonged to the same success. This was absorption of a country, paired with the planting of a capital, not a summer expedition that gathered booty and withdrew. The old arrangements of the valley did not survive the entry.',
+      consequence: 'Once the occupation stood, Egypt answered to Fatimid masters and Cairo was the city those masters used as home. A government that had lived elsewhere now had an Egyptian address. The gain of 969 is that double result: a country taken, and a capital raised to hold it. Later wars would press the same river from a city this year had founded.',
+    },
+    university: {
+      cause: 'The Fatimid problem in 969 was how to turn a victory on the Nile into a state people could see. Armies that only crossed a valley could not govern what they touched unless they sat down in a city built for sitting down. Egypt was the prize, wealthy and already urban, and Cairo was conceived as the instrument that would convert conquest into administration. Choosing a new capital, rather than merely camping in someone else’s palace, is the cause. Prestige of an older river-port still hung over the country. The newcomers needed an address that was theirs. Without that address the year would have been a raid.',
+      what: 'The operation of 969 is a taking that stayed. Fatimid power received Egypt and did not march off with loot. From that possession a capital was drawn, and the capital was Cairo. Inland districts and older harbours remained part of the country, but the hinge of government was the city founded for the conquerors. The importance of the year is local and structural at once: one land changed rulers, and a government took its shape from a city that had not existed as their seat when the year opened. Walls were begun, and the newcomers remained. The date does not blur into a vague decade of influence.',
+      consequence: 'Egypt no longer answered to the arrangements that had preceded the Fatimid entry. Cairo gave them a fixed point and gave their dominion the form of a governed country with a named head. An older title could linger in a former palace while command sat with the newcomers in the city they had founded. Later centuries of the Islamic world would treat Cairo as a centre, which is possible only because this year had assigned the country and founded the city together. The loss that matters is the older command. Administration, not a passing camp, is what 969 left on the Nile.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Fatimid_conquest_of_Egypt', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};

@@ -132,6 +132,10 @@ import {
   hijrah622,
   baghdadBuyid945,
   nara710,
+  nagaoka784,
+  kammu,
+  heian794,
+  cairo969,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -1847,6 +1851,81 @@ const roundSixtyFive: EraEpisode = {
   links: [{ lineId: 'nara_710_place', eventId: 'nara_710', at: 0 }],
 };
 
+const nagaoka784Line: EraLine = {
+  id: 'nagaoka_784_line',
+  name: 'Nara to Nagaoka',
+  from: '0784',
+  to: '0784',
+  domain: 'land',
+  mover: 'Japan',
+  routeKind: 'march',
+  summary: 'In 784 Emperor Kammu moved Japan’s capital from Nara to Nagaoka.',
+  waypoints: [
+    { name: 'Nara', lat: 34.6845445, lng: 135.8048359 },
+    { name: 'Nagaoka', lat: 34.9265292, lng: 135.6953718 },
+  ],
+  sources: nagaoka784.sources,
+};
+
+const roundSixtySix: EraEpisode = {
+  id: 'nagaoka-784',
+  title: 'Kammu moves the capital to Nagaoka',
+  monthLabel: 'Year 784',
+  events: [nagaoka784],
+  lines: [nagaoka784Line],
+  figures: [kammu],
+  links: [
+    { lineId: 'nagaoka_784_line', eventId: 'nagaoka_784', at: 0 },
+    { lineId: 'nagaoka_784_line', eventId: 'nagaoka_784', at: 1 },
+  ],
+};
+
+const heian794Place: EraLine = {
+  id: 'heian_794_place',
+  name: 'Kyoto',
+  from: '0794',
+  to: '0794',
+  domain: 'land',
+  mover: 'Japan',
+  routeKind: 'site',
+  summary: 'In 794 the Japanese court settled at Kyoto, and the Heian period began.',
+  waypoints: [{ name: 'Kyoto', lat: 35.0115754, lng: 135.7681441 }],
+  sources: heian794.sources,
+};
+
+const roundSixtySeven: EraEpisode = {
+  id: 'heian-794',
+  title: 'The court settles at Kyoto',
+  monthLabel: 'Year 794',
+  events: [heian794],
+  lines: [heian794Place],
+  figures: [],
+  links: [{ lineId: 'heian_794_place', eventId: 'heian_794', at: 0 }],
+};
+
+const cairo969Place: EraLine = {
+  id: 'cairo_969_place',
+  name: 'Cairo',
+  from: '0969',
+  to: '0969',
+  domain: 'land',
+  mover: 'Fatimids',
+  routeKind: 'site',
+  summary: 'In 969 the Fatimids conquered Egypt and made Cairo their capital.',
+  waypoints: [{ name: 'Cairo', lat: 30.044388, lng: 31.235726 }],
+  sources: cairo969.sources,
+};
+
+const roundSixtyEight: EraEpisode = {
+  id: 'cairo-969',
+  title: 'The Fatimids take Egypt',
+  monthLabel: 'Year 969',
+  events: [cairo969],
+  lines: [cairo969Place],
+  figures: [],
+  links: [{ lineId: 'cairo_969_place', eventId: 'cairo_969', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight] as EraEpisode[],
 };
