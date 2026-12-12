@@ -1220,18 +1220,20 @@ const earlOfNorthumberland: EraFigure = {
 
 export const bannockburnPlace: EraLine = {
   id: "bannockburn_1314_place",
-  name: "Bannockburn",
+  name: "Falkirk to Bannockburn",
   from: "1314-06-23",
   to: "1314-06-24",
   domain: "land",
-  mover: "Scotland",
-  summary: "On 23 and 24 June 1314 Robert the Bruce’s Scots defeated King Edward II’s English army at Bannockburn, south of Stirling.",
+  routeKind: "march",
+  mover: "England",
+  summary: "In June 1314 Edward II’s English army came on from Falkirk, and on 23 and 24 June Robert the Bruce’s Scots defeated it at Bannockburn.",
   waypoints: [
+    { name: "Falkirk", lat: 55.9991959, lng: -3.7843760 },
     { name: "Bannockburn", lat: 56.0908921, lng: -3.9132272 },
   ],
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Battle_of_Bannockburn", publisher: "Wikipedia" },
     { url: "https://www.britishbattles.com/scottish-war-of-independence/battle-of-bannockburn/", publisher: "British Battles" },
+    { url: "https://portal.historicenvironment.scot/designation/BTL4", publisher: "Historic Environment Scotland" },
   ],
 };
 
@@ -1317,6 +1319,7 @@ const richmondNevillesCross1346Links: EraLink[] = [
 
 export const LATE_MEDIEVAL_OPENING_BATTLE_LINKS: EraLink[] = [
   { lineId: 'bannockburn_1314_place', eventId: 'bannockburn_1314', at: 0 },
+  { lineId: 'bannockburn_1314_place', eventId: 'bannockburn_1314', at: 1 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 0 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 1 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 2 },
@@ -3577,6 +3580,33 @@ const londonNorthampton1460Links: EraLink[] = [
   { lineId: 'london_northampton_1460', eventId: 'northampton_1460', at: 1 },
 ];
 
+const canterburyLondon1460: EraLine = {
+  id: 'canterbury_london_1460',
+  name: 'Canterbury to London',
+  from: '1460-06',
+  to: '1460-06',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'England',
+  summary: 'In June 1460 the Earl of Warwick’s army arrived at Canterbury and went on to London.',
+  waypoints: [
+    { name: 'Canterbury', lat: 51.2800275, lng: 1.0802533 },
+    { name: 'London', lat: 51.5156177, lng: -0.0919983 },
+  ],
+  sources: [
+    { url: 'https://www.historyofwar.org/articles/battles_northampton.html', publisher: 'History of War' },
+    {
+      url: 'https://northantsbattles.com/2016/07/08/battle-of-northampton-timeline-1/',
+      publisher: 'Northamptonshire Battlefields Society',
+    },
+  ],
+};
+
+const canterburyLondon1460Links: EraLink[] = [
+  { lineId: 'canterbury_london_1460', eventId: 'northampton_1460', at: 0 },
+  { lineId: 'canterbury_london_1460', eventId: 'northampton_1460', at: 1 },
+];
+
 const wakefield1460Place: EraLine = {
   id: 'wakefield_1460_place',
   name: 'Wakefield',
@@ -3603,11 +3633,11 @@ export const LATE_MEDIEVAL_ROUND18_FIGURES: EraFigure[] = [
 ];
 
 export const LATE_MEDIEVAL_ROUND18_LINES: EraLine[] = [
-  otterburn1388Place, londonNorthampton1460, wakefield1460Place,
+  otterburn1388Place, canterburyLondon1460, londonNorthampton1460, wakefield1460Place,
 ];
 
 export const LATE_MEDIEVAL_ROUND18_LINKS: EraLink[] = [
-  ...otterburn1388Links, ...londonNorthampton1460Links, ...wakefield1460Links,
+  ...otterburn1388Links, ...canterburyLondon1460Links, ...londonNorthampton1460Links, ...wakefield1460Links,
 ];
 
 
@@ -3853,19 +3883,30 @@ const donaldEarlOfMar: EraFigure = {
 
 const boroughbridge1322Place: EraLine = {
   id: 'boroughbridge_1322_place',
-  name: 'Boroughbridge',
+  name: 'Burton upon Trent to Boroughbridge',
   from: '1322-03-16',
   to: '1322-03-16',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'England',
-  summary: 'On 16 March 1322 Andrew Harclay’s royal army defeated Thomas, Earl of Lancaster, at Boroughbridge, and Lancaster was executed afterwards.',
-  waypoints: [{ name: 'Boroughbridge', lat: 54.0943398, lng: -1.3947113 }],
-  sources: boroughbridge1322.sources,
+  summary: 'In March 1322 Thomas, Earl of Lancaster, withdrew north from Burton upon Trent, and on 16 March Andrew Harclay’s army defeated him at Boroughbridge.',
+  waypoints: [
+    { name: 'Burton upon Trent', lat: 52.8027420, lng: -1.6299170 },
+    { name: 'Boroughbridge', lat: 54.0943398, lng: -1.3947113 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Burton_Bridge_(1322)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Boroughbridge', publisher: 'Wikipedia' },
+    {
+      url: 'https://historyofparliament.com/2023/03/16/earl-of-lancasters-defeat-at-the-battle-of-boroughbridge-16-march-1/',
+      publisher: 'The History of Parliament',
+    },
+  ],
 };
 
 const boroughbridge1322Links: EraLink[] = [
   { lineId: 'boroughbridge_1322_place', eventId: 'boroughbridge_1322', at: 0 },
+  { lineId: 'boroughbridge_1322_place', eventId: 'boroughbridge_1322', at: 1 },
 ];
 
 const sempach1386Place: EraLine = {
