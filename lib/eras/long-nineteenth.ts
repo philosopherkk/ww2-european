@@ -276,6 +276,17 @@ import {
   worth1870,
   worth1870Place,
   worth1870Links,
+  bautzen1813,
+  bautzen1813Place,
+  bautzen1813Links,
+  nive1813,
+  nive1813Place,
+  nive1813Links,
+  spicheren1870,
+  saarbruckenSpicheren1870,
+  spicheren1870Links,
+  vonSteinmetz,
+  frossard,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -865,6 +876,16 @@ const round23: EraEpisode = {
   links: [...lutzen1813Links, ...worth1870Links],
 };
 
+const round24: EraEpisode = {
+  id: 'long-nineteenth-round24',
+  title: 'Bautzen, the Nive, and Spicheren',
+  monthLabel: 'May 1813 – August 1870',
+  events: [bautzen1813, nive1813, spicheren1870],
+  lines: [bautzen1813Place, nive1813Place, saarbruckenSpicheren1870],
+  figures: [vonSteinmetz, frossard],
+  links: [...bautzen1813Links, ...nive1813Links, ...spicheren1870Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24] as EraEpisode[],
 };

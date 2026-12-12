@@ -5479,3 +5479,197 @@ export const worth1870Place: EraLine = {
 export const worth1870Links: EraLink[] = [
   { lineId: 'worth_1870_place', eventId: 'worth_1870', at: 0 },
 ];
+
+
+export const bautzen1813: EraEvent = {
+  id: 'bautzen_1813',
+  date: '1813-05-20',
+  precision: 'day',
+  title: 'Battle of Bautzen',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France', 'Prussia', 'Russia'],
+  figures: ['napoleon_bonaparte'],
+  note: 'One page dates the battle 20–21 May 1813 and names Wittgenstein and Blücher over the allied army, with strengths of about 96,000 and 144,000. The 1911 Napoleonic Campaigns article, in the spring campaign of 1813, has the allies fortified about Bautzen on the Spree, attacked on the 20th after a renewal of the march on 18 May, and dislodged after two days. Wittgenstein is named there at Lützen on 1 May, and Blücher at Haynau on 26 May, so neither is given as the commander of this battle. Ney is sent toward Dresden before the fight. Those names and the strengths stay out of the telling. Napoleon already has a life.',
+  mapNote: 'Bautzen, on the Spree in Saxony, where Napoleon attacked an allied army on 20 May 1813 and the fight lasted two days.',
+  levels: {
+    primary: {
+      cause: 'In the spring of 1813 Napoleon led the French army against an allied host that had taken position at Bautzen.',
+      what: 'On 20 May 1813 the French attacked, and the struggle at Bautzen continued through a second day.',
+      consequence: 'Napoleon drove the allied army off that ground, and the allies left in good order without being destroyed.',
+    },
+    secondary: {
+      cause: 'The campaign of spring 1813 carried Napoleon’s French army into Saxony behind an allied force that had already been beaten once. That force stopped at Bautzen, on the River Spree, and stood there to be attacked. Napoleon decided to strike the position. The meeting was a set battle of the main hosts, not a skirmish stumbled on by a lost patrol.',
+      what: 'Combat began on 20 May 1813. French soldiers under Napoleon assaulted the allied lines at Bautzen. The first daylight did not finish the work. A second day followed, and the defenders were pushed back from the ground they had occupied at the start. The town on the Spree is the name the battle kept.',
+      consequence: 'The allied host quitted Bautzen after those two days. It had been dislodged, yet it got clean away, and the French success did not annihilate it on the field. No list of the dead is adopted. The close of 20 May 1813 and the day after is that departure, together with Napoleon’s possession of the town.',
+    },
+    university: {
+      cause: 'Saxony in May 1813 was the tract in which Napoleon tried to keep the initiative after Lützen. The army opposed to him retired onto the Spree and anchored a flank on Bautzen. He followed and elected to attack on the 20th instead of allowing a further slip toward the east. He would not leave them a quieter field. That election, and the town where the allies had halted, produced the battle.',
+      what: 'French columns struck the allied lines and kept up the attack while daylight lasted. The defenders gave ground without the battle ending on that first date. Fighting resumed, so that the labour fills two days rather than one afternoon. Napoleon remained the director of the French effort throughout. Bautzen was the town those allies lost, and the Spree lay behind the ground they gave up.',
+      consequence: 'When the second day closed, the allies were gone from the position and still an army. They had escaped destruction, which is the limit of the French gain. The town stayed with the French when they marched away. Later cavalry fights on the road beyond are another story. The consequence stored for the fight is Napoleon’s removal of the allied stand at Bautzen, and the survival of the force he had struck.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Bautzen_(1813)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const nive1813: EraEvent = {
+  id: 'nive_1813',
+  date: '1813-12-09',
+  precision: 'day',
+  title: 'Battles of the Nive',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Britain', 'France', 'Portugal', 'Spain'],
+  figures: ['duke_of_wellington', 'soult'],
+  note: 'One page dates the battles 9–13 December 1813 near the city of Bayonne, and styles the commanders Marquess of Wellington and Marshal Jean-de-Dieu Soult. The other dates them 9–13 December 1813, styles them the Earl of Wellington and Marshal Soult, and places the town of Bayonne on the estuary of the Adour. Villefranque and Arcangues appear in both, but not as one ordered march: a washed-out bridge on one page, a planned position on the other. Hill and Hope are named as subordinate commanders and are not given lives. Wellington and Soult already have lives. Strengths differ and are omitted.',
+  mapNote: 'Bayonne, by the River Nive, where Wellington’s army and Soult’s French army fought from 9 to 13 December 1813.',
+  levels: {
+    primary: {
+      cause: 'Wellington’s allied army had entered south-west France, and Marshal Soult still held a line near the city of Bayonne.',
+      what: 'From 9 to 13 December 1813 the armies fought a series of actions along the River Nive, near Bayonne.',
+      consequence: 'Wellington’s army beat Soult’s French troops near Bayonne, and the allies kept the ground they had taken.',
+    },
+    secondary: {
+      cause: 'Late in 1813 an allied army under Wellington had come out of the Pyrenees onto French soil. Marshal Soult commanded the French army facing it. The ground of the next trial lay near Bayonne, where the River Nive runs by the town. Wellington needed room beyond that river. The quarrel was the last winter of the war in the peninsula, carried onto French ground.',
+      what: 'Between 9 and 13 December 1813 the two armies fought along the Nive. Wellington’s troops crossed and held, and Soult struck at the men who had gone over. The fighting was a run of actions over those days, sharp enough to stand as its own battle. Bayonne remained the city by which the ground is known.',
+      consequence: 'Soult did not drive Wellington back over the river. The allied army forced the French line and kept the advantage. No common count of the fallen is given. The outcome of 9 to 13 December 1813 is Wellington’s success against Soult near Bayonne.',
+    },
+    university: {
+      cause: 'South-western France in December 1813 was where this campaign finally left Spanish soil. Wellington’s mixed army of British, Portuguese and Spanish troops faced Soult, who had fallen back on the rivers by Bayonne. To manoeuvre, the allies had to put a wing across the Nive, and Soult saw the chance to strike a divided force. That geography, and Soult’s decision to attack, opened the series of days.',
+      what: 'Wellington put a wing across the Nive and kept that wing there. From 9 to 13 December Soult struck at the allied posts near Bayonne, and the allies held their footing. The series was not a siege of the city and not a single charge on an open plain. It stayed a struggle for the river line, with Bayonne the city the armies were fighting beside.',
+      consequence: 'By 13 December Soult’s attacks had failed to throw the allies into the river. Wellington’s army was the one that had forced the Nive and still held its footing. The French army remained in being, but it had lost the field it had tried to recover. Five days of fighting left Soult short of the line he had hoped to restore. The result is that December success near Bayonne.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Nive', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-the-nive/', publisher: 'British Battles' },
+  ],
+};
+
+export const spicheren1870: EraEvent = {
+  id: 'spicheren_1870',
+  date: '1870-08-06',
+  precision: 'day',
+  title: 'Battle of Spicheren',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Prussia', 'France'],
+  figures: ['steinmetz', 'frossard'],
+  note: 'One page dates the fight 6 August 1870 and also calls it Forbach. The other, in the Franco-German War of 1870–1871, has the advance guard reach Saarbrücken at 9 a.m. on the 6th and Frossard’s guns open on the Spicheren plateau. Forbach is the alternate title on one page and the direction of firing on the next morning on the other, so it is not a second point. One page gives Steinmetz as Karl Friedrich von Steinmetz and Frossard as Charles Auguste Frossard, and the advance-guard general as Georg von Kameke. The other prints General v. Steinmetz, General Frossard, and Lieutenant General von Kameke. The personal names and Kameke are not given lives beyond the shared surnames of the two corps commanders. Strengths differ and are omitted. Moltke already has a life.',
+  mapNote: 'Saarbrücken and the village of Spicheren, where a Prussian army fought Frossard’s French corps on 6 August 1870.',
+  levels: {
+    primary: {
+      cause: 'General von Steinmetz led a Prussian army against General Frossard’s French corps, which stood by the village of Spicheren.',
+      what: 'On 6 August 1870 that army came on from Saarbrücken, and Frossard’s guns on the Spicheren heights opened against it.',
+      consequence: 'Frossard’s corps withdrew, and the Prussian army was left holding the ground at Spicheren.',
+    },
+    secondary: {
+      cause: 'During the war of 1870 General von Steinmetz directed a Prussian army toward the French frontier. General Frossard commanded the corps posted by Spicheren. Saarbrücken lay on the road that advance used on the morning of the battle. The meeting was a deliberate action for the heights, not a brush between patrols who had missed their way.',
+      what: 'The action is dated 6 August 1870. Prussian troops reached Saarbrücken, found the bridges still standing, and moved onto the high ground beyond the town. Artillery with Frossard’s corps, posted on the Spicheren plateau, opened in reply, and the combat widened as further men arrived. The French remained on their ground, then began to withdraw.',
+      consequence: 'At the close Frossard’s corps had given up the position, and the Prussian army remained in possession at Spicheren. The French did not keep the heights they had held that morning. A subsequent move toward another fortress is not this result. No common toll of the wounded is repeated. The outcome of 6 August 1870 is Prussian success against the corps Frossard commanded.',
+    },
+    university: {
+      cause: 'August 1870 found German columns already over the frontier and a French corps planted on the plateau above a Lorraine village. Frossard was the officer of that corps. Steinmetz’s Prussians were the body that approached by the Saar town and chose to fight on the 6th rather than wait for a later junction of armies. The cause of the day is that choice, made against a corps which had shifted onto ground by the village.',
+      what: 'Once the bridges were seen to be intact, Prussian infantry deployed past the town and drew the fire of French batteries on the plateau. Fresh formations were pushed into the combat as each of them came up. The corps opposite held for a time on ground its commander judged strong. That hold failed, and a retirement started. The work of the date is the assault from the river town and the failure of the French stand.',
+      consequence: 'When the fighting ended, the French no longer held the plateau they had defended. Steinmetz’s command was the side left with the success. Frossard had abandoned the position. The village names the defeat. The line did not retake it. The Saar town was only the way in. What remains of 6 August 1870 is the beating of that corps after the approach along the river.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spicheren', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Franco-German_War', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const vonSteinmetz: EraFigure = {
+  id: 'steinmetz',
+  name: 'General von Steinmetz',
+  role: 'commander',
+  country: 'Prussia',
+  allegiance: 'Prussia',
+  note: 'One page calls him General Karl Friedrich von Steinmetz. The other calls him General v. Steinmetz. The personal names are not shared, so the life uses General von Steinmetz.',
+  bio: {
+    primary: 'General von Steinmetz commanded the Prussian army that fought General Frossard’s corps at Spicheren on 6 August 1870.',
+    secondary: 'General von Steinmetz directed the Prussian army which came up to Spicheren in the war of 1870. On 6 August his troops, advancing from Saarbrücken, engaged the French corps under General Frossard. The day ended with Frossard withdrawing and the Prussians in possession of the village. His part is that command and that success against the corps posted on the heights.',
+    university: 'Steinmetz is the Prussian general over the army that met Frossard at Spicheren. He brought that army to the Saar, and on 6 August 1870 the advance from Saarbrücken brought on the battle at the village. Frossard’s corps gave up its ground, and Steinmetz’s side kept the field. He pressed the attack on the day rather than wait for a later junction of the German armies. His conduct of that Prussian army at Spicheren is the life recorded for 6 August 1870.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spicheren', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Franco-German_War', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const frossard: EraFigure = {
+  id: 'frossard',
+  name: 'General Frossard',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One page calls him General Charles Auguste Frossard. The other calls him General Frossard. The personal names are not shared, so the life uses General Frossard.',
+  bio: {
+    primary: 'General Frossard commanded the French corps that stood at Spicheren and withdrew on 6 August 1870.',
+    secondary: 'General Frossard led the French corps posted on the heights at Spicheren. On 6 August 1870 a Prussian army under General von Steinmetz attacked that corps after coming from Saarbrücken. Frossard’s guns opened the reply, and during the day he began to withdraw. His part is that command and the loss of the ground his corps had held.',
+    university: 'Frossard commanded the French corps at Spicheren. He had posted his men by the village, and on 6 August 1870 he received the Prussian attack that developed from Saarbrücken. His artillery fired from the plateau. Later in the day he drew the corps off, and Steinmetz’s army was left holding the ground the French had defended that morning. The withdrawal of his corps, after that cannonade, is what the day did to his command.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spicheren', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Franco-German_War', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const bautzen1813Place: EraLine = {
+  id: 'bautzen_1813_place',
+  name: 'Bautzen',
+  from: '1813-05-20',
+  to: '1813-05-21',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 20 May 1813 Napoleon attacked an allied army at Bautzen, and the battle lasted into a second day.',
+  waypoints: [{ name: 'Bautzen', lat: 51.1809132, lng: 14.4276003 }],
+  sources: bautzen1813.sources,
+};
+
+export const bautzen1813Links: EraLink[] = [
+  { lineId: 'bautzen_1813_place', eventId: 'bautzen_1813', at: 0 },
+];
+
+export const nive1813Place: EraLine = {
+  id: 'nive_1813_place',
+  name: 'Bayonne',
+  from: '1813-12-09',
+  to: '1813-12-13',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Britain',
+  summary: 'From 9 to 13 December 1813 Wellington’s army fought Marshal Soult’s French army near Bayonne, along the River Nive.',
+  waypoints: [{ name: 'Bayonne', lat: 43.4945144, lng: -1.4736657 }],
+  sources: nive1813.sources,
+};
+
+export const nive1813Links: EraLink[] = [
+  { lineId: 'nive_1813_place', eventId: 'nive_1813', at: 0 },
+];
+
+export const saarbruckenSpicheren1870: EraLine = {
+  id: 'saarbrucken_spicheren_1870',
+  name: 'Saarbrücken to Spicheren',
+  from: '1870-08-06',
+  to: '1870-08-06',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Prussia',
+  summary: 'On 6 August 1870 a Prussian advance came from Saarbrücken and fought General Frossard’s French corps at Spicheren.',
+  waypoints: [
+    { name: 'Saarbrücken', lat: 49.2343620, lng: 6.9963790 },
+    { name: 'Spicheren', lat: 49.1927730, lng: 6.9601964 },
+  ],
+  sources: spicheren1870.sources,
+};
+
+export const spicheren1870Links: EraLink[] = [
+  { lineId: 'saarbrucken_spicheren_1870', eventId: 'spicheren_1870', at: 0 },
+  { lineId: 'saarbrucken_spicheren_1870', eventId: 'spicheren_1870', at: 1 },
+];
