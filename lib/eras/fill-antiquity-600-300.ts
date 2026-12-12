@@ -1126,9 +1126,9 @@ export const himera480: EraEvent = {
   fronts: ['italy'],
   countries: ['Syracuse', 'Carthage'],
   figures: ['gelon'],
-  note: 'Both pages date the battle to 480 BC. One prints a landing at Panormus, a pause of three days, an army of 300,000, and Carthaginian dead estimated at 150,000, including Hamilcar, who dies in the sacrificial fire. The other names no figures and no port. A legend that the victory fell on the day of Thermopylae or Salamis is in the shorter page only. The course in common is the siege, the camp deception, the Syracusan victory, a temple raised afterwards, and a Syracusan advantage of about seventy years.',
+  note: 'Wikipedia and Livius both date the battle to 480 BC. Wikipedia and Diodorus both have Hamilcar spend three days at Panormus and then march along the coast to Himera. Livius names no port. The 1911 account of Palermo equates that city with Panormus, and Diodorus’s note does the same. One page prints an army of 300,000 and Carthaginian dead estimated at 150,000, including Hamilcar, who dies in the sacrificial fire. A legend that the victory fell on the day of Thermopylae or Salamis is in the shorter page only. The course in common is the siege, the camp deception, the Syracusan victory, a temple raised afterwards, and a Syracusan advantage of about seventy years.',
   mapNote:
-    'Himera in Sicily, the city Hamilcar besieged in 480 BC until Gelon of Syracuse broke the Carthaginian force. The mark sits on the ancient site that still bears that name.',
+    'Hamilcar rested three days at Panormus, now Palermo, and in 480 BC marched along the coast to Himera, where Gelon of Syracuse defeated the Carthaginian army.',
   levels: {
     primary: {
       cause: 'Theron of Acragas had taken Himera, and Carthage sent Hamilcar with soldiers and ships to put the town’s old ruler back.',
@@ -1141,7 +1141,7 @@ export const himera480: EraEvent = {
       consequence: 'After the defeat, Carthage did not soon return to a great war on the island. One page gives Syracusan superiority as some seven decades and records a commemorative temple. The other gives seventy years in which Carthage left Sicily alone, and a temple built from the spoils. The particular dedication and the later museum are each a single page. The consequence both support is a long Syracusan lead in Sicily and a temple raised for the victory.',
     },
     university: {
-      cause: 'Read as a coalition rather than as a single assault, the campaign joins a Sicilian tyranny to a sea power. Theron at Acragas had removed Terillus from the coastal city. The exile’s appeal gave Carthage a pretext, and Hamilcar used it, collecting troops and hulls before investing the walls. Gelon’s call to arms is the Syracusan half of the same choice: an ally was under blockade, and the ruler in Syracuse elected to fight. One narrative adds a landing at Panormus and a pause of three days. The other compresses the approach into the western part of the island. Those itineraries stay with the page that prints them. The cause that survives comparison is the expulsion, the appeal, the siege, and Syracuse’s choice to answer.',
+      cause: 'Read as a coalition rather than as a single assault, the campaign joins a Sicilian tyranny to a sea power. Theron at Acragas had removed Terillus from the coastal city. The exile’s appeal gave Carthage a pretext, and Hamilcar used it, collecting troops and hulls before investing the walls. Gelon’s call to arms is the Syracusan half of the same choice: an ally was under blockade, and the ruler in Syracuse elected to fight. Two accounts have Hamilcar rest three days at Panormus, the harbour now called Palermo, and then march along the coast to Himera. A third account of the battle names no harbour. The cause that survives comparison is the expulsion, the appeal, the march from Panormus, the siege, and Syracuse’s choice to answer.',
       what: 'The tactical core is the false reinforcement. Selinus was expected to send help, and a party allowed into the encampment was hostile. From that admission the assault followed, and the investing army collapsed. One account, leaning on Herodotus, keeps its attention on the struggle among the tents. The other, leaning on Diodorus, stresses how late the defenders of the camp understood whom they had admitted. A death in the sacrificial fire, and any count of the slain, appear in only one of the modern pages, so they are not narrated as common fact. No shared day is printed. The action in common is the ruse, the assault, and a Syracusan success in 480 BC.',
       consequence: 'The aftermath is a change in the balance of the island, not a change of dynasty overseas. Predominance is timed, in one account, at about seven decades, with a shrine whose foundations still mark the ground. The parallel account times a withdrawal at seventy years and credits public building to the plunder. A legend that the Sicilian success fell on the same day as Thermopylae or Salamis is carried by the shorter page alone. Setting that legend aside, both pages leave a victorious Syracuse and a monument raised because of this field.',
     },
@@ -1149,6 +1149,8 @@ export const himera480: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Himera_(480_BC)', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/battle/himera-480-bce/', publisher: 'Livius' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0084:book=11:chapter=20', publisher: 'Loeb Classical Library' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Palermo', publisher: '1911 Encyclopaedia Britannica' },
   ],
 };
 
@@ -1619,15 +1621,19 @@ const nemea394Place: EraLine = {
 };
 
 
-const himera480Place: EraLine = {
-  id: 'himera_480_place',
-  name: 'Himera',
+const himera480March: EraLine = {
+  id: 'himera_480_march',
+  name: 'Panormus to Himera',
   from: '-480',
   to: '-480',
   domain: 'land',
-  mover: 'Syracuse',
-  summary: 'In 480 BC Gelon of Syracuse defeated the Carthaginian army besieging Himera, and the victors raised a temple on the field.',
-  waypoints: [{ name: 'Himera', lat: 37.9681844, lng: 13.8214149 }],
+  routeKind: 'march',
+  mover: 'Carthage',
+  summary: 'In 480 BC Hamilcar rested three days at Panormus, now Palermo, and marched along the coast to Himera, where Gelon of Syracuse defeated him.',
+  waypoints: [
+    { name: 'Palermo', lat: 38.1112268, lng: 13.3524434 },
+    { name: 'Himera', lat: 37.9681844, lng: 13.8214149 },
+  ],
   sources: himera480.sources,
 };
 
@@ -1658,7 +1664,7 @@ const lade494Place: EraLine = {
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
   sphacteria425March,
   veii396Place,
-  himera480Place,
+  himera480March,
   allia387Place,
   lade494Place,
   mantinea362Place,
@@ -1688,7 +1694,8 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'sphacteria_425_march', eventId: 'sphacteria_425', at: 0 },
   { lineId: 'sphacteria_425_march', eventId: 'sphacteria_425', at: 1 },
   { lineId: 'veii_396_place', eventId: 'veii_396', at: 0 },
-  { lineId: 'himera_480_place', eventId: 'himera_480', at: 0 },
+  { lineId: 'himera_480_march', eventId: 'himera_480', at: 0 },
+  { lineId: 'himera_480_march', eventId: 'himera_480', at: 1 },
   { lineId: 'allia_387_place', eventId: 'allia_387', at: 0 },
   { lineId: 'lade_494_place', eventId: 'lade_494', at: 0 },
   { lineId: 'mantinea_362_place', eventId: 'mantinea_362', at: 0 },

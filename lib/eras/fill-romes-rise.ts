@@ -79,8 +79,8 @@ export const zama202: EraEvent = {
   fronts: ['africa'],
   countries: ['Roman Republic', 'Carthage'],
   figures: ['hannibal', 'scipio_africanus'],
-  note: 'Both accounts place the decisive battle at Zama in 202 BCE and name Scipio and Hannibal. One account sets the fight in Tunisia and calls it the final battle of the Second Punic War. The other dates the clash to 19 October 202 at Zama. That October day is absent from the battle narrative. Casualty totals are not shared.',
-  mapNote: 'Zama is the African battlefield where Scipio Africanus defeated Hannibal in 202 BCE, near modern Siliana in Tunisia.',
+  note: 'Wikipedia and the life of Hannibal place the decisive battle at Zama in 202 BCE and name Scipio and Hannibal. One account sets the fight in Tunisia and calls it the final battle of the Second Punic War. The other dates the clash to 19 October 202 at Zama. That October day is absent from the battle narrative. Casualty totals are not shared. Wikipedia and Polybius both have Hannibal leave Hadrumetum, which Polybius spells Adrumetum, and camp near Zama. The 1911 account places that town at modern Susa. A march of five days is on the Wikipedia page only.',
+  mapNote: 'Hannibal left Hadrumetum, the town now called Sousse, and in 202 BC marched inland to camp near Zama, where Scipio Africanus defeated him.',
   levels: {
     primary: {
       cause: 'In 202 BCE, in the Second Punic War, Scipio Africanus and Hannibal brought their armies to Zama in North Africa.',
@@ -101,6 +101,9 @@ export const zama202: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Zama', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html', publisher: 'Loeb Classical Library' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hadrumetum', publisher: '1911 Encyclopaedia Britannica' },
+    { url: 'https://en.wikipedia.org/wiki/Hadrumetum', publisher: 'Wikipedia' },
   ],
 };
 
@@ -179,15 +182,19 @@ const trebia218Place: EraLine = {
   sources: trebia218.sources,
 };
 
-const zama202Place: EraLine = {
-  id: 'zama_202_place',
-  name: 'Zama',
+const zama202March: EraLine = {
+  id: 'zama_202_march',
+  name: 'Hadrumetum to Zama',
   from: '-202',
   to: '-202',
   domain: 'land',
-  mover: 'Roman Republic',
-  summary: 'In 202 BCE Scipio Africanus’s Roman army defeated Hannibal at Zama in North Africa.',
-  waypoints: [{ name: 'Zama', lat: 36.1121194, lng: 9.2858705 }],
+  routeKind: 'march',
+  mover: 'Carthage',
+  summary: 'In 202 BC Hannibal left Hadrumetum, now Sousse, marched inland, and camped near Zama, where Scipio Africanus defeated him.',
+  waypoints: [
+    { name: 'Sousse', lat: 35.8288284, lng: 10.6405254 },
+    { name: 'Zama', lat: 36.1121194, lng: 9.2858705 },
+  ],
   sources: zama202.sources,
 };
 
@@ -1510,7 +1517,7 @@ export const ROMES_RISE_EVENTS: EraEvent[] = [munda45, dyrrhachium48, zela47, at
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202Place, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
+export const ROMES_RISE_LINES: EraLine[] = [dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217Place, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -1531,7 +1538,8 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'syracuse_212_place', eventId: 'syracuse_212', at: 0 },
   { lineId: 'trasimene_217_place', eventId: 'trasimene_217', at: 0 },
   { lineId: 'trebia_218_place', eventId: 'trebia_218', at: 0 },
-  { lineId: 'zama_202_place', eventId: 'zama_202', at: 0 },
+  { lineId: 'zama_202_march', eventId: 'zama_202', at: 0 },
+  { lineId: 'zama_202_march', eventId: 'zama_202', at: 1 },
   { lineId: 'philippi_42_place', eventId: 'philippi_42', at: 0 },
   { lineId: 'metaurus_207_place', eventId: 'metaurus_207', at: 0 },
   { lineId: 'alesia_52_place', eventId: 'alesia_52', at: 0 },
