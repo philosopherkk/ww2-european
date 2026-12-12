@@ -5285,3 +5285,197 @@ export const marsLaTour1870Links: EraLink[] = [
   { lineId: 'mars_vionville_1870', eventId: 'mars_la_tour_1870', at: 0 },
   { lineId: 'mars_vionville_1870', eventId: 'mars_la_tour_1870', at: 1 },
 ];
+
+export const lutzen1813: EraEvent = {
+  id: 'lutzen_1813',
+  date: '1813-05-02',
+  precision: 'day',
+  title: 'Battle of Lützen',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France', 'Prussia', 'Russia'],
+  figures: ['napoleon_bonaparte', 'wittgenstein'],
+  note: 'One page dates the fight 2 May 1813 near the town of Lützen and names the villages Kaja, Kleingörschen, Großgörschen and Rahna. The other dates 2 May, spells two of those villages Gross-Görschen and Kaya, and says Wittgenstein commanded the allies in place of Kutusov. Blücher is named on one page only. Strengths are not repeated. Napoleon already has a life.',
+  mapNote: 'Lützen and the village of Großgörschen, where Wittgenstein’s allied army attacked the French on 2 May 1813.',
+  levels: {
+    primary: {
+      cause: 'Napoleon led the French army at Lützen in Saxony, and Wittgenstein commanded the Prussian and Russian troops who came against it.',
+      what: 'On 2 May 1813 those allies attacked the French near Lützen and at Großgörschen, and the French drove the attack back.',
+      consequence: 'The French kept the field at Lützen, and Wittgenstein’s army left the ground after the fight.',
+    },
+    secondary: {
+      cause: 'In the spring of 1813 Napoleon brought a French host back into Saxony, and an allied force of Prussian and Russian soldiers stood across his path. Wittgenstein directed those allies. The town of Lützen gave the collision its name, and the village of Großgörschen lay on the same ground. The meeting was a set battle, not a brush between patrols who had lost their road.',
+      what: 'Fighting occupied 2 May 1813. Allied soldiers opened against the French posted by Lützen, and the struggle also ran through Großgörschen. Napoleon brought further men forward and turned the onset. Wittgenstein’s troops could not hold the ground they had seized early. The course of that date is the allied blow and the French recovery which followed it.',
+      consequence: 'When the firing died away the French remained in possession around Lützen. The allied army under Wittgenstein drew off. No tally of the fallen is kept. The result stored for 2 May 1813 is a French success at Lützen and at Großgörschen, together with the departure of the force Wittgenstein had led.',
+    },
+    university: {
+      cause: 'Saxony in the spring of 1813 was the country through which Napoleon hoped to re-establish his army after the retreat from Russia. An allied body of Prussian and Russian regiments, directed by Wittgenstein, moved to strike that army before it could gather. Lützen named the town beside which the armies met. Großgörschen was a village of the same day’s ground. What produced the collision was Wittgenstein’s decision to attack on 2 May, rather than to wait for a later concentration.',
+      what: 'Allied infantry began the day’s work against French troops near Lützen, while Großgörschen also lay in the fighting. Napoleon, once he understood where the blow had fallen, formed a reserve and sent it forward. The allied line, which had pressed at first, was broken by that reserve. Wittgenstein did not restore the position. The labour of 2 May is that opening blow, the French reply, and the failure of the allied attack to remain on the ground it had taken.',
+      consequence: 'By the close of the day the French held the advantage at Lützen. Wittgenstein’s command left the field. Later movements towards Leipzig belong to the days that followed and are not this result. No table of losses is adopted. The consequence kept for 2 May 1813 is the defeat of the attack Wittgenstein had ordered, and the French possession of the ground at Lützen and Großgörschen.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1813)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const wittgenstein: EraFigure = {
+  id: 'wittgenstein',
+  name: 'Wittgenstein',
+  role: 'commander',
+  country: 'Russia',
+  allegiance: 'Russia',
+  note: 'One page calls him Russian General Wittgenstein and names him with Blücher. The other says Wittgenstein commanded the allies in place of Kutusov. The personal name Peter is on one page only, so the life keeps Wittgenstein and the command at Lützen.',
+  bio: {
+    primary: 'Wittgenstein commanded the Prussian and Russian army that attacked Napoleon’s French troops at Lützen on 2 May 1813.',
+    secondary: 'Wittgenstein directed the allied army of Prussians and Russians which met Napoleon at Lützen. On 2 May 1813 he opened the attack, and the fighting also took in the village of Großgörschen. The French recovered the ground, and the army he led drew off. His part was that command and that unsuccessful onset. A personal name beyond Wittgenstein is not the style kept here.',
+    university: 'Wittgenstein is the officer who, on 2 May 1813, headed the Prussian and Russian body that struck the French at Lützen. He chose to attack rather than to let Napoleon’s army gather unopposed in Saxony. The village of Großgörschen lay on the same ground. Once the French reserve came forward, the allied line could not keep what it had taken, and Wittgenstein’s men left the field. Napoleon’s own conduct of the French side is a separate command. What remains is Wittgenstein’s direction of the attack and the retreat that followed the French recovery.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1813)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const lutzenGross1813: EraLine = {
+  id: 'lutzen_gross_1813',
+  name: 'Großgörschen and Lützen',
+  from: '1813-05-02',
+  to: '1813-05-02',
+  domain: 'land',
+  routeKind: 'corridor',
+  mover: 'Prussia and Russia',
+  summary: 'On 2 May 1813 Wittgenstein’s allied army attacked the French at Großgörschen and at Lützen, and the French drove that attack back.',
+  waypoints: [
+    { name: 'Großgörschen', lat: 51.2167000, lng: 12.1833000 },
+    { name: 'Lützen', lat: 51.2585623, lng: 12.1459521 },
+  ],
+  sources: lutzen1813.sources,
+};
+
+export const lutzen1813Links: EraLink[] = [
+  { lineId: 'lutzen_gross_1813', eventId: 'lutzen_1813', at: 0 },
+  { lineId: 'lutzen_gross_1813', eventId: 'lutzen_1813', at: 1 },
+];
+
+export const marengo1800: EraEvent = {
+  id: 'marengo_1800',
+  date: '1800-06-14',
+  precision: 'day',
+  title: 'Battle of Marengo',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['France', 'Austria'],
+  figures: ['napoleon_bonaparte', 'melas', 'desaix'],
+  note: 'One page calls the Austrian commander General Michael von Melas and the ground Spinetta Marengo. The other calls him Baron Melas and the place the village of Marengo, east-south-east of Alessandria. Both date 14 June 1800 and say Napoleon defeated that army. One page says Desaix fell in the attack. The other counts him among the French casualties. Strengths are omitted. Napoleon already has a life.',
+  mapNote: 'The plain at Marengo, east of Alessandria, where Napoleon’s French army defeated Melas on 14 June 1800.',
+  levels: {
+    primary: {
+      cause: 'Napoleon led a French army near Alessandria, and Melas brought an Austrian army onto the plain at Marengo.',
+      what: 'On 14 June 1800 the Austrians attacked, Desaix’s division reached the field, and the French then defeated Melas.',
+      consequence: 'The Austrian army was beaten at Marengo, and Desaix fell in the attack that helped to turn the day.',
+    },
+    secondary: {
+      cause: 'In June 1800 a French army under Napoleon, then First Consul, closed on an Austrian army commanded by Melas near the city of Alessandria in Piedmont. The ground of the trial was the plain at Marengo, east of that city. The meeting was a set battle between those armies, not a skirmish of lost outposts. No roll of battalions is copied into this opening.',
+      what: 'The engagement fell on 14 June 1800. Melas’s Austrians attacked the French on the plain at Marengo. Desaix, whose division had been called back, reached the field and went into the attack, and he fell there. The French then beat the Austrian army. The course of the day is that Austrian onset, Desaix’s arrival, and the French success which followed.',
+      consequence: 'Melas’s army did not keep the plain at Marengo. Napoleon’s troops held the advantage when the fighting ended, and the Austrian force was defeated. Desaix was among the French who were lost in the attack. Later claims about the political use of the victory are a further story. The result kept for 14 June 1800 is the defeat of the Austrian army at Marengo.',
+    },
+    university: {
+      cause: 'The June collision sits in Napoleon’s Italian campaign of 1800, after he had brought a French army across the Alps and towards the Austrian force Melas still commanded. That force lay about Alessandria. The plain at Marengo, east of the city, was the ground on which the armies met. What produced the battle was Melas’s decision to attack on 14 June, and Napoleon’s presence with the French troops who received it. The approach on the days before the 14th is a further story.',
+      what: 'Austrian columns came against the French on the plain. The first French line was pressed back. Desaix’s division, recalled to the field, arrived during the afternoon and advanced into the attack, and Desaix fell while that attack was under way. French cavalry then broke the Austrian column. The labour of 14 June is the Austrian pressure, the return of Desaix’s men, and the reversal that left Melas’s army beaten. No single hour is made to stand for the whole day.',
+      consequence: 'By the end of the day the French held the upper hand at Marengo. The Austrian army Melas had led was defeated and driven from the plain. Desaix’s fall removed the general who had headed the division in that counter-stroke. A propaganda campaign in Paris belongs to the sequel and is not this result. The consequence kept for 14 June 1800 is Napoleon’s victory over Melas at Marengo, and the loss of Desaix in the attack.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Marengo', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marengo', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const melas: EraFigure = {
+  id: 'melas',
+  name: 'Melas',
+  role: 'commander',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'One page styles him General Michael von Melas. The other styles him Baron Melas and gives the years 1729 to 1806. The personal name, the title and the years are not on both pages, so the life keeps Melas and the command at Marengo.',
+  bio: {
+    primary: 'Melas commanded the Austrian army that Napoleon defeated on the plain at Marengo on 14 June 1800.',
+    secondary: 'Melas headed the Austrian army which fought Napoleon on the plain at Marengo, east of Alessandria. On 14 June 1800 his troops attacked the French and were defeated. Desaix fell in the French attack that helped to turn the day. The life is Melas’s command of the army that lost the plain. A baronial title and a personal name are not the style kept here.',
+    university: 'Melas is the Austrian commander whose army met Napoleon on the plain at Marengo on 14 June 1800. The ground lies east of Alessandria, and his troops were the side that opened the attack. The French, after being pressed, defeated that army once Desaix’s division had come back onto the field. Desaix fell in the attack. A birth year and a title appear on one side only and are omitted. What remains is Melas’s conduct of the Austrian army and the defeat inflicted on it at Marengo.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Marengo', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marengo', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const desaix: EraFigure = {
+  id: 'desaix',
+  name: 'Desaix',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'One page says Desaix fell in the attack. The other counts him among the French casualties and marks his name with a dagger in the list of commanders. A longer personal name is on one page only, so the life keeps Desaix, the return to the field, and his fall.',
+  bio: {
+    primary: 'Desaix led the French division that reached the field of Marengo on 14 June 1800, and he fell in the attack.',
+    secondary: 'Desaix commanded a French division which Napoleon recalled to the plain at Marengo. He arrived on 14 June 1800 while Melas’s Austrians were pressing the French, and he went forward in the attack. He fell there. The life is that return to the field and that fall. A longer personal name is not the style kept here.',
+    university: 'Desaix is the French general whose division came onto the plain at Marengo on the afternoon of 14 June 1800, after Napoleon had called it back from a detached march. Melas’s Austrians had already pressed the French line. Desaix advanced into the attack and fell while that attack was under way. The cavalry charge that completed the French success belongs to another officer. What remains is Desaix’s return to the field and his fall in the onset that helped to turn the battle against the Austrian army.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Marengo', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marengo', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const worth1870: EraEvent = {
+  id: 'worth_1870',
+  date: '1870-08-06',
+  precision: 'day',
+  title: 'Battle of Wörth',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Prussia', 'France'],
+  figures: ['macmahon'],
+  note: 'One page calls the fight the Battle of Wörth, also Reichshoffen or Frœschwiller, and names Crown Prince Frederick William. The other calls it the Battle of Wörth, places MacMahon’s corps on the left bank of the Sauer, and calls the German commander the crown prince of Prussia. The personal name and the alternate battle titles are not on both pages. MacMahon already has a life. Strengths are omitted.',
+  mapNote: 'The village of Wörth, on the Sauer, where the crown prince’s German army defeated Marshal MacMahon on 6 August 1870.',
+  levels: {
+    primary: {
+      cause: 'Marshal MacMahon held a French position by the village of Wörth, on the Sauer, and the crown prince’s German army came against it.',
+      what: 'On 6 August 1870 the armies fought at Wörth, and French resistance ended in the course of the afternoon.',
+      consequence: 'The crown prince’s army defeated Marshal MacMahon, and the French no longer held their position at Wörth.',
+    },
+    secondary: {
+      cause: 'Early in the war of 1870 Marshal MacMahon had placed a French corps on the left bank of the Sauer, by the village of Wörth. A German army under the crown prince came up to that position. The collision was a chosen battle for the village, not a meeting of patrols on an open road. No list of corps beyond those commanders is copied into this opening.',
+      what: 'The fighting fell on 6 August 1870. German troops attacked the French at Wörth, and the struggle ran through the day. MacMahon’s men received that attack. By the afternoon French resistance on the position had ended. The course of the date is that German assault and the failure of the French stand beside the Sauer.',
+      consequence: 'When the firing stopped, the crown prince’s army had the victory. Marshal MacMahon did not keep Wörth. The French force which had held the bank of the Sauer was beaten. No toll of the wounded is repeated. The result of 6 August 1870 is that German success against the army MacMahon commanded at the village.',
+    },
+    university: {
+      cause: 'The August fighting at Wörth belongs to the opening of the war between the German armies and France. MacMahon had chosen to stand with a French corps on the Sauer, using the village of Wörth as the mark of that stand. The crown prince commanded the German army that found him there. What brought on the battle was the decision to fight on 6 August, rather than to slip away before the German host could close. Neighbouring French help, hoped for and not received, belongs to the prelude.',
+      what: 'German infantry and guns opened against the French line at dawn of the battle day and kept feeding men into the fight. MacMahon’s corps held for a time on the ground by Wörth. Through the afternoon that hold failed, first on one wing and then along the rest of the position. The labour of 6 August is that prolonged assault and the collapse of organised French resistance beside the Sauer. Hours of particular brigades are finer than the day and are left aside.',
+      consequence: 'By late afternoon the French army at Wörth was no longer a formed body on the ground it had defended that morning. The crown prince’s troops were the force associated with the victory. MacMahon’s command had been defeated. The village was the ground of that defeat. The French stand did not recover. The consequence kept for 6 August 1870 is the German defeat of Marshal MacMahon at Wörth.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_W%C3%B6rth', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Franco-German_War', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const worth1870Place: EraLine = {
+  id: 'worth_1870_place',
+  name: 'Wörth',
+  from: '1870-08-06',
+  to: '1870-08-06',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Prussia',
+  summary: 'On 6 August 1870 the crown prince’s German army defeated Marshal MacMahon’s French troops at the village of Wörth, on the Sauer.',
+  waypoints: [{ name: 'Wörth', lat: 48.9399476, lng: 7.7432539 }],
+  sources: worth1870.sources,
+};
+
+export const worth1870Links: EraLink[] = [
+  { lineId: 'worth_1870_place', eventId: 'worth_1870', at: 0 },
+];

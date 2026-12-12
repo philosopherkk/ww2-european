@@ -266,6 +266,16 @@ import {
   marsLaTour1870,
   marsVionville1870,
   marsLaTour1870Links,
+  lutzen1813,
+  lutzenGross1813,
+  lutzen1813Links,
+  wittgenstein,
+  marengo1800,
+  melas,
+  desaix,
+  worth1870,
+  worth1870Place,
+  worth1870Links,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -845,6 +855,16 @@ const round22: EraEpisode = {
   links: [...jena1806Links, ...magenta1859Links, ...marsLaTour1870Links],
 };
 
+const round23: EraEpisode = {
+  id: 'long-nineteenth-round23',
+  title: 'Marengo, Lützen, and Wörth',
+  monthLabel: 'June 1800 – August 1870',
+  events: [marengo1800, lutzen1813, worth1870],
+  lines: [lutzenGross1813, worth1870Place],
+  figures: [melas, desaix, wittgenstein, macmahon],
+  links: [...lutzen1813Links, ...worth1870Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23] as EraEpisode[],
 };
