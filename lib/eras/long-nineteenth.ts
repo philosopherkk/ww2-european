@@ -287,6 +287,16 @@ import {
   spicheren1870Links,
   vonSteinmetz,
   frossard,
+  friedland1807,
+  bennigsen,
+  dresden1813,
+  dresden1813Place,
+  dresden1813Links,
+  schwarzenberg,
+  khartoum1885,
+  khartoum1885Place,
+  khartoum1885Links,
+  gordon,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -886,6 +896,16 @@ const round24: EraEpisode = {
   links: [...bautzen1813Links, ...nive1813Links, ...spicheren1870Links],
 };
 
+const round25: EraEpisode = {
+  id: 'long-nineteenth-round25',
+  title: 'Friedland, Dresden, and Khartoum',
+  monthLabel: 'June 1807 – January 1885',
+  events: [friedland1807, dresden1813, khartoum1885],
+  lines: [dresden1813Place, khartoum1885Place],
+  figures: [bennigsen, schwarzenberg, gordon],
+  links: [...dresden1813Links, ...khartoum1885Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25] as EraEpisode[],
 };

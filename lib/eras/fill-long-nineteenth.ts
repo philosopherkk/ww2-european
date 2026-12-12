@@ -5673,3 +5673,193 @@ export const spicheren1870Links: EraLink[] = [
   { lineId: 'saarbrucken_spicheren_1870', eventId: 'spicheren_1870', at: 0 },
   { lineId: 'saarbrucken_spicheren_1870', eventId: 'spicheren_1870', at: 1 },
 ];
+
+export const friedland1807: EraEvent = {
+  id: 'friedland_1807',
+  date: '1807-06-14',
+  precision: 'day',
+  title: 'Battle of Friedland',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France', 'Russia'],
+  figures: ['napoleon_bonaparte', 'bennigsen', 'lannes'],
+  note: 'Wikipedia places the battlefield at Friedland in Prussia and equates that town with Pravdinsk in Russia. It also prints the personal name Levin August von Bennigsen. The 1911 Napoleonic Campaigns article names Friedland, Bennigsen, and the Russian retreat over the Alle on 14 June, and does not print Pravdinsk or that personal name. The later name of the town is not shared, so it is not used above. Strengths differ and are omitted. Napoleon and Lannes already have lives.',
+  mapNote: 'Friedland, where Napoleon’s French army defeated Bennigsen’s Russians on 14 June 1807, and the beaten army retreated over the Alle.',
+  levels: {
+    primary: {
+      cause: 'Bennigsen’s Russian army stood at Friedland, and Napoleon brought the French army up to attack that position.',
+      what: 'On 14 June 1807 the French defeated the Russians at Friedland, and the beaten army fell back across the Alle.',
+      consequence: 'The retreat over the Alle left the French holding the field, and Bennigsen’s men no longer kept Friedland.',
+    },
+    secondary: {
+      cause: 'In June 1807 Bennigsen posted the Russian army at the town of Friedland, and Napoleon turned the French columns against that position. Lannes was already out ahead of the main body when the battle opened. The collision was a set action between the two armies, not a chance meeting of patrols on the road.',
+      what: 'The engagement fell on 14 June 1807. Lannes began the fighting against the Russians while further French troops were still coming onto the ground, and the attack then spread across the field. By the close of the day the Russian line had been beaten. Bennigsen’s soldiers retreated over the Alle, and Friedland was no longer a town they held.',
+      consequence: 'Friedland cost the Russian army a sharp defeat and the ground it had occupied. The withdrawal across the river ended the battle, and the French remained the side in possession. No common tally of the dead is repeated here. What the day settled is Napoleon’s victory over Bennigsen at that town, and the Russian departure over the Alle.',
+    },
+    university: {
+      cause: 'After the unfinished trial at Eylau, the campaign in Prussia brought the armies together again at a riverside town. Bennigsen, commanding the Russians, posted them at Friedland, where the Alle lay across the line of a retreat. Once Napoleon knew where that army stood, he directed the French columns onto the town. Lannes, nearest the place, was to watch it and then to fight while the rest of the army closed up.',
+      what: 'Combat on 14 June 1807 began with that advanced guard and widened as fresh French formations reached the ground. The emperor’s mass came into the action during the day, and the Russian army was driven from its position. A general attack finished the engagement. Bennigsen’s men left the field and crossed the Alle. The town that had anchored their stand passed out of their hands before night.',
+      consequence: 'The crossing of the Alle is the close of the battle. French troops were left holding Friedland, and the Russian host that had offered battle there was in retreat. The defeat did not need a later siege to be complete: the army Bennigsen had posted at the town was no longer there. The result of 14 June 1807 is Napoleon’s victory over that Russian command and the failure of the stand beside the river.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Friedland', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const bennigsen: EraFigure = {
+  id: 'bennigsen',
+  name: 'Bennigsen',
+  role: 'commander',
+  country: 'Russia',
+  allegiance: 'Russia',
+  note: 'One page calls him General Levin August von Bennigsen. The other calls him Bennigsen. The personal name is not in both, so the life uses Bennigsen and the defeat at Friedland. Napoleon and Lannes already have lives.',
+  bio: {
+    primary: 'Bennigsen commanded the Russian army that Napoleon defeated at Friedland on 14 June 1807, and his men retreated over the Alle.',
+    secondary: 'Bennigsen directed the Russian army in the June campaign that ended at Friedland. He posted that army at the town, and on 14 June 1807 Napoleon’s French troops attacked and beat it. The Russians retreated across the Alle. His part is that command and the defeat on the river bank.',
+    university: 'Bennigsen is the Russian commander who offered battle at Friedland during the Prussian campaign of 1807. On 14 June he stood against Napoleon at that town, and the French attack drove his men off the ground. They retreated over the Alle once the day turned against them. His conduct of the army that lost Friedland, and the withdrawal across the river, is the life recorded for 14 June 1807.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Friedland', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const dresden1813: EraEvent = {
+  id: 'dresden_1813',
+  date: '1813-08-27',
+  precision: 'day',
+  title: 'Battle of Dresden',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France', 'Austria', 'Russia'],
+  figures: ['napoleon_bonaparte', 'schwarzenberg'],
+  note: 'Wikipedia dates the fighting 26–27 August 1813 and has Napoleon reach the city on the morning of the 26th. The 1911 Napoleonic Campaigns article has the army enter Dresden on the morning of the 27th, a few hours before the allied attack, and the Austrians and Russians beaten by noon that day. The day used is 27 August. A mileage for the approach, and the hour of noon, are not the same statement, so neither is repeated above. Strengths differ and are omitted. Napoleon already has a life. Karl von Schwarzenberg is the personal name on one side only, so the life uses Schwarzenberg. Saint-Cyr is named with the garrison on one side and as St Cyr on the other, so he is not given a life.',
+  mapNote: 'Dresden, the Saxon capital on the Elbe, where Napoleon defeated an Austrian and Russian attack on 27 August 1813.',
+  levels: {
+    primary: {
+      cause: 'Napoleon led the French army to Dresden when Schwarzenberg brought an allied host down the Elbe against the Saxon capital.',
+      what: 'On 27 August 1813 the French defeated the Austrian and Russian attack, and those allies began to fall back from the city.',
+      consequence: 'Dresden remained in French hands, yet the beaten army was not destroyed, and the coalition kept the field.',
+    },
+    secondary: {
+      cause: 'Late in the summer of 1813 allied columns were closing on the French hold in Saxony. News that Schwarzenberg was coming down the Elbe valley made the capital look exposed, so Napoleon dropped a blow aimed elsewhere and rushed his main body to the threatened city. He chose to accept battle at Dresden rather than leave the garrison to meet that host alone.',
+      what: 'Allied soldiers attacked the place, and the contest on 27 August went to the French. Austrian and Russian troops were driven off and started a retreat, with French units pressing behind them. The win was real, but it stopped short of a chase that would have wiped out the force just beaten.',
+      consequence: 'Because the allies got away, success at Dresden did not dissolve their partnership. A French corps that later pushed across their line of withdrawal was crushed near Kulm. Further reverses struck other French commanders the same week, far from the Elbe city. The result is a victory the coalition was able to outlive.',
+    },
+    university: {
+      cause: 'Saxony in August 1813 was the hinge of that year’s campaign. An allied movement under Schwarzenberg, already travelling the Elbe, put the Saxon capital in immediate peril, and the messages from that city were too grave to ignore. Napoleon therefore abandoned a stroke he had been preparing in another quarter and shifted the mass of his field force onto Dresden. Meeting the assault himself, instead of trusting the troops already posted there, is the decision that produced the engagement.',
+      what: 'When the attack opened, French formations kept the city and then gained the upper hand. On 27 August the Austrian and Russian parts of the attacking host were thrown back and began to retire from the ground they had taken. French soldiers followed that retirement for a time. They did not turn the repulse into the capture or the ruin of the whole body that had come against Dresden that day.',
+      consequence: 'Survival of the attacking host mattered more than the ground it lost outside the city. The coalition remained able to fight on, and a detached French corps which tried to block the withdrawal was itself overwhelmed beside Kulm. Separate defeats overtook other marshals during the same stretch of days, away from Dresden. The battle stands as a sharp local success that left the wider alliance intact and still in the war.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Dresden', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const schwarzenberg: EraFigure = {
+  id: 'schwarzenberg',
+  name: 'Schwarzenberg',
+  role: 'commander',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'One page calls him Generalissimo Karl von Schwarzenberg and also Karl Philipp Fürst zu Schwarzenberg. The other names Schwarzenberg without those titles. The life keeps the surname and the failed attack at Dresden. Napoleon already has a life.',
+  bio: {
+    primary: 'Schwarzenberg led the allied host that came down the Elbe against Dresden, where Napoleon defeated that attack on 27 August 1813.',
+    secondary: 'Schwarzenberg commanded the allied advance along the Elbe that put Dresden in danger in August 1813. Napoleon hurried his army to the city and, on 27 August, beat the Austrian and Russian troops of that host. The allies retreated and were not destroyed. Schwarzenberg’s part is the command of the attack that failed at the Saxon capital.',
+    university: 'Schwarzenberg is the allied commander whose movement down the Elbe drew Napoleon back to Dresden. He pressed that valley while the French army was committed elsewhere, and the alarm from the city changed the French plan. On 27 August 1813 the attack he had brought on was defeated, and the Austrian and Russian troops fell back from the Saxon capital. His command of that failed assault, and the retreat that followed it, is the work attached to his name for the day.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Dresden', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const dresden1813Place: EraLine = {
+  id: 'dresden_1813_place',
+  name: 'Dresden',
+  from: '1813-08-27',
+  to: '1813-08-27',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 27 August 1813 Napoleon’s army defeated the Austrian and Russian attack at the city of Dresden.',
+  waypoints: [{ name: 'Dresden', lat: 51.0493286, lng: 13.7381437 }],
+  sources: dresden1813.sources,
+};
+
+export const dresden1813Links: EraLink[] = [
+  { lineId: 'dresden_1813_place', eventId: 'dresden_1813', at: 0 },
+];
+
+export const khartoum1885: EraEvent = {
+  id: 'khartoum_1885',
+  date: '1885-01-26',
+  precision: 'day',
+  title: 'Siege of Khartoum',
+  kind: 'siege',
+  fronts: ['africa'],
+  countries: ['Britain', 'Egypt'],
+  figures: ['gordon', 'garnet_wolseley'],
+  note: 'Wikipedia dates the siege from 13 March 1884 to 26 January 1885. The 1911 life of Gordon dates his arrival on 18 February 1884, the start of the siege on 18 March, and the fall by his holding out until 26 January, the city being found taken on 28 January, two days after he was killed. The shared day of the fall is 26 January 1885. The opening day is not the same, so it is not used above. Muhammad Ahmad and Mahommed Ahmed are not the same spelling, so the Mahdi is not given a life. Strengths differ and are omitted. Wolseley already has a life.',
+  mapNote: 'Khartoum in Sudan, where the Mahdi’s troops captured the city on 26 January 1885 and Charles George Gordon was killed.',
+  levels: {
+    primary: {
+      cause: 'Charles George Gordon was sent to Khartoum to arrange an evacuation, and the Mahdi’s forces then closed around the city.',
+      what: 'The defence lasted into the next year, and on 26 January 1885 the Mahdi’s troops took Khartoum and Gordon was killed.',
+      consequence: 'Khartoum fell to the Mahdi, and the relief steamers reached the city only after it had been captured.',
+    },
+    secondary: {
+      cause: 'London asked Gordon to go to the Sudanese capital and see how the Egyptian garrisons might be withdrawn. He was in Khartoum in February 1884 and had begun moving people out. Before that task could be finished, followers of the Mahdi shut the approaches, and the town was cut off from outside help.',
+      what: 'The garrison held its works through the remainder of 1884. On 26 January 1885 the Mahdi’s men broke into Khartoum. Gordon died as the place was taken. A relieving party that was coming up by river had not yet arrived when the defence collapsed.',
+      consequence: 'With the capital in the Mahdi’s hands, the siege was over and the garrison’s stand had failed. Steamers which had gone down the Nile to meet the relieving force came back to a city already lost. Gordon’s death there ended any hope that the hold on Khartoum could be restored by that expedition.',
+    },
+    university: {
+      cause: 'The British government, unwilling to send an army at the outset, chose Gordon to examine an evacuation of the Egyptian posts in Sudan. He reached Khartoum in February 1884, where many inhabitants expected him to save the country rather than empty it. Isolation followed quickly. Once the Mahdi’s adherents closed on the town, the roads were gone and the capital had to be held with the men and food still inside it.',
+      what: 'Months of resistance carried the defence into January 1885. Stores inside the city ran down, yet Khartoum did not fall before the 26th of that month. On that day the Mahdi’s troops entered and Gordon was killed. Relief, arranged late and still moving by river, did not reach him in time to prevent the capture of the capital he had held since the previous year.',
+      consequence: 'Khartoum’s fall gave the Mahdi the Sudanese capital and ended Gordon’s command there. The expedition under Wolseley, which had struggled across the desert and then taken to steamers on the Nile, found the place already taken. Nothing done on 26 January 1885 saved the garrison or the governor. The siege closed with a captured city and a dead commander, and the relief arrived as a witness rather than a rescue.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Khartoum', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gordon,_Charles_George', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const gordon: EraFigure = {
+  id: 'gordon',
+  name: 'Charles George Gordon',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'Both pages give the name Charles George Gordon. One dates the siege from 13 March 1884. The other dates its commencement on 18 March, after an arrival on 18 February 1884. The fall on 26 January 1885 is shared. Muhammad Ahmad and Mahommed Ahmed are not one spelling, so the Mahdi has no separate life. Wolseley already has a life.',
+  bio: {
+    primary: 'Charles George Gordon was sent to Khartoum to arrange an evacuation, held the city against the Mahdi, and was killed when it fell on 26 January 1885.',
+    secondary: 'Gordon reached Khartoum in February 1884 with orders connected to an evacuation of the Egyptian garrisons. The Mahdi’s forces then isolated the city, and he organised a defence that lasted until 26 January 1885. On that day the town was taken and he was killed. The relief steamers arrived afterwards. His part is that command, and his death in the captured capital.',
+    university: 'Gordon is the British officer sent to Khartoum when the government wanted the Egyptian posts in Sudan examined for evacuation. He arrived in February 1884 and stayed after the Mahdi’s adherents closed the roads. The defence he directed kept the city until 26 January 1885, when the attackers entered and he was killed. A relieving expedition under Wolseley reached the river approach too late to save him. The life is that mission, the long resistance, and his death when the capital fell.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Khartoum', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gordon,_Charles_George', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const khartoum1885Place: EraLine = {
+  id: 'khartoum_1885_place',
+  name: 'Khartoum',
+  from: '1885-01-26',
+  to: '1885-01-26',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Mahdists',
+  summary: 'On 26 January 1885 the Mahdi’s troops captured Khartoum, and Charles George Gordon was killed in the city.',
+  waypoints: [{ name: 'Khartoum', lat: 15.5635972, lng: 32.5349123 }],
+  sources: khartoum1885.sources,
+};
+
+export const khartoum1885Links: EraLink[] = [
+  { lineId: 'khartoum_1885_place', eventId: 'khartoum_1885', at: 0 },
+];
