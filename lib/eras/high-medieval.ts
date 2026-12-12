@@ -484,18 +484,40 @@ const lasNavasPoint = battlePoint(
   lasNavas1212.sources,
 );
 
-const jerusalem1099Point = battlePoint(
-  'jerusalem_1099_place',
-  'Jerusalem',
-  'jerusalem_1099',
-  '1099-07-15',
-  'Crusaders',
-  'On 15 July 1099 the crusaders stormed Jerusalem and took the city.',
-  31.7788472,
-  35.2257856,
-  'land',
-  jerusalem1099.sources,
-);
+const jerusalem1099Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'jerusalem_1099_place',
+    name: 'Beirut to Jerusalem',
+    from: '1099-05-19',
+    to: '1099-07-15',
+    domain: 'land',
+    routeKind: 'march',
+    mover: 'Crusaders',
+    summary:
+      'In 1099 the crusaders passed Beirut and Tyre, turned inland at Jaffa, reached Ramla, and took Jerusalem on 15 July.',
+    waypoints: [
+      { name: 'Beirut', lat: 33.8959203, lng: 35.4784300 },
+      { name: 'Tyre', lat: 33.2721211, lng: 35.1964023 },
+      { name: 'Jaffa', lat: 32.0443395, lng: 34.7509908 },
+      { name: 'Ramla', lat: 31.9261285, lng: 34.8613250 },
+      { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/First_Crusade', publisher: 'Wikipedia' },
+      {
+        url: 'https://www.newworldencyclopedia.org/entry/First_Crusade',
+        publisher: 'New World Encyclopedia',
+      },
+    ],
+  },
+  links: [
+    { lineId: 'jerusalem_1099_place', eventId: 'jerusalem_1099', at: 0 },
+    { lineId: 'jerusalem_1099_place', eventId: 'jerusalem_1099', at: 1 },
+    { lineId: 'jerusalem_1099_place', eventId: 'jerusalem_1099', at: 2 },
+    { lineId: 'jerusalem_1099_place', eventId: 'jerusalem_1099', at: 3 },
+    { lineId: 'jerusalem_1099_place', eventId: 'jerusalem_1099', at: 4 },
+  ],
+};
 
 const clermont1095Point = battlePoint(
   'clermont_1095_place',
@@ -928,20 +950,60 @@ const jerusalem1244Point = battlePoint(
   jerusalem1244.sources,
 );
 
+const danNoUra1185Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'dan_no_ura_1185_place',
+    name: 'Shimonoseki',
+    from: '1185',
+    to: '1185',
+    domain: 'sea',
+    routeKind: 'site',
+    mover: 'Minamoto',
+    summary:
+      'In 1185 the Taira fleet was defeated at Dan-no-ura, in the Straits of Shimonoseki.',
+    waypoints: [{ name: 'Shimonoseki', lat: 33.9577116, lng: 130.9415455 }],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Dan-no-ura', publisher: 'Wikipedia' },
+      {
+        url: 'https://www.newworldencyclopedia.org/entry/Genpei_War',
+        publisher: 'New World Encyclopedia',
+      },
+    ],
+  },
+  links: [{ lineId: 'dan_no_ura_1185_place', eventId: 'dan_no_ura_1185', at: 0 }],
+};
+
 const worms1096Point: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
     id: 'worms_1096_place',
-    name: 'Worms',
+    name: 'Speyer to Cologne',
     from: '1096',
     to: '1096',
     domain: 'land',
-    routeKind: 'site',
+    routeKind: 'march',
     mover: 'Crusaders',
-    summary: 'In 1096 German crusaders massacred Jews in the city of Worms.',
-    waypoints: [{ name: 'Worms', lat: 49.6302618, lng: 8.3620898 }],
-    sources: worms1096.sources,
+    summary:
+      'In May 1096 Emicho’s crusaders attacked Speyer, then Worms, then Mainz, and went on to Cologne.',
+    waypoints: [
+      { name: 'Speyer', lat: 49.3165553, lng: 8.4336150 },
+      { name: 'Worms', lat: 49.6302618, lng: 8.3620898 },
+      { name: 'Mainz', lat: 49.9995205, lng: 8.2736253 },
+      { name: 'Cologne', lat: 50.9383610, lng: 6.9599740 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Rhineland_massacres', publisher: 'Wikipedia' },
+      {
+        url: 'https://www.newworldencyclopedia.org/entry/First_Crusade',
+        publisher: 'New World Encyclopedia',
+      },
+    ],
   },
-  links: [{ lineId: 'worms_1096_place', eventId: 'worms_1096', at: 0 }],
+  links: [
+    { lineId: 'worms_1096_place', eventId: 'worms_1096', at: 0 },
+    { lineId: 'worms_1096_place', eventId: 'worms_1096', at: 1 },
+    { lineId: 'worms_1096_place', eventId: 'worms_1096', at: 2 },
+    { lineId: 'worms_1096_place', eventId: 'worms_1096', at: 3 },
+  ],
 };
 
 const cairo1171Point: { line: EraLine; links: EraEpisode['links'] } = {
@@ -1614,9 +1676,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Battle of Dan-no-ura',
       monthLabel: '1185',
       events: [danNoUra1185],
-      lines: [],
+      lines: [danNoUra1185Point.line],
       figures: [antoku, yoritomo],
-      links: [],
+      links: danNoUra1185Point.links,
     },
     {
       id: 'bremule-1119',

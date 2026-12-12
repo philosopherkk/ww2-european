@@ -1224,6 +1224,7 @@ export const jerusalem1099: EraEvent = {
   countries: ["Crusaders", "Fatimid Caliphate"],
   figures: ["godfrey_of_bouillon"],
   note: "One page spells him Godfrey of Bouillon and dates his rule from 22 July 1099. The other spells Godfrey de Bouillion and does not give that July day. Both say he governed after the capture and would not be called king because of the crown of thorns.",
+  mapNote: "In May and June 1099 the crusaders passed Beirut and Tyre, turned inland at Jaffa, reached Ramla, and went on to Jerusalem.",
   levels: {
     primary: {
       cause: "The First Crusade had marched to Jerusalem, then held by the Fatimids, and the crusaders opened a siege of the city in June 1099.",
@@ -1244,6 +1245,10 @@ export const jerusalem1099: EraEvent = {
   sources: [
     {
       url: "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/First_Crusade",
       publisher: "Wikipedia",
     },
     {
@@ -2525,6 +2530,7 @@ export const danNoUra1185: EraEvent = {
   countries: ["Japan"],
   figures: ["antoku", "yoritomo"],
   note: "The battle page dates a sea fight at Dan-no-ura on 25 April 1185, or 24 March on Shimonoseki’s own page, and names Minamoto no Yoshitsune as the commander who defeated the Taira. It says the young emperor Antoku died among the Taira nobles, and that Minamoto no Yoritomo afterwards became the first shogun and set up a military government at Kamakura. The year list says the child emperor Antoku, seven years old, was killed at the naval battle of Dannoura, and that Minamoto Yoritomo established a military government that dominated the imperial family. The April and March days, Shimonoseki, Yoshitsune, the Taira name, the age of seven, the title shogun, and Kamakura are not in both. The year used here is 1185.",
+  mapNote: "Dan-no-ura, where the Taira fleet was defeated in 1185, lies in the Straits of Shimonoseki, so the point sits on that city.",
   levels: {
     primary: {
       cause: "Emperor Antoku was at the naval battle fought at Dan-no-ura in 1185.",
@@ -2544,6 +2550,7 @@ export const danNoUra1185: EraEvent = {
   },
   sources: [
     { url: "https://en.wikipedia.org/wiki/Battle_of_Dan-no-ura", publisher: "Wikipedia" },
+    { url: "https://www.newworldencyclopedia.org/entry/Genpei_War", publisher: "New World Encyclopedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
 };
@@ -3002,7 +3009,7 @@ export const worms1096: EraEvent = {
   countries: ["Germany"],
   figures: [],
   note: "The massacre narrative also names Speyer, Mainz, Cologne, Metz, and Trier, and it calls the attacks the Rhineland massacres and the German Crusade of 1096. The chronology names Worms and other German cities, and it does not list those further cities. Those further cities are left out of the text. The year is 1096.",
-  mapNote: "Worms is the German city where crusaders massacred Jews in 1096, so the point sits on that city.",
+  mapNote: "In May 1096 Emicho’s crusaders went from Speyer to Worms, then to Mainz, and on to Cologne.",
   levels: {
     primary: {
       cause: "German crusaders preparing to leave for the Middle East turned on Jewish people in the cities of Germany.",
@@ -3024,6 +3031,10 @@ export const worms1096: EraEvent = {
     {
       url: "https://en.wikipedia.org/wiki/Rhineland_massacres",
       publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/First_Crusade",
+      publisher: "New World Encyclopedia",
     },
     {
       url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
