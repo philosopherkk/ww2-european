@@ -10,7 +10,7 @@ export const hammurabiLarsa: EraEvent = {
   countries: ['Babylon', 'Larsa'],
   figures: ['hammurabi', 'rim_sin'],
   note: 'One account says Hammurabi annexed Rim-Sin’s kingdom in 1763 BC, and a letter from that war speaks of the besieged city of Larsa. The other says he moved against Rim-Sin of Larsa in 1763 BCE, and that the final siege of Larsa, Rim-Sin’s last stronghold, lasted several months and was the last step to victory. The year 1763 BCE, the siege, and the fall of Larsa are the shared core.',
-  mapNote: 'Larsa is the southern city Rim-Sin ruled until Hammurabi besieged it and took the kingdom for Babylon.',
+  mapNote: 'Hammurabi, king of Babylon, moved against Larsa in 1763 BCE and besieged it until the city fell. The line runs from Babylon to that southern stronghold.',
   levels: {
     primary: {
       cause: 'In 1763 BCE Hammurabi, king of Babylon, went to war with Rim-Sin, the king who ruled Larsa.',
@@ -44,7 +44,7 @@ export const hammurabiMari: EraEvent = {
   countries: ['Babylon', 'Mari'],
   figures: ['hammurabi', 'zimri_lim'],
   note: 'One account says the city of Mari in Syria was destroyed by Hammurabi in 1761 BC, and also that it was captured and then destroyed between 1761 BC and 1759 BC. The other says he struck Mari in 1761 BCE and destroyed it, and a list beside that account spreads the destruction from about 1760 to about 1757 BCE. Both place Mari in Syria and name Zimri-Lim. The year used here is 1761 BCE, which both print. The later year of the demolition is not the same, so none is chosen.',
-  mapNote: 'Mari is the city in Syria that Hammurabi captured and destroyed after he broke with Zimri-Lim.',
+  mapNote: 'In 1761 BCE Hammurabi left Babylon and went upstream along the Euphrates to Mari, the Syrian city of Zimri-Lim, which he captured and destroyed.',
   levels: {
     primary: {
       cause: 'In 1761 BCE Hammurabi of Babylon turned on Zimri-Lim, his former ally and the king of Mari in Syria.',
@@ -418,25 +418,33 @@ const kadeshTreaty1258Place: EraLine = {
 
 const hammurabiLarsaPlace: EraLine = {
   id: 'hammurabi_larsa_place',
-  name: 'Larsa',
+  name: 'Babylon to Larsa',
   from: '-1763',
   to: '-1763',
   domain: 'land',
   mover: 'Babylon',
-  summary: 'In 1763 BCE Hammurabi of Babylon besieged Larsa, Rim-Sin’s last stronghold, and the city fell.',
-  waypoints: [{ name: 'Larsa', lat: 31.2826492, lng: 45.8546285 }],
+  summary:
+    'In 1763 BCE Hammurabi, king of Babylon, moved against Rim-Sin and besieged Larsa, his last stronghold downstream, until the city fell.',
+  waypoints: [
+    { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
+    { name: 'Larsa', lat: 31.2826492, lng: 45.8546285 },
+  ],
   sources: hammurabiLarsa.sources,
 };
 
 const hammurabiMariPlace: EraLine = {
   id: 'hammurabi_mari_place',
-  name: 'Mari',
+  name: 'Babylon to Mari',
   from: '-1761',
   to: '-1761',
   domain: 'land',
   mover: 'Babylon',
-  summary: 'In 1761 BCE Hammurabi captured Mari in Syria and destroyed the city of his former ally Zimri-Lim.',
-  waypoints: [{ name: 'Mari', lat: 34.5501345, lng: 40.8884266 }],
+  summary:
+    'In 1761 BCE Hammurabi of Babylon went upstream along the Euphrates, captured Mari in Syria, and destroyed the city of his former ally Zimri-Lim.',
+  waypoints: [
+    { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
+    { name: 'Mari', lat: 34.5501345, lng: 40.8884266 },
+  ],
   sources: hammurabiMari.sources,
 };
 
@@ -1843,7 +1851,9 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'kanesh_karum_place', eventId: 'kanesh_karum', at: 0 },
   { lineId: 'anitta_hattusa_place', eventId: 'anitta_hattusa_1700', at: 0 },
   { lineId: 'hammurabi_larsa_place', eventId: 'hammurabi_larsa', at: 0 },
+  { lineId: 'hammurabi_larsa_place', eventId: 'hammurabi_larsa', at: 1 },
   { lineId: 'hammurabi_mari_place', eventId: 'hammurabi_mari', at: 0 },
+  { lineId: 'hammurabi_mari_place', eventId: 'hammurabi_mari', at: 1 },
   { lineId: 'thutmose_mitanni_place', eventId: 'thutmose_mitanni', at: 0 },
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 0 },
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 1 },
