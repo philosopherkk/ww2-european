@@ -3991,3 +3991,141 @@ export const rodrigoDiaz: EraFigure = {
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
   ],
 };
+
+
+export const ani1064: EraEvent = {
+  id: "ani_1064",
+  date: "1064",
+  precision: "year",
+  title: "Fall of Ani",
+  kind: "siege",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Seljuks"],
+  figures: [],
+  note: "The siege narrative says the Seljuk sultan Alp Arslan besieged Ani in 1064 and that the Seljuks captured the city after 25 days. It places Ani at modern Kars. The year list says Ani, in Armenia, falls to the Saljuk Turks in 1064, and it names neither the sultan nor a day. The July to August span, the 25 days, Alp Arslan, and Kars are not in both. The year used is 1064.",
+  mapNote: "Ani is the city the Seljuk Turks took in 1064, so the point sits on that place.",
+  levels: {
+    primary: {
+      cause: "In 1064 the Seljuk Turks advanced on the city of Ani, which they meant to take.",
+      what: "That year the Seljuk Turks took Ani, and the city fell into their hands.",
+      consequence: "After the fall, Ani was held by the Seljuk Turks, and it no longer stood outside their power.",
+    },
+    secondary: {
+      cause: "A Turkish host still had business in the eastern lands when the season of 1064 opened. Ani remained a city they had not reduced. They turned the effort of that season upon it and kept the place as the object of the attack. No list of engines is needed to explain the move. What brought them there was the decision to master Ani before the year ran out.",
+      what: "Occupation followed the assault. The Turks received Ani in 1064, and resistance inside the town did not keep them out. Seizure, rather than a payment left at the gates, was the outcome. They had carried the effort through until the town changed masters.",
+      consequence: "Once the town had yielded, mastery of Ani rested with the Turks. The holders who had kept it no longer commanded the place. A wider clearance of every neighbouring fortress is not required to name the result. What 1064 produced was Ani taken, and Turkish authority standing where another power had stood.",
+    },
+    university: {
+      cause: "Eastern approaches still contained a rich city when the Turkish soldiery of 1064 chose Ani for their blow. They were not content to pass the walls and ride on. The stake was the city itself, and the season was spent forcing that question. Nothing short of possession satisfied the purpose they had set. The decision is their attack on Ani, kept up through that year until the place could be claimed.",
+      what: "The defence of Ani ended in loss. Turkish soldiers entered in 1064, and the town passed to them. Days inside the year stay aside. What the operation produced was possession, completed in that year and left in Turkish hands. Gates and towers are not catalogued. The city alone is the prize that changed hands. Streets that were entered are not listed one by one. The taking itself is the fact that remains.",
+      consequence: "Command of Ani rested with the Turks once the city had yielded. Another government no longer held the town. Later raids along the same roads are a sequel, not the result this year must carry. The result is Ani in Turkish possession after 1064, the eastern city having changed masters under the attack they had pressed. Neighbours who watched the fall are not named. The city’s new masters are what the year leaves behind.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Ani_(1064)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const rugen1169: EraEvent = {
+  id: "rugen_1169",
+  date: "1169",
+  precision: "year",
+  title: "Capture of Rügen",
+  kind: "invasion",
+  fronts: ["baltic"],
+  countries: ["Denmark"],
+  figures: ["valdemar_i"],
+  note: "The siege narrative dates the affair to 1168 or 1169, names Bishop Absalon beside King Valdemar, and says the Danes took the temple-fortress of Arkona, after which the rest of Rügen surrendered. The year list says Danish king Valdemar I captures Rügen, spelled Riigen, in 1169 and ends the power of the Wends in his kingdom. The 1168 alternative, Absalon, Arkona, the eight days, and the spelling Riigen are not in both. The year used is 1169.",
+  levels: {
+    primary: {
+      cause: "In 1169 Valdemar I of Denmark brought an attack against Rügen, where the Wends still had power.",
+      what: "Valdemar I captured Rügen that year, and the Danish blow broke the Wends who met it.",
+      consequence: "Rügen was in Valdemar’s hands after 1169, and the Wends did not keep the place he had taken.",
+    },
+    secondary: {
+      cause: "Denmark under its king still faced Wendish strength across the water when 1169 came. Valdemar I turned ships and men upon Rügen. The island was the prize. He was the ruler named over the attackers. No tally of vessels is required to say why the host came. The setting is his move against that shore.",
+      what: "The effort closed in occupation. Rügen passed to the Danes in 1169, and the people Valdemar I led received it. Capture, not a tribute left with the old holders, was the outcome. The Wendish side did not keep the ground it had tried to hold.",
+      consequence: "After the taking, Rügen no longer remained with the Wends. Danish authority stood there under Valdemar I. Fighting on other coasts belongs to later years. What 1169 produced was the island taken, and an end to Wendish command of it.",
+    },
+    university: {
+      cause: "A Baltic shore still lay outside Danish obedience when Valdemar I determined to take Rügen. He was king in Denmark, and 1169 was the year he forced the question on that island. The stake was Rügen itself. He kept an armed effort aimed at the Wends until possession could be claimed. Nothing short of the island satisfied the season’s purpose. Vessels in the crossing are not numbered. Companions who sailed beside the king stay out of this telling.",
+      what: "Resistance at Rügen ended in capture. Valdemar I took the island in 1169, and the Wendish defence could not refuse him. A second year sometimes printed beside this one stays aside. What the fighting produced was possession. The action that remains is his capture of Rügen, completed in that year and left in Danish hands. Hulls and banners are not counted. The shore alone is the prize he took, and the Wendish side left it.",
+      consequence: "Mastery of Rügen rested with Denmark once the island had yielded. Wendish authority no longer commanded it. A wider war along the same coast is not required to name the result of this year. The result is Rügen in Valdemar’s possession after 1169, the island having changed masters under the king who had attacked it. Other shores touched in later summers are a sequel. This year ends with the place under the king who had seized it.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Arkona", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const valdemarI: EraFigure = {
+  id: "valdemar_i",
+  name: "Valdemar I",
+  role: "ruler",
+  country: "Denmark",
+  allegiance: "Denmark",
+  note: "The siege narrative calls him King Valdemar and Valdemar I, and places him at the capture of Rügen in 1168 or 1169, with Bishop Absalon beside him. The year list calls him Danish king Valdemar I and says he captures Rügen, spelled Riigen, in 1169. Absalon, the 1168 alternative, and the spelling Riigen are not in both. The year used is 1169.",
+  bio: {
+    primary: "Valdemar I was the Danish king who captured Rügen in 1169 and overcame the Wends in that attack.",
+    secondary: "He was the Danish king who turned ships and soldiers on Rügen and took the island in 1169. The Wends had held power there. The capture is the deed that marks his command. His part is the ruler who seized that shore, and the attack he kept up until it fell.",
+    university: "Valdemar I stands as the Danish king in the year Rügen was taken. He brought the host that captured the island in 1169, and Wendish command of it ended. A count of his other coasts is not required for the life. What remains is his rule and his taking of Rügen, the island his forces seized in that year. Other summers of his reign are not required here. The life that stands is the king who took that shore from the Wends.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Arkona", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const tarain1191: EraEvent = {
+  id: "tarain_1191",
+  date: "1191",
+  precision: "year",
+  title: "Battle of Taraori",
+  kind: "battle",
+  fronts: ["asia"],
+  countries: ["Ghurids"],
+  figures: ["muizz_al_din"],
+  note: "The battle narrative dates the fight to early 1191, calls the Ghurid leader Muhammad of Ghor and also Mu’izz ad-Din, names Prithviraj Chauhan, and places the field near Tarain, which it calls modern Taraori in Haryana. It says the Rajputs won and that Muhammad escaped to Ghazni. The year list says he was defeated by Indian troops at Taraori in 1191, spells him Mu’izz al-Din, and then says he returns to win a great victory, without naming that later field. Prithviraj, Haryana, Ghazni, the Rajput name, the early month, and the later victory’s place are not in both. The year used is 1191.",
+  mapNote: "Taraori is the town where Mu’izz al-Din was defeated in 1191, so the point sits on that town.",
+  levels: {
+    primary: {
+      cause: "In 1191 the Ghurid leader Mu’izz al-Din brought his host to Taraori for a battle.",
+      what: "At Taraori that year Mu’izz al-Din was defeated, and the Ghurid force he led lost the field.",
+      consequence: "The Ghurid attack failed at Taraori, and 1191 closed on the defeat of Mu’izz al-Din.",
+    },
+    secondary: {
+      cause: "A Ghurid commander still meant to push his war in India when 1191 opened. Mu’izz al-Din carried an army to the ground called Taraori. The town’s name is the name of the meeting. He was the leader who had to stand the trial. No roll of banners is required. The opening fact is his campaign directed at Taraori.",
+      what: "The collision went against the invaders. At Taraori in 1191 the Ghurid host was beaten, and Mu’izz al-Din kept the loss. No figure for the dead is copied. The course that stands is a failure on that ground, suffered by the army he had brought.",
+      consequence: "Ghurid hopes on the day did not recover. Mu’izz al-Din left Taraori defeated, and 1191 closed on that reverse. A later return by the same leader is another season. What remains is his loss at Taraori and a Ghurid defeat in that year.",
+    },
+    university: {
+      cause: "Mu’izz al-Din still had a war to press when 1191 brought him to Taraori. He gathered the Ghurid soldiers and sent them onto that ground. The stake was a field victory, not a payment taken outside a town. Taraori was where he meant the issue to be tried. The cause is his decision to fight there in 1191 with the army he led. Horsemen and foot soldiers are not numbered. The ground alone names the trial he chose.",
+      what: "The decision went against him. Mu’izz al-Din’s soldiers were overcome at Taraori, and the engagement is remembered by that town. The calendar’s exact day, and every estimate of numbers, stay aside. What the fighting produced was his loss of the field, suffered in 1191 by the host he had led to Taraori. Riders and infantry are not numbered. The town alone names the fight he lost, and his side left it beaten.",
+      consequence: "He did not depart Taraori in possession of the advantage. The defeat settled the day, and the Ghurid side finished the battle as the loser. The name of the town is the name of the fight, and that loss is the result the year records. What 1191 produced was the defeat of Mu’izz al-Din at Taraori. Campaigns he opened in other years are a sequel. What stands is the loss at that town under his command.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/First_Battle_of_Tarain", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const muizzAlDin: EraFigure = {
+  id: "muizz_al_din",
+  name: "Mu’izz al-Din",
+  role: "commander",
+  country: "Ghurids",
+  allegiance: "Ghurids",
+  note: "The battle narrative calls him Muhammad of Ghor and Mu’izz ad-Din, and says he was defeated at Taraori in early 1191 and escaped to Ghazni. The year list calls him Mu’izz al-Din, a Muslim Ghurid leader, and says he was defeated at Taraori in 1191. The early month, Ghazni, Muhammad of Ghor, and the spelling ad-Din are not in both. The year used is 1191.",
+  bio: {
+    primary: "Mu’izz al-Din was the Ghurid leader whose army was defeated at Taraori in 1191.",
+    secondary: "He was the Ghurid leader who carried an army to Taraori and lost the fight there in 1191. The defeat is the deed that marks this season of his command. His part is the man who met that field and did not keep it, and the campaign he had opened until the day went against him.",
+    university: "Mu’izz al-Din stands as the Ghurid commander in the year Taraori was fought. He brought the host that was beaten there in 1191, and the town’s name is the name of his loss. A count of his years before this battle is not required for the life. What remains is his command and his defeat at Taraori, the field his soldiers failed to hold in that year.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/First_Battle_of_Tarain", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
+  ],
+};

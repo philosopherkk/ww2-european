@@ -133,6 +133,11 @@ import {
   robertGuiscard,
   rodrigoDiaz,
   valencia1094,
+  ani1064,
+  muizzAlDin,
+  rugen1169,
+  tarain1191,
+  valdemarI,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -1207,6 +1212,39 @@ const valencia1094Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'valencia_1094_place', eventId: 'valencia_1094', at: 0 }],
 };
 
+const ani1064Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'ani_1064_place',
+    name: 'Ani',
+    from: '1064',
+    to: '1064',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Seljuks',
+    summary: 'In 1064 the Seljuk Turks took the city of Ani.',
+    waypoints: [{ name: 'Ani', lat: 40.5177855, lng: 43.5666130 }],
+    sources: ani1064.sources,
+  },
+  links: [{ lineId: 'ani_1064_place', eventId: 'ani_1064', at: 0 }],
+};
+
+const tarain1191Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'tarain_1191_place',
+    name: 'Taraori',
+    from: '1191',
+    to: '1191',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Ghurids',
+    summary:
+      'In 1191 Mu’izz al-Din was defeated at Taraori, and the Ghurid force he led lost the field.',
+    waypoints: [{ name: 'Taraori', lat: 29.8004590, lng: 76.9273776 }],
+    sources: tarain1191.sources,
+  },
+  links: [{ lineId: 'tarain_1191_place', eventId: 'tarain_1191', at: 0 }],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -1812,6 +1850,33 @@ export const HIGH_MEDIEVAL = {
       lines: [valencia1094Point.line],
       figures: [rodrigoDiaz],
       links: valencia1094Point.links,
+    },
+    {
+      id: 'ani-1064',
+      title: 'Fall of Ani',
+      monthLabel: '1064',
+      events: [ani1064],
+      lines: [ani1064Point.line],
+      figures: [],
+      links: ani1064Point.links,
+    },
+    {
+      id: 'rugen-1169',
+      title: 'Capture of Rügen',
+      monthLabel: '1169',
+      events: [rugen1169],
+      lines: [],
+      figures: [valdemarI],
+      links: [],
+    },
+    {
+      id: 'tarain-1191',
+      title: 'Battle of Taraori',
+      monthLabel: '1191',
+      events: [tarain1191],
+      lines: [tarain1191Point.line],
+      figures: [muizzAlDin],
+      links: tarain1191Point.links,
     },
   ] as EraEpisode[],
 };
