@@ -498,8 +498,8 @@ export const mylae260: EraEvent = {
   fronts: ['mediterranean'],
   countries: ['Roman Republic', 'Carthage'],
   figures: ['gaius_duilius'],
-  note: 'Livius writes C. Duillius and says he wins the naval battle of Mylae in the consulship of 260 BCE, after Scipio was captured at the Aeolian Islands. The battle page writes Gaius Duilius, places the fight offshore at Mylae, present-day Milazzo, in northern Sicily, and names Hannibal Gisco and the corvus. Those modern and personal details are not in the Livius chronology. The only place returned for Mylae was a parking amenity in Milazzo, not a town, so no point was taken.',
-  mapNote: 'Mylae is the place in Sicily where Duilius won a naval battle against Carthage in 260 BCE.',
+  note: 'Livius writes C. Duillius and says he wins the naval battle of Mylae in the consulship of 260 BCE, after Scipio was captured at the Aeolian Islands. The battle page writes Gaius Duilius, places the fight offshore at Mylae, present-day Milazzo, in northern Sicily, and names Hannibal Gisco and the corvus. The 1911 account of Milazzo says the port is the ancient Mylae and that Duilius won the first Roman naval victory over the Carthaginians in the bay in 260 BC. Livius does not print Milazzo. The corvus and Hannibal Gisco stay on the battle page. The town marked is Milazzo.',
+  mapNote: 'Milazzo, the Sicilian port that was ancient Mylae, is where Duilius beat a Carthaginian fleet in the bay in 260 BC.',
   levels: {
     primary: {
       cause: 'In 260 BCE Rome and Carthage were at war, and Rome had built a fleet to fight for Sicily.',
@@ -520,6 +520,7 @@ export const mylae260: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Mylae', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Milazzo', publisher: '1911 Encyclopaedia Britannica' },
   ],
 };
 
@@ -871,8 +872,8 @@ export const ecnomus256: EraEvent = {
   fronts: ['mediterranean'],
   countries: ['Roman Republic', 'Carthage'],
   figures: ['marcus_atilius_regulus', 'lucius_manlius_vulso', 'hanno_ecnomus', 'hamilcar_ecnomus'],
-  note: 'Wikipedia places the interception east of Heraclea Minoa after the Romans left Licata, and says the label Cape Ecnomus is a modern convention not supported by Polybius. Livius places the fight not far from modern Licata, at Ecnomus, a city founded by refugees from Gela. Those are not one town, so no coordinate was copied. Both print 256 BC, a Roman fleet of 330 ships, a Carthaginian fleet of 350, the consuls Marcus Atilius Regulus and Lucius Manlius, the Carthaginian commanders Hanno and Hamilcar, and a Roman victory that let the fleet continue toward Africa. Crew totals differ and stay out of the account. Wing assignments are in the Livius translation of Polybius only.',
-  mapNote: 'In 256 BC Rome’s fleet of 330 ships beat Carthage’s fleet of 350 off southern Sicily, and the victors sailed on toward Africa.',
+  note: 'Wikipedia places the interception east of Heraclea Minoa after the Romans left Licata, and says the label Cape Ecnomus is a modern convention not supported by Polybius. Livius places the fight not far from modern Licata, at Ecnomus. Those are not one town, so the fight itself is not pinned. Wikipedia and the Loeb Polybius both send the Carthaginian fleet from Lilybaeum to Heraclea Minoa before the meeting. Wikipedia and the 1911 account of Marsala equate Lilybaeum with Marsala. Both battle accounts print 256 BC, a Roman fleet of 330 ships, a Carthaginian fleet of 350, the consuls Marcus Atilius Regulus and Lucius Manlius, the Carthaginian commanders Hanno and Hamilcar, and a Roman victory that let the fleet continue toward Africa. Crew totals differ and stay out of the account. Wing assignments are in the Livius translation of Polybius only.',
+  mapNote: 'The Carthaginian fleet sailed from Lilybaeum, now Marsala, to Heraclea Minoa before meeting Rome’s fleet off the south coast of Sicily in 256 BC.',
   levels: {
     primary: {
       cause: 'In 256 BC Rome sent 330 warships from Sicily toward Africa. Carthage met them with 350 ships off the south coast.',
@@ -893,6 +894,9 @@ export const ecnomus256: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Cape_Ecnomus', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/battle/ecnomus-256-bce/', publisher: 'Livius' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1*.html', publisher: 'Loeb Classical Library' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marsala', publisher: '1911 Encyclopaedia Britannica' },
+    { url: 'https://en.wikipedia.org/wiki/Heraclea_Minoa', publisher: 'Wikipedia' },
   ],
 };
 
@@ -1266,6 +1270,35 @@ const tunes255Place: EraLine = {
   sources: tunes255.sources,
 };
 
+const mylae260Place: EraLine = {
+  id: 'mylae_260_place',
+  name: 'Mylae',
+  from: '-260',
+  to: '-260',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 260 BC the consul Duilius defeated a Carthaginian fleet in the bay of Mylae, the port now called Milazzo.',
+  waypoints: [{ name: 'Milazzo', lat: 38.2208049, lng: 15.2415129 }],
+  sources: mylae260.sources,
+};
+
+const ecnomus256March: EraLine = {
+  id: 'ecnomus_256_march',
+  name: 'Lilybaeum to Heraclea Minoa',
+  from: '-256',
+  to: '-256',
+  domain: 'sea',
+  routeKind: 'march',
+  mover: 'Carthage',
+  summary: 'In 256 BC the Carthaginian fleet sailed from Lilybaeum, now Marsala, to Heraclea Minoa, and met the Roman fleet off that coast.',
+  waypoints: [
+    { name: 'Marsala', lat: 37.7979221, lng: 12.4342091 },
+    { name: 'Eraclea Minoa', lat: 37.3929767, lng: 13.2906854 },
+  ],
+  sources: ecnomus256.sources,
+};
+
 const drepana249March: EraLine = {
   id: 'drepana_249_march',
   name: 'Lilybaeum to Drepana',
@@ -1286,6 +1319,8 @@ export const ANTIQUITY_300_1_LINES: EraLine[] = [
   agrigentum262March,
   panormus250Place,
   tunes255Place,
+  mylae260Place,
+  ecnomus256March,
   drepana249March,
   carthage146Place,
   ipsus301Place,
@@ -1303,6 +1338,9 @@ export const ANTIQUITY_300_1_LINKS: EraLink[] = [
   { lineId: 'agrigentum_262_march', eventId: 'agrigentum_262', at: 1 },
   { lineId: 'panormus_250_place', eventId: 'panormus_250', at: 0 },
   { lineId: 'tunes_255_place', eventId: 'tunes_255', at: 0 },
+  { lineId: 'mylae_260_place', eventId: 'mylae_260', at: 0 },
+  { lineId: 'ecnomus_256_march', eventId: 'ecnomus_256', at: 0 },
+  { lineId: 'ecnomus_256_march', eventId: 'ecnomus_256', at: 1 },
   { lineId: 'drepana_249_march', eventId: 'drepana_249', at: 0 },
   { lineId: 'drepana_249_march', eventId: 'drepana_249', at: 1 },
   { lineId: 'carthage_146_place', eventId: 'carthage_146', at: 0 },
