@@ -4303,6 +4303,123 @@ export const lechWalesa: EraFigure = {
   sources: gdansk1980.sources,
 };
 
+export const parisPeace1973: EraEvent = {
+  id: 'paris_peace_1973',
+  date: '1973-01-27',
+  precision: 'day',
+  title: 'Paris accords end the American war in Vietnam',
+  kind: 'diplomacy',
+  fronts: ['asia'],
+  countries: ['United States', 'North Vietnam', 'South Vietnam'],
+  figures: [],
+  note: 'Wikipedia dates the signature to 27 January 1973 and places it in Paris, France. History.com places the signature in Paris on a page dated 27 January 1973, and it does not print France. Henry Kissinger and Lê Đức Thọ are named as negotiators on the Wikipedia page only. History.com prints a troop total of about 23,700, which is not used above. Both pages give United States forces 60 days to leave, and both include a ceasefire throughout Vietnam.',
+  mapNote: 'Paris, where the United States, North Vietnam, South Vietnam, and the Viet Cong signed the peace agreement of 27 January 1973.',
+  levels: {
+    primary: {
+      cause: 'The Vietnam War had not ended, and negotiators in Paris were trying to turn that long fight into a written settlement.',
+      what: 'On 27 January 1973 the United States, North Vietnam, South Vietnam, and the Viet Cong signed a peace agreement in Paris.',
+      consequence: 'The agreement imposed a ceasefire throughout Vietnam and required United States forces to withdraw within 60 days.',
+    },
+    secondary: {
+      cause: 'Combat in Vietnam had already run for years when the winter of 1973 arrived, and earlier bargaining had not stopped it. Armies were still in the field. What remained of the American contingent was one of the problems a paper settlement had to unwind. The city chosen for that paper was Paris, because a truce shouted across a battlefield had not closed the war.',
+      what: 'The text was signed on 27 January 1973. The United States, North Vietnam, South Vietnam, and the Viet Cong put their names to a peace agreement in Paris. Its stated purpose was to establish peace in Vietnam and to end the war, rather than to announce another pause between offensives. The act of that day is the signature in that city.',
+      consequence: 'With the agreement in force, firing was to stop across Vietnam. United States forces had 60 days to depart. Prisoners of war were to be returned as that departure went forward. The American war, which the talks had been convened to finish, was given a written end in that city.',
+    },
+    university: {
+      cause: 'Nothing about the January signature makes sense unless the fighting is treated as unfinished business. Vietnam had been at war long enough that several seasons of talks had already failed to halt it. Men were still under arms, and an American contingent was still part of the problem the diplomats had been sent to solve. Paris was the meeting place because the governments wanted a document, not another clash that left the same armies where they stood. The cause is that unfinished war, carried into a conference city.',
+      what: 'On 27 January 1973 the document was signed. The United States, North Vietnam, South Vietnam, and the Viet Cong were the parties. The place was Paris. What they accepted was an agreement to establish peace in Vietnam and to end the war, with a ceasefire written into it. This was not a communiqué that left the armies free to resume at dawn. It was the settlement itself, executed in the city where the negotiators had been meeting, and the calendar day is the day of that signature.',
+      consequence: 'The settlement’s military content was a ceasefire throughout Vietnam and a timetable for the Americans to leave. United States forces were to withdraw within 60 days. Prisoners were to come home alongside that withdrawal. The war the agreement named was the Vietnam War, and the signature was meant to close the American part of it. Whether every gun in the country actually fell silent is a later question. The result attached to 27 January is the signed peace, the ceasefire, and the order for those forces to go.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Paris_Peace_Accords', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/january-27/paris-peace-accords-signed', publisher: 'History.com' },
+  ],
+};
+
+export const kentState1970: EraEvent = {
+  id: 'kent_state_1970',
+  date: '1970-05-04',
+  precision: 'day',
+  title: 'National Guard fires on students at Kent State',
+  kind: 'rising',
+  fronts: ['americas'],
+  countries: ['United States'],
+  figures: [],
+  note: 'History.com says 28 National Guardsmen fired. Wikipedia says the Ohio National Guard and, in a later sentence, that twenty-eight soldiers fired about 67 rounds. The round count is not used above. Governor James Rhodes is named on the Wikipedia page only, so no life is added. Both pages place the shooting on 4 May 1970 at Kent State University in Kent, Ohio, with four students killed and nine wounded, after protests against the Vietnam War and the invasion of Cambodia.',
+  mapNote: 'Kent, Ohio, where the Ohio National Guard fired on student demonstrators at Kent State University on 4 May 1970, killing four and wounding nine.',
+  levels: {
+    primary: {
+      cause: 'Students at Kent State University had gathered to protest the Vietnam War and the invasion of Cambodia.',
+      what: 'On 4 May 1970 the Ohio National Guard opened fire on demonstrators on the campus in Kent, Ohio.',
+      consequence: 'Four students were killed and nine were wounded when the Guard fired on that campus rally.',
+    },
+    secondary: {
+      cause: 'Anger over the war in Vietnam, and over the move into Cambodia, had already spilled onto the grounds of a public university in Ohio. A rally went ahead in spite of orders against it. The crowd was made up of students, and the troops facing them belonged to the Ohio National Guard, called in after earlier unrest in the town.',
+      what: 'The shooting came on 4 May 1970 at Kent State University in Kent. Guardsmen fired into the demonstrators. The place was the campus, and the people under the rifles were students who had come to protest the war and the move into Cambodia.',
+      consequence: 'Four of the students died. Nine more were wounded. A protest against the war and the Cambodian invasion had become a killing on a college green, and the day is remembered for those deaths rather than for a petition handed to a governor.',
+    },
+    university: {
+      cause: 'The volley of 4 May sits at the end of a protest, not at the start of a battle between armies. Students at Kent State University were opposing the Vietnam War and the extension of that war into Cambodia, and they were also objecting to soldiers on their campus. Days of unrest had already brought the Ohio National Guard into Kent. A rally assembled on the university grounds. The cause is that anti-war protest, and the decision to meet it with armed troops.',
+      what: 'At the university in Kent, Ohio, the Guard fired on the demonstrators. The date was 4 May 1970. The ground was the campus of Kent State University. Students who had gathered against the war were the people shot at. This was not a skirmish between two field armies. It was rifle fire from the Ohio National Guard into a crowd of students on their own college grounds, and the volley is the act the day names.',
+      consequence: 'Four students were killed. Nine were wounded. The rally did not end in a negotiated dispersal. It ended in those casualties, on the campus, in the middle of a national argument about Vietnam and Cambodia. The Ohio National Guard was the force that fired. The dead and the wounded were students of the university. That is the result the morning of 4 May produced, and the protest did not outlast the volley.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Kent_State_shootings', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/may-4/national-guard-kills-four-at-kent-state', publisher: 'History.com' },
+  ],
+};
+
+export const pueblo1968: EraEvent = {
+  id: 'pueblo_1968',
+  date: '1968-01-23',
+  precision: 'day',
+  title: 'North Korea seizes the USS Pueblo',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['United States', 'North Korea'],
+  figures: ['lloyd_bucher'],
+  note: 'Wikipedia names Wonsan as the port into which the ship was taken. History.com does not name Wonsan, so no point is drawn. Wikipedia gives a crew of 83 and says one man was killed. History.com says the commander and two others were wounded, then several more. Those counts are not used above. The distance of 16 miles is on the History.com page only. Lloyd Bucher is Captain Bucher on the Wikipedia page and Pueblo commander Bucher on the History.com page.',
+  mapNote: 'The coast of North Korea, where patrol boats seized the USS Pueblo on 23 January 1968.',
+  levels: {
+    primary: {
+      cause: 'The USS Pueblo, a United States Navy intelligence ship, was watching the coast of North Korea.',
+      what: 'On 23 January 1968 North Korean patrol boats attacked the ship and captured it.',
+      consequence: 'North Korea held the Pueblo and its crew after the capture, and the ship did not get away.',
+    },
+    secondary: {
+      cause: 'The United States kept an intelligence ship on the waters off North Korea, listening rather than fighting. The Pueblo was that ship, a Navy vessel on a surveillance cruise along the coast. It was not a battleship sent to bombard a port. Its work was to watch, and that watch is what put it within reach of the other side’s boats.',
+      what: 'On 23 January 1968 the cruise ended in a seizure. North Korean patrol boats intercepted the Pueblo and took the vessel. Classified papers were being destroyed even as the attack continued. The capture, not a diplomatic note, is the event of that day.',
+      consequence: 'The crew passed into North Korean hands, and so did the ship. A confession was later forced from the commander. The intelligence cruise was over. What remained was captivity, and a United States naval vessel in the custody of the state that had boarded it.',
+    },
+    university: {
+      cause: 'The seizure grew out of a habit of sending a small intelligence ship to listen along a hostile coast. The USS Pueblo belonged to the United States Navy. Its task was surveillance of North Korea, not a landing and not a bombardment. The cause is that cruise: an intelligence vessel on the North Korean coast, close enough to be intercepted. Nothing in the assignment required troops to go ashore.',
+      what: 'Interception came on 23 January 1968. North Korean patrol boats challenged the Pueblo and then attacked it. The crew worked to destroy the secret papers they carried while the attack went on. Capture followed. The ship was taken. This was a seizure at sea by the navy of North Korea, and the date is the day the intelligence vessel stopped being free. Patrol boats were the force that took the ship.',
+      consequence: 'After the capture, the crew was in North Korean custody and the Pueblo was no longer an American ship under way. The commander was compelled to sign a confession. Men who had been on a surveillance cruise were prisoners. The incident did not end with the last shot on deck. It continued as captivity, and as the loss of the vessel to the state that had taken it.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/USS_Pueblo_incident', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/january-23/uss-pueblo-captured', publisher: 'History.com' },
+  ],
+};
+
+export const lloydBucher: EraFigure = {
+  id: 'lloyd_bucher',
+  name: 'Lloyd Bucher',
+  role: 'captain',
+  country: 'United States',
+  allegiance: 'United States',
+  note: 'Wikipedia calls him Captain Bucher and Lloyd M. Bucher, and it says he was wounded by shrapnel during the attack. History.com calls him Pueblo commander Bucher and says a confession was coerced from him after the capture. The life keeps the captain of the ship that was seized on 23 January 1968.',
+  bio: {
+    primary: 'Lloyd Bucher commanded the USS Pueblo on 23 January 1968, when North Korean forces attacked the ship and captured it off the North Korean coast.',
+    secondary: 'Bucher was the captain of a United States Navy intelligence ship sent to watch North Korea. On 23 January 1968 patrol boats attacked the Pueblo and took it. He was wounded in that attack, and a confession was later forced from him. The life is the commander who lost his ship that day and was held with the crew.',
+    university: 'Bucher’s act, as far as these pages walk together, is command of the Pueblo on the day North Korea seized it. He was captain of a Navy intelligence vessel on surveillance along that coast. On 23 January 1968 the ship was attacked and captured. He was hit by shrapnel during the fight, and afterwards his captors compelled him to sign a confession. The life stops at that command: the officer who had the ship when it was taken, and who remained a prisoner after the capture.',
+  },
+  sources: pueblo1968.sources,
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -5627,6 +5744,41 @@ const gdansk1980PlaceLinks: EraLink[] = [
   { lineId: 'gdansk_1980_place', eventId: 'gdansk_1980', at: 0 },
 ];
 
+
+const parisPeace1973Place: EraLine = {
+  id: 'paris_peace_1973_place',
+  name: 'Paris',
+  from: '1973-01-27',
+  to: '1973-01-27',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'On 27 January 1973 the United States, North Vietnam, South Vietnam, and the Viet Cong signed a peace agreement in Paris.',
+  waypoints: [{ name: 'Paris', lat: 48.8534951, lng: 2.3483915 }],
+  sources: parisPeace1973.sources,
+};
+
+const parisPeace1973PlaceLinks: EraLink[] = [
+  { lineId: 'paris_peace_1973_place', eventId: 'paris_peace_1973', at: 0 },
+];
+
+const kentState1970Place: EraLine = {
+  id: 'kent_state_1970_place',
+  name: 'Kent',
+  from: '1970-05-04',
+  to: '1970-05-04',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ohio National Guard',
+  summary: 'On 4 May 1970 the Ohio National Guard fired on student demonstrators at Kent State University in Kent, Ohio.',
+  waypoints: [{ name: 'Kent', lat: 41.1513108, lng: -81.3578047 }],
+  sources: kentState1970.sources,
+};
+
+const kentState1970PlaceLinks: EraLink[] = [
+  { lineId: 'kent_state_1970_place', eventId: 'kent_state_1970', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -5678,6 +5830,8 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   kampala1979Place,
   munich1972Place,
   gdansk1980Place,
+  parisPeace1973Place,
+  kentState1970Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -5730,6 +5884,8 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...kampala1979PlaceLinks,
   ...munich1972PlaceLinks,
   ...gdansk1980PlaceLinks,
+  ...parisPeace1973PlaceLinks,
+  ...kentState1970PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
