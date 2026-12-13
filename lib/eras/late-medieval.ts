@@ -83,6 +83,10 @@ import {
   LATE_MEDIEVAL_ROUND21_FIGURES,
   LATE_MEDIEVAL_ROUND21_LINES,
   LATE_MEDIEVAL_ROUND21_LINKS,
+  LATE_MEDIEVAL_ROUND22_EVENTS,
+  LATE_MEDIEVAL_ROUND22_FIGURES,
+  LATE_MEDIEVAL_ROUND22_LINES,
+  LATE_MEDIEVAL_ROUND22_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -498,6 +502,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND21_LINES,
       figures: LATE_MEDIEVAL_ROUND21_FIGURES,
       links: LATE_MEDIEVAL_ROUND21_LINKS,
+    },
+    {
+      id: 'st-albans-1461-edgcote-stoke',
+      title: 'St Albans, Edgcote, and Stoke Field',
+      monthLabel: 'February 1461 – June 1487',
+      events: LATE_MEDIEVAL_ROUND22_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND22_LINES,
+      figures: LATE_MEDIEVAL_ROUND22_FIGURES,
+      links: LATE_MEDIEVAL_ROUND22_LINKS,
     },
   ] as EraEpisode[],
 };

@@ -4451,3 +4451,248 @@ export const LATE_MEDIEVAL_ROUND21_FIGURES: EraFigure[] = [johnNevilleMontagu, d
 export const LATE_MEDIEVAL_ROUND21_LINES: EraLine[] = [hexham1464Place];
 
 export const LATE_MEDIEVAL_ROUND21_LINKS: EraLink[] = [...hexham1464Links];
+
+const secondStAlbans1461: EraEvent = {
+  id: 'second_st_albans_1461',
+  date: '1461-02-17',
+  precision: 'day',
+  title: 'Second Battle of St Albans',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['earl_of_warwick_1460', 'henry_vi', 'margaret_of_anjou', 'duke_of_somerset'],
+  note: 'British Battles has Warwick leave London for St Albans on 12 February. Wikipedia has him move from the south-east to block the road and does not give that departure day. The night march from Dunstable is dated 16 February on the Wikipedia page. Strengths differ, so none is stated.',
+  mapNote: 'Queen Margaret’s army took Dunstable and on 17 February 1461 defeated the Earl of Warwick at St Albans, where King Henry VI was released.',
+  levels: {
+    primary:     {
+        cause: 'Queen Margaret of Anjou led a Lancastrian host south during the Wars of the Roses, and Richard Neville, Earl of Warwick, stood in its way at St Albans.',
+        what: 'On 17 February 1461 that host came from Dunstable, beat Warwick’s men in the town, and set King Henry VI free.',
+        consequence: 'Henry VI was restored to the Lancastrian camp, Warwick’s soldiers left the ground, and the queen’s side remained in possession of St Albans.',
+    },
+    secondary:     {
+        cause: 'Richard Neville kept Henry VI in his train while a queen’s column descended from the north towards the capital. He took position north of that Hertfordshire town to stop the column reaching London. The column did not come straight down that road. It swung west, seized Dunstable, and only then turned for the town.',
+        what: 'Fighting fell on 17 February 1461 inside and just north of the town. Margaret’s soldiers, arriving from Dunstable along Watling Street, struck before the Yorkist line could face them. Warwick’s array was driven out. The captive king, whom Warwick had brought with him, passed back into Lancastrian hands.',
+        consequence: 'Possession of St Albans stayed with Margaret’s party after the February fighting, and the Yorkist defence of the northern approach had collapsed. Henry VI was no longer a prisoner of the earl who had held him. Warwick’s force was beaten, and the road he had tried to hold was lost.',
+    },
+    university:     {
+        cause: 'By February 1461 the English civil war had a Lancastrian queen moving south and a Yorkist earl trying to keep her out of the capital. Richard Neville had the king in his keeping and posted men on the northern edge of St Albans, in Hertfordshire, where the road from the midlands entered the town. Queen Margaret of Anjou did not offer the head-on meeting that post invited. Her soldiers left the expected line, went west to Dunstable, scattered a small local resistance there, and only afterwards bent back towards St Albans. That sideways move brought the hosts together.',
+        what: 'The collision is dated 17 February 1461. Margaret’s men had spent the night on the road from Dunstable and reached the town sooner than the Yorkist dispositions allowed. They came in from the west, along Watling Street, and hit a force still facing north. The earl’s line gave way. Henry VI, carried with that army as a captive, was released to the victors. The day’s action is that outflanking arrival, the broken Yorkist post, and the king’s return to the queen’s party.',
+        consequence: 'St Albans remained with the Lancastrian side when the fighting stopped. The earl who had tried to seal the road to London did not keep either the ground or the king. Henry VI left Yorkist custody. Later campaigning, including the much larger fight at Towton, belongs to other weeks. What this February day settled is a queen’s victory in the Hertfordshire town, a beaten Yorkist array, and a king no longer held by the earl.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Second_Battle_of_St_Albans', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/wars-of-the-roses/second-battle-of-st-albans/', publisher: 'British Battles' },
+  ],
+};
+
+const edgcote1469: EraEvent = {
+  id: 'edgcote_1469',
+  date: '1469-07-24',
+  precision: 'day',
+  title: 'Battle of Edgcote',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['william_herbert_pembroke', 'humphrey_stafford_devon', 'edward_iv', 'earl_of_warwick_1460'],
+  note: 'The History of War page title prints 26 July 1469. The same page’s opening, and the Wikipedia page, print 24 July 1469. Pembroke’s execution is the day after the battle in one telling and 27 July in the other, so no day is given. Devon’s later execution is placed at Bridgwater on 17 August by Wikipedia and in Somerset a few weeks later by History of War. Strengths differ, so none is stated.',
+  mapNote: 'On 24 July 1469 rebels backed by the Earl of Warwick defeated the Earl of Pembroke at Edgcote, near Banbury, and Pembroke was later beheaded at Northampton.',
+  levels: {
+    primary:     {
+        cause: 'Supporters of the Earl of Warwick brought a rebel army against a royal force led by the earls of Pembroke and Devon.',
+        what: 'On 24 July 1469 the rebels defeated that royal force at Edgcote, near Banbury. The Earl of Pembroke was captured.',
+        consequence: 'Pembroke was afterwards beheaded at Northampton, and the rebel victory gave the Earl of Warwick the advantage.',
+    },
+    secondary:     {
+        cause: 'Richard Neville, Earl of Warwick, had broken with Edward IV, and a rising in his interest took the field under the name of Robin of Redesdale. Edward looked to William Herbert, Earl of Pembroke, and to Humphrey Stafford, Earl of Devon, to form a royal army. Those two earls separated before the fight. Only Herbert’s men stood at Edgcote, a place near Banbury, when the rebels came on.',
+        what: 'The battle opened on the morning of 24 July 1469. Herbert’s Welsh soldiers met the rebel host by the river at Edgcote. The royal line was beaten. Herbert and his brother were taken. Devon’s contingent was not in the fight that decided the ground, having already parted from Pembroke after a quarrel over quarters at Banbury.',
+        consequence: 'Herbert was beheaded at Northampton after the defeat, and his brother Sir Richard Herbert was beheaded there with him. Devon escaped the field and was put to death later. The July victory belonged to the rebels Warwick had encouraged, and Pembroke did not survive his capture.',
+    },
+    university:     {
+        cause: 'The second phase of the civil war opened when Warwick, no longer content to stand behind Edward IV, gave his backing to a rebel host. That host was led in the field by men using the name Robin of Redesdale. The king’s answer was an army raised by William Herbert, Earl of Pembroke, and Humphrey Stafford, Earl of Devon. Herbert brought his Welsh contingent. Devon was expected to bring the archers. On the eve of the fight the two parts of the royal army split, after a dispute over billets in Banbury, and only Herbert’s detachment was present when contact came at Edgcote.',
+        what: 'Contact came on the evening of 23 July, and the battle itself was fought on 24 July 1469 at Edgcote, near Banbury. The morning opened with a struggle for the river crossings. Herbert’s Welshmen held for a time and were then beaten. He was captured, as was his brother Sir Richard Herbert. Devon’s men, already separated, did not restore the royal line. The rebel success on that ground is the action the day contains.',
+        consequence: 'The aftermath was severe for the royal captains. Pembroke and Sir Richard Herbert were beheaded at Northampton after the defeat. Devon got away from Edgcote and was put to death in a later week. The rebel victory near Banbury handed the advantage to Warwick. What 24 July settled is that victory, the capture of Pembroke, and the loss of the army he had brought to Edgcote.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Edgcote', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_edgecote.html', publisher: 'History of War' },
+  ],
+};
+
+const stokeField1487: EraEvent = {
+  id: 'stoke_field_1487',
+  date: '1487-06-16',
+  precision: 'day',
+  title: 'Battle of Stoke Field',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['henry_tudor', 'earl_of_lincoln_1487', 'lambert_simnel'],
+  note: 'Wikipedia names East Stoke in Nottinghamshire. History of War calls it the village of East Stoke, south-west of Newark, and does not print the county. Lincoln is among the dead in the History of War narrative. Wikipedia marks him killed with the other Yorkist commanders. Troop numbers differ, so none is stated.',
+  mapNote: 'On 16 June 1487 Henry VII’s army, moving towards Newark, defeated the Earl of Lincoln and Lambert Simnel at East Stoke, and Lincoln was killed.',
+  levels: {
+    primary:     {
+        cause: 'The Earl of Lincoln and the pretender Lambert Simnel brought a Yorkist army against Henry VII, who had taken the crown at Bosworth.',
+        what: 'On 16 June 1487 Henry’s soldiers defeated that army at East Stoke, while he was moving towards Newark.',
+        consequence: 'Lincoln was killed. Simnel was captured and pardoned, and the Wars of the Roses had no further great battle.',
+    },
+    secondary:     {
+        cause: 'After Bosworth a Yorkist party still refused Henry VII. John de la Pole, Earl of Lincoln, left the court and backed Lambert Simnel, a youth put forward as a rival king. Irish support and mercenaries came with them. Henry, learning that the invaders were moving, advanced towards Newark to meet them before they could settle.',
+        what: 'The armies met on 16 June 1487 at the village of East Stoke, by the Trent. Henry’s soldiers found Lincoln’s men already drawn up. The rebel line was broken, and Lincoln was among the dead. Simnel, the pretender in whose name they had fought, was taken alive.',
+        consequence: 'Henry’s victory was crushing, and this engagement is the last great battle of the Wars of the Roses. Lincoln did not survive it. Simnel was pardoned, given kitchen work, and not treated as the author of the plot. The crown Henry had won at Bosworth stayed with him once East Stoke was over.',
+    },
+    university:     {
+        cause: 'Henry VII’s hold on the throne was still contested two years after Bosworth. The male-line Yorkist claim had passed, in the eyes of the rebels, to a pretence built around Lambert Simnel. John de la Pole, Earl of Lincoln, Richard’s nephew and once named as heir, left England in March 1487, gathered help from Margaret of Burgundy, and had Simnel crowned in Dublin before sailing. Henry watched their landing and, once their direction was clear, moved his own army towards Newark rather than wait for them in the midlands.',
+        what: 'On 16 June 1487 the king’s vanguard, under the Earl of Oxford, met Lincoln’s army at the village of East Stoke, by the Trent. Henry’s men broke the Yorkist order. Lincoln was killed there with other captains of the rebel side. Simnel was captured on the field he had been brought to decorate. The fighting is that morning’s rout beside the river at East Stoke.',
+        consequence: 'The rout ended the last major battle between claimants in the Wars of the Roses. Lincoln’s death removed the noble who had organised the invasion. Simnel, judged a figurehead, was pardoned and set to turn a spit in the royal kitchen, later rising to falconer. Irish lords who had crowned him were also spared. Henry knighted supporters after the day, but those honours are a sequel. The settlement of 16 June 1487 is a Tudor victory at East Stoke, a dead earl, and a pretender kept alive as a servant.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Stoke_Field', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_stoke.html', publisher: 'History of War' },
+  ],
+};
+
+const williamHerbertPembroke: EraFigure = {
+  id: 'william_herbert_pembroke',
+  name: 'William Herbert, Earl of Pembroke',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'York',
+  note: 'Wikipedia calls him William Herbert, 1st Earl of Pembroke. History of War calls him William Herbert, earl of Pembroke. The day of the beheading is 27 July on the Wikipedia page and the day after the battle on the History of War page.',
+  bio: {
+    primary: 'William Herbert, Earl of Pembroke, led the royal army that the rebels defeated at Edgcote on 24 July 1469. He was captured and later beheaded at Northampton.',
+    secondary: 'Herbert was the earl Edward IV trusted to raise royal troops against Warwick’s rebels in July 1469. He brought that force to Edgcote, near Banbury, after parting from the Earl of Devon. On 24 July the rebels beat his men. He and his brother Sir Richard Herbert were taken, and both were afterwards beheaded at Northampton. His life in this fight is that command, that defeat, and that death.',
+    university: 'William Herbert is the royal captain at Edgcote. He held the earldom of Pembroke and was sent, with Humphrey Stafford, Earl of Devon, to form the army Edward IV needed against a rebel host backed by Warwick. Devon’s archers never stood with him in the battle: the two earls had split after a quarrel over quarters in Banbury. On 24 July 1469 Herbert’s Welsh soldiers fought at Edgcote and were beaten. He was captured. Northampton saw him beheaded after the field, together with his brother. The life is the earl who brought the Welsh contingent to Edgcote and did not leave it a free man.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Edgcote', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_edgecote.html', publisher: 'History of War' },
+  ],
+};
+
+const humphreyStaffordDevon: EraFigure = {
+  id: 'humphrey_stafford_devon',
+  name: 'Humphrey Stafford, Earl of Devon',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'York',
+  note: 'Wikipedia says he was beheaded at Bridgwater on 17 August. History of War says he was captured and executed in Somerset a few weeks after the battle.',
+  bio: {
+    primary: 'Humphrey Stafford, Earl of Devon, was ordered to raise troops with the Earl of Pembroke. He was not in the defeat at Edgcote, and he was put to death afterwards.',
+    secondary: 'Devon was the other royal earl named for the summer campaign of 1469. He was to bring the archers, while Pembroke brought the Welsh troops. The two men parted before the battle, after a dispute over billets, and Devon’s soldiers did not fight at Edgcote on 24 July. He escaped the field. He was captured later and executed. The life is that missed battle and the execution which followed the rebel victory.',
+    university: 'Humphrey Stafford, Earl of Devon, shares the royal commission of 1469 with William Herbert and does not share the field. His portion of the army included the archers. A quarrel over quarters at Banbury separated him from Pembroke on the eve of Edgcote, and only Herbert’s detachment met the rebels on 24 July. Devon got clear of that defeat. Execution came afterwards, in a later week, away from the field at Edgcote. What remains is the earl who was meant to fight at Edgcote, who was absent when the royal line broke, and who was put to death after the rebels had won.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Edgcote', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_edgecote.html', publisher: 'History of War' },
+  ],
+};
+
+const earlOfLincoln1487: EraFigure = {
+  id: 'earl_of_lincoln_1487',
+  name: 'John de la Pole, Earl of Lincoln',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'York',
+  note: 'History of War says Lincoln was amongst the dead. Wikipedia marks the Earl of Lincoln as killed beside the other Yorkist commanders and says the leading Yorkists were killed.',
+  bio: {
+    primary: 'John de la Pole, Earl of Lincoln, led the Yorkist army of Lambert Simnel against Henry VII at East Stoke on 16 June 1487, and he was killed.',
+    secondary: 'Lincoln was the Yorkist noble who left Henry’s court and backed the pretender Simnel. He gathered men in Ireland and mercenaries abroad, then met the king’s army at East Stoke. On 16 June 1487 his line was broken. He died in the rout by the Trent. The life is that invasion and that death at East Stoke.',
+    university: 'John de la Pole, Earl of Lincoln, is the organiser of the 1487 invasion. Richard III had named him heir, and after Bosworth he had seemed reconciled to Henry VII before he fled the court. He joined the pretence around Lambert Simnel, took help from Burgundy, and crossed from Ireland with the crowned boy. At East Stoke on 16 June 1487 his army stood against Henry and was destroyed. Lincoln was among the dead. Simnel lived. Lincoln’s life in this battle is the earl who brought the rebel army to the Trent and did not survive the morning.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Stoke_Field', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_stoke.html', publisher: 'History of War' },
+  ],
+};
+
+const lambertSimnel: EraFigure = {
+  id: 'lambert_simnel',
+  name: 'Lambert Simnel',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'York',
+  note: 'Both pages say he was captured and pardoned, and both set him to work in the royal kitchens. Wikipedia also calls the first task a spit-turner.',
+  bio: {
+    primary: 'Lambert Simnel was the pretender in whose name the Earl of Lincoln fought Henry VII at East Stoke. He was captured and pardoned.',
+    secondary: 'Simnel was a youth of humble birth whom a priest put forward as a Yorkist claimant. Lincoln adopted the pretence, and Simnel was crowned in Dublin before the army sailed. At East Stoke on 16 June 1487 the army raised in his name was destroyed. He was taken, pardoned, and set to work in the royal kitchen. The life is the figurehead who survived the battle that killed his noble backer.',
+    university: 'Lambert Simnel is the boy used as a rival king in 1487, not the captain of the army. A priest first hoped to pass him off as a prince, then as the Earl of Warwick. Lincoln, who can have had little doubt of the fraud, still had him crowned in Dublin and brought him to England. The battle at East Stoke on 16 June destroyed the force that had sailed with that crown. Simnel was captured. Henry pardoned him as a figurehead, gave him kitchen work as a spit-turner, and later made him a falconer. His life here is the pretender who lived because the king chose not to treat him as the author of the plot.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Stoke_Field', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_stoke.html', publisher: 'History of War' },
+  ],
+};
+
+const dunstableStAlbans1461: EraLine = {
+  id: 'dunstable_st_albans_1461',
+  name: 'Dunstable to St Albans',
+  from: '1461-02-17',
+  to: '1461-02-17',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'England',
+  summary: 'On 17 February 1461 Queen Margaret’s army came from Dunstable to St Albans, defeated the Earl of Warwick, and released King Henry VI.',
+  waypoints: [
+    { name: 'Dunstable', lat: 51.8861316, lng: -0.5209341 },
+    { name: 'St Albans', lat: 51.753051, lng: -0.3379675 },
+  ],
+  sources: secondStAlbans1461.sources,
+};
+
+const dunstableStAlbans1461Links: EraLink[] = [
+  { lineId: 'dunstable_st_albans_1461', eventId: 'second_st_albans_1461', at: 0 },
+  { lineId: 'dunstable_st_albans_1461', eventId: 'second_st_albans_1461', at: 1 },
+];
+
+const edgcote1469Place: EraLine = {
+  id: 'edgcote_1469_place',
+  name: 'Edgcote',
+  from: '1469-07-24',
+  to: '1469-07-24',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'England',
+  summary: 'On 24 July 1469 a rebel army backed by the Earl of Warwick defeated the Earl of Pembroke at Edgcote, near Banbury.',
+  waypoints: [{ name: 'Edgcote', lat: 52.1268365, lng: -1.2629449 }],
+  sources: edgcote1469.sources,
+};
+
+const edgcote1469Links: EraLink[] = [
+  { lineId: 'edgcote_1469_place', eventId: 'edgcote_1469', at: 0 },
+];
+
+const stokeField1487Place: EraLine = {
+  id: 'stoke_field_1487_place',
+  name: 'East Stoke',
+  from: '1487-06-16',
+  to: '1487-06-16',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'England',
+  summary: 'On 16 June 1487 Henry VII defeated the Earl of Lincoln and the pretender Lambert Simnel at East Stoke.',
+  waypoints: [{ name: 'East Stoke', lat: 53.039252, lng: -0.8759021 }],
+  sources: stokeField1487.sources,
+};
+
+const stokeField1487Links: EraLink[] = [
+  { lineId: 'stoke_field_1487_place', eventId: 'stoke_field_1487', at: 0 },
+];
+
+export const LATE_MEDIEVAL_ROUND22_EVENTS: EraEvent[] = [
+  secondStAlbans1461, edgcote1469, stokeField1487,
+];
+
+export const LATE_MEDIEVAL_ROUND22_FIGURES: EraFigure[] = [
+  williamHerbertPembroke, humphreyStaffordDevon, earlOfLincoln1487, lambertSimnel,
+];
+
+export const LATE_MEDIEVAL_ROUND22_LINES: EraLine[] = [
+  dunstableStAlbans1461, edgcote1469Place, stokeField1487Place,
+];
+
+export const LATE_MEDIEVAL_ROUND22_LINKS: EraLink[] = [
+  ...dunstableStAlbans1461Links, ...edgcote1469Links, ...stokeField1487Links,
+];
