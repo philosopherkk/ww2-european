@@ -1509,6 +1509,158 @@ const sphacteria425March: EraLine = {
   sources: sphacteria425.sources,
 };
 
+export const mytilene427: EraEvent = {
+  id: 'mytilene_427',
+  date: '-427',
+  precision: 'year',
+  title: 'Athens retakes Mytilene and spares the city',
+  kind: 'siege',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens', 'Mytilene', 'Sparta'],
+  figures: ['cleon', 'diodotus'],
+  note: 'Wikipedia dates the planned rising to 428 BC and a Spartan fleet to the summer of 427 BC. Livius dates the assembly’s decision to 427, after order had been restored. Britannica places Sparta’s attempt to aid Lesbos, and Athens’ capture of Mytilene, in 428, and dates Plataea rather than this vote to 427. All three record Cleon’s motion to kill the men and to enslave or sell the women and children, a reversal the next day or on a second sitting, and death only for the leaders. Livius says Diodotus won by a narrow margin and that about a thousand of the most guilty were executed. Wikipedia names him as spokesman for executing only the ringleaders, prints 1,000, and says a scribal misreading may have meant about 30. Those counts stay here.',
+  mapNote: 'Mytilene, chief city of Lesbos, taken by Athens after the island prepared to leave the empire. The assembly voted on the prisoners in 427 BC.',
+  levels: {
+    primary: {
+      cause: 'Lesbos paid tribute to Athens and was preparing to revolt. In 428 BC Athens took that rising in hand at Mytilene, the island’s chief city.',
+      what: 'In 427 BC Cleon’s motion passed: kill the men, and enslave the women and children. The assembly cancelled that order on the following day.',
+      consequence: 'Only the leaders were executed. Mytilene was not emptied, and the rest of its people lived.',
+    },
+    secondary: {
+      cause: 'The island stood inside the Athenian empire and chose a prepared break, not a sudden riot. Its rulers looked to Sparta for ships. Those ships were promised and then delayed. Before they arrived, Athens had recovered the capital. The question of punishment was then carried to the assembly at home, far from the walls.',
+      what: 'The first vote, moved by Cleon, ordered every man killed and the women and children sold. A ship left to publish that sentence. The house then sat again. Diodotus spoke for death limited to the ringleaders. That second sitting threw out the general killing.',
+      consequence: 'Death was kept for the men already singled out as leaders. The town was spared as a whole. A massacre voted in one sitting did not stand. Mytilene remained inhabited, under Athens, after the narrower penalty. The ship that carried the first sentence did not have the last word.',
+    },
+    university: {
+      cause: 'An allied city that stocked arms and sought a Peloponnesian fleet had broken with the tribute empire. The fleet loitered and reached the neighbourhood only after the capital had fallen. Investment, not a pitched battle, ended the attempt. What remained was a choice in the victorious assembly: whether the men of a rebel city should all die as a warning to every other subject that might copy them.',
+      what: 'The decree adopted first was general. The men were to be killed, and the women and children enslaved or sold. Notice of it went by ship toward the island. A further debate on the following day withdrew that decree before it could be carried out. The speaker for the narrower penalty was Diodotus. The penalty that stood, once the second sitting closed, was execution of the ringleaders alone.',
+      consequence: 'Mytilene was not razed, and its people were not sold off in a body. The organisers died. The weight of the episode is that reversal: a democracy voted a general death and then voted it down, while the city it had retaken continued under its rule. The empire kept the place. It did not keep the sentence that would have emptied it. The warning to other subjects was the death of the organisers, not the loss of the city.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Mytilenean_revolt', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/cleon/', publisher: 'Livius' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Peloponnesian-War', publisher: 'Britannica' },
+  ],
+};
+
+export const diodotus: EraFigure = {
+  id: 'diodotus',
+  name: 'Diodotus',
+  role: 'statesman',
+  country: 'Athens',
+  allegiance: 'Athens',
+  note: 'Wikipedia calls him the spokesman for executing only the ringleaders. Livius says he won the second vote by a narrow margin, and that about a thousand of the most guilty were to die. The thousand, and Wikipedia’s doubt that the figure may have been about 30, stay here.',
+  bio: {
+    primary: 'Diodotus spoke at Athens in 427 BC against killing every man of Mytilene. The assembly kept death for the ringleaders and spared the city.',
+    secondary: 'Diodotus is the Athenian who answered Cleon when the assembly judged Mytilene. Cleon had carried a decree to kill the men and sell the women and children. Diodotus spoke for a penalty limited to the ringleaders. The house sat again and adopted that narrower death, so the town was not destroyed.',
+    university: 'Diodotus appears in the record of one sitting, the Athenian debate of 427 BC on the rebel city of Mytilene. He opposed a general execution of the men. The first decree, Cleon’s, would have killed them and sold their families. A second sitting followed, and the penalty that remained was death for the ringleaders alone. No office before that day, and no command after it, is fixed to his name. The speech and the narrower punishment are the life.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Mytilenean_revolt', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/cleon/', publisher: 'Livius' },
+  ],
+};
+
+const mytilene427Place: EraLine = {
+  id: 'mytilene_427_place',
+  name: 'Mytilene',
+  from: '-427',
+  to: '-427',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary: 'In 427 BC Athens, having retaken Mytilene, cancelled a vote to kill the men and executed only the leaders.',
+  waypoints: [{ name: 'Mytilene', lat: 39.1037355, lng: 26.5547880 }],
+  sources: mytilene427.sources,
+};
+
+export const sybota433: EraEvent = {
+  id: 'sybota_433',
+  date: '-433',
+  precision: 'year',
+  title: 'Corinth and Corcyra fight at Sybota',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Corinth', 'Corcyra', 'Athens'],
+  figures: [],
+  note: 'Wikipedia and Livius both date the fight to 433 BC, at Sybota, between Corinth and Corcyra, with ten Athenian ships ordered not to fight unless the Corinthians tried to land. Both give Corcyra 110 ships plus those ten, and Corinth 150. Livius equates the bay with the modern marina of Mourtos. Wikipedia does not print Mourtos or Syvota. Ship losses of seventy and thirty are on the Livius page. Wikipedia says both sides claimed victory. Those extras stay here.',
+  mapNote: 'Sybota is the bay where the Corcyraean and Corinthian fleets met in 433 BC. Corcyra is the island now called Corfu.',
+  levels: {
+    primary: {
+      cause: 'In 433 BC Corcyra, now Corfu, asked Athens for help against its mother city Corinth. Athens sent ten ships and told them not to fight unless the Corinthians tried to land.',
+      what: 'The fleets met at Sybota and fought from the decks. The Athenian ships stayed out of the first clash, then joined when their allies were being beaten.',
+      consequence: 'A Corinthian wing had the better of the fighting. Twenty more Athenian ships then appeared, and the Corinthians gave up the landing on Corcyra.',
+    },
+    secondary: {
+      cause: 'Corinth was fitting out a new fleet to punish the colony. Early in 433 BC that colony sent envoys to Athens and received ten warships, bound by an order to strike only if the Corinthians tried to put men ashore. Corinth came on with a hundred and fifty ships. Corcyra met them with a hundred and ten of its own, and with those ten.',
+      what: 'They joined battle at Sybota in the old manner, boarding instead of ramming, hoplites and archers crowded on the decks. One Corcyraean squadron drove an enemy wing to the shore and struck the camp. The Corinthian ships on the other wing gained the upper hand, and the Athenian captains then attacked in earnest.',
+      consequence: 'The Corinthians were still moving when twenty further Athenian vessels came up to join the first ten. They drew off. The landing they had wanted on the island did not take place, and the colony was not occupied. The sea fight ended without the capture Corinth had sailed to make.',
+    },
+    university: {
+      cause: 'A colony with a large navy of its own refused to stay under the city that had planted it, and that city was building hulls for a punishment. The colony’s envoys obtained a strictly defensive arrangement at Athens in 433 BC: ten triremes might sail, and they might fight only to stop a landing. The punishing fleet numbered a hundred and fifty. The colony brought a hundred and ten, with the ten Athenian hulls on its right.',
+      what: 'The meeting was in the bay of Sybota. Tactics were those of soldiers on ships, not of rams and practised oars. A detached squadron of the colony forced part of the enemy aground and looted the base they had left. The punishing city’s own wing then had the advantage, the colony’s line gave way, and only at that distress did the Athenian captains close and fight.',
+      consequence: 'Occupation of the island was the aim that failed. Twenty more hulls from Athens hove into sight, sent to reinforce the original ten. The punishing fleet checked and did not put its men ashore. The colony remained uncaptured. The sea fight became one of the quarrels that carried the two great powers toward open war, with the island still in its own hands. Corinth sailed home without the navy it had hoped to seize.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sybota', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/sybota-433-bce/', publisher: 'Livius' },
+  ],
+};
+
+export const melos416: EraEvent = {
+  id: 'melos_416',
+  date: '-416',
+  precision: 'year',
+  title: 'Athens takes Melos and kills the men',
+  kind: 'siege',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens', 'Melos'],
+  figures: ['philocrates_melos'],
+  note: 'Wikipedia titles the siege a 416 BC event and says Melos surrendered in the winter of 416–415 BC. Thucydides, in the chapter on the fall, prints no year. Both say Philocrates brought fresh forces, the city yielded, the men were killed, the women and children enslaved, and five hundred Athenian colonists were settled afterwards. Wikipedia also names Cleomedes and Tisias as the first generals, and it prints a map coordinate. Thucydides names Philocrates as the son of Demeas. The year, the first generals, and the patronym stay here. No town was accepted for a point on the island.',
+  mapNote: 'Melos was the city Athens besieged, and the men were killed after it yielded. Five hundred colonists were then settled on the island.',
+  levels: {
+    primary: {
+      cause: 'Athens was besieging the city of Melos. The defenders had not broken that siege.',
+      what: 'Philocrates brought fresh troops from Athens. The city yielded. The men were killed, and the women and children were enslaved.',
+      consequence: 'Athens then settled five hundred of its own colonists on the island.',
+    },
+    secondary: {
+      cause: 'The investment of Melos was already standing when the people inside struck at the Athenian line and failed to break it. Athens answered by sending another contingent, under Philocrates, to press a city that was still holding out on its island.',
+      what: 'Those fresh troops arrived, and people inside the walls helped the besiegers. Melos then gave itself up. After the surrender the men were put to death, and the women and children were sold into slavery. The fall of the city and the fate of its people were settled together.',
+      consequence: 'The island did not stay empty of Athenians. Five hundred colonists from the victorious city were planted there. The former inhabitants were gone from freedom: the men dead, and the women and children enslaved. What Athens kept was the ground, occupied by its own settlers.',
+    },
+    university: {
+      cause: 'A siege already lay round Melos when a further force was ordered out from Athens. The defenders had taken a portion of the besieging works and still could not raise the investment. The officer named for that last reinforcement is Philocrates. His arrival belongs to the close of the blockade, not to its opening, and the city was still unyielded when he sailed. No relief from outside raised the blockade.',
+      what: 'With the new troops ashore, and with some inside the city working to give it up, Melos capitulated. The sequel was not a ransom and not a garrison left among the old inhabitants. The men were slain. The women and children were made slaves. Killing and enslavement, not a treaty that left the households free, closed the siege. Households were not left in possession of their city.',
+      consequence: 'Athens inhabited the place with a colony of five hundred of its own men. The city that had yielded did not keep its people. Colonists took the ground the dead and the enslaved had left. The officer who brought the last troops is remembered for that reinforcement and for the settlement that followed the fall of the island city. Freedom on that island ended with the surrender.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Melos', publisher: 'Wikipedia' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Thuc.+5.116', publisher: 'Perseus Digital Library' },
+  ],
+};
+
+export const philocratesMelos: EraFigure = {
+  id: 'philocrates_melos',
+  name: 'Philocrates',
+  role: 'commander',
+  country: 'Athens',
+  allegiance: 'Athens',
+  note: 'Thucydides calls him the son of Demeas. Wikipedia does not print the father’s name. Both place him in command of the reinforcement after which Melos yielded, the men were killed, the women and children enslaved, and five hundred colonists settled.',
+  bio: {
+    primary: 'Philocrates brought fresh Athenian troops to the siege of Melos. After the city yielded, the men were killed and five hundred colonists were settled there.',
+    secondary: 'Philocrates commanded the reinforcement Athens sent to Melos while the siege was still standing. When those troops had come, the city surrendered. The men were put to death, the women and children were enslaved, and five hundred colonists from Athens were settled on the island. That reinforcement and that settlement are what his name is tied to.',
+    university: 'Philocrates is the officer who brought a further body of Athenian troops to a siege that had already closed round Melos. His arrival is the last reinforcement recorded before the city gave itself up. Once the place had yielded, the men were killed and the women and children enslaved, and five hundred colonists from Athens were planted on the island. No earlier campaign and no later battle are fixed to him in these accounts. The life is the relief of that siege and the colony that followed the surrender.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Melos', publisher: 'Wikipedia' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Thuc.+5.116', publisher: 'Perseus Digital Library' },
+  ],
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   sphacteria425,
   eurymedon466,
@@ -1536,6 +1688,9 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   athens404,
   thebes335,
   olynthus348,
+  mytilene427,
+  sybota433,
+  melos416,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -1571,6 +1726,8 @@ export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
   mardonius,
   alexanderIii,
   dariusIii,
+  diodotus,
+  philocratesMelos,
 ];
 
 const mycale479Place: EraLine = {
@@ -1714,6 +1871,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   syracuse415Place,
   brasidasAcanthusAmphipolis,
   athens404Place,
+  mytilene427Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -1747,4 +1905,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'syracuse_415_place', eventId: 'syracuse_415', at: 0 },
   { lineId: 'brasidas_acanthus_amphipolis_424', eventId: 'amphipolis_422', at: 1 },
   { lineId: 'athens_404_place', eventId: 'athens_404', at: 0 },
+  { lineId: 'mytilene_427_place', eventId: 'mytilene_427', at: 0 },
 ];
