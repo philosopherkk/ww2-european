@@ -4328,18 +4328,25 @@ const newcastleDrayton1459Links: EraLink[] = [
 
 const mortimersCross1461Place: EraLine = {
   id: 'mortimers_cross_1461_place',
-  name: 'Kingsland',
+  name: 'Kingsland to Hereford',
   from: '1461-02',
   to: '1461-02',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'England',
-  summary: 'In February 1461 Edward, Earl of March, defeated the Lancastrian army of Jasper Tudor and Owen Tudor at Kingsland.',
-  waypoints: [{ name: 'Kingsland', lat: 52.2495981, lng: -2.8146415 }],
+  summary: 'In February 1461 Edward, Earl of March, defeated Owen Tudor’s army at Kingsland, and Owen was taken to Hereford and executed.',
+  waypoints: [
+    { name: 'Kingsland', lat: 52.2495981, lng: -2.8146415 },
+    { name: 'Hereford', lat: 52.0553813, lng: -2.7151735 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Mortimer%27s_Cross', publisher: 'Wikipedia' },
     {
       url: 'https://www.bbc.com/herefordandworcester/content/articles/2008/06/09/mortimer_event.shtml',
+      publisher: 'BBC',
+    },
+    {
+      url: 'https://www.bbc.co.uk/herefordandworcester/content/articles/2008/06/09/mortimer_sides.shtml',
       publisher: 'BBC',
     },
   ],
@@ -4347,6 +4354,7 @@ const mortimersCross1461Place: EraLine = {
 
 const mortimersCross1461Links: EraLink[] = [
   { lineId: 'mortimers_cross_1461_place', eventId: 'mortimers_cross_1461', at: 0 },
+  { lineId: 'mortimers_cross_1461_place', eventId: 'mortimers_cross_1461', at: 1 },
 ];
 
 export const LATE_MEDIEVAL_ROUND20_EVENTS: EraEvent[] = [
@@ -4649,36 +4657,44 @@ const dunstableStAlbans1461Links: EraLink[] = [
 
 const edgcote1469Place: EraLine = {
   id: 'edgcote_1469_place',
-  name: 'Edgcote',
+  name: 'Edgcote to Northampton',
   from: '1469-07-24',
   to: '1469-07-24',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'England',
-  summary: 'On 24 July 1469 a rebel army backed by the Earl of Warwick defeated the Earl of Pembroke at Edgcote, near Banbury.',
-  waypoints: [{ name: 'Edgcote', lat: 52.1268365, lng: -1.2629449 }],
+  summary: 'On 24 July 1469 a rebel army defeated the Earl of Pembroke at Edgcote, and he was taken to Northampton and beheaded.',
+  waypoints: [
+    { name: 'Edgcote', lat: 52.1268365, lng: -1.2629449 },
+    { name: 'Northampton', lat: 52.2378853, lng: -0.8963639 },
+  ],
   sources: edgcote1469.sources,
 };
 
 const edgcote1469Links: EraLink[] = [
   { lineId: 'edgcote_1469_place', eventId: 'edgcote_1469', at: 0 },
+  { lineId: 'edgcote_1469_place', eventId: 'edgcote_1469', at: 1 },
 ];
 
 const stokeField1487Place: EraLine = {
   id: 'stoke_field_1487_place',
-  name: 'East Stoke',
+  name: 'Nottingham to East Stoke',
   from: '1487-06-16',
   to: '1487-06-16',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'England',
-  summary: 'On 16 June 1487 Henry VII defeated the Earl of Lincoln and the pretender Lambert Simnel at East Stoke.',
-  waypoints: [{ name: 'East Stoke', lat: 53.039252, lng: -0.8759021 }],
+  summary: 'On 16 June 1487 Henry VII’s army left Nottingham and defeated the Earl of Lincoln at East Stoke.',
+  waypoints: [
+    { name: 'Nottingham', lat: 52.9534193, lng: -1.1496461 },
+    { name: 'East Stoke', lat: 53.039252, lng: -0.8759021 },
+  ],
   sources: stokeField1487.sources,
 };
 
 const stokeField1487Links: EraLink[] = [
   { lineId: 'stoke_field_1487_place', eventId: 'stoke_field_1487', at: 0 },
+  { lineId: 'stoke_field_1487_place', eventId: 'stoke_field_1487', at: 1 },
 ];
 
 export const LATE_MEDIEVAL_ROUND22_EVENTS: EraEvent[] = [
