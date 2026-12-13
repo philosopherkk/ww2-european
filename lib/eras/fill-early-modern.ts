@@ -6459,3 +6459,230 @@ export const dunkeldKilsyth1645Links: EraLink[] = [
   { lineId: 'dunkeld_kilsyth_1645', eventId: 'kilsyth_1645', at: 0 },
   { lineId: 'dunkeld_kilsyth_1645', eventId: 'kilsyth_1645', at: 1 },
 ];
+
+export const tippermuir1644: EraEvent = {
+  id: 'tippermuir_1644',
+  date: '1644-09-01',
+  precision: 'day',
+  title: 'Battle of Tippermuir',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Scotland'],
+  figures: ['marquis_of_montrose', 'alasdair_maccolla', 'lord_elcho'],
+  note: 'Wikipedia and the BCW Project both date the fight 1 September 1644 at Tippermuir, west of Perth, and both send the Marquess of Montrose from Blair Atholl. Wikipedia says the march ran south-eastwards. The BCW Project says south-west. The compass direction stays out of the narrative. Strengths differ, so none are stated. Wikipedia styles him captain-general. The BCW Project styles him lieutenant-general. The Earl of Tullibardine is named with Lord Elcho and is not given a separate figure. Montrose and MacColla already have lives.',
+  mapNote: 'On 1 September 1644 the Marquess of Montrose left Blair Atholl and defeated Lord Elcho at Tippermuir, west of Perth.',
+  levels: {
+    primary: {
+      cause: 'The Marquess of Montrose and Alasdair MacColla left Blair Atholl to fight the covenanter levy raised to hold Perth.',
+      what: 'On 1 September 1644 Lord Elcho met them at Tippermuir, west of Perth, and the royalist attack broke his line.',
+      consequence: 'Elcho’s men were routed. Perth then surrendered, and the column that had left Blair Atholl held the town.',
+    },
+    secondary: {
+      cause: 'The trained covenanter regiments were away in the English war, so Perth had to be covered by a levy raised in haste. Lord Elcho and the Earl of Tullibardine were put over those new men. Montrose and MacColla, with Irish companies and Highland clans, did not wait for the levy to settle. They brought the royalist column down from Blair Atholl and made for the town.',
+      what: 'On open ground at Tippermuir, west of Perth, the hosts met on 1 September 1644. Tullibardine’s foot stood in the centre and Elcho’s horse on a wing. The royalist blow went into that centre. The levies did not hold, and the covenanter order collapsed on the field.',
+      consequence: 'No formed covenanter body was left to cover the burgh. Perth surrendered, and the stores in the town passed to the royalists. A march that began at Blair Atholl had taken the first town of Montrose’s Scottish rising, and Elcho’s levy was gone.',
+    },
+    university: {
+      cause: 'The covenant government had already sent its practised regiments into England, and the men left to watch Perth were a levy raised in a hurry. Lord Elcho and the Earl of Tullibardine were the officers placed over that levy. MacColla brought Irish companies, and Highland clans had come in beside Montrose at Blair Atholl. The royalist leaders chose not to wait while Elcho’s new men learned their places in the ranks. They took the column out of Blair Atholl and marched it towards the town the levy was supposed to keep.',
+      what: 'The meeting was not inside Perth. On 1 September 1644 the two armies drew up on the open ground at Tippermuir, west of the burgh. Tullibardine’s infantry filled the covenanter middle. Elcho’s cavalry took one wing. MacColla’s companies were in the royalist body that struck the middle. Men who had been under arms for only a short time did not keep their ranks once that blow landed, and the wing could not restore the line. The fight on the open ground ended as a rout of the force raised to bar the road.',
+      consequence: 'Perth could not be defended once Elcho’s levy had left the field at Tippermuir. The burgh yielded, and the weapons and supplies inside it went to the royalists who had come from Blair Atholl. For the government in Scotland the day showed that a scratch force would not stop Montrose while the trained regiments were still in England. For the royalist column the surrender of the town was the supply it had lacked, won by the fight west of Perth on 1 September 1644.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Tippermuir', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/montrose-scotland/tippermuir', publisher: 'BCW Project' },
+  ],
+};
+
+export const lordElcho: EraFigure = {
+  id: 'lord_elcho',
+  name: 'Lord Elcho',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Covenanters',
+  note: 'Wikipedia gives John Wemyss, Lord Elcho. The BCW Project gives Lord Elcho. Both place him, with the Earl of Tullibardine, over the covenanter levy routed by Montrose at Tippermuir on 1 September 1644.',
+  bio: {
+    primary: 'Lord Elcho commanded the covenanter levy that the Marquess of Montrose routed at Tippermuir, west of Perth, on 1 September 1644.',
+    secondary: 'Lord Elcho was set, with the Earl of Tullibardine, over the levy raised to hold Perth when Montrose came down from Blair Atholl. On 1 September 1644 he met the royalists at Tippermuir. His horse and Tullibardine’s foot did not keep the field. The command he held that day ended in the rout west of the town, and Perth then surrendered.',
+    university: 'Lord Elcho commanded the covenanter levy raised to hold Perth, and the Earl of Tullibardine was named with him over those new men. The practised regiments were already in England, so the soldiers at his disposal had been armed in haste. Montrose and MacColla came from Blair Atholl and met that levy on open ground at Tippermuir, west of the town, on 1 September 1644. Elcho’s cavalry held a wing. The centre did not stand, and the force he had been given was routed. Perth surrendered afterwards. What remains of him here is that command, and the loss of it on the ground west of the burgh.',
+  },
+  sources: tippermuir1644.sources,
+};
+
+export const blairAthollTippermuir1644: EraLine = {
+  id: 'blair_atholl_tippermuir_1644',
+  name: 'Blair Atholl to Tippermuir',
+  from: '1644-09-01',
+  to: '1644-09-01',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'On 1 September 1644 the Marquess of Montrose marched from Blair Atholl and defeated Lord Elcho at Tippermuir, west of Perth.',
+  waypoints: [
+    { name: 'Blair Atholl', lat: 56.7655045, lng: -3.8475477 },
+    { name: 'Tippermuir', lat: 56.3959996, lng: -3.5392061 },
+  ],
+  sources: tippermuir1644.sources,
+};
+
+export const blairAthollTippermuir1644Links: EraLink[] = [
+  { lineId: 'blair_atholl_tippermuir_1644', eventId: 'tippermuir_1644', at: 0 },
+  { lineId: 'blair_atholl_tippermuir_1644', eventId: 'tippermuir_1644', at: 1 },
+];
+
+export const aberdeen1644: EraEvent = {
+  id: 'aberdeen_1644',
+  date: '1644-09-13',
+  precision: 'day',
+  title: 'Battle of Aberdeen',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Scotland'],
+  figures: ['marquis_of_montrose', 'alasdair_maccolla', 'lord_balfour_of_burleigh'],
+  note: 'Wikipedia dates the summons at Dundee to 6 September 1644. The BCW Project names the summons and the refusal without that day, so 6 September stays out of the narrative. Wikipedia describes the sack as lasting several days. The BCW Project says three days. No duration is stated. Strengths differ. Wikipedia gives Robert Balfour, 2nd Lord Balfour of Burleigh. The BCW Project gives Lord Balfour of Burleigh. Montrose and MacColla already have lives.',
+  mapNote: 'Montrose left Perth on 4 September 1644, was turned away at Dundee, and on 13 September defeated Lord Balfour of Burleigh outside Aberdeen.',
+  levels: {
+    primary: {
+      cause: 'On 4 September 1644 the Marquess of Montrose left Perth for Aberdeen, and on the road he summoned Dundee.',
+      what: 'Dundee refused to yield. On 13 September he and Alasdair MacColla defeated Lord Balfour of Burleigh outside Aberdeen.',
+      consequence: 'Burleigh’s covenanters were beaten, and the royalists sacked the burgh they had marched to from Perth.',
+    },
+    secondary: {
+      cause: 'Montrose did not remain in Perth after Tippermuir. On 4 September 1644 he set out with MacColla. The burgh of Dundee was called on to surrender and refused, so the column passed on towards Aberdeen. Lord Balfour of Burleigh had regular regiments and the town militia waiting there.',
+      what: 'On 13 September 1644 Burleigh led his men out of Aberdeen and formed them beyond the burgh, above the How Burn, near Justice Mills. Montrose and MacColla attacked that line. It broke, and the covenanters fell back into the town.',
+      consequence: 'The pursuit ran into Aberdeen. The royalists plundered the burgh for days after the fight. Burleigh had not kept them out, and the march that left Perth on 4 September closed with the sack of the town he had been sent to hold.',
+    },
+    university: {
+      cause: 'Many of the Highlanders had gone home with the spoil of Tippermuir, yet Montrose kept MacColla and the Irish regiments and left Perth on 4 September 1644. Dundee stood on that road. Its burgesses were summoned and answered with a refusal, and the column did not stay to besiege them. Aberdeen was the burgh beyond. Lord Balfour of Burleigh commanded the men who were there to meet the march: regular foot and the militia of the town. That mixed force was what the road from Perth was about to strike.',
+      what: 'The action of 13 September 1644 was fought outside the burgh, not in its streets. Burleigh’s line stood on the ridge above the How Burn, with Justice Mills at one end of that ground. Montrose drew up on the other side of the burn, MacColla with him in the centre. The attack up the slope broke the militia and the regulars who had come out with Burleigh. Once that crest was lost, the covenanter order ran back through the edge of the town.',
+      consequence: 'Aberdeen paid for the lost field. The royalists followed the fugitives in and plundered the burgh across the days after 13 September. Burleigh’s command had been the defence of the place, and that defence failed on the ground by the How Burn. The column which had left Perth on 4 September, and which Dundee had turned away, now held a sacked town rather than a fortress still in covenanter hands.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Aberdeen_(1644)', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/montrose-scotland/aberdeen', publisher: 'BCW Project' },
+  ],
+};
+
+export const lordBalfourOfBurleigh: EraFigure = {
+  id: 'lord_balfour_of_burleigh',
+  name: 'Lord Balfour of Burleigh',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Covenanters',
+  note: 'Wikipedia gives Robert Balfour, 2nd Lord Balfour of Burleigh. The BCW Project gives Lord Balfour of Burleigh. Both place him in command of the covenanters defeated outside Aberdeen on 13 September 1644.',
+  bio: {
+    primary: 'Lord Balfour of Burleigh commanded the covenanters whom Montrose and MacColla defeated outside Aberdeen on 13 September 1644.',
+    secondary: 'Lord Balfour of Burleigh held Aberdeen with regular regiments and the town militia when Montrose left Perth on 4 September 1644. Dundee had refused the royalist summons. On 13 September Burleigh led his men out and drew them up beyond the burgh, above the How Burn. The attack broke that line, and the royalists sacked the town.',
+    university: 'Lord Balfour of Burleigh is the officer set over the defence of Aberdeen when the royalist column came up from Perth. He had regular foot and the militia of the burgh. On 13 September 1644 he marched them out and posted them on the ridge above the How Burn, near Justice Mills. Montrose and MacColla attacked from the far side of the burn. The line on the crest did not hold, and the men he had brought out fell back into the town. The royalists then plundered Aberdeen. His part in the record is that lost defence outside the burgh, not a later command.',
+  },
+  sources: aberdeen1644.sources,
+};
+
+export const perthAberdeen1644: EraLine = {
+  id: 'perth_aberdeen_1644',
+  name: 'Perth to Aberdeen',
+  from: '1644-09-04',
+  to: '1644-09-13',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'On 4 September 1644 Montrose left Perth, was refused at Dundee, and on 13 September defeated Lord Balfour of Burleigh outside Aberdeen.',
+  waypoints: [
+    { name: 'Perth', lat: 56.3958757, lng: -3.4303103 },
+    { name: 'Dundee', lat: 56.4605938, lng: -2.9701900 },
+    { name: 'Aberdeen', lat: 57.1482429, lng: -2.0928095 },
+  ],
+  sources: aberdeen1644.sources,
+};
+
+export const perthAberdeen1644Links: EraLink[] = [
+  { lineId: 'perth_aberdeen_1644', eventId: 'aberdeen_1644', at: 0 },
+  { lineId: 'perth_aberdeen_1644', eventId: 'aberdeen_1644', at: 1 },
+  { lineId: 'perth_aberdeen_1644', eventId: 'aberdeen_1644', at: 2 },
+];
+
+export const gainsborough1643: EraEvent = {
+  id: 'gainsborough_1643',
+  date: '1643-07-28',
+  precision: 'day',
+  title: 'Battle of Gainsborough',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['oliver_cromwell', 'sir_john_meldrum', 'charles_cavendish'],
+  note: 'Wikipedia dates Lord Willoughby’s capture of Gainsborough to 16 July 1643. The BCW Project dates it 20 July. The day the town was taken stays out of the narrative. Wikipedia dates the later surrender to Newcastle as 31 July. The BCW Project does not give that day. Lea and Foxby Hill are on the Wikipedia page only. The BCW Project styles the royalist general Sir Charles Cavendish. Strengths differ, so none are stated. Cromwell already has a life.',
+  mapNote: 'Meldrum and Cromwell met at North Scarle on 27 July 1643, and the next day they defeated Charles Cavendish south of Gainsborough.',
+  levels: {
+    primary: {
+      cause: 'Charles Cavendish brought royalist cavalry to retake Gainsborough, so Sir John Meldrum and Oliver Cromwell marched to relieve the parliament garrison.',
+      what: 'They joined local troops at North Scarle on 27 July 1643, and on 28 July they routed Cavendish south of the town. He was killed.',
+      consequence: 'Cavendish’s horse did not recover the town. When Lord Newcastle’s army came up from the north, the parliament men could not keep Gainsborough.',
+    },
+    secondary: {
+      cause: 'Gainsborough in Lincolnshire had changed hands to parliament, and Charles Cavendish was given cavalry to seize it again. Parliament sent Sir John Meldrum and Colonel Oliver Cromwell to support the garrison. On 27 July 1643 those columns met a local party at North Scarle and went forward together towards the town.',
+      what: 'On the morning of 28 July the parliament horse met Cavendish’s advance guard short of Gainsborough and pushed it back. His main cavalry stood on a hill, with a regiment kept behind. The parliament charge took the hill and scattered the front regiments. Cromwell then turned on the reserve. That body was driven down, and Cavendish was killed in the rout.',
+      consequence: 'The cavalry sent to retake Gainsborough was beaten, and its general was dead. The success did not keep the town. Later on 28 July Newcastle’s northern army was seen coming from the north, and the parliament commanders withdrew before it. Gainsborough passed out of their hands after the fight that had killed Cavendish.',
+    },
+    university: {
+      cause: 'Gainsborough, in Lincolnshire, had just been taken for parliament in the fighting of 1643. Charles Cavendish was given a body of royalist horse to win it back. The answer from parliament was a relief under Sir John Meldrum and Colonel Oliver Cromwell, who were to join the local troops and reach the garrison before that horse could shut them in. The meeting place was North Scarle. On 27 July 1643 the relief columns and the Lincolnshire party came together there and moved on towards Gainsborough.',
+      what: 'The next morning, 28 July, contact came short of the town. Cavendish’s advanced horse were driven in on his main body, which waited on a hill with one regiment held back. Meldrum and Cromwell took that height and the front regiments scattered. Cromwell saw the reserve moving to strike the men who had stayed on the ground, let it pass, and charged it from the rear. The royalist horse were forced down the slope and broken, and Cavendish was killed before he could rally them.',
+      consequence: 'A general sent to recover Gainsborough was dead, and the cavalry he had brought did not take the town that day. The relief still failed to keep what it had saved. Later on 28 July the parliament commanders found Lord Newcastle’s northern army approaching from the north, and they pulled back rather than stand against it. The fight south of Gainsborough had destroyed Cavendish. It had not left the burgh in parliament’s hands once that larger army arrived.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gainsborough', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/midlands-and-east/lincolnshire-1643', publisher: 'BCW Project' },
+  ],
+};
+
+export const sirJohnMeldrum: EraFigure = {
+  id: 'sir_john_meldrum',
+  name: 'Sir John Meldrum',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia and the BCW Project both name Sir John Meldrum as a commander of the parliament relief that met Charles Cavendish at Gainsborough on 28 July 1643. Cromwell already has a life.',
+  bio: {
+    primary: 'Sir John Meldrum led the parliament relief, with Oliver Cromwell, that routed Charles Cavendish at Gainsborough on 28 July 1643.',
+    secondary: 'Sir John Meldrum was sent with Colonel Oliver Cromwell to support the parliament garrison at Gainsborough. On 27 July 1643 they joined local troops at North Scarle and went on towards the town. The next morning their horse broke Cavendish’s cavalry south of Gainsborough, and Cavendish was killed. The relief still could not keep the town when Lord Newcastle’s army came up from the north.',
+    university: 'Sir John Meldrum shared the command of the force parliament sent to keep Gainsborough when Charles Cavendish brought royalist horse to retake it. With Colonel Oliver Cromwell he met a Lincolnshire party at North Scarle on 27 July 1643, and the combined column moved on the town. On 28 July the fight was south of Gainsborough. Cavendish’s advance guard was driven in, the hill where his main cavalry stood was taken, and Cavendish himself was killed. Meldrum and Cromwell had beaten the general sent against the garrison. Later that day Newcastle’s northern army appeared from the north, and the town could not be held against it. The life is the relief he led as far as that fight, and the limit of what the fight secured.',
+  },
+  sources: gainsborough1643.sources,
+};
+
+export const charlesCavendish: EraFigure = {
+  id: 'charles_cavendish',
+  name: 'Charles Cavendish',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia gives Charles Cavendish. The BCW Project gives Sir Charles Cavendish. Both place him in command of the royalist cavalry killed at Gainsborough on 28 July 1643.',
+  bio: {
+    primary: 'Charles Cavendish led the royalist cavalry sent to retake Gainsborough, and he was killed there on 28 July 1643.',
+    secondary: 'Charles Cavendish commanded the royalist horse ordered to seize Gainsborough back from parliament. On 28 July 1643 he met Sir John Meldrum and Oliver Cromwell south of the town. His advance guard was driven in, and his main body was broken on the hill where he had drawn it up. He was killed in that rout, and the cavalry he had brought did not recover the town.',
+    university: 'Charles Cavendish is the royalist officer given cavalry to win Gainsborough again after parliament had taken the town. He posted an advance guard short of the place and kept his main horse on a hill, with a regiment in reserve. On 28 July 1643 Sir John Meldrum and Oliver Cromwell, who had come on from North Scarle, drove in the guard and took the hill. Cavendish sent the reserve against the men who remained on the ground. Cromwell struck that reserve from behind. The royalist horse were routed, and Cavendish was killed before the town could be retaken. What this life keeps is that command, the lost fight south of Gainsborough, and his death on the day.',
+  },
+  sources: gainsborough1643.sources,
+};
+
+export const northScarleGainsborough1643: EraLine = {
+  id: 'north_scarle_gainsborough_1643',
+  name: 'North Scarle to Gainsborough',
+  from: '1643-07-27',
+  to: '1643-07-28',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'On 27 July 1643 Sir John Meldrum and Oliver Cromwell left North Scarle, and on 28 July they defeated and killed Charles Cavendish south of Gainsborough.',
+  waypoints: [
+    { name: 'North Scarle', lat: 53.1931113, lng: -0.7288789 },
+    { name: 'Gainsborough', lat: 53.3995376, lng: -0.7758801 },
+  ],
+  sources: gainsborough1643.sources,
+};
+
+export const northScarleGainsborough1643Links: EraLink[] = [
+  { lineId: 'north_scarle_gainsborough_1643', eventId: 'gainsborough_1643', at: 0 },
+  { lineId: 'north_scarle_gainsborough_1643', eventId: 'gainsborough_1643', at: 1 },
+];
