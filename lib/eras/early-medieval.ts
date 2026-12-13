@@ -147,6 +147,12 @@ import {
   siegeOfDorostolon971,
   johnITzimiskes,
   sviatoslavI,
+  sackOfThessaloniki904,
+  leoOfTripoli,
+  battleOfSaucourt881,
+  louisIii,
+  baghdad762,
+  alMansur,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -2107,6 +2113,62 @@ const roundSeventyFour: EraEpisode = {
   links: [{ lineId: 'dorostolon_971_place', eventId: 'siege_of_dorostolon_971', at: 0 }],
 };
 
+const sackOfThessaloniki904Place: EraLine = {
+  id: 'thessaloniki_904_place',
+  name: 'Thessaloniki',
+  from: '0904',
+  to: '0904',
+  domain: 'sea',
+  mover: 'Leo of Tripoli',
+  routeKind: 'site',
+  summary: 'In 904 Leo of Tripoli’s fleet sacked Thessaloniki and took 22,000 captives.',
+  waypoints: [{ name: 'Thessaloniki', lat: 40.64, lng: 22.94 }],
+  sources: sackOfThessaloniki904.sources,
+};
+
+const roundSeventyFive: EraEpisode = {
+  id: 'thessaloniki-904',
+  title: 'The sack of Thessaloniki',
+  monthLabel: 'Year 904',
+  events: [sackOfThessaloniki904],
+  lines: [sackOfThessaloniki904Place],
+  figures: [leoOfTripoli],
+  links: [{ lineId: 'thessaloniki_904_place', eventId: 'sack_of_thessaloniki_904', at: 0 }],
+};
+
+const roundSeventySix: EraEpisode = {
+  id: 'saucourt-881',
+  title: 'Louis III at Saucourt',
+  monthLabel: 'August 881',
+  events: [battleOfSaucourt881],
+  lines: [],
+  figures: [louisIii],
+  links: [],
+};
+
+const baghdad762Place: EraLine = {
+  id: 'baghdad_762_place',
+  name: 'Baghdad',
+  from: '0762',
+  to: '0762',
+  domain: 'land',
+  mover: 'Abbasid Caliphate',
+  routeKind: 'site',
+  summary: 'In 762 the Abbasid caliph al-Mansur founded Baghdad as his capital.',
+  waypoints: [{ name: 'Baghdad', lat: 33.3061701, lng: 44.3872213 }],
+  sources: baghdad762.sources,
+};
+
+const roundSeventySeven: EraEpisode = {
+  id: 'baghdad-762',
+  title: 'The founding of Baghdad',
+  monthLabel: 'Year 762',
+  events: [baghdad762],
+  lines: [baghdad762Place],
+  figures: [alMansur],
+  links: [{ lineId: 'baghdad_762_place', eventId: 'baghdad_762', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven] as EraEpisode[],
 };

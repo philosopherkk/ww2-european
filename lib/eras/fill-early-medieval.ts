@@ -4451,3 +4451,159 @@ export const battleOfTheMasts655: EraEvent = {
   ],
 };
 
+
+export const sackOfThessaloniki904: EraEvent = {
+  id: 'sack_of_thessaloniki_904',
+  date: '0904',
+  precision: 'year',
+  title: 'Leo of Tripoli sacks Thessaloniki',
+  kind: 'siege',
+  fronts: ['greece_and_aegean'],
+  countries: ['Byzantine Empire', 'Muslims'],
+  figures: ['leo_of_tripoli'],
+  note: 'Both place the sack in 904, name Leo of Tripoli, a convert to Islam, a fleet of 54 ships from Syria, and 22,000 captives from Thessaloniki, the city second only to Constantinople. One dates the fall of the city to 29 July and calls him a privateer who had first aimed at the capital. The other dates the sighting of the ships to 29 July, carries the assault into the next morning, and alone calls him Greek by birth. The day, the first target, and that origin stay out of the year.',
+  mapNote: 'Thessaloniki, the Byzantine harbour city that Leo of Tripoli’s fleet sacked in 904.',
+  levels: {
+    primary: {
+      cause: 'Leo of Tripoli brought a Muslim fleet of 54 ships against Thessaloniki in 904, while that Byzantine harbour city was still unready for an attack from the sea.',
+      what: 'His crews broke in through the harbour side and sacked the city. They led away 22,000 people as captives.',
+      consequence: 'Thessaloniki was left stripped of inhabitants and goods. The captives of 904 were the mark of Leo of Tripoli’s success.',
+    },
+    secondary: {
+      cause: 'Years of quiet had left the empire’s second port careless about its waterfront. During the summer of 904 a convert to Islam approached from the Syrian coast with fifty-four vessels, aimed at the harbour city that stood next after the imperial capital.',
+      what: 'Work on a stronger quay was unfinished when the galleys closed in. Boarders climbed from the water, forced a portal, and swept the lanes of that great port. Twenty-two thousand inhabitants were seized before the raiders drew off with their prisoners.',
+      consequence: 'A proud Aegean harbour, next in rank after the imperial capital, had lost a mass of its residents to the squadron. The shame belonged to 904, and the prisoners travelled with the victors when those ships left the port behind.',
+    },
+    university: {
+      cause: 'Ranked immediately behind the imperial capital, this great harbour was a prize worth a long voyage from the Syrian shore. Prolonged peace had dulled watchfulness along the waterfront. The officer who arrived in 904 was a convert to Islam at the head of fifty-four vessels. He directed that naval enterprise against a city that had felt secure behind its land walls, while the seaward side remained the weak face.',
+      what: 'The blow fell on the weak seaward curtain. Ladders, fire set against the gates, and hulls brought up to the wall let the attackers cross onto the rampart. Inside, they killed along the streets and herded citizens aboard the ships. The crowd carried away is numbered at twenty-two thousand, a loss taken from the city itself before the ships withdrew. The harbour side was the face that failed.',
+      consequence: 'What remained was a plundered port and a column of prisoners bound for distant anchorages. Imperial standing suffered in that same season, because the city next after the capital had been entered from the water and emptied of so many of its own. The year 904 keeps that wound: a fleet had come from Syria, and Thessaloniki had not held. Goods went with the prisoners.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sack_of_Thessalonica_(904)', publisher: 'Wikipedia' },
+    { url: 'https://www.medievalists.net/2022/12/sack-thessaloniki/', publisher: 'Medievalists.net' },
+  ],
+};
+
+export const leoOfTripoli: EraFigure = {
+  id: 'leo_of_tripoli',
+  name: 'Leo of Tripoli',
+  role: 'commander',
+  country: 'Muslims',
+  allegiance: 'Muslims',
+  note: 'One account calls him Greek by birth and a captive in youth. The other calls him a renegade and a privateer who first steered for Constantinople. Both make him a convert to Islam who brought 54 ships from Syria and took 22,000 captives at Thessaloniki in 904.',
+  bio: {
+    primary: 'Leo of Tripoli commanded the Muslim fleet of 54 ships that sacked Thessaloniki in 904 and took 22,000 captives.',
+    secondary: 'Leo of Tripoli had accepted Islam before he held a fleet command. In 904 he sailed from Syria with fifty-four vessels, fell upon Thessaloniki, the city next after the imperial capital, and carried off twenty-two thousand of its people. The harbour city fell to him.',
+    university: 'The commander remembered for the disaster of 904 had become a convert to Islam before he held this fleet. His enterprise that year was the naval descent on the empire’s second city. He brought fifty-four ships from the Syrian shore, forced the harbour, and left with a vast train of prisoners numbered at twenty-two thousand. The life is that command and that sack of Thessaloniki.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sack_of_Thessalonica_(904)', publisher: 'Wikipedia' },
+    { url: 'https://www.medievalists.net/2022/12/sack-thessaloniki/', publisher: 'Medievalists.net' },
+  ],
+};
+
+export const battleOfSaucourt881: EraEvent = {
+  id: 'battle_of_saucourt_881',
+  date: '0881-08',
+  precision: 'month',
+  title: 'Louis III defeats the Vikings at Saucourt',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['West Francia', 'Vikings'],
+  figures: ['louis_iii'],
+  note: 'Both place a Frankish victory over Vikings at Saucourt in the Vimeu in August 881 and name Louis III. One dates the day to 3 August, sets his brother Carloman beside him, and repeats a chronicle tally of 9,000 dead. The other gives only the month, calls the ground a lieu-dit in the commune of Nibas, and traces his line to Charles the Bald. The day, the brother, the tally, and Nibas stay out of the retelling.',
+  mapNote: 'Saucourt, in the Vimeu, where Louis III of West Francia defeated a Viking force in August 881.',
+  levels: {
+    primary: {
+      cause: 'In August 881 Louis III, king of West Francia, brought his army against Vikings who were raiding through the Vimeu.',
+      what: 'The armies met at Saucourt. Louis’s soldiers defeated the Viking force in a pitched fight.',
+      consequence: 'The success at Saucourt did not finish the Viking wars, yet August 881 gave West Francia a rare win under Louis III.',
+    },
+    secondary: {
+      cause: 'Scandinavian bands had been striking towns across the north of the Frankish kingdom when the young ruler gathered a host. August 881 found those raiders in the Vimeu, and Louis III moved to meet the Viking company before it slipped away.',
+      what: 'Contact came at the place called Saucourt. Frankish troops broke the Viking party in open combat, one of the few clear field victories that kingdom won against the northern pirates. The king’s soldiers held the ground when the clash ended.',
+      consequence: 'The August fight checked that Viking company and cost them the haul they were carrying home. It still left the wider scourge unfinished, a local triumph for Louis III rather than the end of the northern invasions of West Francia.',
+    },
+    university: {
+      cause: 'West Frankish government in the early 880s faced repeated northern landings, and Louis III was the king who answered one of them in person. The ground lay in the Vimeu, the district named in the longer form of the place. August 881 is the month of his march against a Viking company that had been raiding the Frankish north and was still abroad. He went himself, and no deputy stood in for the king.',
+      what: 'Saucourt was where the collision occurred. Louis’s followers caught the raiders and beat them in the open. A praise-poem in the Frankish tongue, known in German as the Ludwigslied, celebrated the living king’s success. Annals and that poem keep this August fight in memory. The Vimeu was the countryside of the ground, and the Frankish host was the side that prevailed. The raiders did not hold.',
+      consequence: 'Strategically the result was limited. The northerners were checked at Saucourt and lost the advantage of that raid, while the Viking problem in West Francia did not disappear with one field. August 881 remains a Frankish victory under Louis III. Memory kept the month, the king, and the Vimeu place together as one success the kingdom could name. The month stayed with that named victory.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Saucourt-en-Vimeu', publisher: 'Wikipedia' },
+    { url: 'https://www.persee.fr/doc/annor_0003-4134_2003_num_53_4_1453', publisher: 'Annales de Normandie' },
+  ],
+};
+
+export const louisIii: EraFigure = {
+  id: 'louis_iii',
+  name: 'Louis III',
+  role: 'commander',
+  country: 'West Francia',
+  allegiance: 'West Francia',
+  note: 'One account dates 3 August, names Carloman beside him, and gives a tally of 9,000. The other gives August 881, the lieu-dit Saucourt, and his descent from Charles the Bald. The life keeps the August victory at Saucourt.',
+  bio: {
+    primary: 'Louis III, king of West Francia, defeated a Viking force at Saucourt in the Vimeu in August 881.',
+    secondary: 'Louis III ruled West Francia when northern raiders were striking its towns. In August 881 he led a host into the Vimeu and beat a Viking company at Saucourt, a rare open-field success for the Frankish crown in that month.',
+    university: 'The king who fought at Saucourt was Louis III, ruler in the West Frankish kingdom. August 881 is the month of his victory over Vikings in the Vimeu. A Frankish praise-song, the Ludwigslied, remembered him alive after the fight, which fixes the battle inside his reign. The life kept here is that command and that August success at Saucourt, a field the kingdom could name.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Saucourt-en-Vimeu', publisher: 'Wikipedia' },
+    { url: 'https://www.persee.fr/doc/annor_0003-4134_2003_num_53_4_1453', publisher: 'Annales de Normandie' },
+  ],
+};
+
+export const baghdad762: EraEvent = {
+  id: 'baghdad_762',
+  date: '0762',
+  precision: 'year',
+  title: 'Al-Mansur founds Baghdad',
+  kind: 'diplomacy',
+  fronts: ['asia'],
+  countries: ['Abbasid Caliphate'],
+  figures: ['al_mansur'],
+  note: 'Both date the foundation to 762, name the caliph al-Mansur, and call Baghdad the City of Peace. One says construction began on 2 August 762 and continued until 766. The other gives the year 762 and the official foundation of the capital. The August day and the later completion stay out of the year.',
+  mapNote: 'Baghdad, the city the Abbasid caliph al-Mansur founded in 762 as his capital.',
+  levels: {
+    primary: {
+      cause: 'In 762 the Abbasid caliph al-Mansur resolved to plant a new seat of government for his dynasty.',
+      what: 'He founded Baghdad that year. The fresh city became the home of the Abbasid court.',
+      consequence: 'From 762 Baghdad stood as al-Mansur’s capital, and the caliphate had a centre built for his own rule.',
+    },
+    secondary: {
+      cause: 'After the change of dynasty the caliph needed a residence that was his, not a borrowed town. In 762 al-Mansur began Baghdad, the city that would carry the Abbasid household and take the official name City of Peace. Older residences no longer suited the court.',
+      what: 'The foundation is that capital. Work opened in 762, and the round seat rose around the ruler’s house and the chief mosque. Baghdad was raised for the court, a new metropolis rather than a camp left over from an earlier power.',
+      consequence: 'Once the caliph had his capital, Abbasid government had an address of its own. Baghdad, begun in 762 under the name City of Peace, grew into the metropolis later ages mean when they name that caliphate and its court. The choice of that year gave the dynasty its home.',
+    },
+    university: {
+      cause: 'Abbasid sovereignty still lacked a purpose-built capital when al-Mansur fixed on a site for a new city. The year 762 is when that decision became brick and labour. He meant the place to house the court, and the foundation of Baghdad was the means. A capital ordered by the caliph, rather than inherited from a fallen rival, is what the year opened. Hired hands raised the walls he had commanded.',
+      what: 'Baghdad rose as Madinat al-Salam, the City of Peace, a round city whose walls enclosed the ruler’s residence and the congregational mosque. An older village-name survived in the popular name of the ground. The act that matters is the caliph’s foundation of that seat in 762. The round plan set the palace amid the new walls, and the mosque stood inside them with the court.',
+      consequence: 'For centuries afterwards the Abbasid caliphs were at home in the city he had ordered. The foundation of 762 shifted the weight of their government onto Baghdad and gave the dynasty a capital identified with al-Mansur. City of Peace was the official style, and Baghdad was the name that lasted. The court had a home from that year onward, and the caliphate took its address there.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Round_city_of_Baghdad', publisher: 'Wikipedia' },
+    { url: 'https://www.iranicaonline.org/articles/baghdad/baghdad-iranian-connection-i-pr-mongol/', publisher: 'Encyclopaedia Iranica' },
+  ],
+};
+
+export const alMansur: EraFigure = {
+  id: 'al_mansur',
+  name: 'Al-Mansur',
+  role: 'ruler',
+  country: 'Abbasid Caliphate',
+  allegiance: 'Abbasid Caliphate',
+  note: 'One account dates the start of building to 2 August 762 and the finish to 766. The other dates the foundation to 762 and names him the second Abbasid caliph. The day, the later year, and that ordinal stay out of the life.',
+  bio: {
+    primary: 'Al-Mansur, the Abbasid caliph, founded Baghdad in 762 and made the new city his capital.',
+    secondary: 'Al-Mansur held the Abbasid caliphate when he decided the dynasty needed a capital of its own. In 762 he founded Baghdad, called also the City of Peace, and settled the court in the new city he had ordered built for his household.',
+    university: 'The caliph who gave the Abbasids their famous capital was al-Mansur. In 762 he ordered Baghdad built as the official seat, under the name City of Peace, a round city for the court and its mosque. The foundation, rather than a later seizure of a metropolis already standing, is his act. What the life retains is the ruler who planted that city and made it the home of his government in the year the capital began.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Round_city_of_Baghdad', publisher: 'Wikipedia' },
+    { url: 'https://www.iranicaonline.org/articles/baghdad/baghdad-iranian-connection-i-pr-mongol/', publisher: 'Encyclopaedia Iranica' },
+  ],
+};
