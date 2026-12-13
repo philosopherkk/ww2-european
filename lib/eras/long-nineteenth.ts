@@ -319,6 +319,14 @@ import {
   craonneLaon1814,
   laon1814Links,
   blucher,
+  mormant1814,
+  mormant1814Place,
+  mormant1814Links,
+  montereau1814,
+  paris1814,
+  paris1814Place,
+  paris1814Links,
+  mortier,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -948,6 +956,16 @@ const round27: EraEpisode = {
   links: [...dennewitz1813Links, ...craonne1814Links, ...laon1814Links],
 };
 
+const round28: EraEpisode = {
+  id: 'long-nineteenth-round28',
+  title: 'Mormant, Montereau, and Paris',
+  monthLabel: 'February 1814 – March 1814',
+  events: [mormant1814, montereau1814, paris1814],
+  lines: [mormant1814Place, paris1814Place],
+  figures: [mortier],
+  links: [...mormant1814Links, ...paris1814Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28] as EraEpisode[],
 };

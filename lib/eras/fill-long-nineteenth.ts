@@ -6337,3 +6337,157 @@ export const laon1814Links: EraLink[] = [
   { lineId: 'craonne_laon_1814', eventId: 'laon_1814', at: 0 },
   { lineId: 'craonne_laon_1814', eventId: 'laon_1814', at: 1 },
 ];
+
+export const mormant1814: EraEvent = {
+  id: 'mormant_1814',
+  date: '1814-02-17',
+  precision: 'day',
+  title: 'Battle of Mormant',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Austria'],
+  figures: ['napoleon_bonaparte', 'schwarzenberg'],
+  note: 'Wikipedia dates the battle 17 February 1814 near the town of Mormant and names a Russian division under Count Peter Petrovich Pahlen, with a French victory. The 1911 Napoleonic Campaigns article, in the campaign after 1 January 1814, says Napoleon inflicted heavy punishment at Mormant on the 17th of February, on the army of Schwarzenberg, and then at Montereau on the 18th. Pahlen is not in the 1911 article, so he is omitted. Méry on the 21st is in the 1911 article and is not a stage of this fight. Strengths differ and are omitted. Napoleon and Schwarzenberg already have lives.',
+  mapNote: 'Mormant, where Napoleon’s French army struck Schwarzenberg’s force on 17 February 1814.',
+  levels: {
+    primary: {
+      cause: 'Napoleon led the French army against the force Schwarzenberg had posted near the town of Mormant.',
+      what: 'On 17 February 1814 the French struck that force at Mormant and cleared it off the ground it held.',
+      consequence: 'Schwarzenberg’s force no longer kept Mormant, and the French held the town after the fight of 17 February 1814.',
+    },
+    secondary: {
+      cause: 'In the opening weeks of 1814 an allied host under Schwarzenberg still lay across the roads the French needed. A portion of that host was gathered beside Mormant. Napoleon elected to throw his marching columns onto that portion rather than slip past and leave an enemy sitting on the flank. The meeting followed from that choice. It was a prepared collision at a village, not a muddle of patrols that had lost their way in the dark.',
+      what: 'Fighting came on 17 February 1814. French soldiers were sent against the men posted at Mormant, and the onset pushed those men off the spot they had taken. Schwarzenberg’s detachment did not keep the village through the day. No battery is timed here, and no roll of the wounded is stored. The course of the date is the French onset and the withdrawal of that detachment from Mormant.',
+      consequence: 'Once the detachment had left, Mormant was no longer an allied post. The French army had made the onset and had cleared that village. Schwarzenberg’s main host was not destroyed on the spot, so the success stopped at the body he had placed there. A later fight at another town is not this result. What 17 February 1814 settled is the French success against that body at Mormant.',
+    },
+    university: {
+      cause: 'Winter operations in 1814 set Schwarzenberg’s mixed host across the French line of march near a small settlement. That host had placed an advance body at Mormant. Napoleon, at the head of his own troops, elected to strike the body where it stood instead of filing past and leaving an enemy party on the flank. The engagement grew from that election. It did not grow from a courier’s mistake or from a quarrel in a distant province. The cause retained is the decision to fight the body at Mormant.',
+      what: 'The business on 17 February 1814 was an assault by French formations on the allied party occupying Mormant. Pressure from that assault shifted the party off the ground. Schwarzenberg remained the commander of the army to which the party belonged, while the men actually posted in the settlement could not stay. Hours of particular batteries are omitted. The action preserved is a one-day assault at Mormant that ended with the advance body gone from the place it had held.',
+      consequence: 'Clearing Mormant did not dissolve Schwarzenberg’s army. The body which had occupied the settlement was the group removed, and the French were the side which had removed it. Further resistance by the same allied host, at a town farther along the road, belongs to another day and is not folded into this result. No common tally of the dead is repeated. The consequence of 17 February 1814 is a French success limited to the body at Mormant, and the settlement left empty of that body.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mormant', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const montereau1814: EraEvent = {
+  id: 'montereau_1814',
+  date: '1814-02-18',
+  precision: 'day',
+  title: 'Battle of Montereau',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Austria'],
+  figures: ['napoleon_bonaparte', 'schwarzenberg'],
+  note: 'Wikipedia dates the battle 18 February 1814 and names an Imperial French army led by Napoleon against a corps of Austrians and Württembergers under the Crown Prince of Württemberg, at Montereau-Fault-Yonne. The 1911 Napoleonic Campaigns article says that on the 18th of February, after Mormant on the 17th, Napoleon inflicted heavy punishment at Montereau, upon Schwarzenberg’s army. The Crown Prince, the Württembergers, and the longer place-name are not in that article, so they are omitted. Méry on the 21st is named only in the 1911 article. The longer name of the town is not used. Strengths differ and are omitted. Napoleon and Schwarzenberg already have lives.',
+  mapNote: 'Montereau, where Napoleon’s French army fought Schwarzenberg’s force on 18 February 1814, the day after Mormant.',
+  levels: {
+    primary: {
+      cause: 'After Mormant, Napoleon brought the French army on to Montereau, where a force of Schwarzenberg’s army still stood.',
+      what: 'On 18 February 1814 the French fought that force at Montereau and took the town out of its hands.',
+      consequence: 'Montereau did not stay with Schwarzenberg’s force, and the French success of 18 February 1814 left them holding the town.',
+    },
+    secondary: {
+      cause: 'The punishment at Mormant on 17 February was followed at once by another trial. Napoleon carried the mass of his French troops on to Montereau, where part of Schwarzenberg’s army was still posted to meet him. He chose that town for the next blow rather than let the hostile body keep a crossing in his path. The movement was the army’s own road from one fight to the next, not a wander of foragers.',
+      what: 'On 18 February 1814 French columns were thrown at the position in Montereau. The men holding the town for Schwarzenberg could not keep it. Napoleon’s soldiers took the place. The day’s work is that onset and the loss of the town by the force which had been left there. When the onset ended, Montereau was in French hands.',
+      consequence: 'Because the onset succeeded, Montereau stayed with the French. Schwarzenberg’s force had been met there and had been pushed off the ground. The allied host was not scattered by anything done on that single date. The result is a French success at Montereau on 18 February 1814, the day after the fight at Mormant, and the town no longer held by the body which had stood there.',
+    },
+    university: {
+      cause: 'Two stages of the same February week belong together. At Mormant the French had already struck an allied body. Napoleon then shifted the weight of his field force onward, making for the town where a further part of Schwarzenberg’s army remained. The earlier blow and the advance upon Montereau are the same direction of travel. The cause of the fight at Montereau is that continuation, not a fresh war begun in another province.',
+      what: 'The town fight opened on 18 February 1814. French formations went against the position held at Montereau, and the body posted there could not throw the onset off. Napoleon’s men took the town. Particular hours of a single battery, and any count of cannon, are omitted. What remains is a French success in the town, delivered by the army which had come on from Mormant, and received by the force Schwarzenberg still had at Montereau.',
+      consequence: 'Possession of Montereau changed hands. The French kept the town, and the allied party which had stood there did not. Schwarzenberg’s wider army was not dissolved by the loss of that one place. Later miles towards a distant fortress are another story. The result kept for 18 February 1814 is the French success at Montereau and the end of the stand which had followed the fight at Mormant.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Montereau', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const paris1814: EraEvent = {
+  id: 'paris_1814',
+  date: '1814-03-31',
+  precision: 'day',
+  title: 'Battle of Paris',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Austria'],
+  figures: ['marmont', 'mortier'],
+  note: 'Wikipedia dates fighting in the eastern suburbs of Paris on 30 March 1814, a ceasefire agreed by Auguste de Marmont and Édouard Mortier that afternoon, and the French evacuation of Paris on 31 March. The 1911 Napoleonic Campaigns article says Marmont and Mortier took a position on Montmartre and gave way on the 31st of March, while Napoleon was hurrying towards Fontainebleau. The 30 March fighting is not in the 1911 article, so the day used is 31 March. Édouard is printed on the Wikipedia page and not in the 1911 article. Marmont already has a life. The Russian tsar and the Prussian king are named at the evacuation on the Wikipedia page and not in the 1911 sentence, so they are omitted. Strengths differ and are omitted.',
+  mapNote: 'Paris, where Marmont and Mortier gave up the French defence on 31 March 1814.',
+  levels: {
+    primary: {
+      cause: 'Marmont and Mortier gathered the French troops they could and stood at Paris as the allies came up to the city.',
+      what: 'On 31 March 1814 the two marshals gave up the defence, and the French left Paris.',
+      consequence: 'Paris was no longer a French-held city after 31 March 1814, and the stand Marmont and Mortier had made was finished.',
+    },
+    secondary: {
+      cause: 'By late March 1814 the allied armies were marching on the capital. Marmont and Mortier were the marshals who gathered what French troops they could and took a position to oppose that approach. The defence was the stand those two men offered at Paris, not a field battle begun on an open road far from the walls.',
+      what: 'On 31 March 1814 Marmont and Mortier gave way. The French evacuated the capital under the arrangement made with the allied leaders. The city passed out of French keeping on that day. No street-by-street list is repeated here. The course of the date is the giving up of the defence and the departure of the French from Paris.',
+      consequence: 'Once the marshals had given way, Paris remained in allied hands. Marmont and Mortier had been the French commanders of the stand, and that stand was over. The result of 31 March 1814 is the end of the French defence of Paris and the allies’ possession of the capital.',
+    },
+    university: {
+      cause: 'The campaign of 1814 brought the allied armies up to the capital after the fighting farther east. Marmont and Mortier collected the soldiers they could still rally and posted them to resist at Paris, including a position on the heights of Montmartre. The two marshals, not Napoleon, conducted that last stand. The cause of the loss of the city is the arrival of the allies and the decision of those two marshals to stop the fight.',
+      what: 'On 31 March 1814 further resistance was given up. Marmont and Mortier yielded, and the French left Paris. The evacuation followed the terms reached with the allied commanders. Hours of any single battery on the heights, and any count of guns, are omitted. What remains is the collapse of the defence those marshals had offered, and the departure of French troops from the capital on that day.',
+      consequence: 'The capital did not stay French. Allied forces held Paris after the marshals gave way, and the defence Mortier had shared with Marmont was finished. A later abdication, and any council in a palace downriver, belong to another day. Those later acts are not this result. The consequence of 31 March 1814 is the allied occupation of Paris and the end of the stand Marmont and Mortier had made there.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Paris_(1814)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const mortier: EraFigure = {
+  id: 'mortier',
+  name: 'Mortier',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia calls him Édouard Mortier and places him with Auguste de Marmont at the ceasefire in Paris. The 1911 article names Mortier with Marmont on Montmartre, where they gave way on 31 March 1814. Édouard is not in both, so the life uses Mortier. Marmont already has a life.',
+  bio: {
+    primary: 'Mortier, with Marmont, gave up the defence of Paris on 31 March 1814 when the allies came against the city.',
+    secondary: 'Mortier was one of the two French marshals who tried to hold Paris in March 1814. With Marmont he posted the troops they could gather, including a position on Montmartre, and on 31 March the two of them gave way. The French then left the capital. His part is that command, and the decision to stop the defence.',
+    university: 'Mortier is the French marshal who, beside Marmont, faced the allied approach to Paris at the end of March 1814. The two of them rallied what soldiers they could and stood against the allies, with a post on the Montmartre heights. On 31 March they gave way, and the French evacuated the city. Marmont’s own life is already told from another battle, so it is not repeated here. What remains is Mortier’s share in the last defence of Paris and in the giving up of that defence on 31 March 1814.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Paris_(1814)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const mormant1814Place: EraLine = {
+  id: 'mormant_1814_place',
+  name: 'Mormant',
+  from: '1814-02-17',
+  to: '1814-02-17',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 17 February 1814 Napoleon’s French army struck the force Schwarzenberg had at the town of Mormant.',
+  waypoints: [{ name: 'Mormant', lat: 48.6066366, lng: 2.8904431 }],
+  sources: mormant1814.sources,
+};
+
+export const mormant1814Links: EraLink[] = [
+  { lineId: 'mormant_1814_place', eventId: 'mormant_1814', at: 0 },
+];
+
+export const paris1814Place: EraLine = {
+  id: 'paris_1814_place',
+  name: 'Paris',
+  from: '1814-03-31',
+  to: '1814-03-31',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Austria',
+  summary: 'On 31 March 1814 Marmont and Mortier gave up the defence of Paris, and the French left the city.',
+  waypoints: [{ name: 'Paris', lat: 48.8534951, lng: 2.3483915 }],
+  sources: paris1814.sources,
+};
+
+export const paris1814Links: EraLink[] = [
+  { lineId: 'paris_1814_place', eventId: 'paris_1814', at: 0 },
+];
