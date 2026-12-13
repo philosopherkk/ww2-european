@@ -4290,3 +4290,164 @@ export const olegConstantinople907: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
 };
+
+export const massacreOfVerden782: EraEvent = {
+  id: 'massacre_of_verden_782',
+  date: '0782',
+  precision: 'year',
+  title: 'Charlemagne puts 4,500 Saxons to death at Verden',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Franks', 'Saxons'],
+  figures: ['charlemagne', 'widukind'],
+  note: 'The massacre page dates October 782 and places the killing at Verden in Lower Saxony. History.com dates 782, calls it the Massacre of Verden, and says Charlemagne ordered the slaughter of some 4,500 Saxons during a war of about three decades, after which he forced their conversion. Medievalists.net dates 782 and calls the killing a massacre at Verden, after Widukind had persuaded Saxons who had submitted to rebel. October, the flight to Denmark, and the word hostages stay out of the year.',
+  mapNote: 'Verden on the Aller, where Charlemagne ordered the death of 4,500 Saxons in 782.',
+  levels: {
+    primary: {
+      cause: 'In 782 Charlemagne, king of the Franks, was still at war with the pagan Saxons, and that war brought him to Verden.',
+      what: 'He ordered the death of 4,500 Saxons there. The killing is remembered as the Massacre of Verden.',
+      consequence: 'The Saxon war did not stop at that killing. Charlemagne kept pressing the Saxons towards Christianity.',
+    },
+    secondary: {
+      cause: 'For many seasons the Frankish monarch had been campaigning along his northern border, where Saxon communities still held to older rites and refused his rule. The struggle was already long when 782 arrived. Verden, a town on the Aller, became the place at which that border war turned into a mass execution rather than another march through open country.',
+      what: 'Charlemagne ordered about 4,500 Saxons put to death at Verden. The slaughter is the whole of the action the year is known for, a punishment carried out in the town, not a victory won by a charge on an open field. Later readers gave the killing the name Massacre of Verden.',
+      consequence: 'Submission and baptism remained unfinished business after the bodies were buried. The Frankish king continued the northern war and in time compelled the Saxons to accept the Christian faith. Verden stands as the year of the great killing, inside a conflict that ran on for decades.',
+    },
+    university: {
+      cause: 'Saxon independence had survived earlier Frankish campaigns, and 782 belongs to that unfinished conquest. Charlemagne ruled the Franks and was determined that the pagan communities beyond his northern marches should lose both their political freedom and their old worship. Verden, standing on the Aller, is the town in which that determination produced a punishment rather than a siege of a walled capital. The cause is a border war that had already lasted years, brought to a head when rebellion again answered his demand for obedience.',
+      what: 'The deed was an execution on a counted scale. About 4,500 Saxons were put to death at Verden by Charlemagne’s order. Nothing in the year reads as a battle of equal hosts manoeuvring for a flank. The action is a king’s penalty, inflicted in one town, and remembered under the name Massacre of Verden. The number is large enough that the killing, more than any skirmish of the same season, is what the year retains.',
+      consequence: 'A mass execution did not by itself close the Saxon question. Charlemagne’s northern war continued, and the pressure to accept Christianity continued with it, until the Saxons were compelled into the faith he required. What 782 leaves is the killing at Verden, set inside a conquest measured in decades, and a king whose name is bound to that penalty as well as to his later imperial rank.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Massacre_of_Verden', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/articles/charlemagne', publisher: 'History.com' },
+    { url: 'https://www.medievalists.net/2023/07/charlemagne-mass-murderer/', publisher: 'Medievalists.net' },
+  ],
+};
+
+export const widukind: EraFigure = {
+  id: 'widukind',
+  name: 'Widukind',
+  role: 'commander',
+  country: 'Saxons',
+  allegiance: 'Saxons',
+  note: 'Medievalists.net says that by 782 Widukind had persuaded Saxons who had submitted to rebel, and that Charlemagne then carried out the massacre at Verden. The massacre page says the Saxons blamed Widukind and that he had fled, so he was not among those put to death. The flight stays out of the life.',
+  bio: {
+    primary: 'Widukind was the Saxon leader tied to the revolt of 782, the year Charlemagne put 4,500 Saxons to death at Verden.',
+    secondary: 'Widukind is the Saxon figure both the revolt and the killing at Verden bring forward for 782. He had stood over Saxons who rose against Charlemagne. The monarch answered that rising with the death of 4,500 people in the town. The life is that leadership in the year of the massacre, not a reign with a counted length.',
+    university: 'Widukind belongs to the Saxon side of 782, the year Verden became the scene of Charlemagne’s mass killing. He is the leader associated with Saxons who had turned against the Frankish king, and the penalty of 4,500 deaths is the answer that year gave. No birth, no later baptism, and no count of followers enters the life. What remains is the Saxon chief whose revolt is joined to the Massacre of Verden, and to the monarch who ordered the killing.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Massacre_of_Verden', publisher: 'Wikipedia' },
+    { url: 'https://www.medievalists.net/2023/07/charlemagne-mass-murderer/', publisher: 'Medievalists.net' },
+  ],
+};
+
+export const siegeOfDorostolon971: EraEvent = {
+  id: 'siege_of_dorostolon_971',
+  date: '0971',
+  precision: 'year',
+  title: 'Tzimiskes takes Silistra from Svyatoslav',
+  kind: 'siege',
+  fronts: ['balkans', 'danube'],
+  countries: ['Byzantine Empire', 'Kievan Rus'],
+  figures: ['john_i_tzimiskes', 'sviatoslav_i'],
+  note: 'The siege page dates 971, calls the place Dorostolon and modern Silistra in Bulgaria, and gives the victory to John I Tzimiskes over Svyatoslav of Kiev. The chronology dates 971, spells the emperor Tzimisces, calls the prince Duke Svyatoslav, and places the siege at Dristra, after which he gave up Balkan territory. The Turkish encyclopaedia spells the emperor Ioannis Tzimiskes, calls the city Silistre, derives that name from Drǎstǎr, and says the city was taken in 971. Troop counts and the length of the siege stay out of the year.',
+  mapNote: 'Silistra, on the Danube, where John Tzimiskes besieged Svyatoslav in 971 and took the city.',
+  levels: {
+    primary: {
+      cause: 'In 971 the Byzantine emperor John Tzimiskes marched against Svyatoslav of Kiev, who held Silistra.',
+      what: 'Tzimiskes besieged Svyatoslav at Silistra, and the Byzantine force took the city in 971.',
+      consequence: 'Svyatoslav lost Silistra and gave up the Balkan lands he had held. The victory of 971 belonged to Tzimiskes.',
+    },
+    secondary: {
+      cause: 'A Kievan prince had carried his war into the Balkans and was holding the Danube fortress of Silistra, the city older writers call Dorostolon or Dristra. In 971 the Byzantine emperor John Tzimiskes came against that fortress in person. The cause is his decision to finish Svyatoslav’s stay on the river by attacking the town the prince occupied.',
+      what: 'The emperor besieged Silistra and the city fell. Svyatoslav, the Kievan leader inside the walls, could not keep the fortress. Byzantine soldiers took the place that had anchored his Balkan venture. The action of 971 is that siege brought to a capture, with Tzimiskes in command and the Kievan prince the man who lost the town.',
+      consequence: 'Once Silistra was Byzantine, Svyatoslav’s hold on the Balkans was finished. He gave up the territory he had taken there. The year leaves a captured fortress, an emperor in possession, and a Kievan ruler turned out of the lands he had occupied south of the Danube.',
+    },
+    university: {
+      cause: 'The crisis of 971 was a contest for a Danube fortress and for the Balkan country behind it. Svyatoslav of Kiev had pushed into that country and was shut up at Silistra, known also as Dorostolon and as Dristra. John Tzimiskes, emperor in Constantinople’s service, chose to go against him there rather than leave a Kievan garrison on the river. The cause is imperial recovery of a city that had become the hinge of a foreign occupation.',
+      what: 'Tzimiskes besieged the fortress and took it. Silistra passed out of Svyatoslav’s hands in 971. The operation is a siege ending in capture, not a raid that gathered plunder and withdrew. The emperor’s presence marks the seriousness of the effort, and the Kievan prince’s failure to hold the walls marks the military result. Dristra, Dorostolon, and Silistra are names of that one city, and the city is what changed hands.',
+      consequence: 'The fall of the fortress ended Svyatoslav’s Balkan venture. He surrendered the territory he had seized, and Byzantine authority replaced the Kievan occupation at Silistra. What 971 keeps is that transfer: an emperor who had come to the Danube, a prince who could not remain, and a city restored to the empire that had determined to recover it.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Dorostolon', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+    { url: 'https://islamansiklopedisi.org.tr/silistre', publisher: 'TDV İslâm Ansiklopedisi' },
+  ],
+};
+
+export const johnITzimiskes: EraFigure = {
+  id: 'john_i_tzimiskes',
+  name: 'John Tzimiskes',
+  role: 'ruler',
+  country: 'Byzantine Empire',
+  allegiance: 'Byzantine Empire',
+  note: 'The siege page spells him John I Tzimiskes and gives him the victory at Dorostolon, modern Silistra, in 971. The chronology spells him John I Tzimisces and says he besieged Svyatoslav at Dristra. The Turkish encyclopaedia calls him the Byzantine emperor Ioannis Tzimiskes and says he took Silistre. The spellings stay in this note.',
+  bio: {
+    primary: 'John Tzimiskes, the Byzantine emperor, besieged Svyatoslav at Silistra in 971 and took the city from him.',
+    secondary: 'John Tzimiskes is the emperor who in 971 carried the Byzantine attack to Silistra, the Danube fortress Svyatoslav of Kiev was holding. He besieged the city and captured it. The Kievan prince lost the town and the Balkan territory that depended on it. The life they share is that command and that capture.',
+    university: 'John Tzimiskes stands as the Byzantine emperor who recovered Silistra in 971. Svyatoslav of Kiev held the fortress, also called Dorostolon and Dristra, and the emperor came against him, besieged the place, and took it. The Balkan occupation collapsed with the city. No birth, no path to the throne, and no later campaign enters the life. What remains is the sovereign who turned a Kievan garrison out of a Danube fortress in that year.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Dorostolon', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+    { url: 'https://islamansiklopedisi.org.tr/silistre', publisher: 'TDV İslâm Ansiklopedisi' },
+  ],
+};
+
+export const sviatoslavI: EraFigure = {
+  id: 'sviatoslav_i',
+  name: 'Svyatoslav',
+  role: 'ruler',
+  country: 'Kiev',
+  allegiance: 'Kievan Rus',
+  note: 'The siege page calls him Svyatoslav I of Kiev. The chronology calls him Duke Svyatoslav I and says the peace forced him to give up Balkan territory. The Turkish encyclopaedia calls him the Rus leader Svjatoslav and says he was pursued to Silistre. His death on the road home is in the chronology only and stays out of the life.',
+  bio: {
+    primary: 'Svyatoslav of Kiev held Silistra in 971 until John Tzimiskes besieged him there and took the city.',
+    secondary: 'Svyatoslav is the Kievan ruler whom the emperor John Tzimiskes besieged at Silistra in 971. He had carried a war into the Balkans and was holding that Danube fortress. The siege ended with the city lost and with his Balkan territory given up. The life is the occupation that failed in that year.',
+    university: 'Svyatoslav of Kiev is the prince whose Balkan venture ended at Silistra in 971. He held the fortress when John Tzimiskes came against it, and he could not keep it. The capture turned him out of the city and out of the territory he had seized south of the Danube. No count of his earlier victories, and no death on a later road, enters the life. What remains is the Kievan ruler whom an emperor besieged and defeated at that fortress.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Dorostolon', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+    { url: 'https://islamansiklopedisi.org.tr/silistre', publisher: 'TDV İslâm Ansiklopedisi' },
+  ],
+};
+
+export const battleOfTheMasts655: EraEvent = {
+  id: 'battle_of_the_masts_655',
+  date: '0655',
+  precision: 'year',
+  title: 'An Arab fleet destroys a Byzantine fleet',
+  kind: 'battle',
+  fronts: ['mediterranean', 'anatolia_and_levant'],
+  countries: ['Arabs', 'Byzantine Empire'],
+  figures: [],
+  note: 'The battle page dates 654 or 655 and places the fight off the Lycian coast at Phoenice, which it calls modern Finike. The chronology places the destruction of a Byzantine fleet by an Arab fleet in 655 and calls it the Battle of Attaleia, or the Battle of the Masts, off the coast of Asia Minor. Phoenice and Attaleia are not the same town, so no point is marked. The year kept is 655. Commanders named on the battle page alone stay out of the year.',
+  mapNote: 'The Battle of the Masts in 655, when an Arab fleet destroyed a Byzantine fleet at sea.',
+  levels: {
+    primary: {
+      cause: 'In 655 a Byzantine fleet put to sea against an Arab fleet in the waters of the eastern Mediterranean.',
+      what: 'The Arab fleet destroyed the Byzantine fleet. The fight is called the Battle of the Masts.',
+      consequence: 'Byzantine sea power suffered a heavy defeat in 655. The Arab fleet had won the Battle of the Masts.',
+    },
+    secondary: {
+      cause: 'Naval rivalry in the Mediterranean had reached a trial of fleets by 655. An Arab squadron and a Byzantine squadron met at sea. The empire still treated the water as its own, and the Arab ships had come far enough to challenge that claim. The year is the season of that meeting, whatever harbour later writers prefer for the coast nearby.',
+      what: 'The Arab fleet destroyed the Byzantine fleet. Ships were lost in a fight that took the name Battle of the Masts, a title also given as the Battle of Attaleia. The action is a victory at sea for the Arab side and a disaster for the emperor’s ships. No town has to be agreed before the destruction itself is clear.',
+      consequence: 'Byzantine command of these waters did not survive the day intact. An Arab fleet had beaten an imperial fleet in 655, and the Battle of the Masts became the name of that beating. The empire’s ships had been destroyed, and the sea fight stands as a marked reverse.',
+    },
+    university: {
+      cause: 'The naval balance of the eastern Mediterranean was still an imperial presumption when 655 brought an Arab fleet against a Byzantine one. Constantinople’s rulers had long answered threats with ships. An Arab squadron now offered battle at sea rather than only along a beach. The cause is that challenge: an Arab fleet meeting the empire’s ships in open water, in a year both reports allow.',
+      what: 'The Arab ships destroyed the Byzantine fleet. The engagement is remembered as the Battle of the Masts. Losses fell on the imperial side in a fight that was decided afloat, not by a storming of a harbour town. The name attaches to the masts of the vessels lashed into the combat, and the result is the ruin of the emperor’s squadron. What the year shows is a fleet wiped out.',
+      consequence: 'Sea power shifted in that encounter. A Byzantine fleet had been destroyed, and an Arab fleet had done the destroying, so 655 is kept as a naval defeat for the empire. Later raids and later recoveries belong to other seasons. The consequence that stands with the battle is the loss of the imperial squadron and the fame of the fight called the Battle of the Masts.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Masts', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+

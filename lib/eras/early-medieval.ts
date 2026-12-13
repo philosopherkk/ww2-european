@@ -141,6 +141,12 @@ import {
   constansSyracuse668,
   constansIi,
   olegConstantinople907,
+  battleOfTheMasts655,
+  massacreOfVerden782,
+  widukind,
+  siegeOfDorostolon971,
+  johnITzimiskes,
+  sviatoslavI,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -2045,6 +2051,62 @@ const roundSeventyOne: EraEpisode = {
   links: [{ lineId: 'oleg_constantinople_907_place', eventId: 'oleg_constantinople_907', at: 0 }],
 };
 
+const roundSeventyTwo: EraEpisode = {
+  id: 'masts-655',
+  title: 'The Battle of the Masts',
+  monthLabel: 'Year 655',
+  events: [battleOfTheMasts655],
+  lines: [],
+  figures: [],
+  links: [],
+};
+
+const verden782Place: EraLine = {
+  id: 'verden_782_place',
+  name: 'Verden',
+  from: '0782',
+  to: '0782',
+  domain: 'land',
+  mover: 'Franks',
+  routeKind: 'site',
+  summary: 'In 782 Charlemagne ordered the death of 4,500 Saxons at Verden.',
+  waypoints: [{ name: 'Verden', lat: 52.9405218, lng: 9.2359776 }],
+  sources: massacreOfVerden782.sources,
+};
+
+const roundSeventyThree: EraEpisode = {
+  id: 'verden-782',
+  title: 'The killing at Verden',
+  monthLabel: 'Year 782',
+  events: [massacreOfVerden782],
+  lines: [verden782Place],
+  figures: [charlemagne, widukind],
+  links: [{ lineId: 'verden_782_place', eventId: 'massacre_of_verden_782', at: 0 }],
+};
+
+const dorostolon971Place: EraLine = {
+  id: 'dorostolon_971_place',
+  name: 'Silistra',
+  from: '0971',
+  to: '0971',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  routeKind: 'site',
+  summary: 'In 971 John Tzimiskes besieged Svyatoslav at Silistra and took the city.',
+  waypoints: [{ name: 'Silistra', lat: 44.1183080, lng: 27.2600031 }],
+  sources: siegeOfDorostolon971.sources,
+};
+
+const roundSeventyFour: EraEpisode = {
+  id: 'dorostolon-971',
+  title: 'The siege of Silistra',
+  monthLabel: 'Year 971',
+  events: [siegeOfDorostolon971],
+  lines: [dorostolon971Place],
+  figures: [johnITzimiskes, sviatoslavI],
+  links: [{ lineId: 'dorostolon_971_place', eventId: 'siege_of_dorostolon_971', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour] as EraEpisode[],
 };
