@@ -4712,3 +4712,247 @@ export const LATE_MEDIEVAL_ROUND22_LINES: EraLine[] = [
 export const LATE_MEDIEVAL_ROUND22_LINKS: EraLink[] = [
   ...dunstableStAlbans1461Links, ...edgcote1469Links, ...stokeField1487Links,
 ];
+
+
+const grandson1476: EraEvent = {
+  id: 'grandson_1476',
+  date: '1476-03-02',
+  precision: 'day',
+  title: 'Battle of Grandson',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Burgundy', 'Switzerland'],
+  figures: ['charles_the_bold'],
+  note: 'Wikipedia and the Swiss National Museum both give the garrison as 412 men, hanged or drowned after a promise that they would be spared. Casualty totals for the field are not the same, so none is stated. The museum sets the fight at Concise in northwestern Switzerland. Wikipedia sets it near Concise and names Grandson in Vaud.',
+  mapNote: 'On 2 March 1476 a Swiss army took Vaumarcus and defeated Charles the Bold outside Concise, after he had seized Grandson Castle.',
+  levels: {
+    primary: {
+      cause: 'Charles the Bold, Duke of Burgundy, seized Grandson Castle, had its surrendered garrison killed, and awaited the Swiss Confederacy.',
+      what: 'On 2 March 1476 the Swiss took Vaumarcus and then defeated his army outside Concise. Their main body appeared, his ranks broke, and he fled.',
+      consequence: 'The Burgundian army left the field. The Swiss kept that ground and carried off the booty of the camp he had abandoned.',
+    },
+    secondary: {
+      cause: 'In the Burgundian Wars the duke answered pressure along the lake by investing the fortress above Grandson. Defenders inside yielded only once they were promised their lives. He broke the promise and sent all 412 of them to be hanged or drowned. That slaughter, and the host he kept beside the captured fortress, drew the cantonal relief down upon him.',
+      what: 'The relief began by capturing Vaumarcus, farther along the same shore. On 2 March 1476 it met the Burgundians posted outside Concise. Contact with the vanguard did not halt the confederates. While the duke tried to shift his men, the larger part of the cantonal mass came into sight. Panic followed. A withdrawal turned into flight, and he went with the runners.',
+      consequence: 'Once the flight started, little of the ducal order remained. The confederates did not require a distant pursuit to own the place. They entered the deserted encampment and removed the treasure left there, the booty Charles could not carry off.',
+    },
+    university: {
+      cause: 'Grandson’s citadel was his reply to confederate gains beside the water. Its company capitulated under an assurance that nobody would be harmed. The assurance was false. Hanging or drowning then ended every life in that company, 412 soldiers in all. After the killing he stayed near the prize with his troops, so a meeting with the approaching columns could not be avoided. The relief was already on the road.',
+      what: 'Vaumarcus fell before those columns reached the collision. The collision came on 2 March 1476 beside Concise. A first Swiss body held its place. During the Burgundian change of position the remainder of the cantonal army stepped forward. Disorder was immediate. Soldiers who had started to retire began to run, and no command from their duke could restore them. He escaped inside the rout, and the flight carried him clear of Concise.',
+      consequence: 'Possession of the field passed to the confederates when the ducal host collapsed. The camp, no longer defended, was theirs to strip. What they took away was the rich spoil left in that encampment, the booty of Grandson. Charles did not rally the men who had run. The day closed on a Swiss victory and an empty Burgundian camp, with the spoil in confederate hands.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Grandson',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://blog.nationalmuseum.ch/en/2020/06/the-battle-of-grandson/',
+      publisher: 'Swiss National Museum',
+    },
+  ],
+};
+
+const morat1476: EraEvent = {
+  id: 'morat_1476',
+  date: '1476-06-22',
+  precision: 'day',
+  title: 'Battle of Morat',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Burgundy', 'Switzerland'],
+  figures: ['charles_the_bold'],
+  note: 'The French article in the Historical Dictionary of Switzerland calls the place Morat and records a siege as well as the battle. The English Wikipedia article equates Morat with Murten and does not describe a siege, so the siege is not stated here. The German life of Charles uses Murten for the same day. Wikipedia also places the town about 30 kilometres from Bern, a distance the dictionary article does not give.',
+  mapNote: 'On 22 June 1476 a Swiss army defeated Charles the Bold, Duke of Burgundy, at Morat, also called Murten.',
+  levels: {
+    primary: {
+      cause: 'Charles the Bold, Duke of Burgundy, met an army of the Swiss Confederacy at Morat in the Burgundian Wars.',
+      what: 'On 22 June 1476 the Swiss defeated him at Morat, which is also called Murten.',
+      consequence: 'The defeat was severe, and the army he had brought to Morat was badly damaged.',
+    },
+    secondary: {
+      cause: 'The Burgundian Wars were still being fought when the duke and the Swiss Confederacy met at Morat. The German name of that town is Murten. Charles the Bold commanded the Burgundian side. The confederates were the army opposite him. They fought at that town in the summer of 1476.',
+      what: 'The date is 22 June 1476. On that day the Swiss army defeated the Burgundian force Charles had at Morat. The town is the place the French name and the German name both identify. The struggle ended with the confederates victorious and the duke’s soldiers beaten where they had stood.',
+      consequence: 'The defeat was a crippling one. Losses left the Burgundian army badly damaged, and the military effort Charles was carrying did not come through the day intact. Morat, or Murten, is the place of that damage. The Swiss kept the victory.',
+    },
+    university: {
+      cause: 'Charles the Bold remained Duke of Burgundy and remained at war with the Swiss Confederacy. The ground of this meeting was Morat, the town whose German name is Murten. He and the confederate army were the two sides. The war was the Burgundian Wars. The day belongs to that conflict in June 1476, at that town, and to those two parties rather than to some other realm.',
+      what: 'Fighting took place on 22 June 1476. Confederate troops met the Burgundian array Charles commanded and overthrew it at Morat. The German spelling Murten names the same town. No later hour of that date reversed the result. When the fighting stopped, the Swiss were the victors and the men he had brought were the defeated party. The action of the day is that overthrow at the town.',
+      consequence: 'What followed from the overthrow was a Burgundian army no longer equal to the work still in front of it. The losses were severe. A victory Charles needed did not occur. Murten, under the French name Morat, is the place where the Swiss inflicted that damage and kept the field. The duke did not repair the harm on the day itself, and he left the town beaten.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Morat',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://hls-dhs-dss.ch/fr/articles/008881/2011-03-17/',
+      publisher: 'Historical Dictionary of Switzerland',
+    },
+  ],
+};
+
+const nancy1477: EraEvent = {
+  id: 'nancy_1477',
+  date: '1477-01-05',
+  precision: 'day',
+  title: 'Battle of Nancy',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Burgundy', 'Lorraine', 'Switzerland'],
+  figures: ['charles_the_bold', 'rene_ii'],
+  note: 'Wikipedia says Charles’s body was found two days after the battle. The Historical Dictionary of Switzerland counts him among the dead of 5 January and does not give that delay, so the delay is not stated. Strengths differ, so none is given. Wikipedia styles the duke of Lorraine René II. The dictionary styles him Duke René of Lorraine.',
+  mapNote: 'On 5 January 1477 René, Duke of Lorraine, and a Swiss force defeated Charles the Bold outside Nancy, and Charles was killed.',
+  levels: {
+    primary: {
+      cause: 'Charles the Bold had been besieging Nancy since 22 October 1476, and René, Duke of Lorraine, brought a Swiss relief to raise that siege.',
+      what: 'On 5 January 1477 René’s army defeated Charles south of Nancy. The Burgundian line broke, and Charles was killed.',
+      consequence: 'René held the field outside Nancy. The siege ended with the duke of Burgundy dead and his army beaten.',
+    },
+    secondary: {
+      cause: 'From 22 October 1476 the Burgundian duke sat before Nancy, the capital of Lorraine, which René had taken back earlier that year. René gathered a relieving host, Swiss soldiers among it, and marched to drive the besiegers off. Charles knew the relief was coming and drew his men into a defensive post on the southern side of the city.',
+      what: 'The collision is dated 5 January 1477. Lorraine’s soldiers, with the Swiss, struck the right of the Burgundian post and its centre. The guns Charles had placed there achieved little. His array gave way and ran. He died in that defeat, outside the walls.',
+      consequence: 'The relief succeeded. Nancy was no longer under Burgundian siege, and the army that had invested it was a fugitive host. René’s victory that January day is also the death of Charles the Bold, which closed his siege of the city.',
+    },
+    university: {
+      cause: 'Nancy, capital of Lorraine, was again in René’s hands when the Burgundian duke returned and shut it in, beginning on 22 October 1476. Through the last weeks of the year René assembled help, including men of the Swiss Confederacy, and set that column on the road to the city. Charles, expecting the relief, posted the bulk of his remaining strength in a defensive position on the southern side of Nancy.',
+      what: 'Contact came on 5 January 1477, beyond the walls of Nancy. René’s soldiers and the Swiss with them struck the right of the Burgundian array and its centre. The guns posted there did little harm. Charles’s formation loosened and then fled. He was killed in that rout, outside the city he had been besieging since October. The defensive post south of the city failed to hold.',
+      consequence: 'With the duke dead and his soldiers gone, the siege of Nancy could not continue. René’s party remained in possession outside the city. The army that had invested the capital of Lorraine was beaten and in flight. Later questions about who would inherit Burgundy belong to other months. What 5 January 1477 settled is a victory for Lorraine and the Swiss, a broken besieging force, and the death of Charles the Bold.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Nancy',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://hls-dhs-dss.ch/de/articles/008885/2010-04-20/',
+      publisher: 'Historical Dictionary of Switzerland',
+    },
+  ],
+};
+
+const charlesTheBold: EraFigure = {
+  id: 'charles_the_bold',
+  name: 'Charles the Bold',
+  role: 'ruler',
+  country: 'Burgundy',
+  allegiance: 'Burgundy',
+  note: 'Wikipedia names the battles Grandson and Morat. The Historical Dictionary of Switzerland names Grandson and Murten, and gives the days 2 March 1476, 22 June 1476, and 5 January 1477. The English numeral for René is on the Wikipedia page.',
+  bio: {
+    primary: 'Charles the Bold, Duke of Burgundy, was beaten by the Swiss at Grandson and at Morat, and on 5 January 1477 he was killed at Nancy while fighting René of Lorraine.',
+    secondary: 'He held the duchy of Burgundy and spent his last campaigns against the Swiss Confederacy and the allies who stood with it. At Grandson the confederates routed the army he had brought. At Morat they beat him a second time. He was killed at Nancy on 5 January 1477, fighting René of Lorraine and the Swiss who had come with that duke. Those three fields are the close of his life as a commander.',
+    university: 'Charles the Bold is the Burgundian duke whose last campaigns are three lost battles against the Swiss and their partners. Grandson was the first: the confederates broke the host he commanded there and he left the field. Murten, the German name of Morat, followed, and again the Swiss were the victors. Nancy, on 5 January 1477, was the last. He fought René of Lorraine and a Swiss contingent, and he did not survive the day. The life is that run of defeats and the death at Nancy which ended it.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Charles_the_Bold',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://hls-dhs-dss.ch/de/articles/029226/2008-08-26/',
+      publisher: 'Historical Dictionary of Switzerland',
+    },
+  ],
+};
+
+const reneIi: EraFigure = {
+  id: 'rene_ii',
+  name: 'René, Duke of Lorraine',
+  role: 'ruler',
+  country: 'Lorraine',
+  allegiance: 'Lorraine',
+  note: 'Wikipedia styles him René II. The Historical Dictionary of Switzerland styles him Duke René of Lorraine and does not print the numeral. Wikipedia says Charles’s body was found two days later. The dictionary counts Charles among the fallen of the day, so the delay is not part of this life.',
+  bio: {
+    primary: 'René, Duke of Lorraine, led the relief that on 5 January 1477 defeated Charles the Bold outside Nancy, and Charles was killed.',
+    secondary: 'René was the duke of Lorraine whose city Charles the Bold had been besieging since 22 October 1476. He brought a relieving army, with Swiss soldiers in it, against that siege. On 5 January 1477 his men struck the Burgundian post south of Nancy, the guns did little, and the besieging army fled. Charles died in the defeat. René’s part is the relief, the victory, and the death of the duke who had shut Nancy in.',
+    university: 'The duke of Lorraine is the captain of the January relief, not a spectator of a Swiss war. After he had recovered Nancy, Charles closed on the city from 22 October 1476. René answered with a column that included confederate troops and brought it up to the southern side, where the Burgundians were posted. On 5 January 1477 that column broke the post. Artillery failed to stop the attack. The besiegers ran, and Charles was among those who did not leave the field alive. René’s life in this battle is the duke who raised the siege of his capital and survived the man who had laid it.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Nancy',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://hls-dhs-dss.ch/de/articles/008885/2010-04-20/',
+      publisher: 'Historical Dictionary of Switzerland',
+    },
+  ],
+};
+
+const vaumarcusConcise1476: EraLine = {
+  id: 'vaumarcus_concise_1476',
+  name: 'Vaumarcus to Concise',
+  from: '1476-03-02',
+  to: '1476-03-02',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Switzerland',
+  summary: 'On 2 March 1476 a Swiss army took Vaumarcus and defeated Charles the Bold outside Concise.',
+  waypoints: [
+    { name: 'Vaumarcus', lat: 46.8772258, lng: 6.7525002 },
+    { name: 'Concise', lat: 46.8511242, lng: 6.7205199 },
+  ],
+  sources: grandson1476.sources,
+};
+
+const vaumarcusConcise1476Links: EraLink[] = [
+  { lineId: 'vaumarcus_concise_1476', eventId: 'grandson_1476', at: 0 },
+  { lineId: 'vaumarcus_concise_1476', eventId: 'grandson_1476', at: 1 },
+];
+
+const morat1476Place: EraLine = {
+  id: 'morat_1476_place',
+  name: 'Morat',
+  from: '1476-06-22',
+  to: '1476-06-22',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Switzerland',
+  summary: 'On 22 June 1476 a Swiss army defeated Charles the Bold at Morat.',
+  waypoints: [
+    { name: 'Murten', lat: 46.9288643, lng: 7.1163909 },
+  ],
+  sources: morat1476.sources,
+};
+
+const morat1476Links: EraLink[] = [
+  { lineId: 'morat_1476_place', eventId: 'morat_1476', at: 0 },
+];
+
+const nancy1477Place: EraLine = {
+  id: 'nancy_1477_place',
+  name: 'Nancy',
+  from: '1477-01-05',
+  to: '1477-01-05',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Lorraine',
+  summary: 'On 5 January 1477 René, Duke of Lorraine, and a Swiss force defeated Charles the Bold outside Nancy, and Charles was killed.',
+  waypoints: [
+    { name: 'Nancy', lat: 48.6937223, lng: 6.1834097 },
+  ],
+  sources: nancy1477.sources,
+};
+
+const nancy1477Links: EraLink[] = [
+  { lineId: 'nancy_1477_place', eventId: 'nancy_1477', at: 0 },
+];
+
+export const LATE_MEDIEVAL_ROUND23_EVENTS: EraEvent[] = [
+  grandson1476, morat1476, nancy1477,
+];
+
+export const LATE_MEDIEVAL_ROUND23_FIGURES: EraFigure[] = [
+  charlesTheBold, reneIi,
+];
+
+export const LATE_MEDIEVAL_ROUND23_LINES: EraLine[] = [
+  vaumarcusConcise1476, morat1476Place, nancy1477Place,
+];
+
+export const LATE_MEDIEVAL_ROUND23_LINKS: EraLink[] = [
+  ...vaumarcusConcise1476Links, ...morat1476Links, ...nancy1477Links,
+];

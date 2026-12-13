@@ -87,6 +87,10 @@ import {
   LATE_MEDIEVAL_ROUND22_FIGURES,
   LATE_MEDIEVAL_ROUND22_LINES,
   LATE_MEDIEVAL_ROUND22_LINKS,
+  LATE_MEDIEVAL_ROUND23_EVENTS,
+  LATE_MEDIEVAL_ROUND23_FIGURES,
+  LATE_MEDIEVAL_ROUND23_LINES,
+  LATE_MEDIEVAL_ROUND23_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -511,6 +515,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND22_LINES,
       figures: LATE_MEDIEVAL_ROUND22_FIGURES,
       links: LATE_MEDIEVAL_ROUND22_LINKS,
+    },
+    {
+      id: 'grandson-morat-nancy',
+      title: 'Grandson, Morat, and Nancy',
+      monthLabel: 'March 1476 – January 1477',
+      events: LATE_MEDIEVAL_ROUND23_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND23_LINES,
+      figures: LATE_MEDIEVAL_ROUND23_FIGURES,
+      links: LATE_MEDIEVAL_ROUND23_LINKS,
     },
   ] as EraEpisode[],
 };
