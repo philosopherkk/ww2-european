@@ -5863,3 +5863,284 @@ export const khartoum1885Place: EraLine = {
 export const khartoum1885Links: EraLink[] = [
   { lineId: 'khartoum_1885_place', eventId: 'khartoum_1885', at: 0 },
 ];
+
+export const smolensk1812: EraEvent = {
+  id: 'smolensk_1812',
+  date: '1812-08-16',
+  precision: 'day',
+  title: 'Battle of Smolensk',
+  kind: 'battle',
+  fronts: ['eastern_europe'],
+  countries: ['France', 'Russia'],
+  figures: ['bagration', 'barclay'],
+  note: 'Wikipedia dates the battle 16–18 August 1812, calls 16 August the main day, and has French troops inside the city around dawn on 17 August, with Barclay still on the far bank until the night of 18 August. The 1911 Napoleonic Campaigns article has the town attacked on the morning of 16 August, requires the whole of the 17th to complete the movement, and then has the Russians retreat under cover of night. The night is not the same, so it is not used. Murat and Ney are the attackers in that 1911 section. Napoleon is named on the Wikipedia page and not in that section, so he is not a commander here. Strengths differ and are omitted. Barclay de Tolly is the longer name on one side only.',
+  mapNote: 'Smolensk, where a French army attacked the Russian forces of Bagration and Barclay on 16 August 1812.',
+  levels: {
+    primary: {
+      cause: 'Bagration and Barclay had Russian forces at Smolensk, and a French army arrived to fight for that city.',
+      what: 'On 16 August 1812 the French attacked Smolensk, and the battle in the city lasted into 17 August.',
+      consequence: 'The Russians then quit Smolensk, and the forces of Bagration and Barclay were not destroyed on that ground.',
+    },
+    secondary: {
+      cause: 'During August 1812 the commands of Bagration and Barclay stood in the vicinity of Smolensk while a French host closed on the city. Their presence made Smolensk the place of a battle. The French chose to attack there instead of marching past. This was a set fight for the city, not a scrape between patrols who had missed their way on the road.',
+      what: 'The blow opened on 16 August 1812, when French soldiers were sent against Smolensk. The work was unfinished at nightfall. On 17 August the attackers were still engaged, and Bagration and Barclay still had men opposite them. What those dates contain is the assault on the city and the Russian defence offered against it.',
+      consequence: 'After the second day the Russians no longer held Smolensk. Bagration and Barclay carried their commands off that ground. The French had forced the engagement and had not wiped the defenders out. No common roll of the dead is stored. The outcome is a Russian departure from the city following 16 and 17 August 1812.',
+    },
+    university: {
+      cause: 'Smolensk, in August 1812, was where the Russian leadership associated with Bagration and Barclay met an approaching French army. Those commanders had troops at the city. The attackers elected to make a contest of that position rather than leave it on a flank and go on. The engagement grew from that election and from the Russian occupation of Smolensk. It did not grow from a stray courier or from a quarrel in another province. The cause kept for the battle is the decision to fight at the city on the road of the advance.',
+      what: 'Morning of 16 August 1812 brought the French onset against Smolensk. Completing the operation took the following day as well, so 17 August still belongs to the fighting. Bagration and Barclay are the Russian names attached to the defence. Finer movements of single corps, and the hour at which any one column moved, are omitted. The action preserved here is a two-day assault on the city, met by the Russian troops who were posted at Smolensk for those dates.',
+      consequence: 'Once 16 and 17 August had passed, the Russians gave up Smolensk. The commands of Bagration and Barclay left as bodies still in being, not as a force annihilated on the spot. The French had opened the battle and had failed to end those commands there. Later miles along the Moscow highway are another story and are not this result. What the city fight settled is the Russian withdrawal after those two days, and the survival of Bagration and Barclay beyond Smolensk.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Smolensk_(1812)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const bagration: EraFigure = {
+  id: 'bagration',
+  name: 'Bagration',
+  role: 'commander',
+  country: 'Russia',
+  allegiance: 'Russia',
+  note: 'Both pages print Bagration for a Russian commander at Smolensk. Wikipedia also prints Prince Pyotr Bagration. The 1911 article prints Bagration without that title. The life keeps the surname. Barclay is a separate life.',
+  bio: {
+    primary: 'Bagration led a Russian army at Smolensk, where the French attacked on 16 August 1812, and he left with the forces that quit the city.',
+    secondary: 'Bagration was one of the Russian commanders whose men stood at Smolensk in August 1812. French troops attacked the city on 16 August, and the fighting still occupied 17 August. He was with the soldiers who afterwards departed. His part is that command during the assault and the withdrawal from the city, beside Barclay, until the Russians had left Smolensk.',
+    university: 'Bagration is the Russian general named, beside Barclay, with the armies at Smolensk when the French opened their attack on 16 August 1812. The struggle ran into the next day, and the Russians then left the city rather than remain destroyed on the ground. His work in this battle is the command he held through that assault and the departure that followed it. The life is Bagration at Smolensk across those two August days, and the survival of the force he led away from the city after the French onset.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Smolensk_(1812)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const barclay: EraFigure = {
+  id: 'barclay',
+  name: 'Barclay',
+  role: 'commander',
+  country: 'Russia',
+  allegiance: 'Russia',
+  note: 'Wikipedia prints General Barclay de Tolly. The 1911 article prints Barclay in the junction with Bagration near Smolensk. The life keeps Barclay. The longer form is not on both pages.',
+  bio: {
+    primary: 'Barclay commanded Russian troops at Smolensk when the French attacked the city on 16 August 1812, and those troops later withdrew.',
+    secondary: 'Barclay was the other Russian commander, with Bagration, at Smolensk in August 1812. On 16 August a French army attacked the city, and the action continued on 17 August. His men were among those who then left. The life is that command and that departure from Smolensk after the two days of fighting around the city.',
+    university: 'Barclay is named with Bagration over the Russian armies that stood at Smolensk for the French attack of 16 August 1812. The fighting was still the city’s business on 17 August, after which the Russians withdrew and were not annihilated on the spot. His share is the command of troops in that defence and in the leaving of Smolensk. The life is those two August days, the stand he shared at the city, and the withdrawal that took his men off the ground the French had attacked.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Smolensk_(1812)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const smolensk1812Place: EraLine = {
+  id: 'smolensk_1812_place',
+  name: 'Smolensk',
+  from: '1812-08-16',
+  to: '1812-08-16',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 16 August 1812 a French army attacked Smolensk, where the Russian forces of Bagration and Barclay stood, and those forces afterwards left the city.',
+  waypoints: [{ name: 'Smolensk', lat: 54.7789701, lng: 32.0471812 }],
+  sources: smolensk1812.sources,
+};
+
+export const smolensk1812Links: EraLink[] = [
+  { lineId: 'smolensk_1812_place', eventId: 'smolensk_1812', at: 0 },
+];
+
+export const eylau1807: EraEvent = {
+  id: 'eylau_1807',
+  date: '1807-02-07',
+  precision: 'day',
+  title: 'Battle of Eylau',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France', 'Russia', 'Prussia'],
+  figures: ['napoleon_bonaparte', 'bennigsen', 'murat', 'augereau', 'soult', 'davout'],
+  note: 'Wikipedia dates the battle 7 and 8 February 1807 near Preussisch Eylau in East Prussia and equates the town with Bagrationovsk. The 1911 Napoleonic Campaigns article places the meeting late on 7 February 1807 near Eylau, whose position it marks as Preussisch-Eylau, and puts Augereau’s attack in a blinding snowstorm at about 8 a.m. after the night of the 7th. It does not print 8 February or Bagrationovsk. The body uses 7 February and the next morning. East Prussia and the later name of the town are not shared, so they are not used above. L’Estocq and Lestocq are not the same spelling, so the Prussian commander is not named. Both accounts have Prussian help reach the Russians, a snowstorm spoil Augereau’s attack, Bennigsen withdraw, and the exhausted French fail to pursue. Strengths differ and are omitted. Napoleon, Bennigsen, Soult, and Davout already have lives.',
+  mapNote: 'Preussisch Eylau, where Napoleon’s army met Bennigsen’s Russians on 7 February 1807 and failed to pursue them the next morning.',
+  levels: {
+    primary: {
+      cause: 'Bennigsen’s Russians stood near Preussisch Eylau, and Napoleon brought the French army up to fight them.',
+      what: 'On 7 February 1807 the armies met at Eylau, and a snowstorm broke Augereau’s attack the next morning.',
+      consequence: 'Bennigsen then withdrew, and the exhausted French did not pursue his army away from Eylau.',
+    },
+    secondary: {
+      cause: 'Bennigsen had posted the Russian army at Preussisch Eylau. On 7 February 1807 Napoleon’s French columns found that position and the battle opened. Murat and Augereau were among the French commanders on the field, and a Prussian reinforcement reached the Russians during the fight. The collision was a chosen action between the armies, not a brush of scouts who had lost the road.',
+      what: 'Contact began late on 7 February 1807. The next morning Augereau’s corps went forward in a snowstorm, and that assault failed. Murat remained with the French through the day’s fighting. The snowstorm is the weather given for the broken attack. No single gun-line is timed here. The course of the battle is that failed assault and the long struggle which followed it at Eylau.',
+      consequence: 'Bennigsen drew his army off from Eylau. Napoleon’s men were too exhausted to chase him. The snowstorm and Augereau’s failed attack had denied the French a pursuit. The ground was left without a running fight beyond the town. What the meeting settled is that Russian withdrawal, and the inability of the tired French army to follow it.',
+    },
+    university: {
+      cause: 'Winter fighting in 1807 brought Bennigsen’s Russian army onto a position centred at Preussisch Eylau, and Napoleon chose to accept battle there rather than let that army slip away. The French came up on 7 February. Murat and Augereau had parts in the French array, and Prussian troops arrived to stiffen the Russians while the contest lasted. Nothing in the opening reduces the day to a patrol skirmish. The cause is the decision, on both sides, to fight at Eylau once the armies had found one another.',
+      what: 'Late on 7 February the armies were already in contact near Eylau. After the night, Augereau’s corps was sent in, and a snowstorm wrecked that attack. Murat’s presence with the French belongs to the same battle, without a separate tale of one charge. The struggle then filled the day. Hours of particular batteries, and any percentage of a corps struck down, are omitted. What remains is the snowstorm, the failure of Augereau’s assault, and a hard fight at Preussisch Eylau that did not end when that assault failed.',
+      consequence: 'Bennigsen left the field, and the French, worn out, did not pursue. Eylau therefore closed on a Russian departure rather than on the destruction of his army. Augereau’s storm-broken attack is part of why no chase developed. The Prussian help the Russians had received is part of the same day, not a later campaign. The result kept is that withdrawal from Preussisch Eylau and the exhaustion which kept Napoleon’s army from following.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Eylau',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const murat: EraFigure = {
+  id: 'murat',
+  name: 'Murat',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Both pages name Murat with the French at Eylau. Wikipedia describes a mass cavalry charge he led. The 1911 article has him overtake the enemy with Soult and then remain in the centre as reserve. Those roles are not the same, so neither is used. The life keeps his presence at the battle. A personal name before Murat is not in both.',
+  bio: {
+    primary: 'Murat was a French commander with Napoleon’s army at Eylau on 7 February 1807, in the battle against Bennigsen’s Russians.',
+    secondary: 'Murat served with the French army that found Bennigsen’s Russians at Preussisch Eylau. The armies met on 7 February 1807, and the fighting went on the next morning in a snowstorm. He was present for that battle on the French side. His part is the command he held at Eylau while Augereau’s attack failed and Bennigsen later withdrew.',
+    university: 'Murat is one of the French commanders named at the battle of Eylau, where Napoleon’s army met Bennigsen on 7 February 1807 and was still fighting the next morning. A snowstorm broke Augereau’s attack that morning, and Bennigsen afterwards withdrew without a French pursuit. Murat’s share is his place in the French command on that field at Preussisch Eylau. The life is that presence through the snowstorm battle, beside Napoleon, until the exhausted army let the Russians leave without a chase.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Eylau',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const augereau: EraFigure = {
+  id: 'augereau',
+  name: 'Augereau',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Both pages name Augereau’s corps at Eylau and a snowstorm that ruined its attack. Wikipedia calls the attack ill-fated and misdirected. The 1911 article says it was made in a blinding snowstorm and failed, and that Augereau was severely wounded. The wound and the wrong direction are each on one side only, so they are omitted. No personal name before Augereau is shared.',
+  bio: {
+    primary: 'Augereau led a French corps at Eylau whose attack failed in a snowstorm on the morning after 7 February 1807.',
+    secondary: 'Augereau commanded a corps in Napoleon’s army at Preussisch Eylau. The battle had opened on 7 February 1807, and the next morning his men were sent forward. A snowstorm broke that attack, and it failed. His part is the command of the corps which suffered that repulse. A wound, and a claim that the corps marched the wrong way, are each told on one side only and are left out.',
+    university: 'Augereau is the French commander whose corps attacked at Eylau on the morning after the armies met on 7 February 1807. A snowstorm lay over that assault, and the assault failed. Bennigsen’s Russians were the enemy on the field, and the exhausted French did not pursue when he withdrew. Augereau’s work is that failed attack in the storm at Preussisch Eylau. The life is the corps he led into the snowstorm, the repulse it suffered, and the battle that ended without a French chase.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Eylau',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const berezina1812: EraEvent = {
+  id: 'berezina_1812',
+  date: '1812-11-26',
+  precision: 'day',
+  title: 'Battle of the Berezina',
+  kind: 'battle',
+  fronts: ['eastern_europe'],
+  countries: ['France', 'Russia'],
+  figures: ['napoleon_bonaparte', 'oudinot', 'eble', 'wittgenstein'],
+  note: 'Wikipedia dates the battle 26–29 November 1812 on the Berezina near Studienka, eight miles north of Borisov, and equates Studienka with Studenka. The 1911 article spells the river Beresina, has the bridges finished at Studienka by the afternoon of the 26th, continues the passage on the 27th, and has Wittgenstein attack on both banks on the 28th. It does not print the 29th, Studenka, or a distance. The body uses 26 and 28 November and the spelling Berezina. Tschitschagov and Chichagov are not the same spelling, so that Russian commander is not named. Strengths differ and are omitted. Napoleon and Wittgenstein already have lives. Victor and Claude-Victor Perrin are not the same form, so no life is added for him.',
+  mapNote: 'Studienka, near Borisov on the Berezina, where bridges were built and Napoleon’s army began to cross on 26 November 1812.',
+  levels: {
+    primary: {
+      cause: 'Napoleon’s retreating army had to cross the Berezina near Borisov, and the bridges were built at Studienka.',
+      what: 'The passage began on 26 November 1812, and on 28 November Wittgenstein’s Russians attacked on both banks.',
+      consequence: 'Formed French troops still crossed at Studienka, and the attack on 28 November did not shut the bridges.',
+    },
+    secondary: {
+      cause: 'On the retreat from Russia, Napoleon had to get the army over the Berezina. Borisov was the town of the approach, and the bridges were made at the hamlet of Studienka. Oudinot was a French commander in that operation, and Eblé had charge of the bridge work. The crossing was a prepared passage under attack, not an unopposed march across a frozen stream.',
+      what: 'On 26 November 1812 the passage at Studienka began. Two days later, on 28 November, Russian troops including Wittgenstein struck the French on both banks of the Berezina. The bridges remained the means of crossing while that attack went on. No clock of a single pontoon is kept. The action of those dates is the passage and the fight on both banks.',
+      consequence: 'The attack of 28 November did not stop the last formed French troops from using the bridges at Studienka. Napoleon’s army got across the Berezina. Wittgenstein had pressed the crossing and had not closed it. No shared count of the drowned or the stragglers is repeated. The result is a passage completed under attack, and a Russian blow that failed to seal the river.',
+    },
+    university: {
+      cause: 'The retreat of 1812 brought Napoleon’s army to the Berezina with the Russians closing round the line of march. Borisov lay on that approach, and the place chosen for the bridges was the hamlet of Studienka. Oudinot commanded on the French side of the operation, and Eblé was the general concerned with throwing the bridges. Wittgenstein was among the Russian commanders who would strike the crossing. The cause of the battle is that forced passage, undertaken because the river stood between the army and the road out.',
+      what: 'By 26 November 1812 the bridges at Studienka were in use and the passage had begun. On 28 November the Russians, Wittgenstein among them, attacked on both banks while French troops still held the crossing open. Oudinot and Eblé belong to the French conduct of that work. Finer claims about how many pontoons failed, or about a village south of the hamlet, are omitted. The two dates store a river crossing under attack, not a battle fought clear of the bridges.',
+      consequence: 'Wittgenstein’s attack on 28 November did not prevent formed French troops from finishing the passage at Studienka. The Berezina was crossed. The Russian blow on both banks is the fight attached to the bridges, and it did not seal them. Crowds of stragglers, and any later tally of men still fit for duty, are not a shared figure and are left out. What November 1812 keeps at Studienka is a completed crossing in the face of that attack.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Berezina',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const oudinot: EraFigure = {
+  id: 'oudinot',
+  name: 'Oudinot',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Both pages print Oudinot as a French commander at the Berezina crossing. Wikipedia adds Nicolas. The 1911 article sends him to construct bridges at Studienka after a fight near Borisov. The personal name is not shared, so the life uses Oudinot.',
+  bio: {
+    primary: 'Oudinot commanded French troops at the Berezina, where the bridges at Studienka carried the army over from 26 November 1812.',
+    secondary: 'Oudinot was a French commander in the crossing of the Berezina near Borisov. The bridges stood at Studienka, and the passage began on 26 November 1812. On 28 November the Russians attacked on both banks while the crossing went on. His part is that command at Studienka. A personal name before the surname is printed on one side only and is omitted.',
+    university: 'Oudinot is named among the French commanders who got Napoleon’s army over the Berezina at Studienka. The passage opened on 26 November 1812, near Borisov, and on 28 November Wittgenstein’s attack on both banks did not stop formed troops from using the bridges. Eblé is the other French name attached to the bridge work. Oudinot’s share is his command in that crossing under attack. The life is the surname, the hamlet of Studienka, and the two November days on the river.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Berezina',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const eble: EraFigure = {
+  id: 'eble',
+  name: 'Eblé',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Both pages print Eblé in connection with the bridges at the Berezina. Wikipedia calls him General Jean Baptiste Eblé, commander of the pontoon builders. The 1911 article calls him General Eblé and puts Napoleon’s pontonniers under him at Studienka. Jean Baptiste is not on both pages. The life uses Eblé.',
+  bio: {
+    primary: 'Eblé directed the bridge work at Studienka by which Napoleon’s army began to cross the Berezina on 26 November 1812.',
+    secondary: 'Eblé was the French general charged with the bridges at Studienka on the Berezina. The passage began on 26 November 1812, near Borisov. On 28 November Russian troops attacked on both banks, and formed French soldiers still crossed. His part is the direction of that bridge work. A longer personal name is not shared and is omitted.',
+    university: 'Eblé is the general under whom the bridges at Studienka were the means of crossing the Berezina. Napoleon’s army began the passage on 26 November 1812, and on 28 November an attack by Wittgenstein on both banks did not stop formed troops from getting over. Oudinot is named beside this operation as a French commander. Eblé’s work is the bridges themselves. Jean Baptiste, printed before the surname on one side only, is left out. The life is that task at Studienka and the crossing it made possible under fire.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Berezina',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};

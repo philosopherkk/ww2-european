@@ -297,6 +297,17 @@ import {
   khartoum1885Place,
   khartoum1885Links,
   gordon,
+  smolensk1812,
+  smolensk1812Place,
+  smolensk1812Links,
+  bagration,
+  barclay,
+  eylau1807,
+  murat,
+  augereau,
+  berezina1812,
+  oudinot,
+  eble,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -906,6 +917,16 @@ const round25: EraEpisode = {
   links: [...dresden1813Links, ...khartoum1885Links],
 };
 
+const round26: EraEpisode = {
+  id: 'long-nineteenth-round26',
+  title: 'Eylau, Smolensk, and the Berezina',
+  monthLabel: 'February 1807 – November 1812',
+  events: [eylau1807, smolensk1812, berezina1812],
+  lines: [smolensk1812Place],
+  figures: [murat, augereau, bagration, barclay, oudinot, eble],
+  links: [...smolensk1812Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26] as EraEpisode[],
 };
