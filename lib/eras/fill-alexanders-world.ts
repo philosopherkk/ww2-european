@@ -9,8 +9,8 @@ export const granicus334: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Macedon', 'Persia'],
   figures: ['alexander_iii'],
-  note: 'One account places the fight in May 334 BCE at the Granicus in the Troad, and calls the modern river the Biga. The other dates the battle to 334 BCE on a little river in north-western Turkey. Neither gives the same month. The year used here is 334 BCE.',
-  mapNote: 'The Granicus is the river in Turkey, now the Biga Çayı, where Alexander won his first major battle in Asia in 334 BCE.',
+  note: 'One account places the fight in May 334 BCE at the Granicus in the Troad, and calls the modern river the Biga. The other dates the battle to 334 BCE on a little river in north-western Turkey. Neither gives the same month. The year used here is 334 BCE. Arrian and the battle account both ship the greater part of the army from Sestos to Abydus before the fight.',
+  mapNote: 'The main army was shipped from Sestos to Abydus, and in 334 BCE Alexander fought the Persian satraps at the Granicus, now the Biga.',
   levels: {
     primary: {
       cause: 'In 334 BCE Alexander of Macedon led an army into Asia and met Persian forces at the river Granicus.',
@@ -31,6 +31,8 @@ export const granicus334: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Granicus', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/battle/granicus/', publisher: 'Livius' },
+    { url: 'https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_I/Chapter_XI', publisher: 'Wikisource' },
+    { url: 'https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_I/Chapter_XIII', publisher: 'Wikisource' },
   ],
 };
 
@@ -255,15 +257,21 @@ export const antiochusIii: EraFigure = {
   sources: raphia217.sources,
 };
 
-const granicus334Place: EraLine = {
-  id: 'granicus_334_place',
-  name: 'Granicus',
+const granicus334March: EraLine = {
+  id: 'granicus_334_march',
+  name: 'Sestos to the Granicus',
   from: '-334',
   to: '-334',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Macedon',
-  summary: 'In 334 BCE Alexander defeated a Persian army at the Granicus River, now the Biga Çayı in Turkey.',
-  waypoints: [{ name: 'Biga', lat: 40.2269793, lng: 27.2428365 }],
+  summary:
+    'In 334 BCE the greater part of the Macedonian army was shipped from Sestos to Abydus, and the king then fought the Persian satraps at the Granicus, now the Biga.',
+  waypoints: [
+    { name: 'Sestos', lat: 40.2326975, lng: 26.4225117 },
+    { name: 'Abydus', lat: 40.1942959, lng: 26.4112686 },
+    { name: 'Biga', lat: 40.2269793, lng: 27.2428365 },
+  ],
   sources: granicus334.sources,
 };
 
@@ -1027,7 +1035,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   athens307Place,
   asculum279Place,
   beneventum275Place,
-  granicus334Place,
+  granicus334March,
   issus333Place,
   tyre332Place,
   gaza332March,
@@ -1048,7 +1056,9 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'athens_307_place', eventId: 'athens_307', at: 0 },
   { lineId: 'beneventum_275_place', eventId: 'beneventum_275', at: 0 },
   { lineId: 'asculum_279_place', eventId: 'asculum_279', at: 0 },
-  { lineId: 'granicus_334_place', eventId: 'granicus_334', at: 0 },
+  { lineId: 'granicus_334_march', eventId: 'granicus_334', at: 0 },
+  { lineId: 'granicus_334_march', eventId: 'granicus_334', at: 1 },
+  { lineId: 'granicus_334_march', eventId: 'granicus_334', at: 2 },
   { lineId: 'issus_333_place', eventId: 'issus_333', at: 1 },
   { lineId: 'hydaspes_326_place', eventId: 'hydaspes_326', at: 1 },
   { lineId: 'alexander_death_323_place', eventId: 'alexander_death_323', at: 0 },

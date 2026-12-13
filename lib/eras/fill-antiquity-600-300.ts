@@ -250,8 +250,8 @@ export const mycale479: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Athens', 'Sparta', 'Persia'],
   figures: [],
-  note: 'One account gives 27 or 28 August 479 BC. The other account gives August 479 and no day. Both say August 479 BC, so the month is used and no day is given in the account of the fight. The site is placed from the coordinates the first account prints for the battle; the second locates it southwest of the modern town Atburgazi near ancient Priene, and calls the promontory the headland facing Samos.',
-  mapNote: 'Mycale is the headland of Mount Mycale on the Ionian coast, opposite the island of Samos, where a Greek landing army beat a Persian camp in August 479 BCE.',
+  note: 'One account gives 27 or 28 August 479 BC. The other account gives August 479 and no day. Both say August 479 BC, so the month is used and no day is given in the account of the fight. The site is placed from the coordinates the first account prints for the battle; the second locates it southwest of the modern town Atburgazi near ancient Priene, and calls the promontory the headland facing Samos. Herodotus and the battle account both have the Persian ships leave Samos for Mycale.',
+  mapNote: 'The Persian fleet left Samos for Mycale, and in August 479 BCE a Greek landing force stormed the camp on that headland.',
   levels: {
     primary: {
       cause: 'The Persian fleet lay beached under Mount Mycale on the Asia Minor coast, opposite the island of Samos, while the Greek fleet sailed south to find it.',
@@ -272,6 +272,8 @@ export const mycale479: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Mycale', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/battle/mycale-479-bce/', publisher: 'Livius' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=9:chapter=96', publisher: 'Perseus Digital Library' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=9:chapter=97', publisher: 'Perseus Digital Library' },
   ],
 };
 
@@ -1730,16 +1732,20 @@ export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
   philocratesMelos,
 ];
 
-const mycale479Place: EraLine = {
-  id: 'mycale_479_place',
-  name: 'Mycale',
+const mycale479March: EraLine = {
+  id: 'mycale_479_march',
+  name: 'Samos to Mycale',
   from: '-479-08',
   to: '-479-08',
-  domain: 'land',
-  mover: 'Greece',
+  domain: 'sea',
+  routeKind: 'march',
+  mover: 'Persia',
   summary:
-    'In August 479 BCE a Greek expedition landed under Mount Mycale opposite Samos and stormed the beached Persian camp.',
-  waypoints: [{ name: 'Mycale', lat: 37.6909, lng: 27.1574 }],
+    'In August 479 BCE the Persian fleet left Samos for Mycale, and a Greek landing force stormed the beached camp on that headland.',
+  waypoints: [
+    { name: 'Samos', lat: 37.7576156, lng: 26.9727416 },
+    { name: 'Mycale', lat: 37.6909, lng: 27.1574 },
+  ],
   sources: mycale479.sources,
 };
 
@@ -1855,7 +1861,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   plataea429Place,
   olynthus348Place,
   thebes335Place,
-  mycale479Place,
+  mycale479March,
   nemea394Place,
   leuctra371Place,
   babylon539Place,
@@ -1889,7 +1895,8 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'olynthus_348_place', eventId: 'olynthus_348', at: 0 },
   { lineId: 'thebes_335_place', eventId: 'thebes_335', at: 0 },
   { lineId: 'pelusium_525_place', eventId: 'pelusium_525', at: 0 },
-  { lineId: 'mycale_479_place', eventId: 'mycale_479', at: 0 },
+  { lineId: 'mycale_479_march', eventId: 'mycale_479', at: 0 },
+  { lineId: 'mycale_479_march', eventId: 'mycale_479', at: 1 },
   { lineId: 'nemea_394_place', eventId: 'nemea_394', at: 0 },
   { lineId: 'leuctra_371_place', eventId: 'leuctra_371', at: 0 },
   { lineId: 'babylon_539_place', eventId: 'babylon_539', at: 1 },
