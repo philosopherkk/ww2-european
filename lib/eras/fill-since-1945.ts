@@ -4170,6 +4170,139 @@ export const haiti1994: EraEvent = {
     { url: 'https://history.state.gov/milestones/1993-2000/haiti', publisher: 'Office of the Historian' },
   ],
 };
+
+export const kampala1979: EraEvent = {
+  id: 'kampala_1979',
+  date: '1979-04',
+  precision: 'month',
+  title: 'Tanzanian forces capture Kampala',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Uganda', 'Tanzania'],
+  figures: ['idi_amin'],
+  note: 'History.com dates Idi Amin’s flight from Kampala to 11 April 1979 and says the city fell two days later. Wikipedia dates the cutting of the roads out of Kampala to dawn on 11 April, and it says the hour of his flight to Jinja is not agreed. The day is therefore kept to the month. Troop counts and the Libyan role are on the Wikipedia page only. A death toll printed on the History.com page is not used above.',
+  mapNote: 'Kampala, the Ugandan capital that Tanzanian troops and Ugandan forces opposed to Idi Amin captured in April 1979.',
+  levels: {
+    primary: {
+      cause: 'Idi Amin had held Uganda since seizing power in 1971, and in October 1978 his soldiers crossed into Tanzania.',
+      what: 'In April 1979 Tanzanian troops and Ugandan forces opposed to him captured Kampala, the capital.',
+      consequence: 'That capture ended Amin’s dictatorship, and the ruler who had dominated Uganda ceased to govern the country.',
+    },
+    secondary: {
+      cause: 'Brutal misgovernment had already left the Ugandan state brittle when its president picked a quarrel with the southern neighbour. The raid was thrown back. The reply was a return invasion, and Ugandans who had broken with the regime marched beside the foreign army toward the city where he sat.',
+      what: 'During that April the columns fought their way into the city and took possession of its streets. The presidency exercised from there was stripped away before the month ended, and the capital stood in the hands of the invaders and their local partners.',
+      consequence: 'Once the municipality was lost, the personal tyranny could not be patched up from inside the country. Opponents formed a replacement administration, and the fallen president left rather than remain to command what he had lost. The seat of power he forfeited did not come back to him.',
+    },
+    university: {
+      cause: 'The later overthrow is unintelligible without the earlier seizure and the failed southern raid. From 1971 a military president presided over Uganda. Near the end of 1978 he ordered an incursion onto Tanzanian soil, and that incursion collapsed. The state he had struck then carried the war back onto Ugandan ground, local adversaries of the president marching with the foreign force. The city he governed from was the prize of that return.',
+      what: 'April 1979 is the month in which the prize was taken. Combined formations entered the capital and overcame its defence. Control of the city passed to the invaders and to the Ugandans who had come with them. Street fighting inside the municipality ended with those formations in possession, and no counter-stroke that month put the old presidency back into the government buildings. The defenders who remained could not drive the columns back out.',
+      consequence: 'Losing the capital was fatal to the order he had imposed. A government raised by his enemies replaced it, and Uganda was no longer a country under his command. The struggle that opened with his southern raid closed, for him, in the city he could not retain. His presidency ended with that loss, and the authorities who followed were the people who had taken the city.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Fall_of_Kampala', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/april-11/idi-amin-overthrown', publisher: 'History.com' },
+  ],
+};
+
+export const idiAmin: EraFigure = {
+  id: 'idi_amin',
+  name: 'Idi Amin',
+  role: 'president',
+  country: 'Uganda',
+  allegiance: 'Uganda',
+  note: 'Both pages place the end of his rule in April 1979, when Tanzanian forces and Ugandans opposed to him took Kampala. History.com dates his flight to 11 April and the fall of the city to two days later. Wikipedia dates the roads out of the city being cut to dawn on 11 April. The life keeps the month.',
+  bio: {
+    primary: 'Idi Amin lost the Ugandan presidency in April 1979, when Tanzanian troops and Ugandan opponents captured Kampala, the capital he had held since 1971.',
+    secondary: 'Amin was the dictator whose southern raid on Tanzania in October 1978 brought a foreign army back upon Uganda. In April 1979 that army, with local forces that had broken from him, took Kampala. The life is the ruler who lost his capital and his power in that month, after eight years in which he had governed by force.',
+    university: 'The act that ends Amin’s presidency is the loss of Kampala in April 1979. He had seized Uganda in 1971 and, in October 1978, sent soldiers into Tanzania. The repulse became an invasion of his own country. When the capital fell, the dictatorship fell with it, and he did not remain to govern. The life is that overthrow: the president whose city was taken, and whose rule ended there.',
+  },
+  sources: kampala1979.sources,
+};
+
+export const munich1972: EraEvent = {
+  id: 'munich_1972',
+  date: '1972-09-05',
+  precision: 'day',
+  title: 'Black September attacks the Israeli team in Munich',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['West Germany', 'Israel'],
+  figures: [],
+  note: 'History.com calls the later shooting a shootout at the Munich airport. Wikipedia names Fürstenfeldbruck for the failed rescue. Those names are not one shared town, so the line stays at Munich. The count of eight attackers is on the Wikipedia page. History.com says a group. Five attackers and a West German police officer are named as dead on both pages and appear only in the longest account.',
+  mapNote: 'Munich, where Black September militants attacked the Israeli team in the Olympic Village on 5 September 1972.',
+  levels: {
+    primary: {
+      cause: 'The 1972 Summer Olympics were being held in Munich, and Palestinian militants of Black September singled out the Israeli team.',
+      what: 'On 5 September 1972 those militants entered the Olympic Village, killed two members of the Israeli team, and took nine others hostage.',
+      consequence: 'The nine hostages were later killed when police failed to free them, so the attack did not stop at the first deaths in the village.',
+    },
+    secondary: {
+      cause: 'A festival of sport in Munich in 1972 was supposed to be a peaceful gathering of national teams. Instead a Palestinian faction used the competitors’ housing as the scene of an armed abduction, choosing Israelis who had come to take part.',
+      what: 'On the morning of 5 September the gunmen were inside the Olympic Village. Two of the Israeli delegation were shot dead at the outset, and nine more were held under guard while demands were issued for prisoners to be freed. The compound remained the stage of that standoff.',
+      consequence: 'Talks did not buy the captives’ safety. A police attempt to free them miscarried, and the nine who had been seized died in that failure. The sporting gathering had been interrupted by a killing that outran the first shots in the village.',
+    },
+    university: {
+      cause: 'What began as an Olympic gathering in Munich became a hostage crisis because a Palestinian organisation called Black September decided to strike the Israeli delegation there. The village built for competitors was the ground they entered. They came armed against athletes who had arrived to compete, and they wanted prisoners released in exchange for the people they seized. A sporting event was turned into an abduction inside the competitors’ own housing.',
+      what: 'The assault opened on 5 September 1972. Militants of Black September got into the Olympic Village, killed two members of the Israeli team, and held nine others. The hours that followed left those captives still in the attackers’ hands while demands for the release of prisoners framed the standoff. The village, not a distant camp, was where the seizure happened. Black September held the nine there while the talks went on outside.',
+      consequence: 'The crisis did not end in a bargain. A police attempt to free the captives failed, and the nine hostages were killed. Five of the attackers died in the same clash, and so did a West German police officer. Two Israelis had already been killed when the village was entered. The nine deaths, not a completed exchange of prisoners, closed the seizure. The Olympic gathering had been turned into a massacre.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Munich_massacre', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/september-5/massacre-begins-at-munich-olympics', publisher: 'History.com' },
+  ],
+};
+
+export const gdansk1980: EraEvent = {
+  id: 'gdansk_1980',
+  date: '1980-08-31',
+  precision: 'day',
+  title: 'Shipyard strikers sign the Gdańsk agreement',
+  kind: 'rising',
+  fronts: ['eastern_europe'],
+  countries: ['Poland'],
+  figures: ['lech_walesa'],
+  note: 'History.com spells the city Gdansk, the strike leader Lech Walesa, and the signatory Mieczyslaw Jagielski, and it calls him deputy premier. Wikipedia uses Gdańsk, Lech Wałęsa, and Mieczysław Jagielski, and it calls him the government representative. The reader text uses the Wikipedia spellings. History.com’s claim that Solidarity was the first independent union in the Soviet bloc is not on the Wikipedia page, so it is not stated above.',
+  mapNote: 'Gdańsk, where Lech Wałęsa and Mieczysław Jagielski signed the agreement of 31 August 1980.',
+  levels: {
+    primary: {
+      cause: 'In 1980 a rise in food prices set off strikes across Poland, and workers at the Lenin Shipyard in Gdańsk stopped work after Anna Walentynowicz was dismissed.',
+      what: 'On 31 August 1980 Lech Wałęsa, who led the strike, and Mieczysław Jagielski, signing for the government, concluded an agreement in Gdańsk.',
+      consequence: 'The accord accepted independent trade unions and the right to strike, and the strikers then formed the union Solidarity.',
+    },
+    secondary: {
+      cause: 'An economic squeeze, felt when food became dearer, pushed shipyard crews and factory hands into a stoppage that the authorities could not confine to one workplace. The dismissal of a known worker at the Gdańsk yard became the spark, and other plants joined the protest.',
+      what: 'After days of bargaining inside the occupied yard, the strike chairman and the man sent to speak for the government put their names to a settlement on the last day of August. The text was signed in the shipbuilding city, with the workforce there to hear that the stoppage would end.',
+      consequence: 'What the settlement granted was a union free of party control, together with a legal right to down tools. Out of that grant the strikers built Solidarity, and a communist government had been forced to concede a workers’ organisation it did not appoint.',
+    },
+    university: {
+      cause: 'Poland’s communist government met 1980 already short of money and public patience. Raising the price of food lit stoppages in many plants. At the Lenin Shipyard the sacking of Anna Walentynowicz turned a pay quarrel into an occupation, and a committee of many factories carried demands that went beyond wages. The yard in Gdańsk became the focus of a national confrontation between the crews and the state.',
+      what: 'The confrontation closed, on paper, on 31 August 1980. Lech Wałęsa signed for the striking yards. Mieczysław Jagielski signed for the government. The place of the signature was Gdańsk. The document accepted the workers’ call for trade unions independent of the party and for the right to strike, rather than a quiet return to the benches with only a wage rise. Pens on that paper ended the occupation.',
+      consequence: 'From that signature Solidarity emerged as a union the party did not own. The stoppage at the shipyard ended because the government had yielded on organisation, not because the crews had been driven back to work by force. Poland still had a communist state, but it had just licensed a workers’ body that could stand apart from it. The August crisis produced a union, not a cabinet.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gda%C5%84sk_Agreement', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/august-31/polish-government-signs-accord-with-gdansk-shipyard-workers', publisher: 'History.com' },
+  ],
+};
+
+export const lechWalesa: EraFigure = {
+  id: 'lech_walesa',
+  name: 'Lech Wałęsa',
+  role: 'strike leader',
+  country: 'Poland',
+  allegiance: 'Poland',
+  note: 'History.com spells him Lech Walesa. Wikipedia spells him Lech Wałęsa. Both say he led the Gdańsk shipyard strikers and that the agreement of 31 August 1980 produced Solidarity. Jagielski signed for the government. He is not given a life.',
+  bio: {
+    primary: 'On 31 August 1980 Lech Wałęsa led the Gdańsk shipyard strike into an agreement that accepted independent trade unions and produced Solidarity.',
+    secondary: 'Wałęsa was the electrician who headed the strike at the Lenin Shipyard after food prices rose and Anna Walentynowicz was dismissed. On 31 August 1980 he signed, with the government’s Mieczysław Jagielski, the Gdańsk accord. The life is that signature, and the independent union Solidarity that the strikers formed from it.',
+    university: 'Wałęsa’s act on 31 August 1980 was to sign for the striking workers of Gdańsk. He had led the occupation of the Lenin Shipyard through the weeks after Walentynowicz’s dismissal and the wider stoppages over food prices. The agreement he signed with Jagielski accepted unions free of the party and the right to strike. Solidarity, the union built from that text, is the result attached to his name. The life stops at the man who signed, the yard he led, and the union the signature allowed.',
+  },
+  sources: gdansk1980.sources,
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -5443,6 +5576,57 @@ const paarlCapeTown1990MarchLinks: EraLink[] = [
   { lineId: 'paarl_cape_town_1990_march', eventId: 'mandela_1990', at: 1 },
 ];
 
+const kampala1979Place: EraLine = {
+  id: 'kampala_1979_place',
+  name: 'Kampala',
+  from: '1979-04',
+  to: '1979-04',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Tanzania',
+  summary: 'In April 1979 Tanzanian troops and Ugandan forces opposed to Idi Amin captured Kampala.',
+  waypoints: [{ name: 'Kampala', lat: 0.3177137, lng: 32.5813539 }],
+  sources: kampala1979.sources,
+};
+
+const kampala1979PlaceLinks: EraLink[] = [
+  { lineId: 'kampala_1979_place', eventId: 'kampala_1979', at: 0 },
+];
+
+const munich1972Place: EraLine = {
+  id: 'munich_1972_place',
+  name: 'Munich',
+  from: '1972-09-05',
+  to: '1972-09-05',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Black September',
+  summary: 'On 5 September 1972 Black September militants attacked the Israeli team in the Olympic Village at Munich.',
+  waypoints: [{ name: 'Munich', lat: 48.1371079, lng: 11.5753822 }],
+  sources: munich1972.sources,
+};
+
+const munich1972PlaceLinks: EraLink[] = [
+  { lineId: 'munich_1972_place', eventId: 'munich_1972', at: 0 },
+];
+
+const gdansk1980Place: EraLine = {
+  id: 'gdansk_1980_place',
+  name: 'Gdańsk',
+  from: '1980-08-31',
+  to: '1980-08-31',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Poland',
+  summary: 'On 31 August 1980 Lech Wałęsa and Mieczysław Jagielski signed an agreement in Gdańsk.',
+  waypoints: [{ name: 'Gdańsk', lat: 54.3482907, lng: 18.6540233 }],
+  sources: gdansk1980.sources,
+};
+
+const gdansk1980PlaceLinks: EraLink[] = [
+  { lineId: 'gdansk_1980_place', eventId: 'gdansk_1980', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -5491,6 +5675,9 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   tunis2011Place,
   shusha2020Place,
   sirte2011Place,
+  kampala1979Place,
+  munich1972Place,
+  gdansk1980Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -5540,6 +5727,9 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...tunis2011PlaceLinks,
   ...shusha2020PlaceLinks,
   ...sirte2011PlaceLinks,
+  ...kampala1979PlaceLinks,
+  ...munich1972PlaceLinks,
+  ...gdansk1980PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
