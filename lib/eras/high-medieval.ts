@@ -493,15 +493,17 @@ const lasNavasPoint = battlePoint(
 const jerusalem1099Point: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
     id: 'jerusalem_1099_place',
-    name: 'Beirut to Jerusalem',
-    from: '1099-05-19',
+    name: 'Ma’arrat al-Numan to Jerusalem',
+    from: '1099-01',
     to: '1099-07-15',
     domain: 'land',
     routeKind: 'march',
     mover: 'Crusaders',
     summary:
-      'In 1099 the crusaders passed Beirut and Tyre, turned inland at Jaffa, reached Ramla, and took Jerusalem on 15 July.',
+      'In January 1099 the crusaders left Ma’arrat al-Numan, came to Tripoli, passed Beirut and Tyre, turned inland at Jaffa, reached Ramla, and took Jerusalem on 15 July.',
     waypoints: [
+      { name: 'Ma’arrat al-Numan', lat: 35.6470788, lng: 36.6777062 },
+      { name: 'Tripoli', lat: 34.4373616, lng: 35.8348551 },
       { name: 'Beirut', lat: 33.8959203, lng: 35.4784300 },
       { name: 'Tyre', lat: 33.2721211, lng: 35.1964023 },
       { name: 'Jaffa', lat: 32.0443395, lng: 34.7509908 },
@@ -522,6 +524,8 @@ const jerusalem1099Point: { line: EraLine; links: EraEpisode['links'] } = {
     { lineId: 'jerusalem_1099_place', eventId: 'jerusalem_1099', at: 2 },
     { lineId: 'jerusalem_1099_place', eventId: 'jerusalem_1099', at: 3 },
     { lineId: 'jerusalem_1099_place', eventId: 'jerusalem_1099', at: 4 },
+    { lineId: 'jerusalem_1099_place', eventId: 'jerusalem_1099', at: 5 },
+    { lineId: 'jerusalem_1099_place', eventId: 'jerusalem_1099', at: 6 },
   ],
 };
 
@@ -1341,6 +1345,39 @@ const tarain1191Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'tarain_1191_place', eventId: 'tarain_1191', at: 0 }],
 };
 
+const sagrajas1086March: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'sagrajas_1086_place',
+    name: 'Algeciras to Sagrajas',
+    from: '1086',
+    to: '1086',
+    domain: 'land',
+    routeKind: 'march',
+    mover: 'Almoravids',
+    summary:
+      'In 1086 Yusuf ibn Tashfin crossed to Algeciras and then defeated Alfonso VI at Sagrajas.',
+    waypoints: [
+      { name: 'Algeciras', lat: 36.1311725, lng: -5.4473991 },
+      { name: 'Sagrajas', lat: 38.9224145, lng: -6.9019441 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Sagrajas', publisher: 'Wikipedia' },
+      {
+        url: 'https://www.newworldencyclopedia.org/entry/Almoravid_dynasty',
+        publisher: 'New World Encyclopedia',
+      },
+      {
+        url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+        publisher: 'Encyclopedia.com',
+      },
+    ],
+  },
+  links: [
+    { lineId: 'sagrajas_1086_place', eventId: 'sagrajas_1086', at: 0 },
+    { lineId: 'sagrajas_1086_place', eventId: 'sagrajas_1086', at: 1 },
+  ],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -1601,9 +1638,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Battle of Sagrajas',
       monthLabel: '1086',
       events: [sagrajas1086],
-      lines: [],
+      lines: [sagrajas1086March.line],
       figures: [alfonsoVi, yusufIbnTashfin],
-      links: [],
+      links: sagrajas1086March.links,
     },
     {
       id: 'kiev-1240',
