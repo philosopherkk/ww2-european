@@ -113,7 +113,7 @@ export const salamis480: EraEvent = {
   countries: ['Athens', 'Persia'],
   figures: ['themistocles', 'xerxes_i'],
   note: 'One account dates the battle to 26 or 27 September 480 BCE. Another dates it to 29 September 480. A third gives the year 480 BCE and no day. The year used here is 480 BCE.',
-  mapNote: 'Salamis is the island near Athens where a Greek fleet defeated the Persian navy in the straits in 480 BCE.',
+  mapNote: 'The Greek fleet left Artemision for Salamis, the island near Athens, and there defeated the Persian navy in 480 BCE.',
   levels: {
     primary: {
       cause: 'In 480 BCE Xerxes, king of Persia, brought his fleet against the Greek ships gathered at Salamis.',
@@ -742,6 +742,7 @@ const artemisionSalamis480: EraLine = {
   from: '-480',
   to: '-480',
   domain: 'sea',
+  routeKind: 'march',
   mover: 'Athens',
   summary:
     'After the fighting off Artemision, the Greek fleet slipped away in 480 BCE and took station at Salamis opposite Athens, where it met the Persian navy.',
@@ -785,7 +786,7 @@ export const cunaxa401: EraEvent = {
   fronts: ['asia'],
   countries: ['Persia'],
   figures: [],
-  note: 'Both accounts date the battle to 401 BC and place it on the left bank of the Euphrates north of Babylon at Cunaxa. One adds the season, late summer; the other does not, so the season is not carried into the date. The march inland from Sardis is named by only one account and is not drawn as a line.',
+  note: 'Both accounts date the battle to 401 BC and place it on the left bank of the Euphrates north of Babylon at Cunaxa. One adds the season, late summer; the other does not, so the season is not carried into the date. Both have Cyrus bring the army out of Sardis and meet his brother at Cunaxa.',
   mapNote: 'Cunaxa is the second point on the march of Cyrus the Younger: both accounts give the same order, out of Sardis in the spring of 401 BC and then north to the Euphrates, where the two armies met.',
   levels: {
     primary: {
@@ -1768,6 +1769,7 @@ const cunaxa401Place: EraLine = {
   from: '-401',
   to: '-401',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Persia',
   summary:
     'In the spring of 401 BC Cyrus the Younger brought his army out of Sardis and advanced into Babylonia; in October the two brothers met unexpectedly at Cunaxa, on the left bank of the Euphrates north of Babylon.',
@@ -1903,10 +1905,12 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 1 },
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 0 },
   { lineId: 'salamis_480_place', eventId: 'salamis_480', at: 0 },
+  { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 0 },
   { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 1 },
   { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 0 },
   { lineId: 'gaugamela_331_place', eventId: 'gaugamela_331', at: 0 },
   { lineId: 'chaeronea_338_place', eventId: 'chaeronea_338', at: 0 },
+  { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 0 },
   { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 1 },
   { lineId: 'aegospotami_405_place', eventId: 'aegospotami_405', at: 0 },
   { lineId: 'syracuse_415_place', eventId: 'syracuse_415', at: 0 },

@@ -321,8 +321,8 @@ export const alesia52: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['Roman Republic', 'Gaul'],
   figures: [],
-  note: 'Wikipedia dates the fighting to September 52 BC and carries modern estimates of 70,000 to 180,000 men engaged, and says some 80,000 men were garrisoned in Alesia. The Britannica account prints the year alone, with 80,000 troops shut in the prepared fortress of Alesia and 60,000 Romans outside, and has Vercingetorix exhibited in a triumph in 52 and executed six years later. The year, the investment of Alesia and the surrender are the shared core; the size of the relief army is not.',
-  mapNote: 'Alesia stands on the hill above Alise-Sainte-Reine in east-central France, the town Caesar ringed about and starved into surrender in 52 BC.',
+  note: 'Wikipedia dates the fighting to September 52 BC and carries modern estimates of 70,000 to 180,000 men engaged, and says some 80,000 men were garrisoned in Alesia. The Britannica account prints the year alone, with 80,000 troops shut in the prepared fortress of Alesia and 60,000 Romans outside, and has Vercingetorix exhibited in a triumph in 52 and executed six years later. The year, the investment of Alesia and the surrender are the shared core; the size of the relief army is not. Both have him hold Gergovia and then fall back on Alesia. A fight between those two places is named only on the battle page.',
+  mapNote: 'After holding Gergovia, Vercingetorix fell back on Alesia, above Alise-Sainte-Reine, and in 52 BC Caesar starved the fortress into surrender.',
   levels: {
     primary: {
       cause: 'In 52 BC a Gallic chief named Vercingetorix raised one great rising of the Gallic tribes against Julius Caesar, the Roman commander who had all but finished taking Gaul.',
@@ -346,16 +346,20 @@ export const alesia52: EraEvent = {
   ],
 };
 
-const alesia52Place: EraLine = {
-  id: 'alesia_52_place',
-  name: 'Alesia',
+const alesia52March: EraLine = {
+  id: 'alesia_52_march',
+  name: 'Gergovia to Alesia',
   from: '-52',
   to: '-52',
   domain: 'land',
-  mover: 'Roman Republic',
+  routeKind: 'march',
+  mover: 'Gaul',
   summary:
-    'In 52 BC Caesar ringed the Gallic oppidum of Alesia with works, held off the relief army from behind them, and took the town by starvation.',
-  waypoints: [{ name: 'Alesia', lat: 47.5364014, lng: 4.4915523 }],
+    'In 52 BC, after holding Gergovia, Vercingetorix fell back on Alesia, and Caesar starved the fortress into surrender.',
+  waypoints: [
+    { name: 'Gergovia', lat: 45.7126616, lng: 3.1255068 },
+    { name: 'Alesia', lat: 47.5364014, lng: 4.4915523 },
+  ],
   sources: alesia52.sources,
 };
 
@@ -1535,7 +1539,7 @@ export const ROMES_RISE_EVENTS: EraEvent[] = [munda45, dyrrhachium48, zela47, at
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
+export const ROMES_RISE_LINES: EraLine[] = [dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -1562,7 +1566,8 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'zama_202_march', eventId: 'zama_202', at: 1 },
   { lineId: 'philippi_42_place', eventId: 'philippi_42', at: 0 },
   { lineId: 'metaurus_207_place', eventId: 'metaurus_207', at: 0 },
-  { lineId: 'alesia_52_place', eventId: 'alesia_52', at: 0 },
+  { lineId: 'alesia_52_march', eventId: 'alesia_52', at: 0 },
+  { lineId: 'alesia_52_march', eventId: 'alesia_52', at: 1 },
   { lineId: 'demetrias_thermopylae_191', eventId: 'thermopylae_191', at: 1 },
   { lineId: 'carthago_nova_baecula_208', eventId: 'carthago_nova_209', at: 0 },
 ];
