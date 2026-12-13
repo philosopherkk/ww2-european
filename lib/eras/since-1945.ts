@@ -12,6 +12,11 @@ import {
   minAungHlaing,
   tunis2011,
   zineElAbidineBenAli,
+  shusha2020,
+  ilhamAliyev,
+  sirte2011,
+  muammarGaddafi,
+  haiti1994,
   mandela1990,
   nelsonMandela,
   amirNiazi,
@@ -290,7 +295,7 @@ const ukraine2022Link: EraLink = {
 
 const episode: EraEpisode = {
   id: 'since-1945-wars',
-  title: 'Hungary, Czechoslovakia, Cyprus, Chile, Grenada, Panama, Mogadishu, Vukovar, Bucharest, Sarajevo, Grozny, Belgrade, Kargil, Kigali, Srebrenica, New York, Fallujah, Mosul, Aleppo, Abbottabad, Iraq, Kabul, Ukraine, Gaza, Amman, Santo Domingo, Moscow, Damascus, South Ossetia, Crimea, Rostov, Managua, Khartoum, Gao, Tripoli, Raqqa, Beirut in 1983, Libya in 1986, Cairo, and Tunis',
+  title: 'Hungary, Czechoslovakia, Cyprus, Chile, Grenada, Panama, Mogadishu, Vukovar, Bucharest, Sarajevo, Grozny, Belgrade, Kargil, Kigali, Srebrenica, New York, Fallujah, Mosul, Aleppo, Abbottabad, Iraq, Kabul, Ukraine, Gaza, Amman, Santo Domingo, Moscow, Damascus, South Ossetia, Crimea, Rostov, Managua, Khartoum, Gao, Tripoli, Raqqa, Beirut in 1983, Libya in 1986, Cairo, Tunis, Shusha, Sirte, and Haiti',
   monthLabel: 'November 1956 – December 2024',
   events: [
     hungary,
@@ -334,6 +339,9 @@ const episode: EraEpisode = {
     libya1986,
     cairo2011,
     tunis2011,
+    shusha2020,
+    sirte2011,
+    haiti1994,
     ...SINCE_1945_AMERICAS.map((event) =>
       event.id === 'falklands_1982'
         ? {
@@ -351,7 +359,7 @@ const episode: EraEpisode = {
   ],
   lines: [
     ...SINCE_1945_LINES,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'vukovar_1991', 'romania_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999', 'moscow_1991', 'damascus_2024', 'georgia_2008', 'amman_1970', 'dominican_1965', 'wagner_2023', 'managua_1979', 'khartoum_2023', 'gao_2013', 'tripoli_2011', 'raqqa_2017', 'beirut_1983', 'libya_1986', 'cairo_2011', 'tunis_2011']).lines,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'vukovar_1991', 'romania_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999', 'moscow_1991', 'damascus_2024', 'georgia_2008', 'amman_1970', 'dominican_1965', 'wagner_2023', 'managua_1979', 'khartoum_2023', 'gao_2013', 'tripoli_2011', 'raqqa_2017', 'beirut_1983', 'libya_1986', 'cairo_2011', 'tunis_2011', 'shusha_2020', 'sirte_2011']).lines,
     budapest1956Place,
     ukraine2022Place,
   ],
@@ -375,6 +383,8 @@ const episode: EraEpisode = {
     anastasioSomoza,
     hosniMubarak,
     zineElAbidineBenAli,
+    ilhamAliyev,
+    muammarGaddafi,
     margaretThatcher,
     leopoldoGaltieri,
     jeremyMoore,
@@ -382,7 +392,7 @@ const episode: EraEpisode = {
   ],
   links: [
     ...SINCE_1945_LINKS,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'vukovar_1991', 'romania_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999', 'moscow_1991', 'damascus_2024', 'georgia_2008', 'amman_1970', 'dominican_1965', 'wagner_2023', 'managua_1979', 'khartoum_2023', 'gao_2013', 'tripoli_2011', 'raqqa_2017', 'beirut_1983', 'libya_1986', 'cairo_2011', 'tunis_2011']).links,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'vukovar_1991', 'romania_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999', 'moscow_1991', 'damascus_2024', 'georgia_2008', 'amman_1970', 'dominican_1965', 'wagner_2023', 'managua_1979', 'khartoum_2023', 'gao_2013', 'tripoli_2011', 'raqqa_2017', 'beirut_1983', 'libya_1986', 'cairo_2011', 'tunis_2011', 'shusha_2020', 'sirte_2011']).links,
     budapest1956Link,
     ukraine2022Link,
   ],

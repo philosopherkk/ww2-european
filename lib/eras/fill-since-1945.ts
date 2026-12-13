@@ -4039,6 +4039,137 @@ export const zineElAbidineBenAli: EraFigure = {
   sources: tunis2011.sources,
 };
 
+export const shusha2020: EraEvent = {
+  id: 'shusha_2020',
+  date: '2020-11-08',
+  precision: 'day',
+  title: 'Aliyev announces the capture of Shusha',
+  kind: 'battle',
+  fronts: ['black_sea'],
+  countries: ['Azerbaijan', 'Armenia'],
+  figures: ['ilham_aliyev'],
+  note: 'Wikipedia says Azerbaijani special forces entered Shusha on 6 November, that Armenian forces were driven out after two days, and that on 8 November Ilham Aliyev stated his forces had taken control, with Armenia issuing a denial. It also says that on 9 November a defence-ministry video and an Artsakh statement confirmed the loss. The BBC report of 8 November 2020 quotes Aliyev’s televised announcement that forces had gained control of Shusha, known as Shushi in Armenian, and says Armenia denied the loss and said fighting was still going on. The 6 November entry, the 9 November confirmation, and the name Shushi are not used above. Stepanakert is the capital the town overlooks on the BBC page, not a second stage of a march.',
+  mapNote: 'Shusha, the town Ilham Aliyev said Azerbaijani forces had taken on 8 November 2020, a claim Armenia denied.',
+  levels: {
+    primary: {
+      cause: 'Fighting over Nagorno-Karabakh had resumed in September, and by November it had reached the town of Shusha.',
+      what: 'On 8 November 2020 President Ilham Aliyev stated that Azerbaijani forces had taken control of Shusha.',
+      consequence: 'Armenia denied the statement, and rejected the claim that Shusha had been taken.',
+    },
+    secondary: {
+      cause: 'September had already reopened combat in Nagorno-Karabakh, a disputed region where the guns had been quiet and were quiet no longer. Weeks of fighting followed that reopening. Azerbaijani troops spent those weeks advancing. Armenian troops stayed in the field against them. The town named when a gain was claimed was Shusha.',
+      what: 'The claim was made on 8 November 2020. Ilham Aliyev, president of Azerbaijan, told the country that his soldiers had gained Shusha. He presented the town as already in their hands, a capture he said had happened, not an objective still to be attempted later in the war.',
+      consequence: 'Armenia refused the claim on the same day. Its denial rejected the story that Shusha had changed hands. The date therefore holds a presidential declaration of control and an Armenian refusal of that declaration. The public record of 8 November is the pair of those statements.',
+    },
+    university: {
+      cause: 'The quarrel did not begin with a speech. Nagorno-Karabakh was disputed ground, and September had brought fighting back into it after a pause. From that month Azerbaijani units pressed forward through the territory while Armenian units remained to resist them. By the time a president spoke about one town, the campaign had already been running for weeks. Shusha is the place that speech concerned. Understanding the day means seeing a war already under way, and one town inside it, rather than an isolated announcement with no battlefield behind it.',
+      what: 'Ilham Aliyev used 8 November 2020 to tell Azerbaijan that its forces possessed Shusha. The sentence he offered was a report of control, delivered by the president while the war continued, and it identified that town as taken. He was not outlining a plan for a later assault. He was declaring a result. The words put Shusha, and the army he said had entered into possession of it, at the centre of the day’s news from the Azerbaijani side.',
+      consequence: 'The Armenian answer was a denial, given the same day, and it withheld agreement that the town had been lost. Listeners were left with two incompatible public positions: possession asserted by Azerbaijan’s president, and possession rejected by Armenia. No joint communiqué closed the gap between them. What 8 November leaves standing is Aliyev’s announcement and Armenia’s refusal of it. The streets themselves were not described in one agreed picture that afternoon.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Shusha_(2020)', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-europe-54862180', publisher: 'BBC' },
+  ],
+};
+
+export const ilhamAliyev: EraFigure = {
+  id: 'ilham_aliyev',
+  name: 'Ilham Aliyev',
+  role: 'president',
+  country: 'Azerbaijan',
+  allegiance: 'Azerbaijan',
+  note: 'Both pages say that on 8 November 2020 he announced Azerbaijani forces had taken Shusha, and that Armenia denied it. The BBC calls the announcement a televised address and gives the Armenian name Shushi. Wikipedia dates an entry into the town to 6 November and a confirmation to 9 November. Those extras are not part of the life.',
+  bio: {
+    primary: 'On 8 November 2020 Ilham Aliyev announced that Azerbaijani forces had taken Shusha, and Armenia denied the claim.',
+    secondary: 'Ilham Aliyev was the president who, on 8 November 2020, told Azerbaijan that its forces had gained the town of Shusha. The announcement presented the capture as accomplished. Armenia denied the loss the same day. The life is that declaration, the town it named, and the refusal that met it. Later confirmation of the streets is not folded into the act.',
+    university: 'Aliyev’s act on 8 November 2020 was to declare that Azerbaijani forces held Shusha. He spoke as president, in the midst of the war over Nagorno-Karabakh, and he offered the town as taken. Armenia’s denial arrived the same day and would not grant the claim. The life that the date will bear is the president who made the announcement and the refusal he received. What film or a further statement showed on the following day is outside that act.',
+  },
+  sources: shusha2020.sources,
+};
+
+export const sirte2011: EraEvent = {
+  id: 'sirte_2011',
+  date: '2011-10-20',
+  precision: 'day',
+  title: 'Gaddafi is killed at Sirte',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Libya'],
+  figures: ['muammar_gaddafi'],
+  note: 'Wikipedia says he was killed on 20 October 2011 after the Battle of Sirte, captured by National Transitional Council forces and killed shortly afterwards, and that he had been in Sirte as those forces took the city. History.com prints the name Muammar al-Qaddafi and says that on 20 October 2011 he was captured and killed by rebel forces near his hometown of Sirte. A later sentence on that page says he was captured and shot. The drainage pipe, the crossfire, his age, and the 1969 coup are not in both pages, so they are not used above. The spelling in the text follows Wikipedia.',
+  mapNote: 'Sirte, the Libyan town where Muammar Gaddafi was captured and killed on 20 October 2011.',
+  levels: {
+    primary: {
+      cause: 'Rebel forces were fighting Muammar Gaddafi’s men for his hometown, the Libyan town of Sirte.',
+      what: 'On 20 October 2011 those forces captured him at Sirte and killed him.',
+      consequence: 'The capture and killing at Sirte ended Muammar Gaddafi’s rule of Libya.',
+    },
+    secondary: {
+      cause: 'Sirte was the last town that still mattered to the man who had ruled Libya. Rebel forces had closed in on it, and Gaddafi was there as they fought for the place. The struggle was not a parade in a capital already quiet. It was a fight for the hometown where his remaining loyalists still stood.',
+      what: 'The end came on 20 October 2011. Fighters opposed to him took Muammar Gaddafi at Sirte. They killed him after that capture. The day is the capture and the death together, at Sirte, not a rumour of a flight that ended in some other country.',
+      consequence: 'Libya’s leader did not survive Sirte. Once he had been captured and killed, the rule he had exercised was finished. The rebels who took him were the force in the town. His death is the result the date carries, and Sirte is the place where that result was made.',
+    },
+    university: {
+      cause: 'By October the revolt against Muammar Gaddafi had been under way for months, and the fighting had narrowed to towns that still held for him. Sirte, his hometown, was the place where he remained while hostile fighters pressed in. Loyalists were with him there. The background to the day is that shrinking fight, a leader facing rebel forces in the town of his last stand, and a capture that would happen inside it. The soldiers who mattered were already engaged against him at Sirte.',
+      what: 'On 20 October 2011 the fighters captured him at Sirte and killed him. Capture came first, and death followed, on that date and in that town. He did not leave Sirte alive. Rebel forces are the people who took him. The act is that Libya’s leader was seized and that he died at Sirte, while the fight for his hometown was still the war’s last crisis. No later argument about the weapon changes the capture or the death.',
+      consequence: 'Gaddafi’s death closed his leadership of Libya. The man captured at Sirte on 20 October 2011 did not return to govern. Rebel forces held the advantage in the town where he fell. The consequence that belongs to this date is the end of his rule, produced by capture and killing at the hometown he had not escaped. Libya was no longer a state he could command once that day had closed.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Killing_of_Muammar_Gaddafi', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/october-20/libyan-dictator-moammar-gadhafi-is-killed', publisher: 'History.com' },
+  ],
+};
+
+export const muammarGaddafi: EraFigure = {
+  id: 'muammar_gaddafi',
+  name: 'Muammar Gaddafi',
+  role: 'leader',
+  country: 'Libya',
+  allegiance: 'Libya',
+  note: 'History.com spells him Muammar al-Qaddafi and says he was captured and killed near Sirte. Wikipedia spells him Muammar Gaddafi and says he was captured in the battle of Sirte and killed shortly afterwards. Both date the death to 20 October 2011. The life uses the capture and the killing, not a disputed account of the weapon.',
+  bio: {
+    primary: 'Muammar Gaddafi was captured and killed at Sirte on 20 October 2011, and his rule of Libya ended there.',
+    secondary: 'Muammar Gaddafi had been Libya’s leader. On 20 October 2011 rebel forces captured him at Sirte, his hometown, and killed him. The life is that capture and that death, in the town where the last fighting around him was decided. A spelling used elsewhere, and the minutes between capture and death, do not change the act.',
+    university: 'Gaddafi’s last act in power was to be taken and killed at Sirte on 20 October 2011. He was the Libyan leader the rebels seized that day, in the hometown the fight had come down to, and he did not leave it alive. The life stops at the capture and the killing. He was the ruler who died at Sirte, and 20 October 2011 is the date on which that rule ended. The hometown, the seizure, and the death are the whole of the act the day will bear.',
+  },
+  sources: sirte2011.sources,
+};
+
+export const haiti1994: EraEvent = {
+  id: 'haiti_1994',
+  date: '1994-09-19',
+  precision: 'day',
+  title: 'United States-led forces enter Haiti',
+  kind: 'invasion',
+  fronts: ['americas'],
+  countries: ['United States', 'Haiti'],
+  figures: [],
+  note: 'Wikipedia dates Operation Uphold Democracy from 19 September 1994 and says it was a multinational intervention to remove the military regime led by Raoul Cédras after the 1991 coup, and to restore Jean-Bertrand Aristide. A caption places soldiers at Port-au-Prince airport on the first day. The Office of the Historian says the operation was scheduled for 19 September, that President Clinton insisted it proceed as scheduled, that the invasion forces launched, and that they made an entry on to Haitian soil after the Haitian leadership capitulated in time to avoid bloodshed. It names Port-au-Prince for a ship turned away in October 1993, not for the 1994 landing, so no point is drawn. Cédras is the junta leader in both pages. The meeting with General Shelton on 20 September is on the State Department page only, so no life is added. Bill Clinton is not given a life.',
+  mapNote: 'Haiti, which United States-led forces entered on 19 September 1994 to deal with the military regime.',
+  levels: {
+    primary: {
+      cause: 'Raoul Cédras led the military regime that had held Haiti since a coup in 1991.',
+      what: 'On 19 September 1994 United States-led forces entered Haiti under a planned operation.',
+      consequence: 'The aim of that entry was to restore Jean-Bertrand Aristide, the elected president the coup had removed.',
+    },
+    secondary: {
+      cause: 'Haiti’s elected government had been thrown out in 1991, and a military regime under Raoul Cédras had held the country since that coup. Jean-Bertrand Aristide was the president the coup had displaced. Pressure and talks had not put him back. By September 1994 an armed entry was the course that had been prepared.',
+      what: 'The entry came on 19 September 1994. Forces led by the United States went into Haiti as the operation that had been set for that day went forward. They were not a naval demonstration offshore that never landed. They came onto Haitian soil, and the landing was the act of the date.',
+      consequence: 'The political purpose of the landing was Aristide’s restoration. The military regime Cédras led was the order the operation had been sent to end. Haitian leaders gave way rather than turn the arrival into a battle, and the path back to the elected president was the result the intervention sought.',
+    },
+    university: {
+      cause: 'What produced the September landing was a coup that had already lasted three years. In 1991 officers led by Raoul Cédras had overthrown Jean-Bertrand Aristide, Haiti’s elected president, and a military regime had governed in his place. Diplomacy and embargoes had not reversed that seizure. The United States, with a mandate to restore the displaced government, prepared an operation and fixed a day for it. The cause is that unfinished overthrow, and the decision to answer it with troops rather than with another note of protest.',
+      what: 'On 19 September 1994 the force went in. United States-led troops entered Haiti on the day the operation had been scheduled to begin, and the launch was not called off. They made their entry while the last talks were still in motion, without knowing whether the shore would be fought for. The deed of the date is that arrival on Haitian ground. Soldiers came ashore to confront the military regime, and the country they entered was Haiti.',
+      consequence: 'The landing’s purpose was to bring Aristide back and to remove the military regime that had kept him out. Haitian leaders capitulated in time to spare the entry a bloodbath, so the first day did not become a sack of the capital. Restoration of the elected president remained the political end. Cédras’s junta was the order that entry had been built to finish, and the intervention turned Haiti from a coup regime towards the return of the man the coup had expelled.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Operation_Uphold_Democracy', publisher: 'Wikipedia' },
+    { url: 'https://history.state.gov/milestones/1993-2000/haiti', publisher: 'Office of the Historian' },
+  ],
+};
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -5256,6 +5387,41 @@ const tunis2011PlaceLinks: EraLink[] = [
   { lineId: 'tunis_2011_place', eventId: 'tunis_2011', at: 0 },
 ];
 
+
+const shusha2020Place: EraLine = {
+  id: 'shusha_2020_place',
+  name: 'Shusha',
+  from: '2020-11-08',
+  to: '2020-11-08',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Azerbaijan',
+  summary: 'On 8 November 2020 Ilham Aliyev announced that Azerbaijani forces had taken Shusha, and Armenia denied the claim.',
+  waypoints: [{ name: 'Shusha', lat: 39.7632567, lng: 46.7511501 }],
+  sources: shusha2020.sources,
+};
+
+const shusha2020PlaceLinks: EraLink[] = [
+  { lineId: 'shusha_2020_place', eventId: 'shusha_2020', at: 0 },
+];
+
+const sirte2011Place: EraLine = {
+  id: 'sirte_2011_place',
+  name: 'Sirte',
+  from: '2011-10-20',
+  to: '2011-10-20',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Libya',
+  summary: 'On 20 October 2011 Muammar Gaddafi was captured and killed at Sirte.',
+  waypoints: [{ name: 'Sirte', lat: 31.2059625, lng: 16.5836206 }],
+  sources: sirte2011.sources,
+};
+
+const sirte2011PlaceLinks: EraLink[] = [
+  { lineId: 'sirte_2011_place', eventId: 'sirte_2011', at: 0 },
+];
+
 const paarlCapeTown1990March: EraLine = {
   id: 'paarl_cape_town_1990_march',
   name: 'Paarl to Cape Town',
@@ -5323,6 +5489,8 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   lisbon1974Place,
   naypyidaw2021Place,
   tunis2011Place,
+  shusha2020Place,
+  sirte2011Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -5370,6 +5538,8 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...lisbon1974PlaceLinks,
   ...naypyidaw2021PlaceLinks,
   ...tunis2011PlaceLinks,
+  ...shusha2020PlaceLinks,
+  ...sirte2011PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
