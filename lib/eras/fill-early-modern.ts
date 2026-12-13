@@ -6272,3 +6272,190 @@ export const inverlochy1645Place: EraLine = {
 export const inverlochy1645Links: EraLink[] = [
   { lineId: 'inverlochy_1645_place', eventId: 'inverlochy_1645', at: 0 },
 ];
+
+export const auldearn1645: EraEvent = {
+  id: 'auldearn_1645',
+  date: '1645-05-09',
+  precision: 'day',
+  title: 'Battle of Auldearn',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Scotland'],
+  figures: ['marquis_of_montrose', 'alasdair_maccolla'],
+  note: "Wikipedia and the BCW Project both date the fight 9 May 1645 at the village of Auldearn, and both name the Marquess of Montrose and Alasdair MacColla on the royalist side. Wikipedia names the covenanter commander Sir John Urry. The BCW Project names Major-General Hurry. Those two names are not printed together, so neither is used. Wikipedia places the village in Nairnshire, east of Nairn. The BCW Project places it near Nairn. Strengths differ, so none are stated.",
+  mapNote: "On 9 May 1645 the Marquess of Montrose and Alasdair MacColla defeated a covenanter attack at the village of Auldearn.",
+  levels: {
+    primary: {
+      cause: "After Inverlochy, the Marquess of Montrose and Alasdair MacColla brought a royalist army to the village of Auldearn.",
+      what: "On 9 May 1645 a covenanter force struck their camp at dawn, and the royalists broke that attack.",
+      consequence: "The covenanters failed to destroy Montrose’s army, and the royalists kept Auldearn.",
+    },
+    secondary: {
+      cause: "The destruction of the Campbells at Inverlochy in February left Montrose free to move north and raise men for the king. MacColla was with him, and Irish soldiers remained in his companies. Much of the covenanter strength was already employed in England, yet a column was still detached into the north. That column found the royalist halt settled on the village of Auldearn.",
+      what: "The halt had been made on 8 May, in and around the village. Through the night the covenanter column closed in, hoping to catch the camp unprepared. At daybreak on 9 May the attack was met. MacColla and Montrose fought it among the houses and the fields, and the column was pushed off the ground around Auldearn.",
+      consequence: "By mid-morning the column was beaten and drawing away. Montrose and MacColla still had a formed force in the north. A stroke sent to finish their rising had left them holding the village on 9 May 1645, with the men they had brought there still under arms.",
+    },
+    university: {
+      cause: "The king’s party in Scotland had a narrow chance once Argyll’s Campbell host was shattered in the winter fight at Inverlochy. Montrose, commanding there for King Charles, treated the north-east as a recruiting ground rather than a refuge. MacColla’s western clansmen and the Irish companies that remained with him gave that recruitment its backbone. With much of the covenanter army already serving in England, a separate body of foot and horse was detached to bring this new muster to a fight. The place where that body made contact was the village of Auldearn, near Nairn, where the royalist companies had stopped.",
+      what: "The royalist stop began on 8 May, with men in the houses and in the open ground around them. The detached column used the dark hours to come up, and it looked for an unprepared camp at first light. On the morning of 9 May the attack was met and fought through. MacColla was in the action with Montrose. The struggle spread across the village and the fields beside it until the attacking regiments could not keep their ground, and the design of a sudden overrun had failed.",
+      consequence: "Nothing in the repulse restored a covenanter field force in the north. The detachment drew off without having erased the royalist army, and Montrose and MacColla were still at the head of it. For the covenanter government the morning was a failed blow. A village near Nairn had absorbed the attack, and the rising in the Highlands still had its commanders, its companies, and a place to stand.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Auldearn', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/montrose-scotland/auldearn', publisher: 'BCW Project' },
+  ],
+};
+
+export const auldearn1645Place: EraLine = {
+  id: 'auldearn_1645_place',
+  name: 'Auldearn',
+  from: '1645-05-09',
+  to: '1645-05-09',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Royalists',
+  summary: "On 9 May 1645 the Marquess of Montrose and Alasdair MacColla defeated a covenanter attack at the village of Auldearn.",
+  waypoints: [{ name: 'Auldearn', lat: 57.5758079, lng: -3.8085371 }],
+  sources: auldearn1645.sources,
+};
+
+export const auldearn1645Links: EraLink[] = [
+  { lineId: 'auldearn_1645_place', eventId: 'auldearn_1645', at: 0 },
+];
+
+export const rowton1645: EraEvent = {
+  id: 'rowton_1645',
+  date: '1645-09-24',
+  precision: 'day',
+  title: 'Battle of Rowton Heath',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['charles_i', 'marmaduke_langdale', 'sydenham_poyntz'],
+  note: "Wikipedia and the BCW Project both date the fight 24 September 1645 at Rowton Heath in Cheshire. Both name Sydenham Poyntz over the parliamentarian horse, Sir Marmaduke Langdale over the royalist horse, and King Charles at Chester for the relief. Wikipedia’s battle paragraph spells the parliamentarian commander Sydnam, while the infobox on that page prints Sydenham, the spelling used by the BCW Project. The king reached Chester on 23 September in both. Holt Bridge and the Phoenix Tower are on the BCW Project page only. Strengths differ, so none are stated.",
+  mapNote: "On 24 September 1645 Sydenham Poyntz’s horse defeated Sir Marmaduke Langdale at Rowton Heath and kept King Charles from relieving Chester.",
+  levels: {
+    primary: {
+      cause: "King Charles had brought his cavalry north to relieve the royalist garrison of Chester, and Sir Marmaduke Langdale led the horse that was to break the siege.",
+      what: "On 24 September 1645 Sydenham Poyntz met Langdale’s men at Rowton Heath, and the parliamentarian horse drove the royalists back.",
+      consequence: "The relief of Chester failed. Poyntz held the heath, and the king’s cavalry did not raise the siege.",
+    },
+    secondary: {
+      cause: "Chester was the city Charles still hoped to save after the defeat of his main field army at Naseby. He came up to it on 23 September with a small party, while Langdale’s larger body of horse stayed outside to strike the besiegers. The Committee of Both Kingdoms had already ordered Poyntz to follow the king with cavalry and to stop that relief.",
+      what: "The collision came on the morning of 24 September, on Rowton Heath in Cheshire, close to Chester. Poyntz’s horsemen met Langdale’s squadrons there. Charles Gerard brought up another royalist body, and that help did not turn the action. The horse sent to break the siege was beaten on the heath.",
+      consequence: "By the end of the day the king’s cavalry was beaten and Chester was still besieged. Charles had reached the city on 23 September and had not freed it. Poyntz had won the fight at Rowton. The ride north, meant to relieve the garrison, ended as a defeat outside the walls on 24 September 1645.",
+    },
+    university: {
+      cause: "After Naseby the king no longer had an infantry army able to retake southern England, so the mounted regiments that remained were the means of any rescue. He rode north to join the garrison of Chester, and he gave the mounted blow to Sir Marmaduke Langdale, whose horse was to strike the besiegers from outside the city. The Committee of Both Kingdoms ordered Sydenham Poyntz to follow that ride and to fight the relieving cavalry before Chester could be cleared.",
+      what: "Langdale’s squadrons and Poyntz’s met on 24 September on the heath at Rowton, close to Chester. The royalist horse did not scatter the parliamentarians. A further body under Charles Gerard came up to strengthen Langdale, and that help did not reverse the result. The action remained a defeat of the cavalry that had been sent to break the siege, fought within reach of the city they had come to save.",
+      consequence: "Chester stayed under siege. Charles had entered the city the day before and could not turn the cavalry fight around. Poyntz had done what the committee sent him to do: he met the relief at Rowton Heath and broke it. The ground outside Chester, rather than a fight in the streets, decided whether that garrison would be freed in September 1645.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Rowton_Heath', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/wales-marches/chester-and-rowton-heath', publisher: 'BCW Project' },
+  ],
+};
+
+export const sydenhamPoyntz: EraFigure = {
+  id: 'sydenham_poyntz',
+  name: 'Sydenham Poyntz',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: "Wikipedia’s infobox prints Sydenham Poyntz and its battle paragraph prints Sydnam Poyntz for the parliamentarian commander at Rowton Heath on 24 September 1645. The BCW Project prints Colonel-General Sydenham Poyntz. The life uses Sydenham, the spelling on both pages.",
+  bio: {
+    primary: "Sydenham Poyntz commanded the parliamentarian cavalry that defeated Sir Marmaduke Langdale’s royalist horse at Rowton Heath on 24 September 1645.",
+    secondary: "Poyntz led the horse sent to stop King Charles relieving Chester. On 24 September 1645 he brought those troopers against Langdale on Rowton Heath. The royalist squadrons were defeated, and the siege was not raised. A further royalist body under Charles Gerard did not change that result. His command that day is the parliamentarian victory outside the city.",
+    university: "The officer who met the attempt to free Chester was Sydenham Poyntz. The Committee of Both Kingdoms had ordered him to follow the king, and on 24 September 1645 he found Sir Marmaduke Langdale’s horse on the heath at Rowton. He fought that cavalry and beat it. Charles Gerard’s men did not restore the royalist line. Charles himself had entered Chester the previous day and did not leave the city relieved. What this life keeps is Poyntz’s command on that heath and the defeat of the cavalry that had come north to raise the siege.",
+  },
+  sources: rowton1645.sources,
+};
+
+export const rowton1645Place: EraLine = {
+  id: 'rowton_1645_place',
+  name: 'Rowton',
+  from: '1645-09-24',
+  to: '1645-09-24',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Parliament',
+  summary: "On 24 September 1645 Sydenham Poyntz’s parliamentarian horse defeated the royalist cavalry at Rowton Heath, outside Chester.",
+  waypoints: [{ name: 'Rowton', lat: 53.1712431, lng: -2.8252625 }],
+  sources: rowton1645.sources,
+};
+
+export const rowton1645Links: EraLink[] = [
+  { lineId: 'rowton_1645_place', eventId: 'rowton_1645', at: 0 },
+];
+
+export const kilsyth1645: EraEvent = {
+  id: 'kilsyth_1645',
+  date: '1645-08',
+  precision: 'month',
+  title: 'Battle of Kilsyth',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Scotland'],
+  figures: ['marquis_of_montrose', 'alasdair_maccolla', 'william_baillie'],
+  note: "Wikipedia dates the battle 15 August 1645. The BCW Project dates the march from Dunkeld to early August 1645 and the entry into Glasgow to 18 August, after the victory, so the shared month is August 1645 and the day stays out of the narrative. Both name the Marquess of Montrose, Alasdair MacColla, and William Baillie, and both send the royalists from Dunkeld to Kilsyth. Wikipedia calls Baillie a general. The BCW Project calls him lieutenant-general. Kinross, Glenfarg, and Alloa are on the Wikipedia page only. Strengths differ, so none are stated.",
+  mapNote: "In August 1645 the Marquess of Montrose left Dunkeld, and at Kilsyth his army defeated William Baillie’s covenanters.",
+  levels: {
+    primary: {
+      cause: "The Marquess of Montrose marched from Dunkeld with Alasdair MacColla to fight William Baillie’s covenanter army before it could be reinforced.",
+      what: "In August 1645 he halted at the village of Kilsyth, and there the royalists defeated Baillie’s men.",
+      consequence: "Baillie’s field army was broken at Kilsyth, and his pursuit of Montrose ended on that ground.",
+    },
+    secondary: {
+      cause: "Baillie still had the government’s field army in Scotland, regular regiments mixed with new levies from Fife, and the Earl of Lanark was gathering more men in the south-west. Montrose, with MacColla beside him, would not wait for that junction. He took the royalist host south from Dunkeld in August 1645.",
+      what: "The royalists crossed the River Forth and moved into the country south of Stirling. They halted near the village of Kilsyth and faced Baillie’s approaching army. The fight went to Montrose. Baillie’s men did not hold the ground, and the pursuit he had maintained ended in that defeat.",
+      consequence: "Kilsyth ended Baillie’s campaign. The army he had brought against Montrose did not survive as a force that could still chase the royalists. Montrose left the field with his own host intact, and the road south from Dunkeld now led through a victory rather than into a larger enemy army.",
+    },
+    university: {
+      cause: "In August 1645 the covenant interest in Scotland was trying to assemble a host strong enough to trap the royalists. William Baillie held the troops already in hand, veteran battalions and new levies from Fife. The Earl of Lanark was gathering another body in the south-west. Montrose, with Alasdair MacColla beside him, chose to strike Baillie before those two covenanter forces could meet. The royalist base for that move was Dunkeld.",
+      what: "From Dunkeld the royalist column crossed the River Forth and entered the country south of Stirling. Still in August 1645 it halted by the village of Kilsyth, where Baillie’s pursuers had to come up if they meant to catch the march. He did bring that army forward. Regular battalions and the new Fife levies were both in his order of battle. The engagement was fought at the village, not back at Dunkeld and not away at Lanark’s muster in the south-west.",
+      consequence: "Baillie’s army did not leave Kilsyth able to continue the chase. The mix of regulars and Fife levies was defeated, and his pursuit of Montrose ended. The royalist host, which had left Dunkeld that month, still had its commanders at the village south of Stirling. That village, rather than the south-western muster, was where the August campaign turned.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kilsyth', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/montrose-scotland/kilsyth', publisher: 'BCW Project' },
+  ],
+};
+
+export const williamBaillie: EraFigure = {
+  id: 'william_baillie',
+  name: 'William Baillie',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Covenanters',
+  note: "Wikipedia calls him General William Baillie and the BCW Project calls him Lieutenant-General William Baillie. Both place him in command of the covenanter army defeated by the Marquess of Montrose at Kilsyth in August 1645. The life does not choose between the two ranks.",
+  bio: {
+    primary: "William Baillie commanded the covenanter army that the Marquess of Montrose defeated at Kilsyth in August 1645.",
+    secondary: "Baillie led the government’s field army in Scotland when Montrose came south from Dunkeld. He took regular regiments and new levies from Fife against the royalists at the village of Kilsyth. The fight went against him in August 1645, and that army was defeated. The command he held for this campaign ended on the ground at Kilsyth.",
+    university: "William Baillie commanded the covenanter army in the field when the Marquess of Montrose came south from Dunkeld in August 1645. He had regular battalions and new levies raised in Fife, and he brought them against the royalists at the village of Kilsyth, south of Stirling. The royalists had MacColla with them. The fight was lost, and the pursuit Baillie had kept up ended in that defeat. What this life keeps is his command of that mixed army, the answer he made to the march from Dunkeld, and the loss at Kilsyth in which the command failed.",
+  },
+  sources: kilsyth1645.sources,
+};
+
+export const dunkeldKilsyth1645: EraLine = {
+  id: 'dunkeld_kilsyth_1645',
+  name: 'Dunkeld to Kilsyth',
+  from: '1645-08',
+  to: '1645-08',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: "In August 1645 the Marquess of Montrose marched from Dunkeld and defeated William Baillie’s covenanters at Kilsyth.",
+  waypoints: [
+    { name: 'Dunkeld', lat: 56.5655711, lng: -3.5862546 },
+    { name: 'Kilsyth', lat: 55.9765389, lng: -4.0559704 },
+  ],
+  sources: kilsyth1645.sources,
+};
+
+export const dunkeldKilsyth1645Links: EraLink[] = [
+  { lineId: 'dunkeld_kilsyth_1645', eventId: 'kilsyth_1645', at: 0 },
+  { lineId: 'dunkeld_kilsyth_1645', eventId: 'kilsyth_1645', at: 1 },
+];
