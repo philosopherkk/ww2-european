@@ -3092,8 +3092,8 @@ export const damietta1250: EraEvent = {
   fronts: ["africa"],
   countries: ["Crusaders", "Egypt"],
   figures: ["louis_ix"],
-  note: "The crusade narrative dates the handover of Damietta to 30 April 1250 and says the army had set out to advance on Cairo. It also dates a coup on 2 May 1250, after which Egypt remained a Mamluk sultanate. The chronology says the crusaders were turned back from Cairo, removed from Damietta, and that the Mamluks ended Ayyubid rule, all under 1250. The April and May days are narrower than the year, and the two tellings do not share a route through Cairo. The year used is 1250. The place kept is Damietta.",
-  mapNote: "Damietta is the Egyptian town the crusaders gave up in 1250, so the point sits on that town.",
+  note: "The crusade narrative dates the handover of Damietta to 30 April 1250 and says the army had set out to advance on Cairo. It also dates a coup on 2 May 1250, after which Egypt remained a Mamluk sultanate. The chronology says the crusaders were turned back from Cairo, removed from Damietta, and that the Mamluks ended Ayyubid rule, all under 1250. The April and May days are narrower than the year, and the two tellings do not share a route through Cairo. The year used is 1250. A crusades article and the battle narrative both put the army out of Aigues-Mortes in 1248, at Damietta in June 1249, and then at Mansura, which the battle narrative spells Mansurah. Cyprus is named between the port and Damietta, and the battle narrative alone names the Cypriot port Lemesos, so Cyprus is not a stop on the line. One article calls the fight at Mansura a defeat in 1250, and the battle narrative calls Louis’s success there short-lived, so the line does not call that fight a defeat.",
+  mapNote: "Louis IX’s crusade left Aigues-Mortes in 1248, reached Damietta in 1249, and went on to Mansura.",
   levels: {
     primary: {
       cause: "Crusaders who held the Egyptian town of Damietta faced defeat during the campaign of 1250.",
@@ -3118,6 +3118,10 @@ export const damietta1250: EraEvent = {
     },
     {
       url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/crusades",
       publisher: "Encyclopedia.com",
     },
   ],
@@ -4172,6 +4176,159 @@ export const skyHill1079: EraEvent = {
   },
   sources: [
     { url: "https://en.wikipedia.org/wiki/Battle_of_Skyhill", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const olafIi1030: EraEvent = {
+  id: "olaf_ii_1030",
+  date: "1030",
+  precision: "year",
+  title: "Death of Olaf II",
+  kind: "battle",
+  fronts: ["scandinavia"],
+  countries: ["Norway"],
+  figures: ["olaf_ii"],
+  note: "The battle narrative dates the fight to 1030 at Stiklestad in Norway, names King Olaf II, and says that in 1029 he prepared a military expedition to reclaim the throne after exile. It spells the Danish king Cnut. The year list, under 1030, says Norwegian king Olaf II Haraldsson was killed while making an attempt to recapture Norway from Canute. Stiklestad, the 1029 day of preparation, Haraldsson, exile, and the spelling Cnut are not in both. The year used is 1030. Norway is the land both name.",
+  levels: {
+    primary: {
+      cause: "Olaf II of Norway set out to recover the kingdom he had lost.",
+      what: "In 1030 he was killed in Norway while that attempt was still being pressed.",
+      consequence: "The king was dead, and the realm had not been won back for him.",
+    },
+    secondary: {
+      cause: "A displaced monarch still wanted the crown of the northland he had ruled. He gathered fighters and pointed them homeward, determined that another man should not keep the country. He treated the return as a campaign, not a visit. The season that closed on him is 1030. What drove him was the wish to be king there again.",
+      what: "The campaign ended in his death. During 1030 the monarch was slain on Norwegian ground, and the fighters he had brought could not finish the recovery. No tally of the fallen is repeated. The deed of the year is a ruler dead on the soil he had come to reclaim.",
+      consequence: "The country did not pass back to the man who had come for it. His death in 1030 closed the attempt. Whoever held power after that season did so without Olaf II. The result is a failed return and a sovereign who did not live to rule again.",
+    },
+    university: {
+      cause: "Restoration of a lost crown was the task this Norwegian sovereign set himself when he turned back towards the land that had shut him out. Abdication was not the path he chose. Armed followers were the instrument, and a quiet withdrawal would have left the throne in other hands. The stake was kingship itself. He kept the effort aimed at ruling once more, and he would not break it off while he still lived to press a return. The year in which that choice was tested is 1030.",
+      what: "The test ended fatally. In 1030 the sovereign was killed while the bid to regain Norway was still the business of his host. Followers he had led could not convert the expedition into a completed restoration. Counts of the dead stay aside. What the year records is his death in the country he had come to take, the bid unfinished and the leader gone. No second campaign by him was possible after that killing.",
+      consequence: "Kingship did not revert to Olaf II. The fatal end of 1030 left the realm with whoever already held it, not with the man who had tried to seize it back. Later rulers of that country are another story. What remains is a failed restoration and a sovereign dead in the year of his return. The throne he sought stayed beyond him. Norway kept another master.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Stiklestad", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const olafIi: EraFigure = {
+  id: "olaf_ii",
+  name: "Olaf II",
+  role: "ruler",
+  country: "Norway",
+  allegiance: "Norway",
+  note: "The battle narrative calls him King Olaf II of Norway and says he was killed in 1030. The year list calls him Norwegian king Olaf II Haraldsson and says he was killed while trying to recapture Norway from Canute. Haraldsson, Stiklestad, and the spelling Cnut are not in both.",
+  bio: {
+    primary: "Olaf II of Norway was killed in 1030 while trying to recover the kingdom he had lost.",
+    secondary: "He was the Norwegian monarch who brought fighters home to reclaim a crown and died in 1030 before that return was complete. The country he sought did not pass back to him. His part is the king slain during the attempt, not a ruler who lived to sit again.",
+    university: "Olaf II is the Norwegian sovereign whose bid to regain his throne closed in death. The year was 1030. He had turned a host towards the land that had shut him out, and he did not survive the effort. No later reign is needed to name what the year did. The life that stands is this king dead while trying to take Norway back, the restoration unfinished.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Stiklestad", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const macbeth1040: EraEvent = {
+  id: "macbeth_1040",
+  date: "1040",
+  precision: "year",
+  title: "Macbeth takes Scotland",
+  kind: "battle",
+  fronts: ["british_isles"],
+  countries: ["Scotland"],
+  figures: ["macbeth", "duncan_i"],
+  note: "The king’s life dates Duncan I’s death to 1040, says Duncan attacked Moray and was killed in action by Macbeth’s troops, and says Macbeth was Scottish king from 1040. It adds that some sources make them cousins, and it names Bothnagowan, now Pitgaveny, near Elgin. The year list, under 1040, says Macbeth seized the Scottish kingdom by killing his cousin Duncan I in battle. Moray, the troops, Bothnagowan, Pitgaveny, Elgin, and the hedged cousinage are not in both. The year used is 1040.",
+  levels: {
+    primary: {
+      cause: "Duncan I still wore the Scottish crown when the fighting of 1040 began.",
+      what: "He was killed in battle that year, and Macbeth took the Scottish kingdom.",
+      consequence: "Macbeth ruled Scotland after that battle, and Duncan’s reign had come to an end.",
+    },
+    secondary: {
+      cause: "Scotland’s reigning king met a fight in 1040 that he did not survive. Duncan I was the man on the throne when the collision came. Macbeth was the man who emerged holding the realm. A quarrel over a province is not required to name the opening. The setting is a kingdom about to change hands by battle.",
+      what: "Combat in 1040 killed Duncan and put Macbeth in possession of Scotland. The blow was a battle, not a quiet succession. No count of spears is copied. The course of the year is a dead king and a new holder of the Scottish kingdom.",
+      consequence: "Duncan’s time as king stopped with the fight. Macbeth’s rule in Scotland dates from that same year. Later wars of his reign are a sequel. What 1040 settled was the end of one reign and the start of Macbeth’s hold on the crown.",
+    },
+    university: {
+      cause: "Royal authority in Scotland was still Duncan’s when the campaigning of 1040 forced a trial by arms. He was the king who entered that fight. Macbeth was the rival whose side met him. Nothing here depends on a district named in a single telling, because the shared stake is the crown itself. The cause is a reigning king brought to battle in the year Macbeth would take his place.",
+      what: "The trial of 1040 removed Duncan from the living and seated Macbeth over Scotland. Killing in battle, not a parchment resignation, is how the reign ended. Strengths of either host stay out. The action is the death of the king who had worn the crown and the transfer of that kingdom to Macbeth before the year closed. The fight itself, not a later charter, made the change.",
+      consequence: "Scotland’s crown did not remain with Duncan’s house through the close of 1040. Macbeth’s kingship is what followed the fatal field. Subsequent challenges to the new ruler belong to other years. The season itself ended with Duncan dead and Macbeth the king who held Scotland. One reign had stopped, and another had begun on that field. The crown’s holder was no longer the man who had entered the fight.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Macbeth,_King_of_Scotland", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const macbethKing: EraFigure = {
+  id: "macbeth",
+  name: "Macbeth",
+  role: "ruler",
+  country: "Scotland",
+  allegiance: "Scotland",
+  note: "The king’s life says he was Scottish king from 1040 to 1057 and that Duncan I was killed in action by his troops in 1040. The year list says he seized the Scottish kingdom by killing Duncan I in battle. The end of the reign in 1057, Moray, and the cousinage are not in both.",
+  bio: {
+    primary: "Macbeth took the Scottish kingdom in 1040 after Duncan I was killed in battle.",
+    secondary: "He was the man who held Scotland once Duncan had fallen in the fighting of 1040. The kingdom changed hands by that battle. His part is the ruler who came to the throne when the previous king was killed, and who kept the realm that year.",
+    university: "Macbeth is the Scottish king whose reign dates from the battle that killed Duncan I. The year was 1040. He took the kingdom when that fight removed the man who had worn the crown. Later challenges to his rule are not this life. What it contains is his rise in 1040 and the kingship that followed Duncan’s death in battle. The crown he held began with that killing.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Macbeth,_King_of_Scotland", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const duncanI: EraFigure = {
+  id: "duncan_i",
+  name: "Duncan I",
+  role: "ruler",
+  country: "Scotland",
+  allegiance: "Scotland",
+  note: "The king’s life says Duncan I was killed in action in 1040. The year list says Macbeth killed his cousin Duncan I in battle and seized the Scottish kingdom. The cousinage, Moray, and the field names are not in both.",
+  bio: {
+    primary: "Duncan I, king of Scotland, was killed in battle in 1040, and his reign ended there.",
+    secondary: "He was the Scottish king who died in the fighting of 1040. Macbeth took the kingdom after that death. Duncan’s part is the reign that the battle closed, not a ruler who kept the crown past that year. The fight ended him.",
+    university: "Duncan I is the king of Scotland whom the records of 1040 place dead in battle. His reign did not survive the fight. Macbeth’s kingship is what followed. A catalogue of Duncan’s earlier years is not required. The life that stands is the sovereign killed in 1040, the crown passing from him when the battle ended. Scotland’s throne left his house that year, and he did not regain it.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Macbeth,_King_of_Scotland", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+export const rajput1192: EraEvent = {
+  id: "rajput_1192",
+  date: "1192",
+  precision: "year",
+  title: "Defeat of the Rajputs",
+  kind: "battle",
+  fronts: ["asia"],
+  countries: ["India"],
+  figures: ["muizz_al_din"],
+  note: "The battle narrative dates a second fight to 1192, calls the victor Muhammad Ghuri and also the Ghurid king Mu’izz al-Din, names Prithviraj Chauhan and a Rajput confederacy, and places the field near Tarain, which it calls modern Taraori. It says the result was a decisive victory and a foundation of Muslim rule in North India. The year list, under 1192, spells the victor Mu’izz-ud-Dm, says he defeats the Rajput kings, and says he establishes Muslim control over most of northern India. Tarain, Taraori, Prithviraj, the confederacy, the word most, and the spelling Mu’izz-ud-Dm are not in both. The year used is 1192. The same ruler already has a life as Mu’izz al-Din.",
+  levels: {
+    primary: {
+      cause: "In 1192 a ruler brought a war against the Rajputs in northern India.",
+      what: "He defeated the Rajputs, and the victory of that year was his.",
+      consequence: "Muslim rule in northern India followed the defeat of the Rajputs in 1192.",
+    },
+    secondary: {
+      cause: "Northern India still had Rajput power in the field when 1192 opened a fresh trial. A ruler came against them with an army. He did not leave the contest for another season. The stake was who would leave as master of that ground.",
+      what: "The trial went to the invader. In 1192 the Rajputs were beaten, and the victory stood with the side that had come against them. No tally of the slain is copied. The course of the year is their defeat on that ground.",
+      consequence: "After the loss, Muslim rule took hold across northern India. The Rajputs did not keep the advantage they had carried into 1192. Wider lists of cities are not required. What remains is their defeat and a Muslim hold on that region.",
+    },
+    university: {
+      cause: "Command in the north of India was still contested when a campaigning season in 1192 set an invading ruler against Rajput strength. He treated a pitched fight as the means of breaking that strength, rather than a slow bargain. The stake was mastery of the region. He would not postpone the collision. Rajput arms were the obstacle he had come to remove, and he kept the season aimed at that removal.",
+      what: "Success closed on the invading side. The Rajputs were defeated in 1192, and the field remained with the ruler who had brought the war. Counts of horsemen stay aside. The action is that defeat, carried through until the Rajput host could not overturn it, and the year records the victory as his. Nothing about the day left the outcome uncertain once they had given way.",
+      consequence: "Muslim authority in northern India is what followed the Rajput defeat. Their hold on the initiative ended with the loss of 1192. Later sultanates are a sequel, not the result this year must carry. What stands is a beaten Rajput power and Muslim rule established in the north of India after that victory. The region’s masters had changed with the fight, and the old advantage was gone.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Second_Battle_of_Tarain", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
 };

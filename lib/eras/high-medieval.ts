@@ -139,6 +139,12 @@ import {
   skyHill1079,
   tarain1191,
   valdemarI,
+  olafIi1030,
+  olafIi,
+  macbeth1040,
+  macbethKing,
+  duncanI,
+  rajput1192,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -1025,17 +1031,26 @@ const cairo1171Point: { line: EraLine; links: EraEpisode['links'] } = {
 const damietta1250Point: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
     id: 'damietta_1250_place',
-    name: 'Damietta',
-    from: '1250',
+    name: 'Louis IX’s road from Aigues-Mortes to Mansura',
+    from: '1248',
     to: '1250',
     domain: 'land',
-    routeKind: 'site',
-    mover: 'Mamluks',
-    summary: 'In 1250 crusaders gave up Damietta, and the Mamluks ended Ayyubid rule in Egypt.',
-    waypoints: [{ name: 'Damietta', lat: 31.4167427, lng: 31.8213657 }],
+    routeKind: 'march',
+    mover: 'Crusaders',
+    summary:
+      'In 1248 Louis IX’s crusade left Aigues-Mortes, reached Damietta in 1249, and went on to Mansura.',
+    waypoints: [
+      { name: 'Aigues-Mortes', lat: 43.5661521, lng: 4.1915400 },
+      { name: 'Damietta', lat: 31.4167427, lng: 31.8213657 },
+      { name: 'Mansura', lat: 31.0375660, lng: 31.3864900 },
+    ],
     sources: damietta1250.sources,
   },
-  links: [{ lineId: 'damietta_1250_place', eventId: 'damietta_1250', at: 0 }],
+  links: [
+    { lineId: 'damietta_1250_place', eventId: 'damietta_1250', at: 0 },
+    { lineId: 'damietta_1250_place', eventId: 'damietta_1250', at: 1 },
+    { lineId: 'damietta_1250_place', eventId: 'damietta_1250', at: 2 },
+  ],
 };
 
 const clontarf1014Point: { line: EraLine; links: EraEpisode['links'] } = {
@@ -1966,6 +1981,33 @@ export const HIGH_MEDIEVAL = {
       events: [skyHill1079],
       lines: [],
       figures: [],
+      links: [],
+    },
+    {
+      id: 'olaf-ii-1030',
+      title: 'Death of Olaf II',
+      monthLabel: '1030',
+      events: [olafIi1030],
+      lines: [],
+      figures: [olafIi],
+      links: [],
+    },
+    {
+      id: 'macbeth-1040',
+      title: 'Macbeth takes Scotland',
+      monthLabel: '1040',
+      events: [macbeth1040],
+      lines: [],
+      figures: [macbethKing, duncanI],
+      links: [],
+    },
+    {
+      id: 'rajput-1192',
+      title: 'Defeat of the Rajputs',
+      monthLabel: '1192',
+      events: [rajput1192],
+      lines: [],
+      figures: [muizzAlDin],
       links: [],
     },
   ] as EraEpisode[],
