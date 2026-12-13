@@ -6144,3 +6144,196 @@ export const eble: EraFigure = {
     },
   ],
 };
+
+export const dennewitz1813: EraEvent = {
+  id: 'dennewitz_1813',
+  date: '1813-09-06',
+  precision: 'day',
+  title: 'Battle of Dennewitz',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France', 'Prussia'],
+  figures: ['ney', 'oudinot'],
+  note: 'Wikipedia dates the battle 6 September 1813 at Dennewitz, a village in the Prussian province of Brandenburg near Jüterbog, and names Friedrich Wilhelm von Bülow, Tauentzien, and Charles XIV John besides Ney and Oudinot. The 1911 Napoleonic Campaigns article, in the Leipzig campaign of 1813, says Ney, who had joined Oudinot after Grossbeeren, was defeated at Dennewitz on the 6th of September, and that Prussian troops won the victory. Bülow, Tauentzien, Bernadotte, Jüterbog, and Berlin are not printed for this battle in the 1911 article, so they are omitted. The 1911 claim that Prussian troops alone won the day is not repeated, because the Wikipedia account also brings Russian and Swedish troops in at the close. Strengths differ and are omitted. Oudinot already has a life. Michel is the personal name on one side only.',
+  mapNote: 'Dennewitz, where Prussian troops defeated the French army of Ney and Oudinot on 6 September 1813.',
+  levels: {
+    primary: {
+      cause: 'Ney and Oudinot led a French army to the village of Dennewitz, where Prussian troops stood to meet them.',
+      what: 'On 6 September 1813 the Prussian troops defeated the French army Ney and Oudinot had brought to Dennewitz.',
+      consequence: 'Ney’s attack failed, and the French army did not keep the field at Dennewitz.',
+    },
+    secondary: {
+      cause: 'In the autumn campaign of 1813 a French force under Ney, with Oudinot beside him, advanced as far as the village of Dennewitz. Prussian troops were the enemy posted to stop that advance. The meeting was a set battle between those armies, not a scrape of patrols on a side road. Dennewitz was the place where the French approach was brought to a fight.',
+      what: 'The engagement fell on 6 September 1813. Prussian soldiers met Ney’s army at the village and beat it. Oudinot was with the French command on that field. The course of the day is the Prussian success and the French defeat at Dennewitz. No single hillside is timed, and no list of captured guns is repeated.',
+      consequence: 'After the defeat, the French no longer held Dennewitz. Ney’s advance had failed, and the Prussian troops remained the side in possession. Oudinot’s presence with the beaten army is part of the same day. What 6 September 1813 settled is that Prussian victory over the French force Ney and Oudinot had led to the village.',
+    },
+    university: {
+      cause: 'Dennewitz belongs to the autumn of 1813, when French columns under Ney were still trying to press north. Oudinot was joined to that command. Prussian troops stood in the way at a village of that name, and the French came up to them there. The battle grew from that arrival and from the decision to fight, not from a stray courier. The cause kept is Ney’s approach, with Oudinot, to the Prussian position at Dennewitz.',
+      what: 'On 6 September 1813 the Prussian troops brought Ney’s army to battle at Dennewitz and defeated it. The fighting filled that day at the village. Oudinot remained among the French names on the field. Finer movements of a single corps, and the hour at which any battery opened, are omitted. The action preserved is a Prussian defeat of the French force which Ney had led to Dennewitz, with Oudinot in that same command.',
+      consequence: 'The village did not stay in French hands. Ney’s army left Dennewitz beaten, and the Prussian troops kept the ground on which they had fought. Oudinot shares the French side of that failure. Later letters from a river fortress, and any revolt in a distant province, are another story. The result of 6 September 1813 is the Prussian victory at Dennewitz and the collapse of the attack Ney and Oudinot had brought there.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Dennewitz', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const ney: EraFigure = {
+  id: 'ney',
+  name: 'Ney',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia prints Michel Ney as a French commander at Dennewitz, with Oudinot. The 1911 article says Ney, who had joined Oudinot after Grossbeeren, was defeated at Dennewitz on 6 September in the 1813 campaign. Michel is not on both pages. The life uses Ney. Oudinot already has a life.',
+  bio: {
+    primary: 'Ney led the French army that Prussian troops defeated at Dennewitz on 6 September 1813, with Oudinot beside him in that command.',
+    secondary: 'Ney commanded the French force which came to Dennewitz in the autumn of 1813. Oudinot was with that command. On 6 September Prussian troops defeated the army Ney had brought to the village. His part is that leadership and that defeat. A personal name before the surname is printed on one side only and is omitted.',
+    university: 'Ney is the French commander whose army Prussian troops beat at Dennewitz on 6 September 1813. He had come to the village with Oudinot joined to the same enterprise. The day ended in a French defeat, and the army he led did not keep the field. Oudinot’s own life is already told from another battle, so it is not repeated here. What remains is Ney’s command at Dennewitz and the failure of the attack he brought against the Prussian troops.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Dennewitz', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const craonne1814: EraEvent = {
+  id: 'craonne_1814',
+  date: '1814-03-07',
+  precision: 'day',
+  title: 'Battle of Craonne',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Prussia', 'Russia'],
+  figures: ['napoleon_bonaparte', 'blucher'],
+  note: 'Wikipedia dates the battle 7 March 1814 at Craonne and names Mikhail Semyonovich Vorontsov over the Russian troops there, with French losses higher than the Russian. The 1911 Napoleonic Campaigns article, after 1 January 1814, has Napoleon strike the advance guard of Blücher’s force at Craonne on 7 March and drive it back upon Laon. Vorontsov, the Chemin des Dames, and the casualty comparison are not in that article, so they are omitted. The later defeat at Laon is a separate event. Strengths differ and are omitted. Napoleon already has a life.',
+  mapNote: 'Craonne, where Napoleon’s French army fought the advance guard of Blücher’s Russians and Prussians on 7 March 1814.',
+  levels: {
+    primary: {
+      cause: 'Napoleon led the French army to the village of Craonne against the advance guard of Blücher’s Russians and Prussians.',
+      what: 'On 7 March 1814 the French attacked that advance guard at Craonne and forced it off the ground it held.',
+      consequence: 'The advance guard no longer stood at Craonne, and the French army had forced the fight there on 7 March 1814.',
+    },
+    secondary: {
+      cause: 'During the campaign of 1814 Blücher commanded an army of Russians and Prussians in the path of the French. Napoleon brought his columns up to the village of Craonne, where an advance guard of that army was posted. He chose to attack that guard rather than leave it across his route. The collision was a deliberate fight at the village, not a meeting of scouts who had missed their way.',
+      what: 'Combat fell on 7 March 1814. French soldiers were sent against the advance guard holding Craonne, and the attack pushed those troops off the position they had taken. Blücher’s guard did not keep the village through the day. No gun-line is timed here, and no roll of the wounded is stored. The course of the date is the French onset and the withdrawal of the guard from Craonne.',
+      consequence: 'Once the guard had left, Craonne was no longer an allied post. The French army had made the attack and had cleared that village. Blücher’s main body was not annihilated on the spot, so the success stopped at the guard he had posted there. A later battle at another town is not this result. What 7 March 1814 settled is the French success against the advance guard at Craonne.',
+    },
+    university: {
+      cause: 'Spring operations in 1814 set Blücher’s mixed host of Russian and Prussian soldiers across the French line of march near a small village. That host had posted an advance guard at Craonne. Napoleon, at the head of his own troops, elected to strike the guard where it stood instead of filing past and leaving an enemy detachment on the flank. The engagement grew from that election. It did not grow from a courier’s mistake or from a quarrel in a distant province. The cause retained is the decision to fight the guard at Craonne.',
+      what: 'Morning business on 7 March 1814 was an assault by French formations on the allied detachment occupying Craonne. Pressure from that assault shifted the detachment off the ground. Blücher remained the commander of the army to which the detachment belonged, while the men actually posted in the village could not stay. Hours of particular batteries are omitted. The action preserved is a one-day attack at Craonne that ended with the advance guard gone from the place it had held.',
+      consequence: 'Clearing Craonne did not dissolve Blücher’s army. The guard which had occupied the village was the body removed, and the French were the side which had removed it. Further resistance by the same allied host, at a town farther along the road, belongs to another day and is not folded into this result. No common tally of the dead is repeated. The consequence of 7 March 1814 is a French success limited to the advance guard at Craonne, and the village left empty of that guard.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Craonne', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const laon1814: EraEvent = {
+  id: 'laon_1814',
+  date: '1814-03-09',
+  precision: 'day',
+  title: 'Battle of Laon',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Prussia', 'Russia'],
+  figures: ['napoleon_bonaparte', 'blucher'],
+  note: 'Wikipedia dates the fighting 9–10 March 1814 at the town of Laon and calls the defenders a Prusso-Russian force under Blücher. It says that after Craonne Napoleon took the bulk of his forces northeastwards towards Laon, and that Blücher had retreated to the town. The 1911 Napoleonic Campaigns article, after 1 January 1814, has Napoleon strike the advance guard at Craonne on 7 March and drive it back upon Laon, where a battle took place on the 9th and Napoleon was defeated. The 10 March day is not in the 1911 article, so the day used is 9 March. Bernadotte is named in the 1911 concentration at Laon and is not given a life. Marmont is named on the Wikipedia page and not as a commander of this battle in the 1911 article. Strengths differ and are omitted. Napoleon already has a life.',
+  mapNote: 'From Craonne, fought on 7 March 1814, Napoleon’s army went on to Laon, where Blücher’s force defeated him on 9 March.',
+  levels: {
+    primary: {
+      cause: 'After the fight at Craonne, Napoleon took the French army on to Laon, where Blücher stood with Russians and Prussians.',
+      what: 'On 9 March 1814 the French attacked at Laon, and Blücher’s army defeated Napoleon there.',
+      consequence: 'Laon remained in Blücher’s hands, and the French attack Napoleon had brought there on 9 March 1814 had failed.',
+    },
+    secondary: {
+      cause: 'The action at Craonne was followed by a further march. Napoleon took the mass of his French troops on from that village toward the town of Laon. Blücher had already drawn his Russians and Prussians into Laon and stood there to receive the approach. The movement was the army’s own road from one fight to the next, not a wander of foragers. Laon was the place chosen for the second trial.',
+      what: 'On 9 March 1814 French columns attacked the allied position in the town. Blücher’s army met that attack and beat it. Napoleon did not carry Laon. The day’s firing is the French assault and the repulse Blücher’s men gave it. When that assault ended, the town was still the ground Blücher’s army held.',
+      consequence: 'Because the assault failed, Laon stayed with Blücher. Napoleon’s army had come from Craonne and had been defeated at the town. The allied host was not scattered by anything done on 9 March 1814. The result is Blücher’s defence of Laon and the failure of the French attack which had followed the earlier fight at Craonne.',
+    },
+    university: {
+      cause: 'Two stages of the same March week belong together. At Craonne the French had already struck an allied advance guard. Napoleon then shifted the weight of his field force northeastwards, making for the hill town where Blücher’s Russians and Prussians had gathered. Blücher’s own retirement into that town, and the French advance upon it, are the same direction of travel. The cause of the battle at Laon is that continuation, not a fresh war begun in another province.',
+      what: 'The town fight opened on 9 March 1814. French formations went against the position Blücher held at Laon, and the allied army threw the attack off. Napoleon was defeated on that ground. Particular hours of fog, and any count of cannon, are omitted. What remains is a failed French assault in the town, delivered by the army which had come on from Craonne, and received by the Russians and Prussians under Blücher.',
+      consequence: 'Possession of Laon did not change hands. Blücher’s host kept the town, and the French offensive which had run from Craonne stopped short of taking it. Napoleon left the field beaten rather than as the master of Laon. Later miles toward Paris are another story. The result kept for 9 March 1814 is the allied repulse at Laon and the end of that French push from Craonne.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Laon', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const blucher: EraFigure = {
+  id: 'blucher',
+  name: 'Blücher',
+  role: 'commander',
+  country: 'Prussia',
+  allegiance: 'Prussia',
+  note: 'Wikipedia calls him Gebhard von Blücher and Gebhard Leberecht von Blücher, a Prussian field marshal, and places his Prusso-Russian force at Laon after Craonne. The 1911 article names Blücher with Russians and Prussians, and has his force at Laon, where Napoleon was defeated on 9 March 1814 after the fight at Craonne on 7 March. The personal names are not in both, so the life uses Blücher. Napoleon already has a life.',
+  bio: {
+    primary: 'Blücher commanded the Russians and Prussians at Laon, where his army defeated Napoleon on 9 March 1814 after the fight at Craonne.',
+    secondary: 'Blücher led the allied army of Russians and Prussians which Napoleon met in March 1814. An advance guard of that army was fought at Craonne on 7 March. Blücher then stood at Laon, and on 9 March his men defeated the French attack Napoleon brought on from Craonne. His part is that command, and the defence of Laon.',
+    university: 'Blücher is the allied commander whose Russians and Prussians faced Napoleon at Craonne and at Laon in March 1814. The first of those days, 7 March, was a fight with his advance guard at Craonne. He gathered the army at Laon, and on 9 March the French assault on that town failed. Napoleon was defeated there. The life is Blücher’s conduct of those two days, the guard at Craonne, and the successful stand at Laon.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Laon', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const dennewitz1813Place: EraLine = {
+  id: 'dennewitz_1813_place',
+  name: 'Dennewitz',
+  from: '1813-09-06',
+  to: '1813-09-06',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Prussia',
+  summary: 'On 6 September 1813 Prussian troops defeated the French army of Ney and Oudinot at the village of Dennewitz.',
+  waypoints: [{ name: 'Dennewitz', lat: 51.9697007, lng: 13.0112308 }],
+  sources: dennewitz1813.sources,
+};
+
+export const dennewitz1813Links: EraLink[] = [
+  { lineId: 'dennewitz_1813_place', eventId: 'dennewitz_1813', at: 0 },
+];
+
+export const craonne1814Place: EraLine = {
+  id: 'craonne_1814_place',
+  name: 'Craonne',
+  from: '1814-03-07',
+  to: '1814-03-07',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 7 March 1814 Napoleon’s French army fought the advance guard of Blücher’s Russians and Prussians at the village of Craonne.',
+  waypoints: [{ name: 'Craonne', lat: 49.4393721, lng: 3.7872093 }],
+  sources: craonne1814.sources,
+};
+
+export const craonne1814Links: EraLink[] = [
+  { lineId: 'craonne_1814_place', eventId: 'craonne_1814', at: 0 },
+];
+
+export const craonneLaon1814: EraLine = {
+  id: 'craonne_laon_1814',
+  name: 'Craonne and Laon',
+  from: '1814-03-07',
+  to: '1814-03-09',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'France',
+  summary: 'After the fight at Craonne on 7 March 1814, Napoleon’s army went on to Laon, where Blücher’s force defeated him on 9 March.',
+  waypoints: [
+    { name: 'Craonne', lat: 49.4393721, lng: 3.7872093 },
+    { name: 'Laon', lat: 49.5646650, lng: 3.6206860 },
+  ],
+  sources: laon1814.sources,
+};
+
+export const laon1814Links: EraLink[] = [
+  { lineId: 'craonne_laon_1814', eventId: 'laon_1814', at: 0 },
+  { lineId: 'craonne_laon_1814', eventId: 'laon_1814', at: 1 },
+];

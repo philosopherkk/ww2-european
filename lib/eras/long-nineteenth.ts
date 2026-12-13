@@ -308,6 +308,17 @@ import {
   berezina1812,
   oudinot,
   eble,
+  dennewitz1813,
+  dennewitz1813Place,
+  dennewitz1813Links,
+  ney,
+  craonne1814,
+  craonne1814Place,
+  craonne1814Links,
+  laon1814,
+  craonneLaon1814,
+  laon1814Links,
+  blucher,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -927,6 +938,16 @@ const round26: EraEpisode = {
   links: [...smolensk1812Links],
 };
 
+const round27: EraEpisode = {
+  id: 'long-nineteenth-round27',
+  title: 'Dennewitz, Craonne, and Laon',
+  monthLabel: 'September 1813 – March 1814',
+  events: [dennewitz1813, craonne1814, laon1814],
+  lines: [dennewitz1813Place, craonne1814Place, craonneLaon1814],
+  figures: [ney, blucher],
+  links: [...dennewitz1813Links, ...craonne1814Links, ...laon1814Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27] as EraEpisode[],
 };
