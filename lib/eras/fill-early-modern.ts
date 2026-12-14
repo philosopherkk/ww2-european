@@ -6944,3 +6944,244 @@ export const oswestryMontgomery1644Links: EraLink[] = [
   { lineId: 'oswestry_montgomery_1644', eventId: 'montgomery_1644', at: 1 },
   { lineId: 'oswestry_montgomery_1644', eventId: 'montgomery_1644', at: 2 },
 ];
+
+
+export const newark1644: EraEvent = {
+  id: 'newark_1644',
+  date: '1644-03-21',
+  precision: 'day',
+  title: 'Relief of Newark',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['prince_rupert', 'sir_john_meldrum'],
+  note: 'Wikipedia and the BCW Project both send Prince Rupert through Ashby-de-la-Zouch and then Bingham, and both date his attack on Sir John Meldrum at Newark to 21 March 1644. Wolverhampton is on the Wikipedia list of towns only. Bridgnorth, the rendezvous on 18 March, and the halt at Bingham on 20 March are on the BCW Project page only, so those days are not used. Wikipedia says Meldrum had a few days’ rations. The BCW Project says food for two or three days. The number of days is not stated. Wikipedia counts 3,000 muskets and 11 guns. The BCW Project counts over 3,000 muskets and eleven artillery pieces. Those totals are not stated. Prince Rupert and Sir John Meldrum already have lives.',
+  mapNote: 'Prince Rupert came through Ashby-de-la-Zouch and Bingham, and early on 21 March 1644 he broke Sir John Meldrum’s siege of Newark.',
+  story: {
+    cause: 'Rupert drew troops through Ashby-de-la-Zouch and Bingham. He was coming to raise the siege.',
+    what: 'On 21 March 1644 his cavalry struck Meldrum’s men at Newark. They were driven onto an island in the Trent.',
+    consequence: 'Meldrum gave up his weapons and marched away. Royalists still held Newark.',
+  },
+  levels: {
+    primary: {
+      cause: 'Prince Rupert marched to relieve Newark, passing Ashby-de-la-Zouch and then Bingham, and taking soldiers from the royalist posts along that road.',
+      what: 'Early on 21 March 1644 his horsemen attacked Sir John Meldrum. The parliament cavalry was forced back over a bridge of boats onto an island between two branches of the Trent.',
+      consequence: 'Short of food and cut off on that island, Meldrum asked for terms. His men were allowed to march away, but they left their weapons and guns. Newark stayed in royalist hands.',
+    },
+    secondary: {
+      cause: 'A parliament force had shut in the Nottinghamshire town and was trying to starve the king’s garrison there. The prince sent to break that ring did not leave one camp with a finished corps. Loyal posts added horse and foot while he moved. His road ran through Ashby-de-la-Zouch and afterwards through Bingham, and only then did he close on the men dug in beside the river.',
+      what: 'The blow came early on 21 March 1644, before the besieging army could slip off. Rupert’s mounted troops struck Meldrum’s lines. Parliament horse was driven from the eastern bank, crossed by the bridge of boats, and crowded onto the island the Trent makes beside the town. That attack pinned the besiegers against the water.',
+      consequence: 'Supplies on the island would not last. Officers in the besieging army quarrelled, and some of the soldiers mutinied. Meldrum called a parley. His troops were let go toward friendly posts, yet their firearms, powder and cannon remained behind. The king’s men were still inside Newark when the besiegers left.',
+    },
+    university: {
+      cause: 'In March 1644 a parliament army under Sir John Meldrum was besieging Newark, the Trent town in Nottinghamshire that tied the king’s quarters together. Losing it would have broken the royalist line between north and south. Prince Rupert was sent to raise the blockade. He did not bring a single body that had stayed intact from one headquarters. On the way he took soldiers out of royalist garrisons and added them to the column. The places on that approach, in the order he passed them, were Ashby-de-la-Zouch and then Bingham. Bingham was the last town before he turned on the troops dug in around Newark.',
+      what: 'He left that last town and struck early on 21 March 1644, while Meldrum was still in front of Newark. The royalist horse went in before the besiegers could break off and retire. Parliament cavalry on the eastern side of the Trent was beaten back. Those troopers retired over a bridge of boats onto the island formed where the river splits and joins again beside the town. Rupert did not wait until every foot soldier of his column had closed up. The horsemen’s charge was enough to pen Meldrum’s army against the water, with the town on one side and his own men on the other.',
+      consequence: 'Once the besiegers stood on the island they had little to eat and no open road away. Their officers fell out, and part of the soldiery mutinied. Meldrum asked to treat. The terms let his men march off to parliament garrisons nearby. What they could not take with them was the weapons, the powder and the cannon. Those stayed with the royalists. Newark itself was not given up. The operation that had shut the Trent crossing ended with the besieging army disarmed and the king’s garrison still holding the town.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Relief_of_Newark', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/midlands-and-east/relief-of-newark', publisher: 'BCW Project' },
+  ],
+};
+
+export const ashbyNewark1644: EraLine = {
+  id: 'ashby_newark_1644',
+  name: 'Ashby-de-la-Zouch to Newark',
+  from: '1644-03',
+  to: '1644-03-21',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'Prince Rupert advanced through Ashby-de-la-Zouch and Bingham, and early on 21 March 1644 he broke Sir John Meldrum’s siege of Newark.',
+  waypoints: [
+    { name: 'Ashby-de-la-Zouch', lat: 52.7471344, lng: -1.4712148 },
+    { name: 'Bingham', lat: 52.9515683, lng: -0.9522445 },
+    { name: 'Newark', lat: 53.0761693, lng: -0.8092339 },
+  ],
+  sources: newark1644.sources,
+};
+
+export const ashbyNewark1644Links: EraLink[] = [
+  { lineId: 'ashby_newark_1644', eventId: 'newark_1644', at: 0 },
+  { lineId: 'ashby_newark_1644', eventId: 'newark_1644', at: 1 },
+  { lineId: 'ashby_newark_1644', eventId: 'newark_1644', at: 2 },
+];
+
+
+export const winceby1643: EraEvent = {
+  id: 'winceby_1643',
+  date: '1643-10-11',
+  precision: 'day',
+  title: 'Battle of Winceby',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['earl_of_manchester', 'oliver_cromwell', 'thomas_fairfax', 'sir_william_widdrington', 'sir_john_henderson'],
+  note: 'Wikipedia and the BCW Project both date the fight 11 October 1643 at Winceby, and both send the parliament cavalry from the blockade of Bolingbroke to that village. A skirmish on 10 October at or near Horncastle is in both, and is not the battle. Wikipedia has the royalists leave Horncastle the next morning. The BCW Project does not. Wikipedia sends Widdrington from Lincoln. The BCW Project gathers the column from Newark, Lincoln and Gainsborough. Neither start is used. Wikipedia says the action lasted about half an hour. The BCW Project says no more than half an hour. Cromwell, Fairfax and the Earl of Manchester already have lives. Sir William Savile is named with the royalist horse in both and is not given a figure.',
+  mapNote: 'Manchester’s cavalry left the blockade of Bolingbroke and on 11 October 1643 routed the royalist relief at Winceby.',
+  story: {
+    cause: 'Manchester was blockading Bolingbroke. A royalist column came to relieve the castle.',
+    what: 'On 11 October 1643 the armies met at Winceby. Parliament horse routed the royalists.',
+    consequence: 'The relief of Bolingbroke failed. Manchester’s cavalry kept the field at Winceby.',
+  },
+  levels: {
+    primary: {
+      cause: 'The Earl of Manchester had put Bolingbroke Castle under blockade. Sir William Widdrington and Sir John Henderson brought royalist horse to raise that siege.',
+      what: 'On 11 October 1643 Manchester’s cavalry rode ahead of the foot still coming up from Bolingbroke and met the royalists at the village of Winceby. Cromwell’s horse and Fairfax’s reserve broke them.',
+      consequence: 'The royalist column was routed. The men sent to relieve Bolingbroke did not lift Manchester’s blockade of the castle.',
+    },
+    secondary: {
+      cause: 'Parliament’s Eastern Association, under the Earl of Manchester, had closed on a royalist castle and was holding it shut. A relieving body of horse was collected against that blockade. Sir William Widdrington and Sir John Henderson commanded it. Their task was to reach the castle and drive the besiegers off before the parliament foot could all come up.',
+      what: 'The meeting was on 11 October 1643. Manchester left men to keep the castle shut and sent his cavalry on. Those troopers, faster than the infantry still on the road from Bolingbroke, found the royalist horse at the village of Winceby. Cromwell led the parliament charge. Fairfax brought up the reserve and struck in from the flank. The royalist line gave way.',
+      consequence: 'What followed was a rout, not an orderly retreat to the castle. Widdrington and Henderson did not open the blockade. Manchester’s horsemen remained masters of the village. The castle they had left under guard was not relieved by the column that had come to save it.',
+    },
+    university: {
+      cause: 'By October 1643 the Earl of Manchester, commanding the Eastern Association, had carried the war into Lincolnshire and had set a blockade on Bolingbroke Castle. A garrison shut inside its own walls could not keep the county for the king. A relief of horse was therefore gathered, and Sir William Widdrington and Sir John Henderson were the officers named at its head. They had to reach the castle and strike the besiegers while the parliament infantry was still strung out on the road. If the foot closed up, the relief would be fighting a larger army than the cavalry screen it hoped to brush aside.',
+      what: 'On 11 October 1643 Manchester did not abandon the castle. He left a detachment to hold the blockade and pushed the rest of his cavalry forward. The horse outpaced the infantry, who were still marching up from Bolingbroke, and met the royalist column at the village of Winceby. The two mounted forces drew up and charged. Oliver Cromwell led the parliament horse in the attack. Sir Thomas Fairfax, held in reserve, then struck the royalist flank. The royalist formations lost their order. The charge that was meant to open the road to the castle ended as a flight from the village.',
+      consequence: 'The relief failed on the ground where the two bodies of horse met. Widdrington and Henderson had brought their column to Winceby and had not carried it through to Bolingbroke. Parliament cavalry kept the field. The detachment left on the blockade was not driven off, because the army sent to drive it off had been broken first. For the king’s side in Lincolnshire the day removed a relieving force. For Manchester it left the castle still shut, and his own horse in possession of the village where the attempt had been stopped.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Winceby', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/midlands-and-east/lincolnshire-1643', publisher: 'BCW Project' },
+  ],
+};
+
+export const sirWilliamWiddrington: EraFigure = {
+  id: 'sir_william_widdrington',
+  name: 'Sir William Widdrington',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and the BCW Project both name Sir William Widdrington as a commander of the royalist horse routed at Winceby on 11 October 1643. Wikipedia alone sends him from Lincoln. The BCW Project gathers the column from several garrisons.',
+  bio: {
+    primary: 'Sir William Widdrington led royalist horse to relieve Bolingbroke, and on 11 October 1643 parliament cavalry routed that column at Winceby.',
+    secondary: 'Sir William Widdrington commanded the royalist cavalry sent against the Earl of Manchester’s blockade of Bolingbroke Castle. With Sir John Henderson he met the parliament horse at the village of Winceby on 11 October 1643. The action became a rout. The column he had brought did not raise the blockade.',
+    university: 'Sir William Widdrington commanded royalist cavalry in the attempt to save Bolingbroke Castle from the Earl of Manchester. The castle was under blockade, and a relief of horse was gathered to break it. On 11 October 1643 that column met Manchester’s cavalry, riding ahead of their foot, at the village of Winceby. Oliver Cromwell’s horse and Sir Thomas Fairfax’s reserve were in the parliament line. Widdrington’s men were routed before they could reach the castle. The blockade was not lifted. What this life keeps is his command of that relief and its defeat at Winceby on the day the two mounted forces met.',
+  },
+  sources: winceby1643.sources,
+};
+
+export const sirJohnHenderson: EraFigure = {
+  id: 'sir_john_henderson',
+  name: 'Sir John Henderson',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and the BCW Project both name Sir John Henderson as a commander of the royalist horse at Winceby on 11 October 1643. The BCW Project places him in the van with Sir William Savile. That posting is not in the Wikipedia narrative of the charge.',
+  bio: {
+    primary: 'Sir John Henderson commanded royalist horse at Winceby with Sir William Widdrington, and on 11 October 1643 that relief was routed.',
+    secondary: 'Sir John Henderson was one of the royalist officers who brought horse against the blockade of Bolingbroke Castle. On 11 October 1643 he and Sir William Widdrington met the Earl of Manchester’s cavalry at Winceby. Cromwell charged and Fairfax struck the flank. The relief Henderson had helped to lead broke up and did not reach the castle.',
+    university: 'Sir John Henderson shared the command of the royalist cavalry that tried to relieve Bolingbroke Castle in October 1643. The Earl of Manchester had shut the place in, and a mounted column was sent to open it. Henderson is named with Sir William Widdrington at the head of that column. On 11 October the parliament horse, pushed on ahead of the foot still leaving Bolingbroke, met them at the village of Winceby. The parliament charge, Cromwell in the attack and Fairfax from the reserve, turned the royalist line into a rout. Henderson’s part in the day is that command. The column did not fight its way through to the castle, and the blockade remained.',
+  },
+  sources: winceby1643.sources,
+};
+
+export const bolingbrokeWinceby1643: EraLine = {
+  id: 'bolingbroke_winceby_1643',
+  name: 'Bolingbroke to Winceby',
+  from: '1643-10-11',
+  to: '1643-10-11',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'On 11 October 1643 the Earl of Manchester’s cavalry left the blockade of Bolingbroke and routed a royalist relief at Winceby.',
+  waypoints: [
+    { name: 'Bolingbroke', lat: 53.1651295, lng: 0.0188986 },
+    { name: 'Winceby', lat: 53.1954339, lng: -0.0252080 },
+  ],
+  sources: winceby1643.sources,
+};
+
+export const bolingbrokeWinceby1643Links: EraLink[] = [
+  { lineId: 'bolingbroke_winceby_1643', eventId: 'winceby_1643', at: 0 },
+  { lineId: 'bolingbroke_winceby_1643', eventId: 'winceby_1643', at: 1 },
+];
+
+
+export const stFagans1648: EraEvent = {
+  id: 'st_fagans_1648',
+  date: '1648-05-08',
+  precision: 'day',
+  title: 'Battle of St Fagans',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Wales'],
+  figures: ['rowland_laugharne', 'thomas_horton'],
+  note: 'Wikipedia and the BCW Project both date the fight 8 May 1648 at St Fagans and both name Rowland Laugharne against Colonel Thomas Horton. Wikipedia places the village in South Glamorgan. The BCW Project places it in Glamorganshire. The county name is not stated. Wikipedia has Horton quarter in and around St Fagans after occupying Cardiff. The BCW Project has a feint toward Cardiff draw him down from Pentrebane ridge to the village. Those approaches are not one march. The BCW Project says Laugharne was wounded. Wikipedia does not. Colonel John Okey is named in both and is not given a figure.',
+  mapNote: 'On 8 May 1648 Colonel Horton’s parliament troops routed Rowland Laugharne’s army at the village of St Fagans.',
+  story: {
+    cause: 'Rowland Laugharne led a rebel army toward the parliament post. Colonel Horton stood at St Fagans.',
+    what: 'On 8 May 1648 Laugharne attacked the village. Horton’s men broke the assault.',
+    consequence: 'The rebel army was routed. Laugharne fell back toward Pembroke.',
+  },
+  levels: {
+    primary: {
+      cause: 'Rowland Laugharne, who had changed sides, gathered a rebel army in south Wales and marched against the parliament troops Colonel Thomas Horton had posted at St Fagans.',
+      what: 'Early on 8 May 1648 Laugharne launched a surprise attack on the village. Horton’s horse and dragoons threw the first line back, and the rebel army then broke.',
+      consequence: 'Laugharne’s field army was routed. He retreated toward Pembroke, and Horton was left holding St Fagans.',
+    },
+    secondary: {
+      cause: 'South Wales had risen again in the second civil war. Laugharne, parliament’s old commander in that country, took the rebel side and collected an army. Colonel Thomas Horton was the officer sent to hold the region for parliament. He drew up at the village of St Fagans, and Laugharne chose to strike him there before more help could arrive.',
+      what: 'The attack opened early on 8 May 1648. Laugharne hoped to catch Horton among the enclosures, where cavalry would have less room. A parliament counter-charge broke the men who came on first. Horton then sent the rest of his force forward. The rebel line could not stand, and the morning attack turned into a flight.',
+      consequence: 'Laugharne did not keep a formed army after St Fagans. He fell back to join the men still holding Pembroke. Horton remained in possession of the village. The rising in south Wales no longer had a field force between the rebels’ castles and the parliament troops who had beaten it.',
+    },
+    university: {
+      cause: 'The second civil war reached south Wales when local commanders refused to hand over their posts and declared for the king. Rowland Laugharne, who had led parliament’s forces there in the first war, joined that revolt and took command of the rebel army. Colonel Thomas Horton was ordered to secure the country against him. Horton’s men were veterans. Much of Laugharne’s following was newly raised. Laugharne nevertheless decided to fight before further parliament troops could join Horton, and he brought his army against the village of St Fagans, where Horton had taken position.',
+      what: 'Early in the morning of 8 May 1648 Laugharne attacked, hoping to trap the parliament soldiers among the hedges and lanes, where their horse would be less use. The first rebel push was driven back by a counter-charge. Horton did not wait. He sent dragoons against the main rebel body and brought his infantry and horse into a general advance. The rebel wings gave way. A last effort with the reserves failed to restore the line, and Laugharne’s army broke on the ground outside the village.',
+      consequence: 'The rout ended Laugharne’s chance of keeping a field army in south Wales. He retreated toward Pembroke, where other rebels still held the castle. Horton kept St Fagans and could turn from the open fight to the fortified places that remained. The morning of 8 May had not taken those castles. It had destroyed the army that might have relieved them. What was left of the rising in the south was no longer a force that could meet Horton in the field.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_St_Fagans', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/second-civil-war/wales', publisher: 'BCW Project' },
+  ],
+};
+
+export const rowlandLaugharne: EraFigure = {
+  id: 'rowland_laugharne',
+  name: 'Rowland Laugharne',
+  role: 'commander',
+  country: 'Wales',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and the BCW Project both name Rowland Laugharne as the rebel commander routed by Colonel Horton at St Fagans on 8 May 1648. The BCW Project says he was wounded in a last charge. Wikipedia does not.',
+  bio: {
+    primary: 'Rowland Laugharne led the rebel army that Colonel Horton routed at St Fagans on 8 May 1648, and he retreated toward Pembroke.',
+    secondary: 'Rowland Laugharne had commanded in south Wales for parliament, then took the rebel side in 1648 and gathered an army. On 8 May he attacked Colonel Thomas Horton at the village of St Fagans. The assault failed, his men were routed, and he fell back toward Pembroke with what remained.',
+    university: 'Rowland Laugharne is the commander who brought a rebel army against Colonel Thomas Horton at St Fagans. He had led parliament’s war in south Wales, and in the second civil war he changed sides and took charge of the rising. On the morning of 8 May 1648 he tried to catch Horton’s veterans among the enclosures of the village. A counter-charge broke his first line, and the rest of his army gave way when Horton advanced. The field force he had collected did not survive the rout. He retreated toward Pembroke. What this life keeps is that attack on 8 May and the loss of the army he had led to St Fagans.',
+  },
+  sources: stFagans1648.sources,
+};
+
+export const thomasHorton: EraFigure = {
+  id: 'thomas_horton',
+  name: 'Colonel Thomas Horton',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia and the BCW Project both name Colonel Thomas Horton as the parliament commander who defeated Rowland Laugharne at St Fagans on 8 May 1648. The BCW Project also styles the approach from Pentrebane ridge. Wikipedia quarters him in and around the village.',
+  bio: {
+    primary: 'Colonel Thomas Horton posted parliament troops at St Fagans and on 8 May 1648 routed Rowland Laugharne’s rebel army there.',
+    secondary: 'Colonel Thomas Horton was sent to hold south Wales when the second civil war broke out. He drew up at the village of St Fagans. Early on 8 May 1648 Rowland Laugharne attacked him. Horton’s horse broke the first rush, his main body advanced, and Laugharne’s army was routed.',
+    university: 'Colonel Thomas Horton commanded the parliament force that fought Rowland Laugharne at St Fagans. He was ordered into south Wales when former parliament officers rose for the king, and he took position at that village. Laugharne, with a larger but less steady army, attacked early on 8 May 1648 and tried to catch him among the enclosures. Horton’s cavalry threw back the first line. He then committed dragoons, foot and horse together. The rebel army broke. Horton kept the village and was free to turn on the castles the rising still held. The life is his stand at St Fagans and the rout he inflicted that morning.',
+  },
+  sources: stFagans1648.sources,
+};
+
+export const stFagans1648Place: EraLine = {
+  id: 'st_fagans_1648_place',
+  name: 'St Fagans',
+  from: '1648-05-08',
+  to: '1648-05-08',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Parliament',
+  summary: 'On 8 May 1648 Colonel Thomas Horton’s parliament troops routed Rowland Laugharne’s rebel army at St Fagans.',
+  waypoints: [{ name: 'St Fagans', lat: 51.4889813, lng: -3.2668717 }],
+  sources: stFagans1648.sources,
+};
+
+export const stFagans1648Links: EraLink[] = [
+  { lineId: 'st_fagans_1648_place', eventId: 'st_fagans_1648', at: 0 },
+];
