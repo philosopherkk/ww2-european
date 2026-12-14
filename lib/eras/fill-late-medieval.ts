@@ -5224,14 +5224,15 @@ const guyDeNesle: EraFigure = {
 
 const myton1319Place: EraLine = {
   id: 'myton_1319_place',
-  name: 'Myton',
+  name: 'York to Myton',
   from: '1319-09-20',
   to: '1319-09-20',
   domain: 'land',
-  routeKind: 'site',
-  mover: 'Scotland',
-  summary: 'On 20 September 1319 Scots under Sir James Douglas defeated Archbishop William Melton at Myton, and Edward II abandoned the siege of Berwick.',
+  routeKind: 'march',
+  mover: 'England',
+  summary: 'On 20 September 1319 Archbishop William Melton’s force marched north from York and was routed at Myton.',
   waypoints: [
+    { name: 'York', lat: 53.9590555, lng: -1.0815361 },
     { name: 'Myton', lat: 54.0928225, lng: -1.3306632 },
   ],
   sources: [
@@ -5240,22 +5241,23 @@ const myton1319Place: EraLine = {
       publisher: 'Wikipedia',
     },
     {
-      url: 'https://www.historyofwar.org/articles/battles_myton.html',
-      publisher: 'History of War',
+      url: 'https://www.york.ac.uk/news-and-events/events/public-lectures/autumn-2019/battle-myton/',
+      publisher: 'University of York',
     },
   ],
 };
 
 const laupen1339Place: EraLine = {
   id: 'laupen_1339_place',
-  name: 'Laupen',
+  name: 'Bern to Laupen',
   from: '1339-06-21',
   to: '1339-06-21',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Bern',
-  summary: 'On 21 June 1339 Bern and the Forest Cantons defeated a league that was besieging Laupen.',
+  summary: 'On 21 June 1339 the Bernese army marched from Bern to Laupen and defeated the force that was besieging the town.',
   waypoints: [
+    { name: 'Bern', lat: 46.9484742, lng: 7.4521749 },
     { name: 'Laupen', lat: 46.9033021, lng: 7.2396420 },
   ],
   sources: [
@@ -5264,22 +5266,23 @@ const laupen1339Place: EraLine = {
       publisher: 'Wikipedia',
     },
     {
-      url: 'https://www.historyofwar.org/articles/battles_laupen.html',
-      publisher: 'History of War',
+      url: 'https://hls-dhs-dss.ch/de/articles/008728/2007-12-04/',
+      publisher: 'Historical Dictionary of Switzerland',
     },
   ],
 };
 
 const mauron1352Place: EraLine = {
   id: 'mauron_1352_place',
-  name: 'Mauron',
+  name: 'Rennes to Mauron',
   from: '1352-08-14',
   to: '1352-08-14',
   domain: 'land',
-  routeKind: 'site',
-  mover: 'England',
-  summary: 'On 14 August 1352 Sir Walter Bentley’s English army defeated and killed Guy de Nesle at Mauron.',
+  routeKind: 'march',
+  mover: 'France',
+  summary: 'On 14 August 1352 Guy de Nesle’s army left Rennes and was defeated at Mauron, where he was killed.',
   waypoints: [
+    { name: 'Rennes', lat: 48.1113387, lng: -1.6800198 },
     { name: 'Mauron', lat: 48.0834653, lng: -2.2839530 },
   ],
   sources: [
@@ -5288,22 +5291,25 @@ const mauron1352Place: EraLine = {
       publisher: 'Wikipedia',
     },
     {
-      url: 'https://www.historyofwar.org/articles/battles_mauron.html',
-      publisher: 'History of War',
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-mauron/',
+      publisher: 'British Battles',
     },
   ],
 };
 
 const myton1319Links: EraLink[] = [
   { lineId: 'myton_1319_place', eventId: 'myton_1319', at: 0 },
+  { lineId: 'myton_1319_place', eventId: 'myton_1319', at: 1 },
 ];
 
 const laupen1339Links: EraLink[] = [
   { lineId: 'laupen_1339_place', eventId: 'laupen_1339', at: 0 },
+  { lineId: 'laupen_1339_place', eventId: 'laupen_1339', at: 1 },
 ];
 
 const mauron1352Links: EraLink[] = [
   { lineId: 'mauron_1352_place', eventId: 'mauron_1352', at: 0 },
+  { lineId: 'mauron_1352_place', eventId: 'mauron_1352', at: 1 },
 ];
 
 export const LATE_MEDIEVAL_ROUND24_EVENTS: EraEvent[] = [
