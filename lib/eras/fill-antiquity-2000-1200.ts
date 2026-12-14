@@ -446,6 +446,7 @@ const mursiliBabylonMarch: EraLine = {
   from: '-1595',
   to: '-1595',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Hittites',
   summary: 'Mursili I took the war to Aleppo and in 1595 BCE sacked Babylon, ending Amorite rule in the Mesopotamian city.',
   waypoints: [

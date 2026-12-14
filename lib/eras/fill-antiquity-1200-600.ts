@@ -664,6 +664,7 @@ const ashurNineveh612: EraLine = {
   from: '-614',
   to: '-612',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Media',
   summary:
     'The Median army took Ashur in 614 BCE and two years later the Medes and Babylonians together stormed Nineveh, the Assyrian capital.',
@@ -714,6 +715,7 @@ const lachishJerusalem701: EraLine = {
   from: '-701',
   to: '-701',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Assyria',
   summary:
     'In 701 BCE Sennacherib reduced Lachish in Judah and from there turned on Jerusalem, sending his officers to demand its surrender.',

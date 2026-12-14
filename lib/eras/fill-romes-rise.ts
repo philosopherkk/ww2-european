@@ -372,8 +372,8 @@ export const thermopylae191: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Roman Republic', 'Seleucid Empire'],
   figures: ['antiochus_iii'],
-  note: 'Both families give the year 191 BC and the pass of Thermopylae, and both put the king at Demetrias before the battle, so the two towns are joined by one road. One account also gives a day, 24 April, which the other does not print, so the date is kept to the year. The king had landed at Demetrias in the autumn of 192 with about ten thousand men, and the army that reached the pass is given as twelve thousand infantry with elephants in one account; the flight to Chalcis and Ephesus after the defeat is a retreat, and no town on it is drawn. Thermopylae reuses the row already shipped for the earlier battle at the same pass.',
-  mapNote: 'Demetrias in Thessaly, where Antiochus III landed with a small army in 192 BC, and the pass of Thermopylae, where the Romans caught him the following year.',
+  note: 'Both accounts give the year 191 BC and the pass of Thermopylae. One also gives 24 April, which the other does not print, so the date stays at the year. The king landed at Demetrias in the autumn of 192. One account then sends him to Lamia, on to Chalcis, and back to Lamia before the pass. The other has the landing and later the fight at the pass, without that same list of towns, so Demetrias is not drawn as the start of one road. About ten thousand men at the landing, and twelve thousand infantry with elephants at the pass, are one account’s figures. The flight to Chalcis and Ephesus after the defeat is a retreat, and no town on it is marked.',
+  mapNote: 'The pass of Thermopylae, where a Roman army turned Antiochus III in 191 BC and the Seleucid force in Greece broke.',
   levels: {
     primary: {
       cause: 'A king named Antiochus brought his army into Greece. He said he was setting the Greek towns free from Rome, and some Greeks asked him to come.',
@@ -400,13 +400,14 @@ export const thermopylae191: EraEvent = {
 
 const demetriasThermopylae191: EraLine = {
   id: 'demetrias_thermopylae191',
-  name: 'Antiochus from Demetrias to the pass',
-  from: '-192',
+  name: 'Thermopylae',
+  from: '-191',
   to: '-191',
   domain: 'land',
-  mover: 'Seleucid Empire',
-  summary: 'Antiochus III landed at Demetrias in 192 BC with a small Seleucid army and brought it south to hold the pass of Thermopylae, where the Romans under the consul Manius Acilius Glabrio turned the position in 191 BC.',
-  waypoints: [{ name: 'Demetrias', lat: 39.34773, lng: 22.91091 }, { name: 'Thermopylae', lat: 38.7956235, lng: 22.5100841 }],
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 191 BC the consul Manius Acilius Glabrio turned Antiochus III’s position at the pass of Thermopylae, and the Seleucid army in Greece broke.',
+  waypoints: [{ name: 'Thermopylae', lat: 38.7956235, lng: 22.5100841 }],
   sources: thermopylae191.sources,
 };
 
@@ -1569,7 +1570,7 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'metaurus_207_place', eventId: 'metaurus_207', at: 0 },
   { lineId: 'alesia_52_march', eventId: 'alesia_52', at: 0 },
   { lineId: 'alesia_52_march', eventId: 'alesia_52', at: 1 },
-  { lineId: 'demetrias_thermopylae_191', eventId: 'thermopylae_191', at: 1 },
+  { lineId: 'demetrias_thermopylae191', eventId: 'thermopylae_191', at: 0 },
   { lineId: 'carthago_nova_baecula208', eventId: 'carthago_nova_209', at: 0 },
   { lineId: 'carthago_nova_baecula208', eventId: 'carthago_nova_209', at: 1 },
 ];

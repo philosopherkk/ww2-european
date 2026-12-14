@@ -428,10 +428,11 @@ export const urNammu: EraFigure = {
 
 const lugalzagesiLagashPlace: EraLine = {
   id: 'lugalzagesi_lagash_place',
-  name: 'Lagash',
+  name: 'Umma to Lagash',
   from: '-2350',
   to: '-2350',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Umma',
   summary:
     'Lugalzagesi set out from Umma, destroyed Lagash, and left Urukagina ruling at Girsu.',
@@ -1138,6 +1139,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'ebla_2240_place', eventId: 'ebla_2240', at: 0 },
+  { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 0 },
   { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 1 },
   { lineId: 'gudea_lagash_place', eventId: 'gudea_lagash', at: 0 },
   { lineId: 'enmetena_urlumma_place', eventId: 'enmetena_urlumma', at: 0 },
