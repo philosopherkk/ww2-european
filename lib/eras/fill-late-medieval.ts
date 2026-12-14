@@ -4989,3 +4989,336 @@ export const LATE_MEDIEVAL_ROUND23_LINES: EraLine[] = [
 export const LATE_MEDIEVAL_ROUND23_LINKS: EraLink[] = [
   ...vaumarcusConcise1476Links, ...grandsonConcise1476Links, ...morat1476Links, ...nancy1477Links,
 ];
+
+
+const myton1319: EraEvent = {
+  id: 'myton_1319',
+  date: '1319-09-20',
+  precision: 'day',
+  title: 'Battle of Myton',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England', 'Scotland'],
+  figures: ['james_douglas_1319', 'william_melton'],
+  note: 'Wikipedia’s lead and History of War both date the battle 20 September 1319. A chronicle quoted on the Wikipedia page says 12 October, so that day is not used. Wikipedia also names Thomas Randolph, Earl of Moray, beside Douglas, and calls the fight the White Battle. History of War names Douglas alone and does not use that nickname. Wikipedia places the ground at Myton-on-Swale. History of War names Myton in Yorkshire and does not add the longer form.',
+  mapNote: 'On 20 September 1319 Scots under Sir James Douglas defeated Archbishop William Melton at Myton in Yorkshire, and Edward II abandoned the siege of Berwick.',
+  story: {
+    cause: 'Edward II was besieging Berwick when Scots came into Yorkshire.',
+    what: 'On 20 September 1319 they crushed Archbishop Melton at Myton.',
+    consequence: 'After that defeat Edward II dropped the siege of Berwick.',
+  },
+  levels: {
+    primary: {
+      cause: 'Sir James Douglas brought Scottish raiders into Yorkshire while Edward II was still trying to recover Berwick.',
+      what: 'On 20 September 1319 those Scots defeated the raw force William Melton, archbishop of York, had led to Myton.',
+      consequence: 'Melton’s men were broken. Edward II then gave up the siege he had opened at Berwick.',
+    },
+    secondary: {
+      cause: 'Berwick was under English attack in 1319, and the king was with that operation. While the siege went on, a Scottish raid crossed into Yorkshire. Sir James Douglas was the captain named at its head. The north of England had few trained soldiers left to bar a raid of that kind.',
+      what: 'William Melton, archbishop of York, gathered what men he could, many of them unused to war, and met the raiders at Myton on 20 September 1319. The Scottish onset scattered his array. Men who were not soldiers could not stand against the raid, and the archbishop’s host ceased to be a formed body.',
+      consequence: 'Edward II abandoned the siege of Berwick after the defeat at Myton. A king who had come north to recover that port left the operation unfinished because of a fight in Yorkshire. Douglas’s success against Melton is why the siege ended.',
+    },
+    university: {
+      cause: 'Recovery of Berwick occupied Edward II in September 1319, with his host committed to that port. While the siege continued, a Scottish raid went into Yorkshire. Sir James Douglas is the leader that raid is credited to. Little professional strength remained in the county to receive it, so the men who met the raiders at Myton were not a trained field army. William Melton, archbishop of York, was the man who brought them there.',
+      what: 'The archbishop of York, William Melton, put himself at the head of that improvised muster and brought it to Myton. The date of the collision is 20 September 1319. His followers were not a field army in the ordinary sense. When the Scots struck, the improvised ranks came apart. The archbishop could not hold them, and the encounter ended as a rout of the side he had raised.',
+      consequence: 'The result at Myton is why the siege of Berwick ended. Edward II had been engaged against that port. After William Melton’s followers were scattered by the Scots under Sir James Douglas, the king abandoned the siege. The Yorkshire defeat was enough to make him give the operation up. What 20 September 1319 decided, beyond the rout of the archbishop’s muster, was that Berwick was not taken by the army he had brought against it.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Myton',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_myton.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const laupen1339: EraEvent = {
+  id: 'laupen_1339',
+  date: '1339-06-21',
+  precision: 'day',
+  title: 'Battle of Laupen',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Bern', 'Freiburg'],
+  figures: [],
+  note: 'Wikipedia names Rudolf von Erlach as the Bernese commander, calls the hill the Bramberg, and dates Bern’s later entry into the confederacy to 1353. History of War does not name Erlach, does not name the Bramberg, and does not give 1353. History of War says many horsemen drowned in the Sense after the fight. Wikipedia does not, so the river is not stated. Both give 21 June 1339, Laupen, Bern, Freiburg, and a victory of Bern with the cantons.',
+  mapNote: 'On 21 June 1339 Bern and the Forest Cantons defeated a league that was besieging Laupen, and Freiburg’s infantry was broken.',
+  story: {
+    cause: 'Local lords and Freiburg shut Laupen in during 1339.',
+    what: 'On 21 June Bern and the cantons overthrew that host.',
+    consequence: 'The attackers scattered, and Bern’s men kept Laupen.',
+  },
+  levels: {
+    primary: {
+      cause: 'A league of district nobles, Freiburg’s infantry among them, was pressing the Bernese garrison inside Laupen. The city called out its levy and the Forest Cantons came with that levy.',
+      what: 'Those allies stood on high ground on 21 June 1339 and broke the enemy. Freiburg’s foot was shattered, and the remaining infantry of the league ran.',
+      consequence: 'Possession stayed with Bern and the cantons. A feudal muster that had tried to take Laupen left the ground beaten.',
+    },
+    secondary: {
+      cause: 'Bern’s growth had stirred the feudal nobility round the city, and those nobles answered by assembling a combined host. Freiburg contributed the steady contingent of infantry inside it. Their effort settled on Laupen, still occupied by soldiers of the city. The urban levy did not march alone: the rural cantons sent men to act with it against the force outside the walls.',
+      what: 'Contact came on 21 June 1339. Bernese and cantonal soldiers took a hilltop, and the league formed below them, Freiburg’s infantry the firmest part of its foot. That Freiburg body was smashed in the fight. The rest of the league’s infantry left the slope, and the investing host did not recover the ground.',
+      consequence: 'With the investing infantry gone, the blockade of Laupen failed. Bern and the cantons remained the side in possession. Freiburg’s soldiers, who had been the reliable portion of the enemy foot, shared the rout. The June day is a relief of a besieged town and a beaten feudal array.',
+    },
+    university: {
+      cause: 'Laupen lay inside the reach of Bern when neighbouring lords judged that the city’s expansion had to be answered in arms. They gathered a coalition. The city of Freiburg placed a dependable body of infantry in that coalition, beside a wider feudal muster of uneven quality. The coalition then invested Laupen, where troops of Bern were still the occupants. Bern answered by calling its own manpower and by bringing the Forest Cantons into the same movement, so two allied bodies advanced on the investment together.',
+      what: 'The collision is dated 21 June 1339. Allied soldiers established themselves on rising ground before the investing host closed. Freiburg’s infantry, the solid element opposite them, was broken when the fight was joined. Other foot on the coalition side gave way after that break. Nothing in the rest of the coalition’s order restored the line once that infantry had gone. The action of the day is an allied success on that slope and the collapse of the foot that had come to keep Laupen shut.',
+      consequence: 'An investment cannot continue once the infantry that maintained it has fled. Laupen stayed with the garrison’s party, and the coalition that had sat before it was no longer an army on that ground. Freiburg’s contingent, meant to stiffen the attack, had failed with the rest. What remains of 21 June 1339 is a defended town still held and a feudal offensive dispersed under the hill where it had been met.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Laupen',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_laupen.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const mauron1352: EraEvent = {
+  id: 'mauron_1352',
+  date: '1352-08-14',
+  precision: 'day',
+  title: 'Battle of Mauron',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['England', 'France', 'Brittany'],
+  figures: ['walter_bentley', 'guy_de_nesle'],
+  note: 'Wikipedia places the meeting at Brambily, which it identifies with the modern town of Saint-Léry, near Mauron castle, and styles the French commander Guy II de Nesle. History of War names the battle Mauron in Brittany and styles him Guy de Nesle, and does not name Saint-Léry. Troop numbers differ, so none is stated. Wikipedia names Tanguy du Chastel beside Bentley. History of War does not.',
+  mapNote: 'On 14 August 1352 Sir Walter Bentley’s English army defeated and killed Guy de Nesle at Mauron in Brittany.',
+  story: {
+    cause: 'Guy de Nesle led a French army into Brittany in 1352.',
+    what: 'On 14 August Walter Bentley’s men beat that army at Mauron.',
+    consequence: 'De Nesle was killed, and Bentley’s side held the field.',
+  },
+  levels: {
+    primary: {
+      cause: 'In the Breton succession struggle a French host under Guy de Nesle entered Brittany, and Sir Walter Bentley brought English soldiers to meet it near Mauron.',
+      what: 'On 14 August 1352 Bentley’s men fought from a hill and defeated the French. Guy de Nesle was killed in that defeat.',
+      consequence: 'The English and their Breton partners kept the ground at Mauron. The French commander was dead, and the party of Charles of Blois had lost the day.',
+    },
+    secondary: {
+      cause: 'The Hundred Years War had a Breton face in 1352, with Charles of Blois’s claim still drawing French help. Marshal Guy de Nesle brought that help into the duchy and moved against the places the other claim still held. Sir Walter Bentley, the English captain on the spot, chose to stand rather than let the column pass, and he posted his men where the ground rose.',
+      what: 'The armies met at Mauron on 14 August 1352. Bentley’s dismounted men-at-arms held the centre of a hilltop line, with archers on the flanks. De Nesle’s attack, made with horse and with men on foot, did not break that line. The French effort failed, and de Nesle himself was killed as his men gave way.',
+      consequence: 'Mauron left Bentley’s side in possession and the French command without its marshal. The Blois party, which the invading host had come to serve, was badly hurt by the loss of that leader and of the knights who fell with him. Brittany was not settled for good, but this August day belonged to the English captain.',
+    },
+    university: {
+      cause: 'Rival claims to Brittany were being fought with English and French soldiers in the middle of the wider Anglo-French war. In 1352 the French contribution was a column under Guy de Nesle, sent into the peninsula against strongpoints still held for the opposing claim. Sir Walter Bentley was the English officer who gathered a force to intercept that column. He did not offer an open meeting on flat country. He chose rising ground near Mauron and waited there.',
+      what: '14 August 1352 is the day the intercept happened. Bentley’s arrangement put dismounted armoured men in the middle and bowmen out on either wing, the hill itself part of the defence. De Nesle sent horse and foot against that crest. The push did not unseat the men who held it. The attack collapsed, the French retired in disorder, and their commander was among the dead.',
+      consequence: 'A dead marshal and a broken column were the price of the attack on Mauron. Bentley remained the captain on the field. The cause associated with Charles of Blois lost the soldiers who had marched in to support it, and the English hold on that part of Brittany was firmer after the fight than before it. Later campaigns would reopen the duchy. What this date settled is an English success, a slain French leader, and Mauron as the place of both.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Mauron',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_mauron.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const williamMelton: EraFigure = {
+  id: 'william_melton',
+  name: 'William Melton',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  note: 'History of War calls his men untrained levies. Wikipedia says the muster included many clergy and very few men-at-arms. The nickname White Battle is on the Wikipedia page only.',
+  bio: {
+    primary: 'William Melton, archbishop of York, led an untrained English force that the Scots defeated at Myton on 20 September 1319.',
+    secondary: 'Melton was archbishop of York when a Scottish raid entered Yorkshire in 1319, while Edward II was occupied at Berwick. He mustered men who were not trained soldiers and took them to Myton. On 20 September Sir James Douglas’s Scots broke that muster. The archbishop’s part in the war is the leader of a raw host that failed to stop the raid.',
+    university: 'The see of York supplied the man who tried to bar a Scottish raid in Yorkshire. William Melton raised a following short of professional men-at-arms and brought it to the meeting at Myton. The date is 20 September 1319. Sir James Douglas’s Scots shattered the following he had raised. His life in this campaign is not a commander’s victory. It is the prelate whose improvised array was dispersed, and whose defeat was followed by Edward II abandoning the siege of Berwick.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Myton',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_myton.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const jamesDouglas1319: EraFigure = {
+  id: 'james_douglas_1319',
+  name: 'Sir James Douglas',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Scotland',
+  note: 'Wikipedia also names Thomas Randolph, Earl of Moray, as Douglas’s partner on the raid. History of War names Douglas alone. A chronicle quoted on the Wikipedia page dates the fight 12 October. The article lead and History of War both give 20 September 1319.',
+  bio: {
+    primary: 'Sir James Douglas led the Scots who on 20 September 1319 defeated Archbishop Melton at Myton and forced Edward II to abandon Berwick.',
+    secondary: 'Douglas commanded the Scottish raid into Yorkshire while an English army was committed to Berwick. At Myton on 20 September 1319 his men crushed the raw host William Melton had gathered. That defeat forced Edward II to give up the siege. Douglas’s life in this year is the captain whose Yorkshire blow lifted an English king off that port.',
+    university: 'Scotland’s effort against the English siege of Berwick in 1319 included a raid into Yorkshire, and Sir James Douglas is the leader named for it. He carried that raid to Myton, where on 20 September the archbishop of York’s improvised followers were scattered. Edward II then abandoned the siege. The life is the Scottish captain who won at Myton and, by that win, prised a king away from a port he had hoped to recover.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Myton',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_myton.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const walterBentley: EraFigure = {
+  id: 'walter_bentley',
+  name: 'Sir Walter Bentley',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  note: 'Wikipedia also names Tanguy du Chastel as Bentley’s Breton colleague and places the field at Saint-Léry near Mauron. History of War names Bentley and Mauron and does not name Tanguy or Saint-Léry.',
+  bio: {
+    primary: 'Sir Walter Bentley commanded the English at Mauron on 14 August 1352 and defeated the French army of Guy de Nesle, who was killed.',
+    secondary: 'Bentley was the English captain in Brittany when Guy de Nesle brought a French column into the duchy in 1352. He posted dismounted men-at-arms and archers on a hill at Mauron. On 14 August that post held, the French attack failed, and de Nesle was killed. Bentley’s life in this battle is the officer whose hilltop line won the day and left the French marshal dead.',
+    university: 'In the Breton fighting of the Hundred Years War, Sir Walter Bentley was the English officer who chose to intercept Guy de Nesle rather than yield the ground near Mauron. He arranged armoured men on foot in the centre and bowmen on the wings, using the slope as part of the defence. The French push on 14 August 1352 did not shift them. De Nesle died in the repulse. Bentley remained the captain in possession. His life here is that intercept, that crest, and a slain opposing commander.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Mauron',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_mauron.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const guyDeNesle: EraFigure = {
+  id: 'guy_de_nesle',
+  name: 'Guy de Nesle',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia styles him Guy II de Nesle and marshal. History of War styles him Guy de Nesle and records that he was killed. Wikipedia names the field Saint-Léry near Mauron. History of War names Mauron.',
+  bio: {
+    primary: 'Guy de Nesle commanded the French at Mauron on 14 August 1352, and he was killed when Sir Walter Bentley’s men defeated him.',
+    secondary: 'De Nesle was the French marshal sent into Brittany in 1352 in support of Charles of Blois. He found Sir Walter Bentley posted on a hill at Mauron and attacked that post on 14 August. The attack failed. De Nesle was killed as his men fell back, and the host he had brought did not survive him as a formed army.',
+    university: 'French help for the Blois claim in Brittany arrived in 1352 under Guy de Nesle. He tried to deal with an English position near Mauron by a flank of horse and a push of dismounted men, the hilltop having been occupied by Sir Walter Bentley. On 14 August the position held. Nesle died in the failure, and the column that had marched to restore Blois’s party in that quarter was ruined with its commander. His life in the battle is the marshal who attacked the crest and did not leave it alive.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Mauron',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_mauron.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const myton1319Place: EraLine = {
+  id: 'myton_1319_place',
+  name: 'Myton',
+  from: '1319-09-20',
+  to: '1319-09-20',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Scotland',
+  summary: 'On 20 September 1319 Scots under Sir James Douglas defeated Archbishop William Melton at Myton, and Edward II abandoned the siege of Berwick.',
+  waypoints: [
+    { name: 'Myton', lat: 54.0928225, lng: -1.3306632 },
+  ],
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Myton',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_myton.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const laupen1339Place: EraLine = {
+  id: 'laupen_1339_place',
+  name: 'Laupen',
+  from: '1339-06-21',
+  to: '1339-06-21',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Bern',
+  summary: 'On 21 June 1339 Bern and the Forest Cantons defeated a league that was besieging Laupen.',
+  waypoints: [
+    { name: 'Laupen', lat: 46.9033021, lng: 7.2396420 },
+  ],
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Laupen',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_laupen.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const mauron1352Place: EraLine = {
+  id: 'mauron_1352_place',
+  name: 'Mauron',
+  from: '1352-08-14',
+  to: '1352-08-14',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'England',
+  summary: 'On 14 August 1352 Sir Walter Bentley’s English army defeated and killed Guy de Nesle at Mauron.',
+  waypoints: [
+    { name: 'Mauron', lat: 48.0834653, lng: -2.2839530 },
+  ],
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Mauron',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_mauron.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const myton1319Links: EraLink[] = [
+  { lineId: 'myton_1319_place', eventId: 'myton_1319', at: 0 },
+];
+
+const laupen1339Links: EraLink[] = [
+  { lineId: 'laupen_1339_place', eventId: 'laupen_1339', at: 0 },
+];
+
+const mauron1352Links: EraLink[] = [
+  { lineId: 'mauron_1352_place', eventId: 'mauron_1352', at: 0 },
+];
+
+export const LATE_MEDIEVAL_ROUND24_EVENTS: EraEvent[] = [
+  myton1319, laupen1339, mauron1352,
+];
+
+export const LATE_MEDIEVAL_ROUND24_FIGURES: EraFigure[] = [
+  williamMelton, jamesDouglas1319, walterBentley, guyDeNesle,
+];
+
+export const LATE_MEDIEVAL_ROUND24_LINES: EraLine[] = [
+  myton1319Place, laupen1339Place, mauron1352Place,
+];
+
+export const LATE_MEDIEVAL_ROUND24_LINKS: EraLink[] = [
+  ...myton1319Links, ...laupen1339Links, ...mauron1352Links,
+];
+

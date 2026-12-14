@@ -91,6 +91,10 @@ import {
   LATE_MEDIEVAL_ROUND23_FIGURES,
   LATE_MEDIEVAL_ROUND23_LINES,
   LATE_MEDIEVAL_ROUND23_LINKS,
+  LATE_MEDIEVAL_ROUND24_EVENTS,
+  LATE_MEDIEVAL_ROUND24_FIGURES,
+  LATE_MEDIEVAL_ROUND24_LINES,
+  LATE_MEDIEVAL_ROUND24_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -533,6 +537,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND23_LINES,
       figures: LATE_MEDIEVAL_ROUND23_FIGURES,
       links: LATE_MEDIEVAL_ROUND23_LINKS,
+    },
+    {
+      id: 'myton-laupen-mauron',
+      title: 'Myton, Laupen, and Mauron',
+      monthLabel: 'September 1319 – August 1352',
+      events: LATE_MEDIEVAL_ROUND24_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND24_LINES,
+      figures: LATE_MEDIEVAL_ROUND24_FIGURES,
+      links: LATE_MEDIEVAL_ROUND24_LINKS,
     },
   ] as EraEpisode[],
 };
