@@ -28,7 +28,8 @@ import {
   writeStoredReadingLevel,
   type ReadingLevel,
 } from '@/lib/reading-level';
-import { CAMPAIGN_LINES, EVENT_BY_ID, EVENTS } from '@/lib/data';
+import { CAMPAIGN_LINES } from '@/lib/data/campaigns';
+import { EVENT_BY_ID, EVENTS } from '@/lib/data/events';
 import { LINKS_BY_EVENT, LINKS_BY_LINE } from '@/lib/data/campaign-events';
 import { turningPointFor } from '@/lib/data/turning-points';
 import { REGION_BY_ID, type Region } from '@/lib/regions';

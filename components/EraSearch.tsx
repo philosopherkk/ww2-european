@@ -1,6 +1,8 @@
 'use client';
 
-import { useEffect, useId, useMemo, useRef, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { Search } from 'lucide-react';
 import type { EraPeriodId } from '@/lib/eras/types';
 import {
@@ -10,6 +12,69 @@ import {
   type EraSearchKind,
   type EraSearchRecord,
 } from '@/lib/eras/search';
+
+type LoadState =
+  | { status: 'idle' }
+  | { status: 'loading' }
+  | { status: 'ready'; records: EraSearchRecord[] }
+  | { status: 'error' };
+
+const IDLE: LoadState = { status: 'idle' };
+const EMPTY: EraSearchRecord[] = [];
+let shared: LoadState = IDLE;
+const listeners = new Set<() => void>();
+
+function publish(state: LoadState) {
+  shared = state;
+  for (const listener of listeners) listener();
+}
+
+function subscribe(listener: () => void) {
+  listeners.add(listener);
+  return () => {
+    listeners.delete(listener);
+  };
+}
+
+function getSnapshot() {
+  return shared;
+}
+
+function getServerSnapshot() {
+  return IDLE;
+}
+
+function isCatalogue(value: unknown): value is EraSearchRecord[] {
+  if (!Array.isArray(value) || value.length === 0) return false;
+  const row = value[0] as Partial<EraSearchRecord> | null;
+  return Boolean(
+    row &&
+      (row.kind === 'incident' || row.kind === 'person') &&
+      typeof row.id === 'string' &&
+      typeof row.periodId === 'string' &&
+      typeof row.title === 'string'
+  );
+}
+
+function requestEraSearchCatalogue(force = false) {
+  if (shared.status === 'loading') return;
+  if (!force && shared.status === 'ready') return;
+  publish({ status: 'loading' });
+  void fetch('/api/era-search', { headers: { Accept: 'application/json' } })
+    .then(async (response) => {
+      if (!response.ok) throw new Error(String(response.status));
+      const payload: unknown = await response.json();
+      if (!isCatalogue(payload)) throw new Error('bad catalogue');
+      publish({ status: 'ready', records: payload });
+    })
+    .catch(() => {
+      publish({ status: 'error' });
+    });
+}
+
+function useEraSearchCatalogue(): LoadState {
+  return useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+}
 
 function kindWord(kind: EraSearchKind): string {
   switch (kind) {
@@ -25,18 +90,18 @@ function kindWord(kind: EraSearchKind): string {
 }
 
 export default function EraSearch({
-  catalogue,
   periodId,
   level,
   onOpenIncident,
   onOpenPerson,
 }: {
-  catalogue: EraSearchRecord[];
   periodId: EraPeriodId;
   level: string;
   onOpenIncident: (id: string) => void;
   onOpenPerson: (id: string) => void;
 }) {
+  const router = useRouter();
+  const catalogue = useEraSearchCatalogue();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [highlight, setHighlight] = useState(0);
@@ -48,8 +113,12 @@ export default function EraSearch({
   const panelId = `${reactId}-panel`;
   const listId = `${reactId}-list`;
   const inputId = `${reactId}-input`;
+  const records = catalogue.status === 'ready' ? catalogue.records : EMPTY;
+  const ready = catalogue.status === 'ready';
+  const failed = catalogue.status === 'error';
+  const waiting = !ready && !failed;
 
-  const index = useMemo(() => indexEraSearch(catalogue), [catalogue]);
+  const index = useMemo(() => indexEraSearch(records), [records]);
   const groups = useMemo(() => groupEraSearch(index, query), [index, query]);
   const flat = useMemo(
     () => [...groups.incidents, ...groups.people],
@@ -58,6 +127,10 @@ export default function EraSearch({
   const safeHighlight = flat.length === 0 ? -1 : Math.min(highlight, flat.length - 1);
   const activeId = safeHighlight >= 0 ? optionId(listId, flat[safeHighlight]) : undefined;
   const trimmed = query.trim();
+
+  useEffect(() => {
+    if (open) requestEraSearchCatalogue();
+  }, [open]);
 
   useEffect(() => {
     if (!open) return;
@@ -100,7 +173,7 @@ export default function EraSearch({
         }
       }
     }
-    window.location.assign(eraSearchHref(record, level));
+    router.push(eraSearchHref(record, level));
   }
 
   function onKeyDown(event: React.KeyboardEvent<HTMLDivElement>) {
@@ -130,14 +203,16 @@ export default function EraSearch({
   }
 
   function onToggle() {
-    setOpen((value) => {
-      const next = !value;
-      if (next) {
-        setQuery('');
-        setHighlight(0);
-      }
-      return next;
-    });
+    if (!open) {
+      setQuery('');
+      setHighlight(0);
+      requestEraSearchCatalogue();
+    }
+    setOpen((value) => !value);
+  }
+
+  function warm() {
+    requestEraSearchCatalogue();
   }
 
   return (
@@ -148,6 +223,8 @@ export default function EraSearch({
         aria-expanded={open}
         aria-controls={panelId}
         onClick={onToggle}
+        onMouseEnter={warm}
+        onFocus={warm}
         className={`flex cursor-pointer items-center gap-1 rounded-lg border border-stone-600 px-2 py-1.5 text-sm font-medium sm:px-2.5 ${
           open
             ? 'bg-stone-50 text-stone-900'
@@ -190,13 +267,26 @@ export default function EraSearch({
             />
           </div>
           <div ref={listRef} id={listId} role="listbox" aria-label="Results" className="overflow-auto py-1">
-            {trimmed === '' && (
+            {waiting && <p className="px-3 py-2 text-sm text-stone-400">Loading search index…</p>}
+            {failed && (
+              <p className="px-3 py-2 text-sm text-stone-400">
+                The search index did not load.{' '}
+                <button
+                  type="button"
+                  onClick={() => requestEraSearchCatalogue(true)}
+                  className="font-medium text-stone-200 underline"
+                >
+                  Try again
+                </button>
+              </p>
+            )}
+            {ready && trimmed === '' && (
               <p className="px-3 py-2 text-sm text-stone-400">Type a name, a place, or a year.</p>
             )}
-            {trimmed !== '' && flat.length === 0 && (
+            {ready && trimmed !== '' && flat.length === 0 && (
               <p className="px-3 py-2 text-sm text-stone-400">No matches.</p>
             )}
-            {groups.incidents.length > 0 && (
+            {ready && groups.incidents.length > 0 && (
               <ResultGroup
                 heading="Incidents"
                 records={groups.incidents}
@@ -206,10 +296,11 @@ export default function EraSearch({
                 periodId={periodId}
                 level={level}
                 onActivate={activate}
+                onClose={close}
                 onHighlight={setHighlight}
               />
             )}
-            {groups.people.length > 0 && (
+            {ready && groups.people.length > 0 && (
               <ResultGroup
                 heading="People"
                 records={groups.people}
@@ -219,10 +310,11 @@ export default function EraSearch({
                 periodId={periodId}
                 level={level}
                 onActivate={activate}
+                onClose={close}
                 onHighlight={setHighlight}
               />
             )}
-            {groups.truncated && (
+            {ready && groups.truncated && (
               <p className="px-3 py-2 text-[11px] text-stone-500">Keep typing to narrow the list.</p>
             )}
           </div>
@@ -246,6 +338,7 @@ function ResultGroup({
   periodId,
   level,
   onActivate,
+  onClose,
   onHighlight,
 }: {
   heading: string;
@@ -256,6 +349,7 @@ function ResultGroup({
   periodId: EraPeriodId;
   level: string;
   onActivate: (record: EraSearchRecord) => void;
+  onClose: () => void;
   onHighlight: (index: number) => void;
 }) {
   return (
@@ -265,17 +359,21 @@ function ResultGroup({
         const index = startIndex + offset;
         const active = index === activeIndex;
         return (
-          <a
+          <Link
             key={`${record.kind}-${record.periodId}-${record.id}`}
             id={optionId(listId, record)}
             role="option"
             aria-selected={active}
             data-active={active ? 'true' : undefined}
             href={eraSearchHref(record, level)}
+            prefetch={false}
             onMouseEnter={() => onHighlight(index)}
             onClick={(event) => {
-              if (record.periodId !== periodId) return;
               if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+              if (record.periodId !== periodId) {
+                onClose();
+                return;
+              }
               event.preventDefault();
               onActivate(record);
             }}
@@ -288,7 +386,7 @@ function ResultGroup({
             <span className={`block text-[11px] ${active ? 'text-stone-400' : 'text-stone-500'}`}>
               {record.plain} — {record.label}
             </span>
-          </a>
+          </Link>
         );
       })}
     </div>

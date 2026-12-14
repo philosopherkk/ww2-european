@@ -2,8 +2,8 @@
 
 import { useState } from 'react';
 import { ChevronDown, MapPin, Users } from 'lucide-react';
-import type { LevelText, WW2Event } from '@/lib/data';
-import { FIGURE_BY_ID } from '@/lib/data';
+import type { LevelText, WW2Event } from '@/lib/data/events-1938-1940';
+import { FIGURE_NAME_BY_ID } from '@/lib/data/figure-names';
 import { PORTRAITS } from '@/lib/data/portraits';
 import { FigurePortrait } from './FigurePortrait';
 import LevelUpButton from './LevelUpButton';
@@ -179,20 +179,20 @@ export default function EventCard({
               <Users size={14} className="text-stone-500" aria-hidden />
               <span className="text-sm text-stone-600">People involved:</span>
               {event.figures?.map((id) => {
-                const figure = FIGURE_BY_ID[id];
-                if (!figure) return null;
+                const name = FIGURE_NAME_BY_ID[id];
+                if (!name) return null;
                 return (
                   <button
                     key={id}
                     type="button"
                     onClick={() => onOpenFigure?.(id)}
-                    title={`Open ${figure.name}`}
+                    title={`Open ${name}`}
                     className="flex min-h-9 items-center gap-2 rounded-full border border-stone-300 bg-white py-1 pl-1 pr-3 text-sm font-medium text-stone-700 hover:border-stone-500 hover:bg-stone-100"
                   >
                     <span className="relative h-7 w-7 shrink-0">
-                      <FigurePortrait portrait={PORTRAITS[id]} name={figure.name} />
+                      <FigurePortrait portrait={PORTRAITS[id]} name={name} />
                     </span>
-                    {figure.name}
+                    {name}
                   </button>
                 );
               })}

@@ -1,6 +1,6 @@
 'use client';
 
-import { Fragment, useCallback, useEffect, useMemo, useState } from 'react';
+import { Fragment, memo, useCallback, useEffect, useMemo, useState } from 'react';
 import {
   CircleMarker,
   MapContainer,
@@ -68,17 +68,25 @@ function effectiveRouteKind(line: EraLine, pointCount: number): EraRouteKind {
   return pointCount >= 2 ? 'march' : 'site';
 }
 
-function placedOn(line: EraLine, links: EraLink[]): Placed[] {
+function linkAtIndex(links: EraLink[]): Map<string, string> {
+  const map = new Map<string, string>();
+  for (const link of links) {
+    const key = `${link.lineId}:${link.at}`;
+    if (!map.has(key)) map.set(key, link.eventId);
+  }
+  return map;
+}
+
+function placedOn(line: EraLine, linkAt: Map<string, string>): Placed[] {
   const out: Placed[] = [];
   line.waypoints.forEach((waypoint, at) => {
     if (typeof waypoint.lat !== 'number' || typeof waypoint.lng !== 'number') return;
-    const link = links.find((item) => item.lineId === line.id && item.at === at);
     out.push({
       name: waypoint.name,
       at,
       lat: waypoint.lat,
       lng: waypoint.lng,
-      eventId: link?.eventId,
+      eventId: linkAt.get(`${line.id}:${at}`),
     });
   });
   return out;
@@ -193,7 +201,7 @@ function Frame({
   return null;
 }
 
-export default function EraMap({
+function EraMap({
   lines,
   links,
   events = [],
@@ -217,11 +225,12 @@ export default function EraMap({
   const [keyOpen, setKeyOpen] = useState(false);
 
   const eventById = useMemo(() => new Map(events.map((e) => [e.id, e])), [events]);
+  const linkAt = useMemo(() => linkAtIndex(links), [links]);
 
   const drawn = useMemo(
     () =>
       lines.map((line) => {
-        const points = placedOn(line, links);
+        const points = placedOn(line, linkAt);
         const routeKind = effectiveRouteKind(line, points.length);
         const rawPath = points.map((p) => [p.lat, p.lng] as [number, number]);
         const renderPath =
@@ -231,9 +240,43 @@ export default function EraMap({
         const linkedEventIds = Array.from(
           new Set(points.map((p) => p.eventId).filter((id): id is string => Boolean(id)))
         );
-        return { line, points, routeKind, rawPath, renderPath, linkedEventIds };
+        const linkedEvents = linkedEventIds
+          .map((id) => eventById.get(id))
+          .filter((ev): ev is EraEvent => Boolean(ev));
+        let arrowPos: [number, number] | null = null;
+        let arrowDeg = 0;
+        if (routeKind === 'march' && renderPath.length >= 2) {
+          const pLast = renderPath[renderPath.length - 1];
+          const pPrev = renderPath[renderPath.length - 2];
+          const frac = renderPath.length === 2 ? 0.58 : 0.72;
+          arrowPos = [
+            pPrev[0] + (pLast[0] - pPrev[0]) * frac,
+            pPrev[1] + (pLast[1] - pPrev[1]) * frac,
+          ];
+          arrowDeg = bearingDeg(pPrev, pLast);
+        }
+        const routeLabel =
+          routeKind === 'corridor'
+            ? 'Disputed field corridor'
+            : line.domain === 'sea'
+              ? 'Sea route'
+              : 'Land march';
+        const dateSpan = line.from === line.to ? line.from : `${line.from} to ${line.to}`;
+        return {
+          line,
+          points,
+          routeKind,
+          rawPath,
+          renderPath,
+          linkedEventIds,
+          linkedEvents,
+          arrowPos,
+          arrowDeg,
+          routeLabel,
+          dateSpan,
+        };
       }),
-    [lines, links]
+    [lines, linkAt, eventById]
   );
 
   const yearIds = useMemo(() => new Set(yearEventIds), [yearEventIds]);
@@ -329,7 +372,7 @@ export default function EraMap({
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
         />
         <Frame extent={extent} box={box} yearPoints={yearPoints} activePoints={activePoints} allPoints={allPoints} />
-        {drawn.map(({ line, points, routeKind, rawPath, renderPath, linkedEventIds }) => {
+        {drawn.map(({ line, points, routeKind, rawPath, renderPath, linkedEventIds, linkedEvents, arrowPos, arrowDeg, routeLabel, dateSpan }) => {
           const color = moverColors.get(line.mover || 'Movement') ?? MOVER_PALETTE[0];
           const inYear = linkedEventIds.some((id) => yearIds.has(id));
           const active = activeLineIds.has(line.id);
@@ -341,32 +384,6 @@ export default function EraMap({
               : line.domain === 'sea'
                 ? '8 6'
                 : undefined;
-
-          // Compute arrowhead placement on the final segment for directional marches
-          let arrowPos: [number, number] | null = null;
-          let arrowDeg = 0;
-          if (routeKind === 'march' && renderPath.length >= 2) {
-            const pLast = renderPath[renderPath.length - 1];
-            const pPrev = renderPath[renderPath.length - 2];
-            // Position arrowhead 68% along the final rendered segment so it clears the destination pin
-            const frac = renderPath.length === 2 ? 0.58 : 0.72;
-            arrowPos = [
-              pPrev[0] + (pLast[0] - pPrev[0]) * frac,
-              pPrev[1] + (pLast[1] - pPrev[1]) * frac,
-            ];
-            arrowDeg = bearingDeg(pPrev, pLast);
-          }
-
-          const linkedEvents = linkedEventIds
-            .map((id) => eventById.get(id))
-            .filter((ev): ev is EraEvent => Boolean(ev));
-          const routeLabel =
-            routeKind === 'corridor'
-              ? 'Disputed field corridor'
-              : line.domain === 'sea'
-                ? 'Sea route'
-                : 'Land march';
-          const dateSpan = line.from === line.to ? line.from : `${line.from} to ${line.to}`;
 
           return (
             <Fragment key={line.id}>
@@ -575,3 +592,5 @@ export default function EraMap({
     </div>
   );
 }
+
+export default memo(EraMap);

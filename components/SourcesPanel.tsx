@@ -2,7 +2,8 @@
 
 import type { ReactNode } from 'react';
 import { ChevronDown } from 'lucide-react';
-import { SOURCES, UNCERTAINTIES, FIGURES, FIGURE_BY_ID } from '@/lib/data';
+import { FIGURES, FIGURE_BY_ID } from '@/lib/data/figures';
+import { SOURCES, UNCERTAINTIES } from '@/lib/data/sources';
 import { PORTRAITS } from '@/lib/data/portraits';
 import { MONTHS, SNAPSHOTS } from '@/lib/site';
 

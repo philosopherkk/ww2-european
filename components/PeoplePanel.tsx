@@ -2,8 +2,9 @@
 
 import { useMemo, useState } from 'react';
 import { ArrowLeft, Search } from 'lucide-react';
-import type { Bloc } from '@/lib/data';
-import { EVENTS, FIGURES, FIGURE_BY_ID } from '@/lib/data';
+import type { Bloc } from '@/lib/data/figures-axis';
+import { EVENTS } from '@/lib/data/events';
+import { FIGURES, FIGURE_BY_ID } from '@/lib/data/figures';
 import { PORTRAITS } from '@/lib/data/portraits';
 import { FigurePortrait } from './FigurePortrait';
 import LevelUpButton from './LevelUpButton';

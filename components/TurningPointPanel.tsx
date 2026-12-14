@@ -1,7 +1,7 @@
 'use client';
 
 import { BookOpen, ChevronDown, Flag, MapPin } from 'lucide-react';
-import { EVENT_BY_ID } from '@/lib/data';
+import { EVENT_BY_ID } from '@/lib/data/events';
 import { proseLevel, type ReadingLevel } from '@/lib/reading-level';
 import type { TurningPoint } from '@/lib/data/turning-points';
 

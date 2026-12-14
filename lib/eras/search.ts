@@ -2,7 +2,7 @@ import type { EraPeriodId } from '@/lib/eras/types';
 
 export type EraSearchKind = 'incident' | 'person';
 
-/** One row the era search can open. Built on the server and passed into the page. */
+/** One row the era search can open. Fetched when search is opened. */
 export interface EraSearchRecord {
   kind: EraSearchKind;
   id: string;

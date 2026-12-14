@@ -12,8 +12,7 @@ import type { EraMapExtent } from '@/components/EraMap';
 import { africaCamera, asiaCamera, eraCoverage, oceaniaCamera } from '@/lib/continents';
 import { ageChangeFor, ageChangeText, type AgePassage } from '@/lib/eras/age-changes';
 import { eraDateValue, eraKindEmoji, eraKindLabel, eraLongDate, eraYearLabel, eraYearNumber } from '@/lib/eras/format';
-import type { EraSearchRecord } from '@/lib/eras/search';
-import type { EraEvent, EraFigure, EraLevelText, EraPeriod } from '@/lib/eras/types';
+import type { EraEvent, EraFigure, EraLevelText, EraLink, EraPeriod } from '@/lib/eras/types';
 import {
   bioForLevel,
   isReadingLevel,
@@ -62,17 +61,35 @@ function eventYear(iso: string): number {
   return Number.isFinite(year) ? year : 0;
 }
 
-export default function EraView({
-  period,
-  catalogue,
-}: {
-  period: EraPeriod;
-  catalogue: EraSearchRecord[];
-}) {
+function indexLinks(links: EraLink[], keyOf: (link: EraLink) => string): Map<string, EraLink[]> {
+  const map = new Map<string, EraLink[]>();
+  for (const link of links) {
+    const key = keyOf(link);
+    const list = map.get(key);
+    if (list) list.push(link);
+    else map.set(key, [link]);
+  }
+  return map;
+}
+
+export default function EraView({ period }: { period: EraPeriod }) {
   const events = useMemo(() => period.episodes.flatMap((item) => item.events), [period]);
   const lines = useMemo(() => period.episodes.flatMap((item) => item.lines), [period]);
   const links = useMemo(() => period.episodes.flatMap((item) => item.links), [period]);
   const figures = useMemo(() => period.episodes.flatMap((item) => item.figures), [period]);
+  const eventsByYear = useMemo(() => {
+    const map = new Map<number, EraEvent[]>();
+    for (const event of events) {
+      const yearNumber = eventYear(event.date);
+      const list = map.get(yearNumber);
+      if (list) list.push(event);
+      else map.set(yearNumber, [event]);
+    }
+    return map;
+  }, [events]);
+  const linksByEvent = useMemo(() => indexLinks(links, (link) => link.eventId), [links]);
+  const linksByLine = useMemo(() => indexLinks(links, (link) => link.lineId), [links]);
+  const figuresById = useMemo(() => new Map(figures.map((figure) => [figure.id, figure])), [figures]);
   const years = useMemo(() => {
     const found = new Set(events.map((event) => eventYear(event.date)));
     return Array.from(found).sort((a, b) => a - b);
@@ -106,37 +123,51 @@ export default function EraView({
   const yearLabel = year != null ? eraYearLabel(year) : '';
   const last = Math.max(years.length - 1, 0);
   const change = ageChangeFor(period.id);
-  const sliderIndices = years.map((_, index) => index);
+  const sliderIndices = useMemo(() => years.map((_, index) => index), [years]);
   const sliderPos = safeIdx;
   const sliderLast = last;
-  const visible = useMemo(
-    () => events.filter((event) => year != null && eventYear(event.date) === year),
-    [events, year]
-  );
+  const visible = useMemo(() => {
+    if (year == null) return [];
+    return eventsByYear.get(year) ?? [];
+  }, [eventsByYear, year]);
   const yearEventIds = useMemo(() => visible.map((event) => event.id), [visible]);
-  const visibleIds = useMemo(() => new Set(yearEventIds), [yearEventIds]);
-  const visibleLines = lines.filter((line) =>
-    links.some((link) => link.lineId === line.id && visibleIds.has(link.eventId))
+  const visibleLines = useMemo(() => {
+    const ids = new Set<string>();
+    for (const eventId of yearEventIds) {
+      for (const link of linksByEvent.get(eventId) ?? []) ids.add(link.lineId);
+    }
+    return lines.filter((line) => ids.has(line.id) && (linksByLine.get(line.id) ?? []).length > 0);
+  }, [lines, linksByEvent, linksByLine, yearEventIds]);
+  const marchLines = useMemo(
+    () =>
+      visibleLines.filter(
+        (line) => line.waypoints.filter((waypoint) => waypoint.lat != null && waypoint.lng != null).length > 1
+      ),
+    [visibleLines]
   );
-  const marchLines = visibleLines.filter(
-    (line) => line.waypoints.filter((waypoint) => waypoint.lat != null && waypoint.lng != null).length > 1
+  const placedNames = useMemo(
+    () =>
+      visibleLines.flatMap((line) =>
+        line.waypoints
+          .filter((waypoint) => waypoint.lat != null && waypoint.lng != null)
+          .map((waypoint) => waypoint.name)
+      ),
+    [visibleLines]
   );
-  const placedNames = visibleLines.flatMap((line) =>
-    line.waypoints
-      .filter((waypoint) => waypoint.lat != null && waypoint.lng != null)
-      .map((waypoint) => waypoint.name)
-  );
-  const figureIds = new Set(visible.flatMap((event) => event.figures));
-  const visibleFigures = figures.filter((figure) => figureIds.has(figure.id));
-  const figuresById = new Map(figures.map((figure) => [figure.id, figure]));
-
-  const heading = (() => {
+  const visibleFigures = useMemo(() => {
+    const ids = new Set<string>();
+    for (const event of visible) {
+      for (const id of event.figures) ids.add(id);
+    }
+    return figures.filter((figure) => ids.has(figure.id));
+  }, [visible, figures]);
+  const heading = useMemo(() => {
     if (visible.length === 1) return visible[0].title;
     const home = period.episodes.find((item) =>
       visible.every((event) => item.events.some((candidate) => candidate.id === event.id))
     );
     return home?.title ?? period.label;
-  })();
+  }, [visible, period]);
 
   const go = useCallback(
     (delta: number) => {
@@ -253,7 +284,7 @@ export default function EraView({
     return () => window.removeEventListener('keydown', onKey);
   }, [go]);
 
-  function chooseYear(index: number) {
+  const chooseYear = useCallback((index: number) => {
     setYearIdx(index);
     setExtent('auto');
     setActiveId(null);
@@ -261,7 +292,7 @@ export default function EraView({
     setFocusFigureId(null);
     pendingScroll.current = null;
     setPlaying(false);
-  }
+  }, []);
 
   const stepStory = useCallback(
     (delta: number) => {
@@ -282,22 +313,25 @@ export default function EraView({
   );
   const storyIndex = activeId ? visible.findIndex((event) => event.id === activeId) : -1;
 
-  function openEvent(id: string) {
-    const event = events.find((item) => item.id === id);
-    if (event) {
-      const index = years.indexOf(eventYear(event.date));
-      if (index >= 0) setYearIdx(index);
-    }
-    setExtent('auto');
-    setPlaying(false);
-    setFocusFigureId(null);
-    setActiveId(id);
-    setOpenIds((ids) => (ids.includes(id) ? ids : [...ids, id]));
-    pendingScroll.current = `era-event-${id}`;
-    setScrollNonce((n) => n + 1);
-  }
+  const openEvent = useCallback(
+    (id: string) => {
+      const event = events.find((item) => item.id === id);
+      if (event) {
+        const index = years.indexOf(eventYear(event.date));
+        if (index >= 0) setYearIdx(index);
+      }
+      setExtent('auto');
+      setPlaying(false);
+      setFocusFigureId(null);
+      setActiveId(id);
+      setOpenIds((ids) => (ids.includes(id) ? ids : [...ids, id]));
+      pendingScroll.current = `era-event-${id}`;
+      setScrollNonce((n) => n + 1);
+    },
+    [events, years]
+  );
 
-  function openFigure(id: string) {
+  const openFigure = useCallback((id: string) => {
     const linked = events
       .filter((item) => item.figures.includes(id))
       .sort((a, b) => eraDateValue(a.date) - eraDateValue(b.date))[0];
@@ -312,7 +346,7 @@ export default function EraView({
     setFocusFigureId(id);
     pendingScroll.current = `era-figure-${id}`;
     setScrollNonce((n) => n + 1);
-  }
+  }, [events, years]);
 
   const fill = sliderLast === 0 ? 100 : (sliderPos / sliderLast) * 100;
 
@@ -335,7 +369,6 @@ export default function EraView({
               </p>
               <div className="relative flex shrink-0 items-center gap-1.5 xl:hidden">
                 <EraSearch
-                  catalogue={catalogue}
                   periodId={period.id}
                   level={level}
                   onOpenIncident={openEvent}
@@ -370,7 +403,6 @@ export default function EraView({
           )}
           <div className="relative hidden shrink-0 items-center gap-1.5 xl:flex">
             <EraSearch
-              catalogue={catalogue}
               periodId={period.id}
               level={level}
               onOpenIncident={openEvent}

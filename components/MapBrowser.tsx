@@ -16,20 +16,10 @@ import {
 } from 'react-leaflet';
 import L from 'leaflet';
 import { ChevronDown, Info, ListTree, Maximize2, Minimize2 } from 'lucide-react';
-import type { CampaignLine, Side, TerritoryStatus } from '@/lib/data';
-import {
-  CAMPAIGN_LINES,
-  EVENT_BY_ID,
-  EVENTS,
-  STATUS_META,
-  STATUS_ORDER,
-  SNAPSHOT_NOTES,
-  WORLD_KEY_NOTES,
-  statusFor,
-  worldNameFor,
-  worldNoteFor,
-  worldStatusFor,
-} from '@/lib/data';
+import { CAMPAIGN_LINES, type CampaignLine, type Side } from '@/lib/data/campaigns';
+import { EVENT_BY_ID, EVENTS } from '@/lib/data/events';
+import { SNAPSHOT_NOTES, STATUS_META, STATUS_ORDER, statusFor, type TerritoryStatus } from '@/lib/data/status';
+import { WORLD_KEY_NOTES, worldNameFor, worldNoteFor, worldStatusFor } from '@/lib/data/world-status';
 import { LINKS_BY_EVENT, LINKS_BY_LINE } from '@/lib/data/campaign-events';
 import { oceaniaCamera, preferredRegion, warCoverage } from '@/lib/continents';
 import RegionToggle from '@/components/RegionToggle';
@@ -898,8 +888,10 @@ function ViewController({ region, oceaniaPoints }: { region: Region; oceaniaPoin
   const map = useMap();
   const first = useRef(true);
   const pointsRef = useRef(oceaniaPoints);
-  pointsRef.current = oceaniaPoints;
   const oceaniaKey = region === 'oceania' ? oceaniaPoints.map((point) => point.join(',')).join('|') : '';
+  useEffect(() => {
+    pointsRef.current = oceaniaPoints;
+  }, [oceaniaPoints]);
   useEffect(() => {
     const base = REGION_BY_ID[region];
     const fitted = region === 'oceania' ? oceaniaCamera(pointsRef.current) : null;
