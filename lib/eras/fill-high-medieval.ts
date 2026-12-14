@@ -1488,7 +1488,7 @@ export const askalon1099: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["Crusaders", "Fatimid Caliphate"],
   figures: ["godfreyOfBouillon"],
-  note: "The size of the two armies is reported very differently. The Fatimid host is set at 20,000 by sober reckoning, while the Gesta Francorum shouted 200,000, and Raymond of Aguilers gives the Crusaders 1,200 knights and 9,000 infantry. No count of the dead is firm: the figure of 12,700 Fatimid dead comes from Ibn al-Qalanisi, writing long after. The day, 12 August 1099, is printed by the battle narrative and its fact box; the life of Godfrey used here records only that he beat off an Egyptian attack near Ascalon and gives no date, calling the city one of several maritime places he truced with rather than a battlefield. Left out of the card here are the quarrel between Godfrey and Raymond of Toulouse over the city, the role of relics in the march, the disputed size of the Crusader force, and the long struggle for the Ascalon frontier in the following decades.",
+  note: "The size of the two armies is reported very differently. The Fatimid host is set at 20,000 by sober reckoning, while the Gesta Francorum shouted 200,000, and Raymond of Aguilers gives the Crusaders 1,200 knights and 9,000 infantry. No count of the dead is firm: the figure of 12,700 Fatimid dead comes from Ibn al-Qalanisi, writing long after. The day, 12 August 1099, is printed by the battle narrative and its fact box; the life of Godfrey used here records only that he beat off an Egyptian attack near Ascalon and gives no date, calling the city one of several maritime places he truced with rather than a battlefield. Left out of the card here are the quarrel between Godfrey and Raymond of Toulouse over the city, the role of relics in the march, the disputed size of the Crusader force, and the long struggle for the Ascalon frontier in the following decades. Dickinson College’s notes on the Gesta Francorum say crusaders in Jerusalem were summoned to come to Ascalon, and that some went at once.",
   mapNote: "Ascalon lay on the sea road south from Jerusalem, with the Fatimid camp pitched in open ground outside its walls and Egyptian ships lying at the harbour for the vizier to reach when the fight was lost.",
   levels: {
     primary: {
@@ -1519,7 +1519,8 @@ export const montgisard1177: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["Jerusalem", "Ayyubid Sultanate"],
   figures: ["baldwin_iv", "saladin"],
-  note: "The day 25 November 1177 is printed by the battle narrative, which also places the field between Ramla and Yibna and says Montgisard is possibly Gezer. The chronology dates the fight to 1177, names Montgisard, and calls Baldwin the Leper King. It says Saladin was surprised. The battle narrative hedges that point, so the surprise is not stated as fact. No modern town is given by both pages.",
+  note: "The day 25 November 1177 is printed by the battle narrative, which also places the field between Ramla and Yibna and says Montgisard is possibly Gezer. The chronology dates the fight to 1177, names Montgisard, and calls Baldwin the Leper King. It says Saladin was surprised. The battle narrative hedges that point, so the surprise is not stated as fact. Yibna and Gezer are on the battle narrative only. A separate account has Baldwin’s men leave Ascalon and meet Saladin at Montgisard, near Ramla. The year list does not name Ascalon or Ramla.",
+  mapNote: "In 1177 Baldwin’s men left Ascalon and defeated Saladin near Ramla, so the campaign runs from Ascalon to Ramla.",
   levels: {
     primary: {
       cause: "In 1177 Saladin brought his army against the kingdom of Jerusalem, where Baldwin IV was king.",
@@ -1849,8 +1850,8 @@ export const alnwick1174: EraEvent = {
   fronts: ["british_isles"],
   countries: ["Scotland", "England"],
   figures: ["william_the_lion", "henry_ii"],
-  note: "The battle narrative dates the capture to 13 July 1174 and says Ranulf de Glanvill led the English party. The year list says English king Henry II captured William at Alnwick and released him when he recognised Henry’s authority. The July day and Ranulf’s name are not in both. The Treaty of Falaise, and the road home through Newcastle, are named in the battle narrative only.",
-  mapNote: "Alnwick is the town where William the Lion was captured in 1174, so the point sits on that town.",
+  note: "The battle narrative dates the capture to 13 July 1174 and says Ranulf de Glanvill led the English party. The year list says English king Henry II captured William at Alnwick and released him when he recognised Henry’s authority. The July day and Ranulf’s name are not in both. The Treaty of Falaise is named in the battle narrative only. William of Newburgh has the English nobles assemble at Newcastle-upon-Tyne, march on until Alnwick castle is in sight, and return to Newcastle.",
+  mapNote: "In 1174 an English party left Newcastle and reached Alnwick, where William the Lion was captured.",
   levels: {
     primary: {
       cause: "William the Lion, king of Scotland, and Henry II, king of England, were the rulers whose men met at Alnwick.",

@@ -770,18 +770,34 @@ const toledo1085Point = battlePoint(
   toledo1085.sources,
 );
 
-const alnwick1174Point = battlePoint(
-  'alnwick_1174_place',
-  'Alnwick',
-  'alnwick_1174',
-  '1174',
-  'England',
-  'In 1174 William the Lion was captured at Alnwick and later released after he accepted Henry II’s authority.',
-  55.4133398,
-  -1.7072354,
-  'land',
-  alnwick1174.sources,
-);
+const alnwick1174Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'alnwick_1174_place',
+    name: 'Newcastle to Alnwick',
+    from: '1174',
+    to: '1174',
+    domain: 'land',
+    routeKind: 'march',
+    mover: 'England',
+    summary:
+      'In 1174 an English party left Newcastle, reached Alnwick, and captured William the Lion.',
+    waypoints: [
+      { name: 'Newcastle', lat: 54.9738474, lng: -1.6131572 },
+      { name: 'Alnwick', lat: 55.4133398, lng: -1.7072354 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Alnwick_(1174)', publisher: 'Wikipedia' },
+      {
+        url: 'https://sourcebooks.fordham.edu/basis/williamofnewburgh-two.asp',
+        publisher: 'Fordham University',
+      },
+    ],
+  },
+  links: [
+    { lineId: 'alnwick_1174_place', eventId: 'alnwick_1174', at: 0 },
+    { lineId: 'alnwick_1174_place', eventId: 'alnwick_1174', at: 1 },
+  ],
+};
 
 const jerusalem1229Point = battlePoint(
   'jerusalem_1229_place',
@@ -822,18 +838,61 @@ const baghdad1258Point = battlePoint(
   baghdad1258.sources,
 );
 
-const askalon1099Point = battlePoint(
-  'askalon_1099_place',
-  'Ascalon',
-  'askalon_1099',
-  '1099',
-  'Crusaders',
-  "In August 1099 the Crusader army under Godfrey of Bouillon defeated the Fatimid force sent from Egypt outside Ascalon.",
-  31.6738510,
-  34.5752428,
-  'land',
-  askalon1099.sources,
-);
+const askalon1099Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'askalon_1099_place',
+    name: 'Jerusalem to Ascalon',
+    from: '1099',
+    to: '1099',
+    domain: 'land',
+    routeKind: 'march',
+    mover: 'Crusaders',
+    summary: 'In 1099 the Crusader army left Jerusalem and went on to Ascalon.',
+    waypoints: [
+      { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
+      { name: 'Ascalon', lat: 31.6738510, lng: 34.5752428 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Ascalon', publisher: 'Wikipedia' },
+      {
+        url: 'https://dcc.dickinson.edu/gesta-francorum/10-39-4',
+        publisher: 'Dickinson College Commentaries',
+      },
+    ],
+  },
+  links: [
+    { lineId: 'askalon_1099_place', eventId: 'askalon_1099', at: 0 },
+    { lineId: 'askalon_1099_place', eventId: 'askalon_1099', at: 1 },
+  ],
+};
+
+const montgisard1177March: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'montgisard_1177_place',
+    name: 'Ascalon to Ramla',
+    from: '1177',
+    to: '1177',
+    domain: 'land',
+    routeKind: 'march',
+    mover: 'Jerusalem',
+    summary: 'In 1177 Baldwin’s men left Ascalon and defeated Saladin near Ramla.',
+    waypoints: [
+      { name: 'Ascalon', lat: 31.6738510, lng: 34.5752428 },
+      { name: 'Ramla', lat: 31.9261285, lng: 34.8613250 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Montgisard', publisher: 'Wikipedia' },
+      {
+        url: 'https://www.thoughtco.com/crusades-battle-of-montgisard-2360719',
+        publisher: 'ThoughtCo',
+      },
+    ],
+  },
+  links: [
+    { lineId: 'montgisard_1177_place', eventId: 'montgisard_1177', at: 0 },
+    { lineId: 'montgisard_1177_place', eventId: 'montgisard_1177', at: 1 },
+  ],
+};
 
 const edessa1144Point = battlePoint(
   'edessa_1144_place',
@@ -1615,9 +1674,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Battle of Montgisard',
       monthLabel: '1177',
       events: [montgisard1177],
-      lines: [],
+      lines: [montgisard1177March.line],
       figures: [baldwinIv, saladin],
-      links: [],
+      links: montgisard1177March.links,
     },
     {
       id: 'muret-1213',
