@@ -13812,6 +13812,30 @@
           "publisher": "History.com"
         }
       ]
+    },
+    "worms_1096": {
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rhineland_massacres",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+          "publisher": "Encyclopedia.com"
+        }
+      ]
+    },
+    "dan_no_ura_1185": {
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Dan-no-ura",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+          "publisher": "Encyclopedia.com"
+        }
+      ]
     }
   },
   "lineUpgrades": {
