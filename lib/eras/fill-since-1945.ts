@@ -4555,6 +4555,161 @@ export const melvinZais: EraFigure = {
   ],
 };
 
+export const sadat1981: EraEvent = {
+  id: 'sadat_1981',
+  date: '1981-10-06',
+  precision: 'day',
+  title: 'Islamist gunmen kill Anwar Sadat in Cairo',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Egypt'],
+  figures: ['khalid_islambouli'],
+  note: 'History.com writes Khaled el Islambouli and does not name Cairo. Wikipedia writes Khalid Al-Islambuli and places the victory parade in Cairo on 6 October 1981. The BBC page places the shooting at a military parade in Cairo on that day and does not name the lieutenant. Asyut is on the Wikipedia page only, so no second town is drawn. Hosni Mubarak survived the attack and already has a life, so none is added. Counts of the other dead are not the same, so none is used.',
+  mapNote: 'Cairo, where gunmen killed President Anwar Sadat at a military parade on 6 October 1981.',
+  story: {
+    cause: 'Sadat had made peace with Israel. Islamist extremists wanted him dead.',
+    what: 'On 6 October 1981 gunmen killed him at a parade in Cairo.',
+    consequence: 'The president was dead. A lieutenant had led the squad that shot him.',
+  },
+  levels: {
+    primary: {
+      cause: 'President Anwar Sadat had made peace with Israel, and Islamist extremists treated that settlement as a cause for killing him.',
+      what: 'On 6 October 1981 gunmen opened fire at a military parade in Cairo and killed him. Khalid al-Islambuli, an army lieutenant, led the squad.',
+      consequence: 'Sadat died of the wounds he received in the capital, and the presidency he had held ended that day.',
+    },
+    secondary: {
+      cause: 'Egypt’s ruler had chosen a public settlement with the neighbouring state that his own militants would not forgive. The anger was not a rumour from a distant capital. It sat among men who could wear the uniform of the army he reviewed. A ceremony he meant to attend became the hour they had been waiting for, because the grievance was the peace itself and the man who had signed it.',
+      what: 'The date of the shooting is 6 October 1981, and the ground was a troop review in Cairo. Gunmen in the procession halted before the stand, fired, and threw grenades into the officials gathered there. The lieutenant at their head was Khalid al-Islambuli. President Sadat was among those hit. The parade that was meant to mark an older war became the scene of his murder.',
+      consequence: 'He did not survive the attack. The office of president, which he still held when the procession began, was vacant once his wounds proved fatal. No second city was part of that morning’s assault. The killing was finished in Cairo, and the lieutenant’s squad was the instrument. What the day removed was the man who had made the peace, not a garrison on a frontier.',
+    },
+    university: {
+      cause: 'The quarrel that produced the murder was political, and it had a name: the peace Egypt’s president had concluded with Israel. Islamist militants regarded that bargain as a betrayal, and they did not intend to leave the author of it in office. Anwar Sadat kept appearing before his troops. The men who resolved to kill him were not a crowd in the street. They were soldiers, able to enter a formal review because the army was the institution they already belonged to. By October 1981 the decision to strike during a ceremony was set. The motive is that peace, and the extremists’ choice to answer it with gunfire rather than with another speech.',
+      what: 'Sixth October 1981 is the morning the review in Cairo turned into an assassination. A military parade was under way when the killers, dressed as troops, stopped in front of the officials and opened fire. Grenades were thrown into the stand. Khalid al-Islambuli, a lieutenant, led them. Anwar Sadat, president of Egypt, was shot and did not live through the day. The place of the crime was the capital, at the ceremony held to remember the 1973 war. What the hour contains is that attack, that lieutenant, and the death of the president on the stand.',
+      consequence: 'Survival was not the result. Sadat died of the shooting, and the presidency he occupied ended with him. The assault did not travel on to a second town that morning. Cairo was the whole of the ground. The squad the lieutenant had led was broken up after the firing, but the political fact of the day was already complete: the man who had made peace with Israel was dead, killed at his own parade. Later holders of the office are another chapter. This day closes on the murder in the capital.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Assassination_of_Anwar_Sadat', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-middle-east-57672706', publisher: 'BBC' },
+    { url: 'https://www.history.com/this-day-in-history/october-6/the-president-of-egypt-is-assassinated', publisher: 'History.com' },
+  ],
+};
+
+export const khalidIslambouli: EraFigure = {
+  id: 'khalid_islambouli',
+  name: 'Khalid al-Islambuli',
+  role: 'lieutenant',
+  country: 'Egypt',
+  allegiance: 'Egypt',
+  note: 'Wikipedia writes Khalid Al-Islambuli and calls him the leader of the assassination squad, a lieutenant whose cell the September roundup missed. History.com writes Khaled el Islambouli, a lieutenant in the Egyptian army who led the terrorists at the reviewing stand. The spellings differ. The life keeps the lieutenant, the leadership of the squad, and the killing of Anwar Sadat on 6 October 1981. Cairo is not named on the History.com page, so the life does not place him in that city by that page alone.',
+  bio: {
+    primary: 'Khalid al-Islambuli, a lieutenant in the Egyptian army, led the squad that shot President Anwar Sadat dead on 6 October 1981.',
+    secondary: 'Islambuli was the army lieutenant at the head of the men who killed Anwar Sadat. On 6 October 1981 they struck during a review of troops, firing and throwing grenades from a vehicle that had joined the procession. He is the officer named as their leader. The president died of the attack. The life is that command of the squad, on that October day, and the murder it carried out.',
+    university: 'His part is the leadership of the assassination squad, not a courtroom that came afterwards. Khalid al-Islambuli was a lieutenant in the Egyptian army. On 6 October 1981 he led the men who halted before the reviewing stand, fired into the officials, and threw grenades. Anwar Sadat, the president, was killed by that attack. The rank, the leadership of the squad, and the October day are the facts the life will keep. What it bears is the officer who commanded those gunmen when the president was shot dead at the review.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Assassination_of_Anwar_Sadat', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/october-6/the-president-of-egypt-is-assassinated', publisher: 'History.com' },
+  ],
+};
+
+export const manila1986: EraEvent = {
+  id: 'manila_1986',
+  date: '1986-02-25',
+  precision: 'day',
+  title: 'Ferdinand Marcos flees Manila',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Philippines'],
+  figures: ['ferdinand_marcos'],
+  note: 'History.com says United States helicopters lifted Marcos, his wife, and their entourage from the presidential palace in Manila on 25 February, in the paragraph that dates the election to 7 February 1986, and that they fled to Hawaii. The BBC page of 25 February 2011 says that on 25 February he fled the country, and that the protests had blocked Manila’s main avenue. It does not describe the aircraft. Wikipedia’s helicopters on 24 February are a defecting Philippine squadron flying toward Camp Crame, not the departure. Hawaii as the place of exile is in the Wikipedia account and in the History.com sentence. EDSA is an avenue inside Manila, not a second town.',
+  mapNote: 'Manila, where Ferdinand Marcos fled the presidential palace on 25 February 1986 and went into exile in Hawaii.',
+  story: {
+    cause: 'A disputed election had brought huge crowds into the streets of Manila.',
+    what: 'On 25 February 1986 Ferdinand Marcos fled the presidential palace.',
+    consequence: 'His long rule ended. He left the Philippines for exile.',
+  },
+  levels: {
+    primary: {
+      cause: 'Ferdinand Marcos had claimed victory in a snap election that observers called fraudulent, and vast demonstrations filled Manila against him.',
+      what: 'On 25 February 1986 he fled the presidential palace in Manila and went into exile in Hawaii.',
+      consequence: 'The dictatorship that had lasted two decades was over, and Marcos did not return to the palace he had left.',
+    },
+    secondary: {
+      cause: 'Years of authoritarian rule, and a vote that independent observers refused to trust, had already emptied the regime of consent. Soldiers were defecting. Cardinals and ordinary families stood in the avenue that runs through the capital. The pressure on the president was a multitude in his own city, not an army invading from abroad. Manila was where that multitude had gathered, and it would not go home.',
+      what: 'The departure came on 25 February 1986. Ferdinand Marcos and his family left the presidential palace in Manila and passed into exile in Hawaii. The avenue the crowds had blocked is inside that same capital, and the palace they later entered is there as well. What the day records is the flight of the president. Hawaii received him afterwards. It was not a town the multitude marched toward.',
+      consequence: 'Once he had gone, the dictatorship was finished. Corazon Aquino, widow of the murdered opposition leader, was the figure his opponents had already proclaimed. Marcos did not resume the office. The capital he left remained the scene of the revolt, and the years of personal rule closed on that February day. Exile, not a counter-attack, was how his hold on the Philippines ended.',
+    },
+    university: {
+      cause: 'What collapsed in the capital was a presidency that had already lost the belief of the streets. Ferdinand Marcos had governed the Philippines for twenty years, much of that time under martial law, and a snap poll in February 1986 did not restore his authority. Observers charged the count with fraud. His opponent’s supporters hailed her instead, and large parts of the armed forces crossed over. The demonstrations that followed were enormous, and they sat down in Manila rather than in a provincial camp. Nuns faced tanks. The cause of the flight is that urban rising, joined by soldiers who would no longer fire on it.',
+      what: 'Twenty-five February 1986 is the day the president left. Ferdinand Marcos quit the palace in Manila and went out of the country into exile in Hawaii. The rising that produced the flight had filled the capital’s main avenue for days. It was a departure under the pressure of that crowd, not a campaign that captured a chain of garrisons. The palace stood in Manila. He left from there. No second Philippine city is required to tell the act, and the exile that received him lay across the ocean rather than in the next town of a march.',
+      consequence: 'Personal rule did not survive the departure. The woman the opposition had proclaimed, Corazon Aquino, stood as the successor the crowds had wanted, and Marcos did not come back to reclaim the rooms he had quit. Twenty years of concentrating power in one household ended in a flight from the capital. The avenue in Manila, which the multitude had held, became the memory of how a dictatorship was pushed out without a pitched battle between armies. Exile was the president’s last act in office. The Philippines he left were no longer his to command.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/People_Power_Revolution', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-asia-pacific-12567320', publisher: 'BBC' },
+    { url: 'https://www.history.com/this-day-in-history/december-30/marcos-inaugurated', publisher: 'History.com' },
+  ],
+};
+
+export const ferdinandMarcos: EraFigure = {
+  id: 'ferdinand_marcos',
+  name: 'Ferdinand Marcos',
+  role: 'president',
+  country: 'Philippines',
+  allegiance: 'Philippines',
+  note: 'The life uses the flight of 25 February 1986. History.com names the palace in Manila and Hawaii. The BBC names the day he fled and the protests in Manila. Wikipedia places the demonstrations mostly in Metro Manila through 25 February 1986 and says he fled to exile in Hawaii. The helicopter that carried him is on the History.com page and is not the departure in the BBC account, so the life does not treat that aircraft as agreed.',
+  bio: {
+    primary: 'Ferdinand Marcos was president of the Philippines when, on 25 February 1986, he fled the palace in Manila and left the country.',
+    secondary: 'Marcos had ruled the Philippines for twenty years when crowds and defecting soldiers made Manila impossible to hold. On 25 February 1986 he left the presidential palace in Manila with his family and passed into exile in Hawaii. The avenue the multitude had occupied is in that capital. He is the president whose departure ended the dictatorship. Exile, not a return to the palace, is how the day closed for him.',
+    university: 'The life is the flight from the capital, not the fortune he was later said to have taken and not a courtroom after his death. Ferdinand Marcos had been president since the middle of the 1960s, and by February 1986 a disputed election and a rising in Manila had stripped his rule of support inside the armed forces. On 25 February he left the palace and went into exile in Hawaii. The city of that departure is Manila. He did not resume the office. Twenty years of personal government ended when the president quit the capital rather than face the crowd that had refused to leave its avenue.',
+  },
+  sources: [
+    { url: 'https://www.history.com/this-day-in-history/december-30/marcos-inaugurated', publisher: 'History.com' },
+    { url: 'https://www.bbc.com/news/world-asia-pacific-12567320', publisher: 'BBC' },
+    { url: 'https://en.wikipedia.org/wiki/People_Power_Revolution', publisher: 'Wikipedia' },
+  ],
+};
+
+export const aden2000: EraEvent = {
+  id: 'aden_2000',
+  date: '2000-10-12',
+  precision: 'day',
+  title: 'Suicide bombers strike USS Cole at Aden',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['United States', 'Yemen'],
+  figures: [],
+  note: 'Wikipedia’s prose says seventeen sailors were killed and thirty-seven injured, and its summary line says 19 deaths including the two attackers. History.com says seventeen sailors were killed and 38 wounded. Seventeen dead is the figure used. The wounded totals are not. Kirk Lippold is named only on the Wikipedia page, so no life is added. Osama bin Laden already has a life. History.com calls the bombers alleged members of his network and says the FBI did not conclusively link the attack to him, so the card does not say he ordered it.',
+  mapNote: 'Aden, the Yemeni port where suicide bombers struck the destroyer USS Cole on 12 October 2000 and killed seventeen sailors.',
+  story: {
+    cause: 'A small craft could reach a warship lying still beside the quay.',
+    what: 'An explosion opened the hull during that morning alongside.',
+    consequence: 'Men of the crew were dead. Al-Qaeda stood behind the bombing.',
+  },
+  levels: {
+    primary: {
+      cause: 'USS Cole, a United States Navy destroyer, had stopped at the Yemeni port of Aden to take on fuel.',
+      what: 'On 12 October 2000 two suicide bombers in a small boat exploded against the ship’s side in that harbour.',
+      consequence: 'Seventeen sailors died in the blast, and the bombing was an al-Qaeda attack on an American warship.',
+    },
+    secondary: {
+      cause: 'The destroyer was not in a battle line. It had come into a southern Arabian harbour for a short refuelling stop, on the way to other duty, and the visit was brief. A craft small enough to look like harbour traffic could close the hull if no one turned it away. Aden was the port. The opportunity was the ship lying still beside the fuel quay, with only a few hours planned on the berth.',
+      what: 'Local time on 12 October 2000 is when the blast came. A motorised dinghy packed with explosives reached the port side of USS Cole and detonated. The United States warship was holed. Two suicide attackers died in their own craft. Seventeen sailors of the ship’s company were killed. The harbour was Aden, in Yemen. What had been a routine fuel stop became a bombing in the roads of that port.',
+      consequence: 'Seventeen sailors were dead, and the destroyer, though holed, remained afloat. Al-Qaeda is the network named for the bombing in the harbour. No column of fighters marched inland from the port after the blast. The harm of the day was done at the berth, against the crew of an American warship that had come only to fill its tanks. Aden stayed the place of the attack.',
+    },
+    university: {
+      cause: 'Nothing in a desert march explains a hole blown in a destroyer at a fuel berth. USS Cole had entered Aden, at the southern tip of the Arabian peninsula, to refill its tanks on a passage toward other American ships. The stop was meant to be short. A boat that could mingle with the small craft already helping a warship to moor was enough of a disguise. The attackers knew the harbour and the hour. The cause is that exposed refuelling call in a Yemeni port, and the decision to turn a dinghy into a bomb against a hull that was not under way.',
+      what: 'The calendar day is 12 October 2000. While the destroyer lay at Aden, two suicide bombers brought a small explosive-laden boat alongside and set it off. The blast tore the port side. Seventeen members of the crew were killed. Al-Qaeda is the organisation named behind the bombing. The harbour of a Yemeni port was the ground, and the warship was the target. What the hour decided was a hole in USS Cole and the deaths of those sailors, not the capture of a town.',
+      consequence: 'The destroyer did not sink, yet seventeen sailors were dead when the flooding was checked. The bombing in Aden harbour was an al-Qaeda suicide attack on a United States warship that had come to refuel. No town inland was taken afterwards. The port was the whole of the ground. Families of the dead later pursued compensation, and investigators kept working, but those later steps are not the result of the morning itself. The day’s result is the crew killed at their berth.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/USS_Cole_bombing', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/october-12/uss-cole-attacked-by-terrorists', publisher: 'History.com' },
+  ],
+};
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -5949,6 +6104,57 @@ const mumbai2008PlaceLinks: EraLink[] = [
   { lineId: 'mumbai_2008_place', eventId: 'mumbai_2008', at: 0 },
 ];
 
+const cairo1981Place: EraLine = {
+  id: 'cairo_1981_place',
+  name: 'Cairo',
+  from: '1981-10-06',
+  to: '1981-10-06',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Islamist gunmen',
+  summary: 'On 6 October 1981 gunmen killed President Anwar Sadat at a military parade in Cairo.',
+  waypoints: [{ name: 'Cairo', lat: 30.0443879, lng: 31.2357257 }],
+  sources: sadat1981.sources,
+};
+
+const cairo1981PlaceLinks: EraLink[] = [
+  { lineId: 'cairo_1981_place', eventId: 'sadat_1981', at: 0 },
+];
+
+const manila1986Place: EraLine = {
+  id: 'manila_1986_place',
+  name: 'Manila',
+  from: '1986-02-25',
+  to: '1986-02-25',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Philippines',
+  summary: 'On 25 February 1986 Ferdinand Marcos fled the presidential palace in Manila and went into exile in Hawaii.',
+  waypoints: [{ name: 'Manila', lat: 14.5904492, lng: 120.9803621 }],
+  sources: manila1986.sources,
+};
+
+const manila1986PlaceLinks: EraLink[] = [
+  { lineId: 'manila_1986_place', eventId: 'manila_1986', at: 0 },
+];
+
+const aden2000Place: EraLine = {
+  id: 'aden_2000_place',
+  name: 'Aden',
+  from: '2000-10-12',
+  to: '2000-10-12',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'al-Qaeda',
+  summary: 'On 12 October 2000 suicide bombers struck USS Cole in Aden harbour and killed seventeen sailors.',
+  waypoints: [{ name: 'Aden', lat: 12.7895850, lng: 45.0285040 }],
+  sources: aden2000.sources,
+};
+
+const aden2000PlaceLinks: EraLink[] = [
+  { lineId: 'aden_2000_place', eventId: 'aden_2000', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -6004,6 +6210,9 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   kentState1970Place,
   derry1972Place,
   mumbai2008Place,
+  cairo1981Place,
+  manila1986Place,
+  aden2000Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -6060,6 +6269,9 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...kentState1970PlaceLinks,
   ...derry1972PlaceLinks,
   ...mumbai2008PlaceLinks,
+  ...cairo1981PlaceLinks,
+  ...manila1986PlaceLinks,
+  ...aden2000PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
