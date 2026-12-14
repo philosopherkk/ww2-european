@@ -4880,3 +4880,175 @@ export const sicilyConquest902: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
 };
+
+
+export const domeOfTheRock691: EraEvent = {
+  id: 'dome_of_the_rock_691',
+  date: '0691',
+  precision: 'year',
+  title: 'The Dome of the Rock is completed in Jerusalem',
+  kind: 'diplomacy',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Jerusalem'],
+  figures: ['abd_al_malik'],
+  note: 'The building page dates Abd al-Malik’s order to 691–692, during the Second Fitna, and it reads an inscription as the year the monument was first completed, 72 AH (691/2). It places the Dome on the Temple Mount in the Old City of Jerusalem. The chronology dates 691 and says the Dome of the Rock in Jerusalem, built by Abd al-Malik ibn Marwan, was completed. The span into 692, the Fitna, the inscription, and the Temple Mount stay out of the year.',
+  mapNote: 'Jerusalem, where the Dome of the Rock was completed in 691 for Abd al-Malik.',
+  story: {
+    cause: 'Abd al-Malik wanted a Muslim shrine in Jerusalem.',
+    what: 'The Dome of the Rock was completed there in 691.',
+    consequence: 'That shrine has marked Jerusalem since the year closed.',
+  },
+  levels: {
+    primary: {
+      cause: 'Abd al-Malik had the Dome of the Rock raised in Jerusalem, and 691 is the year of its completion.',
+      what: 'The Dome of the Rock was finished over the sacred rock inside Jerusalem during 691.',
+      consequence: 'Jerusalem kept the finished shrine, and Abd al-Malik’s name stayed with the work.',
+    },
+    secondary: {
+      cause: 'Older sanctuaries already stood in Jerusalem when a Muslim patron chose to finish a monument upon the rock itself. The year attached to that finish is 691. The work was pressed on until a building whose name is the Dome of the Rock covered the stone, rather than leave it without a Muslim shelter. Nothing smaller than that decision explains why the year is remembered in the city.',
+      what: 'Completion, not a siege and not a coronation, is the deed. During 691 the Dome of the Rock was brought to a finish in Jerusalem for Abd al-Malik. The structure rose over the rock and took the form that still carries his patronage. What the year records is a finished monument, dated to 691, standing in the city under the name he gave the work.',
+      consequence: 'After that finish Jerusalem possessed a Muslim monument on the rock, and the man linked with it is Abd al-Malik. The Dome of the Rock remained the building the year had completed. Later repairs belong to other centuries. What 691 handed the city is the completed shrine and the patron whose order produced it.',
+    },
+    university: {
+      cause: 'Sacred ground in Jerusalem already crowded the rock before any shell was closed over it. A patron with the means to command the work, Abd al-Malik, elected to bring a Muslim edifice to completion there. The chronological anchor is 691. The motive that the year itself will bear is architectural and devotional at once: a finished covering for the rock, undertaken so that a Muslim monument would occupy that ground. No army has to be imagined before the undertaking makes sense.',
+      what: 'The fabric was closed. In 691 the Dome of the Rock reached completion in Jerusalem, the work associated with Abd al-Malik. A sanctuary stood over the stone, and the building took the title by which it is still known. The action is the ending of construction, a patron’s monument finished in that year, not a battle joined outside the walls and not a treaty signed in a hall. Craft, stone, and a date are the content.',
+      consequence: 'The skyline of Jerusalem thereafter included the completed Dome of the Rock, and Abd al-Malik remained the patron joined to 691. Possession of a finished sanctuary, rather than a promise of one, is what the year settled. Later hands might repair the shell. They would be repairing a monument this completion had already given the city. The durable result is that building, on that rock, dated to 691.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Dome_of_the_Rock', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const abdAlMalik: EraFigure = {
+  id: 'abd_al_malik',
+  name: 'Abd al-Malik',
+  role: 'ruler',
+  country: 'Jerusalem',
+  allegiance: 'Jerusalem',
+  note: 'The building page calls him the man whose orders began the Dome during the Second Fitna in 691–692, and the builder named on the inscription. The chronology calls him Abd al-Malik ibn Marwan and says he built the Dome of the Rock in Jerusalem, completed in 691. The Fitna, the patronymic, and the inscription stay out of the life.',
+  bio: {
+    primary: 'Abd al-Malik is the patron for whom the Dome of the Rock in Jerusalem was completed in 691.',
+    secondary: 'Abd al-Malik is remembered here for one building. In 691 the Dome of the Rock was completed in Jerusalem, and he is the man the reports join to that finish. The life is the patron and the shrine, not a reign told year by year. Jerusalem holds the monument. He holds the credit for its completion in that year.',
+    university: 'The figure these reports will both carry is Abd al-Malik, and the deed they will both give him is the Dome of the Rock. Jerusalem is the city, and 691 is the year of completion. No battle is attached to the life, and no second city. What remains is the patron whose monument was finished on the rock in Jerusalem in 691, and the building that still bears the association with his name.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Dome_of_the_Rock', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const lateran649: EraEvent = {
+  id: 'lateran_649',
+  date: '0649',
+  precision: 'year',
+  title: 'Pope Martin condemns Monothelitism at the Lateran',
+  kind: 'diplomacy',
+  fronts: ['italy'],
+  countries: ['Rome'],
+  figures: ['martin_i'],
+  note: 'The council page holds the synod of 649 in the Basilica of St John Lateran, to condemn Monothelitism, and a caption places that basilica in medieval Rome. It also names Maximus the Confessor beside Pope Martin I. The chronology dates 649, calls the meeting the Lateran Synod in Rome, and says Pope Martin I condemned Monothelitism as heretical. The basilica’s full dedication, Maximus, and the word heretical stay out of the year.',
+  mapNote: 'Rome, where Pope Martin I held the Lateran synod of 649 and condemned Monothelitism.',
+  story: {
+    cause: 'A quarrel over Christ’s nature divided the churches.',
+    what: 'Pope Martin held a Lateran synod at Rome in 649.',
+    consequence: 'That Roman synod condemned the teaching called Monothelitism.',
+  },
+  levels: {
+    primary: {
+      cause: 'Pope Martin I summoned a synod to the Lateran in Rome against Monothelitism.',
+      what: 'In 649 the Lateran synod condemned Monothelitism before the bishops gathered at Rome.',
+      consequence: 'Rome’s Lateran had rejected that teaching, and Martin’s synod of 649 stood.',
+    },
+    secondary: {
+      cause: 'Eastern teaching about the person of Christ had reached a point where Rome would not stay silent. Pope Martin I brought bishops to the Lateran, inside the city, so that Monothelitism could be faced in public. The year of that gathering is 649. A doctrine, a pope, and a Roman meeting-place are what opened the session.',
+      what: 'The synod did what it had been called to do. At the Lateran in Rome, in 649, Monothelitism was condemned. Pope Martin I presided over a censure, not over a battlefield. The bishops’ answer was a rejection of that teaching. What the year keeps is the condemnation issued in the city.',
+      consequence: 'Once the censure had been spoken, Monothelitism stood condemned by the Lateran synod of 649. Rome, through Pope Martin I, had given its answer. The result is a rejected doctrine and a pope whose name belongs with the meeting. Later trials of the man are another season. This year ends with the condemnation.',
+    },
+    university: {
+      cause: 'Christological argument had split churches that still claimed one faith. Monothelitism was the formula under challenge, and Pope Martin I was the bishop who would not leave it unanswered. He assembled a synod at the Lateran in Rome. The year is 649. The cause is institutional: a disputed account of Christ, a Roman see prepared to judge it, and a pope willing to put that judgement into a formal session rather than into a letter alone.',
+      what: 'Judgement was delivered in the session. The Lateran synod of 649 condemned Monothelitism, with Pope Martin I at its head, and the place of the condemnation was Rome. No city was stormed. The instrument was an assembly of bishops and a spoken rejection. What the meeting produced is a censure attached to that year, that pope, and that Roman church. The teaching under the ban is Monothelitism.',
+      consequence: 'The doctrinal result is a condemnation that Rome could cite. Monothelitism had been rejected at the Lateran in 649, and Pope Martin I was the pontiff of the synod. Authority in the argument shifted towards the see that had hosted the meeting. The year does not have to narrate the pope’s later captivity before its own result is clear. What 649 settled is the Lateran censure, given in Rome, against that teaching.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Lateran_Council_of_649', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const martinI: EraFigure = {
+  id: 'martin_i',
+  name: 'Pope Martin I',
+  role: 'pope',
+  country: 'Rome',
+  allegiance: 'Rome',
+  note: 'The council page names Pope Martin I among those who took part, and it says he was later abducted and tried. The chronology says that in 649 he condemned Monothelitism at the Lateran Synod in Rome, and it calls the doctrine heretical. The abduction and the word heretical stay out of the life.',
+  bio: {
+    primary: 'Pope Martin I held the Lateran synod at Rome in 649 and condemned Monothelitism.',
+    secondary: 'Pope Martin I is the bishop who brought the Lateran synod together at Rome in 649. The life is that meeting and the condemnation of Monothelitism which it issued. He stands as the pope of the censure, not as a general and not as a king. Rome is the city, the Lateran is the church, and 649 is the year.',
+    university: 'The pontiff these reports share is Pope Martin I. In 649 he held a synod at the Lateran in Rome, and the synod condemned Monothelitism. The life does not reach past that condemnation. It is the pope who put a disputed teaching before an assembly in Rome and who is remembered for the censure the assembly gave. The year, the city, and the doctrine are the whole of the life.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Lateran_Council_of_649', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const olgaConstantinople957: EraEvent = {
+  id: 'olga_constantinople_957',
+  date: '0957',
+  precision: 'year',
+  title: 'Olga of Kiev is baptised in Constantinople',
+  kind: 'diplomacy',
+  fronts: ['eastern_europe', 'anatolia_and_levant'],
+  countries: ['Kiev', 'Constantinople'],
+  figures: ['olga_of_kiev'],
+  note: 'The princess’s page says Church Slavonic sources place her baptism in Constantinople in 957, and it adds that Byzantine sources make her a Christian before that visit, with a possible earlier rite in Kiev. The chronology dates 957, calls her the widow of Prince Igor of Kiev and regent for their son Svyatoslav, and says she was baptised in Constantinople. The earlier rite, the widowhood, the regency, the son’s name, and the Byzantine disagreement stay out of the year.',
+  mapNote: 'Constantinople, where Olga of Kiev was baptised in 957.',
+  story: {
+    cause: 'Olga of Kiev sought Christian baptism in the east.',
+    what: 'In 957 she was baptised at Constantinople itself.',
+    consequence: 'A ruler from Kiev had entered the Christian faith.',
+  },
+  levels: {
+    primary: {
+      cause: 'Olga of Kiev received Christian baptism in the city of Constantinople during 957.',
+      what: 'The rite was performed at Constantinople in 957, and Olga of Kiev was the woman baptised.',
+      consequence: 'After 957 Olga of Kiev was a Christian, baptised in the city of Constantinople.',
+    },
+    secondary: {
+      cause: 'A princess whose power lay in Kiev came to a distant city for a religious change. The city was Constantinople. The year was 957. Olga of Kiev is the woman the reports name. The cause is her arrival at that city in order to pass into the Christian faith, not a campaign and not a treaty about trade.',
+      what: 'Baptism is the act. In 957 Olga of Kiev was baptised in Constantinople. Water and a new allegiance, rather than a sword, are what the year contains. The woman from Kiev became a Christian in that city. Constantinople alone is where the rite is placed.',
+      consequence: 'Once the rite was done, Olga of Kiev could be spoken of as a Christian, and Constantinople was the place of that change in 957. The faith she had entered was the faith of the city that had baptised her. What the year leaves is a baptised princess and the city of the baptism.',
+    },
+    university: {
+      cause: 'Religious allegiance in the north was still open when a woman who ruled from Kiev presented herself for baptism. Olga of Kiev is that woman. Constantinople is the city that received her. The year kept for the rite is 957. The cause is personal and political together: a northern ruler seeking Christian initiation in that city, rather than a war fought along a river. No army has to march before the purpose of the year is plain.',
+      what: 'Initiation took place in the city. Olga of Kiev was baptised at Constantinople in 957, and the baptism is the whole of the action. The day is not told as a siege or a coronation. It is told as a rite: a woman from Kiev received into the Christian faith inside Constantinople. The name, the city, and the year are the event.',
+      consequence: 'A Christian princess is the result the year will bear. Olga of Kiev left the rite of 957 as one who had been baptised, and Constantinople remained the city of that baptism. Northern rule and imperial religion had touched in a single ceremony. Later conversions of her people are another generation. What 957 settled is her own passage into the faith, accomplished in that city.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Olga_of_Kiev', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const olgaOfKiev: EraFigure = {
+  id: 'olga_of_kiev',
+  name: 'Olga of Kiev',
+  role: 'ruler',
+  country: 'Kiev',
+  allegiance: 'Kiev',
+  note: 'The princess’s page reports a Church Slavonic baptism in Constantinople in 957 and a Byzantine reading that she was already Christian. The chronology calls her the widow of Prince Igor and regent for Svyatoslav, and it dates the Constantinople baptism to 957. The life keeps the baptism, the city, and the year.',
+  bio: {
+    primary: 'Olga of Kiev was baptised in the city of Constantinople in the year 957.',
+    secondary: 'Olga of Kiev is the ruler whose baptism the reports place in Constantinople in 957. The life is that rite and that city. She came from Kiev and was received into the Christian faith there during that year. No battle is attached to her, and no second town.',
+    university: 'The woman these reports share is Olga of Kiev. In 957 she was baptised in Constantinople, and the life does not reach past that baptism. It is the ruler from Kiev who received Christian initiation in that city, and who is remembered for the rite dated to that year. The city and the faith are the whole of what the two reports give her.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Olga_of_Kiev', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};

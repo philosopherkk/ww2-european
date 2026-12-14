@@ -162,6 +162,12 @@ import {
   pepinKing751,
   pepinTheShort,
   sicilyConquest902,
+  domeOfTheRock691,
+  abdAlMalik,
+  lateran649,
+  martinI,
+  olgaConstantinople957,
+  olgaOfKiev,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -2291,6 +2297,75 @@ const roundEightyThree: EraEpisode = {
   links: [],
 };
 
+const domeOfTheRock691Place: EraLine = {
+  id: 'dome_of_the_rock_691_place',
+  name: 'Jerusalem',
+  from: '0691',
+  to: '0691',
+  domain: 'land',
+  mover: 'Jerusalem',
+  routeKind: 'site',
+  summary: 'In 691 the Dome of the Rock was completed in Jerusalem for Abd al-Malik.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: domeOfTheRock691.sources,
+};
+
+const roundEightyFour: EraEpisode = {
+  id: 'dome-691',
+  title: 'The Dome of the Rock',
+  monthLabel: 'Year 691',
+  events: [domeOfTheRock691],
+  lines: [domeOfTheRock691Place],
+  figures: [abdAlMalik],
+  links: [{ lineId: 'dome_of_the_rock_691_place', eventId: 'dome_of_the_rock_691', at: 0 }],
+};
+
+const lateran649Place: EraLine = {
+  id: 'lateran_649_place',
+  name: 'Rome',
+  from: '0649',
+  to: '0649',
+  domain: 'land',
+  mover: 'Rome',
+  routeKind: 'site',
+  summary: 'In 649 Pope Martin I condemned Monothelitism at the Lateran synod in Rome.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: lateran649.sources,
+};
+
+const roundEightyFive: EraEpisode = {
+  id: 'lateran-649',
+  title: 'The Lateran synod',
+  monthLabel: 'Year 649',
+  events: [lateran649],
+  lines: [lateran649Place],
+  figures: [martinI],
+  links: [{ lineId: 'lateran_649_place', eventId: 'lateran_649', at: 0 }],
+};
+
+const olgaConstantinople957Place: EraLine = {
+  id: 'olga_constantinople_957_place',
+  name: 'Constantinople',
+  from: '0957',
+  to: '0957',
+  domain: 'land',
+  mover: 'Kiev',
+  routeKind: 'site',
+  summary: 'In 957 Olga of Kiev was baptised in Constantinople.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: olgaConstantinople957.sources,
+};
+
+const roundEightySix: EraEpisode = {
+  id: 'olga-constantinople-957',
+  title: 'Olga is baptised in Constantinople',
+  monthLabel: 'Year 957',
+  events: [olgaConstantinople957],
+  lines: [olgaConstantinople957Place],
+  figures: [olgaOfKiev],
+  links: [{ lineId: 'olga_constantinople_957_place', eventId: 'olga_constantinople_957', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty, roundEightyOne, roundEightyTwo, roundEightyThree] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty, roundEightyOne, roundEightyTwo, roundEightyThree, roundEightyFour, roundEightyFive, roundEightySix] as EraEpisode[],
 };
