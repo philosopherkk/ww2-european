@@ -4607,3 +4607,123 @@ export const alMansur: EraFigure = {
     { url: 'https://www.iranicaonline.org/articles/baghdad/baghdad-iranian-connection-i-pr-mongol/', publisher: 'Encyclopaedia Iranica' },
   ],
 };
+
+export const antioch969: EraEvent = {
+  id: 'antioch_969',
+  date: '0969',
+  precision: 'year',
+  title: 'The Byzantines take Antioch',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire', 'Arabs'],
+  figures: [],
+  note: 'Both date the recovery of Antioch to 969 and say Byzantine forces ended Arab rule there. One dates the siege from November 968 and the fall to 28 October, names the Hamdanid dynasty, and equates the city with modern Antakya. The other says three centuries of Arab rule ended and names no commander and no day. The October day, the Hamdanid name, Antakya, and the count of centuries stay out of the year.',
+  mapNote: 'Antioch, the Syrian city Byzantine forces took back from Arab rule in 969.',
+  levels: {
+    primary: {
+      cause: 'Arab rule still held Antioch when Byzantine forces set out, in 969, to take the Syrian city back.',
+      what: 'The attackers took the city that year. Antioch left Arab hands and returned to the empire that had come for it.',
+      consequence: 'Arab government in Antioch was finished. The Byzantine recovery of the city dates from 969.',
+    },
+    secondary: {
+      cause: 'Antioch had remained an Arab possession along the Syrian coast, beyond the ordinary reach of the imperial court. Commanders in Byzantine service judged 969 the moment to close that distance. Their object was the city itself, a harbour and a stronghold whose loss had left the empire without its old Syrian seat. The operation exists because that seat was still held by others.',
+      what: 'Byzantine soldiers entered Antioch and the Arab tenure ended. The taking was the work of imperial officers acting for the throne, and the city changed masters in 969. Walls that had sheltered an Arab garrison became imperial again. No neighbouring port has to be named before the change of possession is clear. The deed is the recovery of this one city.',
+      consequence: 'Once Antioch was Byzantine, the long Arab hold on that Syrian city was over. Imperial authority stood where another power had stood. The year 969 marks the transfer, a restored possession rather than a raid that gathered plunder and left. Later governors would write of an Antioch inside the empire because this season had put it there.',
+    },
+    university: {
+      cause: 'Strategic value, not a private quarrel, explains why 969 is remembered at Antioch. The empire wanted its Syrian city returned from Arab possession, and Byzantine commanders were the instrument of that wish. A metropolis on the Orontes plain had spent generations outside imperial obedience. Recovering it meant more than a border skirmish: it meant planting the throne’s authority in a place subjects of both powers could name. The year is the season chosen for that restoration.',
+      what: 'What occurred was a capture. Antioch was taken, and Arab rule there ceased. Imperial officers carried the operation through, so the credit sits with the Byzantine side rather than with a nameless crowd. The city, not a camp in open country, is what changed hands. Siegecraft and a final entry belong to the same result: a fortified place compelled to receive its new masters. The military content of 969 is that compulsion and the surrender it produced.',
+      consequence: 'The political map of northern Syria shifted with the city. Antioch, recovered, could again serve as an imperial centre rather than as an Arab stronghold facing the plateau. Byzantine power held it after 969, and Arab power did not. Subsequent campaigns along the same coast rest on that possession. A harbour city had changed sovereigns, and the empire could treat the place as its own once more.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Antioch_(968%E2%80%93969)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const seville913: EraEvent = {
+  id: 'seville_913',
+  date: '0913',
+  precision: 'year',
+  title: 'Abd al-Rahman III takes Seville',
+  kind: 'siege',
+  fronts: ['iberia'],
+  countries: ['Córdoba'],
+  figures: ['abd_al_rahman_iii'],
+  note: 'Both date the taking of Seville to 913 and name Abd al-Rahman III, also written Abd ar-Rahman. One dates the capitulation to 20 December and describes the lords of Seville and Carmona. The other says the capture left him controlling the Iberian Peninsula, a reach the longer telling does not grant for that single city. The December day and that peninsula-wide claim stay out of the year.',
+  mapNote: 'Seville, the Andalusian city that capitulated to Abd al-Rahman III in 913.',
+  levels: {
+    primary: {
+      cause: 'In 913 Abd al-Rahman III, emir of Córdoba, required Seville to accept his authority and sent men to obtain it.',
+      what: 'Seville capitulated. The city that had stood against him yielded, and his officers took possession in 913.',
+      consequence: 'From that surrender Seville belonged with Córdoba. The emir’s hold on the city is the result the year records.',
+    },
+    secondary: {
+      cause: 'Córdoba’s young emir spent the opening of his reign bringing proud Andalusian towns to heel. Seville was among them. In 913 Abd al-Rahman III turned his strength on that city and demanded submission. Local lords had treated the place as their own. The cause of the operation is his refusal to leave so large a city outside the obedience he claimed.',
+      what: 'Resistance at Seville ended in capitulation. The city opened to the emir’s authority during 913, and Córdoba’s men were in possession. What had been a defiant urban lordship became a place governed from the capital. The action is a surrender compelled by force, not a treaty signed between equals and not a battle fought in open country far from the walls.',
+      consequence: 'Seville’s submission enlarged the territory Abd al-Rahman III could actually command. A great Andalusian city had acknowledged the emir, and Córdoba could treat the place as its own. The year 913 keeps that capitulation. Later marches against other strongholds belong to other seasons. What this season settled was the city on the river.',
+    },
+    university: {
+      cause: 'The political problem of 913 was a city that had not yet bowed. Abd al-Rahman III ruled in Córdoba as emir, yet lordship on parchment is not lordship in a walled town. Seville still had men who answered to their own houses. Bringing that city to submission was how a new reign showed it could reach beyond the capital. The cause is that demonstration, dated to 913, and aimed at Seville by name.',
+      what: 'The city gave way. Seville capitulated, and the emir’s authority replaced the local refusal. Officers sent from Córdoba took up the government of the place. Gates that had shut against the capital now opened to his men. No open-field slaughter has to be imagined before the result is clear: a fortified city accepted a master it had been withholding. The military content of the year is that compelled acceptance.',
+      consequence: 'Córdoba’s reach now included Seville. Abd al-Rahman III had turned a reluctant city into a possession of his emirate, and the name of the sovereign could be spoken there without irony. Subsequent governors would collect what the city owed because this year had joined Seville to his rule. The consequence is geographic and dynastic at once: an emir, a surrendered metropolis, and a capital that could point to a new obedience.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Abd_al-Rahman_III', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const justinianConstantinople705: EraEvent = {
+  id: 'justinian_constantinople_705',
+  date: '0705',
+  precision: 'year',
+  title: 'Justinian II retakes Constantinople',
+  kind: 'invasion',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire', 'Bulgaria'],
+  figures: ['justinian_ii'],
+  note: 'Both date 705, name Justinian II, a Bulgarian army, and the capture of Constantinople, after which Leontius and Tiberius were put to death. One gives the spring, a strength of 15,000, entry by a water conduit, and the day 21 August. The other says he beheaded Tiberius III Apsimar and killed Leontius, without a day or a number. The spring, the tally, the conduit, and the August day stay out of the year.',
+  mapNote: 'Constantinople, which Justinian II seized in 705 with the help of a Bulgarian army.',
+  levels: {
+    primary: {
+      cause: 'In 705 Justinian II advanced on Constantinople with a Bulgarian army, set on recovering the throne he had lost.',
+      what: 'He seized the city. Constantinople came into his hands, and he was emperor within its walls again.',
+      consequence: 'Leontius and Tiberius, the men who had ruled while he was away, were put to death after the capture.',
+    },
+    secondary: {
+      cause: 'A deposed emperor does not regain a capital by title alone. Justinian II returned in 705, and a Bulgarian army came with him to the walls of Constantinople. The imperial city was held by others. His purpose was to enter it and to wear the crown again. The cause is that return, an exile turned into an attack on his own former seat.',
+      what: 'Constantinople was seized. Justinian took control of the city, and the throne was his once more. Bulgarian help had brought him to the walls; the capture itself put him inside. The operation of 705 is that taking, a city compelled to accept the man it had driven out. He did not remain a claimant camped beyond the gates.',
+      consequence: 'Power inside the capital changed hands with the capture. Leontius and Tiberius, who had governed during the absence, were put to death once Justinian was master again. The year leaves a restored emperor and two dead rivals. Bulgarian arms had served the entry. What endured was Justinian on the throne he had come to reclaim.',
+    },
+    university: {
+      cause: 'Restoration, not a foreign conquest for its own sake, is the point of 705. Justinian II had been removed from rule, and he meant to have Constantinople back. A Bulgarian army supplied the force that stood before the walls while he pressed the claim. The capital of the empire was the prize, because an emperor without that city is only a wanderer with a title. The cause is his decision to retake the seat of power in that year.',
+      what: 'The city was taken. Justinian seized Constantinople and resumed the imperial office inside it. Bulgarian soldiers had accompanied the attempt, and the result was a capital in his possession rather than a repulse at the rampart. The walls had failed to keep him outside. The deed is a capture followed by a restoration, two halves of one event. Subjects who asked who ruled could again be answered with his name.',
+      consequence: 'The men who had occupied the throne in his absence did not survive the restoration. Leontius and Tiberius were put to death after Constantinople fell to him. A second reign opened on those killings and on the recovered city. Later quarrels with the same Bulgarian allies belong to another season. What 705 bequeaths is Justinian restored, the capital his, and the two displaced rulers dead.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Justinian_II', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const justinianIi: EraFigure = {
+  id: 'justinian_ii',
+  name: 'Justinian II',
+  role: 'ruler',
+  country: 'Byzantine Empire',
+  allegiance: 'Byzantine Empire',
+  note: 'Both name Justinian II, the capture of Constantinople in 705 with a Bulgarian army, and the deaths of Leontius and Tiberius. One adds the spring, 15,000 horsemen, a water conduit, and 21 August. The other says he beheaded Tiberius III Apsimar and killed Leontius. Those extras stay out of the life.',
+  bio: {
+    primary: 'Justinian II regained Constantinople in 705 with a Bulgarian army, and afterwards had Leontius and Tiberius put to death.',
+    secondary: 'Justinian II is the emperor who, in 705, came back to Constantinople with a Bulgarian army and seized the city. He had been driven from the throne. The return put him inside the capital again. Leontius and Tiberius, rulers of the interval, were then put to death. What remains is the restoration of 705 and the deaths of those two men.',
+    university: 'The ruler who recovered his capital in 705 was Justinian II. Exile had taken the crown from him, and a Bulgarian army accompanied the attempt to win it back. Constantinople, the seat he had lost, was seized, and the imperial office was his again inside those walls. Leontius and Tiberius, the men who had governed while he was absent, were put to death once the city was his. A deposed sovereign, a foreign host before the capital, a city taken, and two rivals killed after the restoration: that is the reign’s return in this year. Later defeats against the same allies lie beyond the capture.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Justinian_II', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};

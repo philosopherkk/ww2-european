@@ -153,6 +153,10 @@ import {
   louisIii,
   baghdad762,
   alMansur,
+  antioch969,
+  seville913,
+  justinianConstantinople705,
+  justinianIi,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -2169,6 +2173,75 @@ const roundSeventySeven: EraEpisode = {
   links: [{ lineId: 'baghdad_762_place', eventId: 'baghdad_762', at: 0 }],
 };
 
+const antioch969Place: EraLine = {
+  id: 'antioch_969_place',
+  name: 'Antioch',
+  from: '0969',
+  to: '0969',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  routeKind: 'site',
+  summary: 'In 969 Byzantine forces took Antioch back from Arab rule.',
+  waypoints: [{ name: 'Antioch', lat: 36.2036546, lng: 36.1637648 }],
+  sources: antioch969.sources,
+};
+
+const roundSeventyEight: EraEpisode = {
+  id: 'antioch-969',
+  title: 'The recovery of Antioch',
+  monthLabel: 'Year 969',
+  events: [antioch969],
+  lines: [antioch969Place],
+  figures: [],
+  links: [{ lineId: 'antioch_969_place', eventId: 'antioch_969', at: 0 }],
+};
+
+const seville913Place: EraLine = {
+  id: 'seville_913_place',
+  name: 'Seville',
+  from: '0913',
+  to: '0913',
+  domain: 'land',
+  mover: 'Córdoba',
+  routeKind: 'site',
+  summary: 'In 913 Abd al-Rahman III received the capitulation of Seville.',
+  waypoints: [{ name: 'Seville', lat: 37.3886303, lng: -5.9953403 }],
+  sources: seville913.sources,
+};
+
+const roundSeventyNine: EraEpisode = {
+  id: 'seville-913',
+  title: 'The taking of Seville',
+  monthLabel: 'Year 913',
+  events: [seville913],
+  lines: [seville913Place],
+  figures: [abdAlRahmanIii],
+  links: [{ lineId: 'seville_913_place', eventId: 'seville_913', at: 0 }],
+};
+
+const justinianConstantinople705Place: EraLine = {
+  id: 'justinian_constantinople_705_place',
+  name: 'Constantinople',
+  from: '0705',
+  to: '0705',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  routeKind: 'site',
+  summary: 'In 705 Justinian II seized Constantinople with the help of a Bulgarian army.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: justinianConstantinople705.sources,
+};
+
+const roundEighty: EraEpisode = {
+  id: 'justinian-constantinople-705',
+  title: 'Justinian returns to Constantinople',
+  monthLabel: 'Year 705',
+  events: [justinianConstantinople705],
+  lines: [justinianConstantinople705Place],
+  figures: [justinianIi],
+  links: [{ lineId: 'justinian_constantinople_705_place', eventId: 'justinian_constantinople_705', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty] as EraEpisode[],
 };
