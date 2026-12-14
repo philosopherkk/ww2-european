@@ -14,7 +14,8 @@ import {
 import L from 'leaflet';
 import { ChevronDown, ListTree } from 'lucide-react';
 import { REGION_BY_ID } from '@/lib/regions';
-import type { EraEvent, EraLine, EraLink, EraRouteKind } from '@/lib/eras/types';
+import type { EraEventSummary } from '@/lib/eras/period-summary';
+import type { EraLine, EraLink, EraRouteKind } from '@/lib/eras/types';
 
 /** Colourblind-safe cartographic palette for distinguishing opposing movers in the same view. */
 const MOVER_PALETTE = [
@@ -213,7 +214,7 @@ function EraMap({
 }: {
   lines: EraLine[];
   links: EraLink[];
-  events?: EraEvent[];
+  events?: EraEventSummary[];
   activeEventId: string | null;
   yearEventIds: string[];
   extent: EraMapExtent;
@@ -242,7 +243,7 @@ function EraMap({
         );
         const linkedEvents = linkedEventIds
           .map((id) => eventById.get(id))
-          .filter((ev): ev is EraEvent => Boolean(ev));
+          .filter((ev): ev is EraEventSummary => Boolean(ev));
         let arrowPos: [number, number] | null = null;
         let arrowDeg = 0;
         if (routeKind === 'march' && renderPath.length >= 2) {

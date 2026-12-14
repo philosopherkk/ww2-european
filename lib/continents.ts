@@ -1,6 +1,6 @@
 import type { CampaignEventLink } from '@/lib/data/campaign-events';
 import type { Front } from '@/lib/data/events-1938-1940';
-import type { EraEvent, EraFront, EraLine, EraLink } from '@/lib/eras/types';
+import type { EraFront, EraLine, EraLink } from '@/lib/eras/types';
 import { REGION_BY_ID, type Region } from '@/lib/regions';
 
 export type LatLng = [number, number];
@@ -96,7 +96,11 @@ function waypointAt(lines: readonly EraLine[], lineId: string, at: number): LatL
   return [waypoint.lat, waypoint.lng];
 }
 
-export function eraCoverage(events: readonly EraEvent[], lines: readonly EraLine[], links: readonly EraLink[]): EraCoverage {
+export function eraCoverage(
+  events: readonly { id: string; fronts: readonly EraFront[] }[],
+  lines: readonly EraLine[],
+  links: readonly EraLink[],
+): EraCoverage {
   const byEvent = new Map(events.map((event) => [event.id, event]));
   const asiaPoints: LatLng[] = [];
   const africaPoints: LatLng[] = [];

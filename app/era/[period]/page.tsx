@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import EraView from '@/components/EraView';
 import { ERA_PERIODS, eraPeriodById, isEraPeriodId } from '@/lib/eras';
+import { chunkForPeriod, summarizePeriod } from '@/lib/eras/period-catalogue';
 
 interface PageProps {
   params: Promise<{ period: string }>;
@@ -27,5 +28,8 @@ export default async function EraPeriodPage({ params }: PageProps) {
   if (!isEraPeriodId(period)) notFound();
   const found = eraPeriodById(period);
   if (!found) notFound();
-  return <EraView key={found.id} period={found} />;
+  const summary = summarizePeriod(found);
+  const initialChunk = chunkForPeriod(found, 0);
+  if (!initialChunk) notFound();
+  return <EraView key={summary.id} summary={summary} initialChunk={initialChunk} />;
 }

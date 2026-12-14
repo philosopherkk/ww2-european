@@ -11,8 +11,20 @@ import StorySteps from '@/components/StorySteps';
 import type { EraMapExtent } from '@/components/EraMap';
 import { africaCamera, asiaCamera, eraCoverage, oceaniaCamera } from '@/lib/continents';
 import { ageChangeFor, ageChangeText, type AgePassage } from '@/lib/eras/age-changes';
-import { eraDateValue, eraKindEmoji, eraKindLabel, eraLongDate, eraYearLabel, eraYearNumber } from '@/lib/eras/format';
-import type { EraEvent, EraFigure, EraLevelText, EraLink, EraPeriod } from '@/lib/eras/types';
+import { eraDateValue, eraKindEmoji, eraKindLabel, eraLongDate, eraYearLabel } from '@/lib/eras/format';
+import {
+  chunkIndexForYear,
+  eraChunkKey,
+  eraEventYear,
+  isEraChunkPayload,
+  type EraChunkPayload,
+  type EraEventAccount,
+  type EraEventSummary,
+  type EraFigureAccount,
+  type EraFigureSummary,
+  type EraPeriodSummary,
+} from '@/lib/eras/period-summary';
+import type { EraLevelText, EraLink, EraSource } from '@/lib/eras/types';
 import {
   bioForLevel,
   isReadingLevel,
@@ -56,9 +68,40 @@ const HEADINGS: Record<ReadingLevel, { cause: string; what: string; consequence:
   },
 };
 
-function eventYear(iso: string): number {
-  const year = eraYearNumber(iso);
-  return Number.isFinite(year) ? year : 0;
+const chunkCache = new Map<string, EraChunkPayload>();
+const chunkInflight = new Map<string, Promise<EraChunkPayload>>();
+
+function loadChunk(periodId: string, chunk: number): Promise<EraChunkPayload> {
+  const key = eraChunkKey(periodId, chunk);
+  const cached = chunkCache.get(key);
+  if (cached) return Promise.resolve(cached);
+  const pending = chunkInflight.get(key);
+  if (pending) return pending;
+  const promise = fetch(`/api/era-period/${periodId}/${chunk}`)
+    .then(async (response) => {
+      if (!response.ok) throw new Error(String(response.status));
+      const body: unknown = await response.json();
+      if (!isEraChunkPayload(body)) throw new Error('payload');
+      chunkCache.set(key, body);
+      return body;
+    })
+    .finally(() => {
+      chunkInflight.delete(key);
+    });
+  chunkInflight.set(key, promise);
+  return promise;
+}
+
+function seedChunks(periodId: string, chunkCount: number, initialChunk: EraChunkPayload): Record<number, EraChunkPayload> {
+  const opening = eraChunkKey(periodId, 0);
+  if (!chunkCache.has(opening)) chunkCache.set(opening, initialChunk);
+  const known: Record<number, EraChunkPayload> = {};
+  for (let index = 0; index < chunkCount; index += 1) {
+    const hit = chunkCache.get(eraChunkKey(periodId, index));
+    if (hit) known[index] = hit;
+  }
+  if (!known[0]) known[0] = initialChunk;
+  return known;
 }
 
 function indexLinks(links: EraLink[], keyOf: (link: EraLink) => string): Map<string, EraLink[]> {
@@ -72,15 +115,21 @@ function indexLinks(links: EraLink[], keyOf: (link: EraLink) => string): Map<str
   return map;
 }
 
-export default function EraView({ period }: { period: EraPeriod }) {
-  const events = useMemo(() => period.episodes.flatMap((item) => item.events), [period]);
-  const lines = useMemo(() => period.episodes.flatMap((item) => item.lines), [period]);
-  const links = useMemo(() => period.episodes.flatMap((item) => item.links), [period]);
-  const figures = useMemo(() => period.episodes.flatMap((item) => item.figures), [period]);
+export default function EraView({
+  summary,
+  initialChunk,
+}: {
+  summary: EraPeriodSummary;
+  initialChunk: EraChunkPayload;
+}) {
+  const events = useMemo(() => summary.episodes.flatMap((item) => item.events), [summary]);
+  const lines = useMemo(() => summary.episodes.flatMap((item) => item.lines), [summary]);
+  const links = useMemo(() => summary.episodes.flatMap((item) => item.links), [summary]);
+  const figures = useMemo(() => summary.episodes.flatMap((item) => item.figures), [summary]);
   const eventsByYear = useMemo(() => {
-    const map = new Map<number, EraEvent[]>();
+    const map = new Map<number, EraEventSummary[]>();
     for (const event of events) {
-      const yearNumber = eventYear(event.date);
+      const yearNumber = eraEventYear(event.date);
       const list = map.get(yearNumber);
       if (list) list.push(event);
       else map.set(yearNumber, [event]);
@@ -90,8 +139,12 @@ export default function EraView({ period }: { period: EraPeriod }) {
   const linksByEvent = useMemo(() => indexLinks(links, (link) => link.eventId), [links]);
   const linksByLine = useMemo(() => indexLinks(links, (link) => link.lineId), [links]);
   const figuresById = useMemo(() => new Map(figures.map((figure) => [figure.id, figure])), [figures]);
+  const [chunks, setChunks] = useState<Record<number, EraChunkPayload>>(() =>
+    seedChunks(summary.id, summary.chunkCount, initialChunk)
+  );
+  const [failedChunks, setFailedChunks] = useState<ReadonlySet<number>>(() => new Set());
   const years = useMemo(() => {
-    const found = new Set(events.map((event) => eventYear(event.date)));
+    const found = new Set(events.map((event) => eraEventYear(event.date)));
     return Array.from(found).sort((a, b) => a - b);
   }, [events]);
   const coverage = useMemo(() => eraCoverage(events, lines, links), [events, lines, links]);
@@ -122,7 +175,11 @@ export default function EraView({ period }: { period: EraPeriod }) {
   const year = years[safeIdx];
   const yearLabel = year != null ? eraYearLabel(year) : '';
   const last = Math.max(years.length - 1, 0);
-  const change = ageChangeFor(period.id);
+  const change = ageChangeFor(summary.id);
+  const activeChunk = year != null ? chunkIndexForYear(summary.yearToChunk, year) : 0;
+  const activePayload = chunks[activeChunk];
+  const chunkReady = activePayload != null;
+  const chunkFailed = failedChunks.has(activeChunk);
   const sliderIndices = useMemo(() => years.map((_, index) => index), [years]);
   const sliderPos = safeIdx;
   const sliderLast = last;
@@ -154,20 +211,34 @@ export default function EraView({ period }: { period: EraPeriod }) {
       ),
     [visibleLines]
   );
+  const visibleLoaded = useMemo(() => {
+    if (!activePayload) return [];
+    return visible.flatMap((event) => {
+      const detail = activePayload.events[event.id];
+      return detail ? [{ ...event, ...detail }] : [];
+    });
+  }, [visible, activePayload]);
   const visibleFigures = useMemo(() => {
+    if (!activePayload) return [];
     const ids = new Set<string>();
     for (const event of visible) {
       for (const id of event.figures) ids.add(id);
     }
-    return figures.filter((figure) => ids.has(figure.id));
-  }, [visible, figures]);
+    const loaded: EraFigureAccount[] = [];
+    for (const figure of figures) {
+      if (!ids.has(figure.id)) continue;
+      const detail = activePayload.figures[figure.id];
+      if (detail) loaded.push({ ...figure, ...detail });
+    }
+    return loaded;
+  }, [visible, figures, activePayload]);
   const heading = useMemo(() => {
     if (visible.length === 1) return visible[0].title;
-    const home = period.episodes.find((item) =>
+    const home = summary.episodes.find((item) =>
       visible.every((event) => item.events.some((candidate) => candidate.id === event.id))
     );
-    return home?.title ?? period.label;
-  }, [visible, period]);
+    return home?.title ?? summary.label;
+  }, [visible, summary]);
 
   const go = useCallback(
     (delta: number) => {
@@ -199,8 +270,12 @@ export default function EraView({ period }: { period: EraPeriod }) {
       if (eventId) {
         const event = events.find((item) => item.id === eventId);
         if (event) {
-          const index = years.indexOf(eventYear(event.date));
+          const index = years.indexOf(eraEventYear(event.date));
           if (index >= 0) setYearIdx(index);
+          void loadChunk(summary.id, chunkIndexForYear(summary.yearToChunk, eraEventYear(event.date))).then(
+            () => undefined,
+            () => undefined
+          );
           setActiveId(eventId);
           setOpenIds([eventId]);
           setFocusFigureId(null);
@@ -212,8 +287,17 @@ export default function EraView({ period }: { period: EraPeriod }) {
           .filter((item) => item.figures.includes(figureId))
           .sort((a, b) => eraDateValue(a.date) - eraDateValue(b.date))[0];
         if (linked) {
-          const index = years.indexOf(eventYear(linked.date));
+          const index = years.indexOf(eraEventYear(linked.date));
           if (index >= 0) setYearIdx(index);
+          void loadChunk(summary.id, chunkIndexForYear(summary.yearToChunk, eraEventYear(linked.date))).then(
+            () => undefined,
+            () => undefined
+          );
+        } else {
+          void loadChunk(summary.id, 0).then(
+            () => undefined,
+            () => undefined
+          );
         }
         setFocusFigureId(figureId);
         pendingScroll.current = `era-figure-${figureId}`;
@@ -222,7 +306,7 @@ export default function EraView({ period }: { period: EraPeriod }) {
       setLevelReady(true);
     }, 0);
     return () => window.clearTimeout(id);
-  }, [events, figures, years]);
+  }, [events, figures, years, summary.id, summary.yearToChunk]);
 
   useEffect(() => {
     if (!levelReady) return;
@@ -238,7 +322,7 @@ export default function EraView({ period }: { period: EraPeriod }) {
     if (!node) return;
     pendingScroll.current = null;
     node.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  }, [year, activeId, focusFigureId, scrollNonce]);
+  }, [year, activeId, focusFigureId, scrollNonce, chunkReady]);
 
   useEffect(() => {
     if (!playing) return;
@@ -284,6 +368,55 @@ export default function EraView({ period }: { period: EraPeriod }) {
     return () => window.removeEventListener('keydown', onKey);
   }, [go]);
 
+  const retryChunk = useCallback(() => {
+    setFailedChunks((prev) => {
+      if (!prev.has(activeChunk)) return prev;
+      const next = new Set(prev);
+      next.delete(activeChunk);
+      return next;
+    });
+  }, [activeChunk]);
+
+  useEffect(() => {
+    if (chunks[activeChunk] || failedChunks.has(activeChunk)) return;
+    let live = true;
+    void loadChunk(summary.id, activeChunk).then(
+      (data) => {
+        if (!live) return;
+        setChunks((prev) => (prev[activeChunk] ? prev : { ...prev, [activeChunk]: data }));
+      },
+      () => {
+        if (!live) return;
+        setFailedChunks((prev) => {
+          if (prev.has(activeChunk)) return prev;
+          const next = new Set(prev);
+          next.add(activeChunk);
+          return next;
+        });
+      }
+    );
+    return () => {
+      live = false;
+    };
+  }, [activeChunk, chunks, failedChunks, summary.id]);
+
+  useEffect(() => {
+    if (!chunks[activeChunk]) return;
+    const nextChunk = activeChunk + 1;
+    if (nextChunk >= summary.chunkCount || chunks[nextChunk]) return;
+    let live = true;
+    void loadChunk(summary.id, nextChunk).then(
+      (data) => {
+        if (!live) return;
+        setChunks((prev) => (prev[nextChunk] ? prev : { ...prev, [nextChunk]: data }));
+      },
+      () => undefined
+    );
+    return () => {
+      live = false;
+    };
+  }, [activeChunk, chunks, summary.chunkCount, summary.id]);
+
   const chooseYear = useCallback((index: number) => {
     setYearIdx(index);
     setExtent('auto');
@@ -296,7 +429,7 @@ export default function EraView({ period }: { period: EraPeriod }) {
 
   const stepStory = useCallback(
     (delta: number) => {
-      const ids = visible.map((event) => event.id);
+      const ids = visibleLoaded.map((event) => event.id);
       if (ids.length === 0) return;
       const current = activeId && ids.includes(activeId) ? ids.indexOf(activeId) : -1;
       const next = Math.min(ids.length - 1, Math.max(0, current + delta));
@@ -309,15 +442,15 @@ export default function EraView({ period }: { period: EraPeriod }) {
         document.getElementById(`era-event-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       }, 0);
     },
-    [visible, activeId]
+    [visibleLoaded, activeId]
   );
-  const storyIndex = activeId ? visible.findIndex((event) => event.id === activeId) : -1;
+  const storyIndex = activeId ? visibleLoaded.findIndex((event) => event.id === activeId) : -1;
 
   const openEvent = useCallback(
     (id: string) => {
       const event = events.find((item) => item.id === id);
       if (event) {
-        const index = years.indexOf(eventYear(event.date));
+        const index = years.indexOf(eraEventYear(event.date));
         if (index >= 0) setYearIdx(index);
       }
       setExtent('auto');
@@ -336,7 +469,7 @@ export default function EraView({ period }: { period: EraPeriod }) {
       .filter((item) => item.figures.includes(id))
       .sort((a, b) => eraDateValue(a.date) - eraDateValue(b.date))[0];
     if (linked) {
-      const index = years.indexOf(eventYear(linked.date));
+      const index = years.indexOf(eraEventYear(linked.date));
       if (index >= 0) setYearIdx(index);
     }
     setExtent('auto');
@@ -363,18 +496,18 @@ export default function EraView({ period }: { period: EraPeriod }) {
             </h1>
             <div className="mt-0.5 flex items-center justify-between gap-2">
               <p className="min-w-0 truncate text-xs leading-snug text-stone-400">
-                {yearLabel || period.label}
+                {yearLabel || summary.label}
                 <span className="text-stone-500"> · </span>
-                {period.label}
+                {summary.label}
               </p>
               <div className="relative flex shrink-0 items-center gap-1.5 xl:hidden">
                 <EraSearch
-                  periodId={period.id}
+                  periodId={summary.id}
                   level={level}
                   onOpenIncident={openEvent}
                   onOpenPerson={openFigure}
                 />
-                <ErasMenu current={`/era/${period.id}`} />
+                <ErasMenu current={`/era/${summary.id}`} />
               </div>
             </div>
           </div>
@@ -403,12 +536,12 @@ export default function EraView({ period }: { period: EraPeriod }) {
           )}
           <div className="relative hidden shrink-0 items-center gap-1.5 xl:flex">
             <EraSearch
-              periodId={period.id}
+              periodId={summary.id}
               level={level}
               onOpenIncident={openEvent}
               onOpenPerson={openFigure}
             />
-            <ErasMenu current={`/era/${period.id}`} />
+            <ErasMenu current={`/era/${summary.id}`} />
           </div>
         </div>
       </header>
@@ -476,7 +609,7 @@ export default function EraView({ period }: { period: EraPeriod }) {
                 max={sliderLast}
                 value={sliderPos}
                 aria-label="Year on the timeline"
-                aria-valuetext={yearLabel || period.label}
+                aria-valuetext={yearLabel || summary.label}
                 onChange={(e) => chooseYear(sliderIndices[Number(e.target.value)] ?? 0)}
                 style={{ '--fill': `${fill}%` } as React.CSSProperties}
                 className="month-slider block w-full"
@@ -568,44 +701,50 @@ export default function EraView({ period }: { period: EraPeriod }) {
           </section>
 
           <div className="flex flex-col gap-3">
-            {level === 'story' && (
-              <StorySteps
-                index={storyIndex}
-                count={visible.length}
-                onBack={() => stepStory(-1)}
-                onNext={() => stepStory(1)}
-              />
-            )}
-            {visible.map((event) => (
-              <EventArticle
-                key={event.id}
-                event={event}
-                level={level}
-                onLevelChange={chooseLevel}
-                open={openIds.includes(event.id)}
-                active={activeId === event.id}
-                figuresById={figuresById}
-                onToggle={() => {
-                  setExtent('auto');
-                  setActiveId(event.id);
-                  setOpenIds((ids) =>
-                    ids.includes(event.id) ? ids.filter((id) => id !== event.id) : [...ids, event.id]
-                  );
-                }}
-              />
-            ))}
-            {visibleFigures.length > 0 && (
-              <section aria-label="People" className="mt-2 flex flex-col gap-3">
-                <h2 className="font-serif text-2xl font-semibold text-stone-900">People</h2>
-                {visibleFigures.map((figure) => (
-                  <FigureArticle
-                    key={figure.id}
-                    figure={figure}
+            {chunkReady ? (
+              <>
+                {level === 'story' && (
+                  <StorySteps
+                    index={storyIndex}
+                    count={visibleLoaded.length}
+                    onBack={() => stepStory(-1)}
+                    onNext={() => stepStory(1)}
+                  />
+                )}
+                {visibleLoaded.map((event) => (
+                  <EventArticle
+                    key={event.id}
+                    event={event}
                     level={level}
-                    active={focusFigureId === figure.id}
+                    onLevelChange={chooseLevel}
+                    open={openIds.includes(event.id)}
+                    active={activeId === event.id}
+                    figuresById={figuresById}
+                    onToggle={() => {
+                      setExtent('auto');
+                      setActiveId(event.id);
+                      setOpenIds((ids) =>
+                        ids.includes(event.id) ? ids.filter((id) => id !== event.id) : [...ids, event.id]
+                      );
+                    }}
                   />
                 ))}
-              </section>
+                {visibleFigures.length > 0 && (
+                  <section aria-label="People" className="mt-2 flex flex-col gap-3">
+                    <h2 className="font-serif text-2xl font-semibold text-stone-900">People</h2>
+                    {visibleFigures.map((figure) => (
+                      <FigureArticle
+                        key={figure.id}
+                        figure={figure}
+                        level={level}
+                        active={focusFigureId === figure.id}
+                      />
+                    ))}
+                  </section>
+                )}
+              </>
+            ) : (
+              <AccountFallback failed={chunkFailed} onRetry={retryChunk} />
             )}
           </div>
         </div>
@@ -632,7 +771,7 @@ function ownStory(story: EraLevelText | undefined): story is EraLevelText {
   return Boolean(story && story.cause.trim() && story.what.trim() && story.consequence.trim());
 }
 
-function eraTier(event: EraEvent, id: ReadingLevel): EraLevelText | null {
+function eraTier(event: EraEventAccount, id: ReadingLevel): EraLevelText | null {
   switch (id) {
     case 'story':
       return ownStory(event.story) ? event.story : null;
@@ -656,12 +795,12 @@ function EventArticle({
   figuresById,
   onToggle,
 }: {
-  event: EraEvent;
+  event: EraEventAccount;
   level: ReadingLevel;
   onLevelChange: (level: ReadingLevel) => void;
   open: boolean;
   active: boolean;
-  figuresById: Map<string, EraFigure>;
+  figuresById: Map<string, EraFigureSummary>;
   onToggle: () => void;
 }) {
   const storyShell = level === 'story';
@@ -772,7 +911,7 @@ function FigureArticle({
   level,
   active,
 }: {
-  figure: EraFigure;
+  figure: EraFigureAccount;
   level: ReadingLevel;
   active: boolean;
 }) {
@@ -956,7 +1095,31 @@ function AgePassageBlock({ passage, level }: { passage: AgePassage; level: Readi
   );
 }
 
-function SourceList({ sources }: { sources: EraEvent['sources'] }) {
+function AccountFallback({ failed, onRetry }: { failed: boolean; onRetry: () => void }) {
+  return (
+    <div
+      aria-live="polite"
+      className="rounded-xl border border-stone-300 bg-white px-4 py-6 text-sm leading-relaxed text-stone-700"
+    >
+      {failed ? (
+        <>
+          <p>This account did not load.</p>
+          <button
+            type="button"
+            onClick={onRetry}
+            className="mt-3 inline-flex h-10 items-center rounded-lg border border-stone-300 bg-white px-3 text-sm font-semibold text-stone-900 hover:bg-stone-100"
+          >
+            Try again
+          </button>
+        </>
+      ) : (
+        <p>Loading this account…</p>
+      )}
+    </div>
+  );
+}
+
+function SourceList({ sources }: { sources: EraSource[] }) {
   if (sources.length === 0) return null;
   return (
     <details className="border-t border-stone-100 pt-3 text-sm text-stone-700">
