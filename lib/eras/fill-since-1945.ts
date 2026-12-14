@@ -4710,6 +4710,178 @@ export const aden2000: EraEvent = {
     { url: 'https://www.history.com/this-day-in-history/october-12/uss-cole-attacked-by-terrorists', publisher: 'History.com' },
   ],
 };
+
+export const prague1989: EraEvent = {
+  id: 'prague_1989',
+  date: '1989-11-17',
+  precision: 'day',
+  title: 'The Velvet Revolution begins in Prague',
+  kind: 'rising',
+  fronts: ['eastern_europe'],
+  countries: ['Czechoslovakia'],
+  figures: ['vaclav_havel'],
+  note: 'Wikipedia says riot police suppressed a student demonstration in Prague on 17 November 1989, International Students’ Day. History.com says students gathered in Prague that day to protest the communist regime, and that police met students in Prague and Bratislava with violence. Bratislava is a parallel student demonstration, not the next town of a march, so the point is Prague. History.com’s count of 500,000 in Wenceslas Square on 20 November is not used. Wikipedia calls Havel a rebel playwright. History.com calls him a writer and the nation’s most famous dissident. Both elect him president on 29 December 1989. A party resignation is dated 24 November in the Wikipedia summary and 28 November on History.com, so neither day is used.',
+  mapNote: 'Prague, where students marched on 17 November 1989, police answered with violence, and the Velvet Revolution began.',
+  story: {
+    cause: 'Communist rule had shut open politics in Czechoslovakia for years. Students chose a march the state itself allowed.',
+    what: 'On 17 November 1989 students filled streets in Prague. Police met that march with violence.',
+    consequence: 'The communist government did not outlast the year. Václav Havel became president on 29 December.',
+  },
+  levels: {
+    primary: {
+      cause: 'A single communist party governed Czechoslovakia and left citizens almost no lawful way to oppose it in public.',
+      what: 'On 17 November 1989 students marched through Prague, and the police met the demonstration with violence.',
+      consequence: 'The rising brought down communist rule, and on 29 December the dissident Václav Havel was elected president.',
+    },
+    secondary: {
+      cause: 'Czechoslovakia had lived for years under a communist party that treated public opposition as a danger to be contained. The students’ date was already printed on the official calendar, the anniversary of a Nazi attack on the university in Prague in 1939. Authorities expected a permitted procession, not a crowd that would turn the anniversary against the party itself. The grievance was that monopoly of power.',
+      what: 'The procession became a confrontation on 17 November 1989. Students took to the avenues of Prague and denounced the government in the open. Police answered with violence rather than let the march pass as a ceremony. That clash in the capital is the opening of the rising later called the Velvet Revolution. The crowd was local, and the city was Prague.',
+      consequence: 'The party that had sent police against the students did not keep its monopoly. Before December closed, communist government in Czechoslovakia had fallen. On 29 December 1989 Václav Havel, the dissident whom the regime had long treated as an enemy, was elected president. An anniversary march had finished as a change of who ruled the country.',
+    },
+    university: {
+      cause: 'What broke in Prague that autumn was a political order, not a line of trenches. A communist party had monopolised authority in Czechoslovakia and had trained citizens to expect punishment for open dissent. The day the students selected was International Students’ Day, fifty years after Nazi forces had attacked the university in the same city. Because the anniversary stood on the permitted calendar, the party could hardly ban the gathering in advance. The risk it misjudged was political: a licensed commemoration could become an indictment of the people who licensed it.',
+      what: 'On 17 November 1989 the commemoration left the script. Students moved through Prague denouncing communist rule, and police met them with violence in the streets of the capital. The force used against a march the state had allowed is what marks the day, more than any slogan shouted at a later rally. From that collision the wider rising took its start. Those weeks are the Velvet Revolution. The ground of the first collision was Prague.',
+      consequence: 'Repression did not restore quiet. The communist hold on Czechoslovakia failed in the weeks after the march, and the government that had depended on it did not survive the year. On 29 December 1989 the dissident Václav Havel was elected president, closing the rising with a change at the head of the state. The anniversary procession had begun as something the party thought it could supervise. It ended with that party out of power and a former opponent in the presidency.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Velvet_Revolution', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/november-17/velvet-revolution-begins-in-czechoslovakia', publisher: 'History.com' },
+  ],
+};
+
+export const vaclavHavel: EraFigure = {
+  id: 'vaclav_havel',
+  name: 'Václav Havel',
+  role: 'president',
+  country: 'Czechoslovakia',
+  allegiance: 'Czechoslovakia',
+  note: 'The life uses the election of 29 December 1989. Wikipedia calls him a rebel playwright and human rights activist, and a dissident leader, elected president of Czechoslovakia that day. History.com calls him a writer and the nation’s most famous dissident, elected president on December 29. The literary job is playwright on one page and writer on the other, so the life says dissident. The 17 November march in Prague is the rising both pages open on.',
+  bio: {
+    primary: 'Václav Havel, a dissident, was elected president of Czechoslovakia on 29 December 1989, after the student rising in Prague.',
+    secondary: 'Havel was the dissident the old regime had treated as an opponent, and the Velvet Revolution made him head of state. On 29 December 1989 he was elected president of Czechoslovakia. The rising that carried him there had opened on 17 November, when students in Prague met police violence. The election placed that long-standing opponent at the head of the state.',
+    university: 'The life is the presidency the rising produced, not a later term in a divided country. Václav Havel had been a dissident under communist rule in Czechoslovakia. When students marched in Prague on 17 November 1989 and police answered with violence, the regime’s hold began to fail. On 29 December he was elected president. The office was the political end of the weeks that began with that march. He is the opponent the revolution placed at the head of the state the party had lost.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Velvet_Revolution', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/november-17/velvet-revolution-begins-in-czechoslovakia', publisher: 'History.com' },
+  ],
+};
+
+export const rabin1995: EraEvent = {
+  id: 'rabin_1995',
+  date: '1995-11-04',
+  precision: 'day',
+  title: 'Yitzhak Rabin is assassinated in Tel Aviv',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Israel'],
+  figures: ['yitzhak_rabin'],
+  note: 'Wikipedia says Yitzhak Rabin, prime minister of Israel, was assassinated on 4 November 1995 at 21:30, at the end of a rally for the Oslo Accords at Kings of Israel Square in Tel Aviv, and names Yigal Amir as the assailant. History.com’s page for 4 November 1995 says he was fatally shot after a peace rally at Tel Aviv’s Kings Square and died in surgery at Ichilov Hospital, shot by Yigal Amir. The hour and the longer square name are Wikipedia’s. Kings Square and the hospital are History.com’s. The city both name is Tel Aviv. Oslo is Wikipedia’s name for the accords. History.com records the 1993 Israeli-Palestinian Declaration of Principles and a 1994 peace with the Palestinians. Amir’s ages and Rabin’s age of 73 are History.com’s and are not used. Amir was a law student, not the commander of a force, so he is not given a life.',
+  mapNote: 'Tel Aviv, where Yigal Amir shot Prime Minister Yitzhak Rabin on 4 November 1995 after a peace rally.',
+  story: {
+    cause: 'Rabin had tied his premiership to peace with the Palestinians. Foes of that peace wanted him gone.',
+    what: 'On 4 November 1995 Yigal Amir shot him in Tel Aviv. The shots came after a peace rally.',
+    consequence: 'Yitzhak Rabin died of the wounds. Israel lost the prime minister at that rally.',
+  },
+  levels: {
+    primary: {
+      cause: 'Yitzhak Rabin, prime minister of Israel, had pursued peace with the Palestinians, and far-right opponents treated that course as a betrayal.',
+      what: 'On 4 November 1995, after a peace rally in Tel Aviv, the law student Yigal Amir shot Rabin, who later died.',
+      consequence: 'The prime minister was dead, killed in Tel Aviv at the end of a rally held for the peace he had championed.',
+    },
+    secondary: {
+      cause: 'The quarrel that ended in gunfire was about land and peace, not about a parade reviewed for its own sake. Rabin had committed Israel to agreements with the Palestinians, and the far right treated those concessions as a surrender. He still appeared in public. A rally called to support the peace put the prime minister where an opponent could reach him on foot.',
+      what: 'The date is 4 November 1995. A peace rally in Tel Aviv had just ended when Yigal Amir, a law student of the far right, shot Yitzhak Rabin. The prime minister was hit as he walked from the rally. He died of those wounds. The city of the murder was Tel Aviv, and the occasion was the gathering held for the peace.',
+      consequence: 'Israel’s prime minister died of the shooting. The peace he had just defended lost the leader who had spoken for it. The killing was finished in Tel Aviv, carried out by one gunman against the minister who had come to stand with the peace. The night stayed in that city.',
+    },
+    university: {
+      cause: 'Rabin’s danger grew inside Israel, among people who rejected the peace he had made with the Palestinians and who were prepared to treat the prime minister as an enemy of the land. Far-right opposition had already framed territorial concession as betrayal. He did not hide. He went to a rally in his country’s main coastal city to stand with the settlement’s supporters. That public hour was the opening his killer used.',
+      what: 'Fourth November 1995 is the night the rally in Tel Aviv turned into an assassination. Yitzhak Rabin, still prime minister, had attended the peace gathering. As it ended, Yigal Amir, a law student linked to the far right, shot him. Rabin died of the wounds. The square where the crowd had cheered the settlement was the scene. What the hour contains is that gunman, that city, and the death of the man who had come to speak.',
+      consequence: 'The office did not protect him. Rabin was dead, and the premiership he had used to pursue peace with the Palestinians was vacant because of a shooting in Tel Aviv. The rally’s purpose died with its principal speaker. Amir’s act was a murder at the close of a political gathering, and the attack did not move on to another town. Later arguments about the settlement belong to other days. This night closes on the killing of the prime minister.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Assassination_of_Yitzhak_Rabin', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/november-4/yitzhak-rabin-assassinated', publisher: 'History.com' },
+  ],
+};
+
+export const yitzhakRabin: EraFigure = {
+  id: 'yitzhak_rabin',
+  name: 'Yitzhak Rabin',
+  role: 'prime minister',
+  country: 'Israel',
+  allegiance: 'Israel',
+  note: 'Both pages name him prime minister of Israel, shot by Yigal Amir in Tel Aviv on 4 November 1995 after a peace rally, and dead of that shooting. Wikipedia places the rally at Kings of Israel Square and calls the accords Oslo. History.com places it at Kings Square and records his 1993 and 1994 agreements with the Palestinians. The life keeps the premiership, the peace, the city, and the death. Earlier wartime commands are not the act both pages give him for this day.',
+  bio: {
+    primary: 'Yitzhak Rabin was prime minister of Israel when Yigal Amir shot him in Tel Aviv on 4 November 1995, and he died of the wounds.',
+    secondary: 'Rabin had led Israel into peace agreements with the Palestinians, and he was still prime minister when he attended a rally for that peace. On 4 November 1995, in Tel Aviv, the law student Yigal Amir shot him. Rabin died. The life is the prime minister who was killed at the close of his own rally, not the earlier wars in which he had commanded troops.',
+    university: 'What this life keeps is the killing, and the office he held when it came. Yitzhak Rabin was prime minister of Israel and the author of a peace with the Palestinians that the far right called a betrayal. On 4 November 1995 he stood at a rally in Tel Aviv for that settlement. Yigal Amir shot him there, and Rabin died of the wounds. The premiership, the peace, and the night in Tel Aviv are the facts the life will carry. Earlier commands in Israel’s wars are another chapter.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Assassination_of_Yitzhak_Rabin', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/november-4/yitzhak-rabin-assassinated', publisher: 'History.com' },
+  ],
+};
+
+export const tonkin1964: EraEvent = {
+  id: 'tonkin_1964',
+  date: '1964-08-02',
+  precision: 'day',
+  title: 'Reported attacks in the Gulf of Tonkin',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['United States', 'North Vietnam'],
+  figures: ['lyndon_johnson'],
+  note: 'Wikipedia dates a clash on 2 August 1964 between a United States destroyer and three North Vietnamese naval vessels, and says that on the night of 4 August two destroyers reported an attack that later investigation found had not happened. The Office of the Historian says Maddox and Turner Joy reported an attack on 2 August and a second on 4 August, and that doubts later emerged about the attack on Turner Joy. The flat denial is Wikipedia’s. The shared point is the doubt, so the second report is not told as a proven fight. Neither page names a coastal town, so no coordinate is copied. The Office of the Historian dates the Gulf of Tonkin Resolution to 7 August. Wikipedia’s caption dates Johnson’s signature to 10 August. Those days are not used. Nixon appears only on the Office of the Historian page.',
+  mapNote: 'The Gulf of Tonkin, where United States destroyers reported North Vietnamese attacks in August 1964.',
+  story: {
+    cause: 'American destroyers were stationed in the Gulf of Tonkin. They sailed close to North Vietnam.',
+    what: 'On 2 August 1964 a clash was reported at sea. A second report followed on 4 August.',
+    consequence: 'Congress then gave President Johnson wide military authority. The reports became his case.',
+  },
+  levels: {
+    primary: {
+      cause: 'United States destroyers, including Maddox and Turner Joy, were on duty in the Gulf of Tonkin off North Vietnam.',
+      what: 'On 2 August 1964 a clash was reported, and on 4 August the ships reported a second attack that was later doubted.',
+      consequence: 'Congress passed the Gulf of Tonkin Resolution, authorising President Lyndon B. Johnson to use force in Southeast Asia.',
+    },
+    secondary: {
+      cause: 'Washington already had warships in the waters off North Vietnam. Two destroyers, Maddox and Turner Joy, were stationed in the Gulf of Tonkin while the United States was deepening its part in the Vietnamese conflict. Their presence was close enough to the coast that a brush with local patrol boats could be read in Washington as an attack on the American flag.',
+      what: 'The first report belongs to 2 August 1964, when a clash was recorded between an American destroyer and North Vietnamese naval craft. On 4 August the destroyers reported a further attack. Doubts about that second report arose afterwards. The two dates belong to the Gulf of Tonkin, and to the claim, sent from the ships, that North Vietnamese forces had fired.',
+      consequence: 'President Lyndon B. Johnson asked Congress for authority, and Congress passed the Gulf of Tonkin Resolution. The measure let him take military steps in Southeast Asia in answer to the reported attacks. Those votes opened the legal door to a larger American war. The ships had not taken a harbour. They had supplied the incident the resolution was built upon.',
+    },
+    university: {
+      cause: 'The crisis grew out of patrols, not out of a declared campaign with a mapped objective. In August 1964 the United States Navy had destroyers in the Gulf of Tonkin, among them Maddox and Turner Joy, operating off North Vietnam while American involvement in the Vietnamese war was still short of a full commitment of ground armies. A hostile meeting at sea, or a report of one, could be carried to Washington as evidence that the other side had fired first. The ships’ station was the cause. The coast they watched was North Vietnam’s.',
+      what: 'Two dates structure the incident. On 2 August 1964 American and North Vietnamese vessels clashed in the gulf. On the night of 4 August the destroyers reported another attack. Later inquiry put that second report in doubt, and the night is remembered as a report rather than as a settled battle. The water both dates name is the gulf. Maddox is the destroyer named for the first encounter, and Turner Joy is named with her for the disputed night.',
+      consequence: 'The political result outgrew the spray of the engagements. Lyndon B. Johnson, president of the United States, sought authority from Congress, and Congress passed the Gulf of Tonkin Resolution, giving him leave to use military measures in Southeast Asia. That vote became the warrant for a wider war. The doubt that later clung to the 4 August report did not stop the resolution. August produced a congressional licence for force, and the gulf remained the water of the reports.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gulf_of_Tonkin_incident', publisher: 'Wikipedia' },
+    { url: 'https://history.state.gov/milestones/1961-1968/gulf-of-tonkin', publisher: 'Office of the Historian' },
+  ],
+};
+
+export const lyndonJohnson: EraFigure = {
+  id: 'lyndon_johnson',
+  name: 'Lyndon B. Johnson',
+  role: 'president',
+  country: 'United States',
+  allegiance: 'United States',
+  note: 'Wikipedia says Congress passed the Gulf of Tonkin Resolution and thereby granted President Lyndon B. Johnson authority to assist any Southeast Asian country considered jeopardised by communist aggression. The Office of the Historian says he requested permission to increase the American military presence, and that on 7 August 1964 Congress passed the resolution authorising him to take measures he believed necessary. The 7 August day is on that page only, so the life does not date the vote. The life keeps the president, the resolution, and the authority it gave him after the August reports.',
+  bio: {
+    primary: 'Lyndon B. Johnson was president when Congress, after the Gulf of Tonkin reports in August 1964, gave him authority to use force in Southeast Asia.',
+    secondary: 'Johnson was president of the United States during the August 1964 reports from the Gulf of Tonkin. Destroyers had reported fire from North Vietnamese forces, including a second report that was later doubted. He asked Congress for authority, and Congress passed the Gulf of Tonkin Resolution in his name. The life is that request and the authority the resolution gave him.',
+    university: 'The life is the authority he drew from Congress, after reports whose second night was later doubted. Lyndon B. Johnson was president in August 1964, when American destroyers in the Gulf of Tonkin reported attacks by North Vietnamese forces. A further report, on 4 August, later drew doubt. He still sought a free hand, and Congress answered with the Gulf of Tonkin Resolution, authorising military measures in Southeast Asia. That resolution is the act attached to his name. The ships’ patrol is the occasion. The vote is the deed.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gulf_of_Tonkin_incident', publisher: 'Wikipedia' },
+    { url: 'https://history.state.gov/milestones/1961-1968/gulf-of-tonkin', publisher: 'Office of the Historian' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -6155,6 +6327,40 @@ const aden2000PlaceLinks: EraLink[] = [
   { lineId: 'aden_2000_place', eventId: 'aden_2000', at: 0 },
 ];
 
+const prague1989Place: EraLine = {
+  id: 'prague_1989_place',
+  name: 'Prague',
+  from: '1989-11-17',
+  to: '1989-11-17',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Czechoslovak students',
+  summary: 'On 17 November 1989 students marched in Prague, police met them with violence, and the Velvet Revolution began.',
+  waypoints: [{ name: 'Prague', lat: 50.0874654, lng: 14.4212535 }],
+  sources: prague1989.sources,
+};
+
+const prague1989PlaceLinks: EraLink[] = [
+  { lineId: 'prague_1989_place', eventId: 'prague_1989', at: 0 },
+];
+
+const telAviv1995Place: EraLine = {
+  id: 'tel_aviv_1995_place',
+  name: 'Tel Aviv',
+  from: '1995-11-04',
+  to: '1995-11-04',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Yigal Amir',
+  summary: 'On 4 November 1995 Yigal Amir shot Prime Minister Yitzhak Rabin in Tel Aviv after a peace rally, and Rabin died.',
+  waypoints: [{ name: 'Tel Aviv', lat: 32.0878132, lng: 34.7849936 }],
+  sources: rabin1995.sources,
+};
+
+const telAviv1995PlaceLinks: EraLink[] = [
+  { lineId: 'tel_aviv_1995_place', eventId: 'rabin_1995', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -6213,6 +6419,8 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   cairo1981Place,
   manila1986Place,
   aden2000Place,
+  prague1989Place,
+  telAviv1995Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -6272,6 +6480,8 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...cairo1981PlaceLinks,
   ...manila1986PlaceLinks,
   ...aden2000PlaceLinks,
+  ...prague1989PlaceLinks,
+  ...telAviv1995PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
