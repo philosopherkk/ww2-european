@@ -417,18 +417,34 @@ const eveshamPoint: { line: EraLine; links: EraEpisode['links'] } = {
   ],
 };
 
-const beneventoPoint = battlePoint(
-  'benevento_1266_place',
-  'Benevento',
-  'benevento_1266',
-  '1266-02-26',
-  'Anjou',
-  'On 26 February 1266 Charles’s army defeated Manfred at Benevento, and Manfred was killed on the field.',
-  41.1295587,
-  14.7824639,
-  'land',
-  benevento1266.sources,
-);
+const beneventoPoint: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'benevento_1266_place',
+    name: 'Capua to Benevento',
+    from: '1266-02',
+    to: '1266-02-26',
+    domain: 'land',
+    routeKind: 'march',
+    mover: 'Anjou',
+    summary:
+      'In February 1266 Charles of Anjou turned Manfred’s position at Capua and defeated him at Benevento.',
+    waypoints: [
+      { name: 'Capua', lat: 41.1079984, lng: 14.2097176 },
+      { name: 'Benevento', lat: 41.1295587, lng: 14.7824639 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Benevento', publisher: 'Wikipedia' },
+      {
+        url: 'https://www.treccani.it/enciclopedia/benevento_(Enciclopedia-Dantesca)/',
+        publisher: 'Treccani',
+      },
+    ],
+  },
+  links: [
+    { lineId: 'benevento_1266_place', eventId: 'benevento_1266', at: 0 },
+    { lineId: 'benevento_1266_place', eventId: 'benevento_1266', at: 1 },
+  ],
+};
 
 const yamenPoint = battlePoint(
   'yamen_1279_place',
@@ -686,18 +702,38 @@ const lincoln1217Point: { line: EraLine; links: EraEpisode['links'] } = {
   ],
 };
 
-const sandwich1217Point = battlePoint(
-  'sandwich_1217_place',
-  'Sandwich',
-  'sandwich_1217',
-  '1217',
-  'England',
-  'In 1217 a French fleet was defeated in the naval Battle of Sandwich, and France gave up its claim on England.',
-  51.2752527,
-  1.3408309,
-  'sea',
-  sandwich1217.sources,
-);
+const sandwich1217Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'sandwich_1217_place',
+    name: 'Calais to Sandwich',
+    from: '1217',
+    to: '1217',
+    domain: 'sea',
+    routeKind: 'march',
+    mover: 'France',
+    summary:
+      'In 1217 a French fleet set out from Calais and was defeated off Sandwich.',
+    waypoints: [
+      { name: 'Calais', lat: 50.9524769, lng: 1.8538446 },
+      { name: 'Sandwich', lat: 51.2752527, lng: 1.3408309 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Sandwich_(1217)', publisher: 'Wikipedia' },
+      {
+        url: 'https://www.gutenberg.org/cache/epub/50790/pg50790-images.html',
+        publisher: 'Project Gutenberg',
+      },
+      {
+        url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+        publisher: 'Encyclopedia.com',
+      },
+    ],
+  },
+  links: [
+    { lineId: 'sandwich_1217_place', eventId: 'sandwich_1217', at: 0 },
+    { lineId: 'sandwich_1217_place', eventId: 'sandwich_1217', at: 1 },
+  ],
+};
 
 const acreDamietta1221: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
@@ -1378,6 +1414,28 @@ const sagrajas1086March: { line: EraLine; links: EraEpisode['links'] } = {
   ],
 };
 
+const stiklestad1030Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'stiklestad_1030_place',
+    name: 'Stiklestad',
+    from: '1030',
+    to: '1030',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Norway',
+    summary: 'In 1030 Olaf II was killed at Stiklestad in Norway.',
+    waypoints: [{ name: 'Stiklestad', lat: 63.7960011, lng: 11.5587694 }],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Stiklestad', publisher: 'Wikipedia' },
+      {
+        url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Olaf_(kings_of_Norway)',
+        publisher: 'Encyclopaedia Britannica',
+      },
+    ],
+  },
+  links: [{ lineId: 'stiklestad_1030_place', eventId: 'olaf_ii_1030', at: 0 }],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -2025,9 +2083,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Death of Olaf II',
       monthLabel: '1030',
       events: [olafIi1030],
-      lines: [],
+      lines: [stiklestad1030Point.line],
       figures: [olafIi],
-      links: [],
+      links: stiklestad1030Point.links,
     },
     {
       id: 'macbeth-1040',
