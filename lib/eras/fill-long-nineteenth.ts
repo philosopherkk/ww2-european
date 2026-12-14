@@ -6491,3 +6491,190 @@ export const paris1814Place: EraLine = {
 export const paris1814Links: EraLink[] = [
   { lineId: 'paris_1814_place', eventId: 'paris_1814', at: 0 },
 ];
+
+export const kulm1813: EraEvent = {
+  id: 'kulm_1813',
+  date: '1813-08-29',
+  precision: 'day',
+  title: 'Battle of Kulm',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France', 'Russia', 'Austria'],
+  figures: ['vandamme'],
+  note: 'Wikipedia dates the fighting 29–30 August 1813 near the town of Kulm, which it equates with Chlumec in northern Bohemia, and names General Dominique Vandamme. The 1911 Napoleonic Campaigns article, after the allied defeat at Dresden by noon on the 27th of August, says Vandamme issued from the mountains with a single unsupported corps, threw himself across the allies’ line of retreat near Kulm, and was overwhelmed on the 29th. Chlumec, Priesten, and the fighting on the 30th are not in the 1911 article, so the day used is 29 August and no modern name is adopted. Ostermann-Tolstoy, Kleist, and Barclay are not in the 1911 sentence. Strengths differ and are omitted. Dominique is printed on the Wikipedia page only, so the life uses Vandamme.',
+  mapNote: 'Kulm, where Vandamme’s unsupported French corps was overwhelmed on 29 August 1813 while trying to cut the allied retreat from Dresden.',
+  story: {
+    cause: 'Vandamme led a French corps across the allied retreat near Kulm.',
+    what: 'On 29 August 1813 that corps was overwhelmed beside the town.',
+    consequence: 'The corps was lost, and the allied retreat was not cut.',
+  },
+  levels: {
+    primary: {
+      cause: 'Vandamme brought one unsupported French corps out of the hills and set it across the path of the army falling back from Dresden, close to Kulm.',
+      what: 'On 29 August 1813 the numbers against that corps were too great, and it was overwhelmed near Kulm.',
+      consequence: 'The French body Vandamme had led did not sever the withdrawal, and the corps itself was finished as a fighting force.',
+    },
+    secondary: {
+      cause: 'Dresden had already gone against the allies, and their columns were still retiring through the hill country when a lone French corps came out on their flank. Vandamme commanded that corps. No second French body was with him. He chose to lay the corps across the road those columns needed, close to the town of Kulm, rather than let the retirement run on. The stroke was meant to trap a beaten army on its way out of the mountains.',
+      what: 'The trial came on 29 August 1813. Vandamme’s soldiers struck the retiring columns near Kulm and for a time stood in their path. The weight of men against the single corps was too heavy. The French were overwhelmed on that ground and could not keep the road closed. What the date holds is the failure of that stand, not a second day’s fighting farther along the hills.',
+      consequence: 'Once the corps had been overwhelmed, the retirement it had tried to block went on. Kulm did not become the place where the allied columns were captured or scattered. Vandamme’s command ended in the loss of the body he had brought out of the mountains alone. The wider war continued, and the check at Kulm is the result kept for 29 August 1813.',
+    },
+    university: {
+      cause: 'The allied reverse outside Dresden left their troops streaming back into the hills, and the French pursuit was not a single mass at their heels. Vandamme was sent forward with one corps and without the rest of the army in hand. From that unsupported position he pushed out of the mountains and planted himself on the road the retiring columns still had to use. Kulm was the town beside that attempt. Cutting the withdrawal, rather than waiting for a set battle on a plain, is the choice that brought on the action.',
+      what: 'On 29 August 1813 the corps met the mass of the retirement near Kulm and could not hold. Vandamme’s men were overwhelmed by the numbers gathered against a single body. The road he had tried to seal was opened again by that collapse. Hours of any one battery, and the name of a village off to the side, are left out. The course preserved is a one-day disaster for the unsupported corps at Kulm.',
+      consequence: 'The allied columns were not bagged. They got past the point where Vandamme had stood, and the corps that had tried to stop them was itself destroyed as a field force. Kulm therefore counts as a sharp reverse for the pursuit, not as the end of the campaign that had just seen a French success at Dresden. No common tally of prisoners is stored. The consequence of 29 August 1813 is the loss of Vandamme’s corps and the survival of the retreat it had hoped to cut.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kulm', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const vandamme: EraFigure = {
+  id: 'vandamme',
+  name: 'Vandamme',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia calls him General Dominique Vandamme and places his corps at Kulm on 29 August 1813. The 1911 article names Vandamme, with a single unsupported corps, overwhelmed near Kulm on the 29th after the 27th of August at Dresden. Dominique is not in both, so the life uses Vandamme.',
+  bio: {
+    primary: 'Vandamme led the unsupported French corps that was overwhelmed near Kulm on 29 August 1813 while trying to cut the allied retreat.',
+    secondary: 'Vandamme commanded the single French corps sent out of the mountains after Dresden. On 29 August 1813 he threw that corps across the allied line of retreat near Kulm. The numbers against him were too great, and the corps was overwhelmed. His part is that unsupported command and the loss of the body he had placed on the road.',
+    university: 'Vandamme is the French general who, with one corps and without the rest of the army beside him, tried to block the allied retirement near Kulm. He came out of the hills onto their flank and stood on the road they still needed. On 29 August 1813 that stand was overwhelmed. The retreat he had hoped to cut went on, and the corps he commanded was lost. The life attached to his name is that attempt and its failure on the 29th.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kulm', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const montmirail1814: EraEvent = {
+  id: 'montmirail_1814',
+  date: '1814-02',
+  precision: 'month',
+  title: 'Battle of Montmirail',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Russia'],
+  figures: ['napoleon_bonaparte', 'sacken'],
+  note: 'Wikipedia dates the battle 11 February 1814 near Montmirail and names Fabian Wilhelm von Osten-Sacken, also called Sacken, with Ludwig Yorck von Wartenburg. The 1911 Napoleonic Campaigns article, in the operations that open on the 4th of February 1814 and continue to Mormant on the 17th, says Napoleon defeated Sacken at Montmirail, York at Champ Aubert, and Blücher at Étoges, in three successive days. The 11th is not printed in the 1911 article, so the card keeps February 1814. York is placed at Champ Aubert on that page, not at Montmirail, so no Prussian life is added. Osten-Sacken’s forenames are not in the 1911 article. Strengths differ and are omitted. Napoleon already has a life.',
+  mapNote: 'Montmirail, in the Marne valley, where Napoleon defeated Sacken in February 1814.',
+  story: {
+    cause: 'Napoleon brought the French army against Sacken at Montmirail.',
+    what: 'In February 1814 the French defeated Sacken’s corps in the town.',
+    consequence: 'Sacken did not keep Montmirail, and his corps fell back.',
+  },
+  levels: {
+    primary: {
+      cause: 'In February 1814 Napoleon turned the French army onto Sacken, whose corps was posted at Montmirail in the Marne valley.',
+      what: 'The French defeated Sacken at Montmirail and drove his soldiers off the ground they had held.',
+      consequence: 'Montmirail did not stay with Sacken, and the corps he had commanded there was pushed back.',
+    },
+    secondary: {
+      cause: 'Blücher’s columns were scattered along the Marne for shelter when Napoleon marched to strike them one at a time. Sacken’s corps was the body posted at Montmirail. The emperor chose that town for the blow rather than leave an enemy sitting on the road. The meeting followed from that choice in February 1814. It was a prepared onset against a separated corps, not a muddle of patrols.',
+      what: 'French soldiers, Napoleon at their head, were sent against the men Sacken had at Montmirail. The attack pushed those men off the place they had taken. Sacken’s corps did not keep the town through the fight. No battery is timed, and no roll of the wounded is stored. The course of the month is the French onset and the withdrawal of that corps from Montmirail.',
+      consequence: 'After the onset, Montmirail was no longer Sacken’s post. The French army had cleared the town. Blücher’s wider host was not dissolved by the loss of this one corps, so the success stopped at the body which had been standing there. A later fight at another village is not this result. What February 1814 settled at Montmirail is the French defeat of Sacken.',
+    },
+    university: {
+      cause: 'Winter roads and a scattered enemy gave Napoleon a chance to hit isolated corps before they could reunite. Along the Marne, Sacken was the commander whose men lay at Montmirail. The French main body was turned against that town in February 1814, while other hostile parties stood at neighbouring places. Striking Sacken where he was, instead of slipping past, is the decision that produced the battle.',
+      what: 'The business at Montmirail was an assault by French formations on the corps occupying the town. Pressure from that assault shifted Sacken’s men off the ground. Napoleon remained the commander of the onset. Particular hours of a single battery are omitted. The action preserved is a French success in the town, delivered against the corps Sacken had posted there during that February.',
+      consequence: 'Clearing Montmirail did not scatter every column Blücher still had in the valley. The corps which had occupied the town was the group removed, and the French were the side which had removed it. Further resistance by other parties, at villages named only beside this fight, belongs to those other days. The consequence kept for February 1814 is Sacken’s defeat at Montmirail and the town left empty of his corps.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Montmirail', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const sacken: EraFigure = {
+  id: 'sacken',
+  name: 'Sacken',
+  role: 'commander',
+  country: 'Russia',
+  allegiance: 'Russia',
+  note: 'Wikipedia names him Fabian Wilhelm von Osten-Sacken and also Sacken, and says French troops defeated Sacken’s Russian soldiers near Montmirail on 11 February 1814. The 1911 article says Napoleon defeated Sacken at Montmirail in the February fighting. The forenames and the form Osten-Sacken are not in the 1911 article, so the life uses Sacken. Napoleon already has a life.',
+  bio: {
+    primary: 'Sacken commanded the corps that Napoleon defeated at Montmirail in February 1814.',
+    secondary: 'Sacken was the commander whose corps stood at Montmirail when Napoleon brought the French army against it in February 1814. The French defeated that corps and drove it off the town. His part is the command of the body which lost Montmirail.',
+    university: 'Sacken is the general who had his corps at Montmirail in the Marne valley when the French main body arrived in February 1814. Napoleon attacked that post and defeated the men Sacken had placed there. The town did not remain in his hands. The work attached to his name is that command and the loss of Montmirail in the February fighting.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Montmirail', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const montmirail1814Place: EraLine = {
+  id: 'montmirail_1814_place',
+  name: 'Montmirail',
+  from: '1814-02',
+  to: '1814-02',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'In February 1814 Napoleon’s French army defeated Sacken at Montmirail, in the Marne valley.',
+  waypoints: [{ name: 'Montmirail', lat: 48.8708848, lng: 3.5381991 }],
+  sources: montmirail1814.sources,
+};
+
+export const montmirail1814Links: EraLink[] = [
+  { lineId: 'montmirail_1814_place', eventId: 'montmirail_1814', at: 0 },
+];
+
+export const grossbeeren1813: EraEvent = {
+  id: 'grossbeeren_1813',
+  date: '1813-08',
+  precision: 'month',
+  title: 'Battle of Großbeeren',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France'],
+  figures: ['oudinot'],
+  note: 'Wikipedia dates the battle 23 August 1813 at Großbeeren, south of Berlin, and names Marshal Nicolas Oudinot among the French commanders in a French defeat. The 1911 Napoleonic Campaigns article, in the same passage as the allied defeat at Dresden on the 27th of August and Vandamme’s disaster at Kulm on the 29th, says news then arrived that Oudinot had been severely defeated at Grossbeeren near Berlin. The 23rd is not printed in the 1911 article, so the card keeps August 1813. The 1911 spelling is Grossbeeren. Bülow, Reynier, Blankenfelde, and Sputendorf are not in that article. Strengths differ and are omitted. Oudinot already has a life.',
+  mapNote: 'Großbeeren, south of Berlin, where Oudinot’s French army was severely defeated in August 1813.',
+  story: {
+    cause: 'Oudinot led his French army up to Großbeeren near Berlin.',
+    what: 'In August 1813 that army was severely defeated near the city.',
+    consequence: 'The French advance on Berlin failed at Großbeeren.',
+  },
+  levels: {
+    primary: {
+      cause: 'Oudinot commanded a French army that came to Großbeeren, south of Berlin, during the August campaign of 1813.',
+      what: 'In August 1813 the French were severely defeated at Großbeeren, and the push toward Berlin stopped there.',
+      consequence: 'Oudinot’s army did not take Berlin, and the defeat at Großbeeren left that advance broken.',
+    },
+    secondary: {
+      cause: 'In the late summer of 1813 a French force under Oudinot was committed to an advance that pointed at Berlin. The ground where that advance was brought to battle was Großbeeren, a village south of the city. He did not slip past the position. The collision was a set fight on the road to the capital, not a brush between foraging parties. August is the month both records give for the defeat.',
+      what: 'Oudinot’s men were severely beaten at Großbeeren. The French did not break through toward Berlin. Rain and marsh ground south of the city belong to the longer telling of the day and are not required to name the result. No gun tally is copied. The course kept for August 1813 is the severe defeat of the army Oudinot had led to Großbeeren.',
+      consequence: 'Berlin was not taken. The defeat left Oudinot’s advance short of the city and the French force beaten at the village. Later fighting at Dennewitz is another action. What August 1813 settled at Großbeeren is the failure of that push and the severe defeat of the army which had tried it.',
+    },
+    university: {
+      cause: 'After the spring truce, French columns were again sent north, and Oudinot was the marshal given an offensive aimed at Berlin. Großbeeren lay south of that city, on the ground where the advance was met. He came up to a waiting battle rather than to an empty road. The cause of the action is that offensive and the decision to fight it out at the village in August 1813.',
+      what: 'The engagement at Großbeeren ended in a severe French defeat. Oudinot’s army did not pass the village and did not enter Berlin. Particular corps on the other side, and the hour any battery opened, are omitted. Illness and bad going are colour around the same failure, not a second result. The action preserved is the August defeat of the force Oudinot had brought to Großbeeren.',
+      consequence: 'The capital stayed out of French hands. Oudinot’s offensive stopped at a village defeat south of Berlin, and the army he commanded was the body that was beaten. A later battle farther from the city is not folded into this result. No common count of the missing is repeated. The consequence of August 1813 is the severe defeat at Großbeeren and the broken advance on Berlin.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gro%C3%9Fbeeren', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const grossbeeren1813Place: EraLine = {
+  id: 'grossbeeren_1813_place',
+  name: 'Großbeeren',
+  from: '1813-08',
+  to: '1813-08',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'In August 1813 Oudinot’s French army was severely defeated at Großbeeren, south of Berlin.',
+  waypoints: [{ name: 'Großbeeren', lat: 52.3540888, lng: 13.3077540 }],
+  sources: grossbeeren1813.sources,
+};
+
+export const grossbeeren1813Links: EraLink[] = [
+  { lineId: 'grossbeeren_1813_place', eventId: 'grossbeeren_1813', at: 0 },
+];
