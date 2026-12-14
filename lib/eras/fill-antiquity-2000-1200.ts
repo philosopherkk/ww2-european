@@ -461,6 +461,7 @@ export const gazaMegiddoThutmose: EraLine = {
   from: '-1479',
   to: '-1479',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Egypt',
   summary:
     'Thutmose III brought his army north from Gaza, rested a day there, and crossed the Carmel range to surprise the enemy encamped at Megiddo.',
@@ -478,6 +479,7 @@ export const gazaMegiddoThutmose: EraLine = {
 };
 
 export const GAZA_MEGIDDO_THUTMOSE_LINKS: EraLink[] = [
+  { lineId: 'gaza_megiddo_thutmose', eventId: 'megiddo_thutmose', at: 0 },
   { lineId: 'gaza_megiddo_thutmose', eventId: 'megiddo_thutmose', at: 1 },
 ];
 

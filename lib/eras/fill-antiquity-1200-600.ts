@@ -631,10 +631,11 @@ const samaria720Place: EraLine = {
 
 const thebes663Place: EraLine = {
   id: 'thebes_663_place',
-  name: 'Thebes',
+  name: 'Memphis to Thebes',
   from: '-663',
   to: '-663',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Assyria',
   summary:
     'In 663 BCE Ashurbanipal’s Assyrians took Memphis, then marched south and sacked Thebes, whose ruins lie in modern Luxor.',
@@ -1135,9 +1136,10 @@ const qarqar853Place: EraLine = {
   from: '-853',
   to: '-853',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Assyria',
   summary:
-    'Both accounts have Shalmaneser III leave Nineveh, receive the submission of Aleppo on the march, and meet the league of twelve kings at Qarqar, a town on the plain of the Orontes; the mound of Tell Qarqur marks the site.',
+    'Shalmaneser III left Nineveh, received the submission of Aleppo on the march, and met the league of twelve kings at Qarqar, a town on the plain of the Orontes.',
   waypoints: [
     { name: 'Nineveh', lat: 36.3415843, lng: 43.1291386 },
     { name: 'Aleppo', lat: 36.19924, lng: 37.1637253 },
@@ -1212,6 +1214,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'lachish_701_place', eventId: 'lachish_701', at: 0 },
   { lineId: 'lachish_jerusalem_701', eventId: 'lachish_701', at: 0 },
   { lineId: 'lachish_jerusalem_701', eventId: 'jerusalem_701', at: 1 },
+  { lineId: 'thebes_663_place', eventId: 'thebes_663', at: 0 },
   { lineId: 'thebes_663_place', eventId: 'thebes_663', at: 1 },
   { lineId: 'ashur_614_place', eventId: 'ashur_614', at: 0 },
   { lineId: 'nineveh_612_place', eventId: 'nineveh_612', at: 0 },
@@ -1220,6 +1223,8 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
   { lineId: 'memphis_671_place', eventId: 'memphis_671', at: 0 },
   { lineId: 'susa_647_place', eventId: 'susa_647', at: 0 },
+  { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 0 },
+  { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 1 },
   { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 2 },
   { lineId: 'carchemish_605_place', eventId: 'carchemish_605', at: 0 },
   { lineId: 'samaria_720_place', eventId: 'samaria_720', at: 0 },

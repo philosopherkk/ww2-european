@@ -277,10 +277,11 @@ const granicus334March: EraLine = {
 
 const issus333Place: EraLine = {
   id: 'issus_333_place',
-  name: 'Issus',
+  name: 'Tarsus to Issus',
   from: '-333-11-05',
   to: '-333-11-05',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Macedon',
   summary:
     'In 333 BCE Alexander marched his army from Tarsus in Cilicia to Issus, and on 5 November there defeated Darius III.',
@@ -1059,6 +1060,7 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'granicus_334_march', eventId: 'granicus_334', at: 0 },
   { lineId: 'granicus_334_march', eventId: 'granicus_334', at: 1 },
   { lineId: 'granicus_334_march', eventId: 'granicus_334', at: 2 },
+  { lineId: 'issus_333_place', eventId: 'issus_333', at: 0 },
   { lineId: 'issus_333_place', eventId: 'issus_333', at: 1 },
   { lineId: 'hydaspes_326_place', eventId: 'hydaspes_326', at: 1 },
   { lineId: 'alexander_death_323_place', eventId: 'alexander_death_323', at: 0 },

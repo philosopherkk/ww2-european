@@ -702,6 +702,7 @@ const eretriaMarathon490: EraLine = {
   from: '-490',
   to: '-490',
   domain: 'sea',
+  routeKind: 'march',
   mover: 'Persia',
   summary:
     'In 490 BCE the Persian fleet took Eretria on Euboea and then crossed to the bay at Marathon, the flat ground in Attica best suited to its cavalry.',
@@ -937,6 +938,7 @@ const brasidasAcanthusAmphipolis: EraLine = {
   from: '-424',
   to: '-422',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Sparta',
   summary:
     'In the winter of 424 BC Brasidas won over Acanthus on the Chalcidice and fell on Amphipolis, the main objective, which the Athenian commander Thucydides reached too late; in 422 the same city saw the battle in which Brasidas and Cleon both died.',
@@ -1902,6 +1904,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'nemea_394_place', eventId: 'nemea_394', at: 0 },
   { lineId: 'leuctra_371_place', eventId: 'leuctra_371', at: 0 },
   { lineId: 'babylon_539_place', eventId: 'babylon_539', at: 1 },
+  { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 0 },
   { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 1 },
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 0 },
   { lineId: 'salamis_480_place', eventId: 'salamis_480', at: 0 },
@@ -1914,6 +1917,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 1 },
   { lineId: 'aegospotami_405_place', eventId: 'aegospotami_405', at: 0 },
   { lineId: 'syracuse_415_place', eventId: 'syracuse_415', at: 0 },
+  { lineId: 'brasidas_acanthus_amphipolis_424', eventId: 'amphipolis_422', at: 0 },
   { lineId: 'brasidas_acanthus_amphipolis_424', eventId: 'amphipolis_422', at: 1 },
   { lineId: 'athens_404_place', eventId: 'athens_404', at: 0 },
   { lineId: 'mytilene_427_place', eventId: 'mytilene_427', at: 0 },
