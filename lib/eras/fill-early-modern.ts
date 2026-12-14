@@ -6686,3 +6686,261 @@ export const northScarleGainsborough1643Links: EraLink[] = [
   { lineId: 'north_scarle_gainsborough_1643', eventId: 'gainsborough_1643', at: 0 },
   { lineId: 'north_scarle_gainsborough_1643', eventId: 'gainsborough_1643', at: 1 },
 ];
+
+export const selby1644: EraEvent = {
+  id: 'selby_1644',
+  date: '1644-04-11',
+  precision: 'day',
+  title: 'Battle of Selby',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['john_belasyse', 'lord_fairfax', 'thomas_fairfax', 'john_lambert', 'sir_john_meldrum'],
+  note: 'Wikipedia and the BCW Project both date the storm 11 April 1644 and both send John Belasyse from York to Selby before Lord Fairfax’s army took the town. Ferrybridge is on the BCW Project page only. Wikipedia brings Sir Thomas Fairfax from Cheshire and Lord Fairfax from Hull, and does not name Ferrybridge. Wikipedia says Belasyse was unhorsed and taken prisoner. The BCW Project says he was wounded and captured. The wound stays out of the narrative. Captive totals are not the same figure, so none are stated. Lord Fairfax, Sir Thomas Fairfax, John Lambert, and Sir John Meldrum already have lives.',
+  mapNote: 'Belasyse moved his headquarters from York to Selby, and on 11 April 1644 Lord Fairfax stormed the town and captured him.',
+  story: {
+    cause: 'Belasyse moved his headquarters from York to Selby. He meant to guard the southern road.',
+    what: 'On 11 April 1644 Lord Fairfax stormed Selby. Belasyse was taken prisoner there.',
+    consequence: 'The royalist garrison at Selby gave up. York stood open to parliament.',
+  },
+  levels: {
+    primary: {
+      cause: 'Raids from Hull and from Bradford left the governor of York unable to watch every road into the north. He shifted the royalist command down the Ouse to Selby.',
+      what: 'On 11 April 1644 Lord Fairfax reached Selby with his son, Lambert, and Meldrum. The town was stormed along several roads at once, and Belasyse was unhorsed and captured.',
+      consequence: 'Once their commander was a prisoner, the men holding Selby capitulated. York, with only two regiments left in it, then lay open to the parliament army.',
+    },
+    secondary: {
+      cause: 'John Belasyse held York for the king and was supposed to answer parliament raids that had already reached Whitby and Bradford. A command that stayed inside the city could not bar the road from the south. He therefore left York and planted his headquarters at Selby on the Ouse, where that approach could be watched before an enemy came up to the capital.',
+      what: 'Lord Fairfax gathered the parliament columns, including his son Sir Thomas, Colonel Lambert, and Sir John Meldrum, and brought them to Selby on 11 April 1644. Water and the river left only a few roads into the unfortified town, and barricades stood on them. The attack went in along several of those roads together. Belasyse was pulled from his horse and taken.',
+      consequence: 'With the royalist commander a prisoner, the garrison in Selby surrendered. The loss uncovered York. Only two regiments remained in the northern capital, and the army that had taken Selby could now turn on it. The officer sent to bar the southern road was himself a captive.',
+    },
+    university: {
+      cause: 'Through the winter of 1644 John Belasyse, as governor of York, was the royalist officer charged with moving men and stores in Yorkshire and with answering parliament parties that pushed in from the coast and from the West Riding. Those raids reached as far as Whitby and as far inland as Bradford. Keeping his headquarters inside York left the southern road unwatched until an enemy was already close to the city. He answered by leaving York and setting the command at Selby, on the Ouse, so the approach from the south could be barred on the river before it came up to the capital.',
+      what: 'The parliament concentration was Lord Fairfax’s. His son Sir Thomas brought horse out of Cheshire, Lambert came from Bradford, and Sir John Meldrum brought men of the Midlands Association. On 11 April 1644 that combined force arrived at Selby. The town had no wall. Flooded ground and the Ouse left only a handful of roads, and the royalists had built a barricade on each. Fairfax sent the foot in along several of those roads at the same time, with the horse kept to follow once a barrier fell. The defence held for a time under musketry, then Belasyse was unhorsed in the streets and taken prisoner.',
+      consequence: 'Selby did not survive the capture of its commander. The garrison surrendered once Belasyse was a prisoner, and the town on the Ouse passed out of royalist hands. The point of the day was the road north. York was held by only two regiments, and the army that had stormed Selby now had an open approach to that capital. The officer who had moved his headquarters onto the river to stop the approach was himself in parliament hands, and the northern royalists had lost the post that was meant to cover the city.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Selby', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/northern-england/the-north-1644', publisher: 'BCW Project' },
+  ],
+};
+
+export const johnBelasyse: EraFigure = {
+  id: 'john_belasyse',
+  name: 'John Belasyse',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and the BCW Project both name John Belasyse as the royalist governor who moved his headquarters from York to Selby and was captured when the town was stormed on 11 April 1644. The BCW Project also calls him colonel. The wound it records is not in the Wikipedia narrative of his capture.',
+  bio: {
+    primary: 'John Belasyse moved the royalist headquarters from York to Selby, and Lord Fairfax captured him there when the town was stormed on 11 April 1644.',
+    secondary: 'John Belasyse governed York for the king and shifted that command to Selby so the road from the south could be watched. On 11 April 1644 Lord Fairfax’s army stormed the town along several roads. Belasyse was unhorsed and taken prisoner, and the garrison he had posted on the Ouse then surrendered.',
+    university: 'John Belasyse is the royalist officer who tried to keep a parliament army off York by leaving the city and planting his headquarters at Selby. Raids from the East Riding and the West Riding had already shown that a command kept inside York could not cover the southern approach. On 11 April 1644 Lord Fairfax arrived with the columns gathered for the assault, and the foot went in along the roads that the river and the floods had left open. Belasyse was pulled from his horse in the streets and captured. The men he had placed in Selby gave up once he was a prisoner. What this life keeps is that move from York, the lost defence on the Ouse, and his capture on the day the town fell.',
+  },
+  sources: selby1644.sources,
+};
+
+
+export const yorkSelby1644: EraLine = {
+  id: 'york_selby_1644',
+  name: 'York to Selby',
+  from: '1644-04-11',
+  to: '1644-04-11',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'John Belasyse moved his royalist headquarters from York to Selby, where Lord Fairfax stormed the town and captured him on 11 April 1644.',
+  waypoints: [
+    { name: 'York', lat: 53.9590555, lng: -1.0815361 },
+    { name: 'Selby', lat: 53.7840120, lng: -1.0687806 },
+  ],
+  sources: selby1644.sources,
+};
+
+export const yorkSelby1644Links: EraLink[] = [
+  { lineId: 'york_selby_1644', eventId: 'selby_1644', at: 0 },
+  { lineId: 'york_selby_1644', eventId: 'selby_1644', at: 1 },
+];
+
+
+export const benburb1646: EraEvent = {
+  id: 'benburb_1646',
+  date: '1646-06-05',
+  precision: 'day',
+  title: 'Battle of Benburb',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Ireland'],
+  figures: ['owen_roe_oneill', 'robert_monro'],
+  note: 'Wikipedia and the BCW Project both date the fight 5 June 1646 at Benburb and both put Robert Monro’s army against the River Blackwater opposite Owen Roe O’Neill. Wikipedia’s location line names County Tyrone. The BCW Project names Tyrone only as a county the Lagan army fled towards after the battle, so the county is not stated here. Gallanagh, Lough Sheelin, Charlemont, and Dungannon are on the BCW Project page only. Strengths and the number of dead are not the same in the two accounts, so none are stated.',
+  mapNote: 'On 5 June 1646 Owen Roe O’Neill defeated Robert Monro at Benburb, where Monro’s army stood with the Blackwater at its back.',
+  story: {
+    cause: 'Owen Roe O’Neill drew a confederate army up at Benburb. Robert Monro came to fight him there.',
+    what: 'On 5 June 1646 O’Neill’s infantry broke Monro’s line. The fight was on the Blackwater.',
+    consequence: 'Monro fled with his horse. His army was routed at Benburb.',
+  },
+  levels: {
+    primary: {
+      cause: 'Owen Roe O’Neill posted the confederate army at Benburb on the Blackwater. Robert Monro brought the covenanter and settler regiments up to attack that post.',
+      what: 'They fought on 5 June 1646. Monro’s artillery and then his cavalry failed to break the confederate pikes. O’Neill’s foot advanced at push of pike, and the covenanter line collapsed back on the river.',
+      consequence: 'Monro fled with his cavalry. The infantry followed, and the pursuit cut many of them down. The confederates kept the field at Benburb.',
+    },
+    secondary: {
+      cause: 'The Irish general arrayed his men at the village on the river and waited. The Scottish general, still leading settler companies with his own regiments, marched that column onto the same water to force a battle. Once he closed, the river would lie behind his own men.',
+      what: 'The meeting fell on 5 June 1646. Cannon shot opened it, and the mounted charge that followed could not shatter the Irish ranks. The reply was an advance on foot. Shaft against shaft, the Scottish files were pressed rearward onto the water and then lost their order.',
+      consequence: 'Horse and commander left the ground, and the foot streamed away behind them. The chase killed large numbers of the men who had formed along the bank. No ordered body of that column remained. The Irish kept the place where the two lines had stood.',
+    },
+    university: {
+      cause: 'The fight at Benburb was the meeting of the two field armies then facing each other in the north of Ireland. Owen Roe O’Neill commanded the confederates. Robert Monro commanded the covenanters and the settler regiments serving with them. O’Neill drew his men up at Benburb, where the Blackwater would lie behind anyone who attacked him. Monro accepted that ground and brought his army onto it. The day was not a skirmish on the march. It was the set battle both commanders had been brought to the river to fight.',
+      what: 'On 5 June 1646 Monro’s soldiers, already tired, formed with the River Blackwater at their backs and faced the confederate line. His artillery opened the action. His cavalry then charged the Irish infantry and could not break the pikes and muskets. O’Neill answered by sending his own foot forward. The push of pike drove Monro’s men back towards the river. Fatigue told as the covenanter ranks were pressed in on themselves, until the formation collapsed and could no longer stand.',
+      consequence: 'Monro fled with his cavalry, and soon afterwards his infantry left the field as well. The pursuit cut down a great many of the men who had stood with the river behind them. What remained of his army was a rout, not a retreat in order. O’Neill’s confederates held the ground at Benburb. A covenanter host that had come up to the Blackwater to break them ended the day broken itself, and the general who had led it was among those who got away.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Benburb', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/confederate-war/benburb', publisher: 'BCW Project' },
+  ],
+};
+
+export const owenRoeOneill: EraFigure = {
+  id: 'owen_roe_oneill',
+  name: 'Owen Roe O’Neill',
+  role: 'commander',
+  country: 'Ireland',
+  allegiance: 'Irish Confederates',
+  note: 'Wikipedia and the BCW Project both name Owen Roe O’Neill as the confederate commander who defeated Robert Monro at Benburb on 5 June 1646.',
+  bio: {
+    primary: 'Owen Roe O’Neill posted a confederate army at Benburb and on 5 June 1646 broke Robert Monro’s covenanters there on the Blackwater.',
+    secondary: 'Owen Roe O’Neill brought the confederate army to Benburb, on the Blackwater, to meet Robert Monro. On 5 June 1646 he stood through the opening artillery and the cavalry charge, then sent his infantry forward at push of pike. Monro’s line was driven back on the river and collapsed, and the confederates kept the field.',
+    university: 'Owen Roe O’Neill is the confederate general who fought Robert Monro at Benburb on the Blackwater. He drew his army up at that place and let Monro come onto ground where the river would sit behind the attackers. On 5 June 1646 Monro’s artillery opened, and his cavalry failed to break the confederate pikes. O’Neill then ordered the infantry forward. The push of pike drove the covenanters back towards the water until their formation collapsed. Monro fled with his horse. The army he had brought did not leave in order. What remains of O’Neill here is the post he chose at Benburb, and the defeat he inflicted on it.',
+  },
+  sources: benburb1646.sources,
+};
+
+export const robertMonro: EraFigure = {
+  id: 'robert_monro',
+  name: 'Robert Monro',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Covenanters',
+  note: 'Wikipedia and the BCW Project both name Robert Monro as the commander of the covenanter and settler army defeated by Owen Roe O’Neill at Benburb on 5 June 1646. The BCW Project styles him major-general.',
+  bio: {
+    primary: 'Robert Monro led the covenanter army that Owen Roe O’Neill defeated at Benburb on 5 June 1646, and he escaped the rout on the Blackwater.',
+    secondary: 'Robert Monro brought the covenanter and settler regiments against Owen Roe O’Neill’s post at Benburb. On 5 June 1646 he deployed with the Blackwater behind his men. His cavalry did not break the confederate foot, and the evening attack turned his line back on the river. He got away. The army he had drawn up did not.',
+    university: 'Robert Monro commanded the covenanter and settler force that met Owen Roe O’Neill at Benburb. On 5 June 1646 he drew that army up with the Blackwater at its back. His men were already tired from the march. Artillery opened the fight, and his cavalry charged the confederate pikes without breaking them. O’Neill’s infantry then came forward. At push of pike Monro’s line was driven back towards the river until the formation collapsed. He fled with his cavalry, and the foot followed. The pursuit cut many of them down. Monro himself got away. The army he had brought to Benburb did not.',
+  },
+  sources: benburb1646.sources,
+};
+
+
+export const benburb1646Place: EraLine = {
+  id: 'benburb_1646_place',
+  name: 'Benburb',
+  from: '1646-06-05',
+  to: '1646-06-05',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Irish Confederates',
+  summary: 'On 5 June 1646 Owen Roe O’Neill’s confederate army defeated Robert Monro at Benburb on the Blackwater.',
+  waypoints: [{ name: 'Benburb', lat: 54.4124034, lng: -6.7436419 }],
+  sources: benburb1646.sources,
+};
+
+export const benburb1646Links: EraLink[] = [
+  { lineId: 'benburb_1646_place', eventId: 'benburb_1646', at: 0 },
+];
+
+
+export const montgomery1644: EraEvent = {
+  id: 'montgomery_1644',
+  date: '1644-09-18',
+  precision: 'day',
+  title: 'Battle of Montgomery',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Wales'],
+  figures: ['sir_john_meldrum', 'colonel_thomas_mytton', 'sir_thomas_myddelton'],
+  note: 'Wikipedia and the BCW Project both send Sir Thomas Myddelton and Colonel Thomas Mytton from Oswestry to Newtown and on to Montgomery, and both date the relief 18 September 1644, the day after Sir John Meldrum approached on 17 September. The BCW Project alone dates the surprise of Newtown to 3 September. Salt Bridge and Offa’s Dyke are on that page only. Wikipedia’s strength figures are cited to the BCW Project, so they are not repeated. Lord Byron is not given a new life. Sir John Meldrum already has one.',
+  mapNote: 'Myddelton and Mytton advanced from Oswestry through Newtown to Montgomery, and on 18 September 1644 Sir John Meldrum routed Lord Byron’s army at the castle.',
+  story: {
+    cause: 'Myddelton and Mytton left Oswestry and took Newtown. They then marched on to Montgomery.',
+    what: 'On 18 September 1644 Meldrum broke Lord Byron’s siege. The fight was at the castle.',
+    consequence: 'Byron’s army was routed. No new royalist field force formed in mid Wales.',
+  },
+  levels: {
+    primary: {
+      cause: 'Sir Thomas Myddelton and Colonel Thomas Mytton marched from Oswestry, took Newtown by surprise, and carried the upper Severn on to Montgomery Castle.',
+      what: 'Lord Byron besieged the castle they had occupied. On 18 September 1644 Sir John Meldrum’s relief attacked, and after an early royalist gain the parliament men routed Byron.',
+      consequence: 'The royalist field army of mid Wales was destroyed. Montgomery Castle remained in parliament hands, and no fresh army was gathered there before the war in the region ended.',
+    },
+    secondary: {
+      cause: 'Early in September 1644 Sir Thomas Myddelton and Colonel Thomas Mytton left Oswestry to take the upper valley of the Severn. They surprised Newtown, seized a powder convoy, and went on to Montgomery. The town wall was ruinous. The castle on the hill to the west was not, and they put a parliament garrison into it.',
+      what: 'Royalist troops then closed on the castle, and Lord Byron took command of the siege. Sir John Meldrum drew men from the siege of Liverpool, joined the other parliament contingents, and approached Montgomery on 17 September. The armies lay out overnight. On 18 September Byron attacked. His first push gained ground, then the parliament foot and horse rallied, Mytton sallied from the castle, and the royalists were routed.',
+      consequence: 'Byron’s army ceased to exist as a field force. The siege works round Montgomery fell with the men left to hold them, and parliament kept the castle. The royalists still held scattered posts in north and mid Wales, but they did not assemble another army there.',
+    },
+    university: {
+      cause: 'The upper Severn was the road by which a parliament force could step out of Oswestry into mid Wales. Early in September 1644 Sir Thomas Myddelton and Colonel Thomas Mytton took that road. They surprised the garrison at Newtown, took the powder convoy passing through the town, and marched on to Montgomery. The medieval wall of the town was already ruinous. The castle, on a hill to the west, was the real fortress, and its owner was too ill to hold it for the king. Myddelton and Mytton occupied the town and then the castle, and the powder they had seized was put inside.',
+      what: 'The loss of the castle brought the royalists together. Contingents closed in, Lord Byron arrived to command them, and a siege was opened round Montgomery. Myddelton rode for help. Sir John Meldrum pulled men away from the siege of Liverpool, other parliament parties came in, and the relief approached the town on 17 September 1644. There was no action that day. On 18 September, with part of the parliament horse away foraging, Byron attacked. The first royalist push drove the parliament cavalry. The foot then rallied under musketry, the horse counter-charged, and Colonel Mytton led a sally from the castle against the men still in the siege works. The royalist army was soon in rout.',
+      consequence: 'The battle ended the only field army the royalists had been able to assemble in north and mid Wales. The dead and the prisoners came out of that rout, and the trenches round Montgomery were overrun by the sally from the castle. Parliament kept the fortress Myddelton and Mytton had taken on the march from Oswestry. Royalist garrisons remained in the region, yet they could not be drawn together into another army while the war there lasted. The road from Oswestry through Newtown had not merely seized a castle. The relief on 18 September made that seizure permanent.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Montgomery', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/wales-marches/battle-of-montgomery', publisher: 'BCW Project' },
+  ],
+};
+
+export const colonelThomasMytton: EraFigure = {
+  id: 'colonel_thomas_mytton',
+  name: 'Colonel Thomas Mytton',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia and the BCW Project both name Colonel Thomas Mytton as the officer who advanced with Sir Thomas Myddelton from Oswestry through Newtown to Montgomery, held the castle, and sallied during the rout of Lord Byron on 18 September 1644.',
+  bio: {
+    primary: 'Colonel Thomas Mytton marched with Sir Thomas Myddelton from Oswestry to Montgomery and sallied from the castle when Lord Byron was routed on 18 September 1644.',
+    secondary: 'Colonel Thomas Mytton left Oswestry with Sir Thomas Myddelton, helped surprise Newtown, and went on to occupy Montgomery Castle. When Lord Byron besieged it, Mytton remained with the garrison. On 18 September 1644 he led the sally that overran the siege works as Byron’s field army was routed.',
+    university: 'Colonel Thomas Mytton shared the march that took parliament from Oswestry into mid Wales. With Sir Thomas Myddelton he surprised Newtown and then occupied Montgomery, town and castle. The royalist reaction closed round that castle, and Myddelton rode for help while Mytton stayed to defend it. Sir John Meldrum’s relief arrived on 17 September 1644. The next day Lord Byron attacked. After the parliament line had rallied, Mytton brought the garrison out of the castle against the men Byron had left on the trenches. That sally completed the rout of the siege. What this life keeps is the march from Oswestry, the defence of the castle, and the sally on 18 September.',
+  },
+  sources: montgomery1644.sources,
+};
+
+export const sirThomasMyddelton: EraFigure = {
+  id: 'sir_thomas_myddelton',
+  name: 'Sir Thomas Myddelton',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia and the BCW Project both name Sir Thomas Myddelton as the parliament commander who advanced with Colonel Thomas Mytton from Oswestry through Newtown to Montgomery in September 1644. He rode for reinforcements once the castle was besieged, and his horse charged in the rout on 18 September.',
+  bio: {
+    primary: 'Sir Thomas Myddelton led the march from Oswestry through Newtown to Montgomery, and his horse charged in the rout of Lord Byron on 18 September 1644.',
+    secondary: 'Sir Thomas Myddelton left Oswestry with Colonel Thomas Mytton, surprised Newtown, and occupied Montgomery Castle. When the royalists besieged it he rode off with the horse to fetch help. He was back for the battle on 18 September 1644, and his cavalry charged as Byron’s army broke.',
+    university: 'Sir Thomas Myddelton commanded the parliament column that stepped out of Oswestry into the upper Severn valley in September 1644. With Colonel Thomas Mytton he surprised Newtown, took the powder convoy there, and went on to Montgomery, where the castle was occupied and the powder secured. The royalist counter-march trapped the foot in the castle. Myddelton left with the horse to gather a relief, while Mytton stayed behind. Sir John Meldrum’s army, which that ride had helped to assemble, came up on 17 September. On the next day Myddelton’s cavalry charged in the counter-attack that routed Lord Byron. The life is that march from Oswestry and the horse he brought back to the field.',
+  },
+  sources: montgomery1644.sources,
+};
+
+
+export const oswestryMontgomery1644: EraLine = {
+  id: 'oswestry_montgomery_1644',
+  name: 'Oswestry to Montgomery',
+  from: '1644-09',
+  to: '1644-09-18',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'Sir Thomas Myddelton and Colonel Thomas Mytton advanced from Oswestry, took Newtown, and went on to Montgomery, where Sir John Meldrum routed Lord Byron on 18 September 1644.',
+  waypoints: [
+    { name: 'Oswestry', lat: 52.8603096, lng: -3.0548201 },
+    { name: 'Newtown', lat: 52.5135785, lng: -3.3143710 },
+    { name: 'Montgomery', lat: 52.5620330, lng: -3.1474836 },
+  ],
+  sources: montgomery1644.sources,
+};
+
+export const oswestryMontgomery1644Links: EraLink[] = [
+  { lineId: 'oswestry_montgomery_1644', eventId: 'montgomery_1644', at: 0 },
+  { lineId: 'oswestry_montgomery_1644', eventId: 'montgomery_1644', at: 1 },
+  { lineId: 'oswestry_montgomery_1644', eventId: 'montgomery_1644', at: 2 },
+];
