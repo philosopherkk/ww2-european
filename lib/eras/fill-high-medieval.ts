@@ -318,6 +318,7 @@ export const lasNavas1212: EraEvent = {
   countries: ["Castile", "Almohads"],
   figures: ["alfonso_viii"],
   note: "The month used here is July 1212. Two long accounts date the battle 16 July. Shorter notices give that July or the year 1212 alone. One list of allies names Leon, Castile, Navarre, and Aragon. Another speaks of French, Spanish, and Portuguese crusaders. One account also calls the fight Al-Uqab and places it near Santa Elena.",
+  mapNote: "In June 1212 Alfonso VIII’s army left Toledo, passed Malagón, and in July fought at Las Navas de Tolosa.",
   levels: {
     primary: {
       cause: "Alfonso VIII, king of Castile, had been fighting the Almohads, and in 1212 he led a Christian coalition against them.",
@@ -1644,6 +1645,7 @@ export const tagliacozzo1268: EraEvent = {
   countries: ["Anjou", "Hohenstaufen"],
   figures: ["charles_of_anjou", "conradin"],
   note: "The day 23 August 1268 is printed by the battle narrative. A life of Charles and the crusades survey date the fight only to 1268. The chronology says Conradin was captured at Tagliacozzo and executed. His own life says the attempt failed and that he was captured and beheaded, and it places the death at Naples on 29 October 1268, so that city and that October day are not stated with the battle. Benevento in 1266 is the earlier victory both the life and the survey name.",
+  mapNote: "In July 1268 Conradin entered Rome, and in August Charles of Anjou defeated him at Tagliacozzo.",
   levels: {
     primary: {
       cause: "Conradin, last of the Hohenstaufen line, tried to take the kingdom of Sicily back from Charles of Anjou.",
@@ -2182,7 +2184,7 @@ export const damascus1148: EraEvent = {
   countries: ["France", "Germany"],
   figures: ["louis_vii", "conrad_iii"],
   note: "The crusade narratives place Louis VII and Conrad III at Jerusalem in 1148 and then at a failed attack on Damascus. One dates the fighting 24–28 July. The other has 23 July and a retreat on 28 July, and it names Darayya. The first approach is south in one page and west in the other, so no side of the city is stated. A year list files the crusade under 1147, calls Louis a Spanish king, and numbers the German king Conrad II. Those three wordings are not used.",
-  mapNote: "In July 1148 the crusaders left Jerusalem and failed before Damascus, so the march runs from Jerusalem to that city.",
+  mapNote: "In 1148 the crusaders reached Jerusalem, assembled at Tiberias in July, and marched on to Damascus.",
   levels: {
     primary: {
       cause: "Louis VII of France and Conrad III of Germany had brought their crusade as far as Jerusalem.",

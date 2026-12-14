@@ -493,18 +493,36 @@ const arsuf1191Links: EraEpisode['links'] = [
   { lineId: 'acre_arsuf_jaffa_1191', eventId: 'arsuf_1191', at: 1 },
 ];
 
-const lasNavasPoint = battlePoint(
-  'las_navas_1212_place',
-  'Santa Elena',
-  'las_navas_1212',
-  '1212-07',
-  'Castile',
-  'In July 1212 Alfonso VIII’s coalition defeated the Almohad army at Las Navas de Tolosa, near Santa Elena.',
-  38.3402351,
-  -3.5395811,
-  'land',
-  lasNavas1212.sources,
-);
+const lasNavasPoint: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'las_navas_1212_place',
+    name: 'Toledo to Las Navas',
+    from: '1212-06',
+    to: '1212-07',
+    domain: 'land',
+    routeKind: 'march',
+    mover: 'Castile',
+    summary:
+      'In June 1212 Alfonso VIII’s army left Toledo, passed Malagón, and in July fought at Las Navas de Tolosa.',
+    waypoints: [
+      { name: 'Toledo', lat: 39.8558913, lng: -4.0242650 },
+      { name: 'Malagón', lat: 39.1689143, lng: -3.8514542 },
+      { name: 'Santa Elena', lat: 38.3402351, lng: -3.5395811 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Las_Navas_de_Tolosa', publisher: 'Wikipedia' },
+      {
+        url: 'https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html',
+        publisher: 'Universidad de Navarra',
+      },
+    ],
+  },
+  links: [
+    { lineId: 'las_navas_1212_place', eventId: 'las_navas_1212', at: 0 },
+    { lineId: 'las_navas_1212_place', eventId: 'las_navas_1212', at: 1 },
+    { lineId: 'las_navas_1212_place', eventId: 'las_navas_1212', at: 2 },
+  ],
+};
 
 const jerusalem1099Point: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
@@ -660,18 +678,34 @@ const muret1213Point = battlePoint(
   muret1213.sources,
 );
 
-const tagliacozzo1268Point = battlePoint(
-  'tagliacozzo_1268_place',
-  'Tagliacozzo',
-  'tagliacozzo_1268',
-  '1268',
-  'Anjou',
-  'In 1268 Charles of Anjou defeated Conradin at Tagliacozzo.',
-  42.0693270,
-  13.2546920,
-  'land',
-  tagliacozzo1268.sources,
-);
+const tagliacozzo1268Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'tagliacozzo_1268_place',
+    name: 'Rome to Tagliacozzo',
+    from: '1268-07',
+    to: '1268-08',
+    domain: 'land',
+    routeKind: 'march',
+    mover: 'Hohenstaufen',
+    summary:
+      'In July 1268 Conradin entered Rome, and in August Charles of Anjou defeated him at Tagliacozzo.',
+    waypoints: [
+      { name: 'Rome', lat: 41.8933203, lng: 12.4829321 },
+      { name: 'Tagliacozzo', lat: 42.0693270, lng: 13.2546920 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Conradin', publisher: 'Wikipedia' },
+      {
+        url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Conradin',
+        publisher: 'Encyclopaedia Britannica',
+      },
+    ],
+  },
+  links: [
+    { lineId: 'tagliacozzo_1268_place', eventId: 'tagliacozzo_1268', at: 0 },
+    { lineId: 'tagliacozzo_1268_place', eventId: 'tagliacozzo_1268', at: 1 },
+  ],
+};
 
 const lincoln1217Point: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
@@ -910,15 +944,17 @@ const edessa1144Point = battlePoint(
 const jerusalemDamascus1148: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
     id: 'jerusalem_damascus_1148',
-    name: 'Crusader march from Jerusalem to Damascus',
-    from: '1148-07',
+    name: 'Jerusalem to Damascus',
+    from: '1148-04',
     to: '1148-07',
     domain: 'land',
+    routeKind: 'march',
     mover: 'Crusaders',
     summary:
-      'In July 1148 Louis VII and Conrad III left Jerusalem and attacked Damascus, and the siege failed.',
+      'In 1148 the crusaders reached Jerusalem, assembled at Tiberias in July, and marched on to Damascus.',
     waypoints: [
       { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
+      { name: 'Tiberias', lat: 32.7870039, lng: 35.5191284 },
       { name: 'Damascus', lat: 33.5130695, lng: 36.3095814 },
     ],
     sources: damascus1148.sources,
@@ -926,6 +962,7 @@ const jerusalemDamascus1148: { line: EraLine; links: EraEpisode['links'] } = {
   links: [
     { lineId: 'jerusalem_damascus_1148', eventId: 'damascus_1148', at: 0 },
     { lineId: 'jerusalem_damascus_1148', eventId: 'damascus_1148', at: 1 },
+    { lineId: 'jerusalem_damascus_1148', eventId: 'damascus_1148', at: 2 },
   ],
 };
 
