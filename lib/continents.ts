@@ -1,5 +1,5 @@
 import type { CampaignEventLink } from '@/lib/data/campaign-events';
-import type { Front, WW2Event } from '@/lib/data/events-1938-1940';
+import type { Front } from '@/lib/data/events-1938-1940';
 import type { EraEvent, EraFront, EraLine, EraLink } from '@/lib/eras/types';
 import { REGION_BY_ID, type Region } from '@/lib/regions';
 
@@ -225,7 +225,7 @@ export interface WarCoverage {
 }
 
 export function warCoverage(
-  events: readonly WW2Event[],
+  events: readonly { id: string; title: string; fronts: readonly Front[] }[],
   lineById: ReadonlyMap<string, LinePath>,
   linksByEvent: Record<string, CampaignEventLink[]>,
 ): WarCoverage {

@@ -1,7 +1,7 @@
 'use client';
 
 import { BookOpen, ChevronDown, Flag, MapPin } from 'lucide-react';
-import { EVENT_BY_ID } from '@/lib/data/events';
+import type { WW2EventSummary } from '@/lib/data/event-summary';
 import { proseLevel, type ReadingLevel } from '@/lib/reading-level';
 import type { TurningPoint } from '@/lib/data/turning-points';
 
@@ -17,12 +17,17 @@ export default function TurningPointPanel({
   tp,
   level,
   onOpenEvent,
+  eventsById,
 }: {
   tp: TurningPoint;
   level: ReadingLevel;
   onOpenEvent: (id: string) => void;
+  eventsById: Record<string, WW2EventSummary>;
 }) {
-  const known = tp.eventIds.map((id) => EVENT_BY_ID[id]).filter(Boolean);
+  const known = tp.eventIds.flatMap((id) => {
+    const event = eventsById[id];
+    return event ? [event] : [];
+  });
   const shown = proseLevel(level);
   return (
     <aside className="mb-3 rounded-xl border border-amber-800/40 bg-amber-50 p-3.5">
