@@ -510,7 +510,7 @@ export const gergovia52: EraEvent = {
   countries: ['Roman Republic', 'Gaul'],
   figures: ['julius_caesar'],
   note: 'Both accounts agree on the year, on the place named Gergovia, and on the outcome that the hill-fort was not carried. The pin sits at the small settlement that carries the name today, the hamlet of Gergovie in the commune of La Roche-Blanche, because that is what the longer account equates the site with, and it is not placed at the nearby regional city of Clermont-Ferrand, which is given only as a reference point. That equation is not shared: the shorter account speaks simply of the Arvernian hill-fort of Gergovia and never names a modern town. The scale of the losses is disputed inside the longer account, which reports the tally Caesar himself gives, forty-six centurions and seven hundred legionaries, alongside the modern view that several thousand Romans and Aedui fell; the shorter account gives no numbers. What followed is split too: the longer account has Caesar the better of the next engagement near the Vingeanne, while the shorter one treats the attack that followed as a failure that forced the retreat to Alesia. The longer account also places the day in July or the summer, the shorter only in the year, and the capture of the town is never claimed by either.',
-  mapNote: 'Gergovia, the chief Arvernian hill-fort, on a plateau above the plain south-west of modern Clermont-Ferrand in the Puy-de-Dôme; the site is usually equated with Merdogne, renamed Gergovie, within today’s La Roche-Blanche. The fighting was all at that one oppidum and its slopes.',
+  mapNote: 'Gergovia, the chief Arvernian hill-fort, on a plateau above the plain south-west of modern Clermont-Ferrand in the Puy-de-Dôme; the site is usually equated with Merdogne, renamed Gergovie, within today’s La Roche-Blanche. The assault failed on that hill, and Caesar then carried the war on to Alesia.',
   levels: {
     primary: {
       cause: 'In winter 53 BC Vercingetorix took back Gergovia, his own people’s capital, and Caesar had to march at once or lose the Aedui.',
@@ -545,6 +545,24 @@ const gergovia52Place: EraLine = {
   summary: 'In 52 BC Vercingetorix held the Arvernian hill-fort of Gergovia against a direct assault and Caesar lifted the siege and withdrew.',
   waypoints: [{ name: 'Gergovia', lat: 45.7126616, lng: 3.1255068 }],
   sources: gergovia52.sources,
+};
+
+const gergoviaAlesiaMarch: EraLine = {
+  id: 'gergovia_alesia_52',
+  name: 'Gergovia to Alesia',
+  from: '-52',
+  to: '-52',
+  domain: 'land',
+  mover: 'Roman Republic',
+  summary: 'In 52 BC Caesar failed to take Gergovia, then pursued Vercingetorix and besieged him at Alesia.',
+  waypoints: [
+    { name: 'Gergovia', lat: 45.7126616, lng: 3.1255068 },
+    { name: 'Alesia', lat: 47.5364014, lng: 4.4915523 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gergovia', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Vercingetorix', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 
@@ -1529,7 +1547,7 @@ export const ROMES_RISE_EVENTS: EraEvent[] = [munda45, dyrrhachium48, zela47, at
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
+export const ROMES_RISE_LINES: EraLine[] = [dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52Place, gergoviaAlesiaMarch, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52Place, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -1547,6 +1565,8 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'numantia_133_place', eventId: 'numantia_133', at: 0 },
   { lineId: 'magnesia_190_place', eventId: 'magnesia_190', at: 0 },
   { lineId: 'gergovia_52_place', eventId: 'gergovia_52', at: 0 },
+  { lineId: 'gergovia_alesia_52', eventId: 'gergovia_52', at: 0 },
+  { lineId: 'gergovia_alesia_52', eventId: 'alesia_52', at: 1 },
   { lineId: 'syracuse_212_place', eventId: 'syracuse_212', at: 0 },
   { lineId: 'trasimene_217_march', eventId: 'trasimene_217', at: 0 },
   { lineId: 'trasimene_217_march', eventId: 'trasimene_217', at: 1 },
