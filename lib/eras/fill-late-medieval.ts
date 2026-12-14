@@ -4903,42 +4903,75 @@ const vaumarcusConcise1476Links: EraLink[] = [
   { lineId: 'vaumarcus_concise_1476', eventId: 'grandson_1476', at: 1 },
 ];
 
+const grandsonConcise1476: EraLine = {
+  id: 'grandson_concise_1476',
+  name: 'Grandson to Concise',
+  from: '1476-03-02',
+  to: '1476-03-02',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Burgundy',
+  summary: 'After taking Grandson Castle on 28 February 1476, Charles the Bold moved from Grandson towards Concise, where the Swiss routed him on 2 March.',
+  waypoints: [
+    { name: 'Grandson', lat: 46.8086306, lng: 6.6417532 },
+    { name: 'Concise', lat: 46.8511242, lng: 6.7205199 },
+  ],
+  sources: grandson1476.sources,
+};
+
+const grandsonConcise1476Links: EraLink[] = [
+  { lineId: 'grandson_concise_1476', eventId: 'grandson_1476', at: 0 },
+  { lineId: 'grandson_concise_1476', eventId: 'grandson_1476', at: 1 },
+];
+
 const morat1476Place: EraLine = {
   id: 'morat_1476_place',
-  name: 'Morat',
+  name: 'Lausanne to Morat',
   from: '1476-06-22',
   to: '1476-06-22',
   domain: 'land',
-  routeKind: 'site',
-  mover: 'Switzerland',
-  summary: 'On 22 June 1476 a Swiss army defeated Charles the Bold at Morat.',
+  routeKind: 'march',
+  mover: 'Burgundy',
+  summary: 'Charles the Bold rebuilt his army at Lausanne and marched to besiege Morat from 9 June 1476, where the Swiss defeated him on 22 June.',
   waypoints: [
+    { name: 'Lausanne', lat: 46.5218269, lng: 6.6327025 },
     { name: 'Murten', lat: 46.9288643, lng: 7.1163909 },
   ],
-  sources: morat1476.sources,
+  sources: [
+    { url: 'https://hls-dhs-dss.ch/de/articles/008884/', publisher: 'Historical Dictionary of Switzerland' },
+    { url: 'https://blog.nationalmuseum.ch/en/2024/06/the-battle-of-murten/', publisher: 'Swiss National Museum' },
+    { url: 'https://de.wikipedia.org/wiki/Schlacht_bei_Murten', publisher: 'Wikipedia' },
+  ],
 };
 
 const morat1476Links: EraLink[] = [
   { lineId: 'morat_1476_place', eventId: 'morat_1476', at: 0 },
+  { lineId: 'morat_1476_place', eventId: 'morat_1476', at: 1 },
 ];
 
 const nancy1477Place: EraLine = {
   id: 'nancy_1477_place',
-  name: 'Nancy',
+  name: 'Saint-Nicolas-de-Port to Nancy',
   from: '1477-01-05',
   to: '1477-01-05',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Lorraine',
-  summary: 'On 5 January 1477 René, Duke of Lorraine, and a Swiss force defeated Charles the Bold outside Nancy, and Charles was killed.',
+  summary: 'On 5 January 1477 René, Duke of Lorraine, led his relief force from Saint-Nicolas-de-Port to Nancy and defeated Charles the Bold.',
   waypoints: [
+    { name: 'Saint-Nicolas-de-Port', lat: 48.6310196, lng: 6.3022451 },
     { name: 'Nancy', lat: 48.6937223, lng: 6.1834097 },
   ],
-  sources: nancy1477.sources,
+  sources: [
+    { url: 'https://fr.wikipedia.org/wiki/Bataille_de_Nancy', publisher: 'Wikipedia' },
+    { url: 'https://saintnicolasdeport.com/fr/nw/1263056/2718796/549eme-anniversaire-de-la-bataille-de-nancy', publisher: 'Ville de Saint-Nicolas-de-Port' },
+    { url: 'https://warfarehistorynetwork.com/article/charles-the-bold/', publisher: 'Warfare History Network' },
+  ],
 };
 
 const nancy1477Links: EraLink[] = [
   { lineId: 'nancy_1477_place', eventId: 'nancy_1477', at: 0 },
+  { lineId: 'nancy_1477_place', eventId: 'nancy_1477', at: 1 },
 ];
 
 export const LATE_MEDIEVAL_ROUND23_EVENTS: EraEvent[] = [
@@ -4950,9 +4983,9 @@ export const LATE_MEDIEVAL_ROUND23_FIGURES: EraFigure[] = [
 ];
 
 export const LATE_MEDIEVAL_ROUND23_LINES: EraLine[] = [
-  vaumarcusConcise1476, morat1476Place, nancy1477Place,
+  vaumarcusConcise1476, grandsonConcise1476, morat1476Place, nancy1477Place,
 ];
 
 export const LATE_MEDIEVAL_ROUND23_LINKS: EraLink[] = [
-  ...vaumarcusConcise1476Links, ...morat1476Links, ...nancy1477Links,
+  ...vaumarcusConcise1476Links, ...grandsonConcise1476Links, ...morat1476Links, ...nancy1477Links,
 ];

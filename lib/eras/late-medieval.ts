@@ -327,18 +327,27 @@ const leicesterBosworth1485Links: EraLink[] = [
 
 const constantinople1453Place: EraLine = {
   id: 'constantinople_1453_place',
-  name: 'Constantinople',
+  name: 'Edirne to Constantinople',
   from: '1453-05-29',
   to: '1453-05-29',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Ottoman Empire',
-  summary: 'On 29 May 1453 an Ottoman army under Mehmed II took Constantinople.',
-  waypoints: [{ name: 'Istanbul', lat: 41.0063810, lng: 28.9758715 }],
-  sources: constantinople1453.sources,
+  summary: 'In spring 1453 Mehmed II’s Ottoman siege artillery was hauled from Edirne to Constantinople, and on 29 May his army took the city.',
+  waypoints: [
+    { name: 'Edirne', lat: 41.6759327, lng: 26.5587225 },
+    { name: 'Istanbul', lat: 41.0063810, lng: 28.9758715 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Fall_of_Constantinople', publisher: 'Wikipedia' },
+    { url: 'https://warfarehistorynetwork.com/article/conquest-of-constantinople/', publisher: 'Warfare History Network' },
+    { url: 'https://web.archive.org/web/20171212145541/https://www.britannica.com/event/Fall-of-Constantinople-1453', publisher: 'Britannica' },
+  ],
 };
 
 const constantinople1453Links: EraLink[] = [
   { lineId: 'constantinople_1453_place', eventId: 'constantinople_1453', at: 0 },
+  { lineId: 'constantinople_1453_place', eventId: 'constantinople_1453', at: 1 },
 ];
 
 const episode: EraEpisode = {
