@@ -4420,6 +4420,141 @@ export const lloydBucher: EraFigure = {
   sources: pueblo1968.sources,
 };
 
+export const bloodySunday1972: EraEvent = {
+  id: 'bloody_sunday_1972',
+  date: '1972-01-30',
+  precision: 'day',
+  title: 'Paratroopers shoot marchers in Derry',
+  kind: 'rising',
+  fronts: ['british_isles'],
+  countries: ['United Kingdom'],
+  figures: [],
+  note: 'Wikipedia dates the shooting to 30 January 1972 in the Bogside area of Derry and says British soldiers shot 26 unarmed civilians, of whom thirteen were killed outright, with a further death months later. History.com places the same day in Londonderry and says paratroopers killed 13 and wounded 17. The wounded totals and the later death are not used above. Wikipedia’s note treats Derry as the city in the Derry/Londonderry name dispute. History.com uses Londonderry in the opening sentence and Derry when it describes the late-1960s violence. Derek Wilford and the Widgery report’s detail are on the Wikipedia page. History.com says an April 1972 report exonerated the troops, which is not the same finding written out above, so no officer is given a life.',
+  mapNote: 'Derry, also called Londonderry, where British paratroopers shot thirteen unarmed civil-rights marchers dead on 30 January 1972.',
+  story: {
+    cause: 'Marchers defied a ban on protests against internment in Derry.',
+    what: 'On 30 January 1972 British paratroopers shot dead thirteen unarmed marchers there.',
+    consequence: 'Thirteen of those marchers died. The shootings are called Bloody Sunday.',
+  },
+  levels: {
+    primary: {
+      cause: 'Northern Ireland’s authorities had forbidden public processions, yet a civil-rights column still walked against detention without trial.',
+      what: 'Army paratroopers opened fire on the unarmed demonstrators in Londonderry, killing thirteen of them.',
+      consequence: 'Those deaths fixed the date in memory under the name Bloody Sunday.',
+    },
+    secondary: {
+      cause: 'Detention without a hearing had already become the grievance that filled streets across Northern Ireland. A procession meant to denounce that practice was prohibited before it stepped off. The organisers sent people out in spite of the order. Waiting for them was a parachute battalion of the British Army, posted in the north-western city where the column was heading.',
+      what: 'The date was 30 January 1972. In the city called Derry and Londonderry, those paratroopers fired into marchers who were not carrying arms. Thirteen of the demonstrators were shot dead. The procession had been a civil-rights protest. It ended as a killing on a city street.',
+      consequence: 'The dead were unarmed people who had come to oppose internment. The day took the name Bloody Sunday. What had been a banned procession became the shooting by which that winter in Northern Ireland is remembered. British paratroopers had fired the shots.',
+    },
+    university: {
+      cause: 'The march belonged to a quarrel about imprisonment without trial, not to a battle between two field armies. Authorities in Northern Ireland had already stopped parades. Civil-rights organisers still called people onto the road against that policy of internment, and the column formed in the north-western city. A parachute unit of the British Army was the force placed in its path. The cause is that prohibited procession, and the decision to meet it with soldiers.',
+      what: 'On 30 January 1972 the soldiers fired. The place was Derry, which is also called Londonderry, in Northern Ireland. The people under the rifles were unarmed demonstrators. Thirteen of them were killed. This was not a clash of battalions on a hillside. It was rifle fire from British paratroopers into a civil-rights march, and that volley is the act the day names. The column was still in the street.',
+      consequence: 'Thirteen marchers were dead when the firing stopped. The procession did not end in a dispersal and a petition. It ended in those killings, in the city, in the middle of the argument about internment. The name that attached to the day is Bloody Sunday. The parachute unit was the formation that fired. The dead were the unarmed people who had been walking. No battle of armies produced that toll.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Bloody_Sunday_(1972)', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/january-30/bloody-sunday-in-northern-ireland', publisher: 'History.com' },
+  ],
+};
+
+export const mumbai2008: EraEvent = {
+  id: 'mumbai_2008',
+  date: '2008-11-26',
+  precision: 'day',
+  title: 'Militants attack Mumbai from the sea',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['India', 'Pakistan'],
+  figures: [],
+  note: 'Wikipedia dates the attacks from 26 to 29 November 2008 and says ten members of Lashkar-e-Taiba killed 175 people, including 166 civilians and nine attackers. The BBC page says ten Pakistani militants arrived by sea on 26 November 2008 and that 166 people died in a 60-hour siege. Those death totals are not the same claim, so neither figure is used above. Karachi, Nariman House, and the name Lashkar-e-Taiba are on the Wikipedia page. The BBC names the main railway station, a hospital, a Jewish cultural centre, and the Taj Mahal Palace, and it does not print Karachi. Ajmal Kasab is named on the Wikipedia page and as Qasab on the BBC page, as the gunman caught alive, not as the commander of the raid, so no life is added.',
+  mapNote: 'Mumbai, where ten armed militants who had come by sea opened a coordinated attack on 26 November 2008, including at the Taj Mahal Palace.',
+  story: {
+    cause: 'Ten armed militants came by sea to strike inside Mumbai.',
+    what: 'On 26 November 2008 they opened a coordinated attack on the city.',
+    consequence: 'The assault continued for many hours. People in Mumbai were killed.',
+  },
+  levels: {
+    primary: {
+      cause: 'A party of ten Pakistani gunmen had sailed to India’s west coast in order to hit several places in the great port.',
+      what: 'On the evening of 26 November 2008 they split up and attacked hotels and other buildings in Mumbai, among them the Taj Mahal Palace.',
+      consequence: 'The siege outlasted that first night, and the city counted its dead when the shooting finally ended.',
+    },
+    secondary: {
+      cause: 'The men who struck Mumbai were Pakistani, and they reached the shore from the sea rather than by road. There were ten of them, heavily armed, and they had picked more than one building. A financial capital on the Arabian shore was the target. The design was a raid in several places at once, not a shot fired at a single checkpoint.',
+      what: 'Evening on 26 November 2008 is when the shooting started. The ten came ashore, broke into groups, and hit hotels, a hospital, and the railway station in the south of the city. The landmark Taj Mahal Palace was one of the hotels they entered. What began as boats at the waterfront became gunfire in the streets of Mumbai.',
+      consequence: 'The city was not quiet again that night. A siege ran on for many hours after the first shots, and people were killed before it closed. Ties between India and Pakistan were left worse than they had been. The port that had been attacked was still counting the harm when the gunmen were no longer moving.',
+    },
+    university: {
+      cause: 'Nothing in a single street corner explains a raid planned across a whole waterfront. Ten militants, Pakistani nationals, travelled by sea to Mumbai with the intention of striking several sites together. They were armed for a long fight, not for a brief scuffle at a pier. The city they chose is India’s western metropolis. The decision these histories share is that sea landing, and the choice to open fire in more than one quarter of the port.',
+      what: 'The calendar day is 26 November 2008. After the landing, the ten divided and attacked. Hotels were among the targets, and the Taj Mahal Palace, a landmark on the water, was one of them. A hospital and the main railway station were struck as well. The operation’s first hours were a coordinated terrorist assault inside Mumbai, carried from inflatable boats into the southern districts of the city.',
+      consequence: 'The shooting did not finish on the evening it began. Hours of siege followed in the buildings the gunmen had entered, and people died in Mumbai before the attack was over. India and Pakistan were left in a sharper quarrel than the one they had carried into that November. What closed later was the siege. The political damage the landing had opened stayed in place.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/2008_Mumbai_attacks', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-asia-india-46314555', publisher: 'BBC' },
+  ],
+};
+
+export const hamburgerHill1969: EraEvent = {
+  id: 'hamburger_hill_1969',
+  date: '1969-05-20',
+  precision: 'day',
+  title: 'United States troops take Hamburger Hill',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['United States', 'South Vietnam', 'North Vietnam'],
+  figures: ['melvin_zais'],
+  note: 'Wikipedia dates the battle 13–20 May 1969. History.com’s heading says the battle begins on 11 May 1969, and its narrative says paratroopers engaged on 10 May. The opening day is not shared, so the card uses 20 May, the day both pages give for the capture. History.com gives about 630 North Vietnamese killed and 72 Americans killed. Those figures are not on the Wikipedia sentences used here, so they are not used above. Hue and Da Nang appear on the History.com page as cities the operation was meant to protect. They are not the hill. The A Shau Valley, also spelled A Sầu, is a valley, and Ap Bia is a mountain, so no town point is drawn. Melvin Zais commanded the 101st Airborne Division in both accounts.',
+  mapNote: 'Hamburger Hill, also called Hill 937 and Ap Bia, in the A Shau Valley of Vietnam. United States troops took it on 20 May 1969 and soon left it.',
+  story: {
+    cause: 'Paratroopers were sent against a North Vietnamese hill in the A Shau.',
+    what: 'On 20 May 1969 they took Hamburger Hill, also called Ap Bia.',
+    consequence: 'The hill had little military value. The troops soon left it.',
+  },
+  levels: {
+    primary: {
+      cause: 'Operation Apache Snow put the 101st Airborne, under Major General Melvin Zais, onto a peak the soldiers called Hamburger Hill.',
+      what: 'On 20 May 1969 United States and South Vietnamese troops captured that peak, Hill 937, in the A Shau Valley near Laos.',
+      consequence: 'The position offered little advantage, and the force that had taken it abandoned the summit soon afterwards.',
+    },
+    secondary: {
+      cause: 'The peak stood in jungle in the A Shau Valley, close to the border with Laos, and North Vietnamese soldiers held it. American planners knew the feature as Hill 937. Vietnamese names for it include Ap Bia. The 101st Airborne Division, commanded by Melvin Zais, was committed there during Operation Apache Snow. The work was to clear that valley, not to seize a city.',
+      what: 'Fighting for the slopes ran through May 1969. On 20 May a reinforced attack carried United States paratroopers and South Vietnamese soldiers onto the crest. The stronghold was captured that day. Journalists were already calling the mountain Hamburger Hill. The calendar day of the capture is the day the summit changed hands.',
+      consequence: 'Possession did not last. The hill had little tactical value, and American troops left it within days of the costly ascent. A peak taken on 20 May was empty of the force that had climbed it. The battle is remembered for that abandoned summit, not for a town occupied and held.',
+    },
+    university: {
+      cause: 'The May fighting grew out of a sweep, not out of a siege of a provincial capital. Operation Apache Snow sent airmobile infantry into the A Shau Valley, a jungle corridor near Laos that northern troops had been using. The feature in their path was a solitary massif, Hill 937, which local speech calls Ap Bia and which the soldiers dubbed Hamburger Hill. Major General Melvin Zais commanded the 101st Airborne Division assigned to that sweep. The cause is the decision to take the peak by infantry assault.',
+      what: 'The day both records mark for the fall of the stronghold is 20 May 1969. United States troops and South Vietnamese soldiers fought their way to the top. Zais’s division supplied the American battalions. The mountain, not a market town, was the ground. Air strikes and artillery had already been poured onto the slopes. What the 20 May attack decided was the crest of Ap Bia, also called Hamburger Hill.',
+      consequence: 'The summit was not kept. Commanders treated the hill as having little strategic value, and United States forces abandoned it soon after the capture. Northern soldiers were then free to return to ground that had been taken at heavy cost. The result attached to 20 May is a captured peak that the attacking division did not stay to hold. No city changed hands in that valley fight.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Hamburger_Hill', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/may-11/paratroopers-battle-for-hamburger-hill', publisher: 'History.com' },
+  ],
+};
+
+export const melvinZais: EraFigure = {
+  id: 'melvin_zais',
+  name: 'Melvin Zais',
+  role: 'general',
+  country: 'United States',
+  allegiance: 'United States',
+  note: 'Wikipedia calls him Major General Melvin Zais and says he commanded the 101st Airborne Division’s airmobile battalions assigned to Operation Apache Snow. History.com calls him General Melvin Zais, commanding general of the 101st Airborne Division, and says that on 20 May he sent further airborne battalions into the fight. The count of those battalions is not the same, so it is not used. Casualty totals on the History.com page are not used.',
+  bio: {
+    primary: 'Melvin Zais commanded the 101st Airborne Division in the May 1969 fight for Hamburger Hill, and that peak was taken on 20 May.',
+    secondary: 'Zais was the general at the head of the 101st Airborne when Operation Apache Snow put paratroopers onto Ap Bia, the peak soldiers called Hamburger Hill, in the A Shau Valley. The assault that carried the crest came on 20 May 1969, with South Vietnamese troops in the same attack. He is the commander named over that division for the battle. The hill was then left, because it offered little advantage.',
+    university: 'His part in this record is command of the 101st Airborne Division during the fight for a jungle massif, not a later career and not a casualty table. The peak was Hill 937, called Ap Bia and Hamburger Hill, in the A Shau Valley near Laos. On 20 May 1969 troops of his division, with South Vietnamese soldiers, took the crest from the North Vietnamese who had held the slopes. The position had little strategic value, and the force abandoned it soon afterwards. Zais remains the general named over the American battalions that made that ascent and did not stay to garrison the summit.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Hamburger_Hill', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/may-11/paratroopers-battle-for-hamburger-hill', publisher: 'History.com' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -5779,6 +5914,41 @@ const kentState1970PlaceLinks: EraLink[] = [
   { lineId: 'kent_state_1970_place', eventId: 'kent_state_1970', at: 0 },
 ];
 
+
+const derry1972Place: EraLine = {
+  id: 'derry_1972_place',
+  name: 'Derry',
+  from: '1972-01-30',
+  to: '1972-01-30',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'British Army',
+  summary: 'On 30 January 1972 British paratroopers shot dead thirteen unarmed civil-rights marchers in Derry, also called Londonderry.',
+  waypoints: [{ name: 'Derry', lat: 54.9978678, lng: -7.3213056 }],
+  sources: bloodySunday1972.sources,
+};
+
+const derry1972PlaceLinks: EraLink[] = [
+  { lineId: 'derry_1972_place', eventId: 'bloody_sunday_1972', at: 0 },
+];
+
+const mumbai2008Place: EraLine = {
+  id: 'mumbai_2008_place',
+  name: 'Mumbai',
+  from: '2008-11-26',
+  to: '2008-11-26',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Pakistani militants',
+  summary: 'On 26 November 2008 ten Pakistani militants who had come by sea opened a coordinated attack in Mumbai, including at the Taj Mahal Palace.',
+  waypoints: [{ name: 'Mumbai', lat: 19.0549990, lng: 72.8692035 }],
+  sources: mumbai2008.sources,
+};
+
+const mumbai2008PlaceLinks: EraLink[] = [
+  { lineId: 'mumbai_2008_place', eventId: 'mumbai_2008', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -5832,6 +6002,8 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   gdansk1980Place,
   parisPeace1973Place,
   kentState1970Place,
+  derry1972Place,
+  mumbai2008Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -5886,6 +6058,8 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...gdansk1980PlaceLinks,
   ...parisPeace1973PlaceLinks,
   ...kentState1970PlaceLinks,
+  ...derry1972PlaceLinks,
+  ...mumbai2008PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {

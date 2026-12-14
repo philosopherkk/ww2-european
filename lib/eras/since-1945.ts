@@ -26,6 +26,10 @@ import {
   kentState1970,
   pueblo1968,
   lloydBucher,
+  bloodySunday1972,
+  mumbai2008,
+  hamburgerHill1969,
+  melvinZais,
   mandela1990,
   nelsonMandela,
   amirNiazi,
@@ -304,7 +308,7 @@ const ukraine2022Link: EraLink = {
 
 const episode: EraEpisode = {
   id: 'since-1945-wars',
-  title: 'Hungary, Czechoslovakia, Cyprus, Chile, Grenada, Panama, Mogadishu, Vukovar, Bucharest, Sarajevo, Grozny, Belgrade, Kargil, Kigali, Srebrenica, New York, Fallujah, Mosul, Aleppo, Abbottabad, Iraq, Kabul, Ukraine, Gaza, Amman, Santo Domingo, Moscow, Damascus, South Ossetia, Crimea, Rostov, Managua, Khartoum, Gao, Tripoli, Raqqa, Beirut in 1983, Libya in 1986, Cairo, Tunis, Shusha, Sirte, Haiti, Kampala, Munich, Gdańsk, and Kent State',
+  title: 'Hungary, Czechoslovakia, Cyprus, Chile, Grenada, Panama, Mogadishu, Vukovar, Bucharest, Sarajevo, Grozny, Belgrade, Kargil, Kigali, Srebrenica, New York, Fallujah, Mosul, Aleppo, Abbottabad, Iraq, Kabul, Ukraine, Gaza, Amman, Santo Domingo, Moscow, Damascus, South Ossetia, Crimea, Rostov, Managua, Khartoum, Gao, Tripoli, Raqqa, Beirut in 1983, Libya in 1986, Cairo, Tunis, Shusha, Sirte, Haiti, Kampala, Munich, Gdańsk, Kent State, Derry, and Mumbai',
   monthLabel: 'November 1956 – December 2024',
   events: [
     hungary,
@@ -355,6 +359,8 @@ const episode: EraEpisode = {
     munich1972,
     gdansk1980,
     kentState1970,
+    bloodySunday1972,
+    mumbai2008,
     ...SINCE_1945_AMERICAS.map((event) =>
       event.id === 'falklands_1982'
         ? {
@@ -372,7 +378,7 @@ const episode: EraEpisode = {
   ],
   lines: [
     ...SINCE_1945_LINES,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'vukovar_1991', 'romania_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999', 'moscow_1991', 'damascus_2024', 'georgia_2008', 'amman_1970', 'dominican_1965', 'wagner_2023', 'managua_1979', 'khartoum_2023', 'gao_2013', 'tripoli_2011', 'raqqa_2017', 'beirut_1983', 'libya_1986', 'cairo_2011', 'tunis_2011', 'shusha_2020', 'sirte_2011', 'kampala_1979', 'munich_1972', 'gdansk_1980', 'kent_state_1970']).lines,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'vukovar_1991', 'romania_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999', 'moscow_1991', 'damascus_2024', 'georgia_2008', 'amman_1970', 'dominican_1965', 'wagner_2023', 'managua_1979', 'khartoum_2023', 'gao_2013', 'tripoli_2011', 'raqqa_2017', 'beirut_1983', 'libya_1986', 'cairo_2011', 'tunis_2011', 'shusha_2020', 'sirte_2011', 'kampala_1979', 'munich_1972', 'gdansk_1980', 'kent_state_1970', 'bloody_sunday_1972', 'mumbai_2008']).lines,
     budapest1956Place,
     ukraine2022Place,
   ],
@@ -407,7 +413,7 @@ const episode: EraEpisode = {
   ],
   links: [
     ...SINCE_1945_LINKS,
-    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'vukovar_1991', 'romania_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999', 'moscow_1991', 'damascus_2024', 'georgia_2008', 'amman_1970', 'dominican_1965', 'wagner_2023', 'managua_1979', 'khartoum_2023', 'gao_2013', 'tripoli_2011', 'raqqa_2017', 'beirut_1983', 'libya_1986', 'cairo_2011', 'tunis_2011', 'shusha_2020', 'sirte_2011', 'kampala_1979', 'munich_1972', 'gdansk_1980', 'kent_state_1970']).links,
+    ...since1945PlacesFor(['baghdad_2003', 'kirkuk_mosul_2003', 'czechoslovakia_1968', 'chile_1973', 'cyprus_1974', 'falklands_1982', 'september_11_2001', 'kabul_2021', 'panama_1989', 'mogadishu_1993', 'vukovar_1991', 'romania_1989', 'abbottabad_2011', 'srebrenica_1995', 'fallujah_2004', 'mosul_2014', 'aleppo_2016', 'sarajevo_1992', 'belgrade_1999', 'kigali_1994', 'grozny_1995', 'kargil_1999', 'moscow_1991', 'damascus_2024', 'georgia_2008', 'amman_1970', 'dominican_1965', 'wagner_2023', 'managua_1979', 'khartoum_2023', 'gao_2013', 'tripoli_2011', 'raqqa_2017', 'beirut_1983', 'libya_1986', 'cairo_2011', 'tunis_2011', 'shusha_2020', 'sirte_2011', 'kampala_1979', 'munich_1972', 'gdansk_1980', 'kent_state_1970', 'bloody_sunday_1972', 'mumbai_2008']).links,
     budapest1956Link,
     ukraine2022Link,
   ],
@@ -476,11 +482,11 @@ const israelInchonAfghanistan: EraEpisode = {
 
 const vietnam1967_1975: EraEpisode = {
   id: 'since-1945-vietnam-1967-1975',
-  title: 'Ia Drang, Huế, the Six-Day War, Tet, the Paris accords, Yom Kippur, Phnom Penh, Saigon, Entebbe, Tehran, the embassy siege, and Khorramshahr',
+  title: 'Ia Drang, Hamburger Hill, Huế, the Six-Day War, Tet, the Paris accords, Yom Kippur, Phnom Penh, Saigon, Entebbe, Tehran, the embassy siege, and Khorramshahr',
   monthLabel: 'November 1965 – September 1980',
-  events: [iaDrang1965, hue1968, sixDayWar1967, tetOffensive1968, parisPeace1973, yomKippur1973, phnomPenh1975, saigon1975, entebbe1976, iran1979, iranHostage1979, iranIraq1980],
+  events: [iaDrang1965, hamburgerHill1969, hue1968, sixDayWar1967, tetOffensive1968, parisPeace1973, yomKippur1973, phnomPenh1975, saigon1975, entebbe1976, iran1979, iranHostage1979, iranIraq1980],
   lines: since1945PlacesFor(['hue_1968', 'six_day_war_1967', 'tet_offensive_1968', 'paris_peace_1973', 'yom_kippur_1973', 'phnom_penh_1975', 'saigon_1975', 'entebbe_1976', 'iran_1979', 'iran_hostage_1979', 'iran_iraq_1980']).lines,
-  figures: [haroldMoore],
+  figures: [haroldMoore, melvinZais],
   links: since1945PlacesFor(['hue_1968', 'six_day_war_1967', 'tet_offensive_1968', 'paris_peace_1973', 'yom_kippur_1973', 'phnom_penh_1975', 'saigon_1975', 'entebbe_1976', 'iran_1979', 'iran_hostage_1979', 'iran_iraq_1980']).links,
 };
 
