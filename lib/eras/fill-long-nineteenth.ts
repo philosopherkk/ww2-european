@@ -6678,3 +6678,172 @@ export const grossbeeren1813Place: EraLine = {
 export const grossbeeren1813Links: EraLink[] = [
   { lineId: 'grossbeeren_1813_place', eventId: 'grossbeeren_1813', at: 0 },
 ];
+
+export const elchingen1805: EraEvent = {
+  id: 'elchingen_1805',
+  date: '1805-10-14',
+  precision: 'day',
+  title: 'Battle of Elchingen',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France', 'Austria'],
+  figures: ['mack'],
+  note: 'Wikipedia dates the battle 14 October 1805 at Elchingen in Bavaria and names Michel Ney and Johann Sigismund Riesch, with the defeat leading to the investment of Mack’s army in Ulm. The 1911 Napoleonic Campaigns article, in the campaign of 1805, says that on the morning of the 14th of October the armies met at the bridge of Elchingen, that the French crossed, and that the defeat sealed the fate of the Austrians, though Mack was still determined to endure a siege. The year is the campaign heading, not repeated beside the bridge, and the card keeps 14 October 1805. Ney, Riesch, Bavaria, and Ulm are not in the 1911 sentences on this fight, so they are not used above. The ruined beams of the bridge are in the 1911 article only. Mack already has a life.',
+  mapNote: 'Elchingen, where the French defeated the Austrians on 14 October 1805 and sealed the fate of Mack’s army.',
+  story: {
+    cause: 'French soldiers met the Austrian army at Elchingen.',
+    what: 'On 14 October 1805 the French defeated the men they found there.',
+    consequence: 'That defeat sealed the fate of Mack’s army.',
+  },
+  levels: {
+    primary: {
+      cause: 'Mack’s host was still in motion when the opposing soldiers ran into it at the same town on that October morning.',
+      what: 'The attackers carried the ground and beat the defenders who had been standing there.',
+      consequence: 'After the clash the Austrian command could no longer march its men clear of the trap.',
+    },
+    secondary: {
+      cause: 'Mack still had an Austrian host in the field when the French came up to Elchingen. On the morning of 14 October 1805 the two sides, each resuming a forward move, ran into one another at that place. Neither was sitting out a siege when contact came. The collision was a meeting of armies on the move, and Mack was the Austrian commander whose fortunes the day would seal.',
+      what: 'French troops forced the fight at Elchingen and defeated the Austrians engaged there. The defenders could not hold the ground once the attackers were upon them. Only part of the wider host needed to be beaten for the day to turn. No roll of the wounded is stored. The course of 14 October 1805 is that French success against the Austrians at Elchingen.',
+      consequence: 'The defeat sealed the Austrians. Mack, still hoping to endure a siege, was left with an army that had been closed in. Elchingen did not remain a door through which that host could march out. Talks about laying down arms belong to later days. What 14 October 1805 settled is the French victory at Elchingen and the sealing of Mack’s army.',
+    },
+    university: {
+      cause: 'The campaign of 1805 had both armies moving again when they met at Elchingen. Mack commanded the Austrian side of that campaign. The French were the troops who brought on the contact on the morning of 14 October. The place was not chosen as a fortress to invest that morning. It was where two advances collided. The decision that produced the action is that renewed forward movement onto the same ground.',
+      what: 'Combat on 14 October 1805 ended with the French in possession of the field at Elchingen and the engaged Austrians beaten. Mack’s wider host felt the result at once, because a defeat there closed the chance of keeping the army free. Particular officers of the corps engaged, and any count of guns, are omitted. The action preserved is a French victory over the Austrians at Elchingen on that morning.',
+      consequence: 'A beaten force at Elchingen did not by itself write a capitulation. It did seal the army Mack still had in hand. He was left determined to stand a siege, with his men closed round and no open road for a clean march out. Later negotiations sit beyond the morning. The consequence kept for 14 October 1805 is the French hold on Elchingen and the sealing of that Austrian army.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Elchingen', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const pultusk1806: EraEvent = {
+  id: 'pultusk_1806',
+  date: '1806-12',
+  precision: 'month',
+  title: 'Battle of Pultusk',
+  kind: 'battle',
+  fronts: ['eastern_europe'],
+  countries: ['France', 'Russia'],
+  figures: ['bennigsen'],
+  note: 'Wikipedia dates the battle 26 December 1806 near Pultusk, which it also spells Pułtusk, and names Levin von Benningsen, also Bennigsen, under heavy French attacks by Jean Lannes, before the Russians retired the next day. The 1911 Napoleonic Campaigns article, after Jena in 1806 and before the February 1807 campaign of Eylau, says operations commenced on the 23rd of December, that Bennigsen’s body stood about Pultusk, and that after a stubborn rearguard action at Pultusk the Russians succeeded in retreating. The 26th is not in the 1911 article and the 23rd is the opening of operations rather than a shared battle day, so the card keeps December 1806. Lannes, the spelling Benningsen, and the towns Plock, Prassnitz, Soldau, and Golymin are not used above. Strengths differ and are omitted. Bennigsen already has a life.',
+  mapNote: 'Pułtusk, called Pultusk in 1806, where French attacks met Bennigsen’s Russians in December and the Russians then retreated.',
+  story: {
+    cause: 'Bennigsen’s Russians stood at Pultusk as the French came on.',
+    what: 'In December 1806 the French attacked them at the town.',
+    consequence: 'The Russians retreated, and the French went into winter quarters.',
+  },
+  levels: {
+    primary: {
+      cause: 'In December 1806 French columns were sent against Russian troops posted at Pultusk, where Bennigsen commanded one of the bodies in their path.',
+      what: 'The French attacks fell on those Russians at the town, and the fighting did not keep them fixed in place.',
+      consequence: 'Bennigsen’s men retreated clear of the columns, and the French afterwards took up winter quarters.',
+    },
+    secondary: {
+      cause: 'Russian troops were forward in the winter of 1806, and one body under Bennigsen held ground about Pultusk. The French set columns in motion against those posts in December. The march was aimed at the men standing at the town, not at an empty road. Bennigsen was the commander whose soldiers would meet the attack there. Contact followed from that advance.',
+      what: 'At Pultusk the French struck hard, and the Russians fought them through the day. The defenders were not pinned to the town. They got away after the attacks, retiring clear of the columns that had come against them. No strength is copied, and no hour of a single gun is stored. The course of December 1806 is that fight at Pultusk and the Russian departure from it.',
+      consequence: 'Once the Russians had retreated, Pultusk was no longer the post they held. The French, having lost a grip on the army they had struck, went into winter quarters. Bennigsen’s command survived the month as a force still in the field. Later fighting belongs to another season. What December 1806 settled at Pultusk is a French attack, a Russian retreat, and a winter halt for the army that had attacked.',
+    },
+    university: {
+      cause: 'Late in 1806 the French push into the east found Russian troops still ahead of it. Bennigsen commanded one of those bodies, and Pultusk was among the places where they stood. December brought a French effort to bring that force to battle rather than leave it sitting on the line of communications. The town was the point of contact. The cause of the action is that December advance against the Russians posted at Pultusk.',
+      what: 'The engagement itself was a hard fight at the town, with French attacks pressed against Bennigsen’s men. Those men were not held there until they were finished as a body. They retired, and the columns that had struck them did not keep the field as the captors of a trapped army. Names of other villages in the same operations are omitted. The action preserved for December 1806 is the attack at Pultusk and the Russian retirement from that ground.',
+      consequence: 'Retirement, not a surrender, closed the December fighting. The Russians were gone from Pultusk, and the French command, no longer in touch with them, put its soldiers into winter quarters. The exhaustion of the marching columns belongs to the colour of that halt, not to a second battle. No common tally of the wounded is repeated. The consequence of December 1806 is the Russian retreat from Pultusk and the French decision to stop for the winter.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Pu%C5%82tusk_(1806)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const hanau1813: EraEvent = {
+  id: 'hanau_1813',
+  date: '1813',
+  precision: 'year',
+  title: 'Battle of Hanau',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France', 'Bavaria'],
+  figures: ['napoleon_bonaparte', 'wrede'],
+  note: 'Wikipedia dates the battle 30–31 October 1813 at Hanau and names Karl Philipp von Wrede, also Karl von Wrede, at the head of an Austro-Bavarian corps facing Napoleon’s retreat from Leipzig. The 1911 Napoleonic Campaigns article, in the retreat after the Battle of the Nations, says the French found their way barred near Hanau by Wrede, that Napoleon and his army went straight at that force, and that the march afterwards was unmolested, the army reaching Mainz on the 5th of November. October, the 30th, and the 31st are not printed beside Hanau in the 1911 article, so the card keeps 1813. Mainz and the 5th of November are not in the Wikipedia account of the arrival, which instead names Frankfurt, so neither town is used above. The 1911 strength of 50,000 and Wikipedia’s range of 17,000–30,000 against 43,000 are not the same, so no strength is used. Drouot is named in the 1911 article only. Karl and Philipp are not in both, so the life uses Wrede. Napoleon already has a life.',
+  mapNote: 'Hanau, where Wrede’s Bavarians tried to bar Napoleon’s retreat in 1813 and were defeated.',
+  story: {
+    cause: 'Wrede’s Bavarians stood across the French road at Hanau.',
+    what: 'In 1813 Napoleon’s army forced a passage through that post.',
+    consequence: 'Wrede lost Hanau, and the French withdrawal went on.',
+  },
+  levels: {
+    primary: {
+      cause: 'After the defeat at Leipzig, Wrede placed a Bavarian corps on the road at Hanau to stop the French army that was falling back.',
+      what: 'In 1813 Napoleon brought that army against the Bavarian post, defeated Wrede, and left Hanau in French hands.',
+      consequence: 'The Bavarian stand failed, Hanau stayed with the French, and the retreat from Leipzig was not stopped.',
+    },
+    secondary: {
+      cause: 'The French army was already retiring after Leipzig when Wrede, leading a Bavarian corps, chose Hanau as the town where he would bar the road. That place lay on the line the columns still had to use. He did not leave the way open. The meeting in 1813 was a prepared stand against a withdrawing host, rather than a chance brush between small parties on an empty lane.',
+      what: 'Napoleon turned his soldiers against the corps Wrede had set at Hanau. The onset defeated those men and carried the town. When the action ended, Hanau was held by the French, and the road the Bavarians had tried to close was open again. Hours of any one battery are left out. The course kept for 1813 is the defeat of that blocking corps and the French hold on the town.',
+      consequence: 'Once Wrede had been beaten, the withdrawal he had hoped to cut continued past Hanau. The town did not become the place where the retiring army was trapped. His corps lost the ground it had occupied. Later miles of the march belong to other days. What 1813 settled at Hanau is the failure of the Bavarian stand and the French possession of the road.',
+    },
+    university: {
+      cause: 'A lost battle at Leipzig had already turned the French columns westward, and the question of that season was whether anyone would stand on the road before they slipped away. Wrede answered by posting Bavarian troops at Hanau. The town was not a random halt. It was the point he selected for an obstruction of the retirement. Choosing to fight there, instead of shadowing the columns from a flank, is the decision that produced the action of 1813.',
+      what: 'The business at Hanau was an assault by the emperor’s mass on the contingent occupying the town. Pressure from that assault shifted Wrede’s men off the ground and left the place in French possession. Particular guns are omitted. A count of prisoners is not stored. The action preserved is the 1813 defeat of the force Wrede had brought to Hanau, and the opening of the road his corps had tried to seal.',
+      consequence: 'Clearing the obstruction did not dissolve every hostile party still in the German lands. The corps which had occupied Hanau was the group removed, and the French were the side which had removed it. Their march was no longer stopped at that town. Further travel after the place was cleared lies beyond this fight. The consequence kept for 1813 is Wrede’s defeat at Hanau and a retirement that the Bavarian stand had failed to halt.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Hanau', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const wrede: EraFigure = {
+  id: 'wrede',
+  name: 'Wrede',
+  role: 'commander',
+  country: 'Bavaria',
+  allegiance: 'Bavaria',
+  note: 'Wikipedia calls him Karl Philipp von Wrede and Karl von Wrede, and places his Austro-Bavarian corps at Hanau on 30 October 1813, where Napoleon defeated him. The 1911 article says the Bavarians were marching under Wrede to intercept the retreat, and that the French found the way barred near Hanau by Wrede. The forenames are not in the 1911 article, so the life uses Wrede. The 30 October day is not in that article. Napoleon already has a life.',
+  bio: {
+    primary: 'Wrede led the Bavarian corps that tried to bar Napoleon’s retreat at Hanau in 1813, and was defeated there.',
+    secondary: 'Wrede commanded the Bavarian corps placed across the French line of retreat at Hanau in 1813. Napoleon brought the retiring army against that post and defeated it. Hanau passed into French hands, and the withdrawal Wrede had hoped to stop went on. His part is the command of the corps which lost the town and failed to halt the march.',
+    university: 'Wrede is the Bavarian general who, after Leipzig, stood with his corps on the road the French still needed. He chose Hanau for that obstruction in 1813. Napoleon’s army went straight at the post and defeated the men Wrede had set there. The town did not remain in his hands, and the retirement continued. The work attached to his name is that attempt to bar the road and its failure at Hanau.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Hanau', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const hanau1813Place: EraLine = {
+  id: 'hanau_1813_place',
+  name: 'Hanau',
+  from: '1813',
+  to: '1813',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'In 1813 Napoleon’s French army defeated Wrede’s Bavarians at Hanau and kept the road open.',
+  waypoints: [{ name: 'Hanau', lat: 50.132881, lng: 8.9169797 }],
+  sources: hanau1813.sources,
+};
+
+export const hanau1813Links: EraLink[] = [
+  { lineId: 'hanau_1813_place', eventId: 'hanau_1813', at: 0 },
+];
+
+export const pultusk1806Place: EraLine = {
+  id: 'pultusk_1806_place',
+  name: 'Pułtusk',
+  from: '1806-12',
+  to: '1806-12',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'In December 1806 French attacks met Bennigsen’s Russians at Pultusk, and the Russians then retreated.',
+  waypoints: [{ name: 'Pułtusk', lat: 52.7051109, lng: 21.0840274 }],
+  sources: pultusk1806.sources,
+};
+
+export const pultusk1806Links: EraLink[] = [
+  { lineId: 'pultusk_1806_place', eventId: 'pultusk_1806', at: 0 },
+];

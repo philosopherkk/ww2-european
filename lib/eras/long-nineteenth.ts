@@ -336,6 +336,14 @@ import {
   grossbeeren1813,
   grossbeeren1813Place,
   grossbeeren1813Links,
+  elchingen1805,
+  pultusk1806,
+  pultusk1806Place,
+  pultusk1806Links,
+  hanau1813,
+  wrede,
+  hanau1813Place,
+  hanau1813Links,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -985,6 +993,16 @@ const round29: EraEpisode = {
   links: [...montmirail1814Links, ...grossbeeren1813Links],
 };
 
+const round30: EraEpisode = {
+  id: 'long-nineteenth-round30',
+  title: 'Elchingen, Pultusk, and Hanau',
+  monthLabel: 'October 1805 – 1813',
+  events: [elchingen1805, pultusk1806, hanau1813],
+  lines: [pultusk1806Place, hanau1813Place],
+  figures: [wrede],
+  links: [...pultusk1806Links, ...hanau1813Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30] as EraEpisode[],
 };
