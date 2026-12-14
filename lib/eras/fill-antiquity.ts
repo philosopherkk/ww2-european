@@ -1420,6 +1420,7 @@ const carthage238Point: EraLine = {
   from: '0238',
   to: '0238',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Roman Empire',
   summary: 'In 238 Gordian I left his home at Thysdrus and marched to Carthage, where the rebellion was welcomed; the governor’s troops then defeated his militia near Carthage, and Gordian II was killed.',
   waypoints: [
@@ -1550,6 +1551,7 @@ const feiRiver383Place: EraLine = {
 export const ANTIQUITY_ROUND2_PLACE_LINES: EraLine[] = [carthage238Point, strasbourg357Point, feiRiver383Place];
 
 export const ANTIQUITY_ROUND2_PLACE_LINKS: EraLink[] = [
+  { lineId: 'carthage_238_place', eventId: 'carthage_238', at: 0 },
   { lineId: 'carthage_238_place', eventId: 'carthage_238', at: 1 },
   { lineId: 'strasbourg_357_place', eventId: 'strasbourg_357', at: 0 },
   { lineId: 'fei_river_383_place', eventId: 'fei_river_383', at: 0 },

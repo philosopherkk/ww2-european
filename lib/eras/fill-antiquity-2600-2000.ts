@@ -903,6 +903,7 @@ const heracleopolis2040March: EraLine = {
   from: '-2040',
   to: '-2040',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Thebes',
   summary:
     "In his fourteenth year Mentuhotep II sent the Theban army north down the river, and by his thirty-ninth year the northern capital of Heracleopolis was his.",
@@ -953,6 +954,7 @@ const thebesAbydosMarch: EraLine = {
   from: '-2065',
   to: '-2065',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Thebes',
   summary: "Intef II began his reign by thrusting north from Thebes, and after a war in which the city changed hands several times, Abydos was his.",
   waypoints: [
@@ -1148,7 +1150,9 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'ishbi_erra_isin_place', eventId: 'ishbi_erra_isin', at: 0 },
   { lineId: 'eshnunna_2026_place', eventId: 'eshnunna_2026', at: 0 },
   { lineId: 'rimush_sumer_revolt_place', eventId: 'rimush_sumer_revolt', at: 0 },
+  { lineId: 'heracleopolis_2040_march', eventId: 'heracleopolis_2040', at: 0 },
   { lineId: 'heracleopolis_2040_march', eventId: 'heracleopolis_2040', at: 1 },
+  { lineId: 'thebes_abydos_march', eventId: 'intef_abydos', at: 0 },
   { lineId: 'thebes_abydos_march', eventId: 'intef_abydos', at: 1 },
   { lineId: 'kubaba_kish_place', eventId: 'kubaba_kish', at: 0 },
 ];

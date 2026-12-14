@@ -451,6 +451,7 @@ const carthagoNovaBaecula208: EraLine = {
   from: '-209',
   to: '-208',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Roman Republic',
   summary: 'After storming Carthago Nova in 209 BC, Scipio led the same army south against Hasdrubal Barca, who had wintered at Baecula on the Baetis, and fought him there early in 208 BC.',
   waypoints: [{ name: 'Carthago Nova', lat: 37.6155018, lng: -0.987511 }, { name: 'Baecula', lat: 38.007, lng: -3.119 }],
@@ -1569,5 +1570,6 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'alesia_52_march', eventId: 'alesia_52', at: 0 },
   { lineId: 'alesia_52_march', eventId: 'alesia_52', at: 1 },
   { lineId: 'demetrias_thermopylae_191', eventId: 'thermopylae_191', at: 1 },
-  { lineId: 'carthago_nova_baecula_208', eventId: 'carthago_nova_209', at: 0 },
+  { lineId: 'carthago_nova_baecula208', eventId: 'carthago_nova_209', at: 0 },
+  { lineId: 'carthago_nova_baecula208', eventId: 'carthago_nova_209', at: 1 },
 ];

@@ -499,6 +499,7 @@ const gaza332March: EraLine = {
   from: '-332',
   to: '-332',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Macedon',
   summary:
     'After the storming of Tyre in July 332 BC the Macedonian army marched south along the coast and invested Gaza, whose engines from Tyre breached the walls.',
@@ -528,9 +529,10 @@ const susaPersepolis330: EraLine = {
   from: '-331',
   to: '-330',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Macedon',
   summary:
-    'Alexander left Susa on the royal road east to Persepolis, and the Persian army tried to stop him at the pass guarding the capital in 330 BCE.',
+    'After taking Susa, Alexander took the mountain road into Persis in 330 BC, was held at the Persian Gate, and then reached Persepolis.',
   waypoints: [
     { name: 'Susa', lat: 32.2003687, lng: 48.2489839 },
     { name: 'Persian Gate', lat: 30.70833, lng: 51.59861 },
@@ -1067,9 +1069,12 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'corupedium_281_place', eventId: 'corupedium_281', at: 0 },
   { lineId: 'raphia_217_place', eventId: 'raphia_217', at: 0 },
   { lineId: 'tyre_332_place', eventId: 'tyre_332', at: 0 },
+  { lineId: 'gaza_332_march', eventId: 'gaza_332', at: 0 },
   { lineId: 'gaza_332_march', eventId: 'gaza_332', at: 1 },
   { lineId: 'persian_gate_330_place', eventId: 'persian_gate_330', at: 0 },
+  { lineId: 'susa_persepolis_330', eventId: 'persian_gate_330', at: 0 },
   { lineId: 'susa_persepolis_330', eventId: 'persian_gate_330', at: 1 },
+  { lineId: 'susa_persepolis_330', eventId: 'persian_gate_330', at: 2 },
   { lineId: 'salamis_306_place', eventId: 'salamis_306', at: 0 },
   { lineId: 'rhodes_305_place', eventId: 'rhodes_305', at: 0 },
   { lineId: 'susa_opis_324', eventId: 'susa_weddings_324', at: 0 },
