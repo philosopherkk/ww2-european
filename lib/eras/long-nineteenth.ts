@@ -344,6 +344,15 @@ import {
   wrede,
   hanau1813Place,
   hanau1813Links,
+  durrenstein1805,
+  durrenstein1805Place,
+  durrenstein1805Links,
+  hollabrunn1805,
+  hollabrunn1805Place,
+  hollabrunn1805Links,
+  maloyaroslavets1812,
+  maloyaroslavets1812Place,
+  maloyaroslavets1812Links,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -1003,6 +1012,16 @@ const round30: EraEpisode = {
   links: [...pultusk1806Links, ...hanau1813Links],
 };
 
+const round31: EraEpisode = {
+  id: 'long-nineteenth-round31',
+  title: 'Dürnstein, Hollabrunn, and Maloyaroslavets',
+  monthLabel: 'November 1805 – October 1812',
+  events: [durrenstein1805, hollabrunn1805, maloyaroslavets1812],
+  lines: [durrenstein1805Place, hollabrunn1805Place, maloyaroslavets1812Place],
+  figures: [],
+  links: [...durrenstein1805Links, ...hollabrunn1805Links, ...maloyaroslavets1812Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30, round31] as EraEpisode[],
 };

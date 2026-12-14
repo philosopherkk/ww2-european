@@ -6847,3 +6847,171 @@ export const pultusk1806Place: EraLine = {
 export const pultusk1806Links: EraLink[] = [
   { lineId: 'pultusk_1806_place', eventId: 'pultusk_1806', at: 0 },
 ];
+
+export const durrenstein1805: EraEvent = {
+  id: 'durrenstein_1805',
+  date: '1805-11-11',
+  precision: 'day',
+  title: 'Battle of Dürrenstein',
+  kind: 'battle',
+  fronts: ['danube'],
+  countries: ['France', 'Russia'],
+  figures: [],
+  note: 'Wikipedia dates the battle 11 November 1805 and calls it the Battle of Dürenstein, also known as Dürrenstein and as the Battle of Krems, on the Danube near Krems. It names a French division under Gazan, of Mortier’s corps, trapped by Russian and Austrian troops, and equates Dürenstein with modern Dürnstein. The 1911 Napoleonic Campaigns article, after the surrender at Ulm on 22 October, the day after Trafalgar, says the severe action of Dürrenstein near Krems fell on the 11th, paired in the same sentence with Hollabrünn on the 16th of November. Gazan, Mortier, the Austrian contingent, and the word trapped are not in that sentence, so they are not used above. The year is the 1805 campaign. Mortier and Kutuzov already have lives, and neither is named for this action in the 1911 sentence.',
+  mapNote: 'Dürnstein, called Dürrenstein in 1805, where French and Russian troops fought a severe action near Krems on 11 November.',
+  story: {
+    cause: 'Russian soldiers held ground near Krems as French columns arrived.',
+    what: 'On 11 November 1805 those columns fought them at Dürrenstein.',
+    consequence: 'The meeting became a severe action beside the Danube.',
+  },
+  levels: {
+    primary: {
+      cause: 'A French host moving down the Danube valley ran into Russian soldiers posted by Krems, at the place called Dürrenstein, while the autumn campaign of 1805 was still open.',
+      what: 'Contact on 11 November 1805 turned into hard fighting, and the French soldiers engaged there had to struggle rather than walk past the Russian post.',
+      consequence: 'Dürrenstein did not pass as a quiet stage on the road, and the weight of that November clash stayed with the troops who had met there.',
+    },
+    secondary: {
+      cause: 'After the enemy had given ground along the river, French troops kept up the pursuit toward the bend at Krems. Dürrenstein lay close to that town. The soldiers who reached it were still part of the same autumn advance, not a fresh army raised for a different war. Russian troops were the opponents waiting in that neighbourhood. The meeting was a chosen contact on the Danube, not a lost patrol stumbling into a farm.',
+      what: 'On 11 November 1805 the contact became a real engagement. French troops had to fight at Dürrenstein instead of filing past an empty bank. The opponents answered and made the day severe. No roll of guns is stored, and no village clock of the afternoon is kept. The course of the date is that engagement beside Krems and the effort it demanded of the men who stood there.',
+      consequence: 'When the day closed, Dürrenstein had been a battle, not a mere halt on the road. The French advance along the Danube had paid for the passage with a hard action. The wider season did not stop on that bend, yet the post could no longer be described as unfought. What 11 November 1805 settled is the severity of the clash near Krems and the fact that French troops had been brought to a stand there.',
+    },
+    university: {
+      cause: 'The autumn of 1805 had already carried French columns down the Danube behind an enemy who was giving ground. Those opponents fell back as far as Krems, and Dürrenstein stood beside that reach of the river. Arriving there was not the opening of a separate conflict. It was the decision to keep touch with soldiers who had slipped downstream rather than halt and leave the bend untested. The morning of 11 November belongs to that choice. No fresh declaration of war was required. The armies already in motion simply met on the ground the retreat had reached.',
+      what: 'Fighting on 11 November 1805 at Dürrenstein was an engagement in earnest. French soldiers could not treat the bank as an open road, and the Russian side did not melt away at the first contact. The day asked for a real contest between the troops who had arrived and the troops who were holding the neighbourhood of Krems. Particular battalions and any count of prisoners are omitted. What remains is a severe action on that date, fought where the river runs by Dürrenstein.',
+      consequence: 'A hard action at Dürrenstein did not write the last line of the 1805 campaign. It did fix the bend near Krems as fought ground. French troops moving along the Danube had been stopped long enough to battle, and the opponents who received them had shown they would stand. Later miles toward the interior belong to other days. The result kept for 11 November 1805 is that severe engagement, and a pursuit which had ceased to be unopposed.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_D%C3%BCrenstein', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const hollabrunn1805: EraEvent = {
+  id: 'hollabrunn_1805',
+  date: '1805-11-16',
+  precision: 'day',
+  title: 'Battle of Hollabrunn',
+  kind: 'battle',
+  fronts: ['danube'],
+  countries: ['France', 'Russia'],
+  figures: [],
+  note: 'Wikipedia dates the battle 16 November 1805 and calls it the Battle of Schöngrabern, also known as the Battle of Hollabrunn, fought near Hollabrunn. It places Bagration’s rearguard about 6 km north of the town, above Schöngrabern, against Murat and Lannes. The 1911 Napoleonic Campaigns article spells the place Hollabrünn and dates the severe action to the 16th of November in the same sentence as Dürrenstein on the 11th. Schöngrabern, the distance north of the town, Bagration, Murat, and Lannes are not in that sentence, so they are not used above. Hollabrünn and Hollabrunn are spellings of the same town. Bagration, Murat, and Lannes already have lives.',
+  mapNote: 'Hollabrunn, where French and Russian troops fought a severe action on 16 November 1805.',
+  story: {
+    cause: 'French troops still on the autumn march met Russians near Hollabrunn.',
+    what: 'On 16 November 1805 the armies fought a severe action there.',
+    consequence: 'Hollabrunn stayed a hard post, and the season’s march went on.',
+  },
+  levels: {
+    primary: {
+      cause: 'Five days after the clash near Krems, French soldiers still on the autumn march came upon Russian troops holding ground by the town of Hollabrunn.',
+      what: 'The meeting on 16 November 1805 became another severe action, and the French advance guard had to fight for the ground instead of passing an empty road.',
+      consequence: 'Hollabrunn did not fall behind the columns as a quiet town, and the November pursuit still had opponents in front of it.',
+    },
+    secondary: {
+      cause: 'The same autumn pursuit that had already met resistance near Krems was still on the road in mid-November. French troops were pushing onward. Russian soldiers took post near Hollabrunn to meet them. The town was not an accident of a blank march. It was where that second contact of the month was accepted. The opening is the decision to fight there rather than slide past toward the next city.',
+      what: 'On 16 November 1805 the contact at Hollabrunn turned severe. French soldiers had to engage the Russian post instead of treating the highway as clear. The opponents stood and made a battle of the day. No strength is copied, and no hour of a single gun is kept. The course of the date is the engagement at Hollabrunn and the effort it took to get beyond that town.',
+      consequence: 'Hollabrunn closed as a fought place. The French pursuit did not record the town as a clear passage. Russian troops had imposed another hard action on the columns, and the season did not end on that field. Later movement of the autumn sits beyond this date. What 16 November 1805 leaves is a severe engagement at Hollabrunn and a march that had again been brought to battle.',
+    },
+    university: {
+      cause: 'By the middle of November 1805 the French advance was no longer a walk behind a vanishing rearguard. A severe action had already been fought near Krems on the 11th. The next post the columns had to face was Hollabrunn. Russian troops were the soldiers placed to receive them. Choosing that town for the stand, and choosing to attack it rather than wait, is what produced the engagement of the 16th. The wider war was already under way. This morning did not invent a new one. The armies simply met again on the road.',
+      what: 'The business at Hollabrunn on 16 November 1805 was a battle, not a courier’s delay. French troops struck the Russian position and found it willing to fight. The day ran as a severe action on ground tied to that town. Names of particular marshals are omitted. No table of losses is stored. The action preserved is the contest at Hollabrunn between the pursuing French and the Russian troops who stood there through the day.',
+      consequence: 'Hollabrunn cost a severe action and did not end the campaign of 1805. French columns still had fighting in front of them after the 16th, and the Russian side had again compelled a battle on the road. The meetings that followed later in the month belong to other ground. The consequence kept for 16 November 1805 is the engagement itself, and a pursuit which had been forced to fight twice between the Danube bend and this town. The autumn march left Hollabrunn as fought ground.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sch%C3%B6ngrabern', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const maloyaroslavets1812: EraEvent = {
+  id: 'maloyaroslavets_1812',
+  date: '1812-10-24',
+  precision: 'day',
+  title: 'Battle of Maloyaroslavets',
+  kind: 'battle',
+  fronts: ['eastern_europe'],
+  countries: ['France', 'Russia'],
+  figures: [],
+  note: 'Wikipedia dates the battle 24 October 1812 at Maloyaroslavets, during the French invasion of Russia, after the army left Moscow, and calls it Kutuzov’s battle to force Napoleon onto the retreat. It also allows the Franco-Italian side a marginal edge. The 1911 Napoleonic Campaigns article, in the 1812 campaign, says the army moved on the 19th and that the French were thoroughly worsted on the 24th in the battle of Maloyaroslavetz, after which the retreat began. The two verdicts are not the same, so no winner is used above. The shared sequel is the retreat. Kutusov is the 1911 spelling elsewhere in that article and is not in the Maloyaroslavetz sentence, so Kutuzov is not a figure here. Napoleon and Kutuzov already have lives.',
+  mapNote: 'Maloyaroslavets, where the French army and the Russians fought on 24 October 1812, before the retreat through Russia.',
+  story: {
+    cause: 'The French army, lately at Moscow, met the Russians at Maloyaroslavets.',
+    what: 'On 24 October 1812 the armies fought in that town.',
+    consequence: 'The invasion’s next road was the retreat through Russia.',
+  },
+  levels: {
+    primary: {
+      cause: 'Once the French host that had occupied Moscow was on the move again, it ran into the Russian army at Maloyaroslavets in the second half of October 1812.',
+      what: 'On 24 October 1812 French troops and Russian troops fought a battle at Maloyaroslavets, and the contest occupied the town.',
+      consequence: 'After that battle the French road through Russia was the retreat, and the invasion did not open fresh country beyond the town.',
+    },
+    secondary: {
+      cause: 'The French army had been gathered at Moscow when October opened. Midway through the month it moved, and the move brought it to Maloyaroslavets. Russian troops were there to meet it. The collision was a set battle on the way out of the occupied city, not a skirmish between foragers. The cause is that October march from the Moscow country onto the town where the 24th would be fought.',
+      what: 'The engagement fell on 24 October 1812. French soldiers and Russian soldiers fought at Maloyaroslavets through the day. The town saw a full battle between those armies. No strength is copied, and no neighbouring village is added. The course kept is that fight, on that date, inside Maloyaroslavets.',
+      consequence: 'Whoever held the last street, the march that followed was the retreat from Russia. The French army did not turn the day into an open road into fresh country. Maloyaroslavets marks the fight after which the invasion bent back into withdrawal. Later snow and river crossings belong to other dates. What 24 October 1812 settled is the battle at that town and the retreat which came after it.',
+    },
+    university: {
+      cause: 'By late October 1812 the French army that had sat at Moscow could not remain there. It moved, and the direction of that movement carried it against Russian troops at Maloyaroslavets. The town was the point where the march out of the occupied city became a battle. No separate war was declared for the 24th. The invasion already in progress simply found an enemy willing to stand on the road the columns had taken. That decision to move, and the Russian decision to fight the move, is the cause of the action.',
+      what: 'Combat on 24 October 1812 filled Maloyaroslavets. French troops and Russian troops contested the place from the time they met until the day had run its course. The town was the battlefield of the invasion’s October crisis, not a depot passed in the dark. Particular battalions and any count of guns stay out. Neighbouring places used to colour the march are omitted. The action preserved is the battle at Maloyaroslavets on that October day, fought by the French army against the Russians.',
+      consequence: 'After Maloyaroslavets the French army’s path through Russia was withdrawal, not a fresh advance into untouched country. The invasion had acquired a retreat. Russian troops remained an army in the field, and the French remained an army in motion away from the season’s high point at Moscow. River disasters and winter marches lie beyond the 24th. The consequence kept is the battle at Maloyaroslavets and the retreat that followed it. The day changed the direction of the invasion.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Maloyaroslavets', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const durrenstein1805Place: EraLine = {
+  id: 'durrenstein_1805_place',
+  name: 'Dürnstein',
+  from: '1805-11-11',
+  to: '1805-11-11',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 11 November 1805 French and Russian troops fought a severe action at Dürrenstein, near Krems.',
+  waypoints: [{ name: 'Dürnstein', lat: 48.3953879, lng: 15.5203111 }],
+  sources: durrenstein1805.sources,
+};
+
+export const durrenstein1805Links: EraLink[] = [
+  { lineId: 'durrenstein_1805_place', eventId: 'durrenstein_1805', at: 0 },
+];
+
+export const hollabrunn1805Place: EraLine = {
+  id: 'hollabrunn_1805_place',
+  name: 'Hollabrunn',
+  from: '1805-11-16',
+  to: '1805-11-16',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 16 November 1805 French and Russian troops fought a severe action at Hollabrunn.',
+  waypoints: [{ name: 'Hollabrunn', lat: 48.5625384, lng: 16.0798033 }],
+  sources: hollabrunn1805.sources,
+};
+
+export const hollabrunn1805Links: EraLink[] = [
+  { lineId: 'hollabrunn_1805_place', eventId: 'hollabrunn_1805', at: 0 },
+];
+
+export const maloyaroslavets1812Place: EraLine = {
+  id: 'maloyaroslavets_1812_place',
+  name: 'Maloyaroslavets',
+  from: '1812-10-24',
+  to: '1812-10-24',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 24 October 1812 the French army and the Russians fought at Maloyaroslavets, and the retreat through Russia followed.',
+  waypoints: [{ name: 'Maloyaroslavets', lat: 55.0121810, lng: 36.4590246 }],
+  sources: maloyaroslavets1812.sources,
+};
+
+export const maloyaroslavets1812Links: EraLink[] = [
+  { lineId: 'maloyaroslavets_1812_place', eventId: 'maloyaroslavets_1812', at: 0 },
+];
