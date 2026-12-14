@@ -1769,6 +1769,1336 @@
       "cause": "Wellington planted his line near Waterloo. He waited there for Blücher’s beaten men.",
       "what": "French soldiers hurled themselves at his line. Blücher’s arrival finished Napoleon’s ruin.",
       "consequence": "Prussian horsemen chased the French all through the dark. On 7 July the allies marched into Paris."
+    },
+    "eurymedon_466": {
+      "cause": "Persian warships and troops massed beside Aspendos. They waited where the Eurymedon meets the sea.",
+      "what": "Cimon smashed their boats in a fierce clash. His men stormed ashore and scattered the camp.",
+      "consequence": "Cimon claimed twin victories by the river. Persia suffered defeat both afloat and ashore."
+    },
+    "sybota_433": {
+      "cause": "Corfu sought Athenian aid against Corinth in 433 BC. Ten Athenian vessels arrived with strict orders.",
+      "what": "Rival navies clashed off Sybota. Athenian crews entered the battle once their friends began losing.",
+      "consequence": "Corinth held an early edge. Twenty extra Athenian vessels arrived, so Corinth abandoned its landing."
+    },
+    "mytilene_427": {
+      "cause": "Lesbos plotted a rebellion against Athenian rule. Athens acted in 428 BC to crush Mytilene’s uprising.",
+      "what": "Citizens voted for Cleon’s harsh punishment in 427 BC. Next day, lawmakers reversed that deadly decree.",
+      "consequence": "Just the ringleaders faced death. Ordinary residents survived, and their town stayed populated."
+    },
+    "sphacteria_425": {
+      "cause": "Athenian troops controlled the coast by Pylos bay. Spartan warriors sat marooned on rocky Sphacteria.",
+      "what": "Demosthenes and Cleon landed fighters there in 425 BC. Outmatched, the isolated Spartans laid down their weapons.",
+      "consequence": "Athenians captured 292 enemy troops, including 120 Spartans. Fear for these hostages kept Sparta out of Attica."
+    },
+    "melos_416": {
+      "cause": "Athenian forces surrounded Melos under a tight blockade. Trapped defenders could not break free.",
+      "what": "Philocrates arrived with reinforcements, forcing Melos to surrender. Athenians executed the men and enslaved everyone else.",
+      "consequence": "Five hundred settlers from Athens soon moved onto Melos. They took over the conquered island."
+    },
+    "veii_396": {
+      "cause": "Proud Etruscan Veii stood against Rome for generations. Camillus marched his legions there in 396 BC.",
+      "what": "Roman troops surrounded the walls and carved an underground passage. Soldiers crept inside and seized the town.",
+      "consequence": "Eliminating this close neighbour boosted Roman strength. Rome grew far more dominant after 396 BC."
+    },
+    "caudine_321": {
+      "cause": "War raged between Rome and Samnium in 321 BC. Soldiers marched out from Calatia hoping to save Luceria.",
+      "what": "Foes sealed both ends of the Caudine Forks. Roman troops were cornered inside a narrow valley.",
+      "consequence": "Trapped soldiers had zero chance of breaking free. Their rescue mission toward Luceria ground to a halt."
+    },
+    "sentinum_295": {
+      "cause": "Rome fought Samnites and their Celtic partners in 295 BC. Both sides clashed beside Sentinum, modern Sassoferrato.",
+      "what": "Consul Decius Mus sacrificed himself leading a fierce attack. Consul Fabius Rullianus pressed on to claim Roman triumph.",
+      "consequence": "Shattering that combined resistance gave Rome greater control. Central Italy fell firmly under Roman sway."
+    },
+    "agrigentum_262": {
+      "cause": "Rome and Carthage battled across Sicily in 262 BC. Two Roman consuls marched to surround Agrigentum.",
+      "what": "Roman lines trapped Hannibal’s defenders inside. Hanno arrived from Africa with troops to break the siege.",
+      "consequence": "Hanno withdrew, leaving Rome to seize modern Agrigento. Still, Hannibal slipped away with his soldiers."
+    },
+    "mylae_260": {
+      "cause": "Fighting Carthage for Sicily, Rome constructed new warships. Both rivals prepared to clash in 260 BC.",
+      "what": "Roman commander Duilius led his sailors against Carthaginian vessels. His forces triumphed off Mylae.",
+      "consequence": "Carthaginian ships suffered a major setback on the waves. Rome celebrated a famous maritime success."
+    },
+    "ecnomus_256": {
+      "cause": "In 256 BC, 330 Roman vessels headed for Africa. Off southern Sicily, 350 Carthaginian craft blocked them.",
+      "what": "Consuls Regulus and Vulso outfought enemy admirals Hanno and Hamilcar. Roman crews shattered the opposing armada.",
+      "consequence": "With the ocean clear, Roman ships continued forward. They brought the conflict directly onto African soil."
+    },
+    "tunes_255": {
+      "cause": "Roman soldiers remained on African soil in 255 BC. General Regulus led his expedition close to Tunis.",
+      "what": "Spartan general Xanthippus guided Carthaginian troops into battle. They crushed the Roman force and captured Regulus.",
+      "consequence": "With their leader locked up, Rome’s invasion collapsed. Carthage had saved itself from the Roman threat."
+    },
+    "panormus_250": {
+      "cause": "Sicily remained a fierce battleground in 250 BC. Rival armies from Rome and Carthage confronted each other.",
+      "what": "Roman commander Metellus outmanoeuvred Hasdrubal outside Panormus. His troops routed the Carthaginian attackers.",
+      "consequence": "Hasdrubal’s forces retreated in defeat. Roman soldiers secured control around Panormus that year."
+    },
+    "drepana_249": {
+      "cause": "In 249 BC, Consul Pulcher left the Lilybaeum siege. He sailed his Roman warships to raid Drepana.",
+      "what": "Carthaginian leader Adherbal sailed out to fight. His crews crushed the Roman attackers off the harbour.",
+      "consequence": "Pulcher suffered a stinging naval loss. Carthage kept firm hold of modern Trapani."
+    },
+    "aegates_241": {
+      "cause": "Roman and Carthaginian warships met at sea. This final naval clash happened on 10 March 241 BC.",
+      "what": "Lutatius Catulus guided Roman sailors to victory. They smashed Hanno’s Carthaginian vessels among the islands.",
+      "consequence": "Beaten at sea, Carthage agreed to peace terms. Rome gained full control of Sicily."
+    },
+    "carthage_146": {
+      "cause": "During the Third Punic War, Roman legions targeted Carthage. That great port stood beside the Gulf of Tunis.",
+      "what": "Under Scipio Aemilianus, Roman soldiers levelled Carthage in 146 BC. They wiped out the ancient metropolis.",
+      "consequence": "Carthage’s Punic era finished, ending the war. Another settlement eventually rose over those ruins."
+    },
+    "corinth_146": {
+      "cause": "War broke out between Rome and the Achaean League. Combat soon reached Corinth on Greece’s narrow isthmus.",
+      "what": "General Mummius led his victorious legions inside. Soldiers plundered and wrecked Corinth during 146 BC.",
+      "consequence": "Corinth lay shattered after the brutal raid. The Achaean League had lost its greatest stronghold."
+    },
+    "aquae_sextiae_102": {
+      "cause": "Teutones and Ambrones warriors headed toward the Alps. Roman general Gaius Marius tracked them with his legions.",
+      "what": "In 102 BC, Marius attacked near modern Aix-en-Provence. His soldiers crushed both migrating tribes at Aquae Sextiae.",
+      "consequence": "Those invaders never crossed into Italy. One year later, Marius also beat the Cimbri at Vercellae."
+    },
+    "vercellae_101": {
+      "cause": "Cimbri warriors still roamed northern Italy in 101 BC. They faced Roman legions across wide flat ground.",
+      "what": "Marius and Catulus joined forces near modern Vercelli. Together they shattered the Cimbri host at Vercellae.",
+      "consequence": "That victory finished the Cimbrian War. Northern invaders never reached Rome to capture the capital."
+    },
+    "athens_86": {
+      "cause": "Aristion governed Athens on behalf of Pontus’s ruler Mithridates. Roman general Sulla marched there to seize control.",
+      "what": "Sulla blockaded Piraeus and surrounded Athens. His troops broke inside on 1 March 86 BC, looting thoroughly.",
+      "consequence": "Aristion’s rule collapsed during the plunder. Mithridates lost his key Greek stronghold."
+    },
+    "colline_82": {
+      "cause": "Pontius Telesinus led Samnite fighters toward Rome in 82 BC. Sulla hurried back from fighting Marian rivals.",
+      "what": "Both sides clashed fiercely outside Porta Collina. After tough combat, Sulla’s troops scattered the Samnite attackers.",
+      "consequence": "Sulla won total power over Rome, ending civil strife. He soon outlawed his political opponents."
+    },
+    "dyrrhachium_48": {
+      "cause": "Caesar tried trapping Pompey’s troops in 48 BC. He built lines around modern Durrës.",
+      "what": "Pompey broke through and beat Caesar’s men. Caesar retreated eastward toward Thessaly’s broad plains.",
+      "consequence": "Despite this setback, Caesar kept fighting. Both rivals marched toward Pharsalus for their decisive showdown."
+    },
+    "zela_47": {
+      "cause": "King Pharnaces roamed freely across Asia Minor. Caesar brought his legions to stop him in 47 BC.",
+      "what": "Caesar crushed Pontic forces near modern Zile. That swift triumph happened on 2 August 47 BC.",
+      "consequence": "Caesar famously summed up his rapid success. He wrote that he came, saw, and conquered."
+    },
+    "munda_45": {
+      "cause": "Pompey’s sons resisted Julius Caesar from Spain. Caesar marched west to confront them in March 45 BC.",
+      "what": "Fierce fighting erupted on 17 March 45 BC. Roman legions overwhelmed their rivals on Munda’s battlefield.",
+      "consequence": "This triumph finished Caesar’s final military campaign. He headed home to Rome victorious."
+    },
+    "forum_gallorum_43": {
+      "cause": "While Mark Antony surrounded Mutina, Senate troops marched north. Consuls Pansa and Hirtius advanced alongside young Octavian.",
+      "what": "Fierce combat erupted inside Forum Gallorum village. Both Antony and Pansa suffered heavy casualties, unlike Hirtius.",
+      "consequence": "Soldiers pulled back toward Mutina next day. Antony’s blockade held firm, setting up another clash."
+    },
+    "mutina_43": {
+      "cause": "Mark Antony trapped Decimus Brutus within modern Modena. Rome’s Senate dispatched consuls to rescue him.",
+      "what": "Hirtius and Octavian stormed Antony’s camp in 43 BC. Hirtius died fighting, and Octavian rescued his corpse.",
+      "consequence": "Antony abandoned the blockade and retreated. With both consuls dead, Octavian took command of the victorious troops."
+    },
+    "bedriacum_69": {
+      "cause": "After Galba died in 69, Otho seized Rome’s throne. Meanwhile, rival claimant Vitellius marched south with legions.",
+      "what": "Vitellius’s forces beat Otho’s troops near modern Calvatone. That bloody clash happened beside Cremona.",
+      "consequence": "Otho ended his own life to stop further bloodshed. Vitellius claimed Rome as emperor."
+    },
+    "betar_135": {
+      "cause": "Years of tension sparked a Jewish uprising in 132. Bar Kokhba led rebels across Judaea against Rome.",
+      "what": "Emperor Hadrian’s plan to rebuild Jerusalem fuelled anger. Roman legions ruthlessly stamped out the rebellion.",
+      "consequence": "With Jerusalem captured, the rebellion collapsed in 135. Roman troops killed Bar Kokhba inside Bethar’s fortress."
+    },
+    "naissus_269": {
+      "cause": "Raiders from Gothia swept across the Balkans. Newly crowned Emperor Claudius marched out in 268.",
+      "what": "In 269, Roman legions wiped out huge Gothic hosts. The battle raged near modern Niš in Moesia.",
+      "consequence": "Balkan raiders retreated in defeat. Grateful Romans honoured Emperor Claudius with the title Gothicus."
+    },
+    "rome_455": {
+      "cause": "Following a 442 peace agreement, Gaiseric governed North Africa. His Vandal and Alan followers obeyed him.",
+      "what": "Gaiseric’s warriors seized Rome during June 455. Raiders ransacked buildings and carried off priceless treasures.",
+      "consequence": "Rome stood looted and impoverished. Gaiseric kept full control of his North African realm."
+    },
+    "battle_of_callinicum_531": {
+      "cause": "Persia and Byzantium kept fighting after Dara. General Belisarius met Sasanian troops beside the Euphrates in 531.",
+      "what": "Persian warriors overcame Byzantine resistance near modern Raqqa. Belisarius suffered a rare setback.",
+      "consequence": "Sasanian commanders celebrated their triumph along the river. Belisarius withdrew with his beaten soldiers."
+    },
+    "hijrah_622": {
+      "cause": "Danger threatened Muhammad and early Muslims inside Mecca. They decided to relocate during 622.",
+      "what": "Believers journeyed northward to Medina together. History remembers this famous migration as their flight.",
+      "consequence": "Medina welcomed the newcomers warmly. Muslims mark 622 as year one of their calendar."
+    },
+    "conquest_of_mecca_630": {
+      "cause": "Early in 630, Muhammad guided Muslim troops toward Mecca. He personally led the expedition.",
+      "what": "Mecca surrendered without prolonged resistance. Muhammad gained control of the city that year.",
+      "consequence": "Capture of Mecca settled their long struggle. Muhammad secured lasting authority over the city."
+    },
+    "alexandria_646": {
+      "cause": "Armed resistance challenged Arab rule inside Alexandria during 646. Amr ibn al-As marched to restore order.",
+      "what": "Amr’s soldiers crushed the rival troops in battle. They secured Alexandria during 646.",
+      "consequence": "Opposition inside the Egyptian port collapsed. Amr ibn al-As held unchallenged control there."
+    },
+    "battle_of_the_masts_655": {
+      "cause": "Byzantine warships sailed into the eastern Mediterranean in 655. They confronted an Arab navy.",
+      "what": "Arab sailors shattered the imperial ships at sea. Chroniclers named this clash the Battle of the Masts.",
+      "consequence": "Byzantium’s naval dominance took a severe blow. Arab mariners proved their strength on open water."
+    },
+    "battle_of_siffin_657": {
+      "cause": "Caliph Ali and Mu’awiya assembled rival troops near Raqqa. Both sides faced off at Siffin in 657.",
+      "what": "Before either side won, Mu’awiya’s Syrians proposed peaceful talks. Ali agreed, halting the combat.",
+      "consequence": "Neither leader claimed battlefield triumph. Their dispute moved from weapons to formal negotiation."
+    },
+    "muawiya_damascus_661": {
+      "cause": "Taking power in 661, Mu’awiyah launched a new ruling line. He picked Damascus to be his headquarters.",
+      "what": "The new ruler’s household and officials gathered in Damascus. Government business ran from there.",
+      "consequence": "Damascus served as Umayyad headquarters starting in 661. Mu’awiyah governed his empire from that hub."
+    },
+    "constans_syracuse_668": {
+      "cause": "Byzantine ruler Constans II stayed in Syracuse during 668. Trouble awaited him inside the Sicilian port.",
+      "what": "Assassins murdered Constans II inside Syracuse that year. His rule came to a sudden end.",
+      "consequence": "Constantine IV inherited his father’s imperial crown. Power shifted smoothly to the young successor."
+    },
+    "siege_of_constantinople_674": {
+      "cause": "Arab warships sailed toward Byzantium’s capital in 674. Raiders hoped to starve Constantinople into surrender.",
+      "what": "Enemy vessels blockaded the city’s waters for years. Constant sea assaults lasted until 678.",
+      "consequence": "Constantinople held out until both sides agreed to peace. The four-year blockade finally ended."
+    },
+    "nara_710": {
+      "cause": "Japanese rulers wanted one permanent home for government. Leaders selected Nara in 710.",
+      "what": "Officials established Nara as Japan’s official capital. Royal builders shaped the new centre.",
+      "consequence": "Nara hosted the imperial court until 784. Emperors governed Japan from there for decades."
+    },
+    "treaty_of_orihuela_713": {
+      "cause": "Muslim armies pushed across Spain in 713. Visigoth leaders defending Orihuela sought peaceful terms.",
+      "what": "Both sides sealed a formal pact at Orihuela. Newcomers and local Visigoths agreed on clear rules.",
+      "consequence": "Peaceful terms settled Orihuela’s future without destruction. The 713 pact bound both communities together."
+    },
+    "battle_of_ardabil_730": {
+      "cause": "Khazar warriors confronted Arab soldiers near Ardabil in 730. Brutal fighting stretched across three full days.",
+      "what": "Khazar fighters smashed through Arab lines. They claimed a major triumph at Ardabil.",
+      "consequence": "Victorious Khazars marched deep into Azerbaijan. Their troops even advanced into northern Iraq."
+    },
+    "ravenna_751": {
+      "cause": "Byzantine officials governed northern Italy from Ravenna. Lombard warriors attacked that stronghold in 751.",
+      "what": "Lombard troops overwhelmed the defences and seized Ravenna. Their conquest abolished the Byzantine exarchate.",
+      "consequence": "Imperial rule vanished from Ravenna after 751. Lombards controlled the former Byzantine headquarters."
+    },
+    "an_lushan_changan_755": {
+      "cause": "Rebel commander An Lushan led troops against Chang’an. His revolt threatened Tang rule in 755.",
+      "what": "As rebel forces closed in, China’s emperor escaped. Chang’an faced fierce pressure across 755 and 756.",
+      "consequence": "Assassins killed An Lushan before peace returned. Still, the devastating conflict raged until 763."
+    },
+    "luoyang_762": {
+      "cause": "Armies targeted China’s eastern capital, Luoyang, in 762. Defenders braced for a major assault.",
+      "what": "Attacking troops stormed Luoyang, also known as Loyang. They wrested control from its defenders.",
+      "consequence": "Luoyang changed rulers during 762. Losing the eastern capital shook existing control."
+    },
+    "baghdad_762": {
+      "cause": "Abbasid ruler al-Mansur wanted a brand-new imperial headquarters. He began planning his capital in 762.",
+      "what": "Builders laid out Baghdad that same year. Royal courtiers and officials soon moved inside.",
+      "consequence": "Baghdad became the Abbasid dynasty’s heart from 762. Al-Mansur ruled his realm from this purpose-built centre."
+    },
+    "massacre_of_verden_782": {
+      "cause": "Ongoing conflict pitted Charlemagne against Saxony’s pagan tribes. Campaigns led the Frankish monarch toward Verden in 782.",
+      "what": "Charlemagne commanded soldiers to execute 4,500 Saxon captives. History calls this grim act the Massacre of Verden.",
+      "consequence": "Bloodshed at Verden failed to end Saxon resistance. Charlemagne kept forcing Christianity upon the region."
+    },
+    "nagaoka_784": {
+      "cause": "Buddhist temples wielded huge influence inside Nara. Emperor Kammu decided to relocate Japan’s government in 784.",
+      "what": "Royal officials packed up and moved to Nagaoka. Kammu declared the town his new capital.",
+      "consequence": "Nagaoka became Japan’s political centre. Nara stayed famous for temples but lost the royal court."
+    },
+    "council_of_nicaea_787": {
+      "cause": "Byzantine believers argued fiercely over religious paintings. Empress Irene gathered church leaders at Nicaea in 787.",
+      "what": "Bishops voted to bring back sacred icons. Worshippers welcomed holy pictures into churches once more.",
+      "consequence": "Following the Nicaea ruling, icon devotion returned. Byzantine congregations honoured sacred images again after 787."
+    },
+    "heian_794": {
+      "cause": "After shifting capitals twice, Japan sought a permanent seat. Leaders picked Kyoto in 794.",
+      "what": "Emperors transferred government to Kyoto that year. This relocation launched Japan’s celebrated Heian era.",
+      "consequence": "Kyoto remained home to Japan’s rulers starting in 794. The Heian age took its name from there."
+    },
+    "barcelona_801": {
+      "cause": "Frankish armies advanced deep into Iberian territory. Their steady push arrived outside Barcelona in 801.",
+      "what": "Frankish soldiers captured Barcelona in 801. They ended Muslim control over the coastal port.",
+      "consequence": "Seizing Barcelona expanded Charlemagne’s protective border zone. The city anchored his frontier against Muslim Spain."
+    },
+    "hamburg_808": {
+      "cause": "Charlemagne wanted northern defences against Slavic neighbours. He ordered a stronghold built at Hamburg in 808.",
+      "what": "Workers constructed the new castle during 808. Charlemagne funded and directed the fortification project.",
+      "consequence": "Hamburg grew beside that 808 stronghold. Both the settlement and its castle shared the same beginning."
+    },
+    "battle_of_ellendun_825": {
+      "cause": "King Egbert of Wessex marched against Mercia’s ruler. Rival Saxon armies clashed at Ellendune in 825.",
+      "what": "West Saxon warriors crushed the Mercian army. Chroniclers called this clash the Battle of Ellendun.",
+      "consequence": "Mercia lost its grip over English kingdoms. Wessex rose as the dominant power after 825."
+    },
+    "strasbourg_oaths_842": {
+      "cause": "Two royal brothers joined forces to resist Lothair. They gathered in Strasbourg during 842 to renew ties.",
+      "what": "Each ruler swore solemn promises near Strasbourg. Their 842 military agreement united them against Lothair.",
+      "consequence": "Bound by the Strasbourg Oaths, the brothers stood united. Lothair now faced two determined allies."
+    },
+    "siege_of_paris_845": {
+      "cause": "Norse sea raiders sailed inland toward Paris in 845. Their warbands targeted the wealthy Frankish settlement.",
+      "what": "Vikings broke into Paris and looted it thoroughly. Raiders controlled the city throughout their 845 assault.",
+      "consequence": "Paris lay plundered after the Norsemen departed. The 845 attack showed Viking reach deep inland."
+    },
+    "sack_of_rome_846": {
+      "cause": "Saracen attackers descended upon Rome in 846. They aimed for St Peter’s famous Christian shrine.",
+      "what": "Raiders stormed St Peter’s Basilica during the assault. They stripped treasures from the sacred church.",
+      "consequence": "St Peter’s Basilica lay looted after 846. Rome reeled from this shocking raid on its shrine."
+    },
+    "battle_of_ostia_849": {
+      "cause": "Muslim raiders approached Ostia’s coast in 849. Italian defenders led by Naples gathered to block them.",
+      "what": "Neapolitan and Italian fighters clashed with the attackers. Defenders drove back the raiders at Ostia.",
+      "consequence": "The 849 raid collapsed outside Rome’s port. Naples and its allies successfully defended the shore."
+    },
+    "battle_of_hafrsfjord_872": {
+      "cause": "Competing chieftains divided Norway into separate lands in 872. King Harald confronted his challengers at Hafrsfjord.",
+      "what": "Harald’s warriors routed the opposing leaders at Hafrsfjord. His challengers suffered a crushing defeat.",
+      "consequence": "Triumph in 872 strengthened Harald’s grip across Norway. Hafrsfjord marked a turning point for his kingdom."
+    },
+    "battle_of_saucourt_881": {
+      "cause": "Norse warbands plundered across Vimeu in August 881. West Francia’s ruler marched his soldiers out to intercept.",
+      "what": "Both sides fought a fierce battle at Saucourt. Louis’s troops defeated the Norse warband.",
+      "consequence": "Viking raids continued elsewhere after August 881. Still, Saucourt handed West Francia a rare triumph."
+    },
+    "kiev_882": {
+      "cause": "Following Rurik, Rus leader Oleg marched south in 882. He aimed to seize control of Kiev.",
+      "what": "Oleg seized the settlement and became Kiev’s prince. His takeover succeeded during 882.",
+      "consequence": "Kiev turned into Oleg’s royal capital. He governed his Rus realm from there starting in 882."
+    },
+    "alfred_london_886": {
+      "cause": "King Alfred targeted London as his major goal. He moved to capture the city in 886.",
+      "what": "Alfred’s forces seized London during 886. His troops secured the town and defended it.",
+      "consequence": "London remained firmly under Alfred’s control. Taking the city stood as his key achievement of 886."
+    },
+    "arnulf_rome_896": {
+      "cause": "Arnulf marched an army into Italy in 896. He pushed on to Rome seeking an imperial crown.",
+      "what": "Following his Italian campaign, Arnulf entered Rome. Pope Formosus blessed him as emperor there in 896.",
+      "consequence": "Arnulf gained the lofty imperial rank. His 896 ceremony in Rome confirmed his new status."
+    },
+    "sack_of_thessaloniki_904": {
+      "cause": "Leo of Tripoli sailed 54 warships toward Thessaloniki in 904. The Byzantine port lacked coastal defences.",
+      "what": "Raiders breached the waterfront and looted Thessaloniki. They carried off 22,000 prisoners.",
+      "consequence": "Thessaloniki lay emptied of wealth and residents. Capturing 22,000 people proved Leo’s devastating triumph."
+    },
+    "oleg_constantinople_907": {
+      "cause": "Prince Oleg of Kiev launched a military expedition in 907. His forces marched toward Constantinople.",
+      "what": "Kievan troops assaulted Constantinople that year. Chroniclers recorded the raid as a triumph for Oleg.",
+      "consequence": "Oleg won lasting fame from his 907 strike. Constantinople had felt the power of Kiev."
+    },
+    "cluny_910": {
+      "cause": "Aquitaine’s ruler wanted to establish a religious house. He selected Cluny in 910 for his new monastery.",
+      "what": "Monks at Cluny lived by the Benedictine rule. William established this religious community there.",
+      "consequence": "Cluny operated as a Benedictine monastery starting in 910. Duke William’s foundation endured in France."
+    },
+    "saint_clair_911": {
+      "cause": "Tired of constant Norse attacks, France’s ruler offered territory. He arranged peace talks with Rollo in 911.",
+      "what": "Both sides sealed an agreement at Saint-Clair-sur-Epte. Rollo promised faithfulness in exchange for future Normandy.",
+      "consequence": "Rollo adopted Christianity and ruled Normandy. The former raider now served the French king."
+    },
+    "battle_of_soissons_923": {
+      "cause": "Robert I led rebels against King Charles the Simple. Both sides clashed at Soissons in June 923.",
+      "what": "Warriors killed Robert during combat. Yet Charles’s soldiers still fled in defeat on 15 June.",
+      "consequence": "Despite Robert’s fall, Charles gained no freedom. Enemies imprisoned the king until his death in 929."
+    },
+    "battle_of_simancas_939": {
+      "cause": "Córdoba’s ruler launched an invasion northward in 939. León’s monarch assembled warriors at Simancas to stop him.",
+      "what": "Leonese fighters crushed the caliph’s troops outside Simancas. Ramiro claimed a famous triumph.",
+      "consequence": "Shaken by his 939 loss, Abd al-Rahman stayed home. He never personally commanded another military campaign."
+    },
+    "siege_of_constantinople_941": {
+      "cause": "Prince Igor of Kiev sailed warships toward Constantinople in 941. He aimed to raid Byzantium’s capital.",
+      "what": "Greek sailors smashed Igor’s invading boats. Defenders repelled the sea assault during 941.",
+      "consequence": "Constantinople stayed safe behind its walls. Igor’s shattered raiders failed to capture the city."
+    },
+    "baghdad_buyid_945": {
+      "cause": "At the start of 945, Baghdad stood as Iraq’s jewel. Buyid forces marched in to conquer it.",
+      "what": "Buyid troops captured Baghdad during 945. Control over the metropolis shifted to new rulers.",
+      "consequence": "Buyids governed Iraq’s leading city starting in 945. Baghdad became the centre of their power."
+    },
+    "siege_of_chandax_961": {
+      "cause": "Byzantine commanders aimed to reconquer the island of Crete. Phokas sailed with soldiers toward Chandax in 961.",
+      "what": "Phokas stormed modern Heraklion during March 961. Byzantine soldiers captured Crete’s emir when the walls fell.",
+      "consequence": "Crete rejoined Byzantium after March 961. Modern Heraklion became an imperial stronghold once more."
+    },
+    "otto_rome_962": {
+      "cause": "Answering a papal plea for aid, Germany’s monarch crossed south. His army entered Rome during February 962.",
+      "what": "Inside Rome, the pope blessed Otto with imperial authority. This grand ceremony occurred on 2 February 962.",
+      "consequence": "Otto gained lofty imperial rank during the service. He departed Rome not merely king, but emperor."
+    },
+    "cairo_969": {
+      "cause": "Weakened Egypt faced invasion in 969. Fatimid rulers arrived seeking a brand-new royal headquarters.",
+      "what": "Fatimid forces took over Egypt that year. They founded Cairo to house their government.",
+      "consequence": "Cairo served as the Fatimid centre from 969. Power across Egypt flowed from that new metropolis."
+    },
+    "siege_of_dorostolon_971": {
+      "cause": "Kievan troops controlled Silistra along the river. Byzantium’s ruler led soldiers there in 971 to reclaim it.",
+      "what": "Byzantine soldiers surrounded Silistra and forced Svyatoslav’s surrender. Tzimiskes captured the town during 971.",
+      "consequence": "Svyatoslav abandoned Silistra and his Balkan conquests. Tzimiskes celebrated a decisive imperial triumph."
+    },
+    "hugh_capet_987": {
+      "cause": "Louis V, final Carolingian ruler of West Francia, died in 987. Nobles needed a new monarch.",
+      "what": "Hugh Capet took the Frankish throne that year. He launched the famous Capetian royal dynasty.",
+      "consequence": "Carolingian rule vanished from western Francia. Hugh Capet’s 987 accession began a new royal dynasty."
+    },
+    "clontarf_1014": {
+      "cause": "Ireland’s High King Brian Boru marched against Dublin Vikings. Rebel forces and their partners stood ready.",
+      "what": "Armies clashed fiercely at Clontarf in 1014. Though Brian Boru died, Irish fighters triumphed.",
+      "consequence": "Irish warriors crushed Dublin’s Norse coalition. Yet Ireland mourned the death of its high king."
+    },
+    "kleidion_1014": {
+      "cause": "Bulgarian Tsar Samuel waged bitter war against Byzantium. Imperial troops marched to confront his army in 1014.",
+      "what": "Byzantines routed Samuel’s warriors at Belasica, or Kleidion. Victors cruelly blinded thousands of Bulgarian captives.",
+      "consequence": "Shocked by his blinded troops, Tsar Samuel soon died. Bulgaria never undid its Kleidion catastrophe."
+    },
+    "assandun_1016": {
+      "cause": "King Edmund Ironside marched English fighters against Danish invaders. Prince Canute commanded the opposing host.",
+      "what": "Canute’s Danes crushed Edmund’s troops at Assandun in 1016. English defenders broke during the battle.",
+      "consequence": "Triumph at Assandun secured England’s crown for Canute. Danish rule followed his 1016 victory."
+    },
+    "cannae_1018": {
+      "cause": "Lombard noble Melus hired Norman warriors in 1018. Together they invaded Byzantine-held southern Italy.",
+      "what": "Imperial troops and the Varangian Guard fought at Cannae. They shattered Melus’s hired Norman fighters.",
+      "consequence": "Melus’s 1018 invasion collapsed completely after Cannae. Byzantium kept firm control over the region."
+    },
+    "olaf_ii_1030": {
+      "cause": "Exiled ruler Olaf II returned to reclaim Norway’s crown. He gathered supporters to fight for his throne.",
+      "what": "Enemies struck Olaf down inside Norway during 1030. His campaign ended right on the battlefield.",
+      "consequence": "Olaf’s death ruined his bid for power. Norway remained outside his grasp."
+    },
+    "dandanaqan_1040": {
+      "cause": "Seljuk warriors confronted Sultan Ma’sud’s vast Ghaznavid forces. Both armies prepared for battle in 1040.",
+      "what": "Seljuk fighters overwhelmed Ma’sud’s troops at Dandanaqan. Ghaznavid formations broke apart in 1040.",
+      "consequence": "Ma’sud retreated after losing the ground. Seljuk Turks claimed a decisive triumph at Dandanaqan."
+    },
+    "macbeth_1040": {
+      "cause": "King Duncan I governed Scotland when war erupted in 1040. Rivals challenged his royal authority.",
+      "what": "Duncan fell in combat during 1040. Macbeth seized control of Scotland’s throne.",
+      "consequence": "Duncan’s rule finished on that battlefield. Macbeth now reigned as Scotland’s monarch."
+    },
+    "lyrskov_1043": {
+      "cause": "Wend invaders marched into territories ruled by Magnus the Good. He governed both Denmark and Norway.",
+      "what": "Magnus crushed the Wend forces at Lyrskog in 1043. Chroniclers also name this fight Lyrskov.",
+      "consequence": "Defeated Wend warriors withdrew from Magnus’s realm. The 1043 triumph secured his northern kingdoms."
+    },
+    "civitate_1053": {
+      "cause": "Pope Leo IX assembled Italian and Greek troops. He marched south to curb Norman power in Italy.",
+      "what": "Norman warriors smashed the papal forces at Civitate in 1053. They even took Pope Leo IX hostage.",
+      "consequence": "With the pope held captive, Norman dominance held firm. Civitate proved Norman military strength."
+    },
+    "messina_1061": {
+      "cause": "Roger I launched Norman raids onto Sicily’s shore. Coastal Messina blocked his warriors’ path.",
+      "what": "Roger’s fighters stormed Messina during 1061. They wrested the strategic port from defenders.",
+      "consequence": "Normans gained a vital Sicilian foothold. Holding Messina powered their wider campaign across the island."
+    },
+    "ani_1064": {
+      "cause": "Seljuk Turkish armies marched toward Ani in 1064. Their leaders aimed to conquer the fortified settlement.",
+      "what": "Seljuk warriors breached Ani’s defences during 1064. The city surrendered to the attackers.",
+      "consequence": "Ani came under Seljuk Turkish authority. Its days of independence ended after 1064."
+    },
+    "bari_1071": {
+      "cause": "Norman commander Robert Guiscard targeted Byzantine-ruled Bari. His troops marched across southern Italy to besiege it.",
+      "what": "Guiscard’s warriors finally seized Bari in 1071. Defenders surrendered the port to Norman invaders.",
+      "consequence": "Byzantium lost its foothold at Bari. Robert Guiscard’s Normans now controlled the city."
+    },
+    "palermo_1072": {
+      "cause": "Norman troops marched up to Palermo’s walls. They set out to capture the Sicilian port.",
+      "what": "Invaders overcame Palermo’s garrison in 1072. The city yielded to Norman rule.",
+      "consequence": "Norman commanders governed Palermo after 1072. The conquered port remained under their control."
+    },
+    "sky_hill_1079": {
+      "cause": "Norse warriors invaded the Isle of Man again. They clashed at Sky Hill in 1079.",
+      "what": "On their third try, Norse fighters triumphed at Sky Hill. They seized control of the island.",
+      "consequence": "Norse rulers governed the Isle of Man from 1079. Sky Hill secured their grip on the territory."
+    },
+    "rome_1084": {
+      "cause": "Emperor Henry IV feuded bitterly with Pope Gregory VII. Henry marched his army straight to Rome.",
+      "what": "Henry assaulted Rome in 1084. Gregory brought Norman rescuers, whose troops wildly looted the streets.",
+      "consequence": "Rome suffered heavy damage during 1084. Their bitter rivalry left the city scarred."
+    },
+    "valencia_1094": {
+      "cause": "Spanish fighter Rodrigo Díaz de Vivar targeted Valencia. He aimed to end Muslim rule there.",
+      "what": "Rodrigo’s soldiers overcame Valencia’s garrison in 1094. Muslim defenders lost control of the city.",
+      "consequence": "Rodrigo Díaz de Vivar governed Valencia starting in 1094. His conquest ended Muslim rule there."
+    },
+    "worms_1096": {
+      "cause": "Before marching toward the Middle East, German crusaders turned violent. They attacked local Jewish townspeople.",
+      "what": "In 1096, crusader mobs slaughtered Worms’s Jewish residents. Innocent neighbours died inside their own city.",
+      "consequence": "Worms’s Jewish community was destroyed in 1096. Afterward, the crusaders continued their journey eastward."
+    },
+    "acre_1104": {
+      "cause": "Jerusalem’s King Baldwin I planned to seize Acre. He marched his forces against the coastal port.",
+      "what": "Baldwin’s warriors took Acre in 1104. Defenders yielded the town to the crusader monarch.",
+      "consequence": "Acre belonged to Jerusalem’s ruler after 1104. Baldwin I firmly governed the captured port."
+    },
+    "harran_1104": {
+      "cause": "Crusader knights from Edessa marched out to meet Turkish warriors. Both forces confronted each other near Harran.",
+      "what": "Turkish fighters smashed the Edessan host at Harran in 1104. Crusaders suffered a sharp defeat.",
+      "consequence": "Beaten crusaders retreated from the field. Turkish troops claimed a clear victory in 1104."
+    },
+    "zaragoza_1118": {
+      "cause": "Aragon’s King Alfonso I wanted to conquer Zaragoza. He marched his troops against the walled city.",
+      "what": "Alfonso’s warriors surrounded Zaragoza in 1118. After a tough blockade, the garrison surrendered.",
+      "consequence": "Zaragoza became part of Alfonso I’s kingdom. Aragonese troops occupied the city after 1118."
+    },
+    "bremule_1119": {
+      "cause": "French King Louis VI challenged Henry I over Normandy. Rival armies met during 1119.",
+      "what": "Soldiers from England crushed the French king’s forces. Fierce fighting decided Brémule in 1119.",
+      "consequence": "France’s monarch suffered a sharp defeat on the battlefield. England’s ruler kept firm control over Normandy."
+    },
+    "lincoln_1141": {
+      "cause": "Supporters of Empress Matilda marched on Lincoln. England’s King Stephen waited there with his soldiers.",
+      "what": "Matilda’s fighters beat Stephen’s men at Lincoln in 1141. They seized the English king alive.",
+      "consequence": "Despite locking Stephen away, Matilda failed to hold England’s throne. Her triumph proved short-lived."
+    },
+    "milan_1162": {
+      "cause": "Milan defied Emperor Frederick I’s rule. He gathered troops to punish the rebellious Italian city.",
+      "what": "Outmatched defenders gave up Milan in 1162. Frederick I’s soldiers marched inside and took charge.",
+      "consequence": "Frederick I crushed Milan’s revolt completely. The city bowed to imperial authority after 1162."
+    },
+    "rugen_1169": {
+      "cause": "Wend tribes still controlled Rügen island in 1169. Danish King Valdemar I launched an invasion.",
+      "what": "Valdemar’s warriors crushed Wend defenders and seized Rügen. Denmark conquered the island during 1169.",
+      "consequence": "Rügen belonged to King Valdemar after 1169. Wendish power on the island collapsed."
+    },
+    "cairo_1171": {
+      "cause": "Already dominant across Egypt, Saladin targeted the weakened Fatimid dynasty. He moved to abolish it.",
+      "what": "Saladin dissolved the Fatimid caliphate inside Cairo in 1171. He brought Sunni Islam back to power.",
+      "consequence": "Fatimid rule vanished from Cairo forever. Saladin governed Egypt under restored Sunni authority."
+    },
+    "dan_no_ura_1185": {
+      "cause": "Warships gathered off Dan-no-ura for a major sea clash. Emperor Antoku was aboard during 1185.",
+      "what": "Fierce shipboard combat raged at Dan-no-ura. Emperor Antoku perished during the 1185 sea fight.",
+      "consequence": "Following Dan-no-ura, Minamoto Yoritomo took charge. He set up military rule across Japan."
+    },
+    "tarain_1191": {
+      "cause": "Warriors under Mu’izz al-Din advanced onto Taraori’s plain. Rival armies prepared for combat in 1191.",
+      "what": "Opponents routed Mu’izz al-Din’s warriors at Taraori. Ghurid soldiers fled the battlefield in 1191.",
+      "consequence": "Invading troops retreated after their setback on the plain. The year 1191 ended badly for Mu’izz al-Din."
+    },
+    "rajput_1192": {
+      "cause": "An invading leader waged war in northern India in 1192. Rajput warriors defended their lands.",
+      "what": "The attacker crushed Rajput forces during 1192. His army claimed a decisive triumph.",
+      "consequence": "Beating the Rajputs reshaped northern India. Muslim rulers gained lasting power there after 1192."
+    },
+    "zara_1202": {
+      "cause": "Fourth Crusade warriors boarded Venetian vessels in 1202. Their expedition sailed down the coast.",
+      "what": "Before sailing onward, crusaders assaulted Zara. Soldiers stormed the port and seized control.",
+      "consequence": "Venice’s crusader allies occupied Zara in 1202. The coastal town fell into their hands."
+    },
+    "kalka_1223": {
+      "cause": "Mongol horsemen rode west into Russian lands in 1223. Russian troops gathered beside the Kalka River.",
+      "what": "Mongol warriors crushed the Russian host in fierce fighting. Blood stained the Kalka River banks.",
+      "consequence": "Russian forces suffered a devastating 1223 loss. Mongol invaders celebrated a major triumph."
+    },
+    "kirina_1235": {
+      "cause": "Sundiata led warriors toward Kirina in 1235. Rival ruler Sumanguru brought troops to confront him.",
+      "what": "Sundiata’s fighters routed Sumanguru’s army at Kirina. Victors claimed control of the battlefield.",
+      "consequence": "Sumanguru’s authority shattered after 1235. Sundiata’s triumph sparked the rise of Mali."
+    },
+    "peipus_1242": {
+      "cause": "Prince Alexander Nevsky marched warriors toward Lake Peipus in 1242. Enemies waited across the frozen water.",
+      "what": "Soldiers clashed in the famous Battle of the Ice. Nevsky’s troops crushed their foes on Lake Peipus.",
+      "consequence": "Invaders retreated after their 1242 setback. Alexander Nevsky secured a celebrated triumph."
+    },
+    "damietta_1250": {
+      "cause": "Crusaders occupied Egypt’s port of Damietta. During 1250, their wider military campaign suffered disaster.",
+      "what": "Crusaders surrendered Damietta in 1250. Meanwhile, Mamluk warriors overthrew Egypt’s Ayyubid dynasty.",
+      "consequence": "Christian knights forfeited their coastal port. Meanwhile, Mamluk rulers seized control of Egypt from Ayyubid hands."
+    },
+    "constantinople_1261": {
+      "cause": "Latin rulers still occupied Constantinople. Byzantine co-emperor Michael VIII planned to reclaim the capital.",
+      "what": "Michael VIII’s troops drove Latin occupiers out in 1261. Byzantines liberated their historic city.",
+      "consequence": "Latin rule over Constantinople collapsed in 1261. Byzantine emperors governed their capital once more."
+    },
+    "tunisia_1270": {
+      "cause": "French monarch Louis IX sailed to North Africa in 1270. He launched a crusade targeting Tunisia.",
+      "what": "Louis IX passed away during the 1270 campaign. He died while besieging Tunisia.",
+      "consequence": "Without France’s king, the expedition faltered. Crusaders had lost their royal commander."
+    },
+    "tripoli_1289": {
+      "cause": "Egypt’s Mamluk Sultan Qalawun marched against Tripoli. His troops surrounded the coastal stronghold.",
+      "what": "Qalawun’s warriors breached Tripoli’s defences in 1289. The city surrendered to Egyptian attackers.",
+      "consequence": "Tripoli joined the Mamluk Sultanate after 1289. Sultan Qalawun ruled the port from Egypt."
+    },
+    "acre_1291": {
+      "cause": "Knights Templar warriors helped guard Acre’s walls. Muslim armies assaulted the fortified port.",
+      "what": "Attackers broke into Acre during 1291. Muslim troops conquered the town from its garrison.",
+      "consequence": "Crusader defenders forfeited Acre in 1291. Muslim rulers took lasting possession of the port."
+    },
+    "dunbar_1296": {
+      "cause": "England’s King Edward I marched north against Scotland. Scottish King John Balliol faced him at Dunbar.",
+      "what": "Edward’s soldiers crushed Balliol’s troops at Dunbar in 1296. English fighters dominated the clash.",
+      "consequence": "Defeated at Dunbar, John Balliol surrendered Scotland’s throne. Edward I claimed a major triumph."
+    },
+    "stirling_bridge_1297": {
+      "cause": "Scottish leader William Wallace gathered fighters near Stirling in 1297. English soldiers marched to confront them.",
+      "what": "Wallace’s warriors routed the English troops at Stirling Bridge. Scots won a famous 1297 clash.",
+      "consequence": "Beaten English troops retreated southward. William Wallace celebrated a stirring Scottish triumph."
+    },
+    "falkirk_1298": {
+      "cause": "King Edward I led fresh English troops into Scotland in 1298. He sought revenge against Scottish fighters.",
+      "what": "English soldiers smashed Scottish formations at Falkirk. Edward’s army won decisively during 1298.",
+      "consequence": "Scottish warriors fled Falkirk’s battlefield. King Edward I restored English military dominance."
+    },
+    "boroughbridge_1322": {
+      "cause": "Rebel barons under the Earl of Lancaster marched north. Royalist commander Andrew Harclay blocked them at Boroughbridge.",
+      "what": "Harclay’s troops beat Lancaster’s rebels on 16 March 1322. Victors executed the captured earl soon afterward.",
+      "consequence": "Lancaster’s uprising against King Edward II collapsed. Boroughbridge crushed the barons’ northern rebellion."
+    },
+    "dupplin_1332": {
+      "cause": "Backed by England, Edward Balliol marched from Dunfermline toward Perth. Scotland’s Earl of Mar assembled defenders.",
+      "what": "Invaders crushed the defenders below Perth in August 1332. Scotland’s commanding nobleman perished in the clash.",
+      "consequence": "With Mar slain, Scottish resistance crumbled. Edward Balliol’s invading force controlled the region."
+    },
+    "sluys_1340": {
+      "cause": "English King Edward III sailed warships toward Sluys harbour. French admirals Quiéret and Béhuchet blocked the waters.",
+      "what": "English mariners shattered the French vessels on 24 June 1340. Fierce combat filled Sluys harbour.",
+      "consequence": "England won complete naval control. Victors hanged captured French commander Nicolas Béhuchet afterward."
+    },
+    "auray_1364": {
+      "cause": "Rivals fought over Brittany’s rulership. John de Montfort and English allies surrounded Auray.",
+      "what": "Combat raged beyond Auray’s walls on 29 September 1364. Victors overwhelmed Charles of Blois, who fell dead.",
+      "consequence": "Montfort’s coalition dominated Brittany’s battlefield. Soldiers also captured famous knight Bertrand du Guesclin."
+    },
+    "najera_1367": {
+      "cause": "Castile’s throne sparked bitter conflict between two half-brothers. England’s heir led warriors south to defend King Peter.",
+      "what": "Crossing the Ebro, English troops crushed Henry’s men. They triumphed at Nájera on 3 April 1367.",
+      "consequence": "Henry fled safely despite his Nájera loss. King Peter failed to capture his rival half-brother."
+    },
+    "sempach_1386": {
+      "cause": "Austrian Duke Leopold marched troops into Swiss territory. Both sides confronted each other outside Sempach.",
+      "what": "Swiss fighters routed Austrian soldiers on 9 July 1386. Duke Leopold perished during the battle.",
+      "consequence": "Victorious Swiss troops controlled the ground. Leaderless Austrian survivors retreated without their fallen duke."
+    },
+    "otterburn_1388": {
+      "cause": "Earl James of Douglas raided Northumberland in August 1388. Henry Hotspur marched from Newcastle to intercept him.",
+      "what": "Rival troops clashed at Otterburn. Douglas died in combat, while wounded Hotspur became a prisoner.",
+      "consequence": "Despite losing Douglas, Scottish warriors kept the field. England’s commander left Otterburn as a captive."
+    },
+    "homildon_1402": {
+      "cause": "Scottish warriors plundered northern England during 1402. As Douglas’s men marched homeward, defenders blocked their path.",
+      "what": "Henry Hotspur and Northumberland’s earl crushed the Scots near Wooler. Soldiers captured wounded Douglas alive.",
+      "consequence": "Douglas suffered five wounds and lost one eye. England imprisoned the Scottish raid’s commander."
+    },
+    "shrewsbury_1403": {
+      "cause": "Hotspur launched an armed revolt against England’s monarch. Insurgent fighters gathered outside Shrewsbury to confront royal troops.",
+      "what": "Royal soldiers beat Hotspur’s forces on 21 July 1403. An arrow struck and killed Hotspur.",
+      "consequence": "Hotspur’s rebellion collapsed upon his death. King Henry IV securely kept England’s crown."
+    },
+    "bauge_1421": {
+      "cause": "Clarence commanded English soldiers on campaign in France. Allied French and Scottish warriors marched out under Buchan.",
+      "what": "Franco-Scottish troops routed Clarence’s soldiers at Baugé on 22 March 1421. Clarence died fighting.",
+      "consequence": "England suffered a painful Hundred Years’ War setback. Losing Clarence shook English morale."
+    },
+    "cravant_1423": {
+      "cause": "Franco-Scottish troops besieged Cravant. The Earl of Salisbury marched English and Burgundian rescuers from Auxerre.",
+      "what": "Allied fighters smashed the besiegers beside the River Yonne. Victory came on 31 July 1423.",
+      "consequence": "Allied defenders kept control of Cravant. Enemy commander Darnley became a prisoner and suffered a blinded eye."
+    },
+    "verneuil_1424": {
+      "cause": "Bedford guided English troops across French soil. Combined French and Scottish regiments opposed him under Douglas and Buchan.",
+      "what": "Bedford’s soldiers crushed their opponents at Verneuil on 17 August 1424. Both Scottish earls perished.",
+      "consequence": "Verneuil wiped out Scotland’s fighting force in France. Bedford’s English troops dominated the battlefield."
+    },
+    "patay_1429": {
+      "cause": "Following Orléans’s rescue, the Duke of Alençon attacked Loire strongholds. French troops targeted English garrisons.",
+      "what": "French scouts crushed English defenders outside Patay. Troops seized Lord Talbot alive on 18 June 1429.",
+      "consequence": "Fastolf’s surviving soldiers fled the battlefield. French forces controlled the area north of Orléans."
+    },
+    "powick_1642": {
+      "cause": "Sir John Byron escorted royal treasure from Oxford toward Worcester. Enemies threatened his valuable supply train.",
+      "what": "Cavalry under Rupert smashed Brown’s soldiers beside Powick Bridge. Fighting erupted there on 23 September 1642.",
+      "consequence": "Byron’s treasure convoy escaped safely. Rupert’s riders claimed the civil war’s first major victory."
+    },
+    "edgehill_1642": {
+      "cause": "England plunged into civil war in 1642. Rival forces led by Charles and Essex approached Banbury.",
+      "what": "Royalist troops charged down Edgehill toward Radway. Both sides fought fiercely on 23 October 1642.",
+      "consequence": "Nightfall left neither side victorious. Both armies stayed camped near Radway without breaking."
+    },
+    "brentford_1642": {
+      "cause": "Royalist soldiers marched eastward from Reading toward London. Rupert rode ahead to attack Brentford’s defenders.",
+      "what": "Rupert’s cavalry and infantry stormed Brentford on 12 November 1642. Defenders retreated through the streets.",
+      "consequence": "Royalist troops captured Brentford. King Charles now controlled a key western route toward London."
+    },
+    "seacroft_1643": {
+      "cause": "Fairfax captured Tadcaster to fool enemy commanders. Next, his infantry headed toward Leeds to join his father.",
+      "what": "Goring’s horsemen intercepted the marching soldiers outside Leeds. Royalist riders scattered them across Seacroft on 30 March 1643.",
+      "consequence": "Royalist horsemen captured roughly 1,000 parliamentarian soldiers. Goring’s victorious riders controlled the moor."
+    },
+    "wakefield_1643": {
+      "cause": "Young Fairfax wanted Wakefield cleared of the king’s fighters. He also hoped Seacroft’s captives would come home.",
+      "what": "His column slipped away from Howley Hall. Soon Wakefield’s streets filled with his fighters.",
+      "consequence": "Those defenders could not hold on. George Goring saw the place slip from his grasp."
+    },
+    "stratton_1643": {
+      "cause": "Stamford led Parliament’s host into Cornwall. He wanted Hopton crushed prior to extra help.",
+      "what": "Hopton’s band rushed the slope at Stratton. Stamford’s bigger crowd of marchers waited above.",
+      "consequence": "The slope fell to the Cornish. Stamford’s losses were heavy, while Hopton’s stayed small."
+    },
+    "chalgrove_1643": {
+      "cause": "Prince Rupert quit Oxford with riders and marching troops. Their aim was a sudden blow at enemy posts.",
+      "what": "Chinnor felt the blow first. At Chalgrove he wheeled and faced his pursuers.",
+      "consequence": "Pursuers were driven off in disorder. John Hampden’s killing hurt proved fatal."
+    },
+    "adwalton_1643": {
+      "cause": "Newcastle seized Howley Hall, then pointed his host at Bradford. Parliament’s fighters still waited inside that place.",
+      "what": "Fairfax came out and faced him on Adwalton Moor. Newcastle fielded more riders, yet Fairfax fielded more infantry.",
+      "consequence": "Fairfax’s host was beaten. Hundreds died and many were taken. Bradford then gave up."
+    },
+    "lansdown_1643": {
+      "cause": "William Waller kept Bath for Commons’ west-country fighters. Hopton judged the hilltop overly hard and slid toward Marshfield.",
+      "what": "The king’s fighters quit Marshfield and rushed Waller’s barricades. Those barricades stood at Lansdown’s northern tip.",
+      "consequence": "They gained the heights. Powder was almost gone, so Hopton quit that prize."
+    },
+    "roundway_1643": {
+      "cause": "Wilmot rode from Oxford with riders to aid Hopton. Cornish fighters were trapped inside Devizes.",
+      "what": "His riders clashed with Waller on Roundway Down. Hopton still gripped Devizes with his Cornish.",
+      "consequence": "Wilmot’s riders beat Waller. The ring round Devizes broke. The king’s side stayed master of that Wiltshire patch."
+    },
+    "bristol_1643": {
+      "cause": "Rupert set out from Oxford to grab Bristol. Roundway had already smashed Waller’s western host.",
+      "what": "They burst into the port. Colonel Nathaniel Fiennes, holding it for Parliament, begged for terms.",
+      "consequence": "The city passed to the king. Fiennes, condemned to die for yielding it, was later cleared."
+    },
+    "gainsborough_1643": {
+      "cause": "Cavendish led riders to seize Gainsborough again. Meldrum and Cromwell hurried to help the defenders.",
+      "what": "They linked with nearby fighters at Scarle. Next day they smashed Cavendish south of the place. He died.",
+      "consequence": "Cavendish’s riders never retook the place. Newcastle’s arrival from the north meant Parliament could not cling on."
+    },
+    "newbury_1643": {
+      "cause": "A year past Edgehill, Essex still led Parliament’s host. King Charles still headed his own camp.",
+      "what": "The hosts clashed at Newbury in Berkshire. Essex stood for Parliament and Charles for the king.",
+      "consequence": "Charles’s men did not beat the host Essex led. Newbury’s day belonged to Parliament."
+    },
+    "nantwich_1644": {
+      "cause": "Byron was closing on Nantwich’s defenders. Fairfax was dispatched to save the place.",
+      "what": "Fairfax quit Manchester with his column. Days later he beat Byron at Nantwich.",
+      "consequence": "The push through Cheshire halted. Byron never got hold of Nantwich."
+    },
+    "cheriton_1644": {
+      "cause": "Hopton and Forth guided a king’s host away from Winchester. They hoped to block Waller’s path toward London.",
+      "what": "Waller’s host bumped into them at Cheriton in Hampshire. The king’s side fielded several thousand marchers and riders.",
+      "consequence": "Waller beat the king’s side. Hopton and Forth pulled away. Their dream of regaining the southeast died at Cheriton."
+    },
+    "cropredy_1644": {
+      "cause": "Charles hovered beside Banbury, and so did Waller. Each man wanted a clash on turf he chose.",
+      "what": "The king took his host north from Banbury. Waller hit the rear at Cropredy Bridge on the Cherwell.",
+      "consequence": "The king’s riders shoved Waller’s fighters over the span again. Hundreds vanished, and his host quit whipped."
+    },
+    "tippermuir_1644": {
+      "cause": "Montrose and MacColla quit Blair Atholl to face the Covenanter levy. That levy existed to grip Perth.",
+      "what": "Elcho faced them west of Perth at Tippermuir. The king’s rush smashed his ranks.",
+      "consequence": "Elcho’s fighters fled. Perth opened its gates. The column from Blair Atholl kept the burgh."
+    },
+    "lostwithiel_1644": {
+      "cause": "Essex guided Parliament’s host south from Bodmin into Lostwithiel. He meant to stay linked with the ships at Fowey.",
+      "what": "King Charles drew a ring about that place. Essex slipped free. Skippon handed over the fighters who stayed.",
+      "consequence": "Cornwall’s push closed once marching ranks were yielded at Lostwithiel. Their riders had beforehand burst clear."
+    },
+    "aberdeen_1644": {
+      "cause": "Montrose quit Perth bound for Aberdeen. Along the road he called on Dundee to open up.",
+      "what": "Dundee would not open. With MacColla he beat Burleigh beyond Aberdeen.",
+      "consequence": "Burleigh’s Covenanters lost the fight. The king’s men then plundered the burgh sought from Perth."
+    },
+    "second_newbury_1644": {
+      "cause": "Charles rested his host at Newbury. Manchester and Waller hauled Parliament’s crowds forward onto that royal perch.",
+      "what": "Fighting flared at Speen, a Berkshire hamlet by the place. Maurice’s fighters gripped it while Waller’s flank slammed in.",
+      "consequence": "Charles’s fighters were not encircled. Parliament’s strike never grew into the smash its commanders craved."
+    },
+    "inverlochy_1645": {
+      "cause": "Montrose and MacColla crossed the peaks with a king’s force. They were bound for the Campbells at Inverlochy.",
+      "what": "At first light they rushed the camp beneath Ben Nevis. Auchinbreck had been posted in charge there.",
+      "consequence": "The camp broke apart. Auchinbreck’s fighters did not hold the turf before Inverlochy Castle."
+    },
+    "auldearn_1645": {
+      "cause": "Once Inverlochy was behind them, Montrose and MacColla reached Auldearn. A king’s host filled that hamlet.",
+      "what": "A Covenanter band hit their camp at first light. The king’s men smashed that rush.",
+      "consequence": "The Covenanters could not wipe out Montrose’s host. The king’s men stayed in Auldearn."
+    },
+    "langport_1645": {
+      "cause": "Naseby was over, yet Goring’s host lingered in the west. Fairfax led the New Model to face it.",
+      "what": "Fairfax’s fighters pressed on from Yeovil. They smashed Goring’s host at Langport.",
+      "consequence": "That king’s marching host was wrecked. Goring quit the spot and headed onward into Devon."
+    },
+    "kilsyth_1645": {
+      "cause": "Montrose trekked from Dunkeld with MacColla to meet Baillie’s Covenanter host. He wanted that clash prior to fresh help.",
+      "what": "He paused at the hamlet of Kilsyth. There the king’s men beat Baillie’s fighters.",
+      "consequence": "Baillie’s marching host was wrecked at Kilsyth. His chase of Montrose finished on that turf."
+    },
+    "philiphaugh_1645": {
+      "cause": "Montrose housed his captains at Selkirk. Everyone else bedded on open grass at Philiphaugh.",
+      "what": "Fog hid the morning as Leslie’s Covenanters rushed that camp. The blow came without warning.",
+      "consequence": "Montrose lost the day. He pulled away in the direction of Peebles. Fighters on the grass could not hold on."
+    },
+    "rowton_1645": {
+      "cause": "Charles guided his riders north to save Chester’s defenders. Langdale’s mounted men were to crack the ring.",
+      "what": "Poyntz clashed with Langdale’s fighters at Rowton Heath. Parliament’s riders shoved the king’s troopers backward.",
+      "consequence": "Chester was not saved. Poyntz kept the heath. The king’s riders never lifted the ring."
+    },
+    "basing_house_1645": {
+      "cause": "The Marquess of Winchester kept Basing House for the king. Parliament’s hosts had struck it again and again.",
+      "what": "Cromwell’s fighters burst into the Basingstoke house. They poured inside that Hampshire stronghold.",
+      "consequence": "The defenders were crushed. Parliament told crews to ruin and pull down whatever still stood."
+    },
+    "torrington_1646": {
+      "cause": "Hopton took charge of the king’s western host. Its riders had already been whipped at Bovey Tracey.",
+      "what": "He planted his host in Torrington. Fairfax struck that place from the east.",
+      "consequence": "Hopton’s fighters were pushed clear. The king’s host did not keep Torrington."
+    },
+    "stow_1646": {
+      "cause": "Astley was guiding the final king’s marching host bound for Oxford. He paused at Donnington, a short way from Stow-on-the-Wold.",
+      "what": "Brereton’s fighters beat that host. The king’s troopers dropped away into Stow.",
+      "consequence": "Astley never reached Oxford. His fighters gave up. The final marching host of the king was wiped out."
+    },
+    "preston_1648": {
+      "cause": "Hamilton guided a Scottish host south across Lancashire. Langdale’s English king’s men tramped beside it.",
+      "what": "Cromwell rushed that host at Preston and beat it. The blow fell on Hamilton’s column.",
+      "consequence": "Hamilton could not grip Preston. Marchers were made prisoner. The remainder of his host pulled away."
+    },
+    "dunbar_1650": {
+      "cause": "Cromwell’s English host quit Musselburgh bound for Dunbar’s harbour. Leslie’s Scots trailed that withdrawal.",
+      "what": "The hosts clashed at Dunbar. Cromwell’s fighters beat Leslie’s Scots, and thousands became captives.",
+      "consequence": "Leslie’s host was smashed next to the harbour. Cromwell kept Dunbar, then pressed forward and gained Edinburgh."
+    },
+    "worcester_1651": {
+      "cause": "Charles II guided a mostly Scottish king’s host into England. Cromwell fetched a Parliament host to oppose it.",
+      "what": "The hosts clashed inside Worcester and on its outskirts. Cromwell fielded the larger number. Charles fielded fewer.",
+      "consequence": "Cromwell’s host beat the king’s troopers and seized Worcester. Charles II got away, and his English venture was finished."
+    },
+    "prestonpans_1745": {
+      "cause": "In the Jacobite rising, Cope shipped the government host to Dunbar. He then pushed on toward Edinburgh.",
+      "what": "Charles Edward Stuart’s host beat Cope at Prestonpans. A Highland rush decided it.",
+      "consequence": "Cope’s band was whipped. Edinburgh Castle remained with the government. The Jacobite rising went on."
+    },
+    "kesselsdorf_1745": {
+      "cause": "Rutowsky’s Saxons, with Austrian helpers, gripped Kesselsdorf. They meant to shield Dresden in the Second Silesian War.",
+      "what": "Leopold rushed Kesselsdorf and seized the place. The Old Dessauer led that blow.",
+      "consequence": "The Prussians carried the day. Rutowsky’s Saxons were whipped and lost Kesselsdorf."
+    },
+    "falkirk_1746": {
+      "cause": "Jacobites were ringing Stirling Castle. Hawley tramped a royal host north from Edinburgh to aid it.",
+      "what": "Hawley’s men bumped into Prince Charles’s Jacobites at Falkirk. The meeting followed the tramp from Edinburgh.",
+      "consequence": "Hawley’s host quit the moor and turned back toward Edinburgh. The Jacobites were not shoved off Falkirk."
+    },
+    "prague_1757": {
+      "cause": "Frederick the Great led Prussians toward Prague. Austrians had massed there to shield it.",
+      "what": "They clashed in the hamlet next to Prague. The Prussians came off best.",
+      "consequence": "It cost the Prussians dearly. Schwerin died, and the Austrians recoiled on Prague."
+    },
+    "kolin_1757": {
+      "cause": "Frederick was pinning Prague down. Daun led Austrians across central Bohemia to save it.",
+      "what": "Daun beat Frederick at Kolin. The king had shifted east off the Prague blockade.",
+      "consequence": "The Austrians were victorious at Kolin. Frederick quit the Prague blockade begun that spring."
+    },
+    "rossbach_1757": {
+      "cause": "Late one October, Frederick massed Prussians at Leipzig. Soubise and an imperial corps were the foe.",
+      "what": "Frederick beat Soubise at Rossbach in Saxony. The village clash went his way.",
+      "consequence": "The French and imperial host was whipped. Frederick then carried the struggle into Silesia."
+    },
+    "leuthen_1757": {
+      "cause": "That December Frederick tramped into Silesia. Prince Charles of Lorraine waited there with Austrians.",
+      "what": "Frederick beat Prince Charles at Leuthen. He used a sideways blow on the Austrian wing.",
+      "consequence": "The Austrian host was whipped. Breslau, gripped by Prince Charles, yielded soon after."
+    },
+    "hochkirch_1758": {
+      "cause": "Frederick had pitched his tents at the Saxon hamlet of Hochkirch. Daun’s Austrians lay nearby.",
+      "what": "At first light Daun’s host hit those tents. Frederick was beaten at Hochkirch.",
+      "consequence": "The Prussians were pushed from their tents. Frederick yielded the Hochkirch ground to Daun."
+    },
+    "emsdorf_1760": {
+      "cause": "A French store at Marburg kept feeding that front. A blow set off to snap the route stocking it.",
+      "what": "That July Hesse-Kassel’s prince caught Glaubitz at Emsdorf. Each side had a few thousand fighters.",
+      "consequence": "Glaubitz was shoved clear of the hamlet. The prince’s column stayed on that spot. That French band never re-formed there."
+    },
+    "warburg_1760": {
+      "cause": "Ferdinand of Brunswick headed British and Hanoverian fighters. They faced du Muy’s French in the Seven Years War.",
+      "what": "Ferdinand’s host beat du Muy at Warburg. Granby’s riders thundered in with the blow.",
+      "consequence": "The French were whipped at Warburg. Ferdinand’s mixed band stayed masters of northwest Germany."
+    },
+    "kloster_kamp_1760": {
+      "cause": "Ferdinand dispatched the prince with a mixed band to grab Wesel. The prize sat on the Rhine.",
+      "what": "The prince quit the Wesel blockade to fight Castries. Darkness had fallen when the blow began at Kloster Kamp convent.",
+      "consequence": "Castries’s French whipped the mixed blow. The prince fell away, and Wesel remained beyond friendly reach."
+    },
+    "torgau_1760": {
+      "cause": "Frederick headed his fighters in Saxony near that long war’s close. Daun’s Austrians stood as the foe.",
+      "what": "Frederick hit the Austrian line westward of Torgau. His fighters carried the struggle.",
+      "consequence": "Torgau’s success cost Frederick dearly. Daun’s host was whipped on the spot."
+    },
+    "vellinghausen_1761": {
+      "cause": "Broglie and Soubise aimed French hosts at Ferdinand near the Lippe. They hoped to shove him away from Lippstadt.",
+      "what": "The hosts clashed at Vellinghausen. Broglie tried a fresh blow the following morning. The French commanders never moved as one.",
+      "consequence": "The mixed host kept its patch. Its losses were far smaller than Broglie’s. Soubise paid only a handful."
+    },
+    "wilhelmsthal_1762": {
+      "cause": "A French host under Soubise and Estrees lunged again. Hanover was the prize they wanted.",
+      "what": "Ferdinand of Brunswick beat the larger French host at Wilhelmsthal. His own host was the smaller one.",
+      "consequence": "The French were whipped and pulled away. Seizing Hanover was no longer possible. Ferdinand’s host stayed in possession of the ground."
+    },
+    "marengo_1800": {
+      "cause": "Napoleon guided French fighters near Alessandria. Melas set Austrians on the plain at Marengo.",
+      "what": "Austrians struck first. Desaix’s column arrived on the ground. The French then overcame Melas.",
+      "consequence": "The Austrian host was whipped at Marengo. Desaix died in the counterblow that swung the outcome."
+    },
+    "ulm_1805": {
+      "cause": "That October Napoleon poured French fighters into the German lands. He drew tight around Mack’s Austrians at Ulm.",
+      "what": "Mack gave up at Ulm. The Austrian host under him yielded to Napoleon.",
+      "consequence": "Mack’s yielding removed his Austrians from the fighting. Success at Ulm belonged to Napoleon’s French fighters."
+    },
+    "jena_1806": {
+      "cause": "Napoleon pointed French fighters at the Prussians in Jena. Davout’s corps faced Brunswick’s duke on the Auerstedt ground.",
+      "what": "The French overcame the Prussians at Jena. At Auerstedt Brunswick’s duke was borne away with a killing hurt.",
+      "consequence": "Prussia lost both clashes that day. That killing hurt ended the duke’s grip against Davout."
+    },
+    "eylau_1807": {
+      "cause": "Bennigsen’s Russians waited near Preussisch Eylau. Napoleon fetched the French host to clash with them.",
+      "what": "The hosts collided at Eylau. A snowstorm the following morning wrecked Augereau’s charge.",
+      "consequence": "Bennigsen then pulled off. The worn-out French never chased his host from Eylau."
+    },
+    "friedland_1807": {
+      "cause": "Bennigsen’s Russians waited at Friedland. Napoleon fetched the French to strike that spot.",
+      "what": "The French beat the Russians at Friedland. The whipped host recoiled over the Alle.",
+      "consequence": "The recoil over the Alle left French masters of the ground. Bennigsen’s fighters quit Friedland for good."
+    },
+    "bailen_1808": {
+      "cause": "Dupont guided a French corps through Jaen province. A Spanish host waited near Bailen town.",
+      "what": "The fiercest clash fell near Bailen. Dupont’s corps was forced to give up.",
+      "consequence": "The Spanish host overcame that French corps. Dupont handed over every fighter still with him."
+    },
+    "aspern_essling_1809": {
+      "cause": "Napoleon ferried a French host over the Danube near Vienna. Archduke Charles had Austrians on the far bank.",
+      "what": "Through two May days the hosts clashed in Aspern and Essling. The French were shoved back over the water.",
+      "consequence": "Archduke Charles held on to an Austrian victory. Napoleon’s whipped host pulled back to Lobau island."
+    },
+    "ciudad_rodrigo_1812": {
+      "cause": "Wellington headed British and Portuguese fighters toward Ciudad Rodrigo. Barrie’s French defenders held that fortified city.",
+      "what": "Those fighters burst into Ciudad Rodrigo. It stands in western Spain beside Portugal.",
+      "consequence": "The French defenders handed over the city. Wellington’s host was master of Ciudad Rodrigo."
+    },
+    "smolensk_1812": {
+      "cause": "Bagration and Barclay posted Russians at Smolensk. A French host came to contest that city.",
+      "what": "The French struck Smolensk. The struggle inside the city ran into a second day.",
+      "consequence": "The Russians then abandoned Smolensk. Bagration and Barclay were not wiped out there."
+    },
+    "berezina_1812": {
+      "cause": "Napoleon’s retreating host had to ford the Berezina near Borisov. Spans were thrown at Studienka.",
+      "what": "The crossing opened late in November. Wittgenstein’s Russians struck each bank before November ended.",
+      "consequence": "Ordered French fighters still got over at Studienka. The blow late in November never shut those spans."
+    },
+    "lutzen_1813": {
+      "cause": "Napoleon headed the French host at Lutzen in Saxony. Wittgenstein led Prussians and Russians who advanced on it.",
+      "what": "The coalition struck the French near Lutzen and a neighbouring hamlet. The French shoved that blow rearward.",
+      "consequence": "The French remained masters of the Lutzen ground. Wittgenstein’s host quit the spot once fighting ended."
+    },
+    "bautzen_1813": {
+      "cause": "That spring Napoleon headed French fighters posted at Bautzen. An allied host had settled there.",
+      "what": "The French struck on the opening day. The Bautzen struggle ran on a further day.",
+      "consequence": "Napoleon shoved the allied host off that spot. The allies marched clear and were not shattered."
+    },
+    "dresden_1813": {
+      "cause": "Napoleon raced the French host to Dresden. Schwarzenberg was bringing allies down the Elbe onto the Saxon capital.",
+      "what": "The French beat the Austrian and Russian assault. Those allies started to slip away from the city.",
+      "consequence": "Dresden remained under French control. The whipped host survived, and the coalition stayed in the fight."
+    },
+    "san_sebastian_1813": {
+      "cause": "Thomas Graham ran the blockade of San Sebastian. Louis Emmanuel Rey led the French defenders.",
+      "what": "Graham’s fighters rushed the city. They pierced its ring of works.",
+      "consequence": "Rey’s defenders lost San Sebastian. French control of the city collapsed."
+    },
+    "dennewitz_1813": {
+      "cause": "Ney and Oudinot guided a French host to Dennewitz. Prussian fighters waited there to face them.",
+      "what": "Prussian fighters beat that French host. Ney and Oudinot had marched it to Dennewitz.",
+      "consequence": "Ney’s blow misfired. The French host could not hold the Dennewitz ground."
+    },
+    "nive_1813": {
+      "cause": "Wellington’s mixed host had pushed into southwest France. Marshal Soult yet gripped ground near Bayonne.",
+      "what": "Over several December days the hosts clashed along the Nive. Each clash sat near Bayonne.",
+      "consequence": "Wellington’s host beat Soult’s French near Bayonne. The allies clung to every bit of ground won."
+    },
+    "mormant_1814": {
+      "cause": "Napoleon headed French fighters toward Schwarzenberg’s band near Mormant. That band had been posted there.",
+      "what": "The French struck that band at Mormant. They swept it off the spot it gripped.",
+      "consequence": "Schwarzenberg’s band lost Mormant. The French were masters of the town after the clash."
+    },
+    "montereau_1814": {
+      "cause": "Once Mormant was won, Napoleon pushed the French host to Montereau. A slice of Schwarzenberg’s host waited on.",
+      "what": "The French clashed with that band at Montereau. They prised the town from its grip.",
+      "consequence": "Montereau did not remain with Schwarzenberg. The French success left them gripping the town."
+    },
+    "craonne_1814": {
+      "cause": "Napoleon headed the French host to Craonne. Blucher’s Russian and Prussian vanguard was the target.",
+      "what": "The French struck that vanguard at Craonne. They shoved it off the spot it gripped.",
+      "consequence": "The vanguard no longer waited at Craonne. The French host had won that clash on the spot."
+    },
+    "laon_1814": {
+      "cause": "With Craonne behind him, Napoleon moved the French host to Laon. Blucher waited there with Russians and Prussians.",
+      "what": "The French struck at Laon. Blucher’s host overcame Napoleon on that ground.",
+      "consequence": "Laon stayed inside Blucher’s grip. Napoleon’s French blow there came to nothing."
+    },
+    "tarbes_1814": {
+      "cause": "Wellington headed British, Portuguese, and Spanish fighters at Tarbes. Soult’s French host stood in southwestern France.",
+      "what": "Those fighters clashed with Soult at Tarbes. The French then set off toward Toulouse.",
+      "consequence": "Soult slipped through Tarbes and aimed for Toulouse. Wellington’s push had shoved the French off that town."
+    },
+    "paris_1814": {
+      "cause": "Marmont and Mortier scraped together the French fighters they could find. They waited at Paris while the allies drew near.",
+      "what": "The two marshals abandoned the protective line. The French quit Paris.",
+      "consequence": "Paris was no longer a city the French held. The effort by Marmont and Mortier was over."
+    },
+    "toulouse_1814": {
+      "cause": "Wellington aimed British, Portuguese, and Spanish fighters at Toulouse. This was still the Peninsular struggle.",
+      "what": "Those fighters clashed with Soult’s French host. The ground was Toulouse, in southwestern France.",
+      "consequence": "Soult’s host quit Toulouse once the clash ended. The city was no longer his."
+    },
+    "mudki_1845": {
+      "cause": "Hugh Gough led British and Bengal fighters at Mudki. Hardinge was with him in the Punjab, facing Lal Singh’s Sikhs.",
+      "what": "Those fighters clashed with Lal Singh’s band at Mudki. The struggle ran deep into the night.",
+      "consequence": "The British and Bengal host overcame the Sikhs. Mudki was their victory."
+    },
+    "ferozeshah_1845": {
+      "cause": "Gough and Hardinge headed British and Bengal fighters in the Punjab. Lal Singh and Tej Singh faced them at Ferozeshah.",
+      "what": "The hosts clashed at the hamlet of Ferozeshah. It lasted through two December days.",
+      "consequence": "The British and Bengal host overcame the Sikhs. Ferozeshah stayed in their hands."
+    },
+    "chillianwala_1849": {
+      "cause": "Hugh Gough headed British and Bengal fighters into the Punjab. A Sikh host waited at the hamlet of Chillianwala.",
+      "what": "Gough’s fighters battled that Sikh host all day. The place was Chillianwala.",
+      "consequence": "Rain arrived once the clash ended. Neither host chose to restart it at Chillianwala."
+    },
+    "magenta_1859": {
+      "cause": "Napoleon III sent French fighters over the Turbigo crossing. MacMahon was among the leaders facing Austrians at Magenta.",
+      "what": "Those fighters clashed with the Austrians at Magenta. French fighters pushed on into the town.",
+      "consequence": "Magenta finished in French hands after the win. The Austrian host let the town go."
+    },
+    "puebla_1862": {
+      "cause": "Ignacio Zaragoza guarded Puebla with a Mexican host. Charles de Lorencez was bringing French fighters to strike the city.",
+      "what": "Lorencez flung his men at Puebla. Zaragoza’s Mexicans halted the French blow.",
+      "consequence": "The French blow collapsed. The attackers pulled away. Puebla stayed Mexican."
+    },
+    "worth_1870": {
+      "cause": "MacMahon planted a French line beside Worth on the Sauer. The crown prince’s German host was closing in.",
+      "what": "The hosts clashed at Worth. French resistance faded during the afternoon.",
+      "consequence": "The crown prince’s host overcame MacMahon. French fighters no longer gripped that Worth line."
+    },
+    "spicheren_1870": {
+      "cause": "Steinmetz headed a Prussian host toward Frossard’s French corps. Frossard waited by the hamlet of Spicheren.",
+      "what": "That host advanced out of Saarbrucken. Frossard’s guns on the ridge blazed against it.",
+      "consequence": "Frossard’s corps pulled away. The Prussian host finished gripping Spicheren."
+    },
+    "mars_la_tour_1870": {
+      "cause": "A Prussian corps stumbled on Bazaine’s French host. The meeting sat near Mars-la-Tour and Vionville.",
+      "what": "The hosts battled all day around Mars-la-Tour. Vionville saw the same long clash.",
+      "consequence": "Once the clash died down, the French host pulled back. Those hamlets were no longer its post."
+    },
+    "gravelotte_1870": {
+      "cause": "Bazaine set a French host by the Lorraine hamlet of Gravelotte. A German host arrived to strike that post.",
+      "what": "The hosts clashed at Gravelotte. Saint Privat, northward, was pulled into the struggle.",
+      "consequence": "French defence at Saint Privat fell apart. The day ended as a German win over Bazaine."
+    },
+    "kambula_1879": {
+      "cause": "Evelyn Wood kept British fighters camped at Kambula. A Zulu host was marching up to strike them.",
+      "what": "The Zulu host slammed into Wood’s tents at Kambula. His fighters drove the rush away.",
+      "consequence": "The tents at Kambula stayed British. The Zulu attackers left the ground whipped."
+    },
+    "gingindlovu_1879": {
+      "cause": "Lord Chelmsford guided a British rescue band through Zululand. Eshowe’s trapped defenders were the goal.",
+      "what": "A Zulu host slammed into the band at Gingindlovu. Chelmsford’s fighters overcame it.",
+      "consequence": "Success at Gingindlovu cleared the way. Chelmsford pressed on and lifted Eshowe’s blockade."
+    },
+    "khartoum_1885": {
+      "cause": "Charles George Gordon went to Khartoum to organise a withdrawal. The Mahdi’s fighters then drew a ring about the city.",
+      "what": "The defence stretched on for many months. In that January the Mahdi’s fighters seized Khartoum and Gordon died.",
+      "consequence": "The city passed to the Mahdi. Rescue boats arrived later, the place already lost."
+    },
+    "magersfontein_1899": {
+      "cause": "Lord Methuen headed a British host bound for Kimberley. Cronje and De la Rey waited at Magersfontein in Cape Colony.",
+      "what": "Methuen’s fighters struck the Boer line at Magersfontein. They were beaten there.",
+      "consequence": "Cronje and De la Rey overcame Lord Methuen. His push never freed Kimberley."
+    },
+    "mukden_1905": {
+      "cause": "During the Russo-Japanese War, Japanese and Russian hosts met at Mukden. The ground lay in Manchuria.",
+      "what": "The struggle ran from February into March. By the close, Japanese fighters were inside Mukden.",
+      "consequence": "From that March day Mukden belonged to the Japanese host. The city was theirs."
+    },
+    "berlin_airlift_1948": {
+      "cause": "Western officials issued fresh money in their German zones. The Soviet Union then blocked roads and rails into Berlin.",
+      "what": "The United States started cargo runs of food and fuel. Britain joined those cargo runs into the western sectors.",
+      "consequence": "Those cargo runs kept the western sectors stocked. The following May the Soviet Union reopened overland travel."
+    },
+    "pusan_1950": {
+      "cause": "Northern spearheads shoved United Nations fighters toward Korea’s toe. The drive followed that summer’s opening strike.",
+      "what": "By late summer the backward rush halted at the Pusan Perimeter. A shield hugged the southeastern tip beside Pusan.",
+      "consequence": "Fresh blows into early autumn could not crack that cordon. It lasted up to the seaborne blow at Inchon."
+    },
+    "imjin_1951": {
+      "cause": "China’s spring push aimed to crack the United Nations line. Commanders hoped to shove the front back toward Seoul.",
+      "what": "That April night Chinese foot soldiers crossed the Imjin. The clash ran on for several nights.",
+      "consequence": "The Gloucestershire battalion was encircled. The bulk of its fighters were taken. The drive toward Seoul was halted."
+    },
+    "havana_1959": {
+      "cause": "Fidel Castro’s rebels were struggling to finish Batista’s grip on Cuba. Ending his power was their aim.",
+      "what": "That January day Batista bolted from Cuba. He made for the Dominican Republic as the revolt succeeded.",
+      "consequence": "Rebel fighters walked into Havana once he had gone. A fresh president began to govern Cuba."
+    },
+    "algeria_1962": {
+      "cause": "Algeria lived under French sway. Its people were asked to vote on breaking free.",
+      "what": "The ballot picked independence. Two days on, Algeria stood free of France.",
+      "consequence": "French sway over Algeria finished. The land rose as its own state."
+    },
+    "sino_indian_1962": {
+      "cause": "India and China argued over their Himalayan border. Chinese leaders chose to settle it by attacking.",
+      "what": "That October Chinese fighters seized Tawang in the eastern hills. Before November closed they had got to Bomdila.",
+      "consequence": "China later called a ceasefire. It pulled back off ground just crossed. The border stayed a matter of quarrel."
+    },
+    "dominican_1965": {
+      "cause": "A civil war had broken out in Santo Domingo. The United States pushed fighters into that clash.",
+      "what": "United States marines came ashore in Santo Domingo. The civil war there was already raging.",
+      "consequence": "American fighters stood on Dominican soil. The struggle for the capital continued."
+    },
+    "kashmir_1965": {
+      "cause": "Pakistan and India yet argued over Kashmir. Pakistan’s soldiers marched out to grab that land by force.",
+      "what": "That August Pakistani soldiers slipped into Kashmir. The fight widened into open war with India.",
+      "consequence": "The Security Council demanded a stop in Resolution 211. Afterwards both sides bargained a pull-out at Tashkent."
+    },
+    "pueblo_1968": {
+      "cause": "The USS Pueblo was a United States Navy spy vessel. It was eyeing North Korea’s shore.",
+      "what": "North Korean patrol boats struck the vessel. They seized it that January day.",
+      "consequence": "North Korea kept the Pueblo and the sailors aboard. The vessel never escaped."
+    },
+    "hue_1968": {
+      "cause": "North Vietnamese and Viet Cong chose Tet for a blow. Hue, on the Perfume River, was the old royal target.",
+      "what": "They poured into Hue. Its defenders were swamped, and the ancient citadel fell.",
+      "consequence": "Weeks of street clashes followed. American and South Vietnamese fighters later retook Hue."
+    },
+    "kent_state_1970": {
+      "cause": "Kent State students had massed to protest the Vietnam War. They also denounced the push into Cambodia.",
+      "what": "Ohio’s National Guard shot at the campus crowd. The place was Kent in Ohio.",
+      "consequence": "Four students died and nine were hurt. The Guard had shot into that campus rally."
+    },
+    "amman_1970": {
+      "cause": "Palestinian guerrillas in Jordan rivalled the crown. Early September hijackings drove King Hussein to face them.",
+      "what": "Jordan’s army opened a huge onslaught on the Palestine Liberation Organization. Amman was the heart of that struggle.",
+      "consequence": "The guerrillas were beaten. The Palestine Liberation Organization quit Jordan."
+    },
+    "munich_1972": {
+      "cause": "The Summer Olympics were under way in Munich. Palestinian militants of Black September picked the Israeli team.",
+      "what": "Those militants got into the Olympic Village. They slew two teammates and seized nine hostages.",
+      "consequence": "A police rescue went wrong, and all nine captives died. The toll did not end with the opening killings."
+    },
+    "paris_peace_1973": {
+      "cause": "The Vietnam War was still unfinished. Paris talks tried to forge a written deal.",
+      "what": "North and South Vietnam signed with the Viet Cong. The United States signed the same Paris peace pact.",
+      "consequence": "The pact set a ceasefire across all Vietnam. American fighters had to leave inside 60 days."
+    },
+    "lisbon_1974": {
+      "cause": "Portugal had endured almost fifty years under Estado Novo. Officers who hated that dictatorship prepared a coup.",
+      "what": "Their fighters seized Lisbon. Prime minister Marcelo Caetano handed power to Spinola.",
+      "consequence": "The dictatorship collapsed. Lisbon people tucked carnations onto the fighters of the coup."
+    },
+    "cyprus_1974": {
+      "cause": "A takeover with Greek support ousted President Makarios on Cyprus. Turkey treated that grab as a threat to Turkish Cypriots.",
+      "what": "Turkish fighters waded in at Kyrenia. That splash began the assault on the island.",
+      "consequence": "Turkish fighters kept a foothold there. A truce arrived soon after the opening wave."
+    },
+    "dili_1975": {
+      "cause": "A home government ruled East Timor. Indonesia chose to remove it by armed invasion.",
+      "what": "Indonesian fighters shelled Dili and came ashore there. Days later they seized Baucau.",
+      "consequence": "Indonesian fighters gripped Dili and Baucau. Those assaults began years of occupation in East Timor."
+    },
+    "sino_vietnamese_1979": {
+      "cause": "Vietnam had invaded Cambodia and toppled its government. China took that campaign as cause to hit back.",
+      "what": "China hurled fighters into Vietnam. The invasion was under way.",
+      "consequence": "Chinese fighters did not remain masters of Vietnam. Once the invasion’s fighting ended, they were gone."
+    },
+    "kampala_1979": {
+      "cause": "Idi Amin had ruled Uganda since grabbing power in 1971. During October 1978 his fighters marched into Tanzania.",
+      "what": "That April, Tanzanian fighters and Ugandan foes seized Kampala. It was the capital.",
+      "consequence": "Taking the capital finished Amin’s dictatorship. The man who had dominated Uganda no longer governed it."
+    },
+    "managua_1979": {
+      "cause": "Anastasio Somoza was Nicaragua’s president. Sandinistas were struggling to topple his government.",
+      "what": "He quit and left Nicaragua. Two days on, Sandinista fighters marched into Managua.",
+      "consequence": "Somoza’s presidency was over. Sandinistas were masters of the capital they had reached."
+    },
+    "iran_hostage_1979": {
+      "cause": "Iran’s revolution had ousted the shah. American shelter for him enraged his foes.",
+      "what": "Militants grabbed the United States embassy in Tehran. Americans there were made captives.",
+      "consequence": "Fifty-two captives stayed prisoners until January 1981. They were finally set free."
+    },
+    "gdansk_1980": {
+      "cause": "Higher food prices sparked walkouts across Poland. Gdansk’s Lenin yard stopped when Anna Walentynowicz was sacked.",
+      "what": "Lech Walesa and Mieczyslaw Jagielski signed a deal in Gdansk. One led the walkout, and the other signed for the government.",
+      "consequence": "The deal allowed free trade unions and strikes. Walkout leaders then built the union Solidarity."
+    },
+    "iran_iraq_1980": {
+      "cause": "A lasting border quarrel fed Iraq’s choice to hit Iran. The quarrel was old.",
+      "what": "Iraqi fighters poured into Iran. A struggle opened for the port of Khorramshahr.",
+      "consequence": "Iraqi fighters seized Khorramshahr and hit Abadan too. The war ran on past that harbour."
+    },
+    "beirut_1982": {
+      "cause": "Palestinian fighters in southern Lebanon had been hitting Israel. Israel resolved to end those raids.",
+      "what": "Israeli fighters marched into Lebanon. They put Beirut under a blockade.",
+      "consequence": "The capital was ringed. Palestinian fighters there were trapped in the city."
+    },
+    "beirut_1983": {
+      "cause": "United States Marines were minding Beirut’s peace during Lebanon’s strife. Their base sat next to the airfield.",
+      "what": "A lorry blast tore that base apart. It slew 241 Americans in uniform.",
+      "consequence": "Before noon another blast slew 58 French fighters in Beirut. The chief American body quit Lebanon early the next year."
+    },
+    "libya_1986": {
+      "cause": "American leaders blamed Libya for terror blows on their people. Warplanes carried the reply.",
+      "what": "Before dawn, warplanes pounded Tripoli and Benghazi. Each place shook under the blows.",
+      "consequence": "Chosen sites in each place were pounded. One was the Tripoli command post of Libya’s ruler."
+    },
+    "afghanistan_1989": {
+      "cause": "Soviet fighters had been waging war in Afghanistan. Leaders were bringing those men home.",
+      "what": "The final Soviet fighters departed Afghanistan. Their going home was complete.",
+      "consequence": "No Soviet column remained in the land. The final man had departed."
+    },
+    "romania_1989": {
+      "cause": "The rising started in Timisoara, where officials shot at crowds. Trouble then raced on to Bucharest.",
+      "what": "The army switched to the demonstrators’ side. Nicolae Ceausescu’s rule fell. He fled Bucharest by helicopter with his wife.",
+      "consequence": "The pair were caught and tried. They died by sentence days later. That closed 42 years of communist rule in Romania."
+    },
+    "mandela_1990": {
+      "cause": "Nelson Mandela left a twenty-seven-year lockup behind. De Klerk, heading the country, opened the door.",
+      "what": "He strolled from the Paarl gaol known as Victor Verster. A motor carried him onward into Cape Town.",
+      "consequence": "He addressed a crowd there on that date. The once-banned ANC was already lawful again."
+    },
+    "moscow_1991": {
+      "cause": "Hard-line figures in the Soviet government meant to block Mikhail Gorbachev. They also meant to seize him.",
+      "what": "They locked Gorbachev in the Crimea. Boris Yeltsin stood on a tank and spoke to the crowd.",
+      "consequence": "The coup collapsed. Gorbachev was freed and flown home to Moscow."
+    },
+    "vukovar_1991": {
+      "cause": "Yugoslavia was breaking apart in 1991. Yugoslav troops and Serb irregulars pushed into eastern Slavonia toward Vukovar.",
+      "what": "The siege closed. Vukovar fell, and Croatian fighters in the town centre gave up.",
+      "consequence": "Shelling had wrecked the town. People taken from hospital were later slain at a farm."
+    },
+    "mogadishu_1993": {
+      "cause": "American fighters in Somalia went to grab a Mogadishu chief’s aides. United Nations peacekeepers had been slain.",
+      "what": "The Mogadishu raid turned sour. Somali gunmen downed two helicopters. Eighteen American fighters died.",
+      "consequence": "The clash dragged on well past any swift snatch. Those American deaths were the price paid."
+    },
+    "haiti_1994": {
+      "cause": "Raoul Cedras headed the junta gripping Haiti from the 1991 coup. Military rule had lasted since then.",
+      "what": "Columns under United States lead went into Haiti. The move was a planned operation.",
+      "consequence": "The goal was restoring Jean-Bertrand Aristide. He was the elected president the coup had ousted."
+    },
+    "grozny_1995": {
+      "cause": "Moscow sent fighters to grab Grozny, Chechnya’s chief town. A fresh conflict was just starting.",
+      "what": "Through the cold months those fighters battled on. By the thaw they were inside Grozny.",
+      "consequence": "They gripped Chechnya’s chief town at last. Lane-by-lane clashes were finished."
+    },
+    "kabul_1996": {
+      "cause": "The Taliban had by then won Kandahar, then Herat. Their drive was nearing Afghanistan’s capital.",
+      "what": "Taliban fighters grabbed Kabul. They gained mastery of the city.",
+      "consequence": "Kabul lay in the Taliban grip. Afghanistan’s capital had new rulers."
+    },
+    "belgrade_1999": {
+      "cause": "Talks at Rambouillet had collapsed. NATO chose bombs against Serbian fighters in Kosovo.",
+      "what": "NATO opened a bombing raid. Bombs fell on places in Belgrade.",
+      "consequence": "The raids ran on until a June 1999 deal. Yugoslav fighters then quit Kosovo."
+    },
+    "kargil_1999": {
+      "cause": "Pakistani soldiers had seized lofty ridges. They stood on India’s portion of the Kashmir control line.",
+      "what": "From May into July, India and Pakistan clashed in Kargil. That district lies in Kashmir.",
+      "consequence": "Indian fighters reclaimed the ridges intruders had seized. The Pakistani band then left those heights."
+    },
+    "lebanon_2006": {
+      "cause": "Hezbollah elected to slip from Lebanon into Israel. It meant to grab soldiers on duty at the border.",
+      "what": "The raid netted two Israeli soldiers and slew eight more. Warplanes hit Hezbollah’s headquarters in Beirut.",
+      "consequence": "Foot columns then pushed into southern Lebanon. A United Nations truce halted the clash that August."
+    },
+    "georgia_2008": {
+      "cause": "Georgia and breakaway South Ossetia were by then trading shots. Russian fighters then joined the clash.",
+      "what": "The clash widened into war pitting Russia against Georgia. Georgian fighters had already hit Tskhinvali.",
+      "consequence": "Russian fighters drove past the disputed region into Georgia. A truce came only days afterward."
+    },
+    "tunis_2011": {
+      "cause": "Zine El Abidine Ben Ali had governed Tunisia for twenty-plus years. Protests had packed the streets.",
+      "what": "He bolted to Saudi Arabia. Unrest shook the capital, Tunis.",
+      "consequence": "His lengthy presidency was finished. Power in Tunisia passed from Ben Ali."
+    },
+    "cairo_2011": {
+      "cause": "Hosni Mubarak led Egypt from the top. Crowds had packed Cairo’s Tahrir plaza.",
+      "what": "He stepped down. Omar Suleiman told the nation that control passed to the generals.",
+      "consequence": "Mubarak’s years at the top were finished. Egypt’s generals now wielded command."
+    },
+    "tripoli_2011": {
+      "cause": "Fighters against Libya’s rulers had by then split the land. Tripoli, the seat of power, was the city they lacked.",
+      "what": "Those fighters opened a struggle to win Tripoli. The capital was their goal.",
+      "consequence": "The struggle for Libya’s capital had begun. Tripoli was the prize that clash would settle."
+    },
+    "sirte_2011": {
+      "cause": "Rebel fighters were battling Muammar Gaddafi’s band for Sirte. Sirte was his hometown in Libya.",
+      "what": "Those fighters caught him at Sirte and slew him. The day was 20 October.",
+      "consequence": "Catching and slaying him at Sirte finished Gaddafi’s rule of Libya."
+    },
+    "gao_2013": {
+      "cause": "Islamist gunmen had gripped Gao, chief city of northern Mali. French soldiers rushed north to break that grip.",
+      "what": "French and Malian fighters won Gao back. First they took the airfield and a bridge into town.",
+      "consequence": "Gao ceased to be an Islamist fortress. Northern Mali’s biggest city was back with the government."
+    },
+    "crimea_2014": {
+      "cause": "Russian fighters had already gripped Crimea. Moscow stepped in to make that grab a formal joining.",
+      "what": "President Vladimir Putin openly set out Crimea’s entry into Russia. Papers were signed that day.",
+      "consequence": "Russia then called the peninsula Russian soil. The March signing was the written shape of that claim."
+    },
+    "aleppo_2016": {
+      "cause": "Rebel gunmen gripped eastern Aleppo. Syria’s government intended to win that half again.",
+      "what": "That December, government columns with Russian help retook Aleppo’s east. The rebel half was the prize.",
+      "consequence": "Rebels who had clung to those districts quit them. The government was master of the city."
+    },
+    "raqqa_2017": {
+      "cause": "Islamic State had gripped Raqqa as its capital. Syrian Democratic Forces were battling to wrest the city away.",
+      "what": "Those columns seized Raqqa. The struggle for the city was finished.",
+      "consequence": "Islamic State rule in Raqqa died with that seizure. The group lost the city for good."
+    },
+    "shusha_2020": {
+      "cause": "Clashes over Nagorno-Karabakh had flared again in September. By November they had got to the town of Shusha.",
+      "what": "President Ilham Aliyev said Azerbaijani fighters had won Shusha. He announced it as a fact.",
+      "consequence": "Armenia denied those words. It refused the report that Shusha had fallen."
+    },
+    "myanmar_2021": {
+      "cause": "The ballot had just favoured Aung San Suu Kyi’s grouping. Uniformed chiefs threw that verdict away.",
+      "what": "In Naypyidaw those chiefs grabbed the reins. They handed the reins to Min Aung Hlaing.",
+      "consequence": "Suu Kyi and Win Myint were locked away. A twelve-month crisis rule was proclaimed."
+    },
+    "khartoum_2023": {
+      "cause": "Sudan’s army and Rapid Support Forces jostled inside the military leadership. That friction burst into public battle.",
+      "what": "The two services clashed in Khartoum. The capital turned into a battleground.",
+      "consequence": "Khartoum’s clash did not halt on its opening day. The foes kept waging war for the city."
+    },
+    "wagner_2023": {
+      "cause": "Yevgeny Prigozhin headed Wagner hired guns in Ukraine’s war. That row made him swing Wagner onto the high command.",
+      "what": "His gunmen grabbed Rostov-on-Don. They rolled beyond Voronezh, bound for Moscow.",
+      "consequence": "By nightfall he stopped the column. Moscow was never entered."
+    },
+    "october_7_2023": {
+      "cause": "Hamas and other Palestinian fighters planned a joint blow on Israel. They were based in the Gaza Strip.",
+      "what": "Hamas unleashed that blow on Israel from Gaza. The Strip was the launch ground.",
+      "consequence": "Israel replied with an armed drive inside Gaza. That blow opened a broader war."
+    },
+    "damascus_2024": {
+      "cause": "Opposition columns were by then sweeping through Syria. They moved facing Bashar al-Assad’s army.",
+      "what": "They seized Homs. They walked into Damascus, and his government vanished.",
+      "consequence": "The rulers who had governed from the capital were finished. Opposition columns were inside Damascus."
+    },
+    "orleans_1429": {
+      "cause": "Enemy soldiers surrounded a vital river town. Inside, royal defenders waited for rescue.",
+      "what": "Young Joan rode from Blois with fresh helpers. Soon, the attackers packed up and marched away.",
+      "consequence": "The town stayed free. Cheers rang out because the invaders could not break inside."
+    },
+    "phnom_penh_1979": {
+      "cause": "Fighting broke out between two neighbours. Soldiers crossed the border to remove Cambodia’s harsh rulers.",
+      "what": "In January 1979, advancing troops reached Phnom Penh. They pushed the old leaders out of power.",
+      "consequence": "Those rulers lost control of Phnom Penh. A new chapter began across the emptied streets."
     }
   },
   "eventRewrites": {
