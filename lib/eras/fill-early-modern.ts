@@ -7185,3 +7185,258 @@ export const stFagans1648Place: EraLine = {
 export const stFagans1648Links: EraLink[] = [
   { lineId: 'st_fagans_1648_place', eventId: 'st_fagans_1648', at: 0 },
 ];
+
+
+
+export const alford1645: EraEvent = {
+  id: 'alford_1645',
+  date: '1645-07',
+  precision: 'month',
+  title: 'Battle of Alford',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Scotland'],
+  figures: ['marquis_of_montrose', 'william_baillie'],
+  note: 'Wikipedia dates the fight 2 July 1645 near the village of Alford in Aberdeenshire, and says the hill was probably Gallows Hill. The BCW Project says the armies met early in July 1645 at Alford, twenty miles west of Aberdeen, and names Gallows Hill. The card keeps July 1645 and does not name the hill. Strengths are not the same in the two accounts, so none are stated. The BCW Project says Lord Gordon was killed in the cavalry fight. That death is not used. Montrose and Baillie already have lives.',
+  mapNote: 'In July 1645 Montrose defeated Baillie at the Aberdeenshire village of Alford, above a ford of the River Don.',
+  story: {
+    cause: 'Montrose and Baillie had shadowed one another in Aberdeenshire. In July 1645 they closed at Alford.',
+    what: 'Montrose waited above a ford of the Don. Baillie’s horse crossed, and the royalists broke it.',
+    consequence: 'Covenanter infantry were slaughtered at the crossing. Montrose remained master of the field.',
+  },
+  levels: {
+    primary: {
+      cause: 'The captain-general and the government lieutenant-general shifted columns for weeks through the north-east. Their hosts joined battle in July 1645 beside the village.',
+      what: 'Royalist troops stood on rising ground over a river crossing. Once the mounted wing had passed the water, a charge scattered it.',
+      consequence: 'Government foot, stranded on the far bank, were cut down as they tried to retire. The lieutenant-general’s force was beaten.',
+    },
+    secondary: {
+      cause: 'James Graham still had to break the main host that blocked a move out of the Highlands and into the centre of the kingdom. William Baillie would not offer battle on ground he disliked. The two bodies spent weeks sliding across Moray and the country west of Aberdeen. Early in July 1645 Baillie came south to the village, and the royalists were already posted there.',
+      what: 'Graham kept most of his men hidden on the reverse of a hill above the River Don. He let the covenanter riders cross the ford, then sent his own cavalry and the Irish companies down onto them. Those riders were driven off. The infantry that had followed onto the southern bank was then struck from the flank and from behind.',
+      consequence: 'The only way back was through the ford, and the pursuit turned the retreat of the foot into a killing. Many troopers escaped, Baillie among them. The army that had barred the road toward the Lowlands was no longer able to do so.',
+    },
+    university: {
+      cause: 'A royalist success at Auldearn had removed one covenanter corps, yet the larger army under the government general still stood between the Highlands and central Scotland. Graham could not march south while that army remained intact and free to choose its ground. For several weeks each side tried to manoeuvre the other into a poor position across Moray and Aberdeenshire, and each declined to attack where the defender held the advantage. The meeting at the village in July 1645 was the moment Baillie, coming from the north, accepted a fight beside the river rather than let the royalists slip past toward the centre of the country.',
+      what: 'The royalist order used the slope. A few soldiers showed on the crest, and the rest stayed out of sight until the enemy horse had committed to the crossing. Lord Gordon’s wing then charged the covenanter cavalry under Balcarres, and the Irish under Manus O’Cahan came in among the horses. On the other flank Aboyne faced Halkett. When the mounted fight on the first wing turned, Gordon’s riders were brought round behind the government line. The foot, already across the river, could not form against that blow from flank and rear.',
+      consequence: 'Once the government horse had left the ground, the infantry had no screen and no open road except the ford they had just used. The chase followed them to that crossing and cut the foot down there. Commanders, Baillie among them, got away with much of the cavalry. What did not get away was a formed body of infantry able to dispute the road out of the north. The July fight therefore cleared the immediate obstacle that had kept the royalists from the centre of Scotland.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Alford', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/montrose-scotland/alford', publisher: 'BCW Project' },
+  ],
+};
+
+
+export const alford1645Place: EraLine = {
+  id: 'alford_1645_place',
+  name: 'Alford',
+  from: '1645-07',
+  to: '1645-07',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Royalists',
+  summary: 'In July 1645 Montrose defeated Baillie at Alford in Aberdeenshire, above a ford of the River Don.',
+  waypoints: [{ name: 'Alford', lat: 57.2318472, lng: -2.7016251 }],
+  sources: alford1645.sources,
+};
+
+export const alford1645Links: EraLink[] = [
+  { lineId: 'alford_1645_place', eventId: 'alford_1645', at: 0 },
+];
+
+
+export const knocknanuss1647: EraEvent = {
+  id: 'knocknanuss_1647',
+  date: '1647-11-13',
+  precision: 'day',
+  title: 'Battle of Knocknanuss',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Ireland'],
+  figures: ['viscount_taaffe', 'lord_inchiquin', 'alasdair_maccolla'],
+  note: 'Wikipedia and the BCW Project both date the fight 13 November 1647 at Knocknanuss near Mallow. Wikipedia’s infobox spells the place Knocknanauss and gives County Cork. The BCW Project spells Knocknanuss and says the armies met eighteen miles north of Cork. Wikipedia says about 29 kilometres north of Cork. The distance is not stated. Both say Alasdair MacColla was taken after the rout and killed. Casualty totals differ and are not stated. MacColla already has a life.',
+  mapNote: 'On 13 November 1647 Inchiquin routed Viscount Taaffe at Knocknanuss, near Mallow in County Cork.',
+  story: {
+    cause: 'Inchiquin had burned Munster and stormed Cashel. The council ordered Taaffe to fight him.',
+    what: 'On 13 November 1647 the armies met at Knocknanuss, near Mallow. A hill hid each wing from the other.',
+    consequence: 'The confederate army was routed and MacColla was killed. Inchiquin held the field in Munster.',
+  },
+  levels: {
+    primary: {
+      cause: 'Parliament’s commander in the south had sacked the Rock of Cashel and wasted the farmland. Confederate leaders gave the Munster army to Viscount Taaffe and told him to force a battle.',
+      what: 'The armies collided on 13 November 1647 at Knocknanuss, near Mallow. A crest hid each half of Taaffe’s line, so one half plundered the baggage while the other fled.',
+      consequence: 'MacColla’s veterans were taken after the plunder and put to death. Taaffe’s Munster army was broken, and Inchiquin kept the field.',
+    },
+    secondary: {
+      cause: 'Through the summer an English column out of Cork burned farms and stormed the Rock of Cashel, where the garrison and the clergy were massacred. Famine followed the burning. The supreme council replaced its Munster commander with Viscount Taaffe, an inexperienced officer, and ordered him to bring the raiders to battle.',
+      what: 'Taaffe brought Alasdair MacColla’s redshanks with the Munster army into County Cork. On 13 November 1647 the two bodies met at Knocknanuss, near Mallow. He posted his wings so that a crest stood between them. MacColla’s men broke the troops opposite and ran to the baggage. On the far side the Irish horse bolted, and the whole formation came apart.',
+      consequence: 'The pursuit went on for miles and stripped the beaten army of its equipment. Taaffe escaped. MacColla was captured and killed at once, and the redshanks who remained were massacred. No confederate field force was left to dispute Munster with the parliament commander who had won the hill.',
+    },
+    university: {
+      cause: 'In the summer of 1647 the parliament commander based on Cork burned confederate Munster and stormed the Rock of Cashel. The garrison there, and the clergy found with it, were massacred, and famine followed the wasting of the fields. The supreme council answered by giving the Munster army to Viscount Taaffe. He was not an experienced soldier. His orders were to bring the raiders to a battle rather than leave the offensive to run on.',
+      what: 'Taaffe took the field with Alasdair MacColla’s redshanks among his men and marched into County Cork. On 13 November 1647 he met Inchiquin at Knocknanuss, near Mallow. The ground was a hill, and he drew the army so that one wing could not see the other. MacColla charged downhill, broke the infantry in front of him, and then those men turned aside to the baggage. On the opposite flank parliament horse scattered the Irish riders. The rest of the line gave way. Taaffe tried to rally them and could not.',
+      consequence: 'The flight became a pursuit of several miles, with heavy loss and the loss of the army’s equipment. Taaffe himself left the field. MacColla was taken and killed, and so were men of his who had not got away. The force sent to stop the Munster offensive did not survive as a formed body. Inchiquin remained the commander who had broken it, and the confederates had no second army on that ground to reverse the day.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Knocknanuss', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/confederate-war/knocknanuss', publisher: 'BCW Project' },
+  ],
+};
+
+
+export const viscountTaaffe: EraFigure = {
+  id: 'viscount_taaffe',
+  name: 'Viscount Taaffe',
+  role: 'commander',
+  country: 'Ireland',
+  allegiance: 'Irish Confederates',
+  note: 'Wikipedia and the BCW Project both name Viscount Taaffe as the inexperienced commander of the confederate Munster army routed at Knocknanuss on 13 November 1647. The BCW Project calls the appointment a political manoeuvre against Archbishop Rinuccini. That motive is not in the Wikipedia narrative of the battle.',
+  bio: {
+    primary: 'Viscount Taaffe led the confederate Munster army against Inchiquin and was routed at Knocknanuss, near Mallow, on 13 November 1647.',
+    secondary: 'The supreme council gave Viscount Taaffe the Munster command and ordered him to bring Inchiquin’s raiding column to battle. He had little experience of generalship. On 13 November 1647 he drew the army up at Knocknanuss, near Mallow, with a crest between the wings. The formation never fought as one body, and the day ended in a rout he could not stop.',
+    university: 'Viscount Taaffe is the officer the Confederate Supreme Council set over the Munster army in 1647 and sent against Lord Inchiquin. The choice was political as well as military, and neither account presents him as a veteran commander. He took the field with Connacht reinforcements and with Alasdair MacColla’s redshanks, and on 13 November he met Inchiquin at Knocknanuss, near Mallow. A hill split his line of sight. One wing broke through and fell to plunder. The other dissolved at the first charge. His attempt to rally the men failed, the army was pursued and stripped of its equipment, and he himself escaped. The life is that command and that defeat, not a longer career.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Knocknanuss', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/confederate-war/knocknanuss', publisher: 'BCW Project' },
+  ],
+};
+
+
+export const lordInchiquin: EraFigure = {
+  id: 'lord_inchiquin',
+  name: 'Lord Inchiquin',
+  role: 'commander',
+  country: 'Ireland',
+  allegiance: 'Parliament',
+  note: 'Wikipedia names him Murrough O’Brien, Baron Inchiquin, and later Earl of Inchiquin. The BCW Project calls him Lord Inchiquin. Both give the English nickname Murrough the Burner, with different Irish spellings, so the Irish form is not used. Both credit him with the sack of the Rock of Cashel and the victory at Knocknanuss on 13 November 1647.',
+  bio: {
+    primary: 'Inchiquin commanded the parliament army in Munster, stormed the Rock of Cashel, and on 13 November 1647 routed Taaffe at Knocknanuss.',
+    secondary: 'Inchiquin led the English forces based on Cork in a burning offensive through Munster in 1647. His troops stormed the Rock of Cashel and killed the garrison and the clergy they found there. On 13 November, at Knocknanuss near Mallow, he broke Viscount Taaffe’s confederate army and had Alasdair MacColla killed after capture. The Munster field force that had come against him did not survive the day.',
+    university: 'Inchiquin is the parliament commander whose summer campaign in Munster in 1647 ran from burning and a stormed fortress to a set battle. From Cork he wasted confederate territory and then took the Rock of Cashel, where the garrison and the clergy were massacred. The council ordered a battle. On 13 November he met Viscount Taaffe at Knocknanuss, near Mallow. His cavalry ruined the Irish horse. MacColla’s men, after breaking one flank, scattered to the baggage, and the rest of the Irish line ran. The pursuit destroyed the army sent to stop him, and MacColla was killed after he was taken. The day left Inchiquin the winner on that field.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Knocknanuss', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/confederate-war/knocknanuss', publisher: 'BCW Project' },
+  ],
+};
+
+
+export const knocknanuss1647Place: EraLine = {
+  id: 'knocknanuss_1647_place',
+  name: 'Knocknanuss',
+  from: '1647-11-13',
+  to: '1647-11-13',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Parliament',
+  summary: 'On 13 November 1647 Inchiquin routed Viscount Taaffe at Knocknanuss, near Mallow.',
+  waypoints: [{ name: 'Knocknanuss', lat: 52.1855897, lng: -8.8318333 }],
+  sources: knocknanuss1647.sources,
+};
+
+export const knocknanuss1647Links: EraLink[] = [
+  { lineId: 'knocknanuss_1647_place', eventId: 'knocknanuss_1647', at: 0 },
+];
+
+
+export const dungansHill1647: EraEvent = {
+  id: 'dungans_hill_1647',
+  date: '1647-08-08',
+  precision: 'day',
+  title: 'Battle of Dungan’s Hill',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Ireland'],
+  figures: ['michael_jones', 'thomas_preston'],
+  note: 'Wikipedia and the BCW Project both date the battle 8 August 1647 at Dungan’s Hill near the village of Summerhill, and both send Preston from Trim toward Dublin before Michael Jones caught him. Wikipedia says Jones had marched 32 miles to Trim and that Preston covered 12 miles. The BCW Project says the fight was no more than ten miles south of Trim, and that Jones picked up troops from Drogheda and Dundalk on 4 August. Those distances and that earlier day are not stated. Casualty totals differ and are not stated.',
+  mapNote: 'On 8 August 1647 Jones caught Preston’s march from Trim toward Dublin at Dungan’s Hill, near the village of Summerhill.',
+  story: {
+    cause: 'Jones went to relieve the garrison at Trim. Preston then headed for Dublin.',
+    what: 'On 8 August 1647 Jones caught that column at Dungan’s Hill. The ground lay near Summerhill.',
+    consequence: 'The Leinster army was routed on the hill. Jones remained between the survivors and Dublin.',
+  },
+  levels: {
+    primary: {
+      cause: 'The parliament colonel left Dublin to save the garrison of Trim. The confederate Leinster commander tried to reach the capital before that relief could return.',
+      what: 'They met on 8 August 1647 at Dungan’s Hill, close to Summerhill. The Irish horse broke, and the foot behind them could not keep their order.',
+      consequence: 'Preston’s Leinster force ceased to be an army in the field. Jones still stood between the wreck of that force and Dublin.',
+    },
+    secondary: {
+      cause: 'Colonel Michael Jones came out of Dublin against a confederate host that was pressing the garrison of Trim in County Meath. Preston raised that blockade and fell back, meaning to get to the capital while the relief was still out on the road. Jones sent horsemen to watch the withdrawal and followed with the rest.',
+      what: 'The slower column had not gone far south of Trim when it was brought to battle on 8 August 1647. Preston stood on Dungan’s Hill, near the village of Summerhill, with his cavalry in a lane and his foot in a field. Jones’s horse trapped those riders in the lane. They fled through their own foot, and the field army came apart.',
+      consequence: 'The rout ended the Leinster army as a body that could threaten Dublin. Preston’s men were killed in large numbers or taken. Jones did not need to chase them into the capital. He already held the city they had been trying to reach, and the column that set out from Trim never arrived.',
+    },
+    university: {
+      cause: 'By August 1647 Michael Jones held Dublin for parliament, and Preston’s confederate army of Leinster was the force sent to take the city. Jones did not wait inside the walls. He marched to the relief of Trim, where that army was pressing the castle garrison. Preston, rather than be caught against the town, abandoned the blockade and turned toward Dublin, hoping to arrive before the relieving column could face about.',
+      what: 'The race ended on 8 August. Preston’s march was brought to a halt near Trim, and the confederates formed on Dungan’s Hill beside the village of Summerhill. Their cavalry stood in a lane, with the infantry in a field, and redshanks and a bog on one flank. Jones’s horse trapped the riders in that lane. The Irish cavalry broke back through their own infantry, and the line collapsed. There was no second, ordered stand on the hill.',
+      consequence: 'The Leinster field army did not survive the day. Large numbers of the foot were killed where they stood and in the pursuit, and many officers were taken. Preston’s move on Dublin had been stopped south of Trim, not at the city. Jones still held the capital he had set out to protect, and the confederates no longer had a Leinster army capable of repeating the attempt. The decision of 8 August belonged to the fight at Dungan’s Hill.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Dungan%27s_Hill', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/confederate-war/dungans-hill', publisher: 'BCW Project' },
+  ],
+};
+
+
+export const michaelJones: EraFigure = {
+  id: 'michael_jones',
+  name: 'Michael Jones',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia and the BCW Project both name Michael Jones as the parliament commander who marched from Dublin, relieved the pressure on Trim, and destroyed Preston’s army at Dungan’s Hill on 8 August 1647. Wikipedia gives him no rank in the commanders line. The BCW Project calls him Colonel.',
+  bio: {
+    primary: 'Michael Jones marched from Dublin, caught Preston near Summerhill on 8 August 1647, and routed the confederate Leinster army at Dungan’s Hill.',
+    secondary: 'Michael Jones commanded the parliament troops in Dublin when Preston’s Leinster army pressed Trim. He left the city, raised the danger to that garrison, and followed the withdrawal. On 8 August 1647 he attacked at Dungan’s Hill, near Summerhill, and trapped the confederate horse in a lane. Horse and foot broke, and Dublin was not taken.',
+    university: 'Michael Jones is the parliament officer who kept Dublin in 1647 by fighting Preston away from it. The confederate Leinster army was pressing Trim, and a march from the capital was the relief. Jones did not stay to be shut up in the town he had come to save. When Preston abandoned the blockade and turned toward Dublin, Jones pursued and brought him to battle on 8 August at Dungan’s Hill, near the village of Summerhill. His cavalry trapped the Irish horse in a lane. Those riders collapsed into their own foot, and the army that had meant to reach the capital was routed south of Trim. Jones remained in possession of Dublin. The life is that relief and that attack, which ended the Leinster field army.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Dungan%27s_Hill', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/confederate-war/dungans-hill', publisher: 'BCW Project' },
+  ],
+};
+
+
+export const thomasPreston: EraFigure = {
+  id: 'thomas_preston',
+  name: 'Thomas Preston',
+  role: 'commander',
+  country: 'Ireland',
+  allegiance: 'Irish Confederates',
+  note: 'Wikipedia names him Thomas Preston, commander of the confederate Leinster army. The BCW Project calls him General Preston and does not print the forename. Both put him at Trim and then on the road toward Dublin, where Michael Jones caught him at Dungan’s Hill on 8 August 1647.',
+  bio: {
+    primary: 'Preston led the confederate Leinster army away from Trim toward Dublin, and Michael Jones routed him at Dungan’s Hill on 8 August 1647.',
+    secondary: 'Preston commanded the confederate army of Leinster that was pressing the garrison of Trim. He raised that blockade and tried to reach Dublin before the relief could turn back. On 8 August 1647 Jones caught the march at Dungan’s Hill, near Summerhill. The cavalry Preston had posted in a lane broke into the foot, and the army did not get to the capital.',
+    university: 'Preston is the confederate general whose Leinster army was destroyed at Dungan’s Hill. In August 1647 that army was pressing Trim while Michael Jones held Dublin. Rather than stand in front of the castle against the relief, Preston slipped away and made for the capital, hoping to arrive before Jones could face about. The march was slow. On 8 August, only a short way south of Trim and near the village of Summerhill, he drew up on the hill with horse in a lane and foot in a field. Jones’s cavalry trapped those riders. Preston’s men fled through their own infantry, the line collapsed, and the move on Dublin ended as a rout. He did not take the city. The army he had led from Trim ceased to be a field force that day.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Dungan%27s_Hill', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/confederate-war/dungans-hill', publisher: 'BCW Project' },
+  ],
+};
+
+
+export const trimSummerhill1647: EraLine = {
+  id: 'trim_summerhill_1647',
+  name: 'Trim to Summerhill',
+  from: '1647-08-08',
+  to: '1647-08-08',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'On 8 August 1647 Michael Jones caught Preston’s march from Trim toward Dublin at Dungan’s Hill, near Summerhill.',
+  waypoints: [
+    { name: 'Trim', lat: 53.5556053, lng: -6.7913717 },
+    { name: 'Summerhill', lat: 53.4807969, lng: -6.7321526 },
+  ],
+  sources: dungansHill1647.sources,
+};
+
+export const trimSummerhill1647Links: EraLink[] = [
+  { lineId: 'trim_summerhill_1647', eventId: 'dungans_hill_1647', at: 0 },
+  { lineId: 'trim_summerhill_1647', eventId: 'dungans_hill_1647', at: 1 },
+];
