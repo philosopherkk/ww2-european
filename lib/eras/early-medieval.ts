@@ -157,6 +157,11 @@ import {
   seville913,
   justinianConstantinople705,
   justinianIi,
+  theodoreCanterbury669,
+  theodoreOfTarsus,
+  pepinKing751,
+  pepinTheShort,
+  sicilyConquest902,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -2242,6 +2247,50 @@ const roundEighty: EraEpisode = {
   links: [{ lineId: 'justinian_constantinople_705_place', eventId: 'justinian_constantinople_705', at: 0 }],
 };
 
+
+const theodoreCanterbury669Place: EraLine = {
+  id: 'theodore_canterbury_669_place',
+  name: 'Canterbury',
+  from: '0669',
+  to: '0669',
+  domain: 'land',
+  mover: 'Rome',
+  routeKind: 'site',
+  summary: 'In 669 Pope Vitalian made Theodore of Tarsus archbishop of Canterbury.',
+  waypoints: [{ name: 'Canterbury', lat: 51.2800275, lng: 1.0802533 }],
+  sources: theodoreCanterbury669.sources,
+};
+
+const roundEightyOne: EraEpisode = {
+  id: 'theodore-canterbury-669',
+  title: 'Theodore at Canterbury',
+  monthLabel: 'Year 669',
+  events: [theodoreCanterbury669],
+  lines: [theodoreCanterbury669Place],
+  figures: [theodoreOfTarsus],
+  links: [{ lineId: 'theodore_canterbury_669_place', eventId: 'theodore_canterbury_669', at: 0 }],
+};
+
+const roundEightyTwo: EraEpisode = {
+  id: 'pepin-king-751',
+  title: 'Pepin becomes king of the Franks',
+  monthLabel: 'Year 751',
+  events: [pepinKing751],
+  lines: [],
+  figures: [pepinTheShort],
+  links: [],
+};
+
+const roundEightyThree: EraEpisode = {
+  id: 'sicily-902',
+  title: 'The conquest of Sicily',
+  monthLabel: 'Year 902',
+  events: [sicilyConquest902],
+  lines: [],
+  figures: [],
+  links: [],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty, roundEightyOne, roundEightyTwo, roundEightyThree] as EraEpisode[],
 };

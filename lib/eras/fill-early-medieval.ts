@@ -4727,3 +4727,156 @@ export const justinianIi: EraFigure = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
 };
+
+export const theodoreCanterbury669: EraEvent = {
+  id: 'theodore_canterbury_669',
+  date: '0669',
+  precision: 'year',
+  title: 'Theodore of Tarsus becomes archbishop of Canterbury',
+  kind: 'diplomacy',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['theodore_of_tarsus'],
+  note: 'The life dates his consecration in Rome to 26 March 668 and his arrival in England, with Hadrian, to 27 May 669, and it gives his death as 19 September 690. The chronology dates Pope Vitalian’s appointment to 669, calls him the first archbishop of Canterbury, in Kent, and says he received authority over all English churches. The March day, the companion, the death year, the word first, and that claim of authority stay out of the year.',
+  mapNote: 'Canterbury, the English see where Pope Vitalian made Theodore of Tarsus archbishop in 669.',
+  story: {
+    cause: 'Rome’s bishop had to fill an empty English see.',
+    what: 'A man from Tarsus received Canterbury in 669.',
+    consequence: 'That English church then stood under Theodore’s care.',
+  },
+  levels: {
+    primary: {
+      cause: 'Pope Vitalian had the naming of an archbishop, and the church that needed one was Canterbury.',
+      what: 'He appointed Theodore of Tarsus to that office, and the year of the appointment is 669.',
+      consequence: 'Canterbury gained its archbishop from the pope, and Theodore held the metropolitan chair.',
+    },
+    secondary: {
+      cause: 'An archbishop is the bishop set over the other bishops of a church, and Canterbury was the church in England that held that rank. When the office stood open, the choice did not stay with a local king. Pope Vitalian, bishop of Rome, was the man who could name the next holder. The person he selected carried the name of his birthplace in his title: Theodore of Tarsus. The cause of the event is that vacancy at the English metropolitan church and a pope ready to fill it.',
+      what: 'The appointment itself is the whole of the action. In 669 Pope Vitalian made Theodore of Tarsus archbishop of Canterbury. No army marched, and no city was stormed. A pope conferred the highest English bishopric on a man from Tarsus, and that man became the archbishop. The year is 669, the see is Canterbury, and the two names that belong with the grant are Vitalian and Theodore.',
+      consequence: 'After the grant, the English church had an archbishop again, and the man in the office was Theodore of Tarsus. Canterbury was his see. The pope who had named him was Vitalian. The result that belongs to 669 is the filling of that metropolitan chair by the man the pope had chosen, and the English church had a head once more.',
+    },
+    university: {
+      cause: 'Church order in early England ran through a metropolitan bishop at Canterbury, and a metropolitan chair cannot govern while it is empty. Filling it was a papal act, not a battle and not a royal election. Pope Vitalian held the power to name the next archbishop. The candidate who received the name was Theodore of Tarsus, identified by the city of his origin rather than by an English kingdom. The cause is therefore institutional: an open English archbishopric, and a pope who answered it by an appointment dated to 669.',
+      what: 'What happened was the conferral of office. Theodore of Tarsus became archbishop of Canterbury because Pope Vitalian appointed him, and the year kept for that appointment is 669. The action has no siege and no slain king. It is the seating of one man in the senior bishopric of the English church, by authority that came from the pope. Canterbury is the church. Theodore is the archbishop. Vitalian is the pope who made the grant. Those three names, and the year, are the event.',
+      consequence: 'The English dioceses thereafter had a metropolitan in place, and the metropolitan was the Tarsian whom Rome’s bishop had named. Canterbury, rather than a royal hall, was the seat of that authority. The appointment did not move a frontier or crown a new dynasty. It settled who would stand at the head of the English church from 669. The consequence that the year itself will bear is that Theodore of Tarsus was archbishop of Canterbury by the act of Pope Vitalian.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Theodore_of_Tarsus', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const theodoreOfTarsus: EraFigure = {
+  id: 'theodore_of_tarsus',
+  name: 'Theodore of Tarsus',
+  role: 'archbishop',
+  country: 'England',
+  allegiance: 'Canterbury',
+  note: 'One page dates the Roman consecration to 26 March 668, the landing in England to 27 May 669, and the death to 19 September 690, and it names Hadrian as his companion. The chronology dates the appointment to 669 and calls him the first archbishop, with authority over all English churches. The life keeps the office, the pope, and the year 669.',
+  bio: {
+    primary: 'Theodore of Tarsus is the archbishop whom Pope Vitalian appointed to Canterbury in 669.',
+    secondary: 'The archbishop who received Canterbury in 669 was Theodore of Tarsus. Pope Vitalian made that appointment, and the church he was given is the metropolitan see of the English. The life is the office, the pope who conferred it, and the year of the grant. He is the man who stood at the head of that church because Vitalian had named him, not a king and not a general.',
+    university: 'Theodore of Tarsus is remembered here for one appointment. In 669 Pope Vitalian made him archbishop of Canterbury, the senior bishopric of the English church. The name records his origin, and the office records what the pope gave him. No battle is attached to the life, and no royal title. What remains is the archbishop whom Vitalian placed over Canterbury in 669, and the metropolitan chair he then held for the English church by that papal grant.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Theodore_of_Tarsus', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const pepinKing751: EraEvent = {
+  id: 'pepin_king_751',
+  date: '0751',
+  precision: 'year',
+  title: 'Pepin the Short becomes king of the Franks',
+  kind: 'succession',
+  fronts: ['france_and_low_countries'],
+  countries: ['Franks'],
+  figures: ['pepin_the_short'],
+  note: 'The royal life anoints him a first time in 751 at Soissons and a second time in 754 at Saint-Denis, names Pope Stephen II for the later rite, and says Childeric was confined to a monastery. The chronology, under 751, says Pepin the Short deposed Childeric III and became king of the Franks, and it names no town. Soissons, Saint-Denis, and the monastery stay out of the year.',
+  mapNote: 'The Frankish kingdom, where Pepin the Short deposed Childeric III and became king in 751.',
+  story: {
+    cause: 'Childeric still wore the crown of the Franks.',
+    what: 'In 751 Pepin deposed him and took the kingship.',
+    consequence: 'The Franks had Pepin as king from that year.',
+  },
+  levels: {
+    primary: {
+      cause: 'Childeric III was king of the Franks when Pepin the Short moved to replace him.',
+      what: 'Pepin deposed Childeric in 751 and was made king of the Franks in his place.',
+      consequence: 'From 751 the Frankish crown belonged to Pepin the Short, and Childeric III no longer held it.',
+    },
+    secondary: {
+      cause: 'Childeric III was still king of the Franks when Pepin the Short brought that kingship to an end. The change was not a war against a foreign people. It was the removal of one king by the man who then took the title. The cause of 751 is Pepin’s decision to depose Childeric and to become king of the Franks himself, so that the royal name and the leading man of the realm would be the same person.',
+      what: 'The year holds two linked acts. Pepin the Short deposed Childeric III, and he became king of the Franks. The deposition and the accession belong to 751. Childeric left the throne. Pepin took it. The kingdom in which this happened is the kingdom of the Franks, and the men are named Pepin the Short and Childeric III. That substitution of one king for another is the whole of the event.',
+      consequence: 'The Frankish kingdom had a new king. Pepin the Short ruled as king from 751, and Childeric III did not. The crown had changed hands inside the same realm, from the man who had worn it to the man who deposed him. The result kept here is the kingship of Pepin and the removal of Childeric, dated to 751, with the Frankish monarchy continuing under its new king.',
+    },
+    university: {
+      cause: 'The Frankish king at the opening of 751 was Childeric III. Pepin the Short did not leave him in that office. The cause of the year is the removal of Childeric from the throne so that Pepin himself could be king. The realm is the same kingdom of the Franks before and after the change. Only the man who bore the royal title changed, and the change was a deposition. No foreign enemy had to be beaten before the crown moved.',
+      what: 'Deposition and accession are one event. Pepin the Short put Childeric III off the Frankish throne and took the kingship. The year of that double act is 751. He is remembered as Pepin the Short, and the king he replaced is remembered as Childeric III. The realm is the kingdom of the Franks. There is no pitched battle that gives the year its name. The political content is the substitution of one king for another inside an existing monarchy, accomplished by Pepin and suffered by Childeric.',
+      consequence: 'After 751 the Frankish king was Pepin the Short. Childeric III was no longer king. The monarchy continued, but its occupant had changed by removal rather than by a quiet inheritance from father to son. That is the result the year has to carry: a deposed king, a new king, and a Frankish crown that had passed from Childeric to Pepin. The kingdom he then ruled is the kingdom of the Franks, and the year of the passage is 751.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Pepin_the_Short', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const pepinTheShort: EraFigure = {
+  id: 'pepin_the_short',
+  name: 'Pepin the Short',
+  role: 'ruler',
+  country: 'Franks',
+  allegiance: 'Franks',
+  note: 'One page anoints him at Soissons in 751 and at Saint-Denis in 754, and it calls him mayor of the palace before the deposition. The chronology says that in 751 he deposed Childeric III and became king of the Franks. The town, the second rite, and the mayoral title stay out of the life.',
+  bio: {
+    primary: 'Pepin the Short deposed Childeric III in 751 and became king of the Franks.',
+    secondary: 'Pepin the Short is the Frankish king who took the crown in 751 by deposing Childeric III. The life is that removal and that accession. He ended Childeric’s kingship and began his own in the same year, inside the kingdom of the Franks. The man and the year and the deposed king are the whole of what the two reports share.',
+    university: 'The king who replaced Childeric III was Pepin the Short, and the year of the replacement was 751. He deposed the reigning Frankish king and became king himself. The life does not rest on a battlefield. It rests on a change of occupant in an existing monarchy: Childeric put off the throne, and Pepin set upon it, in the kingdom of the Franks. That deposition and that accession are the reign’s opening as the two reports give it.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Pepin_the_Short', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const sicilyConquest902: EraEvent = {
+  id: 'sicily_conquest_902',
+  date: '0902',
+  precision: 'year',
+  title: 'Muslim forces complete the conquest of Sicily',
+  kind: 'invasion',
+  fronts: ['italy', 'mediterranean'],
+  countries: ['Muslims', 'Byzantine Empire'],
+  figures: [],
+  note: 'The conquest page dates the war from June 827 to August 902 and says the last major Byzantine stronghold, Taormina, fell, which it calls the effective end of Byzantine Sicily. It also uses the Aghlabid name. The chronology says the Byzantine island of Sicily fell to the Muslims in 902 after raids that began in 827. Taormina, the months, and the Aghlabid name stay out of the year.',
+  mapNote: 'Sicily, the Byzantine island whose conquest by Muslim forces was completed in 902.',
+  story: {
+    cause: 'Muslim forces had been attacking Byzantine Sicily since 827.',
+    what: 'In 902 they completed the conquest of the island.',
+    consequence: 'Sicily passed from Byzantine rule into Muslim hands.',
+  },
+  levels: {
+    primary: {
+      cause: 'Raids that opened in 827 had left Byzantine Sicily under a long Muslim assault.',
+      what: 'The conquest reached its end in 902, and the island was no longer a Byzantine possession.',
+      consequence: 'Muslim rule replaced Byzantine government in Sicily once that long war closed.',
+    },
+    secondary: {
+      cause: 'Sicily was a Byzantine island when Muslim forces began a series of attacks in 827. The fighting did not finish in a single season. Year after year the invaders pressed a possession that the empire still counted as its own, and the island did not fall at the first landing. The cause of the final year is that unfinished conquest: a war opened in 827 and still short of completion when 902 began.',
+      what: 'Completion came in 902. Muslim forces brought the conquest of Sicily to an end, and the Byzantine island passed out of imperial hands. The action is the close of a war, not a new landing and not the first siege. What 902 adds to the long assault is the finish. Sicily, which had been Byzantine, was conquered by the Muslims who had been attacking it since 827.',
+      consequence: 'The island’s government changed with that finish. Byzantine Sicily had a Muslim master once the conquest was complete, and 902 is the year of the completion. The attacks that started in 827 had a last season. Afterwards the island was no longer a Byzantine possession. The result is a conquered Sicily and the end of imperial government there.',
+    },
+    university: {
+      cause: 'Islands change masters slowly when the defender still holds ground and the attacker must keep returning. Sicily was such a case. Muslim expeditions had been striking the Byzantine island since 827, and imperial government had not ended at the first landing. The cause of 902 is the length of that effort: attacks under way since 827, and a Byzantine island not yet fully conquered. The attacker was Muslim. The possessor, until the end, was the Byzantine Empire, and the unfinished war is what made a final year necessary.',
+      what: 'The last season is 902. In that year the Muslim conquest of Sicily was completed, and the Byzantine island fell. The event stated in common is the fall of the island, after attacks that had begun in 827. Muslim forces finished what they had started. Sicily ceased to be a Byzantine possession. The military content of the year is that ending, the close of a conquest rather than the opening of one.',
+      consequence: 'Possession of the island is the consequence. A territory that had belonged to the Byzantine Empire was, from 902, in Muslim hands, the conquest having run from 827 to that final year. Imperial authority on Sicily did not survive the completion. What 902 settled is the end of Byzantine Sicily and the success of the Muslim conquest that had opened in 827, a change of master for the whole island.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Muslim_conquest_of_Sicily', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
