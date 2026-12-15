@@ -7440,3 +7440,218 @@ export const trimSummerhill1647Links: EraLink[] = [
   { lineId: 'trim_summerhill_1647', eventId: 'dungans_hill_1647', at: 0 },
   { lineId: 'trim_summerhill_1647', eventId: 'dungans_hill_1647', at: 1 },
 ];
+
+export const braddockDown1643: EraEvent = {
+  id: 'braddock_down_1643',
+  date: '1643-01-19',
+  precision: 'day',
+  title: 'Battle of Braddock Down',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['ralph_hopton', 'william_ruthven'],
+  note: 'Wikipedia dates the fight 19 January 1643 on Braddock Down in Cornwall, and says Hopton’s men had camped at Boconnoc before they found Ruthven’s army and pursued it into Liskeard. The BCW Project dates the same morning, quarters the royalists at Boconnoc, and sends them from Lostwithiel toward Liskeard, where the beaten men retreated. Lostwithiel is not in the Wikipedia battle narrative, so it is not a point on the march. Wikipedia says the precise field is disputed. Captive totals are not the same figure, so none are stated beyond the shared report that more than a thousand were taken. Sir Ralph Hopton already has a life.',
+  mapNote: 'On 19 January 1643 Hopton left the camp at Boconnoc, broke Ruthven on Braddock Down, and pursued the parliamentarians into Liskeard.',
+  story: {
+    cause: 'Ruthven had entered Cornwall and drawn up at Liskeard. Hopton resolved to attack him at once.',
+    what: 'On 19 January 1643 Hopton left Boconnoc. His Cornish foot broke the line on Braddock Down.',
+    consequence: 'Parliament’s men ran into Liskeard. Hopton’s soldiers followed them in and held the town.',
+  },
+  levels: {
+    primary: {
+      cause: 'The Plymouth governor had carried a parliament column over the border and massed it inland. The Cornish commander chose to strike that column before Stamford’s northern party could come up.',
+      what: 'On 19 January 1643 the Cornish left their overnight camp and met the opposing crest. A musket exchange ran on, then hidden guns opened and the infantry went forward. The defenders fired once and gave way.',
+      consequence: 'Fugitives poured back to the inland town, and the Cornish entered behind them. Large numbers of the defeated were taken prisoner. The western county remained in the king’s hands.',
+    },
+    secondary: {
+      cause: 'Sir Ralph Hopton could not get his Cornish army out of the shire while William Ruthven, governor at Plymouth, stood in the way. Ruthven had pushed forward and posted his troops at Liskeard, meaning to win before the Earl of Stamford’s reinforcements arrived. The Cornish were quartered at Boconnoc, and on the morning of 19 January they marched.',
+      what: 'Dragoon scouts found Ruthven’s host already deployed on Braddock Down. For two hours neither side quit the high ground, and the shooting stayed at long range while two cannon stayed masked. Hopton then uncovered the cannon and sent Sir Bevil Grenville’s infantry uphill. One volley answered them. The parliament host turned and fled.',
+      consequence: 'The chase drove the broken host into Liskeard, where great numbers gave themselves up. Hopton’s regiments came in on their heels. Any prospect that parliament might master Cornwall died that day. The victory fixed Hopton’s authority over the Cornish royalists.',
+    },
+    university: {
+      cause: 'By January 1643 the king’s party in the south-west had been pushed back inside Cornwall, and the Commons’ hold on Plymouth gave William Ruthven a base from which to enter the shire. He concentrated at Liskeard and meant to beat the Cornish before the Earl of Stamford, still moving in the north, could join him. Ruthven preferred a quick success of his own to waiting for that junction. Hopton’s men, resupplied from ships driven into Falmouth, were quartered at Boconnoc. He took the chance of fighting Ruthven while the second parliament column was still absent.',
+      what: 'On the morning of 19 January the column set off. Leading dragoons came upon Ruthven’s soldiers arrayed on Braddock Down. Hopton kept a pair of light pieces concealed through a long exchange of musketry that lasted about two hours. He then fired those pieces and ordered the Cornish to advance. The opposing musketeers delivered a single discharge, and the whole parliament formation collapsed into flight.',
+      consequence: 'Flight did not stop on the down. The beaten soldiers were followed into Liskeard, and more than a thousand of them were taken. A further band of survivors was afterwards driven from Saltash. The January day cost the royalists little and ended the chance that the Commons would hold Cornwall. The win established Hopton as the commander the Cornish royalists would follow. The county stayed royalist after the rout.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Braddock_Down', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/west-country/cornwall-devon-1643', publisher: 'BCW Project' },
+  ],
+};
+
+export const williamRuthven: EraFigure = {
+  id: 'william_ruthven',
+  name: 'William Ruthven',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia names him William Ruthven and places him, with the Earl of Stamford, over the parliament force at Plymouth that faced Hopton. The BCW Project calls him Colonel Ruthven, governor of Plymouth, and sends him to Liskeard before the fight on Braddock Down on 19 January 1643. The forename is Wikipedia’s. Both put the defeat and the pursuit into Liskeard on that day.',
+  bio: {
+    primary: 'William Ruthven led Plymouth’s parliament troops into Cornwall and was routed by Sir Ralph Hopton on Braddock Down on 19 January 1643.',
+    secondary: 'Colonel Ruthven governed Plymouth for the Commons and pushed a column to Liskeard so he could beat the Cornish before Stamford’s men arrived. On 19 January 1643 he stood on Braddock Down. Grenville’s charge, after a two-hour musketry duel, was met by a single volley, and Ruthven’s force fled into Liskeard, where many were captured.',
+    university: 'William Ruthven is the parliament officer whose advance from Plymouth brought the Cornish campaign to a battle on 19 January 1643. He would not wait for the Earl of Stamford and drew his army onto Braddock Down against Sir Ralph Hopton, who had come from Boconnoc. Two concealed guns and a Cornish infantry charge broke his line after a long firefight. The pursuit took his soldiers into Liskeard and made prisoners of a large part of them. His bid to seize Cornwall for parliament ended on that down.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Braddock_Down', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/west-country/cornwall-devon-1643', publisher: 'BCW Project' },
+  ],
+};
+
+export const boconnocLiskeard1643: EraLine = {
+  id: 'boconnoc_liskeard_1643',
+  name: 'Boconnoc to Liskeard',
+  from: '1643-01-19',
+  to: '1643-01-19',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'On 19 January 1643 Sir Ralph Hopton left Boconnoc, broke Ruthven on Braddock Down, and pursued the parliament army into Liskeard.',
+  waypoints: [
+    { name: 'Boconnoc', lat: 50.4076376, lng: -4.5977430 },
+    { name: 'Liskeard', lat: 50.4546303, lng: -4.4644227 },
+  ],
+  sources: braddockDown1643.sources,
+};
+
+export const boconnocLiskeard1643Links: EraLink[] = [
+  { lineId: 'boconnoc_liskeard_1643', eventId: 'braddock_down_1643', at: 0 },
+  { lineId: 'boconnoc_liskeard_1643', eventId: 'braddock_down_1643', at: 1 },
+];
+
+export const rathmines1649: EraEvent = {
+  id: 'rathmines_1649',
+  date: '1649-08-02',
+  precision: 'day',
+  title: 'Battle of Rathmines',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Ireland'],
+  figures: ['michael_jones', 'earl_of_ormond'],
+  note: 'Wikipedia and the BCW Project both date the battle 2 August 1649 at Rathmines, outside Dublin. Both send Ormond’s men to seize Baggotrath Castle, and both have Michael Jones come out from the city, retake that castle, and break the camp at Rathmines. Wikipedia calls him Earl of Ormond. The BCW Project calls him Marquis of Ormond. Casualty totals differ and are not stated. Michael Jones already has a life. The hours of the morning attack are not the same, so they are not stated.',
+  mapNote: 'On 2 August 1649 Michael Jones left Dublin, retook Baggotrath, and routed Ormond’s camp at Rathmines.',
+  story: {
+    cause: 'Ormond closed on Dublin with a royalist and confederate host. He sent men to seize Baggotrath.',
+    what: 'On 2 August 1649 Jones advanced from the city. He retook Baggotrath and then struck the camp at Rathmines.',
+    consequence: 'Ormond’s army scattered. Dublin remained parliament’s, and English troops could land.',
+  },
+  levels: {
+    primary: {
+      cause: 'Ormond brought a confederate and royalist army against Dublin and placed his camp at Rathmines. He then tried to occupy ruined Baggotrath so that guns there could fire on ships in the harbour.',
+      what: 'Jones brought the Dublin garrison out and attacked Baggotrath. Purcell’s foot were overrun and Sir William Vaughan was killed. Jones then pressed on and struck the camp at Rathmines.',
+      consequence: 'The coalition field force ceased to exist as an army outside the capital. Dublin stayed in Jones’s hands. Ships could bring further English troops in to the port.',
+    },
+    secondary: {
+      cause: 'The Earl of Ormond had drawn confederates and royalists together to take the capital before a fresh army sailed from England. His camp stood at Rathmines, outside Dublin. He meant to occupy the ruined castle of Baggotrath so that his artillery could command the harbour.',
+      what: 'Colonel Michael Jones did not wait inside the walls. On 2 August 1649 he led the garrison across the ground in front of the city and fell on Baggotrath. Major-General Purcell’s infantry were overwhelmed, and the cavalry commander Vaughan was killed in the first shock. Jones reformed and carried the attack into the royalist camp.',
+      consequence: 'Resistance at the camp collapsed, and the soldiers who had been blockading Dublin fled or were taken. Ormond got away with his lifeguard, but the field army that was to have taken the city was gone. The port stayed open, and troops from England were able to come ashore.',
+    },
+    university: {
+      cause: 'In the summer of 1649 Ormond assembled confederate and royalist regiments for a stroke against Dublin, the major port still held for the English parliament. Michael Jones commanded that garrison. Ormond moved his force to Rathmines, outside the city, and tried to seize the ruined castle of Baggotrath so guns there could fire on ships using the harbour. Taking that castle was meant to close the port before help arrived by sea. Jones, not the besiegers, would decide whether the ships got in.',
+      what: 'Jones read the move on the castle and brought his veterans out of Dublin. The fight on 2 August began at Baggotrath, where Purcell’s foot, sent to fortify the ruin, were broken and Vaughan fell. With the castle back in his possession, Jones did not halt. He turned the same troops against the camp at Rathmines and carried the attack through. The royalist host that had been set to take the city did not form a second stand that held.',
+      consequence: 'The blockade of Dublin ended on the ground outside it. Ormond’s main army did not survive the day as a body that could renew the siege, and he left the field. Jones still held the capital he had come out to save. Because the harbour was not closed, the English reinforcements that Ormond had hoped to keep from landing were able to enter Dublin. The decision of 2 August was the recovery of Baggotrath and the rout at Rathmines.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Rathmines', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/confederate-war/rathmines', publisher: 'BCW Project' },
+  ],
+};
+
+export const earlOfOrmond: EraFigure = {
+  id: 'earl_of_ormond',
+  name: 'Earl of Ormond',
+  role: 'commander',
+  country: 'Ireland',
+  allegiance: 'Royalists',
+  note: 'Wikipedia’s battle narrative calls him the Earl of Ormond and names the army he brought against Dublin. The BCW Project calls him the Marquis of Ormond and the king’s lord lieutenant. Both put his camp at Rathmines and his attempt on Baggotrath, and both have Michael Jones rout that army on 2 August 1649. The title used in the life is the one in the Wikipedia battle sentences. Michael Jones already has a life.',
+  bio: {
+    primary: 'The Earl of Ormond camped at Rathmines to take Dublin, and Michael Jones routed his army there on 2 August 1649.',
+    secondary: 'Ormond gathered confederate and royalist regiments and laid his camp at Rathmines, outside Dublin. He sent men to occupy the ruined castle of Baggotrath so his guns could command the harbour. On 2 August 1649 Jones came out from the city, retook the castle, and broke the camp. Ormond left with his lifeguard, and Dublin was not taken.',
+    university: 'Ormond is the royalist commander who tried to shut Dublin before English reinforcements could use its harbour. In 1649 he placed the confederate and royalist army at Rathmines and ordered the ruined castle of Baggotrath to be occupied so artillery there could fire on shipping. Michael Jones did not let the work stand. On 2 August the garrison came out, cleared the castle, and then overran the camp. Ormond escaped the field with his lifeguard. The army he had assembled to take the capital did not survive the day, and the port he had meant to close stayed open.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Rathmines', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/confederate-war/rathmines', publisher: 'BCW Project' },
+  ],
+};
+
+export const dublinBaggotrathRathmines1649: EraLine = {
+  id: 'dublin_baggotrath_rathmines_1649',
+  name: 'Dublin to Rathmines',
+  from: '1649-08-02',
+  to: '1649-08-02',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'On 2 August 1649 Michael Jones left Dublin, retook Baggotrath, and routed Ormond’s camp at Rathmines.',
+  waypoints: [
+    { name: 'Dublin', lat: 53.3493795, lng: -6.2605593 },
+    { name: 'Baggotrath', lat: 53.3266292, lng: -6.2323800 },
+    { name: 'Rathmines', lat: 53.3265199, lng: -6.2648571 },
+  ],
+  sources: rathmines1649.sources,
+};
+
+export const dublinBaggotrathRathmines1649Links: EraLink[] = [
+  { lineId: 'dublin_baggotrath_rathmines_1649', eventId: 'rathmines_1649', at: 0 },
+  { lineId: 'dublin_baggotrath_rathmines_1649', eventId: 'rathmines_1649', at: 1 },
+  { lineId: 'dublin_baggotrath_rathmines_1649', eventId: 'rathmines_1649', at: 2 },
+];
+
+export const carbisdale1650: EraEvent = {
+  id: 'carbisdale_1650',
+  date: '1650-04-27',
+  precision: 'day',
+  title: 'Battle of Carbisdale',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Scotland'],
+  figures: ['marquis_of_montrose', 'archibald_strachan'],
+  note: 'Wikipedia dates the fight 27 April 1650 and says it took place close to Culrain in Sutherland, also calling it Invercarron, with Carbisdale the nearest farm. The BCW Project dates the same morning and sends Lieutenant-Colonel Strachan from a council at Tain against Montrose’s camp at Carbisdale. Culrain and Invercarron are not in the BCW Project account, so they are not used as the place. No town, village, or hamlet row was accepted for Carbisdale, so the march from Tain is not drawn. The Marquis of Montrose already has a life.',
+  mapNote: 'On 27 April 1650 Strachan marched from Tain and defeated Montrose at the royalist camp by Carbisdale.',
+  story: {
+    cause: 'Montrose waited by Carbisdale for Highland support. Strachan came north to fight him.',
+    what: 'On 27 April 1650 Strachan left Tain. He drew the royalists off their ground and broke them.',
+    consequence: 'Montrose’s new army was destroyed. He escaped, and the northern rising failed.',
+  },
+  levels: {
+    primary: {
+      cause: 'The marquess had brought a small royalist force down from the far north and halted beside Carbisdale. A covenanter officer was ordered to stop him before more clans arrived.',
+      what: 'On 27 April 1650 that officer marched from Tain. He showed only part of his horse, then sprang the rest once the royalists had left their camp.',
+      consequence: 'Raw levies from Orkney broke when the cavalry struck them. Many were cut down or drowned. Montrose got away, but the invasion was finished.',
+    },
+    secondary: {
+      cause: 'James Graham, Marquess of Montrose, had landed in the north for Charles II and marched as far as the Kyle of Sutherland. He pitched at Carbisdale, meaning to wait for Highland recruits before going further. David Leslie sent Lieutenant-Colonel Archibald Strachan ahead, and Strachan gathered horse at Tain.',
+      what: 'On the morning of 27 April 1650 Strachan left that council and moved on the camp. He hid most of his riders and offered a single troop, so Montrose came forward thinking the enemy was small. The concealed horse then charged. The thin royalist cavalry was thrown back into the Orcadian foot, who threw down their arms.',
+      consequence: 'Foreign mercenaries held a little longer in a wood and then surrendered. Levies were killed on the ground or drowned while trying to cross the kyle. Montrose escaped the field. The army raised for this northern attempt ceased to exist.',
+    },
+    university: {
+      cause: 'Montrose’s last campaign was a landing in the far north in the spring of 1650, made while Charles II was still treating with the covenanter government. Local clans did not rise in the numbers he expected. He moved inland, found Dunrobin too strong to take, and went on by Lairg to a camp at Carbisdale, on the Kyle of Sutherland, where he hoped recruits would still come. The government’s answer was not the main army at once. Leslie detached Archibald Strachan with horse, and that officer picked up further men on the road and held his council at Tain.',
+      what: 'Strachan did not ride straight at the earthworks. On 27 April he left Tain, kept most of his cavalry out of sight, and let one troop be seen. Montrose, told the opposition was only that troop, advanced from the camp onto open ground. The hidden riders then closed. His few horse were driven into the Orkney levies, who had not been formed to receive a mounted charge, and those levies scattered. German and Danish mercenaries fell back into birch wood and fought until Highlanders came over the hill, when they too gave up.',
+      consequence: 'The camp at Carbisdale was the end of the force Montrose had brought from Orkney. Levies died on the field and in the kyle as they tried to swim clear. The mercenary remnant surrendered. Montrose himself escaped the battlefield, but he no longer had an army in the north. The officer who had marched from Tain that morning had destroyed the invasion before the recruits Montrose was waiting for could arrive.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Carbisdale', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/third-civil-war/carbisdale', publisher: 'BCW Project' },
+  ],
+};
+
+export const archibaldStrachan: EraFigure = {
+  id: 'archibald_strachan',
+  name: 'Archibald Strachan',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Covenanters',
+  note: 'Wikipedia names Archibald Strachan among David Leslie’s subordinates and has him march from Tain on 27 April 1650 against Montrose. The BCW Project calls him Lieutenant-Colonel Archibald Strachan and has him hold a council at Tain that morning before marching on the camp at Carbisdale. The Marquis of Montrose already has a life.',
+  bio: {
+    primary: 'Archibald Strachan marched from Tain on 27 April 1650 and destroyed Montrose’s camp at Carbisdale.',
+    secondary: 'Lieutenant-Colonel Strachan was the covenanter officer Leslie sent ahead against Montrose’s northern landing. He collected horse and held a council at Tain, then on 27 April 1650 moved on the camp at Carbisdale. By showing only one troop he drew the royalists into the open, and the charge that followed broke the new army.',
+    university: 'Archibald Strachan is the officer who ended Montrose’s last campaign in the north. While the marquess waited at Carbisdale for clans that did not come, Strachan brought cavalry up to Tain and, on the morning of 27 April 1650, left that town for the camp. He refused a direct assault on the earthworks. One troop was shown, the rest stayed hidden, and Montrose advanced onto ground where horses could charge. The Orkney levies scattered and the mercenaries surrendered after a stand in a wood. Strachan’s march from Tain that morning removed the army Montrose had raised for Charles II in the north.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Carbisdale', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/third-civil-war/carbisdale', publisher: 'BCW Project' },
+  ],
+};
