@@ -7893,3 +7893,219 @@ export const chepstowTenbyPembroke1648Links: EraLink[] = [
   { lineId: 'chepstow_tenby_pembroke_1648', eventId: 'pembroke_1648', at: 2 },
 ];
 
+
+export const ripple1643: EraEvent = {
+  id: 'ripple_1643',
+  date: '1643-04-13',
+  precision: 'day',
+  title: 'Battle of Ripple Field',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['prince_maurice', 'william_waller'],
+  note: 'Wikipedia and the BCW Project both date the fight 13 April 1643 and both send Prince Maurice south from Upton to the village of Ripple against Sir William Waller, who had come north from Tewkesbury. Wikipedia names the crossing Upton-upon-Severn and sends him through Ryall. The BCW Project names Upton Bridge and does not name Ryall. Mythe Hill is on the Wikipedia page only. A distance in miles is on the BCW Project page only. Prince Maurice and Sir William Waller already have lives.',
+  mapNote: 'On 13 April 1643 Prince Maurice crossed the Severn at Upton and met Sir William Waller at Ripple.',
+  story: {
+    cause: 'Prince Maurice crossed the Severn to meet Waller. Waller had come up from Tewkesbury.',
+    what: 'On 13 April 1643 he rode south from Upton. The two armies met at Ripple.',
+    consequence: 'Waller’s cavalry broke in the lanes of the village. The chase ended short of Tewkesbury.',
+  },
+  levels: {
+    primary: {
+      cause: 'Sir William Waller took his mounted regiments north from Tewkesbury and tried to pen Prince Maurice on the western side of the Severn. Royalist horse found Upton bridge and turned back along the eastern bank.',
+      what: 'Maurice used that bridge on 13 April 1643 and came south. Waller had drawn up at Ripple, north of Tewkesbury, and the first mounted charge there failed.',
+      consequence: 'Parliament’s riders were pushed through the village lanes and back towards Tewkesbury. Fresh troops halted the royalist chase before the town itself was reached.',
+    },
+    secondary: {
+      cause: 'Sir William Waller had brought his cavalry to Tewkesbury and was trying to hold Prince Maurice’s royalist horse on the western bank of the Severn. Maurice would not stay on that bank. Upstream of Tewkesbury the bridge at Upton still offered a way onto the eastern side, and he took it. The parliamentarian plan depended on the river staying closed. The royalist answer was a crossing Waller had not shut.',
+      what: 'On 13 April 1643 Maurice passed the bridge and advanced south as Waller moved north. The armies met beside Ripple. Waller’s opening charge was beaten off on the open ground, and the withdrawal down a lane into the village became a rout. What began as a mounted charge ended in a crowded lane.',
+      consequence: 'Survivors made for Tewkesbury. Reinforcements met the pursuers on that road and stopped them short of the town. Maurice did not occupy Tewkesbury. The crossing he had forced put his cavalry on Waller’s bank, and Ripple was where that cavalry broke.',
+    },
+    university: {
+      cause: 'Ripple sits among the Severn manoeuvres of April 1643, when Waller was working north from Tewkesbury and Maurice commanded the royalist cavalry sent to face him. Waller’s aim was a river block: keep those horsemen on the western side so they could not come against him. A river line fails if a usable bridge stays open. Upton lay upstream of his camp. Maurice treated that bridge as a way round the block, not as a post to defend. The combat that followed came from that choice.',
+      what: 'The meeting on 13 April set a column moving south from the bridge against a column moving north from Tewkesbury. They struck at the village of Ripple. Waller opened with cavalry on the ground in front of the houses. Royalist squadrons threw the charge back. He then tried to file his men down a lane into the village, where the narrow way was meant to cover them. The lane filled, the rear was overrun, and the withdrawal became a scramble. A mounted action was decided at a village entrance.',
+      consequence: 'The beaten horsemen made for Tewkesbury. Troops already on that road stopped the pursuit before it entered the town, so success at Ripple did not become the capture of Tewkesbury. Waller had failed to keep the royalist cavalry west of the Severn, because Upton had given them the eastern bank. The village was the scene of the rout. The bridge was the decision that made the scene possible.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ripple_Field', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/wales-marches/highnam-and-ripple-field', publisher: 'BCW Project' },
+  ],
+};
+
+export const uptonRipple1643: EraLine = {
+  id: 'upton_ripple_1643',
+  name: 'Upton to Ripple',
+  from: '1643-04-13',
+  to: '1643-04-13',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'On 13 April 1643 Prince Maurice crossed the Severn at Upton and met Sir William Waller at Ripple.',
+  waypoints: [
+    { name: 'Upton', lat: 52.0611191, lng: -2.2151396 },
+    { name: 'Ripple', lat: 52.0389907, lng: -2.1827791 },
+  ],
+  sources: ripple1643.sources,
+};
+
+export const uptonRipple1643Links: EraLink[] = [
+  { lineId: 'upton_ripple_1643', eventId: 'ripple_1643', at: 0 },
+  { lineId: 'upton_ripple_1643', eventId: 'ripple_1643', at: 1 },
+];
+
+export const reading1643: EraEvent = {
+  id: 'reading_1643',
+  date: '1643-04-14',
+  precision: 'day',
+  title: 'Siege of Reading',
+  kind: 'siege',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['earl_of_essex', 'sir_arthur_aston'],
+  note: 'Wikipedia and the BCW Project both send the Earl of Essex from Windsor to Reading and both place him before the town on 14 April 1643, with Sir Arthur Aston in command of the garrison. The BCW Project dates the march out of Windsor to 13 April. The Wikipedia page does not give that day. Garrison strengths differ, so none are stated. Wikipedia spells the deputy who took over Feilding. The BCW Project spells him Fielding, so the name is not used. The brick that struck Aston, and the day 19 April, are on the BCW Project page only. Both record a truce on 25 April, a relief attack at Caversham Bridge by the king and Prince Rupert, and surrender terms on 26 April. The day of that relief attack is not the same, so it is not stated. The Earl of Essex already has a life.',
+  mapNote: 'The Earl of Essex marched from Windsor and appeared before Reading on 14 April 1643, where Sir Arthur Aston held the garrison.',
+  story: {
+    cause: 'Essex left Windsor to open the road towards Oxford. Reading stood in the way.',
+    what: 'On 14 April 1643 his army arrived before the town. Sir Arthur Aston held the garrison.',
+    consequence: 'Aston was wounded and a truce followed. The king’s relief failed at the bridge.',
+  },
+  levels: {
+    primary: {
+      cause: 'Talks with the king had held the Earl of Essex back from a campaign. In April 1643 he marched from Windsor on Reading, which royalists held on the way to the king’s capital at Oxford.',
+      what: 'The army appeared before Reading on 14 April, with Sir Arthur Aston still commanding the garrison. Essex worked round the southern side and seized Caversham Bridge, so help from Oxford had to force a crossing his men held.',
+      consequence: 'Aston was wounded while the siege went on, and his deputy took the garrison. A truce on 25 April opened talks. The king and Prince Rupert struck at the bridge and were beaten off, and terms were settled on 26 April.',
+    },
+    secondary: {
+      cause: 'After the Edgehill campaign the main parliamentarian army stayed out of the field while negotiations with the king continued. When that hope faded, Essex marched for Oxford. Reading, occupied by royalists through the winter, lay on the road. Sir Arthur Aston commanded the garrison. Essex left Windsor with the army and made Reading the first place he had to take.',
+      what: 'He was before the town on 14 April 1643. The town’s defences stood around the place, and the southern approaches were the side he used. Parties swept round that side and seized Caversham Bridge, the link towards Oxford. Aston was still the governor when that investment began. The siege was a close blockade of a river town, not an immediate storm.',
+      consequence: 'A wound took Aston out of the command, and a deputy asked for a truce on 25 April. The king and Prince Rupert brought a relief to Caversham Bridge. The attack was driven off while the truce was kept, and surrender terms were agreed on 26 April. Oxford was not reached by this march. Reading’s fall opened the next stretch of the road and ended Aston’s defence of the town.',
+    },
+    university: {
+      cause: 'Reading mattered because it sat between the parliamentarian army and Oxford, the royalist centre Essex was at last being sent against. The winter had left a garrison there under Sir Arthur Aston. Essex had remained inactive while talks lasted. In April 1643 the army moved, and Windsor was the place it moved from. The operation was the reopening of a campaign, with a walled river town as the obstacle on the Thames road rather than the king’s person in the field.',
+      what: 'On 14 April the army was in front of Reading. Essex did not march straight past towards Oxford. He put his weight on the southern outskirts, where he could cut the bridge that tied the town to the royalist capital. Caversham Bridge was taken for that reason. Aston remained the officer inside while those moves were made. Batteries and a formal investment replaced a march that would have left the town behind.',
+      consequence: 'The governor did not see the end of it. He was wounded, and the officer who replaced him opened a truce on 25 April. A relief under the king and Prince Rupert struck the same bridge and was repulsed without the garrison breaking the truce to help it. Terms followed on 26 April. The result was a surrendered town on the Oxford road, bought by a bridge seizure and a failed rescue, after the original governor had already left the command.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Reading', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/southern-england/reading-chalgrove', publisher: 'BCW Project' },
+  ],
+};
+
+export const sirArthurAston: EraFigure = {
+  id: 'sir_arthur_aston',
+  name: 'Sir Arthur Aston',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and the BCW Project both call him Sir Arthur Aston and both give him command of the Reading garrison when the Earl of Essex arrived on 14 April 1643. Both say he was wounded during the siege and that command then passed to his deputy. Wikipedia spells that deputy Feilding. The BCW Project spells him Fielding. The falling brick and the day 19 April are on the BCW Project page only. The Earl of Essex already has a life.',
+  bio: {
+    primary: 'Sir Arthur Aston commanded the royalist garrison of Reading when the Earl of Essex came from Windsor on 14 April 1643. He was wounded in the siege and the command passed on.',
+    secondary: 'Aston held Reading for the king when Essex brought the main parliamentarian army out of Windsor in April 1643. He was the officer in the town on 14 April, the day the siege began. During the operations he was wounded, and the garrison passed to his deputy. The truce of 25 April, the failed relief at Caversham Bridge, and the terms of 26 April were settled after that change of command. His part is the opening command and the wound that ended it.',
+    university: 'Aston is the royalist officer who received Essex at Reading. The town had been held for the king since the winter, on the road towards Oxford, and he was its commander when the parliamentarian army left Windsor and appeared on 14 April 1643. He did not finish the defence. A wound during the siege removed him, and a deputy conducted the truce and the surrender that followed. The relief by the king and Prince Rupert, beaten off at Caversham Bridge, and the terms agreed on 26 April, belong to that later command. What this life keeps is Aston’s charge of the garrison at the moment the siege opened, and the wound that took the charge from him before the town yielded.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Reading', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/southern-england/reading-chalgrove', publisher: 'BCW Project' },
+  ],
+};
+
+export const windsorReading1643: EraLine = {
+  id: 'windsor_reading_1643',
+  name: 'Windsor to Reading',
+  from: '1643-04',
+  to: '1643-04-14',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'In April 1643 the Earl of Essex marched from Windsor, and on 14 April he appeared before Reading.',
+  waypoints: [
+    { name: 'Windsor', lat: 51.4800285, lng: -0.6125716 },
+    { name: 'Reading', lat: 51.4564242, lng: -0.9700664 },
+  ],
+  sources: reading1643.sources,
+};
+
+export const windsorReading1643Links: EraLink[] = [
+  { lineId: 'windsor_reading_1643', eventId: 'reading_1643', at: 0 },
+  { lineId: 'windsor_reading_1643', eventId: 'reading_1643', at: 1 },
+];
+
+export const inverkeithing1651: EraEvent = {
+  id: 'inverkeithing_1651',
+  date: '1651-07-20',
+  precision: 'day',
+  title: 'Battle of Inverkeithing',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Scotland'],
+  figures: ['oliver_cromwell', 'john_lambert', 'james_holborne'],
+  note: 'Wikipedia and the BCW Project both date the first landing at North Queensferry to 17 July 1651 and the fight to 20 July 1651. Both give the first wave as 1,600 men under Overton, in flat-bottomed boats, at the narrows of the Forth. Wikipedia places the action south of Inverkeithing. The BCW Project places the Scottish deployment west of the town and the English in the Ferry Hills to the south. Wikipedia spells the Scottish commander James Holborne. The BCW Project spells him Holbourne and calls him major-general, without a forename. The hill spellings differ, so the hill is not named. Casualty totals differ and are not stated. John Lambert and Oliver Cromwell already have lives.',
+  mapNote: 'English troops landed at North Queensferry on 17 July 1651, and on 20 July John Lambert defeated the Scots near Inverkeithing.',
+  story: {
+    cause: 'Cromwell could not draw the Scots out of Stirling. He sent men across the Forth.',
+    what: 'They landed at North Queensferry on 17 July 1651. On 20 July Lambert fought near Inverkeithing.',
+    consequence: 'Holborne’s Scots were routed. The landing on the northern bank held.',
+  },
+  levels: {
+    primary: {
+      cause: 'The Scots sat at Stirling and would not be drawn into a battle. Cromwell answered by sending troops over the Forth in boats, to land on the northern shore.',
+      what: 'On 17 July 1651 about 1,600 men under Overton landed at North Queensferry. Lambert took the reinforced body, and on 20 July he fought the Scots who came against that landing, near Inverkeithing.',
+      consequence: 'The Scottish attempt to shut the bridgehead failed, and the men who had landed stayed on the northern bank. Stirling was no longer the only bar on the road into Fife.',
+    },
+    secondary: {
+      cause: 'After Dunbar the Scottish army under Leslie held Stirling, and Cromwell could neither shift that position nor tempt a battle in the open. In July 1651 he turned to the water. Flat-bottomed boats were built for a crossing at the narrows of the Forth. The point chosen was North Queensferry, on the peninsula opposite the southern shore. A landing there would put English troops north of Stirling’s choke without taking the town itself.',
+      what: 'On 17 July Overton led the first 1,600 across and made a bridgehead at North Queensferry. More men followed, and Lambert commanded the force that stood there. Scottish troops came up to pen them in. On 20 July the armies fought just south of Inverkeithing, the town beside that peninsula. The Scottish attack did not drive the landing back into the boats.',
+      consequence: 'Holborne’s force broke. The bridgehead became a foothold on the northern bank of the Forth, not a party trapped on the peninsula. Lambert held the ground the boats had reached. The Stirling position remained, but it no longer blocked every way into Fife, because the water crossing had gone round it.',
+    },
+    university: {
+      cause: 'Inverkeithing is the fight that followed Cromwell’s failure to shift Leslie from Stirling. The Scottish army would not come out, and that position was not taken. Cromwell was left south of the Forth, with the enemy still holding the way upstream. The device was a crossing by boat. Flat-bottomed craft were prepared for the narrowest stretch of the estuary, and the northern landing place was the peninsula of North Queensferry. The aim was a second front in Fife, reached by water, rather than another push on Stirling itself.',
+      what: 'The first wave, 1,600 men under Overton, crossed on 17 July 1651 and held that peninsula. Further troops followed, with Lambert in command of the whole. The Scots marched to seal the isthmus before the landing could spread. On 20 July they engaged near Inverkeithing, south of the town and against the English by the ferry. The engagement was short. Scottish horse and foot were thrown back, and the landing was not crushed on the shore.',
+      consequence: 'What had been a bridgehead under threat became the way into Fife for the English army. The Scots who had been sent to close it were beaten beside Inverkeithing. Stirling still stood, but the Forth was no longer a wall. Lambert’s victory on 20 July is the moment the northern bank passed from a raid to a position Cromwell could reinforce and then leave behind him.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Inverkeithing', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/third-civil-war/cromwell-in-scotland', publisher: 'BCW Project' },
+  ],
+};
+
+export const jamesHolborne: EraFigure = {
+  id: 'james_holborne',
+  name: 'James Holborne',
+  role: 'commander',
+  country: 'Scotland',
+  allegiance: 'Covenanters',
+  note: 'Wikipedia names him James Holborne and says he led the Scottish army at Inverkeithing on 20 July 1651 against John Lambert. The BCW Project spells the surname Holbourne, calls him major-general, and does not print a forename. Both send him against the English landing at North Queensferry, and both have his force beaten near Inverkeithing. John Lambert already has a life.',
+  bio: {
+    primary: 'Holborne led the Scottish troops sent against the English landing at North Queensferry. On 20 July 1651 he faced John Lambert near Inverkeithing, and his force was routed.',
+    secondary: 'Holborne commanded the Scots who tried to shut the English bridgehead on the north shore of the Forth. Overton had landed at North Queensferry on 17 July 1651, and Lambert held the reinforced body. On 20 July Holborne brought his men against that landing, near Inverkeithing, and the fight went against him. The bridgehead was not sealed. Lambert remained north of the Forth. This life is that command and that defeat.',
+    university: 'Holborne is the Scottish officer who met the Forth crossing in July 1651. English troops had been unable to pull Leslie out of Stirling, and the answer was a landing at North Queensferry on 17 July, 1,600 men in the first boats, with Lambert soon in command of the whole. Holborne was the man sent to stop that landing from spreading. On 20 July the Scots were beaten near Inverkeithing. The peninsula was not closed. His life here is that single command: the officer who faced Lambert beside Inverkeithing and lost, so the northern bank stayed in English hands.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Inverkeithing', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/third-civil-war/cromwell-in-scotland', publisher: 'BCW Project' },
+  ],
+};
+
+export const queensferryInverkeithing1651: EraLine = {
+  id: 'queensferry_inverkeithing_1651',
+  name: 'North Queensferry to Inverkeithing',
+  from: '1651-07-17',
+  to: '1651-07-20',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'On 17 July 1651 English troops landed at North Queensferry, and on 20 July John Lambert defeated a Scottish force near Inverkeithing.',
+  waypoints: [
+    { name: 'North Queensferry', lat: 56.0098407, lng: -3.3946262 },
+    { name: 'Inverkeithing', lat: 56.0308767, lng: -3.3977498 },
+  ],
+  sources: inverkeithing1651.sources,
+};
+
+export const queensferryInverkeithing1651Links: EraLink[] = [
+  { lineId: 'queensferry_inverkeithing_1651', eventId: 'inverkeithing_1651', at: 0 },
+  { lineId: 'queensferry_inverkeithing_1651', eventId: 'inverkeithing_1651', at: 1 },
+];
