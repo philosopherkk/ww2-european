@@ -145,6 +145,10 @@ import {
   macbethKing,
   duncanI,
   rajput1192,
+  afonsoIPortugal,
+  lisbon1147,
+  ourique1139,
+  santarem1147,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -1581,6 +1585,82 @@ const stiklestad1030Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'stiklestad_1030_place', eventId: 'olaf_ii_1030', at: 0 }],
 };
 
+const harran1104Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'harran_1104_place',
+    name: 'Raqqa',
+    from: '1104',
+    to: '1104',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Crusaders',
+    summary: 'In 1104 Crusaders trying to capture Harran were defeated near Raqqa.',
+    waypoints: [{ name: 'Raqqa', lat: 35.949678, lng: 39.0089212 }],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Harran', publisher: 'Wikipedia' },
+      {
+        url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Crusades',
+        publisher: 'Encyclopaedia Britannica',
+      },
+    ],
+  },
+  links: [{ lineId: 'harran_1104_place', eventId: 'harran_1104', at: 0 }],
+};
+
+const ourique1139Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'ourique_1139_place',
+    name: 'Ourique',
+    from: '1139-07-25',
+    to: '1139-07-25',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Portugal',
+    summary: 'On 25 July 1139 Afonso defeated a hostile army at Ourique.',
+    waypoints: [{ name: 'Ourique', lat: 37.651112, lng: -8.2237262 }],
+    sources: ourique1139.sources,
+  },
+  links: [{ lineId: 'ourique_1139_place', eventId: 'ourique_1139', at: 0 }],
+};
+
+const santarem1147Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'santarem_1147_place',
+    name: 'Santarém',
+    from: '1147-03-15',
+    to: '1147-03-15',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Portugal',
+    summary: 'On 15 March 1147 Afonso captured the Tagus fortress of Santarém.',
+    waypoints: [{ name: 'Santarém', lat: 39.2363637, lng: -8.6867081 }],
+    sources: santarem1147.sources,
+  },
+  links: [{ lineId: 'santarem_1147_place', eventId: 'santarem_1147', at: 0 }],
+};
+
+const lisbon1147March: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'porto_lisbon_1147',
+    name: 'Porto to Lisbon',
+    from: '1147',
+    to: '1147',
+    domain: 'sea',
+    routeKind: 'march',
+    mover: 'Portugal',
+    summary: 'In 1147 crusaders who had landed at Porto joined the siege, and Lisbon was taken.',
+    waypoints: [
+      { name: 'Porto', lat: 41.1502195, lng: -8.6103497 },
+      { name: 'Lisbon', lat: 38.7077507, lng: -9.1365919 },
+    ],
+    sources: lisbon1147.sources,
+  },
+  links: [
+    { lineId: 'porto_lisbon_1147', eventId: 'lisbon_1147', at: 0 },
+    { lineId: 'porto_lisbon_1147', eventId: 'lisbon_1147', at: 1 },
+  ],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -2111,9 +2191,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Battle of Harran',
       monthLabel: '1104',
       events: [harran1104],
-      lines: [],
+      lines: [harran1104Point.line],
       figures: [],
-      links: [],
+      links: harran1104Point.links,
     },
     {
       id: 'acre-1291',
@@ -2249,6 +2329,33 @@ export const HIGH_MEDIEVAL = {
       lines: [],
       figures: [muizzAlDin],
       links: [],
+    },
+    {
+      id: 'ourique-1139',
+      title: 'Battle of Ourique',
+      monthLabel: 'July 1139',
+      events: [ourique1139],
+      lines: [ourique1139Point.line],
+      figures: [afonsoIPortugal],
+      links: ourique1139Point.links,
+    },
+    {
+      id: 'santarem-1147',
+      title: 'Capture of Santarém',
+      monthLabel: 'March 1147',
+      events: [santarem1147],
+      lines: [santarem1147Point.line],
+      figures: [afonsoIPortugal],
+      links: santarem1147Point.links,
+    },
+    {
+      id: 'lisbon-1147',
+      title: 'Siege of Lisbon',
+      monthLabel: '1147',
+      events: [lisbon1147],
+      lines: [lisbon1147March.line],
+      figures: [afonsoIPortugal],
+      links: lisbon1147March.links,
     },
   ] as EraEpisode[],
 };

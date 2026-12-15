@@ -3615,7 +3615,8 @@ export const harran1104: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["Edessa"],
   figures: [],
-  note: "The battle narrative dates the fight to 7 May 1104, names Baldwin II of Edessa, Bohemond, Tancred, and Joscelin, and says Baldwin had besieged the city of Harran. It places the field on the plain opposite Raqqa, about two days from Harran, and says Baldwin and Joscelin were captured. The year list says Turks defeated a Christian army at Harran and were unable to capture Edessa. The May day, the named captains, the siege of the city, Raqqa, the captures, and the failure to take Edessa are not in both. The year used is 1104.",
+  note: "The battle narrative dates the fight to 7 May 1104, names Baldwin II of Edessa, Bohemond, Tancred, and Joscelin, and says Baldwin had besieged the city of Harran. It places the field on the plain opposite Raqqa, about two days from Harran, and says Baldwin and Joscelin were captured. The year list says Turks defeated a Christian army at Harran and were unable to capture Edessa. The 1911 Crusades article says that in 1104 the Normans, while attempting to capture Harran, were badly defeated near Rakka. The May day, the named captains, the captures, and the failure to take Edessa are not shared. The year used is 1104.",
+  mapNote: "Raqqa is the Syrian city beside the plain where a Crusader army, trying to take Harran, was defeated in 1104.",
   levels: {
     primary: {
       cause: "Crusaders from the county of Edessa faced a Turkish army in the fight named for Harran.",
@@ -3638,6 +3639,10 @@ export const harran1104: EraEvent = {
     {
       url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
       publisher: "Encyclopedia.com",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Crusades",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
 };
@@ -4334,5 +4339,165 @@ export const rajput1192: EraEvent = {
   sources: [
     { url: "https://en.wikipedia.org/wiki/Second_Battle_of_Tarain", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
+};
+
+
+export const ourique1139: EraEvent = {
+  id: "ourique_1139",
+  date: "1139-07-25",
+  precision: "day",
+  title: "Battle of Ourique",
+  kind: "battle",
+  fronts: ["iberia"],
+  countries: ["Portugal"],
+  figures: ["afonso_i_portugal"],
+  note: "The battle narrative dates the fight to 25 July 1139, calls him Afonso Henriques, and says the field was near Ourique in Portugal, south of Beja. The Portugal article spells him Alphonso, places the plains of Ourique in Alemtejo, and dates the same day. Templars, Hospitallers, Soure, and Thomar are named only beside the ride into Alemtejo. A huge casualty figure is called a legend there and is not used. The day used here is 25 July 1139.",
+  mapNote: "Ourique is the Portuguese town beside the field where Afonso defeated a hostile army on 25 July 1139.",
+  story: {
+      cause: "Afonso led Portuguese soldiers to the fight at Ourique.",
+      what: "On 25 July 1139 he defeated the army that faced him.",
+      consequence: "Ourique closed as a victory for the Portuguese side.",
+  },
+  levels: {
+    primary: {
+      cause: "Afonso, king in Portugal, brought his soldiers to Ourique to meet the army drawn up against him.",
+      what: "On 25 July 1139 the armies fought at Ourique, and the force opposing Afonso was beaten.",
+      consequence: "The Portuguese side held the field, and the day is remembered as Afonso’s victory at Ourique.",
+    },
+    secondary: {
+      cause: "Portugal’s young monarchy still had to prove itself in open combat when the summer of 1139 set a hostile host on ground named for the town of Ourique. Afonso chose to stand and fight rather than slip past. That collision was the season’s trial.",
+      what: "The meeting fell on 25 July 1139. Soldiers under the Portuguese king broke the host that had come against them, and the ground stayed with his side. No tally of the dead is copied. The course of the day is his success at that place.",
+      consequence: "After the collision, the advantage lay with Portugal’s king. The host he had met did not keep the field. Later raids along the same roads belong to other years. What 1139 left was a beaten enemy and a king whose soldiers had held at Ourique.",
+    },
+    university: {
+      cause: "Royal authority in Portugal was still new when a summer campaign in 1139 put Afonso’s soldiers opposite a hostile army at Ourique. He treated a pitched fight as the means of breaking that army, rather than a march that left the place untouched. The stake was the field itself. He would not postpone the collision, and he kept the season aimed at that meeting. Delay would have left that army free on the road.",
+      what: "Combat on 25 July 1139 was decided for the Portuguese. The army Afonso led overcame the force arrayed against it, and the engagement takes its name from Ourique. The opposing line gave way. Strengths of either host stay out. The action the day will bear is that defeat of the army he had come to meet. No distant payment stands in place of the encounter, and the town remained the name of the decision.",
+      consequence: "Enemy fortunes on the day did not recover once Afonso’s soldiers had won at Ourique. The army that had stood against him finished on the losing side, and 1139 closed on that loss. No catalogue of towns taken afterwards is required to name the result. The season left a beaten host and a Portuguese victory attached to Ourique. The king who had brought the soldiers left the year with that success behind him.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Ourique",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Portugal",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const santarem1147: EraEvent = {
+  id: "santarem_1147",
+  date: "1147-03-15",
+  precision: "day",
+  title: "Capture of Santarém",
+  kind: "siege",
+  fronts: ["iberia"],
+  countries: ["Portugal"],
+  figures: ["afonso_i_portugal"],
+  note: "The siege narrative says the king had reached the Tagus and conquered Santarém on 15 March, in the same 1147 account as the landing at Porto on 16 June. The Portugal article spells the place Santarem and the king Alphonso, and prints 15 March 1147 for the storm of the fortress. The day used here is 15 March 1147.",
+  mapNote: "Santarém is the Portuguese town on the Tagus that Afonso captured on 15 March 1147.",
+  story: {
+      cause: "Afonso moved against the Tagus fortress of Santarém.",
+      what: "On 15 March 1147 Afonso captured the fortress of Santarém.",
+      consequence: "The stronghold on the Tagus was his after that day.",
+  },
+  levels: {
+    primary: {
+      cause: "Santarém stood on the Tagus as a fortress the Portuguese king meant to seize in 1147.",
+      what: "On 15 March 1147 Afonso stormed Santarém, and the fortress fell to him.",
+      consequence: "The stronghold on the Tagus was no longer held against the Portuguese king.",
+    },
+    secondary: {
+      cause: "A river fortress still lay outside Portuguese rule when Afonso chose the spring of 1147 for the blow. Santarém was the place. He did not leave it for a later season. The attempt was his, pressed against that stronghold until the walls could not hold.",
+      what: "The date was 15 March 1147. Santarém was stormed and the fortress fell. Capture, not a payment left with the old garrison, was the outcome. The king had the stronghold he had marked on the river. The river town saw the end of the defence that had kept him out.",
+      consequence: "Once the storm was done, Santarém rested with the Portuguese king. The Tagus fortress he had set out to take was no longer withheld. What that March day secured was the place in his keeping. Holders who had kept the walls no longer commanded the fortress.",
+    },
+    university: {
+      cause: "Control of the lower Tagus was incomplete while Santarém remained a hostile fortress. Afonso treated its seizure as the necessary work of early 1147 and would not postpone the attempt. Authority over that stronghold was the stake. He aimed the operation at the garrison rather than leave them masters of so useful a town through another season. Nothing short of the fortress satisfied the season he had set.",
+      what: "The transfer was accomplished on 15 March 1147, when Santarém was stormed and taken. Defenders who had kept the place could not deny him entry. The deed is that capture, carried through at Santarém and finished on that March day. He could then treat the fortress as his. Gates and towers are not catalogued. The town alone is the prize that changed hands that morning.",
+      consequence: "Recovery of Santarém left the former garrison without their stronghold. The king’s hold on the town dates from that March capture. Later fighting along the same river belongs to other months. What the operation secured was Santarém under the ruler who had taken it, the defence finished. The season ended on that gain, with the Tagus fortress behind the change. Neighbours who watched the fall are not named.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Lisbon",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Portugal",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const lisbon1147: EraEvent = {
+  id: "lisbon_1147",
+  date: "1147",
+  precision: "year",
+  title: "Siege of Lisbon",
+  kind: "siege",
+  fronts: ["iberia"],
+  countries: ["Portugal"],
+  figures: ["afonso_i_portugal"],
+  note: "The siege narrative says the ships left Dartmouth in May, were forced into Porto on 16 June 1147, agreed to attack Lisbon, and began the siege on 1 July, with the city entered on 25 October. The Portugal article spells the harbour Oporto and the king Alphonso, and says crusaders on their way to Palestine landed there and volunteered for the siege, and that he captured Lisbon on 24 October 1147. Dartmouth, the June day, and 24 October against 25 October are not in both. The year used here is 1147.",
+  mapNote: "Porto is where the crusader fleet landed, and Lisbon is the city they helped Afonso take in 1147.",
+  story: {
+      cause: "Storms drove a crusader fleet into Porto on the way east.",
+      what: "In 1147 those men joined the siege of Lisbon.",
+      consequence: "Lisbon passed to the Portuguese king and his new allies.",
+  },
+  levels: {
+    primary: {
+      cause: "Crusaders sailing toward the eastern war were forced to land at Porto, and the Portuguese king asked them to fight for Lisbon.",
+      what: "They accepted, and in 1147 the siege of Lisbon was pressed until the city was taken.",
+      consequence: "Lisbon left its old holders and stood with the Portuguese king who had brought those crusaders in.",
+    },
+    secondary: {
+      cause: "A company of men who had put to sea for Palestine met foul weather and put in at the northern Portuguese harbour. The monarch ruling that coast wanted their ships for a city still held against him. Lisbon was the prize he set before them, and the halt became the moment they turned from the eastern voyage to his war.",
+      what: "The investment of Lisbon went forward in 1147 with those crusaders beside the Portuguese host. They had agreed to help him take the city. Resistance inside the walls ended in capture. The place changed masters before the year closed. The diverted ships had stayed for the fight.",
+      consequence: "Possession of Lisbon passed to the Portuguese king and the crusaders who had joined him. The city was no longer kept from his rule. What 1147 secured on that coast was Lisbon in his hands, the siege finished and the former holders displaced.",
+    },
+    university: {
+      cause: "A crusading fleet bound for eastern shrines was the instrument a Portuguese monarch turned to his own coast. Foul weather had already brought the ships into Porto. He offered them the goods of Lisbon if they would stay and fight. The stake was that city, not the shrines they had first set out to reach. They kept the effort aimed there until it could be called taken.",
+      what: "The operation of 1147 closed when Lisbon fell. Crusaders who had landed at Porto stood with the king through the siege, and the defence could not refuse them. Days inside the year stay aside. Occupation followed the assault. The action that remains is the capture of Lisbon, completed that year by the king and the fleet he had persuaded to remain. Streets that were entered are not listed one by one.",
+      consequence: "Mastery of Lisbon rested with Portugal once the city had yielded. The crusaders shared the gain they had been promised, and the former command of the town was finished. A wider clearance of neighbouring harbours is not required to name the result. The result is Lisbon in the king’s possession after 1147, taken with the help of men who had come ashore at Porto. That holding is what the capture left in place.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Lisbon",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Portugal",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const afonsoIPortugal: EraFigure = {
+  id: "afonso_i_portugal",
+  name: "Afonso",
+  role: "ruler",
+  country: "Portugal",
+  allegiance: "Portugal",
+  note: "The battle narrative calls him Afonso Henriques and dates Ourique to 25 July 1139. The siege narrative calls him King Afonso and dates Santarém to 15 March in that 1147 account. The Portugal article spells him Alphonso, dates Ourique to 25 July 1139, Santarem to 15 March 1147, and Lisbon to 24 October 1147, and spells the landing port Oporto. Henriques, the October day, and Oporto against Porto are not in every telling. The years used are 1139 and 1147.",
+  bio: {
+    primary: "Afonso, king of Portugal, won at Ourique in 1139, seized Santarém in March 1147, and took Lisbon that year with crusaders from Porto.",
+    secondary: "He was the Portuguese king who beat a hostile army at Ourique on 25 July 1139, then in 1147 seized the Tagus fortress of Santarém and, with a fleet put ashore at Porto, took Lisbon. Those three successes are the deeds that mark this stretch of his rule. His part is the commander who held the field and, later, both towns.",
+    university: "Afonso stands as the king of Portugal across the years Ourique, Santarém, and Lisbon fell. He won the field on 25 July 1139, took the Tagus fortress on 15 March 1147, and later received Lisbon with crusaders who had come into Porto. A count of his years before Ourique is not required for the life. What remains is his command and those three gains, the fight and the two towns his soldiers seized.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Ourique",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Portugal",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
 };
