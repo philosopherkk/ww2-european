@@ -5052,3 +5052,157 @@ export const olgaOfKiev: EraFigure = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
 };
+
+export const quinisext692: EraEvent = {
+  id: 'quinisext_692',
+  date: '0692',
+  precision: 'year',
+  title: 'Justinian II holds the Quinisext Council',
+  kind: 'diplomacy',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire'],
+  figures: ['justinian_ii'],
+  note: 'The council page says the Quinisext Council, often called the Council in Trullo, was held in 692 at Constantinople under Justinian II, in a domed hall of the Imperial Palace, to supply disciplinary canons the fifth and sixth councils had omitted. The chronology says Byzantine emperor Justinian II convenes the Quinisext Council at Constantinople, and that it settles the biblical canon and other doctrinal matters. The hall, the palace, the omitted canons, the biblical canon, and the name Trullo stay out of the year.',
+  mapNote: 'Constantinople, where Justinian II held the Quinisext Council in 692.',
+  story: {
+    cause: 'Justinian II called churchmen to the imperial city.',
+    what: 'They held the Quinisext meeting there in 692.',
+    consequence: 'The city kept that council under his name.',
+  },
+  levels: {
+    primary: {
+      cause: 'In 692 Justinian II summoned the Quinisext Council to meet at Constantinople.',
+      what: 'The council sat in Constantinople. Churchmen attended the Quinisext assembly during that year.',
+      consequence: 'Constantinople had received the Quinisext Council, and Justinian II remained the emperor who called it.',
+    },
+    secondary: {
+      cause: 'Church order in the empire still wanted a formal sitting, and the man who could command one was the emperor. He chose his own capital. Justinian II is that emperor, Constantinople is that capital, and 692 is the year. The sitting he obtained is known as the Quinisext Council. A hall in the imperial city, not a camp outside a fortress, is where the churchmen were asked to gather.',
+      what: 'The assembly did take place. During 692 the Quinisext Council was held at Constantinople, with Justinian II as the emperor under whom it sat. Churchmen came to the capital for a council, and the council was held. What the year records is that meeting in the city, a gathering of the church under the emperor who had called it, not a siege and not a coronation.',
+      consequence: 'Once the sitting had been held, Constantinople was the city of the Quinisext Council and 692 was its year. Justinian II remained the emperor joined to the assembly. The capital had hosted the churchmen. Later quarrels about any decrees belong to other seasons. What this year leaves is the council itself, held in the imperial city under that emperor.',
+    },
+    university: {
+      cause: 'Imperial capitals collect unfinished church business as well as armies. In 692 the emperor who chose to face that business was Justinian II, and the city he chose was Constantinople. A council, rather than a campaign, was the instrument. The name the meeting carries is Quinisext. He did not ask a frontier town to host it. The purpose that the year will bear is institutional: an emperor, a capital, and a formal church assembly convened in that place during that year. No fleet has to be imagined before the purpose is plain.',
+      what: 'The assembly was held. At Constantinople in 692 the Quinisext Council sat under Justinian II. Churchmen gathered in the imperial city because an emperor had summoned them there. The action is the holding of the council, a session in the capital, not a battle joined on a river and not a treaty signed in a camp. The name, the city, the emperor, and the year are the event. Decrees may follow a sitting. The year itself is the council in session at the capital.',
+      consequence: 'A council that has actually sat is the result the year will bear. The Quinisext Council had been held at Constantinople in 692, and Justinian II was the emperor of that sitting. Authority to address the church’s business had been exercised in the capital. A later answer from Rome is a further season. What 692 settled is that the council met, in that city, under that emperor, as a finished assembly rather than a plan.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Quinisext_Council', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const ottoItaly982: EraEvent = {
+  id: 'otto_italy_982',
+  date: '0982',
+  precision: 'year',
+  title: 'A Muslim force defeats Otto II in Italy',
+  kind: 'battle',
+  fronts: ['italy', 'german_lands'],
+  countries: ['Germany', 'Italy'],
+  figures: ['otto_ii'],
+  note: 'The battle page titles the fight the Battle of Stilo, also the Battle of Cape Colonna and the Battle of Crotone, and says it was fought on 13 or 14 July 982 near Crotone in Calabria. It calls Otto II Holy Roman Emperor and names the emir Abu’l-Qasim. The chronology files 982 and says German king Otto II’s troops are defeated by Muslim forces near Stilo in southern Italy. The July days, Calabria, Crotone, Cape Colonna, Stilo, the imperial title, and the emir stay out of the year, which keeps the defeat in Italy.',
+  mapNote: 'Italy, where a Muslim force defeated Otto II’s German army in 982.',
+  story: {
+    cause: 'Soldiers from Germany crossed south into the peninsula.',
+    what: 'Muslim fighters then crushed Otto’s host during 982.',
+    consequence: 'The southern expedition then closed without a victory.',
+  },
+  levels: {
+    primary: {
+      cause: 'Otto II brought German troops into Italy, and 982 is the year a Muslim force faced them.',
+      what: 'The Muslim force defeated Otto II. His German army lost the fight in Italy during 982.',
+      consequence: 'Italy remained beyond the German army. Otto II’s campaign of 982 had ended in defeat.',
+    },
+    secondary: {
+      cause: 'A German ruler took his soldiers into Italy, and the year of that effort is 982. Otto II is the ruler. Muslim fighters met an army that had come from Germany, and the peninsula was the ground of the meeting. The cause is that armed entry: German troops in Italy, in a year when a Muslim force was ready to give battle. Italy itself is where the sides closed.',
+      what: 'Combat went against the Germans. In 982 the Muslim force defeated the troops Otto II had brought into Italy. The action is a lost battle, not a siege that ended in surrender and not a parade into a friendly city. German soldiers were beaten. What the year keeps is that defeat, suffered in Italy by the army of Otto II.',
+      consequence: 'The campaign closed on a loss. Otto II did not come away from 982 as the victor in Italy, and the Muslim force was the side that had won. A German army had been beaten, and the year ends on that reverse. Later visits by German kings to the peninsula are another season. What 982 leaves is a defeated German army and a Muslim victory in Italy.',
+    },
+    university: {
+      cause: 'German power tested Italy in a year when Muslim arms were already present in the south of the peninsula. Otto II is the ruler who brought the host. The year is 982. He did not stay beyond the Alps. The cause is an expedition: German soldiers sent into Italy, and a Muslim adversary able to meet them there. A crown worn at home does not fight the battle. The men who marched, and the year they marched, are what open the event.',
+      what: 'The encounter was a beating. Muslim fighters defeated the German troops of Otto II in Italy during 982. No city has to be captured for the military result to be clear, and none is claimed here. The content of the year is a field lost by the army that had come from Germany. Otto II’s soldiers did not hold. The Muslim force left the field as the winner of that fight.',
+      consequence: 'Failure of the expedition is the political residue. In 982 a German army under Otto II was defeated in Italy by a Muslim force, and the campaign did not deliver Italy to him. The reverse belongs to that year and to that ruler. Later emperors might return to the peninsula. They would be returning after a loss this year had already recorded. What stands is the defeated host and the Muslim victory.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Stilo', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const ottoIi: EraFigure = {
+  id: 'otto_ii',
+  name: 'Otto II',
+  role: 'ruler',
+  country: 'Germany',
+  allegiance: 'Germany',
+  note: 'The battle page calls him Holy Roman Emperor Otto II and places his defeat on 13 or 14 July 982 near Crotone. The chronology calls him German king Otto II and says his troops were defeated by Muslim forces near Stilo in the 982 entry. The titles, the July days, and the two town names stay out of the life, which keeps the German ruler defeated in Italy in 982.',
+  bio: {
+    primary: 'Otto II is the German ruler whose army a Muslim force defeated in Italy in 982.',
+    secondary: 'Otto II is remembered here for a lost campaign. In 982 he led German troops into Italy, and a Muslim force defeated them. The life is that defeat, not a coronation and not a reign told year by year. Italy is the land. He is the ruler whose army lost. What remains is the man who took Germans into Italy in 982 and did not win.',
+    university: 'The figure these reports will both carry is Otto II, and the deed they will both give him is a defeat in Italy. The year is 982. A Muslim force beat the German army he had brought into the peninsula. No town is attached to the life. What remains is the ruler whose soldiers lost in Italy in 982, and the campaign that closed on that loss. He stands as the leader of a beaten host, not as the winner of a siege and not as the founder of a city. The life stops at the reverse.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Stilo', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const erikGreenland982: EraEvent = {
+  id: 'erik_greenland_982',
+  date: '0982',
+  precision: 'year',
+  title: 'Erik the Red settles Greenland',
+  kind: 'invasion',
+  fronts: ['scandinavia'],
+  countries: ['Iceland', 'Greenland'],
+  figures: ['erik_the_red'],
+  note: 'The life page says that around 982 Erik was exiled from Iceland for three years, explored Greenland, and founded the first successful European settlement on the island. It also places an estate at Brattahlíð near present-day Narsarsuaq, in what is known today as Qassiarsuk. The chronology dates 982 and says he was banished from Iceland for manslaughter and settled on the island he later calls Greenland. The three-year term, the claim to be first, the manslaughter, the estate, and the modern town stay out of the year.',
+  mapNote: 'Greenland, the island Erik the Red settled in 982 after he was exiled from Iceland.',
+  story: {
+    cause: 'Erik the Red was driven out of Iceland.',
+    what: 'In 982 he explored Greenland and settled there.',
+    consequence: 'A Norse settlement then stood on that island.',
+  },
+  levels: {
+    primary: {
+      cause: 'Exiled from Iceland, Erik the Red turned toward Greenland, and 982 is the year of that departure.',
+      what: 'During 982 Erik the Red explored Greenland and made a settlement on the island.',
+      consequence: 'After 982 Greenland held a settlement begun by Erik the Red, the man exiled from Iceland.',
+    },
+    secondary: {
+      cause: 'A man no longer allowed to remain in Iceland looked west for a place to live. Erik the Red is that man. The year of his exile and of his sailing is 982. Greenland is the island he reached. The cause is the banishment from Iceland and the decision to go on, not a war declared against a king and not a treaty signed in a hall.',
+      what: 'Exploration became a settlement. In 982 Erik the Red travelled about Greenland and settled on the island. The deed is a founding of a home, not a sack and not a coronation. He had left Iceland under exile. What the year records is his arrival and his staying, a Norse household planted on Greenland during 982.',
+      consequence: 'Greenland was no longer only a rumour once Erik the Red had settled there. The island held a settlement dated to 982, begun by a man exiled from Iceland. Later voyages by his children belong to other years. What this year leaves is Erik on Greenland, and a Norse settlement standing where he had chosen to remain.',
+    },
+    university: {
+      cause: 'Exile is a political fact as well as a personal one. Erik the Red could not remain in Iceland, and 982 is the year attached to that exclusion and to the voyage that followed. Greenland was the island beyond. The cause is his departure under banishment, undertaken so that a man shut out of Iceland might live somewhere else. No army has to be raised before the purpose of the year is plain. An exile, a ship, and an island are enough.',
+      what: 'The voyage ended in occupation. During 982 Erik the Red explored Greenland and settled upon it, making a home on the island after Iceland had expelled him. The action is that settlement, a Norse presence established where he had landed, not a battle fought for a walled town. What the year contains is the passage from exile to a dwelling. Greenland is the place of the dwelling. Erik the Red is the man who made it.',
+      consequence: 'An inhabited island is the result the year will bear. Greenland, after 982, held a settlement founded by Erik the Red, the exile from Iceland. Norse life had a foothold on the island he had reached from that exile. What 982 settled is his own passage: out of Iceland, onto Greenland, and into a settlement that the year can date. He remained on Greenland after the voyage.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Erik_the_Red', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const erikTheRed: EraFigure = {
+  id: 'erik_the_red',
+  name: 'Erik the Red',
+  role: 'explorer',
+  country: 'Greenland',
+  allegiance: 'Greenland',
+  note: 'The life page says that around 982 he was exiled from Iceland for three years and founded a settlement on Greenland. The chronology says that in 982 he was banished from Iceland for manslaughter and settled on the island he later calls Greenland. The three-year term, the manslaughter, and the naming stay out of the life.',
+  bio: {
+    primary: 'Erik the Red is the exile from Iceland who settled on Greenland in the year 982.',
+    secondary: 'Erik the Red is remembered here for one voyage. In 982 he left Iceland under exile, explored Greenland, and settled on the island. The life is that passage and that settlement, not a reign and not a battle. Iceland is the country that sent him away. Greenland is the island that received him. What remains is the man who made a home there in 982.',
+    university: 'The man these reports share is Erik the Red. In 982 he was exiled from Iceland and settled on Greenland, after exploring the island. The life does not reach past that settlement. It is the exile who turned banishment into a dwelling, and who is remembered for the year he did so. No town on the island is attached to him here. The island, the year, and the fact of settlement are the whole of the life these reports will both support.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Erik_the_Red', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
