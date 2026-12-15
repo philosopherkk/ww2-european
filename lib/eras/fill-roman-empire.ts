@@ -369,19 +369,6 @@ export const antioch_272: EraEvent = {
   ],
 };
 
-const antioch272Place: EraLine = {
-  id: 'antioch_272_place',
-  name: 'Antioch',
-  from: '0272',
-  to: '0272',
-  domain: 'land',
-  mover: 'Roman Empire',
-  summary:
-    'In 272 Aurelian beat the Palmyrene field army in the plain below the great city of the Orontes, opening the road south to Emesa and the desert beyond.',
-  waypoints: [{ name: 'Antioch', lat: 36.2036546, lng: 36.1637648 }],
-  sources: antioch_272.sources,
-};
-
 const palmyra272March: EraLine = {
   id: 'palmyra_272_march',
   name: 'Antioch to Palmyra',
@@ -1133,7 +1120,6 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   augustodunum350Place,
   carthage439Place,
   abritus251Place,
-  antioch272Place,
   palmyra272March,
   amida359Place,
   pollentia402Place,
@@ -1148,7 +1134,7 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'amida_359_place', eventId: 'amida_359', at: 0 },
   { lineId: 'masada_73_place', eventId: 'masada_73', at: 0 },
   { lineId: 'rome_410_place', eventId: 'rome_410', at: 0 },
-  { lineId: 'antioch_272_place', eventId: 'antioch_272', at: 0 },
+  { lineId: 'palmyra_272_march', eventId: 'antioch_272', at: 0 },
   { lineId: 'palmyra_272_march', eventId: 'palmyra_272', at: 2 },
   { lineId: 'palmyra_272_march', eventId: 'emesa_272', at: 1 },
   { lineId: 'carnuntum_308_place', eventId: 'carnuntum_308', at: 0 },
