@@ -4501,3 +4501,139 @@ export const afonsoIPortugal: EraFigure = {
     },
   ],
 };
+
+
+export const antioch1268: EraEvent = {
+  id: "antioch_1268",
+  date: "1268",
+  precision: "year",
+  title: "Fall of Antioch",
+  kind: "siege",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Egypt", "Antioch"],
+  figures: ["baybars"],
+  note: "The siege narrative says the Mamluk sultanate under Baybars captured Antioch in 1268, and it prints 18 May for the fall of the city, with the citadel two days later. The 1911 Crusades article spells him Bibars and says that in 1268 Antioch was taken and the principality of Bohemund and Tancred ceased to exist. Caesarea and Arsuf are dated 1265 in that article, and Haifa is named only in the siege narrative, so neither is a stage of this year’s march. The May day stays out of the dated line. The year used here is 1268.",
+  mapNote: "Antioch is the city Baybars took in 1268, the same walls an earlier crusader siege had held.",
+  story: {
+    cause: "Baybars led Mamluk soldiers against the crusader city of Antioch.",
+    what: "In 1268 those soldiers captured Antioch and held the city.",
+    consequence: "The Latin principality of Antioch ended with the capture.",
+  },
+  levels: {
+    primary: {
+      cause: "Egypt’s sultan turned next upon a Syrian stronghold that western knights still occupied after earlier coastal losses.",
+      what: "The year 1268 saw the Mamluk host enter the walls, and the garrison could not keep him out.",
+      consequence: "Once the stronghold had fallen, the old northern principality of the crusader states was gone.",
+    },
+    secondary: {
+      cause: "Antioch had outlasted many other Frankish towns, and its circuit still sheltered a Latin seat when Egypt and Syria were already under Mamluk rule. The sultan had spent recent seasons stripping the shore. He would not leave this inland city for another campaign. The operation was aimed at ending that northern hold, not at a raid that left the ramparts standing.",
+      what: "The siege closed in 1268 when his army took Antioch. Resistance inside the long walls failed, and the place passed to the Mamluks. Capture, not a payment left with the old defenders, was the result. The deed of that year is the sultan in possession of the city and the former holders driven from it.",
+      consequence: "With Antioch fallen, the principality that had used the city as its capital no longer had that seat. Neighbouring posts could not replace the loss. A few coastal castles remained, yet the inland city that had anchored the north was finished as a crusader capital. The year left the sultan holding Antioch and the old principality at an end.",
+    },
+    university: {
+      cause: "By the late 1260s the Frankish north depended on one great city. Antioch stood above the Orontes, and whoever held it still claimed a principality that reached back to the first western conquest of Syria. The Mamluk sultanate, already secure in Cairo and Damascus, treated that claim as unfinished business. Caesarea and Arsuf had fallen in an earlier season. The sultan now brought his army against Antioch itself, rather than leave a Frankish capital in his rear while he pressed the remaining harbours. The political aim was the extinction of that principality’s chief city. The military means was pressure kept up until the garrison could not continue.",
+      what: "The investment of 1268 was decided when the Mamluk troops closed on Antioch and the men inside could not man the circuit. The city was taken. No list of gates is required for the course. The sultan’s soldiers held what they had come to seize, and the command that had kept the place for the principality did not recover it. Ruined churches and a count of the dead stay aside. What the year will bear is the Mamluk entry and the collapse of resistance within the walls, with Antioch in the hands of the army that had marched against it.",
+      consequence: "Loss of the city in 1268 removed the inland capital of the northern crusader principality. A line of princes that had ruled from that seat no longer possessed it. Shore forts lasted a little longer, yet they could not restore a state whose chief city had passed to the Mamluks. The sultan left the year holding Antioch. The Frankish claim on the Orontes valley was finished as a working government, and later fights along the coast belong to other campaigns. The result secured in 1268 was the end of crusader Antioch.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Antioch_(1268)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Crusades",
+      publisher: "Encyclopaedia Britannica",
+    }
+  ],
+};
+
+export const gaza1244: EraEvent = {
+  id: "gaza_1244",
+  date: "1244",
+  precision: "year",
+  title: "Battle of Gaza",
+  kind: "battle",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Egypt", "Jerusalem"],
+  figures: ["baybars"],
+  note: "The battle narrative calls the fight Forbie, also La Forbie or Hiribya, dates it 17–18 October 1244, and places the armies near that village northeast of Gaza. It names Baybars as renewing the fight on the second morning. The 1911 Crusades article calls it the battle of Gaza, says the Franks were deserted by their allies and heavily defeated by Bibars, the Egyptian general and future Mameluke sultan, and sets the fight in the year Jerusalem was lost, 1244, after Chorasmians had already plundered the city. October days, the village names Forbie and Hiribya, and the claim that the allies deserted are not in both. The year used here is 1244. The pin is Gaza, the city both name.",
+  mapNote: "Gaza is the city named for the 1244 battle in which Baybars defeated the allied army.",
+  story: {
+    cause: "Egypt sent an army to meet allies gathered near Gaza.",
+    what: "In 1244 Baybars defeated that allied host at Gaza.",
+    consequence: "The allies lost the field and could not restore it.",
+  },
+  levels: {
+    primary: {
+      cause: "Damascus and the remaining Frankish soldiers stood together against the ruler of Egypt.",
+      what: "Their meeting in 1244 ended in a heavy defeat dealt by the Egyptian general Bibars.",
+      consequence: "After the loss, that coalition no longer threatened the sultan’s hold on southern Palestine.",
+    },
+    secondary: {
+      cause: "A quarrel between Cairo and Damascus drew the Franks into the field beside the Syrian party. They hoped a joint host could check Egypt. Gaza was the ground where that hope was tested in 1244. Horsemen from Khwarezm, who had already struck Jerusalem earlier in the year, came with the Egyptian side. The coalition chose to fight rather than wait the enemy out.",
+      what: "The clash at Gaza in 1244 broke the allied line. Baybars, then a general in the Egyptian service, pressed the attack, and the coalition was heavily beaten. Men from Damascus and the military orders did not keep the ground. No tally of the slain is repeated. The course of the fight is an Egyptian victory at Gaza over the army that had come against the sultan.",
+      consequence: "The defeat left the Franks without the host they had just gathered, and it left Damascus beaten beside them. Jerusalem had already been plundered that same year, and the battle confirmed Egypt’s advantage in the south. What 1244 settled at Gaza was the ruin of that allied army. The general who beat it was the same Baybars who later ruled as sultan.",
+    },
+    university: {
+      cause: "Southern Palestine in 1244 was the meeting place of two Muslim courts and a diminished Frankish kingdom. The ruler of Damascus and the remaining western knights made common cause against the sultan in Cairo. Their object was to stop an Egyptian advance that already had Khwarezmian riders in its service, riders who had sacked Jerusalem before the armies met. Gaza, on the coast road, was where the coalition offered battle. They did not postpone the collision to another season, and they did not treat the town as a mere name on a distant frontier.",
+      what: "Combat in 1244 was decided for Egypt. The allied array, Franks beside troops from Damascus and the neighbouring Syrian princes, failed to hold. Bibars, the Egyptian general who would afterwards wear the sultan’s title, carried the attack that broke them. The ground of the fight is Gaza, the coastal city the armies had gathered beside. Strengths of either host stay out. The action the year will bear is that defeat of the coalition by Gaza, with the Egyptian side in possession of the field.",
+      consequence: "Allied fortunes did not recover once the Egyptian army had won at Gaza. The host that had stood against the sultan finished on the losing side, and 1244 closed on that loss. Jerusalem’s earlier plunder in the same year is the setting, not a second battle. No catalogue of castles taken afterwards is required to name the result. The season left a beaten coalition and an Egyptian victory attached to Gaza. The general who had pressed the attack left the year with that success behind him, years before he himself became sultan.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Forbie",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Crusades",
+      publisher: "Encyclopaedia Britannica",
+    }
+  ],
+};
+
+export const iconium1190: EraEvent = {
+  id: "iconium_1190",
+  date: "1190",
+  precision: "year",
+  title: "Frederick I at Iconium",
+  kind: "invasion",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Holy Roman Empire", "Seljuk Empire"],
+  figures: ["frederick_barbarossa"],
+  note: "The battle narrative dates a fight at Iconium, also called Konya, to 18 May 1190, says the city fell, and says Barbarossa drowned in the Saleph on 10 June. The 1911 Crusades article says that by the end of March 1190 the Germans had crossed into Asia Minor, that Frederick marched by Philadelphia and Iconium, and that he perished by accident in the river Salof in Armenian territory. It also equates Konia with Iconium as the Seljuk capital. Philadelphia, the May day, the June day, and the sack are not in both. The year used here is 1190. The pin is Konya, the modern name of Iconium.",
+  mapNote: "Iconium, also called Konya, is the Seljuk capital Frederick I’s crusade passed in 1190.",
+  story: {
+    cause: "Frederick led a German crusade across Asia Minor.",
+    what: "In 1190 his army marched by the city of Iconium.",
+    consequence: "He died in a river after passing that Seljuk capital.",
+  },
+  levels: {
+    primary: {
+      cause: "The emperor had taken the cross and was moving his host towards the Holy Land through Anatolia.",
+      what: "During 1190 the Germans went past Iconium, the capital also called Konya.",
+      consequence: "Beyond the capital he perished in a river, and the crusade lost the emperor who had led it.",
+    },
+    secondary: {
+      cause: "Frederick I answered the call to the eastern war and brought a German host out of Europe. By the spring of 1190 that host had crossed into Asia Minor, where the Seljuks of Rum still held the interior. The capital of that sultanate lay on the road he chose. He would not slip past the region without going by the city. The season’s trial was the passage of Iconium, not a halt on the European shore.",
+      what: "In 1190 the emperor marched by Iconium, the city also written Konia and Konya. The passage was not a quiet walk. He reached a river beyond the city, in Armenian country, and there he died. The year, the Seljuk capital, and his death in that river are the course of the march. He did not live to bring the host he had led any farther.",
+      consequence: "The German crusade did not keep its emperor once the river had taken him. The host he had led through Iconium went on without Frederick, and the great design of his own march was finished. Later quarrels among the kings who reached the coast belong to other months. What 1190 left, after the passage of the Seljuk capital, was a dead emperor and an army that had lost the man who brought it across Asia Minor.",
+    },
+    university: {
+      cause: "The Third Crusade drew the western emperor onto the land route across Anatolia. Frederick I had settled his affairs and set out with a German army, and by the end of March 1190 that army was on the Asian shore. The interior still belonged to the Seljuk sultanate whose capital was Iconium, a city also named Konya. He took a road that led by that capital rather than a purely coastal track. The stake was getting the host through hostile country with food and horses still in hand. He kept the season aimed at the passage of Iconium, and he did not turn aside before the city was behind him.",
+      what: "The movement of 1190 put the German army at Iconium and then beyond it. Frederick marched by the Seljuk capital, and the same campaign brought him to a river in Armenian territory where he perished by accident. No count of knights is copied. The action the year will bear is the passage of Iconium, also called Konya, and the emperor’s death in the river that followed. He had chosen that road, and the river closed it.",
+      consequence: "Imperial command of the German crusade ended in that river after Iconium. The army which had crossed Asia Minor under Frederick no longer had him at its head, and only a remnant of his design continued towards the coast. The loss is the emperor, not a treaty signed at the capital. Neighbours who watched the Seljuk court are not the subject. What 1190 closed on was a crusade deprived of the ruler who had marched by Iconium, with his death in the river as the end of his own journey.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Iconium_(1190)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Crusades",
+      publisher: "Encyclopaedia Britannica",
+    }
+  ],
+};

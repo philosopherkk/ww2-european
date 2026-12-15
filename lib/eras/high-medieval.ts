@@ -149,6 +149,9 @@ import {
   lisbon1147,
   ourique1139,
   santarem1147,
+  antioch1268,
+  gaza1244,
+  iconium1190,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -1661,6 +1664,54 @@ const lisbon1147March: { line: EraLine; links: EraEpisode['links'] } = {
   ],
 };
 
+const antioch1268Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'antioch_1268_place',
+    name: 'Antioch',
+    from: '1268',
+    to: '1268',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Egypt',
+    summary: 'In 1268 Baybars’s Mamluk army captured Antioch, and the crusader principality of that city came to an end.',
+    waypoints: [{ name: 'Antioch', lat: 36.2025574, lng: 36.1640991 }],
+    sources: antioch1268.sources,
+  },
+  links: [{ lineId: 'antioch_1268_place', eventId: 'antioch_1268', at: 0 }],
+};
+
+const gaza1244Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'gaza_1244_place',
+    name: 'Gaza',
+    from: '1244',
+    to: '1244',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Egypt',
+    summary: 'In 1244 Baybars defeated an allied army at Gaza.',
+    waypoints: [{ name: 'Gaza', lat: 31.5128679, lng: 34.4581358 }],
+    sources: gaza1244.sources,
+  },
+  links: [{ lineId: 'gaza_1244_place', eventId: 'gaza_1244', at: 0 }],
+};
+
+const iconium1190Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'iconium_1190_place',
+    name: 'Iconium',
+    from: '1190',
+    to: '1190',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Holy Roman Empire',
+    summary: 'In 1190 Frederick I marched by Iconium, also called Konya, and afterwards died in a river.',
+    waypoints: [{ name: 'Konya', lat: 37.872734, lng: 32.4924376 }],
+    sources: iconium1190.sources,
+  },
+  links: [{ lineId: 'iconium_1190_place', eventId: 'iconium_1190', at: 0 }],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -2356,6 +2407,33 @@ export const HIGH_MEDIEVAL = {
       lines: [lisbon1147March.line],
       figures: [afonsoIPortugal],
       links: lisbon1147March.links,
+    },
+    {
+      id: 'antioch-1268',
+      title: 'Fall of Antioch',
+      monthLabel: '1268',
+      events: [antioch1268],
+      lines: [antioch1268Point.line],
+      figures: [baybars],
+      links: antioch1268Point.links,
+    },
+    {
+      id: 'gaza-1244',
+      title: 'Battle of Gaza',
+      monthLabel: '1244',
+      events: [gaza1244],
+      lines: [gaza1244Point.line],
+      figures: [baybars],
+      links: gaza1244Point.links,
+    },
+    {
+      id: 'iconium-1190',
+      title: 'Frederick I at Iconium',
+      monthLabel: '1190',
+      events: [iconium1190],
+      lines: [iconium1190Point.line],
+      figures: [frederickBarbarossa],
+      links: iconium1190Point.links,
     },
   ] as EraEpisode[],
 };
