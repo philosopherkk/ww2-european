@@ -1887,7 +1887,7 @@ export const jerusalem1229: EraEvent = {
   countries: ["Holy Roman Empire", "Egypt"],
   figures: ["frederick_ii"],
   note: "The crusade narrative says the recovery involved very little fighting, names a treaty signing in February 1229 with al-Kamil, and speaks of about fifteen years of restored control. The year list says Frederick captured Jerusalem in 1229, made a peace with the Egyptians, fell ill, and went home. February, al-Kamil’s name, the fifteen years, and the illness are not in both.",
-  mapNote: "Jerusalem is the city Frederick II obtained in 1229, so the point sits on the city itself.",
+  mapNote: "In 1228 Frederick II sailed from Brindisi, and Jerusalem passed to the crusaders.",
   levels: {
     primary: {
       cause: "Frederick II, Holy Roman emperor, led crusaders to the Holy Land to recover Jerusalem, which he claimed through marriage.",
@@ -3294,7 +3294,8 @@ export const kleidion1014: EraEvent = {
   fronts: ["balkans"],
   countries: ["Bulgaria", "Byzantine Empire"],
   figures: ["samuel_of_bulgaria"],
-  note: "The battle narrative dates the fight to 29 July 1014, names Basil II, and places the field near the village of Klyuch in the Belasitsa mountains in Bulgaria. It says thousands of Bulgarian soldiers were blinded by Basil’s order, and that Samuel died of a heart attack two months later. The year list calls the field the Battle of Belasica (Cleidon Pass) in southeast Macedonia, says thousands of defeated soldiers were blinded and sent to their king, and says he dies at Prilep soon after seeing them. The July day, Basil’s name, Klyuch, the modern province, the heart attack, and Prilep are not in both. The year used is 1014.",
+  note: "The battle narrative dates the fight to 29 July 1014, names Basil II, and places the field near the village of Klyuch in the Belasitsa mountains in Bulgaria. It says thousands of Bulgarian soldiers were blinded by Basil’s order, and that Samuel died of a heart attack two months later. The year list calls the field the Battle of Belasica (Cleidon Pass) in southeast Macedonia, says thousands of defeated soldiers were blinded and sent to their king, and says he dies at Prilep soon after seeing them. The July day, Basil’s name, the modern province, the heart attack, and Prilep are not in the year list. A battle survey also says the army marched from Constantinople to the village of Kleidion, modern Klyuch. The year used is 1014.",
+  mapNote: "In 1014 the Byzantine army marched from Constantinople and reached Klyuch, the village also called Kleidion.",
   levels: {
     primary: {
       cause: "Samuel, tsar of Bulgaria, was at war with the Byzantines, and his forces were the army that empire still had to face.",
@@ -3454,8 +3455,8 @@ export const messina1061: EraEvent = {
   fronts: ["italy"],
   countries: ["Normans"],
   figures: ["roger_i"],
-  note: "The life of Roger I dates the capture to May 1061 and says the brothers crossed from Reggio. It names Robert beside Roger. The year list puts the opening of the attacks in 1060 and the capture of Messina in the following year, and it calls Roger I the leader of the Norman raiders. May, Reggio, and Robert are not in both. The year used is 1061.",
-  mapNote: "Messina is the Sicilian city Norman raiders under Roger I captured in 1061, so the point sits on that city.",
+  note: "The life of Roger I dates the capture to May 1061 and says the brothers crossed from Reggio. It names Robert beside Roger. The year list puts the opening of the attacks in 1060 and the capture of Messina in the following year, and it calls Roger I the leader of the Norman raiders. May, Reggio, and Robert are not in the year list. The 1911 notice prints the same May crossing from Reggio to Messina. The year used is 1061.",
+  mapNote: "In May 1061 the Norman brothers crossed from Reggio and captured Messina, so the voyage runs from Reggio to Messina.",
   levels: {
     primary: {
       cause: "Roger I’s Norman raiders had begun to attack Sicily, and Messina stood in their way.",

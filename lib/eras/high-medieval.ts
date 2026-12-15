@@ -833,18 +833,30 @@ const alnwick1174Point: { line: EraLine; links: EraEpisode['links'] } = {
   ],
 };
 
-const jerusalem1229Point = battlePoint(
-  'jerusalem_1229_place',
-  'Jerusalem',
-  'jerusalem_1229',
-  '1229',
-  'Crusaders',
-  'In 1229 Frederick II obtained Jerusalem, which he claimed through marriage, and made a peace with the Egyptians.',
-  31.7788472,
-  35.2257856,
-  'land',
-  jerusalem1229.sources,
-);
+const jerusalem1229Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'jerusalem_1229_place',
+    name: 'Brindisi to Jerusalem',
+    from: '1228',
+    to: '1229',
+    domain: 'land',
+    routeKind: 'march',
+    mover: 'Crusaders',
+    summary: 'In 1228 Frederick II sailed from Brindisi, and Jerusalem passed to the crusaders.',
+    waypoints: [
+      { name: 'Brindisi', lat: 40.6375408, lng: 17.9454957 },
+      { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Sixth_Crusade', publisher: 'Wikipedia' },
+      { url: 'https://www.newworldencyclopedia.org/entry/Crusades', publisher: 'New World Encyclopedia' },
+    ],
+  },
+  links: [
+    { lineId: 'jerusalem_1229_place', eventId: 'jerusalem_1229', at: 0 },
+    { lineId: 'jerusalem_1229_place', eventId: 'jerusalem_1229', at: 1 },
+  ],
+};
 
 const kiev1240Point = battlePoint(
   'kiev_1240_place',
@@ -1281,17 +1293,54 @@ const dunbar1296Point: { line: EraLine; links: EraEpisode['links'] } = {
 const messina1061Point: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
     id: 'messina_1061_place',
-    name: 'Messina',
+    name: 'Reggio to Messina',
     from: '1061',
     to: '1061',
-    domain: 'land',
-    routeKind: 'site',
+    domain: 'sea',
+    routeKind: 'march',
     mover: 'Normans',
-    summary: 'In 1061 Norman raiders led by Roger I captured Messina.',
-    waypoints: [{ name: 'Messina', lat: 38.1937571, lng: 15.5542082 }],
-    sources: messina1061.sources,
+    summary: 'In May 1061 the Norman brothers crossed from Reggio and captured Messina.',
+    waypoints: [
+      { name: 'Reggio', lat: 38.1035389, lng: 15.6397556 },
+      { name: 'Messina', lat: 38.1937571, lng: 15.5542082 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Roger_I_of_Sicily', publisher: 'Wikipedia' },
+      {
+        url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Roger_I._of_Sicily',
+        publisher: 'Encyclopaedia Britannica',
+      },
+    ],
   },
-  links: [{ lineId: 'messina_1061_place', eventId: 'messina_1061', at: 0 }],
+    links: [
+    { lineId: 'messina_1061_place', eventId: 'messina_1061', at: 0 },
+    { lineId: 'messina_1061_place', eventId: 'messina_1061', at: 1 },
+  ],
+};
+
+const kleidion1014March: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'kleidion_1014_place',
+    name: 'Constantinople to Klyuch',
+    from: '1014',
+    to: '1014',
+    domain: 'land',
+    routeKind: 'march',
+    mover: 'Byzantine Empire',
+    summary: 'In 1014 the Byzantine army marched from Constantinople and reached Klyuch, where Samuel was defeated.',
+    waypoints: [
+      { name: 'Constantinople', lat: 41.006381, lng: 28.9758715 },
+      { name: 'Klyuch', lat: 41.3616754, lng: 23.0177620 },
+    ],
+    sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_Kleidion', publisher: 'Wikipedia' },
+      { url: 'https://byzantium.gr/battle.php?byzbat=c11_02', publisher: 'Byzantine Battles' },
+    ],
+  },
+  links: [
+    { lineId: 'kleidion_1014_place', eventId: 'kleidion_1014', at: 0 },
+    { lineId: 'kleidion_1014_place', eventId: 'kleidion_1014', at: 1 },
+  ],
 };
 
 const tunisia1270March: { line: EraLine; links: EraEpisode['links'] } = {
@@ -2008,9 +2057,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Battle of Kleidion',
       monthLabel: '1014',
       events: [kleidion1014],
-      lines: [],
+      lines: [kleidion1014March.line],
       figures: [samuelOfBulgaria],
-      links: [],
+      links: kleidion1014March.links,
     },
     {
       id: 'cannae-1018',
