@@ -7256,3 +7256,227 @@ export const fleurus1794Place: EraLine = {
 export const fleurus1794Links: EraLink[] = [
   { lineId: 'fleurus_1794_place', eventId: 'fleurus_1794', at: 0 },
 ];
+
+export const hohenlinden1800: EraEvent = {
+  id: 'hohenlinden_1800',
+  date: '1800-12-03',
+  precision: 'day',
+  title: 'Battle of Hohenlinden',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France', 'Austria'],
+  figures: ['moreau', 'archduke_john'],
+  note: 'Wikipedia dates the battle 3 December 1800 at Hohenlinden, east of Munich in Germany, and says Jean Victor Marie Moreau’s French army won a decisive victory over an Austrian and Bavarian force led by Archduke John, after which the allies requested an armistice that ended the War of the Second Coalition. The 1911 French Revolutionary Wars article says that on the 3rd of December Moreau struck at Hohenlinden, where the Austrian main body dissolved, and that Hohenlinden decided the war of the Second Coalition, which closed with the armistice of Steyer on 25 December 1800. Jean Victor Marie, the age eighteen, Bavaria, Munich, and the distance from Munich are not in that article, so they stay out of the text above. Steyer and 25 December belong to the armistice, not to a second battle day. Mattempost is named in the 1911 account only, so no second town is drawn. Ney already has a life and is not the opposing commander on both pages.',
+  mapNote: 'Hohenlinden, in Germany, where Moreau’s French army defeated Archduke John on 3 December 1800.',
+  story: {
+    cause: 'A French host under Moreau arrived for battle at Hohenlinden.',
+    what: 'The archduke’s men were beaten on 3 December 1800.',
+    consequence: 'Afterwards that coalition conflict ended in an armistice.',
+  },
+  levels: {
+    primary: {
+      cause: 'During December 1800 Moreau brought his French army against Archduke John, and the Austrians stood to fight at Hohenlinden in Germany.',
+      what: 'Combat occupied 3 December 1800. The French soldiers under Moreau defeated the Austrian body the archduke had brought to that ground.',
+      consequence: 'Hohenlinden remained a French victory. The armistice that followed brought the War of the Second Coalition to an end.',
+    },
+    secondary: {
+      cause: 'The closing weeks of 1800 found Moreau’s host already inside Germany and willing to accept battle at Hohenlinden. Archduke John commanded the Austrian body posted for the fight. The two bodies then met. That meeting was a prepared contest, not a lost patrol stumbling into a farm. No new war was opened for the morning. The struggle already in motion simply reached its decision on that ground.',
+      what: 'Fighting filled 3 December 1800 at Hohenlinden. Moreau sent his men against the Austrian troops and gained the advantage before the day was out. Archduke John remained the name attached to the side that received the blow. No roll of guns is copied, and no clock hour of the first shot is kept. The action preserved is the defeat of that Austrian force on the December date.',
+      consequence: 'Victory at Hohenlinden left Moreau’s army the side that had won, and it drove the archduke’s Austrians off the field. An armistice followed that defeat. That pause ended the War of the Second Coalition. Later miles of any retreat belong to other dates. What 3 December 1800 settled is the French success and the close of that coalition war.',
+    },
+    university: {
+      cause: 'By early December 1800 Moreau had the French army in Germany and turned it to a fight at Hohenlinden. Archduke John commanded the Austrians who came against that place. The meeting was a battle both sides accepted, not a chance brush on a side road. Choosing to stand there, and choosing to deliver the blow rather than fall back before contact, is what produced the engagement of 3 December. The wider war was already open. This morning did not invent a new one. The hosts already in the field simply met on the ground the advance had reached.',
+      what: 'The business at Hohenlinden on 3 December 1800 was a battle Moreau’s French troops won. They struck the Austrian post Archduke John had brought up, and the defence did not turn the day back. He remained the commander named for the side that lost the field. Particular battalions and any count of the fallen stay out. The work preserved is the defeat of that Austrian force and the French hold on the result through the date. No village clock of the afternoon is kept.',
+      consequence: 'A French victory at Hohenlinden did not, by itself, write every later clause of the peace, but it fixed the defeat of Archduke John’s Austrians and opened the way to an armistice. Moreau’s army was the force that had won. The men who had stood against him did not remain the side in possession when the fighting stopped. The War of the Second Coalition closed with that armistice. Roads named for a withdrawal sit outside this date. The consequence kept for 3 December 1800 is the lost Austrian battle and the end of that coalition war.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Hohenlinden', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const moreau: EraFigure = {
+  id: 'moreau',
+  name: 'Moreau',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia styles him Jean Victor Marie Moreau, the French commander who won at Hohenlinden on 3 December 1800, and names him among the division commanders at Tourcoing. The 1911 Tourcoing article names Generals Moreau and Souham for the victory of 1794. The 1911 French Revolutionary Wars article says Moreau struck the blow at Hohenlinden on the 3rd of December. Jean Victor Marie is not in those articles, so the life uses Moreau.',
+  bio: {
+    primary: 'Moreau shared the French command at Tourcoing in 1794, and on 3 December 1800 he defeated Archduke John at Hohenlinden.',
+    secondary: 'Moreau was a French commander in two battles of these wars. In 1794 he stood with Souham at Tourcoing, near Lille, and the Republican army defeated the Austrians there. On 3 December 1800 he led the French host at Hohenlinden in Germany and beat the Austrians Archduke John had brought to the field. An armistice followed that second victory, and the War of the Second Coalition ended. The life is those two commands, a win in the north and a win that closed the coalition war.',
+    university: 'Moreau is the French commander named at Tourcoing in 1794 and at Hohenlinden on 3 December 1800. With Souham he directed the Republican army that defeated the Austrian attack near Lille. Six years later he met Archduke John’s Austrians in Germany and won the battle that was followed by an armistice. That armistice ended the War of the Second Coalition. No table of battalions is adopted, and the longer personal name is omitted because it is not shared. What remains is his conduct of French troops at those two fields, first beside Souham and then as the general who beat the archduke. The dates are 1794 and that December day alone.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Hohenlinden', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Tourcoing', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tourcoing', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const archdukeJohn: EraFigure = {
+  id: 'archduke_john',
+  name: 'Archduke John',
+  role: 'commander',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'Wikipedia styles him Archduke John of Austria, the leader of the Austrian and Bavarian force defeated at Hohenlinden on 3 December 1800. The 1911 French Revolutionary Wars article says the young archduke John had taken command and ordered a general advance, and that Moreau then struck at Hohenlinden. The style of Austria, the age, and Bavaria are not in that article, so the life uses Archduke John.',
+  bio: {
+    primary: 'Archduke John led the Austrians whom Moreau’s French army defeated at Hohenlinden on 3 December 1800.',
+    secondary: 'Archduke John commanded the Austrian army that met Moreau at Hohenlinden in Germany. On 3 December 1800 the French defeated the force he led. An armistice followed the battle and the War of the Second Coalition ended. His part was command of the side that lost the field and saw that war close. The longer style of his title is left out of this life. The date is that December day.',
+    university: 'Archduke John is the Austrian commander who fought Moreau at Hohenlinden on 3 December 1800 and lost. He led the army that received the French attack, and those troops did not hold the result of the day. An armistice followed, ending the War of the Second Coalition. The longer territorial style is left out of this life. No strength of his army is stored. What remains is his conduct of the Austrians at Hohenlinden and the defeat that closed both the battle and that coalition war. The date is that December day alone.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Hohenlinden', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const lodi1796: EraEvent = {
+  id: 'lodi_1796',
+  date: '1796-05-10',
+  precision: 'day',
+  title: 'Battle of Lodi',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['France', 'Austria'],
+  figures: ['napoleon_bonaparte'],
+  note: 'Wikipedia dates the battle Tuesday 10 May 1796 at Lodi in Lombardy, now in Italy, between French forces under Napoleon Bonaparte and an Austrian rear guard commanded by Karl Philipp Sebottendorf, and calls the result a French victory after the storming of the bridge over the Adda. It also says the bulk of the Austrian army escaped and that the fight was not a decisive destruction of that army. The 1911 Lodi article says that on the 10th of May 1796 the battle of Lodi was fought between the Austrians and Napoleon, and that it made him master of Lombardy. Karl, Philipp, and Sebottendorf are not in that article, so the Austrian commander is not named above. Mastery of Lombardy is not the Wikipedia sentence, so the card does not use it. The town lies on the Adda in both accounts. Milan five days later is on the Wikipedia page only. Napoleon already has a life.',
+  mapNote: 'Lodi, on the Adda in Italy, where Napoleon’s French army beat the Austrians on 10 May 1796.',
+  story: {
+    cause: 'Napoleon brought a French army to the Adda town of Lodi.',
+    what: 'On 10 May 1796 his soldiers fought the Austrians there.',
+    consequence: 'The French won that battle beside the river.',
+  },
+  levels: {
+    primary: {
+      cause: 'In May 1796 Napoleon led French troops to Lodi, a town on the Adda in Italy, and found an Austrian force waiting.',
+      what: 'The fight fell on 10 May 1796. Napoleon’s soldiers beat the Austrians at Lodi and forced the passage through the town.',
+      consequence: 'The engagement closed as a French victory. Napoleon’s army was the side that had beaten the Austrians at Lodi.',
+    },
+    secondary: {
+      cause: 'The Italian campaign of 1796 had brought the host Napoleon directed up to Lodi, a town standing on the Adda. An Austrian body was posted to meet him there. He chose to attack rather than halt short of the river. The opening is that decision to force a way through a posted enemy, not a lost patrol on an empty lane. No fresh declaration was required. The war already under way simply came to a head at that town.',
+      what: 'Fighting occupied 10 May 1796 at Lodi. French soldiers under Napoleon assaulted the Austrian position by the Adda and carried the contest through the town. The opposing troops did not keep the advantage once the passage had been forced. No strength is copied, and no neighbouring hamlet is added. The course of the date is the French success at Lodi and the failure of the Austrian stand.',
+      consequence: 'When the day closed, the Austrian body had been beaten and the passage at Lodi stayed with the French. Napoleon’s host was the side that won the fight. The Austrians did not reverse that result on the field. Later miles toward Milan belong to other dates. What 10 May 1796 settled is a French victory at Lodi over the Austrian force that had tried to hold the town.',
+    },
+    university: {
+      cause: 'By 10 May 1796 Napoleon had gathered a French army and turned it toward a fight at Lodi on the Adda, in Italy. An Austrian force was ready to receive the blow. Accepting battle at that town, rather than slipping past the river, is the choice that produced the engagement. No separate conflict was declared that morning. The armies already committed to the Italian season simply fought where the pursuit and the covering force had met. The wider war was already open. This day did not invent a new one.',
+      what: 'The business at Lodi on 10 May 1796 was a battle the French won. Napoleon sent his men against the Austrian post, and the defence could not keep the passage. Assault after the opening contact carried the town. He remained the commander named for the winning side. Particular battalions and any count of the fallen stay out. The work preserved is the defeat of that Austrian force at Lodi and the French hold on the result through the date.',
+      consequence: 'Victory at Lodi left Napoleon’s army the side that had won, and it cost the Austrians the stand they had made by the Adda. The men who had tried to bar the passage did not remain in possession when the fighting stopped. A longer chase belongs to the days after. The consequence kept for 10 May 1796 is the French victory at Lodi and the failure of that Austrian defence. The day turned a posted stand into a lost field beside the river.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lodi', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lodi', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const tourcoing1794: EraEvent = {
+  id: 'tourcoing_1794',
+  date: '1794',
+  precision: 'year',
+  title: 'Battle of Tourcoing',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Austria'],
+  figures: ['souham', 'moreau'],
+  note: 'Wikipedia dates the battle 17–18 May 1794 near Tourcoing, north of Lille, and says Joseph Souham, with Jean Victor Marie Moreau, directed a Republican French army that defeated a Coalition attack. The 1911 Tourcoing article says that in 1794 the Republican army under Generals Moreau and Souham gained a decisive victory over the Austrians. May, the 17th, and the 18th are not in that article, so the card keeps 1794. Joseph and Jean Victor Marie are not in the 1911 sentence, so the lives use Souham and Moreau. The duke of York is named in the longer 1911 campaign account and on the Wikipedia page, but not in the Tourcoing town article, so no British life is filed. Lille is the neighbouring city, not a second stage of a march.',
+  mapNote: 'Tourcoing, near Lille in northern France, where Souham and Moreau defeated the Austrians in 1794.',
+  story: {
+    cause: 'Souham and Moreau led a French army at Tourcoing.',
+    what: 'In 1794 they fought an Austrian force near Lille.',
+    consequence: 'The French won, and the Austrians lost the field.',
+  },
+  levels: {
+    primary: {
+      cause: 'In 1794 Souham and Moreau commanded a Republican army at Tourcoing, a town in northern France a short way from Lille.',
+      what: 'The battle of that year went to the French. Souham and Moreau defeated the Austrians who had come against Tourcoing.',
+      consequence: 'Tourcoing ended as a French success. The Austrian attack failed, and the Republican army kept the field.',
+    },
+    secondary: {
+      cause: 'The campaign of 1794 had brought a Republican host under Souham and Moreau to Tourcoing, close by Lille in the north of France. An Austrian force came against that town. The generals accepted the collision rather than give up the place. The opening is that decision to stand and strike, not a chance meeting of foragers. No fresh declaration was required. The war already under way simply came to a head at Tourcoing.',
+      what: 'Fighting in 1794 filled the ground at Tourcoing. Soldiers of the Republican army, directed by Souham and Moreau, met the Austrian attack and carried the contest through. The opposing troops did not keep the advantage once the French counterstroke had told. No strength is copied, and no clock hour of the first shot is kept. The course of the year is the French success at Tourcoing and the failure of the Austrian onset.',
+      consequence: 'When the fighting closed, the Austrian body had been beaten and Tourcoing stayed with the French. Souham and Moreau were the commanders of the side that won. The Austrians did not reverse that result on the field. Later miles beyond Lille belong to other dates. What 1794 settled is a French victory at Tourcoing over the Austrian force that had attacked the town.',
+    },
+    university: {
+      cause: 'In 1794 Souham and Moreau had a Republican army at Tourcoing, north of Lille, and an Austrian force was ready to attack it. Accepting battle there, rather than slipping away from the town, is the choice that produced the engagement. The two generals shared the French direction of the day. No separate conflict was declared that season. The armies already committed to the Flanders fighting simply met where the attack and the covering host had come together. The wider war was already open. This collision did not invent a new one.',
+      what: 'The business at Tourcoing in 1794 was a battle the Republican army won. Souham and Moreau sent their men against the Austrian attack, and the defence of the French position held until the advantage lay with them. The Austrians could not turn the day back once the counterstroke had run. Particular battalions and any count of the fallen stay out. The work preserved is the defeat of that Austrian attack at Tourcoing and the French hold on the field through the year.',
+      consequence: 'Victory at Tourcoing left Souham and Moreau’s army the side that had won, and it sent the Austrian attack off the ground. The force that had come against the town did not remain in possession when the fighting stopped. A pursuit is not the result kept here. Lille stayed the neighbouring city, not a second stage of the action. The consequence kept for 1794 is the French victory at Tourcoing and the failure of the Austrian attack that closed the day.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Tourcoing', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tourcoing', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const souham: EraFigure = {
+  id: 'souham',
+  name: 'Souham',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia styles him Joseph Souham, the general who directed the Republican French army at Tourcoing. The 1911 Tourcoing article names Generals Moreau and Souham for the victory of 1794. Joseph is not in that article, so the life uses Souham.',
+  bio: {
+    primary: 'Souham commanded the Republican army, with Moreau, that defeated the Austrians at Tourcoing in 1794.',
+    secondary: 'Souham directed the Republican army at Tourcoing in 1794, with Moreau beside him in the command. The town lies near Lille in northern France. An Austrian force attacked, and the French army defeated it. His share was command of the winning side. The longer personal name is left out of this life. What remains is that victory over the Austrians.',
+    university: 'Souham is the French commander whose Republican army, with Moreau, won at Tourcoing in 1794. He met an Austrian attack near Lille and held the ground until the day turned in his favour. The Austrians left the field they had tried to take. No table of battalions is adopted, and the longer form of his name is omitted because it is not shared. What remains is his conduct of the French army at Tourcoing, and the victory that sent the Austrian force off the ground. The year is 1794 alone. Later campaigns sit outside this life.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Tourcoing', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tourcoing', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const hohenlinden1800Place: EraLine = {
+  id: 'hohenlinden_1800_place',
+  name: 'Hohenlinden',
+  from: '1800-12-03',
+  to: '1800-12-03',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 3 December 1800 Moreau’s French army defeated Archduke John’s Austrians at Hohenlinden, and an armistice followed.',
+  waypoints: [{ name: 'Hohenlinden', lat: 48.1572696, lng: 11.9966653 }],
+  sources: hohenlinden1800.sources,
+};
+
+export const hohenlinden1800Links: EraLink[] = [
+  { lineId: 'hohenlinden_1800_place', eventId: 'hohenlinden_1800', at: 0 },
+];
+
+export const lodi1796Place: EraLine = {
+  id: 'lodi_1796_place',
+  name: 'Lodi',
+  from: '1796-05-10',
+  to: '1796-05-10',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 10 May 1796 Napoleon’s French army defeated an Austrian force at Lodi on the Adda.',
+  waypoints: [{ name: 'Lodi', lat: 45.3138248, lng: 9.5023941 }],
+  sources: lodi1796.sources,
+};
+
+export const lodi1796Links: EraLink[] = [
+  { lineId: 'lodi_1796_place', eventId: 'lodi_1796', at: 0 },
+];
+
+export const tourcoing1794Place: EraLine = {
+  id: 'tourcoing_1794_place',
+  name: 'Tourcoing',
+  from: '1794',
+  to: '1794',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'In 1794 Souham and Moreau’s Republican army defeated an Austrian force at Tourcoing, near Lille.',
+  waypoints: [{ name: 'Tourcoing', lat: 50.7235038, lng: 3.1605714 }],
+  sources: tourcoing1794.sources,
+};
+
+export const tourcoing1794Links: EraLink[] = [
+  { lineId: 'tourcoing_1794_place', eventId: 'tourcoing_1794', at: 0 },
+];
