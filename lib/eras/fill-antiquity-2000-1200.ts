@@ -899,7 +899,7 @@ export const kaneshKarum: EraEvent = {
   countries: ['Anatolia', 'Assur'],
   figures: [],
   note: 'Neither account gives one founding year, so the card keeps a date inside both ranges. Wikipedia dates the tablet level to approximately 1945 to 1835 BCE and, on another line, to 1974 to 1836 BC; the other account begins this occupation c. 1920 to 1850 BCE and ends it in a fire about 1740 BCE. They also disagree on the bargain itself: one says the traders stored goods without paying taxes, the other that the local rulers were the ones to whom taxes were paid. Both name the same mound and the same quarter, and both make it private business paper rather than royal monument.',
-  mapNote: 'Kültepe, the mound of ancient Kaneš (Kanesh, Neša), about twenty kilometres north-east of Kayseri on the central Anatolian plateau. The archive comes from the karum quarter below the mound, not from the palace buildings on top of it.',
+  mapNote: 'Assyrian merchants left Ashur and settled the karum at Kaneš, the mound of Kültepe near Kayseri, where their letters were buried.',
   levels: {
     primary: {
       cause: 'Assyrian traders from Ashur wanted the metals of Anatolia, so they bargained with local rulers for ground outside the town walls where they could store tin and textiles.',
@@ -926,13 +926,17 @@ export const kaneshKarum: EraEvent = {
 
 export const kaneshKarumPlace: EraLine = {
   id: 'kanesh_karum_place',
-  name: 'Kanes',
+  name: 'Ashur to Kanesh',
   from: '-1920',
   to: '-1920',
   domain: 'land',
-  mover: 'Kanesh',
-  summary: 'Around 1920 BC merchant families from Ashur moved into the karum quarter at Kaneš, today’s Kultepe near Kayseri, and kept their accounts on clay tablets.',
-  waypoints: [{ name: 'Kanes', lat: 38.850645, lng: 35.6346376 }],
+  routeKind: 'march',
+  mover: 'Assur',
+  summary: 'Around 1920 BC merchant families left Ashur and settled in the karum at Kaneš, today’s Kültepe near Kayseri.',
+  waypoints: [
+    { name: 'Ashur', lat: 35.4548366, lng: 43.2607784 },
+    { name: 'Kanes', lat: 38.850645, lng: 35.6346376 },
+  ],
   sources: kaneshKarum.sources,
 };
 
@@ -1846,6 +1850,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'kanesh_karum_place', eventId: 'kanesh_karum', at: 0 },
+  { lineId: 'kanesh_karum_place', eventId: 'kanesh_karum', at: 1 },
   { lineId: 'anitta_hattusa_place', eventId: 'anitta_hattusa_1700', at: 0 },
   { lineId: 'hammurabi_larsa_place', eventId: 'hammurabi_larsa', at: 0 },
   { lineId: 'hammurabi_mari_place', eventId: 'hammurabi_mari', at: 0 },
