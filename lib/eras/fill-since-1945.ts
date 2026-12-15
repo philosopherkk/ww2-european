@@ -5075,6 +5075,154 @@ export const kherson2022: EraEvent = {
   ],
 };
 
+export const u2Incident1960: EraEvent = {
+  id: 'u2_1960',
+  date: '1960-05-01',
+  precision: 'day',
+  title: 'An American U-2 is shot down',
+  kind: 'battle',
+  fronts: ['eastern_europe'],
+  countries: ['United States', 'Soviet Union'],
+  figures: ['francis_gary_powers'],
+  note: 'History.com dates the loss to 1 May 1960 and says Francis Gary Powers was shot down and captured over the Soviet Union, and that a summit with Khrushchev later that month collapsed in Paris. The Office of the Historian dates the same day and says the pilot was shot down in Soviet airspace, then names a place as near the city of Sverdlovsk Oblast. Wikipedia’s opening says the aircraft was shot down in Sverdlovsk, and elsewhere on that page the place is near Aramil and near Kosulino. Those place-names are not one town, and History.com names none, so no coordinate is copied. Eisenhower and Khrushchev already have lives. A release in 1962 is on the History.com page only.',
+  mapNote: 'The Soviet Union, where an American U-2 flown by Francis Gary Powers was shot down on 1 May 1960.',
+  story: {
+    cause: 'Secret American aircraft were photographing sites inside the Soviet Union.',
+    what: 'On 1 May 1960 Soviet forces shot down Powers’s U-2.',
+    consequence: 'Powers was captured, and the Paris summit then collapsed.',
+  },
+  levels: {
+    primary: {
+      cause: 'For years Washington had sent lone reconnaissance jets across Soviet territory, hoping cameras would reveal bases Moscow kept hidden.',
+      what: 'On 1 May 1960 Francis Gary Powers was in one of those jets when it was hit, and he came down alive inside the Soviet Union.',
+      consequence: 'Soviet leaders then produced the pilot, and the Paris gathering of Eisenhower and Khrushchev broke up.',
+    },
+    secondary: {
+      cause: 'Spying from above had already become a standing practice between the nuclear rivals. Special aircraft, able to cruise where ordinary guns could not reach, crossed the frontier to photograph airfields and rocket grounds. The state being photographed had detected earlier passes and was hunting a way to bring one machine down. What that hunt still lacked was a living crewman and wreckage clear enough to show the world.',
+      what: 'The proof arrived on the opening day of May 1960. Francis Gary Powers was steering the intruder when a missile struck it. He left by parachute and was taken alive. Enough of the machine remained that officials could not pass the loss off as a harmless weather flight that had simply strayed.',
+      consequence: 'Once the prisoner and the pieces were public, a conference arranged in Paris could not go on. Eisenhower was to have met Khrushchev there. The Soviet chairman denounced the intrusion, and the session ended. The airman remained in custody after the meeting failed.',
+    },
+    university: {
+      cause: 'No sudden quarrel is required to explain why an American pilot was still crossing that frontier in the spring of 1960. The habit was years old, fed by worry that the other nuclear arsenal was being concealed. Craft able to fly beyond the reach of early guns had made each pass look inexpensive. The danger, always, was that one man would live and that the debris would be recognisable. The May flight is the pass on which that danger arrived.',
+      what: 'Francis Gary Powers was the man in the cockpit on 1 May 1960. A weapon from the ground destroyed the aircraft while it was over Soviet territory. He came out by parachute, landed alive, and was seized. Because both the man and identifiable pieces survived, a story that the missing flight had been gathering weather could not be kept. The date is that May day. The deed is the destruction of the aircraft and the seizure of its pilot.',
+      consequence: 'Displaying the survivor turned a secret programme into a public humiliation. A meeting already fixed in Paris, meant to ease the argument between Washington and Moscow, did not survive the exposure. The chairman who held the pilot attacked the intrusions. Talks stopped. The airman stayed a prisoner. The political price of the shoot-down was a conference that failed.',
+    },
+  },
+  sources: [
+    { url: 'https://www.history.com/this-day-in-history/may-1/american-u-2-spy-plane-shot-down', publisher: 'History.com' },
+    { url: 'https://history.state.gov/milestones/1953-1960/u2-incident', publisher: 'Office of the Historian' },
+    { url: 'https://en.wikipedia.org/wiki/1960_U-2_incident', publisher: 'Wikipedia' },
+  ],
+};
+
+export const francisGaryPowers: EraFigure = {
+  id: 'francis_gary_powers',
+  name: 'Francis Gary Powers',
+  role: 'pilot',
+  country: 'United States',
+  allegiance: 'United States',
+  note: 'History.com calls him Francis Gary Powers, the pilot shot down and captured on a spying mission over the Soviet Union on 1 May 1960. The Office of the Historian titles the episode as his capture and says he ejected, parachuted, and was held. A release in 1962 is on the History.com page only, so the life stops at the shoot-down and the capture.',
+  bio: {
+    primary: 'Francis Gary Powers was the American pilot shot down over the Soviet Union on 1 May 1960, and he was captured after leaving the aircraft.',
+    secondary: 'Powers was at the controls of a U-2 on a photographic run when Soviet forces destroyed that aircraft on 1 May 1960. He parachuted and was taken prisoner, so the flight could not be hidden. His capture, together with the wreck, gave Moscow proof that the United States had been spying from the air. The day ends with him a prisoner.',
+    university: 'The man named here is the pilot, not the presidents who later quarrelled about his aircraft. On 1 May 1960 Francis Gary Powers was flying a U-2 on a secret photographic mission when the plane was shot down inside the Soviet Union. He survived the descent and was taken prisoner. Because he lived, and because pieces of the machine were recovered, Washington could not keep a claim that a weather flight had simply gone missing. His name belongs to the shoot-down and to the capture that followed it. He was the pilot in the aircraft, and he was a prisoner when that day ended.',
+  },
+  sources: u2Incident1960.sources,
+};
+
+export const eagleClaw1980: EraEvent = {
+  id: 'eagle_claw_1980',
+  date: '1980-04-24',
+  precision: 'day',
+  title: 'The Tehran rescue mission fails',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['United States', 'Iran'],
+  figures: ['jimmy_carter'],
+  note: 'History.com dates the attempt to 24 April 1980, says 52 hostages were held in Tehran, and says eight servicemen died and none of the hostages were freed. It says three of eight helicopters failed and that a helicopter then hit a transport aircraft at a staging area in Iran. Wikipedia dates the attempt to 24 April 1980, says 52 embassy staff were held, and places the first staging ground at Desert One near Tabas, where eight helicopters were sent and five arrived fit to fly. Its summary line counts eight American servicemen killed. Tabas, Desert One, and the collision are not shared as one sentence, so no coordinate is copied. The next day’s press conference is on the History.com page only.',
+  mapNote: 'Iran, where a United States attempt to free hostages held in Tehran failed on 24 April 1980.',
+  story: {
+    cause: 'Fifty-two American hostages were still held in Tehran.',
+    what: 'On 24 April 1980 a rescue mission there was abandoned.',
+    consequence: 'Eight servicemen died, and no captive was freed.',
+  },
+  levels: {
+    primary: {
+      cause: 'Months of talks had failed to free the Americans seized at the embassy in the Iranian capital.',
+      what: 'President Jimmy Carter sent a military party to bring them out, and on 24 April 1980 that party was halted inside Iran.',
+      consequence: 'Eight Americans were killed in Iran, and the captives remained in Tehran.',
+    },
+    secondary: {
+      cause: 'Half a year had passed since militants took the embassy, and diplomacy had not brought the captives home. Fifty-two of them were still in the capital. The president who had tried appeals now turned to soldiers. A raid was the instrument he chose for getting those people out.',
+      what: 'The raid went forward on 24 April 1980. Helicopters bound for the capital failed before an assault on the embassy could begin, and the effort was called off at a staging ground inside Iran. Eight servicemen were killed. The embassy itself was never reached.',
+      consequence: 'No hostage left Tehran because of that night. The men who had been sent to fetch them did not bring anyone out, and the captives stayed where they were. The failure sat with the president who had ordered the attempt. Release of the embassy staff did not come from this raid.',
+    },
+    university: {
+      cause: 'The people this operation was built to recover had already spent months as prisoners in the Iranian capital. Appeals to the government holding them had produced nothing. Fifty-two remained. Jimmy Carter, who had exhausted those appeals, authorised a military rescue as a final throw. The cause is that stalled captivity, and the decision to answer it with troops rather than with another round of messages.',
+      what: 'On 24 April 1980 the rescue force tried to reach the capital and did not. Aircraft that were supposed to carry the soldiers failed, and the plan was stopped at a staging ground inside Iran before anyone reached the embassy. Eight servicemen were killed. The city where the prisoners sat was never entered by the rescue party.',
+      consequence: 'The night changed nothing about who held the embassy staff. They were still prisoners when the attempt ended. Eight Americans were dead, and the president who had ordered the mission bore that failure. A later freedom for the captives belongs to another date. What 24 April produced was a rescue that stopped short, with graves and with no one brought home.',
+    },
+  },
+  sources: [
+    { url: 'https://www.history.com/this-day-in-history/april-24/hostage-rescue-mission-ends-in-disaster', publisher: 'History.com' },
+    { url: 'https://en.wikipedia.org/wiki/Operation_Eagle_Claw', publisher: 'Wikipedia' },
+  ],
+};
+
+export const jimmyCarter: EraFigure = {
+  id: 'jimmy_carter',
+  name: 'Jimmy Carter',
+  role: 'president',
+  country: 'United States',
+  allegiance: 'United States',
+  note: 'History.com says President Jimmy Carter ordered the 24 April 1980 mission after diplomacy failed, and that eight servicemen died with no hostages rescued. Wikipedia says the attempt was ordered by President Jimmy Carter to rescue 52 embassy staff seized in Tehran. The life keeps the order, the day, and the failure. A press conference the next day is on the History.com page only.',
+  bio: {
+    primary: 'Jimmy Carter, president of the United States, ordered the 24 April 1980 attempt to rescue hostages held in Tehran, and that attempt failed.',
+    secondary: 'Carter was the president who, after months of failed appeals, sent soldiers to free fifty-two Americans still held in the Iranian capital. On 24 April 1980 the attempt was halted before it reached them. Eight servicemen died, and no captive was brought out. His part is the order that launched the raid, and the failure of that night.',
+    university: 'Carter’s place on this day is the decision to try a rescue. He was president while fifty-two embassy staff remained prisoners in Tehran, and talks had not freed them. He ordered a military mission to bring them out. On 24 April 1980 that mission stopped inside Iran, eight Americans were killed, and the prisoners stayed in the capital. The order and the unsuccessful night attach his name to 24 April. He had chosen soldiers after messages had failed, and the soldiers did not bring the captives home.',
+  },
+  sources: eagleClaw1980.sources,
+};
+
+export const nairobi1998: EraEvent = {
+  id: 'nairobi_1998',
+  date: '1998-08-07',
+  precision: 'day',
+  title: 'Truck bombs strike two American embassies',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['United States', 'Kenya', 'Tanzania'],
+  figures: [],
+  note: 'History.com times the Nairobi blast at 10:30 a.m. on 7 August 1998 and says a second truck bomb followed minutes later in Dar es Salaam, killing 224 people, including 12 Americans, and wounding more than 4,500. It says the United States accused Osama bin Laden of masterminding the attacks, and that on 20 August Bill Clinton ordered cruise missiles against camps in Afghanistan and a plant in Sudan. Wikipedia dates the attacks to 7 August 1998, says more than 220 people were killed in nearly simultaneous truck bombs at the embassies in Dar es Salaam and Nairobi, and says Clinton ordered Operation Infinite Reach on 20 August. The toll, the wounded, the camps, the plant, and the operation’s name are not worded alike, so the account keeps the two embassies, the day, and a military reply ordered on 20 August. Bin Laden already has a life. The two blasts were separate and simultaneous, so no line joins the cities.',
+  mapNote: 'Nairobi, where a truck bomb exploded outside the United States embassy on 7 August 1998, minutes before another bomb in Dar es Salaam.',
+  story: {
+    cause: 'The United States kept embassies in two East African capitals.',
+    what: 'On 7 August 1998 truck bombs exploded at both of them.',
+    consequence: 'Nairobi and Dar es Salaam were both struck that morning.',
+  },
+  levels: {
+    primary: {
+      cause: 'American diplomatic posts in Kenya and Tanzania stood in crowded cities, close to streets any lorry could enter.',
+      what: 'On 7 August 1998 a bomb wrecked the embassy in Nairobi, and minutes later another wrecked the embassy in Dar es Salaam.',
+      consequence: 'Large numbers of people died in the two blasts, and on 20 August Bill Clinton ordered a military reply.',
+    },
+    secondary: {
+      cause: 'The missions were not forts on a hill. They were embassies set among ordinary streets in Nairobi and in Dar es Salaam, where traffic came up to the walls. That exposure is what a truck full of explosives could use. Each building could be hit where it stood, without an army marching from one capital to the other.',
+      what: 'The morning was 7 August 1998. A lorry bomb went off outside the American embassy in the Kenyan capital. Within minutes a second lorry bomb went off outside the American embassy in the Tanzanian capital. The two explosions belonged to one plan, carried out in two cities at the same hour.',
+      consequence: 'Both compounds were shattered, and the dead were many. On 20 August President Bill Clinton ordered armed force used in reply. The morning of 7 August had already done its work. The two embassies lay in ruins, in Nairobi and in Dar es Salaam.',
+    },
+    university: {
+      cause: 'An embassy in a busy capital is a political target that does not require a battlefield. The United States kept such posts in Kenya and in Tanzania, each of them beside public roads. Anyone who could drive a loaded lorry up to the wall could strike the mission without first seizing a town. That is the opening the August attacks used. No siege and no landing were needed, because the buildings were already inside the cities.',
+      what: 'On 7 August 1998 those lorries arrived. One detonated at the embassy in Nairobi. Minutes afterwards another detonated at the embassy in Dar es Salaam. The interval was minutes. Residents and staff in both capitals were caught by blasts aimed at the American compounds. The operation was two bombs in two countries on one morning, and neither city was occupied afterwards.',
+      consequence: 'The political answer came later in the same month. On 20 August President Bill Clinton ordered a military strike in return. The result attached to 7 August is the ruin of the two embassies and the deaths in Nairobi and in Dar es Salaam. Those were bombs in two capitals on one morning. No army stayed behind to hold either city after the blasts.',
+    },
+  },
+  sources: [
+    { url: 'https://www.history.com/this-day-in-history/august-7/u-s-embassies-in-east-africa-bombed', publisher: 'History.com' },
+    { url: 'https://en.wikipedia.org/wiki/1998_United_States_embassy_bombings', publisher: 'Wikipedia' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -6607,6 +6755,24 @@ const kherson2022PlaceLinks: EraLink[] = [
   { lineId: 'kherson_2022_place', eventId: 'kherson_2022', at: 0 },
 ];
 
+
+const nairobi1998Place: EraLine = {
+  id: 'nairobi_1998_place',
+  name: 'Nairobi',
+  from: '1998-08-07',
+  to: '1998-08-07',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Bombers',
+  summary: 'On 7 August 1998 a truck bomb exploded outside the United States embassy in Nairobi.',
+  waypoints: [{ name: 'Nairobi', lat: -1.2890006, lng: 36.8172812 }],
+  sources: nairobi1998.sources,
+};
+
+const nairobi1998PlaceLinks: EraLink[] = [
+  { lineId: 'nairobi_1998_place', eventId: 'nairobi_1998', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -6669,6 +6835,7 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   telAviv1995Place,
   mariupol2022Place,
   kherson2022Place,
+  nairobi1998Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -6732,6 +6899,7 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...telAviv1995PlaceLinks,
   ...mariupol2022PlaceLinks,
   ...kherson2022PlaceLinks,
+  ...nairobi1998PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
