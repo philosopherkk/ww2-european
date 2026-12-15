@@ -7015,3 +7015,244 @@ export const maloyaroslavets1812Place: EraLine = {
 export const maloyaroslavets1812Links: EraLink[] = [
   { lineId: 'maloyaroslavets_1812_place', eventId: 'maloyaroslavets_1812', at: 0 },
 ];
+
+export const jemappes1792: EraEvent = {
+  id: 'jemappes_1792',
+  date: '1792-11-06',
+  precision: 'day',
+  title: 'Battle of Jemappes',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Austria'],
+  figures: ['dumouriez', 'clerfayt'],
+  note: 'Wikipedia dates the battle 6 November 1792 near the town of Jemappes in Hainaut, in the Austrian Netherlands, now Belgium, near Mons, and calls it a French victory over a substantially smaller Austrian army. It names General Charles François Dumouriez against Field Marshal Duke Albert of Saxe-Teschen and François de Croix, Count of Clerfayt. The 1911 Jemappes article calls the place a town in Hainaut, Belgium, near Mons, and says Dumouriez, at the head of the French Revolutionary Army, defeated the Austrian army, which was greatly outnumbered, under the duke of Saxe-Teschen and Clerfayt on the 6th of November 1792. Albert, the style Count, and the personal name François de Croix are not in that article, so the duke is not given a life and Clerfayt is filed by the shared surname. Charles François is not in the 1911 sentence, so the French life uses Dumouriez.',
+  mapNote: 'Jemappes, near Mons in Hainaut, where Dumouriez’s French army defeated the Austrians on 6 November 1792.',
+  story: {
+    cause: 'Dumouriez brought a French army to Jemappes, near Mons.',
+    what: 'On 6 November 1792 his men defeated the Austrian army there.',
+    consequence: 'The Austrians lost the fight, and the French held Jemappes.',
+  },
+  levels: {
+    primary: {
+      cause: 'French soldiers under Dumouriez reached the Hainaut town of Jemappes, a short distance from Mons, and found a smaller Austrian force waiting.',
+      what: 'The engagement fell on 6 November 1792. Those French soldiers beat the Austrians at Jemappes, where Clerfayt stood with the duke of Saxe-Teschen.',
+      consequence: 'Jemappes ended as a French success. The smaller Austrian army did not keep the town, and Dumouriez’s men were the side left in possession.',
+    },
+    secondary: {
+      cause: 'Early in November 1792 the host Dumouriez directed had come into Hainaut and drawn up toward Mons. Jemappes was the town in front of that approach. An Austrian body, lesser in size than the French host, had taken ground there under the duke of Saxe-Teschen, and Clerfayt was named beside that duke. The collision was a pitched fight for the town, not a chance meeting of foragers. Arrival before a posted enemy is what opened the day.',
+      what: 'Fighting occupied 6 November 1792 at Jemappes. Dumouriez’s soldiers attacked the Austrian position and carried the contest through. Clerfayt and the duke of Saxe-Teschen were the Austrian leaders who received that attack. No roll of guns is copied, and no clock hour of the first shot is kept. The course of the date is the French assault on the smaller Austrian body and the struggle at the town.',
+      consequence: 'When the day closed, the Austrian body had been beaten and Jemappes stayed with the French. Dumouriez’s host was the side that held the place. The duke of Saxe-Teschen and Clerfayt did not reverse that result on the field. Later miles beyond Mons belong to other dates. What 6 November 1792 settled is a French victory at Jemappes over the smaller Austrian army.',
+    },
+    university: {
+      cause: 'The November advance of 1792 brought Dumouriez and a French army into Hainaut, up to the neighbourhood of Mons, and against an Austrian army standing at Jemappes. That Austrian army was the smaller host. Its leaders for the stand were the duke of Saxe-Teschen and Clerfayt. Accepting battle there, rather than halting short of the town, is the decision that produced the engagement. No fresh war was declared for the morning. The armies already in motion simply met on ground the French approach had reached.',
+      what: 'Combat on 6 November 1792 filled Jemappes. French troops under Dumouriez struck the Austrian post and found it willing to fight, then gained the advantage. The duke of Saxe-Teschen and Clerfayt remained the names attached to the side that received the blow. Particular battalions and any count of prisoners stay out. The action preserved is the defeat of that smaller Austrian army at the Hainaut town on that November day.',
+      consequence: 'A French victory at Jemappes did not, by itself, write the last line of the season, but it fixed the town as ground the Austrians had lost. Dumouriez’s army was the force left in possession. The duke of Saxe-Teschen and Clerfayt had not held the field. Movement after 6 November 1792 belongs to later days. The result kept for this date is the beating of the smaller Austrian army at Jemappes and the French hold on that town. The day turned a posted stand into a lost field.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Jemappes', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jemappes', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const dumouriez: EraFigure = {
+  id: 'dumouriez',
+  name: 'Dumouriez',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'The 1911 Jemappes article and the Wikipedia battle page share the surname Dumouriez for the French commander who won on 6 November 1792. Charles François is on the Wikipedia page only. The same surname is the defeated French commander at Neerwinden on 18 March 1793 in the Wikipedia Neerwinden page and in the 1911 French Revolutionary Wars article.',
+  bio: {
+    primary: 'Dumouriez commanded the French army that defeated the Austrians at Jemappes on 6 November 1792, and he was defeated at Neerwinden on 18 March 1793.',
+    secondary: 'Dumouriez led the French host that beat a smaller Austrian army at Jemappes, near Mons, on 6 November 1792. Clerfayt was among the Austrian commanders opposite him that day. The following March he attacked again, at Neerwinden, and on 18 March 1793 that attack failed. He conceded the defeat, and the army he had brought there retreated. The life is those two commands, a victory and then a loss.',
+    university: 'Dumouriez is the French commander who won at Jemappes and lost at Neerwinden. On 6 November 1792 his army defeated the smaller Austrian force at the Hainaut town near Mons, where the duke of Saxe-Teschen and Clerfayt stood on the other side. On 18 March 1793 he attacked at Neerwinden and was beaten, after which his men retreated. The longer personal names are left out of this life. What remains is his conduct of the French army at those two battles, first as the victor and then as the general who conceded a defeat.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Jemappes', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Neerwinden_(1793)', publisher: 'Wikipedia' },
+  ],
+};
+
+export const clerfayt: EraFigure = {
+  id: 'clerfayt',
+  name: 'Clerfayt',
+  role: 'commander',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'Wikipedia names François de Croix, Count of Clerfayt, as second-in-command of the Austrian army at Jemappes. The 1911 Jemappes article names Clerfayt with the duke of Saxe-Teschen. The personal name and the title Count are not in that article, so the life uses Clerfayt.',
+  bio: {
+    primary: 'Clerfayt was an Austrian commander at Jemappes on 6 November 1792, where Dumouriez’s French army defeated the force he served with.',
+    secondary: 'Clerfayt stood with the duke of Saxe-Teschen over the Austrian army at Jemappes, near Mons in Hainaut. On 6 November 1792 Dumouriez’s French soldiers defeated that army. The Austrian host was the smaller one. Clerfayt’s part was command on the side that lost the town. The longer personal name is left out of this life.',
+    university: 'Clerfayt is named among the Austrian leaders who tried to hold Jemappes against Dumouriez on 6 November 1792. The duke of Saxe-Teschen is named with him. The French army, the larger host, carried the town and left the Austrians beaten. No count of his own battalions is stored, and the longer style of his name is left aside because it is not shared. His part in the war at that Hainaut town is the command that failed to keep the field. The day ended with Jemappes in French hands.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Jemappes', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jemappes', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const neerwinden1793: EraEvent = {
+  id: 'neerwinden_1793',
+  date: '1793-03-18',
+  precision: 'day',
+  title: 'Battle of Neerwinden',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Austria'],
+  figures: ['dumouriez'],
+  note: 'Wikipedia dates the battle 18 March 1793 near Neerwinden and says Charles François Dumouriez attacked a Coalition army commanded by Prince Josias of Saxe-Coburg-Saalfeld, then conceded defeat and withdrew. The 1911 French Revolutionary Wars article says the armies met at Neerwinden on the 18th of March 1793 and that Dumouriez was thoroughly defeated, after which the French forces retreated. Prince Josias of Saxe-Coburg on that page and Prince Josias of Saxe-Coburg-Saalfeld on the other are not the same string, so no opposing life is filed and the prince is not named above. A Dutch contingent is on the Wikipedia page and not in the 1911 sentences on this fight.',
+  mapNote: 'Neerwinden, where Dumouriez’s French army was defeated on 18 March 1793.',
+  story: {
+    cause: 'Dumouriez led a French army to battle at Neerwinden.',
+    what: 'On 18 March 1793 that attack was beaten back.',
+    consequence: 'He conceded defeat, and the French army retreated.',
+  },
+  levels: {
+    primary: {
+      cause: 'In March 1793 Dumouriez took a French army forward and brought it to battle at Neerwinden.',
+      what: 'On 18 March 1793 the attack failed. The opposing army repulsed the French assaults, and Dumouriez conceded defeat.',
+      consequence: 'After that reverse the French army left the field at Neerwinden and drew off in retreat.',
+    },
+    secondary: {
+      cause: 'The spring of 1793 found Dumouriez again at the head of a French army and willing to force a battle. The place where the armies met was Neerwinden. He chose to attack rather than refuse the ground. The opening is that decision to strike a posted enemy, not a lost patrol stumbling into a farm. No fresh declaration was required. The war already under way simply came to a head at that town.',
+      what: 'The engagement fell on 18 March 1793. French soldiers under Dumouriez assaulted the position at Neerwinden and were driven back. The opposing troops held their ground through the day. He then conceded the defeat. No strength is copied, and no neighbouring hamlet is added. The course kept is that failed attack and the admission that the field was lost.',
+      consequence: 'Neerwinden closed as a French defeat. Dumouriez’s army did not remain in possession, and the retreat began once the attack had failed. The opposing force was the side that kept the place. Later miles of that withdrawal belong to other dates. What 18 March 1793 settled is the beating of the French assault and the retreat that followed it.',
+    },
+    university: {
+      cause: 'By the middle of March 1793 Dumouriez had gathered a French army and turned it toward a fight at Neerwinden. The meeting was not an accident of foragers. It was an attack he pressed against troops who were ready to receive it. Choosing that town for the blow, and choosing to deliver the blow rather than fall back before contact, is what produced the engagement of the 18th. The wider war was already open. This morning did not invent a new one.',
+      what: 'The business at Neerwinden on 18 March 1793 was a battle the French did not win. Dumouriez sent his men against the position, and the defence held. Assault after the opening contact failed to carry the place. He conceded defeat when the day had gone against him. No table of losses is stored. The action preserved is the failed French attack at Neerwinden and the defeat he admitted.',
+      consequence: 'Defeat at Neerwinden cost Dumouriez the field and started a retreat. The French army that had attacked did not stay to hold the town. The force that had received the assault remained the side in possession when the fighting stopped. River lines and fortresses named for the withdrawal sit outside this date. The consequence kept for 18 March 1793 is the lost battle and the retreat of the army he had led to it. The day turned an attack into a withdrawal.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Neerwinden_(1793)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const fleurus1794: EraEvent = {
+  id: 'fleurus_1794',
+  date: '1794-06-26',
+  precision: 'day',
+  title: 'Battle of Fleurus',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Austria'],
+  figures: ['jourdan', 'coburg'],
+  note: 'Wikipedia dates the battle 26 June 1794 at Fleurus and says Jean-Baptiste Jourdan’s French army defeated an Austro-Dutch army commanded by Prince Josias of Coburg. The 1911 French Revolutionary Wars article, in the campaign opened for 1794, says that on the 24th of June Coburg had collected men round Charleroi, that the battle of Fleurus was in progress on the 26th with Jourdan’s army still posted, and that Coburg ordered a general retreat. It calls Fleurus a great French victory. Jean-Baptiste is not in that article, so the life uses Jourdan. Prince Josias is not in the 1911 Fleurus sentences, so the allied life uses Coburg. Troop totals differ and are omitted. Charleroi is the fortress in the prelude on both pages, not a second stage of a march.',
+  mapNote: 'Fleurus, where Jourdan’s French army defeated Coburg’s allied force on 26 June 1794.',
+  story: {
+    cause: 'Jourdan’s French army met Coburg’s allies at Fleurus.',
+    what: 'On 26 June 1794 the French won the battle there.',
+    consequence: 'Coburg ordered a retreat, and the field stayed French.',
+  },
+  levels: {
+    primary: {
+      cause: 'In June 1794 Jourdan’s French army stood at Fleurus as Coburg brought an allied force up to fight.',
+      what: 'The battle on 26 June 1794 went to the French. Jourdan’s men defeated the allied force Coburg had brought against them.',
+      consequence: 'Coburg then ordered a retreat. Fleurus remained a French victory, and the allied army left the field.',
+    },
+    secondary: {
+      cause: 'The summer campaign of 1794 had brought Jourdan’s French army and Coburg’s allies into contact around Fleurus. Coburg had gathered men to relieve the fortress of Charleroi and then met the French in that neighbourhood. The collision was a set battle, not a skirmish on a side road. Jourdan accepted the fight with the army he had posted. What opened the day was that decision, on both sides, to contest the ground at Fleurus.',
+      what: 'Fighting occupied 26 June 1794. Jourdan’s soldiers held their ground and beat the allied columns Coburg had sent in. The struggle ran as a full battle, not a brief cannonade. No strength is copied, and no village clock of the afternoon is kept. The course of the date is the French success at Fleurus and the failure of the allied attack.',
+      consequence: 'Coburg gave the order to retreat once the day had turned. His allied force broke off the action and left the field. Jourdan’s army was too spent for a close chase, yet the victory at Fleurus stood. Charleroi stayed the fortress Coburg had come to relieve. What 26 June 1794 settled is a French win and an allied withdrawal.',
+    },
+    university: {
+      cause: 'By the last week of June 1794 the war had set Jourdan’s French army and Coburg’s allied host on a collision course at Fleurus. Coburg’s men had been collected to relieve Charleroi, and the French were posted to meet them. Accepting battle at Fleurus, rather than slipping past the town, is the choice that produced the engagement of the 26th. No separate conflict was declared that morning. The armies already committed to the season simply fought where the relief and the covering force had met.',
+      what: 'The action on 26 June 1794 was a battle in earnest. Allied columns came against the French posts, and Jourdan’s troops answered until the advantage lay with them. Coburg could not turn the day back once the fighting had run against his plan. Particular divisions and any count of the fallen stay out. The work preserved is the defeat of that allied attack at Fleurus and the French hold on the field through the date.',
+      consequence: 'Victory at Fleurus left Jourdan’s army the side that had won, and it sent Coburg’s allies into retreat. The order to break off the action was his, and the men who had attacked did not remain in possession. A pursuit was not pressed home, so the result is the battle itself rather than a long chase. Later retirement toward the Meuse belongs to the days after. The consequence kept for 26 June 1794 is the French victory at Fleurus and the allied retreat that closed it.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Fleurus_(1794)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const jourdan: EraFigure = {
+  id: 'jourdan',
+  name: 'Jourdan',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia styles him Jean-Baptiste Jourdan, commander of the French army at Fleurus on 26 June 1794. The 1911 French Revolutionary Wars article says Jourdan’s army was posted at the battle of Fleurus on the 26th and calls the fight a French victory. Jean-Baptiste is not in that article, so the life uses Jourdan.',
+  bio: {
+    primary: 'Jourdan commanded the French army that defeated Coburg’s allied force at Fleurus on 26 June 1794.',
+    secondary: 'Jourdan directed the French army at Fleurus in the summer of 1794. On 26 June his soldiers defeated the allied force Coburg had brought against them. Coburg then ordered a retreat, and the field remained a French victory. Jourdan’s share was command of the winning side. The longer personal name is left out of this life.',
+    university: 'Jourdan is the French commander whose army won at Fleurus on 26 June 1794. He met Coburg’s allied attack and held the ground until the day turned in his favour. Coburg ordered the retreat that closed the battle. No table of battalions is adopted, and the longer form of Jourdan’s name is omitted because it is not shared. What remains is his conduct of the French army at Fleurus, and the victory that sent the allied force off the field. The date is that June day alone.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Fleurus_(1794)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const coburg: EraFigure = {
+  id: 'coburg',
+  name: 'Coburg',
+  role: 'commander',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'Wikipedia styles the allied commander at Fleurus Prince Josias of Coburg. The 1911 French Revolutionary Wars article says Coburg collected men round Charleroi and ordered a general retreat from the battle of Fleurus. Josias is not in those sentences, so the life uses Coburg.',
+  bio: {
+    primary: 'Coburg commanded the allied force that Jourdan’s French army defeated at Fleurus on 26 June 1794, and he ordered the retreat.',
+    secondary: 'Coburg brought an allied force against Jourdan’s French army at Fleurus. He had gathered men for the relief of Charleroi and then fought on 26 June 1794. The day went against him. He ordered a general retreat, and his men left the field. His part was command of the side that lost Fleurus and drew off.',
+    university: 'Coburg is the allied commander who attacked at Fleurus on 26 June 1794 and then ordered his army away. Jourdan’s French troops held the field and won the battle. The retreat was Coburg’s order, given when the action had turned. The longer personal name is left out of this life. No strength of his columns is stored. What remains is his conduct of the allied attack at Fleurus and the withdrawal that closed the day. The French victory stands as the result of that command.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Fleurus_(1794)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const jemappes1792Place: EraLine = {
+  id: 'jemappes_1792_place',
+  name: 'Jemappes',
+  from: '1792-11-06',
+  to: '1792-11-06',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 6 November 1792 Dumouriez’s French army defeated an Austrian army at Jemappes, near Mons.',
+  waypoints: [{ name: 'Jemappes', lat: 50.4484220, lng: 3.8894392 }],
+  sources: jemappes1792.sources,
+};
+
+export const jemappes1792Links: EraLink[] = [
+  { lineId: 'jemappes_1792_place', eventId: 'jemappes_1792', at: 0 },
+];
+
+export const neerwinden1793Place: EraLine = {
+  id: 'neerwinden_1793_place',
+  name: 'Neerwinden',
+  from: '1793-03-18',
+  to: '1793-03-18',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 18 March 1793 Dumouriez’s French army was defeated at Neerwinden.',
+  waypoints: [{ name: 'Neerwinden', lat: 50.7657460, lng: 5.0368679 }],
+  sources: neerwinden1793.sources,
+};
+
+export const neerwinden1793Links: EraLink[] = [
+  { lineId: 'neerwinden_1793_place', eventId: 'neerwinden_1793', at: 0 },
+];
+
+export const fleurus1794Place: EraLine = {
+  id: 'fleurus_1794_place',
+  name: 'Fleurus',
+  from: '1794-06-26',
+  to: '1794-06-26',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 26 June 1794 Jourdan’s French army defeated Coburg’s allied force at Fleurus.',
+  waypoints: [{ name: 'Fleurus', lat: 50.4829440, lng: 4.5496990 }],
+  sources: fleurus1794.sources,
+};
+
+export const fleurus1794Links: EraLink[] = [
+  { lineId: 'fleurus_1794_place', eventId: 'fleurus_1794', at: 0 },
+];

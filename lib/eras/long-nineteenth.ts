@@ -353,6 +353,19 @@ import {
   maloyaroslavets1812,
   maloyaroslavets1812Place,
   maloyaroslavets1812Links,
+  jemappes1792,
+  jemappes1792Place,
+  jemappes1792Links,
+  neerwinden1793,
+  neerwinden1793Place,
+  neerwinden1793Links,
+  fleurus1794,
+  fleurus1794Place,
+  fleurus1794Links,
+  dumouriez,
+  clerfayt,
+  jourdan,
+  coburg,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -1022,6 +1035,16 @@ const round31: EraEpisode = {
   links: [...durrenstein1805Links, ...hollabrunn1805Links, ...maloyaroslavets1812Links],
 };
 
+const round32: EraEpisode = {
+  id: 'long-nineteenth-round32',
+  title: 'Jemappes, Neerwinden, and Fleurus',
+  monthLabel: 'November 1792 – June 1794',
+  events: [jemappes1792, neerwinden1793, fleurus1794],
+  lines: [jemappes1792Place, neerwinden1793Place, fleurus1794Place],
+  figures: [dumouriez, clerfayt, jourdan, coburg],
+  links: [...jemappes1792Links, ...neerwinden1793Links, ...fleurus1794Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30, round31] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30, round31, round32] as EraEpisode[],
 };
