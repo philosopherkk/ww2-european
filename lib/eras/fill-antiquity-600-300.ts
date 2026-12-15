@@ -147,8 +147,8 @@ export const plataea479: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Sparta', 'Persia'],
   figures: ['pausanias', 'mardonius'],
-  note: 'One account dates the battle to 27 or 28 August 479 BCE, and also says August 479 BCE. The other gives 479 BCE and does not name a month. The year used here is 479 BCE.',
-  mapNote: 'Plataea is the Greek city beside the plain where the allied army defeated the Persians in 479 BCE.',
+  note: 'One account dates the battle to 27 or 28 August 479 BCE, and also says August 479 BCE. The other gives 479 BCE and does not name a month. The year used here is 479 BCE. Both accounts also name a stop at Skolos, spelled Scolus in one of them, between the night at Tanagra and the camp. That stop is not marked.',
+  mapNote: 'Mardonius camped a night at Tanagra and marched on to the lands of Plataea. The Greek army came through Eleusis and reached the same plain.',
   levels: {
     primary: {
       cause: 'In 479 BCE Mardonius led a Persian army to the city of Plataea, and the Greeks marched to meet him.',
@@ -761,14 +761,40 @@ const artemisionSalamis480: EraLine = {
 
 const plataea479Place: EraLine = {
   id: 'plataea_479_place',
-  name: 'Plataea',
+  name: 'Tanagra to Plataea',
   from: '-479',
   to: '-479',
   domain: 'land',
+  routeKind: 'march',
+  mover: 'Persia',
+  summary: 'In 479 BCE Mardonius camped a night at Tanagra and marched on to the lands of Plataea, where the Greek alliance defeated his army.',
+  waypoints: [
+    { name: 'Tanagra', lat: 38.3279631, lng: 23.536722 },
+    { name: 'Plataea', lat: 38.2208936, lng: 23.2737305 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Plataea', publisher: 'Wikipedia' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=9:chapter=15', publisher: 'Perseus Digital Library' },
+  ],
+};
+
+const eleusisPlataea479: EraLine = {
+  id: 'eleusis_plataea_479',
+  name: 'Eleusis to Plataea',
+  from: '-479',
+  to: '-479',
+  domain: 'land',
+  routeKind: 'march',
   mover: 'Sparta',
-  summary: 'In 479 BCE the Greek alliance defeated the Persian army on the plain beside Plataea.',
-  waypoints: [{ name: 'Plataea', lat: 38.2208936, lng: 23.2737305 }],
-  sources: plataea479.sources,
+  summary: 'In 479 BCE the Greek army came to Eleusis, took the Athenians with it, and marched on to the plain near Plataea.',
+  waypoints: [
+    { name: 'Eleusis', lat: 38.047608, lng: 23.5348663 },
+    { name: 'Plataea', lat: 38.2208936, lng: 23.2737305 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Plataea', publisher: 'Wikipedia' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=9:chapter=19', publisher: 'Perseus Digital Library' },
+  ],
 };
 
 const gaugamela331Place: EraLine = {
@@ -1105,9 +1131,9 @@ export const mantinea362: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Thebes', 'Sparta'],
   figures: ['epaminondas'],
-  note: 'The year 362 is printed by both records. The battle narrative alone gives the day as 4 July, and it alone calls the result a strategic draw and names the heirs who died with him. The short life calls Mantinea a repeated success and says that, once he had been killed, Sparta was no longer a great power. The mortal wound, the spear, and the halted pursuit belong to the longer battle and life narratives. The battle narrative has the army camp at Tegea and then meet near Mantinea. Xenophon has the camp inside the wall of Tegea and then the advance against the army posted near Mantinea.',
+  note: 'The year 362 is printed by both records. The battle narrative alone gives the day as 4 July, and it alone calls the result a strategic draw and names the heirs who died with him. The short life calls Mantinea a repeated success and says that, once he had been killed, Sparta was no longer a great power. The mortal wound, the spear, and the halted pursuit belong to the longer battle and life narratives. The battle narrative has him defeated at Sparta, then camped at Tegea, then meeting the enemy near Mantinea. Xenophon has the reverse inside Sparta, the march back to the camp inside the wall of Tegea, and then the advance against the army posted near Mantinea.',
   mapNote:
-    'Epaminondas camped at Tegea in 362 BC and led the Theban army out to the plain near Mantinea, where he was killed.',
+    'Turned back at Sparta, Epaminondas marched to Tegea and then led the Theban army to the plain near Mantinea, where he was killed in 362 BC.',
   levels: {
     primary: {
       cause: 'Sparta had long led the cities of Greece, and Thebes under Epaminondas had already broken a Spartan army. He then brought a Theban force into the Peloponnese.',
@@ -1312,15 +1338,16 @@ export const brennus: EraFigure = {
 
 const mantinea362March: EraLine = {
   id: 'mantinea_362_march',
-  name: 'Tegea to Mantinea',
+  name: 'Sparta to Mantinea',
   from: '-362',
   to: '-362',
   domain: 'land',
   routeKind: 'march',
   mover: 'Thebes',
   summary:
-    'In 362 BC Epaminondas camped at Tegea and led the Theban army to the plain near Mantinea, where he was killed.',
+    'In 362 BC Epaminondas was turned back at Sparta, marched to Tegea, and led the Theban army to the plain near Mantinea, where he was killed.',
   waypoints: [
+    { name: 'Sparta', lat: 37.0744494, lng: 22.4301778 },
     { name: 'Tegea', lat: 37.4645599, lng: 22.4285865 },
     { name: 'Mantinea', lat: 37.6268282, lng: 22.3996190 },
   ],
@@ -1885,6 +1912,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   salamis480Place,
   artemisionSalamis480,
   plataea479Place,
+  eleusisPlataea479,
   gaugamela331Place,
   chaeronea338Place,
   syracuse415Place,
@@ -1904,6 +1932,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'lade_494_place', eventId: 'lade_494', at: 0 },
   { lineId: 'mantinea_362_march', eventId: 'mantinea_362', at: 0 },
   { lineId: 'mantinea_362_march', eventId: 'mantinea_362', at: 1 },
+  { lineId: 'mantinea_362_march', eventId: 'mantinea_362', at: 2 },
   { lineId: 'plataea_429_place', eventId: 'plataea_429', at: 0 },
   { lineId: 'olynthus_348_place', eventId: 'olynthus_348', at: 0 },
   { lineId: 'thebes_335_place', eventId: 'thebes_335', at: 0 },
@@ -1922,6 +1951,9 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 0 },
   { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 1 },
   { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 0 },
+  { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 1 },
+  { lineId: 'eleusis_plataea_479', eventId: 'plataea_479', at: 0 },
+  { lineId: 'eleusis_plataea_479', eventId: 'plataea_479', at: 1 },
   { lineId: 'gaugamela_331_place', eventId: 'gaugamela_331', at: 0 },
   { lineId: 'chaeronea_338_place', eventId: 'chaeronea_338', at: 0 },
   { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 0 },
