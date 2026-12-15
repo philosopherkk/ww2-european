@@ -4922,6 +4922,159 @@ export const mariupol2022: EraEvent = {
   ],
 };
 
+
+export const oslo1993: EraEvent = {
+  id: 'oslo_1993',
+  date: '1993-09-13',
+  precision: 'day',
+  title: 'Israel and the PLO sign at the White House',
+  kind: 'diplomacy',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Israel'],
+  figures: ['mahmoud_abbas'],
+  note: 'Wikipedia dates the Oslo I Accord to 13 September 1993 and places the signature in Washington, D.C., after secret negotiations in Oslo. History.com dates the ceremony to 13 September 1993 at the White House and names Shimon Peres and Mahmoud Abbas as the men who signed the Declaration of Principles. The Office of the Historian names Yitzhak Rabin and Mahmoud Abbas as the signers at the White House that day. Peres and Rabin are not the same signer, so the account above does not treat either of them as the sole pen. Rabin already has a life. Abbas is the signer named on the History.com page and on the Office page. A query for the White House returned the Washington office, a building in Moscow, and a city in Tennessee, so no coordinate is copied. Washington, as the signing city, is on the Wikipedia page only.',
+  mapNote: 'The White House, where Israel and the PLO signed a Declaration of Principles on 13 September 1993.',
+  story: {
+    cause: 'Secret talks ran in Oslo. They gave Israel and the PLO a draft.',
+    what: 'On 13 September 1993 they signed it at the White House.',
+    consequence: 'Israel and the PLO then recognised one another.',
+  },
+    levels: {
+      primary: {
+        cause: 'Armed enmity between Israel and the Palestine Liberation Organization had lasted decades, and no open compact existed until quiet diplomacy in Norway produced a text.',
+        what: 'The public signing came on 13 September 1993, when representatives met at the White House and signed a Declaration of Principles.',
+        consequence: 'Acceptance ran both ways. Israel took the PLO as the Palestinians’ representative, and the PLO accepted Israel.',
+      },
+      secondary: {
+        cause: 'Hostility between the two leaderships was already old when anyone thought of a lawn ceremony. The Palestine Liberation Organization had stayed outside any formal compact with Israel, and public bargaining had been refused for years. Early in 1993 a concealed channel in Norway produced a paper both leaderships would own. That hidden draft, rather than a victory in the field, is why a September signing could be staged at all.',
+        what: 'Disclosure came on 13 September 1993. Delegates gathered at the White House and set their names to a Declaration of Principles on interim self-government. It was the first open compact between Israel and the Palestine Liberation Organization. The legal act was that signature, on that day, at the White House. A final map of the land was not what the paper drew.',
+        consequence: 'Once the names were on the paper, acknowledgement ran in both directions. Israel accepted the organization as speaking for the Palestinian people. The organization accepted Israel. Interim self-government became a project with a date behind it, while a finished settlement of the conflict remained for later negotiation. The day ended a mutual refusal of standing. It did not end the fighting.',
+      },
+      university: {
+        cause: 'The ceremony published a decision that had been taken out of sight. Israel and the Palestine Liberation Organization had spent years treating each other as an enemy with no right to a seat at the table. Armed struggle and reprisal filled that interval, and no minister on either side would be filmed bargaining with the other. In 1993 negotiators used a Norwegian channel that stayed quiet until a text existed. Leaderships that had denied one another any formal standing then chose to own that text. The cause of the September day is that choice, made in concealment and only afterwards shown to the world.',
+        what: 'On 13 September 1993 the text became a signed Declaration of Principles at the White House. The declaration opened an interim period of self-government and left a final settlement to later talks. It was not a peace treaty and not a capitulation in a fallen city. Representatives of the two parties put their names to a framework by which each agreed to deal with the other as a party that existed. The White House supplied the stage. The deed the calendar records is the signature of that declaration.',
+        consequence: 'What the signature changed was standing, not the map. Israel recognised the organization as the representative of the Palestinian people, and the organization recognised Israel. From that exchange, interim self-government could be discussed as a commitment with a date, while any final settlement of the land stayed unwritten. Later violence would show how little a paper can halt. The September result is narrower and still real: two leaderships that had refused each other any official place had, on that day, granted it.',
+      },
+    },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Oslo_Accords', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/september-13/israel-palestine-peace-accord-signed', publisher: 'History.com' },
+    { url: 'https://history.state.gov/milestones/1993-2000/oslo', publisher: 'Office of the Historian' },
+  ],
+};
+
+export const mahmoudAbbas: EraFigure = {
+  id: 'mahmoud_abbas',
+  name: 'Mahmoud Abbas',
+  role: 'negotiator',
+  country: 'Palestine',
+  allegiance: 'PLO',
+  note: 'History.com calls him a PLO foreign policy official and says that on 13 September 1993 he and Shimon Peres signed the Declaration of Principles at the White House. The Office of the Historian calls him the PLO negotiator and says he and Yitzhak Rabin signed that declaration at the White House the same day. The co-signer is not the same man, so the life keeps Abbas and the signature. Wikipedia does not give him that pen, so it is not a source of the life. A later presidency is not the act.',
+  bio: {
+    primary: 'Mahmoud Abbas of the PLO signed the Declaration of Principles at the White House on 13 September 1993.',
+    secondary: 'Mahmoud Abbas signed for the Palestine Liberation Organization on 13 September 1993. The place was the White House, and the paper was the Declaration of Principles on interim self-government. He is the PLO figure named as a signer that day. The life is that signature. It is not a later presidency, and it is not a handshake beside him. What he did was put the organization’s name on the declaration.',
+    university: 'Abbas enters this day as a signer, not as a head of government. On 13 September 1993 he signed the Declaration of Principles at the White House for the Palestine Liberation Organization. The life keeps that organization and that pen, and it does not treat him as a president. Later office is another chapter. What the date will bear is a PLO representative putting his name to an interim compact, in the White House, on the day the compact was shown in public. He is the Palestinian signer named for the declaration.',
+  },
+  sources: [
+    { url: 'https://www.history.com/this-day-in-history/september-13/israel-palestine-peace-accord-signed', publisher: 'History.com' },
+    { url: 'https://history.state.gov/milestones/1993-2000/oslo', publisher: 'Office of the Historian' },
+  ],
+};
+
+export const campDavid1978: EraEvent = {
+  id: 'camp_david_1978',
+  date: '1978-09',
+  precision: 'month',
+  title: 'Sadat and Begin sign the Camp David Accords',
+  kind: 'diplomacy',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Egypt', 'Israel'],
+  figures: ['menachem_begin'],
+  note: 'Wikipedia dates the signature by Anwar Sadat and Menachem Begin to 17 September 1978, after twelve days of talks at Camp David in Maryland, and says the frameworks were signed at the White House. The Office of the Historian dates the signature by Jimmy Carter, Sadat, and Begin to September 1978, and dates the Camp David summit to 5–17 September. The day of the signature is not shared, so the account uses the month. Carter is a witness on the Wikipedia page and a signer on the Office page, so no life is added for him. Sadat already has a life. Begin is the Israeli prime minister who signed on both pages. A query for Camp David, Maryland returned one row for a military site, not a town, so no coordinate is copied.',
+  mapNote: 'Camp David in Maryland, where Anwar Sadat and Menachem Begin negotiated the accords they signed in September 1978.',
+  story: {
+    cause: 'Two states that had fought still lacked a written peace.',
+    what: 'In September 1978 their leaders signed a pair of frameworks.',
+    consequence: 'A formal treaty between those states followed the next year.',
+  },
+    levels: {
+      primary: {
+        cause: 'Egypt and Israel had fought repeated wars, and no treaty yet bound the two states to peace.',
+        what: 'In September 1978 President Anwar Sadat and Prime Minister Menachem Begin signed the Camp David Accords, after talks at Camp David in Maryland.',
+        consequence: 'The frameworks they signed led to a peace treaty between Egypt and Israel in 1979.',
+      },
+      secondary: {
+        cause: 'Peace had failed through a run of wars, and no instrument yet obliged the two governments to end them. Public conferences had not produced a text either leader would sign. The summer of 1978 offered a different method: a closed summit, held long enough for the Egyptian president and the Israeli prime minister to argue a framework into being. Unfinished belligerency is the cause. Seclusion is how they chose to draft a way out.',
+        what: 'The month of the signature is September 1978. Anwar Sadat, president of Egypt, and Menachem Begin, prime minister of Israel, signed the agreements known as the Camp David Accords. The talks that produced them were held at Camp David in Maryland. The papers were frameworks for a settlement, not the treaty itself. Two hostile governments put a structure of peace into writing while the summit was still the whole of the news.',
+        consequence: 'The frameworks did not stay on the table at the retreat. In 1979 Egypt and Israel concluded a peace treaty, the sequel of the September work. The month of the accords did not itself end every dispute. What September created was the scaffold. What the next year added was a treaty the two states signed.',
+      },
+      university: {
+        cause: 'A treaty was missing, and the wars that made it missing were recent enough to dominate politics. Egypt and Israel had met in arms more than once, and battlefield results had not by themselves produced a settlement. No instrument yet obliged the two governments to peace. Open conferences had not closed the gap. The 1978 answer was to take the Egyptian president and the Israeli prime minister out of their capitals and hold them to a long, private argument. The cause is the absence of a treaty after those wars, and the bet that seclusion could draft what public meetings had not.',
+        what: 'September 1978 is when that argument produced signatures. Anwar Sadat and Menachem Begin signed the Camp David Accords, a pair of frameworks negotiated at Camp David in Maryland. The documents sketched how Egypt and Israel might leave a state of war, and they left the detailed peace for a later instrument. They were not the treaty, and they were not a ceasefire scribbled at the front. They were political agreements, dated to that September, by which the two leaders accepted a written path out of belligerency. The retreat is the place of the talks. The month is the date of the signature.',
+        consequence: 'The path did not stop at the frameworks. In 1979 Egypt and Israel concluded a peace treaty, the sequel of the September accords. Difficult questions outlived the month. What September 1978 itself achieved was the written framework. What 1979 achieved, on the strength of that framework, was a treaty between the two states that had been at war.',
+      },
+    },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Camp_David_Accords', publisher: 'Wikipedia' },
+    { url: 'https://history.state.gov/milestones/1977-1980/camp-david', publisher: 'Office of the Historian' },
+  ],
+};
+
+export const menachemBegin: EraFigure = {
+  id: 'menachem_begin',
+  name: 'Menachem Begin',
+  role: 'prime minister',
+  country: 'Israel',
+  allegiance: 'Israel',
+  note: 'Both pages name Menachem Begin as prime minister of Israel and as a signer of the Camp David Accords in September 1978, with Anwar Sadat. Wikipedia dates that signature to 17 September. The Office of the Historian dates it to September 1978. The life uses the month. Sadat already has a life, so none is added here.',
+  bio: {
+    primary: 'Menachem Begin, prime minister of Israel, signed the Camp David Accords with Anwar Sadat in September 1978.',
+    secondary: 'Menachem Begin was prime minister of Israel when the Camp David summit met in September 1978. He signed the Camp David Accords with Anwar Sadat, the president of Egypt, after the talks at Camp David in Maryland. The life is that signature. He is the Israeli head of government named on the documents. The frameworks he signed were the September act. The treaty of the following year is the sequel, not a second office.',
+    university: 'Begin’s part in the accords is the signature of an Israeli prime minister. In September 1978 he and Anwar Sadat signed the Camp David Accords, the frameworks negotiated at Camp David in Maryland. He led the Israeli government that accepted a written path out of war with Egypt. The life keeps the man, the office, and the September signature with the Egyptian president. What followed in 1979 was a treaty built on that signature. The act dated to the summit month is Begin’s name on the accords.',
+  },
+  sources: campDavid1978.sources,
+};
+
+export const kherson2022: EraEvent = {
+  id: 'kherson_2022',
+  date: '2022-11',
+  precision: 'month',
+  title: 'Ukrainian forces enter Kherson',
+  kind: 'battle',
+  fronts: ['eastern_europe'],
+  countries: ['Ukraine', 'Russia'],
+  figures: [],
+  note: 'The Wikipedia page on the liberation dates the recapture of the city of Kherson to 11 November 2022. The Voice of America report of 12 November 2022 says Ukrainian forces entered the city on Friday as Russian forces retreated, and it prints 11 November 2022 on a photograph from the Kherson region. The BBC report of 12 November 2022 says soldiers were welcomed into Kherson after Russia said it had withdrawn. The day numeral is not in the Voice of America sentence about the entry and is not on the BBC page, so the account uses November 2022. Zelenskyy is quoted hailing the day. He did not command the entry, so no life is added. Putin already has a life.',
+  mapNote: 'Kherson, the southern Ukrainian city Ukrainian forces entered in November 2022 after Russian troops withdrew.',
+  story: {
+    cause: 'Russian forces had held the southern city of Kherson.',
+    what: 'In November 2022 Ukrainian troops entered that city.',
+    consequence: 'The Russian force had left, and Ukraine held Kherson.',
+  },
+    levels: {
+      primary: {
+        cause: 'Russia had taken Kherson in its invasion of Ukraine, and Ukrainian forces were trying to recover the city.',
+        what: 'In November 2022 Ukrainian forces entered Kherson as the Russian troops withdrew.',
+        consequence: 'The city returned to Ukrainian control, and the Russian hold on Kherson ended.',
+      },
+      secondary: {
+        cause: 'Kherson was a southern city the Russian army had seized during the invasion and then had to give up. Ukrainian forces had been pressing that occupation before the garrison left. The November entry follows a hold that Moscow abandoned, not a raid planned as a spectacle. The cause is the failing occupation of the city, closed when Ukrainian soldiers came in after the other army had gone.',
+        what: 'The month is November 2022. Ukrainian soldiers entered Kherson, and people met them in the streets. Russia had announced a withdrawal, and the troops who had held the city left. The arrival was not a strike that ended before night. It was the return of Ukrainian forces to a city the Russian army had been occupying.',
+        consequence: 'With that garrison gone, Kherson was again in Ukrainian hands. Russia no longer held the city it had seized. The wider war did not stop because this one city changed hands. What November changed was possession of Kherson itself, from an occupied city to a place Ukrainian troops had entered and kept.',
+      },
+      university: {
+        cause: 'The entry grew out of an occupation that Ukraine refused to treat as permanent. Russian forces had taken Kherson in the invasion and had kept a southern city that became harder to maintain. Ukrainian pressure continued until the army in possession left. A withdrawal of that kind is a decision that the city can be given up. The November scenes follow that decision. The cause is a hold that failed, not a festival arranged for cameras.',
+        what: 'November 2022 is when the withdrawal became an entry other people could see. Ukrainian forces came into Kherson. Crowds in the streets welcomed the soldiers. Russian troops departed, and the army that had held the city was no longer the force inside it. The month, the city, and the change of who stood there are the common facts. The deed is the arrival of Ukrainian units after the Russian force had gone.',
+        consequence: 'Possession of Kherson passed back to Ukraine. Russia no longer held the city, and losing it was a serious reverse because a city taken in the invasion had been abandoned. Fighting elsewhere in the country went on. Nothing in the November entry ended the war. The result that belongs to the month is local and firm: Kherson, held by Russian forces since the invasion, was again a city under Ukrainian troops.',
+      },
+    },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Liberation_of_Kherson', publisher: 'Wikipedia' },
+    { url: 'https://www.voanews.com/a/us-lauds-ukraine-s-extraordinary-victory-in-kherson/6831775.html', publisher: 'Voice of America' },
+    { url: 'https://www.bbc.com/news/world-europe-63601312', publisher: 'BBC' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -6436,6 +6589,24 @@ const mariupol2022PlaceLinks: EraLink[] = [
   { lineId: 'mariupol_2022_place', eventId: 'mariupol_2022', at: 0 },
 ];
 
+
+const kherson2022Place: EraLine = {
+  id: 'kherson_2022_place',
+  name: 'Kherson',
+  from: '2022-11',
+  to: '2022-11',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ukraine',
+  summary: 'In November 2022 Ukrainian forces entered Kherson after Russian troops withdrew from the city.',
+  waypoints: [{ name: 'Kherson', lat: 46.6401295, lng: 32.6143922 }],
+  sources: kherson2022.sources,
+};
+
+const kherson2022PlaceLinks: EraLink[] = [
+  { lineId: 'kherson_2022_place', eventId: 'kherson_2022', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -6497,6 +6668,7 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   prague1989Place,
   telAviv1995Place,
   mariupol2022Place,
+  kherson2022Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -6559,6 +6731,7 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...prague1989PlaceLinks,
   ...telAviv1995PlaceLinks,
   ...mariupol2022PlaceLinks,
+  ...kherson2022PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
