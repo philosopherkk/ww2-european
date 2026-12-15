@@ -5328,3 +5328,365 @@ export const LATE_MEDIEVAL_ROUND24_LINKS: EraLink[] = [
   ...myton1319Links, ...laupen1339Links, ...mauron1352Links,
 ];
 
+
+const morgarten1315: EraEvent = {
+  id: 'morgarten_1315',
+  date: '1315-11-15',
+  precision: 'day',
+  title: 'Battle of Morgarten',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Swiss Confederacy', 'Austria'],
+  figures: ['werner_stauffacher', 'leopold_i_of_austria'],
+  note: 'Wikipedia, Medievalists.net, and Warfare History Network all date the battle to 15 November 1315 and name Werner Stauffacher and Leopold I, Duke of Austria. Troop and casualty figures differ sharply — Wikipedia cites modern estimates of roughly 1,000 Swiss against 2,000 to 3,000 Austrians, Warfare History Network prints 2,000 cavalry and 6,000 foot, and Medievalists.net cites chronicler John of Winterthur’s estimate of up to 1,500 dead — so counts are omitted from reader prose. Wikipedia sets the field near Sattel and notes that the monument village on Lake Ägeri was renamed Morgarten in 1908.',
+  mapNote: 'On 15 November 1315 Duke Leopold I of Austria marched from Zug along Lake Ägeri and was ambushed by Swiss infantry at Morgarten.',
+  story: {
+    cause: 'Schwyz raided Einsiedeln Abbey in 1314. Duke Leopold marched against the cantons.',
+    what: 'On 15 November 1315 Swiss mountaineers ambushed Leopold’s column beside Lake Ägeri.',
+    consequence: 'Austrian knights panicked and fled. The Forest Cantons strengthened their alliance.',
+  },
+  levels: {
+    primary: {
+      cause: 'A quarrel over Einsiedeln Abbey brought Habsburg Austria into war with Schwyz, Uri, and Unterwalden, and Duke Leopold I raised an army to subdue them.',
+      what: 'At Morgarten on 15 November 1315, hidden highlanders led by Werner Stauffacher struck Leopold’s stretched column with rocks and halberds beside Lake Ägeri.',
+      consequence: 'The trapped Habsburg horsemen suffered a shattering rout, many drowned in the lake, and the victorious Swiss cantons cemented their confederacy.',
+    },
+    secondary: {
+      cause: 'Longstanding friction between the Alpine valley of Schwyz and Habsburg-protected Einsiedeln Abbey erupted into open conflict after Schwyz men raided the monastery in 1314. Rivalries over the imperial crown further sharpened hostility between the House of Habsburg and the Three Forest Cantons of Schwyz, Uri, and Unterwalden. In autumn 1315 Duke Leopold I of Austria assembled a feudal host of mounted knights and foot soldiers to crush the defiant communities and enforce dynastic authority.',
+      what: 'Leaving the town of Zug on 15 November 1315, Leopold’s column threaded the tight corridor hemmed between steep wooded heights and Lake Ägeri near Morgarten. Expecting little resistance, the strung-out vanguard ran into a roadblock prepared under Werner Stauffacher. Confederates concealed along the ridge loosed boulders and logs into the packed ranks, then charged downhill wielding halberds. Unable to wheel or deploy their warhorses in the bottleneck, the armoured riders broke apart in terror.',
+      consequence: 'What followed was a devastating defeat for Habsburg chivalry. Hundreds of knights and foot soldiers perished under Swiss polearms or drowned after plunging into Lake Ägeri, while Duke Leopold barely escaped the carnage. The triumph preserved the autonomy of Schwyz, Uri, and Unterwalden, led the Forest Cantons to renew their league, and announced across Europe that determined peasant footmen exploiting rugged ground could destroy noble heavy cavalry.',
+    },
+    university: {
+      cause: 'Imperial politics and local agrarian friction converged in central Switzerland during the early fourteenth century. Settlers from Schwyz disputed pasture and woodland rights with the wealthy Benedictine abbey of Einsiedeln, whose political protector was the House of Habsburg. Following a nocturnal Schwyz raid on the monastery in January 1314, tensions intersected with a contested imperial election pitting Frederick of Habsburg against Louis IV of Bavaria, whom the Forest Cantons favoured to safeguard their local autonomy. Determined to punish the defiant valleys of Schwyz, Uri, and Unterwalden, Frederick’s brother Duke Leopold I of Austria mobilised a knightly expeditionary force in November 1315.',
+      what: 'On the morning of 15 November 1315 Leopold’s army marched south from Zug along the narrow lakeside track skirting Lake Ägeri towards Morgarten. Forewarned of the approach, Confederates directed by Werner Stauffacher fortified secondary entries and barred the constricted defile between the mountainside and the water. Once the Austrian vanguard halted before the barricade, trailing horsemen and infantry compressed tightly behind them. Swiss fighters hidden upon the upper slope hurled rocks and felled timber into the stalled column, terrifying mounts and shattering cohesion. Dense bands of halberdiers then plunged downhill into the disordered knights, whose heavy armour and lances proved useless in the cramped pass.',
+      consequence: 'The ambush wrecked Leopold’s expedition within hours. Trapped between precipitous hillsides and deep water, retreating cavalry trampled their own footmen, driving panic-stricken soldiers into Lake Ägeri to drown while the Confederates pressed the slaughter without quarter. Leopold fled the debacle, leaving the field entirely to the mountain cantons. Politically, the victory consolidated the League of the Three Forest Cantons — the nucleus of the Old Swiss Confederacy — and encouraged neighbouring communities to align with them over subsequent decades. Militarily, Morgarten demonstrated the vulnerability of aristocratic cavalry when confronted by resolute infantry fighting on chosen terrain.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Morgarten',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.medievalists.net/2015/11/the-700th-anniversary-of-the-battle-of-morgarten/',
+      publisher: 'Medievalists.net',
+    },
+    {
+      url: 'https://warfarehistorynetwork.com/article/ambush-at-morgarten/',
+      publisher: 'Warfare History Network',
+    },
+  ],
+};
+
+const montiel1369: EraEvent = {
+  id: 'montiel_1369',
+  date: '1369-03-14',
+  precision: 'day',
+  title: 'Battle of Montiel',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Castile', 'France', 'Granada'],
+  figures: ['henry_of_trastamara', 'bertrand_du_guesclin', 'peter_of_castile'],
+  note: 'Wikipedia and Warfare History Network both date the Battle of Montiel to 14 March 1369, whereas Medievalists.net prints 13 March 1369; both Wikipedia and Medievalists.net date Peter’s death outside the castle to 23 March 1369. Wikipedia names Granadine troops fighting for Peter, and Warfare History Network credits Bertrand du Guesclin with 600 veteran soldiers; those single-publisher particulars are kept out of reader text.',
+  mapNote: 'On 14 March 1369 Henry of Trastámara and Bertrand du Guesclin defeated King Peter of Castile at Montiel, ending the Castilian Civil War.',
+  story: {
+    cause: 'After Nájera, English backing faded. Henry of Trastámara returned with French soldiers.',
+    what: 'On 14 March 1369 Henry and du Guesclin attacked at Montiel. They defeated King Peter.',
+    consequence: 'Peter fled into Montiel castle. Days later Henry killed him and claimed Castile.',
+  },
+  levels: {
+    primary: {
+      cause: 'When King Peter failed to pay the Black Prince after Nájera, the English withdrew, allowing Henry of Trastámara and Bertrand du Guesclin to renew the Castilian Civil War.',
+      what: 'Near Montiel on 14 March 1369, Franco-Castilian troops defeated Peter’s royal host and drove the king inside the hilltop fortress.',
+      consequence: 'Trapped in Montiel castle, Peter was lured into a parley on 23 March 1369, killed by Henry, and succeeded as King Henry II of Castile.',
+    },
+    secondary: {
+      cause: 'The Castilian throne remained contested between King Peter and his illegitimate half-brother, Henry of Trastámara. Although Edward, the Black Prince, had restored Peter by winning at Nájera in 1367, that alliance quickly collapsed when Peter delayed promised payments and the English retired northwards. Seizing the shift in fortune, Henry rebuilt his coalition in Castile and secured veteran French companies under Bertrand du Guesclin to challenge his rival once more.',
+      what: 'On 14 March 1369 the Franco-Castilian army struck and routed Peter’s forces outside Montiel in Castile. Unable to hold the open field against Henry and du Guesclin, the defeated monarch scrambled with a small following into the castle of Montiel. Besieged behind its walls as food and water dwindled, Peter opened secret talks with du Guesclin, offering riches to buy safe passage away from the fortress.',
+      consequence: 'Du Guesclin’s camp proved a deadly trap. Lured out of Montiel castle under cover of night on 23 March 1369, Peter came face to face with his half-brother in the French commander’s tent, where Henry stabbed him to death. Peter’s killing closed the Castilian Civil War, established Henry II firmly on the throne, and aligned Castile closely with King Charles V of France against England.',
+    },
+    university: {
+      cause: 'Control of Castile carried strategic weight across the wider Hundred Years’ War because both England and France coveted the kingdom’s wealth and naval power. The dynastic struggle pitted King Peter of Castile — widely known as Peter the Cruel — against his half-brother, Henry of Trastámara. English intervention under Edward, the Black Prince, had crushed Henry and his French auxiliaries at Nájera in April 1367, yet Peter squandered that triumph by failing to remunerate his English allies, who withdrew from the peninsula. Left exposed as Castilian towns swung back toward his rival, Peter faced a resurgent Franco-Castilian offensive spearheaded by Henry and the Breton commander Bertrand du Guesclin.',
+      what: 'The decisive field encounter took place at Montiel on 14 March 1369. Attacking Peter’s royal army, Henry of Trastámara and Bertrand du Guesclin shattered the opposing host and forced the Castilian sovereign to flee into the nearby castle of Montiel. Henry’s besieging forces promptly encircled the stronghold, cutting off relief and exhausting its garrison’s provisions. Desperate to break out, Peter sent an emissary to du Guesclin offering territory and gold in exchange for escape. Instead, du Guesclin disclosed the proposal to Henry, setting up a clandestine rendezvous outside the walls.',
+      consequence: 'On the night of 23 March 1369 Peter slipped down from Montiel castle into du Guesclin’s tent, where Henry confronted him directly. In the ensuing struggle Henry repeatedly stabbed his half-brother, killing the reigning king on the spot. The assassination abruptly terminated the Castilian Civil War and secured the crown for Henry II, founding the Trastámara line. Geopolitically, the outcome reversed the verdict of Nájera: Castile moved decisively out of England’s orbit and entered a firm alliance with King Charles V of France, strengthening French maritime and continental prospects for the next decade.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Montiel',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://warfarehistorynetwork.com/article/bertrand-du-guesclin/',
+      publisher: 'Warfare History Network',
+    },
+    {
+      url: 'https://www.medievalists.net/2024/03/dramatic-moment-middle-ages/',
+      publisher: 'Medievalists.net',
+    },
+    {
+      url: 'https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/peter-cruel',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+const roosebeke1382: EraEvent = {
+  id: 'roosebeke_1382',
+  date: '1382-11-27',
+  precision: 'day',
+  title: 'Battle of Roosebeke',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Flanders'],
+  figures: ['olivier_de_clisson', 'philip_van_artevelde'],
+  note: 'Wikipedia and The Hundred Years War both date the battle to 27 November 1382; Encyclopedia.com prints 1382 and explicitly equates Roosebeke with modern Westrozebeke, matching Wikipedia’s location line. Wikipedia calls the ridge the Goudberg, while Froissart’s chronicle excerpt on The Hundred Years War calls it the Golden Mount. Strength and casualty estimates (10,000 French against 30,000–40,000 Flemings, or Froissart’s 26,000 dead) vary across accounts and are excluded from reader text. Wikipedia notes that Ghent’s wider revolt ended only with the Peace of Tournai in 1385.',
+  mapNote: 'On 27 November 1382 the French royal army defeated Philip van Artevelde’s Flemish militia at Roosebeke (modern Westrozebeke), where Artevelde was killed.',
+  story: {
+    cause: 'Rebellious Flemish towns beat their count in May 1382. He called on France.',
+    what: 'On 27 November 1382 French soldiers hemmed in the Flemings at Roosebeke.',
+    consequence: 'Philip van Artevelde died in the rout, and comital rule returned.',
+  },
+  levels: {
+    primary: {
+      cause: 'Ghent’s rebels under Philip van Artevelde had defeated Count Louis II of Flanders at Beverhoutsveld, prompting the count to summon King Charles VI’s French army.',
+      what: 'On 27 November 1382 at Roosebeke — today Westrozebeke — French forces under Olivier de Clisson enveloped the tight Flemish pike ranks and broke them.',
+      consequence: 'The Flemish urban host was shattered, Philip van Artevelde was slain, and the count recovered authority over Flanders.',
+    },
+    secondary: {
+      cause: 'Urban revolt swept Flanders as Ghent and allied towns defied Count Louis II of Flanders to defend their municipal autonomy. After Philip van Artevelde led the citizens of Ghent to victory over the count at Beverhoutsveld in May 1382, Louis appealed to the French crown for military rescue. Eager to stamp out popular insurrection and protect noble rule, the royal government of young King Charles VI assembled a seasoned expeditionary force and marched north into Flanders.',
+      what: 'The armies collided on 27 November 1382 on rising ground at Roosebeke, modern Westrozebeke in West Flanders. Relying on dense pike formations, the Flemish weavers and guild levies advanced together as a compact block. French men-at-arms directed by Olivier de Clisson absorbed the frontal push and swung round both exposed flanks, compressing the citizen infantry into an immobile press where men could scarcely raise their weapons. The enclosed formation disintegrated, and Philip van Artevelde was killed amid the collapse.',
+      consequence: 'Roosebeke delivered a decisive triumph for the French monarchy and nobility. With Philip van Artevelde dead — his stripped corpse displayed after the fighting — the rebel field army ceased to exist as a coherent threat. Count Louis’s control over Flanders was restored in the aftermath, dealing a severe setback to radical urban defiance across the Low Countries and sobering restless townsmen in France itself.',
+    },
+    university: {
+      cause: 'Social and political conflict in the County of Flanders reached crisis point during the Ghent Rebellion, as guild workers and weavers resisted the fiscal and jurisdictional demands of Count Louis II. In May 1382 the townsmen of Ghent, rallied by Philip van Artevelde, routed the count’s army at the Battle of Beverhoutsveld and threatened aristocratic dominance across the region. Alarmed that civic rebellion in Flanders might embolden restive urban populations within France, the regency acting for the young King Charles VI answered Count Louis’s plea for intervention. In late autumn 1382 a professional French royal army, stiffened by aristocratic men-at-arms under Olivier de Clisson, crossed into Flanders to confront the rebel host.',
+      what: 'Contact occurred on 27 November 1382 near the village of Roosebeke — modern Westrozebeke in West Flanders — where Philip van Artevelde’s citizen militia marched out in a densely packed formation of interlocked pikes. Although the sheer weight of the Flemish advance initially drove back the opposing centre, the disciplined French wings pivoted round both flanks and enclosed the massed footmen on three sides. Hammered inward by armoured men-at-arms, the Flemish ranks were squeezed so tightly that soldiers lost room to wield their pikes or even breathe. Panic swept the rear, the compressed body broke apart, and Philip van Artevelde perished in the crush.',
+      consequence: 'The victory broke the field strength of the Flemish urban coalition in a single afternoon. After the fighting, Artevelde’s body was located among the dead and publicly displayed, symbolising the defeat of commoner resistance to noble overlordship. Comital authority under Count Louis was re-established across most of Flanders, while the shock of the rout reverberated among restive municipal movements in Paris and other towns. Even though Ghent did not immediately lay down arms, Roosebeke decisively tilted the balance of power back toward the French crown and the princely houses contending for the Low Countries.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Roosebeke',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/roosebeke-battle',
+      publisher: 'Encyclopedia.com',
+    },
+    {
+      url: 'https://thehundredyearswar.co.uk/battle-of-roosebeke/',
+      publisher: 'The Hundred Years War',
+    },
+  ],
+};
+
+const wernerStauffacher: EraFigure = {
+  id: 'werner_stauffacher',
+  name: 'Werner Stauffacher',
+  role: 'commander',
+  country: 'Swiss Confederacy',
+  allegiance: 'Swiss Confederacy',
+  note: 'Wikipedia, Medievalists.net, and Warfare History Network all name Werner Stauffacher as the Schwyz leader at Morgarten on 15 November 1315. Wikipedia and Warfare History Network also credit him with leading the January 1314 raid on Einsiedeln Abbey.',
+  bio: {
+    primary: 'Werner Stauffacher led the men of Schwyz against the Habsburgs, preparing the hillside ambush that shattered Duke Leopold’s army at Morgarten on 15 November 1315.',
+    secondary: 'A leader of the valley community of Schwyz, Werner Stauffacher stood at the centre of Swiss resistance to Habsburg authority. After directing a raid against Einsiedeln Abbey in 1314, he organised the defence of Schwyz when Duke Leopold I marched south in November 1315. Blocking other approaches, Stauffacher drew the Austrian column into the narrow pass beside Lake Ägeri and sprang the devastating ambush at Morgarten on 15 November.',
+    university: 'Werner Stauffacher served as the prominent magistrate and military leader of Schwyz during the early struggle between the Forest Cantons and the House of Habsburg. Friction over monastic lands prompted him to lead Schwyz men in the January 1314 raid on Einsiedeln Abbey, an episode that helped ignite open war with Austria. Anticipating Duke Leopold I’s punitive expedition in November 1315, Stauffacher supervised defensive preparations across the mountain approaches so that the Habsburg host would be channelled along the constricted road beside Lake Ägeri. On 15 November 1315 his concealed Confederates hurled rocks and timber from the heights at Morgarten before charging down with halberds, destroying Leopold’s knightly column and securing the nascent Swiss Confederacy.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Morgarten',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.medievalists.net/2015/11/the-700th-anniversary-of-the-battle-of-morgarten/',
+      publisher: 'Medievalists.net',
+    },
+    {
+      url: 'https://warfarehistorynetwork.com/article/ambush-at-morgarten/',
+      publisher: 'Warfare History Network',
+    },
+  ],
+};
+
+const leopoldIOfAustria: EraFigure = {
+  id: 'leopold_i_of_austria',
+  name: 'Leopold I, Duke of Austria',
+  role: 'ruler',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'Distinct from Duke Leopold III of Austria, who fell at Sempach in 1386. Wikipedia, Medievalists.net, and Warfare History Network all name Leopold I, Duke of Austria, as the Habsburg commander defeated at Morgarten on 15 November 1315.',
+  bio: {
+    primary: 'Leopold I, Duke of Austria, led the Habsburg expedition against the Forest Cantons and suffered a crushing ambush by Swiss infantry at Morgarten on 15 November 1315.',
+    secondary: 'Brother of the Habsburg imperial claimant Frederick, Duke Leopold I of Austria marched from Zug on 15 November 1315 to punish Schwyz and its allies after the raid on Einsiedeln Abbey. Leading heavy cavalry along the constricted track beside Lake Ägeri, he rode straight into a Swiss trap at Morgarten. His army was slaughtered or driven into the water, and Leopold himself narrowly escaped the rout.',
+    university: 'A senior prince of the House of Habsburg and brother to Frederick the Handsome, Duke Leopold I of Austria spearheaded dynastic efforts to enforce lordship over the Alpine valleys of central Switzerland. Provoked by Schwyz’s attack on Habsburg-protected Einsiedeln Abbey and by the Forest Cantons’ alignment with Louis IV of Bavaria, Leopold mustered an army of knights and footmen in late 1315. Marching out from Zug on 15 November 1315 along the narrow shoreline pass by Lake Ägeri, his elongated column struck a roadblock at Morgarten and came under a sudden avalanche of boulders, logs, and halberd-armed mountaineers. Though Leopold escaped alive, the disaster broke his campaign and entrenched Swiss autonomy.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Morgarten',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.medievalists.net/2015/11/the-700th-anniversary-of-the-battle-of-morgarten/',
+      publisher: 'Medievalists.net',
+    },
+    {
+      url: 'https://warfarehistorynetwork.com/article/ambush-at-morgarten/',
+      publisher: 'Warfare History Network',
+    },
+  ],
+};
+
+const olivierDeClisson: EraFigure = {
+  id: 'olivier_de_clisson',
+  name: 'Olivier de Clisson',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia and Encyclopedia.com both name Olivier de Clisson as the French commander who defeated the Flemish militia under Philip van Artevelde at Roosebeke in 1382.',
+  bio: {
+    primary: 'Olivier de Clisson commanded the French army at Roosebeke on 27 November 1382, flanking and crushing Philip van Artevelde’s Flemish militia.',
+    secondary: 'A leading French military commander during the reign of young King Charles VI, Olivier de Clisson led the royal expedition sent to suppress the Ghent-led rising in Flanders. At Roosebeke on 27 November 1382 he countered the compact Flemish pike mass by launching armoured attacks against its exposed flanks. That manoeuvre hemmed in the rebel weavers and guild levies, securing a sweeping victory for France.',
+    university: 'Olivier de Clisson served as one of the premier commanders of the French crown during the late fourteenth century and directed the royal field army sent into Flanders in November 1382 to aid Count Louis II. Facing a formidable citizen militia gathered from Ghent and allied towns under Philip van Artevelde, Clisson refused to let French chivalry repeat earlier frontal disasters against Flemish pikemen. At Roosebeke on 27 November 1382 he engaged the massed infantry in front while driving men-at-arms around their unsecured flanks, compressing the Flemings into a helpless crush. His victory killed Artevelde, broke the rebel army, and re-established comital rule across Flanders.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Roosebeke',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/roosebeke-battle',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+const philipVanArtevelde: EraFigure = {
+  id: 'philip_van_artevelde',
+  name: 'Philip van Artevelde',
+  role: 'commander',
+  country: 'Flanders',
+  allegiance: 'Flanders',
+  note: 'Wikipedia, Encyclopedia.com, and The Hundred Years War all name Philip van Artevelde as the Flemish commander defeated at Roosebeke in 1382; Wikipedia and The Hundred Years War record his death there on 27 November 1382 and the display of his corpse.',
+  bio: {
+    primary: 'Philip van Artevelde led Ghent’s rebel militia against Count Louis II of Flanders, won at Beverhoutsveld, and was killed when France defeated him at Roosebeke on 27 November 1382.',
+    secondary: 'Chosen to lead Ghent during the urban rebellion against Count Louis II of Flanders, Philip van Artevelde achieved a dramatic victory over the count’s army at Beverhoutsveld in May 1382. That triumph drew royal French intervention into the Low Countries. Commanding the Flemish weavers and guild soldiers at Roosebeke on 27 November 1382, Artevelde formed his men in a tight pike block, only to be flanked, crushed, and killed as the rebel army collapsed.',
+    university: 'Philip van Artevelde emerged as the foremost leader of Ghent and the insurgent Flemish towns in their violent conflict with Count Louis II of Flanders. Rallying citizens who rejected the count’s harsh demands, he marched out of Ghent in May 1382 and routed Louis’s forces at the Battle of Beverhoutsveld, briefly overturning comital rule. When King Charles VI’s French royal army intervened on the count’s behalf, Artevelde led the Flemish guild levies onto high ground at Roosebeke on 27 November 1382. Relying on a closely packed pike formation, his force was enveloped on both flanks by French men-at-arms, compressed until it could not fight, and destroyed; Artevelde died in the crush, and his body was displayed after the battle.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Roosebeke',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/roosebeke-battle',
+      publisher: 'Encyclopedia.com',
+    },
+    {
+      url: 'https://thehundredyearswar.co.uk/battle-of-roosebeke/',
+      publisher: 'The Hundred Years War',
+    },
+  ],
+};
+
+const morgarten1315Place: EraLine = {
+  id: 'morgarten_1315_place',
+  name: 'Zug to Morgarten',
+  from: '1315-11-15',
+  to: '1315-11-15',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Austria',
+  summary: 'On 15 November 1315 Duke Leopold I of Austria marched his column out of Zug and was ambushed by Swiss infantry at Morgarten.',
+  waypoints: [
+    { name: 'Zug', lat: 47.1679898, lng: 8.5173652 },
+    { name: 'Morgarten', lat: 47.1045090, lng: 8.6415298 },
+  ],
+  sources: [
+    {
+      url: 'https://www.medievalists.net/2015/11/the-700th-anniversary-of-the-battle-of-morgarten/',
+      publisher: 'Medievalists.net',
+    },
+    {
+      url: 'https://warfarehistorynetwork.com/article/ambush-at-morgarten/',
+      publisher: 'Warfare History Network',
+    },
+  ],
+};
+
+const montiel1369Place: EraLine = {
+  id: 'montiel_1369_place',
+  name: 'Montiel',
+  from: '1369-03-14',
+  to: '1369-03-14',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Castile',
+  summary: 'On 14 March 1369 Henry of Trastámara and Bertrand du Guesclin defeated King Peter of Castile at Montiel.',
+  waypoints: [
+    { name: 'Montiel', lat: 38.6981136, lng: -2.8652537 },
+  ],
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Montiel',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://warfarehistorynetwork.com/article/bertrand-du-guesclin/',
+      publisher: 'Warfare History Network',
+    },
+  ],
+};
+
+const roosebeke1382Place: EraLine = {
+  id: 'roosebeke_1382_place',
+  name: 'Westrozebeke',
+  from: '1382-11-27',
+  to: '1382-11-27',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 27 November 1382 the French royal army defeated Philip van Artevelde’s Flemish militia at Roosebeke, modern Westrozebeke.',
+  waypoints: [
+    { name: 'Westrozebeke', lat: 50.9310188, lng: 3.0121528 },
+  ],
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Roosebeke',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/roosebeke-battle',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+const morgarten1315Links: EraLink[] = [
+  { lineId: 'morgarten_1315_place', eventId: 'morgarten_1315', at: 0 },
+  { lineId: 'morgarten_1315_place', eventId: 'morgarten_1315', at: 1 },
+];
+
+const montiel1369Links: EraLink[] = [
+  { lineId: 'montiel_1369_place', eventId: 'montiel_1369', at: 0 },
+];
+
+const roosebeke1382Links: EraLink[] = [
+  { lineId: 'roosebeke_1382_place', eventId: 'roosebeke_1382', at: 0 },
+];
+
+export const LATE_MEDIEVAL_ROUND25_EVENTS: EraEvent[] = [
+  morgarten1315, montiel1369, roosebeke1382,
+];
+
+export const LATE_MEDIEVAL_ROUND25_FIGURES: EraFigure[] = [
+  wernerStauffacher, leopoldIOfAustria, olivierDeClisson, philipVanArtevelde,
+];
+
+export const LATE_MEDIEVAL_ROUND25_LINES: EraLine[] = [
+  morgarten1315Place, montiel1369Place, roosebeke1382Place,
+];
+
+export const LATE_MEDIEVAL_ROUND25_LINKS: EraLink[] = [
+  ...morgarten1315Links, ...montiel1369Links, ...roosebeke1382Links,
+];
+

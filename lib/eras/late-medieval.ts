@@ -95,6 +95,10 @@ import {
   LATE_MEDIEVAL_ROUND24_FIGURES,
   LATE_MEDIEVAL_ROUND24_LINES,
   LATE_MEDIEVAL_ROUND24_LINKS,
+  LATE_MEDIEVAL_ROUND25_EVENTS,
+  LATE_MEDIEVAL_ROUND25_FIGURES,
+  LATE_MEDIEVAL_ROUND25_LINES,
+  LATE_MEDIEVAL_ROUND25_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -546,6 +550,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND24_LINES,
       figures: LATE_MEDIEVAL_ROUND24_FIGURES,
       links: LATE_MEDIEVAL_ROUND24_LINKS,
+    },
+    {
+      id: 'morgarten-montiel-roosebeke',
+      title: 'Morgarten, Montiel, and Roosebeke',
+      monthLabel: 'November 1315 – November 1382',
+      events: LATE_MEDIEVAL_ROUND25_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND25_LINES,
+      figures: LATE_MEDIEVAL_ROUND25_FIGURES,
+      links: LATE_MEDIEVAL_ROUND25_LINKS,
     },
   ] as EraEpisode[],
 };
