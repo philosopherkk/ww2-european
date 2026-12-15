@@ -378,6 +378,15 @@ import {
   moreau,
   souham,
   archdukeJohn,
+  bassano1796,
+  wurmser,
+  arcole1796,
+  arcole1796Place,
+  arcole1796Links,
+  rivoli1797,
+  joubert,
+  rivoli1797Place,
+  rivoli1797Links,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -1067,6 +1076,16 @@ const round33: EraEpisode = {
   links: [...hohenlinden1800Links, ...lodi1796Links, ...tourcoing1794Links],
 };
 
+const round34: EraEpisode = {
+  id: 'long-nineteenth-round34',
+  title: 'Bassano, Arcole, and Rivoli',
+  monthLabel: 'September 1796 – January 1797',
+  events: [bassano1796, arcole1796, rivoli1797],
+  lines: [arcole1796Place, rivoli1797Place],
+  figures: [wurmser, joubert],
+  links: [...arcole1796Links, ...rivoli1797Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30, round31, round32, round33] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30, round31, round32, round33, round34] as EraEpisode[],
 };

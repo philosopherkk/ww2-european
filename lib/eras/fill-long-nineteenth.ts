@@ -7480,3 +7480,197 @@ export const tourcoing1794Place: EraLine = {
 export const tourcoing1794Links: EraLink[] = [
   { lineId: 'tourcoing_1794_place', eventId: 'tourcoing_1794', at: 0 },
 ];
+
+export const bassano1796: EraEvent = {
+  id: 'bassano_1796',
+  date: '1796-09-08',
+  precision: 'day',
+  title: 'Battle of Bassano',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['France', 'Austria'],
+  figures: ['napoleon_bonaparte', 'wurmser'],
+  note: 'Wikipedia dates the battle 8 September 1796 at Bassano, in the territory of the Republic of Venice, between a French army under Napoleon Bonaparte and Austrian forces led by Count Dagobert von Wurmser, and calls the result a French victory. The 1911 French Revolutionary Wars article says that on the 5th of September Wurmser was at Bassano, and that on the 8th he was attacked there and defeated, after Napoleon had marched into the Val Sugana. Count, Dagobert, and von are not in that article, so the life uses Wurmser. History of War also dates the battle of Bassano to 8 September 1796 and calls it a French victory on the Brenta. A lookup for Bassano returned a town in Alberta and hamlets in other parts of Italy. A lookup for Bassano, Vicenza returned only the town Bassano del Grappa. The 1911 article and History of War do not print Bassano del Grappa, so that later name is not used and no pin is drawn. Napoleon already has a life.',
+  mapNote: 'Bassano, where Napoleon’s French army defeated Wurmser’s Austrians on 8 September 1796.',
+  story: {
+    cause: 'Wurmser posted Austrian troops at the town of Bassano.',
+    what: 'On 8 September 1796 Napoleon’s army attacked that post.',
+    consequence: 'The Austrians were beaten, and the French took the town.',
+  },
+  levels: {
+    primary: {
+      cause: 'In September 1796 Wurmser placed part of his Austrian army at Bassano, and Napoleon brought French troops up to attack it.',
+      what: 'The fight fell on 8 September 1796. Napoleon’s soldiers defeated the Austrians Wurmser had posted at Bassano.',
+      consequence: 'Bassano ended as a French success. Wurmser’s men did not keep the town, and the French held the result.',
+    },
+    secondary: {
+      cause: 'The second Austrian attempt to relieve Mantua had carried Wurmser to Bassano with part of his army. Napoleon, coming down from the mountains, chose to strike that post rather than let the Austrians march on. The opening is that decision to attack a posted body, not a chance meeting of patrols on the road. No fresh declaration was required. The war already under way simply came to a head at the town.',
+      what: 'Fighting occupied 8 September 1796 at Bassano. French soldiers under Napoleon assaulted the position Wurmser had taken up, and the Austrian troops did not keep the town. The day closed with the French in possession of the place they had attacked. No strength is stored, and no clock hour of the first shot is kept. The course of the date is the French success and the failure of the Austrian stand.',
+      consequence: 'When the fighting closed, Wurmser’s body had been beaten and Bassano stayed with the French. Napoleon’s host was the side that won. The Austrians did not reverse that result on the field. Later miles towards Mantua belong to other dates. What 8 September 1796 settled is a French victory at Bassano over the Austrian force that had tried to hold the town.',
+    },
+    university: {
+      cause: 'Early in September 1796 Wurmser had brought an Austrian army down towards the plains and posted a part of it at Bassano. Napoleon, who had been operating farther north, turned after that body and accepted battle at the town rather than let it slip away towards Mantua. The choice to strike there, instead of waiting on another road, is what produced the engagement of 8 September. No separate conflict was declared that morning. The armies already committed to the Italian season simply met where the pursuit and the posted force had come together. The wider war was already open. This day did not invent a new one.',
+      what: 'The business at Bassano on 8 September 1796 was a battle the French won. Napoleon sent his men against the Austrian post Wurmser had formed, and the defence could not keep the town. Assault after the opening contact carried the place. Wurmser remained the commander named for the side that lost the field. Particular battalions and any count of the fallen stay out. The work preserved is the defeat of that Austrian force at Bassano and the French hold on the result through the date.',
+      consequence: 'Victory at Bassano left Napoleon’s army the side that had won, and it cost Wurmser the stand he had made in the town. The men who had tried to hold Bassano did not remain in possession when the fighting stopped. A longer chase towards Mantua belongs to the days after. The consequence kept for 8 September 1796 is the French victory at Bassano and the failure of that Austrian defence. The day turned a posted stand into a lost field.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Bassano', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://www.historyofwar.org/articles/battles_bassano_1796.html', publisher: 'History of War' },
+  ],
+};
+
+export const wurmser: EraFigure = {
+  id: 'wurmser',
+  name: 'Wurmser',
+  role: 'commander',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'Wikipedia styles him Count Dagobert von Wurmser, the leader of the Austrian forces defeated at Bassano on 8 September 1796. The 1911 French Revolutionary Wars article says Wurmser was at Bassano and was attacked and defeated there on the 8th. Count, Dagobert, and von are not in that article, so the life uses Wurmser.',
+  bio: {
+    primary: 'Wurmser led the Austrians whom Napoleon’s French army defeated at Bassano on 8 September 1796.',
+    secondary: 'Wurmser commanded the Austrian army that met Napoleon at Bassano. On 8 September 1796 the French defeated the force he had posted in the town. His part was command of the side that lost the field. The longer style of his title is left out of this life. The date is that September day, and the result is the Austrian defeat at Bassano.',
+    university: 'Wurmser is the Austrian commander who fought Napoleon at Bassano on 8 September 1796 and lost. He led the army that received the French attack, and those troops did not hold the town when the day ended. The longer personal style is left out of this life. No strength of his army is stored. What remains is his conduct of the Austrians at Bassano and the defeat that closed the fight. The date is that September day alone. Later marches towards Mantua sit outside this life.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Bassano', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const arcole1796: EraEvent = {
+  id: 'arcole_1796',
+  date: '1796-11-15',
+  precision: 'day',
+  title: 'Battle of Arcole',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['France', 'Austria'],
+  figures: ['napoleon_bonaparte'],
+  note: 'Wikipedia calls the fight the Battle of Arcole or the Battle of Arcola, dates it 15–17 November 1796, and places it 16 miles south-east of Verona, between French forces under Napoleon Bonaparte and an Austrian army. The 1911 Arcola article calls Arcola a village of northern Italy, 16 miles east-south-east of Verona, and says the battle of Arcola on the 15th, 16th and 17th of November 1796 was won by the French under General Napoleon Bonaparte over the Austrians commanded by Allvintzy. Allvintzy and József Alvinczi are not the same spelling, so no Austrian life is filed. Napoleon already has a life. The village used for the pin is Arcole in the province of Verona.',
+  mapNote: 'Arcole, south-east of Verona, where Napoleon’s French army beat the Austrians from 15 to 17 November 1796.',
+  story: {
+    cause: 'Napoleon brought a French army to the village of Arcole.',
+    what: 'Fighting there lasted from 15 to 17 November 1796.',
+    consequence: 'The French won, and the Austrians left the village.',
+  },
+  levels: {
+    primary: {
+      cause: 'In November 1796 Napoleon led French troops to Arcole, a village south-east of Verona, and met an Austrian army.',
+      what: 'The fight occupied 15 to 17 November 1796. Napoleon’s soldiers beat the Austrians and took the village of Arcole.',
+      consequence: 'Arcole closed as a French victory. The Austrian army did not keep the village, and Napoleon’s men held the result.',
+    },
+    secondary: {
+      cause: 'The Italian campaign of 1796 had brought the host Napoleon directed up to Arcole, a village standing south-east of Verona. An Austrian army was posted to meet him there. He chose to attack across three days rather than leave that village in Austrian hands. The opening is that decision to force a way through a posted enemy, not a lost patrol on an empty lane. No fresh declaration was required. The war already under way simply came to a head at Arcole.',
+      what: 'Fighting occupied 15, 16 and 17 November 1796 at Arcole. French soldiers under Napoleon assaulted the Austrian position and carried the contest through the village. The opposing troops did not keep the advantage once the passage had been forced. No strength is stored, and no neighbouring hamlet is added. The course of those days is the French success at Arcole and the failure of the Austrian stand.',
+      consequence: 'When the fighting closed, the Austrian body had been beaten and the village of Arcole stayed with the French. Napoleon’s host was the side that won. The Austrians did not reverse that result on the field. Later miles towards Verona belong to other dates. What those November days settled is a French victory at Arcole over the Austrian force that had tried to hold the village.',
+    },
+    university: {
+      cause: 'By the middle of November 1796 Napoleon had gathered a French army and turned it towards a fight at Arcole, south-east of Verona. An Austrian force was ready to receive the blow. Accepting battle at that village, rather than slipping past towards the open road, is the choice that produced the engagement. No separate conflict was declared that week. The armies already committed to the Italian season simply fought where the advance and the covering force had met. The wider war was already open. This meeting did not invent a new one.',
+      what: 'The business at Arcole from 15 to 17 November 1796 was a battle the French won. Napoleon sent his men against the Austrian post, and the defence could not keep the village. Assault after the opening contact carried the place. He remained the commander named for the winning side. Particular battalions and any count of the fallen stay out. The work preserved is the defeat of that Austrian force at Arcole and the French hold on the result through those three days.',
+      consequence: 'Victory at Arcole left Napoleon’s army the side that had won, and it cost the Austrians the stand they had made at the village. The men who had tried to bar the way did not remain in possession when the fighting stopped. A longer chase belongs to the days after. The consequence kept for 15 to 17 November 1796 is the French victory at Arcole and the failure of that Austrian defence. The fight turned a posted stand into a lost field beside Verona.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Arcole', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Arcola', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const arcole1796Place: EraLine = {
+  id: 'arcole_1796_place',
+  name: 'Arcole',
+  from: '1796-11-15',
+  to: '1796-11-17',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'From 15 to 17 November 1796 Napoleon’s French army defeated an Austrian force at the village of Arcole, south-east of Verona.',
+  waypoints: [{ name: 'Arcole', lat: 45.3582108, lng: 11.2860916 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Arcole', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Arcola', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const arcole1796Links: EraLink[] = [
+  { lineId: 'arcole_1796_place', eventId: 'arcole_1796', at: 0 },
+];
+
+export const rivoli1797: EraEvent = {
+  id: 'rivoli_1797',
+  date: '1797-01-14',
+  precision: 'day',
+  title: 'Battle of Rivoli',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['France', 'Austria'],
+  figures: ['napoleon_bonaparte', 'joubert'],
+  note: 'Wikipedia dates the battle 14 January 1797 near the village of Rivoli, then in the Republic of Venice, and says General Napoleon Bonaparte’s French Army of Italy defeated an Austrian army. Its location line names Rivoli Veronese. The Fondation Napoléon page says Rivoli Veronese, a commune in the province of Verona, was the place of the battle of Rivoli on 14 January 1797, and that Bonaparte, seconded by Joubert, won over the Austrian troops. Barthélemy is on the Wikipedia page only, so the life uses Joubert. Alvinczi and Alvinczy are not the same spelling, so no Austrian life is filed. Masséna already has a life. Napoleon already has a life.',
+  mapNote: 'Rivoli Veronese, where Napoleon and Joubert’s French army defeated the Austrians on 14 January 1797.',
+  story: {
+    cause: 'Joubert held a French post at Rivoli Veronese.',
+    what: 'On 14 January 1797 the French beat the Austrians there.',
+    consequence: 'Napoleon and Joubert kept the field after that victory.',
+  },
+  levels: {
+    primary: {
+      cause: 'In January 1797 Joubert’s French troops held Rivoli Veronese, and Napoleon brought more of the army up against an Austrian attack.',
+      what: 'The battle fell on 14 January 1797. Napoleon and Joubert defeated the Austrians and kept Rivoli Veronese.',
+      consequence: 'Rivoli Veronese remained a French victory. The Austrian attack failed, and the French army held the ground.',
+    },
+    secondary: {
+      cause: 'The closing winter of the Italian campaign found Joubert already posted at Rivoli Veronese when an Austrian army came against that place. Napoleon rode up and chose to stand rather than give the village away. The collision was a set battle on ground the French meant to keep, not a brush between foraging parties. No new war was opened for the morning. The struggle already in motion simply reached its decision there.',
+      what: 'Fighting filled 14 January 1797 at Rivoli Veronese. Joubert’s men met the Austrian onset, and Napoleon’s arrival turned the weight of the day to the French. The opposing troops did not keep the advantage once that reinforcement had told. No roll of guns is stored, and no clock hour of the first shot is kept. The action preserved is the defeat of that Austrian attack on the January date.',
+      consequence: 'Victory at Rivoli Veronese left Napoleon and Joubert’s army the side that had won, and it drove the Austrians off the field. The attack that had come against the village failed. Later miles of any pursuit belong to other dates. What 14 January 1797 settled is the French success and the failure of that Austrian effort to break the post.',
+    },
+    university: {
+      cause: 'By 14 January 1797 Joubert had a French division at Rivoli Veronese, and an Austrian army was ready to attack it. Napoleon came onto that ground and accepted battle there, rather than slipping away from the village. Choosing to stand, and choosing to meet the onset instead of falling back before contact, is what produced the engagement. The two French commanders shared the direction of the day once Napoleon arrived. The wider war was already open. This morning did not invent a new one. The hosts already in the field simply met where the attack and the covering post had come together.',
+      what: 'The business at Rivoli Veronese on 14 January 1797 was a battle the French troops won. Joubert’s men received the Austrian attack, and Napoleon fed further strength into the line until the advantage lay with them. The Austrians could not turn the day back once that counterstroke had run. Particular battalions and any count of the fallen stay out. The work preserved is the defeat of that Austrian attack and the French hold on the field through the date. No village clock of the afternoon is kept.',
+      consequence: 'A French victory at Rivoli Veronese fixed the defeat of the Austrian army that had come against the village. Napoleon and Joubert were the commanders of the side that had won. The men who had stood against them did not remain in possession when the fighting stopped. A pursuit is not the result kept here. Roads named for a withdrawal sit outside this date. The consequence kept for 14 January 1797 is the lost Austrian attack and the French hold on Rivoli Veronese.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Rivoli', publisher: 'Wikipedia' },
+    { url: 'https://www.napoleon.org/en/magazine/places/rivoli-2/', publisher: 'Fondation Napoléon' },
+  ],
+};
+
+export const joubert: EraFigure = {
+  id: 'joubert',
+  name: 'Joubert',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia styles him Barthélemy Joubert, the French general holding the post east of Lake Garda whom the Austrians tried to overwhelm before the battle of Rivoli. The Fondation Napoléon page says Bonaparte, seconded by Joubert, won at Rivoli Veronese on 14 January 1797. Barthélemy is not on that page, so the life uses Joubert.',
+  bio: {
+    primary: 'Joubert commanded the French post at Rivoli Veronese, and on 14 January 1797 he and Napoleon defeated the Austrians there.',
+    secondary: 'Joubert held the French troops at Rivoli Veronese when an Austrian army came against that village in January 1797. On 14 January Napoleon joined him, and together they defeated the attack. His share was command of the post that received the onset and then helped to win the day. The longer personal name is left out of this life. What remains is that victory over the Austrians at Rivoli Veronese.',
+    university: 'Joubert is the French commander whose post at Rivoli Veronese met the Austrian attack of 14 January 1797. Napoleon arrived and the French defeated the force that had come against the village. Joubert’s men were already on the ground when the battle opened, and he remained with the side that won. No table of battalions is adopted, and the longer form of his name is omitted because it is not shared. What remains is his conduct of the French post at Rivoli Veronese, and the victory that sent the Austrian attack off the field. The date is that January day alone.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Rivoli', publisher: 'Wikipedia' },
+    { url: 'https://www.napoleon.org/en/magazine/places/rivoli-2/', publisher: 'Fondation Napoléon' },
+  ],
+};
+
+export const rivoli1797Place: EraLine = {
+  id: 'rivoli_1797_place',
+  name: 'Rivoli Veronese',
+  from: '1797-01-14',
+  to: '1797-01-14',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 14 January 1797 Napoleon and Joubert’s French army defeated an Austrian force at Rivoli Veronese.',
+  waypoints: [{ name: 'Rivoli Veronese', lat: 45.5721038, lng: 10.8117451 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Rivoli', publisher: 'Wikipedia' },
+    { url: 'https://www.napoleon.org/en/magazine/places/rivoli-2/', publisher: 'Fondation Napoléon' },
+  ],
+};
+
+export const rivoli1797Links: EraLink[] = [
+  { lineId: 'rivoli_1797_place', eventId: 'rivoli_1797', at: 0 },
+];
