@@ -2419,8 +2419,8 @@ export const beirut1982: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Israel', 'Lebanon'],
   figures: [],
-  note: 'Wikipedia names Operation Peace for Galilee, the attack on ambassador Shlomo Argov, and Ariel Sharon’s direction of the army. Britannica does not give that operation name, that ambassador, or Sharon. The Office of the Historian records the attack on Argov in London on 3 June 1982 and the invasion on 6 June. Those details are not used above. Bashir Gemayel’s assassination, and the camps at Sabra and Shatila, appear in both accounts.',
-  mapNote: 'Beirut, the capital Israeli forces besieged after invading Lebanon on 6 June 1982.',
+  note: 'Wikipedia names Operation Peace for Galilee, the attack on ambassador Shlomo Argov, and Ariel Sharon’s direction of the army. Britannica does not give that operation name, that ambassador, or Sharon. The Office of the Historian records the attack on Argov in London on 3 June 1982 and the invasion on 6 June. Those details are not used above. Bashir Gemayel’s assassination, and the camps at Sabra and Shatila, appear in both accounts. Wikipedia and MERIP place the coastal column at Tyre, then Sidon, then the approaches of Beirut. Damour is a stage on the MERIP page. Wikipedia names Damour in the planned route, not as a town the column is said to have reached, so Damour is not a waypoint.',
+  mapNote: 'Israeli troops went along the coast from Tyre to Sidon, and then besieged Beirut.',
   levels: {
     primary: {
       cause: 'Palestinian fighters based in southern Lebanon had been striking Israel, and Israel set out to stop those raids.',
@@ -2441,6 +2441,7 @@ export const beirut1982: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/1982_Lebanon_War', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Lebanese-Civil-War', publisher: 'Britannica' },
+    { url: 'https://www.merip.org/1982/09/the-war-in-lebanon/', publisher: 'MERIP' },
   ],
 };
 
@@ -3497,8 +3498,8 @@ export const kabul1996: EraEvent = {
   fronts: ['asia'],
   countries: ['Afghanistan'],
   figures: [],
-  note: 'Encyclopedia.com dates the seizure of Kabul to 27 September 1996 and names President Burhan al-Din Rabbani as the man ousted. The Wikipedia civil-war page ends on 27 September 1996 with the Taliban taking control of Kabul, and it also places Kandahar, then Herat, then Jalalabad, then Kabul. Jalalabad is not on the encyclopedia page, so it is not a second place. Rabbani is not named in the account above. Mullah Omar’s April proclamation is not the September seizure, so no life is added.',
-  mapNote: 'Kabul, the Afghan capital the Taliban seized on 27 September 1996.',
+  note: 'Encyclopedia.com dates the seizure of Kabul to 27 September 1996 and names President Burhan al-Din Rabbani as the man ousted. The Wikipedia civil-war page ends on 27 September 1996 with the Taliban taking control of Kabul, and it also places Kandahar, then Herat, then Jalalabad, then Kabul. Jalalabad is not on the encyclopedia page, so it is not a waypoint. Both pages place Kandahar, then Herat, then Kabul, and that is the march. Rabbani is not named in the account above. Mullah Omar’s April proclamation is not the September seizure, so no life is added.',
+  mapNote: 'The Taliban took Kandahar, then Herat, and on 27 September 1996 they seized Kabul.',
   levels: {
     primary: {
       cause: 'The Taliban had already taken Kandahar and then Herat, and their campaign was closing on Afghanistan’s capital.',
@@ -4882,6 +4883,45 @@ export const lyndonJohnson: EraFigure = {
   ],
 };
 
+export const mariupol2022: EraEvent = {
+  id: 'mariupol_2022',
+  date: '2022-05-20',
+  precision: 'day',
+  title: 'The siege of Mariupol ends',
+  kind: 'siege',
+  fronts: ['eastern_europe'],
+  countries: ['Russia', 'Ukraine'],
+  figures: [],
+  note: 'Wikipedia dates the surrender of the remaining Ukrainian troops at the Azovstal Iron and Steel Works to 20 May 2022 and says Ukraine then lost control of Mariupol. The BBC page of 20 May 2022 says Russia declared victory in the port and that the last fighters at the Azovstal plant had surrendered. A figure of 531 troops is printed on the BBC page only and is not used above. Volodymyr Zelenskyy speaks on the BBC page about letting the defenders leave. He did not command the force that took the city, so no life is added. Putin already has a life for 2022. Azovstal is a plant inside Mariupol, so the point is the city.',
+  mapNote: 'Mariupol, the Ukrainian port where the last fighters at Azovstal surrendered on 20 May 2022.',
+  story: {
+    cause: 'Russian forces had besieged Mariupol, a port in Ukraine, for months.',
+    what: 'On 20 May 2022 the last fighters at Azovstal surrendered.',
+    consequence: 'The siege ended, and Russian forces held the city.',
+  },
+  levels: {
+    primary: {
+      cause: 'Russia had shut a Ukrainian port inside a siege that ran for months before the last stronghold gave way.',
+      what: 'On 20 May 2022 the last Ukrainian troops at Azovstal surrendered, and Russia claimed victory in Mariupol.',
+      consequence: 'With those defenders gone, the siege of the port was over and the city was in Russian hands.',
+    },
+    secondary: {
+      cause: 'Mariupol lay on the Ukrainian shore, and Russian columns had cut the port off during the war. Shelling went on for months while food, water, and aid failed. Soldiers kept a final foothold at the Azovstal works, a vast industrial site beside the harbour. The port could not be called fully taken while that foothold remained. May’s surrender is the close of that encirclement, rather than the opening of a fresh assault.',
+      what: 'The calendar day is 20 May 2022. Ukrainian fighters who still held the Azovstal steel works gave themselves up. Russia announced that the battle for the port was won and that the city had passed under its control. The works had been the final pocket still outside the ring. Their departure finished the hold-out. What the day records is a capitulation inside a besieged harbour, after a long blockade.',
+      consequence: 'Once the Azovstal garrison had left, Mariupol was no longer a city with a defended corner. Russian troops possessed the port they had surrounded for months. The harbour did not return to Ukrainian control after that surrender. The blockade closed, and the industrial refuge ceased to shelter the last soldiers. Possession of the shore town changed on that May day.',
+    },
+    university: {
+      cause: 'Mariupol’s loss was produced by encirclement. Russian forces drew a ring around the Ukrainian port and kept it shut for months. Bombardment ground down the districts inside that ring, and food, water, and humanitarian relief failed. Civilians and the garrison were trapped together. The steel complex called Azovstal became the garrison’s last refuge beside the harbour. While those soldiers held the works, the port was not wholly subdued. Shortage of food and water, and aid kept out of the city, brought the siege to its May capitulation.',
+      what: 'Capitulation came on 20 May 2022. The Ukrainian soldiers who remained inside Azovstal laid down their arms and left the complex. Russian authorities declared the struggle for Mariupol finished and the port secured. Until that hour the works had been the sole district the attackers had not mastered. The garrison’s surrender is the deed the date names. It closed resistance in an industrial stronghold, after months in which the city had been bombarded and cut off.',
+      consequence: 'After the garrison walked out, no Ukrainian force still denied Russia the port. The siege, measured in months of isolation, bombardment, and want of food and water, was over. Mariupol lay in ruins, and the steel works no longer hid the last defenders. The harbour was in Russian possession. What ended on 20 May was the fall of that coastal city, whose final strongpoint had given up. Ukraine did not hold Mariupol once the surrender was complete.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Mariupol', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-europe-61529877', publisher: 'BBC' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -5485,20 +5525,30 @@ const belgrade1999PlaceLinks: EraLink[] = [
 ];
 
 const beirut1982Place: EraLine = {
-  id: 'beirut_1982_place',
-  name: 'Beirut',
+  id: 'tyre_sidon_beirut_1982_march',
+  name: 'Tyre to Beirut',
   from: '1982-06-06',
-  to: '1982-06-06',
+  to: '1982-06',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Israel',
-  summary: 'On 6 June 1982 Israel invaded Lebanon and besieged Beirut.',
-  waypoints: [{ name: 'Beirut', lat: 33.8959203, lng: 35.47843 }],
-  sources: beirut1982.sources,
+  summary:
+    'In June 1982 Israeli forces advanced along the coast from Tyre to Sidon, and then reached the outskirts of Beirut.',
+  waypoints: [
+    { name: 'Tyre', lat: 33.2721211, lng: 35.1964023 },
+    { name: 'Sidon', lat: 33.5642272, lng: 35.3753211 },
+    { name: 'Beirut', lat: 33.8959203, lng: 35.47843 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/1982_Lebanon_War', publisher: 'Wikipedia' },
+    { url: 'https://www.merip.org/1982/09/the-war-in-lebanon/', publisher: 'MERIP' },
+  ],
 };
 
 const beirut1982PlaceLinks: EraLink[] = [
-  { lineId: 'beirut_1982_place', eventId: 'beirut_1982', at: 0 },
+  { lineId: 'tyre_sidon_beirut_1982_march', eventId: 'beirut_1982', at: 0 },
+  { lineId: 'tyre_sidon_beirut_1982_march', eventId: 'beirut_1982', at: 1 },
+  { lineId: 'tyre_sidon_beirut_1982_march', eventId: 'beirut_1982', at: 2 },
 ];
 
 const kargil1999Place: EraLine = {
@@ -5912,20 +5962,27 @@ const managua1979PlaceLinks: EraLink[] = [
 ];
 
 export const kabul1996Place: EraLine = {
-  id: 'kabul_1996_place',
-  name: 'Kabul',
-  from: '1996-09-27',
+  id: 'kandahar_herat_kabul_1996_march',
+  name: 'Kandahar to Kabul',
+  from: '1994-11-05',
   to: '1996-09-27',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Taliban',
-  summary: 'On 27 September 1996 the Taliban seized Kabul and took control of the Afghan capital.',
-  waypoints: [{ name: 'Kabul', lat: 34.5269503, lng: 69.1850584 }],
+  summary:
+    'The Taliban captured Kandahar on 5 November 1994, took Herat in September 1995, and seized Kabul on 27 September 1996.',
+  waypoints: [
+    { name: 'Kandahar', lat: 31.6205738, lng: 65.7157573 },
+    { name: 'Herat', lat: 34.3491443, lng: 62.2163252 },
+    { name: 'Kabul', lat: 34.5269503, lng: 69.1850584 },
+  ],
   sources: kabul1996.sources,
 };
 
 const kabul1996PlaceLinks: EraLink[] = [
-  { lineId: 'kabul_1996_place', eventId: 'kabul_1996', at: 0 },
+  { lineId: 'kandahar_herat_kabul_1996_march', eventId: 'kabul_1996', at: 0 },
+  { lineId: 'kandahar_herat_kabul_1996_march', eventId: 'kabul_1996', at: 1 },
+  { lineId: 'kandahar_herat_kabul_1996_march', eventId: 'kabul_1996', at: 2 },
 ];
 
 export const khartoum2023Place: EraLine = {
@@ -6361,6 +6418,24 @@ const telAviv1995PlaceLinks: EraLink[] = [
   { lineId: 'tel_aviv_1995_place', eventId: 'rabin_1995', at: 0 },
 ];
 
+const mariupol2022Place: EraLine = {
+  id: 'mariupol_2022_place',
+  name: 'Mariupol',
+  from: '2022-05-20',
+  to: '2022-05-20',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Russia',
+  summary:
+    'On 20 May 2022 the last Ukrainian fighters at Azovstal surrendered, and Russia claimed Mariupol.',
+  waypoints: [{ name: 'Mariupol', lat: 47.0957648, lng: 37.5499621 }],
+  sources: mariupol2022.sources,
+};
+
+const mariupol2022PlaceLinks: EraLink[] = [
+  { lineId: 'mariupol_2022_place', eventId: 'mariupol_2022', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -6421,6 +6496,7 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   aden2000Place,
   prague1989Place,
   telAviv1995Place,
+  mariupol2022Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -6482,6 +6558,7 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...aden2000PlaceLinks,
   ...prague1989PlaceLinks,
   ...telAviv1995PlaceLinks,
+  ...mariupol2022PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
