@@ -1568,6 +1568,8 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'metaurus_207_place', eventId: 'metaurus_207', at: 0 },
   { lineId: 'alesia_52_march', eventId: 'alesia_52', at: 0 },
   { lineId: 'alesia_52_march', eventId: 'alesia_52', at: 1 },
-  { lineId: 'demetrias_thermopylae_191', eventId: 'thermopylae_191', at: 1 },
-  { lineId: 'carthago_nova_baecula_208', eventId: 'carthago_nova_209', at: 0 },
+  { lineId: 'demetrias_thermopylae191', eventId: 'thermopylae_191', at: 0 },
+  { lineId: 'demetrias_thermopylae191', eventId: 'thermopylae_191', at: 1 },
+  { lineId: 'carthago_nova_baecula208', eventId: 'carthago_nova_209', at: 0 },
+  { lineId: 'carthago_nova_baecula208', eventId: 'carthago_nova_209', at: 1 },
 ];
