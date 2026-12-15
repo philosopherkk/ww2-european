@@ -99,6 +99,10 @@ import {
   LATE_MEDIEVAL_ROUND25_FIGURES,
   LATE_MEDIEVAL_ROUND25_LINES,
   LATE_MEDIEVAL_ROUND25_LINKS,
+  LATE_MEDIEVAL_ROUND26_EVENTS,
+  LATE_MEDIEVAL_ROUND26_FIGURES,
+  LATE_MEDIEVAL_ROUND26_LINES,
+  LATE_MEDIEVAL_ROUND26_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -559,6 +563,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND25_LINES,
       figures: LATE_MEDIEVAL_ROUND25_FIGURES,
       links: LATE_MEDIEVAL_ROUND25_LINKS,
+    },
+    {
+      id: 'visby-nafels-arbedo',
+      title: 'Visby, Näfels, and Arbedo',
+      monthLabel: 'July 1361 – June 1422',
+      events: LATE_MEDIEVAL_ROUND26_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND26_LINES,
+      figures: LATE_MEDIEVAL_ROUND26_FIGURES,
+      links: LATE_MEDIEVAL_ROUND26_LINKS,
     },
   ] as EraEpisode[],
 };

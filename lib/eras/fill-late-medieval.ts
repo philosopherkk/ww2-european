@@ -5690,3 +5690,293 @@ export const LATE_MEDIEVAL_ROUND25_LINKS: EraLink[] = [
   ...morgarten1315Links, ...montiel1369Links, ...roosebeke1382Links,
 ];
 
+
+const visby1361: EraEvent = {
+  id: 'visby_1361',
+  date: '1361-07-27',
+  precision: 'day',
+  title: 'Battle of Visby',
+  kind: 'battle',
+  fronts: ['scandinavia'],
+  countries: ['Denmark', 'Gotland'],
+  figures: [],
+  note: 'Wikipedia and Medievalists.net both set the fight on 27 July 1361 near Visby on Gotland, with a Danish victory and about 1,800 dead among the local defenders. Medievalists.net calls the Hanseatic League a partner of Denmark in the battle. Wikipedia has the Danish king against Gutnish yeomen, and has the town of Visby surrender afterwards. The king’s name, Valdemar IV, appears in the Wikipedia account. Medievalists.net also records 1,185 skeletons from the mass graves.',
+  mapNote: 'On 27 July 1361 a Danish army defeated the men of Gotland near the town of Visby.',
+  story: {
+    cause: 'In July 1361 a Danish army came against the men of Gotland.',
+    what: 'On 27 July 1361 the Danes defeated those men near Visby.',
+    consequence: 'About 1,800 local defenders were killed. The Danish army kept the field.',
+  },
+  levels: {
+    primary: {
+      cause: 'Denmark brought an army to the Swedish island of Gotland in July 1361 to fight the island’s own defenders.',
+      what: 'On 27 July the battle was fought near the town of Visby, and the Danish force won.',
+      consequence: 'Around 1,800 of the local Gotlanders were killed before the fighting on that ground came to an end.',
+    },
+    secondary: {
+      cause: 'Gotland is a Swedish island, and Visby is the town beside which this battle was fought. In July 1361 the forces of Denmark came against the local defenders of that island. The defenders were Gotlanders. The army that attacked them was Danish. Their collision was a Danish attack delivered near Visby, not a fight in some other country.',
+      what: 'The day of the battle was 27 July 1361. Near the town of Visby the local men met the Danish army and were beaten. The result was a decisive victory for the Danish force on that ground. The fight is remembered by the town’s name because that is where the defenders stood and fell. When the struggle ended, the Danes had won it.',
+      consequence: 'About 1,800 of the local Gotlanders were killed. That toll is the measure of the defeat beside Visby. The Danish army remained the victor when the killing stopped. The islanders who had faced them did not keep the field. What the day left was a Danish victory and a very heavy loss among the defenders of Gotland.',
+    },
+    university: {
+      cause: 'The Swedish island of Gotland was the place Denmark chose to fight in July 1361. Visby, the island’s town, gave the battle its name because the clash was fought near it. The men who opposed the invaders were the local defenders of Gotland, people of the island rather than a hired host brought from another realm. Denmark supplied the attacking army. The cause of the collision, as far as the battle itself shows, was that Danish onset against those defenders beside their town.',
+      what: 'On 27 July 1361 the two sides met near Visby. The local defenders stood against the Danish army and were overwhelmed. The victory was Denmark’s, and it was decisive: the defenders lost the ground. Visby, on Gotland, is the town that names the fight and the place where it was fought. Danish success on that day is the military result of the meeting.',
+      consequence: 'The local Gotlanders suffered about 1,800 killed, a loss large enough to destroy them as a formed body of fighters. The Danish force kept the victory when the battle ended. Visby remained the place-name of the defeat, marking where the island’s defenders had been beaten. The day is remembered for that Danish win and for the scale of the dead among the Gotlanders who stood near the town.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Visby',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.medievalists.net/2024/03/medieval-battle-injuries/',
+      publisher: 'Medievalists.net',
+    },
+  ],
+};
+
+
+const nafels1388: EraEvent = {
+  id: 'nafels_1388',
+  date: '1388-04-09',
+  precision: 'day',
+  title: 'Battle of Näfels',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Austria', 'Glarus'],
+  figures: ['donat_von_toggenburg', 'peter_von_thorberg'],
+  note: 'Wikipedia and the Historical Dictionary of Switzerland both date the battle 9 April 1388 and name Count Donat von Toggenburg and Knight Peter von Thorberg. Both give the Austrian main body about 5,000 men and the Glarus side about 400, and both record 54 confederate dead buried at Mollis. Wikipedia also prints an upper estimate of 1,700 Habsburg dead. Count Hans von Werdenberg-Sargans led a second column by the Kerenzerberg that turned back near Mollis.',
+  mapNote: 'On 9 April 1388 the men of Glarus defeated an Austrian army at Näfels after it had broken through the valley fortifications.',
+  story: {
+    cause: 'Austria had retaken Weesen. In April 1388 its army marched into Glarus.',
+    what: 'On 9 April 1388 Glarus defeated that Austrian army at Näfels.',
+    consequence: 'The Austrians fled toward Weesen. Many drowned when its bridge collapsed.',
+  },
+  levels: {
+    primary: {
+      cause: 'After an Austrian night attack recovered Weesen, Count Donat von Toggenburg and Peter von Thorberg led the main column toward Näfels.',
+      what: 'On 9 April 1388 they broke the valley fortifications, then scattered to plunder, and the Glarus men struck them in snow and fog.',
+      consequence: 'A short fight became a rout toward Weesen, where the bridge failed and many of the fugitives drowned.',
+    },
+    secondary: {
+      cause: 'During the Sempach war, Glarus and the confederates held the small town of Weesen, which Austria treated as a rebel valley’s outpost. On the night of 21–22 February 1388 an Austrian force stormed that town and drove the occupiers out. Early in April two columns set off to cut Glarus off from help. The larger, about 5,000 strong, marched under Count Donat von Toggenburg and the knight Peter von Thorberg.',
+      what: 'On 9 April 1388 that column smashed the letzi around Näfels. Roughly 400 men of Glarus, with a few dozen from Schwyz and Uri, fell back onto the western slope. Fog and driving snow hid them while the knights spread out to loot farms. They then rushed the disordered plunderers and broke the column in a brief struggle.',
+      consequence: 'The survivors ran for Weesen. The bridge there gave way, and a great number were thrown into the river and drowned. A second column, which had come over the Kerenzerberg, saw the wreck and turned about near Mollis. Fifty-four of the valley’s dead were buried in the parish church there.',
+    },
+    university: {
+      cause: 'The Habsburg reply to Glarus, after the valley council had declared itself free and after Weesen had been occupied in the wake of Sempach, was a night assault on 21–22 February 1388 that restored the lakeside town to Austria. From that base the main blow was planned for the spring. Count Donat von Toggenburg and Knight Peter von Thorberg were to bring some 5,000 men against the valley, while another 1,500 under Count Hans von Werdenberg-Sargans advanced by the Kerenzerberg so that Glarus could not be reinforced from the confederate side.',
+      what: 'On 9 April 1388 the principal column carried the Letzi of Näfels. The garrison, about 400 from Glarus plus small parties from Schwyz and Uri, retired to the western flank of the valley. Snow and fog covered the ground as the mounted force scattered to pillage. Out of that cover the Glarus men attacked the looters, and a short decisive fight shattered the column before it could reform.',
+      consequence: 'Pursuit carried the rout to Weesen, where the collapse of the bridge dropped large numbers into the water. The Kerenzerberg column, watching from Beglingen by Mollis, went home without fighting. Fifty-four fallen men of Glarus and the confederacy were laid in the parish church at Mollis, and the enemy dead were reckoned at several hundred. The victory became the valley’s founding memory of freedom from Austrian lordship.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_N%C3%A4fels',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://hls-dhs-dss.ch/de/articles/008873/2021-01-15/',
+      publisher: 'Historical Dictionary of Switzerland',
+    },
+  ],
+};
+
+
+const arbedo1422: EraEvent = {
+  id: 'arbedo_1422',
+  date: '1422-06-30',
+  precision: 'day',
+  title: 'Battle of Arbedo',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['Milan', 'Swiss Confederacy'],
+  figures: ['francesco_carmagnola'],
+  note: 'Wikipedia and the Historical Dictionary of Switzerland both date the fight 30 June 1422 and name Francesco Bussone da Carmagnola. Wikipedia’s strength line runs from 8,000 to 16,000 on the Milanese side, and one chronicle it cites puts Swiss dead near 400. The dictionary prints 16,000 Milanese, including 5,000 horse, against 2,500 Swiss, and several hundred dead on each side. Filippo Maria Visconti is named in the dictionary. History of War gives the same day and the dismounted attack.',
+  mapNote: 'On 30 June 1422 a Milanese army under Carmagnola defeated the Swiss at the village of Arbedo, north of Bellinzona.',
+  story: {
+    cause: 'Uri and Unterwalden refused to sell Bellinzona. Milan then sent a captain to seize it.',
+    what: 'On 30 June 1422 Carmagnola defeated those Swiss at Arbedo.',
+    consequence: 'The confederates left the ground. Milan held Bellinzona afterwards.',
+  },
+  levels: {
+    primary: {
+      cause: 'Uri and Unterwalden had purchased Bellinzona from the House of Sax and turned down Milan’s offer to buy the fortress back.',
+      what: 'On 30 June 1422 dismounted men-at-arms and flanking crossbowmen drove the Swiss halberdiers back at Arbedo.',
+      consequence: 'Both sides took heavy losses. The Swiss withdrew, and Milan remained master of Bellinzona.',
+    },
+    secondary: {
+      cause: 'Bellinzona was the stronghold Uri and Unterwalden had acquired in 1419 from the lords of Sax, and they declined when the duchy asked to repurchase it. Milan answered by dispatching the condottiere Francesco Bussone da Carmagnola, who overran the garrison and occupied the town. Contingents from Lucerne and Zug then joined the bid to win the fortress again, and the hosts came together a short distance to the north.',
+      what: 'The clash of 30 June 1422 began with the confederates beating off cavalry charges. Carmagnola next posted crossbowmen against their sides and told his men-at-arms to dismount and fight with lances, which outreached the halberds. That pressure pushed the Swiss onto a slope. Foragers then appeared. The Milanese, mistaking them for reinforcements, paused to dress ranks, and in that interval the confederates quitted the ground.',
+      consequence: 'Losses were severe for the duchy and for the cantons. Carmagnola’s success left Bellinzona in Milanese hands and restored the Leventina, and the reverse cooled confederate ambitions farther south for a long time.',
+    },
+    university: {
+      cause: 'Control of the fortified town bought from the House of Sax in 1419 gave Uri and Unterwalden a grip on the southern approaches, including the Leventina. A Milanese proposal to purchase that town was rejected in 1422. The duchy then committed a professional company under Francesco Bussone da Carmagnola, who took the place from its garrison within a few days. Only after that occupation did Lucerne, Zug and the original holders gather for a counterstroke, which brought them to a village a little way north of the fortress.',
+      what: 'On 30 June 1422 Carmagnola struck the confederates in their camp at Arbedo. Halberd formations initially repelled mounted assaults, yet crossbow fire into the flanks and a line of men-at-arms fighting on foot with longer lances reversed the momentum and drove the defenders uphill. A band that had gone off to plunder was mistaken, as it returned, for a fresh contingent. While the attackers halted to reorder, the defenders broke contact and left the valley fight rather than renew it.',
+      consequence: 'Losses on both sides were heavy. What the day settled was possession: Bellinzona and the Leventina stayed with Milan, and the conquests south of the town were given up. The defeat checked confederate expansion in that direction for a long time. Uri and Unterwalden did not recover the fortress they had refused to sell. The battle closed the southern campaign that Carmagnola had opened by occupying Bellinzona.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Arbedo',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://hls-dhs-dss.ch/articles/008899/2015-06-16/',
+      publisher: 'Historical Dictionary of Switzerland',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_arbedo.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+
+const francescoCarmagnola: EraFigure = {
+  id: 'francesco_carmagnola',
+  name: 'Francesco Bussone da Carmagnola',
+  role: 'commander',
+  country: 'Milan',
+  allegiance: 'Milan',
+  note: 'Wikipedia names him Francesco Bussone da Carmagnola. The Historical Dictionary of Switzerland names him Francesco di Carmagnola. They are the same condottiere.',
+  bio: {
+    primary: 'Francesco Bussone da Carmagnola commanded the Milanese army that occupied Bellinzona and defeated the Swiss at Arbedo on 30 June 1422.',
+    secondary: 'A professional condottiere in the service of Milan, Francesco Bussone da Carmagnola was given the army that retook Bellinzona in 1422 after Uri and Unterwalden refused to sell the fortress. At Arbedo on 30 June he met the cantonal counter-attack, set crossbowmen on the flanks, and sent dismounted men-at-arms forward with lances. The Swiss left the field, and Bellinzona remained his master’s.',
+    university: 'Francesco Bussone da Carmagnola was the condottiere Milan entrusted with recovering Bellinzona from Uri and Unterwalden in 1422. He seized the fortress from its garrison, then gathered a much larger host and struck the confederate camp at Arbedo on 30 June. When halberdiers threw back his cavalry, he answered with flanking crossbows and with men-at-arms who had got down from their horses to fight on foot. A pause, caused when foragers were taken for reinforcements, let the Swiss disengage, but the day was his: the town and the Leventina stayed Milanese, and the southern push of the cantons stopped.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Arbedo',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://hls-dhs-dss.ch/articles/008899/2015-06-16/',
+      publisher: 'Historical Dictionary of Switzerland',
+    },
+  ],
+};
+
+
+const donatVonToggenburg: EraFigure = {
+  id: 'donat_von_toggenburg',
+  name: 'Donat von Toggenburg',
+  role: 'commander',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'Wikipedia calls him Count Donat von Toggenburg. The Historical Dictionary of Switzerland calls him Graf Donat von Toggenburg.',
+  bio: {
+    primary: 'Count Donat von Toggenburg led the Austrian column that broke into Näfels on 9 April 1388 and was then routed by the men of Glarus.',
+    secondary: 'Count Donat von Toggenburg commanded the larger Austrian column in the spring attack on Glarus. With the knight Peter von Thorberg he brought about 5,000 men from the recovered town of Weesen, carried the fortifications at Näfels on 9 April 1388, and let the force scatter to plunder. Glarus men, hidden by snow and fog, broke that column, and the flight ended at the fallen bridge of Weesen.',
+    university: 'Count Donat von Toggenburg was the nobleman placed over the main Habsburg column in the Näfels campaign of 1388. After Austria’s February recapture of Weesen, he and Peter von Thorberg were to isolate Glarus with some 5,000 soldiers while a second column used the Kerenzerberg. On 9 April he forced the valley’s Letzi. The attack then lost order as men dispersed to loot, and the Glarus counterstroke in snow and fog turned his column into a rout that died at the bridge of Weesen. His command that day is the noble leadership of the column Glarus destroyed.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_N%C3%A4fels',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://hls-dhs-dss.ch/de/articles/008873/2021-01-15/',
+      publisher: 'Historical Dictionary of Switzerland',
+    },
+  ],
+};
+
+
+const peterVonThorberg: EraFigure = {
+  id: 'peter_von_thorberg',
+  name: 'Peter von Thorberg',
+  role: 'commander',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'Wikipedia calls him Knight Peter von Thorberg. The Historical Dictionary of Switzerland calls him Ritter Peter von Thorberg.',
+  bio: {
+    primary: 'Peter von Thorberg, with Count Donat von Toggenburg, led the Austrian army that stormed the Näfels fortifications on 9 April 1388 and was defeated.',
+    secondary: 'Knight Peter von Thorberg shared command of the main Austrian column sent against Glarus in April 1388. Beside Count Donat von Toggenburg he brought the force that broke the Letzi at Näfels on 9 April. Once the knights dispersed to pillage, men of Glarus attacked out of the snow and routed them, and the pursuit ended in drownings at the Weesen bridge.',
+    university: 'Peter von Thorberg was the knight who, with Count Donat von Toggenburg, directed the principal Habsburg column against Glarus in the spring of 1388. Their men, about 5,000, carried the Letzi of Näfels on 9 April and then spread through the valley to loot. Fog and snow hid a Glarus force of a few hundred, reinforced by small bands from Schwyz and Uri, which struck the plunderers and broke the column. Thorberg’s part in the day is that joint command of the army which forced the fortifications and did not survive the counter-attack as a formed body. The flight ran to Weesen, where the bridge collapsed.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_N%C3%A4fels',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://hls-dhs-dss.ch/de/articles/008873/2021-01-15/',
+      publisher: 'Historical Dictionary of Switzerland',
+    },
+  ],
+};
+
+
+const visby1361Place: EraLine = {
+  id: 'visby_1361_place',
+  name: 'Visby',
+  from: '1361-07-27',
+  to: '1361-07-27',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Denmark',
+  summary: 'On 27 July 1361 a Danish army defeated the men of Gotland near the town of Visby.',
+  waypoints: [
+    { name: 'Visby', lat: 57.6379361, lng: 18.2979820 },
+  ],
+  sources: visby1361.sources,
+};
+
+const nafels1388Place: EraLine = {
+  id: 'nafels_1388_place',
+  name: 'Näfels',
+  from: '1388-04-09',
+  to: '1388-04-09',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Glarus',
+  summary: 'On 9 April 1388 the men of Glarus defeated an Austrian army under Toggenburg and Thorberg at Näfels.',
+  waypoints: [
+    { name: 'Näfels', lat: 47.0997753, lng: 9.0630051 },
+  ],
+  sources: nafels1388.sources,
+};
+
+const arbedo1422Place: EraLine = {
+  id: 'arbedo_1422_place',
+  name: 'Arbedo',
+  from: '1422-06-30',
+  to: '1422-06-30',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Milan',
+  summary: 'On 30 June 1422 Francesco Bussone da Carmagnola’s Milanese army defeated the Swiss at the village of Arbedo.',
+  waypoints: [
+    { name: 'Arbedo', lat: 46.2153221, lng: 9.0447596 },
+  ],
+  sources: arbedo1422.sources,
+};
+
+const visby1361Links: EraLink[] = [
+  { lineId: 'visby_1361_place', eventId: 'visby_1361', at: 0 },
+];
+
+const nafels1388Links: EraLink[] = [
+  { lineId: 'nafels_1388_place', eventId: 'nafels_1388', at: 0 },
+];
+
+const arbedo1422Links: EraLink[] = [
+  { lineId: 'arbedo_1422_place', eventId: 'arbedo_1422', at: 0 },
+];
+
+export const LATE_MEDIEVAL_ROUND26_EVENTS: EraEvent[] = [
+  visby1361, nafels1388, arbedo1422,
+];
+
+export const LATE_MEDIEVAL_ROUND26_FIGURES: EraFigure[] = [
+  francescoCarmagnola, donatVonToggenburg, peterVonThorberg,
+];
+
+export const LATE_MEDIEVAL_ROUND26_LINES: EraLine[] = [
+  visby1361Place, nafels1388Place, arbedo1422Place,
+];
+
+export const LATE_MEDIEVAL_ROUND26_LINKS: EraLink[] = [
+  ...visby1361Links, ...nafels1388Links, ...arbedo1422Links,
+];
