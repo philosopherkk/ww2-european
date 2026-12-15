@@ -613,7 +613,7 @@ export const susaWeddings324: EraEvent = {
   fronts: ['asia'],
   countries: ['Macedon', 'Persia'],
   figures: [],
-  note: 'Both families place the ceremonies at Susa in 324 BC, one in the spring and one without a season, and both give Alexander and about eighty of his officers Persian brides. The second queen, Parysatis, and the dowries paid to more than ten thousand soldier marriages come through Aristobulus and are reported as a count rather than a census. One encyclopaedia is split inside itself on the order of the year, since its Opis article has the army leaving Susa for Opis after the weddings while its Alexander narrative puts the quarrel at Opis before them, so the march is drawn only on the movement both families share in the same year. Susa reuses the row already shipped for the road east to Persepolis; the page marker for Opis lies about twenty kilometres from the ruins row used here.',
+  note: 'Both accounts place the ceremonies at Susa in 324 BC, one in the spring and one without a season, and both give Alexander and about eighty of his officers Persian brides. The second queen, Parysatis, and the dowries paid to more than ten thousand soldier marriages come through Aristobulus and are reported as a count rather than a census. The account of Opis places that marriage at Susa just before Alexander came to Opis, and the life of Alexander places the feast at Susa in the spring of 324 and the army’s quarrel at Opis in the same year. Susa reuses the row already shipped for the road east to Persepolis; the page marker for Opis lies about twenty kilometres from the ruins row used here.',
   mapNote: 'Susa, the lowland Achaemenid treasury town below the Zagros where the army married in 324 BC, and the stage from which it moved on that year to Opis on the Tigris.',
   levels: {
     primary: {
@@ -645,6 +645,7 @@ const susaOpis324: EraLine = {
   from: '-324',
   to: '-324',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Macedon',
   summary: 'Alexander married Persian noblewomen at Susa in 324 BC and gave eighty of his officers brides there, then led the same army north-west to Opis on the Tigris, where the veterans refused to go on.',
   waypoints: [{ name: 'Susa', lat: 32.2003687, lng: 48.2489839 }, { name: 'Opis', lat: 33.0946356, lng: 44.5229272 }],
@@ -1078,5 +1079,6 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'salamis_306_place', eventId: 'salamis_306', at: 0 },
   { lineId: 'rhodes_305_place', eventId: 'rhodes_305', at: 0 },
   { lineId: 'susa_opis_324', eventId: 'susa_weddings_324', at: 0 },
+  { lineId: 'susa_opis_324', eventId: 'susa_weddings_324', at: 1 },
   { lineId: 'tarentum_heraclea_280', eventId: 'heraclea_280', at: 1 },
 ];

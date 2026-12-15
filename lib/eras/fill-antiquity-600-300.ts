@@ -502,9 +502,9 @@ export const pelusium525: EraEvent = {
   countries: ['Persia', 'Egypt'],
   figures: ['cambyses_ii'],
   note:
-    'The longer record dates little in this passage precisely and leans on Greek writers: it puts the fighting at Pelusium in 525 BC, gives the flight to Memphis, the capture of the pharaoh after Memphis fell, and his suicide after a failed revolt, with the losses taken from Ctesias, fifty thousand against seven thousand. The shorter record prints 525 BC as the year of the conquest, places the battle in the Nile Delta, adds the capture of Heliopolis and Memphis, and credits the plan to Cyrus. It also sets aside the cruelty story: Herodotus attributed many atrocities in Egypt to madness, while contemporary Egyptian sources suggest those accusations must largely be discounted, and early rule was conciliatory. Sacred animals in the front line come from a later writer and are handed down as an allegation. Only one writer names the desert road from Gaza, so the place shown is the battlefield town itself.',
+    'The longer record dates little in this passage precisely and leans on Greek writers: it puts the fighting at Pelusium in 525 BC, gives the flight to Memphis, the capture of the pharaoh after Memphis fell, and his suicide after a failed revolt, with the losses taken from Ctesias, fifty thousand against seven thousand. The shorter record prints 525 BC as the year of the conquest, places the battle in the Nile Delta, adds the capture of Heliopolis and Memphis, and credits the plan to Cyrus. It also sets aside the cruelty story: Herodotus attributed many atrocities in Egypt to madness, while contemporary Egyptian sources suggest those accusations must largely be discounted, and early rule was conciliatory. Sacred animals in the front line come from a later writer and are handed down as an allegation. Only one writer names the desert road from Gaza, so that road is not marked. Both name the fight at Pelusium and the capture of Memphis afterwards, and those two towns are the places shown. Heliopolis is named in only one of them.',
   mapNote:
-    'Pelusium, the eastern approach to the Nile Delta in Egypt, reached along the desert road from Gaza. The marked point sits on the archaeological site of the ancient town, at the edge of the modern shore line.',
+    'In 525 BC Cambyses broke the Egyptian army at Pelusium, on the eastern edge of the Nile Delta. The survivors fled to Memphis, which he then took.',
   levels: {
     primary: {
       cause:
@@ -539,14 +539,18 @@ export const pelusium525: EraEvent = {
 
 const pelusium525Place: EraLine = {
   id: 'pelusium_525_place',
-  name: 'Pelusium',
+  name: 'Pelusium to Memphis',
   from: '-525',
   to: '-525',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Persia',
   summary:
-    'In 525 BC the Persian army under Cambyses II crossed the desert road from Gaza and broke the Egyptian force at Pelusium, the eastern approach to the Nile Delta; the survivors fled to Memphis, which fell soon after.',
-  waypoints: [{ name: 'Pelusium', lat: 31.0427961, lng: 32.540289 }],
+    'In 525 BC Cambyses II defeated the Egyptian army at Pelusium and then took Memphis, where the survivors had fled.',
+  waypoints: [
+    { name: 'Pelusium', lat: 31.0427961, lng: 32.540289 },
+    { name: 'Memphis', lat: 29.8544582, lng: 31.2615188 },
+  ],
   sources: pelusium525.sources,
 };
 
@@ -686,6 +690,7 @@ const babylon539Place: EraLine = {
   from: '-539-10',
   to: '-539-10',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Persia',
   summary:
     'In October 539 BCE the Persian army defeated the Babylonians at Opis, marched on and took Babylon without a battle, and captured Nabonidus, king of Babylon.',
@@ -1899,10 +1904,12 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'olynthus_348_place', eventId: 'olynthus_348', at: 0 },
   { lineId: 'thebes_335_place', eventId: 'thebes_335', at: 0 },
   { lineId: 'pelusium_525_place', eventId: 'pelusium_525', at: 0 },
+  { lineId: 'pelusium_525_place', eventId: 'pelusium_525', at: 1 },
   { lineId: 'mycale_479_march', eventId: 'mycale_479', at: 0 },
   { lineId: 'mycale_479_march', eventId: 'mycale_479', at: 1 },
   { lineId: 'nemea_394_place', eventId: 'nemea_394', at: 0 },
   { lineId: 'leuctra_371_place', eventId: 'leuctra_371', at: 0 },
+  { lineId: 'babylon_539_place', eventId: 'babylon_539', at: 0 },
   { lineId: 'babylon_539_place', eventId: 'babylon_539', at: 1 },
   { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 0 },
   { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 1 },

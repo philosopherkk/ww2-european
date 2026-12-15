@@ -788,6 +788,7 @@ const ahmoseHyksosMarch: EraLine = {
   from: '-1530',
   to: '-1530',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Egypt',
   summary: "Ahmose I took the Hyksos capital Avaris in the eastern delta and then pursued its survivors to Sharuhen in Palestine, which fell after a three-year siege.",
   waypoints: [
@@ -1630,6 +1631,7 @@ const tutankhamunMemphisMarch: EraLine = {
   from: '-1332',
   to: '-1332',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Egypt',
   summary: 'Early in his reign Tutankhamun left Amarna and moved the royal residence to Memphis.',
   waypoints: [
