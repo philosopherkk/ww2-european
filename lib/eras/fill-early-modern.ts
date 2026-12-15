@@ -7655,3 +7655,241 @@ export const archibaldStrachan: EraFigure = {
     { url: 'https://bcw-project.org.uk/military/third-civil-war/carbisdale', publisher: 'BCW Project' },
   ],
 };
+
+export const maidstone1648: EraEvent = {
+  id: 'maidstone_1648',
+  date: '1648-06-01',
+  precision: 'day',
+  title: "Battle of Maidstone",
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['thomas_fairfax', 'earl_of_norwich'],
+  note: "Wikipedia and the BCW Project both date the fight 1 June 1648 and both send Sir Thomas Fairfax across the Medway into Maidstone against the Earl of Norwich. Wikipedia names the crossing East Farleigh Bridge. The BCW Project names Farleigh Bridge, south-west of the town. Troop totals are not the same, so none are stated. Wikipedia times the fall of the town just after midnight. The BCW Project times the royalist break at about eleven o’clock, so the hour is not stated. Sir Thomas Fairfax already has a life.",
+  mapNote: "On 1 June 1648 Fairfax crossed the Medway at East Farleigh and took Maidstone from the Earl of Norwich.",
+  story: {
+    cause: "Kent rose for the king. Norwich massed a host outside Maidstone.",
+    what: "On 1 June 1648 Fairfax crossed at East Farleigh. He then took the town.",
+    consequence: "The Kent field army broke up. Norwich fled towards London, then entered Essex.",
+  },
+  levels: {
+    primary: {
+      cause: "In May 1648 royalists occupied several Kentish towns, and the Earl of Norwich gathered men outside Maidstone. Parliament ordered Sir Thomas Fairfax to crush that rising before it could threaten London.",
+      what: "On 1 June he crossed the Medway and attacked the county town from the south. Barricades in the streets were forced, and the defenders were driven back through the place.",
+      consequence: "Maidstone’s loss ended the Kent rising as a threat to the capital. Norwich led a remnant away, found London shut, and carried the survivors into Essex.",
+    },
+    secondary: {
+      cause: "Royalists had seized towns in Kent, and the Earl of Norwich was named leader of that county force. A large part of his men lay outside Maidstone while a detachment held the streets. Sir Thomas Fairfax marched to retake the town before the rising could settle.",
+      what: "He did not charge the body posted outside. A flank move crossed the Medway by the bridge on the southern side and brought the fight into the streets. Barricades were forced in turn, and the defenders were driven back through Maidstone until the town was lost.",
+      consequence: "Men who had stayed outside began to disperse once the streets were taken. Norwich led a remnant towards the capital, found the gates shut, and went on into Essex. Fairfax followed that column. The Kent rising no longer held a town on the road to London.",
+    },
+    university: {
+      cause: "The Kent rising of 1648 put a royalist force under the Earl of Norwich between the Medway and London. Towns had been occupied for the king, and Maidstone was one of them. Fairfax brought veteran regiments against that town rather than leave the occupation to harden into a march on the capital. The task was to break the rising where it stood, before the earl could treat the county town as a base for a move on the city.",
+      what: "The stroke on 1 June was a river crossing, not a direct blow at the camp outside. The bridge on the south side of the Medway was the way in. From that bank he stormed the streets the same day. The larger royalist body did not enter the town. Barricade after barricade decided who held Maidstone, and the earl himself took no part in that fighting.",
+      consequence: "Without the county town the Kent campaign could not open London. The city gates were closed against Norwich, and what remained of his following moved into Essex, where Fairfax pursued it. The southern war did not end on the Medway. It was carried on by the men who escaped Maidstone, and those fugitives joined the force that later stood at Colchester. That pursuit is the result of the day.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Maidstone', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/second-civil-war/kent-essex', publisher: 'BCW Project' },
+  ],
+};
+
+export const earlOfNorwich: EraFigure = {
+  id: 'earl_of_norwich',
+  name: "Earl of Norwich",
+  role: 'commander',
+  country: "England",
+  allegiance: "Royalists",
+  note: "Wikipedia and the BCW Project both call him the Earl of Norwich and both give him the Kent royalist command in 1648. Both keep him out of the street fight at Maidstone on 1 June and both send him on into Essex after London was closed to him. Wikipedia’s Maidstone page calls the body he left outside the town his main force on Burham Heath. The BCW Project places the rendezvous at Burham Heath and the main body on Penenden Heath, so the heath is not named in the life. Sir Thomas Fairfax already has a life.",
+  bio: {
+    primary: "The Earl of Norwich led the Kent royalists in 1648, lost Maidstone to Fairfax on 1 June, and then joined the defence of Colchester.",
+    secondary: "Norwich was proclaimed leader of the Kent insurgents who had seized the Medway towns in May 1648. He kept the larger part of that host outside Maidstone while Fairfax took the streets on 1 June, and he did not fight in the town. Shut out of London, he crossed into Essex, met Lucas, and stood the long defence of Colchester until the garrison gave up. Parliament, not a firing squad, was left to judge him.",
+    university: "Norwich is the nobleman who held the command of the Kent rising and then of its remnant inside Colchester. He was proclaimed leader, and he concentrated the county force on Maidstone while a detachment held the streets. When the town fell on 1 June 1648 he was still with the body outside it, and he marched that body towards the capital. The gates stayed shut. He then joined Lucas in Essex and shared the siege of Colchester. After the surrender his fate was reserved to parliament, unlike Lucas and Lisle, who were shot. What this life keeps is that command, from the Kent proclamation through the loss of Maidstone to the end at Colchester.",
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Maidstone', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/second-civil-war/kent-essex', publisher: 'BCW Project' },
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Colchester', publisher: 'Wikipedia' },
+  ],
+};
+
+export const eastFarleighMaidstone1648: EraLine = {
+  id: 'east_farleigh_maidstone_1648',
+  name: "East Farleigh to Maidstone",
+  from: '1648-06-01',
+  to: '1648-06-01',
+  domain: 'land',
+  routeKind: 'march',
+  mover: "Parliament",
+  summary: "On 1 June 1648 Sir Thomas Fairfax crossed the Medway at East Farleigh and took Maidstone from the Earl of Norwich.",
+  waypoints: [
+    { name: "East Farleigh", lat: 51.2530715, lng: 0.4839081 },
+    { name: "Maidstone", lat: 51.2748258, lng: 0.5231646 },
+  ],
+  sources: maidstone1648.sources,
+};
+
+export const eastFarleighMaidstone1648Links: EraLink[] = [
+  { lineId: 'east_farleigh_maidstone_1648', eventId: 'maidstone_1648', at: 0 },
+  { lineId: 'east_farleigh_maidstone_1648', eventId: 'maidstone_1648', at: 1 },
+];
+
+export const colchester1648: EraEvent = {
+  id: 'colchester_1648',
+  date: '1648-06-12',
+  precision: 'day',
+  title: "Siege of Colchester",
+  kind: 'siege',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['thomas_fairfax', 'earl_of_norwich', 'sir_charles_lucas'],
+  note: "Wikipedia and the BCW Project both have Sir Charles Lucas occupy Colchester on 12 June 1648 after a march through Braintree, and both have Fairfax fail to storm the town on 13 June. Wikipedia dates the laying down of arms to the morning of 28 August. The BCW Project dates Fairfax’s occupation of the town to 27 August, so that day is not stated. Both record that news of Preston on 24 August opened talks. Strengths differ and are not stated. Sir Thomas Fairfax already has a life. The water of the Colne and the ring of siege works are in both. Warships at the river mouth are on the BCW Project page only.",
+  mapNote: "Lucas marched from Braintree into Colchester on 12 June 1648, and Fairfax failed to storm the town the next day.",
+  story: {
+    cause: "Lucas brought the Essex rising into Colchester. Fairfax followed him up from Kent.",
+    what: "On 12 June 1648 Lucas entered the town. The next day’s assault failed.",
+    consequence: "Colchester held into late August. News of Preston ended the defence.",
+  },
+  levels: {
+    primary: {
+      cause: "Sir Charles Lucas took command of the Essex royalists and, after a halt at Braintree, occupied Colchester on 12 June 1648. He hoped to raise Suffolk and Norfolk before a parliamentary army could shut him in.",
+      what: "Fairfax reached the outskirts on 13 June and tried to rush the suburbs, as he had done at Maidstone. The attack was thrown back at the gates, and he turned from a storm to a blockade.",
+      consequence: "The town held until news of Preston arrived on 24 August and talks began. Lucas and Lisle were afterwards shot. The rising did not spread into the counties Lucas had meant to raise.",
+    },
+    secondary: {
+      cause: "Kent’s beaten remnant under Norwich reached the Essex royalists and joined Lucas, Capel, and Lisle at Chelmsford. The county magazine at Braintree was the next objective, and from that town the column pushed on to Colchester, meaning to recruit and then march through East Anglia.",
+      what: "Fairfax, coming from the Medway, met local horse and Barkstead’s London infantry outside the walls on 13 June. A push through the suburbs carried men in at the gates, where guns and a cavalry charge threw them out again. By midnight the attempt to seize the borough was given up, and a ring of forts was begun.",
+      consequence: "Hunger, not a second assault, finished the defence. Once Preston was known, senior officers had to yield at discretion. Lucas and Lisle were executed, a foreign officer was spared, and another got away. East Anglia was not raised for Charles.",
+    },
+    university: {
+      cause: "Colchester became the last southern stronghold of the second civil war because the Kent disaster did not end the rising. Lucas, a veteran already on parole, took command of the Essex royalists, absorbed Norwich’s survivors, and chose a walled town rather than a march that Fairfax could catch in the open. The aim was still to pull Suffolk and Norfolk into the king’s party before the roads could be closed.",
+      what: "The 13 June attack repeated the Maidstone method and failed. Barkstead’s brigade was repulsed in the suburbs, then drawn through the gates into a prepared fire, and the horse that followed could not stay inside. Fairfax kept up the pressure until midnight and then accepted a siege. Works around the circuit, and the holding of the bridges on the Colne, replaced the hope of a sudden capture.",
+      consequence: "The garrison’s only remaining use was to pin part of the New Model while a northern army still existed. Preston’s result, known on 24 August, removed that reason. Terms gave quarter to junior ranks and mercy, which meant no promise of life, to the senior men. The shooting of Lucas and Lisle, with a foreigner reprieved and one colonel escaped, marked how much harsher this second war had become. The East Anglian counties Lucas had counted on never rose.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Colchester', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/second-civil-war/kent-essex', publisher: 'BCW Project' },
+  ],
+};
+
+export const sirCharlesLucas: EraFigure = {
+  id: 'sir_charles_lucas',
+  name: "Sir Charles Lucas",
+  role: 'commander',
+  country: "England",
+  allegiance: "Royalists",
+  note: "Wikipedia says Charles Lucas took command of the Essex regiment and was joined by the Earl of Norwich on 9 June. The BCW Project says Sir Charles Lucas took overall command of the Essex royalists and was joined at Chelmsford on 9 June. Both send him through Braintree into Colchester on 12 June 1648, and both record that he was afterwards shot, with Lisle, while a foreign officer was spared. The day of the shooting is 28 August on the Wikipedia page. The BCW Project dates the occupation 27 August and does not print a separate day for the volley, so that day is not stated.",
+  bio: {
+    primary: "Sir Charles Lucas commanded the Essex royalists, occupied Colchester on 12 June 1648, and was shot after the town surrendered.",
+    secondary: "Lucas took command in Essex when the county committee was overthrown, and Norwich’s Kent survivors joined him. He marched by Braintree and entered Colchester on 12 June 1648, hoping to raise further counties. Fairfax’s attempt to storm the town the next day failed, and a siege followed. When the place at last yielded, Lucas was one of the officers put before a firing squad.",
+    university: "Lucas is the veteran who turned the Essex rising into the siege of Colchester. He had served the king in the first civil war and was already on parole, which was later held against him. In June 1648 he took command, absorbed the remnant from Kent, and on the 12th occupied the walled town after passing through Braintree. His plan was a march onward into Suffolk and Norfolk. Fairfax arrived on the 13th, was beaten off at the gates, and closed the roads instead. Lucas kept the defence going until Preston removed the hope of relief. The life ends with that command and with his execution once the town had yielded.",
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Colchester', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/second-civil-war/kent-essex', publisher: 'BCW Project' },
+  ],
+};
+
+export const braintreeColchester1648: EraLine = {
+  id: 'braintree_colchester_1648',
+  name: "Braintree to Colchester",
+  from: '1648-06-10',
+  to: '1648-06-12',
+  domain: 'land',
+  routeKind: 'march',
+  mover: "Royalists",
+  summary: "On 10 June 1648 Sir Charles Lucas marched into Braintree, and on 12 June he occupied Colchester.",
+  waypoints: [
+    { name: "Braintree", lat: 51.8780320, lng: 0.5536542 },
+    { name: "Colchester", lat: 51.8896903, lng: 0.8994651 },
+  ],
+  sources: colchester1648.sources,
+};
+
+export const braintreeColchester1648Links: EraLink[] = [
+  { lineId: 'braintree_colchester_1648', eventId: 'colchester_1648', at: 0 },
+  { lineId: 'braintree_colchester_1648', eventId: 'colchester_1648', at: 1 },
+];
+
+export const pembroke1648: EraEvent = {
+  id: 'pembroke_1648',
+  date: '1648-07-11',
+  precision: 'day',
+  title: "Siege of Pembroke",
+  kind: 'siege',
+  fronts: ['british_isles'],
+  countries: ['Wales'],
+  figures: ['oliver_cromwell', 'rowland_laugharne', 'john_poyer'],
+  note: "Wikipedia and the BCW Project both send Oliver Cromwell from the siege he left at Chepstow, to Horton at Tenby, and then on to Pembroke, and both date the castle’s surrender 11 July 1648. Wikipedia dates his arrival at Tenby 15 May. The BCW Project dates it 23 May, and dates his arrival before Pembroke 24 May, so those days are not stated. Cardiff and Swansea are on the BCW Project page only. Both record that the ladders were too short and that a sortie killed thirty besiegers. The water conduit is stated as the cause of surrender on the Wikipedia page and as a later story on the BCW Project page, so it is not used. Oliver Cromwell and Rowland Laugharne already have lives. Wikipedia spells the governor of Chepstow Kemeys. The BCW Project spells him Kemoys.",
+  mapNote: "Cromwell left detachments at Chepstow and Tenby, then besieged Pembroke until the castle surrendered on 11 July 1648.",
+  story: {
+    cause: "Poyer held Pembroke for the king after St Fagans. Cromwell marched west to take it.",
+    what: "He left men at Chepstow and at Tenby. On 11 July 1648 the castle yielded.",
+    consequence: "The south Wales revolt was over. Poyer was later shot after lots were drawn.",
+  },
+  levels: {
+    primary: {
+      cause: "After St Fagans, Colonel John Poyer and the remains of Laugharne’s army held Pembroke Castle. Oliver Cromwell came from the Welsh border to reduce the castles still in rebel hands.",
+      what: "He left a detachment before Chepstow, joined Horton at Tenby and left him there, and took the main body on to Pembroke. A storm with short ladders failed, and the siege guns were slow to arrive.",
+      consequence: "Poyer and Laugharne surrendered the castle on 11 July 1648. Cromwell ordered the defences slighted. Poyer was afterwards the one of the three commanders executed, chosen by lot.",
+    },
+    secondary: {
+      cause: "The south Wales mutiny had already been broken in the field at St Fagans. What remained sat in Chepstow, Tenby, and Pembroke. Cromwell, who had reached Gloucester as that battle was lost, crossed into Wales to finish the castles rather than chase a formed army.",
+      what: "Ewer was left to besiege Chepstow, where Kemeys was killed when the castle was stormed on 25 May. Horton was left at Tenby, and Powell surrendered that castle on 31 May. At Pembroke a ladder assault failed, a sally killed thirty of the besiegers, and guns sent by sea were delayed by storms.",
+      consequence: "Poyer and Laugharne surrendered the castle on 11 July 1648. Cromwell ordered the defences slighted, so the fortress could not be held again. Laugharne, Poyer, and Powell were sent to London, condemned, and only Poyer was shot, on 25 April 1649, after lots were drawn.",
+    },
+    university: {
+      cause: "Pembroke was the last stone of the south Wales revolt. Poyer, the castle’s own governor, had refused to hand it to his successor and had declared for the king. Laugharne, defeated at St Fagans, fell back there with what was left of the rebel field force. Cromwell’s task was not another open battle. It was to take three fortresses in sequence so that he could turn north against the Scottish invasion still expected.",
+      what: "The march itself is the sequence of those fortresses. A small force was dropped at Chepstow under Ewer. The main column went on to Tenby, where Horton already stood before Powell, and Cromwell did not stay to finish that siege. He took the rest to Pembroke, a rocky promontory with a deep ditch and walls up to twenty feet thick. Storming failed because the ladders were short. A defender sally killed thirty men. Guns sent by sea were delayed by storms. The castle still had to be blockaded.",
+      consequence: "Surrender on 11 July 1648 cleared south Wales. Cromwell slighted the defences so the castle could not be used again, and hurried north. The three renegade officers were tried in London the next spring and sentenced to death, with the sentence to fall on one of them by lot. Poyer was the man shot, on 25 April 1649. The siege had held a parliamentary lieutenant-general through June, which was its real cost, and it ended before he had to face the northern campaign.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Pembroke', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/second-civil-war/wales', publisher: 'BCW Project' },
+  ],
+};
+
+export const johnPoyer: EraFigure = {
+  id: 'john_poyer',
+  name: "John Poyer",
+  role: 'commander',
+  country: "Wales",
+  allegiance: "Royalists",
+  note: "Wikipedia calls him Colonel John Poyer, Parliamentarian governor of Pembroke Castle, and says he was executed on 25 April 1649 after being chosen by lot. The BCW Project calls him Colonel Poyer, governor of Pembroke Castle, and says he was executed at Covent Garden on 25 April 1649 after lots were drawn. Both have him surrender to Cromwell on 11 July 1648 with Laugharne. Rowland Laugharne already has a life.",
+  bio: {
+    primary: "Colonel John Poyer held Pembroke Castle against Oliver Cromwell and surrendered it on 11 July 1648. He was later shot after lots were drawn.",
+    secondary: "Poyer governed Pembroke for parliament and then refused to hand the castle to the officer sent to replace him. In March 1648 he declared for the king. Laugharne, beaten at St Fagans, joined him there. Cromwell’s siege ended with their surrender on 11 July 1648. Tried in London the next year with Laugharne and Powell, Poyer was the one executed when lots were drawn.",
+    university: "Poyer is the governor whose refusal to quit Pembroke Castle opened the south Wales rising of 1648. He had been parliament’s man in the first civil war. Unpaid and ordered to make way for a successor, he held the castle, routed the troops sent to take it, and declared for the king. The field army Laugharne then led was destroyed at St Fagans, and the survivors fell back on Poyer’s walls. Cromwell besieged that castle through June and received the surrender on 11 July. Poyer was sent to London, condemned with two other officers, and selected by lot for the only execution, carried out on 25 April 1649. The life is that defiance, the siege it brought, and the death that followed the drawing of lots.",
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Pembroke', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/second-civil-war/wales', publisher: 'BCW Project' },
+  ],
+};
+
+export const chepstowTenbyPembroke1648: EraLine = {
+  id: 'chepstow_tenby_pembroke_1648',
+  name: "Chepstow to Pembroke",
+  from: '1648-05',
+  to: '1648-07-11',
+  domain: 'land',
+  routeKind: 'march',
+  mover: "Parliament",
+  summary: "In 1648 Cromwell left a detachment at Chepstow, went on to Tenby, and besieged Pembroke until the castle surrendered on 11 July.",
+  waypoints: [
+    { name: "Chepstow", lat: 51.6409342, lng: -2.6766946 },
+    { name: "Tenby", lat: 51.6726128, lng: -4.7050443 },
+    { name: "Pembroke", lat: 51.6740410, lng: -4.9086740 },
+  ],
+  sources: pembroke1648.sources,
+};
+
+export const chepstowTenbyPembroke1648Links: EraLink[] = [
+  { lineId: 'chepstow_tenby_pembroke_1648', eventId: 'pembroke_1648', at: 0 },
+  { lineId: 'chepstow_tenby_pembroke_1648', eventId: 'pembroke_1648', at: 1 },
+  { lineId: 'chepstow_tenby_pembroke_1648', eventId: 'pembroke_1648', at: 2 },
+];
+
