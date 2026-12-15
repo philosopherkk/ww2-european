@@ -5910,30 +5910,41 @@ const peterVonThorberg: EraFigure = {
 
 const visby1361Place: EraLine = {
   id: 'visby_1361_place',
-  name: 'Visby',
+  name: 'Mästerby to Visby',
   from: '1361-07-27',
   to: '1361-07-27',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Denmark',
-  summary: 'On 27 July 1361 a Danish army defeated the men of Gotland near the town of Visby.',
+  summary: 'In July 1361 a Danish army defeated Gotlanders at Mästerby, then fought them outside Visby on 27 July.',
   waypoints: [
+    { name: 'Mästerby', lat: 57.4712661, lng: 18.3026112 },
     { name: 'Visby', lat: 57.6379361, lng: 18.2979820 },
   ],
-  sources: visby1361.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Visby',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://popularhistoria.se/krig/svenska-krig/slaget-vid-visby-1361/',
+      publisher: 'Populär Historia',
+    },
+  ],
 };
 
 const nafels1388Place: EraLine = {
   id: 'nafels_1388_place',
-  name: 'Näfels',
+  name: 'Näfels to Weesen',
   from: '1388-04-09',
   to: '1388-04-09',
   domain: 'land',
-  routeKind: 'site',
-  mover: 'Glarus',
-  summary: 'On 9 April 1388 the men of Glarus defeated an Austrian army under Toggenburg and Thorberg at Näfels.',
+  routeKind: 'march',
+  mover: 'Austria',
+  summary: 'On 9 April 1388 the men of Glarus routed an Austrian army at Näfels, and the fugitives ran on to Weesen, where the bridge collapsed.',
   waypoints: [
     { name: 'Näfels', lat: 47.0997753, lng: 9.0630051 },
+    { name: 'Weesen', lat: 47.1346737, lng: 9.0973561 },
   ],
   sources: nafels1388.sources,
 };
@@ -5955,10 +5966,12 @@ const arbedo1422Place: EraLine = {
 
 const visby1361Links: EraLink[] = [
   { lineId: 'visby_1361_place', eventId: 'visby_1361', at: 0 },
+  { lineId: 'visby_1361_place', eventId: 'visby_1361', at: 1 },
 ];
 
 const nafels1388Links: EraLink[] = [
   { lineId: 'nafels_1388_place', eventId: 'nafels_1388', at: 0 },
+  { lineId: 'nafels_1388_place', eventId: 'nafels_1388', at: 1 },
 ];
 
 const arbedo1422Links: EraLink[] = [
@@ -5980,3 +5993,111 @@ export const LATE_MEDIEVAL_ROUND26_LINES: EraLine[] = [
 export const LATE_MEDIEVAL_ROUND26_LINKS: EraLink[] = [
   ...visby1361Links, ...nafels1388Links, ...arbedo1422Links,
 ];
+
+
+const laRochelle1372: EraEvent = {
+  id: 'la_rochelle_1372',
+  date: '1372-06-22',
+  precision: 'day',
+  title: 'Battle of La Rochelle',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['England', 'Castile'],
+  figures: ['john_hastings_pembroke', 'ambrosio_boccanegra'],
+  note: 'Wikipedia’s lead dates the fight 22 and 23 June 1372. British Battles heads the page 22 June and then says the Castilians renewed the battle the next day. British Battles calls Boccanegra a Genoese admiral. The battle article calls him the Castilian admiral. Ship counts differ, so none is given. One account has Pembroke die on the journey back to England. The other has him die at Curiel in 1374. The life keeps the capture and the death after harsh captivity.',
+  mapNote: 'La Rochelle is the Atlantic harbour where a Castilian fleet defeated the Earl of Pembroke on 22 June 1372.',
+  story: {
+    cause: 'In June 1372 an English fleet sailed for La Rochelle. The Earl of Pembroke commanded it.',
+    what: 'On 22 June Boccanegra’s Castilian ships met them. They fought off the town.',
+    consequence: 'The next day the English fleet was taken. Pembroke surrendered.',
+  },
+  levels: {
+    primary: {
+      cause: 'John Hastings left England in a small squadron, bound for the Gascon harbour where he was to take command.',
+      what: 'On the afternoon of 22 June 1372 the ships of Boccanegra closed with that squadron, and the fight went on the next morning.',
+      consequence: 'Castile captured or burned the opposing vessels, and Hastings yielded himself a prisoner.',
+    },
+    secondary: {
+      cause: 'French pressure on Gascony led the English crown to dispatch John Hastings, Earl of Pembroke, with a modest squadron whose task was the defence of that province. The anchorage he sought stood at La Rochelle, beside the Bay of Biscay, and a Castilian squadron lay there already.',
+      what: 'Contact came on 22 June 1372. Boccanegra’s galleys and taller sailing ships closed with the English vessels outside the harbour. Darkness parted the squadrons. When light returned, Castilian crews renewed the attack, poured oil on Pembroke’s flagship, and set it alight.',
+      consequence: 'By the end of that second day every English hull had been sunk or seized. The earl gave himself up. Survivors were carried off as prisoners. The Castilian victory stood complete, and the sea road meant to keep Gascony supplied had failed.',
+    },
+    university: {
+      cause: 'After the renewal of the French war, the province of Gascony needed a captain and pay more than it needed another ride through the countryside. John Hastings, the Earl of Pembroke, was the noble chosen to cross from England in a handful of transports and take up that command. La Rochelle, the Atlantic harbour still holding for the English while a French army sat before it, was the port his squadron had to reach.',
+      what: 'Ambrosio Boccanegra, commanding the Castilian ships sent to intercept that crossing, was already off the inlet. On 22 June 1372 the two forces engaged among sandbanks. Night halted the exchange of bolts and arrows. The following morning the larger Castilian vessels grappled the English flagship, drenched its decks in oil, and fired them. Resistance collapsed under flame and weight of numbers before any landing could be made.',
+      consequence: 'Pembroke yielded. His squadron ceased to exist as a fighting force, burned or in enemy hands, and the men who lived were prisoners. The landing that was to have stiffened Gascony never happened. Control of the Biscay passage, and with it the safety of English supply toward the south-west of France, passed to Castile and to the French ally that had called those ships in.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_La_Rochelle',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-la-rochelle/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+
+const johnHastingsPembroke: EraFigure = {
+  id: 'john_hastings_pembroke',
+  name: 'John Hastings, Earl of Pembroke',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  note: 'Wikipedia names him John Hastings, 2nd Earl of Pembroke. British Battles names him John Hastings, Earl of Pembroke. They are the same commander in 1372.',
+  bio: {
+    primary: 'John Hastings, Earl of Pembroke, commanded the English fleet defeated off La Rochelle in June 1372. He surrendered, and he later died after harsh imprisonment.',
+    secondary: 'Pembroke was the English earl sent in 1372 to take charge of the defence of Gascony. Off La Rochelle his small fleet met a Castilian squadron under Ambrosio Boccanegra. The fight began on 22 June and was renewed the next day, when his flagship was burned and he was forced to give himself up. Harsh captivity followed, and he died before he saw England again.',
+    university: 'John Hastings held the earldom of Pembroke and, in 1372, the command of the squadron England sent toward Gascony. He reached La Rochelle on 22 June and found Boccanegra’s Castilian ships waiting in the approaches. A night’s pause did not save him. The next morning fire took his flagship, the rest of the squadron was lost, and he surrendered. The imprisonment that followed broke him. He died without completing the return to England, a captive of the victory he had sailed into.',
+  },
+  sources: laRochelle1372.sources,
+};
+
+
+const ambrosioBoccanegra: EraFigure = {
+  id: 'ambrosio_boccanegra',
+  name: 'Ambrosio Boccanegra',
+  role: 'commander',
+  country: 'Castile',
+  allegiance: 'Castile',
+  note: 'Wikipedia calls him the Castilian admiral Ambrosio Boccanegra. British Battles calls him the Genoese admiral Ambrosio Boccanegra. Both give him command of the Castilian fleet off La Rochelle.',
+  bio: {
+    primary: 'Ambrosio Boccanegra commanded the Castilian fleet that defeated the Earl of Pembroke off La Rochelle in June 1372.',
+    secondary: 'Boccanegra was the admiral of the Castilian squadron lying off La Rochelle when Pembroke’s English fleet arrived on 22 June 1372. He engaged that fleet, broke off at nightfall, and struck again the next day. Fire and heavier ships destroyed or captured the English force, and Pembroke surrendered to him.',
+    university: 'Ambrosio Boccanegra directed the Castilian warships sent to close the harbour of La Rochelle against an English relief. On 22 June 1372 he met the Earl of Pembroke in the approaches and fought until dark. The next day his crews returned, fastened galleys to the English flagship, and burned it. The squadron that had come to save Gascony was finished, and the earl who led it became his prisoner. That interception is the command these accounts give him.',
+  },
+  sources: laRochelle1372.sources,
+};
+
+
+const laRochelle1372Place: EraLine = {
+  id: 'la_rochelle_1372_place',
+  name: 'La Rochelle',
+  from: '1372-06-22',
+  to: '1372-06-22',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Castile',
+  summary: 'On 22 June 1372 a Castilian fleet under Ambrosio Boccanegra defeated the Earl of Pembroke’s English fleet off La Rochelle.',
+  waypoints: [
+    { name: 'La Rochelle', lat: 46.1597320, lng: -1.1515951 },
+  ],
+  sources: laRochelle1372.sources,
+};
+
+const laRochelle1372Links: EraLink[] = [
+  { lineId: 'la_rochelle_1372_place', eventId: 'la_rochelle_1372', at: 0 },
+];
+
+export const LATE_MEDIEVAL_ROUND27_EVENTS: EraEvent[] = [laRochelle1372];
+
+export const LATE_MEDIEVAL_ROUND27_FIGURES: EraFigure[] = [
+  johnHastingsPembroke, ambrosioBoccanegra,
+];
+
+export const LATE_MEDIEVAL_ROUND27_LINES: EraLine[] = [laRochelle1372Place];
+
+export const LATE_MEDIEVAL_ROUND27_LINKS: EraLink[] = [...laRochelle1372Links];

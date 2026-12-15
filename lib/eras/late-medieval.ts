@@ -103,6 +103,10 @@ import {
   LATE_MEDIEVAL_ROUND26_FIGURES,
   LATE_MEDIEVAL_ROUND26_LINES,
   LATE_MEDIEVAL_ROUND26_LINKS,
+  LATE_MEDIEVAL_ROUND27_EVENTS,
+  LATE_MEDIEVAL_ROUND27_FIGURES,
+  LATE_MEDIEVAL_ROUND27_LINES,
+  LATE_MEDIEVAL_ROUND27_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -572,6 +576,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND26_LINES,
       figures: LATE_MEDIEVAL_ROUND26_FIGURES,
       links: LATE_MEDIEVAL_ROUND26_LINKS,
+    },
+    {
+      id: 'la-rochelle-1372',
+      title: 'The Castilian victory off La Rochelle',
+      monthLabel: 'June 1372',
+      events: LATE_MEDIEVAL_ROUND27_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND27_LINES,
+      figures: LATE_MEDIEVAL_ROUND27_FIGURES,
+      links: LATE_MEDIEVAL_ROUND27_LINKS,
     },
   ] as EraEpisode[],
 };
