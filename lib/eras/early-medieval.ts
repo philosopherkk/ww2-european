@@ -173,6 +173,10 @@ import {
   ottoIi,
   erikGreenland982,
   erikTheRed,
+  battleOfBaekgang663,
+  vladimirCherson988,
+  vladimirI,
+  donationOfPepin756,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -2415,6 +2419,62 @@ const roundEightyNine: EraEpisode = {
   links: [],
 };
 
+const baekgang663Place: EraLine = {
+  id: 'baekgang_663_place',
+  name: 'Geum River',
+  from: '0663',
+  to: '0663',
+  domain: 'sea',
+  mover: 'Tang China',
+  routeKind: 'site',
+  summary: 'In 663 Tang China defeated Yamato Japan on the Geum River in Korea.',
+  waypoints: [{ name: 'Geum River', lat: 36.1171852, lng: 127.5645240 }],
+  sources: battleOfBaekgang663.sources,
+};
+
+const roundNinety: EraEpisode = {
+  id: 'baekgang-663',
+  title: 'Tang China on the Geum',
+  monthLabel: 'Year 663',
+  events: [battleOfBaekgang663],
+  lines: [baekgang663Place],
+  figures: [],
+  links: [{ lineId: 'baekgang_663_place', eventId: 'battle_of_baekgang_663', at: 0 }],
+};
+
+const vladimirCherson988Place: EraLine = {
+  id: 'vladimir_cherson_988_place',
+  name: 'Chersonesus',
+  from: '0988',
+  to: '0988',
+  domain: 'land',
+  mover: 'Kievan Rus',
+  routeKind: 'site',
+  summary: 'In 988 Vladimir was baptised at Cherson.',
+  waypoints: [{ name: 'Chersonesus', lat: 44.6108465, lng: 33.4903691 }],
+  sources: vladimirCherson988.sources,
+};
+
+const roundNinetyOne: EraEpisode = {
+  id: 'vladimir-cherson-988',
+  title: 'Vladimir is baptised at Cherson',
+  monthLabel: 'Year 988',
+  events: [vladimirCherson988],
+  lines: [vladimirCherson988Place],
+  figures: [vladimirI],
+  links: [{ lineId: 'vladimir_cherson_988_place', eventId: 'vladimir_cherson_988', at: 0 }],
+};
+
+const roundNinetyTwo: EraEpisode = {
+  id: 'donation-pepin-756',
+  title: 'Pepin endows the pope',
+  monthLabel: 'Year 756',
+  events: [donationOfPepin756],
+  lines: [],
+  figures: [pepinTheShort],
+  links: [],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty, roundEightyOne, roundEightyTwo, roundEightyThree, roundEightyFour, roundEightyFive, roundEightySix, roundEightySeven, roundEightyEight, roundEightyNine] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty, roundEightyOne, roundEightyTwo, roundEightyThree, roundEightyFour, roundEightyFive, roundEightySix, roundEightySeven, roundEightyEight, roundEightyNine, roundNinety, roundNinetyOne, roundNinetyTwo] as EraEpisode[],
 };

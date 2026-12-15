@@ -5206,3 +5206,141 @@ export const erikTheRed: EraFigure = {
   ],
 };
 
+
+export const battleOfBaekgang663: EraEvent = {
+  id: 'battle_of_baekgang_663',
+  date: '0663',
+  precision: 'year',
+  title: 'Tang China defeats Japan on the Geum',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Tang China', 'Japan', 'Korea'],
+  figures: [],
+  note: 'The battle page dates the fighting to 27–28 August 663 on the lunar calendar, or 4–5 October on the Julian calendar, and places it on the Baengma, or Baek, River, the lower reach of the Geum in Jeollabuk-do. It names Paekche, Silla, and a Japanese withdrawal from Korean affairs. Nippon.com calls the fight Baekgang, and Hakusukinoe, on the Geum River in Korea between Tang China and Yamato Japan in 663, and does not give the days or the Korean allies. The chronology says Japanese troops were withdrawn from Korea in 663 after a Chinese defeat, and does not name the river. The days, the province, Paekche, and Silla stay out of the year.',
+  mapNote: 'The Geum River in Korea, where Tang China defeated Yamato Japan in 663.',
+  story: {
+    cause: 'Japanese fighters crossed to Korea to aid an ally.',
+    what: 'Chinese forces crushed them on the Geum during 663.',
+    consequence: 'The beaten fighters then left the Korean shore.',
+  },
+  levels: {
+    primary: {
+      cause: 'In 663 Yamato Japan had forces in Korea, and Tang China met them in battle there.',
+      what: 'Tang China defeated Yamato Japan on the Geum River. The fight in Korea that year is the Battle of Baekgang.',
+      consequence: 'After the defeat, Japanese troops were withdrawn from Korea. The Chinese victory on the Geum closed that expedition.',
+    },
+    secondary: {
+      cause: 'A Japanese expedition was still on the Korean peninsula when 663 opened. Tang China chose to meet it with arms rather than to leave the peninsula to that expedition. The water of the meeting is the Geum. The cause is a Chinese decision to fight Yamato Japan there, in a year when Japanese troops were still committed across the sea.',
+      what: 'The meeting went against Japan. On the Geum River, Tang China defeated Yamato Japan, and the encounter has been known as the Battle of Baekgang. Nothing in the year reads as a truce. Japanese forces were beaten on that Korean river, and the Chinese side left the water as the winner of the fight.',
+      consequence: 'Withdrawal followed the loss. Japanese troops were taken out of Korea once the Chinese had beaten them. The peninsula no longer held that expedition. What 663 leaves is a defeated Japanese force, a Chinese success on the Geum, and an end to the crossing that the year had opened.',
+    },
+    university: {
+      cause: 'East Asian power in the seventh century turned on who could keep soldiers on the Korean peninsula. Yamato Japan had committed men there. Tang China, already the great court of the mainland, treated that commitment as something to be broken rather than tolerated. The year 663 is when that judgement became a battle. The Geum River is the water named for the meeting. No coronation and no council explain the collision. An expedition from the islands stood in Korea, and a Chinese court decided it would not stand.',
+      what: 'Combat produced a clear Chinese success. Tang China defeated the Japanese on the Geum, and the name Battle of Baekgang has stayed with that success. The action is a finished beating, not a siege that ended in a bargain and not a raid that gathered plunder and sailed off with the prize still in dispute. Japan’s men did not hold the river. The military content of 663 is that completed defeat, given on Korean water and given to Tang China.',
+      consequence: 'The political residue is a withdrawal, not a new Japanese province. Once the Chinese had won, Japanese troops left Korea. The expedition that had crossed the sea did not become an occupation. Later centuries of contact between the islands and the mainland would have other causes. What 663 settled is narrower and firmer: a Japanese force beaten on the Geum, and a departure from Korea that followed the defeat.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Baekgang', publisher: 'Wikipedia' },
+    { url: 'https://www.nippon.com/en/articles/-/15573', publisher: 'Nippon.com' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const vladimirCherson988: EraEvent = {
+  id: 'vladimir_cherson_988',
+  date: '0988',
+  precision: 'year',
+  title: 'Vladimir is baptised at Cherson',
+  kind: 'diplomacy',
+  fronts: ['eastern_europe'],
+  countries: ['Kievan Rus', 'Byzantine Empire'],
+  figures: ['vladimir_i'],
+  note: 'The conversion page says the traditional year is about 988 and that the year is disputed. It spells him Vladimir the Great, places the baptism at Chersonesus, also called Korsun, and then has him baptise his people in Kiev. Medievalists.net spells him Volodymyr, prince of Kyiv, dates the bargain with Basil II to 988, and says he was baptised at the Byzantine city of Cherson in the Crimea. It names the emperor’s sister Anna. The chronology spells him Vladimir I, dates 988, and says he converts when he marries Anne, sister of the Eastern emperor Basil II. The dispute over the year, Korsun, the Crimea wording, and the Kiev baptism stay out of the retelling, which keeps 988, the baptism at Cherson, and the marriage to Anne.',
+  mapNote: 'Cherson, the Byzantine city where Vladimir was baptised in 988.',
+  story: {
+    cause: 'A Kiev prince wanted a bride from the imperial house.',
+    what: 'At Cherson in 988 he accepted baptism and married Anne.',
+    consequence: 'His conversion then tied his people to Byzantium.',
+  },
+  levels: {
+    primary: {
+      cause: 'Vladimir, prince of Kiev, made a bargain with the emperor Basil II, and 988 is the year of that bargain.',
+      what: 'He was baptised at Cherson. In the same year he married Anne, the sister of Basil II, and converted to Christianity.',
+      consequence: 'The baptism at Cherson and the marriage to Anne opened his land to Byzantine Christianity. Vladimir remained the prince joined to that change.',
+    },
+    secondary: {
+      cause: 'A Rus ruler seeking a Byzantine bride had to accept the faith of her court. Vladimir is that ruler, prince of Kiev. Basil II is the emperor whose sister was the bride. The year of the bargain is 988. Cherson is the Byzantine city where the baptism was given. The cause is that exchange: a marriage into the imperial house, paid for by a conversion.',
+      what: 'The bargain was kept in the same year it was struck. Vladimir was baptised at Cherson and married Anne, sister of Basil II. The action is a baptism and a wedding, not a siege left unfinished and not a raid that turned aside. Christianity was the faith he took. Anne was the bride. Cherson was the city of the baptism.',
+      consequence: 'Once the baptism and the wedding had been completed, Vladimir’s people stood nearer the Byzantine church. The prince who had sought a bride had accepted the emperor’s faith. Later quarrels about rites belong to other seasons. What 988 leaves is a baptised prince, a marriage to Anne, and a conversion dated to that year at Cherson.',
+    },
+    university: {
+      cause: 'Imperial marriage was a political instrument, and in 988 Vladimir used it. He was prince of Kiev. Basil II held the Byzantine throne and had a sister, Anne, whose marriage could bind a northern ruler to Constantinople. The price of that marriage was conversion. Cherson, a Byzantine city, was the place appointed for the baptism that made the bargain visible. No army has to be imagined before the purpose is plain. A prince wanted an imperial bride, and the emperor’s house required a Christian husband.',
+      what: 'The year records a completed exchange. Vladimir was baptised at Cherson and married Anne. The baptism is the religious act. The wedding is the dynastic act. They belong to 988 and to one another. He did not remain outside the faith and still take the bride. The content of the year is that double act in the Byzantine city: a prince of Kiev received baptism at Cherson and became the husband of the emperor’s sister.',
+      consequence: 'A conversion joined to a marriage is the result the year will bear. Vladimir had accepted Christianity at Cherson, and Anne was his wife. His land was opened toward Byzantine influence because its prince had entered the emperor’s church and the emperor’s family in the same season. Later bishops and later rites are a further story. What 988 settled is the baptism, the wedding, and the prince who underwent both.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Christianization_of_Kievan_Rus%27', publisher: 'Wikipedia' },
+    { url: 'https://www.medievalists.net/2026/12/volodymyr-and-basil-ii-the-alliance-that-forged-the-varangian-guard/', publisher: 'Medievalists.net' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const vladimirI: EraFigure = {
+  id: 'vladimir_i',
+  name: 'Vladimir',
+  role: 'ruler',
+  country: 'Kievan Rus',
+  allegiance: 'Kievan Rus',
+  note: 'Medievalists.net spells him Volodymyr of Kyiv and says he was baptised at Cherson. The chronology spells him Vladimir I and pairs the conversion with his marriage to Anne. The conversion page spells him Vladimir the Great. The life keeps Vladimir, the baptism at Cherson, and the marriage in 988.',
+  bio: {
+    primary: 'Vladimir was the prince of Kiev who, in 988, was baptised at Cherson and married Anne, sister of the emperor Basil II.',
+    secondary: 'Vladimir is the prince of Kiev remembered for a baptism and a marriage in the same year. In 988 he was baptised at Cherson and took as his wife Anne, the sister of Basil II. The life is that conversion and that wedding, not a reign told battle by battle. Cherson is the city of the baptism. He is the prince who accepted Christianity there and entered the emperor’s family.',
+    university: 'The figure these reports will carry is Vladimir, prince of Kiev, and the deed they will give him is a baptism joined to a marriage. The year is 988. The city of the baptism is Cherson. Anne, sister of the emperor Basil II, is the bride. He stands as the ruler who accepted Christianity in a Byzantine city in order to wed into the imperial house. No later campaign is required for the life. What remains is the prince baptised at Cherson, and the husband of Anne, in the year the bargain was kept.',
+  },
+  sources: [
+    { url: 'https://www.medievalists.net/2026/12/volodymyr-and-basil-ii-the-alliance-that-forged-the-varangian-guard/', publisher: 'Medievalists.net' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const donationOfPepin756: EraEvent = {
+  id: 'donation_of_pepin_756',
+  date: '0756',
+  precision: 'year',
+  title: 'Pepin gives the pope lands taken from the Lombards',
+  kind: 'diplomacy',
+  fronts: ['italy'],
+  countries: ['Franks', 'Lombards', 'Papacy'],
+  figures: ['pepin_the_short'],
+  note: 'The donation page dates the transfer to 756, names Pope Stephen II and the Lombard king Aistulf, and says the written guarantee was placed on the altar of Old St Peter’s in Rome. It also recalls a promise of 754 that included Ravenna. The chronology dates 756, says Pepin the Short defeats the Lombards, and says the Papal States are declared an independent territory under the pope. In the same entry it says he gives the pope control of Ravenna. Rome is on the donation page only. Ravenna as the 756 gift is on the chronology only. The pope’s personal name, Aistulf, Rome, and Ravenna stay out of the year.',
+  mapNote: 'Lands taken from the Lombards, which Pepin the Short gave to the pope in 756.',
+  story: {
+    cause: 'Lombard power still pressed hard upon the pope.',
+    what: 'In 756 Pepin broke that power and endowed the pope.',
+    consequence: 'The pope then held lands the Lombards had ruled.',
+  },
+  levels: {
+    primary: {
+      cause: 'In 756 Pepin the Short faced the Lombards, who held lands the pope did not.',
+      what: 'Pepin defeated the Lombards. He then gave the pope an independent territory taken from that defeat.',
+      consequence: 'The pope held lands of his own after 756. Pepin’s defeat of the Lombards had supplied that territory.',
+    },
+    secondary: {
+      cause: 'A Frankish king answered a papal danger by fighting the Lombards. Pepin the Short is that king. The year of the campaign and of the gift is 756. The Lombards are the power he broke. The cause is his decision to defeat them and to place what he gained under the pope, rather than to keep every conquered district for himself.',
+      what: 'Victory and donation arrived together. Pepin defeated the Lombards in 756, and the lands concerned were declared an independent territory under the pope. The action is a conquest turned into a gift, not a raid that withdrew and not a coronation in a distant city. The pope received a territory. The Lombards were the side that lost it.',
+      consequence: 'Papal rule over a territory of its own begins in that gift. After 756 the pope was not only a bishop seeking protectors. He held lands Pepin had taken from the Lombards and had assigned to him. Later confirmations by later kings are another season. What this year leaves is a defeated Lombard power and a pope endowed with territory.',
+    },
+    university: {
+      cause: 'Frankish power and papal weakness met in 756. The Lombards were the armed neighbour. Pepin the Short was the king who could break them. A bishop without soldiers could not clear his own frontier, so the campaign existed because the pope needed a protector who would fight and then give. The cause is that bargain of arms and gift: Pepin would defeat the Lombards, and the territory would not remain a Frankish province in the ordinary sense. It would be set under the pope.',
+      what: 'The operation of 756 is a defeat followed by a donation. Pepin broke the Lombards and the pope received an independent territory. Nothing further has to be conquered before the year is complete. The military fact is the Lombard defeat. The political fact is the assignment of lands to the pope. Readers should see a king who won and then gave, rather than a king who only annexed. The year does not stretch. It is 756, and Pepin is the giver.',
+      consequence: 'The papacy thereafter held territory as a temporal power, not only as a church. That change is the harvest of Pepin’s victory over the Lombards. A protector who keeps every district does not create a papal state. Pepin did not keep the gift for himself. What 756 settled is a pope endowed with lands, and a Lombard defeat that made the endowment possible. Later arguments about borders belong to other reigns.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Donation_of_Pepin', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
