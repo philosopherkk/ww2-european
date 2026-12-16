@@ -4772,3 +4772,166 @@ export const campaldino1289: EraEvent = {
     }
   ],
 };
+
+export const tyre1124: EraEvent = {
+  id: "tyre_1124",
+  date: "1124",
+  precision: "year",
+  title: "Capture of Tyre",
+  kind: "siege",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Venice", "Jerusalem"],
+  figures: [],
+  note: "The Venetian Crusade page dates the expedition to 1122–1124 and the surrender of Tyre to 7 July 1124. The 1911 Crusades article says a Venetian fleet came in 1123 and helped the regent Eustace capture Tyre in 1124, and it gives the fleet as 120 sail. The July day, the sail count, and Eustace’s name stay out of the dated line. The year used here is 1124.",
+  mapNote: "Tyre is the Levantine port a Venetian fleet helped the crusaders take in 1124.",
+  story: {
+    cause: "Venice sent ships to help the crusaders on the Syrian coast.",
+    what: "In 1124 that fleet helped take the port of Tyre.",
+    consequence: "The port left its old masters and stood with the crusaders.",
+  },
+  levels: {
+    primary: {
+      cause: "An Italian sea power still had galleys to spare while a Levantine harbour stayed outside Latin control.",
+      what: "Those hulls joined the assault in 1124, and the walled town gave way.",
+      consequence: "Muslim rule over that seaport ceased, and crusader possession took its place.",
+    },
+    secondary: {
+      cause: "Pilgrims and merchants both found the last great maritime stronghold of the Syrian littoral still barred to them. Venice chose this season for a naval blow at that stronghold, and sailors crossed open water to join the men already fighting on that shore. Nothing short of surrender would close the venture they had begun.",
+      what: "Fighting in that year ended when the defenders yielded the stronghold. Occupation, not a tribute left with the former garrison, was the outcome the sailors had come to force. The town they marked on the coast passed out of hostile keeping before the season closed.",
+      consequence: "Once the blow was finished, hostile command of the littoral town was gone. Crusading authority stood where another power had kept the walls. Later wars along the same shore belong to other years. What this season produced was the stronghold taken.",
+    },
+    university: {
+      cause: "Maritime traffic along the Syrian shore remained insecure while one great fortified harbour still answered to a Muslim garrison. Venice treated the reduction of that harbour as work that could not wait through another sailing season. The stake was the town itself, not a ransom collected offshore. Squadrons were the instrument, and a quiet withdrawal would have left the quay in other hands. The year appointed for the attempt was 1124. Nothing short of possession satisfied the purpose the republic had set for that season.",
+      what: "Resistance inside the walls ended in surrender. The Venetian squadron, acting with the men of the Latin kingdom, received the town in 1124, and the garrison that had kept it could not refuse them. A day inside the year stays aside. What the operation produced was occupation, completed in that year and left in crusader hands. Towers and banners are not catalogued, because the result is the transfer of the place rather than a tally of stones. The harbour alone is the prize that changed masters.",
+      consequence: "Dominion over Tyre rested with the crusaders once the garrison had yielded. Another government no longer commanded the port. Subsequent campaigns along the same coast are a sequel, not the result this year must carry. The result is Tyre in crusader possession after 1124, the harbour having changed masters under the fleet that had pressed the siege. Neighbours who watched the fall are not named. The new holders of the quay are what the year leaves behind.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Tyre_(1124)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Crusades",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const ferdinandIii: EraFigure = {
+  id: "ferdinand_iii",
+  name: "Ferdinand III",
+  role: "ruler",
+  country: "Castile",
+  allegiance: "Castile",
+  note: "The Córdoba narrative calls him Ferdinand III and dates the capture to 29 June 1236. The Seville narrative calls him Ferdinand and Fernando III and dates his entry to 22 December 1248. The 1911 Spain article calls him Fernando (Ferdinand III.), says he took up the crusading duty of a king of Castile, and places the conquest of Cordova in 1236 and the fall of Seville in 1248. The June and December days, and his death in May 1252, stay out of the life. The years used are 1236 and 1248.",
+  bio: {
+    primary: "Ferdinand III, king of Castile, took Córdoba in 1236 and entered Seville in 1248, bringing two great Andalusian cities under his crown.",
+    secondary: "He governed Castile through the decades when Muslim towns of the south were still unconquered. Córdoba passed to him in 1236. A dozen years afterwards he walked into Seville, the port on the Guadalquivir that had remained outside his reach. Those successes are what this stretch of the reign records. The monarch who held Castile is the person who received both settlements.",
+    university: "Ferdinand III is the Castilian king whose southern wars closed on two famous cities. In 1236 he conquered Córdoba, long a Muslim seat, and in 1248 he entered Seville, the river city that had held out after that earlier gain. No catalogue of every fortress between them is required for the life. What remains is his rule and those two takings, the years in which Andalusia’s greatest places passed under the crown he wore. Later summers of the reign are not this memory. The life that stands is the king who received Córdoba and then Seville.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_C%C3%B3rdoba_(1236)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Seville",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spain",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const cordoba1236: EraEvent = {
+  id: "cordoba_1236",
+  date: "1236",
+  precision: "year",
+  title: "Conquest of Córdoba",
+  kind: "siege",
+  fronts: ["iberia"],
+  countries: ["Castile"],
+  figures: ["ferdinand_iii"],
+  note: "The siege narrative says Ferdinand III captured Córdoba on 29 June 1236, after a winter climb into the eastern quarter and his arrival on 7 February. The 1911 Spain article says that in 1236 Cordova was conquered, in the reign of Fernando, called Ferdinand III. The June day, the February arrival, and the tower climb stay out of the dated line. The year used here is 1236. Cordova is the spelling of Córdoba.",
+  mapNote: "Córdoba is the Andalusian city Ferdinand III of Castile conquered in 1236.",
+  story: {
+    cause: "Ferdinand of Castile set his strength against Córdoba.",
+    what: "In 1236 he conquered the city and held it.",
+    consequence: "Córdoba left Muslim hands and stood with Castile.",
+  },
+  levels: {
+    primary: {
+      cause: "A Castilian monarch still faced a great southern capital when the year 1236 began.",
+      what: "Ferdinand III kept up the attack until Córdoba passed into his keeping that year.",
+      consequence: "Muslim government in that city ended, and Castile held what it had won.",
+    },
+    secondary: {
+      cause: "Andalusia in the thirteenth century still contained a famous Muslim metropolis that Castile had not mastered. Ferdinand, already king, treated 1236 as the season for closing on Córdoba rather than leaving it for a later reign. The prize was the city itself. He kept an armed effort aimed at its walls until possession could be claimed.",
+      what: "The effort closed in conquest. Córdoba came to Ferdinand in 1236, and the people he led received it. Capture, not a payment left with the old holders, was the outcome. The Muslim side did not keep the ground it had tried to hold through that year.",
+      consequence: "After the taking, Córdoba no longer remained a Muslim capital. Castilian authority stood there under Ferdinand. Fighting in other valleys belongs to later years. What 1236 produced was the city taken, and an end to Muslim command of it. The south had a new master in that place.",
+    },
+    university: {
+      cause: "Royal authority in Castile was incomplete while Córdoba, long a seat of Muslim power in the south, remained outside it. Ferdinand III regarded the recovery of that seat as the necessary work of 1236 and would not postpone the attempt. Mastery of the city was the stake. He aimed the operation at the holders of Córdoba rather than leave them masters of so great a place through another year of open independence. Delay would have left that metropolis seated beyond his reach.",
+      what: "The transfer of the city was accomplished when Córdoba was conquered and Ferdinand III took possession. Defenders who had kept the place could not deny him the result. The deed of 1236 is that conquest, carried through at Córdoba and finished before the year ended. He could then treat the city as his, which is the gain the season records for the king who had pressed the operation. Gates and towers are not listed. The city alone is the prize that changed hands.",
+      consequence: "Recovery of Córdoba left its former rulers without their capital. Ferdinand’s hold on the city dates from that conquest. Later Andalusian wars belong to other years. What the operation secured was Córdoba under the Castilian king who had taken it, the old independence finished and the city no longer a centre of resistance to him. Defiance inside the walls had no capital left from which to challenge the man who now held the place.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_C%C3%B3rdoba_(1236)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spain",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const seville1248: EraEvent = {
+  id: "seville_1248",
+  date: "1248",
+  precision: "year",
+  title: "Conquest of Seville",
+  kind: "siege",
+  fronts: ["iberia"],
+  countries: ["Castile"],
+  figures: ["ferdinand_iii"],
+  note: "The siege narrative says Ferdinand entered Seville on 22 December 1248, and its fact line runs the siege from 17 July 1247 to 28 November 1248. The 1911 Spain article says Seville fell in 1248, in the same sentence as the conquest of Cordova in 1236, and it names a fleet from the Basque coast and the Moorish king of Granada. The December day, the November close, the Basque fleet, and Granada stay out of the dated line. The year used here is 1248.",
+  mapNote: "Seville is the river city Ferdinand III entered in 1248, and the point sits on that city.",
+  story: {
+    cause: "Seville still held out on the river after Córdoba fell.",
+    what: "In 1248 Ferdinand entered the city and took it.",
+    consequence: "The great river city then stood with Castile.",
+  },
+  levels: {
+    primary: {
+      cause: "A Castilian king who had already mastered Córdoba still had Seville to win.",
+      what: "Ferdinand III entered Seville in 1248, and the city fell to him.",
+      consequence: "Muslim keeping of that river port ended with Ferdinand’s entry into the city.",
+    },
+    secondary: {
+      cause: "The south of Spain was not finished when Córdoba had changed hands. Seville, a greater port on the Guadalquivir, still answered to Muslim rulers. Ferdinand kept the war pointed at that port and would not leave it for a successor. The year he forced the question was 1248.",
+      what: "The question closed when he walked into Seville. The city received the Castilian king in 1248, and the defence that had kept him outside could not continue. No tally of ships is copied. The course of the year is his entry and the fall of the place he had marked.",
+      consequence: "Once he was inside, Seville rested with Castile. The river port he had set out to take was no longer withheld. Later settlements with Granada belong to other seasons. What 1248 secured was Seville in his keeping, the old command of the city displaced.",
+    },
+    university: {
+      cause: "Castilian progress in Andalusia was unfinished while Seville remained a Muslim city on the Guadalquivir. Ferdinand III treated its seizure as the necessary work of 1248 and would not break the effort off. Authority over that port was the stake. He aimed the season at the men who still held Seville, rather than leave them masters of the river through another year. Nothing short of the city satisfied the purpose he had set after Córdoba had already fallen.",
+      what: "The transfer was accomplished in 1248, when Ferdinand entered Seville and the city fell. Defenders who had kept the place could not deny him entry. The deed is that taking, carried through at Seville and finished in that year. He could then treat the port as his. Hulls and banners are not catalogued. The city alone is the prize that changed hands, and the king who walked in is the man who received it.",
+      consequence: "Mastery of Seville rested with Castile once the city had yielded. Muslim authority no longer commanded the river port. A wider clearance of every remaining town is not required to name the result of this year. The result is Seville in Ferdinand’s possession after 1248, the city having changed masters under the king who had attacked it. Other shores touched in later summers are a sequel. This year ends with the place under the ruler who had seized it.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Seville",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spain",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};

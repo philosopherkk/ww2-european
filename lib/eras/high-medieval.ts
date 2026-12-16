@@ -155,6 +155,10 @@ import {
   sicilianVespers1282,
   naplesGulf1284,
   campaldino1289,
+  tyre1124,
+  ferdinandIii,
+  cordoba1236,
+  seville1248,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -1749,6 +1753,54 @@ const naplesGulf1284Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'naples_gulf_1284_place', eventId: 'naples_gulf_1284', at: 0 }],
 };
 
+const tyre1124Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'tyre_1124_place',
+    name: 'Tyre',
+    from: '1124',
+    to: '1124',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Venice',
+    summary: 'In 1124 a Venetian fleet helped the crusaders take the port of Tyre.',
+    waypoints: [{ name: 'Tyre', lat: 33.2721211, lng: 35.1964023 }],
+    sources: tyre1124.sources,
+  },
+  links: [{ lineId: 'tyre_1124_place', eventId: 'tyre_1124', at: 0 }],
+};
+
+const cordoba1236Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'cordoba_1236_place',
+    name: 'Córdoba',
+    from: '1236',
+    to: '1236',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Castile',
+    summary: 'In 1236 Ferdinand III of Castile conquered Córdoba.',
+    waypoints: [{ name: 'Córdoba', lat: 37.8845813, lng: -4.7760138 }],
+    sources: cordoba1236.sources,
+  },
+  links: [{ lineId: 'cordoba_1236_place', eventId: 'cordoba_1236', at: 0 }],
+};
+
+const seville1248Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'seville_1248_place',
+    name: 'Seville',
+    from: '1248',
+    to: '1248',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Castile',
+    summary: 'In 1248 Ferdinand III entered Seville, and the city fell to Castile.',
+    waypoints: [{ name: 'Seville', lat: 37.3886303, lng: -5.9953403 }],
+    sources: seville1248.sources,
+  },
+  links: [{ lineId: 'seville_1248_place', eventId: 'seville_1248', at: 0 }],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -2498,6 +2550,33 @@ export const HIGH_MEDIEVAL = {
       lines: [],
       figures: [],
       links: [],
+    },
+    {
+      id: 'tyre-1124',
+      title: 'Capture of Tyre',
+      monthLabel: '1124',
+      events: [tyre1124],
+      lines: [tyre1124Point.line],
+      figures: [],
+      links: tyre1124Point.links,
+    },
+    {
+      id: 'cordoba-1236',
+      title: 'Conquest of Córdoba',
+      monthLabel: '1236',
+      events: [cordoba1236],
+      lines: [cordoba1236Point.line],
+      figures: [ferdinandIii],
+      links: cordoba1236Point.links,
+    },
+    {
+      id: 'seville-1248',
+      title: 'Conquest of Seville',
+      monthLabel: '1248',
+      events: [seville1248],
+      lines: [seville1248Point.line],
+      figures: [ferdinandIii],
+      links: seville1248Point.links,
     },
   ] as EraEpisode[],
 };
