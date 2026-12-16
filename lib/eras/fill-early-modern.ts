@@ -8343,3 +8343,242 @@ export const bristolGloucester1643Links: EraLink[] = [
   { lineId: 'bristol_gloucester_1643', eventId: 'gloucester_1643', at: 0 },
   { lineId: 'bristol_gloucester_1643', eventId: 'gloucester_1643', at: 1 },
 ];
+
+export const piercebridge1642: EraEvent = {
+  id: 'piercebridge_1642',
+  date: '1642-12-01',
+  precision: 'day',
+  title: 'Battle of Piercebridge',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['earl_of_newcastle', 'john_hotham'],
+  note: 'Wikipedia dates the fight 1 December 1642 and sends the Earl of Newcastle from Newcastle upon Tyne toward York, with Captain John Hotham holding the Tees bridge at Piercebridge. The BCW Project Yorkshire narrative calls him Captain Hotham, has him driven from the crossing, and dates the unopposed entry into York 3 December 1642. The BCW Project December 1642 timeline dates the defeat at Pierce Bridge on the 1st and the entry into York on the 3rd. Strengths differ, so none are stated. The Earl of Newcastle already has a life.',
+  mapNote: 'On 1 December 1642 the Earl of Newcastle forced the bridge at Piercebridge, and the royalist army went on to York.',
+  story: {
+    cause: 'Newcastle was leading a royalist army south into Yorkshire.',
+    what: 'On 1 December 1642 Hotham barred the Tees bridge at Piercebridge.',
+    consequence: 'His men were pushed off that bridge. The column went on to York.',
+  },
+  levels: {
+    primary: {
+      cause: 'Royalist regiments under the Earl of Newcastle were moving out of the north. Piercebridge carried their road across the Tees and into Yorkshire.',
+      what: 'Captain John Hotham held the span on 1 December 1642. After sharp fighting his guard gave way, and the royalists took the crossing.',
+      consequence: 'The column did not halt on the river bank. It left Piercebridge behind and entered York.',
+    },
+    secondary: {
+      cause: 'A host leaving the northern counties could enter the plain only by crossing the Tees. Piercebridge was the ordinary village span for that traffic, not a fortress, and a small parliamentarian party had been set there instead of being kept back in the city. The post was meant as a delay. A barricade on the carriageway might hold the earl on the far bank while friends inland tried to gather.',
+      what: 'The delay failed on the opening day of December 1642. Hotham’s troopers and foot, standing at that barricade, met the van and were cleared off the masonry. No second line waited in the street behind them. A stop on a roadway became a short action at a river span, and the carriageway was open before the day was out.',
+      consequence: 'With the span clear, nothing on that bank could keep the earl’s men out of the county. They passed through the village and made for the royalist centre in the north. York received the column, and the local commanders who had hoped to slow the march now faced a field army inside the shire they were trying to hold.',
+    },
+    university: {
+      cause: 'December’s movement was a question of a river, not of a city already invested. Regiments coming out of the northern counties could not act on the plain until they had passed the Tees, and the season made an unmarked ford a poor choice. Piercebridge held the standing stone span on the ordinary approach. A captain with a handful of horse and foot could try to turn that span into a bottleneck, hoping a few hours of resistance would let sympathisers inland assemble. The post was small beside the host coming against it. Hotham was the officer placed on the masonry, and the gamble was that a village bridge might buy a day.',
+      what: 'The hour on 1 December was decided on the carriageway, not on a field chosen for a formal array. His party had blocked the span. The royalist van came into the village and fought its way onto the stone. There was no space to deploy the whole host, and no reserve once the barricade failed. When the defenders fell back, the bridge itself changed hands. That was the only object set for the hour. Street, parapet, and roadway did the work that open ground would have done in a larger battle.',
+      consequence: 'Taking the span did more than clear a village. It put a royalist field army inside Yorkshire, with York the city that received it. Northern parliamentarian leaders had been counting on distance and on the water. After the crossing they faced the earl’s host in the county they meant to keep, and the Tees was no longer the edge of his reach. Later fighting in the shire was against an army that had already arrived, not against one still waiting on the far bank.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Piercebridge', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/northern-england/yorkshire-1642', publisher: 'BCW Project' },
+    { url: 'https://bcw-project.org.uk/timelines/1642', publisher: 'BCW Project' },
+  ],
+};
+
+export const johnHotham: EraFigure = {
+  id: 'john_hotham',
+  name: 'John Hotham',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia names Captain John Hotham as the officer who barricaded Piercebridge on 1 December 1642 and then retreated, letting the royalists continue to York. The BCW Project calls him Captain Hotham and says he was driven back from the Tees crossing. Its timeline styles him Captain Hotham, the son of Sir John Hotham, and dates the same defeat on 1 December. The Earl of Newcastle already has a life.',
+  bio: {
+    primary: 'Captain John Hotham held the parliamentarian post at Piercebridge on 1 December 1642. Newcastle’s men drove him off the Tees bridge, and the royalist army went on to York.',
+    secondary: 'Hotham was the officer set over the small mixed party on the village span. He barricaded the carriageway and tried to stop a host that was coming south into the county. On 1 December 1642 the van cleared his troopers and foot off the masonry. No second post remained behind him. The column he had been told to delay passed the water and made for York. This life is that short command, and the loss of the crossing.',
+    university: 'Hotham is the captain who tried to make a village bridge do the work of a frontier. The Tees was the line between the northern counties and the plain, and Piercebridge was the span a marching host would use. He put horse and foot on the carriageway and waited for the earl’s van. On 1 December 1642 that van fought through the barricade. His men fell back, and the stone changed hands. York, not the river bank, was where the army went next. What this life keeps is the officer on the masonry that morning, and the hour in which a delay became a retreat.',
+  },
+  sources: piercebridge1642.sources,
+};
+
+export const piercebridgeYork1642: EraLine = {
+  id: 'piercebridge_york_1642',
+  name: 'Piercebridge to York',
+  from: '1642-12-01',
+  to: '1642-12-01',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'On 1 December 1642 the Earl of Newcastle forced the Tees crossing at Piercebridge, and his army went on to York.',
+  waypoints: [
+    { name: 'Piercebridge', lat: 54.5373503, lng: -1.6765345 },
+    { name: 'York', lat: 53.9590555, lng: -1.0815361 },
+  ],
+  sources: piercebridge1642.sources,
+};
+
+export const piercebridgeYork1642Links: EraLink[] = [
+  { lineId: 'piercebridge_york_1642', eventId: 'piercebridge_1642', at: 0 },
+  { lineId: 'piercebridge_york_1642', eventId: 'piercebridge_1642', at: 1 },
+];
+
+export const wiganLane1651: EraEvent = {
+  id: 'wigan_lane_1651',
+  date: '1651-08-25',
+  precision: 'day',
+  title: 'Battle of Wigan Lane',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['earl_of_derby', 'robert_lilburne'],
+  note: 'Wikipedia and the BCW Project both date the fight 25 August 1651 and both place Colonel Robert Lilburne against the Earl of Derby at Wigan. Wikipedia calls the ground Wigan Lane. The Worcester campaign page says the fight was at Wigan and that Sir Thomas Tyldesley was killed. Wikipedia also names Tyldesley among the royalist dead. The BCW biography of Derby says he escaped from Wigan and later reached Worcester. That escape is not in the Wikipedia battle narrative, so it is not stated above. Strengths differ, so none are stated.',
+  mapNote: 'On 25 August 1651 Colonel Robert Lilburne defeated the Earl of Derby’s royalists at Wigan.',
+  story: {
+    cause: 'Derby had raised Lancashire royalists for Charles II’s march into England.',
+    what: 'On 25 August 1651 Lilburne routed that force at Wigan.',
+    consequence: 'The earl’s levies were broken. They ceased to be a field force.',
+  },
+  levels: {
+    primary: {
+      cause: 'Charles II had brought a Scottish and royalist army into England and wanted English recruits on the road. The Earl of Derby was raising those recruits in Lancashire.',
+      what: 'Colonel Robert Lilburne met Derby’s men at Wigan on 25 August 1651. The royalist levy was defeated there and did not keep its order.',
+      consequence: 'Lancashire did not add a formed body to the king’s march. The recruits raised for that march were scattered at Wigan.',
+    },
+    secondary: {
+      cause: 'The invasion from Scotland depended on Englishmen actually turning out. Lancashire was one of the districts where that hope was tested, and Derby was the nobleman who tried to answer it with a local levy. A Commonwealth officer was left in the county to meet any such gathering before it could march away to the king. Wigan lay on the roads of that district.',
+      what: 'On 25 August 1651 the two bodies met at the town. Lilburne commanded the Commonwealth side. Derby commanded the royalist levy. The fight went against the earl’s men. What had been a gathering of recruits became a broken force in a single afternoon, outside any siege and away from the king’s main camp.',
+      consequence: 'The English reinforcement that the invasion had looked for in Lancashire was not there after that afternoon. Derby’s followers no longer stood as a body capable of joining a larger host. The Commonwealth kept the town, and the levy raised to swell the march had been spent at Wigan.',
+    },
+    university: {
+      cause: 'Wigan belongs to the English half of the 1651 invasion, not to the Scottish column itself. Charles had crossed the border early in August and was looking for domestic support as he moved south. Derby was the Lancashire magnate who tried to supply that support with a locally raised force. The Commonwealth answer was not to wait until those recruits reached the main camp. An officer already in the north-west was there to meet them on their own ground. The political bet of the invasion, that English royalists would rise in useful numbers, was about to be tried in one county town.',
+      what: 'The meeting on 25 August was a field action at Wigan between Lilburne’s Commonwealth troops and the earl’s levy. It was not an assault on a walled city and not a skirmish at a river crossing. Derby’s men were the side that broke. Officers fell with the rank and file, and the formation that had been raised to march south did not survive the day as a formation. The ground was the town’s own neighbourhood, close enough that the place-name of the fight and the name of the town are the same event.',
+      consequence: 'What ended at Wigan was the chance that Lancashire would put a second English army into the field beside the king. The levy was dispersed. Lilburne remained the officer who had stopped it. Later operations around Worcester were fought without that reinforcement, because the men who might have composed it had already been beaten in their own county. The invasion’s English wing had failed at the town where it was raised.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Wigan_Lane', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/third-civil-war/worcester', publisher: 'BCW Project' },
+  ],
+};
+
+export const earlOfDerby: EraFigure = {
+  id: 'earl_of_derby',
+  name: 'James Stanley, Earl of Derby',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia’s battle page names him the Earl of Derby and, in the leader list, James Stanley, 7th Earl of Derby. The BCW Project biography titles him James Stanley, 7th Earl of Derby, and says he landed in Lancashire in August 1651 and was defeated by Colonel Lilburne at Wigan. That biography also sends him from Wigan to Worcester after the defeat. The battle page does not, so the later journey is not part of this life.',
+  bio: {
+    primary: 'James Stanley, Earl of Derby, raised a Lancashire royalist levy for Charles II in August 1651. Colonel Robert Lilburne defeated that levy at Wigan on 25 August.',
+    secondary: 'Derby was the magnate who tried to turn Lancashire out for the king during the invasion from Scotland. He gathered a local force and met Lilburne at Wigan on 25 August 1651. The levy broke. Officers and men were lost together, and the body he had raised did not leave the field as a body. This life is that attempt to arm the county, and the afternoon on which it failed.',
+    university: 'Stanley is the Lancashire earl whose 1651 recruiting was settled at Wigan. The king had come south from Scotland looking for English support, and Derby was one of the few peers who tried to provide it from his own country. The force he gathered was not the Scottish army. It was a county levy, and Lilburne was the Commonwealth officer who fought it on 25 August. The result was a dispersal, not a retreat in order. What this life keeps is the nobleman who put that levy in the field, and the town where it ceased to be an army.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Wigan_Lane', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/biography/james-stanley-earl-of-derby', publisher: 'BCW Project' },
+  ],
+};
+
+export const robertLilburne: EraFigure = {
+  id: 'robert_lilburne',
+  name: 'Robert Lilburne',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia calls him Colonel Robert Lilburne and gives him the Commonwealth force that defeated the Earl of Derby at Wigan on 25 August 1651. The BCW Project biography gives the same day, the same town, and the same opponent. The Earl of Derby is a separate life.',
+  bio: {
+    primary: 'Colonel Robert Lilburne commanded the Commonwealth troops who fought the Earl of Derby at Wigan on 25 August 1651. Derby’s Lancashire levy was defeated.',
+    secondary: 'Lilburne was the officer left to deal with royalist recruiting in the north-west while the king’s main army moved south. On 25 August 1651 he brought his men against Derby at Wigan and broke the levy. The afternoon ended the chance that those recruits would march off as a formed reinforcement. This life is that command, and the victory at the town.',
+    university: 'Lilburne is the Commonwealth colonel who stopped Derby’s Lancashire levy before it could become part of a larger host. The invasion of 1651 had crossed into England early in August. Local royalists were the reinforcement it still lacked. On 25 August he fought them at Wigan and they did not hold. The action was his, not a wing of the army that later gathered against the king farther south. What this life keeps is the officer who met a county force on its own ground and left it unable to march.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Wigan_Lane', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/biography/robert-lilburne', publisher: 'BCW Project' },
+  ],
+};
+
+export const wiganLane1651Place: EraLine = {
+  id: 'wigan_lane_1651_place',
+  name: 'Wigan',
+  from: '1651-08-25',
+  to: '1651-08-25',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Parliament',
+  summary: 'On 25 August 1651 Colonel Robert Lilburne defeated the Earl of Derby’s royalists at Wigan.',
+  waypoints: [{ name: 'Wigan', lat: 53.5462150, lng: -2.6319112 }],
+  sources: wiganLane1651.sources,
+};
+
+export const wiganLane1651Links: EraLink[] = [
+  { lineId: 'wigan_lane_1651_place', eventId: 'wigan_lane_1651', at: 0 },
+];
+
+export const wexford1649: EraEvent = {
+  id: 'wexford_1649',
+  date: '1649-10-11',
+  precision: 'day',
+  title: 'Sack of Wexford',
+  kind: 'siege',
+  fronts: ['british_isles'],
+  countries: ['Ireland'],
+  figures: ['oliver_cromwell', 'david_synnot'],
+  note: 'Wikipedia dates the sack from 2 to 11 October 1649 and says Cromwell’s force arrived outside Wexford on 2 October. The BCW Project dates the arrival 1 October, after a march from Dublin that began on 23 September, and describes the castle wall breached on the afternoon of 11 October, with the town stormed the same day. Both name Colonel David Synnot as the officer Ormond sent to hold the port, and both have the castle given up by Captain Stafford before troops broke into the streets. The BCW narrative says Colonel Synott was among those killed. Wikipedia marks David Synnot as killed in the leader list. Casualty totals differ, so none are stated. Oliver Cromwell already has a life.',
+  mapNote: 'On 11 October 1649 Cromwell’s troops entered Wexford after the castle wall was breached, and the town was sacked.',
+  story: {
+    cause: 'Cromwell brought his army against the port of Wexford.',
+    what: 'On 11 October 1649 the castle wall was breached. Troops then entered the town.',
+    consequence: 'Defenders and townspeople were killed as the place was sacked.',
+  },
+  levels: {
+    primary: {
+      cause: 'Wexford was a fortified harbour on the Slaney. In October 1649 Oliver Cromwell brought the Commonwealth army against that port.',
+      what: 'On 11 October the guns opened the castle wall. Infantry then passed from the castle side into the streets, and the assault turned into a sack.',
+      consequence: 'The circuit could not be held once the castle had changed hands. Wexford was taken, and people inside the town were killed during the sack.',
+    },
+    secondary: {
+      cause: 'The port mattered because it could feed a campaign and shelter ships, and because a garrison there still answered the coalition Ormond was trying to keep in the field. Cromwell came against it in October 1649 with a train of guns. Colonel David Synnot held the town for that coalition and used the talks to gain time. Captain Stafford held the castle that covered one corner of the wall.',
+      what: 'On 11 October the battery broke that castle wall in more than one place. Stafford yielded the work as infantry formed to assault it. Men already inside the castle then pushed into the streets. Synnot’s garrison was caught by an entry it had not prepared. The fight in the town did not stay a contest of formed lines. It became a sack of soldiers and of the people who lived there.',
+      consequence: 'Wexford did not survive the day as a coalition port. The harbour was in Commonwealth hands, and the garrison that had been posted to delay a siege had been overrun once the castle was lost. Killing spread from the wall into the streets and to the river, where some who fled the town were drowned. The operation that began as a summons ended as the capture of the place.',
+    },
+    university: {
+      cause: 'Wexford was chosen because a seaport still in coalition hands could receive help and could also prey on shipping, and because the season was running against an army that needed a roof. Cromwell’s approach in October 1649 put a modern train against walls that a garrison was expected to hold only long enough for disease and weather to weaken the besiegers. Synnot was the colonel Ormond had sent to conduct that delay. Stafford’s castle, on the corner the guns could see, was the work on which the delay would actually break. Talks filled the days before the battery spoke. The military question was whether a harbour town could be kept by negotiation until the besieging army sickened.',
+      what: 'The 11th of October answered that question at the castle, not at a breach in the town wall first. The guns opened the castle masonry. Stafford surrendered the work while infantry were forming to storm it, and he did not keep the town commander in step with that surrender. Troops who had gained the castle turned its position against the streets. The entry was sudden. Formed defence collapsed into a pursuit through lanes and down to the Slaney, where fugitives tried to cross. What the day became, once the castle was lost, was a sack rather than a capitulation carried out on the terms that had been discussed.',
+      consequence: 'The coalition lost the port it had meant to linger over. Commonwealth troops held Wexford, and the garrison posted to buy time had been destroyed as a garrison by the loss of one corner work. People of the town died with the soldiers, in the streets and in the river. A siege that both sides had still been talking through on the previous days ended, on the 11th, in capture and killing. Later moves along the coast started from a harbour that was no longer Ormond’s.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sack_of_Wexford', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/third-civil-war/cromwell-in-ireland/wexford', publisher: 'BCW Project' },
+  ],
+};
+
+export const davidSynnot: EraFigure = {
+  id: 'david_synnot',
+  name: 'David Synnot',
+  role: 'commander',
+  country: 'Ireland',
+  allegiance: 'Irish Confederates',
+  note: 'Wikipedia spells him David Synnot and also Synnott, and says Ormond sent him with men to garrison Wexford. The BCW Project spells him Colonel David Synnot, then Synnott and Synott, and says he played for time in the talks until the guns opened. The BCW narrative says he was among those killed when the town was stormed. Wikipedia’s leader list marks him killed. Oliver Cromwell already has a life.',
+  bio: {
+    primary: 'David Synnot commanded the garrison of Wexford when Oliver Cromwell’s army came against the port in October 1649. On 11 October the town was stormed.',
+    secondary: 'Synnot was the colonel Ormond posted in Wexford to hold the harbour and to delay. He kept the talks going while the besiegers brought up their guns. On 11 October the castle wall was breached, Stafford yielded that work, and troops broke into the streets. The delay ended in a sack. This life is the command of the port through those days, and the loss of it on the 11th.',
+    university: 'Synnot is the garrison commander who was told to buy time at a harbour the coalition could not relieve with a field army. He conducted the correspondence, refused the first terms, and waited on weather and sickness. The battery ended that policy on 11 October, when the castle he did not personally hold was given up and the streets filled with Commonwealth troops. The port he had been sent to keep was taken in a day. What this life keeps is the officer inside Wexford during the talks, and the storm that closed them.',
+  },
+  sources: wexford1649.sources,
+};
+
+export const wexford1649Place: EraLine = {
+  id: 'wexford_1649_place',
+  name: 'Wexford',
+  from: '1649-10-11',
+  to: '1649-10-11',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Parliament',
+  summary: 'On 11 October 1649 Oliver Cromwell’s troops broke into Wexford after the castle wall was breached.',
+  waypoints: [{ name: 'Wexford', lat: 52.3367671, lng: -6.4601397 }],
+  sources: wexford1649.sources,
+};
+
+export const wexford1649Links: EraLink[] = [
+  { lineId: 'wexford_1649_place', eventId: 'wexford_1649', at: 0 },
+];
