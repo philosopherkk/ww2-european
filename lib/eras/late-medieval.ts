@@ -115,6 +115,10 @@ import {
   LATE_MEDIEVAL_ROUND29_FIGURES,
   LATE_MEDIEVAL_ROUND29_LINES,
   LATE_MEDIEVAL_ROUND29_LINKS,
+  LATE_MEDIEVAL_ROUND30_EVENTS,
+  LATE_MEDIEVAL_ROUND30_FIGURES,
+  LATE_MEDIEVAL_ROUND30_LINES,
+  LATE_MEDIEVAL_ROUND30_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -611,6 +615,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND29_LINES,
       figures: LATE_MEDIEVAL_ROUND29_FIGURES,
       links: LATE_MEDIEVAL_ROUND29_LINKS,
+    },
+    {
+      id: 'auberoche-cocherel-bramham',
+      title: 'Auberoche, Cocherel, and Bramham Moor',
+      monthLabel: 'October 1345 – February 1408',
+      events: LATE_MEDIEVAL_ROUND30_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND30_LINES,
+      figures: LATE_MEDIEVAL_ROUND30_FIGURES,
+      links: LATE_MEDIEVAL_ROUND30_LINKS,
     },
   ] as EraEpisode[],
 };

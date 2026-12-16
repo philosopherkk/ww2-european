@@ -6617,3 +6617,245 @@ export const LATE_MEDIEVAL_ROUND29_LINKS: EraLink[] = [
   ...vitkovHill1420Links,
   ...belgrade1456Links,
 ];
+
+const auberoche1345: EraEvent = {
+  id: 'auberoche_1345',
+  date: '1345-10-21',
+  precision: 'day',
+  title: 'Battle of Auberoche',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['England', 'France'],
+  figures: ['henry_earl_of_derby', 'louis_of_poitiers'],
+  note: 'Wikipedia dates the fight 21 October 1345 at the village of Auberoche near Périgueux and says Louis of Poitiers died of his wounds. British Battles dates it 21 October 1345, calls the place Auberoche Castle in Périgord, and says he was wounded and captured but died soon after. Troop figures of 400 men-at-arms, 800 archers and about 7,000 French are shared. British Battles alone names the village of Le Change.',
+  mapNote: 'Auberoche, near Périgueux, is the castle where Henry, Earl of Derby, broke the French siege on 21 October 1345.',
+  story: {
+    cause: 'Louis of Poitiers besieged the castle of Auberoche. Henry, Earl of Derby, marched to relieve it.',
+    what: 'On 21 October 1345 Derby’s column struck the French camp. The besiegers were driven away.',
+    consequence: 'Auberoche stayed with the English side. Louis of Poitiers died of his wounds.',
+  },
+  levels: {
+    primary: {
+      cause: 'In the Gascon fighting of 1345, Louis of Poitiers brought a French army against the castle of Auberoche, near Périgueux.',
+      what: 'Henry, Earl of Derby, attacked that army on 21 October 1345 with men-at-arms and archers. The French camp was overrun.',
+      consequence: 'The siege ended in an English and Gascon victory. Poitiers was wounded in the fight and died soon afterwards.',
+    },
+    secondary: {
+      cause: 'French commanders in Périgord were trying to take back castles held for England. Louis of Poitiers led a field army to Auberoche, near Périgueux, and opened a siege of its English and Gascon garrison before any relief could reach the walls.',
+      what: 'Henry, Earl of Derby, came against that camp on 21 October 1345 with 400 men-at-arms and 800 archers. The assault broke the much larger French host, put at about 7,000 men, and cleared the ground around the castle. The garrison inside was no longer cut off.',
+      consequence: 'The blockade was lifted. Louis of Poitiers, wounded in the action, died soon afterwards, and viscounts and barons from his army were taken prisoner. French plans to reduce other Gascon-held castles were dropped. Derby’s soldiers kept the castle that day.',
+    },
+    university: {
+      cause: 'By autumn 1345 the English war in south-western France turned on whether small mounted columns could keep Gascon castles from a French recovery. Périgueux and the roads around it were the local prize. Louis of Poitiers therefore settled a substantial royal army on Auberoche, a castle a few miles from that city, and began a siege meant to starve the garrison out before help could arrive.',
+      what: 'Henry, Earl of Derby, the English captain in Gascony, answered with 400 men-at-arms and 800 archers. On 21 October 1345 he struck the besieging host, reckoned at about 7,000, while it lay in the valley beside the castle. Surprise and the narrow ground did the work: the French array collapsed, and the men who had been conducting the blockade were driven off the position they had occupied.',
+      consequence: 'Auberoche remained in English and Gascon hands, and the wider French design of reducing neighbouring garrisons was abandoned. Louis of Poitiers did not outlive the defeat: he was wounded in the fighting and died soon afterwards. Among those taken were viscounts and barons. The day left Derby free to press the war in Périgord without that field army in his path, and the castle garrison was no longer surrounded.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Auberoche',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-auberoche/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const henryEarlOfDerby: EraFigure = {
+  id: 'henry_earl_of_derby',
+  name: 'Henry, Earl of Derby',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  note: 'British Battles calls him Henry of Lancaster, Earl of Derby, and later Duke of Lancaster. Wikipedia’s battle narrative calls him Henry, Earl of Derby, and a caption names Henry of Grosmont, 1st Duke of Lancaster. The life uses the title both pages give him at the battle.',
+  bio: {
+    primary: 'Henry, Earl of Derby, led the English and Gascon soldiers who defeated Louis of Poitiers at Auberoche on 21 October 1345.',
+    secondary: 'Henry, Earl of Derby, was the English commander in Gascony when Louis of Poitiers besieged Auberoche, near Périgueux. On 21 October 1345 he brought 400 men-at-arms and 800 archers against that French army and drove it from the castle. The victory lifted the siege.',
+    university: 'Henry, Earl of Derby, commanded the English and Gascon column that broke the French siege of Auberoche on 21 October 1345. Facing Louis of Poitiers outside the castle near Périgueux, he attacked with 400 men-at-arms and 800 archers and scattered a host put at about 7,000. The castle stayed in his side’s hands, the French field army ceased to threaten the neighbouring garrisons, and Poitiers, wounded that day, died soon afterwards.',
+  },
+  sources: auberoche1345.sources,
+};
+
+const louisOfPoitiers: EraFigure = {
+  id: 'louis_of_poitiers',
+  name: 'Louis of Poitiers',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia says he died of his wounds. British Battles says he was wounded and captured, but died soon after the battle.',
+  bio: {
+    primary: 'Louis of Poitiers commanded the French army defeated by Henry, Earl of Derby, at Auberoche on 21 October 1345, and died of wounds soon afterwards.',
+    secondary: 'Louis of Poitiers led the French army that besieged the castle of Auberoche, near Périgueux, in October 1345. Henry, Earl of Derby, broke that siege on 21 October. Poitiers was wounded in the fighting and died soon after the battle, while viscounts and barons from his army were taken.',
+    university: 'Louis of Poitiers was the French commander who brought a field army, put at about 7,000, against the English and Gascon garrison of Auberoche, near Périgueux. On 21 October 1345 Henry, Earl of Derby, attacked the siege camp with 400 men-at-arms and 800 archers and drove it off. Poitiers was wounded in that defeat and died soon afterwards. The blockade ended with him, and the French attempt on the neighbouring castles was given up.',
+  },
+  sources: auberoche1345.sources,
+};
+
+const cocherel1364: EraEvent = {
+  id: 'cocherel_1364',
+  date: '1364-05-16',
+  precision: 'day',
+  title: 'Battle of Cocherel',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Navarre', 'England'],
+  figures: ['bertrand_du_guesclin', 'jean_de_grailly'],
+  note: 'Wikipedia and British Battles date the battle 16 May 1364 and name Cocherel, with Jean de Grailly, the Captal de Buch, captured by Bertrand du Guesclin’s army. English Wikipedia locates it near Houlbec-Cocherel in the Eure. French Wikipedia locates it near Hardencourt-Cocherel. British Battles says the village of Cocherel in Normandy, at a crossing of the River Eure on the road from Évreux to Paris, and does not choose between those communes. Troop figures differ and are omitted. British Battles spells the French captain du Guescelin.',
+  mapNote: 'Cocherel is where Bertrand du Guesclin’s French army captured the Captal de Buch on 16 May 1364.',
+  story: {
+    cause: 'The Captal de Buch led Charles of Navarre’s army. Bertrand du Guesclin led the French.',
+    what: 'They fought at Cocherel on 16 May 1364. Du Guesclin’s men won the field.',
+    consequence: 'The Captal de Buch was captured. Navarre’s army lost its commander.',
+  },
+  levels: {
+    primary: {
+      cause: 'Jean de Grailly, the Captal de Buch, commanded an army raised for Charles of Navarre. Bertrand du Guesclin commanded the French army sent against him.',
+      what: 'The two forces met at Cocherel on 16 May 1364. A French reserve struck the Navarrese flank after they left their hill, and du Guesclin’s side won.',
+      consequence: 'The Captal de Buch was wounded and captured. The victory at Cocherel belonged to the French crown.',
+    },
+    secondary: {
+      cause: 'Charles of Navarre was contesting French royal authority while King John II was in English hands. His field commander was the Gascon captain Jean de Grailly, called the Captal de Buch. King Charles V’s army in reply was led by Bertrand du Guesclin.',
+      what: 'On 16 May 1364 the armies fought at Cocherel. French troops drew the Navarrese down from their defensive hill, and a reserve then struck them in the flank. The move turned the fight, and du Guesclin’s men carried the day.',
+      consequence: 'Jean de Grailly was wounded and taken prisoner. With the Captal captured, Charles of Navarre’s army at Cocherel was beaten, and the French crown kept the advantage won on that ground. The Gascon captain who had held the hill was no longer free to rally his men.',
+    },
+    university: {
+      cause: 'The French succession struggle of the 1360s had left Charles of Navarre holding claims and garrisons while King John II remained an English prisoner. Charles V, acting for the crown, needed a field victory against the Navarrese captains. Command of the royal army went to Bertrand du Guesclin. Opposite him stood Jean de Grailly, the Captal de Buch, a Gascon leader in Navarrese service, with English and Gascon soldiers in his ranks.',
+      what: 'The meeting came at Cocherel on 16 May 1364. Grailly’s men began on a hill, in the defensive posture long used by English archers and men-at-arms. Du Guesclin’s troops then drew them down by a withdrawal. Once the Navarrese had left the high ground, a French reserve swung into their flank. That blow decided the engagement, and the royal army held the field when the hillside stand collapsed.',
+      consequence: 'The Captal de Buch stayed with a small company until he was wounded and captured. His loss left the Navarrese force without its commander, and the fight ended as a French victory. Cocherel did not end every quarrel between Charles of Navarre and the crown, but it stopped this army and confirmed du Guesclin’s reputation as the captain who could beat a defensive hillside position.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Cocherel',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-cocherel/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const jeanDeGrailly: EraFigure = {
+  id: 'jean_de_grailly',
+  name: 'Jean de Grailly',
+  role: 'commander',
+  country: 'Navarre',
+  allegiance: 'Navarre',
+  note: 'Wikipedia calls him Jean de Grailly and Jean III de Grailly, Captal de Buch. British Battles calls him Jean III de Grailly, the Captal de Buch. Both say he was captured at Cocherel on 16 May 1364.',
+  bio: {
+    primary: 'Jean de Grailly, the Captal de Buch, commanded Charles of Navarre’s army at Cocherel on 16 May 1364, where Bertrand du Guesclin defeated and captured him.',
+    secondary: 'Jean de Grailly, a Gascon captain known as the Captal de Buch, led the army of Charles of Navarre against Bertrand du Guesclin. At Cocherel on 16 May 1364 the French drew his men off their hill and struck their flank. Grailly was wounded and taken, and his army was beaten.',
+    university: 'Jean de Grailly, the Captal de Buch, was the Gascon commander of the Navarrese army that met Bertrand du Guesclin at Cocherel on 16 May 1364. He opened the day on a hill with English and Gascon troops. When the French withdrawal pulled his line downhill, a reserve struck the flank and the position collapsed. Grailly remained until he was wounded and captured, and the victory went to du Guesclin and the French crown.',
+  },
+  sources: cocherel1364.sources,
+};
+
+const bramham1408: EraEvent = {
+  id: 'bramham_1408',
+  date: '1408-02',
+  precision: 'month',
+  title: 'Battle of Bramham Moor',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['thomas_rokeby', 'earl_of_northumberland_1402', 'henry_iv'],
+  note: 'Wikipedia and History of War date the battle 19 February 1408. Encyclopedia.com, in the Oxford Companion to British History, dates it 20 February 1408. The card keeps February 1408. Wikipedia places Bramham Moor south of Wetherby; Encyclopedia.com says near Wetherby. Both name Sir Thomas Rokeby, sheriff of Yorkshire, and the death of Henry Percy, Earl of Northumberland. History of War names the sheriff of York and the death, and titles the article Bramham Moor, but does not name Rokeby or Wetherby. Baron Bardolf and a march toward York are on the Wikipedia page only. A march to Thirsk is on the Encyclopedia.com page only.',
+  mapNote: 'Bramham, near Wetherby, is the village by the moor where Sir Thomas Rokeby’s force killed the Earl of Northumberland in February 1408.',
+  story: {
+    cause: 'The Earl of Northumberland rebelled again against Henry IV. He came south into Yorkshire.',
+    what: 'In February 1408 Sir Thomas Rokeby met him at Bramham Moor. The rebel army was beaten.',
+    consequence: 'Northumberland was killed on the field. The rising in the north ended there.',
+  },
+  levels: {
+    primary: {
+      cause: 'Henry Percy, Earl of Northumberland, rose against King Henry IV again in 1408, after his son Hotspur had been killed at Shrewsbury in 1403.',
+      what: 'Sir Thomas Rokeby, sheriff of Yorkshire, met the rebels at Bramham Moor, near Wetherby, in February 1408. The sheriff’s force defeated them.',
+      consequence: 'Northumberland was killed in the defeat. The Percy challenge to Henry IV, renewed after Shrewsbury, ended on that moor.',
+    },
+    secondary: {
+      cause: 'The Earl of Northumberland had survived the collapse of his son Hotspur’s revolt at Shrewsbury in 1403. In 1408 he raised rebellion against Henry IV once more and brought a following south into Yorkshire, where local support proved thin and few fresh allies joined him.',
+      what: 'Sir Thomas Rokeby, sheriff of Yorkshire, gathered levies and met Northumberland at Bramham Moor, near Wetherby, in February 1408. The sheriff’s men defeated the rebel company on the moor and would not let the column pass any further south at all.',
+      consequence: 'Northumberland died in the rout. With his death, the Percy rising that had troubled Henry IV since the years after Shrewsbury lost its leader, and the crown’s side held Yorkshire. That earl did not take the field again. His rising was over.',
+    },
+    university: {
+      cause: 'Henry Percy, Earl of Northumberland, had backed Henry IV and then turned against him. In 1403 his son Hotspur was killed when a rebel army failed at Shrewsbury, and Northumberland himself escaped that disaster. In 1408 he tried once more, gathering a following and moving south into Yorkshire in the hope of raising the country against the king. The season and the lack of allies left him with only a small company.',
+      what: 'The answer was local rather than a great royal host. Sir Thomas Rokeby, sheriff of Yorkshire, assembled levies and retainers and brought them onto Bramham Moor, near Wetherby, in February 1408. There he met Northumberland. The fight was a straight defeat of the rebel company: Rokeby’s men broke it on the moor, and the earl’s attempt to carry the rising further south stopped on that ground.',
+      consequence: 'Northumberland was killed in the defeat. His death removed the Percy lord who had kept northern rebellion alive after Hotspur’s fall at Shrewsbury. Henry IV was rid of that particular challenge, and the sheriff’s victory at Bramham Moor closed the rising that had begun when Northumberland came south in February 1408. No second Percy host replaced the company destroyed on the moor that same February.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Bramham_Moor',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/bramham-moor-battle',
+      publisher: 'Encyclopedia.com',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_bramham.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+const thomasRokeby: EraFigure = {
+  id: 'thomas_rokeby',
+  name: 'Sir Thomas Rokeby',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  note: 'Wikipedia calls him High Sheriff of Yorkshire Sir Thomas Rokeby and dates the battle 19 February 1408. Encyclopedia.com calls him Sir Thomas Rokeby, sheriff of Yorkshire, and dates it 20 February 1408. History of War says only that the sheriff of York defeated and killed Northumberland.',
+  bio: {
+    primary: 'Sir Thomas Rokeby, sheriff of Yorkshire, defeated and killed the Earl of Northumberland at Bramham Moor, near Wetherby, in February 1408.',
+    secondary: 'When Henry Percy brought rebellion south against King Henry IV, Rokeby was the Yorkshire officer who stood in his path. Local levies under that officer met the rebel company beside Wetherby in the second month of 1408, broke the attack, and left Percy dead on the ground.',
+    university: 'Sir Thomas Rokeby, sheriff of Yorkshire, was the royal officer who met Henry Percy, Earl of Northumberland, at Bramham Moor in February 1408. Northumberland had rebelled against Henry IV again after surviving his son Hotspur’s death at Shrewsbury in 1403. Rokeby gathered Yorkshire levies, fought the earl near Wetherby, and broke that small rebel force. Northumberland was killed, and the rising that had reached the moor ended with the sheriff’s victory.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Bramham_Moor',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/bramham-moor-battle',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+const bramham1408Place: EraLine = {
+  id: 'bramham_1408_place',
+  name: 'Bramham',
+  from: '1408-02',
+  to: '1408-02',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'England',
+  summary: 'In February 1408 Sir Thomas Rokeby’s Yorkshire levies killed the Earl of Northumberland at Bramham Moor, near Wetherby.',
+  waypoints: [{ name: 'Bramham', lat: 53.8814121, lng: -1.3535869 }],
+  sources: bramham1408.sources,
+};
+
+const bramham1408Links: EraLink[] = [
+  { lineId: 'bramham_1408_place', eventId: 'bramham_1408', at: 0 },
+];
+
+export const LATE_MEDIEVAL_ROUND30_EVENTS: EraEvent[] = [
+  auberoche1345,
+  cocherel1364,
+  bramham1408,
+];
+
+export const LATE_MEDIEVAL_ROUND30_FIGURES: EraFigure[] = [
+  henryEarlOfDerby,
+  louisOfPoitiers,
+  jeanDeGrailly,
+  thomasRokeby,
+];
+
+export const LATE_MEDIEVAL_ROUND30_LINES: EraLine[] = [bramham1408Place];
+
+export const LATE_MEDIEVAL_ROUND30_LINKS: EraLink[] = [...bramham1408Links];
