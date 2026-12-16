@@ -1708,6 +1708,218 @@ export const philocratesMelos: EraFigure = {
   ],
 };
 
+export const mantinea418: EraEvent = {
+  id: 'mantinea_418',
+  date: '-418',
+  precision: 'year',
+  title: 'Agis routs the Argive alliance at Mantinea',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Sparta', 'Argos', 'Athens'],
+  figures: ['agis_ii'],
+  note: 'Wikipedia dates the battle to 418 BC and gives about 15 km between Tegea and Mantinea, with counts of the two hosts. Thucydides, in the chapters on the approach and the fight, prints neither the year nor that distance nor those counts. He places the camp near the temple of Heracles, records plunder in Mantinean country, a thousand Argives on one wing, and a short pursuit. Those details stay here. Both describe the army reaching Tegea, Arcadians joining, a summons to Corinth, the Boeotians, the Phocians, and the Locrians, then the move into the territory of Mantinea, with Agis king and the coalition routed.',
+  mapNote: 'Agis brought the Spartan army into Tegea, then entered the territory of Mantinea, where the Argive alliance was routed.',
+  story: {
+    cause: 'Argos and its allies marched on Tegea. Agis led the Spartan army into the city.',
+    what: 'He then entered the land of Mantinea. Sparta routed the Argive alliance there.',
+    consequence: 'The enemy line broke. Fighting ended on Mantinean ground.',
+  },
+  levels: {
+    primary: {
+      cause: 'A party inside Tegea was ready to desert Sparta for Argos, and the coalition marched to secure the town. The king brought his levy, and Arcadian contingents joined him inside the walls.',
+      what: 'That column left Tegea and pushed into Mantinean country, where the hosts met. Coalition hoplites, Athenians among them, yielded, and the Lacedaemonian line held the ground.',
+      consequence: 'Sparta kept the field. Argos and the cities that had come against Tegea did not remain masters of Mantinea.',
+    },
+    secondary: {
+      cause: 'Word came that Tegea would slip away to Argos if Sparta delayed. The coalition was already on the road to seize it. Agis answered with the men Sparta itself could still arm, and loyal men of Arcadia joined that body after it arrived. Corinth, the Boeotians, the Phocians, and the Locrians were told to hurry on as well.',
+      what: 'From Tegea the same body crossed into the territory of Mantinea and fought. Agis commanded the forming. Citizens of Tegea stood on his right. Mantinea’s own men, with Argives and Athenians, stood opposite. Their formation gave way, and the day became a Spartan victory.',
+      consequence: 'Argos and the cities leagued with it left the field in Spartan hands. A march that began as the rescue of Tegea ended with the defeat of the army that had threatened it. The king who had directed the host still held the ground when the fighting stopped.',
+    },
+    university: {
+      cause: 'The campaign turns on a city that was about to change sides. Tegea would pass from Sparta to Argos unless a force arrived in time, and the Argive partners marched to make that change sure. Lacedaemon’s reply was not a token garrison. The king brought out those at home who could fight, and only then did remaining Arcadians attach themselves. Messages also summoned Corinth and the Boeotians, with Phocis and Locris, and pointed them towards Mantinea. Leaving Tegea was the next decision: the host would carry the war into the country of the city that stood with Argos.',
+      what: 'The host moved from Tegea into the territory of Mantinea, and there the two sides met. Command of the Spartan host sat with its king. Men of Tegea took the right of his line. Opposite them stood Mantinea, Argos, and Athens. The coalition could not keep its order. Lacedaemon, with that Tegean right, carried the field, and the army that had hoped to hold Mantinea was beaten where it stood.',
+      consequence: 'Possession of the field stayed with Sparta after the coalition broke. Argos, which had come to win Tegea, and Mantinea, which had stood with Argos, and Athens, which had stood there too, were the defeated side. The king’s part runs from his arrival at the first city to his command in the fight at the second. The action leaves him the Spartan commander of a victory won after the march from Tegea to Mantinea, with no second clash the same day reversing it.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mantinea_(418_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0200%3Abook%3D5%3Achapter%3D64', publisher: 'Perseus Digital Library' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0200%3Abook%3D5%3Achapter%3D73', publisher: 'Perseus Digital Library' },
+  ],
+};
+
+export const cnidus394: EraEvent = {
+  id: 'cnidus_394',
+  date: '-394',
+  precision: 'year',
+  title: 'Sparta’s fleet is destroyed off Cnidus',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Persia', 'Sparta'],
+  figures: ['conon', 'pharnabazus', 'peisander'],
+  note: 'Wikipedia and the 1911 article on Cnidus date the fight to 394 BC. Xenophon places it near Cnidos and does not print the year. Wikipedia calls Peisander inexperienced, gives ninety triremes against eighty-five, and says he was killed while defending his ship. Xenophon says his ships were fewer than Conon’s, that the allies on his left fled, and that he was driven ashore and killed. Those details stay here. The shared result is Conon’s victory, with Pharnabazus admiral, over the Spartan fleet off the port.',
+  mapNote: 'In 394 the fleets met off Cnidus. Conon and Pharnabazus destroyed the Spartan fleet, and Peisander was killed.',
+  story: {
+    cause: 'Sparta’s fleet under Peisander lay at Cnidus. Conon and Pharnabazus sailed against it.',
+    what: 'The fleets met off the port in 394. Peisander was killed and his ships were lost.',
+    consequence: 'The Spartan fleet was destroyed. Sparta’s bid for naval supremacy ended.',
+  },
+  levels: {
+    primary: {
+      cause: 'In 394 Peisander commanded a Spartan fleet that had put out from the harbour at Cnidus. Pharnabazus was admiral of the force coming against him, and Conon led its Greek ships.',
+      what: 'The squadrons closed near Cnidus. Conon and Pharnabazus destroyed the Spartan fleet. Peisander, who had commanded it, was killed in the fighting.',
+      consequence: 'Sparta’s attempt to hold a naval empire ended off that port. The victory belonged to Conon and to the admiral beside him.',
+    },
+    secondary: {
+      cause: 'During 394 the ships of Pharnabazus and Conon came down on a Spartan squadron already lying at Cnidus. Peisander had left that city’s harbour to meet them. He was the officer Sparta had left in charge of its triremes. Conon’s hulls were the Greek portion of the attacking fleet, posted ahead of the admiral.',
+      what: 'Contact came off the port. The Spartan line did not survive the meeting. Peisander was killed, and the vessels he had led were destroyed. Nothing of that squadron remained as a fleet able to keep the water it had come out to hold.',
+      consequence: 'Conon’s success, won with Pharnabazus, finished the short Spartan reach for mastery afloat. Hegemony at sea did not survive the action off Cnidus. The harbour they had sailed from was the station the defeat clung to. No Spartan squadron came away from that fight intact.',
+    },
+    university: {
+      cause: 'Cnidus in 394 is a meeting of fleets beside the port, not an assault on the town wall. Peisander brought the Spartan triremes out of the harbour to face the armament that had come against him. Pharnabazus held the admiral’s command. Conon had the Greek ships placed in front of that command. Sparta was contending for command of the sea, and this was the squadron sent to make the contest.',
+      what: 'The fleets sailed against one another near the city. Conon fought the action off the port and, with the admiral, ruined the Spartan force. Peisander died in the fight. The hulls he had commanded did not come back as a navy. The Greek ships had gone into battle ahead of Pharnabazus, and the destruction of the opposing fleet was the result of that meeting. The loss of those ships was complete.',
+      consequence: 'After the action Sparta no longer possessed the sea power this fleet had been gathered to win. The brief attempt at a naval empire stopped off Cnidus. Conon is the commander the victory is remembered by, and Pharnabazus is the admiral under whom the Greek ships fought. The port, not a second city, is where the defeat sits. Sparta’s ships did not sail home as a navy.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cnidus', publisher: 'Wikipedia' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0206%3Abook%3D4%3Achapter%3D3', publisher: 'Perseus Digital Library' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cnidus', publisher: '1911 Encyclopaedia Britannica' },
+  ],
+};
+
+export const coronea394: EraEvent = {
+  id: 'coronea_394',
+  date: '-394',
+  precision: 'year',
+  title: 'Agesilaus defeats the Boeotians at Coronea',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Sparta', 'Thebes'],
+  figures: ['agesilaus_ii'],
+  note: 'Wikipedia and Livius place the victory in 394 BC near Coronea. Livius gives the day as 14 August, which Wikipedia does not. Wikipedia gives about 15,000 men against 20,000, and losses of 350 against 600. Livius does not. Xenophon sets the meeting on the plain of Coronea and brings the Thebans from Mount Helicon. Wikipedia also places the army near the foot of that mountain. The day and the counts stay here.',
+  mapNote: 'In 394 Agesilaus defeated the Boeotians on the plain near Coronea.',
+  story: {
+    cause: 'Agesilaus brought his army into Boeotia in 394. The Boeotians met him near Coronea.',
+    what: 'The armies met on the plain. He defeated the force that faced him.',
+    consequence: 'The field was a Spartan victory. The Boeotians did not beat the king.',
+  },
+  levels: {
+    primary: {
+      cause: 'In 394 the Spartan king, back on the Greek mainland, came into Boeotia with his army. A Boeotian force stood near Coronea to meet him during the Corinthian War.',
+      what: 'On the plain of Coronea the two hosts closed. Agesilaus defeated the Boeotians who opposed him there.',
+      consequence: 'Sparta kept the victory. The army that had stood near Coronea did not overcome the king.',
+    },
+    secondary: {
+      cause: 'The Corinthian War was already being fought when Agesilaus returned and faced Boeotia. The year was 394. Near Coronea a Boeotian army drew up against the Spartan king, whose march had brought him back among the cities of Greece. The meeting was not a siege. It was a battle offered in the open.',
+      what: 'The plain beside Coronea was the ground. Agesilaus and the Boeotians closed there, and the Spartan king carried the day. Thebans stood in the force that faced him, near Mount Helicon. He beat that force on the open ground beside the town.',
+      consequence: 'Coronea remained a Spartan success. The Boeotians who had stood in his path did not defeat the king. In the Corinthian War this field stood as his victory, and his name stayed on it. The Boeotian army left the ground to him.',
+    },
+    university: {
+      cause: 'Agesilaus, king of Sparta, reached Boeotia in 394 while the Corinthian War was in progress. He had come back onto the Greek mainland, and the people who met him were the Boeotians. Their stand was near Coronea. What he fought there was a battle on open ground, not a blockade of a city. The army he defeated was the Boeotian one, and Thebans formed a great part of it.',
+      what: 'They met on the plain of Coronea. The Thebans, who formed much of the Boeotian stand, had come from the direction of Mount Helicon, and the fight was near that mountain as well as on the plain. Agesilaus defeated them outright in the open there. The Spartan side held the field when the engagement ended. No town was stormed. The decision was the defeat itself.',
+      consequence: 'The result was a further success for Sparta and for its king. Boeotia had opposed him at Coronea and had lost. The victory sits in 394, in the Corinthian War, on that plain. His command there is the fact this battle adds to his reign: he met the Boeotian army and beat it, and the field stayed his. Boeotia did not reverse the loss that day.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Coronea_(394_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/agesilaus-ii/', publisher: 'Livius' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0206%3Abook%3D4%3Achapter%3D3', publisher: 'Perseus Digital Library' },
+  ],
+};
+
+export const agisIi: EraFigure = {
+  id: 'agis_ii',
+  name: 'Agis II',
+  role: 'King of Sparta',
+  country: 'Sparta',
+  allegiance: 'Sparta',
+  note: 'Wikipedia names him the Spartan king who led the army into Tegea and invaded the territory of Mantinea. Thucydides calls him their king and has him direct the ranks. The fine he avoided, the ten advisers, and the year 418 are on the Wikipedia battle page and not in these Thucydides chapters.',
+  bio: {
+    primary: 'Agis was king of Sparta. He led his army into Tegea when that city was about to go over to Argos, and he commanded the same army at Mantinea when Argos and its allies were defeated.',
+    secondary: 'Sparta’s royal commander in the Tegea crisis was this king. A city on the point of defection drew Argos forward, and he arrived with the home contingent before the place changed hands. Arcadians still faithful attached themselves only after that arrival. He next carried hostilities into Mantinean country, having called Corinth and the Boeotians, with Phocis and Locris, to come on. In the engagement Tegea’s citizens held his right, and the coalition of Mantinea, Argos, and Athens broke.',
+    university: 'The Spartan king whose orders govern this march is Agis. Argos and its partners moved because Tegea might abandon its tie to Lacedaemon, and his arrival with the men who could still fight at home, followed by the junction with loyal Arcadians, is the answer at the first city. A summons went to Corinth and to Boeotia, Phocis, and Locris, aimed onward at Mantinea. The host he already had then entered that second territory and fought. Tegea’s men took the right of the line he directed. Mantinea, Argos, and Athens could not keep formation, and the field fell to him. What this life records is that command, from the entry into Tegea through the victory outside Mantinea.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mantinea_(418_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0200%3Abook%3D5%3Achapter%3D66', publisher: 'Perseus Digital Library' },
+  ],
+};
+
+export const conon: EraFigure = {
+  id: 'conon',
+  name: 'Conon',
+  role: 'commander',
+  country: 'Greece',
+  allegiance: 'Persia',
+  note: 'Wikipedia calls him a former Athenian admiral and prints fleet sizes. The 1911 article on Cnidus names his victory over the Lacedaemonians in 394 off the port and does not call him Athenian. Xenophon posts him with the Greek fleet in front of Pharnabazus and does not print the year.',
+  bio: {
+    primary: 'Conon commanded the Greek ships at Cnidus in 394, posted in front of Pharnabazus. He fought off the port, and the Spartan fleet under Peisander was destroyed.',
+    secondary: 'The officer whose name is tied to the sea fight at Cnidus is Conon. In 394 he led the Greek portion of a fleet whose admiral was Pharnabazus, and his station was ahead of that admiral. Off the port he met Peisander’s triremes. Those hulls were destroyed, and the Spartan commander was killed. The success ended Sparta’s short grasp at mastery of the sea.',
+    university: 'Conon is the commander remembered for the naval victory off Cnidus. The year is 394. He had the Greek ships, and they were placed in front of Pharnabazus, who was admiral. Peisander brought the Spartan fleet out of the harbour, and Conon fought him off the port. The Spartan ships were lost and Peisander was killed. That destruction finished Sparta’s attempt to hold a naval empire and broke the hegemony it had been reaching for at sea. His part is the command of the Greek ships in the fleet that won.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cnidus', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cnidus', publisher: '1911 Encyclopaedia Britannica' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0206%3Abook%3D4%3Achapter%3D3', publisher: 'Perseus Digital Library' },
+  ],
+};
+
+export const pharnabazus: EraFigure = {
+  id: 'pharnabazus',
+  name: 'Pharnabazus',
+  role: 'admiral',
+  country: 'Persia',
+  allegiance: 'Persia',
+  note: 'Wikipedia and Xenophon name him admiral with Conon at Cnidus. The year 394 is in Wikipedia and in the 1911 article, which does not print his name. Xenophon does not print the year. It is left out of his life.',
+  bio: {
+    primary: 'Pharnabazus was admiral at Cnidus. Conon and the Greek ships were posted in front of him, and the Spartan fleet under Peisander was destroyed.',
+    secondary: 'Command of the fleet that beat Sparta off Cnidus sat with Pharnabazus. Conon, leading the Greek hulls, was stationed ahead of him. Peisander came out from the harbour and was killed when that Spartan force was ruined. The admiral’s share is the senior command of the armament that destroyed the Spartan fleet.',
+    university: 'Pharnabazus is the admiral of the winning fleet at Cnidus, not a Spartan king and not the Greek captain posted in front of him. That captain was Conon. Under the admiral the Greek ships went into the fight off the port, and Peisander’s squadron was destroyed. Peisander himself was killed. The result attached to this command is the end of the Spartan fleet that had sailed from the harbour. His life here is that admiral’s rank and the victory won under it off the port.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cnidus', publisher: 'Wikipedia' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0206%3Abook%3D4%3Achapter%3D3', publisher: 'Perseus Digital Library' },
+  ],
+};
+
+export const peisander: EraFigure = {
+  id: 'peisander',
+  name: 'Peisander',
+  role: 'Spartan commander',
+  country: 'Sparta',
+  allegiance: 'Sparta',
+  note: 'Wikipedia calls him inexperienced and says he was killed defending his ship, and it numbers his triremes at eighty-five. Xenophon says his ships were fewer, that his left fled, and that he was driven ashore and killed. The year 394 is not in the Xenophon chapter. It is left out of his life.',
+  bio: {
+    primary: 'Peisander commanded the Spartan fleet at Cnidus. When Conon and Pharnabazus destroyed that fleet, he was killed.',
+    secondary: 'Sparta’s ships at Cnidus were under Peisander. He took them out of the harbour against an enemy whose admiral was Pharnabazus and whose Greek hulls were under Conon. The meeting off the port destroyed his force. He did not survive it. The command he holds in this battle is that of the fleet that was lost.',
+    university: 'Peisander is the Spartan officer who led the fleet destroyed off Cnidus. He sailed from the harbour to meet Conon and Pharnabazus. Conon had the Greek ships in front of the admiral. The action went against the Spartan line, and Peisander was killed. His ships did not remain a fleet. His life here is the command of that lost fleet and his death in the fight off the port, with the Spartan ships gone and no command left him after the meeting.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cnidus', publisher: 'Wikipedia' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0206%3Abook%3D4%3Achapter%3D3', publisher: 'Perseus Digital Library' },
+  ],
+};
+
+export const agesilausIi: EraFigure = {
+  id: 'agesilaus_ii',
+  name: 'Agesilaus II',
+  role: 'King of Sparta',
+  country: 'Sparta',
+  allegiance: 'Sparta',
+  note: 'Livius gives his birth as 444 or 443 and his reign as 400 to 359, and he dates Coronea to 14 August 394. Wikipedia’s battle page calls him King Agesilaus II and dates the fight to 394 without the day. The birth and the reign stay here.',
+  bio: {
+    primary: 'Agesilaus was king of Sparta. In 394 he defeated the Boeotians near Coronea, meeting them on the plain during the Corinthian War.',
+    secondary: 'The Spartan king who won at Coronea in 394 was Agesilaus. He had come back onto the Greek mainland while the Corinthian War was already open, and in Boeotia the Boeotians stood against him near that town. On the plain, with Mount Helicon beside the ground, he beat them. The field was his, and the year kept his name on a Spartan success.',
+    university: 'Agesilaus, king of Sparta, is the commander of the victory at Coronea. In 394, during the Corinthian War, he reached Boeotia after returning to the Greek mainland. A Boeotian army, Thebans among it, met him on the plain near Coronea, the Theban part of it coming from Mount Helicon. He defeated that army. The engagement did not become a siege, and the ground remained his when it ended. What this life takes from the battle is the king’s command and the defeat of the Boeotians on that plain.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Coronea_(394_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/agesilaus-ii/', publisher: 'Livius' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0206%3Abook%3D4%3Achapter%3D3', publisher: 'Perseus Digital Library' },
+  ],
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   sphacteria425,
   eurymedon466,
@@ -1738,6 +1950,9 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   mytilene427,
   sybota433,
   melos416,
+  mantinea418,
+  cnidus394,
+  coronea394,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -1775,6 +1990,11 @@ export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
   dariusIii,
   diodotus,
   philocratesMelos,
+  agisIi,
+  conon,
+  pharnabazus,
+  peisander,
+  agesilausIi,
 ];
 
 const mycale479March: EraLine = {
@@ -1896,6 +2116,49 @@ const lade494Place: EraLine = {
   sources: lade494.sources,
 };
 
+
+const mantinea418March: EraLine = {
+  id: 'mantinea_418_march',
+  name: 'Tegea to Mantinea',
+  from: '-418',
+  to: '-418',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Sparta',
+  summary: 'The Spartan army under Agis moved from Tegea into the territory of Mantinea and routed the Argive alliance.',
+  waypoints: [
+    { name: 'Tegea', lat: 37.4645599, lng: 22.4285865 },
+    { name: 'Mantinea', lat: 37.6268282, lng: 22.3996190 },
+  ],
+  sources: mantinea418.sources,
+};
+
+const cnidus394Place: EraLine = {
+  id: 'cnidus_394_place',
+  name: 'Cnidus',
+  from: '-394',
+  to: '-394',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Persia',
+  summary: 'In 394 the fleets of Conon and Pharnabazus met the Spartan fleet off Cnidus, destroyed it, and killed Peisander.',
+  waypoints: [{ name: 'Cnidus', lat: 36.6871911, lng: 27.3732959 }],
+  sources: cnidus394.sources,
+};
+
+const coronea394Place: EraLine = {
+  id: 'coronea_394_place',
+  name: 'Coroneia',
+  from: '-394',
+  to: '-394',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Sparta',
+  summary: 'In 394 Agesilaus defeated the Boeotians on the plain near Coronea.',
+  waypoints: [{ name: 'Coroneia', lat: 38.3592405, lng: 22.9598425 }],
+  sources: coronea394.sources,
+};
+
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
   sphacteria425March,
   veii396Place,
@@ -1925,6 +2188,9 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   brasidasAcanthusAmphipolis,
   athens404Place,
   mytilene427Place,
+  mantinea418March,
+  cnidus394Place,
+  coronea394Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -1972,4 +2238,8 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'athens_404_place', eventId: 'athens_404', at: 0 },
   { lineId: 'athens_404_place', eventId: 'athens_404', at: 1 },
   { lineId: 'mytilene_427_place', eventId: 'mytilene_427', at: 0 },
+  { lineId: 'mantinea_418_march', eventId: 'mantinea_418', at: 0 },
+  { lineId: 'mantinea_418_march', eventId: 'mantinea_418', at: 1 },
+  { lineId: 'cnidus_394_place', eventId: 'cnidus_394', at: 0 },
+  { lineId: 'coronea_394_place', eventId: 'coronea_394', at: 0 },
 ];
