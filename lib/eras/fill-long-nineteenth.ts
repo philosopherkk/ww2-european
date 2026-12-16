@@ -7674,3 +7674,190 @@ export const rivoli1797Place: EraLine = {
 export const rivoli1797Links: EraLink[] = [
   { lineId: 'rivoli_1797_place', eventId: 'rivoli_1797', at: 0 },
 ];
+
+export const maida1806: EraEvent = {
+  id: 'maida_1806',
+  date: '1806',
+  precision: 'year',
+  title: 'Battle of Maida',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Britain', 'France'],
+  figures: ['john_stuart'],
+  note: 'Wikipedia dates the battle 4 July 1806 outside Maida in Calabria and names Jean Reynier. The 1911 Maida article calls Maida a town of Calabria in the province of Catanzaro, and says that in 1806 British troops under Sir John Stuart defeated the French under Regnier on the plain of Maida. The day, the word plain, the title Sir, and the spellings Reynier and Regnier are not shared, so the battle uses 1806, Maida, and John Stuart. Strengths differ and are omitted.',
+  mapNote: 'Maida in Calabria, where John Stuart’s British troops defeated a French force in 1806.',
+  story: {
+    cause: 'John Stuart led British soldiers to Maida in Calabria.',
+    what: 'In 1806 those soldiers defeated the French force there.',
+    consequence: 'The British kept the victory won at Maida.',
+  },
+  levels: {
+    primary: {
+      cause: 'A British expedition under John Stuart reached Maida, a Calabrian town, and found French troops waiting there.',
+      what: 'The fight in 1806 went to Stuart. His men beat the French on that ground.',
+      consequence: 'Maida ended as a British success, and the French force did not reverse it.',
+    },
+    secondary: {
+      cause: 'During 1806 John Stuart had brought a British force into Calabria and drawn it up at Maida. French soldiers were posted to meet him at the town. He chose to give battle there rather than refuse the ground. The collision was a set action between those forces, not a skirmish of men who had lost the road. Arrival before a posted enemy is what opened the day.',
+      what: 'Fighting in 1806 occupied the ground at Maida. Stuart’s soldiers attacked the French position and carried the contest through. The opposing troops did not keep the advantage once the British line had pressed home. No roll of battalions is copied, and no clock hour of the first shot is kept. The course of the year at that town is the British success and the failure of the French stand.',
+      consequence: 'When the firing closed, the French body had been beaten and the result at Maida stayed with the British. Stuart’s host was the side that won. The French did not retake the field that day. Later miles along the Calabrian coast belong to other dates. What 1806 settled at Maida is a British victory over the French force that had tried to hold the ground.',
+    },
+    university: {
+      cause: 'The Calabrian operations of 1806 set John Stuart’s British force against French troops gathered at Maida. Accepting battle at that town, rather than halting short of contact, is the choice that produced the engagement. No separate conflict was declared for the morning. The armies already committed to the season simply fought where his soldiers and the French had met. The wider war was already open. This meeting did not invent a new one.',
+      what: 'The business at Maida in 1806 was a battle the British won. Stuart sent his men against the French post, and the defence could not keep the ground. He remained the commander named for the winning side. Particular companies and any count of the fallen stay out. The work preserved is the defeat of that French force at Maida and the British hold on the result through the year.',
+      consequence: 'Victory at Maida left Stuart’s force the side that had won, and it cost the French the stand they had made at the town. The men who had tried to bar the way did not remain in possession when the fighting stopped. A longer pursuit belongs to later days. The consequence kept for 1806 is the British victory at Maida and the failure of that French defence. The fight turned a posted stand into a lost field in Calabria.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Maida', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Maida', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const johnStuart: EraFigure = {
+  id: 'john_stuart',
+  name: 'John Stuart',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'Wikipedia calls him John Stuart, the British commander who won at Maida in 1806. The 1911 Maida article calls him Sir John Stuart. The title Sir is not in the Wikipedia sentence, so the life uses John Stuart.',
+  bio: {
+    primary: 'John Stuart commanded the British troops who defeated the French at Maida, in Calabria, in 1806.',
+    secondary: 'John Stuart directed the British force that fought at Maida in Calabria during 1806. His soldiers defeated the French posted at that town. The life attached to his name is that command and that victory. No personal count of the fallen is stored. What remains is his conduct of the British troops who won at Maida.',
+    university: 'Stuart is the British commander whose force beat the French at Maida in 1806. He had brought those soldiers into Calabria and gave battle at the town rather than refuse the ground. The French did not keep the field once the fighting turned. He remained with the side that won. No table of companies is adopted. What remains is his conduct of the British force at Maida, and the victory that closed the fight. The year of that battle is 1806.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Maida', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Maida', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const maida1806Place: EraLine = {
+  id: 'maida_1806_place',
+  name: 'Maida',
+  from: '1806',
+  to: '1806',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Britain',
+  summary: 'In 1806 John Stuart’s British troops defeated a French force at Maida, in Calabria.',
+  waypoints: [{ name: 'Maida', lat: 38.8588409, lng: 16.3648239 }],
+  sources: maida1806.sources,
+};
+
+export const maida1806Links: EraLink[] = [
+  { lineId: 'maida_1806_place', eventId: 'maida_1806', at: 0 },
+];
+
+export const saalfeld1806: EraEvent = {
+  id: 'saalfeld_1806',
+  date: '1806-10-10',
+  precision: 'day',
+  title: 'Battle of Saalfeld',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France', 'Prussia'],
+  figures: ['prince_louis_ferdinand'],
+  note: 'Wikipedia dates the battle 10 October 1806 near Saalfeld in Thuringia and names Marshal Jean Lannes over a Prussian-Saxon force, with Prince Louis Ferdinand killed. The 1911 Saalfeld article dates a battle near Saalfeld on the 10th of October 1806 between the French and the Prussians, during which Prince Louis Ferdinand of Prussia was killed, and it calls Saalfeld a town in Thuringia. Lannes, the Saxon contingent, and the strengths are not in that article, so they are omitted.',
+  mapNote: 'Saalfeld in Thuringia, where a French force defeated the Prussians on 10 October 1806 and Prince Louis Ferdinand was killed.',
+  story: {
+    cause: 'A French force met the Prussians near Saalfeld in Thuringia.',
+    what: 'On 10 October 1806 the French defeated that Prussian body.',
+    consequence: 'Prince Louis Ferdinand of Prussia was killed in the fight.',
+  },
+  levels: {
+    primary: {
+      cause: 'French troops came up to Saalfeld, a Thuringian town, where Prince Louis Ferdinand stood with a Prussian force.',
+      what: 'The engagement on 10 October 1806 went to the French, who beat the Prussians near the town.',
+      consequence: 'Prince Louis Ferdinand was killed, and the Prussian force he had led did not keep the field.',
+    },
+    secondary: {
+      cause: 'Early in the Prussian campaign a French column reached the neighbourhood of Saalfeld in Thuringia. Prince Louis Ferdinand had a Prussian body posted to meet that column. The collision was a chosen battle on that ground, not a raid that stumbled on a convoy. He accepted the fight rather than fall back before contact. What opened 10 October was that decision, on both sides, to contest the approaches of the town.',
+      what: 'Combat on 10 October 1806 ran against the Prussians. The French attack broke their stand near Saalfeld, and the day closed as a French success. Prince Louis Ferdinand remained with the side that lost. No strength is copied, and no neighbouring village is added. The course of the date is the French victory and the failure of the Prussian defence.',
+      consequence: 'Saalfeld cost the Prussian body the field and cost Prince Louis Ferdinand his life. He was killed while the fight was under way. The French were the side left in possession of the result. Later miles of the campaign belong to other dates. What 10 October 1806 settled is that defeat, and the death of the prince who had commanded the Prussians.',
+    },
+    university: {
+      cause: 'The autumn advance of 1806 brought a French column into Thuringia and against the Prussian force Prince Louis Ferdinand had gathered near Saalfeld. Meeting that column in battle, rather than slipping away from the town, is the choice that produced the engagement of 10 October. No fresh war was declared that morning. The armies already in motion simply met on ground the French approach had reached.',
+      what: 'Fighting on 10 October 1806 filled the ground near Saalfeld. French soldiers gained the advantage and the Prussian stand failed. Prince Louis Ferdinand was still the commander named for the side that received the blow, and he was killed before the day ended. Particular battalions and any tally of prisoners stay out. The action preserved is the defeat of that Prussian force and the loss of its prince.',
+      consequence: 'A French victory near Saalfeld removed Prince Louis Ferdinand from the war and left his Prussian command beaten. The men who had tried to hold the approaches did not remain in possession when the firing stopped. Movement after 10 October belongs to later days. The result kept for this date is the beating of that Prussian force and the death of the prince who led it. The day turned a posted stand into a lost field.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Saalfeld', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Saalfeld', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const princeLouisFerdinand: EraFigure = {
+  id: 'prince_louis_ferdinand',
+  name: 'Prince Louis Ferdinand',
+  role: 'commander',
+  country: 'Prussia',
+  allegiance: 'Prussia',
+  note: 'Wikipedia and the 1911 Saalfeld article both name Prince Louis Ferdinand of Prussia at Saalfeld on 10 October 1806, and both record his death in that battle. A longer personal style is not required beyond the name they share.',
+  bio: {
+    primary: 'Prince Louis Ferdinand of Prussia led the Prussian force at Saalfeld on 10 October 1806, and he was killed in the battle.',
+    secondary: 'Prince Louis Ferdinand commanded the Prussians who met a French force near Saalfeld in Thuringia. On 10 October 1806 that force was defeated, and he was killed during the fighting. His part is the command of the side that lost, and his death on that field. No roll of his battalions is copied. The life is that command and that loss near Saalfeld.',
+    university: 'Prince Louis Ferdinand is the Prussian commander who offered battle near Saalfeld on 10 October 1806 and did not survive it. A French column beat the force he led, and he was killed while the engagement was still under way. The town lies in Thuringia, and the defeat belongs to the men he had posted there. What remains is his conduct of that Prussian body and his death in the fight. The date is that October day alone.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Saalfeld', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Saalfeld', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const landshut1809: EraEvent = {
+  id: 'landshut_1809',
+  date: '1809-04',
+  precision: 'month',
+  title: 'Battle of Landshut',
+  kind: 'battle',
+  fronts: ['german_lands'],
+  countries: ['France', 'Austria'],
+  figures: ['napoleon_bonaparte'],
+  note: 'Wikipedia dates the battle 21 April 1809 at Landshut in Bavaria and names Johann von Hiller with the Austrians. The 1911 Landshut article says that in April 1809 Napoleon defeated the Austrians there and the town was stormed by his troops, and it calls Landshut a town in the kingdom of Bavaria on the Isar. The day and Hiller’s name are not in that article, so they are omitted. Strengths differ and are omitted. Napoleon already has a life.',
+  mapNote: 'Landshut, the Bavarian town on the Isar where Napoleon’s army defeated the Austrians and stormed the place in April 1809.',
+  story: {
+    cause: 'Napoleon brought his army to the Bavarian town of Landshut.',
+    what: 'In April 1809 his soldiers overcame the Austrians and seized the town.',
+    consequence: 'Landshut remained with Napoleon after that Austrian defeat.',
+  },
+  levels: {
+    primary: {
+      cause: 'The 1809 war found Napoleon leading men into Bavaria, towards Landshut, where an Austrian body had taken post.',
+      what: 'April brought the trial. His men beat that body and carried Landshut by assault.',
+      consequence: 'Once the assault ended, the Austrians no longer held Landshut, and Napoleon’s command kept it.',
+    },
+    secondary: {
+      cause: 'Spring fighting in Bavaria had drawn Napoleon toward the Isar town of Landshut, and Austrians were already posted there to bar him. He accepted a battle for the place instead of marching around it. The opening was that choice to strike a defended town, not a lost patrol on an empty road. No fresh quarrel was declared for the morning. The season{A}s war simply came to a head at Landshut.',
+      what: 'Through April 1809 the struggle went against the Austrian post. Soldiers under Napoleon pressed until the defence of Landshut broke and the town was taken by storm. Hours of particular batteries are omitted, and no neighbouring hamlet is added to the course. What the month stores is that assault, the collapse of the Austrian stand, and the capture of the town.',
+      consequence: 'Landshut did not stay an Austrian strongpoint. The force Napoleon directed was left in possession after the storm. Roads taken later that spring belong to other dates and are not this result. No shared list of the wounded is repeated. April 1809 closed with the Austrians beaten at Landshut and with his army holding the town.',
+    },
+    university: {
+      cause: 'By the middle of the 1809 campaign the French advance and an Austrian defence had met at Landshut in Bavaria. The river town was the point the Austrians tried to keep, and Napoleon chose to fight them there rather than slip past toward another crossing. That decision, not an accidental meeting of foragers, produced the engagement. The wider contest was already under way. Nothing about this month invented a separate war.',
+      what: 'Combat during April filled the approaches and then the streets. Napoleon’s host gained the upper hand, the Austrian resistance failed, and Landshut was stormed. He stayed the general named for the side that broke in. Rolls of regiments and any precise toll of the fallen are left aside. The labour preserved is the overthrow of the Austrian defence and the taking of that Bavarian town in April 1809.',
+      consequence: 'Possession of Landshut changed with the storm. The Austrian body that had tried to hold the town lost both the fight and the place. Napoleon’s men were the side still there when the firing stopped. A chase beyond the walls is a later story. The result kept for April 1809 is that Austrian failure and the French hold on Landshut. A posted defence had become a town the Austrians no longer owned.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Landshut_(1809)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Landshut', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const landshut1809Place: EraLine = {
+  id: 'landshut_1809_place',
+  name: 'Landshut',
+  from: '1809-04',
+  to: '1809-04',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'In April 1809 Napoleon’s army defeated an Austrian force at Landshut, in Bavaria, and stormed the town.',
+  waypoints: [{ name: 'Landshut', lat: 48.5362170, lng: 12.1516551 }],
+  sources: landshut1809.sources,
+};
+
+export const landshut1809Links: EraLink[] = [
+  { lineId: 'landshut_1809_place', eventId: 'landshut_1809', at: 0 },
+];

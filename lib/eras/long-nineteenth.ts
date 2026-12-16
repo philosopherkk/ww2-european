@@ -387,6 +387,15 @@ import {
   joubert,
   rivoli1797Place,
   rivoli1797Links,
+  maida1806,
+  maida1806Place,
+  maida1806Links,
+  johnStuart,
+  saalfeld1806,
+  princeLouisFerdinand,
+  landshut1809,
+  landshut1809Place,
+  landshut1809Links,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -1086,6 +1095,16 @@ const round34: EraEpisode = {
   links: [...arcole1796Links, ...rivoli1797Links],
 };
 
+const round35: EraEpisode = {
+  id: 'long-nineteenth-round35',
+  title: 'Maida, Saalfeld, and Landshut',
+  monthLabel: '1806 – April 1809',
+  events: [maida1806, saalfeld1806, landshut1809],
+  lines: [maida1806Place, landshut1809Place],
+  figures: [johnStuart, princeLouisFerdinand],
+  links: [...maida1806Links, ...landshut1809Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30, round31, round32, round33, round34] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30, round31, round32, round33, round34, round35] as EraEpisode[],
 };
