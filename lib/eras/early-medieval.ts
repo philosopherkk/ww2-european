@@ -637,7 +637,7 @@ export const pliska811: EraEvent = {
   countries: ['Byzantine Empire', 'First Bulgarian Empire'],
   figures: [],
   note: "The two accounts agree that the capital was burned in 811 and that the emperor died on 26 July, and they differ on the ground of the last fight, which one places at a pass in the eastern Balkans and the other leaves unnamed.",
-  mapNote: "The mark sits on the plain at Pliska, the earthwork capital of Khan Krum north-east of the Balkan Mountains, which Nicephorus I burned in July 811 and from which his army retired into the passes where it was destroyed.",
+  mapNote: 'Pliska, the earthwork capital north-east of the Balkan Mountains, which Nicephorus I burned in July 811. The ground of the destruction that followed is not the same town in both accounts, so only the capital is marked.',
   levels: {
     primary: {
       cause: "The emperor Nicephorus I wanted Bulgarian territory back inside the empire, so in the summer of 811 he led a great army north across the Balkan Mountains onto the plain where the Bulgar capital stood.",
@@ -669,7 +669,7 @@ const pliska811Place: EraLine = {
   domain: 'land',
   mover: 'Byzantine Empire',
   summary:
-    'In July 811 Nicephorus I burned the earthwork capital of Pliska and retired through the eastern Balkan passes, where Khan Krum destroyed his army.',
+    'In July 811 Nicephorus I burned the earthwork capital of Pliska. Khan Krum then destroyed the retiring army; the two accounts do not name the same ground for that last fight.',
   waypoints: [{ name: 'Pliska', lat: 43.3620649, lng: 27.1248256 }],
   sources: pliska811.sources,
 };
