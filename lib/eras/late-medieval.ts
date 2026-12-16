@@ -111,6 +111,10 @@ import {
   LATE_MEDIEVAL_ROUND28_FIGURES,
   LATE_MEDIEVAL_ROUND28_LINES,
   LATE_MEDIEVAL_ROUND28_LINKS,
+  LATE_MEDIEVAL_ROUND29_EVENTS,
+  LATE_MEDIEVAL_ROUND29_FIGURES,
+  LATE_MEDIEVAL_ROUND29_LINES,
+  LATE_MEDIEVAL_ROUND29_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -598,6 +602,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND28_LINES,
       figures: LATE_MEDIEVAL_ROUND28_FIGURES,
       links: LATE_MEDIEVAL_ROUND28_LINKS,
+    },
+    {
+      id: 'calais-vitkov-belgrade',
+      title: 'Calais, Vítkov Hill, and Belgrade',
+      monthLabel: 'September 1346 – July 1456',
+      events: LATE_MEDIEVAL_ROUND29_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND29_LINES,
+      figures: LATE_MEDIEVAL_ROUND29_FIGURES,
+      links: LATE_MEDIEVAL_ROUND29_LINKS,
     },
   ] as EraEpisode[],
 };

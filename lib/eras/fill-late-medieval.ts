@@ -6314,3 +6314,306 @@ export const LATE_MEDIEVAL_ROUND28_FIGURES: EraFigure[] = [
 export const LATE_MEDIEVAL_ROUND28_LINES: EraLine[] = [winchelsea1350Place];
 
 export const LATE_MEDIEVAL_ROUND28_LINKS: EraLink[] = [...winchelsea1350Links];
+
+const calais1346: EraEvent = {
+  id: 'calais_1346',
+  date: '1346-09-04',
+  precision: 'day',
+  title: 'Siege of Calais',
+  kind: 'siege',
+  fronts: ['france_and_low_countries'],
+  countries: ['England', 'France'],
+  figures: ['edward_iii', 'philip_vi_of_france', 'jean_de_vienne'],
+  note: 'Both Wikipedia and British Battles date the siege from 4 September 1346 to 3 August 1347, though British Battles has isolated slips printing September 1347 and 3rd August 1357 in lower paragraphs. Troop and garrison figures diverge across sources and are omitted. British Battles also names Enguerrand de Beaulo and Jean de Fosseux alongside Jean de Vienne, and adds the burghers’ nooses, city keys, and Vienne’s dispatch to England for ransom.',
+  mapNote: 'Edward III marched north from Crécy-en-Ponthieu to invest Calais on 4 September 1346, taking the Channel port on 3 August 1347.',
+  story: {
+    cause: 'After winning at Crécy, Edward III marched north. He wanted Calais as a harbour.',
+    what: 'English soldiers surrounded Calais from September 1346. In spring they sealed its sea entry.',
+    consequence: 'Philip VI withdrew without fighting. Calais fell on 3 August 1347.',
+  },
+  levels: {
+    primary: {
+      cause: 'King Edward III had beaten the French army at Crécy in August 1346. Needing a Channel harbour close to England and Flanders, he marched north to seize Calais.',
+      what: 'His army surrounded the walled port on 4 September 1346 while Jean de Vienne defended it. By April 1347 English works closed the harbour entrance and cut off French food.',
+      consequence: 'King Philip VI approached in July 1347 but pulled back without giving battle. Starved of supplies, Calais surrendered on 3 August 1347 and stayed English until 1558.',
+    },
+    secondary: {
+      cause: 'Following the Normandy landing of July 1346, the sack of Caen, and the triumph at Crécy on 26 August, Edward III needed a secure continental base. Calais offered a short Channel crossing and stood beside his Flemish allies, so the victorious English column pushed north to invest the town on 4 September 1346.',
+      what: 'Strong walls, moats, and stubborn defence under Jean de Vienne defied early English assaults. Philip VI tried to assemble a relief host at Compiègne in October 1346, yet funding failed and the force dispersed. French ships kept victualling the garrison through winter until English fortifications in April 1347 commanded the harbour mouth and starved the town.',
+      consequence: 'After Vienne warned in June that provisions had run out, Philip marched north in July 1347 only to retreat before the entrenched English and Flemish lines. On 3 August 1347 Calais capitulated. Six leading burghers gave themselves up before Queen Philippa begged for their lives; the French residents were expelled, English settlers arrived, and England held Calais until 1558.',
+    },
+    university: {
+      cause: 'Edward III’s chevauchée through northern France in summer 1346 had devastated Normandy, taken Caen, and broken Philip VI’s royal host at Crécy on 26 August, yet raiding alone gave England no permanent bridgehead on the northern coast. Within days of that victory, the English crown pivoted toward Calais—a fortified harbour far closer to English ports than Normandy and directly adjacent to Flanders, whose towns supported Edward against the Valois monarchy. The besieging force reached the perimeter on 4 September 1346 to open an eleven-month blockade.',
+      what: 'Calais’s defensive ring of double ditches, masonry walls, and surrounding wetlands frustrated direct escalade and mining, while Jean de Vienne kept the garrison firm. On the French side, financial exhaustion and competing emergencies wrecked Philip VI’s initial October muster at Compiègne, leaving the relief effort paralysed through winter while maritime convoys still slipped into port. The decisive shift arrived in April 1347, when English engineers fortified the spit guarding the seaward approach, sealing the anchorage against resupply. By late June Vienne reported utter famine, and although Philip brought a fresh field army northward in July, the entrenched Anglo-Flemish cordon deterred an assault and forced a French withdrawal.',
+      consequence: 'Abandoned by its king, Calais capitulated on 3 August 1347. Edward demanded harsh submission from six prominent townsmen whom he meant to execute, before yielding to Queen Philippa’s pleas to spare their lives. Most French inhabitants were evicted and replaced by English settlers and merchants as the crown made Calais an English stronghold. The conquest gave England a fortified continental harbour and military entry point that endured throughout the Hundred Years’ War and beyond, remaining under the English crown until French forces finally recovered the port in 1558.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Siege_of_Calais_(1346%E2%80%931347)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/siege-of-calais/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const jeanDeVienne: EraFigure = {
+  id: 'jean_de_vienne',
+  name: 'Jean de Vienne',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'British Battles describes Jean de Vienne as a Burgundian knight who shared initial command with Enguerrand de Beaulo and was later sent to England for ransom. Wikipedia notes his experienced command of the Calais garrison and his 25 June 1347 letter to Philip VI.',
+  bio: {
+    primary: 'Jean de Vienne commanded the French garrison that held Calais against King Edward III from September 1346 until famine forced surrender on 3 August 1347.',
+    secondary: 'An experienced captain in French service, Jean de Vienne took charge of defending Calais when Edward III’s victorious army invested the port on 4 September 1346. He held the fortified town through eleven months of bombardment and blockade, writing to King Philip VI in June 1347 once every provision was exhausted, before negotiating the city’s capitulation on 3 August.',
+    university: 'Jean de Vienne led the French garrison inside Calais during the eleven-month English siege of 1346–1347. Relying on the port’s walls, moats, and winter resupply by sea, he repulsed repeated English attempts to storm the perimeter after Edward III arrived on 4 September 1346. Once English harbour fortifications cut off maritime relief in April 1347, Vienne kept the town standing until late June, when he informed King Philip VI that no food remained. After the French relief army marched away without fighting, Vienne negotiated the town’s surrender on 3 August 1347.',
+  },
+  sources: calais1346.sources,
+};
+
+const crecyCalais1346: EraLine = {
+  id: 'crecy_calais_1346',
+  name: 'Crécy to Calais',
+  from: '1346-08-26',
+  to: '1346-09-04',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'England',
+  summary: 'After defeating Philip VI at Crécy on 26 August 1346, Edward III marched his English army north to besiege Calais on 4 September 1346.',
+  waypoints: [
+    { name: 'Crécy-en-Ponthieu', lat: 50.2521463, lng: 1.8840662 },
+    { name: 'Calais', lat: 50.9524769, lng: 1.8538446 },
+  ],
+  sources: calais1346.sources,
+};
+
+const crecyCalais1346Links: EraLink[] = [
+  { lineId: 'crecy_calais_1346', eventId: 'calais_1346', at: 0 },
+  { lineId: 'crecy_calais_1346', eventId: 'calais_1346', at: 1 },
+];
+
+const vitkovHill1420: EraEvent = {
+  id: 'vitkov_hill_1420',
+  date: '1420-07',
+  precision: 'month',
+  title: 'Battle of Vítkov Hill',
+  kind: 'battle',
+  fronts: ['german_lands', 'eastern_europe'],
+  countries: ['Bohemia', 'Holy Roman Empire'],
+  figures: ['jan_zizka', 'sigismund'],
+  note: 'Wikipedia’s header and Warfare History Network date the main assault on Vítkov Hill to 14 July 1420, whereas Wikipedia’s narrative text dates the crusaders’ crossing of the Vltava to 13 July, and Encyclopedia.com gives 1420. The event keeps July 1420. Žižka’s arrival in Prague is dated 21 May in Warfare History Network and 22 May in Wikipedia. Army strengths vary widely (Warfare History Network prints 80,000 crusaders; Wikipedia cites a modern estimate around 8,000) and are omitted. Wikipedia records that Vítkov Hill was later named Žižkov in honour of Jan Žižka.',
+  mapNote: 'Vítkov Hill stood on the eastern edge of Prague, where Jan Žižka’s Hussites broke King Sigismund’s crusader assault in July 1420.',
+  story: {
+    cause: 'King Sigismund marched crusaders to take Prague. Jan Žižka fortified Vítkov Hill.',
+    what: 'In July 1420 horsemen charged the ridge. Hussite defenders and a flank attack broke them.',
+    consequence: 'The knights fled downhill in panic. Sigismund’s siege of Prague collapsed.',
+  },
+  levels: {
+    primary: {
+      cause: 'After Pope Martin V proclaimed a crusade against Bohemian Hussites in 1420, King Sigismund besieged Prague. Jan Žižka fortified Vítkov Hill east of the city.',
+      what: 'In July 1420 crusader cavalry attacked the narrow ridge. Hussite defenders held firm until a flank counter-attack from Prague threw the horsemen back.',
+      consequence: 'Panicking riders streamed downhill toward the Vltava River. The defeat shattered the crusader siege and forced Sigismund to abandon his assault on Prague.',
+    },
+    secondary: {
+      cause: 'Following the execution of reformer Jan Hus and the death of Bohemia’s King Wenceslas in 1419, his brother Sigismund sought the Bohemian throne by arms. In March 1420 Pope Martin V authorised an anti-Hussite crusade. Entering Prague in May, Jan Žižka seized Vítkov Hill, whose crest commanded the eastern approaches to the Hussite-held New Town.',
+      what: 'Sigismund’s crusading host surrounded Prague in June 1420 and needed the ridge to tighten its blockade. When heavy cavalry assaulted the timber-and-earth defences in July, the cramped hilltop prevented the knights from using their superior numbers. Žižka’s garrison resisted until reinforcements striking from the flank and the New Town caught the attackers in disorder.',
+      consequence: 'Unable to rally on the steep slopes, the mounted crusaders broke and fled downhill toward the Vltava River. With Vítkov Hill still firmly in Hussite hands, the besiegers could neither isolate nor starve the capital. The crusading army soon dissolved, compelling Sigismund to withdraw from Prague and leaving Bohemia’s chief city secure.',
+    },
+    university: {
+      cause: 'The burning of Jan Hus at Constance and the death of King Wenceslas in August 1419 plunged Bohemia into religious and dynastic war. Wenceslas’s brother Sigismund, ruler of Hungary and the Empire, prepared to claim the Bohemian crown by conquest, backed in March 1420 by Pope Martin V’s bull calling a crusade against the Hussites. Facing encirclement, Prague’s defenders summoned Jan Žižka, who marched into the capital in May and immediately strengthened Vítkov Hill—a narrow eminence east of the walled New Town that controlled the approaches vital to maintaining the city’s external communications.',
+      what: 'Once Sigismund’s multinational crusading host invested Prague in June 1420, reducing Vítkov Hill became essential to closing the ring around the New Town. In July a substantial cavalry force drove against the hilltop palisades and tower, yet the constricted crest channelled the horsemen into a tight frontage where numerical superiority counted for little against determined infantry armed with flails and early firearms. Before the defenders could be overwhelmed, a sudden flanking counter-stroke combined with a sortie from the New Town struck the crowded riders, turning the stalled assault into a sudden rout across the steep slopes.',
+      consequence: 'Knights and men-at-arms tumbled back downhill toward the Vltava River in confusion, breaking the tactical cohesion of the entire blockade. Holding Vítkov Hill kept the eastern roads into Prague open, ending any prospect of starving the capital into submission. Disheartened and divided, the crusading coalition disintegrated; Sigismund withdrew from Prague, and Žižka’s victory established the military credibility of the Hussite movement against imperial and knightly armies across Bohemia.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_V%C3%ADtkov_Hill',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://warfarehistorynetwork.com/article/soldiers-hussite-jan-zizka/',
+      publisher: 'Warfare History Network',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/jan-zizka',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+const janZizka: EraFigure = {
+  id: 'jan_zizka',
+  name: 'Jan Žižka',
+  role: 'commander',
+  country: 'Bohemia',
+  allegiance: 'Hussites',
+  note: 'Warfare History Network and Encyclopedia.com both record that Žižka pioneered wagon-fort tactics at Sudoměř in 1420, later lost his remaining eye during fighting in 1421, and died in 1424. Both English texts often spell his name John Zizka or Jan Zizka.',
+  bio: {
+    primary: 'Jan Žižka was the Bohemian commander who led Hussite forces against King Sigismund’s crusaders and won the defence of Vítkov Hill outside Prague in July 1420.',
+    secondary: 'A seasoned Bohemian soldier who joined the radical Hussites after King Wenceslas’s death in 1419, Jan Žižka forged peasant and townspeople levies into a formidable force using fortified war wagons and firearms. In May 1420 he brought troops to defend Prague, fortified Vítkov Hill, and in July defeated Sigismund’s crusader cavalry there, forcing the besiegers to give up the capital.',
+    university: 'Jan Žižka emerged as the foremost Hussite general after Bohemia rose in revolt following the death of King Wenceslas in 1419. Having demonstrated the defensive power of chained war wagons against mounted knights at Sudoměř early in 1420, he answered Prague’s call in May to meet the imperial crusade led by King Sigismund. Recognising that Vítkov Hill guarded the New Town’s eastern approaches, Žižka entrenched the ridge and in July 1420 orchestrated the repulse and flank rout of Sigismund’s horsemen. Even after losing his sight completely in 1421, he continued to outmanoeuvre imperial armies until his death in 1424.',
+  },
+  sources: vitkovHill1420.sources,
+};
+
+const sigismund: EraFigure = {
+  id: 'sigismund',
+  name: 'Sigismund',
+  role: 'ruler',
+  country: 'Holy Roman Empire',
+  allegiance: 'Holy Roman Empire',
+  note: 'Wikipedia calls him King Sigismund and Emperor Sigismund in the same article; Warfare History Network calls him Holy Roman Emperor Sigismund, king of the Germans, Hungarians, and Romans, noting he claimed Bohemia after his brother Wenceslas died in 1419.',
+  bio: {
+    primary: 'Sigismund claimed the Bohemian crown after his brother King Wenceslas died in 1419 and led the 1420 crusade defeated by Jan Žižka at Vítkov Hill outside Prague.',
+    secondary: 'Brother of Bohemia’s King Wenceslas and already ruler of Hungary and the German realm, Sigismund sought to claim Bohemia by force after Wenceslas died in 1419. Backed by Pope Martin V’s March 1420 crusading bull, he brought a large army against Prague that summer, only to see his cavalry routed at Vítkov Hill in July and his siege collapse.',
+    university: 'Sigismund of Luxembourg, ruler of Hungary and king of the Romans before later becoming Holy Roman Emperor, claimed the Bohemian throne upon the death of his brother Wenceslas in 1419. Widely blamed by Czech reformers for the burning of Jan Hus at Constance, he relied on papal backing—secured in March 1420 through Pope Martin V’s crusading bull—to bring a multinational army into Bohemia. Investing Prague in June 1420, Sigismund ordered the July cavalry assault on Vítkov Hill to seal off the New Town; when Jan Žižka’s defenders broke that attack, Sigismund’s crusading host fell apart and he was forced to withdraw from the capital.',
+  },
+  sources: vitkovHill1420.sources,
+};
+
+const vitkovHill1420Place: EraLine = {
+  id: 'vitkov_hill_1420_place',
+  name: 'Prague',
+  from: '1420-07',
+  to: '1420-07',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Hussites',
+  summary: 'In July 1420 Jan Žižka’s Hussite defenders repulsed King Sigismund’s crusader cavalry on Vítkov Hill, on the eastern edge of Prague.',
+  waypoints: [
+    { name: 'Prague', lat: 50.0874654, lng: 14.4212535 },
+  ],
+  sources: vitkovHill1420.sources,
+};
+
+const vitkovHill1420Links: EraLink[] = [
+  { lineId: 'vitkov_hill_1420_place', eventId: 'vitkov_hill_1420', at: 0 },
+];
+
+const belgrade1456: EraEvent = {
+  id: 'belgrade_1456',
+  date: '1456-07-22',
+  precision: 'day',
+  title: 'Siege of Belgrade',
+  kind: 'siege',
+  fronts: ['danube', 'balkans'],
+  countries: ['Hungary', 'Ottoman Empire'],
+  figures: ['john_hunyadi', 'mehmed_ii', 'john_of_capistrano', 'michael_szilagyi'],
+  note: 'Wikipedia dates the siege 4–22 July 1456 and History Today dates the Ottoman repulse to 22 July 1456; HistoryNet agrees on 14 July for the Danube river battle and 21 July for the night assault, while placing the final crusader sortie on the day after the morning of 22 July. Estimates of Ottoman strength range from 30,000 to over 100,000 across the sources, and casualty figures likewise conflict, so none is printed in reader prose. HistoryNet spells the leaders Mehmet II and Mihaly Szilagyi, and notes that John of Capistrano died two months after Hunyadi.',
+  mapNote: 'Belgrade, on the Danube, is the Hungarian border fortress where John Hunyadi and his allies repulsed Sultan Mehmed II on 22 July 1456.',
+  story: {
+    cause: 'After taking Constantinople, Sultan Mehmed II marched against Belgrade. John Hunyadi rushed to defend it.',
+    what: 'Hunyadi broke the Danube blockade on 14 July 1456. Defenders repelled a fierce Ottoman assault.',
+    consequence: 'A crusader counter-attack routed Mehmed’s camp. Ottoman expansion into Hungary paused for decades.',
+  },
+  levels: {
+    primary: {
+      cause: 'In July 1456 Ottoman Sultan Mehmed II besieged Belgrade, Hungary’s chief Danube fortress. Michael Szilágyi held the walls while John Hunyadi and John of Capistrano hurried to relieve him.',
+      what: 'On 14 July Hunyadi smashed the Ottoman river blockade to reinforce the citadel. Defenders threw back Mehmed’s great assault on 21 July, and crusaders then stormed the Turkish camp.',
+      consequence: 'Wounded in the fighting, Mehmed II lifted the siege on 22 July 1456 and retreated. Hunyadi died of plague on 11 August, yet Hungary stayed free of major Ottoman invasion for seventy years.',
+    },
+    secondary: {
+      cause: 'Three years after capturing Constantinople in 1453 and campaigning through Serbia in 1454 and 1455, Sultan Mehmed II advanced north in July 1456 to seize Belgrade, the fortified Danube stronghold blocking the road into Hungary. Inside stood a garrison led by Michael Szilágyi, while John Hunyadi gathered a relief army joined by peasant crusaders whom the Franciscan friar John of Capistrano had rallied.',
+      what: 'Ottoman ships sealed the Danube while heavy siege guns battered Belgrade’s outer masonry. On 14 July 1456 Hunyadi’s river flotilla shattered that blockade, pouring fresh troops and provisions into the fortress. When Janissaries stormed the ruined walls on 21 July and pushed into the lower town, Hunyadi’s defenders trapped and slaughtered them. Crusader units then surged outside toward the Ottoman lines, sparking a general counter-attack led by Capistrano and Hunyadi.',
+      consequence: 'Taken off guard, the Ottoman army broke in panic, and Mehmed II himself suffered a serious wound before retreating under darkness. The repulse of 22 July 1456 halted major Ottoman advances into Hungary for roughly seventy years and was celebrated across Christendom. Triumph quickly turned to mourning when plague struck the victorious camp and claimed John Hunyadi on 11 August 1456.',
+    },
+    university: {
+      cause: 'Having conquered Constantinople in May 1453 and subdued Serbian strongholds across 1454 and 1455, Sultan Mehmed II targeted Belgrade—then Hungarian Nándorfehérvár—as the indispensable river bastion guarding the Danube frontier and the route toward Buda. In July 1456 his army deployed heavy artillery and a Danube flotilla to isolate the fortress. Facing royal paralysis in Hungary, John Hunyadi strengthened the garrison under his brother-in-law Michael Szilágyi and assembled a field force supplemented by thousands of peasant volunteers inspired by Pope Calixtus III’s envoy, the Franciscan preacher John of Capistrano.',
+      what: 'The siege turned first on the water. On 14 July 1456 Hunyadi’s river craft broke the chained Ottoman vessels blocking the Danube, reopening supply and bringing reinforcements straight into the citadel. Continuous Ottoman bombardment nevertheless reduced parts of the perimeter to rubble, and on 21 July Mehmed unleashed an all-out assault spearheaded by his Janissaries. As Turkish troops penetrated the lower city, Hunyadi’s defenders cut them off with fire and fierce street fighting, clearing the interior. Soon afterwards, irregular crusaders skirmishing beyond the broken ramparts escalated into an unplanned general advance that Capistrano and Hunyadi drove straight into the Ottoman camp.',
+      consequence: 'Thrown into sudden confusion, the besieging host fled, leaving artillery and baggage behind while the wounded sultan withdrew from the Danube frontier. The victory of 22 July 1456 reverberated through Europe, marked by papal thanksgiving and the noon ringing of church bells, and it stalled Ottoman expansion into the Kingdom of Hungary for some seventy years. Neither its chief architect nor its preacher long survived the campaign: plague swept the fortress environs, killing John Hunyadi on 11 August 1456 and leaving Hungary without its most formidable frontier commander.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Siege_of_Belgrade_(1456)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://historynet.com/ottoman-hungarian-wars-siege-of-belgrade-in-1456/',
+      publisher: 'HistoryNet',
+    },
+    {
+      url: 'https://www.historytoday.com/archive/ottomans-defeated-belgrade',
+      publisher: 'History Today',
+    },
+  ],
+};
+
+const johnOfCapistrano: EraFigure = {
+  id: 'john_of_capistrano',
+  name: 'John of Capistrano',
+  role: 'commander',
+  country: 'Hungary',
+  allegiance: 'Hungary',
+  note: 'Wikipedia also gives his Italian name Giovanni da Capistrano. HistoryNet notes he died two months after John Hunyadi, and both pages record him shouting ‘The Lord who made the beginning will take care of the finish!’ as he led crusaders toward the Ottoman camp.',
+  bio: {
+    primary: 'John of Capistrano was the Franciscan friar who preached a crusade in Hungary and led peasant volunteers beside John Hunyadi during the defence of Belgrade in July 1456.',
+    secondary: 'Sent to Hungary by the papacy as Sultan Mehmed II threatened the Danube frontier, the Franciscan preacher John of Capistrano roused thousands of peasants and commoners to take the cross and march to Belgrade in July 1456. After Ottoman assaults failed, he first tried to recall skirmishing crusaders outside the walls before leading them forward against the Ottoman lines.',
+    university: 'John of Capistrano, an Italian Franciscan friar dispatched to Hungary by the papacy, became the spiritual mobiliser of the 1456 relief campaign for Belgrade. Where magnates hesitated to muster troops against Sultan Mehmed II, Capistrano’s preaching drew thousands of lightly armed peasants and townsmen into a crusading host that reached the Danube alongside John Hunyadi’s regulars. When eager crusaders crept beyond Belgrade’s ruined ramparts after the repulse of the Janissaries and refused recall, Capistrano placed himself at their head, driving a charge into the Ottoman camp that helped turn the siege into a decisive rout.',
+  },
+  sources: belgrade1456.sources,
+};
+
+const michaelSzilagyi: EraFigure = {
+  id: 'michael_szilagyi',
+  name: 'Michael Szilágyi',
+  role: 'commander',
+  country: 'Hungary',
+  allegiance: 'Hungary',
+  note: 'Wikipedia names him Michael Szilágyi and Mihály Szilágyi, giving his garrison 5,000–7,000 men. HistoryNet spells him Mihaly Szilagyi and puts the garrison at 6,000 troops. Both identify him as John Hunyadi’s brother-in-law and commander of Belgrade.',
+  bio: {
+    primary: 'Michael Szilágyi, brother-in-law of John Hunyadi, commanded the Hungarian garrison that defended Belgrade against Sultan Mehmed II’s siege in July 1456.',
+    secondary: 'Brother-in-law to Hungarian war leader John Hunyadi, Michael Szilágyi was entrusted with holding the fortress of Belgrade when Sultan Mehmed II’s army arrived in July 1456. Commanding the outnumbered city garrison before relief arrived, he sustained the initial defence under Ottoman bombardment until Hunyadi broke the Danube blockade and brought reinforcements inside.',
+    university: 'Michael Szilágyi, a Hungarian nobleman and brother-in-law of Captain-General John Hunyadi, held direct command of Belgrade’s garrison when Ottoman Sultan Mehmed II opened his siege in July 1456. Because Mehmed’s army reached the Danube fortress ahead of Hungarian expectations, Szilágyi had to hold the perimeter with a modest defending force against heavy artillery and encirclement until Hunyadi and John of Capistrano reached the river. His steady defence kept Belgrade standing long enough for Hunyadi’s flotilla to shatter the Turkish naval blockade on 14 July and turn the battle inside the city walls.',
+  },
+  sources: belgrade1456.sources,
+};
+
+const belgrade1456Place: EraLine = {
+  id: 'belgrade_1456_place',
+  name: 'Belgrade',
+  from: '1456-07-22',
+  to: '1456-07-22',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ottoman Empire',
+  summary: 'On 22 July 1456 John Hunyadi’s Hungarian defenders and crusaders repulsed Sultan Mehmed II’s Ottoman besiegers at Belgrade.',
+  waypoints: [
+    { name: 'Belgrade', lat: 44.8153318, lng: 20.4456588 },
+  ],
+  sources: belgrade1456.sources,
+};
+
+const belgrade1456Links: EraLink[] = [
+  { lineId: 'belgrade_1456_place', eventId: 'belgrade_1456', at: 0 },
+];
+
+export const LATE_MEDIEVAL_ROUND29_EVENTS: EraEvent[] = [
+  calais1346,
+  vitkovHill1420,
+  belgrade1456,
+];
+
+export const LATE_MEDIEVAL_ROUND29_FIGURES: EraFigure[] = [
+  jeanDeVienne,
+  janZizka,
+  sigismund,
+  johnOfCapistrano,
+  michaelSzilagyi,
+];
+
+export const LATE_MEDIEVAL_ROUND29_LINES: EraLine[] = [
+  crecyCalais1346,
+  vitkovHill1420Place,
+  belgrade1456Place,
+];
+
+export const LATE_MEDIEVAL_ROUND29_LINKS: EraLink[] = [
+  ...crecyCalais1346Links,
+  ...vitkovHill1420Links,
+  ...belgrade1456Links,
+];
