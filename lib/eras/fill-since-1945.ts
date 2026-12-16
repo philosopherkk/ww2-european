@@ -5223,6 +5223,179 @@ export const nairobi1998: EraEvent = {
   ],
 };
 
+export const mullaitivu2009: EraEvent = {
+  id: 'mullaitivu_2009',
+  date: '2009-01-25',
+  precision: 'day',
+  title: 'Sri Lankan troops take Mullaitivu',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Sri Lanka'],
+  figures: [],
+  note: 'Wikipedia dates the entry into Kilinochchi to 2 January 2009 and says that on 25 January troops entered Mullaittivu and, after several hours, captured the last Tamil Tiger stronghold. The BBC page of 2 January 2009 says the military seized Kilinochchi, which it calls the rebels’ de facto capital, and that President Mahinda Rajapaksa announced it. The BBC page of 3 January says troops were moving towards Mullaitivu. The BBC page of 25 January says troops had captured Mullaitivu and spells the army chief Sarath Fonsek. Wikipedia’s prose does not give that officer the announcement, so no life is added. Elephant Pass is on the Wikipedia page only. Rajapaksa’s May declaration of victory is a later day, so he is not given a life for the January announcement.',
+  mapNote: 'Kilinochchi, which the army entered on 2 January 2009, and Mullaitivu, which it captured on 25 January.',
+  story: {
+    cause: 'Tamil Tiger rebels still held towns in the north of Sri Lanka.',
+    what: 'On 2 January 2009 the army entered Kilinochchi.',
+    consequence: 'On 25 January the same army captured Mullaitivu.',
+  },
+  levels: {
+    primary: {
+      cause: 'Months of pressure in the north had brought government soldiers up to towns the Tamil Tigers still treated as their own.',
+      what: 'Those soldiers went into Kilinochchi on 2 January 2009, and on 25 January they took Mullaitivu on the north-east coast.',
+      consequence: 'The fighters no longer held either place, and the coastal town had been the last large one of that kind still theirs.',
+    },
+    secondary: {
+      cause: 'By the opening of 2009 the northern campaign had already been running for months. Government columns were closing on the last towns the Tamil Tigers still administered, and Kilinochchi was the inland seat of that administration. An offensive that never reached the seat, or the coast that lay beyond it, would have left the fighters both a capital and a harbour.',
+      what: 'The inland town fell first. On 2 January 2009 government troops entered Kilinochchi, meeting little organised resistance because the defenders had already pulled back. They then moved on. On 25 January the columns crossed into Mullaitivu, fought for several hours, and took the coastal town the rebels had been holding as their last large stronghold.',
+      consequence: 'After that January day the rebels did not keep either town. Kilinochchi was no longer a seat they administered, and Mullaitivu was no longer a coastal base in their hands. The offensive had reached the two places it had been pressing towards, and the fighters who withdrew did not return to hold them.',
+    },
+    university: {
+      cause: 'Nothing in a single morning explains why government troops were at the gates of these towns. The northern war had been grinding forward through the previous year, and the Tamil Tigers had spent that time holding a shrinking patch of ground they governed as if it were a state. Kilinochchi, inland, was the town they had made the centre of that claim. Mullaitivu, on the north-east shore, was the coastal place still tied to it. The January blows belong to that longer push, not to a raid invented on the day the first street was entered.',
+      what: 'The first of the two towns was entered on 2 January 2009. Government soldiers came into Kilinochchi from more than one side. The defenders did not stand in strength inside the streets; they had slipped away, and the troops found the place thinly held. The advance did not stop there. On 25 January the same force crossed a lagoon and went into Mullaitivu. Hours of fighting followed, and at the end of those hours the military held the coastal town.',
+      consequence: 'Possession of the two towns changed what the rebels could still call their own in the north. The inland seat was gone on 2 January, and the last large coastal stronghold was gone on 25 January. Withdrawal did not put either place back in their hands. What remained of the war was no longer a fight for these two towns. The January captures are the fact the month leaves standing: Kilinochchi entered, then Mullaitivu taken.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/2008%E2%80%932009_SLA_Northern_offensive', publisher: 'Wikipedia' },
+    { url: 'https://news.bbc.co.uk/2/hi/south_asia/7807908.stm', publisher: 'BBC' },
+    { url: 'https://news.bbc.co.uk/2/hi/south_asia/7809239.stm', publisher: 'BBC' },
+    { url: 'https://news.bbc.co.uk/2/hi/south_asia/7849684.stm', publisher: 'BBC' },
+  ],
+};
+
+export const lamSon1971: EraEvent = {
+  id: 'lam_son_1971',
+  date: '1971-02-08',
+  precision: 'day',
+  title: 'South Vietnamese troops enter Laos',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['South Vietnam', 'Laos', 'North Vietnam'],
+  figures: ['hoang_xuan_lam'],
+  note: 'HistoryNet dates the crossing into Laos to 8 February 1971 and says Lieutenant General Hoang Xuan Lam led the South Vietnamese force whose objective was Tchepone. It says a helicopter lift left Khe Sanh and that the force took Tchepone, with the assault on the town beginning on 7 March. Wikipedia dates the incursion to 8 February, names Lieutenant General Hoàng Xuân Lãm as the officer who was to command it, and says that on 6 March helicopters lifted battalions from Khe Sanh to Tchepone, after which the regiment entered the town. The day in March is not the same numeral, so the card keeps March. Nominatim returned no row for Tchepone, and the qualified query Tchepone, Laos was empty. The only Khe Sanh row, including Khe Sanh, Vietnam, was a suburb commune, not a town, so no coordinate is copied.',
+  mapNote: 'Laos, which South Vietnamese troops entered on 8 February 1971, with Tchepone the town the operation was sent to take.',
+  story: {
+    cause: 'North Vietnamese supplies moved through Laos on the Ho Chi Minh Trail.',
+    what: 'On 8 February 1971 South Vietnamese troops crossed into Laos.',
+    consequence: 'In March they entered Tchepone after flying from Khe Sanh.',
+  },
+  levels: {
+    primary: {
+      cause: 'Saigon and Washington wanted to strike the supply road that ran through eastern Laos towards the fighting farther south.',
+      what: 'On 8 February 1971 a South Vietnamese column crossed the Laotian border, and in March men flown from Khe Sanh went into Tchepone.',
+      consequence: 'The town named as the operation’s objective had been entered, and the February crossing was what opened the campaign.',
+    },
+    secondary: {
+      cause: 'The war in Vietnam was being supplied along roads that ran through eastern Laos, a network known as the Ho Chi Minh Trail. South Vietnamese commanders, with American aircraft in support, chose the dry season of 1971 to strike that network rather than leave the traffic untouched. Tchepone was the town they named as the point where the blow should fall.',
+      what: 'The crossing came on 8 February 1971, when a South Vietnamese armoured column went west into Laos along Route 9. The push did not finish on that day. In March helicopters carried battalions from Khe Sanh, and those soldiers then went into Tchepone itself. The general named at the head of the corps was Hoàng Xuân Lãm.',
+      consequence: 'Tchepone, the town the operation had been built to reach, was entered in March. The February border crossing had opened the campaign, and the later flight from Khe Sanh put soldiers inside the objective. The supply road through Laos had been struck at the place the plan had named.',
+    },
+    university: {
+      cause: 'A campaign inside Laos in 1971 is unintelligible without the road that fed the war farther south. North Vietnamese supplies moved along the Ho Chi Minh Trail through the eastern part of that country, and South Vietnamese leaders judged that a dry-season blow could damage the traffic. American helicopters were to help, but the ground column that crossed the frontier was South Vietnamese. Tchepone, a small town on the routes, was the place the plan treated as the objective. The cause is that supply road, and the decision to hit it on the Laotian side of the border.',
+      what: 'Daylight on 8 February 1971 found a South Vietnamese armoured and infantry force moving west into Laos along Route 9. Hoàng Xuân Lãm was the lieutenant general in command of the corps that carried the operation. The column’s first days did not put it inside the objective town. In March the effort changed shape: helicopters lifted battalions from the base at Khe Sanh, and the soldiers who landed then entered Tchepone. The February crossing and the March entry are one operation, told in that order.',
+      consequence: 'The town the plan had named was entered, which is the result the March flights produced. Soldiers who had left Khe Sanh by helicopter were inside Tchepone, and the February march across the border was the opening that made the later move possible. The trail through eastern Laos had been the reason for the whole effort. What the dates hold is a crossing on 8 February and an entry into Tchepone in March, under the general who commanded the corps.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Operation_Lam_Son_719', publisher: 'Wikipedia' },
+    { url: 'https://historynet.com/south-vietnam-invades-laos-1971/', publisher: 'HistoryNet' },
+  ],
+};
+
+export const hoangXuanLam: EraFigure = {
+  id: 'hoang_xuan_lam',
+  name: 'Hoàng Xuân Lãm',
+  role: 'commander',
+  country: 'South Vietnam',
+  allegiance: 'South Vietnam',
+  note: 'HistoryNet calls him Lieutenant General Hoang Xuan Lam, the ARVN I Corps commander who led the force sent to seize ground west and south of Tchepone. Wikipedia spells him Hoàng Xuân Lãm and says he was to command the operation, and that the column later waited on orders from General Lãm. The life keeps the command, the 8 February crossing, and the March entry into Tchepone. It does not use a troop total.',
+  bio: {
+    primary: 'Hoàng Xuân Lãm commanded the South Vietnamese corps that entered Laos on 8 February 1971 and later reached Tchepone.',
+    secondary: 'Lãm was the lieutenant general at the head of the South Vietnamese corps sent into Laos. On 8 February 1971 that corps crossed the border along Route 9. In March, soldiers of the same operation were flown from Khe Sanh and entered Tchepone. His part is command of the force that opened the crossing and of the later entry into the town.',
+    university: 'The name attached to this operation is the corps commander, not a president speaking from a capital. Hoàng Xuân Lãm was the lieutenant general who commanded the South Vietnamese force in Lam Son 719. On 8 February 1971 the column he commanded crossed into Laos. The objective town was not entered that day. In March, battalions flown from Khe Sanh went into Tchepone, still under the operation he commanded. His life here is that command: the general whose corps crossed the border in February and whose soldiers entered Tchepone in March.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Operation_Lam_Son_719', publisher: 'Wikipedia' },
+    { url: 'https://historynet.com/south-vietnam-invades-laos-1971/', publisher: 'HistoryNet' },
+  ],
+};
+
+export const marawi2017: EraEvent = {
+  id: 'marawi_2017',
+  date: '2017-05-23',
+  precision: 'day',
+  title: 'Fighting breaks out in Marawi',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Philippines'],
+  figures: ['isnilon_hapilon', 'rodrigo_duterte'],
+  note: 'Wikipedia says the fighting in Marawi started on 23 May 2017 during an attempt to capture Isnilon Hapilon, and that Rodrigo Duterte declared martial law in Mindanao at 10:00 that evening. The hour is not on the Al Jazeera page, which says that on 23 May government forces clashed with Abu Sayyaf and Maute fighters after trying to arrest Hapilon, and that Duterte declared martial law across Mindanao that evening. A death toll above one thousand, a beheading, and a claim that the city was declared a caliphate are on the Al Jazeera page and are not used above. Hapilon’s death in October is a later day, so the life stops at the opening of the battle.',
+  mapNote: 'Marawi, the Philippine city where fighting began on 23 May 2017 after troops tried to arrest Isnilon Hapilon.',
+  story: {
+    cause: 'Troops went into Marawi to arrest a militant leader.',
+    what: 'On 23 May 2017 fighting then broke out in the city.',
+    consequence: 'Militants held parts of Marawi, and martial law followed.',
+  },
+  levels: {
+    primary: {
+      cause: 'Government soldiers had entered the southern Philippine city to seize Isnilon Hapilon of Abu Sayyaf.',
+      what: 'On 23 May 2017 the attempt became a battle, and armed men took hold of streets and buildings in Marawi.',
+      consequence: 'That evening the president placed Mindanao under martial law, and the city stayed a battlefield.',
+    },
+    secondary: {
+      cause: 'Marawi is a Muslim city on Mindanao, and the government had word that a wanted militant leader was there. Isnilon Hapilon, tied to Abu Sayyaf, was the man the soldiers meant to arrest. A raid of that kind, inside a city already known as a militant stronghold, was the step that put troops in the streets before any wider fight had been declared.',
+      what: 'The date is 23 May 2017. Government forces clashed in Marawi with fighters of Abu Sayyaf and of the Maute group after the attempt to take Hapilon failed to end quietly. Armed men then occupied buildings and stretches of the city, including a hospital and a jail. What began as an arrest became a battle for parts of Marawi itself.',
+      consequence: 'The city did not return to ordinary life that day. Militants remained in possession of streets and buildings they had seized. On the evening of the attacks the president, Rodrigo Duterte, declared martial law across Mindanao. The battle that opened on 23 May was still the condition of Marawi when that declaration was made.',
+    },
+    university: {
+      cause: 'The clash did not begin as an invasion from outside the island. It began as a search inside one city. Philippine troops went into Marawi, on Mindanao, because they believed Isnilon Hapilon, a leader of Abu Sayyaf, was there to be arrested. The Maute group, another armed faction that had pledged itself to the same militant banner, was already rooted in that province. Sending soldiers to seize one man inside a city of that kind carried the risk that his companions would fight. That risk is the cause of the day.',
+      what: 'On 23 May 2017 the arrest attempt became a firefight. Hapilon’s companions and Maute fighters met the troops inside Marawi, and the quiet seizure the soldiers had planned did not happen. Armed men occupied a hospital, a jail, and other buildings, and they held stretches of the city. The calendar day is that May date. The deed is the change from a raid into a battle fought in the streets of Marawi, with Hapilon the man the raid had been meant to take.',
+      consequence: 'By evening the fight had a political answer as well as a military one. Rodrigo Duterte, the president, declared martial law over the whole of Mindanao. Marawi itself was not cleared. Militants still held parts of the city they had occupied during the day, and the battle that started with the failed arrest continued. The result of 23 May is a city partly in militant hands, and an island placed under martial law because of that fight.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Marawi', publisher: 'Wikipedia' },
+    { url: 'https://www.aljazeera.com/features/2017/10/29/what-happened-in-marawi', publisher: 'Al Jazeera' },
+  ],
+};
+
+export const isnilonHapilon: EraFigure = {
+  id: 'isnilon_hapilon',
+  name: 'Isnilon Hapilon',
+  role: 'commander',
+  country: 'Philippines',
+  allegiance: 'Abu Sayyaf',
+  note: 'Wikipedia calls him the leader of the Islamic State’s Abu Sayyaf affiliate and says the clashes began during an offensive in Marawi to capture him. Al Jazeera calls him the top ISIL leader whose attempted arrest triggered the siege on 23 May 2017. The life keeps that attempt and the battle it opened. His death in October is a later day and is not part of the life.',
+  bio: {
+    primary: 'Isnilon Hapilon was the Abu Sayyaf leader troops tried to arrest in Marawi on 23 May 2017, and the attempt opened a battle.',
+    secondary: 'Hapilon was the militant leader the government went into Marawi to seize. On 23 May 2017 the arrest did not end quietly. Fighters with him and with the Maute group met the troops, and parts of the city were occupied. His part in the day is the man whose capture was attempted, and the battle that began when that capture failed.',
+    university: 'Hapilon’s act on 23 May 2017 is the presence that drew the raid, and the fighting that followed when the raid failed. He was a leader of Abu Sayyaf, and Philippine troops entered Marawi to arrest him. The arrest became a battle. Armed companions held buildings in the city after the troops failed to take him quietly. The life is that day: the leader the soldiers had come for, and the street fight that opened because they did not take him. A later death in October is not this act.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Marawi', publisher: 'Wikipedia' },
+    { url: 'https://www.aljazeera.com/features/2017/10/29/what-happened-in-marawi', publisher: 'Al Jazeera' },
+  ],
+};
+
+export const rodrigoDuterte: EraFigure = {
+  id: 'rodrigo_duterte',
+  name: 'Rodrigo Duterte',
+  role: 'president',
+  country: 'Philippines',
+  allegiance: 'Philippines',
+  note: 'Wikipedia says that following the clash he declared martial law in Mindanao at 10:00 in the evening of 23 May 2017. Al Jazeera says that on the evening of the attacks he declared martial law across Mindanao. The hour is not shared, so the life keeps the evening and the island. A prediction that the battle would end within weeks is on the Al Jazeera page only.',
+  bio: {
+    primary: 'On the evening of 23 May 2017 Rodrigo Duterte declared martial law on Mindanao after fighting had broken out in Marawi.',
+    secondary: 'Duterte was the president who answered the Marawi clash with martial law. The fighting had opened that day, 23 May 2017, when an attempt to arrest a militant leader turned into a battle in the city. That evening he declared martial law across Mindanao. The life is the declaration, made while militants still held parts of Marawi.',
+    university: 'Duterte’s act on 23 May 2017 is a presidential order, not a command of a platoon in a street. He was president of the Philippines when troops in Marawi failed to arrest Isnilon Hapilon and the city became a battlefield. On the evening of that day he declared martial law over Mindanao, the island on which Marawi stands. The declaration did not clear the city. It placed the island under military rule while the battle that had started in the morning was still going on. The life is that evening order, tied to the fight in Marawi.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Marawi', publisher: 'Wikipedia' },
+    { url: 'https://www.aljazeera.com/features/2017/10/29/what-happened-in-marawi', publisher: 'Al Jazeera' },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -6773,6 +6946,45 @@ const nairobi1998PlaceLinks: EraLink[] = [
   { lineId: 'nairobi_1998_place', eventId: 'nairobi_1998', at: 0 },
 ];
 
+
+const kilinochchiMullaitivu2009March: EraLine = {
+  id: 'kilinochchi_mullaitivu_2009_march',
+  name: 'Kilinochchi to Mullaitivu',
+  from: '2009-01-02',
+  to: '2009-01-25',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Sri Lanka',
+  summary: 'On 2 January 2009 the army entered Kilinochchi, and on 25 January it captured Mullaitivu.',
+  waypoints: [
+    { name: 'Kilinochchi', lat: 9.3840068, lng: 80.4087224 },
+    { name: 'Mullaitivu', lat: 9.2698532, lng: 80.8145347 },
+  ],
+  sources: mullaitivu2009.sources,
+};
+
+const kilinochchiMullaitivu2009MarchLinks: EraLink[] = [
+  { lineId: 'kilinochchi_mullaitivu_2009_march', eventId: 'mullaitivu_2009', at: 0 },
+  { lineId: 'kilinochchi_mullaitivu_2009_march', eventId: 'mullaitivu_2009', at: 1 },
+];
+
+const marawi2017Place: EraLine = {
+  id: 'marawi_2017_place',
+  name: 'Marawi',
+  from: '2017-05-23',
+  to: '2017-05-23',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Philippines',
+  summary: 'On 23 May 2017 fighting broke out in Marawi after troops tried to arrest Isnilon Hapilon.',
+  waypoints: [{ name: 'Marawi', lat: 8.0047262, lng: 124.2854351 }],
+  sources: marawi2017.sources,
+};
+
+const marawi2017PlaceLinks: EraLink[] = [
+  { lineId: 'marawi_2017_place', eventId: 'marawi_2017', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -6836,6 +7048,8 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   mariupol2022Place,
   kherson2022Place,
   nairobi1998Place,
+  kilinochchiMullaitivu2009March,
+  marawi2017Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -6900,6 +7114,8 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...mariupol2022PlaceLinks,
   ...kherson2022PlaceLinks,
   ...nairobi1998PlaceLinks,
+  ...kilinochchiMullaitivu2009MarchLinks,
+  ...marawi2017PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
