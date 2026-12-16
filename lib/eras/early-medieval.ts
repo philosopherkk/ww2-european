@@ -177,6 +177,12 @@ import {
   vladimirCherson988,
   vladimirI,
   donationOfPepin756,
+  ganjinNara753,
+  ganjin,
+  councilConstantinople869,
+  photius,
+  asparukhTreaty681,
+  asparukh,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -2475,6 +2481,62 @@ const roundNinetyTwo: EraEpisode = {
   links: [],
 };
 
+const ganjinNara753Place: EraLine = {
+  id: 'ganjin_nara_753_place',
+  name: 'Nara',
+  from: '0753',
+  to: '0753',
+  domain: 'land',
+  mover: 'Tang China',
+  routeKind: 'site',
+  summary: 'In 753 the Chinese monk Ganjin reached Nara and established the Ritsu sect of Buddhism at the Japanese court.',
+  waypoints: [{ name: 'Nara', lat: 34.6845445, lng: 135.8048359 }],
+  sources: ganjinNara753.sources,
+};
+
+const roundNinetyThree: EraEpisode = {
+  id: 'ganjin-nara-753',
+  title: 'Ganjin reaches Nara',
+  monthLabel: 'Year 753',
+  events: [ganjinNara753],
+  lines: [ganjinNara753Place],
+  figures: [ganjin],
+  links: [{ lineId: 'ganjin_nara_753_place', eventId: 'ganjin_nara_753', at: 0 }],
+};
+
+const councilConstantinople869Place: EraLine = {
+  id: 'council_constantinople_869_place',
+  name: 'Constantinople',
+  from: '0869',
+  to: '0870',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  routeKind: 'site',
+  summary: 'From 869 to 870 a council at Constantinople sat against the patriarch Photius.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: councilConstantinople869.sources,
+};
+
+const roundNinetyFour: EraEpisode = {
+  id: 'council-constantinople-869',
+  title: 'A council sits against Photius',
+  monthLabel: 'Years 869–870',
+  events: [councilConstantinople869],
+  lines: [councilConstantinople869Place],
+  figures: [photius],
+  links: [{ lineId: 'council_constantinople_869_place', eventId: 'council_constantinople_869', at: 0 }],
+};
+
+const roundNinetyFive: EraEpisode = {
+  id: 'asparukh-681',
+  title: 'The empire recognises Asparukh',
+  monthLabel: 'Year 681',
+  events: [asparukhTreaty681],
+  lines: [],
+  figures: [asparukh],
+  links: [],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty, roundEightyOne, roundEightyTwo, roundEightyThree, roundEightyFour, roundEightyFive, roundEightySix, roundEightySeven, roundEightyEight, roundEightyNine, roundNinety, roundNinetyOne, roundNinetyTwo] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty, roundEightyOne, roundEightyTwo, roundEightyThree, roundEightyFour, roundEightyFive, roundEightySix, roundEightySeven, roundEightyEight, roundEightyNine, roundNinety, roundNinetyOne, roundNinetyTwo, roundNinetyThree, roundNinetyFour, roundNinetyFive] as EraEpisode[],
 };

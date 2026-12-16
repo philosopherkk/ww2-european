@@ -5344,3 +5344,218 @@ export const donationOfPepin756: EraEvent = {
   ],
 };
 
+
+export const ganjinNara753: EraEvent = {
+  id: 'ganjin_nara_753',
+  date: '0753',
+  precision: 'year',
+  title: 'Ganjin brings Ritsu Buddhism to Nara',
+  kind: 'diplomacy',
+  fronts: ['asia'],
+  countries: ['Japan', 'Tang China'],
+  figures: ['ganjin'],
+  note: 'The monk’s page names him Jianzhen and also Ganjin, dates the arrival to 753, and says he founded Tōshōdai-ji in Nara. The same page later says the ship landed at Kagoshima on 20 December and that Nara was reached the next spring. The chronology, under 753, says Ganjin arrives at the Japanese court in Nara and establishes the Ritsu sect. The temple name, the December landing, the spring reading, and the loss of sight stay out of the year.',
+  mapNote: 'Nara, the Japanese capital where Ganjin established the Ritsu sect in 753.',
+  story: {
+    cause: 'A Tang monk was still bound for Japan’s court.',
+    what: 'In 753 Ganjin reached Nara and set up Ritsu.',
+    consequence: 'The capital then kept China’s teacher of that sect.',
+  },
+  levels: {
+    primary: {
+      cause: 'Nara was already the royal seat, and a teacher from Tang China could be housed there. The court stood ready for that monk.',
+      what: 'The year 753 brought Ganjin into the city. At the Japanese court he established the Ritsu sect of Buddhism.',
+      consequence: 'Thereafter Nara held a Tang master of Ritsu Buddhism, and Japan’s court had the foreign teacher the capital had taken in.',
+    },
+    secondary: {
+      cause: 'A fixed royal city can receive a guest a wandering camp cannot keep. Japan’s government sat at Nara, and the learning it still wanted came out of Tang China. The monk who carried that learning is Ganjin. What opens 753 is not a siege and not a change of dynasty. It is a capital prepared to house a Chinese master, and a court that had a place for him to stay.',
+      what: 'Arrival and foundation belong to the same year. Ganjin came to the Japanese court at Nara in 753 and established the Ritsu sect of Buddhism there. The deed is a teaching planted in the capital, not a raid that gathered gifts and sailed off, and not a coronation in another country. The city received him. The sect he set up is Ritsu. The court is the Japanese one.',
+      consequence: 'Once the monk was in the capital, Nara was no longer only a royal address. It held a Chinese teacher of Ritsu Buddhism, and the court had taken in the master it had room for. Later temples and later ordinations are another season. What 753 leaves is a Tang monk resident at Nara, and a sect of Buddhism established at that court.',
+    },
+    university: {
+      cause: 'Eighth-century Japan governed from a capital that could host a foreign master, and Nara was that capital. Tang China remained the reservoir of Buddhist learning the court still drew upon. Ganjin is the monk those two facts concern. The cause of his reception is institutional rather than military: a settled seat, a Chinese teacher, and a year in which the court could keep him. No frontier had to move before the purpose of 753 was plain. A capital that only shifted with each reign could not have housed the same guest.',
+      what: 'The reception itself is the action. In 753 Ganjin reached the Japanese court at Nara and established the Ritsu sect of Buddhism. He did not come as a general and he did not leave as a raider. The capital is the scene. The sect is the thing founded. Readers should see a monk installed, and a form of Buddhism given a place at court, rather than a battle joined and decided. The year does not blur into a vague decade of influence. It is 753, and Nara is the city.',
+      consequence: 'Japan’s capital thereafter possessed a Tang teacher, and Ritsu Buddhism had been established where the court sat. That is a change in the religious furniture of the royal city, not a new province and not a fallen dynasty. Nara remained the seat. Ganjin remained the monk the year had brought. Later journeys and later buildings can be told elsewhere. What this year settled is his presence at the Japanese court and the Ritsu sect founded there.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Jianzhen',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const ganjin: EraFigure = {
+  id: 'ganjin',
+  name: 'Ganjin',
+  role: 'monk',
+  country: 'Tang China',
+  allegiance: 'Japan',
+  note: 'The monk’s page spells him Jianzhen and gives Ganjin as the Japanese name, with the 753 arrival and the Ritsu school. The chronology spells him Ganjin and dates the Nara arrival and the Ritsu sect to 753. The life keeps Ganjin, Nara, Ritsu, and that year.',
+  bio: {
+    primary: 'Ganjin is the Tang monk who, in 753, reached the Japanese court at Nara and established the Ritsu sect of Buddhism.',
+    secondary: 'The monk these reports share is Ganjin, a teacher out of Tang China. In 753 he reached Nara, where Japan’s court sat, and established the Ritsu sect of Buddhism. The life is that arrival and that foundation. He is not a king and not a general. Nara is the city. Ritsu is the sect. The year is the whole of the biography these pages will support.',
+    university: 'Ganjin stands here as a Tang monk received at the Japanese capital. The year kept for him is 753. The city is Nara. The work attached to his name is the establishment of the Ritsu sect of Buddhism at that court. Nothing further is required: no battle, no crown, no second capital. He is the foreign master the royal seat took in, and the founder of that sect in the city where the court already sat. Later Japanese Buddhism has other chapters. This life stops at the monk, the year, the city, and the sect.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Jianzhen',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const councilConstantinople869: EraEvent = {
+  id: 'council_constantinople_869',
+  date: '0869',
+  precision: 'year',
+  title: 'A council at Constantinople sits against Photius',
+  kind: 'diplomacy',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire'],
+  figures: ['photius'],
+  note: 'The council page dates the sitting at Constantinople from 5 October 869 to 28 February 870, says Photius was condemned, and says he was deposed while Ignatius was reinstated. The chronology heads the entry 869–870 and says the Council of Constantinople excommunicates Photius, then that friction with the Roman Church remains. The October and February days, the name Ignatius, and the two verbs stay out of the retelling, which keeps the council, the city, the span, and Photius.',
+  mapNote: 'Constantinople, where a council sat against Photius from 869 to 870.',
+  story: {
+    cause: 'Photius still occupied the patriarchal see in the capital.',
+    what: 'From 869 a council in the capital sat against him.',
+    consequence: 'That sitting left Photius under the council’s censure.',
+  },
+  levels: {
+    primary: {
+      cause: 'Photius held the patriarchal office when a council was called. The city of the sitting was Constantinople.',
+      what: 'From 869 into 870 the Council of Constantinople sat against Photius. The assembly took him as its object.',
+      consequence: 'Photius came out of that council under censure. Constantinople had been the place of the sitting.',
+    },
+    secondary: {
+      cause: 'A patriarch can be challenged only by an assembly that outranks a private quarrel. Photius was the man in the office. Constantinople was the city able to hold such an assembly. The cause of the years 869 and 870 is that challenge: a council summoned where the patriarchal see had its centre, with Photius as the person the fathers had come to judge. No army had to march before the purpose was plain.',
+      what: 'The Council of Constantinople sat from 869 to 870, and it sat against Photius. The action is an ecclesiastical judgement in the imperial city, not a siege and not a coronation. The span covers both years. The person named is Photius. The place is Constantinople. When the sitting is described, the deed in it is the council’s case against that patriarch.',
+      consequence: 'After the sitting, Photius stood under the council’s censure, and the quarrel the assembly had opened with Rome was not finished. Constantinople remained the city of the council. The result that belongs to 869 and 870 is a patriarch judged in his own capital, and a friction with the Roman Church that the sitting did not erase. Later restorations are another season.',
+    },
+    university: {
+      cause: 'Church order in the Byzantine capital ran through the patriarchal see, and a see can be challenged by a council in a way a rumour cannot. Photius occupied that office. Constantinople was the city where such a council could sit. The cause of 869 is therefore institutional: an assembly called in the capital, aimed at the patriarch, and long enough to run into the following year. No lost battle is required to explain why the fathers met. The meeting itself is the cause the years will bear.',
+      what: 'What happened was the sitting. From 869 to 870 the Council of Constantinople took Photius as its business. The action has no assault on a wall and no slain king. It is an assembly in the imperial city, occupied with one patriarch. The two years are the span. Constantinople is the scene. Photius is the man the council sat against. Those three facts, and no further campaign, are the event.',
+      consequence: 'The patriarch thereafter stood under the censure of a council that had met in his city, and the differences with the Roman Church that the sitting had hoped to smooth were still there when it ended. Constantinople had done the hosting. Photius had been the object. What 869 and 870 settled is that judgement in the capital, not a new dynasty and not a moved frontier. Later years could restore or condemn again. This span ends with the council’s case against him already heard.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Fourth_Council_of_Constantinople_(Eastern_Orthodox)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const photius: EraFigure = {
+  id: 'photius',
+  name: 'Photius',
+  role: 'patriarch',
+  country: 'Byzantine Empire',
+  allegiance: 'Constantinople',
+  note: 'The council page says a sitting at Constantinople from October 869 to February 870 condemned Photius and deposed him. The chronology says the Council of Constantinople excommunicates him in the entry headed 869–870. The life keeps the council, the city, the span, and his name.',
+  bio: {
+    primary: 'Photius is the patriarch against whom the Council of Constantinople sat from 869 to 870.',
+    secondary: 'Photius is remembered here for a council, not for a reign told year by year. From 869 to 870 the Council of Constantinople sat against him in the imperial city. The life is that sitting and that censure. He is the patriarch the assembly took as its object. No battle is attached to the name in these reports, and no second city.',
+    university: 'The figure these reports will carry is Photius, patriarch at Constantinople. What they give him is the council of 869 to 870, held in that city and aimed at him. He stands as the man an assembly judged, rather than as a general or a king. The life does not reach past that sitting. Later restorations, if they came, are another chapter. What remains is the patriarch the Council of Constantinople sat against, in the city of his see, across those two years.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Fourth_Council_of_Constantinople_(Eastern_Orthodox)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const asparukhTreaty681: EraEvent = {
+  id: 'asparukh_treaty_681',
+  date: '0681',
+  precision: 'year',
+  title: 'The empire recognises Asparukh by treaty',
+  kind: 'treaty',
+  fronts: ['balkans', 'danube'],
+  countries: ['Bulgaria', 'Byzantine Empire'],
+  figures: ['asparukh'],
+  note: 'The empire page dates a peace treaty to 681, says the Byzantines acknowledged Bulgaria as an independent state, and cedes territories north of the Balkan Mountains. Its opening dates the foundation to 680–681 and spells the leader Asparuh. A western chronicle it cites prefers 680. The khan’s page spells Asparukh as a redirect. The chronology dates 681 and says the empire recognises by treaty that the land between the Balkans and the Danube is under Asparukh’s horde. The tribute, the 680 reading, and any town of the signing stay out of the year.',
+  mapNote: 'The land between the Balkans and the Danube, recognised as Asparukh’s by treaty in 681.',
+  story: {
+    cause: 'Bulgar riders had pressed the empire’s Balkan edge.',
+    what: 'In 681 Byzantium recognised Asparukh’s horde by treaty.',
+    consequence: 'His horde then held the land toward the Danube.',
+  },
+  levels: {
+    primary: {
+      cause: 'Asparukh’s Bulgars had come to the edge of the Balkans, and the empire could no longer ignore them.',
+      what: 'In 681 the Byzantine Empire recognised his hold by treaty. The land lay between the Balkans and the Danube.',
+      consequence: 'After that treaty the horde had a recognised place on the Danube side of the Balkans. Bulgaria’s later state grew from that acknowledgement.',
+    },
+    secondary: {
+      cause: 'A horde settled against an old empire forces a choice between endless war and a written peace. Asparukh led the Bulgars. The Balkans and the Danube were the bounds of the country in question. The cause of 681 is the empire’s decision to recognise that hold by treaty, rather than to keep fighting for every mile between the mountains and the river. No coronation is required to explain the year.',
+      what: 'The recognition was put into a treaty. In 681 the Byzantine Empire acknowledged the Bulgars under Asparukh on the land between the Balkans and the Danube. The action is a pact, not a sack and not a marriage. The year is 681. The leader named is Asparukh. The ground described is that belt of country. What the year contains is the acknowledgement itself.',
+      consequence: 'Once the treaty stood, Asparukh’s horde was no longer only a band the empire hoped to push back. It held a recognised tract between the Balkans and the Danube, and the later Bulgarian state was delimited from that acknowledgement. Further wars could reopen the border. What 681 leaves is a horde accepted by treaty, and a stretch of country the empire had agreed to name as theirs.',
+    },
+    university: {
+      cause: 'Imperial frontiers in the late seventh century were negotiated as often as they were stormed. The Bulgars under Asparukh stood on the Balkan edge, with the Danube as the other bound of the country they claimed. Constantinople’s government, the Byzantine Empire in these reports, faced a hold it had not erased. The cause of 681 is the decision to turn that stalemate into a treaty, and to recognise the horde on the land between the mountains and the river. A battle won or lost is not what the year has to explain.',
+      what: 'Recognition took written form. In 681 the empire acknowledged Asparukh’s Bulgars by treaty, on the land between the Balkans and the Danube. The deed is diplomatic. It makes a horde into a neighbour the empire had agreed to name. No city has to fall before the year is complete, and no crown has to change hands. The content is the pact, the leader, the year, and the belt of country the pact described. Readers should see an acknowledgement, not a conquest dressed up as peace.',
+      consequence: 'The political residue is a recognised tract, not a vanished people. Asparukh’s horde remained between the Balkans and the Danube because the empire had accepted that hold in 681. Later Bulgarian kings would fight over wider borders. They would be enlarging a settlement this treaty had already marked out. What the year settled is narrower and firmer: a Byzantine acknowledgement, a Bulgar leader, and a country between the mountains and the river that the pact had assigned to his horde.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/First_Bulgarian_Empire',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikipedia.org/wiki/Asparuh_of_Bulgaria',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+export const asparukh: EraFigure = {
+  id: 'asparukh',
+  name: 'Asparukh',
+  role: 'ruler',
+  country: 'Bulgaria',
+  allegiance: 'Bulgars',
+  note: 'The empire page spells him Asparuh in the narrative and Asparukh among the rulers, and it dates the treaty to 681. The khan’s page records Asparukh as a redirect to Asparuh. The chronology spells Asparukh and places his horde, by the 681 treaty, between the Balkans and the Danube. The life keeps Asparukh, the treaty, and that year.',
+  bio: {
+    primary: 'Asparukh is the Bulgar leader whose hold between the Balkans and the Danube the Byzantine Empire recognised by treaty in 681.',
+    secondary: 'Asparukh led the Bulgar horde the empire chose to recognise. In 681 a treaty placed that hold on the land between the Balkans and the Danube. The life is the leader and the pact, not a string of later reigns. He is the man whose people the empire acknowledged. The year is 681. The country is that belt between mountains and river.',
+    university: 'The figure these reports share is Asparukh, leader of the Bulgars. What they give him is the treaty of 681, by which the Byzantine Empire recognised his horde on the land between the Balkans and the Danube. He stands as the man whose presence forced that acknowledgement, not as a bishop and not as a monk. No second capital is required. The life stops at the leader, the year, and the country the pact assigned. Later Bulgarian rulers inherit a settlement this treaty had already named.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/First_Bulgarian_Empire',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikipedia.org/wiki/Asparuh_of_Bulgaria',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
