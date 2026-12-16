@@ -183,6 +183,10 @@ import {
   photius,
   asparukhTreaty681,
   asparukh,
+  martinConstantinople653,
+  leoIconoclasm815,
+  leoV,
+  photiusPatriarch858,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -2537,6 +2541,62 @@ const roundNinetyFive: EraEpisode = {
   links: [],
 };
 
+const martinConstantinople653Place: EraLine = {
+  id: 'martin_constantinople_653_place',
+  name: 'Constantinople',
+  from: '0653',
+  to: '0653',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  routeKind: 'site',
+  summary: 'In 653 Pope Martin I was arrested and carried off to Constantinople.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: martinConstantinople653.sources,
+};
+
+const roundNinetySix: EraEpisode = {
+  id: 'martin-constantinople-653',
+  title: 'Martin is taken to Constantinople',
+  monthLabel: 'Year 653',
+  events: [martinConstantinople653],
+  lines: [martinConstantinople653Place],
+  figures: [martinI],
+  links: [{ lineId: 'martin_constantinople_653_place', eventId: 'martin_constantinople_653', at: 0 }],
+};
+
+const roundNinetySeven: EraEpisode = {
+  id: 'leo-iconoclasm-815',
+  title: 'Leo V revives Iconoclasm',
+  monthLabel: 'Year 815',
+  events: [leoIconoclasm815],
+  lines: [],
+  figures: [leoV],
+  links: [],
+};
+
+const photiusPatriarch858Place: EraLine = {
+  id: 'photius_patriarch_858_place',
+  name: 'Constantinople',
+  from: '0858',
+  to: '0858',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  routeKind: 'site',
+  summary: 'In 858 Photius was named patriarch of Constantinople.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: photiusPatriarch858.sources,
+};
+
+const roundNinetyEight: EraEpisode = {
+  id: 'photius-patriarch-858',
+  title: 'Photius becomes patriarch',
+  monthLabel: 'Year 858',
+  events: [photiusPatriarch858],
+  lines: [photiusPatriarch858Place],
+  figures: [photius],
+  links: [{ lineId: 'photius_patriarch_858_place', eventId: 'photius_patriarch_858', at: 0 }],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty, roundEightyOne, roundEightyTwo, roundEightyThree, roundEightyFour, roundEightyFive, roundEightySix, roundEightySeven, roundEightyEight, roundEightyNine, roundNinety, roundNinetyOne, roundNinetyTwo, roundNinetyThree, roundNinetyFour, roundNinetyFive] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty, roundEightyOne, roundEightyTwo, roundEightyThree, roundEightyFour, roundEightyFive, roundEightySix, roundEightySeven, roundEightyEight, roundEightyNine, roundNinety, roundNinetyOne, roundNinetyTwo, roundNinetyThree, roundNinetyFour, roundNinetyFive, roundNinetySix, roundNinetySeven, roundNinetyEight] as EraEpisode[],
 };

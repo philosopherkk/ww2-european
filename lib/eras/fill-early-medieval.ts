@@ -5559,3 +5559,138 @@ export const asparukh: EraFigure = {
     },
   ],
 };
+
+export const martinConstantinople653: EraEvent = {
+  id: 'martin_constantinople_653',
+  date: '0653',
+  precision: 'year',
+  title: 'Pope Martin is carried to Constantinople',
+  kind: 'diplomacy',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire'],
+  figures: ['martin_i'],
+  note: 'The biography dates the arrest to 17 June 653 in the Lateran at Rome, then a voyage by way of Naxos, and arrival at Constantinople on 17 September 653, with a later banishment to Cherson. The chronology, under 653, says the exarch of Ravenna arrests Pope Martin I for his condemnation of Monothelitism and sends him to Constantinople, where he dies in exile in 655. The June and September days, the Lateran, Rome, Naxos, Ravenna, Cherson, and the death in 655 stay out of the year, which keeps the arrest, the condemnation, and Constantinople.',
+  mapNote: 'Constantinople, the city to which Pope Martin I was carried after his arrest in 653.',
+  story: {
+    cause: 'A pope had defied the court over a doctrine.',
+    what: 'In 653 soldiers seized him and took him east.',
+    consequence: 'His captivity then lay in the imperial capital.',
+  },
+  levels: {
+    primary: {
+      cause: 'Pope Martin I had condemned Monothelitism, and that stand brought the imperial government to seize him.',
+      what: 'In 653 Martin was arrested for his condemnation of Monothelitism and was carried off to Constantinople.',
+      consequence: 'The pope’s person was then in Constantinople, the city to which the arrest had sent him.',
+    },
+    secondary: {
+      cause: 'A public condemnation is not a private letter. Pope Martin I had condemned Monothelitism, and the imperial government treated that condemnation as a reason to take the man himself. A court that will not live with such a censure does not leave the speaker where he spoke. The seizure belongs to that quarrel. No province had to fall before the year makes sense. The cause is a pope’s condemnation, and an empire ready to answer it by laying hands on the pope.',
+      what: 'The year 653 is when the answer came. Martin was arrested because he had condemned Monothelitism, and he was carried off to Constantinople. The deed is a removal, not a fight outside a wall and not a crowning. The imperial city received a pope who had been taken from his church. What the year contains is that arrest and that journey’s end, with the condemnation as the charge that travelled with him.',
+      consequence: 'Once the journey was finished, the pope was in Constantinople rather than in the church where he had spoken. The capital held the man the government had seized. Monothelitism stayed the charge attached to a captive in the imperial city. The result of 653 is that change of place: a pope removed, and Constantinople the city of his captivity. Debate at a distance had become custody in the capital.',
+    },
+    university: {
+      cause: 'Resistance by a pope to an imperial teaching is a political fact as well as a matter of doctrine. Pope Martin I had condemned Monothelitism, and a condemnation issued in his name is a public act the court cannot pretend not to have heard. The cause of 653 is that act and the decision to answer it by force against the man, rather than by another letter. No lost province is required to explain the seizure. A doctrine, a pope, and a government that chose arrest over further argument are enough. The year opens on that choice.',
+      what: 'What followed was custody, not a campaign. In 653 Martin was arrested for the condemnation and carried to Constantinople. The action has no siege train and no slain king. It is the transfer of a bishop from the church that had heard his censure into the city that governed the empire. Constantinople is the destination the year will bear. The charge that travels with him is Monothelitism, already condemned by him and now the reason he is a prisoner. The event is that arrest and that arrival.',
+      consequence: 'The institutional result is a pope held in the imperial capital. Constantinople, not the church of the condemnation, was where Martin’s person stood after 653. A see can be argued with from a distance. A bishop who has been carried to the capital is no longer only a writer of censures. He is a prisoner of the government he defied. Later exile and later death are another season. What this year settled is the arrest, the journey, and the city that received him.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Pope_Martin_I', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const leoIconoclasm815: EraEvent = {
+  id: 'leo_iconoclasm_815',
+  date: '0815',
+  precision: 'year',
+  title: 'Leo V revives Iconoclasm',
+  kind: 'diplomacy',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire'],
+  figures: ['leo_v'],
+  note: 'The iconoclasm page says Emperor Leo V the Armenian instituted a second period of Iconoclasm in 815, and that a synod in the Hagia Sophia rendered the revival official. The chronology says that under Emperor Leo V (the Armenian) the Council of St. Sophia revives Iconoclasm in the Byzantine Church. The second period, the word official, and the two church names stay out of the retelling. The year, the emperor, and the council’s revival are what the year keeps. The church names are not the same string, and Constantinople is not in the chronology sentence, so no point is marked.',
+  mapNote: 'Leo V revived Iconoclasm in 815 through a council of the Byzantine Church.',
+  story: {
+    cause: 'Pictures of the holy had crept back into worship.',
+    what: 'The Armenian emperor forbade them again that year.',
+    consequence: 'A council then set the prohibition down as law.',
+  },
+  levels: {
+    primary: {
+      cause: 'Leo V, called the Armenian, held the Byzantine throne and turned again against the veneration of icons.',
+      what: 'In 815 he revived Iconoclasm. A council of the Byzantine Church enacted that revival.',
+      consequence: 'Iconoclasm was again the rule of the Byzantine Church. Leo V was the emperor of that revival.',
+    },
+    secondary: {
+      cause: 'The veneration of icons had returned to Byzantine churches, and an emperor who rejects that veneration must say so in public. Leo V, the Armenian, was the emperor on the throne in 815. The cause of the year is his decision to revive Iconoclasm, the ban on holy images. No foreign army has to be named before the purpose is clear. A ruler, a church, and a policy of images are what opened the year.',
+      what: 'The revival was the work of a council. In 815 Leo V brought Iconoclasm back as the rule of the Byzantine Church. The action is an ecclesiastical decision under an emperor, not a sack and not a change of dynasty. The council is the instrument. The policy is the ban on icons. What the year contains is that return of Iconoclasm.',
+      consequence: 'After the council, Iconoclasm again governed images in the Byzantine Church. Leo V’s name stays tied to 815 because the revival is his. Churches that had kept icons were again under a ban the emperor had restored. Later emperors could loosen or tighten that ban. The result that belongs with this year is the revival itself, under Leo V the Armenian.',
+    },
+    university: {
+      cause: 'Imperial religious policy in Byzantium was never only a matter of private taste. Images in churches had become a public question, and an emperor could forbid them again. Leo V the Armenian revived Iconoclasm in 815. The cause kept here is that decision by the reigning emperor, not a catalogue of earlier defeats. A throne, a ban on icons, and a year in which the ban was renewed are enough to open the story. The church would have to speak for the renewal to bind the clergy.',
+      what: 'The speaking was a council. In 815 a council under Leo V revived Iconoclasm in the Byzantine Church. The ban returned as a rule, not as a rumour in the palace. No city wall was stormed. The deed is the council’s act and the emperor’s policy joined in the same year. Icons, which had been venerated, were again the object of a prohibition. Leo V is the emperor of that prohibition. The council is the body that carried it.',
+      consequence: 'The church’s rule on images had changed back. Iconoclasm, revived in 815, stood as the position under Leo V the Armenian. A policy that had lapsed was again the law of worship the emperor would own. Later reigns could restore the icons, and some did. Those restorations are another chapter. What 815 settled is the renewed ban, the council that carried it, and the emperor whose name the renewal carries.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Byzantine_Iconoclasm', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const leoV: EraFigure = {
+  id: 'leo_v',
+  name: 'Leo V',
+  role: 'ruler',
+  country: 'Byzantine Empire',
+  allegiance: 'Byzantine Empire',
+  note: 'Both reports call him Leo V the Armenian, or Leo V (the Armenian), and both place a revival of Iconoclasm in 815 under a council. The life keeps that name, that year, and that revival. The church’s two English names stay out of the life.',
+  bio: {
+    primary: 'Leo V, called the Armenian, was the Byzantine emperor who revived Iconoclasm in 815 and had a council enact that ban.',
+    secondary: 'Leo V the Armenian is the emperor whose name belongs with the revival of Iconoclasm in 815. He held the Byzantine throne and turned the church back against the veneration of icons. A council carried the revival. The life is that policy and that year. He is not remembered here for a birth, a battle, or a later death. The ban on images, restored under his authority, is the whole of the biography these reports will support.',
+    university: 'Leo V stands as the Armenian emperor of Byzantium who, in 815, revived Iconoclasm. The life does not need a childhood or a catalogue of wars. It keeps the ruler who brought back the ban on icons and the council that carried the revival in the Byzantine Church. Images in worship were again forbidden under his authority. Later restorations of those images belong to other reigns. What remains is the emperor, the year, the ban, and the council that made the ban the church’s rule.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Byzantine_Iconoclasm', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const photiusPatriarch858: EraEvent = {
+  id: 'photius_patriarch_858',
+  date: '0858',
+  precision: 'year',
+  title: 'Photius is named patriarch of Constantinople',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Byzantine Empire'],
+  figures: ['photius'],
+  note: 'The patriarchal page says that in 858 Photius, still a layman, was appointed to replace Ignatius, and that he was Ecumenical Patriarch of Constantinople from 858 to 867 and again from 877 to 886. The chronology, in the entry headed 858, says Photius is named patriarch of Constantinople, replacing Ignatius. The lay status, the later term, and the name Ignatius stay out of the year, which keeps the appointment, the city, and 858. The page also spells him Photios. The retelling keeps Photius.',
+  mapNote: 'Constantinople, where Photius was named patriarch in 858.',
+  story: {
+    cause: 'The great church of the capital lacked a named head.',
+    what: 'A new man was given that chair during the year.',
+    consequence: 'Worship in the city then answered to its new head.',
+  },
+  levels: {
+    primary: {
+      cause: 'Constantinople’s patriarchal see was the office to be filled, and 858 was the year a new holder was named.',
+      what: 'Photius was named patriarch of Constantinople. The appointment put him in that see in the imperial city.',
+      consequence: 'From 858 the patriarch of Constantinople was Photius. The capital’s church had its new holder.',
+    },
+    secondary: {
+      cause: 'A patriarchal see cannot sit without a name if the capital’s church is to have a voice. Constantinople was that capital, and the office was the patriarch’s. The year 858 is when a new holder was given to the see. No army is required to explain the choice. A church in the imperial city needed a patriarch, and the man chosen for the office was Photius. The cause is that need and that naming.',
+      what: 'The appointment itself is the action. Photius was named patriarch of Constantinople in 858. He did not win a field and he did not found a city. He received the patriarchal office in the city where that office sat. The deed is an installation. The year does not blur into a long reign told battle by battle. It is the moment the see and the man were joined.',
+      consequence: 'Constantinople thereafter had Photius as patriarch. The church of the capital could name its holder, and the holder was the man appointed in 858. Later quarrels about his right to the see are another season. What this year leaves is the appointment itself: Photius in the patriarchal office, and Constantinople the city of that office. A see that had wanted a name now had one.',
+    },
+    university: {
+      cause: 'Church order in the imperial capital runs through the patriarchal see, and a see without a named holder is an office in suspense. Constantinople was the city of that see. The cause of 858 is the decision to fill it. Photius is the man the appointment names. No frontier had to move before the purpose was plain. A capital church, a title awaiting a name, and a year in which a patriarch was designated are the whole of the cause. The political life of the court can be told elsewhere. This year begins with the office.',
+      what: 'What occurred was a naming, not a siege and not a crowning of an emperor. In 858 Photius was appointed patriarch of Constantinople. The action places a man in the highest church office of the imperial city. Doctrine, ceremony, and the patriarch’s name collected on him. No other capital is in question. This is an installation inside the eastern empire. The city is Constantinople. The office is the patriarchate. The man is Photius. The year is 858.',
+      consequence: 'The patriarchate Photius now headed had a fixed person. Constantinople was the city of the see, and the man installed in 858 is the man the office carried. Subsequent holders and subsequent condemnations are possible only because an appointment had first been made. The result is institutional and geographic at once: a patriarch, a capital church, and a year that joined them. What remains after the naming is Photius in that see.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Photios_I_of_Constantinople', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
