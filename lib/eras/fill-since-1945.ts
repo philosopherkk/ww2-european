@@ -5559,6 +5559,175 @@ export const haiderAlAbadi: EraFigure = {
   sources: mosul2017.sources,
 };
 
+export const soleimani2020: EraEvent = {
+  id: 'soleimani_2020',
+  date: '2020-01-03',
+  precision: 'day',
+  title: 'A US strike kills Qasem Soleimani',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['United States', 'Iran', 'Iraq'],
+  figures: ['qasem_soleimani', 'donald_trump'],
+  note: 'Wikipedia calls him an Iranian major general and commander of the Quds Force, and dates the drone strike to 3 January 2020 near Baghdad International Airport, ordered by President Donald Trump. The BBC, dated 3 January 2020, says he was head of the Quds Force and was killed at Baghdad airport early that Friday in a strike ordered by the same president. Abu Mahdi al-Muhandis is named among the dead on both pages, but the counts of the dead are not the same, so no figure is used and no life is added for him.',
+  mapNote: 'Baghdad, where a United States drone strike killed Qasem Soleimani at the airport on 3 January 2020.',
+  story: {
+    cause: 'Soleimani commanded Iran’s Quds Force outside the country.',
+    what: 'A US drone killed him at Baghdad airport on 3 January 2020.',
+    consequence: 'Iran lost the general who had led that force.',
+  },
+  levels: {
+    primary: {
+      cause: 'Qasem Soleimani was an Iranian major general who directed the Quds Force and its operations across the Middle East.',
+      what: 'On 3 January 2020 President Donald Trump ordered an American strike that killed him near Baghdad International Airport.',
+      consequence: 'With Soleimani dead, the Quds Force no longer had the commander who had directed it.',
+    },
+    secondary: {
+      cause: 'The killing belongs to a post he already held and to a clash in the Iraqi capital a few days earlier. Soleimani ran the Quds Force, the formation through which Tehran managed fighters and partners beyond Iran. Protesters had just assaulted the United States embassy in Baghdad. American officials said he had approved that assault and was arranging further attacks on diplomats and troops.',
+      what: 'The calendar day is 3 January 2020. A drone sent by the United States hit him as he left Baghdad airport, early in the morning. Donald Trump, the president, had given the order. The weapon was an air strike, and the place was the airport of the Iraqi capital, not a battlefield inland. The man the strike was built to reach was Soleimani.',
+      consequence: 'The general who had led the Quds Force was dead on the airport road. Iran no longer had that officer to direct its wars beyond the frontier. The presidency in Washington had ordered the blow, and the body was in Iraq. No successor was named in the same hour. The morning’s change was the loss of Soleimani, not a treaty and not a captured city.',
+    },
+    university: {
+      cause: 'Nothing in a single dawn explains the aircraft over Baghdad. Soleimani was a major general of Iran and the head of the Quds Force, the Revolutionary Guards’ arm for work beyond the frontier. In the days before he died, armed protesters attacked the United States embassy in the Iraqi capital. Officials in Washington said he had approved that attack and was preparing more against American diplomats and soldiers. The embassy fight, and the command he held, are why a president moved from argument to a killing.',
+      what: 'On 3 January 2020 the order became a drone strike. President Donald Trump sent it, and the weapon found Soleimani near Baghdad International Airport while he was at the airport. The United States called the act a defensive blow against a man it said was planning further attacks. Iran received it as the killing of the general who had run the Quds Force. The hour was early. The ground was the airport road, inside Iraq, and the person dead at the centre of the report was Soleimani.',
+      consequence: 'The Quds Force did not keep its commander. Soleimani’s death removed the officer who had personified Iran’s expeditions in the region, and it did so by an American weapon ordered from the presidency. Later argument about how firm the warning of another attack had been does not restore him. No ceasefire and no exchange of prisoners belongs to that morning. The result of 3 January 2020 is that the general was dead, and that the president of the United States had ordered the strike that killed him.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Assassination_of_Qasem_Soleimani',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.bbc.com/news/world-middle-east-50979463',
+      publisher: 'BBC',
+    },
+  ],
+};
+
+export const qasemSoleimani: EraFigure = {
+  id: 'qasem_soleimani',
+  name: 'Qasem Soleimani',
+  role: 'general',
+  country: 'Iran',
+  allegiance: 'Iran',
+  note: 'Both pages say he commanded the Quds Force and was killed at Baghdad airport on 3 January 2020 by a United States strike ordered by President Donald Trump. The BBC calls him head of that force. Wikipedia calls him its commander and an Iranian major general. The life is that command and that death.',
+  bio: {
+    primary: 'Qasem Soleimani commanded Iran’s Quds Force until a United States drone strike killed him at Baghdad airport on 3 January 2020.',
+    secondary: 'Qasem Soleimani was the Iranian general who led the Quds Force, the formation that carried Tehran’s military work beyond Iran. On 3 January 2020 a drone strike ordered by the American president killed him at Baghdad airport. Officials in Washington said he had approved an attack on their embassy there. The biography of that morning is the commander who died, not a history of every earlier campaign he had run.',
+    university: 'Soleimani’s part in the Baghdad morning is the command he held and the death that closed it. He was an Iranian major general, head of the Quds Force in the Revolutionary Guards, and the officer through whom Iran conducted operations outside its borders. On 3 January 2020 a United States drone, ordered by President Donald Trump, killed him near Baghdad International Airport. American officials had said he approved the assault on their embassy in the Iraqi capital and was preparing further attacks. The life dated to that day is the general who led the Quds Force, and who died at the airport because the president had ordered the strike.',
+  },
+  sources: soleimani2020.sources,
+};
+
+export const donaldTrump: EraFigure = {
+  id: 'donald_trump',
+  name: 'Donald Trump',
+  role: 'president',
+  country: 'United States',
+  allegiance: 'United States',
+  note: 'Both pages say that on 3 January 2020 he ordered the strike that killed Qasem Soleimani at Baghdad airport. The life is that order. A remark that the general was responsible for the deaths of millions of people is on the BBC page only and is not used.',
+  bio: {
+    primary: 'On 3 January 2020 Donald Trump, president of the United States, ordered the drone strike that killed Qasem Soleimani at Baghdad airport.',
+    secondary: 'Donald Trump was the American president who gave the order for the January killing. On 3 January 2020 he directed the armed forces to strike Qasem Soleimani, the Iranian general who commanded the Quds Force, as that general left Baghdad airport. Officials presented the blow as protection for American personnel after the embassy in the Iraqi capital had been attacked, and they said Soleimani had approved that attack. The act that belongs to Trump on this date is the order.',
+    university: 'Trump’s part in the killing at Baghdad is the presidential order, not a plan he drew on the airport road. He was president of the United States, and on 3 January 2020 he directed a drone strike against Qasem Soleimani, commander of Iran’s Quds Force, near the airport of the Iraqi capital. The justification offered in Washington was that the general had approved an assault on the American embassy in Baghdad and was preparing further attacks on diplomats and soldiers. Whatever later argument surrounded the evidence, the act dated to that morning is the order itself. Soleimani died because the president had authorised the strike.',
+  },
+  sources: soleimani2020.sources,
+};
+
+export const madrid2004: EraEvent = {
+  id: 'madrid_2004',
+  date: '2004-03-11',
+  precision: 'day',
+  title: 'Bombs explode on Madrid trains',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Spain'],
+  figures: [],
+  note: 'Wikipedia gives 193 dead and about 2,500 injured. The BBC report of the morning says at least 170 dead and 500 injured, and a later note on the same page says the final figure was 191 dead and at least 1,800 injured. Those figures are not used. The BBC report of the day blames ETA. Wikipedia attributes the bombs to radical Islamists. No commander is agreed for the morning, so no life is added. Santa Eugenia and El Pozo are named on the BBC page. The blasts were near-simultaneous, so the pin is Madrid rather than a route from station to station.',
+  mapNote: 'Madrid, where bombs exploded on commuter trains during the morning rush on 11 March 2004, including at Atocha station.',
+  story: {
+    cause: 'Morning trains were carrying commuters into the city of Madrid.',
+    what: 'On 11 March 2004 bombs exploded on those trains.',
+    consequence: 'Passengers were killed, and many more were hurt.',
+  },
+  levels: {
+    primary: {
+      cause: 'Commuters filled Madrid’s trains as the morning rush carried them towards the Spanish capital.',
+      what: 'On 11 March 2004 near-simultaneous bombs tore through trains in Madrid, including a train at Atocha station.',
+      consequence: 'People aboard were killed and many more were injured, three days before Spain’s general election.',
+    },
+    secondary: {
+      cause: 'The explosions belong to a weekday journey, not to a march on the capital. Madrid’s commuter trains were already busy, taking people in for the working morning. A general election stood three days ahead, so the same carriages held an electorate as well as a crowd of workers. The devices were put among those passengers. No fortress was the object. The rail network of the Spanish capital was.',
+      what: '11 March 2004 is the morning. Blasts came within a few minutes of one another and ripped open trains in Madrid. Atocha station, in the centre of the city, was hit, and the attack was aimed at the commuter system rather than at one parcel in a siding. Crews then worked among the wrecked carriages while the city tried to learn how many people had been caught. It was a coordinated bombing of the rush hour.',
+      consequence: 'Death and injury were immediate. Passengers who had boarded for an ordinary day were killed, and many more were wounded. The election, three days off, now followed a morning of bombs in the capital’s stations. Madrid had not been seized by an army. Its trains had been struck, and the people in them were the loss that day produced.',
+    },
+    university: {
+      cause: 'Choosing the commuter railway made the city’s ordinary timetable into a target. On a March morning the trains that feed Madrid were full of people bound for work, and the national vote was only three days away. The public on those carriages was therefore both a workforce and an electorate. Nothing in the plan required a ministry or a barracks. The bombs were for civilians on the move, inside the Spanish capital, in the week when Spain was about to choose a government.',
+      what: 'What the morning of 11 March 2004 contains is a cluster of explosions, almost together, on trains in Madrid. Atocha, the central station, was among the places struck, and other trains on the same commuter approach were struck in that same short span. There was no siege and no duel of armies. Several devices, set to go off nearly at once, turned the rush hour into a massacre of passengers. The shape of the attack is that cluster, falling on people who were only travelling to work.',
+      consequence: 'The stations were left with the dead and the injured, and with a capital that had to stop and count them. The political clock did not stop being an election clock: the vote remained three days away, now shadowed by the bombs. Madrid’s commuter system had been the setting. The result is a city struck in its trains, and a poll that had to be faced after that morning of explosions.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/2004_Madrid_train_bombings',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://news.bbc.co.uk/onthisday/hi/dates/stories/march/11/newsid_4273000/4273817.stm',
+      publisher: 'BBC',
+    },
+  ],
+};
+
+export const karabakh2023: EraEvent = {
+  id: 'karabakh_2023',
+  date: '2023-09',
+  precision: 'month',
+  title: 'Azerbaijan attacks Nagorno-Karabakh',
+  kind: 'invasion',
+  fronts: ['black_sea'],
+  countries: ['Azerbaijan', 'Armenia'],
+  figures: [],
+  note: 'Wikipedia dates the offensive to 19 and 20 September 2023. The BBC report dated 21 September 2023 says the military launched the operation on Tuesday. The numeral 19 is not printed on that BBC page, so the card uses September 2023. Casualty counts differ and are not used. The length of the blockade is ten months on the Wikipedia page and nine months on the BBC page, so no length is used. Ilham Aliyev already has a life for 2020. Wikipedia calls the capital Stepanakert. The BBC calls it Khankendi, known as Stepanakert by Armenians. Only the BBC page equates the two names. A search for Stepanakert returned a town named Khankendi whose place name does not contain Stepanakert, so no coordinate is copied.',
+  mapNote: 'Nagorno-Karabakh, where Azerbaijan opened an offensive in September 2023 and the ethnic Armenian forces then surrendered.',
+  story: {
+    cause: 'Ethnic Armenian forces still held the land of Nagorno-Karabakh.',
+    what: 'In September 2023 Azerbaijan launched an offensive there.',
+    consequence: 'Those forces were told to surrender, and later they did.',
+  },
+  levels: {
+    primary: {
+      cause: 'Nagorno-Karabakh was recognised as part of Azerbaijan, yet ethnic Armenian authorities still held it after the war of 2020.',
+      what: 'In September 2023 Azerbaijan opened a military offensive against those forces and shelled the regional capital.',
+      consequence: 'Baku demanded disarmament and surrender, and the ethnic Armenian forces then agreed to surrender.',
+    },
+    secondary: {
+      cause: 'The enclave had not been quiet. A war in 2020 had left ethnic Armenian authorities in possession, while other governments treated the land as Azerbaijan’s. A blockade had already pinched the roads in. Azerbaijan’s army was the instrument chosen to finish that separation, rather than another round of talks alone. The people in the mountains were the population the offensive would fall on.',
+      what: 'September 2023 is the month the guns opened. Azerbaijan sent its forces against the ethnic Armenian hold on Nagorno-Karabakh and called the move an anti-terror operation. Shells hit the regional capital. The demand that travelled with the troops was blunt: disarm, give up, and dissolve the authority that had governed the enclave. The fighting was a short offensive, not a season-long siege.',
+      consequence: 'The ethnic Armenian forces did not keep the enclave. They agreed to surrender, and a ceasefire recorded that giving up. The blockade and the guns had done what talks had not: the breakaway authority was no longer the power on the ground. What September changed was possession of Nagorno-Karabakh.',
+    },
+    university: {
+      cause: 'The quarrel was older than the September guns. Nagorno-Karabakh was internationally Azerbaijan’s, and it was also a district ethnic Armenians had governed for themselves since the wars that followed the Soviet collapse, including the war of 2020. A blockade had cut the enclave’s ordinary link with Armenia before the new offensive began. Baku’s choice was soldiers, presented as a local operation against an authority it called illegal. The cause is that unfinished separation, and the decision to end it by force.',
+      what: 'In September 2023 the Azerbaijani army attacked. The offensive ran against ethnic Armenian forces in the enclave, and the regional capital was shelled while the troops moved. Baku’s ministry told those forces to disarm and to dissolve. It was not a raid on a border post. It was an operation aimed at the whole breakaway hold, brief rather than a long campaign. The capital’s streets were part of the ground that came under fire.',
+      consequence: 'Surrender followed the offensive. The ethnic Armenian forces agreed to give up, and a ceasefire put that agreement in writing. Civilians began to leave the enclave once that surrender was known. What remains is the political result: the breakaway authority surrendered after the guns of September, and the enclave was no longer in its hands. That was the close of the breakaway government in the mountains.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/2023_Azerbaijani_offensive_in_Nagorno-Karabakh',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.bbc.com/news/world-europe-66863702',
+      publisher: 'BBC',
+    },
+    {
+      url: 'https://www.bbc.com/news/world-europe-66851975',
+      publisher: 'BBC',
+    },
+  ],
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -7199,6 +7368,40 @@ const mosul2017PlaceLinks: EraLink[] = [
   { lineId: 'mosul_2017_place', eventId: 'mosul_2017', at: 0 },
 ];
 
+const baghdad2020Place: EraLine = {
+  id: 'baghdad_2020_place',
+  name: 'Baghdad',
+  from: '2020-01-03',
+  to: '2020-01-03',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'On 3 January 2020 a United States drone strike killed Qasem Soleimani at Baghdad airport.',
+  waypoints: [{ name: 'Baghdad', lat: 33.3061701, lng: 44.3872213 }],
+  sources: soleimani2020.sources,
+};
+
+const baghdad2020PlaceLinks: EraLink[] = [
+  { lineId: 'baghdad_2020_place', eventId: 'soleimani_2020', at: 0 },
+];
+
+const madrid2004Place: EraLine = {
+  id: 'madrid_2004_place',
+  name: 'Madrid',
+  from: '2004-03-11',
+  to: '2004-03-11',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Bombers',
+  summary: 'On 11 March 2004 bombs exploded on commuter trains in Madrid, including at Atocha station.',
+  waypoints: [{ name: 'Madrid', lat: 40.4167820, lng: -3.7035070 }],
+  sources: madrid2004.sources,
+};
+
+const madrid2004PlaceLinks: EraLink[] = [
+  { lineId: 'madrid_2004_place', eventId: 'madrid_2004', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -7267,6 +7470,8 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   halabja1988Place,
   knin1995Place,
   mosul2017Place,
+  baghdad2020Place,
+  madrid2004Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -7336,6 +7541,8 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...halabja1988PlaceLinks,
   ...knin1995PlaceLinks,
   ...mosul2017PlaceLinks,
+  ...baghdad2020PlaceLinks,
+  ...madrid2004PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
