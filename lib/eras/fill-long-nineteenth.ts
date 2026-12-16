@@ -7861,3 +7861,155 @@ export const landshut1809Place: EraLine = {
 export const landshut1809Links: EraLink[] = [
   { lineId: 'landshut_1809_place', eventId: 'landshut_1809', at: 0 },
 ];
+export const aboukir1799: EraEvent = {
+  id: 'aboukir_1799',
+  date: '1799-07-25',
+  precision: 'day',
+  title: 'Battle of Aboukir',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['France', 'Turkey'],
+  figures: ['napoleon_bonaparte'],
+  note: 'Wikipedia dates the battle 25 July 1799 and calls the place Abukir, also Aboukir. It names an Ottoman army under Mustafa Pasha and says that army was annihilated. The 1911 French Revolutionary Wars article dates Napoleon’s victory at Aboukir on 25 July 1799 and calls the enemy a Turkish army that had landed there. Mustafa Pasha’s name, the spelling Abu Qir, and the strengths are not in both accounts, so they are omitted. Napoleon already has a life.',
+  mapNote: 'Aboukir, where Napoleon destroyed a Turkish army that had landed there on 25 July 1799.',
+  story: {
+    cause: 'Napoleon came back to Egypt and found a Turkish army at Aboukir.',
+    what: 'On 25 July 1799 his soldiers destroyed that army.',
+    consequence: 'The force that had landed at Aboukir was wiped out.',
+  },
+  levels: {
+    primary: {
+      cause: 'Once the Syrian enterprise was given up, Napoleon led the Army of the Orient back to the Egyptian shore. A Turkish force had already come ashore at Aboukir and blocked him.',
+      what: 'The clash on 25 July 1799 broke the Turkish stand. Napoleon’s soldiers overran the men who had disembarked and ended their hold on Aboukir.',
+      consequence: 'Aboukir closed as a French success. The Turkish body that had landed there was destroyed and could not keep the landing.',
+    },
+    secondary: {
+      cause: 'Syria lay behind him when the French commander turned his host back along the Egyptian coast. Aboukir was occupied. A Turkish army had landed there so that French control of Egypt could be challenged at the landing itself. He accepted battle on that ground rather than slip inland past the newcomers. The opening was that decision, inside a war already under way, and not a quarrel invented for the morning of 25 July.',
+      what: 'Fighting on 25 July 1799 went against the men who had just left their ships. Pressure from Napoleon continued until the Turkish formation at Aboukir collapsed, and the date closed with that formation destroyed. No battalion roll is stored, and no clock hour of the first shot is kept. What remains of the day is the overthrow of the landing force and the French possession of the result. The ground that had received those troops did not stay in their hands.',
+      consequence: 'After the firing ended, the Turkish army at Aboukir had been annihilated and the success remained Napoleon’s. His soldiers were the side that had broken the landing. The newcomers did not recover that ground before night. Movement after that date belongs elsewhere. What 25 July 1799 settled is a destroyed Turkish army and a French victory at the place where those men had landed.',
+    },
+    university: {
+      cause: 'Abandonment of the Syrian enterprise brought Napoleon and the Army of the Orient onto Egyptian soil again in the summer of 1799. A Turkish army, carried by sea, had already established itself at Aboukir and meant to contest French occupation from that landing. Choosing to engage there, rather than to pass the landing and seek another road, is the decision that produced the action of 25 July. No separate conflict was opened that morning. France was already fighting in Egypt, and the Turkish disembarkation was an effort to expel that occupation. The two hosts met because one had returned from the north and the other had only just stepped ashore.',
+      what: 'The labour of 25 July 1799 was the extinction of the Turkish army at Aboukir. Napoleon sent his soldiers against the men who had landed, and the defence could not keep its footing once the attack had been pressed home. He remained the general named for the side that prevailed. Particular companies and any tally of the fallen stay out of the account. The work preserved is the destruction of that landed force and the French retention of the field through the day. A landing occupied by newcomers became ground they no longer held.',
+      consequence: 'Victory at Aboukir left the Turkish army destroyed and Napoleon’s host the side still in possession when the fighting stopped. The men who had tried to bar the French return did not remain on the ground they had taken from the sea. What 25 July 1799 keeps is the failure of that landing and the French success at Aboukir. An attempt to throw the occupation out had become a lost field on the Egyptian coast.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Abukir_(1799)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const calatafimi1860: EraEvent = {
+  id: 'calatafimi_1860',
+  date: '1860-05-15',
+  precision: 'day',
+  title: 'Battle of Calatafimi',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Italy', 'Naples'],
+  figures: ['giuseppe_garibaldi'],
+  note: 'Wikipedia dates the battle 15 May 1860 at Calatafimi in Sicily, names Giuseppe Garibaldi, and says his men had landed at Marsala four days earlier. It calls the opponents troops of the Kingdom of the Two Sicilies. The 1911 life of Garibaldi says he sailed on 5 May 1860, landed at Marsala on 11 May, and that the Neapolitan troops were routed at Calatafimi on 15 May. The landing day is 11 May in that life and four days before the battle on the Wikipedia page, so the march opens in May. Redshirts and the strengths are not in the 1911 sentence, so they are omitted.',
+  mapNote: 'Marsala, where Garibaldi’s men landed in May 1860, and Calatafimi, where they routed the Neapolitan troops on 15 May.',
+  story: {
+    cause: 'Giuseppe Garibaldi’s men landed at Marsala and went on to Calatafimi.',
+    what: 'On 15 May 1860 they routed the Neapolitan troops there.',
+    consequence: 'The Neapolitan force at Calatafimi did not hold the field.',
+  },
+  levels: {
+    primary: {
+      cause: 'In May 1860 Giuseppe Garibaldi brought his men ashore at Marsala, in Sicily, and took the road that led to Calatafimi.',
+      what: 'The action on 15 May went to Garibaldi. His men beat the Neapolitan troops posted at Calatafimi and drove them from that ground.',
+      consequence: 'Calatafimi ended as his success. The Neapolitan body that had tried to stop the march did not keep the place.',
+    },
+    secondary: {
+      cause: 'The crossing from the mainland had already put Giuseppe Garibaldi’s men on Sicilian soil at Marsala when May 1860 turned them inland. Calatafimi lay on the road they followed. Neapolitan troops were drawn up there to bar the way. He chose to meet that body rather than halt short of contact. The collision was a set fight between the men who had just landed and the troops sent to stop them, not a lost patrol on an empty lane. Arrival before a posted enemy is what opened the day.',
+      what: 'Combat on 15 May 1860 occupied the ground at Calatafimi. Garibaldi’s men attacked the Neapolitan position and carried the contest through. The opposing troops did not keep the advantage once his line had pressed home. No list of companies is copied, and no hour of the first shot is stored. The course of that May date is the men’s success and the failure of the Neapolitan stand on the road from Marsala.',
+      consequence: 'When the firing closed, the Neapolitan troops had been routed and the result at Calatafimi stayed with Garibaldi. His men were the side that won. The men who had tried to block the road did not retake the field that day. Later miles of the expedition belong to other dates. What 15 May 1860 settled is a Neapolitan defeat at Calatafimi after the landing at Marsala, and a march that the opposing force could not halt.',
+    },
+    university: {
+      cause: 'Sicily in May 1860 set Giuseppe Garibaldi’s men, freshly landed at Marsala, against Neapolitan troops gathered at Calatafimi. Accepting battle at that town, rather than refusing the ground or slipping around it, is the choice that produced the engagement of 15 May. No separate war was declared for the morning. The expedition already committed to the island simply fought where the road from the landing had brought it. The wider contest on Sicily was already open. This meeting did not invent a new one.',
+      what: 'The business at Calatafimi on 15 May 1860 was a fight the men won. Garibaldi sent his men against the Neapolitan post, and the defence could not keep the ground once the attack had been driven in. He remained the commander named for the winning side. Particular battalions and any count of the wounded stay out. The labour preserved is the rout of that Neapolitan force and the men’s hold on the result through the day. A posted stand on the inland road became a field the defenders no longer owned.',
+      consequence: 'Success at Calatafimi left Garibaldi’s men the side that had won, and it cost the Neapolitan troops the stand they had made after his landing at Marsala. The men who had tried to bar the way did not remain in possession when the firing stopped. A longer advance belongs to later days. The consequence kept for 15 May 1860 is the men’s victory at Calatafimi and the failure of that Neapolitan defence. The fight turned a blocking position into a lost field in Sicily.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Calatafimi', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Garibaldi,_Giuseppe', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const giuseppeGaribaldi: EraFigure = {
+  id: 'giuseppe_garibaldi',
+  name: 'Giuseppe Garibaldi',
+  role: 'commander',
+  country: 'Italy',
+  allegiance: 'Italy',
+  note: 'Wikipedia calls him Giuseppe Garibaldi, the commander whose men landed at Marsala and fought at Calatafimi on 15 May 1860. The 1911 article is headed Garibaldi, Giuseppe, and says the Neapolitan troops were routed at Calatafimi on 15 May after he had landed at Marsala.',
+  bio: {
+    primary: 'Giuseppe Garibaldi commanded the men who landed at Marsala in May 1860 and routed the Neapolitan troops at Calatafimi on 15 May.',
+    secondary: 'Giuseppe Garibaldi directed the men who came ashore at Marsala and fought at Calatafimi on 15 May 1860. His men routed the Neapolitan troops posted on that road in Sicily. The life attached to his name is that landing, that march, and that victory. No personal count of the fallen is stored. What remains is his conduct of the men who beat the Neapolitan force at Calatafimi.',
+    university: 'Garibaldi is the commander whose men landed at Marsala in May 1860 and beat the Neapolitan troops at Calatafimi on 15 May. He had brought those men to Sicily and gave battle at the town rather than refuse the ground. The Neapolitan force did not keep the field once the fighting turned. He remained with the side that won. No table of companies is adopted. What remains is his conduct of the men at Calatafimi, and the rout that closed the fight. The date of that battle is 15 May 1860.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Calatafimi', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Garibaldi,_Giuseppe', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const magdala1868: EraEvent = {
+  id: 'magdala_1868',
+  date: '1868',
+  precision: 'year',
+  title: 'Battle of Magdala',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Britain', 'Abyssinia'],
+  figures: ['robert_napier'],
+  note: 'Wikipedia places the fight at Magdala in April 1868, during the British Expedition to Abyssinia, and names Robert Napier. It says the city was burned. The 1911 Magdala article calls Magdala a stronghold in Abyssinia, the goal of the English Expedition of 1868, and says the rock was burned by order of Sir Robert Napier. Wikipedia names Emperor Tewodros II. The 1911 article names the emperor Theodore. Those names are not the same, so no Abyssinian life was added. The April days, the title Sir, and the distance from the coast are omitted.',
+  mapNote: 'Magdala in Abyssinia, where Robert Napier’s British expedition fought in 1868 and burned the place.',
+  story: {
+    cause: 'Robert Napier led a British expedition to Magdala in Abyssinia.',
+    what: 'In 1868 his force fought there and burned the stronghold.',
+    consequence: 'Magdala did not remain a standing fortress after that burning.',
+  },
+  levels: {
+    primary: {
+      cause: 'A British expedition under Robert Napier was sent to Abyssinia in 1868 and made Magdala, the southern stronghold, its object.',
+      what: 'The struggle that year went to Napier. His soldiers fought at Magdala and afterwards burned the place.',
+      consequence: 'Magdala closed as a British success. The stronghold he had come to take was burned and left ruined.',
+    },
+    secondary: {
+      cause: 'During 1868 Robert Napier had brought a British expedition into Abyssinia and drawn it up against Magdala. That natural stronghold was the goal of the march from the coast. He chose to fight for the place rather than turn aside from it. The collision was a set action at the fortress, not a skirmish of men who had lost the road. Arrival before a defended height is what opened the campaign’s last blow. No fresh quarrel was declared for the season. The expedition simply came to a head at Magdala.',
+      what: 'Fighting in 1868 occupied the approaches of Magdala. Napier’s soldiers attacked the Abyssinian position and carried the contest through. The opposing troops did not keep the advantage once the British line had pressed home. No roll of battalions is copied, and no clock hour of the first shot is kept. The course of the year at that stronghold is the British success, the failure of the defence, and the burning of Magdala after the place had been taken.',
+      consequence: 'When the firing closed, Magdala had been taken and then burned, and the result stayed with the British. Napier’s host was the side that won. The fortress did not remain a standing stronghold once his men had fired it. Later miles back to the coast belong to other dates. What 1868 settled at Magdala is a British victory and a fortress left burned. The expedition that had made the place its goal did not leave it intact.',
+    },
+    university: {
+      cause: 'The Abyssinian operations of 1868 set Robert Napier’s British expedition against the stronghold of Magdala. Accepting battle at that fortress, rather than halting short of contact, is the choice that produced the engagement. No separate conflict was declared for the season. The force already committed to the inland march simply fought where the goal of the expedition stood. The wider quarrel was already open. This meeting did not invent a new one. Magdala was the fortress the column had come to reach, and Napier chose to strike it.',
+      what: 'The business at Magdala in 1868 was a fight the British won and a fortress they then destroyed. Napier sent his men against the defence, and the defenders could not keep the height. He remained the commander named for the winning side. Particular companies and any count of the fallen stay out. The work preserved is the defeat of that defence, the British hold on the result through the year, and the burning of Magdala once the place was in his hands. A defended height became a fortress the defenders no longer owned.',
+      consequence: 'Victory at Magdala left Napier’s expedition the side that had won, and it cost the defenders the fortress they had tried to hold. The men who had barred the way did not remain in possession when the firing stopped. Burning followed the capture, so the fortress itself did not survive the year as a standing place. A return to the coast belongs to later days. The consequence kept for 1868 is the British victory at Magdala and the destruction of that stronghold. The fight turned a fortress into a burned field in Abyssinia.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Magdala', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Magdala', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const robertNapier: EraFigure = {
+  id: 'robert_napier',
+  name: 'Robert Napier',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'Wikipedia calls him Robert Napier, the British commander at Magdala in 1868. The 1911 Magdala article calls him Sir Robert Napier and says the rock was burned by his order. The title Sir is not in the Wikipedia sentence, so the life uses Robert Napier.',
+  bio: {
+    primary: 'Robert Napier commanded the British expedition that fought at Magdala in Abyssinia in 1868 and burned the stronghold.',
+    secondary: 'Robert Napier directed the British force that reached Magdala in Abyssinia during 1868. His soldiers fought there, took the stronghold, and burned it. The life attached to his name is that command and that destruction. No personal count of the fallen is stored. What remains is his conduct of the expedition that burned Magdala.',
+    university: 'Napier is the British commander whose expedition fought at Magdala in 1868 and burned the stronghold. He had brought those soldiers into Abyssinia and gave battle there rather than turn aside. The defence did not keep the place once the fighting turned. He remained with the side that won, and Magdala was burned after the victory. No table of companies is adopted. What remains is his conduct of the British force at Magdala, and the burning that followed the fight. The year of that expedition is 1868.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Magdala', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Magdala', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};

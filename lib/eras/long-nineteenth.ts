@@ -396,6 +396,11 @@ import {
   landshut1809,
   landshut1809Place,
   landshut1809Links,
+  aboukir1799,
+  calatafimi1860,
+  giuseppeGaribaldi,
+  magdala1868,
+  robertNapier,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -1105,6 +1110,16 @@ const round35: EraEpisode = {
   links: [...maida1806Links, ...landshut1809Links],
 };
 
+const round36: EraEpisode = {
+  id: 'long-nineteenth-round36',
+  title: 'Aboukir, Calatafimi, and Magdala',
+  monthLabel: 'July 1799 – 1868',
+  events: [aboukir1799, calatafimi1860, magdala1868],
+  lines: [],
+  figures: [giuseppeGaribaldi, robertNapier],
+  links: [],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30, round31, round32, round33, round34, round35] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30, round31, round32, round33, round34, round35, round36] as EraEpisode[],
 };
