@@ -6101,3 +6101,216 @@ export const LATE_MEDIEVAL_ROUND27_FIGURES: EraFigure[] = [
 export const LATE_MEDIEVAL_ROUND27_LINES: EraLine[] = [laRochelle1372Place];
 
 export const LATE_MEDIEVAL_ROUND27_LINKS: EraLink[] = [...laRochelle1372Links];
+
+const winchelsea1350: EraEvent = {
+  id: 'winchelsea_1350',
+  date: '1350-08-29',
+  precision: 'day',
+  title: 'Battle of Winchelsea',
+  kind: 'battle',
+  fronts: ['british_isles', 'north_sea'],
+  countries: ['England', 'Castile'],
+  figures: ['edward_iii', 'charles_de_la_cerda'],
+  note: 'Wikipedia gives the English 50 ships and the Castilians 47. British Battles gives Edward about 50 and de la Cerda around 30, so no total is stated. British Battles calls him Charles of Spain and Constable of France at the battle. Wikipedia says he was made constable shortly after the fight. Sandwich, as the place the fleet gathered, and an English position off Dungeness, are in the Wikipedia narrative. British Battles has the English lying off Winchelsea while the Castilians passed Dungeness.',
+  mapNote: 'Winchelsea is the English port off which Edward III defeated a Castilian fleet on 29 August 1350.',
+  story: {
+    cause: 'Edward III took an English fleet to sea off Winchelsea.',
+    what: 'On 29 August 1350 he fought Charles de la Cerda’s Castilian ships.',
+    consequence: 'The English fleet won the fight. Cerda’s ships were beaten.',
+  },
+  levels: {
+    primary: {
+      cause: 'King Edward III commanded the English ships gathered off the southern coast. A Castilian fleet under Charles de la Cerda was the enemy he meant to meet.',
+      what: 'The fleets met off Winchelsea on 29 August 1350. Edward’s seamen defeated the Castilian vessels Cerda had brought against them.',
+      consequence: 'England kept the victory at sea. The Castilian fleet did not pass that coast unbeaten.',
+    },
+    secondary: {
+      cause: 'Castilian hulls had been seizing English merchantmen while the French war still depended on the sea. Edward III therefore stood in person with a royal squadron off the southern shore of England. Charles de la Cerda led the Castilian ships the king meant to stop. Winchelsea marked the coastal water where that meeting was chosen. The cause is the decision to intercept Cerda rather than leave the passage unchallenged.',
+      what: 'Contact came on 29 August 1350, off the port of Winchelsea. English and Castilian crews closed and fought afloat. Edward III’s squadron overcame the ships Cerda commanded. The action stayed on the water, and the day ended with the Castilian force beaten.',
+      consequence: 'The English king left the coast with the victory. Cerda’s fleet had failed to carry the day against him. Control of that meeting off Winchelsea passed to England. The Castilian cruise, which had preyed on merchant shipping, was checked in that encounter, and the royal squadron remained the force that had won.',
+    },
+    university: {
+      cause: 'England’s effort in the French war leaned on ships, and Castilian vessels hired into that struggle had been taking English traders at sea. Edward III answered by gathering a fleet and waiting off the southern English coast, near the port of Winchelsea. Opposite him was a Castilian squadron under Charles de la Cerda. The cause of 29 August 1350 is that choice: a king putting his own ships across the path of the Castilian fleet, instead of ignoring the damage those ships had already done to English seaborne trade.',
+      what: 'The meeting was a sea fight off Winchelsea. On 29 August 1350 Edward’s English fleet engaged the Castilian ships Cerda commanded. Boarding and close fighting, rather than a battle on shore, decided the exchange. The English squadron prevailed. The Castilian line was defeated in the same water where it had been met, and the king’s fleet was the one still in possession of the fight when it ended.',
+      consequence: 'Victory off Winchelsea belonged to Edward III. Charles de la Cerda’s Castilian fleet was beaten and did not break the English squadron. The immediate result was naval: a royal fleet had stopped the Castilian force on the southern coast. Merchant losses already suffered were not undone, yet the encounter itself closed as an English success, with Cerda’s ships the ones that failed to win the day.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Winchelsea',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-winchelsea/',
+      publisher: 'British Battles',
+    },
+  ],
+};
+
+const charlesDeLaCerda: EraFigure = {
+  id: 'charles_de_la_cerda',
+  name: 'Charles de la Cerda',
+  role: 'commander',
+  country: 'Castile',
+  allegiance: 'Castile',
+  note: 'British Battles calls him Charles of Spain and Constable of France. Wikipedia names Charles de la Cerda and says he was made constable shortly after the battle. The life keeps the command at Winchelsea.',
+  bio: {
+    primary: 'Charles de la Cerda commanded the Castilian fleet that Edward III defeated off Winchelsea on 29 August 1350.',
+    secondary: 'Cerda led the Castilian squadron which met King Edward III’s English fleet off Winchelsea. The date of that sea fight was 29 August 1350. His ships were the ones the English king defeated. He is the Castilian commander of that losing fleet, off the southern English coast.',
+    university: 'Charles de la Cerda is the Castilian captain whose fleet Edward III beat off Winchelsea. On 29 August 1350 he brought those ships against an English squadron the king commanded in person. The fight was at sea, along the southern coast, and it ended in an English victory. Cerda’s part is the command of the Castilian side that failed to win. What the day gives him is that leadership and that defeat, off the port of Winchelsea.',
+  },
+  sources: winchelsea1350.sources,
+};
+
+const winchelsea1350Place: EraLine = {
+  id: 'winchelsea_1350_place',
+  name: 'Winchelsea',
+  from: '1350-08-29',
+  to: '1350-08-29',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'England',
+  summary: 'On 29 August 1350 Edward III’s English fleet defeated Charles de la Cerda’s Castilian fleet off Winchelsea.',
+  waypoints: [{ name: 'Winchelsea', lat: 50.9243896, lng: 0.7086362 }],
+  sources: winchelsea1350.sources,
+};
+
+const winchelsea1350Links: EraLink[] = [
+  { lineId: 'winchelsea_1350_place', eventId: 'winchelsea_1350', at: 0 },
+];
+
+const kulikovo1380: EraEvent = {
+  id: 'kulikovo_1380',
+  date: '1380-09-08',
+  precision: 'day',
+  title: 'Battle of Kulikovo',
+  kind: 'battle',
+  fronts: ['eastern_europe'],
+  countries: ['Moscow', 'Golden Horde'],
+  figures: ['dmitry_donskoy', 'mamai'],
+  note: 'Wikipedia places the field in present-day Tula Oblast. Encyclopedia.com places it between the Don and the Nepryadva and does not name that oblast. Troop figures differ and are omitted. Wikipedia says Tokhtamysh burned Moscow. Encyclopedia.com says his army pillaged the city. The shared point is that he took Moscow in 1382.',
+  mapNote: 'Kulikovo Field, near the Don, is where Dmitry of Moscow defeated Mamai on 8 September 1380.',
+  story: {
+    cause: 'Mamai brought a Mongol army to the Don. Dmitry, prince of Moscow, faced him.',
+    what: 'On 8 September 1380 they fought at Kulikovo Field. Dmitry’s men won.',
+    consequence: 'Mamai was defeated. Moscow grew stronger, yet Horde rule went on.',
+  },
+  levels: {
+    primary: {
+      cause: 'Prince Dmitry of Moscow went against Mamai, whose Mongol host had come to the Don. The ground of their meeting was Kulikovo Field, beside that river.',
+      what: 'On 8 September 1380 Dmitry’s army defeated Mamai at Kulikovo Field. The victory gave Dmitry the name Donskoy, from the Don.',
+      consequence: 'Moscow’s position grew after the day. Mongol lordship was not finished, and in 1382 Tokhtamysh took the city.',
+    },
+    secondary: {
+      cause: 'Mamai, a Mongol lord, brought an army toward the Don while Moscow was pressing its own claims among the Russian lands. Prince Dmitry chose to meet that host rather than yield the field. Kulikovo Field, near the Don and the Nepryadva, was the place fixed for the clash. The cause is Dmitry’s refusal to leave Mamai unanswered on that river ground.',
+      what: 'The armies met on 8 September 1380. Dmitry’s Muscovite force broke Mamai’s host at Kulikovo Field, and the defeated commander’s men left the ground. From the Don, Dmitry took the byname Donskoy. The fighting itself is that September victory, not a later campaign.',
+      consequence: 'The day strengthened Moscow among the Russian principalities. It did not end Mongol domination. In 1382 Tokhtamysh seized Moscow, and Dmitry had to accept that lord’s authority again. Kulikovo remained a famous win whose political gain did not outlast the Horde’s return.',
+    },
+    university: {
+      cause: 'By 1380 Mamai was the Mongol leader whose army stood near the Don, and Moscow under Prince Dmitry had grown bold enough to face him in the open. Kulikovo Field, set by the Don and the tributary Nepryadva, was where the two hosts would meet. Dmitry’s choice was to fight rather than to pay and withdraw. That decision, and Mamai’s advance to the river, is the cause of the battle on 8 September 1380.',
+      what: 'On that September day the Muscovite army and Mamai’s force fought at Kulikovo Field. Dmitry won. Mamai’s soldiers gave way, and the prince who had beaten them beside the Don became known as Donskoy. The Nepryadva, a tributary of the Don, bordered the same ground. The action is Moscow’s field victory over Mamai’s Mongol command on 8 September 1380. Mamai did not keep the field after the clash.',
+      consequence: 'Kulikovo lifted Moscow’s standing, yet Mongol overlordship survived the victory. In 1382 Tokhtamysh took Moscow, and Dmitry submitted to him. The battle’s fame rests on the defeat of Mamai and on the name Donskoy, not on an end to Horde power. What remained was a prince stronger in reputation, and a city that still had to answer a Mongol lord. The Don victory had clear limits.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Kulikovo',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/donskoy-dmitry-ivanovich',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
+const dmitryDonskoy: EraFigure = {
+  id: 'dmitry_donskoy',
+  name: 'Dmitry Donskoy',
+  role: 'commander',
+  country: 'Moscow',
+  allegiance: 'Moscow',
+  note: 'Wikipedia calls him Grand Prince Dmitry of Moscow and also Dmitri. Encyclopedia.com calls him prince of Moscow and grand prince of Vladimir, and Dmitry Donskoy. The life uses prince of Moscow and Donskoy.',
+  bio: {
+    primary: 'Prince Dmitry of Moscow defeated Mamai at Kulikovo Field on 8 September 1380 and was afterwards called Donskoy.',
+    secondary: 'Dmitry ruled in Moscow when he faced Mamai’s Mongol army beside the Don. On 8 September 1380 he won at Kulikovo Field, and the river gave him the name Donskoy. The victory raised Moscow’s standing and did not end Mongol rule. In 1382 Tokhtamysh took the city, and Dmitry had to accept that lord. The life is the prince who beat Mamai and still lived under the Horde.',
+    university: 'Dmitry, prince of Moscow, is the commander who chose battle with Mamai near the Don. Kulikovo Field, by that river and the Nepryadva, was where his army won on 8 September 1380. The byname Donskoy records the victory. Moscow stood higher among the Russian lands after the day, yet the Horde’s power returned. Tokhtamysh seized Moscow in 1382, and Dmitry submitted. His life in this war is the win over Mamai, the name taken from the Don, and the later submission that showed the victory had not made Moscow free.',
+  },
+  sources: kulikovo1380.sources,
+};
+
+const mamai: EraFigure = {
+  id: 'mamai',
+  name: 'Mamai',
+  role: 'commander',
+  country: 'Golden Horde',
+  allegiance: 'Golden Horde',
+  note: 'Encyclopedia.com calls him Emir Mamai. Wikipedia calls him a Mongol military commander of the Golden Horde and does not use emir in the battle text. Both give him the army Dmitry defeated.',
+  bio: {
+    primary: 'Mamai led the Mongol army that Prince Dmitry of Moscow defeated at Kulikovo Field on 8 September 1380.',
+    secondary: 'Mamai commanded the Mongol host which met Dmitry near the Don. The fight was at Kulikovo Field on 8 September 1380, and his army was beaten. Dmitry’s victory did not finish Mongol lordship. Tokhtamysh later overcame Mamai’s position and, in 1382, took Moscow. The life is the commander who lost at Kulikovo and did not keep the Horde’s hold by that battle.',
+    university: 'Mamai is the Mongol leader whose army Prince Dmitry faced at Kulikovo Field. On 8 September 1380 that host was defeated beside the Don, and the Muscovite prince took the name Donskoy from the victory. Mamai’s defeat on the field did not abolish Mongol power over the Russian lands. Tokhtamysh displaced him and in 1382 seized Moscow, which Dmitry then had to acknowledge. Mamai’s part is the command that lost at Kulikovo, and the collapse of his authority which followed that day.',
+  },
+  sources: kulikovo1380.sources,
+};
+
+const herrings1429: EraEvent = {
+  id: 'herrings_1429',
+  date: '1429-02',
+  precision: 'month',
+  title: 'Battle of the Herrings',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['England', 'France', 'Scotland'],
+  figures: ['john_fastolf'],
+  note: 'British Battles dates the fight 11 February 1429. History of War dates it 12 February 1429. The card keeps February 1429. British Battles names the Comte de Clermont, Sir John Stewart of Darnley, and Dunois. History of War does not name them. British Battles doubts whether the Rouvray of the fight is Rouvray-Saint-Denis. The Earl of Salisbury is named on the British Battles page as the commander whose army was being supplied.',
+  mapNote: 'Rouvray, in France, is where Sir John Fastolf’s convoy of herrings was attacked in February 1429.',
+  story: {
+    cause: 'Sir John Fastolf led an English convoy of herrings toward Orléans.',
+    what: 'In February 1429 French and Scottish troops attacked it at Rouvray.',
+    consequence: 'Fastolf’s men held. The attackers were defeated in France.',
+  },
+  levels: {
+    primary: {
+      cause: 'An English column under Sir John Fastolf was carrying herrings to the army that was attacking Orléans. The road passed Rouvray, in France.',
+      what: 'French and Scottish soldiers struck that convoy at Rouvray in February 1429. Fastolf’s men defended it, and the attack failed.',
+      consequence: 'The English convoy was saved. The French and Scottish assault at Rouvray was beaten off.',
+    },
+    secondary: {
+      cause: 'Orléans was under English attack, and the army there needed supplies. Sir John Fastolf commanded a convoy of herrings sent toward that force. The wagons reached the neighbourhood of Rouvray, a place in France on the way. French troops and a Scottish contingent moved to cut the column off before it could finish the journey.',
+      what: 'In February 1429 the attackers found the convoy at Rouvray. Fastolf kept his men with the wagons and met the assault there. French and Scottish soldiers pressed the column and were thrown back. The fight is that defence of the herring convoy, not a battle inside Orléans itself.',
+      consequence: 'Fastolf’s column survived the attack. The French and Scottish force was defeated at Rouvray, and the herrings were not taken from the English. The supply effort toward the army at Orléans had passed its danger on the road. Rouvray, rather than the city under attack, is where that February clash was decided.',
+    },
+    university: {
+      cause: 'During the English siege of Orléans, supply was as urgent as another assault on the walls. Sir John Fastolf had charge of a convoy carrying herrings for the army engaged there. The route ran by Rouvray in France. A mixed force of French and Scottish soldiers set out to stop those wagons. The cause of the fight is that attempt to cut the food column before it reached the besiegers.',
+      what: 'The clash came in February 1429 at Rouvray. Fastolf’s English soldiers stayed with the convoy and resisted. The French and Scottish attack did not break them. Herrings, the load the wagons carried, give the fight its familiar name. What happened is a successful roadside defence, outside the city of Orléans, by the commander who kept the column from being taken. Rouvray stayed the place of the fight.',
+      consequence: 'The attackers left Rouvray beaten. Fastolf still had the convoy, and the English army before Orléans was not stripped of that cargo by this action. The result is narrower than the later fate of the siege: a February victory on the road, won by an English escort over French and Scottish troops who had tried to seize the herrings and failed. The herrings stayed in English hands.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-the-herrings/',
+      publisher: 'British Battles',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_herrings.html',
+      publisher: 'History of War',
+    },
+  ],
+};
+
+export const LATE_MEDIEVAL_ROUND28_EVENTS: EraEvent[] = [
+  winchelsea1350,
+  kulikovo1380,
+  herrings1429,
+];
+
+export const LATE_MEDIEVAL_ROUND28_FIGURES: EraFigure[] = [
+  charlesDeLaCerda,
+  dmitryDonskoy,
+  mamai,
+];
+
+export const LATE_MEDIEVAL_ROUND28_LINES: EraLine[] = [winchelsea1350Place];
+
+export const LATE_MEDIEVAL_ROUND28_LINKS: EraLink[] = [...winchelsea1350Links];
