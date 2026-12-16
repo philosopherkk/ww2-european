@@ -5396,6 +5396,169 @@ export const rodrigoDuterte: EraFigure = {
   ],
 };
 
+export const halabja1988: EraEvent = {
+  id: 'halabja_1988',
+  date: '1988-03-16',
+  precision: 'day',
+  title: 'Iraq gases Halabja',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Iraq'],
+  figures: ['ali_hassan_al_majid'],
+  note: 'Wikipedia says the city had been captured by Iran two days before the attack, and that Ali Hassan al-Majid led the Anfal campaign during which the gas was used. The BBC anniversary page says Kurdish rebels had taken the town and calls al-Majid directly responsible. The On This Day page says Iranian forces had occupied Halabja. Who held the town, and whether he led the campaign or was directly responsible, are not collapsed into one verb above. Wikipedia’s prose says thousands were killed. The anniversary page says an estimated 5,000. That numeral is not used above. Saddam Hussein already has a life.',
+  mapNote: 'Halabja, the Kurdish town in northern Iraq where Iraqi aircraft dropped poison gas on 16 March 1988.',
+  story: {
+    cause: 'The Iran–Iraq war had reached the Kurdish town of Halabja.',
+    what: 'On 16 March 1988 Iraqi aircraft gassed the town.',
+    consequence: 'Thousands of people in the town were killed.',
+  },
+  levels: {
+    primary: {
+      cause: 'Halabja, a Kurdish town near the Iranian border, had passed out of Baghdad’s hold during the war with Iran.',
+      what: 'On 16 March 1988 Iraqi aircraft dropped poison gas on Halabja and on the people still in its streets.',
+      consequence: 'Thousands of people in the town were killed by that gas, and the raid did not make Halabja quiet.',
+    },
+    secondary: {
+      cause: 'March 1988 brought the long contest between Iraq and Iran to a Kurdish municipality beside the frontier. The place was no longer a district Baghdad administered in peace. Kurdish opponents of the government were inside it, and men from the Iranian army had entered too. Poison, released from aeroplanes, was the reply Iraq chose.',
+      what: 'The raid came on 16 March 1988. Iraqi aeroplanes crossed Halabja and let chemical bombs fall on the houses and the roads. Mustard gas and nerve agents were among the chemicals used in the strike. Civilians who had stayed indoors met the cloud with no shelter that could keep it out.',
+      consequence: 'Deaths in the municipality ran into the thousands. The gas did not hand the streets back as a settled garrison. People who lived through the cloud were left injured, and Halabja remained the place of a chemical assault rather than of a rifle fight alone.',
+    },
+    university: {
+      cause: 'Nothing about a single afternoon explains why bombs of gas fell on this particular municipality. Iraq and Iran had been at war for years, and the front had worked its way to a Kurdish community close to the frontier. Local fighters hostile to the government in Baghdad were there. So were troops who had come across from Iran. The town’s change of hands is the grievance. Chemical weapons were the instrument chosen once that grievance was in place.',
+      what: 'Sixteen March 1988 is the day the instrument was used. Aircraft sent by Iraq passed over the municipality and released chemical munitions onto it. Ordinary rockets and shells had already hit the place before the gas came down. People in the lanes and inside rooms were the ones the cloud reached. The deed is that aerial chemical strike, dated to that March day, and aimed at Halabja itself.',
+      consequence: 'Thousands of people died in Halabja from the gas that fell on them. The raid did not put a calm administration back into the streets, and the wider war continued after the aircraft had gone. What that March day leaves is a Kurdish community struck by poison, and the deaths the cloud caused there. Later arguments about a courtroom do not change the day of the bombing or the town that received it.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Halabja_massacre', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-middle-east-21814734', publisher: 'BBC' },
+    {
+      url: 'https://news.bbc.co.uk/onthisday/hi/dates/stories/march/16/newsid_4304000/4304853.stm',
+      publisher: 'BBC',
+    },
+  ],
+};
+
+export const aliHassanAlMajid: EraFigure = {
+  id: 'ali_hassan_al_majid',
+  name: 'Ali Hassan al-Majid',
+  role: 'commander',
+  country: 'Iraq',
+  allegiance: 'Iraq',
+  note: 'Wikipedia says the attack was carried out during the Anfal campaign, which Ali Hassan al-Majid led. The BBC anniversary page calls him directly responsible and says the attack was part of Anfal. The life uses the shared naming. It does not use the verb led, the hanging, or the nickname Chemical Ali.',
+  bio: {
+    primary: 'Ali Hassan al-Majid is the Iraqi officer named with the chemical attack on Halabja on 16 March 1988.',
+    secondary:
+      'Al-Majid was an Iraqi military officer named with the Anfal campaign against Kurdish communities. The poison dropped on Halabja on 16 March 1988 belonged to that campaign. His name is the one set beside the atrocity, as the officer the campaign is identified with. The life stops at that March day in Halabja. It does not follow a later courtroom.',
+    university:
+      'The officer the Halabja record will bear is Ali Hassan al-Majid. The gas attack of 16 March 1988 is placed inside the Anfal campaign, and he is the soldier named for that campaign. The life is his connection to the poisoning of the town. A nickname used in later years, and any trial after the war, sit outside the day the aircraft came. What remains is the man identified with the effort that included Halabja.',
+  },
+  sources: halabja1988.sources,
+};
+
+export const knin1995: EraEvent = {
+  id: 'knin_1995',
+  date: '1995-08-05',
+  precision: 'day',
+  title: 'Croatian troops capture Knin',
+  kind: 'battle',
+  fronts: ['balkans'],
+  countries: ['Croatia'],
+  figures: [],
+  note: 'Wikipedia dates the capture of Knin to 5 August 1995, calls the offensive Operation Storm, and says it was declared complete on the evening of 7 August. The Washington Post, filed from Zagreb on 5 August 1995, says Croatian army troops captured Knin that day. The Clinton Library finding aid says the capital fell on 5 August and that the operation ran from 4 to 7 August. A flag on the citadel is in the Post and is not in Wikipedia’s capture sentence, so it is not used above. Ante Gotovina is named as a commander on the Wikipedia page. The Post does not give him the capture, so no life is added. Refugee counts are not the same.',
+  mapNote: 'Knin, the Croatian town that the army captured on 5 August 1995, taking it from a breakaway Serb state.',
+  story: {
+    cause: 'Rebel forces had kept a separate polity seated at Knin.',
+    what: 'Croatia’s army took that seat on 5 August 1995.',
+    consequence: 'The polity no longer possessed its old seat.',
+  },
+  levels: {
+    primary: {
+      cause: 'Serb rebels had made Knin the capital of a breakaway state they held inside Croatia.',
+      what: 'On 5 August 1995 Croatian army troops captured Knin in Operation Storm.',
+      consequence: 'The town was no longer a rebel capital, and Croatian soldiers stood in Knin.',
+    },
+    secondary: {
+      cause: 'After Yugoslavia broke apart, Serb fighters carved a republic out of Croatian land and seated it at Knin. That inland town was the place the breakaway administration treated as its centre. Zagreb’s army spent the summer of 1995 preparing to take the centre back rather than leave the republic in possession of its seat.',
+      what: 'Operation Storm opened at the beginning of August. On 5 August 1995 Croatian soldiers captured Knin, the stronghold the rebels had used as their capital. The stroke was a ground assault on that town, carried out by the national army, not a negotiation conducted from the Croatian capital.',
+      consequence: 'Once the soldiers held Knin, the breakaway state had lost the town it had used as a capital. Croatian forces were in possession of it. The wider operation ran on until 7 August, but the loss of Knin on the fifth is the change this date records.',
+    },
+    university: {
+      cause: 'The quarrel was territorial and already years old when the August offensive began. A Serb polity had been standing on ground Zagreb called Croatian, and its leaders had put their seat at Knin, in the Krajina. Leaving that seat untouched would have left the polity its capital and a claim that the split could last. The offensive was the decision to strike the seat with the national army rather than wait on talks.',
+      what: 'The offensive is called Operation Storm, and the town that mattered most fell on 5 August 1995. Croatian troops took Knin that day, after the move had begun at the start of August. They were regular soldiers, and the place they entered was the rebel capital. What the day contains is that capture, accomplished on the ground, inside a campaign that the commanders measured in days rather than in a season of siege.',
+      consequence: 'Possession of Knin passed to Croatia on that August day. The polity which had called the town its capital did not keep the seat. Fighting attached to the same offensive continued until 7 August, yet the capital itself had already changed hands. The result dated to 5 August is the fall of Knin, and the end of its use as the centre of the breakaway state.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Operation_Storm', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.washingtonpost.com/archive/politics/1995/08/06/croatia-reclaims-rebel-stronghold/cf0890e1-5f91-4cc1-9124-837f1767bb60/',
+      publisher: 'Washington Post',
+    },
+    {
+      url: 'https://www.clintonlibrary.gov/research/archives/finding-aids/operation-storm',
+      publisher: 'Clinton Library',
+    },
+  ],
+};
+
+export const mosul2017: EraEvent = {
+  id: 'mosul_2017',
+  date: '2017-07-10',
+  precision: 'day',
+  title: 'Iraq declares victory in Mosul',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Iraq'],
+  figures: ['haider_al_abadi'],
+  note: 'Wikipedia says an official declaration of victory was proclaimed on 10 July 2017, and that heavy clashes continued in the Old City afterwards. The BBC report of that day says Haider al-Abadi formally declared victory, and that clashes were still reported in a small part of the Old City. The later continuation is not given the same length on the BBC page, so the card keeps the declaration and the pocket reported that day. Wikipedia writes ISIL as well as Islamic State. The BBC writes Islamic State. East Mosul and the Old City are districts of the one city, so no second town is drawn.',
+  mapNote: 'Mosul, the Iraqi city where the prime minister declared victory over the Islamic State on 10 July 2017.',
+  story: {
+    cause: 'The Islamic State had held Mosul since June 2014.',
+    what: 'Iraqi forces spent months fighting to retake the city.',
+    consequence: 'On 10 July 2017 the prime minister declared victory.',
+  },
+  levels: {
+    primary: {
+      cause: 'The Islamic State had seized Mosul in June 2014 and still ruled the city when Iraq opened a campaign to recover it.',
+      what: 'On 10 July 2017 Iraq’s prime minister declared victory in Mosul after months of fighting in the streets.',
+      consequence: 'He announced the collapse of that hold, while clashes were still reported in a pocket of the Old City.',
+    },
+    secondary: {
+      cause: 'Mosul, Iraq’s second city, had been in the hands of the Islamic State since the summer of 2014. A government offensive to recover it began in October 2016, with Kurdish fighters and a foreign air coalition beside the army. The city the militants had used when they proclaimed their realm was the prize the offensive was built to take.',
+      what: 'The fighting ran through the winter and the spring, east of the river first and then in the older lanes to the west. On 10 July 2017 the prime minister, Haider al-Abadi, stood in Mosul and declared the group beaten there. The words were a formal announcement of victory, made in the city itself.',
+      consequence: 'Control of Mosul was what the announcement claimed. A last knot of militants was still being reported in the Old City that same day, so the speech was not a promise that every alley was already empty. The Islamic State’s rule of the city, as a capital it had advertised, was the thing the day was meant to close.',
+    },
+    university: {
+      cause: 'Recovering Mosul mattered because of what the group had made of it. In June 2014 the Islamic State had taken Iraq’s second city, and from its Great Mosque a leader had announced a realm. By the autumn of 2016 Baghdad was ready to send a large force against that claim, with Kurdish units on the approaches and coalition aircraft overhead. The reason for the battle was the city the militants still held.',
+      what: 'Combat inside Mosul lasted many months and moved from the eastern districts to the older western lanes. Special units entered the city in November 2016, and the eastern half was reported clear the following January. The political end of that sequence is 10 July 2017, when Prime Minister Haider al-Abadi proclaimed victory on the spot. He described the defeat of the state the militants had announced from Mosul.',
+      consequence: 'The proclamation did not pretend the rubble held no one. Reports the same day still placed fighters in a short stretch of the Old City, and clearing explosives remained to be done. What changed on 10 July was the public claim: Iraq’s government said the Islamic State no longer possessed Mosul. The long urban battle had a declared finish, even while the last rooms were not all silent.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mosul_(2016%E2%80%932017)', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-middle-east-37702442', publisher: 'BBC' },
+    { url: 'https://www.bbc.com/news/world-middle-east-40558836', publisher: 'BBC' },
+  ],
+};
+
+export const haiderAlAbadi: EraFigure = {
+  id: 'haider_al_abadi',
+  name: 'Haider al-Abadi',
+  role: 'prime minister',
+  country: 'Iraq',
+  allegiance: 'Iraq',
+  note: 'Wikipedia’s 10 July sentence says the Iraqi prime minister announced the victory, and the same page names Haider al-Abadi as that prime minister. The BBC names him in the sentence that dates the declaration to 10 July. The life is the declaration.',
+  bio: {
+    primary: 'On 10 July 2017 Haider al-Abadi, Iraq’s prime minister, declared victory over the Islamic State in Mosul.',
+    secondary:
+      'Haider al-Abadi was the prime minister who closed the battle for Mosul with a public declaration. On 10 July 2017 he announced victory over the Islamic State in the city his forces had been fighting to recover since the previous autumn. The life is that announcement, made in Mosul, not a history of the whole campaign or of the air coalition that flew above it.',
+    university:
+      'Abadi’s act on 10 July 2017 was to proclaim that the battle for Mosul had been won. He was Iraq’s prime minister, and he delivered the declaration in the city, after months in which government troops had pushed the Islamic State back through its streets. The words announced the collapse of the militants’ hold. They did not erase a last reported pocket in the Old City. The life is the man who made the proclamation, and the city in which he made it.',
+  },
+  sources: mosul2017.sources,
+};
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -6985,6 +7148,57 @@ const marawi2017PlaceLinks: EraLink[] = [
   { lineId: 'marawi_2017_place', eventId: 'marawi_2017', at: 0 },
 ];
 
+const halabja1988Place: EraLine = {
+  id: 'halabja_1988_place',
+  name: 'Halabja',
+  from: '1988-03-16',
+  to: '1988-03-16',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Iraq',
+  summary: 'On 16 March 1988 Iraqi aircraft dropped poison gas on the Kurdish town of Halabja.',
+  waypoints: [{ name: 'Halabja', lat: 35.1792062, lng: 45.9873683 }],
+  sources: halabja1988.sources,
+};
+
+const halabja1988PlaceLinks: EraLink[] = [
+  { lineId: 'halabja_1988_place', eventId: 'halabja_1988', at: 0 },
+];
+
+const knin1995Place: EraLine = {
+  id: 'knin_1995_place',
+  name: 'Knin',
+  from: '1995-08-05',
+  to: '1995-08-05',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Croatia',
+  summary: 'On 5 August 1995 Croatian troops captured Knin, the capital of a breakaway Serb state.',
+  waypoints: [{ name: 'Knin', lat: 44.0408500, lng: 16.1994330 }],
+  sources: knin1995.sources,
+};
+
+const knin1995PlaceLinks: EraLink[] = [
+  { lineId: 'knin_1995_place', eventId: 'knin_1995', at: 0 },
+];
+
+const mosul2017Place: EraLine = {
+  id: 'mosul_2017_place',
+  name: 'Mosul',
+  from: '2017-07-10',
+  to: '2017-07-10',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Iraq',
+  summary: 'On 10 July 2017 Iraq’s prime minister declared victory over the Islamic State in Mosul.',
+  waypoints: [{ name: 'Mosul', lat: 36.3415843, lng: 43.1291386 }],
+  sources: mosul2017.sources,
+};
+
+const mosul2017PlaceLinks: EraLink[] = [
+  { lineId: 'mosul_2017_place', eventId: 'mosul_2017', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -7050,6 +7264,9 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   nairobi1998Place,
   kilinochchiMullaitivu2009March,
   marawi2017Place,
+  halabja1988Place,
+  knin1995Place,
+  mosul2017Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -7116,6 +7333,9 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...nairobi1998PlaceLinks,
   ...kilinochchiMullaitivu2009MarchLinks,
   ...marawi2017PlaceLinks,
+  ...halabja1988PlaceLinks,
+  ...knin1995PlaceLinks,
+  ...mosul2017PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
