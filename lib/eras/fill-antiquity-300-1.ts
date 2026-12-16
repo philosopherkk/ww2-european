@@ -533,8 +533,8 @@ export const panormus250: EraEvent = {
   fronts: ['italy'],
   countries: ['Roman Republic', 'Carthage'],
   figures: ['lucius_caecilius_metellus'],
-  note: 'Wikipedia dates the battle to late summer 250 BC, calls Hasdrubal the son of Hanno, and places it at Panormus, present-day Palermo. The 1911 account of Palermo gives the Latin name Panormus. Livius places the defeat under the year 250, names Metellus and Hasdrubal at Panormus, and lists L. Caecilius L.f. Metellus as a consul of 251. Livius does not print Palermo. Legion and elephant figures are on the Wikipedia page. The city marked is Palermo.',
-  mapNote: 'Panormus, the Sicilian city now called Palermo, is where Lucius Caecilius Metellus defeated Hasdrubal in 250 BC.',
+  note: 'Wikipedia dates the battle to late summer 250 BC, calls Hasdrubal the son of Hanno, and places it at Panormus, present-day Palermo. The 1911 account of Palermo gives the Latin name Panormus. Livius places the defeat under the year 250, names Metellus and Hasdrubal at Panormus, and lists L. Caecilius L.f. Metellus as a consul of 251. Livius does not print Palermo. Legion and elephant figures are on the Wikipedia page. The march runs from Lilybaeum to Palermo.',
+  mapNote: 'Hasdrubal marched from Lilybaeum, now Marsala, to Panormus, now Palermo, where Metellus defeated him in 250 BC.',
   levels: {
     primary: {
       cause: 'In 250 BCE the First Punic War was still being fought in Sicily, and Rome and Carthage met at Panormus.',
@@ -556,6 +556,8 @@ export const panormus250: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Panormus', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Palermo', publisher: '1911 Encyclopaedia Britannica' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1*.html', publisher: 'University of Chicago' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marsala', publisher: '1911 Encyclopaedia Britannica' },
   ],
 };
 
@@ -1246,14 +1248,17 @@ const agrigentum262March: EraLine = {
 
 const panormus250Place: EraLine = {
   id: 'panormus_250_place',
-  name: 'Panormus',
+  name: 'Lilybaeum to Panormus',
   from: '-250',
   to: '-250',
   domain: 'land',
-  mover: 'Roman Republic',
-  routeKind: 'site',
-  summary: 'In 250 BC Lucius Caecilius Metellus defeated Hasdrubal at Panormus, the Sicilian city now called Palermo.',
-  waypoints: [{ name: 'Palermo', lat: 38.1112268, lng: 13.3524434 }],
+  mover: 'Carthage',
+  routeKind: 'march',
+  summary: 'In 250 BC Hasdrubal marched from Lilybaeum, now Marsala, to Panormus, now Palermo, where Lucius Caecilius Metellus defeated him.',
+  waypoints: [
+    { name: 'Marsala', lat: 37.7979221, lng: 12.4342091 },
+    { name: 'Palermo', lat: 38.1112268, lng: 13.3524434 },
+  ],
   sources: panormus250.sources,
 };
 
@@ -1337,6 +1342,7 @@ export const ANTIQUITY_300_1_LINKS: EraLink[] = [
   { lineId: 'agrigentum_262_march', eventId: 'agrigentum_262', at: 0 },
   { lineId: 'agrigentum_262_march', eventId: 'agrigentum_262', at: 1 },
   { lineId: 'panormus_250_place', eventId: 'panormus_250', at: 0 },
+  { lineId: 'panormus_250_place', eventId: 'panormus_250', at: 1 },
   { lineId: 'tunes_255_place', eventId: 'tunes_255', at: 0 },
   { lineId: 'mylae_260_place', eventId: 'mylae_260', at: 0 },
   { lineId: 'ecnomus_256_march', eventId: 'ecnomus_256', at: 0 },
@@ -1349,6 +1355,7 @@ export const ANTIQUITY_300_1_LINKS: EraLink[] = [
   { lineId: 'pydna_168_place', eventId: 'pydna_168', at: 0 },
   { lineId: 'carrhae_53_place', eventId: 'carrhae_53', at: 0 },
   { lineId: 'pharsalus_48_place', eventId: 'pharsalus_48', at: 0 },
+  { lineId: 'dyrrhachium_48_march', eventId: 'pharsalus_48', at: 1 },
   { lineId: 'actium_31_place', eventId: 'actium_31', at: 0 },
   { lineId: 'sentinum_295_place', eventId: 'sentinum_295', at: 0 },
   { lineId: 'corinth_146_place', eventId: 'corinth_146', at: 0 },

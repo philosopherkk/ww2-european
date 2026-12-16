@@ -79,7 +79,7 @@ export const thermopylae480: EraEvent = {
   countries: ['Sparta', 'Persia'],
   figures: ['leonidas_i', 'xerxes_i'],
   note: 'One account offers 21–23 July, 20 August, or 8–10 September 480 BCE. The other suggests 17, 18, or 19 September from the moon, and says Xerxes waited four days before the attack. The year used here is 480 BCE. No day is given.',
-  mapNote: 'Thermopylae is the coastal pass in Greece where Leonidas led the Spartans against Xerxes in 480 BCE.',
+  mapNote: 'Xerxes’ army left Sardis and met the Greek stand at the pass of Thermopylae in 480 BCE.',
   levels: {
     primary: {
       cause: 'In 480 BCE Xerxes, king of Persia, brought his army to the pass of Thermopylae in Greece.',
@@ -100,6 +100,8 @@ export const thermopylae480: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Thermopylae', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/battle/thermopylae-480-bce/', publisher: 'Livius' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=37', publisher: 'Perseus Digital Library' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=201', publisher: 'Perseus Digital Library' },
   ],
 };
 
@@ -720,13 +722,17 @@ const eretriaMarathon490: EraLine = {
 
 const thermopylae480Place: EraLine = {
   id: 'thermopylae_480_place',
-  name: 'Thermopylae',
+  name: 'Sardis to Thermopylae',
   from: '-480',
   to: '-480',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Persia',
-  summary: 'In 480 BCE a Persian army broke the Greek stand at the pass of Thermopylae, and Leonidas was killed.',
-  waypoints: [{ name: 'Thermopylae', lat: 38.7956235, lng: 22.5100841 }],
+  summary: 'In 480 BCE the army Xerxes had mustered at Sardis reached the pass of Thermopylae, where the Greek stand broke and Leonidas was killed.',
+  waypoints: [
+    { name: 'Sardis', lat: 38.4884501, lng: 28.0401682 },
+    { name: 'Thermopylae', lat: 38.7956235, lng: 22.5100841 },
+  ],
   sources: thermopylae480.sources,
 };
 
@@ -1947,6 +1953,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 0 },
   { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 1 },
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 0 },
+  { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 1 },
   { lineId: 'salamis_480_place', eventId: 'salamis_480', at: 0 },
   { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 0 },
   { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 1 },
