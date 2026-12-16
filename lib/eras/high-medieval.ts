@@ -152,6 +152,9 @@ import {
   antioch1268,
   gaza1244,
   iconium1190,
+  sicilianVespers1282,
+  naplesGulf1284,
+  campaldino1289,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -1712,6 +1715,40 @@ const iconium1190Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'iconium_1190_place', eventId: 'iconium_1190', at: 0 }],
 };
 
+const sicilianVespers1282Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'sicilian_vespers_1282_place',
+    name: 'Palermo',
+    from: '1282',
+    to: '1282',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Sicily',
+    summary:
+      'In 1282 the Sicilian Vespers began with a massacre at Palermo and brought Angevin rule in Sicily to an end.',
+    waypoints: [{ name: 'Palermo', lat: 38.1112268, lng: 13.3524434 }],
+    sources: sicilianVespers1282.sources,
+  },
+  links: [{ lineId: 'sicilian_vespers_1282_place', eventId: 'sicilian_vespers_1282', at: 0 }],
+};
+
+const naplesGulf1284Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'naples_gulf_1284_place',
+    name: 'Naples',
+    from: '1284-06',
+    to: '1284-06',
+    domain: 'sea',
+    routeKind: 'site',
+    mover: 'Sicily',
+    summary:
+      'In June 1284 Sicilian and Aragonese ships defeated Charles of Anjou’s fleet in the waters off Naples.',
+    waypoints: [{ name: 'Naples', lat: 40.8358846, lng: 14.2487679 }],
+    sources: naplesGulf1284.sources,
+  },
+  links: [{ lineId: 'naples_gulf_1284_place', eventId: 'naples_gulf_1284', at: 0 }],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -2434,6 +2471,33 @@ export const HIGH_MEDIEVAL = {
       lines: [iconium1190Point.line],
       figures: [frederickBarbarossa],
       links: iconium1190Point.links,
+    },
+    {
+      id: 'sicilian-vespers-1282',
+      title: 'Sicilian Vespers',
+      monthLabel: '1282',
+      events: [sicilianVespers1282],
+      lines: [sicilianVespers1282Point.line],
+      figures: [charlesOfAnjou],
+      links: sicilianVespers1282Point.links,
+    },
+    {
+      id: 'naples-gulf-1284',
+      title: 'Battle in the Gulf of Naples',
+      monthLabel: 'June 1284',
+      events: [naplesGulf1284],
+      lines: [naplesGulf1284Point.line],
+      figures: [charlesOfAnjou],
+      links: naplesGulf1284Point.links,
+    },
+    {
+      id: 'campaldino-1289',
+      title: 'Battle of Campaldino',
+      monthLabel: '1289',
+      events: [campaldino1289],
+      lines: [],
+      figures: [],
+      links: [],
     },
   ] as EraEpisode[],
 };

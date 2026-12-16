@@ -4637,3 +4637,138 @@ export const iconium1190: EraEvent = {
     }
   ],
 };
+
+
+export const sicilianVespers1282: EraEvent = {
+  id: "sicilian_vespers_1282",
+  date: "1282",
+  precision: "year",
+  title: "Sicilian Vespers",
+  kind: "rising",
+  fronts: ["italy"],
+  countries: ["Sicily"],
+  figures: ["charles_of_anjou"],
+  note: "The rising narrative dates the outbreak to 30 March 1282, Easter Monday, at the Church of the Holy Spirit just outside Palermo, and it says the government of Charles lost control of the island. The 1911 Sicily article calls the outbreak the Sicilian Vespers, says a Frenchman’s insult led to the massacre at Palermo, and says like scenes followed elsewhere, leaving Sicily to its own people. The 1911 Palermo article says the Vespers of 1282 put an end to Angevin dominion and names the church of San Spirito, outside the city, as the scene. The March day, the Easter feast, the count of the dead, and the insult stay out of the dated line. Peter of Aragon, whom the rebels later offered the crown, is not given a life here. The year used here is 1282.",
+  mapNote: "Palermo is the city where the Sicilian Vespers began in 1282, so the point sits on that city.",
+  story: {
+    cause: "Charles of Anjou’s rule in Sicily stirred revolt at Palermo.",
+    what: "In 1282 the Sicilian Vespers opened with a massacre there.",
+    consequence: "The rising ended Angevin dominion over the island."
+  },
+  levels: {
+    primary: {
+      cause: "A French king still held the Sicilian crown, and Palermo refused to live under that power.",
+      what: "During 1282 a slaughter in the port, remembered as the Vespers, spread through the rest of Sicily.",
+      consequence: "When the killing ceased, the house of Anjou no longer possessed Sicily."
+    },
+    secondary: {
+      cause: "Charles of Anjou had taken the Sicilian crown, and French government was what his subjects met in their streets. Palermo, once a place of royal ceremony, had grown unwilling to keep his men. The year 1282 found that unwillingness ready to become open revolt. The port was where his hold would break, and other districts of the island stood near enough to follow once the city had risen.",
+      what: "The outbreak carries the name Sicilian Vespers. It opened at Palermo, where the French in the city were massacred, and like violence followed in other places on the island. Charles could not keep his government standing once that killing had begun. The course of 1282 is the massacre and the revolt that ran from the port across Sicily.",
+      consequence: "Angevin dominion over Sicily ended with that revolt. The island was left with its own people, and the crown Charles had won no longer commanded them. What 1282 closed on was a lost dominion and a port that had driven the foreigners out. The rising took the realm from Anjou."
+    },
+    university: {
+      cause: "The Sicilian crown rested with Charles of Anjou, and the government exercised in his name was a French government. Palermo was the city in which that government was about to be refused. The refusal did not wait for an enemy host to appear before the walls. It grew inside the city, among people who would not keep his men among them. The year in which the refusal became a rising was 1282. What had to be settled was whether the king who had taken the island could keep it once Palermo turned against the French living under his crown. The rest of Sicily lay near enough to answer the same question before the season ended. The cause of the Vespers is that refusal, in that city, under that king.",
+      what: "The rising began as the Sicilian Vespers, a massacre at Palermo of the French who were there, and it did not stop at the first city. Like scenes followed elsewhere on the island, and the government of Charles lost its hold while the killing went on. The action of 1282 is that massacre and the revolt which spread from it. No register of towers is needed, because the fight was a rising in the streets rather than a siege. Palermo is the place where it opened, and Sicily is the ground it covered. The king’s men could not put the outbreak back inside a single night.",
+      consequence: "The dominion of Anjou in Sicily did not survive the Vespers. The island was left to its own people, and the king who had ruled it no longer commanded them. What the year produced was the end of that dominion, a realm passing out of French hands by revolt. Palermo had begun the change, and the change had reached the wider island. Shore fights came afterwards. The result secured in 1282 was the fall of Angevin rule in Sicily, with the port that started the rising left outside his power."
+    }
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Sicilian_Vespers",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sicily",
+      publisher: "Encyclopaedia Britannica",
+    }
+  ],
+};
+
+export const naplesGulf1284: EraEvent = {
+  id: "naples_gulf_1284",
+  date: "1284-06",
+  precision: "month",
+  title: "Battle in the Gulf of Naples",
+  kind: "battle",
+  fronts: ["italy"],
+  countries: ["Sicily", "Aragon", "Naples"],
+  figures: ["charles_of_anjou"],
+  note: "The battle narrative dates the fight to 5 June 1284 in the south of the Gulf of Naples, near Naples, and names Roger of Lauria and Prince Charles of Salerno, who was taken. The Britannica life of Charles I says that in June 1284 the Sicilians, aided by Peter III of Aragon, defeated Charles’s fleet in the Bay of Naples. The fifth of June, Lauria, the prince’s capture, and Peter’s name stay out of the dated line. The month used here is June 1284. Gulf and bay are the water off the city, so the pin is Naples.",
+  mapNote: "Naples is the city beside the water where Charles of Anjou’s fleet was defeated in June 1284.",
+  story: {
+    cause: "Charles of Anjou still kept a fleet after the Sicilian rising.",
+    what: "In June 1284 that fleet was defeated off Naples.",
+    consequence: "Sicilian and Aragonese ships won the fight at sea."
+  },
+  levels: {
+    primary: {
+      cause: "The king who had lost Sicily still sent warships to contest the southern sea.",
+      what: "Those warships were beaten in the bay beside Naples in June 1284.",
+      consequence: "Sicilians, alongside Aragon, defeated the fleet Charles of Anjou still had at sea."
+    },
+    secondary: {
+      cause: "Losing the island did not take Charles of Anjou’s ships off the water. He still had a fleet when the summer of 1284 opened, and that fleet was brought to a fight off Naples. Sicilians, with Aragon aiding them, were the force he had to meet. The meeting was a battle of ships beside the city, not another rising in the streets. The war that followed the loss of Sicily is what put those hulls on that water.",
+      what: "In June 1284 the Angevin ships were defeated in the bay of Naples. An Aragonese and Sicilian fleet carried the action, and Charles’s navy did not keep the ground. No tally of galleys is copied. The course of the month is a lost fight at sea, suffered by the fleet that still served him, within sight of the city whose name the bay carries.",
+      consequence: "The defeat left Charles without the victory at sea that might have answered the Sicilian loss. His fleet had been beaten off Naples, and the Sicilians with their Aragonese allies held the result. Later plans he may have formed are not this month’s deed. What June 1284 settled was the failure of that fleet in the waters beside Naples."
+    },
+    university: {
+      cause: "The rising in Sicily had already taken the island from Charles of Anjou, yet he remained a king with ships. Those ships were the means left to him if the war on the water was to be continued. In June 1284 they were committed off Naples, where a Sicilian force aided by Aragon was ready to meet them. The political stake was no longer a massacre in a street. It was whether Angevin sea power could still strike after the island had been lost. Naples was the city beside which that question was put, and the month was the season in which the fleets closed. He did not leave the navy idle while the Sicilians kept what the rising had won.",
+      what: "The engagement of June 1284 was decided against the Angevin fleet. Sicilian and Aragonese ships defeated Charles of Anjou’s fleet in the waters off Naples. The fighting was at sea. No landing inside the walls is required to state the loss. What the month will bear is the defeat of his ships beside that city, carried through until the fleet could not overturn it. Naples gives the fight its place, and June 1284 gives it a date. The king’s navy left the action beaten.",
+      consequence: "Naval defeat off Naples left the Angevin fleet beaten in the month the war at sea came to that bay. Charles of Anjou did not take back, by this action, what the Sicilian rising had removed, and the allies who had met him kept the advantage on the water. A counter-stroke prepared later is another season. The result secured in June 1284 was the loss of his fleet’s fight beside Naples, with Sicily’s partners in the victory and his ships the side that failed."
+    }
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Gulf_of_Naples",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britannica.com/biography/Charles-I-king-of-Naples-and-Sicily",
+      publisher: "Encyclopaedia Britannica",
+    }
+  ],
+};
+
+export const campaldino1289: EraEvent = {
+  id: "campaldino_1289",
+  date: "1289",
+  precision: "year",
+  title: "Battle of Campaldino",
+  kind: "battle",
+  fronts: ["italy"],
+  countries: ["Florence", "Arezzo"],
+  figures: [],
+  note: "The battle narrative dates 11 June 1289 and places the armies in the plain of Campaldino, on the way from Pratovecchio to Poppi, with Florence’s Guelphs against a Ghibelline force from Arezzo. The 1911 Arezzo article says the city, generally on the Ghibelline side, succumbed to Florence in 1289 at the battle of Campaldino. The June day, Pratovecchio, and Poppi are not in both. The year used here is 1289. A locality named Piana di Campaldino is not a town, so no pin is drawn.",
+  story: {
+    cause: "Florence and Ghibelline Arezzo carried a quarrel into 1289.",
+    what: "They met at Campaldino, and Florence won the fight.",
+    consequence: "Arezzo succumbed, and Florence kept the advantage of that day."
+  },
+  levels: {
+    primary: {
+      cause: "Arezzo, standing with the Ghibellines, still meant to try conclusions with Florence.",
+      what: "The trial of 1289 went to Florence on the ground called Campaldino.",
+      consequence: "Florence was the side that had mastered Arezzo when the season closed."
+    },
+    secondary: {
+      cause: "Tuscany in 1289 still had a Ghibelline city ready to meet Florence in the field. Arezzo was that city. It did not leave the quarrel to a later year, and Florence did not decline the meeting. The ground chosen for the trial carries the name Campaldino. What brought the armies there was the old division between the Ghibelline commune and the city that meant to master it.",
+      what: "The battle of Campaldino in 1289 went against Arezzo. Florence won the day, and the Ghibelline side that had come from Arezzo could not keep the field. No count of horsemen is copied. The course of the year is a Florentine victory on that ground, suffered by the city that had stood with the Ghibellines until the fight turned.",
+      consequence: "Arezzo succumbed to Florence. The advantage of 1289 rested with the city that had won at Campaldino, and the Ghibelline commune left the year beaten. A later submission of Arezzo to a longer dominion is another decade. What this battle settled was the loss on that ground and Florence holding the result of the day."
+    },
+    university: {
+      cause: "Communal Italy in the late thirteenth century still sorted its cities by the Ghibelline quarrel, and Arezzo stood on that side when 1289 opened. Florence was the neighbour it had to meet if the quarrel was to be tried by arms rather than left to drift. Neither city postponed the collision. The place appointed for it was Campaldino, and the year was the season in which both hosts were willing to stand there. The cause is that decision: a Ghibelline commune accepting a field against Florence, and Florence accepting the same field. No third city’s mediation is required to see why the sides closed.",
+      what: "Combat at Campaldino ended as a clear loss for Arezzo. Florence carried the day, and the Ghibelline force that had come out of Arezzo did not recover the ground. The calendar’s day inside 1289 stays aside. What the fighting produced was a Florentine victory, suffered in that year by the commune that had stood against it. Riders are not numbered. The name Campaldino is the name of the fight, and Florence is the city that left it in possession of the advantage.",
+      consequence: "Mastery of the day rested with Florence once Arezzo had succumbed. The Ghibelline city did not depart Campaldino in possession of the field, and 1289 closed on that reverse. A fuller subjection of Arezzo, years afterwards, is a sequel, not the result this battle must carry. What stands is a beaten Ghibelline host and a Florentine success at Campaldino. The communes had changed their relative strength with the fight, and the old confidence of Arezzo was gone."
+    }
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Campaldino",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Arezzo",
+      publisher: "Encyclopaedia Britannica",
+    }
+  ],
+};
