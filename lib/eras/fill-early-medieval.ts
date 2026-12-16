@@ -5694,3 +5694,174 @@ export const photiusPatriarch858: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
 };
+
+export const orsoVeniceDoge: EraEvent = {
+  id: 'orso_venice_doge',
+  date: '0727',
+  precision: 'year',
+  title: 'Orso Ipato is elected doge of Venice',
+  kind: 'succession',
+  fronts: ['italy'],
+  countries: ['Venice'],
+  figures: ['orso_ipato'],
+  note: 'The biography says Orso was elected doge in 726, calls him the third doge of Venice and the first historically known, and gives his death as 737 in Venice. The chronology, under 727, says Orso Ipato becomes the first elected doge of Venice. The years 726 and 727, the word first, the number third, and the death in 737 stay out of the retelling, which keeps the election and the city.',
+  mapNote: 'Venice, the city where Orso Ipato was elected doge.',
+  story: {
+    cause: 'The dogeship at Venice was an office filled by election.',
+    what: 'Orso Ipato was the man elected to it.',
+    consequence: 'That election left Orso Ipato as doge of Venice.',
+  },
+  levels: {
+    primary: {
+      cause: 'Venice conferred its highest civic title by an election, and the person who received the dogeship was Orso Ipato.',
+      what: 'He entered the dogeship of Venice once the election was complete, and the city could name its holder.',
+      consequence: 'Thereafter the doge of Venice was Orso Ipato, the man the election had set over the city.',
+    },
+    secondary: {
+      cause: 'Venice filled the dogeship by election, and the man elected was Orso Ipato. A title handed on by election is not a crown that passes to a son. The city did not have to be stormed, and no enemy had to be driven away, before that office could be filled. The cause is the election itself, held at Venice, with Orso Ipato as the man it named.',
+      what: 'The election did its work. Orso Ipato became doge of Venice, the holder of the city’s highest civic title. Nothing in the deed reads as a siege brought to a surrender or as a battle decided in a field. A city named its doge. The man it named was Orso Ipato. The action is that naming, completed by election, inside Venice.',
+      consequence: 'Once the election stood, Venice had Orso Ipato as doge. The office was no longer empty of a named holder, and the holder was the man the election had produced. Later quarrels about how long he sat, or how he died, belong to another season. What remains is a doge in place at Venice, and the election that put Orso Ipato there.',
+    },
+    university: {
+      cause: 'Civic headship in Venice ran through the dogeship, and the dogeship was filled by election. Orso Ipato is the man that election produced. A crown that drops to an heir needs a death in a royal house. An elected doge needs a city willing to name him. Venice was that city. No province had to be conquered before the purpose was plain, and no fleet had to burn before the office could be filled. The cause is institutional. An election at Venice was used to place Orso Ipato in the dogeship, and that choice is the whole of the beginning.',
+      what: 'What followed was an installation, not a campaign. Orso Ipato was elected doge of Venice. The action puts a named man into the highest civic office of the city. There is no wall breached and no slain rival required for the election to be complete. Venice is the place. The office is the dogeship. The man is Orso Ipato. The means is election. Readers should see a city conferring its own headship, not a conquest dressed up as a vote. The content of the event is that completed election.',
+      consequence: 'The dogeship now had a fixed person. Venice was the city of the office, and Orso Ipato was the man the election had set in it. Later holders would be possible only because an election had first produced a doge. The result is civic and geographic at once: a doge, a city, and an election that joined them. What remains after the naming is Orso Ipato in the dogeship of Venice, the holder the election had supplied.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Orso_Ipato', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ]
+};
+
+export const orsoIpato: EraFigure = {
+  id: 'orso_ipato',
+  name: 'Orso Ipato',
+  role: 'ruler',
+  country: 'Venice',
+  allegiance: 'Venice',
+  note: 'Both reports name Orso Ipato and an election to the dogeship of Venice. The biography dates the election to 726 and calls him the third doge and the first historically known. The chronology dates 727 and calls him the first elected doge. The life keeps the name, the election, and Venice.',
+  bio: {
+    primary: 'Orso Ipato was elected doge of Venice, and the dogeship he held was the city’s highest civic office.',
+    secondary: 'Orso Ipato is the man Venice elected to the dogeship. The life is that election and that office, not a reign told battle by battle. He stands as the doge an election placed over the city. Venice is the city of the office. The dogeship is the title. He is the holder the election named, and the biography these reports will support is that naming.',
+    university: 'The figure these reports will carry is Orso Ipato, and the deed they will give him is an election to the dogeship of Venice. He is not remembered here for a birth, a fleet, or a death. He is the man an election made doge. The city is Venice. The office is the dogeship. What remains is the elected doge, the city that elected him, and the title the election conferred. Later years of the office belong to other seasons. This life stops at the election that put Orso Ipato in the dogeship.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Orso_Ipato', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ]
+};
+
+export const bedeJarrow703: EraEvent = {
+  id: 'bede_jarrow_703',
+  date: '0703',
+  precision: 'year',
+  title: 'Bede writes on time at Jarrow',
+  kind: 'diplomacy',
+  fronts: ['british_isles'],
+  countries: ['Northumbria'],
+  figures: ['bede'],
+  note: 'The life says De temporibus, or On Time, was written in about 703, and that Bede served at the monastery of Monkwearmouth–Jarrow and later joined Abbot Ceolfrith at Jarrow. The chronology, under 703, says the Venerable Bede, a monk at the monastery of Jarrow in Northumbria, writes On Times. Another chronology on the same site says he was ordained at Jarrow in 703. The ordination, the abbot’s name, the double monastery’s longer name, and the hedge about stay in this note. The retelling keeps Bede, Jarrow, 703, and a book on time.',
+  mapNote: 'Jarrow in Northumbria, where Bede wrote a book on time in 703.',
+  story: {
+    cause: 'A book on time was wanted from the monk at Jarrow.',
+    what: 'Bede wrote that book at Jarrow in 703.',
+    consequence: 'Jarrow then kept the book Bede had written.',
+  },
+  levels: {
+    primary: {
+      cause: 'Bede was at the monastery of Jarrow in Northumbria, and 703 was the year for a book on time.',
+      what: 'He wrote the book on time at Jarrow. The writing belongs to 703, and the monastery is the place of it.',
+      consequence: 'After 703 the book on time stood to Bede’s name, written at the monastery of Jarrow.',
+    },
+    secondary: {
+      cause: 'Reckoning time is a scholar’s task when a monastery asks for it. Bede was the monk at Jarrow, in Northumbria, and 703 is the year attached to his book on time. No army explains the task. A monk, a monastery, and a book are enough. The cause is that task at Jarrow, given to Bede, in the year 703.',
+      what: 'The writing itself is the action. Bede produced a book on time at the monastery of Jarrow in 703. He did not take a city and he did not win a field. He set down a work on time while he was at Jarrow. Northumbria is the kingdom of that monastery. The deed is a book, finished in 703, by Bede, at Jarrow.',
+      consequence: 'Jarrow thereafter had Bede’s book on time. The monastery could point to a work written in 703 by the monk who served there. Later arguments about Easter, and later fame for other writings, are another season. What this year leaves is the book, the monk, and Jarrow as the place where Bede wrote on time.',
+    },
+    university: {
+      cause: 'Learning in a Northumbrian monastery was a kind of work, and in 703 that work was a book on time. Bede is the monk the year names, and Jarrow is the monastery where he served. A treatise on time is not a raid and not a crowning. It is a decision to set the reckoning of time into writing, inside a house of religion. No lost province is required to explain the task. A monk, a year, and a monastery ready to hold the book are the cause. Jarrow in Northumbria is where that cause sits.',
+      what: 'Bede wrote the book at Jarrow in 703. The action is composition, not a march and not a siege. Time is the subject. The monastery of Jarrow is the room in which the subject was written down. Northumbria is the kingdom that held the monastery. Nothing in the year has to be a council or a battle before it is complete. The content is a monk at his writing: Bede, the book on time, the year 703, and Jarrow as the place.',
+      consequence: 'A written reckoning of time is the residue. After 703, Bede’s book belonged with the monastery of Jarrow, and Jarrow belonged in Northumbria. Later readers could argue the calculations. They would be arguing a book this year had already produced. What the year settled is narrower and firmer: a monk named Bede, a book on time, a monastery at Jarrow, and the year 703 in which the writing is placed.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Bede', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ]
+};
+
+export const bede: EraFigure = {
+  id: 'bede',
+  name: 'Bede',
+  role: 'monk',
+  country: 'Northumbria',
+  allegiance: 'Northumbria',
+  note: 'The life places him at the monastery of Jarrow and dates a book on time, De temporibus or On Time, to about 703. The chronology calls him the Venerable Bede, a monk at Jarrow in Northumbria, and says he writes On Times in 703. The life keeps Bede, Jarrow, Northumbria, 703, and a book on time.',
+  bio: {
+    primary: 'Bede was the monk at Jarrow, in Northumbria, who wrote a book on time in 703.',
+    secondary: 'Bede is the monk of Jarrow remembered for a book on time in 703. He served at that monastery in Northumbria, and the year is the year of the writing. The life is the book and the place, not a catalogue of every later treatise. Jarrow is the monastery. Northumbria is the kingdom. He is the monk who wrote on time there in 703.',
+    university: 'The figure these reports will carry is Bede, monk at the monastery of Jarrow in Northumbria. The deed they will give him is a book on time, written in 703. He stands as the scholar of that house, not as a king and not as a general. The monastery is Jarrow. The kingdom is Northumbria. The year of the book is 703. No later journey is required for the life. What remains is the monk who wrote on time at Jarrow in that year.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Bede', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ]
+};
+
+export const battleOfAmbleve716: EraEvent = {
+  id: 'battle_of_ambleve_716',
+  date: '0716',
+  precision: 'year',
+  title: 'Charles Martel defeats Chilperic at Amblève',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Franks', 'Neustria'],
+  figures: ['charles_martel', 'chilperic_ii'],
+  note: 'The battle page says the fight took place in 716 near Amel, and that Charles Martel, mayor of the palace of Austrasia, defeated Neustrian and Frisian rivals led by King Chilperic II, his mayor Ragenfrid, and Redbad, king of the Frisians. The chronology, inside the entry headed 716, says the newly crowned king of the Neustrians, Chilperic II, was defeated by forces of Charles Martel at the Battle of Ambleve, and that he was recalled from exile in 719. Amel, Austrasia, the Frisians, Ragenfrid, Redbad, the new crowning, and 719 stay out of the retelling. A village row named Amel was not used, because the chronology does not give that name. A query for Amblève returned the river, not a town of that battle’s name.',
+  mapNote: 'Amblève, where Charles Martel defeated the Neustrian king Chilperic II in 716.',
+  story: {
+    cause: 'A king from Neustria came against Charles Martel.',
+    what: 'Martel beat Chilperic II at Amblève during 716.',
+    consequence: 'The king’s side failed, and Martel won the encounter.',
+  },
+  levels: {
+    primary: {
+      cause: 'The year 716 brought a Neustrian ruler and a Frankish captain onto the same ground. Chilperic II held the kingship. Charles Martel brought the opposing force. Their collision carries the name Amblève.',
+      what: 'Martel’s men broke the Neustrian side. Chilperic II was overcome at Amblève, and the fight of 716 ended with the Frankish captain on top.',
+      consequence: 'The beating left Chilperic II beneath Charles Martel. Amblève in 716 was a Frankish success, and the Neustrian kingship had been checked on that ground.',
+    },
+    secondary: {
+      cause: 'A king of the Neustrians and a Frankish leader came to blows in 716. Chilperic II was that king. Charles Martel was the leader whose forces met him. Amblève is the battle’s name. No treaty explains the collision. Two armed sides, a king, and a year are enough. The cause is that meeting at Amblève in 716.',
+      what: 'The fight went against the Neustrian king. Charles Martel defeated Chilperic II at the Battle of Amblève in 716. The action is a finished beating, not a siege left unfinished and not a raid that gathered plunder and sailed off. Chilperic II did not hold the field. Martel’s side left Amblève as the winner of the fight.',
+      consequence: 'Defeat is what 716 leaves to Chilperic II. Charles Martel had beaten the Neustrian king at Amblève. A king who has lost a battle is no longer only a name at the head of a realm. He is a king who met Martel and was overcome. Later recalls and later crowns are another season. What remains is the defeat at Amblève.',
+    },
+    university: {
+      cause: 'Frankish politics in 716 turned on who could beat a Neustrian king in the field. Chilperic II was that king. Charles Martel was the man whose forces took the field against him. Amblève is the name of that battle. The cause is not a marriage and not a council. It is a decision to fight, in 716, between Martel and the Neustrian king. No city has to be founded before the collision makes sense. A king, a Frankish leader, and a battle name are the opening.',
+      what: 'Combat produced a clear result. At Amblève in 716, Charles Martel defeated Chilperic II, king of the Neustrians. The action is a completed defeat, given at the battle that carries the name Amblève. Chilperic did not leave the field as the winner. Martel’s forces did. Nothing in the year reads as a truce signed on the ground or as a siege bargained down to a surrender. The military content is that beating of the Neustrian king.',
+      consequence: 'The political residue is a lost battle, not a vanished kingdom told in full. Chilperic II had been defeated by Charles Martel at Amblève in 716. A Neustrian king overcome in that fight could not pretend the year had been empty. Later struggles between the same houses would have other fields. They would be struggles that followed a defeat this battle had already inflicted. What 716 settled is the beating of Chilperic II by Charles Martel at Amblève.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ambl%C3%A8ve', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ]
+};
+
+export const chilpericIi: EraFigure = {
+  id: 'chilperic_ii',
+  name: 'Chilperic II',
+  role: 'ruler',
+  country: 'Neustria',
+  allegiance: 'Neustria',
+  note: 'Both reports call him Chilperic II, king of the Neustrians, and both place his defeat by Charles Martel at Amblève in 716. The battle page adds Amel, Ragenfrid, and Redbad. The chronology adds a recall from exile in 719. The life keeps the king, the defeat, Amblève, and 716.',
+  bio: {
+    primary: 'Chilperic II was the Neustrian king whom Charles Martel defeated at Amblève in 716.',
+    secondary: 'Chilperic II is the king of the Neustrians whose name belongs with the defeat at Amblève. In 716 Charles Martel beat him there. The life is that loss, not a birth and not a later crowning. He is the Neustrian king overcome at Amblève. Martel is the victor. The year is 716. The battle is the whole of the biography these reports will support.',
+    university: 'Chilperic II stands as the Neustrian king whom Charles Martel defeated at Amblève in 716. The life does not need a childhood or a catalogue of later laws. It keeps the ruler who met Martel in that fight and lost. Amblève is the battle. The year is 716. Neustria is the kingship. What remains is the king beaten by Charles Martel, and the field whose name is Amblève.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ambl%C3%A8ve', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ]
+};

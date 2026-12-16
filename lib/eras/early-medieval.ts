@@ -187,6 +187,12 @@ import {
   leoIconoclasm815,
   leoV,
   photiusPatriarch858,
+  orsoVeniceDoge,
+  orsoIpato,
+  bedeJarrow703,
+  bede,
+  battleOfAmbleve716,
+  chilpericIi,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -2597,6 +2603,62 @@ const roundNinetyEight: EraEpisode = {
   links: [{ lineId: 'photius_patriarch_858_place', eventId: 'photius_patriarch_858', at: 0 }],
 };
 
+const orsoVeniceDogePlace: EraLine = {
+  id: 'orso_venice_doge_place',
+  name: 'Venice',
+  from: '0727',
+  to: '0727',
+  domain: 'land',
+  mover: 'Venice',
+  routeKind: 'site',
+  summary: 'Orso Ipato was elected doge of Venice.',
+  waypoints: [{ name: 'Venice', lat: 45.4371908, lng: 12.3345898 }],
+  sources: orsoVeniceDoge.sources,
+};
+
+const roundNinetyNine: EraEpisode = {
+  id: 'orso-venice-doge',
+  title: 'Orso Ipato is elected doge',
+  monthLabel: 'Year 727',
+  events: [orsoVeniceDoge],
+  lines: [orsoVeniceDogePlace],
+  figures: [orsoIpato],
+  links: [{ lineId: 'orso_venice_doge_place', eventId: 'orso_venice_doge', at: 0 }],
+};
+
+const bedeJarrow703Place: EraLine = {
+  id: 'bede_jarrow_703_place',
+  name: 'Jarrow',
+  from: '0703',
+  to: '0703',
+  domain: 'land',
+  mover: 'Northumbria',
+  routeKind: 'site',
+  summary: 'In 703 Bede wrote a book on time at the monastery of Jarrow.',
+  waypoints: [{ name: 'Jarrow', lat: 54.9812514, lng: -1.4908447 }],
+  sources: bedeJarrow703.sources,
+};
+
+const roundOneHundred: EraEpisode = {
+  id: 'bede-jarrow-703',
+  title: 'Bede writes on time at Jarrow',
+  monthLabel: 'Year 703',
+  events: [bedeJarrow703],
+  lines: [bedeJarrow703Place],
+  figures: [bede],
+  links: [{ lineId: 'bede_jarrow_703_place', eventId: 'bede_jarrow_703', at: 0 }],
+};
+
+const roundOneHundredOne: EraEpisode = {
+  id: 'ambleve-716',
+  title: 'Charles Martel at Amblève',
+  monthLabel: 'Year 716',
+  events: [battleOfAmbleve716],
+  lines: [],
+  figures: [chilpericIi],
+  links: [],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty, roundEightyOne, roundEightyTwo, roundEightyThree, roundEightyFour, roundEightyFive, roundEightySix, roundEightySeven, roundEightyEight, roundEightyNine, roundNinety, roundNinetyOne, roundNinetyTwo, roundNinetyThree, roundNinetyFour, roundNinetyFive, roundNinetySix, roundNinetySeven, roundNinetyEight] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty, roundEightyOne, roundEightyTwo, roundEightyThree, roundEightyFour, roundEightyFive, roundEightySix, roundEightySeven, roundEightyEight, roundEightyNine, roundNinety, roundNinetyOne, roundNinetyTwo, roundNinetyThree, roundNinetyFour, roundNinetyFive, roundNinetySix, roundNinetySeven, roundNinetyEight, roundNinetyNine, roundOneHundred, roundOneHundredOne] as EraEpisode[],
 };
