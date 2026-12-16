@@ -8109,3 +8109,237 @@ export const queensferryInverkeithing1651Links: EraLink[] = [
   { lineId: 'queensferry_inverkeithing_1651', eventId: 'inverkeithing_1651', at: 0 },
   { lineId: 'queensferry_inverkeithing_1651', eventId: 'inverkeithing_1651', at: 1 },
 ];
+
+export const leeds1643: EraEvent = {
+  id: 'leeds_1643',
+  date: '1643-01-23',
+  precision: 'day',
+  title: 'Battle of Leeds',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['thomas_fairfax', 'sir_william_savile'],
+  note: 'Wikipedia and the BCW Project both date the fight 23 January 1643 and both send Sir Thomas Fairfax from Bradford against Sir William Savile at Leeds in a snowstorm. Wikipedia says Lord Fairfax sent his son to stiffen Bradford before agreeing to the attack. The BCW Project says Fairfax marched from Bradford and split the assault, himself on the western works and Captain Mildmay at the bridge over the Aire. Wikipedia also names Mildmay on the southern bank and a trench on the western edge. Prisoner totals and the length of the fight differ, so neither is stated. Sir Thomas Fairfax already has a life.',
+  mapNote: 'On 23 January 1643 Sir Thomas Fairfax left Bradford and attacked Sir William Savile at Leeds in a snowstorm.',
+  story: {
+    cause: 'Sir William Savile held Leeds for the king. Fairfax was posted at Bradford.',
+    what: 'On 23 January 1643 Fairfax left Bradford. He attacked Leeds in the snow.',
+    consequence: 'Savile’s men gave way in the town. Parliament’s soldiers occupied Leeds.',
+  },
+  levels: {
+    primary: {
+      cause: 'Cloth towns in the West Riding decided local supply. After Newcastle’s advance, Savile kept a royalist garrison in Leeds, and Fairfax had been sent to stiffen Bradford.',
+      what: 'On 23 January his column came out of Bradford and fell on Leeds while snow fell. Parties struck the western works and the bridge carrying the road over the Aire.',
+      consequence: 'Those blows broke the royalist hold on the streets. The parliamentarian column stayed in Leeds, and Savile no longer commanded the town.',
+    },
+    secondary: {
+      cause: 'Newcastle’s arrival had given the royalists the larger army in Yorkshire and a chain of posts through the clothing district. Leeds lay on roads toward York, with Sir William Savile set over it. He cut a trench along the western edge and strengthened a river bridge. Bradford could not stay secure while that neighbour remained hostile. Lord Fairfax sent his son there and then accepted a stroke against Leeds. The aim was the recovery of a market town.',
+      what: 'Sir Thomas Fairfax gathered horse, musketeers and local clubmen and, on 23 January 1643, brought them from Bradford. Snow was falling as the assault opened. He divided the column. One body went at the defences on the west side. Captain Mildmay took another to the bridge across the Aire from the south. The royalists fought from those prepared lines, a street fight rather than a chase on open moor.',
+      consequence: 'The prepared line failed. Savile’s soldiers were pushed off the western works and the bridge, and the attackers entered the town. Fairfax’s men remained in Leeds once the town was theirs. Bradford no longer faced a hostile garrison on the next road. The clothing district had a parliamentarian town again, won by a winter assault from the neighbouring base.',
+    },
+    university: {
+      cause: 'Leeds mattered because the clothing district paid and fed whoever held its market towns, and Newcastle’s push had just reversed the county. A royalist officer in Leeds sat across the routes that ran on toward York, close enough to Bradford to threaten the parliamentarian foothold there. Fairfax was the son sent to stiffen that foothold, not a general opening a campaign against the earl in person. The decision to strike Leeds was a local recovery: take the neighbouring post before it strangled Bradford’s trade. Savile was the man inside the works.',
+      what: 'The move on 23 January 1643 is a short winter approach, Bradford to Leeds, begun while snow was falling. Fairfax did not throw the whole body at a single point. He split it. His own part went against the trench and works on the western skirt of the town. Mildmay’s part came along the southern bank to the bridge over the Aire, the crossing Savile had fortified. Two blows, one from the west and one at the river, were meant to stretch a small garrison. The fight stayed among streets, ditch and bridge.',
+      consequence: 'The garrison could not answer both blows. The western skirt and the river crossing were lost, and the attackers were inside the town. Savile did not keep the command. What Fairfax held afterwards was Leeds itself, a cloth town back in parliamentarian hands, with Bradford no longer watching a hostile neighbour. The day did not touch Newcastle’s main army. It changed who sat in one valley town, by a march of a few miles in snow and a divided assault.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Leeds', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/northern-england/yorkshire-1643', publisher: 'BCW Project' },
+  ],
+};
+
+export const sirWilliamSavile: EraFigure = {
+  id: 'sir_william_savile',
+  name: 'Sir William Savile',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia and the BCW Project both call him Sir William Savile and both give him the royalist hold on Leeds when Sir Thomas Fairfax attacked on 23 January 1643. Wikipedia says the Earl of Newcastle sent him to secure Leeds. The BCW Project has him inside the town, escaping on horseback after the assault. That escape is not in the Wikipedia lead, so it stays here. Strengths differ and are not stated. Sir Thomas Fairfax already has a life.',
+  bio: {
+    primary: 'Sir William Savile held Leeds for the king when Sir Thomas Fairfax came from Bradford on 23 January 1643. The attack in the snow broke his hold, and he did not keep the town.',
+    secondary: 'Savile was the royalist officer Newcastle had placed over Leeds, one of the clothing towns in the West Riding. He prepared a trench on the western edge and a fortified bridge before Fairfax marched from Bradford. On 23 January 1643 the assault came in a snowstorm, against those works and across the Aire. His men could not hold both. The parliamentarians entered Leeds. This life is that command and its loss on the day of the attack.',
+    university: 'Savile is the garrison commander who received Fairfax’s winter blow at Leeds. Newcastle’s advance had put royalist officers into the clothing towns, and Leeds was Savile’s post, with a trench toward the west and a bridge he had strengthened. Fairfax, based at Bradford, brought a column against that post on 23 January 1643 and split the assault, west side and river crossing together, in falling snow. The works did not save the town. Savile left the command when the attackers got in. What this life keeps is the officer inside Leeds on the morning of the attack, and the day that took the town from him.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Leeds', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/northern-england/yorkshire-1643', publisher: 'BCW Project' },
+  ],
+};
+
+export const bradfordLeeds1643: EraLine = {
+  id: 'bradford_leeds_1643',
+  name: 'Bradford to Leeds',
+  from: '1643-01-23',
+  to: '1643-01-23',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'On 23 January 1643 Sir Thomas Fairfax left Bradford and attacked Sir William Savile at Leeds in a snowstorm.',
+  waypoints: [
+    { name: 'Bradford', lat: 53.7944229, lng: -1.7519186 },
+    { name: 'Leeds', lat: 53.7974185, lng: -1.5437941 },
+  ],
+  sources: leeds1643.sources,
+};
+
+export const bradfordLeeds1643Links: EraLink[] = [
+  { lineId: 'bradford_leeds_1643', eventId: 'leeds_1643', at: 0 },
+  { lineId: 'bradford_leeds_1643', eventId: 'leeds_1643', at: 1 },
+];
+
+export const sourton1643: EraEvent = {
+  id: 'sourton_1643',
+  date: '1643-04-25',
+  precision: 'day',
+  title: 'Battle of Sourton Down',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['ralph_hopton', 'james_chudleigh'],
+  note: 'Wikipedia and the BCW Project both date the fight 25 April 1643 and both send Sir Ralph Hopton from the Launceston position toward Okehampton, where Major-General James Chudleigh ambushed the column at Sourton Down. Wikipedia says Hopton left Launceston meaning to halt that night at Sourton Down and attack Okehampton at dawn. The BCW Project says he pushed toward Okehampton as the parliamentarians fell back from Launceston, and that Chudleigh ambushed him at Sourton Down on the edge of Dartmoor. Strengths differ, so none are stated. Sir Ralph Hopton already has a life.',
+  mapNote: 'On 25 April 1643 Sir Ralph Hopton left Launceston toward Okehampton and was ambushed at Sourton.',
+  story: {
+    cause: 'Hopton left Launceston to surprise the men at Okehampton.',
+    what: 'On 25 April 1643 Chudleigh ambushed that column. The fight was at Sourton.',
+    consequence: 'Royalist order broke in the dark. The march on Okehampton stopped.',
+  },
+  levels: {
+    primary: {
+      cause: 'After the clash by Launceston, Sir Ralph Hopton pushed his Cornish column on toward the parliamentarian base at Okehampton before it could settle.',
+      what: 'On 25 April 1643 James Chudleigh met that column at Sourton Down with a small mounted party. The ambush hit the advance guard as night came on.',
+      consequence: 'The royalist column was thrown into disorder and drew off. The night march did not become a dawn attack on Okehampton.',
+    },
+    secondary: {
+      cause: 'The local truce in the west had ended, and a fight on Beacon Hill south of Launceston had already gone against Chudleigh’s attack. Hopton would not let the parliamentarians rest once they fell back into Devon. He took the Cornish army forward at once, aiming at Okehampton, and he went without a proper look at the road. Speed was the point: strike before the other side formed again.',
+      what: 'On the night of 25 April 1643 the column was closing on Okehampton when Chudleigh led a handful of horse out to Sourton Down, on the edge of Dartmoor. Captain Drake charged the leading dragoons. They panicked, fell back into the ranks behind, and the surprise spread. Parliamentarian horse pressed the disorder. What had been a night approach became an ambush in the dark.',
+      consequence: 'Hopton’s column lost cohesion on the down and left baggage behind as it pulled away. Okehampton was not taken at dawn. The Cornish advance stopped short of the town it had been marching on, and the parliamentarian horse had done that with a night attack rather than a set battle.',
+    },
+    university: {
+      cause: 'Sourton belongs to the week after the truce, when neither side in the west would wait. Chudleigh had already tried Launceston and been pushed off Beacon Hill. Hopton read the retreat into Devon as a chance, not a pause. He drove the Cornish army toward Okehampton at once, choosing speed over scouts. A column that hurries onto a moor road at night is open to a small force that knows the ground. That choice produced the ambush.',
+      what: 'The meeting on 25 April was not a deployment of two formed lines. Chudleigh took a small mounted body to Sourton Down and struck the head of Hopton’s column as it neared Okehampton. Drake’s charge broke the leading dragoons, and their flight ran into the men behind. Darkness and the sudden noise did the rest. Infantry and guns, strung out for a night march, could not answer a blow that arrived only at the front. The down, not a town street, was the scene.',
+      consequence: 'Hopton did not reach the dawn attack he had wanted. The column that had left the Launceston side lost cohesion on Sourton Down, abandoned stores, and drew off. Okehampton stayed in parliamentarian hands that night. Chudleigh’s ambush did not conquer Cornwall, and the west was not settled by it. What changed on 25 April was a march: an approach toward Okehampton was stopped on the down by a handful of horse.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sourton_Down', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/west-country/cornwall-devon-1643', publisher: 'BCW Project' },
+  ],
+};
+
+export const jamesChudleigh: EraFigure = {
+  id: 'james_chudleigh',
+  name: 'James Chudleigh',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia names James Chudleigh as the parliamentarian commander at Sourton Down on 25 April 1643. The BCW Project calls him Major-General James Chudleigh at Launceston on 23 April and Major-General Chudleigh at the ambush on Sourton Down. Both have him lead the mounted attack that disordered Hopton’s column. Sir Ralph Hopton already has a life.',
+  bio: {
+    primary: 'James Chudleigh led the parliamentarian horse that met Sir Ralph Hopton at Sourton on 25 April 1643. His night ambush stopped the royalist march on Okehampton.',
+    secondary: 'Chudleigh commanded the parliamentarians in the west while the Earl of Stamford was absent. After the fight south of Launceston he fell back toward Okehampton, then turned. On 25 April 1643 he took a small mounted force to Sourton Down and struck Hopton’s advance guard in the dark. The leading dragoons broke, and the column behind them was disordered. Okehampton was not attacked at dawn. This life is that ambush and the officer who ordered it.',
+    university: 'Chudleigh is the parliamentarian officer who turned Hopton’s night march into a defeat on the down. He had already been in front of Launceston, on 23 April, and had been pushed off Beacon Hill. When the Cornish army came on toward Okehampton he did not wait in the town. On 25 April he rode to Sourton Down with a handful of horse and hit the head of the column. Drake’s charge started the panic. The royalist approach stopped short of the dawn assault Hopton had intended. What this life keeps is that choice: a small mounted blow, in the dark, that halted a larger army on the road.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sourton_Down', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/west-country/cornwall-devon-1643', publisher: 'BCW Project' },
+  ],
+};
+
+export const launcestonSourton1643: EraLine = {
+  id: 'launceston_sourton_1643',
+  name: 'Launceston to Sourton',
+  from: '1643-04-25',
+  to: '1643-04-25',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'On 25 April 1643 Sir Ralph Hopton left Launceston toward Okehampton and was ambushed at Sourton.',
+  waypoints: [
+    { name: 'Launceston', lat: 50.6365062, lng: -4.3604432 },
+    { name: 'Sourton', lat: 50.6934217, lng: -4.0765890 },
+  ],
+  sources: sourton1643.sources,
+};
+
+export const launcestonSourton1643Links: EraLink[] = [
+  { lineId: 'launceston_sourton_1643', eventId: 'sourton_1643', at: 0 },
+  { lineId: 'launceston_sourton_1643', eventId: 'sourton_1643', at: 1 },
+];
+
+export const gloucester1643: EraEvent = {
+  id: 'gloucester_1643',
+  date: '1643-08-10',
+  precision: 'day',
+  title: 'Siege of Gloucester',
+  kind: 'siege',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['charles_i', 'edward_massey'],
+  note: 'Wikipedia and the BCW Project both send King Charles from Bristol to Gloucester and both date the summons 10 August 1643, with the siege running to 5 September. Wikipedia spells the governor Lieutenant-Colonel Edward Massey. The BCW Project spells him Colonel Edward Massie. The rank and the spelling differ, so the life uses Massey and records the other form here. Wikipedia has the army assembling on the afternoon of 10 August. The BCW Project has Charles arrive at Bristol on 1 August and then march for Gloucester. Garrison strengths differ and are not stated. King Charles already has a life. The Earl of Forth already has a life.',
+  mapNote: 'King Charles marched from Bristol and summoned Gloucester on 10 August 1643, where Edward Massey held the city.',
+  story: {
+    cause: 'After Bristol fell, Charles marched north to take Gloucester.',
+    what: 'On 10 August 1643 he summoned the city. Massey refused to yield.',
+    consequence: 'A siege followed the refusal. It ran on to 5 September.',
+  },
+  levels: {
+    primary: {
+      cause: 'The fall of Bristol opened the Severn valley. King Charles took the army on from that port toward Gloucester, the next parliamentarian city on the river.',
+      what: 'He was before Gloucester on 10 August 1643 and demanded surrender. Edward Massey, governing the city, refused, and the royalists settled to a siege instead of a storm.',
+      consequence: 'The investment ran on to 5 September. Gloucester did not open its gates to the summons, and the king’s column stayed outside the walls.',
+    },
+    secondary: {
+      cause: 'Bristol had been stormed in late July at a heavy cost in men. Charles then came on in person to use that gain. Gloucester blocked the Severn crossing and the road between Oxford and south Wales. A detachment stayed behind to hold Bristol. The rest of the Oxford army marched with the king for Gloucester, rather than turning back to the capital.',
+      what: 'On 10 August 1643 Charles summoned the city and expected it to yield. Massey and the leading citizens refused. Prince Rupert thought the old walls could be stormed. The king, unwilling to repeat the losses of Bristol, ordered a formal siege under the Earl of Forth. The river covered the west. The army gathered to the south and east, and the suburbs beyond the wall were burned.',
+      consequence: 'The city did not fall to the summons or to the first days of bombardment. Massey kept the garrison in the works while the royalists dug. The operation that had begun as a march from Bristol was, by 5 September, still a siege. Gloucester remained the parliamentarian post on the Severn, and the king had not opened the road by taking it.',
+    },
+    university: {
+      cause: 'Gloucester was the problem left by the capture of Bristol. A royalist port on the lower Severn was of limited use while a parliamentarian city still held the next crossing and sat between Oxford and the recruiting ground in south Wales. Charles answered by moving the field army north from Bristol instead of dispersing it. The march was a strategic choice: take the river city that kept the two royalist zones apart. Massey was the officer who would have to answer that choice from inside the walls.',
+      what: 'The column arrived and Charles called on the city on 10 August 1643. Refusal was immediate. Rupert’s advice was a storm, on the view that the Roman circuit and the slighted castle could not stand. Charles rejected that, because Bristol had already shown what a storm cost. Forth was told to conduct a regular siege, weight to the south and east where the ground was dry, the Severn closing the west. Massey burned the suburbs and held the line. The opening was a summons refused, then trenches, not a ladder attack on the first afternoon.',
+      consequence: 'From 10 August to 5 September the city stayed shut. The march from Bristol had placed a royalist army round Gloucester, and the summons had failed. What followed was an investment that did not become a capture in those weeks. Massey was still the governor at the end of that span. The Severn post remained parliamentarian, so the road the king had come north to open was not opened by the fall of the city.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Gloucester', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/west-country/bristol-gloucester-1643', publisher: 'BCW Project' },
+  ],
+};
+
+export const edwardMassey: EraFigure = {
+  id: 'edward_massey',
+  name: 'Edward Massey',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia calls him Lieutenant-Colonel Edward Massey, governor of Gloucester when King Charles summoned the city on 10 August 1643. The BCW Project calls him Colonel Edward Massie and says he and the leading citizens defied the summons. Both keep him in command through the siege that both date to 5 September. The spelling and the rank are not the same, so the name here follows Wikipedia. King Charles already has a life.',
+  bio: {
+    primary: 'Edward Massey governed Gloucester when King Charles summoned it on 10 August 1643. He refused, and the city was still holding on 5 September.',
+    secondary: 'Massey was the parliamentarian governor inside Gloucester after Bristol fell. Charles marched up from that port and called on the city on 10 August 1643. Massey and the citizens would not yield. A storm was urged and rejected. A formal siege began, and he held the works while the royalists dug to the south and east. The operation ran on to 5 September without the gates opening. This life is that refusal and the defence that followed it.',
+    university: 'Massey is the officer who kept Gloucester shut when the king came north from Bristol. The city was the Severn post still in parliamentarian hands after the storm of the port below it. On 10 August 1643 Charles summoned it and expected a surrender. Massey refused, with the leading citizens. Rupert’s wish for an immediate storm was set aside, and the Earl of Forth opened a regular siege. Massey burned the outer suburbs and stayed on the wall. Through to 5 September the city had not fallen. What this life keeps is the governor who turned a march from Bristol into a siege he had not lost.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Gloucester', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/west-country/bristol-gloucester-1643', publisher: 'BCW Project' },
+  ],
+};
+
+export const bristolGloucester1643: EraLine = {
+  id: 'bristol_gloucester_1643',
+  name: 'Bristol to Gloucester',
+  from: '1643-08',
+  to: '1643-08-10',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Royalists',
+  summary: 'In August 1643 King Charles marched from Bristol, and on 10 August he summoned Gloucester.',
+  waypoints: [
+    { name: 'Bristol', lat: 51.4538022, lng: -2.5972985 },
+    { name: 'Gloucester', lat: 51.8653705, lng: -2.2458192 },
+  ],
+  sources: gloucester1643.sources,
+};
+
+export const bristolGloucester1643Links: EraLink[] = [
+  { lineId: 'bristol_gloucester_1643', eventId: 'gloucester_1643', at: 0 },
+  { lineId: 'bristol_gloucester_1643', eventId: 'gloucester_1643', at: 1 },
+];
