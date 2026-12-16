@@ -401,6 +401,18 @@ import {
   giuseppeGaribaldi,
   magdala1868,
   robertNapier,
+  arcis1814,
+  arcis1814Place,
+  arcis1814Links,
+  novara1849,
+  novara1849Place,
+  novara1849Links,
+  radetzky,
+  chrzanowski,
+  castelfidardo1860,
+  castelfidardo1860Place,
+  castelfidardo1860Links,
+  enricoCialdini,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -1120,6 +1132,16 @@ const round36: EraEpisode = {
   links: [],
 };
 
+const round37: EraEpisode = {
+  id: 'long-nineteenth-round37',
+  title: 'Arcis-sur-Aube, Novara, and Castelfidardo',
+  monthLabel: 'March 1814 – September 1860',
+  events: [arcis1814, novara1849, castelfidardo1860],
+  lines: [arcis1814Place, novara1849Place, castelfidardo1860Place],
+  figures: [radetzky, chrzanowski, enricoCialdini],
+  links: [...arcis1814Links, ...novara1849Links, ...castelfidardo1860Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30, round31, round32, round33, round34, round35, round36] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30, round31, round32, round33, round34, round35, round36, round37] as EraEpisode[],
 };

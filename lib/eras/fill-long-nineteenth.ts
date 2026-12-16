@@ -8013,3 +8013,228 @@ export const robertNapier: EraFigure = {
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Magdala', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
 };
+
+export const arcis1814: EraEvent = {
+  id: 'arcis_1814',
+  date: '1814-03-20',
+  precision: 'day',
+  title: 'Battle of Arcis-sur-Aube',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Austria', 'Russia'],
+  figures: ['napoleon_bonaparte', 'schwarzenberg'],
+  note: 'Wikipedia dates the battle 20–21 March 1814 at Arcis-sur-Aube and names an Imperial French army under Napoleon against an Allied army led by Karl Philipp, Prince of Schwarzenberg. It describes a French withdrawal on the second day. The 1911 Arcis-sur-Aube article calls the place a town of eastern France and says a battle was fought there on the 20th and 21st of March 1814 between Napoleon and the Austro-Russian army under Schwarzenberg. The withdrawal is not in that article, so no winner is stated. Napoleon and Schwarzenberg already have lives.',
+  mapNote: 'Arcis-sur-Aube in France, where Napoleon’s army fought Schwarzenberg’s army on 20 and 21 March 1814.',
+  story: {
+    cause: 'Napoleon’s host came to Arcis-sur-Aube in March 1814.',
+    what: 'Schwarzenberg’s soldiers contested the ground over two days.',
+    consequence: 'The meeting in France closed after the second day.',
+  },
+  levels: {
+    primary: {
+      cause: 'In March 1814 Napoleon led his army to Arcis-sur-Aube in France. Schwarzenberg’s army was on that ground to meet him.',
+      what: 'The battle ran through 20 and 21 March 1814. Napoleon’s soldiers and Schwarzenberg’s army fought at Arcis-sur-Aube on both of those days.',
+      consequence: 'Those two days at Arcis-sur-Aube were a battle between Napoleon and Schwarzenberg. The place was where the armies fought.',
+    },
+    secondary: {
+      cause: 'March 1814 brought Napoleon’s host to Arcis-sur-Aube. Schwarzenberg commanded the army waiting on that ground in France. The meeting was a set battle between those two forces, not a stray skirmish away from the war. Arrival of Napoleon’s soldiers before that opposing host is what opened the action.',
+      what: 'Fighting occupied 20 March 1814 and the day that followed. Napoleon’s men and the army under Schwarzenberg contested Arcis-sur-Aube across both dates. No battalion roll is copied, and no clock hour of the first shot is kept. The course of the pair of days is the battle itself at Arcis-sur-Aube.',
+      consequence: 'When the second day closed, the armies had fought their battle at Arcis-sur-Aube. Napoleon and Schwarzenberg were the commanders named for the two sides. Later marches belong to other dates. What 20 and 21 March 1814 settled is that the battle at Arcis-sur-Aube had been fought.',
+    },
+    university: {
+      cause: 'The campaign of March 1814 set Napoleon’s soldiers against the host Schwarzenberg commanded, and the ground of that meeting was Arcis-sur-Aube in France. Accepting battle there, rather than passing it by, is the choice that produced the engagement of the 20th and the 21st. No separate conflict was declared for those mornings. France was already at war, and this collision did not invent a new one. The two hosts met because one had come to Arcis-sur-Aube and the other stood there.',
+      what: 'The business at Arcis-sur-Aube on 20 and 21 March 1814 was a battle between those hosts. Napoleon sent his soldiers against the army Schwarzenberg led, and the contest filled both days. Particular companies and any count of the wounded stay out. The labour preserved is the fight at Arcis-sur-Aube across that pair of dates. The place became the field on which the two armies spent those days.',
+      consequence: 'The close of 21 March 1814 left the battle at Arcis-sur-Aube fought, with Napoleon and Schwarzenberg the commanders of the sides that had met. Movement after that second day belongs elsewhere. The consequence kept for the pair of dates is the engagement itself at Arcis-sur-Aube in France. Two days of battle had taken place where the hosts had come together. The meeting of those armies is what those dates keep.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Arcis-sur-Aube', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Arcis-sur-Aube', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const arcis1814Place: EraLine = {
+  id: 'arcis_1814_place',
+  name: 'Arcis-sur-Aube',
+  from: '1814-03-20',
+  to: '1814-03-21',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 20 and 21 March 1814 Napoleon’s army fought Schwarzenberg’s army at Arcis-sur-Aube.',
+  waypoints: [{ name: 'Arcis-sur-Aube', lat: 48.5362425, lng: 4.1421213 }],
+  sources: arcis1814.sources,
+};
+
+export const arcis1814Links: EraLink[] = [
+  { lineId: 'arcis_1814_place', eventId: 'arcis_1814', at: 0 },
+];
+
+export const novara1849: EraEvent = {
+  id: 'novara_1849',
+  date: '1849',
+  precision: 'year',
+  title: 'Battle of Novara',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Sardinia', 'Austria'],
+  figures: ['chrzanowski', 'radetzky'],
+  note: 'Wikipedia dates the fighting from 22 March 1849 through dawn on 23 March at Novara, in the Kingdom of Sardinia, and calls Bicocca a borough of Novara. It names Field Marshal Joseph Radetzky von Radetz over the Austrian army and says Charles Albert abdicated after the Austrian forces occupied Novara. The 1911 life of Charles Albert dates the return to the field on 12 March 1849, gives the chief command to Chrzanowski, and says he was defeated at La Bicocca near Novara on the 23rd, after a Ticino crossing dated 20 April in that article. It says Charles Albert then asked terms of Radetzky and abdicated. The 1911 Novara article calls Novara a town of Piedmont, Italy, and says the 1849 battle led to the abdication of Charles Albert and an Austrian occupation of the city. The March day and the April day are not the same, so the card uses the year 1849. Joseph, Wojciech, the word Polish, and the strengths are omitted. Radetzky and Chrzanowski had no lives.',
+  mapNote: 'Novara, where Radetzky’s Austrians defeated the army Chrzanowski commanded in 1849, and Charles Albert abdicated.',
+  story: {
+    cause: 'Sardinia’s king sent his host back to war in 1849.',
+    what: 'The Austrian host broke that force at Novara.',
+    consequence: 'He then gave up the crown he had worn.',
+  },
+  levels: {
+    primary: {
+      cause: 'Charles Albert, king of Sardinia, took the field again in 1849 and gave Chrzanowski command of the army. That army met Radetzky’s Austrians at Novara.',
+      what: 'The battle at Novara went against the army Chrzanowski commanded. Radetzky’s Austrians defeated it and occupied Novara.',
+      consequence: 'Charles Albert abdicated once the defeat was clear. Austrian troops held Novara after the battle.',
+    },
+    secondary: {
+      cause: 'The pause between Sardinia and Austria did not hold. During 1849 the king returned to the field and set Chrzanowski over the soldiers he sent out. Radetzky directed the Austrians who received that force at Novara. Choosing to fight there, inside a war already under way, opened the action. No fresh quarrel was invented for the meeting.',
+      what: 'Combat at Novara in 1849 turned against the soldiers Chrzanowski had posted. Pressure from the Austrian side continued until that body broke and left Novara in Radetzky’s hands. No list of companies is copied, and no hour of the first shot is stored. The course of the year at Novara is the overthrow of the army and the Austrian possession of the ground.',
+      consequence: 'After the firing ended, the king had resigned the crown and Austrian soldiers remained in Novara. The force that had tried to beat them did not recover Novara. Later terms belong elsewhere. What 1849 settled is a broken army, an abdication, and an Austrian hold on the city.',
+    },
+    university: {
+      cause: 'Sardinia’s renewal of the contest in 1849 placed Charles Albert’s host, Chrzanowski at its head, opposite the Austrians whom Radetzky conducted. Giving battle at Novara, rather than declining the ground, is the decision that produced the action. No separate war was opened that season. A kingdom already engaged with Austria simply fought where the hosts came together. The larger struggle was already in motion. This collision did not create another. Novara was where that return to campaigning reached its crisis.',
+      what: 'The labour at Novara in 1849 was the ruin of the host Chrzanowski led. Radetzky’s Austrians kept up the attack until that force could not retain Novara. He stayed the general named for the side that prevailed. Particular battalions and any tally of the fallen stay outside the account. The work kept is the collapse of that host and the Austrian retention of Novara once the result was clear. A battlefield passed out of the hands of the army that had stood there.',
+      consequence: 'Loss at Novara left the Austrian host in Novara and cost Charles Albert the crown he held as king of Sardinia. The soldiers who had hoped to beat that host did not keep possession when the struggle stopped. Resignation of the crown followed the loss. A later settlement belongs to another date. The result preserved for 1849 is the failure of that host at Novara, the king’s abdication, and the Austrian occupation of the city. The action turned a renewed campaign into a lost field in Piedmont.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Novara_(1849)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Charles_Albert', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Novara', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const radetzky: EraFigure = {
+  id: 'radetzky',
+  name: 'Radetzky',
+  role: 'commander',
+  country: 'Austria',
+  allegiance: 'Austria',
+  note: 'Wikipedia calls him Field Marshal Joseph Radetzky von Radetz, the commander of the Austrian army at Novara in 1849. The 1911 life of Charles Albert names Radetzky as the general of whom the king asked terms after the defeat. Joseph and the title Field Marshal are not in that life, so the name used is Radetzky.',
+  bio: {
+    primary: 'Radetzky commanded the Austrian army that defeated Chrzanowski’s force at Novara in 1849 and occupied Novara.',
+    secondary: 'Radetzky directed the Austrian army that fought at Novara in 1849. His soldiers defeated the force Chrzanowski commanded and held Novara after the battle. The life attached to his name is that command and that result. No personal count of the fallen is stored. What remains is his conduct of the Austrians at Novara.',
+    university: 'Radetzky is the Austrian commander whose army fought at Novara in 1849 and beat the force Chrzanowski led. He had brought those soldiers to Novara and kept the field once the fighting turned. The opposing army did not remain in possession. He stayed with the side that won, and Austrian troops held Novara after the defeat. No table of companies is adopted. What remains is his conduct of the Austrian army at Novara in 1849.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Novara_(1849)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Charles_Albert', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const chrzanowski: EraFigure = {
+  id: 'chrzanowski',
+  name: 'Chrzanowski',
+  role: 'commander',
+  country: 'Sardinia',
+  allegiance: 'Sardinia',
+  note: 'Wikipedia lists Wojciech Chrzanowski among the commanders at Novara. The 1911 life of Charles Albert says the king gave the chief command to the Polish general Chrzanowski, who was defeated at La Bicocca near Novara. Wojciech and the word Polish are not shared, so the name used is Chrzanowski.',
+  bio: {
+    primary: 'Chrzanowski commanded the army that the Austrians defeated at Novara in 1849, before Charles Albert abdicated.',
+    secondary: 'Chrzanowski held command of the army that met the Austrians at Novara in 1849. That force was defeated, and Novara passed to the Austrians. The life attached to his name is that command and that loss. No personal count of the fallen is stored. What remains is his conduct of the army beaten at Novara.',
+    university: 'Chrzanowski is the commander whose army was defeated at Novara in 1849. He had been given that command for the return to the field, and the Austrians beat the force he led. Novara did not stay in his army’s hands. Charles Albert abdicated after the defeat. No table of companies is adopted. What remains is his conduct of the army at Novara, and the loss that closed the fight in 1849.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Novara_(1849)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Charles_Albert', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const novara1849Place: EraLine = {
+  id: 'novara_1849_place',
+  name: 'Novara',
+  from: '1849',
+  to: '1849',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Austria',
+  summary: 'In 1849 Radetzky’s Austrians defeated the army Chrzanowski commanded at Novara, and Charles Albert abdicated.',
+  waypoints: [{ name: 'Novara', lat: 45.4464036, lng: 8.6196550 }],
+  sources: novara1849.sources,
+};
+
+export const novara1849Links: EraLink[] = [
+  { lineId: 'novara_1849_place', eventId: 'novara_1849', at: 0 },
+];
+
+export const castelfidardo1860: EraEvent = {
+  id: 'castelfidardo_1860',
+  date: '1860-09-18',
+  precision: 'day',
+  title: 'Battle of Castelfidardo',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Sardinia', 'Papal States'],
+  figures: ['enrico_cialdini'],
+  note: 'Wikipedia dates the battle 18 September 1860 near Castelfidardo in the Marche, names Enrico Cialdini, and calls the result a Sardinian victory that kept the Papal forces from Ancona. History of War dates the battle 18 September 1860, calls it the chief action of the Piedmontese invasion of the Papal States, and says it split the Papal field army. It names General Cialdini. The 1911 life of Cialdini says he won the battle of Castelfidardo and took Ancona. The capture of Ancona is the sequel in that life, so the card stops at the defeat short of Ancona. The Papal commander’s name is not the same string on the Wikipedia page and the History of War page, so no Papal life was added.',
+  mapNote: 'Castelfidardo in the Marches, where Enrico Cialdini’s column defeated the Papal army on 18 September 1860.',
+  story: {
+    cause: 'Piedmont’s soldiers crossed into Papal land during 1860.',
+    what: 'Their column scattered the local force on 18 September.',
+    consequence: 'That beaten body never came to Ancona still whole.',
+  },
+  levels: {
+    primary: {
+      cause: 'In September 1860 a Sardinian army invaded the Papal States. Enrico Cialdini’s column met the Papal troops at Castelfidardo, in the Marches.',
+      what: 'The battle on 18 September 1860 went to the Sardinian side. Cialdini’s men defeated the Papal army at Castelfidardo.',
+      consequence: 'The Papal field army did not stay whole, and it did not reach Ancona as one body. Castelfidardo remained a Sardinian victory.',
+    },
+    secondary: {
+      cause: 'During September 1860 Piedmont sent soldiers into the Papal States, and Enrico Cialdini directed a column of that invasion. Papal troops were moving with Ancona as their aim when the column met them at Castelfidardo, in the Marches. He accepted battle there rather than let that body pass. The collision was a set fight inside an invasion already begun.',
+      what: 'Combat on 18 September 1860 occupied the ground at Castelfidardo. Cialdini’s soldiers attacked the Papal position and carried the contest through. The opposing troops did not keep their advantage once his line had pressed home, and the Papal field army was split. No roll of battalions is copied, and no clock hour of the first shot is kept.',
+      consequence: 'When the firing closed, the Papal army had been broken and the result stayed with the Sardinian side. Those men did not go on to Ancona as a single force. Cialdini’s column was the side that won. Later miles of the invasion belong to other dates. What 18 September 1860 settled is a Papal defeat at Castelfidardo.',
+    },
+    university: {
+      cause: 'The Papal States in September 1860 were entered by a Sardinian invasion, and Enrico Cialdini’s column was the body that came against the Papal troops at Castelfidardo in the Marches. Giving battle at Castelfidardo, rather than allowing the Papal march toward Ancona to continue untouched, is the choice that produced the engagement of 18 September. No separate war was declared for the morning. The invasion already under way simply fought where the roads met. This meeting did not invent a new quarrel.',
+      what: 'The business at Castelfidardo on 18 September 1860 was a fight the Sardinian column won. Cialdini sent his men against the Papal post, and the defence could not keep the field once the attack had been driven in. He remained the commander named for the winning side. Particular companies and any count of the fallen stay out. The labour preserved is the defeat of that Papal force and the breaking of its order before Ancona.',
+      consequence: 'Success at Castelfidardo left Cialdini’s column the side that had won, and it cost the Papal army the chance to reach Ancona still formed as one body. The men who had tried to keep that road did not remain in possession when the firing stopped. A longer advance belongs to later days. The consequence kept for 18 September 1860 is the Sardinian victory at Castelfidardo and the failure of that Papal stand in the Marches.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Castelfidardo', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_castelfidardo.html', publisher: 'History of War' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cialdini,_Enrico', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const enricoCialdini: EraFigure = {
+  id: 'enrico_cialdini',
+  name: 'Enrico Cialdini',
+  role: 'commander',
+  country: 'Italy',
+  allegiance: 'Sardinia',
+  note: 'Wikipedia calls him General Enrico Cialdini, commander of the Sardinian column at Castelfidardo on 18 September 1860. The 1911 article is headed Cialdini, Enrico, and says he won the battle of Castelfidardo. History of War names General Cialdini on that day.',
+  bio: {
+    primary: 'Enrico Cialdini commanded the Sardinian column that defeated the Papal army at Castelfidardo on 18 September 1860.',
+    secondary: 'Enrico Cialdini directed the Sardinian column that fought at Castelfidardo on 18 September 1860. His soldiers defeated the Papal army there and broke it short of Ancona. The life attached to his name is that command and that victory. No personal count of the fallen is stored. What remains is his conduct of the column at Castelfidardo.',
+    university: 'Cialdini is the Sardinian commander whose column fought at Castelfidardo on 18 September 1860 and beat the Papal army. He had brought those soldiers into the Marches and gave battle at Castelfidardo rather than let the Papal force pass. The defence did not keep the field once the fighting turned. He remained with the side that won. No table of companies is adopted. What remains is his conduct of the column at Castelfidardo, and the victory that closed the day.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Castelfidardo', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_castelfidardo.html', publisher: 'History of War' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cialdini,_Enrico', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const castelfidardo1860Place: EraLine = {
+  id: 'castelfidardo_1860_place',
+  name: 'Castelfidardo',
+  from: '1860-09-18',
+  to: '1860-09-18',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Sardinia',
+  summary: 'On 18 September 1860 Enrico Cialdini’s Sardinian column defeated the Papal army at Castelfidardo.',
+  waypoints: [{ name: 'Castelfidardo', lat: 43.4645740, lng: 13.5467001 }],
+  sources: castelfidardo1860.sources,
+};
+
+export const castelfidardo1860Links: EraLink[] = [
+  { lineId: 'castelfidardo_1860_place', eventId: 'castelfidardo_1860', at: 0 },
+];
