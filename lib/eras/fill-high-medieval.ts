@@ -4249,7 +4249,8 @@ export const macbeth1040: EraEvent = {
   fronts: ["british_isles"],
   countries: ["Scotland"],
   figures: ["macbeth", "duncan_i"],
-  note: "The king’s life dates Duncan I’s death to 1040, says Duncan attacked Moray and was killed in action by Macbeth’s troops, and says Macbeth was Scottish king from 1040. It adds that some sources make them cousins, and it names Bothnagowan, now Pitgaveny, near Elgin. The year list, under 1040, says Macbeth seized the Scottish kingdom by killing his cousin Duncan I in battle. Moray, the troops, Bothnagowan, Pitgaveny, Elgin, and the hedged cousinage are not in both. The year used is 1040.",
+  note: "The king’s life says Duncan attacked Moray and was killed in action by Macbeth’s troops at Bothnagowan, now Pitgaveny, near Elgin, probably on 14 August 1040. A chronology of events outside the Muslim world says Macbeth killed Duncan in a battle near Elgin on 14 August and was then crowned. Another chronology says Macbeth seized the Scottish kingdom by killing Duncan in battle, and it does not name Elgin or the day. Bothnagowan, Pitgaveny, Moray, the August day, and the cousinage stay out of the text. The year used is 1040.",
+  mapNote: "Duncan was killed in battle near Elgin in 1040, so the point sits on that Scottish town.",
   levels: {
     primary: {
       cause: "Duncan I still wore the Scottish crown when the fighting of 1040 began.",
@@ -4269,6 +4270,7 @@ export const macbeth1040: EraEvent = {
   },
   sources: [
     { url: "https://en.wikipedia.org/wiki/Macbeth,_King_of_Scotland", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
 };
@@ -4931,6 +4933,155 @@ export const seville1248: EraEvent = {
     },
     {
       url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spain",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const salerno1076: EraEvent = {
+  id: "salerno_1076",
+  date: "1076-12",
+  precision: "month",
+  title: "Capture of Salerno",
+  kind: "siege",
+  fronts: ["italy"],
+  countries: ["Normans"],
+  figures: ["robert_guiscard"],
+  note: "The conquest narrative says the Normans under Richard of Capua and Robert Guiscard besieged Salerno in the summer of 1076, that the city submitted on 13 December 1076, and that the citadel fell in May 1077. The 1911 life of Robert Guiscard says that in December 1076 he took Salerno and expelled the Lombard prince Gisulf. The 13th, the May handover, and Richard stay out of the dated line. The month used here is December 1076.",
+  mapNote: "Salerno is the southern Italian city Robert Guiscard took in December 1076, so the point sits on that city.",
+  story: {
+    cause: "A Norman duke set his army against the city of Salerno.",
+    what: "The city fell to Robert Guiscard in December 1076.",
+    consequence: "Salerno left its old prince and stayed with the Normans.",
+  },
+  levels: {
+    primary: {
+      cause: "A Lombard capital on the southern coast still stood when Guiscard chose it for attack.",
+      what: "December 1076 ended the siege, and his soldiers received the town of Salerno.",
+      consequence: "The prince lost his capital, and Norman rule replaced him in the city.",
+    },
+    secondary: {
+      cause: "A famous seat by the Tyrrhenian still answered to a Lombard ruler when 1076 opened. Robert Guiscard would not leave that seat to chance or to a neighbour. He brought Norman soldiers against Salerno and kept them there until the walls could be called taken. The prize was the town itself. A payment collected in the fields would not have closed the season he had begun.",
+      what: "The pressure ended in December 1076. Salerno submitted, and the men under Robert Guiscard received it. Occupation, not a bargain struck far inland, finished the resistance inside the circuit of the walls. The ruler who had tried to hold them could not. What that month records is the Norman possession of the city.",
+      consequence: "After the surrender, Norman authority stood where the Lombard house had ruled. Robert Guiscard kept Salerno. Quarrels with Rome in later years are another story. What December 1076 secured was the coastal city in his hands, the older independence of that capital gone and the siege at an end.",
+    },
+    university: {
+      cause: "Norman authority along the southern shore was incomplete while Salerno remained a Lombard capital outside it. Robert Guiscard treated the reduction of that capital as the labour of 1076 and would not break the effort off. Mastery of the city was the stake. He aimed the operation at the prince who still held it, rather than leave so great a port in other hands through another year of open independence. Delay would have left the place seated beyond his reach. He refused that delay, and the season was spent on the siege he had opened against the town.",
+      what: "Submission came in December 1076, when Salerno passed to the attackers and Robert Guiscard took possession. Defenders who had stocked the city could not deny him the result. The deed of that month is the capture, carried through at Salerno and finished before the year turned. He could then treat the port as his. Towers and stores are not catalogued. The city alone is the prize that changed hands, and the commander who had pressed the siege is the man who received it.",
+      consequence: "Recovery of Salerno left its former prince without the capital he had tried to keep. Robert Guiscard’s hold on the city dates from that December. Later Italian quarrels belong to other years. What the operation secured was Salerno under the Norman leader who had taken it, the old rule finished and the city no longer a centre of resistance to him. Defiance inside the walls had no capital left from which to challenge the man who now held the place.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Norman_conquest_of_southern_Italy",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Robert_Guiscard",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const sidon1110: EraEvent = {
+  id: "sidon_1110",
+  date: "1110",
+  precision: "year",
+  title: "Capture of Sidon",
+  kind: "siege",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Jerusalem", "Norway"],
+  figures: ["baldwin_i", "sigurd_i"],
+  note: "The siege narrative dates the operation from 19 October to 5 December 1110, gives Sigurd sixty ships, and says he was received at Acre before going on to Sidon. The 1911 Crusades article says that in 1110 Baldwin captured Sidon with the aid of Sigurd of Norway, who had started in 1107 with a fleet of fifty-five ships. The days, the two ship counts, the 1107 start, and Acre stay out of the dated line. The year used here is 1110.",
+  mapNote: "Sidon is the coastal city Baldwin I and Sigurd of Norway captured in 1110, so the point sits on that city.",
+  story: {
+    cause: "Baldwin of Jerusalem still wanted a Muslim port on the coast.",
+    what: "In 1110 Sigurd of Norway helped him take Sidon.",
+    consequence: "The city then stood with the crusaders who had besieged it.",
+  },
+  levels: {
+    primary: {
+      cause: "A Norwegian king reached the Levant with ships while Baldwin I still faced hostile ports.",
+      what: "In 1110 those two rulers captured Sidon, and the city fell to their attack.",
+      consequence: "Muslim keeping of that harbour ended, and the kingdom of Jerusalem held the port.",
+    },
+    secondary: {
+      cause: "The Syrian shore still had a fortified Muslim town when a northern fleet came east in 1110. Baldwin I, king of Jerusalem, needed ships if that town was to be taken. Sigurd, king of Norway, had brought the hulls. Together they turned the season on Sidon rather than leave the port for another reign. Nothing short of the city would close the venture they had joined.",
+      what: "Fighting in 1110 ended when Sidon yielded. Baldwin pressed the landward side and Sigurd’s men held the sea, and the defenders could not keep both. Occupation, not a tribute left with the old garrison, was the outcome. The town they had marked on the coast passed out of hostile keeping before the year closed.",
+      consequence: "Once the blow was finished, hostile command of Sidon was gone. Crusading authority stood where another power had kept the walls. Later wars along the same shore belong to other years. What 1110 produced was the harbour taken, Baldwin and Sigurd having carried the siege through to a capture.",
+    },
+    university: {
+      cause: "Latin power on the Levantine coast was still short of Sidon when 1110 brought a Norwegian fleet into eastern waters. Baldwin I treated the reduction of that fortified harbour as work that could not wait through another sailing season. Sigurd of Norway supplied the ships the land army lacked. The stake was the town itself, not a ransom collected offshore. A quiet withdrawal would have left the quay in other hands. The year appointed for the attempt was 1110, and nothing short of possession satisfied the purpose the two kings had set.",
+      what: "Resistance inside Sidon ended in surrender during 1110. Baldwin’s host, acting with the Norwegian fleet Sigurd commanded, received the town, and the garrison that had kept it could not refuse them. Days inside the year stay aside. What the operation produced was occupation, completed in that year and left in crusader hands. Towers and banners are not catalogued, because the result is the transfer of the place rather than a tally of stones. The harbour alone is the prize that changed masters under the kings who had pressed it.",
+      consequence: "Dominion over Sidon rested with Jerusalem once the garrison had yielded. Another government no longer commanded the port. Subsequent campaigns along the same coast are a sequel, not the result this year must carry. The result is Sidon in crusader possession after 1110, the harbour having changed masters under Baldwin and under the Norwegian king whose ships had made the sea side of the siege possible. Neighbours who watched the fall are not the story of this season. The new holders of the quay are what the year leaves behind.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Sidon",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Crusades",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const sigurd: EraFigure = {
+  id: "sigurd_i",
+  name: "Sigurd of Norway",
+  role: "ruler",
+  country: "Norway",
+  allegiance: "Norway",
+  note: "The siege narrative calls him King Sigurd and says a Norwegian fleet under his command reached the Levant in the summer of 1110 and that he accompanied Baldwin to take Sidon. The 1911 Crusades article calls him Sigurd of Norway and says Baldwin captured Sidon in 1110 with his aid. Sixty ships against fifty-five, the October and December days, and a start in 1107 are not in both.",
+  bio: {
+    primary: "Sigurd, king of Norway, helped Baldwin I of Jerusalem capture the city of Sidon in 1110.",
+    secondary: "He was the Norwegian king who brought a fleet to the Levant in 1110 and joined Baldwin I at the siege of Sidon. The city fell with his ships on the seaward side of the walls. His part is that help, given in the year the port was taken, rather than a later reign told only at home. The capture of Sidon is the deed that marks the life they share.",
+    university: "Sigurd is the king of Norway whom the notices of 1110 place at Sidon, beside Baldwin I of Jerusalem. He had brought the fleet without which the landward attack could not close the harbour, and he stayed until the city was taken. A count of hulls is not required for the life, nor is the year he left his own kingdom. What remains is his command of those ships and his part in the capture of Sidon, the coastal city the two kings seized in 1110. Later voyages are another story. This life ends with the port in crusader hands and the Norwegian king among the men who had taken it.",
+  },
+  sources: sidon1110.sources,
+};
+
+export const meloria1284: EraEvent = {
+  id: "meloria_1284",
+  date: "1284-08",
+  precision: "month",
+  title: "Battle of Meloria",
+  kind: "battle",
+  fronts: ["italy"],
+  countries: ["Genoa", "Pisa"],
+  figures: [],
+  note: "The battle narrative says the fight was near the islet of Meloria on 5 and 6 August 1284, between the fleets of Genoa and Pisa. The 1911 Pisa article says the great battle of Meloria took place on 6 August 1284. The 5th, a single day of the 6th, and the galley counts stay out of the dated line. The month used here is August 1284. Meloria is an islet and a reef, not a town, so it is not pinned.",
+  story: {
+    cause: "Genoa and Pisa had long fought for command of the sea.",
+    what: "In August 1284 their fleets met off the islet of Meloria.",
+    consequence: "Genoa won the fight, and the Pisan fleet was broken.",
+  },
+  levels: {
+    primary: {
+      cause: "Two Italian republics still disputed the western Mediterranean when the summer of 1284 opened.",
+      what: "Off Meloria their warships met, and Genoa defeated the fleet Pisa had sent out.",
+      consequence: "Pisa lost the battle, and Genoese strength at sea stood higher after that August.",
+    },
+    secondary: {
+      cause: "Rival maritime cities had spent years contesting islands, trade, and the open water between them. By 1284 Genoa and Pisa were ready for a meeting that would not be another skirmish. Meloria, an islet in the Ligurian Sea, was where that meeting was fixed. Each republic committed the fleet it could still put to sea. The season would show which city left with the advantage.",
+      what: "The collision came in August 1284. Off Meloria the Genoese defeated the Pisan warships, and half a proud naval tradition failed in a single action. No tally of galleys is copied into the result. The course that stands is a Genoese victory at sea and a Pisan fleet that could not overturn it before the month ended.",
+      consequence: "Pisa did not depart Meloria in possession of the advantage. Genoa held the success of August 1284, and the beaten city faced a poorer future on the water. Later bargains over prisoners belong to other hands. What remains is a Pisan defeat and a Genoese mastery of that fight, won off the islet that gives the battle its name.",
+    },
+    university: {
+      cause: "Command of the Tyrrhenian was still contested when Genoa and Pisa brought their fleets to a decision in 1284. Years of raids and island quarrels had not produced a winner both cities would accept. Meloria was the water appointed for the trial. Each side treated the meeting as the season’s necessary risk and would not break it off. The stake was which republic would leave as master of the fight. Withdrawal before a winner was known was refused, and August was the month in which that refusal was tested.",
+      what: "Success closed when the Genoese overcame the Pisan ships opposite them. The scene remained the water off Meloria. The deed of August 1284 is that overcoming, the Pisan side yielding and Genoa left with the result. Counts of the dead and of the hulls engaged stay aside. Between those two fleets the islet’s name stayed the name of a clear decision. Nothing about the action left the outcome uncertain once the Pisan warships had given way.",
+      consequence: "The prospect of the day passed to Genoa with the failure of the fleet Pisa had sent. Initiative on that water no longer belonged to the beaten city. The battle left the Genoese masters of the result, and 1284 closed on that gain rather than on a reverse they would have had to repair off the same islet. No second meeting that month was required to show which republic departed with the advantage. Pisa’s naval prime did not survive the loss.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Meloria",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Pisa",
       publisher: "Encyclopaedia Britannica",
     },
   ],

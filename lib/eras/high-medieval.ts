@@ -159,6 +159,10 @@ import {
   ferdinandIii,
   cordoba1236,
   seville1248,
+  salerno1076,
+  sidon1110,
+  sigurd,
+  meloria1284,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -1801,6 +1805,55 @@ const seville1248Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'seville_1248_place', eventId: 'seville_1248', at: 0 }],
 };
 
+const macbeth1040Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'macbeth_1040_place',
+    name: 'Elgin',
+    from: '1040',
+    to: '1040',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Scotland',
+    summary:
+      'In 1040 Macbeth’s men killed Duncan in a battle near Elgin, and Macbeth took the Scottish crown.',
+    waypoints: [{ name: 'Elgin', lat: 57.6487891, lng: -3.3148459 }],
+    sources: macbeth1040.sources,
+  },
+  links: [{ lineId: 'macbeth_1040_place', eventId: 'macbeth_1040', at: 0 }],
+};
+
+const salerno1076Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'salerno_1076_place',
+    name: 'Salerno',
+    from: '1076-12',
+    to: '1076-12',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Normans',
+    summary: 'In December 1076 Robert Guiscard took the city of Salerno.',
+    waypoints: [{ name: 'Salerno', lat: 40.6803601, lng: 14.7594542 }],
+    sources: salerno1076.sources,
+  },
+  links: [{ lineId: 'salerno_1076_place', eventId: 'salerno_1076', at: 0 }],
+};
+
+const sidon1110Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'sidon_1110_place',
+    name: 'Sidon',
+    from: '1110',
+    to: '1110',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Jerusalem',
+    summary: 'In 1110 Baldwin I and Sigurd of Norway captured the coastal city of Sidon.',
+    waypoints: [{ name: 'Sidon', lat: 33.5642272, lng: 35.3753211 }],
+    sources: sidon1110.sources,
+  },
+  links: [{ lineId: 'sidon_1110_place', eventId: 'sidon_1110', at: 0 }],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -2457,9 +2510,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Macbeth takes Scotland',
       monthLabel: '1040',
       events: [macbeth1040],
-      lines: [],
+      lines: [macbeth1040Point.line],
       figures: [macbethKing, duncanI],
-      links: [],
+      links: macbeth1040Point.links,
     },
     {
       id: 'rajput-1192',
@@ -2577,6 +2630,33 @@ export const HIGH_MEDIEVAL = {
       lines: [seville1248Point.line],
       figures: [ferdinandIii],
       links: seville1248Point.links,
+    },
+    {
+      id: 'salerno-1076',
+      title: 'Capture of Salerno',
+      monthLabel: 'December 1076',
+      events: [salerno1076],
+      lines: [salerno1076Point.line],
+      figures: [robertGuiscard],
+      links: salerno1076Point.links,
+    },
+    {
+      id: 'sidon-1110',
+      title: 'Capture of Sidon',
+      monthLabel: '1110',
+      events: [sidon1110],
+      lines: [sidon1110Point.line],
+      figures: [baldwinI, sigurd],
+      links: sidon1110Point.links,
+    },
+    {
+      id: 'meloria-1284',
+      title: 'Battle of Meloria',
+      monthLabel: 'August 1284',
+      events: [meloria1284],
+      lines: [],
+      figures: [],
+      links: [],
     },
   ] as EraEpisode[],
 };
