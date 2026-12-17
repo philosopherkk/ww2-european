@@ -3099,6 +3099,21 @@
       "cause": "Fighting broke out between two neighbours. Soldiers crossed the border to remove Cambodia’s harsh rulers.",
       "what": "In January 1979, advancing troops reached Phnom Penh. They pushed the old leaders out of power.",
       "consequence": "Those rulers lost control of Phnom Penh. A new chapter began across the emptied streets."
+    },
+    "justinian_constantinople_705": {
+      "cause": "A banished ruler came back in 705. Bulgarian riders rode beside him.",
+      "what": "Together they seized the capital. He wore the crown inside it again.",
+      "consequence": "Leontius and Tiberius then lost their heads after the taking."
+    },
+    "seville_913": {
+      "cause": "In 913 a Cordoban prince still wanted a great river town.",
+      "what": "Seville opened to him. His soldiers stayed inside the walls.",
+      "consequence": "From then the river town obeyed the prince at Córdoba."
+    },
+    "antioch_969": {
+      "cause": "Imperial soldiers set their minds on a famous Syrian town.",
+      "what": "During 969 they broke into Antioch and kept it.",
+      "consequence": "The town’s old masters were gone. Imperial power remained."
     }
   },
   "eventRewrites": {

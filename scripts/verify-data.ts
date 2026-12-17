@@ -81,11 +81,7 @@ const ERA_SHORT_LEVEL_IDS = new Set([
 ]);
 
 /** Era events that do not yet have a story. Coverage may only shrink. */
-const ERA_STORY_GAPS = new Set([
-  'justinian_constantinople_705',
-  'seville_913',
-  'antioch_969',
-]);
+const ERA_STORY_GAPS = new Set<string>();
 
 /**
  * The same incident is filed on both sides of a chapter boundary.
