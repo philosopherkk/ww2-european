@@ -163,6 +163,12 @@ import {
   sidon1110,
   sigurd,
   meloria1284,
+  ascalon1153,
+  baldwinIii,
+  durnkrut1278,
+  montaperti1260,
+  ottokarIi,
+  rudolphI,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -1854,6 +1860,54 @@ const sidon1110Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'sidon_1110_place', eventId: 'sidon_1110', at: 0 }],
 };
 
+const ascalon1153Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'ascalon_1153_place',
+    name: 'Ascalon',
+    from: '1153',
+    to: '1153',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Jerusalem',
+    summary: 'In 1153 Baldwin III took Ascalon, and the coastal city joined the kingdom of Jerusalem.',
+    waypoints: [{ name: 'Ascalon', lat: 31.6738510, lng: 34.5752428 }],
+    sources: ascalon1153.sources,
+  },
+  links: [{ lineId: 'ascalon_1153_place', eventId: 'ascalon_1153', at: 0 }],
+};
+
+const durnkrut1278Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'durnkrut_1278_place',
+    name: 'Dürnkrut',
+    from: '1278-08-26',
+    to: '1278-08-26',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Germany',
+    summary: 'On 26 August 1278 Rudolph defeated Ottokar near Dürnkrut, and the Bohemian king was killed.',
+    waypoints: [{ name: 'Dürnkrut', lat: 48.4717951, lng: 16.8499148 }],
+    sources: durnkrut1278.sources,
+  },
+  links: [{ lineId: 'durnkrut_1278_place', eventId: 'durnkrut_1278', at: 0 }],
+};
+
+const montaperti1260Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'montaperti_1260_place',
+    name: 'Montaperti',
+    from: '1260-09-04',
+    to: '1260-09-04',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Siena',
+    summary: 'On 4 September 1260 a Sienese army routed the Florentines at Montaperti.',
+    waypoints: [{ name: 'Montaperti', lat: 43.3278130, lng: 11.4316667 }],
+    sources: montaperti1260.sources,
+  },
+  links: [{ lineId: 'montaperti_1260_place', eventId: 'montaperti_1260', at: 0 }],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -2657,6 +2711,33 @@ export const HIGH_MEDIEVAL = {
       lines: [],
       figures: [],
       links: [],
+    },
+    {
+      id: 'ascalon-1153',
+      title: 'Capture of Ascalon',
+      monthLabel: '1153',
+      events: [ascalon1153],
+      lines: [ascalon1153Point.line],
+      figures: [baldwinIii],
+      links: ascalon1153Point.links,
+    },
+    {
+      id: 'durnkrut-1278',
+      title: 'Battle of Dürnkrut',
+      monthLabel: 'August 1278',
+      events: [durnkrut1278],
+      lines: [durnkrut1278Point.line],
+      figures: [rudolphI, ottokarIi],
+      links: durnkrut1278Point.links,
+    },
+    {
+      id: 'montaperti-1260',
+      title: 'Battle of Montaperti',
+      monthLabel: 'September 1260',
+      events: [montaperti1260],
+      lines: [montaperti1260Point.line],
+      figures: [],
+      links: montaperti1260Point.links,
     },
   ] as EraEpisode[],
 };

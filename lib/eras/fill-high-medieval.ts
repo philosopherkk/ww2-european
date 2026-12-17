@@ -5086,3 +5086,184 @@ export const meloria1284: EraEvent = {
     },
   ],
 };
+
+
+export const ascalon1153: EraEvent = {
+  id: "ascalon_1153",
+  date: "1153",
+  precision: "year",
+  title: "Capture of Ascalon",
+  kind: "siege",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Jerusalem"],
+  figures: ["baldwin_iii"],
+  note: "The siege narrative dates the operation from 25 January to 22 August 1153 and calls the capture a success for King Baldwin III. The 1911 life says he attempted the siege of Ascalon in the spring of 1153 and that he was successful, the city becoming part of the kingdom of Jerusalem. The January start, the August day, and a later plan to invade Egypt stay out of the dated line. The year used here is 1153.",
+  mapNote: "Ascalon is the coastal city Baldwin III took in 1153, so the point sits on that city.",
+  story: {
+    cause: "Baldwin still needed the last hostile port on his coast.",
+    what: "In 1153 his soldiers captured the city of Ascalon.",
+    consequence: "The harbour then belonged to the kingdom of Jerusalem.",
+  },
+  levels: {
+    primary: {
+      cause: "Egypt’s garrison in the south still sent parties against the Latin kingdom’s roads and farms.",
+      what: "Baldwin III kept his host at the walls through 1153 until the defenders yielded the town.",
+      consequence: "Jerusalem held Ascalon, and the old raiding base on that shore was closed.",
+    },
+    secondary: {
+      cause: "A Fatimid castle on the southern shore had outlasted earlier kings of Jerusalem. Baldwin III chose 1153 for a full siege of Ascalon. He brought the army of his realm against those walls and kept it there through the season. The stake was the city, not a ransom collected outside the ditch. He would not break the effort off while the fortress still answered to Egypt.",
+      what: "The pressure ended when Ascalon surrendered in 1153. Baldwin’s men received the town, and the company that had guarded it could not hold the circuit. Occupation, rather than a tribute left with the former keepers, finished the resistance. What that year records is the kingdom’s possession of the coastal city.",
+      consequence: "After the surrender, crusader authority stood where a Fatimid garrison had ruled. Baldwin III kept Ascalon. Quarrels farther north belong to other seasons. What 1153 secured was the southern harbour in his hands, the older independence of that fortress gone.",
+    },
+    university: {
+      cause: "Frankish mastery of the Palestinian littoral was incomplete while Ascalon remained a hostile castle beyond the kingdom’s grasp. Baldwin III treated the reduction of that castle as the labour of 1153 and refused to postpone it. Control of the anchorage was the prize. He aimed the operation at the power that still supplied the place, rather than leave so useful a station in other hands through another year of open defiance. Delay would have left the quay seated beyond his reach.",
+      what: "Submission came in 1153, when Ascalon passed to the attackers and Baldwin III took possession. Defenders who had stocked the fortress could not deny him the result. The deed of that year is the capture, carried through at Ascalon and finished before the calendar turned. He could then treat the port as his. Towers and stores are not catalogued. The city alone is the prize that changed hands.",
+      consequence: "Loss of Ascalon left its former holders without the coastal station they had tried to keep. Baldwin’s hold on the city dates from that year. Later Egyptian wars belong elsewhere. What the operation secured was Ascalon under the king who had taken it, the old rule finished and the town no longer a centre of raids against him. Defiance inside the walls had no harbour left from which to challenge the man who now held the place.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Ascalon",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Baldwin_III.",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const baldwinIii: EraFigure = {
+  id: "baldwin_iii",
+  name: "Baldwin III of Jerusalem",
+  role: "ruler",
+  country: "Jerusalem",
+  allegiance: "Jerusalem",
+  note: "The siege narrative calls him King Baldwin III of Jerusalem and says the capture of Ascalon on 22 August 1153 was a major success for him. The 1911 life says that in the spring of 1153 he attempted the siege of Ascalon and was successful. The August day stays out of the life. The year used here is 1153.",
+  bio: {
+    primary: "Baldwin III, king of Jerusalem, besieged Ascalon in 1153 and added that coastal city to his kingdom.",
+    secondary: "He was the Jerusalem king who, after duties farther north, opened a siege of Ascalon in the spring of 1153 and carried it through. The fortress that had stood outside the realm became part of it. His part in this year is that capture. Later plans against Egypt are another story. The fall of Ascalon is the deed these notices share.",
+    university: "Baldwin III stands as king of Jerusalem in the year Ascalon was taken. He brought the host that received the city in 1153, and the fortress’s name is the name of his gain. A count of his years on the throne before this siege is not required for the life. What remains is his command and his success at Ascalon, the stronghold his soldiers took in that year. Later ventures are a sequel. The life that stands is the king who captured that coastal city.",
+  },
+  sources: ascalon1153.sources,
+};
+
+export const durnkrut1278: EraEvent = {
+  id: "durnkrut_1278",
+  date: "1278-08-26",
+  precision: "day",
+  title: "Battle of Dürnkrut",
+  kind: "battle",
+  fronts: ["german_lands"],
+  countries: ["Germany", "Bohemia"],
+  figures: ["rudolph_i", "ottokar_ii"],
+  note: "The battle narrative places the fight on 26 August 1278 between Dürnkrut and Jedenspeigen, names Rudolph I of Habsburg against Ottokar II of Bohemia, and says Ottokar was killed. The 1911 life of Rudolph says the armies met on 26 August 1278 on the banks of the March near Dürnkrut, and that Ottakar was defeated and killed. Jedenspeigen, the plain called the Marchfeld, a Hungarian alliance, and troop counts stay out of the line. The 1911 spelling is Ottakar. The day used here is 26 August 1278.",
+  mapNote: "Dürnkrut is the village where Rudolph defeated Ottokar on 26 August 1278, so the point sits on that village.",
+  story: {
+    cause: "A Bohemian king still held lands the German king claimed.",
+    what: "On 26 August 1278 their armies met near Dürnkrut.",
+    consequence: "Rudolph won the field, and Ottokar was killed.",
+  },
+  levels: {
+    primary: {
+      cause: "Ottokar of Bohemia had kept Austrian provinces after refusing the new German king.",
+      what: "Rudolph’s host met that army beside the March on 26 August 1278 and broke it.",
+      consequence: "The Bohemian king died in the defeat, and Rudolph’s cause then prevailed.",
+    },
+    secondary: {
+      cause: "Rival claims to the Austrian lands had already produced one settlement and then a fresh quarrel. Ottokar of Bohemia raised support again and would not leave those provinces quiet. Rudolph, the German king, gathered a host to meet him. The meeting was fixed for late summer on the river March. Nothing short of a battle would decide which king left with the advantage.",
+      what: "The collision came on 26 August 1278 near the village of Dürnkrut. Rudolph’s soldiers defeated the Bohemian army, and Ottokar fell in the rout. No tally of horsemen is copied into the result. The course that stands is a German victory on that river bank and a Bohemian king who did not ride away.",
+      consequence: "Bohemia did not depart Dürnkrut in possession of the advantage. Rudolph held the success of that August day, and the provinces Ottokar had seized faced a new master. Later bargains over Moravia belong to other hands. What remains is a Bohemian defeat and the death of Ottokar, decided beside the March.",
+    },
+    university: {
+      cause: "German kingship was still contested in practice while Ottokar of Bohemia kept Austria, Styria, and the neighbouring duchies he had occupied. Rudolph treated the recovery of those lands as work that could not be left unfinished after the bargain of the previous year had failed. He brought an army to the March in 1278 and would not turn aside. The stake was which king would survive the day as master of the quarrel. Withdrawal before a winner was known was refused.",
+      what: "Decision closed on 26 August 1278, when the armies met near Dürnkrut and Ottokar was defeated and killed. The scene remained the bank of the March. The deed of that day is the overcoming, the Bohemian side yielding and Rudolph left with the result. Counts of the dead stay aside. Between those two kings the village’s name stayed the name of a clear decision. Nothing about the action left the outcome uncertain once Ottokar had fallen.",
+      consequence: "The prospect of the day passed to Rudolph with the failure of the host Bohemia had sent. Initiative in the Austrian lands no longer belonged to Ottokar. The battle left the German king master of the result, and 1278 closed on that gain rather than on a reverse he would have had to repair on the same river. No second meeting that month was required to show which sovereign departed alive. Ottokar’s challenge did not survive the loss.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_on_the_Marchfeld",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Rudolph_I.",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const rudolphI: EraFigure = {
+  id: "rudolph_i",
+  name: "Rudolph I of Habsburg",
+  role: "ruler",
+  country: "Germany",
+  allegiance: "Germany",
+  note: "The battle narrative calls him Rudolph I of Habsburg, the German king whose army met Ottokar II on 26 August 1278. The 1911 life calls him Rudolph and says that on 26 August 1278 the rival armies met near Dürnkrut and Ottakar was defeated and killed. A later paragraph of the battle narrative spells him Rudolf. Troop counts stay out of the life.",
+  bio: {
+    primary: "Rudolph, German king, defeated Ottokar of Bohemia near Dürnkrut on 26 August 1278.",
+    secondary: "He was the German king who brought an army to the river March and beat Ottokar there on 26 August 1278. The Bohemian king was killed in the defeat. Rudolph’s part is the sovereign who forced that field and kept the advantage. The battle near Dürnkrut is the deed that marks the life they share.",
+    university: "Rudolph is the German king whom the notices of 1278 place near Dürnkrut, opposite Ottokar of Bohemia. He had brought the host without which the quarrel over the Austrian lands could not be closed, and he stayed until the other king was defeated and killed. A count of riders is not required for the life. What remains is his command of that army and his victory on 26 August 1278, the day the two kings met beside the March. Later settlements are another story. This life ends with Ottokar dead and Rudolph holding the result.",
+  },
+  sources: durnkrut1278.sources,
+};
+
+export const ottokarIi: EraFigure = {
+  id: "ottokar_ii",
+  name: "Ottokar II of Bohemia",
+  role: "ruler",
+  country: "Bohemia",
+  allegiance: "Bohemia",
+  note: "The battle narrative calls him Ottokar II of Bohemia and says he was killed on 26 August 1278. The 1911 life of Rudolph calls him Ottakar and says he was defeated and killed near Dürnkrut on that day. The 1911 spelling is Ottakar. Troop counts stay out of the life.",
+  bio: {
+    primary: "Ottokar II, king of Bohemia, was defeated and killed near Dürnkrut on 26 August 1278.",
+    secondary: "He was the Bohemian king who met Rudolph’s army on the river March and lost both the battle and his life on 26 August 1278. The fight near Dürnkrut ended his challenge. His part is the sovereign who brought that host and did not leave the field. The defeat is the deed these notices share.",
+    university: "Ottokar II stands as king of Bohemia in the month Dürnkrut was fought. He brought the host that was beaten there on 26 August 1278, and the village’s name is the name of his death. A count of his earlier occupations is not required for the life. What remains is his command and his fall near Dürnkrut, the field his soldiers failed to hold on that day. Later Bohemian reigns are a sequel. The life that stands is the king killed when Rudolph’s army won.",
+  },
+  sources: durnkrut1278.sources,
+};
+
+export const montaperti1260: EraEvent = {
+  id: "montaperti_1260",
+  date: "1260-09-04",
+  precision: "day",
+  title: "Battle of Montaperti",
+  kind: "battle",
+  fronts: ["italy"],
+  countries: ["Florence", "Siena"],
+  figures: [],
+  note: "The battle narrative says the fight was on 4 September 1260 between Florence and Siena at Montaperti, and that the Florentines were routed. The 1911 Florence article says the Florentines were totally routed at Montaperti on 4 September 1260. A casualty figure stays out of the dated line. The modern name of the village is Monteaperti. The day used here is 4 September 1260.",
+  mapNote: "Montaperti is the Tuscan village where Siena routed the Florentine army on 4 September 1260.",
+  story: {
+    cause: "Florence and Siena were already at war in Tuscany.",
+    what: "On 4 September 1260 their armies met at Montaperti.",
+    consequence: "Siena won the fight, and the Florentine host was routed.",
+  },
+  levels: {
+    primary: {
+      cause: "A Florentine host had marched in the belief that Siena might yield without a hard battle.",
+      what: "On 4 September 1260 a Sienese army met that host at Montaperti and broke it.",
+      consequence: "Florence lost the field that day, and Siena held the advantage in Tuscany.",
+    },
+    secondary: {
+      cause: "Quarrels over border towns had set Florence against Siena once more. The Florentines advanced with allies, expecting the Sienese to open their gates at the first summons. Siena had gathered its own force and exiles from Florence. The season of 1260 was spent bringing those hosts to a decision. A skirmish in the hills would not have closed the war they had opened.",
+      what: "The meeting came on 4 September 1260 at Montaperti. The Sienese routed the Florentine army, and the men who had counted on an easy entry did not keep the ground. No list of the slain is copied into the result. What the day records is a Sienese victory and a Florentine host that left the field beaten.",
+      consequence: "Florence did not depart Montaperti in possession of the advantage. Siena held the success of that September day. Later rule inside the Florentine walls belongs to other hands. What remains is a defeat of the army that had come against Siena, decided at Montaperti.",
+    },
+    university: {
+      cause: "Command in Tuscany was still contested when Florence brought a large host toward Siena in 1260. Years of civic feud had not produced a winner both cities would accept. Montaperti was the ground appointed for the trial. Each side treated the meeting as the season’s necessary risk and would not break it off. The stake was which city would leave as master of the fight. Withdrawal before a winner was known was refused, and September was the month in which that refusal was tested.",
+      what: "Success closed when the Sienese overcame the Florentine soldiers opposite them. The scene remained Montaperti. The deed of 4 September 1260 is that overcoming, the Florentine side yielding and Siena left with the result. Counts of the dead stay aside. Between those two cities the place’s name stayed the name of a clear decision. Nothing about the action left the outcome uncertain once the Florentine ranks had given way.",
+      consequence: "The prospect of the day passed to Siena with the failure of the army Florence had sent. Initiative on that ground no longer belonged to the beaten city. The battle left the Sienese masters of the result, and 1260 closed on that gain rather than on a reverse they would have had to repair at the same field. No second meeting that month was required to show which republic departed with the advantage. Florence’s hope of an easy entry did not survive the loss.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Montaperti",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Florence",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
