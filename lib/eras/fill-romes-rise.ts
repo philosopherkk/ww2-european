@@ -1300,8 +1300,8 @@ export const athens86: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Roman Republic', 'Athens'],
   figures: ['lucius_cornelius_sulla', 'aristion'],
-  note: 'Wikipedia dates the capture to the Kalends of March, in the consulate of Marius and Cinna, and also prints 12 February 86 BC. Plutarch says Sulla took Athens on the Calends of March. The 1911 life says Athens, headquarters of the Mithradatic cause, was taken and sacked in 86. The February day is Wikipedia’s alone. Plutarch has Aristion compel the city to side with Mithridates, and has him hold out on the acropolis after the capture until thirst drove him to surrender. Wikipedia has him in command of Athens while Archelaus held the Piraeus, and it alone sends Sulla ashore at Dyrrachium before the march southeast.',
-  mapNote: 'Athens, the city Sulla took on the Kalends of March in 86 BC, while his army also invested the port at Piraeus.',
+  note: 'Wikipedia dates the capture to the Kalends of March, in the consulate of Marius and Cinna, and also prints 12 February 86 BC. Plutarch says Sulla took Athens on the Calends of March. The 1911 life says Athens, headquarters of the Mithradatic cause, was taken and sacked in 86. The February day is Wikipedia’s alone. Plutarch has Aristion compel the city to side with Mithridates, and has him hold out on the acropolis after the capture until thirst drove him to surrender. Wikipedia and Plutarch both put the siege on Athens and on the Piraeus. Wikipedia alone names Archelaus in the port, and it alone sends Sulla ashore at Dyrrachium before the march southeast. The 1911 life names the sack of Athens and not the port.',
+  mapNote: 'In 86 BC Sulla invested the Piraeus and took Athens on the Kalends of March. The port and the city are the two places of that siege.',
   levels: {
     primary: {
       cause: 'In the war with Mithridates, Aristion the tyrant held Athens for Pontus, and Sulla brought a Roman army to take the city.',
@@ -1328,14 +1328,17 @@ export const athens86: EraEvent = {
 
 const athens86Place: EraLine = {
   id: 'athens_86_place',
-  name: 'Athens',
+  name: 'Piraeus to Athens',
   from: '-86-03-01',
   to: '-86-03-01',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Roman Republic',
-  summary: 'In 86 BC Sulla took Athens on the Kalends of March, after investing the Piraeus, and the city was sacked.',
-  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  summary: 'In 86 BC Sulla invested the Piraeus and took Athens on the Kalends of March, and the city was sacked.',
+  waypoints: [
+    { name: 'Piraeus', lat: 37.9431594, lng: 23.6470593 },
+    { name: 'Athens', lat: 37.9755648, lng: 23.7348324 },
+  ],
   sources: athens86.sources,
 };
 
@@ -1345,7 +1348,7 @@ export const aristion: EraFigure = {
   role: 'tyrant',
   country: 'Athens',
   allegiance: 'Pontus',
-  note: 'Wikipedia dates the capture to the Kalends of March, in the consulate of Marius and Cinna, and also prints 12 February 86 BC. Plutarch says Sulla took Athens on the Calends of March. The 1911 life says Athens, headquarters of the Mithradatic cause, was taken and sacked in 86. The February day is Wikipedia’s alone. Plutarch has Aristion compel the city to side with Mithridates, and has him hold out on the acropolis after the capture until thirst drove him to surrender. Wikipedia has him in command of Athens while Archelaus held the Piraeus, and it alone sends Sulla ashore at Dyrrachium before the march southeast.',
+  note: 'Wikipedia dates the capture to the Kalends of March, in the consulate of Marius and Cinna, and also prints 12 February 86 BC. Plutarch says Sulla took Athens on the Calends of March. The 1911 life says Athens, headquarters of the Mithradatic cause, was taken and sacked in 86. The February day is Wikipedia’s alone. Plutarch has Aristion compel the city to side with Mithridates, and has him hold out on the acropolis after the capture until thirst drove him to surrender. Wikipedia and Plutarch both put the siege on Athens and on the Piraeus. Wikipedia alone names Archelaus in the port, and it alone sends Sulla ashore at Dyrrachium before the march southeast. The 1911 life names the sack of Athens and not the port.',
   bio: {
     primary: 'Aristion was tyrant of Athens in the war with Mithridates. He held the city until Sulla took it on the Kalends of March in 86 BC.',
     secondary: 'Aristion ruled Athens as its tyrant while the city stood with Mithridates. Sulla brought his forces against that choice, invested the Piraeus, and shut the upper city in. Food there was already failing. On the Kalends of March in 86 BC he took Athens, and the sack followed. Aristion’s hold on the city ended with that capture.',
@@ -1548,6 +1551,7 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 1 },
   { lineId: 'zela_47_place', eventId: 'zela_47', at: 0 },
   { lineId: 'athens_86_place', eventId: 'athens_86', at: 0 },
+  { lineId: 'athens_86_place', eventId: 'athens_86', at: 1 },
   { lineId: 'aquae_sextiae_102_place', eventId: 'aquae_sextiae_102', at: 0 },
   { lineId: 'vercellae_101_place', eventId: 'vercellae_101', at: 0 },
   { lineId: 'colline_82_march', eventId: 'colline_82', at: 0 },
