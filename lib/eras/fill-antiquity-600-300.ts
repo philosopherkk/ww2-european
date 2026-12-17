@@ -1920,6 +1920,269 @@ export const agesilausIi: EraFigure = {
   ],
 };
 
+export const cyzicus410: EraEvent = {
+  id: "cyzicus_410",
+  date: "-410",
+  precision: 'year',
+  title: "Athens destroys the Spartan fleet at Cyzicus",
+  kind: 'battle',
+  fronts: ["anatolia_and_levant"],
+  countries: ["Athens", "Sparta", "Persia"],
+  figures: ["alcibiades", "thrasybulus", "theramenes", "mindarus", "pharnabazus"],
+  note: "Wikipedia dates the fight to May or June 410 and numbers the Athenian triremes at 86. Xenophon prints eighty-six ships, has Mindarus fall fighting on the shore, and says the Cyzicenes admitted the Athenians the next day, the Syracusan crews having burned their own ships. Livius dates Alcibiades’ defeat of the Spartans to 410. The 1911 life of Alcibiades also prints Cyzicus in 410. The month is on the Wikipedia page only. Livius names Erdek as the nearest city and Aşağıyapıcı as the closest village. The battle page does not print those names.",
+  mapNote: "In 410 Alcibiades, Thrasybulus, and Theramenes destroyed Mindarus’s fleet off Cyzicus, and the city admitted the Athenians the next day.",
+  story: {
+    cause: "In 410 Alcibiades led an Athenian fleet with Thrasybulus and Theramenes.",
+    what: "Off Cyzicus they destroyed Mindarus’s Spartan ships, and he was killed.",
+    consequence: "Athens took those ships. Cyzicus admitted the Athenians the next day.",
+  },
+  levels: {
+    primary: {
+      cause: "In 410 the Athenian commanders Alcibiades, Thrasybulus, and Theramenes brought their warships against Mindarus, whose Spartan squadron lay near Cyzicus.",
+      what: "Eighty-six Athenian ships routed that squadron. Mindarus was killed after he landed, and Syracusan crews burned their own hulls rather than surrender them.",
+      consequence: "The following morning the people of Cyzicus let the victors in. The Spartan fleet that had fought there did not leave as a navy.",
+    },
+    secondary: {
+      cause: "Three Athenian officers shared the sea command when they closed on a Spartan concentration beside a Mysian port on the Propontis. Alcibiades held the lead. Thrasybulus and Theramenes had joined him with extra triremes. Mindarus directed the opposing squadron, and the Persian satrap Pharnabazus kept a land force at the same town. The year of that meeting was 410.",
+      what: "The combined Athenian armament numbered eighty-six hulls. It broke the Spartan line. Mindarus came ashore and died fighting there. Most of his vessels were carried off. The Syracusan contingent set fire to its own ships instead of yielding them. Pharnabazus had been present with soldiers and then left the city.",
+      consequence: "On the day after the action the inhabitants opened Cyzicus to the winners. Athens held both the captured triremes and the port the enemy had quit. Spartan sea power on that stretch of water did not survive the loss of Mindarus and of the ships he had brought.",
+    },
+    university: {
+      cause: "The collision belongs to 410, when Athens still hoped to prise the straits from a Spartan squadron. Command afloat was divided among Alcibiades, Thrasybulus, and Theramenes, who had gathered their triremes before sailing against the station where Mindarus lay. A Persian officer, Pharnabazus, kept troops beside that same city, so the danger was not only naval. The place of the meeting was Cyzicus, on the Propontis.",
+      what: "Eighty-six Athenian warships were enough to ruin the squadron Mindarus had exercised offshore. He left his deck, fought on the beach, and was killed. Hulls that could be taken were taken. Syracusan sailors burned the ships they still controlled. The satrap’s soldiers did not save the Spartan line, and he withdrew from the city with the beaten side.",
+      consequence: "Cyzicus received the Athenians on the following day, without a fresh assault on its walls. The strategic gain was a port and a fleet: the city was in Athenian hands, and the Spartan ships were gone except those the Syracusans had fired. Mindarus’s death left that squadron without its admiral. What the year fixed was Athenian control of this water and of the town that stood beside it.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Cyzicus", publisher: "Wikipedia" },
+    { url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0206%3Abook%3D1%3Achapter%3D1", publisher: "Perseus Digital Library" },
+    { url: "https://www.livius.org/articles/place/cyzicus/", publisher: "Livius" },
+    { url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Alcibiades", publisher: "1911 Encyclopaedia Britannica" },
+  ],
+};
+
+export const alcibiades: EraFigure = {
+  id: "alcibiades",
+  name: "Alcibiades",
+  role: "commander",
+  country: "Athens",
+  allegiance: "Athens",
+  note: "Wikipedia, Xenophon, Livius, and the 1911 life all attach Alcibiades to the Athenian success at Cyzicus in 410. The month May or June is on the Wikipedia battle page only.",
+  bio: {
+    primary: "Alcibiades commanded the Athenian fleet at Cyzicus in 410, with Thrasybulus and Theramenes, and destroyed the Spartan ships of Mindarus.",
+    secondary: "Alcibiades was the Athenian officer at the head of the fleet that met Mindarus off Cyzicus in 410. Thrasybulus and Theramenes shared that sea command. Their ships ruined the Spartan squadron, Mindarus was killed on shore, and the next day the city let the winners enter. His name is the one the victory carries.",
+    university: "The Athenian commander fixed to the success at Cyzicus is Alcibiades. In 410 he led the fleet in company with Thrasybulus and Theramenes against the Spartan squadron of Mindarus. The enemy admiral died after landing, the ships were taken or burned by their own Syracusan crews, and on the following day the city received the Athenians. What this life keeps is that shared naval command, the destruction of Mindarus’s force, and the opening of Cyzicus.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Cyzicus", publisher: "Wikipedia" },
+    { url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0206%3Abook%3D1%3Achapter%3D1", publisher: "Perseus Digital Library" },
+    { url: "https://www.livius.org/articles/place/cyzicus/", publisher: "Livius" },
+  ],
+};
+
+export const thrasybulus: EraFigure = {
+  id: "thrasybulus",
+  name: "Thrasybulus",
+  role: "commander",
+  country: "Athens",
+  allegiance: "Athens",
+  note: "Wikipedia names Thrasybulus with Alcibiades and Theramenes at Cyzicus in 410. Xenophon says Thrasybulus arrived from Thasos with twenty ships. The twenty ships are in the Xenophon chapter.",
+  bio: {
+    primary: "Thrasybulus was one of the Athenian commanders who, with Alcibiades and Theramenes, destroyed Mindarus’s fleet at Cyzicus in 410.",
+    secondary: "Thrasybulus shared the Athenian sea command at Cyzicus in 410. He arrived with twenty ships from Thasos and sailed on with Alcibiades and Theramenes. The fleet they formed beat Mindarus. The Spartan admiral was killed, and the city admitted the Athenians the next day.",
+    university: "Thrasybulus is named beside Alcibiades and Theramenes as an Athenian commander of the fleet that won at Cyzicus. Xenophon has him come from Thasos with twenty ships before the combined force, numbered at eighty-six, sailed against Mindarus. Wikipedia places him in the same command that routed the Spartan squadron in 410 and then received the city. His part is that joint command and the victory over Mindarus, not a separate action of his own.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Cyzicus", publisher: "Wikipedia" },
+    { url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0206%3Abook%3D1%3Achapter%3D1", publisher: "Perseus Digital Library" },
+  ],
+};
+
+export const theramenes: EraFigure = {
+  id: "theramenes",
+  name: "Theramenes",
+  role: "commander",
+  country: "Athens",
+  allegiance: "Athens",
+  note: "Wikipedia names Theramenes with Alcibiades and Thrasybulus. Xenophon says Theramenes sailed in from Macedonia with twenty ships. Those twenty are in that chapter only.",
+  bio: {
+    primary: "Theramenes commanded with Alcibiades and Thrasybulus when the Athenian fleet destroyed Mindarus at Cyzicus in 410.",
+    secondary: "Theramenes was the third Athenian officer in the sea command at Cyzicus. He joined Alcibiades from Macedonia with twenty ships, and Thrasybulus came as well. In 410 that fleet beat Mindarus, who was killed, and the next day Cyzicus admitted the Athenians.",
+    university: "Theramenes stands with Alcibiades and Thrasybulus in the command that won at Cyzicus. The narrative has him sail in from Macedonia with twenty ships before the armament, eighty-six strong, went against Mindarus. The battle page of 410 names the same three officers for the rout of the Spartan fleet and the killing of its admiral. His share is that joint command and the success off the city, followed by the admission of the Athenians on the next day.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Cyzicus", publisher: "Wikipedia" },
+    { url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0206%3Abook%3D1%3Achapter%3D1", publisher: "Perseus Digital Library" },
+  ],
+};
+
+export const mindarus: EraFigure = {
+  id: "mindarus",
+  name: "Mindarus",
+  role: "admiral",
+  country: "Sparta",
+  allegiance: "Sparta",
+  note: "Wikipedia says Mindarus commanded the Spartan fleet and was killed. Xenophon says he fell fighting on the shore. The year 410 is on the Wikipedia page and in the Livius note of the same victory.",
+  bio: {
+    primary: "Mindarus commanded the Spartan fleet at Cyzicus in 410. The Athenians destroyed it, and he was killed on shore.",
+    secondary: "Mindarus was the Spartan admiral whose ships the Athenian fleet caught off Cyzicus in 410. Alcibiades, Thrasybulus, and Theramenes led the attack. He landed and was killed in the fighting on shore. His squadron did not escape as a fleet.",
+    university: "The Spartan commander at Cyzicus was Mindarus. In 410 an Athenian fleet under Alcibiades, Thrasybulus, and Theramenes destroyed the ships he led. He saw the landing, came ashore, and fell fighting. The hulls were taken, except the Syracusan ships burned by their crews. His life in this battle is the command of that lost squadron and his death on the shore beside the city.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Cyzicus", publisher: "Wikipedia" },
+    { url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0206%3Abook%3D1%3Achapter%3D1", publisher: "Perseus Digital Library" },
+  ],
+};
+
+export const tanagra457: EraEvent = {
+  id: "tanagra_457",
+  date: "-457",
+  precision: 'year',
+  title: "Sparta defeats Athens at Tanagra",
+  kind: 'battle',
+  fronts: ["greece_and_aegean"],
+  countries: ["Athens", "Sparta"],
+  figures: ["nicomedes"],
+  note: "Wikipedia dates the battle to 457 BC and says the Spartans were led by Nicomedes, with an Athenian strength of 14,000. Thucydides names the Lacedaemonians under Nicomedes, son of Cleombrotus, gives fourteen thousand for the Athenian side, and says the battle was fought at Tanagra in Boeotia, with heavy loss and a Lacedaemonian victory. He does not print 457. Myronides is the commander of a later fight in that chapter, not of Tanagra. The town is Tanagra in Boeotia.",
+  mapNote: "Nicomedes led the Lacedaemonians to victory at Tanagra in Boeotia against an Athenian levy of fourteen thousand.",
+  story: {
+    cause: "Nicomedes led a Lacedaemonian army into Boeotia against Athens.",
+    what: "At Tanagra that army beat the Athenian levy and its allies.",
+    consequence: "Sparta held the field. Both sides had lost many men.",
+  },
+  levels: {
+    primary: {
+      cause: "A Lacedaemonian force under Nicomedes, son of Cleombrotus, had come into Boeotia, and Athens marched its levy out to meet him.",
+      what: "The armies fought at Tanagra. The Athenian side was fourteen thousand strong. After heavy loss on both sides the Lacedaemonians and their allies won.",
+      consequence: "Sparta’s commander kept the victory at Tanagra. The Athenian levy that had marched into Boeotia did not hold the field.",
+    },
+    secondary: {
+      cause: "Nicomedes, son of Cleombrotus, commanded the Lacedaemonians in place of the young king Pleistoanax. He had brought his own heavy infantry and a large body of allies into central Greece. Athens answered with its full levy, Argive troops among them, and the meeting was set in Boeotia.",
+      what: "Tanagra was the ground. The host Athens had assembled numbered fourteen thousand. Fighting was costly for the two lines. When it ended, victory belonged to the Lacedaemonians and the allies who stood with Nicomedes, not to the levy that had come from Attica.",
+      consequence: "The field stayed with Sparta. Athens had spent a great levy and had not beaten the army Nicomedes led. The dead were many on each side, and the town in Boeotia remained the place of a Lacedaemonian success.",
+    },
+    university: {
+      cause: "The Spartan army that reached Boeotia was under Nicomedes, son of Cleombrotus, who commanded because King Pleistoanax was still a minor. He had come with fifteen hundred of his own heavy infantry and a much larger allied contingent. Athens, suspecting the column and unwilling to leave it inland, marched with its whole levy and a thousand Argives. The total on that side was fourteen thousand.",
+      what: "Contact came at Tanagra in Boeotia. Thessalian horse that had joined Athens changed sides during the fighting, a detail of the approach rather than of the result. The struggle itself cost both armies heavily. At the close, victory was declared for the Lacedaemonians and their allies. Nicomedes is the commander named for that winning side.",
+      consequence: "Tanagra left the Lacedaemonian army in possession of the field and the Athenian levy defeated. The loss of men was severe for each party, which is why the day is remembered as expensive as well as decisive. Nicomedes’ command, the figure of fourteen thousand, and the Spartan success in Boeotia are the points that stay fixed. A later Athenian march under another general belongs to a different fight.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Tanagra_(457_BC)", publisher: "Wikipedia" },
+    { url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0200%3Abook%3D1%3Achapter%3D107", publisher: "Perseus Digital Library" },
+    { url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0200%3Abook%3D1%3Achapter%3D108", publisher: "Perseus Digital Library" },
+  ],
+};
+
+export const nicomedes: EraFigure = {
+  id: "nicomedes",
+  name: "Nicomedes",
+  role: "commander",
+  country: "Sparta",
+  allegiance: "Sparta",
+  note: "Wikipedia says the Spartans were led by Nicomedes. Thucydides names the Lacedaemonians under Nicomedes, son of Cleombrotus, commanding for King Pleistoanax. The year 457 is on the Wikipedia page only.",
+  bio: {
+    primary: "Nicomedes, son of Cleombrotus, commanded the Lacedaemonians who defeated the Athenian levy at Tanagra in Boeotia.",
+    secondary: "Nicomedes led the Lacedaemonian army in Boeotia while King Pleistoanax was still a minor. Athens brought a levy of fourteen thousand against him, Argives among them. At Tanagra his side won, after heavy loss on both sides. He is the Spartan commander of that victory.",
+    university: "The Lacedaemonian commander at Tanagra was Nicomedes, son of Cleombrotus, acting for the young king Pleistoanax. He had brought his own heavy infantry and allied troops into Boeotia. The force that marched from Athens, fourteen thousand in all, met him at Tanagra and was beaten. Losses were heavy for both armies. His life here is that command and the victory in Boeotia, not a later campaign under a different general.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Tanagra_(457_BC)", publisher: "Wikipedia" },
+    { url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0200%3Abook%3D1%3Achapter%3D107", publisher: "Perseus Digital Library" },
+  ],
+};
+
+const tanagra457Place: EraLine = {
+  id: 'tanagra_457_place',
+  name: 'Tanagra',
+  from: '-457',
+  to: '-457',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Sparta',
+  summary: "Nicomedes and the Lacedaemonians defeated the Athenian levy at Tanagra in Boeotia.",
+  waypoints: [{ name: 'Tanagra', lat: 38.3279631, lng: 23.536722 }],
+  sources: tanagra457.sources,
+};
+
+export const delium424: EraEvent = {
+  id: "delium_424",
+  date: "-424",
+  precision: 'year',
+  title: "Boeotia routs the Athenians at Delium",
+  kind: 'battle',
+  fronts: ["greece_and_aegean"],
+  countries: ["Athens", "Boeotia"],
+  figures: ["hippocrates_general", "pagondas"],
+  note: "Wikipedia dates the battle to 424 BC at Delium, or Delion, a city in Boeotia, names Hippocrates and Pagondas of Thebes, and calls the result a Boeotian victory. Thucydides places Hippocrates at Delium, calls Pagondas son of Aeolidas and a Theban boeotarch who chose to hazard a battle, and says the whole Athenian army took to flight. He does not print 424. The pages do not share a modern name for the Boeotian town.",
+  mapNote: "Hippocrates and the Athenians fought Pagondas and the Boeotians at Delium in Boeotia, and the Athenian army fled.",
+  story: {
+    cause: "Hippocrates brought an Athenian army to Delium in Boeotia.",
+    what: "Pagondas led the Boeotians against him, and the Athenian army fled.",
+    consequence: "Boeotia won the field. The Athenians did not hold Delium.",
+  },
+  levels: {
+    primary: {
+      cause: "The Athenian general Hippocrates had his army at Delium, a city in Boeotia, when the Boeotians came up under Pagondas of Thebes.",
+      what: "Pagondas chose to hazard a battle. His Boeotians struck the Athenian line, and the whole Athenian army took to flight.",
+      consequence: "The day was a Boeotian victory. Hippocrates’ army left the field at Delium and did not keep the ground.",
+    },
+    secondary: {
+      cause: "Athens had pushed a force to Delium, on the Boeotian side of the border, under the general Hippocrates. The Boeotian command sat with Pagondas, son of Aeolidas, a Theban boeotarch. He judged that the invaders should be fought at once, rather than left to settle on that ground.",
+      what: "The two hosts met beside Delium. Pagondas urged the attack and the Boeotian line came on. The Athenian formation broke. Thucydides says the whole army took to flight, some making for Delium and the sea, some for Oropus. Wikipedia records the same rout as a Boeotian victory.",
+      consequence: "Boeotia held the field. The Athenian army that Hippocrates had brought to Delium was beaten and scattered. The city in Boeotia is the place of the fight, and the invaders did not keep it.",
+    },
+    university: {
+      cause: "The Athenian advance into Boeotia had reached Delium, and Hippocrates was the general with that army. Opposite him the Boeotians were led by Pagondas of Thebes, son of Aeolidas and one of the boeotarchs, who decided the risk of a pitched fight was better than waiting. The quarrel is that choice: an invading levy already at the city, and a Theban commander resolved to attack it.",
+      what: "Pagondas brought his men against the Athenian line. The engagement went against Athens. The whole army fled, parties of it making for the sea at Delium, for Oropus, or for the hills. Wikipedia’s battle page calls the result a Boeotian victory and names Hippocrates and Pagondas as the commanders. The flight, not a siege of a second city, is what ended the day.",
+      consequence: "Delium remained a Boeotian success and an Athenian defeat. Hippocrates’ force did not keep the ground it had occupied. Pagondas is the commander of the winning side, and the city in Boeotia is the place the fight carries. Later arguments about how the wings folded stay with the pages that print them. The shared result is the rout of the Athenian army.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Delium", publisher: "Wikipedia" },
+    { url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0200%3Abook%3D4%3Achapter%3D91", publisher: "Perseus Digital Library" },
+    { url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0200%3Abook%3D4%3Achapter%3D93", publisher: "Perseus Digital Library" },
+    { url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0200%3Abook%3D4%3Achapter%3D96", publisher: "Perseus Digital Library" },
+  ],
+};
+
+export const pagondas: EraFigure = {
+  id: "pagondas",
+  name: "Pagondas",
+  role: "commander",
+  country: "Boeotia",
+  allegiance: "Boeotia",
+  note: "Wikipedia calls Pagondas of Thebes the commander of the Boeotian forces. Thucydides calls him son of Aeolidas, a Theban boeotarch, and says he thought it best to hazard a battle. The year 424 is on the Wikipedia page only.",
+  bio: {
+    primary: "Pagondas of Thebes commanded the Boeotians at Delium. He chose to fight, and the Athenian army fled.",
+    secondary: "Pagondas, son of Aeolidas, was the Theban boeotarch who commanded the Boeotian army against Hippocrates at Delium. He thought it best to hazard a battle. The attack broke the Athenian line, and that army took to flight. He is the commander of the Boeotian victory.",
+    university: "The Boeotian commander at Delium was Pagondas of Thebes, son of Aeolidas and one of the boeotarchs. Hippocrates had the Athenian army at the city. Pagondas decided to fight rather than wait, brought his men on, and saw the whole opposing army flee. Wikipedia calls him commander of the Boeotian forces and the result a Boeotian victory. His life here is that decision, the command, and the rout of the Athenians.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Delium", publisher: "Wikipedia" },
+    { url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0200%3Abook%3D4%3Achapter%3D91", publisher: "Perseus Digital Library" },
+  ],
+};
+
+export const hippocratesGeneral: EraFigure = {
+  id: "hippocrates_general",
+  name: "Hippocrates",
+  role: "general",
+  country: "Athens",
+  allegiance: "Athens",
+  note: "Wikipedia’s battle page names Hippocrates among the commanders at Delium. Thucydides places him at Delium and describes the Athenian flight. A dagger in the Wikipedia infobox is not repeated, because the flight chapter does not say he was killed.",
+  bio: {
+    primary: "Hippocrates was the Athenian general at Delium in Boeotia. Pagondas attacked him there, and the Athenian army fled.",
+    secondary: "Hippocrates commanded the Athenians who had reached Delium, a city in Boeotia. The Boeotian army under Pagondas of Thebes came against him and chose battle. His line broke, and the whole army took to flight. He is the Athenian commander of that defeat.",
+    university: "The Athenian general at Delium was Hippocrates. He had the army at that Boeotian city when Pagondas, the Theban boeotarch, decided to hazard a battle. The Boeotians attacked, and Thucydides says the whole Athenian army took to flight. Wikipedia names Hippocrates among the commanders and records the rout as a Boeotian victory. His place in the fight is the command of the army that was beaten at Delium.",
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Delium", publisher: "Wikipedia" },
+    { url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0200%3Abook%3D4%3Achapter%3D93", publisher: "Perseus Digital Library" },
+    { url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0200%3Abook%3D4%3Achapter%3D96", publisher: "Perseus Digital Library" },
+  ],
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   sphacteria425,
   eurymedon466,
@@ -1953,6 +2216,9 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   mantinea418,
   cnidus394,
   coronea394,
+  cyzicus410,
+  tanagra457,
+  delium424,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -1995,6 +2261,13 @@ export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
   pharnabazus,
   peisander,
   agesilausIi,
+  alcibiades,
+  thrasybulus,
+  theramenes,
+  mindarus,
+  nicomedes,
+  pagondas,
+  hippocratesGeneral,
 ];
 
 const mycale479March: EraLine = {
@@ -2191,6 +2464,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   mantinea418March,
   cnidus394Place,
   coronea394Place,
+  tanagra457Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -2242,4 +2516,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'mantinea_418_march', eventId: 'mantinea_418', at: 1 },
   { lineId: 'cnidus_394_place', eventId: 'cnidus_394', at: 0 },
   { lineId: 'coronea_394_place', eventId: 'coronea_394', at: 0 },
+  { lineId: 'tanagra_457_place', eventId: 'tanagra_457', at: 0 },
 ];
