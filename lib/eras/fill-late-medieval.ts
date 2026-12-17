@@ -1220,16 +1220,37 @@ const earlOfNorthumberland: EraFigure = {
 
 export const bannockburnPlace: EraLine = {
   id: "bannockburn_1314_place",
-  name: "Falkirk to Bannockburn",
-  from: "1314-06-23",
+  name: "Berwick-upon-Tweed to Bannockburn",
+  from: "1314-05",
   to: "1314-06-24",
   domain: "land",
   routeKind: "march",
   mover: "England",
-  summary: "In June 1314 Edward II’s English army came on from Falkirk, and on 23 and 24 June Robert the Bruce’s Scots defeated it at Bannockburn.",
+  summary: "Edward II mustered his English army at Berwick-upon-Tweed in May 1314, reached Falkirk on 22 June, and was defeated by Robert the Bruce at Bannockburn on 23 and 24 June.",
   waypoints: [
+    { name: "Berwick-upon-Tweed", lat: 55.7692442, lng: -2.0026472 },
     { name: "Falkirk", lat: 55.9991959, lng: -3.7843760 },
     { name: "Bannockburn", lat: 56.0908921, lng: -3.9132272 },
+  ],
+  sources: [
+    { url: "https://www.britishbattles.com/scottish-war-of-independence/battle-of-bannockburn/", publisher: "British Battles" },
+    { url: "https://www.battlefieldstrust.com/resource-centre/battleview.asp?BattleFieldId=57", publisher: "UK Battlefields Trust" },
+  ],
+};
+
+const bannockburnDunbarBerwick1314: EraLine = {
+  id: "bannockburn_dunbar_berwick_1314",
+  name: "Edward II’s flight from Bannockburn to Berwick-upon-Tweed",
+  from: "1314-06-24",
+  to: "1314-06-24",
+  domain: "land",
+  routeKind: "march",
+  mover: "England",
+  summary: "After his defeat at Bannockburn on 24 June 1314, King Edward II fled to Dunbar and took a boat from there to Berwick-upon-Tweed.",
+  waypoints: [
+    { name: "Bannockburn", lat: 56.0908921, lng: -3.9132272 },
+    { name: "Dunbar", lat: 56.0021385, lng: -2.5158237 },
+    { name: "Berwick-upon-Tweed", lat: 55.7692442, lng: -2.0026472 },
   ],
   sources: [
     { url: "https://www.britishbattles.com/scottish-war-of-independence/battle-of-bannockburn/", publisher: "British Battles" },
@@ -1320,6 +1341,10 @@ const richmondNevillesCross1346Links: EraLink[] = [
 export const LATE_MEDIEVAL_OPENING_BATTLE_LINKS: EraLink[] = [
   { lineId: 'bannockburn_1314_place', eventId: 'bannockburn_1314', at: 0 },
   { lineId: 'bannockburn_1314_place', eventId: 'bannockburn_1314', at: 1 },
+  { lineId: 'bannockburn_1314_place', eventId: 'bannockburn_1314', at: 2 },
+  { lineId: 'bannockburn_dunbar_berwick_1314', eventId: 'bannockburn_1314', at: 0 },
+  { lineId: 'bannockburn_dunbar_berwick_1314', eventId: 'bannockburn_1314', at: 1 },
+  { lineId: 'bannockburn_dunbar_berwick_1314', eventId: 'bannockburn_1314', at: 2 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 0 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 1 },
   { lineId: 'saint_vaast_crecy_1346', eventId: 'crecy_1346', at: 2 },
@@ -1413,6 +1438,7 @@ const windsorTewkesbury1471Links: EraLink[] = [
 
 export const LATE_MEDIEVAL_OPENING_BATTLE_LINES: EraLine[] = [
   bannockburnPlace,
+  bannockburnDunbarBerwick1314,
   saintVaastCrecy1346,
   harfleurAzincourt1415,
 ];
@@ -6477,21 +6503,32 @@ const sigismund: EraFigure = {
 
 const vitkovHill1420Place: EraLine = {
   id: 'vitkov_hill_1420_place',
-  name: 'Prague',
+  name: 'Prague to Kutná Hora',
   from: '1420-07',
   to: '1420-07',
   domain: 'land',
-  routeKind: 'site',
-  mover: 'Hussites',
-  summary: 'In July 1420 Jan Žižka’s Hussite defenders repulsed King Sigismund’s crusader cavalry on Vítkov Hill, on the eastern edge of Prague.',
+  routeKind: 'march',
+  mover: 'Holy Roman Empire',
+  summary: 'After Jan Žižka’s Hussites repulsed his crusader assault on Vítkov Hill at Prague in July 1420, King Sigismund withdrew to Kutná Hora.',
   waypoints: [
     { name: 'Prague', lat: 50.0874654, lng: 14.4212535 },
+    { name: 'Kutná Hora', lat: 49.9486561, lng: 15.2681123 },
   ],
-  sources: vitkovHill1420.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_V%C3%ADtkov_Hill',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://bellum.cz/en/battles-of-vitkov-hill-and-vysehrad.html',
+      publisher: 'Bellum.cz',
+    },
+  ],
 };
 
 const vitkovHill1420Links: EraLink[] = [
   { lineId: 'vitkov_hill_1420_place', eventId: 'vitkov_hill_1420', at: 0 },
+  { lineId: 'vitkov_hill_1420_place', eventId: 'vitkov_hill_1420', at: 1 },
 ];
 
 const belgrade1456: EraEvent = {
@@ -7328,19 +7365,23 @@ const prokopTheGreat: EraFigure = {
 
 const pontvallain1370Place: EraLine = {
   id: 'pontvallain_1370_place',
-  name: 'Pontvallain',
+  name: 'Pontvallain to Bressuire',
   from: '1370-12-04',
   to: '1370-12-04',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 4 December 1370 Bertrand du Guesclin defeated Sir Thomas Grandison at Pontvallain after Sir Robert Knolles had gone west.',
-  waypoints: [{ name: 'Pontvallain', lat: 47.7516432, lng: 0.1916242 }],
+  summary: 'On 4 December 1370 Bertrand du Guesclin defeated Sir Thomas Grandison at Pontvallain and pursued the English remnants to Bressuire.',
+  waypoints: [
+    { name: 'Pontvallain', lat: 47.7516432, lng: 0.1916242 },
+    { name: 'Bressuire', lat: 46.8425572, lng: -0.4929017 },
+  ],
   sources: pontvallain1370.sources,
 };
 
 const pontvallain1370Links: EraLink[] = [
   { lineId: 'pontvallain_1370_place', eventId: 'pontvallain_1370', at: 0 },
+  { lineId: 'pontvallain_1370_place', eventId: 'pontvallain_1370', at: 1 },
 ];
 
 const othee1408Place: EraLine = {
