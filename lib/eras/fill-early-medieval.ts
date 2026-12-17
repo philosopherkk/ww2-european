@@ -5865,3 +5865,139 @@ export const chilpericIi: EraFigure = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ]
 };
+
+export const secondCouncilSeville619: EraEvent = {
+  id: 'second_council_seville_619',
+  date: '0619',
+  precision: 'year',
+  title: 'Isidore presides at the second council of Seville',
+  kind: 'diplomacy',
+  fronts: ['iberia'],
+  countries: ['Spain'],
+  figures: ['isidore_of_seville'],
+  note: 'The council page says the second council of Seville was a synod held in 619 in the metropolis, under Archbishop Isidore. The archbishop’s life says he presided over that council, begun on 13 November 619, and that in 619 he pronounced anathema against any ecclesiastic who should molest the monasteries. The chronology says the Spanish prelate Isidore of Seville presides at the second Council of Seville in Spain and promotes the protection of monasteries throughout Europe. The day in November, King Sisebut, the count of other bishops, the word anathema, and the claim that the protection ran throughout Europe stay out of the retelling.',
+  mapNote: 'Seville, the city where Isidore presided at the second council in 619.',
+  story: {
+    cause: 'The monasteries of Seville needed defence from hostile clerics.',
+    what: 'Isidore led the city’s second council during 619.',
+    consequence: 'Monasteries gained a stated protection from that council.',
+  },
+  levels: {
+    primary: {
+      cause: 'Clerics had been free to trouble monastic houses, so Seville called a formal church gathering in 619.',
+      what: 'Archbishop Isidore took the chair at that second council and stood up for the safety of the houses.',
+      consequence: 'The sitting left monastic houses in the city with a protection the church had announced.',
+    },
+    secondary: {
+      cause: 'Monastic communities in southern Spain could lose land and quiet when neighbouring clerics treated them as fair game. A metropolitan see that meant those communities to last needed a public act rather than a private rebuke. Isidore was the archbishop able to summon the bishops of his province. The year 619 is the year of that summons. The cause is a church deciding to put monasteries beyond casual interference.',
+      what: 'The second council of Seville met with Isidore presiding. Its business included the safety of monasteries, and the archbishop’s name is the name attached to that business. This was a synod, not a siege and not a crowning. Bishops sat, a rule about monastic houses was the point of the sitting, and Seville was the city that held them. The year did not blur into a long reign.',
+      consequence: 'Once the sitting closed, monasteries in Seville had a protection spoken by a council and carried under Isidore’s presidency. Later quarrels about land and liturgy belong to other seasons. What 619 leaves is a second council, an archbishop in the chair, and monastic houses placed under a church defence that the year had made public.',
+    },
+    university: {
+      cause: 'Church order around Seville ran through the metropolitan and the bishops he could gather. Monasteries were part of that order, and they were exposed when other clerics treated their goods and their inmates as open to seizure. Seville was the metropolis. Isidore was its archbishop. The year 619 is when a second council of that metropolis was the instrument chosen to answer the exposure. No lost province is required to explain the task. A synod, a city, and a set of monastic houses in need of a public shield are the whole of the beginning.',
+      what: 'Isidore presided, and the second council of Seville did its work in 619. The action is a sitting of bishops, not a march and not a battle. Monasteries are the subject the year keeps: their protection was promoted in the same season as the council, and the archbishop in the chair is Isidore. Nothing in the year has to be a coronation before it is complete. The content is an ecclesiastical act inside one city. Seville held the council. Isidore directed it. The houses of monks were the interest it served.',
+      consequence: 'A public church defence of monasteries is the residue. After 619, the second council of Seville stood as the meeting in which that defence was promoted, and Isidore stood as the archbishop who presided. Later readers could argue the canons line by line. They would be arguing a council this year had already held. What the year settled is narrower and firmer: a second council, a named archbishop, a city, and a protection for monastic houses that the sitting had made an act of the church.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Second_Council_of_Seville', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Isidore_of_Seville', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const isidoreOfSeville: EraFigure = {
+  id: 'isidore_of_seville',
+  name: 'Isidore of Seville',
+  role: 'bishop',
+  country: 'Spain',
+  allegiance: 'Spain',
+  note: 'The life says he presided over the Second Council of Seville, begun on 13 November 619, and that in 619 he pronounced anathema against ecclesiastics who molested monasteries. The chronology calls him a Spanish prelate and says he presides at the second Council of Seville and promotes the protection of monasteries. The life keeps the name, the see, the council, and the year.',
+  bio: {
+    primary: 'Isidore of Seville was the archbishop who, in 619, presided at the city’s second council and defended its monasteries.',
+    secondary: 'Isidore of Seville is the archbishop remembered for the second council of his city in 619. He presided, and the same year is the year in which he stood for the protection of monasteries. The life is that presidency and that defence, not a catalogue of every later book. Seville is the see. The council is the second one. He is the man in the chair.',
+    university: 'The figure these reports will carry is Isidore of Seville, archbishop of that metropolis. The deed they will give him is the second council of 619, which he presided, together with a public defence of monasteries in the same year. He stands as the churchman of that sitting, not as a general and not as a king. The city is Seville. The year is 619. No later treatise is required for the life. What remains is the archbishop who directed the second council and who spoke for the safety of monastic houses.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Isidore_of_Seville', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const councilOfCharroux989: EraEvent = {
+  id: 'council_of_charroux_989',
+  date: '0989',
+  precision: 'year',
+  title: 'Charroux proclaims the Peace of God',
+  kind: 'diplomacy',
+  fronts: ['france_and_low_countries'],
+  countries: ['France'],
+  figures: [],
+  note: 'The Peace of God page says the peace was first proclaimed in 989 at the Council of Charroux, and it places a Benedictine abbey of Charroux in La Marche, on the borders of Aquitaine. It also says the bishops who signed sat in the west of France, beyond the limited jurisdiction of King Hugh Capet. The chronology, under 989, says the Council of Charroux, a synod sanctioned by Hugh Capet, issues the Peace of God. The sanction, La Marche, and Aquitaine stay out of the retelling. A search for Charroux returned two villages, one in the Allier and one in the Vienne, and the chronology names no province that would choose between them.',
+  mapNote: 'Charroux, where a council proclaimed the Peace of God in 989.',
+  story: {
+    cause: 'Attacks on churches called for a public restraint.',
+    what: 'Charroux proclaimed the Peace of God in 989.',
+    consequence: 'Churches and their clergy received a named protection.',
+  },
+  levels: {
+    primary: {
+      cause: 'Raids on holy buildings had grown hard to bear, and churchmen gathered to hold armed men back.',
+      what: 'In 989 the council at Charroux proclaimed the Peace of God over churches and clergy.',
+      consequence: 'That proclamation gave altars and priests a protection the council had spoken aloud.',
+    },
+    secondary: {
+      cause: 'Armed men had made sacred buildings an easy prey in the lands around the churches. Bishops wanted a rule that would keep swords off altars, priests, and the unarmed people of the church. A council could say that rule in a way a single sermon could not. Charroux is the place named for the meeting. The year is 989. The cause is harm done to holy places, and the choice to answer it with a proclaimed peace.',
+      what: 'The council at Charroux proclaimed the Peace of God in 989. The act covers churches and the clergy who served them. It is a proclamation, not a battle left unfinished and not a siege bargained down to a surrender. The name of the peace is the name the year gives. Charroux is the council. The year is the year of the speaking. Nothing in the deed reads as a crown passed to a son.',
+      consequence: 'Churches and clergy thereafter had a protection announced at Charroux under the title Peace of God. A holy place that had been open to raid could be pointed to as covered by that proclamation. Later truces about which days of the week allowed fighting are another season. What 989 leaves is the council, the peace, and a stated cover for churches and their clergy.',
+    },
+    university: {
+      cause: 'Disorder fell heavily on buildings that could not fight back. Churches, their goods, and the clergy inside them were exposed to local armed men who answered to no distant court. A council was the instrument churchmen still had when a king’s writ did not run to every village. Charroux is the council the year names. The year is 989. The cause is not a marriage and not a conquest. It is a decision to restrain violence against sacred places by a proclamation the bishops could publish.',
+      what: 'What the council did was to proclaim the Peace of God. Charroux is where that proclamation was first made, and 989 is the year. The content is protective: churches and clergy were the people and the buildings the peace was meant to cover. No wall was breached and no rival king was slain for the act to be complete. Readers should see a synod setting a limit on violence, not a campaign dressed up as a prayer. The peace is the measure. The council is the speaker. The year is 989.',
+      consequence: 'A named peace for churches and clergy is the result the year will bear. After the council at Charroux, the Peace of God stood as a rule that sacred places and their priests were not fair game. Later meetings would widen the rule, and later centuries would argue how far it reached. They would be arguing a proclamation this council had already issued. What 989 settled is the first speaking of that peace, at Charroux, in favour of churches and the clergy who belonged to them.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Peace_of_God', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const althing930: EraEvent = {
+  id: 'althing_930',
+  date: '0930',
+  precision: 'year',
+  title: 'The Althing is established in Iceland',
+  kind: 'diplomacy',
+  fronts: ['scandinavia'],
+  countries: ['Iceland'],
+  figures: [],
+  note: 'The parliament page says the original Althing was founded in 930 at Þingvellir, anglicised as Thingvellir, east of what later became Reykjavík. The chronology says a parliament, the Althing, was established in Iceland in 930, and that representatives meet yearly in a natural amphitheatre. Thingvellir, Reykjavík, the yearly meeting, and the amphitheatre stay out of the retelling, which keeps the founding, the name, the year, and Iceland.',
+  mapNote: 'Iceland, where the Althing was established as a parliament in 930.',
+  story: {
+    cause: 'Iceland’s settlers needed one assembly for the whole land.',
+    what: 'The Althing was established there in the year 930.',
+    consequence: 'Iceland then had a parliament of its own.',
+  },
+  levels: {
+    primary: {
+      cause: 'Scattered settlers in Iceland had no single meeting in which the land could choose and judge.',
+      what: 'In 930 the settlers established the Althing, a parliament for the whole island.',
+      consequence: 'From that year Iceland possessed an assembly that could speak for the country.',
+    },
+    secondary: {
+      cause: 'A land settled by many households still needed a place where law and leadership could be settled in common. Iceland had the households. It did not yet have that common meeting. An assembly, rather than a crown inherited by a son, was the form the settlers used. The year 930 is the year the meeting was established. The cause is a country ready to govern itself by a parliament.',
+      what: 'The Althing was established in Iceland in 930. The act is the founding of a parliament, not a battle and not the capture of a town. Representatives could gather, choose leaders, and hear disputes. Iceland is the country. The Althing is the assembly. The year is the year of the founding. Nothing in the deed reads as a fleet burned in a harbour.',
+      consequence: 'Iceland thereafter had a parliament. The Althing was the assembly the year had established, and the country could point to a meeting that belonged to it. Later moves of the meeting place, and later centuries of union with other crowns, are another season. What 930 leaves is the founding itself: an Icelandic parliament, set up in that year.',
+    },
+    university: {
+      cause: 'Political life on a newly settled island cannot rest forever on separate farmsteads. Iceland’s households needed a common law and a common choice of leaders, and they needed a meeting that was theirs rather than a court imposed from overseas. The form they used was an assembly. The year kept for its establishment is 930. The cause is constitutional. No province had to be conquered before the purpose was plain, and no king had to die before the office could exist. An island ready to judge and to elect is the beginning.',
+      what: 'The Althing was established in Iceland in 930, and the establishment is the whole of the action. It is a parliament: a meeting for law, for the choice of leaders, and for disputes among the settlers. The country is Iceland. The name of the meeting is the Althing. There is no wall breached and no slain rival required for the founding to be complete. Readers should see a people conferring a legislature on themselves. The content of the year is that completed founding.',
+      consequence: 'A national assembly is the residue. After 930, Iceland had the Althing, and the Althing was the parliament the settlers had established. Later sessions would argue cases and choose men. They would be sessions of a body this year had already created. What the year settled is narrower and firmer: an island, a parliament, and the year in which that parliament was established. The Althing is the institution 930 leaves behind.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Althing', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+  ],
+};

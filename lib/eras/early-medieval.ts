@@ -193,6 +193,10 @@ import {
   bede,
   battleOfAmbleve716,
   chilpericIi,
+  secondCouncilSeville619,
+  isidoreOfSeville,
+  councilOfCharroux989,
+  althing930,
 } from '@/lib/eras/fill-early-medieval';
 import { EARLY_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import {
@@ -2659,6 +2663,49 @@ const roundOneHundredOne: EraEpisode = {
   links: [],
 };
 
+const seville619Place: EraLine = {
+  id: 'seville_619_place',
+  name: 'Seville',
+  from: '0619',
+  to: '0619',
+  domain: 'land',
+  mover: 'Spain',
+  routeKind: 'site',
+  summary: 'In 619 Isidore of Seville presided at the second council in that city.',
+  waypoints: [{ name: 'Seville', lat: 37.3886303, lng: -5.9953403 }],
+  sources: secondCouncilSeville619.sources,
+};
+
+const roundOneHundredTwo: EraEpisode = {
+  id: 'seville-619',
+  title: 'The second council of Seville',
+  monthLabel: 'Year 619',
+  events: [secondCouncilSeville619],
+  lines: [seville619Place],
+  figures: [isidoreOfSeville],
+  links: [{ lineId: 'seville_619_place', eventId: 'second_council_seville_619', at: 0 }],
+};
+
+const roundOneHundredThree: EraEpisode = {
+  id: 'charroux-989',
+  title: 'The Peace of God at Charroux',
+  monthLabel: 'Year 989',
+  events: [councilOfCharroux989],
+  lines: [],
+  figures: [],
+  links: [],
+};
+
+const roundOneHundredFour: EraEpisode = {
+  id: 'althing-930',
+  title: 'The Althing is established',
+  monthLabel: 'Year 930',
+  events: [althing930],
+  lines: [],
+  figures: [],
+  links: [],
+};
+
 export const EARLY_MEDIEVAL = {
-  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty, roundEightyOne, roundEightyTwo, roundEightyThree, roundEightyFour, roundEightyFive, roundEightySix, roundEightySeven, roundEightyEight, roundEightyNine, roundNinety, roundNinetyOne, roundNinetyTwo, roundNinetyThree, roundNinetyFour, roundNinetyFive, roundNinetySix, roundNinetySeven, roundNinetyEight, roundNinetyNine, roundOneHundred, roundOneHundredOne] as EraEpisode[],
+  episodes: [episode, wider, roundTwo, roundThree, roundFour, roundFive, roundSix, roundSeven, roundEight, roundNine, roundTen, roundEleven, roundTwelve, roundThirteen, roundFourteen, roundFifteen, roundSixteen, roundSeventeen, roundEighteen, roundNineteen, roundTwenty, roundTwentyOne, roundTwentyTwo, roundTwentyThree, roundTwentyFour, roundTwentyFive, roundTwentySix, roundTwentySeven, roundTwentyEight, roundTwentyNine, roundThirty, roundThirtyOne, roundThirtyTwo, roundThirtyThree, roundThirtyFour, roundThirtyFive, roundThirtySix, roundThirtySeven, roundThirtyEight, roundThirtyNine, roundForty, roundFortyOne, roundFortyTwo, roundFortyThree, roundFortyFour, roundFortyFive, roundFortySix, roundFortySeven, roundFortyEight, roundFortyNine, roundFifty, roundFiftyOne, roundFiftyTwo, roundFiftyThree, roundFiftyFour, roundFiftyFive, roundFiftySix, roundFiftySeven, roundFiftyEight, roundFiftyNine, roundSixty, roundSixtyOne, roundSixtyTwo, roundSixtyThree, roundSixtyFour, roundSixtyFive, roundSixtySix, roundSixtySeven, roundSixtyEight, roundSixtyNine, roundSeventy, roundSeventyOne, roundSeventyTwo, roundSeventyThree, roundSeventyFour, roundSeventyFive, roundSeventySix, roundSeventySeven, roundSeventyEight, roundSeventyNine, roundEighty, roundEightyOne, roundEightyTwo, roundEightyThree, roundEightyFour, roundEightyFive, roundEightySix, roundEightySeven, roundEightyEight, roundEightyNine, roundNinety, roundNinetyOne, roundNinetyTwo, roundNinetyThree, roundNinetyFour, roundNinetyFive, roundNinetySix, roundNinetySeven, roundNinetyEight, roundNinetyNine, roundOneHundred, roundOneHundredOne, roundOneHundredTwo, roundOneHundredThree, roundOneHundredFour] as EraEpisode[],
 };
