@@ -119,6 +119,10 @@ import {
   LATE_MEDIEVAL_ROUND30_FIGURES,
   LATE_MEDIEVAL_ROUND30_LINES,
   LATE_MEDIEVAL_ROUND30_LINKS,
+  LATE_MEDIEVAL_ROUND31_EVENTS,
+  LATE_MEDIEVAL_ROUND31_FIGURES,
+  LATE_MEDIEVAL_ROUND31_LINES,
+  LATE_MEDIEVAL_ROUND31_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -624,6 +628,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND30_LINES,
       figures: LATE_MEDIEVAL_ROUND30_FIGURES,
       links: LATE_MEDIEVAL_ROUND30_LINKS,
+    },
+    {
+      id: 'cassel-beverhoutsveld-losecoat',
+      title: 'Cassel, Beverhoutsveld, and Losecoat Field',
+      monthLabel: 'August 1328 – March 1470',
+      events: LATE_MEDIEVAL_ROUND31_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND31_LINES,
+      figures: LATE_MEDIEVAL_ROUND31_FIGURES,
+      links: LATE_MEDIEVAL_ROUND31_LINKS,
     },
   ] as EraEpisode[],
 };

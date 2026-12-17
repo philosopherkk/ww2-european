@@ -6859,3 +6859,274 @@ export const LATE_MEDIEVAL_ROUND30_FIGURES: EraFigure[] = [
 export const LATE_MEDIEVAL_ROUND30_LINES: EraLine[] = [bramham1408Place];
 
 export const LATE_MEDIEVAL_ROUND30_LINKS: EraLink[] = [...bramham1408Links];
+
+const losecoat1470: EraEvent = {
+  id: 'losecoat_1470',
+  date: '1470-03-12',
+  precision: 'day',
+  title: 'Battle of Losecoat Field',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['edward_iv', 'robert_welles'],
+  note: 'Wikipedia, History of War, the Richard III Society and the Victoria County History all date the fight 12 March 1470 and place it at Empingham, with Edward IV defeating Sir Robert Welles. History of War and the Richard III Society both have the king reach Stamford that morning and find the rebels about five miles on. Spellings differ: Losecoat, Losecote, Loosecoat and Lose-coat. History of War derives the name from discarded coats. The Richard III Society reports that later local usage points to a pigsty cottage, so the coat story is not repeated here. The execution of the rebels a week later, on 19 March, is on the Wikipedia page.',
+  mapNote: 'Empingham, five miles from Stamford, is where Edward IV broke Sir Robert Welles’s rebel army on 12 March 1470.',
+  story: {
+    cause: 'Sir Robert Welles led Lincolnshire rebels against King Edward IV.',
+    what: 'On 12 March 1470 the king defeated that force at Empingham.',
+    consequence: 'Welles was captured in the rout. The Lincolnshire rising collapsed.',
+  },
+  levels: {
+    primary: {
+      cause: 'In March 1470 Sir Robert Welles gathered Lincolnshire men against King Edward IV after a quarrel with the crown.',
+      what: 'On 12 March Edward reached Stamford and struck the rebels at Empingham, five miles on. Their line gave way at once.',
+      consequence: 'Sir Robert Welles was taken during the flight. Edward IV still held the throne when that morning ended.',
+    },
+    secondary: {
+      cause: 'A private feud in the shire had grown into defiance of Yorkist rule while Warwick still hoped to steer the monarch. The baron already sat in royal custody, and his son called out the county as its captain. That son pointed the muster toward the royal approach instead of waiting until the earl could bring household soldiers to the same ground.',
+      what: 'On the morning of the fight the royal column stood in Stamford, the market town on the Great North Road. Scouts found the opposing array five miles ahead at the Rutland village, drawn up beside that highway. The monarch closed at once. A brief shock scattered the county levies before they could come to grips with the household men.',
+      consequence: 'Custody closed on the captain while his followers fled across the fields. Papers taken with the baggage, and the confession he then made, named Warwick and the Duke of Clarence as the men behind the muster. The Yorkist monarch remained in possession, and the shire challenge that had hoped for those allies was finished on Rutland ground.',
+    },
+    university: {
+      cause: 'Edgcote had already shown how far the kingmaker could push a Yorkist court. By early 1470 he was again seeking a county willing to rise. A winter attack on a manor in Lincolnshire, followed by spoken pardons, gave him that opening. The local captain’s father was then kept close, as a pledge that the son would send people home. Sir Robert did the opposite. He issued a summons, warned the commons that forgiven men would hang, and looked for Clarence, the king’s brother, to arrive with the earl’s trained retinues. The progress north was meant to smash that shire host before the retinues could join it.',
+      what: 'The meeting on the twelfth was brief. Cannon threw one storm of shot across the open space, and household knights were ordered forward. Lord Welles, the captain’s father, had already been put to death where both hosts could see him. Before the knights reached the front rank the shire array came apart. Cries for Clarence and for the earl died as men turned away. Royal soldiers held the heath beside the road, and the long struggle a seasoned rebel body might have forced never started.',
+      consequence: 'Sir Robert was seized in the pursuit. Letters in the captured baggage, together with the admission he made, identified Warwick and Clarence as the partners who had provoked the county. Warwick was driven into exile. The Yorkist king kept his throne, the Lincolnshire muster was destroyed, and the alliance those two magnates later made with Lancaster belongs to the months after this rout, not to the morning itself.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Losecoat_Field',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.historyofwar.org/articles/battles_losecote_field.html',
+      publisher: 'History of War',
+    },
+    {
+      url: 'https://richardiii.net/richard-iii-his-world/the-war-of-the-roses/the-battles/the-battle-of-empingham-aka-lose-coat-field/',
+      publisher: 'Richard III Society',
+    },
+  ],
+};
+
+const cassel1328: EraEvent = {
+  id: 'cassel_1328',
+  date: '1328-08-23',
+  precision: 'day',
+  title: 'Battle of Cassel',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Flanders'],
+  figures: ['philip_vi_of_france', 'nicolaas_zannekin'],
+  note: 'Wikipedia and the Larousse life of Philip VI both date the victory 23 August 1328 at Cassel. Wikipedia places the town 30 km south of Dunkirk in present-day France. Battles of France places it in the county of Flanders, now Nord. Wikipedia and Battles of France both name Nicolaas Zannekin as the rebel leader who was killed. The Johnes translation of Froissart dates the fight to St Bartholomew’s day in 1328 and calls the captain Colin Dannequin, so that day and that spelling stay out of the retelling. Strengths and casualty totals differ and are omitted. The fleurs-de-lis jupon is on the Wikipedia page.',
+  mapNote: 'Cassel, in what is now northern France, is where Philip VI defeated Flemish rebels on 23 August 1328.',
+  story: {
+    cause: 'Flemish rebels defied their count. King Philip VI marched against them.',
+    what: 'On 23 August 1328 he defeated that host at Cassel.',
+    consequence: 'Nicolaas Zannekin was killed. The French victory stood.',
+  },
+  levels: {
+    primary: {
+      cause: 'Flemish towns and country people had risen against Louis of Nevers, their count. Philip VI brought a French army to restore him.',
+      what: 'On 23 August 1328 that army defeated the rebels at Cassel, in what is now northern France. Nicolaas Zannekin, their leader, was killed.',
+      consequence: 'The French victory broke the rising. Philip VI’s authority over Flanders was reasserted at Cassel.',
+    },
+    secondary: {
+      cause: 'Cloth towns along the Flemish coast refused the taxes their count was gathering for the French crown, and the revolt spread until Louis of Nevers could no longer govern them. He asked his new lord, Philip of Valois, for soldiers. A royal host was assembled and sent toward the hill town where the rebels had gathered.',
+      what: 'The collision came on 23 August 1328 at Cassel. Rebel infantry left their hill and struck the French camp. Knights under Philip VI rallied, rode back into the fight and surrounded the Flemish circle. Zannekin’s men could not break out, and their captain died on the ground.',
+      consequence: 'With the rebel leader dead, the French king held the field. Cassel submitted, and the rising that had driven the count from most of Flanders was finished. Later reprisals and the confiscation of rebel land belong to the aftermath, not to the afternoon’s decision.',
+    },
+    university: {
+      cause: 'Philip of Valois had only just been accepted as king when the Flemish coast rose again. Louis I of Nevers, count of Flanders and a loyal vassal, had been collecting royal dues. Bailiwicks and cloth towns, among them Bruges, Ypres, Furnes and Cassel, refused. A farmer-captain, Nicolaas Zannekin, led the refusal, seized towns and for a time held the count himself. After the king’s coronation Louis asked for help. Philip treated the restoration of order as a way to show that the new reign could master a provincial revolt, and he brought the host to the hill above the rebel country.',
+      what: 'On 23 August 1328 the two sides met at Cassel, in the Flanders that is now northern France. The Flemish stood on the mount and then came down against a camp that was not braced for them. That first rush disordered the French. Philip gathered his horsemen and led the counterstroke in person. The rebels were pressed into a tight ring and could not retire. Their captain was killed in that press, and the royal army remained the force in possession when the fighting stopped.',
+      consequence: 'The afternoon ended the open revolt. Cassel passed back under royal control, and other towns that had backed the rising came to terms. Zannekin’s death removed the popular leader. Philip VI left Flanders with a victory that announced his kingship, while the count returned to a county no longer in rebel hands. Cloth towns that had shut their gates against Louis of Nevers did not keep them shut after this defeat.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Cassel_(1328)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.larousse.fr/archives/grande-encyclopedie/page/10558',
+      publisher: 'Larousse',
+    },
+    {
+      url: 'https://bataillesdefrance.fr/en/battle/cassel-1328/',
+      publisher: 'Battles of France',
+    },
+  ],
+};
+
+const beverhoutsveld1382: EraEvent = {
+  id: 'beverhoutsveld_1382',
+  date: '1382-05-03',
+  precision: 'day',
+  title: 'Battle of Beverhoutsveld',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Flanders'],
+  figures: ['philip_van_artevelde', 'louis_ii_of_flanders'],
+  note: 'Wikipedia dates the battle 3 May 1382 and places the field between Beernem, Oostkamp and Assebroek, with the Ghent army an hour’s march outside Bruges. HistoryNet dates it 3 May 1382 and places Beverhoutsveld near Bruges in present-day Belgium. Both say the Ghent army under Philip van Artevelde marched on Bruges, defeated Louis II, occupied the city and that Louis escaped. Strengths are given as a range of 4,000 to 8,000 on both pages and are not repeated. Beernem, Oostkamp and Assebroek are on the Wikipedia page only, so the line uses Ghent and Bruges.',
+  mapNote: 'On 3 May 1382 Philip van Artevelde led Ghent’s army to Beverhoutsveld, outside Bruges, and defeated Louis II of Flanders.',
+  story: {
+    cause: 'Ghent rebelled against Louis II of Flanders and marched on Bruges.',
+    what: 'On 3 May 1382 they fought outside Bruges. Artevelde’s men won.',
+    consequence: 'Ghent’s men occupied Bruges. Louis II escaped the rout.',
+  },
+  levels: {
+    primary: {
+      cause: 'Ghent had risen against Louis II, Count of Flanders, and Bruges was helping him blockade the rebel city. Philip van Artevelde led a Ghent army toward Bruges.',
+      what: 'On 3 May 1382 that army met the count’s men at Beverhoutsveld, outside Bruges, and routed them. Artevelde’s soldiers then entered the city.',
+      consequence: 'Ghent held Bruges after the victory. Louis II got away, and his blockade of the rebel city was broken.',
+    },
+    secondary: {
+      cause: 'The guild city had been cut off by its count, who used Bruges, an old commercial rival, to close the roads. Artevelde, captain of the Ghent rebellion, chose to carry the war to that rival rather than wait behind the walls. His column left the besieged city and made for the count’s stronghold on the coast.',
+      what: 'On 3 May 1382 the Ghent men halted within an hour’s march of Bruges and formed on a rise, with light guns on a flank. Louis II led the militia out of the city. A sudden volley stopped that advance, and a Ghent charge turned it into flight. The same day the victors passed the gates and took possession.',
+      consequence: 'Occupation of Bruges followed the rout at once. The count escaped with his life, but he no longer held the town that had upheld his blockade. Other Flemish towns then joined the revolt. The later French march that killed Artevelde at Roosebeke is a separate campaign.',
+    },
+    university: {
+      cause: 'Since 1379 the great guild city had rejected Count Louis II, wanting fewer orders from his court and a freer hand in trade. He answered with a blockade, and Bruges, long jealous of its neighbour, supplied the men who kept the roads shut. Negotiations failed. Artevelde, already the rebel captain, judged that only a stroke against Bruges could reopen a path to the sea. He therefore brought the Ghent host out of its walls and pointed it at the count’s loyal city, accepting a field battle rather than another hungry month inside the blockade.',
+      what: 'The armies met on 3 May 1382 at Beverhoutsveld, on ground outside Bruges. Ghent’s soldiers drew up in a defensive line an hour’s walk from the walls and set light cannon where they could rake an approach. The count’s militia came out from the city after a religious feast and in poor order. When the guns fired, that column halted and lost its shape. Ghent infantry then charged, and the larger host broke. Pursuit carried the victors through the gates before night.',
+      consequence: 'Bruges was in Ghent’s hands the same day, and Louis II escaped the town he had just left. The blockade that was supposed to starve the rebel city collapsed with his flight. Towns across Flanders took the revolt’s side, while the count lived to seek help elsewhere. Artevelde’s death at Westrozebeke later that year, and the French intervention it provoked, do not belong to this afternoon. What 3 May decided was the fall of Bruges and the count’s escape.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Beverhoutsveld',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://historynet.com/gunpowder-weapons-medieval-europe/',
+      publisher: 'HistoryNet',
+    },
+  ],
+};
+
+const robertWelles: EraFigure = {
+  id: 'robert_welles',
+  name: 'Sir Robert Welles',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  note: 'Wikipedia calls him Sir Robert Welles, son of Richard Welles, 7th Baron Welles, and says he was captured and executed on 19 March. History of War calls him Sir Robert, son of Lord Welles, and says he was captured and confessed. The Richard III Society calls him Sir Robert Welles and says the leaders were captured and executed. The life keeps the command and the capture.',
+  bio: {
+    primary: 'Sir Robert Welles led the Lincolnshire rebels whom King Edward IV defeated at Empingham on 12 March 1470, and he was captured in the rout.',
+    secondary: 'Son of a baron whom the court held as surety, he called the shire out and set his column on the road toward Stamford. On 12 March 1470 the royal army found that column at Empingham and broke it. He was taken in the pursuit and named the Earl of Warwick and the Duke of Clarence as the partners who had pushed the rising.',
+    university: 'Sir Robert Welles is the captain of the Lincolnshire muster that met Edward IV near Empingham. His father had been summoned, pardoned and then kept close, so the son would send his people home. Welles turned back toward Stamford instead. On 12 March 1470 royal scouts found the array five miles off, beside the Great North Road, and the king’s charge scattered the county men. Welles was captured in that flight. The confession he gave, with letters in the baggage, tied Warwick and Clarence to the plot the field had already lost.',
+  },
+  sources: losecoat1470.sources,
+};
+
+const nicolaasZannekin: EraFigure = {
+  id: 'nicolaas_zannekin',
+  name: 'Nicolaas Zannekin',
+  role: 'commander',
+  country: 'Flanders',
+  allegiance: 'Flanders',
+  note: 'Wikipedia calls him a wealthy farmer from Lampernisse and says he and about 3,200 rebels were killed. Battles of France calls him a rich farmer and a popular leader, and puts the Flemish dead above 9,000, including Zannekin. The shared points are the command and the death. Lampernisse and the two totals stay here. Froissart’s Colin Dannequin is not equated with this name in the life.',
+  bio: {
+    primary: 'Nicolaas Zannekin led the Flemish rebels whom Philip VI defeated at Cassel on 23 August 1328, and he was killed in the battle.',
+    secondary: 'A prosperous farmer who became the popular head of the coastal revolt, he held the rising against Louis of Nevers until the French king intervened. On 23 August 1328 he brought his men against Philip VI at Cassel. The royal counter-attack surrounded them, and Zannekin died in the defeat.',
+    university: 'Nicolaas Zannekin is the rebel captain of Cassel. A rich farmer, he led the Flemish militias against Philip VI and had already carried the refusal of the count’s taxes through the coastal towns. On 23 August 1328 his host left the hill and struck the French camp. Knights rallied under the king, closed the circle, and killed the captain among his men. The life that belongs to the day is that leadership and that death. Later seizure of rebel land, and the count’s return to towns that had shut him out, followed the battle and are not the work of this captain.',
+  },
+  sources: cassel1328.sources,
+};
+
+const louisIiOfFlanders: EraFigure = {
+  id: 'louis_ii_of_flanders',
+  name: 'Louis II of Flanders',
+  role: 'commander',
+  country: 'Flanders',
+  allegiance: 'Flanders',
+  note: 'Wikipedia calls him Louis II, Count of Flanders, and says he managed to escape after Ghent occupied Bruges. HistoryNet calls him Louis II of Flanders, says his army marched from the city and was routed, and says he barely escaped after Artevelde occupied Bruges. Philip van Artevelde already has a life in this era.',
+  bio: {
+    primary: 'Louis II, Count of Flanders, led the army from Bruges that Philip van Artevelde’s Ghent force defeated outside the city on 3 May 1382.',
+    secondary: 'He was the overlord against whom Ghent had risen, and he used Bruges to blockade that city. On 3 May 1382 he marched his militia out to Beverhoutsveld. Artevelde’s men routed them, occupied Bruges the same day, and left the count alive but driven from the town.',
+    university: 'Louis II of Flanders is the count whose blockade Ghent broke at Beverhoutsveld. He had tried to starve the rebel guilds into surrender, with Bruges supplying the loyal militia. On 3 May 1382 he led that militia out of the city against Philip van Artevelde’s army, drawn up nearby. Gunfire and a Ghent charge destroyed the column’s order. The victors occupied Bruges before night, and Louis escaped. His life in this battle is the lord who brought his men out of the loyal city and did not keep either the field or the town.',
+  },
+  sources: beverhoutsveld1382.sources,
+};
+
+const stamfordEmpingham1470: EraLine = {
+  id: 'stamford_empingham_1470',
+  name: 'Stamford to Empingham',
+  from: '1470-03-12',
+  to: '1470-03-12',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'England',
+  summary: 'On 12 March 1470 Edward IV marched from Stamford and defeated Sir Robert Welles at Empingham.',
+  waypoints: [
+    { name: 'Stamford', lat: 52.6519973, lng: -0.4804579 },
+    { name: 'Empingham', lat: 52.6664827, lng: -0.5966682 },
+  ],
+  sources: losecoat1470.sources,
+};
+
+const stamfordEmpingham1470Links: EraLink[] = [
+  { lineId: 'stamford_empingham_1470', eventId: 'losecoat_1470', at: 0 },
+  { lineId: 'stamford_empingham_1470', eventId: 'losecoat_1470', at: 1 },
+];
+
+const cassel1328Place: EraLine = {
+  id: 'cassel_1328_place',
+  name: 'Cassel',
+  from: '1328-08-23',
+  to: '1328-08-23',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 23 August 1328 Philip VI’s French army defeated Flemish rebels at Cassel, and Nicolaas Zannekin was killed.',
+  waypoints: [{ name: 'Cassel', lat: 50.8000011, lng: 2.4868314 }],
+  sources: cassel1328.sources,
+};
+
+const cassel1328Links: EraLink[] = [
+  { lineId: 'cassel_1328_place', eventId: 'cassel_1328', at: 0 },
+];
+
+const ghentBruges1382: EraLine = {
+  id: 'ghent_bruges_1382',
+  name: 'Ghent to Bruges',
+  from: '1382-05-03',
+  to: '1382-05-03',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Ghent',
+  summary: 'On 3 May 1382 Philip van Artevelde led Ghent’s army to Bruges and defeated Louis II of Flanders outside the city.',
+  waypoints: [
+    { name: 'Ghent', lat: 51.0538286, lng: 3.7250121 },
+    { name: 'Bruges', lat: 51.2085526, lng: 3.2267720 },
+  ],
+  sources: beverhoutsveld1382.sources,
+};
+
+const ghentBruges1382Links: EraLink[] = [
+  { lineId: 'ghent_bruges_1382', eventId: 'beverhoutsveld_1382', at: 0 },
+  { lineId: 'ghent_bruges_1382', eventId: 'beverhoutsveld_1382', at: 1 },
+];
+
+export const LATE_MEDIEVAL_ROUND31_EVENTS: EraEvent[] = [
+  cassel1328,
+  beverhoutsveld1382,
+  losecoat1470,
+];
+
+export const LATE_MEDIEVAL_ROUND31_FIGURES: EraFigure[] = [
+  nicolaasZannekin,
+  louisIiOfFlanders,
+  robertWelles,
+];
+
+export const LATE_MEDIEVAL_ROUND31_LINES: EraLine[] = [
+  cassel1328Place,
+  ghentBruges1382,
+  stamfordEmpingham1470,
+];
+
+export const LATE_MEDIEVAL_ROUND31_LINKS: EraLink[] = [
+  ...cassel1328Links,
+  ...ghentBruges1382Links,
+  ...stamfordEmpingham1470Links,
+];
