@@ -5728,6 +5728,122 @@ export const karabakh2023: EraEvent = {
   ],
 };
 
+export const beslan2004: EraEvent = {
+  id: 'beslan_2004',
+  date: '2004-09-01',
+  precision: 'day',
+  title: 'Gunmen seize a school in Beslan',
+  kind: 'siege',
+  fronts: ['eastern_europe'],
+  countries: ['Russia'],
+  figures: [],
+  note: 'Wikipedia dates the occupation of School Number One in Beslan to 1 September 2004 and says Shamil Basayev sent the hostage-takers. The BBC On This Day page dates the storming to the morning of 1 September and says it was still not clear who the hostage-takers were. A BBC timeline reports a claim, made to the New York Times, that the group was led by Basayev. Those are not the same act, so no life is added. Death counts are not the same, so none is used. Putin already has a life. The fight stayed inside Beslan, so no second town is drawn.',
+  mapNote: 'Beslan, the North Ossetian town where gunmen seized a school on 1 September 2004.',
+  story: {
+    cause: 'A war in Chechnya was still being fought.',
+    what: 'Gunmen seized a school in Beslan on 1 September 2004.',
+    consequence: 'Pupils and adults were held inside the building.',
+  },
+  levels: {
+    primary: {
+      cause: 'Russia’s war in Chechnya had not ended, and armed men picked a school in the North Ossetian town of Beslan.',
+      what: 'On 1 September 2004 they seized School Number One as the new school year began, and they shut people in the gym.',
+      consequence: 'A siege had opened inside the school, and the captives included children who had come for the first day.',
+    },
+    secondary: {
+      cause: 'Separatist violence in the North Caucasus had already turned to hostage raids, and the men who carried them wanted Russian soldiers pulled out of Chechnya. An assembly on the opening morning of lessons packed parents and pupils into one courtyard. That gathering, rather than a barracks or a ministry, was the place they chose to occupy. The town was Beslan.',
+      what: 'Masked attackers wearing explosive belts burst into the courtyard while a welcome ceremony was finishing, and shots were fired over the crowd. Families were then driven into the gymnasium, and the building was mined against any rescue. The date of that seizure is 1 September 2004, the first morning of the school year in School Number One.',
+      consequence: 'What began that morning was a captivity inside a school, not a fight for the streets of the town. Children, mothers, and teachers were the people shut in. Security forces did not finish the standoff on the opening day, and the hostages remained in the gymnasium.',
+    },
+    university: {
+      cause: 'The Caucasus conflict had a method before this morning: take a crowd, and bargain with it. Fighters who opposed Moscow’s hold on Chechnya had already used that method in other places. A republic next door, North Ossetia, offered a school whose yard would be full because lessons were starting. The link with the Chechen war is the reason a classroom, and not a fort, became the target.',
+      what: 'Wednesday 1 September 2004 is the morning the yard was taken. A party of masked men and women, some of them belted with bombs, entered School Number One in Beslan while pupils stood in lines for the year’s opening. Gunfire broke up the ceremony. The captives were pushed into the sports hall, and explosives were set so that a rush by troops would be answered with a blast. Demands were sent out. The deed of the date is that occupation.',
+      consequence: 'From that hour the town had a school full of hostages and a cordon around it. The people inside were not soldiers. On the third day Russian security forces did storm the building, after blasts and shooting. What 1 September fixed is the start: a school in Beslan was seized, and a siege had begun. Families who had come only for the opening remained the captives of that morning.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Beslan_school_siege', publisher: 'Wikipedia' },
+    { url: 'https://news.bbc.co.uk/onthisday/hi/dates/stories/september/3/newsid_4652000/4652213.stm', publisher: 'BBC' }
+  ],
+};
+
+export const izium2022: EraEvent = {
+  id: 'izium_2022',
+  date: '2022-09-10',
+  precision: 'day',
+  title: 'Ukraine retakes Izium',
+  kind: 'battle',
+  fronts: ['eastern_europe'],
+  countries: ['Ukraine', 'Russia'],
+  figures: [],
+  note: 'Wikipedia says that on 10 September 2022 Ukraine retook Izium and Kupiansk, and it dates the fall of Izium to that day. The BBC report dated 10 September 2022 says Ukrainian troops entered Kupiansk that Saturday and that Russia’s defence ministry said its troops had retreated from Izyum. The two towns are named, and the pages do not share one order of advance from one to the other, so the line stays at Izium. The BBC spells the town Izyum. Area figures are not the same and are not used. Zelenskyy’s claim of ground taken is on the BBC page. He is not given command of the entry on the Wikipedia page, so no life is added. Putin already has a life.',
+  mapNote: 'Izium, the eastern Ukrainian town that Ukrainian forces retook on 10 September 2022.',
+  story: {
+    cause: 'Russian forces were holding the eastern town of Izium.',
+    what: 'Ukraine’s soldiers retook Izium on 10 September 2022.',
+    consequence: 'The town was no longer in Russian hands.',
+  },
+  levels: {
+    primary: {
+      cause: 'Russian forces held Izium, in eastern Ukraine, and Ukraine had opened a counteroffensive to take back ground in the east.',
+      what: 'On 10 September 2022 Ukrainian troops retook Izium, and they were also reported in Kupiansk the same day.',
+      consequence: 'Russian forces left Izium, and Ukraine held the town again after that day’s advance.',
+    },
+    secondary: {
+      cause: 'Izium lay east of Kharkiv, and Russian troops were in possession of it when September opened. A Ukrainian counteroffensive was already under way in that part of Ukraine. The town was one of the holdings the advance was built to recover. Leaving it in Russian hands would have left a strongpoint on ground the new move was meant to clear.',
+      what: 'The dated turn is 10 September 2022. Ukrainian formations took Izium back that day. The same Saturday they were reported inside Kupiansk, another town farther east. Russia’s defence ministry said its men had pulled away from Izyum so that they could regroup. The act this date carries is the loss of Izium as a Russian-held town.',
+      consequence: 'Possession of Izium changed on that Saturday. The soldiers who had held it were no longer there, and Ukraine’s forces were. Moscow’s ministry admitted the withdrawal. A wider movement through nearby towns continued after that day. The result fixed to 10 September is the recovery of Izium.',
+    },
+    university: {
+      cause: 'The September blow in the east was aimed at towns Russian forces still held. Izium was one of them, east of Kharkiv, and it was a place those forces had been using. The blow fell in the Kharkiv region, and Izium was on its path. Recovering the town was part of breaking the hold Russian forces still had in the east, a place with troops in it rather than an empty hamlet.',
+      what: 'By 10 September the advance had reached Izium. Ukraine retook the town that day, and Kupiansk as well. Moscow’s ministry described a retreat from Izyum so the force could regroup, and it spoke of moving the grouping away. What the day contains is that recapture, on the ground in eastern Ukraine, of a town Russian troops had been holding. Kupiansk fell with it, on the same Saturday, and the ministry in Moscow said the men had been moved off.',
+      consequence: 'After 10 September, Izium was no longer a Russian possession. The counteroffensive did not stop on that Saturday, and other settlements changed hands afterwards, but the town’s fall is the change this date records. Russian troops had left. Ukrainian forces held Izium. The eastern line no longer had that town in Moscow’s hands. Kupiansk, recovered the same day, stood with it among the places Ukraine had taken back, and the Saturday is the date of Izium’s change of possession.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/2022_Kharkiv_counteroffensive', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-europe-62860774', publisher: 'BBC' }
+  ],
+};
+
+export const baghuz2019: EraEvent = {
+  id: 'baghuz_2019',
+  date: '2019-03-23',
+  precision: 'day',
+  title: 'Syrian Democratic Forces take Baghuz',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Syria'],
+  figures: [],
+  note: 'Wikipedia says the Syrian Democratic Forces declared final victory over the Islamic State in Baghuz Fawqani on 23 March, and the article dates that day in 2019. The BBC report of 23 March 2019 says those forces were raising victory flags in Baghuz, which it calls the last stronghold, and records a declaration of territorial defeat that Saturday. Mazloum Kobani confirms the victory on the BBC page. The Wikipedia sentence of the declaration does not name him, so no life is added. Donald Trump already has a life. A search for Baghuz returned two settlements, Baghuz tahtani and Al-Baghuz Fouqani. The BBC page does not say Fawqani, so no coordinate is copied.',
+  mapNote: 'Baghuz, in eastern Syria, where Kurdish-led forces declared the end of Islamic State territory on 23 March 2019.',
+  story: {
+    cause: 'Islamic State fighters still held a last patch of land in Syria.',
+    what: 'On 23 March 2019 Kurdish-led forces declared victory at Baghuz.',
+    consequence: 'The group no longer held territory in Syria.',
+  },
+  levels: {
+    primary: {
+      cause: 'By early 2019 the Islamic State’s self-proclaimed realm in Syria had shrunk to a last hold in the east of the country.',
+      what: 'On 23 March 2019 the Syrian Democratic Forces declared that they had taken Baghuz and ended that territorial hold.',
+      consequence: 'The declaration marked the close of Islamic State rule over land in Syria, while the group itself was not gone.',
+    },
+    secondary: {
+      cause: 'For five years a jihadist authority had ruled a wide belt of Syria and Iraq and had called that belt a caliphate. By the winter of 2019 local forces, backed from the air, had pushed the survivors into one last pocket. Baghuz, in the east of Syria, was the place where those survivors were making a last stand. Clearing it was the remaining territorial task.',
+      what: 'The Syrian Democratic Forces pressed the last assault and slowed it while civilians left the pocket. Fighters who stayed used suicide bombs and car bombs. On 23 March 2019 the alliance said the so-called caliphate was finished and raised its flags in Baghuz. A spokesman tweeted a claim of total territorial defeat that Saturday.',
+      consequence: 'Land the Islamic State had governed in Syria was gone after that announcement. The same reports warned that armed adherents remained in the region and in other countries. What the day changed was territory. It did not dissolve the movement.',
+    },
+    university: {
+      cause: 'The pocket at Baghuz was what remained of a project that had, in 2014, seized cities across two countries and ruled millions. Years of fighting by Kurdish-led units, with coalition aircraft, had reduced that project to a strip of tents and broken houses in eastern Syria. Civilians were still inside, which is why the final push was delayed. The cause of the March assault is that last patch of ground.',
+      what: 'The battle for the pocket ran into March, and on 23 March 2019 the Syrian Democratic Forces declared final victory over the Islamic State in Baghuz Fawqani. Their media office said the caliphate’s territory was wholly gone. Flags went up over buildings taken from the militants. The announcement and the flags belong to that Saturday at Baghuz. The deed is the announcement that the enclave had fallen.',
+      consequence: 'Syria no longer contained a district the Islamic State could call its own. Leaders of the attacking force said they would keep hunting clandestine cells, and Washington said vigilance would continue. An audio message from the militants, issued as the pocket fell, insisted their cause was unfinished. The political result of 23 March is narrower: the territorial caliphate in Syria was declared over, and Baghuz was the place of that declaration.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Baghuz_Fawqani', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-middle-east-47678157', publisher: 'BBC' }
+  ],
+};
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -7402,6 +7518,42 @@ const madrid2004PlaceLinks: EraLink[] = [
   { lineId: 'madrid_2004_place', eventId: 'madrid_2004', at: 0 },
 ];
 
+
+const beslan2004Place: EraLine = {
+  id: 'beslan_2004_place',
+  name: 'Beslan',
+  from: '2004-09-01',
+  to: '2004-09-01',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Gunmen',
+  summary: 'On 1 September 2004 gunmen seized School Number One in the town of Beslan.',
+  waypoints: [{ name: 'Beslan', lat: 43.1917969, lng: 44.5439633 }],
+  sources: beslan2004.sources,
+};
+
+const beslan2004PlaceLinks: EraLink[] = [
+  { lineId: 'beslan_2004_place', eventId: 'beslan_2004', at: 0 },
+];
+
+const izium2022Place: EraLine = {
+  id: 'izium_2022_place',
+  name: 'Izium',
+  from: '2022-09-10',
+  to: '2022-09-10',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ukraine',
+  summary: 'On 10 September 2022 Ukrainian forces retook the town of Izium in eastern Ukraine.',
+  waypoints: [{ name: 'Izium', lat: 49.1913202, lng: 37.2784093 }],
+  sources: izium2022.sources,
+};
+
+const izium2022PlaceLinks: EraLink[] = [
+  { lineId: 'izium_2022_place', eventId: 'izium_2022', at: 0 },
+];
+
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -7472,6 +7624,8 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   mosul2017Place,
   baghdad2020Place,
   madrid2004Place,
+  beslan2004Place,
+  izium2022Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -7543,6 +7697,8 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...mosul2017PlaceLinks,
   ...baghdad2020PlaceLinks,
   ...madrid2004PlaceLinks,
+  ...beslan2004PlaceLinks,
+  ...izium2022PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
