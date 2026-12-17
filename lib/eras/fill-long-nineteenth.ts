@@ -8238,3 +8238,226 @@ export const castelfidardo1860Place: EraLine = {
 export const castelfidardo1860Links: EraLink[] = [
   { lineId: 'castelfidardo_1860_place', eventId: 'castelfidardo_1860', at: 0 },
 ];
+
+export const alexandria1801: EraEvent = {
+  id: 'alexandria_1801',
+  date: '1801-03-21',
+  precision: 'day',
+  title: 'Battle of Alexandria',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Britain', 'France'],
+  figures: ['ralph_abercromby', 'menou'],
+  note: 'Wikipedia dates the battle 21 March 1801 near Alexandria in Ottoman Egypt and names General Sir Ralph Abercromby and Jacques-François Menou. It says the British routed Menou’s army and that Abercromby was mortally wounded. The 1911 French Revolutionary Wars article says Menou fell victim to the British expeditionary force under Sir Ralph Abercromby in 1801, and that on the 21st Abercromby won a decisive battle and fell in the hour of victory, cross-referenced as the Battle of Alexandria of 1801. Jacques-François is not in the 1911 sentence, so the life uses Menou. The 8 March landing at Aboukir is in the 1911 article and is not the battlefield.',
+  mapNote: 'Alexandria in Egypt, where Sir Ralph Abercromby’s British force defeated Menou’s army on 21 March 1801, and where Abercromby was mortally wounded.',
+  story: {
+    cause: 'Menou brought his French army out near Alexandria in March 1801.',
+    what: 'Sir Ralph Abercromby’s British force beat that army on 21 March.',
+    consequence: 'Abercromby was mortally wounded, and Menou lost the field.',
+  },
+  levels: {
+    primary: {
+      cause: 'During March 1801 a British expedition lay near the Egyptian city of Alexandria, with Sir Ralph Abercromby in command. Menou decided to march the French army out and attack that position.',
+      what: 'The action on 21 March 1801 ended in a British victory. Abercromby’s soldiers threw back the French assault, and Menou’s army was defeated near Alexandria.',
+      consequence: 'Victory cost Abercromby his life, for he was mortally wounded as the battle was won. The French did not remain in possession of the ground.',
+    },
+    secondary: {
+      cause: 'Britain and France were already contending for Egypt when Menou took his field army towards the camp outside Alexandria. Sir Ralph Abercromby directed the expedition posted on that shore. Giving battle in March 1801, rather than slipping past the opposing host, opened the encounter. No separate quarrel was declared for the morning. The meeting was a set fight inside a campaign that had already begun on the Egyptian coast.',
+      what: 'Combat on 21 March 1801 occupied the ground beside Alexandria. Abercromby’s men received the French onset and pressed until Menou’s formation broke. The British commander fell while the success was still being won, so the triumph and the mortal hurt arrived together. No list of companies is stored, and no clock time of the opening shot is kept. The day itself is a British success and a French reverse next to the city.',
+      consequence: 'After the firing stopped, the result remained British and Abercromby had taken a wound he would not survive. Menou’s soldiers failed to hold the ground they had come out to seize. Later stages of the struggle for Egypt belong to other dates. What 21 March 1801 decided is a beaten French army near Alexandria and the death, from that wound, of the general who had gained the day.',
+    },
+    university: {
+      cause: 'The Egyptian contest of 1801 placed Sir Ralph Abercromby’s expedition opposite the army Menou conducted, and the ground of their meeting was the country beside Alexandria. Accepting an engagement there, rather than refusing the French approach, is the choice that produced the battle of 21 March. No new conflict was opened that morning. Britain and France were already at war along that coast, and this collision did not invent another. The two hosts met because one lay near the city and the other marched out to strike it.',
+      what: 'The labour beside Alexandria on 21 March 1801 was a fight the British expedition won. Abercromby sent his men against Menou’s attack, and the French line could not keep its footing once the defence had been driven home. He stayed the general named for the winning side even as a mortal wound struck him down. Particular battalions and any tally of the fallen stay outside the account. The work preserved is the defeat of that French army and the British retention of the field through the day.',
+      consequence: 'Success near Alexandria left the British expedition the side still in possession, and it cost Abercromby his life before the campaign moved on. The soldiers who had tried to drive that expedition off did not remain when the struggle stopped. A longer advance belongs to later days. The consequence kept for 21 March 1801 is the French failure beside Alexandria and the mortal fall of the commander who had beaten Menou there. An attempted blow against the British camp had become a lost field on the Egyptian shore.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Alexandria_(1801)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const ralphAbercromby: EraFigure = {
+  id: 'ralph_abercromby',
+  name: 'Sir Ralph Abercromby',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'Wikipedia calls him General Sir Ralph Abercromby and says he was mortally wounded near Alexandria on 21 March 1801. The 1911 article calls him Sir Ralph Abercromby and says he won a decisive battle and fell in the hour of victory.',
+  bio: {
+    primary: 'Sir Ralph Abercromby commanded the British expedition that defeated Menou near Alexandria on 21 March 1801, and he was mortally wounded in gaining that victory.',
+    secondary: 'Sir Ralph Abercromby directed the British expedition camped near Alexandria in March 1801. On the 21st his soldiers defeated the army Menou led out against them, and Abercromby himself received a wound from which he did not recover. The life attached to his name is that command and that costly success. No personal count of the fallen is stored. What remains is his conduct of the expedition beside Alexandria, and the victory that closed the day as he fell.',
+    university: 'Abercromby is the British commander whose expedition fought near Alexandria on 21 March 1801 and beat the army Menou brought out. He had posted those soldiers on that shore and gave battle rather than let the French attack pass unanswered. The opposing line did not keep the field once the fighting turned. He remained with the side that won, and the same day dealt him a mortal wound. No table of companies is adopted. What remains is his conduct of the expedition beside Alexandria, and the victory that cost him his life.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Alexandria_(1801)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const menou: EraFigure = {
+  id: 'menou',
+  name: 'Menou',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia names Divisional-general Jacques-François Menou as the French commander near Alexandria on 21 March 1801 and says the British routed his army. The 1911 article names Menou as the French leader who fell victim to Sir Ralph Abercromby’s expedition in 1801. Jacques-François is not in that article, so the name used is Menou.',
+  bio: {
+    primary: 'Menou commanded the French army that Sir Ralph Abercromby defeated near Alexandria on 21 March 1801.',
+    secondary: 'Menou directed the French army that marched out near Alexandria in March 1801. On the 21st that army was defeated by the British expedition under Sir Ralph Abercromby, and it did not keep the ground. The life attached to his name is that command and that loss. No personal count of the fallen is stored. What remains is his conduct of the army beaten beside Alexandria.',
+    university: 'Menou is the French commander whose army fought near Alexandria on 21 March 1801 and was beaten by Sir Ralph Abercromby’s expedition. He had brought those soldiers out against the British camp, and the defence did not hold once the fighting turned. The field did not stay in his army’s hands. Abercromby remained with the side that won, though a mortal wound struck the British general the same day. No table of companies is adopted. What remains is Menou’s conduct of the army at Alexandria, and the defeat that closed the fight.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Alexandria_(1801)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const alexandria1801Place: EraLine = {
+  id: 'alexandria_1801_place',
+  name: 'Alexandria',
+  from: '1801-03-21',
+  to: '1801-03-21',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Britain',
+  summary: 'On 21 March 1801 Sir Ralph Abercromby’s British force defeated Menou’s French army near Alexandria, and Abercromby was mortally wounded.',
+  waypoints: [{ name: 'Alexandria', lat: 31.1991806, lng: 29.8951716 }],
+  sources: alexandria1801.sources,
+};
+
+export const alexandria1801Links: EraLink[] = [
+  { lineId: 'alexandria_1801_place', eventId: 'alexandria_1801', at: 0 },
+];
+
+export const acre1799: EraEvent = {
+  id: 'acre_1799',
+  date: '1799',
+  precision: 'year',
+  title: 'Siege of Acre',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['France', 'Turkey', 'Britain'],
+  figures: ['napoleon_bonaparte', 'sidney_smith'],
+  note: 'Wikipedia calls the 1799 operation an unsuccessful French siege of the Ottoman city of Acre and names Commodore Sidney Smith. It dates the siege 20 March to 21 May 1799. The 1911 French Revolutionary Wars article dates a standstill before Acre from 17 March to 20 May, names Sir W. Sidney Smith with the Turkish garrison, and says Napoleon gave up the enterprise in May and returned to Egypt. The opening day and the closing day are not the same, so the card uses the year 1799 and the shared month of May for the return. Jazzar Pasha is named on the Wikipedia page and not in the 1911 sentence, so no Ottoman life was added. Akko is not the name used here.',
+  mapNote: 'Acre, where Sidney Smith and a Turkish garrison held the city against Napoleon’s siege in 1799 until he returned to Egypt in May.',
+  story: {
+    cause: 'Napoleon brought the French army to the walls of Acre in 1799.',
+    what: 'Sidney Smith and a Turkish garrison kept the city from him.',
+    consequence: 'In May he gave up the siege and returned to Egypt.',
+  },
+  levels: {
+    primary: {
+      cause: 'In 1799 Napoleon marched against Acre, an Ottoman city held by a Turkish garrison. Sidney Smith, a British officer, stood with that garrison and helped it hold the walls.',
+      what: 'The French siege of Acre did not take the city. Smith’s ships and the Turkish garrison kept the fortifications, and Napoleon’s assault failed.',
+      consequence: 'In May Napoleon abandoned the enterprise. He left Acre untaken and returned with his army to Egypt.',
+    },
+    secondary: {
+      cause: 'The French advance out of Egypt reached Acre in 1799, and Napoleon meant to reduce that Ottoman city. A Turkish garrison held the fortifications. Sidney Smith brought British ships to the defence and stiffened the men on the walls. Choosing to press the siege, rather than to pass the city by, opened the long stand. No fresh war was declared for those weeks. The effort was a siege inside an invasion already under way.',
+      what: 'Through the siege of 1799 the French army remained before Acre and did not break in. Smith used command of the sea to support the garrison, and the walls stayed in Ottoman hands. Napoleon’s attacks did not carry the place. No roll of battalions is copied, and no clock hour of any single assault is kept. The course of the siege is a failed French attempt on a city that held.',
+      consequence: 'When May came, Napoleon gave up the enterprise and marched back to Egypt. Acre had not fallen, and the garrison Smith had aided was still in the city. Later fighting in Egypt belongs to other dates. What 1799 settled at Acre is a French failure and a return south, with the Ottoman city still untaken.',
+    },
+    university: {
+      cause: 'Napoleon’s Syrian march of 1799 brought his army to Acre, where a Turkish garrison held the fortifications and Sidney Smith’s British ships joined the defence. Pressing the siege, rather than leaving the city and seeking another road, is the choice that produced the long halt before the walls. No separate conflict was opened for that stand. France was already fighting the Ottomans, and the British presence at Acre did not invent a new quarrel. The hosts met because one army had come to the city and the other meant to keep it.',
+      what: 'The labour at Acre in 1799 was a siege the French could not finish. Napoleon kept his soldiers before the walls, and Smith’s ships, with the Turkish garrison, denied them an entry that would hold. He remained the commander named for the side that failed to take the city. Particular companies and any count of the fallen stay out. The work preserved is the survival of Acre’s defence and the failure of the French assaults across that season.',
+      consequence: 'The close of the siege left Acre in the hands that had held it, and it sent Napoleon back to Egypt in May. The men who had tried to carry the fortifications did not remain before the walls once he abandoned the attempt. A later campaign belongs elsewhere. The consequence kept for 1799 is the French failure at Acre, Smith’s part in the defence, and the return of that army to Egypt. An attempt to take the Ottoman city had become a lost siege on the Syrian coast.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Acre_(1799)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const sidneySmith: EraFigure = {
+  id: 'sidney_smith',
+  name: 'Sidney Smith',
+  role: 'commander',
+  country: 'Britain',
+  allegiance: 'Britain',
+  note: 'Wikipedia calls him Commodore Sidney Smith and says a Royal Navy flotilla under his command helped reinforce the Ottoman defences at Acre in 1799. The 1911 article calls him Sir W. Sidney Smith and says he animated the Turkish garrison. William is not printed as a full name on both, so the life uses Sidney Smith.',
+  bio: {
+    primary: 'Sidney Smith helped the Turkish garrison hold Acre against Napoleon’s siege in 1799, until Napoleon gave up and returned to Egypt.',
+    secondary: 'Sidney Smith brought British ships to Acre in 1799 and stood with the Turkish garrison that held the city. His support from the sea helped keep Napoleon’s army outside the walls. In May the French commander abandoned the siege and returned to Egypt. The life attached to Smith’s name is that defence and that result. No personal count of the fallen is stored. What remains is his conduct at Acre during the siege.',
+    university: 'Smith is the British officer whose ships and leadership helped the Turkish garrison keep Acre through Napoleon’s siege in 1799. He had come to the city while the French army stood before the walls, and the defence did not break. Napoleon gave up the enterprise in May and returned to Egypt. Smith remained with the side that held the place. No table of companies is adopted. What remains is his conduct of the British help at Acre, and the failed siege that closed when the French army left.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Acre_(1799)', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const acre1799Place: EraLine = {
+  id: 'acre_1799_place',
+  name: 'Acre',
+  from: '1799',
+  to: '1799',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'In 1799 Napoleon failed to take Acre, where Sidney Smith helped a Turkish garrison hold the city, and in May he returned to Egypt.',
+  waypoints: [{ name: 'Acre', lat: 32.9281731, lng: 35.0756378 }],
+  sources: acre1799.sources,
+};
+
+export const acre1799Links: EraLink[] = [
+  { lineId: 'acre_1799_place', eventId: 'acre_1799', at: 0 },
+];
+
+export const wattignies1793: EraEvent = {
+  id: 'wattignies_1793',
+  date: '1793-10-15',
+  precision: 'day',
+  title: 'Battle of Wattignies',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'Austria'],
+  figures: ['jourdan', 'coburg', 'carnot'],
+  note: 'Wikipedia dates the battle 15–16 October 1793 at Wattignies, since renamed Wattignies-la-Victoire, near Maubeuge, and names Jean-Baptiste Jourdan, Lazare Carnot, and Prince Josias of Saxe-Coburg-Saalfeld. It says the French raised the siege of Maubeuge. The 1911 French Revolutionary Wars article says the battle took place on the 15th and 16th of October, names the plateau of Wattignies, says Carnot and Jourdan led columns, and says Coburg broke up the siege of Maubeuge. The year 1793 is the year of that campaign in the 1911 article, which dates Houchard’s execution to 16 November 1793 immediately before Jourdan took command. Jean-Baptiste, Lazare, and Wattignies-la-Victoire are not in the 1911 article, so the card uses Wattignies, Jourdan, and Carnot.',
+  mapNote: 'Wattignies, where Jourdan’s French army fought Coburg’s covering force on 15 and 16 October 1793, and where the siege of Maubeuge was given up.',
+  story: {
+    cause: 'In October 1793 Jourdan marched to break Coburg’s siege of Maubeuge.',
+    what: 'The battle at Wattignies ran through 15 and 16 October.',
+    consequence: 'Coburg then gave up the siege he had set on Maubeuge.',
+  },
+  levels: {
+    primary: {
+      cause: 'In October 1793 Jourdan commanded a French army sent to relieve Maubeuge. Coburg’s troops were covering the siege of that fortress, and Carnot was with the French.',
+      what: 'Fighting at Wattignies occupied 15 and 16 October 1793. On the second day Jourdan’s men carried the place, and Coburg’s covering force gave way.',
+      consequence: 'After that defeat Coburg broke up the siege of Maubeuge. The two days at Wattignies had freed the fortress from the force that held it shut.',
+    },
+    secondary: {
+      cause: 'Maubeuge was under siege when Jourdan received the French command in the autumn of 1793. Coburg’s army lay in a wide arc covering the fortress, and the French came up to strike that cover at Wattignies. Carnot accompanied the army that Jourdan led. Accepting battle there, rather than leaving the fortress to its fate, opened the action. No new war was declared for those two mornings.',
+      what: 'Combat at Wattignies filled 15 October 1793 and the day that followed. Jourdan kept his soldiers at the village, and on the second day the French gained the ground. Coburg’s covering troops could not hold once that push had told. No battalion roll is copied, and no clock hour of the first shot is kept. The pair of days is the battle that turned the covering force away from its post.',
+      consequence: 'When the second day closed, Coburg had given up the fight and broken up the siege of Maubeuge. Jourdan’s army was the side that had won at Wattignies, with Carnot present. The fortress was no longer shut in by that covering force. Later moves of the Flanders campaign belong elsewhere. What 15 and 16 October 1793 settled is a French success at Wattignies and the end of the siege.',
+    },
+    university: {
+      cause: 'The Flanders campaign in October 1793 set Jourdan’s French army against the covering force Coburg had posted around the siege of Maubeuge, and the ground of that meeting was Wattignies. Giving battle there, rather than declining the field and leaving the fortress enclosed, is the choice that produced the engagement of the 15th and the 16th. No separate conflict was opened for those mornings. France was already at war with Coburg’s allies, and this collision did not invent another. Carnot was with the army Jourdan brought to Wattignies. The two hosts met because one had come to raise the siege and the other stood in the way.',
+      what: 'The business at Wattignies on 15 and 16 October 1793 was a battle the French army won. Jourdan sent his soldiers against Coburg’s covering post, and on the second day that post could not keep the village. He remained the commander named for the winning side, and Carnot stayed with that army. Particular companies and any count of the fallen stay out. The labour preserved is the defeat of the covering force and the French possession of Wattignies once the second day had closed.',
+      consequence: 'Success at Wattignies left Jourdan’s army the side that had won, and it cost Coburg the siege he had kept around Maubeuge. The men who had tried to hold that cover did not remain in place when the firing stopped. A longer campaign belongs to later weeks. The consequence kept for 15 and 16 October 1793 is the French victory at Wattignies, Carnot’s presence with Jourdan, and the breaking up of the siege of Maubeuge. An attempt to keep the fortress shut had become a lost field.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Wattignies', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const carnot: EraFigure = {
+  id: 'carnot',
+  name: 'Carnot',
+  role: 'commander',
+  country: 'France',
+  allegiance: 'France',
+  note: 'Wikipedia names Lazare Carnot with Jourdan at Wattignies on 15–16 October 1793. The 1911 article names Carnot with Jourdan leading columns on the second day at Wattignies, and says Coburg broke up the siege of Maubeuge. Lazare is not in the 1911 sentence, so the name used is Carnot. Jourdan and Coburg already have lives.',
+  bio: {
+    primary: 'Carnot was with Jourdan’s French army at Wattignies on 15 and 16 October 1793, when that army beat Coburg’s covering force and the siege of Maubeuge was broken up.',
+    secondary: 'Carnot accompanied the French army Jourdan commanded at Wattignies in October 1793. Across 15 and 16 October that army defeated the covering force Coburg had posted, and Coburg then broke up the siege of Maubeuge. The life attached to Carnot’s name is that presence and that result. No personal count of the fallen is stored. What remains is his part with the army that won at Wattignies.',
+    university: 'Carnot is the French figure who was with Jourdan’s army at Wattignies on 15 and 16 October 1793, when that army beat the covering force around Maubeuge. He had come with the soldiers sent to open the fortress, and the second day went against Coburg. The siege did not continue once the battle had turned. Jourdan remained the commander of the side that won, and Carnot stayed with it. No table of companies is adopted. What remains is Carnot’s presence at Wattignies, and the French success that ended the siege of Maubeuge.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Wattignies', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};

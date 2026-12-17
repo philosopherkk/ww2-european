@@ -413,6 +413,17 @@ import {
   castelfidardo1860Place,
   castelfidardo1860Links,
   enricoCialdini,
+  alexandria1801,
+  alexandria1801Place,
+  alexandria1801Links,
+  ralphAbercromby,
+  menou,
+  acre1799,
+  acre1799Place,
+  acre1799Links,
+  sidneySmith,
+  wattignies1793,
+  carnot,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
 import batchFile from '@/lib/eras/pilot-1815/batch-01.json';
@@ -1142,6 +1153,16 @@ const round37: EraEpisode = {
   links: [...arcis1814Links, ...novara1849Links, ...castelfidardo1860Links],
 };
 
+const round38: EraEpisode = {
+  id: 'long-nineteenth-round38',
+  title: 'Wattignies, Acre, and Alexandria',
+  monthLabel: 'October 1793 – March 1801',
+  events: [wattignies1793, acre1799, alexandria1801],
+  lines: [acre1799Place, alexandria1801Place],
+  figures: [carnot, sidneySmith, ralphAbercromby, menou],
+  links: [...acre1799Links, ...alexandria1801Links],
+};
+
 export const LONG_NINETEENTH = {
-  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30, round31, round32, round33, round34, round35, round36, round37] as EraEpisode[],
+  episodes: [waterloo, trafalgar, austerlitz, aliwal, isandlwana, later, fill, round2, round3, round4, round5, round6, round7, round8, round9, round10, round11, round12, round13, round14, round15, round16, round17, round18, round19, round20, round21, round22, round23, round24, round25, round26, round27, round28, round29, round30, round31, round32, round33, round34, round35, round36, round37, round38] as EraEpisode[],
 };
