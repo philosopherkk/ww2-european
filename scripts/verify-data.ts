@@ -1,0 +1,521 @@
+/**
+ * Fast Era + WW2 data invariants for `npm run verify:data`.
+ *
+ * Structural checks fail the run. A few shipped cards predate the current
+ * floors or still use audit wording; those ids are listed below and any
+ * *new* breach still fails. Chapter-boundary events that are filed in two
+ * adjacent periods are listed too: a fresh duplicate id fails.
+ * Wikipedia-fork URLs already in the corpus are frozen in
+ * scripts/verify-data-forks.txt (one `label<TAB>url` per line). A new fork
+ * usage fails. Rewrite that file only by running with WW2_WRITE_FORK_BASELINE=1.
+ */
+import { readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { CAMPAIGN_EVENT_LINKS } from '@/lib/data/campaign-events';
+import { CAMPAIGN_LINES } from '@/lib/data/campaigns';
+import { EVENTS } from '@/lib/data/events';
+import { SOURCES } from '@/lib/data/sources';
+import { ERA_PERIODS } from '@/lib/eras';
+import type { EraLevelText } from '@/lib/eras/types';
+
+const PERIODS = [
+  'first-cities',
+  'bronze-kingdoms',
+  'iron-empires',
+  'persia-greece',
+  'alexanders-world',
+  'romes-rise',
+  'roman-empire',
+  'kingdoms-after-rome',
+  'crusades-kingdoms',
+  'oceans-empires',
+  'revolutions-industry',
+  'world-wars-modern',
+] as const;
+
+/** Same fork hosts as era_gate.py. wikipedia.org itself is one publisher family, not a fork. */
+const FORK_ROOTS = [
+  'newworldencyclopedia.org',
+  'wikiwand.com',
+  'academickids.com',
+  'kiddle.co',
+  'dbpedia.org',
+  'wikidoc.org',
+  'infogalactic.com',
+  'everipedia.org',
+  'handwiki.org',
+  'wikimili.com',
+];
+
+const JARGON = [
+  'body text',
+  'this entry',
+  'this card',
+  'card note',
+  'this atlas',
+  'mapnote',
+  'waypoint',
+  'geocode',
+  'provenance',
+  'single-family',
+  'two families',
+  'publisher family',
+  'placeholder',
+  'unverified',
+];
+
+const BANDS: Record<'story' | 'primary' | 'secondary' | 'university', [number, number]> = {
+  story: [8, 22],
+  primary: [12, 45],
+  secondary: [30, 97],
+  university: [55, 143],
+};
+
+/** Secondary/university floors are short on these five legacy era cards. Ceilings still apply. */
+const ERA_SHORT_LEVEL_IDS = new Set([
+  'quebec_1759',
+  'yorktown_1781',
+  'sambre_crossing_charleroi',
+  'battle_of_ligny',
+  'gettysburg_1863',
+]);
+
+/** Era events that do not yet have a story. Coverage may only shrink. */
+const ERA_STORY_GAPS = new Set([
+  'justinian_constantinople_705',
+  'seville_913',
+  'antioch_969',
+]);
+
+/**
+ * The same incident is filed on both sides of a chapter boundary.
+ * Any other repeated event id is a duplicate.
+ */
+const BOUNDARY_EVENT_IDS = new Set([
+  'babylon_539',
+  'granicus_334',
+  'ticinus_218',
+  'trebia_218',
+  'trasimene_217',
+  'raphia_217',
+  'cannae_216',
+  'syracuse_212',
+  'carthago_nova_209',
+  'metaurus_207',
+  'ilipa_206',
+  'zama_202',
+  'actium_31',
+]);
+
+const BOUNDARY_LINE_IDS = new Set([
+  'babylon_539_place',
+  'granicus_334_march',
+  'cannae_216_place',
+  'raphia_217_place',
+  'ilipa_206_place',
+  'syracuse_212_place',
+  'trasimene_217_march',
+  'trebia_218_place',
+  'metaurus_207_place',
+  'zama_202_march',
+  'carthago_nova_baecula208',
+  'actium_31_place',
+]);
+
+/** One WW2 primary slot is a single word over the 45-word ceiling. */
+const WW2_WORD_OVER: Record<string, number> = {
+  'little_saturn_1942:primary.cause': 46,
+};
+
+/** WW2 primary lines written short of the 12-word era floor. Ceilings still apply. */
+const WW2_PRIMARY_SHORT = new Set([
+  'anschluss:primary.what',
+  'anschluss:primary.consequence',
+  'munich:primary.cause',
+  'soviet_invasion_poland:primary.cause',
+  'soviet_invasion_poland:primary.consequence',
+  'weserubung:primary.consequence',
+  'battle_of_britain_day:primary.consequence',
+  'siege_leningrad:primary.cause',
+  'moscow_counteroffensive:primary.cause',
+  'wintergewitter:primary.cause',
+  'paris:primary.what',
+]);
+
+/**
+ * Reader fields that already say "this atlas", "this card", or "waypoint".
+ * Notes are omitted: they are allowed to name the page. New reader fields are not.
+ */
+const WW2_JARGON_KEYS = new Set([
+  'marco_polo_bridge_1937:university.consequence',
+  'nanjing_falls_1937:university.cause',
+  'wuhan_canton_1938:university.cause',
+  'wuhan_canton_1938:university.what',
+  'yangon_falls_1942:university.consequence',
+  'yangon_falls_1942:mapNote',
+  'corregidor_falls_1942:mapNote',
+  'gilberts_invaded_1943:mapNote',
+  'guangxi_airfields_fall_1944:mapNote',
+  'iwo_jima_landed_1945:mapNote',
+  'okinawa_invaded_1945:mapNote',
+  'zone_line_1945:mapNote',
+  'manchuria_1945:mapNote',
+  'surrender_2_september_1945:university.consequence',
+  'korea_divided_1945:university.what',
+]);
+
+const SLOTS = ['cause', 'what', 'consequence'] as const;
+
+export function wordCount(text: string): number {
+  return text.split(/\s+/).filter(Boolean).length;
+}
+
+export function pageHost(url: string): string {
+  let parsed: URL;
+  try {
+    parsed = new URL(url);
+  } catch {
+    return 'unparseable';
+  }
+  let host = parsed.hostname.toLowerCase().replace(/^www\./, '');
+  if (host === 'web.archive.org' || host === 'archive.org') {
+    const match = parsed.pathname.match(/\/web\/[^/]+\/https?:\/\/([^/]+)/i);
+    if (match) host = match[1].toLowerCase().replace(/^www\./, '');
+  }
+  return host;
+}
+
+export function isWikipediaFork(url: string): boolean {
+  const host = pageHost(url);
+  return FORK_ROOTS.some((root) => host === root || host.endsWith(`.${root}`));
+}
+
+export function jargonPhrases(text: string): string[] {
+  const found: string[] = [];
+  for (const phrase of JARGON) {
+    const pattern = new RegExp(`\\b${phrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i');
+    if (pattern.test(text)) found.push(phrase);
+  }
+  return found;
+}
+
+function selfTest(): void {
+  if (wordCount('one two  three') !== 3) throw new Error('wordCount');
+  if (!isWikipediaFork('https://www.wikiwand.com/en/Example')) throw new Error('fork host');
+  if (!isWikipediaFork('https://web.archive.org/web/20200101000000/https://www.newworldencyclopedia.org/entry/A')) {
+    throw new Error('archive fork');
+  }
+  if (isWikipediaFork('https://en.wikipedia.org/wiki/A')) throw new Error('wikipedia is not a fork');
+  if (jargonPhrases('The waypoints run north').length !== 0) throw new Error('plural waypoint');
+  if (jargonPhrases('held at the Persian Gate, then the main gate').length !== 0) throw new Error('place-name gate');
+  if (!jargonPhrases('For this atlas the line points north').includes('this atlas')) throw new Error('atlas phrase');
+  if (!jargonPhrases('the pin for this card sits on it').includes('this card')) throw new Error('card phrase');
+}
+
+function checkSlot(
+  failures: string[],
+  label: string,
+  text: string,
+  tier: keyof typeof BANDS,
+  waiveFloor: boolean,
+): void {
+  const [low, high] = BANDS[tier];
+  const count = wordCount(text);
+  if (count > high) failures.push(`${label} has ${count} words; ceiling is ${high}`);
+  if (!waiveFloor && count < low) failures.push(`${label} has ${count} words; floor is ${low}`);
+  if (tier === 'story') {
+    for (const sentence of text.split(/[.!?]+/)) {
+      if (sentence.trim() && wordCount(sentence) > 12) {
+        failures.push(`${label} has a sentence over 12 words`);
+      }
+    }
+  }
+}
+
+function checkLevels(
+  failures: string[],
+  id: string,
+  levels: { primary?: EraLevelText; secondary?: EraLevelText; university?: EraLevelText },
+  story: EraLevelText | undefined,
+  waiveShort: boolean,
+): void {
+  for (const tier of ['primary', 'secondary', 'university'] as const) {
+    const block = levels[tier];
+    if (!block) {
+      failures.push(`${id} levels.${tier} is missing`);
+      continue;
+    }
+    for (const slot of SLOTS) {
+      const text = block[slot];
+      if (!text || !text.trim()) {
+        failures.push(`${id} levels.${tier}.${slot} is empty`);
+        continue;
+      }
+      const waive = waiveShort && (tier === 'secondary' || tier === 'university');
+      checkSlot(failures, `${id} levels.${tier}.${slot}`, text, tier, waive);
+    }
+  }
+  if (!story) return;
+  for (const slot of SLOTS) {
+    const text = story[slot];
+    if (!text || !text.trim()) {
+      failures.push(`${id} story.${slot} is empty`);
+      continue;
+    }
+    checkSlot(failures, `${id} story.${slot}`, text, 'story', false);
+  }
+}
+
+function validCoord(lat: number, lng: number): boolean {
+  return Number.isFinite(lat) && Number.isFinite(lng) && lat >= -90 && lat <= 90 && lng >= -180 && lng <= 180;
+}
+
+function duplicateIds(ids: string[], allowed: Set<string>, label: string, failures: string[]): void {
+  const counts = new Map<string, number>();
+  for (const id of ids) counts.set(id, (counts.get(id) ?? 0) + 1);
+  for (const [id, count] of counts) {
+    if (count === 1) continue;
+    if (allowed.has(id) && count === 2) continue;
+    failures.push(`${label} id ${id} is repeated ${count} times`);
+  }
+  for (const id of allowed) {
+    if ((counts.get(id) ?? 0) !== 2) failures.push(`${label} boundary id ${id} is not filed exactly twice`);
+  }
+}
+
+function readerJargon(failures: string[], key: string, text: string, allowed: Set<string>): void {
+  const hits = jargonPhrases(text);
+  if (hits.length === 0) return;
+  if (allowed.has(key)) return;
+  failures.push(`${key} has audit jargon (${hits.join(', ')})`);
+}
+
+const forkUsages: string[] = [];
+
+function checkUrl(failures: string[], label: string, url: string): void {
+  if (pageHost(url) === 'unparseable') {
+    failures.push(`${label} has an unparseable url`);
+    return;
+  }
+  if (isWikipediaFork(url)) forkUsages.push(`${label}\t${url}`);
+}
+
+function checkForkFreeze(failures: string[]): void {
+  const root = process.env.WW2_ROOT;
+  if (!root) {
+    failures.push('WW2_ROOT is unset; run via npm run verify:data');
+    return;
+  }
+  const path = join(root, 'scripts/verify-data-forks.txt');
+  const found = [...new Set(forkUsages)].sort();
+  if (process.env.WW2_WRITE_FORK_BASELINE === '1') {
+    writeFileSync(path, `${found.join('\n')}\n`);
+    console.log(`wrote ${found.length} Wikipedia-fork usages to scripts/verify-data-forks.txt`);
+    return;
+  }
+  let raw: string;
+  try {
+    raw = readFileSync(path, 'utf8');
+  } catch {
+    failures.push('scripts/verify-data-forks.txt is missing');
+    return;
+  }
+  const expected = raw.split('\n').map((line) => line.trim()).filter((line) => line.length > 0 && !line.startsWith('#'));
+  const expectedSet = new Set(expected);
+  const foundSet = new Set(found);
+  for (const row of found) {
+    if (!expectedSet.has(row)) failures.push(`new Wikipedia-fork usage: ${row}`);
+  }
+  for (const row of expected) {
+    if (!foundSet.has(row)) failures.push(`Wikipedia-fork usage gone (update the freeze if this removal is deliberate): ${row}`);
+  }
+}
+
+function main(): void {
+  selfTest();
+  const failures: string[] = [];
+
+  if (ERA_PERIODS.length !== PERIODS.length) {
+    failures.push(`expected ${PERIODS.length} era periods, found ${ERA_PERIODS.length}`);
+  }
+  ERA_PERIODS.forEach((period, index) => {
+    if (period.id !== PERIODS[index]) failures.push(`period ${index} is ${period.id}, expected ${PERIODS[index]}`);
+    if (period.episodes.length === 0) failures.push(`${period.id} has no episodes`);
+  });
+
+  const eventIds: string[] = [];
+  const lineIds: string[] = [];
+  const figureIds: string[] = [];
+  let eraEvents = 0;
+  let eraStories = 0;
+  let eraLines = 0;
+
+  for (const period of ERA_PERIODS) {
+    const eventsInPeriod: string[] = [];
+    const linesInPeriod: string[] = [];
+    const figuresInPeriod: string[] = [];
+    for (const episode of period.episodes) {
+      const eventSet = new Set(episode.events.map((event) => event.id));
+      const lineById = new Map(episode.lines.map((line) => [line.id, line]));
+      for (const event of episode.events) {
+        eraEvents += 1;
+        eventIds.push(event.id);
+        eventsInPeriod.push(event.id);
+        if (event.story) eraStories += 1;
+        else if (!ERA_STORY_GAPS.has(event.id)) failures.push(`${event.id} is missing a story`);
+        checkLevels(failures, event.id, event.levels, event.story, ERA_SHORT_LEVEL_IDS.has(event.id));
+        if (event.mapNote) {
+          readerJargon(failures, `${event.id}:mapNote`, event.mapNote, new Set());
+          if (wordCount(event.mapNote) > 55) failures.push(`${event.id} mapNote is over 55 words`);
+          if (event.mapNote.toLowerCase().startsWith('on the map,')) {
+            failures.push(`${event.id} mapNote starts with “On the map,”`);
+          }
+        }
+        for (const source of event.sources) checkUrl(failures, `${event.id} source`, source.url);
+        for (const tier of ['primary', 'secondary', 'university'] as const) {
+          const block = event.levels[tier];
+          if (!block) continue;
+          for (const slot of SLOTS) readerJargon(failures, `${event.id}:${tier}.${slot}`, block[slot] ?? '', new Set());
+        }
+        if (event.story) {
+          for (const slot of SLOTS) readerJargon(failures, `${event.id}:story.${slot}`, event.story[slot], new Set());
+        }
+      }
+      for (const line of episode.lines) {
+        eraLines += 1;
+        lineIds.push(line.id);
+        linesInPeriod.push(line.id);
+        readerJargon(failures, `${line.id}:summary`, line.summary, new Set());
+        const kind = line.routeKind ?? (line.waypoints.length <= 1 ? 'site' : 'march');
+        if ((kind === 'march' || kind === 'corridor') && line.waypoints.length < 2) {
+          failures.push(`${line.id} ${kind} needs at least 2 waypoints`);
+        }
+        if (line.waypoints.length === 0) failures.push(`${line.id} has no waypoints`);
+        line.waypoints.forEach((waypoint, index) => {
+          if (typeof waypoint.lat !== 'number' || typeof waypoint.lng !== 'number') {
+            failures.push(`${line.id} waypoint ${index} (${waypoint.name}) has no coordinates`);
+            return;
+          }
+          if (!validCoord(waypoint.lat, waypoint.lng)) {
+            failures.push(`${line.id} waypoint ${index} coordinates are out of range`);
+          }
+        });
+        for (const source of line.sources) checkUrl(failures, `${line.id} source`, source.url);
+      }
+      for (const figure of episode.figures) {
+        figureIds.push(figure.id);
+        figuresInPeriod.push(figure.id);
+        for (const tier of ['primary', 'secondary', 'university'] as const) {
+          readerJargon(failures, `${figure.id}:bio.${tier}`, figure.bio[tier] ?? '', new Set());
+        }
+        if (figure.story) readerJargon(failures, `${figure.id}:story`, figure.story, new Set());
+        for (const source of figure.sources) checkUrl(failures, `${figure.id} source`, source.url);
+      }
+      for (const link of episode.links) {
+        const line = lineById.get(link.lineId);
+        if (!line) {
+          failures.push(`${period.id} link ${link.lineId} does not match a line in the episode`);
+          continue;
+        }
+        if (!eventSet.has(link.eventId)) {
+          failures.push(`${period.id} link ${link.lineId}→${link.eventId} does not match an event in the episode`);
+        }
+        if (!Number.isInteger(link.at) || link.at < 0 || link.at >= line.waypoints.length) {
+          failures.push(`${period.id} link ${link.lineId} at ${link.at} is outside its waypoints`);
+        }
+      }
+    }
+    duplicateIds(eventsInPeriod, new Set(), `${period.id} event`, failures);
+    duplicateIds(linesInPeriod, new Set(), `${period.id} line`, failures);
+    duplicateIds(figuresInPeriod, new Set(), `${period.id} figure`, failures);
+  }
+
+  for (const id of ERA_STORY_GAPS) {
+    const found = ERA_PERIODS.some((period) =>
+      period.episodes.some((episode) => episode.events.some((event) => event.id === id)),
+    );
+    if (!found) failures.push(`story gap ${id} is not an era event`);
+  }
+
+  duplicateIds(eventIds, BOUNDARY_EVENT_IDS, 'era event', failures);
+  duplicateIds(lineIds, BOUNDARY_LINE_IDS, 'era line', failures);
+
+  const ww2Ids = EVENTS.map((event) => event.id);
+  duplicateIds(ww2Ids, new Set(), 'ww2 event', failures);
+  duplicateIds(CAMPAIGN_LINES.map((line) => line.id), new Set(), 'ww2 line', failures);
+
+  const ww2Events = new Set(ww2Ids);
+  const ww2Lines = new Map(CAMPAIGN_LINES.map((line) => [line.id, line]));
+  for (const event of EVENTS) {
+    for (const tier of ['primary', 'secondary', 'university'] as const) {
+      const block = event.levels[tier];
+      if (!block) {
+        failures.push(`${event.id} levels.${tier} is missing`);
+        continue;
+      }
+      for (const slot of SLOTS) {
+        const text = block[slot] ?? '';
+        const key = `${event.id}:${tier}.${slot}`;
+        if (!text.trim()) {
+          failures.push(`${key} is empty`);
+          continue;
+        }
+        const count = wordCount(text);
+        const [low, high] = BANDS[tier];
+        const legacy = WW2_WORD_OVER[key];
+        if (legacy !== undefined) {
+          if (count > legacy) failures.push(`${key} has ${count} words; legacy ceiling is ${legacy}`);
+        } else if (count > high) {
+          failures.push(`${key} has ${count} words; ceiling is ${high}`);
+        }
+        if (tier === 'primary' && count < low && !WW2_PRIMARY_SHORT.has(key)) {
+          failures.push(`${key} has ${count} words; floor is ${low}`);
+        }
+        readerJargon(failures, key, text, WW2_JARGON_KEYS);
+      }
+    }
+    if (event.story) {
+      for (const slot of SLOTS) {
+        const text = event.story[slot] ?? '';
+        if (!text.trim()) failures.push(`${event.id} story.${slot} is empty`);
+        else checkSlot(failures, `${event.id} story.${slot}`, text, 'story', false);
+        readerJargon(failures, `${event.id}:story.${slot}`, text, WW2_JARGON_KEYS);
+      }
+    }
+    if (event.mapNote) readerJargon(failures, `${event.id}:mapNote`, event.mapNote, WW2_JARGON_KEYS);
+  }
+  for (const line of CAMPAIGN_LINES) {
+    if (line.path.length < 2) failures.push(`${line.id} path needs at least 2 points`);
+    line.path.forEach(([lat, lng], index) => {
+      if (!validCoord(lat, lng)) failures.push(`${line.id} path[${index}] is out of range`);
+    });
+    readerJargon(failures, `${line.id}:summary`, line.summary, WW2_JARGON_KEYS);
+  }
+  for (const link of CAMPAIGN_EVENT_LINKS) {
+    const line = ww2Lines.get(link.line);
+    if (!line) {
+      failures.push(`ww2 link ${link.line} does not match a campaign line`);
+      continue;
+    }
+    if (!ww2Events.has(link.event)) failures.push(`ww2 link ${link.line}→${link.event} does not match an event`);
+    if (!Number.isInteger(link.at) || link.at < 0 || link.at >= line.path.length) {
+      failures.push(`ww2 link ${link.line} at ${link.at} is outside its path`);
+    }
+  }
+  for (const source of SOURCES) checkUrl(failures, `ww2 source “${source.publisher}”`, source.url);
+  checkForkFreeze(failures);
+
+  if (failures.length > 0) {
+    const shown = failures.slice(0, 40);
+    console.error(`verify:data failed (${failures.length})`);
+    for (const line of shown) console.error(`  ${line}`);
+    if (failures.length > shown.length) console.error(`  … ${failures.length - shown.length} more`);
+    process.exit(1);
+  }
+
+  console.log(
+    `verify:data ok — ${PERIODS.length} eras, ${eraEvents} events (${eraStories} stories), ${eraLines} lines, ${EVENTS.length} ww2 events, ${CAMPAIGN_LINES.length} ww2 lines`,
+  );
+}
+
+main();

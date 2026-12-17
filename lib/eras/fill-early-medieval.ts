@@ -1447,7 +1447,7 @@ export const siegeOfAmorium838: EraEvent = {
   },
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Sack_of_Amorium', publisher: 'Wikipedia' },
-    { url: 'web/2026/https://www.britannica.com/biography/Theophilus-Byzantine-emperor', publisher: 'Britannica' },
+    { url: 'https://www.britannica.com/biography/Theophilus-Byzantine-emperor', publisher: 'Britannica' },
     { url: 'https://www.encyclopedia.com/arts/culture-magazines/ode-conquest-amorium', publisher: 'Encyclopedia.com' },
   ],
 };
