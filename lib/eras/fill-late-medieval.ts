@@ -7130,3 +7130,274 @@ export const LATE_MEDIEVAL_ROUND31_LINKS: EraLink[] = [
   ...ghentBruges1382Links,
   ...stamfordEmpingham1470Links,
 ];
+
+const pontvallain1370: EraEvent = {
+  id: 'pontvallain_1370',
+  date: '1370-12-04',
+  precision: 'day',
+  title: 'Battle of Pontvallain',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['France', 'England'],
+  figures: ['bertrand_du_guesclin', 'thomas_grandison', 'robert_knolles'],
+  note: 'Wikipedia and Warfare History Network both set Bertrand du Guesclin’s defeat of Sir Thomas Grandison at Pontvallain on 4 December 1370, after Sir Robert Knolles had left. Wikipedia has Knolles propose a withdrawal into Brittany and then records him as gone to the west. Warfare History Network says he took his troops to Brittany. The retelling keeps only that he had gone west. Wikipedia treats Vaas as a same-day action by Louis de Sancerre against Fitzwalter. Warfare History Network sends Grandison’s remnants to the abbey at Vaas. Those are not one shared road, so the line stays on the village. Strengths differ and are omitted.',
+  mapNote: 'Pontvallain, in north-western France, is where Bertrand du Guesclin defeated Sir Thomas Grandison on 4 December 1370.',
+  story: {
+    cause: 'Knolles left the army and went west. Grandison stayed in Maine with his men.',
+    what: 'On 4 December 1370 du Guesclin defeated him at Pontvallain.',
+    consequence: 'That English force was destroyed. Knolles was not on the field.',
+  },
+  levels: {
+    primary: {
+      cause: 'An English host that had raided across northern France split when winter quarters were chosen. One captain marched west. Another kept soldiers in Maine.',
+      what: 'The French constable brought his soldiers to Pontvallain on the fourth of December 1370 and broke the men who had remained there.',
+      consequence: 'The company caught there did not leave as a fighting body. The captain who had gone west escaped this particular rout.',
+    },
+    secondary: {
+      cause: 'English companies had been living off northern France. When the cold season arrived their leaders quarrelled and parted. The senior captain led his followers toward Brittany, expecting the rest to follow. They did not. A separate body stayed in Maine, no longer under one command and too scattered to watch every road.',
+      what: 'Bertrand du Guesclin, constable of France, used that opening. On 4 December 1370 he came upon Sir Thomas Grandison at Pontvallain and attacked before a steady line could form. The fight was a sudden defeat of the force that had refused to leave Maine.',
+      consequence: 'Grandison’s men were smashed on the ground where they were found. Knolles, already making for the west, was not among them. The fragment that had stayed behind ceased to be an army in the field, and France kept the advantage of that December morning.',
+    },
+    university: {
+      cause: 'The English war in France still depended on companies that could move fast and live off the country. In the winter of 1370 those companies ceased to act as one. Sir Robert Knolles wanted Brittany as a refuge. Sir Thomas Grandison would not abandon what he held in Maine. The army therefore broke into pieces, and the piece left in the open was the one a French constable could reach before the captains joined again.',
+      what: 'Bertrand du Guesclin had lately been given command of the French effort. He did not wait for a summer campaign. On 4 December 1370 he brought his men to Pontvallain and fell on Grandison’s force. The English were caught where they stood. There was no long approach and no second English host on that ground. The constable’s soldiers destroyed the body in front of them.',
+      consequence: 'Pontvallain removed the English company that had stayed in Maine when Knolles went west. Grandison’s defeat did not take the absent captain, and it did not clear every English garrison from the west of France. Garrisons farther south were a later task. What ended on that December morning was the hope that a divided host could still stand in the open against the constable. France held the village when the fighting stopped.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Pontvallain',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://warfarehistorynetwork.com/article/bertrand-du-guesclin/',
+      publisher: 'Warfare History Network',
+    },
+  ],
+};
+
+const thomasGrandison: EraFigure = {
+  id: 'thomas_grandison',
+  name: 'Sir Thomas Grandison',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  note: 'Wikipedia names Thomas Grandison among the English commanders and says the French attacked his army at Pontvallain with no warning on 4 December 1370. Warfare History Network says du Guesclin smashed Grandison there on December 4, after Grandison refused to give up Maine. Neither page is used for a claim that he was killed.',
+  bio: {
+    primary: 'Sir Thomas Grandison commanded the English soldiers Bertrand du Guesclin defeated at Pontvallain on 4 December 1370. He had refused to go west with Sir Robert Knolles and had stayed in Maine.',
+    secondary: 'Grandison shared the leadership of an English raiding army until the captains parted for the winter. He would not follow Knolles westward. His own men remained in Maine, spread where they could still take supplies. On 4 December 1370 the French constable found that body at Pontvallain and destroyed it. Grandison is the officer whose choice to stay put his soldiers in front of that attack.',
+    university: 'Sir Thomas Grandison is the English commander beaten at Pontvallain. He had been one of the lieutenants beside Sir Robert Knolles on the raid through northern France. When the host divided, Grandison kept a force in Maine instead of going west. Bertrand du Guesclin, constable of France, moved against that separated body. On 4 December 1370 the French struck at Pontvallain and the English there were overwhelmed. His life in this battle is the command of the men who remained, and the defeat they met when the constable arrived.',
+  },
+  sources: pontvallain1370.sources,
+};
+
+const robertKnolles: EraFigure = {
+  id: 'robert_knolles',
+  name: 'Sir Robert Knolles',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'England',
+  note: 'Wikipedia says an English force had broken away from an army commanded by Sir Robert Knolles, that he proposed withdrawing westward into Brittany, and that he was already gone to the west by the evening of 3 December. Warfare History Network says he took his troops to Brittany and left Grandison in Maine. The life keeps the departure, not an arrival inside Brittany.',
+  bio: {
+    primary: 'Sir Robert Knolles commanded the English army that divided before Pontvallain. By 4 December 1370 he had gone west, and he was not with the force du Guesclin destroyed.',
+    secondary: 'Knolles was the veteran captain of the raid that had come across northern France. He wanted winter quarters farther west and left the army that would not follow. On 4 December 1370, while he was already away, Bertrand du Guesclin defeated Sir Thomas Grandison at Pontvallain. Knolles’s part in the day is the departure that split the host, not a stand on the village ground.',
+    university: 'Sir Robert Knolles is the English captain who was no longer with the men defeated at Pontvallain. He had led the raid and then moved to take the army west for the winter. The captains who stayed would not go. Knolles himself left. On 4 December 1370 the French constable destroyed Grandison’s separated force at the village. Knolles was not captured there and did not fight that action. His life in the episode is the command he gave up by leaving, and the army that broke apart after he had gone.',
+  },
+  sources: pontvallain1370.sources,
+};
+
+const othee1408: EraEvent = {
+  id: 'othee_1408',
+  date: '1408-09-23',
+  precision: 'day',
+  title: 'Battle of Othée',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Burgundy', 'Liège'],
+  figures: ['john_the_fearless'],
+  note: 'Wikipedia dates the battle 23 September 1408 and names John the Fearless against the citizens of Liège at Othée, a sub-municipality of Awans in present-day Belgium. The Freelance History Writer titles the fight 1408 and says the armies met on a field at Othée on September 23, with the Burgundians prevailing. Wikipedia places the militia between Othée, Rutten and Herstappe. The Freelance History Writer places Othée between Maastricht and Liège, just south of Tongeren, and has the duke open a siege of Tongeren that day. Those extra towns are not a shared march. Casualty totals differ and are omitted.',
+  mapNote: 'Othée, in present-day Belgium, is where John the Fearless defeated the militia of Liège on 23 September 1408.',
+  story: {
+    cause: 'Liège rebelled against its prince-bishop. The duke of Burgundy came to stop it.',
+    what: 'On 23 September 1408 the armies met at Othée.',
+    consequence: 'Burgundy won the field. The militia of Liège was broken.',
+  },
+  levels: {
+    primary: {
+      cause: 'Townsmen of Liège had driven out their bishop and would not yield to him. John the Fearless brought a Burgundian army against that civic host.',
+      what: 'The two sides met on open ground at Othée on 23 September 1408. Burgundian soldiers broke the militia in a short fight.',
+      consequence: 'Liège’s armed citizens lost the day. The duke remained the commander in possession when the killing stopped.',
+    },
+    secondary: {
+      cause: 'The prince-bishop of Liège could not master his own city. After another expulsion he turned to his brother-in-law, John, Duke of Burgundy. The duke welcomed a chance to show that a professional army could finish a civic revolt, and he marched toward the rebels rather than leave them inside their walls.',
+      what: 'On 23 September 1408 the hosts met in the open at Othée. Burgundian foot, with archers and a mounted reserve, faced the militia of the city. The fight was brief. The civic line was broken, and the duke’s men remained the force on the ground.',
+      consequence: 'The militia of Liège suffered a heavy defeat and did not carry the field. John the Fearless left Othée as the winning commander. Later punishment inside the city belongs to the days after this fight, not to the hour in which the militia broke.',
+    },
+    university: {
+      cause: 'Liège had a long habit of resisting its prince-bishops. John of Bavaria’s harsh rule drove him out again, and the city would not take him back on his own terms. He asked Burgundy for soldiers. John the Fearless, already deep in the French feud, treated the request as a campaign he could win in person. A trained host, not another urban levy, was what he brought against the rebels.',
+      what: 'The meeting was on 23 September 1408, on the field at Othée. The duke arrayed dismounted men with wings of horse and bowmen, and he rode the line himself before the clash. Liège’s militia came forward and was stopped. When the Burgundian advance went in, the civic formation did not hold. The struggle was short, and the professional army was the one still formed when it ended.',
+      consequence: 'Othée was a Burgundian victory over the armed citizens of Liège. The duke’s reputation as John the Fearless was bound to this success in the telling of the campaign. The bishop’s return and the executions that followed are the political sequel, not the fight. No second civic army replaced the militia destroyed on that ground. Burgundy’s soldiers were the ones who left as victors, and the city’s revolt had lost its field force.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Oth%C3%A9e',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://thefreelancehistorywriter.com/2017/08/04/the-battle-of-othee-1408/',
+      publisher: 'The Freelance History Writer',
+    },
+  ],
+};
+
+const johnTheFearless: EraFigure = {
+  id: 'john_the_fearless',
+  name: 'John the Fearless',
+  role: 'commander',
+  country: 'Burgundy',
+  allegiance: 'Burgundy',
+  note: 'Wikipedia calls him John the Fearless and says he commanded the army that defeated Liège on 23 September 1408. The Freelance History Writer calls him John, Duke of Burgundy, says the Burgundians prevailed at Othée on September 23, and says he earned the name the Fearless. The life uses that name.',
+  bio: {
+    primary: 'John the Fearless, Duke of Burgundy, led the professional army that defeated the militia of Liège at Othée on 23 September 1408.',
+    secondary: 'Called in by the expelled prince-bishop of Liège, the duke brought trained soldiers against a civic revolt. On 23 September 1408 he met the militia in the open at Othée and broke it. He left the field as the winning commander. The name the Fearless is the one this victory fixed on him.',
+    university: 'John the Fearless is the Burgundian duke who crushed the Liège militia at Othée. The city’s bishop had been driven out and asked his brother-in-law for an army. John answered in person. On 23 September 1408 he arrayed his men on the field at Othée, rode the line, and sent them forward. The civic host did not hold. His life in the battle is that command and that victory over the armed citizens, before the punishments that came later in the city.',
+  },
+  sources: othee1408.sources,
+};
+
+const lipany1434: EraEvent = {
+  id: 'lipany_1434',
+  date: '1434-05-30',
+  precision: 'day',
+  title: 'Battle of Lipany',
+  kind: 'battle',
+  fronts: ['german_lands', 'eastern_europe'],
+  countries: ['Bohemia'],
+  figures: ['prokop_the_great'],
+  note: 'Wikipedia and Bellum.cz both date the fight 30 May 1434 at the village of Lipany near Český Brod, and both record the death of Prokop the Great. Wikipedia also calls it the Battle of Český Brod and says it was fought at Lipany, Vitice. Bellum.cz’s regional label, the South Bohemian Region, does not match that village east of Prague, so the label is not used. Army sizes and the number of dead differ and are omitted. The pretended retreat from the wagons is in both narratives. Kolín, as the town a cavalry captain fled to, is on the Wikipedia page only.',
+  mapNote: 'Lipany, near Český Brod, is the Bohemian village where Prokop the Great was killed on 30 May 1434.',
+  story: {
+    cause: 'Radical Hussites still made war in Bohemia. Moderate nobles joined Catholics against them.',
+    what: 'On 30 May 1434 the armies fought at Lipany.',
+    consequence: 'The radicals were beaten. Prokop the Great was killed.',
+  },
+  levels: {
+    primary: {
+      cause: 'After years of Hussite war, moderate Utraquists and Catholic lords formed a league to stop the radical field armies.',
+      what: 'On 30 May 1434 that league fought Prokop the Great at Lipany, near Český Brod, and defeated the radical host.',
+      consequence: 'Prokop was killed as his side collapsed. The radical armies did not leave Lipany as a force that could renew the war.',
+    },
+    secondary: {
+      cause: 'Long years of fighting had exhausted Bohemia, and the radical captains who lived by campaigning would not accept a compromise. Moderate Utraquists, with Catholic nobles beside them, gathered a league to end that field army. The radicals, still led in the field by Prokop the Great, came out to meet them rather than wait behind walls.',
+      what: 'On 30 May 1434 the hosts stood near the village of Lipany, not far from Český Brod. Both used wagons. The league pretended to fall back. The radicals left their wagons to chase, and the league turned and broke them in the open. Prokop the Great died in that collapse.',
+      consequence: 'The radical field force was destroyed as a body that could keep the war going on its own terms. Prokop’s death removed its best-known leader. A later settlement with emperor and church followed this defeat, and that bargain is not the fight itself.',
+    },
+    university: {
+      cause: 'The Hussite movement had split between those who wanted a settlement and those whose armies still lived from war. In 1434 the moderates lost their last hold in Prague and then joined Catholic lords against the Taborites and the Orphans. Prokop the Great, the radical commander, brought that field host east to face the league. The cause of the day is that choice: a last battle by the men who would not make peace.',
+      what: 'They met on 30 May 1434 at Lipany, the village near Český Brod. Wagons stood on both sides. After a harmless cannonade the league drew its wagons back as if in flight. The radicals opened their own line and pursued. The retreat was a trap. The league stopped, fired, and sent hidden cavalry into the abandoned wagons. The radical order came apart, and Prokop the Great was killed in the last stand.',
+      consequence: 'Lipany ended the radical armies as an independent power in Bohemia. Prokop’s death, with the ruin of the Taborite and Orphan host, left the moderates free to treat with church and emperor. The compacts that followed, and the emperor’s return, belong to the years after this afternoon. No radical host of the same kind stood in its place the next morning. What 30 May decided was the defeat of that field army and the death of its commander.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Lipany',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://bellum.cz/en/battle-of-lipany.html',
+      publisher: 'Bellum.cz',
+    },
+  ],
+};
+
+const prokopTheGreat: EraFigure = {
+  id: 'prokop_the_great',
+  name: 'Prokop the Great',
+  role: 'commander',
+  country: 'Bohemia',
+  allegiance: 'Bohemia',
+  note: 'Wikipedia calls him the overall commander of the radical Taborites and Orphans and says he was killed at Lipany on 30 May 1434. Bellum.cz calls him the informal leader of Hussite Bohemia and says death found him among the radical leaders at Lipany. The life keeps the command and the death.',
+  bio: {
+    primary: 'Prokop the Great led the radical Hussite army that was defeated at Lipany on 30 May 1434, and he was killed there.',
+    secondary: 'He was the field commander of the Taborites and Orphans when moderate Utraquists and Catholic lords combined against them. On 30 May 1434 he faced that league at Lipany, near Český Brod. A feigned retreat drew his men out of their wagons, and the league broke them. Prokop was killed in the collapse.',
+    university: 'Prokop the Great is the radical captain who died at Lipany. After the Hussite movement split, he kept the field armies that would not accept a compromise. In May 1434 he brought them to the village near Český Brod to fight the league of moderates and Catholics. On the 30th the league pretended to withdraw. His soldiers left their wagons and were routed. He was killed in the last stand among the wagons. The life that belongs to the day is that command and that death, which finished the radical host as an independent army.',
+  },
+  sources: lipany1434.sources,
+};
+
+const pontvallain1370Place: EraLine = {
+  id: 'pontvallain_1370_place',
+  name: 'Pontvallain',
+  from: '1370-12-04',
+  to: '1370-12-04',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 4 December 1370 Bertrand du Guesclin defeated Sir Thomas Grandison at Pontvallain after Sir Robert Knolles had gone west.',
+  waypoints: [{ name: 'Pontvallain', lat: 47.7516432, lng: 0.1916242 }],
+  sources: pontvallain1370.sources,
+};
+
+const pontvallain1370Links: EraLink[] = [
+  { lineId: 'pontvallain_1370_place', eventId: 'pontvallain_1370', at: 0 },
+];
+
+const othee1408Place: EraLine = {
+  id: 'othee_1408_place',
+  name: 'Othée',
+  from: '1408-09-23',
+  to: '1408-09-23',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Burgundy',
+  summary: 'On 23 September 1408 John the Fearless defeated the militia of Liège at Othée.',
+  waypoints: [{ name: 'Othée', lat: 50.7159281, lng: 5.4680939 }],
+  sources: othee1408.sources,
+};
+
+const othee1408Links: EraLink[] = [
+  { lineId: 'othee_1408_place', eventId: 'othee_1408', at: 0 },
+];
+
+const lipany1434Place: EraLine = {
+  id: 'lipany_1434_place',
+  name: 'Lipany',
+  from: '1434-05-30',
+  to: '1434-05-30',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Bohemia',
+  summary: 'On 30 May 1434 Prokop the Great was killed when moderates and Catholics defeated the radical Hussites at Lipany.',
+  waypoints: [{ name: 'Lipany', lat: 50.0346926, lng: 14.9389802 }],
+  sources: lipany1434.sources,
+};
+
+const lipany1434Links: EraLink[] = [
+  { lineId: 'lipany_1434_place', eventId: 'lipany_1434', at: 0 },
+];
+
+export const LATE_MEDIEVAL_ROUND32_EVENTS: EraEvent[] = [
+  pontvallain1370,
+  othee1408,
+  lipany1434,
+];
+
+export const LATE_MEDIEVAL_ROUND32_FIGURES: EraFigure[] = [
+  thomasGrandison,
+  robertKnolles,
+  johnTheFearless,
+  prokopTheGreat,
+];
+
+export const LATE_MEDIEVAL_ROUND32_LINES: EraLine[] = [
+  pontvallain1370Place,
+  othee1408Place,
+  lipany1434Place,
+];
+
+export const LATE_MEDIEVAL_ROUND32_LINKS: EraLink[] = [
+  ...pontvallain1370Links,
+  ...othee1408Links,
+  ...lipany1434Links,
+];

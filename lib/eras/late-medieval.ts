@@ -123,6 +123,10 @@ import {
   LATE_MEDIEVAL_ROUND31_FIGURES,
   LATE_MEDIEVAL_ROUND31_LINES,
   LATE_MEDIEVAL_ROUND31_LINKS,
+  LATE_MEDIEVAL_ROUND32_EVENTS,
+  LATE_MEDIEVAL_ROUND32_FIGURES,
+  LATE_MEDIEVAL_ROUND32_LINES,
+  LATE_MEDIEVAL_ROUND32_LINKS,
 } from '@/lib/eras/fill-late-medieval';
 import { LATE_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { constantineXi, constantinople1453, mehmedIi } from '@/lib/eras/sourced-batch-2';
@@ -637,6 +641,15 @@ export const LATE_MEDIEVAL = {
       lines: LATE_MEDIEVAL_ROUND31_LINES,
       figures: LATE_MEDIEVAL_ROUND31_FIGURES,
       links: LATE_MEDIEVAL_ROUND31_LINKS,
+    },
+    {
+      id: 'pontvallain-othee-lipany',
+      title: 'Pontvallain, Othée, and Lipany',
+      monthLabel: 'December 1370 – May 1434',
+      events: LATE_MEDIEVAL_ROUND32_EVENTS,
+      lines: LATE_MEDIEVAL_ROUND32_LINES,
+      figures: LATE_MEDIEVAL_ROUND32_FIGURES,
+      links: LATE_MEDIEVAL_ROUND32_LINKS,
     },
   ] as EraEpisode[],
 };
