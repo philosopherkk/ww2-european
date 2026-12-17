@@ -7490,7 +7490,7 @@ export const bassano1796: EraEvent = {
   fronts: ['italy'],
   countries: ['France', 'Austria'],
   figures: ['napoleon_bonaparte', 'wurmser'],
-  note: 'Wikipedia dates the battle 8 September 1796 at Bassano, in the territory of the Republic of Venice, between a French army under Napoleon Bonaparte and Austrian forces led by Count Dagobert von Wurmser, and calls the result a French victory. The 1911 French Revolutionary Wars article says that on the 5th of September Wurmser was at Bassano, and that on the 8th he was attacked there and defeated, after Napoleon had marched into the Val Sugana. Count, Dagobert, and von are not in that article, so the life uses Wurmser. History of War also dates the battle of Bassano to 8 September 1796 and calls it a French victory on the Brenta. A lookup for Bassano returned a town in Alberta and hamlets in other parts of Italy. A lookup for Bassano, Vicenza returned only the town Bassano del Grappa. The 1911 article and History of War do not print Bassano del Grappa, so that later name is not used and no pin is drawn. Napoleon already has a life.',
+  note: 'Wikipedia dates the battle 8 September 1796 at Bassano, in the territory of the Republic of Venice, between a French army under Napoleon Bonaparte and Austrian forces led by Count Dagobert von Wurmser, and calls the result a French victory. The 1911 French Revolutionary Wars article says that on the 5th of September Wurmser was at Bassano, and that on the 8th he was attacked there and defeated, after Napoleon had marched into the Val Sugana. Count, Dagobert, and von are not in that article, so the life uses Wurmser. History of War also dates the battle of Bassano to 8 September 1796 and calls it a French victory on the Brenta. History of War names Vicenza as the town part of Wurmser’s army made for after the fight at Bassano. Napoleon already has a life.',
   mapNote: 'Bassano, where Napoleon’s French army defeated Wurmser’s Austrians on 8 September 1796.',
   story: {
     cause: 'Wurmser posted Austrian troops at the town of Bassano.',
@@ -7520,6 +7520,23 @@ export const bassano1796: EraEvent = {
     { url: 'https://www.historyofwar.org/articles/battles_bassano_1796.html', publisher: 'History of War' },
   ],
 };
+
+export const bassano1796Place: EraLine = {
+  id: 'bassano_1796_place',
+  name: 'Bassano',
+  from: '1796-09-08',
+  to: '1796-09-08',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 8 September 1796 Napoleon’s French army defeated Wurmser’s Austrians at Bassano.',
+  waypoints: [{ name: 'Bassano', lat: 45.767146, lng: 11.7343807 }],
+  sources: bassano1796.sources,
+};
+
+export const bassano1796Links: EraLink[] = [
+  { lineId: 'bassano_1796_place', eventId: 'bassano_1796', at: 0 },
+];
 
 export const wurmser: EraFigure = {
   id: 'wurmser',
@@ -7938,6 +7955,27 @@ export const calatafimi1860: EraEvent = {
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Garibaldi,_Giuseppe', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
 };
+
+export const calatafimi1860March: EraLine = {
+  id: 'calatafimi_1860_march',
+  name: 'Marsala to Calatafimi',
+  from: '1860-05-15',
+  to: '1860-05-15',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Italy',
+  summary: 'In May 1860 Garibaldi’s men landed at Marsala and on 15 May routed the Neapolitan troops at Calatafimi.',
+  waypoints: [
+    { name: 'Marsala', lat: 37.7979221, lng: 12.4342091 },
+    { name: 'Calatafimi', lat: 37.9136378, lng: 12.8618933 },
+  ],
+  sources: calatafimi1860.sources,
+};
+
+export const calatafimi1860Links: EraLink[] = [
+  { lineId: 'calatafimi_1860_march', eventId: 'calatafimi_1860', at: 0 },
+  { lineId: 'calatafimi_1860_march', eventId: 'calatafimi_1860', at: 1 },
+];
 
 export const giuseppeGaribaldi: EraFigure = {
   id: 'giuseppe_garibaldi',

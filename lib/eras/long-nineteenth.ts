@@ -379,6 +379,8 @@ import {
   souham,
   archdukeJohn,
   bassano1796,
+  bassano1796Place,
+  bassano1796Links,
   wurmser,
   arcole1796,
   arcole1796Place,
@@ -398,6 +400,8 @@ import {
   landshut1809Links,
   aboukir1799,
   calatafimi1860,
+  calatafimi1860March,
+  calatafimi1860Links,
   giuseppeGaribaldi,
   magdala1868,
   robertNapier,
@@ -1118,9 +1122,9 @@ const round34: EraEpisode = {
   title: 'Bassano, Arcole, and Rivoli',
   monthLabel: 'September 1796 – January 1797',
   events: [bassano1796, arcole1796, rivoli1797],
-  lines: [arcole1796Place, rivoli1797Place],
+  lines: [bassano1796Place, arcole1796Place, rivoli1797Place],
   figures: [wurmser, joubert],
-  links: [...arcole1796Links, ...rivoli1797Links],
+  links: [...bassano1796Links, ...arcole1796Links, ...rivoli1797Links],
 };
 
 const round35: EraEpisode = {
@@ -1138,9 +1142,9 @@ const round36: EraEpisode = {
   title: 'Aboukir, Calatafimi, and Magdala',
   monthLabel: 'July 1799 – 1868',
   events: [aboukir1799, calatafimi1860, magdala1868],
-  lines: [],
+  lines: [calatafimi1860March],
   figures: [giuseppeGaribaldi, robertNapier],
-  links: [],
+  links: [...calatafimi1860Links],
 };
 
 const round37: EraEpisode = {
