@@ -6001,3 +6001,174 @@ export const althing930: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
 };
+
+export const nestorianChangan635: EraEvent = {
+  id: 'nestorian_changan_635',
+  date: '0635',
+  precision: 'year',
+  title: 'A Christian missionary is received at Chang’an',
+  kind: 'diplomacy',
+  fronts: ['asia'],
+  countries: ['Tang dynasty'],
+  figures: [],
+  note: 'The stele account says Alopen arrived at the Tang capital of Chang’an in 635, was accepted by Emperor Taizong, and, with sixty-seven others, received permission to work as a missionary in Sian-fu. The chronology says a Nestorian missionary arrives in the Chinese capital of Ch’ang-an, is allowed to preach, and is given a church in 638. The name Alopen, the emperor, the companions, Sian-fu, and the church of 638 stay out of the retelling. The year kept is 635. Both name that capital Chang’an.',
+  mapNote: 'Chang’an, the Tang capital where a Christian missionary was received in 635 and allowed to preach.',
+  story: {
+    cause: 'A Christian missionary sought a hearing in the Tang capital.',
+    what: 'He was received at Chang’an in 635 and allowed to preach.',
+    consequence: 'The capital then kept a Christian mission it had admitted.',
+  },
+  levels: {
+    primary: {
+      cause: 'Until 635 the Tang seat of power had no recorded Christian preacher inside its walls.',
+      what: 'That year a missionary was taken in at Chang’an. The court gave him leave to speak his faith.',
+      consequence: 'Chang’an thereafter contained a Christian presence the dynasty had agreed to house.',
+    },
+    secondary: {
+      cause: 'Foreign teachers sometimes reached the imperial seat with a doctrine the government had not yet licensed. In 635 a Christian envoy presented himself at Chang’an, the city that held the Tang administration. His church had its strength in Persia, and China was the empire whose capital he approached. The cause is that request for a hearing, made in a year when the metropolis could still have turned him away.',
+      what: 'Reception, not combat, is the deed of 635. The missionary was accepted at Chang’an and permitted to preach. No rampart was stormed and no rival prince was unseated. The capital let a Christian teacher speak. Chang’an is the city of the permission. The action is an admission to religious work inside the imperial seat, given to a man who had come there to ask for it.',
+      consequence: 'After that season Chang’an was a capital that had let a Christian teacher preach. The confession he brought was no longer only a rumour from further west. It had a footing the government had granted, in the city where Tang power sat. Later closures of foreign chapels belong to other reigns. What this season leaves is the admission: a missionary received, and preaching allowed, at the capital.',
+    },
+    university: {
+      cause: 'Imperial metropolises decide which foreign rites may be spoken in public. The Tang seat faced that decision in 635 when a Christian messenger arrived and sought leave to teach. The political question is not a frontier war. It is whether a confession formed in the Persian world would be tolerated inside the Chinese metropolis. A refusal would have kept the doctrine beyond the walls. An acceptance would place a new religious voice under the dynasty’s eye, in the very city that issued law.',
+      what: 'The government chose admission. At the capital in 635 the messenger was received and allowed to preach. The measure is a licence for religious speech, not a treaty ceding a province and not a siege ending in surrender. Readers should see a metropolis regulating a foreign faith by letting its envoy speak. Nothing in the year requires a finished shrine before the act is complete. The content is the reception and the permission, located in the Tang seat and dated to 635.',
+      consequence: 'A licensed Christian voice inside the metropolis is the residue. Once the capital had received the messenger and allowed his preaching, the Tang seat was no longer a city that had only heard of that faith at a distance. Later grants of a building, and later suppressions, are sequels. They would follow an admission this year had already made. What 635 settled is narrower: a missionary taken in at the imperial capital, and a permission to preach that the court had given.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Alopen', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const edictRothari643: EraEvent = {
+  id: 'edict_rothari_643',
+  date: '0643',
+  precision: 'year',
+  title: 'Rothari codifies the Lombard laws',
+  kind: 'diplomacy',
+  fronts: ['italy'],
+  countries: ['Lombards'],
+  figures: ['rothari'],
+  note: 'The edict page says the code was the first written compilation of Lombard law, codified and promulgated on 22 November 643 by King Rothari in Pavia. The chronology says that in 643 King Rothari codifies the laws of the Lombards. The day in November, the claim that the code was the first, and the city of Pavia stay out of the retelling, because the chronology names no town. The year, the king, and the written laws remain.',
+  mapNote: 'Lombard Italy, where King Rothari codified the laws in 643.',
+  story: {
+    cause: 'The Lombards needed their laws put into a written code.',
+    what: 'King Rothari codified those laws in the year 643.',
+    consequence: 'The people then had a written law under Rothari’s name.',
+  },
+  levels: {
+    primary: {
+      cause: 'A Lombard realm that judged disputes still lacked one written code its officers could cite.',
+      what: 'In 643 King Rothari issued a written compilation of the laws of his people.',
+      consequence: 'From that year the Lombards possessed a law book published under Rothari’s name.',
+    },
+    secondary: {
+      cause: 'A king who meant his officers to apply one rule needed that rule written down. Rothari was king of the Lombards, and 643 is the year attached to his code. No invasion explains the task. A monarch, a people, and a body of law not yet fixed in a book are enough. The cause is the decision to give the Lombards a compilation they could cite when a dispute arose.',
+      what: 'Rothari codified the Lombard laws in 643. The act is promulgation, not a battle and not a coronation. A king caused the customs of his people to be set down as a compilation. The year did not blur into a long reign of unnamed statutes. What the year contains is that code, issued while Rothari ruled, and addressed to the Lombards whose disputes it was meant to govern.',
+      consequence: 'Once the code existed, Lombard justice had a written instrument carrying the king’s name. Officers could point to a compilation made in 643 rather than to habit alone. Later additions by other rulers are another season. What this year leaves is the setting-down of those laws under Rothari, a king who turned custom into a book his realm could cite.',
+    },
+    university: {
+      cause: 'Royal authority grows when a people can be judged by a text the crown has issued. Rothari was the Lombard king who chose to give his realm a compilation. No lost province is required to explain the task. A monarchy, a body of rules, and a decision to write them down are the whole of the beginning. The year 643 is the year he made that decision public, and the people bound by it were his own.',
+      what: 'The promulgation itself is the action. In 643 Rothari codified Lombard law and had it issued as a written compilation. Readers should see legislation, not a campaign dressed up as a statute. No city has to fall for the code to be real. The content is a king giving his people a book of rules. Rothari is the legislator. The Lombards are the people bound. The year 643 is the date of the issue.',
+      consequence: 'A citable law is the residue. After 643 the Lombard kingdom possessed a compilation made in Rothari’s name, and disputes could be answered from that text. Later kings would add chapters and later readers would argue the penalties. They would be arguing a code this year had already promulgated. What the year settled is a written Lombard law, a named king, and the season in which that law was codified.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Edictum_Rothari', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const rothari: EraFigure = {
+  id: 'rothari',
+  name: 'Rothari',
+  role: 'ruler',
+  country: 'Lombards',
+  allegiance: 'Lombards',
+  note: 'The edict page calls him King Rothari and dates the written Lombard code to 22 November 643 at Pavia. The chronology says King Rothari codifies the laws of the Lombards in 643. The life keeps the king, the code, and the year.',
+  bio: {
+    primary: 'Rothari was the Lombard king who, in 643, set his people’s laws down as a written code.',
+    secondary: 'Rothari is the Lombard king remembered for codifying his people’s laws in 643. The life is that legislation, not a birth and not a catalogue of every later war. He stands as the ruler who turned custom into a compilation his officers could cite. The kingdom is the Lombard realm. The year of the code is 643. He is the king whose name the written law carries.',
+    university: 'The figure these reports will carry is Rothari, king of the Lombards. The deed they will give him is the written code of 643, in which the laws of his people were codified and issued. He stands as a legislator, not as a general whose fame rests on a single field. No childhood is required for the life. The realm is Lombard. The year is 643. What remains is the king who gave that people a compilation of law they could cite by his name.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Edictum_Rothari', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const paulinusNorthumbria627: EraEvent = {
+  id: 'paulinus_northumbria_627',
+  date: '0627',
+  precision: 'year',
+  title: 'Paulinus converts Edwin in Northumbria',
+  kind: 'diplomacy',
+  fronts: ['british_isles'],
+  countries: ['Northumbria', 'Kent'],
+  figures: ['paulinus', 'edwin_of_northumbria'],
+  note: 'The bishop’s life says Edwin and many followers were baptised at York in 627, and that Paulinus came to Northumbria with Æthelburg of Kent and converted Edwin. The chronology, under 627, says Bishop Paulinus of Kent goes on a mission to Northumbria, where he converts King Edwin and many of his subjects. York, Æthelburg, and the palace at Yeavering stay out of the retelling. The shared ground is Northumbria, not a town both name.',
+  mapNote: 'Northumbria, where Paulinus converted King Edwin in 627.',
+  story: {
+    cause: 'A Kentish churchman went north to win a ruler.',
+    what: 'In 627 Edwin and many subjects accepted Christianity.',
+    consequence: 'That northern realm then followed the faith its ruler took.',
+  },
+  levels: {
+    primary: {
+      cause: 'Northumbria’s ruler still stood outside Christianity when a bishop arrived from Kent on a mission.',
+      what: 'In 627 Paulinus converted King Edwin and many of the people who followed him.',
+      consequence: 'The mission left that northern kingdom with a Christian king and a converted following.',
+    },
+    secondary: {
+      cause: 'Royal conversion in seventh-century Britain often began when a bishop travelled from a kingdom already Christian into one that was not. Paulinus was the bishop who came from Kent. Edwin was the king who ruled Northumbria. The year 627 is the year of the mission that joined those names. The cause is a churchman sent to win a northern ruler, and the subjects who would follow a king’s change of faith.',
+      what: 'Paulinus converted Edwin in Northumbria in 627, and many of the king’s subjects with him. The act is a change of religion, not a siege and not a treaty signed on a frontier. A bishop from Kent did the teaching. A Northumbrian king received it. The year did not stretch into a long episcopate told in full. What it contains is that conversion, of the ruler and of many who belonged to his realm.',
+      consequence: 'Northumbria thereafter had a king who had accepted Christianity under Paulinus, and a body of subjects converted in the same season. A realm whose ruler had changed faith could not pretend the year had been empty of religion. Later flights, later bishops, and later synods are another season. What 627 leaves is the mission, the converted king, and the people who turned with him.',
+    },
+    university: {
+      cause: 'Christianity spread among Anglo-Saxon kingdoms when a mission attached itself to a king rather than to a nameless crowd. Kent already had a bishop in Paulinus. Northumbria had a king in Edwin. The year 627 is when the bishop’s mission reached that king. The cause is political as well as religious: a ruler’s conversion would carry his household and many of his people. No province had to be conquered before the purpose was plain.',
+      what: 'What Paulinus did was to convert Edwin and many of Edwin’s subjects. Northumbria is the kingdom of that work, and 627 is the year. The content is a ruler’s acceptance of the Christian faith, accomplished by a bishop who had come from Kent. No wall was breached and no rival monarch was slain for the mission to be complete. Readers should see a churchman winning a king, and a king’s people turning with him, inside a single year.',
+      consequence: 'A Christian kingship in the north is the result the year will bear. After 627 Edwin stood as a ruler converted by Paulinus, and many of his subjects stood with that change. Later loss of the kingdom, and later rebuilding of the church, would be chapters that followed a conversion this mission had already achieved. What the year settled is the turning of a Northumbrian king and of many who obeyed him, under a bishop who had come from Kent.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Paulinus_of_York', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const paulinus: EraFigure = {
+  id: 'paulinus',
+  name: 'Paulinus',
+  role: 'bishop',
+  country: 'Kent',
+  allegiance: 'Northumbria',
+  note: 'The life page places his mission in Northumbria and the baptism of Edwin at York in 627. The chronology calls him Bishop Paulinus of Kent and says that in 627 he converts King Edwin in Northumbria. The life keeps the bishop, the king, the mission, and the year.',
+  bio: {
+    primary: 'Paulinus was the bishop from Kent who, in 627, converted King Edwin on a mission to Northumbria.',
+    secondary: 'Paulinus is the bishop remembered for converting King Edwin of Northumbria in 627. He came from Kent on that mission, and many of the king’s subjects turned with their ruler. The life is that conversion, not a catalogue of every later see. Northumbria is the kingdom he won to the faith. Edwin is the king. The year is 627. He is the churchman whose mission carried the change.',
+    university: 'The figure these reports will carry is Paulinus, a bishop whose mission left Kent for Northumbria. The deed they will give him is the conversion of King Edwin in 627, together with many of the people who followed that king. He stands as a missionary churchman, not as a general. The northern realm is Northumbria. The year of the conversion is 627. No later exile is required for the life. What remains is the bishop who brought Edwin, and many of Edwin’s subjects, into the Christian faith.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Paulinus_of_York', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
+export const edwinOfNorthumbria: EraFigure = {
+  id: 'edwin_of_northumbria',
+  name: 'Edwin',
+  role: 'ruler',
+  country: 'Northumbria',
+  allegiance: 'Northumbria',
+  note: 'Both reports call him King Edwin and place his conversion by Paulinus in 627, in Northumbria. The life page adds a baptism at York. The chronology adds that many of his subjects were converted. The life keeps the king, the conversion, Northumbria, and the year.',
+  bio: {
+    primary: 'Edwin was the Northumbrian king whom Paulinus converted to Christianity in 627.',
+    secondary: 'Edwin is the king of Northumbria whose conversion belongs to 627. Paulinus, a bishop come from Kent, is the churchman who brought him over, and many of Edwin’s subjects changed with him. The life is that turning, not a birth and not a later defeat. He stands as the ruler who accepted the faith. The kingdom is Northumbria. The year is 627. The bishop of the mission is Paulinus.',
+    university: 'The figure these reports will carry is Edwin, king of Northumbria. The deed they will give him is his conversion in 627, when Paulinus, on a mission from Kent, brought the king and many of his subjects into Christianity. Edwin stands as the ruler who accepted that change, not as a bishop and not as a lawgiver. The realm is Northumbria. The year is 627. No childhood is required. What remains is the king whose conversion, with that of many who followed him, dates to the mission Paulinus led.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Paulinus_of_York', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
