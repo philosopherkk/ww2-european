@@ -5267,3 +5267,185 @@ export const montaperti1260: EraEvent = {
     },
   ],
 };
+
+export const jaffa1192: EraEvent = {
+  id: "jaffa_1192",
+  date: "1192-07",
+  precision: "month",
+  title: "Battle of Jaffa",
+  kind: "battle",
+  fronts: ["anatolia_and_levant"],
+  countries: ["England", "Ayyubid Sultanate"],
+  figures: ["richard_i", "saladin"],
+  note: "The battle narrative says that by 5 July 1192 Richard had begun to withdraw, that Saladin laid siege to Jaffa on 27 July, and that a further fight followed on 4 August. The 1911 life of Saladin says that in July, after January 1192, Richard secured victories at Jaffa, and that a treaty on 2 September left the coast to the Latin kingdom. The July days, the August day, and the September day stay out of the dated line. The month used here is July 1192.",
+  mapNote: "Jaffa is the coastal town where Richard defeated Saladin in July 1192, so the point sits on that town.",
+  story: {
+    cause: "Saladin still held Jaffa when Richard turned back to the coast.",
+    what: "In July 1192 Richard defeated Saladin’s soldiers at Jaffa.",
+    consequence: "They made a truce, and Jerusalem stayed with Saladin.",
+  },
+  levels: {
+    primary: {
+      cause: "War between Richard and Saladin had not closed when the summer of 1192 opened on the coast.",
+      what: "That July, Richard won against Saladin at the coastal town of Jaffa.",
+      consequence: "A truce followed the fighting, and the crusaders still did not hold Jerusalem.",
+    },
+    secondary: {
+      cause: "The quarrel between the English king and the sultan of Egypt and Syria had reached its last summer. Richard was preparing to leave, and Saladin still had men who could strike a town on the shore. Jaffa was the place the crusaders had been using. The season of 1192 would not close while that town’s fate was unsettled. A quiet departure, with the city left untested, was not the course either ruler took.",
+      what: "The decision at Jaffa came in July 1192. Richard met Saladin’s effort against the town and won. The action was a fight beside the harbour, not an advance on the inland city. No tally of knights is copied into the result. What the month records is a victory for Richard at Jaffa and a sultan who did not take the place.",
+      consequence: "After those days the two rulers made peace for a time. The crusaders did not receive Jerusalem. Jaffa, the town Richard had just defended, stayed in their hands. Later voyages home belong to another season. What July 1192 settled was a truce after Richard’s success at Jaffa, with the holy city still in Saladin’s hands.",
+    },
+    university: {
+      cause: "Command of the shore was still contested in 1192 while Richard, king of England, and Saladin, sultan of Egypt and Syria, had not ended their war. The English king was turning toward departure. The sultan could still send soldiers against a coastal town the crusaders held. Jaffa was the town that stood in the way of a quiet close to the season. Richard would not leave that place unfought, and Saladin would not ignore it. The stake was the town on the water, not the inland city both already treated as beyond a lasting Christian occupation.",
+      what: "Success at Jaffa was decided in July 1192, when Richard beat the force Saladin had brought against the town. The scene remained the coastal city. The deed of that month is the overcoming, the attack failing and Richard left holding Jaffa. Counts of the dead stay aside. Between those two commanders the town’s name stayed the name of a clear decision. Nothing about the action left the result uncertain once the sultan’s men had been driven off.",
+      consequence: "The prospect of the month passed to a truce, not to a Christian recovery of Jerusalem. Richard’s success at Jaffa did not put the inland city in his hands, and Saladin kept that prize. The coast remained with the Latin kingdom. Later travel by the English king belongs elsewhere. What the operation secured was Jaffa defended and a peace made, the holy city still outside the crusaders’ grasp and the summer’s fighting closed.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Jaffa_(1192)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Saladin",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const balat1119: EraEvent = {
+  id: "balat_1119",
+  date: "1119",
+  precision: "year",
+  title: "Battle of Balat",
+  kind: "battle",
+  fronts: ["anatolia_and_levant"],
+  countries: ["Antioch", "Aleppo"],
+  figures: ["roger_of_antioch", "ilghazi"],
+  note: "The battle narrative dates the fight to 28 June 1119, calls it the Field of Blood and Ager Sanguinis as well as al-Balat, and says Roger of Salerno’s army of Antioch was annihilated by Ilghazi of Mardin. It also says Roger was killed. The 1911 Crusades article says Roger of Antioch was defeated by Ilghazi at Balat in 1119, and that on the death of Roger in 1119 the principality came under the regency of Baldwin II. The June day, the Latin name, the English name Field of Blood, the Salerno spelling, and the manner of the killing stay out of the dated line. The year used here is 1119. Places called Balat that answer a search lie in Turkey, not beside Antioch, so no point is drawn.",
+  story: {
+    cause: "Roger, ruler of Antioch, still had to face Ilghazi.",
+    what: "In 1119 Ilghazi defeated Roger’s army at Balat.",
+    consequence: "Roger was killed, and Antioch lost the ruler of its army.",
+  },
+  levels: {
+    primary: {
+      cause: "The ruler of Antioch took his army into the field against Ilghazi, who held Aleppo.",
+      what: "At Balat in 1119 that army was beaten, and Roger did not survive the defeat.",
+      consequence: "Antioch was left without the ruler who had been beaten at Balat.",
+    },
+    secondary: {
+      cause: "Antioch was still governed by Roger when Ilghazi, who had taken Aleppo, brought an army against him. The northern crusader principality could not ignore that host. Roger chose to meet it rather than wait behind the city walls. The year of the meeting was 1119. The ground they name for the collision is Balat. A tribute or a delay would not have decided which commander left with the advantage.",
+      what: "The collision came in 1119 at Balat. Ilghazi’s soldiers defeated the army Roger had led from Antioch, and Roger himself was killed. No tally of horsemen is copied into the result. The course that stands is a defeat of the Antiochene host and the death of the man who had ruled the principality.",
+      consequence: "Antioch did not leave Balat with its ruler still alive. Ilghazi held the success of that year, and the principality faced the loss of the commander who had taken the field. Later fighting under a new regent belongs to other hands. What remains is a defeat at Balat and the death of Roger, decided in 1119.",
+    },
+    university: {
+      cause: "The crusader principality of Antioch was still under Roger when Ilghazi, already master of Aleppo, moved against him. Roger treated a battle as the season’s necessary risk and would not break it off. The stake was whether Antioch’s field army could stand. He kept the effort aimed at meeting Ilghazi, and 1119 was the year in which that choice was tested. Withdrawal before a winner was known was refused. Balat is the name both notices give to the ground.",
+      what: "Decision closed in 1119, when Ilghazi’s host overcame Roger’s soldiers at Balat and Roger was killed. The scene remained that field. The deed of the year is the overcoming, the Antiochene side yielding and Ilghazi left with the result. Counts of the dead stay aside. Between those two commanders the place’s name stayed the name of a clear decision. Nothing about the action left the outcome uncertain once Roger had fallen.",
+      consequence: "The prospect of the year passed to Ilghazi with the failure of the host Antioch had sent. Initiative on that ground no longer belonged to Roger. The battle left the victor master of the result, and 1119 closed on the death of Antioch’s ruler rather than on a reverse he could have repaired. No second meeting by him was possible after that killing. The principality he had governed did not keep the man who had led its army to Balat.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Ager_Sanguinis",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Crusades",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const rogerOfAntioch: EraFigure = {
+  id: "roger_of_antioch",
+  name: "Roger of Antioch",
+  role: "ruler",
+  country: "Antioch",
+  allegiance: "Antioch",
+  note: "The battle narrative calls him Roger of Salerno and says he was ruling Antioch as regent when his army was annihilated and he was killed in 1119. The 1911 Crusades article calls him Roger of Antioch, dates his rule 1112–1119, and says he was defeated by Ilghazi at Balat and died in 1119. The June day, the Salerno spelling, and the manner of the killing stay out of the life.",
+  bio: {
+    primary: "Roger ruled Antioch and was defeated and killed by Ilghazi at Balat in 1119.",
+    secondary: "He was the ruler of Antioch who took an army against Ilghazi and lost both the battle and his life at Balat in 1119. The principality did not keep him after that year. His part is the commander who forced that field and did not leave it. The defeat at Balat is the deed that marks the life they share.",
+    university: "Roger is the ruler of Antioch whom the notices of 1119 place at Balat, opposite Ilghazi. He had brought the host without which the quarrel could not be closed in the field, and he did not survive the defeat. A count of riders is not required for the life. What remains is his command of that army and his death at Balat in 1119, the year the two commanders met. Later regents are another story. This life ends with Roger dead and Ilghazi holding the result.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Ager_Sanguinis",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Crusades",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const ilghazi: EraFigure = {
+  id: "ilghazi",
+  name: "Ilghazi",
+  role: "commander",
+  country: "Aleppo",
+  allegiance: "Aleppo",
+  note: "The battle narrative calls him Ilghazi of Mardin, the Artuqid ruler of Aleppo, and says his army annihilated Roger’s host on 28 June 1119. The 1911 Crusades article says he added Aleppo in 1117 and defeated Roger of Antioch at Balat in 1119. The June day and Mardin stay out of the life. The year used here is 1119.",
+  bio: {
+    primary: "Ilghazi, who held Aleppo, defeated Roger of Antioch at Balat in 1119.",
+    secondary: "He was the ruler who had taken Aleppo and then beat Roger’s army at Balat in 1119. Roger was killed in the defeat. Ilghazi’s part is the commander who forced that field and kept the advantage. The battle at Balat is the deed these notices share.",
+    university: "Ilghazi stands as the master of Aleppo in the year Balat was fought. He brought the host that beat Roger there in 1119, and the field’s name is the name of his gain. A count of his earlier towns is not required for the life. What remains is his command and his success at Balat, the ground where Roger was killed in that year. Later wars are a sequel. The life that stands is the commander who defeated Antioch’s ruler.",
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Ager_Sanguinis",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Crusades",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};
+
+export const ucles1108: EraEvent = {
+  id: "ucles_1108",
+  date: "1108",
+  precision: "year",
+  title: "Battle of Uclés",
+  kind: "battle",
+  fronts: ["iberia"],
+  countries: ["León"],
+  figures: ["alfonso_vi"],
+  note: "The battle narrative dates the fight to 29 May 1108 near Uclés and says the heir Sancho Alfónsez was killed while fleeing. The 1911 Spain article spells the king Alphonso VI and says his only son died in the lost battle of Ucles in 1108. The May day, the heir’s personal name, the river, and the enemy captain stay out of the dated line. The year used here is 1108. Ucles is the spelling of Uclés.",
+  mapNote: "Uclés is where Alfonso VI’s only son was killed in the defeat of 1108, so the point sits on that place.",
+  story: {
+    cause: "Alfonso VI’s son stood with an army that still had to fight.",
+    what: "In 1108 that army was defeated at Uclés.",
+    consequence: "Alfonso’s only son was killed, and the field was lost.",
+  },
+  levels: {
+    primary: {
+      cause: "A battle at Uclés in 1108 put Alfonso VI’s only son in reach of the killing.",
+      what: "The army with the son was beaten, and he died in that defeat.",
+      consequence: "Alfonso VI lost his only son, and the victory did not fall to his side.",
+    },
+    secondary: {
+      cause: "Alfonso VI still had a son when the fighting of 1108 came to Uclés. The army that stood with that son was the force committed to the field. The stake was not a distant tribute. It was whether the son and the men with him could hold the ground. The season would not pass while that trial was still unfought. Uclés is the place the notices give to the meeting.",
+      what: "The meeting ended in defeat. In 1108 the army was beaten at Uclés, and Alfonso’s only son was killed. No list of the slain is copied into the result. What the year records is a lost battle and a son who did not ride away from Uclés.",
+      consequence: "Alfonso VI did not depart the year with his only son still alive. The victory belonged to the other side. Later years of the king’s reign belong to other hands. What remains is a defeat at Uclés and the death of the son, decided in 1108.",
+    },
+    university: {
+      cause: "The house of Alfonso VI still had a son in the field when 1108 brought a battle to Uclés. That son went with the army that was to try the issue. Alfonso could not treat the place as a quarrel that would settle itself. The stake was the life of that son and the success of the host beside him. He would not have the year close on an unfought claim. Uclés was the ground appointed for the trial.",
+      what: "Success closed against that host. In 1108 the army was defeated at Uclés and Alfonso VI’s only son was killed. The scene remained the place named for the battle. The deed of the year is that loss, the son dead and the side he stood with beaten. Counts of the fallen stay aside. Between the king and the field the place’s name stayed the name of a clear decision. Nothing about the action left the outcome uncertain once the son had been killed.",
+      consequence: "The prospect of the year did not include the survival of Alfonso’s only son. The defeat at Uclés took him, and the victory did not pass to his father’s side. Later acts of the reign are another story. What 1108 secured for the winners was a lost battle and a dead son, the king left without the child who had gone to that field. No second meeting that year restored the man Uclés had taken.",
+    },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Ucl%C3%A9s_(1108)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spain",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+};

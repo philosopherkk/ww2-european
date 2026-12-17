@@ -169,6 +169,11 @@ import {
   montaperti1260,
   ottokarIi,
   rudolphI,
+  balat1119,
+  ilghazi,
+  jaffa1192,
+  rogerOfAntioch,
+  ucles1108,
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
@@ -1908,6 +1913,38 @@ const montaperti1260Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'montaperti_1260_place', eventId: 'montaperti_1260', at: 0 }],
 };
 
+const jaffa1192Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'jaffa_1192_place',
+    name: 'Jaffa',
+    from: '1192-07',
+    to: '1192-07',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'England',
+    summary: 'In July 1192 Richard defeated Saladin at the coastal town of Jaffa.',
+    waypoints: [{ name: 'Jaffa', lat: 32.0443395, lng: 34.7509908 }],
+    sources: jaffa1192.sources,
+  },
+  links: [{ lineId: 'jaffa_1192_place', eventId: 'jaffa_1192', at: 0 }],
+};
+
+const ucles1108Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'ucles_1108_place',
+    name: 'Uclés',
+    from: '1108',
+    to: '1108',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'León',
+    summary: 'In 1108 Alfonso VI’s only son was killed when his army was defeated at Uclés.',
+    waypoints: [{ name: 'Uclés', lat: 39.9804328, lng: -2.8615799 }],
+    sources: ucles1108.sources,
+  },
+  links: [{ lineId: 'ucles_1108_place', eventId: 'ucles_1108', at: 0 }],
+};
+
 export const HIGH_MEDIEVAL = {
   episodes: [
     episode,
@@ -2738,6 +2775,33 @@ export const HIGH_MEDIEVAL = {
       lines: [montaperti1260Point.line],
       figures: [],
       links: montaperti1260Point.links,
+    },
+    {
+      id: 'jaffa-1192',
+      title: 'Battle of Jaffa',
+      monthLabel: 'July 1192',
+      events: [jaffa1192],
+      lines: [jaffa1192Point.line],
+      figures: [richardI, saladin],
+      links: jaffa1192Point.links,
+    },
+    {
+      id: 'balat-1119',
+      title: 'Battle of Balat',
+      monthLabel: '1119',
+      events: [balat1119],
+      lines: [],
+      figures: [rogerOfAntioch, ilghazi],
+      links: [],
+    },
+    {
+      id: 'ucles-1108',
+      title: 'Battle of Uclés',
+      monthLabel: '1108',
+      events: [ucles1108],
+      lines: [ucles1108Point.line],
+      figures: [alfonsoVi],
+      links: ucles1108Point.links,
     },
   ] as EraEpisode[],
 };
