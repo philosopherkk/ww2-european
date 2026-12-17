@@ -8582,3 +8582,219 @@ export const wexford1649Place: EraLine = {
 export const wexford1649Links: EraLink[] = [
   { lineId: 'wexford_1649_place', eventId: 'wexford_1649', at: 0 },
 ];
+
+export const alton1643: EraEvent = {
+  id: 'alton_1643',
+  date: '1643-12',
+  precision: 'month',
+  title: 'Battle of Alton',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['England'],
+  figures: ['william_waller', 'richard_boles'],
+  note: 'Wikipedia dates the dawn attack 13 December 1643 and spells the infantry colonel Richard Boles. The BCW Project dates the departure from Farnham to the evening of 12 December and the assault to dawn, and spells him Colonel Richard Bolle. Both have Sir William Waller leave Farnham that night, reach Alton at dawn, and record that the Earl of Crawford rode for Winchester with the horse, leaving the foot at St Lawrence’s church. Strengths differ and are not stated. Sir William Waller and Sir Ralph Hopton already have lives.',
+  mapNote: 'Alton in Hampshire is the town Sir William Waller attacked at dawn in December 1643, after a night march from Farnham.',
+  story: {
+    cause: 'A night march was aimed at the nearest royalist quarter.',
+    what: 'Dawn put the attackers in the streets. The defending horse bolted.',
+    consequence: 'Infantry fell back on the parish church and were overrun there.',
+  },
+  levels: {
+    primary: {
+      cause: 'Sir William Waller lay at Farnham while the Earl of Crawford held Alton with a royalist brigade through the December cold.',
+      what: 'On 12 December 1643 the column left after dark, feinted toward Basing, and entered Alton at dawn. Crawford took the cavalry off toward Winchester.',
+      consequence: 'Colonel Richard Boles remained with the foot. They were pressed into St Lawrence’s church, and the attack carried the building.',
+    },
+    secondary: {
+      cause: 'Southern royalist regiments had been scattered into winter posts, and Crawford’s share was the Hampshire town Waller could reach in a night from Farnham. That scattering left isolated lodgings open to a sudden blow. London trained bands marched with the column that went against the Alton garrison.',
+      what: 'The move opened on the evening of 12 December. A short step toward Basing was meant to mislead watchers, after which the column turned and walked the dark hours. A sentry raised the alarm as light returned. Crawford galloped clear with his riders. Musketeers under Boles fought from houses, then from within the church, until the church itself was taken.',
+      consequence: 'Men who had stayed on foot were killed or captured inside that church. The mounted party Crawford had led away was not destroyed with them. Alton stopped being a royalist lodging on the road out of Waller’s camp, and the southern royalist infantry were thinner for the loss.',
+    },
+    university: {
+      cause: 'December found the king’s southern commanders living on dispersion. The army had been quartered for the winter in separate Hampshire towns, Alton among them, and that scattering left each lodging open to a sudden blow. Waller was still based within a night’s march of the Alton lodging, and the attack he chose was that lodging. A night approach was the method. Noise on the watched road would have given the horse time to form before the column arrived.',
+      what: 'What followed was a deception and then a street fight, not a deployment on open downland. The column left after dark on 12 December, showed itself briefly on the road toward Basing, and then turned off the watched way. By dawn it was in Alton. The mounted commander did not stand. He took the cavalry toward Winchester as soon as the alarm was given, and the infantry officer who remained tried to hold houses and, when those failed, the parish church. Fire from the windows delayed the entry. They did not keep the building once the door was opened.',
+      consequence: 'The result was the loss of a winter garrison’s foot, not the ruin of the royalist horse in the south. Crawford’s riders were gone before the church fell. Boles and the men who had been left behind were not. Alton could no longer serve as a forward lodging against Waller’s camp, and the infantry Hopton could ill spare had been spent in a building. The mounted arm of that southern force was still in being, because it had chosen flight over a fight in the streets.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Alton', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/southern-england/surrey-hampshire-sussex-1643', publisher: 'BCW Project' },
+  ],
+};
+
+
+export const richardBoles: EraFigure = {
+  id: 'richard_boles',
+  name: 'Richard Boles',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Royalists',
+  note: 'Wikipedia calls him Colonel Richard Boles and says he was left to defend Alton with the infantry when Crawford fled to Winchester at dawn on 13 December 1643. The BCW Project calls him Colonel Richard Bolle and places his foot around St Lawrence’s church after Waller arrived from Farnham at dawn. Both have him command that infantry stand. Sir William Waller already has a life.',
+  bio: {
+    primary: 'Colonel Richard Boles commanded the royalist infantry left in Alton when the Earl of Crawford rode for Winchester in December 1643. His men were overrun in St Lawrence’s church.',
+    secondary: 'Boles was the colonel of foot in the winter garrison at Alton. When Waller came in at dawn, Crawford took the horse away toward Winchester and left the infantry behind. Boles fought from the houses and then inside the parish church until the building was entered. The stand ended there. This life is that command of the foot, and the loss of the church.',
+    university: 'Boles is the infantry officer who remained when the mounted commander of Alton chose to leave. The night approach had reached the town at dawn. Crawford’s cavalry went toward Winchester. The foot, under this colonel, tried to hold first the houses and then St Lawrence’s church. Fire from the windows delayed the attackers. It did not save the building once the door was forced. What this life keeps is the man who stayed with the infantry, and the church in which that stand was finished.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Alton', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/english-civil-war/southern-england/surrey-hampshire-sussex-1643', publisher: 'BCW Project' },
+  ],
+};
+
+
+export const alton1643Place: EraLine = {
+  id: 'alton_1643_place',
+  name: 'Alton',
+  from: '1643-12',
+  to: '1643-12',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Parliament',
+  summary: 'In December 1643 Sir William Waller left Farnham by night and attacked the royalist garrison at Alton at dawn.',
+  waypoints: [{ name: 'Alton', lat: 51.1489036, lng: -0.9757677 }],
+  sources: alton1643.sources,
+};
+
+export const alton1643Links: EraLink[] = [
+  { lineId: 'alton_1643_place', eventId: 'alton_1643', at: 0 },
+];
+
+
+export const drogheda1649: EraEvent = {
+  id: 'drogheda_1649',
+  date: '1649-09-03',
+  precision: 'day',
+  title: 'Siege of Drogheda',
+  kind: 'siege',
+  fronts: ['british_isles'],
+  countries: ['Ireland'],
+  figures: ['oliver_cromwell', 'sir_arthur_aston'],
+  note: 'Wikipedia dates the siege 3 to 11 September 1649, says Oliver Cromwell landed near Dublin in August and arrived at Drogheda on 3 September, and says Sir Arthur Aston rejected a summons before the town was stormed. The BCW Project sends the advance guard from Dublin on 31 August, with Cromwell following the next day, dates the arrival on the south side 3 September, the rejected summons 10 September, and the storm 11 September. Killing of civilians is described at lengths that are not the same, so no number is stated. Oliver Cromwell and Sir Arthur Aston already have lives.',
+  mapNote: 'Cromwell’s army left Dublin and was before Drogheda on 3 September 1649, where Sir Arthur Aston’s garrison was stormed.',
+  story: {
+    cause: 'The invasion needed the harbour town north of Dublin.',
+    what: 'On 3 September 1649 the army stood before it. The governor refused.',
+    consequence: 'Assault carried the walls. Defenders who remained were killed.',
+  },
+  levels: {
+    primary: {
+      cause: 'After landing by Dublin in August, Oliver Cromwell had to take the Boyne port before his expedition could be fed from the sea.',
+      what: 'He was before Drogheda on 3 September 1649. Sir Arthur Aston, governing the mixed garrison, declined the call to give the place up.',
+      consequence: 'The town was then entered by storm. Much of the garrison was killed once the assault was inside.',
+    },
+    secondary: {
+      cause: 'No field army remained that could meet the expedition in the open, so the east-coast strongpoints had to be reduced one by one. Drogheda guarded the road north from the landing. Aston had been set there with royalist and confederate companies and had already turned away an earlier demand. Cromwell brought the main body up from the capital at the start of September and put batteries against the southern circuit.',
+      what: 'Arrival on 3 September opened the operation. Guns came in by the river. A summons followed, and Aston refused it. Breaches were then beaten in the southern and eastern walls, and the assault was ordered through them. The assault went through the gaps, and the defence inside the town gave way.',
+      consequence: 'Entry by storm ended the chance of a negotiated handover. Defenders who were still in arms were killed, and the port passed to the expedition. Garrisons farther north did not wait for the same treatment. The march that had started at Dublin had removed the Boyne obstacle to a move into Ulster.',
+    },
+    university: {
+      cause: 'The invasion of 1649 could not live on what it had brought ashore. Ports on the east coast were the magazines and the doors into the north, and Drogheda was the first of them after the landing by Dublin. A field battle was not on offer: the coalition army that might have offered one had already been broken. The problem was masonry, a governor willing to refuse, and the weeks a long blockade would cost if the refusal were allowed to stand. Aston was that governor. He had been given reliable troops and a town whose walls were high, if thin, and he was expected to spend the besiegers.',
+      what: 'The column was in front of the southern side on 3 September. Siege pieces, brought by water, were set to make two gaps, one toward the Duleek side and one along the eastern wall, so that the storming parties could meet inside. A call to surrender was refused. When the masonry failed, the assault went in through the gaps. Once those gaps were held, resistance in the streets collapsed. The action was a storm of a refused town, not a capitulation agreed before the walls.',
+      consequence: 'What the day produced was possession of the port and the death of a garrison that had declined terms. Later posts on the road north abandoned themselves rather than repeat the refusal. The expedition could turn back through Dublin and prepare a move into the south, because the Boyne town was no longer an enemy harbour at its back. Aston’s stand had not bought the long delay his superiors had wanted. It had produced a captured town and a warning the next governors could hear.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Drogheda', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/third-civil-war/cromwell-in-ireland/drogheda', publisher: 'BCW Project' },
+  ],
+};
+
+
+export const dublinDrogheda1649: EraLine = {
+  id: 'dublin_drogheda_1649',
+  name: 'Dublin to Drogheda',
+  from: '1649-08',
+  to: '1649-09-03',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'Oliver Cromwell’s army came on from Dublin and was before Drogheda on 3 September 1649.',
+  waypoints: [
+    { name: 'Dublin', lat: 53.3493795, lng: -6.2605593 },
+    { name: 'Drogheda', lat: 53.7149877, lng: -6.3524183 },
+  ],
+  sources: drogheda1649.sources,
+};
+
+export const dublinDrogheda1649Links: EraLink[] = [
+  { lineId: 'dublin_drogheda_1649', eventId: 'drogheda_1649', at: 0 },
+  { lineId: 'dublin_drogheda_1649', eventId: 'drogheda_1649', at: 1 },
+];
+
+
+export const scarrifholis1650: EraEvent = {
+  id: 'scarrifholis_1650',
+  date: '1650-06-21',
+  precision: 'day',
+  title: 'Battle of Scarrifholis',
+  kind: 'battle',
+  fronts: ['british_isles'],
+  countries: ['Ireland'],
+  figures: ['heber_macmahon', 'charles_coote'],
+  note: 'Wikipedia dates the battle 21 June 1650 near Letterkenny in County Donegal, names Heber MacMahon, bishop of Clogher, as commander of the Catholic Ulster army, and names Charles Coote for the Commonwealth. The BCW Project spells the ground Scarriffhollis, dates Coote’s approach 21 June 1650, and calls the same commander Bishop MacMahon. Both have him leave a hillside position to fight, and both have the Ulster army break. Strengths and the count of dead are not the same, so none are stated. Wikipedia places the hill two miles west of Letterkenny. The BCW Project says near Letterkenny and does not give that distance.',
+  mapNote: 'On 21 June 1650 Charles Coote defeated Heber MacMahon’s Ulster army near Letterkenny, after MacMahon came down from the hill to fight.',
+  story: {
+    cause: 'The Ulster army held a hill near Letterkenny.',
+    what: 'On 21 June 1650 MacMahon led it down. Coote was waiting.',
+    consequence: 'The host broke in the open and most of it was lost.',
+  },
+  levels: {
+    primary: {
+      cause: 'Bishop Heber MacMahon had brought the Catholic army of Ulster into Donegal and posted it on high ground near Letterkenny.',
+      what: 'On 21 June 1650 he left that hill to fight Sir Charles Coote in the open. The Commonwealth horse and foot received the attack.',
+      consequence: 'The Ulster formation collapsed and fled. Most of its men and its weapons were lost in the rout.',
+    },
+    secondary: {
+      cause: 'With the south already under heavy pressure, the northern confederate army was ordered to make a diversion. MacMahon, bishop of Clogher, gathered it and moved into Donegal. He camped on a hillside at the pass near Letterkenny, where his officers thought the ground itself was the defence. Coote, coming up with veterans and a stronger mounted arm, was the opponent that camp had been dreading.',
+      what: 'The morning of 21 June overturned the cautious advice. MacMahon brought the regiments down from the slope and formed them in a heavy mass, musketeers in front. Coote kept smaller bodies that could still move. The first clash drove the Irish front rank back into the crowd behind it, and a blow against the flank finished the order. Flight replaced the formation.',
+      consequence: 'Pursuit turned the repulse into the end of that Ulster field army. Officers and weapons went with the wreck. Garrisons the bishop had planted farther off did not stand once the field force was gone. The north no longer had a confederate army able to take the offensive.',
+    },
+    university: {
+      cause: 'The northern army was the last confederate field force that might still have drawn English troops away from the south. Its commander was not a veteran captain but the bishop of Clogher, appointed though he had no military experience, and then sent forward anyway. He took the Ulster regiments into Donegal and halted on a hill beside the pass near Letterkenny. Officers who looked at Coote’s veterans and at his advantage in horse wanted to stay up there, or to slip away toward Connacht before hunger forced a fight. The ground was the asset. Leaving it was a choice.',
+      what: 'On the morning of 21 June 1650 that choice was made. MacMahon ordered the descent and drew a dense body on the lower ground, with a screen of musketeers ahead of it. Coote did not answer with a matching block. His men worked in smaller parties. The opening push shoved the screen back into the mass, which then had no space to change face. A flank attack arrived while the crowd was still locked. What had been a hillside camp became a rout on the flat.',
+      consequence: 'The Ulster confederate army did not survive the afternoon as an army. Men, officers, and equipment were lost in the flight, and the posts MacMahon had left behind melted when there was no longer a field force to support them. Coote’s victory removed the northern diversion the coalition had needed. Later fighting in the province was the reduction of places, not another meeting with that host. The bishop’s decision to come down from the hill is the act the day turned on.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Scarrifholis', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/third-civil-war/cromwell-in-ireland/scariffhollis', publisher: 'BCW Project' },
+  ],
+};
+
+
+export const heberMacmahon: EraFigure = {
+  id: 'heber_macmahon',
+  name: 'Heber MacMahon',
+  role: 'commander',
+  country: 'Ireland',
+  allegiance: 'Irish Confederates',
+  note: 'Wikipedia names Heber MacMahon, Roman Catholic bishop of Clogher, as commander of the Catholic Ulster army at Scarrifholis on 21 June 1650, and says he ordered the troops down from their camp to fight. The BCW Project calls him Bishop MacMahon, bishop of Clogher, and says he left the hillside near Letterkenny against his officers’ advice. His later capture is on the BCW Project page only.',
+  bio: {
+    primary: 'Heber MacMahon, bishop of Clogher, commanded the Ulster army near Letterkenny on 21 June 1650. He left the hill to fight Charles Coote and was routed.',
+    secondary: 'MacMahon was the bishop given command of the northern confederate army and sent to create a diversion. He posted it on a hillside near Letterkenny. On 21 June 1650 he rejected the advice to stay there and brought the regiments down into the open against Coote. The formation broke. This life is that command, and the decision that ended the army as a field force.',
+    university: 'MacMahon is the bishop of Clogher who led the last Ulster field army into Donegal. He halted on the hill near Letterkenny, where the slope favoured a defender, and then gave the order that abandoned it. On 21 June 1650 the regiments went down and met Coote’s veterans in a mass the horse could break. The army he had mustered did not leave that ground as an army. What this life keeps is the episcopal commander, the hill he left, and the rout that followed the descent.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Scarrifholis', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/third-civil-war/cromwell-in-ireland/scariffhollis', publisher: 'BCW Project' },
+  ],
+};
+
+
+export const charlesCoote: EraFigure = {
+  id: 'charles_coote',
+  name: 'Charles Coote',
+  role: 'commander',
+  country: 'England',
+  allegiance: 'Parliament',
+  note: 'Wikipedia names Charles Coote as the Commonwealth commander who defeated Heber MacMahon’s Ulster army near Letterkenny on 21 June 1650. The BCW Project calls him Sir Charles Coote and says his army approached Scarriffhollis that day and broke the Irish formation. The execution of prisoners is on the BCW Project page only.',
+  bio: {
+    primary: 'Charles Coote commanded the Commonwealth troops who met Heber MacMahon’s Ulster army near Letterkenny on 21 June 1650 and routed it.',
+    secondary: 'Coote held the north for the Commonwealth while MacMahon tried to revive a confederate field army. On 21 June 1650 he came against that army near Letterkenny after it had left its hill. His men broke the heavy formation and pursued the flight. The Ulster host did not rally. This life is that command on the day the northern field army was destroyed.',
+    university: 'Coote is the officer who finished the Ulster confederate army as a force that could take the field. MacMahon had brought it to the pass near Letterkenny and then come down to fight. On 21 June 1650 Coote received that attack with veterans and a stronger mounted arm, broke the mass, and turned the repulse into a pursuit. Posts the bishop had left behind did not outlast the wreck of the army. What this life keeps is the commander who met the descent and ended the northern offensive.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Scarrifholis', publisher: 'Wikipedia' },
+    { url: 'https://bcw-project.org.uk/military/third-civil-war/cromwell-in-ireland/scariffhollis', publisher: 'BCW Project' },
+  ],
+};
