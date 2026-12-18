@@ -190,25 +190,37 @@ const stamford: EraEvent = {
   figures: ['harold_hardrada', 'tostig'],
   levels: {
     primary: {
-      cause: 'Hardrada, King of Norway, brought a Viking army into England to seize the crown, and Tostig came with him.',
-      what: 'On 25 September 1066 King Harold defeated Hardrada’s Viking army at Stamford Bridge in the north of England.',
-      consequence: 'That defeat ended Hardrada’s bid for the English crown, and the Norwegian attempt failed at Stamford Bridge.',
+      cause: "Harold Hardrada sailed from Norway to claim the English crown, and the king’s brother Tostig joined that Viking host.",
+      what: "On 25 September 1066 King Harold met that host at Stamford Bridge in northern England and crushed the bid.",
+      consequence: "Hardrada’s grab for the throne ended in the north, and the Viking landing failed with it.",
     },
     secondary: {
-      cause: 'A Norwegian ruler, Hardrada, carried a Viking host into the northern counties, and the English king’s brother Tostig rode with those raiders. Their object was the throne itself. This opening belonged with the Viking attacks on England in 1066, and it was pressed in the north before any later meeting farther south.',
-      what: 'King Harold came up from the south, caught the invaders, and beat them at Stamford Bridge on 25 September 1066. One telling spells the Norwegian king Harold Hardrada. Another spells him Harald Hardrada. The village, the September day, and the English success are what those tellings print in common.',
-      consequence: 'Hardrada’s grasp at the crown collapsed when his host was beaten. The Norwegian enterprise closed on that northern field, and the Viking challenge mounted in 1066 did not outlast Stamford Bridge. Tostig’s part in the same bid ended with that defeat.',
+      cause: "Renegade Tostig brought Flemings, Scots and local recruits to a Norwegian fleet of longships. Hardrada meant to seize the kingship. During the rapid approach from London, messengers went ahead so Yorkshire magnates would gather men against the incursion.",
+      what: "Housecarls formed the kernel of the royal array, while the fyrd levied by district supplied its main body. Soon after Hardrada reached the rendezvous he was caught on the far bank of the River Derwent. Troops assembled on the approach closed before those crews could finish forming.",
+      consequence: "The longship invasion lost its chance at the kingship beside the Derwent. No Norwegian ruler remained in the field to press that challenge, and the descent on Yorkshire ceased to threaten the realm.",
     },
     university: {
-      cause: 'Two narratives name the same pair of invaders and the same prize. Hardrada is King of Norway in each, whether spelt Harold Hardrada or Harald Hardrada, and Tostig is the brother of the English king. They brought a Viking army. The prize they sought was the English throne, and the ground on which they opened that claim was the north of England, inside the wider run of Viking attacks during 1066.',
-      what: 'The English king, Harold, is the man who met them. Both narratives put the meeting at Stamford Bridge on 25 September 1066, and both record that he defeated the Viking army there. Spelling of the Norwegian personal name is unstable, as just noted, and is not a second battle. No strength in thousands is copied. The course that remains is a dated English victory, at that village, over Hardrada and Tostig.',
-      consequence: 'Once the Viking army had been beaten, the Norwegian claim was not carried through. Hardrada’s bid for the crown failed on the field where it was fought, in the north of England. The accounts that describe the Viking attacks of 1066 treat this defeat as the close of that northern attempt, with Tostig’s share in the claim ending on the same ground. The English crown stayed with Harold.',
+      cause: "Legitimacy, not plunder, set the Monday clash of 1066 in motion. A crowned Norwegian, paired with an estranged Godwinson sibling, was trying to unseat the man already accepted in the realm. Charles Jones’s work on Fulford treats the shipping that carried the invaders as a major transport effort, while the Anglo-Saxon Chronicle’s remark on how little tonnage was needed to take the remnant home implies ruin. Those two scales refuse to match, yet both mark a gamble large enough to drag household troops and shire levies the length of the kingdom. Delay would have left the region around York in foreign hands, so the political clock, rather than a plan matured over months, dictated the march.",
+      what: "Contact came as a meeting engagement, not as a duel fixed by heralds. The invaders had scarcely reached their assembly point when the royal column showed itself. Later rolls place Harald Hardrada, Tostig Godwinson and Eystein Orre among the slain, and they set Morcar of Northumbria and Edwin of Mercia beside the Godwinson ruler. A trailing contingent entered only after the first shock. Once the leaders were down, that reserve had little chance to reverse the day. The ground lesson is tempo: a forced march turned at once into close combat, with almost no pause in which ranks could be dressed.",
+      consequence: "With the Norwegian leadership dead, a rival kingship collapsed into a wreck. Chronicle memory, set beside Jones, pictures a remnant small enough to need only a sliver of the original shipping. That picture may swell the killing, and later counts of dead or missing still swing widely, so no single butcher’s bill should be treated as secure. The strategic result is clearer than the arithmetic. The ruler had spent his freshest strength removing one crowned challenger. The Norman Conquest sequence places Hastings immediately afterwards, which shows what this success actually bought: a brief reprieve, not a quiet reign. The ground ended the seaborne pursuit. It did not end the year.",
     },
   },
   sources: [
-    { url: 'https://www.britishbattles.com/norman-conquest/battle-of-stamford-bridge/', publisher: 'British Battles' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge', publisher: 'Wikipedia' },
+    {
+      url: "https://www.britishbattles.com/norman-conquest/battle-of-stamford-bridge/",
+      publisher: "British Battles",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge",
+      publisher: "Wikipedia",
+    },
   ],
+  note: "British Battles dates the fight to 25 September 1066, eight miles east of York, and gives Harold about 2,000 housecarls, a fyrd of about 8,000 and Hardrada 200 longships, with the royal array surprising the invaders on the Derwent after a rapid journey from London. The battle notice agrees the day and the leaders, marks Harald Hardrada, Tostig and Eystein Orre as killed, and cites Charles Jones for 300 ships and about 10,000 men against a Chronicle remnant of 24 ships, with English strength 10,500 to 15,000, Norwegian strength 9,000 to 11,000 and Norwegian losses 6,000 to 8,000.",
+  story: {
+    cause: "A tall sea-raider wanted the island throne. His brother sailed beside him.",
+    what: "Beside a wooden river crossing, the island ruler smashed the raiders.",
+    consequence: "The sea-raid stopped. Almost every longship stayed behind, empty of fighters.",
+  },
 };
 
 const hastings: EraEvent = {
@@ -242,6 +254,11 @@ const hastings: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/modern-europe/wars-and-battles/battle-hastings', publisher: 'Encyclopedia.com' },
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Hastings', publisher: 'Wikipedia' },
   ],
+  story: {
+    cause: "A bold count crossed the sea. He wanted another ruler’s land.",
+    what: "Shields met on a hill. The island chief’s men lost the clash.",
+    consequence: "The chief died. The winner built a church where the clash happened.",
+  },
 };
 
 const bouvines: EraEvent = {
@@ -328,7 +345,24 @@ const manzikertPoint = battlePoint(
   39.1461406,
   42.5409459,
   'land',
-  manzikert1071.sources,
+  [
+    {
+      url: "https://web.archive.org/web/20150905093715/http://www.britannica.com/event/Battle-of-Manzikert",
+      publisher: "Britannica",
+    },
+    {
+      url: "https://www.encyclopedia.com/people/history/iranian-history-biographies/sultan-seljuks-alp-arslan",
+      publisher: "Encyclopedia.com",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Manzikert",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/manzikert",
+      publisher: "Encyclopedia.com",
+    },
+  ],
 );
 
 const tinchebrayPoint = battlePoint(
@@ -373,7 +407,16 @@ const bouvinesPoint = battlePoint(
   50.5794211,
   3.1871973,
   'land',
-  bouvines1214.sources,
+  [
+    {
+      "url": "https://web.archive.org/web/20150831181529/http://www.britannica.com/event/Battle-of-Bouvines",
+      "publisher": "Britannica"
+    },
+    {
+      "url": "https://web.archive.org/web/20210507073610/https://www.worldhistory.org/King_John_of_England/",
+      "publisher": "World History Encyclopedia"
+    }
+  ],
 );
 
 const hattinPoint = battlePoint(
@@ -386,7 +429,24 @@ const hattinPoint = battlePoint(
   32.7982445,
   35.4595528,
   'land',
-  hattin1187.sources,
+  [
+    {
+      url: "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/hattin-battle",
+      publisher: "Encyclopedia.com",
+    },
+    {
+      url: "https://www.history.com/articles/saladin",
+      publisher: "History.com",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Hattin",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/saladin-1137-or-1138-1193",
+      publisher: "Encyclopedia.com",
+    },
+  ],
 );
 
 const lewesPoint: { line: EraLine; links: EraEpisode['links'] } = {
@@ -485,7 +545,20 @@ const yamenPoint = battlePoint(
   22.301708,
   113.051007,
   'sea',
-  yamen1279.sources,
+  [
+    {
+      url: "https://blog.oup.com/2012/03/song-dynasty-mongols-conquest-china/",
+      publisher: "Oxford University Press",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Yamen",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Kublai_Khan",
+      publisher: "Wikipedia",
+    },
+  ],
 );
 
 const cowtonMoorPoint = battlePoint(
@@ -602,7 +675,16 @@ const clermont1095Point = battlePoint(
   45.7774551,
   3.0819427,
   'land',
-  clermont1095.sources,
+  [
+    {
+      url: "https://en.wikipedia.org/wiki/Council_of_Clermont",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/First_Crusade",
+      publisher: "New World Encyclopedia",
+    },
+  ],
 );
 
 const zaraToConstantinople1204: EraLine = {
@@ -618,7 +700,24 @@ const zaraToConstantinople1204: EraLine = {
     { name: 'Zadar', lat: 44.1168594, lng: 15.2353257 },
     { name: 'Istanbul', lat: 41.006381, lng: 28.9758715 },
   ],
-  sources: constantinople1204.sources,
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Sack_of_Constantinople",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Fourth_Crusade",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/Crusades",
+      publisher: "New World Encyclopedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/Fall_of_Constantinople",
+      publisher: "New World Encyclopedia",
+    },
+  ],
 };
 
 const constantinople1204Links: EraEpisode['links'] = [
@@ -636,7 +735,16 @@ const acre1191Point = battlePoint(
   32.9281731,
   35.0756378,
   'land',
-  acre1191.sources,
+  [
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Acre_(1189-1191)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.newworldencyclopedia.org/entry/Crusades",
+      publisher: "New World Encyclopedia",
+    },
+  ],
 );
 
 const ainJalutPoint = battlePoint(
@@ -649,7 +757,24 @@ const ainJalutPoint = battlePoint(
   32.5495902,
   35.3558955,
   'land',
-  ainJalut1260.sources,
+  [
+    {
+      url: "https://www.encyclopedia.com/people/history/south-asian-history-biographies/hulagu-khan",
+      publisher: "Encyclopedia.com",
+    },
+    {
+      url: "https://www.encyclopedia.com/politics/dictionaries-thesauruses-pictures-and-press-releases/ayn-jalut",
+      publisher: "Encyclopedia.com",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/baybars-al-zahir",
+      publisher: "Encyclopedia.com",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut",
+      publisher: "Wikipedia",
+    },
+  ],
 );
 
 const episode: EraEpisode = {
@@ -830,7 +955,10 @@ const toledo1085Point = battlePoint(
   39.8558913,
   -4.0242650,
   'land',
-  toledo1085.sources,
+  [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Toledo_(1085)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
 );
 
 const alnwick1174Point: { line: EraLine; links: EraEpisode['links'] } = {
@@ -910,7 +1038,10 @@ const baghdad1258Point = battlePoint(
   33.3061701,
   44.3872213,
   'land',
-  baghdad1258.sources,
+  [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
 );
 
 const askalon1099Point: { line: EraLine; links: EraEpisode['links'] } = {
@@ -979,7 +1110,11 @@ const edessa1144Point = battlePoint(
   37.1596239,
   38.7919290,
   'land',
-  edessa1144.sources,
+  [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Edessa_(1144)", publisher: "Wikipedia" },
+    { url: "https://www.newworldencyclopedia.org/entry/Second_Crusade", publisher: "New World Encyclopedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
 );
 
 const jerusalemDamascus1148: { line: EraLine; links: EraEpisode['links'] } = {
@@ -998,7 +1133,11 @@ const jerusalemDamascus1148: { line: EraLine; links: EraEpisode['links'] } = {
       { name: 'Tiberias', lat: 32.7870039, lng: 35.5191284 },
       { name: 'Damascus', lat: 33.5130695, lng: 36.3095814 },
     ],
-    sources: damascus1148.sources,
+    sources: [
+    { url: "https://en.wikipedia.org/wiki/Second_Crusade", publisher: "Wikipedia" },
+    { url: "https://www.newworldencyclopedia.org/entry/Second_Crusade", publisher: "New World Encyclopedia" },
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Damascus_(1148)", publisher: "Wikipedia" },
+  ],
   },
   links: [
     { lineId: 'jerusalem_damascus_1148', eventId: 'damascus_1148', at: 0 },
@@ -1130,7 +1269,10 @@ const jerusalem1244Point = battlePoint(
   31.7788472,
   35.2257856,
   'land',
-  jerusalem1244.sources,
+  [
+    { url: "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1244)", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+  ],
 );
 
 const danNoUra1185Point: { line: EraLine; links: EraEpisode['links'] } = {

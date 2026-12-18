@@ -9,29 +9,39 @@ const ankara1402: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Timurid Empire', 'Ottoman Empire'],
   figures: ['timur', 'bayezid_i'],
-  note: 'The battle article and a life of Tamerlane date the fight to 28 July 1402. Another article dates it to 20 July 1402, and the battle article notes that other writers use that day. A life of Beyazid gives the year 1402 without a day. One account says he died about three months later. Another says his sons fought over the succession. The month used here is July 1402.',
+  note: "Some writers date the collision to 20 July 1402. The battle narrative also places it in mid-summer 1402, after Bayezid abandoned the blockade of Constantinople. The Columbia life of Beyazid gives the year 1402, records the rout and his death as Timur’s prisoner, and dates his life 1347–1403. His sons fought until 1413, when Muhammad I won. Spellings include Bayezid, Beyazid, and Bajazet.",
   levels: {
     primary: {
-      cause: 'Timur brought his army against the Ottoman sultan Bayezid I, and the two sides met at Ankara.',
-      what: 'In July 1402 Timur’s army defeated the Ottoman force of Bayezid I at Ankara.',
-      consequence: 'The Ottoman army was routed, Bayezid was taken, and he died as Timur’s prisoner.',
+      cause: "Timur brought his conquering army against the Ottoman sultan Bayezid I, and the two powers met at Ankara.",
+      what: "In the summer of 1402 Timur’s host routed the Ottoman force and captured the sultan.",
+      consequence: "Bayezid died a prisoner. His sons then fought one another for the vacant throne.",
     },
     secondary: {
-      cause: 'Ottoman growth under Bayezid I had carried his power into Anatolia and against other Turkish rulers there. That growth brought him into conflict with Timur, the conqueror whom one account also calls Tamerlane. Their armies met at Ankara. One account adds that many Turkish vassals and the Tatars had already deserted, leaving a thinner force. The other describes desertions during the fighting. The shared cause is the collision of the two rulers at Ankara, not a list of who abandoned whom.',
-      what: 'In July 1402 the hosts fought at Ankara and Timur’s men broke the Ottoman line. One narrative calls the ground the Çubuk plain and the victory the opening of an interregnum. Those two details are not in the other narrative, which says the armies met at Ankara and that the sultan’s force was routed. A life of the conqueror dates a day inside July, and another article dates a different day. The shared event is Timur’s victory over Bayezid in July 1402.',
-      consequence: 'Bayezid did not leave the field a free man. He was captured and died in Timur’s keeping. One account says the death came about three months later. The other says he died as the conqueror’s prisoner and that his sons then fought one another for the throne. The months and the sons’ quarrel are not in both accounts. What both state is the rout, the captivity, and his death while he was still a prisoner.',
+      cause: "Bayezid, sultan since 1389, had besieged Manuel II at Constantinople, beaten the Anatolian beys, and crushed Sigismund of Hungary at Nikopol. Ottoman growth then collided with Timur. In 1400–01 the conqueror took Sivas from the Ottomans and slices of Syria from the Mamluks, then pointed his columns into Anatolia. A demand for tribute from an emir loyal to Timur had already been taken as a personal insult.",
+      what: "During 1402 the sultan was still campaigning in Europe. He lifted the blockade of Constantinople and marched to Ankara once Timur shifted southeast in the summer. On the field the Tatars and most Turkish vassals deserted. Serbs and Janissaries remained. Anatolian beyliks and the Black Tatars went over in the course of the fighting. The Ottoman line was routed.",
+      consequence: "The captive sultan died in Timur’s hands. No earlier Ottoman ruler had been taken in person. His sons warred from 1402 until 1413, eleven years of civil strife, until Muhammad I emerged. A grandson and heir of Timur, Muhammad Sultan Mirza, died in March 1403 of wounds from the campaign.",
     },
     university: {
-      cause: 'Bayezid, also spelled Beyazid, had pushed Ottoman authority across Anatolia before this clash. Timur, called Tamerlane in one life, had built a separate dominion and turned west against him. Their rivalry is the background both narratives assume when they bring the two rulers to Ankara. Desertion is described on both sides of the evidence, but not in the same way: one says Tatars and most Turkish vassals had already gone, so that Serbs and Janissaries remained; the other says Black Tatars and sipahis from Anatolian beyliks changed sides during the battle. Those lists are not identical, and they are not repeated here as a shared order of battle. The cause that remains is Timur’s choice to fight the Ottoman sultan, and Bayezid’s choice to meet him at Ankara.',
-      what: 'July 1402 is the month that survives comparison. A narrative of the battle and a life of Tamerlane both print 28 July. A different article prints 20 July, and the battle narrative itself notes that other writers use that earlier day. No single day is therefore given the weight of an agreed date. The place-name used here is Ankara. Fighting on the Çubuk plain, and the label Angora, belong to one narrative’s geography. The action both narratives support is a pitched battle in July 1402, won by Timur, with the Ottoman army driven from the field.',
-      consequence: 'Defeat cost Bayezid his freedom. He died still a captive of Timur. One narrative times that death about three months after the battle and calls the political sequel an interregnum. The other says the sons fought on for years and that a later ruler won the contest, and it spells the father Beyazid. Neither the three months nor the sons’ war is copied into the result, because each belongs to a single narrative. The result they share is narrower: the Ottoman host was routed at Ankara in July 1402, and its sultan died a prisoner.',
+      cause: "Chronology is softer than the political fact. Mid-summer 1402 is the season the operational narrative prefers, and some writers pin the collision to 20 July. A life of the sultan is content with the year. The quarrel’s pretext, tribute demanded from a client emir, sits inside a larger collision of two expansionist monarchies, one fresh from Nikopol and a siege of the Byzantine capital, the other fresh from Sivas and Syria. Insult supplied the occasion. Geography supplied the inevitability.",
+      what: "Loyalty, not manoeuvre diagrams, decides how the rout is explained. If vassal Turks and Tatars had already abandoned the sultan, the remaining core of Serbian allies and Janissary infantry was too narrow for the plain. If beyliks and Black Tatars changed side during the action, the collapse was sequential, a battle lost by defection under stress rather than by a desertion completed before the first arrow. Both readings agree that Bayezid did not fight with the coalition he had marched out believing he possessed.",
+      consequence: "Interregnum followed capture. Princes of the house fought one another until 1413, and Muhammad I collected the realm that his father had overextended. The sultan’s own dates, 1347 to 1403, put his death in the victor’s custody rather than on the field itself. Ottoman historians remember Ankara as the unique day a reigning sultan was a prisoner of war. The Timurid victory was personal, spectacular, and, because the sons survived, not the end of the dynasty.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ankara', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/beyazid-i', publisher: 'Encyclopedia.com' },
-    { url: 'https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/empires-timurid', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Ankara",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/beyazid-i",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "A steppe conqueror marched to confront the eastern monarch.",
+    what: "In midsummer his fighters smashed the other host and seized its ruler.",
+    consequence: "The seized ruler perished while still a captive.",
+  },
 };
 
 const grunwald1410: EraEvent = {
@@ -43,28 +53,39 @@ const grunwald1410: EraEvent = {
   fronts: ['eastern_europe'],
   countries: ['Poland', 'Lithuania', 'Teutonic Order'],
   figures: ['wladyslaw_ii_jagiello', 'vytautas', 'ulrich_von_jungingen'],
-  note: 'One account spells the king Jagiello and the Lithuanian duke Vytautus, and dates Queen Jadwiga’s marriage to 1386. The other spells them Władysław II Jagiełło (Jogaila) and Vytautas, and dates the marriage agreement to 1385. Both place the battle on 15 July 1410. Troop numbers are printed in only one account.',
+  note: "Medievalists.net dates Queen Jadwiga’s marriage to Jagiello in 1386 and gives the German name Tannenberg and the Lithuanian name Zalgiris. The battle article uses Władysław II Jagiełło and Vytautas, places the field between Grünfelde and Ludwigsdorf, and prints strengths of 16,000–39,000 against 11,000–27,000. Sven Ekdahl is central to the dispute over a Lithuanian feigned retreat. Jan Długosz supplies the classic narrative. The Peace of Thorn followed in February 1411.",
   levels: {
     primary: {
-      cause: 'King Władysław II Jagiełło and Grand Duke Vytautas led Polish and Lithuanian armies against the Teutonic Order.',
-      what: 'On 15 July 1410 they defeated Grand Master Ulrich von Jungingen at Grunwald.',
-      consequence: 'The Polish and Lithuanian armies won, and Ulrich von Jungingen was killed on the field.',
+      cause: "King Władysław II Jagiełło and Grand Duke Vytautas led Polish and Lithuanian armies against the Teutonic Order.",
+      what: "On 15 July 1410 they defeated Grand Master Ulrich von Jungingen at Grunwald, and he was killed.",
+      consequence: "The Polish-Lithuanian victory broke the Order’s field army and left its grand master dead on the ground.",
     },
     secondary: {
-      cause: 'The Teutonic Knights were a military order that had fought crusades. Queen Jadwiga’s marriage to the Lithuanian ruler joined Poland and Lithuania, and he became king there, though the accounts do not give one year for the wedding. The order kept up the struggle against the joined realms. The king and Grand Duke Vytautas then led their armies into the field together against that order.',
-      what: 'The armies fought on 15 July 1410 at Grunwald, also called Tannenberg, and Zalgiris or Žalgiris in the Lithuanian form. Ulrich von Jungingen, grand master of the order, commanded the opposing host. One account sets the ground on plains beside the villages, in what that account calls northern Poland. The other names Grünfelde and Ludwigsdorf as well. The shared action is that day’s fight and the allies’ defeat of his army.',
-      consequence: 'The Poles and Lithuanians won a major victory. Grand Master von Jungingen was killed, and most leaders of the order were killed or taken prisoner. Malbork was not captured in the campaign that followed. One account says the order withstood a siege of that castle and lost little land in the peace. The other says the allies could not take Malbork then. The fortress remaining in the order’s hands is the point both allow.',
+      cause: "The military order, German in composition and born in the Holy Land, had long since turned its crusading energy onto the Baltic, campaigning through the thirteenth century against pagan Lithuanians. Jadwiga’s marriage to Jagiello in 1386 created a Polish-Lithuanian union and brought those Lithuanians into Christian obedience, undercutting the Order’s old justification for permanent war.",
+      what: "The armies met on 15 July between Grünfelde, that is Grunwald, and Ludwigsdorf, or Łodwigowo. Jagiełło held supreme command. Vytautas led the Lithuanian wing. Khan Jalal al-Din commanded Tatars. Opposite them Ulrich von Jungingen, the Grand Master, was killed, as were Marshal Friedrich von Wallenrode and Kuno von Lichtenstein. Allied contingents on the winning side included Masovians, Moldavians, and Smolensk men.",
+      consequence: "Marienburg’s siege was lifted on 19 September. Garrisons were left in captured forts, yet the Order soon retook most castles. By late October only four border strongholds remained in Polish hands. A fresh host under the king won again at Koronowo on 10 October. Negotiations produced the Peace of Thorn in February 1411.",
     },
     university: {
-      cause: 'By 1409 a major campaign against the Teutonic Order was under way, with the Polish king and the Lithuanian grand duke both committed to it. One narrative calls the king Jagiello and the duke Vytautus, and says they hoped to seize Malbork. The other calls him Władysław II Jagiełło, also Jogaila, and places Grand Duke Vytautas at the head of the Lithuanian host. A hope of taking the castle before the battle, and a formal declaration of war in August 1409, appear in single narratives, so they are not the cause given here. The cause both narratives support is the joint offensive itself: two allied armies, under those leaders, marching against the order.',
-      what: 'Both narratives date the battle to 15 July 1410 and call it a defeat of the knight-brothers. Tannenberg is the other name they share. Zalgiris and Žalgiris are the Lithuanian forms, one in each narrative. Grünfelde and Ludwigsdorf appear in only one. Command of the order’s host belongs to Ulrich von Jungingen in each narrative. One of them describes a fight of about ten hours, with the Lithuanians driven off and later returning. The other follows a longer sequence of attacks and a return of the Lithuanian troops. The hours are not told in both, so they are left out. The action stated here is the day’s battle at Grunwald, the return of the Lithuanians, and the allied victory under the king and the grand duke.',
-      consequence: 'Victory lay with the Polish and Lithuanian armies. Each narrative records that Grand Master Ulrich von Jungingen was killed. One says most of the order’s leaders died with him. The other says most of the leadership was killed or taken prisoner, which is why this result says killed or captured. Malbork stayed untaken. One narrative has the order withstand a later siege and suffer only small losses of land when peace came. The other says the allies failed to capture the castle during the campaign. Peace terms and any long decline of the order are left out, because they are not phrased alike. The shared result is the field victory, the grand master’s death, and Malbork still held by the order.',
+      cause: "Eastern European memory gives this collision a mythical status in Poland, Lithuania, and Germany together, which is why three names survive: Grunwald, Tannenberg, and Žalgiris. Myth attaches because the battle seemed to puncture an order that had claimed religious superiority over neighbours it could no longer honestly call pagan. Conversion after the union of 1386 did not bring peace. It removed a pretext and left land, trade, and prestige to quarrel over. The Polish–Lithuanian–Teutonic War was the political harvest of that unfinished argument.",
+      what: "The liveliest technical dispute is whether Vytautas’s Lithuanians executed a feigned retreat or simply broke and rallied. Sven Ekdahl’s scholarship, and a letter tradition discussed beside Jan Długosz’s classic narrative, keeps that question open. It changes any reconstruction of the Grand Master’s fatal charge. Paper strengths are equally elastic, sixteen to thirty-nine thousand on the allied side against eleven to twenty-seven thousand in the Order’s host. Brother-knights’ deaths, 203 to 211 out of about 270, are more precise than the totals and better express how leadership, not merely manpower, was gutted.",
+      consequence: "Strategic disappointment followed tactical triumph. Failure to keep Marienburg, and the rapid loss of most seized castles, show that a dead grand master was not a conquered state. Thorn in 1411 stabilised a bruised order rather than erasing it. Koronowo proved the royal host could win twice in a season, yet the political map moved less than patriotic painting later implied. Grunwald became a symbol of the Polish–Lithuanian union long before it became a settled lesson in medieval logistics.",
     },
   },
   sources: [
-    { url: 'https://www.medievalists.net/2011/07/the-battle-of-grunwald/', publisher: 'Medievalists.net' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Grunwald', publisher: 'Wikipedia' },
+    {
+      url: "https://www.medievalists.net/2011/07/the-battle-of-grunwald/",
+      publisher: "Medievalists.net",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Grunwald",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "A crowned ally and a northern cousin brought their peoples. They faced warrior monks.",
+    what: "On a midsummer day they crushed the chief of the monks.",
+    consequence: "The allied peoples triumphed. The chief of the monks perished where he stood.",
+  },
 };
 
 const granada1492: EraEvent = {
@@ -278,29 +299,39 @@ const poitiers1356: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['England', 'France'],
   figures: ['edward_the_black_prince', 'john_ii_of_france'],
-  note: 'One account sets the field five miles south of Poitiers and gives the French about 14,000 to 16,000 men against about 6,000 Anglo-Gascons. Another says western France and guesses a much larger French host, while recording Froissart’s higher figure. A third says a few miles southwest and that the armies were similar in size. All three date the battle 19 September 1356, name Edward the Black Prince and King John II, and record an English victory in which the French king was captured. His son Philip is named among the prisoners in two accounts.',
+  note: "The battle article dates Poitiers to 19 September 1356, names Edward the Black Prince and King John II, and places the field about five miles south of Poitiers, with roughly 6,000 Anglo-Gascons against 14,000 to 16,000 French. British Battles gives the same day and commanders, an English and Gascon victory, the king’s surrender, and a march toward Bordeaux, and it cites Froissart’s 60,000 French against its own guess of about 35,000 and a Black Prince’s force of some 7,000.",
   levels: {
     primary: {
-      cause: 'In the Hundred Years’ War, Edward the Black Prince led an English and Gascon army in western France, and King John II moved to fight him.',
-      what: 'On 19 September 1356 the Black Prince’s men defeated King John II’s army near Poitiers.',
-      consequence: 'The English and Gascons won the field, and King John II of France was taken prisoner.',
+      cause: "In the Hundred Years’ War, Edward the Black Prince campaigned in western France with English and Gascon troops, and King John II came to stop him.",
+      what: "On 19 September 1356 the Black Prince’s army defeated the French near Poitiers.",
+      consequence: "King John II was taken prisoner. The English and Gascons kept the field.",
     },
     secondary: {
-      cause: 'During the Hundred Years’ War, Edward, called the Black Prince, commanded the English and Gascon side. King John II commanded the French army that came up against him. One account has the prince marching from the south-west and then standing on the defensive near Poitiers after talks failed. Another has King John turning from a different English column to strike the prince as he moved towards the Loire. A third begins the raid earlier in August from Aquitaine. The cause is the prince’s campaign in western France and John II’s decision to give battle.',
-      what: 'All three accounts date the fighting to 19 September 1356 and place it near Poitiers, in western France. The Black Prince’s English and Gascon force defeated the French army of King John II. One account follows several French attacks, all repulsed, until the French collapsed. Another calls the day a great victory and describes an early cavalry charge stopped by archers. The sequence of charges is not the same wording. The action they share is the prince’s victory over John II at Poitiers on that September day.',
-      consequence: 'King John II did not leave the field a free man. He was captured, and the English and Gascons held the victory. One account says he surrendered with his young son Philip. A third says the king of France was captured and that a ransom was demanded and not paid. Philip is named beside his father in two accounts and not in the opening of the third. The result stated here is the one all three allow: an English victory at Poitiers, and King John II a prisoner.',
+      cause: "The Black Prince’s chevauchée had burned its way north from Aquitaine. John II gathered a larger host and caught the raiders south of Poitiers before they could slip away toward Bordeaux. Talks failed, and the king chose battle.",
+      what: "Anglo-Gascon men-at-arms and archers held a prepared position. French knights came on in succession, many on foot, and the attacks broke. John, with his young son Philip beside him, was surrounded and surrendered. The pursuit reached the closed gates of Poitiers.",
+      consequence: "France lost its king to an English camp. The Black Prince entertained John and Philip, then marched the prisoners toward Bordeaux. Ransom and political crisis, not a march on Paris, followed the victory.",
     },
     university: {
-      cause: 'Edward the Black Prince and King John II are the commanders every narrative names, and the war every narrative names is the Hundred Years’ War. The prince led English and Gascon troops. One narrative calls the force Anglo-Gascon and traces a march from Bergerac towards the Loire that could not be crossed. Another has him already campaigning from Bordeaux, with King John breaking off a move against a second English column before turning on the prince. A further narrative starts the raid on 8 August from Aquitaine and has John II dismiss part of his infantry. None of those routes is copied into the cause, because the roads are not the same. What the narratives do share is a French king choosing to catch an English and Gascon army under the Black Prince in western France, and meeting it near Poitiers.',
-      what: 'The calendar day is 19 September 1356 in each narrative, whether the month is written before the numeral or after it. The place-name they share is Poitiers, in western France. Five miles to the south, and a few miles to the southwest, cannot be collapsed into one measurement, so the distance is omitted. Strengths are likewise omitted: one narrative sets about 6,000 Anglo-Gascons against about 14,000 to 16,000 French; another guesses about 35,000 French, or 60,000 in Froissart; a third says the hosts had become similar in size. Those figures contradict one another. The fighting itself is a victory of the Black Prince over King John II. The action is the defeat of John II’s army near Poitiers on 19 September 1356.',
-      consequence: 'Capture of the French king is the consequence all three narratives record. One says King John II was captured with his son Philip and thousands of men-at-arms. Another lists John II and Philip among the prisoners, with lords and knights, and offers a French death-toll the first narrative does not use. The third says the king of France was captured, that a ransom equal to twice a year’s income was asked, and that it was not paid. Philip’s name, the ransom, and every casualty figure fail the comparison and are left out. A treaty later in the war is not the result of this day in more than one of these narratives. The result they share is an English and Gascon victory and the captivity of King John II.',
+      cause: "Poitiers belongs to the Edwardian phase of the Hundred Years’ War, a raid grown into a pitched battle because John II could not let the Black Prince leave Aquitaine unpunished. The chevauchée’s logic was economic: burn, ransom and humiliate, then withdraw. Interception south of the city turned a raid into a fight the smaller army did not have to seek.",
+      what: "Froissart’s huge French total, 60,000, still circulates beside later estimates near 35,000 or 14,000 to 16,000, against roughly 6,000 or 7,000 Anglo-Gascons. The tactical picture is stabler than the arithmetic. Archers and a hedge of dismounted men broke successive French divisions, and the king’s own division was the last to fail. Capture, not death, was the day’s political fact.",
+      consequence: "John’s imprisonment shifted authority onto the Dauphin Charles and fed the constitutional crisis of the later 1350s, through to the treaty that followed. Ransom demands far beyond ready revenue exposed how a battlefield capture could govern a kingdom. English warfare in these years kept proving that a raiding column, well posted, could unseat a larger host.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Poitiers', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-poitiers/', publisher: 'British Battles' },
-    { url: 'https://www.newworldencyclopedia.org/entry/Battle_of_Poitiers', publisher: 'New World Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Poitiers",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-poitiers/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "The Black Prince led English and Gascon men in western France.",
+    what: "On 19 September 1356 they defeated King John near Poitiers.",
+    consequence: "John was captured, and the English held the field.",
+  },
 };
 
 const aljubarrota1385: EraEvent = {
@@ -312,28 +343,39 @@ const aljubarrota1385: EraEvent = {
   fronts: ['iberia'],
   countries: ['Portugal', 'Castile'],
   figures: ['nuno_alvares_pereira', 'john_i_of_castile', 'john_i_of_portugal'],
-  note: 'One account names King John I of Portugal and calls Nuno Álvares Pereira his constable, and it places the fighting at São Jorge between Leiria and Alcobaça. The other calls Aljubarrota a village in the Leiria district and does not name a Portuguese king. Both give 14 August 1385, King John I of Castile, English archers or longbowmen with the Portuguese, Nuno Álvares Pereira, and a victory that secured Portuguese independence. Troop numbers are in only one account.',
+  note: "The Columbia Encyclopedia calls Aljubarrota a village in the Leiria district and names Nuno Álvares Pereira as the Portuguese hero, with English archers decisive against John I of Castile. The battle article adds John I of Portugal, the ground at Calvaria de Cima in Porto de Mós, about 6,600 men against about 31,000, fewer than 1,000 Portuguese casualties against 4,000–5,000 killed and 5,000 more in the aftermath, and Castilian recognition only in the Treaty of Ayllón in 1411.",
   levels: {
     primary: {
-      cause: 'King John I of Castile marched against Portugal, and English archers joined the Portuguese near Leiria, at Aljubarrota.',
-      what: 'On 14 August 1385 the Portuguese and those English archers defeated King John I of Castile at Aljubarrota.',
-      consequence: 'The victory safeguarded Portuguese independence, and Nuno Álvares Pereira was the hero on the Portuguese side.',
+      cause: "John I of Castile marched to crush Portugal, and English archers stood with the Portuguese near Leiria.",
+      what: "On 14 August 1385 those defenders defeated the Castilian king at Aljubarrota.",
+      consequence: "The victory protected Portuguese independence, and Nuno Álvares Pereira was the hero of the day.",
     },
     secondary: {
-      cause: 'King John I of Castile led his army to Aljubarrota, in Portugal. Both accounts name Aljubarrota, near Leiria. English bowmen served with the Portuguese. One account says they were aided by English archers. The other speaks of English allies and lists longbowmen in the Portuguese numbers. A Portuguese king is named only in that second account, so the cause here is the Castilian advance and the English help beside the Portuguese.',
-      what: 'The day both accounts print is 14 August 1385. On that day the Portuguese defeated the forces of King John I of Castile. One account calls him the Spanish king. The other calls the realm he led the Crown of Castile and names Aragonese, French, and Genoese companions that the shorter account does not list. The fighting is also set at São Jorge, between Leiria and Alcobaça, in only one account. What both relate is the Portuguese defeat of John I of Castile at Aljubarrota, with English bowmen on the Portuguese side.',
-      consequence: 'Portugal’s independence was the prize of the victory. One account says the battle assured it. The other says independence was safeguarded and that Castilian hopes of the Portuguese throne were ruled out. Nuno Álvares Pereira is the man both name on the winning side. One calls him the Portuguese hero. The other calls him constable and pairs him with a Portuguese king. The constable’s office and that king are left out of the result. The result they share is a Portuguese victory, independence kept, and Nuno Álvares Pereira as the hero of the day.',
+      cause: "The 1383–85 crisis left the Portuguese crown contested, and John of Aviz had to survive a Castilian invasion that also drew French heavy cavalry and Aragonese support. Nuno Álvares Pereira arrayed the smaller host where the ground favoured waiting men. English longbowmen, only a couple of hundred, stood inside a mix of foot, lances, and crossbows.",
+      what: "Fighting on 14 August took place at Calvaria de Cima, in Porto de Mós, central Portugal, the village name Aljubarrota supplying the label history kept. Castilian numbers, if the larger roll is believed, ran to about thirty-one thousand, with thousands of cavalry, masses of crossbowmen, French knights, and even mortars. The smaller line held. John of Castile’s attack failed.",
+      consequence: "John of Aviz emerged as uncontested king, and the house of Aviz took the crown. In October Pereira struck pre-emptively at Mérida and won again at Valverde. Border brawls lasted until the Castilian John died in 1390. Formal recognition waited for the Treaty of Ayllón, at Segovia, in 1411.",
     },
     university: {
-      cause: 'Two narratives bring King John I of Castile against Portugal and place the collision at Aljubarrota. The shorter one describes a village in the Leiria district of west-central Portugal. The longer one says central Portugal and adds the ground of São Jorge, between Leiria and Alcobaça, so the shared geography is Aljubarrota and Leiria, not the hamlet named in a single narrative. English participation is also shared, though the wording differs: archers in one narrative, allies and longbowmen in the other. Those are the same kind of help, and this cause treats them as English bowmen with the Portuguese. The longer narrative alone names King John I of Portugal at the head of the defence. The cause that remains is Castile’s attack under John I, met by the Portuguese with English bowmen.',
-      what: '14 August 1385 is the date printed in both narratives, one in the order of the month-name before the numeral and the other as the day before the month. The action is a Portuguese victory over the army of King John I of Castile. Companions from Aragon, France, and Genoa, and any count of lances or bowmen, appear in a single narrative and are not repeated as an order of battle. The shorter narrative’s word Spanish, set beside the title King of Castile, is likewise not required for the action. The longer narrative’s constable is a title, not a second event. The action stated here is the day’s defeat of John I of Castile at Aljubarrota by the Portuguese and the English bowmen who fought with them.',
-      consequence: 'Independence is the political result both narratives allow. One says the victory assured Portuguese independence. The other says it was safeguarded, that the crisis of those years ended, and that a new royal house was established. The crisis and the house are not in both narratives, so they stay out of the result. Nuno Álvares Pereira is the shared Portuguese name. Hero is the shorter narrative’s word. Constable, and a pairing with King John I of Portugal, belong only to the longer one. Later border fighting until 1390 is also told once. The result that survives the comparison is narrower: Portugal defeated Castile at Aljubarrota on 14 August 1385, remained independent, and Nuno Álvares Pereira was the man both narratives single out on the winning side.',
+      cause: "Iberian succession crises of the later Middle Ages were dynastic and international at once. A Castilian king who could swallow Portugal would have reshaped the Atlantic fringe of the peninsula. English participation, modest in headcount, imported the archery habit of the northern war into a Lusitanian civil-foreign struggle. Pereira’s reputation as the hero, rather than a royal communiqué, is what shorter references choose to remember, a hint that command on the day was credited to the noble beside the king.",
+      what: "Scale is the unstable variable. A detailed order of battle offers about 6,600 defenders — 4,000 foot, 1,700 lances, 800 crossbowmen, 200 English longbowmen — against about 31,000, including 15,000 foot, 6,000 lances, 8,000 crossbowmen, more than 2,000 French heavy knights, and 15 mortars. Those figures dramatise asymmetry so sharply that they function almost as a morality of the few. They should be read as a late compilation, not as two sealed payrolls. The topography between Leiria’s district and the ridge at Porto de Mós matters more than any single integer.",
+      consequence: "Independence was a political fact before it was a treaty. Five further years of skirmish did not undo the verdict, and the victor could even raid towards Mérida. Casualty talk of fewer than a thousand on the winning side, four to five thousand dead on the other, and five thousand more in the aftermath, if accepted, explains why Castile could still raid and yet not reverse the crown. Only Ayllón in 1411 converted battlefield possession into neighbourly recognition. Aviz kingship dates its security from that August, not from the parchment.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Aljubarrota', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/aljubarrota', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Aljubarrota",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/aljubarrota",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "A neighbouring crown marched in. Bowmen from overseas stood with the smaller realm.",
+    what: "Together they beat the invading monarch beside a village.",
+    consequence: "The smaller realm stayed free. One local captain became its champion.",
+  },
 };
 
 const castillon1453: EraEvent = {
@@ -345,28 +387,39 @@ const castillon1453: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['England', 'France'],
   figures: ['john_talbot', 'jean_bureau', 'charles_vii_of_france'],
-  note: 'One account says the French army was directed by a committee and that Jean Bureau, as ordnance officer, laid out the artillery. The other says Bureau commanded the artillery and, among several French commanders, exerted overall command. Both date the battle 17 July 1453, name John Talbot, Earl of Shrewsbury, record his death and his son’s, and tie the defeat to the loss of English Gascony. One spells the son Lisle and names the man who struck Talbot. The other spells the son L’Isle and does not name that man. One account calls this the first major European battle won by field artillery. Troop numbers differ.',
+  note: "Both the Wikipedia summary and British Battles date the battle to 17 July 1453, record the death of John Talbot, Earl of Shrewsbury, and of his son, and tie the defeat to the end of English Gascony and of the Hundred Years’ War. The son is Viscount Lisle in the Wikipedia order of battle and Lord de L’Isle in British Battles. Strengths differ sharply: about 3,000 Anglo-Gascons and 9,000 French in British Battles, against wider ranges of 5,000 to 10,000 and 7,000 to 9,000, plus a Breton contingent and 300 guns, in the Wikipedia table. French losses are about 100, or a few hundred. British Battles dates Bordeaux’s submission to October 1453 and says the English link had lasted some 300 years.",
   levels: {
     primary: {
-      cause: 'John Talbot, Earl of Shrewsbury, led an Anglo-Gascon army in Gascony against the French, whose artillery Jean Bureau directed.',
-      what: 'On 17 July 1453 the French defeated Talbot at Castillon, and he was killed on the field.',
-      consequence: 'The English lost Gascony, and the battle stands as the close of the Hundred Years’ War.',
+      cause: "John Talbot, Earl of Shrewsbury, led an Anglo-Gascon force against a French camp at Castillon in Gascony, where Jean Bureau had posted his guns.",
+      what: "On 17 July 1453 Talbot attacked that fortified camp, believing the French were slipping away. He was killed on the ground, and the attack failed.",
+      consequence: "The English lost their last field force in Gascony. French victory at Castillon brought the Hundred Years’ War to a close.",
     },
     secondary: {
-      cause: 'The campaign was the last phase of the Hundred Years’ War in Gascony. John Talbot, Earl of Shrewsbury, commanded the Anglo-Gascon army that faced the French at Castillon, on the Dordogne. Jean Bureau is the French officer both accounts connect with the artillery. One says he laid out the camp to make the best use of the guns, while the army itself was directed by a committee. The other says he commanded the artillery and, among several French leaders, held the overall command. Those pictures of command differ, so Bureau stays with the guns.',
-      what: 'The day is 17 July 1453. The place is Castillon, in Gascony, by the Dordogne. Talbot attacked a French position and was defeated. One account says he believed the enemy were retreating. The other describes his death in the rout after his horse was struck by a round of artillery. His son was killed with him. One spells that son Lisle. The other spells him L’Isle. The action both allow is the French defeat of Talbot’s army at Castillon, Talbot’s death, and the death of his son.',
-      consequence: 'England’s hold on Gascony did not survive the defeat. One account says the English lost nearly all their remaining lands in France, especially Gascony, and that the battle is cited as the end of the Hundred Years’ War. The other says the battle ended English dominion over Gascony and brought that war to a close. Bordeaux’s later surrender is told with a day in one account and not as the same sentence in the other. The shared result is the loss of Gascony and the end of the Hundred Years’ War, after Talbot had been killed.',
+      cause: "Bureau had dug his pieces into a fortified camp beside the Dordogne, east of Bordeaux. At dawn on 17 July the earl’s column seized a nearby priory and paused to eat. During the meal a message from the Gascon town, still sympathetic to his side, claimed the enemy was abandoning the works and moving off eastward. He advanced at once with only part of his men, meaning to catch a retreat rather than to storm a prepared position.",
+      what: "The camp was not empty. Entrenched cannon met the advance. The earl and his son died in front of the works. Loss on the winning side stayed comparatively light, and the remainder of the beaten force gave up the struggle the next day. Direction among the victors sat with the gunner-general, with Peter II of Brittany, Jacques de Chabannes and Jean V de Bueil also present.",
+      consequence: "Bordeaux could not be held once the last protecting column was gone, and in October the city submitted to the French king. Gascony ceased to be a dominion of the English crown. The long war of the two kingdoms closed on this riverbank, not in another open ride of the old kind.",
     },
     university: {
-      cause: 'Gascony was the province still at issue between England and France, and Castillon is the town both narratives give for the battle of 17 July 1453. John Talbot, Earl of Shrewsbury, led the Anglo-Gascon side. One narrative has him land near Bordeaux the year before and march to relieve a garrison. The other has King Charles VII turn to Gascony after Normandy, lose Bordeaux, and later face Talbot’s return. Jean Bureau is named with the French guns in both. One calls him an ordnance officer who sited an artillery park, under a command arranged as a committee. The other calls him the artillery general and gives him overall command among several French leaders. Overall command and a committee are not the same arrangement. The cause they still share is Talbot’s Anglo-Gascon army meeting a French army at Castillon whose artillery Bureau directed.',
-      what: 'Both narratives date the defeat to 17 July 1453. Castillon-sur-Dordogne, later called Castillon-la-Bataille, is the town in one. The other places the field in France on the River Dordogne, thirty miles east of Bordeaux. The miles and the later town-name are single wordings, so the place stated here is Castillon, on that river, in the Gascon war. Talbot was killed, and his son died with him. One narrative says the horse was brought down by a cannon shot and that a French archer then killed Talbot with an axe. The other says an artillery round threw the horse and that Talbot was killed on the ground, naming a Frenchman the first narrative does not. The killer’s name stays out. The course that remains is a French victory at Castillon, won with artillery, in which Talbot and his son were killed.',
-      consequence: 'The political result is the loss of English Gascony and the closing of the Hundred Years’ War. One narrative says the English lost nearly all that they still held in France, Gascony above all, a possession of three centuries, and that in hindsight the battle is cited as the period’s end. It also dates a French return to Bordeaux in October. The other says English dominion over Gascony ended and that the war between England and France was brought to a close, and it adds that Talbot was an iconic commander. The October date, the three centuries, and the word iconic are not in both. The result stated here is the one they do share: after Castillon, English rule in Gascony was finished, and the Hundred Years’ War is taken to have ended.',
+      cause: "The earl’s decision is the classic case of a captain acting on a false report of withdrawal. He had not planned an immediate assault after the dawn seizure of the priory. His soldiers were eating when the town’s news arrived, and he then committed a fraction of the host against works organised as a gun position, without waiting for the rest. Whether the master of ordnance was merely a technician or the effective director among several leaders is told differently, but the architecture of the camp was his. Three hundred pieces are credited in one list, enough to make the place an artillery fortress rather than a linear array of the older sort.",
+      what: "The charge ran into entrenched cannon, not into the rear of a marching column. Father and son were killed in the space before the works. Published strengths refuse to settle: the attacking total sits somewhere between about three thousand and as high as ten thousand, the defending total somewhere between seven and nine thousand, with a Breton contingent added in one list. Dead and wounded on the winning side are put at about one hundred, or at a few hundred. The losing side is put near four thousand killed or captured. Those spreads are wide enough that only the shape of the defeat, not a precise butcher’s bill, should be repeated as settled fact.",
+      consequence: "With no field army of the old Anglo-Gascon sort left, English possession of the duchy ended and the Hundred Years’ War is closed at this battle rather than at a later congress. The technical moral travelled further than the province. Guns behind works, laid out by a commander whose authority rested on ordnance, had killed a famous captain who still sought his decision in the open. Practice after the mid-fifteenth century increasingly assumed that such a camp could refuse a chivalric charge. The double death, father beside son, gave that change a memorable pair of victims. Bordeaux’s submission that autumn, and the end of an English dominion some three centuries old, followed because no field army remained to prevent them.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Castillon', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-castillon/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Castillon",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-castillon/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "An island noble brought mixed fighters into the southwest. A specialist ran the cannon.",
+    what: "The cannon side beat him, and he perished where he stood.",
+    consequence: "The southwest slipped from the islanders. People mark this clash as the finish of the long quarrel.",
+  },
 };
 
 const edwardTheBlackPrince: EraFigure = {
@@ -550,28 +603,39 @@ const halidon1333: EraEvent = {
   fronts: ['british_isles'],
   countries: ['England', 'Scotland'],
   figures: ['archibald_douglas'],
-  note: 'One account calls the struggle the Second War of Scottish Independence. The other calls it the Scottish War of Independence and does not use Second. One says Douglas was killed. The other says he was mortally wounded and captured, and calls him Guardian and Lord of Galloway. One lists Edward Balliol among the commanders. The other has him lead a column from Carlisle while Edward III brought the main army. A next-day surrender of Berwick, a claim of early massed longbows, and the troop numbers are each in a single account.',
+  note: "James Ross’s tally, 55 knights, 1,100 men-at-arms, and 13,500 common soldiers, 14,655 in all, sits beside a rounder figure of 15,000 Scots and fewer than 10,000 English. British Battles presents massed longbows as an early English use and ties Berwick’s surrender to 20 July 1333 unless Douglas won. The battle article marks Sir Archibald Douglas as killed and names Edward Balliol beside Edward III. Sumption’s Trial by Battle and Strickland and Hardy’s study of the warbow are among the works cited for the campaign.",
   levels: {
     primary: {
-      cause: 'King Edward III led an English army near Berwick-upon-Tweed, and Sir Archibald Douglas brought a Scottish army to attack him.',
-      what: 'On 19 July 1333 the English heavily defeated Douglas’s Scots at Halidon Hill.',
-      consequence: 'The Scottish attack failed, Douglas died, and Edward III’s army held the field.',
+      cause: "Edward III lay with an English army by Berwick-upon-Tweed, and Sir Archibald Douglas brought the Scots out to attack him.",
+      what: "On 19 July 1333 the English on Halidon Hill heavily defeated the Scottish attack.",
+      consequence: "Douglas’s assault failed, and Edward III’s soldiers remained masters of the hill above the border town.",
     },
     secondary: {
-      cause: 'Edward III, king of England, had an army beside the border town of Berwick-upon-Tweed. Sir Archibald Douglas led a Scottish army up to attack him. One account calls Douglas the Scottish commander and places the hill near that town. The other calls him Guardian and Lord of Galloway, and places the fight to the north of Berwick-upon-Tweed, outside Berwick. The cause they share is Douglas’s attack on the English army of Edward III by that town.',
-      what: 'Both accounts date the battle to 19 July 1333 and call the ground Halidon Hill. The Scots advanced and were heavily defeated. English longbows are in both accounts: one says the arrows caused heavy losses as the Scots came on, and the other speaks of massed longbows. A claim that this was among the first such uses is in only one account, so it is not repeated. Strengths are printed and do not match, so no total is given. The action both describe is Edward III’s defeat of Douglas at Halidon Hill that day.',
-      consequence: 'The English victory was heavy, and the Scottish attack failed. Douglas died. One account says the Scottish commander was killed, with many of the senior nobility. The other says Douglas was mortally wounded and captured, and that the pursuit killed many more. Capture, and a surrender of Berwick on the next day, are not in both accounts, so they are not the result stated here. What remains is the English victory and the death of Douglas.',
+      cause: "Berwick’s garrison was bound to yield on the morrow, 20 July, unless a relieving host won a field that same season. Douglas, Guardian and Lord of Galloway, could not wait the English out. After a long pause in which neither line would move first, his men left high ground, crossed a boggy valley, and climbed towards the defenders.",
+      what: "Massed longbows, among the earliest English uses of that weapon in such density, met the climb. Edward III commanded the host on the ridge. Edward Balliol was present with the invading interest that the campaign was meant to restore. The uphill struggle collapsed into a heavy Scottish rout outside the border port.",
+      consequence: "The town became English, though it would change owners several times until 1482, when English control finally stuck, leaving Berwickshire in Scotland and its old county town outside it. Contemporaries read the day as revenge for Bannockburn. Balliol did homage to Edward III for the Scottish throne.",
     },
     university: {
-      cause: 'The narratives agree that King Edward III commanded the English at Halidon Hill and that Sir Archibald Douglas led the Scots who attacked, on ground by Berwick-upon-Tweed. They do not agree what to call the war. One says the Second War of Scottish Independence and treats the year before as its opening, with Edward Balliol seizing a crown and then being driven out. The other speaks of the Scottish War of Independence, calls Balliol a self-appointed king, and has two English columns, one of them Balliol’s from Carlisle and the main one Edward’s from Newcastle, meet at the siege of Berwick. The cause both narratives allow is Douglas’s decision to attack the army Edward III had outside the town.',
-      what: '19 July 1333 is the date in each narrative, and Halidon Hill is the name of the field. One narrative describes a failed attempt to draw the English off, then an assault on a defensive position, with longbowmen hurting the Scots before the infantry fight, which it calls short, and a collapse into flight. The other describes the Scots’ attack, a decisive English win, and longbows as a weapon of the English army, adding a claim of early massed use that the first narrative does not make. Numbers for either host are unlike, and no number is kept. A mounted pursuit is vivid in one narrative and only implied by the rout in the other, so the pursuit is not the action stated. The action stated is the day’s battle, the English longbows, and the heavy defeat of the Scots under Douglas.',
-      consequence: 'Both narratives end the battle as an English victory and a Scottish disaster. Douglas did not survive it. One narrative says he was killed. The other says he was mortally wounded and then captured, with named earls among the dead or the prisoners. Because the manner differs, this result says that he died, and it does not choose killed on the spot over a mortal wound after capture. A surrender of Berwick on the following day is in one narrative only. Homage paid by Balliol, and any grant of land, are not phrased alike, so they stay out. The consequence they share is narrower: the Scottish attack failed, Edward III’s army won, and Douglas died.',
+      cause: "James Ross’s reading of contemporary records produces a curiously precise Scottish paper strength: 55 knights, 1,100 men-at-arms, and 13,500 common soldiers, 14,655 altogether, plus earls and other great lords. A rounder order of battle speaks of 15,000 northerners against fewer than 10,000 southerners. Neither total is a payroll that can be audited man by man. Both, however, imply that the attackers accepted combat at a disadvantage because a civic deadline, not a chosen killing ground, compelled them.",
+      what: "Tactical memory concentrates on the slope and the bow rather than on a cavalry melee. Men who had waited on a height surrendered that advantage, floundered through wet ground, and met arrow fire as they laboured upward. The Guardian fell in the defeat, a death the campaign narrative marks on its command list. Scholarship on the great warbow, including Strickland and Hardy, and Jonathan Sumption’s opening volume, Trial by Battle, sits behind modern retellings of this afternoon as an early demonstration of massed archery.",
+      consequence: "Politically the ridge decided more than a siege. It propped Edward Balliol’s homage and gave the English king a border fortress, yet the fortress’s later oscillations until 1482 warn against treating 1333 as a permanent ethnic frontier. A stone on the summit, cut with the date, shows how local memory fossilised one July afternoon. The Second War of Scottish Independence had found, at its outset, a pattern of defensive archery that later French campaigns would magnify.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Halidon_Hill', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/scottish-war-of-independence/battle-of-halidon-hill/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Halidon_Hill",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/scottish-war-of-independence/battle-of-halidon-hill/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A young southern monarch stood by a border town. Northern fighters came at him.",
+    what: "His fighters smashed the northern charge on the slope.",
+    consequence: "The northern captain perished. The young monarch kept the slope.",
+  },
 };
 
 const formigny1450: EraEvent = {
@@ -583,28 +647,39 @@ const formigny1450: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['England', 'France'],
   figures: ['thomas_kyriell', 'arthur_de_richemont', 'jean_de_clermont'],
-  note: 'One account calls the French leader Jean de Clermont. The other calls him the Comte de Clermont, son of the Duc de Bourbon. One says the English set out to relieve Caen. The other says Kyriell’s orders were to reinforce Bayeux. Valognes is dated 27 March in one account and 18 April in the other. One has Richemont come from Saint-Lô. The other has him come up on the flank from St Lo. One calls the result French and Breton and speaks of an early use of field guns. The other calls it a French victory. Strengths differ.',
+  note: "British Battles dates the Cherbourg landing to 15 March 1450 and the fall of Valognes to 18 April, a day later than the battle it also dates to 15 April, so that Valognes date cannot stand. It gives Clermont about 3,000 men before Richemont arrived. The Wikipedia summary gives a combined French and Breton strength near 4,200 against about 4,000 to 4,300 English, and it preserves both a contemporary claim of eight dead, cited through David Nicolle, and a later range of 500 to 1,000 killed or wounded. Jean Chartier’s chronicle, illuminated about 1470–1479, is the nearest French narrative. Nicolle treats the Breton cavalry as more decisive than the guns, while allowing that the cannon noise guided Richemont to the fighting.",
   levels: {
     primary: {
-      cause: 'In the Hundred Years’ War, Sir Thomas Kyriell led an English army in Normandy against French forces under Clermont and Arthur de Richemont.',
-      what: 'On 15 April 1450 those French forces defeated Kyriell’s army at Formigny and captured him.',
-      consequence: 'The defeat destroyed the last English army in Normandy, and the French victory at Formigny stood.',
+      cause: "In the closing years of England’s long war with France, King Charles VII was winning Normandy back. Sir Thomas Kyriell sailed from home to stiffen the men holding Bayeux.",
+      what: "On 15 April 1450 French foot soldiers and Breton riders broke Kyriell’s force at Formigny. They seized the English commander, and most of his men were killed or scattered.",
+      consequence: "Normandy then had no large English army left in the open. Towns still flying the English flag could not be rescued by any fresh column.",
     },
     secondary: {
-      cause: 'The Hundred Years’ War was in its late phase, and the fighting had moved into Normandy. Sir Thomas Kyriell commanded the English army. Clermont commanded the French who first stood against him, and Arthur de Richemont, Constable of France, brought a further French force. One account calls that French leader Jean de Clermont. The other calls him the Comte de Clermont, son of the Duc de Bourbon, and does not print the personal name. The shared cause is Kyriell’s English army in Normandy, met by those French commanders.',
-      what: 'Both accounts date the battle to 15 April 1450 and place it at Formigny in Normandy. Kyriell had landed at Cherbourg on 15 March 1450, a day both accounts give, and he had taken Valognes while marching toward Bayeux. He reached Formigny, and the French defeated him there. One account puts the field near Bayeux. The other says he stopped near Formigny on the way toward that town. The action they share is the defeat at Formigny and Kyriell’s capture.',
-      consequence: 'The French victory was decisive. Kyriell was taken. Each account says the defeat destroyed the last English army in Normandy. One adds the word significant, and calls the losers a field army. The other does not. Troop totals differ, and a Breton share in the victory is not in both. The result stated here is the French victory, Kyriell a prisoner, and English Normandy left without that army.',
+      cause: "Portsmouth saw the expedition embark, and Cherbourg received it in March 1450. Orders pointed the column towards the coast road, yet it halted to reduce Valognes before going on. That pause let the Comte de Clermont, eldest son of the Duke of Bourbon, stand with some three thousand soldiers near the shore. Arthur de Richemont, Constable of France, was bringing mounted Bretons in from the west, so the relief met two bodies rather than one.",
+      what: "Clermont’s cannon opened against a prepared line of bills and bows. The report of those pieces carried across country and drew the constable onto the flank. Once the horsemen struck, the defenders left their chosen ground. The position folded, the English leader was taken, and the charge completed a rout the ordnance had only started.",
+      consequence: "Caen, Falaise and Cherbourg thereafter faced siege without hope of a marching rescue. Royal officers could reduce fortress after fortress. English power in the duchy shrank to isolated garrisons, because the instrument that might have linked them had ceased to exist.",
     },
     university: {
-      cause: 'Two narratives of Formigny set the battle late in the Hundred Years’ War, on ground in Normandy, with an English army under Sir Thomas Kyriell. The French officers they both name are Clermont, who met the English in the first part of the fighting, and Arthur de Richemont, constable of France, whose men joined the attack. The narratives do not style Clermont in one way. Jean is the given name in a single narrative. Comte, and son of the Duc de Bourbon, belong to the other. Richemont’s approach is also told twice and not alike: one has him come to Saint-Lô and then on toward the field, and the other has him come up on the English flank after reaching St Lo. The cause is the collision, in Normandy, of Kyriell’s army with the forces of Clermont and Richemont.',
-      what: 'Each narrative dates a landing at Cherbourg to 15 March 1450 and the battle at Formigny to 15 April 1450, and each mentions a halt at Valognes on the way toward Bayeux. The calendar day of the halt is not shared, so it is left out. One narrative has him reach Carentan before turning toward Bayeux and stopping near Formigny on 14 April. The other has the constable at St Lo on 14 April and Kyriell camped that night in the village of Formigny, on the Bayeux road. The 14 April detail is not phrased as one itinerary, so the course stated is shorter. On 15 April the French beat the English at Formigny, and Kyriell was among the captured. That day, that place, and that capture are the action both narratives support.',
-      consequence: 'The French won, and both narratives call the win decisive. Kyriell passed into French hands. His army did not survive as a force: one narrative says the vast majority were killed or captured, and the other says he was captured and the army killed or dispersed. Beyond his person, both say the defeat destroyed the last English army in Normandy. A Breton share in the victory, a claim that the guns were among the first on a European field, the fall of Caen weeks later, and every figure for the dead are each told in a single narrative. They are not the result given here. The result is the French victory at Formigny, the capture of Kyriell, and the end of that English army in Normandy.',
+      cause: "Lancastrian occupation had reached a terminal crisis once the Valois crown exchanged truce-making for a systematic recovery of walled towns. Intercepting a reinforcement bound for the Bessin fitted that design better than any chivalric search for a pitched encounter. Gunpowder already belonged to siegecraft. Whether cannon yet belonged on an open European battlefield is the question this afternoon is always asked to answer. A captain serving the Bourbon heir afterwards insisted his comrades would have suffered irreparable damage had the constable failed to appear, and the bombardment’s sharpest service may have been acoustic: its noise told the distant riders where to come.",
+      what: "Jean Chartier’s chronicle, later illuminated as the Cronicque of the Most Christian Charles the Seventh, remains the near-contemporary French picture, painted up between about 1470 and 1479. Pierre de Brézé engaged with the first line. The mounted reserve decided matters. Robert Vere, Matthew Gough and Henry Norbury could not hold. Modern reckonings place the winning side near four thousand two hundred, cavalry included, against roughly four thousand to four thousand three hundred on the other. Dead and wounded among the victors are estimated between five hundred and one thousand, although a boast recorded by David Nicolle admitted only eight killed. The defeated side is described as suffering the vast majority killed or taken, a formula that matches the political result even where the arithmetic stays soft.",
+      consequence: "Removal of the last significant field force available to the occupiers changed the Norman problem from movement into engineering. Strongholds became a programme of ditches, batteries and starvation rather than a season of linked marches. The wider struggle of the two kingdoms did not stop that April. Gascony still had fighting ahead. What ended was any realistic prospect of restoring the Lancastrian duchy by a battle in open country. Nicolle’s reading, privileging the mounted reserve over the guns, keeps the episode inside a transitional art of war in which cannon could shape a position and horsemen still decided whether it survived.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Formigny', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-formigny/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Formigny",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-formigny/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A knight guided island fighters in a coastal duchy. He faced the local captains.",
+    what: "Those captains crushed his band and seized him.",
+    consequence: "The final island band in that duchy was wiped out. The local triumph remained.",
+  },
 };
 
 const towton1461: EraEvent = {
@@ -861,22 +936,22 @@ const nevillesCross1346: EraEvent = {
   fronts: ["british_isles"],
   countries: ["England", "Scotland"],
   figures: ["david_ii", "ralph_neville", "henry_percy"],
-  note: "One account calls the struggle the Second War of Scottish Independence. The other does not use Second. One says Ralph Neville led the English. The other names him with Henry Percy and the archbishop of York. That archbishop is William Zouche in one account and Walter de la Zouche in the other. One account calls David II the son of Robert the Bruce. Strengths differ. A story that the king was found under a bridge is in one account.",
+  note: "The archbishop of York is William Zouche in the battle article and Walter de la Zouche in the British Battles narrative, which also places the muster at Richmond and a clash at Ferryhill. Strengths are given as 12,000 Scots against 6,000–7,000 English, and elsewhere as about 10,000 against about 6,000. Scottish dead are put at 1,000–3,000, with David II among the prisoners. He was the son of Robert the Bruce.",
   levels: {
     primary: {
-      cause: "King David II led a Scottish army into northern England, and Ralph Neville was among the English commanders who faced him near Durham.",
-      what: "On 17 October 1346 the English defeated David II’s army at Neville’s Cross, and the king of Scots was captured.",
-      consequence: "The Scottish attack failed. David II was a prisoner, and the English army of Ralph Neville held the field near Durham.",
+      cause: "David II led a Scottish invasion into northern England while Ralph Neville stood among the leaders gathered to stop him.",
+      what: "On 17 October 1346 the English destroyed that invasion at Neville’s Cross and took the king of Scots prisoner.",
+      consequence: "Scotland’s attack failed outside Durham. David II remained a captive, and the northern English force held the field.",
     },
     secondary: {
-      cause: "David II, king of Scots, invaded northern England and brought his army to Durham. The English commanders named against him include Ralph Neville. One page says the English army was led by Ralph Neville, Lord Neville. The other names Henry Percy and Ralph Neville together, with the archbishop of York. The archbishop’s personal name is not the same on the two pages, so it is not used here. The cause they share is David’s invasion and the English decision to fight him at Durham.",
-      what: "Both pages date the battle to 17 October 1346 and place it at Durham in the north of England. One page calls the spot Neville’s Cross, half a mile west of the city. The other says Durham. David II’s Scots were defeated. He was captured. One page speaks of the capture of their king. The other speaks of David’s capture and of the loss of several Scottish leaders. Strengths are printed and do not match, so no total is given. The action both describe is the English victory and the capture of David II.",
-      consequence: "The defeat was crushing for the Scots, and their king did not leave the field a free man. Ralph Neville’s side held the ground. One page says most of the Scottish leadership was killed or captured. The other says several military leaders were lost. The wider ransom and a long truce are in a single page, so they are not the result stated here. What remains is the English victory at Durham and David II a prisoner.",
+      cause: "Percy and Neville, commanders of the border, shared the watch with the Archbishop of York, warden of the Eastern March. Spies had already warned them. A northern assembly formed at Richmond in Yorkshire, about four thousand from the border counties, while some three thousand more Yorkshiremen were still marching up from the south of the shire.",
+      what: "The archbishop did not wait. He shifted the array from Richmond to Barnard Castle, formed three divisions, and pushed on towards Durham. On the day itself William Douglas, raiding south of the city with a small party, met two English divisions at Ferryhill and was driven in with heavy loss. Longbowmen were thick in the English ranks, twelve hundred of them raised in Lancashire. Moray was killed and Douglas of Liddesdale taken.",
+      consequence: "David, son of Robert the Bruce, fell into English hands, and other Scottish leaders fell with him. The kingdom he left behind was stripped of its war leadership for years. English losses were light beside a Scottish toll running, in one reckoning, from one thousand to three thousand dead, with many more captured.",
     },
     university: {
-      cause: "Two narratives bring King David II and a Scottish army against a northern English force in the autumn of 1346. They agree the ground was at Durham. They do not agree a single style for the English command. A shorter telling says Ralph Neville, Lord Neville, led the English. A longer list names Henry Percy, Ralph Neville, and the archbishop of York, whose personal name is William on one page and Walter on the other. That personal name is dropped. One telling calls the war a second war of Scottish independence and ties the invasion to a French request. The other does not use the numeral and does not tell that request in the same words. The cause that remains is David’s invasion of the north and the English stand under Neville near Durham.",
-      what: "17 October 1346 is the date in each narrative. Neville’s Cross is the name one narrative gives the hill west of Durham, after an older stone cross. The other is content to say Durham in the north of England. A new cross raised after the victory is in a single narrative and is not the battle. Numbers for either host are unlike, and none is kept. The fighting itself is a Scottish defeat. David II was taken. One narrative later pictures him found beneath a bridge, a detail the other does not share, so the manner of the capture is not stated. The course they support is the day’s battle near Durham, the English victory, and the king of Scots made a prisoner.",
-      consequence: "Both narratives treat the end of the day as a heavy Scottish defeat and the capture of David II. Leadership around him was also lost, though one narrative says most were killed or taken and the other says several leaders were lost, which is why no single verb is forced on every man. Ralph Neville remains the English commander both pages name, with Henry Percy beside him on both. Any ransom, a border truce of many years, and the claim that Scotland was left helpless are each fuller than the shared sentence. They stay out. The consequence kept is the failed invasion, David a captive, and the English holding the field at Durham.",
+      cause: "The October invasion sits on the same campaign spine as Crécy, a reminder that the northern war and the French war were politically coupled even when the English king was not personally on the Wear. David’s plunge south was the act of a sovereign, not a border reiver, and it presumed that a depleted northern shire could be broken before reinforcements matured. Intelligence in Percy’s and Neville’s hands shows the defence was not an improvised posse but a watched frontier with its own officers.",
+      what: "Naming the prelate is a small but real crack in the record. One tradition calls him William Zouche. Another, describing the same office, calls him Walter de la Zouche. The military role is stable even if the baptismal name is not: he mustered men, divided them, and advanced. Paper strengths hover around twelve thousand invaders against six or seven thousand defenders, or about ten thousand against about six thousand. The gap is too narrow to change the story of an outnumbered local victory, and too wide to pretend the rolls are exact.",
+      consequence: "Capture of a king outweighed the ordinary arithmetic of a border fight. John Randolph, Earl of Moray, dead, and William Douglas, Lord of Liddesdale, a prisoner, joined David in a single catastrophe of leadership. Subsequent years of Scottish weakness follow from that decapitation more than from any annexation of territory. The field itself, half a mile west of Durham, remained a local marker. The strategic prize was the person of the king, held while the French war continued.",
     },
   },
   sources: [
@@ -889,6 +964,11 @@ const nevillesCross1346: EraEvent = {
       publisher: "British Battles",
     },
   ],
+  story: {
+    cause: "A northern monarch marched south. Local lords stood ready near a city.",
+    what: "Those lords beat his fighters and seized the monarch himself.",
+    consequence: "The raid collapsed. The seized monarch stayed a captive while the lords kept the ground.",
+  },
 };
 
 const barnet1471: EraEvent = {
@@ -1574,7 +1654,10 @@ export const grunwald1410Place: EraLine = {
     { name: 'Grunwald', lat: 53.4852657, lng: 20.0915287 },
     { name: 'Stębark', lat: 53.4953662, lng: 20.1335477 },
   ],
-  sources: grunwald1410.sources,
+  sources: [
+    { url: 'https://www.medievalists.net/2011/07/the-battle-of-grunwald/', publisher: 'Medievalists.net' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Grunwald', publisher: 'Wikipedia' },
+  ],
 };
 
 export const grunwald1410Links: EraLink[] = [
@@ -1591,7 +1674,11 @@ export const poitiers1356Place: EraLine = {
   mover: 'England',
   summary: 'On 19 September 1356 the Black Prince’s men defeated King John II’s army near Poitiers.',
   waypoints: [{ name: 'Poitiers', lat: 46.5802596, lng: 0.340196 }],
-  sources: poitiers1356.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Poitiers', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-poitiers/', publisher: 'British Battles' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Battle_of_Poitiers', publisher: 'New World Encyclopedia' },
+  ],
 };
 
 export const poitiers1356Links: EraLink[] = [
@@ -1706,34 +1793,39 @@ export const varna1444: EraEvent = {
   fronts: ['balkans'],
   countries: ['Poland', 'Hungary', 'Ottoman Empire'],
   figures: ['wladyslaw_iii', 'john_hunyadi', 'murad_ii'],
-  note: 'One page places the field near Varna in eastern Bulgaria and says the king was reportedly killed and that his body was never recovered. The other says the Janissaries killed him and exhibited his head, and that Hunyadi narrowly escaped. The day, the place-name Varna, the defeat, and the king’s death are shared. The title king of Hungary is in one life.',
+  note: "The battle article dates Varna to 10 November 1444 near Varna in eastern Bulgaria, names Murad II, King Władysław III of Poland and Hungary, and John Hunyadi, and says neither the king’s head nor his body was ever found. Encyclopaedia Britannica dates a Turkish victory over a Hungarian force to 10 November 1444 and says the king was killed and his head displayed on a pike. The death is used. The pike is not stated as fact.",
   levels: {
     primary: {
-      cause: 'A crusading army under King Władysław III and John Hunyadi marched against the Ottomans and met them at Varna.',
-      what: 'On 10 November 1444 Sultan Murad II’s army defeated the crusaders at Varna, and King Władysław was killed.',
-      consequence: 'The crusade broke up in the defeat, and the Ottoman victory ended the campaign.',
+      cause: "A crusading army under King Władysław III of Poland and Hungary, with John Hunyadi, marched against the Ottomans and met them at Varna.",
+      what: "On 10 November 1444 Sultan Murad II’s army defeated the crusaders at Varna.",
+      consequence: "Władysław was killed. The campaign broke up, and the Ottoman victory stood.",
     },
     secondary: {
-      cause: 'John Hunyadi had already led Christian troops against the Ottoman frontier, and King Władysław III of Poland stood with that war. In 1444 the host advanced toward the Black Sea and came to Varna. Murad II was the sultan whose power that march was meant to challenge. The meeting was the last pitched action of a crusade aimed at stopping a further Ottoman push into the Balkans. The pages agree on the king, on Hunyadi, on the sultan, and on Varna as the place the armies clashed.',
-      what: 'The battle was fought on 10 November 1444. Hunyadi commanded the Christian side. Murad’s Ottomans won. The king, who had left the direction of the army to Hunyadi, then led a charge of his own guards against the sultan’s household troops and was killed. The death threw the Christian ranks into disorder, and they were routed. One page says the field was near Varna in eastern Bulgaria. The other says the army reached Varna and names the Battle of Varna. The dated defeat, the place, and the king’s death are the report they share.',
-      consequence: 'The crusade did not survive the day. Władysław’s death left the Christian host without its king, and the Ottoman army kept the field. Hunyadi escaped the rout, a detail given in one life and not repeated as a shared claim about the battle’s public result. What both narratives leave in place is an Ottoman victory at Varna on 10 November 1444, the failure of that crusade, and a king who did not leave the field alive.',
+      cause: "Pope Eugene IV had called a crusade after Murad II renewed Ottoman pressure in the Balkans. Hunyadi won earlier fights, then a truce was sworn. The Christian princes broke it in 1444, counting on galleys to stop Murad recrossing from Anatolia. The blockade failed.",
+      what: "Near Varna, on the Black Sea, the crusaders faced a larger Ottoman host on 10 November 1444. Władysław charged the centre against advice, trying to reach the sultan. Elite guards threw the charge back and the king was killed. Hunyadi could not hold the field.",
+      consequence: "The Crusade of Varna ended on that shore. Poland lacked a king for years afterwards. Ottoman control of the Balkans was confirmed, and the road toward Constantinople lay clearer than it had before the battle.",
     },
     university: {
-      cause: 'The campaign that ended at Varna was preached and fought as a crusade against further Ottoman advance. John Hunyadi, already known for earlier marches in the Balkans, held the practical command of the Christian soldiers. Władysław III, king of Poland, was the royal head of the host, and one page also calls him king of Hungary. In 1444 the army moved to the Black Sea coast and arrived at Varna. Sultan Murad II was the Ottoman ruler on the other side. A story of a broken truce, told at length in a single life, is not required for the cause. The cause the pages share is a crusader host under that king and that general, brought to Varna to fight Murad’s army.',
-      what: '10 November 1444 is the day both narratives give. The place is Varna, which one page sets in present-day eastern Bulgaria and the other reaches by a march to the Black Sea. Murad’s troops defeated the crusaders. Hunyadi had been conducting the battle. The king then put himself at the head of a charge against the sultan’s guards and was cut down. One narrative says the Janissaries killed him and showed his head. Another says he was reportedly killed in that charge and that the body was never found, so the death is also called presumed. The manner and the missing body stay in the margin. The action both support is the Ottoman victory at Varna that day, with the king dead on the field.',
-      consequence: 'Defeat ended the Crusade of Varna. The Christian army was scattered after the king fell, and the Ottoman side remained in possession of the ground. Later offices held by Hunyadi, including a governorship of Hungary, belong to the years after this battle and are not the result of the day itself. Nor is any count of the dead. The political result these pages can bear together is the failure of the crusade at Varna on 10 November 1444, an Ottoman victory under Murad II, and the death of Władysław III in that defeat.',
+      cause: "Varna closed the last large papal attempt to break Ottoman Europe before 1453. The campaign’s diplomacy was already compromised: a truce sworn on the Gospels was set aside as void because it had been made with a non-Christian ruler, a casuistry associated with Cardinal Cesarini. Venetian and papal ships were supposed to seal the straits. They did not, and Murad returned with the army the plan had hoped to isolate.",
+      what: "The fighting on 10 November turned when the king left the defensive line Hunyadi had formed and rode at the Ottoman centre. Guards around Murad stopped him. Ottoman court memory has the royal head raised on a pike. A report from the Christian side says neither head nor body was ever found. Both traditions agree that Władysław died in the charge and that the crusader host then collapsed.",
+      consequence: "Without the Jagiellon king, Poland waited three years for a successor, and Hungary’s defence passed more fully to Hunyadi, who won at Belgrade in 1456 and died soon after. Ottoman narrative treated Varna as the end of a dangerous coalition. The fall of Constantinople nine years later sits in that shadow, even though the 1444 battle did not itself take the city.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Battle_of_Varna',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Varna",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://www.newworldencyclopedia.org/entry/John_Hunyadi',
-      publisher: 'New World Encyclopedia',
+      url: "https://web.archive.org/web/2020/https://www.britannica.com/event/Battle-of-Varna",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "King Władysław and John Hunyadi led a crusade to the coast.",
+    what: "On 10 November 1444 Murad’s army defeated them at Varna.",
+    consequence: "The king was killed, and the crusade ended in defeat.",
+  },
 };
 
 export const johnHunyadi: EraFigure = {
@@ -1849,36 +1941,41 @@ export const mohi1241: EraEvent = {
   fronts: ['eastern_europe'],
   countries: ['Hungary', 'Mongol Empire'],
   figures: [],
-  note: 'One page dates the fight to 11 April 1241, keeps the crossings of the Sajó river and the destruction of the royal army at Muhi, and follows the hunt for the king through Pest, Esztergom and the island fortress of Trogir. The other says he was routed on the banks of the Sajó River in 1241 by Mongols under Batu Khan and fled to Dalmatia, and that the invasions left three-quarters of Hungary in ruins. The year, the river, the routed royal army and the king’s flight are shared.',
+  note: "The battle summary places Muhi, then Mohi, southwest of the Sajó, names Batu Khan against Béla IV, and calls the destruction of the royal army a costly Mongol victory in 1241. Gernet is cited for firearms there; D’Ohsson allows catapults and ballistae, while Chinese notices mention fire-catapults. Béla’s life records the Battle of Mohi, his reign from 1235 to 1270, and a second Mongol invasion turned back in 1261. No sentence in this pair prints a day in April.",
   mapNote:
     'Muhi marks the field on the Sajó, where Béla IV’s army was destroyed in April 1241. The march continues to Esztergom. Pest, on the same pursuit, is not drawn here.',
   levels: {
     primary: {
-      cause: 'In the spring of 1241 a Mongol army under Batu Khan pushed through the mountain passes into Hungary, and King Béla IV called out the royal host to keep them away from the Danube.',
-      what: 'On 11 April 1241 the Mongols forced the crossings of the Sajó river and destroyed the royal army at Muhi, near the village that gives the battle its name.',
-      consequence:
-        'Béla rode southwest towards the Adriatic, while Pest was taken and burnt and Esztergom was attacked during the hunt for the king.',
+      cause: "Batu Khan led the Mongols into Hungary, and King Béla IV called out his royal army to hold the kingdom.",
+      what: "In 1241 the Mongols destroyed that army at Muhi, also called Mohi, southwest of the Sajó river.",
+      consequence: "Hungary’s defeat shifted power in eastern Europe, and the heavy Mongol losses helped bring their campaign to a halt.",
     },
     secondary: {
-      cause: 'The Mongol sweep westward had already broken the defences of the Rus’ principalities, and it arrived in Hungary through several passes in the Carpathians at once. Béla had counted on the river lines and on the western allies arriving in time; earlier warnings from Mongol envoys had been dismissed, and the royal army gathered slowly and in parts. Batu Khan wanted the Hungarian host brought to battle before it could shelter behind the Danube fortifications, and Subutai pressed for the same outcome.',
-      what: 'The fighting began at the bridge over the Sajó, where Hungarian guards were overwhelmed before the main camp could form up properly. Mongol columns crossed upstream and downstream in the early hours, set fire to the outskirts, and worked round the Hungarians’ wagon defences. The battle ran from the morning into the afternoon, and the royal army was cut up in the ground between the river and the woods. Both accounts keep the same day and the same river, and the shorter one adds that the kingdom was left without a functioning government for about a year.',
-      consequence:
-        'With the host destroyed, the Mongols took and burnt Pest, struck at Esztergom, and hunted the king through the country; the citadel above Esztergom held out because a long siege would have slowed the pursuit. Béla went southwest to the Adriatic and sheltered on the island fortress of Trogir, having earlier been detained by Duke Frederick of Austria. Mongol occupation covered the great plain, the northern Carpathian slopes and Transylvania until the withdrawal of 1242, and the rebuilding of stone castles that followed reshaped Hungarian kingship for generations.',
+      cause: "The Mongol Empire under Batu Khan was pushing its frontier into Europe. The Kingdom of Hungary, ruled by Béla IV of the Árpád house, stood on that road and tried to keep the invaders off its own lands. Béla had been king since 1235. The ground where he chose to fight was the town of Muhi, then known as Mohi, lying southwest of the Sajó in present-day Hungary.",
+      what: "The royal host was destroyed. Mongol victory came at a heavy cost, heavy enough that the price is linked to the decision to stop the campaign rather than march on without limit. This was not a skirmish on a border track. It broke the field army of the Hungarian crown and left the balance of power in the east visibly changed.",
+      consequence: "Béla survived the reign: he died on 3 May 1270, and in 1261 he turned back a second Mongol invasion of Hungary. He also had to resist a new Bohemian empire of the Přemyslids, built on former Babenberg lands and pressing towards his own frontier. Mohi was therefore a disaster that did not end the kingdom, and a Mongol triumph that did not become a lasting occupation.",
     },
     university: {
-      cause: 'Historians read the campaign of 1241 as the closing movement of the Mongol advance into the western steppe, opened by the destruction of the Rus’ towns and continued through the Carpathian passes into the Hungarian plain. Béla IV inherited a kingdom whose royal castle network was still thin, whose barons served in their own county contingents, and whose king had alienated some of them while banking on the Danube line and on promised western help. The two accounts used here agree that the invasion was a coordinated operation under Batu Khan with Subutai directing the tactical plan, and both present the Hungarian host as slow to assemble and divided over whether to fight openly or shelter behind the rivers. The strength of the two hosts is left out of the telling, since figures offered in modern work differ widely.',
-      what: 'The battle itself has been reconstructed from the Hungarian and Persian narrations and from the shorter summaries that repeat them: a night attack on the bridgehead over the Sajó, a crossing further along the river by fresh columns, then a hard fight inside the camp and its wagon defences during the morning and afternoon of 11 April 1241. The Mongols’ use of screened crossings, signaling, and incendiary devices is described in terms that later writers have read as some of the earliest European evidence for gunpowder weapons, a reading that remains disputed and is not carried into the plain summary. The ground around Muhi, once identified with the river crossing, gives the engagement its name, and the shorter account compresses the whole episode into the rout on the banks of the Sajó and the flight of the king.',
-      consequence:
-        'The consequences were administrative as much as military. The royal army ceased to exist, the king’s course took him through Austria, where Duke Frederick arrested him and extorted a ransom and three western counties, and then to the Dalmatian coast and the island fortress of Trogir until the Mongols withdrew in 1242 after the death of Ögedei Khan. Esztergom was stormed and much of its population killed, yet its citadel resisted because the Mongols preferred pursuit to siege work, and the towns of the plain, Pest above all, were burnt. Béla’s later settlement with his barons, the flood of castle building, and the privileges granted to towns all follow from the collapse of 1241, and the longer account sums up the damage by saying that the invasions left three-quarters of the kingdom in ruins.',
+      cause: "Two ways of explaining the Mongol method at Muhi sit side by side, and they change what kind of battle this was. Jacques Gernet’s history of Chinese civilisation is cited for the claim that gunpowder and firearms were used in Europe as early as 1241 on this Hungarian field. D’Ohsson’s European version allows the Mongols catapults and ballistae only. Chinese notices, by contrast, speak of pao and fire-catapults. A further Chinese report of fire weapons is tied to a later attack on Strigonium, where refugees had fled, not to the hour of the river fight itself. The weapon question is therefore open, and it should not be folded into a single story of novel guns deciding the day.",
+      what: "What the political narratives do agree on is the destruction of Béla’s royal army and a Mongol success bought at severe loss. That cost is given a strategic job: it contributed to halting the campaign. No reliable head-count of either host appears, so the severity has to be read from the outcome and from the decision to stop, not from a table of dead. Placing the town southwest of the Sajó fixes the geography more firmly than any engine of war. Batu’s aim was expansion into Europe; Béla’s was the defence of a kingdom that still had a king after the host was gone.",
+      consequence: "The longer life of the king stops a simple tale of national extinction. Béla held the crown from 1235 until 1270, turned a second invasion in 1261, and spent the same decades watching the Přemyslids absorb Babenberg Austria and lean on Hungary. Mohi remains the turning point in the eastern balance, because the royal field army had been wiped out and the Mongols had reached deep into the kingdom. It is equally a battle after which the winners paused and the loser kept his throne, rebuilt enough to fight them again, and faced a second, different empire on his western marches.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mohi', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Bela-IV',
-      publisher: 'Britannica',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Mohi",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2020/https://www.britannica.com/biography/Bela-IV",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "When the snows melted, steppe riders crossed high gaps. The royal leader summoned his men.",
+    what: "They broke across the water and smashed the royal men.",
+    consequence: "The royal leader fled toward the sunset sea. Towns behind him were burned during the chase.",
+  },
 };
 
 export const mohi1241Place: EraLine = {
@@ -1947,6 +2044,11 @@ export const legnica1241: EraEvent = {
       publisher: 'Britannica',
     },
   ],
+  story: {
+    cause: "Riders raced across a border land, so a local prince gathered men.",
+    what: "The riders beat his men, slew him, and showed his skull.",
+    consequence: "That border land stood bare. Soon those riders smashed another realm.",
+  },
 };
 
 export const legnica1241Place: EraLine = {
@@ -1987,29 +2089,44 @@ export const nicopolis1396: EraEvent = {
   fronts: ['eastern_europe'],
   countries: ['Hungary', 'Ottoman Empire'],
   figures: [],
-  note: "Both accounts give 25 September 1396 and place the fight at the Danube fortress of Nicopolis in modern Bulgaria. The Serbian contingent, the loss figures, and the prisoner count come from one telling only and are named as such in the longer tellings; the Venetian fleet and the end of the Bulgarian tsardom belong to the longer narrative and are kept out of the shorter ones.",
+  note: "The date is 25 September 1396 at the Danube fortress of Nicopolis in Bulgaria. Sigismund escaped and Bayezid executed most prisoners. A published tally gives crusader losses as most of 12,000 to 15,000 dead or captured, and Ottoman losses as considerable out of 25,000. Venetian ships and the end of the Second Bulgarian Empire are recorded beside the battle, and the crusade of Varna in 1443 is the next great effort.",
   mapNote: "The Danube fortress of Nicopolis in Bulgaria, where the last great crusade of the Middle Ages was destroyed by Bayezid I on 25 September 1396; the point sits on the modern town.",
   levels: {
     primary: {
-      cause: "The Ottoman sultan had taken most of the Balkans and was pressing down the Danube, and the king of Hungary asked the west for help.",
-      what: "On 25 September 1396 the crusading army of French knights and Hungarians left the siege of the Danube fortress of Nicopolis and attacked the relieving army of sultan Bayezid, and was destroyed.",
-      consequence: "The crusade ended in a rout, most of the prisoners were killed, and no great Christian army came against the Ottomans in the Balkans again for fifty years.",
+      cause: "After Kosovo in 1389 Bayezid I held much of south-eastern Europe, and Pope Boniface IX’s appeal in 1394 drew French, Burgundian, and Magyar nobles under Sigismund toward the lower river.",
+      what: "On 25 September 1396 the western host abandoned the blockade of Nicopolis in Bulgaria, and the French vanguard’s rush at Bayezid’s relieving host was shattered.",
+      consequence: "The international effort to stop Turkish expansion into the peninsula and central Europe failed. Sigismund was among the few who got away, and Bayezid ordered most prisoners killed.",
     },
     secondary: {
-      cause: "Bayezid I, called the Thunderbolt for the speed of his marches, had taken most of the Balkans after 1389 and was reducing the lands along the Danube; the last Bulgarian towns fell under his control one after another. Pope Boniface IX called for help in 1394, and nobles from France, Burgundy, Hungary, Bohemia, Croatia and the German lands answered, with the Hospitallers and contingents from Wallachia and Transylvania, to relieve the fortress of Nicopolis.",
-      what: "The crusaders reached Nicopolis in late summer without the means to storm it and sat down before the town. Word came that Bayezid was near with a great army, and the council of war was overruled by the French knights, who insisted on leading the attack. Their first charge drove in the Ottoman front line, but the sultan brought up his reserves and a body of Serbian heavy horse struck the flank while Ottoman light cavalry rode around the Hungarian wing; separated from their support, the French were destroyed, and Sigismund escaped the field.",
-      consequence: "Bayezid had most of his prisoners put to death after the fight, a decision the accounts treat as deliberate rather than hot-blooded. Losses were heavy on either side, but the crusading army ceased to exist, and Sigismund spent the following years rebuilding Hungary’s defences rather than returning to the attack. The defeat closed off large-scale western intervention in the Balkans until the middle of the next century.",
+      cause: "The Thunderbolt’s swift marches after Kosovo alarmed the Latin west. Boniface IX preached, and contingents from France, Burgundy, Hungary, Bohemia, Croatia, Germany, and the Hospitallers gathered under the Hungarian crown. From the start, quarrels of precedence meant many leading officers would not accept that crown’s orders.",
+      what: "The host reached the Danubian fortress late in the summer, poorly equipped for a storm, and sat before it for weeks. When scouts learned the sultan was only hours away, counsel collapsed into haste. The French insisted on leading the charge without a clear view of the enemy strength, and the allied line did not move as one body.",
+      consequence: "The day ended in destruction for the Christian knights. Sigismund escaped. Afterwards the sultan had most of his prisoners put to death. A printed tally counts Ottoman losses as considerable out of 25,000 and crusader losses as most of 12,000 to 15,000 dead or captured. Massive joint expeditions against the Ottoman advance in the Balkans did not resume.",
     },
     university: {
-      cause: "Nicopolis is a quarrel of two military cultures before it is a battle. The western host carried the tactics of the Hundred Years’ War into the Balkans: mounted men-at-arms seeking a decisive shock, and a command that broke down into disputes of precedence as soon as an Hungarian king tried to direct it. Bayezid commanded a household army that could march fast and fight the same day, and he could count on the heavy cavalry of his Serbian vassals. The local politics gave the crusade a purpose the French contingent never shared: the Bulgarian lands, Vidin’s vassal status, and the fallen tsardom were the reasons Sigismund wanted the Danube line restored.",
-      what: "The ground is well enough described: the crusaders held the rising above the town, the Ottomans came onto the plain in front of it, and the first French charge broke the Ottoman advance line before the reserves and the Serbian flank restored the fighting. The figures are hopeless as they stand, running to twenty-five thousand dead on the Ottoman side and twelve thousand on the crusader side in one account, with other tallies that differ by half, so modern work attends to the shape of the fight rather than the totals. The treatment of the prisoners is the point on which the accounts are least kind.",
-      consequence: "The battle settled the Ottoman conquest of the Balkans for the rest of the century and made the sultanate’s system of vassalage the governing fact of the region; the Bulgarians lost their last prospect of restoration, and Wallachia’s frontier politics were reset. The western failure had a military afterlife as well: the dispute over who led the charge was read as a lesson in unity of command, the ransoms of the captured counts drained France of money and attention, and Sigismund was left to build a Danube defence alone. The killing of the prisoners ended the working assumption that a beaten host would be ransomed.",
+      cause: "Nicopolis belongs to the Ottoman consolidation of the Balkans after Kosovo in 1389 and to a papal appeal of 1394 that still imagined a general Christian host. Bayezid I was famed for speed of movement. The host was composite: French and Burgundian above all, beside Hungarians, Bohemians, Croatians, Germans, and Hospitallers, commanded in name by Sigismund and pulled apart by rank. Venetian ships are also named among the helpers, and the defeat is tied to the end of the Second Bulgarian Empire, claims that widen the story past the fortress itself.",
+      what: "The day is 25 September 1396, at the Danube fortress of Nicopolis in Bulgaria. The crusaders abandoned an unfinished siege, and a French charge against Bayezid’s relieving army ended in rout. The knights were ill equipped to take the fortress by assault, learned late that the sultan was close, and let precedence dictate the order of attack. Johann Schiltberger, a German follower who saw the battle, stands among witnesses whose versions diverge after the first charge. The charge and the destruction are the firm core.",
+      consequence: "The political result is the collapse of a large international effort to halt Ottoman expansion into the Balkans and central Europe. Sigismund escaped, and most prisoners were executed. Figures of loss are a published tally, not a payroll: most of a crusader host numbered at 12,000 to 15,000, and considerable Ottoman dead out of 25,000. The next great effort of this kind was the crusade of Varna in 1443, about half a century later. That gap is why the defeat is remembered as closing a generation of joint expeditions.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nicopolis', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/event/Battle-of-Nicopolis', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Nicopolis",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2024/https://www.britannica.com/event/Battle-of-Nicopolis",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://web.archive.org/web/2024/https://www.britannica.com/event/Battle-of-Nicopolis",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "The Ottoman sultan had seized most of the Balkans. Hungary’s king begged the west for knights.",
+    what: "Those knights left a Danube fort and charged the sultan. His soldiers destroyed the attack.",
+    consequence: "The crusade collapsed into a rout. Most of the captives were put to death.",
+  },
 };
 
 export const nicopolis1396Place: EraLine = {
@@ -2072,6 +2189,11 @@ export const kosovo1389: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Battle_of_Kosovo", publisher: "Wikipedia" },
     { url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Murad-I", publisher: "Britannica" },
   ],
+  story: {
+    cause: "An eastern ruler had grabbed several places. He confronted a local leader on open ground.",
+    what: "The local rush smashed one wing. The other side folded soon after.",
+    consequence: "Each host was wrecked. Later chiefs had to obey. One son was the only successor.",
+  },
 };
 
 export const kosovo1389Place: EraLine = {
@@ -2155,6 +2277,11 @@ const sluys1340: EraEvent = {
       publisher: 'British Battles',
     },
   ],
+  story: {
+    cause: "English King Edward III sailed warships toward Sluys harbour. French admirals Quiéret and Béhuchet blocked the waters.",
+    what: "English mariners shattered the French vessels on 24 June 1340. Fierce combat filled Sluys harbour.",
+    consequence: "England won complete naval control. Victors hanged captured French commander Nicolas Béhuchet afterward.",
+  },
 };
 
 const shrewsbury1403: EraEvent = {
@@ -2195,6 +2322,11 @@ const shrewsbury1403: EraEvent = {
       publisher: 'British Battles',
     },
   ],
+  story: {
+    cause: "Hotspur launched an armed revolt against England’s monarch. Insurgent fighters gathered outside Shrewsbury to confront royal troops.",
+    what: "Royal soldiers beat Hotspur’s forces on 21 July 1403. An arrow struck and killed Hotspur.",
+    consequence: "Hotspur’s rebellion collapsed upon his death. King Henry IV securely kept England’s crown.",
+  },
 };
 
 const bauge1421: EraEvent = {
@@ -2235,6 +2367,11 @@ const bauge1421: EraEvent = {
       publisher: 'British Battles',
     },
   ],
+  story: {
+    cause: "Clarence commanded English soldiers on campaign in France. Allied French and Scottish warriors marched out under Buchan.",
+    what: "Franco-Scottish troops routed Clarence’s soldiers at Baugé on 22 March 1421. Clarence died fighting.",
+    consequence: "England suffered a painful Hundred Years’ War setback. Losing Clarence shook English morale.",
+  },
 };
 
 const huguesQuieret: EraFigure = {
@@ -2552,6 +2689,11 @@ const verneuil1424: EraEvent = {
       publisher: 'British Battles',
     },
   ],
+  story: {
+    cause: "Bedford guided English troops across French soil. Combined French and Scottish regiments opposed him under Douglas and Buchan.",
+    what: "Bedford’s soldiers crushed their opponents at Verneuil on 17 August 1424. Both Scottish earls perished.",
+    consequence: "Verneuil wiped out Scotland’s fighting force in France. Bedford’s English troops dominated the battlefield.",
+  },
 };
 
 const patay1429: EraEvent = {
@@ -2592,6 +2734,11 @@ const patay1429: EraEvent = {
       publisher: 'British Battles',
     },
   ],
+  story: {
+    cause: "Following Orléans’s rescue, the Duke of Alençon attacked Loire strongholds. French troops targeted English garrisons.",
+    what: "French scouts crushed English defenders outside Patay. Troops seized Lord Talbot alive on 18 June 1429.",
+    consequence: "Fastolf’s surviving soldiers fled the battlefield. French forces controlled the area north of Orléans.",
+  },
 };
 
 const orleans1429: EraEvent = {
@@ -2632,6 +2779,11 @@ const orleans1429: EraEvent = {
       publisher: 'British Battles',
     },
   ],
+  story: {
+    cause: "Enemy soldiers surrounded a vital river town. Inside, royal defenders waited for rescue.",
+    what: "Young Joan rode from Blois with fresh helpers. Soon, the attackers packed up and marched away.",
+    consequence: "The town stayed free. Cheers rang out because the invaders could not break inside.",
+  },
 };
 
 const dukeOfBedford: EraFigure = {
@@ -2997,6 +3149,11 @@ const auray1364: EraEvent = {
       publisher: "British Battles",
     },
   ],
+  story: {
+    cause: "Rivals fought over Brittany’s rulership. John de Montfort and English allies surrounded Auray.",
+    what: "Combat raged beyond Auray’s walls on 29 September 1364. Victors overwhelmed Charles of Blois, who fell dead.",
+    consequence: "Montfort’s coalition dominated Brittany’s battlefield. Soldiers also captured famous knight Bertrand du Guesclin.",
+  },
 };
 
 const najera1367: EraEvent = {
@@ -3037,6 +3194,11 @@ const najera1367: EraEvent = {
       publisher: "British Battles",
     },
   ],
+  story: {
+    cause: "Castile’s throne sparked bitter conflict between two half-brothers. England’s heir led warriors south to defend King Peter.",
+    what: "Crossing the Ebro, English troops crushed Henry’s men. They triumphed at Nájera on 3 April 1367.",
+    consequence: "Henry fled safely despite his Nájera loss. King Peter failed to capture his rival half-brother.",
+  },
 };
 
 const cravant1423: EraEvent = {
@@ -3077,6 +3239,11 @@ const cravant1423: EraEvent = {
       publisher: "British Battles",
     },
   ],
+  story: {
+    cause: "Franco-Scottish troops besieged Cravant. The Earl of Salisbury marched English and Burgundian rescuers from Auxerre.",
+    what: "Allied fighters smashed the besiegers beside the River Yonne. Victory came on 31 July 1423.",
+    consequence: "Allied defenders kept control of Cravant. Enemy commander Darnley became a prisoner and suffered a blinded eye.",
+  },
 };
 
 const henryOfTrastamara: EraFigure = {
@@ -3374,6 +3541,11 @@ const homildon1402: EraEvent = {
       publisher: 'British Battles',
     },
   ],
+  story: {
+    cause: "Scottish warriors plundered northern England during 1402. As Douglas’s men marched homeward, defenders blocked their path.",
+    what: "Henry Hotspur and Northumberland’s earl crushed the Scots near Wooler. Soldiers captured wounded Douglas alive.",
+    consequence: "Douglas suffered five wounds and lost one eye. England imprisoned the Scottish raid’s commander.",
+  },
 };
 
 const earlOfNorthumberland1402: EraFigure = {
@@ -3452,6 +3624,11 @@ const otterburn1388: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Otterburn', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-otterburn/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Earl James of Douglas raided Northumberland in August 1388. Henry Hotspur marched from Newcastle to intercept him.",
+    what: "Rival troops clashed at Otterburn. Douglas died in combat, while wounded Hotspur became a prisoner.",
+    consequence: "Despite losing Douglas, Scottish warriors kept the field. England’s commander left Otterburn as a captive.",
+  },
 };
 
 const northampton1460: EraEvent = {
@@ -3746,6 +3923,11 @@ const boroughbridge1322: EraEvent = {
       publisher: 'History of War',
     },
   ],
+  story: {
+    cause: "Rebel barons under the Earl of Lancaster marched north. Royalist commander Andrew Harclay blocked them at Boroughbridge.",
+    what: "Harclay’s troops beat Lancaster’s rebels on 16 March 1322. Victors executed the captured earl soon afterward.",
+    consequence: "Lancaster’s uprising against King Edward II collapsed. Boroughbridge crushed the barons’ northern rebellion.",
+  },
 };
 
 const andrewHarclay: EraFigure = {
@@ -3834,6 +4016,11 @@ const sempach1386: EraEvent = {
       publisher: 'History of War',
     },
   ],
+  story: {
+    cause: "Austrian Duke Leopold marched troops into Swiss territory. Both sides confronted each other outside Sempach.",
+    what: "Swiss fighters routed Austrian soldiers on 9 July 1386. Duke Leopold perished during the battle.",
+    consequence: "Victorious Swiss troops controlled the ground. Leaderless Austrian survivors retreated without their fallen duke.",
+  },
 };
 
 const leopoldIii: EraFigure = {
@@ -3898,6 +4085,11 @@ const dupplin1332: EraEvent = {
       publisher: 'British Battles',
     },
   ],
+  story: {
+    cause: "Backed by England, Edward Balliol marched from Dunfermline toward Perth. Scotland’s Earl of Mar assembled defenders.",
+    what: "Invaders crushed the defenders below Perth in August 1332. Scotland’s commanding nobleman perished in the clash.",
+    consequence: "With Mar slain, Scottish resistance crumbled. Edward Balliol’s invading force controlled the region.",
+  },
 };
 
 const edwardBalliol: EraFigure = {

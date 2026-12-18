@@ -226,35 +226,37 @@ const tours: EraEvent = {
   figures: ['charles_martel', 'abd_al_rahman', 'odo_the_great'],
   levels: {
     primary: {
-      cause:
-        'In October 732 an Umayyad army under its governor, Abd al-Rahman al-Ghafiqi, met Charles Martel’s Frankish and Aquitanian force between Tours and Poitiers.',
-      what:
-        'The battle was fought that October in western France. Odo the Great is named with the Aquitanian side, and Charles Martel led the Frankish side.',
-      consequence:
-        'The Frankish side won. The Umayyad commander was killed, and the Umayyad army retreated.',
+      cause: "In October 732 an Umayyad army moving through western Francia met Charles Martel between the towns of Tours and Poitiers.",
+      what: "Charles and Duke Odo led Frankish and Aquitanian men in the Duchy of Aquitaine. Their side won the battle, and the invasion of that autumn failed.",
+      consequence: "The Umayyad army drew off. No later attack of the same size reached so far into western Europe, and Charles’s power among the Franks was strengthened.",
     },
     secondary: {
-      cause:
-        'Two records place the meeting in October 732, between the towns of Tours and Poitiers, in western France. Abd al-Rahman al-Ghafiqi commanded the Umayyad army. A Frankish and Aquitanian coalition faced him. Charles Martel is the Frankish leader both records give. Odo the Great is the Aquitanian name both attach to the fight: one calls him duke of Aquitaine, and the other says that duchy stood under him. A numbered day inside October is printed once, so only the month and the year are used.',
-      what:
-        'The fighting is the Battle of Tours, tied also to Poitiers. Charles Martel’s side defeated the Umayyad host. The Umayyad commander was killed. His army then retreated. One record sends that retreat into the Islamic Iberian lands. The other says the army withdrew south over the Pyrenees. Those destinations are not the same sentence, so the retreat itself is the movement kept. Odo remains the Aquitanian figure named beside Charles, without a separate fate both records share.',
-      consequence:
-        'The Frankish and Aquitanian side had the victory. Abd al-Rahman was dead, and the Umayyad army left the field. A claim that the day decided the religion of Europe is pressed in the shorter record. The longer record says historians have argued over how far the victory checked Islam, and it does not treat that argument as settled. The claim is therefore not a result. What remains is a Frankish victory in October 732, the death of the Umayyad commander, and the retreat of his army.',
+      cause: "Aquitaine under Odo was still a duchy on the Frankish border, not a county of the mayor’s palace. Umayyad columns had pushed north out of Iberia. Charles, illegitimate son of Pepin of Herstal and already the real ruler of the Franks, joined the duke between the two cities in October 732.",
+      what: "The meadow lay somewhere between Poitiers and Tours. Frankish infantry, apparently without heavy cavalry, held against a larger invading host that suffered the heavier loss. Abd al-Rahman al-Ghafiqi was killed in the fighting. The survivors withdrew, and Charles left the field stronger than Odo, whose independent duchy was diminished by needing Frankish help.",
+      consequence: "Supply lines that far north had reached their limit. The caliphate, already stretched from east to west, never mounted another western offensive of this magnitude. Frankish power, rather than Aquitaine alone, stood as the Christian counterweight, and Charles afterwards extended his own authority further south.",
     },
     university: {
-      cause:
-        'The October meeting of 732 set an Umayyad army against a Frankish and Aquitanian force in western France, on ground both narratives place between Tours and Poitiers. Command of the Umayyad army is given to its governor, Abd al-Rahman al-Ghafiqi. Command of the Frankish contingent is given to Charles Martel. Odo the Great is named with Aquitaine in both narratives, as a duke in one and as the man under whom the duchy stood in the other. Kinship for Charles, a longer patronymic, and a calendar day are each fuller than the overlap and are left out. The cause retained is that October collision between those leaders on that ground.',
-      what:
-        'Wherever the fight is told, Charles Martel’s Frankish and Aquitanian force beat the Umayyad army, and the Umayyad commander was killed. The defeated army retreated. One narrative carries the survivors into the Islamic Iberian lands. The other carries them south over the Pyrenees and says they withdrew. Because those paths are not printed in both, no single road is required. Strengths of the hosts are unstable and are omitted. The course both narratives describe is the October battle, Charles’s victory, the killing of Abd al-Rahman, and the retreat.',
-      consequence:
-        'The result both narratives allow is a Frankish victory, the death of the Umayyad commander, and the departure of his army. One narrative goes on to say that Christian Europe was saved from an Islamic future. The other records a long argument among historians about whether the victory checked the spread of Islam, and it leaves that argument open. The religious future of the continent is therefore not stated as fact. No troop total is shared. What remains after those sequels fall away is the October 732 victory of Charles Martel’s force over Abd al-Rahman al-Ghafiqi, and the retreat that followed his death.',
+      cause: "Tours, or Poitiers, is the collision of two political facts: an Umayyad governorate in al-Andalus still able to raid across the mountains, and a Frankish mayor who could assemble a coalition that included Odo’s Aquitanians and Gascons. Charles’s illegitimacy and his inheritance from Pepin II matter because the army was the mayor’s, not a Merovingian king’s. Hisham ibn Abd al-Malik is the caliph named over al-Ghafiqi. The operational question was whether a host living off a long Iberian corridor could force a decision north of the Loire before its supplies failed.",
+      what: "Shared ground is the month, October 732, the corridor between Tours and Poitiers, and the commanders Charles Martel and Odo. El-Hajji’s day, 10 October, and a modern identification with Moussais-la-Bataille, tighten a location the narrative itself leaves as somewhere between the cities. David Nicolle’s range of about 15,000 to 30,000 does not settle which side was which. The campaign account is sure of three things only: the Umayyads were larger, their losses were heavier, and they fought a Frankish force that apparently had no heavy cavalry. Al-Ghafiqi’s death in combat, and a withdrawal south over the Pyrenees, are part of that account. Grandes Chroniques de France later painted Charles on the field. That picture is dynastic memory, not a muster.",
+      consequence: "Two interpretations remain alive. One, voiced as a judgement that few battles are still named a thousand years on, holds that Charles turned back a raid which, had it continued, might have conquered Gaul. The other holds that the caliphate had hit the limit of distance and thereafter could not repeat an offensive of that magnitude in the west, while internal strain began to tell. Both can be true of different scales: a real defeat, and a strategic pause. Charles’s gain and Odo’s loss are the local political result, and they lead toward Frankish expansion south in later years, including further fighting in Septimania, rather than toward an immediate march on Córdoba.",
     },
   },
-  note: 'Both accounts place the battle in October 732 between Tours and Poitiers. Charles Martel’s Frankish and Aquitanian force defeated the Umayyad governor Abd al-Rahman al-Ghafiqi, who was killed, and the army retreated. One dates the day to 10 October and sends the retreat over the Pyrenees. The other sends it into Islamic Iberia.',
+  note: "October 732, the ground between Tours and Poitiers, and the leadership of Charles Martel and Odo the Great are in both accounts, as is a Frankish and Aquitanian victory over an Umayyad army at the limit of its supply lines. The campaign narrative adds 10 October from El-Hajji, a possible site at Moussais-la-Bataille, the death of Abd al-Rahman al-Ghafiqi, a retreat south over the Pyrenees, Frankish infantry apparently without heavy cavalry, and Nicolle’s range of about 15,000 to 30,000. The shorter essay does not narrate the governor’s death. It stresses that no later western offensive matched this one.",
   sources: [
-    { url: 'https://www.thecollector.com/battle-of-tours/', publisher: 'TheCollector' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Tours', publisher: 'Wikipedia' },
+    {
+      url: "https://www.thecollector.com/battle-of-tours/",
+      publisher: "TheCollector",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Tours",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "An invading host faced Frankish and Aquitanian fighters in western France.",
+    what: "A palace strongman led the Franks in that autumn clash.",
+    consequence: "The Franks won. The invaders’ leader died, and his host fell back.",
+  },
 };
 
 const toursPoitiers732: EraLine = {
@@ -270,7 +272,10 @@ const toursPoitiers732: EraLine = {
     { name: 'Tours', lat: 47.3900474, lng: 0.6889268 },
     { name: 'Poitiers', lat: 46.5802596, lng: 0.340196 },
   ],
-  sources: tours.sources,
+  sources: [
+    { url: 'https://www.thecollector.com/battle-of-tours/', publisher: 'TheCollector' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Tours', publisher: 'Wikipedia' },
+  ],
 };
 
 const toursPoitiers732Links: EraLink[] = [
@@ -287,7 +292,16 @@ const lindisfarne793Place: EraLine = {
   mover: 'Vikings',
   summary: 'In June 793 Viking raiders came ashore at the abbey of Lindisfarne and attacked it.',
   waypoints: [{ name: 'Lindisfarne', lat: 55.6785261, lng: -1.7936781 }],
-  sources: lindisfarne793.sources,
+  sources: [
+    {
+      "url": "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/",
+      "publisher": "English Heritage"
+    },
+    {
+      "url": "https://www.worldhistory.org/article/1197/viking-raids-in-britain/",
+      "publisher": "World History Encyclopedia"
+    }
+  ],
 };
 
 const charlemagneRome800: EraLine = {
@@ -299,7 +313,16 @@ const charlemagneRome800: EraLine = {
   mover: 'Franks',
   summary: 'In 800 Charlemagne was crowned emperor of the Romans in Rome.',
   waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
-  sources: charlemagneEmperor800.sources,
+  sources: [
+    {
+      "url": "https://www.history.com/articles/charlemagne",
+      "publisher": "History.com"
+    },
+    {
+      "url": "https://web.archive.org/web/20150627101705/http://www.britannica.com/biography/Charlemagne",
+      "publisher": "Britannica"
+    }
+  ],
 };
 
 const edington878Place: EraLine = {
@@ -311,7 +334,16 @@ const edington878Place: EraLine = {
   mover: 'Wessex',
   summary: 'In 878 Alfred defeated Guthrum’s army at Edington in Wiltshire.',
   waypoints: [{ name: 'Edington', lat: 51.2780799, lng: -2.1046764 }],
-  sources: edington878.sources,
+  sources: [
+    {
+      "url": "https://www.english-heritage.org.uk/learn/story-of-england/early-medieval/introduction",
+      "publisher": "English Heritage"
+    },
+    {
+      "url": "https://web.archive.org/web/20160117025628/http://www.britannica.com/topic/Battle-of-Edington",
+      "publisher": "Britannica"
+    }
+  ],
 };
 
 const episode: EraEpisode = {
@@ -353,7 +385,16 @@ const constantinople717Place: EraLine = {
   mover: 'Byzantine Empire',
   summary: 'In 717 an Arab army besieged Constantinople and failed to take the city.',
   waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
-  sources: arabSiege717.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Siege_of_Constantinople_(717%E2%80%93718)',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/people/history/ancient-history-late-roman-and-byzantine-biographies/leo-iii',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
 };
 
 const talas751Place: EraLine = {
@@ -365,7 +406,10 @@ const talas751Place: EraLine = {
   mover: 'Abbasid Caliphate',
   summary: 'In July 751 an Abbasid army defeated a Tang force near Taraz on the Talas.',
   waypoints: [{ name: 'Taraz', lat: 42.8778381, lng: 71.3519903 }],
-  sources: battleOfTalas.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Talas', publisher: 'Wikipedia' },
+    { url: 'https://www.thoughtco.com/the-battle-of-talas-195186', publisher: 'ThoughtCo' },
+  ],
 };
 
 const wider: EraEpisode = {
@@ -415,7 +459,10 @@ const jerusalem637Place: EraLine = {
   mover: 'Arabs',
   summary: 'In 637 the patriarch Sophronius surrendered Jerusalem to the caliph Umar after a siege of about six months.',
   waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
-  sources: siegeOfJerusalem637.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(636%E2%80%93637)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/places/asia/israeli-political-geography/jerusalem', publisher: 'Encyclopedia.com' },
+  ],
 };
 
 const roundTwo: EraEpisode = {
@@ -459,7 +506,10 @@ const fontenoy841Place: EraLine = {
   mover: 'Franks',
   summary: 'In 841 Charles the Bald and Louis the German defeated Lothair at Fontenoy-en-Puisaye.',
   waypoints: [{ name: 'Fontenoy-en-Puisaye', lat: 47.6483800, lng: 3.3063600 }],
-  sources: battleOfFontenoy.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Fontenoy_(841)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
 };
 
 const guadalete711Place: EraLine = {
@@ -471,7 +521,10 @@ const guadalete711Place: EraLine = {
   mover: 'Berbers',
   summary: 'In July 711 Tariq ibn Ziyad defeated Roderic and the Visigoths at the Guadalete in Spain.',
   waypoints: [{ name: 'Guadalete', lat: 36.7695335, lng: -5.7710556 }],
-  sources: battleOfGuadalete.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Guadalete', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
 };
 
 const roundThree: EraEpisode = {
@@ -515,7 +568,10 @@ const riade933Place: EraLine = {
   mover: 'Germany',
   summary: 'In 933 King Henry the Fowler defeated the Magyars at Riade on the Unstrut.',
   waypoints: [{ name: 'Unstrut', lat: 51.2347211, lng: 11.1127292 }],
-  sources: battleOfRiade.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Riade', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
 };
 
 const roundFour: EraEpisode = {
@@ -540,7 +596,10 @@ const paris885886Place: EraLine = {
   mover: 'Franks',
   summary: 'From 885 to 886 Count Odo held Paris against a Viking siege on the Seine.',
   waypoints: [{ name: 'Paris', lat: 48.8534951, lng: 2.3483915 }],
-  sources: siegeParis885886.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Paris_(885%E2%80%93886)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
 };
 
 const maldon991Place: EraLine = {
@@ -552,7 +611,10 @@ const maldon991Place: EraLine = {
   mover: 'England',
   summary: 'In August 991 Viking raiders defeated the English near Maldon in Essex.',
   waypoints: [{ name: 'Maldon', lat: 51.731198, lng: 0.6791849 }],
-  sources: battleOfMaldon991.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Maldon', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/20201030174844/https://www.britannica.com/event/Battle-of-Maldon', publisher: 'Britannica' },
+  ],
 };
 
 const dyle891Place: EraLine = {
@@ -564,7 +626,10 @@ const dyle891Place: EraLine = {
   mover: 'East Francia',
   summary: 'In September 891 Arnulf defeated Vikings at the Battle of the Dyle near Leuven.',
   waypoints: [{ name: 'Leuven', lat: 50.879202, lng: 4.7011675 }],
-  sources: battleOfDyle891.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Leuven_(891)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
 };
 
 const roundFive: EraEpisode = {
@@ -590,7 +655,10 @@ const roncevaux778Place: EraLine = {
   mover: 'Frankish Empire',
   summary: 'In 778 a Basque attack in the pass destroyed the rearguard of Charlemagne’s army as it withdrew across the Pyrenees from Pamplona.',
   waypoints: [{ name: 'Roncesvalles', lat: 43.0091669, lng: -1.3201731 }],
-  sources: battleOfRoncevauxPass778.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
 };
 
 const spercheios997Place: EraLine = {
@@ -602,7 +670,10 @@ const spercheios997Place: EraLine = {
   mover: 'Byzantine Empire',
   summary: 'In 997 Nikephoros Ouranos found a ford over the Spercheios, crossed at night, and broke the army of Tsar Samuil at dawn.',
   waypoints: [{ name: 'Spercheios', lat: 38.9306934, lng: 22.2232274 }],
-  sources: battleOfSpercheios997.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
 };
 
 const roundSix: EraEpisode = {
@@ -627,7 +698,10 @@ const verdun843Place: EraLine = {
   mover: 'Franks',
   summary: 'In August 843 the sons of Louis I divided the Carolingian empire at Verdun on the Meuse.',
   waypoints: [{ name: 'Verdun', lat: 49.1589278, lng: 5.3867277 }],
-  sources: verdun843.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Treaty_of_Verdun', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Treaty-of-Verdun', publisher: 'Britannica' },
+  ],
 };
 
 const roundSeven: EraEpisode = {
@@ -649,7 +723,10 @@ const zab750Place: EraLine = {
   mover: 'Abbasid Caliphate',
   summary: 'On 25 January 750 the Umayyad army crossed the Great Zab to attack, broke, and was cut off by its own destroyed bridge.',
   waypoints: [{ name: 'Great Zab', lat: 35.99111, lng: 43.34361 }],
-  sources: battleOfTheZab750.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Zab', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/topic/Abbasid-caliphate', publisher: 'Britannica' },
+  ],
 };
 
 const roundEight: EraEpisode = {
@@ -691,9 +768,20 @@ export const pliska811: EraEvent = {
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Pliska', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Krum', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Pliska",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2024/https://www.britannica.com/biography/Krum",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Nicephorus wished to pull the northern realm under his dominion. He crossed the high ridges with a huge column.",
+    what: "Pliska went up in flames and its hoard was grabbed. The march back became a slaughter in a closed gorge.",
+    consequence: "Krum’s foes lost their sovereign and their host. Successor rulers long refused to send men beyond the ridges.",
+  },
 };
 
 const pliska811Place: EraLine = {
@@ -706,7 +794,10 @@ const pliska811Place: EraLine = {
   summary:
     'In July 811 Nicephorus I burned the earthwork capital of Pliska and retired through the eastern Balkan passes, where Khan Krum destroyed his army.',
   waypoints: [{ name: 'Pliska', lat: 43.3620649, lng: 27.1248256 }],
-  sources: pliska811.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Pliska', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Krum', publisher: 'Britannica' },
+  ],
 };
 
 const roundNine: EraEpisode = {
@@ -738,7 +829,11 @@ const vouille507Place: EraLine = {
   mover: 'Franks',
   summary: 'The plain near Poitiers the sources call Campus Vogladensis, where in 507 the Frankish king Clovis I defeated and killed the Visigothic king Alaric II.',
   waypoints: [{ name: 'Vouille', lat: 46.6390289, lng: 0.1658769 }],
-  sources: vouille507.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Vouille', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Alaric-II', publisher: 'Britannica' },
+    { url: 'https://www.britannica.com/biography/Clovis-I', publisher: 'Britannica' },
+  ],
 };
 
 const roundEleven: EraEpisode = {
@@ -833,7 +928,10 @@ const nahavand642Place: EraLine = {
   mover: 'Rashidun Caliphate',
   summary: 'In 642 an Arab army under Numan destroyed a Sasanian host at Nahavand in Iran.',
   waypoints: [{ name: 'Nahavand', lat: 34.1896877, lng: 48.3716218 }],
-  sources: battleOfNahavand642.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nahavand', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Nahavand', publisher: 'Britannica' },
+  ],
 };
 
 const roundFifteen: EraEpisode = {
@@ -866,7 +964,10 @@ const achelous917Place: EraLine = {
   routeKind: 'site',
   summary: 'In 917 Simeon’s Bulgarians defeated a Byzantine army near Pomorie on the Black Sea.',
   waypoints: [{ name: 'Pomorie', lat: 42.5684133, lng: 27.6167754 }],
-  sources: battleOfAchelous917.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Achelous_(917)', publisher: 'Wikipedia' },
+    { url: 'https://www.balkanhistory.org/anchialos-917.html', publisher: 'Balkan Military History' },
+  ],
 };
 
 const roundSeventeen: EraEpisode = {
@@ -888,7 +989,13 @@ const siegeOfConstantinople626Place: EraLine = {
   mover: 'Avars',
   summary: 'In 626 an Avar army attacked Constantinople and failed to take the city.',
   waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
-  sources: siegeOfConstantinople626.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Constantinople_(626)', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
 };
 
 const roundEighteen: EraEpisode = {
@@ -910,7 +1017,13 @@ const karbala680Place: EraLine = {
   mover: 'Umayyad Caliphate',
   summary: 'On 10 October 680 a Umayyad force intercepted Husayn at Karbala in Iraq, and he was killed.',
   waypoints: [{ name: 'Karbala', lat: 32.5984057, lng: 44.0157931 }],
-  sources: battleOfKarbala680.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Karbala', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
 };
 
 const roundNineteen: EraEpisode = {
@@ -935,7 +1048,13 @@ const avignonNarbonne737Line: EraLine = {
     { name: 'Avignon', lat: 43.9492493, lng: 4.8059012 },
     { name: 'Narbonne', lat: 43.1837757, lng: 3.0041906 },
   ],
-  sources: avignonNarbonne737.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Narbonne_(737)', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
 };
 
 const roundTwenty: EraEpisode = {
@@ -1005,7 +1124,10 @@ const nineveh627Place: EraLine = {
   mover: 'Byzantine Empire',
   summary: 'In December 627 Heraclius defeated a Persian army near the ruins of Nineveh, and the Persian commander was killed.',
   waypoints: [{ name: 'Nineveh', lat: 36.3564339, lng: 43.1621647 }],
-  sources: battleOfNineveh627.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Heraclius-Byzantine-emperor', publisher: 'Britannica' },
+  ],
 };
 
 const roundTwentyThree: EraEpisode = {
@@ -1028,7 +1150,10 @@ const carthage698Place: EraLine = {
   mover: 'Muslims',
   summary: 'In 698 Muslim forces captured Carthage, the last major Byzantine stronghold in North Africa.',
   waypoints: [{ name: 'Carthage', lat: 36.8548083, lng: 10.3309924 }],
-  sources: battleOfCarthage698.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Carthage_(698)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
 };
 
 const roundTwentyFour: EraEpisode = {
@@ -1050,7 +1175,10 @@ const siegeOfConstantinople860Place: EraLine = {
   mover: 'Rus',
   summary: 'In 860 a Russian fleet attacked Constantinople from the sea and failed to take the city.',
   waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
-  sources: siegeOfConstantinople860.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Constantinople_(860)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
 };
 
 const roundTwentyFive: EraEpisode = {
@@ -1075,7 +1203,10 @@ const uhud625Place: EraLine = {
     { name: 'Medina', lat: 24.4711530, lng: 39.6111216 },
     { name: 'Mount Uhud', lat: 24.5227316, lng: 39.6182613 },
   ],
-  sources: battleOfUhud625.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Uhud', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+  ],
 };
 
 const roundTwentySix: EraEpisode = {
@@ -1100,7 +1231,10 @@ const toulouse721Place: EraLine = {
   mover: 'Umayyad Caliphate',
   summary: 'In 721 a Muslim army was defeated at Toulouse, in the south of France.',
   waypoints: [{ name: 'Toulouse', lat: 43.6044638, lng: 1.4442433 }],
-  sources: battleOfToulouse721.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Toulouse_(721)', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+  ],
 };
 
 const roundTwentySeven: EraEpisode = {
@@ -1125,7 +1259,10 @@ const camel656Line: EraLine = {
     { name: 'Mecca', lat: 21.4208470, lng: 39.8268690 },
     { name: 'Basra', lat: 30.4952371, lng: 47.8090981 },
   ],
-  sources: battleOfTheCamel656.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Camel', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+  ],
 };
 
 const roundTwentyEight: EraEpisode = {
@@ -1160,7 +1297,10 @@ const dara530Place: EraLine = {
   mover: 'Byzantine Empire',
   summary: 'In 530 Belisarius defeated a Sasanian army at Dara.',
   waypoints: [{ name: 'Dara', lat: 37.1779497, lng: 40.9528942 }],
-  sources: battleOfDara530.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Dara', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Belisarius', publisher: 'Britannica' },
+  ],
 };
 
 const roundThirty: EraEpisode = {
@@ -1182,7 +1322,10 @@ const syracuse878Place: EraLine = {
   mover: 'Arabs',
   summary: 'In 878 the Arabs captured Syracuse, on the east coast of Sicily.',
   waypoints: [{ name: 'Syracuse', lat: 37.0315752, lng: 15.2124277 }],
-  sources: siegeOfSyracuse878.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Syracuse_(877%E2%80%93878)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Syracuse-Italy', publisher: 'Britannica' },
+  ],
 };
 
 const roundThirtyOne: EraEpisode = {

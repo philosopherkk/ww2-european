@@ -1,137 +1,37 @@
-import rawPatches from '@/lib/eras/grok-patches.json';
-import type {
-  EraDomain,
-  EraEvent,
-  EraFigure,
-  EraLevel,
-  EraLevelText,
-  EraLine,
-  EraLink,
-  EraPeriod,
-  EraRouteKind,
-  EraSource,
-  EraWaypoint,
-} from '@/lib/eras/types';
-
-interface EventRewrite {
-  levels?: Record<EraLevel, EraLevelText>;
-  story?: EraLevelText;
-  note?: string;
-  mapNote?: string;
-  sources?: EraSource[];
-}
-
-interface LineUpgrade {
-  name?: string;
-  from?: string;
-  to?: string;
-  domain?: EraDomain;
-  routeKind?: EraRouteKind;
-  mover?: string;
-  summary?: string;
-  waypoints?: EraWaypoint[];
-  eventId?: string;
-  sources?: EraSource[];
-}
-
-interface PeriodAddition {
-  events?: EraEvent[];
-  lines?: EraLine[];
-  links?: EraLink[];
-  figures?: EraFigure[];
-}
-
-interface PatchStore {
-  stories: Record<string, EraLevelText>;
-  eventRewrites: Record<string, EventRewrite>;
-  lineUpgrades: Record<string, LineUpgrade>;
-  additions: Record<string, PeriodAddition>;
-}
-
-const PATCHES = rawPatches as unknown as PatchStore;
+import type { EraPeriod } from '@/lib/eras/types';
 
 /**
- * Deterministically overlays gate-validated JSON patches (from Grok 4.7 batches)
- * onto the compiled 12-chapter era periods without requiring agents to hand-edit
- * monolithic 100–368 KB TypeScript fill files.
+ * Cards already include their stories and rewrites. The chapter flattener keeps
+ * one link for each line and event, so a march with two towns still needs its
+ * second link attached after that flatten.
  */
+const WAYPOINT_LINKS: Record<string, string> = {
+  rim_sin_isin_place: 'rim_sin_isin',
+};
+
 export function applyEraPatches(periods: EraPeriod[]): EraPeriod[] {
-  const stories = PATCHES.stories ?? {};
-  const rewrites = PATCHES.eventRewrites ?? {};
-  const lineUpgrades = PATCHES.lineUpgrades ?? {};
-  const additions = PATCHES.additions ?? {};
-
-  const hasAny =
-    Object.keys(stories).length > 0 ||
-    Object.keys(rewrites).length > 0 ||
-    Object.keys(lineUpgrades).length > 0 ||
-    Object.keys(additions).length > 0;
-
-  if (!hasAny) return periods;
-
   return periods.map((period) => {
-    const add = additions[period.id];
-    const episodes = period.episodes.map((ep, epIdx) => {
-      const events = ep.events.map((ev) => {
-        const story = stories[ev.id];
-        const rw = rewrites[ev.id];
-        if (!story && !rw) return ev;
-        return {
-          ...ev,
-          ...(rw?.levels ? { levels: rw.levels } : {}),
-          ...(rw?.note !== undefined ? { note: rw.note } : {}),
-          ...(rw?.mapNote !== undefined ? { mapNote: rw.mapNote } : {}),
-          ...(rw?.sources ? { sources: rw.sources } : {}),
-          ...(story ? { story } : rw?.story ? { story: rw.story } : {}),
-        };
-      });
-
-      let links = ep.links;
-      const lines = ep.lines.map((line) => {
-        const up = lineUpgrades[line.id];
-        if (!up) return line;
-        const merged: EraLine = {
-          ...line,
-          ...(up.name ? { name: up.name } : {}),
-          ...(up.from ? { from: up.from } : {}),
-          ...(up.to ? { to: up.to } : {}),
-          ...(up.domain ? { domain: up.domain } : {}),
-          ...(up.routeKind ? { routeKind: up.routeKind } : {}),
-          ...(up.mover ? { mover: up.mover } : {}),
-          ...(up.summary ? { summary: up.summary } : {}),
-          ...(up.waypoints ? { waypoints: up.waypoints } : {}),
-          ...(up.sources ? { sources: up.sources } : {}),
-        };
-        if (up.waypoints && up.waypoints.length > 0) {
-          const existingLink = links.find((l) => l.lineId === line.id);
-          const targetEventId = up.eventId ?? existingLink?.eventId;
-          if (targetEventId) {
-            links = [
-              ...links.filter((l) => l.lineId !== line.id),
-              ...up.waypoints.map((_, at) => ({
-                lineId: line.id,
-                eventId: targetEventId,
-                at,
-              })),
-            ];
-          }
-        }
-        return merged;
-      });
-
-      if (epIdx === 0 && add) {
-        return {
-          ...ep,
-          events: add.events?.length ? [...events, ...add.events] : events,
-          lines: add.lines?.length ? [...lines, ...add.lines] : lines,
-          links: add.links?.length ? [...links, ...add.links] : links,
-          figures: add.figures?.length ? [...ep.figures, ...add.figures] : ep.figures,
-        };
+    let periodChanged = false;
+    const episodes = period.episodes.map((episode) => {
+      let links = episode.links;
+      let changed = false;
+      for (const line of episode.lines) {
+        const eventId = WAYPOINT_LINKS[line.id];
+        if (!eventId || line.waypoints.length === 0) continue;
+        changed = true;
+        links = [
+          ...links.filter((link) => link.lineId !== line.id),
+          ...line.waypoints.map((_, at) => ({
+            lineId: line.id,
+            eventId,
+            at,
+          })),
+        ];
       }
-
-      return { ...ep, events, lines, links };
+      if (!changed) return episode;
+      periodChanged = true;
+      return { ...episode, links };
     });
-
-    return { ...period, episodes };
+    return periodChanged ? { ...period, episodes } : period;
   });
 }

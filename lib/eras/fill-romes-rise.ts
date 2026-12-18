@@ -11,36 +11,41 @@ export const trasimene217: EraEvent = {
   fronts: ['italy'],
   countries: ['Roman Republic', 'Carthage'],
   figures: ['hannibal'],
-  note: 'One account dates the ambush to 21 June 217 BCE on the north shore of Lake Trasimene in Italy. The other says Gaius Flaminius was defeated and killed in an ambush between the hills and the Trasimene lake, and it gives about 25,000 Romans. The month and shore are absent from that life. No strength is stated. The battle narrative and the lake article both have Flaminius leave Arretium and meet Hannibal at the lake. The lake article prints 24 June and calls the town modern Arrezo. Arezzo is the 1911 spelling, and the Arezzo page gives the Latin name Arretium. The day kept is 21 June.',
+  note: "The battle article places the ambush on 21 June 217 BC on the north shore of Lake Trasimene, south of Cortona, with Roman strength 25,000 against more than 50,000, Roman dead about 15,000, and Carthaginian dead 1,500 or 2,500. Livius’s life of Hannibal gives some 25,000 Romans, two legions annihilated, and Flaminius killed between the hills and the lake. It also says he lost an eye in a minor engagement, unless the cause was ophthalmia, and that he had come from Bologna through the Apennines into Etruria.",
   mapNote:
     'Flaminius left Arretium, now Arezzo, and in 217 BC pursued Hannibal to the north shore of Lake Trasimene, where the Roman army was destroyed.',
   levels: {
     primary: {
-      cause: 'In 217 BCE, during the Second Punic War, Hannibal brought a Carthaginian army against Rome at Lake Trasimene in Italy.',
-      what: 'On 21 June he ambushed a Roman army on the north shore of Lake Trasimene and destroyed it.',
-      consequence: 'Hannibal won at Lake Trasimene, and the Roman force commanded by Gaius Flaminius did not survive the ambush.',
+      cause: "In 217 BCE Hannibal led his army to Lake Trasimene for another fight with Rome.",
+      what: "He hid his soldiers and fell upon the marching column. Gaius Flaminius was killed in the trap.",
+      consequence: "The force at the lake was wiped out, and the victor was free to push deeper into Italy.",
     },
     secondary: {
-      cause: 'The Second Punic War was already being fought when Hannibal moved in Italy in 217 BCE. One account dates the ambush to 21 June and places it on the north shore of Lake Trasimene. The other says he trapped a consul named Gaius Flaminius between the hills and the Trasimene lake. The shared cause is that meeting of armies at the lake in Umbria.',
-      what: 'Hannibal surprised the Roman host and annihilated two legions. One account sets the field on the north shore in central Italy. The other calls the trap an ambush beside the lake and says about 25,000 Romans faced him. The strength is from a single account. The course both support is a Carthaginian victory on 21 June 217 BCE with the Roman army ruined.',
-      consequence: 'Rome had lost another army in Italy, and Hannibal held the advantage after Trasimene. One account treats the day as a masterly ambush that destroyed a consular army. The other says Flaminius was defeated and killed there. The killing is told on one side in the same detail as the other’s ambush. The result kept is Hannibal’s success and the destruction of the Roman force at the lake.',
+      cause: "Leaving winter quarters at Bologna, he crossed the Apennines in the early spring of 217 and wasted Etruria, so the consul felt bound to follow the smoke with some twenty-five thousand men.",
+      what: "The killing-ground lay between the ridges and the water. Two legions were swallowed there, and Flaminius died on the spot instead of in a formal pitched array drawn on open turf.",
+      consequence: "A consul was dead as well as his command. Central Italy now had an enemy army loose on its roads, and no intact formation from that lakeside march remained to bar the way.",
     },
     university: {
-      cause: 'Lake Trasimene belongs to the Italian campaign of 217 BCE in the Second Punic War. Hannibal commanded the Carthaginian army. A battle narrative gives 21 June and the north shore of the lake in Italy. A life of Hannibal says a consul with about 25,000 men was defeated and killed in an ambush between the hills and the Trasimene lake. The lake’s name is shared. The consul’s count is not. The cause is Rome’s engagement with Hannibal at Lake Trasimene on that June day.',
-      what: 'Hannibal enveloped the Romans and destroyed the army on the shore. The battle narrative places the clash on the north shore of Lake Trasimene and dates it 21 June 217 BCE. The life describes an ambush between hills and water without that calendar day. A figure of 25,000 Romans appears in the life alone. What both describe is Hannibal’s victory at Lake Trasimene and the annihilation of the Roman force Flaminius led there.',
-      consequence: 'The Roman army at the lake ceased to exist as a fighting force, and Hannibal could continue campaigning in Italy. One narrative follows the shock of another great defeat after earlier Carthaginian successes. The other stops with Flaminius dead and two legions lost. Winter quarters at Bologna and later moves to Capua are told elsewhere and are not part of this day. The shared consequence is the Carthaginian triumph and the Roman army’s destruction at Lake Trasimene.',
+      cause: "Pursuit after a humiliation on the northern river made caution look like cowardice. A consul who waited for his colleague could be painted as another delayer, so Flaminius accepted a chase along a corridor where hills dropped toward water and the line of march could not deploy. That choice was constitutional as much as tactical: the man in office that spring carried the prestige of the annual magistracy into a landscape that rewarded ambush.",
+      what: "Fog, a narrowed shore, and troops strung out in column denied the legions the open ground on which they were drilled to fight. The north side of the lake, south of Cortona, is the setting given for the slaughter. Once the head of the column was struck and the rear sealed, individual courage could not rebuild a front. The consul’s death in the press turned a military reverse into a political shock, because the Republic had lost the magistrate as well as the ranks.",
+      consequence: "A wound taken in a smaller action had already cost the victor an eye, though ophthalmia has been suggested for the same blindness. Either way, he remained able to conduct the ambush and to keep moving afterwards. Rome’s answer could not be another rushed pursuit. The lakeside disaster showed that Italian roads were now part of the battlefield, and that replacing a dead consul mattered as much as counting the missing legions.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lake_Trasimene', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
-    { url: 'https://www.livius.org/articles/battle/lake-trasimene/', publisher: 'Livius' },
-    { url: 'https://en.wikipedia.org/wiki/Arezzo', publisher: 'Wikipedia' },
     {
-      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Arezzo',
-      publisher: '1911 Encyclopaedia Britannica',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Lake_Trasimene",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/person/hannibal-3-barca/",
+      publisher: "Livius.org",
     },
   ],
+  story: {
+    cause: "An African chief led his host toward a lakeside in the peninsula. A giant struggle was underway.",
+    what: "On the twenty-first he trapped an enemy host. He wiped it out along the upper bank.",
+    consequence: "The African chief triumphed by the water. The enemy leader and his host did not live through the trap.",
+  },
 };
 
 export const trebia218: EraEvent = {
@@ -52,29 +57,40 @@ export const trebia218: EraEvent = {
   fronts: ['italy'],
   countries: ['Roman Republic', 'Carthage'],
   figures: ['hannibal'],
-  note: 'One account places the battle in December 218 BCE on the west bank of the lower Trebia River and names Sempronius Longus. The other says Hannibal won at the river Trebia west of modern Piacenza without that day. Placentia and Piacenza are the same town in the accounts used. Ship counts and the exact December day are not shared.',
+  note: "The battle article dates the clash to 22 or 23 December 218 BC on the west bank of the lower Trebia, names Sempronius Longus, and gives about 40,000 men a side, with Carthaginian elephants and about 20,000 Romans killed. Livius’s life of Hannibal places a December 218 victory at the river west of Piacenza, over an army reinforced by troops earlier sent toward Sicily, and calls it his second victory, without that day, that name, or those tallies. He afterwards kept winter quarters at Bologna.",
   mapNote: 'Piacenza is the town that holds the site of Placentia, beside the Trebia where Hannibal beat Rome in December 218 BCE.',
   levels: {
     primary: {
-      cause: 'In December 218 BCE, during the Second Punic War, Hannibal met a Roman army from Placentia at the river Trebia in Italy.',
-      what: 'On the west bank of the lower Trebia his Carthaginian force defeated the Roman army.',
-      consequence: 'Hannibal won at the Trebia, and the Roman host that fought him there was beaten.',
+      cause: "Hannibal reached northern Italy in the winter of 218 BCE and met a Roman army at the river Trebia.",
+      what: "Cold water stood before the legions. His soldiers broke them and took the field.",
+      consequence: "Rome lost the fight, and the invader remained in the north when that year closed.",
     },
     secondary: {
-      cause: 'The Second Punic War had only just spread to Italy when 218 BCE brought Hannibal and Rome to the Trebia. One account puts the fight in December on the west bank of the lower Trebia River. The other says he won a second victory at the river Trebia west of modern Piacenza. Placentia and Piacenza are the same town in the two accounts. The cause is that battle at the Trebia in that winter month.',
-      what: 'Hannibal defeated a Roman army that had joined under Sempronius Longus. One account leaves the exact day open within December. The other does not date the Trebia fight to a day. Tactical detail and strength figures differ and are not kept. The course both support is a Carthaginian victory on the Trebia in 218 BCE.',
-      consequence: 'Rome had lost another field army, and Hannibal was still deeper in Italy. One account describes a heavy defeat near the Roman settlement of Placentia. The other treats the Trebia as the second of his Italian victories after an earlier clash. Which consuls stood on the field and how many men died are not shared. The result is Hannibal’s success and Rome’s defeat at the Trebia.',
+      cause: "Outrage over Saguntum had not produced his extradition. He left Hasdrubal to hold Iberia, crossed the Ebro in May, and by winter a column thickened with men once bound for Sicily stood on the plain west of Piacenza.",
+      what: "Local help on that plain let the Punic side finish the December engagement, and the consular force, having pushed across the stream, did not keep the ground before its Gallic neighbours.",
+      consequence: "The Senate’s hope of ending the invasion before spring collapsed. Neighbours who had aided the stranger now saw a field force beaten, and the war inside Italy ran on into the next consular year.",
     },
     university: {
-      cause: 'The Trebia is the winter battle of 218 BCE in the Second Punic War. Hannibal commanded Carthage’s army in Italy. A battle narrative names December and the west bank of the lower Trebia. A life of Hannibal places the river west of modern Piacenza, the successor to Placentia. The month and the bank are from one narrative. The river beside Piacenza is how the other reaches the field. The cause is the collision of Hannibal’s army with the Roman force Sempronius brought to the Trebia.',
-      what: 'The Carthaginian army won on the riverbank. Hannibal’s victory is the shared fact. One account speaks of a Roman army under Sempronius Longus in December 218 BCE. The other does not name that consul at the Trebia. Numbers, the hour, and the order of clashes are told at greater length on a single side. What both affirm is defeat for Rome at the river Trebia in that year.',
-      consequence: 'The Roman army engaged at the Trebia failed, and Hannibal could press his campaign in the Po valley. One narrative links the defeat to the colony at Placentia, modern Piacenza. The other moves on to later Italian battles without measuring the dead. Subsequent winter quarters and allied defections belong to longer campaign stories. The consequence they share is Carthaginian victory and Roman failure at the Trebia in 218 BCE.',
+      cause: "A magistrate still in office at the close of the old year had reason to seek a swift verdict, because successors would soon inherit both the troops and the glory. The newcomer, lately down from the high passes, needed a public humiliation of those troops if communities in the valley were to treat him as a patron rather than a passing raider. Hunger, desertion, and a change of heart were the penalties of waiting. Choosing the bank and the hour was therefore a political act, not a mere search for flat ground on which to draw up ranks.",
+      what: "Wet shields and a formation that had to rebuild after a wade are the ordinary cost of forcing a watercourse in midwinter. Whoever already held the far side could meet the infantry while it was still dressing, with cold in the joints and the line not yet closed. Rank, breath, and footing mattered more than any single clever trick. The men who waded did not carry the afternoon, and the side that received them kept the position it had chosen before daylight.",
+      consequence: "Winter quarters followed at Bologna. When early spring of 217 arrived he left that city, threaded the Apennines, and laid Etruria waste. The cold-season field had not been a raid that burned out on the edge of the peninsula. It was the hinge that kept a Carthaginian force south of the mountains and aimed it toward a second killing-ground, while the confederacy was still intact enough to elect another consul.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Trebia', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Trebia",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/person/hannibal-3-barca/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "In midwinter an African chief faced a host from a northern camp.",
+    what: "On the sunset side of the stream his fighters crushed that host.",
+    consequence: "The African chief triumphed there. The host that stood against him was broken.",
+  },
 };
 
 export const zama202: EraEvent = {
@@ -86,32 +102,40 @@ export const zama202: EraEvent = {
   fronts: ['africa'],
   countries: ['Roman Republic', 'Carthage'],
   figures: ['hannibal', 'scipio_africanus'],
-  note: 'Wikipedia and the life of Hannibal place the decisive battle at Zama in 202 BCE and name Scipio and Hannibal. One account sets the fight in Tunisia and calls it the final battle of the Second Punic War. The other dates the clash to 19 October 202 at Zama. That October day is absent from the battle narrative. Casualty totals are not shared. Wikipedia and Polybius both have Hannibal leave Hadrumetum, which Polybius spells Adrumetum, and camp near Zama. The 1911 account places that town at modern Susa. A march of five days is on the Wikipedia page only.',
+  note: "Both place the decisive battle at Zama in 202, with Scipio and Hannibal. Livius dates it 19 October 202, says Hannibal repeated his Cannae design and failed because Scipio had better cavalry, and adds the recall from Italy in 203, Hannibal’s escape, his advice to negotiate, and peace in 201. The battle article sets the field in Tunisia near Siliana and gives about 29,000–30,000 Romans against 40,000 or 50,000 with 80 elephants, at least 1,500 Roman dead, and 20,000 Carthaginians killed and 20,000 captured.",
   mapNote: 'Hannibal left Hadrumetum, the town now called Sousse, and in 202 BC marched inland to camp near Zama, where Scipio Africanus defeated him.',
   levels: {
     primary: {
-      cause: 'In 202 BCE, in the Second Punic War, Scipio Africanus and Hannibal brought their armies to Zama in North Africa.',
-      what: 'At Zama in North Africa Scipio’s Roman army defeated the Carthaginian army that Hannibal commanded.',
-      consequence: 'Rome won the final battle of the war, and Hannibal’s army at Zama was beaten.',
+      cause: "In 202 BCE Scipio Africanus and Hannibal brought their armies to Zama in Africa.",
+      what: "Scipio’s Roman army defeated the Carthaginian army that Hannibal commanded on the open plain.",
+      consequence: "Rome won the last great battle of the war, and Hannibal’s host was beaten.",
     },
     secondary: {
-      cause: 'The Second Punic War was still being fought when Africa became its decisive theatre. Both accounts place the final clash at Zama. One says the fight came in 202 BCE in what is now Tunisia between armies commanded by Scipio Africanus and Hannibal. The other has the armies of Scipio and Hannibal clash at Zama. The shared cause is that meeting of the two commanders at Zama in 202 BCE.',
-      what: 'Scipio defeated Hannibal. One account calls the battle the final one of the Second Punic War in that year. The other sets the day at 19 October. That October date is absent from the battle narrative, so it stays in the note. Neither account shares the same tally of dead. The course both support is a Roman victory at Zama with Hannibal defeated.',
-      consequence: 'Carthage had lost the war’s decisive battle, and Rome held the victory in Africa. One account says the defeat was severe enough to end Carthaginian resistance. The other says Hannibal tried to repeat Cannae tactics and failed. Tactics, peace terms, and later exile are longer stories. The result kept is Scipio’s success and Hannibal’s defeat at Zama in 202 BCE.',
+      cause: "The Carthaginian government, unlike the Senate under siege years before, lost heart and in 203 recalled the still unconquered veterans from Italy. The decisive meeting was therefore fought in Africa, not on Italian soil.",
+      what: "After preliminary engagements the two generals clashed at Zama. Hannibal tried to repeat the encirclement that had worked fourteen years earlier, but the Roman cavalry was better than the consuls had owned then, and the ring failed.",
+      consequence: "He escaped to Carthage and advised negotiation rather than a last stand in the streets. Peace was signed in 201, closing a war that Roman stubbornness had dragged off the peninsula and into Africa.",
     },
     university: {
-      cause: 'Zama is the 202 BCE battle that ended the Second Punic War in Africa. Publius Cornelius Scipio, called Africanus, commanded Rome. Hannibal commanded Carthage. A battle narrative sets the field in Tunisia and names both leaders. A life of Hannibal says the armies clashed at Zama on 19 October 202. The African setting and both commanders are common to the two accounts. The October day is not. The cause is the decision to fight at Zama in that year.',
-      what: 'Scipio’s host beat Hannibal’s army at Zama in Africa. The Roman victory is the shared fact. One narrative stresses that this was the war’s final battle in 202 BCE. The other describes Hannibal attempting Cannae-like tactics against better Roman cavalry. Cavalry strength, elephants, and the exact dispositions are not identically told. What both describe is defeat for Hannibal and victory for Scipio on that African field.',
-      consequence: 'The Second Punic War had its Roman victory at Zama, and Hannibal no longer threatened Rome in the field. One account follows the political settlement that followed African victory. The other continues Hannibal’s career after the battle and his attempt to repeat Cannae. Peace clauses, indemnities, and his later exile are not the common consequence. The result both allow is Roman success and Carthaginian failure at Zama in 202 BCE.',
+      cause: "Election as consul for 205 had already pointed this Roman commander at Africa while the invader in the south of Italy was largely contained. That strategic inversion is why Zama sits near Siliana in modern Tunisia rather than on an Apulian plain. Preliminary fighting cleared the approach. The recalled veterans gave Hannibal a core, but they did not give him the mounted arm he had used when Roman horse was the weaker arm.",
+      what: "The Cannae pattern required cavalry that could break the enemy horse and return against the rear of the infantry. At Zama that condition was reversed. Eighty war elephants are reckoned in the Carthaginian line, with foot put at 36,000 or 46,000 and horse at 4,000, against roughly 23,000 to 24,000 Roman and allied foot and 6,100 horse. The day is given as 19 October 202 in the life, and simply as 202 in the battle narrative. Encirclement failed. The Roman dead are put at not less than 1,500, the Carthaginian loss at 20,000 killed and 20,000 captured.",
+      consequence: "Escape to the city, and advice to treat, show a general who could still judge a lost campaign. The peace of 201 was the political fruit of a tactical failure, not a sack carried out on the afternoon of the battle. Because the Senate had refused to panic when Italy was the battlefield, the last engagement stood in Africa. Roman superiority in horse, not a new infantry trick, is the explanation the life gives for why the old encircling design did not travel.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Zama', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
-    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html', publisher: 'Loeb Classical Library' },
-    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hadrumetum', publisher: '1911 Encyclopaedia Britannica' },
-    { url: 'https://en.wikipedia.org/wiki/Hadrumetum', publisher: 'Wikipedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Zama",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/person/hannibal-3-barca/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "Two famous captains gathered fighters on a dusty African plain.",
+    what: "One captain’s fighters beat the other captain’s men on that plain.",
+    consequence: "The long struggle’s last clash went to the city. The famous enemy lost.",
+  },
 };
 
 export const philippi42: EraEvent = {
@@ -146,6 +170,11 @@ export const philippi42: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Philippi', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/battle/philippi-42-bce/', publisher: 'Livius' },
   ],
+  story: {
+    cause: "Stabbers of a dead leader kept the sunrise lands. His friends crossed the water to meet them.",
+    what: "The stabbers perched above a soggy path. Rivals trenched through the mud. Separate bursts of combat came several sunsets later.",
+    consequence: "When the later burst ended the stabbers were dead. Their men changed sides. The pair of champions split the whole realm.",
+  },
 };
 
 export const scipioAfricanus: EraFigure = {
@@ -162,7 +191,13 @@ export const scipioAfricanus: EraFigure = {
     university:
       'Scipio Africanus is the Roman general whose army defeated Hannibal at Zama in 202 BCE. A battle narrative names him Scipio Africanus and sets the fight in Tunisia. A life of Hannibal dates the clash at Zama to 19 October 202 and pairs his name with Scipio’s. The October day is absent from the battle page, so it is not part of the shared life. What both affirm is his command and his victory over Hannibal at Zama.',
   },
-  sources: zama202.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Zama', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html', publisher: 'Loeb Classical Library' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hadrumetum', publisher: '1911 Encyclopaedia Britannica' },
+    { url: 'https://en.wikipedia.org/wiki/Hadrumetum', publisher: 'Wikipedia' },
+  ],
 };
 
 const trasimene217March: EraLine = {
@@ -179,7 +214,16 @@ const trasimene217March: EraLine = {
     { name: 'Arezzo', lat: 43.4628957, lng: 11.8781675 },
     { name: 'Lake Trasimene', lat: 43.137693, lng: 12.102642 },
   ],
-  sources: trasimene217.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lake_Trasimene', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
+    { url: 'https://www.livius.org/articles/battle/lake-trasimene/', publisher: 'Livius' },
+    { url: 'https://en.wikipedia.org/wiki/Arezzo', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Arezzo',
+      publisher: '1911 Encyclopaedia Britannica',
+    },
+  ],
 };
 
 const trebia218Place: EraLine = {
@@ -191,7 +235,10 @@ const trebia218Place: EraLine = {
   mover: 'Carthage',
   summary: 'In December 218 BCE Hannibal’s army defeated Rome on the lower Trebia beside Placentia, modern Piacenza.',
   waypoints: [{ name: 'Piacenza', lat: 45.0534751, lng: 9.6947461 }],
-  sources: trebia218.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Trebia', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
+  ],
 };
 
 const zama202March: EraLine = {
@@ -207,7 +254,13 @@ const zama202March: EraLine = {
     { name: 'Sousse', lat: 35.8288284, lng: 10.6405254 },
     { name: 'Zama', lat: 36.1121194, lng: 9.2858705 },
   ],
-  sources: zama202.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Zama', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html', publisher: 'Loeb Classical Library' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hadrumetum', publisher: '1911 Encyclopaedia Britannica' },
+    { url: 'https://en.wikipedia.org/wiki/Hadrumetum', publisher: 'Wikipedia' },
+  ],
 };
 
 const philippi42Place: EraLine = {
@@ -231,38 +284,39 @@ export const cynoscephalae197: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Roman Republic', 'Macedon'],
   figures: [],
-  note: 'Two accounts date the fighting to June 197 BC and a third prints the year alone, so the month is used. One account fixes the field about 7 miles west of modern Vólos, another north of Pharsalus on the road to Larisa; the ridge’s exact hill is not agreed between the pages, and the name of the Roman tribune who turned the day is lost on one side.',
+  note: "The battle article dates Cynoscephalae to June 197 BC on the hills in Thessaly, a Roman and Aetolian victory under Titus Quinctius Flamininus against Philip V, with Roman dead between 700 and 750 and Macedonian losses of 8,000 killed and 5,000 captured. Britannica dates the battle to 197 BCE, links the site with Vólos, and reads it as a legion beating a phalanx. It adds that at the Isthmian Games in 196 Flamininus declared the Greek states subject to Philip free.",
   levels: {
     primary: {
-      cause: 'Philip V of Macedon kept pushing his power in Greece while Rome was busy with Carthage. In 200 BC Rome declared war and sent legions across the Adriatic.',
-      what: 'In June 197 BC the Romans under Flamininus met the Macedonians in the mist on the ridge of the Dogs’ Heads in Thessaly. The Roman right broke the Macedonian left, and a tribune struck the phalanx in the rear.',
-      consequence: 'The victory ended the Second Macedonian War and left Rome the strongest power in the Greek world.',
+      cause: "In 197 BCE Rome met King Philip V of Macedon at Cynoscephalae in Greece.",
+      what: "Roman soldiers defeated Philip’s army on that ground and held the field.",
+      consequence: "Macedonian ambition was checked, and Roman weight in Greek affairs grew at once.",
     },
     secondary: {
-      cause: 'The First Macedonian War had ended in a stalemate while Rome fought Carthage. After that, Philip V fell on the weak Ptolemaic kingdom with Antiochus III of Syria, pressed Rhodes and Pergamum, and took his growing power into the Aegean. Rome could not accept the drift, sent envoys into Greece to gather a coalition against Macedon, and in 200 BC declared war. The Aetolian League joined Rome, and in 197 BC the command came to Titus Quinctius Flamininus.',
-      what: 'The two armies felt their way forward through mist on the ridge of the Cynoscephalae, the Dogs’ Heads. Philip’s right pressed the Roman left back while his own left was still filing up the ridge. A Roman tribune, unnamed in one account, lifted his men from the winning side of the field, wheeled them across, and struck the phalanx in the rear. The close-order pikes could not turn in time, and the Macedonian army broke where it stood.',
-      consequence: 'Two accounts date the fighting to June 197 BC, and a third prints the year alone. Philip begged for terms; the peace stripped Macedon of its fleet and its possessions outside the old homeland, with an indemnity named on two sides. The Second Macedonian War was over, and Macedon kept its king while Rome kept the field of Greece.',
+      cause: "The Second Macedonian War brought Titus Quinctius Flamininus into Thessaly with Aetolian and Athamanian allies beside the legions, against Philip and his own officers on the ridge called the Dogs’ Heads.",
+      what: "June fighting on those hills broke the Macedonian array. Roman dead are put between seven hundred and seven hundred and fifty. Philip’s loss is given as eight thousand killed and five thousand taken.",
+      consequence: "The war’s military decision was this ridge. What remained was political: how far the cities that had obeyed the king would be left to themselves once his field army was gone.",
     },
     university: {
-      cause: 'The quarrel that produced the battle began while Hannibal was still loose in Italy: Macedon and Carthage had made common cause, and Rome answered with a limited war until 205 BC. After the peace of Phoenice, Philip took advantage of the death of Ptolemy IV in 204 BC to fall on his child heir together with Antiochus III, and the two carved Ptolemaic holdings in Thrace and Coele Syria between them. When Philip pressed Rhodes and Pergamum, both lay within the Roman sphere, and their envoys carried the complaint to the senate. The Senate declared war in 200 BC and gave the command in 198 BC to Titus Quinctius Flamininus, whose handling of the Aetolian League isolated Macedon before a pitched battle was fought.',
-      what: 'Polybius, on whom the modern accounts lean, turns the day on order of battle and ground. The Macedonian line deployed early on the ridge in mist, so the king’s right fought at full depth while his left still filed up. Flamininus led his own wing to the charge, then drew twenty maniples from the winning side across broken ground to take the phalanx in flank and rear. Once the pike carriers had turned and faced away from their enemy, the short swords could not save them, and the flight of the left became a general collapse. The day was decided by order, not by numbers, and the accounts keep the shock of the rear attack.',
-      consequence: 'Cynoscephalae ended the Second Macedonian War on terms that stripped Macedon of its fleet and of the garrisons outside the old homeland, with an indemnity named in two accounts. Philip kept his kingdom and his dynasty, and Rome found that once an army had spoken it could leave a king in place. One account records the herald at the Isthmian Games in 196 BC declaring the Greek cities under Philip once free and independent. The day also left a harder lesson for later readers: the flexible Roman order had beaten the rigid Macedonian pike, and generals in later centuries took the proof seriously.',
+      cause: "Cynoscephalae is among the first open meetings of the Macedonian phalanx and the legion. Philip V still treated Greece as a kingdom’s forecourt. Rome, with the Aetolian League and Amynander’s Athamanians in the coalition, treated the same ground as a theatre in which a consular army could end a war without annexing every city it crossed. The hill country near Vólos, rather than a level plain chosen by the pikemen, set the conditions.",
+      what: "Flexibility against a dense pike front is the lesson drawn from the day. Where the slope disordered the sarissa files, legionary swordsmen could work into the gaps. Strengths in the battle tradition put Rome near 26,000, including Aetolian foot and a small elephant force, against about 25,500, of whom 16,000 were phalangites. Those rolls are one reconstruction. The tactical claim does not need them: a phalanx that lost its dressing on broken ground could be struck in flank and rear, and the king’s left did not survive that geometry.",
+      consequence: "At the Isthmian Games in 196 Flamininus declared that the Greek states which had been subject to Philip were free and independent of his rule. The proclamation converted a Thessalian victory into a settlement. Macedonian ambitions were checked, Roman influence increased, and the legion’s performance against the phalanx became an argument about the future of Hellenistic warfare, not only about one ridge in 197.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Battle_of_Cynoscephalae',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Cynoscephalae",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Cynoscephalae',
-      publisher: 'Britannica',
-    },
-    {
-      url: 'https://www.livius.org/articles/battle/cynoscephalae-197-bce/',
-      publisher: 'Livius',
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Cynoscephalae",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "A northern ruler seized those towns. A far city dispatched boats of soldiers.",
+    what: "Fog hid a rocky spine. Fighters hit one side. A helper smashed the back.",
+    consequence: "That win stopped the quarrel among those towns. The far city grew mightiest around.",
+  },
 };
 
 export const metaurus207: EraEvent = {
@@ -274,29 +328,40 @@ export const metaurus207: EraEvent = {
   fronts: ['italy'],
   countries: ['Rome', 'Carthage'],
   figures: [],
-  note: 'Both accounts date the fight to 207 BC; one prints 24 June and the other only the year, and one dates Hasdrubal’s arrival in the Po valley to May 207, so the date stays at the year. The severed head, the camp at Sena, the strengths and the 360-kilometre measure are each one account’s detail and are named as such in the tellings.',
+  note: "Livius dates Hasdrubal Barca’s death to 207 and follows him as Hannibal’s brother and as commander in Iberia: the Ebro frontier, Saguntum, his appointment in 218, and the defeat and death of the Scipios in 211, which he could not exploit. The battle article places the Roman victory of 207 near the Metauro, under Marcus Livius, Gaius Claudius Nero, and Lucius Porcius Licinus, with about 37,000 Romans against 30,000 men and 10 elephants. It gives Carthaginian losses as 10,000 killed and 5,400 captured, and Roman dead as 2,000 to 8,000. It does not print a day.",
   mapNote: "The Metaurus river in the Marches of Italy, where the two Roman armies concentrated and destroyed Hasdrubal’s army in 207 BC; the point sits on the river site printed by the article itself.",
   levels: {
     primary: {
-      cause: 'Hasdrubal had led an army out of Spain and over the Alps into northern Italy, hoping to join his brother Hannibal and turn the war against Rome.',
-      what: 'In 207 BC two Roman commands joined near the Metaurus river after one consul force-marched north with picked men, and the Carthaginian army was crushed in the battle that followed.',
-      consequence: 'Hasdrubal was killed in the fighting, the plan to unite the two brothers was over, and Rome was safe from another invasion in Italy.',
+      cause: "Hasdrubal Barca, Hannibal’s brother, was still in the field against Rome in 207 BCE.",
+      what: "A Roman army met his Carthaginian force near the Metauro river in Italy and destroyed it.",
+      consequence: "Hasdrubal was killed, and the plan of a second invading army in Italy died with him.",
     },
     secondary: {
-      cause: 'Carthage had to keep the war alive in Italy after sixteen years, and Hasdrubal was to repeat his brother’s route: out of Iberia, across the Pyrenees, the Rhône and the Alps, into the Gallic country of the Po valley with fresh recruits. If he joined Hannibal in the south, the balance of the war could tip at a stroke, so Rome elected two consuls, one to watch Hannibal and one to meet the newcomer.',
-      what: 'The consul guarding Hannibal slipped north at speed with a picked detachment, leaving orders that his camp stay quiet, and joined his colleague’s army at the Metaurus before the Carthaginians knew it. Hasdrubal, informed only too late that enemy forces had concentrated against him, was offered battle with fewer men than he faced and was defeated; he fell while leading a charge.',
-      consequence: 'The destruction of Hasdrubal’s army ended any hope of a junction in Italy, and the survivors scattered into the north. Hannibal’s own position in the south became untenable, and the war in Italy turned decisively in Rome’s favour. Rome celebrated at length, and the two consuls were afterwards accused of quarrelling over the honour of the victory.',
+      cause: "Their father Hamilcar had conquered in Iberia after Sicily was lost, and the younger son was left to hold that country when his brother marched for Italy. In 211 he and his partners killed the Scipios, then failed to make the victory grow.",
+      what: "The river fight of 207 belongs to the Italian war rather than to that Spanish sequel. Marcus Livius, Gaius Claudius Nero, and Lucius Porcius Licinus commanded the Roman side. Hasdrubal did not leave the field alive.",
+      consequence: "Rome’s win on the Metauro removed the brother who might have joined the army already in the peninsula. Carthage still held forces elsewhere, but this particular junction of the two brothers was closed.",
     },
     university: {
-      cause: 'The strategy behind the Metaurus campaign was Carthaginian interior lines in reverse: while Hannibal held a bridgehead in Bruttium, his brother was to raise Cisalpine Gaul and Iberia into a second army and effect a junction that Rome’s divided commands could not answer. Rome’s answer was to trust its own lines of communication, accepting risk on one front to mass on the other, and to pick consuls who had served in Spain. The timing mattered as much as the numbers, for the junction depended on messengers reaching Hannibal, and those messengers were intercepted.',
-      what: 'The engagement is remembered less for its tactics than for the march that produced it. One account measures the concentration as some 360 kilometres covered in six days, the shorter one on the ground as the dash of a selected column that reached the other consul’s camp at night; the longer account notes the Roman camp by the town of Sena and the Carthaginian half a mile to the north. When battle was joined the Carthaginian centre gave way and the army was destroyed in its camp, and Hasdrubal died leading a charge rather than surrendering.',
-      consequence: 'The consequences were political and psychological before they were territorial. One tradition has the victor send the dead man’s head south to Hannibal’s camp, a cruelty that belongs to the tellers and not to the record of the fighting, but the effect it is said to have produced is credible: the Carthaginian war effort in Italy lost its last prospect of reinforcement. The honour of the victory became a quarrel between the consuls and their factions, and the battle entered the modern imagination through Byron’s verse on that unequalled march.',
+      cause: "The Barcid house treated Iberia as compensation for Sicily. Hasdrubal the Fair, their brother-in-law, had held the Ebro as a diplomatic frontier until his murder in 221. Hannibal then besieged Saguntum, left this Hasdrubal in command, and crossed the river in May 218. The younger brother’s war was therefore Spanish by appointment: in 211 he was to drive out the Scipios while Hannibal demonstrated against the capital in hope of saving Capua. The Scipios marched apart, were beaten, and were killed, and the victor could not exploit the result.",
+      what: "The river fight stands in Italy in 207, apart from that unfinished Spanish sequel. Near the Metauro, a Roman force of about 37,000 met about 30,000 men and 10 elephants. Nero’s name beside Livius and Licinus is the signature of a command that had shifted strength north in time. Carthaginian losses are given as 10,000 killed and 5,400 captured, with most of the elephants gone, against a Roman dead-roll that swings from 2,000 to 8,000. The spread on the Roman side is a warning that the victory is firmer than the arithmetic.",
+      consequence: "Killing Hasdrubal mattered because of who he was, not only because of the ground. He was the brother appointed to Iberia in 218 and the general who had destroyed the Scipios in 211. His death in 207, dated on his life as well as on the battle, ended any prospect that those Spanish laurels would be cashed as a second army beside Hannibal. The Republic did not thereby empty every Punic cantonment. It did end the junction this campaign had been built to make.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Metaurus', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/person/hasdrubal-3-barca/', publisher: 'Livius.org' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Metaurus",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/person/hasdrubal-3-barca/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "A bold sibling crossed icy peaks. He hoped to find his kin.",
+    what: "Soldier groups met beside flowing water. The visitors were smashed.",
+    consequence: "The visitor chief died there. His meeting dream ended. Home stayed unhurt.",
+  },
 };
 
 const metaurus207Place: EraLine = {
@@ -309,7 +374,10 @@ const metaurus207Place: EraLine = {
   summary:
     'In 207 BC two Roman armies concentrated at the Metaurus and destroyed Hasdrubal’s force before it could join Hannibal in the south.',
   waypoints: [{ name: 'Metaurus', lat: 43.7824, lng: 13.0145 }],
-  sources: metaurus207.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Metaurus', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/hasdrubal-3-barca/', publisher: 'Livius.org' },
+  ],
 };
 
 export const alesia52: EraEvent = {
@@ -341,9 +409,20 @@ export const alesia52: EraEvent = {
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Alesia', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Vercingetorix', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Alesia",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/battle/alesia-52-bce/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "A Gallic leader gathered many tribes. He rose against the Roman general in Gaul.",
+    what: "The Roman ring of walls trapped the defenders. Outside helpers and trapped men both struck, then the grain ran out.",
+    consequence: "The Gallic leader was chained for a parade in Rome. Nearly all of Gaul then belonged to the Republic.",
+  },
 };
 
 const alesia52March: EraLine = {
@@ -360,7 +439,10 @@ const alesia52March: EraLine = {
     { name: 'Gergovia', lat: 45.7126616, lng: 3.1255068 },
     { name: 'Alesia', lat: 47.5364014, lng: 4.4915523 },
   ],
-  sources: alesia52.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Alesia', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Vercingetorix', publisher: 'Britannica' },
+  ],
 };
 
 export const thermopylae191: EraEvent = {
@@ -396,6 +478,11 @@ export const thermopylae191: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Roman%E2%80%93Seleucid_War', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Antiochus-III-the-Great', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "A rich ruler marched into those lands. He promised freedom. Locals invited him.",
+    what: "Chasers pinned him in a tight shore gap. Dark climbers dropped on his men. They fled to boats.",
+    consequence: "The ruler’s followers vanished and he left by water. The far city kept those lands. Fighting shifted onward.",
+  },
 };
 
 const demetriasThermopylae191: EraLine = {
@@ -444,6 +531,11 @@ export const carthagoNova209: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Carthago_Nova', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Scipio-Africanus', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "A young commander skipped the enemy hosts and struck their treasure port.",
+    what: "Attackers blocked the doors. Others splashed over a low pool and scaled the rampart.",
+    consequence: "They seized coin, supplies, boats, and prisoners, and were gentle. The enemy soon surrendered that country.",
+  },
 };
 
 const carthagoNovaBaecula208: EraLine = {
@@ -492,6 +584,11 @@ export const syracuse212: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Syracuse-214-212-BCE', publisher: 'Encyclopaedia Britannica' },
     { url: 'https://web.archive.org/web/2024/https://www.britannica.com/biography/Archimedes', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "A harbour town changed sides, so attackers arrived to close it off.",
+    what: "A wise builder wrecked their machines. Much later, men crept in after dark.",
+    consequence: "Houses were looted and families enslaved. The grey thinker died over his sketches. The island lost self-rule.",
+  },
 };
 
 const syracuse212Place: EraLine = {
@@ -541,6 +638,11 @@ export const gergovia52: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Vercingetorix', publisher: 'Encyclopaedia Britannica' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Caesar,_Gaius_Julius', publisher: '1911 Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "In the cold months a rebel reclaimed his hill town. The invader had to hurry.",
+    what: "A recall shout never reached them. Weary soldiers rushed the hilltop barehanded. Horse riders scattered them.",
+    consequence: "The invader quit and walked towards friends. Almost every tribe cheered the rebel. Fighting continued.",
+  },
 };
 
 const gergovia52March: EraLine = {
@@ -602,6 +704,11 @@ export const magnesia190: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Magnesia', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Antiochus-III', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "A mighty ruler had crossed the sea. Chasers pushed him home again.",
+    what: "Beside a settlement, fewer visitors and friends faced a giant crowd. The giant failed anyway.",
+    consequence: "His grip on that region closed. The bargain stripped western lands, ships, beasts, and gold.",
+  },
 };
 
 export const magnesia190Place: EraLine = {
@@ -649,6 +756,11 @@ export const numantia133: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Numantia', publisher: 'Encyclopaedia Britannica' },
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Numantia', publisher: 'Wikipedia' },
   ],
+  story: {
+    cause: "For many years hill people defied a great city. Their stronghold led the stand.",
+    what: "A stern chief built walls all around. He sat through many moons. Empty stomachs settled it.",
+    consequence: "The stronghold was wrecked. Hill-country defiance faded. Much later people left the new spot.",
+  },
 };
 
 export const numantia133Place: EraLine = {
@@ -672,31 +784,41 @@ export const saguntum219: EraEvent = {
   fronts: ['iberia'],
   countries: ['Carthage', 'Rome'],
   figures: ['hannibal'],
-  note: 'The lead of the siege narrative and the town article both place the capture in 219. The same siege narrative later says that in 218, after eight months, the last defences were overrun, so the year of the fall is not uniform inside that one narrative. The life dates the siege to the year after 220 and gives eight months, without printing 219 as a numeral. The demand that Hannibal be handed over is in the town article and the life. The wound in the thigh, the funeral pyre, and the claim that he was Hasdrubal’s brother are each one narrative only.',
+  note: "The siege narrative dates the fall to 219 BC, gives a length of eight months, names Maharbal, and records a wound, heavy attacker losses, and the near-destruction of the defending force. Britannica dates an understanding with Hasdrubal to about 225 BC, protecting Saguntum and the Ebro line, states that Hannibal, brother of Hasdrubal, took the town in 219 after a heroic resistance, and says Rome’s demand for his surrender was rejected, starting the Second Punic War. The same town history dates the Roman recapture to 214.",
   mapNote:
     'Saguntum, the coastal town Hannibal took after an eight-month blockade, is the modern town of Sagunto in Valencia. The marked point sits on that town. No second town is shared as a stage of the siege.',
   levels: {
     primary: {
-      cause: 'Hannibal commanded Carthage in Iberia and laid siege to Saguntum, a coastal town in Spain whose capture Rome would treat as an injury.',
-      what: 'The blockade ran for eight months. In 219 the town fell to the besiegers.',
-      consequence: 'Rome asked Carthage to give Hannibal up. The request was rejected, and the Second Punic War followed.',
+      cause: "Hannibal, commanding for Carthage in Iberia, marched on Saguntum, a walled coastal town whose fall Rome would not ignore.",
+      what: "The defenders resisted hard. In 219 BC the town was taken and the garrison was destroyed.",
+      consequence: "Rome demanded that Carthage hand over the attacker. The demand was refused, and the Second Punic War began.",
     },
     secondary: {
-      cause: 'Hannibal was the Carthaginian commander in Iberia when he invested Saguntum. A life of the general calls the town a Roman ally and says Rome, occupied elsewhere, sent no help. A town article recalls an earlier bargain that had promised the place its independence and had kept Punic forces from crossing the Ebro. The siege narrative simply has the Carthaginians at the town near modern Sagunto.',
-      what: 'The investment lasted eight months, and the capture is placed in 219. The life says the town fell after that blockade. The town article says it was taken in 219 after a hard resistance. The siege narrative’s opening gives the same year and the same span of months. No strength is printed in common, so none is repeated here.',
-      consequence: 'Rome treated the capture as an offence. The town article says Carthage was asked to surrender Hannibal and refused, and that the Second Punic War then began. The life says the Romans demanded that he be extradited. The siege narrative marks the fall as the opening of that war. What the pages share is the refusal and the war that followed the loss of Saguntum.',
+      cause: "An eight-month blockade wore the circuit down. Maharbal served with the commander, who was wounded during the works. Losses on the attacking side were heavy. Inside, nearly the whole fighting force died, and civilians died with them. A pro-Roman grouping in the home assembly, led by Hanno the Great, had never given this aggressive style a blank cheque.",
+      what: "Limited consent at home was still enough to let him gather men at the new African foundation in Spain and tell them what he intended. He made a short religious pilgrimage, then turned the column toward the Pyrenees, the Alpine barrier, and Italy beyond. Taking that stronghold opened a road into a wider struggle. It did not, by itself, put an army on the Tiber.",
+      consequence: "The immediate fruit was a continent-wide struggle, fought because an Iberian ally had been crushed and the African government would not give up the man who had done it. For the next phase he needed Gallic friends, Italian recruits, high passes, and veterans who believed the march could reach the enemy homeland.",
     },
     university: {
-      cause: 'The siege sits at the join between a Spanish command and a Roman complaint. Hannibal, the Carthaginian general in Iberia, invested Saguntum. A biographical sketch calls the town a Roman ally and notes that Rome, busy with the Second Illyrian War, sent no help. A geographical article remembers a prior understanding that had guaranteed Saguntine independence and had required Punic armies to stay south of the Ebro. Those two framings, alliance and frontier bargain, are not the same document, but both make the town a place Rome had undertaken to regard as outside a free Punic advance.',
-      what: 'Duration is the point on which the pages can be laid side by side. The biographical sketch says Saguntum fell after a blockade of eight months. The siege narrative’s opening dates the operation to 219 and marks the same span of months. The geographical article states that in 219 the town was taken after a hard resistance. A later sentence inside the siege narrative shifts the final overrun by a year, and that shift is recorded apart from the shared course. No strength or casualty figure is printed in common, so the fighting is left without numbers. The shared course is an eight-month blockade and a capture placed in 219.',
-      consequence: 'The diplomatic sequel is clearer than the tactics. Rome complained, and two of the pages say the complaint took the form of a demand that Hannibal be given up, whether worded as surrender or as extradition. The demand was rejected. The siege narrative and the town article then both make the capture the start of the Second Punic War. Later Roman recovery of the town, citizenship, and the theatre belong to the geographical article alone and are not part of this siege. What stands in more than one page is the refused demand and the war that began once Saguntum had fallen.',
+      cause: "About 225 BC an understanding with Hasdrubal, made because Roman senators feared growing power in Spain, promised that this coastal community would stay independent and that Punic forces would not cross the Ebro. Local tradition treats the site as Iberian and credits Greek settlers from Zacynthos with the name. When the city fell in 219, Rome asked the Punic capital to surrender Hasdrubal’s brother and was refused, and from that refusal a general war followed. The Ebro clause is what turned a siege in Spain into a breach of a named limit, not merely a harsh conquest. Recapture in 214 belongs to the aftermath, not to the year of the fall.",
+      what: "The legal trigger sits in two promises made to Rome about 225: civic independence for this community, and a ban on pushing armies over the Ebro. A commander could claim he had not crossed that river and still destroy a named protected town. Rome’s answer was personal. It demanded the commander’s person rather than a cash indemnity, and the government in Africa rejected the demand. That choice made the conflict a struggle over whether a general in Spain or the council at home owned foreign decisions. The argument was real inside the city even though the march went ahead.",
+      consequence: "Roman recovery in 214 gave the inhabitants citizenship and funded monuments still traceable on the ridge: an acropolis along the curved crest, temples of Diana and Venus, an aqueduct built in successive Iberian, Roman, and Moorish techniques, and a theatre raised under Septimius Severus and Caracalla. Those stones show a community rebuilt in Rome’s image. They do not show the agony of the blockade. The conflict that began when surrender was refused lasted far longer than the masonry of the later peace. Visitors who come for the theatre are looking at the sequel, not at the siege works of 219.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Saguntum', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/place/Sagunto', publisher: 'Encyclopaedia Britannica' },
-    { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Saguntum",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britannica.com/place/Sagunto",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "The African captain in the west surrounded a shore settlement. Its loss would anger the great city across the water.",
+    what: "The ring of soldiers lasted many moons. In that year the settlement was taken.",
+    consequence: "The great city demanded the captain be handed over. The demand was refused, and a long struggle began.",
+  },
 };
 
 const saguntum219Place: EraLine = {
@@ -708,7 +830,11 @@ const saguntum219Place: EraLine = {
   mover: 'Carthage',
   summary: 'In 219 Hannibal took Saguntum, the coastal town now called Sagunto, after a blockade of eight months, and the Second Punic War followed.',
   waypoints: [{ name: 'Sagunto', lat: 39.6792916, lng: -0.2786451 }],
-  sources: saguntum219.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Saguntum', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/place/Sagunto', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
+  ],
 };
 
 export const ticinus218: EraEvent = {
@@ -720,30 +846,41 @@ export const ticinus218: EraEvent = {
   fronts: ['italy'],
   countries: ['Carthage', 'Rome'],
   figures: ['hannibal'],
-  note: 'The year 218 is shared. The battle narrative alone prints late November, names Publius Cornelius Scipio, and places the fight on the west bank near modern Pavia. The life places a cavalry engagement at the Ticinus east of Turin, after the army had reached the Po plains in October 218, and it dates a second victory at the Trebia to December 218. Those months and the two towns are not in both, so the year is kept and the ground is left unpinned. Strengths are printed by the battle narrative only.',
+  note: "The battle narrative dates the action to late November 218 BC on the west bank of the lower Ticinus, west of Pavia, under Hannibal and Publius Cornelius Scipio, with about 6,000 Punic cavalry against 3,600 Roman and allied horse. Livius places 38,000 soldiers and 8,000 cavalry on the Po near Turin in October 218, a cavalry success east of Turin, and 14,000 Gallic volunteers immediately afterwards. The year 218 is shared. The bank and the month are not.",
   mapNote:
     'The fight was a cavalry action on the river Ticinus in 218. One narrative places that river east of Turin, and the other places the west bank near Pavia, so the two towns are not one shared site and nothing is pinned.',
   levels: {
     primary: {
-      cause: 'In 218 Hannibal’s Carthaginian army was campaigning in northern Italy, and Rome sent a force to meet it.',
-      what: 'The meeting was a cavalry action beside the river Ticinus. The Carthaginian horse defeated the Romans.',
-      consequence: 'Hannibal remained in Italy with a winning mounted arm, and the land war against Rome continued.',
+      cause: "Hannibal had crossed the Alps into the Po plain, and Rome sent horsemen to stop him raising the local Gauls.",
+      what: "In 218 BC horsemen met beside the Ticinus, and the Punic horse beat the Roman riders.",
+      consequence: "Gauls flocked to the winner, the Roman force fell back, and the war in northern Italy went on.",
     },
     secondary: {
-      cause: 'The Italian campaign of 218 brought a Carthaginian army onto the northern plains, and Rome sent troops to meet it before the local peoples could join the invader. A life of the general sets that march on the Po. A battle narrative sets the meeting in the same year and treats it as part of the war that had just begun. The Roman leader’s name is given in only one of those pages.',
-      what: 'What both describe is a cavalry engagement at the river Ticinus in which the Carthaginians won. The life locates that river east of Turin. The battle narrative locates the flat country on the west bank, not far from modern Pavia. Those are different reference towns for the same river, and neither page prints a village both will accept, so no point is given for the field. Counts of horse are in the battle narrative alone.',
-      consequence: 'The defeat did not end the invasion. The life goes on to allies who joined the camp and to a later victory on another river. The battle narrative keeps its attention on the Ticinus itself and on the Roman leader’s wound. The sequel they do not tell in the same words is left aside. What both allow is a Carthaginian cavalry success in 218 and an army that was still in Italy afterwards.',
+      cause: "Publius Cornelius Scipio brought roughly 3,600 Roman, allied, and Gallic cavalry, plus a large and uncertain number of velites, up to 4,500, and as many as 2,000 Gallic mounted infantry. Facing him were about 6,000 Libyan and Iberian troopers. Hostilities had been declared early that year over claims in the peninsula. The African column had come through Gaul and over the high passes into Cisalpine country, where many tribes already resented outside rule.",
+      what: "The action was a cavalry fight, not a clash of legions. Losses were slight on the attacking side and severe on the other. The consul was injured and had to be pulled out. He then dug a fortified camp and waited for reinforcement while his opponent recruited among neighbouring peoples.",
+      consequence: "In December Tiberius Longus arrived with the relieving force. The Punic commander then heavily beat him on the Trebia. Through the following spring, strengthened by fresh tribal warriors, the invaders moved south into the peninsula and campaigned there for twelve years. The opening clash had shown that mounted screens would not hold this army.",
     },
     university: {
-      cause: 'The action belongs to the opening season of the Italian war, after Hannibal had brought his army onto the northern plains and before the larger fights that followed. A biographical narrative says Rome sent troops because the peoples of the plain might throw off their subjection. A battle narrative, written around this engagement rather than around the whole march, sets the meeting in 218 and names the Roman leader, who was wounded. The month, the Alpine timetable, and that leader’s name are not a single shared calendar, so the year alone is used. The cause kept here is Hannibal’s presence in northern Italy in 218 and Rome’s decision to meet him.',
-      what: 'The engagement itself is thin once the disagreed geography is set aside. Both pages make it a cavalry fight on the Ticinus, and both give it to the Carthaginians. One situates the river east of Turin. The other situates the west bank of the lower Ticino near Pavia, and adds that the precise spot is unknown. East of one city and west of another can describe one stretch of river, but the pages do not name that stretch by a common town, and a point on either city would belong to only one page. Nothing in either text is copied as a coordinate. Strengths and the rescue of a wounded father appear in the battle narrative only.',
-      consequence: 'The skirmish mattered because it was an early Roman reverse and because it did not drive the invaders out of Italy. The biographical narrative continues to allies who then joined and to a further victory on another river. The battle narrative does not need that sequel to establish the Ticinus result, and it spends its aftermath on the Roman leader. Those continuations stay with the page that prints them. The consequence both pages support is narrower: Hannibal’s cavalry beat a Roman force on the Ticinus in 218, and the Carthaginian army remained in the field in Italy.',
+      cause: "In October 218, on the chronology of the march given in the life, 38,000 soldiers and 8,000 horse reached the plains along the Po near Turin. Communities recently subjected to Rome were ready to throw off that yoke. After the success, some 14,000 of them volunteered at once. That figure is a political fact as much as a military one: the value of the win was the alliance it unlocked, not the handful of squadrons left on the grass. A march that had begun in Spain and crossed the Alpine chain now had a local base of manpower.",
+      what: "The riverside position is genuinely uncertain. A west-bank site on the lower course, in the flat country west of Pavia, is argued for late November. An east-bank site, toward Turin, is argued for the weeks after an October arrival on the Po plain. Those districts lie well apart, and nothing in these reports settles the turf. November and October can share an autumn only if the clash came soon after the descent from the mountains. Even then the bank itself, sunrise side or sunset side, stays open. For a map, the river’s name is safer than either town.",
+      consequence: "Fourteen thousand new local volunteers changed the arithmetic of the invasion overnight. Whatever the precise turf, west of Pavia or east of Turin, the political effect sat on the northern plain: communities recently forced under Roman rule now had a winner to join. Few men down on the African side, and many on the other, match a fight of squadrons rather than of massed foot. The general’s injury explains the pause that followed, without requiring a street address for the melee. Carthage held the initiative in that country. The northern screen had failed at the first contact with the army from Africa.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Ticinus', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/person/hannibal-3-barca/', publisher: 'Livius' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Ticinus",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/person/hannibal-3-barca/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "A Punic host was already marching in the north of the peninsula. The great city dispatched men to stop it.",
+    what: "Riders clashed along a watercourse. The Punic riders beat the enemy horsemen.",
+    consequence: "The Punic chief stayed on the peninsula with triumphant riders. The ground struggle went onwards.",
+  },
 };
 
 
@@ -760,29 +897,40 @@ export const ilipa206: EraEvent = {
   fronts: ['iberia'],
   countries: ['Roman Republic', 'Carthage'],
   figures: ['scipio_africanus'],
-  note: 'Both pages date the battle to 206 BC and place Ilipa at Alcalá del Río, near Seville. Spring, a camp near Esquivel, and the claim that the victory permanently ended Carthaginian rule in Iberia are in the battle narrative. A dawn deployment, veterans on the wings, and the taking of Gades are in the life of Scipio. Infantry and elephant totals are in the battle narrative only.',
+  note: "Both the battle article and Britannica place Ilipa in 206 BC at Alcalá del Río, near Seville, and both have Scipio destroy the armies of Hasdrubal, son of Gisco, and Mago. The article cites Polybius for 74,000 Carthaginians, 32 elephants, and 48,000 Romans, Livy for 54,500 against 55,000, and a modern estimate of 64,000, and it allows a plain near Esquivel. Britannica describes days of skirmishing, a dawn change of order, veteran flanking moves, Spanish allies holding the centre, flight, and the taking of Gades.",
   mapNote: 'Ilipa, at the town now called Alcalá del Río near Seville, where Scipio Africanus destroyed the Carthaginian armies in Spain in 206 BC.',
   levels: {
     primary: {
-      cause: 'In 206 BC two Carthaginian armies still stood in Spain, under Hasdrubal, son of Gisco, and Mago. Scipio Africanus fought them at Ilipa.',
-      what: 'After several days of skirmishing he broke their line. The armies of Hasdrubal, son of Gisco, and of Mago were destroyed, and both commanders fled.',
-      consequence: 'Carthage no longer had a field army in Spain. The defeat at Ilipa closed the Spanish war Scipio had set himself to finish.',
+      cause: "In 206 BCE two Carthaginian armies still stood in Spain under Hasdrubal, son of Gisco, and under Mago.",
+      what: "Scipio Africanus fought them at Ilipa, near Seville, and broke both armies.",
+      consequence: "The commanders fled, and Carthage no longer had a field army left in Spain.",
     },
     secondary: {
-      cause: 'In 206 BC Scipio brought two Carthaginian armies to battle at Ilipa. They were commanded by Hasdrubal, son of Gisco, and by Mago. Both pages place that ground at Alcalá del Río, near Seville. One page says he had declined to chase the commander who had already left for Italy. The longer battle narrative adds Iberian and Numidian allies on the Carthaginian side. The shared cause is Scipio’s decision to fight those armies in Spain.',
-      what: 'The armies watched one another for several days and fought only lightly. Then the Romans changed the pattern and won. One page has Scipio come up at dawn, put veterans on the wings, and leave Spanish allies to hold the centre. The battle narrative says he surprised the host and routed it. Hasdrubal and Mago escaped. Dawn, the wing attack, and the Spanish allies are one page’s tactics. Surprise after days of skirmishing, and the ruin of both armies, are told by both.',
-      consequence: 'Those armies did not fight again in Spain. One page says the victory permanently ended Carthaginian rule in Iberia and cut off silver and recruits for Italy. The other says Scipio afterwards secured Gades. Silver, the word permanently, and Gades each sit on a single page. What both allow is the destruction of the Carthaginian armies at Ilipa in 206 BC.',
+      cause: "After other defeats, Hasdrubal son of Gisco and Mago Barca gathered Iberian and Numidian allies at Ilipa, which is Alcalá del Río near Sevilla, to face the Roman commander who had refused to chase a third general into Italy.",
+      what: "Several days of posturing and light skirmishing made the array look routine. On the morning of battle the Roman order was changed, so that strength met weakness, and the Carthaginian line was destroyed.",
+      consequence: "Hasdrubal and Mago fled the field at once. Securing Gades, that is Cádiz, then completed Roman control of the peninsula and closed the Spanish war this commander had chosen to finish.",
     },
     university: {
-      cause: 'Two Carthaginian armies were still in Spain after Hasdrubal Barca had left for Italy. Scipio’s task, in the life of the general, was to defeat the forces that remained. The battle page reaches Ilipa after that departure and after fresh troops had come from Carthage. The year both pages print is 206 BC, and the place both name is Ilipa, identified with Alcalá del Río beside Seville. A battle sketch adds the season spring and a camp near Esquivel. A life of the general does not. Season and village stay with the sketch. The cause in common is the decision to fight the armies still in Spain.',
-      what: 'Contact lasted several days before the decision. Light fighting and a show of routine gave way to a sudden Roman assault. The biographical page describes a dawn deployment, veterans thrown wide, and unreliable local allies pinning the enemy mass. The battle page records surprise and a decisive beating, then the flight of Hasdrubal and Mago. Elephant counts, infantry totals, and the dawn diagram are not printed twice, so they are not treated as common fact. The action both describe is the breaking of those two armies at Ilipa.',
-      consequence: 'Spain ceased to be a Carthaginian base for the Italian war. The battle page calls the result the permanent end of Carthaginian rule in Iberia. The life says the armies were destroyed and that Gades was then secured. Neither claim is copied into the other page, and neither numeral of strength is shared. Setting those extras aside, both leave Scipio victorious at Ilipa and the Carthaginian field forces in Spain finished in 206 BC.',
+      cause: "When the other Hasdrubal slipped away to join his brother in Italy, pursuit across the Pyrenees was declined as an impossible task. The mission that remained was the pair of armies still in the peninsula. That choice kept Roman veterans, Spanish allies, and the enemy’s elephants inside one theatre instead of splitting the effort between a chase and a conquest. Ilipa is the battle that cashed the decision.",
+      what: "Polybius and Livy do not agree the size of what stood on the plain. One reckoning gives the Carthaginian side 70,000 foot, 4,000 horse, and 32 elephants, against 45,000 foot and 3,000 horse. Another gives 50,000 foot and 4,500 horse, against a Roman total of 55,000. A modern estimate of 64,000 sits between them. The manoeuvre is less disputed than the roll: Roman veterans executed the flank moves while fickle Spanish allies fixed the enemy centre, and the dawn deployment threw away the pattern of the previous days.",
+      consequence: "The plain east of Alcalá del Río, perhaps by the village of Esquivel where a camp has been proposed, saw the end of Punic field power in Iberia. Silver and manpower from that country could no longer feed a land invasion of Italy. Gades was the last great harbour to be secured. With Spain in hand, the same general could turn, once consul, toward Africa, leaving the army in southern Italy contained rather than treated as the only front.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ilipa', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Scipio-Africanus', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Ilipa",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Scipio-Africanus",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Far-off camps waited in a hot land. A young chief went to clash.",
+    what: "Small fights ended when he snapped their row. The bosses ran away.",
+    consequence: "Visiting fighters left the open ground. His chosen task was done.",
+  },
 };
 
 const ilipa206Place: EraLine = {
@@ -794,7 +942,10 @@ const ilipa206Place: EraLine = {
   mover: 'Roman Republic',
   summary: 'In 206 BC Scipio Africanus destroyed the remaining Carthaginian field armies at Ilipa, the town now called Alcalá del Río near Seville.',
   waypoints: [{ name: 'Alcalá del Río', lat: 37.5180979, lng: -5.9820180 }],
-  sources: ilipa206.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ilipa', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Scipio-Africanus', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 /**
@@ -811,29 +962,40 @@ export const thapsus46: EraEvent = {
   fronts: ['maghreb'],
   countries: ['Roman Republic'],
   figures: ['julius_caesar'],
-  note: 'Both pages set the battle in 46 BC at the seaport of Thapsus and say Caesar defeated the army of Metellus Scipio, and that Cato at Utica killed himself. They do not agree the day. The battle narrative prints 6 April 46 BC on the Julian calendar, and a footnote on that page moves the Julian day to 7 February, while the encyclopaedia prints 6 February 46 BC and also calls it Julian. The year alone is used. Ras Dimas is the battle narrative’s modern name. The encyclopaedia places the port about five miles east of Teboulba, so the two modern descriptions are not one town. Troop totals, the number killed, and the three weeks are encyclopaedia only.',
+  note: "The year 46 BCE, the port of Thapsus, Caesar’s defeat of Metellus Scipio, and Cato’s suicide at Utica are shared. The day is not: 6 April 46 BCE, called Julian, stands against 6 February 46 BCE. Troop totals and the figure of about 10,000 slaughtered belong to those differing strength lists, not to a single roll.",
   mapNote: 'Thapsus, a seaport on the African coast, where Caesar defeated Metellus Scipio in 46 BC. One account calls the site modern Ras Dimas. The other places the harbour east of present-day Teboulba.',
   levels: {
     primary: {
-      cause: 'In 46 BC, in the Roman civil war, Julius Caesar besieged the African seaport of Thapsus. Metellus Scipio brought an army to relieve the port.',
-      what: 'Caesar’s army defeated the force Scipio had brought up. The relieving line failed, and Caesar held the field at Thapsus.',
-      consequence: 'The defeat left Caesar the winner of the African fighting. Cato, who held Utica, killed himself rather than surrender.',
+      cause: "In 46 BCE Julius Caesar was besieging the African port of Thapsus when Metellus Scipio marched a relieving army to save it.",
+      what: "Caesar’s soldiers rushed the relieving line before their officers could hold them, and Scipio’s army was overrun.",
+      consequence: "Caesar became master of Roman Africa. Cato, who held Utica, killed himself rather than surrender.",
     },
     secondary: {
-      cause: 'The civil war between Caesar’s side and the opposing Roman party had reached Africa. Caesar invested the seaport of Thapsus. Metellus Scipio brought an army to raise that siege. One page dates the battle to 6 April 46 BC on the Julian calendar. The other dates it to 6 February 46 BC, also called Julian. The year 46 BC is the date both print. The cause they share is Caesar’s siege and Scipio’s attempt to break it.',
-      what: 'The relieving army drew up to approach the city, and Caesar’s men went forward. One page says officers could not restrain their soldiers, who then overwhelmed the enemy and killed about 10,000. The battle narrative describes marshes and a forced choice of approach, and elephants that panicked. Troop totals, the marsh, and the elephants are one page or the other. What both record is that Caesar’s army beat Metellus Scipio’s at Thapsus in 46 BC.',
-      consequence: 'Resistance in Roman Africa collapsed after the field was lost. Cato, who commanded at Utica, took his own life rather than yield. One page says Caesar had conquered Roman Africa within three weeks. The other follows Cato’s death and Scipio’s attempt to reach Spain. The three weeks and the Spanish flight are single pages. The result both support is Caesar’s victory and Cato’s suicide at Utica.',
+      cause: "Quintus Metellus Scipio, Pompey’s father-in-law, brought the Optimate army and King Juba I of Numidia up to relieve the harbour. Caesar had already walled Thapsus with a double circumvallation, and his fleet blockaded the roadstead. The Marsh of Moknine left only narrow dry approaches, so Scipio had to form on the northern corridor instead of a broad front. Labienus, Petreius, Afranius and a squadron under Varus stood with that coalition.",
+      what: "Centurions could not restrain the besiegers. They surged, smashed the waiting formation, and went on killing after the line had collapsed. Juba’s elephants were present and did not stop the charge. About ten thousand of the defeated were cut down in the uncontrolled pursuit. The garrison commander Vergilius was left inside a port his relief had failed to open.",
+      consequence: "Within three weeks Caesar had conquered Roman Africa. At Utica, Cato the Younger refused pardon and took his own life, so the senatorial cause in that province died with its most stubborn civilian leader. The African port war was over, and no second capital remained there for Pompey’s heirs.",
     },
     university: {
-      cause: 'Africa was the theatre of the civil war still being fought in 46 BC. Caesar sat down before Thapsus, a seaport on that coast, and Metellus Scipio marched to relieve the town. The calendar is not agreed. A battle article prints 6 April 46 BC and calls it Julian, while an encyclopaedia article prints 6 February 46 BC and also calls it Julian. A footnote on the battle article even shifts the Julian day to 7 February. No day is therefore used. The year both articles print, 46 BC, is the date of the siege and of the relief attempt.',
-      what: 'Scipio meant to break the blockade along a narrow approach to the port. Caesar’s army did not wait out a long standoff, and the opposing line failed. The encyclopaedia gives large legionary totals and a slaughter after the officers lost control. The battle article spends its space on walls of circumvallation, a marsh, and elephants that turned on their own ranks. Those arrangements and those numerals are not common text. The engagement both describe is Caesar’s men beating the army Scipio had brought to Thapsus.',
-      consequence: 'Utica did not outlast the news from the field. Cato commanded there and chose death over surrender, a fact both articles state. The encyclopaedia then gives Caesar three weeks in which Roman Africa was conquered. The battle article follows the suicide and a failed escape toward Spain. Timing of the conquest and the escape route stay on the page that prints them. What remains is a defeat of Scipio at Thapsus and the end of Cato’s resistance at Utica in 46 BC.',
+      cause: "Africa was the senatorial remnant’s last large theatre after Pompey’s death. Holding a friendly harbour mattered more than a symbolic stand in the interior, which is why Scipio tried to raise the siege rather than wait inland. Caesar’s February arrival, the double ditch, and the ships offshore turned Thapsus into a trap with two land necks. The Marsh of Moknine did the geometric work: a relieving host of many legions had to thread a corridor, where depth of formation was wasted and a sudden rush from the besiegers could strike the whole column in flank and front together. Geography, not a lack of Numidian kings, constrained Juba’s alliance.",
+      what: "The calendar will not sit still. A heading dates the engagement to 6 April 46 BCE and labels that day Julian, while another statement of the same battle gives 6 February 46 BCE, and the siege operations are already under way at the beginning of February. Troop figures sway as widely. Fourteen legions, some 70,000 men and 15,000 horse, oppose roughly 60,000 under Caesar; wider brackets say 50,000 to 70,000 and at least twelve legions against 70,000 to 90,000, with sixty elephants. Nearly 1,000 casualties are assigned to the winners and about 10,000 to the losers. The shared operational fact is narrower than any of those totals: officers lost control, the corridor was overrun, and the killing continued after resistance ended.",
+      consequence: "The political killing at Utica mattered as much as the tactical overrun. Cato’s suicide denied Caesar a living symbol of reconciled senatorial honour and advertised that pardon would not reassemble the old ruling circle. Three weeks from the victory to the conquest of Roman Africa is a very short pacification, which suggests the opposing field army, not a web of inland fortresses, had been the real obstacle. Modern Ras Dimas marks the ancient port on one description of the shore. What travelled out of Africa was the lesson that Caesar’s veterans, once loosed, could finish a civil-war army faster than their general could order them to take prisoners.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Thapsus', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Thapsus', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Thapsus",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Thapsus",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "A famous fighter trapped a seaside town. Another chief came to save it.",
+    what: "The famous fighter beat the rescue row. He kept the ground.",
+    consequence: "He became master of that land’s fights. A stubborn man in another town took his own life.",
+  },
 };
 
 /**
@@ -849,29 +1011,40 @@ export const arausio105: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['Roman Republic', 'Cimbri'],
   figures: ['quintus_servilius_caepio', 'gnaeus_mallius_maximus'],
-  note: 'Both pages date the defeat to 6 October 105 BC and identify Arausio with Orange in southern France. Both name Quintus Servilius Caepio and Gnaeus Mallius Maximus, and both say Caepio attacked during Mallius’s negotiations. The battle narrative places the field between the town and the Rhône, calls the loss worse than Cannae, and gives totals as high as 80,000 legionaries. The encyclopaedia says Mallius was sent from Italy and gives no totals. Both pages say the Cimbri and the Teutoni did not march into Italy at once, and both link the disaster to Marius’s consulships and his army reforms.',
+  note: "Britannica and the battle article both date the defeat to 6 October 105 BC at Arausio, now Orange. Both name Caepio and Gnaeus Mallius Maximus, and both say Caepio attacked the Cimbri during the consul’s negotiations, after which both Roman armies were destroyed. Plutarch places the day one before the nones of October. The battle article adds the Rhône camps, Caepio’s refusal to serve under a novus homo, Boiorix and Teutobod, losses thought to reach 80,000 legionaries and 40,000 others, a comparison with Cannae, and the Marian reforms. Britannica adds the invasion of Transalpine Gaul about 110 and Mallius’s dispatch from Italy, without totals.",
   mapNote: 'Arausio, the town now called Orange in southern France, where the Cimbri and the Teutoni destroyed two Roman armies on 6 October 105 BC.',
   levels: {
     primary: {
-      cause: 'In 105 BC the Cimbri and the Teutoni met two Roman armies at Arausio, now Orange in southern France.',
-      what: 'On 6 October the proconsul Caepio attacked the Cimbri while the consul Mallius was still negotiating. Both Roman armies were destroyed.',
-      consequence: 'The invaders did not march on into Italy at once. The disaster brought Gaius Marius repeated consulships and a reform of the army.',
+      cause: "On 6 October 105 BCE the Cimbri and the Teutoni met two Roman armies at Arausio, now Orange, in southern France.",
+      what: "The proconsul Caepio attacked the Cimbri while the consul Mallius was still negotiating. Both Roman armies were then destroyed.",
+      consequence: "Neither force survived the day. The invaders had wiped out the troops sent to stop them.",
     },
     secondary: {
-      cause: 'The Cimbri and the Teutoni were in Gaul. Rome answered with two separate armies near Arausio, the town both pages identify with Orange in southern France. Proconsul Quintus Servilius Caepio commanded one. Consul Gnaeus Mallius Maximus commanded the other. One page says Mallius had been sent from Italy that year to reinforce Caepio. The other says he led legions north. The reinforcement and the word Italy belong to one page. The cause both print is two Roman armies facing those tribes at Arausio in 105 BC.',
-      what: 'Mallius opened talks with the invaders. While the talks continued, Caepio attacked the Cimbri on 6 October. His force was destroyed, and the consul’s army was pulled into the same defeat. One page calls the blow a unilateral assault on the camp and blames haste. The other says simply that he attacked during the negotiations and was overwhelmed. Camp, haste, and any count of dead are one page’s additions. The course both give is Caepio’s attack on 6 October and the loss of both armies.',
-      consequence: 'The victors did not go straight into Italy, and Rome had time to recover. The scale of the loss forced new commands. Both pages connect the disaster with the repeated consulships of Gaius Marius and with his army reforms. One page calls Arausio worse than Cannae and doubts how sudden the reforms were. The other names no comparison and no doubt. Cannae and the doubt stay aside. The consequence they share is a pause before Italy and Marius’s reformed army.',
+      cause: "The Cimbri and the Teutoni had entered the province of Transalpine Gaul about 110. In 105 the consul Gnaeus Mallius Maximus was sent from Italy to reinforce the proconsul Quintus Servilius Caepio, and he opened talks.",
+      what: "Caepio would not wait on those talks. He attacked, was overwhelmed, and the consul’s army was drawn into the same fighting and destroyed beside the Rhône, where the two commands had camped apart.",
+      consequence: "Divided command, not a shortage of legions on paper, produced the annihilation in full. A novus homo held the senior legal rank, and the noble proconsul refused to serve under him.",
     },
     university: {
-      cause: 'The crisis sat on the Rhône only in the longer telling. What both pages establish is a collision in southern Gaul in 105 BC, at Arausio, now Orange. Migratory Cimbri and Teutoni were already in Gaul. Rome’s reply was divided: a proconsul, Quintus Servilius Caepio, and a consul, Gnaeus Mallius Maximus, each with an army, and no single command. An encyclopaedia has the consul sent from Italy as a reinforcement. A battle narrative has him leading legions north while another magistrate stayed in Rome. Those journeys are not the same sentence. The cause in common is the divided Roman force in front of the migrants.',
-      what: 'Negotiation and assault fell on the same day and undid both camps. Mallius was treating with the tribes. Caepio struck the Cimbri anyway, on 6 October 105 BC, and the strike failed. The consul’s troops were then drawn in and destroyed with the proconsul’s. A battle narrative speaks of a hasty charge against a camp and of annihilation. An encyclopaedia speaks of an attack during talks and of an overwhelmed column. Neither version’s dead-count is printed by the other, so no total is given. The shared action is the mistimed attack and the loss of the two armies.',
-      consequence: 'Italy was not entered on the heels of the victory. That pause is explicit in both pages, and it is what let Rome elect again. The wreckage at Orange produced the successive consulships of Marius and the rebuilding of the legions associated with his name. A comparison with Cannae, and a doubt about how abrupt the reforms were, appear in the battle narrative alone. They are not repeated as fact. The lasting result both pages allow is Marius’s run of consulships and the army reform that followed Arausio.',
+      cause: "Plutarch’s life of Lucullus fixes the day as the eve of the nones of October, which is 6 October 105. By then the migrating peoples under Boiorix and Teutobod had been inside Rome’s Transalpine province for several years. The institutional answer was two armies, not one: Mallius as consul of the year, Caepio as proconsul already on the Rhône. Law gave the consul precedence. Birth and habit did not. Maximus was a new man, without aristocratic ancestry and without a soldier’s reputation, and Caepio camped on the opposite bank rather than accept a single camp and a single plan.",
+      what: "Negotiation and assault ran on top of each other. While Mallius treated with the invaders, Caepio struck the Cimbri. The first Roman force was overwhelmed. The second was pulled into the wreck and died with it. Coordination that the dual command was supposed to supply never formed. Estimates of the dead run as high as 80,000 legionaries and 40,000 auxiliaries and camp followers, a total spoken of as 120,000 and as worse than Cannae. The tribal host is sometimes put near 200,000 and its own dead near 15,000, figures still too loosely anchored to treat as a muster. The destruction of both Roman armies is the fact. The arithmetic is an estimate.",
+      consequence: "The scale of the loss, if the high figures are even roughly right, left the Republic short of trained legions on the northern approach to Italy. Gaius Marius received repeated consulships and remodelled recruitment and organisation in the reforms that kept their shape for centuries. The migrants did not at once turn the victory into a march down the peninsula. The constitutional lesson was sharper than the geography: two generals who would not share a bank of the Rhône had spent the armies the Senate had still been able to field.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Arausio', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Arausio', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Arausio",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Arausio",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Wandering peoples faced a pair of soldier hosts in the sunny south.",
+    what: "One boss charged during talks. The other boss was not ready. Each host was wiped out.",
+    consequence: "The wanderers paused before the peninsula. Shock gave one man many terms and a changed host.",
+  },
 };
 
 const arausio105Place: EraLine = {
@@ -883,7 +1056,10 @@ const arausio105Place: EraLine = {
   mover: 'Cimbri',
   summary: 'On 6 October 105 BC the Cimbri and the Teutoni destroyed two Roman armies near Arausio, the town now called Orange in southern France.',
   waypoints: [{ name: 'Orange', lat: 44.1371311, lng: 4.8078783 }],
-  sources: arausio105.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Arausio', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Arausio', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 export const quintusServiliusCaepio: EraFigure = {
@@ -954,6 +1130,11 @@ export const forumGallorum43: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Mutina', publisher: 'Wikipedia' },
     { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/3*.html', publisher: 'University of Chicago' },
   ],
+  story: {
+    cause: "While Mark Antony surrounded Mutina, Senate troops marched north. Consuls Pansa and Hirtius advanced alongside young Octavian.",
+    what: "Fierce combat erupted inside Forum Gallorum village. Both Antony and Pansa suffered heavy casualties, unlike Hirtius.",
+    consequence: "Soldiers pulled back toward Mutina next day. Antony’s blockade held firm, setting up another clash.",
+  },
 };
 
 export const mutina43: EraEvent = {
@@ -988,6 +1169,11 @@ export const mutina43: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Mutina', publisher: 'Wikipedia' },
     { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/3*.html', publisher: 'University of Chicago' },
   ],
+  story: {
+    cause: "Mark Antony trapped Decimus Brutus within modern Modena. Rome’s Senate dispatched consuls to rescue him.",
+    what: "Hirtius and Octavian stormed Antony’s camp in 43 BC. Hirtius died fighting, and Octavian rescued his corpse.",
+    consequence: "Antony abandoned the blockade and retreated. With both consuls dead, Octavian took command of the victorious troops.",
+  },
 };
 
 export const aulusHirtius: EraFigure = {
@@ -1107,6 +1293,11 @@ export const aquaeSextiae102: EraEvent = {
       publisher: 'University of Chicago',
     },
   ],
+  story: {
+    cause: "Teutones and Ambrones warriors headed toward the Alps. Roman general Gaius Marius tracked them with his legions.",
+    what: "In 102 BC, Marius attacked near modern Aix-en-Provence. His soldiers crushed both migrating tribes at Aquae Sextiae.",
+    consequence: "Those invaders never crossed into Italy. One year later, Marius also beat the Cimbri at Vercellae.",
+  },
 };
 
 const aquaeSextiae102Place: EraLine = {
@@ -1164,6 +1355,11 @@ export const vercellae101: EraEvent = {
       publisher: 'University of Chicago',
     },
   ],
+  story: {
+    cause: "Cimbri warriors still roamed northern Italy in 101 BC. They faced Roman legions across wide flat ground.",
+    what: "Marius and Catulus joined forces near modern Vercelli. Together they shattered the Cimbri host at Vercellae.",
+    consequence: "That victory finished the Cimbrian War. Northern invaders never reached Rome to capture the capital.",
+  },
 };
 
 const vercellae101Place: EraLine = {
@@ -1221,6 +1417,11 @@ export const colline82: EraEvent = {
       publisher: 'University of Chicago',
     },
   ],
+  story: {
+    cause: "Pontius Telesinus led Samnite fighters toward Rome in 82 BC. Sulla hurried back from fighting Marian rivals.",
+    what: "Both sides clashed fiercely outside Porta Collina. After tough combat, Sulla’s troops scattered the Samnite attackers.",
+    consequence: "Sulla won total power over Rome, ending civil strife. He soon outlawed his political opponents.",
+  },
 };
 
 const colline82March: EraLine = {
@@ -1324,6 +1525,11 @@ export const athens86: EraEvent = {
     { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Sulla*.html', publisher: 'University of Chicago' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sulla,_Lucius_Cornelius', publisher: '1911 Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "Aristion governed Athens on behalf of Pontus’s ruler Mithridates. Roman general Sulla marched there to seize control.",
+    what: "Sulla blockaded Piraeus and surrounded Athens. His troops broke inside on 1 March 86 BC, looting thoroughly.",
+    consequence: "Aristion’s rule collapsed during the plunder. Mithridates lost his key Greek stronghold.",
+  },
 };
 
 const athens86Place: EraLine = {
@@ -1399,6 +1605,11 @@ export const munda45: EraEvent = {
       publisher: 'University of Chicago',
     },
   ],
+  story: {
+    cause: "Pompey’s sons resisted Julius Caesar from Spain. Caesar marched west to confront them in March 45 BC.",
+    what: "Fierce fighting erupted on 17 March 45 BC. Roman legions overwhelmed their rivals on Munda’s battlefield.",
+    consequence: "This triumph finished Caesar’s final military campaign. He headed home to Rome victorious.",
+  },
 };
 
 export const dyrrhachium48: EraEvent = {
@@ -1443,6 +1654,11 @@ export const dyrrhachium48: EraEvent = {
       publisher: '1911 Encyclopaedia Britannica',
     },
   ],
+  story: {
+    cause: "Caesar tried trapping Pompey’s troops in 48 BC. He built lines around modern Durrës.",
+    what: "Pompey broke through and beat Caesar’s men. Caesar retreated eastward toward Thessaly’s broad plains.",
+    consequence: "Despite this setback, Caesar kept fighting. Both rivals marched toward Pharsalus for their decisive showdown.",
+  },
 };
 
 const dyrrhachium48March: EraLine = {
@@ -1507,6 +1723,11 @@ export const zela47: EraEvent = {
       publisher: 'University of Chicago',
     },
   ],
+  story: {
+    cause: "King Pharnaces roamed freely across Asia Minor. Caesar brought his legions to stop him in 47 BC.",
+    what: "Caesar crushed Pontic forces near modern Zile. That swift triumph happened on 2 August 47 BC.",
+    consequence: "Caesar famously summed up his rapid success. He wrote that he came, saw, and conquered.",
+  },
 };
 
 const zela47Place: EraLine = {

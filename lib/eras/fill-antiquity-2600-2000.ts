@@ -9,36 +9,40 @@ export const enmetenaUrlumma: EraEvent = {
   fronts: ['asia'],
   countries: ['Lagash', 'Umma'],
   figures: ['enmetena'],
-  note: 'One account dates his reign about 2400 BCE and writes Ur-Lumma. A chronicle writes Urlumma and says Enmetena, not Enanatum, finally defeated him. A museum notice of the foundation cone dates the prince 2404–2375 BC and recounts the border contention without narrating the killing. No single year is printed by both, so none is given in the account of the fight. The year used here is 2400 BCE, the reign date of the first account. Umma’s mound is not fixed: one page sets it at Tell Jokha and also at Umm al-Aqarib.',
+  note: "Enmetena’s cone is the fullest surviving narrative of the border war. It claims the final defeat of Urlumma and his death in Umma, whereas Enanatum I only reports driving him back to the border. Jerrold S. Cooper argues that the father’s silence about the death means he was badly wounded. A working date of about 2400 BCE is used because no shared campaign year is printed. Il, Urlumma’s nephew, afterwards diverted the boundary channels of Ningirsu and Nanshe.",
   mapNote: 'The point carries the ancient name Umma, after the mound town of the god Shara whose rulers quarrelled with Lagash; which modern mound it is, Tell Jokha or Umm al-Aqarib, the accounts do not settle.',
   levels: {
     primary: {
-      cause: 'Ur-Lumma of Umma crossed into Lagash while Enmetena, the son of Enannatum, held that city.',
-      what: 'Enmetena beat Ur-Lumma in the fighting. Ur-Lumma fled home to Umma, and there he was killed.',
-      consequence: 'Lagash kept the victory. The quarrel with Umma went on after Umma’s ruler was dead.',
+      cause: "Ur-Lumma of Umma crossed the border into Lagash while Enmetena, son of Enannatum, held the city for his house.",
+      what: "Enmetena defeated him in the field. Ur-Lumma left his charioteers, fled back to Umma, and was killed in that city.",
+      consequence: "Lagash kept the disputed ground for a time, but Umma’s next ruler, Il, soon tampered with the boundary canals again.",
     },
     secondary: {
-      cause: 'Lagash and Umma had long quarrelled over their shared border when Ur-Lumma, ruler of Umma, took the field against Enannatum and afterwards against Enmetena, Enannatum’s son. One telling says the son, rather than the father, struck the final blow. The other says Ur-Lumma was beaten while fighting both men. The cause they share is that attack from Umma.',
-      what: 'Ur-Lumma lost, left behind the charioteers who had marched with him, and ran back to Umma, where he died. One account names Enmetena as the man who beat him and places the death inside Umma. The other names the same flight and the same capital. No total of soldiers is printed by both. The course in common is a Lagash success and the death of Umma’s leader in his own city.',
-      consequence: 'A written Lagash success remained, and the ruler who had led Umma was dead. One account then follows Enmetena’s later dispute with the man who ruled Umma next. The other stops at the defeat and the flight. The two notices do not print one reign-year, so none is stated. What stands is the victory, and a border quarrel that did not stop with that death.',
+      cause: "Ditches sacred to Ningirsu and to Nanshe had long divided the two Sumerian states, and barley from those gods could be treated as an interest-bearing loan. Urlumma, governor of Umma, pressed into Lagashite territory under Enanatum I. That prince reports that he pushed the invader back to the border. His son’s cone tells the harder ending, including a death inside the enemy capital.",
+      what: "Enmetena, rather than his father, receives credit for the final rout. The Ummaite prince abandoned the chariots, ran for home, and died there. The same report scatters enemy bones across the plain and sets fighting on the bank of the Lummagirnunta canal. No muster total is given, and the episode is not pinned to a numbered day.",
+      consequence: "King Il, nephew and successor at Umma, again diverted the boundary channels and refused what Girsu said was owed for their use. Envoys from Enmetena were told that the channels of Ningirsu and Nanshe belonged to Umma. The water quarrel therefore outlived the prince who had fallen in his own city, and the frontier stayed armed.",
     },
     university: {
-      cause: 'The ditch between Lagash and Umma was still in dispute when Ur-Lumma carried an attack to Enannatum and then to Enmetena. A chronicle of third-millennium rulers, using Enmetena’s inscription, says the son rather than the father finished Ur-Lumma, who was afterwards killed in Umma. A history of that same border contest says Ur-Lumma fought both rulers, was overcome, abandoned his charioteers, and fled to his capital to die. The aggressor, the victor’s house, and the fatal retreat are common to both pages.',
-      what: 'Fighting ended with Lagash victorious and with Ur-Lumma dead inside his own city. The chronicle treats the victor’s inscription as the report that decides which ruler of Lagash dealt the blow. The border history adds the deserted charioteers and the return to the capital. A museum notice of the foundation cone calls the affair a contention over the border ditch, names him prince of Lagash, and does not narrate the killing. No army strength is taken from those pages. The action they describe together is the defeat and the death in Umma.',
-      consequence: 'Lagash could claim a success over Umma, and Umma had lost the ruler who opened the attack. The border history sets the success inside a contest that later rulers of both cities still fought. The chronicle uses the inscription to place Ur-Lumma’s fall in Enmetena’s generation. The cone notice ends with the ditch rebuilt and does not choose between the dates offered elsewhere for his rule. Because those dates are not one figure, the fighting is left undated. The enduring result is Enmetena’s defeat of Ur-Lumma.',
+      cause: "The dossier is a contest of inscriptions, not a neutral campaign diary. Enanatum I reports that he drove Urlumma, governor of Umma, back to the border. The son’s longer account, the most complete extant narrative of the boundary dispute, takes the final victory for himself and passes over the father’s result in silence. Jerrold S. Cooper reads that silence as evidence that Enanatum was seriously or mortally hurt, so that the heir had to finish the action. The inference is historical judgement, not a line the father cut in stone.",
+      what: "ARCANE’s Presargonic narrative, edited by Sallaberger and Schrakamp, agrees that Enmetena, not Enanatum, finally defeated Urlumma, who was then killed in Umma. Because the victor’s name is not followed by a ruler’s title in that passage, some readers have suggested he won before his formal accession. Charioteers are said to have been abandoned. Bones on the plain and the Lummagirnunta bank belong to this cycle. A reign remembered about 2400 BCE is a shelf date. It is not a year both the cone and the chronological tables print as the morning of the rout.",
+      consequence: "Il, a nephew who had been temple administrator of Zabalam, succeeded at Umma and, early in Enmetena’s time, invaded and turned the boundary water to his own fields. When envoys came, he answered that the channels were his. The older settlement had allowed Umma a limited draw of the goddess’s barley as a loan. Diverting the canals broke that bargain. The killing in the capital therefore closed one reign and opened the next round of hydraulic theft, which is why Lagashite cones keep speaking after the corpse was already in Umma.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war', publisher: 'Wikipedia' },
     {
-      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
-      publisher: 'Brepols',
+      url: "https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://web.archive.org/web/20200227120207/https://www.louvre.fr/en/oeuvre-notices/cone-enmetena-king-lagash',
-      publisher: 'Louvre',
+      url: "https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf",
+      publisher: "Brepols",
     },
   ],
+  story: {
+    cause: "Ur-Lumma sneaked his troops inside Lagash. Enmetena, Enannatum’s boy, guarded it.",
+    what: "Enmetena drove Ur-Lumma off. Back in Umma, someone slew him.",
+    consequence: "Lagash celebrated. Trouble between the towns continued once Umma’s boss was gone.",
+  },
 };
 
 export const enmetena: EraFigure = {
@@ -53,7 +57,17 @@ export const enmetena: EraFigure = {
     secondary: 'Enmetena, son of Enannatum, ruled Lagash and defeated Ur-Lumma, the ruler of Umma who had crossed the border. Ur-Lumma fled to Umma and died there. One account says the son, not the father, struck the final blow, and it writes the beaten man’s name Urlumma. The other calls the same flight a retreat to the capital. The life they share is the Lagash ruler who won that fight.',
     university: 'Enmetena is the Lagash ruler whose inscription a chronicle cites for the final defeat of Ur-Lumma, killed afterwards in Umma, and whom a border history calls the son of Enannatum who beat Ur-Lumma after that ruler had fought the father as well. A museum notice of the foundation cone calls him prince of Lagash and says the text he left recounts the border contention with Umma from its beginning. Titles differ, and so do the dates given for his rule, so neither a single title nor a single year is adopted. The life is his rule at Lagash and the victory over Ur-Lumma.',
   },
-  sources: enmetenaUrlumma.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+    {
+      url: 'https://web.archive.org/web/20200227120207/https://www.louvre.fr/en/oeuvre-notices/cone-enmetena-king-lagash',
+      publisher: 'Louvre',
+    },
+  ],
 };
 
 export const lugalzagesiLagash: EraEvent = {
@@ -65,24 +79,53 @@ export const lugalzagesiLagash: EraEvent = {
   fronts: ['asia'],
   countries: ['Umma', 'Lagash'],
   figures: ['lugalzagesi'],
-  note: 'One account dates the conquest of Lagash about 2375 and the reign about 2375–2350. Another dates the reign about 2358–2334 and his death about 2334, and a caption puts his territory about 2350. A warfare account dates Early Dynastic III to 2600–2350 and his death to 2334. The border-war account dates that same period 2600–2350. No single year of the fighting is printed by all, so none is given in the telling. The year used here is 2350 BCE, the close of Early Dynastic III in the two accounts that print 2600–2350. Lagash proper is al-Hiba in the border-war account, and modern al-Hiba in the chronicle. Girsu is Tello in both.',
+  note: "Encyclopaedia Britannica gives Lugalzagesi, ensi of Umma, a reign about 2375–2350 BCE and a conquest of Lagash about 2375, then Kish, Ur and Uruk, he alone representing the third dynasty of Uruk. Another chronology prints about 2358–2334, with a Girsu lament about the sack captioned about 2350 that still calls him governor of Umma. The year 2350 used here is the conventional close of Early Dynastic III. Ukush is named as his father in the king-list tradition.",
   mapNote: 'Lagash proper is al-Hiba, the city Lugalzagesi destroyed, while Urukagina was left at Girsu, the mound called Tello.',
   levels: {
     primary: {
-      cause: 'Lugalzagesi, ruler of Umma, turned his army against Lagash, the city ruled by Urukagina.',
-      what: 'He conquered Lagash and destroyed it. Urukagina was left ruling only at Girsu.',
-      consequence: 'Umma had broken Lagash. Urukagina’s kingdom shrank to the city of Girsu.',
+      cause: "Lugalzagesi, ruler of Umma, turned his soldiers against Lagash in the south of Sumer, where Urukagina still reigned.",
+      what: "His attack conquered Lagash and wrecked the city. A lament written at Girsu remembers the ruin Umma’s men left behind.",
+      consequence: "Urukagina’s realm shrank to Girsu alone, while Umma’s prince went on to gather a wider kingship over Sumer.",
     },
     secondary: {
-      cause: 'Umma and Lagash were old enemies when Lugalzagesi, then ruler of Umma and later king at Uruk, marched on Lagash in the time of Urukagina. One account says he conquered Lagash and Kish before he overcame Ur and Uruk. Another says he annexed most of Lagash while Urukagina was its king. A third says he destroyed Lagash after he already held Uruk, Adab, and Nippur. The cause they share is his attack on Lagash.',
-      what: 'Lagash fell. Urukagina no longer held the whole state and was left at Girsu. One account calls the blow a conquest of the major cities of Lagash. Another says most of the territory was annexed and the city destroyed, in words preserved by a lament. A chronicle says he defeated Urukagina and destroyed Lagash, reaching that city after passing Girsu. The shared course is the fall of Lagash and Urukagina’s retreat to Girsu.',
-      consequence: 'Lagash as Urukagina had ruled it was broken, and he kept only Girsu. One account then has Lugalzagesi overcome Ur and Uruk and claim a wider Sumerian kingship. Another reads the lament as Lagash’s charge against the ruler of Umma. The dates offered for the conquest and for his death do not agree, so no year of the fighting is stated. The result that stands is the destruction of Lagash.',
+      cause: "As ensi, sacred steward, of Umma, Lugalzagesi inherited a city that had spent generations on the Lagash frontier. His father in the king-lists is Ukush. The southern plain was ready for a man who would not stop at a border canal. Urukagina’s decade at Girsu gave him the target.",
+      what: "The conquest of Lagash came first among his great seizures, with Kish next, and then Ur and Uruk. A lament of the Urukagina period, about 2350 BCE, from Tello, ancient Girsu, names him governor of Umma and mourns the sack. From that ruin he alone comes to stand for the third dynasty of Uruk, a local ensi turned king of the land by the cities he had broken.",
+      consequence: "Lagash as a great power was finished. The loser kept Girsu and a diminished title. Umma’s prince now held a Sumerian hegemony that ran well beyond the old ditch. The calendar of that hegemony is not single: one telling opens it near 2375, another runs about 2358 to 2334, and the lament sits about 2350. The destruction itself is the point they share.",
     },
     university: {
-      cause: 'Late in the long border contest of Umma and Lagash, Lugalzagesi carried the war to Urukagina’s kingdom. A biographical notice calls him the sacred king of Umma and says his first conquests were the major cities of Lagash and of Kish. A history of his reign says that in its seventh year, while he was still ruler of Umma, Uruk fell to him and he annexed most of Lagash. A chronological study says he was already king of Uruk, holding Adab and Nippur, when he destroyed Lagash and defeated Urukagina. The common cause is that offensive against Lagash.',
-      what: 'The city of Lagash was taken and ruined, and Urukagina’s authority shrank to Girsu. The biographical notice speaks of conquest. The reign history says the territory was annexed and that a lament, cut for Lagash, accused the governor of Umma. The chronological study traces his route through open country past Girsu to the city of Lagash in the southeast of the state, and it calls the mound of that state al-Hiba. A second description likewise separates Lagash proper, al-Hiba, from Girsu at Tello. The action in common is the ruin of Lagash and the withdrawal to Girsu.',
-      consequence: 'Urukagina’s Lagash did not survive as it had been, and Girsu was what he still ruled. Wider claims, that Lugalzagesi then held Ur and Uruk or the whole of Sumer, are not worded alike and are not repeated as one story. Years proposed for the conquest, for his reign, and for his death also fail to match, so the fighting is not dated in the telling. The durable result is his destruction of Lagash and Urukagina’s retreat upon Girsu.',
+      cause: "Lugalzagesi’s war on Lagash is the last act of the Presargonic border conflict and the first act of a short Sumerian unification. A standard regnal sketch makes him ensi of Umma, conqueror of Lagash about 2375 and of Kish, then of Ur and Uruk, with a reign of roughly twenty-five years ending near 2350. The inscriptional file prefers about 2358 to 2334, death about 2334, and a Girsu lament captioned about 2350 that still calls him governor of Umma. Early Dynastic III’s conventional close in 2350 is why the sack is placed on that year. It is a period-edge, not a witnessed day of assault.",
+      what: "The Girsu lament, cut in the Urukagina period and captioned about 2350, still styles the victor governor of Umma even while it mourns a ruined Lagash. That title sits awkwardly beside the larger career, in which Lagash is only the first of the major cities, followed by Kish, Ur and Uruk. The inscriptional habit of keeping the old ensi label, and the biographical habit of calling him king of the land, are two faces of one ascent. No camp-list and no casualty roll survive to show how the walls were carried. What survives is the order of the seizures and the fact that he alone fills the third dynasty of Uruk.",
+      consequence: "Urukagina’s survival at Girsu, retitled and reduced, shows the difference between destroying a kingdom and erasing a sanctuary town. Al-Hiba, Lagash proper, and Tello, Girsu, are separate mounds, and the lament belongs to the latter. The hegemony that followed, reaching Kish, Ur and Uruk, was real enough to alarm the next conqueror, but it was personal. When Sargon of Akkad later took those same cities, the third dynasty of Uruk died with the man who had invented it by wrecking Lagash.",
     },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Lugal-zage-si",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20260818112726/https://www.britannica.com/biography/Lugalzagesi",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+  story: {
+    cause: "Boss Lugalzagesi of Umma pointed his fighters at Lagash. Urukagina held it.",
+    what: "His fighters smashed Lagash flat. Urukagina could sit just inside Girsu.",
+    consequence: "Umma had cracked Lagash apart. Urukagina’s lands dwindled until Girsu alone remained.",
+  },
+};
+
+export const lugalzagesi: EraFigure = {
+  id: 'lugalzagesi',
+  name: 'Lugalzagesi',
+  role: 'Ruler of Umma',
+  country: 'Umma',
+  allegiance: 'Umma',
+  note: 'One account calls him ensi, sacred king, of Umma, and dates the reign about 2375–2350. Another calls him ruler of Umma and king of Uruk, and dates the reign about 2358–2334, with his death about 2334.',
+  bio: {
+    primary: 'Lugalzagesi ruled Umma and then Uruk. He conquered Lagash in the time of Urukagina, who was left ruling only at Girsu.',
+    secondary: 'Lugalzagesi began as ruler of Umma and became king of Uruk. He conquered Lagash while Urukagina ruled there, destroyed the city, and left Urukagina at Girsu. One account calls him the sacred king of Umma and names Kish among his conquests. Another says he annexed most of Lagash and that a lament accused him. The life they share is the Umma ruler who broke Lagash.',
+    university: 'Lugalzagesi is the Umma ruler, later king of Uruk, who destroyed Lagash and defeated Urukagina. A biographical notice gives him the title of sacred king and says Lagash and Kish were his first conquests. A reign history says he annexed most of Lagash in the seventh year, while a lament from Lagash laid the ruin at his door and called him governor of Umma. A chronological study has him already king of Uruk, with Adab and Nippur, when he ruined Lagash and drove Urukagina back on Girsu. Dates given for the reign and the death do not agree, so none is chosen. The life is that conquest.',
   },
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Lugal-zage-si', publisher: 'Wikipedia' },
@@ -100,21 +143,6 @@ export const lugalzagesiLagash: EraEvent = {
       publisher: 'World History Encyclopedia',
     },
   ],
-};
-
-export const lugalzagesi: EraFigure = {
-  id: 'lugalzagesi',
-  name: 'Lugalzagesi',
-  role: 'Ruler of Umma',
-  country: 'Umma',
-  allegiance: 'Umma',
-  note: 'One account calls him ensi, sacred king, of Umma, and dates the reign about 2375–2350. Another calls him ruler of Umma and king of Uruk, and dates the reign about 2358–2334, with his death about 2334.',
-  bio: {
-    primary: 'Lugalzagesi ruled Umma and then Uruk. He conquered Lagash in the time of Urukagina, who was left ruling only at Girsu.',
-    secondary: 'Lugalzagesi began as ruler of Umma and became king of Uruk. He conquered Lagash while Urukagina ruled there, destroyed the city, and left Urukagina at Girsu. One account calls him the sacred king of Umma and names Kish among his conquests. Another says he annexed most of Lagash and that a lament accused him. The life they share is the Umma ruler who broke Lagash.',
-    university: 'Lugalzagesi is the Umma ruler, later king of Uruk, who destroyed Lagash and defeated Urukagina. A biographical notice gives him the title of sacred king and says Lagash and Kish were his first conquests. A reign history says he annexed most of Lagash in the seventh year, while a lament from Lagash laid the ruin at his door and called him governor of Umma. A chronological study has him already king of Uruk, with Adab and Nippur, when he ruined Lagash and drove Urukagina back on Girsu. Dates given for the reign and the death do not agree, so none is chosen. The life is that conquest.',
-  },
-  sources: lugalzagesiLagash.sources,
 };
 
 export const naramSinDeified: EraEvent = {
@@ -149,6 +177,11 @@ export const naramSinDeified: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Naram-Sin_of_Akkad', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Naram-Sin', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "Soon after Naram-Sin began, many Sumerian towns rebelled. He smashed them and drowned Kish. Huge shaky Akkad wanted a tighter promise.",
+    what: "Townsfolk begged the gods to bless him as divine. Writers drew a star beside his name. Makers built a holy house.",
+    consequence: "Later Ur bosses borrowed that holy title. Poets blamed Enlil, angry that Nippur’s shrine was wrecked.",
+  },
 };
 
 export const naramSinLullubi: EraEvent = {
@@ -160,36 +193,40 @@ export const naramSinLullubi: EraEvent = {
   fronts: ['asia'],
   countries: ['Akkad', 'Lullubi'],
   figures: ['naram_sin'],
-  note: 'The stele account and a biographical notice both set the reign, and the stele, at about 2254–2218. The life of the king also prints about 2255–2218 and 2253–2198. The museum notice takes 2254–2218 from the king list and says no contemporary document confirms so long a reign. The year used here is 2254 BCE, the opening of the span the stele account and the biographical notice share. The fighting is not given a day inside that span. The biographical notice says the Lullubi were apparently subjugated. The stone was later carried from Sippar to Susa. That journey is not the battlefield, and no town is named for the fight in the Zagros.',
+  note: "The stele and the royal biography share a reign of about 2254–2218 BCE. The stone was carved at Sippar about 2250, shows Naram-Sin leading Akkadians over the Lullubi of the Zagros, and was later taken to Susa by Shutruk-Nakhunte. Jacques de Morgan found it there in 1898. It is Louvre Sb 4. The Lullubi are described as apparently subjugated, then soon independent again. No Zagros town is named as the field, so 2254 marks the opening of the reign, not a day of battle.",
   mapNote: 'The stele records a victory in the Zagros, not at a town both accounts name as the field.',
   levels: {
     primary: {
-      cause: 'Naram-Sin, king of Akkad, led his army against the Lullubi, a mountain people of the Zagros.',
-      what: 'He won, and the victory was carved on a stone stele that shows him climbing into their mountains.',
-      consequence: 'Akkad set the triumph in stone. The stele is the record of his victory over the Lullubi.',
+      cause: "Naram-Sin, king of Akkad, led his soldiers up into the Zagros against the Lullubi, a people of the high hills.",
+      what: "He defeated them, and a great carved picture shows him climbing their slopes at the head of troops who keep their ranks.",
+      consequence: "Akkad published the triumph on that royal stone, the image by which later ages still recognise his mountain war.",
     },
     secondary: {
-      cause: 'Naram-Sin of Akkad fought the Lullubi, hill people of the Zagros range. One account says they were apparently brought under him, and that he had the triumph carved. Another says the stone shows him leading the Akkadian army to victory over that mountain people. A museum account says the stele celebrates his triumph over the same people. The cause they share is his war on the Lullubi.',
-      what: 'The king is shown high on the stone, with soldiers climbing and enemies fallen on the slope. One account calls the sculpture the monument of that subjection and dates his reign about 2254 to 2218. The stele’s own description uses those same years for the carving and says the army marches over the broken defenders. The museum account says he led his troops up the steep ground and crushed resistance. The shared course is a carved Akkadian victory over the Lullubi.',
-      consequence: 'The triumph was published on the stele and kept as a royal monument. One account notes that the highlanders later recovered their independence, a sequel the others do not tell. The stone was afterwards carried off to Susa, which is a later journey, not the battle. Other reign dates are also printed, so the fighting is not pinned to a single year inside the span. What remains is the victory the stele records.',
+      cause: "The Lullubi lived in the Zagros, on the highland flank of the Akkadian realm, and they were never a city that could be fenced with a ditch. Naram-Sin, grandson of the empire’s founder, treated their ridges as a frontier that had to be crossed in person. His reign is placed about 2254 to 2218, inside the dynasty’s span of 2334 to 2154.",
+      what: "The victory stele, pink limestone originally near three metres and now about two metres high and a metre and a half wide, was made at Sippar around 2250. It shows the king largest of all, climbing while ordered files pass over broken defenders. Zainab Bahrani notes the enemy’s thick braid and animal skins against Akkadian helmets and tunics. Akkadian and Elamite writing share the surface. Jacques de Morgan found it at Susa in 1898. The Louvre keeps it as Sb 4.",
+      consequence: "Subjugation was announced as complete, yet the highlanders are said to have recovered independence quickly and to have been active again when the dynasty ended. The stone’s later history is separate from the campaign. Shutruk-Nakhunte carried it from Sippar to Susa in the twelfth century. That Elamite removal explains the find-spot. It does not name a battlefield town in the mountains.",
     },
     university: {
-      cause: 'The Lullubi of the Zagros were the enemy commemorated on Naram-Sin’s victory stone. A biographical notice says the Lullubi were apparently subjugated by him and that he had the triumph cut as a masterpiece, and it sets his reign at about 2254 to 2218. A description of the monument says it dates to approximately those years and that it depicts him leading Akkad’s army to victory over that mountain people. The museum that holds the stone says it celebrates his triumph over the Lullubi and that he led the troops over the steep slopes of their country. The war on that people is the cause all three describe.',
-      what: 'The relief puts the king above his soldiers and above the fallen, climbing into the high ground. The monument description says the ordered ranks march over disordered defenders who flee, beg, or lie trampled, and that his horned helmet marks a claim to stand with the gods. The museum account says resistance was crushed on the slopes and that the carving pairs a victory march with the rise of a sovereign. The biographical notice calls the same sculpture the memorial of the subjection. No day of battle is given. The action in common is the victory over the Lullubi cut on that stele.',
-      consequence: 'Akkad made the success permanent by carving and displaying the stele. The biographical notice adds that the Lullubi soon regained their independence, which the other accounts do not repeat, so that sequel is not asserted. The museum records that an Elamite king later hauled the stone from Sippar to Susa, a removal centuries after the fight and not part of the campaign. Further reign figures appear on a life of the king and are not the span used here. The result they share is the monument of Naram-Sin’s victory over the Lullubi.',
+      cause: "Naram-Sin’s Zagros war belongs to the moment when Akkadian kingship began to picture the ruler as more than a city steward. The Lullubi were a mountain people, not a Sumerian peer with canals and a patron god inside the alluvium. Fighting them advertised reach. The regnal bracket shared by the monument and the biographical notice is about 2254 to 2218, and the carving itself is also placed near 2250 at Sippar. No contemporary line used here confirms every year of that span by a palace diary. The dates are a reconstructed reign, and the campaign sits somewhere inside it.",
+      what: "Iconography does the political argument. The king crosses steep ground. Imperial soldiers hold formation. Defenders lie disordered. Scale makes him the only body that matters, and every gaze climbs toward him. Bahrani’s reading of costume, long braided hair and skins against military tunics, marks ethnic difference as part of the victory. The medium is pinkish limestone, originally about three metres, surviving at about two, and a metre and a half across, with cuneiform in Akkadian and in Elamite. Discovery at Shush in Khuzestan in 1898 by Jacques de Morgan, and the museum number Sb 4 in Paris, record the object’s second life, after Shutruk-Nakhunte’s deportation from Sippar.",
+      consequence: "A notice of the reign says the Lullubi were apparently subjugated and soon independent again, and that they mattered once more at the close of Akkad in 2154. The adverb matters. The relief asserts annihilation of resistance. The historical sentence allows a raid’s success and a quick rebound. Between those readings the monument remains what it was cut to be: a masterpiece of Mesopotamian sculpture that taught viewers to see a highland war as the epiphany of a single divine king. No ordered pair of towns is available, so the map of the fight stays the Zagros range rather than a road from city to city.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Victory_Stele_of_Naram-Sin', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/20260518182726/https://www.britannica.com/biography/Naram-Sin',
-      publisher: 'Britannica',
+      url: "https://en.wikipedia.org/wiki/Victory_Stele_of_Naram-Sin",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://web.archive.org/web/20121117014831/http://www.louvre.fr/en/oeuvre-notices/victory-stele-naram-sin',
-      publisher: 'Louvre',
+      url: "https://web.archive.org/web/20260518182726/https://www.britannica.com/biography/Naram-Sin",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Naram-Sin of Akkad sent fighters toward the Lullubi. Those folk lived in the Zagros hills.",
+    what: "His side came out on top. Artists cut him striding up those hills.",
+    consequence: "Akkad kept a rock picture of that win. It remembers how he beat the Lullubi.",
+  },
 };
 
 export const naramSin: EraFigure = {
@@ -204,7 +241,17 @@ export const naramSin: EraFigure = {
     secondary: 'Naram-Sin ruled Akkad and led the army that beat the Lullubi, a mountain people of the Zagros. The victory was cut on a stele that shows him climbing above fallen enemies. One account dates the reign about 2254 to 2218 and calls the stone the memorial of their subjection. Another dates the carving to the same years. The life they share is the king and that carved victory.',
     university: 'Naram-Sin, king of Akkad, is the ruler whose victory over the Lullubi of the Zagros was carved on the stele that bears his name. A biographical notice says the Lullubi were apparently subjugated by him and sets the reign at about 2254 to 2218. A description of the stone uses that span, shows him leading the army over the defeated, and reads the horned helmet as a claim to divine rank. The museum that keeps the stele says it celebrates the triumph and that he crushed resistance on the mountain slopes. Other figures for the length of the reign are also printed, so the life does not choose a single year inside the span. What the pages share is his kingship and the Lullubi victory on the stone.',
   },
-  sources: naramSinLullubi.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Victory_Stele_of_Naram-Sin', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260518182726/https://www.britannica.com/biography/Naram-Sin',
+      publisher: 'Britannica',
+    },
+    {
+      url: 'https://web.archive.org/web/20121117014831/http://www.louvre.fr/en/oeuvre-notices/victory-stele-naram-sin',
+      publisher: 'Louvre',
+    },
+  ],
 };
 
 export const urElam2004: EraEvent = {
@@ -216,24 +263,53 @@ export const urElam2004: EraEvent = {
   fronts: ['asia'],
   countries: ['Elam', 'Ur'],
   figures: ['ibbi_sin'],
-  note: 'One account says the kingdom was destroyed around 2004 by an Elamite army, and also that the fatal blow was about 2004 or 2000 and that the sequence is poorly understood, being drawn mainly from later writing. Another says the dynasty lasted about 2112 to about 2004 and that the Elamites overthrew it, an event remembered in dirges and omen texts. The year used here is 2004 BCE, the end both print. No day is stated. A single Elamite king is not named by both, so none is named.',
+  note: "The kingdom of Ur is said to have been destroyed around 2004 BCE by an Elamite army, with the fatal blow also placed about 2004 or 2000 and credited to men of Anshan and Shimashki. The dynasty’s century is given as about 2112 to about 2004. Elam’s revolt was remembered in dirges and omen texts. No one Elamite king is named for the sack.",
   mapNote: 'Ur, the seat of the Third Dynasty, is the mound of Tell el-Muqayyar, which an Elamite army destroyed at the end of that kingdom.',
   levels: {
     primary: {
-      cause: 'The Elamites rose against the Third Dynasty of Ur, the kingdom that had held their country.',
-      what: 'An Elamite army destroyed the city of Ur. That blow ended the Third Dynasty.',
-      consequence: 'Ur fell to Elam. The dynasty that had ruled from that city was overthrown.',
+      cause: "Elam, long pressed by the kings who ruled from Ur, rose against that house.",
+      what: "An Elamite army destroyed the city of Ur and struck down the Third Dynasty.",
+      consequence: "The kingdom that had dominated Mesopotamia from Ur was overthrown, and its century of power ended.",
     },
     secondary: {
-      cause: 'Ur under its Third Dynasty had held sway toward Elam. One account says Shulgi’s house made a virtual conquest there, and that the Elamites afterwards rebelled. Another says the kings of Ur controlled the plain around Susa, while wars with the eastern lands kept breaking out, until a new power in Elam struck Ur. The cause they share is that Elamite rising against Ur.',
-      what: 'An Elamite army destroyed the kingdom of Ur and overthrew the dynasty. One account places the end of the dynasty about 2004 and says the overthrow was long remembered in dirges and omen texts. The other says the destruction came about 2004, and that the dynasty of Shimashki, then ruling in Elam, dealt the final blow. The shared course is the Elamite destruction of Ur at the dynasty’s end.',
-      consequence: 'The Third Dynasty was finished and Ur was ruined by the Elamite attack. One account remembers the fall in dirges and omen writing rather than in a battle diary. The other says the exact order of the collapse is poorly understood and also prints a wider date beside 2004, so no day is taken. Ibbi-Sin is named among the kings of the dynasty that fell. The result they share is the Elamite overthrow of Ur.',
+      cause: "Amorite bands pressing from the north, and great towns taking back their own government, had already loosened the realm before any foreign column arrived. A heavy scribal machine was hard to keep running once the crown faltered, and distant governors slipped their leash.",
+      what: "The killing blow came from outside around 2004, delivered by troops the tablets call men of Anshan and Shimashki, or Elam in a broader sense. A coalition, not a single named champion, is what the texts supply.",
+      consequence: "Dirges and omen literature kept the ruin alive for centuries. Highland power did not simply vanish afterwards, but the particular domination begun under Shulgi, whose virtual conquest of Elam is dated about 2094 to 2047, had been thrown off.",
     },
     university: {
-      cause: 'Elam, long pressed by the kings of the Third Dynasty, turned on Ur. A notice of Shulgi’s reign says he virtually conquered Elam and that the Elamites later rose in rebellion and overthrew the dynasty, an event remembered in Mesopotamian dirges and omen texts. A history of the dynasty says Ur controlled Susiana, around Susa, and fought recurring wars with Anshan and other eastern lands, until the Shimashki dynasty took power in Anshan and Elam. Those two framings differ in detail. The cause in common is Elam’s rising against the kingdom of Ur.',
-      what: 'The kingdom was destroyed by an Elamite army, and the dynasty fell. The Shulgi notice sets the dynasty’s century at about 2112 to 2004 and names Ibbi-Sin among its kings. The dynastic history says the destruction came around 2004, calls Ibbi-Sin a king near the end, and credits Shimashki and Elam with the final blow. Neither page gives a shared order of battle or a named Elamite general. The action they describe together is the Elamite overthrow of Ur as that dynasty closed.',
-      consequence: 'Ur ceased to be the seat of the Third Dynasty, and Elam had overthrown it. The Shulgi notice leaves the memory in dirges and omens, so the telling does not borrow a scene from those poems. The dynastic history adds that the sequence is poorly understood and is drawn largely from later writing, and it also offers 2004 beside 2000, so the narrative keeps the end at about 2004, the year both pages print, and states no day. The result that stands is the fall of Ur to an Elamite army.',
+      cause: "Structural readings stress a centre too elaborate for bad decades: provincial commands stayed loyal only while the sovereign was strong, and peripheral officers assumed autonomy as soon as that strength dipped. Demographic pressure from Amorite populations is paired with those internal fractures rather than treated as a sole cause. Neither reading cancels the other; they describe a state already brittle when the highland army arrived.",
+      what: "External intervention still supplies the terminal event. A window of 2004/2000 leaves the exact campaign year soft, even where 2004 is the figure repeated for the dynasty’s dissolution. Naming the enemy as Anshan and Shimashki, rather than a lone monarch, warns against inventing a single field commander the sources do not share. Coalition vocabulary is itself a clue to how the victors were remembered.",
+      consequence: "Memory worked harder than the chronicle. Laments and omen compendia rehearsed the overthrow long after the walls were gone, which is why the disaster remained a moral example in later Mesopotamian scholarship. The imperial experiment, Sumerian in identity and Akkadian in model, closed when that army entered Ur. Lament literature did as much as any chronicle to keep the ruin intelligible.",
     },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20260215030107/https://www.britannica.com/biography/Shulgi",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+  story: {
+    cause: "Elam’s people rebelled. Ur’s Third Dynasty had gripped their homeland.",
+    what: "Elam’s fighters smashed Ur. The strike finished that dynasty.",
+    consequence: "Elam owned Ur. Rulers based inside the town were cast down.",
+  },
+};
+
+export const ibbiSin: EraFigure = {
+  id: 'ibbi_sin',
+  name: 'Ibbi-Sin',
+  role: 'King of Ur',
+  country: 'Ur',
+  allegiance: 'Ur',
+  note: 'One account dates him about 2028–2004 and calls him a king near the end. The other names him among the kings of a dynasty dated about 2112–2004 and does not print that personal span. The Elamite overthrow is remembered in dirges in one account, and the order of the fall is called poorly understood in the other.',
+  bio: {
+    primary: 'Ibbi-Sin was a king of Ur in the Third Dynasty. An Elamite army destroyed that kingdom and overthrew the dynasty.',
+    secondary: 'Ibbi-Sin ruled Ur under the Third Dynasty, the house an Elamite army destroyed. One account names him with the kings of a dynasty that lasted until about 2004 and was overthrown by the Elamites. The other calls him a king near the end and dates the destruction about 2004. The life they share is that kingship at Ur and the fall of his dynasty to Elam.',
+    university: 'Ibbi-Sin is named among the kings of the Third Dynasty of Ur, the kingdom an Elamite army destroyed. A notice of the dynasty sets that house at about 2112 to 2004 and says the Elamites overthrew it. A history of the same house calls him a king near its end and places the destruction around 2004, while warning that the order of the collapse is poorly understood. His personal reign is not dated here, because the two accounts do not print the same span for it. The life is his kingship at Ur and the Elamite end of the dynasty.',
   },
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur', publisher: 'Wikipedia' },
@@ -252,21 +328,6 @@ export const urElam2004: EraEvent = {
   ],
 };
 
-export const ibbiSin: EraFigure = {
-  id: 'ibbi_sin',
-  name: 'Ibbi-Sin',
-  role: 'King of Ur',
-  country: 'Ur',
-  allegiance: 'Ur',
-  note: 'One account dates him about 2028–2004 and calls him a king near the end. The other names him among the kings of a dynasty dated about 2112–2004 and does not print that personal span. The Elamite overthrow is remembered in dirges in one account, and the order of the fall is called poorly understood in the other.',
-  bio: {
-    primary: 'Ibbi-Sin was a king of Ur in the Third Dynasty. An Elamite army destroyed that kingdom and overthrew the dynasty.',
-    secondary: 'Ibbi-Sin ruled Ur under the Third Dynasty, the house an Elamite army destroyed. One account names him with the kings of a dynasty that lasted until about 2004 and was overthrown by the Elamites. The other calls him a king near the end and dates the destruction about 2004. The life they share is that kingship at Ur and the fall of his dynasty to Elam.',
-    university: 'Ibbi-Sin is named among the kings of the Third Dynasty of Ur, the kingdom an Elamite army destroyed. A notice of the dynasty sets that house at about 2112 to 2004 and says the Elamites overthrew it. A history of the same house calls him a king near its end and places the destruction around 2004, while warning that the order of the collapse is poorly understood. His personal reign is not dated here, because the two accounts do not print the same span for it. The life is his kingship at Ur and the Elamite end of the dynasty.',
-  },
-  sources: urElam2004.sources,
-};
-
 export const sargonLugalzagesi: EraEvent = {
   id: 'sargon_lugalzagesi',
   date: '-2334',
@@ -276,32 +337,40 @@ export const sargonLugalzagesi: EraEvent = {
   fronts: ['asia'],
   countries: ['Akkad', 'Uruk'],
   figures: ['sargon', 'lugalzagesi'],
-  note: 'One account opens Sargon’s reign about 2334 BCE and quotes an inscription that says he captured Lugal-zage-si, king of Uruk, in battle. The other says Lugalzagesi, king of Uruk, lost his empire to the ascendant dynasty of Sargon after about twenty-five years of rule. The year used here is about 2334 BCE, the opening of Sargon’s reign in the chronicle. No day is stated. The march of the captive to Nippur is told on one side only.',
+  note: "Encyclopaedia Britannica gives Lugalzagesi about twenty-five years, a united Sumer, and a dominion extended to the Mediterranean coast, then the loss of that realm to Sargon of Akkad. Sargon’s reign is opened about 2334 BCE and closed about 2279, and the regnal order places him after Lugalzagesi over Uruk, Lagash and Umma. No day of battle is stated. A victory stele shows him leading troops.",
   mapNote: 'Uruk is the city of Lugalzagesi’s kingship; one account equates it with modern Warka in Iraq.',
   levels: {
     primary: {
-      cause: 'Sargon of Akkad marched against Lugalzagesi, who had united Sumer and ruled from Uruk.',
-      what: 'Sargon defeated Lugalzagesi and captured the king of Uruk in battle, taking him prisoner.',
-      consequence: 'Lugalzagesi lost his united Sumerian empire, and Akkad began to hold southern Mesopotamia.',
+      cause: "Sargon of Akkad rose against Lugalzagesi, who had drawn the cities of Sumer together and ruled from Uruk.",
+      what: "Sargon overthrew him and took his place over Uruk, Lagash and Umma, the cities that prince had held.",
+      consequence: "The united Sumerian realm passed to Akkad, and a new royal house began its hold on the southern land.",
     },
     secondary: {
-      cause: 'Lugalzagesi had first ruled Umma and then become king at Uruk, gathering Ur, Uruk, and other Sumerian cities under him before Sargon of Akkad rose in the north. One account says Sargon confronted and defeated Lugalzagesi, king of Uruk, and took the city. The other says that after reigning about twenty-five years Lugalzagesi lost his empire to the ascendant dynasty of Sargon, ruler of Akkad. The cause they share is Sargon’s war on that united Sumerian kingship.',
-      what: 'Lugalzagesi was beaten and taken. One account says the walls of Uruk were razed and the defeated king was brought prisoner to Nippur. Another describes the same man as king of Uruk who had overcome Ur and then lost everything to Sargon. The march to Nippur is told on one side only, so it is not drawn on the map. The action both affirm is the capture of Lugalzagesi, king of Uruk, in battle.',
-      consequence: 'The wide Sumerian kingship Lugalzagesi had built did not outlast the defeat. One account treats the triumph as the founding step of the Akkadian Empire. The other stops at the transfer of power to Sargon’s house. Those wider claims differ in wording. The year used here is about 2334 BCE, the opening of Sargon’s reign in the account that names the capture. What remains is the fall of Lugalzagesi and Akkad’s rise.',
+      cause: "After about twenty-five years, the ensi who had conquered Lagash and Kish and then Ur and Uruk, and who had pushed his dominion as far as the Mediterranean coast, faced a new power in Akkad. Sargon, a Semitic ruler, was building a kingship that would not leave the Sumerian cities in a native prince’s hands. The prize was the whole south, not a single ditch.",
+      what: "Regnal lists open Sargon about 2334 BCE and run him to about 2279, and they set him immediately after Lugalzagesi as king over Uruk, Lagash and Umma. A victory stele shows the Akkadian monarch leading his soldiers, the fragment later found at Susa. The political fact is substitution. The southern hegemony changed houses in the first season of the new reign.",
+      consequence: "Lugalzagesi’s united Sumer ended with him. Akkad inherited Uruk, the cult city of Inanna, along with Lagash and Umma, and Sargon’s titles swelled toward king of Sumer and king of the universe. His house, not the third dynasty of Uruk, now defined legitimate rule in the alluvium. No day of the overthrow is written beside the year the reign begins.",
     },
     university: {
-      cause: 'Southern Mesopotamia had seen Lugalzagesi gather Lagash, Kish, Ur, and Uruk before Sargon of Akkad attacked him. A biography of the defeated ruler says he was ensi of Umma, then king of Uruk, and that after uniting all of Sumer he lost the empire to Sargon of Akkad. A chronicle of the victor says Sargon confronted Lugal-zage-si, king of Uruk, who ruled the land of Sumer, and defeated him. The spelling of the name and the list of earlier conquests are not identical, yet both place the clash between Sargon and the king of Uruk.',
-      what: 'The fight ended with Sargon’s victory and Lugalzagesi’s capture. The chronicle quotes a royal inscription that says Sargon captured Lugal-zage-si, king of Uruk, in battle and led him in a neck stock to Enlil’s sanctuary at Nippur. The biography does not narrate the battle but says the empire passed to Sargon after twenty-five years of rule. The neck stock, the sanctuary, and the length of the reign appear on one side or the other, not together. The course they share is the defeat and capture of Lugalzagesi at Uruk.',
-      consequence: 'Akkad could claim the cities Lugalzagesi had held. The chronicle goes on to Sargon’s wider conquests and the building of Agade. The biography ends with the shift to Sargon’s dynasty. No single year of the battle is printed by both, so the account keeps about 2334 BCE, the start of Sargon’s reign in the chronicle. The durable result is the overthrow of Lugalzagesi’s Sumerian empire and the establishment of Akkadian power.',
+      cause: "The fall of Lugalzagesi is the hinge between city-league Sumer and the Akkadian experiment. He had already converted a string of conquests into kingship of the land, with a reach claimed as far as the Mediterranean, and a reign counted at about twenty-five years. Sargon did not inherit a vacuum. He overthrew a prince who had only just taught Mesopotamia what a multi-city Sumerian crown could look like. The ideological vacancy was as important as the military one. A local ensi’s piety was no longer the highest available style.",
+      what: "Titulary from the new reign shows the shift. King of Akkad, of Kish and of Sumer translates a programme, not a compliment. Priest of the god An points at Uruk. Bailiff of Ishtar, or Inanna, points at Akkad’s own goddess and at the seized cult. A stele inscribed King Sargon, and another fragment of the monarch leading mace-armed soldiers, found at Susa, publish the victory in stone. Lists place the start near 2334 BCE. They name him the successor on the thrones of Uruk, Lagash and Umma, which is the political core of the overthrow.",
+      consequence: "What collapsed was personal hegemony, not the idea of ruling every Sumerian city from one palace. Sargon’s successors, Rimush and Manishtushu among his children, inherited an empire that still had to be held, and his daughter Enheduanna carried Akkadian power into the priesthood. The father is only possibly La’ibum, a genealogy too thin to carry much weight. The durable result is chronological and political together. About 2334 the third dynasty of Uruk ceases, and the Akkadian century begins its hold on the south.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Sargon_of_Akkad', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/20260818112726/https://www.britannica.com/biography/Lugalzagesi',
-      publisher: 'Britannica',
+      url: "https://en.wikipedia.org/wiki/Sargon_of_Akkad",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20260818112726/https://www.britannica.com/biography/Lugalzagesi",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Sargon left Akkad and went after Lugalzagesi. That man had joined Sumer and sat at Uruk.",
+    what: "Sargon beat him and grabbed Uruk’s boss during the clash. The boss became a captive.",
+    consequence: "Lugalzagesi dropped the big Sumerian realm he had built. Akkad then gripped the south.",
+  },
 };
 
 export const sargon: EraFigure = {
@@ -331,32 +400,40 @@ export const utuHengalGuti: EraEvent = {
   fronts: ['asia'],
   countries: ['Uruk', 'Gutium'],
   figures: ['utu_hengal'],
-  note: 'One account dates the reign about 2119 to 2112 BCE and spells the defeated king Tirigan. The other credits Utu-hegal of Uruk with vanquishing Tiriqan and two generals. The battlefield is unknown in the chronicle. The year used here is about 2119 BCE, the opening of his reign in that chronicle.',
+  note: "Britannica dates Utu-hegal about 2116–2110 BCE, credits him with vanquishing Tiriqan and two generals, and also recalls a tradition that Gutian rule ended about 2130. The Uruk king’s reign is placed about 2119–2112 BCE, with his death about 2112. The battlefield is unnamed. The victory text locates the capture at Dabrum.",
   mapNote: 'Utu-hengal ruled at Uruk; one account equates that city with modern Warka in Iraq.',
   levels: {
     primary: {
-      cause: 'Utu-hengal of Uruk led the cities of Sumer against Tirigan, the last Gutian king.',
-      what: 'Utu-hengal was victorious in the fighting and overthrew Gutian rule over southern Mesopotamia.',
-      consequence: 'Gutian dominion over the Sumerian cities ended, and Utu-hengal became king of Sumer at Uruk.',
+      cause: "For a long stretch highland Gutians had ruled the southern cities, and Uruk looked for a prince of its own.",
+      what: "Utu-hengal met Tirigan in open battle, won the field, and drove that ruler back towards the high country.",
+      consequence: "Gutian lordship over Sumer collapsed, and the victor ruled from Uruk as king of the four quarters.",
     },
     secondary: {
-      cause: 'After Akkadian and Gutian years, the cities of Sumer rose against Gutian rule. Utu-hengal was governor of Uruk who led that revolt. One account says he led the cities of Sumer against the last Gutian king Tirigan. The other credits Utu-hegal of Uruk with overthrowing Gutian rule by vanquishing their king Tiriqan along with two generals. The spelling of the defeated king’s name differs. The cause they share is that Sumerian rising against Gutian kingship.',
-      what: 'Tirigan was beaten and forced from power. One account says the battle was at an unknown location, after which the Gutian king fled and was later made to leave Sumer. The other does not name a battlefield but says the king and two generals were vanquished. A victory stele describes Tirigan with his feet in fetters, but the town of the fight is not fixed by both. The course they affirm is a Sumerian victory that ended Gutian rule.',
-      consequence: 'Utu-hengal ruled Sumer from Uruk and prepared the way for the next dynasty. One account says his governor at Ur, Ur-Nammu, would found the Third Dynasty after his death. The other says he called himself lord of the four quarters. Those details are not all shared. The year kept is about 2119 BCE, the opening of his reign in the account that gives dates. What stands is the expulsion of the Gutians and Utu-hengal’s kingship at Uruk.',
+      cause: "Clay records style the rebel a lord of wide regions, borrowing an Akkadian formula of universal sway that likely advertised ambition more than a counted list of obedient towns. Several theories still circulate about his origins before the rising.",
+      what: "The clash itself has no preserved ground. Pursuit carried the fugitive household to Dabrum, whose people had sheltered them and then, hearing a column approach, seized husband, wife, and children. Envoys bound his wrists and covered his eyes with cloth.",
+      consequence: "He agreed to quit the plain and retire into Gutium. A victory stone erected at home, copied later under Isin and kept in the Louvre as AO 6018, narrates that capture. The officer he left at the river port afterwards opened another royal house.",
     },
     university: {
-      cause: 'Gutian kings had dominated southern Mesopotamia for generations when Utu-hengal of Uruk took the lead in a Sumerian revolt. A history of Mesopotamia says Utu-hegal of Uruk is given credit for having overthrown Gutian rule by vanquishing their king Tiriqan along with two generals. A chronicle of the same ruler says he was governor of Uruk who revolted against the Gutian kings and led the cities of Sumer against the last Gutian king Tirigan. The offices named differ, yet both describe a war of liberation led from Uruk.',
-      what: 'The Gutian dynasty fell before Utu-hengal’s armies. The chronicle places the fight at an unknown location, records victory, and follows Tirigan’s flight. The history stops at the vanquishing of Tiriqan and his generals. Neither page prints a shared battlefield name, so no march is drawn. A royal inscription on stone tells of fetters on Tirigan’s feet, but that text alone does not supply coordinates. The action in common is the defeat of the last Gutian king and the end of Gutian rule.',
-      consequence: 'Sumerian self-rule returned under Utu-hengal at Uruk. The chronicle says he re-established native kingship after two centuries of Akkadian and Gutian rule and died in an accident in the seventh year of his reign. The history reads his victory as the brief interruption before the Third Dynasty of Ur. Reign-length and manner of death are one-sided. Because the battlefield is not named alike, the event stays at Uruk. The result is the overthrow of the Gutians and Utu-hengal’s kingship.',
+      cause: "Absolute years for this expulsion refuse a single ladder. A reign running 2119 to 2112 stands beside 2116 to 2110, while an older habit put the finish of mountain dominion near 2130. Nam-mahani of Lagash sits among the displaced, so the war also shuffled native dynasties on the floodplain. Two generals are reported to have fallen with the last monarch, whose name is spelled Tirigan and also Tiriqan.",
+      what: "King-list tradition makes him founder and sole member of a fifth dynasty, with no heir inside it. Readers still ask whether the epithet King of the Four Quarters, taken over from Akkad, mapped real garrisons or a ceremonial boast. The usual guess, a city governor who revolted, is not fixed by early career evidence, which remains thin.",
+      consequence: "By 2112 the short supremacy passed to Ur-Nammu, who made Ur his seat and spread control through Lower Mesopotamia. Zagros peoples kept threatening later kingdoms, yet they did not again seize the alluvium. Foreign kingship over Sumer was finished, and a native court resumed the naming of years. The political break is sharper than the handful of years he himself occupied the throne.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Utu-hengal', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/20260311015638/https://www.britannica.com/biography/Utu-khegal',
-      publisher: 'Britannica',
+      url: "https://en.wikipedia.org/wiki/Utu-hengal",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20260311015638/https://www.britannica.com/biography/Utu-khegal",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Uruk’s chief Utu-hengal gathered townsfolk. They faced Tirigan, final Gutian boss.",
+    what: "His fighters won. They threw off Gutian control across the southern river land.",
+    consequence: "Gutian mastery of those towns stopped. Utu-hengal wore Sumer’s crown inside Uruk.",
+  },
 };
 
 export const utuHengal: EraFigure = {
@@ -371,7 +448,13 @@ export const utuHengal: EraFigure = {
     secondary: 'Utu-hengal ruled Uruk and led the cities of Sumer against Tirigan, the last Gutian king. One account says he was victorious after a battle at an unknown location. The other says he vanquished Tiriqan and two generals and overthrew Gutian rule. The spelling of the defeated king’s name is not the same in both. The life they share is the king of Uruk who ended Gutian dominion.',
     university: 'Utu-hengal is the Uruk ruler who ended Gutian rule over southern Mesopotamia. A chronicle styles him governor of Uruk who revolted against the Gutian kings and names Tirigan as the last Gutian king he defeated. A history of Mesopotamia credits Utu-hegal of Uruk with vanquishing Tiriqan and two generals. Neither account agrees on a battlefield town. His reign is dated from about 2119 BCE in the chronicle. The life is his kingship at Uruk and the victory that expelled the Gutians.',
   },
-  sources: utuHengalGuti.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Utu-hengal', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260311015638/https://www.britannica.com/biography/Utu-khegal',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 export const urNammuDynasty: EraEvent = {
@@ -383,32 +466,40 @@ export const urNammuDynasty: EraEvent = {
   fronts: ['asia'],
   countries: ['Ur'],
   figures: ['ur_nammu'],
-  note: 'One account says the dynasty was founded about 2112 BCE with Ur-Namma as founder. The other dates Ur-Nammu’s reign about 2112 to 2095 BCE as first king of the 3rd dynasty of Ur. Both use about 2112 BCE for the founding year.',
+  note: "Middle Chronology dates the Third Dynasty about 2112–2004 BCE and Ur-Nammu about 2112–2094. A city biography gives his reign as 2112–2095 BCE and the dynasty as about 2112 to about 2004. Low Chronology places the dynasty in 2048–1940, and an ultra-low count runs to 1911. He is credited with the earliest known Mesopotamian law code and with the ziggurat at Ur.",
   mapNote: 'Ur is the mound of Tell el-Muqayyar, where Ur-Nammu founded the Third Dynasty about 2112 BCE.',
   levels: {
     primary: {
-      cause: 'After Utu-hengal’s reign at Uruk, his governor Ur-Nammu took royal power at Ur.',
-      what: 'Ur-Nammu founded the Third Dynasty of Ur about 2112 BCE and became its first king.',
-      consequence: 'Ur became the seat of a new dynasty that would rule southern Mesopotamia for a century.',
+      cause: "When Uruk’s brief supremacy ended, authority in the south gathered at the city of Ur.",
+      what: "Ur-Nammu founded the Third Dynasty there in 2112 BCE and ruled as its first king.",
+      consequence: "Ur became the seat of a Sumerian kingdom that directed southern Mesopotamia for a century.",
     },
     secondary: {
-      cause: 'Utu-hengal’s kingship at Uruk had broken Gutian power, and his officer at Ur was Ur-Nammu. One account says Utu-hengal died and that his governor Ur-Nammu founded the Third Dynasty of Ur. The other treats Ur-Nammu as first king of that dynasty, reigned about 2112 to 2095 BCE, after a brotherly tie to an earlier namesake is explained away. The cause they share is Ur-Nammu’s seizure of kingship at Ur.',
-      what: 'The Third Dynasty of Ur was founded about 2112 BCE with Ur-Nammu as its first king. One account lists the dynasty as founded in that year with Ur-Namma as founder and Ur as its historic seat. The other calls him first king of the 3rd dynasty of Ur and dates his reign about 2112 to 2095 BCE. A law code is named in one history, but the founding year is what both print. The action is the establishment of that dynasty at Ur.',
-      consequence: 'Southern Mesopotamia passed to the house of Ur-Nammu. One account says the dynasty lasted until about 2004 BCE. The other follows his building at Ur and Uruk. Those later years belong to other cards. The shared result is a new royal line at Ur, opened by Ur-Nammu about 2112 BCE.',
+      cause: "He absorbed districts that had answered to the previous lord, then pushed officials, canals, and temple estates across the lower alluvium. One reckoning gives him 2112 to 2094; a neighbouring notice ends the same reign in 2095.",
+      what: "On the sacred platform he raised a staged tower whose upper courses survived so completely that restorers could recover the original profile. He also published a legal collection, earliest yet recovered in the land, covering sorcery, fled slaves, and injuries to the body.",
+      consequence: "Shulgi, Amar-Suena, Shu-Sin, and Ibbi-Sin carried the same line on to 2004. Later writers sometimes label the realm Neo-Sumerian, stressing a Sumerian character even where imperial habits echoed an older Akkadian model.",
     },
     university: {
-      cause: 'The fall of Gutian rule left a vacancy that Ur-Nammu filled from Ur. A chronicle of the Third Dynasty says it was founded about 2112 BCE with Ur-Namma as founder, and it places the founding after Utu-hengal’s reign at Uruk. A biography says Ur-Nammu was first king of the 3rd dynasty of Ur, reigned about 2112 to 2095 BCE, and published the earliest law code yet discovered in Mesopotamia. The law code is extra to the founding. The cause kept here is Ur-Nammu’s establishment of that dynasty.',
-      what: 'Ur-Nammu became the first king of the Third Dynasty of Ur at about 2112 BCE. The dynasty chronicle gives that year as the date of foundation and names Ur as its seat. The biography agrees on his place as first king and on the span of the reign’s opening, while adding temple works at Ur and Uruk. No day within 2112 is printed. The course they describe together is the founding of the dynasty and Ur-Nammu’s kingship.',
-      consequence: 'Ur governed the south through Ur-Nammu’s line for generations. One account sets the whole dynasty at about 2112 to 2004 BCE. The other mentions his ziggurat at Ur among later building, and praises the preservation of that work. The full century is not narrated here. The result that stands is the Third Dynasty of Ur, founded by Ur-Nammu about 2112 BCE, with Ur as its capital.',
+      cause: "Where to pin the century is a chronological argument, not a quarrel about the founder’s name. Middle Chronology, the frame usual in specialist studies, runs the house from 2112 or 2110 until 2004 or 2003. Low Chronology shifts the block to 2048–1940, and an ultra-low scheme stretches the end towards 1911. The Sumerian King List supplies the ordinal Third because Ur appears there for a third time; a supposed second house was never actually entered.",
+      what: "Mesopotamian memory treats Ur-Namma, the older spelling, as the man who began that house after Utu-hegal’s territory fell into his hands and was then widened across the south. Bricks of the great temple-mound remained intact high enough that the reconstruction is considered certain. His laws, from the middle of the twenty-first century, are the oldest legislator’s collection yet identified.",
+      consequence: "The experiment continued the idea of a single Mesopotamian crown, yet the court presented a Sumerian identity. When the centre weakened, Amorite incomers from the north and cities reclaiming autonomy pulled the fabric apart, until an Elamite army ruined the capital around the terminal year the long count already names. Dating arguments may slide the block, but they do not erase the founder or the seat of power.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/20250807175808/https://www.britannica.com/biography/Ur-Nammu',
-      publisher: 'Britannica',
+      url: "https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20250807175808/https://www.britannica.com/biography/Ur-Nammu",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Utu-hengal’s time at Uruk closed. Governor Ur-Nammu seized a crown at Ur.",
+    what: "Near 2112 he started Ur’s Third Dynasty. He stood as opening monarch.",
+    consequence: "Ur turned into home base for fresh rulers. They guided the southern river land a hundred years.",
+  },
 };
 
 export const urNammu: EraFigure = {
@@ -423,7 +514,13 @@ export const urNammu: EraFigure = {
     secondary: 'Ur-Nammu founded the Third Dynasty of Ur and ruled from Ur. One account dates the dynasty from about 2112 BCE with him as founder. The other calls him first king of the 3rd dynasty of Ur and dates his reign about 2112 to 2095 BCE. He followed Utu-hengal’s generation in one chronicle. The life they share is the founder-king of that dynasty at Ur.',
     university: 'Ur-Nammu is the founder of the Third Dynasty of Ur at about 2112 BCE. A dynasty chronicle lists Ur-Namma as founder and Ur as the historic seat. A biography styles him first king of the 3rd dynasty of Ur, reigned about 2112 to 2095 BCE, and credits him with the earliest law code yet discovered in Mesopotamia, beside temple works at Ur. The law code is told on one side only. What both affirm is his kingship as the dynasty’s first ruler at Ur.',
   },
-  sources: urNammuDynasty.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20250807175808/https://www.britannica.com/biography/Ur-Nammu',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 const lugalzagesiLagashPlace: EraLine = {
@@ -440,7 +537,22 @@ const lugalzagesiLagashPlace: EraLine = {
     { name: 'Umma', lat: 31.6686617, lng: 45.8875727 },
     { name: 'Lagash', lat: 31.418842, lng: 46.4114032 },
   ],
-  sources: lugalzagesiLagash.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Lugal-zage-si', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260818112726/https://www.britannica.com/biography/Lugalzagesi',
+      publisher: 'Britannica',
+    },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+    {
+      url: 'https://web.archive.org/web/20261104223911/https://www.worldhistory.org/Mesopotamian_Warfare/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
 };
 
 const enmetenaUrlummaPlace: EraLine = {
@@ -453,7 +565,17 @@ const enmetenaUrlummaPlace: EraLine = {
   summary:
     'Enmetena of Lagash beat Ur-Lumma in the field, and Ur-Lumma was killed after fleeing back to his capital Umma.',
   waypoints: [{ name: 'Umma', lat: 31.6686617, lng: 45.8875727 }],
-  sources: enmetenaUrlumma.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+    {
+      url: 'https://web.archive.org/web/20200227120207/https://www.louvre.fr/en/oeuvre-notices/cone-enmetena-king-lagash',
+      publisher: 'Louvre',
+    },
+  ],
 };
 
 const urElamPlace: EraLine = {
@@ -465,7 +587,21 @@ const urElamPlace: EraLine = {
   mover: 'Elam',
   summary: 'An Elamite army destroyed Ur and overthrew the Third Dynasty at the end of its rule.',
   waypoints: [{ name: 'Ur', lat: 30.9617072, lng: 46.1051742 }],
-  sources: urElam2004.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260215030107/https://www.britannica.com/biography/Shulgi',
+      publisher: 'Britannica',
+    },
+    {
+      url: 'https://en.wikipedia.org/wiki/Ur',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/20261116231901/https://www.britannica.com/place/Ur',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 const sargonLugalzagesiPlace: EraLine = {
@@ -477,7 +613,13 @@ const sargonLugalzagesiPlace: EraLine = {
   mover: 'Akkad',
   summary: 'Sargon of Akkad defeated Lugalzagesi, king of Uruk, and captured him in battle.',
   waypoints: [{ name: 'Uruk', lat: 31.3231771, lng: 45.6384763 }],
-  sources: sargonLugalzagesi.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sargon_of_Akkad', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260818112726/https://www.britannica.com/biography/Lugalzagesi',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 const utuHengalGutiPlace: EraLine = {
@@ -489,7 +631,13 @@ const utuHengalGutiPlace: EraLine = {
   mover: 'Uruk',
   summary: 'Utu-hengal of Uruk led Sumer against the last Gutian king and overthrew Gutian rule.',
   waypoints: [{ name: 'Uruk', lat: 31.3231771, lng: 45.6384763 }],
-  sources: utuHengalGuti.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Utu-hengal', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260311015638/https://www.britannica.com/biography/Utu-khegal',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 const urNammuDynastyPlace: EraLine = {
@@ -501,7 +649,13 @@ const urNammuDynastyPlace: EraLine = {
   mover: 'Ur',
   summary: 'Ur-Nammu founded the Third Dynasty of Ur about 2112 BCE and became its first king at Ur.',
   waypoints: [{ name: 'Ur', lat: 30.9617072, lng: 46.1051742 }],
-  sources: urNammuDynasty.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20250807175808/https://www.britannica.com/biography/Ur-Nammu',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 export const gudeaLagash: EraEvent = {
@@ -513,36 +667,41 @@ export const gudeaLagash: EraEvent = {
   fronts: ['asia'],
   countries: ['Lagash'],
   figures: ['gudea'],
-  note: 'One account gives a reign of about 2144 to about 2124 BCE and names Ur-Bau as his predecessor. The other prints no year for the accession, calls him likely a governor rather than an independent king, and names him a contemporary of Ur-Nammu of Ur III. One calls him an independent ruler of Lagash; the other reads him as under Guti control. The year used here, about 2144 BCE, is printed on one side only.',
+  note: "A Lagash king-list gives Gudea, successor of Ur-Bau, about 2144–2124 BCE, and also a looser span of about 2150/2130–2120/2110, with one campaign and a claim to rule independently from south of Umma to the Gulf. Another reading calls him probably a governor under the Guti, who held much of Babylonia from about 2230 to about 2130, and a contemporary of Ur-Nammu. Both agree on the ensi title and on the rebuilding of Eninnu. The year 2144 is the opening of the tighter regnal pair and is not confirmed by the Guti synchronism. His wife was Ninalla, and Ur-Ningirsu followed him.",
   mapNote:
     'Lagash is the seat of Gudea’s rule; one account identifies the site with the modern mound of al-Hiba in southern Iraq.',
   levels: {
     primary: {
-      cause: 'Ur-Bau, ruler of Lagash, died, and the governance of the city passed to his son-in-law Gudea.',
-      what: 'Gudea became ruler of Lagash about 2144 BCE. He held the title ensi, the title of a governor, not the higher title of king.',
-      consequence:
-        'Under Gudea the city prospered and built, above all the great temple Eninnu of the god Ningirsu, whose ruins later made his name famous.',
+      cause: "After Ur-Bau, Gudea became ruler of Lagash and used the governor’s title, ensi, rather than a higher royal style.",
+      what: "He held the city in the years after Akkad fell, and he became famous for building, above all the great temple Eninnu.",
+      consequence: "Lagash prospered under those works, and diorite statues of him later carried his Sumerian words into the halls of museums.",
     },
     secondary: {
-      cause: 'The kingdom of Lagash had been raised again under Ur-Bau before Gudea. One account records that Gudea was the son-in-law of his predecessor Ur-Bau, married to his daughter, and took the rule of the city after him, placing the reign about 2144 to about 2124 BCE. The other account prints no year and simply styles him a ruler of Lagash, an important city in ancient Sumer, located in modern-day Iraq. Both agree the man governed that city.',
-      what: 'Gudea held the title ensi, a word used for governors, while the true king’s title was lugal. One account says he likely served as a governor rather than an independent king, nominally under the control of the Guti people. Another describes him as reigning over Lagash and its surrounding region. The office they agree on is the governance of Lagash by Gudea.',
-      consequence:
-        'The rule became famous for building. One account credits him with the reconstruction of the Eninnu temple and an extensive program of temple construction across his realm. The other records inscribed objects by the thousand from his kingdom, many of them statues of himself, dug up in modern times at the mounds of the region. The works both describe kept his name alive for centuries.',
+      cause: "The second dynasty of Lagash fills the gap after the Akkadian empire collapsed and before Ur absorbed the city. Gudea followed Ur-Bau. His inscriptions, almost entirely in Sumerian, mention one military campaign and say nothing of peer kings. The territory he describes runs south of Umma to the Persian Gulf, with Elam to the east and Larsa, Uruk and Ur to the west. How firmly he held every mile of that arc is not stated.",
+      what: "He ruled as ensi, the title of a city governor, and the monumental record is architectural. The rebuilding of Eninnu, Ningirsu’s temple, dominates the memory, together with hard-stone statues dedicated to Ningishzida and inscribed with prayers. His wife was Ninalla, and his heir in the lists is Ur-Ningirsu. A working pair of years, about 2144 to 2124, sits beside a looser estimate of about 2150 or 2130 down to 2120 or 2110.",
+      consequence: "Prosperity at Girsu under this prince is the last brilliance of an independent Lagashite house. Incorporation into the Third Dynasty of Ur came after him, apparently under a later successor, Nam-mahani. The statues made his face the best known of any Presargonic or post-Akkadian city ruler. They do not settle whether a Guti overlord stood behind the ensi’s chair.",
     },
     university: {
-      cause: 'The revived kingdom of Lagash placed a series of ensis over the city, and the chronology of Gudea’s accession is argued. One account gives a reign of about 2144 to about 2124 BCE, names Ur-Bau as predecessor, and reaches the throne through marriage to Ur-Bau’s daughter Ninalla. The other account prints no year, calls Gudea a contemporary of Ur-Nammu of Ur III, and reads his office as likely a governor under Guti control. The transfer of power itself is told on one side only; what both affirm is Gudea ruling at Lagash in this window.',
-      what: 'The title was ensi, a governor’s style, since the name of true king was lugal. One account presents Gudea as a ruler who nonetheless reigned independently over Lagash and its region, able to make offerings at Nippur and set up statues in distant cities. The other reads him as likely a governor rather than an independent king under Guti overlordship. The two pull in opposite directions on sovereignty. Neither denies that he commanded vast temple-building resources and left inscriptions by the thousand.',
-      consequence:
-        'The reign stands as a high point of Sumerian temple culture, and both accounts carry the statues: one describes diorite figures recovered from the mounds of the kingdom and now in the Louvre; the other prints the same material as a diorite statue of Gudea of Lagash in the Louvre with a Sumerian inscription. The rebuilding of the Eninnu for Ningirsu is described on both sides. The house did not outlast it by much: his son and successor Ur-Ningirsu II is named on one side, and the power of Lagash faded as the Third Dynasty of Ur grew nearby.',
+      cause: "Gudea’s accession is easy to narrate and hard to date. He follows Ur-Bau in the Lagash list, and one chronology prints about 2144 to 2124, with death about 2124. Another estimate spreads the same life across 2150 or 2130 to 2120 or 2110, the sort of either-or bracket Assyriologists use when year-names will not lock to a solar calendar. A further synchronism makes him a contemporary of Ur-Nammu, which would drag the reign down into the opening of Ur III. The year 2144 used here is the start of the tighter pair. It is not a date a second tradition prints.",
+      what: "The political crux is the word ensi. Read one way, he is an independent prince of Lagash and its region, silent about other kings because he had no suzerain worth naming, and author of a single campaign. Read another way, he was probably a governor rather than a king, nominally under the Guti who dominated much of Babylonia from about 2230 to about 2130. Both readings use the same statues and the same Sumerian building texts. The Guti sentence explains the modesty of the title. The independence sentence explains the boast of distance, from the Gulf coast to the edge of Elam, and the refusal to mention a master.",
+      consequence: "What no reading disputes is the building. Eninnu was reconstructed on a scale that made Girsu famous, and the diorite figures, dedicated to Ningishzida and covered with Sumerian, are why his name outlived the dynasty. Lagash entered Ur III after his reign, apparently when Nam-mahani, a later successor married into the Ur III house, could no longer stand apart. Little in the inscriptions prepares the reader for that end. They speak of one campaign, of temples, and of a ruler escorting divine statues from Girsu to Iri-kug. The silence about diplomacy is itself the evidence historians argue over.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Gudea', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Gudea',
-      publisher: 'Britannica',
+      url: "https://en.wikipedia.org/wiki/Gudea",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Gudea",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Ur-Bau breathed his last. His daughter’s husband Gudea received the town.",
+    what: "Around 2144 he ran the town as ensi. That job meant a governor, lower than a crowned boss.",
+    consequence: "Workmen raised Ningirsu’s huge shrine Eninnu. Broken stones afterwards spread Gudea’s fame.",
+  },
 };
 
 export const gudea: EraFigure = {
@@ -560,7 +719,13 @@ export const gudea: EraFigure = {
     university:
       'Gudea took the title ensi, the style of a governor rather than the lugal who claimed kingship. One account dates his reign about 2144 to about 2124 BCE, makes him the son-in-law and heir of Ur-Bau, and names his son Ur-Ningirsu II as successor; it also concedes that he reigned as an independent ruler over Lagash and its surrounding region. The other reads him as likely a governor under Guti control and a contemporary of Ur-Nammu of Ur III. The building they both record is the decisive fact: the reconstruction of the Eninnu temple for Ningirsu, an extensive program of temple construction, and the diorite statues with Sumerian inscriptions that later excavations carried to the Louvre and made his name a byword for Sumerian art.',
   },
-  sources: gudeaLagash.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gudea', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Gudea',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 const gudeaLagashPlace: EraLine = {
@@ -573,7 +738,13 @@ const gudeaLagashPlace: EraLine = {
   summary:
     'Gudea became ensi of Lagash about 2144 BCE and governed the city and its territory from there.',
   waypoints: [{ name: 'Lagash', lat: 31.418842, lng: 46.4114032 }],
-  sources: gudeaLagash.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gudea', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Gudea',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 export const ishbiErraIsin: EraEvent = {
@@ -585,30 +756,40 @@ export const ishbiErraIsin: EraEvent = {
   fronts: ['asia'],
   countries: ['Isin'],
   figures: [],
-  note: 'One account dates the founding to about 2017 BC and the other prints a reign beginning c. 2018 BC, a year earlier; the spread is not resolved, so the founding stands at c. 2017 BC. The seizure by Ibbi-Sin’s eighth year, when regnal year-names began, is printed on one side only, as is the origin at Mari. The Elamite capture of Ur itself belongs to another card’s day.',
+  note: "Ishbi-Erra is the man of Mari who founded Isin about 2017 BCE while Ibbi-Sin fought in Elam. His reign is also counted from about 2018 to about 1985 BCE, thirty-three years, matching the year-names and the Weld-Blundell Prism. The first five kings claimed Ur. He is presumed to have been a general or high official.",
   mapNote: 'Isin, on the middle Euphrates south of Babylon, where Ishbi-Erra founded a dynasty about 2017 BC; its first kings claimed authority over Ur to the south.',
   levels: {
     primary: {
-      cause: 'By the reign of Ibbi-Sin of Ur, Elam was at war with the kingdom and a rival was rising among its own officials.',
-      what: 'About 2017 BC Ishbi-Erra gained control of Isin and began dating the years by his own names, founding the dynasty of Isin.',
-      consequence: 'The dynasty of Isin lasted over two centuries, and its first kings claimed authority over Ur to the south.',
+      cause: "While Ur’s last king was fighting in Elam, an ambitious officer from inside the realm stepped forward.",
+      what: "About 2017 BCE Ishbi-Erra took Isin and began a dynasty of his own in the south.",
+      consequence: "The new house lasted more than two centuries, and its early kings claimed authority over Ur.",
     },
     secondary: {
-      cause: 'The Third Dynasty of Ur ended under Ibbi-Sin, who was waging war in Elam when an ambitious rival stepped forward. That rival, Ishbi-Erra, came from Mari and had served the kings of Ur. As the war pressed, he made his move at Isin. Both accounts open with the same frame: a kingdom overextended in war, and a high official planting his own flag in a city of that kingdom.',
-      what: 'The takeover is dated in the accounts to about 2017 BC, near the end of Ur’s third dynasty. One account says Ishbi-Erra wrested control of Isin by Ibbi-Sin’s eighth year and began assigning his own regnal year-names, the mark of a ruler in practice. It also prints a reign beginning c. 2018 BC, a year earlier than the founding date the other account gives, so the count is kept to one place: the dynasty of Isin founded by Ishbi-Erra. His origin at Mari sits on these same pages.',
-      consequence: 'The new dynasty of Isin lasted over two centuries. Its first five rulers, a line of Amorite kings, claimed authority over the city of Ur to the south, the old capital whose dynasty had just failed. The fall of Ur itself is another day’s story. What remains here is Ishbi-Erra’s founding of Isin and the long line that began with it.',
+      cause: "Ibbi-Sin was campaigning on the eastern front when a man of Mari, presumed a general or senior official, turned the danger to his own advantage and removed the master he had served.",
+      what: "From about 2018 he counted thirty-three regnal years, a total matched by surviving year-names. He commissioned praise poetry, called himself a god in his own land, named his daughter En-bara-zi priestess of An in the twenty-second year, and built fortresses, though only one royal inscription remains.",
+      consequence: "An Amorite line now ruled Isin. The first five of those rulers asserted rights over Ur to the south. Sumerian was already fading, and the court language of the new house was Akkadian.",
     },
     university: {
-      cause: 'Two accounts frame the end of the Third Dynasty of Ur from different pages. One states that Ibbi-Sin was waging war in Elam when an ambitious rival came forward in the person of Ishbi-Erra from Mari, presumably a general or high official of the kingdom. The other prints the dynasty of Isin as founded by Ishbi-Erra, with a reign given from c. 2018 to c. 1985 BC, and places the practical seizure of Isin by Ibbi-Sin’s eighth year, when regnal year-names began. Details drawn from a single king-list or archive are not repeated by the other. The cause kept is the Elamite war, the official from Mari, and the city of Isin.',
-      what: 'The shared action is the founding of the first dynasty of Isin by Ishbi-Erra near the end of Ur III rule. One account dates it about 2017 BC; the other prints a reign beginning c. 2018 BC and dates the effective break by Ibbi-Sin’s eighth year. The one-year spread between those printed figures is kept out of the shared story, so the founding stands as c. 2017 BC. Both accounts keep him an Amorite ruler of a line whose first five kings claimed authority over Ur to the south, and both name Mari as his origin. Letters, fortresses, and grain drawn from one chronicle are left there.',
-      consequence: 'Each account carries the founding forward. One records that the First Dynasty of Isin lasted over two centuries. The other notes a line of Amorite rulers, the first five claiming authority over Ur to the south, and sets Ishbi-Erra beside the end of Ur itself, a fall whose own day and Elamite agents are told elsewhere. Those sequel campaigns and kings are not shared sentence for sentence, so they stay beyond this event. The outcome held here is the dynasty of Isin, founded by Ishbi-Erra, succeeding the old kingdom at the middle Euphrates.',
+      cause: "The Weld-Blundell Prism enters Išbi-Erra for thirty-three years and thereby anchors the dynasty’s length, yet the political break is also pinned to 2017, the moment labelled his treason, a year before the round reign-start some tables prefer. That one-year slip is chronological noise, not a second founder. A prism can fix length without pinning the first political new year to a single month.",
+      what: "Letters and later narrative show him magnifying the eastern crisis until the old capital’s overlord was isolated. Mari, his origin, supplied the memory of an outsider who had held high office. The ideological package was familiar: hymns, divine self-description as Dingir-kalam-ma-na, and a daughter installed in a priesthood the previous king’s daughter had held. Seven hymns still carry more of his self-presentation than stone monuments do.",
+      consequence: "Isin’s century-scale success mattered because it inherited Ur’s claim while speaking Akkadian. Authority over the southern metropolis was asserted by the early reigns, even though the Elamite ruin of that metropolis belongs to a slightly later disaster. Lipit-Ishtar, fifth in the line, would later publish laws, a sign that the house now legislated as a successor state.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Ishbi-Erra', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Isin', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Ishbi-Erra', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Ishbi-Erra",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Ishbi-Erra",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "During Ibbi-Sin’s time at Ur, Elam fought the realm. A challenger climbed from the staff.",
+    what: "Near 2017 Ishbi-Erra seized Isin. He stamped years with his labels and opened Isin’s ruling house.",
+    consequence: "Isin’s ruling house endured beyond two hundred years. Early monarchs demanded sway over southern Ur.",
+  },
 };
 
 export const naplanumLarsa: EraEvent = {
@@ -620,29 +801,40 @@ export const naplanumLarsa: EraEvent = {
   fronts: ['asia'],
   countries: ['Larsa'],
   figures: [],
-  note: 'The start of the reign, c. 2025 BC, is printed the same in both accounts; the close differs by a year (2004 against 2005 BC) and is not printed. One account notes that no contemporary year-names or inscriptions verify Naplanum as king, since Larsa seems to have remained part of Ibbi-Sin’s kingdom, while the other treats the dynasty as independent. A later Larsa narrative credits a successor with the open break from Ur; that act belongs to another day.',
+  note: "Both the Larsa king list and the city survey open Naplanum’s dynasty about 2025 BCE and make him contemporary with Ishbi-Erra of Isin. The list ends him about 2004 BCE; the survey ends him about 2005. Ur III tablets mention him often and place him at Kisig, likely Tell al-Lahm, near Ur, which leaves the degree of independence uncertain.",
   mapNote: 'Larsa, a southern city near the old kingdom’s archives, whose independent line was inaugurated by Naplanum about 2025 BC, a contemporary of Ishbi-Erra at Isin.',
   levels: {
     primary: {
-      cause: 'As the Third Dynasty of Ur weakened, its provinces kept their own officials in office, and one of them rose at a southern city.',
-      what: 'About 2025 BC a ruler named Naplanum began the line of Larsa, still recorded in the documents of Ur in his own time.',
-      consequence: 'A long line of kings followed at Larsa, and its rival Isin was founded by his contemporary, Ishbi-Erra.',
+      cause: "As the kingdom based at Ur lost its grip, a southern city began to keep a ruler of its own.",
+      what: "About 2025 BCE Naplanum opened the royal line of Larsa, and clerks of Ur still named him in their tablets.",
+      consequence: "Kings followed him there for generations, while his contemporary Ishbi-Erra founded a rival line at Isin.",
     },
     secondary: {
-      cause: 'The kingdom of the Third Dynasty of Ur still recorded Naplanum in its administrative texts while he governed at Larsa. In the same generation, Ishbi-Erra founded a rival dynasty at Isin, and the two cities grew up side by side as Ur’s power failed. Both accounts open with that moment: a provincial official at the edge of a failing kingdom, and a southern city whose line would begin under him.',
-      what: 'One account calls Naplanum the first ruler of the city-state of Larsa, c. 2025-2004 BC, and prints the caution that no contemporary year-names or inscriptions verify him as king, since Larsa seems to have remained part of Ibbi-Sin’s kingdom. The other, writing of the city itself, calls the dynasty independent and inaugurated by a king named Naplanum, and later calls him a contemporary of Ishbi-Erra of Isin. The start of the reign agrees in both; the end year and the exact status do not, so only the beginning is kept.',
-      consequence: 'Naplanum was succeeded at Larsa by a long line of kings, many of whom exercised great authority in Babylonia, and the city’s most prosperous period came under that dynasty. The later quarrels of Larsa with Isin, and the city’s final fall, belong to other days. What remains here is the inauguration of the line of Larsa about 2025 BC, under a ruler the documents of Ur still recorded as one of their own.',
+      cause: "During Ibbi-Sin’s hard years, a time remembered for severe famine, this figure stands first on the later Larsa king list preserved in Louvre tradition. Ur III bookkeeping names him often enough that he is no retrospective fiction.",
+      what: "Part of the time he resided at Kisig, thought to be Tell al-Lahm, beside Ur rather than inside the walls of the town credited to him. That town, modern Tall Sankarah, lies about twenty miles, or thirty-two kilometres, southeast of Uruk.",
+      consequence: "Surveys of the city treat the new line as independent and run it to about 2005, overlapping the founder of the competing court at Isin. The prosperous age of the place is tied to this inauguration.",
     },
     university: {
-      cause: 'Two narratives meet in the last generation of the Ur III realm. In the first, a city’s best era is tied to a free royal house begun by Naplanum, whose days ran from roughly 2025 to roughly 2005 BC, and a contemporary of his, Ishbi-Erra, is said to have opened a branch at rival Isin. The second works from king-lists and archives, naming Naplanum first ruler of that settlement yet warning that contemporary year-names and inscriptions are lacking, and that the place probably still sat inside Ibbi-Sin’s realm at the time. Both hold the same generation and the same southern locale. Kept as cause: a southern town starting its own house of rulers while the failing old realm still wrote its governors into documents.',
-      what: 'The action held in common is Naplanum opening the Larsa house around 2025 BC, with the start year identical in both tellings. They differ at the close, 2004 BC against 2005 BC, so that end is left out of the common telling. They differ in status too: one plainly calls him first ruler of the settlement, while the other concedes the house its freedom yet notes missing contemporary records. A later local tradition credits a successor with an outright break from the north, and that deed belongs to another day. What the texts both support is Naplanum founding a house at Larsa while Isin too was founded.',
-      consequence: 'Each text tracks the descendants of Naplanum. One has thirteen successors follow him, many wielding wide power across Babylonia, and says the place enjoyed its richest era under that house. The second runs the sequence on to later masters and their feuds with Isin and Babylon, which the first does not tell in matching sentences. Those expeditions and the eventual ruin of the town are left beyond this event. Held as outcome: the royal house at Larsa, begun near 2025 BC, rising while the house of Ishbi-Erra rose beside it.',
+      cause: "The awkward question is what frequent mentions in imperial paperwork actually prove. A man who still appears in Ur’s ledgers, living at Kisig near the old capital, may have been a notable inside Ibbi-Sin’s administration rather than a sovereign on day one. Against that, the same opening year is used for an independent dynasty. Residence and ledger entries are not the same thing as a coronation.",
+      what: "Larsa had prehistoric beginnings, yet its famous wealth belongs to the house begun now. Sitting the first ruler beside Ur, not in the city whose list he heads, suggests early power was personal and local, gathered next to the imperial seat. The list itself is a later composition, so the political temperature of the title stays soft.",
+      consequence: "Whatever the degree of freedom, a second southern court now shared the generation with Isin. A terminal date of 2004 in the king list stands one year off 2005 in the city survey. The line he opened lasted for centuries, long enough that a much later Babylonian king would still have to break it. Historians still weigh ledger presence against the later list’s portrait of a founder.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Naplanum', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Larsa', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Naplanum",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/place/Larsa",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Ur’s Third Dynasty grew shaky. Provincial officers stayed put. One climbed up inside a southern town.",
+    what: "Near 2025 Naplanum opened Larsa’s royal line. Ur’s papers still named him then.",
+    consequence: "Many monarchs came after him at Larsa. Rival Isin started under Ishbi-Erra, living at the same moment.",
+  },
 };
 
 const naplanumLarsaPlace: EraLine = {
@@ -654,7 +846,10 @@ const naplanumLarsaPlace: EraLine = {
   mover: 'Larsa',
   summary: 'A ruler named Naplanum opened the independent line of Larsa about 2025 BC, still recorded in the documents of Ur.',
   waypoints: [{ name: 'Larsa', lat: 31.2826492, lng: 45.8546285 }],
-  sources: naplanumLarsa.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Naplanum', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Larsa', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 const ishbiErraIsinPlace: EraLine = {
@@ -666,7 +861,11 @@ const ishbiErraIsinPlace: EraLine = {
   mover: 'Isin',
   summary: 'Ishbi-Erra gained control of Isin about 2017 BC and founded a dynasty lasting over two centuries.',
   waypoints: [{ name: 'Isin', lat: 31.8861061, lng: 45.2691131 }],
-  sources: ishbiErraIsin.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ishbi-Erra', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Isin', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Ishbi-Erra', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 export const eshnunna2026: EraEvent = {
@@ -701,6 +900,11 @@ export const eshnunna2026: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Eshnunna", publisher: "Wikipedia" },
     { url: "https://web.archive.org/web/2026/https://www.britannica.com/place/Eshnunna", publisher: "Encyclopaedia Britannica" },
   ],
+  story: {
+    cause: "Eshnunna sat in the Diyala valley under Ur’s Third Dynasty. After the crash its boss quit the southern orders.",
+    what: "Near 2026 Ituria’s boy dropped the governor label. He named himself monarch and picked a hometown year-count. The town ran alone.",
+    consequence: "Eshnunna joined the little free realms replacing Ur. Local bosses kept a hometown deity. Babylon seized the town ages afterward.",
+  },
 };
 
 const eshnunna2026Place: EraLine = {
@@ -724,35 +928,40 @@ const ebla2240: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Ebla', 'Akkadian Empire'],
   figures: ['naramSin'],
-  note: 'One page dates the first burning of Ebla to c. 2300 BC and prints several rival theories for who did it; the other prints destruction by Naram-Sin of Akkad around 2240 BC. The card follows the second for the year and names the dispute in the higher tellings. Both pages give the same mound, Tell Mardikh in northwestern Syria, for the city.',
+  note: "Encyclopaedia Britannica judges that Sargon’s claim to have conquered Ebla was cast in doubt by the excavations, and that the fire was probably the work of his grandson Naram-Sin about 2240 BCE. Michael Astour argues that the destroyed archives match politics before the Akkadian empire, not only Naram-Sin’s reign, and that Kish was still independent in the tablets, making Sargon an unlikely agent. The city is Tell Mardikh in Idlib, excavated by Paolo Matthiae from 1964 to 2011. The year follows the probable Naram-Sin date, with that dispute kept in view.",
   mapNote: 'Ebla lies at the mound of Tell Mardikh in northwestern Syria; the article prints the coordinates of the site.',
   levels: {
     primary: {
-      cause: 'Akkad was growing strong in Mesopotamia, and the rich trading city of Ebla in Syria stood in the path of its armies.',
-      what: 'An Akkadian army came against Ebla and burned its palaces, and the great trading kingdom of northern Syria came to an end.',
-      consequence: 'The kingdom vanished, and its language and its records stayed buried until modern digs read the mound of Tell Mardikh.',
+      cause: "Ebla, a rich trading kingdom in western Syria, grew wealthy enough to draw the attention of Akkadian kings.",
+      what: "Fire destroyed the city on the mound of Tell Mardikh, and the trading kingdom of Ebla came to an end.",
+      consequence: "The kingdom’s tablets stayed in the ground until modern digging on that mound brought Ebla’s records back to light.",
     },
     secondary: {
-      cause: 'Ebla rose in the fertile ridge west of the Orontes, about 33 miles southwest of Aleppo, and grew rich on farming and on the transit trade that crossed northern Syria. Caravans carried its linen and wool goods, its silver and its timber, between Mesopotamia, Egypt, Anatolia and Cyprus, and the city scribes kept treaties and letters with rulers far away. When one power gathered Mesopotamia under Akkad, that web brought the two into collision.',
-      what: 'The end came in a burning: the palaces of Ebla went up in flames, and with them the kingdom that had dominated northern Syria for generations. The pages part on who struck the blow and when. One names Naram-Sin of Akkad and prints around 2240 BC; the other dates the first destruction to around 2300 BC and lists competing theories about the perpetrator, running from Mesopotamian rivals to the Akkadians themselves.',
-      consequence: 'Ebla did not die at once; the town rose again under other masters and flourished once more before a final end. But the archive of the first kingdom was sealed that day in burnt and broken tablets, and when excavators opened them in 1975 at the mound of Tell Mardikh, they yielded a Semitic tongue older than most written records and a picture of a trade world nobody had read before.',
+      cause: "Prosperity on the Syrian plain made Ebla, modern Tell Mardikh in the Idlib region, impossible for the Akkadian dynasty of about 2334 to 2154 to ignore. Sargon’s claim to have conquered the city was shaken once the excavators read the tablets. The fire that ended the palace age is instead probably the work of his grandson Naram-Sin, about 2240.",
+      what: "Flames consumed the city and sealed an archive that, at points, duplicates broken texts from Sumer and so now deepens the study of Sumerian itself. The political horizon inside those tablets still describes Kish as independent. That detail is why a destruction by Sargon, who dealt with Kish only after Lugalzagesi, fits the documents badly. The mound’s coordinates sit near 35.8 north and 36.8 east.",
+      consequence: "The Bronze Age kingdom stopped. Occupation of the tell did not. The site had been built up from about 3500 and was not finally abandoned until the seventh century of the common era. Paolo Matthiae’s excavations, from 1964 to 2011, recovered the outer wall, the entrance called Damascus, and the tablets that let the argument about the fire be conducted from Ebla’s own words.",
     },
     university: {
-      cause: 'The story of Ebla matters because the mound rewrites the third millennium. Digs at Tell Mardikh from 1964 by the University of Rome under Paolo Matthiae brought out more than 17,000 cuneiform tablets and fragments in 1975, and the state archive they formed showed Eblaite, a western Semitic tongue, and a kingdom whose scribes wrote to Egypt, Iran and the Sumerian south. The wealth came from agriculture, from dependent towns, and from the toll of transit trade between Anatolia, Cyprus, Sumer and Egypt. Akkadian arms under Sargon and his successors pushed into the same corridor, and the dating quarrel over the burning — early chronologists once pressed it back toward 2500 BC — is itself a product of reading those tablets.',
-      what: 'Against that background the burning looks less like one named deed than an argument between pages. The longer account prints the first destruction of Ebla at c. 2300 BC, with the palace archive baked in the fire, and gathers several theories about the perpetrator; the shorter states flatly that Ebla was destroyed by Naram-Sin around 2240 BC, the end of a dominion over northern Syria, Lebanon and the edge of Mesopotamia. The two agree on substance, an armed blow out of the Mesopotamian corridor ending the first kingdom, while they differ on the king name and on which turning of the century. The violence was thorough enough to fire the sun-dried clay.',
-      consequence: 'Two legacies followed. Ebla itself was rebuilt and rebuilt again, a Middle Bronze town that perished later still, so the mound keeps several ages stacked; and the archive found near Aleppo in 1975 gave scholars their earliest large documentary kingdom in Syria and pushed back the written history of the Semitic tongues. What the burning destroyed, the clay kept, since one page credits the fire with baking the tablets whole. The ruins near Idlib are open to visitors, and a standing suggestion asks that UNESCO recognise the mound as a world heritage listing.',
+      cause: "Ebla’s destruction is a case where a royal boast, a burn layer, and an archive do not automatically name the same attacker. The Akkadian dynasty, about 2334 to 2154, certainly had motive: a rich Syrian trading capital on the road toward the Mediterranean. Sargon’s inscription claiming the conquest is exactly what the digs have made doubtful. The working attribution in the standard geographical account is therefore his grandson Naram-Sin, about 2240. That sentence is already hedged. It says the fire was probably his.",
+      what: "Michael Astour’s reading of the archives pushes the doubt further. He holds that the tablets, at the moment of their destruction, reflect politics from before the Akkadian empire existed, not merely the later years of Naram-Sin. Kish appears independent. Lugalzagesi sacked Kish and was himself killed by Sargon, and only after that sequence could Sargon have been the man who burned Ebla, or Ibla as the texts also spell it. If the archive still thinks Kish free, the destruction sits earlier than Sargon’s Syrian raid, whatever a victory inscription asserts. The completeness of the Ebla corpus, repeating fragments known from Sumer, is what makes this political test possible.",
+      consequence: "The year 2240 is retained here as the probable Naram-Sin date, with the disagreement left in the open. It is not a day, and it is not a point on which the archive and the Akkadian boast agree. What the mound does confirm is the place: Tell Mardikh, Tall Mardikh, in north-western Syria, dug by Paolo Matthiae between 1964 and 2011. The kingdom’s end is the fire. The language and the diplomatic lists waited underground until that excavation, and later building on the same tell belongs to other ages.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Ebla',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Ebla",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Ebla',
-      publisher: 'Britannica',
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/place/Ebla",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "A mighty southern realm wanted the northern market town. Soldiers marched toward it.",
+    what: "Fighters set the grand houses alight. Shopkeepers lost their home forever.",
+    consequence: "People forgot the old speech. Diggers much later uncovered clay tablets inside the hill.",
+  },
 };
 
 const ebla2240Place: EraLine = {
@@ -765,7 +974,16 @@ const ebla2240Place: EraLine = {
   summary:
     'The Bronze Age kingdom of Ebla lay at the mound of Tell Mardikh in northwestern Syria, about 33 miles southwest of Aleppo, and its first kingdom ended in a burning under Mesopotamian arms.',
   waypoints: [{ name: 'Tell Mardikh', lat: 35.798, lng: 36.798 }],
-  sources: ebla2240.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Ebla',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Ebla',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 const urukaginaLagash: EraEvent = {
@@ -777,32 +995,40 @@ const urukaginaLagash: EraEvent = {
   fronts: ['asia'],
   countries: ['Lagash'],
   figures: [],
-  note: "The year here is the chapter’s own spacing: one account prints a death in the 24th century, another a reign running in the 2370s and 2350s, and the chronology works with relative year-counts rather than absolute dates. That the inscriptions are a single reform or law code is denied by the account that edits them; they are short claim-lists in three recensions. The place of the recovered cones in a museum collection is printed by one account only.",
+  note: "Urukagina, son of Engisa, followed Lugalanda as governor and later took the title king. ARCANE places the defeat by Lugalzagesi in his late seventh or early eighth regnal year and allows about ten years near 2324–2315±30 or 2316–2307±30. Another chronology prints about 2378–2368 BCE. The year 2370 used here sits with that higher pair and is not a shared absolute date. An Early Sargonic namesake may be a different man. His wife Sagsag buried Baranamtarra, Lugalanda’s widow, in his second year.",
   mapNote: "Lagash proper is the mound of al-Hiba, while the inscriptions of Urukagina and the end of his reign belong to its capital Girsu, the mound called Tello; the point sits on the accepted Lagash row.",
   levels: {
     primary: {
-      cause: "Lagash had been ruled for generations from its capital at Girsu, and after Lugalanda its ruler was Urukagina, who took in hand the sanctuaries and the dues of the state.",
-      what: "He recorded what he had changed on clay cones buried at Girsu, and the short lists on them name the officials and the exactions he did away with.",
-      consequence: "His reign ended when Lugalzagesi of Umma defeated him and sacked Lagash, leaving him the lesser title of king of Girsu.",
+      cause: "After Lugalanda died, Lagash passed to Urukagina, a man who said the gods themselves had named him to rule.",
+      what: "He governed from Girsu, and records of his house still name his wife Sagsag beside the rites for the dead consort of the prince before him.",
+      consequence: "In his later years Lugalzagesi of Umma defeated him, sacked Lagash, and left him ruling only at Girsu.",
     },
     secondary: {
-      cause: "The rulers of Lagash, resident at Girsu, left a continuous line from Urnanshe down to Urukagina, the first in Mesopotamia that yields a working chronology, because texts from the reigns of Enanatum, Enmetena, Enentarzi, Lugalanda and Urukagina are dated by regnal year. Rivalry with Umma runs through that whole history, and the quarrel over the Gu’edena plain had filled the earlier reigns. By the last of them the management of the sanctuaries and the exactions of officials had become the subject of the ruler’s own inscriptions.",
-      what: "Those claims survive as short lists set into three related recensions, cut on foundation cones and a damaged plaque, mostly found at Girsu, and hard to read; one account states plainly that there is no solid evidence for a single reform or law code. What the lists do is name offices and levies and declare them ended. His titulature marks the turn of the reign: he was king of Lagash until he was defeated by Lugalzagesi in his seventh or eighth year, and after that he called himself king of Girsu, which implies a shrunken territory.",
-      consequence: "The defeat left a lament and a list of the sanctuaries Lugalzagesi had despoiled, in which the guilt of the sacrilege is laid on the invader rather than on Urukagina. Administrative texts at Lagash run on into his tenth year and then stop. His kingdom passed into that of Umma, and Umma’s was destroyed a generation later by Sargon of Akkad, who took Lugalzagesi himself. The cones recovered at Girsu are in the Louvre in one account.",
+      cause: "The first Lagash dynasty ran from Urnanshe down to this last prince. After Lugalanda’s death the heir was not a son of the dead man. Urukagina, son of Engisa, took the governor’s office and claimed a divine appointment. Administrative tablets style him ensi before the year-names switch and call him lugal, king.",
+      what: "His wife was Sagsag. In his second year she oversaw the funeral of Baranamtarra, Lugalanda’s widow, with lamentation singers at the place of mourning. By the fourth and sixth years of his kingship, tablets already mention a man of Umma. Late in year seven, or early in year eight, Lugalzagesi defeated him. The conquest of Lagash falls in that narrow regnal window, after which the loser is king of Girsu only.",
+      consequence: "Umma’s expansion, blessed at Nippur by the priests of Enlil, swallowed the older rival. A lament accuses Umma’s men of sin against Ningirsu. The absolute calendar stays soft: ten years can be parked in the 2370s or, in the ARCANE columns, near 2320 with a thirty-year margin. The relative facts do not move. He followed Lugalanda, ruled about a decade, and lost the great city to Lugalzagesi.",
     },
     university: {
-      cause: "The dating of this reign is a technical question rather than a received date. Regnal-year counts give at least forty-three years from Enanatum I to the defeat of Urukagina, and since those counts are minima, the chronicle that works out the length of the dynasty prefers generation counting to arithmetic. Its dating conventions abbreviate the ruler as king of Lagash and then as king of Girsu, which is how the loss of territory is followed through the documents. One account prints a death in the 24th century, another a reign in the 2370s and 2350s, so the year used here sits a generation before the destruction of Lagash in this chapter’s dating rather than following either of them.",
-      what: "The reform texts are both the evidence and the difficulty: three recensions with differing but related wording, a main version styling him king of Lagash and datable to the earlier part of the reign, a second confined to Girsu and its neighbours Tiras and Antasur, and a third on a damaged plaque, with new fragments still surfacing in field survey at the mound. Readings of individual entries differ widely, which is why the older treatment of these lists as statutes has been abandoned. His military history is thinner still: Lagash was besieged by Uruk three times between his fourth and sixth years, and the defeat by Lugalzagesi is known from a lament and from a tablet inventory of burned sanctuaries.",
-      consequence: "Two consequences are firm. The change of title from king of Lagash to king of Girsu shows that the defeat cost him the city itself, and the same year-names fix the relative chronology of a dynasty’s end even while its absolute dates remain unsettled. The other consequence is historiographical: this reign became a favourite in the written history of law and social reform, and the newer reading of the inscriptions as claim-lists rather than legislation has quietly changed what the reign is taken to have meant.",
+      cause: "Succession at Presargonic Girsu was not automatic descent. The archival formula is blunt: after Lugalanda died, none of his sons followed, and Urukagina son of Engisa became governor. A claim of divine naming sits beside that bureaucratic fact, the usual marriage of piety and office in Sumerian kingship. Whether Lugalanda lived on for a few years with a lesser title is a side question. The dated tablets care more about who issued allocations from the temple stores.",
+      what: "Year formulae distinguish Ukg E, the ensi phase, from Ukg L, the lugal phase. Documents of L 4 to L 6 already know a man of Umma. L 7 still calls Urukagina king of Lagash. L 7/8 records the defeat, the conquest, and the shrunken title king of Girsu. That internal count is firmer than any attempt to hang the decade on a single BCE pair. One chronology prints about 2378 to 2368. Sallaberger and Schrakamp print about 2324–2315 or 2316–2307, each plus or minus thirty years. The year 2370 chosen here sits inside the higher pair. It is not a year the cones themselves number.",
+      consequence: "Homonymy muddies the aftermath. An Early Sargonic bearer of the same name may be another person, so a later legal monument cannot be glued to this prince without argument. The political ending is clearer. Lugalzagesi of Umma, already reaching for a kingship of the land through Enlil’s cult at Nippur, destroyed Lagash and left the loser on Girsu. Building inscriptions that count hundreds of thousands of fired bricks belong to the piety of the reign. They are not a shared tally, and they did not save the city when the canals and the armies turned.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Urukagina', publisher: 'Wikipedia' },
     {
-      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
-      publisher: 'Brepols',
+      url: "https://en.wikipedia.org/wiki/Urukagina",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf",
+      publisher: "Brepols",
     },
   ],
+  story: {
+    cause: "For many years Girsu ran Lagash. Following Lugalanda, Urukagina grabbed temples and payments.",
+    what: "He pressed fresh rules onto clay cones. Workers hid them under Girsu. Those lines drop harsh fees.",
+    consequence: "Lugalzagesi from Umma beat him and looted Lagash. Urukagina kept only Girsu’s smaller crown.",
+  },
 };
 
 const urukaginaLagashPlace: EraLine = {
@@ -815,7 +1041,13 @@ const urukaginaLagashPlace: EraLine = {
   summary:
     'Urukagina ruled Lagash from its capital Girsu, recorded his claims on clay cones there, and was defeated by Lugalzagesi in his seventh or eighth year.',
   waypoints: [{ name: 'Lagash', lat: 31.418842, lng: 46.4114032 }],
-  sources: urukaginaLagash.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Urukagina', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+  ],
 };
 
 export const rimushSumerRevolt: EraEvent = {
@@ -847,9 +1079,20 @@ export const rimushSumerRevolt: EraEvent = {
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Rimush", publisher: "Wikipedia" },
-    { url: "https://www.britannica.com/biography/Rimush", publisher: "Encyclopaedia Britannica" },
+    {
+      url: "https://en.wikipedia.org/wiki/Rimush",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2020/https://www.worldhistory.org/akkad/",
+      publisher: "World History Encyclopedia",
+    },
   ],
+  story: {
+    cause: "A young prince took the crown. Southern towns slammed their gates.",
+    what: "He smashed those gates town by town. A carved boast listed thousands slain.",
+    consequence: "Beaten chiefs were pushed aside. Two later kings still ruled that land.",
+  },
 };
 
 const rimushSumerRevoltPlace: EraLine = {
@@ -861,7 +1104,10 @@ const rimushSumerRevoltPlace: EraLine = {
   mover: 'Akkad',
   summary: "Around 2279 BC Rimush crushed the revolt of Ur, Umma, Adab, Lagash, Der and Kazallu, and fought the battle of Adab and Zabalam.",
   waypoints: [{ name: 'Ur', lat: 30.9617072, lng: 46.1051742 }],
-  sources: rimushSumerRevolt.sources,
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Rimush", publisher: "Wikipedia" },
+    { url: "https://www.britannica.com/biography/Rimush", publisher: "Encyclopaedia Britannica" },
+  ],
 };
 
 export const heracleopolis2040: EraEvent = {
@@ -893,9 +1139,20 @@ export const heracleopolis2040: EraEvent = {
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Mentuhotep_II', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Mentuhotep-II', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Mentuhotep_II",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/dynasty/11th-dynasty-upper-egypt/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "The country had broken into two courts. One sat upstream and one sat downstream.",
+    what: "Upstream soldiers walked down the water for many seasons. They finally captured the downstream capital.",
+    consequence: "One palace ruled the whole country again. A long quiet time followed that victory.",
+  },
 };
 
 const heracleopolis2040March: EraLine = {
@@ -912,7 +1169,10 @@ const heracleopolis2040March: EraLine = {
     { name: 'Thebes', lat: 25.702096, lng: 32.647186 },
     { name: 'Heracleopolis', lat: 29.0855154, lng: 30.9345621 },
   ],
-  sources: heracleopolis2040.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Mentuhotep_II', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Mentuhotep-II', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 export const intefAbydos: EraEvent = {
@@ -924,29 +1184,40 @@ export const intefAbydos: EraEvent = {
   fronts: ['africa'],
   countries: ['Thebes', 'Heracleopolitan Kingdom'],
   figures: [],
-  note: "The absolute year is not agreed. Britannica dates his accession and the opening thrust north to 2065 BC and credits the tomb inscription at Thebes with the acquisition of Abydos, while Wikipedia gives his reign as 2112 to 2063 BC and reports the war for Abydos without a year. Both agree he ruled from Thebes and fought the northern kings of Heracleopolis for the town.",
+  note: "The year of the fighting is not fixed. The Wikipedia article gives Intef II a reign of 2112 to 2063 BC and says Abydos changed hands several times before he held it and extended his rule to the thirteenth nome. Ancient Egypt Online likewise records repeated changes of possession and a final Theban hold as far as Asyut. The Turin Canon’s 49 years, and the modern tables of Clayton and Shaw cited beside it, still do not pin the first clash to one calendar year.",
   mapNote: "The march runs north from Thebes, whose modern city is Luxor, to Abydos, the sanctuary of Osiris, the town both accounts name as the prize.",
   levels: {
     primary: {
-      cause: "A king ruling at Thebes in the south went to war with the kings who held the north, and the town both sides wanted was Abydos.",
-      what: "Theban armies marched north and fought for the town, which changed hands several times. In the end the king of Thebes kept it and pushed his rule further north.",
-      consequence: "Abydos passed to the Theban kingdom, and the southern realm reached farther north. The northern kings lost the religious city they had held.",
+      cause: "Rival courts at Thebes and Herakleopolis both needed Abydos, where Egypt’s earliest kings lay buried, once the old single kingdom had broken apart.",
+      what: "Theban columns pressed north and the place changed masters more than once. Wahankh Intef II ended holding Abydos, with his border closer to Asyut.",
+      consequence: "The southern realm now possessed the ancient cemetery. Herakleopolitan rulers had lost the shrine that tied a pharaoh to Egypt’s first dynasties.",
     },
     secondary: {
-      cause: "Intef II came to power at Thebes as the heir of its powerful nomarch and, according to one account, began his reign by thrusting northward. The rulers of Middle and Lower Egypt, based at Heracleopolis, held the middle country, and Abydos lay between the two courts.",
-      what: "The prize was Abydos in the Thinite nome, chief sanctuary of Osiris and cemetery of the earliest kings. Wikipedia says Intef clashed with the kings of Herakleopolis Magna for possession of the city, and that it changed hands several times before he prevailed, extending Theban rule north to the thirteenth nome. Britannica says his tomb inscription credits him with acquiring that area by conquest.",
-      consequence: "Theban authority now covered the nomes up to the thirteenth, and the northern court at Heracleopolis lost Abydos and the prestige of its sanctuary. The long war between the two courts had tilted decisively south, a shift that later writers date instead to the final reunification under his successors.",
+      cause: "Wahankh Intef II governed from Thebes while another line of pharaohs sat at Herakleopolis. Abydos lay between those capitals and housed the tombs of the earliest rulers, so seizing it announced a claim on the whole Nile valley. Once Ankhtifi was dead, the Theban ruler had drawn the southern nomes into one bloc reaching the First Cataract. The Thinite district was the prize still unfinished.",
+      what: "Campaigning northward, his troops and the Herakleopolitan forces passed Abydos back and forth. The soldier Djary later set down a fight with the house of Khety on the north side of Thinis. When the struggle closed, authority ran from the cataract to the thirteenth nome, about as far as Asyut, and the cemetery remained in Theban hands.",
+      consequence: "Holding that cemetery let the Theban court speak as heir of the early kings rather than as a provincial power. The treasurer Tjetjy, on a stone now in the British Museum, described a realm running from Yebu to Abydos. The northern dynasty kept the delta, yet it had lost the sacred centre that had anchored its standing in Middle Egypt.",
     },
     university: {
-      cause: "The First Intermediate Period split Egypt between a Herakleopolitan and a Theban court, and Intef II inherited a Theban nomarchy whose reach south to the First Cataract was settled only after the nomarch Ankhtifi died. His ambition lay north, in the Thinite nome, because control of Abydos decided which court could claim the cult of Osiris and the royal cemetery of the first united kingdom at the foot of the desert.",
-      what: "The war for Abydos was an attrition war rather than a single battle, since the sources agree the city changed hands repeatedly, and Intef set up a biographical stele at the entrance to his own tomb to record the northward expansion. One account dates his accession and the opening thrust to 2065 BCE, while Wikipedia gives a reign from 2112 to 2063 BCE, so the same campaign sits decades earlier there.",
-      consequence: "Abydos became Theban and remained so, which is why the eleventh dynasty could later present itself as the legitimate power of a reunited Egypt and bury its kings in the western desert at home. The frontier fixed at the thirteenth nome gave the court a defensible edge in middle Egypt, and successors at Thebes completed the conquest of Heracleopolis itself, took the northern capital, and wrote a single kingdom back into being after two centuries of divided rule.",
+      cause: "Eleventh Dynasty dating is still a count of regnal years rather than an astronomical fix. The Turin Canon allots this king forty-nine years, but editors slide that block along the absolute calendar. Peter Clayton and Ian Shaw, the modern authorities usually set beside the canon, do not share one accession figure. Geography is firmer than the arithmetic. A southern kingdom based at Thebes had absorbed the valley down to the cataract and then met a northern kingdom whose seat was Herakleopolis. Abydos was the necropolis of the first pharaohs, so possession of it worked as an argument about legitimate succession, not merely as a border post.",
+      what: "The fighting is known from officials’ autobiographies, not from a running royal annal. Those memoirs describe repeated seizures of the Thinite region and a final southern success, with the frontier carried toward the neighbourhood of Asyut. No memoir dates the opening clash to a single civil year. The same outline, a town taken and retaken until the Theban king kept it, is what the monumental record sustains. Later king-lists preserve the reign’s length without narrating the marches.",
+      consequence: "Theban control of the necropolis changed the political language of the south. A ruler who could claim the burial ground of the first dynasties was no longer only a nome chief. The northern line survived in the delta, but the ideological centre of early kingship had left its hands. That shift prepared the fuller reunion under Nebhepetre Mentuhotep, without itself ending the Herakleopolitan kingdom. The absolute year stays approximate because the canon and the modern tables still disagree on where the forty-nine years sit.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Intef_II', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Intef-II', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Intef_II",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://ancientegyptonline.co.uk/intefii/",
+      publisher: "Ancient Egypt Online",
+    },
   ],
+  story: {
+    cause: "A holy town stood between two crowns. The upstream crown wanted it badly.",
+    what: "Fighters clashed there again and again. Upstream men stayed in the end.",
+    consequence: "That holy town was theirs. Their land now stretched much farther downstream.",
+  },
 };
 
 const thebesAbydosMarch: EraLine = {
@@ -962,7 +1233,10 @@ const thebesAbydosMarch: EraLine = {
     { name: 'Thebes', lat: 25.702096, lng: 32.647186 },
     { name: 'Abydos', lat: 26.1850099, lng: 31.9189273 },
   ],
-  sources: intefAbydos.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Intef_II', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Intef-II', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 export const kubabaKish: EraEvent = {
@@ -974,29 +1248,40 @@ export const kubabaKish: EraEvent = {
   fronts: ['asia'],
   countries: ['Kish'],
   figures: [],
-  note: 'The two accounts pull in different directions and both readings are kept. The longer one treats the reign as legendary, flagging a woman innkeeper crowned as king as folklore and noting a word in her own name that does not fit the period; the other prints an actual reign about 2400 BC while itself doubting the hundred years the list gives her and whether she held a royal title at all. Both print the same circa date and both credit her with the same act at Kish, translated one way as strengthening and the other as making firm, so the point sits at Kish and the year is the agreed circa.',
+  note: "The Sumerian King List, known from copies near 2000 BCE, calls Kubaba an innkeeper, gives her a hundred years, and says she strengthened Kish before kingship passed to Akshak and returned under Puzur-Suen. A historical sketch of Kish still prints a reign about 2400 BCE and a tradition that she held the city against Lagash and Uruk, while warning that the list was shaped by later scribes. The unusual writing of the name, kug-Bau, is one reason she is often treated as legendary. The year here is the shared circa 2400.",
   mapNote: 'Kish alone. Both sources name the city whose kingship she took, and one locates it at the mound called Tell Uhaymir. The list then hands kingship to Akshak, whose site is unsettled, and no march is described anywhere in either account, so nothing else can be attached.',
   levels: {
     primary: {
-      cause: 'Kish lost its leading place in northern Babylonia to Akshak, and the king list answers that crisis with an innkeeper who seized the throne.',
-      what: 'Kubaba, read earlier as Kug-Bau, ruled at Kish. Scribes gave her the title lugal, king, the only woman the list names in that rank.',
-      consequence: 'Tradition hands kingship from Kish to Akshak after her long rule, then back to Kish under her son Puzur-Suen.',
+      cause: "Kish needed a strong ruler, and old memory answered with an innkeeper who took the throne among kings.",
+      what: "Kubaba, also called Kug-Bau, held Kish. Scribes remembered her as the woman who made the city’s foundation firm.",
+      consequence: "Her fame left a rare woman’s name at the heart of Kish’s kingship, long before later dynasties claimed that same city.",
     },
     secondary: {
-      cause: 'The third dynasty of Kish sits in a half-legendary stretch of the king list, where cities rise and fall as kingship is carried from one to another. Rivalry between Kish and Akshak, and pressure from southern cities such as Lagash and Uruk, stand behind that tradition. Scribes writing centuries later shaped these early reigns, so the notice about an innkeeper who became king tells us as much about how the past was built as about any living woman.',
-      what: 'Both accounts present her as a woman holding supreme power at Kish. The list calls her an innkeeper, credits her with strengthening the foundation of the city, and gives her a reign of a hundred years. Because Sumerian had no feminine form of lugal, the record simply calls her king. One version copied at Ur insists there was no king while she ruled, which shows how uneasy scribes felt about a woman wearing the title.',
-      consequence: 'Her dynasty ends the way it began, through a transfer of kingship. Power passes to Akshak and returns to Kish under Puzur-Suen, said to be her son, and he in turn is thought to have fathered Ur-Zababa, the ruler who appointed the young Sargon as cupbearer. No inscription of her own has surfaced, so her standing in Early Dynastic history stays argued rather than settled.',
+      cause: "Kish carried a peculiar prestige in northern Babylonia, for later ages said that legitimate rule had first come down to earth there. Into a weak stretch of that story the compilers set a tavern-keeper. The political shadow they were explaining was the rise of Akshak, ready to receive kingship once her tenure closed.",
+      what: "The Sumerian King List, set down near 2000 BCE, writes her name kug-Bau, understood as radiant Baba or silver of Baba, and grants a hundred years with the rank lugal. She is an innkeeper, and the text credits her with strengthening Kish. Around 2400 BCE she is also said to have held the city free of Lagash and of Uruk, a rare woman in a sequence of men.",
+      consequence: "When the hundred years end, kingship leaves Kish for Akshak and later returns with her son Puzur-Suen. The arithmetic is too long for an ordinary life, yet the episode still does political work. It explains how the prestige city regained its footing and kept a claim to be the seat of rightful rule in the north.",
     },
     university: {
-      cause: 'The reign assigned to Kubaba falls in the Early Dynastic horizon that the Sumerian King List organises into dynasties, each holding kingship for a fantastically long span before it is carried to another city. Assyriologists treat that sequence with caution, since the list ignores Lagash, a major power of the Early Dynastic archives, and no contemporary inscription names her. Marchesi observes that personal names beginning with the element ku- are unattested before the Ur III period, making an Early Dynastic bearer of such a name an anachronism, while Stol reads the later texts as speculation woven out of folk tradition.',
-      what: 'Ancient sources describe her with remarkable consistency. The list styles her an innkeeper, says she made firm the foundation of Kish, and assigns a century to her rule. Later summaries credit her with winning the city free of Lagash and Uruk. She is the sole ruler listed for the third dynasty of Kish, and she carries lugal, the word male rulers used, because Sumerian lacked a feminine equivalent. Some versions disagree over whether she held a royal title at all, and a recension from Ur reports that no king existed while she ruled.',
-      consequence: 'Whatever kernel lies behind her, the reception of Kubaba matters more than the reign itself. She is the one woman in the canonical list given the word king, and scribes kept her in the sequence rather than editing her out, even though a hundred-year span strained credibility. Her name survived in scribal name-lists, where a lexical tradition renders it in Akkadian as Baba-ellet. Modern readings range from a real usurper to an invention, and the argument maps how the field weighs later literature against the archive.',
+      cause: "Using the Sumerian King List as a window on the age before Sargon is a standing problem of Mesopotamian historiography. Much of what precedes the Akkadian empire was arranged by later scribes who wanted living dynasties to touch Kish’s ancient aura. Kug-Bau, or Kubaba, reigning in that reconstructed horizon about 2400 BCE, sits inside the problem. A tavern-keeper crowned where men usually ruled is exactly the sort of figure a compiler might invent to fill a gap, or might preserve because she was too odd to forget.",
+      what: "Cuneiform writes kù-dba-ú, kù-dbu-ú, or ku-ub-ba-bu-ú, and the Reallexikon der Assyriologie enters her as Ku(g)-Baba. The first sign can be read kug rather than ku. An atypical form has been used to deny that any such queen lived. The list’s own epithet is the innkeeper, mí LÚ.KAŠ.TIN, and its verb is that she strengthened, or made firm, the foundation of Kish. A hundred-year reign is a schematic number, kin to other impossible spans in the same composition, not a biological datum.",
+      consequence: "The list’s plot moves kingship from Kish to Akshak and back again under Puzur-Suen, a temporary transfer rather than a conquest narrative with armies and dates. A separate historical sketch adds independence from Lagash and Uruk, which the list does not need for its theology of descending rule. Readers can keep the circa 2400 memory and still refuse the century and the royal title. What remains, if anything historical remains, is a woman’s name used to anchor Kish at the moment when kingship was thought to be slipping away.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Kubaba', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Kish/', publisher: 'World History Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Kubaba",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.worldhistory.org/Kish/",
+      publisher: "World History Encyclopedia",
+    },
   ],
+  story: {
+    cause: "Kish slipped behind Akshak up in Babylonia. An alehouse keeper grabbed the crown.",
+    what: "Kubaba, once spelled Kug-Bau, sat as ruler. Writers called her lugal. No other lady got that word.",
+    consequence: "Old tales move the crown from Kish to Akshak. It returns under her boy Puzur-Suen.",
+  },
 };
 
 export const kubabaKishPlace: EraLine = {
@@ -1008,7 +1293,10 @@ export const kubabaKishPlace: EraLine = {
   mover: 'Kish',
   summary: 'About 2400 BC the Sumerian King List places Kubaba, once an innkeeper, on the throne of Kish as king, the only woman it names in that rank.',
   waypoints: [{ name: 'Kish', lat: 32.5400426, lng: 44.6046054 }],
-  sources: kubabaKish.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Kubaba', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Kish/', publisher: 'World History Encyclopedia' },
+  ],
 };
 
 export const sharKaliSharriAkkad: EraEvent = {
@@ -1056,6 +1344,11 @@ export const sharKaliSharriAkkad: EraEvent = {
     { url: 'https://web.archive.org/web/20260320072021/https://www.britannica.com/topic/Guti', publisher: 'Britannica' },
     { url: 'https://web.archive.org/web/2023/https://www.britannica.com/place/Nippur', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "The dead monarch’s boy took the crown next. He stayed boss roughly twenty-five summers.",
+    what: "Squabbles with nearby folk never split his lands. Hill clans pressed the border. Nobody lasted once he was gone.",
+    consequence: "Chaos swallowed the capital. Two bosses brought calm back. One lasted twenty-one summers, another fifteen.",
+  },
 };
 
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [

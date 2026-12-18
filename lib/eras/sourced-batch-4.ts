@@ -11,32 +11,37 @@ export const isandlwana1879: EraEvent = {
   figures: [],
   levels: {
     primary: {
-      cause: 'Britain had invaded the Zulu kingdom, and a Zulu army marched against part of the British column.',
-      what: 'On 22 January 1879 the two forces met at Isandlwana during the Anglo-Zulu War.',
-      consequence: 'The Zulu army overwhelmed that British force and destroyed it as a fighting body.',
+      cause: "Britain had invaded the Zulu kingdom, and a Zulu army marched against part of the British column.",
+      what: "On 22 January 1879 the two forces met at Isandlwana during the Anglo-Zulu War.",
+      consequence: "The Zulu army overwhelmed that British force and destroyed it as a fighting body.",
     },
     secondary: {
-      cause: 'In January 1879 a British column had crossed into the Zulu kingdom. That invasion brought on the Anglo-Zulu War. A Zulu army then moved against a portion of the British main column rather than against the whole invasion at once. The camp beside Isandlwana was the point where that portion stood. The battle grew out of the invasion and out of the Zulu decision to strike the force left there.',
-      what: 'The fight took place on 22 January 1879 at Isandlwana. It was a major encounter of the Anglo-Zulu War, between the British Empire and the Zulu kingdom. The Zulu attack fell on the troops and camp of that part of the column. One account calls the defenders a substantial British force, including a battalion of the 24th Foot. The other describes a portion of the main column. The shared action is the assault on that British body at the hill.',
-      consequence: 'The Zulus overwhelmed the British force. One account says they wiped it out and that the news rocked Victorian society. The other says the Zulu army outnumbered the British and ultimately overwhelmed them. Strengths printed beside those sentences are not the same, so no total of warriors or soldiers is given. The result that remains is a Zulu victory over the British force at Isandlwana.',
+      cause: "Lord Chelmsford took the centre column into Zululand on 11 January 1879, crossing the Buffalo River at Rorke’s Drift. The distant aim was Ulundi, Cetshwayo’s principal kraal. He then pointed the march at Isandlwana Hill, a landmark visible from the drift, which the soldiers likened to a sphinx or a crouching lion.",
+      what: "On 22 January the Zulu army struck the camp in front of that hill. A substantial British force, including the 1st Battalion of the 24th Foot, was wiped out. The loss shook Victorian Britain. Wagons left on the field became part of the picture of a wrecked camp.",
+      consequence: "The centre column’s advance on Ulundi stopped in that disaster. The Zulu kingdom had broken an invading camp in the open, and the January column no longer existed as a formed body.",
     },
     university: {
-      cause: 'The Anglo-Zulu War opened with a British invasion of the Zulu kingdom in January 1879. Isandlwana was not a random hillside. It was where a portion of the invading main column had halted, inside the country just entered. The Zulu response was to concentrate against that portion rather than to wait on the border. One narrative stresses the political shock the defeat would cause in Britain. The other stresses the military fact of an attack on an isolated part of the column. The cause used here is the invasion itself and the Zulu choice to fight that detached body.',
-      what: 'On 22 January 1879 the armies met at Isandlwana, also spelled Isandhlwana in one narrative. The encounter belongs to the Anglo-Zulu War and is described as a major action of that war, fought the same day as another fight elsewhere on the front. The Zulu army struck the British camp and the troops holding it. Detail of weapons, the exact count of the Zulu host, and the count of the British party differ between the pages, so the course is given without those figures. What both describe is a Zulu attack, on that date, against the British force posted at Isandlwana.',
-      consequence: 'The British force was overwhelmed. That is the verb one narrative uses, after noting that the Zulus outnumbered the men they struck. The other says the Zulus wiped out a substantial British force and that Victorian society was shaken. Those two endings agree on the destruction of the British body as a fighting force, and they do not agree on a number of dead. No casualty total is therefore stated. The historical result kept here is the Zulu victory at Isandlwana on 22 January 1879, early in the war that the British invasion had begun.',
+      cause: "Chelmsford’s invasion design, as the campaign narrative sets it out, began as several columns meant to encircle the Zulu army and to stop it slipping past the British and over the Tugela into Natal. He then concentrated on three. The centre, under his own hand, joined Richard Thomas Glyn’s No. 3 Column with Anthony Durnford’s No. 2 Column, and it marched from Pietermaritzburg by Helpmekaar and Greytown to Rorke’s Drift. Early on 11 January 1879 the troops crossed the Buffalo into Zululand, heading towards Cetshwayo’s kraal at Ulundi.",
+      what: "Isandlwana Hill, some ten miles into Zulu country, was the camp he chose. On 22 January the Zulu army destroyed the force left there, including the 1st Battalion, 24th Foot. The hill’s sphinx-like outline became part of the battle’s image, and pictures of the column on the march and of wagons fetched away afterwards fixed the disaster in Victorian illustration.",
+      consequence: "The ruined camp halted the first drive on the royal kraal and left Chelmsford to return to abandoned wagons. For the Zulu kingdom the day showed that an invading column could be broken in the open. For Britain it was a shock to the confidence of the opening invasion. The war continued after the hill, but that centre column did not.",
     },
   },
-  note: 'One account gives a Zulu strength of some 20,000 and a British party of about 1,800, plus civilians. The other says a substantial British force was wiped out and does not print those totals. The spellings Isandlwana and Isandhlwana both appear.',
+  note: "British Battles dates the battle 22 January 1879 and says the Zulus wiped out a substantial British force, including the 1st Battalion, 24th Foot. The Wikipedia narrative describes Lord Chelmsford’s plan to invade Zululand in several columns, the crossing of the Buffalo River at Rorke’s Drift on 11 January 1879, and the march of the centre column under his command.",
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Battle_of_Isandlwana',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Isandlwana",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://www.britishbattles.com/zulu-war/battle-of-isandlwana/',
-      publisher: 'British Battles',
+      url: "https://www.britishbattles.com/zulu-war/battle-of-isandlwana/",
+      publisher: "British Battles",
     },
   ],
+  story: {
+    cause: "A queen’s warriors faced strangers who had walked into their land.",
+    what: "Spears crashed into the camp. The visitors’ line broke apart.",
+    consequence: "Almost none of those visitors left alive. The home fighters had won.",
+  },
 };
 
 export const austerlitz1805: EraEvent = {
@@ -50,30 +55,35 @@ export const austerlitz1805: EraEvent = {
   figures: [],
   levels: {
     primary: {
-      cause: 'Napoleon’s French army and an Austro-Russian allied army faced each other in Moravia.',
-      what: 'On 2 December 1805 the two armies fought the Battle of Austerlitz.',
-      consequence: 'The battle is recorded as a French victory over the allied army.',
+      cause: "Emperor Napoleon brought his army against Austrians and Russians whose rulers, Francis and Alexander, stood with the troops.",
+      what: "On 2 December 1805 the Battle of Austerlitz ended in a French victory over that allied host.",
+      consequence: "The coalition field force was shattered, and the War of the Third Coalition turned on the result.",
     },
     secondary: {
-      cause: 'In the War of the Third Coalition the French army under Napoleon met the forces of Austria and Russia. The allied host was the obstacle to his campaign in Moravia. Both narratives place Russian and Austrian troops in the field against him before the battle. The meeting at Austerlitz was the point chosen for that trial of the two sides.',
-      what: 'The Battle of Austerlitz was fought on 2 December 1805. The ground lies at Austerlitz in Moravia, then in the Austrian Empire. French corps and the allied columns were both on that field. One narrative follows particular French divisions through the villages. The other records the date and the name of the battle. The shared event is the battle itself on that December day, not one brigade’s losses.',
-      consequence: 'The action is summed up as a French victory. A study of the fighting adds that no single unit by itself “won” the battle, which still treats the day as a victory and argues only about who inside the winning army earned it. Allied casualty tables in that study are not repeated, because the other page does not print the same figures. The result stated here is the French victory at Austerlitz on 2 December 1805.',
+      cause: "Alexander I chose the attack drawn up by Franz von Weyrother. Mikhail Kutuzov, named as overall allied chief, in practice held little beyond the fourth column. Napoleon’s marshals, among them Davout, Lannes, Soult and Murat, were already posted for a meeting battle.",
+      what: "No lone regiment carried the field. A stubborn delay around Tellnitz, the arrival of Davout’s Third Corps, Guard cavalry breaking the Russian Guard in the centre, and Lannes’s Fifth Corps beating Bagration near Santon Hill and Bosnitz each proved necessary.",
+      consequence: "French success on 2 December wrecked the allied offensive. In Paris, government bonds leapt from 45 to 66 per cent of face value once the news arrived. Napoleon still withheld a victory title, as he also did for Marengo, Jena and Friedland.",
     },
     university: {
-      cause: 'Austerlitz belongs to the War of the Third Coalition, when Austria and Russia fielded an army against Napoleonic France. The French commander was Napoleon. On the allied side the narratives name Russian as well as Austrian troops, and one of them names General Kutuzov over the allied columns. The political stake was whether that coalition could halt the French campaign in Moravia. The military stake was the meeting of the two hosts. Those two facts, and not a list of corps, are the cause.',
-      what: 'Fighting took place on 2 December 1805 at Austerlitz, a town in Moravia then inside the Austrian Empire and today in the Czech Republic under another name, which one narrative supplies and the other does not need for the identification. French formations, including corps of the Grande Armée in the detailed study, engaged the allied line. The study descends to villages, hours, and brigade losses. The general account fixes the date, the belligerents, and the name. Because the village narrative is not shared sentence for sentence, the course kept here is the battle of the two armies on that date under the name Austerlitz.',
-      consequence: 'The outcome recorded for the battle is a French victory. The specialist account refuses to hand that victory to any one regiment, and says no single action or unit won it, which is an argument about credit inside a victory already granted. It is not a denial that the French side prevailed. Figures for killed and wounded in particular brigades appear in that account alone, so they are left out. What both pages support is that the Battle of Austerlitz, fought on 2 December 1805, ended as a French victory over the Austro-Russian allies.',
+      cause: "Jack Sigler’s essay on Austerlitz and the principles of war, using David Chandler, Christopher Duffy, Scott Bowden, Karl von Stutterheim and Aleksandr Mikhailovsky-Danilevsky, treats the battle as a net of local crises rather than one inspired stroke. Allied purpose was split at the summit. Alexander selected Weyrother’s offensive, and Kutuzov’s authority is described as nominal beyond the fourth column. Francis I was present, but the plan in use was the Austrian staff design the tsar preferred. French corps, sized for separate action, with divisions often of six to eight thousand, let Napoleon feed the fight by pieces through Davout, Lannes, Soult and Murat.",
+      what: "Sigler denies that any single unit won. He marks Legrand’s delay at Tellnitz, Davout’s III Corps coming up in time, the Imperial Guard cavalry’s defeat of the Russian Guard in the centre, and Lannes’s V Corps against Pyotr Bagration around Santon and Bosnitz. Inside one brigade the cost was numerical. Of 3,307 present for duty on 7 November 1805, 842 were later killed or wounded, with further harm in the advance guard and the second brigade. Those returns show how expensive the morning was for the battalions that held the southern edge, even though the calendar date of the strength return precedes the battle itself.",
+      consequence: "The operational harvest was a ruined allied army. Published coalition losses run from 27,000 to 36,000 when killed, wounded and prisoners are combined, about 15,000 to 16,000 of them killed or wounded and 12,000 to 20,000 captured, together with 186 cannon, 400 ammunition wagons and 45 standards. Russian figures are reckoned near 21,000 or at 28,000 and above, and Austrian loss at 6,000 or more, so the shares stay disputed. French strength is commonly put at 65,000 to 75,000, a band Bowden and others repeat because the returns vary. Politically, the victory is tied to dissolution of the Holy Roman Empire and to creation of the Confederation of the Rhine. Markets moved at once, and Napoleon never attached a victory title to the day.",
     },
   },
-  note: 'One account prints brigade losses and says no single unit won the battle. The other names the result a French victory and gives the modern Czech name of the town. Those extras stay here. The date 2 December 1805 is in both.',
+  note: "The French order of battle dates Austerlitz to 2 December 1805, records a French victory, names Napoleon, Alexander I and Kutuzov, and links the result to the end of the Holy Roman Empire and the Confederation of the Rhine. It also gives French strength often as 65,000–75,000 and allied losses as 27,000–36,000, with 186 cannon taken. Jack Sigler, writing for the Fondation Napoléon from Chandler, Duffy, Bowden, Stutterheim and Mikhailovsky-Danilevsky, argues that Tellnitz, Davout, the Guard cavalry and Lannes at Santon and Bosnitz were all essential, and that no single unit won.",
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Battle_of_Austerlitz',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Austerlitz",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://www.napoleon.org/en/history-of-the-two-empires/articles/the-battle-of-austerlitz/',
-      publisher: 'Fondation Napoléon',
+      url: "https://www.napoleon.org/en/history-of-the-two-empires/articles/the-battle-of-austerlitz/",
+      publisher: "Fondation Napoléon",
     },
   ],
+  story: {
+    cause: "Napoleon met Austrian and Russian armies near Austerlitz.",
+    what: "On 2 December 1805 the soldiers fought a huge battle.",
+    consequence: "France won the day. The allied army was broken.",
+  },
 };

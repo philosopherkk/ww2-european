@@ -15,31 +15,39 @@ const tenochtitlan: EraEvent = {
   fronts: ['americas'],
   countries: ['Spain', 'Aztec empire'],
   figures: ['hernan_cortes'],
-  note: 'One account dates the siege from 22 May 1521, and another from 26 May. Both place the capture on 13 August 1521. One account adds that the emperor was taken and the city levelled.',
+  note: "Hassig’s Spanish and allied losses sit far below the highest campaign totals, and History.com records the three-month siege and Cuauhtémoc’s capture without figures. Russell, Clodfelter, and later compilers do not agree on how many people died.",
   levels: {
     primary: {
-      cause: 'Spanish forces led by Hernán Cortés were besieging Tenochtitlán, the capital of the Aztec empire.',
-      what: 'On 13 August 1521 those Spanish forces captured Tenochtitlán, and the Aztec capital fell.',
-      consequence: 'The Aztec capital was taken, and Spanish forces held Tenochtitlán after that day.',
+      cause: "After the flight from the island capital, Hernán Cortés came back in May 1521 with Tlaxcaltec partners to starve the lake city.",
+      what: "On 13 August 1521 those attackers broke into Tenochtitlán, seized Cuauhtémoc, and pulled down much of the great urban centre.",
+      consequence: "Aztec imperial rule in the Valley of Mexico ended, and Castile held a ruined metropolis where that empire had stood.",
     },
     secondary: {
-      cause: 'Hernán Cortés led Spanish forces against Tenochtitlán, the capital of the Aztec empire, and the city was under siege.',
-      what: 'On 13 August 1521 the Spanish captured Tenochtitlán. That day is the fall of the Aztec capital in both accounts.',
-      consequence: 'The Aztec capital was taken, and the Spanish held the city after the capture.',
+      cause: "Governor Velázquez had already been defied, so a lost gamble would brand the adventurers traitors while victory would make their captain the crown’s hero. He therefore bullied a quarrelsome company into a full blockade, hauled brigantines across country, and courted resentful lords who wanted the Triple Alliance broken.",
+      what: "Through the hot months the new squadron fought war-canoes on the lagoon while infantry squeezed the causeways. Hunger and street combat wore the defenders down until the young ruler was taken and ceremonial quarters were demolished house by house.",
+      consequence: "Mexica supremacy collapsed, yet the triumph belonged as much to Indigenous confederates as to the Iberian few. Tribute, labour, and Christian settlement replaced the old basin order, and allied towns expected political reward for the blood they had spent.",
     },
     university: {
-      cause: 'Hernán Cortés commanded the Spanish force that besieged Tenochtitlán. The city was the capital of the Aztec empire.',
-      what: 'On 13 August 1521 Spanish forces captured Tenochtitlán. The capture, not the morning the siege began, is the date both accounts share.',
-      consequence: 'The capture left Tenochtitlán in Spanish hands, and Aztec rule of that capital ended with it.',
+      cause: "Ross Hassig treats the second approach as an engineering contest in which thirteen armed launches, heavy ordnance, and tens of thousands of Native fighters outweighed a few hundred European foot soldiers. The leader, already compromised by insubordination, had to conceal quarrels inside his own camp while advertising every split among Nahua polities. The earlier expulsion, the drownings in the lake, and the clash at Otumba had already shown how narrow the margin was before that encirclement opened.",
+      what: "From late spring into high summer, amphibious raids and a grinding push along the dykes proceeded together. Warriors still numbered, on a widely cited estimate, about eighty thousand, with hundreds of canoes, yet food failed and whole districts burned. Philip Russell’s survey offers roughly one hundred thousand killed in the fighting. Micheal Clodfelter notes some three hundred canoes lost. Wider compilations run from at least forty thousand people slain or captured up to two hundred and forty thousand. Hassig places Castilian dead between four hundred and fifty and eight hundred and sixty, beside about twenty thousand Native losses on the attacking side.",
+      consequence: "Sovereignty shifted immediately. The emperor was a prisoner, and the lacustrine seat was razed for a colonial municipality. Nahua confederates had been offered status after the success, and subsequent complaints show how often that bargain frayed. Later scholars therefore describe a joint overthrow whose fruits were never divided as those communities had hoped when they entered the war. The alliance, not a handful of Europeans acting alone, is what made the blockade possible.",
     },
   },
   sources: [
     {
-      url: 'https://www.history.com/this-day-in-history/august-13/aztec-capital-falls-to-cortes',
-      publisher: 'History.com',
+      url: "https://www.history.com/this-day-in-history/august-13/aztec-capital-falls-to-cortes",
+      publisher: "History.com",
     },
-    { url: 'https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan', publisher: 'Wikipedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "Men from far-off ships surrounded a great city.",
+    what: "They broke inside and seized the stone houses.",
+    consequence: "The people lost their home. Newcomers stayed in the great city.",
+  },
 };
 
 const cajamarca: EraEvent = {
@@ -51,31 +59,39 @@ const cajamarca: EraEvent = {
   fronts: ['americas'],
   countries: ['Spain', 'Inca empire'],
   figures: ['francisco_pizarro', 'atahualpa'],
-  note: 'One account says Pizarro had fewer than 200 men against several thousand, and that Atahualpa was later killed. The other account does not print those figures.',
+  note: "MacQuarrie, Diamond, Francis, and Tucker disagree on the Inca numbers and on whether any Spaniard died. History.com states only that fewer than two hundred men faced several thousand, and that Atahualpa was later killed.",
   levels: {
     primary: {
-      cause: 'Francisco Pizarro, a Spanish commander, sought the Inca emperor Atahualpa at Cajamarca.',
-      what: 'On 16 November 1532 Pizarro sprang a trap at Cajamarca, and his men captured Atahualpa.',
-      consequence: 'Atahualpa was a prisoner after the trap, and Pizarro’s men held the Inca emperor.',
+      cause: "Francisco Pizarro reached Cajamarca while the Inca realm was split by a war between royal brothers.",
+      what: "On 16 November 1532 he drew Atahualpa into a trap, his men fired on the crowd, and they seized the emperor.",
+      consequence: "The captive ruler was later killed, and Spanish colonisation of the Andes began from that seizure.",
     },
     secondary: {
-      cause: 'Francisco Pizarro was at Cajamarca when the Inca emperor Atahualpa came within his reach.',
-      what: 'On 16 November 1532 Pizarro sprang a trap on Atahualpa at Cajamarca. His men captured the emperor.',
-      consequence: 'The capture put Atahualpa in Spanish hands at Cajamarca, and the Inca emperor was no longer free.',
+      cause: "Atahualpa had just overthrown his half-brother Huáscar and was gathering a tested host for the march on Cuzco when the strangers entered the mountains. He emptied the town, camped outside it, and meant to keep a few craftsmen while destroying the rest.",
+      what: "The column of about one hundred and eighty arrived on Friday 15 November. Next day the emperor came in for what was staged as a welcoming feast. Harquebuses, cavalry, and steel then cut down the unarmed press, and he was a prisoner before night.",
+      consequence: "Fighting in the highlands continued long after the execution, yet the blow at Cajamarca broke the centre of Inca command and opened European settlement across South America. A divided realm could not answer the seizure in time.",
     },
     university: {
-      cause: 'Francisco Pizarro, a Spanish commander, met the Inca emperor Atahualpa at Cajamarca. The town is the place both accounts name.',
-      what: 'On 16 November 1532 Pizarro sprang a trap and his men captured Atahualpa. The day and the capture are the shared core.',
-      consequence: 'Atahualpa was a prisoner of Pizarro’s men. What was done with him after that day is told more fully in one account than in the other.',
+      cause: "Scholars still argue what force actually stood around the victor of the dynastic struggle. One modern synthesis, following Jared Diamond, treats the people in the square as personal attendants and nobles rather than a field army. John Michael Francis instead calls them ceremonially armed guards and puts them between three and eight thousand. A separate passage in the campaign narrative places nearly eighty thousand battle-tested troops on the heights above the town, fresh from defeating Huáscar. Those pictures cannot all describe the same body of men.",
+      what: "Kim MacQuarrie counts the European party at one hundred and six infantry, sixty-two cavalry, four cannon, and twelve harquebuses, a total under two hundred that matches the shorter popular sketch. The killing in the square is put at two to three thousand, with about seven thousand captured. Spanish losses are the sharper quarrel: the tabulated line names one enslaved man dead and one man wounded, MacQuarrie insists no conquistador died, and Spencer C. Tucker allows five or fewer. Most recent writers side with a Spanish toll of none.",
+      consequence: "Whatever the arithmetic, the political effect was immediate. A sovereign who had just reunited a battered realm was in enemy hands, and the plan to enslave selected artisans, including a smith, a horseman, and a barber thought able to restore youth, died with the ambush. Resistance persisted for years, but imperial initiative had passed. Historians therefore date the collapse of independent Inca power from this highland seizure rather than from the later fall of Cuzco.",
     },
   },
   sources: [
     {
-      url: 'https://www.history.com/this-day-in-history/november-16/pizarro-traps-incan-emperor-atahualpa',
-      publisher: 'History.com',
+      url: "https://www.history.com/this-day-in-history/november-16/pizarro-traps-incan-emperor-atahualpa",
+      publisher: "History.com",
     },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cajamarca', publisher: 'Wikipedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Cajamarca",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "A small band of newcomers wanted the great ruler.",
+    what: "They hid, then jumped the ruler and seized him.",
+    consequence: "The great ruler stayed a captive. The newcomers kept him.",
+  },
 };
 
 const quebec: EraEvent = {
@@ -112,6 +128,11 @@ const quebec: EraEvent = {
     },
     { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham', publisher: 'Wikipedia' },
   ],
+  story: {
+    cause: "An island commander faced the other noble at the river fortress.",
+    what: "His fighters beat the fortress garrison one early autumn morning.",
+    consequence: "Each commander perished during the clash at that fortress.",
+  },
 };
 
 const saratoga: EraEvent = {
@@ -123,31 +144,39 @@ const saratoga: EraEvent = {
   fronts: ['americas'],
   countries: ['United States', 'Britain'],
   figures: ['john_burgoyne'],
-  note: 'One account dates the fighting from 19 September to 7 October 1777 and calls 19 September an American victory. Another calls the 19 September fight at Freeman’s Farm a British victory, and dates Burgoyne’s surrender 17 October.',
+  note: "Wikipedia places the fighting at Stillwater, calls Freeman’s Farm on 19 September a British tactical victory bought at heavy cost, calls Bemis Heights an American victory, and dates Burgoyne’s surrender 17 October, with Simon Fraser killed and William Phillips taken. The American Battlefield Trust has Gates, supported by Arnold and by Morgan’s riflemen, receiving that surrender on 17 October after the failed attack of 7 October, and links the victory to the French alliance that later helped at Yorktown.",
   levels: {
     primary: {
-      cause: 'General John Burgoyne led a British army in New York against the American forces.',
-      what: 'In September 1777 the armies fought at Saratoga, and the campaign was an American victory.',
-      consequence: 'Saratoga was a turning point in the American Revolution, and Burgoyne’s army was defeated.',
+      cause: "In 1777 General John Burgoyne led a British army through New York against the American rebellion. Horatio Gates’s Continental troops waited near Saratoga.",
+      what: "On 19 September Burgoyne held Freeman’s Farm, but the price was severe. On 7 October his attack at Bemis Heights failed.",
+      consequence: "He could not get away. On 17 October he surrendered to Gates, and the victory helped bring France into the war against Britain.",
     },
     secondary: {
-      cause: 'John Burgoyne’s British army was campaigning in New York. American forces met that army at Saratoga.',
-      what: 'The fighting in September 1777 includes 19 September, the day both accounts print. The American army won at Saratoga.',
-      consequence: 'Burgoyne’s campaign failed. Both accounts call Saratoga a turning point in the American Revolution.',
+      cause: "Burgoyne’s march was the northern thrust of Britain’s 1777 effort against the rebellion. By mid-September his column, Germans from Hesse-Kassel, Hesse-Hanau and Brunswick among them, had reached the edge of Saratoga village. Gates commanded the Northern Department, with Benedict Arnold beside him and Daniel Morgan’s Virginia riflemen out in front. The fighting ground lay at Stillwater.",
+      what: "The 19 September action at Freeman’s Farm was a tactical success for the British and a strategic wound. Burgoyne kept the clearing and spent men he could not replace in the forest. Simon Fraser, one of his best officers, was killed before the campaign closed, and William Phillips passed into captivity. On 7 October a second push against the lines on Bemis Heights was thrown back. Gates’s position still blocked the road south.",
+      consequence: "With retreat shut, Burgoyne capitulated on 17 October. The convention that sent his army into captivity destroyed the northern offensive. Paris read the surrender as proof that rebel troops could win a field campaign, and France signed a treaty that brought money, ships and soldiers. That help later weighed at Yorktown.",
     },
     university: {
-      cause: 'General John Burgoyne commanded the British army in New York. The American army fought him at Saratoga in the American Revolution.',
-      what: 'Both accounts include 19 September 1777 among the days of fighting. They do not agree how far past that day the battles ran, so the month is the date given here.',
-      consequence: 'The American army defeated Burgoyne’s force. The result is recorded as a turning point in the American Revolution.',
+      cause: "Saratoga was the failure of a strategy of partition. London hoped a column from Canada, meeting pressure farther south, could seize the Hudson line and isolate New England. Burgoyne started with regulars, Loyalists and German auxiliaries hired under a 1776 treaty from Brunswick-Luneburg as well as from the Hessian states. The wilderness supply line, more than any single missed order, made each loss permanent. Gates’s choice to stand on prepared heights, rather than dance in the open, accepted a defensive battle on ground rifles and aggressive subordinates could make lethal.",
+      what: "Freeman’s Farm on 19 September was a Pyrrhic gain. British battalions cleared the fields and lost a share of strength Canada could not restore. Bemis Heights on 7 October was a different kind of day, a probe that became a broken wing, with Fraser mortally hurt. On 17 October the capitulation ended the army as a weapon. Who deserves the palm, Gates, who chose and held the position, or Arnold, who fought forward and then brooded on rank, has divided writers ever since. The German contingents shared the captivity with the redcoats.",
+      consequence: "Diplomacy moved faster than any further march. French recognition and a treaty of alliance turned a colonial rebellion into a wider war and brought ships and silver Congress could not raise alone. A later siege on the Virginia peninsula is hardly imaginable without that turn. The prisoner convention also embarrassed ministers at home: an entire field force had laid down arms in the interior. Arnold’s offer, three years on, to sell West Point for a cash price grew from pride and a Loyalist marriage, not from this result, but it warns against reading the victory as a simple moral pageant. An army that wins a clearing and cannot feed the next week has already begun to give itself up.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battles_of_Saratoga', publisher: 'Wikipedia' },
     {
-      url: 'https://www.battlefields.org/learn/revolutionary-war/battles/saratoga',
-      publisher: 'American Battlefield Trust',
+      url: "https://en.wikipedia.org/wiki/Battles_of_Saratoga",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.battlefields.org/learn/revolutionary-war/battles/saratoga",
+      publisher: "American Battlefield Trust",
     },
   ],
+  story: {
+    cause: "A redcoat commander pushed through the northern colony toward rebel fighters.",
+    what: "Early that autumn the sides clashed, and the rebels came out ahead.",
+    consequence: "The clash changed the revolt. The host of the redcoat commander was beaten.",
+  },
 };
 
 const yorktown: EraEvent = {
@@ -188,6 +217,11 @@ const yorktown: EraEvent = {
     },
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Yorktown', publisher: 'Wikipedia' },
   ],
+  story: {
+    cause: "A redcoat noble sat in a coastal village. Rebel and allied fighters shut him in.",
+    what: "Midway through autumn his men walked forth and gave themselves up.",
+    consequence: "The redcoat host had yielded. The trapping of that village was finished.",
+  },
 };
 
 const alamo: EraEvent = {
@@ -199,31 +233,39 @@ const alamo: EraEvent = {
   fronts: ['americas'],
   countries: ['Mexico', 'Texas'],
   figures: ['antonio_lopez_de_santa_anna'],
-  note: 'One account times the assault at about 5:00 a.m. and prints about 1,800 assault troops. The other dates the siege from 23 February to 6 March 1836.',
+  note: "Stephen L. Hardin, in the Handbook of Texas, calls the 1836 siege and final assault the most celebrated military engagement in Texas history, names Santa Anna, Travis, Bowie, and David Crockett, and links the garrison’s deaths to the later rout at San Jacinto. Wikipedia dates the battle from 23 February to 6 March 1836 at the Alamo Mission in San Antonio, records a Mexican victory, and gives attackers at about 2,000 to 2,100 against a garrison of 185 to 260. Its casualty lines range from an official Mexican 60 killed and 250 wounded to a Texan estimate of 400 to 600, with 182 to 257 defenders killed.",
   levels: {
     primary: {
-      cause: 'Antonio López de Santa Anna led Mexican troops against the Alamo at San Antonio.',
-      what: 'On 6 March 1836 his columns assaulted the Alamo, and the defence was overcome.',
-      consequence: 'Santa Anna’s army took the Alamo, and the place was no longer held against him.',
+      cause: "Mexico’s president brought an army to San Antonio to crush a rebellion in Texas. A small force of rebels had shut itself inside an old mission and refused to leave.",
+      what: "From late February 1836 the mission was besieged. On 6 March the Mexican columns stormed it. The defence was overwhelmed, and the commanders inside were killed.",
+      consequence: "The mission fell, and the rebellion lost its most famous garrison. The deaths stirred Texas. Weeks later a furious counter-attack swept the Mexican army from the field at San Jacinto.",
     },
     secondary: {
-      cause: 'Mexican troops under Antonio López de Santa Anna attacked the Alamo at San Antonio during the fighting of 1836.',
-      what: 'On 6 March 1836 Santa Anna’s columns assaulted the walls. By the end of the assault the Alamo had been taken.',
-      consequence: 'The Alamo was in Mexican hands. The defenders had not held it against Santa Anna’s army.',
+      cause: "In December 1835 a Federalist mix of Texian immigrants, American volunteers, and Tejano allies had taken Béxar from a Centralist garrison. The provisional government then fell into quarrels and did not send the relief it had promised. William Barret Travis, not yet nationally known, commanded the Alamo. James Bowie and David Crockett, a Tennessee congressman, were among the celebrated men in the works. Antonio López de Santa Anna led the Mexican return to San Antonio.",
+      what: "The siege and final assault ran from 23 February to 6 March 1836 at the Alamo Mission. Santa Anna’s columns carried the compound on the last morning. Travis, Bowie, and Crockett died there, together with officers such as William Carey, George Kimble, and Almaron Dickinson. Mexican troops held the mission when the firing stopped. The episode sits in the Texas Revolution beside Gonzales, Goliad, and the later clash at San Jacinto.",
+      consequence: "Travis had warned that neglect would be answered by the bones of his command. The government’s failure to relieve him became part of the political sting. Stephen L. Hardin treats the stand as a moment that animated Texas and fed the wrath which cleared Santa Anna’s army at San Jacinto. The cry to remember the mission travelled far beyond that field.",
     },
     university: {
-      cause: 'Antonio López de Santa Anna commanded the Mexican force at the Alamo, the post at San Antonio. The assault belongs to the Texas fighting of 1836.',
-      what: 'On 6 March 1836 his columns attacked the Alamo from several directions, and the defence failed. The day is 6 March in both accounts.',
-      consequence: 'Santa Anna’s army occupied the Alamo after the assault. The mission was no longer a post held against Mexico.',
+      cause: "Stephen L. Hardin places the siege inside the strategic muddle of the Texas Revolution, not inside the films that later swallowed it. After the capture of Béxar in December 1835, the rebellion’s provisional government was too factious to honour its promise of relief. Travis and the garrison paid for that dereliction. The combatants’ fame, Crockett the congressman, Bowie the entrepreneur-adventurer, Santa Anna the president, has made the action look like a meeting of celebrities. That fame is a problem for historians. Popular novels, stage plays, and motion pictures stress legendary sacrifice and hide the operational fact that a small post was left unsupported on the road into Texas.",
+      what: "The campaign calendar runs from 23 February to 6 March 1836 and ends in a Mexican victory at the mission in San Antonio. Loss figures are unstable and should not be taught as a single roll. An official Mexican return gives 60 killed and 250 wounded. A Texan estimate gives 400 to 600 killed and wounded. Garrison dead are given as 182 to 257. Attackers are put at about 2,000 to 2,100 and the defenders at 185 to 260. Those ranges change the human cost without changing the outcome. Manuel Fernández Castrillón and Martín Perfecto de Cos commanded beside Santa Anna. The mission, not an open plain, shaped the fight: a compound stormed after a siege, not a meeting engagement.",
+      consequence: "Hardin argues that the garrison’s deaths reproached the politicians and the parade-ground patriots who had failed to march. The military sequel was San Jacinto, where anger kindled at the mission swept the Mexican army off the field. Since 1836 the exhortation “Remember the Alamo” has been shouted on battlefields far from San Antonio, which shows how a local defeat became a portable memory. Understanding the real action means keeping an isolated post in a divided revolt separate from the legend that made every defender a giant.",
     },
   },
   sources: [
     {
-      url: 'https://www.tshaonline.org/handbook/entries/alamo-battle-of-the',
-      publisher: 'Texas State Historical Association',
+      url: "https://www.tshaonline.org/handbook/entries/alamo-battle-of-the",
+      publisher: "Texas State Historical Association",
     },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Alamo', publisher: 'Wikipedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Alamo",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "A commander brought many soldiers to a small fort. It stood in a border town.",
+    what: "His soldiers rushed the walls. The people inside could not hold them.",
+    consequence: "The little fort belonged to him. Resistance inside it was finished.",
+  },
 };
 
 const gettysburg: EraEvent = {
@@ -263,6 +305,11 @@ const gettysburg: EraEvent = {
       publisher: 'American Battlefield Trust',
     },
   ],
+  story: {
+    cause: "A rebel commander and the national host gathered. This happened in a northern state.",
+    what: "For three midsummer days they clashed. On the closing afternoon a rebel rush broke.",
+    consequence: "The rebel rush broke. The clash finished with the national side ahead.",
+  },
 };
 
 const falklands: EraEvent = {
@@ -274,28 +321,39 @@ const falklands: EraEvent = {
   fronts: ['americas'],
   countries: ['Argentina', 'Britain'],
   figures: [],
-  note: 'One account dates the war from 2 April to 14 June 1982 and calls the result a British victory. The other describes the British effort to retake the islands and does not print that closing day.',
+  note: "The National Army Museum dates the Argentine invasion to 2 April 1982, about 300 miles off Argentina, and describes a British task force, the San Carlos landing of 3 Commando Brigade on 21 May, and the entry into Stanley on 15 June, followed by surrenders on West Falkland and the clearing of the South Sandwich Islands. Wikipedia dates the war from 2 April to 14 June 1982, calls the result a British victory, and names Leopoldo Galtieri and Margaret Thatcher among the leaders. It gives an Argentine land peak of 13,000 against about 5,000 to 7,500 British troops ashore, and Argentine losses of 649 killed, 1,657 wounded, and 11,313 captured.",
   levels: {
     primary: {
-      cause: 'The Falkland Islands were a British territory in the South Atlantic, and Argentina moved to take them.',
-      what: 'On 2 April 1982 Argentine forces invaded the islands, and Britain sent a task force to retake them.',
-      consequence: 'British soldiers and ships were sent to recover the Falkland Islands from Argentina.',
+      cause: "The Falkland Islands were British territory in the South Atlantic. Argentina’s military rulers sent forces to seize them and bring them under Buenos Aires.",
+      what: "On 2 April 1982 Argentine troops invaded the islands. Britain quickly sent a naval task force, with soldiers aboard, to take them back.",
+      consequence: "British troops fought their way back and entered Stanley, the capital. The war ended as a British victory, and Argentine rule on the islands was over.",
     },
     secondary: {
-      cause: 'Argentina seized the Falkland Islands, a British overseas territory, by a surprise invasion in the South Atlantic.',
-      what: 'On 2 April 1982 Argentine forces invaded. Britain dispatched a naval task force to retake the islands.',
-      consequence: 'British troops joined that force. The campaign was the recovery of the Falkland Islands.',
+      cause: "Years of argument over sovereignty had not moved the islands, a small British territory far off Argentina’s eastern coast. In 1982 the ruling junta in Buenos Aires chose a surprise landing to put the Malvinas, as Argentina calls them, under its control. The capture on 2 April produced an immediate political and press storm in Britain. The government answered by assembling a joint task force of ships and soldiers rather than by accepting the loss as a finished fact.",
+      what: "Argentine forces seized the Falklands on 2 April. Paratroops and Royal Marines of 3 Commando Brigade later landed on East Falkland around San Carlos Water, held a beachhead, and then closed on Stanley. Special forces had already been used against Argentine efforts to strengthen the high ground. British troops waited through a night rather than enter the capital in the dark. Next morning they moved in, disarmed the garrison, and took further surrenders on West Falkland. South Georgia and the South Sandwich Islands were cleared as well.",
+      consequence: "The recovery of Stanley was a British victory. The junta’s gamble had failed, prisoners and disarmed soldiers replaced an occupying garrison, and British administration returned. The war was short, but it was fought with a task force sent across an ocean and with real losses on land and at sea. It settled who governed the islands in 1982. It did not end the argument over what they should be called, or whose they ought to be.",
     },
     university: {
-      cause: 'The Falkland Islands were British territory. On 2 April 1982 Argentina invaded them, which both accounts treat as the start of the war.',
-      what: 'Britain sent a naval task force, and British soldiers sailed to retake the islands from the Argentine forces.',
-      consequence: 'The invasion committed both countries to a war in the South Atlantic. The closing day of that war is printed in only one account.',
+      cause: "The invasion was a political bet by a military regime, not a naval accident. After years of diplomacy had left Las Malvinas under the British flag, the junta judged that a sudden capture, about three hundred miles from its own coast, would present London with a fact too expensive to reverse. Distance was the core of that bet. An island group in the South Atlantic could be taken in a day by forces already in the region, while any British answer had to be assembled, sailed, and supplied across half an ocean. The miscalculation was political. The capture did not produce weary acceptance. It produced a backlash that made a task force, once the decision was taken, difficult for the cabinet to recall. Sovereignty talks had failed for decades. They were now replaced by a timetable of ships.",
+      what: "The campaign that followed was a joint operation in the full sense: a naval task force carrying an army, special forces shaping the ground, then a land advance from a beachhead to a capital. San Carlos Water, where 3 Commando Brigade including 2 and 3 Para got ashore on 21 May, was the operational hinge. From that foothold the land force had to cross East Falkland under the threat of Argentine aircraft striking the ships that kept it alive. The approach to Stanley was deliberate. Moore’s troops held through the night instead of stumbling into the town in the dark, and entered in daylight to disarm the garrison and move prisoners towards the airfield. West Falkland, and then Southern Thule in the South Sandwich Islands, were sequels, not the main fight. The main fight was the recovery of the capital.",
+      consequence: "Victory restored British control and destroyed the junta’s hope that occupation would become recognition. Argentine dead and wounded numbered in the hundreds, and the prisoners in the thousands. The closing calendar is argued over by a single day, around the morning Moore’s troops entered Stanley and he signalled London, but the strategic result is plain: the islands were retaken. Memory has been built in stone on both sides, including the Falkland Islands Memorial Chapel at Pangbourne for the British dead of the South Atlantic. The war did not close the diplomatic quarrel. It closed the military one.",
     },
   },
   sources: [
-    { url: 'https://www.nam.ac.uk/explore/british-army-and-falklands-war', publisher: 'National Army Museum' },
-    { url: 'https://en.wikipedia.org/wiki/Falklands_War', publisher: 'Wikipedia' },
+    {
+      url: "https://www.nam.ac.uk/explore/british-army-and-falklands-war",
+      publisher: "National Army Museum",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Falklands_War",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "Faraway isles belonged to a distant sea kingdom.",
+    what: "Another country’s men grabbed them one spring morning.",
+    consequence: "The sea kingdom sailed warships to win them again.",
+  },
 };
 
 function place(
@@ -333,7 +391,13 @@ const placed = [
     'On 13 August 1521 Spanish forces under Hernán Cortés captured Tenochtitlán, the Aztec capital.',
     19.4326296,
     -99.1331785,
-    tenochtitlan.sources
+    [
+    {
+      url: 'https://www.history.com/this-day-in-history/august-13/aztec-capital-falls-to-cortes',
+      publisher: 'History.com',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan', publisher: 'Wikipedia' },
+  ]
   ),
   place(
     'cajamarca_1532_place',
@@ -344,7 +408,13 @@ const placed = [
     'On 16 November 1532 Francisco Pizarro captured the Inca emperor Atahualpa at Cajamarca.',
     -7.1566682,
     -78.517306,
-    cajamarca.sources
+    [
+    {
+      url: 'https://www.history.com/this-day-in-history/november-16/pizarro-traps-incan-emperor-atahualpa',
+      publisher: 'History.com',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cajamarca', publisher: 'Wikipedia' },
+  ]
   ),
   place(
     'quebec_1759_place',
@@ -366,7 +436,13 @@ const placed = [
     'In September 1777 the American army defeated Burgoyne’s British force at Saratoga, New York.',
     43.0833231,
     -73.8712155,
-    saratoga.sources
+    [
+    { url: 'https://en.wikipedia.org/wiki/Battles_of_Saratoga', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.battlefields.org/learn/revolutionary-war/battles/saratoga',
+      publisher: 'American Battlefield Trust',
+    },
+  ]
   ),
   place(
     'yorktown_1781_place',
@@ -388,7 +464,13 @@ const placed = [
     'On 6 March 1836 Santa Anna’s army took the Alamo at San Antonio.',
     29.4260191,
     -98.4858875,
-    alamo.sources
+    [
+    {
+      url: 'https://www.tshaonline.org/handbook/entries/alamo-battle-of-the',
+      publisher: 'Texas State Historical Association',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Alamo', publisher: 'Wikipedia' },
+  ]
   ),
   place(
     'gettysburg_1863_place',
@@ -410,7 +492,10 @@ const placed = [
     'On 2 April 1982 Argentina invaded the Falkland Islands, and Britain sent a task force to retake them.',
     -51.9492937,
     -59.5383657,
-    falklands.sources
+    [
+    { url: 'https://www.nam.ac.uk/explore/british-army-and-falklands-war', publisher: 'National Army Museum' },
+    { url: 'https://en.wikipedia.org/wiki/Falklands_War', publisher: 'Wikipedia' },
+  ]
   ),
 ];
 

@@ -11,26 +11,40 @@ export const watling_street_61: EraEvent = {
   fronts: ["british_isles"],
   countries: ["Roman Empire", "Britain"],
   figures: ["boudica", "gaius_suetonius_paulinus"],
-  note: "One account gives 60\u201361 for the revolt and does not fix the day of the final fight. The other sets Paulinus\u2019s meeting with the Britons near present-day Fenny Stratford on Watling Street. Both say he defeated Boudicca\u2019s force and regained the province. One adds heavy losses for the Britons. The other adds poison or shock as her death.",
+  note: "Paulinus’s defeat of Boudica in 60 or 61, the sack of Camulodunum, Londinium and Verulamium, and Tacitus’s massacre of about 70,000 are the shared core. Dio’s 230,000 warriors and 400 Roman dead are a different scale. The ground is placed near Fenny Stratford on Watling Street and is also described as unknown. Poison, shock or illness are all offered for Boudica’s death.",
   mapNote: "Both accounts name Watling Street for Paulinus\u2019s defeat of Boudicca\u2019s rebellion in 60 or 61.",
   levels: {
     primary: {
-      cause: "In 60 or 61 Boudicca led a revolt in Britain after Roman abuse of the Iceni, and Gaius Suetonius Paulinus marched to meet her force.",
-      what: "Gaius Suetonius Paulinus defeated Boudicca\u2019s allies in a final battle on Watling Street despite inferior numbers.",
-      consequence: "The Roman governor kept Britain after the defeat of Boudicca\u2019s rebellion on Watling Street in 60 or 61.",
+      cause: "Around the year 60, Boudica, queen of the Iceni, led a revolt after Rome broke faith with her kingdom and abused her family.",
+      what: "Governor Gaius Suetonius Paulinus, heavily outnumbered, still destroyed her allied tribes in a final battle.",
+      consequence: "The rising failed. Open resistance in southern Britain ended, and Boudica did not survive the defeat.",
     },
     secondary: {
-      cause: "Boudicca raised a rebellion in East Anglia while Suetonius Paulinus governed Britain. One life says Roman violence against the Iceni and the seizure of Prasutagus\u2019s estate started the rising. A battle narrative places the revolt in c. AD 60\u201361 and names Paulinus against Boudicca. Camulodunum, Londinium, and Verulamium burn in both accounts, but their order differs, so only the revolt and Paulinus\u2019s return to meet her army are kept here.",
-      what: "Paulinus defeated the allied tribes in a final battle. A battle narrative says his Roman army, though heavily outnumbered, decisively defeated the allies and inflicted heavy losses on the Britons. A life of Boudicca says he chose the ground and regained the province in a desperate fight near Fenny Stratford on Watling Street. Fenny Stratford appears in only one account. The shared course is Paulinus\u2019s victory over Boudicca\u2019s force on Watling Street.",
-      consequence: "Roman rule in southern Britain was secured after Boudicca\u2019s defeat. One narrative warns that northern Britain stayed troubled. A life says Paulinus later imposed harsher laws until replaced. Those sequels are one-sided. What both leave is Paulinus\u2019s victory on Watling Street and the end of Boudicca\u2019s rising in 60 or 61.",
+      cause: "Prasutagus of the Iceni had looked for Rome to honour an agreement about his realm. After he died, officials flogged his widow Boudica and assaulted their daughters. The Trinovantes joined her. Camulodunum, Londinium and Verulamium were sacked, their garrisons killed, and Tacitus reports a massacre of about 70,000 Romans and pro-Roman Britons. The Ninth Legion was cut to pieces before the governor could concentrate.",
+      what: "Paulinus chose a battlefield where a smaller professional body could hold a short front against a mass of tribal warriors. Every version makes him the outnumbered commander, and every version makes him the winner. The Britons’ attack failed, and the pursuit turned the day into a disaster for the coalition. He thereby regained the province in a single desperate action after the colony and the two towns had already burned.",
+      consequence: "How Boudica died is told as poison, or as shock, or as illness. She did not lead a second campaign. The defeat marked the end of armed resistance across most of the southern half of Britain, and Roman government there continued until the early fifth century. Later ages made her a national heroine, but the provincial result in 60 or 61 was a restored Roman Britain.",
     },
     university: {
-      cause: "The Boudican revolt belongs to the early Roman occupation of Britain. Boudicca led Iceni and other Britons after Roman mistreatment of her household and tribe. Suetonius Paulinus was the provincial governor who returned from campaigning to face her. One account stresses loans, flogging, and the rape of royal women. Another compresses the cause into Celtic tribes rising c. AD 60\u201361 under Boudicca against Paulinus. Those details are not all shared. The cause used here is the revolt in East Anglia and Paulinus\u2019s decision to engage it after the sack of Roman towns.",
-      what: "The decisive clash fell on Watling Street. Tacitus, cited in a battle narrative, has Paulinus choose a defile with woods behind him and win though outnumbered. Cassius Dio\u2019s numbers differ and sit outside the shared core. A Britannica life places the meeting near Fenny Stratford on Watling Street and calls the recovery of the province desperate. Street name, underdog victory, and British losses are the common ground.",
-      consequence: "Boudicca lost her last battle and her power ended. One account has her die by poison or illness. Another records heavy British casualties and a tightened Roman grip in the south while warning that the north stayed restless. Her burial place is unknown in both. The shared consequence is Paulinus\u2019s victory on Watling Street, the suppression of the revolt, and Roman retention of the province after 60 or 61.",
+      cause: "The rising sits inside the conquest that began in 43, when some southern kingdoms were crushed and others left as allied clients. The Iceni grievance, as Roman historians tell it, was a broken succession settlement plus personal violence against the queen and her daughters. That the motive comes from Tacitus and Cassius Dio means it is the occupier’s explanation, yet both are explicit that abuse, not a pointless raid, set allied Britons moving. Camulodunum, the veteran colony, fell as a symbolic target; the trading place of Londinium and Verulamium, the old centre at St Albans, followed. Destroying those three places was a political programme: wipe out the Roman civilian footprint before the field army returned from campaign.",
+      what: "Ancient figures teach exaggeration more than they teach a census. Dio’s 230,000 Britons at the last battle, 80,000 of them dead, a Roman line of 10,000 and about 400 Romans killed, cannot be an administrative return. Tacitus, nearer the generation of the war, speaks of 70,000 to 80,000 already dead in the towns, a tally of sacked civilians rather than of Dio’s battlefield dead. The Ninth Legion’s earlier destruction and the final Roman loss of a few hundred belong in different chapters of the same revolt. What the incompatible numbers still support is a governor who fought while badly outnumbered and nevertheless broke the coalition as a field army, inflicting losses heavy enough that the tribes could not reconstitute it.",
+      consequence: "The pin on the map is the softest fact. A tradition puts Paulinus near present-day Fenny Stratford on Watling Street, which is why the action carries the road’s name; the same war is also described as having an unknown battlefield. No agreed ditch or hill has ended that argument. Boudica’s death is equally unfixed: poison, shock or illness, not a public execution with witnesses worth naming. The sequel is firmer than either puzzle. Southern Britain ceased to be a theatre of conquest and became a province held into the early fifth century, until the Roman withdrawal of about 410. The heroine of later English memory and the failed revolt of 60 or 61 are not the same historical object.",
     },
   },
-  sources: [{"url": "https://en.wikipedia.org/wiki/Battle_of_Watling_Street", "publisher": "Wikipedia"}, {"url": "https://web.archive.org/web/20261106084115/https://www.britannica.com/biography/Boudicca", "publisher": "Britannica"}],
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Watling_Street",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20261106084115/https://www.britannica.com/biography/Boudicca",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+  story: {
+    cause: "A British queen rose after cruel treatment. An officer hurried to stop her crowd.",
+    what: "Her huge crowd faced a thin line. That thin line still carried the day.",
+    consequence: "The rising died on a Roman road. The officer kept the island.",
+  },
 };
 
 export const mons_graupius_84: EraEvent = {
@@ -42,26 +56,40 @@ export const mons_graupius_84: EraEvent = {
   fronts: ["british_isles"],
   countries: ["Roman Empire", "Caledonia"],
   figures: ["gnaeus_julius_agricola", "calgacus"],
-  note: "One account gives AD 83 or 84 for the year and north-east Scotland for the region. The other crosses the Forth in 83 and names a decisive battle at Mons Graupius. Both make Agricola the Roman commander and Calgacus the Caledonian leader. One prints a Roman victory. The field\u2019s exact site remains disputed in both.",
+  note: "Agricola’s defeat of the Caledonians at Mons Graupius is dated to 83 in his life, and to 83 or less probably 84 in the battle tradition, somewhere in north-east Scotland. Calgacus, the 360 and 10,000 dead, and the wandering hill from Dalginross to Blairgowrie come through Tacitus. Inchtuthil and the Forth–Clyde posts belong to the governorship after and before that victory.",
   mapNote: "Mons Graupius lies in north-east Scotland in one battle account; the other fixes only the region.",
   levels: {
     primary: {
-      cause: "In the 80s AD Gnaeus Julius Agricola, Roman governor of Britain, pushed into Caledonia and met Calgacus\u2019s confederacy at Mons Graupius.",
-      what: "Agricola\u2019s army defeated the Caledonians under Calgacus at Mons Graupius in the Roman conquest of northern Britain.",
-      consequence: "Rome won at Mons Graupius, and Agricola held the Highland approaches with forts after the battle.",
+      cause: "Gnaeus Julius Agricola, Roman governor of Britain, pushed into Caledonia and in 83 faced the northern tribes at Mons Graupius.",
+      what: "His army defeated the Caledonians there and won a clear victory in the far north of the island.",
+      consequence: "Agricola fortified the edge of the Highlands after the battle, then was called back to Rome and did not return.",
     },
     secondary: {
-      cause: "Agricola commanded Britain after the Boudican war. A battle narrative has Tacitus report his fleet and light infantry reaching occupied ground in the north. A life says he crossed the Forth in 83 and advanced with forts. Year 83 or 84 and the label Mons Graupius appear in both accounts. The cause kept is Agricola\u2019s northern campaign and Calgacus\u2019s coalition opposing it.",
-      what: "The Romans beat the Caledonian host. Both name Agricola and Calgacus. One battle narrative lists Roman auxiliaries leading the frontal attack and claims heavy Caledonian losses. Tacitus\u2019s speech to the Caledonians is richer than the life\u2019s summary. The shared course is Agricola\u2019s victory over Calgacus at Mons Graupius.",
-      consequence: "Agricola kept a Roman presence near the Highlands. A life says he blocked passes and built Inchtuthil after Mons Graupius. A battle narrative ends at the victory itself. Those fort names are one-sided. What both affirm is a Roman victory in north-east Scotland at Mons Graupius under Agricola.",
+      cause: "By a third campaigning season Agricola had set a line of posts between the firths of Clyde and Forth, the Clota and the Bodotria. In 83 he crossed the Forth into country the Caledonians had tried not to defend in open battle. Tacitus says they were forced to stand when Roman troops marched on granaries just filled from the harvest, because refusal then meant hunger through the winter.",
+      what: "The opposing chief in that story is Calgacus. Agricola’s victory is described as decisive. Published losses are starkly uneven, 360 dead on the Roman side and 10,000 among the Caledonians, inside rough strengths of 17,000 to 30,000 or more against 15,000 to 30,000 or more. The only full telling comes from Tacitus, the general’s son-in-law, so the numbers praise the winner as well as count the fallen. Where the hill itself stood, from Dalginross across to Blairgowrie, was already a nineteenth-century argument.",
+      consequence: "Permanent occupation, such as it was, reached the fringe of the Highlands. Forts closed the main passes, and a legionary fortress was planted at Inchtuthil near Dunkeld in Perthshire. Recalled after the victory, Agricola lived in retirement and refused the proconsulship of Asia. The battle crowned his governorship without turning Caledonia into a quietly settled province.",
     },
     university: {
-      cause: "The war is part of Rome\u2019s conquest of Britain under Flavian emperors. Gnaeus Julius Agricola, governor and Tacitus\u2019s father-in-law in one account, carried legions and auxiliaries into Caledonia. Calgacus led the Caledonian confederacy opposite him. One text dates the battle AD 83 or 84. Another ties it to the Forth crossing in 83. Archaeology has not pinned the field. The cause here is Agricola\u2019s decision to fight Calgacus at Mons Graupius in that northern war.",
-      what: "The clash ended in a Roman victory. Tacitus, summarised in a battle narrative, describes missiles, auxiliary infantry, and large reported Caledonian dead; he also places the field in north-east Scotland without fixing a village. A Britannica life calls the battle decisive and pairs it with Agricola\u2019s advance beyond the Forth. Disputed map coordinates stay out of the shared course. Both agree Agricola defeated Calgacus at Mons Graupius in the northern war.",
-      consequence: "Northern Britain did not end Roman occupation after Mons Graupius. Agricola\u2019s garrisons and marching camps followed in one telling. The life adds Inchtuthil and pass fortifications along the Highland fringe. Whether the battle halted further conquest is debated in scholarship named only in a battle narrative. The shared consequence is Agricola\u2019s victory at Mons Graupius and continued Roman hold of what had been taken in Britain.",
+      cause: "Almost everything known of the governorship is the biography Tacitus wrote for the father of his wife. Filial praise and history are the same text, which limits how far a tactical reconstruction can be pushed. The year is shared only in outline. A life of the governor has him across the Forth in 83 and calls Mons Graupius decisive; the battle tradition allows 83 or, less probably, 84, and speaks of north-east Scotland rather than of a map reference. The compulsion to fight is logistical. Stored grain, newly harvested, was the asset Rome could threaten, and a confederacy that had spent years refusing battle could not refuse once the alternative was a hungry winter. Calgacus is the name that tradition gives the man who then had to accept combat.",
+      what: "Printed strengths are ranges, not rolls: 17,000 to 30,000 or more Romans, 15,000 to 30,000 or more in the Caledonian confederacy, with dead listed as 360 and 10,000. A camp at Durno, some twenty miles or thirty-two kilometres north-west of Aberdeen and about 144 acres, has been thought capable of holding some 24,000 men, which is how earthworks get asked to audit a literary victory. If that camp belongs to this campaign, it shows a field army large enough to match the upper Roman band and far too large for the tiny Roman loss to be anything but a claim inside an encomium. The discrepancy is the evidence. A son-in-law’s 360 dead is not an independent body count.",
+      consequence: "What followed was a fort mask on the Highland edge, not a civic province with a census. Passes blocked, Inchtuthil founded near Dunkeld, the general withdrawn and unwilling to take Asia: that sequence reads as a prestige victory followed by strategic hesitation at Rome. The hill’s identity has wandered across Perth and Kinross for two centuries of scholarship, and Historic Environment Scotland can still treat the site as a research problem rather than a located battlefield. Until the ground is fixed, Mons Graupius remains a documented Roman success whose pin is an argument. The historical event does not require the coordinate; the coordinate still requires more than Tacitus’s adjective.",
     },
   },
-  sources: [{"url": "https://en.wikipedia.org/wiki/Battle_of_Mons_Graupius", "publisher": "Wikipedia"}, {"url": "https://web.archive.org/web/20261111093957/https://www.britannica.com/biography/Gnaeus-Julius-Agricola", "publisher": "Britannica"}],
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Mons_Graupius",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20261111093957/https://www.britannica.com/biography/Gnaeus-Julius-Agricola",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+  story: {
+    cause: "A governor pushed deep into the far north. Hill tribes gathered under one chief.",
+    what: "His column beat those hill tribes. The fight happened on high ground.",
+    consequence: "He planted strongposts along the highland tracks after that.",
+  },
 };
 
 export const pollentia_402: EraEvent = {
@@ -73,26 +101,40 @@ export const pollentia_402: EraEvent = {
   fronts: ["italy"],
   countries: ["Roman Empire", "Visigoths"],
   figures: ["flavius_stilicho", "alaric_i"],
-  note: "One account dates the battle 6 April 402 at Pollentia in Italy and equates the town with modern Pollenzo. The other says Flavius Stilicho defeated Alaric at Pollentia on April 6, 402, and spells the modern town Pollenza. Both commanders and the Roman victory are shared. A later march to Verona appears in only one account.",
+  note: "The battle narrative and the life of Alaric both date a Roman victory at Pollentia to 6 April 402, under Flavius Stilicho, followed by withdrawal from Italy. The modern name is given as Pollenzo and as Pollenza. Burns and Reynolds supply the 10,000–15,000 estimates; casualties are unknown. A later fight at Verona and a quiet Italy until 409 appear in the battle narrative. The life records a second defeat, a senatorial subsidy, the sack of Rome in August 410, and death at Cosentia.",
   mapNote: "Pollentia is the town in Italy where Stilicho defeated Alaric on 6 April 402.",
   levels: {
     primary: {
-      cause: "In 402 Alaric\u2019s Visigoths invaded Italy and Stilicho gathered Roman forces to block them at Pollentia.",
-      what: "On 6 April 402 Stilicho\u2019s Romans defeated Alaric\u2019s Goths at the Battle of Pollentia in northern Italy.",
-      consequence: "Alaric retreated from the peninsula after his defeat at Pollentia in 402.",
+      cause: "Alaric led the Visigoths into Italy, and Stilicho gathered a Roman army to stop them at Pollentia.",
+      what: "On 6 April 402 the Romans defeated Alaric’s Goths in a battle in the north of the peninsula.",
+      consequence: "Alaric had to retreat. That invasion failed, and he left Italy after the defeat.",
     },
     secondary: {
-      cause: "The Gothic War of 401\u2013403 brought Alaric into Italy after Stilicho had governed the west for Honorius. A battle narrative sets Pollentia in the Western Roman Empire and dates the clash 6 April 402. A life of Alaric says he invaded Italy in 401 and met Stilicho at Pollentia the next spring. The day and the town are shared. Earlier Balkan campaigns sit in one account only.",
-      what: "Stilicho won the field. A battle narrative says the Romans under Stilicho fought the Visigoths under Alaric I on Easter Sunday 6 April 402 and were victorious. Alaric\u2019s life agrees Stilicho defeated him there on April 6, 402, and forced withdrawal from the peninsula. Prisoners and Alaric\u2019s wife are named once. The shared course is Stilicho\u2019s victory at Pollentia on that April day.",
-      consequence: "Alaric left Italy for a time. One account has him rally at Verona and fight again. The other jumps to later subsidies and Stilicho\u2019s fall. Those sequels differ. What both record is defeat at Pollentia in 402 and Alaric\u2019s forced retreat from Italy after Stilicho\u2019s victory.",
+      cause: "Theodosius died in 395, leaving Honorius emperor in the west and Arcadius in the east. Alaric, chosen Visigothic chief in that same season, was by 401 inside Italy. Stilicho, the western magister, elected to fight him at Pollentia rather than let the columns roam the plain.",
+      what: "The action of 6 April 402 went to the imperial side. Ancient losses are simply unrecorded. Modern guesses gathered by Thomas Burns and by Reynolds put each contingent somewhere between 10,000 and 15,000, bands too wide to be a muster roll. The result itself is not in doubt: the Gothic king was beaten and compelled to fall back.",
+      consequence: "Withdrawal from the peninsula followed the April check. Italy was clear of his warriors for a time. He later returned, suffered a further defeat in the field, and still compelled the Senate at Rome to pay a large subsidy. The sack of the city in August 410 lay years beyond this northern field.",
     },
     university: {
-      cause: "Honorius ruled the western empire as a youth while Stilicho acted as magister militum. Alaric\u2019s Visigoths, settled earlier in Illyricum, marched into Italy seeking grain and office. Both sources place the decisive meeting at Pollentia in 402. Modern spellings Pollenzo and Pollenza disagree, so only ancient Pollentia is asserted in the cause. The cause kept is Alaric\u2019s 402 invasion and Stilicho\u2019s decision to attack at Pollentia on 6 April.",
-      what: "The Romans prevailed on the spring field. Claudian\u2019s praise and Easter timing appear in a battle narrative alone. Britannica compresses the fight into Stilicho\u2019s defeat of Alaric at Pollentia on April 6, 402, and spells a different modern town from the battle narrative\u2019s Pollenzo. Strength figures and the capture of Gothic families are not in both. Both agree Stilicho beat Alaric at Pollentia on 6 April 402.",
-      consequence: "The first Gothic invasion of Italy stalled after Pollentia. Alaric would return within a few years, but not immediately after the battle. A battle narrative lists Verona, a further fight, and later Balkan peace; a life lists senate payments, subsidies, and Stilicho\u2019s later fall. Those futures are not identical. The consequence both allow is Alaric\u2019s setback at Pollentia and retreat from Italy after Stilicho\u2019s victory in 402.",
+      cause: "Alaric’s road to this battlefield began in a quarrel over subsidies he said Rome had promised and then withheld. After Theodosius’s death in 395 he was elected chief, moved first toward Constantinople, and was turned aside. He then sacked through Greece: Piraeus, the port of Athens, then Corinth, Megara, Argos, and Sparta. Arcadius bought quiet in 397, probably by naming him magister militum in Illyricum. The Italian campaign opened in 401 was the next demand for a recognised place inside the imperial system, not a raid without a political aim.",
+      what: "Dating is unusually tight for a late Roman field action: 6 April 402 in the battle narrative and in the king’s life alike. The modern town is spelled Pollenzo in one identification and Pollenza in the other, a cartographer’s quarrel rather than two separate fights. Strengths of 10,000 to 15,000 a side, drawn from Burns and from Reynolds, are estimates with unknown dead, and they match so neatly that they may be the same guess printed twice. Stilicho’s method on the day is not described, so the success cannot be turned into a lesson about ambush, timing, or ground. Honorius is named beside his general; he was not the tactical brain of the engagement.",
+      consequence: "This April check stopped the first Gothic entry into Italy. It did not close Alaric’s career. He left the peninsula, came back, and was beaten again, then extracted money from the Senate. In August 410 his army sacked Rome, and he died the same year at Cosentia, now Cosenza, in Bruttium. Later memory hung the fall of the old capital on 410, not on the spring field where Stilicho still had the power to expel him. Born about 370 on Peuce Island, now in Romania, he had tested from 395 until that death how far a Gothic king could bargain with the empire by alternating invasion and office.",
     },
   },
-  sources: [{"url": "https://en.wikipedia.org/wiki/Battle_of_Pollentia", "publisher": "Wikipedia"}, {"url": "https://web.archive.org/web/20261106032022/https://www.britannica.com/biography/Alaric", "publisher": "Britannica"}],
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Pollentia",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20261106032022/https://www.britannica.com/biography/Alaric",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+  story: {
+    cause: "Riders from the east poured into the boot-shaped land. A guardian massed men to stop them.",
+    what: "On a spring day the guardian’s men beat the riders. They fought in the north.",
+    consequence: "The rider chief fell back from the boot-shaped land following that loss.",
+  },
 };
 
 export const boudica: EraFigure = {
@@ -194,7 +236,7 @@ export const pollentia402Place: EraLine = {
   mover: 'Roman Empire',
   summary: 'On 6 April 402 Stilicho defeated Alaric’s Visigoths at Pollentia, the town now called Pollenzo in Piedmont.',
   waypoints: [{ name: 'Pollentia', lat: 44.6828984, lng: 7.8948821 }],
-  sources: pollentia_402.sources,
+  sources: [{"url": "https://en.wikipedia.org/wiki/Battle_of_Pollentia", "publisher": "Wikipedia"}, {"url": "https://web.archive.org/web/20261106032022/https://www.britannica.com/biography/Alaric", "publisher": "Britannica"}],
 };
 
 export const pollentia402Links: EraLink[] = [
@@ -210,29 +252,40 @@ export const amida_359: EraEvent = {
   fronts: ['asia'],
   countries: ['Roman Empire', 'Sasanian Empire'],
   figures: [],
-  note: 'Both accounts date the siege to AD 359. The seventy-three-day count of the blockade is printed by only one account, so the date stays at the year. Amida is the only place both name for the event, and neither gives an ordered pair of towns for the advance, so the map takes a single point.',
+  note: "The siege narrative and Touraj Daryaee both date the fall of Amida to 359, after seventy-three days, and both tie the sack and the deportation to Khuzestan to the death of Grumbates’s son. Ammianus, who was present on Ursicinus’s staff, supplies the arrow, the Patroclus comparison, and a Persian death toll of about 30,000 at Res Gestae 19.9.9. Daryaee cites that book for the length of the siege and the deportation, and he does not repeat the total. The city is modern Diyarbakır.",
   mapNote: 'Amida, the Roman frontier city at modern Diyarbakır in Turkey, where the long Sasanian siege ended in sack and deportation; the article prints the coordinates of the town.',
   levels: {
     primary: {
-      cause: 'In AD 359 the Sasanian king Shapur II invaded the eastern Roman provinces, hoping to catch the emperor Constantius II far away in the west.',
-      what: 'Shapur II besieged the fortified frontier city of Amida, the town later called Diyarbakır, and took it after a resistance of more than two months.',
-      consequence: 'The city fell, its people were carried off, and the Roman frontier lost one of its strongest strongholds to Persia.',
+      cause: "In 359 the Sasanian king Shapur II, with the Chionite ruler Grumbates beside him, attacked the Roman east and camped before the fortress of Amida.",
+      what: "Grumbates’s son was killed while the city still held. The allies then pressed harder, and the fortress fell after seventy-three days.",
+      consequence: "Amida was sacked and its people were carried off to Khuzestan. Rome lost a major Mesopotamian stronghold for the rest of that season.",
     },
     secondary: {
-      cause: 'Amida stood on the fortified frontier between Rome and Persia and guarded the routes into Mesopotamia. In AD 359 the Sasanian army under Shapur II invaded the eastern Roman provinces, and one account explains that the king meant to exploit the absence of the emperor Constantius II, who was watching affairs in the west. A second account reaches the same year by a different road, noting a Roman embassy that failed to dissuade Shapur from attacking Mesopotamia at all.',
-      what: 'Shapur attacked Syria and laid siege to Amida. One account counts seventy-three days between the investment and the fall of the city, the longest sustained assault on a Roman frontier town in this war. After the breach the city was pillaged and its population deported, a severity one account ties to the death of the son of King Grumbates, the Xionite chief who had joined the invasion, during the fighting before the walls.',
-      consequence: 'Amida passed out of Roman hands and its people were scattered, a blow the eastern empire remembered for a generation. The fall of so strong a place shaped Roman strategy in the years that followed, and it remained a grievance when Roman armies next crossed the frontier to settle accounts with Persia.',
+      cause: "Shapur had settled with eastern Huns, probably the Kidarites, and turned their king into a partner against Rome. Constantius was busy in the western provinces, so the Tigris stronghold had to stand with the troops already on its walls.",
+      what: "Ammianus Marcellinus, an officer on the staff of Ursicinus, watched the leaguer. Towers failed in the early assaults. After the prince died, honour demanded a fiercer attack, and on the seventy-third day the defence collapsed.",
+      consequence: "Houses were wrecked and the inhabitants were marched away because the Chionite prince was dead. Autumn stopped any further push. The Persian king had spent a whole campaign on a single city.",
     },
     university: {
-      cause: 'The siege belongs to the war that followed the death of Constantine I, when the eastern frontier was contested town by town. One account frames Shapur II’s decision in strategic terms: the emperor Constantius II was absent superintending affairs in the west, and the frontier armies lacked his direction. The other sets the campaign inside the long struggle between Rome and the Sasanian state and dates the blow to the same year without dwelling on Roman internal politics. Both make the invasion a deliberate choice rather than a border raid, and both place the weight of it on the frontier city that stood in the road into Mesopotamia.',
-      what: 'The shared event is a set-piece siege of a frontier garrison town, and the accounts agree on its outline: a great army under the Great King, a city with a Roman garrison, and a fall followed by sack and removal of the population. One account supplies the calendar of the blockade, seventy-three days from investment to breach, and a motive for the harshness afterward, the death of the son of the Xionite king Grumbates before the walls. The other notes the capture of the city in its survey of the king’s reign. The engineering of the assault, towers and mines and the defenders’ counterworks, is richer in one telling than in the other, yet neither contradicts the shared frame of year, place, commander, and outcome.',
-      consequence: 'The loss of Amida stripped the Roman frontier of its keystone fortress and gave Sasanian strategy a proof that the eastern system could be broken by patience rather than by raid. Deportation peopled Sasanian lands with Roman captives and set a pattern the next campaigns would repeat. Roman memory of the sack lasted until the emperor Julian crossed the same frontier in 363 with revenge as his stated purpose, and Amida, long rebuilt as Diyarbakır, kept its walls as a monument to the siege.',
+      cause: "Touraj Daryaee reads the steppe alliance as the hinge. After a stalemate with Rome around 350, nomad pressure from groups he identifies with the Kidarites, Chinese Jiduolo, pulled Shapur eastward. He contained them and brought Grumbates west, with booty and troops from that front. The Roman limes, including three failed attempts on Nisibis, had blunted earlier summers, so this operation was a blow at one hard point rather than a sweep of Syria.",
+      what: "Ammianus likens the dead prince to Patroclus, which makes a father’s grief, not a timetable, the cause of the all-out assault. His garrison list runs from the Fifth Parthian legion through Gallic units once loyal to Magnentius, men of a western civil war now holding the Tigris. Elite archers and siege towers fill his chapters. The span of seventy-three days is his, and later historians repeat it when they describe the sack.",
+      consequence: "Removal of the population to Khuzestan fits a Sasanian practice of transplanting workers, not only a reprisal for the prince. The season closed with one city taken. Julian’s expedition four years later, reaching toward Ctesiphon and failing amid disorder in the Roman ranks, was the strategic reply. A Jordan inscription that already styled him extinguisher of barbarians was ahead of the result.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Amida_(359)', publisher: 'Wikipedia' },
-    { url: 'https://www.iranicaonline.org/articles/shapur-ii/', publisher: 'Encyclopaedia Iranica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Amida_(359)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.iranicaonline.org/articles/shapur-ii/",
+      publisher: "Encyclopaedia Iranica",
+    },
   ],
+  story: {
+    cause: "A Persian king struck the eastern provinces. He hoped the emperor was far off in the west.",
+    what: "He ringed a stout border town. It held beyond two months, then fell.",
+    consequence: "Its people were carried off. Rome lost a mighty border fort.",
+  },
 };
 
 const amida359Place: EraLine = {
@@ -245,7 +298,10 @@ const amida359Place: EraLine = {
   summary:
     'In AD 359 the Sasanian army under Shapur II invested the Roman frontier city of Amida and took it after a long blockade.',
   waypoints: [{ name: 'Amida', lat: 37.917, lng: 40.217 }],
-  sources: amida_359.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Amida_(359)', publisher: 'Wikipedia' },
+    { url: 'https://www.iranicaonline.org/articles/shapur-ii/', publisher: 'Encyclopaedia Iranica' },
+  ],
 };
 
 export const abritus_251: EraEvent = {
@@ -257,35 +313,40 @@ export const abritus_251: EraEvent = {
   fronts: ['danube'],
   countries: ['Roman Empire', 'Goths'],
   figures: [],
-  note: 'One account dates the fighting to the summer of 251 and another prints June 251, so the card carries the year alone. One side calls the field Forum Terebronii, names the Gothic king Cniva, and tells how the emperor’s son fell with him in the marsh; the other records only that Decius died at Abrittus in Moesia fighting the Gothic invasion. Both print the same modern town, Razgrad.',
+  note: "The battle narrative places the fight in the summer of 251 near Abritus, modern Razgrad, also called Forum Terebronii, and names the Gothic king Cniva. It describes a pursuit into swamp, bodies never recovered, and Ammianus ranking the defeat with the Teutoburg Forest, 170, and Adrianople. Britannica dates Decius’s death to June 251 at Abrittus in the Dobruja, with his son Herennius, after a Gothic invasion of Moesia and Thrace, and does not name Cniva.",
   mapNote: 'Abritus in Moesia Inferior, where the emperor Decius fell in 251; the Bulgarian town of Razgrad holds the site.',
   levels: {
     primary: {
-      cause: 'Gothic warriors crossed into the Roman province of Moesia and the emperor Decius marched against them.',
-      what: 'In 251 the two armies fought near the town of Abritus, today called Razgrad in Bulgaria. The Goths won, and the emperor Decius was killed there with his army.',
-      consequence: 'A Roman emperor had fallen in battle against invaders, and the Goths carried their plunder home.',
+      cause: "Gothic warriors had crossed the Danube, overrun Moesia, and pushed on into Thrace, so the emperor Decius marched to stop them.",
+      what: "In 251 the armies met on wet ground at Abritus, the place now called Razgrad in Bulgaria. The invaders won, and Decius died there with his son Herennius.",
+      consequence: "A reigning emperor had fallen to enemies inside a Roman province. The river frontier stayed open to fresh raids while the capital looked for another ruler.",
     },
     secondary: {
-      cause: 'Decius had been emperor since 249 and had spent his reign strengthening the frontier and the army. In 250 or 251 a large Gothic force crossed the Danube into Moesia, sacking towns and moving through the province with captives and booty, and Decius gathered what legions he could to catch them.',
-      what: 'The campaign ended near the town of Abritus in the province of Moesia Inferior, whose site the modern Bulgarian town of Razgrad now holds. The two accounts part on details: one names the Gothic king Cniva, brings the emperor’s son Herennius Etruscus into the fighting, and follows a late historian who says Romans sank into the marshland where the battle turned; the other prints only the year and the place of the emperor’s death.',
-      consequence: 'The Goths won, and Decius died on the field with his army, a defeat later Roman historians laid at his own door. His co-ruler Trebonianus Gallus, raised to the throne in the shock of the loss, was forced to come to terms with the victors, and the blow shook the army’s choice of emperors for a generation.',
+      cause: "Philip had entrusted Decius with a Danube command about 245. Four years later soldiers hailed him emperor, and he overthrew Philip near Verona, so the Gothic war belonged to a man who had just seized power.",
+      what: "The closing action stood in the Dobruja marshes. Troops who chased a retiring front line into the bog were struck by missiles and routed. Father and son perished in the mire, and neither corpse was recovered.",
+      consequence: "Gallus took the throne at once. Decius had named Valerian to mind affairs in Rome during the campaign, yet that choice did not steady Moesia, and raiders kept crossing for years afterwards.",
     },
     university: {
-      cause: 'The Gothic incursions of the mid-third century tested a frontier system stretched thin by civil war and plague. Decius, a Pannonian senator who had seized the throne from Philip in 249 after a military revolt, understood that his dynasty stood or fell on the defence of the Balkans. A Gothic army under the Gothic king Cniva — one account alone keeps the name — crossed into Moesia in force, and after early Roman reverses Decius concentrated legions and detachments to recover the initiative and cut the invaders off as they moved heavily through Moesia Inferior with their captives.',
-      what: 'The battle was fought near Abritus, at today’s Razgrad in north-eastern Bulgaria, in Moesia Inferior. Wikipedia calls it the Battle of Abritus, also known as Forum Terebronii, and dates it to the summer of 251; Britannica, in its biography of the emperor, prints June 251 and Abrittus, Moesia. The fighting turned against the Romans: the account with detail has the emperor’s son Herennius Etruscus killed early, the legions pressed into broken and marshy ground, and Decius losing the army and his life where it stood, so that Zosimus and Zonaras could say his body was never recovered, buried in mud. No such detail appears on the other side, which states simply that Decius died fighting the Gothic invasion.',
-      consequence: 'The defeat cost Rome a reigning emperor on foreign soil and left Trebonianus Gallus to accept a humiliating treaty that let the Goths keep their booty, with one account allowing that an annual tribute may also have been promised. The memory of Abritus shaped how later writers judged the Decian persecution of Christians, which one source ties to the same reign, and it opened a long crisis in which the emperor’s survival in battle became the test of his title.',
+      cause: "Ammianus Marcellinus later set this disaster beside the Teutoburg Forest in the year 9, the Marcomannic invasion of Italy in 170, and Adrianople in 378. That ranking shows how a later historian weighed the killing of two emperors. The battle tradition names the Gothic king Cniva and a second label, Forum Terebronii. The imperial biography records only a Gothic invasion of Moesia and Thrace.",
+      what: "Decius’s column first pushed the opposing forward ranks back, then made the fatal choice to follow them into swamp. A barrage of missiles completed the destruction. The emperor was buried under mud amid the slaughter, and Herennius fell with him. No headcount is preserved for either side. Roman losses are described only as heavy, while Gothic dead stay unknown.",
+      consequence: "Political shock at Rome followed the military hole. Repeated incursions used the missing army for the next two decades. The same reign is remembered for the first organised persecution of Christians across the empire, a policy already underway before the bog closed over the persecutor. His successor was Gallus, not the Valerian he had left to watch the city.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Battle_of_Abritus',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Abritus",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://web.archive.org/web/20261102073009/https://www.britannica.com/biography/Decius',
-      publisher: 'Britannica',
+      url: "https://web.archive.org/web/20261102073009/https://www.britannica.com/biography/Decius",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Warriors from outside crossed a border. The crown-wearer set out against them.",
+    what: "They clashed beside a town in today’s Bulgaria. The crown-wearer died with his column.",
+    consequence: "Raiders had slain a ruler in the open. They hauled their loot back home.",
+  },
 };
 
 export const abritus251Place: EraLine = {
@@ -298,7 +359,16 @@ export const abritus251Place: EraLine = {
   summary:
     'The battle of 251 in which the emperor Decius fell was fought near Abritus in Moesia Inferior, at the modern Bulgarian town of Razgrad.',
   waypoints: [{ name: 'Razgrad', lat: 43.5258211, lng: 26.5230603 }],
-  sources: abritus_251.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Abritus',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/20261102073009/https://www.britannica.com/biography/Decius',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 export const palmyra_272: EraEvent = {
@@ -310,29 +380,44 @@ export const palmyra_272: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Roman Empire', 'Palmyrene Empire'],
   figures: [],
-  note: "Both accounts give the year 272 for the fall of the city; the revolt that follows it and the triumph are each one account’s detail, so they are named as such in the higher tellings and the date stays at the year. Emesa is the modern Homs and the river town Antakya, both printed in the accounts themselves.",
+  note: "The surrender belongs to 272, and the destruction after a second revolt belongs to 273. Zosimus has Zenobia die on the road to Rome, the Historia Augusta places her in exile at Tibur, and Malalas has her killed after the triumph. Encyclopaedia Britannica allows either a place in the procession of 274 or death by starvation on the journey. No month or day is recorded for the surrender.",
   mapNote: "Aurelian’s advance on Palmyra in 272: the battles of Antioch and Emesa, then the desert city he invested and took, ending the separate eastern kingdom of Zenobia.",
   levels: {
     primary: {
-      cause: "A queen ruling from Palmyra had taken Egypt and much of the Levant away from the Roman government, and the emperor Aurelian marched east to take it all back.",
-      what: "In 272 the emperor fought his way across the Levant, beat the Palmyrene armies in the field, and then invested Palmyra itself, pressing the town until it gave him its queen.",
-      consequence: "Palmyra opened its gates, the queen was taken prisoner, and the province of Egypt and the Levant came back inside the Roman Empire.",
+      cause: "Zenobia had seized Egypt and a broad portion of the Levant, so Aurelian marched eastward in 272 to recover those provinces for the imperial government.",
+      what: "He shattered the Palmyrene field armies at the Orontes town and at Emesa, then invested the desert capital until Roman hands captured her beside the Euphrates.",
+      consequence: "That surrender restored Egypt and the Levant to imperial rule. A rising in 273 ended when troops destroyed the desert capital.",
     },
     secondary: {
-      cause: "Palmyra had grown rich on the caravan trade between the Euphrates and the Mediterranean, and under its queen Odaenathus and then Zenobia it had taken on the defence of the Roman east after the emperor Valerian was captured by the Persians. When the child emperor Gallienus would not recognise the family’s position, Zenobia threw off the government and took the province of Egypt and most of Asia Minor.",
-      what: "Aurelian crossed into Asia in 272, reduced the towns that refused him, and met the Palmyrene field armies in the Levant: first near the river Antioch, then at Emesa, where his feigned retreat broke the enemy cavalry. Zenobia withdrew into Palmyra, a desert city with no water within a day’s march, and the emperor invested it from several sides.",
-      consequence: "The city surrendered when its supply gave out, and Zenobia was taken as she tried to reach the Euphrates and Persian help. One account adds that the town was left with a garrison and a temple, while another records that it rose again the following year and was then destroyed.",
+      cause: "Septimia, acting for the boy Vaballathus, occupied the Nile valley in 269 and much of Asia Minor, then proclaimed a breach with the old suzerain. The man who had worn the purple since 270 left Anatolia in the warm months of 272 to extinguish that separate court.",
+      what: "Wins at the city now called Antakya and at the city now called Homs cleared the approach. The oasis was shut tight. The queen and her boy tried to slip away, and troops stopped the pair short of a river crossing. Townspeople begged a truce, and the place yielded.",
+      consequence: "Rome’s clerks again governed the Nile and the Syrian districts after the submission. A fresh outbreak in 273 was crushed and the oasis town was ruined. Later notices split on her end: a procession in 274, or death along the highway toward Italy.",
     },
     university: {
-      cause: "The Roman east had been governed since Valerian’s capture through the Palmyrene house of Odaenathus, a client royalty with Roman titles and an army of its own; the crisis came when the throne in Rome refused to accept a boy-king’s inheritance. Zenobia’s seizure of the province of Egypt was a grain war as much as a dynastic one, for the fleet and the Alexandrian mint decided who could pay the armies, and Aurelian’s first task was therefore to recover the Nile before the steppe route could be used against him.",
-      what: "The campaign of 272 is a study in operational speed. Aurelian crossed the Taurus by the Cilician Gates, moved down the coast road through the pass of Issus, and fought two pitched actions in the same campaigning season, at the river Antioch and at Emesa, where his cavalry’s pretended flight drew the Palmyrene heavy horse out of order and the legions finished it. Emesa is the modern Homs and the river town is Antakya, both printed by the accounts; the steppe city was reached by a march across waterless ground.",
-      consequence: "Aurelian took the city and spared it, and its queen was carried east to be displayed in his triumph. The settlement that followed put the grain road back under direct imperial control, garrisoned the passes of the steppe edge, and left the cities of the Orontes inside a reworked provincial map whose borders the east kept for a century, while the caravans that had made the steppe city wealthy began their long decline.",
+      cause: "The assassination of Odaenathus in 267 left a minor heir of a client kingdom and a mother who would not remain subordinate. Catalogues of the reign place the taking of Egypt in 269 or 270 and the assumption of full imperial titles in the spring of 272, immediately before the collapse of that year. The territorial fact is a separate eastern court stretching to the Nile, not a border raid. Only the boast that she was a new Cleopatra is marked uncertain on the reign-list. Ancient chronology is firm on the break with Rome and soft only on honorifics.",
+      what: "The operational sequence is Antioch, then Emesa, then the desert city. Modern identifications equate the first with Antakya and the second with Homs, but the ancient notices already order the two defeats before the siege. Capture came on the eastern bank of the Euphrates, after soldiers stopped the flight, and the citizens then sued for peace. Zosimus is the narrative spine for the pursuit. No month or day is known for the surrender, so the year stands alone.",
+      consequence: "Roman control of Egypt and the Levant dates from 272. The demolition belongs to 273, when a second revolt was put down and the city was wrecked. The queen’s end is a real split among ancient authors. Zosimus has her die on the journey, the Historia Augusta places her in exile at Tibur, and Malalas has her killed after the triumph. A modern summary allows either a place in the procession of 274 or starvation on the way to Rome. Those variants do not move the year the city fell.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Emesa', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Zenobia', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Emesa",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2024/https://www.britannica.com/biography/Zenobia",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://www.livius.org/articles/person/zenobia/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "A queen in a far city had taken wide lands from Rome. The ruler came to win them back.",
+    what: "He beat her soldiers, then shut her city in. She tried to flee and was caught.",
+    consequence: "Her people unbarred the doors. Egypt and the nearby lands were Roman again.",
+  },
 };
 
 export const antioch_272: EraEvent = {
@@ -364,9 +449,20 @@ export const antioch_272: EraEvent = {
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Emesa', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Zenobia', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Emesa",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2024/https://www.britannica.com/biography/Zenobia",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Zenobia’s fighters still guarded a riverside stronghold. Rome’s ruler had to push them aside first.",
+    what: "He met that host on flat ground outside the walls. His fighters sent the rest running.",
+    consequence: "The way onward lay clear. He could press on into the arid waste.",
+  },
 };
 
 const antioch272Place: EraLine = {
@@ -379,7 +475,10 @@ const antioch272Place: EraLine = {
   summary:
     'In 272 Aurelian beat the Palmyrene field army in the plain below the great city of the Orontes, opening the road south to Emesa and the desert beyond.',
   waypoints: [{ name: 'Antioch', lat: 36.2036546, lng: 36.1637648 }],
-  sources: antioch_272.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Emesa', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Zenobia', publisher: 'Britannica' },
+  ],
 };
 
 const palmyra272March: EraLine = {
@@ -397,7 +496,10 @@ const palmyra272March: EraLine = {
     { name: 'Emesa', lat: 34.7333334, lng: 36.7166667 },
     { name: 'Palmyra', lat: 34.5526608, lng: 38.259261 },
   ],
-  sources: palmyra_272.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Emesa', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Zenobia', publisher: 'Britannica' },
+  ],
 };
 
 export const masada_73: EraEvent = {
@@ -429,9 +531,20 @@ export const masada_73: EraEvent = {
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Masada', publisher: 'Wikipedia' },
-    { url: 'https://www.worldhistory.org/masada/', publisher: 'World History Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Masada",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-6/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "Jerusalem had already fallen. A last band of rebels clung to a desert rock.",
+    what: "The governor built a wall around the rock. His men heaped a dirt slope on the west side.",
+    consequence: "The breach found the defenders already dead. Rome claimed no rebel fort was left.",
+  },
 };
 
 const masada73Place: EraLine = {
@@ -444,7 +557,10 @@ const masada73Place: EraLine = {
   summary:
     "The Roman governor Lucius Flavius Silva sealed the plateau of Masada with camps and a circumvallation wall and raised a siege ramp against its western face in 73 CE.",
   waypoints: [{ name: 'Masada', lat: 31.3156403, lng: 35.3538943 }],
-  sources: masada_73.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Masada', publisher: 'Wikipedia' },
+    { url: 'https://www.worldhistory.org/masada/', publisher: 'World History Encyclopedia' },
+  ],
 };
 
 export const rome_410: EraEvent = {
@@ -456,29 +572,40 @@ export const rome_410: EraEvent = {
   fronts: ['italy'],
   countries: ['Western Roman Empire', 'Visigoths'],
   figures: ['alaric_i'],
-  note: "Both accounts give the day. Wikipedia prints 24 August 410 in its infobox and in the narrative of the entry, and dates the sack to that day; Britannica dates the sack to August 410 and says allies within the capital opened the gates for Alaric on August 24. Wikipedia puts the Visigothic force at possibly 40,000 soldiers with an unknown number of civilian followers, and says Rome had not fallen to a foreign enemy in almost 800 years; Britannica says nearly 800 years. Wikipedia calls the sack a major landmark in the fall of the Western Roman Empire and Britannica the event that symbolized it. Alaric died later in the same year.",
+  note: "The day is 24 August 410. Allies inside the capital are said to have opened the way in, while the Salarian entrance is also ascribed to treachery or to hunger. The city had not been taken by a foreign enemy for nearly 800 years. A modern estimate of perhaps 40,000 soldiers is not a count made at the time. Alaric died later in 410 as his people marched on, having given up a plan to cross to Africa.",
   mapNote: "The point is Rome, which Alaric’s Visigoths entered from within on 24 August 410 and held and plundered for three days.",
   levels: {
     primary: {
-      cause: "Alaric led the Visigoths, who had settled inside the empire under a treaty and then fought with its leaders. When talks with the emperor Honorius broke down, he marched on Rome.",
-      what: "In August 410 men inside the city let the Visigoths in. They held Rome for three days and took whatever could be carried away, though they left most of the people unharmed.",
-      consequence: "Rome had not been taken by a foreign enemy for close on 800 years, and people across the empire heard the news as the end of an age.",
+      cause: "The Visigothic leader, within the empire by an earlier settlement, quarrelled with Honorius when talks over territory and rations failed, and he directed his host toward the capital.",
+      what: "On 24 August 410 confederates within the walls let the Visigoths enter. They held the capital through the following nights, removed portable wealth, and spared most inhabitants.",
+      consequence: "The capital had not fallen to a foreign enemy for nearly eight hundred years, and the occupation was received across the west as the sign of the western empire’s fall.",
     },
     secondary: {
-      cause: "The Visigoths had been settled as foederati under a treaty of 382 and had served in Roman armies, but they were never given the land or the rank their leaders wanted. After the general Stilicho was murdered in 408 and their families were massacred inside Roman territory, Alaric invaded Italy and pressed the city of Rome itself. He besieged it three times, and in 410 his attempt to carry the war to Africa collapsed when his rival Heraclian held the province and cut off the grain that fed the capital.",
-      what: "Alaric deposed the puppet emperor Attalus in the summer of 410 and invested Rome for a third time, this time blocking the river route so that food failed in the city. On 24 August the Visigoths were let in from inside the walls, whether by treachery or by hunger, and plundered the city for three days. Great buildings were ransacked, including the mausoleums of Augustus and Hadrian, whose contents were scattered. The inhabitants were largely spared and few buildings were fired, and captives of rank were treated with care.",
-      consequence: "This was the first fall of Rome to a foreign enemy in almost 800 years, and contemporaries on both sides took it as a shock that no argument could absorb. The sack is counted as a landmark in the end of the Western Roman Empire, and Honorius, who had been shut in the city and then escaped to Ravenna, was left without the money or armies to recover Italy. Alaric died that year as the Visigoths marched north, and his successors moved on to settle in Gaul and Spain.",
+      cause: "From 395 the Gothic chief sought recognition, soil, and provisions from Flavius, the ruler of the west, who kept refusing. A blockade in 408 and another in 409, when the senator Attalus was raised and then stripped of the purple in the summer of that next year, still produced no bargain.",
+      what: "He closed on the city a third time. Allies among the citizens unbarred the entrances on the appointed morning. His men remained three days, hauled away goods, set fire to only a few houses, and showed unusual restraint toward the people.",
+      consequence: "No outsider had mastered the town for the best part of a millennium. Readers treated the week of plunder as the emblem of imperial collapse. Alaric died later that same year while his people were still on the march, the plan to occupy Africa having been dropped.",
     },
     university: {
-      cause: "The settlement of 382 left the Visigoths autonomous inside the empire, liable for military service but not incorporated as provincials, and the failure to convert that service into land and office shaped Alaric’s policy for two decades. He was denied the higher command he sought, and after Stilicho’s death in August 408 the antibarbarian party in Rome organised killings of the families of Gothic soldiers serving in the imperial army, which removed any reason for Alaric to negotiate as a subordinate. His subsequent campaigns in Italy were also bound up with the civil war of 407 to 415, since control of Africa decided whether a claimant could starve the capital or feed it.",
-      what: "The third siege of 410 combined blockade with internal collusion. Alaric had held Ostia and the Tiber route, and the loss of African grain under Heraclian threatened famine in a city whose population depended on imported supply; his puppet emperor Attalus had refused to let Gothic troops take the province, and Alaric removed him at Ariminum. On 24 August the Visigoths were admitted from within, by treachery in one account and want of food in another, and occupied the city for three days. The sack was selective rather than indiscriminate: sacred buildings were respected, few structures were burned, and the physical damage reported in the sources is far smaller than the rhetorical damage.",
-      consequence: "Almost 800 years had passed since Rome had last been taken from outside, and the event became the fixed symbol of imperial decline, with contemporaries such as Jerome reading it as proof that the world was ending. Modern historians argue over its weight, some treating it as a bargaining move by a commander who wanted a place inside the system rather than its destruction, others as the moment the western government lost the means to tax and recruit in Italy. Alaric died within months as his people moved north, and the Visigoths carried on into Gaul and Spain, where they built a kingdom on Roman foundations.",
+      cause: "The sack sits at the end of a failed negotiation, not at the start of an unheralded raid. Alaric had been chief of the Visigoths since 395 and had already surrounded Rome in 408 and again in 409. In the second blockade he proclaimed the senator Attalus, took the title master of both services, and was refused an expedition to Africa. He deposed Attalus in the summer of 410 after talks with Honorius broke down. A meeting arranged near Ravenna miscarried when Sarus attacked the waiting Goths, and Alaric abandoned further bargaining. The political demand throughout was land and supplies, which the western court would not grant.",
+      what: "The third investment ended on 24 August 410. Some reports bring the Visigoths through the Salarian entrance by treachery, others by want of food. Another tradition says allies within the capital opened the way that day. The troops then occupied the city for three days, plundered it, treated the inhabitants humanely, and burned only a few buildings. The date, the duration, and the limited burning are secure. The motive for the opening is not, so the event is an entry from within.",
+      consequence: "No foreign enemy had taken Rome for nearly eight hundred years, and August 410 was received as the symbol of the western empire’s fall. The court was not extinguished that week: Honorius remained the emperor with whom Alaric had failed to settle. Alaric died in 410 while the Visigoths marched on, having given up the African plan. A figure of perhaps 40,000 soldiers is a modern estimate, not a contemporary roll. The durable fact is the three-day occupation and the shock of a capital entered from within.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Sack_of_Rome_(410)', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Alaric', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2024/https://www.britannica.com/biography/Alaric",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Alaric’s people wanted land and food. The emperor in Ravenna would not agree.",
+    what: "Friends inside the city unbarred a doorway. The visitors stayed three days and took treasure.",
+    consequence: "No outside army had seized that city for ages. Many heard the news as a world turned over.",
+  },
 };
 
 const rome410Place: EraLine = {
@@ -491,7 +618,10 @@ const rome410Place: EraLine = {
   summary:
     "In August 410 the Visigoths under Alaric were admitted inside the walls of Rome by men within, held the city and plundered it for three days.",
   waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
-  sources: rome_410.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sack_of_Rome_(410)', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Alaric', publisher: 'Britannica' },
+  ],
 };
 
 export const carnuntum308: EraEvent = {
@@ -528,6 +658,11 @@ export const carnuntum308: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Galerius', publisher: 'Encyclopaedia Britannica' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Maximian', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "Shared rule by four men cracked. Grabbers seized Rome, and an old ruler came back.",
+    what: "Rulers met on a November day. One man was forced to step down again.",
+    consequence: "Almost nobody accepted the bargain. Fights among them lasted four more years.",
+  },
 };
 
 const carnuntum308Place: EraLine = {
@@ -575,6 +710,11 @@ export const carthage439: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Geiseric', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Gaiseric', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "Sea raiders already ruled the sunset side by a promise. The distant power still owned the wheat harbour.",
+    what: "One autumn day their boss rushed the port. He gave no warning. He seized it.",
+    consequence: "He chose the port as his home base. He shook loose from the old masters. His fleets ruled the sunset sea.",
+  },
 };
 
 const carthage439Place: EraLine = {
@@ -598,30 +738,40 @@ export const augustodunum350: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['Roman Empire'],
   figures: [],
-  note: 'Both accounts give the same day and the same city, the eighteenth of January 350 at Augustodunum, modern Autun, and both call it a proclamation of power. They differ in how it was staged: the longer account makes it a piece of theatre at a banquet, the emperor’s guest leaving the table and returning in a purple robe, while the shorter one simply records that he had himself proclaimed emperor there. Only the longer account names the emperor he replaced and where that man was caught and killed, at Helena near modern Elne, and the shorter account gives the murder without any place at all. The two accounts also disagree about the man’s religion, one calling him a pagan and the other recording the dispute and his officially Christian coinage, and they put his death a day apart in August 353.',
+  note: "The usurper’s life and Encyclopaedia Britannica both place the proclamation at Augustodunum, modern Autun, on 18 January 350, and both say Constans was killed and the west seized. The longer life adds the purple toga at dinner, the death of Constans at Helena, the rout at Mons Seleucus, and suicide at Lyon on 10 August 353. Britannica dates the heavy defeat at Mursa to 28 September 351, calls Magnentius a pagan of German descent, notes officially Christian coinage, and records suicide in Gaul. Its date of 331 for restoring nocturnal sacrifice falls before the reign.",
   mapNote: 'Augustodunum, modern Autun in Saone-et-Loire in eastern France, the city whose banquet hall, garrison and closed roads the accounts describe. One point only, because both accounts put the proclamation there; the pursuit that followed belongs to other places.',
   levels: {
     primary: {
-      cause: 'After Constantine the Great died, his youngest son Constans ended up ruling the western empire alone. He was widely disliked at court, and an army officer named Magnentius gathered supporters there.',
-      what: 'On 18 January 350 Magnentius joined a banquet at Augustodunum, slipped out briefly, then walked back in wearing the purple robe of an emperor. The guests, some already part of the plot, cheered him as Augustus.',
-      consequence: 'Magnentius paid off the town guard and locked the city so no news leaked. His men chased down Constans, who was hunting far away, and the western half of the empire passed to a usurper.',
+      cause: "Constans, left as sole ruler in the west, was widely disliked. On 18 January 350 soldiers at Augustodunum, now Autun, raised their general Magnentius in his place.",
+      what: "The new man was hailed Augustus. He had Constans hunted and killed, and the western provinces passed into his hands.",
+      consequence: "Constantius II, who ruled the east, refused to accept the claim. Beaten and driven back into Gaul, Magnentius killed himself rather than be taken.",
     },
     secondary: {
-      cause: 'Constantine the Great left three sons, and by 340 the youngest, Constans, stood as sole ruler in the West. Written sources, possibly echoing Magnentius propaganda, paint him as licentious and incompetent, and ancient gossip dwelt on his unmarried life. Court officials turned against him, among them Marcellinus, the comes rerum privatarum who had been close to the emperor. Their candidate was Magnentius, a soldier of German descent who had risen to command the Jovians and Herculians, elite corps of the field army, and who had earned a reputation for competence in his post.',
-      what: 'The coup was staged as hospitality. At Augustodunum, modern Autun, on 18 January 350, Magnentius attended a dinner party, stepped out of the room for a moment, and re-entered dressed in a purple toga, the traditional garment of an emperor. Guests wholly or partly in on the scheme hailed him Augustus. The fuller account names his backers in the palace, Marcellinus keeper of the emperor’s private estates and Fabius Titianus, a former praetorian prefect of Gaul. He then bribed the city guard and barred residents from leaving, so the acclamation could not outrun him.',
-      consequence: 'The lockdown bought days, and Magnentius spent them hunting the emperor. Constans, away from his troops and distracted by a hunt near the Pyrenees, made for Hispania; supporters of Magnentius cornered him at a fortification at Helena, modern Elne, and killed him after he took sanctuary in a temple. The shorter tradition records only that Magnentius engineered the murder and seized the western half of the empire. Constantius II refused recognition, and on 28 September 351 his armies crushed Magnentius at Mursa, near modern Osijek.',
+      cause: "A soldier of German descent who had already earned distinction chose a banquet for the announcement. He left the table, returned in a purple gown, and let the guests cheer him as emperor. The town guard was paid, and the gates were shut so the report could not run ahead.",
+      what: "Constans, then hunting far off, was caught and killed. In June the usurper crushed Nepotianus at Rome. A short pact with Vetranio on the Danube collapsed, and Constantius later smashed the western field force at Mursa.",
+      consequence: "Italy could not be held. Retreat into Gaul ended in suicide to avoid capture, and the brother Decentius hanged himself when the news arrived. The Constantinian house again held both halves of the state.",
     },
     university: {
-      cause: 'The succession settlement of 337 unravelled within thirteen years. Constans, who held Britain, Gaul, Spain and Africa after overthrowing his brother Constantine II in 340, was the last emperor to cross to Britain before the fifteenth century, yet the literary record, filtered through the propaganda of the faction that replaced him, charges him with misrule, with rabid passion for barbarian hostages, and with homosexuality, claims modern scholars doubt given his legislation of 342. Disaffection crystallised around palace finance rather than the frontier. Marcellinus, holder of the comes rerum privatarum portfolio and apparently liked by colleagues, joined a court circle plotting the overthrow, with Fabius Titianus, once praetorian prefect of Gaul, alongside. Their instrument was Magnentius, a pagan of German descent who had won distinction as a soldier and commanded the Jovians and Herculians.',
-      what: 'The date and the place are firm, and the ceremony is not. On 18 January 350 at Augustodunum, Autun in modern Saone-et-Loire, a banquet doubled as the stage for an acclamation: the conspirator left the hall, returned wearing a purple toga, the traditional dress of an emperor, and was hailed Augustus by guests either all or partly in the plot. The same tradition reports the administrative follow-through, bribes to the city guard and a ban on residents leaving the town, an information quarantine meant to keep the news from outrunning its author. A second tradition compresses the episode into the single phrase “having himself proclaimed emperor”, foregrounding self-aggrandisement over ritual and omitting the banquet entirely.',
-      consequence: 'Securing the town was only the opening move. Magnentius moved on an emperor then hunting near the Pyrenees, well away from loyal troops, and a detachment ran Constans down as he made for Hispania; one account places the killing at a fortification at Helena, modern Elne, where he died after seeking sanctuary in a temple, while the other names no locality and only records that he engineered the murder. Zosimus credits that force to Gaiso, whose consulship of 351 reads as payment. The remote setting generates a scholarly wrinkle: Simon Harries argues it implies Constans knew nothing of the revolt. Magnentius crushed Nepotianus at Rome in June 350, failed to win recognition, leaned on Vetranio, checked Constantius II at Atrans, and fell on 28 September 351 at Mursa, modern Osijek.',
+      cause: "Legitimacy was the whole brief reign. Acclamation in a Gallic town, a Germanic officer replacing a son of Constantine the Great, had to look like a proper elevation. The dinner at which he withdrew and reappeared in the purple is the scene preserved for that morning, and the guests’ shout did the work of an army election. Closing the city bought time before the hunting emperor could hear.",
+      what: "Faith is genuinely disputed. He is called a pagan by birth who courted a Senate still attached to older rites by permitting sacrifice at night, yet the coinage stays officially Christian. A Christogram series has led Ramsay MacMullen and others to ask whether that symbol meant exclusive piety in the 350s. A repeal placed in 331 cannot be an act of a reign that opened in 350, so the year is a fault in the chronology and not a law of his rule.",
+      consequence: "Mursa, today’s Osijek, wrecked the western field army and drove the war back through Italy. A further rout at Mons Seleucus preceded the end. Suicide at Lugdunum, falling on a sword on 10 August 353, and Decentius’s death by hanging, finished the usurpation. Constantius could then root out remaining followers and rule alone after three hard years.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Magnentius', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Constans', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Magnentius', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Magnentius",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Magnentius",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "The young ruler of the west was disliked. An officer gathered friends against him.",
+    what: "At a feast he stepped out, then returned wearing purple. The guests cheered him ruler.",
+    consequence: "He paid the guard and sealed the city. His men caught the old ruler while hunting.",
+  },
 };
 
 const augustodunum350Place: EraLine = {
@@ -633,7 +783,11 @@ const augustodunum350Place: EraLine = {
   mover: 'Roman Empire',
   summary: 'On 18 January 350 the general Magnentius had himself proclaimed emperor at Augustodunum, modern Autun, and the western empire fought a decade of civil war over it.',
   waypoints: [{ name: 'Augustodunum', lat: 46.9510313, lng: 4.2989478 }],
-  sources: augustodunum350.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Magnentius', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Constans', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Magnentius', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 
@@ -679,6 +833,11 @@ export const emesa_272: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Emesa', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Zenobia', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "A queen seized Egypt and broke from Rome. The emperor marched east to reclaim it.",
+    what: "On a flat plain his riders pretended to run. The foe chased, lost order, and fell.",
+    consequence: "Her host fled toward its capital. She dropped the treasure and ran. He followed and began a blockade.",
+  },
 };
 
 
@@ -715,6 +874,11 @@ export const verona_402: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Pollentia', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/20260509225954/https://www.worldhistory.org/Stilicho/', publisher: 'World History Encyclopedia' },
   ],
+  story: {
+    cause: "Wild riders flooded the north and trapped a boy ruler. A helper raced home with new fighters.",
+    what: "They clashed by a valley town in warm weather. The helper shut the gaps. The boldest burst across high peaks.",
+    consequence: "The raid on the land stopped. The riders went home to eastern hills. The city gained quiet seasons.",
+  },
 };
 
 export const verona402March: EraLine = {
@@ -766,6 +930,11 @@ export const florentia_406: EraEvent = {
     { url: 'https://web.archive.org/web/20260509225954/https://www.worldhistory.org/Stilicho/', publisher: 'World History Encyclopedia' },
     { url: 'https://en.wikipedia.org/wiki/Florence', publisher: 'Wikipedia' },
   ],
+  story: {
+    cause: "A foreign chief led a giant crowd down from above. Nobody nearby was ready for a long while.",
+    what: "A helper collected men and extra riders. He reached a shut settlement while it was ringed.",
+    consequence: "The ring broke. The chief ran to neighbouring slopes, was seized, and slain. Crowds of his men entered service.",
+  },
 };
 
 export const florentia406Place: EraLine = {
@@ -814,6 +983,11 @@ export const rome455: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Sack_of_Rome_(455)', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Gaiseric', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "Following a 442 peace agreement, Gaiseric governed North Africa. His Vandal and Alan followers obeyed him.",
+    what: "Gaiseric’s warriors seized Rome during June 455. Raiders ransacked buildings and carried off priceless treasures.",
+    consequence: "Rome stood looted and impoverished. Gaiseric kept full control of his North African realm.",
+  },
 };
 
 export const gaiseric: EraFigure = {
@@ -880,6 +1054,11 @@ export const naissus269: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Claudius-II-Gothicus', publisher: 'Encyclopaedia Britannica' },
     { url: 'https://www.livius.org/articles/person/claudius-ii/', publisher: 'Livius' },
   ],
+  story: {
+    cause: "Raiders from Gothia swept across the Balkans. Newly crowned Emperor Claudius marched out in 268.",
+    what: "In 269, Roman legions wiped out huge Gothic hosts. The battle raged near modern Niš in Moesia.",
+    consequence: "Balkan raiders retreated in defeat. Grateful Romans honoured Emperor Claudius with the title Gothicus.",
+  },
 };
 
 export const claudiusIi: EraFigure = {
@@ -944,6 +1123,11 @@ export const betar135: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Bar_Kokhba_revolt', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Bar-Kokhba-Revolt', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "Years of tension sparked a Jewish uprising in 132. Bar Kokhba led rebels across Judaea against Rome.",
+    what: "Emperor Hadrian’s plan to rebuild Jerusalem fuelled anger. Roman legions ruthlessly stamped out the rebellion.",
+    consequence: "With Jerusalem captured, the rebellion collapsed in 135. Roman troops killed Bar Kokhba inside Bethar’s fortress.",
+  },
 };
 
 export const barKokhba: EraFigure = {
@@ -1033,6 +1217,11 @@ export const bedriacum69: EraEvent = {
     { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Histories/2A*.html', publisher: 'University of Chicago' },
     { url: 'https://www.livius.org/articles/person/otho/', publisher: 'Livius' },
   ],
+  story: {
+    cause: "After Galba died in 69, Otho seized Rome’s throne. Meanwhile, rival claimant Vitellius marched south with legions.",
+    what: "Vitellius’s forces beat Otho’s troops near modern Calvatone. That bloody clash happened beside Cremona.",
+    consequence: "Otho ended his own life to stop further bloodshed. Vitellius claimed Rome as emperor.",
+  },
 };
 
 export const marcusOtho: EraFigure = {

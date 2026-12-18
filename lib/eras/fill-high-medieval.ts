@@ -9,42 +9,39 @@ export const manzikert1071: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["Byzantine Empire", "Seljuk Empire"],
   figures: ["alp_arslan", "romanus_iv"],
-  note: "One notice spells the sultan Alp-Arslan and his people Seljuq, and gives 1071 without a day. Another spells the emperor Romanos and calls the place Malazgirt. The day 26 August is in his life and in the long article. That life says he sent Romanus home with presents and an escort, and it places a Rum sultanate in 1155. The battle notice says the imperial army was destroyed and that Romanus was taken prisoner.",
+  note: "Encyclopaedia Britannica dates Manzikert to 1071, names Malazgirt, and describes a destroyed imperial army and a captive Romanus after Turkmen deserted and Andronicus Ducas fled. The life of Alp Arslan, viziered by Nizam al-Mulk, places the meeting on 26 August 1071 near Lake Van after the sultan left Syria, and it does not describe the rout.",
   levels: {
     primary: {
-      cause: "Seljuk raids into Byzantine Anatolia sent Emperor Romanus IV east in 1071 to face the sultan Alp Arslan.",
-      what: "On 26 August 1071 Alp Arslan’s Seljuks defeated Romanus at Manzikert and took the emperor prisoner.",
-      consequence: "The victory opened Anatolia to the Seljuks, and the Byzantine hold on that land was badly weakened.",
+      cause: "Seljuk raids into Byzantine Anatolia sent Emperor Romanus IV east in 1071 to face Sultan Alp Arslan.",
+      what: "At Manzikert, near Lake Van, Alp Arslan’s Turks defeated Romanus and took the emperor prisoner.",
+      consequence: "Most of Anatolia then lay open to Seljuk settlement, and Byzantine arms ceased to look secure.",
     },
     secondary: {
-      cause: "Seljuk incursions had long harassed the empire’s eastern approaches and left that frontier insecure. Romanus IV Diogenes answered by leading soldiers into Armenia in 1071, country the Turks already treated as their own. When the sultan learned of the foray he came on at speed to confront the imperial host beside the town. What drew the armies together was that border struggle, not a feud invented on the morning itself.",
-      what: "Fighting came on 26 August 1071. The sultan’s men beat the imperial ranks, and Romanus was captured. One telling prints only the year 1071, spells the victor with a hyphen, and writes Seljuq for his people. Another spelling of the emperor is Romanos, and the ground is also called Malazgirt. A life of the sultan says Turkish cavalry carried the result. The shared course is the August date, the place, the Seljuk success, and the emperor in enemy hands.",
-      consequence: "Once the imperial army was gone, Anatolia lay open. One account speaks of a Seljuk conquest of most of that country and of a state no longer strong in war. A brief notice instead says Asia Minor fell to those same Turks. The long article stresses undermined authority and a slow Turkification, not a province handed over by treaty. The wordings differ in speed. What they share is an eastern empire that did not regain its old security.",
+      cause: "Romanus gathered mercenaries, Turkmen among them, and led them along the southern branch of the Upper Euphrates into Turkish-held Armenia, hoping to restore an eastern frontier that raids had already made unsafe.",
+      what: "He split the column, sending part towards the fortress of Akhlat on Lake Van and entering Manzikert with the rest. Alp Arslan, coming up from Syria, trapped him on the Akhlat road. Scouts were not sent out. Turkmen changed sides the night before, and Andronicus Ducas rode off when the line wavered.",
+      consequence: "The imperial column was destroyed. Captivity of the emperor, followed by Seljuk occupation of most of Anatolia, marked the point at which the empire stopped being a reliable military power.",
     },
     university: {
-      cause: "Romanus IV, called Diogenes on some pages and Romanos on another, ruled a state already pressed along its Asiatic edge. The Turks whom one page calls Seljuq had been wearing at that edge. During 1071 he took soldiers towards the district of the later battlefield, and accounts place the march into Armenian country. Alp Arslan, sultan of those Turks, chose to meet the move rather than let it pass. An emperor looking for a safer eastern border thus met a ruler ready to fight for ground the Turks were already using. The cause the battle narratives and the sultan’s life will bear is the meeting of those two powers at that town in 1071.",
-      what: "The clash is the Battle of Manzikert, also written Malazgirt. Two accounts put it on 26 August 1071. Other notices name the year alone and do not offer a different morning. Alp Arslan’s side won. The emperor was taken. Spelling is unstable: Alp-Arslan and Seljuq stand in the older battle notice, while Romanos stands in the long article. Cavalry is credited with the decision in the sultan’s life and is not required by every page. Captivity is the point two narratives share. Nothing here depends on a count of soldiers. The course that remains is a Seljuk victory on that August day, at the town, with the emperor a captive.",
-      consequence: "The aftermath is Anatolia passing out of firm imperial keeping. One notice follows the victory with conquest of most of the country and calls the empire finished as a military power. A short reference calls the change the fall of Asia Minor. The long article prefers a slower picture, authority hollowed out and the land gradually becoming Turkish, which is not the same as a treaty cession. The sultan’s life says the country was opened to Turkoman settlement. Those pictures are not identical in speed or in wording. The consequence the pages can bear together is the loss of a secure Byzantine Anatolia after the defeat.",
+      cause: "Manzikert belongs to a longer Seljuk push from Khurasan to the Mediterranean, not to a single summer’s raid. Alp Arslan, born Muhammad ibn Daud and called Lion Hero, had campaigned for his father Daud Chaghri Beg, survived the succession struggle after Tughril Beg, and crushed revolts by Kutulmish and Kawurd before he raided Georgia and Armenia, entered Transoxiana and took Aleppo. Domestic order sat with the Persian vizier Nizam al-Mulk, whose military fiefs were meant to settle nomadic Turks on agrarian land. Byzantine retaliation in 1071 therefore met a sultanate already stretched from inner Asia to Syria, with independent Turkish bands harassing the frontier on their own account.",
+      what: "The imperial advance into Armenia was tactically careless. Romanus divided his mercenary mixture, pushed a detachment to Akhlat, and then tried to reunite on a valley road without scouting the enemy’s position. Treachery did the rest: Turkmen in imperial pay went over during the night, and the general Andronicus Ducas, judging the cause lost, withdrew his men. Romanus fought on and was taken. The meeting fell on 26 August, after a hard ride from Syria. Failure to scout, a night desertion and Ducas’s withdrawal mattered more than courage in the centre. A divided command lost the valley.",
+      consequence: "Historians of the eastern empire treat the captivity as the moment Byzantine arms stopped being a going concern in Anatolia. Seljuk occupation of most of that peninsula followed, and the military fiefs supervised by Nizam al-Mulk gave the newcomers a way to live off conquered farmland rather than merely to pass through it. Whether Romanus might have won had Ducas stood is a real counterfactual: he fought valiantly and failed through treachery. The political fact does not depend on that might-have-been. After 1071 the sultan’s reach and the empire’s eastern frontier were no longer the same map.",
     },
   },
   sources: [
     {
       url: "https://web.archive.org/web/20150905093715/http://www.britannica.com/event/Battle-of-Manzikert",
-      publisher: "Britannica",
+      publisher: "Encyclopaedia Britannica",
     },
     {
       url: "https://www.encyclopedia.com/people/history/iranian-history-biographies/sultan-seljuks-alp-arslan",
       publisher: "Encyclopedia.com",
     },
-    {
-      url: "https://en.wikipedia.org/wiki/Battle_of_Manzikert",
-      publisher: "Wikipedia",
-    },
-    {
-      url: "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/manzikert",
-      publisher: "Encyclopedia.com",
-    },
   ],
+  story: {
+    cause: "Horse-riders kept striking a huge old realm. Its ruler rode out to stop them.",
+    what: "The horse-riders won. They caught the realm’s ruler alive.",
+    consequence: "Afterwards those riders spread across the high country. The old realm grew much weaker.",
+  },
 };
 
 export const hattin1187: EraEvent = {
@@ -56,22 +53,22 @@ export const hattin1187: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["Ayyubid Sultanate", "Kingdom of Jerusalem"],
   figures: ["saladin", "guy_of_lusignan"],
-  note: "One account writes Guy de Lusignan and says the camp was cut off from water. Another writes Guy of Lusignan. The surrender of Jerusalem on 2 October 1187 is in two accounts. A third records the reconquest of the city without that day.",
+  note: "The Columbia notice dates 4 July 1187, describes a waterless camp on a plateau near Hattin after the relief of Tiberias was blocked, and says most of Guy de Lusignan’s soldiers were killed while the king was spared. The life of Saladin agrees the day and the defeat near Tiberias, and adds Jerusalem’s surrender on 2 October 1187, the ransom of its people, and the fall of Acre, Caesarea, Nazareth and Jaffa.",
   levels: {
     primary: {
-      cause: "Saladin, sultan of Egypt and Syria, attacked Tiberias and brought a Muslim army against Guy of Lusignan’s Crusaders.",
-      what: "On 4 July 1187 Saladin defeated Guy’s Christian army at Hattin, and Guy himself was spared.",
-      consequence: "The Crusader army was shattered, and Jerusalem surrendered to Saladin on 2 October 1187.",
+      cause: "Saladin, sultan of Egypt and Syria, attacked Tiberias and drew Guy of Lusignan’s crusaders out to meet him.",
+      what: "On 4 July 1187 he defeated Guy’s army at Hattin, near Tiberias, and Guy himself was spared.",
+      consequence: "The crusader field army was destroyed, and the kingdom’s open towns could no longer be defended.",
     },
     secondary: {
-      cause: "The sultan of Egypt and Syria, whom Western pages call Saladin, had drawn Muslim cities under his rule before he turned on the Latin settlers. In July 1187 he struck Tiberias. Guy of Lusignan, also written Guy de Lusignan, led the Christian army that set out to relieve that town. The armies then fought at Hattin. His blow against the Crusader states, and their attempt to answer the attack on Tiberias, is the setting the accounts share.",
-      what: "Combat fell on 4 July 1187 at Hattin, a place one page also calls the Horns of Hattin. Muslim troops under the sultan beat the Christian force. A short notice says most of those soldiers were killed. The long article says the vast majority were captured or killed, and both keep Guy alive, spared rather than executed. A sound defeat, the July date, the place, and the king’s survival are the report they have in common.",
-      consequence: "The field army of the Crusader states could not fight on after Hattin. Jerusalem returned to Muslim hands. Two accounts date the city’s surrender to 2 October 1187. A third says the reconquest followed the battle and does not repeat that day. Tiberias remains the town tied to the campaign. The political result in common is the sultan holding Jerusalem before that year closed.",
+      cause: "When the sultan invested Tiberias in July 1187, the Christian host marched to relieve it and was stopped short of the town. Heat and distance already argued against that march.",
+      what: "Guy’s men waited on a plateau near Hattin. Muslim troops surrounded the camp, cut the water, and then attacked. Most of the soldiers were killed in the assault. The king was not.",
+      consequence: "A string of towns fell quickly once the field army was gone. Jerusalem surrendered to the sultan on 2 October 1187, ending eighty-eight years of crusader rule in the city.",
     },
     university: {
-      cause: "Salah al-Din, the name behind the western form Saladin, was sultan over Egypt and Syria and head of the Ayyubid power. He had spent years bringing Muslim cities into one obedience, Egypt first and then Syrian towns, so that a war on the Latin East could be fed from both. The summer of 1187 opened with his attack on Tiberias. Guy, king of the Latin settlers and written of Lusignan or de Lusignan, marched to answer that attack. The pages do not need a quarrel inside his court to explain the march. They agree that a sultan already master of Egypt and Syria chose battle with the Crusader states, and that Guy’s host came out because Tiberias was struck.",
-      what: "The action is the Battle of Hattin, fought on 4 July 1187. Muslim soldiers serving the sultan defeated the Christian army. One brief account has the camp surrounded before the killing began. Another, much longer, stresses how few of the Crusader host escaped death or capture, and it records that Guy was spared after he was brought in as a prisoner. The Horns of Hattin is an added name, not a second battle. No strength in thousands is used here, because the notices do not print one shared total. What stands is the date, the defeat of Guy’s army, and his life preserved when so many of his men were not.",
-      consequence: "Hattin transferred the advantage in the Holy Land. With the Latin field army gone, Jerusalem was taken back, and two narratives date that surrender to 2 October 1187. A further page speaks of reconquest and of the Franks nearly cleared from the Levant, without standing on that October day. The same defeat is part of what summoned the Third Crusade, a sequel named in more than one account and not required to prove the loss of the city. Castles and coastal towns taken afterwards are listed unevenly, so they are not itemised. The result these pages support together is the sultan’s recovery of Jerusalem in that autumn, after the army of Guy had been beaten at Hattin.",
+      cause: "Hattin is the collision between Guy of Lusignan’s decision to relieve Tiberias and Saladin’s decision to fight the relief in the open rather than only at the town. Salah al-Din Yusuf ibn Ayyub, sultan of Egypt and Syria, had already drawn the Franks out of their fortresses. The column never reached the invested city. It halted on a plateau near Hattin, in what is now Israel, on 4 July 1187. The march was undertaken against distance and water, and thirst would do as much work as arrows. The political cause is the exposure of the whole field strength of the kingdom on a single road.",
+      what: "Tactics on the plateau were those of encirclement. The camp was surrounded, the water cut, and only then did the assault begin. That sequence explains a slaughter of men who could not break out, and it explains why Guy could be spared while the majority of his soldiers were killed. The clash was massive and the defeat sound. It was the deciding action of the campaign, not a skirmish outside a castle. No reliable count of the dead has survived. The army, rather than a fortress, was the thing destroyed.",
+      consequence: "The sequel is a political collapse measured in cities. A run of quick successes crossed the kingdom, and Jerusalem surrendered on 2 October 1187, after eighty-eight years of Christian control. Saladin had meant to kill the Christian inhabitants in revenge for the slaughter of Muslims in 1099, and instead let them purchase their freedom. Acre, Tiberias, Caesarea, Nazareth and Jaffa were taken in the same tide. The battle destroyed the army that made those surrenders possible, and the treatment of the captured city was a political decision, not an automatic massacre.",
     },
   },
   sources: [
@@ -83,15 +80,12 @@ export const hattin1187: EraEvent = {
       url: "https://www.history.com/articles/saladin",
       publisher: "History.com",
     },
-    {
-      url: "https://en.wikipedia.org/wiki/Battle_of_Hattin",
-      publisher: "Wikipedia",
-    },
-    {
-      url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/saladin-1137-or-1138-1193",
-      publisher: "Encyclopedia.com",
-    },
   ],
+  story: {
+    cause: "A powerful eastern lord struck a lakeside town. Knights rode out to answer him.",
+    what: "The knights lost the clash. Their leader was caught but kept alive.",
+    consequence: "The knightly host broke apart. Months later the sacred city opened its gates.",
+  },
 };
 
 export const yamen1279: EraEvent = {
@@ -103,22 +97,22 @@ export const yamen1279: EraEvent = {
   fronts: ["asia"],
   countries: ["Mongols", "Song dynasty"],
   figures: ["kublai_khan"],
-  note: "One account also calls the fight Yashan and places it in southern China. It names a boy emperor, Zhao Bing, lost in the sea. The other account does not. One life of Kublai dates his pressure on the Southern Song from the 1260s.",
+  note: "Oxford University Press dates the decision to 19 March 1279 and reports that the last Song prince drowned, perhaps thrown overboard by a despairing official. The battle narrative names Zhang Hongfan, Li Heng, and Zhang Shijie, and places the anchorage at Yamen in Xinhui County, Jiangmen, Guangdong. It does not describe the prince’s death.",
   levels: {
     primary: {
-      cause: "Kublai Khan’s Mongols were conquering the Southern Song, and in 1279 a Song fleet met them at Yamen.",
-      what: "On 19 March 1279 the Mongol fleet defeated the Song fleet in the naval Battle of Yamen.",
-      consequence: "That defeat ended the Song dynasty and left China under Kublai Khan’s Mongol rule.",
+      cause: "Kublai Khan’s Mongol power had pressed the Southern Song for years, and by 1279 only a fleet still carried the dynasty.",
+      what: "On 19 March 1279 that fleet was destroyed off Yamen, on the Guangdong coast.",
+      consequence: "The Song reign, opened in 960, ended, and a foreign dynasty held all of China for the first time.",
     },
     secondary: {
-      cause: "Kublai Khan led the Mongol effort to master the Southern Song. By 1279 that effort had reached a fleet the dynasty still kept at Yamen. One page describes an embassy rebuffed and a push along a great river before the sea fight. The other follows a court in flight towards a last naval stand. Those paths are not the same story. Both place the battle inside his unfinished conquest of Song China.",
-      what: "On 19 March 1279 a Mongol fleet beat a Song fleet at the Battle of Yamen and thereby finished the conquest of China. The fight was at sea, a naval action in the longer account, which also offers the name Yashan and a site in the south of the country. The shorter account does not repeat that second name. Day, place-name Yamen, Mongol victory, and the end of Song rule at sea are what the two accounts both print.",
-      consequence: "Song government ceased with the lost battle. Kublai Khan’s Mongol power was left holding China, which one page calls the start of his rule over the whole of the country proper. Another page says the victory completed a conquest he had already been driving against the Southern Song. The shared outcome is the end of the Song and Mongol possession of China under Kublai.",
+      cause: "Jurchen conquerors overran the northern provinces in 1127, founded the Jin, and drove a remnant court south. Steppe expansion under Genghis renewed the danger early in the thirteenth century. In 1276 Lin’an was abandoned and Emperor Gong was left behind to be taken. Wen Tianxiang’s capture in Haifeng County two years later stripped away the nearby land forces.",
+      what: "Zhang Hongfan brought a Yuan squadron into the anchorage, and Li Heng, fresh from Guangzhou, reinforced him. Zhang Shijie refused counsel to seize the bay mouth and preserve a westward escape. He burned palaces, houses, and forts ashore so crews could not slip off and desert.",
+      consequence: "Yuan seamen finished the conquest of the south. A last prince drowned during the fight, perhaps flung into the water by a despairing courtier, and whatever resistance remained was quickly stamped out.",
     },
     university: {
-      cause: "The Mongol advance into Song China had a named leader, Kublai Khan, the ruler these pages attach to the final years. The Southern Song was the surviving half of an older dynasty, pressed from outside until only a fleet and a fugitive court remained. One narrative pauses on a rejected peace mission and on river access won before the last campaign. The other begins nearer the end, with the capital already abandoned and resistance gathered afloat. Neither version is used for a count of ships. The cause worth keeping is political and military at once: his conquest was incomplete until the Song fleet at Yamen was dealt with, and 1279 was the year that meeting came.",
-      what: "Yamen was a battle of fleets on 19 March 1279. Mongol ships defeated Song ships, which is the whole of the shorter account. The longer narrative also calls the place Yashan, puts it in the south of China, and adds chained ships and a blocked bay. No captain’s personal courage is asserted, because the two pages do not name the same officer in words that match. Kublai is the ruler of the winning side, not a man described as standing on a deck. The course both pages allow is a Mongol naval victory at Yamen on that March day, completing the conquest.",
-      consequence: "With the Song fleet beaten, the dynasty’s reign was over and the conquest of China was complete. One account treats 19 March 1279 as the moment Kublai Khan’s rule over China proper began. The other has been narrating his pressure on the Southern Song and lets the same dated victory close that story. What remains is stark. The Song state that had outlived northern defeat was finished at Yamen, and Kublai’s Mongols held the country.",
+      cause: "Three centuries of Song government, begun in the tenth century, had always shared East Asia with northern rivals. Loss of the north to Jurchen newcomers relocated the bureaucracy rather than extinguishing it. Mongol state-building under the grandson who took the title of Great Khan turned that southern refuge into a problem of ships, grain, and loyalist children, not of inland capitals alone. By the late 1270s the loyalist cause was a court afloat, stripped of an army on land.",
+      what: "Memory of the final hour still splits. A moral strand centres on a boy sovereign lost in the sea, with the grim possibility that an official cast him overboard in despair. An operational strand stresses choices inside the anchorage: refusal to hold an exit, and deliberate firing of shore buildings to block flight. Those decisions made the encounter a last stand rather than a fighting withdrawal. The anchorage is the town of Yamen, in Xinhui County, Jiangmen.",
+      consequence: "Once the warships were gone, the conquest of China was complete, and the country lay entirely in foreign hands, a novelty in its imperial past. The Yuan regime inherited more than a coastal skirmish. It inherited a tradition whose last defenders had preferred annihilation to escape. Later remembrance fastened on the drowning as the true dynastic end, while the military fact was destruction of Song sea power.",
     },
   },
   sources: [
@@ -130,11 +124,12 @@ export const yamen1279: EraEvent = {
       url: "https://en.wikipedia.org/wiki/Battle_of_Yamen",
       publisher: "Wikipedia",
     },
-    {
-      url: "https://en.wikipedia.org/wiki/Kublai_Khan",
-      publisher: "Wikipedia",
-    },
   ],
+  story: {
+    cause: "Riders from the north were finishing their takeover of the south.",
+    what: "Ships of the old court lost a fight on the water.",
+    consequence: "The old court vanished. One northern ruler now held the whole land.",
+  },
 };
 
 export const alpArslan: EraFigure = {
@@ -274,6 +269,11 @@ export const legnano1176: EraEvent = {
       publisher: "Wikipedia",
     },
   ],
+  story: {
+    cause: "A far-off crowned boss squeezed proud towns. Those towns joined together against him.",
+    what: "One spring morning the townsfolk beat his soldiers beside a small market.",
+    consequence: "He asked for a truce. Years later a treaty let the towns keep their freedoms.",
+  },
 };
 
 export const frederickBarbarossa: EraFigure = {
@@ -317,23 +317,23 @@ export const lasNavas1212: EraEvent = {
   fronts: ["iberia"],
   countries: ["Castile", "Almohads"],
   figures: ["alfonso_viii"],
-  note: "The month used here is July 1212. Two long accounts date the battle 16 July. Shorter notices give that July or the year 1212 alone. One list of allies names Leon, Castile, Navarre, and Aragon. Another speaks of French, Spanish, and Portuguese crusaders. One account also calls the fight Al-Uqab and places it near Santa Elena.",
+  note: "The life of Alfonso VIII dates a coalition victory over the Almohads at Las Navas de Tolosa to 1212, and calls Eleanor a daughter of Henry I of England. The battle notice dates the fight to 16 July 1212 near Santa Elena in Jaén, names Peter II, Sancho VII and Muhammad al-Nasir, records the fall of Úbeda and Baeza, and sets strengths from 12,000–14,000 against 22,000–30,000 beside a claim of many hundreds of thousands.",
   mapNote: "In June 1212 Alfonso VIII’s army left Toledo, passed Malagón, and in July fought at Las Navas de Tolosa.",
   levels: {
     primary: {
-      cause: "Alfonso VIII, king of Castile, had been fighting the Almohads, and in 1212 he led a Christian coalition against them.",
-      what: "In July 1212 that coalition defeated the Almohad army at Las Navas de Tolosa.",
-      consequence: "The victory broke Almohad power in Spain and stands as a turning point in the Reconquista.",
+      cause: "Alfonso VIII of Castile had been fighting the Almohads, and in 1212 he led a coalition of Christian kings against them.",
+      what: "That coalition defeated the Almohad army at Las Navas de Tolosa in Andalusia.",
+      consequence: "The victory broke Almohad power in Spain and shifted the balance of the Reconquista.",
     },
     secondary: {
-      cause: "Alfonso VIII was king of Castile, and the Almohads were the Muslim dynasty he faced in the south of Spain, a power that had spread from the Maghreb. In 1212 he forged a coalition with other Christian kings and brought that host against them. Men from outside the Spanish kingdoms joined the effort, though the notices do not agree which realms sent contingents. No roster is repeated for that reason. The cause these accounts share is his decision to fight the Almohads at the head of a Christian coalition, and their stand at Las Navas de Tolosa.",
-      what: "The battle was fought in July 1212 at Las Navas de Tolosa. Alfonso’s coalition defeated the Almohad army. One life of him calls it an important victory against the Almohads and does not name the month. A history of that dynasty dates a devastating defeat to 1212 and speaks of a Christian coalition drawn from several Iberian kingdoms. A survey of the crusades says the Muslims were beaten in July 1212. The shared event is his victory over the Almohads at Las Navas de Tolosa in that July.",
-      consequence: "The Almohad host was shattered. One account says the defeat left their eclipse only a matter of time, and that they fell back toward their Maghreb provinces. Another says the battle broke their power and opened Christian supremacy in the peninsula. A crusade history calls the result the turning point of the Reconquista. Those endings are not the same speed. What they share is a blow from which Almohad strength in Spain did not return to its old height.",
+      cause: "Alfonso, king of Castile from 1158 and called the Noble, took personal charge of his realm as a boy-king grown and spent years against both Muslim powers and rival Christian crowns before he chose alliance.",
+      what: "In mid-July the host he forged met Muhammad al-Nasir near Santa Elena, in Jaén. Peter II of Aragon and Sancho VII of Navarre rode with him, with military orders and Portuguese help, and volunteers from León.",
+      consequence: "The caliphal army broke and left the field to the coalition. Úbeda and Baeza fell soon afterwards, and the Almohad hold on Andalusia began to come apart under that defeat.",
     },
     university: {
-      cause: "Alfonso VIII is the Castilian king these pages put at the centre of the campaign. The Almohads, already masters of Muslim Spain, were the enemy of his reign. By 1212 he had drawn other Christian kings into a joint effort. The composition of that effort is unstable in the sources. One page names Leon, Castile, Navarre, and Aragon. Another speaks of French, Spanish, and Portuguese crusaders, and a life of the king says only that he forged a coalition with the Christian kings. Because the rolls disagree, only the coalition is kept and the roster is dropped. The cause worth keeping is his choice, as king of Castile, to lead a Christian host against the Almohads.",
-      what: "July 1212 is the date that survives comparison. Shorter notices give that July or the year alone, and they do not offer a rival month. The place-name they share is Las Navas de Tolosa. An Arabic title and a village name belong to the long battle narrative and are not required by the lives of the king or of the dynasty. No strength in thousands is used. The action the accounts support is a pitched battle in July 1212, won by the Christian coalition under Alfonso, with the Almohad army driven from the field.",
-      consequence: "Defeat cost the Almohads their position as the dominant Muslim power in Spain. A history of the dynasty calls the blow devastating and says their eclipse was thereafter only a matter of time, with a retreat toward the Maghreb. A life of Alfonso says the battle broke their power. A wider survey of crusading calls the same victory the turning point of the Reconquista and writes of Muslim dominance in the peninsula as broken. Those sentences are not identical in speed or in geography, and later holdouts are not inventoried. The result the pages can bear together is narrower: Almohad power in Spain was broken at Las Navas de Tolosa in July 1212.",
+      cause: "Las Navas is less a single king’s raid than a rare alignment of peninsular crowns. Alfonso VIII, son of Sancho III, king from 1158 and in personal control from 1166, had begun by opposing fellow Christian rulers as well as the Almohads, and the victory of 1212 required him to reverse that habit and forge a coalition. The allied pieces were Aragon under Peter II, Navarre under Sancho VII, Portugal, the Temple, Calatrava and Santiago, and Leonese volunteers who came without making León a formal belligerent. Marriage to Eleanor, sometimes called a daughter of Henry I of England, belongs to the diplomatic setting of the reign and is not a cause of the battle. The cause was the decision to fight Muhammad al-Nasir together.",
+      what: "The fight fell on 16 July, near Santa Elena in Jaén, and it was a Christian victory in the Reconquista. Scale is where precision fails. One band of figures runs from 12,000 to 14,000 on the coalition side against 22,000 to 30,000 Almohads. Another phrase speaks of many hundreds of thousands, which cannot be reconciled with the lower band and should be read as epic inflation. Losses are softer still: about 2,000 in the coalition against a very high Almohad toll, sometimes set near 20,000. Naming Alvira-Cabrer’s range beside that inflated phrase is enough to show that the size of the armies is a research problem, not a known quantity. The identity of the commanders is not.",
+      consequence: "The immediate territorial result was the fall of Úbeda and Baeza. The broader political result was an important victory that later memory treats as a turning of the Reconquista. Both can be true without a common casualty table. The Almohad caliphate did not vanish on the day, but a coalition field army had beaten it in Andalusia and opened named towns. The mid-July date, the Jaén site and the town-falls belong with the battle, and the coalition itself is the agreed core. Everything about headcount remains a debate among figures that refuse to harmonise.",
     },
   },
   sources: [
@@ -342,18 +342,15 @@ export const lasNavas1212: EraEvent = {
       publisher: "Encyclopedia.com",
     },
     {
-      url: "https://www.encyclopedia.com/history/modern-europe/spanish-and-portuguese-history/almohads",
-      publisher: "Encyclopedia.com",
-    },
-    {
-      url: "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/crusades",
-      publisher: "Encyclopedia.com",
-    },
-    {
       url: "https://en.wikipedia.org/wiki/Battle_of_Las_Navas_de_Tolosa",
       publisher: "Wikipedia",
     },
   ],
+  story: {
+    cause: "A noble Castilian ruler gathered many friends. They faced desert-empire fighters.",
+    what: "Midsummer heat saw those friends crush the desert-empire host.",
+    consequence: "Desert-empire strength in the peninsula snapped. People later called it a great change.",
+  },
 };
 
 export const alfonsoViii: EraFigure = {
@@ -397,22 +394,22 @@ export const ainJalut1260: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["Egypt", "Mongols"],
   figures: ["baybars", "qutuz", "kitbuqa", "hulagu"],
-  note: "One life spells the place Ain Jalut and gives 3 September 1260. A shorter notice writes Ayn Jalut and September 1260 without the day. That notice places the ground near Nazareth. Qutuz is also spelled Kutuz. The Mongol general is Kitbogha in one life and Kitbuqa in the battle narrative. One life says Baybars killed Qutuz with a sword while reporting to him. Another says he arranged the assassination. A short life adds that Baybars later died in Damascus by drinking poison in error.",
+  note: "Hulagu’s life dates a decisive Egyptian victory at Ain Jalut in Palestine on 3 September 1260, over the depleted army left behind after the Great Khan Mangu died. The battle summary names Qutuz and Baybars against Kitbuqa, near Ma’ayan Harod or Ayn Jalut in the Jezreel valley, and records a Mamluk victory with heavy Mongol losses. Cline treats the hosts as roughly equal; Hrbek calls the Mongol force a vastly outnumbered detachment.",
   levels: {
     primary: {
-      cause: "A Mongol army had come through Syria into Palestine, and the Mamluks of Egypt marched to meet it.",
-      what: "On 3 September 1260 the Mamluks, with Baybars among their commanders, defeated that army at Ain Jalut.",
-      consequence: "The Mongol force was repulsed, and its advance through Palestine was halted on that field.",
+      cause: "A Mongol force left in Palestine after Hulagu turned back met the Mamluk army of Egypt near Ain Jalut.",
+      what: "On 3 September 1260 Qutuz and Baybars defeated that force. Kitbuqa commanded the Mongols and did not survive.",
+      consequence: "The Mongols withdrew from the Levant and gave up the lands they had taken there to the Mamluk sultanate.",
     },
     secondary: {
-      cause: "Mongol power under Hulagu had already taken Baghdad and then Syria, reaching the edge of Egypt. News from farther east drew him away, and he left a smaller army in Palestine. The Mamluk sultan Qutuz, also spelled Kutuz, went to fight that force, and Baybars went with him. One page places the ground near Nazareth. Another uses the spring’s name and the valley around it. The shared cause is the reduced Mongol army left in Palestine, and the Egyptian decision to give battle.",
-      what: "Combat fell on 3 September 1260 at Ain Jalut in Palestine. The Mamluks of Egypt defeated the Mongol army that had been left behind. A short notice dates the fight only to September 1260, writes Ayn Jalut, and says the Mamluks repulsed a Mongol army. A life of Baybars has him leading the charge that September, with Qutuz beside him, and records a Mamluk victory. The battle narrative uses 3 September and both spellings of the place. Day, Egyptian victory, and the place-name are what the accounts share.",
-      consequence: "The Mongol army was beaten and fell back. One notice says the Mamluks of Egypt repulsed it. The battle narrative says the Mongols withdrew from the lands they had occupied in the Levant and that the advance paused. A life of Hulagu calls the defeat of the force he had left decisive, and places it in Palestine. Baybars’s later sultanate is a sequel told in his lives, not the result required to name the battle. The outcome in common is a Mamluk victory that halted this Mongol advance.",
+      cause: "Hulagu, grandson of Chinggis Khan and brother of the great khans Mangu and Kublai, had taken Baghdad and then turned towards home when news came that Mangu had died in China. The corps he left behind in Palestine was a depleted one. Egypt’s new Mamluk power marched to meet it in the Jezreel valley, near the spring called Ain Jalut in Arabic and Ma’ayan Harod in Hebrew.",
+      what: "On 3 September 1260, also dated 26 Ramadan 658 in the Islamic calendar, Qutuz and Baybars beat Kitbuqa. Mamluk troops are listed as light cavalry, horse archers, heavy cavalry, infantry and hand cannoneers. The Mongol side is listed as lancers and horse archers, with the emir of Homs, al-Ashraf Musa, among those who gave up. Kitbuqa was executed after the defeat. Losses on his side are called heavy; Mamluk losses are unstated.",
+      consequence: "The Mongol withdrawal from the Levant handed occupied ground to the Mamluk sultanate. Ain Jalut did not destroy Hulagu’s power in Persia. It stopped the drive through Syria and Palestine, and it did so against a detachment, not against the prince who had sacked Baghdad.",
     },
     university: {
-      cause: "The Mongol advance toward Egypt had a named leader, Hulagu, whose armies had taken Baghdad and then the cities of Syria. Before the clash he turned back toward the east, and the force that remained in Palestine was the one the Mamluks chose to fight. Qutuz was the Mamluk sultan, spelled Kutuz in one life, and Baybars was the commander who marched with him. A demand sent ahead to Cairo appears in the long battle narrative and is not required by the shorter lives, so it is not part of the cause given here. Nazareth is an extra placed by one geographical note. The cause the pages will bear together is a reduced Mongol army still in Palestine, and a Mamluk host sent from Egypt to meet it in 1260.",
-      what: "The engagement is the Battle of Ain Jalut, also written Ayn Jalut. A life of Hulagu and the battle narrative both put it on 3 September 1260, in Palestine. A short geographical note gives September 1260 and does not print a day, and it does not propose a different one. The victors are the Mamluks of Egypt. Baybars is named in his own lives as leading troops or leading the charge, and the battle narrative lists him with Qutuz among the commanders. A story that he himself cut down the Mongol general is marked as legend in one life and is omitted. No total of horsemen is shared, so none is stated. The course that remains is a Mamluk victory on that September day, at that place, over the Mongol army left in Palestine.",
-      consequence: "Ain Jalut stopped the Mongol advance that had been running through Syria into Palestine. One notice says the Mamluks repulsed the army. Hulagu’s life calls the defeat of the men he had left behind decisive. The battle narrative adds a withdrawal from the Levant and a pause in expansion farther west, which is a larger claim than a single repulse and is not copied in full. What the wording can bear together is the halt of this particular advance. The killing of Qutuz and Baybars’s seizure of the sultanate followed in the same season, and the lives disagree on the manner, so that sequel is kept for his own record rather than made the result of the field. The result of the battle is the Mamluk victory at Ain Jalut on 3 September 1260.",
+      cause: "Absence is the strategic fact that makes the numbers intelligible. After the fall of Baghdad, Hulagu heard of Mangu’s death and returned towards Persia, leaving a reduced army in Palestine. That is why a later judgement can call the Mongol body at Ain Jalut a detachment, and why a victory over it is not a victory over the whole Ilkhanid host. Cilician Armenia and Georgia are named on the Mongol side of the field, so even the detachment was a coalition. Egypt’s command was Qutuz, with Baybars beside him. The battle therefore pitted a sultanate that had come out to fight against a rearguard of a conquest that had already turned its main strength east.",
+      what: "Arithmetic refuses to settle. One set of figures gives the Mamluks 15,000 to 20,000 and the Mongols 10,000 to 20,000. Cline’s reading is that the two lines were about the same size, each between ten and twenty thousand. Hrbek’s reading is the opposite in spirit: the Mongols were only a detachment and were vastly outnumbered. Adding those judgements would invent a false precision. Troop types are clearer than totals. Mamluk light horse, heavy horse, foot and claimed hand cannon faced Mongol lancers and mounted bows. The hand-cannon claim is a technical note, not the explanation of the rout. Kitbuqa’s execution, and the surrender of al-Ashraf Musa of Homs, show a command that broke, whatever the true head-count.",
+      consequence: "The political result is withdrawal from the Levant and cession of occupied territory to the Mamluks. Hulagu’s later wars, against his cousin Berke of the Golden Horde in the Caucasus in 1262 and 1263, belong to a different front: they show an Ilkhan still able to campaign, and they included a disaster on the ice of the Terek. Ain Jalut’s place in that career is the defeat of the army he did not personally lead, on 3 September 1260, which closed Palestine to the advance that had begun in Iran and Mesopotamia. Heavy Mongol casualties are recorded; they are not given as a numeral that could be set beside the rival strengths.",
     },
   },
   sources: [
@@ -421,18 +418,15 @@ export const ainJalut1260: EraEvent = {
       publisher: "Encyclopedia.com",
     },
     {
-      url: "https://www.encyclopedia.com/politics/dictionaries-thesauruses-pictures-and-press-releases/ayn-jalut",
-      publisher: "Encyclopedia.com",
-    },
-    {
-      url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/baybars-al-zahir",
-      publisher: "Encyclopedia.com",
-    },
-    {
       url: "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut",
       publisher: "Wikipedia",
     },
   ],
+  story: {
+    cause: "Steppe riders had passed neighbouring lands, so river-land fighters set out.",
+    what: "Early in autumn those fighters, including a bold captain, beat the riders.",
+    consequence: "The steppe riders were pushed back. Their push across that land stopped.",
+  },
 };
 
 export const baybars: EraFigure = {
@@ -654,22 +648,22 @@ export const lewes1264: EraEvent = {
   fronts: ["british_isles"],
   countries: ["England"],
   figures: ["simon_de_montfort", "henry_iii"],
-  note: "One notice says the armies met before sunrise and that Montfort was outnumbered. Another says the royal host was about twice his size. A life of the king says he surrendered the day after the battle. Prince Edward is named on the field in the longer accounts and not in the short notice.",
+  note: "S. D. Lloyd places Montfort’s advance before sunrise on 14 May 1264, between the walls of Lewes and the downs, half a mile west of the castle. Outnumbered, Montfort saved the Provisions of Oxford and held a protectorate until his death at Evesham in 1265. The battle summary gives about 10,000 royal troops against about 5,000, royal losses of 2,700, and Prince Edward’s charge from the castle and St Pancras Priory before Henry’s infantry failed on Offham Hill.",
   levels: {
     primary: {
-      cause: "A quarrel over the Provisions of Oxford brought Henry III and Simon de Montfort’s barons to fight at Lewes in Sussex.",
-      what: "On 14 May 1264 Montfort’s smaller army defeated the king’s forces at Lewes and won the field.",
-      consequence: "Henry was taken prisoner, and Montfort held power until he was killed at Evesham in 1265.",
+      cause: "A quarrel over the Provisions of Oxford brought King Henry III and Simon de Montfort’s barons to fight at Lewes in Sussex.",
+      what: "Before sunrise on 14 May 1264 Montfort’s smaller army attacked the royal camp and won a complete victory.",
+      consequence: "Henry’s cause was beaten. Montfort took control of king and government until he was killed at Evesham in 1265.",
     },
     secondary: {
-      cause: "Henry III and a party of barons had disputed how England should be governed. The barons pressed a written reform, the Provisions of Oxford, which the king tried to escape. He laid the quarrel before Louis IX of France, and the French award, the Mise of Amiens, favoured the crown in 1264 and set that reform aside. Simon de Montfort, earl of Leicester, then led the barons into war. By May the royal army lay at Lewes in Sussex, and the earl’s soldiers came against it by a surprise advance.",
-      what: "The armies met on 14 May 1264. Montfort chose the hour and the ground, and his smaller force won a complete victory. Lewes in Sussex is the place given in the short notice and in the longer account of the fight. A life of the earl says the royalist forces were defeated and the king captured that May day. A life of the king says he was defeated and taken prisoner. The shared report is the date, the town, the baronial success, and Henry in the winners’ hands.",
-      consequence: "The victory kept the Oxford provisions alive and put the king under Montfort’s control. One account calls the result a protectorate that lasted until the earl’s death at Evesham in 1265. His own life says the Mise of Lewes answered the French award by placing king and country under him and the barons. The king remained king, but he did not govern freely. The result the accounts share is a captive monarch and a baronial hold that ended when Montfort was killed at Evesham the following year.",
+      cause: "Henry III’s forces lay at Lewes, using the castle and St Pancras Priory as their base, while the barons came on under Simon de Montfort, earl of Leicester. With Montfort were Gilbert de Clare, his sons Henry and Guy, and Hugh le Despenser. The king’s company included Prince Edward, Richard of Cornwall, and the earls and barons still loyal to the crown. The quarrel was the Provisions of Oxford, the programme the barons meant to make the king keep.",
+      what: "In the early hours of 14 May 1264, before sunrise, Montfort advanced and joined battle between the town walls and the slope of the downs, beginning half a mile west of the castle. Edward’s cavalry at first scattered part of the baronial line, then chased that quarry off the field and left his father exposed. Henry had to send infantry up Offham Hill, where the men holding the summit beat them. The king, his son and Richard of Cornwall were all taken.",
+      consequence: "Lloyd judged that the Provisions were saved and that Montfort’s protectorate lasted until his death at Evesham the next year. The fight is remembered as the height of the earl’s career. A royal host of about 10,000 had gone against about 5,000, and about 2,700 of the king’s men fell. Surprise and the misuse of the prince’s success, more than any even match of numbers, explain the day.",
     },
     university: {
-      cause: "The monarch and his baronial opponents were already divided over a scheme of government. That scheme, the Provisions of Oxford, was the reform the opposition meant to keep and the crown meant to be rid of. Judgment was asked of the French king, Louis IX. In 1264 his decision, known as the Mise of Amiens, cancelled the scheme and took the royal part. Simon de Montfort, earl of Leicester, would not let the matter close. He gathered the opposition and turned to arms. Their blow was aimed, in May, at the royal camp already pitched in the Sussex town of Lewes, so the meeting of the armies grew from a broken settlement rather than from a private quarrel invented that morning.",
-      what: "Combat on 14 May 1264 is remembered as the Battle of Lewes. The earl’s men arrived without warning, and he could strike when and where he wished. They were fewer than the soldiers of the crown, yet the decision was theirs and the success was total. The county named with the town is Sussex. A narrative of the monarch says his side was overwhelmed and he became a prisoner. A narrative of the earl dates the same capture to that May morning. No count of men is repeated, because the notices do not print one common total. What the pages allow together is a baronial victory at that town on that day, with Henry a captive.",
-      consequence: "After the field was lost, conduct of the realm passed to the earl. The reform which the French judgment had cancelled was treated as restored. His authority is described as a protectorate in the battle notice, and as a settlement that set him and the barons over king and country in his life. That is not a story of abdication. The monarch kept his title and lost the free exercise of it. The arrangement ran on into 1265 and stopped when the earl was killed at Evesham, where the royal side won the ground back. The consequence the pages can bear is his temporary mastery, ended by that later death.",
+      cause: "S. D. Lloyd’s reading of Lewes is a study in initiative. Montfort, although outnumbered, chose the hour and the ground: the early hours of 14 May 1264, before sunrise, on the approach from the town walls towards the ridge of the South Downs. That is a political as well as a tactical claim. The Provisions of Oxford were a constitutional programme, and a victory at a place and time of the earl’s choosing turned a paper restraint on the king into possession of the king’s person. The Second Barons’ War has two great fields; Lewes is the one that created the protectorate rather than the one that ended it.",
+      what: "The finer tactical narrative does not cancel Lloyd; it explains how an inferior host won. Edward’s charge was locally successful and strategically ruinous, because pursuit carried the best royal cavalry away from Henry. The remaining royal infantry then had to climb Offham Hill into defenders who already held the crest. Capture of Henry III, the prince, Richard of Cornwall, Humphrey de Bohun and Roger Mortimer shows a command group swept up, not a neat truce. Strengths of about 10,000 and about 5,000, with 2,700 royal dead and baronial losses unknown, fit Lloyd’s word outnumbered without proving a formal muster. They are round figures attached to a surprise, and they should stay approximate.",
+      consequence: "Calling Montfort the uncrowned king of England is a judgement on the year that followed, not a title conferred on the hill. What the sources support is a protectorate lasting until Evesham in 1265, during which the earl held king and government because he had won the field and the prisoners. The constitutional stake was the Provisions. Their survival depended on that custody. Once the prisoners were in baronial hands, the military question became whether the royalist side could rebuild in the west before the earl’s coalition, already including Gilbert de Clare, began to split.",
     },
   },
   sources: [
@@ -681,19 +675,12 @@ export const lewes1264: EraEvent = {
       url: "https://en.wikipedia.org/wiki/Battle_of_Lewes",
       publisher: "Wikipedia",
     },
-    {
-      url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/simon-de-montfort",
-      publisher: "Encyclopedia.com",
-    },
-    {
-      url: "https://en.wikipedia.org/wiki/Simon_de_Montfort,_6th_Earl_of_Leicester",
-      publisher: "Wikipedia",
-    },
-    {
-      url: "https://en.wikipedia.org/wiki/Henry_III_of_England",
-      publisher: "Wikipedia",
-    },
   ],
+  story: {
+    cause: "Anger over a written promise drove the ruler and nobles to clash.",
+    what: "On a spring day the noble’s little band beat the ruler’s men.",
+    consequence: "The ruler was seized. The noble ran things, then was slain.",
+  },
 };
 
 export const evesham1265: EraEvent = {
@@ -705,22 +692,22 @@ export const evesham1265: EraEvent = {
   fronts: ["british_isles"],
   countries: ["England"],
   figures: ["simon_de_montfort", "prince_edward"],
-  note: "One notice says Prince Edward escaped from Hereford in May 1265, raised his army in the west, and that the killing was just north of Evesham. The longer article places the town in Worcestershire, calls Edward the future King Edward I, and says resistance lasted until a settlement in 1267. It also says the earl’s body was mutilated.",
+  note: "J. A. Cannon has Edward escape from Hereford in May 1265, raise an army in the west, and intercept Montfort on 4 August just north of Evesham, after the earl had sought Llywelyn in south Wales and hoped to meet his son Simon coming from Kenilworth. He calls the killing no battle. The summary places the town in Worcestershire, gives about 10,000 against about 5,000, nearly 4,000 baronial dead, and records the mutilation of Montfort’s body.",
   levels: {
     primary: {
-      cause: "After Lewes, Simon de Montfort held the king and the government, until Prince Edward escaped in May 1265 and raised a royal army.",
-      what: "On 4 August 1265 that royal army caught Montfort at Evesham, and the earl was killed with many of his men.",
-      consequence: "The baronial force was destroyed, and the advantage Montfort had seized at Lewes passed back to the king’s side.",
+      cause: "After Lewes, Simon de Montfort held the king until Prince Edward escaped and gathered a new royal army in the west.",
+      what: "On 4 August 1265 that army trapped Montfort at Evesham and killed the earl with a great part of his men.",
+      consequence: "The baronial force was destroyed, and the advantage Montfort had seized the year before passed back to the crown.",
     },
     secondary: {
-      cause: "Simon de Montfort’s success at Lewes in May 1264 had put Henry III and the business of government in his hands. The grip failed the next year. Prince Edward, the king’s son, escaped in May 1265 and gathered a royal army. The earl had sought the help of Llywelyn, then marched for Evesham in hope of meeting his own son. A stronger royal host, the one Edward had raised, stood across that hope. What drew the armies together was the prince’s escape and the earl’s attempt to unite his men.",
-      what: "Fighting came on 4 August 1265 at Evesham. The royalists intercepted de Montfort there. The short notice calls the day a butchery and says it was no true battle. The longer article calls the same morning a massacre and records that the earl himself died. Both keep the date, the town, a royal success, and his death. No tally of the slain is used. The course they have in common is Edward’s army destroying the baronial host at Evesham on that August day.",
-      consequence: "Once the earl was dead, the army that had mastered Lewes could not continue as a field force. Royal power, taken from Henry in 1264, was recovered on this ground. The short notice ends with the slaughter and with the close of the hold on government that Lewes had opened. The longer article stresses how completely the baronial ranks were cut down. The political result in common is the ruin of Montfort’s armed cause and the return of the advantage to the crown.",
+      cause: "Victory at Lewes in May 1264 had given Montfort the king and the government. The hold broke when Prince Edward, Henry’s son, escaped from Hereford in May 1265 and raised troops in the west of England. The earl went into south Wales to ally with Llywelyn, then marched for Evesham, hoping to join his son Simon, who was advancing from Kenilworth.",
+      what: "An overwhelming royalist force intercepted him. On 4 August, just north of the town, Montfort and his supporters were butchered. Cannon’s verdict is that it was no battle. The earl was killed, and so were his son Henry de Montfort, Peter de Montfort and Hugh le Despenser. Guy de Montfort and Nicholas de Segrave were taken.",
+      consequence: "Royal victory returned the war’s advantage to Henry III, in whose name Edward had fought, and to the barons who had changed sides or stayed loyal, among them Gilbert de Clare, Humphrey de Bohun, John de Warenne, William de Valence and Roger Mortimer. The kingdom of Gwynedd is listed with the baronial side, which fits the Welsh alliance the earl had just sought. Evesham ended the protectorate that Lewes had created.",
     },
     university: {
-      cause: "The earl of Leicester had, since the Sussex victory of May 1264, been the man who possessed both the monarch and the direction of the realm. He was still trying to keep that hold in the summer of 1265. In May of that year Henry’s son, called Prince Edward, left captivity and collected a force. De Montfort had sought Llywelyn as an ally, then turned towards Evesham, meaning to join the younger Simon. Before that junction could happen, the prince’s soldiers barred the way. The cause the notices will bear is not a fresh quarrel invented that morning. It is the collision between an escaped prince’s new host and an earl still holding the government he had seized at Lewes.",
-      what: "The action is the Battle of Evesham, dated 4 August 1265. Edward’s side won. The earl and those who stood with him were killed, and the language of the pages is the language of a slaughter rather than of an even fight. A short notice says the day was no battle at all. A longer narrative calls it a massacre and records the earl’s death on the field. The royal army that met him was the stronger force, though the notices do not print one common total of men. What stands is the August date, the place, the royal victory, and the death of Simon de Montfort.",
-      consequence: "Evesham undid Lewes. The host that had captured the monarch was cut down, and with the earl’s death his hold on government ended. The short notice closes on the butchery and on the end of the hold on government begun the year before. The longer narrative has the royal side restored in the field by the same killing. Those pictures use different words for one result. The consequence the pages support together is the destruction of Montfort’s army and the recovery, on that field, of the crown’s advantage.",
+      cause: "J. A. Cannon’s sequence is a campaign, not a duel. Custody of Henry after Lewes lasted only until a prison break at Hereford in May 1265. Edward’s new army was raised in the west, so the earl’s answer was a march: south Wales and Llywelyn first, then a junction, never completed, with the younger Simon coming up from Kenilworth. Interception just north of Evesham means the royalists chose the moment when the earl was still separated from that reinforcement. The political content of the march was an alliance with Gwynedd, visible again in the listing of that kingdom beside the baronial host.",
+      what: "Cannon refuses the word battle. His phrase is that there was none, only a butchery of the earl and his supporters by an overwhelming force. The numerical summary is compatible with that harshness and more specific: about 10,000 royal troops against about 5,000, few losses on the winning side, nearly 4,000 dead among the losers. Nearly four thousand dead from a host of about five thousand is annihilation of a political class on the field, not a measured exchange of knights. The mutilation of Montfort’s body, recorded in the picture of the aftermath, carries the killing past the moment of death into a public destruction of the earl’s person.",
+      consequence: "Edward, later Edward I, commanded in his father’s name and thereby rebuilt a royalist party that could include men of the first rank. The defeat did more than kill a rebel earl. It cancelled the arrangement by which one magnate held both king and government. Because the younger Simon never made the junction, the Kenilworth column remained a separate problem, but the head of the cause was gone. Cannon’s slaughter and the figure of nearly 4,000 dead describe the same event at two temperatures: a chronicler’s disgust, and a round total of men who did not leave the ground north of the town.",
     },
   },
   sources: [
@@ -732,15 +719,12 @@ export const evesham1265: EraEvent = {
       url: "https://en.wikipedia.org/wiki/Battle_of_Evesham",
       publisher: "Wikipedia",
     },
-    {
-      url: "https://en.wikipedia.org/wiki/Simon_de_Montfort,_6th_Earl_of_Leicester",
-      publisher: "Wikipedia",
-    },
-    {
-      url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/simon-de-montfort",
-      publisher: "Encyclopedia.com",
-    },
   ],
+  story: {
+    cause: "Following a great win, a noble kept the ruler. The ruler’s boy then slipped free.",
+    what: "Late that summer the boy’s men slew the noble and his followers.",
+    consequence: "The noble’s band was wiped away. Strength returned to the ruler’s people.",
+  },
 };
 
 export const arsuf1191: EraEvent = {
@@ -752,22 +736,22 @@ export const arsuf1191: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["England", "Ayyubid Sultanate"],
   figures: ["richard_i", "saladin"],
-  note: "One notice dates the departure from Acre to 22 August 1191 and puts the field some 12 miles from Jaffa. A life of Richard puts it 30 miles north of Jaffa. The longer battle article says the Hospitallers charged before the rest of the cavalry. The short notice does not name them.",
+  note: "S. D. Lloyd dates the march from Acre to 22 August 1191 and the fight to 7 September on the plain north of Arsuf, some 12 miles from Jaffa, won by a massed cavalry charge. Jill N. Claster calls that meeting the first face-to-face fight between Richard and Saladin. The battle notice adds strengths of 11,200 against 25,000 cavalry and leaves the losses unknown.",
   levels: {
     primary: {
-      cause: "In August 1191 Richard I led the Third Crusade south from Acre towards Jaffa, and Saladin moved to halt that march.",
-      what: "On 7 September 1191, on the plain north of Arsuf, a charge by the crusader cavalry defeated Saladin’s army.",
-      consequence: "Saladin withdrew, and the crusaders resumed their march towards Jaffa after the victory.",
+      cause: "In August 1191 Richard I led the Third Crusade south from Acre towards Jaffa, and Saladin moved to stop the march.",
+      what: "On 7 September, on the plain north of Arsuf, a charge by the crusader cavalry beat Saladin’s army.",
+      consequence: "Saladin drew off, and the crusaders took up the march towards Jaffa again.",
     },
     secondary: {
-      cause: "Richard I had the armies of the Third Crusade on the road from Acre, going south in August 1191 towards the port of Jaffa, from which a later blow at Jerusalem could be made. The column kept to the shore. Saladin’s men harried the march and could not break its close order. He saw that only a pitched fight would stop the advance. The meeting at Arsuf grew from that unfinished coastal march.",
-      what: "The armies met on 7 September 1191 on the plain to the north of Arsuf. Richard’s crusaders and Saladin’s host were both there. The day turned when the massed crusader cavalry charged and forced Saladin to withdraw. The short notice gives the decision to that charge. The longer account also has the cavalry attack breaking his line, after the column had kept its order under harassment. No strength in thousands is copied. What the pages share is the September date, the plain north of Arsuf, Richard’s victory, and Saladin driven off.",
-      consequence: "The march to Jaffa, which the battle had interrupted, was taken up again. One notice says only that the column resumed its road. A longer account says the crusaders then held the central coast, Jaffa among the places in their control. Those endings differ in how firmly the port is said to have been secured. The shared outcome is that Saladin had not halted the advance, and the way towards Jaffa stayed open to Richard’s army.",
+      cause: "Richard left Acre on 22 August, keeping the host close to the shore so that his fleet on the seaward flank could feed it. Saladin’s riders harassed the column but could not break its close order.",
+      what: "On 7 September, some twelve miles from Jaffa, the sultan accepted open battle on the plain north of Arsuf. The massed crusader horse charged and forced him to withdraw. It was the first time Richard and Saladin fought face to face.",
+      consequence: "The coast road stayed in crusader hands, Jaffa included. The advance south resumed after the cavalry charge, and Saladin could not close that plain again before nightfall along the shore.",
     },
     university: {
-      cause: "The crusade Richard I was leading had a port behind it and a port still ahead. Acre was already in crusader hands. Jaffa, down the coast, was the next harbour he wanted before any attempt on Jerusalem. In August 1191 he took the army south along the shore. Saladin shadowed that march and wore at it, yet the formation held. He then accepted open battle as the means of stopping the column. The cause these pages allow is that coastal march from Acre towards Jaffa, and Saladin’s choice to fight rather than let it pass.",
-      what: "Arsuf was fought on 7 September 1191, on open ground north of the town and short of Jaffa. Richard I commanded the crusader side. Saladin commanded the other. The crusaders had been moving in a tight order that harassment had not broken. Victory came by a cavalry charge in mass, which compelled Saladin to give up the field. The short notice stops at that charge and at his withdrawal. The longer narrative likewise records that the charge broke his army. No total of soldiers is used. The course both pages allow is a crusader success on that September day, won by the charge of their horse.",
-      consequence: "The column went on towards Jaffa, which both accounts name as the march’s next port. One page ends on the resumption of that road. The other speaks of the central coast, Jaffa included, passing under crusader control. Saladin’s army had been beaten back. The consequence the pages support is that the advance from Acre continued after Arsuf, with Jaffa still the direction of the march.",
+      cause: "Arsuf is a battle about march discipline on the coastal road of the Third Crusade. S. D. Lloyd’s judgement is that nothing shows Richard I’s tactical sense more clearly than the combination of shore, fleet and tight formation. From 22 August the host moved south from Acre towards Jaffa with the sea protecting one flank and ships carrying supplies, so Saladin could sting the column and still fail to scatter it. The sultan’s decision to risk a general action followed from that failure. Harassment had not stopped the advance. Only a pitched fight might. Jill N. Claster places that fight just north of Arsuf on 7 September, the first time the two commanders met face to face.",
+      what: "The deciding instrument was the mounted charge. Lloyd says the day was won when massed crusader cavalry struck and compelled the sultan to retire. Claster agrees that Muslim horse could not withstand Richard’s knights, and calls the result decisive. Beside Richard stood Hugh III of Burgundy, Guy of Lusignan, Garnier de Nablus, Robert IV of Sablé, Henry II of Champagne, and James of Avesnes, who was killed. Opposite them stand Saladin, Saphadin, al-Afdal, Aladdin of Mosul and Taqi al-Din Umar. Paper strengths, 11,200 all told, of whom 10,000 were infantry and 1,200 heavy cavalry, against 25,000 cavalry, are precise enough to quote and not precise enough to trust. Casualties are simply unknown.",
+      consequence: "Tactically, a withdrawal by the sultan left the coast road open. Crusaders took control of the central coast of Palestine, Jaffa included, and Lloyd records that the march to Jaffa resumed. Strategically, Arsuf did not restore Jerusalem and did not destroy the Ayyubid field army. It showed that a crusader column under tight orders, fed from the sea, could cross the plain in the face of a larger mounted enemy and still arrive. Distance is itself slightly unstable: Lloyd’s twelve miles from Jaffa is a rough estimate, not a surveyed line. The political meaning is stable. After 7 September 1191 the Third Crusade was moving again.",
     },
   },
   sources: [
@@ -780,6 +764,11 @@ export const arsuf1191: EraEvent = {
       publisher: "Wikipedia",
     },
   ],
+  story: {
+    cause: "A bold king walked his host down the coast. An enemy sultan tried to block the road.",
+    what: "On a sandy flat, horsemen suddenly rushed and beat the sultan’s soldiers.",
+    consequence: "The sultan pulled away. The coastal walk started again towards the port.",
+  },
 };
 
 export const simonDeMontfort: EraFigure = {
@@ -907,22 +896,22 @@ export const tinchebray1106: EraEvent = {
   fronts: ["france_and_low_countries"],
   countries: ["England", "Normandy"],
   figures: ["henry_i_england", "robert_curthose"],
-  note: "One account spells the place Tinchebrai, near Vire, and says the fight lasted barely an hour because Henry had a great advantage in numbers. It lists later prisons at Wareham, Devizes, Bristol, and Cardiff. The other spells Tinchebray, names Robert Curthose, and says he was held at Devizes and then in Wales until his death at Cardiff in 1134. Bayeux, Caen, and an investiture dispute appear only in that longer account.",
+  note: "S. D. Lloyd dates the fight to 28 September 1106 near Vire, says it lasted barely an hour because Henry had immense numerical superiority, and lists Robert’s later prisons as Wareham, Devizes, Bristol and Cardiff. The battle notice agrees the day, names Robert Curthose, and gives paper totals near 6,700 a side, with 400 noblemen captured and a much smaller tally of dead, so the claim of immense superiority is not settled by the figures.",
   levels: {
     primary: {
-      cause: "Henry I and his elder brother, Robert of Normandy, had disputed England and Normandy since William II died in 1100.",
-      what: "On 28 September 1106, while Henry was besieging the castle, his army defeated Robert at Tinchebray in Normandy and captured him.",
-      consequence: "Robert was imprisoned in England, and Henry’s victory left him in control of Normandy.",
+      cause: "Henry I and Robert of Normandy had long disputed who should hold England and the duchy.",
+      what: "On 28 September 1106, while Henry besieged Tinchebray castle, his men beat Robert’s army and took the duke prisoner.",
+      consequence: "Robert was carried to England as a captive, and the victory left Normandy under Henry.",
     },
     secondary: {
-      cause: "From 1100, when William II died, the two brothers quarrelled over who should hold England and who should hold Normandy. Henry I was king in England. Robert, the elder, was duke in Normandy. In 1106 Henry set out to end that quarrel by force, and he opened the campaign by laying siege to a castle at Tinchebray.",
-      what: "Robert chose to fight rather than wait. On 28 September 1106 the armies met at Tinchebray, also written Tinchebrai, in Normandy. Henry’s side won. Robert was taken. One page calls him Robert of Normandy, and another Robert Curthose. The day, the Norman place, the elder brother, and his capture are the points both pages print.",
-      consequence: "The captured duke was carried to England and kept in prison. With Robert no longer free to rule, Henry completed his hold on Normandy and joined it to the kingdom he already had. The succession quarrel that had run since 1100 was settled by that imprisonment and by Henry’s control of the duchy.",
+      cause: "Contention dated from 1100, when William II Rufus died. In 1106 the younger brother chose battle over another truce and invested the castle near Vire, in the south-west of the duchy.",
+      what: "Robert risked an engagement despite marked inferiority. The fighting lasted barely an hour. His host was destroyed on the spot, and he was taken alive before he could fall back on a second position.",
+      consequence: "The prisoner passed through Wareham, Devizes and Bristol, and ended at Cardiff. He never returned to rule. With the duke removed, the duchy was conquered and the succession quarrel closed.",
     },
     university: {
-      cause: "The quarrel is a succession dispute between Henry I and his elder brother after the death of William II in 1100. Henry held the English crown. Robert held Normandy, and the pages call him both Robert of Normandy and Robert Curthose. Henry invaded the duchy to settle the dispute. The fight grew out of a siege: he was investing a castle at the Norman town, and Robert came up to challenge him. No other motive is required by the two accounts.",
-      what: "The action fell on 28 September 1106 at that town in Normandy. One account spells it Tinchebrai, and the other Tinchebray, noting Tinchebrai as an alternative. Henry’s army defeated Robert’s. Robert was captured on the field. A claim that the fighting lasted barely an hour, and a claim of vast numerical superiority, sit in a single account and are not used here. The course both accounts allow is a dated Norman battle, a victory for Henry, and the capture of his elder brother.",
-      consequence: "Robert was imprisoned in England, so the duchy no longer had its duke at large. Henry’s victory is described as completing his conquest of Normandy and as leaving the duchy in his control. The political issue between the brothers, open since 1100, closed with that result. Later castles of confinement, a death in 1134, and a son’s later claim are each told on one side only. What the pages share is imprisonment in England and Henry in possession of Normandy.",
+      cause: "Tinchebray, also spelled Tinchebrai or Tenchebrai, ended a fraternal contest that had run since Rufus died in 1100. S. D. Lloyd treats Henry’s decision in 1106 as a deliberate settlement of the English and Norman inheritances, sought by siege of a castle near Vire rather than by negotiation. The duke’s choice to accept battle is called rash precisely because the besieger was thought to hold a great advantage in manpower. Other reckonings, however, give paper totals near 6,700 on each side, Henry’s figure swollen by 2,400 cavalry and 1,000 Bretons. Immense superiority and near parity cannot both be literal. The political motive is safer than either headcount: one brother meant to finish the dual succession by force.",
+      what: "The engagement of 28 September was short. Lloyd says barely an hour, which fits a fight decided by the first shock rather than by a grinding attrition. Named on the ducal side are Robert Curthose, William of Mortain, Robert of Bellême and Edgar Atheling, the last three all recorded as prisoners with their duke. On Henry’s side stood Ranulf of Bayeux, Robert de Beaumont, count of Meulan, William de Warenne, Elias of Maine, Alan IV of Brittany, William of Évreux, Ralph of Tosny, Robert of Montfort and Robert of Grandmesnil. That roll is a map of who had already chosen the English king. Casualty lines, 400 noblemen taken, 250 to 300 infantry and 60 knights dead, and a royal claim of two knights lost, show how unstable the butcher’s bill remains.",
+      consequence: "Captivity, not a battlefield death, was the instrument of settlement. Lloyd traces the duke through Wareham, Devizes, Bristol and finally Cardiff, a life sentence that removed the alternative claimant without creating a martyr in the field. Normandy was conquered by England. Later arguments about investiture, Bayeux or Caen are not required to see the outcome. After 28 September 1106 the duchy and the kingdom sat under one brother, and the other brother was a prisoner. The hour at Tinchebray did the work that years of contention had not.",
     },
   },
   sources: [
@@ -935,6 +924,11 @@ export const tinchebray1106: EraEvent = {
       publisher: "Wikipedia",
     },
   ],
+  story: {
+    cause: "Two royal brothers quarrelled over two lands. A third brother had already died.",
+    what: "During a stone-fort blockade, one brother’s fighters won and seized the other.",
+    consequence: "The loser stayed locked away across the water. The winner ruled both lands.",
+  },
 };
 
 export const standard1138: EraEvent = {
@@ -946,23 +940,23 @@ export const standard1138: EraEvent = {
   fronts: ["british_isles"],
   countries: ["England", "Scotland"],
   figures: ["david_i_scotland", "thurstan_of_york"],
-  note: "One account places Cowton Moor south of Darlington and says the English force was under Thurstan and Raoul, bishop of Durham, that the saints’ banners included St Cuthbert, and that the fight was not decisive because David kept the northern counties until his death at Carlisle in 1153. The other places the moor near Northallerton, names William of Aumale as the English commander on the day, and says Thurstan raised the army by preaching. It also calls the fight the Battle of Northallerton.",
+  note: "J. A. Cannon places the fight on 22 August 1138 at Cowton Moor, south of Darlington, under Thurstan and Raoul, bishop of Durham, with banners of St Cuthbert, St Peter, St John and St Wilfrid. He calls it indecisive because David kept the northern counties until his death at Carlisle in 1153. The battle notice agrees the day and the moor, adds Northallerton and William of Aumale, and gives about 10,000 English against about 16,000 Scots.",
   mapNote: "Cowton Moor in Yorkshire is the ground named for the fight. One account places that moor south of Darlington, and another near Northallerton.",
   levels: {
     primary: {
-      cause: "While Stephen and Matilda contested England, David I of Scotland led an army into Yorkshire against the English.",
-      what: "On 22 August 1138 an English force defeated David’s Scots at Cowton Moor, in the fight called the Battle of the Standard.",
-      consequence: "The Scottish army was beaten. Banners of York, Beverley, and Ripon, raised over the English line, gave the battle its name.",
+      cause: "While Stephen and Matilda fought over England, David I of Scotland led an army into Yorkshire.",
+      what: "On 22 August 1138 an English force beat David’s Scots on Cowton Moor, in the fight called the Battle of the Standard.",
+      consequence: "The Scottish attack failed on the field. Banners carried over the English line gave the day its name.",
     },
     secondary: {
-      cause: "England was divided by the struggle of King Stephen and the Empress Matilda, and David I of Scotland used that division to come south. He brought a Scottish army into Yorkshire. An English force gathered to meet him, with Thurstan, archbishop of York, deeply involved in raising it. The campaign was a northern intervention in a civil war, not a raid without a political aim.",
-      what: "The armies met on 22 August 1138 at Cowton Moor in Yorkshire. The English force defeated the Scots under David. One page situates the moor near Northallerton, and another south of Darlington, so the shared ground is Cowton Moor itself. The English line was marked by consecrated banners of York, Beverley, and Ripon, which is why the day is called the Battle of the Standard.",
-      consequence: "David’s army lost the field. The name of the battle preserves those banners rather than a town. He remained a king with business in the north of England after the defeat, but the accounts do not agree how far that business still reached, and that disagreement is left aside. The shared result is a Scottish defeat on that August day at Cowton Moor.",
+      cause: "The border was still unsettled, and David wanted Northumbria and Cumbria. England’s civil war gave him a season of raids, which ended in a foray into the north of Yorkshire.",
+      what: "Thurstan, archbishop of York, and Raoul, bishop of Durham, met him on 22 August at Cowton Moor, south of Darlington. The line stood under the banners of St Cuthbert, St Peter of York, St John of Beverley and St Wilfrid of Ripon.",
+      consequence: "The saints’ side won the ground, yet David kept the northern counties and was living at Carlisle when he died in 1153. A tactical success did not redraw the border.",
     },
     university: {
-      cause: "The setting both narratives give is the English succession quarrel between Stephen and Matilda. David I, king of Scotland, intervened from the north and brought his army into Yorkshire. Thurstan, archbishop of York, is the churchman tied to the English response, whether as the man under whom a local force is said to have served or as the archbishop who laboured to raise it. A bishop of Durham and a named baron appear in single accounts and are not treated as joint commanders here. The cause worth keeping is David’s intervention in that civil war, met by an English force associated with the archbishop.",
-      what: "Fighting came on 22 August 1138. Both pages call the ground Cowton Moor and place it in Yorkshire. They do not share the nearest town: one says south of Darlington, and the other near Northallerton. The English defeated David’s Scottish army. Over the English position flew banners linked to York, Beverley, and Ripon, and both pages derive the name Battle of the Standard from those banners. A further saint’s banner, and the alternative title Battle of Northallerton, are each in one page only. The course that remains is a dated English victory on Cowton Moor over the king of Scotland.",
-      consequence: "The Scots were repelled. The standard of banners is the memorial the name itself keeps. What David did in the north afterwards is told differently: one page says the encounter was not decisive and that he retained the northern counties, while another says he enlarged his power in Northern England in spite of the defeat. Those sequels are not the same sentence. The consequence the pages can bear together is the defeat of his army at Cowton Moor on 22 August 1138, under the name given by the banners.",
+      cause: "The Standard is a battle of the Anarchy only in the sense that Stephen’s quarrel with Matilda opened the door. J. A. Cannon’s point is older than that civil war: the Anglo-Scottish border was not a fixed line, and David I meant to take Northumbria and Cumbria while the southern kingdom was busy. A season of border campaigning, not a single decision in London, produced the August foray. The English response was local and ecclesiastical as much as royal. Thurstan of York raised the district, and the bishop of Durham stood with him. William of Aumale is also named as the commander on the day, so pulpit and baronage both have a claim on the leadership.",
+      what: "Place-names diverge without becoming a real disagreement about the field. Cannon sites Cowton Moor south of Darlington. Another siting puts the same moor near Northallerton and allows the alternative name Battle of Northallerton. Same moor, two neighbouring markers. The English fought under St Cuthbert, St Peter of York, St John of Beverley and St Wilfrid of Ripon, which is why the engagement is the Standard rather than a village fight. Round figures, about 10,000 against about 16,000, and losses described as light against 10,000 to 12,000 Scots, are too round to be a muster roll. They do support a picture of a smaller local array beating a larger invading column.",
+      consequence: "Cannon refuses to treat the saints’ victory as a political finish. David retained the northern counties and died at Carlisle in 1153, still in possession. That is the important correction to a simple win-loss line. The host from Scotland was stopped in Yorkshire, and the banners became the memory of the day, but the border David had come to move stayed moved. Military defeat and territorial concession ran in opposite directions, which is why the battle can be both a famous English success and an inconclusive passage in the making of the northern frontier.",
     },
   },
   sources: [
@@ -975,6 +969,11 @@ export const standard1138: EraEvent = {
       publisher: "Wikipedia",
     },
   ],
+  story: {
+    cause: "Two cousins fought for a crown. A northern king marched south.",
+    what: "Local fighters beat the northern men on open grassland.",
+    consequence: "The northern march failed. Church flags above the winners gave the clash its title.",
+  },
 };
 
 export const benevento1266: EraEvent = {
@@ -986,22 +985,22 @@ export const benevento1266: EraEvent = {
   fronts: ["italy"],
   countries: ["Anjou", "Kingdom of Sicily"],
   figures: ["charles_of_anjou", "manfred_of_sicily"],
-  note: "One page says Manfred had ruled as king of Sicily and Naples from 1258, and that Charles established Angevin rule after the victory. Another calls Manfred the last Hohenstaufen king and says the defeat ended that dynasty’s rule in Italy. A papal life dates the slaying 26 February and says Clement had financed Charles’s expedition. The crowning in 1266 is told as a reward before the battle is named, so it is not described here as a result of the day.",
+  note: "The battle summary dates a decisive Guelph victory on 26 February 1266 by the river Calore near Benevento, with Manfred killed. It gives Charles 12,000 men and Manfred 13,500 to 14,000, and says only 600 of 3,600 armoured cavalry escaped while the Saracen corps was destroyed. Clement IV’s life says a bull of 4 November 1265 confirmed Charles in Sicily, that the pope financed the expedition, and that Manfred was slain on 26 February 1266. The coronation at St Peter’s is placed in 1266 and is not told as a result of that day.",
   levels: {
     primary: {
-      cause: "Charles of Anjou, brother of Louis IX, brought an army against Manfred, king of Sicily, for that kingdom.",
-      what: "On 26 February 1266 Charles’s army defeated Manfred at Benevento, and Manfred was killed on the field.",
-      consequence: "Manfred’s death left the kingdom to Charles, and Angevin rule began in Naples and Sicily.",
+      cause: "Charles of Anjou, brother of Louis IX, marched with papal support to take the Kingdom of Sicily from Manfred.",
+      what: "On 26 February 1266 Charles’s army defeated Manfred beside Benevento, and Manfred was killed on the field.",
+      consequence: "The Hohenstaufen host was broken, and Charles’s claim to Sicily was made good by that Guelph victory.",
     },
     secondary: {
-      cause: "The papacy backed Charles of Anjou, count of Anjou and brother of Louis IX of France, against Manfred in the kingdom of Sicily. Manfred had been king there from 1258. Charles came into southern Italy with an army to take that crown from him. The quarrel was over who would rule Sicily and Naples, with Rome supporting the French prince.",
-      what: "The armies met at Benevento on 26 February 1266. Charles’s men defeated Manfred’s. Manfred was killed. One account says he was slain that February day. Another says Charles’s army defeated and killed him at Benevento in 1266. The place, the year, the victor, and the death of the Sicilian king are shared, and the February day is in more than one of the pages.",
-      consequence: "With Manfred dead, Charles was left king of Sicily, a title dated from 1266. Angevin rule was established in Naples and Sicily. The kingdom he had come to win passed to him by that victory and by the death of the king who had held it since 1258.",
+      cause: "Pope Clement IV, elected in 1265, backed Charles, the brother of Louis IX, against Manfred and the house of Hohenstaufen. A bull of 4 November 1265 confirmed Charles in the Kingdom of Sicily, and the pope helped to pay for the expedition. Cardinals crowned the Angevin at St Peter’s during 1266. The armies then met by the river Calore, near Benevento, on 26 February.",
+      what: "Charles brought a Guelph and Capetian army and won a decisive victory. Manfred, leading the Ghibelline and Hohenstaufen side, was killed. German mercenary horse, Italo-Norman knights, Italian hired cavalry and Saracen archers had made up much of his host. The Saracen corps was wiped out. Charles’s own lieutenants included Hugh of Mirepoix and Philip of Montfort.",
+      consequence: "Manfred’s death left the Sicilian war in Angevin hands. The partnership with Clement did not stay warm: the pope later blamed Charles for rapacity, greed and cruelty towards his new subjects, and for failing the promises of his coronation. In 1268 Conradin, son of Conrad IV, invaded to revive the Hohenstaufen claim and was defeated, captured and executed.",
     },
     university: {
-      cause: "Charles of Anjou is the French prince these pages set against Manfred, king of Sicily and Naples since 1258. Charles was count of Anjou and brother of Louis IX. Papal policy stands behind his expedition: one account has a pope offer him the crown, and another has Clement finance the campaign and confirm him in the kingdom. He entered the south to fight Manfred for that realm. The cause the pages share is not a private feud. It is a backed invasion aimed at the Sicilian king.",
-      what: "Benevento is the battle, fought on 26 February 1266. Charles’s army defeated Manfred there, and Manfred was killed. Wording differs between slain, killed, and a defeat in which he died, but not the outcome or the place. A river beside the town, a grandson’s rival claim, and the label Hohenstaufen are each developed on a single page and are not required for the course of the day. What stands is a February victory at Benevento for Charles, and the death of Manfred.",
-      consequence: "Charles became king of Sicily, the reign dated 1266 to 1285, and Angevin rule took hold in Naples and Sicily. Manfred’s kingship, begun in 1258, ended on the field. One page treats the victory as the start of that Angevin hold. Another ties his death directly to Charles’s assumption of the Sicilian crown. A coronation told in the same year, but placed before the fighting in one notice, is not used as the day’s result. The shared consequence is Manfred dead and Charles king in the realm they had fought over.",
+      cause: "Clement’s pontificate, from 5 February 1265 to 29 November 1268, is the diplomatic frame. Guy Fulcodi, the lawyer who became Clement, had served the counts of Toulouse and Louis IX before he rose through Le Puy and Narbonne to the papacy, elected at Perugia in his absence. His Italian policy was an alliance with France against the Hohenstaufen. The bull of 4 November 1265 did not merely bless Charles; it confirmed him in Sicily, and papal money helped to move the army. The coronation in St Peter’s in 1266, performed by cardinals the pope had appointed, belongs to that promotion. It is narrated before the battle and should not be rewritten as a reward granted on the evening of 26 February.",
+      what: "The order of battle is unusually numerical, and the totals only roughly match their parts. Charles is given 12,000: 600 knights, 2,400 men-at-arms and mounted sergeants, 600 crossbowmen and 8,400 infantry. Manfred is given 13,500 to 14,000: about 1,200 German mercenary horse, 1,000 to 1,400 Italo-Norman horse, 1,000 Italian mercenary horsemen, 300 to 400 Saracen light cavalry and 10,000 Saracen archers. Adding the cavalry lines produces the 3,600 armoured horse of whom only 600 escaped death or capture. The Saracen corps is described as annihilated. Charles’s losses are called unknown but comparatively light. Those figures are a single compilation, not two independent musters, and the escaped 600 is the clearest measure of a cavalry disaster.",
+      consequence: "A Guelph victory on the Calore removed Manfred and, for a moment, the reigning Hohenstaufen alternative in the south. It did not make Charles a comfortable papal client. Clement rebuked him for greed and cruelty and for breaking the coronation agreement, which shows the pope financing a conqueror he soon feared. Nor was the dynasty finished in one afternoon. Conradin’s invasion, urged on Ghibellines in Lombardy and Sicily, ended only when Charles defeated and captured him in 1268 and the reprisals closed with Conradin’s execution. Benevento is the day Manfred died; the Angevin settlement was still being enforced, and still being quarrelled over, two years later.",
     },
   },
   sources: [
@@ -1013,11 +1012,12 @@ export const benevento1266: EraEvent = {
       url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/clement-iv-pope",
       publisher: "Encyclopedia.com",
     },
-    {
-      url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/italy-catholic-church",
-      publisher: "Encyclopedia.com",
-    },
   ],
+  story: {
+    cause: "A grown sibling set out to seize a southern crown.",
+    what: "His fighters beat the rival ruler beside the town. The rival died there.",
+    consequence: "The winner kept the southern crown. His family stayed in charge.",
+  },
 };
 
 export const henryIEngland: EraFigure = {
@@ -1185,22 +1185,22 @@ export const clermont1095: EraEvent = {
   fronts: ["france_and_low_countries"],
   countries: ["Papacy", "France"],
   figures: ["urban_ii"],
-  note: "One page dates the council from 17 to 27 November 1095 at Clermont in Auvergne, and the sermon to 27 November. Another calls it a ten-day council at Clermont and dates the sermon to November 27, after Urban had gone to France. A further page gives November 1095 at Clermont in southern France and does not print the day. The open-air setting of the speech is not told in the same way on every page.",
+  note: "Encyclopaedia Britannica dates the council Urban called to 18 November 1095, records an outdoor speech to French knights, and quotes the cry God wills it. World History Encyclopedia places the gathering in November 1095 at Clermont in central France and describes a session of 18–28 November. The council article dates the sitting 17–27 November 1095 and Urban’s crusading speech to 27 November, the final day. That speech date is the day given here.",
   levels: {
     primary: {
-      cause: "Pope Urban II had heard a Byzantine appeal for soldiers against the Turks, and he carried that appeal to the Christians of France.",
-      what: "On 27 November 1095, at the Council of Clermont, his sermon called the listening nobles and clergy to recover the Holy Land.",
-      consequence: "The sermon opened the First Crusade, and armed companies soon left western Europe bound for Jerusalem.",
+      cause: "Seljuk Turks had taken much of Asia Minor, and Emperor Alexios I Komnenos asked Pope Urban II for western soldiers.",
+      what: "In November 1095 Urban gathered clergy and laymen at Clermont and urged them to rescue the Holy Land.",
+      consequence: "The sermon launched the First Crusade, and armed bands soon left France bound for Jerusalem.",
     },
     secondary: {
-      cause: "Seljuk pressure on the eastern empire had already sent the emperor’s messengers toward Rome. Urban, a Frenchman who had worn the papal crown since 1088, chose to raise men in the kingdom of his birth rather than to hire a company in Italy. Through the later months of 1095 he moved from place to place. The gathering that closed the journey put magnates and churchmen in one assembly, so that a private embassy could be spoken aloud as a general demand for war.",
-      what: "The address fell on 27 November. Clermont was the town. What he asked of the crowd was an armed pilgrimage that would wrest the holy places from Muslim keeping and, at the same time, answer the eastern plea for troops. Written reports of the words survive, and they do not match line for line, yet each of them records a summons to fight. The dated sermon, the town, and the call to the holy places are the points the pages share.",
-      consequence: "Listeners took the cross, and the expedition later called the First Crusade began to form. Its stated end was Jerusalem. The same preaching also pulled knights away from feuds at home and pointed them east. No count of the crowd is copied here. The result these pages will bear together is a public summons at Clermont that set a western host moving toward the holy city.",
+      cause: "Manzikert had already shaken Byzantine hold on Anatolia. Alexios sent envoys while Urban toured France, and the pope folded help for eastern Christians into a reform of noble violence. His synod renewed the Peace of God so local feuds would not swallow the march.",
+      what: "Bishops from southern France, with a thinner attendance from the north, met in Auvergne. Urban, a Frenchman, spoke in the open air to knights as well as clergy, and offered spiritual reward for service in the east. The crowd answered with the cry that became the expedition’s slogan.",
+      consequence: "A reform meeting turned into the recruiting ground of the First Crusade. No single king commanded the companies that moved off in 1096. Their road ran toward Constantinople and, three years later, Jerusalem.",
     },
     university: {
-      cause: "The council did not invent the quarrel it answered. Turks whom the western pages call Seljuk had been pressing the lands of the eastern empire, and the emperor had asked Rome for soldiers. Urban II, pope from 1088 and born at Lagery in France, treated that embassy as a chance to recruit among the people he knew. In the summer of 1095 he left Italy for his native kingdom and spent the following months on the road. By November a mixed body of clergy and lay nobles was ready to hear him. The cause the pages support is that journey from a Byzantine request to a French assembly, not a feud invented on the morning of the speech.",
-      what: "Clermont, in the region one page calls Auvergne and another simply places in France, held the sermon on 27 November 1095. Urban spoke to nobles and to churchmen. He urged them to take the holy places back from Muslim rule and to carry aid eastward. One page notes that several hearers wrote the speech down and that those reports disagree in wording. Another page stresses how widely the appeal was felt. Neither disagreement nor enthusiasm changes the dated act. What stands is a sermon at that town on that November day, issuing a call to an armed pilgrimage.",
-      consequence: "From that day the enterprise known as the First Crusade had a public beginning. Men marked themselves for the journey, and the goal they were given was Jerusalem. The council had also dealt with reform and with local quarrels, but those decrees are not required to explain the march that followed. The political result the pages share is narrower and firmer: a papal summons, delivered at Clermont on 27 November 1095, which sent western fighters toward the holy city and opened the crusade.",
+      cause: "Fulcher of Chartres, Robert the Monk, Guibert de Nogent and Balderic of Dol each left a report of Urban’s address. The Fordham Medieval Sourcebook prints those reports beside his December 1095 letter to Flanders. Dana Carleton Munro’s 1906 comparison showed how far the wording drifts. The political frame is steadier than the sentences. Alexios I Komnenos had requested troops, and Urban turned that embassy into a public summons on French soil.",
+      what: "Clermont was a reform synod as well as a recruiting rally. Canons renewed the Peace of God and granted a plenary indulgence to volunteers for the east. Urban addressed a large outdoor crowd of bishops, abbots and knights. Hearers remembered the cry God wills it, though the surviving reports do not match word for word. The council’s later fame as a crusading moment overshadowed its ordinary church business.",
+      consequence: "Companies left in 1096, some around Peter the Hermit and some under great lords, without a royal captain. The road passed Constantinople, then Antioch, and reached Jerusalem in July 1099. Later papal wars copied the indulgence tested here. Pilgrimage, reform and sanctioned violence had been joined in one public act, and that joining shaped Latin expeditions for two centuries.",
     },
   },
   sources: [
@@ -1209,10 +1209,19 @@ export const clermont1095: EraEvent = {
       publisher: "Wikipedia",
     },
     {
-      url: "https://www.newworldencyclopedia.org/entry/First_Crusade",
-      publisher: "New World Encyclopedia",
+      url: "https://web.archive.org/web/2020/https://www.worldhistory.org/Council_of_Clermont/",
+      publisher: "World History Encyclopedia",
+    },
+    {
+      url: "https://web.archive.org/web/2020/https://www.britannica.com/event/Council-of-Clermont",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "The emperor asked the pope for soldiers against the Turks.",
+    what: "In November 1095 Urban II called knights at Clermont to go east.",
+    consequence: "Many answered, and the First Crusade set out for Jerusalem.",
+  },
 };
 
 export const jerusalem1099: EraEvent = {
@@ -1224,47 +1233,44 @@ export const jerusalem1099: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["Crusaders", "Fatimid Caliphate"],
   figures: ["godfrey_of_bouillon"],
-  note: "One page spells him Godfrey of Bouillon and dates his rule from 22 July 1099. The other spells Godfrey de Bouillion and does not give that July day. Both say he governed after the capture and would not be called king because of the crown of thorns.",
+  note: "Encyclopaedia Britannica dates the storm to 15 July 1099, names Godfrey’s sector of the wall, Raymond’s receipt of the Tower of David, and Godfrey’s refusal of the royal title in favour of Advocatus Sancti Sepulchri. It describes hundreds killed after the assault. The siege article dates the operation 7 June–15 July 1099. Godfrey’s life dates the main attack to 14 and 15 July and the title Advocate of the Holy Sepulchre. The wide casualty range on the siege article is not used as a toll.",
   mapNote: "In May and June 1099 the crusaders passed Beirut and Tyre, turned inland at Jaffa, reached Ramla, and went on to Jerusalem.",
   levels: {
     primary: {
-      cause: "The First Crusade had marched to Jerusalem, then held by the Fatimids, and the crusaders opened a siege of the city in June 1099.",
-      what: "On 15 July 1099 the crusaders stormed Jerusalem. The siege had run from 7 June, and the city was taken by assault.",
-      consequence: "The capture ended the First Crusade. Godfrey of Bouillon became the city’s ruler and did not take the title of king.",
+      cause: "The First Crusade had come south to Jerusalem, which Fatimid troops had taken from their rivals the year before.",
+      what: "On 15 July 1099 Godfrey of Bouillon’s men forced a stretch of wall, and other knights followed them into the streets.",
+      consequence: "The city fell and the march reached its goal. Godfrey governed, but he refused a royal title.",
     },
     secondary: {
-      cause: "After the long road from the west, the remaining crusaders reached Jerusalem in June 1099. The Fatimids, who had taken the city back from the Turks the year before, held the walls. A siege began on 7 June. Engines were built, and the defenders answered from the ramparts. The assault was the last act of the expedition Urban had preached, aimed at a city the army had come to recover.",
-      what: "The decisive push came on 15 July 1099. Men who had made little progress on the southern side pressed the northern wall until an inner rampart was gained. Panic then emptied the defences, and the attackers entered. One page calls the whole siege the stretch from 7 June to 15 July and a crusader victory. The other gives the same pair of days and says the city was taken by assault. No strength in thousands is copied. The shared report is the July storming of Jerusalem.",
-      consequence: "With the city in crusader hands, the expedition that had set out to recover it was over. A slaughter of inhabitants followed the entry. Godfrey of Bouillon, also written de Bouillion, was the first of the victors to govern. He would not wear a royal title. One page says he refused a crown of gold where his Saviour had worn thorns. The other gives the same refusal, with Jesus named in place of the Saviour. The political result is a crusader government in Jerusalem under a ruler who declined to be called king.",
+      cause: "Shiʿi Cairo, not the Sunni Seljuks, held the holy city when the princes arrived. Raymond of Toulouse had led the column south from Antioch after the rank and file refused to wait. Godfrey of Lower Lorraine joined that last approach.",
+      what: "Siege towers went up to the ramparts on 13 and 14 July. On the next morning Godfrey’s sector gave way. Tancred and Raymond entered once the nearest entrance opened, and the Fatimid governor yielded the Tower of David to Raymond, then left under escort.",
+      consequence: "Raymond declined the crown. Godfrey accepted power as Advocatus Sancti Sepulchri, defender of the Holy Sepulchre, and would not be styled king. A Fatimid counter-stroke at Ascalon failed the following month, and the new Latin hold on Jerusalem was secure for the moment.",
     },
     university: {
-      cause: "Jerusalem was the prize named when the crusade was preached, and by the early summer of 1099 the host that still remained had arrived before it. The Fatimid garrison held a city recently recovered from Seljuk hands. On 7 June the besiegers closed in. Weeks of work on towers and rams followed, while the people inside stood on the walls. Nothing in the shared account depends on a quarrel among the princes to explain why the army was there. The cause these pages allow is the arrival of the First Crusade at Fatimid Jerusalem and the decision to take it by siege.",
-      what: "Fighting for the walls ended on 15 July 1099. A final effort was made at more than one point. The northern side yielded when an inner rampart was carried, the defence collapsed in the confusion, and the crusaders passed inside. One narrative dates the whole operation from 7 June to that July day and calls the result a crusader victory that closed the First Crusade. The other uses the same dates and the word assault. Godfrey of Bouillon is named among the commanders of the siege, and his contingent is named among the armies of the crusade. No total of soldiers is used. What remains is the storming of Jerusalem on that July day.",
-      consequence: "The fall of the city finished the crusade’s stated march. It also began a Latin government on the spot. Godfrey, whom one page spells de Bouillion, was the first crusader to rule there, and he refused a king’s title because he would not wear a crown in the city where Jesus had worn thorns. A second page prefers the title Advocate of the Holy Sepulchre and gives the same reason, calling the thorns his Saviour’s. The killing of inhabitants after the entry is in both narratives, without a shared number. Later royal crowns, and the exact day Godfrey accepted the rule, belong to single pages. The result they support together is crusader possession of Jerusalem under a governor who declined the royal name.",
+      cause: "The last stage of the 1096–1099 expedition was a war against the Fatimid caliphate, which had occupied Jerusalem in August 1098, rather than a continuation of the Seljuk campaign fought in Anatolia and at Antioch. Oaths sworn to Alexios at Constantinople frayed once Bohemond stayed behind. Leadership on the Judean approach was a coalition, with Raymond of Saint-Gilles the first to move and Godfrey closing up.",
+      what: "Contemporary praise and later painting both fix 15 July 1099 as the morning of the storm. Ladders and a rolling tower, not a long blockade, decided it. Protection promised inside al-Aqsa was not kept, and the killing of inhabitants became part of crusade memory. Counts of the dead diverge so widely that the figure is a problem in the sources, not a settled return.",
+      consequence: "Refusal of the royal name was a political theology as well as modesty. Godfrey would rule where Christ had worn a crown of thorns, under a title tied to the Sepulchre, while the patriarch still claimed a share of authority. The Latin kingdom’s later kings abandoned that restraint. In July 1099 the expedition’s stated aim, possession of Jerusalem, had been met.",
     },
   },
   sources: [
     {
-      url: "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)",
-      publisher: "Wikipedia",
-    },
-    {
-      url: "https://en.wikipedia.org/wiki/First_Crusade",
-      publisher: "Wikipedia",
-    },
-    {
-      url: "https://www.newworldencyclopedia.org/entry/First_Crusade",
-      publisher: "New World Encyclopedia",
-    },
-    {
-      url: "https://www.newworldencyclopedia.org/entry/Crusades",
-      publisher: "New World Encyclopedia",
-    },
-    {
       url: "https://en.wikipedia.org/wiki/Godfrey_of_Bouillon",
       publisher: "Wikipedia",
     },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/topic/First-Crusade",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Godfrey-of-Bouillon",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "The crusaders reached Jerusalem while Fatimid soldiers held it.",
+    what: "On 15 July 1099 they climbed the walls and took the city.",
+    consequence: "Godfrey ruled there and would not be called king.",
+  },
 };
 
 export const constantinople1204: EraEvent = {
@@ -1276,22 +1282,22 @@ export const constantinople1204: EraEvent = {
   fronts: ["greece_and_aegean"],
   countries: ["Crusaders", "Venice", "Byzantine Empire"],
   figures: ["enrico_dandolo"],
-  note: "One page dates the sack to April 1204 and the assault to 12 April, and it calls the city modern Istanbul. Another says the city was sacked in 1204 and does not give the day. A life of the later siege says the same capital was renamed Istanbul. Baldwin of Flanders and the title of the new realm are not named in the same way on every page.",
+  note: "The Fourth Crusade article places a siege of Zara in 1202 and the sack of Constantinople in 1204. The sack article dates the successful assault to 12 April 1204. World History Encyclopedia dates the sack of Zara to 24 November 1202 and the sack of Constantinople to 12 April 1204, and it names Doge Enrico Dandolo. It says historians still debate why the fleet turned on the Byzantine capital.",
   levels: {
     primary: {
-      cause: "Enrico Dandolo, doge of Venice, turned the Fourth Crusade first to the city of Zara and then on to Constantinople.",
-      what: "In 1204 the crusaders broke into Constantinople and sacked the Byzantine capital.",
-      consequence: "The diversion away from the Holy Land ended in the plunder of Constantinople, and the crusaders held the city.",
+      cause: "The Fourth Crusade had been hired to sail against Egypt, but Venetian leaders diverted it, first to Zara and then to Constantinople.",
+      what: "On 12 April 1204 the crusaders stormed the Byzantine capital and sacked it.",
+      consequence: "Constantinople was plundered and divided with Venice. The army never went on to Jerusalem.",
     },
     secondary: {
-      cause: "Pope Innocent III had called a crusade in order to reach the Holy Land by way of Egypt. The army that gathered could not meet the Venetian price for ships. Enrico Dandolo, doge of Venice, then took hold of the enterprise. He turned it against the Christian city of Zara, and afterwards against Constantinople, where the crusaders tried to put a Byzantine exile on the throne. Quarrels and street violence followed that attempt. The road to the sack ran through that diversion, not through a landing in Egypt.",
-      what: "Constantinople was taken and plundered in 1204. One page describes the ships closing on the walls once the weather lifted. The other says that, after misunderstandings and outbreaks of violence, the city was sacked in that year. What both pages state is a crusader capture of the Byzantine capital, with the city looted.",
-      consequence: "The Fourth Crusade did not go on to Jerusalem as first planned. Its famous end was the ruined capital. One page adds that a Latin empire was then set up and that Baldwin of Flanders was crowned. Those names are not in the other account of the sack, which stops at the plunder and the broken diversion. The shared result is the crusaders in possession of a looted Constantinople in 1204, after Zara and after the failure of the Egyptian plan.",
+      cause: "Doge Enrico Dandolo contracted a fleet the crusaders could not pay for. Passage was bought by an attack on Zara, a Christian port on the Adriatic that had left Venetian control. Alexios Angelos then offered money and troops if the host would restore his father in Constantinople.",
+      what: "Zara fell in November 1202, and the pope excommunicated the attackers. In April 1204 a second assault carried the sea walls by the Golden Horn. On 12 April crusaders and Venetians entered, and the city was stripped of relics, treasure and works of art.",
+      consequence: "A Latin regime replaced the Byzantine court, and Venice took a commercial share of the empire. The diversion from Egypt and Jerusalem was complete. Byzantine successor states kept the name of the empire alive until Constantinople was recovered in 1261.",
     },
     university: {
-      cause: "The expedition Innocent III summoned was meant to strike the Holy Land through Egypt, and Venice was hired to carry it. When the host could not pay, Doge Enrico Dandolo bent the contract to his own war. Zara, a Christian city on the Adriatic, was attacked first. Constantinople came next, because the crusaders had agreed to restore a Byzantine exile. He did not keep the throne in peace. Misunderstandings and violence inside the city followed. The cause these pages allow is that chain: an unpaid passage, a doge who redirected the fleet, Zara, and then the imperial capital. It is not a planned crusade against eastern Christians written into the first sermon.",
-      what: "The capture itself belongs to 1204. Crusaders and Venetians broke into Constantinople and stripped it. One narrative names the modern city Istanbul. Another says the city was sacked in 1204. A third notes that the same capital, later renamed Istanbul, was taken in the Fourth Crusade in that year. The action both independent accounts support is the sack of Constantinople in 1204, carried out by the crusaders and their Venetian allies.",
-      consequence: "Egypt was never the landing the pope had ordered, and Jerusalem was not the prize this host took. The capital of the eastern empire was. One account follows the sack with a Latin empire and the crowning of Baldwin of Flanders in Hagia Sophia. Another speaks of a Latin kingdom set up after the events of 1203–4, which is not the same formula, so neither title is treated as the common name. Zara remains the city attacked before the capital. The consequence the pages share is a diverted crusade whose end, in 1204, was the plunder and occupation of Constantinople.",
+      cause: "Innocent III had preached a crusade against the Ayyubid hold on Jerusalem, with Egypt as the first military object. The transport treaty with Venice, Geoffrey of Villehardouin’s own subject as a leader and memoirist, created a debt the army could not meet. Zara was the first Christian city sacrificed to that contract. Alexios IV’s promise of silver and reunion with Rome then made Constantinople look like a paying detour rather than a betrayal.",
+      what: "The assault of 12 April 1204 succeeded when wind let Venetian ships close the Golden Horn wall. Varangian resistance broke once towers were taken. Historians still argue how far Dandolo’s rivalry with Pisa and Genoa, as against the crusaders’ bankruptcy, explains the turn. The plunder itself is not in dispute: churches and palaces were looted, and relics went west.",
+      consequence: "The Latin occupation, the Frankokratia, partitioned Byzantine lands between Venetian merchants and feudal captains. Orthodox memory treated 1204 as a western sack of Christian Constantinople, sharper than the failure to reach Jerusalem. The restored Byzantine state of 1261 never fully replaced the wealth and trust lost in April. Trade through the straits stayed marked by that Venetian share.",
     },
   },
   sources: [
@@ -1304,14 +1310,15 @@ export const constantinople1204: EraEvent = {
       publisher: "Wikipedia",
     },
     {
-      url: "https://www.newworldencyclopedia.org/entry/Crusades",
-      publisher: "New World Encyclopedia",
-    },
-    {
-      url: "https://www.newworldencyclopedia.org/entry/Fall_of_Constantinople",
-      publisher: "New World Encyclopedia",
+      url: "https://web.archive.org/web/2020/https://www.worldhistory.org/Fourth_Crusade/",
+      publisher: "World History Encyclopedia",
     },
   ],
+  story: {
+    cause: "Venetian ships took the crusade to Zara, then onward.",
+    what: "On 12 April 1204 the army broke into Constantinople.",
+    consequence: "The city was plundered. The Holy Land was not reached.",
+  },
 };
 
 export const acre1191: EraEvent = {
@@ -1323,22 +1330,22 @@ export const acre1191: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["England", "France"],
   figures: ["richard_i", "philip_ii_augustus"],
-  note: "One page dates the siege from 28 August 1189 to 12 July 1191, and the prose of that page says it lasted until July 1191. The other dates the recapture to 1191 and does not give the day. Philip’s arrival on 20 April and Richard’s on 8 June are in the longer siege page only.",
+  note: "The siege article dates the operation 28 August 1189–12 July 1191 and names Richard I of England and Philip II of France. World History Encyclopedia dates the capture to 12 July 1191 and names the same kings, with Saladin as the Muslim commander. It also says Richard ordered 2,500 prisoners killed after a delayed ransom. That figure is not repeated as established.",
   levels: {
     primary: {
-      cause: "Richard I of England and Philip II of France led the crusade that set out to answer Saladin’s capture of Jerusalem.",
-      what: "In 1191 those crusaders recaptured the coastal city of Acre from its Muslim garrison.",
-      consequence: "Acre was again a crusader port, held by the army of the crusade Richard and Philip led.",
+      cause: "After Saladin took Jerusalem in 1187, Richard I of England and Philip II of France joined the fight to recover the coast.",
+      what: "On 12 July 1191 the crusaders captured Acre, ending a siege that had run since 1189.",
+      consequence: "The port returned to crusader hands. The kings did not go on to retake Jerusalem itself.",
     },
     secondary: {
-      cause: "Saladin had retaken Jerusalem in 1187, and a new crusade was preached against him. Its leading princes were Philip II of France, Richard I of England, and the emperor Frederick, who drowned on the road in 1190. The English and French kings were left in an uneasy partnership. Acre, on the coast, was the city their host closed upon. The siege was already old when the two kings arrived to press it. Their presence, and the Muslim hold on the port, is the setting the pages share.",
-      what: "The city fell to the crusaders in 1191. One page says the siege was already long when the two kings pressed it. The other says Philip left in 1191, after Acre had been recaptured from the Muslims. The shared event is the recovery of Acre in 1191 by the crusade those two kings led. No total of the dead is copied.",
-      consequence: "The port was a crusader city again. One page calls the fall a serious check to Saladin’s hope of destroying the remaining crusader states. The other says the army then went south along the Mediterranean shore and later fought near Arsuf. That later battle is a separate action. What belongs here is the regained port. Philip’s departure after the capture, and Richard’s continuation of the march, are both recorded. The result they share is Acre held once more by the crusaders in 1191.",
+      cause: "Guy of Lusignan had opened the siege in August 1189, caught between Saladin’s field army and a garrison supplied by sea. Frederick Barbarossa died on the road. Philip II and Richard I arrived in 1191 with the men and ships the stalled camp lacked.",
+      what: "The double blockade, Christian by land and Muslim relief outside, lasted until 12 July 1191. Acre then surrendered, and with the city went a large part of Saladin’s fleet. Richard and Philip shared the credit for a victory Guy had not been able to finish.",
+      consequence: "Acre became the crusader base on the Palestinian shore. Philip soon left for France. Richard marched south, won at Arsuf, and still made no assault on Jerusalem. A later truce let pilgrims visit the city without restoring the kingdom’s old capital.",
     },
     university: {
-      cause: "The Third Crusade was the western answer to Saladin’s recovery of Jerusalem. Three princes were named at its head: Philip II of France, Richard I of England, and Frederick I, the emperor who drowned in Cilicia in 1190 before the port was taken. Acre stood on the coast and was held against the crusaders. Guy of Jerusalem is credited, on a single page, with opening the siege years before the kings arrived, so that earlier start is not made the common cause. What both pages put in front of the fall is the crusade of Richard and Philip, directed against the Muslim possession of the city.",
-      what: "Acre was recaptured in 1191. The longer siege narrative brings Philip and Richard to the camp before the fall and treats the ending as a crusader victory over Saladin’s defence of the port. The other narrative states that Philip departed in 1191 once the crusaders had taken Acre back from the Muslims. Finer dates for the opening and the closing belong to one narrative only. The fact the two narratives support together is the crusader recovery of Acre in 1191.",
-      consequence: "Possession of the harbour changed sides. One account treats that change as a heavy blow to Saladin’s plan to finish the crusader states, and it leaves the kings ill and quarrelling before the final push. The other account has Philip leave once the city was regained, and has the army walk the coast toward a later fight. Those sequels are not identical, and the coastal battle is not retold here. The consequence that remains is the one both pages state: in 1191 the crusaders, under the crusade of Richard and Philip, held Acre again.",
+      cause: "Acre’s siege was the military centre of the Third Crusade because Jerusalem could not be approached while Saladin held the best harbour. Guy’s camp from 1189 proved that a local king could pin a garrison and still not close the port. Only the arrival of Philip II and Richard I, after Barbarossa’s death in Cilicia, gave the besiegers the numbers and the naval cover to finish the work.",
+      what: "The capture falls on 12 July 1191 in both the siege chronology and the wider crusade survey. The prize included ships as well as walls, which mattered because every earlier phase had been a contest of seaborne supply. A claim that Richard killed thousands of prisoners after a stalled ransom has no agreed toll, so the executions stay outside the settled facts of the surrender.",
+      consequence: "Recovering Acre did not recover Jerusalem. The crusade’s strategic failure, a three-year truce and pilgrim access without the holy city, sits beside this tactical success. Acre remained the kingdom’s chief port until 1291. The 1191 surrender is the hinge between Saladin’s 1187 victories and an unfinished royal crusade that never stormed the holy city itself.",
     },
   },
   sources: [
@@ -1347,10 +1354,15 @@ export const acre1191: EraEvent = {
       publisher: "Wikipedia",
     },
     {
-      url: "https://www.newworldencyclopedia.org/entry/Crusades",
-      publisher: "New World Encyclopedia",
+      url: "https://web.archive.org/web/2020/https://www.worldhistory.org/Third_Crusade/",
+      publisher: "World History Encyclopedia",
     },
   ],
+  story: {
+    cause: "Saladin held Jerusalem, so western kings sailed to the coast.",
+    what: "On 12 July 1191 their army captured the port of Acre.",
+    consequence: "Acre was a crusader harbour again. Jerusalem stayed Muslim.",
+  },
 };
 
 export const urbanIi: EraFigure = {
@@ -1462,10 +1474,20 @@ export const antioch1098: EraEvent = {
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Siege_of_Antioch", publisher: "Wikipedia" },
-    { url: "https://www.britannica.com/topic/First-Crusade", publisher: "Britannica" },
-    { url: "https://www.britannica.com/biography/Bohemond-I", publisher: "Britannica" },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Antioch",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2024/https://www.britannica.com/biography/Bohemond-I",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Holy warriors had to pass a strong fortress. Its master locked the grain and called his friends.",
+    what: "Hunger struck both camp and fortress streets. After dark a watchman allowed climbers up.",
+    consequence: "New enemy troops penned those men in. They won the next fight, and a bold captain stayed.",
+  },
 };
 
 
@@ -1509,6 +1531,11 @@ export const askalon1099: EraEvent = {
     },
   },
   sources: [{ url: "https://en.wikipedia.org/wiki/Battle_of_Ascalon", publisher: "Wikipedia" }, { url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Godfrey-of-Bouillon", publisher: "Britannica" },],
+  story: {
+    cause: "Holy-war visitors had grabbed a sacred town. A huge Egyptian host hurried to reclaim it.",
+    what: "Their leader burst from the sacred town at sunrise. He smashed the resting host very quickly.",
+    consequence: "The Egyptian chief escaped by boat. Holy-war visitors kept the sacred town. One coastal stronghold remained Egyptian.",
+  },
 };
 
 export const montgisard1177: EraEvent = {
@@ -1520,30 +1547,40 @@ export const montgisard1177: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["Jerusalem", "Ayyubid Sultanate"],
   figures: ["baldwin_iv", "saladin"],
-  note: "The day 25 November 1177 is printed by the battle narrative, which also places the field between Ramla and Yibna and says Montgisard is possibly Gezer. The chronology dates the fight to 1177, names Montgisard, and calls Baldwin the Leper King. It says Saladin was surprised. The battle narrative hedges that point, so the surprise is not stated as fact. Yibna and Gezer are on the battle narrative only. A separate account has Baldwin’s men leave Ascalon and meet Saladin at Montgisard, near Ramla. The year list does not name Ascalon or Ramla.",
+  note: "The battle notice dates Montgisard to 25 November 1177, possibly at Gezer near Ramla, and names Baldwin IV, Renaud de Châtillon, Eudes de Saint-Amand, Saladin and Taqi al-Din Umar. W. B. Stevenson’s 4,500 against 26,000, the latter possibly exaggerated, Jean Richard’s infantry and casualty figures, and Thomas Asbridge’s 20,000 horsemen do not agree. The paired year-list does not narrate the field, so the November day and the tallies rest on the battle notice.",
   mapNote: "In 1177 Baldwin’s men left Ascalon and defeated Saladin near Ramla, so the campaign runs from Ascalon to Ramla.",
   levels: {
     primary: {
       cause: "In 1177 Saladin brought his army against the kingdom of Jerusalem, where Baldwin IV was king.",
-      what: "Baldwin, called the Leper King, met that army at Montgisard and defeated Saladin.",
-      consequence: "Saladin’s attack failed at Montgisard, and he did not take Jerusalem from Baldwin in 1177.",
+      what: "Baldwin met that army at Montgisard, near Ramla, and defeated Saladin on the coastal plain.",
+      consequence: "The attack on the kingdom failed, and Saladin did not take Jerusalem from Baldwin that year.",
     },
     secondary: {
-      cause: "Baldwin IV ruled Jerusalem and was already known as the Leper King when Saladin turned against the kingdom in 1177. The sultan’s move was aimed at that realm, not at a distant frontier. Baldwin was the king who had to answer. What drew the hosts together was Saladin’s attack on the kingdom and the king’s decision to fight him rather than let the blow pass.",
-      what: "The fight is Montgisard, in 1177. Baldwin commanded the Jerusalem side. Saladin commanded the army that had come against the kingdom. The king’s men defeated that army. A short chronology calls the result a defeat of Saladin at Montgisard. A longer life of the king says Baldwin and his nobles repelled the sultan there. The year, the place-name, the leper king, and Saladin beaten are what those pages share.",
-      consequence: "The invasion did not carry Jerusalem. Saladin left the field defeated, and Baldwin was still king in the realm he had defended. No lasting truce is required to state the result of the year. The consequence the pages support is a failed attack on the kingdom and a king who had turned Saladin back at Montgisard.",
+      cause: "The Ayyubid sultan of Egypt, with Taqi al-Din Umar beside him, moved during 1177 on the Latin kingdom while Baldwin was still a youth and already called the Leper King.",
+      what: "On 25 November the royal array, with Renaud de Châtillon and Eudes de Saint-Amand, met the invaders at Montgisard. The ground is placed near Ramla and only possibly at Gezer. Templars formed a small mounted core inside a much larger force of other knights and foot.",
+      consequence: "Saladin’s column was broken and most of it is said to have been killed. The kingdom survived that year’s campaign, and the young king kept Jerusalem still in his hands.",
     },
     university: {
-      cause: "Jerusalem in 1177 was ruled by Baldwin IV, the king whom writers call the Leper King because of the disease he carried. Saladin, master of the Muslim power pressing the crusader states, chose that year to attack the kingdom. The throne Baldwin held was the prize such an attack threatened, whether or not the walls of the holy city itself were reached. A king already marked by illness still had to put an army in the field. The cause these pages allow is that assault on his realm and his choice to meet it.",
-      what: "Montgisard is the name both pages give the battle. The year is 1177. A battle narrative dates a November morning and sets the ground between two other towns, which a chronology does not. Baldwin led the Jerusalem host. Saladin led the other. The chronology says the sultan was defeated at Montgisard. The king’s life says the attack was repelled there. Leprosy is part of the name he carries in both. What stands is his success against Saladin at that place in that year.",
-      consequence: "The kingdom Baldwin ruled was not taken in 1177. Saladin’s offensive failed on the ground called Montgisard, and the leper king remained the ruler who had beaten him. The attack aimed at Jerusalem stopped short of seizing the realm. Baldwin was still its king after the fight, and Saladin did not carry the city that year. Nothing in the shared report hands the kingdom over, or ends the wider war. The result that stands is a failed offensive and a king who had turned the sultan back at Montgisard.",
+      cause: "Montgisard is remembered because a sick boy-king beat the sultan who would later destroy the Latin field army at Hattin. That later fame should not be read backwards into 1177. In this year Saladin was campaigning from Egypt against a kingdom that could still put a mixed host of Templars, secular knights and infantry into the field. Renaud de Châtillon and Eudes de Saint-Amand stood with Baldwin, and Taqi al-Din Umar with the sultan. The motive was opportunistic war on a realm whose ruler was physically frail, met by a refusal to wait behind the walls of Jerusalem.",
+      what: "The fight is dated 25 November, with a result for the kingdom and a site at Montgisard, possibly Gezer, near Ramla. The November day and the Gezer identification stay provisional. Strengths are a separate problem. Stevenson’s figure of 4,500 for the kingdom, with 80 Templars and 375 other knights, and infantry put by Jean Richard between 2,500 and 4,000, can be set beside a Muslim total of 26,000 which Stevenson himself flags as possibly exaggerated, and beside Thomas Asbridge’s 20,000 horsemen. Other Latin estimates speak of 12,000 Turks and 9,000 Arabs. These are not independent measurements. They are a warning that the disproportion, though real enough to shape the story, has been enlarged in the telling.",
+      consequence: "Casualty lines are likewise soft: 1,850 on the crusader side in Stevenson, of whom 1,100 killed and 750 wounded, against a claim that most of the Ayyubid army was killed. Even if the second figure is heroic exaggeration, the operational result is not. The invasion failed, the capital stayed in Baldwin’s hands, and Saladin had to fight this kingdom again. Readers who know Hattin should resist making Montgisard a mere preface. In 1177 the leper king and a small mounted elite, Templars included, showed that the sultan could be routed in the coastal plain. The size of that rout is disputed. The fact of it holds.",
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Battle_of_Montgisard", publisher: "Wikipedia" },
-    { url: "https://en.wikipedia.org/wiki/Baldwin_IV_of_Jerusalem", publisher: "Wikipedia" },
-    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Montgisard",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "A mighty sultan marched towards a sacred realm. A sick young ruler lived there.",
+    what: "The sick boy-ruler faced those soldiers and beat them.",
+    consequence: "The sultan’s push collapsed. He left without the sacred town that year.",
+  },
 };
 
 export const baldwinIv: EraFigure = {
@@ -1597,6 +1634,11 @@ export const muret1213: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Peter_II_of_Aragon", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "An Iberian king rode to help friends facing northern holy-war men.",
+    what: "The northern captain won the clash. The Iberian king died there.",
+    consequence: "His meddling stopped. The holy-war men stayed masters of the ground.",
+  },
 };
 
 export const simonDeMontfortElder: EraFigure = {
@@ -1644,31 +1686,40 @@ export const tagliacozzo1268: EraEvent = {
   fronts: ["italy"],
   countries: ["Anjou", "Hohenstaufen"],
   figures: ["charles_of_anjou", "conradin"],
-  note: "The day 23 August 1268 is printed by the battle narrative. A life of Charles and the crusades survey date the fight only to 1268. The chronology says Conradin was captured at Tagliacozzo and executed. His own life says the attempt failed and that he was captured and beheaded, and it places the death at Naples on 29 October 1268, so that city and that October day are not stated with the battle. Benevento in 1266 is the earlier victory both the life and the survey name.",
+  note: "Dante’s Inferno, canto XVIII, attached the name Tagliacozzo because that town was the largest nearby, although the fighting stood on the Palentine Plains near Scurcola Marsicana. Kleinhenz records the papal appeal for help in Tuscany. Troop figures of 3,000–5,000 against 5,000–6,000, and the verdict of heavy losses, belong to the battle narrative. The crusade survey dates the defeat to 1268, after Benevento in 1266, and carries the war on to Lucera in 1269.",
   mapNote: "In July 1268 Conradin entered Rome, and in August Charles of Anjou defeated him at Tagliacozzo.",
   levels: {
     primary: {
-      cause: "Conradin, last of the Hohenstaufen line, tried to take the kingdom of Sicily back from Charles of Anjou.",
-      what: "In 1268 Charles of Anjou defeated Conradin at Tagliacozzo, and Conradin was captured and afterwards executed.",
-      consequence: "That defeat ended the Hohenstaufen bid for Sicily, and Charles remained king in the realm he had taken from Manfred.",
+      cause: "Conradin of Hohenstaufen, still only fifteen, crossed into Italy in September 1267 hoping to wrest Sicily from Charles of Anjou.",
+      what: "On 23 August 1268 the Angevin host won on the Palentine Plains after both arrays had formed three divisions.",
+      consequence: "Guelph arms kept the southern kingdom, and the young claimant was captured and afterwards put to death.",
     },
     secondary: {
-      cause: "Charles of Anjou already ruled Naples and Sicily, a crown settled when he beat Manfred at Benevento in 1266, the papacy standing behind his expedition. Conradin, duke of Swabia, was the last Hohenstaufen ruler still able to contest that settlement. He set himself to recover the kingdom. The meeting at Tagliacozzo grew from that unfinished claim to a crown Charles already wore.",
-      what: "Fighting came at Tagliacozzo in 1268. Charles’s soldiers overcame Conradin’s host. The duke was taken prisoner, and execution followed the defeat. No strength in thousands is copied, because the pages do not print one common total. What they share is the year, the town, Charles as the victor, and a captive who did not outlive the loss.",
-      consequence: "Once Conradin was dead, the house of Hohenstaufen had no remaining ruler to overturn Benevento. Charles kept Naples and Sicily. His march through Italy is described as beating Manfred first and Conradin second, two years apart. Angevin possession of the southern kingdom stood after Tagliacozzo, the rival line closed by capture and execution.",
+      cause: "Papal preaching after the emperor’s death in 1250 treated surviving Staufer heirs as targets of holy war. Manfred fell at Benevento during 1266, yet Rome still feared a restoration. Clement IV therefore granted the Capetian prince a vicar’s commission and called him towards Tuscany once a German column reached the peninsula.",
+      what: "Prolonged marching ended on open country nearer Scurcola Marsicana than the district town whose name stuck. Ghibelline numbers were superior. Each array drew up in three battles. Manoeuvre had shaped the meeting, and the Guelf side nevertheless carried the day.",
+      consequence: "Crusading forces then reduced Lucera, last Muslim military colony of the old dynasty, in 1269. Louis IX’s brother kept the crown seized from Manfred. The captive youth was executed, and the Swabian return ended in blood.",
     },
     university: {
-      cause: "The southern realm had changed hands before this battle. Charles of Anjou, brother of Louis IX and an ally of the papacy, had destroyed Manfred at Benevento in 1266 and taken Naples with Sicily. Conradin held Swabia as its duke and was the last Hohenstaufen ruler with a claim on the crown Manfred had lost. His march was an attempt to reverse that conquest. Charles, already king, met the challenge rather than leave a rival heir free to gather towns against him.",
-      what: "Tagliacozzo, in 1268, is where Charles defeated Conradin. The morning is not agreed: one narrative prints 23 August, while the life of Charles and a wider crusades narrative print the year alone. Prison followed the rout. A year-by-year notice says he was taken at the town and executed. The life written under his own name says the bid to reclaim Sicily failed, that he was captured and beheaded, and that the death came later. The course they allow together is Charles’s victory at that town in 1268, and a prisoner who was afterwards put to death.",
-      consequence: "Hohenstaufen kingship in the south closed with this failure. Manfred’s fall in 1266 had opened the Angevin hold. Conradin’s loss removed the remaining heir of that dynasty from the contest, and Charles continued as king of Naples and Sicily. The second victory confirmed the first. Wars that later shook Sicily are not required to state the result. What remains is an executed rival and a French prince left in possession of the kingdom they had fought over.",
+      cause: "Christopher Kleinhenz places the fuse in September 1267, when a boy of fifteen challenged Angevin rule in Sicily. Hohenstaufen legitimacy, rather than a petty civic feud, made Conradin’s challenge intolerable to the papal court. The curia wanted French steel because its own partisans in Italy could not finish a dynasty that still possessed a living heir. Youth did not excuse the invader. A prince in the field might still pull southern loyalists back to the imperial name, so the war was about the Sicilian crown as much as about doctrine.",
+      what: "Dante’s Inferno, in its eighteenth canto, fixed the memory of the slaughter under the label of Tagliacozzo, then the largest town round about, although the armies actually stood on the Palentine Plains. Guelph victory followed. Published strengths, three to five thousand on the Angevin side and five to six thousand with Conradin, remain only an approximate order of magnitude, and both hosts are simply said to have suffered heavily.",
+      consequence: "The afternoon destroyed the last serious Hohenstaufen bid for the southern crown and left Charles master of the kingdom he had taken. Execution awaited the captive. No trustworthy roll of individual dead is offered, only the bleak judgement that the losses were heavy on either side. Politically the result was clearer than the body count. Angevin kingship in Sicily survived the invasion, and the boy who had embodied the rival house did not.",
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Battle_of_Tagliacozzo", publisher: "Wikipedia" },
-    { url: "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/crusades", publisher: "Encyclopedia.com" },
-    { url: "https://www.britannica.com/biography/Charles-I-king-of-Naples-and-Sicily", publisher: "Britannica" },
-    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Tagliacozzo",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/crusades",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "The final heir hoped to win his crown again. He came from an old family.",
+    what: "The sitting ruler crushed him and then had him put to death.",
+    consequence: "The claim of that old family collapsed. The sitting ruler kept the crown.",
+  },
 };
 
 export const conradin: EraFigure = {
@@ -1722,6 +1773,11 @@ export const lincoln1217: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Battle_of_Lincoln_(1217)", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Unhappy lords invited outside soldiers while they quarrelled with their ruler.",
+    what: "Next year those outside soldiers lost inside a hilltop stronghold.",
+    consequence: "The visiting fighters left the lords’ argument with the throne.",
+  },
 };
 
 export const sandwich1217: EraEvent = {
@@ -1755,6 +1811,11 @@ export const sandwich1217: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Battle_of_Sandwich_(1217)", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Enemy ships kept serving the struggle once ground fights ended.",
+    what: "Those ships lost a sea fight beside the shore.",
+    consequence: "The losers begged to stop. They dropped their demand for the island.",
+  },
 };
 
 export const damietta1221: EraEvent = {
@@ -1788,6 +1849,11 @@ export const damietta1221: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Fifth_Crusade", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Northern holy-war men and flat-coast boatmen sailed out. They aimed first at a sacred harbour, then at a southern land.",
+    what: "The visitors seized a delta port. Later they had to abandon it and go home.",
+    consequence: "Once they withdrew, nothing remained for them in that river country.",
+  },
 };
 
 export const alKamil: EraFigure = {
@@ -1818,29 +1884,40 @@ export const toledo1085: EraEvent = {
   fronts: ["iberia"],
   countries: ["León"],
   figures: ["alfonso_vi"],
-  note: "The siege narrative dates a surrender on 6 May 1085 and Alfonso’s entry on 25 May, names Yahya al-Qadir, and calls Alfonso king of León and Castile. The year list dates the occupation only to 1085, calls him Alfonso VI of Leon, and says he took the title Emperor of Toledo. The month, the defender’s name, Castile, and that title are not in both.",
+  note: "The siege notice dates the operation from 1084 to 6 May 1085, names Yahya al-Qadir, styles Alfonso VI king of León and Castile, and records a Leonese victory that annexed Toledo to León. A chronology of events outside imperial China marks 1085 and does not narrate the siege, so the May day, the defender and the Castilian title rest on the siege notice.",
   mapNote: "Toledo is the city Alfonso VI conquered in 1085, so the point sits on the city itself.",
   levels: {
     primary: {
-      cause: "Alfonso VI, king of León, set out to take Toledo, the Muslim capital that stood against him.",
-      what: "In 1085 he conquered Toledo. The city fell, and Alfonso held it under his own rule.",
-      consequence: "Muslim rule in Toledo ended. The city passed to Alfonso VI, and the old holders lost it.",
+      cause: "Alfonso VI of León set out to take Toledo, the Muslim taifa capital that blocked his road south.",
+      what: "In 1085 the siege closed, and Toledo passed out of Muslim hands into Alfonso’s keeping.",
+      consequence: "Rule from the old taifa ended. The city was annexed to the kingdom of León.",
     },
     secondary: {
-      cause: "Alfonso VI, monarch of León, turned his power against Toledo, a Muslim capital he meant to seize. The effort reached its end in 1085, when the city could no longer be kept from him. No common list of companions is printed, so none is repeated. A month, a second royal title, and the personal name of the last defender are each told in one notice only. The step the notices share is his decision, as monarch of León, to conquer that capital.",
-      what: "Possession changed in 1085. Alfonso took Toledo, and Muslim command of the capital ceased. One notice tells a wearing siege, and the other tells defeat followed by occupation, two wordings of a single result. No total of soldiers is copied. The course that stands is his conquest of Toledo in that year, with the city in his hands.",
-      consequence: "After the conquest the Muslim hold was finished and the monarch of León kept Toledo. Anything claimed as an extra title, and the personal fate of the defender, are not in both notices and are not used. Later fighting he met is a sequel, not this result. What remains is a capital that had left Muslim hands and rested with Alfonso.",
+      cause: "Castile stood beside León in the investing army. Yahya al-Qadir commanded the defence of the taifa while Alfonso VI pressed a blockade that had already run from the previous year.",
+      what: "Operations ran from 1084 until 6 May 1085, when the Leonese victory was recorded and the gates passed to the besiegers. Alfonso entered as king of León and Castile, not as a mere raider leaving a garrison and a tribute.",
+      consequence: "Annexation, not a seasonal sack, was the result. Toledo’s territory was joined to León, and the taifa that had held the city ceased to be a political actor on the Meseta.",
     },
     university: {
-      cause: "Alfonso VI is the sovereign of León whom the records set over the taking of Toledo. Muslim rulers still possessed that capital, and he resolved to seize it. The longer narrative calls the effort a campaign that closed in 1085. The year-by-year list says he defeated the Muslims and occupied the same city in that year. How many helpers rode with him, what the defender was called, and which extra style he took from the victory are not printed in both, so they are not the cause. What both records support is his choice, as sovereign of León, to take the Muslim capital of Toledo in 1085.",
-      what: "The operation closed when the capital changed hands. Alfonso came into control of Toledo in 1085, and Muslim possession ended. One narrative stresses a long reduction of the city, while the shorter list stresses defeat and occupation, and neither wording is discarded for the other. Days within the year, engines, and the size of either host stay out because they are not shared. The action both records will bear is the transfer of Toledo to Alfonso in 1085, the conquest completed and Muslim command gone.",
-      consequence: "Losing Toledo cost the Muslim rulers a capital, and Alfonso’s hold is the gain both records describe. A wider name for the peninsula struggle, and a dignity he is said to have drawn from the city, are each printed once and are not required here. Fighting in the next year is another story. The result that remains is narrower: Toledo had passed to the sovereign of León, and Muslim rule there had ended, in 1085.",
+      cause: "The fall of Toledo sits inside the eleventh-century break-up of the old caliphal order into taifa principalities, which a Leonese-Castilian monarchy was strong enough to pick off one by one. Alfonso VI’s decision to invest the city, rather than to keep drawing parias from a client ruler, marks a shift from tribute politics to territorial absorption. Yahya al-Qadir’s name on the defence shows the taifa still had a prince, but not a coalition of neighbouring Muslim powers willing or able to raise the siege in time. The prize was a capital on the Tagus worth annexing whole, not another season of parias.",
+      what: "Operations ran through 1084 and closed on 6 May 1085 in a Leonese victory, with annexation to the kingdom of León. Alfonso came as king of León and Castile, so two Christian crowns shared the army even though the prize was attached to León. No mining, towers or storm is recorded. The political form of the success is what matters: the city changed sovereigns by siege, and the defender was Yahya al-Qadir. The May day belongs with that blockade, not as a floating year.",
+      consequence: "Once Toledo was annexed, the frontier of direct Christian administration moved onto the Meseta and a former taifa capital became a royal city. That was a different kind of gain from a victory in the field, because it transferred a population, a bishopric’s seat and a road hub, not merely a camp. Later Almoravid intervention in the peninsula is easier to understand against this loss. The May surrender, the named defender and the Castilian style belong with the siege. What stands without them is the political change: a taifa capital had become a royal city of León.",
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Siege_of_Toledo_(1085)", publisher: "Wikipedia" },
-    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Toledo_(1085)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "A strong southern ruler marched on a walled hill town.",
+    what: "After a long wait, his soldiers walked inside. The town became his.",
+    consequence: "The earlier people no longer ran that town. A new master kept it.",
+  },
 };
 
 export const alnwick1174: EraEvent = {
@@ -1875,6 +1952,11 @@ export const alnwick1174: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Battle_of_Alnwick_(1174)", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "The northern realm’s boss and the southern realm’s boss had quarrelsome soldiers.",
+    what: "During that year, enemy fighters grabbed the northern boss.",
+    consequence: "They let him go. He promised to obey the southern boss.",
+  },
 };
 
 export const jerusalem1229: EraEvent = {
@@ -1886,29 +1968,40 @@ export const jerusalem1229: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["Holy Roman Empire", "Egypt"],
   figures: ["frederick_ii"],
-  note: "The crusade narrative says the recovery involved very little fighting, names a treaty signing in February 1229 with al-Kamil, and speaks of about fifteen years of restored control. The year list says Frederick captured Jerusalem in 1229, made a peace with the Egyptians, fell ill, and went home. February, al-Kamil’s name, the fifteen years, and the illness are not in both.",
+  note: "The narrative dates Frederick’s crusade to 1228–1229 and the heading to 1227–1229. It names the Treaty of Jaffa with al-Kamil, lists Jerusalem, Nazareth, Sidon, Jaffa and Bethlehem, and stresses little fighting, shared rule, and about fifteen years of restored control. Gregory IX had excommunicated Frederick in 1228. Guangqiu Xu’s year-list supplies no day and no death toll for the handover.",
   mapNote: "In 1228 Frederick II sailed from Brindisi, and Jerusalem passed to the crusaders.",
   levels: {
     primary: {
-      cause: "Frederick II, Holy Roman emperor, led crusaders to the Holy Land to recover Jerusalem, which he claimed through marriage.",
-      what: "In 1229 Frederick obtained the city of Jerusalem and made a peace with the Egyptians.",
-      consequence: "Jerusalem returned to crusader rule under that peace, and the expedition had gained the city.",
+      cause: "Frederick II, Holy Roman emperor and king of Sicily, set out to recover Jerusalem for the crusader kingdom.",
+      what: "In 1229 he made peace with al-Kamil of Egypt, and Jerusalem was handed back with very little fighting.",
+      consequence: "Crusaders ruled in Jerusalem again under that peace, sharing the city for much of the next fifteen years.",
     },
     secondary: {
-      cause: "The emperor Frederick II claimed Jerusalem’s crown through marriage and gathered crusaders for an expedition to the Holy Land. He went east to recover the city. A delay on the road is told in one list and not in the other, so the pause is not part of the cause used here. The bride’s name and a quarrel with the pope belong to one narrative only. The shared cause is his decision to lead crusaders east for Jerusalem.",
-      what: "The year 1229 is when Jerusalem changed hands again. Frederick obtained the city and concluded a peace with the Egyptians. One narrative stresses talk more than combat, and the year list speaks of capture together with the peace. A month, a coastal town, and the sultan’s personal name stay out. The course that stands is his acquisition of Jerusalem in 1229 together with that Egyptian peace.",
-      consequence: "Crusader authority returned to Jerusalem under the peace Frederick had made. How long the restored hold lasted, and whether sickness sent him home, are each printed once and are not used. Later loss of the city is another event. The result that remains is Jerusalem back in crusader hands in 1229, on the terms of the peace with the Egyptians.",
+      cause: "The Sixth Crusade opened seven years after the Fifth, with Frederick II at its head and the Teutonic grand master Hermann of Salza among his companions. He was already emperor and king of Sicily, and in 1228 he was under excommunication by Pope Gregory IX while he still pressed the expedition. The aim was Jerusalem and the rest of the Holy Land, but the method was talk with Egypt rather than a new storm of the walls.",
+      what: "Envoys of al-Malik al-Kamil agreed a power-sharing settlement. The Treaty of Jaffa gave Jerusalem back to the crusaders, and with it Nazareth, Sidon, Jaffa and Bethlehem. Ayyubid Damascus, under al-Nasir Dawud, stood on the other side of the diplomacy even while Egypt bargained. The settlement was still reckoned a crusader success.",
+      consequence: "For much of the following fifteen years the kingdom of Jerusalem held a partial, negotiated authority in the holy city and in those other towns. Christian and Muslim government sat together there, which marked this expedition off from the fighting crusades. The city had been regained without a great battle, and the bargain, not a siege train, was the weapon that did it.",
     },
     university: {
-      cause: "Frederick II is the Holy Roman emperor whom these records send toward Jerusalem. He asserted a claim to that crown through marriage and gathered crusaders for the passage to the Holy Land. Opposition that slowed him before he sailed is named in the year list alone. Negotiators and a dispute with the papacy belong to the longer narrative. The cause both records support is his choice to lead crusaders east so that Jerusalem, claimed through marriage, might be recovered.",
-      what: "Recovery and peace came together in 1229. The emperor secured Jerusalem and an agreement with the Egyptian side. The longer narrative calls the method diplomatic dealing. The year list uses the language of capture and then of a peace with the Egyptians. A month, the place of the signing, and the ruler’s personal name on the Egyptian side are not in both, so they are omitted. No strength is copied. The action that remains is Frederick’s acquisition of Jerusalem in 1229, bound up with peace with the Egyptians.",
-      consequence: "The holy city was once more under crusader authority. Frederick’s peace is what both records treat as part of that return, beside whatever verb they choose for the transfer itself. A term of years for the restored hold appears in only one narrative, and a sickness that sent the emperor home appears in only the other, so neither duration nor illness is stated. A later loss of the city is a different event. What stands is the restoration of crusader rule in Jerusalem in 1229 through the peace Frederick concluded with the Egyptians.",
+      cause: "Dating the expedition is already a small problem of chronology. One formulation runs from 1228 to 1229 and calls it the crusade of Frederick II; the formal span is 1227 to 1229. Either way it began seven years after the Fifth Crusade failed, and it was led by a ruler who combined the western empire with Sicily. Gregory IX’s excommunication in 1228 meant the emperor negotiated while the papacy withheld communion. That ban did not stop Hermann of Salza, the English bishops Peter des Roches and William Briwere, or the military orders from appearing in his company. Legitimacy and diplomacy were pulling apart before any treaty was sealed.",
+      what: "The instrument was the Treaty of Jaffa, reached with envoys of al-Kamil, sultan in Egypt. It restored Jerusalem, Nazareth, Sidon, Jaffa and Bethlehem. The narrative is explicit that very little fighting occurred, and that the arrangement was a shared Christian and Muslim government inside Jerusalem. Calling the same result a crusader victory, as the heading does, stretches a military word over a negotiated handover. Damascus under al-Nasir Dawud, with Fakhr al-Din among the Ayyubid names, shows the sultanate was not a single court: Egypt could concede a city that another Ayyubid prince still had reason to resent.",
+      consequence: "Restored control is carefully qualified. The kingdom regained some authority over Jerusalem for much of the next fifteen years, not a permanent or exclusive possession, and the same limit applies to the other restored towns. Fifteen years is a political horizon, not a promise that the walls would stay Christian. The episode matters because it shows a crusade succeeding by treaty while its leader was excommunicate, and because shared rule in the holy city stored up a conflict that later soldiers, not these envoys, would have to face.",
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Sixth_Crusade", publisher: "Wikipedia" },
-    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+    {
+      url: "https://en.wikipedia.org/wiki/Sixth_Crusade",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "A far-off ruler took cross-bearing men to reclaim a wedding-linked town.",
+    what: "He got the sacred town and struck a quiet deal nearby.",
+    consequence: "Cross-bearing men held the sacred town again because of that deal.",
+  },
 };
 
 export const alfonsoVi: EraFigure = {
@@ -1992,28 +2085,39 @@ export const sagrajas1086: EraEvent = {
   fronts: ["iberia"],
   countries: ["León", "Almoravids"],
   figures: ["alfonso_vi", "yusuf_ibn_tashfin"],
-  note: "The battle narrative dates the fight to 23 October 1086, also calls it Zalaca or Zallaqah, and places it north of Badajoz. It styles Alfonso VI king of Castile as well as of León, and spells the Almoravid king Yusuf ibn Tashfin. The year list dates only 1086, spells him Yusuf ibn Tashfm, and says Arab princes of Spain helped. The October day, Badajoz, Zalaca, Castile, and the carts of heads are not in both.",
+  note: "The battle notice dates Zalaca, or Sagrajas, to 23 October 1086 just north of Badajoz, and quotes Bernard F. Reilly for an army of about 2,500. It also prints incompatible strengths and losses drawn from Muslim, English and Spanish traditions, citing David Levering Lewis and Ronald A. Messier. A chronology of events outside imperial China marks 1086 and does not describe the field, so the October day, Badajoz and the tallies rest on the battle notice.",
   levels: {
     primary: {
-      cause: "Alfonso VI of León met Yusuf, the Almoravid king, who had the help of Muslim rulers in Spain.",
-      what: "In 1086 Yusuf’s Almoravids defeated Alfonso VI at the Battle of Sagrajas.",
-      consequence: "Alfonso VI was beaten at Sagrajas. The victory belonged to Yusuf and the Almoravids.",
+      cause: "Alfonso VI of León marched against Yusuf, the Almoravid ruler, who had Muslim princes of Spain beside him.",
+      what: "In 1086 Yusuf’s Almoravids beat Alfonso at Sagrajas, also called Zalaca, north of Badajoz.",
+      consequence: "Alfonso’s advance stopped. The day belonged to Yusuf and the Almoravid host.",
     },
     secondary: {
-      cause: "A monarch of León, Alfonso VI, came against Muslim rulers in Spain who stood with the Almoravids of North Africa. That help put Yusuf, their king, on the same ground. A day within the year, a town said to lie north of the fighting, and a second kingdom in Alfonso’s title are each printed once. The step the notices share is his meeting, in 1086, with the Almoravid king those rulers supported.",
-      what: "The Battle of Sagrajas is where the defeat fell. Yusuf’s host beat Alfonso VI in 1086. One notice tells a long fight and a second name for the ground. The year list tells the defeat and then a display of heads, which the other notice does not require. No total of men is copied. The course that stands is Yusuf’s victory over Alfonso VI at Sagrajas in that year, with the Muslim rulers of Spain on his side.",
-      consequence: "The field remained with the Almoravids. Alfonso VI had been defeated, and the push he had made was checked at Sagrajas. Anything claimed about carts of heads, or about a town just north of the ground, belongs to a single notice. Later campaigns are a sequel. What remains is a lost battle for Alfonso and a gained one for Yusuf’s Almoravids in 1086.",
+      cause: "After Toledo, Alfonso faced a new army from across the strait. Yusuf ibn Tashfin came with Almoravid troops, joined by al-Mu’tamid of Seville, al-Mutawakkil of Badajoz, Abdallah ibn Buluggin of Granada and Tamim of Málaga.",
+      what: "On 23 October 1086 the armies met at Zalaca, just north of Badajoz. Alfonso had help from Álvar Fáñez, and from Aragon under Sancho Ramírez. Rodrigo Muñoz and Vela Ovéquiz were killed. The Almoravid line, with the taifa contingents, broke the Leonese array.",
+      consequence: "The king was wounded and his offensive collapsed on the field. Christian losses are remembered as severe, and the Almoravid victory put a North African power into the politics of the peninsula.",
     },
     university: {
-      cause: "Alfonso VI is the sovereign of León whom these records set opposite the Almoravids in 1086. Muslim rulers in Spain, pressed by his success, gave their help to that North African power, and its king, Yusuf, came. The longer narrative calls those rulers taifas and builds the correspondence that brought the host across. The year list speaks of Arab princes and of help given on the day. Those labels are not the same, so neither label is the cause. What both records support is his collision, as sovereign of León, with an Almoravid king whom Muslim rulers in Spain supported.",
-      what: "Sagrajas is the battle in which Alfonso VI was defeated. The year is 1086, and Yusuf commanded the Almoravid side. One narrative dates an October day, offers further names for the ground, and sets the field north of a city the year list never mentions. The shorter list stresses the defeat itself and a spectacle afterwards that the battle narrative does not print. Strengths of either host stay out. The action both records will bear is Yusuf’s defeat of Alfonso VI at Sagrajas in 1086, Muslim rulers from Spain standing with the Almoravids.",
-      consequence: "Losing Sagrajas cost Alfonso VI the field and stopped the advance those pages have been following. Yusuf’s Almoravids held the ground. A display meant to advertise the victory, and a claim that the dynasty already ruled much of Spain, are each printed once and are not required here. Fighting in later years is another story. The result that remains is narrower: at Sagrajas in 1086 the Almoravid king had beaten Alfonso VI, and the Muslim rulers who had given that help had their champion’s victory.",
+      cause: "Sagrajas, or Zallaqa, is the battle in which the Almoravid emir Yusuf ibn Tashfin answered the fall of a great taifa capital by fighting Alfonso VI in the open. León, Castile and Aragon stood on one side, and a coalition of Almoravids with the taifas of Seville, Badajoz, Granada, Málaga and Albarracín on the other. That coalition is the political fact worth holding: peninsular princes who had recently been rivals accepted a Maghribi commander because the loss of Toledo had changed their risk. Bernard F. Reilly’s study of Christian and Muslim Spain follows that alignment through the politics of the decade.",
+      what: "Reilly puts Alfonso at Zalaca just north of Badajoz on 23 October 1086 with about 2,500 men. Set beside that modest figure are incompatible host-sizes: Muslim figures of 60,000 to 80,000 Christians against 48,000 Muslims, English figures of 80,000 against 25,000, and Spanish figures that keep Reilly’s 2,500 and give the other side 7,500, said to be about three times the Castilian number after Abdallah of Granada arrived. David Levering Lewis and Ronald A. Messier are the authorities cited for those larger contrasts. No reading can treat all three columns as measurement. They are a quarrel about scale.",
+      consequence: "The argument over the dead is just as wide: a Muslim claim that only 500 Christians lived, an English claim of 24,000 dead, and a Spanish claim of 1,250. What survives the quarrel is the outcome itself. Alfonso was wounded, named lieutenants were killed, and the Almoravid emir won a field battle north of Badajoz. Strategically, a North African dynasty had shown it could halt the Leonese-Castilian run of annexations. How many bodies lay on the field is not recoverable from these columns, and should not be written as a single total.",
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Battle_of_Sagrajas", publisher: "Wikipedia" },
-    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Sagrajas",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "Desert fighters crossed into the peninsula. Local chiefs stood with them.",
+    what: "Those fighters beat the northern ruler on a dry plain.",
+    consequence: "The northern ruler lost that clash. Desert fighters kept the glory.",
+  },
 };
 
 export const yusufIbnTashfin: EraFigure = {
@@ -2066,6 +2170,11 @@ export const kiev1240: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "A fierce steppe captain marched his riders up to a wooden town.",
+    what: "During that year his riders stormed the wooden town and looted it.",
+    consequence: "The wooden town now belonged to the steppe captain and his riders.",
+  },
 };
 
 export const batuKhan: EraFigure = {
@@ -2095,29 +2204,40 @@ export const baghdad1258: EraEvent = {
   fronts: ["asia"],
   countries: ["Mongols"],
   figures: [],
-  note: "The siege narrative dates the fall to early 1258, names Hulegu, calls the city the Abbasid capital, and gives a winter span of days. The year list says that in 1258 the Mongols captured Baghdad and ended Seljuk rule in Iraq. Hulegu, the Abbasids, the Seljuks, and the days are not in both.",
+  note: "The siege, also called the sack, is placed in early 1258 and dated from 29 or 30 January to 10 February, thirteen days, under Hulegu against the caliph al-Musta’sim. Mongol strength is given as 138,000 to 300,000, with Armenian, Georgian and Chinese auxiliaries, against 50,000. Hulegu’s toll is 200,000 killed; Muslim reports run from 800,000 to 2,000,000. The Abbasid caliphate fell, and Mesopotamia was annexed.",
   mapNote: "Baghdad is the city the Mongols captured in 1258, so the point sits on the city itself.",
   levels: {
     primary: {
-      cause: "A Mongol army came against Baghdad, the great city that still stood in their path.",
-      what: "In 1258 the Mongols captured Baghdad. The city fell and was sacked.",
-      consequence: "Baghdad was in Mongol hands. The capture ended the city’s defence, and the sack followed.",
+      cause: "Hulegu Khan brought a great Mongol army against Baghdad, capital of the Abbasid caliph al-Musta’sim.",
+      what: "Early in 1258 the city was besieged, captured and sacked. The Abbasid caliphate fell with it.",
+      consequence: "Mesopotamia passed under Mongol rule, and Baghdad was left in the hands of the victors.",
     },
     secondary: {
-      cause: "Mongol power had reached the region of Baghdad by 1258, and an army was sent against the city. The captain’s personal name is printed in one notice only, so no officer is asserted. A day within the year, and the dynasty said to have ended, belong to one notice only. The setting the notices share is a Mongol attack on Baghdad in 1258.",
-      what: "Capture is the event the notices agree on. In 1258 a Mongol army took Baghdad and sacked it. One notice tells a siege of a few weeks and then the fall. The year list says the Mongols captured the city. No total of soldiers or of the dead is copied. The course that stands is the Mongol capture and sack of Baghdad in that year.",
-      consequence: "The city did not survive as it had been. Baghdad fell to the Mongols in 1258, and the sack followed the capture. Which older realm is said to have ended with the city, and the fate of its ruler, are each printed once and are not used. What remains is Baghdad taken and sacked by the Mongols in 1258.",
+      cause: "Hulegu’s army was not a single steppe column. The strength listed for it runs from 138,000 to 300,000 and includes auxiliaries from Armenia, Georgia, China and elsewhere. Named with him are Baiju, Kitbuqa and Guo Kan, and also the Armenian princes Zakare and Prosh. Inside the city, the caliph al-Musta’sim and his vizier Muhammad ibn al-Alqami faced them with a force given as 50,000.",
+      what: "The siege is also called the sack. It began on 29 or 30 January 1258 and ended on 10 February, thirteen days later. The result was a Mongol victory, the annexation of Mesopotamia, and the fall of the Abbasid caliphate. Baghdad, long the seat of that caliphate, was taken by storm of events if not by a fully described assault.",
+      consequence: "Two tolls of the dead cannot be added together. Hulegu’s own figure is 200,000 killed. Muslim reports speak of 800,000 to 2,000,000. Either number is a catastrophe; together they are rival estimates of one sack. What remains after the argument over bodies is political: Abbasid rule ended, and the Mongol power held Mesopotamia.",
     },
     university: {
-      cause: "Baghdad in 1258 was the city a Mongol army was sent to take. These records do not share a captain’s name, and they do not agree on which dynasty fell with the walls, so neither the officer nor the dynasty is the cause. The longer narrative builds provocations and a march that closed on the capital. The year list opens on the capture itself. The cause both records support is the Mongol decision to attack Baghdad in 1258 and to carry that attack through to the city.",
-      what: "The operation closed when Baghdad changed hands. A Mongol army captured the city in 1258 and sacked it. One narrative stresses a siege measured in weeks, a winter day, and a ruler put to death. The year list stresses capture and does not print that day or that death. Because they do not share those details, the capture is told as the work of a Mongol army in 1258, not as the deed of one named officer. No tally of the host is copied. The action that remains is the Mongol capture and sack of Baghdad in 1258.",
-      consequence: "Losing Baghdad cost the city its independence under the blow both records describe. The Mongol army held it after the sack. A wider claim about which realm ended, and a count of the people killed, are each printed once and are not required here. Later campaigns are another story. The result that remains is narrower: Baghdad had been captured and sacked by the Mongols in 1258, and the defence of the city had failed.",
+      cause: "Scale is the first historical problem, and it is not a minor one. A range of 138,000 to 300,000 for the besiegers, already swollen by Armenian, Georgian and Chinese contingents, against 50,000 in the defence, describes either a comfortable superiority or an almost incredible concentration. The width of the Mongol range is a warning that the total was compiled, not counted on a single morning. Naming Baiju, Kitbuqa, Guo Kan and the Caucasian princes shows a composite command: steppe generals, a Chinese officer, and local Christian auxiliaries under a Chinggisid prince. The caliphal side is much narrower in the record, essentially al-Musta’sim and Ibn al-Alqami.",
+      what: "Chronology is tighter than the body count. Early 1258 is the season; the dated span is 29 or 30 January to 10 February, thirteen days. A siege of under a fortnight that ends a caliphate is a political fact even if the engineering of the walls is undescribed. The double name, siege and sack, insists that capture and plunder were one episode, not a surrender followed by a quiet occupation. Casualty figures then diverge so far that they measure horror and allegiance more than demography: 200,000 in Hulegu’s reckoning, and 800,000 to two million in Muslim ones. Choosing either total as exact would fake a precision the reports refuse.",
+      consequence: "Annexation of Mesopotamia and the fall of the Abbasids are the results that do not depend on which death toll is preferred. A caliphate that had lasted centuries ceased to be a territorial power in Baghdad. The argument over numbers will continue because the sources were parties to the event, the victor counting one way and the conquered community another. For the history of the Islamic heartland the durable change is sovereignty: the city that had embodied Abbasid authority passed into Mongol hands in the winter of 1258.",
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258)", publisher: "Wikipedia" },
-    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "Steppe riders marched on a famous walled town that blocked their road.",
+    what: "That year the riders broke in and looted the walled town.",
+    consequence: "The walled town belonged to the riders once its guards failed.",
+  },
 };
 
 export const edessa1144: EraEvent = {
@@ -2129,30 +2249,40 @@ export const edessa1144: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["Zengids", "Edessa"],
   figures: ["zengi"],
-  note: "The siege page dates the wall’s collapse to 24 December and the citadel’s surrender to 26 December, and it spells the attacker Zengi. It also calls the city present-day Sanliurfa. The crusade survey says the city fell on December 24, 1144, after a month. The year list says that on Christmas Eve a Seljuq leader, Zangi, broke the walls, and it gives a toll of thousands. The same year list calls Edessa modern Urfa. The 26 December handover, the spelling Zangi, and that toll are not in every page. The day used here is 24 December 1144.",
+  note: "The siege article dates the fall to 24 December 1144 and names Imad al-Din Zengi, atabeg of Mosul and Aleppo, and it places his arrival on 28 November. World History Encyclopedia uses Imad ad-Din Zangi and the same day, 24 December 1144. A civilian toll in the thousands, and a citadel surrender two days later, are not stated in both.",
   mapNote: "Edessa, the city Zengi took on 24 December 1144, is the place now called Şanlıurfa, so the point sits on that city.",
   levels: {
     primary: {
-      cause: "Zengi brought his army against Edessa, the Crusader city in the north.",
-      what: "On 24 December 1144 the wall failed and his troops entered. Edessa fell that day.",
-      consequence: "Crusader rule in Edessa ended. Zengi held the city after the breach.",
+      cause: "Edessa, the northern crusader county, lay open to the ruler of Mosul and Aleppo.",
+      what: "On 24 December 1144 Imad al-Din Zengi’s soldiers entered the city, and the crusader capital fell.",
+      consequence: "The county was lost. News of the fall brought calls in Europe for the Second Crusade.",
     },
     secondary: {
-      cause: "Edessa was the northern Crusader city, and in 1144 Zengi moved against it. He is the leader these pages set over the attack. A count who had marched away with the soldiers, and the neighbour that count had gone to help, are printed in the longer pages and missing from the year list, so they are not the cause. The step the pages share is Zengi’s attack on Edessa.",
-      what: "The city fell on 24 December 1144, when the wall gave way and Zengi’s troops came in. One page spells him Zangi and speaks of Christmas Eve, and it counts the dead in thousands. Another dates a handover of the citadel two days later. Those extras stay out. No strength of either side is copied. The course that stands is the fall of Edessa on that December day.",
-      consequence: "The northern Crusader city was lost, and Zengi kept it. A summons to another crusade, and a figure for people sent into slavery, belong to single pages and are not used. Later wars around the county are a sequel. What remains is Crusader rule ended at Edessa, with the city in Zengi’s hands.",
+      cause: "Edessa stood on the edge of the Syrian steppe, rich as a market and weak as a garrison. Its count drew his field army away toward Aleppo. Zengi, atabeg of Mosul, used that absence and the death of King Fulk to march north.",
+      what: "The siege closed in late November and lasted into Christmas week. On 24 December the wall was lost, troops poured through, and people who could not reach the citadel were cut down in the crush. The Muslim ruler of Aleppo as well as Mosul now held the first crusader capital.",
+      consequence: "Latin Outremer had lost its furthest city. Pope Eugenius III answered with a crusading appeal, and Conrad III and Louis VII took the cross. Retaking Edessa, not a fresh march on Jerusalem, was the stated aim of that second expedition.",
     },
     university: {
-      cause: "Zengi is the commander these records name when Edessa was attacked in 1144. The city was a Crusader possession in the north, the earliest of those states and the one most open to a blow from the Muslim powers inland. How the count came to leave, and which neighbour he had gone to join, are told at length in the siege pages and omitted from the year list, so neither the count nor that neighbour is the cause. The year list calls the attacker a Seljuq leader and spells him Zangi. The siege pages spell Zengi and follow him to the walls. Spelling and the empty streets are not required to state why the attack came. What the siege pages and the year list support together is his decision to throw an army against Edessa in 1144.",
-      what: "The breach and the fall belong to 24 December 1144. Zengi’s men entered Edessa when the wall failed, and Crusader possession of the city ended. A siege page builds the mining, a named opening in the wall, and a rush through the gap, then a citadel handed over on 26 December. A crusade survey compresses the same month to a fall on that December day. The year list puts the breach on Christmas Eve and adds a toll of thousands killed or enslaved. That opening, the later handover, the spelling Zangi, and the toll are each missing from at least one page, so none of them is asserted. No tally of the army is copied. The action the pages will bear together is Zengi’s capture of Edessa on 24 December 1144.",
-      consequence: "Edessa’s fall took the northern Crusader city out of Latin hands and left it with Zengi. The year list treats the breach as a catastrophe that stirred a French cleric to preach another crusade, and it dwells on slaughter and slavery. The siege pages turn instead to what remained of the county west of the Euphrates and to Zengi’s death two years later. The preacher, the enslaved thousands, the river frontier, and that later death are not common, so they stay aside. A wider holy war is another story. The result that remains is narrower: on 24 December 1144 Edessa had fallen to Zengi, and Crusader command of the city had ended.",
+      cause: "Edessa’s fall is best read as the failure of a distant county that lived by alliance with neighbouring Turkish princes. Joscelin II’s march to support an Artuqid partner stripped the city of its army. Zengi, already expanding from Mosul into Aleppo, did not need a long war of conquest once the field force had left. Fulk’s death in 1143 had removed the Jerusalem king who might have answered faster.",
+      what: "The assault of 24 December 1144 is dated alike by the county’s narrative and by surveys of the Second Crusade. Panic at the breach killed many before any orderly surrender of the citadel. Later memory called the capture a decisive Muslim victory because it was the first loss of a crusader capital, not because the garrison had been large.",
+      consequence: "Eugenius III’s bull framed a general defence of the Latin East rather than a named war on Zengi alone. Conrad III and Louis VII led armies in person, the first such royal crusade. Their subsequent choice of Damascus, and the failure there, grew from this December loss. Edessa itself was not restored. Papal letters, not a royal council, carried the appeal through France and the German lands.",
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Siege_of_Edessa_(1144)", publisher: "Wikipedia" },
-    { url: "https://www.newworldencyclopedia.org/entry/Second_Crusade", publisher: "New World Encyclopedia" },
-    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Edessa_(1144)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2020/https://www.worldhistory.org/Second_Crusade/",
+      publisher: "World History Encyclopedia",
+    },
   ],
+  story: {
+    cause: "A powerful war-leader marched towards a holy-war town.",
+    what: "One winter morning the stone barrier broke. His soldiers poured through.",
+    consequence: "Holy-war masters lost the town. The war-leader kept it once the barrier split.",
+  },
 };
 
 export const zengi: EraFigure = {
@@ -2183,30 +2313,40 @@ export const damascus1148: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["France", "Germany"],
   figures: ["louis_vii", "conrad_iii"],
-  note: "The crusade narratives place Louis VII and Conrad III at Jerusalem in 1148 and then at a failed attack on Damascus. One dates the fighting 24–28 July. The other has 23 July and a retreat on 28 July, and it names Darayya. The first approach is south in one page and west in the other, so no side of the city is stated. A year list files the crusade under 1147, calls Louis a Spanish king, and numbers the German king Conrad II. Those three wordings are not used.",
+  note: "The siege article dates the attack 24–28 July 1148 and names Louis VII of France and Conrad III. World History Encyclopedia dates the arrival 24 July 1148 and says the siege was abandoned after four days for lack of water, under the same two kings. A May council is placed in Jerusalem in the siege article and at Acre in the crusade survey, so the meeting-place is left open.",
   mapNote: "In 1148 the crusaders reached Jerusalem, assembled at Tiberias in July, and marched on to Damascus.",
   levels: {
     primary: {
-      cause: "Louis VII of France and Conrad III of Germany had brought their crusade as far as Jerusalem.",
-      what: "In July 1148 they left Jerusalem and attacked Damascus. The siege failed.",
-      consequence: "Damascus was not taken. The army retreated, and the attack on the city was over.",
+      cause: "The Second Crusade, led by King Louis VII and King Conrad III, had come to the kingdom of Jerusalem after heavy losses on the road.",
+      what: "On 24 July 1148 the crusaders opened a siege of Damascus. Fighting lasted only a few days.",
+      consequence: "The army abandoned the siege. Damascus stayed in Muslim hands, and the expedition’s eastern campaign failed.",
     },
     secondary: {
-      cause: "Louis VII, king of France, and Conrad III, the German king, carried a crusade into the east and reached Jerusalem in 1148. Their hosts had already been worn down on the road. A year list dates the whole enterprise a year earlier and gives Conrad a different numeral, so neither that year nor that numeral is used. The setting the crusade pages share is the two kings at Jerusalem, ready to strike a Muslim city.",
-      what: "In July 1148 the army left Jerusalem and attacked Damascus. The siege did not take the city, and the attackers retreated. One page spreads the fighting across the last days of July and argues about which side of the walls they chose first. Another names a village on the approach and a bribe. Those details are not in both and are not used. No total of soldiers is copied. The course that stands is a failed attack on Damascus in that July, begun after Jerusalem.",
-      consequence: "The crusade did not gain Damascus. Louis and Conrad drew off, and the city stayed with its defenders. Iberian victories in the same years, and a quarrel between the French king and his wife, belong to single pages. What remains is a retreat from Damascus in July 1148, with the attack abandoned.",
+      cause: "Edessa’s loss had been the sermon’s cause, yet the princes did not march back to that ruined county. Damascus, nearer Jerusalem and only lately an ally of the kingdom, was chosen instead. Louis VII and Conrad III, both short of the men lost in Anatolia, joined the host of the kingdom.",
+      what: "The column reached the orchards outside Damascus on 24 July 1148 and at once invested the place. Water failed the besiegers. Within four days, and by 28 July at the latest, the attack was broken off. Losses were heavy and no lodgement was held.",
+      consequence: "The Second Crusade’s eastern aim ended in retreat. Muslim Damascus was not added to the Latin states, and the reputation of royal crusading suffered. Conrad suspected bad faith among local Christians. The city remained a power between Jerusalem and Aleppo.",
     },
     university: {
-      cause: "Louis VII is the French king, and Conrad III the German king, whom the crusade narratives bring to Jerusalem in 1148. They had crossed Europe and Anatolia at the head of separate hosts, and those hosts arrived thinned by defeat. A short year list files the same expedition under 1147, calls Louis a Spanish king, and numbers Conrad as the second of that name. Those three slips are not the cause. The council that chose the target, whether held at Jerusalem or at Acre, is likewise told differently and is not asserted. What the narratives support is the arrival of those two kings at Jerusalem, and their choice to spend the army that remained on an attack against Damascus.",
-      what: "July 1148 is when the attack was made. The army went from Jerusalem to Damascus and failed to take the city. A siege page dates the fighting from the 24th to the 28th and has the host approach from the south before shifting. A crusade survey has an arrival on the 23rd at a village outside the walls, then a move to the eastern plain, and a retreat on the 28th. Days inside the month, the village, and the side of the city first chosen are not the same in both, so the action is told by the month alone. No headcount is copied. The operation both narratives will bear is the failed assault on Damascus in July 1148, after the kings had reached Jerusalem.",
-      consequence: "Damascus stayed untaken, and the crusade in the east closed in retreat. Louis and Conrad left the siege. One narrative then sends the German king toward Ascalon and keeps the French king in Jerusalem into the next year. The other stresses mutual blame and the preacher’s humiliation in Europe. Ascalon, the extra year in Jerusalem, and that humiliation are not required here. The result that remains is the abandonment of the attack on Damascus in July 1148, the city still in Muslim hands and the crusade without that prize.",
+      cause: "Choosing Damascus rather than Edessa has been called a strategic puzzle. The Burid city had fought beside Jerusalem against Zengi only a few years earlier, and Usama ibn Munqidh had helped arrange that older understanding. By 1148 the alignment had shifted, and a council of newly arrived princes preferred a prestigious target close to Jerusalem over a march back to a county already lost.",
+      what: "Operations ran from 24 July and collapsed inside four days, the siege article closing the dates at 28 July. Thirst, not a storm of the walls, is the reason given for the withdrawal. Accusations of bribery, aimed by Conrad III at local Christians, show how quickly a short failure was politicised. No source used here fixes which side of the city was attacked first.",
+      consequence: "The defeat confirmed that a royal expedition could not repair the 1144 loss. Damascus drifted toward Nur al-Din, and the Latin states stayed on the defensive. Military prestige gained in 1099 was measured, unkindly, against a siege measured in days. Later crusade planning treated Egypt, not inland Syria, as the softer approach. Royal leadership had been tested and found wanting.",
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Second_Crusade", publisher: "Wikipedia" },
-    { url: "https://www.newworldencyclopedia.org/entry/Second_Crusade", publisher: "New World Encyclopedia" },
-    { url: "https://en.wikipedia.org/wiki/Siege_of_Damascus_(1148)", publisher: "Wikipedia" },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Damascus_(1148)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2020/https://www.worldhistory.org/Second_Crusade/",
+      publisher: "World History Encyclopedia",
+    },
   ],
+  story: {
+    cause: "Louis of France and Conrad of Germany had reached the east.",
+    what: "On 24 July 1148 their army started a siege of Damascus.",
+    consequence: "The attack failed within days, and the city was not taken.",
+  },
 };
 
 export const louisVii: EraFigure = {
@@ -2254,29 +2394,40 @@ export const jerusalem1244: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["Ayyubids", "Khwarezmians"],
   figures: [],
-  note: "The siege page spells the allies Khwarazmians, dates the assault 15 July 1244 and a tower’s surrender 23 August, and describes tombs in the Church of the Holy Sepulchre. The year list spells them Khwarezmians, names Salih Ayyub, and says only that Jerusalem was recaptured from the Crusaders in 1244. The days, the church, and the personal name are not in both.",
+  note: "The siege heading gives 15 July 1244, an Ayyubid victory, and the Muslim capture of Jerusalem. As-Salih Ayyub and Khwarazmian mercenaries are named, with a strength of 10,000 against an unknown defending number. It records 6,000 Christian civilians massacred at the Tower of David and 300 escaped to Jaffa. Guangqiu Xu’s year-list does not repeat the July day or the deaths at the Tower of David.",
   mapNote: "Jerusalem is the city Khwarezmian allies took from the Crusaders in 1244, so the point sits on that city.",
   levels: {
     primary: {
-      cause: "An Ayyubid ruler allied with Khwarezmian soldiers and sent them against Jerusalem.",
-      what: "In 1244 those allies attacked the city. Jerusalem fell and was taken from the Crusaders.",
-      consequence: "The Crusader hold on Jerusalem ended. The city had been recaptured by that allied force.",
+      cause: "The Ayyubid ruler as-Salih Ayyub joined with Khwarazmian mercenaries and sent them against crusader Jerusalem.",
+      what: "In 1244 those allies attacked the city. Jerusalem fell, and Muslim rule replaced the crusader hold.",
+      consequence: "The crusader kingdom lost Jerusalem. Many Christian civilians died in the city, and some survivors fled towards Jaffa.",
     },
     secondary: {
-      cause: "Jerusalem was again a Crusader city when, in 1244, an Ayyubid ruler joined with Khwarezmian soldiers and turned them against it. The longer page spells those soldiers Khwarazmians and says their own empire had already been destroyed. The year list spells Khwarezmians and names the Ayyubid ruler. The personal name and the older empire are not in both, so they are not the cause. The step the pages share is that alliance, and the decision to attack Jerusalem.",
-      what: "The city was taken in 1244. Khwarezmian allies of the Ayyubid ruler attacked Jerusalem, and it fell. One page dates a day in July for the siege and a later surrender in August, and it describes tombs broken in a church. The year list says only that the city was recaptured from the Crusaders. No total of the dead is copied. The course that stands is the loss of Jerusalem in that year to the allied attack.",
-      consequence: "Crusader possession of Jerusalem ended with the attack. The allied force held the city. A massacre of people who had marched out, and a promise of safe conduct that was broken, are told once and are not used. Later battles in the same war are a sequel. What remains is Jerusalem recaptured in 1244, no longer in Crusader hands.",
+      cause: "As-Salih Ayyub, leading the Ayyubid sultanate, did not rely on his own household troops alone. He used Khwarazmian mercenaries, soldiers displaced from the wreck of Khwarazm, as the striking arm against the kingdom of Jerusalem. The attack belongs to the crusading wars in the Levant and is dated in the heading to 15 July 1244.",
+      what: "The city was taken. The result is recorded as an Ayyubid victory and a Muslim capture of Jerusalem. A strength of 10,000 is given for the assailants, with the defender’s number left blank. At the Tower of David, 6,000 Christian civilians were massacred. Three hundred escaped towards Jaffa.",
+      consequence: "Crusader possession of Jerusalem ended in that summer assault. The massacre at the Tower, more than any field manoeuvre outside the walls, is the human cost the summary chooses to record. Jaffa remained a refuge for the few hundred who got out, so the fall of the holy city did not empty every crusader port on the coast.",
     },
     university: {
-      cause: "Jerusalem in 1244 was the city an Ayyubid ruler chose to retake, and he did it with Khwarezmian allies. The siege page calls those allies the remnant of a realm the Mongols had already ruined, and it recalls how a treaty of 1229 had put the city in Christian hands without a fight. The year list names the Ayyubid ruler Salih Ayyub and says he allied with the Khwarezmians. The Mongol ruin, the old treaty, and that personal name are not printed in both, so they are not the cause. Spelling of the allies’ name also differs, and the form used here is the year list’s. What both pages support is his alliance with those soldiers and their attack on Crusader Jerusalem in 1244.",
-      what: "The capture is the work of 1244. The allied soldiers attacked Jerusalem and the city fell out of Crusader hands. A siege page times the assault to 15 July and a tower’s surrender to 23 August, then dwells on a plundered quarter and royal tombs opened in the Church of the Holy Sepulchre. The year list has no day and no church. Because the days are not shared, the loss is told by the year alone. No figure for the people killed is copied. The action both pages will bear is the allied capture of Jerusalem in 1244.",
-      consequence: "Losing Jerusalem cost the Crusaders the city they had recovered in the previous generation. The allied force kept it. One page follows the fall with a broken promise and a killing of those who left, and with a few hundred who reached Jaffa. The year list stops at the recapture. The promise, the killing, Jaffa, and any later field battle are left aside. What both pages affirm is that in 1244 Jerusalem had been taken back from the Crusaders by the Ayyubid ruler’s Khwarezmian allies.",
+      cause: "The political instrument was an alliance between an Ayyubid sultan and a mercenary corps from the former Khwarazmian empire. That choice matters for how the siege should be classed. It was not a Frankish civil war, and it was not a Mongol raid. It was an Ayyubid recovery of Jerusalem carried out in large part by hired soldiers whose own state had already been destroyed. The heading dates the opening to 15 July 1244 and names as-Salih Ayyub, while the commander on the crusader side is left unknown. Absence of a named defender is itself a clue to how thin the garrison’s political identity had become.",
+      what: "Figures are few and sharp. Ten thousand is the only strength stated, set against an unknown defending force, so the odds cannot be turned into a ratio. Civilian deaths are given as 6,000 at the Tower of David, with 300 reaching Jaffa. Those are not military casualties of a pitched battle; they are the toll of a captured city. The record gives the capture, the massacre and the escape to the coast, without a described breach or a named relief army. What is secure is that Jerusalem changed hands and that the civilian toll was terrible.",
+      consequence: "Territorial change is stated without decoration: Muslim capture of Jerusalem, and the end of crusader rule there. The wider Levant campaign still had other battles after this one, which prevents reading the Tower of David as the last act of the crusades. It was, however, the end of the negotiated Christian presence in the holy city that diplomacy had restored earlier in the century. Survivors at Jaffa show a coast that still held, and a kingdom that had lost its sacred capital while keeping a harbour.",
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1244)", publisher: "Wikipedia" },
-    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1244)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "A desert ruler joined paid warriors and aimed them at a shrine.",
+    what: "That year the joined band struck the shrine and seized it.",
+    consequence: "Cross-bearing holders lost the shrine. The joined band kept it.",
+  },
 };
 
 export const zaragoza1118: EraEvent = {
@@ -2311,6 +2462,11 @@ export const zaragoza1118: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Siege_of_Zaragoza_(1118)", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Aragon’s King Alfonso I wanted to conquer Zaragoza. He marched his troops against the walled city.",
+    what: "Alfonso’s warriors surrounded Zaragoza in 1118. After a tough blockade, the garrison surrendered.",
+    consequence: "Zaragoza became part of Alfonso I’s kingdom. Aragonese troops occupied the city after 1118.",
+  },
 };
 
 export const alfonsoIAragon: EraFigure = {
@@ -2363,6 +2519,11 @@ export const lincoln1141: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Battle_of_Lincoln_(1141)", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Supporters of Empress Matilda marched on Lincoln. England’s King Stephen waited there with his soldiers.",
+    what: "Matilda’s fighters beat Stephen’s men at Lincoln in 1141. They seized the English king alive.",
+    consequence: "Despite locking Stephen away, Matilda failed to hold England’s throne. Her triumph proved short-lived.",
+  },
 };
 
 export const stephenOfEngland: EraFigure = {
@@ -2433,6 +2594,11 @@ export const palermo1072: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Norman_conquest_of_Sicily", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Norman troops marched up to Palermo’s walls. They set out to capture the Sicilian port.",
+    what: "Invaders overcame Palermo’s garrison in 1072. The city yielded to Norman rule.",
+    consequence: "Norman commanders governed Palermo after 1072. The conquered port remained under their control.",
+  },
 };
 
 export const kirina1235: EraEvent = {
@@ -2473,6 +2639,11 @@ export const kirina1235: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "Sundiata led warriors toward Kirina in 1235. Rival ruler Sumanguru brought troops to confront him.",
+    what: "Sundiata’s fighters routed Sumanguru’s army at Kirina. Victors claimed control of the battlefield.",
+    consequence: "Sumanguru’s authority shattered after 1235. Sundiata’s triumph sparked the rise of Mali.",
+  },
 };
 
 export const sundiata: EraFigure = {
@@ -2552,10 +2723,20 @@ export const danNoUra1185: EraEvent = {
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Battle_of_Dan-no-ura", publisher: "Wikipedia" },
-    { url: "https://www.newworldencyclopedia.org/entry/Genpei_War", publisher: "New World Encyclopedia" },
-    { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Dan-no-ura",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "Warships gathered off Dan-no-ura for a major sea clash. Emperor Antoku was aboard during 1185.",
+    what: "Fierce shipboard combat raged at Dan-no-ura. Emperor Antoku perished during the 1185 sea fight.",
+    consequence: "Following Dan-no-ura, Minamoto Yoritomo took charge. He set up military rule across Japan.",
+  },
 };
 
 export const antoku: EraFigure = {
@@ -2643,6 +2824,11 @@ export const bremule1119: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "French King Louis VI challenged Henry I over Normandy. Rival armies met during 1119.",
+    what: "Soldiers from England crushed the French king’s forces. Fierce fighting decided Brémule in 1119.",
+    consequence: "France’s monarch suffered a sharp defeat on the battlefield. England’s ruler kept firm control over Normandy.",
+  },
 };
 
 export const louisVi: EraFigure = {
@@ -2707,6 +2893,11 @@ export const constantinople1261: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "Latin rulers still occupied Constantinople. Byzantine co-emperor Michael VIII planned to reclaim the capital.",
+    what: "Michael VIII’s troops drove Latin occupiers out in 1261. Byzantines liberated their historic city.",
+    consequence: "Latin rule over Constantinople collapsed in 1261. Byzantine emperors governed their capital once more.",
+  },
 };
 
 export const michaelViii: EraFigure = {
@@ -2771,6 +2962,11 @@ export const acre1104: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "Jerusalem’s King Baldwin I planned to seize Acre. He marched his forces against the coastal port.",
+    what: "Baldwin’s warriors took Acre in 1104. Defenders yielded the town to the crusader monarch.",
+    consequence: "Acre belonged to Jerusalem’s ruler after 1104. Baldwin I firmly governed the captured port.",
+  },
 };
 
 export const baldwinI: EraFigure = {
@@ -2834,6 +3030,11 @@ export const peipus1242: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "Prince Alexander Nevsky marched warriors toward Lake Peipus in 1242. Enemies waited across the frozen water.",
+    what: "Soldiers clashed in the famous Battle of the Ice. Nevsky’s troops crushed their foes on Lake Peipus.",
+    consequence: "Invaders retreated after their 1242 setback. Alexander Nevsky secured a celebrated triumph.",
+  },
 };
 
 export const alexanderNevsky: EraFigure = {
@@ -2898,6 +3099,11 @@ export const milan1162: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "Milan defied Emperor Frederick I’s rule. He gathered troops to punish the rebellious Italian city.",
+    what: "Outmatched defenders gave up Milan in 1162. Frederick I’s soldiers marched inside and took charge.",
+    consequence: "Frederick I crushed Milan’s revolt completely. The city bowed to imperial authority after 1162.",
+  },
 };
 
 export const kalka1223: EraEvent = {
@@ -2937,6 +3143,11 @@ export const kalka1223: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "Mongol horsemen rode west into Russian lands in 1223. Russian troops gathered beside the Kalka River.",
+    what: "Mongol warriors crushed the Russian host in fierce fighting. Blood stained the Kalka River banks.",
+    consequence: "Russian forces suffered a devastating 1223 loss. Mongol invaders celebrated a major triumph.",
+  },
 };
 
 export const tunisia1270: EraEvent = {
@@ -2976,6 +3187,11 @@ export const tunisia1270: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "French monarch Louis IX sailed to North Africa in 1270. He launched a crusade targeting Tunisia.",
+    what: "Louis IX passed away during the 1270 campaign. He died while besieging Tunisia.",
+    consequence: "Without France’s king, the expedition faltered. Crusaders had lost their royal commander.",
+  },
 };
 
 export const louisIx: EraFigure = {
@@ -3036,14 +3252,15 @@ export const worms1096: EraEvent = {
       publisher: "Wikipedia",
     },
     {
-      url: "https://www.newworldencyclopedia.org/entry/First_Crusade",
-      publisher: "New World Encyclopedia",
-    },
-    {
       url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china",
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "Before marching toward the Middle East, German crusaders turned violent. They attacked local Jewish townspeople.",
+    what: "In 1096, crusader mobs slaughtered Worms’s Jewish residents. Innocent neighbours died inside their own city.",
+    consequence: "Worms’s Jewish community was destroyed in 1096. Afterward, the crusaders continued their journey eastward.",
+  },
 };
 
 export const cairo1171: EraEvent = {
@@ -3084,6 +3301,11 @@ export const cairo1171: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "Already dominant across Egypt, Saladin targeted the weakened Fatimid dynasty. He moved to abolish it.",
+    what: "Saladin dissolved the Fatimid caliphate inside Cairo in 1171. He brought Sunni Islam back to power.",
+    consequence: "Fatimid rule vanished from Cairo forever. Saladin governed Egypt under restored Sunni authority.",
+  },
 };
 
 export const damietta1250: EraEvent = {
@@ -3128,6 +3350,11 @@ export const damietta1250: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "Crusaders occupied Egypt’s port of Damietta. During 1250, their wider military campaign suffered disaster.",
+    what: "Crusaders surrendered Damietta in 1250. Meanwhile, Mamluk warriors overthrew Egypt’s Ayyubid dynasty.",
+    consequence: "Christian knights forfeited their coastal port. Meanwhile, Mamluk rulers seized control of Egypt from Ayyubid hands.",
+  },
 };
 
 export const clontarf1014: EraEvent = {
@@ -3165,6 +3392,11 @@ export const clontarf1014: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "Ireland’s High King Brian Boru marched against Dublin Vikings. Rebel forces and their partners stood ready.",
+    what: "Armies clashed fiercely at Clontarf in 1014. Though Brian Boru died, Irish fighters triumphed.",
+    consequence: "Irish warriors crushed Dublin’s Norse coalition. Yet Ireland mourned the death of its high king.",
+  },
 };
 
 export const brianBoru: EraFigure = {
@@ -3217,6 +3449,11 @@ export const civitate1053: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "Pope Leo IX assembled Italian and Greek troops. He marched south to curb Norman power in Italy.",
+    what: "Norman warriors smashed the papal forces at Civitate in 1053. They even took Pope Leo IX hostage.",
+    consequence: "With the pope held captive, Norman dominance held firm. Civitate proved Norman military strength.",
+  },
 };
 
 export const leoIx: EraFigure = {
@@ -3268,6 +3505,11 @@ export const dandanaqan1040: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "Seljuk warriors confronted Sultan Ma’sud’s vast Ghaznavid forces. Both armies prepared for battle in 1040.",
+    what: "Seljuk fighters overwhelmed Ma’sud’s troops at Dandanaqan. Ghaznavid formations broke apart in 1040.",
+    consequence: "Ma’sud retreated after losing the ground. Seljuk Turks claimed a decisive triumph at Dandanaqan.",
+  },
 };
 
 export const masud: EraFigure = {
@@ -3317,6 +3559,11 @@ export const kleidion1014: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Battle_of_Kleidion", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Bulgarian Tsar Samuel waged bitter war against Byzantium. Imperial troops marched to confront his army in 1014.",
+    what: "Byzantines routed Samuel’s warriors at Belasica, or Kleidion. Victors cruelly blinded thousands of Bulgarian captives.",
+    consequence: "Shocked by his blinded troops, Tsar Samuel soon died. Bulgaria never undid its Kleidion catastrophe.",
+  },
 };
 
 export const cannae1018: EraEvent = {
@@ -3350,6 +3597,11 @@ export const cannae1018: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Battle_of_Cannae_(1018)", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Lombard noble Melus hired Norman warriors in 1018. Together they invaded Byzantine-held southern Italy.",
+    what: "Imperial troops and the Varangian Guard fought at Cannae. They shattered Melus’s hired Norman fighters.",
+    consequence: "Melus’s 1018 invasion collapsed completely after Cannae. Byzantium kept firm control over the region.",
+  },
 };
 
 export const rome1084: EraEvent = {
@@ -3384,6 +3636,11 @@ export const rome1084: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Sack_of_Rome_(1084)", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Emperor Henry IV feuded bitterly with Pope Gregory VII. Henry marched his army straight to Rome.",
+    what: "Henry assaulted Rome in 1084. Gregory brought Norman rescuers, whose troops wildly looted the streets.",
+    consequence: "Rome suffered heavy damage during 1084. Their bitter rivalry left the city scarred.",
+  },
 };
 
 export const samuelOfBulgaria: EraFigure = {
@@ -3478,6 +3735,11 @@ export const messina1061: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Roger_I_of_Sicily", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Roger I launched Norman raids onto Sicily’s shore. Coastal Messina blocked his warriors’ path.",
+    what: "Roger’s fighters stormed Messina during 1061. They wrested the strategic port from defenders.",
+    consequence: "Normans gained a vital Sicilian foothold. Holding Messina powered their wider campaign across the island.",
+  },
 };
 
 export const rogerI: EraFigure = {
@@ -3526,6 +3788,11 @@ export const lyrskov1043: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Battle_of_Lyrskov_Heath", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Wend invaders marched into territories ruled by Magnus the Good. He governed both Denmark and Norway.",
+    what: "Magnus crushed the Wend forces at Lyrskog in 1043. Chroniclers also name this fight Lyrskov.",
+    consequence: "Defeated Wend warriors withdrew from Magnus’s realm. The 1043 triumph secured his northern kingdoms.",
+  },
 };
 
 export const magnusTheGood: EraFigure = {
@@ -3574,6 +3841,11 @@ export const assandun1016: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Battle_of_Assandun", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "King Edmund Ironside marched English fighters against Danish invaders. Prince Canute commanded the opposing host.",
+    what: "Canute’s Danes crushed Edmund’s troops at Assandun in 1016. English defenders broke during the battle.",
+    consequence: "Triumph at Assandun secured England’s crown for Canute. Danish rule followed his 1016 victory.",
+  },
 };
 
 export const cnut: EraFigure = {
@@ -3645,6 +3917,11 @@ export const harran1104: EraEvent = {
       publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Crusader knights from Edessa marched out to meet Turkish warriors. Both forces confronted each other near Harran.",
+    what: "Turkish fighters smashed the Edessan host at Harran in 1104. Crusaders suffered a sharp defeat.",
+    consequence: "Beaten crusaders retreated from the field. Turkish troops claimed a clear victory in 1104.",
+  },
 };
 
 export const acre1291: EraEvent = {
@@ -3682,6 +3959,11 @@ export const acre1291: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "Knights Templar warriors helped guard Acre’s walls. Muslim armies assaulted the fortified port.",
+    what: "Attackers broke into Acre during 1291. Muslim troops conquered the town from its garrison.",
+    consequence: "Crusader defenders forfeited Acre in 1291. Muslim rulers took lasting possession of the port.",
+  },
 };
 
 export const dunbar1296: EraEvent = {
@@ -3723,6 +4005,11 @@ export const dunbar1296: EraEvent = {
       publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "England’s King Edward I marched north against Scotland. Scottish King John Balliol faced him at Dunbar.",
+    what: "Edward’s soldiers crushed Balliol’s troops at Dunbar in 1296. English fighters dominated the clash.",
+    consequence: "Defeated at Dunbar, John Balliol surrendered Scotland’s throne. Edward I claimed a major triumph.",
+  },
 };
 
 export const johnBalliol: EraFigure = {
@@ -3772,6 +4059,11 @@ export const zara1202: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Siege_of_Zara", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Fourth Crusade warriors boarded Venetian vessels in 1202. Their expedition sailed down the coast.",
+    what: "Before sailing onward, crusaders assaulted Zara. Soldiers stormed the port and seized control.",
+    consequence: "Venice’s crusader allies occupied Zara in 1202. The coastal town fell into their hands.",
+  },
 };
 
 export const tripoli1289: EraEvent = {
@@ -3806,6 +4098,11 @@ export const tripoli1289: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Siege_of_Tripoli_(1289)", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Egypt’s Mamluk Sultan Qalawun marched against Tripoli. His troops surrounded the coastal stronghold.",
+    what: "Qalawun’s warriors breached Tripoli’s defences in 1289. The city surrendered to Egyptian attackers.",
+    consequence: "Tripoli joined the Mamluk Sultanate after 1289. Sultan Qalawun ruled the port from Egypt.",
+  },
 };
 
 export const qalawun: EraFigure = {
@@ -3859,6 +4156,11 @@ export const stirlingBridge1297: EraEvent = {
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
     { url: "https://www.britishbattles.com/scottish-war-of-independence/battle-of-stirling-bridge/", publisher: "British Battles" },
   ],
+  story: {
+    cause: "Scottish leader William Wallace gathered fighters near Stirling in 1297. English soldiers marched to confront them.",
+    what: "Wallace’s warriors routed the English troops at Stirling Bridge. Scots won a famous 1297 clash.",
+    consequence: "Beaten English troops retreated southward. William Wallace celebrated a stirring Scottish triumph.",
+  },
 };
 
 export const williamWallace: EraFigure = {
@@ -3912,6 +4214,11 @@ export const falkirk1298: EraEvent = {
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
     { url: "https://www.britishbattles.com/scottish-war-of-independence/battle-of-falkirk/", publisher: "British Battles" },
   ],
+  story: {
+    cause: "King Edward I led fresh English troops into Scotland in 1298. He sought revenge against Scottish fighters.",
+    what: "English soldiers smashed Scottish formations at Falkirk. Edward’s army won decisively during 1298.",
+    consequence: "Scottish warriors fled Falkirk’s battlefield. King Edward I restored English military dominance.",
+  },
 };
 
 export const bari1071: EraEvent = {
@@ -3946,6 +4253,11 @@ export const bari1071: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Siege_of_Bari", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Norman commander Robert Guiscard targeted Byzantine-ruled Bari. His troops marched across southern Italy to besiege it.",
+    what: "Guiscard’s warriors finally seized Bari in 1071. Defenders surrendered the port to Norman invaders.",
+    consequence: "Byzantium lost its foothold at Bari. Robert Guiscard’s Normans now controlled the city.",
+  },
 };
 
 export const robertGuiscard: EraFigure = {
@@ -3998,6 +4310,11 @@ export const valencia1094: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/El_Cid", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Spanish fighter Rodrigo Díaz de Vivar targeted Valencia. He aimed to end Muslim rule there.",
+    what: "Rodrigo’s soldiers overcame Valencia’s garrison in 1094. Muslim defenders lost control of the city.",
+    consequence: "Rodrigo Díaz de Vivar governed Valencia starting in 1094. His conquest ended Muslim rule there.",
+  },
 };
 
 export const rodrigoDiaz: EraFigure = {
@@ -4051,6 +4368,11 @@ export const ani1064: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Siege_of_Ani_(1064)", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Seljuk Turkish armies marched toward Ani in 1064. Their leaders aimed to conquer the fortified settlement.",
+    what: "Seljuk warriors breached Ani’s defences during 1064. The city surrendered to the attackers.",
+    consequence: "Ani came under Seljuk Turkish authority. Its days of independence ended after 1064.",
+  },
 };
 
 export const rugen1169: EraEvent = {
@@ -4084,6 +4406,11 @@ export const rugen1169: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Siege_of_Arkona", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Wend tribes still controlled Rügen island in 1169. Danish King Valdemar I launched an invasion.",
+    what: "Valdemar’s warriors crushed Wend defenders and seized Rügen. Denmark conquered the island during 1169.",
+    consequence: "Rügen belonged to King Valdemar after 1169. Wendish power on the island collapsed.",
+  },
 };
 
 export const valdemarI: EraFigure = {
@@ -4136,6 +4463,11 @@ export const tarain1191: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/First_Battle_of_Tarain", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Warriors under Mu’izz al-Din advanced onto Taraori’s plain. Rival armies prepared for combat in 1191.",
+    what: "Opponents routed Mu’izz al-Din’s warriors at Taraori. Ghurid soldiers fled the battlefield in 1191.",
+    consequence: "Invading troops retreated after their setback on the plain. The year 1191 ended badly for Mu’izz al-Din.",
+  },
 };
 
 export const muizzAlDin: EraFigure = {
@@ -4187,6 +4519,11 @@ export const skyHill1079: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Battle_of_Skyhill", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Norse warriors invaded the Isle of Man again. They clashed at Sky Hill in 1079.",
+    what: "On their third try, Norse fighters triumphed at Sky Hill. They seized control of the island.",
+    consequence: "Norse rulers governed the Isle of Man from 1079. Sky Hill secured their grip on the territory.",
+  },
 };
 
 export const olafIi1030: EraEvent = {
@@ -4220,6 +4557,11 @@ export const olafIi1030: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Battle_of_Stiklestad", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "Exiled ruler Olaf II returned to reclaim Norway’s crown. He gathered supporters to fight for his throne.",
+    what: "Enemies struck Olaf down inside Norway during 1030. His campaign ended right on the battlefield.",
+    consequence: "Olaf’s death ruined his bid for power. Norway remained outside his grasp.",
+  },
 };
 
 export const olafIi: EraFigure = {
@@ -4273,6 +4615,11 @@ export const macbeth1040: EraEvent = {
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world", publisher: "Encyclopedia.com" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "King Duncan I governed Scotland when war erupted in 1040. Rivals challenged his royal authority.",
+    what: "Duncan fell in combat during 1040. Macbeth seized control of Scotland’s throne.",
+    consequence: "Duncan’s rule finished on that battlefield. Macbeth now reigned as Scotland’s monarch.",
+  },
 };
 
 export const macbethKing: EraFigure = {
@@ -4342,6 +4689,11 @@ export const rajput1192: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Second_Battle_of_Tarain", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china", publisher: "Encyclopedia.com" },
   ],
+  story: {
+    cause: "An invading leader waged war in northern India in 1192. Rajput warriors defended their lands.",
+    what: "The attacker crushed Rajput forces during 1192. His army claimed a decisive triumph.",
+    consequence: "Beating the Rajputs reshaped northern India. Muslim rulers gained lasting power there after 1192.",
+  },
 };
 
 

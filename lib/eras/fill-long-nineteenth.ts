@@ -21,34 +21,39 @@ export const littleBighorn1876: EraEvent = {
     "sitting_bull",
     "crazy_horse"
   ],
-  "note": "One account dates the battle to 25 June 1876 alone. The other dates it 25 to 26 June 1876. One adds the Arapaho and calls the ground the Crow reservation in southeastern Montana Territory. The other does not. One prints about 600 men and some 200 dead with Custer. The other prints a regiment of 700 and 268 United States dead. Those totals are not shared. One account gives Custer the years 1839 to 1876.",
+  "note": "History.com dates the battle to 25 June 1876 near the Little Bighorn River in Montana Territory, names Lieutenant Colonel George Armstrong Custer and the 7th Cavalry against Lakota Sioux and Cheyenne, and says his 600 men entered the valley at midday. Wikipedia dates the fighting 25 to 26 June 1876, adds the Arapaho, places it on the Crow reservation in south-eastern Montana Territory, and gives the Lakota name Battle of the Greasy Grass.",
   "levels": {
-    "primary": {
-      "cause": "The United States Army sent Lieutenant Colonel George Armstrong Custer and the 7th Cavalry against Lakota Sioux and Cheyenne warriors.",
-      "what": "On 25 June 1876, near the Little Bighorn River in Montana Territory, those warriors overwhelmed the soldiers Custer had brought into the valley.",
-      "consequence": "Custer was killed, the United States force he led was defeated, and the fight is remembered as Custer’s Last Stand."
+    primary: {
+      cause: "The United States Army sent Lieutenant Colonel George Armstrong Custer and the 7th Cavalry against Lakota Sioux and Cheyenne warriors.",
+      what: "On 25 June 1876, near the Little Bighorn River in Montana Territory, those warriors overwhelmed the soldiers Custer took into the valley.",
+      consequence: "Custer was killed and the detachment he led was destroyed. The fight is remembered as Custer’s Last Stand.",
     },
-    "secondary": {
-      "cause": "Lakota Sioux and Cheyenne had gathered in Montana Territory, and the United States answered by sending cavalry to face them. The regiment given that task was the 7th. At its head rode George Armstrong Custer, a lieutenant colonel rather than a full colonel. The camp he was ordered to approach stood beside the Little Bighorn River. Nothing in the shared record makes the march a chance encounter. It was a directed move by that regiment against those two peoples.",
-      "what": "The clash belongs to 25 June 1876. Custer took his own party of the 7th Cavalry into the river valley, and the warriors there overran it. Sitting Bull and Crazy Horse are each named, in both accounts, among the Lakota leaders at the camp. The soldiers who went in with Custer did not keep their ground. The day’s action, as both accounts describe it, is that valley fight and the collapse of his party.",
-      "consequence": "Custer died on the field, and the attack he had pressed failed. Both accounts give the defeat the name Custer’s Last Stand. It was a victory for the Lakota and Cheyenne who met him, and a reverse for the United States troops under his hand. Wider claims about the years that followed, and any single total of the dead, are not part of this result. What remains is his death and the failure of the charge he led."
+    secondary: {
+      cause: "Gold on Native land had already sharpened the quarrel before Custer marched. In June 1876 General Alfred Terry ordered the 7th Cavalry to scout ahead. Custer, a West Point graduate, chose to press on towards a large camp rather than wait for the rest of the column.",
+      what: "At midday on 25 June his men entered the Little Bighorn valley. Lakota and Cheyenne fighters turned the scout into a battle. The soldiers he had brought down to the river were overwhelmed before help could reach them.",
+      consequence: "Custer died on the field, and the United States force with him was beaten. The Little Bighorn became the famous defeat of the Great Sioux War, known among the Lakota as the Battle of the Greasy Grass.",
     },
-    "university": {
-      "cause": "Two narratives send the 7th Cavalry toward a Native camp in Montana Territory, with Lieutenant Colonel George Armstrong Custer commanding the soldiers who would strike it. They agree the nations opposite him included Lakota Sioux and Cheyenne. They do not agree on the preface. The shorter public account stresses a federal deadline, reservations, and gold found in the Black Hills in 1875, after which the army entered that region despite earlier treaties. The battle narrative stresses encroachment on the Black Hills, Lakota regard for that country as sacred, and the name Great Sioux War of 1876. It also lists the Arapaho, absent from the shorter account, and a Crow claim on the ground. None of those prefaces is adopted as common fact. The cause kept is the armed approach of Custer’s regiment to the Lakota and Cheyenne camp.",
-      "what": "Both narratives place the main clash on 25 June 1876 beside the Little Bighorn River. One calls the ground simply Montana Territory. The other adds a Crow reservation and the word southeastern, and it runs the dates across 26 June as well. Greasy Grass is attached by one narrative to the river and by the other to the battle, so it is not used as one label. Sitting Bull is a Lakota leader in both, though one stresses his rallying of warriors while Crazy Horse rode out, and the other stresses visions and lists further war leaders beside them. Custer’s detachment was engulfed. Totals for soldiers in the valley, and for warriors who met them, differ and are omitted. The course described in common is that day’s attack and the overrunning of the party under Custer.",
-      "consequence": "The lieutenant colonel was slain, and the troops who remained with him were lost. Each narrative presents that outcome as a heavy defeat for the United States, under the remembered name Custer’s Last Stand. Past the death they separate. One says the shock hardened opinion and that within five years nearly all Sioux and Cheyenne were confined to reservations. The other fits the defeat into the Great Sioux War and does not tell that later confinement. A battalion toll and a regimental toll are not the same number, so no figure of dead is stated. Companies that fought away from Custer survived in the longer narrative, which is why the loss is not told as the end of every man in the 7th Cavalry. The result recorded is his death and the failure of the attack he directed."
-    }
+    university: {
+      cause: "The engagement sits in the Great Sioux War along the Little Bighorn in south-eastern Montana Territory. Tension had risen after gold was found on Native land, and Terry’s order sent the 7th Cavalry forward as a scout. Custer did not wait. The coalition opposite him is described as Lakota Sioux and Cheyenne, with Arapaho also named, and the ground is described as then lying in the Crow reservation. Sitting Bull, Crazy Horse and Chief Gall are among the leaders named on that side.",
+      what: "Custer led part of the regiment into the valley on 25 June 1876 and was killed there with the men of his immediate command. Regimental dating carries the fighting through 26 June. Marcus Reno and Frederick Benteen are named among the surviving United States officers, which marks the day as a regimental action with more than one battalion on the field. The Lakota title, Battle of the Greasy Grass, stands beside the army name Custer’s Last Stand.",
+      consequence: "The defeat destroyed the wing Custer led and made his death the centre of United States memory of the battle. It did not, by itself, close the Great Sioux War. For the Lakota and other Plains nations the same bend of river is a victory against troops who had come onto disputed ground. Argument over the length of the fighting, one day or two, has not changed that double name.",
+    },
   },
   "sources": [
     {
-      "url": "https://www.history.com/topics/native-american-history/battle-of-the-little-bighorn",
-      "publisher": "History.com"
+      url: "https://www.history.com/topics/native-american-history/battle-of-the-little-bighorn",
+      publisher: "History.com",
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Little_Bighorn",
-      "publisher": "Wikipedia"
-    }
-  ]
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Little_Bighorn",
+      publisher: "Wikipedia",
+    },
+  ],
+  story: {
+    cause: "The national horse troops rode toward plains peoples under a bold officer.",
+    what: "Beside a prairie stream those peoples swamped his men. He had taken them into the low ground.",
+    consequence: "The bold officer perished. His detachment lost, and folks still call it his final clash.",
+  },
 };
 
 export const georgeCuster: EraFigure = {
@@ -92,34 +97,39 @@ export const maiwand1880: EraEvent = {
     "ayub_khan",
     "burrows"
   ],
-  "note": "One account calls the war the Second Anglo-Afghan War and the victor Mohammad Ayub Khan, younger son of Sher Ali Khan. The other calls the war the Second Afghan War, prints Ayub Khan, and in a caption Mohammad Ayoub Khan, and calls him the younger brother of the deposed Ameer Yakoub Khan. One places Maiwand in Kandahar Province. The other places it west of Kandahar in southern Afghanistan. One dates a later defeat of Ayub Khan at Kandahar to 1 September. The other describes a siege of Kandahar ended by General Roberts, without that day. Gun numbers and losses are not the same.",
+  "note": "British Battles dates the battle 27 July 1880 west of Kandahar, names Brigadier General Burrows against Ayub Khan, calls Ayub the younger brother of the deposed amir Yakoub Khan, and describes his march from Herat. Wikipedia dates 27 July 1880 near Maiwand in Kandahar Province, names Mohammad Ayub Khan and George Burrows, calls the result an Afghan victory in the Second Anglo-Afghan War, and dates a later defeat of Ayub Khan at Kandahar to 1 September.",
   "levels": {
-    "primary": {
-      "cause": "Ayub Khan led an Afghan army out of Herat towards Kandahar, and Britain sent British and Indian troops to stop him.",
-      "what": "On 27 July 1880 those forces fought at Maiwand, near Kandahar, and Ayub Khan’s army defeated Brigadier General Burrows.",
-      "consequence": "Burrows’s British and Indian force was beaten, and the victory at Maiwand belonged to Ayub Khan."
+    primary: {
+      cause: "Ayub Khan led an Afghan army towards Kandahar, and Britain sent British and Indian troops to stop him.",
+      what: "On 27 July 1880 they fought at Maiwand, and Ayub Khan’s army defeated Brigadier General Burrows.",
+      consequence: "The British and Indian force was beaten. The victory at Maiwand belonged to Ayub Khan.",
     },
-    "secondary": {
-      "cause": "Kandahar was already held by Britain when Ayub Khan left Herat with an Afghan army and moved towards that city. A column of British and Indian soldiers under Brigadier General Burrows marched out to meet him on the road. The column was not a garrison waiting behind walls. It was sent into the field so that Ayub Khan would be fought before he arrived. Both accounts begin with that march from Herat and with Burrows’s column sent from Kandahar to bar him.",
-      "what": "The two hosts met at Maiwand on 27 July 1880, in the country near Kandahar. Ayub Khan’s army defeated the column Burrows commanded. Both accounts give that column 2,500 British and Indian troops, and both give the Afghan host 3,000 cavalry and 9,000 infantry. The fight was a meeting of those counted bodies, not a skirmish of unnamed bands. The shared action is the dated defeat of Burrows’s column at Maiwand.",
-      "consequence": "The British and Indian column lost the field, and Ayub Khan’s victory at Maiwand stood. What followed at Kandahar is not told the same way, so the later siege and a later battle there are left aside. No list of guns and no count of the wounded is repeated, because the pages do not match. The result both accounts give is the defeat of Burrows and the success of the Afghan army Ayub Khan had led from Herat."
+    secondary: {
+      cause: "In the Second Afghan War, Britain’s hold in the south had narrowed towards Kandahar. Ayub Khan brought Afghan regulars and tribesmen against that hold. Brigadier General George Burrows took British troops and Indian regiments of the Bombay Army out to meet him west of the city.",
+      what: "On 27 July 1880 the armies met at Maiwand. Afghan cavalry and infantry overwhelmed Burrows’s column. The last stand of men of the 66th Regiment, later painted by Harry Payne and Frank Feller, became the British image of the disaster. Survivors streamed back towards Kandahar.",
+      consequence: "Maiwand was an Afghan victory and a notorious Victorian defeat. Burrows got clear with part of the column, but the infantry left on the field were destroyed. Kandahar, not the village, became the next crisis of the war.",
     },
-    "university": {
-      "cause": "Two narratives open the campaign with Ayub Khan bringing troops from Herat towards Kandahar, and with a British-Indian column under Brigadier General Burrows sent to intercept him. They split on names. One calls the struggle the Second Anglo-Afghan War and calls the Afghan leader Mohammad Ayub Khan, younger son of Sher Ali Khan. The other calls it the Second Afghan War, uses Ayub Khan in the narrative, prints Mohammad Ayoub Khan in a caption, and calls him younger brother of the deposed Ameer Yakoub Khan. Those kinship lines are not combined into one pedigree. The cause they share is the march from Herat and Burrows’s column sent from Kandahar to stop it.",
-      "what": "Both narratives date the battle 27 July 1880 and place it at Maiwand, near Kandahar. One adds Kandahar Province and the personal name George Burrows. The other says west of Kandahar, in southern Afghanistan, and does not print that personal name. On numbers they do agree: 2,500 British and Indian troops against 3,000 Afghan cavalry and 9,000 infantry. Artillery totals are printed differently and are left out. The course both describe is Ayub Khan’s defeat of the column Burrows had marched out from Kandahar.",
-      "consequence": "Burrows’s column was beaten, and the day is an Afghan victory in both narratives. The sequel is not. One says Britain afterwards defeated Ayub Khan at Kandahar on 1 September and calls Maiwand a major setback rather than the end of the war. The other says the victory drew him into a siege of Kandahar, held until General Roberts came up, and it does not print that September day. Because the sequels diverge, the consequence kept here is only the loss of the column and Ayub Khan’s success at Maiwand. Casualty lists, which also diverge, are not stated."
-    }
+    university: {
+      cause: "Maiwand shows how thin the Kandahar occupation had become by 1880. Regiments in the north of Afghanistan were due to leave for India, and the southern province was to be held by a smaller British and Indian force. When word came that Ayub Khan was moving from Herat, the Wali of Kandahar urged an interception at Girishk on the Helmand, so that the march would not raise the countryside. Burrows advanced, lost the local levies who had been with him, and fell back towards a blocking position. His opponent is styled both as Mohammad Ayub Khan, younger son of Sher Ali Khan, and as the younger brother of the deposed amir Yakoub Khan.",
+      what: "The action on 27 July was an Afghan victory in the open near the village of Maiwand, west of Kandahar. British and Indian troops faced regulars and tribesmen in far greater strength. A handful of the 66th fought a last stand that painters turned into Britain’s memory of the day, while the military result was the collapse of Burrows’s brigade and a flight of soldiers and camp followers up the road to Kandahar.",
+      consequence: "The defeat was a major setback, not the end of the Second Anglo-Afghan War. Ayub Khan had won the field, and Kandahar was the city still in danger. The road back from Maiwand carried the disaster into that city and set up the next British effort to recover it. Maiwand remained the name of the defeat that made the recovery necessary.",
+    },
   },
   "sources": [
     {
-      "url": "https://www.britishbattles.com/second-afghan-war/battle-of-maiwand/",
-      "publisher": "British Battles"
+      url: "https://www.britishbattles.com/second-afghan-war/battle-of-maiwand/",
+      publisher: "British Battles",
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Maiwand",
-      "publisher": "Wikipedia"
-    }
-  ]
+      url: "https://en.wikipedia.org/wiki/Battle_of_Maiwand",
+      publisher: "Wikipedia",
+    },
+  ],
+  story: {
+    cause: "A prince left his far city and marched toward the southern fort.",
+    what: "On a hot day his bigger crowd smashed the smaller band.",
+    consequence: "The smaller band ran. The prince’s crowd owned the field.",
+  },
 };
 
 export const ayubKhan: EraFigure = {
@@ -163,34 +173,39 @@ export const omdurman1898: EraEvent = {
   "figures": [
     "herbert_kitchener"
   ],
-  "note": "One account places the fighting at Kerreri, 11 kilometres north of Omdurman. The other places it on the west bank of the Nile, north of the town, and does not print Kerreri or that distance. One spells the Khalifa Abdallahi ibn Muhammad. The other spells him Abdullah Al-Taishi. One ties the march to revenge for Gordon at Khartoum. The other tells a memorial there, where Gordon was said to have been killed in 1885. Strengths are not the same.",
+  "note": "British Battles dates the fight 2 September 1898, north of Omdurman on the west bank of the Nile, and calls it the victory that conquered Sudan and made Kitchener a national hero. It describes the 21st Lancers, Churchill’s Mauser, Gatacre’s British division, Hunter’s Egyptian division, a Dervish host with swords and spears, and Nile steamers behind the trench line. Wikipedia also dates the battle 2 September 1898, names it Karary as well as Omdurman, and gives the Khalifa as Abdallahi ibn Muhammad, successor of Muhammad Ahmad, with Kitchener and Hector MacDonald opposite him. It prints 25,800 Anglo-Egyptian troops against 35,000 to 50,000, and losses of 47 to 48 dead and 382 wounded against 12,000 killed, 13,000 wounded, and 5,000 captured.",
   "levels": {
-    "primary": {
-      "cause": "Major General Herbert Kitchener led a British and Egyptian army in Sudan against the Khalifa’s forces.",
-      "what": "On 2 September 1898 the armies fought north of Omdurman, and Kitchener’s British and Egyptian side won.",
-      "consequence": "The Khalifa’s army was defeated, and the victory belonged to the British and Egyptian conquest of Sudan."
+    primary: {
+      cause: "Major-General Herbert Kitchener led a British and Egyptian army in Sudan against the Khalifa, whose soldiers still held the land along the Nile.",
+      what: "On 2 September 1898 the armies fought at Omdurman, and the 21st Lancers charged in the battle. Kitchener’s side won a crushing victory.",
+      consequence: "The Khalifa’s army was broken on the field. This victory decided the British and Egyptian conquest of Sudan and left his state without a force that could stand.",
     },
-    "secondary": {
-      "cause": "Sudan was the theatre of a joint campaign, not a march by Britain alone. Herbert Kitchener, a major general and the sirdar of the Egyptian army, commanded British troops and Egyptian troops together. Across the field stood the Khalifa and the Sudanese army he ruled. The expedition had come to break that army. Both accounts set Kitchener’s joint force against the Khalifa in Sudan, with the sirdar in command of the British and Egyptian side.",
-      "what": "The battle was fought on 2 September 1898, on ground north of the town of Omdurman. Kitchener’s combined force defeated the host the Khalifa had brought to that ground. The day is a single dated action, not a long siege. Place-names finer than the town, and the exact bank of the river, are not printed alike, so the shared scene is simply north of Omdurman. The course both accounts describe is that day’s British and Egyptian victory.",
-      "consequence": "The Khalifa’s army lost the field, and the joint force held it. Both accounts set the success inside the conquest of Sudan, one by naming an Anglo-Egyptian conquest and the other by saying the battle conquered the Sudan. No common total of the dead is printed, so none is repeated. The consequence kept is the defeat of the Khalifa at Omdurman and the conquest of Sudan that both accounts attach to that victory."
+    secondary: {
+      cause: "By late summer 1898 the sirdar’s Anglo-Egyptian army had reached Omdurman to finish a reconquest that had already passed the Atbara. The Khalifa still ruled the Mahdist state and could field a great host, most of it on foot with sword and spear, and a few horsemen besides. Kitchener’s edge was not manpower. It was a trench line along the Nile, steamers on the river, and quick-firing weapons, including Maxims. He offered battle in front of the town.",
+      what: "On 2 September 1898 the Khalifa’s fighters struck that line on the west bank and were driven off. The 21st Lancers, the only British cavalry regiment present, then charged and rode into Sudanese soldiers concealed beyond a low ridge. Winston Churchill, with the regiment, used a Mauser pistol rather than his sword. The mounted dash became the picture many people at home remembered. It did not decide the day. The failed assault on the trenches did, and by evening the Mahdist attack had been destroyed.",
+      consequence: "The victory completed the Anglo-Egyptian conquest of Sudan and made Kitchener a national hero in Britain. Mahdist power in the open field was finished. What resistance remained could not face this army in a set battle. For the commanders on the Nile, Omdurman was the moment the reconquest stopped being a string of marches and became the taking of the country.",
     },
-    "university": {
-      "cause": "Two narratives put a British and Egyptian army into Sudan under Herbert Kitchener, whom each calls a major general and sirdar of the Egyptian army, and set him against the Khalifa. They do not share a spelling or a motive. One names the ruler Abdallahi ibn Muhammad, calls his realm the Mahdist state, and says Kitchener also sought revenge for Gordon, killed at Khartoum thirteen years before. The other names Abdullah Al-Taishi, calls the realm a Dervish empire, and does not tell that revenge. A memorial after the fighting, at the palace where Gordon was said to have been killed in 1885, appears on that second page. Those motives stay outside the cause. What both support is the sirdar’s joint army moving against the Khalifa’s Sudanese forces.",
-      "what": "The dated action is 2 September 1898, north of Omdurman, and it ends with Kitchener’s side victorious. One narrative pins the ground to Kerreri, 11 kilometres north of the town. The other pins it to the west bank of the Nile and never prints Kerreri or the distance. Neither variant changes the winner or the day. Strengths of the two hosts are written differently and are omitted. The fighting both narratives actually describe is one day’s battle on that date, north of Omdurman, won by the British and Egyptian army under the sirdar.",
-      "consequence": "Defeat ended the Khalifa’s chance of holding that field, and both narratives fold the result into the conquest of Sudan. One uses the phrase Anglo-Egyptian conquest. The other says the battle conquered the Sudan, then adds that victory meant the end of the Mahdist revolt against the Khedive and a return to nominal Egyptian and Turkish rule under British officials. That constitutional sequel is not in both narratives, so it is not adopted. Nor is any casualty table. The consequence they share is the joint army’s victory at Omdurman on 2 September 1898 and the conquest of Sudan joined to it."
-    }
+    university: {
+      cause: "Omdurman closed a reconquest whose political aim was the destruction of the Mahdist state, not a skirmish to be settled by negotiation on the river bank. Kitchener held command as sirdar of an army that was British in its directing staff and Egyptian and Sudanese in much of its rank and file. Major-General William Gatacre led the British division and Major-General Archibald Hunter the Egyptian, a split that mattered for patronage at home as much as for tactics. The Khalifa’s people, heirs of Muhammad Ahmad, still believed a mass attack could break a modern camp. That belief, and the imperial decision to finish the war in one pitched fight, produced the collision. Logistics on the Nile, steamers and supply, let the sirdar choose the ground.",
+      what: "The tactical story is a contrast between a frontal charge and industrial fire. Dervish fighters came at a prepared line and met magazine rifles and machine guns they could not cross in numbers that would carry the trenches. The lancers’ encounter beyond the ridge, where hidden Sudanese infantry surprised the cavalry, showed that the battlefield still had dead ground and that a famous charge could be a mistake inside a battle already being won by firepower. Hector MacDonald’s command was part of the infantry battle that actually held. Prints made for the British public preferred the horsemen. The casualty pattern, light on the Anglo-Egyptian side and terrible on the Mahdist, is what the firepower explanation has to answer, and the printed totals differ enough that only the imbalance, not a single sum, is safe to stress.",
+      consequence: "Sudan passed under the conquest Kitchener had been sent to complete, and his reputation in Britain was made on this field. The Mahdiyya ceased to be a state that could offer a general action. Memory split in a way that still shapes the battle’s afterlife: a cavalry episode, easy to illustrate, and a firefight whose meaning was imperial control of the Nile valley. Writers who stress the charge and writers who stress the Maxims are describing one morning from opposite ends of the line. The political product was the same. A decade and more of Mahdist rule inland was closed by a single day’s slaughter north of the town, and the Anglo-Egyptian advance no longer had a rival army in its path.",
+    },
   },
   "sources": [
     {
-      "url": "https://www.britishbattles.com/egypt-and-sudan/battle-of-omdurman/",
-      "publisher": "British Battles"
+      url: "https://www.britishbattles.com/egypt-and-sudan/battle-of-omdurman/",
+      publisher: "British Battles",
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Omdurman",
-      "publisher": "Wikipedia"
-    }
-  ]
+      url: "https://en.wikipedia.org/wiki/Battle_of_Omdurman",
+      publisher: "Wikipedia",
+    },
+  ],
+  story: {
+    cause: "A stern leader brought two nations’ soldiers to face a desert ruler.",
+    what: "Above the city the crowds clashed. The stern leader’s crowd came out on top.",
+    consequence: "The desert ruler’s crowd was beaten. The two nations took his land.",
+  },
 };
 
 export const herbertKitchener: EraFigure = {
@@ -239,34 +254,47 @@ export const pyramids1798: EraEvent = {
     "murad_bey",
     "ibrahim_bey"
   ],
-  "note": "One account calls the ground Ottoman Egypt and lists the Ottoman Empire. The other names the Mamluks and does not print Ottoman. One later sentence spells the village Embebeh. The summaries print Embabeh. One summary gives the French 25,000 and also records 20,000. The other prints 25,000 against 12,500. Casualty lines differ. One calls Nelson a vice-admiral. The other calls him Admiral Lord. One dates the French entry into Cairo on 24 July.",
+  "note": "Napoleon & Empire dates the battle to 21 July 1798 at Embabeh, or Imbaba, on the Giza plateau near Cairo, with Napoleon Bonaparte against Murad Bey’s Mamluks, after a march from Alexandria. The Fondation Napoléon dates victory at the Pyramids of Giza to 21 July and says a Mamluk army of 6,000 charged French squares. The battle article calls the fight the Battle of the Pyramids, or Embabeh, on 21 July 1798, in the French invasion of Egypt. Troop totals differ widely and are not used above. The story that Napoleon told his men forty centuries watched them is marked, by Napoleon & Empire, as a line from Gourgaud’s later memoirs.",
   "levels": {
-    "primary": {
-      "cause": "During the French invasion of Egypt, Napoleon Bonaparte marched towards Cairo and met Mamluk forces commanded by Murad Bey and Ibrahim Bey.",
-      "what": "On 21 July 1798, near Embabeh and about four miles from Cairo, French squares held against the Mamluk cavalry and the village was stormed.",
-      "consequence": "The French won the field and gained Cairo. Ten days later Horatio Nelson defeated their fleet at the Battle of the Nile."
+    primary: {
+      cause: "After landing near Alexandria, Napoleon Bonaparte marched on Cairo, and Murad Bey’s Mamluk cavalry came out to stop him near the pyramids.",
+      what: "On 21 July 1798, at Embabeh on the Giza bank of the Nile, French infantry in squares held the Mamluk charge and then stormed the village.",
+      consequence: "The French won the field, Murad Bey drew off, and the road to Cairo was open.",
     },
-    "secondary": {
-      "cause": "Egypt in 1798 was the scene of a French march inland from the coast, and the city at the end of that march was Cairo. Napoleon Bonaparte commanded the army. The soldiers waiting for him were Mamluks, led by Murad Bey and Ibrahim Bey, and their cavalry is the arm both pages treat as formidable. The meeting ground was Embabeh, about nine miles from the pyramids and about four miles from the city. The encounter was the point of the march, not a chance collision on the road.",
-      "what": "Fighting fell on 21 July 1798. Infantry were drawn into large squares, with guns and baggage inside, and those squares received the Mamluk horse. The charges failed to break the formation. After the cavalry had been held off, an assault carried the village. Divisional names and any toll of the wounded stay outside this account. The action shared by the pages is the square, the failed charges, and the taking of the village.",
-      "consequence": "That success handed Cairo to the French, and the Mamluk host did not keep the city. Attention then turns to the sea. Ten days afterwards Horatio Nelson beat the French fleet at the Battle of the Nile, so a land success was followed at once by disaster at sea. No common list of the killed is repeated. What stands is the gain of the city and Nelson’s defeat of the ships."
+    secondary: {
+      cause: "The Army of the East had taken Alexandria on 2 July and needed Cairo if it was to hold Egypt. Murad Bey waited on the left bank at Embabeh, infantry in the village and cavalry stretching toward the pyramids. Ibrahim Bey stayed on the other bank, near the city, with a reserve he did not throw into the first charge.",
+      what: "At dawn on 21 July the French came in sight of the Giza pyramids. Napoleon formed divisional squares, guns at the corners, and the Mamluk horse charged them. The squares shot the charges down. French troops then cleared Embabeh, and many of the defenders were driven into the river.",
+      consequence: "Murad Bey retreated south into Upper Egypt, while Ibrahim Bey took the road toward Syria. Napoleon entered the campaign for Cairo with the field army of the Mamluks beaten. He named the day for the pyramids rather than for the village, which is why Embabeh and the Pyramids are two names for one fight.",
     },
-    "university": {
-      "cause": "Two narratives place Napoleon Bonaparte at the head of a French army in Egypt in 1798, marching towards Cairo, and they set against him the Mamluk forces of Murad Bey and Ibrahim Bey. They agree the ground lies near Embabeh, about nine miles from the pyramids and four miles from Cairo. One calls the country Ottoman Egypt, lists the Ottoman Empire as the opposing belligerent, and describes the two Mamluk leaders as Georgian. The other names Mamluks as the combatant and prints Egypt without an Ottoman title. A French total of 25,000 stands in both summaries, yet one page also records 20,000 French, and the opposing totals are 12,500 on one side and a broad range on the other. Those figures are not adopted. The cause that remains is the march on Cairo and the meeting with Murad Bey and Ibrahim Bey.",
-      "what": "Both narratives date the action 21 July 1798 and describe the same device. Napoleon formed divisional squares, hollow in the shorter account, and the Mamluk cavalry charged them. One says the squares withstood repeated charges before the fortified village was stormed. The other says the squares dispersed sustained charges with artillery, calls the squares rectangles built from brigades, and then has the French storm a camp in the village. The village is Embabeh in every summary and Embebeh in one later sentence, so the shared spelling is Embabeh. Losses are printed and do not match: one summary says 300 French dead, while the longer narrative reports 29 killed and 260 wounded, and the Mamluk figures sit in ranges that are not one number. The course held in common is the square, the failure of the cavalry, and the storm of the village.",
-      "consequence": "Each narrative calls the land fight a French victory and ties it to Cairo. One says the battle won Cairo and Lower Egypt. The other says the victory opened the way to Cairo, that the capital was entered on 24 July, and that a new administration was set up there. The shorter account does not print 24 July. Both then record Horatio Nelson’s success against the French fleet at the Battle of the Nile ten days later. One styles him a vice-admiral. The other styles him Admiral Lord. Wording on the end of Mamluk power also splits, one speaking of decline after seven centuries and the other of a final chapter after seven hundred years, so that claim is not reduced to one sentence. The shared sequel is French possession of Cairo and Nelson’s naval victory ten days on."
-    }
+    university: {
+      cause: "The march from Alexandria to Cairo was the political object of the Directory’s Egyptian expedition: a base against British routes to India, dressed in the Egyptomania of the late eighteenth century. Thierry Lentz, as the Fondation Napoléon uses him, treats those motives as both emotional and calculating. Murad Bey and Ibrahim Bey were Mamluk rulers under Ottoman sovereignty, so the battle was fought against Egypt’s military household rather than against a regular Ottoman army from Istanbul.",
+      what: "Tactically the day is remembered for the infantry square used as a moving fort. The Fondation Napoléon states that a Mamluk army of 6,000 attacked the squares and was repulsed, with a further loss when the French flanked them. Napoleon & Empire places the same action at Embabeh, or Imbaba, on 21 July 1798, and notes that the famous address about forty centuries looking down from the pyramids appears in Gaspard Gourgaud’s memoirs of 1823, written by a man who was a child in 1798. The sentence may be later rhetoric. The squares and the place are not.",
+      consequence: "Possession of Lower Egypt followed the victory, and Cairo opened. The battle did not decide the expedition. Nelson’s destruction of the French fleet, the Syrian campaign, and the eventual British landing all lay ahead, and they are outside this day’s result. What 21 July did decide was that Mamluk cavalry could not break a trained French infantry line in the open. Egyptology’s later harvest of scholars travelled with the army, but that scientific baggage was not what won Embabeh.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Pyramids",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Pyramids",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Battle_of_the_Pyramids",
-      "publisher": "New World Encyclopedia"
-    }
-  ]
+      url: "https://www.napoleon-empire.org/en/battles/pyramids.php",
+      publisher: "Napoleon & Empire",
+    },
+    {
+      url: "https://www.napoleon-empire.org/en/battles/pyramids.php",
+      publisher: "Napoleon & Empire",
+    },
+    {
+      url: "https://www.napoleon.org/en/history-of-the-two-empires/articles/the-campaign-in-egypt/",
+      publisher: "Fondation Napoléon",
+    },
+  ],
+  story: {
+    cause: "Napoleon marched inland from the coast toward Cairo.",
+    what: "On 21 July 1798 his squares beat the Mamluk horsemen.",
+    consequence: "The French won the field and went on to Cairo.",
+  },
 };
 
 export const assaye1803: EraEvent = {
@@ -285,34 +313,39 @@ export const assaye1803: EraEvent = {
   "figures": [
     "duke_of_wellington"
   ],
-  "note": "One account calls the war the Second Mahratta War and the place Central India, and names Madhaji Scindia. The other calls the war the Second Anglo-Maratha War, places the fight in western India, and names Daulatrao Scindia and Raghoji II Bhonsle. One prints 6,500 British and Indian troops against at least 40,000. The other prints 9,500 against a total from 50,800 to 70,800.",
+  "note": "British Battles dates Assaye to 23 September 1803 in central India, in the Second Mahratta War, and describes Wellesley’s ford between the Kaitna and the Juah, the punishment of the 74th, a north-east retreat and 98 guns left behind, with Maratha harm rounded near 5,000. The campaign narrative places the fight in western India in the Second Anglo-Maratha War, names Daulatrao Scindia, Raghoji II Bhonsle and Anthony Pohlmann, and cites Millar for 428 killed, 1,138 wounded and 18 missing on the Company side, against Maratha totals variously set from about 50,800 to 70,800 and losses running into the thousands. Wellesley later called the victory his finest.",
   "levels": {
-    "primary": {
-      "cause": "Major General Arthur Wellesley, later the Duke of Wellington, led British and Indian troops in India against a Maratha army.",
-      "what": "On 23 September 1803 those forces fought at Assaye, and Wellesley’s side defeated the Maratha army.",
-      "consequence": "The victory at Assaye belonged to Wellesley, in the second war Britain fought against the Marathas."
+    primary: {
+      cause: "Maratha raiders had threatened Hyderabad, so Wellesley and a second column under Stevenson marched to catch them in 1803.",
+      what: "Outnumbered Company troops fought at Assaye, crossing water under cannon fire until the enemy front gave way.",
+      consequence: "The defeated army abandoned its guns and drew off. Wellesley later ranked this success above his more famous fields.",
     },
-    "secondary": {
-      "cause": "The setting is the second war between Britain and the Marathas, in India, in 1803. Arthur Wellesley, then a major general and later the Duke of Wellington, commanded the British side. With him were British soldiers and Indian soldiers, among them troops raised for Madras. Opposite stood a Maratha army. The personal name given to its commander is not printed the same way on the two pages, so no opponent is named. The opening they share is Wellesley’s decision to fight that army at Assaye.",
-      "what": "Combat took place on 23 September 1803 at Assaye. The British and Indian force under Wellesley met the Maratha host and beat it. One page calls the district central India. The other says western India, near the place. Neither region is used. The shared scene is Assaye, in India. Counts of men and guns are unlike and are omitted. The day’s work, as both pages describe it, is that September fight and Wellesley’s success against the army in front of him.",
-      "consequence": "Wellesley’s command held the field, and the Maratha army lost it. The second war with the Marathas is the frame both pages give the victory. A claim that the day opened a British conquest of a whole region appears on one page only, so it is not kept. Nor is any table of the wounded. The result recorded is his defeat of the Maratha army at Assaye on 23 September 1803, by the soldier afterwards called the Duke of Wellington."
+    secondary: {
+      cause: "During the second Maratha war, Major General Arthur Wellesley led Madras sepoys and British regulars, while Colonel James Stevenson brought a separate Hyderabad detachment on the same pursuit. Daulat Rao Scindia and Raghuji Bhonsle had massed a far larger host, with European-trained foot and a long gun line.",
+      what: "Once his intent was clear, Maratha officers reformed on the tongue of ground between the Kaitna and the Juah, village of Assaye on their left. The 74th Highlanders and Madras infantry forded under a screen of skirmishers from the 2nd and 8th, into the hottest fire. The assault still closed.",
+      consequence: "The hostile host dissolved towards the north-east. The 19th Light Dragoons and Madras horse pressed the flight, and ninety-eight pieces stayed behind. Stevenson’s column then took up the chase. Wellesley, later Duke of Wellington, called the day his finest feat of arms, ahead of the Peninsular War and Waterloo.",
     },
-    "university": {
-      "cause": "Two narratives set Major General Arthur Wellesley, later the Duke of Wellington, at the head of British and Indian troops in India on the way to Assaye. They agree he fought a Maratha army in the second war between Britain and the Marathas, and that Indian soldiers from Madras were in his force. One calls the war the Second Mahratta War and the soldiers sepoys of the Madras Presidency, facing an army of the Mahratta Confederacy. The other calls the war the Second Anglo-Maratha War and speaks of a British army and the Maratha empire, then describes Madras Native Infantry among the troops. The spelling Mahratta and the spelling Maratha are not combined into a third name. The cause kept is Wellesley’s advance, with British and Indian troops, against that army at Assaye.",
-      "what": "Both narratives date the battle 23 September 1803 and place it at Assaye in India, and both give the victory to Wellesley. They split on the map and on the man opposite him. One prints Central India and names Madhaji Scindia. The other prints western India, near Assaye, and names Daulatrao Scindia together with Raghoji II Bhonsle. Those personal names are not the same, so none of them enters the account of the fighting. Strengths also refuse to match: 6,500 British and Indian troops against at least 40,000 on one page, and 9,500 against a total from 50,800 to 70,800 on the other. Guns are likewise unlike. The course both describe is a fight at Assaye on that day, won by the British and Indian force Wellesley commanded, without a named enemy general and without a headcount.",
-      "consequence": "The day was Wellesley’s victory over the army he met, inside the second war Britain fought with the Marathas. One narrative calls that success an important defeat of the Mahratta army and the opening of a British conquest of Central India, and it says the news established his reputation. The other calls it his first major victory and records that, once he was the Duke of Wellington, he thought Assaye his finest feat of arms, ahead of later battles. Those judgements are not the same sentence, so neither the conquest nor the superlative is adopted. What remains is the dated victory itself: British and Indian troops under Arthur Wellesley beat the Maratha army at Assaye on 23 September 1803."
-    }
+    university: {
+      cause: "Assaye belongs to the Company’s second war with the Maratha confederacy, the campaign that carried British-Indian power further across the Deccan. In August 1803 Wellesley and James Stevenson were already hunting a host that had threatened a raid on Hyderabad. Simon Millar, Richard Holmes and Kaushik Roy, the authorities the battle literature cites, do not share one manpower total. A compact Company force near 9,500, with few guns, is set against Maratha strengths from roughly 50,000 to 70,000, rich in irregular horse and in infantry drilled on European lines. Those ranges are estimates, not a counted parade.",
+      what: "The ground problem was a river fork. Maratha direction, including Daulat Rao Scindia, Raghuji II Bhonsle and the Hanoverian Anthony Pohlmann, reset the front on the isthmus of the Kaitna and the Juah, with the left fastened to Assaye village. Wellesley used a ford. The 74th, screened by Madras Native Infantry, took the worst of the cannonade. Pohlmann’s trained battalions and a mass of ordnance made the approach costly. It remained a frontal gamble by the smaller force, which would not wait for Stevenson’s Hyderabad column to come up.",
+      consequence: "The Maratha order broke away to the north-east. Dragoon and Madras cavalry gathered ninety-eight abandoned pieces, and Stevenson’s detachment prolonged the pursuit. Company casualties, following Millar, stand at 428 killed, 1,138 wounded and 18 missing. Maratha dead are put between 1,200 and 3,000, wounded between 3,000 and 4,500, while a broader summary rounds the harm to about 5,000 killed, wounded and captured. The future Duke called it his finest battlefield achievement. The war continued, but the field army that had stood in the path did not.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Assaye",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Assaye",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.britishbattles.com/second-mahratta-war/battle-of-assaye/",
-      "publisher": "British Battles"
-    }
-  ]
+      url: "https://www.britishbattles.com/second-mahratta-war/battle-of-assaye/",
+      publisher: "British Battles",
+    },
+  ],
+  story: {
+    cause: "Arthur Wellesley led a small army in India. A huge Maratha force waited near Assaye.",
+    what: "On 23 September 1803 he attacked across a river and won.",
+    consequence: "The Maratha host broke and fled. Wellesley kept the field.",
+  },
 };
 
 export const borodino1812: EraEvent = {
@@ -332,34 +365,51 @@ export const borodino1812: EraEvent = {
     "napoleon_bonaparte",
     "mikhail_kutuzov"
   ],
-  "note": "One account prints French victory, says the Russian army was not destroyed, and dates its departure on 8 September. The other does not print French victory and speaks of an indecisive victory. One places the village west of Mozhaysk. The other says the outskirts of Moscow. One gives more than 250,000 troops and at least 70,000 casualties. The other says about a quarter of a million soldiers. The gun tables are not the same.",
+  "note": "The battle article dates the fight to 7 September 1812 at Borodino and records the French occupation of Moscow, with Napoleon and Mikhail Kutuzov in command. It does not label the result a simple French victory. Napoleon & Empire dates 7 September 1812, or 26 August Julian, near Borodino and Mozhaysk, calls the French victorious but not decisive, and says they entered Moscow on 14 September. It offers about 250,000 engaged and 70,000 put out of action. The Fondation Napoléon timeline describes a Russian battle of attrition around the Raevsky Redoubt and the Bagration flèches. The loss figures are not used above.",
   "levels": {
-    "primary": {
-      "cause": "During his invasion of Russia, Napoleon led the Grande Armée against General Mikhail Kutuzov’s Russian army near the village of Borodino.",
-      "what": "On 7 September 1812 the armies fought at that village, on the bloodiest single day of the Napoleonic Wars.",
-      "consequence": "Napoleon took the main Russian positions, Kutuzov’s army survived and left the field, and the French then occupied Moscow."
+    primary: {
+      cause: "During the invasion of Russia, Napoleon led the Grande Armée against General Mikhail Kutuzov’s army, which had turned to fight near the village of Borodino.",
+      what: "On 7 September 1812 the armies fought there in one of the deadliest days of the Napoleonic Wars, and the French took the main Russian positions without destroying Kutuzov’s army.",
+      consequence: "The Russians left the field, and the French occupied Moscow, but the Tsar did not sue for peace.",
     },
-    "secondary": {
-      "cause": "The campaign was the French invasion of Russia, and the host Napoleon brought to it was the Grande Armée. Across the field stood the Imperial Russian army, commanded by General Mikhail Kutuzov, who had been given that command before the day of battle. The place where he stood, and where the French came up to him, was the village of Borodino in Russia. This was a set engagement between those commanders. Redoubt names and the politics of the Russian court stay outside the shared opening. The cause is the invasion and Kutuzov’s army waiting at that village.",
-      "what": "The date is 7 September 1812. At Borodino the Grande Armée and the Russian army fought through a day both pages call the bloodiest single day of the Napoleonic Wars. The French pressed the positions the Russians held. Hours of fire, the names of earthworks, and the size of each host are written differently and are left out. Nothing here turns the day into a skirmish. It was a great battle at the village between Napoleon’s army and Kutuzov’s.",
-      "consequence": "The main positions changed hands, yet the Russian army was not destroyed. Kutuzov’s men left the field with the army still in being, and the war did not stop. Afterwards the French occupied Moscow. One page dates the Russian move to the next morning. The other describes a retreat and the occupation without that morning’s date. Casualty tables disagree, so no toll is stated. The result is a field taken, an army preserved, and Moscow occupied by the French."
+    secondary: {
+      cause: "Kutuzov had taken command only days earlier, after a long retreat from the frontier. The position ran by the village of Borodino, west of Mozhaysk and on the road to Moscow. Bagration’s troops had already been pushed back from the Shevardino redoubt on 5 September, so the main line on the 7th was tighter than the one first chosen.",
+      what: "Napoleon attacked along that line on 7 September. Russian earthworks, including the Raevsky Redoubt and the Bagration flèches, changed hands in repeated assaults. The French gained the ground. They did not break the Russian army into a rout, and Kutuzov was able to draw it off.",
+      consequence: "A week later, on 14 September, the Grande Armée entered Moscow. The occupation did not produce the peace Napoleon expected. The Russian army was still in being, and when the French later left the city it was that surviving army, not the field lost at Borodino, that hung on their retreat.",
     },
-    "university": {
-      "cause": "Two narratives open on Napoleon’s invasion of Russia and on a Grande Armée brought against the Imperial Russian army of General Mikhail Kutuzov near the village of Borodino. They agree the year is 1812 and that Kutuzov commanded the Russians whom Napoleon met. One says the outskirts of Moscow. The other says west of Mozhaysk, and it also says the position was chosen within 125 kilometres of Moscow. Strengths diverge as well: one summary prints 130,000 men and 587 guns against 120,000 men and 640 guns, while the other speaks of about a quarter of a million soldiers and does not adopt that gun table. A further line, more than 250,000 troops, sits only on the shorter page. No strength is copied into the cause. What both support is the invasion, Napoleon’s Grande Armée, and Kutuzov’s army at Borodino.",
-      "what": "The dated action is 7 September 1812. Both narratives call it the bloodiest single day of the Napoleonic Wars. One adds that it was the largest single-day action and speaks of more than 250,000 troops. The other says approximately a quarter of a million soldiers and does not use the word largest. Named earthworks appear in both accounts, but the lists are not the same, so no redoubt is named here. The course held in common is a full day’s battle at the village between the Grande Armée and Kutuzov’s army, remembered as that bloodiest day.",
-      "consequence": "One summary prints French victory, then says the French captured the main positions and failed to destroy the Russian army, and that on 8 September the Russians moved away, which let Napoleon occupy Moscow. The other does not print French victory in the summary. It says Napoleon took strong but unfinished defensive positions, that he could not end the war, and that the Russian army retreated, after which the French occupied Moscow. A section heading on that page speaks of an indecisive victory. Because the labels diverge, neither French victory nor indecisive victory is adopted as the name of the result. Casualty sums, at least 70,000 on one page and a scatter of other totals on the other, are omitted. The consequence they share is positions taken, Kutuzov’s army preserved and withdrawn, and a French occupation of Moscow."
-    }
+    university: {
+      cause: "Borodino was the battle the invasion had been seeking since the Niemen crossing in June, and it came only because Kutuzov stopped giving ground. The Fondation Napoléon’s campaign timeline stresses how long Barclay de Tolly’s retreat had denied Napoleon a decision, and how the choice of Borodino, about 124 kilometres from Moscow, was a political necessity as much as a tactical one. Alexander could not abandon the old capital without a fight that the court would recognise.",
+      what: "The Russian design, in that same timeline, was attrition: dense ranks around the Raevsky Redoubt and the Bagration flèches, accepting terrible loss to deny Napoleon manoeuvre. Napoleon & Empire calls the result a French victory that was not decisive, with some 250,000 men engaged and about 70,000 put out of action, and it dates the day 7 September, or 26 August on the Russian Julian calendar. The battle article refuses a one-word verdict and points readers to its aftermath, while recording the French occupation of Moscow. Those two judgements can sit together: the ground was lost, the army was not.",
+      consequence: "Moscow’s occupation without a peace is the interpretive key. A decisive battle, in Napoleonic theory, should have produced negotiation. It did not. Kutuzov’s survival, and the fire and emptying of Moscow that followed, turned a tactical gain into the start of the retreat. Later Russian commemoration, from Tolstoy’s picture of a slaughter useful to neither side to the centenary panorama, has preferred that reading to a French victory bulletin. The casualty tables remain too far apart to quote as a return.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Borodino",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Borodino",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Battle_of_Borodino",
-      "publisher": "New World Encyclopedia"
-    }
-  ]
+      url: "https://www.napoleon-empire.org/en/battles/borodino.php",
+      publisher: "Napoleon & Empire",
+    },
+    {
+      url: "https://www.napoleon-empire.org/en/battles/borodino.php",
+      publisher: "Napoleon & Empire",
+    },
+    {
+      url: "https://www.napoleon-empire.org/en/battles/borodino.php",
+      publisher: "Napoleon & Empire",
+    },
+    {
+      url: "https://www.napoleon.org/en/history-of-the-two-empires/timelines/napoleons-russian-campaign-from-the-niemen-to-moscow/",
+      publisher: "Fondation Napoléon",
+    },
+  ],
+  story: {
+    cause: "Napoleon followed the Russian army along the road to Moscow.",
+    what: "On 7 September 1812 the two armies fought at Borodino.",
+    consequence: "The French held the ground, then marched on into Moscow.",
+  },
 };
 
 export const muradBey: EraFigure = {
@@ -597,34 +647,39 @@ export const alma1854: EraEvent = {
     "saint_arnaud",
     "prince_menshikov"
   ],
-  "note": "One account calls the result an allied victory, lists the Ottoman Empire, and names Maréchal Jacques Leroy de Saint-Arnaud, with Jacques Arnaud in the summary line. The other says Turkish troops, names Marshal Saint-Arnaud, and calls the winners the British and French. One styles the British commander Lord Raglan and links FitzRoy Somerset, 1st Baron Raglan. The other calls him General the Earl of Raglan and Field Marshal Lord Raglan. One writes Prince Alexander Sergeyevich Menshikov as well as Prince Menshikov. Strengths and losses are not the same. One gives the distance to Sevastopol as 45 kilometres. The other says the landing was some fifteen miles north of the port.",
+  "note": "Wikipedia dates the Battle of the Alma to 20 September 1854 on the Alma River and calls the result an allied victory of French, British, and Ottoman forces over the Russians. It names Lord Raglan, Jacques Arnaud, and Alexander Menshikov, and says superior British rifle fire forced a retreat, with little pursuit for lack of cavalry. A narrative split gives roughly 1,600 French, 2,000 British, 503 Ottoman, and some 5,000 Russian casualties. British Battles calls it the first battle of the Crimean War, on 20 September 1854 north of Sevastopol, names the Earl of Raglan, Marshal Saint-Arnaud, and Prince Menshikov, and prints a different order of battle, including 26,000 British infantry and 33,000 Russian infantry.",
   "levels": {
-    "primary": {
-      "cause": "During the Crimean War, British, French, and Turkish troops advanced in the Crimea, north of Sevastopol, against Prince Menshikov’s Russian army.",
-      "what": "On 20 September 1854 Lord Raglan and Saint-Arnaud fought that army at the Alma, and the British and French defeated it.",
-      "consequence": "The Russian army lost the Alma, and the success belonged to the British and French columns those two officers led."
+    primary: {
+      cause: "In the Crimean War, British, French, and Turkish troops landed on the Crimean coast and marched south toward the Russian naval port. A Russian army waited on high ground behind a river.",
+      what: "On 20 September 1854 the allies attacked that position on the Alma. Rifle fire and a threat to the flanks broke the Russian line, and the defenders fled. There was little cavalry to chase them.",
+      consequence: "The Russian army lost the river line and fell back toward the port. The allies had won the first battle of the campaign, but they did not turn the victory into a quick capture of the city.",
     },
-    "secondary": {
-      "cause": "A joint host had come ashore on the western shore of the Crimea and was making for the Russian naval harbour of Sevastopol. Britain and France provided the principal bodies of men, and a Turkish contingent accompanied them. Lord Raglan directed the British body. Saint-Arnaud directed the French body. Prince Menshikov directed the Imperial Russian army and set it down at the Alma, the ground north of the harbour where he intended to halt the approach. This was a chosen stand in the Crimean War, not a collision of stray patrols.",
-      "what": "The clash is dated 20 September 1854. On the Alma, British soldiers under Lord Raglan and French soldiers under Saint-Arnaud closed upon Prince Menshikov and overthrew his line. The Russian host did not retain the position. Any tally of battalions, cannon, or wounded differs from page to page and is left aside. What both pages tell is that September fight and the overthrow of the Russian host by the British and the French.",
-      "consequence": "British and French troops remained in possession of the Alma after Prince Menshikov had been beaten there. The wider struggle in the Crimea did not stop with the day. No roll of the killed agrees, so no roll is repeated. The outcome set down here is the beating of the Russian host on 20 September 1854 by the men Lord Raglan and Saint-Arnaud directed."
+    secondary: {
+      cause: "The allied fleet left Varna on 7 September 1854, still without a fixed landing plan, then took Evpatoria on 13 September. The advance followed the post road down the west coast from Eupatoria toward Sevastopol. Prince Menshikov chose the River Alma for his stand, using the heights on the south bank. Lord Raglan commanded the British, Marshal Saint-Arnaud the French, and Menshikov the Russians. Turkish infantry marched with the allies across open grassland.",
+      what: "On 20 September the allied attack carried the Alma position. Superior British rifle fire helped force the Russian infantry back. With both flanks turned, the defence collapsed. The allies had almost no cavalry on the field. The British heavy brigade had not landed in time, and the French had none, so pursuit was weak. Suleiman Pasha is named with the Ottoman contingent.",
+      consequence: "Menshikov’s army retreated toward Sevastopol, and the sudden seizure once imagined, a coup de main against the port, slipped away. One reckoning puts the cost at roughly 1,600 French, 2,000 British, 503 Ottomans, and some 5,000 Russians. The road to a siege was open. Allied infantry had beaten a Russian army posted on heights, and lacked the horsemen to finish it.",
     },
-    "university": {
-      "cause": "Two narratives open this Crimean campaign with an allied army on the peninsula’s western shore, bound for Sevastopol, and with Prince Menshikov placed to stop it. They agree that Lord Raglan commanded the British, that Saint-Arnaud commanded the French, and that Turkish soldiers were present. The labels split. One calls the third contingent Ottoman. The other says Turkish troops and does not print Ottoman. One styles the British officer Lord Raglan and attaches FitzRoy Somerset, 1st Baron Raglan. The other calls him General the Earl of Raglan and Field Marshal Lord Raglan. One names the French officer Maréchal Jacques Leroy de Saint-Arnaud and also prints Jacques Arnaud. The other prints Marshal Saint-Arnaud. One writes Prince Alexander Sergeyevich Menshikov. The other uses Prince Menshikov alone. No headcount is copied. The cause kept is the advance on Sevastopol and Menshikov’s stand at the Alma.",
-      "what": "Both narratives date the action 20 September 1854 and place it at the Alma, north of Sevastopol. One describes heights south of the Alma River, a French climb up cliffs, and two British assaults that failed before rifle fire made the defenders retire. The other locates the ground on the west coast of the Crimea and does not narrate that climb or those failed assaults, so neither the cliffs nor the pair of assaults enters the account. Loss tables also refuse to match. One page gives separate tolls for French, British, Ottoman, and Russian casualties. The other spends its figures on the size of each host and its guns. The course both support is a battle at the Alma on that day, British under Lord Raglan and French under Saint-Arnaud against Prince Menshikov, ending in defeat for the Russian army.",
-      "consequence": "One summary prints the words allied victory. The other prints a winner line that names the British and French and does not add the Turkish contingent to the winners. Those labels are not the same, so neither allied victory nor a Turkish share of the win is adopted. One narrative adds that little pursuit followed, for want of cavalry. The other does not describe a pursuit, so no chase is recorded. Later fighting against the port sits in a campaign list on one page and is not this day’s subject on the other. What both support is that Prince Menshikov’s army lost the Alma on 20 September 1854, and that the British and French under Lord Raglan and Saint-Arnaud held the success."
-    }
+    university: {
+      cause: "The hosts that met on the Alma were still organised much as in the Napoleonic wars, yet firearms were about to change that world. British infantry had carried the Brown Bess in some form since the eighteenth century. Newer rifles did disproportionate work on the south bank, which is why later writers treat the river fight as a hinge between old linear tactics and the firepower that would dominate the siege. The expedition itself was loosely aimed. Four hundred ships left the Ottoman port of Varna with no agreed landing, a sign that coalition command had not settled how to take the naval base. Menshikov’s choice to fight on the river, rather than shut himself in the port at once, gave his enemies the open battle they were equipped to win and the pursuit they were not.",
+      what: "Strength tables disagree and should stay in the margin. One set gives the allies 56,500 to 58,000, noted as 27,000 British, 25,000 French, and 6,000 Turkish, against 37,500 Russians, and losses of 4,103 allied killed and wounded against about 5,700 Russian. Another set gives 26,000 British infantry, 1,000 cavalry, and 60 guns, 28,000 French infantry and 72 guns, 7,000 Turkish infantry, and 33,000 Russian infantry, 3,400 cavalry, and 120 guns. The cavalry gap is the tactical fact that survives the differing tables. Light Brigade only for the British, no French horse, no Turkish horse. Menshikov had horsemen and did not suffer the same limit. Styles of the commanders shift in form, from Lord Raglan to the Earl of Raglan, and from Saint-Arnaud to Jacques Arnaud, without moving the river, the date, or the allied victory.",
+      consequence: "The Alma opened the Crimean land war and closed the fantasy of a quick grab at Sevastopol. Because pursuit failed, the Russians re-entered the port and the allies slid into a siege that would include Balaclava and Inkerman. Casualty splits that separate French, British, and Ottoman dead show a coalition battle, not a British one with spectators. Ottoman troops, also called Turkish in some tellings, were present and took their own losses, 503 where the narrative itemises them. The historiography sits between a drill-book story, columns against a river height, and a technology story, the rifle against formations that still looked Napoleonic. The allies had won the field and lost the afternoon’s chance to end the campaign.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Alma",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Alma",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.britishbattles.com/crimean-war/battle-of-the-alma/",
-      "publisher": "British Battles"
-    }
-  ]
+      url: "https://www.britishbattles.com/crimean-war/battle-of-the-alma/",
+      publisher: "British Battles",
+    },
+  ],
+  story: {
+    cause: "Red-coats and blue-coats marched with Ottoman allies toward a guarded port.",
+    what: "Beside a river they beat the defenders. The marching nations shared the win.",
+    consequence: "The defenders quit the river heights. Credit stayed with the attackers’ chiefs.",
+  },
 };
 
 export const telElKebir1882: EraEvent = {
@@ -644,34 +699,39 @@ export const telElKebir1882: EraEvent = {
   "figures": [
     "garnet_wolseley"
   ],
-  "note": "One account calls the war the Anglo-Egyptian War, spells the place Tell El Kebir and Tel El Kebir as well as Tel-el-Kebir, and names the Egyptian commander Ahmed ʻUrabi. The other calls the struggle the war in Egypt and Sudan in 1882, prints Tel-el-Kebir, and names Ahmed Arabi Bey. One says a British army approached under cover of darkness. The other says an Anglo-Indian army made a night approach and attacked at dawn, and it calls the winners the British and Indian army. One dates cavalry at Cairo on 14 September 1882 and the Khedive’s return on 25 September. The other does not print those days. A header on one page speaks of occupation by Britain and France. Strengths differ.",
+  "note": "Wikipedia dates the battle 13 September 1882 near Kassassin, names Garnet Wolseley and Ahmed Urabi, and describes a dawn assault after a flat approach across the desert. British Battles names Lieutenant General Sir Garnet Wolseley against Ahmed Arabi Bey, calls the winners the British and Indian army, says the Egyptian army was routed, dates the cavalry’s arrival at Cairo on 14 September 1882 and the Khedive’s return on 25 September, and heads the result as leading to occupation by Britain and France.",
   "levels": {
-    "primary": {
-      "cause": "Lieutenant General Sir Garnet Wolseley led British and Indian troops in Egypt against the Egyptian army, in a campaign to restore the Khedive.",
-      "what": "On 13 September 1882 his men came up by night to Tel-el-Kebir and defeated the Egyptian army.",
-      "consequence": "The Egyptian army lost the field, and the success at Tel-el-Kebir belonged to Wolseley’s command."
+    primary: {
+      cause: "Lieutenant General Sir Garnet Wolseley led British and Indian troops in Egypt against the Egyptian army, in a campaign to restore the Khedive.",
+      what: "On 13 September 1882 his men reached Tel-el-Kebir at dawn and defeated the Egyptian army.",
+      consequence: "The Egyptian army lost the field, and the success at Tel-el-Kebir belonged to Wolseley’s command.",
     },
-    "secondary": {
-      "cause": "Egypt in 1882 was the scene of a British invasion whose purposes included reaching Cairo and putting the Khedive back as nominal ruler. Lieutenant General Sir Garnet Wolseley commanded the army charged with that task. Indian regiments formed part of the army, beside the British regiments. Across the field stood the Egyptian army. The personal name given to its commander is not printed the same way on the two pages, so no opponent is named. The opening they describe is Wolseley’s advance against that army at Tel-el-Kebir.",
-      "what": "The meeting belongs to 13 September 1882, at Tel-el-Kebir in Egypt. Wolseley’s column, British soldiers with Indian soldiers among them, drew near during the night and beat the Egyptian army. A compass phrase on one page and a distance from Cairo on the other do not describe the spot in the same words, so the place kept is Tel-el-Kebir. Headcounts and gun totals disagree and are omitted. The work of the day is that night approach and Wolseley’s defeat of the Egyptian army.",
-      "consequence": "The Egyptian army was beaten, and Wolseley’s officers held the success. A dated arrival at Cairo after the fighting appears on one page only, so the capital is not folded into the result. A claim that Britain and France then occupied the country is likewise on one page only. No table of the wounded is repeated. The consequence kept is the defeat of the Egyptian army at Tel-el-Kebir on 13 September 1882."
+    secondary: {
+      cause: "The 1882 war in Egypt set an Anglo-Indian army under Wolseley against Egyptian troops commanded by Ahmed Urabi, also styled Ahmed Arabi Bey. The aim of the expedition was Cairo and the restoration of the Khedive’s authority.",
+      what: "On 13 September the army crossed the flat desert west of Kassassin, ground so open that it offered almost no cover. At dawn, about six hundred yards from the Egyptian entrenchments, sentries fired, and the assault went in. The Egyptian army was soon in rout.",
+      consequence: "Tel-el-Kebir was the decisive engagement of that war. The British and Indian army had broken the Egyptian field force in north-eastern Egypt, and the road from the entrenchments towards Cairo lay open.",
     },
-    "university": {
-      "cause": "Two narratives send Lieutenant General Sir Garnet Wolseley into Egypt in 1882 at the head of British troops, with Indian troops beside them, against the Egyptian army. Cairo and the restoration of the Khedive are the campaign’s aims on both pages. They do not share a title for the war or a name for the man opposite him. One calls the struggle the Anglo-Egyptian War and names the Egyptian commander Ahmed ʻUrabi. The other calls it the Egyptian war of 1882 and names Ahmed Arabi Bey. Those personal names are not the same string, so neither enters the fighting. What both support is Wolseley’s advance, British and Indian soldiers together, against the Egyptian army at Tel-el-Kebir.",
-      "what": "The dated action is 13 September 1882 at Tel-el-Kebir. Both narratives have Wolseley’s force approach by night and then defeat the Egyptian army. One says the column came on under cover of darkness. The other says a night approach march and an attack at dawn, and it calls the victors the British and Indian army. Dawn is named once, so the hour of the assault is not fixed. One page prints Tell El Kebir and Tel El Kebir as well as Tel-el-Kebir, and a distance from Cairo. The other prints Tel-el-Kebir and says north-eastern Egypt. The spelling kept is Tel-el-Kebir. One page gives 13,000 troops and 60 guns against an estimated 18,000. The other gives 11,000 infantry, 2,000 cavalry and 45 guns against around 20,000 with 60 guns. The course both describe is the night approach and the defeat of the Egyptian army.",
-      "consequence": "Each narrative treats the day as Wolseley’s victory over the Egyptian army. They separate on the sequel. One calls the battle the decisive engagement of its war and later mentions an army of occupation. The other says the success led towards occupation by Britain and France, with cavalry at Cairo on 14 September 1882 and the Khedive back on 25 September. Those sequels are not the same, so neither the occupation wording nor the later September days are adopted. Casualty lines do not match and are omitted. The consequence they share is Wolseley’s defeat of the Egyptian army at Tel-el-Kebir on 13 September 1882."
-    }
+    university: {
+      cause: "Tel-el-Kebir closed the main field action of the 1882 intervention in Egypt. Wolseley commanded the Anglo-Indian army. The Egyptian commander appears as Ahmed Urabi and as Ahmed Arabi Bey, two spellings of the same opponent. The purpose recorded with the campaign was the defeat of that army and the restoration of the Khedive, in a struggle also described as leading towards occupation by Britain and France.",
+      what: "The approach west of Kassassin crossed desert so flat that it resembled a parade ground, and the ranks kept their dressing through the hours before daylight. At 5:45 a.m. the infantry were six hundred yards from the entrenchments when Egyptian sentries saw them and fired. Volleys and guns followed, and the position was stormed. The Egyptian army ended in rout.",
+      consequence: "The rout decided the campaign’s principal battle. The British and Indian army was the winner, and the Egyptian field force ceased to stand as an army. The victory is also described as the opening of a British occupation of Egypt, and of a longer involvement in Egypt and the Sudan that later included the effort to reach General Gordon.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Tel_el-Kebir",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Tel_el-Kebir",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.britishbattles.com/egypt-and-sudan/battle-of-tel-el-kebir/",
-      "publisher": "British Battles"
-    }
-  ]
+      url: "https://www.britishbattles.com/egypt-and-sudan/battle-of-tel-el-kebir/",
+      publisher: "British Battles",
+    },
+  ],
+  story: {
+    cause: "A famous captain brought outside soldiers to put the local ruler back.",
+    what: "They crept close after dark and smashed the defenders at sunrise.",
+    consequence: "The defenders fled the ground. The famous captain’s side had won.",
+  },
 };
 
 export const colenso1899: EraEvent = {
@@ -691,34 +751,39 @@ export const colenso1899: EraEvent = {
     "redvers_buller",
     "botha"
   ],
-  "note": "One account prints Louis Botha and calls the day the last battle of Black Week, listing the South African Republic and the Orange Free State. The other prints General Botha and does not print Louis or Black Week. One gives about 14,000 infantry and 2,700 mounted men against 4,500. The other gives 16,000 British against 12,000 Boers. One dates the relief of Ladysmith to 28 February 1900. The other does not print that day.",
+  "note": "Wikipedia dates the battle 15 December 1899 at Colenso in Natal, calls it the last fight of Black Week, and names Sir Redvers Buller against Louis Botha. It blames inadequate preparation, lack of reconnaissance, and uninspired leadership, and prints about 14,000 infantry and 2,700 mounted men with 44 guns against about 4,500 Boers. British losses are given as 143 killed, 755 wounded, and 240 missing, with 10 guns taken, against 8 Boers killed and 30 wounded. British Battles calls it Buller’s disastrous first attempt to cross the Tugela and relieve Ladysmith, names General Botha, and describes troops reaching the road bridge. It dates the Boer invasion of Natal to 14 October 1899 and notes Sir George White’s force shut up in Ladysmith.",
   "levels": {
-    "primary": {
-      "cause": "General Sir Redvers Buller led a British army in Natal to relieve Ladysmith, while Botha’s Boers held the Tugela at Colenso.",
-      "what": "On 15 December 1899 the two forces fought at Colenso, and the Boers defeated Buller’s army.",
-      "consequence": "Buller did not relieve Ladysmith that day, and the victory at Colenso belonged to the Boers."
+    primary: {
+      cause: "General Sir Redvers Buller took a British army into Natal to reach the men trapped at Ladysmith. Boer fighters under Botha waited at Colenso.",
+      what: "On 15 December 1899 the two sides fought at Colenso. The Boers won, and Buller’s attack failed. It was the last British defeat of Black Week.",
+      consequence: "Ladysmith stayed cut off. Buller had not broken the Boer line, and the people inside the town were not saved that day.",
     },
-    "secondary": {
-      "cause": "Ladysmith stood in Natal, and the way to the town was closed at Colenso where the Tugela flows. General Sir Redvers Buller commanded the British army that set out to relieve the place. Botha commanded the Boer fighters on that stretch of river. One page adds a personal name before the surname. The other page does not, so the battle uses the surname alone. The cause both pages give is Buller’s effort to get past Colenso and bring help to Ladysmith.",
-      "what": "The engagement is dated 15 December 1899. At Colenso, on the Tugela in Natal, Buller’s British soldiers tried to cross the river, and the Boers under Botha stopped them and won the field. A week-long label and the names of two Boer republics appear on one page. The other page says Boers and does not use that label. Those extras are left out. The size of each host is written differently and is omitted. The action described in common is the Boer defeat of Buller’s army at Colenso.",
-      "consequence": "Buller’s column failed to break through, and the Boers kept the crossing. Help did not reach Ladysmith as a result of this engagement. A later calendar day for the town’s relief is printed on one page and is not used. No shared list of the wounded is given. The result is a Boer victory at Colenso on 15 December 1899, and the failure of the attempt to cross the Tugela and relieve the town."
+    secondary: {
+      cause: "Buller had arrived as commander-in-chief in South Africa and found British garrisons already shut up on separate fronts. In Natal the urgent task was the siege of Ladysmith. The republics, the South African Republic and the Orange Free State, held the ground around Colenso, with Botha directing the defence. The column that marched on 15 December 1899 was large and poorly scouted. It was also the last stake of Black Week.",
+      what: "The attack went wrong in the open. British infantry pushed into Colenso and some men even got onto the road bridge, but rifle fire from covered Boer positions punished every formed body that showed itself. Guns were brought forward and suffered in the open. Weak preparation, missing reconnaissance, and flat leadership turned a relief march into a repulse. Botha’s line was never broken, and the day ended with the attackers stopped short of the river crossing they had come to force.",
+      consequence: "Buller fell back with Ladysmith still besieged. The repulse closed Black Week, the run of defeats that had already included Magersfontein. Botha’s commandos had halted a British army and sent it away from the town it had come to save. In London the failure sat with the commander-in-chief: the general sent to reverse the war had been beaten in the first battle he directed in Natal.",
     },
-    "university": {
-      "cause": "Two narratives set General Sir Redvers Buller over a British army in Natal whose errand was the relief of Ladysmith, and they set Botha’s Boers on the Tugela at Colenso. They agree Buller’s rank and name and the Boer commander’s surname. They do not agree on a forename or on the title of the Boer side. One says Louis Botha assumed command after Piet Joubert was incapacitated, and it lists the South African Republic and the Orange Free State. The other prints General Botha, says Boers, and does not print Louis or Joubert. One page calls the day the last action of Black Week. The other does not. The cause kept is Buller’s attempt to relieve Ladysmith and Botha’s defence of the Tugela at Colenso.",
-      "what": "Both narratives date the battle 15 December 1899 and place it at Colenso on the Tugela in Natal. Buller’s men tried to cross, and Botha’s Boers defeated them. One calls the fight the Second Battle of Colenso and describes a brigade caught in a loop of the river. The other calls it a disastrous first attempt to cross and says Botha told his men to remain silent until the British were committed. The brigade, the loop, and that adjective are not in both, so they stay out. One page gives 14,000 infantry and 2,700 mounted troops against 4,500. The other gives 16,000 British against 12,000 Boers. No figure is copied. The course both describe is the crossing attempt at Colenso and the Boer victory over Buller’s army.",
-      "consequence": "The British attack failed, and the Boers held Colenso. Ladysmith remained unrelieved by this battle in both narratives, one by dating a later relief to 28 February 1900 after further fighting, the other by calling the day a disastrous attempt whose winner was the Boers. The February date and the further fighting are on one page, so they are not stated as the result. One page’s casualty line is 143 killed, 755 wounded, and 240 missing on the British side, against eight killed and 30 wounded. The other page does not print that line. Because the tolls are not shared, none is given. The consequence they support is a Boer victory at Colenso on 15 December 1899 and the failure of Buller’s attempt to cross the Tugela and relieve Ladysmith."
-    }
+    university: {
+      cause: "Colenso was produced by the geometry of the early Boer War as much as by one general’s orders. Britain had to answer three widely separated sieges, Ladysmith, Kimberley, and Mafeking, and Buller’s army corps could not be in all of them. Natal took priority because a large garrison, under Lieutenant-General Sir George White, had been driven into Ladysmith after Talana Hill, Elandslaagte, and the October fighting. The Tugela position at Colenso was the Boer answer to that priority. Botha did not need to destroy the British army. He needed to keep it on the wrong bank until the siege did its work. Inadequate maps and a habit of advancing before the far bank had been properly searched gave him the conditions he required.",
+      what: "The fighting on 15 December exposed the gap between late-Victorian assault habits and magazine fire from cover. Brigades moved towards the town and the bridge as if a determined push would open a corridor to the besieged. Boer riflemen, dug into ground they had chosen, shot those lines to a standstill. Field batteries that came up in support were caught where the gunners could be killed at the guns, and pieces were lost. None of this required a clever encirclement. It required the defenders to remain unseen until the attackers were committed, which is what a failure of reconnaissance allows. Uninspired handling of the brigades then turned a bad position into a retreat. The battle is remembered as the third and last of Black Week because Stormberg’s and Magersfontein’s lessons had not yet changed the way this column was fought.",
+      consequence: "The operational result was a siege prolonged and a commander damaged. Ladysmith stayed invested, and the Natal front remained the war’s most urgent embarrassment. Politically, Black Week persuaded London that the general originally entrusted with the campaign could not be left as the sole directing mind, though that conclusion bit harder after the next hill fight than it did on the evening of Colenso itself. Militarily, the battle taught, or should have taught, that frontal relief of a siege against entrenched riflemen was not a problem artillery display and close-order courage could solve. The Boers’ own losses were slight beside the British butcher’s bill. That imbalance, more than any parade-ground complaint, is the measure of how completely the attack had been fought on the defender’s terms.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Colenso",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Colenso",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.britishbattles.com/second-boer-war/battle-of-colenso/",
-      "publisher": "British Battles"
-    }
-  ]
+      url: "https://www.britishbattles.com/second-boer-war/battle-of-colenso/",
+      publisher: "British Battles",
+    },
+  ],
+  story: {
+    cause: "A red-coat chief tried to reach a trapped town. Farmers blocked the river.",
+    what: "The crowds met by the river. Farmers beat the red coats.",
+    consequence: "The trapped town stayed cut off. Farmers owned the clash.",
+  },
 };
 
 export const lordRaglan: EraFigure = {
@@ -886,34 +951,39 @@ export const leipzig1813: EraEvent = {
     "tsar_alexander_i",
     "francis_i"
   ],
-  "note": "One account dates the fighting 16 to 19 October 1813 and names Gebhard von Blücher among the coalition leaders. The other dates an opening attack to 16 October, calls that first day a draw, and does not print 19 October or Blücher. Both call the battle the largest and the bloodiest of the Napoleonic Wars, and both say Napoleon was forced to abdicate and was exiled to Elba. One dates that exile to May 1814. One account calls Karl von Schwarzenberg commander-in-chief in Germany. The other lists him with Tsar Alexander I and Emperor Francis I among the leaders. Printed strengths do not match.",
+  "note": "Wikipedia’s order of battle, citing Chandler and Stephen Millar, spans 16 to 19 October 1813, records the Saxon and Wurttemberg defection on 18 October, Poniatowski’s death, and the dissolution of the Rhine Confederation with the loss of French control east of the Rhine. The strengths given there rise from about 257,000 allies and 177,000 French on the first days to about 359,000 and 195,000 later. The History.com summary calls Leipzig the largest and bloodiest battle of the Napoleonic Wars and a decisive step towards Napoleon’s downfall, naming the coalition of Russia, Prussia, Austria and Sweden.",
   "levels": {
-    "primary": {
-      "cause": "In October 1813 a coalition of Austria, Prussia, Russia, and Sweden closed on Napoleon’s French army at Leipzig in Saxony.",
-      "what": "Karl von Schwarzenberg was among the coalition leaders, and the French army was decisively defeated at Leipzig.",
-      "consequence": "Napoleon’s French army lost at Leipzig, and the success in that October battle belonged to the coalition."
+    primary: {
+      cause: "In October 1813 the armies of Russia, Prussia, Austria and Sweden closed on Napoleon at Leipzig.",
+      what: "Through the middle of the month they fought his Grande Armee and decisively beat it. Karl von Schwarzenberg led the allied effort on that ground.",
+      consequence: "Napoleon lost the battle and real control of Germany east of the Rhine. The defeat pointed the way towards his fall.",
     },
-    "secondary": {
-      "cause": "Napoleon had rebuilt a French army after the retreat from Russia and had carried the fighting into Germany. Austria, Prussia, Russia, and Sweden assembled a coalition against him. During October 1813 that coalition, with Karl von Schwarzenberg among its leaders, advanced on Leipzig in Saxony. The city was the meeting point both accounts describe. This was a chosen concentration of armies, not a patrol that blundered into an ambush on a side road.",
-      "what": "The struggle at Leipzig belongs to October 1813. Coalition troops attacked the French, and Napoleon’s army was decisively beaten. Karl von Schwarzenberg is named with the allied leadership in each account. No single run of days is printed alike, so the month is the time kept. Rolls of men and guns disagree and stay out of the telling.",
-      "consequence": "The French defeat was decisive. Later losses of thrones, a dated exit from the city, and a list of every allied prince are not the same from account to account. What remains is the beating of Napoleon’s army by the coalition, and Karl von Schwarzenberg’s place among the commanders on the winning side."
+    secondary: {
+      cause: "The German campaign of 1813 followed the ruin of the Grande Armee in Russia. Napoleon had rebuilt a large force and still held his client league, but Austria had joined Russia, Prussia and Sweden. Three hostile masses drew in on Saxony: Schwarzenberg out of Bohemia, Blucher from Silesia, and Bernadotte, now Crown Prince Charles John, from the north. With the emperor stood Macdonald, Marmont, Ney, Oudinot, Reynier, Murat and Poniatowski.",
+      what: "The firing lasted from 16 to 19 October. On the 18th the Saxon soldiery, and Wurttemberg’s contingent, changed sides in contact, while the Saxon court stayed formally loyal. Poniatowski, at the head of Poles from the Duchy of Warsaw, was killed covering the retreat. By the last day the ring, swollen by corps absent at the start, was much the heavier, and French columns were pressed back through the streets.",
+      consequence: "Leipzig broke the French system in Germany. The Confederation of the Rhine dissolved, and Paris lost effective command of everything beyond the river. Russia, Prussia, Austria and Sweden had produced the largest and bloodiest land battle of the Napoleonic Wars. The emperor got a remnant away, but the path to his downfall lay open.",
     },
-    "university": {
-      "cause": "Two narratives place the 1813 German campaign’s crisis at Leipzig in Saxony, after Napoleon had rebuilt a host thinned by the Russian disaster. They agree the opponents were Austria, Prussia, Russia, and Sweden, and that Karl von Schwarzenberg stood with the coalition leadership. They do not agree his office. A battle article calls him commander-in-chief in Germany and also names Gebhard von Blücher, Tsar Alexander I, and the Swedish crown prince Charles John. A shorter history lists Schwarzenberg with Tsar Alexander I and Emperor Francis I, and it never prints Blücher. The commander-in-chief label and the Prussian marshal stay out. The cause kept is the coalition’s October advance on Leipzig, Schwarzenberg among its leaders, against Napoleon’s French army.",
-      "what": "Both narratives call the action the Battle of Leipzig and set it in October 1813. A battle article runs the dates from 16 to 19 October. The shorter history dates an opening attack to 16 October, calls that first day a draw, and does not print the 19th, so no span of days is copied. Each reaches a decisive French defeat, and each calls the struggle the largest and the bloodiest battle of the Napoleonic Wars. Strength tables refuse to match and are omitted. The course both support is that October battle at Leipzig, the coalition’s defeat of Napoleon’s army, and Karl von Schwarzenberg among the allied leaders.",
-      "consequence": "Each narrative treats Leipzig as a decisive coalition success against Napoleon, followed by his abdication and exile to Elba. They separate on the calendar of that sequel. The battle article dates the exile to May 1814, says he was compelled to return to France, and says the Confederation of the Rhine dissolved. The shorter history gives no May date and no Rhine confederacy. Those extras are omitted. No casualty total is shared. The result recorded is the decisive defeat of Napoleon’s French army at Leipzig in October 1813, his later abdication and exile, and a coalition leadership that included Karl von Schwarzenberg."
-    }
+    university: {
+      cause: "Coalition politics, not a single directing genius, produced the battle. Alexander was supreme across the eastern front, Francis of Austria was present, Frederick William of Prussia likewise, and Schwarzenberg exercised command in Germany over the Army of Bohemia. Blucher’s Army of Silesia and Bennigsen’s Army of Poland were separate instruments, as was Charles John’s Army of the North, part of which arrived late. The structure was clumsy, and it was also why a local French success could not save the week: fresh hostile corps kept appearing. Napoleon’s own array mixed French line with Baden, Westphalia, Naples, Italians and Poles, and, until the third day, Saxons and Wurttembergers. A small British rocket troop served with the allies, a token of London’s money more than of British manpower.",
+      what: "David Chandler’s counts, and Stephen Millar’s allied order of battle, put the coalition near 257,000 with 1,145 guns on the first two days, leaving out armies not yet up, against about 177,000 French with 700 guns. By the last two days the allied figure is given near 359,000 with 1,500 guns, and the French near 195,000 with 900. National totals in service are listed around 150,000 Russians, 115,000 Austrians, 90,000 Prussians and 30,000 Swedes, against about 160,000 French and 10,000 Poles. Such counting-house sums depend on who is called present. They still show a field no other Napoleonic encounter matched for mass. The Saxon change of side on the 18th was a political event inside a tactical one: soldiers switched army while their king’s government did not.",
+      consequence: "Germany’s client-state order was rewritten in four days. Dissolution of the Rhine league removed the machine that had multiplied French manpower since 1806. Loss of the right bank turned the river into a frontier to be defended, not a highway that was owned. The popular verdict, largest, bloodiest, and the opening of the emperor’s fall, matches the scale and the strategic result. It does not replace the mechanism: too many hostile sovereigns, a defection in contact, and a city that became a trap once the Bohemian and northern masses were both up.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Leipzig",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Leipzig",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.history.com/articles/battle-of-leipzig",
-      "publisher": "History.com"
-    }
-  ]
+      url: "https://www.history.com/articles/battle-of-leipzig",
+      publisher: "History.com",
+    },
+  ],
+  story: {
+    cause: "Four nations pressed in upon a famous emperor inside a Saxon city.",
+    what: "The crush lasted several days. The emperor’s side was smashed.",
+    consequence: "He could not keep the city. The four nations held the victory.",
+  },
 };
 
 export const balaclava1854: EraEvent = {
@@ -936,34 +1006,39 @@ export const balaclava1854: EraEvent = {
     "lord_cardigan",
     "james_scarlett"
   ],
-  "note": "One account calls the result indecisive and names Canrobert for the French. The other calls Balaclava a strategic defeat, says the Russians held the ground they had attacked, and names General Saint-Arnaud for the French army. One styles James Scarlett a general. The other styles him Major General Sir James Scarlett. One styles Lucan as Lord Lucan. The other styles him Lieutenant General Lord Lucan. The Russian assault commander is Pavel Liprandi in one account and General Liprandi in the other. Printed strengths differ.",
+  "note": "Wikipedia dates Balaclava to 25 October 1854, calls the result indecisive, and names Lord Raglan and François Certain Canrobert against Pavel Liprandi. It records the Charge of the Light Brigade and says French troops failed to retake captured redoubts. Casualty ranges run from 598 to 850 allied and from 550 to 627 Russian. British Battles dates the battle to 25 October 1854 and ties it to the Charge of the Light Brigade, the Charge of the Heavy Brigade, and the Thin Red Line. It names Lord Lucan, Lord Cardigan, Sir James Scarlett, Sir Colin Campbell, and General Liprandi, and it names General Saint-Arnaud for the French, where the other order of battle names Canrobert.",
   "levels": {
-    "primary": {
-      "cause": "During the Crimean War a Russian force advanced on the British base at Balaclava, where Lord Lucan commanded the British cavalry.",
-      "what": "On 25 October 1854 Lord Cardigan’s Light Brigade and James Scarlett’s Heavy Brigade each made a charge at Balaclava.",
-      "consequence": "Balaclava is remembered for the Charge of the Light Brigade and the Charge of the Heavy Brigade."
+    primary: {
+      cause: "Russian troops moved against the small allied harbour that supplied the siege. They attacked the outer forts on the hills above the inlet, where British, French, and Turkish soldiers held the approaches.",
+      what: "On 25 October 1854 the Russians took those outer works. British cavalry then made two famous charges, one by the heavy horse and one by the light brigade, and infantry stood in a thin red line. The harbour was not taken.",
+      consequence: "The day is remembered for the charges and the thin red line more than for a clear winner. The Russians kept ground they had seized. The allies still held the port that fed the siege.",
     },
-    "secondary": {
-      "cause": "Allied soldiers were besieging the Russian port of Sevastopol, and their British stores lay at Balaclava on the southern Crimean coast. A Russian column came on to seize that base. Britain, France, and Turkey had men in the field. Lord Lucan commanded the British cavalry division. Lord Cardigan led its Light Brigade, and James Scarlett led its Heavy Brigade. The approach was an attack on the harbour base, not a meeting of lost patrols.",
-      "what": "The fighting is dated 25 October 1854. Russian cavalry and infantry pressed the outer defences. James Scarlett’s Heavy Brigade charged, and Lord Cardigan’s Light Brigade charged towards the Russian guns. A line of Highland infantry, called the Thin Red Line, also stood in the battle. Distances, squadron lists, and the wording of a written order are not the same in both accounts, so they are left aside.",
-      "consequence": "No shared verdict names a single winner. One label is a draw of sorts, and another is a reverse, so neither is copied. What both accounts keep is the day’s fame: the Charge of the Light Brigade under Lord Cardigan, and the Charge of the Heavy Brigade under James Scarlett, fought for the base at Balaclava."
+    secondary: {
+      cause: "This fight, on 25 October 1854, belonged to the siege of Sevastopol, on the southern Crimean coast. General Liprandi led the Russian assault and was wounded in the leg by a grenade fragment, yet stayed in action. Lord Raglan commanded the British. The inlet was their supply base. Turkish soldiers held redoubts on the outer line. A move against that base threatened the food and ammunition of the whole siege.",
+      what: "Liprandi’s men captured the redoubts. French troops who came up failed to retake them, and the Russians then concentrated on holding what they had taken. The Heavy Brigade under Major General Sir James Scarlett charged, and the Light Brigade under Major General Lord Cardigan rode into a valley under guns. Lieutenant General Lord Lucan commanded the cavalry division. Sir Colin Campbell’s 93rd Highlanders formed the thin red line.",
+      consequence: "The result was indecisive. The Russians held the captured positions and had gained ground on the approach, but they had not taken the harbour itself. Allied losses are placed between about 598 and 850, Russian between about 550 and 627. The siege continued. The place-name came to mean a cavalry disaster and an infantry stand inside a day that did not decide the war.",
     },
-    "university": {
-      "cause": "Two narratives set this Crimean action on 25 October 1854, while the allies besieged Sevastopol and a Russian force struck at the British base of Balaclava. They agree Lord Lucan commanded the British cavalry division, Lord Cardigan the Light Brigade, and James Scarlett the Heavy Brigade. Styles differ. One prints General James Scarlett and Lord Lucan. The other prints Major General Sir James Scarlett and Lieutenant General Lord Lucan. The French commander is Canrobert in one narrative and General Saint-Arnaud in the other, so neither name is chosen. The cause kept is the Russian advance on Balaclava and Lucan’s cavalry, with Cardigan and Scarlett over the two brigades.",
-      "what": "Both narratives describe charges by the Heavy Brigade and the Light Brigade, and both name the Thin Red Line. One says Scarlett’s horsemen defeated the greater part of a cavalry advance and that Cardigan’s brigade then charged after a misread order from Raglan. The other announces the same three episodes in its heading and, in the commanders’ lines, assigns the brigades to Sir James Scarlett and Lord Cardigan, without adopting that misread order as a shared explanation. Valley lengths, gun counts, and Turkish redoubts are fuller on one side than the other, so no measurement is copied. The course both support is the pair of brigade charges at Balaclava on 25 October 1854, under James Scarlett and Lord Cardigan, within Lord Lucan’s cavalry.",
-      "consequence": "The verdicts refuse to match. One summary prints indecisive. The other says a strategic defeat, adds that the Russians took seven guns and kept the ground they had attacked, and still records Balaclava as a British battle honour because of the charges. Neither indecisive nor strategic defeat is adopted, and the gun tally is not repeated. Pursuit, harbour loss, and a later siege battery lie outside the shared close. What both support is that the day is known for the Charge of the Light Brigade and the Charge of the Heavy Brigade, led by Lord Cardigan and James Scarlett."
-    }
+    university: {
+      cause: "The flank march after the Alma had placed the British supply base in this inlet while the armies invested Sevastopol. A narrow harbour thus became a strategic prize. Liprandi’s attack aimed at the chain of redoubts between the water and the high ground, works held in part by Turkish troops. If those works fell and the cavalry could not restore them, the British would depend on a longer and more exposed line of supply. The action therefore belonged to the siege, not to a separate campaign. Raglan’s army was living off the port that was struck. French infantry were close enough to counter-attack the lost works, and their failure to retake them fixed a new and worse front.",
+      what: "Three British episodes dominate memory, and they are not the whole action. Campbell’s 93rd, Scarlett’s heavy cavalry, and Cardigan’s light cavalry were crowded into one morning under Lucan’s division. The destruction of the Light Brigade has swallowed the fact that Liprandi was hit and still directed his men, and that French efforts against the redoubts failed. Alexander Kinglake’s history of the invasion lies behind casualty ranges running from 598 to 850 on the allied side and from 550 to 627 on the Russian side. An indecisive label fits a fight in which the attackers kept their gains and the defenders kept the harbour. It fits less well if the only story told is the charge. Richard Caton Woodville’s painting fixed that charge in public memory.",
+      consequence: "The lost redoubts became a standing threat on the British right, which is why the fog battle eleven days later was fought to stop a heavier blow against that same flank. The cultural consequence outran the operational one. Retelling of the Light Brigade turned a confused cavalry order into a moral tale about obedience and waste. The Heavy Brigade’s success and the Highlanders’ line are the necessary corrections. A strategic reading sees a Russian gain of ground short of the port. A tactical reading sees cavalry and infantry actions with no clean winner. The siege went on either way. Who commanded the French that morning is not settled in the same words: Canrobert in one order of battle, Saint-Arnaud in another.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Balaclava",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Balaclava",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.britishbattles.com/crimean-war/battle-of-balaclava/",
-      "publisher": "British Battles"
-    }
-  ]
+      url: "https://www.britishbattles.com/crimean-war/battle-of-balaclava/",
+      publisher: "British Battles",
+    },
+  ],
+  story: {
+    cause: "Enemy horsemen and guns pushed toward the supply harbour of the besiegers.",
+    what: "One mounted unit galloped into guns. Another mounted unit smashed a bigger foe.",
+    consequence: "People still tell of both gallops. Those rides gave the day its fame.",
+  },
 };
 
 export const ulundi1879: EraEvent = {
@@ -983,34 +1058,39 @@ export const ulundi1879: EraEvent = {
     "lord_chelmsford",
     "cetshwayo"
   ],
-  "note": "One account calls the war the Anglo-Zulu War and the day its last battle, and it names the Zulu commander Ziwedu kaMpande. The other calls it the Zulu War and the final battle, and it names Cetshwayo as the Zulu king opposite Chelmsford. The battlefield command is not assigned, because those names differ. Both say Cetshwayo was captured on 28 August 1879. One gives 4,200 British and 1,000 Africans against 12,000 to 15,000. The other gives 17,000 British and native troops against some 24,000 Zulus.",
+  "note": "Wikipedia dates the Battle of Ulundi to 4 July 1879 at the Zulu capital, calls it the last battle of the Anglo-Zulu War, names Lord Chelmsford and Ziwedu kaMpande, and describes a hollow square formed after Isandlwana. British Battles calls it the final battle of the Zulu War, sets Cetshwayo opposite Chelmsford, records the burning of military kraals, and says the king was captured on 28 August 1879 and taken into exile in the Cape Colony.",
   "levels": {
-    "primary": {
-      "cause": "Lord Chelmsford led a British army to the Zulu capital of Ulundi to fight the Zulu army gathered there.",
-      "what": "On 4 July 1879 the British troops defeated that Zulu army at Ulundi.",
-      "consequence": "The British held the success, and the Zulu army lost the battle at its capital."
+    primary: {
+      cause: "Lord Chelmsford led a British army to the Zulu capital of Ulundi to fight the Zulu army gathered there.",
+      what: "On 4 July 1879 the British troops defeated that Zulu army at Ulundi.",
+      consequence: "The victory at the capital was the last battle of the Anglo-Zulu War.",
     },
-    "secondary": {
-      "cause": "Fighting in Zululand had not finished, and Lord Chelmsford brought a British column against the royal capital at Ulundi. Zulu regiments gathered to oppose him. One account styles him a lieutenant general. The shared opening is his deliberate march on that capital, with a Zulu army waiting, rather than a skirmish found by accident on the track. No headcount of either side is settled, so none is repeated.",
-      "what": "The action is dated 4 July 1879 at Ulundi. Chelmsford’s soldiers advanced in a hollow square, met the Zulu army, and defeated it. The royal capital was taken. One account says the kraal was burned. The other says it was destroyed. Those verbs are not the same, so the shared fact is that the capital fell with the army. The work of the day is that British victory.",
-      "consequence": "The Zulu army was beaten, and the British held Ulundi. A formal title for the war is not the same in the two accounts, so it is not fixed here. The opponent’s personal name is also not the same, and it is omitted. What both support is a British success on 4 July 1879 under Lord Chelmsford, and the defeat of the Zulu army at the capital."
+    secondary: {
+      cause: "After the shock of Isandlwana, Chelmsford refused to meet the Zulu army in an ordinary line. He advanced at first light and formed the infantry into a large hollow square, with mounted men on the flanks and rear, and he left the wagons out of a laager.",
+      what: "On 4 July 1879 that square fought at Ulundi, the Zulu capital. The British broke the attack. The 17th Lancers charged as the Zulu army gave way. Chelmsford commanded on the British side.",
+      consequence: "Ulundi was the final battle of the Zulu War. Afterwards the British burned military kraals around the capital, and Zulu chiefs began to surrender across the country. The square had done its work.",
     },
-    "university": {
-      "cause": "Two narratives send Lord Chelmsford towards Ulundi at the head of British soldiers, meaning to meet a Zulu army at the royal capital. They split on the war’s name and on the leader opposite him. A reference article calls the conflict the Anglo-Zulu War and prints Ziwedu kaMpande in the commanders’ line. A regimental history calls it the Zulu War and prints Cetshwayo, the Zulu King. Those personal names are different strings, so neither enters the fighting. A lieutenant-general’s rank is explicit in the regimental history. The reference article uses Lord Chelmsford. Buller appears in the approach in both, and Wolseley appears in one as a successor already on his way. Both men already have lives elsewhere, and neither is retold. The cause kept is Chelmsford’s advance on the Zulu capital against the Zulu army.",
-      "what": "The dated action is 4 July 1879 at Ulundi. Both narratives give the British the victory, Lord Chelmsford the command, and a hollow square as the formation of the advance. One adds mounted troops folding inside the square, a half-hour of fire, and a lancer charge. The other does not fix that half-hour. One calls the day the last battle of the Anglo-Zulu War. The other calls it the final battle of the Zulu War. The war’s formal title is not identical, so it is not merged. One says the royal kraal was burned. The other says it was destroyed. Strengths diverge sharply and are omitted. The course both describe is Chelmsford’s defeat of the Zulu army at Ulundi that day.",
-      "consequence": "Each narrative ends the day as a British success that broke the Zulu army in the field, and each says Cetshwayo was captured on 28 August 1879. They still do not agree who commanded the Zulu army during the battle itself, so that command is not assigned. A wave of chiefly surrenders is fuller in one account than the other and is left out. Casualty lines do not match. The consequence they share is Lord Chelmsford’s victory at Ulundi on 4 July 1879 and Cetshwayo’s capture on 28 August."
-    }
+    university: {
+      cause: "Chelmsford’s second invasion was also an attempt to restore a reputation damaged in January. He knew Sir Garnet Wolseley had been sent to supersede him, and he struck before that change of command could take the army out of his hands. Peace offers did not halt the march. The tactical lesson drawn from Isandlwana was explicit: no ordinary line in the open, a hollow square instead, and no trenches, so that critics would see what he called a fair fight.",
+      what: "The square fought on 4 July 1879 at the capital, also called kwaNodwengu and oCwecweni, or oNdini in Zulu. Chelmsford commanded the British troops. The Zulu army attacked and was broken, and the 17th Lancers charged as it gave way. Illustrators, among them Richard Caton Woodville, fixed the square and the cavalry charge as the public image of the battle.",
+      consequence: "The field result was a British victory at the Zulu capital and the last battle of the war. Chiefs surrendered across Zululand, and the military kraals around Ulundi were burned. A settlement judged sympathetic to Britain followed, and the troops withdrew. Ulundi closed the second invasion and ended the sequence that had begun with the January disaster.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Ulundi",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Ulundi",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.britishbattles.com/zulu-war/battle-of-ulundi/",
-      "publisher": "British Battles"
-    }
-  ]
+      url: "https://www.britishbattles.com/zulu-war/battle-of-ulundi/",
+      publisher: "British Battles",
+    },
+  ],
+  story: {
+    cause: "A chief marched his men to the royal town. He wanted one last clash.",
+    what: "Guns and riders broke the warriors drawn up outside the huts.",
+    consequence: "The royal town’s fighters were beaten. The visitors kept the day.",
+  },
 };
 
 export const adwa1896: EraEvent = {
@@ -1030,34 +1110,39 @@ export const adwa1896: EraEvent = {
     "menelik_ii",
     "oreste_baratieri"
   ],
-  "note": "One account calls the war the First Italo-Ethiopian War, names the Treaty of Wuchale, and styles the Italian commander General Oreste Baratieri. The other calls him the Italian commanding officer, describes a treaty of 1889 whose Italian and Amharic wordings disagreed, and does not print Wuchale or the rank of general. One dates a telegram from the Italian prime minister to 25 February 1896. Strengths appear in one account, from 73,000 to 100,000 against 14,519 to 17,770, and are not repeated.",
+  "note": "Wikipedia calls Adwa the climax of the First Italo-Ethiopian War and names Menelik II against Oreste Baratieri, with Taytu Betul and several ras beside the emperor. It prints Ethiopian strengths of 73,000 to 100,000 against 14,519 to 17,770 Italians, Ethiopian dead of 3,886 to 7,000, and Italian losses of about 6,000 killed and 3,865 captured. History.com dates the attack to 1 March 1896 near Adwa, describes a large and well-armed Ethiopian force, and says the victory secured independence when Liberia and Ethiopia alone stayed free of colonial rule. It also records the occupation of Massawa in 1885, the making of Eritrea, and about 500 Italian soldiers killed in 1887.",
   "levels": {
-    "primary": {
-      "cause": "Emperor Menelik II led Ethiopia against an Italian force commanded by Oreste Baratieri near the town of Adwa.",
-      "what": "On 1 March 1896 the Ethiopian army overpowered Baratieri’s Italian troops at Adwa.",
-      "consequence": "The Italian force was defeated, and the victory at Adwa secured Ethiopia’s independence."
+    primary: {
+      cause: "Italy sent an army to conquer Ethiopia. Emperor Menelik II gathered soldiers from across his realm so the kingdom could resist.",
+      what: "On 1 March 1896, near the town of Adwa, the Ethiopian host overpowered the Italian troops. By nightfall the attackers were beaten and the field was Ethiopia’s.",
+      consequence: "Ethiopia stayed a free kingdom. The defeat ended this attempt to turn the country into a colony ruled from Europe, and Menelik’s soldiers had saved their land.",
     },
-    "secondary": {
-      "cause": "Italy was pressing a colonial claim on Ethiopia, and a treaty between them had been read in two incompatible ways. Emperor Menelik II ruled Ethiopia. Oreste Baratieri commanded the Italian troops sent against him. By the start of March 1896 those troops had moved to the neighbourhood of Adwa. The quarrel both accounts open with is that treaty dispute and Baratieri’s advance, not a private raid.",
-      "what": "The battle was fought on 1 March 1896 near the town of Adwa. An Ethiopian army under Menelik II met Baratieri’s Italian force and overpowered it. One account gives the Italian rank of general and a colonial column divided on rough ground. The other stresses a large and well-armed Ethiopian host. Rank, ground, and weapon descriptions are not required for the shared event. The day’s work is the Ethiopian defeat of the Italians at Adwa.",
-      "consequence": "Italy’s attack failed, and Ethiopia kept its independence. A later treaty town and a fallen ministry in Rome are told in one account only, so they are not added. No table of the dead is copied. The result both accounts support is Menelik II’s victory over Oreste Baratieri at Adwa on 1 March 1896, and the independence that victory secured."
+    secondary: {
+      cause: "Rome was a latecomer to the partition of Africa, and a colonial foothold on the Horn had fed hopes of a protectorate over the highland empire. Menelik used the years before the clash to import rifles and to bind regional lords into one levy. The stake was not a border post. It was whether a sovereign court would be reduced to a client, and the emperor prepared as though the life of the state depended on the answer.",
+      what: "On 1 March 1896 the Italian column advanced near Adwa and struck a defending host that was both larger and well armed. The attack failed to punch through. As units lost touch with one another the afternoon turned into a retreat, and the formation that had marched to the town ceased to be a body capable of renewing the assault.",
+      consequence: "The protectorate Rome wanted died on that ground. An African monarchy had smashed a European invading force in open battle and kept its throne. At the crest of partition, when capitals assumed inland kingdoms would fall in sequence, Adwa stood as the awkward exception that soldiers and ministers had to explain.",
     },
-    "university": {
-      "cause": "Two narratives open on an Italian attempt to dominate Ethiopia and on a treaty the two sides did not read alike. One names the Treaty of Wuchale and the First Italo-Ethiopian War. The other describes an 1889 agreement, an Italian text and an Amharic text, and does not print Wuchale. Emperor Menelik II is the Ethiopian sovereign in both. Oreste Baratieri is the Italian commander in both, though only one adds the rank of general and only one prints a prime minister’s telegram of 25 February urging him on. Those extras stay out. What both support is Menelik’s Ethiopia facing Baratieri’s Italian force near Adwa.",
-      "what": "The shared date is 1 March 1896, and the shared place is the town of Adwa. One narrative says the Italian columns became separated on difficult ground and were overwhelmed. The other says the Italian troops and their auxiliaries were overpowered by a large, well-armed Ethiopian force, and it places Emperor Menelik II at the battle. Column paths and auxiliary troops are not in both, so they are omitted. Strengths are printed as ranges on one side only. The course both describe is an Ethiopian victory over Baratieri’s command at Adwa that day, under Menelik II.",
-      "consequence": "Each narrative makes the day a decisive Ethiopian success that protected Ethiopian independence. They part company afterward. One records a treaty of recognition signed after the fighting. The other describes Italian prisoners taken to the capital and a wider anti-colonial inspiration. Those sequels are not the same story, so they are dropped. Casualty ranges do not match a second account. The consequence kept is the defeat of Oreste Baratieri’s Italian force by Menelik II’s army at Adwa on 1 March 1896, and the independence Ethiopia held because of it."
-    }
+    university: {
+      cause: "The collision belongs to the last rush of colonial partition, when European cabinets measured status by inland claims and treated African sovereignty as a temporary obstacle. Italy’s project was younger than the British and French empires around it, which made a visible success politically urgent. Menelik’s court answered with the instruments of a centralising monarchy: firearms purchased abroad, bargains among regional rulers, and a decision to stake the whole levy on one meeting. Raymond Jonas later titled his study of the day an African victory in the age of empire. The battle tested whether prestige and a short expedition could outweigh a mobilised state fighting close to its own base of supply. Paul Henze’s history of Ethiopia and David Levering Lewis’s account of the scramble place the same crisis in a longer story of resistance.",
+      what: "The fighting on 1 March 1896 was the climax of the war, not a patrol action that grew by accident. A large and well-armed Ethiopian host received the Italian attack near Adwa and broke it before the day ended. Published counts of each side, and of the dead and the prisoners, vary so widely that no single toll can be treated as settled. The operational picture does not depend on those tables. The assault failed to keep its order, the defenders stayed formed, and the invading column lost the ability to renew an offensive. Sean McLachlan, writing on the armies of the campaign, calls the outcome an Italian disaster. That judgement fits a day on which the professional column ceased to exist as an attacking force, while the emperor’s levy remained in possession of the ground.",
+      consequence: "Victory preserved the Ethiopian throne when partition was swallowing neighbouring polities almost without pause. Writing since has returned to Adwa less for the manoeuvres of a single afternoon than for the assumption those manoeuvres interrupted: that an African kingdom could be converted into a colony by a modest European expedition. Jonas framed the result as an African victory inside the age of empire. Lewis set the battle inside the European contest for colonial advantage across Africa. Henze folded it into the long political history of the highland state. Together those approaches treat 1896 as a breach in the colonial sequence, not as a colourful exception to be admired and then forgotten. The kingdom that left the field still governed itself.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Adwa",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Adwa",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.history.com/articles/battle-adwa-ethiopia-africa-colonization",
-      "publisher": "History.com"
-    }
-  ]
+      url: "https://www.history.com/articles/battle-adwa-ethiopia-africa-colonization",
+      publisher: "History.com",
+    },
+  ],
+  story: {
+    cause: "A proud ruler gathered his people to face outsiders by a market.",
+    what: "His huge crowd crushed the outsiders’ column. It happened as spring began.",
+    consequence: "The outsiders lost. The ruler’s land stayed free.",
+  },
 };
 
 export const karlVonSchwarzenberg: EraFigure = {
@@ -1379,7 +1464,16 @@ const atbaraOmdurman1898: EraLine = {
     { name: 'Atbara', lat: 17.690719, lng: 33.98073 },
     { name: 'Omdurman', lat: 15.6445536, lng: 32.4777311 },
   ],
-  sources: omdurman1898.sources,
+  sources: [
+    {
+      "url": "https://www.britishbattles.com/egypt-and-sudan/battle-of-omdurman/",
+      "publisher": "British Battles"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Omdurman",
+      "publisher": "Wikipedia"
+    }
+  ],
 };
 
 const alma1854Place: EraLine = {
@@ -1454,7 +1548,16 @@ export const borodinoMoscow1812: EraLine = {
     { name: 'Borodino', lat: 55.5280334, lng: 35.8198885 },
     { name: 'Moscow', lat: 55.7505412, lng: 37.6174782 },
   ],
-  sources: borodino1812.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Borodino",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Battle_of_Borodino",
+      "publisher": "New World Encyclopedia"
+    }
+  ],
 };
 
 export const borodinoMoscow1812Links: EraLink[] = [
@@ -1471,7 +1574,16 @@ export const austerlitz1805Place: EraLine = {
   mover: 'France',
   summary: 'On 2 December 1805 the French army defeated an Austro-Russian army at Austerlitz in Moravia.',
   waypoints: [{ name: 'Austerlitz', lat: 49.1535759, lng: 16.8763606 }],
-  sources: austerlitz1805.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Austerlitz',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.napoleon.org/en/history-of-the-two-empires/articles/the-battle-of-austerlitz/',
+      publisher: 'Fondation Napoléon',
+    },
+  ],
 };
 
 export const austerlitz1805Links: EraLink[] = [
@@ -1487,7 +1599,16 @@ export const portArthur1904Place: EraLine = {
   mover: 'Japan',
   summary: 'In 1904 Japan made a surprise attack on the Russian fleet at Port Arthur.',
   waypoints: [{ name: 'Port Arthur', lat: 38.8509468, lng: 121.2568005 }],
-  sources: portArthur1904.sources,
+  sources: [
+    {
+      "url": "https://www.history.com/articles/russo-japanese-war",
+      "publisher": "History.com"
+    },
+    {
+      "url": "https://history.state.gov/milestones/1899-1913/portsmouth-treaty",
+      "publisher": "Office of the Historian"
+    }
+  ],
 };
 
 export const portArthur1904Links: EraLink[] = [
@@ -1507,7 +1628,16 @@ export const kandaharMaiwand1880: EraLine = {
     { name: 'Kandahar', lat: 31.6205738, lng: 65.7157573 },
     { name: 'Maiwand', lat: 31.5836300, lng: 64.9933250 },
   ],
-  sources: maiwand1880.sources,
+  sources: [
+    {
+      "url": "https://www.britishbattles.com/second-afghan-war/battle-of-maiwand/",
+      "publisher": "British Battles"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Maiwand",
+      "publisher": "Wikipedia"
+    }
+  ],
 };
 
 export const maiwand1880Links: EraLink[] = [
@@ -1523,7 +1653,16 @@ export const pyramids1798Place: EraLine = {
   mover: 'France',
   summary: 'On 21 July 1798 French squares held near Embabeh, and the village was stormed about four miles from Cairo.',
   waypoints: [{ name: 'Embabeh', lat: 30.0885120, lng: 31.2159270 }],
-  sources: pyramids1798.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Pyramids",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Battle_of_the_Pyramids",
+      "publisher": "New World Encyclopedia"
+    }
+  ],
 };
 
 export const pyramids1798Links: EraLink[] = [
@@ -1544,7 +1683,16 @@ export const assaye1803Place: EraLine = {
     { name: 'Ahmednagar', lat: 19.0929520, lng: 74.7493451 },
     { name: 'Assaye', lat: 20.2468877, lng: 75.8884156 },
   ],
-  sources: assaye1803.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Assaye",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.britishbattles.com/second-mahratta-war/battle-of-assaye/",
+      "publisher": "British Battles"
+    }
+  ],
 };
 
 export const assaye1803Links: EraLink[] = [
@@ -1560,7 +1708,16 @@ export const balaclava1854Place: EraLine = {
   mover: 'Britain',
   summary: 'On 25 October 1854 Lord Cardigan’s Light Brigade and James Scarlett’s Heavy Brigade charged at Balaclava.',
   waypoints: [{ name: 'Balaclava', lat: 44.5121316, lng: 33.5990374 }],
-  sources: balaclava1854.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Balaclava",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.britishbattles.com/crimean-war/battle-of-balaclava/",
+      "publisher": "British Battles"
+    }
+  ],
 };
 
 export const balaclava1854Links: EraLink[] = [
@@ -1576,7 +1733,16 @@ export const adwa1896Place: EraLine = {
   mover: 'Ethiopia',
   summary: 'On 1 March 1896 Emperor Menelik II’s Ethiopian army defeated Oreste Baratieri’s Italian troops at the town of Adwa.',
   waypoints: [{ name: 'Adwa', lat: 14.1670675, lng: 38.8911617 }],
-  sources: adwa1896.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Adwa",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.history.com/articles/battle-adwa-ethiopia-africa-colonization",
+      "publisher": "History.com"
+    }
+  ],
 };
 
 export const adwa1896Links: EraLink[] = [
@@ -1600,35 +1766,40 @@ export const fortSumter1861: EraEvent = {
     "robert_anderson",
     "p_g_t_beauregard"
   ],
-  "note": "One summary heads the attack 12 to 14 April. Another calls the cannonade thirty-four hours and prints 86 soldiers with Anderson. A third prints 85 and says nobody was killed while the guns fired, then describes a salute in which a soldier died. Those counts, the salute, and the extra day are not repeated. One account names President Lincoln’s plan to resupply the fort.",
+  "note": "Wikipedia dates the bombardment 12 to 13 April 1861 at Fort Sumter near Charleston, names Robert Anderson and P. G. T. Beauregard, gives a garrison of 85, and calls the surrender the beginning of the American Civil War. History.com says Major Anderson occupied the fort in December 1860, ties the bombardment of 12 April to Lincoln’s plan to resupply it, and says Anderson and 86 soldiers surrendered on 13 April after 34 hours of artillery fire.",
   "mapNote": "Fort Sumter stands on an island in Charleston Harbour, South Carolina, where Confederate guns opened on the United States garrison on 12 April 1861.",
   "levels": {
-    "primary": {
-      "cause": "Major Robert Anderson held the United States garrison in Fort Sumter, an island fort in Charleston Harbour, South Carolina.",
-      "what": "On 12 April 1861 Confederate General P. G. T. Beauregard bombarded the fort, and on 13 April Anderson’s garrison surrendered.",
-      "consequence": "The bombardment and the surrender at Fort Sumter opened the American Civil War."
+    primary: {
+      cause: "After South Carolina left the Union, Major Robert Anderson kept a United States garrison inside Fort Sumter, in Charleston Harbour.",
+      what: "On 12 April 1861 Confederate General P. G. T. Beauregard bombarded the fort, and on 13 April Anderson’s men surrendered.",
+      consequence: "The Confederacy took the harbour fort, and the bombardment opened the American Civil War.",
     },
-    "secondary": {
-      "cause": "South Carolina had broken with the Union, and Charleston Harbour was where a United States post still faced local guns. Fort Sumter stood on an island at the entrance. Major Robert Anderson commanded the soldiers inside the work. Confederate General P. G. T. Beauregard had batteries trained on the walls. The shared opening is that armed watch at the island fort, before any campaign fought inland.",
-      "what": "Beauregard’s guns opened on 12 April 1861 and kept firing into the next day. On 13 April the United States garrison under Anderson gave up the fort. One telling prints eighty-six men and a long count of the hours. Another prints a different strength and a death during a salute after the firing. Those counts and that death are not the same, so they are left aside. The action kept is the April bombardment and the surrender of Fort Sumter.",
-      "consequence": "Both tellings treat the loss of the fort as the opening of the American Civil War. Later Confederate occupation, a return of Union ships, and the taking of Charleston years afterward belong to longer chronicles and are not required here. The result they share is that the United States had lost Fort Sumter and the Civil War had begun."
+    secondary: {
+      cause: "South Carolina passed an ordinance of secession on 20 December 1860, soon after Abraham Lincoln’s election. Further Southern ordinances followed, and a provisional Confederate government gathered at Montgomery. Anderson’s garrison in Fort Sumter was the remaining United States post in Charleston.",
+      what: "Beauregard commanded the Confederate troops around the harbour. On 12 April 1861 his batteries opened on the island fort. The cannonade ran on until 13 April, when Anderson surrendered the garrison and the Confederacy occupied the work.",
+      consequence: "Writers treated that surrender as the start of the American Civil War. Confederate soldiers held Fort Sumter for nearly four years, through later Union bombardments, until they left it as Sherman closed on Charleston in February 1865.",
     },
-    "university": {
-      "cause": "Two accounts set the crisis of April 1861 at an island fortification still occupied for the United States in the harbour of Charleston, South Carolina. They name Major Robert Anderson as the officer of that garrison. They name P. G. T. Beauregard as the Confederate general whose artillery faced the walls. They do not tell the political road to that morning in one voice. A short park text dates a first shot to 12 April and prints neither officer. Another summary lets its heading run through 14 April. A magazine article alone names a presidential plan to send food. Ship names, troop totals, and that resupply order stay out of the cause. What the battle article and the magazine article support is Anderson’s United States garrison at Fort Sumter, and Beauregard’s Confederate artillery already trained on the island from around the harbour.",
-      "what": "The calendar both longer accounts share is 12 and 13 April 1861. On the first of those days the Confederate artillery under Beauregard opened on Fort Sumter. On the second, Anderson’s garrison capitulated and the United States flag came down. A magazine article calls the exchange thirty-four hours and prints eighty-six soldiers beside Anderson. The battle article prints another strength, says nobody was killed during the firing, and then describes a hundred-gun salute in which a soldier died. A third heading stretches the span to 14 April. Because the hours, the strengths, the deaths, and the extra day are not printed alike, none of them is copied into the course of the action. What remains is Beauregard’s bombardment beginning on 12 April and the surrender of Fort Sumter by Anderson’s garrison on 13 April.",
-      "consequence": "Each account makes the loss of the island fort the start of the American Civil War. They part company on what followed inside the harbour. One follows Confederate occupation for nearly four years and a later abandonment before Charleston was taken. Another stops once volunteers were called after the flag had been lowered. Those sequels are not one story, so they are dropped. No common table of the dead exists for the bombardment itself, and the salute casualty sits on a single page. The result recorded is the surrender of Major Robert Anderson’s United States garrison to the Confederate force under P. G. T. Beauregard, and the opening of the American Civil War at Fort Sumter in Charleston Harbour."
-    }
+    university: {
+      cause: "The crisis was constitutional before it was tactical. Lincoln’s election prompted South Carolina’s secession ordinance on 20 December 1860, then a run of further ordinances and a provisional capital at Montgomery. A peace conference in Washington failed. Anderson had occupied the fort in December, and the harbour standoff tested whether a seceded state could evict a United States garrison from a federal work. The decision to resupply him turned that standoff into a countdown.",
+      what: "The engagement of 12 to 13 April 1861 was an artillery siege of an island fort at the mouth of Charleston Harbour. Beauregard’s batteries fired on Anderson’s command until the garrison surrendered on the second day. No storming party had to cross to the island. The result was a Confederate victory and the loss of the last federal fort in the harbour, which contemporary writers treated as the first shot of the Civil War.",
+      consequence: "Holding the brick fort did not decide the wider war. Confederate troops kept it through later bombardments and abandoned the work only as Sherman’s campaign reached Charleston in February 1865. April 1861 mattered because a quarrel over federal property had become open war between the United States and the Confederate States. Currier and Ives fixed the cannonade in a popular print, and the fort’s name became shorthand for that opening.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.history.com/topics/american-civil-war/fort-sumter",
-      "publisher": "History.com"
-    }
-  ]
+      url: "https://www.history.com/topics/american-civil-war/fort-sumter",
+      publisher: "History.com",
+    },
+  ],
+  story: {
+    cause: "A union officer kept a small post on a sea isle. It stood in the coastal state.",
+    what: "Rebel guns pounded the post. Next morning the officer gave it up.",
+    consequence: "Those shots and the handover started the great domestic quarrel.",
+  },
 };
 
 export const appomattox1865: EraEvent = {
@@ -1648,35 +1819,40 @@ export const appomattox1865: EraEvent = {
     "robert_e_lee",
     "ulysses_s_grant"
   ],
-  "note": "One account prints 28,000 Confederate troops and says the surrender effectively ended the American Civil War. Another calls the day one of the last battles and describes further surrenders in other states. A battlefield summary says the surrender brought the war in Virginia to an end and dates a later proclamation to 20 August 1866. The troop count and that proclamation are not repeated. Robert E. Lee already has a life from Gettysburg, so none was added here.",
+  "note": "Wikipedia heads the action as a crucial battle at the conclusion of the American Civil War, dates Lee’s surrender to Grant on 9 April 1865 at Appomattox Court House in Virginia, and describes Sheridan’s cavalry on a ridge south-west of the village. History.com says that in the village that day Lee surrendered 28,000 Confederate troops to Grant, effectively ending the American Civil War.",
   "mapNote": "Appomattox Court House is the Virginia village where Robert E. Lee surrendered his army to Ulysses S. Grant on 9 April 1865.",
   "levels": {
-    "primary": {
-      "cause": "By April 1865 Robert E. Lee’s Confederate army had been pressed to the Virginia village of Appomattox Court House.",
-      "what": "On 9 April 1865 Lee surrendered that army to Union General Ulysses S. Grant in the village.",
-      "consequence": "The surrender at Appomattox Court House ended Lee’s campaign, and his army did not fight on."
+    primary: {
+      cause: "By April 1865 Union armies had pressed Robert E. Lee’s Confederate army back to the Virginia village of Appomattox Court House.",
+      what: "On 9 April 1865 Lee surrendered that army to Union General Ulysses S. Grant in the village.",
+      consequence: "The surrender ended Lee’s campaign. His Army of Northern Virginia did not fight on from Appomattox.",
     },
-    "secondary": {
-      "cause": "Lee had left the Confederate capital and was trying to keep his army in the field. Union troops cut the roads across central Virginia. The place where that pursuit closed was the small village of Appomattox Court House. Robert E. Lee still commanded the Confederate army. Ulysses S. Grant commanded the Union army that stood across the way. The narratives agree on that trap at the village, not on every skirmish of the week before.",
-      "what": "On the morning of 9 April 1865 the armies met at Appomattox Court House. Lee then surrendered to Grant, and the papers were signed in the village that afternoon. One account prints a strength for the Confederates and says the whole war was at an end. Another calls the day one of the last battles and speaks of further capitulations in other states. The number, and the claim that every Southern army stopped that afternoon, are not shared, so they are left out. The day’s work is Lee’s surrender to Grant in the village.",
-      "consequence": "Lee’s army was no longer a force in the field after 9 April. Later surrenders in other states, a formal proclamation the next year, and counts of paroled men are told differently and are not added. What both accounts support is that Grant received Lee’s surrender at Appomattox Court House, and that this capitulation closed Lee’s Virginia campaign."
+    secondary: {
+      cause: "Lee’s retreat and Grant’s pursuit filled the opening days of April 1865. Union infantry of the Army of the Potomac closed in, with the Army of the Shenandoah and the Army of the James in the same net. Philip Sheridan posted cavalry on a low ridge south-west of the courthouse village.",
+      what: "At dawn on 9 April the Confederate Second Corps under John B. Gordon was still trying to open a road. That day Grant accepted Lee’s surrender in Appomattox Court House. George G. Meade and Edward O. C. Ord were among the Union officers, and James Longstreet was among the Confederate commanders who gave up with Lee.",
+      consequence: "The Union victory closed the Appomattox campaign and took the Army of Northern Virginia out of the war. The day is remembered as the conclusion of the American Civil War because the Confederacy’s main eastern army had laid down its arms.",
     },
-    "university": {
-      "cause": "Two narratives bring Robert E. Lee’s Confederate army, in April 1865, to a small village in central Virginia named Appomattox Court House. He had abandoned Richmond and was seeking a road onward. Union columns under Ulysses S. Grant, including cavalry that had got across the line of retreat, closed that road. The accounts do not match on the week’s earlier fights, on a prisoner total taken at a creek, or on how many men Lee still had. Those preliminaries stay out. What they share is the trap: Lee’s army at the village, and Grant’s Union army in a position to stop it, on the eve of 9 April 1865.",
-      "what": "Fighting and the capitulation belong to 9 April 1865, in and around the village of Appomattox Court House. A battle article says Lee launched a last attempt to break through, found infantry behind the cavalry, and had no further road. A shorter history says he sent word that day of his willingness to surrender, and that the act took place in the village. Both place Ulysses S. Grant as the Union general who received Robert E. Lee’s surrender. A printed Confederate strength of 28,000 sits on the shorter history alone, beside a phrase that the whole war effectively ended. The battle article instead looks onward to other capitulations. The strength and the claim of a total national stop are omitted. The course both support is Lee’s surrender to Grant at Appomattox Court House on 9 April 1865.",
-      "consequence": "The shared result is the end of Lee’s army as a fighting force in Virginia. The narratives divide on the wider close of the war. One says the surrender effectively ended the American Civil War. Another treats the day as one of the last battles and traces later surrenders across the South into June. A third dates an official proclamation to August 1866 and limits the immediate effect to Virginia. Those wider endings are not the same sentence, so none is adopted. No common casualty table is copied. The consequence kept is Grant’s receipt of Lee’s surrender at the village of Appomattox Court House on 9 April 1865, and the close of that Confederate army’s campaign."
-    }
+    university: {
+      cause: "Operationally the surrender was the last act of a pursuit, not a new invasion. From 2 to 9 April Grant’s columns followed Lee west across Virginia. Sheridan’s three cavalry divisions deployed south-west of Appomattox Court House, with the Fifth Corps of the Army of the Potomac close behind. A county village, not a fortified capital, was where the escape road closed.",
+      what: "Dawn on 9 April still found Gordon’s Second Corps in motion. By the meeting with Grant, the Confederate party included Gordon, James Longstreet and Henry L. Benning, all of whom surrendered with the Army of Northern Virginia. Grant’s senior circle included Meade, Sheridan and Ord. The familiar print shows Grant, commanding general of the Union army, receiving the Confederate general-in-chief.",
+      consequence: "The village meeting finished the Appomattox campaign and removed Lee’s army from the field. Writers treat 9 April 1865 as the conclusion of the Civil War because that army was the Confederacy’s principal force in the East. Richmond had already been abandoned. The courthouse, rather than the old capital, became the place name attached to the laying down of arms.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Appomattox_Court_House",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Appomattox_Court_House",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.history.com/this-day-in-history/april-9/robert-e-lee-surrenders",
-      "publisher": "History.com"
-    }
-  ]
+      url: "https://www.history.com/this-day-in-history/april-9/robert-e-lee-surrenders",
+      publisher: "History.com",
+    },
+  ],
+  story: {
+    cause: "By early spring a rebel commander was pushed onward. He reached a tiny courthouse hamlet.",
+    what: "He yielded that host to the national chief inside the hamlet.",
+    consequence: "Yielding there finished his march. That host never clashed again.",
+  },
 };
 
 export const concon1891: EraEvent = {
@@ -1695,35 +1871,40 @@ export const concon1891: EraEvent = {
     "jose_manuel_balmaceda",
     "emil_korner"
   ],
-  "note": "One account calls Emil Körner chief of staff and names Estanislao del Canto as commander-in-chief, and it places the fight on the Aconcagua and prints heavy losses for the presidential side. The other calls Körner a German-born military adviser and does not print del Canto, the river, or those losses. The ranks, the river, and the casualty figures are not repeated. A further fight at Placilla, a week later, is not this day.",
+  "note": "Wikipedia describes the Chilean Civil War of 1891 between Congress and President José Manuel Balmaceda, names Estanislao del Canto and Emil Körner among the congressional commanders, and says the army landed at Quintero on 10 August and marched to Concón, where the Balmacedists were entrenched. Encyclopedia.com dates the congressional victory at Concón to 21 August 1891, credits Mannlicher rifles and better leadership, and records a second victory at Placilla a week later.",
   "mapNote": "Concón lies on the Chilean coast near Valparaíso, where congressional forces defeated President Balmaceda’s army on 21 August 1891.",
   "levels": {
-    "primary": {
-      "cause": "In 1891 a civil war in Chile set Congress against President José Manuel Balmaceda.",
-      "what": "On 21 August 1891 congressional forces defeated Balmaceda’s army at Concón, near Valparaíso.",
-      "consequence": "The defeat at Concón was a congressional victory over the president’s army in that civil war."
+    primary: {
+      cause: "In 1891 a civil war in Chile set Congress against President José Manuel Balmaceda.",
+      what: "On 21 August 1891 congressional forces defeated Balmaceda’s army at Concón, near Valparaíso.",
+      consequence: "The defeat at Concón was a congressional victory over the president’s army in that civil war.",
     },
-    "secondary": {
-      "cause": "Chile’s 1891 civil war was a struggle between Congress and President José Manuel Balmaceda. The congressional side held the navy and raised an army in the north. In August that army came south by sea and landed north of Valparaíso. Balmaceda’s troops were entrenched at Concón, on the way toward the port. The quarrel both accounts open with is this civil war, and the landing that brought the congressional army to Concón.",
-      "what": "The battle was fought at Concón on 21 August 1891. Congressional forces defeated the army of President Balmaceda. One account sets the field on a river and prints losses in the thousands. The other names the town and the day, without those figures. Emil Körner is a congressional leader in both, though the offices they give him do not match. Those titles and the losses stay out. The day’s work is the congressional defeat of Balmaceda’s army at Concón.",
-      "consequence": "Balmaceda’s army had lost at Concón, and the congressional forces held the advantage on that part of the coast. A second battle a week later, the president’s death in September, and a change in how Chile was governed afterward are told beyond this day and are not folded into it. What remains is a congressional victory over President José Manuel Balmaceda’s army at Concón on 21 August 1891, in the civil war of that year."
+    secondary: {
+      cause: "Balmaceda, president since 1886, tried to govern past a Congress that wanted a share of patronage and of the budget. When Congress refused the 1891 estimates unless he changed his cabinet, he said he would reuse the 1890 authorisation. A congressional faction rebelled, won the navy, and made the nitrate port of Iquique its seat.",
+      what: "In mid-August the rebels sailed south from Iquique and on 10 August landed at Quintero, north of Valparaíso. They marched to Concón, where Balmaceda’s troops were entrenched. On 21 August the congressionalists, better led and armed with quicker-firing Mannlicher rifles, defeated that army.",
+      consequence: "The president’s army lost at Concón, and a week later the congressionalists won again at Placilla. Valparaíso suffered looting after the victory, and the civil war moved on towards Santiago and the collapse of Balmaceda’s government.",
     },
-    "university": {
-      "cause": "Two narratives describe a civil war in Chile in 1891 between forces supporting Congress and forces supporting President José Manuel Balmaceda. The congressionalists had the fleet, which kept the president’s army from crushing their hold in the north, and they used that pause to form troops of their own. Emil Körner appears in each account among the military leaders of that congressional effort, though the offices do not match: one says chief of staff, and the other a foreign adviser under whose direction the rebels moved. In August the congressional army sailed south and landed north of Valparaíso, then advanced to Concón, where Balmaceda’s soldiers were posted. A commander-in-chief’s name, a river, and printed strengths sit on single pages and are omitted. The cause kept is the 1891 civil war, the congressional landing north of Valparaíso, and Balmaceda’s army waiting at Concón.",
-      "what": "The shared action is the Battle of Concón on 21 August 1891. Congressional forces defeated the army fighting for President José Manuel Balmaceda. One narrative says the infantry forced a river crossing, stormed heights, and inflicted a heavy loss, with figures for killed, wounded, and prisoners that the other narrative never prints. The other says the congressionalists, better armed and better led, beat Balmaceda’s army first at Concón on that August day, after landing north of Valparaíso under Körner’s direction. Because the river, the heights, and the casualty arithmetic are not in both, they are dropped. Körner’s exact post is not merged into a single rank. The course both support is a congressional victory over Balmaceda’s army at Concón on 21 August 1891.",
-      "consequence": "Each narrative treats Concón as a decisive congressional success against the president’s field army in the 1891 civil war. They continue past the day in ways that are not identical. One moves the army on toward a fortified position and a second battle, and later records Balmaceda’s suicide after the presidential term ended. The other also names a fight a week later, looting at the port, and the former president’s suicide in September. Those sequels share a direction but not a single set of sentences, so they are not copied as the result of this day. No casualty total is shared. The consequence recorded is the defeat of President José Manuel Balmaceda’s army by congressional forces at Concón on 21 August 1891."
-    }
+    university: {
+      cause: "The war of 1891 is the break between Balmaceda’s personal government and the parliamentary period that followed his fall. Congress refused his budget and then deposed him. The navy carried the congressional revolt to the nitrate north and to Iquique, while most of the army stayed with the president. That split, ships against battalions, shaped the southern campaign of which Concón was the first great shock.",
+      what: "The congressional army came by sea from Iquique, landed at Quintero on 10 August, and marched to Concón, where Balmaceda’s soldiers waited in entrenchments within reach of Valparaíso. On 21 August that entrenched army was defeated. The congressionalists are credited with firmer leadership and with Mannlicher rifles, a quicker-firing weapon than the government infantry carried. The landing so near a major port, rather than a long inland approach, made Concón the opening decisive battle of the war in the south.",
+      consequence: "Concón did not end the civil war by itself. Placilla followed a week later, another congressional victory. Valparaíso, spared a pitched battle of its own, still suffered damage and death in the looting that came with the win. Santiago was then declared an open city and placed under Manuel Baquedano. Balmaceda’s suicide and the start of the parliamentary period close the political story, after the army beaten at Concón had already been broken.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Chilean_Civil_War_of_1891",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Chilean_Civil_War_of_1891",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/revolution-1891",
-      "publisher": "Encyclopedia.com"
-    }
-  ]
+      url: "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/revolution-1891",
+      publisher: "Encyclopedia.com",
+    },
+  ],
+  story: {
+    cause: "Lawmakers and the country’s leader were quarrelling at home.",
+    what: "Beside the port, the lawmakers’ fighters beat the leader’s men.",
+    consequence: "That beating was a win for the lawmakers in the quarrel.",
+  },
 };
 
 export const robertAnderson: EraFigure = {
@@ -1856,7 +2037,16 @@ export const fortSumter1861Place: EraLine = {
   mover: 'Confederacy',
   summary: 'On 12 April 1861 P. G. T. Beauregard’s Confederate guns bombarded Fort Sumter, and Major Robert Anderson’s garrison surrendered the next day.',
   waypoints: [{ name: 'Fort Sumter', lat: 32.7520978, lng: -79.8750861 }],
-  sources: fortSumter1861.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.history.com/topics/american-civil-war/fort-sumter",
+      "publisher": "History.com"
+    }
+  ],
 };
 
 export const fortSumter1861Links: EraLink[] = [
@@ -1872,7 +2062,16 @@ export const appomattox1865Place: EraLine = {
   mover: 'United States',
   summary: 'On 9 April 1865 Robert E. Lee surrendered his Confederate army to Ulysses S. Grant at the village of Appomattox Court House.',
   waypoints: [{ name: 'Appomattox Court House', lat: 37.3816997, lng: -78.7972504 }],
-  sources: appomattox1865.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Appomattox_Court_House",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.history.com/this-day-in-history/april-9/robert-e-lee-surrenders",
+      "publisher": "History.com"
+    }
+  ],
 };
 
 export const appomattox1865Links: EraLink[] = [
@@ -1888,7 +2087,16 @@ export const concon1891Place: EraLine = {
   mover: 'Congress',
   summary: 'On 21 August 1891 congressional forces defeated President José Manuel Balmaceda’s army at Concón during Chile’s civil war.',
   waypoints: [{ name: 'Concón', lat: -32.9220036, lng: -71.5159565 }],
-  sources: concon1891.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chilean_Civil_War_of_1891",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/revolution-1891",
+      "publisher": "Encyclopedia.com"
+    }
+  ],
 };
 
 export const concon1891Links: EraLink[] = [
@@ -1904,35 +2112,40 @@ export const valmy1792: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['France'],
   figures: [],
-  note: 'One account prints the capture days of Longwy, 23 August, and Verdun, 2 September, and names a small town between one French army and the field that the other never mentions. The other gives no dates for those fortress towns. Both agree on the village, the day, and the halted march on Paris. The Prussian retreat and the battles that followed in the autumn are told beyond this day.',
+  note: "Encyclopaedia Britannica calls the day a minor skirmish on 20 September 1792 that still halted Brunswick’s march on Paris after Longwy and Verdun, and it describes a long-range artillery duel between Dumouriez, Kellermann and the Prussians. The French record adds the name Cannonade of Valmy, sites the ground between Sainte-Menehould and Valmy, gives strengths near 36,000 and 34,000 with losses around 300 and 200, and states that the Republic was proclaimed the next day.",
   mapNote: 'Brunswick’s army took Longwy and Verdun in August 1792 and marched on Paris; French guns stopped it at the village of Valmy on 20 September.',
   levels: {
     primary: {
-      cause: 'In the summer of 1792 a Prussian army under the Duke of Brunswick invaded eastern France, hoping to march on Paris and restore the king’s power.',
-      what: 'On 20 September 1792 the Prussians were stopped near the village of Valmy in Champagne, where French guns answered their long-range fire in a day of artillery duel.',
-      consequence: 'The march on Paris was halted, the invaders withdrew, and the young French Republic survived its first great test.',
+      cause: "The Duke of Brunswick brought a Prussian force to undo revolutionary rule and put a monarch back in the capital.",
+      what: "Two French generals held their ground on 20 September while gunners traded shot and the attackers failed to pass.",
+      consequence: "No path to Paris opened that day, and the young republic lived through its first foreign crisis.",
     },
     secondary: {
-      cause: 'After the French Revolution, Prussia moved against France in 1792. Brunswick’s army took the fortress towns of Longwy and Verdun in August, then pushed on toward Paris through the Argonne passes. Two French armies under Dumouriez and Kellermann drew together to block that road. The quarrel both accounts open with is the invading march itself: a royal army advancing to restore the monarchy, and the republic standing in its way.',
-      what: 'The battle was fought on 20 September 1792 near the village of Valmy. Both accounts agree on the shape of the day: a long artillery duel in the morning mists, with few casualties, while the Prussians tried to reach the heights the French held. One calls the day a cannonade and names the generals who stopped the advance near the village. The other calls it little more than a skirmish, yet ranks it among history’s decisive battles. One prints the capture days of Longwy and Verdun; the other names those fortresses without dates.',
-      consequence: 'The Prussian march on Paris was halted. Brunswick’s army, short of supplies, withdrew from France soon after, and the revolution was saved. One account also marks the day as the first major victory of France’s revolutionary armies. What both agree on is the halt itself: an advance stopped at a village in Champagne, with the outcome of the war left open for the campaigns that followed.',
+      cause: "In the War of the First Coalition, Charles William Ferdinand advanced across Champagne. Seizing frontier posts was only a start. His object was Bourbon restoration in the city, before new politics could harden into lasting institutions.",
+      what: "Between Sainte-Menehould and the village, Kellermann’s gun line and Dumouriez’s foot fought a long artillery duel. Prussian assaults never carried the position. Memory treats the hours as a cannonade rather than a charge of bayonets.",
+      consequence: "Ferdinand’s columns turned aside from their political target. What mattered was survival of the revolutionary state, not a pile of captured pieces. The coalition’s opening thrust at the capital had failed.",
     },
     university: {
-      cause: 'Two accounts frame 1792 as the year the monarchy’s neighbours moved against revolutionary France. In one, an army of Prussians under the Duke of Brunswick invades in August and captures the fortress cities of Longwy and Verdun as preliminaries to a march on Paris. In the other, that same army is heading for Paris when French generals François Kellermann and Charles Dumouriez stop the advance near the northern village of Valmy in Champagne-Ardenne. The first prints the days of those fortress captures, 23 August and 2 September, and adds a small town on the route that the second never names. The kept cause is the invasion, the two fortress towns both accounts share, and the converging march toward Paris.',
-      what: 'Both accounts set the action on 20 September 1792 near Valmy. One describes Prussian troops commanded by Brunswick attempting to march on Paris, and Kellermann taking position on high ground around the village directly in front of them, before a long-range artillery duel opened as the mists cleared, causing few casualties on either side. The other calls the engagement the Cannonade of Valmy and the first major French victory of the Revolutionary Wars, decided by that fire rather than any general engagement. Because a route detail and one general’s movements south of the field appear on only a single page, they are not folded into the shared story. The course both support is the artillery check of the Prussian advance at Valmy on that September day.',
-      consequence: 'Each account treats the halted march as decisive beyond the field. One records that a Prussian attempt to restore the French monarchy was stopped and the Revolution saved, ranking this skirmish among history’s decisive battles. The other places it as the first major victory of France’s revolutionary army and continues into the campaigns that followed the retreat. Those later victories and the fate of the invaders’ supplies sit in sequences that are not the same, so they are left beyond this day. The result held here is the halt: Brunswick’s army turned back from the road to Paris after Valmy, and the French side gained the confidence of a first great check.',
+      cause: "Students of the revolutionary wars read this 1792 meeting as a trial of a half-rebuilt national service against trained German professionals sent to reverse the political rupture of 1789. Studies that follow the army from Yorktown stress drill, mass and field artillery in place of courtly habits of command. Marie-Cécile Thoral’s arc from this field to Waterloo sets the day at the start of a generation of French war, not as a private episode in Champagne. The stake was blunt. If invaders reached the seat of government, the experiment could be shut from outside.",
+      what: "Fighting on 20 September took the name Cannonade because the decision came from guns, not from a completed bayonet assault. Crews kept their pieces working and the foot did not bolt under counter-battery fire. Brunswick, whose standing lay in siegecraft and careful manoeuvre, could not turn professional habit into a rupture. Later judgement still splits between a minor exchange of shot and the first large success of the revolutionary army. The tactical picture is an artillery standoff on open ground.",
+      consequence: "Whatever modest butcher’s bill was afterwards attached to the hours of fire, the march on the seat of government ended. Political confidence returned quickly enough for a republic to be announced the following day, a sequence French chronologies stress and others leave implicit when they say only that the Revolution was saved. The coalition did not enter the capital in the autumn of 1792. Memory inflated a short cannonade into a founding myth, yet the operational outcome is plain: the invasion stalled and the new regime kept the state.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Battle_of_Valmy',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Valmy",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Valmy',
-      publisher: 'Encyclopaedia Britannica',
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Valmy",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Prussian troops marched into eastern France. They hoped to restore the king.",
+    what: "On 20 September 1792 French cannon stopped that army at Valmy.",
+    consequence: "The road to Paris stayed shut. The Revolution was not overthrown.",
+  },
 };
 
 export const nile1798: EraEvent = {
@@ -1944,35 +2157,40 @@ export const nile1798: EraEvent = {
   fronts: ['mediterranean'],
   countries: ['Egypt', 'France', 'Britain'],
   figures: [],
-  note: 'One account runs the battle from 1 to 3 August 1798 and casts it as the climax of a Mediterranean campaign begun three months earlier. The other dates the battle to 1 August and describes the anchored crescent east of Alexandria in detail. The days after the first, and the campaign’s later sieges, sit on single pages and are not repeated. The capital of the expeditionary army, Cairo, appears on only one page and stays out.',
+  note: "British Battles dates Nelson’s attack to 1 August 1798 in Aboukir Bay east of Alexandria, records that L’Orient blew up at 10pm, and says firing ended at 3pm on 2 August, with one ship sunk, two burnt and nine captured from thirteen of the line and four frigates. It also notes the passage from France, empty water casks, and a crowded Alexandria. The wider order of battle dates the fighting 1–3 August, marks Nelson wounded and Brueys killed, and gives British losses as 218 killed and 677 wounded against French killed or wounded of 2,000–5,000 and thousands of prisoners.",
   mapNote: 'Brueys anchored his fleet in Aboukir Bay, northeast of Alexandria, where Nelson attacked it on 1 August 1798.',
   levels: {
     primary: {
-      cause: 'In 1798 a French fleet sailed from Toulon to Egypt, carrying Napoleon’s expeditionary army, and the Royal Navy chased it across the Mediterranean.',
-      what: 'On 1 August 1798 Nelson found the French fleet anchored in Aboukir Bay northeast of Alexandria and attacked at once; the fighting ran on into the following days.',
-      consequence: 'The French fleet was destroyed, his army cut off in Egypt, and Britain’s hold on the sea roads to India was secured.',
+      cause: "Napoleon’s expedition had reached the Egyptian coast, and the Royal Navy was still searching for the squadron that had escorted it.",
+      what: "On 1 August 1798 Nelson found Brueys at anchor east of Alexandria and attacked without delay.",
+      consequence: "Most of the enemy battle line was taken or destroyed, so the troops left on shore lost their seagoing support.",
     },
     secondary: {
-      cause: 'Napoleon’s expedition of 1798 began with a large French fleet sailing from Toulon for Alexandria, carrying an expeditionary force. The British fleet under Nelson hunted it across the Mediterranean and missed it more than once near Malta. Both accounts open with that chase: an invasion convoy racing to Egypt and a British squadron in pursuit, the war at sea decided by finding the enemy before his army settled ashore.',
-      what: 'The action began on 1 August 1798 in Aboukir Bay, northeast of Alexandria. The French transports crowded Alexandria’s port, which forced Admiral Brueys to anchor east of the town in the bay’s crescent shore. Nelson reached the coast that same day, found the enemy at anchor, and ordered an immediate attack. One account counts the fight among the actions of a Mediterranean campaign lasting to 3 August; the other dates the battle to 1 August and describes the anchored crescent in detail. The anchorage, the discovery, and the immediate order stand in both.',
-      consequence: 'The battle broke French sea power in the East: the invasion of Egypt collapsed and the threat to Britain’s hold on India was lifted. The army ashore was left isolated far from France. One account sets this within the wider campaign of 1798 and its later sieges; the other states the strategic result directly. The sequences beyond the bay are not identical, so only the destruction of the fleet and the isolation of the expeditionary army are recorded as the outcome of this day.',
+      cause: "After the voyage from France, transports packed Alexandria’s harbour, so Admiral Brueys d’Aigalliers had no berth there for his ships of the line. He lay in a shallow crescent at Aboukir, short of drinking water and stores, with crews unready for a sudden fight.",
+      what: "Rear Admiral Sir Horatio Nelson came in on the evening of 1 August. Night gunnery tore the anchored formation apart. The flagship L’Orient exploded, and shots continued in the roadstead until mid-afternoon next day.",
+      consequence: "Britain captured or burned the covering squadron. A landing party from HMS Swiftsure later removed or destroyed the cannon of Aboukir fort. The expedition’s soldiers stayed in Egypt without a fleet to feed or extract them.",
     },
     university: {
-      cause: 'The two accounts begin from the same 1798 expedition: a French fleet sailing from Toulon to Alexandria with Napoleon’s expeditionary force, followed across the Mediterranean by Nelson’s squadron. One casts the whole operation as a Mediterranean campaign that had begun three months earlier, with the battle as its climax; the other narrates a pursuit in which Nelson reached Alexandria only after the convoy had slipped in, having earlier found the port empty. Malta and the chase across it appear in both, though the days each prints differ. The cause kept is the convoy’s arrival, the crowded port that pushed the warships out to Aboukir Bay, and the British pursuit that found them there.',
-      what: 'The shared action is the battle fought in Aboukir Bay between 1 and 3 August 1798, as one account has it; the other names 1 August as the day. Around two hundred transports filled Alexandria’s harbour, forcing Admiral Brueys to anchor his ships of the line in the Bay of Aboukir, a shoaling crescent east of the town. Nelson arrived on the first of August, read the French dispositions, and attacked immediately. The account that runs the fighting to 3 August is not contradicted by the other’s emphasis on the first day’s assault; still, the dates later in that span stay on a single page. What both hold is the discovery at anchor and the immediate attack.',
-      consequence: 'Each account ends the day’s consequences with the collapse of French sea power in the eastern Mediterranean. One states it plainly: the immediate result of the battle was the collapse of Napoleon’s invasion of Egypt and the lifting of any threat to Britain’s hold on India. The other locates the same effect within a wider campaign, whose later events, the army’s isolation, the fall of Malta, renewed fighting in Syria, belong to other pages and other days. The shared outcome is the ruin of the French fleet in the bay and the cutting of Napoleon’s expedition off from France.',
+      cause: "The Mediterranean enterprise of 1798 yoked an amphibious gamble to a squadron that had to convoy an army and then live in a hostile roadstead. Logistics shaped the mooring. Weeks afloat had emptied water casks. Alexandria could not hold men-of-war beside the transports. An anchored line in shoal water gave up mobility for a flank thought to be secure against the sand. That choice set the terms of the night Nelson was about to force.",
+      what: "Published clocks do not match. Some orders of battle run from 1 to 3 August. Others place the crisis on the night of 1 August and the last shots at 3pm on 2 August. The roadstead itself is shared: Aboukir, east of Alexandria. Nelson was wounded in the action. Brueys was killed. The explosion of L’Orient became the emblem of the night. Loss tables diverge as well. British dead are stated as 218, with 677 wounded. French killed and wounded are set between 2,000 and 5,000, beside several thousand prisoners. A hull count of the same squadron speaks of thirteen of the line and four frigates, one sunk, two burnt and nine taken.",
+      consequence: "Elimination of the escort did not occupy Egypt, but it isolated the expedition. No French battle squadron remained to resupply, reinforce or embark the army. Command of that stretch of coast also narrowed any further move from the delta into the eastern Mediterranean. Nelson’s European fame after the bay rested on annihilation of a fleet at anchor, not on a march inland.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Battle_of_the_Nile',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Nile",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://www.britishbattles.com/french-revolutionary-wars/battle-of-the-nile/',
-      publisher: 'BritishBattles',
+      url: "https://www.britishbattles.com/french-revolutionary-wars/battle-of-the-nile/",
+      publisher: "British Battles",
     },
   ],
+  story: {
+    cause: "French warships brought soldiers to Egypt. Nelson was hunting them.",
+    what: "On 1 August 1798 he struck their fleet in Aboukir Bay.",
+    consequence: "The French ships were lost. The army ashore had no fleet.",
+  },
 };
 
 export const valmy1792March: EraLine = {
@@ -1988,7 +2206,16 @@ export const valmy1792March: EraLine = {
     { name: 'Verdun', lat: 49.1589278, lng: 5.3867277 },
     { name: 'Valmy', lat: 49.0849683, lng: 4.773982 },
   ],
-  sources: valmy1792.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Valmy',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Valmy',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
 };
 
 export const valmy1792Links: EraLink[] = [
@@ -2004,7 +2231,16 @@ export const nile1798Place: EraLine = {
   mover: 'French fleet',
   summary: 'On 1 August 1798 Nelson found the French fleet anchored in Aboukir Bay, northeast of Alexandria, and attacked it at once.',
   waypoints: [{ name: 'Aboukir Bay', lat: 31.3203016, lng: 30.0641979 }],
-  sources: nile1798.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_the_Nile',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/french-revolutionary-wars/battle-of-the-nile/',
+      publisher: 'BritishBattles',
+    },
+  ],
 };
 
 export const nile1798Voyage: EraLine = {
@@ -2022,7 +2258,16 @@ export const nile1798Voyage: EraLine = {
     { name: 'Alexandria', lat: 31.1991806, lng: 29.8951716 },
     { name: 'Aboukir Bay', lat: 31.3203016, lng: 30.0641979 },
   ],
-  sources: nile1798.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_the_Nile',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/french-revolutionary-wars/battle-of-the-nile/',
+      publisher: 'BritishBattles',
+    },
+  ],
 };
 
 export const nile1798Links: EraLink[] = [
@@ -2039,29 +2284,40 @@ export const inkerman1854: EraEvent = {
   fronts: ['black_sea'],
   countries: ['Britain', 'France', 'Russia'],
   figures: ['lord_raglan'],
-  note: 'One account calls FitzRoy Somerset, 1st Baron Raglan, and General Canrobert among the allied commanders. The other calls Lieutenant General the Earl of Raglan and General Canrobert. One says Russians launched a heavy attack on the right of the allied positions outside Sevastopol. The other says the British and the French were left holding the field. Prince Menshikov appears on one page only as Russian commander. Printed strengths and casualty rolls disagree.',
+  note: "Wikipedia dates the Battle of Inkerman to 5 November 1854 and calls it an Anglo-French victory that broke the Russian army’s will to defeat the allies in the field. It names FitzRoy Somerset and François Canrobert, with Pierre Bosquet, against Alexander Menshikov, and it records the nickname “the Soldier’s Battle” because of the fog. Alexander Kinglake’s returns, quoted there, give 2,573 British and 1,800 French casualties against a Russian total of 11,959. British Battles prints a different line: 2,357 British, 929 French, and 12,000 Russian. Orlando Figes is cited for the 14 September landing and for the allies’ failure to agree an early assault on Sevastopol.",
   mapNote: 'Inkerman lies east of Balaclava in the Crimea, where British and French troops fought off a Russian assault on 5 November 1854.',
   levels: {
     primary: {
-      cause: 'During the Crimean War, British and French troops were besieging Sevastopol when a Russian army attacked their positions near Inkerman.',
-      what: 'On 5 November 1854 the Russians launched a heavy assault in the fog, and the British and French held the field at Inkerman.',
-      consequence: 'The allies kept Inkerman after the Russian attack failed, and the siege lines outside Sevastopol held.',
+      cause: "While the allies besieged the Russian port, a Russian army gathered to strike their lines on a ridge in thick fog. The defenders had little time to form a neat plan.",
+      what: "On 5 November 1854 the assault came in the mist. Soldiers fought in small groups, often without orders, and a British regiment charged with bayonets. The attack failed, and the allies kept the ground.",
+      consequence: "The Russian hope of driving the allies off the ridge was broken. The siege of the port went on. The fog fight became known as the soldiers’ battle, because men had decided so much of it themselves.",
     },
     secondary: {
-      cause: 'The allies had landed in the Crimea and were pressing the Russian naval base at Sevastopol. Lord Raglan commanded the British army in the peninsula, and French troops fought beside it. A Russian column came against the allied right wing near the village of Inkerman. Both accounts describe a deliberate assault in mist, not a chance skirmish on the road.',
-      what: 'Fighting belongs to 5 November 1854. In fog, Russian infantry and guns struck the allied positions near Inkerman. Lord Raglan’s British soldiers and their French allies met the attack and retained the ground when the day closed. Totals of men and guns are unlike and stay out.',
-      consequence: 'The Russians withdrew, and the British and French were left holding the field. Wider claims about the siege calendar, the storm of 14 November, and competing casualty tables are not the same on both pages, so they are not copied. What remains is an allied success at Inkerman on 5 November 1854.',
+      cause: "The battle grew out of the allied landing on the Crimean coast on 14 September and the victory on the Alma, after which the Russians fell back toward the Kacha. Lord Raglan and François Certain Canrobert could not agree a plan to rush Sevastopol before its defences hardened. The armies therefore dug in. Prince Alexander Menshikov still had a field army able to hit the besiegers, and he used it against the allied right near Inkerman.",
+      what: "Dense fog on 5 November let Russian columns get close before anyone could see them. Much of the fighting fell to companies and battalions acting alone, which is why the day is called “the Soldier’s Battle”. The British 26th Foot went in with the bayonet. Pierre Bosquet’s French troops joined Raglan and Canrobert. By the end the British and French still held the field, an Anglo-French victory that stopped the attempt to throw the besiegers off the ridge.",
+      consequence: "The fight broke the Russian army’s will to beat the allies in open battle, and the siege of Sevastopol continued with less fear of a relieving host sweeping the camps. The mist, more than any drawn plan, had shaped the tactics. Generals could not see enough to conduct a set-piece, so the result belonged to regimental officers and to the men in the brush. The naval base stayed under siege.",
     },
     university: {
-      cause: 'Two narratives set the Crimean War at Sevastopol in November 1854 and send a Russian army against the allied flank near Inkerman. They agree that British and French troops faced the attack and that Lord Raglan stood with the British command. Canrobert appears for the French in each account, though styling differs between earl and lieutenant general for Raglan. Prince Menshikov is named on the British Battles page as the Russian commander-in-chief, while the Wikipedia infobox lists other Russian leaders. That higher Russian name is not in both, so it is omitted. The cause kept is the Russian advance on the allied right at Inkerman during the siege of Sevastopol.',
-      what: 'Both narratives date the battle 5 November 1854 and place it at Inkerman in the Crimea, outside Sevastopol. One says Russians launched a heavy attack on the right of the allied positions. The other recounts morning attacks in fog along ridges and ravines and ends with the British and the French left holding the field. They do not narrate the same sequence of assaults, so no minute-by-minute tale is merged. The course both support is a Russian assault near Inkerman on that day and an allied success that kept the position.',
-      consequence: 'Each account treats the day as an allied defensive victory that left British and French troops in possession of the ground near Inkerman. Neither adopts the other’s full roll of the killed, and storm damage to the camps in mid-November is fuller on one page than the other. Those extras are dropped. No shared verdict beyond holding the field is required. The consequence recorded is the failure of the Russian attack at Inkerman on 5 November 1854 and the allies’ retention of the position outside Sevastopol.',
+      cause: "Orlando Figes’s account of the campaign stresses the missed chance after the Alma. The allies landed on 14 September intending to capture the naval base, beat the field army, and then hesitated. Raglan and Canrobert could not settle an assault before Sevastopol was put into a proper state of defence. That pause handed Menshikov time to fortify and to keep a striking force outside the works. The fog battle was the price of coalition hesitation: a fight on the ridge because the port had not been taken in September. Ottoman troops had landed with the expedition, but the action on 5 November is recorded as a British and French engagement against the imperial Russian army.",
+      what: "Alexander Kinglake collected the official casualty returns, and they do not match every later total. By his figures the allies lost 2,573 British, of whom 635 were killed, and 1,800 French, of whom 175 were killed. Russian losses were 3,286 killed inside a total, including prisoners, of 11,959. A second casualty line gives 2,357 British, 929 French, and 12,000 Russian. Another consolidated return gives 4,373 allied killed and wounded against that same Russian total of 11,959. The spreads are wide enough that no single number should be taught as the cost of the fog. What the returns share is a Russian loss far heavier than the allied one, consistent with columns attacking in mist. Bosquet’s intervention and the 26th Foot’s bayonet attack keep the battle from being only a statistic.",
+      consequence: "The strategic result was negative and decisive. The Russian field army lost the will to try again to defeat the allies outside the port. Sevastopol’s fate was then left to bombardment and to the long winter, rather than to a second blow on the same ridge. Writers who follow Kinglake inherit a soldier’s narrative, small groups in the brush, which matches the nickname. Writers who follow the operational story, Figes among them, see the battle as the consequence of September’s delay. The ridge was held. The naval base was not relieved. Raglan and Canrobert, having failed to agree a sudden assault in the autumn, had at least held their camps when Menshikov struck.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Inkerman', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/crimean-war/battle-of-inkerman/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Inkerman",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/crimean-war/battle-of-inkerman/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A port was under blockade. Enemy soldiers struck the camps above it in mist.",
+    what: "The blow was fierce. Red-coats and blue-coats did not yield the ridge.",
+    consequence: "The attackers fell back. The blockade around the port continued.",
+  },
 };
 
 export const koniggratz1866: EraEvent = {
@@ -2073,29 +2329,48 @@ export const koniggratz1866: EraEvent = {
   fronts: ['danube', 'german_lands'],
   countries: ['Prussia', 'Austria'],
   figures: ['helmuth_von_moltke'],
-  note: 'One account calls the field near Königgrätz and also names Sadová. The other titles the Austro-Prussian War and places the battle in the German Confederation. Helmuth von Moltke and Ludwig von Benedek appear on the Wikipedia page. The New World Encyclopedia page names Königgrätz in a war summary without printing Benedek’s personal name. Strength and casualty figures differ sharply and are not repeated.',
+  note: "History Today calls Sadowa, named Königgrätz by the Prussians, the decisive battle of the Austro-Prussian War on 3 July 1866, led for Prussia by Helmuth von Moltke against Ludwig von Benedek, and says the Austrian emperor sued for peace within three weeks. The battle article dates a Prussian victory on 3 July 1866 at Königgrätz, also Sadová, and names Moltke and Benedek. Its casualty ranges, and History Today’s estimates, differ and are not used above.",
   mapNote: 'Königgrätz, near Sadová in Bohemia, was where Prussia beat Austria on 3 July 1866 in the decisive battle of that war.',
   levels: {
     primary: {
-      cause: 'In the Austro-Prussian War, Helmuth von Moltke’s Prussian armies closed on Ludwig von Benedek’s Austrian host near Königgrätz.',
-      what: 'On 3 July 1866 the armies fought at Königgrätz, and the Prussians won the decisive battle of that war.',
-      consequence: 'Austria lost the field at Königgrätz, and Prussia gained the victory that settled the brief war.',
+      cause: "In the Austro-Prussian War, Helmuth von Moltke brought the Prussian armies together against Ludwig von Benedek’s Austrian host in Bohemia.",
+      what: "On 3 July 1866 they fought at Königgrätz, also called Sadowa, and the Prussians won the decisive battle of the war.",
+      consequence: "Austria lost the field, and within a few weeks the emperor sued for peace.",
     },
     secondary: {
-      cause: 'The quarrel was the Austro-Prussian War of 1866 inside the German Confederation. Prussia moved under Helmuth von Moltke’s direction. Austria answered with an army commanded by Ludwig von Benedek. Both accounts bring those armies to the country east of Prague where Königgrätz lies. The meeting was a chosen collision of the main hosts, not a frontier raid.',
-      what: 'Combat is dated 3 July 1866 at Königgrätz. Prussian troops under Moltke’s overall command engaged Benedek’s Austrians and beat them. One page also writes Sadová beside Königgrätz. The other calls the action the decisive battle of the Austro-Prussian War. Gun counts, needle-gun details, and hours of separate corps fights are not told alike and are left aside.',
-      consequence: 'The Austrian army was defeated and could not keep the field. Dissolution of the old German Confederation and a North German Confederation led by Prussia follow in longer narratives and are not merged into this day’s sentence. The result kept is Prussia’s decisive success at Königgrätz on 3 July 1866.',
+      cause: "Moltke used railways to move three armies, the Army of the Elbe and the First and Second Armies, through Saxony into Bohemia, aiming to strike before Benedek could face them one at a time. Benedek, new to this front, drew his Austrians and Saxons up on high ground in front of the Königgrätz fortress. The Prussian king, Wilhelm I, was with the army, but the plan was Moltke’s.",
+      what: "Rain on 3 July and a missed order nearly spoilt the design. The Second Army did not attack when first expected, and the troops already engaged were hard pressed. In the afternoon the Second Army, when the order finally arrived, struck the Austrian flank. Benedek did not counter-attack in the interval, and the position gave way.",
+      consequence: "The victory decided the Seven Weeks’ War. Austria’s emperor sued for peace within three weeks. Prussia, under Bismarck’s pressure not to fight on and invite French or Russian intervention, took the lead among the German states and shut Austria out of that leadership.",
     },
     university: {
-      cause: 'Two narratives set the crisis of the Austro-Prussian War at Königgrätz in Bohemia on 3 July 1866. Wikipedia names Helmuth von Moltke among Prussian leaders and Ludwig von Benedek as the Austrian commander opposite him. The New World Encyclopedia article on the war titles the clash the Battle of Königgrätz and treats it as part of the wars of German unification, without copying Benedek’s name into its summary line. Moltke appears in both. Benedek’s personal name is omitted when the second page does not print it. No strength table is adopted. The cause they share is Moltke’s Prussian advance against Benedek’s Austrian army at Königgrätz.',
-      what: 'Both narratives treat the action as the decisive battle of the Austro-Prussian War on 3 July 1866. Wikipedia places Königgrätz in the Austrian Empire and notes Sadová as an alternative name. The New World Encyclopedia page pairs the battle with Prussian-led German states and Italian victory in the wider war, without repeating the Austrian commander’s name. Timings of the Prussian Second Army’s arrival and the struggle in the Swiepwald are fuller on one page. Those passages are not required for the shared course. What both support is a Prussian victory at Königgrätz on that day.',
-      consequence: 'Each account calls Königgrätz decisive for Prussia in 1866. They part on the peace settlement and on whether Saxony or Austria alone is stressed as the loser. Annexation lists and a later Austro-Hungarian settlement sit beyond the battle and are not one sentence. No casualty total is shared. The consequence recorded is Austria’s defeat at Königgrätz on 3 July 1866 and Prussia’s decisive gain in the Austro-Prussian War.',
+      cause: "Königgrätz, or Sadowa, was the military half of Bismarck’s solution to the German question: a short war that excluded Austria without destroying it. Moltke’s general staff had prepared the concentration for years, and the needle-gun, the telegraph, and the railway were all later credited with the result. Recent discussion has been less sure that any one of those tools decided the day, and more interested in command. Benedek’s uncertainty about which Prussian army to meet is the operational opening Moltke used.",
+      what: "The battle article dates a Prussian victory on 3 July 1866 at Königgrätz, names Helmuth von Moltke and Ludwig von Benedek, and also calls the field Sadová. History Today uses Sadowa, the name the Austrians preferred, and describes the afternoon arrival of the Second Army as the turn. Both place Wilhelm’s host against Benedek’s Austrians and Saxons. Printed losses diverge, from a Prussian figure near 9,000 casualties to Austrian totals several times larger, with prisoners counted differently. The disagreement is wide enough that the narrative keeps the verdict and drops the arithmetic.",
+      consequence: "Peace followed quickly because Bismarck wanted it, not because the Austrian army had ceased to exist. A march on Vienna might have brought Napoleon III or Russia in. The political product was Prussian primacy in northern Germany, the exclusion of Austria from German national politics, and the path toward the North German Confederation. Königgrätz did not unify Germany in a day. It removed the Habsburg alternative, and the wars of 1870 finished what 1866 had made possible.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_K%C3%B6niggr%C3%A4tz', publisher: 'Wikipedia' },
-    { url: 'https://www.newworldencyclopedia.org/entry/Austro-Prussian_War', publisher: 'New World Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_K%C3%B6niggr%C3%A4tz",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_K%C3%B6niggr%C3%A4tz",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.historytoday.com/archive/austro-prussian-war",
+      publisher: "History Today",
+    },
+    {
+      url: "https://www.historytoday.com/archive/austro-prussian-war",
+      publisher: "History Today",
+    },
   ],
+  story: {
+    cause: "Prussia and Austria marched their armies into Bohemia.",
+    what: "On 3 July 1866 they fought at Königgrätz.",
+    consequence: "Prussia won the battle that settled the short war.",
+  },
 };
 
 export const spionKop1900: EraEvent = {
@@ -2107,29 +2382,40 @@ export const spionKop1900: EraEvent = {
   fronts: ['africa'],
   countries: ['Britain', 'South African Republic'],
   figures: ['redvers_buller', 'charles_warren'],
-  note: 'One account dates the action 23 and 24 January 1900 and names General Sir Redvers Buller with Charles Warren. The other calls the day 24 January 1900 and says Charles Warren was nominally in command of the assault on Spion Kop. Louis Botha appears in the Boer counter-attack on the British Battles page. Buller already has a life from Colenso, so only Warren was added. Printed strengths and the exact hour of withdrawal differ.',
+  note: "Wikipedia dates the battle 23 to 24 January 1900 at Spion Kop, 38 km west-southwest of Ladysmith, and records a Boer victory. It names Buller, Warren, Woodgate (killed), Lyttelton, and Thorneycroft against Louis Botha, Schalk Burger, and Hendrik Prinsloo, with about 20,000 British and 36 guns against 8,000 Boers, 4 guns, and 2 machine guns. Losses are given as 243 British killed and 1,250 wounded, against 68 killed and 267 wounded. British Battles dates the defeat to 24 January 1900, Buller’s second attempt to cross the Tugela and relieve Ladysmith, and describes Warren’s division leaving Frere and Thorneycroft’s mounted infantry. It says the news nearly brought the government down and that Roberts and Kitchener were sent to supersede Buller.",
   mapNote: 'Spion Kop is a hill in Natal, west of Ladysmith, where British troops briefly seized the summit on 24 January 1900 before withdrawing.',
   levels: {
     primary: {
-      cause: 'General Sir Redvers Buller tried again to cross the Tugela and relieve Ladysmith, and Charles Warren led the assault on the hill of Spion Kop.',
-      what: 'On 24 January 1900 British troops took Spion Kop overnight, then lost it to a Boer counter-attack.',
-      consequence: 'The British abandoned Spion Kop, and Ladysmith remained unrelieved by this attempt.',
+      cause: "Buller tried again to reach besieged Ladysmith. This time the fight was for the hill called Spion Kop, and Charles Warren’s troops led the British effort.",
+      what: "On 24 January 1900 British soldiers advanced up Spion Kop. They were driven off, and the Boer republics held the hill at the end of the fight.",
+      consequence: "Ladysmith was still not relieved. News of the loss shook people in Britain, and Buller’s second attempt lay in ruins.",
     },
     secondary: {
-      cause: 'Ladysmith in Natal was still besieged, and Buller’s army was trying to force a crossing of the Tugela. Warren commanded the column ordered to seize Spion Kop, the dominant height west of Ladysmith. Boer riflemen held the ridges opposite. Both accounts open with that relief march and the hill assault, not a chance encounter.',
-      what: 'The fighting spans the night of 23 January into 24 January on one page, and the British Battles page centres on 24 January 1900. British soldiers climbed Spion Kop in mist and dug in on the summit. Boer fire from neighbouring heights then compelled a withdrawal. One page names Louis Botha organising the counter-attack. Totals of dead and wounded refuse to match and are omitted.',
-      consequence: 'The summit was evacuated, and Buller’s second attempt to break through failed. Relief of Ladysmith on a later February day is told on one page only, so it is not stated here. The result both keep is the British failure at Spion Kop and the Boer retention of the Tugela line after 24 January 1900.',
+      cause: "After Colenso, Buller still had to break through to Ladysmith or leave Sir George White’s garrison to its fate. The second push, in January 1900, aimed at the hills of which Spion Kop was the key. Warren’s division left Frere camp to carry the assault, with Thorneycroft’s mounted infantry among the troops who would fight on the summit. Men of the South African Republic and the Orange Free State meant to throw them off. The hill was only a means. The siege was the prize.",
+      what: "On 24 January the British climb reached the top and the fighting there became the battle. Boer riflemen punished the soldiers on the exposed crown of the hill, and a few guns added to the fire. Warren’s attack never turned the summit into a hold that could be kept. Thorneycroft’s men were in the worst of it. By the end of the action the height was lost, close to Ladysmith and useless to the column that had climbed it. The day closed as a Boer victory.",
+      consequence: "The summit was a military disaster and a political one. Consternation in Britain nearly brought the government down, and the cabinet sent Lord Roberts and Lord Kitchener to take over as commander-in-chief and chief of staff. Buller’s reputation did not survive the hill. Ladysmith remained shut, and the Natal relief would have to be tried again by other plans and, soon, by other hands.",
     },
     university: {
-      cause: 'Two narratives set the Great Boer War at the Tugela in Natal, with Ladysmith still besieged and General Sir Redvers Buller commanding the British effort to relieve it. They agree Charles Warren led the assault on Spion Kop, though the British Battles page calls him nominally in command while Wikipedia lists him beside Buller in the command box. Botha is named on the British Battles page as organiser of the Boer counter-attack. He is not required for the British command kept here. The cause they share is Buller’s renewed crossing attempt and Warren’s climb against Spion Kop.',
-      what: 'Wikipedia dates the engagement 23 and 24 January 1900 beside Spion Kop, west-southwest of Ladysmith. British Battles prints 24 January 1900 as the iconic defeat and describes Warren’s assault and a night on the summit before withdrawal. Fog, trench lines, and a misreported crest are fuller in anecdote on one side than the other. Those details are not merged. The course both support is a British climb of Spion Kop and a Boer counter-attack that forced abandonment of the height.',
-      consequence: 'Each narrative treats Spion Kop as a British defeat in Buller’s second Tugela attempt. They separate on casualty arithmetic and on whether the mishandled summit left artillery exposed. Later battles toward Ladysmith sit outside this day. No shared death roll is copied. The consequence recorded is evacuation of Spion Kop, failure to relieve Ladysmith on this attempt, and a Boer success on 24 January 1900.',
+      cause: "Spion Kop was the second attempt to solve the problem Colenso had already stated: a besieged army in Natal could be saved only if the Tugela line was forced, and the Boer republics did not have to win a war of manoeuvre if they could keep one hill. Buller’s dilemma was political as well as tactical. Leaving White to surrender thousands of imperial troops was treated in London as unthinkable, so another assault was ordered against ground the defenders knew. Warren’s deployment from Frere shows how large formations were still being marched to a crest as if possession of the skyline equalled possession of the battlefield. The Boer answer was a thin force, carefully posted, with a field of fire over men who had nowhere to hide once they were up.",
+      what: "The fight on the summit showed close-order habit failing under Mauser fire. Troops who reached the top stood on an open crown, short of real cover, while riflemen on the flanks shot them at ranges older drills had not been built for. The campaign’s more effective foot, irregular horse and overseas volunteers, already used another method: mounts for movement rather than the charge, loose lines, fire and manoeuvre, and a respect for cover. Spion Kop was the older method at its worst. Command on the hill was tangled, Woodgate was killed, and Thorneycroft’s mounted infantry carried a burden the divisional plan had not measured. Boer success did not need a great counter-march. It needed the attackers stuck on a skyline they could not dig fast enough to survive.",
+      consequence: "The strategic product was a change of command, not a rescued city. Ladysmith stayed invested, and the Natal campaign continued under the shadow of a hill whose name travelled further than most victories. In London the cabinet, unable to explain the reverse, appointed Roberts and Kitchener over Buller’s head. That decision is the battle’s real institutional consequence: a field defeat became a verdict on the general who had been sent to redeem the war. Buller’s authority never recovered. The engagement also entered the tactical education of the army, as a case of what happened when formal advances met modern rifles on ground the enemy had been allowed to choose. The siege still had to be broken. It would not be broken by repeating Spion Kop.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spion_Kop', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/second-boer-war/battle-of-spion-kop/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Spion_Kop",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/second-boer-war/battle-of-spion-kop/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "The red-coat chief made one more push to reach the trapped town.",
+    what: "Soldiers seized the height before dawn. Farmers snatched it back.",
+    consequence: "The height was given up. The trapped town still waited.",
+  },
 };
 
 export const helmuthVonMoltke: EraFigure = {
@@ -2177,7 +2463,10 @@ export const inkerman1854Place: EraLine = {
   mover: 'Britain',
   summary: 'On 5 November 1854 British and French troops defeated a Russian assault in the fog at Inkerman, outside Sevastopol.',
   waypoints: [{ name: 'Inkerman', lat: 44.6181043, lng: 33.6043271 }],
-  sources: inkerman1854.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Inkerman', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/crimean-war/battle-of-inkerman/', publisher: 'British Battles' },
+  ],
 };
 
 export const inkerman1854Links: EraLink[] = [
@@ -2193,7 +2482,10 @@ export const koniggratz1866Place: EraLine = {
   mover: 'Prussia',
   summary: 'On 3 July 1866 the Prussian army defeated Austria at Sadová, the field known as the Battle of Königgrätz.',
   waypoints: [{ name: 'Sadová', lat: 50.2976846, lng: 15.6975865 }],
-  sources: koniggratz1866.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_K%C3%B6niggr%C3%A4tz', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Austro-Prussian_War', publisher: 'New World Encyclopedia' },
+  ],
 };
 
 export const koniggratz1866Links: EraLink[] = [
@@ -2209,7 +2501,10 @@ export const spionKop1900Place: EraLine = {
   mover: 'Britain',
   summary: 'On 24 January 1900 British troops seized Spion Kop overnight, then abandoned the summit to Boer counter-fire.',
   waypoints: [{ name: 'Spion Kop', lat: -28.6491929, lng: 29.5190149 }],
-  sources: spionKop1900.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spion_Kop', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/second-boer-war/battle-of-spion-kop/', publisher: 'British Battles' },
+  ],
 };
 
 export const spionKop1900Links: EraLink[] = [
@@ -2228,7 +2523,16 @@ export const pyramidsAlexCairo1798: EraLine = {
     { name: 'Alexandria', lat: 31.1991806, lng: 29.8951716 },
     { name: 'Cairo', lat: 30.0443879, lng: 31.2357257 },
   ],
-  sources: pyramids1798.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Pyramids",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Battle_of_the_Pyramids",
+      "publisher": "New World Encyclopedia"
+    }
+  ],
 };
 
 export const pyramidsAlexCairo1798Links: EraLink[] = [
@@ -2274,6 +2578,11 @@ export const majuba1881: EraEvent = {
       publisher: 'British Battles',
     },
   ],
+  story: {
+    cause: "Farmers asked to govern themselves. A red-coat chief went up past their tents.",
+    what: "Red coats stood on the summit at sunrise. Sharp shooters crept up and pushed them down.",
+    consequence: "The clash stopped. Farmers gained a free homeland. Red coats recalled that loss for ages.",
+  },
 };
 
 export const majuba1881Place: EraLine = {
@@ -2338,6 +2647,11 @@ export const plevna1877: EraEvent = {
       { url: 'https://web.archive.org/web/2026/https://www.britannica.com/topic/Russo-Turkish-wars', publisher: 'Britannica' },
       { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Pleven', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "Men from the north wanted a far city. A walled town stopped them.",
+    what: "A brave captain kept that town. Big charges could not break in.",
+    consequence: "When that town gave up, northern men could march on. Three lands went free.",
+  },
 };
 
 export const plevna1877Place: EraLine = {
@@ -2399,6 +2713,11 @@ export const sinope1853: EraEvent = {
     { url: "https://en.wikipedia.org/wiki/Battle_of_Sinop", publisher: "Wikipedia" },
     { url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Crimean-War", publisher: "Britannica" },
   ],
+  story: {
+    cause: "A Turkish flotilla returned to a Black Sea port. Enemy vessels blocked help.",
+    what: "Shells smashed the flotilla at its moorings. A single steam vessel got away.",
+    consequence: "Many seamen and townspeople died. London and Paris drew closer to fighting.",
+  },
 };
 
 export const sinope1853Place: EraLine = {
@@ -2476,6 +2795,11 @@ export const tsushima1905: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Tsushima', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Togo-Heihachiro', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "The emperor’s far fleet sailed a huge journey to save trapped soldiers.",
+    what: "A sharp captain crossed the path. Night craft finished each big warship.",
+    consequence: "Few big warships remained. A bargain came before winter. A new sea power looked mighty.",
+  },
 };
 
 export const tsushima1905Place: EraLine = {
@@ -2526,6 +2850,11 @@ export const navarino1827: EraEvent = {
       { url: 'https://en.wikipedia.org/wiki/Battle_of_Navarino', publisher: 'Wikipedia' },
       { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-Of-Navarino', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "Several governments asked for a pause in a freedom struggle. They dispatched gunboats.",
+    what: "The gunboats entered a crowded harbour. Soon most enemy vessels were ablaze.",
+    consequence: "The freedom struggle survived that blow. Home critics scolded the lead captain.",
+  },
 };
 
 export const navarino1827Place: EraLine = {
@@ -2554,29 +2883,40 @@ export const solferino1859: EraEvent = {
   fronts: ["italy"],
   countries: ["France","Sardinia","Austria"],
   figures: ["napoleon_iii","victor_emmanuel_ii","francis_joseph"],
-  note: "One page prints Victor Emmanuel II and Emperor Franz Joseph I, and it also spells the Austrian emperor Franz Josef. The other prints Victor Emanuel and Francis Joseph II. The numbers and the spellings are not the same, so no number is used above. One page says the Austrians retired over the Mincio after the contest. The other describes the armies moving toward the Mincio before the fighting and does not print that retirement. Troop strengths and gun totals are on one page only.",
+  note: "The 1911 Encyclopaedia Britannica dates the battle 24 June 1859 at Solferino in the province of Mantua, names Napoleon III, Victor Emanuel and Francis Joseph II, and says the Austrians retired over the Mincio after a severe contest. It treats San Martino as the Sardinian fight on the allied left. The Wikipedia summary names Victor Emmanuel II and Franz Joseph I, calls the result a Franco-Sardinian victory linked to the Armistice of Villafranca, and describes a fight of more than nine hours, with Austrian losses of 2,386 killed, 10,634 wounded and 9,290 missing against allied losses of 2,313 killed, 12,102 wounded and 2,776 captured or missing.",
   mapNote: "Solferino and San Martino, south of Lake Garda, where the French and Sardinian wings fought the Austrians on 24 June 1859.",
   levels: {
     primary: {
-      cause: "Napoleon III and Victor Emmanuel led a French and Sardinian army into Lombardy against the Austrian army commanded by Francis Joseph.",
-      what: "On 24 June 1859 the armies fought at Solferino, and the French and Sardinian soldiers defeated the Austrians.",
-      consequence: "The allied victory at Solferino left the Austrian army beaten on that field in Lombardy.",
+      cause: "Napoleon III brought a French army into Lombardy beside Victor Emmanuel, the Sardinian king, to fight the Austrian emperor.",
+      what: "On 24 June 1859 the armies met at the village of Solferino, and the French and Sardinian soldiers won a hard fight.",
+      consequence: "The Austrian army left that field beaten, and the allied success at Solferino stood in Lombardy.",
     },
     secondary: {
-      cause: "During June 1859 French columns and Sardinian columns pushed into the Lombard country Austria then held. Napoleon III headed the French columns. Victor Emmanuel headed the Sardinian columns. Francis Joseph headed the Austrian host that marched out to meet them. Their meeting ground was the country by Solferino, south of Lake Garda, and the day was a collision of those hosts rather than a raid on a lonely post.",
-      what: "Fighting began on 24 June 1859 around the village of Solferino. French troops pressed the ground beside that village. Sardinian troops fought the other wing near the hamlet of San Martino. By evening the Austrian line had given way. The work of the day was that allied success on a single dated field, not a siege and not a fight at sea.",
-      consequence: "Austria lost the contest, and the French and Sardinian soldiers held what they had taken. A later peace and a dye named for the village are not told in the same words on both sides, so neither is added. The result kept is the allied success at Solferino on 24 June 1859.",
+      cause: "The war of 1859 in northern Italy set the Second French Empire and the Kingdom of Sardinia against the Austrian Empire. Napoleon III and Victor Emmanuel advanced through Lombardy. The Austrian emperor brought his own army onto the hills south of Lake Garda.",
+      what: "Solferino, a Mantuan village on the south-west rim of those hills, became the battlefield on 24 June. Sardinians on the left fought around the hamlet of San Martino, while French infantry pressed the centre. The contest was severe, and the Austrian line gave way.",
+      consequence: "The Franco-Sardinian alliance held the success of the day. Austria’s emperor no longer had an unbroken army on that ground, and the allied camp could claim the victory in Lombardy.",
     },
     university: {
-      cause: "Three monarchs brought their own contingents onto one Lombard landscape. Napoleon III exercised personal direction of the French contingent. Victor Emmanuel exercised personal direction of the Sardinian contingent. Francis Joseph exercised personal direction of the Austrian contingent. That shared fact of personal royal direction is the opening both narratives support. Lists of corps, counts of guns and the formal name of the wider war are set out on one side only, and they are omitted from the cause.",
-      what: "The dated engagement is 24 June 1859, split across two neighbouring sectors. French effort fell on the sector of the village called Solferino. Sardinian effort fell on the sector of the hamlet called San Martino, which one narrative treats as a separate title for the left of the allied array. The Austrian centre gave way under that pressure. Tactical timings inside the afternoon, and any tally of the fallen, are not printed alike and are left out.",
-      consequence: "Defeat on this field ended Austria’s chance of holding the Lombard ground that day, and the allied monarchs kept the success. What followed in diplomacy is not a shared sequel: one narrative stops at the retirement after a severe contest, and the other goes on to political consequences that the shorter account never prints. No casualty table is copied. The consequence they share is the allied success over Francis Joseph’s army at Solferino on 24 June 1859.",
+      cause: "Solferino belongs to the Second Italian War of Independence, when Louis-Napoleon’s imperial policy and the House of Savoy’s hope of a larger Italian kingdom briefly coincided. The 1911 Encyclopaedia Britannica places the village in the province of Mantua, above the plain and on the southern hills of Lake Garda, which is why the armies met on a ridge rather than on an open river bank. Printed styles of the royal names differ: Victor Emanuel and Francis Joseph II in that article, Victor Emmanuel II and Franz Joseph I in later summaries.",
+      what: "The allied front divided by task. The Sardinian battle on the left is often titled San Martino, after a hamlet near the Brescia–Verona railway, and it kept Benedek’s corps engaged so that brigades could not be pulled away to Solferino. French troops carried the centre. The 1911 article closes the day on a severe contest. A fuller narrative stresses fighting of more than nine hours, with thousands of dead and wounded and reports of helpless men bayoneted where they lay. Henry Dunant’s memory of that suffering became a step toward the Red Cross.",
+      consequence: "The field victory is tied, in the battle summary, to the Armistice of Villafranca and the close of this war of independence. The 1911 article follows the defeated army toward the Mincio. Public memory took other paths: a shade of blue called Solferino had a brief fashion beside magenta, and Dunant’s account of the wounded outlived the day’s tactics.",
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Battle_of_Solferino", publisher: "Wikipedia" },
-    { url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solferino", publisher: "Encyclopaedia Britannica (1911)" },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Solferino",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solferino",
+      publisher: "Encyclopaedia Britannica (1911)",
+    },
   ],
+  story: {
+    cause: "Rulers from Paris and the island realm entered the northern plain. An emperor awaited them.",
+    what: "One summer day the visitors beat the men of the emperor.",
+    consequence: "The visitors triumphed. The host of the emperor lay broken on that plain.",
+  },
 };
 
 export const victorEmmanuelIi: EraFigure = {
@@ -2624,29 +2964,40 @@ export const manilaBay1898: EraEvent = {
   fronts: ["asia"],
   countries: ["United States","Spain"],
   figures: ["george_dewey"],
-  note: "Loss totals are not the same. One page gives nearly 400 Spanish sailors killed, ten Spanish warships wrecked or captured, and six Americans wounded. The other page does not print that set, so no total is repeated above. One page dates a sighting of Luzon to 30 April and a night passage by Corregidor. The other dates a report that the squadron had left Hong Kong by 28 April. The battle day, 1 May 1898, is shared. Ship counts for the two squadrons are not the same and are omitted.",
+  note: "Wikipedia dates the battle 1 May 1898 off Manila, names George Dewey and Patricio Montojo, and quotes Dewey: ’You may fire when you are ready, Gridley.’ It gives American losses as one dead of illness and nine wounded, and Spanish losses as 77 killed and 271 wounded, while warning that ship counts differ. History.com has Dewey’s seven-ship Asiatic Squadron ordered to capture or destroy the Spanish Pacific fleet, a sighting of Luzon on 30 April, a night run past Corregidor, ten outdated Spanish warships off Cavite, and a 12:30 p.m. surrender signal from USS Petrel. It links the victory to the occupation of Manila in August and to the Treaty of Paris.",
   mapNote: "The American squadron left its anchorage at Hong Kong and fought in Manila Bay, where the Spanish ships lay off Cavite.",
   levels: {
     primary: {
-      cause: "Commodore George Dewey’s United States squadron lay at Hong Kong when war with Spain sent it toward the Philippines.",
-      what: "On 1 May 1898 Dewey’s ships entered Manila Bay and destroyed the Spanish squadron that was lying there.",
-      consequence: "The Spanish ships at Manila Bay were lost, and the United States squadron held the bay.",
+      cause: "War had broken out between the United States and Spain. Commodore George Dewey, whose squadron lay at Hong Kong, was told to capture or destroy the Spanish Pacific fleet.",
+      what: "On 1 May 1898 Dewey’s ships entered Manila Bay and destroyed the Spanish squadron lying there. The Americans won the fight at sea.",
+      consequence: "Spain’s Pacific squadron was gone. Dewey’s ships remained in control of Manila Bay, and Spanish sea power in the islands had been wiped out in a single day’s fight.",
     },
     secondary: {
-      cause: "War between the United States and Spain in the spring of 1898 put the Asiatic Squadron, under Commodore George Dewey, under orders to capture or destroy Spain’s Pacific ships. Those ships were in Philippine waters. Dewey’s squadron was then anchored off Hong Kong, and from that anchorage it sailed for the bay where the Spanish ships lay.",
-      what: "On the night that led into 1 May 1898 the squadron entered Manila Bay. At daylight it found the Spanish ships off the Cavite naval station and opened fire. The Spanish squadron was destroyed. The day was a sea fight inside the bay, not a landing and not a siege of the city.",
-      consequence: "Spain’s Pacific squadron ceased to exist as a fighting force, and Dewey’s ships remained in control of Manila Bay. Later occupation of the city, and the treaty that transferred the islands, are a longer story than this morning. The result both accounts give for the day itself is the destruction of the Spanish squadron.",
+      cause: "Once Washington and Madrid were at war, Dewey’s Asiatic Squadron, anchored north of Hong Kong, received orders to capture or destroy Spain’s Pacific fleet. Those ships lay in Philippine waters, off a colonial capital that stood on Manila Bay. The commodore’s task was naval and immediate: find the enemy squadron and remove it before it could dispute an American approach to the islands.",
+      what: "On 1 May 1898 Dewey took his cruisers into Manila Bay and engaged the Spanish ships anchored inside. American gunfire wrecked the defending line. A signal from the gunboat USS Petrel to the flagship reported that the enemy had surrendered. When the action ended, Spain’s Pacific fleet at Manila had ceased to exist as a fighting force, while Dewey’s ships still commanded the bay.",
+      consequence: "No Spanish warship remained to dispute that hold on the water. The battle did not by itself put infantry inside the city, but it stripped the colonial capital of its naval shield. Whatever followed on land would happen under guns Madrid could no longer challenge from the sea. For Spain the Pacific fleet was written off. For the United States a distant declaration of war had become possession of the bay that served the Philippines.",
     },
     university: {
-      cause: "The voyage belonged to the opening of the Spanish conflict in the Pacific, not to a quarrel that began inside the bay. Commodore George Dewey commanded the United States Asiatic Squadron. He was ordered to capture or destroy the Spanish Pacific squadron, then known to be in Philippine coastal waters. Before that order was carried out the squadron lay at anchor off Hong Kong, which both narratives treat as the point of departure.",
-      what: "The squadron left that anchorage, raised the Philippine coast, and on 1 May 1898 steamed into Manila Bay. The Spanish ships were found at anchor off Cavite. American gunnery destroyed them in the course of the morning. One narrative pauses the firing for a second breakfast and resumes it against vessels trapped in the little harbour at Cavite. The other summarises a one-sided action. Those inner timings are not required for the shared course, which is the destruction of the Spanish squadron in the bay that day.",
-      consequence: "With the Spanish squadron gone, the United States ships controlled Manila Bay. Political transfer of the Philippines, and the later fighting ashore, sit beyond the morning both narratives describe. Counts of the dead are not the same figure on the two pages and are not repeated. The consequence kept is Dewey’s naval success on 1 May 1898 and the loss of Spain’s ships in that bay.",
+      cause: "Manila Bay was the naval consequence of a war declared in April 1898 and fought, from the American side, with a squadron already stationed on the China coast. Dewey did not have to assemble a fleet. He had to use the one on hand, the Asiatic Squadron, against a Spanish force known to be in Philippine waters. The order he carried, to capture or destroy, left little room for a blockade-and-wait strategy. Strategists of empire have since read that instruction as a choice: sea control first, political settlement afterwards. The Philippines were still a Spanish colony on the morning of the battle. They would not remain one if the squadron in the bay was annihilated before reinforcements, on either side, could change the balance.",
+      what: "The action on 1 May was an annihilation of one fleet by another inside a confined bay, not a running fight across open ocean. Dewey’s ships passed into Manila Bay and found the Spanish line at anchor. His order to Olympia’s captain, to open fire when ready, fixed the commodore in public memory more firmly than any diagram of the course. The gunnery that followed sank, scuttled, or otherwise finished the Spanish warships. American loss was a single death from illness and a handful of wounded, against dozens of Spanish dead and hundreds hurt. The imbalance is stark even where later tables disagree on the exact heads. The operational fact does not shift: Spain’s Pacific squadron was removed in a day.",
+      consequence: "Destroying the squadron cleared the seaward door of the islands. History written on the war traces a short chain from this morning’s gunfire to American occupation of Manila later in the summer and to the Treaty of Paris, which moved the archipelago from Spanish into United States hands. The same brief war dissolved what was left of Spain’s oceanic empire and gave Washington a possession in Asia it had not held before. Manila Bay was the hinge. Without it, troops could not have been landed under friendly guns, and the peace conference would have been dividing a different map. A harbour fight of a few hours had imperial consequences that lasted for decades.",
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Battle_of_Manila_Bay", publisher: "Wikipedia" },
-    { url: "https://www.history.com/this-day-in-history/may-1/the-battle-of-manila-bay", publisher: "History.com" },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Manila_Bay",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.history.com/this-day-in-history/may-1/the-battle-of-manila-bay",
+      publisher: "History.com",
+    },
   ],
+  story: {
+    cause: "An admiral waited in a harbour. Fresh fighting sent him sailing.",
+    what: "His vessels slipped into the wide water and sank the other fleet.",
+    consequence: "The other fleet was gone. His vessels kept that water.",
+  },
 };
 
 export const georgeDewey: EraFigure = {
@@ -2676,29 +3027,40 @@ export const ayacucho1824: EraEvent = {
   fronts: ["americas"],
   countries: ["Peru","Spain"],
   figures: ["antonio_jose_de_sucre"],
-  note: "One page calls the ground Pampa de Ayacucho, or Quinua, a few kilometres from the city, and it uses the spelling kilometres. The other calls it the plains of Quinua, outside Ayacucho. One page adds that Sucre was Venezuelan by birth and a brigadier in 1819. Those details are not repeated above. Casualty tables differ and are omitted. One page says the viceroy was wounded and that a second royalist general signed the capitulation. The other says the Spanish commander was captured. Capture and the signature are not merged.",
+  note: "Wikipedia dates the Battle of Ayacucho, also called La Quinua, to 9 December 1824 at Pampa de Ayacucho, or Quinua, and says Antonio José de Sucre, Simón Bolívar’s lieutenant, led the independentists. It records that Viceroy José de la Serna was wounded and that José de Canterac signed the royalist capitulation. Encyclopedia.com calls the battle the decisive conflict in Peru’s war of independence and a turning point for the rest of South America, fought on the plains of Quinua, and notes that Sucre, Venezuelan by birth, became a brigadier in 1819 at twenty-four. Strength figures of 5,780 to 8,500 appear only in the campaign summary.",
   mapNote: "The plain by the town of Quinua, outside the city of Ayacucho in the Peruvian highlands, where Sucre’s army beat the royalists.",
   levels: {
     primary: {
-      cause: "Antonio José de Sucre, lieutenant of Simón Bolívar, led an independence army against Spanish royalists in the highlands of Peru.",
-      what: "On 9 December 1824 Sucre’s army defeated the royalists on the plain of Quinua, outside Ayacucho.",
-      consequence: "The victory secured Peru’s independence and was a turning point for the independence of the rest of South America.",
+      cause: "Spain still held the highlands of Peru after years of rebellion. An independence army under a trusted lieutenant climbed into those mountains to force a last battle.",
+      what: "On 9 December 1824 that army beat the royal troops on a high plain outside the city. The viceroy was wounded, and the royal army gave up.",
+      consequence: "Peru’s independence was secured on that plain. The victory also became a turning point for the freedom of the rest of South America, and the Peruvian army still marks the anniversary.",
     },
     secondary: {
-      cause: "By the end of 1824 Spanish royalists still held much of highland Peru, and an independence army had come up to meet them. Simón Bolívar’s lieutenant, Antonio José de Sucre, commanded that army. The ground chosen for the trial was the plain of Quinua, outside the city of Ayacucho. The quarrel was the war for Peru, not a private feud.",
-      what: "On 9 December 1824 the two forces fought on that plain. Sucre’s troops broke the royalist line and won the field. The town of Quinua gives the plain its name, and the city of Ayacucho gives the battle the name by which it is known. The day’s work was that single victory.",
-      consequence: "Royalist power in Peru did not survive the defeat. Both accounts treat the day as decisive for Peruvian independence and as a turning point for the independence of the rest of South America. Later sieges of coastal forts are a sequel told more fully on one side, so they are not part of this result.",
+      cause: "By October 1824 Simón Bolívar stood before Cusco. On 7 October he handed Antonio José de Sucre the new front along the Apurímac River and went back to Lima to seek loans and to meet a Colombian division under José Antonio Páez that would arrive too late. Royalist desertion was already heavy: 2,700 men had gone over to the independentists. Sucre, Bolívar’s lieutenant, led patriot troops of Peru and Gran Colombia.",
+      what: "The battle, also called La Quinua, was fought on 9 December 1824 at the Pampa de Ayacucho, near the town of Quinua. Sucre’s independentists defeated the royalists. Viceroy José de la Serna was wounded. Second commander José de Canterac then signed the capitulation of the royalist army on the plains outside the highland city.",
+      consequence: "The capitulation ended major royalist resistance in Peru and is treated as the decisive conflict of that war of independence. Laurels of the day belonged to Sucre, who had already freed Quito at Pichincha. Bolívar, negotiating money in Lima, was not on the field.",
     },
     university: {
-      cause: "The last great royalist army in Peru stood in the highlands, and the independence campaign had to beat it in the open. Command of the patriot force had passed to Antonio José de Sucre, whom both narratives describe as Simón Bolívar’s lieutenant. Sucre brought that force onto the plain of Quinua, a short distance outside the city of Ayacucho. The cause they share is that highland trial between his army and the royalists, not the earlier coastal manoeuvres.",
-      what: "The engagement fell on 9 December 1824. Sucre’s infantry and horse carried the plain, and the royalist army was routed. One narrative names the ground Pampa de Ayacucho and equates it with Quinua. The other names the plains of Quinua outside Ayacucho. Those are one field. Strengths, the count of guns and the inner sequence of charges are not the same on the two pages, so none of those figures is adopted. The course both describe is Sucre’s victory on that plain.",
-      consequence: "The rout settled Peru’s independence and, in both narratives, marked a turning point for Spanish rule across the rest of South America. A wounded viceroy, a signed capitulation and a captured commander are told differently and are not combined. Coastal forts that held out into a later year belong to one account’s sequel. The consequence kept is the independence victory at Quinua on 9 December 1824.",
+      cause: "Sucre’s career explains the trust placed in him for the Andean front. Venezuelan by birth and raised in privilege, he became a brigadier in 1819 at twenty-four, then chief of staff. After Pichincha he was named president of Quito province, an honour he did not want. He preferred campaigning to civil self-aggrandisement. The highland operation therefore sat inside a longer patriot strategy: hold the Apurímac line, stop Spanish forces rebuilding in the sierra, and finish the viceroyalty before fresh troops from Colombia changed the balance. Spain’s own crisis, the 1820 revolt against Ferdinand VII, had already weakened royal direction from Madrid.",
+      what: "The plain, around eleven thousand feet up, punished any host that arrived short of breath, food, or mules. Numbers in the surviving rolls are not stable. One figure for strength on the day is 5,780. Another range runs toward 8,500. The march had opened with a claim of 13,000 independentist soldiers. Those spreads belong to the difficulty of counting detachments in the sierra, not to doubt about who won. La Serna’s wound and Canterac’s signature are the political facts of the afternoon. A capitulation signed by the second commander, after the viceroy was hit, surrendered the royalist field army rather than a single regiment.",
+      consequence: "The victory did more than clear one valley. It confirmed the Peruvian Republic and pushed remaining royal strongholds, including the long resistance at Callao and Chiloé, into a mopping-up that lasted until 1826. For the wider continent it marked the point after which Spanish reconquest of South America ceased to be a practical plan. Sucre’s reputation as hero of Peru rests on Quinua more than on the Quito presidency he disliked. The liberator’s diplomacy in Lima and the lieutenant’s highland success were two halves of the same project.",
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Battle_of_Ayacucho", publisher: "Wikipedia" },
-    { url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/south-american-wars-independence-nineteenth-century", publisher: "Encyclopedia.com" },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Ayacucho",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/south-american-wars-independence-nineteenth-century",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "A young commander climbed with patriots. Royal soldiers waited on the heights.",
+    what: "On the heights the patriots won. The royal soldiers could not stand.",
+    consequence: "A whole country broke free. Neighbouring lands took heart from that win.",
+  },
 };
 
 export const antonioJoseDeSucre: EraFigure = {
@@ -2732,7 +3094,10 @@ export const solferino1859Place: EraLine = {
     { name: 'Solferino', lat: 45.368581, lng: 10.566679 },
     { name: 'San Martino della Battaglia', lat: 45.4386608, lng: 10.5979528 },
   ],
-  sources: solferino1859.sources,
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Solferino", publisher: "Wikipedia" },
+    { url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solferino", publisher: "Encyclopaedia Britannica (1911)" },
+  ],
 };
 
 export const solferino1859Links: EraLink[] = [
@@ -2752,7 +3117,10 @@ export const manilaBay1898Voyage: EraLine = {
     { name: 'Hong Kong', lat: 22.2818333, lng: 114.1582831 },
     { name: 'Manila Bay', lat: 14.5830475, lng: 120.7728411 },
   ],
-  sources: manilaBay1898.sources,
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Manila_Bay", publisher: "Wikipedia" },
+    { url: "https://www.history.com/this-day-in-history/may-1/the-battle-of-manila-bay", publisher: "History.com" },
+  ],
 };
 
 export const manilaBay1898Links: EraLink[] = [
@@ -2769,7 +3137,10 @@ export const ayacucho1824Place: EraLine = {
   mover: 'Independence army',
   summary: 'On 9 December 1824 Antonio José de Sucre’s army defeated the Spanish royalists on the plain of Quinua, outside Ayacucho.',
   waypoints: [{ name: 'Quinua', lat: -13.0489862, lng: -74.139323 }],
-  sources: ayacucho1824.sources,
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Battle_of_Ayacucho", publisher: "Wikipedia" },
+    { url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/south-american-wars-independence-nineteenth-century", publisher: "Encyclopedia.com" },
+  ],
 };
 
 export const ayacucho1824Links: EraLink[] = [
@@ -2785,29 +3156,40 @@ export const sobraon1846: EraEvent = {
   fronts: ['asia'],
   countries: ['Britain', 'Sikh Empire'],
   figures: ['hugh_gough', 'tej_singh'],
-  note: 'One page calls the war the First Anglo-Sikh War and the day its decisive battle. The other calls it the First Sikh War and says the victory ended that war. Those closings are not the same, so neither is used above. One page says Tej Singh left the battlefield early. The other does not. Troop strengths and gun totals are not the same on the two pages, so no number is used above.',
+  note: "Wikipedia dates Sobraon to 10 February 1846, calls it a British victory of the First Anglo-Sikh War, and names Tej Singh against Sir Hugh Gough and Henry Hardinge. It describes fog, a two-hour bombardment by 35 heavy guns, and Gough’s alleged reply, “Thank God!”, when told the guns were short of ammunition. Its rolls give 26,000 Sikhs with 70 guns against 20,000 Company troops, and losses of 5,000 to 8,000 against 2,383. British Battles dates the battle to 10 February 1846 on the Sutlej, names Gough and Hardinge against Tej Singh, says the victory ended the First Sikh War, and gives 15,000 British and Bengali troops with 108 guns against 40,000 Sikhs with 67 guns, with losses of 2,283 and about 9,000.",
   mapNote: 'The Punjab village of Sobraon, on the Sutlej, where Sir Hugh Gough’s East India Company army defeated Tej Singh’s Sikhs on 10 February 1846.',
   levels: {
     primary: {
-      cause: 'Sir Hugh Gough brought an East India Company army to the Sutlej to fight Tej Singh’s Sikh army at Sobraon in the Punjab.',
-      what: 'On 10 February 1846 Gough’s troops broke the Sikh entrenchment at Sobraon and defeated the army Tej Singh commanded.',
-      consequence: 'The Sikh army lost Sobraon, and the success on the Sutlej that day rested with Sir Hugh Gough.',
+      cause: "The first Sikh war was still undecided after earlier fights along the river. A large Sikh army dug in on the bank, and the British commander brought his guns and infantry against that trench.",
+      what: "On 10 February 1846 fog delayed the start. When it lifted, heavy guns fired for a long time with little effect, and then the infantry broke into the Sikh position. The entrenched army was defeated.",
+      consequence: "The victory on the river ended the first Sikh war. The winning general crossed the water, peace talks began within days, and his army marched toward the Sikh capital.",
     },
     secondary: {
-      cause: 'Company regiments had been campaigning along the river, and the Khalsa had fortified a bridgehead at the village called Sobraon. Sir Hugh Gough directed the Company side. Tej Singh directed the Sikh side. Their collision was a prepared action on that bank, rather than a patrol that stumbled into an ambush. Rolls of soldiers and cannon are not the same on the two pages, so no roll is copied into the opening.',
-      what: 'The date both pages give is 10 February 1846. At that village the Company soldiers under Gough attacked the fortified camp and overcame it. Tej Singh’s men did not keep the ground. One telling adds a pontoon and a flight to the far shore. The other stresses a hard fight and calls the day the finish of the First Sikh War. Those extra scenes are not required for the shared course, which is Gough’s defeat of the Sikh army there.',
-      consequence: 'Resistance on that field ended in defeat for the Khalsa. The Company host kept what it had taken. A formal title for the wider struggle is not printed alike, so it is not fixed here. No shared table of the dead is given. The result both accounts support is Sir Hugh Gough’s victory over Tej Singh’s army at Sobraon on 10 February 1846.',
+      cause: "Sir Hugh Gough and Sir Henry Hardinge led East India Company and British troops against the Sikh Khalsa at Sobraon in the Punjab. Tej Singh commanded the Sikh army, with Lal Singh and Sham Singh Attariwala among its leaders. Sham Singh was killed. The entrenchment stood on the Sutlej. This was the battle meant to finish the First Anglo-Sikh War.",
+      what: "Fog held both sides on the morning of 10 February 1846. As it lifted, thirty-five British heavy guns and howitzers opened, and the Sikh cannon replied. Two hours of bombardment barely touched the defences. Told that ammunition for the heavy pieces was running short, Gough is alleged to have answered, “Thank God!” The infantry then stormed the works. Robert Dick, commanding a division, was killed.",
+      consequence: "Sobraon ended the First Sikh War. Gough crossed the Sutlej. On 14 February Gholab Singh entered the British camp to negotiate. Terms were arranged, and the army marched on Lahore. Few observers thought the fighting was truly finished. Within a year the second war began.",
     },
     university: {
-      cause: 'Two narratives send Sir Hugh Gough, as the Company commander-in-chief, against a Sikh army under Tej Singh at a fortified camp beside the Sutlej. They agree the ground is Sobraon in the Punjab. They do not agree a title for the war or a count of either host. One calls the struggle the First Anglo-Sikh War and prints Sikh numbers far below the other page. The other calls it the First Sikh War and prints a larger Sikh host with a different gun total. Those labels and those figures stay out. What both support is Gough’s advance on the entrenched Sikhs at that village.',
-      what: 'The shared calendar day is 10 February 1846. Company infantry and guns, under Gough, carried the Sikh works. Tej Singh is named on both pages as the officer opposite him. One narrative describes the destruction of a single pontoon and a collapse into the river. The other summarises a hard-fought victory on the bank and does not narrate that bridge. Because the bridge scene is not in both, it is omitted. The course they describe together is the storm of the position and the defeat of the Sikh army.',
-      consequence: 'Each narrative makes the day a Company success that broke the Sikh army in the field. They part company on what the success closed. One calls Sobraon the decisive battle of its war. The other says the victory ended that war. Decisive and ended are not the same claim, so neither wording is adopted as a formal close. Later cessions and a resident at Lahore appear on one page only. No casualty line is shared. The consequence kept is Gough’s defeat of Tej Singh’s army at Sobraon on 10 February 1846.',
+      cause: "Sobraon was the hardest fight of the first war because the Khalsa stood in entrenchments with its back to the Sutlej, a position that promised either a stubborn defence or a disaster if the bank was lost. Gough’s reputation was for frontal assault when guns failed to prepare the way. The alleged remark when he heard the heavy pieces were short of ammunition captures that impatience. Hardinge, the governor-general, was with the army, so the day was political as well as tactical. The Company’s government was present to turn a victory into a treaty. Tej Singh survived in command, while Sham Singh died in the works.",
+      what: "Orders of battle do not match, and the gap is too wide to ignore. One return gives the Sikhs 26,000 men and 70 guns, against 20,000 Company troops with 35 siege guns and 30 field or light guns. Another gives 40,000 Sikhs and 67 guns against 15,000 British and Bengali troops with 108 guns. Losses diverge in the same way. Sikh casualties are put at 5,000 to 8,000 with 67 guns captured, or at 9,000 killed or wounded with every one of 67 guns taken. Company losses are put at 2,383, or at 2,283. The shared facts are the date, the commanders, the fog, the long bombardment, the storm of the entrenchment, and a British victory.",
+      consequence: "The sequel shows why this fight closed the First Sikh War without ending Anglo-Sikh conflict. The crossing of the Sutlej, Gholab Singh’s arrival on 14 February, and the march to Lahore produced a settlement that insiders already doubted. The second war followed within a year. Dick’s death, and the wounds to Gilbert and Penny, show that the storm was costly for the attackers even in the lower loss set. For the Khalsa, the loss of the entrenched camp and of the guns was the military end of the first war. For the Company, Lahore was a political entrance, not yet annexation.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sobraon', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/first-sikh-war/battle-of-sobraon/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Sobraon",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/first-sikh-war/battle-of-sobraon/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A general marched to a riverbank. A Khalsa host waited there in trenches.",
+    what: "His soldiers smashed through the earthworks and beat the host waiting there.",
+    consequence: "The riverbank clash ended the Khalsa stand. Credit for it sat with that general.",
+  },
 };
 
 export const hughGough: EraFigure = {
@@ -2855,29 +3237,40 @@ export const gujrat1849: EraEvent = {
   fronts: ['asia'],
   countries: ['Britain', 'Sikh Empire'],
   figures: ['hugh_gough'],
-  note: 'One page spells the city Gujrat, calls the war the Second Anglo-Sikh War, and names the Sikh general Sher Singh. The other spells the city Goojerat, calls the war the Second Sikh War, and names Shere Singh. The personal name is not the same string, so it is not used above. One page says Gough had been told of his dismissal and had not yet been relieved. The other does not. Strengths diverge and are omitted.',
+  note: "Wikipedia calls Gujrat a decisive battle of the Second Anglo-Sikh War, fought on 21 February 1849, and says Sir Hugh Gough’s East India Company army defeated a Sikh force under Sher Singh. It records that the Punjab was annexed and Maharaja Duleep Singh deposed after the capitulation. British Battles spells the place Goojerat and the general Shere Singh, dates the battle 21 February 1849, and follows General Gilbert to the surrender at Rawalpindi on 14 March and into Peshawar on 21 March. Gun and loss totals differ between the two extracts.",
   mapNote: 'The Punjab city of Gujrat, which one account spells Goojerat, where Sir Hugh Gough’s army defeated the Sikh army on 21 February 1849.',
   levels: {
     primary: {
-      cause: 'Sir Hugh Gough led a British and Indian army in the Punjab against a Sikh army gathered at Gujrat.',
-      what: 'On 21 February 1849 Gough’s British and Indian troops defeated that Sikh army at Gujrat.',
-      consequence: 'The Sikh army lost Gujrat, and the victory in the Punjab that day belonged to Gough.',
+      cause: "A second war with the Sikhs was being decided in the Punjab. The British general faced the last large Sikh army, which had gathered by a city on the Chenab after earlier defeats.",
+      what: "On 21 February 1849 his British and Indian troops beat that army in a methodical battle. The Sikh line was broken, and its guns were lost.",
+      consequence: "The defeated army was pursued. Its leaders surrendered within weeks, the war ended, and the Punjab was taken into the Company’s lands. The young maharaja lost his throne.",
     },
     secondary: {
-      cause: 'A Sikh army remained in the Punjab, and Sir Hugh Gough brought British regiments and Indian regiments against it. The ground of the meeting was the city those pages call Gujrat or Goojerat. The Sikh commander’s personal name is not spelled the same way on the two pages, so no opponent is named. The opening they share is Gough’s deliberate advance on that city, not a raid that found an enemy by accident.',
-      what: 'The action is dated 21 February 1849. At Gujrat, Gough’s British and Indian soldiers attacked the Sikh position and defeated it. One account calls the place Gujrat and the war the Second Anglo-Sikh War. The other calls the place Goojerat and the war the Second Sikh War. Those titles are not identical, so the city is given under the spelling Gujrat and the war’s formal name is not fixed. Gun totals and the size of the Sikh host diverge sharply and are omitted. The day’s work is Gough’s defeat of the Sikh army.',
-      consequence: 'The Sikh army was beaten, and Gough’s command held the success. One page calls the beaten host the last Sikh army and says it was destroyed. The other says the Sikh army was defeated and then capitulated. Destroyed and capitulated are not the same verb, so the shared fact is the defeat. No common casualty table exists. The result recorded is Sir Hugh Gough’s victory at Gujrat on 21 February 1849.',
+      cause: "Gujrat was the decisive battle of the Second Anglo-Sikh War. The East India Company fought a Sikh army in rebellion against Company control of the Sikh Empire. The child Maharaja Duleep Singh was already in British custody in Lahore. Sir Hugh Gough commanded the British regulars and Bengal troops. Shortage of supplies had pulled the Sikh host east from Rassool toward the fertile country on the Chenab. Afghan cavalry came with Chattar Singh’s contingent.",
+      what: "On 21 February 1849 Gough’s army destroyed the last Sikh field force. Sher Singh commanded the Sikhs. The fight was more orderly than the costly earlier clash at Chillianwala. Gilbert took up the pursuit next day. Many stragglers went home across the Chenab once they gave up their arms. The remnants retreated over the Jhelum. Gilbert reached Rawalpindi on 14 March and received the surrender of Sher Singh and Lal Singh.",
+      consequence: "On 19 March Gilbert crossed the Indus at Attock after the Afghan contingent, and on 21 March his troops entered Peshawar. The war was over. After the Sikh army capitulated, the Punjab was annexed to the Company’s territories and Duleep Singh was deposed. This engagement, not the earlier ones, made annexation possible.",
     },
     university: {
-      cause: 'Two narratives place Sir Hugh Gough at the head of British troops and Indian troops in the Punjab in February 1849, facing a Sikh army at the city one page spells Gujrat and the other spells Goojerat. They agree he remained the officer who fought the action. They do not agree the Sikh general’s name: one prints Sher Singh and the other prints Shere Singh. Those strings differ, so neither is used. One page also notes that Gough had already been told of his removal and had not yet been relieved. The other does not print that letter. The cause kept is his advance, with British and Indian soldiers, against the Sikh army at that city.',
-      what: 'Both narratives date the engagement 21 February 1849 and give the British and Indian troops the victory under Gough. One describes a methodical destruction of the Sikh line by his Army of the Punjab. The other describes a decisive battle of the wider war and a Sikh force in rebellion against Company control of the empire, with the child maharaja already in custody at Lahore. Method, rebellion, and the captive ruler are not a single shared scene, so they stay out of the course. Strengths disagree by a wide margin and are not adopted. The course both describe is the defeat of the Sikh army at Gujrat that day.',
-      consequence: 'The day ended as Gough’s success against the Sikh army in the Punjab. One narrative treats it as the end of the last Sikh field army. The other treats it as a defeat followed by capitulation, inside a war it calls the Second Anglo-Sikh War. Those framings are not one sentence, so the war’s closing title is not copied. A dismissal already signed in London is on one page and is not this day’s result on the other. No toll of the killed is shared. The consequence they support is the victory of Sir Hugh Gough at Gujrat on 21 February 1849.',
+      cause: "Gough came to the last trial under a cloud. Chillianwala had damaged confidence in his handling of the army, yet he was still in command. The Sikh concentration was a rebellion against a residency that already held the child maharaja, not a war between two fully independent states. Afghan participation, through a son of Dost Mohammed and through Chattar Singh, tied the day to the memory of the First Afghan War, in which Dost Mohammed had humiliated a British invasion. Lieutenant Hodson’s watch at Wazirabad shows the fear of a crossing above the city as much as of a stand at it. Supply, not a grand design, had pulled the Sikh march east from Rassool onto better crops.",
+      what: "Artillery mass is the tactical theme. The Company brought a very large gun line, described as over 96 field guns and 67 siege guns with about 24,000 men, against a Sikh force given as 20,000 with 59 guns. Those figures are not the only set. A pursuit narrative estimates Sikh casualties at 2,000 killed, wounded, and captured, with 56 guns lost. The battle roll gives Company losses as 96 killed and 710 wounded, and Sikh losses as unknown or about 4,000, with 53 guns captured. Contemporaries contrasted this methodical destruction of the Khalsa line with the muddle of Chillianwala. The place name varies between Gujrat and Goojerat, and the Sikh general’s name between Sher Singh and Shere Singh. They are the same city and the same commander.",
+      consequence: "Annexation followed capitulation within days of the pursuit, not after months of siege. Gilbert’s march, the halt, then Rawalpindi, Attock, and Peshawar, was the operational proof that no second Sikh army remained and that the Afghan contingent would not restart the war. Deposing Duleep Singh and adding the Punjab to Company territory changed the map of north-west India. The second war ended here in a way the river fights of the first war had not. A clean gunners’ victory was also the last political act of the Sikh Empire.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gujrat', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/second-sikh-war/battle-of-goojerat/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Gujrat",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/second-sikh-war/battle-of-goojerat/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "The same general brought red-coats and local soldiers. They faced a last Khalsa gathering.",
+    what: "Cannon and infantry crushed that gathering on the Punjabi plain.",
+    consequence: "The Khalsa gathering was finished. Honour for the result stayed with the general.",
+  },
 };
 
 export const paardeberg1900: EraEvent = {
@@ -2889,29 +3282,40 @@ export const paardeberg1900: EraEvent = {
   fronts: ['africa'],
   countries: ['Britain', 'Boers'],
   figures: ['lord_roberts', 'piet_cronje', 'herbert_kitchener'],
-  note: 'One page prints Field Marshal Lord Roberts and Piet Cronjé, with an accent, and places the fighting at Paardeberg Drift on the Modder near Kimberley. The other prints Lord Roberts and Piet Cronje, without the accent, and places the battle on the Cape Colony border with the Orange Free State. The accent and the drift are not in both, so the battle uses the shared spelling and the name Paardeberg. Both date the fighting from 18 February 1900 to a surrender on 27 February 1900. One page dates a retirement from Magersfontein toward Bloemfontein. The other does not, so that march is not drawn. Strengths are printed differently and are omitted.',
+  note: "Wikipedia dates Paardeberg, or Perdeberg, from 18 to 27 February 1900 at Paardeberg Drift in the Orange Free State, and calls the result an Anglo-Canadian victory. It names Roberts, Kitchener, John French, Thomas Kelly-Kenny, and William Dillon Otter against Piet Cronje, Christiaan De Wet, and Naas Ferreira, with 15,000 men against 7,000. Losses are given as 348 killed and 942 wounded against 350 killed and wounded and 4,019 captured. British Battles dates the surrender to 27 February 1900, places the field on the Cape Colony border with the Orange Free State, gives the same strengths, and says Cronje surrendered to the Highlanders and to Lord Roberts. It points to Conan Doyle, Rayne Kruger, Thomas Pakenham, and Louis Creswicke for fuller accounts.",
   mapNote: 'Paardeberg, on the Orange Free State side of the Cape Colony border, where Piet Cronje’s Boer army surrendered to Lord Roberts on 27 February 1900.',
   levels: {
     primary: {
-      cause: 'Lord Roberts directed the British offensive in the Orange Free State, and Piet Cronje’s Boer army stood at Paardeberg.',
-      what: 'Fighting at Paardeberg ran from 18 February 1900 until 27 February, when Cronje surrendered to Roberts.',
-      consequence: 'The surrender at Paardeberg gave the British the Boer army that Piet Cronje had commanded.',
+      cause: "Lord Roberts led a British offensive against Piet Cronje, whose Boer army stood at Paardeberg during the campaign fought towards Kimberley.",
+      what: "The battle ran from 18 February 1900 to 27 February. About 15,000 British troops fought about 7,000 Boers, and on the last day Cronje surrendered.",
+      consequence: "Roberts took Cronje’s army. The surrender was a heavy blow to the Boer republics and a clear British victory in the field.",
     },
     secondary: {
-      cause: 'A British offensive in the western theatre had Lord Roberts at its head, with Lord Kitchener beside him. The Boer force opposite them was commanded by Piet Cronje. He had taken position in riverside works at Paardeberg, on the Orange Free State side of the Cape Colony border. This was a set action against an entrenched commando, not a chance meeting of patrols. Strengths printed on the two pages are not repeated, because the accounts do not need them to name the commanders or the place.',
-      what: 'Both accounts span the action from 18 February 1900 to 27 February 1900. British infantry attacked the Boer entrenchments at Paardeberg, and Kitchener pressed those assaults. On the last of those days Cronje gave up his army to Roberts. One page calls the ground Paardeberg Drift on the Modder. The other places it on the colonial border and speaks of riverside works. The drift’s name and the river’s name are not in both, so the place kept is Paardeberg. The course they share is the February fight and the surrender.',
-      consequence: 'Cronje’s Boer army left the field as prisoners of the British success. Roberts held the advantage that surrender conferred. A retreat from an earlier ridge, and a march toward Bloemfontein, are told on one page and are not the other page’s story of this action, so they are left out. No toll of the wounded is repeated. The result both support is the surrender of Piet Cronje at Paardeberg on 27 February 1900.',
+      cause: "Roberts and Kitchener now directed the British army against Cronje, who had spent the previous months fighting Lord Methuen along the western edge of the Orange Free State. The aim of that advance had been the relief of Kimberley. By February 1900 Cronje was at Paardeberg with about 7,000 men, and British strength on the spot had risen to about 15,000. The ground lay where Cape Colony meets the Free State. Numbers and guns favoured a long squeeze rather than a single rush.",
+      what: "Fighting lasted from 18 February until 27 February, a close battle rather than one charge. Highland regiments were in the front of the final scenes, and the artillery of the field force, with naval guns among it, kept the Boer position under pressure. Cronje did not get his army away. On 27 February he surrendered to Roberts. The prints of that morning show a formal capitulation: the Boer commander giving up the force he had led on this front since the start of the western campaign.",
+      consequence: "The capitulation removed Cronje’s army from the war as a formed body. For the South African Republic and the Orange Free State it was a public disaster, because a senior general and the men still with him had yielded together. For Roberts it was the first great fruit of his takeover of the western effort. The war went on, but the force that had stood in the path of the advance on this front had ceased to exist.",
     },
     university: {
-      cause: 'Two narratives open the western campaign of early 1900 with Lord Roberts in personal direction of a reinforced British offensive, and with Piet Cronje commanding the Boer force that the offensive then pinned. Lord Kitchener is named with Roberts on both pages. One adds the rank of field marshal and sets the Boer column on a retreat from a previous entrenched camp. The other does not print that rank or that retreat, and it calls the opponent simply General Cronje. The accent on the surname is printed on one page only. No headcount enters the cause. What both support is Roberts’s offensive and Cronje’s command at Paardeberg.',
-      what: 'The dated span both narratives print is 18 February 1900 through 27 February 1900. British troops attacked Boer entrenchments beside the water, and the assaults associated with Kitchener were costly. The action closed when Cronje surrendered to Roberts. One narrative locates the fighting at a drift on the Modder in the Orange Free State, near Kimberley. The other locates it on the north-western border of Cape Colony with that same state, and it does not print the drift. Those finer place-names are not merged. The course held in common is the February battle at Paardeberg and the surrender that ended it.',
-      consequence: 'Each narrative treats the surrender as a British success that removed Cronje’s army from the war in the field. They do not tell the same sequel. One follows the column’s earlier march and the road toward the Free State capital. The other stops at the surrender to the Highlanders and does not print that capital. The capital and the earlier march therefore stay out. Loss tables are not the same figure and are omitted. The consequence they share is Lord Roberts’s receipt of Piet Cronje’s surrender at Paardeberg on 27 February 1900.',
+      cause: "Paardeberg sits at the hinge between the failed western offensive of late 1899 and the campaign Roberts was sent to repair. Methuen’s earlier battles along the Free State border had not broken Cronje, and Kimberley remained the political prize that made this axis matter. Once Roberts and Kitchener took the field, the problem changed from relieving a town by frontal marches to fixing a Boer army that had withdrawn to a river position and could still be reinforced if the ring was loose. About 15,000 imperial troops against about 7,000 Boers made a siege of the laager rational and a quick assault expensive. Canadian infantry, William Dillon Otter among their officers, and British battalions under Kelly-Kenny and French, were parts of a coalition army the earlier Natal disasters had not fielded in this strength.",
+      what: "From 18 February to the surrender on 27 February the battle was a tightening cordon punctuated by attacks on trenches. A Canadian assault on a Boer trench, recorded for 21 February, shows that the investment was not passive. Kitchener’s instinct for immediate attack and Roberts’s preference for closing the exits are both visible in the way the week is remembered: costly pushes, then a decision to let hunger, shellfire, and encirclement do what another frontal day might waste. Christiaan De Wet and other Boer leaders remained outside the trap. They could not, in the event, open it. On 27 February the Highlanders received Cronje’s surrender and Roberts took the capitulation in person. Banjo Paterson, writing for the Sydney Morning Herald from beside the New South Wales Lancers, left one of the embedded narratives of that morning.",
+      consequence: "The yield was an army deleted from the Boer order of battle, not merely a ridge occupied. Imperial dead and wounded ran into the hundreds, and the prisoners taken with Cronje numbered in the thousands, a victory bought with a hard week’s casualties and paid for by the near-total capture of the force engaged. Conan Doyle, Thomas Pakenham, and Rayne Kruger all had to give the week a chapter: it is the moment the western campaign stopped reacting to Cronje and started to move. The republics fought on. They fought without the general who had blocked this road, and Roberts could treat the Orange Free State as country to be crossed rather than as a front locked by one intact command.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Paardeberg', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/second-boer-war/battle-of-paardeberg/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Paardeberg",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/second-boer-war/battle-of-paardeberg/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A great chief sent his men through open country. A farmer leader waited.",
+    what: "The clash lasted many days. At the end the farmer leader yielded.",
+    consequence: "Yielding handed the farmer leader’s whole crowd to the great chief.",
+  },
 };
 
 export const lordRoberts: EraFigure = {
@@ -2959,7 +3363,10 @@ export const sobraon1846Place: EraLine = {
   mover: 'Britain',
   summary: 'On 10 February 1846 Sir Hugh Gough’s East India Company army defeated Tej Singh’s Sikh army at the village of Sobraon on the Sutlej.',
   waypoints: [{ name: 'Sobraon', lat: 31.1798362, lng: 74.8521709 }],
-  sources: sobraon1846.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Sobraon', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/first-sikh-war/battle-of-sobraon/', publisher: 'British Battles' },
+  ],
 };
 
 export const sobraon1846Links: EraLink[] = [
@@ -2975,7 +3382,10 @@ export const gujrat1849Place: EraLine = {
   mover: 'Britain',
   summary: 'On 21 February 1849 Sir Hugh Gough’s army defeated the Sikh army at Gujrat in the Punjab.',
   waypoints: [{ name: 'Gujrat', lat: 32.5686782, lng: 74.0714810 }],
-  sources: gujrat1849.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gujrat', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/second-sikh-war/battle-of-goojerat/', publisher: 'British Battles' },
+  ],
 };
 
 export const gujrat1849Links: EraLink[] = [
@@ -2992,29 +3402,40 @@ export const talavera1809: EraEvent = {
   fronts: ['iberia'],
   countries: ['Britain', 'Spain', 'France'],
   figures: ['duke_of_wellington', 'joseph_bonaparte', 'cuesta'],
-  note: 'One page dates the fighting 27–28 July 1809 and names the town Talavera de la Reina, with General Gregorio García de la Cuesta. The other dates the victory 28 July 1809, calls the place the town of Talavera, and names General Cuesta. The fuller personal name and the words de la Reina are not in both. One page says the French withdrew a short distance and the allies did not pursue. The other calls the day a British victory. Strengths differ and are omitted.',
+  note: "Oman treats 27 July as preliminary and still calls both days Talavera. Bodart dates the battle 27–28 July. The victory is also dated 28 July alone, on the Tagus south-west of Madrid. Gates and Oman put the French near 46,138 with 80 guns. Allies are given as about 20,641 British with 30 guns and about 34,993 Spanish. The French left wounded and two artillery brigades. Wellesley became Viscount Wellington of Talavera. In the later retreat the British abandoned baggage, ammunition and the captured guns. Ocaña in November ended another Spanish attempt on Madrid.",
   mapNote: 'The town of Talavera, south-west of Madrid on the Tagus, where Sir Arthur Wellesley’s army and General Cuesta’s Spaniards met Joseph Bonaparte’s French army on 28 July 1809.',
   levels: {
     primary: {
-      cause: 'Sir Arthur Wellesley and General Cuesta brought British and Spanish troops to the town of Talavera against Joseph Bonaparte’s French army.',
-      what: 'On 28 July 1809 the armies fought at Talavera, and the French attacks did not break the allied line.',
-      consequence: 'Joseph Bonaparte’s army did not take Talavera, and the allied troops under Wellesley and Cuesta kept their ground.',
+      cause: "Sir Arthur Wellesley and General Cuesta brought British and Spanish troops to Talavera to strike at King Joseph Bonaparte’s French army near Madrid.",
+      what: "On 28 July 1809 French attacks failed to break the allied line south of the capital.",
+      consequence: "Joseph’s army drew off. The allies kept the ground, and Wellesley took his title from the town.",
     },
     secondary: {
-      cause: 'In the summer of 1809 Sir Arthur Wellesley led a British army out of Portugal into Spain to act with General Cuesta’s Spanish troops. Joseph Bonaparte commanded the French army they went to meet. The ground was the town of Talavera, south-west of Madrid, on the Tagus. This was a set action on that bank, not a skirmish that found an enemy by chance. Strengths printed on the two pages are not the same, so no strength is repeated.',
-      what: 'Both accounts include 28 July 1809 as the day of the battle at Talavera. British troops under Wellesley and Spanish troops under Cuesta held a line based on the town, and Joseph Bonaparte’s French army attacked it. The attacks did not break that line. One page also dates fighting on 27 July and names the town Talavera de la Reina. The other dates the victory to the 28th alone. The extra day and the longer town name are not required for the shared course.',
-      consequence: 'The allied line at Talavera remained, and Joseph Bonaparte’s army did not carry the town. One page says the French withdrew a short distance after their attacks were repulsed, and that the allies did not pursue. The other calls the day a British victory south of Madrid. Withdrew and victory are not the same close, so neither label is fixed. No shared toll of the wounded is given. The result both support is that the allies under Wellesley and Cuesta held Talavera on 28 July 1809.',
+      cause: "On 2 July Wellesley crossed from Portugal into Spain to act with Cuesta and Venegas against the French in Madrid. Joseph, the king Napoleon had imposed, marched to meet them on the Tagus road in New Castile, with Jourdan and Victor beside him.",
+      what: "The main blows fell on 28 July along the bank of the Tagus. British, German and Spanish infantry held while French columns came on. At daylight the mass of Joseph’s force was gone, leaving wounded men and two brigades of guns on the field.",
+      consequence: "Wellesley was made Viscount Wellington of Talavera for the stand. He still distrusted Spanish promises of food and wagons, and he would not live off the country as the French did. A later retreat dumped baggage, ammunition and the captured pieces. Madrid was not taken.",
     },
     university: {
-      cause: 'Two narratives send Sir Arthur Wellesley from Portugal into Spain in 1809, to join a Spanish army under General Cuesta and to face the French army of Joseph Bonaparte. They agree the meeting town is Talavera, south-west of Madrid, beside the Tagus. They do not agree the town’s full style: one prints Talavera de la Reina and the other prints the town of Talavera. They do not agree Cuesta’s full name: one prints Gregorio García de la Cuesta and the other prints General Cuesta. Those longer forms stay out. What both support is the allied advance to that town against Joseph’s army.',
-      what: 'The dated engagement both narratives print for the battle is 28 July 1809, though one of them also counts the previous day inside the same fight. Wellesley’s British troops and Cuesta’s Spanish troops stood on a line that used the town, and the French army attacked. The attack did not break the line. One narrative describes a night assault on a hill and a brook between the armies. The other describes the French withdrawal after several attacks had been repulsed. Hill, brook, and the night hour are not merged. The course held in common is the fight at Talavera and the failure of the French attack.',
-      consequence: 'Each narrative leaves the allies in possession of their line at Talavera after the fighting of 28 July 1809. They do not tell the same ending. One says the French army withdrew a short distance, that the losses were comparable, and that the allies made no pursuit. The other calls the day a British victory over Joseph Bonaparte south of Madrid and does not print that short withdrawal. Comparable losses and the victory label are therefore omitted. The consequence they share is that Wellesley and Cuesta held the town against Joseph Bonaparte’s army on 28 July 1809.',
+      cause: "Talavera opened the late Spanish campaign of 1809 and exposed the fragility of an allied plan that required Cuesta and Venegas to move with a British army unable to feed itself. Wellesley entered Spain on 2 July intending a joint blow at Madrid. Joseph Bonaparte, with Jourdan and Victor, had his own offensive, including Soult’s rebuilt corps threatening Portugal after the Douro. Oman’s reading, that the 27th was preliminary and the battle embraces both days, sits beside Bodart’s statistical span of 27–28 July and beside narratives that date the victory to the 28th alone. The calendar disagreement changes the headline more than the ground.",
+      what: "The defensive fight south-west of Madrid, on the road from the Portuguese frontier, kept an allied line that French assaults did not rupture. Compiled strengths put Joseph near 46,000 with eighty guns, Wellesley near 20,600 with thirty guns, and Cuesta’s Spaniards near 35,000, figures that should stay in their ranges. By morning the bulk of the French had retired, abandoning wounded and two artillery brigades. That withdrawal, more than a dramatic pursuit, is the tactical close. The British army’s inability to subsist without transport is the logistical fact underneath the musketry: an ally that could not feed Wellington could not turn a held field into a march on the capital.",
+      consequence: "The honour, Viscount Wellington of Talavera and of Wellington, fixed the day in British political memory. Operationally the victory was brittle. Distrust of Spanish supply became a reason to avoid another deep advance, and the subsequent retreat abandoned baggage, ammunition and the guns taken on the field. Talavera therefore reads as a successful defensive battle that did not unlock central Spain, and as evidence that coalition warfare failed when food and wagons were treated as someone else’s problem.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Talavera', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-talavera/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Talavera",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/peninsular-war/battle-of-talavera/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "Red-coats and local friends faced a king’s columns below a capital.",
+    what: "The king’s columns struck hard. The red-coat row still held its place.",
+    consequence: "The king never seized the position. The friends stayed where they stood.",
+  },
 };
 
 export const cuesta: EraFigure = {
@@ -3044,29 +3465,40 @@ export const salamanca1812: EraEvent = {
   fronts: ['iberia'],
   countries: ['Britain', 'Portugal', 'Spain', 'France'],
   figures: ['duke_of_wellington', 'marmont'],
-  note: 'One page spells the French commander Marshal Auguste Marmont and places the field at Arapiles, south of Salamanca. The other calls him Marshal Marmont and calls the fight the Battle of Los Arapiles, in Spain between Ciudad Rodrigo and Madrid. The personal name Auguste, and the words south of Salamanca, are not in both, so the battle uses Marmont and Arapiles. One page says the allies liberated Madrid for two months. The other says the victory led to the re-capture of Madrid. Troop strengths are not the same and are omitted.',
+  note: "Wikipedia dates the battle 22 July 1812 at Arapiles, near Salamanca, records Marmont, Bonet and Clauzel wounded, and says the French then abandoned Andalusia. Its ranges, drawn from Bodart, Gates and Eggenberger, run from 42,000 to 49,647 French and 46,000 to 51,949 allies, with French casualties of 12,000 to 17,000 and allied casualties of 4,800 to 5,200. British Battles calls the action Los Arapiles, places it between Ciudad Rodrigo and Madrid, gives round figures near 50,000 allies and 52,000 French, and links the victory to the recapture of Madrid.",
   mapNote: 'Arapiles in Spain, also called Los Arapiles, where the Earl of Wellington’s allied army defeated Marshal Marmont’s French army on 22 July 1812.',
   levels: {
     primary: {
-      cause: 'During the Peninsular War the Earl of Wellington led an allied army in Spain against Marshal Marmont’s French army.',
-      what: 'On 22 July 1812 Wellington’s troops defeated Marmont at Arapiles, the field one account also calls Los Arapiles.',
-      consequence: 'Marmont’s French army lost the field, and that success was followed by an allied advance on Madrid.',
+      cause: "In the Peninsular War, Wellington led British, Portuguese and Spanish troops against Marshal Marmont’s French Army of Portugal.",
+      what: "On 22 July 1812 he struck at Arapiles, also called Los Arapiles, near Salamanca. Heavy cavalry broke French infantry, and Marmont was wounded.",
+      consequence: "The French army was beaten. The victory loosened their grip in Spain and opened the way towards Madrid.",
     },
     secondary: {
-      cause: 'An allied army was already campaigning in Spain when the Earl of Wellington brought it against a French army under Marshal Marmont. The ground they contested was Arapiles, and one account also gives that fight the name Los Arapiles. The meeting was a prepared battle between those two hosts. Printed strengths are not the same figure, so no strength is repeated in this opening.',
-      what: 'The date both pages give is 22 July 1812. At Arapiles the allied soldiers under Wellington attacked Marmont’s French army and defeated it. One telling adds the personal name Auguste and places the ground south of Salamanca. The other calls the same day the Battle of Los Arapiles and sets it in Spain between Ciudad Rodrigo and Madrid. Those extra place-lines are not required for the shared course, which is Wellington’s defeat of Marmont’s army.',
-      consequence: 'The French army under Marmont was beaten. Wellington’s command held the success. One page says the allies then liberated Madrid and stayed two months. The other says the victory led to the re-capture of Madrid. Liberated and re-capture, and the two months, are not one claim, so the time in the city is not fixed. The result both support is the defeat of Marmont at Arapiles on 22 July 1812, with Madrid the sequel both name.',
+      cause: "Wellington’s target was the road from Ciudad Rodrigo, on the Portuguese frontier, towards the Spanish capital, which Marmont’s Army of Portugal was holding. Irregular bands were encouraged across the country so French garrisons could not mass. Hill, with a large corps on the Guadiana east of Badajoz, was there to stop D’Erlon or Soult crossing north to Marmont’s rescue.",
+      what: "On 22 July the collision came on the Arapiles ridges. Le Marchant’s heavy cavalry brigade charged home. One battalion was overrun after a single volley, and Brennier’s leading regiment, the 22nd of the Line, was struck in turn. Marmont fell wounded, and divisional generals Bonet and Clauzel were hit as the French order came apart. Allied foot and horse finished a collapse rare among careful linear armies.",
+      consequence: "Marmont’s host left the field ruined, with a large haul of prisoners. French commanders then gave up Andalusia. The allies retook Madrid, though they could not yet hold the centre of Spain for good. The day became the clearest allied success of Wellington’s western campaign in 1812.",
     },
     university: {
-      cause: 'Two narratives send the Earl of Wellington, during the Peninsular War, against a French field army commanded by Marshal Marmont. They agree the struggle belongs to that war in Spain and that the collision carries the name Salamanca as well as Arapiles. One narrative prints the forename Auguste and locates the ground south of the city of Salamanca. The other withholds the forename and describes the country lying between Ciudad Rodrigo and Madrid, while also titling the day Los Arapiles. Forename, city-quarter, and the border town stay outside the cause. What remains is Wellington’s decision to fight Marmont’s army on that Spanish field.',
-      what: 'Both narratives date the engagement 22 July 1812 and give the allied troops the advantage under Wellington. The French host, still under Marmont, did not keep the ground. One account pauses on a wound to the French marshal and on a Spanish division that stood aside. The other summarises a hard victory in the Peninsular sequence and does not print that wound or that idle division. Because those scenes are not shared, they are omitted. The course described together is the overthrow of Marmont’s army at Arapiles on that July day.',
-      consequence: 'Each narrative treats the day as an allied success that unseated Marmont’s army and pointed the campaign toward Madrid. They part company on the capital. One says the allies liberated Madrid and remained about two months before falling back toward Portugal. The other says the victory led to the re-capture of Madrid and does not print the two months or the later retirement. Those sequels are not one sentence, so the duration and the retreat are dropped. No casualty table is shared. The consequence kept is Wellington’s defeat of Marmont at Arapiles on 22 July 1812.',
+      cause: "The 1812 design turned on keeping the French marshals apart. A containing corps on the southern river stopped the Andalusian armies from marching to join the Army of Portugal. Guerrillas fixed scattered garrisons that would otherwise have thickened the column on the frontier road. The allied mass, British, Portuguese and Spanish together, was at last large enough to punish a mistake between the border fortress and the capital. The political object was the capital and the morale of Spanish resistance, not a decorative charge.",
+      what: "Printed strengths will not sit still. Gaston Bodart’s compilation and David Gates’s Peninsular history, both cited in the usual modern summary, give French numbers from 42,000 to 49,647 and allied numbers from 46,000 to 51,949. A rounder sketch says about 50,000 allies and 52,000 French. Losses are wider still: French killed and wounded up to 6,000 or 10,000 plus some 7,000 captured, a total between 12,000 and 17,000 in the spans of Gates, Bodart and Eggenberger, against allied killed and wounded of 4,800 to 5,200, of whom the British share is 3,129, the Portuguese 2,038 and the Spanish a handful. The honest result is a break of Marmont’s army and a large bag of captives, not a false exactness about the remainder.",
+      consequence: "The operational dividend was the temporary loss of Andalusia and the reoccupation of Madrid. Neither followed from horsemen alone. They followed because the Army of Portugal could no longer cover the capital or support the south. The limit matters as much as the triumph. A victory that empties a region still needs magazines, garrisons and a safe road back to Portugal, and 1812 did not expel the French from Spain. Scholars treat the ridges as Wellington’s finest tactical hour and as proof the coalition had ceased to be a mere raiding force tied to the frontier. Even the name shifts among Salamanca, Los Arapiles and Les Arapiles, three staffs describing one piece of ground.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Salamanca', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-salamanca/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Salamanca",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/peninsular-war/battle-of-salamanca/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A cautious chief watched an enemy leader stretch his columns too thin.",
+    what: "He struck the gap between those columns. The enemy leader was beaten.",
+    consequence: "The beaten columns scattered. Soon the friends marched toward the capital.",
+  },
 };
 
 export const marmont: EraFigure = {
@@ -3096,29 +3528,40 @@ export const vitoria1813: EraEvent = {
   fronts: ['iberia'],
   countries: ['Britain', 'Portugal', 'Spain', 'France'],
   figures: ['duke_of_wellington', 'joseph_bonaparte'],
-  note: 'One page styles the allied commander the Marquess of Wellington and names Marshal Jean-Baptiste Jourdan beside King Joseph Bonaparte. The other styles him the Marquis of Wellington and calls Jourdan chief of staff. The title spelling and Jourdan’s office are not the same, so neither is fixed above. One page says the day led toward victory in the wider war. The other calls it a decisive defeat in north-eastern Spain, south of Bilbao. Strengths differ and are omitted.',
+  note: "Wikipedia dates Vitoria 21 June 1813 in the Basque Country, names Joseph, Jourdan, Gazan, d’Erlon and Reille against Wellington, Graham, Hill, Picton and the Spanish generals Longa, Morillo and Alava, and counts 57,000 to 60,000 French with 153 guns against 81,000 to 90,000 allies. Its loss list is 7,970 French, including 151 guns, against 5,158 allied casualties. British Battles stresses the move of supply from Lisbon to Santander, Joseph’s treasure convoys, and the question of why Graham did not push across the Durana bridge against Reille.",
   mapNote: 'Vitoria in Spain, where Wellington’s army defeated Joseph Bonaparte’s French army on 21 June 1813.',
   levels: {
     primary: {
-      cause: 'Wellington led an allied army in Spain against Joseph Bonaparte’s French army, which had gathered at Vitoria.',
-      what: 'On 21 June 1813 Wellington’s army defeated Joseph Bonaparte’s French army at Vitoria.',
-      consequence: 'Joseph Bonaparte’s French army lost the field at Vitoria, and the day’s success belonged to Wellington.',
+      cause: "In 1813 Joseph Bonaparte gathered a French army at Vitoria in northern Spain. Wellington came on with British, Portuguese and Spanish troops.",
+      what: "On 21 June Wellington’s attack broke Joseph’s line. The French were driven off the field in the north-east, south of Bilbao.",
+      consequence: "Joseph lost the battle and the baggage his army had dragged north. The win carried the Peninsular War up towards the French frontier.",
     },
     secondary: {
-      cause: 'By June 1813 an allied army under Wellington was pressing the French forces that Joseph Bonaparte still directed in Spain. Those forces had come together at Vitoria, in the north-east of the country. The quarrel was the Peninsular War, and the meeting was a set battle, not a raid that stumbled on a convoy by accident. Rolls of soldiers and guns are not the same on the two pages, so no roll is copied here.',
-      what: 'The date both pages give is 21 June 1813. At Vitoria the allied troops under Wellington broke Joseph Bonaparte’s French army and drove it from the field. One account names a second French officer as marshal beside the king. The other names that officer as chief of staff and places the ground south of Bilbao. Those offices and that town are not required for the shared course, which is Wellington’s defeat of Joseph’s army at Vitoria.',
-      consequence: 'The French army Joseph Bonaparte commanded was beaten, and Wellington’s allies held the success. One page ties the day to the coming end of the war in the peninsula. The other calls the defeat decisive and does not print that wider ending. Those judgements are not the same sentence, so neither is adopted. No common table of the dead is given. The result both support is Wellington’s victory over Joseph Bonaparte at Vitoria on 21 June 1813.',
+      cause: "Napoleon, absorbed by the Russian disaster and what followed, had left his brother Joseph in nominal charge in Spain and had misjudged Wellington as a general who would stay quiet after Badajoz. Instead the allied army moved its magazines from Lisbon to Santander and crossed the hard country of the north-west. Guerrilla roads slowed Joseph’s letters, so he could not pull every corps in before the blow. He sent convoys of coin and valuables ahead.",
+      what: "On 21 June 1813 the collision came south of Bilbao, close to the mountains and the border. Wellington launched the Fourth Division while Hill, Picton, Cole and Dalhousie handled other columns, and Spanish leaders Longa, Morillo and Alava fought with them. Joseph’s professional adviser was Jourdan, with Gazan, d’Erlon and Reille over the corps. Concentric pressure broke the French order, and wagons choked the roads in rear.",
+      consequence: "The retreat dissolved among treasure carts and abandoned stores. Joseph could not rebuild a credible line in front of the peaks. Because food now came from a Biscay port rather than from distant Lisbon, the advance could continue. The last French defensive belt in the north-east of Spain had been cut.",
     },
     university: {
-      cause: 'Two narratives open the summer of 1813 with Wellington’s allied host moving against the French army Joseph Bonaparte still headed in Spain. They agree the French concentration stood at Vitoria. They do not agree the allied commander’s title: one prints Marquess and the other prints Marquis. They do not agree the second French name. One lists Marshal Jean-Baptiste Jourdan as a commander beside the king. The other calls Jean Baptiste Jourdan chief of staff. Title and office stay out. What both support is Wellington’s advance on Joseph Bonaparte’s army at that Spanish town.',
-      what: 'The shared calendar day is 21 June 1813. Allied infantry and the troops with them, under Wellington, carried the ground at Vitoria and the French army gave way. One narrative speaks of a collapse of morale and of guns left on the road. The other speaks of handicaps among armies that had long operated apart, and of a plain bounded by the River Zadorra. Morale, abandoned guns, and the river are not in both, so they are omitted. The course they describe together is the defeat of Joseph Bonaparte’s army at Vitoria that day.',
-      consequence: 'Each narrative makes the day Wellington’s success against the French army Joseph Bonaparte commanded. They part company on what the success closed. One carries the story on toward victory in the Peninsular War. The other stops at a decisive defeat in north-eastern Spain and does not print that war’s end. Decisive and the war’s end are not the same claim, so neither wording is adopted as a formal close. Loss tables disagree and are left out. The consequence kept is the defeat of Joseph Bonaparte at Vitoria on 21 June 1813.',
+      cause: "Vitoria was the invoice for a divided imperial attention. After 1812 the emperor’s main mass lay in the east, and the Spanish theatre was left to a brother-king whose orders travelled through country that guerrillas owned after dark. Shifting magazines from the Tagus mouth to Santander mattered as much as any flank march. Without that commissariat the mountain approach would have starved the columns before Joseph and Jourdan could be brought to action. The attacking host was a coalition in the literal sense: British divisions, Portuguese brigades, and Spanish regulars and irregulars.",
+      what: "The criticism that has lasted concerns Graham’s wing. A bridge at Durana fell to Longa when it was almost bare of defenders, and a heavy column on that flank might have struck Reille’s Army of Portugal while Gazan and d’Erlon were already in trouble. The stroke came late or not at all, so a possible destruction became a decisive but incomplete rout. Joseph and Jourdan shared a muddled authority, the king political and the marshal professional, and their slowness in concentration has been blamed ever since. Wellington’s handling of the central division is the counter-example usually praised: a blow in the middle once the wings were engaged.",
+      consequence: "Scale is not in serious doubt even where the arithmetic moves. French effectives are put between 57,000 and 60,000 with more than 150 guns. Allies are put between 81,000 and 90,000, with fewer pieces. A careful count gives 756 French killed, 4,414 wounded and 2,800 captured, 151 guns lost, 7,970 in all, against 5,158 allied casualties, the British share 3,675, the Portuguese 921 and the Spanish 562. Round totals elsewhere differ slightly. The military point is the vanished artillery and the baggage, which the shape of the flight confirms. Diplomatically the day belongs to the War of the Sixth Coalition as well as to Spain: it told the eastern powers that Napoleon’s southern rear was falling in. The next problems were coastal fortresses and the passes, not another defence of the capital.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Vitoria', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-vitoria/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Vitoria",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/peninsular-war/battle-of-vitoria/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A king’s wagons and soldiers crowded a valley. It lay in the north of the country.",
+    what: "Attackers came from several sides. The king’s crowd broke and ran.",
+    consequence: "The king abandoned his wagons. The valley passed out of his hands.",
+  },
 };
 
 export const josephBonaparte: EraFigure = {
@@ -3148,7 +3591,10 @@ export const talavera1809Place: EraLine = {
   mover: 'Britain',
   summary: 'On 28 July 1809 Sir Arthur Wellesley’s army and General Cuesta’s Spanish troops held the town of Talavera against Joseph Bonaparte’s French army.',
   waypoints: [{ name: 'Talavera', lat: 39.9522413, lng: -4.8901772 }],
-  sources: talavera1809.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Talavera', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-talavera/', publisher: 'British Battles' },
+  ],
 };
 
 export const talavera1809Links: EraLink[] = [
@@ -3168,7 +3614,10 @@ export const salamanca1812Place: EraLine = {
     { name: 'Salamanca', lat: 40.9651572, lng: -5.6640182 },
     { name: 'Arapiles', lat: 40.8938024, lng: -5.6454046 },
   ],
-  sources: salamanca1812.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Salamanca', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-salamanca/', publisher: 'British Battles' },
+  ],
 };
 
 export const salamanca1812Links: EraLink[] = [
@@ -3185,7 +3634,10 @@ export const vitoria1813Place: EraLine = {
   mover: 'Britain',
   summary: 'On 21 June 1813 Wellington’s allied army defeated Joseph Bonaparte’s French army at Vitoria.',
   waypoints: [{ name: 'Vitoria', lat: 42.8465088, lng: -2.6724025 }],
-  sources: vitoria1813.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Vitoria', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-vitoria/', publisher: 'British Battles' },
+  ],
 };
 
 export const vitoria1813Links: EraLink[] = [
@@ -3201,29 +3653,40 @@ export const copenhagen1801: EraEvent = {
   fronts: ['scandinavia'],
   countries: ['Britain', 'Denmark'],
   figures: ['hyde_parker', 'horatio_nelson'],
-  note: 'One page styles the British commanders Admiral of the White Sir Hyde Parker and Vice-Admiral Lord Nelson. The other styles them Admiral Sir Hyde Parker and Vice Admiral Lord Nelson. Those fuller ranks are not printed alike, so the battle keeps the names both pages share. One page names Olfert Fischer and Steen Andersen Bille on the Danish side. The other names the Danish Crown Prince. Those Danish names are not the same, so no Danish commander is named above. Long lists of ships are not repeated.',
+  note: "British Battles places the fight on 2 April 1801 off Copenhagen, under Admiral Sir Hyde Parker and Vice Admiral Lord Nelson against the Danish Crown Prince, and calls it Nelson’s hardest fleet action, fought to break a Northern Confederation of Russia, Denmark, Sweden and Prussia. The order of battle instead names Olfert Fischer and Steen Andersen Bille on the Danish side, and naval tables cite about 254–274 British killed and 367 Danish killed, with ships of the line taken. Both records agree on the date, the place and a British victory.",
   mapNote: 'The water off Copenhagen, the Danish capital, where Sir Hyde Parker’s British fleet, with Lord Nelson as his second, defeated the Danish fleet on 2 April 1801.',
   levels: {
     primary: {
-      cause: 'Sir Hyde Parker brought a British fleet to Copenhagen, with Lord Nelson as his second, against the Danish fleet lying off the capital.',
-      what: 'On 2 April 1801 that British fleet fought the Danish fleet off Copenhagen and defeated it.',
-      consequence: 'The Danish fleet was beaten off Copenhagen, and the success of the day rested with the British.',
+      cause: "A northern league, friendly to French interests, threatened British trade, so London sent warships to the Danish capital.",
+      what: "Hyde Parker held command, and on 2 April his second, Nelson, engaged the anchored Danish line.",
+      consequence: "The harbour defence failed. Britain left the roadstead with a clear victory.",
     },
     secondary: {
-      cause: 'During the spring of 1801 Britain sent a fleet to the Danish capital, and Sir Hyde Parker held command of it. Lord Nelson sailed in the same fleet as second-in-command. Danish warships already lay near Copenhagen, ready for a set action rather than a chance meeting of cruisers. The opening both accounts share is that command, that subordinate station, and those anchored ships.',
-      what: 'Fighting fell on 2 April 1801 in the water off Copenhagen. Parker’s ships, with Nelson beside him, engaged the Danish fleet and overcame it. One account speaks of a harbour roadstead and of bastions by the inlet. The other speaks of the coast of the capital. Roadstead and coast are not one phrase, so the place kept is off Copenhagen. The day’s work is the British success against the Danish fleet.',
-      consequence: 'Danish ships did not hold their station, and the British fleet kept the advantage. A fuller style of each admiral’s rank is printed differently on the two pages, so neither rank is fixed. Named Danish officers on one page, and a crown prince on the other, are not the same men, and they are omitted. The result they support is a British success off Copenhagen on 2 April 1801.',
+      cause: "Early in 1801 Russia, Sweden, Prussia and Denmark entered a Northern Confederation of hostile neutrality, with France behind the combination. The Admiralty answered by sending a fleet to the Danish capital before that league could settle.",
+      what: "Admiral Sir Hyde Parker kept the senior flag. Vice Admiral Lord Nelson took the inshore fight on 2 April against ships and floating batteries, many still unfit for sea. Danish crews resisted fiercely. Soldiers and townsmen replaced the fallen at the guns. British boats later pulled survivors from sinking hulls.",
+      consequence: "The action closed as a British success. Nelson afterwards judged it his hardest fleet battle, and it fixed him as the navy’s foremost fighting admiral. A capital’s sea front had been forced even where shore batteries joined the ships.",
     },
     university: {
-      cause: 'Two accounts open the spring of 1801 by sending British warships towards Denmark, with Sir Hyde Parker named over the whole and Lord Nelson named next to him rather than over him. They agree the Danish ships were already in place by Copenhagen, defending the capital from the water. They do not agree the precise form of either British rank, and they do not agree the officer opposite: one lists Danish captains and the other a crown prince. Those styles and those opposing names stay outside the cause. What remains is Parker’s direction, Nelson’s subordinate place, and a deliberate attack on the Danish ships at the capital.',
-      what: 'The calendar day both accounts print is 2 April 1801. In the water beside Copenhagen the British ships came against the Danish fleet and carried the action. One narrative sets the Danish ships in a roadstead, with bastions along the harbour inlet. The other sets the same fight on the coast of the capital city and does not print that inlet. Inlet, bastions, and the coastal wording are therefore not merged. No tally of hulls or of guns is adopted. The course held in common is the defeat of the Danish fleet off Copenhagen on that April day, under Parker, with Nelson in the second place.',
-      consequence: 'Each account leaves the British fleet with the success and the Danish fleet beaten. They part company on what to call the men who led it and on whom they faced. One prints an admiral of the white and a vice-admiral of the blue. The other prints admiral and vice admiral, and it names a crown prince on the Danish side where the first names two captains. Those titles and those captains are not this result. No table of the dead is copied. The consequence kept is the British success against the Danish fleet off Copenhagen on 2 April 1801, under Sir Hyde Parker, with Lord Nelson as his second.',
+      cause: "Copenhagen belongs to the War of the Second Coalition and to the English Wars, when armed neutrality in the north met British maritime strategy. The Confederation was not a purely Danish quarrel. Russia, Sweden and Prussia sat in it beside Denmark. If those courts acted together against London, both the Baltic approaches and the political ring around France would shift. Parker’s cruise was diplomacy carried in ships, meant to split the league by beating its most exposed fleet.",
+      what: "Direction of the Danish side is not a single settled name. Olfert Fischer and Steen Andersen Bille appear in the order of battle drawn on William James and on Ole Lisberg Jensen’s introduction to the Royal Danish Naval Museum. Elsewhere the Crown Prince is credited with the defence. That difference changes how initiative on the hulks and islands is read. Casualty compilations from those naval authorities run near 250 to 270 British killed and 367 Danish killed, with a large haul of prisoners and captured ships of the line, too detailed to flatten into one agreed total.",
+      consequence: "Nelson dated a note from HMS Elephant in Copenhagen Roads on 2 April, signing as vice admiral under Parker, and later called the fight his hardest. The political product was a broken Danish line and a warning to the rest of the northern league. Tactically, the day showed the price of attacking prepared flotillas and forts in shoal water, with army and civilian drafts feeding the batteries. It also fixed his primacy in British naval memory, a judgement battle narratives state without ornament.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Copenhagen_(1801)', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/napoleonic-wars/battle-of-copenhagen/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Copenhagen_(1801)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/napoleonic-wars/battle-of-copenhagen/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "Britain sailed a fleet to Denmark. Nelson was aboard.",
+    what: "On 2 April 1801 the ships fought off Copenhagen and won.",
+    consequence: "The Danish fleet was beaten. Nelson’s name grew larger.",
+  },
 };
 
 export const hydeParker: EraFigure = {
@@ -3253,29 +3716,40 @@ export const wagram1809: EraEvent = {
   fronts: ['danube'],
   countries: ['France', 'Austria'],
   figures: ['napoleon_bonaparte'],
-  note: 'One page places the fighting at Wagram, northeast of Vienna, and styles the Austrian commander Archduke Charles. The other calls an escarpment the Wagram, lying between the villages of Deutsch-Wagram and Markgrafneusiedl, and names the Austrian commander Charles. Vienna, as the place of the battle, and the archducal title are not in both, so the battle uses Deutsch-Wagram and does not name the Austrian general. One page calls the result a French victory. The other says the battle turned against Charles and that he ordered a withdrawal, after which the French remained on the field. Strengths are not repeated.',
+  note: "Bodart dates the battle 5–6 July 1809 at Wagram, north-east of Vienna, with a French victory and the coalition continuing until the Armistice of Znaim. Gill’s strengths are 171,939 men and 584–617 guns against 136,000 and 388–414 guns, and his losses 35,060 French with 21 guns and 38,870 Austrians with 20 guns. Ian Castle describes the bridged crossing, the evening attack on Deutsch-Wagram and Markgrafneusiedl, Hardegg’s defence of Baumersdorf, Lasalle’s death, and Archduke John’s late approach. He calls Wagram the largest battle up to that time. The Austrian retreat kept its order.",
   mapNote: 'The village of Deutsch-Wagram, on the Marchfeld, where Napoleon’s French army fought the Austrian army on 5 and 6 July 1809.',
   levels: {
     primary: {
-      cause: 'Napoleon led a French army onto the Marchfeld to meet the Austrian army at the village of Deutsch-Wagram.',
-      what: 'On 5 and 6 July 1809 the armies fought at Deutsch-Wagram, and the Austrian army was brought to withdraw.',
-      consequence: 'The Austrian army left the field, and Napoleon’s French troops remained at Deutsch-Wagram.',
+      cause: "Napoleon brought his army back across the Danube onto the Marchfeld to fight the Austrians near Vienna after a failed crossing in May.",
+      what: "On 5 and 6 July 1809 the two great armies fought at Wagram, and the Austrian line was forced to give way.",
+      consequence: "The Austrians drew off in formed bodies. France had won the field, but peace did not come that night.",
     },
     secondary: {
-      cause: 'In the summer of 1809 Napoleon brought a French army across the country called the Marchfeld, meaning to fight the Austrian army gathered there. The ground of the meeting was the village of Deutsch-Wagram. This was a set battle between those hosts, not a raid on an outpost. The Austrian commander’s title is not printed in the same words on the two pages, so no opponent is named. The opening they share is Napoleon’s advance to that village.',
-      what: 'Both accounts include 5 July 1809 and 6 July 1809 in the fighting at Deutsch-Wagram. French troops under Napoleon pressed the Austrian army, and that army was driven to give up its line. One telling places the village northeast of a great city and styles the opposing general an archduke. The other calls a low escarpment the Wagram and sets it between Deutsch-Wagram and another village. The city and the second village are not required for the shared course, which is the fight at Deutsch-Wagram and the Austrian withdrawal.',
-      consequence: 'The Austrian army did not keep Deutsch-Wagram. Napoleon’s troops held the ground when the fighting ended. One page calls the day a French victory and prints a costly struggle. The other says the battle turned against the Austrian commander and that he ordered his corps away, after which contact was broken and the French remained, too spent to follow. Victory and a broken contact are not the same sentence, so the formal label is not fixed. The result both support is the Austrian withdrawal from Deutsch-Wagram on 6 July 1809, after two days of fighting.',
+      cause: "Determined not to repeat the May disaster on the river, Napoleon bridged the Danube with care, two solid bridges to Schneidergrund and on to Lobgrund, plus a lighter span for foot. Archduke Charles waited on the far side with the Hauptarmee.",
+      what: "On the evening of the first day Napoleon sent Bernadotte, Eugène, Oudinot and Davout in between Deutsch-Wagram and Markgrafneusiedl. At seven the batteries opened on the Russbach line. Baumersdorf burned, but Hardegg’s Jäger and the Erzherzog Karl volunteers held the flaming village.",
+      consequence: "Next day the Austrian corps each took a set road and kept their order, striking back when French horsemen and foot pressed them. Lasalle died in one of those rearguard fights. By night the armies had separated, and the French were too tired to follow. John arrived too late to matter.",
     },
     university: {
-      cause: 'Two narratives bring Napoleon, at the head of a French army, onto the open country of the Marchfeld in July 1809, against an Austrian army standing by the village of Deutsch-Wagram. They agree he directed the French side in person. They do not agree a style for the man opposite: one prints Archduke Charles and the other prints Charles. Those forms are not identical, so neither enters the cause. One also sets the village northeast of Vienna. The other sets an escarpment called the Wagram between Deutsch-Wagram and a second village, and it never uses the city as the place of the battle. City and escarpment stay out. What both support is Napoleon’s advance to Deutsch-Wagram against the Austrian army.',
-      what: 'The dated span both narratives print runs through 5 July 1809 and 6 July 1809. On those days the French army under Napoleon fought the Austrian army at Deutsch-Wagram and forced it from its line. One narrative pauses on a night crossing of the river before the first morning and on a costly close. The other follows corps, villages, and a square of infantry through the second afternoon, then a phased withdrawal. River crossing, square, and the afternoon hour are not in both, so they are omitted. No strength is adopted. The course they describe together is the two-day fight at Deutsch-Wagram and the Austrian retreat from that village.',
-      consequence: 'Each narrative ends with the Austrian army leaving the field and the French army still on it. They do not use one word for that end. One calls the whole a French victory, costly to the winner. The other says the battle had turned against the Austrian command, that a withdrawal was ordered, and that by nightfall the armies were no longer in contact, the French being too exhausted to pursue. Cost, nightfall, and pursuit are not a shared sentence, so they are dropped. The consequence kept is Napoleon’s hold on Deutsch-Wagram after the Austrian withdrawal of 6 July 1809.',
+      cause: "Wagram belongs to the War of the Fifth Coalition and to the operational lesson of Aspern-Essling. Ian Castle stresses that the second Danube crossing was engineered, not improvised: paired bridges to Schneidergrund and Lobgrund, and a smaller infantry bridge, so that a repeat of the May rupture would be harder. Napoleon’s Army of Germany, with Bavarian, Saxon, Italian, Baden and Hessian contingents, faced Charles’s Hauptarmee north-east of Vienna. Gill’s counts, above 170,000 with nearly six hundred guns against about 136,000 with roughly four hundred, make this a mass battle by any earlier European standard. Castle’s judgement that it was the largest engagement yet fought is a claim about scale, not about cleanliness of victory.",
+      what: "The first evening’s wedge, Bernadotte, Eugène, Oudinot and Davout between Deutsch-Wagram and Markgrafneusiedl, opened with a bombardment at seven that set Baumersdorf alight. Hardegg’s 8th Jäger and a battalion of the Erzherzog Karl volunteers stayed in the burning streets, so the Russbach position did not collapse at the first blow. The second day is the decision: French attacks failed to scatter an army that assigned each corps its own retirement road and answered pressure with local counter-attacks. Lasalle’s death in one such action is the cavalry loss that sticks in the narrative. Contact broke at nightfall. John’s horse, reaching towards Ober Siebenbrunn after five and panicking tired men at Glinzendorf, came when the issue was already settled.",
+      consequence: "A French victory on the Marchfeld did not dissolve the coalition that afternoon. Charles left a disciplined army, not a mob, and the political end waited for the Armistice of Znaim. Loss tables of roughly thirty-five thousand on the French side and nearly thirty-nine thousand on the Austrian, guns included in the low twenties each, show a mutual battering rather than a cheap triumph. Exhaustion, not a vigorous pursuit, closed the field: the French camp was spread wide and too spent to keep contact. Wagram restored Napoleon’s initiative in Germany after Aspern, at a human cost that made the win look as heavy as the stake.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Wagram', publisher: 'Wikipedia' },
-    { url: 'https://www.napoleon.org/en/history-of-the-two-empires/articles/the-battle-of-wagram/', publisher: 'Fondation Napoléon' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Wagram",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.napoleon.org/en/history-of-the-two-empires/articles/the-battle-of-wagram/",
+      publisher: "Fondation Napoléon",
+    },
   ],
+  story: {
+    cause: "The emperor marched his columns across a wide plain. Rivals waited there.",
+    what: "Two hot days of cannon and musket followed. The rivals gave ground.",
+    consequence: "The rivals quit the plain. The emperor’s columns kept the ground.",
+  },
 };
 
 export const newOrleans1815: EraEvent = {
@@ -3287,29 +3761,40 @@ export const newOrleans1815: EraEvent = {
   fronts: ['americas'],
   countries: ['United States', 'Britain'],
   figures: ['andrew_jackson', 'edward_pakenham'],
-  note: 'One page calls the ground the current suburb of Chalmette and places it roughly five miles southeast of the French Quarter. The other calls it Chalmette Plantation, about five miles southeast of New Orleans. The miles and the French Quarter are not the same wording, so the battle uses Chalmette, southeast of New Orleans. One page dates Sir Edward Pakenham’s death to 8 January 1815. The other says he was carried from the field and later died of his wounds. The calendar day of the death is not in both. One page says Andrew Jackson left Mobile for the city in November. The other does not, so that journey is not drawn. Strengths are not repeated.',
+  note: "Wikipedia places the action on 8 January 1815 in today’s suburb of Chalmette, about five miles southeast of the French Quarter, and names Major General Sir Edward Pakenham against Brevet Major General Andrew Jackson. It calls the result an American victory and records a British withdrawal from Louisiana. The American Battlefield Trust calls the ground Chalmette Plantation, on the east bank of the Mississippi, dates it 8 January 1815, and describes a forward attack against mud and cotton-bale earthworks. Its battle facts give 5,700 Americans and 8,000 British, with losses of 71 and 2,034. Wikipedia’s roll totals British losses at 2,037.",
   mapNote: 'Chalmette, southeast of New Orleans, where Andrew Jackson’s United States army defeated Sir Edward Pakenham’s British army on 8 January 1815.',
   levels: {
     primary: {
-      cause: 'Andrew Jackson led a United States army at Chalmette, southeast of New Orleans, against Sir Edward Pakenham’s British army.',
-      what: 'On 8 January 1815 Jackson’s troops defeated Pakenham’s British army at Chalmette.',
-      consequence: 'The British attack at Chalmette failed, and Jackson’s United States army held the ground.',
+      cause: "Britain spent the closing months of the War of 1812 trying to seize the Mississippi port. A redcoat column came ashore in Louisiana and marched on the city that guarded the river.",
+      what: "On 8 January 1815 soldiers behind a low rampart broke the morning attack with heavy fire. The attackers fell back from the plantation ground and left the field to the defenders.",
+      consequence: "The port stayed in American hands. News of the repulse made the commanding general a national hero, and the redcoats soon sailed away from Louisiana without the city they had come to seize.",
     },
     secondary: {
-      cause: 'A British army had been sent against New Orleans, and Sir Edward Pakenham held command of it when the assault was launched. Andrew Jackson had drawn up a United States army at Chalmette, southeast of the city, on ground chosen before the attack. The meeting was a set assault on that position, not a skirmish that a patrol found on the road. No roll of soldiers is copied here.',
-      what: 'The date both pages give is 8 January 1815. At Chalmette the United States troops under Jackson met Pakenham’s assault and defeated it. One account calls the ground a suburb and measures it from the old quarter of the city. The other calls it a plantation and measures it from the city itself. Suburb, plantation, and those measures are not one line, so the place kept is Chalmette, southeast of New Orleans. The day’s work is Jackson’s defeat of the British army.',
-      consequence: 'Pakenham’s attack did not carry Chalmette, and the United States army remained. Pakenham himself was wounded and died of the wounds. One page dates that death to the battle day. The other says he was taken from the field and died later. The day of the death is therefore not fixed. No shared toll of the fallen is given. The result both support is the defeat of the British army at Chalmette on 8 January 1815.',
+      cause: "Major General Sir Edward Pakenham brought the Gulf expedition to its climax after operations that had opened in September 1814. London hoped to gain New Orleans, West Florida, and perhaps the wider Louisiana Territory. Brevet Major General Andrew Jackson posted regulars, militia, and local fighters on the east bank, about five miles from the French Quarter, in today’s suburb of Chalmette.",
+      what: "At first light Pakenham sent formed infantry against Jackson’s parapet of mud and cotton bales. Musketry and cannon shredded those columns. The forward gamble failed, and British dead and wounded far outnumbered the small American tally on the plantation line.",
+      consequence: "Chalmette remained Jackson’s. The Gulf campaign changed nothing about who held the river mouth, yet the engagement became the war’s most famous land success for the United States and lifted Jackson to fame.",
     },
     university: {
-      cause: 'Two narratives place Sir Edward Pakenham over the British troops who attacked towards New Orleans, and Andrew Jackson over the United States troops who waited at Chalmette, southeast of the city. They agree the position was a prepared line, not a meeting found by chance. They do not agree a further name for that ground: one says a suburb and the other a plantation. They do not agree the landmark from which a distance to the city is taken. Those labels stay out. A coastal town Jackson had left before the battle is told on one side only and is omitted. What both support is his stand at Chalmette against Pakenham’s army.',
-      what: 'The shared calendar day is 8 January 1815. United States troops under Jackson received the British assault at Chalmette and broke it. One narrative calls that assault poorly executed. The other calls the British move a forward attack against earthworks and does not use the same words for the failure. Those descriptions are not one scene, so they stay out. No strength is adopted. The course they describe together is the defeat of Pakenham’s army at Chalmette that day.',
-      consequence: 'Each narrative makes the day an American success that stopped the British army short of New Orleans. They also agree that Sir Edward Pakenham did not survive the wounds he received there. They do not agree when he died. One dates the death to 8 January. The other says he was carried off and died afterwards. Afterwards and the battle day are not one claim, so the death is kept and its date is not. Loss tables are far apart and are omitted. The consequence kept is Jackson’s defeat of the British army at Chalmette on 8 January 1815, and Pakenham’s death from the wounds of that fight.',
+      cause: "The five-month Gulf operation that closed at Chalmette was a maritime bid aimed at the river mouth rather than the Canadian frontier. Narratives that begin at the First Battle of Fort Bowyer treat the January clash as the peak, after Lake Borgne and the night fight at Villeré Plantation. Jean Hyacinthe de Laclotte, a Louisiana militiaman, later painted the ditch and parapet from sketches made on the spot, a creole eyewitness image that later prints still copy. Beside Jackson stood naval officer Daniel Patterson, the Choctaw leader Pushmataha, and the Barataria privateer Jean Lafitte, a coalition often flattened into a single commander’s legend.",
+      what: "Pakenham’s columns advanced over open ground into a prepared position, a frontal gamble against men already dug in. Loss tables sit close together without matching. One roll totals the American side at 71 and the British side at 2,037. A second battle roll gives 71 and 2,034. Neither shift alters the scale. Memory of the morning also runs through Laclotte’s canvas, made by a militiaman who had been present, rather than through a headquarters dispatch alone.",
+      consequence: "Territory did not change hands. The published result is status quo ante bellum, followed by a British withdrawal from Louisiana. Reputation moved further than the boundary. The United States could claim its greatest land success of that war, and Jackson’s name became a national possession. Strengths printed beside the loss rolls, about 5,700 Americans facing roughly 8,000 British, show a defender’s fight, not a meeting of equal hosts in the open.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_New_Orleans', publisher: 'Wikipedia' },
-    { url: 'https://www.battlefields.org/learn/war-1812/battles/new-orleans', publisher: 'American Battlefield Trust' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_New_Orleans",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.battlefields.org/learn/war-1812/battles/new-orleans",
+      publisher: "American Battlefield Trust",
+    },
   ],
+  story: {
+    cause: "A commander lined his soldiers before a red-coat host.",
+    what: "Dawn brought a frontal rush. The soldiers stopped it, and the rush collapsed.",
+    consequence: "The red-coat host gained nothing. The soldiers kept their place.",
+  },
 };
 
 export const andrewJackson: EraFigure = {
@@ -3361,7 +3846,10 @@ export const copenhagen1801Place: EraLine = {
     { name: 'Sound', lat: 55.8344054, lng: 12.6810138 },
     { name: 'Copenhagen', lat: 55.6867243, lng: 12.5700724 },
   ],
-  sources: copenhagen1801.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Copenhagen_(1801)', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/napoleonic-wars/battle-of-copenhagen/', publisher: 'British Battles' },
+  ],
 };
 
 export const copenhagen1801Links: EraLink[] = [
@@ -3382,7 +3870,10 @@ export const wagram1809Place: EraLine = {
     { name: 'Deutsch-Wagram', lat: 48.2959872, lng: 16.5568452 },
     { name: 'Markgrafneusiedl', lat: 48.2666667, lng: 16.6333333 },
   ],
-  sources: wagram1809.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Wagram', publisher: 'Wikipedia' },
+    { url: 'https://www.napoleon.org/en/history-of-the-two-empires/articles/the-battle-of-wagram/', publisher: 'Fondation Napoléon' },
+  ],
 };
 
 export const wagram1809Links: EraLink[] = [
@@ -3399,7 +3890,10 @@ export const newOrleans1815Place: EraLine = {
   mover: 'United States',
   summary: 'On 8 January 1815 Andrew Jackson’s United States army defeated Sir Edward Pakenham’s British army at Chalmette, southeast of New Orleans.',
   waypoints: [{ name: 'Chalmette', lat: 29.9427892, lng: -89.9629372 }],
-  sources: newOrleans1815.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_New_Orleans', publisher: 'Wikipedia' },
+    { url: 'https://www.battlefields.org/learn/war-1812/battles/new-orleans', publisher: 'American Battlefield Trust' },
+  ],
 };
 
 export const newOrleans1815Links: EraLink[] = [
@@ -3415,29 +3909,40 @@ export const corunna1809: EraEvent = {
   fronts: ['iberia'],
   countries: ['Britain', 'France'],
   figures: ['john_moore', 'soult'],
-  note: 'One page styles the British commander Lieutenant-General Sir John Moore and the French commander Marshal of the Empire Jean de Dieu Soult. The other styles them Major-General Sir John Moore and Marshal Soult. Those ranks and the personal name are not printed alike, so the battle keeps Sir John Moore and Marshal Soult. One page calls the day a defensive victory. The other says the battle ensured the army’s escape and does not print victory. Strengths are not repeated.',
+  note: "Oman put the French above 20,000. Fortescue, following Balagny, preferred about 16,000. British infantry is 15,000 in Fortescue, 14,800 in Oman and 14,500 in Hamilton, against a return of 35,000 once Baird’s corps is included. Moore was killed. Baird was wounded. Chandler and Fortescue give about 800 to 900 British dead or wounded. Esdaile suggests under 2,000 for both sides together. Nearly 2,000 cavalry horses and as many as 4,000 artillery and train horses were slaughtered. Campaign losses from October 1808 to January 1809 may run from 4,500 to 9,000. Napoleon left the pursuit to Soult.",
   mapNote: 'Elviña, by the Galician port of Corunna, where Marshal Soult’s French corps attacked Sir John Moore’s British army on 16 January 1809.',
   levels: {
     primary: {
-      cause: 'Sir John Moore commanded the British army at Corunna, in Galicia, when Marshal Soult brought a French corps against it.',
-      what: 'On 16 January 1809 the fighting was at Elviña, and Sir John Moore died in the battle.',
-      consequence: 'After the battle at Elviña the British army left Corunna by sea, and the general was dead.',
+      cause: "Sir John Moore’s retreating British army reached Corunna in Galicia, and Marshal Soult came up to stop it escaping by sea.",
+      what: "On 16 January 1809 the armies fought at Elviña. Moore was mortally wounded as his men held the French off.",
+      consequence: "The army got away on the ships. Moore died knowing the escape had succeeded.",
     },
     secondary: {
-      cause: 'During the Peninsular War a British army under Sir John Moore retreated to Corunna in Galicia, and Marshal Soult followed with a French corps. The collision was the set battle that closed that retreat, not a patrol met by chance on an inland road. One account gives the French leader a personal name and a longer title. The other stops at Marshal Soult. Those styles are left out. Printed strengths are not the same, so no strength is copied into this opening.',
-      what: 'Both accounts date the action 16 January 1809 and set the fighting at Elviña, a second name each page also gives the battle. Soult’s corps attacked the British line, and Moore died in the course of the fight. One telling calls the wound mortal and says he heard, before he died, that the line had held. The other says he was killed at the moment of success. The hour and the word success are not shared, so only the death is kept.',
-      consequence: 'Transports took the surviving British troops off from Corunna once the fighting ended. One narrative calls that end a defensive success which saved the army at the price of its commander. The other says the action let the army escape from Spain and that the ships afterwards sailed. Success and a completed voyage to a named country are not one claim. The result they support is the departure by sea, together with the death of Sir John Moore.',
+      cause: "Moore had stayed too long within reach of a superior pursuit. Napoleon turned back and left Soult to press the chase to the north-west corner of Galicia, where the Royal Navy was to take the troops off. Winter, hunger and a broken retreat filled the road to the port.",
+      what: "Soult’s infantry, Mermet’s men among them, drove the outposts from Elviña and tried to roll up the heights and cut the harbour road. Moore was at the head of the fight and fell mortally hurt. Baird, his second, was also badly wounded and left the field. The line still held.",
+      consequence: "Embarkation went ahead after the repulse. French officers felt cheated of a captured army. British rank and file took the stand as proof they could fight, and confidence returned even as the general was buried. The campaign’s wreckage was the march, not this last afternoon.",
     },
     university: {
-      cause: 'Two narratives open this Peninsular campaign with Sir John Moore’s British army already fallen back on Corunna in Galicia, and with Marshal Soult’s French corps coming up to attack it. They agree the meeting was a chosen battle at the end of a retreat, not a roadside accident. They do not agree the British rank, one printing lieutenant-general and the other major-general, and they do not agree how far to spell the French title. A list of earlier halts is not the same itinerary on the two sides, so no road is taken from those towns. What both support is Moore’s command at Corunna and Soult’s attack upon that army.',
-      what: 'The calendar day both narratives print is 16 January 1809. Fighting concentrated at Elviña, and the British commander died there while the armies were still fighting. One account walks through a mortal wound, a last order about the village, and news that the French had been held until night. The other records the death at the moment the escape was secured, and it uses Elviña as the battle’s other name rather than narrating the same last order. Night, the last order, and the moment are not merged. No count of guns is adopted. The course held in common is Soult’s attack at Elviña and the death of Sir John Moore.',
-      consequence: 'Each narrative leaves the British army able to quit Corunna by water, and leaves Sir John Moore dead from that battle. They part company on the label. One historian’s sentence, quoted on one page, calls the fight a defensive victory that redeemed the retreat. The other page’s own summary says the battle ensured the escape and does not choose the word victory. A later judgement that neither side gained a great victory appears on one page only. Because those verdicts diverge, none is stated as the close. The consequence kept is the army’s departure by sea from Corunna and Moore’s death on 16 January 1809.',
+      cause: "Corunna, or Elviña, is the battle that closed Moore’s Spanish campaign and the argument about whether he had waited too long in the interior. Once Napoleon abandoned the pursuit and handed it to Soult, the operational problem was a race to the Galician harbour in winter. Fortescue, Oman and Hamilton do not agree on the infantry present, and Oman’s French total sits well above the figure Fortescue preferred from Balagny. A return that folds Baird’s corps into a single thirty-odd thousand is a different way of counting the same retreat. The disagreement is large enough that no one parade strength should be taught as exact.",
+      what: "On 16 January Soult tried to seize the western end of the position and cut the bulk of the army from the port. Mermet’s columns carried Elviña and pushed for the heights. Dragoons struggled over walls and broken ground. Moore lived long enough to hear that the attack had failed, which is why the afternoon is remembered as death at the moment of success. Esdaile’s low combined loss and Fortescue’s judgement that the two bills were about equal both resist the later habit of turning the fight into a slaughter. The killing of cavalry and artillery horses, which could not be shipped, belongs to the evacuation’s logistics rather than to the musketry on the ridge.",
+      consequence: "The embarkation saved the field army and surrendered the magazine of the town, a trade Napier’s and Oman’s readers have weighed differently from the simple claim of a successful escape. Sick men were left, transports were lost, and the retreat’s wider toll from October to January remains a wide range rather than a settled figure. Politically the battle restored self-respect after a march that had looked like ruin, while Soult was denied the prisoners a pursuit is supposed to yield. Moore’s death fixed the day in British memory more firmly than the tactical geometry. The Peninsular commitment survived because the regiments, not the commander, came home.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Corunna', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/napoleonic-wars/battle-of-corunna/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Corunna",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/napoleonic-wars/battle-of-corunna/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "Tired red-coats reached a harbour. An enemy column was close behind them.",
+    what: "Shots rang on a ridge. The red-coat chief fell while his men still stood.",
+    consequence: "Ships carried the survivors away. Their fallen chief stayed on shore.",
+  },
 };
 
 export const johnMoore: EraFigure = {
@@ -3485,29 +3990,40 @@ export const albuera1811: EraEvent = {
   fronts: ['iberia'],
   countries: ['Britain', 'Portugal', 'Spain', 'France'],
   figures: ['beresford', 'soult'],
-  note: 'One page styles the allied commander General Sir William Beresford and calls the result inconclusive. The other styles him Marshal Beresford and calls the day a victory. The rank and that label are not the same, so the battle uses Beresford and does not call the day a victory or a draw. One page names General Joaquín Blake. The other names General Blake. The personal name is not in both, so no Spanish commander is named above. One page dates the French withdrawal to 18 May. The other does not. Strengths are not repeated.',
+  note: "Esdaile calls Albuera a bloody stalemate, and the formal result is inconclusive. French strength is given as 24,260 and allied strength as 35,284. French casualties run from 5,935 to 7,900. Beresford reported about 2,000 dead and 900 to 1,000 prisoners. Gazan’s intercepted dispatch spoke of some 4,000 wounded. Allied killed or wounded are 5,916 to 7,000, Napier giving 7,000, with about 1,000 captured. Blake is Joaquín in one spelling and Joachim in another. The battle was fought south-east of Badajoz while Beresford besieged the city and Wellington faced Masséna at Fuentes de Oñoro.",
   mapNote: 'The village of Albuera, near Badajoz, where Beresford’s British, Portuguese, and Spanish army fought Marshal Soult’s French army on 16 May 1811.',
   levels: {
     primary: {
-      cause: 'Beresford led British, Portuguese, and Spanish troops at the village of Albuera, near Badajoz, against Marshal Soult’s French army.',
-      what: 'On 16 May 1811 those armies fought at Albuera during the Peninsular War.',
-      consequence: 'Soult withdrew after the battle and did not relieve the siege of Badajoz.',
+      cause: "While Badajoz was besieged, Marshal Soult marched to help the French garrison, and Beresford met him at the village of Albuera with British, Portuguese and Spanish troops.",
+      what: "On 16 May 1811 the armies fought a close, bloody action near the Portuguese border.",
+      consequence: "Neither side won a clean finish. Soult did not break through to free Badajoz that day.",
     },
     secondary: {
-      cause: 'In the Peninsular War Marshal Soult brought a French army toward Badajoz, which a mixed allied force was trying to recover. Beresford commanded the British, Portuguese, and Spanish troops who met him at the village of Albuera. One page styles that commander a general and prints a personal name. The other styles him a marshal and uses the surname alone. The rank is not fixed. The opening they share is that stand against Soult.',
-      what: 'The day both pages give is 16 May 1811. At the village of Albuera the troops under Beresford fought Soult’s army. One account calls the field inconclusive and mentions a Spanish general by a personal name. The other calls the day a victory for the three allied contingents and names that Spaniard only by a surname. Those labels and that personal name are omitted. The course both describe is the battle at the village.',
-      consequence: 'Soult’s army drew off and Badajoz was not relieved by him. Beresford’s troops were still before Badajoz after the fighting. One page dates the French departure to 18 May and says the allies were too worn to pursue. The other sends Soult away to a different city and dates a later raising of the siege to June. Those days and that city are not shared. The result they support is the failed relief and Soult’s withdrawal.',
+      cause: "Wellington was busy with Masséna on the frontier by Ciudad Rodrigo, the fighting that became Fuentes de Oñoro. In the south, Beresford besieged Badajoz in uneasy partnership with Blake, who nominally accepted him as the senior allied general.",
+      what: "Soult, with Girard, struck the allied line on 16 May south-east of the fortress. Spanish divisions under Lardizabal, Ballasteros and Zayas stood in the order with British and Portuguese brigades, and Polish lancers got among the redcoats. Beresford himself was in the press of that cavalry fight.",
+      consequence: "The field was a slaughter more than a manoeuvre. Esdaile’s phrase, a bloody stalemate, fits a day that stopped a relief without crowning a victor. Badajoz remained in French hands for the time. The siege, not a parade through the breach, was still the unfinished task.",
     },
     university: {
-      cause: 'Two narratives set Beresford over a body of British, Portuguese, and Spanish soldiers in the Peninsular War, and Marshal Soult over the French army that marched to relieve Badajoz. They agree the armies met at the village of Albuera, near Badajoz. They do not agree a rank for Beresford, one printing general and a personal name, the other printing marshal and the surname. A Spanish colleague is named in full on one page and by surname on the other, so he is not given a place in the cause. What both support is Beresford’s decision to fight Soult at that village rather than let the relief pass unfought.',
-      what: 'Both narratives date the engagement 16 May 1811 and put it at the village of Albuera, near Badajoz. The allied contingents under Beresford and the French army under Soult fought there. One narrative pauses on a flank march, a thin Spanish line, and heavy loss in particular brigades. The other summarises a hard fight and does not repeat that sequence of brigades. Flank, brigades, and the thin line are therefore omitted. No strength is adopted. The course they describe together is the battle at Albuera on that May day.',
-      consequence: 'Each narrative ends with Soult leaving and with Badajoz still unrelieved by his march. They do not share a word for the day. One prints an inconclusive result and a withdrawal on 18 May, after which the allies were too battered to chase and yet could resume the investment. The other treats the day as a victory, says Soult abandoned the attempt, and dates the raising of the siege to a June day when other French forces drew near. Inconclusive, victory, 18 May, and June are not one close, so they are dropped. The consequence kept is Soult’s withdrawal and his failure to relieve Badajoz.',
+      cause: "Albuera belongs to the divided Peninsular spring of 1811: Wellington containing Masséna in the centre while Beresford, with Blake’s Spaniards, tried to take Badajoz before Soult could save it. Blake’s acceptance of Beresford as overall commander was nominal, and the alliance on the Guadiana was already strained by pride and by different military habits. Soult’s approach forced a battle the besiegers had not wanted in the open. Calling Beresford marshal or general is a styling quarrel. The command problem was real either way: a mixed army of British, Portuguese, King’s German Legion and Spanish divisions had to fight a formed French corps with Polish cavalry on ground south-east of the fortress.",
+      what: "The action of 16 May is famous for close-order butchery rather than for a clever turning movement that decided a campaign. Compiled strengths, about 24,260 French against 35,284 allies, suggest an allied advantage that the casualty lists then swallow: French loss somewhere between roughly six and eight thousand, allied killed and wounded in a similar band, Napier’s round seven thousand among them, plus a thousand prisoners. Beresford’s own report, about two thousand dead and nine hundred to a thousand prisoners, with Gazan’s intercepted talk of some four thousand wounded, is the contemporary French bill and it is not identical with later totals. Zayas, Lardizabal and Ballasteros gave the Spanish infantry its shape. The Polish lancers’ ride into British battalions is the tactical image that dominates memory, including the moment Beresford seized a lancer.",
+      consequence: "Esdaile’s bloody stalemate, and the inconclusive formal result, are more honest than a victory roll-call. Soult did not march into Badajoz, and Beresford did not destroy Soult. The siege remained, politically awkward and militarily unfinished, until a later year. Loss ratios this high, for no territorial decision, shaped Wellington’s later caution about Beresford’s independent command and shaped British memory of the battle as courage without elegance. Albuera saved the blockade for a time. It did not deliver the fortress, and it cost as much as many clearer successes.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Albuera', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-albuera/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Albuera",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/peninsular-war/battle-of-albuera/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A mixed force of three nations stood by a hamlet. An enemy host approached.",
+    what: "The clash was long and bloody. Neither side swept the other away.",
+    consequence: "The enemy host turned aside. The city under blockade was not freed.",
+  },
 };
 
 export const beresford: EraFigure = {
@@ -3537,29 +4053,40 @@ export const bussaco1810: EraEvent = {
   fronts: ['iberia'],
   countries: ['Britain', 'Portugal', 'France'],
   figures: ['duke_of_wellington', 'andre_massena'],
-  note: 'One page spells the place Buçaco and Bussaco, and the French commander André Masséna. The other spells the place Busaco and the commander André Massena. The battle uses Bussaco and Massena, and does not treat the accent or the single s as a second man or a second ridge. One page says Wellington was forced off after his flank was turned. The other calls the day his victory and says the retreat to the Lines went on at once. The forcing and the victory are not the same sentence, so the card keeps the failed French attacks and the withdrawal. Strengths are not repeated.',
+  note: "The ridge is spelled Bussaco, Buçaco and Busaco, and the marshal Masséna or Massena. Bodart and Clodfelter give the allies 32,000 to 35,765 and the French 45,774 to 58,000. Allied losses are 1,252 to 1,356. French losses are 2,456 to 4,500. Ney and Reynier led the attacks under Masséna. Wellington left the ridge when his left could be turned, entered the Lines of Torres Vedras, and watched Masséna starve until 6 March 1811. The Army of Portugal retired into Spain in ruins and did not invade again.",
   mapNote: 'Bussaco in Portugal, where Wellington’s British and Portuguese army defeated André Massena’s French attacks on 27 September 1810, and the road on toward the Lines of Torres Vedras.',
   levels: {
     primary: {
-      cause: 'Wellington placed a British and Portuguese army at Bussaco, in Portugal, against Marshal André Massena’s French army.',
-      what: 'On 27 September 1810 Wellington’s army defeated Massena’s French attacks at Bussaco.',
-      consequence: 'After that fight the British and Portuguese army withdrew to the Lines of Torres Vedras.',
+      cause: "Marshal Masséna invaded Portugal, and Wellington placed his British and Portuguese army on the ridge at Bussaco to slow that march on Lisbon.",
+      what: "On 27 September 1810 French attacks up the ridge were beaten back down the slope.",
+      consequence: "Wellington then slipped away into the Lines of Torres Vedras, and Masséna could not break them.",
     },
     secondary: {
-      cause: 'In the Peninsular War Wellington had drawn a British and Portuguese army onto the high ground at Bussaco, in Portugal, to meet a French invasion under Marshal André Massena. The position was a chosen stand on a ridge, not a meeting found by a foraging party. One page spells the ridge and the marshal with marks the other page does not use. The opening they share is Wellington’s stand against that French army.',
-      what: 'Both accounts include 27 September 1810. At Bussaco the French attacks failed, and Wellington’s army beat them off. One telling counts several assaults up a reverse slope and names subordinate French officers who led them. The other says every attack on the ridge failed and calls the day Wellington’s victory. The slope, the subordinates, and the word victory are not required for the shared course, which is the defeat of Massena’s attacks.',
-      consequence: 'Massena did not break the allied line, and Wellington’s army then left the ridge for the Lines of Torres Vedras. One page says the position was afterwards outflanked, so the withdrawal was forced. The other says the retreat toward Lisbon and those Lines continued as soon as the battle ended, the holding action having done its work. Forced and planned are not one motive. The result they support is the failed attack and the move on to Torres Vedras.',
+      cause: "Masséna’s Army of Portugal, Ney and Reynier among its commanders, was pushing through western central Portugal towards Lisbon. Wellington chose the high ridge as a holding position while the earthworks nearer the capital were still the real refuge.",
+      what: "On 27 September allied infantry met the climbing columns and drove them back down the hill. Luís do Rego’s Portuguese fought in the same line as the British. The ridge held for the day. It was not a battlefield Wellington meant to die on.",
+      consequence: "When Masséna found he could pass the open flank, the allies marched into Lisbon behind Torres Vedras. The French, startled by those forts, would not go home at once. They hung on, hungry, until 6 March 1811, and reached Spain a ruined army. Portugal was not invaded again.",
     },
     university: {
-      cause: 'Two narratives bring Wellington, at the head of British and Portuguese troops, onto the ridge of Bussaco in Portugal in the Peninsular War, opposite a French army commanded by Marshal André Massena. They agree he chose that ground and that Massena’s men attacked it. They do not agree the spelling of the ridge or of the marshal’s surname, one page using an accent and a Portuguese form, the other a plainer English form. Subordinate French names appear on one side in the order of the assaults and are not the cause. What both support is Wellington’s decision to fight Massena at Bussaco.',
-      what: 'The shared calendar day is 27 September 1810. French troops attacked the allied line and were defeated. One narrative sets the defenders on a reverse slope, where guns could not easily reach them, and follows two French corps up the hill. The other summarises failed attacks along the ridge and does not print that slope. Corps, slope, and the number of assaults are omitted. No strength is adopted. The course they describe together is Wellington’s defeat of Massena’s attacks at Bussaco on that September day.',
-      consequence: 'Each narrative moves the British and Portuguese army from Bussaco to the Lines of Torres Vedras after the fighting. They do not agree why the move came when it did. One says Massena later outflanked the ridge and that Wellington was forced to withdraw. The other calls Busaco a victory and says the army continued a retreat already aimed at Lisbon and the Lines. Outflanked, forced, and victory are not a shared sentence, so the motive is not fixed. The consequence kept is the failure of the French attacks and the withdrawal to Torres Vedras.',
+      cause: "Bussaco is best read as a delaying battle inside a fortified strategy, not as an attempt to annihilate Masséna in the open. Wellington’s Anglo-Portuguese army, Portuguese regiments under officers such as Luís do Rego included, occupied a western ridge while the Lines of Torres Vedras matured nearer Lisbon. Ney and Reynier supplied the assaulting corps. Bodart’s and Clodfelter’s bands, allies somewhere in the low-to-mid thirties of thousands and French somewhere between the mid-forties and the high fifties, are too wide for a single schoolbook strength. The political object was to keep a French army outside the capital until starvation and earthworks did the work musketry could not finish in an afternoon.",
+      what: "The tactical episode on 27 September is a failed uphill attack. Columns climbed into British and Portuguese fire and were driven down again, with allied killed and wounded a little above twelve hundred in the compiled returns and French loss somewhere between roughly two and a half thousand and four and a half thousand. Those spans reflect different compilers, not two battles. Holding the crest did not trap the invader. Once it was plain that Masséna could march around the left, the ridge lost its value and the retreat resumed. A victorious day and a voluntary abandonment are compatible if the ridge was only a stage.",
+      consequence: "The operational sequel is the surprise of Torres Vedras. Masséna would neither storm works he had not expected nor admit the invasion had failed, and his army remained in front of Lisbon until 6 March 1811, when hunger forced the Army of Portugal to retire. It reached Spain ruined, and the French did not invade Portugal again. Bussaco’s reputation as a holding victory depends on that later ruin. Without the Lines, a flank march would have made the ridge a pause. With them, the pause became the hinge of the 1810 defence of Portugal.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Bussaco', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-busaco/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Bussaco",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/peninsular-war/battle-of-busaco/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A ridge held red-coats and local partners. A huge enemy host climbed toward them.",
+    what: "The climbers were thrown downhill. The ridge stayed with the defenders.",
+    consequence: "Later the defenders slipped back toward prepared walls near the capital.",
+  },
 };
 
 export const andreMassena: EraFigure = {
@@ -3589,7 +4116,10 @@ export const corunna1809Place: EraLine = {
   mover: 'Britain',
   summary: 'On 16 January 1809 Marshal Soult’s French corps attacked Sir John Moore’s British army at Elviña, by Corunna, and Moore died in the battle.',
   waypoints: [{ name: 'Elviña', lat: 43.3343975, lng: -8.4040300 }],
-  sources: corunna1809.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Corunna', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/napoleonic-wars/battle-of-corunna/', publisher: 'British Battles' },
+  ],
 };
 
 export const corunna1809Links: EraLink[] = [
@@ -3609,7 +4139,10 @@ export const albuera1811Place: EraLine = {
     { name: 'Badajoz', lat: 38.8781870, lng: -6.9701115 },
     { name: 'Albuera', lat: 38.7172388, lng: -6.8239901 },
   ],
-  sources: albuera1811.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Albuera', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-albuera/', publisher: 'British Battles' },
+  ],
 };
 
 export const albuera1811Links: EraLink[] = [
@@ -3629,7 +4162,10 @@ export const bussacoTorresVedras1810: EraLine = {
     { name: 'Bussaco', lat: 40.3782691, lng: -8.3570931 },
     { name: 'Torres Vedras', lat: 39.0930856, lng: -9.2607410 },
   ],
-  sources: bussaco1810.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Bussaco', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-busaco/', publisher: 'British Battles' },
+  ],
 };
 
 export const bussaco1810Links: EraLink[] = [
@@ -3646,29 +4182,40 @@ export const vimeiro1808: EraEvent = {
   fronts: ['iberia'],
   countries: ['Britain', 'Portugal', 'France'],
   figures: ['duke_of_wellington', 'junot'],
-  note: 'One page styles the French commander Major-General Jean-Andoche Junot. The other styles him Marshal Junot. The rank and the personal name are not printed alike, so the battle keeps Junot. One page sends the beaten army towards Torres Vedras and says no pursuit followed. The other does not print that retirement or that missing pursuit. Strengths are not repeated.',
+  note: "Fletcher and Bodart give French strength as 13,000 to 14,000 with 23 or 24 guns, and the allies as 17,000 to 20,500 with 18 or 19 guns. The regimental figures are 500 allied cavalry, 20,000 infantry and 18 guns, against 23 French guns. Compiled losses run to 370–450 French killed and 1,630–1,710 wounded, with 13 guns lost, and 135 allied killed, 593 wounded and 51 missing. Dalrymple and Burrard granted repatriation on British ships, loot included. The enquiry cleared Wellesley. Moore then held the command in Spain.",
   mapNote: 'The village of Vimeiro in Portugal, where Sir Arthur Wellesley’s British and Portuguese army defeated Junot’s French army on 21 August 1808.',
   levels: {
     primary: {
-      cause: 'During the Peninsular War Sir Arthur Wellesley commanded British and Portuguese troops at Vimeiro, in Portugal, against Junot’s French army.',
-      what: 'On 21 August 1808 Wellesley’s army defeated Junot’s French attack at the village of Vimeiro.',
-      consequence: 'The French attack failed, and Junot’s army was beaten at Vimeiro in Portugal.',
+      cause: "Marshal Junot brought his French army of occupation against Sir Arthur Wellesley’s British and Portuguese troops near the village of Vimeiro.",
+      what: "On 21 August 1808 the French attacks failed, and Wellesley won his first major victory of the Peninsular War.",
+      consequence: "Junot asked to take his beaten army home on British ships, and the senior generals agreed.",
     },
     secondary: {
-      cause: 'A British and Portuguese force under Sir Arthur Wellesley had taken post at the village of Vimeiro to meet the French army which Junot still kept in Portugal. The collision was a prepared fight on the road towards Lisbon, not a chance encounter of foraging parties. One telling calls that French leader a major-general and gives him a personal name. The other calls him a marshal and uses the surname alone. Rank and the personal name are omitted. What the accounts share is Wellesley’s stand against Junot.',
-      what: 'Both accounts set the fighting on 21 August 1808 at Vimeiro. Wellesley’s men drove off the assault. One page follows separate columns, a move around the flank, and a tally of cannon lost. The other sums up attacks on the hills and names the day a victory for the British and Portuguese. Columns, the flank, and those tallies are not copied. The course they describe together is the repulse of Junot’s assault.',
-      consequence: 'Junot did not take the position, and his soldiers were thrown back. One page has him retire towards Torres Vedras, and says senior officers who had just arrived refused a chase. The other records the French defeat and does not print that town or that refusal. The retirement and the missing chase stay out. The result kept is the failure of the attack at Vimeiro.',
+      cause: "Portland’s ministry had sent an expedition to support the Portuguese rising against the occupation. Wellesley landed at Oporto on 24 July, spoke with the Supreme Junta, and by late August stood in central Portugal with Junot marching to throw him back into the sea.",
+      what: "French columns struck the allied line on 21 August and were repulsed. Infantry and guns held the village and the ridges about it. Junot’s bid to smash the landing before help grew any larger had failed on the ground he chose.",
+      consequence: "The beaten marshal sought repatriation for his men, with the loot taken in Portugal loaded beside them. Dalrymple and Burrard, now senior to Wellesley, signed those terms. Outrage at home put all three officers before an enquiry, and Moore received the army in Spain.",
     },
     university: {
-      cause: 'Two narratives place Sir Arthur Wellesley, with British and Portuguese soldiers, at Vimeiro in Portugal in the Peninsular War, opposite a French army commanded by Junot. They agree he chose to fight there while moving on Lisbon. They do not agree a rank, one printing major-general with a personal name and the other printing marshal with the surname only. A list of brigades appears on one side and is not the cause. What both support is Wellesley’s decision to meet Junot at Vimeiro.',
-      what: 'The calendar day printed in each narrative is 21 August 1808. French troops attacked and were defeated. One narrative walks through a redeployment onto a ridge, grenadier reserves, and a break into the houses. The other summarises failed assaults along the high ground and does not repeat that sequence of reserves. Ridge, reserves, and houses are omitted. No count of men is adopted. The course held in common is Wellesley’s defeat of Junot’s attack on that August day.',
-      consequence: 'Each narrative leaves Junot’s army beaten at Vimeiro. They part company on the sequel. One sends the French back on Torres Vedras and explains that Sir Harry Burrard, then Sir Hew Dalrymple, stopped any pursuit. The other stops at the defeat and at a cartoon of the later convention, without narrating that road or those orders. Because the sequel is not the same, it is not stated. The consequence kept is the defeat of the French attack.',
+      cause: "Vimeiro sits at the junction of a military landing and a political bargain. The Portland government intervened to assist a Portuguese insurrection, and Lieutenant-General Sir Arthur Wellesley was the available commander until more senior men arrived. Junot, holding Lisbon after the 1807 invasion, had to strike the beachhead before British numbers and Portuguese levies made the occupation impossible. Fletcher’s and Bodart’s ranges for the two hosts overlap only roughly with the regimental count of twenty thousand allied infantry, five hundred cavalry and eighteen guns, so the order of battle remains a band, not a single parade state.",
+      what: "The fighting on 21 August was an attack that failed to break a defended village and its adjoining high ground. Allied musketry and artillery stopped the columns. Casualty tables in the compiled tradition run to several hundred French dead and well over a thousand wounded, with thirteen guns lost, against a smaller allied bill. Those figures are not laid out the same way in every return, and they should not be collapsed into one pretended exact total. What the day settled was local: the occupation army could not drive the expedition off its beachhead.",
+      consequence: "Operational success and political damage arrived together. Junot’s request for shipment to France, accepted by Dalrymple and Burrard, became the Convention of Cintra. Ships carried the French away, plunder included, and British opinion treated the bargain as a betrayal of the victory. The enquiry exonerated Wellesley and restored him to the Peninsular command, while Moore took the field army in the interval. Historians still separate the tactical repulse, which is clear, from the diplomacy that threw away its immediate fruits. A won battle did not yet free Portugal.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Vimeiro', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-vimeiro/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Vimeiro",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/peninsular-war/battle-of-vimeiro/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A seaside camp waited while an enemy general closed in.",
+    what: "Gunfire rolled across the dunes. The attackers could not break the camp.",
+    consequence: "The enemy general lost the day. His columns fell back from the coast.",
+  },
 };
 
 export const junot: EraFigure = {
@@ -3698,29 +4245,40 @@ export const douro1809: EraEvent = {
   fronts: ['iberia'],
   countries: ['Britain', 'Portugal', 'France'],
   figures: ['duke_of_wellington', 'soult'],
-  note: 'One page spells the south-bank town Vila Nova de Gaia and the city Porto. The other spells them Villa Nova and Oporto, and places Villa Nova on the south bank beside the Serra convent. The battle uses Vila Nova de Gaia and Porto for that pair. One page says the French left in a disorderly retreat and that the day ended a French invasion. The other describes the army leaving in disorder and does not call the day the end of an invasion. The invasion is omitted. Strengths are not repeated.',
+  note: "The city is Porto in one record and Oporto in the other. Bodart gives allied strength as 18,400 to 27,000 and French strength as 13,000, allied loss about 125, and French loss about 2,200. Smith counts 600 French killed or wounded and 1,800 captured. Captain Argenton, conspiring against Soult, met Wellesley twice. The French retreat into Spain was headlong. Wellesley used rifles and light companies against the French skirmish line.",
   mapNote: 'The crossing from Vila Nova de Gaia, on the south bank of the Douro, into Porto, which Sir Arthur Wellesley’s army took from Marshal Soult on 12 May 1809.',
   levels: {
     primary: {
-      cause: 'Sir Arthur Wellesley led an Anglo-Portuguese army to the south bank of the Douro, opposite Porto, which Marshal Soult’s French troops held.',
-      what: 'On 12 May 1809 those troops crossed from Vila Nova de Gaia and entered the city of Porto.',
-      consequence: 'Soult’s French army left Porto in disorder after Wellesley’s men had crossed the river.',
+      cause: "Marshal Soult held Porto and the River Douro. Sir Arthur Wellesley brought a British and Portuguese army up to take the city back.",
+      what: "On 12 May 1809 Wellesley passed the river and carried the fight into Porto itself.",
+      consequence: "Soult’s army fled in disorder and began a disastrous retreat towards Spain.",
     },
     secondary: {
-      cause: 'In the Peninsular War Sir Arthur Wellesley advanced with British and Portuguese soldiers against Marshal Soult, who was holding Porto on the north bank of the Douro. The army gathered on the south bank at Vila Nova before trying the river, a deliberate crossing rather than a fight found by chance. One page spells the south-bank town Vila Nova de Gaia and the city Porto. The other spells them Villa Nova and Oporto. Those are the spellings of that bank and of that city. The opening they share is Wellesley’s approach to Soult’s garrison.',
-      what: 'Both accounts date the passage 12 May 1809. Wellesley’s men crossed the Douro from the south bank and got into Porto. One telling pauses on wine barges, a seminary outside the walls, and battalions ferried over. The other tells of barges brought back to Villa Nova and of troops brought across into Oporto. Barges and the seminary are the mechanism, not a second battle. The course they describe together is the crossing into the city.',
-      consequence: 'Soult’s soldiers quit Porto once the crossing had succeeded, and the departure was disorderly. One page calls that exit a headlong retreat and says the day ended a French invasion of Portugal. The other describes the army streaming away from Oporto in disorder and does not use the word invasion. The invasion is omitted. The result they support is the French departure from the city in disorder.',
+      cause: "After Corunna, Soult had occupied northern Portugal and, in the view of some of his own officers, seemed to fancy himself its ruler. Wellesley, back in command, marched north from Lisbon to throw that corps out before it could settle.",
+      what: "The passage of the Douro on 12 May put allied troops across the water into Oporto while French guards on the stream were caught out. Riflemen and light companies were meant to sting the defenders the way French skirmishers usually stung a line. The city changed hands in a morning’s rush.",
+      consequence: "Soult abandoned Porto in a headlong retreat into Spain, the second invasion of Portugal broken on the river line. Allied dead and wounded were remarkably few beside the prisoners and stragglers the French left behind. The road south was no longer a French possession.",
     },
     university: {
-      cause: 'Two narratives bring Sir Arthur Wellesley’s Anglo-Portuguese army up to the Douro in May 1809, with Marshal Soult’s French troops inside Porto on the northern bank. They agree the allies formed on the opposite bank, at the place one calls Vila Nova de Gaia and the other Villa Nova, beside the Serra convent, before attempting a passage. They do not agree the English spelling of either town. Orders to gather at Coimbra are narrated on one page only, so that city is not taken as a stage. What both support is Wellesley’s decision to cross against Soult at Porto.',
-      what: 'The shared calendar day is 12 May 1809. Allied soldiers passed the river and entered the city. One narrative follows a first boatload into an empty seminary and then a ferrying of battalions from the south-bank wharves into the heart of Porto. The other follows barges recovered from the north bank and the subsequent march of Wellesley’s men into Oporto. Seminary, wharves, and the order of boatloads are not merged. No strength is adopted. The course held in common is the crossing from the south bank into Porto.',
-      consequence: 'Each narrative has Soult’s army leave Porto in disorder after the allies were inside. They do not share a label for the campaign. One says the battle ended the second French invasion of Portugal and that guns and baggage were destroyed on a blocked eastern road. The other shows the French streaming off in a mob and abandoning a battery, without that invasion sentence. Invasion, the eastern road, and the battery are dropped. The consequence kept is the disorderly French departure from Porto.',
+      cause: "The Douro crossing reopened the Peninsular campaign after the evacuation at Corunna and tested whether a river held by Soult could be forced in daylight. Wellesley knew the value of voltigeurs and tirailleurs against formed infantry and intended British rifles and battalion light companies to return that method. Political rot inside the French command helped him. Officers who disliked Soult’s apparent ambition to master northern Portugal conspired against their marshal, and Captain Argenton met the allied commander twice, once during the approach. Treason talk is not the same as a lost battle, but it shows a corps already divided before the boats moved.",
+      what: "Fighting on 12 May was a crossing rather than a set-piece on open ground. Once a lodgement existed on the city bank, French reaction came too late to throw it into the water. Compiled strengths still swing widely, Bodart’s allied band running from the high teens of thousands towards the upper twenties against a French corps near thirteen thousand, so the numerical odds should be stated as a range. Loss figures are similarly unstable: a very small allied bill beside a French total that Smith divides into killed and wounded on one hand and a much larger bag of prisoners on the other. The tactical fact is the river passage, not a single casualty integer.",
+      consequence: "Soult’s retreat into Spain ended the second French invasion of Portugal and restored Wellesley’s authority after the political storm of Cintra. The action is remembered for audacity of passage more than for a long infantry struggle, which is why later writers linger on boats, surprise and the collapse of a river defence. Prisoners, more than corpses, made up the French damage, a pattern that fits a broken corps leaving a city in haste. Northern Portugal was cleared as a base. The next strategic question was whether the allies would carry the war into Spain or wait on the border.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Second_Battle_of_Porto', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-the-douro/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Second_Battle_of_Porto",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/peninsular-war/battle-of-the-douro/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "An enemy general sat inside a riverside town. Friends waited across the water.",
+    what: "Boats slipped over at dawn. The friends rushed into the streets.",
+    consequence: "The enemy general fled in a hurry. His soldiers could not hold the town.",
+  },
 };
 
 export const badajoz1812: EraEvent = {
@@ -3732,29 +4290,40 @@ export const badajoz1812: EraEvent = {
   fronts: ['iberia'],
   countries: ['Britain', 'Portugal', 'France'],
   figures: ['duke_of_wellington', 'philippon'],
-  note: 'One page styles the allied commander Arthur Wellesley as well as Wellington. The other styles him Lord Wellington. The battle keeps Wellington. Both date the opening of the siege to 16 March 1812 and the storm to 6 April 1812. One page narrates a sack of the city after the fall. The other does not. The sack is omitted. Garrison strengths are not the same, so none is repeated.',
+  note: "The siege ran from 16 March to the storm on 6 April 1812. Philippon’s garrison is given as 4,742 to 5,000 against about 27,000 allies and 52 guns. French losses were 1,300 to 1,500 killed or wounded and 3,500 to 3,700 captured. Allied storming losses were 4,760 to 4,924 killed or wounded. Civilian dead or injured are estimated from 200 to 4,000. Riot followed the capture. Philippon was paroled to Britain and is said to have escaped to France in July 1812. A girl who sheltered with the 95th later married Harry Smith.",
   mapNote: 'The Spanish city of Badajoz, stormed by Wellington’s British and Portuguese troops on 6 April 1812, after which General Armand Philippon’s French garrison surrendered.',
   levels: {
     primary: {
-      cause: 'Wellington led British and Portuguese troops against Badajoz, a Spanish city held by General Armand Philippon’s French garrison.',
-      what: 'The siege began on 16 March 1812, and on 6 April the allies stormed the city of Badajoz.',
-      consequence: 'Philippon’s French garrison surrendered after Wellington’s British and Portuguese troops had stormed Badajoz.',
+      cause: "Badajoz, on the Guadiana near Portugal, was a French fortress Wellington needed before he could invade Spain from the south.",
+      what: "The siege began on 16 March 1812. On 6 April British and Portuguese soldiers stormed the walls.",
+      consequence: "Philippon’s garrison surrendered. The city was Wellington’s, at a terrible cost in the assault.",
     },
     secondary: {
-      cause: 'In the Peninsular War Wellington brought a British and Portuguese army against the fortified Spanish city of Badajoz, whose French garrison was under General Armand Philippon. The operation was a siege of that border city, not an open-field meeting. One page also styles the allied commander Arthur Wellesley. The other styles him Lord Wellington. The extra styles are left out. The opening they share is the attack on Philippon’s garrison.',
-      what: 'Both accounts open the siege on 16 March 1812 and date the storm 6 April 1812. On that April day the British and Portuguese troops broke into Badajoz. One telling walks through breaches, a night hour, and a foothold in the castle. The other summarises a hard capture of the fortified city. Breaches, the hour, and the castle are not required for the shared course, which is the storm of Badajoz.',
-      consequence: 'The French garrison surrendered once the city had fallen. Philippon could not hold Badajoz after the storm. One page then describes soldiers running wild through the streets. The other does not narrate that disorder in the town. The later violence is omitted. The result they support is the surrender of the garrison.',
+      cause: "With Ciudad Rodrigo already taken, Badajoz was the second border key. It stands on the south bank of the Guadiana, within ten miles of Portugal. Philippon commanded the French inside. An attempt the previous June had failed.",
+      what: "From 16 March the allies battered the defences with their heavy guns. On the night of 6 April the storm went in, including the attack on the bishop’s palace. Losses in the breaches and ditches were savage. The garrison gave up once the troops were inside.",
+      consequence: "The southern road into Spain stood open. Riot followed the storm, and civilians suffered in the streets while soldiers ran wild. Philippon was sent to Britain on parole. The army had its fortress and a stain it did not shake off.",
     },
     university: {
-      cause: 'Two narratives set Wellington over British and Portuguese soldiers in the Peninsular War, and General Armand Philippon over the French garrison of Badajoz in Spain. They agree the allies sat down to besiege the city rather than fight for it in open country. They do not agree how to style Wellington, one adding Arthur Wellesley and the other adding Lord. A Portuguese base named on one page only is not part of the cause. What both support is Wellington’s decision to take Badajoz from Philippon.',
-      what: 'Each narrative dates the start of the siege to 16 March 1812 and the assault to 6 April 1812. The city was stormed and entered. One account follows gaps in the wall, a stated night hour, and a lodgement in the castle. The other records the storm of the fortified place and the defenders giving way, without that sequence of gaps. Wall, hour, and castle are omitted. No table of losses is copied. The course they describe together is the April storm of Badajoz.',
-      consequence: 'Each narrative ends with the French garrison giving up Badajoz after the storm, Philippon’s defence having failed. They do not share what followed inside the city. One prints a sack, with drink and violence in the houses once the place had fallen. The other does not describe a sack. The sack is left out. A count of civilians is printed on one page only, so no such number is given. The consequence kept is the surrender of Philippon’s garrison on 6 April 1812.',
+      cause: "The 1812 siege is the moment Wellington’s strategy of taking the frontier places, Ciudad Rodrigo and then Badajoz, turned into an invasion of Spain. The city on the south bank of the Guadiana, a few miles from Portugal, had already survived a failed British attempt in June 1811, so Philippon’s garrison knew the ground and the allies knew the price of a botched approach. Opening the trenches on 16 March committed a large Anglo-Portuguese force, on the order of twenty-seven thousand with fifty-two heavy pieces, against fewer than five thousand French. Siege artillery, not a field battle, was supposed to make the assault possible. It did not make it cheap.",
+      what: "The storm of 6 April succeeded and mutilated the attacking divisions. Compiled allied killed and wounded sit between 4,760 and 4,924, a toll close to the entire garrison’s paper strength. French loss in the defence is given as roughly 1,300 to 1,500 killed or wounded and 3,500 to 3,700 prisoners. Those bands come from different compilers and should stay bands. The tactical story is breaches, ditches and a fight for the bishop’s palace, ending when the garrison surrendered rather than in a neat capitulation beforehand. Success and catastrophe are the same night.",
+      consequence: "Possession of Badajoz opened the southern corridor into Spain and completed the pair of border captures Wellington had said he needed. The aftermath damaged the victors’ name. Rioting followed the fall. Estimates of civilians killed or injured swing from a few hundred to several thousand, a range too wide to treat as a known massacre total and too persistent to ignore. Philippon was held on parole in Britain. Two Spanish sisters who sheltered with the 95th left a stranger legacy: the younger married Harry Smith, and Ladysmith in Natal would carry her name. The siege is therefore both a necessary fortress capture and a study in what an army does after it has paid too much at the wall.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Badajoz_(1812)', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/peninsular-war/storming-of-badajoz/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Badajoz_(1812)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/peninsular-war/storming-of-badajoz/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A walled border stronghold still had an enemy commander. Guards stayed with him.",
+    what: "Weeks of digging ended in a night rush. The walls were climbed and taken.",
+    consequence: "The commander gave up once the walls fell. The stronghold changed hands.",
+  },
 };
 
 export const philippon: EraFigure = {
@@ -3784,7 +4353,10 @@ export const vimeiro1808Place: EraLine = {
   mover: 'Britain',
   summary: 'On 21 August 1808 Sir Arthur Wellesley’s British and Portuguese army defeated Junot’s French army at the village of Vimeiro in Portugal.',
   waypoints: [{ name: 'Vimeiro', lat: 39.1769850, lng: -9.3168515 }],
-  sources: vimeiro1808.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Vimeiro', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-vimeiro/', publisher: 'British Battles' },
+  ],
 };
 
 export const vimeiro1808Links: EraLink[] = [
@@ -3803,7 +4375,10 @@ export const gaiaPorto1809: EraLine = {
     { name: 'Vila Nova de Gaia', lat: 41.1292264, lng: -8.6057396 },
     { name: 'Porto', lat: 41.1502195, lng: -8.6103497 },
   ],
-  sources: douro1809.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Second_Battle_of_Porto', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-the-douro/', publisher: 'British Battles' },
+  ],
 };
 
 export const douro1809Links: EraLink[] = [
@@ -3824,7 +4399,10 @@ export const badajoz1812Place: EraLine = {
     { name: 'Ciudad Rodrigo', lat: 40.5974852, lng: -6.5337192 },
     { name: 'Badajoz', lat: 38.8781870, lng: -6.9701115 },
   ],
-  sources: badajoz1812.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Badajoz_(1812)', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/storming-of-badajoz/', publisher: 'British Battles' },
+  ],
 };
 
 export const badajoz1812Links: EraLink[] = [
@@ -3841,29 +4419,40 @@ export const rolica1808: EraEvent = {
   fronts: ['iberia'],
   countries: ['Britain', 'Portugal', 'France'],
   figures: ['duke_of_wellington', 'delaborde'],
-  note: 'One page styles the French commander General of Division Henri François Delaborde. The other styles him General Henri-François Delaborde and also General Delaborde. The rank and the personal name are not printed alike, so the battle keeps Delaborde. One page says the French retired in good order until their discipline broke. The other says they were forced to retreat. Those closes are not the same. Strengths are not repeated.',
+  note: "Bodart and Baker put Delaborde near 4,000 to 4,930 men with five guns, against roughly 14,800 to 15,700 Anglo-Portuguese with twenty guns. Burnham and McGuigan count 70 British killed, 335 wounded and 81 missing. The regimental return is 4 officers and 66 soldiers killed, 20 officers and 315 wounded, and 4 officers and 78 missing, with 33 Portuguese casualties and French loss about 600. Delaborde was wounded, and three guns were lost. Wellesley broke off the pursuit when Loison was thought to be approaching, then marched on towards Lisbon.",
   mapNote: 'Óbidos, then Roliça, where Sir Arthur Wellesley’s army met the French in Portugal and defeated Delaborde’s division on 17 August 1808.',
   levels: {
     primary: {
-      cause: 'During the Peninsular War Sir Arthur Wellesley led British and Portuguese troops against Delaborde’s French division at the village of Roliça.',
-      what: 'On 17 August 1808 Wellesley’s army defeated that French division at Roliça in Portugal.',
-      consequence: 'Delaborde’s men did not hold the village, and the French division left the field at Roliça.',
+      cause: "Delaborde’s French division held the slopes above Roliça, hoping to delay a British army that had only just come ashore in Portugal.",
+      what: "On 17 August 1808 Sir Arthur Wellesley attacked those slopes, and this first British fight of the Peninsular War drove the defenders off.",
+      consequence: "The French gave up the position, and Wellesley was free to continue towards Lisbon.",
     },
     secondary: {
-      cause: 'A British and Portuguese force under Sir Arthur Wellesley had taken post to meet the French division which Delaborde still kept in Portugal, on the road toward Lisbon. The collision was a prepared fight at a village, not a chance encounter of foraging parties. One telling calls that French leader a general of division and gives him a personal name. The other calls him a general and prints the surname with a hyphenated given name. Rank and the personal name are omitted. What the accounts share is Wellesley’s stand against Delaborde.',
-      what: 'Both accounts set the fighting on 17 August 1808 at Roliça. Wellesley’s men drove off the French division. One page has Delaborde begin on ground to the north of the village. The other has him fall back from Obidos onto that ground before the attack. Those earlier moves are not the day’s fighting. The course they describe together is the repulse of Delaborde’s division.',
-      consequence: 'Delaborde did not keep the position, and his soldiers were thrown back. One page has the French retire in good order until their discipline failed. The other records that they were forced off the field and does not print that good order. The manner of the departure stays out. The result kept is the failure of the French stand at Roliça.',
+      cause: "Henri-François Delaborde posted a coastal screen in central Portugal so that Junot’s occupation corps could gain time nearer the capital. Steep lanes and a low ridge made Roliça a useful delaying post, not a place where France meant to finish the campaign.",
+      what: "Assault columns worked up the first crest and then through a second post. Outnumbered infantry and a thin gun line could not freeze the climb, and by afternoon the rearguard had been cleared from its chosen ground.",
+      consequence: "With the screen broken, Sir Arthur declined a long chase and took the southward road again. Junot’s main body still lay ahead, so the August landing had won its opening test without yet freeing the country.",
     },
     university: {
-      cause: 'Two narratives place Sir Arthur Wellesley, with British and Portuguese soldiers, opposite a French division commanded by Delaborde in Portugal during the Peninsular War. They agree he chose to fight while moving on Lisbon, at a village on that road. They do not agree a rank, one printing general of division with a personal name and the other printing general beside a hyphenated form. A list of battalions appears on one side and is not the cause. What both support is Wellesley’s decision to meet Delaborde at Roliça.',
-      what: 'The calendar day printed in each narrative is 17 August 1808. French troops were attacked and defeated. One narrative follows a retirement that began in good order and then lost its discipline. The other summarises a forced retreat from the field and does not use that phrase about order. No count of men is adopted. The course held in common is Wellesley’s defeat of Delaborde’s division on that August day.',
-      consequence: 'Each narrative leaves Delaborde’s division beaten at Roliça. They part company on how the French left. One says they retired in good order and then lost their discipline. The other stops at a forced retreat from the field, without that phrase about order. Because the leaving is not the same, its manner is not stated. The consequence kept is the defeat of the French division on 17 August 1808.',
+      cause: "Britain’s 1808 intervention opened years of war in Iberia, and the first French formation to meet the landing was a division used as a tripwire. Henri Delaborde was there to purchase time for the occupation, not to offer a decision on the coast. Bodart’s lexicon and Baker’s later tables disagree by several hundred men over that division’s headcount and over the size of the Anglo-Portuguese host, yet both compilers show a rearguard poor in artillery facing a much heavier battery train. A Swiss contingent in the imperial order of battle shows how composite Napoleon’s Peninsular garrisons were. Broken hillside suited delay, and delay was the assignment.",
+      what: "Regimental memory marks the day as Wellesley’s opening Peninsular success, the first of a sequence that made his reputation. The tactical picture is a chain of posts lost in turn until retirement became unavoidable. French loss sits near six hundred killed, wounded and captured in both the tabular tradition and the roll of the beaten side. British dead are about seventy, whether entered as one total or as officers plus rank and file, with wounded in the low hundreds and missing near eighty. Agreement on that scale matters more than the clerk’s layout. Delaborde himself was hurt as the line gave way.",
+      consequence: "A forced retirement, not the destruction of the delaying division, was the operational result, so an intact remnant could still fall back on the occupation army. Concern that Loison’s column might be closing ended any hunt across the countryside. Strategic value lay in the open road towards the capital and in the proof that prepared slopes would not stop a larger, determined force. Later legend folds the afternoon into the future duke’s first Iberian victory. In the week itself it was narrower: a screen shifted, and the campaign still to be won.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roli%C3%A7a', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-rolica/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Roli%C3%A7a",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/peninsular-war/battle-of-rolica/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A red-coat general met a smaller enemy band beside a hillside hamlet.",
+    what: "His bigger crowd pushed that band off the slope. The fight ended there.",
+    consequence: "The beaten band could not stay. They marched away from the hamlet.",
+  },
 };
 
 export const delaborde: EraFigure = {
@@ -3893,29 +4482,40 @@ export const fuentes1811: EraEvent = {
   fronts: ['iberia'],
   countries: ['Britain', 'Portugal', 'France'],
   figures: ['duke_of_wellington', 'andre_massena'],
-  note: 'One page spells the French commander Marshal André Masséna. The other spells him Marshal André Massena. The accent is not on both, so the battle uses Massena. One page calls the allied army Anglo-Portuguese. The other adds a Spanish contingent to the British and Portuguese. That contingent is not in both. One page says Wellington left his line of retreat exposed. The other says a later escape from Almeida undid much of the success. Strengths are not repeated.',
+  note: "Bodart’s infantry bands are 33,000–36,000 allied and 40,000–42,000 French, with cavalry about 1,850–2,000 against 4,500–5,000, and Gates’s gun counts 48 against 38. Oman’s losses are 1,452 and 2,192. Bodart’s are about 1,800 and 2,844. Smith spreads killed, wounded and captured across still wider bands. The French order included Reynier, Loison, Junot, d’Erlon, Montbrun and Bessières. The spelling of the marshal’s name is not stable.",
   mapNote: 'The village of Fuentes de Oñoro, where Wellington’s army fought Marshal André Massena from 3 to 5 May 1811 and checked a French attempt to relieve Almeida.',
   levels: {
     primary: {
-      cause: 'Wellington placed an Anglo-Portuguese army at the village of Fuentes de Oñoro to stop Marshal André Massena relieving the fortress of Almeida.',
-      what: 'From 3 to 5 May 1811 the armies fought at Fuentes de Oñoro, and the French did not break through to Almeida.',
-      consequence: 'Massena’s attempt to relieve Almeida failed, and Wellington’s army still held the village.',
+      cause: "Wellington stood at the village of Fuentes de Oñoro so that Marshal Masséna could not get through and rescue the French garrison of Almeida.",
+      what: "From 3 to 5 May 1811 the armies fought on the border, and the French push did not open a road to the fortress.",
+      consequence: "Almeida stayed cut off after the fighting. Masséna’s attempt to relieve the fortress had failed, and the allies still barred the road.",
     },
     secondary: {
-      cause: 'In the Peninsular War Wellington drew British and Portuguese troops onto a border village to block a French army under Marshal André Massena. The object of that army was the fortress of Almeida, still held by a French garrison. The meeting was a chosen stand, not a collision of patrols. One page spells the marshal’s surname with an accent the other page omits. The accent is not treated as a second officer. The opening they share is Wellington’s decision to fight Massena at Fuentes de Oñoro.',
-      what: 'Both accounts include 3 May 1811 and 5 May 1811 in the fighting at the village. Massena’s men attacked, and they did not open a road through to Almeida. One telling walks through a walled church and named brigades in the streets. The other summarises a hard fight to prevent the relief and does not repeat those streets. The church and the brigades are omitted. The course they describe together is the check on the relief.',
-      consequence: 'Almeida was not relieved by the attack, and the French army did not carry the village. One page says Wellington had accepted a risk to his line of retreat in order to cover every road to the fortress. The other records his anger that a later escape from Almeida undid much of the success, without that sentence about the roads. The risk and the later escape stay out. The result kept is the failed relief.',
+      cause: "After the retreat from Portugal, Masséna brought the Army of Portugal back to the frontier west of Ciudad Rodrigo to save Almeida. Wellington’s Anglo-Portuguese army blocked the tracks that led to the fortress.",
+      what: "Skirmishing grew across three days. Early on 5 May a heavy body of French infantry and cavalry slid south against Wellington’s extreme right. Reynier, Loison, Junot, d’Erlon and Montbrun were in the French order, with Bessières’s Guard horse nearby. The right bent. It did not snap.",
+      consequence: "The fortress was not relieved by the battle. Allied loss was serious in the village fighting, and French loss heavier, but the blockade held. On these three days the road to Almeida stayed shut.",
     },
     university: {
-      cause: 'Two narratives set Wellington over British and Portuguese soldiers in the Peninsular War, and Marshal André Massena over the French army that marched to relieve Almeida. They agree the allies stood at the village of Fuentes de Oñoro, on the border, rather than let that march pass unfought. They do not agree the spelling of the marshal’s surname, one page using an accent. A Spanish contingent is named on one page only, so it is not part of the cause. What both support is Wellington’s stand against Massena’s attempt on the fortress.',
-      what: 'The dated span both narratives print runs from 3 May 1811 to 5 May 1811. On those days the French army attacked the village and failed to reach Almeida. One narrative pauses on light companies in the streets, a walled church, and Scottish regiments sent to restore the line. The other records the position on a stream and the purpose of stopping the relief, without that sequence of regiments. Streets, church, and regiments are therefore omitted. No strength is adopted. The course they describe together is the battle at Fuentes de Oñoro and the check on Almeida.',
-      consequence: 'Each narrative ends with Almeida still unrelieved by Massena’s attack. They do not share a word for the day. One prints a check on the French and a line of retreat left exposed. The other treats the fight as hard and says a garrison’s later escape from the fortress took away much of what the battle had gained. Exposed, escape, and that judgement are not one close, so they are dropped. The consequence kept is the failure of the relief.',
+      cause: "Fuentes de Oñoro is a blockade battle: Masséna’s return to the Spanish-Portuguese frontier, west of Ciudad Rodrigo, existed to feed or extract the garrison of Almeida, and Wellington’s army existed to prevent that. Compiled strengths give the allies something like 33,000 to 36,000 infantry, under two thousand cavalry and 48 guns, against 40,000 to 42,000 French infantry, 4,500 to 5,000 cavalry and 38 guns. The cavalry gap is the interesting imbalance. A relief army rich in horse was always likely to look for an open flank rather than a second head-on day in the streets.",
+      what: "The crisis came early on 5 May, when French infantry and cavalry moved south onto Wellington’s extreme right and the Ninth Corps formed for the blow. Reynier’s Second Corps, Loison’s Sixth, Junot’s Eighth, d’Erlon’s Ninth, Montbrun’s cavalry reserve and a detachment of Bessières’s Guard horse made this a gathering of much of the Army of Portugal, not a single divisional probe. The Light troops and the right had to give ground across the plain and reform. Oman’s casualty totals, 1,452 and 2,192, sit inside wider bands from Bodart and from Smith, so the butcher’s bill is a range. The village changed hands in the fighting. The fortress road did not.",
+      consequence: "Stopping the relief was the operational prize, and it was taken on the frontier rather than in a long pursuit. Wellington had accepted a tender right flank in order to cover the approaches, a risk the morning of the 5th made obvious when horse and foot slid south. Masséna still could not put a convoy or a relieving corps into the place. In Peninsular terms the action belongs with the defence of Portugal’s border after 1810, not with the great offensive of the following year.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Fuentes_de_O%C3%B1oro', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-fuentes-de-onoro/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Fuentes_de_O%C3%B1oro",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/peninsular-war/battle-of-fuentes-de-onoro/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "Defenders blocked a road to a trapped fort. An enemy host was kept away.",
+    what: "For several days the host pushed. The road to the fort stayed shut.",
+    consequence: "The rescue never arrived. The defenders kept the road and the fort.",
+  },
 };
 
 export const orthez1814: EraEvent = {
@@ -3927,29 +4527,40 @@ export const orthez1814: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['Britain', 'Portugal', 'France'],
   figures: ['duke_of_wellington', 'soult'],
-  note: 'One page styles the allied commander Field Marshal Lord Wellington and gives the French commander the personal name Jean-de-Dieu. The other styles Wellington a marquess and the French commander Marshal Soult. The extra styles and the personal name are not in both. One page says the retreat began in good order and ended in a scramble. The other says the French army was defeated and driven back across the Adour. Strengths are not repeated.',
+  note: "Wikipedia dates Orthez 27 February 1814 and gives Wellington 44,000 men and 54 guns against Soult’s 34,993 and 48 guns, with allied losses of 367 killed, 1,727 wounded and 80 captured, and French losses of 542 killed, 2,077 wounded, 1,366 captured and 6 guns. British Battles also dates the battle 27 February 1814 on the north bank of the Gave de Pau, east of Bayonne, and says Soult was pushed back across the Adour. A heading and a podcast line on that page say 2 February, which is not the old-style form of the 27th. The same account says Napoleon in January 1814 required 10,000 infantry sent north, and that Soult’s army fell by some 16,000 to about 60,000.",
   mapNote: 'From Orthez through Sault-de-Navailles to Hagetmau, the road Marshal Soult’s beaten army took on 27 February 1814 after Wellington’s attack.',
   levels: {
     primary: {
-      cause: 'Wellington led British and Portuguese troops against Marshal Soult’s French army at the town of Orthez, in south-western France.',
-      what: 'On 27 February 1814 those armies fought at Orthez, and Soult’s army was defeated.',
-      consequence: 'The French army was driven from its ground at Orthez after Wellington’s attack.',
+      cause: "In February 1814 Wellington had carried the Peninsular War into south-western France. Marshal Soult stood at Orthez to stop the allied army.",
+      what: "On 27 February British, Portuguese and Spanish troops defeated Soult’s French on the north bank of the Gave de Pau, east of Bayonne.",
+      consequence: "The French were driven off that ground. Wellington could push the campaign farther through south-western France.",
     },
     secondary: {
-      cause: 'In the Peninsular War Wellington brought British and Portuguese soldiers against Marshal Soult, who had drawn a French army to the town of Orthez on the Gave de Pau. The operation was a set battle for that town, not an open skirmish on the march. One page also styles the allied commander a field marshal and a lord. The other styles him a marquess. The extra styles are left out. The opening they share is the attack on Soult’s army.',
-      what: 'Both accounts date the battle 27 February 1814 and place it at Orthez. Wellington’s troops attacked, and the French army was beaten. One telling says Soult was compelled to retreat. The other says his army was defeated and driven back. The wording of that departure is not one sentence. The course they describe together is the defeat at Orthez.',
-      consequence: 'Soult’s army did not hold Orthez. Wellington’s attack drove the French from the town. One page says Soult was compelled to retreat, at first in good order and then in a scramble. The other says the French army was defeated and driven back across another river. The good order, the scramble, and that second river are omitted. The result they support is the French defeat at Orthez.',
+      cause: "Early in January, once hostile armies had crossed the Rhine farther north, Napoleon called more men out of the Army of the Pyrenees. He still hoped a treaty with the Spanish regency would shut the southern war. Soult was ordered to send off ten thousand infantry with cavalry and guns. What remained had to hold the Gave de Pau near the Spanish border.",
+      what: "The engagement was fought on 27 February 1814 at Orthez. Wellington’s British and Portuguese, with Spaniards, broke Soult’s deployment on the river’s north bank. Harispe led a newly formed division in an army already thinned by the drafts sent towards the emperor. The French position gave way under the pressure.",
+      consequence: "Orthez did not end the southern campaign. It did lift Soult off a river obstacle east of Bayonne and drove the Army of the Pyrenees back towards the Adour. The hope that Spain could be closed by diplomacy, and the frontier army mined for the defence of Paris, had cost the marshal the depth he needed. Wellington’s next tasks lay at Tarbes and towards Toulouse.",
     },
     university: {
-      cause: 'Two narratives set Wellington over British and Portuguese soldiers, and Marshal Soult over the French army standing at Orthez in south-western France. They agree the allies attacked the town rather than leave Soult’s line unfought. They do not agree a personal name for Soult, one printing Jean-de-Dieu and the other the title and surname alone. A longer allied style, field marshal and lord on one page and marquess on the other, is likewise not one form. What both support is Wellington’s decision to fight Soult at Orthez.',
-      what: 'Each narrative dates the action to 27 February 1814 and puts it at the town of Orthez, beside the Gave de Pau. The French army was attacked and defeated. One account follows a withdrawal that began in good order and ended in a scramble. The other records a defeat and a drive away from the town, without that scramble. Order and the scramble are omitted. No table of losses is copied. The course they describe together is Wellington’s defeat of Soult at Orthez.',
-      consequence: 'Each narrative ends with Soult’s army beaten and no longer holding the town of Orthez. They do not share the shape of the departure. One prints prisoners taken after the retreat lost its cohesion. The other sends the beaten army back across the Adour. Prisoners and that further river are left out. The consequence kept is the French defeat at Orthez on 27 February 1814.',
+      cause: "This was a battle about strategic subtraction. The emperor, fighting on the Rhine and then for his capital, treated the south-west as a reservoir of battalions. His demand for a large infantry draft, plus mounted troops and artillery, assumed a Spanish peace that never arrived. Soult obeyed far enough to reshape the order of battle: a reserve division was broken up and a new eighth division created under Harispe. Estimates of what stayed behind diverge sharply. A sketch of about sixty thousand men after a cut of some sixteen thousand sits beside a battle return of 34,993 French with 48 guns against 44,000 allies with 54 guns. Those headcounts cannot be one identical parade state. They do show an army bled northwards and still expected to hold a river.",
+      what: "The assault on 27 February used that thinning. The Gave de Pau was the tactical barrier. Once wings and centre pressed the north bank, the defence lacked the reserve density of the earlier mountain fights. A detailed loss list gives the allies 367 killed, 1,727 wounded and 80 captured, and the French 542 killed, 2,077 wounded and 1,366 captured, with six pieces lost. Prisoners outnumbering the killed fits a line that cracked, not a mutual grinding. A stray 2 February sometimes stuck to the name of the fight is not an old-style twin of the 27th. Britain had long used the new calendar, and the engagement’s date is 27 February 1814.",
+      consequence: "The retreat carried Soult off the Gave and back across the Adour, opening the last phase in the south-west: Tarbes, the approaches to Toulouse, and the lingering investment of Bayonne. Strategically, the day confirmed that Paris and a full army on the Pyrenees frontier could not both be kept. Diplomatically, the missing Spanish treaty meant allied Spanish contingents were still on French soil, a political irritant as well as extra bayonets. Smaller than the autumn catastrophe in Saxony or the June rout in the Basque Country, Orthez mattered because it removed a river line while the empire was failing everywhere else.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Orthez', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-orthez/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Orthez",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/peninsular-war/battle-of-orthez/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A pursuing chief met a stubborn rival beside a stream. This was inside the enemy homeland.",
+    what: "The rivals clashed, and the stubborn one was forced backward.",
+    consequence: "His soldiers quit their position. The pursuers remained on that bank.",
+  },
 };
 
 export const rolica1808Place: EraLine = {
@@ -3965,7 +4576,10 @@ export const rolica1808Place: EraLine = {
     { name: 'Óbidos', lat: 39.3619514, lng: -9.1571530 },
     { name: 'Roliça', lat: 39.3136813, lng: -9.1838008 },
   ],
-  sources: rolica1808.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roli%C3%A7a', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-rolica/', publisher: 'British Battles' },
+  ],
 };
 
 export const rolica1808Links: EraLink[] = [
@@ -3982,7 +4596,10 @@ export const fuentes1811Place: EraLine = {
   mover: 'Britain',
   summary: 'From 3 to 5 May 1811 Wellington’s army fought Marshal André Massena at the village of Fuentes de Oñoro and stopped the French relief of Almeida.',
   waypoints: [{ name: 'Fuentes de Oñoro', lat: 40.5885229, lng: -6.8132385 }],
-  sources: fuentes1811.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Fuentes_de_O%C3%B1oro', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-fuentes-de-onoro/', publisher: 'British Battles' },
+  ],
 };
 
 export const fuentes1811Links: EraLink[] = [
@@ -4003,7 +4620,10 @@ export const orthez1814Place: EraLine = {
     { name: 'Sault-de-Navailles', lat: 43.5501900, lng: -0.6734917 },
     { name: 'Hagetmau', lat: 43.6550600, lng: -0.5939300 },
   ],
-  sources: orthez1814.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Orthez', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/peninsular-war/battle-of-orthez/', publisher: 'British Battles' },
+  ],
 };
 
 export const orthez1814Links: EraLink[] = [
@@ -4044,6 +4664,11 @@ export const toulouse1814: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Toulouse_(1814)', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/peninsular-war/battle-of-toulouse/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Wellington aimed British, Portuguese, and Spanish fighters at Toulouse. This was still the Peninsular struggle.",
+    what: "Those fighters clashed with Soult’s French host. The ground was Toulouse, in southwestern France.",
+    consequence: "Soult’s host quit Toulouse once the clash ended. The city was no longer his.",
+  },
 };
 
 export const toulouse1814Place: EraLine = {
@@ -4101,6 +4726,11 @@ export const ciudadRodrigo1812: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Ciudad_Rodrigo_(1812)', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/peninsular-war/storming-of-ciudad-rodrigo/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Wellington headed British and Portuguese fighters toward Ciudad Rodrigo. Barrie’s French defenders held that fortified city.",
+    what: "Those fighters burst into Ciudad Rodrigo. It stands in western Spain beside Portugal.",
+    consequence: "The French defenders handed over the city. Wellington’s host was master of Ciudad Rodrigo.",
+  },
 };
 
 export const barrie: EraFigure = {
@@ -4170,6 +4800,11 @@ export const ferozeshah1845: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Ferozeshah', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/first-sikh-war/battle-of-ferozeshah/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Gough and Hardinge headed British and Bengal fighters in the Punjab. Lal Singh and Tej Singh faced them at Ferozeshah.",
+    what: "The hosts clashed at the hamlet of Ferozeshah. It lasted through two December days.",
+    consequence: "The British and Bengal host overcame the Sikhs. Ferozeshah stayed in their hands.",
+  },
 };
 
 export const henryHardinge: EraFigure = {
@@ -4261,6 +4896,11 @@ export const mudki1845: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Mudki', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/first-sikh-war/battle-of-moodkee/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Hugh Gough led British and Bengal fighters at Mudki. Hardinge was with him in the Punjab, facing Lal Singh’s Sikhs.",
+    what: "Those fighters clashed with Lal Singh’s band at Mudki. The struggle ran deep into the night.",
+    consequence: "The British and Bengal host overcame the Sikhs. Mudki was their victory.",
+  },
 };
 
 export const mudki1845Place: EraLine = {
@@ -4312,6 +4952,11 @@ export const chillianwala1849: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Chillianwala', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/second-sikh-war/battle-of-chillianwallah/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Hugh Gough headed British and Bengal fighters into the Punjab. A Sikh host waited at the hamlet of Chillianwala.",
+    what: "Gough’s fighters battled that Sikh host all day. The place was Chillianwala.",
+    consequence: "Rain arrived once the clash ended. Neither host chose to restart it at Chillianwala.",
+  },
 };
 
 export const chillianwala1849Place: EraLine = {
@@ -4363,6 +5008,11 @@ export const magersfontein1899: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Magersfontein', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/boer-war/battle-of-magersfontein/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Lord Methuen headed a British host bound for Kimberley. Cronje and De la Rey waited at Magersfontein in Cape Colony.",
+    what: "Methuen’s fighters struck the Boer line at Magersfontein. They were beaten there.",
+    consequence: "Cronje and De la Rey overcame Lord Methuen. His push never freed Kimberley.",
+  },
 };
 
 export const lordMethuen: EraFigure = {
@@ -4451,6 +5101,11 @@ export const kambula1879: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Kambula', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/zulu-war/battle-of-khambula/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Evelyn Wood kept British fighters camped at Kambula. A Zulu host was marching up to strike them.",
+    what: "The Zulu host slammed into Wood’s tents at Kambula. His fighters drove the rush away.",
+    consequence: "The tents at Kambula stayed British. The Zulu attackers left the ground whipped.",
+  },
 };
 
 export const evelynWood: EraFigure = {
@@ -4503,6 +5158,11 @@ export const gingindlovu1879: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Gingindlovu', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/zulu-war/battle-of-gingindlovu/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Lord Chelmsford guided a British rescue band through Zululand. Eshowe’s trapped defenders were the goal.",
+    what: "A Zulu host slammed into the band at Gingindlovu. Chelmsford’s fighters overcame it.",
+    consequence: "Success at Gingindlovu cleared the way. Chelmsford pressed on and lifted Eshowe’s blockade.",
+  },
 };
 
 export const gingindlovuEshowe1879: EraLine = {
@@ -4558,6 +5218,11 @@ export const sanSebastian1813: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Siege_of_San_Sebasti%C3%A1n', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/peninsular-war/storming-of-san-sebastian/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Thomas Graham ran the blockade of San Sebastian. Louis Emmanuel Rey led the French defenders.",
+    what: "Graham’s fighters rushed the city. They pierced its ring of works.",
+    consequence: "Rey’s defenders lost San Sebastian. French control of the city collapsed.",
+  },
 };
 
 export const thomasGraham: EraFigure = {
@@ -4645,6 +5310,11 @@ export const tarbes1814: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Tarbes', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/peninsular-war/battle-of-tarbes/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Wellington headed British, Portuguese, and Spanish fighters at Tarbes. Soult’s French host stood in southwestern France.",
+    what: "Those fighters clashed with Soult at Tarbes. The French then set off toward Toulouse.",
+    consequence: "Soult slipped through Tarbes and aimed for Toulouse. Wellington’s push had shoved the French off that town.",
+  },
 };
 
 export const tarbesToulouse1814: EraLine = {
@@ -4700,6 +5370,11 @@ export const ulm1805: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Ulm', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Ulm', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "That October Napoleon poured French fighters into the German lands. He drew tight around Mack’s Austrians at Ulm.",
+    what: "Mack gave up at Ulm. The Austrian host under him yielded to Napoleon.",
+    consequence: "Mack’s yielding removed his Austrians from the fighting. Success at Ulm belonged to Napoleon’s French fighters.",
+  },
 };
 
 export const mack: EraFigure = {
@@ -4752,6 +5427,11 @@ export const puebla1862: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Puebla', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/topics/holidays/cinco-de-mayo', publisher: 'History.com' },
   ],
+  story: {
+    cause: "Ignacio Zaragoza guarded Puebla with a Mexican host. Charles de Lorencez was bringing French fighters to strike the city.",
+    what: "Lorencez flung his men at Puebla. Zaragoza’s Mexicans halted the French blow.",
+    consequence: "The French blow collapsed. The attackers pulled away. Puebla stayed Mexican.",
+  },
 };
 
 export const ignacioZaragoza: EraFigure = {
@@ -4822,6 +5502,11 @@ export const mukden1905: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Mukden', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mukden', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "During the Russo-Japanese War, Japanese and Russian hosts met at Mukden. The ground lay in Manchuria.",
+    what: "The struggle ran from February into March. By the close, Japanese fighters were inside Mukden.",
+    consequence: "From that March day Mukden belonged to the Japanese host. The city was theirs.",
+  },
 };
 
 export const ulm1805Place: EraLine = {
@@ -4890,6 +5575,11 @@ export const bailen1808: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Bail%C3%A9n', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bail%C3%A9n', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Dupont guided a French corps through Jaen province. A Spanish host waited near Bailen town.",
+    what: "The fiercest clash fell near Bailen. Dupont’s corps was forced to give up.",
+    consequence: "The Spanish host overcame that French corps. Dupont handed over every fighter still with him.",
+  },
 };
 
 export const dupont: EraFigure = {
@@ -4959,6 +5649,11 @@ export const aspernEssling1809: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Aspern-Essling', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aspern-Essling,_Battle_of', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Napoleon ferried a French host over the Danube near Vienna. Archduke Charles had Austrians on the far bank.",
+    what: "Through two May days the hosts clashed in Aspern and Essling. The French were shoved back over the water.",
+    consequence: "Archduke Charles held on to an Austrian victory. Napoleon’s whipped host pulled back to Lobau island.",
+  },
 };
 
 export const archdukeCharles: EraFigure = {
@@ -5030,6 +5725,11 @@ export const gravelotte1870: EraEvent = {
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gravelotte', publisher: 'Encyclopaedia Britannica (1911)' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Franco-German_War', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Bazaine set a French host by the Lorraine hamlet of Gravelotte. A German host arrived to strike that post.",
+    what: "The hosts clashed at Gravelotte. Saint Privat, northward, was pulled into the struggle.",
+    consequence: "French defence at Saint Privat fell apart. The day ended as a German win over Bazaine.",
+  },
 };
 
 export const bazaine: EraFigure = {
@@ -5099,6 +5799,11 @@ export const jena1806: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Jena%E2%80%93Auerstedt', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Napoleon pointed French fighters at the Prussians in Jena. Davout’s corps faced Brunswick’s duke on the Auerstedt ground.",
+    what: "The French overcame the Prussians at Jena. At Auerstedt Brunswick’s duke was borne away with a killing hurt.",
+    consequence: "Prussia lost both clashes that day. That killing hurt ended the duke’s grip against Davout.",
+  },
 };
 
 export const dukeOfBrunswick: EraFigure = {
@@ -5190,6 +5895,11 @@ export const magenta1859: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Magenta', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Italian_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Napoleon III sent French fighters over the Turbigo crossing. MacMahon was among the leaders facing Austrians at Magenta.",
+    what: "Those fighters clashed with the Austrians at Magenta. French fighters pushed on into the town.",
+    consequence: "Magenta finished in French hands after the win. The Austrian host let the town go.",
+  },
 };
 
 export const macmahon: EraFigure = {
@@ -5263,6 +5973,11 @@ export const marsLaTour1870: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Mars-la-Tour', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Franco-German_War', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "A Prussian corps stumbled on Bazaine’s French host. The meeting sat near Mars-la-Tour and Vionville.",
+    what: "The hosts battled all day around Mars-la-Tour. Vionville saw the same long clash.",
+    consequence: "Once the clash died down, the French host pulled back. Those hamlets were no longer its post.",
+  },
 };
 
 export const marsVionville1870: EraLine = {
@@ -5318,6 +6033,11 @@ export const lutzen1813: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1813)', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Napoleon headed the French host at Lutzen in Saxony. Wittgenstein led Prussians and Russians who advanced on it.",
+    what: "The coalition struck the French near Lutzen and a neighbouring hamlet. The French shoved that blow rearward.",
+    consequence: "The French remained masters of the Lutzen ground. Wittgenstein’s host quit the spot once fighting ended.",
+  },
 };
 
 export const wittgenstein: EraFigure = {
@@ -5391,6 +6111,11 @@ export const marengo1800: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Marengo', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marengo', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Napoleon guided French fighters near Alessandria. Melas set Austrians on the plain at Marengo.",
+    what: "Austrians struck first. Desaix’s column arrived on the ground. The French then overcame Melas.",
+    consequence: "The Austrian host was whipped at Marengo. Desaix died in the counterblow that swung the outcome.",
+  },
 };
 
 export const melas: EraFigure = {
@@ -5461,6 +6186,11 @@ export const worth1870: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_W%C3%B6rth', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Franco-German_War', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "MacMahon planted a French line beside Worth on the Sauer. The crown prince’s German host was closing in.",
+    what: "The hosts clashed at Worth. French resistance faded during the afternoon.",
+    consequence: "The crown prince’s host overcame MacMahon. French fighters no longer gripped that Worth line.",
+  },
 };
 
 export const worth1870Place: EraLine = {
@@ -5513,6 +6243,11 @@ export const bautzen1813: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Bautzen_(1813)', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "That spring Napoleon headed French fighters posted at Bautzen. An allied host had settled there.",
+    what: "The French struck on the opening day. The Bautzen struggle ran on a further day.",
+    consequence: "Napoleon shoved the allied host off that spot. The allies marched clear and were not shattered.",
+  },
 };
 
 export const nive1813: EraEvent = {
@@ -5547,6 +6282,11 @@ export const nive1813: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Nive', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/peninsular-war/battle-of-the-nive/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Wellington’s mixed host had pushed into southwest France. Marshal Soult yet gripped ground near Bayonne.",
+    what: "Over several December days the hosts clashed along the Nive. Each clash sat near Bayonne.",
+    consequence: "Wellington’s host beat Soult’s French near Bayonne. The allies clung to every bit of ground won.",
+  },
 };
 
 export const spicheren1870: EraEvent = {
@@ -5581,6 +6321,11 @@ export const spicheren1870: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Spicheren', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Franco-German_War', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Steinmetz headed a Prussian host toward Frossard’s French corps. Frossard waited by the hamlet of Spicheren.",
+    what: "That host advanced out of Saarbrucken. Frossard’s guns on the ridge blazed against it.",
+    consequence: "Frossard’s corps pulled away. The Prussian host finished gripping Spicheren.",
+  },
 };
 
 export const vonSteinmetz: EraFigure = {
@@ -5706,6 +6451,11 @@ export const friedland1807: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Friedland', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Bennigsen’s Russians waited at Friedland. Napoleon fetched the French to strike that spot.",
+    what: "The French beat the Russians at Friedland. The whipped host recoiled over the Alle.",
+    consequence: "The recoil over the Alle left French masters of the ground. Bennigsen’s fighters quit Friedland for good.",
+  },
 };
 
 export const bennigsen: EraFigure = {
@@ -5758,6 +6508,11 @@ export const dresden1813: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Dresden', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Napoleon raced the French host to Dresden. Schwarzenberg was bringing allies down the Elbe onto the Saxon capital.",
+    what: "The French beat the Austrian and Russian assault. Those allies started to slip away from the city.",
+    consequence: "Dresden remained under French control. The whipped host survived, and the coalition stayed in the fight.",
+  },
 };
 
 export const schwarzenberg: EraFigure = {
@@ -5827,6 +6582,11 @@ export const khartoum1885: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Khartoum', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gordon,_Charles_George', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Charles George Gordon went to Khartoum to organise a withdrawal. The Mahdi’s fighters then drew a ring about the city.",
+    what: "The defence stretched on for many months. In that January the Mahdi’s fighters seized Khartoum and Gordon died.",
+    consequence: "The city passed to the Mahdi. Rescue boats arrived later, the place already lost.",
+  },
 };
 
 export const gordon: EraFigure = {
@@ -5902,6 +6662,11 @@ export const smolensk1812: EraEvent = {
       publisher: 'Encyclopaedia Britannica (1911)',
     },
   ],
+  story: {
+    cause: "Bagration and Barclay posted Russians at Smolensk. A French host came to contest that city.",
+    what: "The French struck Smolensk. The struggle inside the city ran into a second day.",
+    consequence: "The Russians then abandoned Smolensk. Bagration and Barclay were not wiped out there.",
+  },
 };
 
 export const bagration: EraFigure = {
@@ -6007,6 +6772,11 @@ export const eylau1807: EraEvent = {
       publisher: 'Encyclopaedia Britannica (1911)',
     },
   ],
+  story: {
+    cause: "Bennigsen’s Russians waited near Preussisch Eylau. Napoleon fetched the French host to clash with them.",
+    what: "The hosts collided at Eylau. A snowstorm the following morning wrecked Augereau’s charge.",
+    consequence: "Bennigsen then pulled off. The worn-out French never chased his host from Eylau.",
+  },
 };
 
 export const murat: EraFigure = {
@@ -6095,6 +6865,11 @@ export const berezina1812: EraEvent = {
       publisher: 'Encyclopaedia Britannica (1911)',
     },
   ],
+  story: {
+    cause: "Napoleon’s retreating host had to ford the Berezina near Borisov. Spans were thrown at Studienka.",
+    what: "The crossing opened late in November. Wittgenstein’s Russians struck each bank before November ended.",
+    consequence: "Ordered French fighters still got over at Studienka. The blow late in November never shut those spans.",
+  },
 };
 
 export const oudinot: EraFigure = {
@@ -6177,6 +6952,11 @@ export const dennewitz1813: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Dennewitz', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Ney and Oudinot guided a French host to Dennewitz. Prussian fighters waited there to face them.",
+    what: "Prussian fighters beat that French host. Ney and Oudinot had marched it to Dennewitz.",
+    consequence: "Ney’s blow misfired. The French host could not hold the Dennewitz ground.",
+  },
 };
 
 export const ney: EraFigure = {
@@ -6229,6 +7009,11 @@ export const craonne1814: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Craonne', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Napoleon headed the French host to Craonne. Blucher’s Russian and Prussian vanguard was the target.",
+    what: "The French struck that vanguard at Craonne. They shoved it off the spot it gripped.",
+    consequence: "The vanguard no longer waited at Craonne. The French host had won that clash on the spot.",
+  },
 };
 
 export const laon1814: EraEvent = {
@@ -6263,6 +7048,11 @@ export const laon1814: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Laon', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "With Craonne behind him, Napoleon moved the French host to Laon. Blucher waited there with Russians and Prussians.",
+    what: "The French struck at Laon. Blucher’s host overcame Napoleon on that ground.",
+    consequence: "Laon stayed inside Blucher’s grip. Napoleon’s French blow there came to nothing.",
+  },
 };
 
 export const blucher: EraFigure = {
@@ -6370,6 +7160,11 @@ export const mormant1814: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Mormant', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Napoleon headed French fighters toward Schwarzenberg’s band near Mormant. That band had been posted there.",
+    what: "The French struck that band at Mormant. They swept it off the spot it gripped.",
+    consequence: "Schwarzenberg’s band lost Mormant. The French were masters of the town after the clash.",
+  },
 };
 
 export const montereau1814: EraEvent = {
@@ -6404,6 +7199,11 @@ export const montereau1814: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Montereau', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Once Mormant was won, Napoleon pushed the French host to Montereau. A slice of Schwarzenberg’s host waited on.",
+    what: "The French clashed with that band at Montereau. They prised the town from its grip.",
+    consequence: "Montereau did not remain with Schwarzenberg. The French success left them gripping the town.",
+  },
 };
 
 export const paris1814: EraEvent = {
@@ -6438,6 +7238,11 @@ export const paris1814: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Paris_(1814)', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
+  story: {
+    cause: "Marmont and Mortier scraped together the French fighters they could find. They waited at Paris while the allies drew near.",
+    what: "The two marshals abandoned the protective line. The French quit Paris.",
+    consequence: "Paris was no longer a city the French held. The effort by Marmont and Mortier was over.",
+  },
 };
 
 export const mortier: EraFigure = {

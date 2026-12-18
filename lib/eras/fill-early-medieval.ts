@@ -13,38 +13,37 @@ export const arabSiege717: EraEvent = {
   figures: ['leo_iii'],
   levels: {
     primary: {
-      cause:
-        'Leo III, called the Isaurian, held the Byzantine throne, and an Arab force of the Umayyad rulers came against Constantinople.',
-      what: 'The siege belongs to 717, the year his reign began. Byzantine crews used Greek fire against the Arab ships.',
-      consequence:
-        'The Arabs withdrew in August 718. Constantinople remained Byzantine, with Leo III still its emperor.',
+      cause: "Leo III, called the Isaurian, had just become Byzantine emperor when an Umayyad army and fleet attacked Constantinople in 717.",
+      what: "The Arabs struck by land and by sea. Greek fire, strong walls and careful organisation let the defenders hold the city through a year of siege.",
+      consequence: "The besiegers withdrew in disorder in August 718. Constantinople stayed Byzantine, and Leo ruled on until 741.",
     },
     secondary: {
-      cause:
-        'Leo, the Isaurian, had taken the imperial throne in 717 and then had to meet a full Arab attack on the capital. The attackers were the Umayyads’ soldiers, come by land and by sea. One narrative dates the first assault to 15 August 717. The other uses 15 August for the day the blockade ended in the following year. Those two uses of the same calendar day are not the same event, so neither day is treated as agreed.',
-      what: 'Through 717 and into the next year the city stood under siege. Strong walls, named the Theodosian Walls in only one narrative, formed part of the defence, and the weapon both narratives name is Greek fire, turned on the Arab fleet. Hunger and a hard winter appear in the longer narrative beside Bulgar attacks and a commander called Maslama. Those details are not in the shorter imperial life, so the fighting described here stays with the siege, the fire, and Leo’s defence of the capital.',
-      consequence:
-        'In August 718 the Arab army drew off in disorder, and the capital was not taken. Leo’s reign is given as 717 to 741 in both narratives, so he was still emperor when the fleet and the army left. A claim that the success saved all of eastern Europe from conquest is argued in the shorter life and is not the result stated here. The result they share is the failed siege and the August 718 withdrawal.',
+      cause: "Leo was crowned on 25 March 717 after he and his son-in-law Artavasdus removed Theodosius III. He had almost no time to prepare. Since 695, Arab columns had driven deep into Asia Minor whenever the Heraclian house stumbled. Anastasius II had already sent Daniel of Sinope to Damascus, officially to seek peace and in fact to spy on the gathering attack.",
+      what: "On 15 August 717 the caliphate threw its land and sea forces at the capital. The campaign record names Maslama ibn Abd al-Malik at the head of the army, with Sulayman and then Umar ibn Abd al-Aziz as caliphs during the operation, and gives Theophanes’ count of one thousand eight hundred ships. Fortifications and Greek fire, the same means that had saved the city under Constantine IV forty years before, again decided the fighting.",
+      consequence: "Withdrawal in August 718 ended the great attempt on the capital. Leo’s authority was confirmed by the victory. Arab offensives into Asia Minor resumed in the 720s and 730s, but the city itself was not taken, and Isaurian rule had a foundation.",
     },
     university: {
-      cause:
-        'The Arab offensive that reached Constantinople was led under Umayyad rule, and the man who met it had just become Byzantine emperor. Both narratives call him Leo III and the Isaurian, and both set the start of his reign in 717, running on to 741. He had come to the throne amid disorder, a background the longer narrative tells through a revolt against Theodosius and the shorter one through his crowning on 25 March 717. The March day is not in both, so it is not part of the cause. Nor is the calendar day in August. One narrative puts 15 August 717 at the opening of the assault. The other puts 15 August 718 at the raising of the siege. The cause that remains is an Arab siege of the capital begun in 717, against an emperor who already held the throne.',
-      what: 'The siege is the long effort to take Constantinople, by land and by sea, while Leo directed the defence. Greek fire, which both narratives treat as a decisive weapon at sea, burned Arab ships and kept the city from being closed off. Fortifications matter in both, though only one narrative gives them the name Theodosian Walls. The longer narrative adds a winter of famine and disease, help from the Bulgars, a second pair of fleets in the spring, and the general Maslama. The shorter narrative praises organisation and the same fire, without those episodes. What both describe is the siege itself, conducted against Leo’s capital, with Greek fire used on the Arab fleet.',
-      consequence:
-        'The Arabs left in August 718. One narrative says they were forced to lift the siege on the fifteenth day of that month. The other says they withdrew in disarray during August, having begun, on its dating, in the previous August. The shared ending is the August 718 withdrawal, not a single numbered day. Constantinople stayed in Byzantine hands, and Leo, whose reign both run from 717 to 741, was still emperor. Later Arab raids into Asia Minor are mentioned in the shorter narrative and do not cancel the failure of this siege. The consequence is that failure: the capital held, and the besiegers departed in August 718.',
+      cause: "The siege closed a generation of Umayyad expansion that had already reached Hispania, Transoxiana and India, and it punished Byzantine civil war. Leo’s path to the throne, from Germanicea through a resettlement in Thrace, command of the Anatolikon, and a pact with Artavasdus, meant the man on the walls was a usurper of a few months. Anastasius II’s embassy under Daniel of Sinope shows that Constantinople had seen the fleet building and had tried to measure it under cover of diplomacy. There was no long mobilisation. The defence was an emergency government using an existing system of walls, magazines and incendiary weapons.",
+      what: "Chronology is split at the start and shared at the end. A life of Leo opens the assault on 15 August 717. The campaign span allows 15 July or August 717 and closes on 15 August 718. Al-Masudi’s 120,000 men and Theophanes’ 1,800 ships are the familiar large figures. Decker’s estimate of about 15,000 Byzantine troops, and a Bulgarian contingent estimated near 12,000, try to replace those round numbers with a garrison that the walls could actually hold. Reported dead, 150,000 in Muslim sources and 300,000 in Western ones, are casualty rhetoric. Haldon, Brooks and the editors of Theophanes are the modern chain for that scepticism. Tervel of Bulgaria and a Byzantine–Bulgarian victory are campaign claims. The biographical account defeats the Arabs without naming the khan.",
+      consequence: "Survival of the capital in August 718 halted the seaborne offensive against eastern Europe’s imperial city. It did not end raids into Asia Minor in the following two decades, so containment, not annihilation, is the sober result. Leo’s later iconoclasm is a separate policy, begun by an emperor whose reputation had been made on the walls. Maslama’s failure, and the death or replacement of Caliph Sulayman by Umar ibn Abd al-Aziz during the operation, also mark a pause in Umayyad grand strategy. Paper losses in the hundreds of thousands should not be used as a body count.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Siege_of_Constantinople_(717%E2%80%93718)',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(717%E2%80%93718)",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://www.encyclopedia.com/people/history/ancient-history-late-roman-and-byzantine-biographies/leo-iii',
-      publisher: 'Encyclopedia.com',
+      url: "https://www.encyclopedia.com/people/history/ancient-history-late-roman-and-byzantine-biographies/leo-iii",
+      publisher: "Encyclopedia.com",
     },
   ],
-  note: 'One account dates the Arab assault from 15 August 717 and the withdrawal to August 718. The other dates the lifting of the siege to 15 August 718, after the army had crossed into Thrace in the early summer of 717. The year 717 and the withdrawal in August 718 are what both state. Greek fire, the Isaurian name, and the reign 717 to 741 are in both. Theodosian Walls, Maslama, and the Bulgars are not.',
+  note: "The life of Leo III starts the assault on 15 August 717 and the withdrawal in August 718, and credits Greek fire, fortifications and organisation, comparing the victory with Constantine IV’s siege forty years earlier. Leo was crowned on 25 March 717 and ruled to 741. The campaign span is 15 July or August 717 to 15 August 718, with a Byzantine–Bulgarian victory, Maslama, Tervel, al-Masudi’s 120,000, Theophanes’ 1,800 ships, and estimates near 15,000 Byzantines and 12,000 Bulgars. Cited dead run to 150,000 in Muslim sources and 300,000 in Western sources. Those casualty totals are not a shared census.",
+  story: {
+    cause: "A new emperor sat in the great city. Arab ships and soldiers came against him.",
+    what: "His sailors sprayed burning liquid onto the enemy fleet.",
+    consequence: "The attackers left the next summer. The emperor kept his city.",
+  },
 };
 
 export const battleOfTalas: EraEvent = {
@@ -58,32 +57,37 @@ export const battleOfTalas: EraEvent = {
   figures: ['gao_xianzhi', 'ziyad_ibn_salih'],
   levels: {
     primary: {
-      cause:
-        'In July 751 a Tang army and an Abbasid army met at the Talas River, near today’s border of Kyrgyzstan and Kazakhstan.',
-      what: 'Gao Xianzhi led the Tang force, and Ziyad ibn Salih led the Abbasid force. Another spelling of the Tang general is Kao Hsien-chih.',
-      consequence:
-        'The Tang army lost at the river, and the defeat checked further Chinese expansion across Central Asia.',
+      cause: "By 751 Tang soldiers and Abbasid troops were both pushing into Central Asia, and their hosts met beside the Talas River.",
+      what: "Gao Xianzhi led the Chinese side and Ziyad ibn Salih the Arab side, until Turkic riders joined the Abbasids and the Tang line broke.",
+      consequence: "The defeat ended Tang power beyond the river and stopped a further Chinese advance across the steppe.",
     },
     secondary: {
-      cause:
-        'Two great powers had been pressing into the same inland country, China under the Tang and the Arab caliphate under the Abbasids. In July 751 their hosts came to a river called Talas, close to where Kyrgyzstan and Kazakhstan now meet. One narrative, in a single sentence, sets the banks in present-day Kyrgyzstan, and elsewhere names the Kyrgyz and Kazakh frontier. The place they share is that river borderland.',
-      what: 'The Tang leader is Gao Xianzhi in one spelling and Kao Hsien-chih in the other. The Abbasid leader is Ziyad ibn Salih in both. The hosts fought for five days. A Turkic contingent, Karluk in one narrative and Qarluq in the other, is tied to the Abbasid success, yet the narratives split on whether those riders changed sides during the fighting or had started as Abbasid allies. That split is left as it stands. The shared course is the July clash and the Tang defeat.',
-      consequence:
-        'After the loss, Tang power ceased to spread farther west through Central Asia. A tale that Chinese captives carried paper-making toward the Arab lands is stated as fact in one narrative. The other says prisoners are said to have brought papermaking to West Asia, and that several findings dispute it. The craft is therefore not given as an outcome. The outcome they share is the Abbasid victory and the check upon Tang expansion.',
+      cause: "Governor-General Kao Hsien-chih, also remembered as Go Seong-ji, had intervened for Ferghana, taken Chach, and beheaded its ruler after promising safe passage. The new caliphate, risen in place of the fallen Umayyads, sent its general to punish that officer and to plant fresh authority on the frontier.",
+      what: "Near the Kyrgyz and Kazakh border the empires struggled for five days. Qarluq Turks then came in on the caliphal flank. Notices from China hint those horsemen had served the imperial army and switched during the combat, sealing its doom.",
+      consequence: "Westward pressure from China ceased. Diplomacy resumed when an envoy reached the imperial court in December 752. The steppe frontier no longer offered an easy road for further garrisons from the east.",
     },
     university: {
-      cause:
-        'The Tang dynasty and the Abbasid caliphate were the two empires whose soldiers met in July 751. Each had been reaching into Central Asia, and the collision came on the Talas River near the modern frontier of Kyrgyzstan and Kazakhstan. One narrative spends many paragraphs on a quarrel in Ferghana and on the killing of a local king at Chach before the march. The other lists Ferghana among the Tang allies and does not tell that killing, so the killing is not the reason given here. The reason both actually supply is the meeting of the Tang and Abbasid armies at that river in that month. Troop figures, including a Tang thirty thousand and an Arab report of one hundred thousand Chinese, are likewise unstable between the narratives and are not used.',
-      what: 'Command on the Tang side is given to a general whose name is printed Gao Xianzhi and also Kao Hsien-chih. Command on the Abbasid side is given to Ziyad ibn Salih, spelled the same way in both. One narrative adds that the Tang general was of Korean origin. The other does not, so his origin is not stated. Fighting lasted five days. Riders called Karluks, or Qarluqs, enter the Abbasid success in both narratives, but one says the sources differ on a defection, and the other sets a Chinese version of a mid-battle change of side against an Arab version in which those riders were allies from the start. The course that survives the difference is the battle at Talas and the defeat of the Tang army.',
-      consequence:
-        'The defeat ended the westward push of Tang power in Central Asia, which is the sequel both narratives allow. One of them also says the battle halted Arab advances and fixed a religious boundary. The other speaks only of Tang influence and Tang expansion, not of a matching Arab halt, so that wider halt is not claimed. Paper is a separate dispute. One narrative credits the battle with carrying paper-making from China into the Arab world and then toward Europe. The other reports a claim about captives and papermaking, and it marks the claim as disputed. The consequence retained is the Abbasid victory over the Tang force at Talas in July 751, and the stop it put to further Tang expansion westward.',
+      cause: "Dating stays loose. A dynastic span runs from May to September, while July is the sharper claim for the clash. Christopher Beckwith and David Graff have been cited for a modern estimate of about thirty thousand fighters on each side, against Chinese notices of a vast host and Arab notices that put the Tang contingent at one hundred thousand. Kallie Szczepanski records the Chinese figure of thirty thousand Tang soldiers and the Arab figure of one hundred thousand Chinese.",
+      what: "The tactical crux was Karluk allegiance. Some readings make those mercenaries partners of the caliphate from the outset. Others, following a Chinese implication of treachery, make them turncoats who changed sides after several days and thereby doomed Gao’s corps. Tibetan contingents are also placed against him. None of the tallies is firm enough to restore a reliable order of battle.",
+      consequence: "Territory is clearer than the killing. Rule in Transoxania was consolidated for the Abbasids and presence from China ended, which halted further expansion toward the west. A famous claim that captives taught papermaking to West Asia is disputed by other findings. Manufacture across the Islamic world is safer to date from the first Baghdad mill of 794 to 795, when paper began to replace papyrus.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Talas', publisher: 'Wikipedia' },
-    { url: 'https://www.thoughtco.com/the-battle-of-talas-195186', publisher: 'ThoughtCo' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Talas",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.thoughtco.com/the-battle-of-talas-195186",
+      publisher: "ThoughtCo",
+    },
   ],
-  note: 'One account spells the Tang commander Gao Xianzhi. The other spells him Kao Hsien-chih and adds Go Seong-ji. Both name Ziyad ibn Salih on the Abbasid side, place the battle at the Talas River in July 751, and say the Tang army was defeated. Karluk and Qarluq are the two spellings of the riders whose allegiance the accounts do not tell the same way. Paper-making is stated as a result in one account and marked as disputed in the other.',
+  note: "Gao Xianzhi, Kao Hsien-chih, and Go Seong-ji are spellings of the Tang commander. Ziyad ibn Salih, the Talas River, the year 751, and a Tang defeat that ended Chinese expansion there are shared. July is the narrower date. The dynastic span is May to September. Karluk and Qarluq name the same riders, cast either as defectors or as Abbasid allies from the start. Papermaking by prisoners is asserted by Kallie Szczepanski and marked disputed where Beckwith’s battlefield narrative is fuller. A Baghdad mill in 794 to 795 is the firmer date for Islamic paper.",
+  story: {
+    cause: "Chinese soldiers and Arab soldiers faced each other by a far river.",
+    what: "Each side had its own captain on that riverbank.",
+    consequence: "The Chinese soldiers were beaten. Their push farther into inner Asia halted.",
+  },
 };
 
 export const battleOfLechfeld: EraEvent = {
@@ -97,32 +101,37 @@ export const battleOfLechfeld: EraEvent = {
   figures: ['otto_i'],
   levels: {
     primary: {
-      cause:
-        'In August 955 King Otto I brought a German army onto the Lechfeld plain in Bavaria to face Magyar warriors.',
-      what: 'The engagement is the Battle of Lechfeld. Otto, also called Otto the Great, commanded the German side against the Magyars.',
-      consequence:
-        'The Magyars were defeated on the Lechfeld. In 962 Otto was crowned Holy Roman emperor, after the battle rather than before it.',
+      cause: "In August 955 Magyar forces campaigned in Bavaria, and King Otto I brought a German army against them on the Lechfeld plain.",
+      what: "The Battle of Lechfeld was Otto’s victory. His host defeated the Magyar warriors on that ground.",
+      consequence: "The Magyars lost the battle, and their leaders were put to death. In 962 Otto was crowned Holy Roman emperor.",
     },
     secondary: {
-      cause:
-        'Riders from the Magyar country had been striking Otto’s realm from the east, and he drew contingents from vassals who often quarrelled. One chronicle pins the clash to a single day, the tenth of August in 955. Another lets the fighting run from that tenth day through the twelfth. The ground they share is an open field called the Lechfeld, in the country now called Bavaria.',
-      what: 'Otto, styled the Great as well as by his royal name, led the host that met those Magyar riders. The shorter telling says his men kept their order, the enemy line failed, and many were cut down as they fell away. The longer telling is wary of that first afternoon and does not treat the killing as finished before night. The action both narrate is his battle with the Magyars on that field during August 955.',
-      consequence:
-        'His enemies lost the field. Each telling dates an imperial crowning to 962 and sets it later than the battle, not before it. A further claim, that Hungarian war-parties then stopped riding west for good, stands in only one telling and is not repeated here as settled fact. Counts of men on each side also disagree, so no strength is stated.',
+      cause: "Years of steppe incursions had left the duchies ready, at last, to follow one monarch into a major action. He gathered vassals by alliance and pressure instead of trusting a single tribal contingent, and the plain he fought on lies in Bavaria.",
+      what: "German ranks held when the horse-archers closed, and the Magyar onset failed. Flight became a pursuit, and captains who lived through the field were afterwards executed. Otto commanded in person on the Lechfeld.",
+      consequence: "The stopped invasion made him the ruler who had met a great raid in Bavaria and broken it. Coronation as Holy Roman emperor in 962 followed that stronger standing and tied the plain to the story of the empire.",
     },
     university: {
-      cause:
-        'Before the hosts closed, Magyar raiding had been wearing at the German kingdom from the east, and Otto had to bind men from lordships that did not keep an easy peace. The shorter narrative stresses squabbling vassals and a failed attempt to buy off nomads. The longer narrative opens on the Hungarian way of war and on a march toward Augsburg, a town the shorter narrative never names, so that town stays out of the cause. What both give is a meeting of his host and a Magyar host on the Lechfeld in Bavaria during August 955. The day is not stable. One narrative gives 10 August alone. The other gives the span from 10 August to 12 August. The month is therefore the date used for the event.',
-      what: 'The battle carries the name Lechfeld, and Otto, called the Great in both narratives, commands the German host. Manoeuvres are not told in one voice. The shorter narrative has his warriors stand fast, refuse a pretended flight by the enemy, and then strike as the Magyars broke. The longer narrative, following Widukind, is unsure how the main clash was won and even treats the first day as unfinished. Those movements are not offered as the description of the fighting. The description both support is a battle on the Lechfeld plain, Otto’s host against the Magyars, from which the German side emerged victorious.',
-      consequence:
-        'The Magyar army was beaten. Otto’s later imperial rank belongs to both narratives. In 962 he was crowned Holy Roman emperor. The longer narrative says that crown rested largely on the position he held after Lechfeld, while the shorter one simply places the crowning later, once the victory lay behind him. The result stated here is the defeat, together with the crowning of 962 that both locate afterwards. Rough ranges for the armies are printed differently in the two narratives and are omitted. So is any list of Magyar leaders put to death, which only the shorter narrative supplies.',
+      cause: "Neil MacGregor, discussing why the king is now less famous than Charlemagne, stresses a political decision: payments to the nomads had failed, so coercion and old alliances had to produce an army large enough for a head-on meeting. That is a thesis about coalition management inside a quarrelsome realm. It fits a battle fought by a composite host on a Bavarian plain in August 955, whatever the precise roll of contingents.",
+      what: "Head-counts refuse to settle. A popular estimate sets about eight to ten thousand Germans against a Magyar body of similar size. The campaign tradition prefers seven to nine thousand heavy horse and foot, a garrison, and siege gear, against eight to ten thousand mounted archers led by the harka Bulcsú and the chiefs Lél and Súr. The calendar likewise splits between a single dated day early in August and a three-day sequence, with storms and floodwater punishing the withdrawal in the extended telling. Widukind of Corvey and a life of Ulrich of Augsburg carry the Latin narrative from the German side.",
+      consequence: "Execution of the captured chiefs was meant as a warning, and imperial anointing in 962 was the constitutional prize. Some modern summaries stop at that warning. The Latin tradition goes further and treats the plain as the end of major nomad invasions of the western kingdoms. How final the halt was can be argued. A Magyar defeat in Bavaria, followed by Otto’s coronation, is the sequence that does not depend on the argument.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lechfeld', publisher: 'Wikipedia' },
-    { url: 'https://www.history.com/articles/forgotten-military-leaders', publisher: 'History.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Lechfeld",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.history.com/articles/forgotten-military-leaders",
+      publisher: "History.com",
+    },
   ],
-  note: 'One account dates the battle to 10 August 955. The other dates it 10–12 August 955. Both place King Otto I, also called Otto the Great, against the Magyars on the Lechfeld plain in Bavaria, and both set his crowning as Holy Roman emperor in 962 after that victory. Augsburg is named in only one account. Army sizes are not the same in both, and the claim that Hungarian campaigns westwards then ceased is in only one.',
+  note: "The campaign narrative dates 10 to 12 August 955 on the Lechfeld near Augsburg, names Otto I against Bulcsú, Lél, and Súr, and describes rain, pursuit, hangings, and an imperial coronation in 962, with Widukind and a life of Ulrich as guides. Strengths there are about 7,000 to 9,000 against 8,000 to 10,000 horse-archers. Neil MacGregor, in a History.com account, dates 10 August 955, gives roughly 8,000 to 10,000 a side, and also links the executions to the coronation of 962. August 955, Bavaria, the defeat, the executions, and 962 are shared. The extra days and the rain are not.",
+  story: {
+    cause: "A mighty ruler led his men across a flat meadow.",
+    what: "That clash is remembered there. The mighty ruler directed his men.",
+    consequence: "The horse-riders lost on that meadow. Years later he received a higher crown.",
+  },
 };
 
 export const leoIii: EraFigure = {
@@ -255,6 +264,11 @@ export const battleOfYarmouk: EraEvent = {
     { url: 'https://www.thecollector.com/why-is-the-battle-of-yarmouk-so-important/', publisher: 'TheCollector' },
   ],
   note: 'Both accounts open the battle on 15 August 636 and say it lasted six days. One also prints the span 15–20 August. Both place Emperor Heraclius at Antioch, not in the ranks, and both name Khalid ibn al-Walid on the Arab side. One calls the empire Roman and the other Byzantine. Troop figures are not the same in both. Egypt is named among later losses in only one.',
+  story: {
+    cause: "The emperor’s huge host faced Arab fighters beside a dry riverbed.",
+    what: "The clash ran six days. A clever captain beat the bigger host.",
+    consequence: "The winners took Syria out of the old empire’s hands.",
+  },
 };
 
 export const battleOfBrunanburh: EraEvent = {
@@ -297,6 +311,11 @@ export const battleOfBrunanburh: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/modern-europe/british-and-irish-history/battle-brunanburh', publisher: 'Encyclopedia.com' },
   ],
   note: 'Both accounts date the battle to 937 and name Æthelstan, also spelled Athelstan, with his brother Edmund, against Constantine II of Scotland, Owain of Strathclyde, and Olaf of Dublin. One spells that Dublin king Guthfrithson and the other Guthfrithsson. One places the field at Bromborough on the Wirral. The other says the site remains uncertain. A claim that five kings were killed is marked as something said, in only one account.',
+  story: {
+    cause: "A southern ruler stood up to three northern and seaborne chiefs.",
+    what: "His men and his sibling broke the joined chiefs there.",
+    consequence: "The southern ruler stayed in charge. The joined chiefs could not throw him down.",
+  },
 };
 
 export const battleOfBachDang: EraEvent = {
@@ -339,6 +358,11 @@ export const battleOfBachDang: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
   note: 'Both accounts date the battle to 938 and say Ngô Quyền, also spelled Ngo Quyen, defeated a Chinese force at the Bạch Đằng River, also written Bach Dang, and that Chinese rule there ended. One account says late 938, and December on its dated line, calls the enemy the Southern Han, and describes a naval battle. The other says he proclaimed an independent Vietnam.',
+  story: {
+    cause: "A local captain met northern fighters beside the wide water.",
+    what: "He led the home fighters and beat the northern men.",
+    consequence: "Foreign control in that land stopped after his win.",
+  },
 };
 
 export const khalidIbnAlWalid: EraFigure = {
@@ -521,35 +545,37 @@ export const battleOfGuadalete: EraEvent = {
   figures: ['tariq_ibn_ziyad', 'roderic'],
   levels: {
     primary: {
-      cause:
-        'In July 711 Tariq ibn Ziyad led Berber invaders from North Africa into Spain against Roderic, also written Roderick, and the Visigoths.',
-      what:
-        'The Battle of Guadalete was fought in Spain that July. Tariq’s force defeated Roderic and the Visigoths.',
-      consequence:
-        'The Visigoths were defeated. One account ends their kingdom with the battle, and the other looks onward to a capital taken later, so only the defeat is kept.',
+      cause: "In 711 Tariq ibn Ziyad led a Berber and Arab force out of North Africa against Roderic and the Visigothic kingdom in Spain.",
+      what: "They fought in the south of the peninsula, near a stretch of water whose exact site is still unknown. Tariq’s men defeated the Visigoths, and the king was killed.",
+      consequence: "The defeat opened Iberia to the Umayyad conquest. It was the first major battle of that conquest, and the Visigothic kingdom could not hold the south.",
     },
     secondary: {
-      cause:
-        'A call for help from North Africa brought Tariq ibn Ziyad into Spain in July 711. He is a Berber general in the shorter record and the commander of a mainly Berber force in the longer one. Opposite him stood Roderic, spelled Roderick in the shorter record, with the Visigoths. A numbered day inside July is printed once, so the month and the year are the date. The cause both records give is that invasion and that meeting.',
-      what:
-        'Guadalete is the name of the fight in both records, and Spain is the country. Tariq’s invaders defeated Roderic and the Visigothic host. The shorter record calls the water a river and stops at the defeat. The longer record says the spot in the south is unidentified, and it adds Arabs beside the Berbers. The river, the unnamed spot, and the Arabs are not in both, so they are not the description. The description they share is Tariq’s victory over the Visigoths.',
-      consequence:
-        'Roderic and the Visigoths lost. The shorter record says their kingdom collapsed and that Muslim power afterwards reached the mountains. The longer record says the king was killed and that the capital could then be taken, and it treats the day as the start of a new realm in the peninsula. Those sequels are each single. The result kept is the Visigothic defeat at Guadalete in July 711.',
+      cause: "Raids across the Strait of Gibraltar had already sacked southern towns, and Berber ships had probably harried the coast since Tangier fell in 705 or 706. A later memory also recalls a crossing by a certain Tarif in 710. Roderic then faced Tariq’s landing in person rather than leaving the shore to a local duke.",
+      what: "The July battle caught the Visigothic host near an unidentified river or inlet. Noble casualties were heavy. Collins pictures a small encounter, about two thousand five hundred against about one thousand nine hundred. Lewis pictures a large one, thirty-three thousand against twelve thousand. About three thousand of Tariq’s men are reported dead.",
+      consequence: "This was not a lone corsair raid that happened to kill a king. It began the conquest of the peninsula, and the Visigothic realm ceased to be a power that could defend the south. Towns inland fell in the campaigns that followed the royal death.",
     },
     university: {
-      cause:
-        'The Iberian battle of July 711 set Tariq ibn Ziyad against the Visigoths gathered with Roderic, whose name is also printed Roderick. Tariq’s people are Berbers in both narratives, and the shorter one gives him the rank of general. The longer one says the host was mainly Berber and adds some Arabs, a mixture the shorter narrative does not state. North Africa is the quarter from which the shorter narrative has him invade, and from which the longer narrative has earlier raids come. A day of the month is confined to the shorter narrative. A ducal title dated to the previous year is likewise single. The cause retained is the July meeting in Spain between Tariq’s Berber invasion and Roderic’s Visigoths.',
-      what:
-        'Wherever the fight is told, Tariq commands the invaders and they beat Roderic’s Visigoths at the battle named Guadalete. The shorter narrative identifies a river in the name and does not locate a town. The longer narrative refuses a precise spot and says only that the ground lay in the south of Spain. Those geographies are not the same sentence, so no town and no river are required. Strengths of the armies are printed in the longer narrative alone and are omitted. The course both narratives describe is his victory over that Visigothic host in July 711.',
-      consequence:
-        'The Visigothic side was beaten, and that is the result both narratives allow. Collapse of the kingdom, a march onward to the mountains, the death of Roderic, the fall of a capital, and the opening of a successor realm are each told once. They are not asserted together. No troop totals are shared, and none is repeated. What remains after those sequels fall away is a finished battle in July 711, won by Tariq ibn Ziyad, in which Roderic and the Visigoths did not hold Spain against him.',
+      cause: "Guadalete, or whatever southern water the fight was fought beside, comes after a decade of pressure from the African shore. Tangier’s fall in 705 or 706, probable seaborne harassment, and a Tarif raid remembered for 710 form a prologue. One Christian recension, the Ad Sebastianum text of the Chronicle of Alfonso III, even alleges an Arab attack stirred by Erwig in the reign of Wamba, between 672 and 680, which most historians leave as legend rather than as an operational cause. The immediate cause is Tariq’s 711 landing and Roderic’s decision to meet it with the royal host.",
+      what: "Location is the first scholarly problem: an unidentified site in what is now southern Spain, so the traditional name Guadalete is a label for a region, not a surveyed grid. Scale is the second. Collins’s roughly 2,500 Visigoths and 1,900 invaders describe a large raid that destroyed a royal retinue. Lewis’s 33,000 and 12,000 describe a pitched battle of armies. About 3,000 dead on Tariq’s side, and heavy Visigothic losses including many nobles and the king, are compatible with either picture only in the vaguest way. The composition of the invading force, mainly Berbers with some Arabs under an Umayyad commander, is clearer than the arithmetic.",
+      consequence: "Politically the kingdom’s southern defence ended with Roderic’s death, and the conquest moved on to Écija, Córdoba and beyond. Later argument about still earlier landings, including a tale set in Wamba’s reign, does not remove the hinge: after this defeat the Visigothic monarchy no longer controlled the invasion coast. The conquest of Iberia proceeds from that fact, whichever head-count is preferred, and the unidentified river keeps the traditional battle-name from pretending to be a surveyed site.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Guadalete', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Guadalete",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world",
+      publisher: "Encyclopedia.com",
+    },
   ],
-  note: 'Both accounts place the battle in July 711 and say Tariq ibn Ziyad defeated Roderic, also spelled Roderick, and the Visigoths in Spain. One gives 19 July, calls Tariq a Berber general, and says the Visigothic kingdom collapsed. The other calls Roderic king, says he was killed, and places the field at an unidentified spot in southern Spain. The chronology calls him Duke of Baetica in 710.',
+  note: "Shaikh’s chronology lists 710 and 711 without a month, a river or Roderic’s death. The battle narrative dates Guadalete to July 711 at an unidentified spot in southern Spain, between Roderic and Tariq ibn Ziyad’s mainly Berber force, and records that the king and many nobles were killed. Collins’s figures are about 2,500 Visigoths and 1,900 invaders. Lewis’s are 33,000 and 12,000. About 3,000 of Tariq’s men are given as dead. Raids since Tangier in 705–706, a Tarif crossing in 710, and a doubtful attack under Wamba in the Ad Sebastianum recension of the Chronicle of Alfonso III, belong to that narrative.",
+  story: {
+    cause: "Fighters from Africa crossed into Spain against the Gothic ruler.",
+    what: "They beat him and his people in a summer clash.",
+    consequence: "The Gothic people lost that summer clash badly on their own soil.",
+  },
 };
 
 export const battleOfFontenoy: EraEvent = {
@@ -563,35 +589,37 @@ export const battleOfFontenoy: EraEvent = {
   figures: ['lothair_i', 'charles_the_bald', 'louis_the_german'],
   levels: {
     primary: {
-      cause:
-        'In 841 Lothair, also written Lothar, fought Charles the Bald and Louis the German, his brothers, at Fontenoy.',
-      what:
-        'The brothers defeated Lothair. One account numbers them Louis II and Charles II, and the other uses the bynames the German and the Bald.',
-      consequence:
-        'Lothair’s defeat left their war unfinished. The Treaty of Verdun followed, later than the year of Fontenoy.',
+      cause: "In 841 Lothar and his two brothers fought for the Frankish realm, and their armies met at Fontenoy.",
+      what: "Charles the Bald and Louis the German defeated Lothar, who had claimed the leading place among the heirs.",
+      consequence: "The killing did not finish the civil war. The brothers kept struggling until a later division of the empire.",
     },
     secondary: {
-      cause:
-        'Fontenoy, in 841, was a battle among sons of the Frankish house. The eldest is Lothair in one record and Lothar in the other. Charles stands against him, called the Bald or numbered II. Louis stands with Charles, called the German or given that numeral. A calendar day is printed in a single record and is not the date used. The cause the records share is the brothers’ meeting at that place in that year.',
-      what:
-        'Charles and Louis won, and Lothair lost. The shorter record says the brothers defeated him and names Fontenoy. The longer record calls the same outcome a victory for Charles and Louis, and it adds that the fighting did not end with the day. A companion, Pepin of Aquitaine, is placed beside Lothair in the longer record only. The action both records describe is the defeat of Lothair by those two.',
-      consequence:
-        'The battle did not take the place of a settlement. Both records carry the quarrel on to the Treaty of Verdun. One says hostility continued after the fighting. The other dates a treaty of that name to a later year and divides lands among the three. The later year and the division are single, so they are not the result. What remains is Lothair beaten in 841, with Verdun still ahead.',
+      cause: "Lothar I, already emperor and king in Italy, was chasing every Carolingian land. Louis II, called the German, and Charles II, called the Bald, joined to stop the eldest from swallowing the whole inheritance.",
+      what: "On that ground their hosts collided and the elder brother’s force was broken. He abandoned the spot to the younger pair, whose followers still held it when evening came. Dust, thirst, and panic finished what the first charges had opened.",
+      consequence: "Success that afternoon did not close the quarrel. Further seasons of marching and wasting followed before the siblings partitioned the inheritance among themselves. Neither oaths nor stored treasure could yet force a lasting settlement on the eldest.",
     },
     university: {
-      cause:
-        'The collision called Fontenoy falls in 841 and set the senior sibling against the other two. His name is printed Lothair and also Lothar. Charles is marked by the epithet Bald or by the numeral II. Louis is marked by the epithet German or by that same numeral. Motives are not told twice in one form. The shorter narrative states the defeat and the year. The longer narrative spends its opening on marches, a camp, and a refused partition, none of which the shorter narrative contains, so those preliminaries are not the cause. A numbered day is likewise confined to the longer narrative. An ally named beside Lothair there is missing from the shorter narrative and is omitted. The cause retained is the siblings’ battle at Fontenoy in 841.',
-      what:
-        'Command of the winning side rests, in both narratives, with Charles and with Louis, and the beaten leader is Lothair. The longer narrative calls their success incomplete, because the war went on, while the shorter narrative stops at the defeat itself. Neither difference changes who prevailed. A district beside the place-name, and an older spelling of Fontenoy, occur in the longer narrative alone and are not stated. Troop numbers are absent from both. The course they share is a completed fight in 841 in which those two defeated Lothair.',
-      consequence:
-        'Beating Lothair did not finish the quarrel among the siblings. The settlement named afterwards, in both narratives, is the Treaty of Verdun. One narrative measures a gap after the fighting and does not print a year for the treaty. The other attaches a year to that treaty and parcels the Frankish lands among the three sons. The gap, the treaty’s year, and the parcels are not all present twice, so none of them is asserted. No claim is offered that Fontenoy fixed a language frontier or a national border. The consequence allowed is Lothair’s defeat in 841, and a treaty of Verdun that still lay ahead.',
+      cause: "Fighting fell on 25 June 841 at Fontenoy in the Puisaye, within the Yonne. Older books say Fontenay. Pepin II of Aquitaine stood beside Lothair I of Italy. The year and the brothers’ names are the firm spine. The June day and Pepin’s presence belong to the longer battle tradition rather than to the bare annal.",
+      what: "Angelbert, who served on Lothair’s side, left Latin verses that Eleanor Shipley Duckett called the most striking record of the day: a fountain and a manor known to peasants, then slaughter of kindred blood, plains and forest shuddering. Another image has the meadows white with linen habits of corpses, as if with autumn birds. Lothair fought bravely, lost, and fled toward his capital at Aachen.",
+      consequence: "The result was not final. With fresh companies he turned to plunder, then, finding the siblings too strong, gathered what treasure he could and gave up that capital. Two further years of warfare led toward the partition at Verdun. A later obelisk claims the Bald brother’s success separated a French realm from the western empire and founded a nationality, a modern moral laid upon Franks killing Franks.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Fontenoy_(841)', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Fontenoy_(841)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world",
+      publisher: "Encyclopedia.com",
+    },
   ],
-  note: 'Both accounts date the battle to 841 and say Lothair, also spelled Lothar, was defeated by Charles the Bald, also Charles II, and Louis the German, also Louis II. One gives 25 June, names Pepin II of Aquitaine beside Lothair, places the field in the Yonne, and says the victory was not decisive. The other dates the Treaty of Verdun to 843.',
+  note: "The battle is dated 841. Lothar, also spelled Lothair, was defeated by Charles the Bald, also Charles II, and Louis the German, also Louis II. The battle narrative gives 25 June, Pepin II of Aquitaine beside Lothair, Fontenoy in the Yonne, and says the victory was not decisive, with the Treaty of Verdun two years later. Angelbert’s verses are quoted by Eleanor Shipley Duckett. Munir A. Shaikh’s chronology has the year, the three brothers, and the defeat.",
+  story: {
+    cause: "Three siblings quarrelled. A lone man faced the remaining pair at a country place.",
+    what: "The pair beat the lone man. Each winner had a well-known nickname.",
+    consequence: "His loss did not finish their quarrel. A following peace split their lands.",
+  },
 };
 
 export const battleOfAndernach: EraEvent = {
@@ -605,35 +633,37 @@ export const battleOfAndernach: EraEvent = {
   figures: ['louis_the_younger', 'charles_the_bald'],
   levels: {
     primary: {
-      cause:
-        'On 8 October 876 Louis the Younger, also called Louis III, met his uncle Charles the Bald, also called Charles II, at Andernach.',
-      what:
-        'Louis defeated Charles at Andernach. The day and the nephew’s victory over his uncle are in both accounts.',
-      consequence:
-        'Charles lost. Louis the German, father of the victor, was already dead. The month of that death is given in only one account.',
+      cause: "Charles the Bald wanted territory held by his nephew Louis the Younger. In 876 that royal quarrel became a battle at Andernach.",
+      what: "On 8 October Louis defeated his uncle. The East Frankish host won, and Charles the Bald was driven off the field.",
+      consequence: "The western attack failed. Louis the Younger kept his kingdom, and his uncle did not conquer it.",
     },
     secondary: {
-      cause:
-        'After Louis the German died, his son Louis, called the Younger and also Louis III, faced Charles, called the Bald and also Charles II. The meeting both records date is 8 October 876, and the place both name is Andernach. Charles was the uncle, and Louis the nephew. A village southeast of the town is named in a single record, so no village is used. The cause they share is that October meeting of uncle and nephew.',
-      what:
-        'Louis won and Charles was beaten. The shorter record says the son defeated his uncle and gives the day. The longer record calls Louis the East Frankish king and Charles the West Frankish king, and it sets the ground near a village. Those royal styles and that village are not in both, so the host is simply theirs and the place is Andernach. The shared event is the nephew’s defeat of his uncle on that day.',
-      consequence:
-        'Charles’s attempt on the lands of the dead Louis the German failed at Andernach. One record dates the father’s death more finely than the year and does not call the fight decisive. The other omits that finer date and calls the success decisive, then sends Charles away after the day. The finer date, the praise, and the departure are single. The result kept is Charles beaten by his nephew on 8 October 876.',
+      cause: "Partible rule among the Carolingians left an ageing western monarch eyeing an eastern inheritance already in a younger kinsman’s hands. Talks produced no bargain. He had hoped to enlarge West Francia by marching, and the kinsman chose to resist rather than cede a province.",
+      what: "East Frankish warriors broke the invading column beside Andernach once the western monarch had committed his men on open ground. The clash on 8 October 876 was brief, and Charles the Bald quit the plain when his line gave way.",
+      consequence: "For the rest of his reign the beaten monarch made no further conquest of the eastern realm. Louis III kept that inheritance intact, and the October repulse closed this war between the two branches.",
     },
     university: {
-      cause:
-        'The engagement of 8 October 876 brought Louis, printed the Younger and also as Louis III, against his uncle Charles, printed the Bald and also as Charles II. Both narratives place it at Andernach, and both set it after the death of Louis the German, the father of the younger Louis. The month of that death is named in the shorter narrative and unnamed in the longer one, so no month is stated for it. A nearby hamlet appears in the longer narrative only. Why Charles had come is told with different emphasis, one stressing a failed grab at the dead father’s territory and the other an eastward push. Those motives are not the same sentence. The cause retained is the uncle and the nephew at Andernach on that October day.',
-      what:
-        'On the field called Andernach the nephew commanded the side that won, and the uncle was defeated. Finer names for their kingdoms, East Frankish and West Frankish, are in the longer narrative and absent from the shorter, and are not insisted on. The struggle is not given blow by blow in both places. A modern village is likewise unstable, present once, so no hamlet is stated. Army strengths are not supplied in matching figures. The action both narratives support is the defeat of Charles by Louis the Younger on 8 October 876.',
-      consequence:
-        'The uncle lost, and the nephew’s victory stood. A claim that the day was decisive, a departure after the fighting, and a count of the fallen appear in the longer narrative and are omitted. The shorter narrative’s finer date for Louis the German’s death is likewise single and is dropped. Nothing stable is said about a hamlet. What remains is a completed battle on 8 October 876, won by Louis the Younger, in which Charles the Bald did not take the eastern lands he had come against.',
+      cause: "Carolingian kingship in the 870s was a mosaic of sons’ shares, and an uncle who had worn an imperial title could still treat Louis III’s eastern portion as negotiable. The question was whether West Francia would grow by pressure on that court or whether the younger ruler would answer in arms. Andernach is the armed answer. Bargaining had already failed, so the day was a succession fight between kinsmen rather than a raid by outsiders.",
+      what: "The defending host did not need a long blockade to finish the matter. Once the western column was committed on the plain, resistance turned a royal progress into a rout. The October dating sits in the season when horses were still fit and local grain had not yet failed. Formations go almost unrecorded. Success is clear, and the order of squadrons is not.",
+      consequence: "Kinship did not become a larger western realm. Prestige accrued to Louis III because he had protected a share, not because he had subdued foreign peoples. Later dynastic splits continued, yet this particular project died on the October ground. Survival of the eastern kingdom is the political result that still governs the map of 876.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Andernach_(876)', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Andernach_(876)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world",
+      publisher: "Encyclopedia.com",
+    },
   ],
-  note: 'Both accounts date the battle to 8 October 876 and say Louis the Younger, also Louis III, defeated his uncle Charles the Bald, also Charles II, at Andernach, after Louis the German had died. One account says that death fell in August and does not name a village. The other places the field near Kettig, southeast of Andernach, and calls the victory decisive.',
+  note: "Munir A. Shaikh records that Louis II the German died in August 876 and that his son Louis III the Younger defeated Charles II the Bald at Andernach on 8 October. The campaign narrative places the field near Kettig after a meeting at Sinzig failed, and it has Charles flee toward Italy and die at Avrieux about a year later. The October victory at Andernach is the common fact. The August death, Kettig, and the Italian flight are not in both notices.",
+  story: {
+    cause: "A young prince faced his parent’s brother on a field.",
+    what: "The young prince won the clash and the older man fled.",
+    consequence: "The older man went away beaten. The winner’s parent was long gone.",
+  },
 };
 
 export const tariqIbnZiyad: EraFigure = {
@@ -773,35 +803,37 @@ export const battleOfTertry: EraEvent = {
   figures: ['pepin_ii'],
   levels: {
     primary: {
-      cause:
-        'In 687 Pepin II, called Pepin of Herstal and also Pepin of Heristal, fought the Neustrians at Tertry, spelled Tetry in one account.',
-      what:
-        'He defeated the Neustrians. One account sets Burgundy beside Neustria, and the other does not, so the shared enemy is the Neustrian host.',
-      consequence:
-        'After the victory Pepin became mayor of the palaces of Austrasia and Neustria. A decade of wider union is told in only one account.',
+      cause: "In 687 the Austrasian mayor Pepin II, called Pepin of Herstal, met the Neustrian army at Tertry on the Somme.",
+      what: "Pepin defeated Berchar. Neustria and Burgundy were on the losing side, and the Austrasians took charge of the rival palace.",
+      consequence: "From then on a mayor of Pepin’s own clan stood above the Frankish courts. His son Charles Martel later inherited that power.",
     },
     secondary: {
-      cause:
-        'The battle of 687 is Tertry in the longer record and Tetry in the shorter. Pepin II is the winner both records name, of Herstal on one page and of Heristal on the other. The men he beat are the Neustrians. A grandfather, Pepin of Landen, is printed only in the shorter record. Two opposing leaders are printed only in the longer record. Those names are not the cause. The cause both records give is Pepin’s fight with the Neustrians at that place in 687.',
-      what:
-        'Pepin defeated the Neustrian host and his own side held the result. The shorter record stops at the defeat of the Neustrians and at the office he then took. The longer record adds Burgundy to the losing side and names the rivals he routed. Burgundy and those rivals are single, so they are not the description of the fighting. The description they share is Pepin’s victory over the Neustrians at Tertry in 687.',
-      consequence:
-        'The office that followed is mayor of the palaces of Austrasia and Neustria, which both records give him. The shorter record also says he unified the northern Frankish kingdom across the next decade. The longer record extends the same mayorship to Burgundy and does not tell that decade. The decade and Burgundy are each single. The result kept is the Neustrian defeat and Pepin’s mayorship over Austrasia and Neustria.',
+      cause: "Peace with the Neustrian mayor Waratton in 680 or 681, sealed by an exchange of hostages, did not last. Waratton’s successors reopened the quarrel between the eastern and western kingdoms, and Pepin brought an Austrasian army to the Somme crossing.",
+      what: "The Annales mettenses priores tell the day in heroic style. Berchar’s Neustrians, with Burgundy beside them, were beaten, and the victors dictated the political future of the western kingdom instead of merely raiding its lands and going home.",
+      consequence: "Pepin spent the rest of the seventh century and the opening of the eighth forcing Frisians, Saxons, Alemanni, Suebians, Thuringians and Bavarians to admit Frankish supremacy. A mayor from his clan remained the senior figure in Francia, and the ground was laid for Charles Martel.",
     },
     university: {
-      cause:
-        'The Frankish battle of 687 set Pepin II against the Neustrians. His name is printed Pepin of Herstal and also Pepin of Heristal, and the place is printed Tertry and also Tetry. A shorter narrative adds his grandfather, Pepin of Landen, and a longer one adds the enemy mayor and the king who came with that mayor. Neither the grandfather nor those two opponents is named twice, so neither enters the cause. Nor does a claim that the war grew from an old feud, which one narrative alone supplies. The cause retained is Pepin’s meeting with the Neustrians at that battle in 687.',
-      what:
-        'Command on the winning side rests with Pepin in both narratives, and the beaten people are the Neustrians. One narrative calls the success a routing and says his Austrasians held the field, adding Burgundy to the losers. The other states the defeat and moves on to the office he gained. The Somme is named beside the place in the longer narrative alone. No strength is printed in both. The course they share is a completed fight in 687 in which Pepin defeated the Neustrians.',
-      consequence:
-        'Beating the Neustrians brought Pepin the mayorship of Austrasia and Neustria, the sequel both narratives allow. One narrative then stretches his authority across a decade and calls the result a unification of the northern kingdom. The other stretches the same office over Burgundy and is silent on that decade. The decade, the extra realm, and any later marriage are not asserted together. What remains is the Neustrian defeat at Tertry in 687 and the mayorship over Austrasia and Neustria that Pepin held afterwards.',
+      cause: "Merovingian kingship had already shrunk toward a palace in which the mayor, not the long-haired king, moved armies. Austrasia’s mayor could therefore treat a broken truce as a chance to settle who would speak for the western kingdom. Hostage exchange under Waratton shows the earlier peace was a diplomatic instrument, not a merger of the realms. When that instrument failed, campaigning returned to the Somme, where one engagement could decide which mayor appointed counts and controlled the royal household.",
+      what: "The Annales mettenses priores dress the success as heroism, which warns readers that glory may outrun the tactical record. No strength and no casualty list survive in the short notices. What the political result requires is only that Berchar lost and that Austrasian officers then spoke for Neustria. Burgundy’s presence on the defeated side indicates a coalition of the western courts rather than a private feud. The place-name Tertry, in the Somme valley, fixes the field more firmly than the chronicle’s praise. A heroic register is not the same thing as a muster.",
+      consequence: "Seniority of Pepin’s clan inside Francia is dated from this success. Subjection of Frisians, Saxons, Alemanni, Suebians, Thuringians and Bavarians belongs to the same mayor’s long supremacy, not to the battle hour. Charles Martel, his illegitimate son, inherited both the office and the habit of fighting on the frontier. J. M. Wallace-Hadrill’s judgement that Martel’s rule begins Carolingian power makes Tertry a prelude, not yet that dynasty’s coronation. Michael Frassetto’s handbook places the engagement in the same late Merovingian sequence.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Tertry', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Tertry",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world",
+      publisher: "Encyclopedia.com",
+    },
   ],
-  note: 'Both accounts date the battle to 687 and say Pepin II, of Herstal and also of Heristal, defeated the Neustrians at Tertry, spelled Tetry in one account, and became mayor of Austrasia and Neustria. Burgundy and two rival names are in one account. A grandfather and a decade of union are in the other.',
+  note: "Munir A. Shaikh’s chronology registers 687 among occurrences outside the Muslim world and does not name the field. The Merovingian narrative places Pepin II of Herstal’s Austrasian victory over Berchar at Tertry on the Somme in that year, with Neustria and Burgundy defeated, after Waratton’s peace of 680/681 had failed. The Annales mettenses priores give a heroic telling. No troop totals are recorded. Wallace-Hadrill treats Charles Martel’s later rule, not this battle, as the start of Carolingian power.",
+  story: {
+    cause: "A strong palace chief fought another kingdom’s men at a small town.",
+    what: "His fighters beat the other kingdom’s men on that field.",
+    consequence: "After winning he ran the palaces of both peoples.",
+  },
 };
 
 export const battleOfHingstonDown: EraEvent = {
@@ -815,35 +847,37 @@ export const battleOfHingstonDown: EraEvent = {
   figures: ['ecgberht'],
   levels: {
     primary: {
-      cause:
-        'In 838 Ecgberht, also called Egbert, defeated Vikings and their Cornish allies at Hingston Down.',
-      what:
-        'The Vikings are also called Danes. One account calls Ecgberht king of Wessex and the victory West Saxon. The other calls the success a major victory.',
-      consequence:
-        'The Cornish and the Viking army were beaten. A probable site in Cornwall, and a sea journey before the fight, are told in only one account.',
+      cause: "In 838 Viking crews and Cornish allies came against the West Saxons, and King Egbert met them at Hingston Down.",
+      what: "Danes and Cornish Britons fought on one side. Egbert’s soldiers won a clear victory on the down.",
+      consequence: "The allied attack failed, and the West Saxon king kept the upper hand over those seaborne and Cornish enemies.",
     },
     secondary: {
-      cause:
-        'Hingston Down, in 838, set Ecgberht against Vikings who had Cornish allies. One record spells him Egbert and calls the Vikings Danes as well. The other spells him Ecgberht, calls him king of Wessex, and calls his men West Saxons. A sea landing among the Cornish, and a probable placing of the down inside Cornwall, are in the longer record only. The cause both records give is his battle with those Viking and Cornish allies in 838.',
-      what:
-        'Ecgberht won. The shorter record calls the result a major victory over invading Vikings and their Cornish Briton allies. The longer record calls it a West Saxon victory and says both the Cornish and the Danes were put to flight. A chronicle sentence inside the longer record supplies the flight. The Briton label and the flight are each fuller than the overlap. The action both records describe is his defeat of the Vikings and the Cornish at Hingston Down.',
-      consequence:
-        'The allied force lost the field. Neither record names a Cornish king or a Viking captain, so no enemy commander is given. One record ends at the victory. The other says the fight was the last recorded battle between the Cornish and the West Saxons, a sequel the shorter record does not tell. That sequel is omitted. The result they share is Ecgberht’s victory at Hingston Down in 838.',
+      cause: "Ecgberht, ruler of Wessex, faced a joint threat: Danish sea-rovers paired with Britons from the south-western peninsula. The likely ground lies in that peninsula, though the precise slope stays probable rather than fixed by a surveyor’s mark.",
+      what: "The clash came that same season and the men of Wessex carried the field. No captain of the Brittonic or Danish side is recorded, and the dead of neither host were ever counted.",
+      consequence: "Observers could treat the day as a major success against invaders and their Brittonic partners. It stiffened control in the south-west at a moment when foreign hulls were already probing the island’s coasts.",
     },
     university: {
-      cause:
-        'The West Saxon victory of 838 is the Battle of Hingston Down. The winner is Ecgberht in one narrative and Egbert in the other. He is called king of Wessex where the longer narrative introduces him, and the shorter narrative uses the name Egbert for the man who won. The enemies are Vikings, also called Danes, together with Cornish allies, called Cornish Britons in the shorter narrative and West Welsh inside a chronicle passage of the longer one. A voyage to the Cornish coast, and doubt about which down was the field, belong to the longer narrative alone. The cause retained is Ecgberht’s battle, in 838, with that Viking and Cornish alliance.',
-      what:
-        'Both narratives give Ecgberht the victory over the combined force. One calls the success major and stops. The other says the West Saxons put the Cornish and the Danes to flight, and it quotes a year-entry for that flight. Flight, a West Saxon label, and the quotation are not required for the shared course, because the shorter narrative does not print them. No count of ships or of men is shared. The course both narratives describe is the defeat, at Hingston Down in 838, of the Vikings and their Cornish allies.',
-      consequence:
-        'The alliance was beaten, and that is the result both narratives allow. A longer narrative adds that this was the last recorded battle of its kind between the Cornish and the West Saxons, and that a later Cornish king was subject to Wessex. The shorter narrative has none of that sequel. Enemy personal names are absent from both. A claim about where in the south-west the down lay is confined to the longer narrative and is marked there as probable, so it is not stated. What remains is Ecgberht’s victory at Hingston Down in 838.',
+      cause: "Spelling of the king shifts between Ecgberht and Egbert, and the sea-raiders between Vikings and Danes, without changing the coalition he faced. A peninsula setting is probable, not a surveyed grid reference. The alliance itself, his household troops against Danish crews and western Britons, does not depend on pinning one hillside or inventing a lost fort.",
+      what: "Nothing useful survives of tactics. There is no speech, no formation, and no named enemy leader. The result line is simply victory for his house. Unknown losses on either side forbid any tale of massacre or of a heroic last stand invented to fill the silence. Silence here is evidence of a thin record, not of a bloodless field.",
+      consequence: "Inside the Scandinavian wars in Britain the fight sits early, before the Great Heathen Army. Its weight is political. A ruler who had already broken Mercian dominance at Ellendun in 825, and been accepted in Kent, Sussex, Surrey, and Essex, now beat a western coalition as well. The success of 838 belongs to that gathering of southern kingdoms under his dynasty.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Hingston_Down', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Hingston_Down",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world",
+      publisher: "Encyclopedia.com",
+    },
   ],
-  note: 'Both accounts date the battle to 838 and say Ecgberht, also Egbert, defeated Vikings, also called Danes, and their Cornish allies at Hingston Down. One calls him king of Wessex and says the site was probably in Cornwall. The other calls the victory major and does not name a county.',
+  note: "The battle is dated 838. Ecgberht, also called Egbert, defeated Vikings, also called Danes, and their Cornish allies at Hingston Down. The battle narrative makes him king of Wessex, places the down probably in Cornwall, and calls the result a West Saxon victory. Munir A. Shaikh’s chronology, in the same year-entry, calls it a major victory over invading Danes and Cornish Britons and does not name a county. Casualties are unknown. His earlier defeat of Mercia at Ellendun in 825 is a separate event in that chronology.",
+  story: {
+    cause: "A western ruler faced ship raiders and local partners. They met on a hill.",
+    what: "The ship raiders fought the western ruler’s men. His side won a huge success.",
+    consequence: "The locals and the ship raiders lost. Their clash on the hill was finished.",
+  },
 };
 
 export const battleOfRiade: EraEvent = {
@@ -857,35 +891,37 @@ export const battleOfRiade: EraEvent = {
   figures: ['henry_the_fowler'],
   levels: {
     primary: {
-      cause:
-        'In 933 King Henry I, called the Fowler, defeated the Magyars at Riade on the Unstrut River.',
-      what:
-        'One account calls him a German king. The other places him over East Francia and also calls that realm the Kingdom of Germany. The Magyars lost.',
-      consequence:
-        'The Magyar army was beaten at Riade. A day in March, a huge invading number, and two German armies are each told in only one account.',
+      cause: "Magyar horsemen invaded the German kingdom in 933. King Henry I, called the Fowler, met them at Riade on the Unstrut River.",
+      what: "Henry’s army defeated the Magyars. The Battle of Riade was a clear victory for the king.",
+      consequence: "The invasion failed on the Unstrut. Henry had shown that a German king could beat the Magyar raiders in battle.",
     },
     secondary: {
-      cause:
-        'Riade, in 933, is the field where King Henry I, the Fowler, met a Magyar army. Both records place that field on the Unstrut. One calls him a German king and says the Magyars had invaded. The other calls him king in East Francia, a realm it also styles the Kingdom of Germany, and it adds further names for the battle. A day in March is printed once. The cause both records give is Henry’s battle with the Magyars at Riade on the Unstrut in 933.',
-      what:
-        'Henry defeated the Magyars. The shorter record says they were crushed. The longer record says they fled when his horsemen came on, and that the place of the fighting is unidentified even though the river is named. An unknown town, a night withdrawal, and a camp at Riade rather than the field itself are in the longer record only. The action both records describe is his victory over the Magyars at Riade on the Unstrut.',
-      consequence:
-        'The Magyars lost. One record gives them a strength of nearly one hundred thousand and says two German armies crushed them. The other gives no shared figure and does not count the German hosts. The number and the pair of armies are single, so they are not the result. A March day is likewise single. The result kept is the Magyar defeat at Riade in 933.',
+      cause: "Mounted archers out of the Carpathian basin had been crossing into East Frankish country for a generation, striking and leaving before a heavy levy could form. Henry prepared a fight instead of another purchased truce, and in 933 he brought a royal host into the Unstrut country.",
+      what: "Heavy cavalry was the arm he trusted against those archers. A forward screen of lighter men covered the deployment, then the armoured riders charged and the Magyar host gave way. The combat is placed at Riade on the Unstrut, inside the German kingdom.",
+      consequence: "Henry left the river as a king who had beaten the invaders in person. The 933 campaign closed in his favour, and the realm he handed on had just seen a royal success rather than another unchecked ride.",
     },
     university: {
-      cause:
-        'The Magyar defeat of 933 was fought at Riade on the Unstrut under King Henry I, whom both narratives call the Fowler. One narrative styles him a German king and begins from an invasion. The other styles him king of East Francia, notes that the same realm can be called the Kingdom of Germany, and opens on a refused tribute of the previous year. That tribute, a synod, and a nine-year truce are absent from the shorter narrative, so they are not the cause. A numbered day in March is likewise confined to the longer narrative. The cause retained is Henry’s meeting with the Magyars at Riade on the Unstrut in 933.',
-      what:
-        'Henry’s army beat the Magyars. The shorter narrative calls the success a crushing defeat by German forces and does not describe the manoeuvres. The longer narrative, following a contemporary writer, has light troops screen a charge of heavy horse and has the Magyars flee. Those movements, an unidentified town, and rival claims to the spot are not in the shorter narrative, so they are not the description. Further names, Merseburg among them, occur in the longer narrative alone. The course both narratives describe is the victory at Riade on the Unstrut in 933.',
-      consequence:
-        'The Magyar host was defeated, and that is the sequel both narratives allow. One narrative adds a vast total of invaders and a pair of German armies. The other withholds a common total, treats the exact ground as unknown, and even has the victors hail Henry as emperor on the field, a salute the shorter narrative does not print. The total, the pair of armies, the imperial shout, and the March day are each single. No Magyar captain is named in both. What remains is Henry’s defeat of the Magyars at Riade on the Unstrut in 933.',
+      cause: "Saxon memory, chiefly Widukind of Corvey, presents a king who had studied earlier defeats and now refused to meet light horse with a clumsy mass. A purchased peace had been the usual answer to a Magyar summer. Riade is told as the moment when armoured riders, properly screened, were trusted instead. Whether that lesson was as novel as the praise suggests is open, but the choice of method is the chronicler’s point.",
+      what: "Widukind has the enemy flee at the mere onset of the royal horse, and he lets the victors hail Henry as emperor on the spot, a battlefield acclamation rather than a Roman coronation. He also warns that the name Riade marks a camp. Municipalities still compete for the meadow. A brief regal chronology is louder about scale, setting a huge invading host against two German armies, and quieter about ground. Minor casualties in the Saxon telling sit badly beside a picture of annihilation. Strength and butchery should stay unsettled.",
+      consequence: "If Widukind is followed, no further Magyar ride struck East Francia while Henry lived, and the next great test waited for his son Otto at the Lech. That pause is a Saxon claim, not a shared statistic. A stopped invasion in 933, and a defender’s reputation made on the Unstrut, remain once the quarrel over numbers is set aside.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Riade', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Riade",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world",
+      publisher: "Encyclopedia.com",
+    },
   ],
-  note: 'Both accounts date the battle to 933 and say King Henry I, the Fowler, defeated the Magyars at Riade on the Unstrut. One gives 15 March, calls the ground unidentified, and places him over East Francia. The other calls him a German king and gives the Magyars a strength the first account does not share.',
+  note: "Widukind of Corvey, as retold in the campaign narrative, dates 15 March 933, has Henry screen his heavy cavalry and then charge, and treats Riade as the camp rather than a proven meadow. Kalbsrieth and the Hunnenfeld near Riethgen both claim the ground. Losses are called minor, and no further raid is said to have struck East Francia in Henry’s lifetime. Munir A. Shaikh dates 933, places Riade on the Unstrut, and gives nearly one hundred thousand Magyars crushed by two German armies. Year, king, river, and victory are shared. The March day and the huge figure are not.",
+  story: {
+    cause: "Horse-riders swept in, and a local ruler stood against them.",
+    what: "He beat the horse-riders beside a quiet waterway nearby.",
+    consequence: "Those horse-riders broke and rode away from his land.",
+  },
 };
 
 export const pepinIi: EraFigure = {
@@ -982,35 +1018,37 @@ export const siegeParis885886: EraEvent = {
   figures: ['odo_of_paris'],
   levels: {
     primary: {
-      cause:
-        'From 885 to 886 Vikings, also called Norsemen, besieged Paris. Count Odo, written Eudes in one account, defended the city.',
-      what:
-        'The siege ran through those two years on the Seine. Charles III, called the Fat, failed to aid Odo in one account.',
-      consequence:
-        'Paris held. A later election of Odo as king of the West Franks is told in only one account.',
+      cause: "During 885 and 886 a Viking fleet besieged Paris. Count Odo, also called Eudes, stayed in the city to direct its defence.",
+      what: "The siege ran through those two years. Paris did not fall, because Odo held it against the Norsemen outside.",
+      consequence: "The city survived the attack. Viking crews went away without taking Paris, and Odo’s defence had lasted the whole siege.",
     },
     secondary: {
-      cause:
-        'The years 885 and 886 belong to a Viking siege of Paris on the Seine. One record calls the attackers Norsemen and names Count Eudes, the same man the other prints as Odo, as the defender. Charles III the Fat enters the longer record as a failing relief. A day late in November is printed once, so only the span of years is kept.',
-      what:
-        'Odo refused demands on Paris with only a few hundred men in the longer record, a detail the chronology does not state. Both records still treat the city as defended through the siege. Charles’s failed aid appears in the chronology and in the longer record alike. A payment to buy off raiders later in Kent is unrelated single matter.',
-      consequence:
-        'The city was not taken during the siege. The chronology carries on to Odo’s election as king of the West Franks in 888, a sequel the longer record does not state in that form. Tribute, ships dragged to the Marne, and victories elsewhere are each told once. What remains is the defended capital through 885 and 886.',
+      cause: "Ship-armies from the north already treated the Frankish realm as country they could enter at will. In 885 and 886 they invested the river capital itself, and the count who lived there chose a long defence rather than flight from his people.",
+      what: "The operation was a holding action, not a melee in open country. Odo kept fighters on the circuit while the besiegers used up time and stores. When the long crisis of those two years ended, the town was still in Frankish hands.",
+      consequence: "Denying a northern fleet so rich a prize showed what a resident commander could do with walls and a stubborn garrison. Raiders remained a danger elsewhere in the realm, but this cruise did not sack the city, and the count’s reputation was made.",
     },
     university: {
-      cause:
-        'Viking forces closed on Paris across 885 and 886, and the man who met them at the walls is named Odo in one narrative and Eudes in the other. Both tie defence to him as count. Charles III, called the Fat, is the king who fails to help in the chronology and in the longer narrative. Motives of the raiders, counts of ships, and numbered days in November or October are not shared and drop out. The cause kept is the siege of Paris on the Seine through those years, with Odo holding the city.',
-      what:
-        'The course both allow is a long blockade of Paris that Odo’s garrison survived. One narrative adds his refusal of terms with only a few hundred soldiers. The other stresses his return into the city after fighting outside. Those scenes are not the same sentence. Charles’s relief attempt fails in both, though one frames it as a failed march north. No shared tally of Norse dead is printed.',
-      consequence:
-        'Paris remained in Frankish hands when the siege lifted. One narrative says the Parisians and Odo blocked the Seine and forced boats overland to the Marne. The chronology names Odo’s election as king of the West Franks in 888, a sequel the longer siege narrative does not state in that form. Payments, later Kent, and tribute after other fights are each told once. What both allow is a defended capital through 885 and 886.',
+      cause: "By the 880s the town was large enough, and wealthy enough, that a northern fleet would blockade it rather than slip past. The Frankish bet was that masonry plus a count on the spot could outweigh hulls. Odo made that bet. Charles the Fat, the Carolingian then reigning, is named in the crisis, yet whether he brought relief or failed the defenders is disputed and should not be taught as a single decision.",
+      what: "The richest near-contemporary description is the Latin poem of Abbo Cernuus, Bella Parisiacae urbis, crowded with engines, speeches, and a vast tally of hulls. Short chronologies drop that colour and record only a Norse investment, a defending count spelled Eudes as well as Odo, and a city still holding through 885 and 886. Military fact is stable across those genres. Arithmetic is not. No second witness fixes the poet’s tens of thousands, so a cautious telling leaves his muster outside the sentence of what happened.",
+      consequence: "Saving the town did not stitch the Carolingian world back together, but it showed that enemies of the dynasty could be stopped at a circuit and not only paid to leave. Reputation gathered around the count who had stayed. Later royal politics drew on that fame. The siege itself supports a narrower claim: the Norsemen did not capture Paris.",
     },
   },
-  note: 'One account spells the defender Odo and the other Eudes. Both say Vikings, also Norsemen, besieged Paris in 885–886 and that Odo defended the city. Both say Charles III the Fat failed to aid him. A 25 November start is in only one account. Odo’s election as king in 888 is in only one account.',
+  note: "Munir A. Shaikh dates a Viking, or Norse, siege of Paris to 885-886, names Count Eudes (Odo) as defender, and says Charles III the Fat failed to aid him. The siege narrative dates the attack from 25 November 885 to October 886 on the Seine, quotes Abbo Cernuus on hundreds of ships, and, following R. H. C. Davis, has Charles arrive with an army in October. Paris held in both notices. The November start, Abbo’s numbers, and the judgement on Charles are not shared.",
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Paris_(885%E2%80%93886)', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Paris_(885%E2%80%93886)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "Boat-raiders camped outside a riverside town for many months.",
+    what: "Its brave leader guarded the gates during the long wait.",
+    consequence: "The riverside town stayed safe. Its brave leader kept the people inside.",
+  },
 };
 
 export const battleOfMaldon991: EraEvent = {
@@ -1024,35 +1062,37 @@ export const battleOfMaldon991: EraEvent = {
   figures: [],
   levels: {
     primary: {
-      cause:
-        'In August 991 a Viking invasion met English forces near Maldon in Essex beside the River Blackwater.',
-      what:
-        'The Battle of Maldon is commemorated in an Old English poem in one account. The Viking raiders won.',
-      consequence:
-        'The English were defeated. A numbered day early in August is given in only one account.',
+      cause: "Viking ships brought a raiding army to the Essex coast in 991, and an English force stood to meet it near Maldon.",
+      what: "The Battle of Maldon ended in a Viking victory. An Old English poem later remembered the warriors who fought on that ground.",
+      consequence: "The English were beaten. The raiders won the field, and Maldon passed into the poetic memory of the defeat.",
     },
     secondary: {
-      cause:
-        'August 991 sets a clash in Essex near Maldon and the Blackwater in the longer record. The shorter record names Essex alone and calls the fight a conflict between Saxons and Viking raiders. Earl Byrhtnoth appears only in the longer record. Because he is not named twice, no commander is listed on the card.',
-      what:
-        'The Vikings, or Viking raiders, took the victory. One account calls the losers Saxons. The other calls them English led by an earl who was killed, a fate the shorter record does not state. An Old English poem about the fight is tied to the shorter record. That poem is not required for the shared course.',
-      consequence:
-        'The English side lost. The longer record moves on to tribute paid to the Danes after the earl’s death. That tribute figure is not in both. A date of 10 or 11 August is single. The result kept is a Viking victory near Maldon in 991.',
+      cause: "The late Anglo-Saxon realm was rich enough to draw fleets that preferred a sharp fight and a cargo of silver to a war of occupation. In 991 one such fleet met the men of the locality at Maldon instead of sailing on along the shore.",
+      what: "Opposing companies formed on either bank of a stream, which is how the verse opens the episode. Combat followed, and the seaborne side won. The lines keep the day alive through conduct, courage, and flight more than through a surveyor’s plan of the mud.",
+      consequence: "A lost afternoon on a tidal channel did not bring the realm down, yet it showed how dangerous one fleet still was. Manuscripts preserved a judgement on loyalty: some men stayed, and some ran. That moral picture outlasted the drill of the levy.",
     },
     university: {
-      cause:
-        'The late summer of 991 brought raiders against defenders in Essex. One narrative places the field near Maldon beside the Blackwater during the reign of Æthelred the Unready. The other calls the same year a conflict between Saxons and victorious Viking raiders without naming a river mouth or a king. Byrhtnoth is confined to the longer narrative, so he is not treated as a commander both records share.',
-      what:
-        'Where the accounts overlap, Viking raiders beat the English, or Saxons, in Essex near Maldon. One narrative names Earl Byrhtnoth and his thegns, says he was killed, and sets the clash by the Blackwater. The other prints no commander, no death, and no river, yet still records a Viking victory in 991. A celebrated Old English poem survives in the shorter tradition and is not part of the shared military description.',
-      consequence:
-        'Defeat fell on the English host. Sequels in a single narrative include tribute paid after the earl’s death and the part of Archbishop Sigeric in deciding that payment. Those figures and sums are not in both. Poem, topography, and a precise numbered day are likewise single. No shared commander is named. The consequence allowed by the pair is a Viking victory at Maldon in August 991.',
+      cause: "Heroic lay and shire defence meet awkwardly at this creek. The poem is interested in choice under pressure, in the shame of desertion and the credit of standing, which is a literary programme as much as a tactical report. Chronicle prose is interested in a royal policy that could not keep every estuary. Reading the verses as a plain minute of orders flattens them. Ignoring the victory and keeping only the speeches floats them free of 991.",
+      what: "The Old English poem already places the companies on opposite sides of an Essex stream and keeps the names of men who fled as well as of men who stood. Campaign detail piled on by chronicles specifies an August day, the death of Ealdorman Byrhtnoth, a possible Norwegian commander Olaf Tryggvason, several thousand fighters, and a later render of ten thousand pounds urged by Archbishop Sigeric of Canterbury. The Liber Eliensis, from the monks of Ely in the twelfth century, shrinks the English side to a handful. Those additions are arguable. A Viking win in Essex in 991 does not depend on them.",
+      consequence: "Payment after a lost battle became a habit that critics of the reign never forgot, and the poem supplied the moral language for that criticism. Whether the silver was wise insurance or a confession of weakness is a political argument the verses incline but do not settle. The historical floor is the defeat itself. Everything about sums, named earls, and the exact morning can be bracketed without losing Maldon as a Viking success on an Essex stream.",
     },
   },
-  note: 'One account gives 10 or 11 August 991 near Maldon beside the Blackwater in Essex and names Earl Byrhtnoth, killed in the fight. The other calls it a 991 conflict between Saxons and victorious Viking raiders and ties it to an Old English poem. Byrhtnoth is not in both.',
+  note: "Britannica records a fight in 991 in which Viking raiders beat the Saxons, remembered in an Old English poem that sets the sides on either bank of a stream in Essex and names both deserters and men who stood. The chronicle tradition dates 10 or 11 August 991 by the Blackwater, records Ealdorman Byrhtnoth’s death under Æthelred, allows a leader called Olaf, perhaps Olaf Tryggvason, estimates 2,000 to 4,000 Vikings, and notes 10,000 pounds paid after advice from Archbishop Sigeric. The year, the Essex defeat, and the poem are shared. Byrhtnoth and the August day are not.",
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Maldon', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/20201030174844/https://www.britannica.com/event/Battle-of-Maldon', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Maldon",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20201030174844/https://www.britannica.com/event/Battle-of-Maldon",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "At summer’s end, sea-borne fighters found local men nearby.",
+    what: "The sea-borne fighters triumphed in a bloody clash by that stream.",
+    consequence: "The local men were beaten by the dark stream.",
+  },
 };
 
 export const battleOfDyle891: EraEvent = {
@@ -1066,35 +1106,37 @@ export const battleOfDyle891: EraEvent = {
   figures: ['arnulf_of_carinthia'],
   levels: {
     primary: {
-      cause:
-        'In September 891 East Francia met Viking forces at the Battle of the Dyle in present-day Belgium.',
-      what:
-        'Arnulf commanded the Frankish side. One account calls him Arnulf of Carinthia and the other Arnulf of Germany.',
-      consequence:
-        'The Vikings were defeated. A day in June is told in only one account.',
+      cause: "Viking forces were campaigning against East Francia. In 891 King Arnulf fought them at the river Dyle, in what is now Belgium.",
+      what: "The engagement is called the Battle of the Dyle. Arnulf’s soldiers defeated the Viking force.",
+      consequence: "That Viking effort in Belgium was beaten. The victory on the Dyle belonged to Arnulf and to East Francia.",
     },
     secondary: {
-      cause:
-        'The fight belongs to September 891 on the Dyle in what is now Belgium, in one record’s wording. The other places a Frankish army against Vikings that month. Arnulf is the leader both name, though one styles him king in Germany and the other Arnulf of Carinthia. A date late in June appears only in the longer record, so September is the month used.',
-      what:
-        'Frankish forces beat the Viking host. The chronology states outright that the Norsemen were defeated at the Dyle by Arnulf. The longer record tells manoeuvres on a swamp edge without a shared sentence of victory, yet it still carries a Frankish victory in its summary line.',
-      consequence:
-        'The Viking army lost on the Dyle. Later raids, Magyar help against Moravia, and revenge motives for earlier Frankish losses are each confined to one narrative. No shared count of standards captured is required. The shared ending is Arnulf’s defeat of the Vikings at the Battle of the Dyle in September 891.',
+      cause: "Seaborne companies had been living off a divided realm and needed a river base for inland strikes. The eastern king treated the Dyle position as a direct threat and brought an army to close it during 891, rather than leave neighbouring districts open to riders from the camp.",
+      what: "Frankish troops found the northerners by the watercourse that names the combat and broke their stand. Control of the ranks was firm enough to turn a riverbank struggle into a victory contemporaries recognised. No common sketch of the formations survives, only the outcome and the stream.",
+      consequence: "Success on that watercourse strengthened the king’s hand against seaborne enemies and showed his realm could still win a set engagement. Neighbours who had been paying or fleeing could point to a ruler willing to fight. This blow ended that concentration, not every later cruise.",
     },
     university: {
-      cause:
-        'September 891 set Arnulf’s East Frankish power against a Viking fleet and army on the Dyle near later Leuven. The chronology equates the ground with present-day Belgium and calls him Arnulf of Germany. The longer record names Arnulf of Carinthia and says the battle is known through several chronicles. A June day before the main clash is single. The cause kept is the September meeting at the Dyle.',
-      what:
-        'Arnulf commanded the winning Franks in September 891. One narrative describes rear guards of mounted soldiers against ambush from a nearby swamp and tells of Viking commanders killed in the fight. The chronology does not narrate those moves and simply records defeat of the Norsemen at the Dyle by Arnulf of Germany. Sigfred and Gotfred appear only in the longer record, so they are not named here.',
-      consequence:
-        'The Vikings were beaten and withdrew from the field. Claims of thousands killed, many standards captured, and a June day before the clash are in the longer record alone. The chronology’s plain sentence of Norse defeat at the Dyle is enough for both. No shared count of the fallen is printed. The result they share is a Frankish victory under Arnulf at the Battle of the Dyle in September 891.',
+      cause: "Regino’s chronicle and modern readers such as Simon Coupland and Janet Nelson tie a fresh continental offensive to defeats suffered in Britain and to the turmoil after Louis the Stammerer died in 879, when two boys inherited a quarrelling kingdom. That explanation is a hypothesis about motive. The operational fact is simpler. A camp used for raids had become intolerable to Arnulf, who fought it in 891.",
+      what: "Annalists close to the eastern court, above all the Annales Fuldenses, with an echo in the Anglo-Saxon Chronicle, supply a September scene near Leuven and severe Norse losses under a king styled Arnulf of Carinthia. A compact regal list styles him Arnulf of Germany and leaves season and town unnamed. No excavation has produced a mass grave, so the scale of killing remains a literary report. Year, river, monarch, and northern defeat are the overlapping core.",
+      consequence: "Court writers present the watercourse as a restoration of royal nerve rather than as the expulsion of every fleet. Coupland’s reading, like the annals, allows only a pause before further violence in the Seine basin and the north. Calling the fight the end of the Viking age in Francia overstates a single success. It was a real victory with a short shadow.",
     },
   },
-  note: 'One account says the battle was fought in September 891 between East Francia and the Vikings and names Arnulf of Carinthia. The other says the Vikings are defeated at the Battle of the Dyle in present-day Belgium by Arnulf of Germany. A 26 June day is in only one account.',
+  note: "The battle narrative, drawing on the Annales Fuldenses and the Anglo-Saxon Chronicle, places the fight in September 891 near Leuven on the Dyle, with Arnulf of Carinthia defeating Vikings at heavy cost, and calls the peace short-lived. Munir A. Shaikh’s year 891 records the same defeat in present-day Belgium under the name Arnulf of Germany, without a month. Thousands of dead and sixteen standards are annalistic claims, not a second independent count.",
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Leuven_(891)', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Leuven_(891)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "As autumn began, fighters clashed with boat-raiders nearby.",
+    what: "A strong chief led the local men against the boat-raiders.",
+    consequence: "The boat-raiders lost the clash and many of them fell.",
+  },
 };
 
 export const odoOfParis: EraFigure = {
@@ -1143,35 +1185,37 @@ export const siegeOfJerusalem637: EraEvent = {
   figures: [],
   levels: {
     primary: {
-      cause:
-        'In the winter of 636 a Muslim army marched on Jerusalem and shut the city in. The Byzantine field army had already lost the battle of Yarmouk that year, and no relief came.',
-      what:
-        'The siege lasted about six months. The patriarch Sophronius gave up the city to the caliph Umar, who came to Jerusalem himself to take its surrender. The handover fell in 637 or 638.',
-      consequence:
-        'Jerusalem passed from the Byzantine Empire to the Rashidun Caliphate and stayed there. Muslim armies went on from the city to take the rest of Palestine and Syria.',
+      cause: "After the imperial army lost at Yarmouk in 636, nobody came to relieve Jerusalem, and a Muslim force shut the city in for a long siege.",
+      what: "Patriarch Sophronius handed the city to Caliph Umar in 637, though the final entry may have fallen in the spring of 638.",
+      consequence: "Jerusalem passed from the Byzantine Empire to the Rashidun Caliphate and remained under Muslim government.",
     },
     secondary: {
-      cause:
-        'Two accounts agree that the fall of Jerusalem followed the battle of Yarmouk in 636, which left the garrison in Palestine without hope of rescue. The longer account names the commander who invested the city, Abu Ubayda, and puts the siege in motion in November 636. The shorter account simply sets the city down as besieged once the Muslim armies had entered Palestine. Neither gives a reason inside the walls for the delay, and the strength of the two hosts is not settled.',
-      what:
-        'The blockade ran for roughly six months, and then the patriarch Sophronius agreed to surrender. Both accounts make him hand the city to the caliph rather than to a general, and the longer account says Umar travelled to Jerusalem in person to receive it. The shorter account dates that act to March or April 638, while the longer one prints 637 or 638, so only the pair of years is kept. One account adds terms about worship and a tax; the other does not print them, so they are left out.',
-      consequence:
-        'The city changed hands without being sacked, and the shorter account finds no sign that the conquest damaged it. The longer account sends other Muslim columns on from Jerusalem to finish the occupation of Palestine, and Caesarea held out until 640. Under the new rulers Jerusalem became a provincial town, and its name in official use stayed the old Roman-Byzantine one for generations.',
+      cause: "Once the clash on the Yarmuk had wrecked any prospect of rescue, investing camps gathered along the Judaean ridge. The prelate who followed Modestus watched the circuit while the ring closed tighter through the cold months, and no Heraclian column appeared on the roads from the coast.",
+      what: "Omar received the capitulation in March or April 638. St Sophronius accepted fair and honourable terms after a closure of about four months, and Arab soldiers entered a city whose eastern Roman era had ended.",
+      consequence: "The conquered town stayed provincial rather than a princely seat with paid chroniclers. Local Arabic writing on those decades is therefore thin, while church life went on under the new political masters.",
     },
     university: {
-      cause:
-        'The siege belongs to the first Muslim conquest of the Byzantine Levant, and both accounts tie it to the battle of Yarmouk of 636, which broke the field force that might have relieved the cities of Palestine. The longer account is precise about the investing commander, Abu Ubayda, and dates the blockade from November 636. The shorter one is content with the sequence: invasion of Palestine, siege of Jerusalem, surrender to the caliph. Details that sit inside a single account, such as the size of the host or the condition of the walls, are not carried forward here, and the year of the surrender is left open because the two accounts differ.',
-      what:
-        'The account that keeps the course of the siege gives it about six months and names Patriarch Sophronius as the man who negotiated the surrender, on the condition that he submit to the caliph alone. That condition explains the unusual feature both accounts keep, the caliph Umar crossing from Arabia to Jerusalem to receive the city himself rather than taking it through a deputy. The shorter account, a town history, records the same surrender to the caliph Omar and dates it to March or April 638. Its own chronology elsewhere allows 637, and the longer account prints 637 or 638, so the surrender is kept as an act of those two years, without pressing a season.',
-      consequence:
-        'What the conquest settled was sovereignty, not the shape of the city. The shorter account, writing from excavations, reports no destruction layer for the Muslim conquest of 638, and says the city went on under its Roman-Byzantine name before Arabic usage fixed on Bayt al-Maqdis and later al-Quds. The longer account follows the armies outward instead, with columns completing the occupation of Palestine and Caesarea resisting until 640. Read together the two give a transfer that left the population and the buildings in place while moving the city, and the road north to Syria, into Muslim hands.',
+      cause: "Michael Avi-Yonah and Shimon Gibson tie the investment to the collapse of imperial resistance in the Levant and see no serious hope of a relieving army after the decisive defeat. A parallel geographical notice ends the Christian imperial period in 636, under the caliph’s own authority, which pulls the opening of the blockade a year earlier than their March or April 638 handover. Between those notices sits a campaign span that opens in November 636. The strategic point is stable even where the months are not: once the field army had gone, the ridge city was isolated, negotiation replaced any expectation of a battle outside the walls, and the besiegers could draw supplies from Syria while the garrison could not be fed from the sea.",
+      what: "Akram’s figure of roughly twenty thousand men is attached to the investing corps, a list that also names Abu Ubayda ibn al-Jarrah, Khalid ibn al-Walid, Yazid ibn Abi Sufyan, Shurahbil ibn Hasana and Muawiya beside the caliph. The garrison is simply uncounted. Generous conditions are stressed where the closure is given as four months. The chronological knot is whether entry came in April 637 or in the spring of 638. Because this was not a court that hired historians, Arabic memory of the takeover is largely the single book al-Uns al-Jalil. Scholars treat that scarcity as a problem of evidence, not as a reason to doubt that the patriarch yielded the circuit in person.",
+      consequence: "Possession of the shrine city confirmed Rashidun control of inland Palestine and left the patriarchate in place under a new sovereign. The town did not become an imperial capital of the conquerors, which is why later Arabic historiography never accumulated a court chronicle of these months. Church building that Modestus had begun after the Persian occupation ceased to be an imperial programme. The wider Syrian war went on, but the handover is the moment Byzantine Jerusalem ends and Muslim Jerusalem begins, whichever month in 637 or 638 is preferred for the keys.",
     },
   },
-  note: 'One account dates the blockade from November 636 and the surrender to 637 or 638. The other has the city besieged from 637 and surrendered in March or April 638, so the year is kept open and only 637 is used on the timeline, the one year both accounts give the siege. The surrender terms are in the longer account only.',
+  note: "Avi-Yonah and Gibson start the siege in 637 and date Sophronius’s surrender to Caliph Omar to March or April 638, after Yarmuk. The campaign range is November 636 to April 637 or 638. A further notice gives four months, fair terms, and an end to Byzantine Jerusalem in 636 under Umar. Akram’s 20,000 besiegers are not matched by any figure for the garrison. Arabic local history of the city is thin because it was not a princely court; al-Uns al-Jalil is the work named for that tradition.",
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(636%E2%80%93637)', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/places/asia/israeli-political-geography/jerusalem', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(636%E2%80%93637)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/places/asia/israeli-political-geography/jerusalem",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "After a great defeat, no helpers came. Muslim fighters closed a holy city.",
+    what: "They waited many months. The city’s holy man handed it to their leader.",
+    consequence: "The holy city changed masters. Muslim fighters then took nearby lands.",
+  },
 };
 
 export const battleOfRoncevauxPass778: EraEvent = {
@@ -1183,29 +1227,40 @@ export const battleOfRoncevauxPass778: EraEvent = {
   fronts: ['iberia'],
   countries: ['Frankish Empire', 'Basques'],
   figures: [],
-  note: 'Both accounts place the fight at Roncesvalles in the Pyrenees in 778 and set Basques against Charlemagne’s returning army. One gives the day, 15 August, names Roland, and makes the ruined walls of Pamplona the motive. The other gives the year alone in a list of world events. The day is kept out of the date for that reason.',
+  note: "The fight belongs to 778 at Roncesvalles, or Roncevaux, in the Pyrenees, where Basques attacked Charlemagne’s force as it returned from a failed foray into Spain. The battle tradition adds 15 August, Roland’s death, the razing of Pamplona’s walls, and a rearguard wiped out, with a modern estimate of three thousand in the pass. Munir A. Shaikh’s year-entry records the Basque attack and the later Song of Roland, without the day or the commander’s fall. Refusal to lead another Iberian campaign in person belongs to the longer tradition.",
   mapNote: 'Roncesvalles is the Pyrenean pass where a Basque attack destroyed the Frankish rearguard in 778, on the road back from Pamplona.',
   levels: {
     primary: {
-      cause: 'In 778 Charlemagne led a Frankish army across the Pyrenees into Spain and failed to take the city he came for. On the way home he pulled down the walls of a Basque town, and the army stretched out again through the mountains.',
-      what: 'Basque fighters fell on the rear of the retreating army in the pass. The Frankish rearguard was cut off, held its ground, and was killed to the last man, among them a commander named Roland. The attackers won.',
-      consequence: 'Charlemagne never led an army in Spain again and left later campaigns to his generals. Roland’s death made him a legend, and a French epic poem about the fight was sung long afterwards.',
+      cause: "In 778 Charlemagne led a Frankish host across the Pyrenees into Spain, failed in his errand, and turned back through the mountains.",
+      what: "Basque fighters struck the returning column at Roncevaux and beat the Frankish party trapped in the pass.",
+      consequence: "The king left the peninsula without the prize he had sought, and the ambush later fed a French heroic song.",
     },
     secondary: {
-      cause: 'Charlemagne crossed the Pyrenees in 778 after envoys from Zaragoza offered submission if he would help them against a rival. The Frankish king came, took no city, and turned back after more than a month before the walls. Before crossing home he pulled down the walls of Pamplona, the Basque capital, an act one account names as the reason the Basques came down on his column. The retreat spread the army out over the passes, and the rear was left with few men and no room to form up.',
-      what: 'The blow fell on the rearguard of Frankish lords as the army moved back across the Pyrenees. That rearguard was cut off, made a stand, and every man in it was killed, among them Roland, a Frankish commander whose name later writers set at the centre of the poem. The attackers were Basques, and one account gives their motive as the ruined walls of Pamplona, their capital. Casualties on the winning side are unknown, and the size of the force that crossed the pass is only a modern estimate, some three thousand men.',
-      consequence: 'The pass became the only serious reverse of Charlemagne’s career, and he is said to have stopped leading armies in Spain himself, leaving such work to generals. Nothing was settled there: Frankish counts were set over border lands to the east in later years. What the field decided was remembered in verse rather than in charters. The Song of Roland, written by an unknown poet in the eleventh century, turned a mountain ambush into a feat of Christian knighthood and shaped how later knights thought of honour.',
+      cause: "The foray south of the watershed had already miscarried. On the road home the line of march thinned at Roncesvalles, where hillmen knew every slope and the heavy-armed visitors could not form a proper front.",
+      what: "They crashed into the hindmost ranks once the van was already ahead. The trapped lords held their place, and the gorge swallowed them. No Basque captain is named with any certainty.",
+      consequence: "Memory of that slaughter grew into the early twelfth-century poem La Chanson de Roland, the Song of Roland, long after the high road had gone quiet. Court singers kept the lament alive for generations.",
     },
     university: {
-      cause: 'The campaign of 778 sits inside a quarrel among Muslim rulers of the upper Ebro, and the sources differ over how far Charlemagne was invited, how far he improvised, and what he hoped to gain. One account has envoys from Zaragoza offering submission and gold; the deal struck at the end left him paid and the city untaken. His destruction of the walls of Pamplona is given by one account as the provocation for the rising in the pass, while older notices record only the loss of the rearguard. The character of the attackers is also disputed: later tradition recast the Basques as a vast Saracen host, though the Basques of the period were mainly pagans and Charlemagne had been allied to some Muslim powers.',
-      what: 'Reconstructing the fight means separating an annal note from an epic. Early notices say the rearguard of the Frankish army was killed at Roncevaux on 15 August 778 and name no topography beyond the pass. The Song of Roland, some three centuries later, multiplies the enemy, adds a traitor at its centre, and gives Roland a set-piece action; readers treat its numbers as invention. A modern estimate puts three thousand Franks in the column against an unknown but large force. The tactical account that can be defended is short: a retreating column strung through a defile, a rear party cut off, a stand made where it stood, and annihilation, with no losses reported on the attacking side.',
-      consequence: 'Historiography treats Roncevaux twice over, once as a military episode and once as a memory. As an episode it closed nothing: Charlemagne kept his interest in the northern Spanish border, counts were installed in the March, and a second battle at the same pass followed in 824. As memory it mattered more than the loss, since the eleventh-century poem made Roland the model of the loyal knight, a figure said to have been recited before Hastings and rewritten across Europe as Orlando. Charlemagne’s own practice is the clearest military consequence reported, since he is said to have led no further Spanish campaign in person. Casualty figures for the victors are not given, and the names offered as their leaders remain speculation.',
+      cause: "Pamplona’s dismantled walls supply a motive in the Frankish telling: mountain communities had a grievance as the column withdrew. Command on the Basque side stays guesswork, with Lupo II of Gascony, Ximeno the Strong, and Bernardo del Carpio all proposed and none proven. The fifteenth of August belongs to the battle tradition. The bare year 778 is what the short chronology secures.",
+      what: "Roland, a commander in the Frankish retinue, stands among the dead in that longer telling, and with him the rearguard is said to have been cut down to the last man. A modern estimate puts some three thousand soldiers on the road through the defile, against an attacking force described only as large. The poem later makes him a paladin and a model of vassal loyalty, far beyond what the ground itself can show.",
+      consequence: "Charlemagne never again took personal command of an expedition in Iberia, leaving later campaigns there to his generals. Written versions multiply, and some enlarge or alter the killing. The historical residue is narrower: a Basque success against men at the rear of a failed southern foray, remembered until it became epic. Heroic glory should not be mistaken for a muster roll.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "A great king crossed high mountains into Spain and then turned home.",
+    what: "Mountain people struck the back of his line. Every man in that rear party died, one famous captain among them.",
+    consequence: "The king never brought fighters back there. Songs afterwards made the dead captain famous.",
+  },
 };
 
 export const battleOfSpercheios997: EraEvent = {
@@ -1217,29 +1272,40 @@ export const battleOfSpercheios997: EraEvent = {
   fronts: ['balkans'],
   countries: ['Byzantine Empire', 'Bulgarian Empire'],
   figures: [],
-  note: 'Both accounts put the battle in central Greece on the Spercheios river and name Samuil against Nikephoros Ouranos. One gives 16 July 997, the year 997, and ground near the city of Lamia. The other enters the fight under the year 996. The card carries the year alone, and the disputed year and the day are recorded here.',
+  note: "Ioannes Scylitzes’s Synopsis Historion is the history named for this fight, and his chronicle picture shows Ouranos putting the Bulgarians to flight on the Spercheios near Lamia in 997, with Samuil wounded. The heading adds 16 July and about 12,000 captured, and leaves Byzantine losses unknown. Munir A. Shaikh’s year-list prints 996 and 998 among outside events and does not narrate the river, the day, or those captives.",
   mapNote: 'The Spercheios is the river in central Greece where Nikephoros Ouranos crossed at night and broke the Bulgarian army of Samuil in 997.',
   levels: {
     primary: {
-      cause: 'Bulgarian raiders had been crossing into Greece for years, and in 996 a Bulgarian army pushed far south. A Byzantine army under the general Nikephoros Ouranos came after them and caught them beside the Spercheios river.',
-      what: 'The two armies faced each other across the river for days. The Bulgarian tsar believed the Byzantines could not cross and left his camp unguarded. Ouranos found a ford, crossed at night, and attacked at dawn. Most of that army was destroyed or captured.',
-      consequence: 'The Bulgarian army was broken, and its raids into southern Greece stopped. The tsar and his son escaped by lying among the dead. Byzantine control of Greece was secure for the next phase of the war.',
+      cause: "Samuil of Bulgaria and his son Gavril Radomir led a raid deep into central Greece, and Nikephoros Ouranos marched to stop them.",
+      what: "In 997 Ouranos put the Bulgarians to flight on the shores of the Spercheios near Lamia, and Samuil was wounded as the Byzantines won.",
+      consequence: "The southern raid collapsed. Bulgarian losses were devastating, and that army could not hold a base in central Greece.",
     },
     secondary: {
-      cause: 'After the Bulgarian victory at the Gates of Trajan in 986 the Byzantine empire fell into civil war, and its Syrian frontier took what strength was left. Tsar Samuil used those years to raid south into Greece. When a Bulgarian army came back in 996, Basil II left the pursuit to Nikephoros Ouranos, a trusted general, who followed the raiders as they withdrew north with their plunder. The two hosts met on the Spercheios, a river in central Greece near the city of Lamia, where an army returning north had to pass.',
-      what: 'The Spercheios divided the two camps, and for several days neither general offered battle. Samuil judged the river impossible to force and stopped guarding his camp. Ouranos searched for a crossing, found a ford, led his army over during the night and fell on the Bulgarian camp at dawn. Resistance collapsed before it could form. The larger part of the Bulgarian army was killed or taken, and around twelve thousand prisoners are reported. Samuil, wounded, escaped with his son Gavril Radomir by pretending to be dead among the bodies until dark.',
-      consequence: 'The victory broke the Bulgarian field army in the south and ended its long raids into Greece and the southern Balkans, a result one account describes as the virtual destruction of that army. It left Basil II free to press the western frontier at his own pace, and the war ran on for another generation. Nothing in the battle ended Bulgarian statehood, and the tsar survived the field, so its weight in the longer war rests on reading rather than on the day’s result.',
+      cause: "Long seasons of the Byzantine–Bulgarian wars had already burned through Thrace and repeated assaults on Thessalonica before the offensive dropped into Hellas. During 997 Samuil carried the war to the Spercheios valley, the corridor above Lamia, with Gavril Radomir beside him. Constantinople answered by sending the general Nikephoros Ouranos, who treated the river itself as the line a raiding host must not be allowed to keep.",
+      what: "A picture in the chronicle of John Skylitzes shows Bulgarian soldiers running before Ouranos along that water. The prose of the campaign places the rout in 997 on those shores. Samuil left the field wounded, so the tsar had been in the fighting and had survived it. His son stays on the list of Bulgarian leaders who faced the imperial army there.",
+      consequence: "Flight at the river ended any chance of turning central Greece into a Bulgarian base. The same war-list still runs onward, with Skopje named after this clash, so the duel did not finish in the valley. What changed was the southern axis: the raid that had reached Lamia went no further as an occupation.",
     },
     university: {
-      cause: 'The date is not settled. The fullest narrative puts the battle on 16 July 997, while a chronology of world events enters it under 996, and the two readings turn on whether the raiding season or the battle is being dated. The strength of either army is not given by any account, and the prisoner count of about twelve thousand is reported as what was said rather than as a settled tally. The grounds of the campaign are better documented: the Bulgarian success at the Gates of Trajan in 986, the civil war that followed for Basil II, and pressure from the Fatimids in Syria, all of which left Greece exposed to raids for a decade.',
-      what: 'Ouranos’ night crossing is the pivot of every account, and its details come from John Skylitzes, whose eleventh-century synopsis is the main narrative. That narrative is compressed and moralising, and the topography cannot now be fixed with confidence, which is why the crossing place goes unnamed in modern discussions. The tactical sequence is consistent: a river line held for days, confidence that a crossing was impossible, a ford found, a dawn assault on an unguarded camp, and a collapse. The reported capture of twelve thousand prisoners has been questioned as inflated, and losses on the Byzantine side are simply not recorded. Samuil’s escape by feigning death is the kind of anecdote that travels between accounts and is repeated with his son.',
-      consequence: 'Readers of the war disagree about what the Spercheios decided. One reading follows the sources’ own language and treats the battle as the end of Bulgarian offensive power in Greece, since the raids that had made Thessaly unsafe for a decade did not begin again. Another stresses continuity: Samuil recovered, held his own in the following years, and accounts still describe hard campaigning deep in Bulgaria afterwards. The institutional consequence is better attested than the battle’s rank, since Ouranos is reported to have been given charge of the Bulgarian lands later conquered, which suggests the field is remembered for the administration it made possible. No count of the dead survives, and the twelve thousand prisoners are handed down as a number said, not measured.',
+      cause: "Ioannes Scylitzes, in the Synopsis Historion, is the historian named for this campaign, and the Madrid manuscript of his chronicle supplies the scene of Bulgarians breaking before Ouranos. Place is the firmest claim: the shores near Lamia, in central Greece, inside the long struggle of the two empires. The narrative sentence is content with the year 997. A tabular heading compresses the collision into 16 July 997. That extra precision rests on the heading, so the valley and the year can be kept while the exact July day is treated as less secure.",
+      what: "Losses survive only as a rough pair of statements, not as a burial roll. The Bulgarian result is called devastating and is linked to about 12,000 men taken prisoner. The imperial column says only that the loss is unknown, and no strength is given for Ouranos. Nothing in the synopsis citation divides the dead from the captives, so the round thousands mark a collapse rather than a counted list of names. The wound recorded for Samuil confirms his presence and his survival. Naming Gavril Radomir with him puts the ruling house inside the camp when the line gave way.",
+      consequence: "A broken raiding host handed freedom of movement back to the imperial forces in Hellas. Later battle-names in the same sequence show that the wider war continued, which warns against reading one river rout as the end of Samuil’s power. The blank imperial casualty column also leaves open a real price paid by the winners. Nothing in the summary, however, suggests that Ouranos’s men were the army that left the valley destroyed. The strategic fact is narrower and firmer: the incursion into central Greece stopped here.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Spercheios', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Spercheios",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "Raiding fighters had gone deep inland. A chasing captain found them.",
+    what: "They waited on opposite banks. He slipped over in darkness and struck.",
+    consequence: "The raiding band was shattered and later trips ended. The chiefs pretended to be fallen.",
+  },
 };
 
 
@@ -1252,29 +1318,40 @@ export const verdun843: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['Frankish Empire'],
   figures: ['lothair_i', 'louis_the_german', 'charles_the_bald'],
-  note: 'Both accounts agree on August 843 and on the three sons of Louis I; the tenth day of the month is printed by one account only, so the date stays at the month. Fontenoy and Aix-la-Chapelle belong to the war that preceded the meeting and are told by other cards, so no line of advance is drawn here.',
+  note: "August 843 and the three surviving sons of Louis I the Pious are shared. The tenth day is in the signing clause only, so the date stays at the month. The Britannica summary describes a defeat at Fontenoy, which it places in present-day Belgium, and the loss of Aachen in 842, as the path to the meeting. Those earlier events are not drawn as a march for the treaty. Agobard of Lyon opposed the division as a wound to the church. Lothar kept a nominal imperial title over Francia Media, Louis the German took Francia Orientalis east of the Rhine, and Charles took Francia Occidentalis.",
   mapNote: 'Verdun on the Meuse, in present northeastern France, where the three brothers divided the Carolingian empire in August 843.',
   levels: {
     primary: {
-      cause: 'When Emperor Louis I died in 840, his surviving sons fought for his empire, and in August 843 they met at Verdun to divide it.',
-      what: 'The treaty partitioned the Carolingian empire among Lothar I, Louis the German, and Charles the Bald, with Lothar confirmed in the imperial title.',
-      consequence: 'The single realm of Charlemagne was divided into three kingdoms, a first partition that foreshadowed the countries of western Europe.',
+      cause: "The surviving sons of Emperor Louis I needed peace, and in August 843 they made it at Verdun.",
+      what: "Lothar kept an imperial title and a long middle kingdom. Louis the German took the east. Charles the Bald received the west.",
+      consequence: "Charlemagne’s single empire split into three. This first partition began the breaking up of the realm he had built.",
     },
     secondary: {
-      cause: 'Louis I, called the Pious, had planned inheritances for his elder sons, but from 829 onward his attempts to carve out territory for his younger son Charles led the elder brothers into revolt. After the emperor died in 840, open warfare broke out. Louis the German allied with Charles, and the two defeated the eldest brother, the emperor Lothar I, at Fontenoy in June 841. Driven from Aix-la-Chapelle, Lothar sued for peace, and the settlement took more than a year of negotiating to reach.',
-      what: 'The agreement reached at Verdun in August 843 split the empire into three shares. Lothar I kept the imperial title and received a long central strip of territory, a middle kingdom running from the Low Countries through western Germany and eastern France into much of Italy. Louis the German took the lands east of the Rhine, and Charles the Bald the west. One account dates the signing to the tenth day of the month; the other gives only the month itself.',
-      consequence: 'The treaty was the first stage in the dissolution of the empire Charlemagne had built, and it foreshadowed the formation of the modern countries of western Europe. Further partitions followed at Prüm, Meerssen, and Ribemont, yet the threefold division of 843 left the lasting outline of a western kingdom, an eastern kingdom, and a contested middle strip between them.',
+      cause: "Each sibling already sat in a heartland before the diplomats met: the eldest in Italy, the German Louis in Bavaria, and Charles in Aquitaine. Talks had run for more than a year after battlefield ruin and the loss of Aachen.",
+      what: "Rank stayed with Lothar, yet it gave him only nominal overlordship of the others’ lands. He received Francia Media, a central strip through the Low Countries and the Rhineland, Lorraine, Alsace, Burgundy, Provence, and much of Italy. Louis received Francia Orientalis beyond the Rhine. Charles received Francia Occidentalis, essentially the remainder of modern France.",
+      consequence: "That middle share was awkward to defend and did not survive as one state. Its failure deepened Italian disunity for centuries, while the Rhine frontier remained a standing argument among Frankish heirs.",
     },
     university: {
-      cause: 'The division grew out of the Frankish habit of sharing inheritance among sons, sharpened by one emperor’s attempt to rewrite the shares late in his reign. One account presents the treaty as the formal end of a civil war among the sons of Louis I and dates the agreement to the tenth of August 843. The other locates the same settlement in August of that year, reached after the victory of the younger brothers over Lothar at Fontenoy and his expulsion from Aix-la-Chapelle. Both make the partition a negotiated close to a dynastic war rather than a conquest, and both keep the imperial title with the defeated elder brother.',
-      what: 'The shared act is a three-way partition of a united empire, agreed at Verdun in northeastern France. One account describes it as the first of four treaties that carved the Carolingian realm into pieces, followed by Prüm, Meerssen, and Ribemont, and names the three recipients as the surviving sons of the emperor. The other supplies the geography of the shares in fuller colour: a middle kingdom of imperial dignity, an eastern kingdom beyond the Rhine, and a western kingdom under Charles. The day of the month survives in only one account, while the year, the place, and the three names stand in both.',
-      consequence: 'Both accounts call the treaty the opening stage of dissolution, the first breaking of the empire Charlemagne created, and both see in its lines a foreshadowing of the modern countries of western Europe. That judgment is easy to over-read, since the frontiers shifted at once and Lothar’s middle kingdom soon fractured again; yet the two western and eastern cores proved durable enough to be remembered as beginnings. The middle strip, wealthy and undefended, became the recurring prize and battlefield of later European diplomacy, which is perhaps the sharpest thing the partition bequeathed.',
+      cause: "Agobard, archbishop of Lyon, opposed cutting the patrimony apart, arguing that such a cut would also split the church. The settlement opened a series of four Carolingian partitions, followed by Prüm in 855, Meerssen in 870, and Ribemont in 880. Leopold von Ranke treated the occasion as a beginning of German history in a national sense that later readers have used and have also doubted.",
+      what: "The tenth of August stands in the detailed signing clause. August 843 is the date safe to teach. Geography of the central portion runs through present-day Belgium, the Netherlands, western Germany, eastern France, Switzerland, and a large part of Italy. The German brother’s portion lay beyond the great river. The Bald brother’s portion was what remained of the country now called France.",
+      consequence: "Imperial rank did not make the eldest master of his siblings’ kingdoms. Later centuries tugged at those central lands, above all Alsace-Lorraine, confirmed as French territory in 1945, more than a thousand years after the oaths. That modern endpoint is a reminder of how long the middle strip stayed contested, not a destiny the brothers could see.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Treaty_of_Verdun', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Treaty-of-Verdun', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Treaty_of_Verdun",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Treaty-of-Verdun",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "The brothers wanted one huge land after their father was gone.",
+    what: "They split the wide land into separate pieces and shared the crown.",
+    consequence: "The big land became several smaller ones across the west.",
+  },
 };
 
 export const battleOfTheZab750: EraEvent = {
@@ -1306,9 +1383,20 @@ export const battleOfTheZab750: EraEvent = {
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Zab', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/topic/Abbasid-caliphate', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Zab",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2024/https://www.britannica.com/topic/Abbasid-caliphate",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Another clan schemed to topple the reigning house. Its leader rebelled and pushed his columns toward the sunset lands.",
+    what: "The clash came on a wide waterway. The ruler’s bigger crowd split and bolted.",
+    consequence: "Power changed hands before night. The newcomers’ realm endured for many generations.",
+  },
 };
 
 export const abuMuslim: EraFigure = {
@@ -1376,9 +1464,20 @@ export const battleOfQadisiyyah636: EraEvent = {
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_al-Qadisiyyah', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/event/Battle-of-al-Qadisiyyah', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_al-Qadisiyyah",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2024/https://www.britannica.com/event/Battle-of-al-Qadisiyyah",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Persia’s ruler gathered fighting beasts and a vast multitude. He hoped to recover the land of the two rivers.",
+    what: "Blows went on for a few sunrises. The enemy chief was slain and his ranks scattered.",
+    consequence: "No Persian force remained in that land. The victors entered the royal seat before spring.",
+  },
 };
 
 export const vouille507: EraEvent = {
@@ -1390,30 +1489,56 @@ export const vouille507: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['Franks', 'Visigoths'],
   figures: ['clovis_i'],
-  note: 'Both families give the year 507 and both name the field the sources call Campus Vogladensis near Poitiers, so the pin follows the traditional identification at Vouille in the modern Vienne. One account reports the field has long been placed at Vouille but is now often held to lie at Voulon, also near Poitiers, and the site article itself prints Vouille, so the older name carries the pin and the revision is left on the record here. The killing of the Visigothic king Alaric by the Frankish king in the melee is printed only as an allegation, so the retelling keeps it as an allegation. The consulship granted from Constantinople afterwards appears in only one family, and no march is drawn: neither account orders the route by which either king reached the field.',
+  note: "The year is 507. Gregory of Tours, writing more than fifty years later, sets the meeting on the plain of Vouillé ten miles from Poitiers and says Clovis slew Alaric. Later retellings call that killing an allegation. Encyclopaedia Britannica records the older name Vouillé for Campus Vogladensis and notes that the field is now often placed at Voulon, also near Poitiers. Anastasius afterwards granted an honorary consulship.",
   mapNote: 'Vouillé, in the modern department of Vienne near Poitiers, the plain the sources call Campus Vogladensis; Toulouse lies to the south. Some modern scholarship places the fighting instead at Voulon, also near Poitiers.',
   levels: {
     primary: {
-      cause: 'The Frankish king Clovis wanted the rich land of Aquitaine, which the Visigoths held. He called their faith wrong and marched west with a large army to take it.',
-      what: 'In the spring of 507 the two hosts met near Vouillé, close to Poitiers. The Franks drove straight into the Visigothic line in hard hand-to-hand fighting, and King Alaric went down dead.',
-      consequence: 'The Visigoths lost their best land and gave up Toulouse. Clovis kept the south-west of Gaul, and the emperor far away sent him a great honour.',
+      cause: "Clovis treated Arian worship as a pretext for war and led a Frankish host to seize Aquitaine, the wealthy province Alaric II ruled.",
+      what: "In 507 the hosts met on the ground Latin writers call Campus Vogladensis, long identified with Vouillé, and Alaric II died in the Frankish victory.",
+      consequence: "Aquitaine passed to the Franks, the Visigothic court forfeited Toulouse, and Anastasius later granted Clovis an honorary consulship.",
     },
     secondary: {
-      cause: 'Clovis had already broken the Alemanni and pressed the Burgundians in the Rhône valley, so his growing power menaced the territory Alaric II governed from Toulouse. Alaric tried to keep the treaty his father had made with the Franks, yet Clovis turned Visigothic Arian Christianity into an excuse for invasion, and churchmen later presented the war as an assault on heresy. The Ostrogothic king Theodoric the Great brokered no lasting settlement; his mediation collapsed, and the Frankish army moved into Aquitaine aiming at Alaric’s centre of power.',
-      what: 'The fighting belongs to the spring of 507 on the plain the notices call Campus Vogladensis, near Poitiers in the Vienne. Frankish columns were slowed by a rain-swollen Vienne river, yet they closed with the enemy south of Vouillé. Clovis held his missile troops at the rear and sent the rest forward to fight hand to hand. The Visigothic host was larger and better equipped, but every Auvergnat commander except Apollinaris of Clermont was killed, the line wavered, and Alaric fell in the press, by one account at Clovis’s own hand.',
-      consequence: 'Vouillé handed the Franks the whole of Gallia Aquitania. Clovis pushed on and plundered the royal treasure at Toulouse, while the shattered Visigothic army fell back on Septimania, the narrow Mediterranean strip that they still held. Alaric’s illegitimate son Gesalec tried to organise a counterstrike at Narbonne and was deposed and killed when Burgundian allies of the Franks took the town. In Constantinople the emperor Anastasius I named Clovis an honorary consul and patrician, folding the Frankish court into Roman ceremonial rank.',
+      cause: "Gregory of Tours, writing more than fifty years afterwards, casts the king’s wars after baptism as Christian triumphs and makes Visigothic Arian belief the sermon of this campaign. Alaric II, an Arian like his father Euric, had tried to keep his father’s peace with the Franks and had eased pressure on Catholics before the council at Agde.",
+      what: "The armies met in spring 507 on the plain Gregory calls Vouillé, at the tenth milestone from Poitiers. One side wished to fight at a distance and the other to close. When the Goths broke, Gregory says Clovis himself slew their king. Later retellings treat that blow as an allegation made in the melee, while Gregory states it outright.",
+      consequence: "Frankish columns then took the royal treasure in the south and took control of the south-western districts, while the Visigoths drew back on Septimania. Anastasius answered the victory with an honorary consulship and the rank of patrician. The older map-name Vouillé remains the usual pin, beside the revision that puts the same field at Voulon.",
     },
     university: {
-      cause: 'The campaign of 507 sits where confession and law meet. Alaric II, heir to the arrangements his father Euric had imposed on Gaul, had issued the Lex Romana Visigothorum in 506 and preferred to preserve the Frankish treaty; the Frankish king instead made Visigothic Arianism a pretext for war, a framing Gregory of Tours later moralised into a campaign against heresy, with Clovis giving gifts to churches and invoking St Martin of Tours before the battle. Recent work on Clovis complicates that picture, since he may have leaned toward Arianism before accepting Catholic baptism. Strategic logic was plainer than the pious language: success over the Alemanni in 496 and the humiliation of the Burgundians in 500 had enclosed the Visigothic heartland, whose capital lay at Toulouse, and Ostrogothic diplomacy under Theodoric the Great proved too slow to guard the frontier.',
-      what: 'Gregory of Tours wrote more than fifty years after the event and cast it as a Christian victory, so the tactical record reaches us wrapped in hagiography. Topography is contested: the field was long identified with Vouillé, the Campus Vogladensis of the notices, while recent scholarship relocates the fighting at Voulon near Poitiers. What survives of the operational narrative is comparatively concrete. A rain-swollen Vienne delayed the Frankish approach; missile troops were massed behind the main block; the decision was forced at close quarters. The Visigothic army, superior in numbers and equipment, lost nearly all its Auvergnat officer corps apart from Apollinaris of Clermont, whose survival hints at how contingent the collapse was. Royal death decided the issue: Alaric fell in the melée, and the tradition that Clovis struck the blow is transmitted as allegation rather than fact.',
-      consequence: 'Frankish mastery of Gallia Aquitania redrew the successor map of the west. Toulouse and its movable wealth passed to Clovis; the Visigothic kingdom contracted to Septimania and the Hispanic plateau, and Alaric’s illegitimate son Gesalec failed to rebuild an army at Narbonne before Burgundian auxiliaries in Frankish interest destroyed him. Ostrogothic arms eventually arrested further Frankish expansion, so Vouillé fixed a frontier rather than annulling a rival kingdom. For Constantinople the outcome was diplomatic capital: Anastasius I conferred an honorary consulship and the patriciate, binding the Frankish court into Roman ceremonial hierarchy without conceding territory. The battle then acquired a second life as narrative infrastructure, since modern scholarship has marketed it as the moment France began, a framing resting on later ideas of national origin rather than on the thin Merovingian evidence.',
+      cause: "The war’s justification is inseparable from Gregory’s church history. He places Clovis’s baptism in 496, compares him with Constantine, and presents the Visigothic campaign of 507 as a blow against Arian heresy, rewarded because the king had courted St Martin of Tours. Alaric II’s own record is more administrative than theological: he authorised a Catholic council at Agde in 506 and issued the Breviary, the Lex Romana Visigothorum, for his Roman subjects. The Frankish pretext and the Gothic law code belong to the same year-cluster, and the invasion follows the failure of the peace Alaric had tried to maintain.",
+      what: "Location is the live scholarly question. Gregory’s plain of Vouillé, ten miles from Poitiers, is the Campus Vogladensis of the Latin name, traditionally glossed as Vouillé in Poitou. A revision now places the same engagement at Voulon, also near Poitiers. The older name remains the usual identification because Gregory prints it, and the revision stands beside it. On the death of Alaric, Gregory is direct: after the Goths fled, Clovis slew the king. Other retellings call that stroke an allegation and do not claim an eyewitness roll.",
+      consequence: "The Franks took Aquitaine and Toulouse, plundered the royal treasure, and left the Visigoths Septimania. Gregory records the honorary consulship from Anastasius, and later notices add the title of patrician. Gregory does not set down the roads by which either king reached the field, so the meeting near Poitiers is the located event. The consulship is a diplomatic aftershock, not a second battle, and it shows that Constantinople treated the Frankish victory as politically useful.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Vouille', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Alaric-II', publisher: 'Britannica' },
-    { url: 'https://www.britannica.com/biography/Clovis-I', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Vouille",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2024/https://www.britannica.com/biography/Alaric-II",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://web.archive.org/web/2024/https://www.britannica.com/biography/Clovis-I",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://web.archive.org/web/2024/https://www.britannica.com/biography/Clovis-I",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://sourcebooks.fordham.edu/source/gregory-clovisconv.asp",
+      publisher: "Fordham Medieval Sourcebook",
+    },
+    {
+      url: "https://sourcebooks.fordham.edu/source/gregory-clovisconv.asp",
+      publisher: "Fordham Medieval Sourcebook",
+    },
   ],
+  story: {
+    cause: "King Clovis wanted the rich country the Goths held. He marched west with a big army.",
+    what: "Near Poitiers the two sides fought hand to hand. The Gothic king fell dead.",
+    consequence: "The Goths lost their best farmland and Toulouse. Clovis kept the southwest of Gaul.",
+  },
 };
 
 
@@ -1450,6 +1575,11 @@ export const siegeOfAmorium838: EraEvent = {
     { url: 'https://www.britannica.com/biography/Theophilus-Byzantine-emperor', publisher: 'Britannica' },
     { url: 'https://www.encyclopedia.com/arts/culture-magazines/ode-conquest-amorium', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "A crowned man had struck far into enemy country. Next warm season a desert ruler advanced for the great reward.",
+    what: "His host ringed the walls. A local showed a soft spot. Fighters broke in and tore through the lanes.",
+    consequence: "Winners slew or chained vast crowds and burned his hometown. A fierce belief missed its final royal backer.",
+  },
 };
 
 
@@ -1494,6 +1624,11 @@ export const synodOfWhitby664: EraEvent = {
     },
   },
   sources: [{ url: 'https://en.wikipedia.org/wiki/Synod_of_Whitby', publisher: 'Wikipedia' }, { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Synod-of-Whitby', publisher: 'Britannica' },],
+  story: {
+    cause: "In a northern kingdom, people argued. They could not agree the date of a holy feast.",
+    what: "The ruler listened inside a nun’s house. He picked the far-off church’s way.",
+    consequence: "His kingdom followed that way. Some monks left for a distant island.",
+  },
 };
 
 export const pavia774: EraEvent = {
@@ -1525,6 +1660,11 @@ export const pavia774: EraEvent = {
     },
   },
   sources: [{ url: 'https://en.wikipedia.org/wiki/Siege_of_Pavia_(773%E2%80%93774)', publisher: 'Wikipedia' }, { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Desiderius', publisher: 'Britannica' }, { url: 'https://en.wikipedia.org/wiki/Pavia', publisher: 'Wikipedia' },],
+  story: {
+    cause: "The Lombard ruler troubled the pope. The pope asked the Franks for help.",
+    what: "A Frankish ruler shut their chief city. Hunger grew, and nobody came to save it. The Lombard ruler yielded the town.",
+    consequence: "The winner wore the Lombard crown too. Church lands felt safer.",
+  },
 };
 
 export const battleOfNahavand642: EraEvent = {
@@ -1536,29 +1676,40 @@ export const battleOfNahavand642: EraEvent = {
   fronts: ['asia'],
   countries: ['Rashidun Caliphate', 'Sasanian Empire'],
   figures: ['numan_ibn_muqarrin'],
-  note: 'One page spells the Arab commander An-Numan ibn Muqarrin and gives the Sasanian army to King Yazdegerd, who escaped toward Merv. The other calls the Arab commander Numan and names Firuzan as the man in the fortified camp. Both say about thirty thousand Arabs fought, and both say Numan and Firuzan died. A Sasanian total of one hundred and fifty thousand is called alleged in the shorter page and is only the top of a range in the longer one. The shorter page dates the king’s death to 651, after the conquest, and that year is not the year of this battle.',
+  note: "The year 642, a Rashidun victory at Nahavand near Hamadan, and about 30,000 Arab troops are shared. Encyclopaedia Britannica gives the feigned retreat, Firuzan in a fortified camp, an alleged 150,000 Persians, and 100,000 Iranian dead, and says both Nu’man and Firuzan were killed. The campaign narrative names An-Numan ibn Muqarrin and an army under Yazdegerd III, with Persian strength from 50,000 to 150,000, and Piruz Khosrow among the dead. Yazdegerd was killed by a miller at Merv in 651, before Hepthalite or Turkish help arrived. Peroz died in China.",
   mapNote: 'Nahavand, in the Iranian province of Hamadan, the town where an Arab army under Numan destroyed a Sasanian host in 642.',
   levels: {
     primary: {
-      cause: 'After Iraq had fallen, the Sasanian court still held the Iranian plateau and gathered a host to stop any further Arab advance. In 642 that host and an Arab army met at Nahavand.',
-      what: 'Numan, who commanded the Arabs, drew the Sasanian troops out of a fortified position by retiring. Their pursuit lost its order, the Arabs turned, and the Sasanian host was destroyed. Numan and the Sasanian commander Firuzan were killed.',
-      consequence: 'The Sasanian army was destroyed. The Arab conquest of Iran followed from the victory, and the plateau lay open to the armies that had won at Nahavand.',
+      cause: "After Iraq had fallen, the Sasanian court still held the Iranian plateau and in 642 gathered a great host at Nahavand to stop any further Arab advance.",
+      what: "Numan, with about thirty thousand men, pretended to retreat, drew the Persians out of their camp, and then destroyed them. He and their commander Firuzan were both killed.",
+      consequence: "The Sasanian field army was finished and the plateau lay open. Yazdegerd himself survived this battle and was killed only in 651.",
     },
     secondary: {
-      cause: 'The loss of Iraq had pushed the Sasanian king back onto the plateau, where a fresh army was assembled to bar the roads into central Iran. Arab forces under Numan came up to Nahavand in 642. Both accounts give that Arab force about thirty thousand men. The Sasanian side waited in a strong position rather than offering battle on open ground.',
-      what: 'Numan would not storm the position. He skirmished, then fell back as if beaten, and the Sasanian commander Firuzan left the defences to chase him. The chase stretched the horsemen through rough ground and narrow passes. The Arabs rallied, closed in, and cut the pursuers down. Numan died in the fighting, and so did Firuzan.',
-      consequence: 'The host that had stood on the plateau was gone, and the Arab advance into Iran continued from the victory. One telling calls the battle the opening of a lasting religious change in the country. The other stresses the disastrous defeat of the army and the conquest that followed. The king’s own end is not placed on this field by both, so it is left aside. What the day settled was the loss of that army.',
+      cause: "Ctesiphon and the Mesopotamian cities had already gone. Yazdegerd III still hoped to hold the Zagros approaches, and a mass levy assembled near Hamadan at Nahavand, also spelled Nihavand or Nahawand, before Hepthalite or Turkish help could arrive.",
+      what: "Firuzan, remembered also as Piruz Khosrow, kept a fortified position. After an indecisive skirmish Nu’man fell back. The Persians left their earthworks, and between two mountain defiles the pursuit was massacred on unfavourable ground. Both leaders died in the fighting.",
+      consequence: "Organised imperial resistance on the plateau collapsed, and the Arab conquest that followed carried Islam into Iran. By 651 a miller at Merv had killed the last Sasanian emperor. His son Peroz died later in China without restoring the realm.",
     },
     university: {
-      cause: 'Nahavand sits in the second stage of the Arab conquest, once the war had moved off the Iraqi plain and onto the Iranian plateau. Both pages date the clash to 642 and place it at Nahavand in Iran. Arab command is given to Numan. The man opposite him in the fighting, in both tactical accounts, is Firuzan, posted inside a fortified camp that the Arabs did not try to carry by assault.',
-      what: 'The shared operational picture is a deliberate retirement. Firuzan’s troops held favourable ground. Numan skirmished, then withdrew in order, and the Sasanian horse left the camp to follow. Once that column was extended through broken country and between defiles, the Arab force turned about and attacked from the flanks. Neither page supports a settled Sasanian headcount: one calls a very large figure alleged, and the other prints a range, so the only strength kept is the Arab thirty thousand. The melee killed Numan and Firuzan alike.',
-      consequence: 'The political result is the collapse of the field army that had shielded the plateau. Later fighting in outlying provinces is a separate story and is not required to explain the day. What both pages allow is narrower: a pitched battle won by drawing the enemy off strong ground, the death of both commanders, and a victory from which the Arab conquest of Iran went on.',
+      cause: "Nahavand belongs to the second stage of the conquest, after Iraq, when the remaining military class of the empire tried to make the high ground a barrier. The larger reading of Persian numbers, a host drawn from soldiers, clergy, farmers, artisans and peasants, is offered precisely because seventh-century wars had already thinned the regular ranks, and a vast paper total is therefore both tempting and suspect. Yazdegerd’s search for Hepthalite and Turkish allies shows the battle was also a diplomatic race: the king needed steppe manpower that did not arrive in time for this field.",
+      what: "The tactical account gives Nu’man about thirty thousand Arabs against an alleged one hundred and fifty thousand, entrenched until a feigned withdrawal pulled Firuzan into the defiles. That pursuit is judged a major error. The campaign roster names An-Numan ibn Muqarrin against an army under the king and marks heavy losses on both sides, with Persian strength only as a band from fifty thousand to one hundred and fifty thousand. Iranian dead said to number one hundred thousand sit inside the same inflated arithmetic. What survives the arithmetic is the sequence: camp, feint, defile, death of both commanders.",
+      consequence: "Later writers treat the defeat as the point at which Arab settlement of Iran became possible, and they connect it with the eventual Islamization of the plateau. Consolidation after the victory, and the completion of the conquest at the emperor’s death in 651, are a nine-year process, not an afternoon. Peroz’s failed restoration, ending in China, shows that dynastic legitimacy outlived the field army without recovering a state. Debates over the paper strength of the levy do not reopen the military result.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nahavand', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Nahavand', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Nahavand",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Nahavand",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Persia’s court still ruled the high country. It mustered fighters to block newcomers.",
+    what: "The Arab captain pretended to fall back. The chase became a muddle, and his men smashed them.",
+    consequence: "Persia’s big host was smashed. The high country then lay open.",
+  },
 };
 
 export const numanIbnMuqarrin: EraFigure = {
@@ -1588,29 +1739,40 @@ export const battleOfPoson863: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Byzantine Empire', 'Emirate of Melitene'],
   figures: ['petronas', 'umar_al_aqta'],
-  note: 'Both pages give 3 September 863, Petronas, and the emir of Melitene, also called Malatya, and both say the Arab army was destroyed and the emir killed. The longer page also calls the battle the Lalakaon, says the site has not been identified, and places it near the Halys about 130 kilometres south-east of Amisos. The shorter page calls the ground Poson, west of the Halys, which it names as the river now called the Kızıl, and says the emir had taken Amisus, now Samsun, on the way. Those modern town-names and the distance are in one page only.',
+  note: "The dated headings and the Britannica article give 3 September 863, Petronas, and the emir of Melitene, also called Malatya. Both say the Arab army was destroyed and Umar killed. The longer narrative also names the fight Lalakaon, says the site has not been identified, and looks near the Halys about 130 kilometres south-east of Amisos. A sentence there has the armies meet on 2 September. Britannica calls the ground Poson, west of the Halys, now the Kızıl, and says the emir had taken Amisus, now Samsun, on the outward march. Michael III, Karbeas, and the Paulicians remain uncertain.",
   mapNote: 'The fight of 3 September 863 is placed near Poson, by the Halys in northern Asia Minor. The exact ground has not been identified, so no town is marked.',
   levels: {
     primary: {
-      cause: 'Umar, emir of Melitene, led an Arab army as far as the Black Sea. On the march home in 863 a Byzantine force under the general Petronas stood in his way near the Halys.',
-      what: 'On 3 September the Byzantines surrounded the smaller Arab army near Poson and annihilated it. Umar was killed on the field.',
-      consequence: 'Melitene lost its emir and the army he had brought to the sea. The border war then turned, and Byzantine forces carried the fighting back toward the Arab lands.',
+      cause: "Umar, emir of Melitene, led an Arab army to the Black Sea. On the way home in 863, the general Petronas stood against him near the Halys.",
+      what: "On 3 September the Byzantines surrounded that army near Poson and destroyed it. Umar was killed on the field.",
+      consequence: "Melitene lost its emir and the host he had brought north. The border war turned, and imperial troops carried the fight back toward Arab country.",
     },
     secondary: {
-      cause: 'Melitene, the city one account also calls Malatya, was the base of the emir Umar, who in 863 pushed an Arab raid through Asia Minor until the Black Sea stopped him. Byzantine forces were gathered under Petronas and moved to cut the raiders off as they withdrew. The meeting ground lies near the Halys, at a place called Poson.',
-      what: 'The engagement fell on 3 September. Petronas had the larger host and closed the roads around the Arab column. The army was surrounded and destroyed in the fighting. Umar died there. Both pages set that fight near Poson, by the Halys.',
-      consequence: 'The raid that had reached the sea ended with the death of the emir and the loss of his men. Byzantine arms then took the war back toward the frontier. One account calls the victory a turning point that prepared later conquests. The other follows it with a counterstroke across the border. The shared result is the destruction of that army on 3 September 863.',
+      cause: "Umar al-Aqta pushed through the Armeniac theme and sacked the port of Amisus, turning only when open water stopped the march. A story that he ordered the sea itself whipped is best read as a borrowing from the tale of Xerxes, which modern criticism sets aside.",
+      what: "The Byzantine commander brought the larger host to ground west of the river now called the Kızıl. The invaders were encircled and annihilated. During the night both sides raced for a hill that blocked the only escape, and the Romans took it.",
+      consequence: "The success counts as a turning point in the long struggle with the caliphate’s border emirs. Follow-up attacks crossed the frontier, permanently breaking that emirate’s power, and they opened a road toward gains late in the tenth century.",
     },
     university: {
-      cause: 'The campaign of 863 is a raid that outran its retreat. Umar of Melitene reached the Black Sea, which both accounts treat as the furthest point of the incursion, and turned back into a countryside the Byzantines had had time to fill with troops. Petronas is the general both name at the head of that concentration. The ground they name is Poson, near the Halys. Neither page identifies a modern town on that ground.',
-      what: 'The battle itself was an encirclement, not a meeting of equal lines. On 3 September Petronas’s forces had already joined and held the exits. The Arab column, smaller and coming back from the coast, was surrounded and then annihilated. Umar was killed in the action. A report that the emperor stood with the army in person belongs to one tradition only and is left out. What the two pages share is the date, the name Poson, the Byzantine general, and the death of the emir inside a destroyed army.',
-      consequence: 'The day removed the principal raiding army of this frontier and the emir who had led it. Both pages treat the victory as more than a local repulse: one as the start of a counteroffensive across the border, the other as the opening of Byzantine gains later in the century. Those horizons are not the same sentence, so neither list of later gains is adopted. The consequence retained is the annihilation at Poson and the shift of the frontier war onto the attack.',
+      cause: "Names for the engagement include Lalakaon, Poson, and Porson, taken from a stream and a spot most scholars still cannot identify. They share only a setting in Paphlagonia within the Halys basin. A west-bank estimate and a south-eastern estimate, the latter on the road back from the sacked port, both circulate. Neither has produced the riverbed. Sketches of the homeward route still disagree about the bank, and no excavated camp confirms either sketch.",
+      what: "A narrative sentence brings the imperial columns together on 2 September to envelop the smaller force, while the dated headings put the fierce engagement on the third. The emperor’s own presence is marked uncertain, as is the death of the Paulician leader Karbeas and any part for Tephrike. Nasar is listed beside the commanding general. The Madrid Skylitzes later painted a combat of this frontier kind, an illustration rather than a locating plan.",
+      consequence: "In a single season the eastern commands removed three dangerous opponents, among them the governor Ali al-Armani in Armenia, killed in the autumn. Those successes were decisive. The chief threats along the borderlands were eliminated and the strategic balance shifted. Robert Curley, revising the short life of the battle, calls the general’s win the hinge that paved conquests of the later tenth century.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lalakaon', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Poson', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Lalakaon",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Poson",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "A raiding chief took his men out to the coast.",
+    what: "Enemy captains trapped the raiders and wiped the whole band out.",
+    consequence: "The raiding chief died there. Afterwards his foes pushed into his homeland.",
+  },
 };
 
 export const petronas: EraFigure = {
@@ -1658,29 +1820,40 @@ export const battleOfAchelous917: EraEvent = {
   fronts: ['balkans'],
   countries: ['Bulgarian Empire', 'Byzantine Empire'],
   figures: ['simeon_i'],
-  note: 'Both pages put the battle in 917 near Pomorie on the Bulgarian Black Sea, after a Byzantine fleet landed Leo Phocas at Anchialos, and both give the victory to the Bulgarian ruler, spelled Simeon in one page and Symeon in the other. The longer page dates the morning to 20 August, sets the fight on the Achelous near the fortress Tuthom, and names a village eight kilometres north of Anchialus, which it calls modern Pomorie. The Byzantine general is Phokas in that page and Phocas in the other. The day, the river, and the village are not in both.',
+  note: "The campaign narrative dates the Bulgarian victory of Simeon I over Leo Phokas to 20 August 917 on the Achelous near Tuthom, modern Pomorie, and cites about 15,000 Bulgarians against about 30,000 Byzantines. Balkan Military History places the Battle of Anchialos in 917 near modern Pomorie, spells the ruler Symeon, and describes Leo Phocas landed by the fleet, with Haldon’s picture of a prepared army perhaps 30,000 strong and possibly larger. The year, Pomorie, the Bulgarian victory, and Phocas are shared. The August day and the smaller Bulgarian figure are not.",
   mapNote: 'Pomorie, on the Bulgarian Black Sea, where Simeon defeated the Byzantine army in 917.',
   levels: {
     primary: {
-      cause: 'In 917 Bulgaria and Byzantium were at war again. A Byzantine army came ashore on the Black Sea, and the Bulgarian ruler Simeon brought his own army down to meet it.',
-      what: 'The battle was fought near Pomorie. Simeon’s Bulgarians broke the Byzantine force. The general who had landed that force was Leo Phocas.',
-      consequence: 'The victory left Simeon the stronger ruler in the Balkans. The Byzantine army that had come by sea was beaten, and the landing on that coast had failed.',
+      cause: "In 917 war between Bulgaria and Byzantium was fought again on the Black Sea coast near Pomorie.",
+      what: "Simeon’s Bulgarian army defeated the Byzantine force led by Leo Phocas. The fight is also known as Anchialos.",
+      consequence: "Bulgaria emerged stronger in the Balkans. Leo Phocas and the Byzantine army were beaten near Pomorie.",
     },
     secondary: {
-      cause: 'Peace between the two powers had failed before 917. Tribute and a proposed marriage, which both accounts mention, had been repudiated, and Bulgarian troops had already been raiding in Thrace. Byzantium answered by sea. A fleet put an army under Leo Phocas ashore at Anchialos, while Simeon kept his own host in the hills above the landing. The fight that followed is placed by both accounts near the modern town of Pomorie.',
-      what: 'Simeon came down from the heights against the army that had just landed. The battle near Pomorie ended in a Bulgarian victory and a heavy loss for the Byzantine side. Leo Phocas is the Byzantine commander both name. A numbered day in August, and a village north of the town, appear in only one account, so neither is part of the battle as both tell it.',
-      consequence: 'The landing failed, and the army brought to the coast was broken. Simeon, whose name the other account spells Symeon, remained the dominant power in the Balkans after the battle. One page goes on to an advance toward Constantinople. That march is not in the shorter account. The result both pages support is the defeat of the seaborne army near Pomorie in 917.',
+      cause: "Neither empire could ignore the coastal fortresses that watched the roads between Thrace and the Bulgarian lands. The campaigning season of 917 drew both hosts toward that shore, Simeon at the head of his own men and Phocas at the head of the imperial host.",
+      what: "Bulgarian soldiers broke the imperial line near the coast, and Phocas could not restore it. The names Achelous and Anchialos both cling to this Pomorie combat. Descriptions differ in spelling and in scenery, yet the Bulgarian success is constant.",
+      consequence: "The success enlarged Simeon’s authority and humiliated a major imperial army. Strategy in the Balkans now had to reckon with a Bulgarian ruler who had won in the open. Titles and marriages could be argued afterwards. The broken host was the immediate fact.",
     },
     university: {
-      cause: 'The war of 917 grew out of a broken settlement. Tribute and a proposed marriage had held the Bulgarian and Byzantine courts together after the previous fighting, and both were repudiated before this campaign. Simeon, spelled Symeon in the shorter account, then faced a Byzantine attempt to land a field army on his Black Sea coast. Leo Phocas commanded that landing at Anchialos. Simeon did not wait inland. He held the high ground above the beach and chose the moment to come down.',
-      what: 'Topography is only partly shared. Both pages put the fighting near modern Pomorie after the landing at Anchialos, and both date the war to 917. The longer page also names a river, a fortress, and a village to the north, and it prints a morning in August. None of those four details is in the other page. The action both support is a battle beside that coast in which the Bulgarian army defeated the force Leo Phocas had put ashore, with Simeon in command of the winners.',
-      consequence: 'The defeat removed the Byzantine field army from the coastal campaign and confirmed Simeon’s advantage in the Balkan wars of these years. How far the victory made him master of the whole peninsula, and whether he marched on the capital afterwards, is argued in the longer narrative and absent from the shorter one. Those claims stay out of the result. The shared sequel is a failed landing and a Bulgarian victory near Pomorie, with Leo Phocas’s army broken and Simeon still in the field.',
+      cause: "John Haldon treats Byzantine forces of this generation as sometimes badly handled and sometimes, as here, carefully assembled: palace tagmata, Asian divisions, and the troops of Thrace and Macedonia, with kataphrakts for the elite horse. A maritime arrival at Anchialos, and a Bulgarian wait in the hills above the beach, belong to that operational picture. Diplomacy before the rupture, including tribute and a proposed marriage, explains why the shore mattered. It is context, not the contact itself.",
+      what: "Totals are unstable. Haldon allows a figure perhaps as high as thirty thousand on the imperial side, while some reckonings go higher, and a Bulgarian total of fifteen thousand is cited apart from him. None of these is a closed ledger. A morning in late August, and the fortress-name Tuthom, occur in the long campaign write-up. The year 917, Pomorie, and the pair of commanders survive the spelling shifts between Simeon and Symeon, Phocas and Phokas.",
+      consequence: "Victory is read as proof that Bulgarian arms then outmatched imperial field forces across much of the peninsula, while the capital and the far south stayed out of reach. That reading explains Simeon’s later pressure for recognition. It should not be collapsed into a claim that Constantinople fell, which nobody maintains. The defensible result is a broken Byzantine army and a taller Bulgarian predominance after 917.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Achelous_(917)', publisher: 'Wikipedia' },
-    { url: 'https://www.balkanhistory.org/anchialos-917.html', publisher: 'Balkan Military History' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Achelous_(917)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.balkanhistory.org/anchialos-917.html",
+      publisher: "Balkan Military History",
+    },
   ],
+  story: {
+    cause: "Ships put enemy fighters onto a beach. The local chief hurried there.",
+    what: "Beside a coastal town the local fighters smashed the ship-borne men.",
+    consequence: "The local chief grew mightier. The ship-borne men went home beaten.",
+  },
 };
 
 export const simeonI: EraFigure = {
@@ -1710,32 +1883,40 @@ export const siegeOfConstantinople626: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Byzantine Empire', 'Avars'],
   figures: [],
-  note: 'Both accounts place an Avar attack on Constantinople in 626 and say the city was not taken: one says the Avars nearly succeeded in occupying the capital, the other that the failure of the siege saved the empire. June and July, a Persian army at Chalcedon, and the names Patriarch Sergius and the patrician Bonus are in the longer account only.',
+  note: "June and July 626, Shahrbaraz at Chalcedon, the Avar khagan on the European side, Patriarch Sergius, and the patrician Bonus belong to the siege narrative. George of Pisidia’s 80,000, Theodore Synkellos’s fewer than 8,000, and Hurbanič’s estimate near 15,000 do not agree. The navy’s hold on the Bosphorus kept the Persians from crossing. A chronology of events outside the Muslim world marks 626 without describing the attack. The city was not taken.",
   mapNote: 'Constantinople, capital of the Byzantine Empire, which an Avar army attacked in 626 and failed to occupy.',
   levels: {
     primary: {
-      cause: 'In 626 the Avars came from eastern Europe against Constantinople, the capital of the Byzantine Empire.',
-      what: 'They attacked the city and nearly occupied it. The siege failed, and the capital remained in Byzantine hands.',
-      consequence: 'The attack did not give the Avars the city. Constantinople was still the Byzantine capital after 626.',
+      cause: "In 626 an Avar host approached Constantinople from Europe while a Persian army stood on the Asian shore.",
+      what: "The Avars attacked the land walls. The Persians at Chalcedon could not cross the strait, and the assault failed.",
+      consequence: "Constantinople stayed Byzantine. The joint attack of 626 captured neither the city nor a junction of the two enemy armies.",
     },
     secondary: {
-      cause: 'Avar warriors came from eastern Europe and in 626 struck at Constantinople. The shorter account calls them nomads and says the assault nearly occupied the Byzantine capital. The longer account sets their camp on the European side of the walls. The cause the two pages share is that Avar attack on the capital in 626.',
-      what: 'The fighting took the form of a siege of the city. Avar troops pressed Constantinople and came close to breaking in. They did not take it. One page reads the failure as the saving of the empire. The other stops at how near the occupation came. Both record an Avar siege in 626 that left the capital unconquered.',
-      consequence: 'Byzantine government in Constantinople outlasted the attack. The Avars went away without the city. A Persian army on the Asian shore, named officers inside the walls, and the emperor’s own campaigns are set down in a single account, so they stay out of the result. The result the pair support is the failed Avar assault of 626.',
+      cause: "Khosrau raised fresh troops for a knock-out blow against the capital. Shahin, given 50,000 men, remained in Mesopotamia and Armenia to block Heraclius. Shahrbaraz slipped past the imperial columns and marched to Chalcedon, across the water. The Avar khagan was to strike from Thrace in the same season, pressing the city from both continents at once.",
+      what: "Through June and July the Avars camped on the European side and probably ruined the Aqueduct of Valens. Persian skill at formal siege work was famous, yet the navy kept the Bosphorus, so those specialists could not be ferried over to their ally. Word between the two camps travelled badly. Patriarch Sergius and the patrician Bonus directed the defence, with Theodore, brother of the emperor.",
+      consequence: "The investment failed, and the capital remained imperial. The same year the empire is credited with recovering Anatolia. Heraclius was not on the ramparts. He was the eastern threat Shahin had been left behind to watch. A plan that needed two armies to touch was broken by a strait the Persians could not cross.",
     },
     university: {
-      cause: 'The year 626 brought an Avar offensive to the Byzantine seat of power. A short chronology describes the attackers as nomads out of the east of Europe and credits them with almost seizing Constantinople. A longer narrative adds a Persian host waiting at Chalcedon, across the water, and dates the crisis to June and July. Those extras have no partner sentence. What both authorities establish is narrower: Avars assailed the capital during 626.',
-      what: 'Operations were conducted against the fortifications, not on an open field away from the town. The Avar host stood before Constantinople and approached a successful entry. Entry did not follow. Where one writer says the repulse preserved the state, the other is content with how near the city came to falling. The difference is emphasis. Command of the defence, given in one telling to a patriarch and a patrician, is not repeated and is omitted. The action held in common is an unsuccessful Avar siege.',
-      consequence: 'No transfer of the capital followed. An occupation that had looked close did not occur, and the Byzantine government kept Constantinople. Subsequent operations by the emperor in the Persian war, and any claim that the city was saved for a later recovery of lost provinces, appear in one narrative only. Those horizons are dropped. The sequel both authorities allow is the survival of the capital after the Avar attack in 626.',
+      cause: "Numbers for the host outside the walls are literary before they are statistical, and the spread is wide enough to be a debate rather than a footnote. George of Pisidia speaks of 80,000 troops and a vanguard of 30,000. Theodore Synkellos puts the garrison below 8,000 and the odds beyond ten to one. Martin Hurbanič’s study of the Avar siege prefers a defence nearer 15,000, counting 12,000 cavalry, 1,000 to 2,000 palace guards, and sailors. A court poet, a contemporary homily, and a modern military reconstruction are not offering the same kind of count. Logistics favour the smaller modern garrison: a city that could feed 80,000 attackers for a long blockade is not what the short summer crisis describes.",
+      what: "Operationally the Bosphorus was the decisive work, stronger than any single tower. Shahrbaraz at Chalcedon and the khagan in Thrace could look across the water and could not combine. Persian armies of this generation were formidable in formal siegecraft. Denied the European shore, they were spectators of a fight their engineers might have shortened. Ruin of the Aqueduct of Valens is marked as probable, not proven, so thirst should not be written as a certain weapon. The defenders’ advantage was water, masonry, and the absence of a Persian technician on the Thracian bank, not a superior army manoeuvring in the open field.",
+      consequence: "Holding the city in that summer did not, by itself, evict Persia from provinces already lost. It did refuse Khosrau the capitulation a fallen capital would have meant, and it left a government in being while Heraclius carried the war into the east. The crisis sits at the end of the great Persian struggle, immediately before the campaign that closed at Nineveh. Its lesson is naval and political at once. Without a crossing, an ally on the Asian shore could not finish a European siege, and the emperor could risk a deep offensive because the palace behind him had not opened the gates. Anatolia’s recovery is claimed for the same year as the failed assault, a reminder that the war was already turning while the khagan was still outside the walls.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Constantinople_(626)', publisher: 'Wikipedia' },
     {
-      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
-      publisher: 'Encyclopedia.com',
+      url: "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(626)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world",
+      publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "Riders from the wide grasslands swept toward the emperor’s great city.",
+    what: "They hammered the walls and almost got inside. The city held.",
+    consequence: "The riders never kept that city. It stayed the emperor’s home.",
+  },
 };
 
 export const battleOfKarbala680: EraEvent = {
@@ -1747,32 +1928,40 @@ export const battleOfKarbala680: EraEvent = {
   fronts: ['asia'],
   countries: ['Umayyad Caliphate'],
   figures: ['husayn_ibn_ali'],
-  note: 'Both accounts give 10 October 680, a march towards Kufa, interception at Karbala in Iraq, and the death of Husayn. One says he and his supporters were all dead and vastly outnumbered, and it prints a distance of twenty miles from Kufa. The other says most of his family and close companions were killed, that some of the family were taken captive, and it prints numbered contingents and a camp date of 2 October. Those counts and that earlier day are not part of the battle as both tell it.',
+  note: "The political narrative records Husayn’s march toward Kufa, Yazid’s intercepting army, and the halt at Karbala about twenty miles from the city. It does not give a day or a head-count. The battle narrative dates the killing to 10 October 680 (10 Muharram 61 AH), names Ubayd Allah ibn Ziyad, Umar ibn Sa’d, Shimr, Abbas, Habib and Zuhayr, and gives 4,000–30,000 against 72–145, with dead above 100 and above 72. Shi’i sources prefer the figure 30,000. Wellhausen, Vaglieri, Madelung, Ayoub and Halm are cited for the range.",
   mapNote: 'Karbala in Iraq, where a Umayyad force intercepted Husayn on 10 October 680 and where he was killed.',
   levels: {
     primary: {
-      cause: 'Husayn marched towards Kufa to press his family’s claim to rule. Yazid sent a Umayyad force to intercept him.',
-      what: 'That force met him at Karbala in Iraq. On 10 October 680 Husayn was killed in the fight.',
-      consequence: 'His march never reached Kufa. The killing at Karbala on 10 October 680 ended the attempt.',
+      cause: "Husayn ibn Ali set out with a small band toward Kufa to press his family’s claim to rule against the caliph Yazid.",
+      what: "Umayyad troops intercepted him at Karbala in Iraq, about twenty miles short of that city, and Husayn was killed in 680.",
+      consequence: "The march never reached Kufa. The killing ended this attempt to overthrow Yazid, and Umayyad government in Iraq continued.",
     },
     secondary: {
-      cause: 'Yazid’s accession pushed Husayn to assert the claim of his house, and he set off towards Kufa with a few followers. The Umayyad ruler heard of the journey and dispatched a large body of troops to cut it off. They caught him at Karbala, in Iraq, before he could enter the city he had been making for.',
-      what: 'The meeting became a battle on 10 October 680. Husayn was killed at Karbala. One page says every supporter died with him and that his side was vastly outnumbered. The other says most of his kin and close companions fell, while some relatives were led away alive. No common sentence settles the number of the dead or the size of either host. The death both fix is his.',
-      consequence: 'The bid to raise Kufa collapsed when Husayn fell. One account turns at once to a sect and a day of mourning. The other turns to later avengers in Kufa. Those paths diverge, and neither is taken as the result. The result retained is his death at Karbala on 10 October 680.',
+      cause: "Muawiya had already warned Husayn’s elder brother away from politics. When Yazid inherited the throne, Husayn decided his house should assert the right to govern, and he left for the Iraqi garrison town that had offered support, taking only a small company.",
+      what: "Ubayd Allah ibn Ziyad’s officers, among them Umar ibn Sa’d and Shimr ibn Dhi al-Jawshan, stopped the column on the plain. Abbas ibn Ali, Habib ibn Muzahir and Zuhayr ibn al-Qayn were cut down with their leader, and the camp was overwhelmed before it could join the city.",
+      consequence: "Kufa never rose for him. The rebellion he had hoped to kindle died on the plain, Yazid’s governors kept Iraq, and the deaths became the centre of later Alid mourning.",
     },
     university: {
-      cause: 'The quarrel was over who should rule. Husayn held that his house, not Yazid’s, ought to govern, and with a handful of followers he took the road for Kufa. Yazid answered by sending troops to stop that journey. Interception came at Karbala in Iraq, a place both pages name, short of the city he sought. A distance in miles is printed once and is not used. The cause kept is the march on Kufa and the decision to cut it off before he arrived.',
-      what: 'Combat followed on 10 October 680. Husayn died on the ground at Karbala. How many died around him is not agreed: total destruction of his party in the shorter account, most of the relatives and companions in the longer one, with captives carried off. Strengths are likewise unsettled, a large force and a claim of being vastly outnumbered against numbered contingents that the other page alone prints. No figure for either side enters the account. What the day contains, on both pages, is his death in that fight.',
-      consequence: 'Kufa was not raised, and the man who would have led that rising was dead. Later memory, a holiday, a new religious identity, and campaigns of revenge are each developed on a single page. They explain how the killing was remembered, not what the two narratives jointly make the outcome. The outcome they jointly make is the failure of the march and the death of Husayn at Karbala on 10 October 680.',
+      cause: "Karbala is the armed sequel to Siffin and to Muawiya’s exclusion of Ali’s line. The political narrative presents Husayn’s journey as a conscious bid for the empire once Yazid had succeeded, not as a pilgrimage that stumbled into a fight. A promise of support in the garrison city supplied the operational aim. The warning already given to his elder brother shows the Umayyad court understood the danger of that claim and preferred to stop it in open country rather than inside the walls.",
+      what: "The battle tradition dates the deaths to 10 October 680, 10 Muharram 61 AH, and names Ubayd Allah ibn Ziyad over Umar ibn Sa’d and Shimr. Strength is unstable: 4,000 to 30,000 on the Umayyad side, with Shi’i authorities at the top of that range, against 72 to 145. Dead are entered as more than 100 and more than 72. Wellhausen, Veccia Vaglieri, Madelung, Ayoub and Halm are among the scholars cited for those bands. The political narrative omits every numeral and every Muharram date, and records only a large intercepting force meeting a small band about twenty miles short of Kufa. The twenty miles matter more for logistics than for piety: the column was halted within a day’s march of the city it needed.",
+      consequence: "Failure to enter Kufa aborted the rising and left Umayyad control of Iraq intact. Later Shi’i practice, Ashura and the Arba’in pilgrimage above all, made the killing a liturgical centre rather than only a military report. Captives from the household, noted where the dead are also numbered, carried the story off the field. Disagreement between a huge paper army and a small company does not change the political result: the Alid claim was defeated in one afternoon and remembered for centuries.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Karbala', publisher: 'Wikipedia' },
     {
-      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200',
-      publisher: 'Encyclopedia.com',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Karbala",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200",
+      publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "A grandson of the prophet set out to claim the ruler’s place.",
+    what: "Enemy fighters stopped him on the plain. They slew him there.",
+    consequence: "He never arrived at the city he wanted. His claim died with him.",
+  },
 };
 
 export const husaynIbnAli: EraFigure = {
@@ -1805,32 +1994,40 @@ export const avignonNarbonne737: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['Franks', 'Umayyad Caliphate'],
   figures: ['charles_martel'],
-  note: 'Both accounts give 737, Charles Martel, Avignon and then Narbonne, and a defeat of Muslim armies. One says he recaptured Avignon and also defeated them at Corbieres. The other says he took Avignon but did not retain it, besieged Narbonne, beat a relieving force on the river Berre, and calls the political result inconclusive. Corbieres and the Berre are each named once, so neither is marked.',
+  note: "Roger Collins writes that Charles Martel took Avignon in 737 but did not retain it, then besieged Narbonne as the centre of Arab control in the march, and that Frankish chronicles show a victory over Uqba’s relief without the fall of the city. The survey of Islamic expansion says he recaptured Avignon and defeated Muslim armies at Narbonne and at Corbieres that year. Corbieres and the Berre are not securely the same ground, and the political result is called inconclusive.",
   mapNote: 'Avignon, then Narbonne, the towns Charles Martel reached in that order in 737 when he defeated Muslim armies.',
   levels: {
     primary: {
-      cause: 'In 737 Charles Martel opened a campaign in the south against Muslim armies, and he came first to Avignon.',
-      what: 'He took Avignon, then moved on to Narbonne, where those Muslim armies were defeated.',
-      consequence: 'The Muslim forces he met at Narbonne lost. His attack along that road in 737 had succeeded.',
+      cause: "Muslim garrisons still held the southern coast, so in 737 Charles Martel marched into Provence and struck Avignon first.",
+      what: "He captured the city, pressed on to Narbonne, and beat the Muslim armies he found there before the year ended.",
+      consequence: "The raid checked attacks out of Septimania, yet the great port itself remained in Muslim hands.",
     },
     secondary: {
-      cause: 'Muslim armies were established in the south of Gaul when Charles Martel campaigned in 737. He began by taking Avignon. One account says he recaptured it. The other says he took it and did not keep it. From Avignon he went on to Narbonne, still in that same year, against the Muslim forces there.',
-      what: 'At Narbonne he defeated Muslim armies. The shorter account says that in one clause, and adds a further defeat at Corbieres. The longer account says he besieged the city and that a relieving force was beaten, and it calls the political outcome inconclusive. The beating of Muslim troops in the Narbonne operation is what both records give. The extra town and the unfinished politics are not.',
-      consequence: 'Martel’s campaign of 737 beat the Muslim armies he fought between Avignon and Narbonne. Whether Narbonne itself was occupied, and whether Avignon stayed in his hands, is not agreed, so neither claim is made. The consequence the two accounts allow is the defeat of those armies on that road in 737.',
+      cause: "Andalusian rulers at the Septimanian capital could draw ships and Berber reinforcements, while local aristocrats preferred them to an eastern Frankish mayor. Burgundy had already been pulled into that same contest of allegiance.",
+      what: "During the campaign he seized the Rhone strongpoint, then advanced against Yusuf al-Fihri’s base. A relief column under Uqba ibn al-Hajjaj was broken beside the Berre, and inland forts across the march were wrecked.",
+      consequence: "Frankish politics, not a mission to reclaim baptised country, drove the operation, and the besieged harbour was never secured. Authority across the south stayed unsettled once the troops had gone home.",
     },
     university: {
-      cause: 'The operations of 737 belong to Charles Martel’s pressure on Muslim power in southern Gaul. Both accounts put Avignon first and Narbonne after it, in that year. One verb for Avignon is recaptured, the other is took, and only the second adds that he did not retain the place. The order of the towns does not depend on that argument. He reached Avignon, and he then carried the war to Narbonne. A third town, named only after Narbonne and only once, is not a stage both pages share.',
-      what: 'The engagement at the second town is told in two shapes. A brief chronology has Muslim armies defeated at Narbonne. A fuller page has a siege of the city, a relief column beaten on a river it alone names, and a success that was militarily real and politically unfinished. Troop lists and the names of the Muslim governors are likewise on one page. None of those particulars is required for the shared event, which is Martel’s defeat of Muslim forces at Narbonne after Avignon.',
-      consequence: 'The road from Avignon to Narbonne was a Frankish success against the Muslim armies engaged there in 737. Holding either city afterwards is a separate question, answered differently or not at all, and it is left open. A further place named in a single chronology is omitted from the result. What stands is the defeat itself, won by Charles Martel, along that road from Avignon to Narbonne in the year 737.',
+      cause: "Roger Collins argues it would be anachronistic to picture Provençal magnates welcoming mayors of the palace from the east, or to treat baptismal solidarity as weightier than realpolitik. The descent of 737 was a raid without a programme of liberation. A wider survey of Islamic expansion instead folds the season into efforts that also mastered Burgundy and sought a Lombard pact, an odd match because those peoples had clashed before and because Lombard pressure touched lands held by the papacy in Italy.",
+      what: "Frankish chronicles, in the reading Collins gives, record a win over the relieving force sent by governor Uqba, then fall silent in a way that shows the city itself did not fall. A second geographical memory places another success at Corbieres during that season. Whether the upland name is the riverside fight under a different label, or a separate action, remains open.",
+      consequence: "Judged politically, the season is inconclusive: outlying Umayyad posts were ruined and an Andalusian garrison shut inside the walls, but the centre of Arab control in the march endured. Military success against the caliphate therefore did not become occupation. Sea-borne supply could still feed the holdouts, so a blockade without hulls starved nobody. Later pressure on that coast would have to begin again.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Narbonne_(737)', publisher: 'Wikipedia' },
     {
-      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200',
-      publisher: 'Encyclopedia.com',
+      url: "https://en.wikipedia.org/wiki/Siege_of_Narbonne_(737)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200",
+      publisher: "Encyclopedia.com",
     },
   ],
+  story: {
+    cause: "A Frankish strongman started a southern push against Muslim fighters.",
+    what: "He captured one city, then beat those fighters at the next city.",
+    consequence: "The Muslim fighters he met lost. His southern push worked.",
+  },
 };
 
 
@@ -1867,6 +2064,11 @@ export const battleOfCovadonga722: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/topic/Battle-of-Covadonga', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "A mountain chief and his people faced Moorish fighters up north.",
+    what: "They beat the attackers and held their high valleys.",
+    consequence: "A Christian pocket survived up high. People afterwards called it a fresh beginning.",
+  },
 };
 
 
@@ -1923,6 +2125,11 @@ export const battleOfAkroinon740: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Leo-III', publisher: 'Britannica' },
     { url: 'https://www.encyclopedia.com/people/history/ancient-history-late-roman-and-byzantine-biographies/leo-iii', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Arab bands had long been pushing into the emperor’s Asian lands.",
+    what: "The emperor beat one such band. The fight was at a town on the high plain.",
+    consequence: "That raid failed to hand over the land. His grip grew firmer.",
+  },
 };
 
 
@@ -1935,29 +2142,40 @@ export const battleOfNineveh627: EraEvent = {
   fronts: ['asia'],
   countries: ['Byzantine Empire', 'Sasanian Empire'],
   figures: ['heraclius'],
-  note: 'Both accounts put the battle in December 627 near the ruins of Nineveh. One gives the day as 12 December, names the Persian general Rhahzadh, and says he was slain. The other describes single combats from horseback and a march from the Armenian highlands. Khosrow’s overthrow by his son, a restored cross in Jerusalem in 630, and a civil war in Persia are each told once.',
+  note: "Heraclius’s defeat of the main Persian army at Nineveh in 627 is secure. The campaign narrative adds 1 December on the Great Zab, the battle on 12 December, Rhahzadh’s death, and 3,000 approaching reinforcements. Theophanes’s 50 Roman dead and Kaegi’s 6,000 Persian dead should not both be read literally. Strengths of 25,000–50,000 against 12,000 are reported ranges. The imperial life dates the victory to 627 and the return of the True Cross to Jerusalem to 630, without the December day. A duel between Heraclius and Rahzadh is a separate, disputed set-piece.",
   mapNote: 'The ruins of Nineveh, where Heraclius defeated a Persian army in December 627 and the Persian commander was killed.',
   levels: {
     primary: {
-      cause: 'Heraclius had carried the war onto Persian ground. In December 627 he met a Persian army near the ruins of Nineveh.',
-      what: 'The emperor defeated that army beside the ruins. The Persian commander was killed, and the rest of the host retreated.',
-      consequence: 'The Persian force that stood at Nineveh was broken. Heraclius held the advantage in the war after the battle.',
+      cause: "Heraclius had carried the war onto Sasanian ground. In 627 he faced a Persian army near the ruins of Nineveh.",
+      what: "The emperor defeated that army. The Persian commander was killed, and the Byzantine side won the climactic battle.",
+      consequence: "The host that stood at Nineveh was broken. Heraclius held the advantage, and the long war turned in his favour.",
     },
     secondary: {
-      cause: 'The war with Persia was still open when Heraclius invaded the Tigris plain late in 627. He met a Persian army near the ruins of Nineveh. One narrative has him cross a river and camp by those ruins at the start of December. The other brings the march down from the Armenian highlands. The meeting place named in both is Nineveh.',
-      what: 'The battle was fought near those ruins in December 627. Heraclius’s men defeated the Persian host. The enemy commander was slain in the fighting, and the survivors fell back. One account adds single combats fought from horseback. The other names the slain general and gives the twelfth day of the month. The action described in common is the December battle and the Persian retreat.',
-      consequence: 'The Persian host that fought at Nineveh was scattered, and its commander was dead. One account follows the emperor, a month later, into a royal seat rich in treasure, and then to Jerusalem to restore a cross. The other speaks of civil war in Persia and a Roman frontier in western Asia set back in place for a time. Those sequels are not the same story. The result held in common is the broken army at the ruins.',
+      cause: "On 1 December he crossed the Great Zab and camped beside the ruins of the old Assyrian capital, inside Persian Assyria. The march ran from south to north, against the expected axis, so a reverse would not trap him. Rhahzadh closed on Nineveh by a different approach. News that 3,000 enemy reinforcements were near forced an attack before they could join.",
+      what: "The engagement itself is dated 12 December 627. Heraclius won it. Rahzadh, also spelled Rhahzadh, was killed. A tale of single combat between emperor and general is debated, and it is not required to explain the collapse. Afterwards the Persians dropped back on the ruins and then followed him once more as he moved off to the east.",
+      consequence: "Nineveh was the decisive field of the war that had run since 602. The imperial summary credits the victory with the restoration of the True Cross to Jerusalem in 630. The same reign later lost Syria, Palestine, Egypt, and Byzantine Mesopotamia to Arab armies. A battle can settle one war and still leave the winner’s provinces open to the next invader.",
     },
     university: {
-      cause: 'Heraclius brought the Persian war to a head in the winter of 627 by invading Mesopotamia, a risk one narrative calls surprising, and by coming onto the Tigris plain. A Persian army drew up near the ruins of Nineveh. The month given for the collision is December of that year. One page names the general and says Khosrow II sent him. The other has the emperor kill the Persian commander in the press of the fighting, along with other generals, from horseback.',
-      what: 'The fight broke the Persian line of battle. Their commander fell, and the remainder withdrew. Details that travel in only one book stay outside the common account: a feigned retreat, three divisions, and a numbered day inside December. The ground is the ruins rather than a living town. Neither narrative offers a counted strength for either host that the other repeats, so no figure for the armies is stated. The event is the defeat beside Nineveh.',
-      consequence: 'The victory left the Persian field force shattered and the road into the royal cities open. One narrative follows Heraclius to a treasure-house a month later and then to the restoration of a holy cross in Jerusalem in 630. The other stresses civil war in Persia and a short-lived return of the Roman frontier in western Asia. Those endings diverge. What remains common is a broken Persian army and an emperor who left Nineveh with the war turned in his favour.',
+      cause: "Heraclius had spent the preceding years rebuilding the means to take the offensive. He organised military districts in Asia Minor in which generals held civil authority as well as command, supported cavalry with land grants paid from confiscated wealth, and framed the struggle as a holy war financed in part by the church. Persia had already captured Jerusalem and Alexandria and had penetrated Asia Minor. In 617 the Avars had nearly taken the emperor in person. Nineveh was the payoff of that reorganisation: a winter battle in Assyria, chosen by a ruler who refused to wait out another defensive season in Anatolia. The south-to-north bend after the Zab was a logistic precaution, keeping a line of escape if Rhahzadh proved stronger than expected.",
+      what: "Scale is disputed in a way that changes the kind of victory one imagines. Byzantine strength is given as a band from 25,000 to 50,000, and Persian strength as 12,000, the latter drawn from Walter Kaegi. Theophanes the Confessor counts fifty imperial dead, a figure so small that it reads as panegyric rather than a burial list. Kaegi’s tally of about 6,000 Persian dead is the sober modern contrast, still an estimate rather than a grave count. The 3,000 reinforcements said to be approaching explain the decision to fight on 12 December instead of waiting, because delay favoured the enemy. A duel on horseback between Heraclius and Rahzadh remains a set-piece that some discussions isolate from the rest of the engagement. The rout does not need the duel in order to be a Byzantine victory.",
+      consequence: "The strategic harvest was the defeat of the main Persian field army and, in 630, the return of the True Cross to Jerusalem, staged as the pious close of a war the church had helped to fund. The military districts founded in Asia Minor were part of the recovery that made a march to Assyria possible; they were not a prize handed out on the battlefield. Politically the triumph was short. The emperor who had camped by the Assyrian ruins lived to see Syria, Palestine, Egypt, and Byzantine Mesopotamia pass to the Arabs. Nineveh ended the great Sasanian war of 602 to 628. It did not freeze the eastern frontier, and it did not make the winner safe from the next decade’s conquests.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627)', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Heraclius-Byzantine-emperor', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Heraclius-Byzantine-emperor",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "The emperor had taken the fighting onto the other kingdom’s land.",
+    what: "Beside broken old stones his men beat those fighters. Their chief was slain.",
+    consequence: "Those fighters could not stay together. The emperor kept the upper hand.",
+  },
 };
 
 export const battleOfCarthage698: EraEvent = {
@@ -1969,29 +2187,40 @@ export const battleOfCarthage698: EraEvent = {
   fronts: ['maghreb'],
   countries: ['Umayyad Caliphate', 'Byzantine Empire'],
   figures: [],
-  note: 'Both accounts place the fall of Carthage in 698 and say Muslim forces took it from the Byzantines. One calls it the last major stronghold in North Africa. The other names Hasan ibn al-Nu’man, a Byzantine return under John the Patrician, a second siege, and the razing of the walls. A strength of 40,000 is printed once.',
+  note: "Shaikh’s year-list includes 698 and does not describe the siege. The battle narrative dates the Umayyad capture to 698, names Abd al-Malik and Hasan ibn al-Nu’man, gives the attacking strength as 40,000, leaves the Byzantine strength unknown, and records that the walls were torn down, the water supply cut off and the harbours made unusable. John the Patrician was executed. Leontius and Tiberius Apsimar are named on the imperial side. Casualties are not numbered.",
   mapNote: 'Carthage, on the African coast, the Byzantine city that Muslim forces captured in 698.',
   levels: {
     primary: {
-      cause: 'Byzantine power in North Africa still stood on Carthage. In 698 Muslim forces took that city, the last major stronghold on the coast.',
-      what: 'The city fell. Arab troops captured Carthage, and the Byzantine side lost the place that had held the African shore.',
-      consequence: 'Muslim hands held Carthage after 698. Byzantine rule no longer had its last major city in North Africa.',
+      cause: "Byzantine power in North Africa still rested on Carthage. In 698 an Umayyad army came to take the city from the empire.",
+      what: "Hasan ibn al-Nu’man captured Carthage. The walls were torn down, the water was cut off, and the harbours were spoiled so ships could not use them.",
+      consequence: "The Umayyad Caliphate held the city. Byzantine rule lost the harbour that had anchored its African coast.",
     },
     secondary: {
-      cause: 'The Muslim advance into Africa reached the coast while Carthage was still a Byzantine city. A dated list of world events calls it the last major stronghold of that empire and places the fall in 698. A battle narrative sets the same year at Carthage and records that Arab forces captured it. The cause both pages allow is the decision to take that city from the Byzantines in 698.',
-      what: 'The capture itself is told at two lengths. The short notice says the city falls to the Muslims. The longer page says Arab troops took the walls and opened the gates, and that the old city was then destroyed. A named Arab general, a Byzantine officer who retook the harbour and then abandoned it, and a fight at a neighbouring town are all in that longer page alone. The action kept is the Muslim capture of Carthage in 698.',
-      consequence: 'Byzantine Africa lost the city that one page calls its last major stronghold. The other page calls the fall the end of control over Carthage and, with it, over North Africa. Those two endings are not worded alike, and the destruction of walls, water, and harbours is told once. What remains is a city that had been Byzantine and was Muslim after 698.',
+      cause: "Caliph Abd al-Malik ibn Marwan’s western war had reached the Tunisian shore. Hasan ibn al-Nu’man commanded the investing army, put at forty thousand, while the emperor’s side is left unnumbered. Leontius and Tiberius Apsimar are named with the imperial defence, and John the Patrician with the city itself.",
+      what: "The assault of 698 ended in an Umayyad victory. The victors demolished the circuits, severed the water supply, and made the ports unusable. John the Patrician was executed after the fall, so the city lost both its fabric and its senior imperial officer.",
+      consequence: "Arab government replaced the Byzantine garrison on this coast. Without walls or a working harbour the ancient metropolis could not serve as a naval base, and later Maghreb campaigning continued under Umayyad governors rather than from a restored Roman capital.",
     },
     university: {
-      cause: 'The loss of Carthage belongs to 698, when the city was still the Byzantine holding in North Africa that Muslim forces came to take. A chronology of the wider world dates 698 and describes Carthage as the last major Byzantine stronghold in North Africa, then says it falls to the Muslims. A narrative of the fighting dates the same year, locates the city, and records an Arab capture after a siege. Names of the Arab commander and of the Byzantine officer sent to recover the place, a first yielding of the town, a return by sea, and a second investment are particulars of that narrative alone. None of them is required for the shared cause. The cause is the Muslim effort, in 698, to take the Byzantine city of Carthage.',
-      what: 'How the city changed hands is fuller in one book than in the other. The short notice is a single clause: Carthage falls to the Muslims. The battle narrative has Arab forces at the gates, a population that yielded, a Byzantine squadron that broke back in, and a later assault in which the defenders left by ship and the attackers took the walls. Troop totals, the chaining of the harbour, and the order to level the city travel with that narrative and have no partner sentence. They are left out of the common account. What both authorities describe is the capture of Carthage by Muslim forces in 698.',
-      consequence: 'The result is the end of Byzantine possession of the city. One page stops at the fall of the last major stronghold in North Africa. The other follows the capture with the destruction of the old city and treats the day as the close of imperial authority there and across that coast. A later completion of the inland conquest, dated years afterwards, is likewise on one page. Those sequels are not adopted. The consequence the two accounts support is that Carthage, Byzantine at the start of 698, was in Muslim hands when the year was done, and that North Africa no longer had that stronghold.',
+      cause: "Carthage in 698 is the last act of the African war between Damascus and Constantinople, not an isolated sack. Naming Abd al-Malik beside Hasan separates caliphal authority from field command: the sovereign is credited with the war, the general with the siege. An unnumbered imperial defence, set against a round forty thousand, is a familiar asymmetry of early Islamic battle memory and should not be read as a careful muster roll. Leontius and Tiberius Apsimar belong to the unstable imperial succession of these years, which left African outposts poorly reinforced.",
+      what: "The decision to slight the city, rather than occupy a Roman capital intact, is the operational fact. Walls down, water cut, harbours spoiled: those three measures aim at denying a future fleet, not at billeting a garrison in comfort. John the Patrician’s execution removes the officer who might have negotiated a reversible surrender. No casualty table is offered for either side. The slighting itself is the evidence that the victors wanted a dead harbour, not a refurbished provincial capital they would have to defend against a returning fleet.",
+      consequence: "Once the ports were useless, Byzantine recovery in Africa had no harbour from which to begin. Umayyad rule in the Maghreb could treat the old metropolis as a closed chapter and carry the war toward the west. The political meaning is a change of coast, from an imperial naval station to a conquered African province. Blank loss figures limit what can be said about the human cost. They do not restore the walls.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Carthage_(698)', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Carthage_(698)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "The emperor’s last big coastal town in Africa still stood.",
+    what: "Muslim fighters broke in and seized that coastal town.",
+    consequence: "Afterwards the emperor no longer held a great African base.",
+  },
 };
 
 export const siegeOfConstantinople860: EraEvent = {
@@ -2003,29 +2232,40 @@ export const siegeOfConstantinople860: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Byzantine Empire', 'Rus'],
   figures: [],
-  note: 'Both accounts give 860 and an unsuccessful Russian attack on Constantinople by sea. One sends the fleet down the Dnieper from Kiev. The other dates the raid from 18 June to 4 August, counts about 200 vessels, and treats Askold and Dir, with a Kievan start in 866, as a later chronicle error. Those days, that count, and Kiev stay out of the year.',
+  note: "The year 860 and a Rus or Russian naval attack on Constantinople, which did not take the city, are shared. Munir A. Shaikh sends the fleet down the Dnieper from Kiev to the Black Sea and calls the attack unsuccessful. The siege narrative dates it from 18 June to 4 August, gives about eight thousand men, names Michael III, and reports the suburbs pillaged. Its summary calls the result a Rus victory, while the prose says the outcome is unknown in detail and records a later tradition that the Theotokos saved the city. Askold and Dir, with a Kievan origin placed in 866, are treated there as a chronicle mistake. A motive tied to the fortress Sarkel is not established in that narrative.",
   mapNote: 'Constantinople, the Byzantine capital, which a Russian fleet attacked from the sea in 860 and failed to take.',
   levels: {
     primary: {
-      cause: 'In 860 a Russian fleet came by sea against Constantinople, the capital of the Byzantine Empire.',
-      what: 'The attackers pillaged the suburbs of the city. The naval assault did not take Constantinople, and it failed.',
-      consequence: 'The capital remained Byzantine. The Russian attack of 860 ended without the fall of Constantinople.',
+      cause: "In 860 a Rus fleet sailed to attack Constantinople, the capital of the Byzantine Empire.",
+      what: "The sailors struck the great city from the water. Their naval assault did not capture it.",
+      consequence: "The capital stayed Byzantine. When the raid ended, the imperial city was still in the emperor’s hands.",
     },
     secondary: {
-      cause: 'Constantinople was the Byzantine capital when a seaborne attack arrived in 860. A chronology says the Russians launched an unsuccessful naval attack on the city after reaching the Black Sea. A siege narrative dates the same year and describes a fleet that entered the straits and began to plunder the suburbs. A departure from Kiev, and a pair of named captains, are not stable across the two pages, so they are not the cause. The cause is the Russian decision to strike the capital from the sea in 860.',
-      what: 'The fighting was a raid on the city rather than a battle in an open field. One page calls the attack unsuccessful. The other has the fleet burn and kill in the suburbs, pass on beyond the city, and then withdraw, with a thanksgiving that the capital had been relieved. A count of ships, the emperor’s absence, and the dates inside June and August are printed once. The action both allow is a naval assault on Constantinople in 860 that did not capture it.',
-      consequence: 'Byzantine government in the capital outlasted the raid. The Russians left without the city. One account is content to call the attack unsuccessful. The other thanks heaven for the city’s relief and does not settle why the fleet went. Later legend about a storm is on that page alone. The result retained is the failed naval attack of 860 and a capital that stayed Byzantine.',
+      cause: "Michael III’s capital was caught unready. Campaigns against Arab enemies had drawn men away from the walls, and the choice of moment shows the strangers knew how thin that defence had become.",
+      what: "Fighters looted the outer quarters, drew off while daylight lasted, and pressed again after nightfall once the garrison was exhausted and disordered. A figure of about eight thousand is given for the attacking host.",
+      consequence: "Orthodox memory later credited the Theotokos with delivering the citizens inside the circuit. The empire kept its seat, whether the descent is scored as a blow that humbled the outskirts or as a failed bid to occupy the whole.",
     },
     university: {
-      cause: 'The raid of 860 is a naval stroke against the Byzantine seat of power, not a march from a province both pages name. A short chronology has the Russians launch an unsuccessful attack on Constantinople in that year, after a voyage that reached the Black Sea. A longer account of the siege has a fleet in the straits at the opening of the summer, with the emperor and the navy away, and with the suburbs exposed. The route from Kiev, the names attached to the captains, and a rival year in a later chronicle are arguments of single pages, and the longer account itself treats the Kievan names as a faulty memory. Those disputes are not the cause. What both pages establish is that a Russian fleet attacked Constantinople by sea in 860.',
-      what: 'Operations stayed on the water and in the outskirts. The chronology’s word for the outcome is unsuccessful. The siege page narrates pillage of houses, a move into the sea beyond the city, and a withdrawal, then records a sermon of thanks that the capital had been relieved of the threat. No shared sentence gives the size of the fleet, the weapons of the absent navy, or a calendar day. Islands, a patriarch in exile, and the cruelty of the raid are likewise told once. The event held in common is the naval attack on Constantinople and the failure to take the city.',
-      consequence: 'No change of capital followed. Constantinople was still the Byzantine city it had been, and the Russian fleet was gone. One page needs only the word unsuccessful. The other ends the invasion when the threat was lifted and leaves the reason for the retreat open, while later writers supply a storm. That later explanation is not treated as the result. Nor is any claim that the raid began a lasting war, which neither page settles in the same words. The consequence both support is the survival of Constantinople after the naval attack of 860.',
+      cause: "This was the only major northern expedition that Byzantine and Latin witnesses of the generation record. A proposed cause is the fortress of Sarkel, raised by imperial engineers on the Don and said to have pinched a trade path in favour of the Khazars. That motive is not secure. Contact already existed: a northern presence is noted for 839, and the Life of St George of Amastris, a hagiography whose dating is debated, may speak of them earlier still.",
+      what: "Askold and Dir appear in later tradition, yet a chronicle layer seems to have pinned those Varangians, and a start from Kiev, onto 866, mis-dating the first strike. The span from 18 June to 4 August belongs to the detailed siege telling. A chronological survey instead sends the ships down the Dnieper from Kiev to the Black Sea and judges the seaborne attempt a failure.",
+      consequence: "Detail of the finish is missing. A brief battle summary scores a northern success, after a capital caught unprepared and outskirts stripped. A later Orthodox story turns the same season into a miracle of rescue by the Mother of God. The city did not fall. That negative result is the point safe to keep, and it matches the judgement that the naval effort failed.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Constantinople_(860)', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(860)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "Boatloads of northern fighters sailed toward the emperor’s great walls.",
+    what: "They grabbed goods from homes outside the walls. They could not break inside.",
+    consequence: "The strong walls stayed standing. Those boatloads sailed away empty-handed.",
+  },
 };
 
 export const battleOfUhud625: EraEvent = {
@@ -2037,29 +2277,40 @@ export const battleOfUhud625: EraEvent = {
   fronts: ['asia'],
   countries: ['Mecca', 'Medina'],
   figures: ['muhammad', 'khalid_ibn_al_walid'],
-  note: 'Both accounts put the battle in 625 at Uhud, near Medina, with Muhammad leading the Muslims and Khalid ibn al-Walid counterattacking for Mecca. One dates January and gives him seven hundred men against three thousand Meccans. The other dates 23 March and places the camp in a valley north of the city. The month, the day, and those strengths stay out of the year.',
+  note: "The year 625, Uhud near Medina, Muhammad at the head of the Muslims, and Khalid ibn al-Walid’s Meccan counter-attack are shared. A January date stands beside Saturday 23 March 625, 7 Shawwal of year 3. Three thousand Meccans appear in both tellings. The figure 754, the archers, the casualty ranges, and Muhammad’s wound belong to the fuller battle record. Khalid’s conversion is placed in 627 or 629, and Mecca surrendered in 630.",
   mapNote: 'Medina, then Mount Uhud, the road Muhammad’s army took in 625 before Khalid’s Meccan counterattack.',
   levels: {
     primary: {
-      cause: 'In 625 Muhammad led a Muslim army out from Medina to meet a Meccan force at Uhud.',
-      what: 'Khalid ibn al-Walid rallied the Meccans, counterattacked, and defeated the Muslims. The victory at Uhud went to Mecca.',
-      consequence: 'The Muslims lost at Uhud. Muhammad was wounded and lived, and the Meccan side left with the victory.',
+      cause: "In 625 the Muslims of Medina went out to meet a Meccan army at Uhud, still eager after an earlier success.",
+      what: "Khalid ibn al-Walid led a Meccan counter-attack. The Muslim line was beaten, and the victory belonged to Mecca.",
+      consequence: "Medina itself was not stormed. The Muslims lost the field, yet the oasis stayed in their hands.",
     },
     secondary: {
-      cause: 'After an earlier success against Mecca, Muslim fighters wanted an open battle. In 625 Muhammad led them to Uhud, near Medina, against a Meccan army. One page dates the meeting to January and gives him a numbered band of his own. The other dates a Saturday in March and sets the ground in a valley north of the city, beside the mount. The month is not agreed, so the year alone is kept. The cause is his decision to fight the Meccans at Uhud in 625.',
-      what: 'The Meccan line was checked, and then the Muslim order broke. Khalid ibn al-Walid, on the Meccan side, counterattacked and defeated the Muslims. One page says victory went to Mecca and that Muhammad suffered wounds before he reached the safety of the mount. The other says the Muslims did not win, that he was injured, and that the Meccans failed to destroy him and his followers. The fight both describe is Khalid’s counterattack and a Muslim defeat at Uhud.',
-      consequence: 'Mecca had the victory, and Muhammad’s army did not. He survived, wounded, and his community was not wiped out. One account follows him into further raids and a ban on mutilating the dead. The other notes later skirmishes and the Meccan withdrawal. Those sequels differ. The result retained is the defeat at Uhud in 625 and a leader who lived through it.',
+      cause: "Raiding on the caravans had grown since Badr, so Quraysh sent about three thousand men toward the oasis. High walls, and Meccan ignorance of siege craft, meant the town was not truly besieged. Younger fighters, elated by the previous win, insisted on an open battle and marched to Mount Uhud.",
+      what: "Khalid, still a commander for Mecca, was the soldier who turned the day. His counter-stroke smashed the Muslim formation and gave Quraysh the field. Muhammad was wounded and survived. Reported dead run from 62 to 75 on his side and from 22 to 35 among the attackers, beside a Muslim total of 754.",
+      consequence: "The loss did not deliver Medina to the old cult, and it did not finish Muhammad’s war. Khalid afterwards changed sides, in 627 or in 629, the year being uncertain, and by 630 he stood with the Muslims when Mecca surrendered. Uhud remained the hour of Meccan revenge and of a community that refused to die of it.",
     },
     university: {
-      cause: 'Uhud sits in the war between Medina and Mecca, after the Muslims had already beaten a Meccan force and while that war was still open. Both accounts put the battle in 625 at Uhud, near Medina, and both give Muhammad command of the Muslim side. A survey dates the day to January and speaks of young fighters who insisted on leaving the safety of the town. A battle narrative dates a Saturday in March and places the camp in a valley north of Medina, under the mount. A count of either army, and the personal name of the Meccan chief who set out, are not printed in both. The cause that survives is Muhammad’s choice to meet the Meccans at Uhud in 625 rather than to stay behind the walls.',
-      what: 'The combat turned on a counterattack. Both pages put Khalid ibn al-Walid on the Meccan side and credit him with the blow that defeated the Muslims. A survey has the Muslim archers leave their post to loot, and then Khalid rallying the Meccans. A battle page has the flank uncovered once the archers moved, and then the same commander’s emergence as the man who turned the day. Muhammad was hurt: wounds in one telling, an injury that took him aside to rest in the other. No common sentence fixes how many fell or how long the melee lasted. The action kept is the Muslim defeat at Uhud and Khalid’s counterattack in 625.',
-      consequence: 'The political result was a Meccan victory that did not end Muhammad’s leadership. One page says victory went to Mecca, that he escaped to the mount, and that he afterwards swore revenge for a kinsman and went on raiding. The other says the Muslims did not win, yet the Meccans had not destroyed him or his followers, and that they withdrew. A kinsman’s death and a dispute over mutilation are developed on a single page. They explain the memory of the day, not a result both narratives state. What they state together is a beaten Muslim force, a wounded leader who survived, and the advantage left with Mecca in 625.',
+      cause: "Chronology is the sharp disagreement, and it is sharp enough to keep the month out of any plain statement of fact. A January 625 dating stands beside Saturday 23 March 625, 7 Shawwal of year 3 in the intercalated Arabic calendar, in a valley north of Medina. Those cannot be the same morning, so the printable date is the year alone. The military motive is less cloudy. Caravan attacks after Badr provoked a Meccan expedition large enough to frighten the oasis and not skilled enough to invest it. Youthful appetite for a second open success, rather than a threat to the walls, pulled the Muslims out to the mountain.",
+      what: "Khalid ibn al-Walid’s counter-attack is the tactical hinge, and it was delivered while he was still serving Quraysh. The fuller roll gives 754 Muslims, of whom 700 were infantry, 50 archers, and 4 cavalry, against 3,000 Meccans composed of 1,450 foot, 1,450 camelry, and 100 horse. Dead are listed as 62 to 75 Muslims and 22 to 35 of the attackers. Muhammad is marked wounded, as are Ali, Abu Bakr, Umar, Talha, Abu Dujana, and Zubayr, while Hamza ibn Abd al-Muttalib was killed. Those names and bands sit in the detailed commander list. The short life of the campaign records the counter-attack and the Meccan three thousand without repeating the roll of the wounded.",
+      consequence: "Uhud was a tactical beating inside a struggle the oasis did not lose. The settlement stayed untaken because the attackers had no practical way to conduct a siege, and the new community absorbed a wound to its leader without scattering. Khalid’s conversion, placed either in 627 or in 629 because the tradition itself is unsure, and his presence when Mecca surrendered in 630, show the same officer passing from the winning cavalry of Uhud into the army he had broken. Early Islamic success was reversible on a single afternoon. A lost field by the mountain did not restore the older order in the pilgrimage city, which capitulated five years later.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Uhud', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Uhud",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "The prophet walked his followers outside their city toward Mecca’s fighters.",
+    what: "A sharp captain spun his men about and beat the prophet’s followers.",
+    consequence: "The prophet was hurt yet stayed alive. Mecca’s fighters marched home cheering.",
+  },
 };
 
 export const muhammad: EraFigure = {
@@ -2090,29 +2341,40 @@ export const battleOfToulouse721: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['Aquitaine', 'Umayyad Caliphate'],
   figures: [],
-  note: 'One account names Duke Odo, also called Eudes, and says he broke the siege on 9 June 721 and that al-Samh died soon after. The other records a Moorish defeat at Toulouse in 721 and then a governor named Anbasa. The day, the duke, and the slain governor stay out of the year.',
+  note: "The siege narrative gives 9 June 721, Duke Odo or Eudes, a three-month blockade, siege engines and Basque slingers, and the death of al-Samh ibn Malik al-Khawlani. Ian Meadows describes a plan to take the Garonne valley and open a route to the Atlantic and back through Iberia. The account of the Asturian war records the Moorish defeat at Toulouse in 721, then governor Anbasa’s search for a morale-restoring victory, and Al-Kama’s death against Don Pelayo. Strengths are not numbered. Baker’s note on the River Berre repeats the relief and the governor’s death.",
   mapNote: 'Toulouse, in the south of France, where a Muslim army was defeated in 721.',
   levels: {
     primary: {
-      cause: 'Muslim forces had carried a war into the south of France. In 721 that effort met a defeat at the city of Toulouse.',
-      what: 'The Muslim army was defeated at Toulouse. The fight in 721 went against the attackers, and the Moorish force lost.',
-      consequence: 'Toulouse remained beyond that Muslim army after 721. The defeat halted the attempt on the city.',
+      cause: "In 721 an Umayyad army from al-Andalus besieged Toulouse, Aquitaine’s chief city, and tried to force a way up the Garonne valley.",
+      what: "Duke Odo, also called Eudes, had gone for help. He returned, broke the siege, and destroyed the besieging army. Their governor, al-Samh, was killed.",
+      consequence: "Toulouse stayed in Aquitanian hands. The Moorish defeat of 721 left the next governor, Anbasa, looking for some other victory to restore confidence.",
     },
     secondary: {
-      cause: 'A Moorish campaign was pressing through the south of France when the year 721 brought a reverse at Toulouse. One record is a full battle narrative of an army outside the walls. The other is a later survey that mentions the Moorish defeat in a single clause, while explaining why a governor then looked for a victory somewhere else. The cause both allow is the Muslim presence at Toulouse in 721.',
-      what: 'The result at the city was a defeat of the Muslim force. The longer page describes a siege that was broken and names a duke and a slain governor. The shorter page says only that the Moors were defeated at Toulouse. Those extra names and the day inside June are not repeated, so they are not the action. What both pages give is the Moorish defeat at Toulouse in 721.',
-      consequence: 'The Muslim attempt on Toulouse failed. One page follows the survivors and a new governor who wanted to restore morale by a different fight. The other stops once the defeat has been noted, and turns to a rebellion in the mountains. Those sequels are not the same story. The result they both support is that the Muslim army lost at Toulouse in 721.',
+      cause: "Al-Samh ibn Malik al-Khawlani, wāli of al-Andalus, brought infantry, a few horsemen, mercenaries, Basque slingers and siege engines against the city. He was not facing a duke who was already inside the walls. Odo had left to collect a relieving force, and the investment ran on for three months while the circuit held.",
+      what: "On 9 June 721 Eudes arrived, cut the besiegers apart, killed the governor and drove the survivors out of Aquitaine. The relief, not a sally by the townsmen alone, is the tactical heart of the day. A British archaeologist, Ian Meadows, reads the whole effort as a bid for the Garonne, the Atlantic, and a road south again through Muslim Iberia.",
+      consequence: "After the loss, governor Anbasa wanted a success that would lift morale, and he sent Al-Kama, also called Alqama, against a small rising under Don Pelayo. Pelayo fled into the mountains and the general was killed. The setback at Toulouse therefore echoed in the Asturian hills as well as on the Garonne.",
     },
     university: {
-      cause: 'The clash belongs to the Muslim push out of Iberia into the lands north of the Pyrenees, and both authorities locate a defeat at Toulouse during 721. A battle write-up sets an Umayyad host against the city and treats the year as the moment that host was stopped. A survey of the Islamic centuries uses the same year and the same city as the moment Moorish arms failed, then moves on to a governor’s search for a success that would lift his troops. Command of the defence, a three-month investment, and a calendar day are developed on the battle page alone. They are not required for the cause. The cause is the Muslim operation against Toulouse in 721 and its failure.',
-      what: 'How the day was fought is full in one book and almost bare in the other. The battle narrative has engines, a camp grown careless, and a return that struck the besiegers from outside and from the walls. The survey needs only the clause that the Moors were defeated. Troop tales running into the hundreds of thousands, a letter to a pope, and a miracle of blessed bread travel with the longer book and have no partner sentence. They stay out. The action retained is the defeat of the Muslim army at Toulouse in 721.',
-      consequence: 'Politically the loss closed that road for the attackers. The battle page says the expansion northwards was halted and that raids still touched the south of Gaul afterwards, while serious campaigns toward the north-west were avoided. The survey treats the defeat as the reason a governor sought an easier victory over a mountain revolt. Those endings diverge, and neither is adopted as the whole result. What remains is a Muslim army beaten at Toulouse in 721.',
+      cause: "Toulouse in 721 tests whether Umayyad Spain could convert raiding beyond the Pyrenees into occupation of a river basin. Meadows’s strategic reading, a Garonne corridor to the Atlantic linked back to the Mediterranean through Iberia and North Africa, makes the siege a project of communications, not a pilgrimage of plunder. The composition of the army, engines, foot, a thin mounted arm, mercenaries and Basque slingers, fits an investment more than a cavalry sweep. Odo’s absence at the start is a political fact about Aquitaine: the duke’s military power was regional and had to be assembled, and the city was expected to stand while he did so.",
+      what: "Three months of blockade, relief on 9 June, the death of al-Samh ibn Malik al-Khawlani, and the expulsion of the survivors from Aquitaine are the siege narrative’s sequence. Patrick Baker’s short account of the later fight on the River Berre uses the same relief to explain how Eudes lifted the siege and killed the governor. No reliable strength is stated, so decimation in that telling is a verb of destruction, not a ratio. The Asturian narrative knows the defeat, the year and the wound to morale, then moves immediately to Anbasa and does not linger on the Somme of the Garonne, the duke’s name or the June day.",
+      consequence: "Aquitaine remained outside al-Andalus, and the governorate needed a restorative victory. The expedition of Al-Kama against Pelayo, and that general’s death in the mountains, is the nearest political sequel in the same generation. It does not make Toulouse a battle in Asturias. It shows how a failed siege on the Garonne redirected Umayyad attention toward a rebellion that could be crushed with fewer troops. Odo’s credit for the relief also sharpened his later rivalry with the Frankish mayors, who were not the army that saved his city in 721.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Toulouse_(721)', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Toulouse_(721)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "Muslim fighters had pushed their campaign into southern France.",
+    what: "Beside the river, the town’s defenders beat the attackers.",
+    consequence: "The town stayed safe. The attack stopped there.",
+  },
 };
 
 
@@ -2125,29 +2387,40 @@ export const battleOfTheCamel656: EraEvent = {
   fronts: ['asia'],
   countries: ['Rashidun Caliphate', 'Mecca'],
   figures: ['ali_ibn_abi_talib', 'aisha', 'talha', 'zubayr'],
-  note: 'One page dates 8 December 656 and gives the Meccan rebels about six to nine hundred men. The other dates Ali’s march to the autumn of 656 and gives the rebels three thousand. The day, the autumn, and those strengths stay out of the year. One page has Talha killed in the fight and Zubayr assassinated after he left the field. The other says both men died. Aisha is returned to Medina in one account and escorted toward the Hejaz in the other.',
+  note: "Both traditions place the Battle of the Camel near Basra in 656, with Aisha, Talha and Zubayr against Ali. The political narrative gives three thousand men leaving Mecca, Ali’s autumn march, and a little more than ten thousand on his side. The battle roster dates 8 December 656 (15 Jumada I 36 AH), about ten thousand a side, losses above 400–500 and above 2,500, Talha killed in the fight and Zubayr assassinated after leaving the field. Aisha’s camel litter names the day.",
   mapNote: 'Mecca, then Basra, the road rebels took in 656 before Ali defeated them near Basra at the Battle of the Camel.',
   levels: {
     primary: {
-      cause: 'Rebels set out from Mecca toward Basra in 656. Ali marched to face them, and the quarrel became a battle near the city.',
-      what: 'The Battle of the Camel was fought near Basra. Aisha was with the rebels on the camel that names the day. Ali defeated them, and Talha and Zubayr died in the course of the revolt.',
-      consequence: 'Ali’s victory ended the revolt near Basra. The march from Mecca had failed, and he remained the victor in 656.',
+      cause: "In 656 Talha, Zubayr and Aisha left Mecca against Caliph Ali and marched toward Basra, where more supporters were waiting.",
+      what: "The Battle of the Camel was fought outside Basra. Aisha encouraged her troops from a camel litter, and Ali’s men won the field.",
+      consequence: "The revolt at Basra failed. Ali remained caliph, and the march from the Hejaz did not set up a rival power in Iraq.",
     },
     secondary: {
-      cause: 'Companions who had turned against Ali left Mecca and made for Basra in 656. A survey of the Islamic centuries dates his own move toward Iraq to the autumn of that year. A battle narrative places the fighting outside Basra and gives a day in December. The month is not agreed, so the year alone is kept. The cause both pages allow is that rebel march from Mecca toward Basra, and Ali’s choice to meet it.',
-      what: 'The combat takes its name from the camel. Both pages put Aisha with the rebels and connect her with that animal: one says she encouraged the troops from a litter, and the other says she rode the camel for which the day is named. Talks failed and the fighting began. Ali won. Talha and Zubayr died in the course of the revolt, though the pages do not tell the same death for Zubayr. The action kept is Ali’s victory near Basra in 656.',
-      consequence: 'The revolt that had started at Mecca collapsed once Ali had won near Basra. Aisha was sent off afterwards. One page returns her to Medina. The other escorts her toward the Hejaz, so the destination is not one place. A survey says the fall of the camel marked the end of the rebellion. The result they share is Ali’s victory in 656 and a march from Mecca that did not unseat him.',
+      cause: "Aisha’s dislike of Ali, and second thoughts among men who had already sworn allegiance, sent Zubayr and Talha from Medina to Mecca. They found ample backing, and three thousand rebels then set off for the southern Iraqi port, counting on friends already there.",
+      what: "Ali moved in the autumn with a little more than ten thousand, slightly more than the two companions could field. The day is also given as 8 December, 15 Jumada I. Talha was killed in the fighting. Zubayr was assassinated after he left. Each side is elsewhere reckoned at about ten thousand.",
+      consequence: "Victory at the Camel broke the Basran rising in its first season. The Hejazi party did not install another government in Iraq, and the First Fitna continued toward Siffin rather than ending in this single encounter.",
     },
     university: {
-      cause: 'The Battle of the Camel sits inside the crisis that followed Uthman’s killing, when Ali was caliph and a party of companions refused to leave that death unavenged. Both accounts name Zubayr, Talha, and Aisha among those who opposed him, and both send the rebels out of Mecca toward Basra in 656. A survey speaks of an autumn march and of additional supporters waiting in southern Iraq. A battle narrative speaks of Meccan rebels marching on the garrison city, and of the ground outside Basra. Strengths differ sharply and are not repeated, so no figure for either host is stated. The cause that survives is the decision to carry a revolt from Mecca to Basra and Ali’s decision to fight it there in 656.',
-      what: 'The engagement is a civil battle, not a siege of the town. Both authorities place it near or outside Basra, name it for the camel, and give Ali the victory. Aisha’s presence on that animal is common, whether as a woman encouraging her side from a litter or as the rider of the beast the day is called after. Negotiations are said to have failed. Talha’s death and Zubayr’s death are both recorded, yet one narrative has Zubayr leave the field and die afterwards, while the other simply has both men die. Those particulars of the killing stay in the margin. The action held in common is Ali’s defeat of the rebels near Basra in 656.',
-      consequence: 'No change of caliph followed. Ali remained the victor, and the Meccan march on Basra had not removed him. One account sends Aisha back to Medina and treats the hamstrung camel as the signal that the rebellion was over. The other escorts her toward the Hejaz after the fighting and does not use that signal. A later capital at Kufa is developed on the battle page alone. Those sequels are not adopted. What the two authorities support together is a failed revolt, a victory for Ali near Basra, and the year 656.',
+      cause: "The Camel sits inside the succession crisis after Uthman’s killing, when personal grievance and a claim to avenge the dead caliph could still raise a Hijazi army. Aisha’s hostility is stated bluntly in the political narrative, beside the more constitutional doubt of men who had sworn to Ali and then withdrew their confidence. Departure from Medina to Mecca, and only then to Basra, shows a rebellion that needed a second base: the holy city for legitimacy, the Iraqi port for manpower. Three thousand men leaving Mecca are a marching cadre, not yet the whole force that fought.",
+      what: "Two scales will not collapse into one order of battle. Autumn 656 and a slight numerical advantage for a caliphal column of rather more than ten thousand stand beside a roster of about ten thousand a side on 8 December, 15 Jumada I 36 AH, with rebel losses put above two thousand five hundred and Ali’s above four or five hundred. The name of the battle comes from the litter in which Aisha was carried, a visible standard rather than a tactical arm. Talha’s death in combat and Zubayr’s assassination off the field are roster distinctions. They explain why the revolt lost its two senior companions without requiring every retelling to narrate the blows.",
+      consequence: "Ali’s success kept the caliphate in his hands and ended the attempt to anchor an Uthmaniyya regime at Basra. It did not reconcile the empire. The same civil war soon produced Siffin, the arbitration, and the Kharijite break, so this victory is an early chapter rather than a settlement. Later memory, including the paired image of Ali and Aisha, treats the day as the moment when companions fought companions. Disagreement over head-counts does not move that political sequence.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Camel', publisher: 'Wikipedia' },
-    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Camel",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  story: {
+    cause: "Angry people left the holy city toward Basra. Ali went to stop them.",
+    what: "They clashed outside Basra. A woman rode a camel, and Ali’s side won.",
+    consequence: "The rising collapsed outside the city. Ali stayed the winner.",
+  },
 };
 
 
@@ -2160,29 +2433,40 @@ export const battleOfTaginae552: EraEvent = {
   fronts: ['italy'],
   countries: ['Byzantine Empire', 'Ostrogoths'],
   figures: ['narses', 'totila'],
-  note: 'One page dates July 552 and calls the ground Busta Gallorum, near a village of Taginae somewhere north of modern Gualdo Tadino, and says the exact spot is unknown. The other dates the summer of 552 and places the battle in the Apennines near present-day Fabriano. The month and the modern town are not agreed, so the year alone is kept and no town is marked.',
+  note: "Narses’s defeat of Totila in 552, and Totila’s mortal wound, are secure. July and the names Taginae and Busta Gallorum stand beside a summer date in the Apennines near Fabriano, so no single modern town is fixed. The campaign story gives Salona, the Po, Ravenna, the Via Flaminia, and as many as 6,000 slain. Totila’s capture of Rome in 546, Belisarius’s recall in 549, and a kingship from 541 belong to the longer Italian narrative.",
   mapNote: 'The Battle of Taginae in 552, where Narses defeated the Gothic army and Totila was mortally wounded.',
   levels: {
     primary: {
-      cause: 'In 552 Justinian’s general Narses led an army into Italy against Totila, king of the Ostrogoths.',
-      what: 'At the Battle of Taginae the Gothic army was defeated. Totila was mortally wounded in the fighting.',
-      consequence: 'The Gothic force that stood at Taginae was broken. Totila did not survive his wound, and the battle belonged to Narses.',
+      cause: "In 552 Justinian sent his general Narses into Italy to finish the war against Totila, king of the Ostrogoths.",
+      what: "At Taginae the Gothic army was defeated. Totila was mortally wounded, and the Byzantine side won the day.",
+      consequence: "The force that stood with the Gothic king was broken. He did not survive the wound, and his kingdom failed with him.",
     },
     secondary: {
-      cause: 'Totila had recovered much of Italy for the Ostrogoths when Justinian sent Narses against him. A battle narrative dates the collision to July 552 and has Narses come south after reaching Ravenna. A life of the king dates a decisive engagement to the summer of 552. The month is narrower in one book than in the other, so the year alone is kept. The cause both allow is Narses’s campaign against Totila in 552.',
-      what: 'The fight is the Battle of Taginae. Narses’s army defeated the Goths, and Totila was mortally wounded. One page also calls the ground Busta Gallorum, near a village of Taginae. The other places the same battle in the Apennines near a present-day town that the first page does not use. The modern spot is therefore not the action. What both describe is the Gothic defeat and the king’s mortal wound in 552.',
-      consequence: 'The Gothic army that fought at Taginae did not hold. Totila’s wound was mortal. One page follows Narses on to Rome, which then fell with little resistance, and speaks of the Gothic kingdom dissolving. The other stops at the defeat and the wound. Those sequels are not told twice. The result retained is a broken Gothic host and a king who did not survive Taginae.',
+      cause: "After Totila had retaken most of the peninsula, including Rome in 546 and again once Belisarius was gone, Justinian appointed Narses, the chamberlain, to end the Gothic War. The new commander gathered his host at Salona in Dalmatia, moved along the Adriatic shore, crossed the Po despite enemy blocks, and entered Ravenna.",
+      what: "A nine-day halt, then the Via Flaminia south toward Rome, brought him into the high country where Totila offered battle. The field is called Taginae and also Busta Gallorum. Gothic horsemen did not open a lane and charge home. They turned back into their own mounted comrades, and withdrawal became a rout that the pursuit carried on until night.",
+      consequence: "As many as 6,000 were slain by nightfall, prisoners included, and the king was mortally hurt among them. Narses credited heaven with the success and then sent away his Lombard allies, whose arson and rape made them intolerable. The win opened the recovery of Italy and the dissolution of Gothic rule. Totila’s kingship, running from 541, ended in that year.",
     },
     university: {
-      cause: 'Taginae is the engagement that ended Totila’s recovery of Italy. Both accounts give 552, name Narses as the general Justinian sent, and name Totila as the Ostrogoth king on the other side. A battle history has the imperial army assembled on the Adriatic and brought down the peninsula after Ravenna. A royal biography has Narses march around that sea to approach Ravenna from the north, and then fight in the summer. July is printed once. The approaches are not worded as one itinerary, so no road is treated as settled. The cause is Justinian’s decision to send Narses against Totila, and the battle that followed in 552.',
-      what: 'The combat broke the Gothic line. Both pages say the Gothic army was defeated and that Totila was mortally wounded. A longer narrative adds cavalry, a panic in the infantry, and a pursuit. It also offers a second name, Busta Gallorum, and a village of Taginae lying somewhere north of one modern town, while admitting that the exact ground is unknown. The biography instead sets the field in the Apennines near a different present-day town. Because those modern names are not the same, neither is used as the place of the fighting. The event kept is the defeat at Taginae and the mortal wound.',
-      consequence: 'The victory left the Gothic field army shattered and the king dying of his wound. One narrative opens the road to Rome and treats the day as a step toward the end of the Gothic kingdom in Italy. The biography is content with the defeat and the mortal wound, after a reign that had begun when the Goths chose Totila king. Rome’s later fall, a counted slaughter in the pursuit, and the dissolution of the kingdom are not repeated in both books. They stay outside the result. What remains is Narses’s victory at Taginae in 552 and a king who did not leave the field alive.',
+      cause: "Two seasons are on offer, and they do not lock to one hillside. The summer of 552, in the Apennines near present-day Fabriano, is the placing in the king’s life. July 552, with the names Taginae and Busta Gallorum, is the placing in the campaign story, somewhere on the road the imperial army was using after Ravenna. Because those descriptions do not coincide, the year can be stated firmly and the map-pin cannot. Forcing a coordinate onto Fabriano, or onto a village merely called Taginae, would pretend to a survey the sources have not made. The strategic approach is clearer than the hamlet: a march around the head of the Adriatic, not a landing in the south.",
+      what: "The operational narrative supplies Salona, the blocked crossings of the Po, nine days of rest, and the Flaminian march. Its tactical crux is the failed mounted charge. Instead of splitting the imperial array, the Gothic horse retired into its own supports and dragged them into flight. Pursuit, prisoner-killing, and a reported 6,000 dead by nightfall belong to that same story and lack a second tally. The mortal wound is the point on which the July narrative and the summer narrative concur. Where the king was struck, and how many hours he lived, they do not say. Belisarius’s earlier see-saw over Rome, lost in 546 and regained, then lost again after his recall in 549, is the political prologue, not the tactics of this afternoon.",
+      consequence: "Justinian’s second great effort in Italy succeeded where the first had been reversed. By the close of 550 the Goths had held everything except Ravenna and a few coastal towns, so an advance from the remaining imperial foothold was the logical axis. Narses used it, then walked into the mountains and removed the ruler who had made the Gothic recovery possible. Dissolution of the kingdom was not completed on the evening of the rout. It became possible once there was no Totila to rally another host. The Lombard allies were dismissed at once, a reminder that the winning coalition was already politically dangerous to the land it had just cleared.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Taginae', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Totila', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Taginae",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Totila",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "A new captain marched into Italy to face the Gothic ruler.",
+    what: "His men smashed the Gothic fighters. Their ruler took a deadly hurt.",
+    consequence: "Those fighters could not hold together. Their ruler died from the hurt.",
+  },
 };
 
 
@@ -2308,29 +2592,40 @@ export const battleOfDara530: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Byzantine Empire', 'Sasanian Empire'],
   figures: ['belisarius'],
-  note: 'One account dates the battle to June 530 and places Dara in Mardin Province. The other gives the year 530 and the victory, without a month or a province. A stated size of the Persian host, two days of skirmishing, and the general Perozes are told once. Both record a Byzantine defeat the following year.',
+  note: "June 530, Dara or Anastasioupolis in Mardin province, Belisarius, and a Byzantine victory are the core. Procopius, as discussed by Lillington-Martin, supplies the trenches, two days of skirmishing, and the flank rout under Perozes. Strengths of 25,000 against 50,000, and losses under 5,000 against more than 8,000, are reported figures from that narrative. The life of Belisarius records the victory of 530 and the defeat at Callinicum the next year, then the Nika rising in 532.",
   mapNote: 'Dara, where Belisarius won a Byzantine victory over a Sasanian army in 530.',
   levels: {
     primary: {
-      cause: 'Sasanian Persia and the Byzantines were already at war. In 530 Belisarius met a Sasanian army at Dara and commanded the Byzantine side.',
-      what: 'The battle ended as a Byzantine victory. Belisarius defeated the Sasanian army at Dara.',
-      consequence: 'That success did not end the Persian war. The next year Belisarius was defeated, and Justinian later negotiated a finish to the fighting.',
+      cause: "Justinian and the Sasanian shah Kavadh were already at war. In 530 a Persian army advanced on the fortress of Dara.",
+      what: "Belisarius met that army with a smaller Byzantine force and won the fight outside the walls.",
+      consequence: "Persia was beaten at Dara, but the wider war went on. One field success did not finish the fighting.",
     },
     secondary: {
-      cause: 'War against Sasanian Persia had already drawn Belisarius onto the empire’s eastern frontier when 530 produced a battle at Dara. About twenty-five, and holding a senior command for the first time, he faced a Persian host that advanced on the fortified city. One account lingers on trenches outside the walls. The other only places his opening laurels on the Mesopotamian front against that rival. Both support the clash at Dara in 530.',
-      what: 'The engagement went to the Byzantines. Belisarius defeated the Sasanian army at Dara, called a brilliant victory in one telling and a Byzantine success after the main fighting in the other. A named Persian general, a counted host, and the work of the ditches are each printed once, so none of them is the action. What remains is his defeat of that Sasanian force at Dara in 530.',
-      consequence: 'Dara left the Persian struggle unfinished. The following year Belisarius suffered a defeat, placed at Callinicum in one account and at Sura, also called Callinicum, in the other. Justinian afterwards negotiated an end. A named treaty, and a summer in 532, appear on a single page. The shared result is an unfinished war, a reverse the next year, and a later negotiated close.',
+      cause: "Talks between Justinian I and Kavadh I had already collapsed. The shah’s army came up against the fortifications of Dara, also called Anastasioupolis, in what is now Mardin province. Belisarius drew his infantry up beyond the ramparts and dug trenches so that a larger enemy could not strike him everywhere at once.",
+      what: "Skirmishing filled two days, and a further parley failed. When the main engagement opened, cavalry posted on the flanks counter-attacked, broke the Sasanian wings, and turned the day into a rout. The Persian leader Perozes lost the field. Baresmanas was killed. The month attached to the victory is June 530.",
+      consequence: "The success made Belisarius’s reputation, yet the Persian war continued. The following year he was defeated at Sura, also called Callinicum. In 532 he helped crush the Nika rising inside Constantinople. Dara showed what a ditch and a flank charge could achieve. It did not dictate the peace.",
     },
     university: {
-      cause: 'Justinian’s war with Sasanian Persia supplies the setting, and Belisarius supplies the commander, but the two books do not build the same approach to the field. The longer one has talks that failed, a fortified city under a second ancient name, and a young general sent back to the frontier with colleagues ordered to obey him. The shorter one has a man of about twenty-five given a command, then a brilliant success on the Mesopotamian front against the eastern rival. June, a province, and the trench line are not common property. The cause that survives is Belisarius at Dara in 530, facing a Sasanian army.',
-      what: 'How the hours were spent is full in one narrative and almost bare in the other. Trenches, a refused courtesy, mounted squadrons, and a named enemy general belong to the battle history alone, together with a counted host and a rout of the wings. The life of the victor needs only the victory at Dara in 530, and a defeat the next year at a place it also calls Sura. No strength is steady enough to repeat. The action held in common is a Byzantine success at Dara under Belisarius, against the Sasanian army, in 530.',
-      consequence: 'Politically the day made a reputation and did not make a peace. One account follows the Sasanians back onto the offensive and ends the war with a treaty in the summer of 532, after payment bought an indefinite truce. The other has the same general beaten at Sura the next year and then emerging as the hero by the time Justinian negotiated the finish. The payment, the treaty’s name, and the summer are single-page matter. What both leave standing is a victory that did not close the war, a defeat in the following year, and a negotiated ending afterwards.',
+      cause: "Procopius is the narrative spine, and Christopher Lillington-Martin has set that account of the struggle for Dara in 530 against the surviving landscape. The Iberian War had opened in 527 because Kavadh tried to force the Iberians onto Zoroastrian practice. Their king fled. A scheme for Justin I to adopt the prince Khosrau then failed because Constantinople would offer only a rite reserved for barbarians, an insult the shah would not swallow. Early raids under Sittas and Belisarius had already miscarried inside Persian territory. Dara was the first clear imperial success of Justinian’s Persian war, not the stroke that began it.",
+      what: "Published strengths are 25,000 imperial soldiers against 50,000 Sasanians, or 40,000 before a reinforcement came up, with Byzantine losses under 5,000 and Persian losses above 8,000. They are figures carried by the battle story, not a second official return, and their job is to explain how trenches and refused ground offset a numerical advantage. The tactical picture is coherent even if every total is soft: infantry behind ditches, horsemen staged on the wings, a coordinated counter-stroke, then collapse of the Persian flanks into rout. Whether each ditch still traceable at the fort belongs to that June is a question for the landscape study. The victory itself does not depend on drawing the trench line on a modern plan.",
+      consequence: "A fortress win could not end a war in which the Sasanian king could replace an army within a season. Callinicum in 531 made the limit obvious: the same commander who had triumphed outside Dara was beaten at Sura. Fame nevertheless stuck. Justinian later used him against the Vandals in 533, sent him to recover Italy from the Ostrogoths beginning in 535, and had already called on him when the Nika rising shook the capital in 532. Those later theatres were not decided on the Mesopotamian ditch. The local lesson remains that fieldworks and a flank counter-attack could break a larger Persian host on a single day of the Iberian War.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Dara', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Belisarius', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Dara",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Belisarius",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Persia’s fighters and the emperor’s men were still quarrelling over the border.",
+    what: "At Dara the emperor’s captain beat the other fighters.",
+    consequence: "He lost the following clash. Rulers afterwards agreed a peace.",
+  },
 };
 
 
@@ -2362,29 +2657,40 @@ export const siegeOfSyracuse878: EraEvent = {
   fronts: ['italy'],
   countries: ['Byzantine Empire', 'Arabs'],
   figures: [],
-  note: 'One account dates the siege from August 877 to 21 May 878, calls Syracuse the Byzantine capital of Sicily, and names the governor who opened it. The other dates the Arab capture to 878, calls the city Siracusa, and does not name a day or a governor. The day, the start in 877, and the governor stay out of the year.',
+  note: "Britannica dates the Arab capture of Syracuse to 878, after a long late Roman and Byzantine prosperity. The siege narrative runs from August 877 to 21 May 878, calls the city the Byzantine capital of Sicily, and names the Aghlabid governor Ja’far ibn Muhammad and his son Abu Ishaq, with a patrikios or Stavarakius among the defenders. The year and the Arab capture are shared. The May day and the commanders are not.",
   mapNote: 'Syracuse, on the east coast of Sicily, the city the Arabs captured in 878.',
   levels: {
     primary: {
-      cause: 'Syracuse stood on the east coast of Sicily in Byzantine hands. In 878 the Arabs captured the city.',
-      what: 'The city fell to the Arabs. Their capture of Syracuse in 878 ended Byzantine possession of that place.',
-      consequence: 'After 878 Syracuse was no longer Byzantine. The Arab capture left the city in their hands.',
+      cause: "Syracuse, on the eastern coast of Sicily, was still governed for the Byzantine Empire when Arab forces attacked it in 878.",
+      what: "The Arab attackers captured Syracuse. With the city lost, Byzantine government there came to an end.",
+      consequence: "From 878 the port belonged to its Arab captors. It ceased to be a Byzantine stronghold on the island.",
     },
     secondary: {
-      cause: 'The city on Sicily’s eastern shore had remained a Byzantine place into the later ninth century. In 878 the Arabs took Syracuse. One account calls it the island’s Byzantine capital and begins a siege in August of the previous year. The other speaks only of a prosperity that lasted until the Arab capture in 878, and gives the city its Italian name. The cause they share is that capture of Syracuse.',
-      what: 'Arab forces took the city. One narrative has a breach in the seaward wall, a day in May, and a governor who had opened the siege and then left it to his son. The other needs none of that machinery, only the fact of the capture in 878. Famine inside the walls, a delayed fleet, and the execution of the defenders are told once. The action retained is the Arab taking of Syracuse in 878.',
-      consequence: 'Byzantine Syracuse ended with the capture. One page follows the city into decline and a later shift of weight toward Palermo. The other turns to Norman, Swabian, and Spanish centuries and an earthquake long afterwards, without a word on who governed next. Those sequels are not the same story. The result both support is that the Arabs held Syracuse after 878 and Byzantine possession had ceased.',
+      cause: "For generations the harbour had ridden out Sicily’s wars and remained inside the eastern empire. That continuity snapped in one campaigning season, when a determined assault finally reached the circuit that earlier blows had missed.",
+      what: "This was an occupation, not a passing foray. Once the walls were lost, the entrants held quays, churches, and storehouses that had anchored imperial life on the island. The year of the change of masters is 878.",
+      consequence: "Merchants and clergy who had looked to the imperial court now answered to new governors. The Greek past of the harbour did not vanish, but Byzantine Syracuse ended as a political fact.",
     },
     university: {
-      cause: 'The fall of Syracuse belongs to the Arab conquest of Sicily, and the two authorities do not tell the approach in the same way. A siege history has repeated failures against the city, a new governor appointed a few years before, and an investment opened in the summer of the previous year while the capital still held the east of the island. A city history has earlier damage, a recovery, and then the Arab capture in 878, during centuries it also calls late Roman and Byzantine. Governors, the opening month, and a fleet busy elsewhere are not shared. The cause kept is the Arab capture of Syracuse in 878.',
-      what: 'The taking of the city is a siege in one book and a date in the other. The siege book has hunger, a wall broken on the seaward side, and a May day on which the attackers entered, with the commander of the defence killed after a week. The city book has the Arab capture in 878 and does not describe a wall, a fleet, or a day. No common sentence names the governor or counts the dead. The action held in common is that the Arabs took Syracuse in 878.',
-      consequence: 'What changed is possession of the city. The siege narrative treats the fall as the moment Syracuse declined and Palermo rose in its place, and it follows prisoners carried away. The urban history moves on through later rulers of the island and a modern earthquake, and it does not name the next government. Prisoners, Palermo, and the later centuries are not a shared ending. What remains is an Arab capture in 878 that ended Byzantine Syracuse.',
+      cause: "Sicily’s passage from imperial province toward Muslim rule is often told as a sequence of towns yielding one after another. The eastern harbour changes the meaning of that sequence. It was a great city of Roman origin, governed for centuries from the east, and in 878 Arab soldiers took it. Geography and campaign writing agree on the year and on Arab captors. They do not share a garrison figure.",
+      what: "A fuller blockade story names Aghlabid leadership, a start in the previous summer, and a May morning for the entry, and it stresses that the central government sent no relief. Those particulars are richer than the geographical tradition, which is content to mark a prosperous Byzantine age closing when the Arabs entered. Historians can use the long timetable only with that caution. The weight of the episode is the loss of the city, not a diary of the ramparts.",
+      consequence: "Possession of the eastern port made any leftover imperial outpost on the island harder to feed and easier to isolate, even where a pocket of resistance is unrecorded. Arab government in the harbour closed the Byzantine chapter there and announced a different political order on that coast. Later Norman and Swabian rulers inherited a city that had already changed hands in 878.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Syracuse_(877%E2%80%93878)', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Syracuse-Italy', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Syracuse_(877%E2%80%93878)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/place/Syracuse-Italy",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "A seaside town on a big island still belonged to distant rulers.",
+    what: "Newcomers stormed that town and took it for themselves.",
+    consequence: "From then the town stayed with the newcomers. The old rulers were gone.",
+  },
 };
 
 
@@ -2397,29 +2703,40 @@ export const battleOfGarigliano915: EraEvent = {
   fronts: ['italy'],
   countries: ['Rome', 'Saracens'],
   figures: ['john_x', 'alberic_of_spoleto'],
-  note: 'One account calls the target an Arab fortress whose site has not been identified, and runs a siege from June into August. The other dates the defeat to August 915 and names Theophylactus beside the pope and Alberic. June, the senator, and the unidentified fort stay out of the month.',
+  note: "Britannica places the defeat in August 915, with the senator Theophylactus and Duke Alberic I of Spoleto, after John allied with a Byzantine emperor it calls Constantine IV and with Berengar, whom he crowned in December 915. The battle narrative dates operations to June 915, has John lead in person against a fortress near Minturnae, and prints strengths of 50,000 and 40,000. The year, the Garigliano, John, Alberic, and the Saracen defeat are shared.",
   mapNote: 'The Garigliano River, where Pope John X’s army defeated the Saracens in August 915.',
   levels: {
     primary: {
-      cause: 'Saracens held a place on the Garigliano River. In August 915 Pope John X led a Christian army against them.',
-      what: 'John’s forces defeated the Saracens on the Garigliano. Duke Alberic of Spoleto was with the pope in that fight.',
-      consequence: 'The defeat broke the Saracen hold on the river in August 915. Pope John X’s army had won.',
+      cause: "Saracen forces held a position on the Garigliano River in southern Italy. Pope John X resolved to drive them from that river.",
+      what: "In 915 John led a Christian army, with Duke Alberic of Spoleto beside him, and defeated the Saracens on the Garigliano.",
+      consequence: "The river position was broken. John’s coalition had won, and the Saracen hold on the Garigliano ended in defeat.",
     },
     secondary: {
-      cause: 'An Arab presence on the Garigliano River had threatened central Italy. In August 915 Pope John X personally led a Christian army against it. One account calls the target a fortress near an old coastal city and gathers a long list of southern dukes. The other names the pope with the duke of Spoleto and a Roman senator, and dates the defeat to that August. The cause both allow is John’s attack on the Saracens along the river in August 915.',
-      what: 'The Christian army won. John’s forces defeated the Saracens on the Garigliano, and Duke Alberic of Spoleto was with him. One page adds a siege of several months, earlier skirmishes at named towns, and a sally toward the coast in which the defenders were killed. The other stops at the August victory on the river. Those extra scenes are not repeated. The action kept is the defeat of the Saracens on the Garigliano in August 915.',
-      consequence: 'The river fight removed that Saracen foothold. One account says central Italy was rid of the raiders, and then follows honours granted to allies. The other has John crown a king emperor in December of the same year, a sequel it alone dates. That crowning, and the pope’s later imprisonment, are not the result of the battle. What both support is the August victory on the Garigliano under John X.',
+      cause: "Fighters based in the south had made the Garigliano a standing danger to Italian princes and to the papacy. John X judged that only a joint expedition would shift them, and he took the field with local dukes, among them Alberic of Spoleto, instead of leaving the raids unanswered.",
+      what: "The 915 operation was a direct blow at a river strongpoint, not another year of tribute. Christian contingents converged on the Garigliano, and the Saracen force was beaten there. The pope’s presence gave the league a single figurehead on the day.",
+      consequence: "Clearing the waterway did more than settle a skirmish. It removed a camp that had fed attacks into the peninsula and let the bishop of Rome claim a soldier’s success beside his spiritual office. Princes who had lived with the colony now shared the result.",
     },
     university: {
-      cause: 'The Garigliano fight of August 915 is the moment a Christian league, with the pope at its head, struck a Saracen base on that river. The battle narrative assembles Lombard and Greek princes, a force from Spoleto, and a Byzantine contingent, and it calls the base a fortified settlement whose exact site is still unknown. The papal biography names John with Theophylactus and Duke Alberic I, allied also to an emperor and a king, and it does not list those southern princes. The roll of allies is therefore not one list. The cause that both pages will bear is Pope John X leading an army to victory over the Saracens on the Garigliano in August 915.',
-      what: 'The combat itself is told at length once and in a sentence once. The longer account has preliminary victories farther north, a siege through the summer, resistance on the nearby hills under Alberic and another prince, and an August sally that ended in capture and execution. The biography has the August victory and the names of the pope, the senator, and the duke of Spoleto, and it does not describe hills or a sally. Executions and the northern skirmishes stay aside. The action retained is the defeat of the Saracens on the Garigliano, with John and Alberic present, in August 915.',
-      consequence: 'The political harvest is not the same in the two books. One sends the duke of Gaeta a Byzantine title and gives the victor of the hills a future in Rome, and it says the raid on central Italy was over. The other crowns Berengar in December 915 and, years later, has the pope imprisoned. December, the imperial coronation, and the prison are not a result both state. What they state together is that John’s army, with Alberic of Spoleto, defeated the Saracens on the Garigliano in August 915.',
+      cause: "The shape of the league is where the dossiers diverge. A campaign telling has the pontiff leading from early summer against a stronghold that had troubled the centre of the peninsula for a generation, after Aghlabid settlers planted a colony beside an ancient coastal town. A papal biography stresses a Byzantine alliance and King Berengar of Italy, then a Roman senator in the line of march. Motive is shared: Saracen power on the river had to be broken. The guest-list is not.",
+      what: "Round muster figures in the tens of thousands appear on the campaign side and are too neat to trust as head-counts. The biographical side is silent on numbers and instead dates the success to late summer, with Theophylactus and Alberic I named. June versus August is a real chronological split. Year, river, pontiff, Spoletan duke, and a Saracen defeat do not move.",
+      consequence: "Aftermath in the papal life runs on to an imperial coronation of Berengar before the year was out, and later to the pope’s ruin at the hands of the Roman nobility. Those chapters explain why the river fight mattered in city politics. They are not required to establish the military result, which is the breaking of the Saracen position in 915.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Garigliano_(915)', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/John-X', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Garigliano_(915)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/John-X",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Raiders from the south kept a camp beside a fast stream.",
+    what: "A holy leader and a local lord drove those raiders off.",
+    consequence: "The camp by the stream was broken. Those raiders lost their spot.",
+  },
 };
 
 
@@ -2493,6 +2810,11 @@ export const battleOfCallinicum531: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Belisarius', publisher: 'Britannica' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Al-Raqqah', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "Persia and Byzantium kept fighting after Dara. General Belisarius met Sasanian troops beside the Euphrates in 531.",
+    what: "Persian warriors overcame Byzantine resistance near modern Raqqa. Belisarius suffered a rare setback.",
+    consequence: "Sasanian commanders celebrated their triumph along the river. Belisarius withdrew with his beaten soldiers.",
+  },
 };
 
 export const siegeOfConstantinople674: EraEvent = {
@@ -2527,6 +2849,11 @@ export const siegeOfConstantinople674: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Constantinople_(674%E2%80%93678)', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Arab warships sailed toward Byzantium’s capital in 674. Raiders hoped to starve Constantinople into surrender.",
+    what: "Enemy vessels blockaded the city’s waters for years. Constant sea assaults lasted until 678.",
+    consequence: "Constantinople held out until both sides agreed to peace. The four-year blockade finally ended.",
+  },
 };
 
 export const battleOfSoissons923: EraEvent = {
@@ -2562,6 +2889,11 @@ export const battleOfSoissons923: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Robert-I-king-of-France', publisher: 'Britannica' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Robert I led rebels against King Charles the Simple. Both sides clashed at Soissons in June 923.",
+    what: "Warriors killed Robert during combat. Yet Charles’s soldiers still fled in defeat on 15 June.",
+    consequence: "Despite Robert’s fall, Charles gained no freedom. Enemies imprisoned the king until his death in 929.",
+  },
 };
 
 export const robertI: EraFigure = {
@@ -2634,6 +2966,11 @@ export const battleOfSimancas939: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Abd-al-Rahman-III', publisher: 'Britannica' },
     { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Córdoba’s ruler launched an invasion northward in 939. León’s monarch assembled warriors at Simancas to stop him.",
+    what: "Leonese fighters crushed the caliph’s troops outside Simancas. Ramiro claimed a famous triumph.",
+    consequence: "Shaken by his 939 loss, Abd al-Rahman stayed home. He never personally commanded another military campaign.",
+  },
 };
 
 export const ramiroIi: EraFigure = {
@@ -2706,6 +3043,11 @@ export const siegeOfChandax961: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Chandax', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Nicephorus-II-Phocas', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "Byzantine commanders aimed to reconquer the island of Crete. Phokas sailed with soldiers toward Chandax in 961.",
+    what: "Phokas stormed modern Heraklion during March 961. Byzantine soldiers captured Crete’s emir when the walls fell.",
+    consequence: "Crete rejoined Byzantium after March 961. Modern Heraklion became an imperial stronghold once more.",
+  },
 };
 
 export const nikephorosIi: EraFigure = {
@@ -2777,6 +3119,11 @@ export const ottoRome962: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Otto-I', publisher: 'Britannica' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Answering a papal plea for aid, Germany’s monarch crossed south. His army entered Rome during February 962.",
+    what: "Inside Rome, the pope blessed Otto with imperial authority. This grand ceremony occurred on 2 February 962.",
+    consequence: "Otto gained lofty imperial rank during the service. He departed Rome not merely king, but emperor.",
+  },
 };
 
 export const strasbourgOaths842: EraEvent = {
@@ -2811,6 +3158,11 @@ export const strasbourgOaths842: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Oaths_of_Strasbourg', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Two royal brothers joined forces to resist Lothair. They gathered in Strasbourg during 842 to renew ties.",
+    what: "Each ruler swore solemn promises near Strasbourg. Their 842 military agreement united them against Lothair.",
+    consequence: "Bound by the Strasbourg Oaths, the brothers stood united. Lothair now faced two determined allies.",
+  },
 };
 
 export const barcelona801: EraEvent = {
@@ -2845,6 +3197,11 @@ export const barcelona801: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Barcelona_(801)', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Frankish armies advanced deep into Iberian territory. Their steady push arrived outside Barcelona in 801.",
+    what: "Frankish soldiers captured Barcelona in 801. They ended Muslim control over the coastal port.",
+    consequence: "Seizing Barcelona expanded Charlemagne’s protective border zone. The city anchored his frontier against Muslim Spain.",
+  },
 };
 
 export const ravenna751: EraEvent = {
@@ -2879,6 +3236,11 @@ export const ravenna751: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Exarchate_of_Ravenna', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Byzantine officials governed northern Italy from Ravenna. Lombard warriors attacked that stronghold in 751.",
+    what: "Lombard troops overwhelmed the defences and seized Ravenna. Their conquest abolished the Byzantine exarchate.",
+    consequence: "Imperial rule vanished from Ravenna after 751. Lombards controlled the former Byzantine headquarters.",
+  },
 };
 
 export const conquestOfMecca630: EraEvent = {
@@ -2913,6 +3275,11 @@ export const conquestOfMecca630: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Conquest_of_Mecca', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/expansion-islam-600-1200', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Early in 630, Muhammad guided Muslim troops toward Mecca. He personally led the expedition.",
+    what: "Mecca surrendered without prolonged resistance. Muhammad gained control of the city that year.",
+    consequence: "Capture of Mecca settled their long struggle. Muhammad secured lasting authority over the city.",
+  },
 };
 
 export const saintClair911: EraEvent = {
@@ -2948,6 +3315,11 @@ export const saintClair911: EraEvent = {
     { url: 'https://www.thecollector.com/viking-raids-northern-france-duchy-normandy/', publisher: 'TheCollector' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Tired of constant Norse attacks, France’s ruler offered territory. He arranged peace talks with Rollo in 911.",
+    what: "Both sides sealed an agreement at Saint-Clair-sur-Epte. Rollo promised faithfulness in exchange for future Normandy.",
+    consequence: "Rollo adopted Christianity and ruled Normandy. The former raider now served the French king.",
+  },
 };
 
 export const rollo: EraFigure = {
@@ -3002,6 +3374,11 @@ export const hughCapet987: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
     { url: 'https://www.newadvent.org/cathen/07515c.htm', publisher: 'Catholic Encyclopedia' },
   ],
+  story: {
+    cause: "Louis V, final Carolingian ruler of West Francia, died in 987. Nobles needed a new monarch.",
+    what: "Hugh Capet took the Frankish throne that year. He launched the famous Capetian royal dynasty.",
+    consequence: "Carolingian rule vanished from western Francia. Hugh Capet’s 987 accession began a new royal dynasty.",
+  },
 };
 
 export const hughCapet: EraFigure = {
@@ -3061,6 +3438,11 @@ export const siegeOfParis845: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Norse sea raiders sailed inland toward Paris in 845. Their warbands targeted the wealthy Frankish settlement.",
+    what: "Vikings broke into Paris and looted it thoroughly. Raiders controlled the city throughout their 845 assault.",
+    consequence: "Paris lay plundered after the Norsemen departed. The 845 attack showed Viking reach deep inland.",
+  },
 };
 
 export const siegeOfConstantinople941: EraEvent = {
@@ -3101,6 +3483,11 @@ export const siegeOfConstantinople941: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Prince Igor of Kiev sailed warships toward Constantinople in 941. He aimed to raid Byzantium’s capital.",
+    what: "Greek sailors smashed Igor’s invading boats. Defenders repelled the sea assault during 941.",
+    consequence: "Constantinople stayed safe behind its walls. Igor’s shattered raiders failed to capture the city.",
+  },
 };
 
 export const igorOfKiev: EraFigure = {
@@ -3165,6 +3552,11 @@ export const arnulfRome896: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Arnulf marched an army into Italy in 896. He pushed on to Rome seeking an imperial crown.",
+    what: "Following his Italian campaign, Arnulf entered Rome. Pope Formosus blessed him as emperor there in 896.",
+    consequence: "Arnulf gained the lofty imperial rank. His 896 ceremony in Rome confirmed his new status.",
+  },
 };
 
 export const battleOfSiffin657: EraEvent = {
@@ -3205,6 +3597,11 @@ export const battleOfSiffin657: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Caliph Ali and Mu’awiya assembled rival troops near Raqqa. Both sides faced off at Siffin in 657.",
+    what: "Before either side won, Mu’awiya’s Syrians proposed peaceful talks. Ali agreed, halting the combat.",
+    consequence: "Neither leader claimed battlefield triumph. Their dispute moved from weapons to formal negotiation.",
+  },
 };
 
 export const muawiya: EraFigure = {
@@ -3269,6 +3666,11 @@ export const sackOfRome846: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Saracen attackers descended upon Rome in 846. They aimed for St Peter’s famous Christian shrine.",
+    what: "Raiders stormed St Peter’s Basilica during the assault. They stripped treasures from the sacred church.",
+    consequence: "St Peter’s Basilica lay looted after 846. Rome reeled from this shocking raid on its shrine.",
+  },
 };
 
 export const anLushanChangan755: EraEvent = {
@@ -3313,6 +3715,11 @@ export const anLushanChangan755: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Rebel commander An Lushan led troops against Chang’an. His revolt threatened Tang rule in 755.",
+    what: "As rebel forces closed in, China’s emperor escaped. Chang’an faced fierce pressure across 755 and 756.",
+    consequence: "Assassins killed An Lushan before peace returned. Still, the devastating conflict raged until 763.",
+  },
 };
 
 export const anLushan: EraFigure = {
@@ -3381,6 +3788,11 @@ export const battleOfArdabil730: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Khazar warriors confronted Arab soldiers near Ardabil in 730. Brutal fighting stretched across three full days.",
+    what: "Khazar fighters smashed through Arab lines. They claimed a major triumph at Ardabil.",
+    consequence: "Victorious Khazars marched deep into Azerbaijan. Their troops even advanced into northern Iraq.",
+  },
 };
 
 
@@ -3426,6 +3838,11 @@ export const councilOfNicaea787: EraEvent = {
       publisher: 'TDV İslâm Ansiklopedisi',
     },
   ],
+  story: {
+    cause: "Byzantine believers argued fiercely over religious paintings. Empress Irene gathered church leaders at Nicaea in 787.",
+    what: "Bishops voted to bring back sacred icons. Worshippers welcomed holy pictures into churches once more.",
+    consequence: "Following the Nicaea ruling, icon devotion returned. Byzantine congregations honoured sacred images again after 787.",
+  },
 };
 
 export const irene: EraFigure = {
@@ -3490,6 +3907,11 @@ export const alfredLondon886: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "King Alfred targeted London as his major goal. He moved to capture the city in 886.",
+    what: "Alfred’s forces seized London during 886. His troops secured the town and defended it.",
+    consequence: "London remained firmly under Alfred’s control. Taking the city stood as his key achievement of 886.",
+  },
 };
 
 export const battleOfEllendun825: EraEvent = {
@@ -3530,6 +3952,11 @@ export const battleOfEllendun825: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "King Egbert of Wessex marched against Mercia’s ruler. Rival Saxon armies clashed at Ellendune in 825.",
+    what: "West Saxon warriors crushed the Mercian army. Chroniclers called this clash the Battle of Ellendun.",
+    consequence: "Mercia lost its grip over English kingdoms. Wessex rose as the dominant power after 825.",
+  },
 };
 
 export const cluny910: EraEvent = {
@@ -3570,6 +3997,11 @@ export const cluny910: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Aquitaine’s ruler wanted to establish a religious house. He selected Cluny in 910 for his new monastery.",
+    what: "Monks at Cluny lived by the Benedictine rule. William established this religious community there.",
+    consequence: "Cluny operated as a Benedictine monastery starting in 910. Duke William’s foundation endured in France.",
+  },
 };
 
 export const williamIAquitaine: EraFigure = {
@@ -3634,6 +4066,11 @@ export const luoyang762: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Armies targeted China’s eastern capital, Luoyang, in 762. Defenders braced for a major assault.",
+    what: "Attacking troops stormed Luoyang, also known as Loyang. They wrested control from its defenders.",
+    consequence: "Luoyang changed rulers during 762. Losing the eastern capital shook existing control.",
+  },
 };
 
 export const battleOfHafrsfjord872: EraEvent = {
@@ -3674,6 +4111,11 @@ export const battleOfHafrsfjord872: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Competing chieftains divided Norway into separate lands in 872. King Harald confronted his challengers at Hafrsfjord.",
+    what: "Harald’s warriors routed the opposing leaders at Hafrsfjord. His challengers suffered a crushing defeat.",
+    consequence: "Triumph in 872 strengthened Harald’s grip across Norway. Hafrsfjord marked a turning point for his kingdom.",
+  },
 };
 
 export const haroldI: EraFigure = {
@@ -3738,6 +4180,11 @@ export const kiev882: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Following Rurik, Rus leader Oleg marched south in 882. He aimed to seize control of Kiev.",
+    what: "Oleg seized the settlement and became Kiev’s prince. His takeover succeeded during 882.",
+    consequence: "Kiev turned into Oleg’s royal capital. He governed his Rus realm from there starting in 882.",
+  },
 };
 
 export const olegOfKiev: EraFigure = {
@@ -3802,6 +4249,11 @@ export const hamburg808: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Charlemagne wanted northern defences against Slavic neighbours. He ordered a stronghold built at Hamburg in 808.",
+    what: "Workers constructed the new castle during 808. Charlemagne funded and directed the fortification project.",
+    consequence: "Hamburg grew beside that 808 stronghold. Both the settlement and its castle shared the same beginning.",
+  },
 };
 
 export const battleOfOstia849: EraEvent = {
@@ -3842,6 +4294,11 @@ export const battleOfOstia849: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Muslim raiders approached Ostia’s coast in 849. Italian defenders led by Naples gathered to block them.",
+    what: "Neapolitan and Italian fighters clashed with the attackers. Defenders drove back the raiders at Ostia.",
+    consequence: "The 849 raid collapsed outside Rome’s port. Naples and its allies successfully defended the shore.",
+  },
 };
 
 export const treatyOfOrihuela713: EraEvent = {
@@ -3882,6 +4339,11 @@ export const treatyOfOrihuela713: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Muslim armies pushed across Spain in 713. Visigoth leaders defending Orihuela sought peaceful terms.",
+    what: "Both sides sealed a formal pact at Orihuela. Newcomers and local Visigoths agreed on clear rules.",
+    consequence: "Peaceful terms settled Orihuela’s future without destruction. The 713 pact bound both communities together.",
+  },
 };
 
 export const alexandria646: EraEvent = {
@@ -3922,6 +4384,11 @@ export const alexandria646: EraEvent = {
       publisher: 'Encyclopedia.com',
     },
   ],
+  story: {
+    cause: "Armed resistance challenged Arab rule inside Alexandria during 646. Amr ibn al-As marched to restore order.",
+    what: "Amr’s soldiers crushed the rival troops in battle. They secured Alexandria during 646.",
+    consequence: "Opposition inside the Egyptian port collapsed. Amr ibn al-As held unchallenged control there.",
+  },
 };
 
 export const amrIbnAlAs: EraFigure = {
@@ -3980,6 +4447,11 @@ export const hijrah622: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Hijrah', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Danger threatened Muhammad and early Muslims inside Mecca. They decided to relocate during 622.",
+    what: "Believers journeyed northward to Medina together. History remembers this famous migration as their flight.",
+    consequence: "Medina welcomed the newcomers warmly. Muslims mark 622 as year one of their calendar.",
+  },
 };
 
 export const baghdadBuyid945: EraEvent = {
@@ -4014,6 +4486,11 @@ export const baghdadBuyid945: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Buyid_dynasty', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "At the start of 945, Baghdad stood as Iraq’s jewel. Buyid forces marched in to conquer it.",
+    what: "Buyid troops captured Baghdad during 945. Control over the metropolis shifted to new rulers.",
+    consequence: "Buyids governed Iraq’s leading city starting in 945. Baghdad became the centre of their power.",
+  },
 };
 
 export const nara710: EraEvent = {
@@ -4048,6 +4525,11 @@ export const nara710: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Nara_period', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Japanese rulers wanted one permanent home for government. Leaders selected Nara in 710.",
+    what: "Officials established Nara as Japan’s official capital. Royal builders shaped the new centre.",
+    consequence: "Nara hosted the imperial court until 784. Emperors governed Japan from there for decades.",
+  },
 };
 
 export const nagaoka784: EraEvent = {
@@ -4082,6 +4564,11 @@ export const nagaoka784: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Emperor_Kanmu', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Buddhist temples wielded huge influence inside Nara. Emperor Kammu decided to relocate Japan’s government in 784.",
+    what: "Royal officials packed up and moved to Nagaoka. Kammu declared the town his new capital.",
+    consequence: "Nagaoka became Japan’s political centre. Nara stayed famous for temples but lost the royal court.",
+  },
 };
 
 export const kammu: EraFigure = {
@@ -4135,6 +4622,11 @@ export const heian794: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
     { url: 'https://www.educationaboutasia.org/article/id/679/', publisher: 'Education About Asia' },
   ],
+  story: {
+    cause: "After shifting capitals twice, Japan sought a permanent seat. Leaders picked Kyoto in 794.",
+    what: "Emperors transferred government to Kyoto that year. This relocation launched Japan’s celebrated Heian era.",
+    consequence: "Kyoto remained home to Japan’s rulers starting in 794. The Heian age took its name from there.",
+  },
 };
 
 export const cairo969: EraEvent = {
@@ -4169,6 +4661,11 @@ export const cairo969: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Fatimid_conquest_of_Egypt', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Weakened Egypt faced invasion in 969. Fatimid rulers arrived seeking a brand-new royal headquarters.",
+    what: "Fatimid forces took over Egypt that year. They founded Cairo to house their government.",
+    consequence: "Cairo served as the Fatimid centre from 969. Power across Egypt flowed from that new metropolis.",
+  },
 };
 
 export const muawiyaDamascus661: EraEvent = {
@@ -4203,6 +4700,11 @@ export const muawiyaDamascus661: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Muawiyah_I', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Taking power in 661, Mu’awiyah launched a new ruling line. He picked Damascus to be his headquarters.",
+    what: "The new ruler’s household and officials gathered in Damascus. Government business ran from there.",
+    consequence: "Damascus served as Umayyad headquarters starting in 661. Mu’awiyah governed his empire from that hub.",
+  },
 };
 
 export const constansSyracuse668: EraEvent = {
@@ -4237,6 +4739,11 @@ export const constansSyracuse668: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Constans_II', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Byzantine ruler Constans II stayed in Syracuse during 668. Trouble awaited him inside the Sicilian port.",
+    what: "Assassins murdered Constans II inside Syracuse that year. His rule came to a sudden end.",
+    consequence: "Constantine IV inherited his father’s imperial crown. Power shifted smoothly to the young successor.",
+  },
 };
 
 export const constansIi: EraFigure = {
@@ -4289,6 +4796,11 @@ export const olegConstantinople907: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Oleg_of_Novgorod', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Prince Oleg of Kiev launched a military expedition in 907. His forces marched toward Constantinople.",
+    what: "Kievan troops assaulted Constantinople that year. Chroniclers recorded the raid as a triumph for Oleg.",
+    consequence: "Oleg won lasting fame from his 907 strike. Constantinople had felt the power of Kiev.",
+  },
 };
 
 export const massacreOfVerden782: EraEvent = {
@@ -4324,6 +4836,11 @@ export const massacreOfVerden782: EraEvent = {
     { url: 'https://www.history.com/articles/charlemagne', publisher: 'History.com' },
     { url: 'https://www.medievalists.net/2023/07/charlemagne-mass-murderer/', publisher: 'Medievalists.net' },
   ],
+  story: {
+    cause: "Ongoing conflict pitted Charlemagne against Saxony’s pagan tribes. Campaigns led the Frankish monarch toward Verden in 782.",
+    what: "Charlemagne commanded soldiers to execute 4,500 Saxon captives. History calls this grim act the Massacre of Verden.",
+    consequence: "Bloodshed at Verden failed to end Saxon resistance. Charlemagne kept forcing Christianity upon the region.",
+  },
 };
 
 export const widukind: EraFigure = {
@@ -4377,6 +4894,11 @@ export const siegeOfDorostolon971: EraEvent = {
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
     { url: 'https://islamansiklopedisi.org.tr/silistre', publisher: 'TDV İslâm Ansiklopedisi' },
   ],
+  story: {
+    cause: "Kievan troops controlled Silistra along the river. Byzantium’s ruler led soldiers there in 971 to reclaim it.",
+    what: "Byzantine soldiers surrounded Silistra and forced Svyatoslav’s surrender. Tzimiskes captured the town during 971.",
+    consequence: "Svyatoslav abandoned Silistra and his Balkan conquests. Tzimiskes celebrated a decisive imperial triumph.",
+  },
 };
 
 export const johnITzimiskes: EraFigure = {
@@ -4449,6 +4971,11 @@ export const battleOfTheMasts655: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Masts', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Byzantine warships sailed into the eastern Mediterranean in 655. They confronted an Arab navy.",
+    what: "Arab sailors shattered the imperial ships at sea. Chroniclers named this clash the Battle of the Masts.",
+    consequence: "Byzantium’s naval dominance took a severe blow. Arab mariners proved their strength on open water.",
+  },
 };
 
 
@@ -4484,6 +5011,11 @@ export const sackOfThessaloniki904: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Sack_of_Thessalonica_(904)', publisher: 'Wikipedia' },
     { url: 'https://www.medievalists.net/2022/12/sack-thessaloniki/', publisher: 'Medievalists.net' },
   ],
+  story: {
+    cause: "Leo of Tripoli sailed 54 warships toward Thessaloniki in 904. The Byzantine port lacked coastal defences.",
+    what: "Raiders breached the waterfront and looted Thessaloniki. They carried off 22,000 prisoners.",
+    consequence: "Thessaloniki lay emptied of wealth and residents. Capturing 22,000 people proved Leo’s devastating triumph.",
+  },
 };
 
 export const leoOfTripoli: EraFigure = {
@@ -4536,6 +5068,11 @@ export const battleOfSaucourt881: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Saucourt-en-Vimeu', publisher: 'Wikipedia' },
     { url: 'https://www.persee.fr/doc/annor_0003-4134_2003_num_53_4_1453', publisher: 'Annales de Normandie' },
   ],
+  story: {
+    cause: "Norse warbands plundered across Vimeu in August 881. West Francia’s ruler marched his soldiers out to intercept.",
+    what: "Both sides fought a fierce battle at Saucourt. Louis’s troops defeated the Norse warband.",
+    consequence: "Viking raids continued elsewhere after August 881. Still, Saucourt handed West Francia a rare triumph.",
+  },
 };
 
 export const louisIii: EraFigure = {
@@ -4588,6 +5125,11 @@ export const baghdad762: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Round_city_of_Baghdad', publisher: 'Wikipedia' },
     { url: 'https://www.iranicaonline.org/articles/baghdad/baghdad-iranian-connection-i-pr-mongol/', publisher: 'Encyclopaedia Iranica' },
   ],
+  story: {
+    cause: "Abbasid ruler al-Mansur wanted a brand-new imperial headquarters. He began planning his capital in 762.",
+    what: "Builders laid out Baghdad that same year. Royal courtiers and officials soon moved inside.",
+    consequence: "Baghdad became the Abbasid dynasty’s heart from 762. Al-Mansur ruled his realm from this purpose-built centre.",
+  },
 };
 
 export const alMansur: EraFigure = {
@@ -4640,6 +5182,11 @@ export const antioch969: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Antioch_(968%E2%80%93969)', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Imperial soldiers set their minds on a famous Syrian town.",
+    what: "During 969 they broke into Antioch and kept it.",
+    consequence: "The town’s old masters were gone. Imperial power remained.",
+  },
 };
 
 export const seville913: EraEvent = {
@@ -4674,6 +5221,11 @@ export const seville913: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Abd_al-Rahman_III', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "In 913 a Cordoban prince still wanted a great river town.",
+    what: "Seville opened to him. His soldiers stayed inside the walls.",
+    consequence: "From then the river town obeyed the prince at Córdoba.",
+  },
 };
 
 export const justinianConstantinople705: EraEvent = {
@@ -4708,6 +5260,11 @@ export const justinianConstantinople705: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Justinian_II', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "A banished ruler came back in 705. Bulgarian riders rode beside him.",
+    what: "Together they seized the capital. He wore the crown inside it again.",
+    consequence: "Leontius and Tiberius then lost their heads after the taking.",
+  },
 };
 
 export const justinianIi: EraFigure = {

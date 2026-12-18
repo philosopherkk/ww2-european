@@ -9,30 +9,40 @@ export const babylon539: EraEvent = {
   fronts: ['asia'],
   countries: ['Persia', 'Babylon'],
   figures: ['cyrus_ii', 'nabonidus'],
-  note: 'One account dates the capture to October 539 BCE and says the Persian king took Nabonidus. Another gives 16 Tašrîtu and equates that day with 12 October, or with 6 October on another calendar. A chronicle dates the year 539 BCE, records a defeat at Opis, and says Babylon was occupied without a battle. The month and year used here are October 539 BCE. The day is not.',
+  note: "The Nabonidus Chronicle, as Dandamayev reports Grayson, sets the Persian victory in the seventeenth year, 539 BC: defeat at Opis, Sippar taken, Babylon occupied without a battle, Nabonidus imprisoned, rites uninterrupted, and Gubaru appointing officers before his death. A campaign summary instead stresses a late-539 triumph after Opis and names Gobryas and Belshazzar. The year is shared. A single day is not.",
   mapNote: 'Babylon is the city Cyrus entered in October 539 BCE after the Persians had defeated the army at Opis.',
   levels: {
     primary: {
-      cause: 'In October 539 BCE Cyrus, the Persian king, marched on Babylon, where Nabonidus was still king.',
-      what: 'The Persians won a battle at Opis. Cyrus then entered Babylon, and Nabonidus was taken prisoner.',
-      consequence: 'Cyrus held Babylon, and Nabonidus, who had been its king, did not keep the throne.',
+      cause: "Cyrus, the Persian king, opened a war on Babylonia while Nabonidus still ruled there. Many people in the land had already turned against their own monarch.",
+      what: "In the late months of 539 BC Persian soldiers defeated the Babylonian army at Opis. They went on into Babylon itself, and Nabonidus was taken prisoner.",
+      consequence: "The Neo-Babylonian empire fell with the great city. Cyrus became its master, and the old king no longer held the throne.",
     },
     secondary: {
-      cause: 'Cyrus was king of Persia when his army came against Babylon in 539 BCE. Nabonidus was the king who held the city. One account places a Persian victory at Opis late in that year and then the entry into Babylon. Another says that in October 539 the Persian king took the city and captured Nabonidus. A Babylonian chronicle dates the same year as Nabonidus’s seventeenth and records the Persian success at Opis before Babylon was occupied. The cause they share is Cyrus’s advance on a city that Nabonidus still ruled.',
-      what: 'The Persians beat the Babylonian force at Opis, and Cyrus came into Babylon. Nabonidus passed into Persian hands. One account says the army entered in triumph after Opis and that Nabonidus later surrendered and was sent away. Another says the capture of the king and the city fell in October and was quickly done. The chronicle says Sippar was taken as well, and that Babylon itself was occupied without a fight, Nabonidus being made a prisoner. The course they share is the victory at Opis, Cyrus inside Babylon, and Nabonidus no longer free.',
-      consequence: 'Babylon was in Cyrus’s hands, and Nabonidus was no longer its king. One account follows the new ruler into the city and keeps the temples open. Another stresses that the king was captured and that killing followed the easy taking of the city. The chronicle has Cyrus greet the inhabitants and says the rites went on. Those sequels are not told in the same words. What remains is a Persian possession of Babylon and the end of Nabonidus’s reign in 539 BCE.',
+      cause: "By 540 the Persian offensive against Nabonidus was under way. He had ruled since 556, and his hold on Babylonia was already brittle. When the columns arrived, the decisive stroke fell not in a long blockade of the capital but in a field fight upstream, after which the great city’s gates did not stage a second agony.",
+      what: "The seventeenth year of Nabonidus, 539 BC, is the chronicle’s date. Persian arms beat the Babylonian force at Opis, took Sippar, and occupied Babylon without street fighting. The king was a prisoner. Cyrus entered speaking greeting to the inhabitants. His governor set district officers over the city and died before that year was out. Campaign lists prefer a triumphal march from Opis and name a general beside the king.",
+      consequence: "Temple rites were not interrupted, a priestly way of saying the takeover was orderly. The Neo-Babylonian state ceased, and the Achaemenid king held the capital. The year 539 is secure. A single numbered day of the month is not what this chronicle summary fixes, so the season stands and the calendar date stays open.",
     },
     university: {
-      cause: 'The Persian seizure of Babylon belongs to 539 BCE, and two of the accounts place it in October. Cyrus is the king who brought the army. Nabonidus is the ruler who still occupied the throne. A narrative of the fall opens with a late victory at Opis and treats that fight as the door into the capital. A life of Cyrus dates the taking of the city, and of its king, to October of the same year. The Babylonian chronicle counts the year as the seventeenth of Nabonidus and sets a Persian defeat of his people at Opis, then the capture of Sippar, before Babylon. The quarrel they all describe is Cyrus’s decision to take the kingdom Nabonidus held.',
-      what: 'Opis fell to the Persians, and Babylon followed. Nabonidus was seized. The narrative of the fall has the victors march in after Opis and later records that the old king surrendered and was deported. The life of Cyrus calls the capture easy and still speaks of violence once the city was in Persian hands, quoting a chronicle verb for killing. The chronicle itself says the capital was occupied without a battle and that Nabonidus was taken prisoner, while Cyrus, on entering, spoke a greeting. A single calendar day is printed in only one of these accounts, so none is narrated. The action common to them is the Persian success at Opis, Cyrus’s entry, and the captivity of Nabonidus.',
-      consequence: 'The Neo-Babylonian kingdom had a Persian master, and its last king was a captive. The narrative of the fall goes on to temples that stayed open and to walls damaged in a later revolt. The life of Cyrus looks west, to Syria and Palestine now under the same ruler, and it treats a biblical return of exiles as a claim with chronological difficulties. The chronicle continues to a death in the royal household and to Cambyses at a New Year rite in the following year. Those later chapters are not shared. The result that stands is Cyrus in possession of Babylon and Nabonidus removed, in the October of 539 BCE that two accounts date.',
+      cause: "Muhammad Dandamayev’s study of the Babylonian chronicles shows how these tablets, running from Nabû-nāṣir to the Seleucid kings, preserve Iranian political history that royal boasts smooth away. The tablet of Nabonidus and Cyrus starts at the accession in 556 and continues past the conquest. Read beside the cult quarrel, the attack followed years in which the monarch had elevated the moon-god Sin and slighted Marduk, alienating priests who might have stiffened the city. The war was therefore an external Achaemenid push and an internal crisis of worship together.",
+      what: "Grayson’s lines, as Dandamayev cites them, are blunt: defeat at Opis, Sippar captured, the capital occupied without a battle, the king taken. Greeting words, then Gubaru naming officers, then that governor’s death still inside 539. A wider campaign story instead speaks of a crucial victory and a triumphant entry, listing Gobryas as general and Belshazzar beside the throne, the prince marked as executed. Gobryas and Gubaru are often one man under two spellings. The chronicle’s claim that no battle was fought for the city, and the language of triumph, are not the same claim about how the gates opened.",
+      consequence: "Theological politics weigh as much as the march. A ruler who had suppressed Marduk could hardly claim the city-god’s favour when a foreigner arrived promising that ritual would continue. The tablet’s insistence that cult did not stop is a priestly definition of legitimate succession. Whether Belshazzar died in the fighting is asserted in some lists and passed over in the chronicle’s compact report. The durable result does not depend on that death. Persian rule in the city begins in 539, and the older empire is finished.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Fall_of_Babylon', publisher: 'Wikipedia' },
-    { url: 'https://www.iranicaonline.org/articles/babylonian-chronicles/', publisher: 'Encyclopaedia Iranica' },
-    { url: 'https://www.livius.org/articles/person/cyrus-the-great/', publisher: 'Livius' },
+    {
+      url: "https://en.wikipedia.org/wiki/Fall_of_Babylon",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.iranicaonline.org/articles/babylonian-chronicles/",
+      publisher: "Encyclopaedia Iranica",
+    },
   ],
+  story: {
+    cause: "In autumn a foreign ruler set out for a famous walled city.",
+    what: "His men triumphed in a fight upstream. Then he walked in and caught the old ruler.",
+    consequence: "He kept the walled city. The old ruler did not sit there again.",
+  },
 };
 
 export const marathon490: EraEvent = {
@@ -44,29 +54,40 @@ export const marathon490: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Athens', 'Persia'],
   figures: ['darius_i', 'miltiades'],
-  note: 'One account dates the battle to 12 September 490 BCE. The other offers 10 September or 12 August 490 as dates reckoned from a full moon. The year used here is 490 BCE. No day is given.',
+  note: "The year is 490 BC. A day of 12 September is printed in a calendar reconstruction and is not repeated in the campaign narrative, so no day is fixed. Herodotus counts 192 Athenian dead and 6,400 Persian dead. Other estimates put Persian dead nearer 1,000 to 2,000. About 10,000 hoplites faced about 25,000 invaders under Datis and Artaphernes. The fleet turned back once the far shore by the city was held.",
   mapNote: 'Marathon is the place in Greece where an Athenian army defeated the Persians on the plain in 490 BCE.',
   levels: {
     primary: {
-      cause: 'In 490 BCE King Darius I of Persia sent a force to Greece, and it landed at Marathon.',
-      what: 'Athenians, with help from Plataea, fought that force on the plain. Miltiades was one of their generals. The Athenians won.',
-      consequence: 'The Persian landing failed. Darius’s attempt to subdue Greece was stopped at Marathon.',
+      cause: "In 490 BC King Darius of Persia sent a fleet across the Aegean to punish Greek cities and to put soldiers ashore in Attica.",
+      what: "The force landed at Marathon. Athenians, helped by men from Plataea, met it on the plain and won the fight. Miltiades was one of their generals.",
+      consequence: "The landing failed. Athens was not taken, and the Persian ships left Greek waters for Asia.",
     },
     secondary: {
-      cause: 'Darius I, king of Persia, sent a force across the Aegean, and in 490 BCE it came ashore at Marathon. Athens stood in the way, and Plataea sent help. One account calls the battle the climax of his first attempt to subjugate Greece. The other begins with his decision to punish the Greeks, and it has Datis and Artaphernes bring the army to that shore. The cause they share is a Persian landing at Marathon against Athens in 490 BCE.',
-      what: 'The Athenians defeated the invaders on the plain. Miltiades was among the generals who led them. One account calls the result a crushing defeat of a larger Persian host and names Datis and Artaphernes as the men in command of it. The other says the Athenians blocked the road, fought on the open ground, and won, and it places their burial mound in the middle of the plain. The course both support is an Athenian victory at Marathon in 490 BCE, with Miltiades on the field.',
-      consequence: 'Persia did not take Athens, and the expedition sailed away. One account treats the victory as a turning point in the longer wars with Persia. The other says the fleet found the Athenians already back at their city and returned to Asia, while the deposed tyrant Hippias never came home. A story of a runner who died after bringing the news is called a late invention in one account and is not required by the other. The result they share is that Darius’s force had lost at Marathon and Athens still stood.',
+      cause: "Two years after Mardonius annexed Macedonia, Datis and Artaphernes were sent by sea to master the islands and to restore Hippias, the exiled tyrant. They sacrificed at Delos, then attacked Eretria on Euboea. The town endured six days and was betrayed on the seventh. Its people were carried off. Hippias then pointed the armada at Marathon, where his father Pisistratus had once come ashore, and where horsemen had ground to deploy.",
+      what: "About ten thousand Athenian hoplites marched from the city and blocked the road home. Plataeans stood in the same line. On the beach lay a Persian force of some twenty-five thousand, with the transports behind them. The plain was the right country for cavalry, yet the armoured landing did not sweep the spearmen aside. The Greek line carried the field.",
+      consequence: "Most of the beaten men reached the hulls. The fleet rounded Attica toward Phaleron, hoping to find the city empty. The same hoplites had already come back and were arrayed there. Seeing no surprise left, Datis and Artaphernes ordered the voyage back to Asia. The attempt to reset a friendly tyranny on the Acropolis had failed on the shore and again at the harbour.",
     },
     university: {
-      cause: 'The engagement at Marathon falls in 490 BCE, during the first Persian attempt on Greece. Darius I is the king both accounts place behind that attempt. The soldiers who actually landed were led, in both tellings, by Datis and Artaphernes, not by the king in person. A battle history ties the voyage to Athenian help for a revolt that had burned Sardis, and to an oath Darius swore afterwards. A campaign history starts in 492, when he resolved to push his empire across the Aegean, and only then reaches the beach at Marathon, which it calls the ground best suited to cavalry. Those preludes differ in their starting year. The cause is the arrival of his expedition at Marathon, opposite Athens, in 490 BCE.',
-      what: 'Athens won the fight, and Plataea is named beside her. Miltiades stands among the Athenian commanders in both accounts. The battle history stresses a reinforced flank, a centre that gave ground, and a rout back toward the ships. The campaign history stresses the open plain, the fear of mounted archers, and a painting in Athens that later showed a Persian horseman, so that cavalry cannot be left out of the closing stage. Troop totals are not the same, and the day inside 490 is not the same, so neither a strength nor a day is stated. What both describe is a defeat of the Persian force on the plain of Marathon, under generals among whom Miltiades is named.',
-      consequence: 'The landing had failed, and the city it was meant to capture remained Athenian. The battle history carries the meaning forward as a check on Persia and a famous memory, including a run that it treats as legend. The campaign history has the fleet try the harbour, find the army already there, and sail for Asia, with the captive people of Eretria sent to Mesopotamia and the Spartans arriving too late to fight. A mound in the plain is mentioned on that side alone. The shared consequence is narrower: Darius’s expedition was beaten at Marathon in 490 BCE, and Athens was not taken.',
+      cause: "Marathon belongs to a punitive expedition, not to the later mass invasion. The operational aim was political: islands first, Eretria destroyed for aiding Asian rebels, then a beach from which Hippias could reopen tyranny. Choosing that village joined good cavalry country to a family myth, the earlier landing of Pisistratus. Sacrifice at Delos, where Apollo could be set beside Ahuramazda, shows the fleet acting as an imperial progress as well as a striking force. Darius still wanted the Yaunâ, the Greeks, brought to heel after years of trouble across the water.",
+      what: "Herodotus’s butcher’s bill, 192 dead on the Athenian side and 6,400 enemies, has not convinced every military historian. Peter Krentz is cited for a far smaller invader loss, on the order of one to two thousand. Careful retellings already use about 10,000 to 11,000 hoplites against about 25,000 infantry, and they leave huge reserves of armed oarsmen on the ships. Perhaps a thousand cavalry never shaped the melee. A victory of the phalanx over a larger landing party remains extraordinary. It does not require the older, enormous corpse-count, nor the seven sunk triremes as the heart of the story.",
+      consequence: "The sequel inside this same campaign matters as much as the rout. Because one citizen body could leave the dead, reach the opposite bay, and be standing when the triremes arrived, a second landing was abandoned. The city stayed unentered. Hippias did not come back as tyrant. Later memory compressed beach and harbour into a single runner’s sprint. What the operation actually shows is a hoplite army used twice in one design, and an imperial fleet that could still choose to go home.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Marathon', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/battle/marathon-490-bce/', publisher: 'Livius' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Marathon",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/battle/marathon-490-bce/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "A distant emperor ordered men across the water.",
+    what: "Town fighters met them on flat ground. The home side beat them.",
+    consequence: "Invaders could not stay. Their sea trip came to nothing.",
+  },
 };
 
 export const thermopylae480: EraEvent = {
@@ -78,31 +99,40 @@ export const thermopylae480: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Sparta', 'Persia'],
   figures: ['leonidas_i', 'xerxes_i'],
-  note: 'One account offers 21–23 July, 20 August, or 8–10 September 480 BCE. The other suggests 17, 18, or 19 September from the moon, and says Xerxes waited four days before the attack. The year used here is 480 BCE. No day is given.',
+  note: "The year is 480 BC. Offered days run from 21–23 July through 20 August to 8–10 September, so none is locked. Herodotus’s Greek muster is about 7,700, while Persian strength is estimated from 40,000 to 300,000. Leonidas died. Thespians and Thebans shared the stand. After the pass fell, Artemisium was abandoned, Thebes was taken, and Athens was sacked.",
   mapNote: 'Xerxes’ army left Sardis and met the Greek stand at the pass of Thermopylae in 480 BCE.',
   levels: {
     primary: {
-      cause: 'In 480 BCE Xerxes, king of Persia, brought his army to the pass of Thermopylae in Greece.',
-      what: 'Leonidas, king of Sparta, held the pass with Spartans and other Greeks. The Persians broke through, and Leonidas was killed.',
-      consequence: 'The pass was lost. Xerxes’ army could move on, and the Spartan stand at Thermopylae had failed.',
+      cause: "In the summer of 480 BC Xerxes brought a great Persian army into Greece and came to the narrow coastal pass of Thermopylae.",
+      what: "King Leonidas of Sparta held that road with Spartans and other Greeks. The Persians broke through, and Leonidas was killed.",
+      consequence: "The pass was lost. Persian columns could move into central Greece, and the cities farther south lay open to attack.",
     },
     secondary: {
-      cause: 'Xerxes had resolved to attack Greece, and in 480 BCE his army reached the coastal pass called Thermopylae. Leonidas, the Spartan king, was sent to hold the road. One account sets this stand beside a naval fight at Artemisium in the same season. The other says the pass was narrower then, and that Xerxes waited before he ordered the assault. The cause they share is his invasion and the Greek decision to stop it at that pass.',
-      what: 'The Persians forced the position, and the Greeks who stayed with Leonidas were destroyed. He himself fell. One account says he dismissed most of the allies once a path around the pass was known, remained with 300 Spartans and 700 Thespians, and that those Greeks fought to the death. The other speaks of a Spartan defeat, of Leonidas falling, and of a struggle over his body. The course both support is a Persian victory at the pass and the death of Leonidas.',
-      consequence: 'The road into Greece lay open after Thermopylae. One account has the Persians overrun Boeotia and take Athens, which had been emptied, and then looks ahead to a naval battle at Salamis. The other says the same road was open and that Greek fortunes turned only when the fleet fought at Salamis, with a decisive land battle still to come in 479. A famous epitaph and a modern monument appear in a single account. The result they share is the loss of the pass, the death of the Spartan king, and a Persian army free to advance.',
+      cause: "Xerxes prepared the summer invasion with care, remembering that a smaller Athenian body had once beaten a landing force at Marathon. The Greek cities, unusually willing to follow Sparta, knew they must ruin the enemy’s transport fleet or the army could be fed indefinitely. Their ships took station at Artemisium. Leonidas was to keep the shore road at the Hot Gates, named from a sulphurous spring, so those ships would not be struck from behind.",
+      what: "The famous picture is of three hundred Spartans. Allies from Thespiae and from Thebes stood there too, and are usually left out of the tale. The king of Persia resolved to attack, and the pass did not hold. Leonidas died in the fight. The epitaph still set up for visitors says, “Stranger, go tell the Spartans that here we are buried, obedient to their orders.”",
+      consequence: "Once the road was gone, Artemisium had to be emptied. It became unavoidable that Thebes would be captured and Athens sacked. Hope returned only when the fleets met at Salamis. The winter of 480 to 479 stayed anxious, and a decisive blow on land waited until the following summer. The stand delayed a flank attack. It did not stop the invasion.",
     },
     university: {
-      cause: 'Thermopylae, in 480 BCE, was the landward half of a Greek attempt to halt Xerxes. He is the Persian king both accounts name as the invader. Leonidas is the Spartan king they place in the pass. A battle history has an allied council choose that defile, and the straits of Artemisium at the same time, because the army and the fleet had to be stopped together. A campaign history has Sparta lead a rare union of cities and send Leonidas to the coastal road, whose name it derives from hot springs nearby. The size of the royal army is extravagant in ancient totals and is cut down by modern estimates on one side only. The cause is Xerxes’ arrival at the pass and Leonidas’ orders to hold it.',
-      what: 'The defence collapsed, and Leonidas was killed. The battle history marks him among the dead, says a local man revealed a mountain path, and has the king stay behind with 300 Spartans and 700 Thespians so the rest could leave. It then says those who remained, apart from Thebans who surrendered, fought to the death. The campaign history calls the action the famous Spartan defeat of 480, describes the narrowness of the old road, and has Leonidas fall in a last push, the body fought over and the remnant killed by archers on a hill. It also keeps 700 Thespians among those who stayed. Days proposed for the fighting do not agree, so the year alone is used. The shared action is a Persian breakthrough and the death of Leonidas with the Spartans who stood.',
-      consequence: 'Holding the pass had been the Greek plan, and it had failed. The battle history follows Xerxes into Boeotia and into an abandoned Athens, and it treats the naval victory at Salamis as the next great check. The campaign history says the road south was open, that the winter of 480 to 479 was uneasy, and that only in the summer of 479 were the invaders decisively beaten on land. An oracle about a Spartan king, and a doubt whether Leonidas chose to stay or was left, are argued on one side only. The result both allow is the loss of Thermopylae, Leonidas dead, and the Persian advance resumed.',
+      cause: "The position was half of a joint plan with the navy, which is the point pure commemoration drops. The Greek idea was to annihilate transport shipping at Artemisium and to use the Spartan king on the coastal track so imperial infantry could not take that fleet in the rear. Choosing summer 480 followed the lesson of 490: a modest hoplite body could beat a larger landing, so the invader assembled a host meant to be overwhelming. Unity under Sparta was itself a diplomatic rarity. Herodotus includes a consultation at Delphi among the fearful counsels before the march north.",
+      what: "Calendar and head-count are both unstable. Published reckonings offer 21 to 23 July, 20 August, or 8 to 10 September, so the season is firm and the week is not. A Greek muster near 7,700, set against imperial estimates from 40,000 up to 300,000, cannot be smoothed into one order of battle. Studies of how the royal army was organised remind us that paper lists and road realities differ. The last cast is also wider than popular art. Demophilus of Thespiae was killed, Leontiades of Thebes surrendered, and a modern monument to the Thespians stands beside the statue of the Spartan king. Most authors call the result a Persian victory. The word pyrrhic is a minority label.",
+      consequence: "After the Hot Gates fell, the chain was mechanical. Ships could not remain at Artemisium with an open flank. Phocis, Boeotia, and Attica passed under occupation, and the sack of the Athenian city followed. Salamis, not the pass, restored Greek prospects, and even that left a hard winter before the land decision of 479. The moral capital of obedience unto death is real in the epitaph and in the Histories. It should not be mistaken for a check on the columns, which went forward.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Thermopylae', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/battle/thermopylae-480-bce/', publisher: 'Livius' },
-    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=37', publisher: 'Perseus Digital Library' },
-    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=201', publisher: 'Perseus Digital Library' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Thermopylae",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/battle/thermopylae-480-bce/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "A huge emperor marched towards a narrow mountain gap.",
+    what: "Brave guards blocked the gap. Enemies got past, and the chief died.",
+    consequence: "The gap belonged to the invaders. Their march continued south.",
+  },
 };
 
 export const salamis480: EraEvent = {
@@ -114,30 +144,40 @@ export const salamis480: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Athens', 'Persia'],
   figures: ['themistocles', 'xerxes_i'],
-  note: 'One account dates the battle to 26 or 27 September 480 BCE. Another dates it to 29 September 480. A third gives the year 480 BCE and no day. The year used here is 480 BCE.',
+  note: "The year is 480 BC. A date of 26 or 27 September is proposed and is not the only reckoning, so the day stays open. Herodotus’s Greek fleet is 371 or 378 ships. Ancient Persian totals run toward 900–1,207, and modern estimates often fall between 400 and 800. About 40 Greek ships and about 300 Persian ships are the usual loss figures. Themistocles and Eurybiades led the allies. Xerxes postponed his land offensives for a year.",
   mapNote: 'The Greek fleet left Artemision for Salamis, the island near Athens, and there defeated the Persian navy in 480 BCE.',
   levels: {
     primary: {
-      cause: 'In 480 BCE Xerxes, king of Persia, brought his fleet against the Greek ships gathered at Salamis.',
-      what: 'Themistocles led the Greeks. In the straits by the island of Salamis, near Athens, their fleet defeated the Persians.',
-      consequence: 'The Persian navy was beaten at Salamis, and Xerxes could not follow up his invasion by sea.',
+      cause: "In 480 BC, after the northern pass was lost, Xerxes brought his warships against the Greek fleet waiting by the island of Salamis.",
+      what: "Themistocles pressed the allies to fight in the narrow straits. There, close to Athens, their ships defeated the much larger Persian navy.",
+      consequence: "The beaten fleet scattered. Xerxes had to delay his attacks on land, and the Greek cities gained time to stand together.",
     },
     secondary: {
-      cause: 'By 480 BCE Xerxes had overrun much of Greece, and his fleet closed on the Greek ships at the island of Salamis, opposite Athens. Themistocles is the Greek commander the accounts name. One sets the battle in the straits between the mainland and that island. Another places it between Salamis and Piraeus, after the Persian army had taken Athens. A third says the Greek navy had come from Artemisium to the island. The cause they share is his fleet against the allied ships in those straits.',
-      what: 'The Greeks won at sea, though they had fewer ships. Themistocles drew the Persians into the narrow water. One account says the heavier numbers could not manoeuvre, and that many vessels were rammed or boarded. Another says he sent a message that lured the enemy in, and that Xerxes watched from a hill. A third calls it a victory of the allies over the Persian navy. The course they share is a Greek victory in the straits of Salamis in 480 BCE.',
-      consequence: 'Xerxes’ seaborne attack had failed. One account says he had to put off further land offensives for a year, which gave the Greek cities time to unite. Another says he recalled the army which had reached the Isthmus. A third treats the defeat as a setback rather than the end of the war. The result they share is a beaten Persian fleet and a check on the invasion he had brought to Salamis.',
+      cause: "The battle was fought in the channel between Salamis and the Athenian port of Piraeus, on the Saronic Gulf. Athens, Sparta, Corinth, Aegina, and smaller cities had kept a navy in being. Eurybiades of Sparta held the nominal command. Themistocles was the Athenian who drove the choice of that cramped water, where a mass of hulls could not spread. Artemisia of Caria sailed among the king’s captains.",
+      what: "Xerxes brought the imperial squadrons into the straits, Phoenician and others among them, and watched the action from shore. Greek triremes, fewer but formed for the narrows, broke the larger array. High officers on the Persian side were killed, Ariabignes and Damasithymos among them. The allied line held. What had looked like a trap for the smaller fleet became a trap for the many.",
+      consequence: "The surviving enemy ships were scattered. Planned land offensives were postponed for a year, and that delay gave quarrelling cities time to stay in one camp. The army had to leave Attica, Athens included. Later memory calls this the first great sea battle written up in full, a win of confined water over crowded hulls.",
     },
     university: {
-      cause: 'Salamis was a sea fight in 480 BCE, after Xerxes’ army had already come deep into Greece. The Persian king is named in every account. Themistocles is the Greek commander they place opposite him. A battle history locates the water between the mainland and the island of Salamis, near Athens in the Saronic Gulf, and calls the Greek side an alliance of cities. A shorter history puts the same strait between the island and Piraeus, and says Xerxes’ navy had bottled the Greek ships in the gulf. A campaign history brings the Greek fleet from Artemisium to the island while Xerxes occupied Athens. The cause is that concentration: his fleet against the allied ships in the straits of Salamis.',
-      what: 'The allies defeated the Persian navy. Themistocles is the man each account credits with pulling that navy into water too tight for its numbers. The battle history says the outnumbered Greeks won. The shorter history has Greek crews ram, sink, and board, and it names him as the commander who drew the enemy in. The campaign history tells of a slave sent with a false report, a dawn attack on the flank, and the king watching from a hill, and it allows that the ruse may not be true. Because the day in September differs, and because the tallies of ships differ, neither a date inside the year nor a hull count is given. The fight they describe is a Greek naval victory at Salamis under Themistocles, against the fleet of Xerxes.',
-      consequence: 'The invasion lost its freedom of the sea. The shorter history says planned attacks by land were postponed for a year. The campaign history has Xerxes call back the troops who had pushed as far as the Isthmus, and it denies that the loss was yet a final disaster. The battle history stops at the Greek victory and at the king whose fleet had been beaten. A claim that this was the first great naval battle in history appears in one account alone. The shared result is the defeat of the Persian navy at Salamis in 480 BCE and the pause it forced on Xerxes.',
+      cause: "Themistocles’ bet was geographic. In open water an imperial array of several hundred triremes, even after epic totals are cut down, would overlap an allied fleet of under four hundred. The channel by the island and by Piraeus cancelled that overlap. The coalition that accepted the bet was fragile: Spartan nominal command, an Athenian design, and squadrons from Corinth and Aegina that had spent decades as rivals. Aristides, later called the Just, belongs to the same political generation. The fight is the naval half of a scheme whose land half had already failed in the northern pass.",
+      what: "Hull counts are a historiography of their own. Herodotus’s 1,207 Persian ships, at 7.89, are reduced by modern writers, Joseph Roisman among those cited, to somewhere between 400 and 700, while other syntheses allow 600 to 800. The allied 371, or the 378 he states, can at least be checked against a city list. Round losses of about forty and about three hundred signal a heavy imperial cost in ships, not a deck-by-deck audit. Named deaths anchor the claim that command suffered, beside Artemisia’s survival as a famous captain. A morning of 26 or 27 September is proposed. The year is firm. The dawn is not.",
+      consequence: "Once the imperial squadrons scattered, the king’s land timetable slipped by a year. That year was the political gift: time for cities which had feuded to remain allies. The territorial result was withdrawal from Attica and from the city itself. To call the engagement the first great naval battle in the written record is a judgement about which fight later authors chose to narrate, not a proof that no earlier fleets ever closed. For this war, seaborne momentum stopped here.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Salamis', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/event/Battle-of-Salamis', publisher: 'Britannica' },
-    { url: 'https://www.livius.org/articles/battle/salamis-480-bce/', publisher: 'Livius' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Salamis",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britannica.com/event/Battle-of-Salamis",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "A great emperor sent wooden boats to trap coastal sailors.",
+    what: "A clever captain drew them into a tight channel. Home boats won.",
+    consequence: "Enemy boats failed to chase farther. The water attack stalled.",
+  },
 };
 
 export const plataea479: EraEvent = {
@@ -149,29 +189,40 @@ export const plataea479: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Sparta', 'Persia'],
   figures: ['pausanias', 'mardonius'],
-  note: 'One account dates the battle to 27 or 28 August 479 BCE, and also says August 479 BCE. The other gives 479 BCE and does not name a month. The year used here is 479 BCE. Both accounts also name a stop at Skolos, spelled Scolus in one of them, between the night at Tanagra and the camp. That stop is not marked.',
+  note: "The battle belongs to 479 BC, with August and even the 27th or 28th proposed in the fuller chronology. Pausanias led the alliance and Mardonius’s army was defeated on the plain north of Plataea. The camp was taken. Herodotus’s masses far exceed modern bands of roughly 75,000 to 85,000 Greeks and 70,000 to 120,000 on the Persian side. Greek dead are given as 159, 1,360, or over 10,000. Some of the Greek movements can be read as a lure to the river.",
   mapNote: 'Mardonius camped a night at Tanagra and marched on to the lands of Plataea. The Greek army came through Eleusis and reached the same plain.',
   levels: {
     primary: {
-      cause: 'In 479 BCE Mardonius led a Persian army to the city of Plataea, and the Greeks marched to meet him.',
-      what: 'Pausanias commanded the Greek alliance. On the plain by Plataea the Persians were defeated.',
-      consequence: 'The Greek alliance won the field, and the Persian army that Mardonius had led to Plataea was beaten.',
+      cause: "In 479 BC Mardonius still led a Persian army in Greece. A Greek alliance marched up from the Peloponnese to meet him.",
+      what: "Near the city of Plataea the two hosts faced each other on the plain. Pausanias commanded the Greeks, and the Persian army was defeated.",
+      consequence: "The invasion force that had stayed on after the previous year was broken. Persia gave up its hold on the heart of Greece.",
     },
     secondary: {
-      cause: 'After Salamis, Xerxes left a Persian army in Greece under Mardonius, and in 479 BCE that army camped near Plataea. The Greek cities gathered a force, and Pausanias commanded it. One account calls Plataea the last land battle of the second Persian invasion and sets it in Boeotia. The other says the Greeks united at the Cithaeron range under Pausanias, and that Mardonius had too few men to break them. The cause they share is his army near Plataea and the allied march to fight it in 479 BCE.',
-      what: 'The battle was fought on the plain, and the Persians lost. Pausanias is the Greek commander in both accounts, and Mardonius the Persian. One account calls the result a Greek victory and says the invaders then lost Attica and Boeotia. The other says the decisive fighting was on the plain north of the city, and that the Athenians took the camp. The course both support is a Greek victory on that plain in 479 BCE.',
-      consequence: 'The Persian army at Plataea had been beaten. One account makes the battle the final one on land and follows the retreat out of Greece. The other calls it the decisive defeat of the invaders and looks back to Salamis as the reason Xerxes himself was no longer with the army. The death of Mardonius is told in a single account, so it is not stated. The result they share is the allied victory Pausanias won near Plataea and the end of that Persian field army.',
+      cause: "After the sea fight in the straits, Xerxes left with much of his host and trusted Mardonius to finish the war. That general had friends in Boeotia, Thessaly, and Macedon, yet not the weight to smash the army gathering under the Spartan regent along Mount Cithaeron. He drew back into Boeotia and fortified a camp. The allies refused to step onto the open riding ground in front of it.",
+      what: "Neither side wished to cross the river and disorder its ranks. The Greeks first clung to the southern springs, hoping to pull horsemen toward the foothills, then edged forward and were stung by archers. When they withdrew, the pursuers thought the day already won, crossed, and met the Spartan phalanx. Athenians with them broke the lighter infantry. The camp was stormed.",
+      consequence: "A great part of the defeated host was trapped inside its own fortification and cut down. Attica and Boeotia slipped from Persian control, and the army quit Greece. The regent’s victory, won with Tegeans beside the Spartans, closed the land campaign that the fleet had only interrupted. The Boeotian plain, not the coastal pass, decided the invasion.",
     },
     university: {
-      cause: 'Plataea, in 479 BCE, was the land battle in which the Greeks overcame the Persian army left behind. Mardonius is the general both accounts leave in command after Xerxes withdrew. Pausanias is the Spartan who commanded the allied Greeks. A battle history places the camp near the city in Boeotia and lists Greek states that fought on the Persian side as well as those that fought against it. A campaign history has the allies assemble along Cithaeron because Mardonius could not disperse them, and it puts the fighting on the plain north of Plataea. The summer month is not in both, so it is omitted. The cause is the decision, in 479, to fight Mardonius’s army at that city.',
-      what: 'The Persians were defeated on the plain. Pausanias directed the allied line, and Mardonius the army that lost. The battle history calls the outcome a Greek victory and adds that Persia lost control of Attica and Boeotia. The campaign history says both sides long refused to cross a river and break formation, that the Persians were then defeated, and that Athenian troops captured the camp. It also notes how little one ancient writer says about Pausanias’s own orders, without denying that he held the command. No strength is printed alike. The action they describe is his victory over Mardonius’s army beside Plataea in 479 BCE.',
-      consequence: 'The Persian invasion no longer had an army that could hold central Greece. The battle history treats Plataea as the last land engagement of that invasion and the start of the retreat. The campaign history treats it as the decisive overthrow of the force Mardonius had kept in Europe. A killing of that general, a count of Spartan citizens, and a march measured in kilometres appear in one account only. The result both allow is an allied victory under Pausanias, a defeated Persian army, and the failure of the occupation Mardonius had been left to finish.',
+      cause: "The ninth book of the Histories is a soldier’s tale of marching and countermarching, confusing even to the men who trudged it. Little in that telling isolates the regent’s design, so the result can look like mere Laconian stubbornness. Some of the shifts may have been staged to look like fear and muddled orders, bait so the Persian commander would leave his bank. If that reading holds, refusal to fight on cavalry ground and a ragged pull-back were a lure, not a panic. Diodorus condenses the same summer into a cleaner, less dusty narrative, and he is no safer with figures.",
+      what: "Scale is where the ancient voice fails as arithmetic. One total gives the invader three hundred thousand plus an estimated fifty thousand Greek vassals. Another ancient condenser says five hundred thousand. A modern band of seventy to a hundred and twenty thousand is already a host Boeotia could barely feed. Allied strength in that modern band sits near seventy-five to eighty-five thousand, no village levy. Dead on the Greek side are a hundred and fifty-nine, or thirteen hundred and sixty, or above ten thousand, as Herodotus, Plutarch, or Ephorus and Diodorus each prefer. Invader dead swing from a quarter of a million to a hundred thousand to a modern fifty or ninety thousand. The only careful statement is that the loss was severe, and the lowest ancient Greek toll astonishingly small.",
+      consequence: "Killing the Persian general and emptying the fortified camp removed the last imperial field army in peninsular Greece. Artabazos remains on the list of officers, but the retreat from Attica and Boeotia is the territorial fact the summer supports. August 479, with the twenty-seventh or twenty-eighth proposed, is as fine a date as the festival clues allow. The parallel story of the campaign is content with the year. Politically the day enthroned a memory of Spartan spears and an Athenian seizure of the camp, under a regent whose later life would sour the glory. The mainland was restored.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Plataea', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/battle/plataea-479-bce/', publisher: 'Livius' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Plataea",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/battle/plataea-479-bce/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "A foreign general brought fighters to a small town.",
+    what: "Allied towns answered together. They beat the visitors on open ground.",
+    consequence: "The visitors lost the fight. Their general’s host was finished.",
+  },
 };
 
 export const gaugamela331: EraEvent = {
@@ -183,30 +234,40 @@ export const gaugamela331: EraEvent = {
   fronts: ['asia'],
   countries: ['Macedon', 'Persia'],
   figures: ['alexander_iii', 'darius_iii'],
-  note: 'The battle is also called Arbela. One account says the field was probably Tel Gomel near Erbil, and it also says the usual modern choice is Karamlesh. Another says the site is thought to be Tel Gomel in northern Iraq. A third says the fight was in northern Iraq and does not name those towns. No modern city is used as the place.',
+  note: "Livius dates the battle to 1 October 331 BCE in northern Iraq and treats the celestial omen as a sign of Darius III Codomannus’s fall, while judging the detailed manoeuvres in Greek and Roman writers insufficient to show what happened. The campaign narrative places Gaugamela on the Bumodus north of Arbela, records a lunar eclipse on 20–21 September after the Tigris crossing, and notes that Arrian’s Macedonian total is accepted while ancient figures for Darius are not.",
   mapNote: 'Gaugamela is the field in northern Iraq where Alexander defeated Darius III on 1 October 331 BCE.',
   levels: {
     primary: {
-      cause: 'On 1 October 331 BCE Darius III, king of Persia, faced Alexander of Macedon at Gaugamela.',
-      what: 'Alexander’s army defeated the Persian army. The battle is also called Arbela. It was their second and last meeting.',
-      consequence: 'Darius was beaten, and the victory at Gaugamela broke the Persian king’s power in the field.',
+      cause: "The Persian ruler picked a flat stretch of ground in northern Iraq so a huge host could spread out and face Macedon.",
+      what: "On the first day of October 331 BC the hosts clashed at Gaugamela, a fight also remembered as Arbela, and the invaders won.",
+      consequence: "That success broke royal Persian strength in the open field and left Babylon, with the rest of Mesopotamia, within reach.",
     },
     secondary: {
-      cause: 'Alexander had already fought Darius III once, and on 1 October 331 BCE the two kings met again at Gaugamela, a battle also named Arbela. One account calls it the final blow to the Persian empire. Another calls it the decisive battle between Macedon and Persia, fought in northern Iraq. A third calls it their final meeting. The cause they share is that second encounter, on that October day, at Gaugamela.',
-      what: 'Alexander won, and Darius was defeated. The Macedonian army is named on the winning side, and the Persian army is the force that lost. One account stresses tactics and light infantry, and a victory for the League of Corinth. Another links the day in northern Iraq to the end of Darius’s kingship. The third says that afterwards Alexander was king of all Asia. The course they share is Alexander’s victory over Darius III at Gaugamela on 1 October 331 BCE.',
-      consequence: 'The Persian king had lost the battle that the accounts treat as decisive. One account says the empire was afterwards conquered completely and that Darius’s own fall followed. Another says the victory announced his downfall and Alexander’s succession. The third says Alexander was, from then, king of all Asia. A modern map of the field is not the same in the accounts that offer one, so no town is named as the pin’s substitute. The result they share is the defeat of Darius and the collapse of his chance to hold the empire in arms.',
+      cause: "During the summer Darius III Codomannus learned that the enemy had left Egypt. At Tyre there were sacrifices to Melqart, athletic games, and a theatre festival, while envoys begged release of captives taken at the Granicus. In Greece, Agis III of Sparta had already opened his own rebellion and beaten a garrison, though many cities still withheld support.",
+      what: "Diodorus and Curtius Rufus mention scorched-earth measures by Mazaeus along the approach. Prisoners taken from his cavalry screen reported a prepared camp some eight miles ahead. Because the soil had been levelled, it was clear the Great King intended to wait, and the column was granted a pause before contact.",
+      consequence: "Hephaestion, Parmenion, and Bessus stand among the officers named for the occasion, with Coenus, Ariston, and Simmias on one wing and Mazaeus attending the household. What followed was seizure of Babylonia and the Mesopotamian heartland, the practical end of resistance in the open.",
     },
     university: {
-      cause: 'Gaugamela, on 1 October 331 BCE, was the second battle between Alexander of Macedon and Darius III, and every account calls it the last. The war was the Macedonian struggle with the Persian empire. One history adds that Darius had already lost at Issus in November 333, and that Gaugamela, also styled Arbela, stood north of that older city on a river called the Bumodus. A second history sets the day in northern Iraq and mentions a celestial sign read as the king’s coming fall. A third simply calls the day their final meeting, at a village whose name means the house of the camel. The cause is the decision of both kings to fight there on that date.',
-      what: 'The Macedonian army defeated the Persians. Alexander is the victor in all three accounts, and Darius the king who left the field beaten. The longer history credits superior tactics and the use of light infantry, and it gives the victory to the League of Corinth as well as to Macedon. The history set in northern Iraq calls the battle decisive for the war. The third has Alexander speak to soldiers by name and then win the day he had refused to open at night. Ancient and modern counts of the Persian host do not match one another, so no figure is stated. The action they describe is his defeat of Darius III at Gaugamela on 1 October 331 BCE.',
-      consequence: 'Darius’s army had been broken, and the accounts treat the empire as finished on the battlefield even where they differ about the aftermath. The longer history says the victory completed the conquest and brought Darius down. The northern account ties the day to his imminent loss of the throne and to Alexander as successor. The third states, without qualification, that Alexander was thereafter king of all Asia. Proposed modern names for the village are not the same, and one history refuses to choose among them, so the place stays Gaugamela. The shared result is the end of Darius’s power to resist and Alexander’s decisive victory on that October day.',
+      cause: "Jona Lendering stresses a hard limit on knowledge. Greek and Roman narrators supply abundant advances and manoeuvres for 1 October 331, yet he judges that what actually unfolded remains unknown. A celestial omen was read as announcing the imminent downfall of the reigning monarch and a change of sovereignty. The same season held a second front: Spartan unrest in the homeland, and guests from Hellas seeking captive relatives. Control of treasuries at Sardes, Damascus, and Memphis let the conqueror hire performers still under contract overseas and stage a festival before marching inland.",
+      what: "Visibility, dust, and the prepared surface have drawn modern study, including work on whether combatants could see across the chosen ground. Arrian’s headcount for the invading army, about 47,000, is the figure scholars tend to keep. The enormous totals once printed for the royal mass, stretched from 50,000 to 250,000, are the figures they discard. Indian war elephants appear in discussions of the Achaemenid array. None of that restores a reliable sequence of charges. Detailed parade-ground prose is not the same as evidence for the killing.",
+      consequence: "Territorial gain is the least disputed part. The great city on the Euphrates and a wide tract of the river country passed over. A near-total eclipse of the moon on the night of 20 to 21 September, four days before contact, was folded into a story of divine abandonment. Whether that sign changed deployments, or only later storytelling, is the sort of question the thinness of the engagement leaves open. The victor could pay for splendour because three rich capitals were already his.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gaugamela', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/battle/gaugamela-331-bce/', publisher: 'Livius' },
-    { url: 'https://www.worldhistory.org/Battle_of_Gaugamela/', publisher: 'World History Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Gaugamela",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/battle/gaugamela-331-bce/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "Far inland, the great emperor drew up every soldier he still owned.",
+    what: "The younger chief struck the emperor’s centre. The emperor’s guards scattered and he fled.",
+    consequence: "The emperor never again stood against him in open country. His huge realm began to crack.",
+  },
 };
 
 export const chaeronea338: EraEvent = {
@@ -218,29 +279,40 @@ export const chaeronea338: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Macedon', 'Athens', 'Thebes'],
   figures: ['alexander_iii'],
-  note: 'One account says Philip reached Phocis in November 339 BCE but that the battle did not come until August 338. The other dates the fighting to August 338 and gives no day. The month and year used here are August 338 BCE.',
+  note: "August 338 BC, Philip II’s defeat of Athens and Thebes at Chaeronea, is shared. Polyaenus’s yielding manoeuvre, Alexander’s age of about eighteen, and the caution that the battle’s importance has been overestimated come from Livius. The Sacred Band’s three hundred dead, the round totals of 30,000 infantry and 2,000 cavalry against 35,000, and hegemony over Greece except Sparta come from the battle narrative. Pausanias describes the lion. No calendar day inside August is fixed.",
   mapNote: 'Chaeronea is the Boeotian town on the road from Thermopylae to Thebes where the allied Greek army barred Philip II’s way in 338 BCE.',
   levels: {
     primary: {
-      cause: 'Philip II brought his army down into central Greece in 338 BCE, and the cities of Athens and Thebes joined forces to stop him on the road that ran through Boeotia.',
-      what: 'In August 338 BCE the Macedonians attacked the allied army near the town of Chaeronea, forced a gap in one wing, and destroyed the picked Theban band that held it.',
-      consequence: 'The two cities had no army left to fight, and Philip settled the peace of Greece at Corinth, where their leaders swore to follow him against Persia.',
+      cause: "Philip of Macedon brought his army down into central Greece in 338 BC. Athens and Thebes stood together on the road through Boeotia to stop him.",
+      what: "In August the Macedonians attacked near the town of Chaeronea. They broke the allied line, and the chosen Theban company that held one wing was wiped out.",
+      consequence: "Athens and Thebes had no army left that could fight him again that year. Philip became the leading power in Greece, and the cities that had opposed him had to follow his settlement.",
     },
     secondary: {
-      cause: 'Athens and Thebes had accepted peace with Macedon after the Third Sacred War, but Philip led his army into Phocis in 339 and rebuilt Elatea as a base. The Athenians meant to hold the pass of Thermopylae and keep him out of central Greece; denied that road, they allied with Thebes instead. The allied army then blocked the road near Chaeronea, and for months neither side could drive the other off its ground.',
-      what: 'The fighting turned on a slow giving way by the Macedonian right. The Athenians on the allied left pressed after it and lost touch with the Thebans beside them, and Alexander, leading the Macedonian left, drove his men through the opening into the Sacred Band of Thebes. Over a thousand Athenians were killed and about two thousand taken, and the Boeotian contingent broke as it fell back.',
-      consequence: 'Philip buried the dead, raised a trophy, and marched south, leaving garrisons at Corinth and Thebes and displaying his arms as far as Sparta. He bound the cities into a common peace and the Corinthian League, whose members were to supply regiments for the invasion of Persia. He died before leading it, and the army and the plan passed to his son.',
+      cause: "War had been likely since 340, when Philip’s siege of Perinthus and the seizure of an Athenian grain convoy pushed Athens into open hostility and a blockade of Macedonian harbours. He left the Marmara coast, settled affairs at home, and came south too fast for the allies to hold Thermopylae. They met him instead on the road from that pass toward Thebes.",
+      what: "The August morning at Chaeronea put Philip opposite the Athenian hoplites and the eighteen-year-old Alexander on a wing that faced the Thebans. Polyaenus preserves a yielding movement: the king gave ground, drew the Athenians out of order, and then struck. Demosthenes was with the allied command, beside Chares, Lysicles and the Theban Theagenes. Macedonian horse and the deepened infantry files finished the rupture.",
+      consequence: "The allied host ceased to be an army that could offer another battle in central Greece that year. Sparta had stayed off this field, but the cities that had mustered were now inside a Macedonian settlement pointed, in the king’s design, toward a Persian war.",
     },
     university: {
-      cause: 'The campaign of 339 to 338 BCE grew out of the settlement that closed the Third Sacred War, when Philip’s arbitration over the Delphic amphictyony gave Macedon a standing voice in central Greece. His army entered Phocis in November 339 and repopulated Elatea, turning a devastated district into a base and a body of allies, while Athens, refused access to Thermopylae by its Phocian partners, kept to the peace named after Philocrates until Demosthenes urged an alliance with Thebes. Accounts of the following year are thin and late: Diodorus survives through epitomes, and the speeches of Demosthenes mention a winter action and a battle by a river for which no other narrative remains.',
-      what: 'Two narrations of the battle cannot be reconciled as they stand. Polyaenus tells of a feigned withdrawal on the Macedonian right pursued recklessly by the Athenian general Stratocles, while Diodorus describes a dawn deployment that placed Alexander on one wing beside seasoned commanders. Harmonised readings have the Macedonian right give ground gradually, the Athenians advance until contact with the Theban right is lost, and Alexander exploit the gap against the Sacred Band, whose dead were buried in one grave marked by a lion statue that Pausanias still saw. Transmitted losses diverge, with one account of a thousand Athenian dead and two thousand prisoners set against the near-annihilation of the Theban picked band.',
-      consequence: 'The field is better read as the end of armed neutrality in central Greece than as the end of Greek political life, since the Sacred War had already redistributed influence over the sanctuaries. Philip’s settlement garrisoned Corinth and Thebes, tied the cities to a common peace, and raised a League army for the Persian war, the instrument Alexander carried into Asia in 334. Judgements of the outcome differ: the Athenian orator Lycurgus called the field the burial of Greek freedom, one modern historian judged it decisive because no army remained to bar Philip, and another has argued that the battle’s weight has been overestimated against the damage done a generation earlier. Absolute troop strengths are omitted here because the figures passed down through the epitomes diverge too widely to be reported as agreed.',
+      cause: "The diplomatic fuse is the grain convoy taken off Perinthus and the Persian help that city had been receiving, which briefly put Philip against Achaemenid troops in Europe. Abandoning that siege in order to invade Greece was a choice about sequencing: close the Greek front before crossing to Asia. Allied failure to garrison Thermopylae shows how completely operational speed had replaced the old pass-defence. Chaeronea was the meeting the pass was meant to prevent, on the Boeotian road, in August 338.",
+      what: "Two classical mechanisms are on offer, and they can be combined. Polyaenus’s stratagem has the king refuse and then counter-charge the Athenian files once their dressing broke. The other wing’s story is Alexander’s, a youth already placed on the coinage, given the Theban front so that a prince would be visible. The Sacred Band, three hundred paired hoplites, is said to have died where it stood, inside a wider allied loss of about 2,000 killed and 2,000 taken, from a host of about 35,000 facing 30,000 Macedonian infantry and 2,000 horse. Pausanias 9.40 describes the lion set over the Theban grave. The fragments have been found and the monument restored.",
+      consequence: "Hegemony is the accurate political word, and it is easy to over-read. Livius’s own caution is that the day’s importance has been exaggerated, even while the same pages call it essentially the end of city-state independence. Sparta was not in the allied order and was not conquered on this field. What did end was the capacity of Athens and Thebes to set the agenda. Philip’s statue group of himself as charioteer with Alexander beside him advertised a succession that assassination soon made real. The prince had already been seen to fight.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Chaeronea_(338_BC)', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/battle/chaeronea-338-bce/', publisher: 'Livius' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Chaeronea_(338_BC)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/battle/chaeronea-338-bce/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "A northern king marched south. Rival great towns stood together blocking him.",
+    what: "His men broke a chosen company upon the flank. They wiped that company out.",
+    consequence: "No soldiers remained for another battle. Chiefs later promised to obey him.",
+  },
 };
 
 export const mycale479: EraEvent = {
@@ -277,6 +349,11 @@ export const mycale479: EraEvent = {
     { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=9:chapter=96', publisher: 'Perseus Digital Library' },
     { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=9:chapter=97', publisher: 'Perseus Digital Library' },
   ],
+  story: {
+    cause: "Enemy boats sat ashore beneath a high ridge.",
+    what: "Home fighters stormed uphill. Hill men and town men crashed the tents together.",
+    consequence: "Wooden boats went up in flames. Coastal towns escaped a foreign master.",
+  },
 };
 
 export const leuctra371: EraEvent = {
@@ -311,6 +388,11 @@ export const leuctra371: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Leuctra', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Leuctra', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "A proud city tried to split its neighbours, but they reunited.",
+    what: "Their captain packed his finest fighters very thick upon the left. The enemy ruler died.",
+    consequence: "The proud city no longer led the neighbours. Slave folk nearby later walked free.",
+  },
 };
 
 export const nemea394: EraEvent = {
@@ -322,36 +404,41 @@ export const nemea394: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Sparta', 'Argos', 'Athens', 'Corinth', 'Thebes'],
   figures: [],
-  note: 'One account calls the day a decisive victory and pairs it with a second battle at Coronea in the same year, while the other prints a smaller verdict, a success that only temporarily broke the coalition. The place, the year, the four allied cities and the Spartan win are common ground. The end of the war itself is dated 387 BC on one side and 386 BC on the other.',
+  note: "The year 394 BC, a Spartan victory over Thebes, Corinth, Athens and Argos in the Nemea valley, and the outnumbered hoplite attack that crushed the Athenians first, are common ground. Aristodemus and Thrasybulus, the troop tables, and the stele of Dexileos belong to the battle narrative. The Corinthian War is dated 395 to 387 BC. Athens also called the day the battle of Corinth.",
   mapNote:
     'Nemea marks the battlefield in the valley of the Nemea River in Corinthian territory, near the modern village of Neméa.',
   levels: {
     primary: {
-      cause: 'In 395 BC an anti-Spartan league of Argos, Athens, Corinth and Thebes opened the Corinthian War. In 394 BC a Spartan army marched north to challenge that league.',
-      what: 'The two armies met in Corinthian territory at the dry bed of the Nemea River. The outnumbered Spartans won, crushing the Athenian wing first and then turning on the rest of the allied line.',
-      consequence:
-        'The victory gave Sparta the advantage in the early fighting on the Greek mainland during the Corinthian War.',
+      cause: "After Sparta won the long war, Argos, Athens, Corinth and Thebes joined to pull that power down. In 394 BC a Spartan army marched to meet them.",
+      what: "The armies fought in the river valley of the Nemea. The Spartans were fewer, but they crushed the Athenian wing first and then turned on the rest of the line.",
+      consequence: "The league’s army broke. Sparta held the advantage on the Greek mainland in the early fighting of the Corinthian War.",
     },
     secondary: {
-      cause: 'The Corinthian War broke out in 395 BC, and an early clash at Haliartus went against Sparta. After that battle the four cities of Argos, Athens, Corinth and Thebes joined in an anti-Spartan alliance, and its forces were directed by a council sitting at Corinth. In 394 BC the council gathered its army at Corinth while it argued over the command. One account names Aristodemus, guardian of the boy king Agesipolis, as the Spartan commander sent north.',
-      what: 'The battle was fought in Corinthian territory, at the dry bed of the Nemea River, near the modern village of Neméa. One account reports the outnumbered Spartans using their skill as hoplites to encircle and crush the Athenian troops first, then wheeling against the rest of the allied line. It styles the day a decisive Spartan victory. The other prints a softer reading; the Spartan success only temporarily broke the force of the coalition.',
-      consequence:
-        'The coalition beaten at Nemea did not collapse. One account pairs the day with a second victory at Coronea later in the same year and gives Sparta the advantage in the early fighting on the Greek mainland. The war itself ran to 387 or 386 BC, its end dated a year apart by the two sides, and on one account these two fights were the only pitched battle the war saw on the mainland.',
+      cause: "The Corinthian War opened in 395, when Argos, Athens, Corinth and Thebes tried to destroy the ascendancy Sparta had gained in the Peloponnesian War. The next year a Peloponnesian army under Aristodemus came north into Corinthian country. Allied hoplites mustered from those four cities, with Euboeans and others filling the line, and Thrasybulus is named over the Athenian contingent.",
+      what: "Contact came on the bed of the Nemea river, near the later town of Nemea. Spartan drill in the heavy-armed formation let a smaller phalanx overlap the Athenian files, roll them up, and wheel into Boeotians, Argives and Corinthians who were still engaged to their front. Cavalry and light troops are listed on both sides, but the decision was an infantryman’s fight.",
+      consequence: "Allied dead and wounded are put far above the Peloponnesian loss, and the coalition’s field army was scattered for that season. The success did not end the war. Fighting continued on land and at sea until the peace that closed the decade, and Athenians long called this same day the battle of Corinth.",
     },
     university: {
-      cause: 'The Corinthian War grew out of Spartan arrogance after the Peloponnesian War, and one account sets the fighting at Nemea inside a wider command quarrel. After Haliartus the four cities formed an alliance whose forces answered to a council at Corinth; in 394 BC that council gathered the allied army at Corinth but stalled over who should lead it. The Spartans marched an army north under Aristodemus, guardian of the boy king Agesipolis, since the king was still a child. The allied army waited inside Corinth while the council argued, and the Spartan force entered Corinthia before a commander was chosen.',
-      what: 'The ground was the waterless channel of the Nemea, in land subject to Corinth, close to the modern Neméa. One account describes hoplite skill on the Spartan side, the outnumbered heavy infantry encircling and crushing the Athenians before the other allied troops were turned upon. It counts the day a decisive victory. The other keeps the same core, the Athenian wing broken first and the turn against the rest, but enters only a temporary check upon the coalition’s force. A naming note divides too: the battle was known in ancient Athens as the battle of Corinth.',
-      consequence:
-        'The two accounts weigh the day differently, and the note carries that difference. One calls Nemea decisive and joins it to Coronea to give Sparta the early advantage on the mainland; the other prints only a temporary check upon the coalition’s force. Both accept the wider frame: the war outlasted both battles and ran to 387 or 386 BC, the end falling a year apart in the two accounts. The Spartans held the field that day, yet one account records that they could not force their way past Corinth into central Greece and went home, while the allied army sat idle for months before Coronea.',
+      cause: "Fourth-century balance-of-power politics, not a border raid, produced the coalition. Thebes, Corinth, Argos and the revived Athenian democracy each had a separate grievance against the post-war settlement, and Persian subsidy, familiar from the Ionian war, hovered over the diplomacy even when it is not itemised for this morning. Aristodemus commanded because a king was not required for a league muster of this scale. The Athenian memory-name, battle of Corinth, shows that local spectators placed the killing in the Isthmus approaches rather than at the Nemean sanctuary itself.",
+      what: "Hoplite mechanics explain a numerically inferior win. Files that overlapped an enemy’s right, the unshielded side, could wheel and take successive contingents in flank while those contingents were still locked to their front. Tabulated strengths give the Peloponnesians about 18,000 to 19,000 heavy infantry, 600 horse, 300 archers and 400 slingers, against some 24,000 allied hoplites and about 1,550 horse, the foot including roughly 6,000 Athenians, 7,000 Argives, 5,000 Boeotians, 3,000 Corinthians and 3,000 Euboeans. Losses are entered near 1,100 and 2,800. Dexileos the cavalryman, whose stele survives, died that summer near Corinth, either here or in a fight immediately beside it.",
+      consequence: "A tactical master-class did not restore the unchallenged Sparta of 404. The coalition’s force was broken for a season, which is a smaller claim than the destruction of the alliance. Coronea, fought the same year, and the long drag to the King’s Peace show a war that absorbed this victory without ending. Later analysts therefore rank Nemea as proof of Lacedaemonian infantry method, and as evidence that method alone could not keep the cities obedient once Thebes and Athens had recovered their nerve.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nemea', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Nemea',
-      publisher: 'Britannica',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Nemea",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Nemea",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Four towns joined against one proud city and began a struggle.",
+    what: "Fewer soldiers still beat the bigger side beside a waterless stream.",
+    consequence: "That win handed the proud city a starting lead on land.",
+  },
 };
 
 /**
@@ -396,6 +483,11 @@ export const plataea429: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Plataea', publisher: 'Wikipedia' },
     { url: 'https://www.britannica.com/place/Plataea', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "Neighbours sneaked inside a small city, then lost.",
+    what: "A bigger ally built a wall around the fields. People inside finally gave up.",
+    consequence: "The winners flattened every house. Friends far away hid the living.",
+  },
 };
 
 export const plataea429Place: EraLine = {
@@ -446,7 +538,11 @@ export const cyrusIi: EraFigure = {
     secondary: 'Cyrus was the Persian king who took Babylon in 539 BCE. Two accounts place that capture in October. He is named as the leader of the campaign that defeated the Babylonians at Opis and then entered the city. Nabonidus, the king he found there, was taken prisoner. One account has Cyrus greeted by the inhabitants after an occupation without a battle inside the walls. Another says the city fell easily and that violence followed. The life they share is the king who possessed Babylon and ended Nabonidus’s reign.',
     university: 'Cyrus is the Persian king whose army took Babylon in 539 BCE and captured Nabonidus. A narrative of the fall calls him Cyrus the Great, sets a victory at Opis just before the entry, and has the old king surrender. A life of Cyrus dates the taking of the city and of its king to October 539 and quotes a chronicle on killing after the capture. The Babylonian chronicle, written in a tone hostile to Nabonidus, says Cyrus entered, spoke a greeting, and found the temples’ rites uninterrupted, the year being the seventeenth of the king he replaced. No single day is printed by all three, so the life keeps October 539 and not a day. What they affirm is his kingship and the capture of Babylon.',
   },
-  sources: babylon539.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Fall_of_Babylon', publisher: 'Wikipedia' },
+    { url: 'https://www.iranicaonline.org/articles/babylonian-chronicles/', publisher: 'Encyclopaedia Iranica' },
+    { url: 'https://www.livius.org/articles/person/cyrus-the-great/', publisher: 'Livius' },
+  ],
 };
 
 export const nabonidus: EraFigure = {
@@ -461,7 +557,11 @@ export const nabonidus: EraFigure = {
     secondary: 'Nabonidus was the last king of Babylon, and he lost that throne in 539 BCE when Cyrus took the city. A defeat at Opis came first. One account says he surrendered and was deported after the Persians entered. Another says the Persian king captured him in October. A chronicle of his seventeenth year says he was made a prisoner when Babylon was occupied. The life they share is the king whose reign ended in captivity at the Persian capture.',
     university: 'Nabonidus is the Babylonian king whom Cyrus removed in 539 BCE. A history of the fall calls him the last native ruler, son of a priestess, and says that after Opis he surrendered and was sent away. A life of the conqueror says the king of the city was captured in October, when the taking itself was easy. The chronicle that bears Nabonidus’s name dates the Persian victory at Opis, the capture of Sippar, and his own imprisonment to his seventeenth year, and it says the capital was occupied without a battle. Disputes about his gods and his absences are not in every account, so they are omitted. The life is his kingship in Babylon and its end as a Persian prisoner in 539 BCE.',
   },
-  sources: babylon539.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Fall_of_Babylon', publisher: 'Wikipedia' },
+    { url: 'https://www.iranicaonline.org/articles/babylonian-chronicles/', publisher: 'Encyclopaedia Iranica' },
+    { url: 'https://www.livius.org/articles/person/cyrus-the-great/', publisher: 'Livius' },
+  ],
 };
 
 export const dariusI: EraFigure = {
@@ -476,7 +576,10 @@ export const dariusI: EraFigure = {
     secondary: 'Darius I was the Persian king behind the landing at Marathon. In 490 BCE the force he had sent was beaten there by the Athenians. One account calls the battle the climax of his first attempt to subjugate Greece. The other names him Darius I the Great and says he had decided to extend his power across the Aegean. Datis and Artaphernes commanded on the beach, so this life does not put the king on the field. What both affirm is that Marathon was a defeat for his invasion.',
     university: 'Darius I is the Persian king whose attempt on Greece failed at Marathon in 490 BCE. A battle history makes the voyage a reply to Athenian help in a revolt, and it has him swear to burn the cities that had injured him, without bringing him to the plain in person. A campaign history dates his resolve to 492 and then follows Datis and Artaphernes to the shore he had chosen, where the Athenian army destroyed the chance of a quick capture. The king’s presence is not claimed. A day inside the year is not agreed. The life they share is his decision to invade and the loss of that expedition at Marathon.',
   },
-  sources: marathon490.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Marathon', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/marathon-490-bce/', publisher: 'Livius' },
+  ],
 };
 
 export const miltiades: EraFigure = {
@@ -491,7 +594,10 @@ export const miltiades: EraFigure = {
     secondary: 'Miltiades commanded among the Athenians at the Battle of Marathon in 490 BCE. The city won, and Plataea had sent help. One account says he ordered the general attack, strengthened the flanks, and drew the best Persian troops into the centre. The other names him as a general with a grievance, because Persia had forced him out of a principality at the Hellespont, and it includes him in a later written life. The life they share is his place among the commanders of the victory on that plain.',
     university: 'Miltiades is the Athenian general both accounts name at Marathon in 490 BCE, on the day the city’s army beat the Persian landing. A battle history gives him the order to attack, a heavier flank, and a centre used as bait. A campaign history introduces him as one commander among others, nursing an old expulsion from the Hellespont, and later notes a Roman biography and a Byzantine lexicon that tell the fight again. Those frames are wider than the rank itself. No independent office, and no death, is dated by both. The life is his command in the Athenian victory at Marathon.',
   },
-  sources: marathon490.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Marathon', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/marathon-490-bce/', publisher: 'Livius' },
+  ],
 };
 
 export const pelusium525: EraEvent = {
@@ -537,6 +643,11 @@ export const pelusium525: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Pelusium', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cambyses-II', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "A far-away ruler longed for a rich river land.",
+    what: "Soldiers clashed at the river mouth. Losers ran home to a big city.",
+    consequence: "The river land gained a new ruler. Old fighters gave up.",
+  },
 };
 
 const pelusium525Place: EraLine = {
@@ -608,7 +719,12 @@ export const leonidasI: EraFigure = {
     secondary: 'Leonidas was the Spartan king sent to Thermopylae in 480 BCE, when Xerxes invaded Greece. He commanded the Greeks in the pass. The Persians forced the position, and he was killed. One account says he remained with 300 Spartans and 700 Thespians after sending the rest away, and that those who stayed fought to the death. The other says he fell, that men fought over his body, and that the last of his soldiers died under arrows. The life they share is the king who defended the pass and died in its loss.',
     university: 'Leonidas is the Spartan king whom both accounts place at Thermopylae in 480 BCE, opposite Xerxes. A battle history has him learn of a path behind the position, dismiss the greater part of the allies, and die with the 300 Spartans and 700 Thespians who remained, the stand being fought to the death. A campaign history calls the defeat the most famous of several fights at that pass, has him fall in a final charge, and then has the remnant shot down on a hill. It keeps the same 700 Thespians beside the Spartans. An oracle that Sparta must lose a king is offered as his motive in one account only. The life is his command of the pass and his death when it fell.',
   },
-  sources: thermopylae480.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Thermopylae', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/thermopylae-480-bce/', publisher: 'Livius' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=37', publisher: 'Perseus Digital Library' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=201', publisher: 'Perseus Digital Library' },
+  ],
 };
 
 export const themistocles: EraFigure = {
@@ -623,7 +739,11 @@ export const themistocles: EraFigure = {
     secondary: 'Themistocles was the Greek commander at Salamis in 480 BCE, when the allied fleet defeated the ships of Xerxes. The fight was in the straits by the island, near Athens. Each account says he drew the larger Persian fleet into that narrow water, where it could not use its numbers. One account has him send a false report and lets the king watch the defeat from a hill. The life they share is his command of the victory in the straits.',
     university: 'Themistocles is the commander every account names on the Greek side at Salamis in 480 BCE. A battle history puts him at the head of an alliance and gives him the victory over Xerxes’ fleet in the straits between the mainland and the island. A shorter history says he lured the Persians into the narrows between Salamis and Piraeus, where Greek ships rammed and boarded. A campaign history has him send a slave with word that the allies were about to leave, and it marks the tale as possibly untrue, while still placing him in command of the fleet that struck at dawn. Hull counts differ and are omitted. The life is his command of the naval victory at Salamis.',
   },
-  sources: salamis480.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Salamis', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/event/Battle-of-Salamis', publisher: 'Britannica' },
+    { url: 'https://www.livius.org/articles/battle/salamis-480-bce/', publisher: 'Livius' },
+  ],
 };
 
 export const pausanias: EraFigure = {
@@ -638,7 +758,10 @@ export const pausanias: EraFigure = {
     secondary: 'Pausanias was the Spartan who commanded the allied Greeks at Plataea in 479 BCE. Mardonius led the Persian army he defeated on the plain by the city. One account calls him the general of the alliance and the victory a Greek one, after which Persia left central Greece. The other says the army united under him at Cithaeron and that the decisive battle north of Plataea ended in a Persian defeat. The life they share is his command of that victory.',
     university: 'Pausanias is the Spartan commander both accounts credit with the allied army at Plataea in 479 BCE. A battle history calls him the general of the Greek troops and pairs his victory with the Persian loss of Attica and Boeotia. A campaign history has the cities unite at Cithaeron under his orders because Mardonius could not break them, then places the defeat of the Persians on the plain north of the city, and notes that an ancient narrative says little about his manoeuvres while still leaving him in command. No month is shared, so the life is dated only to 479. What both affirm is that he led the army which beat Mardonius at Plataea.',
   },
-  sources: plataea479.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Plataea', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/plataea-479-bce/', publisher: 'Livius' },
+  ],
 };
 
 export const mardonius: EraFigure = {
@@ -653,7 +776,10 @@ export const mardonius: EraFigure = {
     secondary: 'Mardonius was the Persian general left in Greece when Xerxes withdrew, and in 479 BCE he led the army that lost at Plataea. Pausanias commanded the allies who defeated him on the plain. One account places his camp near the city and calls the battle the last on land in that invasion. The other says he had too few troops to master the Greek force gathered at Cithaeron. His death is told in only one account, so the life does not state it. What both affirm is his command of the army that was beaten.',
     university: 'Mardonius is the Persian commander whom both accounts leave in Europe after Salamis, and whom both then place at Plataea in 479 BCE. A battle history has him lead an army that included Greek allies from Boeotia, Thessaly, and Macedon, and it records a Greek victory that drove Persia from Attica and Boeotia. A campaign history says his numbers were too small for the host Pausanias had assembled, and that on the plain north of the city the Persians were defeated and their camp was taken. A report that he was killed when the line broke is not repeated outside one account, so it is omitted. The life is his command of the invasion’s last field army and its defeat.',
   },
-  sources: plataea479.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Plataea', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/plataea-479-bce/', publisher: 'Livius' },
+  ],
 };
 
 export const alexanderIii: EraFigure = {
@@ -668,7 +794,11 @@ export const alexanderIii: EraFigure = {
     secondary: 'Alexander led the Macedonian army that defeated Darius III at Gaugamela on 1 October 331 BCE. The battle is also called Arbela, and it was the second and last between the two kings. One account calls the victory the final blow to the Persian empire. Another places it in northern Iraq and reads it as the sign that Darius would fall and Alexander succeed him. A third says he was thereafter king of all Asia. The life they share is the commander who won that October battle.',
     university: 'Alexander is the Macedonian leader who beat Darius III at Gaugamela on 1 October 331 BCE. A battle history calls this their second and final meeting, credits his tactics and his light infantry, and treats the day as the completion of the conquest. A history of the war in northern Iraq calls the battle decisive and attaches it to a sign of Darius’s downfall and of Alexander’s succession. A third account says that after the victory he was, without question, king of all Asia, and that he had refused a night attack the evening before. No strength is common to the three. The life is his command of the victory that ended Darius’s resistance in the field.',
   },
-  sources: gaugamela331.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gaugamela', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/gaugamela-331-bce/', publisher: 'Livius' },
+    { url: 'https://www.worldhistory.org/Battle_of_Gaugamela/', publisher: 'World History Encyclopedia' },
+  ],
 };
 
 export const dariusIii: EraFigure = {
@@ -683,7 +813,11 @@ export const dariusIii: EraFigure = {
     secondary: 'Darius III was the Persian king whom Alexander defeated at Gaugamela on 1 October 331 BCE. The place is also called Arbela. One account says the defeat was the final blow to his empire. Another says a sign was taken to announce his downfall and Alexander’s succession, and it gives him the further name Codomannus. A third calls the day their final meeting and says Alexander was afterwards king of all Asia. The life they share is the king who lost that battle and, with it, the war in the field.',
     university: 'Darius III is the Persian king who fought Alexander for the last time at Gaugamela on 1 October 331 BCE. A battle history says he had already lost at Issus, that Gaugamela finished the Achaemenid resistance, and that the Macedonian victory led to his fall. A second history, placing the war in northern Iraq, styles him Codomannus and ties the day to the announced end of his reign. A third calls the meeting final and transfers the title of king of all Asia to the winner. Where the village stood is not agreed, so the life names only Gaugamela. What the accounts share is his kingship and his decisive defeat on that day.',
   },
-  sources: gaugamela331.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gaugamela', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/gaugamela-331-bce/', publisher: 'Livius' },
+    { url: 'https://www.worldhistory.org/Battle_of_Gaugamela/', publisher: 'World History Encyclopedia' },
+  ],
 };
 
 const babylon539Place: EraLine = {
@@ -700,7 +834,11 @@ const babylon539Place: EraLine = {
     { name: 'Opis', lat: 33.0946356, lng: 44.5229272 },
     { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
   ],
-  sources: babylon539.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Fall_of_Babylon', publisher: 'Wikipedia' },
+    { url: 'https://www.iranicaonline.org/articles/babylonian-chronicles/', publisher: 'Encyclopaedia Iranica' },
+    { url: 'https://www.livius.org/articles/person/cyrus-the-great/', publisher: 'Livius' },
+  ],
 };
 
 const eretriaMarathon490: EraLine = {
@@ -717,7 +855,10 @@ const eretriaMarathon490: EraLine = {
     { name: 'Eretria', lat: 38.3922898, lng: 23.7952709 },
     { name: 'Marathon', lat: 38.1532724, lng: 23.9620892 },
   ],
-  sources: marathon490.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Marathon', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/marathon-490-bce/', publisher: 'Livius' },
+  ],
 };
 
 const thermopylae480Place: EraLine = {
@@ -733,7 +874,12 @@ const thermopylae480Place: EraLine = {
     { name: 'Sardis', lat: 38.4884501, lng: 28.0401682 },
     { name: 'Thermopylae', lat: 38.7956235, lng: 22.5100841 },
   ],
-  sources: thermopylae480.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Thermopylae', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/thermopylae-480-bce/', publisher: 'Livius' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=37', publisher: 'Perseus Digital Library' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=201', publisher: 'Perseus Digital Library' },
+  ],
 };
 
 const salamis480Place: EraLine = {
@@ -745,7 +891,11 @@ const salamis480Place: EraLine = {
   mover: 'Athens',
   summary: 'In 480 BCE a Greek fleet defeated the Persian navy in the straits of Salamis.',
   waypoints: [{ name: 'Salamis', lat: 37.9383706, lng: 23.5083736 }],
-  sources: salamis480.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Salamis', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/event/Battle-of-Salamis', publisher: 'Britannica' },
+    { url: 'https://www.livius.org/articles/battle/salamis-480-bce/', publisher: 'Livius' },
+  ],
 };
 
 const artemisionSalamis480: EraLine = {
@@ -762,7 +912,11 @@ const artemisionSalamis480: EraLine = {
     { name: 'Artemision', lat: 39.0383309, lng: 23.3177589 },
     { name: 'Salamis', lat: 37.9383706, lng: 23.5083736 },
   ],
-  sources: salamis480.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Salamis', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/event/Battle-of-Salamis', publisher: 'Britannica' },
+    { url: 'https://www.livius.org/articles/battle/salamis-480-bce/', publisher: 'Livius' },
+  ],
 };
 
 const plataea479Place: EraLine = {
@@ -812,7 +966,11 @@ const gaugamela331Place: EraLine = {
   mover: 'Macedon',
   summary: 'On 1 October 331 BCE Alexander defeated Darius III at Gaugamela in northern Iraq.',
   waypoints: [{ name: 'Gaugamela', lat: 36.6247222, lng: 43.4377778 }],
-  sources: gaugamela331.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Gaugamela', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/gaugamela-331-bce/', publisher: 'Livius' },
+    { url: 'https://www.worldhistory.org/Battle_of_Gaugamela/', publisher: 'World History Encyclopedia' },
+  ],
 };
 
 export const cunaxa401: EraEvent = {
@@ -824,30 +982,40 @@ export const cunaxa401: EraEvent = {
   fronts: ['asia'],
   countries: ['Persia'],
   figures: [],
-  note: 'Both accounts date the battle to 401 BC and place it on the left bank of the Euphrates north of Babylon at Cunaxa. One adds the season, late summer; the other does not, so the season is not carried into the date. Both have Cyrus bring the army out of Sardis and meet his brother at Cunaxa.',
+  note: "The fight is placed in 401 BC between Cyrus the Younger and Artaxerxes II. Mather and Hewitt, on Xenophon’s Anabasis, supply 3 September and the late-summer season on the Euphrates near Babylon. The march inland from Sardis is recorded with the satrap’s revolt. Shahbazi, in Encyclopaedia Iranica, calls the Greek result pyrrhic. Totals near 25,700 and 40,000, and Ctesias’s treatment of the king’s wound via Plutarch, are not a second independent head-count.",
   mapNote: 'Cunaxa is the second point on the march of Cyrus the Younger: both accounts give the same order, out of Sardis in the spring of 401 BC and then north to the Euphrates, where the two armies met.',
   levels: {
     primary: {
-      cause: 'Artaxerxes II sat on the Persian throne, but his younger brother Cyrus had gathered an army and marched west to take it from him.',
-      what: 'In 401 BC the two brothers met at Cunaxa, north of Babylon on the Euphrates, and fought for control of the Achaemenid throne.',
-      consequence: 'Cyrus fell in the fighting, and his Greek soldiers, stranded deep in enemy Asia, had to fight their way home.',
+      cause: "Artaxerxes II was king of Persia, but his younger brother Cyrus wanted the throne and brought an army to take it from him.",
+      what: "In 401 BC the brothers met at Cunaxa, on the Euphrates north of Babylon, and their soldiers fought for the crown.",
+      consequence: "Cyrus was killed in the fighting. His Greek soldiers had won their part of the field, yet they were left deep in a hostile land and had to march home.",
     },
     secondary: {
-      cause: 'Cyrus the Younger, satrap of Anatolia, had been plotting against his brother King Artaxerxes II. He raised an army and marched inland from Sardis toward the heart of the empire, and the great battle of that revolt came late in the summer of 401 BC.',
-      what: 'The two armies met unexpectedly at Cunaxa, on the left bank of the Euphrates north of Babylon, in the late summer of 401 BC. The Greek hoplites fighting for Cyrus won their part of the field, but the young claimant was slain in the fighting, and the defeat of his cause followed his death.',
-      consequence: 'Victory kept Artaxerxes II on the throne, and the march of Cyrus became the famous retreat of Greek soldiers stranded far from home in the heart of the empire. Cunaxa is remembered less for the battle line than for the long withdrawal that followed it.',
+      cause: "Cyrus, satrap in Anatolia, decided to overthrow his brother and gathered loyal Persians plus a large body of Greek hirelings. He led them inland from Sardis toward Babylonia. Artaxerxes waited with the royal army, Tissaphernes among the generals on the king’s side, on the Euphrates bank near Cunaxa.",
+      what: "The clash came in the late summer of 401. Cyrus broke through toward the king and fell. Greek hoplites under Clearchus, with Cheirisophus also named, drove the troops opposite them. Artaxerxes was wounded and survived. Gobrias and Orontes are listed with the royal command. The day did not change who wore the crown.",
+      consequence: "A Greek success on one wing could not crown a dead pretender. The hired contingent, later called the Ten Thousand, was stranded on the Euphrates with the royal host still in the field. Their retreat toward the sea became the famous sequel. The Achaemenid throne stayed with Artaxerxes.",
     },
     university: {
-      cause: 'The succession struggle that produced Cunaxa grew from the death of Darius II, when Artaxerxes II took the Great King’s title while Cyrus, satrap of the western provinces, stood accused of plotting before their mother Parysatis. Acquitted yet mistrusted, Cyrus raised forces in Anatolia and crossed toward Babylon, framing a private revolt as a campaign against enemies of the realm. An encyclopedia note stresses the unexpectedness of the meeting at Cunaxa; a longer article places the engagement seventy kilometres north of Babylon on the left bank of the Euphrates in the late summer of 401 BC. Both accounts agree the war was a dynastic quarrel over the Achaemenid throne.',
-      what: 'At Cunaxa the royal army and the rebel army collided almost by accident, both moving along the Euphrates corridor, and the fighting took place on the left bank of the river north of Babylon. The two accounts agree on the essentials: the year 401 BC, the location north of Babylon at Cunaxa, and the contestants, Artaxerxes II against Cyrus the Younger, satrap of Anatolia. Details differ in emphasis, one stressing the Greek hoplites who fought for Cyrus and initially prevailed, the other the surprise of the encounter, but neither disputes the date or the ground, and neither prints a month.',
-      consequence: 'Cyrus died on the field, and his death turned a lost battle into a stranded army: the Greek hoplites who had marched for him, later remembered as the Ten Thousand, had to fight their way out of Mesopotamia toward the sea, a retreat that Xenophon narrated and that laid bare the weakness of the imperial interior. For the Greek world Cunaxa became proof that ten thousand heavy-armed men could march through the heart of Persia and escape, a lesson Macedonian kings later studied. For the empire the outcome confirmed Artaxerxes II, whose long reign followed the dynastic scare.',
+      cause: "The usurper’s logistics began at Sardis, not on the battlefield. A western satrap could hire peloponnesian spear-men and still needed Iranian retainers if he hoped to be accepted as king rather than as a foreign captain. Mather and Hewitt, editing Xenophon’s Anabasis, are the authorities cited for 3 September 401 as the day of contact, which the campaign narrative also calls late summer. Encyclopaedia Iranica’s discussion of the royal army supplies the round total of about 40,000 opposed to Cyrus.",
+      what: "Shahbazi’s notice in Encyclopaedia Iranica labels the outcome a pyrrhic Greek victory, which captures the paradox: Clearchus’s hoplites cleared their front while the pretender’s death annulled the political aim. The same compilation gives Cyrus about 25,700 men, 15,700 of them Greek and 10,000 Persian. Casualties on both sides are left unknown. Ctesias, the king’s physician, is attested by Plutarch’s life of Artaxerxes, as cited through Dabrowa, treating a flesh wound in 401. That medical detail is the firmest proof that Artaxerxes was in reach of the melee.",
+      consequence: "Xenophon’s Anabasis made the homeward march of the Ten Thousand a school-text of Greek hardiness, yet the dynastic fact is colder. A dead Cyrus could not distribute satrapies or protect his hirelings’ pay. Tissaphernes remained the crown’s man in the west. Clearchus’s later execution, recorded against his name, shows how quickly a victorious mercenary general became a bargaining chip. Babylonia was never going to be held by a phalanx whose employer had already fallen.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cunaxa', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Cyrus_the_Younger', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Cunaxa', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Cunaxa",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Cunaxa",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "A prince wanted his older sibling’s crown, so he hired fighters.",
+    what: "They clashed beside a great river. The prince died during the clash.",
+    consequence: "Hired men from afar were stuck. They battled back towards their own country.",
+  },
 };
 
 export const aegospotami405: EraEvent = {
@@ -859,29 +1027,40 @@ export const aegospotami405: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Sparta', 'Athens'],
   figures: [],
-  note: 'Both accounts give 405 BC, the Hellespont, the anchorage at Aegospotami, and Lysander as the commander who struck; neither prints a fixed calendar day, so the year stands. The bases at Sestos and Lampsacus appear in only one account and are not drawn as a line.',
+  note: "The year 405 BC is given for the naval victory of Sparta over Athens, called the final battle of the Peloponnesian War. No calendar day is fixed. Eggenberger’s 170 Spartan ships and twenty escapes sit beside Diodorus 13.105.1 and Kagan’s 180 Athenian ships and 36,000 men, and beside Pomeroy’s 171 captured hulls and 3,000 executed sailors. The vice-admiralty under Aracus is described as a legal fiction after Arginusae.",
   mapNote: 'Aegospotami, the beach in the Hellespont where the Athenian fleet lay at anchor when the Spartans fell on it; the article places it in present-day Çanakkale Province, Turkey.',
   levels: {
     primary: {
-      cause: 'Sparta and Athens had been at war for almost thirty years, and by 405 BC the last hope of the Athenian empire was its fleet in the Hellespont, the grain road from the Black Sea.',
-      what: 'In 405 BC the Spartan commander Lysander surprised the Athenian fleet at anchor off Aegospotami and destroyed nearly the whole of it in a single stroke.',
-      consequence: 'Athens lost its navy and its grain road at once. Starved and without allies, the city surrendered the following spring and the war ended.',
+      cause: "Athens still fed its people with grain ships that came through the Hellespont from the Black Sea, so the fleet on that water was the city’s last strength.",
+      what: "In 405 BC the Spartan commander Lysander fell on the Athenian warships at Aegospotami and destroyed the navy, so that only a few hulls got away.",
+      consequence: "Without ships, Athens could neither feed itself nor reach its allies. The city was besieged, then it surrendered, and the long war ended.",
     },
     secondary: {
-      cause: 'The Athenian fleet had sailed to the Hellespont, the narrow sea that carried grain ships home, and tried to provoke the Spartans under Lysander. For four days the two fleets faced each other across the water without fighting; on the fifth day the Athenians put ashore in disorder, and that carelessness was the opening Lysander had waited for.',
-      what: 'The naval confrontation of 405 BC was the last major battle of the Peloponnesian War. A Spartan fleet under Lysander destroyed the Athenian navy in its anchorage off Aegospotami, surprising the crews after days of facing each other in the strait without battle. The blow cost Athens its fleet and with it the means to continue the war.',
-      consequence: 'The battle left Athens blockaded by sea and dependent on the grain road the Spartans now commanded. The city was starved into surrender in 404 BC, pulled down its long walls, and handed over what remained of its ships, ending the war and the Athenian empire.',
+      cause: "Sparta’s squadrons had been badly beaten at Arginusae, yet the war could not be finished while enemy triremes still kept the straits. Lysander, who had already won at sea, was sent out again. Corinth and the Peloponnesian League put crews beside his own, paid in large part by Persian money, and they took station where the grain route narrowed.",
+      what: "Conon, Philocles and Adeimantus had the Delian ships on the open shore. Aracus was the named navarch beside Lysander, with Cleomedes of Samos also listed. The attack was sudden. Athenian crews never formed a proper line. A thin remnant escaped, and the rest of the armament was captured where it lay.",
+      consequence: "Sparta now owned the crossing. Merchantmen could be stopped, and the island allies could no longer be supported by an Athenian squadron. Lysander was free to shut the harbour. Hunger, not another pitched fight, brought the city to accept terms in the following year.",
     },
     university: {
-      cause: 'The war had reached its logistical end-game in the Hellespont, where the grain that fed Athens passed within reach of a single hostile fleet. The Athenian commanders, camped at Aegospotami on the European shore, rowed out daily to provoke an engagement, while Lysander held his ships across the strait and watched the habits of the enemy crews. The encyclopedia note compresses the prologue, reporting four days of facing across the water before the surprise on the fifth. Neither text needs the other to explain why the strait, rather than the Piraeus, decided the issue.',
-      what: 'The shared action is the surprise of the Athenian fleet lying at Aegospotami. One account presents the fighting as the last major naval engagement of the Peloponnesian War, in which a Spartan fleet under Lysander destroyed the Athenian navy; the other places the rival fleets in the Hellespont for four days without battle until, on the fifth day, the Spartans under Lysander fell upon the Athenians in their anchorage. Both give the year 405 BC, both locate the blow at Aegospotami, and both name Lysander as the commander who struck; neither prints a fixed calendar day.',
-      consequence: 'Aegospotami is remembered as the hour the Athenian empire died: with its hulls captured or burned and its rowers scattered, Athens could neither feed itself nor keep its allies, and Lysander closed the strait at his leisure before marching on the city itself. The terms imposed in 404 BC, the long walls demolished, the fleet surrendered, the alliance dissolved under Spartan direction, drew the Peloponnesian War to its end, while the fate of the captured crews belonged to that settlement rather than to any treaty signed at the water.',
+      cause: "Constitutional habit at Sparta allowed the navarchy once only, so the post-Arginusae reappointment is recorded as a legal fiction: Aracus held the office, Lysander the real authority as vice-admiral. Persian subsidy, rather than a Lacedaemonian surplus, manned the new hulls. The operational target was the Euxine supply corridor. Whoever commanded the narrows could starve the democracy or keep its assembly fed and its cleruchies within signalling distance. Pausanias, Guide to Greece, is the reference attached to Cleomedes of Samos on that staff.",
+      what: "Order-of-battle figures refuse to settle. Diodorus 13.105.1 and Donald Kagan, The Fall of the Athenian Empire, assign 180 vessels and 36,000 men to the Delian side. Eggenberger’s handbook allows 170 vessels on the Spartan side and twenty fugitive Athenian ships. Pomeroy and his co-authors prefer 171 captured hulls, a handful of escapes, and an execution of 3,000 sailors, against a summary that rounds the loss to 160 ships and calls Spartan dead minimal. Those counts stay inside the argument. The tactical residue is not: the Athenian navy ceased, in one engagement, to be a fleet.",
+      consequence: "Readers of the war treat the engagement as its close because a polis stripped of sea power could neither import grain nor hold an Aegean alliance together. The political result attached to the fighting is a siege and a capitulation, not an assault on the Acropolis that same season. Dismantling of the circuits, burning of leftover hulls, and the board of thirty oligarchs belong to the peace of the next spring, and they show what this victory had already made possible. Quarrels over the number of executed prisoners do not disturb that sequence.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Aegospotami', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Aegospotami', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Aegospotami",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Aegospotami",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "After a very long fight, one people still trusted its boats.",
+    what: "A rival captain caught those boats resting. He smashed the greater part.",
+    consequence: "No food ships could arrive. Hunger forced a surrender next season.",
+  },
 };
 
 export const syracuse415: EraEvent = {
@@ -893,32 +1072,40 @@ export const syracuse415: EraEvent = {
   fronts: ['africa', 'asia'],
   countries: ['Athens', 'Syracuse', 'Sparta'],
   figures: [],
-  note: 'The shorter account prints the fighting at Syracuse under September 413 in its own timeline and gives the year only in its prose, so the card stands at the year and the month is not carried into the date field. The assault opens in 415 in both accounts and the destruction follows in 413, with a winter between them mentioned on one side only. The stages of the campaign, the strengths in men and ships, the debate at Athens, and the fate of the generals belong to the longer account alone and are not attributed to both.',
+  note: "The assault opened in 415 BC in the uneasy years after the Peace of Nicias and ended in destruction in 413. Thucydides shows a twenty-ship idea swollen into a great fleet, Alcibiades recalled, and Gylippus arriving in time to save a city nearly walled in. Hoplite and trireme figures change with each phase and should not be merged. Spartan help broke the blockade, and the reinforced Athenian army was defeated. About eleven years of renewed war followed.",
   mapNote: 'Syracuse is the one place both accounts locate here, pinned to the modern row at Siracusa in south-east Sicily. Athens and Sparta are the actors rather than stages, and no route between them and the city is shared, so nothing is drawn.',
   levels: {
     primary: {
-      cause: 'Athens and Sparta had been at war for ten years and had settled into an uneasy peace, and a call for help from a city in Sicily drew Athens into a far-off quarrel.',
-      what: 'In 415 BC the Athenians launched a great assault against Sicily and besieged Syracuse. Helped by Spartans, Syracuse broke the blockade, and in 413 the Athenian army and then their navy were defeated and destroyed as they tried to retreat.',
-      consequence: 'Athens lost its army and fleet in Sicily and fell into political turmoil within four years, while the war ground on for another decade in the Aegean and near the Hellespont. Syracuse stayed independent and out of Athenian hands.',
+      cause: "Athens and Sparta had paused a long war in an uneasy peace. A quarrel far off in Sicily then drew Athens to send a fleet away from home.",
+      what: "In 415 BC the Athenians attacked Syracuse and tried to wall the city in. Spartan help arrived. In 413 their army and their ships were destroyed as they tried to escape.",
+      consequence: "Athens lost the great force it had sent. Syracuse stayed free, and the wider war continued for years around the Aegean.",
     },
     secondary: {
-      cause: 'The shorter account gives the frame in three moves. The so-called Peace of Nicias began in 421 and lasted six years, a period in which diplomatic manoeuvres gave way to small-scale operations as each side courted smaller states. That uncertain peace was finally shattered when, in 415, the Athenians launched a massive assault against Sicily, and the next eleven years made up the war’s second period of fighting.',
-      what: 'Syracuse was the prize and the obstacle. The shorter account reports that the Syracusans, aided by a force of Spartans, were able to break an Athenian blockade, and that even after gaining reinforcements in 413 the Athenian army was defeated again; soon afterwards the navy was beaten too, and the Athenians were utterly destroyed as they tried to retreat. The shorter account’s own timeline enters the fighting under September 413 as a siege of Syracuse.',
-      consequence: 'The consequences ran through the rest of the war. The destruction in Sicily left Athens fighting on weaker footing, and by 411 the city itself was in political turmoil as a consequence of wartime pressures, with democracy overthrown. The shorter account carries the war onward through further naval fighting to the battle that ended it. Syracuse emerged intact, and the Sicilian business was settled on terms Athens had not intended to dictate.',
+      cause: "The Peace of Nicias, begun in 421, was six uneasy years of diplomacy and small grabs, each great city tugging lesser states its way. In 415 that quiet shattered. Athens voted a massive descent on Sicily. What might have stayed a squadron of twenty hulls swelled, in the assembly, into an armada. Alcibiades, who had argued hardest for the voyage, was called home to trial before the ships even arrived. Purpose and command were already split.",
+      what: "Syracuse, strongest of the Sicilian states, woke slowly and was nearly walled off before the Spartan Gylippus landed and put spine into the defence. Corinth backed the same resistance. A later Athenian reinforcing fleet, heavy with hoplites and fresh triremes, briefly restored the attackers’ hope. It did not last. A failed blow at a key height and a run of defeats afloat broke morale. In 413 the reinforced army was beaten again.",
+      consequence: "The last attempt to march the survivors out collapsed. Nearly the whole expedition was killed, captured, or sold. The Sicilian disaster is the hinge of the war’s second spell, about eleven further years of fighting. Sparta’s primacy after Athens weakened did not endure. The Corinthian War of 395 to 386, and later Macedon under Philip II and Alexander, pulled the city-state world apart.",
     },
     university: {
-      cause: 'This episode is a useful test of how two accounts of one war work together, because they are unequal in kind. The shorter one is a war-level narrative with a timeline widget attached, and its dating for the campaign comes from that component, which enters the siege of Syracuse under September 413 BC. The longer one is the history of the single expedition and carries the internal order of the campaign. Both print 415 as the year Athens attacked Sicily, and both print 413 as the year the Athenian force was destroyed, so the frame is shared while the mechanism is not, and a reader should know which kind of page printed which date.',
-      what: 'The asymmetries are worth listing. The longer account divides the campaign into named stages, including two separate battles before Syracuse, a winter in the field, Spartan intervention, the arrival of reinforcements, and a final victory; the shorter account compresses all of this into one catastrophe, so any sequence is one-sided. Strengths in hoplites, horse and triremes, and the number of ships lost, rest on a single ancient narrative tradition and are debated in modern scholarship, so none of those figures belongs in a shared text. The shorter account supplies the war’s structure, the longer the expedition’s detail, and the two cannot be merged without importing material from one page only.',
-      consequence: 'The episode is used in two literatures for different ends. Historians of the Peloponnesian War treat the catastrophe in Sicily as the turning point at which Athens lost the initiative, a judgment the shorter account makes explicitly when it calls the disaster the decisive event of the war’s second period. Historians of warfare use the campaign as a case study in overreach, a distant amphibious operation supported across open sea against a wealthy Greek city with its own harbours, and they argue over whether the failure was strategic, tactical, or simply a matter of numbers and time. For the map, the case settles more easily: one place is named by both, and the fighting is located there.',
+      cause: "Thucydides’ sixth book is the spine of any serious inquiry into why a democracy voted itself a distant siege. A small squadron could have answered the first appeal. Political auction at home expanded the sailing toward 134 triremes, with archers, slingers, and a token thirty horsemen, absurd against defenders who could mount well over a thousand cavalry. The recall of the expedition’s advocate left colleagues who had never shared one design. Paul Rahe’s title, framing 418 to 413 as Sparta’s Sicilian proxy war, treats the theatre as grand strategy: a rival could bleed the sea power in a country that sea power had chosen.",
+      what: "Gylippus is the operational pivot every serious narrative marks. Before he came, the circuit was close to closure. After he came, with armed sailors, hoplites, Sicel fighters, and a thin mounted tail, the besiegers lost the initiative in spirit. Matyszak’s totals, used for the defending side, put the opening Syracusan hoplites at five to six thousand plus twelve hundred horse, then a relief, then in 413 some two thousand further Peloponnesian hoplites and about twenty-three hundred more Sicilian troops. Athens answered that year with five thousand hoplites and seventy-three triremes and still lost the harbours. The high-ground assault and the sea defeats destroyed nerve before the final retreat.",
+      consequence: "Evacuation failed, and the captives faced death or the slave market. The political arc is visible without pretending the ship lists agree. Syracuse, aided from Sparta, broke the blockade and in 413 beat even the reinforced army. That catastrophe defines the war’s second bout of about eleven years. Spartan primacy afterwards was brief. From 395 to 386 the Corinthian War, with Thebes, Corinth, Argos, and Persia in the field against Sparta, began the unravelling, and Philip with Alexander then brought both great cities under Macedonian control. Sicily had been the turn. The Aegean ending was the bill coming due.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Sicilian_Expedition', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Peloponnesian-War',
-      publisher: 'Encyclopaedia Britannica',
+      url: "https://en.wikipedia.org/wiki/Sicilian_Expedition",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Peloponnesian-War",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "A distant plea pulled a mighty sea power into an island fight.",
+    what: "Ships and men surrounded a rich harbour. Allies aided the defenders, who smashed them.",
+    consequence: "The attackers forfeited every soldier and boat. The harbour place kept its freedom.",
+  },
 };
 
 const syracuse415Place: EraLine = {
@@ -930,7 +1117,13 @@ const syracuse415Place: EraLine = {
   mover: 'Athens',
   summary: 'The Athenian assault on Sicily opened in 415 and ended with the destruction of their force at Syracuse in 413.',
   waypoints: [{ name: 'Syracuse', lat: 37.0315752, lng: 15.2124277 }],
-  sources: syracuse415.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sicilian_Expedition', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Peloponnesian-War',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
 };
 
 export const amphipolis422: EraEvent = {
@@ -967,6 +1160,11 @@ export const amphipolis422: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Brasidas', publisher: 'Encyclopaedia Britannica' },
     { url: 'https://web.archive.org/web/20230615000000/https://www.britannica.com/place/Amphipolis', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "One city needed wood, metal, and a northern path.",
+    what: "A bold captain seized the place. A rival died trying to retake it.",
+    consequence: "Each camp grew tired of battle. They agreed to stop the quarrel soon after.",
+  },
 };
 
 const brasidasAcanthusAmphipolis: EraLine = {
@@ -992,31 +1190,40 @@ export const athens404: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Athens', 'Sparta'],
   figures: [],
-  note: 'Both accounts keep the same order - Aegospotami in 405, the blockade, then surrender in 404 - and both put the Piraeus at the centre of the ending, since Lysander sealed the port before the city itself gave in. What they cannot settle is the timetable inside that archon year: one page fixes the surrender to March 404 and calls the peace a spring settlement, another only says the spring of 404 saw the Piraeus cut off, and no page reached gives the archon or the month by which the terms were sworn. The number of deaths under the Thirty is likewise an order of magnitude rather than a count.',
+  note: "Aegospotami in 405 BC and the capitulation that ended the war are followed by a peace placed in spring 404, with Samos surrendering in the summer. The Piraeus ceremony, the flute-players, the razing of the walls and the board of thirty are told in the life of Lysander. The chronicle year 404 records the Thirty Tyrants without that ceremony. No archon-month is given, and deaths under the Thirty are not numbered here.",
   mapNote: 'After Aegospotami in 405 BC Lysander sailed to the Piraeus and cut Athens off from the sea. The city surrendered in 404 BC.',
   levels: {
     primary: {
-      cause: 'In 405 BC the Spartan fleet under Lysander destroyed the Athenian navy at Aegospotami. Athens had no warships left to guard its grain ships, so its enemies soon shut the city in by land and sea.',
-      what: 'For months the people inside Athens went hungry. In 404 BC, starving, the city gave up. It pulled down its great walls, handed over nearly all its ships, and let Sparta set up a new government of thirty men.',
-      consequence: 'The long war ended and Athens lost its empire. The Thirty ruled cruelly for about eight months, until the citizens drove them out and brought back democracy.',
+      cause: "Lysander had already destroyed the Athenian navy at Aegospotami, so no warships remained to guard the grain ships or the harbour.",
+      what: "Through the winter the people inside the walls grew hungry. In 404 BC Athens gave up, pulled down its long walls, and handed over what was left of the fleet.",
+      consequence: "Sparta set thirty men to rule the city. The empire was gone, and the war that had consumed a generation was over.",
     },
     secondary: {
-      cause: 'By 405 BC the Peloponnesian War had ground on for decades. The Spartan navarch Lysander, backed by Persian gold, caught the Athenian fleet beached at Aegospotami in the Hellespont and destroyed almost all of it. With no navy, Athens could not feed itself along the Black Sea grain route, so Lysander blocked the Piraeus from the sea while a Spartan army pressed from Attica, herding refugees inward to speed the famine.',
-      what: 'In 404 BC the starving Athenians sued for peace. The terms Sparta imposed demanded the demolition of the Long Walls, the surrender of all but twelve triremes, the recall of the exiles, and obedience to Sparta in war and peace. Lysander then sailed into the Piraeus and, as flute-girls played, had the fortifications razed and most of the fleet burned, before an assembly supervised by him surrendered democracy to an oligarchic board of thirty.',
-      consequence: 'Athens surrendered its empire and became a dependent of Sparta, paying tribute and keeping only a token fleet. The Thirty executed perhaps one citizen in twenty, confiscated property and exiled democrats, yet their brutality united resistance: Thrasybulus seized Phyle and the Piraeus, and by 403 BC democracy returned under an amnesty, though Athens never again commanded the tribute and navy that had made it great.',
+      cause: "A display of Spartan hulls off Attica in the autumn of 405 did not frighten the assembly into terms. Lysander then opened talks with oligarchic exiles and made their return part of the price of peace. Meanwhile the port could be sealed, because the battle fleet that once escorted grain no longer existed.",
+      what: "The settlement was concluded in spring 404. On the anniversary of Salamis he brought his ships into the Piraeus, ordered the city walls razed and the remaining hulls burned, and had flute-players brought out to play while the work was done. An assembly he oversaw abolished the democracy.",
+      consequence: "A board of thirty oligarchs, remembered as the Thirty Tyrants, took the government. Samos, the last ally still holding out, surrendered that summer, and Lysander went up to Athens when the new rulers called for him. Spartan hegemony replaced the Athenian alliance.",
     },
     university: {
-      cause: 'The conventional narrative runs from Aegospotami in 405 BC to surrender in 404, yet the sources differ on tempo and mechanism. One tradition dates the decision to capitulate to March 404, while another places the sealing off of the Piraeus in the spring of 404 and leaves the surrender undated, a spread that mirrors the notorious difficulty of matching archon years and festivals to Julian seasons. What both agree on: Persian-subsidised Spartan sea power, annihilation of the fleet at the Hellespont, and Lysander’s deliberate crowding of cleruchs and allies into the city so that starvation became the decisive weapon.',
-      what: 'The settlement reached through Theramenes reduced Athens to twelve triremes, razed the Long Walls and the Piraeus fortifications in a ritualised demolition accompanied by flute-girls, and recalled the exiles. One account stresses that the assembly itself, supervised by Lysander, voted to replace democracy with the Thirty; another simply reports that a new government, the Thirty Tyrants, was established, obscuring the debate over whether the label tyrants was a contemporary constitutional term or a later partisan tag. Whether the regime was a Spartan-imposed junta or a negotiated oligarchic transition remains the live question.',
-      consequence: 'Within eight months the Thirty had killed something like five per cent of the citizen body, a trauma the amnesty of 403 tried to bury. The war’s end therefore marks two separable ruptures: externally, liquidation of the empire, tribute to Sparta, a token fleet; internally, the first serious fracture of democratic legitimacy. The sources also diverge on the fleet’s fate — burning versus handover — and on chronology, since one reckons peace concluded in spring while another has Lysander reducing Samos in the summer of 404 before the regime’s installation, complicating any single date for the fall.',
+      cause: "Capitulation was a diplomatic sequence, not a single hungry morning. The autumn demonstration off Attica failed. Only afterwards did the navarch cultivate the exiled opponents of the democracy and write their restoration into the peace. Pharnabazus, at his request, arranged the killing of Alcibiades, removing the one exile whose name might still have rallied a fleet. Control of the harbour made those negotiations bite: without imported grain the assembly could delay, but it could not eat.",
+      what: "Spring 404 is the season given for the oaths. The ceremonial entry is fixed to the anniversary of Salamis, when flute-girls were summoned from the town to accompany the demolition of the circuits and the burning of hulls in the Piraeus. The same visit included a meeting of the assembly that replaced election by the demos with a governing board of thirty. Ancient observers understood the music and the fallen masonry as theatre aimed at the Greek public, a staged reversal of the Persian Wars’ most famous victory day.",
+      consequence: "The Thirty are the domestic face of that settlement, and the summer surrender of Samos closed the last allied hold-out. Lysander’s personal return, answering an appeal from the new oligarchs, shows how far a victorious admiral now reached into another city’s constitution. Later Greek politics, including his own death at Haliartus in 395, grew out of the resentment this peace stored up. The war itself, dated from the 430s to 404, was finished.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Lysander', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Thirty_Tyrants', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Lysander/', publisher: 'World History Encyclopedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Peloponnesian_War/', publisher: 'World History Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Lysander",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.worldhistory.org/Lysander/",
+      publisher: "World History Encyclopedia",
+    },
   ],
+  story: {
+    cause: "Enemy sailors had already ruined the home boats’ food route.",
+    what: "Hunger lasted many weeks. The trapped folk yielded and tore their stone barriers. They accepted a small band of rulers.",
+    consequence: "Cruel bosses held power briefly. Townsfolk later expelled them and restored self-rule.",
+  },
 };
 
 const athens404Place: EraLine = {
@@ -1032,7 +1239,12 @@ const athens404Place: EraLine = {
     { name: 'Aegospotami', lat: 40.25, lng: 26.55 },
     { name: 'Piraeus', lat: 37.9431594, lng: 23.6470593 },
   ],
-  sources: athens404.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Lysander', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Thirty_Tyrants', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Lysander/', publisher: 'World History Encyclopedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Peloponnesian_War/', publisher: 'World History Encyclopedia' },
+  ],
 };
 
 export const thebes335: EraEvent = {
@@ -1044,30 +1256,40 @@ export const thebes335: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Macedon', 'Thebes'],
   figures: ['alexander_iii'],
-  note: 'Both families agree on what happened and where: the city rose against Macedon in 335 BC and Alexander took it and razed it. The year is printed by the longer account, which says the destruction came in 335 BC; the shorter account puts the campaign in the spring of 335 but prints no year in the sentence about the razing itself. One account dates the founding of Alexanderia in Egypt to 336, a year earlier than the usual chronology here, and that split is left visible rather than resolved. Only one account gives the line of march, naming Pelion as the place Alexander left for Greece; the other names no departure town, so nothing but the city itself is attached to the map. The numbers of dead and enslaved are the longer account’s, and the shorter one prints none of them.',
+  note: "The revolt of Theban democrats in 335 BC, prompted by a rumour that Alexander had died while campaigning in the north, is followed by the capture and destruction of the city. Spring operations against the Triballi, the Getae and the Illyrians, and the fourteen-day march of 240 miles from Pelion, are in the life. The sparing of Pindar’s house and the temples, the sale of the population, and the exemptions for priests, pro-Macedonian leaders and Pindar’s descendants are in the city history. No death-total is printed.",
   mapNote: 'Thebes in Boeotia, Greece. The marked point is the city Alexander razed in 335 BC; the modern town of Thebes stands over the ancient site.',
   levels: {
     primary: {
-      cause: 'While Alexander campaigned in the north in 335 BC, a rumour spread that he had died, and the democrats of Thebes rose against Macedon.',
-      what: 'Alexander hurried south, took the city when its people refused to yield, and razed it, sparing only the temples and the house of Pindar.',
-      consequence: 'Six thousand Thebans died and every survivor was sold as a slave; the other Greek cities, terrified, left Macedon unchallenged.',
+      cause: "While Alexander was fighting in the north in 335 BC, a rumour spread that he had been killed, and the democrats of Thebes rose against Macedon.",
+      what: "He marched south in haste, refused to let the revolt stand, and captured the city. Thebes was pulled down. Temples, and the house of the poet Pindar, were left standing.",
+      consequence: "Thebans were sold as slaves, apart from a few who were spared. The other Greek cities saw the ruin and did not challenge him again before he left for Asia.",
     },
     secondary: {
-      cause: 'Thebes had fought Philip II and lost at Chaeronea in 338 BC, after which Macedonian troops held a garrison in the city. Two years later Alexander, newly king, led his army far north into Thrace, across the Danube against the Getae, and west against the Illyrians. A rumour of his death reached Boeotia, the democrats of Thebes rose against their occupiers, and other Greek states, the Athenians encouraged by Demosthenes, voted to help them.',
-      what: 'Alexander answered with extreme speed, covering some 240 miles from Pelion in Illyria to Boeotia in fourteen days. The Thebans refused to surrender. His troops forced an entry and razed the city to the ground, killing around six thousand people; all survivors were sold into slavery. Only the sanctuaries and the house where the poet Pindar once lived were spared. Thebes lost its land, divided among the neighbouring Boeotian towns.',
-      consequence: 'The horror of the sack achieved its political purpose at once. Every other Greek state, seeing what a rumour had cost Boeotia, kept quiet under Macedon, and Alexander could afford lenient terms for Athens, whose statesmen had backed the rising. He left Macedonian garrison troops at Corinth, at Chalcis on Euboea, and on the Cadmea, the citadel of Thebes itself, securing Greece behind him before he faced Persia.',
+      cause: "The northern year began at Delphi, where the Pythia called him invincible, and continued through Thrace. He forced the Shipka Pass, crushed the Triballi, crossed the Danube to scatter the Getae, and then turned west to break Illyrians who had entered Macedon. During those months the false report of his death reached central Greece.",
+      what: "Theban democrats seized their city. Other states leaned toward Thebes, and Athens, pushed by Demosthenes, voted aid. Alexander did not wait. He came down from Pelion, in the Illyrian country, before any real relief could gather at the Cadmea. When the rebels would not submit, Macedonian troops and Greek allies took the town by storm.",
+      consequence: "The circuit was demolished. Territory that Thebes had ruled in Boeotia was shared out to the neighbouring Boeotian cities. People who survived the assault were sold, with priests, friends of Macedon, and Pindar’s descendants left off the lists. Athens, which had voted help and then watched, submitted.",
     },
     university: {
-      cause: 'After Chaeronea in 338 BC Thebes surrendered its autonomy: its league was dissolved and a Macedonian garrison occupied the city. In 335 BC Alexander, king barely a year, was far from Greece, forcing the Shipka Pass in Thrace, crossing the Danube against the Getae, then shattering Illyrian coalitions to the west. A false report of his death ignited a rising of Theban democrats against the garrison; other Greek communities favoured the revolt, and at Athens the circle of Demosthenes carried a vote of aid. With their army beyond the mountains and their king widely believed dead, the Thebans counted themselves fortunate, and their neighbours hesitated to move.',
-      what: 'Alexander’s response measured both speed and terror. Leaving Illyria he covered about 240 miles in fourteen days, arriving before his rivals could react. Thebes rejected surrender; Macedonian arms and allied contingents forced an entry, and the city was razed, tradition allowing one mercy, the house of the poet Pindar and the sanctuaries. Six thousand perished and the whole surviving population was sold into slavery, while Theban land was carved up among neighbouring Boeotian cities. Contemporaries judged the punishment by its effect: annihilation staged in the centre of Greece as a public lesson for every restless polis.',
-      consequence: 'The cruelty worked at once. Greek opinion, which had tipped toward Thebes while the king seemed dead, froze; the states stayed quiet, and Alexander treated Athens, whose orators had voted help, with deliberate leniency. Garrisons took up stations at Corinth, Chalcis, and the Cadmea, locking central Greece before he crossed into Asia. One account places the uprising and destruction in 336 instead of 335, and records that Cassander rebuilt the city in 316, so the erased name survived only through refoundation after Alexander himself died.',
+      cause: "The Illyrian theatre explains the speed better than a moralising tale of rash rebels. A king who has just crossed the Danube and broken a western coalition cannot permit a democratic restoration in Boeotia while the Asian invasion is still unlaunched. The Pythian acclamation and the Shipka fighting belong to the same preparatory year. Demosthenes’s success in getting an Athenian vote shows that Chaeronea’s losers still imagined a window if the victor were dead. The window was a rumour, and it closed when the living commander appeared.",
+      what: "Fourteen days and 240 miles, from Pelion by Korçë to the Cadmea, are the logistical claim of the biographical narrative. That pace left no time for a coalition to mature beyond a vote. Storm and demolition followed refusal of terms. The exception-list is a studied piece of cultural politics: temples remained, the house of Pindar remained, and priests, pro-Macedonian leaders and the poet’s descendants were kept out of the slave market. Everyone else who was taken could be sold. The gesture told Greek audiences that piety and a useful literary past would be honoured, and that political defiance would not.",
+      consequence: "Destruction of a historic polis, and the partition of its land among the other Boeotian towns, was exemplary punishment aimed past Thebes at Athens. It worked. The city that had voted aid was cowed into submission, which removed the last serious obstacle in Europe before the Hellespont. Later writers folded the ruins into Alexander’s legend as the harsh proof of 335, distinct from his father’s settlement of 338. No reliable figure for the dead is attached to these summaries, so the scale of the killing stays qualitative: enough to empty a city and stock a market.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Thebes,_Greece', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Alexander-the-Great', publisher: 'Encyclopaedia Britannica' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Thebes-Greece', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Thebes,_Greece",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Alexander-the-Great",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "A false story said the young king was dead. A proud town rebelled.",
+    what: "He raced back and burned the town. He kept the shrines plus one poet’s home.",
+    consequence: "Thousands perished and the living were enslaved. Neighbours were too afraid to resist.",
+  },
 };
 
 const thebes335Place: EraLine = {
@@ -1079,7 +1301,11 @@ const thebes335Place: EraLine = {
   mover: 'Macedon',
   summary: 'In 335 BC Thebes rose against Macedon; Alexander took the city and razed it, sparing only the sanctuaries and the house of Pindar.',
   waypoints: [{ name: 'Thebes', lat: 38.3200705, lng: 23.3175613 }],
-  sources: thebes335.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Thebes,_Greece', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Alexander-the-Great', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Thebes-Greece', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 export const olynthus348: EraEvent = {
@@ -1114,6 +1340,11 @@ export const olynthus348: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Olynthus', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Philip-II-king-of-Macedonia', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "A rising king frightened a hill town, so it sought new friends.",
+    what: "Traitors opened the gates. He stripped the houses and enslaved the inhabitants.",
+    consequence: "Few ever lived there again. Other towns became extra eager to oppose him.",
+  },
 };
 
 const olynthus348Place: EraLine = {
@@ -1137,34 +1368,41 @@ export const mantinea362: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Thebes', 'Sparta'],
   figures: ['epaminondas'],
-  note: 'The year 362 is printed by both records. The battle narrative alone gives the day as 4 July, and it alone calls the result a strategic draw and names the heirs who died with him. The short life calls Mantinea a repeated success and says that, once he had been killed, Sparta was no longer a great power. The mortal wound, the spear, and the halted pursuit belong to the longer battle and life narratives. The battle narrative has him defeated at Sparta, then camped at Tegea, then meeting the enemy near Mantinea. Xenophon has the reverse inside Sparta, the march back to the camp inside the wall of Tegea, and then the advance against the army posted near Mantinea.',
+  note: "The year 362 BC and the death of Epaminondas at Mantinea are shared. The battle record alone gives 4 July, the label of a tactical victory and a strategic draw, the colleague-generals who fell, and the strength and loss tables. The life stresses the oblique phalanx at Leuctra, the freeing of Messenia, a repeated success, and the judgment that Sparta was no longer a great power. The manner of the wound is not described in either summary.",
   mapNote:
     'Turned back at Sparta, Epaminondas marched to Tegea and then led the Theban army to the plain near Mantinea, where he was killed in 362 BC.',
   levels: {
     primary: {
-      cause: 'Sparta had long led the cities of Greece, and Thebes under Epaminondas had already broken a Spartan army. He then brought a Theban force into the Peloponnese.',
-      what: 'In 362 that force fought at Mantinea. Epaminondas was killed in the battle.',
-      consequence: 'His death left Sparta weaker than before his wars, and Thebes lost the man who had led the army.',
+      cause: "Thebes, led by Epaminondas, had already broken Sparta’s hold on Greece. He then took a Theban army south into the Peloponnese to face Sparta’s remaining friends.",
+      what: "In 362 BC the two sides fought near Mantinea in Arcadia. Epaminondas was killed before the day was finished.",
+      consequence: "Thebes won the field but lost the general who had made its victories possible. Sparta was left weaker than it had been before his wars, and no new leader took his place.",
     },
     secondary: {
-      cause: 'Greek politics changed once the Theban wing won at Leuctra. During the summer of 371 Cleombrotus brought a large host into Boeotia and met that wing on the field, where the slanted mass broke his ranks. The same commander afterwards crossed south into Messenia, and came again for another campaign on that peninsula.',
-      what: 'The later action is Mantinea in 362, a second battle in the short life and a great engagement in the longer narrative. Both record that the Theban leader died there. The life calls the result a success he repeated and did not survive. The narrative records a mortal wound while he pressed forward with the troops, after which the pursuit stopped.',
-      consequence: 'Readers are left with a dead Theban leader and a Spartan polity that could no longer claim its old primacy. One telling treats that loss of rank as his lasting inheritance. The other adds that the winning city also lost its drive once the general and the men meant to follow him were gone.',
+      cause: "Spartan primacy after the Peloponnesian War had already been cracked at Leuctra, where Epaminondas massed his depth on one wing and cut through a larger enemy. He freed Messenian helots, planted cities that hemmed Sparta in, and in 362 returned with Boeotians, Arcadians from Tegea and Megalopolis, Argives, Messenians and Thessalians.",
+      what: "Against him stood Athens and the Second Athenian League, the Mantineans, a Spartan contingent, Elis and the Achaeans. The killing ground lay in the plain by Mantinea. Theban files again struck at an angle. Epaminondas fell in the front ranks. Daiphantus and Iolaidas died with him, and on the far side Cephisodorus of Marathon and Podares of Mantinea were killed.",
+      consequence: "The allied army of the Peloponnesian defenders did not hold the ground, yet the victors had nobody left who could turn a beaten enemy into a settlement. Sparta never regained the rank of a leading power. Theban influence, tied to one man’s eye for ground, stalled in the same afternoon.",
     },
     university: {
-      cause: 'The Boeotian ascendancy that reached Mantinea had been built on a tactical innovation and a social rupture. At Leuctra in the summer of 371 the Theban formation was drawn up at an angle so that weight fell on one section of the opposing line, and the Spartan ranks gave way. The sequel was not another pitched meeting in Boeotia but a southern policy: an invasion of the peninsula and a settlement of Messenia. Those two acts are what made a further campaign in the central peninsula possible.',
-      what: 'Mantinea in 362 is the last action. A biographical sketch says he repeated his earlier success and was killed during that second battle. A campaign narrative says that, pressing forward with the troops, he was hit and mortally wounded, and that the side he had led then made no effort to pursue. The weapon and the names of men marked to succeed him are carried by the longer pages alone, so they stay outside the shared course. What both pages affirm is the place, the year, his command, and his death on the field.',
-      consequence: 'The political result is told in two registers that do not cancel each other. The sketch treats his death as closing a career whose inheritance was that Sparta ceased to be a great power. The campaign narrative stresses the other loss: without him, Thebes could not keep the initiative its victories had created, and the Spartan side was weakened by yet another defeat. Neither page offers a shared count of the dead. The durable point is that the man who had broken Spartan ranks at Leuctra died at Mantinea, and that Spartan primacy did not return.',
+      cause: "Jona Lendering’s sketch of the general puts the intellectual novelty at Leuctra in 371, not at this second Peloponnesian invasion. An oblique phalanx, refused on one flank and overloaded on the other, let a smaller army hit Cleombrotus with local superiority. Persian money, he notes, had accelerated Theban recovery after Sparta’s Asian adventure under Agesilaus, even if the phalanx reform would have mattered without it. Mantinea was the method carried south again, with Messenian liberation already behind it.",
+      what: "The dated battle record fixes 4 July 362 and refuses a simple verdict: tactical success, strategic draw. Compiled strengths run to 25,000 or 30,000 with 3,000 horse on the Boeotian side, against about 20,000 hoplites and 2,000 horse, among them 6,000 Athenians and 1,000 Spartans. Dead and wounded are entered as 6,000 and 12,000, large enough that later readers treat them as a scale of butchery rather than a payroll. A tactical success that is also a strategic draw means the files broke their enemy and the directing mind died in the same hour.",
+      consequence: "Two judgments have to be held together. A battle won, and a hegemony buried in the same hour, is a coherent reading of a commander-centred army. Sparta’s loss of great-power status is the inheritance Lendering underlines, because the helot country was already free and the Arcadian cities already founded. Thebes could not replace the man who saw where to deepen the files. The next generation of Greek warfare waited on Macedon, not on another Boeotian drillmaster.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mantinea_(362_BC)', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/person/epaminondas/', publisher: 'Livius' },
     {
-      url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0206:book=7:chapter=5',
-      publisher: 'Loeb Classical Library',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Mantinea_(362_BC)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/person/epaminondas/",
+      publisher: "Livius.org",
     },
   ],
+  story: {
+    cause: "A famous captain had smashed one city’s soldiers, then marched south.",
+    what: "During the southern clash he took a mortal wound.",
+    consequence: "Without him the winners grew less feared. His own city mislaid its guide.",
+  },
 };
 
 export const himera480: EraEvent = {
@@ -1176,32 +1414,41 @@ export const himera480: EraEvent = {
   fronts: ['italy'],
   countries: ['Syracuse', 'Carthage'],
   figures: ['gelon'],
-  note: 'Wikipedia and Livius both date the battle to 480 BC. Wikipedia and Diodorus both have Hamilcar spend three days at Panormus and then march along the coast to Himera. Livius names no port. The 1911 account of Palermo equates that city with Panormus, and Diodorus’s note does the same. One page prints an army of 300,000 and Carthaginian dead estimated at 150,000, including Hamilcar, who dies in the sacrificial fire. A legend that the victory fell on the day of Thermopylae or Salamis is in the shorter page only. The course in common is the siege, the camp deception, the Syracusan victory, a temple raised afterwards, and a Syracusan advantage of about seventy years.',
+  note: "Gelon and Theron defeated Hamilcar at Himera in 480 BC after a siege and a camp deception. Diodorus’s 300,000 Carthaginians sit beside a modern estimate near 50,000, with Greek strength given as 50,000 foot and 5,000 horse. A later legend equates the day with Thermopylae or Salamis. The victory temple’s foundations remain on the site. Its sculpture is in Palermo. Syracusan leadership lasted about seven decades.",
   mapNote:
     'Hamilcar rested three days at Panormus, now Palermo, and in 480 BC marched along the coast to Himera, where Gelon of Syracuse defeated the Carthaginian army.',
   levels: {
     primary: {
-      cause: 'Theron of Acragas had taken Himera, and Carthage sent Hamilcar with soldiers and ships to put the town’s old ruler back.',
-      what: 'In 480 BC that commander besieged the city. Gelon of Syracuse brought his own force up, and troops allowed inside the enemy camp were his. Syracuse carried the day.',
-      consequence: 'For some seventy years Syracuse was the leading city of Sicily, and the victors raised a temple where the fight had been.',
+      cause: "Theron of Acragas had seized Himera. Carthage sent Hamilcar with ships and soldiers to put the town’s former ruler back in power.",
+      what: "In 480 BC Hamilcar besieged Himera. Gelon of Syracuse marched up to save the town, and fighters let into the enemy camp were his. Syracuse won the day.",
+      consequence: "Carthage’s attempt failed. Syracuse led Sicily for about seventy years, and the victors raised a temple where they had fought.",
     },
     secondary: {
-      cause: 'The Sicilian city had a new master before the expedition sailed. Terillus, its former tyrant, had been driven out by Theron and appealed to Carthage to be restored. Hamilcar, the commander Carthage chose, assembled soldiers and a navy and began the investment. Theron kept the defence going. Gelon, ruler of Syracuse and Theron’s ally, called his men out. The shared cause is a bid to recover one city and a decision in Syracuse to resist it.',
-      what: 'The fighting turned on a deception at the camp. The besiegers expected help from Selinus and let a body of men through. Those men were enemies. Once they were inside, the Syracusan army attacked. One telling follows Herodotus into the struggle in the camp. The other follows Diodorus and the same admission of false friends. Neither page prints a calendar day. The result both record is a Syracusan victory in 480 BC.',
-      consequence: 'After the defeat, Carthage did not soon return to a great war on the island. One page gives Syracusan superiority as some seven decades and records a commemorative temple. The other gives seventy years in which Carthage left Sicily alone, and a temple built from the spoils. The particular dedication and the later museum are each a single page. The consequence both support is a long Syracusan lead in Sicily and a temple raised for the victory.',
+      cause: "Gelon’s power was growing fast in the early fifth century. When his ally Theron took Himera, the Carthaginian government, master of the island’s west, decided to restore the expelled tyrant Terillus. Hamilcar built up army and fleet in that far west and opened the siege. Theron held the circuit while Syracuse mobilised.",
+      what: "The attackers expected reinforcements from their Greek friends at Selinus, and understood too late that men allowed through the palisade were enemies. The struggle then raged inside the camp. Hamilcar was killed. Ancient splendour credits him with a vast host. A cooler view puts both sides nearer a large but shippable army. The year of the relief is 480 BC.",
+      consequence: "Success began a Syracusan superiority on the island of some seven decades. The Greeks built a victory temple at Himera. Foundations can still be seen on the spot, while the carved decoration now sits in the Salinas museum at Palermo. Further thank-offerings rose for Athena at Syracuse, where that temple is still the cathedral, for Hera at Acragas, and in Selinus.",
     },
     university: {
-      cause: 'Read as a coalition rather than as a single assault, the campaign joins a Sicilian tyranny to a sea power. Theron at Acragas had removed Terillus from the coastal city. The exile’s appeal gave Carthage a pretext, and Hamilcar used it, collecting troops and hulls before investing the walls. Gelon’s call to arms is the Syracusan half of the same choice: an ally was under blockade, and the ruler in Syracuse elected to fight. Two accounts have Hamilcar rest three days at Panormus, the harbour now called Palermo, and then march along the coast to Himera. A third account of the battle names no harbour. The cause that survives comparison is the expulsion, the appeal, the march from Panormus, the siege, and Syracuse’s choice to answer.',
-      what: 'The tactical core is the false reinforcement. Selinus was expected to send help, and a party allowed into the encampment was hostile. From that admission the assault followed, and the investing army collapsed. One account, leaning on Herodotus, keeps its attention on the struggle among the tents. The other, leaning on Diodorus, stresses how late the defenders of the camp understood whom they had admitted. A death in the sacrificial fire, and any count of the slain, appear in only one of the modern pages, so they are not narrated as common fact. No shared day is printed. The action in common is the ruse, the assault, and a Syracusan success in 480 BC.',
-      consequence: 'The aftermath is a change in the balance of the island, not a change of dynasty overseas. Predominance is timed, in one account, at about seven decades, with a shrine whose foundations still mark the ground. The parallel account times a withdrawal at seventy years and credits public building to the plunder. A legend that the Sicilian success fell on the same day as Thermopylae or Salamis is carried by the shorter page alone. Setting that legend aside, both pages leave a victorious Syracuse and a monument raised because of this field.',
+      cause: "This was a western Greek war that later authors yoked to the Persian invasion of the old mainland. Gelon and Theron were tyrants securing a hegemonic partnership, not a league of free cities voting a levy. Carthage’s motive was the restoration of Terillus, so the quarrel began as a dynastic eviction. That is the exile politics of Sicilian strongmen, closer to their own age than to a fable of continents. The siege happened because the walls still answered to Acragas when the Punic navy came east along the coast.",
+      what: "The camp ruse is the tactical heart, and the two classical writers do not stage it alike. Diodorus of Sicily stresses mistaken identity: help thought to be Selinuntine was already the Syracusan relief inside the lines. Herodotus of Halicarnassus spends his care on the combat there, including the general’s death. Diodorus’s three hundred thousand Carthaginians are a set-piece figure. A modern estimate near fifty thousand, of a kind with the fifty thousand infantry and five thousand horse he allows the Greeks, is a host one can imagine fed and ferried. Words such as minimal Greek loss and heavy Punic loss are victory rhetoric, not a burial count.",
+      consequence: "Memory did extra work. A later legend placed the triumph on the very day of Thermopylae or of Salamis, binding Sicily’s deliverance to the salvation of old Greece. The synchronism is legend, not a shared despatch. What the ground still shows is the commemorative temple, footings in place and sculpture removed to Palermo, with the cathedral-temple of Athena and the Hera shrine at Acragas as a wider landscape of thanks. Politically the fight founded a hegemony of about seventy years, not a moment’s relief.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Himera_(480_BC)', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/battle/himera-480-bce/', publisher: 'Livius' },
-    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0084:book=11:chapter=20', publisher: 'Loeb Classical Library' },
-    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Palermo', publisher: '1911 Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Himera_(480_BC)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/battle/himera-480-bce/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "A coastal people wanted their former chief returned.",
+    what: "A neighbour king rushed in with his men. His side won the clash.",
+    consequence: "That winning place led the island for a long time. They built a holy house.",
+  },
 };
 
 export const allia387: EraEvent = {
@@ -1213,42 +1460,41 @@ export const allia387: EraEvent = {
   fronts: ['italy'],
   countries: ['Rome', 'Senones'],
   figures: ['brennus'],
-  note: 'One page dates the defeat to about 387 BC and calls 390 BC the traditional year. The other prints 387 or 386 BCE, and adds 390 on the Varronian chronology. The year used here is 387 BC, which both pages include. The distance of eleven Roman miles, the flight to a neighbouring town, the geese on the Capitol, a seven-month siege, a ransom in gold, and 18 July are each one page’s detail. Troop numbers are not printed in both. The battle narrative and Livy both have the Senones come to Clusium and from there to Rome. Clusium is now Chiusi in that narrative and in the 1911 account of the town.',
+  note: "A probable year 387 BC, the traditional or Varronian 390, and a 387 or 386 pair all appear. The Allia brook north-east of Rome, a Senonian victory, the occupation of the city, and an unlucky day in the calendar are shared. Brennus, Quintus Sulpicius, the eleven miles, Livy’s missing auspices, the flight to Veii, the geese, seven months, a thousand pounds of gold and 18 July are each carried by only part of the tradition. Armstrong treats the troop totals as speculation.",
   mapNote:
     'The Senones came from Clusium, now Chiusi, and in 387 BC marched on Rome. A Roman army was routed at the Allia brook on that road, and the Gauls then occupied the city.',
   levels: {
     primary: {
-      cause: 'Brennus, chieftain of the Senones, brought a Gallic army against Rome in 387 BC.',
-      what: 'The armies met at the Allia, a brook near the city. The Romans were routed there.',
-      consequence: 'The Gauls then took Rome. The day of that defeat stayed an unlucky day in the Roman calendar.',
+      cause: "Gallic warriors, the Senones among them, came down toward Rome in the early fourth century BC, and the city sent an army out to stop them.",
+      what: "The fight was at the Allia, a small brook north-east of the city. The Roman line gave way almost as soon as the two sides met.",
+      consequence: "The Gauls occupied Rome. Romans afterwards treated the day of that defeat as an unlucky day and avoided public business on it.",
     },
     secondary: {
-      cause: 'The Senones were the Gallic people who came down the Tiber valley and met a Roman force outside the city. Their chieftain was Brennus. One page sets the meeting in about 387 BC and still records 390 as the traditional year. The other allows 387 or 386, and mentions 390 only on an older Roman count. The quarrel both describe is that Gallic advance and Rome’s attempt to stop it at a brook.',
-      what: 'Contact at the Allia was brief and the Romans were beaten. One page has the commanders draw a thin line and order a retreat almost as soon as the fighting started, with a flight that preferred a neighbouring town to the road home. The other states the rout and moves straight to the sack. No strength is printed in both, so none is given. The action they share is a Gallic victory on that brook in 387 BC.',
-      consequence: 'With the field lost, the city itself was taken. One page says the Gauls occupied it, adds a seven-month defence of the Capitol, sacred geese, and a ransom in gold, and calls 18 July the unlucky day of the Allia. The other says the Senones sacked Rome and that the dies Alliensis was an ill-omened day. The geese, the ransom, the month of siege, and the July date are one page’s extras. What both allow is a Gallic occupation of Rome and a day afterwards treated as unlucky.',
+      cause: "Brennus led the Senones, a Cisalpine people, into the Tiber country. Roman commanders, Quintus Sulpicius Longus named among them, drew the legions up where the Allia brook meets the Tiber, north-east of the city. They had chosen neither a camp nor a ditch, and they had not taken the auspices the city expected before a battle.",
+      what: "Gallic fighting, a sudden shock of noise and charge, unnerved men who had never faced it. The tribunes ordered a retreat almost at once. More fugitives made for Veii, across the river, than took the straight road home to their families. The brook itself was a minor stream. The panic made it famous.",
+      consequence: "With the field army gone, the occupiers entered a city that still lacked one continuous wall. They pressed the Capitol. Later memory said sacred geese woke the guard, that the hill held for seven months, and that the garrison bought its way out with a thousand pounds of gold. The day stayed closed to public business in the civic calendar for centuries.",
     },
     university: {
-      cause: 'The political setting is a Gallic war on the Tiber, not a quarrel inside the Latin towns. The Senones are the people named, and Brennus is the chieftain who directed them. Chronology is the point on which the pages can be laid side by side without pretending they print one numeral only. About 387 BC is the probable year in the longer battle narrative, which still notes a traditional 390. The shorter battle narrative offers 387 or 386, with 390 reserved for the Varronian scheme. Those alternatives are real, and the year kept for the event is the one both pages include. The cause that remains is a Senonian advance on Rome under Brennus.',
-      what: 'The engagement itself is told as a collapse rather than as a long struggle. A brook north-east of the city, meeting the Tiber in the longer account, is the ground. One telling has the officers extend a weak centre and order a retreat at the first shock, and it dwells on a camp never dug and on auspices never taken. The other states the rout without that ritual failure. Flight toward another city, and the distance of eleven Roman miles, are each a single page. Nothing in either text names one village as the field. The shared course is the rout of a Roman army at the Allia.',
-      consequence: 'Occupation of the capital is the sequel both pages require. The shorter narrative has the Gauls inside the city after the withdrawal, then a famous defence of one hill and a purchase of safety. The longer narrative has a sack by the Senones and a later taboo on the anniversary. Between a purchase of safety and a taboo, the common residue is smaller: the victors held Rome, and Romans afterwards treated the day as unlucky. Later arguments about how complete the destruction was, and about whether the memory was continuous, belong to the longer page alone and are not part of this consequence.',
+      cause: "Chronology is the first scholarly problem. A probable 387 sits beside the traditional 390 and the Varronian 390, while another reckoning allows 386. Choosing 387 keeps a year both systems can utter, and it leaves 18 July, the later dies Alliensis, as a ritual date rather than a secure Julian day. A second problem is the army’s purpose. The patriotic story is a tribal invasion under Brennus, with Boii and Insubres sometimes added. Jona Lendering’s reading, following the Greek connection, makes the column mercenaries of Dionysius I of Syracuse, marching the Tiber valley because a Sicilian tyrant was hiring Celts.",
+      what: "Livy, Ab Urbe Condita 5.38, is quoted for the tactical collapse: no camp, no entrenchment to retire into, and an order of battle formed without favourable auspices. Terror, not a long spear-fight, did the work, and a greater part of the fugitives preferred Veii to Rome. Veii was no longer the hostile city of an earlier century. It was a town Rome had already taken, and it had a wall. Armstrong’s caution on numbers belongs here. Ancient head-counts from about 15,000 or 24,000 up to 40,000, in Plutarch, Dionysius of Halicarnassus and Diodorus, are flagged as speculation and almost certainly far too high.",
+      consequence: "Lendering’s judgment is that the disaster was less complete than later Roman historians required for their morality. The occupation, the goose story on the Capitol, the seven-month siege and the ransom of a thousand pounds of gold became exempla. They taught that neglected ritual and missing fieldworks invite barbarian humiliation, and that gold can buy back a citadel. The dies religiosus on which public and ritual acts were avoided preserved the shame long after the military lesson had been absorbed into the Servian wall and a harder army.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Allia', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/battle/allia/', publisher: 'Livius' },
     {
-      url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0026:book=5:chapter=35',
-      publisher: 'Perseus Digital Library',
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Allia",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0026:book=5:chapter=37',
-      publisher: 'Perseus Digital Library',
-    },
-    {
-      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Chiusi',
-      publisher: '1911 Encyclopaedia Britannica',
+      url: "https://www.livius.org/articles/battle/allia/",
+      publisher: "Livius.org",
     },
   ],
+  story: {
+    cause: "A tribal chief led northern warriors towards the famous capital.",
+    what: "They crushed the defenders beside a small stream.",
+    consequence: "The warriors entered the capital. People remembered that loss as a cursed date.",
+  },
 };
 
 export const lade494: EraEvent = {
@@ -1260,30 +1506,41 @@ export const lade494: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Ionia', 'Persia'],
   figures: [],
-  note: 'Both pages date the battle to 494 BC. The shorter page alone prints 20 October, calls Miletus the largest Greek city of Asia Minor, and says the island of Lade has been joined to the mainland by the river Meander. The longer page alone names the contingents that fled or stood, and the killing and enslavement after the city fell. No ship total is printed in both.',
+  note: "Herodotus places the fleets off Lade in 494 BC, with a Samian defection breaking a line he lists from Miletus to Samos, and with 353 ships against 600. Those strengths, and losses of 246 and 57, are his alone. The Persian victory is also dated 20 October 494. Lade, once northwest of Miletus, was later joined to the land by the Meander. Datis as admiral is only a suggestion.",
   mapNote:
     'Miletus, the city the Persians captured after defeating the Ionian fleet off the island of Lade in 494 BC. The island is not a separate town beside the city, so the mark sits on Miletus.',
   levels: {
     primary: {
-      cause: 'In 494 BC Persia moved to crush the Ionian revolt, and the rebel cities put a fleet between the attackers and Miletus.',
-      what: 'The fleets met off the island of Lade, beside that city. The Persians defeated the Ionians.',
-      consequence: 'Miletus was taken soon afterwards, and the revolt was at an end.',
+      cause: "In 494 BC Persia set out to crush the Ionian revolt and aimed straight at Miletus, the rebellion’s heart on the Asian shore.",
+      what: "The Ionian cities put their warships off the island of Lade to keep the attackers from the harbour. Persia won the fight at sea.",
+      consequence: "Once the sea was lost, Miletus could not be supplied. The city fell soon afterwards, and the revolt collapsed.",
     },
     secondary: {
-      cause: 'Miletus stood at the centre of the Ionian rising against Persia. By 494 BC a Persian fleet and army had turned toward it. A small island just off the shore controlled the approach, and the rebel squadrons gathered there. One page calls that city the greatest in Asia Minor and stresses the island’s command of the sea lane. The other dates the choice to defend the town by water. The cause they share is a Persian bid for Miletus and an Ionian fleet assembled to stop it.',
-      what: 'The battle was a fight between those fleets off Lade. The Persians won. One page gives 20 October and describes how the loss of the sea left the coastal towns without supply. The other describes contingents that gave way, a hard stand by one squadron, and a collapse of the line. The day and the squadron names are not in both, so they stay out of the common telling. No total of ships is shared. The action both pages record is a Persian naval victory off Lade in 494 BC.',
-      consequence: 'The city the island had covered was then captured. One page says the capture followed not much later, once the Ionians could no longer supply their towns. The other says the revolt was effectively over, that Miletus was invested until it fell, and that the men were killed and the women and children were enslaved. The fate of the inhabitants is that page’s own report. What both support is the fall of Miletus after the defeat and the end of the Ionian revolt.',
+      cause: "By that year the Persian army and navy had recovered and steered for the rebel centre. The Ionian allies chose to meet them afloat and left the walls to the Milesians. Their squadrons gathered at Lade, then a real island northwest of the town. Whoever held that anchorage could starve the largest Greek city of Asia Minor.",
+      what: "Unsure of a head-on win, the attackers tried to peel contingents out of the Greek line. The bribe failed at first. When the fleets closed, the Samians took the offer and sailed clear. Herodotus sets the allied order from east to west as Miletus, Priene, Myus, Teos, Chios, Erythrae, Phocaea, Lesbos, and Samos. That gap collapsed the formation. Dionysius of Phocaea had tried to drill the crews. Discipline did not survive the first desertion.",
+      consequence: "The defeat is dated 20 October 494. Without command of the water, grain and help could not reach the shore cities. Miletus was captured not much later, and the rising was over. The island has since ceased to be an island: silt from the Meander joined it to the plain, leaving only low hills where the triremes lay.",
     },
     university: {
-      cause: 'The naval action belongs to the last season of a revolt that had begun when the Greek cities of Asia Minor rejected the rulers Persia had set over them. Miletus, called in one geographical sketch the greatest of those cities, was the place the counter-attack had to reach. In 494 BC Persian forces made for it, and the island lying to the north-west, or simply off the coast in the other telling, became the anchorage of the defending fleet. The two descriptions of where the island sat are compatible, and both make it the key to the city. Aristagoras, the earlier Milesian leader, and the opening raids on Sardis are the longer revolt narrative’s own prologue. The cause kept here is Persia’s move on Miletus and the Ionian decision to meet that move at sea.',
-      what: 'Once the squadrons were in contact, the result was a Persian victory. The geographical sketch prints 20 October and treats the loss as the moment the rebels ceased to command the water. The battle narrative spends its length on defections, on one contingent that stood, and on the flight of the rest. Those details of who broke and who remained are not repeated on the other page, and a calendar day printed once is not narrated. Ship counts, where they appear, are likewise single. The shared course is short and exact: off Lade, in 494 BC, the Persian fleet beat the Ionian fleet.',
-      consequence: 'Capture of the city is the necessary sequel, and the two pages order it the same way, after the battle and not before. One says the town was taken not much later. The other says the walls were mined and every device used until the place was utterly captured, with a killing and an enslavement that the geographical sketch does not repeat. A further Persian war against Athens and Eretria is the battle narrative’s own horizon. Setting that later invasion aside, both pages end this revolt at Miletus, taken because the fleet off Lade had already been lost.',
+      cause: "The Ionian Revolt asked whether a string of coastal poleis could keep one navy together under imperial pressure. Herodotus, almost the only continuous narrator, builds Lade as a failure of alliance discipline rather than as a textbook of ramming. He has Persian agents work along the line because a straight fight looked uncertain. A Median veteran, Datis, may have been the admiral. Records from the empire only suggest that Darius sent him toward Ionia near this time, so the name is a probability, not a sealed commission.",
+      what: "Tactically the day turned on defection. The Samian exit opened a hole the remaining squadrons could not refill, however stubbornly Chios and others stayed. Arithmetic needs the same caution. His 353 hulls against 600, and his dead ships of 246 against 57, are repeated because he is the source, not because a Persian quartermaster confirms them. Fleets of that size would have been a vast logistic feat. The totals may be schematic, shaped to show Phoenician eagerness and Greek collapse. Cypriot ships, only lately subdued after their own revolt, fill out his imperial list.",
+      consequence: "The strategic point is the one the campaign and the changing coastline both support. After the October fight the rebels no longer ruled the sea, so Miletus could be taken and the revolt’s epicentre put out. Geography has added a second loss: the Meander buried the battle’s island, and the landmark is now inland ground. Later Greek politics learned, or failed to learn, that a league fleet dies when one city sails home. The harbour where the allies mustered is no longer water.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lade', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/battle/lade-494-bce/', publisher: 'Livius' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Lade",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/battle/lade-494-bce/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "Sea folk rose up against a great empire.",
+    what: "Boats fought near a tiny isle. The empire’s sailors won.",
+    consequence: "The nearby harbour town fell. The rising stopped.",
+  },
 };
 
 export const epaminondas: EraFigure = {
@@ -1357,7 +1614,14 @@ const mantinea362March: EraLine = {
     { name: 'Tegea', lat: 37.4645599, lng: 22.4285865 },
     { name: 'Mantinea', lat: 37.6268282, lng: 22.3996190 },
   ],
-  sources: mantinea362.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Mantinea_(362_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/epaminondas/', publisher: 'Livius' },
+    {
+      url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0206:book=7:chapter=5',
+      publisher: 'Loeb Classical Library',
+    },
+  ],
 };
 
 export const veii396: EraEvent = {
@@ -1393,6 +1657,11 @@ export const veii396: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Veii', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/place/veii/', publisher: 'Livius' },
   ],
+  story: {
+    cause: "Proud Etruscan Veii stood against Rome for generations. Camillus marched his legions there in 396 BC.",
+    what: "Roman troops surrounded the walls and carved an underground passage. Soldiers crept inside and seized the town.",
+    consequence: "Eliminating this close neighbour boosted Roman strength. Rome grew far more dominant after 396 BC.",
+  },
 };
 
 export const marcusFuriusCamillus: EraFigure = {
@@ -1459,6 +1728,11 @@ export const sphacteria425: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Sphacteria', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/battle/sphacteria/', publisher: 'Livius' },
   ],
+  story: {
+    cause: "Athenian troops controlled the coast by Pylos bay. Spartan warriors sat marooned on rocky Sphacteria.",
+    what: "Demosthenes and Cleon landed fighters there in 425 BC. Outmatched, the isolated Spartans laid down their weapons.",
+    consequence: "Athenians captured 292 enemy troops, including 120 Spartans. Fear for these hostages kept Sparta out of Attica.",
+  },
 };
 
 export const demosthenesGeneral: EraFigure = {
@@ -1523,6 +1797,11 @@ export const eurymedon466: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Eurymedon', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/battle/eurymedon/', publisher: 'Livius' },
   ],
+  story: {
+    cause: "Persian warships and troops massed beside Aspendos. They waited where the Eurymedon meets the sea.",
+    what: "Cimon smashed their boats in a fierce clash. His men stormed ashore and scattered the camp.",
+    consequence: "Cimon claimed twin victories by the river. Persia suffered defeat both afloat and ashore.",
+  },
 };
 
 export const cimon: EraFigure = {
@@ -1589,6 +1868,11 @@ export const mytilene427: EraEvent = {
     { url: 'https://www.livius.org/articles/person/cleon/', publisher: 'Livius' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Peloponnesian-War', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "Lesbos plotted a rebellion against Athenian rule. Athens acted in 428 BC to crush Mytilene’s uprising.",
+    what: "Citizens voted for Cleon’s harsh punishment in 427 BC. Next day, lawmakers reversed that deadly decree.",
+    consequence: "Just the ringleaders faced death. Ordinary residents survived, and their town stayed populated.",
+  },
 };
 
 export const diodotus: EraFigure = {
@@ -1654,6 +1938,11 @@ export const sybota433: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Sybota', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/battle/sybota-433-bce/', publisher: 'Livius' },
   ],
+  story: {
+    cause: "Corfu sought Athenian aid against Corinth in 433 BC. Ten Athenian vessels arrived with strict orders.",
+    what: "Rival navies clashed off Sybota. Athenian crews entered the battle once their friends began losing.",
+    consequence: "Corinth held an early edge. Twenty extra Athenian vessels arrived, so Corinth abandoned its landing.",
+  },
 };
 
 export const melos416: EraEvent = {
@@ -1688,6 +1977,11 @@ export const melos416: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Melos', publisher: 'Wikipedia' },
     { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Thuc.+5.116', publisher: 'Perseus Digital Library' },
   ],
+  story: {
+    cause: "Athenian forces surrounded Melos under a tight blockade. Trapped defenders could not break free.",
+    what: "Philocrates arrived with reinforcements, forcing Melos to surrender. Athenians executed the men and enslaved everyone else.",
+    consequence: "Five hundred settlers from Athens soon moved onto Melos. They took over the conquered island.",
+  },
 };
 
 export const philocratesMelos: EraFigure = {
@@ -2230,7 +2524,10 @@ const chaeronea338Place: EraLine = {
   mover: 'Macedon',
   summary: 'In August 338 BCE Philip II of Macedon broke the army of Athens and Thebes near Chaeronea, on the road that ran from Thermopylae to Thebes.',
   waypoints: [{ name: 'Chaeronea', lat: 38.5298573, lng: 22.8508080 }],
-  sources: chaeronea338.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Chaeronea_(338_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/chaeronea-338-bce/', publisher: 'Livius' },
+  ],
 };
 
 export const ANTIQUITY_600_300_FIGURES: EraFigure[] = [
@@ -2314,7 +2611,11 @@ const cunaxa401Place: EraLine = {
     { name: 'Sardis', lat: 38.4884501, lng: 28.0401682 },
     { name: 'Cunaxa', lat: 33.325, lng: 44.08 },
   ],
-  sources: cunaxa401.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cunaxa', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Cyrus_the_Younger', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Cunaxa', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 const aegospotami405Place: EraLine = {
@@ -2327,7 +2628,10 @@ const aegospotami405Place: EraLine = {
   summary:
     'In 405 BC the Spartan fleet under Lysander surprised the Athenian navy at anchor off Aegospotami in the Hellespont and destroyed it.',
   waypoints: [{ name: 'Aegospotami', lat: 40.25, lng: 26.55 }],
-  sources: aegospotami405.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Aegospotami', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Aegospotami', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 const nemea394Place: EraLine = {
@@ -2340,7 +2644,13 @@ const nemea394Place: EraLine = {
   summary:
     'In 394 BC the four-city league met the Spartan army on the dry bed of the Nemea River in Corinthian territory and lost the field.',
   waypoints: [{ name: 'Nemea', lat: 37.8089, lng: 22.7103 }],
-  sources: nemea394.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nemea', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Nemea',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 
@@ -2357,7 +2667,12 @@ const himera480March: EraLine = {
     { name: 'Palermo', lat: 38.1112268, lng: 13.3524434 },
     { name: 'Himera', lat: 37.9681844, lng: 13.8214149 },
   ],
-  sources: himera480.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Himera_(480_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/himera-480-bce/', publisher: 'Livius' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0084:book=11:chapter=20', publisher: 'Loeb Classical Library' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Palermo', publisher: '1911 Encyclopaedia Britannica' },
+  ],
 };
 
 const allia387March: EraLine = {
@@ -2374,7 +2689,22 @@ const allia387March: EraLine = {
     { name: 'Chiusi', lat: 43.0165150, lng: 11.9477359 },
     { name: 'Rome', lat: 41.8933203, lng: 12.4829321 },
   ],
-  sources: allia387.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Allia', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/allia/', publisher: 'Livius' },
+    {
+      url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0026:book=5:chapter=35',
+      publisher: 'Perseus Digital Library',
+    },
+    {
+      url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0026:book=5:chapter=37',
+      publisher: 'Perseus Digital Library',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Chiusi',
+      publisher: '1911 Encyclopaedia Britannica',
+    },
+  ],
 };
 
 const lade494Place: EraLine = {
@@ -2386,7 +2716,10 @@ const lade494Place: EraLine = {
   mover: 'Persia',
   summary: 'In 494 BC a Persian fleet defeated the Ionian Greeks off Lade, and Miletus was taken soon afterwards.',
   waypoints: [{ name: 'Miletus', lat: 37.5318313, lng: 27.2798246 }],
-  sources: lade494.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lade', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/lade-494-bce/', publisher: 'Livius' },
+  ],
 };
 
 

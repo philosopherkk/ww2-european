@@ -17,34 +17,43 @@ export const sekigahara1600: EraEvent = {
     "tokugawa_ieyasu",
     "ishida_mitsunari"
   ],
-  "note": "One account dates Hideyoshi’s death to 18 August 1598, gives the heir’s age as five, and says Ieyasu received the title of shogun in 1603. The other does not print that day, that age, or that ceremony. Both print 21 October 1600 and a total of 160,000 men. The battle narrative also prints other strength figures that the life of Ieyasu does not.",
+  "note": "Nippon.com dates the Battle of Sekigahara to 21 October 1600, names Tokugawa Ieyasu and Ishida Mitsunari, and links the eastern victory to the Tokugawa shogunate of more than 250 years. It says detailed letters and diaries of the fighting are lacking, and it follows Sekigahara shimatsuki of 1656 by Hayashi Razan and Hayashi Gahō, drawn from Sakai Tadakatsu. The battle article quotes Ieyasu’s letter to Date Masamune, dated 21 October 1600, on the timing of the Eastern Army victory. The letter and the later compilation agree on the day and the winner. They do not agree on how full a record of the combat survives.",
   "levels": {
-    "primary": {
-      "cause": "After Hideyoshi’s death, Tokugawa Ieyasu fought a Toyotomi coalition led by Ishida Mitsunari.",
-      "what": "On 21 October 1600 Tokugawa Ieyasu’s army defeated Mitsunari’s coalition at Sekigahara.",
-      "consequence": "That Tokugawa victory is where both accounts begin Tokugawa rule in Japan, which they carry to 1868."
+    primary: {
+      cause: "After Toyotomi Hideyoshi’s death, Tokugawa Ieyasu and a coalition led by Ishida Mitsunari each claimed the lead of Japan.",
+      what: "On 21 October 1600 Ieyasu’s eastern army defeated Mitsunari’s western army at Sekigahara.",
+      consequence: "That victory made Ieyasu the effective ruler, and the Tokugawa shogunate that followed lasted more than 250 years.",
     },
-    "secondary": {
-      "cause": "Hideyoshi’s death left his young son as the named heir, and the great lords then contested real power. Ieyasu, the strongest of those lords in one telling, built alliances against a western coalition. Mitsunari led that coalition for the Toyotomi house. One account calls the quarrel a campaign from the regency to the field. The other sets it at the end of a long civil war, which it names the Sengoku period. The cause both support is the struggle for authority after Hideyoshi.",
-      "what": "On 21 October 1600 the armies fought at Sekigahara. Both records give a Tokugawa victory, and both print a host of 160,000 men. One calls the action the biggest battle in Japanese history, and perhaps the most important. The other says it is often regarded as the most important battle in that history. One adds that several commanders left Mitsunari’s side before or during the day. The other says Ieyasu already expected some clans to abandon the western side. The shared course is the dated defeat of Mitsunari’s coalition.",
-      "consequence": "Mitsunari’s coalition was beaten, and Ieyasu’s side held the field. From that success both accounts date the Tokugawa shogunate. One says it ruled Japan until 1868. The other says it ran from the battle in 1600 until the Meiji Restoration in that same year, and that Ieyasu was then the effective ruler of the country. Later titles and a retired life are told on one side only. The result kept here is the victory, and the rule that both carry through 1868."
+    secondary: {
+      cause: "Hideyoshi left a boy, Hideyori, and Ieyasu used the years after 1598 to gather daimyo who would follow him. In the summer of 1600 he marched toward the Uesugi, then turned back when Mitsunari raised the west. The western lords presented themselves as loyal to the Toyotomi house and called Ieyasu a rebel.",
+      what: "Mitsunari left Ogaki Castle in heavy rain on the night of 20 October and drew up at Sekigahara. Ieyasu’s eastern army met him there the next morning. Men who changed sides during the fighting mattered as much as those who stood from the first shot. The eastern army carried the field.",
+      consequence: "Mitsunari’s coalition was broken, and Ieyasu could redistribute lands to the lords who had served him. He did not yet extinguish every western house, but no rival army remained that could dispute the plain. The battle is the usual starting point of Tokugawa government, which ran on until the Meiji Restoration in 1868.",
     },
-    "university": {
-      "cause": "The battle sits after Toyotomi Hideyoshi’s death, when a child of his house was still the named heir and the powerful lords were no longer held in one camp. Ieyasu prepared a following of his own. Mitsunari stood at the head of the coalition that remained loyal to the Toyotomi interest. One narrative follows that quarrel as a distinct campaign and presents Ieyasu as the strongest man among the regents. The other narrative places the same quarrel at the close of the Sengoku period, after the troubled last years of Hideyoshi. A calendar day for the death, and the child’s exact age, appear in a single narrative and stay outside this cause. What the two narratives share is the political break itself: Ieyasu against Mitsunari’s Toyotomi coalition, brought to a decision at Sekigahara.",
-      "what": "Both narratives date the fighting to 21 October 1600 and call the place Sekigahara. Both print 160,000 men on the field, and both end the day with a Tokugawa victory over Mitsunari. One narrative adds that the battle began at dawn, calls it perhaps the most important in Japanese history, and says Ieyasu already looked for clans that would leave the western side. The other says several commanders defected before or during the action, and that the battle is often regarded as the most important in Japanese history. The dawn hour, and the personal names of the men who changed sides, are not printed in both, so they are not stated as common fact. The course that remains is a single day’s fight, on that date, with that printed host, and a victory for Ieyasu.",
-      "consequence": "The defeat of Mitsunari is treated in both narratives as the opening of Tokugawa rule in Japan. One carries that rule forward and stops at 1868. The other runs it from Sekigahara in 1600 to the Meiji Restoration in 1868, and says Ieyasu was at once the effective ruler, receiving the shogun’s title only in a later year that the battle narrative does not set out as a ceremony. Captures and executions in the days after the fight are likewise told in one narrative. Those sequels are not required for the result. The consequence both narratives support is the victory at Sekigahara and a Tokugawa predominance that each of them carries through to 1868."
-    }
+    university: {
+      cause: "The political quarrel was a succession crisis inside the Toyotomi settlement, not a foreign war. Hideyoshi’s death left Hideyori a child, and the Five Elders and Five Commissioners could not hold a balance once Ieyasu moved. Mitsunari’s impeachment of Ieyasu tried to turn loyalty to the boy into a casus belli. Modern narrative still depends on which later compilation a historian trusts for the weeks before the armies met.",
+      what: "Ieyasu’s own letter to Date Masamune, written on the battle day in the Keicho calendar, announces an Eastern Army victory and has been used to time the fight at about two hours. A careful modern account instead warns that no detailed letters or diaries describe the combat itself, and it follows Sekigahara shimatsuki, composed in 1656 by the Confucian scholars Hayashi Razan and Hayashi Gaho from what Sakai Tadakatsu of Obama remembered as a youth. The date and the eastern victory are common to the letter and that later book. The hour-by-hour array is not.",
+      consequence: "Sekigahara decided who would distribute fiefs, which is why it is treated as the founding shock of the Tokugawa bakufu even though Ieyasu took the title of shogun only in 1603. Lords who had hesitated were marked for the next generation of domain politics. The western remnant around Hideyori in Osaka was left for a later crisis. In that sense the battle closed the Sengoku struggle for national leadership and opened a long peace whose institutions outlasted every man who fought there.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Sekigahara",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Sekigahara",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Tokugawa_Ieyasu",
-      "publisher": "New World Encyclopedia"
-    }
-  ]
+      url: "https://www.nippon.com/en/articles/-/12684",
+      publisher: "Nippon.com",
+    },
+    {
+      url: "https://www.nippon.com/en/articles/-/12684",
+      publisher: "Nippon.com",
+    },
+  ],
+  story: {
+    cause: "Two great lords gathered armies after Hideyoshi died.",
+    what: "On 21 October 1600 they fought at Sekigahara.",
+    consequence: "Ieyasu won, and his house went on to rule Japan.",
+  },
 };
 
 export const tokugawaIeyasu: EraFigure = {
@@ -88,38 +97,39 @@ export const panipat1526: EraEvent = {
     "babur",
     "ibrahim_lodi"
   ],
-  "note": "One account says Ibrahim advanced with 100,000 soldiers and one hundred elephants. The other prints about 50,000 to 70,000 men, with 1,000 elephants, and says 20,000 of his men were killed. Those totals are not shared. Both give 21 April 1526, Ibrahim’s death, and Babur’s victory. One account places the field in present-day Haryana. The other does not print that name.",
+  "note": "Encyclopaedia Britannica dates the meeting at Panipat to 21 April 1526, about fifty miles north of Delhi, and says Ibrahim was killed. It estimates Babur at no more than 12,000 and reports a claim of 100,000 men and 100 elephants for Ibrahim. The battle article gives the same day, calls Ibrahim sultan of Delhi, and prints about 50,000 to 70,000 men, 1,000 elephants, and 20,000 killed. Those enemy totals are not shared, so none is stated as fact. Britannica adds that Babur reached Delhi three days later and Agra on 4 May.",
   "levels": {
-    "primary": {
-      "cause": "Babur led an army into India against Ibrahim Lodi, the sultan of Delhi.",
-      "what": "On 21 April 1526 Babur defeated and killed Ibrahim at the First Battle of Panipat.",
-      "consequence": "The victory began Mughal rule in India, which both accounts attach to Babur and to 1526."
+    primary: {
+      cause: "Babur, ruler of Kabul, invaded north India against Ibrahim Lodi, the sultan of Delhi.",
+      what: "On 21 April 1526 he met Ibrahim at Panipat, used cannon, and killed him on the field.",
+      consequence: "Delhi fell to Babur, and the victory founded Mughal power in India.",
     },
-    "secondary": {
-      "cause": "Babur came into India against Ibrahim Lodi, sultan of Delhi, whose rule one account says was already detested by some of his own nobles. The other account says Babur had been invited in to defeat that sultan. Those invitations and hatreds are not the same story. What both give as the cause is Babur’s advance against Ibrahim, and the decision to fight him at Panipat rather than to remain outside his sultanate.",
-      "what": "The First Battle of Panipat was fought on 21 April 1526. Babur’s army defeated Ibrahim’s, and Ibrahim was killed. One account says the sultan was slain and his army routed, after which Babur took possession of a further city. The other says Babur’s men used gunpowder firearms and cannon, and calls the day one of the earliest Indian battles fought with such arms. A claim that the guns were the first in India is a third wording, not a second copy of that sentence. The shared action is the dated defeat and the death of Ibrahim.",
-      "consequence": "Babur’s success at Panipat is the start of Mughal rule in India in both accounts. One says that in 1526 he founded the Mughal empire and dynasty, and that a later ruler turned the kingdom into something larger. The other says the victory initiated a new phase of his establishment of that empire in the heart of the subcontinent, and looks ahead to further battles. Those later campaigns are not the result recorded here. The consequence both support is Mughal rule begun by Babur’s victory in 1526."
+    secondary: {
+      cause: "Babur had raided the Punjab from 1519 and set out in November 1525 for a full campaign. Ibrahim’s nobles were divided, and the Delhi sultanate’s huge host still fought in an older style, with elephants and a packed line.",
+      what: "At Panipat, about fifty miles north of Delhi, on 21 April 1526, Babur’s smaller veteran force used Ottoman-style guns and wheeling cavalry. Ibrahim was killed on the field. Babur then occupied Delhi and, within a few days, Agra.",
+      consequence: "Lodi rule collapsed, and the Delhi sultanate passed to the new Mughal dynasty. Babur still had to fight Rana Sanga of Mewar at Khanua in 1527 before that dynasty was secure in the north.",
     },
-    "university": {
-      "cause": "Ibrahim Lodi ruled in Delhi when Babur brought an army against him. One narrative says Ibrahim was detested and that Afghan nobles asked Babur for help. The other says a Lodi kinsman invited Babur in to defeat the sultan. The names of those go-betweens, and the temper of the Delhi court, are therefore not told once. Both narratives still open the campaign in the same way: Babur is the invader, Ibrahim is the sultan of Delhi, and the quarrel is settled by a battle at Panipat. No strength is given here, because the two narratives do not print the same numbers for Ibrahim’s host or for his elephants. The cause is the armed challenge to the Delhi sultan, not the size of either camp.",
-      "what": "On 21 April 1526 the armies met at Panipat. Babur defeated Ibrahim, and Ibrahim was killed on the field. One narrative says the sultan was slain, the army routed, and Babur soon in possession of another city. The other says the winning side used gunpowder firearms and cannon, and ranks the day among the earliest battles of that kind on the Indian subcontinent. A further narrative, of the same publisher as the life, says gunpowder was used then for the first time in India. That superlative is sharper than “one of the earliest,” so it is not adopted as the common wording. City names that follow the battle in only one narrative are likewise left aside. The action both battle narratives describe is the defeat and death of Ibrahim at Panipat on that day.",
-      "consequence": "Both narratives make the victory the beginning of Mughal power in India. The life says Babur founded the Mughal empire and dynasty in 1526, while allowing that a successor made it a wider dominion. The battle narrative says the day gained him new lands and opened a new phase of that empire in the subcontinent, then points on to later fights that are not part of Panipat. A third page dates the empire from this defeat of the last Lodi sultan. The result stated here does not depend on those later wars or on that wider growth. It is Babur’s victory at Panipat, the death of Ibrahim, and the Mughal rule that both narratives date from 1526."
-    }
+    university: {
+      cause: "Babur’s own memoir, the Baburnama, is the spine of the campaign. It records the November 1525 departure, a force of no more than 12,000 seasoned followers, and artillery learned from the Ottoman Turks. The political opening was Dawlat Khan Lodi’s quarrel with Ibrahim and the weakness of the last Lodi sultan, not a blank invasion of a united India.",
+      what: "The First Battle of Panipat, on 21 April 1526, was decided by guns and cavalry tactics against a larger, disunited enemy. Ibrahim’s strength is disputed. A claim of 100,000 men and 100 elephants stands beside an estimate of 50,000 to 70,000 men and 1,000 elephants, with 20,000 killed. Those enemy totals are not used as fact.",
+      consequence: "Babur occupied Delhi and Agra within a fortnight and laid out a garden by the Yamuna, the Ram Bagh. The Indian section of the Baburnama treats Panipat as the collapse of Lodi rule and the start of Mughal power, then records the defeat of Rana Sanga at Khanua in 1527. The Timurid adventurer from Fergana had become an Indian sovereign, and his son Humayun inherited that claim in 1530.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Babur",
-      "publisher": "New World Encyclopedia"
+      url: "https://web.archive.org/web/20261206212513id_/https://www.britannica.com/biography/Babur",
+      publisher: "Encyclopaedia Britannica",
     },
-    {
-      "url": "https://www.newworldencyclopedia.org/entry/Mughal_Empire",
-      "publisher": "New World Encyclopedia"
-    }
-  ]
+  ],
+  story: {
+    cause: "Babur led his army against Ibrahim, sultan of Delhi.",
+    what: "On 21 April 1526 he defeated Ibrahim at Panipat.",
+    consequence: "Ibrahim died, and Mughal rule began in north India.",
+  },
 };
 
 export const babur: EraFigure = {
@@ -164,34 +174,43 @@ export const tondibi1591: EraEvent = {
     "askia_ishaq_ii",
     "ahmad_al_mansur"
   ],
-  "note": "One account dates the battle 13 March 1591 and calls Judar a Spanish eunuch. The other dates the year 1591 and does not print the day or that word. Both say he was Spanish-born and taken captive young. One account dates a Songhai succession crisis to 1586. Troop estimates that do not match are left out of the narrative.",
+  "note": "Encyclopaedia Britannica says Moroccan forces with firearms routed Songhai under Askia Ishaq II at Tondibi, then at Timbuktu and Gao, and it ends his reign in 1591. World History Encyclopedia dates Ahmad al-Mansur’s musket-armed invasion to 1590–91 and the absorption of the empire, including Timbuktu, to about 1591, without the name Tondibi. The battle article dates the fight to 13 March 1591 and calls the Moroccan commander Judar Pasha. That day and that name are not in the other two accounts, so the card carries the year.",
   "levels": {
-    "primary": {
-      "cause": "Sultan Ahmad al-Mansur of Morocco sent Judar Pasha against the Songhai empire.",
-      "what": "In 1591 Judar’s army defeated Askia Ishaq II at the Battle of Tondibi.",
-      "consequence": "Songhai was broken as a regional power, and Moroccan forces went on to Gao, Timbuktu, and Djenné."
+    primary: {
+      cause: "Sultan Ahmad al-Mansur of Morocco sent an army armed with muskets against the Songhai empire on the Niger.",
+      what: "In 1591 that army routed Askia Ishaq II at Tondibi, near Gao.",
+      consequence: "Songhai collapsed as a great power, and Moroccan forces held Gao and Timbuktu.",
     },
-    "secondary": {
-      "cause": "Ahmad al-Mansur, sultan of Morocco, sent an army across the Sahara under Judar Pasha to attack Songhai. One account says he was looking for new resources and believed the empire’s wealth came from gold mines, against the advice of counsellors. The other speaks of economic motives and of a civil war over the succession that had already weakened the Songhai government. The gold, and a year for that civil war, are not in both. The shared cause is al-Mansur’s decision to invade, and Judar’s march toward a weakened Songhai.",
-      "what": "In 1591 Askia Ishaq II met Judar at Tondibi. The Moroccan army defeated the Songhai army, though the defenders were the more numerous. One account credits the rout to Moroccan gunpowder weapons. The other says many of Judar’s infantry carried arquebuses, and calls the fight the decisive confrontation of the invasion. A day within 1591 is printed in only one account, so the year is the date given here. The course both support is Judar’s victory over Ishaq at Tondibi.",
-      "consequence": "The defeat brought Songhai down as a regional power. Both accounts say Judar’s men took Gao and looted Timbuktu and Djenné. One says the three cities were sacked and that Songhai was destroyed as a power in the region. The other says the looting of those cities ended Songhai as an effective force, and that Morocco could not hold the vast country it had struck. Later splinter kingdoms are described in both, in different words. The result kept here is the loss at Tondibi and the fall of Songhai’s regional power."
+    secondary: {
+      cause: "Songhai had been weakened by succession quarrels after the 1580s. Al-Mansur, victor of the 1578 war with Portugal, wanted the gold and salt of the Sudan. He sent a small force of musketeers across the Sahara in 1590–91.",
+      what: "On the approach to Gao the armies met at Tondibi in 1591. Judar Pasha led the Moroccan musketeers against Askia Ishaq II. Firearms routed the Songhai host there, and the same advance then took Timbuktu and Gao. Spears and arrows could not answer the guns.",
+      consequence: "The economic centres stayed in Moroccan hands. Guerrilla resistance by Songhai herders did not restore the empire. Timbuktu was absorbed into the Moroccan realm, and the great Niger state ceased to be the dominant power of West Africa.",
     },
-    "university": {
-      "cause": "Morocco, under Sultan Ahmad al-Mansur, chose to invade Songhai and gave the army to Judar Pasha. One narrative stresses a search for revenue, a mistaken belief that Songhai gold mines fed the Saharan trade, and advisers who called a war on another Muslim ruler unlawful. The other narrative stresses economic motives together with a succession struggle that had already weakened the central Songhai government. The mines, the religious objection, and a year for the succession crisis are each from one narrative. Judar’s own origin, a Spaniard taken captive young, explains who held the command, and both narratives give it. The cause they share is al-Mansur’s invasion and the choice of Judar to lead it against a Songhai state already under strain.",
-      "what": "The Battle of Tondibi was fought in 1591. Askia Ishaq II commanded the Songhai host, and Judar Pasha commanded the Moroccans. The Songhai were more numerous and were still defeated. One narrative says Moroccan gunpowder weapons routed them. The other says a large part of the Moroccan infantry carried arquebuses, and it calls the battle the decisive confrontation of a sixteenth-century invasion by the Saadi dynasty. A day in March is printed beside the year in that second narrative only, so it is not used as the date. Salt mines destroyed on the march, and the names of subordinate officers, are likewise left out. The action both describe is Judar’s defeat of Ishaq at Tondibi in 1591.",
-      "consequence": "Both narratives treat Tondibi as the blow that ended Songhai’s standing as a regional power. Judar’s army reached Gao and looted Timbuktu and Djenné. One narrative says he sacked the three cities and that the empire was destroyed as a regional power, then adds that Morocco soon found the distance too great and let the country splinter. The other says the looting marked the end of Songhai as an effective force, and that Morocco likewise failed to keep firm control, so that smaller kingdoms took the place of the empire. A decade of further fighting is mentioned on one side only. The consequence stated here is the military collapse that followed Tondibi, and the failure of Moroccan rule to replace Songhai across that ground."
-    }
+    university: {
+      cause: "The invasion was the Saharan consequence of Alcácer Quibir. Ahmad al-Mansur, called al-Dhahabi, had treasure and a taste for the gold trade that Songhai taxed at Gao, Timbuktu, and Jenne. He had already raided the salt of Taghaza. Civil war since the death of Mohammad in 1528, and a split under Mohammad IV Bano from 1586, left a vast cavalry state open to a few thousand musketeers.",
+      what: "The clash is dated 13 March 1591 at Tankondibogho, near Tondibi, just north of Gao. Judar Pasha, a Spanish-born convert, commanded arquebusiers, light horse, and a handful of cannon against Askia Ishaq II, also called Issihak II, whose reign ends in that year. The places that fell were Tondibi, Timbuktu, and Gao. Strength estimates on the Songhai side run from the Tarikh al-fattash figures to 80,000, so no total is adopted. The point on which the accounts agree is the mismatch of muskets against spears and arrows.",
+      consequence: "Morocco could take the cities and the treasury but not the whole web of routes that fed them. Tuareg and other Saharan groups gained in the long run, while Songhai pastoralists harassed the occupiers without restoring the askia state. The empire that had succeeded Mali as the great power of the Niger bend ended in 1591, the last of the large western Sudanic empires of that age.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Tondibi",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Tondibi",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Songhai_Empire",
-      "publisher": "New World Encyclopedia"
-    }
-  ]
+      url: "https://web.archive.org/web/20261206174455id_/https://www.britannica.com/place/Songhai-empire",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://web.archive.org/web/20260920171418id_/https://www.worldhistory.org/Songhai_Empire/",
+      publisher: "World History Encyclopedia",
+    },
+  ],
+  story: {
+    cause: "The sultan of Morocco sent musketeers against the Songhai empire.",
+    what: "In 1591 they defeated Askia Ishaq at Tondibi.",
+    consequence: "Songhai fell, and Morocco took Gao and Timbuktu.",
+  },
 };
 
 export const judarPasha: EraFigure = {
@@ -236,34 +255,39 @@ export const vienna1683: EraEvent = {
     "jan_sobieski",
     "kara_mustafa"
   ],
-  "note": "One account places the field on the Kahlenberg and calls the Polish king John III Sobieski. The other calls him Jan Sobieski and says he brought about 23,000 soldiers. Those names of the ground, and that number, are not in both. Both date the open battle to 12 September 1683 and the Ottoman defeat before Vienna.",
+  "note": "The Wikipedia narrative stresses the long pause after 1682, Leopold’s alliances with Poland, Venice and Innocent XI, and names Kara Mustafa, John III Sobieski, Charles of Lorraine and Count Starhemberg. Walter Leitsch, in History Today (July 1983), dates the open battle to 12 September, when the city was perhaps a week from capture, and argues that imperial-Polish cooperation, not a simple beginning of Ottoman decline, was the new fact. He dates a great league to 1684. The king’s style is John III in one telling and Jan in the other.",
   "levels": {
-    "primary": {
-      "cause": "In the summer of 1683 an Ottoman army besieged Vienna, and a relieving force came up.",
-      "what": "On 12 September 1683 the Polish king Sobieski’s army defeated the Ottomans in battle before Vienna.",
-      "consequence": "The Ottoman army was beaten, and Vienna was not captured or destroyed."
+    primary: {
+      cause: "In the summer of 1683 the main Ottoman army, large and well equipped, besieged Vienna and pushed the city near the end of its strength.",
+      what: "On 12 September a relief force of Poles and the emperor’s men defeated the besiegers outside the walls. King Jan Sobieski led the Polish part of that army.",
+      consequence: "Vienna escaped capture and pillage. The Ottoman host before the city was beaten and could not finish the siege.",
     },
-    "secondary": {
-      "cause": "In the summer of 1683 the main Ottoman army, a large and equipped force, sat down before Vienna. One account says the city was close to falling, with little more than a week of resistance left. The other says the siege had already lasted two months when the open battle came. A hill name for the ground is printed in only one of them. The shared cause is the Ottoman siege of Vienna, and the march of a relieving army that included the Polish king.",
-      "what": "On 12 September 1683 the relieving army fought the Ottomans in the open before Vienna. Sobieski, the Polish king, commanded that relief. One account calls him Jan Sobieski and the chief commander of the rescuing army. The other calls him John III Sobieski and gives him overall command of a coalition of imperial and Polish forces, against an Ottoman army under the grand vizier Kara Mustafa. The other account names Kara Mustafa as the sultan’s supreme vizier in the decision to attack. The shared action is the dated battle and the Ottoman defeat under Sobieski’s command.",
-      "consequence": "The Ottoman army lost, and Vienna escaped capture. One account says the city was spared pillage and destruction, and that victory needed the Polish troops together with the emperor’s men. The other says the combined forces of the Holy Roman Empire and the Polish king’s commonwealth won the battle. A count of Sobieski’s soldiers is given in only one account. The result both support is the defeat of the besieging army on 12 September 1683, and a Vienna that was not taken."
+    secondary: {
+      cause: "Kara Mustafa Pasha conducted the investment, with vassal contingents from the Crimean Khanate, Moldavia, Transylvania and Wallachia beside the regulars. Count Starhemberg held the garrison. Emperor Leopold had gained time because a full invasion was not opened in the late summer of 1682, when winter would have caught the besiegers on the Danube. He used the interval to gather men of the Holy Roman Empire and to ally with Poland, Venice and Pope Innocent XI.",
+      what: "On 12 September the relief army fought in the open ground before the walls. Imperial regiments and Polish cavalry under John III broke the besieging host. The town had been perhaps a week from falling. Instead the investment ended, and the inhabitants were spared both sack and destruction. Charles of Lorraine commanded among the imperial leaders on the field.",
+      consequence: "Cooperation between the emperor’s troops, princes of the Empire and the Polish crown was new at this scale. German auxiliaries had served in earlier Ottoman wars, and Italian princes and the pope had sometimes sent money or men. A joint victory of this kind was different. It made a broad Christian league practicable in 1684 and turned a rescued capital into a base for further campaigns.",
     },
-    "university": {
-      "cause": "Vienna in 1683 was under siege by the main army of the Ottoman Empire. One narrative stresses how near the city was to capture, and how the sultan and his vizier Kara Mustafa had judged the emperor too weak to be left in peace. The other narrative stresses a siege of two months and names the Ottoman commander as Grand Vizier Kara Mustafa Pasha, opposite a coalition that had not yet fought. The week said to remain to the defenders, and the hill later named as the battlefield, belong to single narratives. What both describe is the same emergency: an Ottoman siege of Vienna in that summer, serious enough that only a relieving army could decide it, with the Polish king among those who marched to the city.",
-      "what": "The open battle was fought on 12 September 1683, in front of Vienna. Sobieski, king of Poland, commanded the army that came to the city’s rescue. One narrative uses the name Jan Sobieski and calls him the chief commander of that rescue, without whom the imperial forces would not have offered battle. The other uses John III Sobieski and places him in overall command of imperial and Polish troops, facing the Ottoman army of Kara Mustafa. Those forms of his name, and the claim about who would have refused battle, are not copied from one page onto the other. Kara Mustafa is the vizier in both, the field commander in one. The course they share is Sobieski’s command of the relief and the defeat of the Ottoman army on that day.",
-      "consequence": "Both narratives end the siege with an Ottoman defeat. Vienna was not taken. One says the city escaped pillage and destruction, and that the Polish contingent made the victory possible alongside the emperor and the imperial princes. The other says the win belonged to the combined forces of the Holy Roman Empire and the Polish commonwealth, and it looks onward to a longer war that is not the battle itself. A figure for the Polish contingent is printed once only and is not repeated here. Later alliances and a turning-point claim are likewise uneven. The consequence kept here is the defeat of the besiegers on 12 September 1683 and the survival of Vienna."
-    }
+    university: {
+      cause: "The fifteen months between mobilisation and the appearance of the sultan’s main host were a logistical choice as much as a diplomatic gift. An August or September start in 1682 would have brought the invaders to the walls as winter closed movement. The pause let the Habsburg court recruit and let papal diplomacy bind Poland and Venice into the same cause. Sobieski’s willingness to run the risk still needs explanation. Earlier Polish kings had often preferred to keep the emperor at a distance. Walter Leitsch points to the Commonwealth’s own military security as the first motive: an Ottoman triumph on the Danube would have left Poland exposed, so alliance was prudence as well as confessional solidarity. Wallachian fighters stood formally with the sultan while Prince Șerban Cantacuzino secretly discussed changing sides, a reminder that vassal banners were not a single will.",
+      what: "The open engagement destroyed the practical chance of taking the Habsburg capital. Mustafa’s soldiers, who had looked close to success, were defeated in front of the walls they had undermined, and Starhemberg’s garrison survived. Historians still argue about the afternoon’s rank in any longer retreat of Ottoman power. Leitsch asks whether the year truly began an imperial decline or whether that judgement flatters one collision and forgets how much of the result belonged to a particular coalition, present on one day, rather than to a permanent shift in military capacity. No single headcount of either host is secure enough to settle that argument.",
+      consequence: "Preserving the capital demonstrated that Poland and the emperor could win together. From that cooperation a great league took shape in 1684. The immediate gainers were not only the house of Austria. The Polish king took the prestige of a rescuer, the pope the credit of a broker, and the imperial princes a share in a success their separate auxiliaries had never achieved alone. The losers included the grand vizier’s political position and the assumption that a main Ottoman host could still overawe East-Central Europe merely by appearing before one city. How far the afternoon explains the next century of contraction remains a real argument, not a slogan to be repeated without evidence.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Vienna",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.historytoday.com/walter-leitsch/1683-siege-vienna",
-      "publisher": "History Today"
-    }
-  ]
+      url: "https://www.historytoday.com/walter-leitsch/1683-siege-vienna",
+      publisher: "History Today",
+    },
+  ],
+  story: {
+    cause: "Hot-weather fighters surrounded a famous city. Help was marching closer.",
+    what: "A neighbouring ruler’s soldiers beat the attackers outside the walls.",
+    consequence: "The attackers lost. The famous city was neither seized nor ruined.",
+  },
 };
 
 export const janSobieski: EraFigure = {
@@ -308,38 +332,43 @@ export const diu1509: EraEvent = {
   "figures": [
     "francisco_de_almeida"
   ],
-  "note": "One account dates the battle 3 February 1509 and calls Almeida the first viceroy of India. Another dates February 1509 and calls him the first governor in India, with the rank of viceroy. The day is not in both, so the month is the date given here. The empire account adds the Ottoman sultan Beyazid II, Venice, and Ragusa to the enemy list. The battle narrative names the Mamluk sultanate of Egypt, the sultan of Gujarat, and the Zamorin of Calicut, and does not print those three extra powers. Ship counts are in the battle narrative only.",
+  "note": "World History Encyclopedia dates the victory to 2 February 1509 and calls Almeida the first viceroy. Encyclopaedia Britannica dates the defeat of the combined fleet off Diu to February 1509 and also calls him the first viceroy. The battle article’s date line reads 3 February 1509, while its narrative says the fleet sighted Diu on 2 February. The month is the date given here. The same article names the sultan of Egypt and the kings of Cambay and Calicut. Ship counts are in that article alone.",
   "levels": {
-    "primary": {
-      "cause": "Francisco de Almeida, Portugal’s viceroy in India, took a Portuguese fleet to sea against a coalition off Diu.",
-      "what": "In February 1509 Almeida’s fleet won the naval Battle of Diu against that coalition.",
-      "consequence": "The Portuguese victory broke the combined fleet that had come against them off Diu."
+    primary: {
+      cause: "Francisco de Almeida, viceroy of Portuguese India, sailed to Diu to avenge his son and to break an Egyptian and Indian fleet.",
+      what: "In February 1509 his warships defeated that combined fleet in the roads off Diu.",
+      consequence: "The Muslim coalition did not recover at sea, and Portuguese ships dominated the ocean routes to India.",
     },
-    "secondary": {
-      "cause": "A coalition gathered to fight Portugal’s ships off Diu. One account names Gujarat, the Mamluk sultan of Egypt, and the Zamorin of Calicut. The other names Gujarat, the Mamluk sultan of Cairo, and the Samoothiri Raja of Kozhikode, and adds powers the battle narrative does not list. Francisco de Almeida, called the first viceroy of India in one account and the first governor with a viceroy’s rank in the other, commanded the Portuguese. The cause both support is his fleet against that coalition.",
-      "what": "The Battle of Diu was a naval fight in February 1509, and the Portuguese won it. One account dates the day as 3 February, in the port of Diu on the Arabian Sea. The other dates February 1509 and says Almeida defeated the Muslims off Diu, without the civil day. A third wording on the empire page keeps the year and the Portuguese victory, again without the day. Ship counts and the names of subordinate captains are printed in the battle narrative only. The course both support is Almeida’s naval victory off Diu in February 1509.",
-      "consequence": "The coalition fleet was defeated, and the Portuguese held the success at Diu. One account calls the victory critical to a plan for routing Asian trade by the Cape, and it goes on to later captures of ports. The other sets the battle among Portugal’s Indian Ocean gains and speaks of a second fight at Diu, in a later year, as the moment a wider mastery was confirmed. Those sequels are not the same claim, so they are not adopted as the result of February 1509. The result both support is the Portuguese naval victory off Diu."
+    secondary: {
+      cause: "King Manuel I named Almeida viceroy in 1505 and charged him with forts along the African and Indian coasts. Sultan Qansuh al-Ghuri built an Egyptian fleet under Amir Husain, which reached Diu and joined Indian ships. At Chaul in 1508 that force killed Almeida’s son Lourenço.",
+      what: "The viceroy gathered his carracks and, in February 1509, destroyed the allied fleet in the roads off Diu. Husain’s surviving men fled. The Gujarati governor of the port had to come to terms, return hostages, and pay tribute.",
+      consequence: "Mamluk warships did not seriously challenge Portugal in the Indian Ocean again. Almeida wrote to Manuel that sea power, not a shore fort, would hold India. He handed the post to Afonso de Albuquerque later that year.",
     },
-    "university": {
-      "cause": "The battle sits on the Indian Ocean crossing Portugal was trying to keep. A combined fleet met the Portuguese off Diu. One narrative names that fleet as Gujarat, Mamluk Egypt, and the Zamorin of Calicut. The other names Gujarat, the Mamluk sultan of Cairo, and the Samoothiri Raja of Kozhikode, then adds the Ottoman sultan, Venice, and Ragusa, names the battle narrative does not give this coalition. Almeida is the Portuguese commander in both the battle narrative and the life of Albuquerque: first viceroy of India in one wording, first governor with the rank of viceroy in the other. His son’s death in an earlier fight, and the orders he carried from Lisbon, are told in the battle narrative alone. The cause the narratives share is Almeida’s fleet put to sea against the Gujarat, Mamluk, and Calicut forces off Diu.",
-      "what": "Both narratives describe a Portuguese naval victory known as the Battle of Diu. The month is February 1509. One narrative pins the day to 3 February and the water to the Arabian Sea in the port of Diu. The Albuquerque narrative says that in February 1509 Almeida defeated the Muslims off Diu, and the empire narrative says that in 1509 the Portuguese won the sea battle, without repeating the day. Because the day is not in the second narrative, the month is as far as the date is taken. Counts of carracks, galleys, and men, and the names of the enemy captains, remain in the battle narrative. The action stated from both is Almeida’s defeat of the coalition fleet off Diu in February 1509.",
-      "consequence": "The Portuguese won, and the fleet sent against them did not. One narrative treats that day as decisive for a Cape route around the older Red Sea trade, and it lists harbours taken afterwards. The empire narrative places the same victory in the rise of Portuguese seaborne power and reserves a stronger claim of mastery for a second Battle of Diu fought decades later. Those later wars and captures are therefore not the consequence recorded here. Nor is a sentence, on yet another page, that the battle marked a decline of Ottoman influence, since the battle narrative’s enemy is the Mamluk sultan rather than that claim. The consequence both narratives support is the Portuguese victory at sea off Diu in February 1509."
-    }
+    university: {
+      cause: "The fight belongs to the Mamluk–Portuguese struggle for the spice route that Venice and Cairo had shared before da Gama’s voyage. Qansuh al-Ghuri’s fleet, commanded by Amir Husain al-Kurdi, was built at Suez and sent east after Portuguese seizures of Muslim shipping. Its junction with Gujarati forces at Diu, and the death of Lourenço de Almeida at Chaul, gave the viceroy both a strategic and a personal cause for a decisive action.",
+      what: "Almeida burned opposing ports and then defeated the combined Arab and Egyptian fleet off Diu in February 1509. Egyptian captives were hanged, burned, or dismembered after the surrender. Whether the decisive day was the 2nd, when the carracks sighted the harbour, or the 3rd, is not settled. Ship lists and casualty totals vary with the chroniclers and are not repeated here.",
+      consequence: "Almeida’s report to Manuel argued that power at sea would hold India and that a fortress on the shore would not. He surrendered office in November 1509 and was killed the next month at Table Bay. The strategic result was a Portuguese naval predominance that Albuquerque inherited when he looked for a permanent base at Goa.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Diu",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Diu",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Portuguese_Empire",
-      "publisher": "New World Encyclopedia"
+      url: "https://web.archive.org/web/20261028123208id_/https://www.britannica.com/biography/Francisco-de-Almeida",
+      publisher: "Encyclopaedia Britannica",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Afonso_de_Albuquerque",
-      "publisher": "New World Encyclopedia"
-    }
-  ]
+      url: "https://web.archive.org/web/20261115033154id_/https://www.worldhistory.org/article/2025/the-portuguese-conquest-of-india/",
+      publisher: "World History Encyclopedia",
+    },
+  ],
+  story: {
+    cause: "Almeida took his ships to fight the fleet at Diu.",
+    what: "In February 1509 those ships broke the enemy fleet.",
+    consequence: "Portugal then held the sea roads of the Indian Ocean.",
+  },
 };
 
 export const franciscoDeAlmeida: EraFigure = {
@@ -387,38 +416,39 @@ export const threeKings1578: EraEvent = {
     "sebastian_of_portugal",
     "abd_al_malik"
   ],
-  "note": "One account dates the battle 4 August 1578, titles it the Battle of Alcácer Quibir, and says Sebastian disappeared and was later presumed dead. The empire account dates only 1578 and says he was almost certainly killed in battle or afterwards executed. It also names the victor Ahmed Mohammed of Fez. Another account names Abd el Malek I of the Saadi dynasty and does not name Sebastian. The battle narrative agrees with that sultan’s name, as Abd al-Malik, and not with Ahmed Mohammed. Troop totals are in one account only. Both the battle narrative and the empire account call it the battle of the Three Kings at Ksar el-Kebir, also written Alcazarquivir, and both carry the crown to Philip II of Spain. The years they give for that change are not the same.",
+  "note": "Encyclopaedia Britannica dates the Battle of the Three Kings to 4 August 1578 near Ksar el-Kebir, also Alcazarquivir, and says King Sebastian and al-Mutawakkil drowned, while Abd al-Malik died the next morning. It says the king’s death without an heir brought Portugal under Spanish control for sixty years. The battle article gives 4 August 1578 at Ksar el-Kebir, says Sebastian disappeared and was later presumed dead, and links the defeat to the Portuguese succession crisis of 1580. Troop totals are in the Britannica article alone.",
   "levels": {
-    "primary": {
-      "cause": "King Sebastian of Portugal took a Portuguese army into Morocco, on a campaign both call a crusade.",
-      "what": "In 1578 that army was routed at Ksar el-Kebir, the battle of the Three Kings, also called Alcazarquivir.",
-      "consequence": "Portugal was defeated in Morocco, and Philip II of Spain afterwards became king of Portugal."
+    primary: {
+      cause: "King Sebastian of Portugal invaded Morocco to put a deposed sultan back on the throne and to subject the country to Christian rule.",
+      what: "On 4 August 1578 Abd al-Malik defeated him at Ksar el-Kebir, also called Alcazarquivir.",
+      consequence: "Sebastian was killed, three royal leaders died, and the Portuguese crown later passed under Spanish control.",
     },
-    "secondary": {
-      "cause": "King Sebastian of Portugal crossed into Morocco with a Portuguese army. One account says he had planned a crusade to restore a deposed Moroccan sultan who had asked for his help. The other calls the men he led Portuguese crusaders and says they were marching on the place where they were routed. A day in August, and the deposed sultan’s name, are not in both. The cause both support is Sebastian’s decision to take that army into Morocco.",
-      "what": "In 1578 the Portuguese army was routed at Ksar el-Kebir. Both accounts call the fight the battle of the Three Kings, and both use Alcazarquivir for the ground. Another account calls the place al Kasr al Kebir and says Abd el Malek I of the Saadi dynasty led the Moors, matching the battle narrative’s Abd al-Malik. A different personal name for the victor appears once only, so it is not used. The shared action is the rout of Sebastian’s army there in 1578.",
-      "consequence": "The campaign failed, and Portugal’s army was beaten in Morocco. Both accounts then carry the crown to Philip II of Spain, who became king of Portugal. One puts an uncle briefly on the throne before Philip. The other stresses a Castilian invasion after rivals were defeated. The steps and years do not match, so no year is given for the accession. Sebastian’s fate is also told differently, as a later presumption of death, or as a killing on or after the field. The result both support is the Portuguese defeat, and Philip II on that throne."
+    secondary: {
+      cause: "Sebastian allied with the deposed Saadian sultan al-Mutawakkil, also called Abu Abdallah, and landed on the Moroccan coast in the summer of 1578. Abd al-Malik, already gravely ill, raised a large army for jihad.",
+      what: "The armies met by the Loukkos, at the Wadi al-Makhazin near Ksar el-Kebir, on 4 August 1578. Moroccan horse and foot drove the Portuguese into a flooded crossing. Sebastian and al-Mutawakkil drowned, and Abd al-Malik died the next morning, which gave Europe the name Battle of the Three Kings.",
+      consequence: "Ahmad, the dead sultan’s brother, became Ahmad al-Mansur. Sebastian left no heir. The Portuguese empire passed under Spanish control for sixty years, in the succession crisis that opened in 1580.",
     },
-    "university": {
-      "cause": "The expedition was Sebastian’s. He was king of Portugal, and he chose to lead an army across into Morocco. One narrative presents the march as a crusade he had already planned, undertaken so that a deposed Moroccan ruler could recover a throne taken by his uncle. The other narrative simply calls the Portuguese who crossed crusaders, and it names the king in the defeat that followed. The deposed ruler’s full name, Ottoman help given to the uncle, and warnings from Sebastian’s own family are confined to the battle narrative. They colour the decision. They are not required to state it. What the two narratives share is the cause itself: King Sebastian took a Portuguese army into Morocco and met a Moroccan force there.",
-      "what": "The battle was fought in 1578 at Ksar el-Kebir, a ground the empire narrative also calls Alcazarquivir and the battle of the Three Kings. The battle narrative uses those names and adds Alcácer Quibir and a civil day, 4 August, which the other narrative does not print. A third narrative, of the empire’s publisher, calls the place al Kasr al Kebir and the victorious commander Abd el Malek I of the Saadi dynasty, matching the battle narrative’s Abd al-Malik and not the personal name the empire page gives the victor. That unmatched name is left aside. So are troop totals, cannon, and the melee. The action both the battle narrative and the empire narrative describe is the rout of Sebastian’s Portuguese army at that Moroccan field in 1578.",
-      "consequence": "Portugal lost the campaign. The army King Sebastian had led was routed, and Moroccan forces held the field. From that defeat both the battle narrative and the empire narrative go on to a change of dynasty: Philip II of Spain became king of Portugal. One narrative inserts Sebastian’s uncle Henry, dying without heirs, before Philip’s proclamation. The other moves through a succession crisis, a battle in Portugal, and a crowning in 1581. Because the paths and the years differ, the consequence stated here does not choose among them. Sebastian’s death is likewise unsettled: one narrative says he disappeared and was later presumed dead, and the other says he was almost certainly killed or executed afterwards. The result they share is the defeat in Morocco and Philip II’s accession in Portugal."
-    }
+    university: {
+      cause: "Sebastian treated the expedition as a crusade, against the caution of his mother and of his uncle Philip II, who had learned from the defeat at Djerba. He sailed from Lagos on 24 June 1578 and joined Abu Abdallah at Arzila. Abd al-Malik’s illness did not stop him gathering a host that outnumbered the invaders. Round figures of 20,000 Portuguese against 50,000 Moroccans are campaign estimates, not a counted muster.",
+      what: "The place is Ksar el-Kebir, Alcazarquivir, on the Loukkos drainage, 4 August 1578. The manner of Sebastian’s death is disputed. One report has him drowned in the wadi at high tide, with many others killed or captured on the retreat toward Larache. Another says he disappeared and was later presumed dead, the seed of the Sebastianist legend. Abd al-Malik’s death the next morning is the third king of the European title. Ahmad al-Mansur succeeded.",
+      consequence: "The disaster ended Portuguese attempts to reconquer ground in Morocco and opened the succession crisis of 1580. Spanish rule of Portugal, the Iberian Union, lasted until the restoration of 1640, a span of sixty years. Mansur’s prestige and the booty of the field also fed the later Saadian march across the Sahara against Songhai at the century’s end.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Alc%C3%A1cer_Quibir",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Alc%C3%A1cer_Quibir",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Portuguese_Empire",
-      "publisher": "New World Encyclopedia"
+      url: "https://web.archive.org/web/20260507210616id_/https://www.britannica.com/event/Battle-of-the-Three-Kings",
+      publisher: "Encyclopaedia Britannica",
     },
-    {
-      "url": "https://www.newworldencyclopedia.org/entry/History_of_Africa",
-      "publisher": "New World Encyclopedia"
-    }
-  ]
+  ],
+  story: {
+    cause: "King Sebastian led a Portuguese crusade into Morocco.",
+    what: "On 4 August 1578 his army was routed at Ksar el-Kebir.",
+    consequence: "Sebastian died there, and Spain afterwards ruled the Portuguese crown.",
+  },
 };
 
 export const sebastianOfPortugal: EraFigure = {
@@ -462,34 +492,47 @@ export const myeongnyang1597: EraEvent = {
     "yi_sun_sin",
     "won_kyun"
   ],
-  "note": "One account dates the battle 26 October 1597 and gives an uncertain Japanese strength, up to 330 ships, with 31 Japanese warships sunk or crippled. The other dates October 1597, notes a lunar September, and prints 333 Japanese ships, a crew of 100,000, and at least 120 battleships lost, 31 of them destroyed. The day and those totals are not shared. Both give October 1597, Yi Sun-sin, 13 ships, and a Korean victory at Myeongnyang over a much larger Japanese fleet. One spells the strait Myongryang.",
+  "note": "Teaching Korea dates the battle to October 1597, gives Yi thirteen ships against 133 Japanese warships, and says thirty were destroyed and thirty badly damaged, with no Korean ship lost. The battle article dates 26 October 1597 in the Myeongnyang Strait near Jindo, after Chilcheollyang, and treats Japanese strength as uncertain, about 120 to 133 engaged and up to 330 in all. It records thirty-one ships rammed open in the Nanjung ilgi, more than thirty destroyed in Samuel Hawley, and about thirty in James B. Lewis. The day and a single enemy total are not used above.",
   "levels": {
-    "primary": {
-      "cause": "During Japan’s invasion of Korea, a defeat of the Korean fleet left Admiral Yi Sun-sin with 13 ships.",
-      "what": "In October 1597 Yi met a much larger Japanese fleet at Myeongnyang and defeated it with those 13 ships.",
-      "consequence": "The Korean fleet won at Myeongnyang, and the Japanese navy was beaten in that strait."
+    primary: {
+      cause: "Japan’s second invasion had already wrecked the Joseon navy, so Admiral Yi Sun-sin had only thirteen warships left against a far larger fleet.",
+      what: "In October 1597 those ships fought in the Myeongnyang Strait, near Jindo Island, and Yi broke the Japanese attack.",
+      consequence: "The Korean navy won that strait fight, and the Japanese fleet did not get past his line.",
     },
-    "secondary": {
-      "cause": "Japan was invading Korea, and the Korean navy had just been shattered. One account names that disaster the Battle of Chilcheollyang, under Admiral Wŏn Kyun, and says only 13 ships remained. The other names the Chilchon Straits, under Won Gyun, and says Yi then mustered 13 ships, counting his own. The spellings differ, and a day in August for that earlier fight is printed once. The cause both support is the invasion, the ruin of the Korean fleet, and Yi Sun-sin back in command of 13 ships.",
-      "what": "In October 1597 Admiral Yi fought the Japanese fleet at Myeongnyang with those 13 ships and defeated it. One account dates a day inside the month and calls the water the Myeongnyang Strait. The other keeps the month and spells it Myongryang. Japanese strengths are printed in both, but not as one total. Those figures, and the day, stay out of the date given here. The shared action is Yi’s October victory with 13 ships over a far larger Japanese fleet.",
-      "consequence": "The Japanese fleet lost the battle, and the Korean side kept the strait that day. One account calls the result a humiliating naval defeat and says Yi then drew off to resupply, while Japanese ships still touched the western coast. The other says Yi crushed the Japanese navy at Myeongnyang and gives him wider credit for Japan’s later retreat from Korea. Losses of Japanese ships are numbered in both, and the numbers do not match, so no tally is repeated. The result both support is the Korean victory at Myeongnyang in October 1597, won with 13 ships."
+    secondary: {
+      cause: "After Won Gyun’s destruction at Chilcheollyang, the court put Yi Sun-sin back in charge of what remained afloat. Hideyoshi’s captains still needed the southwest channel if their soldiers were to keep moving on land. Yi had no time to rebuild a normal fleet before they arrived.",
+      what: "He met them in the Myeongnyang Strait, off Jindo, on the southwest corner of the peninsula. Thirteen Joseon warships stood in the channel while the Japanese came on in much greater numbers. The attack failed, and the Korean squadron was not wiped out.",
+      consequence: "A surviving Joseon navy could still block the coastal route. The Japanese ships drew off from that strait. The war at sea went on into the following year, including the later fight at Noryang, but Myeongnyang had stopped the immediate breakthrough.",
     },
-    "university": {
-      "cause": "The fight belongs to Japan’s second push into Korea, after the Korean navy had already been broken in a summer disaster. Yi Sun-sin, previously removed from command, was restored when that disaster left almost nothing afloat. One narrative calls the lost battle Chilcheollyang and the defeated admiral Wŏn Kyun, and it counts 13 ships still in Korean hands. The other calls the water the Chilchon Straits and the admiral Won Gyun, then has Yi gather the survivors until, with his flagship, he again has 13. A calendar day for the disaster, a royal letter proposing to abolish the navy, and Yi’s answer about twelve ships are each told once. The cause that remains is the invasion, the wreck of the fleet that preceded Myeongnyang, and Yi’s return to sea with 13 ships.",
-      "what": "Both narratives place the battle in October 1597 and give the victory to Yi, fighting with 13 ships in a strait they name Myeongnyang or Myongryang. One narrative adds the civil day 26 October, sets the strait near Jindo, and treats the Japanese numbers as uncertain, somewhere under a few hundred ships and at least ten times the Korean line. The other narrative keeps the month, mentions the Chinese lunar calendar, and prints a Japanese host of several hundred ships with a vast crew. Because those host figures are not the same sentence, neither total is adopted. Boarding tactics, a wounded Japanese commander, and fire arrows are likewise uneven. The course both describe is a single October action: Yi, with 13 ships, defeated a Japanese fleet that both call far larger.",
-      "consequence": "Yi’s success is a Korean naval victory in both narratives, and it stopped the Japanese fleet in that strait. One narrative stresses how complete the humiliation was, then adds that the Korean ships were still outnumbered afterwards and that Yi withdrew towards the Yellow Sea while some Japanese vessels continued west. The other narrative folds the same victory into a longer claim, that Yi’s sea war saved Korea from conquest, which the battle narrative does not state as the result of this one day. Ship losses are counted on each side of the comparison and do not agree. The consequence kept here is narrower than either sequel: the Japanese fleet was defeated at Myeongnyang in October 1597 by Yi’s 13 ships."
-    }
+    university: {
+      cause: "The numerical problem sits in the sources themselves. Yi Sun-sin’s war diary, the Nanjung ilgi, is the contemporary Korean account of a last stand with thirteen ships after Chilcheollyang. Samuel Hawley’s Imjin War and James B. Lewis’s study of the East Asian war both use those records and still do not print one Japanese order of battle. Later retellings sometimes fix a single total. The diary tradition and the monographs share the month, the admiral, and a Korean success. They do not share a settled enemy headcount.",
+      what: "The strait off Jindo was chosen because a handful of hulls could not fight in open water, and the channel kept the larger fleet from deploying all at once. Samuel Hawley and James B. Lewis cluster the Japanese losses around thirty ships destroyed. A classroom history of the turtle ships adds thirty more badly damaged and states that Yi lost none. Those loss lines are close, but they are not identical, so the victory stands without a single wreck count.",
+      consequence: "Myeongnyang mattered because it preserved a fleet, not because it ended the invasion. The Japanese army was still ashore, and another naval battle followed at Noryang in December 1598, where Yi was killed. What the strait fight secured was time: the Joseon navy remained a force the Japanese could not simply sail past on the way toward the capital. Historians of the Imjin War therefore treat October 1597 as the recovery of Korean sea power after its near-destruction, rather than as a final settlement of the war.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Yi_Sun-sin",
-      "publisher": "New World Encyclopedia"
-    }
-  ]
+      url: "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://teaching-korea.co.uk/object/the-turtle-ship-and-admiral-yi-sun-sin/",
+      publisher: "Teaching Korea",
+    },
+    {
+      url: "https://teaching-korea.co.uk/object/the-turtle-ship-and-admiral-yi-sun-sin/",
+      publisher: "Teaching Korea",
+    },
+  ],
+  story: {
+    cause: "A sea disaster left Korea’s admiral almost no boats.",
+    what: "In October 1597 he fought a giant fleet at Myeongnyang.",
+    consequence: "His little squadron won, and the enemy ships were beaten.",
+  },
 };
 
 export const yiSunSin: EraFigure = {
@@ -532,34 +575,51 @@ export const puebloRevolt1680: EraEvent = {
   "figures": [
     "pope_popay"
   ],
-  "note": "One account says the rising ran from 10 to 21 August 1680, that about 400 people were killed, including 21 Franciscan friars, and that Spanish rule ended for about twelve years. The other says it began on 10 August, that Santa Fe fell by 21 August to 2,500 warriors, and that the Spanish were expelled for twelve years. The friars, the dead, and the warrior total are not in both. Both give Popé, also called Po’pay, of San Juan Pueblo, the knotted cord, 10 August 1680, the loss of Santa Fe by 21 August, and twelve years without Spanish rule.",
+  "note": "The revolt article dates Popé’s, or Po’pay’s, rising to 10–21 August 1680 and says Spanish rule ended for about twelve years. The Indian Pueblo Cultural Centre identifies Po’pay of Ohkay Owingeh, San Juan Pueblo, says runners carried knotted cords for a rising first set on 13 August, and says the revolt began early on 10 August. The Library of Congress, citing Governor Antonio de Otermín, says the Spanish learned of the plot on 9 August, the attacks began on 10 August 1680, and Santa Fe held out until 21 September 1680. The start used above is 10 August. The day Santa Fe was abandoned is left as a disagreement.",
   "levels": {
-    "primary": {
-      "cause": "Popé, also called Po’pay, of San Juan Pueblo planned a rising to drive Spanish colonists out of the pueblos.",
-      "what": "On 10 August 1680 the Pueblo Revolt began, and by 21 August the Spanish no longer held Santa Fe.",
-      "consequence": "The Spanish were expelled, and the rule they had kept among the Pueblos ended for twelve years."
+    primary: {
+      cause: "Po’pay of Ohkay Owingeh, also called San Juan Pueblo, organised a coordinated rising to force Spanish colonists out of the Pueblo homelands.",
+      what: "On 10 August 1680 the attacks began, Santa Fe was besieged, and Spanish missions and settlements were struck across the province.",
+      consequence: "The colonists were expelled from New Mexico, and Spanish rule there stayed broken for about twelve years.",
     },
-    "secondary": {
-      "cause": "Spanish colonists held the Pueblo towns, and leaders of those towns prepared a rising against that rule. Po’pay, whom both accounts also call Popé, came from San Juan Pueblo. One account adds the name Ohkay Owingeh for that town. He planned the rising with other Pueblo leaders. Runners carried a knotted cord so the communities would move together. One account says the knots counted the days of waiting. The other describes a knotted rope sent for that signal. The cause they share is Popé’s plan for a coordinated rising against the Spanish.",
-      "what": "The rising began on 10 August 1680. By 21 August the Spanish no longer held Santa Fe. One account says the town fell that day to a numbered force of warriors. The other says the Spanish governor led his people out on that day and went south. The warrior total and the governor’s name are printed once only. The course both support is the outbreak on 10 August and the loss of Santa Fe by 21 August.",
-      "consequence": "Spanish colonists were driven out, and Spanish rule among the Pueblos stopped. One account says they were expelled for twelve years, and that this brief success checked later pressure on Pueblo religion. The other says the rule ended for about twelve years and that the Spaniards returned twelve years later. A qualifier on the length, a count of the dead, and a later statue are each from one account. What both support is the expulsion, and a gap of twelve years before Spanish rule was restored."
+    secondary: {
+      cause: "Decades of forced labour, tribute, and the suppression of Pueblo religion lay behind the plot. In 1675 Spanish authorities punished Pueblo religious leaders, and Po’pay, flogged and then released, became the organiser. Runners carried knotted cords from town to town so distant pueblos would rise on the same day.",
+      what: "The cords set a day, but the Spanish learned of the plan and the attacks opened early, on 10 August 1680. Catua and Omtua of Tesuque were caught and hanged. Fighters then besieged Santa Fe, where Governor Antonio de Otermín still held the town into September.",
+      consequence: "Otermín eventually led the survivors south toward El Paso, and the province was left in Pueblo hands. Spanish government did not return for about twelve years. The unity of many pueblos, speaking different languages, was the achievement of 1680, and it did not last in the same form after the victory.",
     },
-    "university": {
-      "cause": "The rising grew out of Spanish colonisation among the Pueblo towns and out of a decision, taken before any fighting, that those towns would act on one day. Popé, also called Po’pay, of San Juan Pueblo is the organiser both narratives name, and one of them also prints Ohkay Owingeh for his home. Other Pueblo leaders joined the plan. A knotted cord, carried by runners, was the signal. One narrative says each knot stood for a day of waiting. The other calls the token a knotted rope and gives it the same office. Imprisonment of the organiser, and the names of the young men who ran with the cord, appear in a single narrative. They explain how the secret travelled. They are not required for the cause the two narratives share: Popé’s planned rising of the Pueblo towns against Spanish colonists.",
-      "what": "Both narratives open the fighting on 10 August 1680 and close the Spanish hold on Santa Fe on 21 August. One says the town fell that day before a force it numbers. The other follows the governor, barricaded in the palace, out of Santa Fe and south along the river with the colonists who could leave. Those extra particulars, the palace and the line of retreat, are not in both narratives, so the fighting is not described through them. Killing of missionaries, and a separate schedule kept by distant Hopi towns, are likewise told once. The action that remains is a rising that started on the August day both narratives give, and a Santa Fe that was no longer a Spanish town by the 21st.",
-      "consequence": "The result both narratives allow is the expulsion of the Spanish and an interruption of their rule measured in twelve years. One says the colonists were expelled for twelve years and that the rising, short as it was, limited later attempts to break Pueblo worship. The other says Spanish rule ended and the colonists came back twelve years afterwards, while a short summary on that page softens the span with a qualifier. Deaths in the first days, a warrior total at Santa Fe, and a statue raised centuries later are each confined to one narrative. Reconquest after the twelve years is the return itself, not a second war told in both. The consequence stated here is the loss of Spanish rule among the Pueblos, and the twelve years that both narratives place before it was restored."
-    }
+    university: {
+      cause: "Almost every contemporary page that survives was written by Spaniards. The Indian Pueblo Cultural Centre stresses that Pueblo accounts were oral, that some were deliberately kept back, and that books by Pueblo historians are recent. Po’pay, Popé to Spanish clerks, is identified at Ohkay Owingeh, San Juan Pueblo. The 1675 arrests of religious leaders, and the drought and labour demands of the previous decades, are the causes Spanish letters and later Pueblo commentary both can bear.",
+      what: "The knot-calendar is the organising device: each knot a day, carried by runners. The planned day is not stable in the records. One Pueblo narrative sets 13 August. The Library of Congress, reading Otermín, sets 11 August, then says the Spanish heard of the plot on 9 August and the attacks began on 10 August. The revolt article frames the whole rising as 10–21 August. What is shared is the early start on 10 August and the siege of Santa Fe, not the day the governor marched out.",
+      consequence: "Otermín’s letter of 8 September 1680, written while he was still in Santa Fe, and his later withdrawal, which the Library of Congress dates to 21 September, describe a siege longer than the 10–21 August window in the revolt article. The expulsion itself is not in doubt: Spanish rule in New Mexico ended for about twelve years, the only time in that colonial north that settlers were cleared from an entire province. The argument that remains is chronological, about when the capital fell, and it belongs with the governor’s letters rather than with a single printed range.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Pueblo_Revolt",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Pueblo_Revolt",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Pueblo_people",
-      "publisher": "New World Encyclopedia"
-    }
-  ]
+      url: "https://en.wikipedia.org/wiki/Pueblo_Revolt",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://indianpueblo.org/pueblo-revolt-2/",
+      publisher: "Indian Pueblo Cultural Center",
+    },
+    {
+      url: "https://indianpueblo.org/pueblo-revolt-2/",
+      publisher: "Indian Pueblo Cultural Center",
+    },
+    {
+      url: "https://blogs.loc.gov/law/2013/10/1680-the-pueblo-revolt/",
+      publisher: "Library of Congress",
+    },
+  ],
+  story: {
+    cause: "Spanish rule pressed the pueblos, so Po’pay planned a rising.",
+    what: "On 10 August 1680 the Pueblo towns attacked together.",
+    consequence: "The Spanish were driven out for about twelve years.",
+  },
 };
 
 export const popePopay: EraFigure = {
@@ -771,34 +831,39 @@ export const mohacs1526: EraEvent = {
     "suleiman_i",
     "louis_ii_of_hungary"
   ],
-  "note": "One account says King Louis II drowned near the Csele stream. The other says he was thrown from his horse in the river at Csele and died. Both say he was weighed down by his armour, and both end Jagiellon rule in Hungary. One dates a partition to 1541 and calls the third share the Eastern Hungarian Kingdom. The other calls that share the Principality of Transylvania, and uses 1541 for the capture of Buda. Troop totals are printed and do not match, so none is given. Both date the battle 29 August 1526 and an Ottoman advance up the Danube in June 1526.",
+  "note": "Encyclopaedia Britannica dates the Ottoman victory at Mohács to 29 August 1526, says King Louis II lost his life, and offers two versions of that death: thrown from his horse in the rout, or drowned while fording the Csele. It dates Suleiman’s entry into Buda to 10 September. The battle article gives the same day and says the battle ended the independent kingdom of Hungary as a unified entity. Troop totals in that article do not agree, so none is given.",
   "levels": {
-    "primary": {
-      "cause": "Sultan Suleiman led an Ottoman army up the Danube against King Louis II of Hungary.",
-      "what": "On 29 August 1526 Suleiman’s army defeated Louis and the Hungarian force at Mohács.",
-      "consequence": "Louis died at Csele, his dynasty ended, and Hungary was later partitioned."
+    primary: {
+      cause: "Sultan Suleiman marched against King Louis II, whose Hungarian kingdom stood on the road into central Europe.",
+      what: "On 29 August 1526 the Ottoman army defeated Louis at Mohács and Louis was killed.",
+      consequence: "The battle ended Hungary as one independent kingdom and opened it to Ottoman and Habsburg rule.",
     },
-    "secondary": {
-      "cause": "Hungary stood across the Ottoman road through south-eastern Europe. Once Suleiman I was sultan, he sent an expedition up the Danube in June 1526 against Louis II, who was king in Hungary and in Bohemia. The accounts do not tell the court politics of that summer in one form, so those politics are not the cause given here. The cause both accounts give is the June advance against the Hungarian king.",
-      "what": "The armies met near Mohács on 29 August 1526, and the Hungarian side under Louis lost to the Ottoman side under Suleiman. One account reconstructs cannon, a surrounding movement, and a charge that failed. The other stresses a decisive Ottoman success and names troops who never reached the ground. Numbers of soldiers and guns are printed and are not the same numbers, so no strength is stated. The action both accounts allow is the king’s defeat on that date.",
-      "consequence": "Louis died at Csele, weighed down by his armour, and the Jagiellon house ceased to reign in Hungary. Each account then divides the realm between Ottoman power and the Habsburgs. They do not share a name for the remaining portion, and only one dates that division to 1541, so those particulars are left out. The result kept here is the death at Csele, the dynastic close, and a Hungary divided after the fight."
+    secondary: {
+      cause: "Suleiman had already taken Belgrade and Rhodes. Hungary’s king was young, its magnates divided, and help from the Habsburg archduke Ferdinand arrived too late and too thin to man the frontier forts.",
+      what: "At Mohács on 29 August 1526 Hungarian cavalry struck the Ottoman vanguard and then met Janissaries and cannon. Light cavalry encircled the retreat. The Hungarian force was destroyed. Louis was thrown from his horse and killed as he fled, though another report says he drowned while fording the Csele.",
+      consequence: "Suleiman entered Buda on 10 September and then withdrew, carrying off a huge number of captives. John Zápolya and Ferdinand both claimed the vacant crown. The kingdom ceased to be a single independent state.",
     },
-    "university": {
-      "cause": "Two accounts place the same sovereign at the head of an Ottoman offensive that moved up the Danube in June 1526 into the lands of a king who ruled Hungary and Bohemia together. They agree on the month, the river, and the identity of the attacker and of the defender. They do not set out the politics of the Hungarian court in one form. Earlier sieges, a muster that failed, and arguments at court are therefore not asserted as a single cause. What the accounts share, and all they are asked to share, is the June offensive against Louis.",
-      "what": "Both accounts date the collision to 29 August 1526 and set it at Mohács. Louis commands the Hungarians. Suleiman commands the Ottomans. The royal host is beaten. Past that frame, the accounts select different colour. One reconstructs an afternoon on sodden ground and a Hungarian array that was swallowed by a counter-stroke. The other stresses a decisive result and contingents that never arrived, including the Bohemian troops. The hour, the array, and the missing contingents are not stated as common fact. Manpower and artillery figures conflict and are omitted. The course that remains is a single dated defeat of Louis by Suleiman.",
-      "consequence": "Only the sequel printed in both accounts is treated as the outcome. Louis died at Csele, weighed down by his armour. One account says he drowned near the stream. The other says he was thrown from his horse in the river. His dynasty ended in Hungary. The kingdom was afterwards shared between the Ottoman Empire and Habsburg Austria, beside a third Hungarian polity whose title the accounts do not hold in common. One account looks on to long wars across the countryside. Those further claims are not required. The judgement both support is the death at Csele, the end of his dynasty, and a Hungary partitioned after Mohács."
-    }
+    university: {
+      cause: "The campaign sits in Suleiman’s first European offensive and in the Franco-Habsburg rivalry that made a Turkish war useful to Francis I. Hungary had asked Maximilian and then Ferdinand for troops after 1521. What arrived did not become a standing garrison on the Danube forts. Louis therefore fought with the host he could gather, not with the full strength of Christendom.",
+      what: "Tony Bunting dates the decision to 29 August 1526 and describes Janissaries, cannon, and Ottoman light horse wrecking the Hungarian cavalry after its first charge. The field lay at Mohács in the kingdom of Hungary, and the result was an Ottoman victory. Louis’s death is secure. Whether he was thrown and killed in the rout or drowned while fording the Csele remains open. Printed strengths run so wide that no figure is adopted.",
+      consequence: "The day destroyed the Hungarian monarchy as one kingdom and opened the land to Habsburg and Ottoman domination. A civil war followed between John Zápolya, whom Suleiman treated as a vassal, and Ferdinand. Central Hungary later passed under Ottoman rule, and Transylvania became an autonomous principality, so the battlefield defeat was also a partition of the realm.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Battle_of_Mohacs",
-      "publisher": "New World Encyclopedia"
-    }
-  ]
+      url: "https://web.archive.org/web/20260802003950id_/https://www.britannica.com/event/Battle-of-Mohacs",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+  story: {
+    cause: "The sultan gathered soldiers and marched on the Hungarian king.",
+    what: "At Mohács the cannon and Janissaries smashed the royal host.",
+    consequence: "The young king died in the rout, and his realm split.",
+  },
 };
 
 export const suleimanI: EraFigure = {
@@ -865,38 +930,43 @@ export const nagashino1575: EraEvent = {
     "oda_nobunaga",
     "takeda_katsuyori"
   ],
-  "note": "Both accounts date the battle 28 June 1575 and give the allied army as 38,000. One account gives the Takeda strength as 15,000, and another says Nobunaga brought about 30,000 of his own before the allied total. Those figures are not the same claim, so only 38,000 is used. One account says Katsuyori survived and retreated to Kai. Another looks ahead to Nobunaga’s unification of Japan. A three-line use of arquebuses is stated in one account and treated as disputed in the other, so it is not asserted. Tokugawa Ieyasu is named beside Nobunaga in both accounts.",
+  "note": "Encyclopaedia Britannica, in Stephen Turnbull’s article, dates the defeat of the Takeda to 28 June 1575 at Nagashino in Mikawa and credits firearms and simple defences. The battle article gives the same day, names Oda Nobunaga, Tokugawa Ieyasu, and Takeda Katsuyori, and prints allied strength as 38,000 to 72,000 and Takeda strength as 15,000 to 20,000. World History Encyclopedia dates a victory at Nagashino to 1575 and describes rotating ranks of matchlock men. The wide strength ranges are not treated as a single total.",
   "levels": {
-    "primary": {
-      "cause": "Oda Nobunaga joined Tokugawa Ieyasu against Takeda Katsuyori at Nagashino in Mikawa.",
-      "what": "On 28 June 1575 an allied army of 38,000 men defeated the Takeda force at Nagashino.",
-      "consequence": "The Takeda lost the battle, and the Oda and Tokugawa allies held the field."
+    primary: {
+      cause: "Takeda troops besieged Nagashino Castle in Mikawa, and Oda Nobunaga joined Tokugawa Ieyasu to relieve it.",
+      what: "On 28 June 1575 their army defeated the Takeda, using firearms behind simple field defences.",
+      consequence: "The Oda–Tokugawa allies won the field, and the Takeda siege was broken.",
     },
-    "secondary": {
-      "cause": "Katsuyori was the Takeda lord who carried the attack to Nagashino Castle in Mikawa. Nobunaga and Ieyasu answered as allies. One account says Ieyasu asked for help and that Nobunaga came himself with a very large following. The battle account says those two men together faced Katsuyori’s soldiers. A remark that the son was less able than his father is made once, and is not the cause used here. The cause both accounts give is the Takeda attack and the allied reply at Nagashino.",
-      "what": "The day is 28 June 1575. Both accounts put 38,000 men on the Oda and Tokugawa side and give them the victory. One account says arquebuses broke the Takeda cavalry, with shooters set in rotating lines. The battle account also names arquebusiers, then records that later study disputes the familiar explanation of the win. The drill, and any count of guns, is therefore not stated as settled fact. Katsuyori’s own numbers appear once. The course both accounts allow is the dated victory of that allied host.",
-      "consequence": "The Takeda army was beaten at Nagashino. One account says Katsuyori lived through the day and fell back into Kai, with smaller combats for years afterwards. The battle account says the result made a future unification under Nobunaga look sure, and it does not follow the retreat. Those sequels conflict, so neither is adopted. A death in a later fight is a different occasion. The result kept here is the allied victory over the Takeda on 28 June 1575."
+    secondary: {
+      cause: "In the age of warring states the Takeda pushed into Mikawa and shut Nagashino Castle. A defender, Torii Suneemon, slipped out to Okazaki to warn Ieyasu and was killed when he tried to return. Nobunaga then marched with his ally.",
+      what: "On 28 June 1575 a relieving army defeated the Takeda at Nagashino Castle in Mikawa. Oda Nobunaga and Tokugawa Ieyasu commanded it against Takeda Katsuyori. Matchlock fire from behind simple field defences broke the Takeda horse. Stephen Turnbull puts the besiegers at 15,000, of whom 12,000 fought the battle.",
+      consequence: "The Takeda lost senior captains and the campaign. Nobunaga’s victory is remembered as a step toward the later unification that Hideyoshi and Ieyasu completed, and toward the Tokugawa shogunate that replaced the Ashikaga.",
     },
-    "university": {
-      "cause": "The quarrel is a Takeda offensive against a castle in Mikawa, answered by an alliance of Nobunaga and Ieyasu. Both accounts name Katsuyori as the Takeda leader of that moment, and both name the two allies as the men who met him. One account reaches the battle through Ieyasu’s appeal and through Nobunaga’s decision to march in person. The other opens on the allied host already facing Katsuyori’s men at Nagashino. A comparison with Katsuyori’s father, and the year of that father’s death, are not in both accounts. The cause they do share is the attack on the castle and the joint reply.",
-      "what": "Both accounts fix the fighting on 28 June 1575 and call the place Nagashino. Both print an allied strength of 38,000 and an allied victory. Firearms sit in the story on each side of the evidence, but not as one settled device: one account credits a rotating fire of arquebuses that pierced cavalry armour, while the battle account lists arquebusiers among the old reasons for victory and then says recent research has challenged that picture. A stockade, a reckless order to charge, and a Takeda total of 15,000 are likewise uneven. None of those mechanics is asserted. The action asserted is the victory of the allied 38,000 on that June day.",
-      "consequence": "What followed the victory is where the accounts part. One has Katsuyori survive, withdraw to Kai, and keep up a lesser war for seven years. The other treats the day as the moment Nobunaga’s unification of Japan came to seem certain, without a retreat into Kai. A suicide after a later battle is a further, separate claim. Because those futures are not the same sentence, the consequence stops at the military result both accounts actually share: the Takeda defeat at Nagashino, and the field held by Nobunaga and Ieyasu."
-    }
+    university: {
+      cause: "Nagashino was a siege relief, not a meeting in open country chosen by both sides. The Takeda investment, river attacks, mines, and assaults had lasted about a week when Torii’s message brought the allies up. Nobunaga’s interest was Ieyasu’s survival in Mikawa, because that alliance covered the Oda flank while Nobunaga held Kyoto through the puppet shogun Ashikaga Yoshiaki.",
+      what: "Stephen Turnbull calls 28 June 1575 the point at which firearms and simple defences changed Japanese warfare, and he treats Nagashino as the first modern Japanese battle for that reason. Nobunaga is also credited with rotating ranks of matchlock men so the volley did not pause to reload. The field is Nagashino Castle in Mikawa, and the result was an Oda–Tokugawa victory. Strength brackets of 38,000 to 72,000 against 15,000 to 20,000 are too wide to quote as a fact. The rotating fire is a description of the musket drill, not a claim that every rank was proved on the ground.",
+      consequence: "The tactical lesson travelled farther than the casualty list. Massed matchlocks behind a barrier punished the cavalry charge that had made the Takeda feared since Shingen. Politically, the field left Nobunaga and Ieyasu dominant in the Tōkai, and the Ashikaga shogunate, already hollow, moved toward the Tokugawa settlement of the next generation. The battlefield is still re-enacted with replica muskets.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Nagashino",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Nagashino",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Tokugawa_Ieyasu",
-      "publisher": "New World Encyclopedia"
+      url: "https://web.archive.org/web/20260213040317id_/https://www.britannica.com/event/Battle-of-Nagashino",
+      publisher: "Encyclopaedia Britannica",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Oda_Nobunaga",
-      "publisher": "New World Encyclopedia"
-    }
-  ]
+      url: "https://web.archive.org/web/20260929130025id_/https://www.worldhistory.org/Oda_Nobunaga/",
+      publisher: "World History Encyclopedia",
+    },
+  ],
+  story: {
+    cause: "The Takeda besieged Nagashino Castle in Mikawa province.",
+    what: "On 28 June 1575 Oda and Tokugawa defeated them.",
+    consequence: "The Takeda lost the battle and left the field.",
+  },
 };
 
 export const odaNobunaga: EraFigure = {
@@ -964,34 +1034,39 @@ export const boyne1690: EraEvent = {
     "william_iii",
     "james_ii"
   ],
-  "note": "One account says William’s army defeated James’s, and that James fled to France. The other calls the day militarily indecisive, because the Jacobite army withdrew in good order, and says James fled the country. Both say he did not return, and that the war in Ireland continued. One carries that war to the Treaty of Limerick in October 1691. The other carries it to a defeat at Aughrim on 12 July 1691. William’s landing at Carrickfergus is in both. The day 14 June is in one account only. Casualty figures are in one account only.",
+  "note": "The Wikipedia article calls the Boyne, fought on 1 July 1690 near Drogheda, a victory for William III over James II’s raw recruits, after which James fled to France for good. It carries the Williamite War on to the Treaty of Limerick in October 1691, and it tables strengths of about 36,000 and 23,500 with losses near 500 and 1,500. The National Army Museum agrees the date, the rivals and the flight, but calls the day militarily indecisive because the Jacobite army withdrew intact, and it stresses Aughrim on 12 July 1691. Both tie the result to the Protestant position in Ireland and, on the museum’s side, to the Grand Alliance against Louis XIV. Schomberg is marked killed in the Wikipedia order of battle.",
   "levels": {
-    "primary": {
-      "cause": "James II, no longer king, fought in Ireland to recover the crown from William III.",
-      "what": "On 1 July 1690 the armies of William III and James II fought at the River Boyne.",
-      "consequence": "James fled and did not return, while the war in Ireland continued after the Boyne."
+    primary: {
+      cause: "James II had lost the crown in the revolution of 1688, and he fought in Ireland to take it back from King William III.",
+      what: "On 1 July 1690 the two armies fought across the River Boyne near Drogheda. James’s men were roughly handled, and he left the field.",
+      consequence: "James fled abroad and never came back to England, Scotland or Ireland. Fighting on Irish soil continued, so a single day did not finish the war.",
     },
-    "secondary": {
-      "cause": "The English crown had already passed from James to William III. James carried the contest into Ireland, and William came to stop him. One account sets that contest in the Glorious Revolution and in a European war against Louis XIV. The other stresses a bid to regain the thrones of England and Scotland, with the same wider war behind it. The cause both accounts support is the former king’s fight in Ireland against the king who had replaced him.",
-      "what": "On 1 July 1690 the two armies fought along the Boyne, close to Drogheda. William had landed at Carrickfergus and marched south. James had moved to meet that march. One account says William’s soldiers defeated a force of raw recruits. The other says the attack across the ford went well, yet calls the day militarily indecisive, because the Jacobites drew off in good order. How complete the success was is not agreed, so no single verdict of that kind is stated. The event both accounts date is the battle on the river.",
-      "consequence": "James left after the Boyne and did not come back. One account sends him to France. The other says he fled the country and with that flight gave up his best chance of recovering the crown. Fighting in Ireland did not end on 1 July. One account runs the war on to the Treaty of Limerick in October 1691. The other runs it on to a later defeat at Aughrim. Those endings differ, so no final date is given. What remains is the flight, and a war that outlasted the day."
+    secondary: {
+      cause: "The Glorious Revolution had replaced the Catholic king with William of Orange, Protestant stadtholder of the Dutch Republic, ruling beside Mary II. The deposed king kept French backing, including officers such as the Duke of Berwick and Antoine Caumont, and Irish support under the Earl of Tyrconnell. His ranks were largely raw recruits. His rival brought a larger composite force, Dutch and British, to close the Irish front of a struggle that also served the Grand Alliance against Louis XIV.",
+      what: "William forced a crossing close to the town. The Jacobite troops were badly mauled, yet the main body was not trapped and drew off still formed. In that limited sense the fighting did not become a full destruction. The political act was the loser’s. To his followers’ fury he abandoned Ireland at once, discarding the best chance he still had to regain the three kingdoms in person.",
+      consequence: "The winning king’s position steadied, and England’s wealth stayed available to the alliance against Louis. In Ireland the confessionally charged legacy outran the tactics of one river line. Anglican Protestant power was reinforced by this campaign and by the later ruin of the Jacobite field army. Resistance did not stop when the crossing was forced.",
     },
-    "university": {
-      "cause": "Both accounts open on a kingship that had already changed hands. James II was trying to recover what he had lost, and he chose Ireland as the ground. William III, his successor, brought an army to meet him there. One account reaches that choice through the revolution of 1688, through James’s flight to France and his return to a Catholic population, and through Louis XIV’s interest in the same war. The other reaches it through an invitation that placed William and Mary on the throne in defence of Protestantism, and through a continental league against the same French king. The confessional wording is not identical, and it is not required. The cause the accounts share is James’s Irish campaign against the king who had replaced him.",
-      "what": "The date in both accounts is 1 July 1690, with one of them adding that the day is Old Style. The ground is the Boyne near Drogheda. William’s march had begun at Carrickfergus. James stood to dispute it. From there the accounts refuse a single description of the result. One says William’s army defeated James’s recruits. The other narrates a successful crossing by William’s infantry and then insists the engagement was militarily indecisive, because the opposing army retired intact towards Duleek. Casualty counts, the wounding of William, and the death of Schomberg appear in uneven measure. None of that colour is adopted as the common course. The course adopted is the meeting of the two kings’ armies on that day at the Boyne.",
-      "consequence": "The agreed sequel is political as much as military. James fled and never returned, to France in one account and out of the country in the other. The war in Ireland continued past the Boyne. One account closes that war with the Treaty of Limerick in October 1691. The other closes the Jacobite hope at Aughrim on 12 July 1691, after describing the Boyne itself as indecisive on the field and still a turning point for William’s hold on the crown. Those two endings, and that double judgement, cannot be collapsed. The consequence stated from both is the flight without return, and an Irish war that did not stop on 1 July 1690."
-    }
+    university: {
+      cause: "The river belongs to three histories at once: a succession crisis in the three kingdoms, an Irish conflict of religion and land, and a continental coalition war. Landing in Ireland was the practical alternative to accepting the revolution. The Dutch prince could not ignore that landing without leaving a hostile kingdom behind him while he faced Louis XIV. Dutch officers such as Godert de Ginkel and the Count of Solms show that the day was not a private quarrel between two English claimants. It was the British theatre of a European conflict, fought with inexperienced local levies on one side and a multinational professional force on the other. The Duke of Schomberg died on the winning side, a casualty that underlines how far command had been imported.",
+      what: "The crossing succeeded and the inexperienced infantry suffered heavily, but encirclement failed and a formed army left the ground. Military judgement therefore splits. A result sufficient to drive a claimant out of his kingdoms can still be called incomplete if the opposing host survives to fight the next year. Dynastic success and tactical annihilation are different measures, and both can be true together. Figures of thirty-six thousand against twenty-three thousand five hundred, and losses near five hundred and one thousand five hundred, belong to one muster tradition and are not a shared total. The human fact that does not depend on those tables is sharper. The defeated king fled and did not return.",
+      consequence: "Flight handed over the political prize and embittered memory, because the soldiers had not been annihilated when their claimant deserted them. Organised resistance continued through 1691, to a later crushing defeat at Aughrim and a negotiated settlement at Limerick. Those stops, more than the river, ended Jacobite war as a field campaign in Ireland. Joined with them, the crossing became a foundation of Anglican ascendancy and a date still charged in public memory. On the continent, survival of the winning king preserved the Grand Alliance. His death or defeat here would have shaken England’s place in the struggle against Louis at the moment the coalition most needed English money and ships.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Boyne",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Boyne",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.nam.ac.uk/explore/battle-boyne",
-      "publisher": "National Army Museum"
-    }
-  ]
+      url: "https://www.nam.ac.uk/explore/battle-boyne",
+      publisher: "National Army Museum",
+    },
+  ],
+  story: {
+    cause: "A man had lost his throne. He came to an island to win it back.",
+    what: "The two hosts clashed where a broad stream runs.",
+    consequence: "The man who lost his throne ran and never came again. Island fighting went on.",
+  },
 };
 
 export const williamIii: EraFigure = {
@@ -1059,34 +1134,47 @@ export const poltava1709: EraEvent = {
     "peter_i",
     "charles_xii"
   ],
-  "note": "One account dates the battle 8 July 1709 and names Carl Gustaf Rehnskiöld as commander of the Swedish army that day. The other dates it 27 June 1709 and does not name him. Both place the defeat in 1709 and send Charles XII into exile in the Ottoman Empire.",
+  "note": "The Internet Encyclopedia of Ukraine, in Theodore Mackiw’s article, dates the Swedish attack to the morning of 8 July 1709 and the rout to about eleven, and says Charles, Mazepa, and Kost Hordiienko fled across the Dnipro into Turkish-occupied territory. It gives Peter about 42,500 men and Charles about 31,000. The battle article equates that day with 28 June on the Swedish calendar and 27 June Julian, and 8 July Gregorian, and says Charles and Mazepa escaped into the Ottoman Empire while the rest surrendered at Perevolochna on 11 July 1709. Its Russian strength, 75,000 to 80,000, is not the encyclopedia’s figure. The day used above is 8 July Gregorian.",
   "levels": {
-    "primary": {
-      "cause": "Charles XII of Sweden led an invasion of Russia, and Tsar Peter I was the ruler who stood against him.",
-      "what": "In 1709 the Swedish army was defeated at Poltava, and Charles XII’s campaign came to an end.",
-      "consequence": "Charles XII then left that war and went into exile in the Ottoman Empire."
+    primary: {
+      cause: "Charles XII of Sweden, short of supplies after a hard winter, besieged the Russian fortress of Poltava, and Tsar Peter I marched to relieve it.",
+      what: "On 8 July 1709, by the Gregorian calendar, Peter’s army routed the Swedish attack outside the town.",
+      consequence: "Charles escaped across the Dnieper into Turkish-held territory, and the Swedish campaign in Russia was finished.",
     },
-    "secondary": {
-      "cause": "Sweden and Russia were already at war when Charles XII brought a Swedish army onto Russian soil. He aimed the march at Moscow, was forced off that road, and turned south into Ukraine. Winter in 1708 and 1709 stopped the advance for a season. Peter I remained the Russian ruler through the whole of that campaign. The course the two accounts carry from the invasion to the battlefield is the decision at Poltava in 1709.",
-      "what": "Poltava in 1709 was a defeat for the Swedish army. One account says Peter I commanded the Russians that day and that Carl Gustaf Rehnskiöld commanded the Swedes. The other calls the result a decisive Swedish defeat and the end of Charles’s effort in Ukraine, and it does not name a separate Swedish general. What both record is a Russian victory over the Swedes at that place in that year.",
-      "consequence": "The defeat finished Charles XII’s campaign. He went into exile in the Ottoman Empire. One account adds a ride to the Dnieper with a small party, a surrender by the rest, and a return to Sweden years later. The other ends the campaign at that exile, and later mentions an Ottoman war encouraged by him. What both record is the Swedish loss and Charles’s exile in the Ottoman Empire."
+    secondary: {
+      cause: "Charles had turned south into Ukraine instead of pressing straight on Moscow. Hetman Ivan Mazepa joined him, hoping to keep the Hetmanate from being swallowed by Russia. The winter of 1708–9 and missed help from Turkey left the Swedish army hungry before it ever reached the Vorskla.",
+      what: "From May 1709 Charles besieged Poltava. Peter arrived with a larger army, built a fortified camp, and on 8 July the Swedish infantry attacked the Russian redoubts. Field guns broke the Swedish line. By late morning the attack had collapsed, and Field Marshal Rehnsköld was among the prisoners.",
+      consequence: "Charles, Mazepa, and a small party crossed the Dnieper and fled into Ottoman territory. The rest of the army surrendered at Perevolochna. Russia’s victory at Poltava ended Swedish hopes of deciding the Great Northern War inside Ukraine and left the Hetmanate under tighter Russian control.",
     },
-    "university": {
-      "cause": "Poltava closes a stretch of the Swedish war against Russia, not a quarrel that began on the morning of the fight. Charles XII is the king who led the invasion. Peter I is the tsar opposite him. One narrative also calls him Peter the Great. Each one describes a march pointed at Moscow, a forced abandonment of that aim, a turn south into Ukraine, and a pause through the winter of 1708 and 1709. Scorched earth, surprise attacks, and a frost called the coldest then recorded in Europe are told in a single narrative. They are not needed here. The cause the narratives share is Charles’s invasion, drawn off from Moscow and carried into Ukraine, against the Russia of Peter I, with the decision left until 1709.",
-      "what": "The narratives agree on the place and on the year, and they give the result to Russia. They do not agree on the day. One prints 8 July 1709, puts Peter I in command of the Russian army, and sets Carl Gustaf Rehnskiöld over the Swedes. The other prints 27 June and calls the action a decisive defeat of the Swedish forces, closing Charles’s campaign in Ukraine. A siege before the fighting, a Cossack ally, and the strengths of the two hosts appear in the battle narrative alone. No common day can be taken from that clash, so the battle is dated by the year 1709 alone. The place, the year, and the defeat of the Swedish army stand without it.",
-      "consequence": "Exile in the Ottoman Empire is the sequel both narratives give Charles XII once Poltava is lost. One follows a small party over a river, records a capitulation by the remainder of the army, and much later a homecoming to Sweden. The other states the exile and, in a following season, an Ottoman conflict stirred up by the exile, without those movements. A head-count of the party, a five-year stay, and a December return are not printed in both, so they are not stated as common fact. The consequence the narratives support together is the end of the Swedish campaign and Charles XII’s exile in the Ottoman Empire."
-    }
+    university: {
+      cause: "Poltava is the hinge of the Great Northern War, but the road to it runs through Ukrainian politics as much as through Swedish logistics. Theodore Mackiw’s encyclopedia article makes Ivan Mazepa’s break with Peter the condition of Charles’s turn south of Smolensk. The Swedish king refused the retreat his generals wanted and sat down before a fortress he could not storm. Peter’s decision to fight a prepared battle, rather than to keep trading space, is what turned that siege into a general action.",
+      what: "Calendar usage is the first scholarly trap. The battle article equates 28 June Swedish, 27 June Julian, and 8 July Gregorian. Mackiw narrates the dawn attack as 8 July and the rout by about eleven. Strengths in that article, roughly 42,500 Russians against 31,000 Swedes, do not match the battle article’s Russian relief force of 75,000 to 80,000. Peter Englund’s Battle of Poltava, listed in the same bibliography, is one of the modern narratives built on this discrepancy of returns. The shared event is a Swedish assault on a prepared Russian camp that failed.",
+      consequence: "The strategic result is clearer than the headcount. Charles’s escape into Turkish-held land, and the capitulation of Lewenhaupt’s remnant at Perevolochna, removed the field army that had been Sweden’s instrument since 1700. Mazepa’s gamble failed with it, and Russian military rule in the Hetmanate tightened. Poltava did not end the Great Northern War, which ran on to 1721, but it ended the possibility that Charles would dictate peace from inside Russia. Later Russian memory, including the battlefield museum opened in 1950, treated the day as the birth of imperial status.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Poltava",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Poltava",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Peter_the_Great",
-      "publisher": "New World Encyclopedia"
-    }
-  ]
+      url: "https://en.wikipedia.org/wiki/Battle_of_Poltava",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CO%5CPoltavaBattleof.htm",
+      publisher: "Internet Encyclopedia of Ukraine",
+    },
+    {
+      url: "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CO%5CPoltavaBattleof.htm",
+      publisher: "Internet Encyclopedia of Ukraine",
+    },
+  ],
+  story: {
+    cause: "Charles XII marched into Russia, and Peter’s army stood against him.",
+    what: "In July 1709 the Swedes were routed at Poltava.",
+    consequence: "Charles fled south, and his Russian campaign ended.",
+  },
 };
 
 export const peterI: EraFigure = {
@@ -1153,34 +1241,47 @@ export const rocroi1643: EraEvent = {
   "figures": [
     "great_conde"
   ],
-  "note": "One account dates the battle 19 May 1643 and names Francisco de Melo as the Spanish commander. The other gives the year 1643 without that day or that name. One calls the victor the Duke of Enghien, later the Great Condé. The other also gives Louis II de Bourbon and Duc d’Enghien.",
+  "note": "Larousse dates the victory of the duc d’Enghien, the future Great Condé, over the Spanish to 19 May 1643, names don Francisco de Melo, and describes Gassion’s cavalry and the breaking of the tercios. It gives Melo 20,000 infantry and 8,000 cavalry against 14,000 infantry and 6,000 cavalry, with 7,000 Spanish dead and 6,000 prisoners. The battle article dates a French victory at Rocroi to 19 May 1643 and names the Great Condé and Francisco de Melo, with strengths near 23,000 on each side and different loss figures. The shared facts are the day, the place, the commanders, and the French victory. The troop totals are not.",
   "levels": {
-    "primary": {
-      "cause": "France and Spain were fighting in the Thirty Years’ War, and the Duke of Enghien led a French army.",
-      "what": "In 1643 the Great Condé defeated the Spanish army at the Battle of Rocroi.",
-      "consequence": "The Spanish force was beaten, and the victory at Rocroi belonged to France."
+    primary: {
+      cause: "In the war between France and Spain, Francisco de Melo led a Spanish army to take Rocroi, on the northern frontier, and threaten the road toward Paris.",
+      what: "On 19 May 1643 Louis II de Bourbon, the duc d’Enghien and later the Great Condé, defeated that army outside the town.",
+      consequence: "The Spanish force was broken, and the victory at Rocroi made Enghien’s name as a French commander.",
     },
-    "secondary": {
-      "cause": "The Thirty Years’ War still had France in the field against Spain when the armies met at Rocroi. The French were led by the Duke of Enghien, whom both accounts also call the Great Condé. One account adds that he was twenty-one and that the Spanish general was Francisco de Melo. The other gives him the name Louis II de Bourbon, Prince de Condé, and Duc d’Enghien, and it does not name the Spanish general. The cause they share is a French army under that prince, set against a Spanish army, in 1643.",
-      "what": "The battle was fought at Rocroi in 1643, and the Great Condé defeated the Spanish. One account dates the day 19 May, soon after a new king came to the French throne, and it dwells on the Spanish infantry. The other gives the year, the place, and the Spanish defeat, and it says the victory led on towards negotiations. The pike formations and the May day are not in both. The course both record is a French victory over the Spanish at Rocroi in 1643.",
-      "consequence": "Spain’s army lost the field at Rocroi, and the Great Condé’s French army won it. One account treats that loss as the end of a long Spanish reputation in battle and the start of French predominance. The other treats the victory as a step that led to negotiations among the powers still in the war. Those wider judgements are not the same, so neither is stated as the result. The result both accounts support is the defeat of the Spanish army at Rocroi in 1643."
+    secondary: {
+      cause: "Melo, governor of the Spanish Netherlands, tried to use the deaths of Richelieu and Louis XIII to strike while the French court was unsteady. He brought veteran infantry and cavalry against the border fortress of Rocroi, with the Aisne and Marne valleys beyond it. Enghien, still in his early twenties and watched by the old Marshal de L’Hospital, had been told not to gamble, and marched to the relief anyway.",
+      what: "The armies faced each other on the plateau on 18 May, and fought the next morning. Gassion’s French cavalry on the right broke the Duke of Albuquerque’s horse. Enghien then swung onto the other Spanish wing and, after clearing it, turned against the tercios in the centre. Bossuet later called that infantry a bristling mass of pikes. Three charges were needed to break it.",
+      consequence: "Melo escaped capture. Bernard de Fontaine, commanding the tercios, was killed. Larousse counts thousands of Spanish dead and prisoners and the loss of the guns. The old claim that the tercio could not be beaten did not survive the day. Enghien, soon called the Great Condé, had won the first great victory of Louis XIV’s reign.",
     },
-    "university": {
-      "cause": "Rocroi belongs to the Thirty Years’ War, with France engaged against Spain. The prince at the head of the French army is the Duke of Enghien in one narrative and, in both, the man remembered as the Great Condé. The fuller style Louis II de Bourbon, Prince de Condé, and Duc d’Enghien is printed in the war narrative. The battle narrative adds his youth and the name Francisco de Melo for the Spanish command. Youth and that Spanish name are not common property. What the narratives share is a French army under the Great Condé, facing a Spanish army, in the war, in 1643.",
-      "what": "Both narratives place a French victory over Spain at Rocroi in 1643 and attach it to the Great Condé. They do not share a calendar day. The battle narrative prints 19 May 1643 and describes the shock to the Spanish infantry formations that had dominated European fields. The war narrative prints the year and says the defeat led towards talks. The May date, the infantry legend, and the talks are each in one narrative only, so the fighting is not dated more finely than the year. The action they both describe is the Great Condé’s defeat of the Spanish at Rocroi in 1643.",
-      "consequence": "The Spanish army was defeated, and the French side under the Great Condé held the success. Beyond that point the narratives part. One carries the victory forward as a blow to Spanish military standing and a mark of rising French weight in Europe. The other carries it forward into negotiations that belong to the closing of the wider war. A shattered reputation and a conference table are not the same claim, and neither is required by both texts. The consequence they support together is France’s defeat of the Spanish army at Rocroi in 1643, under the Great Condé."
-    }
+    university: {
+      cause: "Rocroi sits at the join of the Thirty Years’ War and the Franco-Spanish war that outlasted the Peace of Westphalia. France had entered openly in 1635 to break a Habsburg ring, and the northern frontier remained the dangerous side, as Corbie had already shown. Melo’s thrust assumed that a child king and a new regency would paralyse the army of Picardy. Louis XIII, before his death, had entrusted that army to Enghien. The battle was therefore a political test of the regency of Anne of Austria as well as a tactical engagement.",
+      what: "Larousse’s history of France, following Bossuet’s funeral oration for Condé, describes Gassion’s cavalry, trained in the aggressive Swedish manner, crushing one Spanish wing, and Enghien riding the same squadrons around the other before falling on the pike squares. The battle article names the same French commander, the Great Condé, and Francisco de Melo, and dates the French victory to 19 May 1643 at Rocroi. Printed strengths differ by several thousand men, and the Spanish casualty ranges are wider still. The shared core is the date, the place, the two commanders, and a French victory over the tercios.",
+      consequence: "The disappearance of the tercio’s reputation changed how European armies thought about infantry that stood still under cavalry. Condé’s glory also became a political danger: the same prince later led the Fronde against the regency whose military honour he had saved at Rocroi. For the war of 1635–1659, the battle did not by itself force peace, but it ended the period in which a Spanish field army could expect to march into Champagne unopposed. Westphalia, five years later, settled the Empire while France and Spain fought on.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Rocroi",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Rocroi",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Thirty_Years%27_War",
-      "publisher": "New World Encyclopedia"
-    }
-  ]
+      url: "https://en.wikipedia.org/wiki/Battle_of_Rocroi",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.larousse.fr/archives/histoire_de_france/page/1113",
+      publisher: "Larousse",
+    },
+    {
+      url: "https://www.larousse.fr/archives/histoire_de_france/page/1113",
+      publisher: "Larousse",
+    },
+  ],
+  story: {
+    cause: "A Spanish army was attacking a French border town.",
+    what: "On 19 May 1643 the young French leader beat it at Rocroi.",
+    consequence: "France won the field, and the Spanish army was broken.",
+  },
 };
 
 export const greatConde: EraFigure = {
@@ -1227,34 +1328,39 @@ export const dettingen1743: EraEvent = {
     "duke_of_noailles",
     "duke_of_gramont"
   ],
-  "note": "One account says the Earl of Stair held operational control and calls the king’s command nominal. The other says George II took command on 19 June and set Stair’s views aside. Both date the battle 27 June 1743, with the king present, and name the Dukes of Noailles and Gramont on the French side.",
+  "note": "The National Army Museum dates the action 27 June 1743 in southern Germany and calls it the last battle in which a reigning British monarch led his troops. It names Stair as commander of the Pragmatic Army and records the row over aid to Maria Theresa. Wikipedia’s summary treats Stair’s control as operational and the king’s command as nominal, names Noailles and Gramont, and prints allied losses of 2,332 against French losses of 3,000 to 4,500.",
   "levels": {
-    "primary": {
-      "cause": "In the War of the Austrian Succession, King George II’s British, Hanoverian and Austrian army faced a French army under the Duke of Noailles.",
-      "what": "On 27 June 1743 that allied army defeated the French at Dettingen, and George II led his troops in the battle.",
-      "consequence": "The French were beaten, and this was the last battle a reigning British monarch led in person."
+    primary: {
+      cause: "After Emperor Charles VI died, several powers refused to let his daughter Maria Theresa keep the Habsburg lands. France advanced in Germany, and Britain joined Hanover and Austria to block that move.",
+      what: "On 27 June 1743 the allied army beat the French at Dettingen in southern Germany. King George II went into the fight with his soldiers, something no later reigning British monarch has done.",
+      consequence: "The French were pushed back. People in Britain remembered the day because their king had stood under fire, and the crown never again took personal command in battle.",
     },
-    "secondary": {
-      "cause": "The War of the Austrian Succession set a French army against troops of Britain, Hanover and Austria. George II, king in Britain and elector in Hanover, was with the allies. The Duke of Noailles commanded the French, and the Duke of Gramont led French troops at the village. One account gives operational control to the Earl of Stair and calls the king’s command nominal. The other says the king took command on 19 June. The cause both support is that allied army, with George II, facing Noailles.",
-      "what": "On 27 June 1743 the allies defeated the French at Dettingen, by the River Main. George II led his men, and both accounts call this the last time a reigning British monarch led troops in battle. One account posts Gramont, called Noailles’s nephew, on the road with a large force. The other says Gramont crossed the Main towards the village and left the ground he had been told to hold. The dated victory and the two French names are what both record.",
-      "consequence": "France lost the day and George II’s allies won it. Both accounts treat the battle as the last a reigning British monarch led in person. One adds that the wider war barely shifted and calls the day a happy escape. The other records rejoicing in Britain and a withdrawal to Hanau rather than a pursuit. Those sequels differ. The result they share is the allied victory at Dettingen on 27 June 1743, with the king leading his troops."
+    secondary: {
+      cause: "Charles VI’s death on 20 October 1740 opened the War of the Austrian Succession, because the Pragmatic Sanction of 1713 had named his daughter sole heiress and rival courts rejected it. George II, Elector of Hanover as well as king in London, feared a Bourbon push among the German states and danger to the Austrian Netherlands. Parliament voted the queen a subsidy plus soldiers, amid complaints that the electorate was being rescued with British cash. John Dalrymple, Earl of Stair, was appointed over the Pragmatic Army of British, Hanoverian and Austrian regiments.",
+      what: "Beside Dettingen on that June day, the Duke of Noailles lost to the mixed column he had hoped to trap. The Duke of Gramont hurried his men into contact before the snare closed. Stair had managed the approach, yet the sovereign was mounted with the troops and took the credit. It remained a local allied success, with years of campaigning still ahead.",
+      consequence: "Noailles’s attempt to bottle the Pragmatic Army collapsed. Neither Flanders nor the succession itself was settled by the musketry. London kept a picture of an elector under fire, and MPs went on quarrelling over whether national money had purchased Hanoverian safety instead of a truly British object.",
     },
-    "university": {
-      "cause": "Dettingen is an action of the War of the Austrian Succession. The allied side joined British, Hanoverian and Austrian troops. George II stood with them, king in Britain and elector in Hanover. Opposite them the Duke of Noailles commanded the French army, and the Duke of Gramont commanded a body of it at the village. The narratives disagree about who directed the allies. One gives operational control to the Earl of Stair and calls the royal command nominal. The other says that on 19 June the king took the command and would not hear Stair. The June date of that arrival is not in both. The cause they share is nevertheless clear: an allied army with George II present, against the French army of Noailles, Gramont among its officers.",
-      "what": "The day both narratives print is 27 June 1743, at Dettingen near the Main. The allied army defeated the French. George II is the monarch who led troops there, and each narrative calls the occasion the last of its kind for a reigning British king. Gramont is the French officer posted at the village. One narrative makes him Noailles’s nephew, with a printed strength, holding the road to Hanau. The other has him cross the river and advance beyond the ravine he had been told to keep in front. Those particulars of the ground stay with the narrative that gives them. The action common to both is the allied victory on that June day, the king with the army, Noailles in French command, and Gramont on the French side at the village.",
-      "consequence": "The French defeat and the allied victory are the military result. Both narratives then mark the reigning monarch’s personal leadership as the last such case. They do not mark the political result in the same words. One says the day scarcely moved the larger war. The other speaks of celebration in Britain and of the army falling back on Hanau instead of pressing the beaten French. A quotation that calls the day a happy escape belongs to one narrative only. The consequence stated here is the one both support: victory for George II’s allies at Dettingen on 27 June 1743, remembered as the last battle a reigning British monarch led."
-    }
+    university: {
+      cause: "The personal union turned a German succession crisis into a Westminster argument. George’s electorate lay inside the Holy Roman Empire, so Bourbon encroachment on imperial soil touched his princely stake, while ministers also watched the southern Netherlands as a shore opposite English commerce. Critics denounced the aid package, a heavy cash grant and a troop contingent, as a sacrifice of insular priorities to Hanover. Stair’s commission was publicly limited to upholding the 1713 settlement, a defensive brief rather than a war of conquest. That language was political insurance. The same House that funded German regiments stayed suspicious of continental entanglements, and the army’s very name, Pragmatic, was meant to signal restraint.",
+      what: "Noailles intended to pin the allied host against the Main and sever its retreat with a detached wing. Gramont spoiled the design by rushing the collision, and the afternoon became a frontal struggle rather than an ambush. George stood in the press. Writers on the campaign divide over the chain of authority. Stair is credited with the scheme and with routine direction, whereas the monarch is cast either as a figurehead or as the man who took the reins once firing started. His presence, and the French leadership of Noailles and Gramont, are not in doubt. The sharper question is whether the afternoon belongs to Stair’s craft or to the last royal battle-day in the British past.",
+      consequence: "Survival of the Pragmatic Army, not a decision of the war, was the military yield. France stayed in arms, and the Netherlands remained a prize for later seasons, Fontenoy among them. Public memory in the kingdom fastened on symbolism and the constitution: a crowned ruler had shared the infantry’s danger, and no heir has done the like. The fiscal quarrel outlasted the smoke. Opponents insisted Hanoverian security had been bought with national funds, so the engagement fed a lasting dispute about whether the dynastic link dragged the realm into German fights.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Dettingen",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Dettingen",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.nam.ac.uk/explore/battle-dettingen",
-      "publisher": "National Army Museum"
-    }
-  ]
+      url: "https://www.nam.ac.uk/explore/battle-dettingen",
+      publisher: "National Army Museum",
+    },
+  ],
+  story: {
+    cause: "A quarrel broke out over a crown. A crowned ruler’s mixed fighters met the enemy.",
+    what: "The mixed fighters beat the enemy. The crowned ruler stood among his own men.",
+    consequence: "The enemy lost. No sitting ruler of those islands has since guided fighters himself.",
+  },
 };
 
 export const georgeIi: EraFigure = {
@@ -1695,7 +1801,20 @@ export const diu1509Place: EraLine = {
       "lng": 70.9853635
     }
   ],
-  "sources": diu1509.sources
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Diu",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Portuguese_Empire",
+      "publisher": "New World Encyclopedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Afonso_de_Albuquerque",
+      "publisher": "New World Encyclopedia"
+    }
+  ]
 };
 
 export const diu1509Links: EraLink[] = [
@@ -1715,7 +1834,16 @@ export const myeongnyang1597Place: EraLine = {
   mover: "Joseon",
   summary: "In October 1597 Yi Sun-sin defeated a much larger Japanese fleet at the Myeongnyang Strait with 13 ships.",
   waypoints: [{ name: "Myeongnyang", lat: 34.5706394, lng: 126.3074853 }],
-  sources: myeongnyang1597.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Yi_Sun-sin",
+      "publisher": "New World Encyclopedia"
+    }
+  ],
 };
 
 export const myeongnyang1597Links: EraLink[] = [
@@ -1736,7 +1864,16 @@ export const tondibi1591Place: EraLine = {
     { name: "Timbuktu", lat: 16.7719091, lng: -3.0087272 },
     { name: "Djenné", lat: 13.9051631, lng: -4.5548581 },
   ],
-  sources: tondibi1591.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tondibi",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Songhai_Empire",
+      "publisher": "New World Encyclopedia"
+    }
+  ],
 };
 
 export const tondibi1591Links: EraLink[] = [
@@ -1755,7 +1892,20 @@ export const nagashino1575Place: EraLine = {
   mover: "Japan",
   summary: "On 28 June 1575 an allied army defeated the Takeda force at Nagashino.",
   waypoints: [{ name: "Nagashino", lat: 34.9325634, lng: 137.5761886 }],
-  sources: nagashino1575.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Nagashino",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Tokugawa_Ieyasu",
+      "publisher": "New World Encyclopedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Oda_Nobunaga",
+      "publisher": "New World Encyclopedia"
+    }
+  ],
 };
 
 export const nagashino1575Links: EraLink[] = [
@@ -1775,7 +1925,16 @@ export const constantinopleMohacs1526: EraLine = {
     { name: "Constantinople", lat: 41.0063810, lng: 28.9758715 },
     { name: "Mohács", lat: 45.9933836, lng: 18.6821079 },
   ],
-  sources: mohacs1526.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Battle_of_Mohacs",
+      "publisher": "New World Encyclopedia"
+    }
+  ],
 };
 
 export const mohacs1526Links: EraLink[] = [
@@ -1791,7 +1950,16 @@ export const santaFe1680Place: EraLine = {
   mover: "Pueblo",
   summary: "On 10 August 1680 the Pueblo Revolt began, and by 21 August the Spanish no longer held Santa Fe.",
   waypoints: [{ name: "Santa Fe", lat: 35.6876096, lng: -105.938456 }],
-  sources: puebloRevolt1680.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pueblo_Revolt",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Pueblo_people",
+      "publisher": "New World Encyclopedia"
+    }
+  ],
 };
 
 export const santaFe1680Links: EraLink[] = [
@@ -1813,7 +1981,20 @@ export const panipat1526Place: EraLine = {
       "lng": 76.9771681
     }
   ],
-  "sources": panipat1526.sources
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Babur",
+      "publisher": "New World Encyclopedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Mughal_Empire",
+      "publisher": "New World Encyclopedia"
+    }
+  ]
 };
 
 export const panipat1526Links: EraLink[] = [
@@ -1839,7 +2020,16 @@ export const sekigahara1600Place: EraLine = {
       "lng": 136.4680349
     }
   ],
-  "sources": sekigahara1600.sources
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Sekigahara",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Tokugawa_Ieyasu",
+      "publisher": "New World Encyclopedia"
+    }
+  ]
 };
 
 export const sekigahara1600Links: EraLink[] = [
@@ -1865,7 +2055,16 @@ export const poltava1709Place: EraLine = {
       "lng": 34.5507948
     }
   ],
-  "sources": poltava1709.sources
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Poltava",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Peter_the_Great",
+      "publisher": "New World Encyclopedia"
+    }
+  ]
 };
 
 export const poltava1709Links: EraLink[] = [
@@ -1901,7 +2100,16 @@ export const lepanto1571Place: EraLine = {
       "lng": 21.8287498
     }
   ],
-  "sources": lepanto1571.sources
+  "sources": [
+    {
+      url: 'https://www.britannica.com/event/Battle-of-Lepanto',
+      publisher: 'Britannica',
+    },
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Lepanto',
+      publisher: 'Wikipedia',
+    },
+  ]
 };
 
 export const lepanto1571Links: EraLink[] = [
@@ -1932,7 +2140,16 @@ export const boyne1690Place: EraLine = {
       "lng": -6.4084653
     }
   ],
-  "sources": boyne1690.sources
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Boyne",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.nam.ac.uk/explore/battle-boyne",
+      "publisher": "National Army Museum"
+    }
+  ]
 };
 
 export const boyne1690Links: EraLink[] = [
@@ -1963,35 +2180,40 @@ export const stAugustine1565: EraEvent = {
   "figures": [
     "pedro_menendez"
   ],
-  "note": "One account calls Menéndez Florida’s first governor and says the ships sighted land on 28 August. The other says he landed among the Timucua. A French fort and a chaplain’s mass are in one account only. Both date the founding of St Augustine in Florida by the Spanish admiral Pedro Menéndez de Avilés to 8 September 1565.",
+  "note": "Both date the founding by Pedro Menéndez de Avilés to 8 September 1565. The Florida Museum adds the Timucua, the comparison with Jamestown, and daily life from archaeology. A seniority note distinguishes St Augustine from San Juan.",
   "mapNote": "St Augustine is the Florida town Pedro Menéndez de Avilés founded on the Atlantic coast on 8 September 1565.",
   "levels": {
-    "primary": {
-      "cause": "Pedro Menéndez de Avilés, a Spanish admiral, undertook to establish a Spanish colony on the coast of Florida.",
-      "what": "On 8 September 1565 he founded St Augustine in Florida and gave the settlement that name.",
-      "consequence": "Spain then held St Augustine, the Florida settlement Menéndez had founded on that day."
+    primary: {
+      cause: "Pedro Menéndez de Avilés sailed to plant a lasting Spanish town on the Atlantic shore of Florida.",
+      what: "On 8 September 1565 he founded St Augustine and gave the new settlement that name.",
+      consequence: "The town stayed lived in from that day, the oldest European-founded place in the mainland United States still occupied.",
     },
-    "secondary": {
-      "cause": "Spain’s admiral Pedro Menéndez de Avilés carried a colony to the Atlantic shore of Florida. One account calls him Florida’s first governor and says his ships had sighted land on 28 August, the feast of St Augustine, eleven days before the town was begun. The other says he landed among the Timucua and established the colony there. The governor’s title, the earlier landfall, and the Timucua are each in one account. The cause both support is Menéndez’s voyage to found a Spanish colony in Florida.",
-      "what": "On 8 September 1565 Menéndez founded the settlement and named it St Augustine. One account says the Spanish admiral founded it that day on the Atlantic coast of northeastern Florida. The other says he named it St Augustine on that date after landing in Florida and establishing the colony. A mission, a mass, and a French fort to the north are told in a single account. The course both record is the founding of St Augustine in Florida on 8 September 1565 by Pedro Menéndez de Avilés.",
-      "consequence": "The Spanish settlement at St Augustine endured. One account calls it the oldest continuously inhabited European-established settlement in the contiguous United States. The other calls it the oldest continuously occupied European town in the United States, already old when the English later founded Jamestown. The word contiguous, and the comparison with Jamestown, are not in both. The result they share is a Spanish town at St Augustine in Florida, founded by Menéndez on 8 September 1565, and still described as continuously occupied."
+    secondary: {
+      cause: "Spain needed a foothold that would hold the Florida peninsula already claimed for the crown. Earlier camps had failed. Menéndez, an admiral with a conquistador’s commission, chose a coastal site among the Timucua and meant the post to endure.",
+      what: "He landed, named the place for Augustine of Hippo, and on 8 September 1565 began the settlement of St Augustine. Soldiers, sailors, and soon a wider colonial population turned a beachhead into a garrison town.",
+      consequence: "For two centuries Spaniards, American-born criollos, Indigenous people, Africans, and families of mixed ancestry shared a remote frontier post. When imperial rule later changed, the streets were still inhabited and the place kept its name.",
     },
-    "university": {
-      "cause": "Florida’s Atlantic shore was where a Spanish colony was to stand, and the officer who brought the people was the admiral Pedro Menéndez de Avilés. A longer telling adds his style as the territory’s first governor, a sighting of land on 28 August, and a saint’s feast from which the place would take its name. A shorter telling says only that he came ashore among the Timucua and planted the colony. Rivalry with a French captain, and a fort already on the St Johns, stay in the longer telling and are not used here. Governorship, the feast, and the Timucua each appear once. Both tellings agree that Menéndez came to plant a Spanish colony in Florida.",
-      "what": "The shared date is 8 September 1565, and the town is St Augustine. In the longer telling the admiral formally began the place that day, under the Spanish form San Agustín, on the northeastern Atlantic littoral. In the shorter telling he christened it St Augustine on that September date, once the colony had been planted. A mass by the chaplain, a mission beside the landing, and a brush with French vessels days before are confined to the longer telling. Those extras do not change the day or the town. Both tellings describe Menéndez beginning St Augustine in Florida on 8 September 1565.",
-      "consequence": "The outpost lasted. The longer telling calls the city the oldest European settlement still inhabited in the contiguous United States, and the seat of Spanish Florida across two centuries. The shorter telling calls it the oldest European town still occupied in the United States, and observes that forty-two years passed before English people began Jamestown. Capital status, that span of years, and the adjective contiguous are each single-telling details. What both allow is a Spanish outpost at St Augustine in Florida, begun by Menéndez on 8 September 1565, and described by each telling as occupied without a break."
-    }
+    university: {
+      cause: "Colonial archaeologists set the landing in a longer imperial enterprise: an admiral establishing a colony beside Timucua communities, not an empty shore waiting for Europeans. The political aim was retention of La Florida for the monarchy after earlier contacts had produced no permanent town. Continuous occupation, rather than the mere act of naming, is what later writers treat as the founding claim, and they contrast it with camps that were abandoned.",
+      what: "The calendar point is 8 September 1565, when the settlement received the name of Augustine of Hippo. Pedro Menéndez de Avilés, conquistador and admiral, planted what became the oldest continuously occupied town of European origin in the contiguous United States. San Juan, on Puerto Rico, is older among places later brought under United States sovereignty. Excavated home sites, discarded tools, and the traces of hardship show the daily life of a garrison on a difficult coast.",
+      consequence: "Between the founding and the Spanish departure in 1763 the community became a multi-ethnic society unusual in colonial North America, with criollos, mission congregations, Africans, and Indigenous residents beside peninsular Spaniards. Much of that social history is known from artefacts rather than from official correspondence alone. Historians of the First Colony therefore read St Augustine less as a single landing and more as two centuries of rebuilding after disaster, disease, and rival imperial pressure.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/St._Augustine,_Florida",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/St._Augustine,_Florida",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.floridamuseum.ufl.edu/staugustine/",
-      "publisher": "Florida Museum of Natural History"
-    }
-  ]
+      url: "https://www.floridamuseum.ufl.edu/staugustine/",
+      publisher: "Florida Museum of Natural History",
+    },
+  ],
+  story: {
+    cause: "A ship commander promised a new home on a far shore.",
+    what: "He started a tiny seaside place and called it for a saint.",
+    consequence: "People from his homeland lived in that seaside place from then on.",
+  },
 };
 
 export const pedroMenendez: EraFigure = {
@@ -2034,35 +2256,48 @@ export const jamestown1607: EraEvent = {
     "christopher_newport",
     "john_smith"
   ],
-  "note": "One account times the voyage at four months and names Susan Constant, Discovery, and Godspeed. The other times it at five months. One prints James Fort and 4 May 1607 old style beside 14 May new style, and a brief abandonment in 1610. The other prints Jamestown Island and a starving time. Both date the establishment of Jamestown, the first permanent English settlement, to 14 May 1607, on the James River in the Virginia Colony, under Captain Christopher Newport.",
+  "note": "Historic Jamestowne states that Virginia Company settlers landed on Jamestown Island on 14 May 1607, about sixty miles from the mouth of the Chesapeake Bay. The settlement article dates the choice of ground to 14 May 1607 and names the London Company and King James. The National Park Service dates the choice of Jamestown to 13 May 1607, names Susan Constant, Godspeed, and Discovery, sailing from 6 December 1606, and calls the result the first permanent English settlement in North America. The day used above is 14 May. The Park Service’s 13 May is the disagreement.",
   "mapNote": "Jamestown stood on the James River in the Virginia Colony, where the English settlement was established on 14 May 1607.",
   "levels": {
-    "primary": {
-      "cause": "Captain Christopher Newport led three English ships of the Virginia Company of London to begin a colony on the James River.",
-      "what": "On 14 May 1607 the colonists established Jamestown, the first permanent English settlement, on the James River in the Virginia Colony.",
-      "consequence": "England then had a permanent settlement at Jamestown on the James River in Virginia."
+    primary: {
+      cause: "The Virginia Company of London sent settlers to the Chesapeake to plant a colony for King James I.",
+      what: "On 14 May 1607 they began Jamestown on Jamestown Island, up the James River from the mouth of the bay.",
+      consequence: "Jamestown became the first permanent English settlement in North America, and the colony held on there.",
     },
-    "secondary": {
-      "cause": "The Virginia Company of London held a charter for an English colony and sent three ships under Captain Christopher Newport. One account times that ocean passage at four months and names the vessels Susan Constant, Discovery, and Godspeed. The other times the passage at five months and has Newport’s ships make a first landing at Cape Henry in April 1607, before a safer site was required. Voyage length and the ships’ names are each printed once. The cause both support is Newport’s company fleet, ordered to found an English colony in Virginia.",
-      "what": "Both accounts place the settlement at Jamestown on the James River and date it 14 May 1607. One calls it the first permanent English settlement in North America, on Jamestown Island inland from Chesapeake Bay. The other calls it the first permanent settlement in the Americas, raised as James Fort on the river’s northeast bank in the Colony of Virginia, and prints 4 May old style beside 14 May new style. Island, fort-name, and the old-style numeral are not shared. The course they share is the founding of Jamestown on the James River on 14 May 1607.",
-      "consequence": "From that May day England held a permanent settlement at Jamestown. One account says the colony lived on to become the first lasting English colony in the present United States, after a starving time in which most settlers died. The other records a brief abandonment in 1610 and still dates permanent English settlement in the Americas from the 1607 planting. Hunger and that later gap are not the same statement. The result both support is the permanent English settlement at Jamestown on the James River."
+    secondary: {
+      cause: "Three ships, Susan Constant, Godspeed, and Discovery, left England in December 1606 with a little over a hundred men and boys. The Company wanted a site that Spanish ships could not easily surprise, with deep water at the bank so the vessels could lie close in. The James River, named for the king, offered that inland reach.",
+      what: "On 14 May 1607 the settlers landed on Jamestown Island, about sixty miles from the Chesapeake mouth, and started a wooden fort. Within days Powhatan fighters attacked, and the newcomers palisaded a triangular fort with bulwarks at the corners. The National Park Service dates the choice of the same ground to 13 May, one day earlier.",
+      consequence: "The settlement survived its early hunger, including a brief decision to abandon it in 1610 that was reversed when Lord Delaware’s ships arrived. It remained England’s foothold in Virginia after Roanoke had vanished. From that fort grew the colony that later English governments treated as their first lasting American plantation.",
     },
-    "university": {
-      "cause": "London merchants of the Virginia Company fitted out the voyage that carried English colonists to the Chesapeake. Captain Christopher Newport had charge of the three ships. One narrative measures the crossing as four months, with calls in the Canaries, in Spain, and at Puerto Rico, a mainland departure on 10 April 1607, and landfall on 26 April at Cape Henry. The other measures five months at sea and an April landing at Cape Henry, after which the men sought a safer spot, raised a cross, and explored Hampton Roads and a tributary named for King James I. Months at sea, those calls, and the cross each belong to one narrative. What they share is Newport’s command of the ships and their coming into Virginia to found an English colony along the James.",
-      "what": "The narratives agree that the ground was taken on 14 May 1607 and named Jamestown, beside the James River. One sets it on Jamestown Island, inland from Chesapeake Bay, picked for deep water and as a defence against Spanish ships, though the spot was swampy. The other sets James Fort on the northeast bank, in the Colony of Virginia, near the later town of Williamsburg, and writes the civil day as 4 May old style beside 14 May new style. A river island chosen to miss Spanish patrols appears in that second narrative alone. Mileage, the fort’s formal name, Williamsburg, and the old-style figure stay outside the common account. Both describe the founding, on 14 May 1607, of Jamestown, the first permanent English settlement, on the James River.",
-      "consequence": "The new town stood, and both narratives treat the May planting as the start of permanent English settlement in America. One follows the story into a starving time of 1609 and 1610, when more than four fifths of the people died, and into a relief that kept the place from being given up. The other notes a short desertion in 1610 and another after 1699, while still counting the settlement as permanent from the May of 1607. Death rates, the relief fleet, and the later emptying of the town are each kept to one narrative. They show how thin the first years were. They are not the result recorded here. The consequence both narratives support is that England held a permanent settlement at Jamestown on the James River from 14 May 1607."
-    }
+    university: {
+      cause: "Jamestown was a chartered company venture, not a royal fleet in the Spanish pattern. The Virginia Company of London’s instructions pushed the captains toward a defensible river site rather than an open beach. Edward Maria Wingfield was chosen president of the council in April 1607, before the island was occupied, so the political frame of the colony existed before the fort did. The ships named in the Park Service narrative, Susan Constant, Godspeed, and Discovery, are the usual identification of the 1606 sailing.",
+      what: "The one-day gap between 13 May and 14 May is a dating problem, not two foundings. Historic Jamestowne, which excavates James Fort with the National Park Service, states that the Company settlers landed on the island on 14 May 1607. The Park Service’s short history says they picked Jamestown on 13 May. Both describe the same island, the same company, and the same king’s name. Archaeologists have since fixed the fort on ground once thought lost to the river, which confirms the place more firmly than it settles the calendar day.",
+      consequence: "Calling Jamestown the first permanent English settlement sets it against Roanoke, which disappeared, and against earlier seasonal camps. Permanence here means a colony that was reoccupied after the Starving Time and still stood when Virginia became a royal government, not a town that never emptied. The 1610 abandonment, halted by Lord Delaware, shows how close that permanence came to failing. The political result was an English Chesapeake colony whose later tobacco economy and representative assembly grew from this fortified camp.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Jamestown,_Virginia",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Jamestown,_Virginia",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Jamestown_Settlement",
-      "publisher": "New World Encyclopedia"
-    }
-  ]
+      url: "https://en.wikipedia.org/wiki/Jamestown,_Virginia",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://historicjamestowne.org/history/history-of-jamestown/",
+      publisher: "Historic Jamestowne",
+    },
+    {
+      url: "https://www.nps.gov/jame/learn/historyculture/a-short-history-of-jamestown.htm",
+      publisher: "National Park Service",
+    },
+  ],
+  story: {
+    cause: "English ships came to start a home on a river.",
+    what: "In May 1607 they began Jamestown beside the James.",
+    consequence: "That river place stayed as England’s lasting settlement.",
+  },
 };
 
 export const christopherNewport: EraFigure = {
@@ -2128,35 +2363,40 @@ export const quebec1608: EraEvent = {
   "figures": [
     "samuel_de_champlain"
   ],
-  "note": "One account titles the episode the founding of 1608, says Champlain founded the city of Quebec that year, and dates the arrival 3 July, at the foot of Cap Diamant. The other says he founded Quebec City on 3 July 1608. A lieutenant’s rank, Honfleur, and the name New France are each in one account. Both date the founding of the city to 3 July 1608.",
+  "note": "Wikipedia dates Quebec’s founding to 3 July 1608 and gives Champlain’s birth as 13 August 1574 at Hiers-Brouage or La Rochelle. The Dictionary of Canadian Biography dates the sailing from Honfleur to 13 April and the landing at Tadoussac to 3 June 1608, and stresses Huguenot links beside a Catholic education.",
   "mapNote": "Quebec, the city rather than the later province, is where Samuel de Champlain founded the French settlement on 3 July 1608.",
   "levels": {
-    "primary": {
-      "cause": "Samuel de Champlain, a French explorer, was charged in 1608 with founding a permanent French settlement at Quebec.",
-      "what": "On 3 July 1608 Champlain founded the city of Quebec, and the French settlement there began.",
-      "consequence": "The city of Quebec stood from that day as the permanent French settlement Champlain had founded."
+    primary: {
+      cause: "Samuel de Champlain was sent to plant a French post that would last on the St Lawrence.",
+      what: "On 3 July 1608 he founded Quebec, and the French settlement on that river began in earnest.",
+      consequence: "Quebec became the base of New France, a colony that stayed when earlier camps had not.",
     },
-    "secondary": {
-      "cause": "In 1608 the work of founding a French settlement at Quebec was given to Samuel de Champlain. One account says Pierre Dugua appointed him lieutenant after Gravé had proposed the site, and that Champlain took the whole responsibility. The other says Dugua wanted a colony and a fur-trading centre and equipped three ships that left Honfleur in the spring of 1608. The lieutenant’s rank, Gravé’s proposal, the fur trade, and the Norman port are each in one account. The cause both support is Champlain’s charge, that year, to found the settlement at the city of Quebec.",
-      "what": "Champlain reached Quebec on 3 July 1608 and founded the city. One account says he and his men cleared ground at the foot of Cap Diamant and raised a fortified habitation, with three main buildings, a storehouse, a ditch, and a stockade. The other dates the founding to that day and calls Quebec City the seat of a permanent French colony in North America. The cape, the buildings, and the stockade are told once. The course both record is Champlain’s founding of the city of Quebec on 3 July 1608.",
-      "consequence": "A French settlement stood at Quebec from the day it was founded. One account calls the city the first permanent French settlement in America. The other says Champlain made New France a permanent French colony and that the founding opened sustained French colonisation along the St Lawrence. The word first, the name New France, and that river are not the same sentence in both. The result they share is the permanent French settlement at the city of Quebec, founded by Champlain on 3 July 1608."
+    secondary: {
+      cause: "Pierre Dugua de Monts stayed at court and named Champlain his lieutenant. François Gravé Du Pont, who already knew the gulf, proposed the narrows at Quebec after years of trial at Saint Croix Island and Port-Royal.",
+      what: "The ship left Honfleur on 13 April 1608. On 3 June Champlain landed at Tadoussac, where large hulls feared the unknown river bed, and a smaller bark was built for the last reach. He then took charge of the habitations at the foot of the cliff.",
+      consequence: "Alliances with Innu, Algonquin, and Wendat peoples supplied guidance, food, and war partners without which the tiny post would have failed. From that bargain grew a durable French presence up the valley.",
     },
-    "university": {
-      "cause": "The founding was Champlain’s task in 1608, not a voyage he merely accompanied. One narrative says that Gravé proposed Quebec, that Dugua, who stayed at court, named Champlain his lieutenant, and that Champlain accepted entire responsibility for the outpost. The other narrative says that in the spring of 1608 Dugua wanted him to open a French colony and a fur-trading centre, and that Dugua paid for three ships of workers which sailed from Honfleur. A wintering party’s later numbers, a plot against Champlain, and the hangings that followed are outside this cause. Rank, the proposer of the site, and the port of sailing are likewise each told once. The cause the narratives share is that Samuel de Champlain was the man charged, in 1608, with founding the French settlement at the city of Quebec.",
-      "what": "The day of arrival and founding is 3 July 1608. One narrative has Champlain and his men, on reaching Quebec, clear the land under Cap Diamant and build a fortified habitation of three main buildings and a food store, ringed by a ditch, a stockade, and a patch of cultivation. The other narrative states that he founded Quebec City on that date and thereby established a permanent French colony in North America. A Montagnais gloss on the place-name, and a comparison with a Norman village, sit in the first narrative only and do not locate the event. Buildings, the cape, and the stockade stay with the account that describes the works. The action both narratives describe is Champlain’s founding of the city of Quebec on 3 July 1608.",
-      "consequence": "Quebec was a French settlement once the habitation was begun, and both narratives treat that beginning as permanent. One calls the city the first permanent French settlement in America and the base Champlain then spent years defending at court. The other says he established New France as a permanent French colony and that 1608 opened sustained French colonisation in the valley of the St Lawrence. Later loss of the post to the English, and a count of how many men survived the first winter, are each in one narrative. They are sequels, not the result of the July day. The consequence both narratives support is a permanent French settlement at the city of Quebec, founded by Samuel de Champlain on 3 July 1608."
-    }
+    university: {
+      cause: "Champlain’s biographers place the foundation inside Dugua’s monopoly and a double religious world: a Catholic schooling that never erased Huguenot connections, visible again when he married Hélène Boullé, daughter of a Protestant family, on 27 December 1610. Earlier stages at Saint Croix in 1604 and Port-Royal in 1605 had shown that a northern colony died without a defensible landing and a patron at court. Gravé’s choice of Quebec was a pilot’s decision as much as a statesman’s.",
+      what: "Sailors would not take a deep-draught ship past the Saguenay for fear of grounding, so the advance from Tadoussac was made in a bark built on the spot. The founding itself fell on 3 July 1608. Champlain drew the first accurate charts of the eastern seaboard and the Great Lakes from his own observations and from Indigenous information. He crossed the Atlantic between twenty-one and twenty-nine times. The habitation was small, but it was meant to be permanent rather than another seasonal trading stand.",
+      consequence: "Survival depended on diplomacy with Innu, Algonquin, and Wendat neighbours, relationships that shaped New France for decades and pulled the French into regional wars. Champlain died at Quebec on 25 December 1635, still remembered as the Father of New France. Historians argue less about the year of the founding than about how far one navigator’s alliances, rather than royal troops, carried French sovereignty inland.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Samuel_de_Champlain",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Samuel_de_Champlain",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.biographi.ca/en/bio/115",
-      "publisher": "Dictionary of Canadian Biography"
-    }
-  ]
+      url: "https://www.biographi.ca/en/bio/115",
+      publisher: "Dictionary of Canadian Biography",
+    },
+  ],
+  story: {
+    cause: "A traveller from overseas was told to start a lasting camp.",
+    what: "He raised that lasting camp in high summer.",
+    consequence: "That camp remained, the lasting home he had been sent to make.",
+  },
 };
 
 export const samuelDeChamplain: EraFigure = {
@@ -2198,7 +2438,16 @@ export const stAugustine1565Place: EraLine = {
       "lng": -81.3145395
     }
   ],
-  "sources": stAugustine1565.sources
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/St._Augustine,_Florida",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.floridamuseum.ufl.edu/staugustine/",
+      "publisher": "Florida Museum of Natural History"
+    }
+  ]
 };
 
 export const stAugustine1565Links: EraLink[] = [
@@ -2224,7 +2473,16 @@ export const jamestown1607Place: EraLine = {
       "lng": -76.7783003
     }
   ],
-  "sources": jamestown1607.sources
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jamestown,_Virginia",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.newworldencyclopedia.org/entry/Jamestown_Settlement",
+      "publisher": "New World Encyclopedia"
+    }
+  ]
 };
 
 export const jamestown1607Links: EraLink[] = [
@@ -2249,7 +2507,16 @@ export const quebec1608Place: EraLine = {
     { name: 'Tadoussac', lat: 48.1433429, lng: -69.7174574 },
     { name: 'Quebec', lat: 46.8137431, lng: -71.2084061 },
   ],
-  sources: quebec1608.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Samuel_de_Champlain",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.biographi.ca/en/bio/115",
+      "publisher": "Dictionary of Canadian Biography"
+    }
+  ],
 };
 
 export const quebec1608Links: EraLink[] = [
@@ -2267,36 +2534,41 @@ export const goa1510: EraEvent = {
   fronts: ['asia'],
   countries: ['Portugal', 'Bijapur'],
   figures: ['afonso_de_albuquerque'],
-  note: 'One account dates the occupation to 17 February 1510. The other dates 1510 and names Timayya, without the civil day. Both name Afonso de Albuquerque and a Bijapur enemy.',
+  note: "Encyclopaedia Britannica says Albuquerque conquered Goa in 1510 and Malacca in 1511, and that he planned Goa as a naval base and colony. The conquest article dates the campaign to 25 November 1510 and says he formally occupied the city on 17 February 1510. It names the Bijapur sultanate and Timoji. Those days and that ally are not in the Britannica life, so the card carries the year 1510.",
   mapNote:
     'Velha Goa, or Old Goa, is where the Portuguese made their permanent Indian settlement after Albuquerque took the town in 1510.',
   levels: {
     primary: {
-      cause: 'Afonso de Albuquerque, governor of Portuguese India, led a Portuguese fleet to take Goa from the Bijapur sultans.',
-      what: 'On 17 February 1510 Albuquerque occupied Goa and began a permanent Portuguese settlement at Velha Goa.',
-      consequence: 'Portugal then held Goa as its chief base on the Indian coast.',
+      cause: "Afonso de Albuquerque, governor of Portuguese India, wanted a permanent naval base on the Indian coast.",
+      what: "In 1510 he conquered Goa and began to settle Portuguese men there.",
+      consequence: "Goa became the stronghold from which Portugal guarded the spice trade of the East.",
     },
     secondary: {
-      cause:
-        'Albuquerque aimed to hold a harbour on the Indian coast against Muslim rulers. One account says he took Goa from the Bijapur sultans with help from a local ruler called Timayya. The other says he stormed the town after the Bijapur garrison had gone to war elsewhere. Timayya’s name is in one account only. The cause both support is Albuquerque’s expedition to capture Goa from Bijapur.',
-      what:
-        'The Portuguese conquest of Goa fell in 1510. One account says Albuquerque formally occupied the town on 17 February, with no resistance. The other says he defeated the Bijapur sultans and set up a permanent settlement at Velha Goa, or Old Goa. A first occupation lost in the same year is told in one account only. The action both record is Albuquerque’s capture of Goa in 1510 and a lasting Portuguese base there.',
-      consequence:
-        'Goa became Portugal’s capital in India in both tellings. One goes on to Malacca and other ports. The other speaks of a Portuguese colony lasting to modern times. Those wider arcs are not one claim. The result both share is Portuguese rule at Goa from 1510.',
+      cause: "Almeida had won the sea fight off Diu, but he had not left a central harbour where a fleet could stay the year round. Albuquerque, who replaced him, meant to hold the main sea roads by fortresses and settled populations rather than by ships alone.",
+      what: "In 1510 he took Goa from its Muslim rulers and planned it as a colony and a naval station against Muslim shipping. He urged Portuguese men to marry local women so the base would have a resident population, not only a garrison that left with the monsoon.",
+      consequence: "Goa became the capital stronghold of the Portuguese East. From it Albuquerque could reach Malacca in 1511 and later Hormuz, tying the Indian Ocean trades to one imperial harbour for decades.",
     },
     university: {
-      cause:
-        'Goa sat on the route Albuquerque wanted for Portuguese trade in the Indian Ocean. Bijapur held the town when his fleet arrived. One narrative names Timayya as the local sovereign on whose behalf Albuquerque struck at the sultans. The other describes spies inside the walls and a weakened garrison after the sultan’s army had marched away. Counts of men and ships stay in a single narrative. What both allow is Albuquerque’s decision to seize Goa from Bijapur in 1510.',
-      what:
-        'Both narratives give the year 1510 and Albuquerque as victor. One fixes the occupation to 17 February and says it met no resistance when he entered. The other says he defeated the Bijapur sultans and founded a permanent settlement at Velha Goa, without repeating the day. A loss and recapture later in 1510 appear only in the battle narrative. The day therefore stays with one publisher, while the year and the place are common. The course stated from both is Albuquerque’s capture of Goa in 1510.',
-      consequence:
-        'Velha Goa served as the Portuguese seat in India thereafter. One narrative ties the port to later conquests across the ocean, including Malacca. The other treats the colony as the start of Estado da Índia and names it the capital once the sultan of Bijapur was beaten. Fort names, inquisition stories, and figures for artillery belong to later pages and are not merged here. The consequence both support is a durable Portuguese settlement at Goa after 1510.',
+      cause: "Albuquerque’s programme was to control the maritime trade routes of the East and to plant fortresses with settled populations. Goa offered a defensible island, a harbour, and a shipbuilding town on the Malabar coast, unlike the fortified factories already scattered along the shore. The city belonged to the Bijapur sultanate, where Yusuf Adil Shah and then Ismail Adil Shah held it.",
+      what: "In 1510 he took Goa, entering first with the corsair Timoji and returning after a counter-attack had driven his men back to their ships. He planned a colony as well as a fleet station, and he urged Portuguese men to marry local women so the garrison would become a resident population. The year is secure. The separate days of the first entry and the final assault are not.",
+      consequence: "Once held, Goa was meant to be a colony as well as a fleet base. Marriage with local women, easier taxes, and a governor drawn from the city’s own people were tools for making the occupation last through the monsoon. The 1510 victory founded that base. The formal shift of the viceregal court away from Cochin came later, in 1530.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Portuguese_conquest_of_Goa', publisher: 'Wikipedia' },
-    { url: 'https://www.newworldencyclopedia.org/entry/Portuguese_India', publisher: 'New World Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Portuguese_conquest_of_Goa",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20261008074101id_/https://www.britannica.com/biography/Afonso-de-Albuquerque",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Albuquerque needed a lasting Portuguese base in India.",
+    what: "In 1510 his soldiers took the city of Goa.",
+    consequence: "Goa then became Portugal’s chief harbour on the Indian coast.",
+  },
 };
 
 export const malacca1511: EraEvent = {
@@ -2308,37 +2580,41 @@ export const malacca1511: EraEvent = {
   fronts: ['asia'],
   countries: ['Portugal', 'Malacca'],
   figures: ['afonso_de_albuquerque'],
-  note: 'One account dates the conquest to 15 August 1511. The other says Malacca was taken by 24 August 1511. Both name Afonso de Albuquerque and the year 1511.',
+  note: "Encyclopaedia Britannica dates Albuquerque’s seizure of Malacca to 1511 and calls it a distribution point for the Spice Islands. The capture article dates the fall to 15 August 1511 and says the fleet sailed from Cochin in April 1511. That day is not in the Britannica life, so the card carries the year. Troop and gun totals are in the capture article alone.",
   mapNote:
     'Malacca City controlled the Strait of Malacca, where Albuquerque landed his fleet to take the port in 1511.',
   levels: {
     primary: {
-      cause: 'Afonso de Albuquerque sailed from Goa with a Portuguese fleet to seize the port of Malacca.',
-      what: 'In 1511 Afonso de Albuquerque’s fleet stormed Malacca and conquered the city after fighting its defenders.',
-      consequence:
-        'Portugal then controlled Malacca and the strait that carried much trade between China and India.',
+      cause: "Afonso de Albuquerque, already master of Goa, needed Malacca because it gathered the spices of the islands farther east.",
+      what: "In 1511 his fleet seized Malacca and left a Portuguese garrison in the city.",
+      consequence: "Portugal then sat on a main distribution point of the Asian spice trade.",
     },
     secondary: {
-      cause:
-        'Malacca commanded the narrow sea road between China and India. Albuquerque, as governor of Portuguese India, aimed to take that port for the crown. One account says he left Goa in April 1511 with more than a thousand men. The other says he sailed from Goa with a smaller force in the spring of that year. Ship counts differ and are not used. The cause both support is his voyage from India to attack Malacca.',
-      what:
-        'The Capture of Malacca belongs to 1511. One account says he conquered the city of Malacca in that year. The other says he took the place by 24 August after a hard fight through July. A day in August on the Malay calendar is in the battle narrative only. The shared result is Albuquerque’s conquest of Malacca in 1511.',
-      consequence:
-        'The Portuguese stayed in Malacca and used it as an eastern base. One account says he prepared the defences before leaving that November. The other lists the port among permanent trading posts. The consequence both record is Portuguese possession of Malacca after 1511.',
+      cause: "Malacca commanded the strait through which seaborne trade between China and India was concentrated. Manuel I had wanted the Far East before Castile, and Albuquerque treated Malacca, with Hormuz, Goa, and Aden, as a foundation of Portuguese India.",
+      what: "In 1511 he seized Malacca, a crucial distribution point for the Spice Islands, and left a garrison in the city. Sultan Mahmud Shah could not hold the port. The monsoon had carried the fleet east from the Indian coast, and there was no quick voyage home if the assault failed.",
+      consequence: "With Malacca in Portuguese hands, the spice cargoes of the islands could be tapped at the strait instead of only on the Malabar coast. The sultanate broke up, and neighbouring ports such as Pahang slipped from its control.",
     },
     university: {
-      cause:
-        'The sultanate at Malacca taxed the strait that linked Indian and Chinese trade. Albuquerque judged that no Portuguese empire in the East could stand without that harbour. Both narratives place him at the head of the expedition from Goa. Diplomatic messages, Chinese merchants, and Gujarati allies are told at length on one side. They are not required for the cause stated here. What both narratives support is his decision to attack Malacca in 1511.',
-      what:
-        'Fighting ran through the summer of 1511. One narrative gives a civil date in August and describes a storming of the bridge and walls. The other says he conquered Malacca by 24 August after severe fighting throughout July, without the Malay date. Strength figures and lists of captives differ. The year 1511 and Albuquerque as conqueror are what remain common. Neither narrative denies that the town fell to his fleet that year.',
-      consequence:
-        'Malacca passed to Portugal and the sultan fled. One narrative treats the sack as orderly and notes later embassies from other Asian rulers who brought gifts to the king of Portugal. The other stresses slaughter ordered against defenders when the town was taken. Those moral judgments are not both printed, so they stay out of the result. The outcome both accept is Portuguese rule at Malacca from 1511.',
+      cause: "The operation completed the chain Albuquerque had sketched after Goa: a fortress at each end of the Indian Ocean and at the neck of the spice route. Malacca sat on the narrow strait where the China trade met the Indian trade. Manuel I had wanted that Far Eastern port since 1505, ahead of Castile. A fleet committed to the monsoon could not simply turn about.",
+      what: "In 1511 Albuquerque seized Malacca, now called Melaka, and garrisoned it. The fall is also dated to 15 August, matching 21 Jumada I 917. Lists of Portuguese soldiers, Asian auxiliaries, carracks, caravels, and galleys survive, but later memory inflated Malaccan guns and elephants far beyond the pieces that can be shown to have fought, so no armament total is adopted.",
+      consequence: "The Malay sultanate did not survive as a single trading state. Kampar, Pahang, and other ports slipped free, and Portuguese Malacca was founded in their place. Control of the strait did not end Muslim shipping everywhere, but it gave Lisbon a toll point between the Indian Ocean and the South China Sea for the rest of the century.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Capture_of_Malacca_(1511)', publisher: 'Wikipedia' },
-    { url: 'https://www.newworldencyclopedia.org/entry/Afonso_de_Albuquerque', publisher: 'New World Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Capture_of_Malacca_(1511)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20261008074101id_/https://www.britannica.com/biography/Afonso-de-Albuquerque",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Albuquerque sailed east to capture the port of Malacca.",
+    what: "In 1511 his fleet took the city from its sultan.",
+    consequence: "Portugal then held a great market of the spice trade.",
+  },
 };
 
 export const downs1639: EraEvent = {
@@ -2350,34 +2626,47 @@ export const downs1639: EraEvent = {
   fronts: ['north_sea'],
   countries: ['Spain', 'Netherlands'],
   figures: ['maarten_tromp'],
-  note: 'One account dates the battle 21 October 1639 and describes fireships in the Downs. The other names Lieutenant-Admiral Maarten Tromp as victor without repeating the day.',
+  note: "Royal Museums Greenwich titles a painting of Maerten Tromp’s flagship Amelia as the scene before the Battle of the Downs on 21 October 1639, between the Dutch and the Spanish. A Greenwich medal records Admiral Tromp’s destruction of a Spanish fleet off Dover in 1639, including the date 21 October in its inscription. The battle article says that on 21 October the Dutch entered the Downs and attacked with fireships, and that the Spanish, under Antonio de Oquendo, had taken refuge there between Dover and Deal. Ship-by-ship losses are not repeated above.",
   levels: {
     primary: {
-      cause: 'Spain sent a great fleet to Flanders, and the Dutch under Maarten Tromp sailed to fight it.',
-      what: 'On 21 October 1639 the Dutch attacked the Spanish fleet in the Downs with fireships.',
-      consequence: 'The Dutch won the Battle of the Downs, and Spain lost the fleet.',
+      cause: "Spain sent a large fleet toward Flanders during the Eighty Years’ War, and Maarten Tromp led the Dutch navy out to meet it.",
+      what: "On 21 October 1639 Tromp attacked the Spanish ships in the Downs, the anchorage between Dover and Deal.",
+      consequence: "The Dutch won, and Spain lost the fleet that was meant to keep its army in the Netherlands supplied by sea.",
     },
     secondary: {
-      cause:
-        'The Eighty Years’ War still tied Spain to the southern Netherlands. In 1639 Madrid sent another armada toward Flanders. The Dutch Republic met that fleet at sea. One account compares the Spanish force to the Armada of 1588. The other calls it a second armada bound for Flanders. The cause both support is Spain’s naval expedition and the Dutch decision to attack it.',
-      what:
-        'The Battle of the Downs was fought on 21 October 1639 during the Eighty Years’ War. One account says the Dutch entered the Downs and assailed the Spanish with fireships. The other says the armada was defeated by Lieutenant-Admiral Maarten Tromp in the Battle of the Downs, without repeating the calendar day. Tromp’s rank is spelled out only on that page. The date and the place in the Downs are what both narratives share.',
-      consequence:
-        'Spain’s fleet was broken, and Dutch sea power advanced. One account says the victory ended Spanish dominance in the Atlantic. The other treats it as a turning point in the long revolt. Loss figures differ. The shared result is defeat of the Spanish armada in the Downs.',
+      cause: "The Spanish squadron under Antonio de Oquendo was carrying soldiers for the Army of Flanders. After earlier fighting in the Channel it sheltered in the Downs, close to an English squadron under John Pennington, rather than risk the troops in another open battle. Tromp gathered more Dutch ships and waited for a chance to strike inside that roadstead.",
+      what: "On 21 October his fleet entered the Downs and attacked the crowded Spanish hulls, with the wind against them on the Kent shore. Ships were taken, burnt, or driven ashore. Tromp’s flagship in that fight was the Amelia.",
+      consequence: "The defeat made it far harder for Spain to reinforce the Spanish Netherlands by sea. Tromp returned home a celebrated admiral. With this fleet gone, Madrid had to accept that the Dutch could no longer be beaten back into obedience by a great armada.",
     },
     university: {
-      cause:
-        'Flanders still needed Spanish reinforcements by sea while the northern provinces fought for independence. The fleet of 1639 was meant to carry men and supplies through the Channel. Tromp commanded the Dutch side in the fight that followed. Spanish commanders, English neutrality, and the anchorage between Dover and Deal are set out on one page. The other keeps to the strategic outline of the war. The cause both allow is a Spanish relief fleet and a Dutch naval response in 1639.',
-      what:
-        'On 21 October 1639 fighting broke out in the Downs, the roadstead off the Kent coast. One narrative has the Dutch enter that anchorage and attack with fireships. The other ascribes victory to Tromp at the Battle of the Downs. Days earlier in the same month appear in a single narrative. Only 21 October is carried here. The action common to both is a Dutch victory over the Spanish fleet in the Downs in 1639.',
-      consequence:
-        'The armada did not reach Flanders intact. One account treats the day as the end of Spain’s naval supremacy in northern waters. The other links it to the Republic’s growing strength at sea and to its wider rivalry with Madrid. English shelter for wounded Spanish ships is told on one side only. The consequence both record is defeat of Spain’s 1639 fleet at the Downs and a blow to Spanish sea power.',
+      cause: "The Downs action belongs to the last decade of the Eighty Years’ War, when Spain still tried to treat the North Sea as a road for troops into Flanders. Oquendo’s priority, as the battle narrative presents it, was to save the embarked soldiers rather than to seek a decision at sea. Anchoring under the English coast bought time and also dragged Charles I’s neutrality into the problem, because a battle in English waters could not be only a Dutch-Spanish affair.",
+      what: "Greenwich holds both a painting of Tromp’s Amelia before the action of 21 October 1639 and a medal whose inscription remembers the Spanish fleet forced under the English forts, blockaded, ordered by the king to leave, and then destroyed. The battle narrative adds the tactical means: fireships in a cramped roadstead on 21 October, with roughly ten ships captured or destroyed and twelve run ashore. The medal’s Latin counts a fleet of sixty-seven ships and three days of earlier attacks from 16 September. Those figures describe the campaign at sea, not a single agreed loss table for the morning of the battle.",
+      consequence: "Historians of Dutch sea power treat the Downs as the moment Spain ceased to be the dominant fleet in northern waters, with consequences beyond the peace of 1648. The Republic could then let its own navy shrink after the treaty, because the old Habsburg challenge at sea had been broken. For the Southern Netherlands the loss was logistical: another army could not be delivered through the Channel. Tromp’s reputation, and the jealousy it stirred among other Dutch flag officers, shows how completely the Republic read the fight as a national deliverance.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Downs', publisher: 'Wikipedia' },
-    { url: 'https://www.newworldencyclopedia.org/entry/Eighty_Years%27_War', publisher: 'New World Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Downs",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Downs",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.rmg.co.uk/collections/objects/rmgc-object-14662",
+      publisher: "Royal Museums Greenwich",
+    },
+    {
+      url: "https://www.rmg.co.uk/collections/objects/rmgc-object-14662",
+      publisher: "Royal Museums Greenwich",
+    },
   ],
+  story: {
+    cause: "Spain sent a great fleet, and Dutch ships sailed to stop it.",
+    what: "On 21 October 1639 they fought in the Downs.",
+    consequence: "Tromp’s sailors won, and the Spanish fleet was destroyed.",
+  },
 };
 
 export const afonsoDeAlbuquerque: EraFigure = {
@@ -2434,7 +2723,10 @@ export const goa1510Place: EraLine = {
     { name: 'Calicut', lat: 11.2450558, lng: 75.7754716 },
     { name: 'Old Goa', lat: 15.5023329, lng: 73.9117432 },
   ],
-  sources: goa1510.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Portuguese_conquest_of_Goa', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Portuguese_India', publisher: 'New World Encyclopedia' },
+  ],
 };
 
 export const goa1510Links: EraLink[] = [{ lineId: 'goa_1510_place', eventId: 'goa_1510', at: 1 }];
@@ -2448,7 +2740,10 @@ export const malacca1511Place: EraLine = {
   mover: 'Portugal',
   summary: 'In 1511 Afonso de Albuquerque’s fleet conquered Malacca at the Strait of Malacca.',
   waypoints: [{ name: 'Malacca', lat: 2.1942647, lng: 102.2486651 }],
-  sources: malacca1511.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Capture_of_Malacca_(1511)', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Afonso_de_Albuquerque', publisher: 'New World Encyclopedia' },
+  ],
 };
 
 export const malacca1511Links: EraLink[] = [{ lineId: 'malacca_1511_place', eventId: 'malacca_1511', at: 0 }];
@@ -2462,30 +2757,44 @@ export const rhodes1522: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Ottoman Empire', 'Knights Hospitaller'],
   figures: [],
-  note: 'Both sources say Suleiman I took Rhodes from the knights after a siege in 1522 and that the survivors were allowed to leave for Malta. One gives the daily course, the landing, the sultan’s arrival on 28 July, the terms, and the march-out on 1 January 1523. The other gives the year alone, so the card carries the year alone.',
+  note: "Encyclopaedia Britannica says Rhodes, long held by the Knights of St John, fell to Suleiman in 1522–23, after Belgrade in 1521. World History Encyclopedia dates the capture to 1522 and an earlier failed siege to 1480. The siege article dates the landing to 26 June 1522, Suleiman’s arrival to 28 July, the close to 22 December, and the march-out to 1 January 1523. The card carries the year 1522. Army totals in that article do not match, so none is given.",
   mapNote: 'Rhodes is the island fortress of the Knights Hospitaller, reduced by Suleiman I in 1522 after a six months’ siege of guns and mines.',
   levels: {
     primary: {
-      cause: 'The Ottomans had taken Belgrade in 1521. The island of Rhodes, held by knights who raided Turkish shipping, lay across the sea road to Egypt, and the new sultan meant to close that road.',
-      what: 'An Ottoman army and fleet landed in the summer of 1522, and the sultan came to direct the siege in person. Guns and mines worked against the walls for six months. The garrison held until December and marched out under honourable terms in January 1523.',
-      consequence: 'The knights lost their island state but kept their fleet and hospital, and in time took Malta. Ottoman rule made the eastern Mediterranean safer for Ottoman shipping, and the sea road to Egypt lay open.',
+      cause: "After taking Belgrade in 1521, Suleiman turned on Rhodes, which the Knights of St John had held against earlier Ottoman attacks.",
+      what: "In 1522 an Ottoman fleet and army besieged the island, and the knights surrendered.",
+      consequence: "The survivors left in 1523, and Ottoman rule closed the old crusader base in the eastern sea.",
     },
     secondary: {
-      cause: 'The Knights Hospitaller had held Rhodes since the fourteenth century, after losing Acre and the Holy Land, and from its harbours their ships sailed against Turkish trade in the Levant. Suleiman I, who had taken Belgrade in 1521, wanted that menace ended before he turned south to Egypt, and a first Ottoman attempt in 1480 had failed. The fortress was famously strong, the knights had rebuilt its walls to stand against cannon, and both sides understood that a sultan’s own army and fleet would be needed to force a landing and a blockade at once.',
-      what: 'The assault opened in the summer of 1522, when an Ottoman fleet put a great army ashore, and in July the sultan arrived to direct the investment himself. Mines and heavy guns were pressed against the land front while the fleet kept the camp supplied. Grand Master Philippe Villiers de L’Isle-Adam led the defence, and the garrison, few in number but hardened, beat back assault after assault for six months. When the last towers fell, terms were agreed: those within might leave with arms and colours, and did so on the first day of January 1523.',
-      consequence: 'Rhodes passed to Ottoman rule and became a base for later campaigns in the eastern Mediterranean, while the order, still sovereign in name, drifted between ports until Malta was given to it in 1530. That island then faced an Ottoman attack of its own in 1565, so the men expelled from Rhodes returned as the defenders of the next fortress in the same long war.',
+      cause: "The Hospitallers had ruled Rhodes since the early fourteenth century and raided shipping from a fortified harbour. An Ottoman assault in 1480 failed. Suleiman, new on the throne, sent Çoban Mustafa Pasha with the fleet and then came himself.",
+      what: "Ottoman guns and mines broke the walls through the second half of 1522. Philippe Villiers de L’Isle-Adam held the knights until honourable terms were granted. On 1 January 1523 the remaining knights and soldiers marched out with banners flying, drums beating, and armour on.",
+      consequence: "Rhodes passed under Ottoman administration in 1522–23, after Belgrade had already fallen in 1521. The order later received Malta from Charles V, in 1530, and fought the Ottomans there in 1565.",
     },
     university: {
-      cause: 'Historians read the sources against each other on scale and intention. Latin accounts written for readers in Christendom stressed the smallness of the garrison, while Ottoman chronicles served a sultan who came in person; the recorded strengths, running from a hundred thousand men to four hundred ships, belong to that argument rather than to a muster roll. The end is itself double, since the capitulation of December and the embarkation of January sit either side of a calendar change, and the earlier attempt of 1480 is sometimes folded into the same story. Intention divides readers too: some take the island as the object, others as a step toward Egypt and the Red Sea.',
-      what: 'The siege is a case study in the artillery fortress. The walls had been rebuilt by the order’s wealth and by foreign engineers to stand against cannon, and the Ottoman answer was systematic: parallel approaches, sustained bombardment from guns and mortars, and mining under the surviving towers, with countermines dug by the defenders beneath the rubble. Reconstructing the six months means weighing chivalric memoir against Ottoman state chronicles, neither of which kept a modern record of losses. Modern accounts therefore give ranges rather than figures for the besiegers, and treat reports about particular towers with caution, since each side’s narrative moved detail to flatter its own conduct.',
-      consequence: 'The settlement is often judged weightier than the fighting. Under the terms the knights kept their movable property, their order, and their hospital, and their departure turned an expelled garrison into a wandering sovereignty, which found Malta in 1530 and there faced the same Ottoman fleet in 1565. For the Ottoman side the annexation fed directly into the conquest of Egypt the following year, since the water road was now secure along its northern shore. Historians of siegecraft place the fall of Rhodes among the proofs that the modernised fortress, like the one at Constantinople in 1453, had finally lost its old power.',
+      cause: "Rhodes was the last great Latin fortress in the Aegean after the loss of the Holy Land and the move from Cyprus. Ottoman attacks in 1455 and 1480 failed. The 1480 siege in particular left the walls intact. Suleiman’s early campaigns then struck Christian positions his father had left standing: Belgrade in 1521, and Rhodes the next year.",
+      what: "A large fleet opened the siege in late June 1522, and Suleiman arrived in person in late July to direct mines and artillery. The defence lasted into December. Philippe Villiers de L’Isle-Adam commanded the order. Printed Ottoman strengths run from 100,000 to 180,000 against a few thousand knights and soldiers, figures too far apart to treat as a single total.",
+      consequence: "The march-out on 1 January 1523 ended two centuries of Hospitaller rule and fits the winter close of a siege dated 1522–23. The order’s next permanent home was Malta, granted in 1530, so the loss of Rhodes moved the naval war west rather than ending the knights as a fleet. Ottoman control of the island opened the sea road toward Egypt that the raids had threatened.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1522)', publisher: 'Wikipedia' },
-    { url: 'https://www.newworldencyclopedia.org/entry/Suleiman_the_Magnificent', publisher: 'New World Encyclopedia' },
-    { url: 'https://www.newworldencyclopedia.org/entry/Knights_Hospitaller', publisher: 'New World Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1522)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20261025213448id_/https://www.britannica.com/biography/Suleyman-the-Magnificent",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://web.archive.org/web/20261119103454id_/https://www.worldhistory.org/Knights_Hospitaller/",
+      publisher: "World History Encyclopedia",
+    },
   ],
+  story: {
+    cause: "Sultan Suleiman resolved to take the knights’ island of Rhodes.",
+    what: "In 1522 his guns and soldiers forced the city to yield.",
+    consequence: "The knights marched out, and Rhodes became Ottoman.",
+  },
 };
 
 export const rhodes1522Place: EraLine = {
@@ -2498,7 +2807,11 @@ export const rhodes1522Place: EraLine = {
   summary:
     'In 1522 an Ottoman army and fleet besieged Rhodes for six months, and the knights withdrew under honourable terms.',
   waypoints: [{ name: 'Rhodes', lat: 36.4437233, lng: 28.2273690 }],
-  sources: rhodes1522.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1522)', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Suleiman_the_Magnificent', publisher: 'New World Encyclopedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Knights_Hospitaller', publisher: 'New World Encyclopedia' },
+  ],
 };
 
 export const rhodes1522Links: EraLink[] = [{ lineId: 'rhodes_1522_place', eventId: 'rhodes_1522', at: 0 }];
@@ -2512,29 +2825,44 @@ export const narva1700: EraEvent = {
   fronts: ['baltic'],
   countries: ['Russia', 'Sweden'],
   figures: ['charles_xii', 'peter_i'],
-  note: "Both accounts give 30 November 1700 in the western calendar and place the fight at Narva in Estonia; the Swedish and Russian calendars date the same day a fortnight earlier, so the day is kept in the western form and the others are not mixed into the short tellings. The size of the armies, the number of the surrendered, the date of the alliance, the withdrawal of the Saxon-Polish army and the identity of the Russian commander come from one telling only and are named as such in the longer ones.",
+  note: "The western calendar dates the battle 30 November 1700. Swedish and Russian calendars place the same day on 20 or 19 November. Charles had already forced Denmark out, and the Saxon-Polish army had gone into winter quarters. A published tally gives Swedish dead at 2,000 out of 8,000 to 11,000, and Russian dead at 8,000 to 10,000 out of 24,000 to 35,000. Peter captured Narva again in 1704. Encyclopaedia Britannica stresses that the 1700 victory let him rebuild before Poltava in 1709.",
   mapNote: "The fortress town of Narva on the Estonian border, where on 30 November 1700 the relief army of Charles XII broke the much larger Russian siege force of Peter I; the point sits on the modern town.",
   levels: {
     primary: {
-      cause: "Czar Peter I of Russia fell on Sweden’s Baltic lands in 1700 with Danish and Saxon help, and his army sat down before the fortress town of Narva in Estonia.",
-      what: "On 30 November 1700 the Swedish king Charles XII, who had just forced Denmark out of the war, came before Narva with a smaller army and attacked the Russian besiegers through a snowstorm.",
-      consequence: "The Russian siege army was broken and a large part of it surrendered, but the war went on: Peter rebuilt his army and took Narva himself four years later.",
+      cause: "In September 1700 Peter I entered Swedish Estonia and invested Narva, once Charles XII had compelled Denmark to quit the coalition.",
+      what: "On 30 November 1700 the outnumbered Swedish relief column reached the town and struck the encircling Russians through a blizzard blowing into their faces.",
+      consequence: "The investing host gave way, large numbers yielded with their cannon, and the success removed the immediate threat while leaving Peter time to form fresh regiments.",
     },
     secondary: {
-      cause: "Peter I had allied with Denmark and Saxony-Poland-Lithuania against Swedish power on the Baltic, and in 1700 the three partners attacked at once. Denmark lay nearest and was the weakest: Charles XII crossed with help from the British and Dutch navies and forced it out of the war in August, then carried his army across the Baltic to Estonia. The Saxon-Polish army had already withdrawn for the winter, and a Russian army was besieging Narva, which few expected a smaller Swedish force to relieve.",
-      what: "One account makes the Russian army more than four times the size of the Swedish, another three to four times. Charles led the advance in person; the wind changed and the storm blew into the faces of the Russians, and officers who asked to postpone were overruled. The Swedes came on in two dense columns of foot and horse, too quickly for the Russian artillery to be brought into action, and the leading Russian divisions gave way. Peter had left the army shortly before, leaving an experienced foreign officer in command.",
-      consequence: "Thousands of Russians were killed, wounded or drowned in the river, and a large part of the rest surrendered with the guns and the standards. Charles turned south rather than advancing into Russia and spent the following years expelling August the Strong from Livonia and Poland. Peter used the pause to rebuild his infantry, artillery and fleet, and took Narva in a second battle in 1704. The defeat set the terms on which the war would be decided, at Poltava nine years later.",
+      cause: "Russia, Denmark, and Saxony-Poland had opened the Great Northern War against Sweden. By November the Swedish king, helped by British and Dutch allies, had already knocked Denmark out. The Saxon-Polish-Lithuanian contingent then left for winter quarters, so the road to the Estonian fortress was clear of that third enemy.",
+      what: "The relief column, more than four times smaller than the men digging the lines, came up on the western date of 30 November and used a snowstorm that blew into Russian eyes. Foot and horse advanced in two dense columns, too fast for the guns to deploy. The cavalry on one flank fled, the infantry on the other fell back, and many drowned trying to cross the river.",
+      consequence: "Units that did not flee mutinied and killed their own officers. The remainder, including the whole artillery train, surrendered, and the duke de Croy was taken. Sweden was rid of an immediate Baltic threat. Charles could not turn the win into an invasion of Russia, and Peter was left the years in which to rebuild before Poltava in 1709.",
     },
     university: {
-      cause: "Both families date the day twice, since the Swedish and Russian calendars run behind the western one; the western reckoning of 30 November has carried the day into the literature. The coalition that opened the war had been put together in 1699, and its partners wanted different things: a Baltic port for Peter, Livonia for August II, and plain security for Denmark, so the alliance never fought as a single army. Charles’s answer depended on sea power, since the British and Dutch navies covered his crossing to Zealand and then to Estonia, and the Swedish army in the field was small, long-service and well led.",
-      what: "The strengths are argued: a relief force of something over ten thousand with the Narva garrison against Russian returns running from thirty-three to thirty-seven thousand, with losses given as eight or nine thousand killed, wounded and drowned and twenty thousand surrendered. Modern work treats the capitulation as the solid fact and the totals as rough. Both families describe the snowstorm; the notion that it blew by design into the Russian line belongs to contemporary accounts rather than to calculation.",
-      consequence: "Narva fixed the first decade of the Great Northern War. Charles concluded that the Russian army was no menace and turned on Saxony-Poland, while Peter gained the years needed to re-arm on Swedish and Dutch models. The town, with its harbour and its river border, stayed a Russian objective and fell after a second siege in 1704 that a thin Swedish garrison could not relieve. The defeat became the founding argument of Peter’s reformed army.",
+      cause: "Narva is the first great field action of the Great Northern War, and its date is a calendar problem as much as a military one. The same engagement is dated 19 November old style, 20 November Swedish style, and 30 November new style. The Russian investment began in September 1700, after the declaration of war and the invasion of Estonia. Charles’s prior blow was diplomatic and military at once: Denmark was forced out, with British and Dutch help, by the Treaty of Travendal, before he shipped his army across the Baltic. The Saxon-Polish army’s withdrawal into winter quarters left Peter’s siege isolated.",
+      what: "Strength is reported rather than settled. Charles is said to have faced a siege force three to four times his own. A published tally gives Swedish numbers of 8,000 to 11,000 with about 2,000 dead, and Russian numbers of 24,000 to 35,000 with 8,000 to 10,000 dead. The weather is firm: a snowstorm drove into the faces of the besiegers, and the Swedes attacked in two columns of foot and horse before the Russian artillery could deploy. Flight, drownings in the river, mutiny against officers, and the surrender of the remaining men with their guns, including the capture of Croy, followed the breaking of the line.",
+      consequence: "Charles did not follow the victory with an advance into Russia. He turned south against August in Livonia and Poland, and Peter took Narva in a second battle in 1704. The 1700 victory had still removed the immediate threat and left Charles unable to strike a decisive blow into Russia, which gave Peter time to rebuild an army that later defeated Sweden at Poltava in 1709. The broken siege and the surrender are the event of 1700. The recovery at Poltava is the sequel. Loss tables remain those of the published tally.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Narva_(1700)', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/event/Battle-of-Narva', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Narva_(1700)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2024/https://www.britannica.com/event/Battle-of-Narva",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://web.archive.org/web/2024/https://www.britannica.com/event/Battle-of-Narva",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Tsar Peter’s army sat before the fort of Narva. Denmark had already left the war.",
+    what: "King Charles came with a smaller force. He attacked the besiegers in a snowstorm.",
+    consequence: "The Russian siege army broke and many surrendered. Peter later rebuilt his forces.",
+  },
 };
 
 export const narva1700Place: EraLine = {
@@ -2547,7 +2875,10 @@ export const narva1700Place: EraLine = {
   summary:
     'On 30 November 1700 the relief army of Charles XII surprised and broke the Russian army besieging the Estonian fortress town of Narva.',
   waypoints: [{ name: 'Narva', lat: 59.3767458, lng: 28.1919315 }],
-  sources: narva1700.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Narva_(1700)', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/event/Battle-of-Narva', publisher: 'Britannica' },
+  ],
 };
 
 export const narva1700Links: EraLink[] = [
@@ -2563,29 +2894,40 @@ export const arcot1751: EraEvent = {
   fronts: ['asia'],
   countries: ['Carnatic', 'France', 'Britain'],
   figures: [],
-  note: "The two accounts do not share a calendar: one prints the siege as 23 September to 14 November 1751, the other 31 August to 15 November 1751 and says its numbering is Old Style, so the month used here is the last month of the affair. The strength figures also split, one counting a European nucleus of sixty with four hundred Maratha auxiliaries and the other two hundred Europeans and three hundred sepoys with three guns, and the fort’s own garrison at a thousand. Names follow the first account: the claimant appears there as Chanda Sahib and in the other as Chunda Sahib, his son as Raza Sahib and Raju Sahib, and the ally as Muhammad Ali and Mohammed Ali. The Maratha relief column and Pitt’s phrase about a heaven-born general are printed by one account only.",
+  note: "Wikipedia dates the siege 23 September to 14 November 1751 and lists Robert Clive with Muhammad Ali Khan Wallajah and Murari Rao against Dupleix, Chanda Sahib and Raza Sahib. Its strengths are 200 British, 300 sepoys, 600 Carnatic troops and 400 Marathas against 5,000 Carnatic troops, 2,000 irregulars, 300 sepoys and 120 French. British Battles, marking its dates as old style, runs the siege from 31 August to 15 November 1751 and the storm at dawn on 14 November, uses Chunda Sahib and Raju Sahib, and gives about 11,000 local troops and 150 French against 200 British and 300 sepoys with 3 guns. Adding the eleven days that separated the calendars in 1751 does not make the opening dates match.",
   mapNote: "The point sits on the modern town of Arcot in Tamil Nadu, taken from a live place row; the page for the siege prints its own coordinates a short way off at 12.9, 79.33333. The fort stood at the town, capital of the Carnatic claimant whose son invested it.",
   levels: {
     primary: {
-      cause: "Rival claimants fought for the Carnatic, one backed by the French and one by the British. The stronger army sat before Trichinopoly, so Clive led a small company force north against its capital Arcot, hoping to pull that army away.",
-      what: "The fort’s defenders took fright and ran, and Arcot was taken without a shot. Weeks later the enemy came back with heavy guns, knocked a breach in the walls, and drove armoured elephants at the defences; wounded, the beasts wheeled and trampled their own foot.",
-      consequence: "The fort held, and the loss among its handful of defenders was counted in single digits against hundreds of attackers. The march did its work: pressure came off Trichinopoly, and Clive became famous.",
+      cause: "France and the British East India Company backed rival claimants in the Carnatic, in south-east India. Robert Clive held the fort of Arcot for the Company and for Muhammad Ali.",
+      what: "Through the autumn of 1751 a much larger force, with French help, besieged his small body of British soldiers and Indian sepoys. A November storm, elephants driven at the entrance, failed to break in.",
+      consequence: "The fort stayed in Clive’s hands. The stand made his name and strengthened the Company against French influence in that part of India.",
     },
     secondary: {
-      cause: "The Mughal order had thinned to near-independent nawabs, and the European companies fought their European quarrel in India by arming rival claimants. In 1751 the stronger claimant, Chanda Sahib, backed by French officers, invested Trichinopoly, where his rival Muhammad Ali held out with a British garrison. Clive’s answer was not to march south to the siege but to strike north at Arcot, the enemy’s capital, with a force the two accounts size differently: one counts two hundred Europeans and three hundred sepoys with three guns.",
-      what: "Clive came up in a thunderstorm and the garrison abandoned both fort and town. The relief army arrived in September under the rival’s son, and once heavy guns came up it blew a practicable breach. The last assault fell on a religious festival day, driven by elephants with iron plates on their foreheads. Musket fire maddened the animals and they turned on the men behind them; the storming parties failed at the gap and the entrance they pressed, and after an hour the besiegers fell back. The garrison lost six; the attackers, four hundred.",
-      consequence: "Arcot stayed in Clive’s hands until the siege was raised, and the diversion answered its purpose: pressure came off Trichinopoly and French leverage in the Carnatic weakened. The defence made his name across Europe, on a reputation built without formal training, and it was argued afterwards that a small, carefully handled force with trained sepoys could beat far larger coalitions. One account goes further and dates the beginning of British rule in India to this affair; another records the praise of Pitt, who called him a heaven-born general.",
+      cause: "Between 1748 and 1751 Governor Dupleix laboured to extend French weight across southern India, where princes hired the European companies whenever a ruler’s death set kinsmen against one another. Chanda Sahib claimed the Carnatic with French support. Muhammad Ali looked to the British at Madras, and to Clive. Chanda’s son brought the investing army up to the fort of Arcot.",
+      what: "Clive’s party was only a few hundred Europeans and sepoys, with a handful of guns, facing many thousands of Carnatic troops and a small French detachment with siege artillery. Cannon were laid to sweep a breach, and spare muskets were stacked so the defenders could keep up continuous fire. At dawn in mid-November the stormers rushed the broken wall, and elephants with iron plates on their heads were pushed at the Delhi entrance. The escalade failed.",
+      consequence: "Arcot did not fall. The defence is widely treated as the hour Clive became a major figure, and as a sharp check on Dupleix’s project. Muhammad Ali’s claim moved closer to recognition as nawab, and British credit in the Carnatic rose against the French company.",
     },
     university: {
-      cause: "The two accounts do not share a calendar. One prints the siege as 23 September to 14 November 1751; the other gives 31 August to 15 November 1751 and states plainly that its numbering is Old Style, so a single operation carries two sets of day-numbers and the date a reader searches for depends on the account followed. Strength splits too: one counts a European nucleus of sixty with four hundred Maratha auxiliaries, the other two hundred Europeans and three hundred sepoys with three guns. Even the names are unstable, the claimant appearing as Chanda Sahib and Chunda Sahib, his son as Raza Sahib and Raju Sahib, the ally as Muhammad Ali and Mohammed Ali.",
-      what: "What the accounts agree on is the shape of the affair. A small British-led force left Madras at the end of August, reached the fort after a few days of forced marching through a storm, and found the garrison gone. A larger army arrived on 23 September, opened a bombardment once its siege guns came up, made a breach by the end of October, and delivered a general assault that failed at the walls, with armoured elephants turned back by musketry and their own crowd trampled behind them. The defended side’s losses in that assault stand at six against four hundred, and one account has Clive himself serving a gun when a raft was put across the wet ditch.",
-      consequence: "The affair is read as a turning point of the Second Carnatic War for two reasons that pull apart. The strategic reading is modest: holding Arcot relieved Trichinopoly and weakened French leverage, and British influence was consolidated later by campaigns and settlements rather than by this one siege. The reputational reading is not modest at all: contemporaries treated the defence as the start of British India, and Clive’s standing across Europe was made by it, resting on the demonstration that a few hundred disciplined men could break larger coalitions. Later accounts add proximate causes for the besiegers’ collapse, among them the death of the assault commander and lost coordination in the camp, which argues against reading the result as numbers alone.",
+      cause: "Arcot belongs to the Second Carnatic War, a succession struggle in which Indian principals hired the two European companies as mercenary powers. Dupleix’s policy after 1748 was to make French patronage decisive in the south. The British answer was not a royal expedition but a Company column, small and willing to occupy a political capital. Maratha auxiliaries under Murari Rao are named beside Muhammad Ali’s own troops in the fuller list of Clive’s friends. The strategic bet was economy of force. A few hundred men inside the enemy’s chief town might lever a much greater host off its chosen objective.",
+      what: "Headcounts refuse to settle and should not be averaged. Defenders appear either as about two hundred British soldiers, three hundred sepoys, six hundred local troops and four hundred Marathas, or more narrowly as two hundred British and three hundred sepoys with three guns. Besiegers appear as some five thousand Carnatic troops, two thousand irregulars, three hundred sepoys and about a hundred and twenty French, or as roughly eleven thousand local men and a hundred and fifty French with a siege train. The gap is too wide for a single parade state. The crisis itself is plain: a smashed stretch of wall, muskets piled for unbroken fire, and plated elephants driven against the Delhi entrance.",
+      consequence: "The November failure left Clive inside the fort and the French-backed claimant outside. Muhammad Ali’s bid for the nawabship gained a fortress and a reputation, while French prestige in the Carnatic slipped. Later writers have called the siege the beginning of British rule in India. That slogan compresses a long conquest into one season, yet it shows how quickly Company service could make a name London would eventually treat as state power. The calendars still disagree, and they do not line up by the eleven days that then separated old style from new, so the safe span is autumn 1751 with the last assault in November.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Arcot', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/seven-years-war/siege-of-arcot/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Arcot",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/seven-years-war/siege-of-arcot/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "Two rivals wanted the same southern realm. A bold officer attacked its chief town. He hoped the bigger host would leave.",
+    what: "Scared guards fled and the town was his. Metal-clad animals charged, spun, and crushed nearby walkers.",
+    consequence: "The place stayed safe. Few inside died, while many outside fell. The distant city breathed, and the officer grew well known.",
+  },
 };
 
 export const arcot1751Place: EraLine = {
@@ -2601,7 +2943,10 @@ export const arcot1751Place: EraLine = {
     { name: 'Madras', lat: 13.0800915, lng: 80.2807978 },
     { name: 'Arcot', lat: 12.9078949, lng: 79.320393 },
   ],
-  sources: arcot1751.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Arcot', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/seven-years-war/siege-of-arcot/', publisher: 'British Battles' },
+  ],
 };
 
 export const arcot1751Links: EraLink[] = [
@@ -2618,35 +2963,40 @@ export const osaka1615: EraEvent = {
   fronts: ['asia'],
   countries: ['Japan'],
   figures: ['tokugawa_ieyasu'],
-  note: 'One account treats this as two campaigns, a winter one in 1614 and a summer one in 1615, gives the besieging host at some 164,000 men in the winter and 150,000 after, names the temple bell and the two phrases read against Ieyasu, and records that the commissioners dismantling the outer works filled the inner ditch too, past the agreement. The other is a life of the heir: born 29 August 1593 at Ōsaka, died 4 June 1615 there aged twenty-one, an army of more than 90,000 masterless men, walls that held, a truce early in 1615 that filled the outer moats, and a final attack on a defenceless castle. Both give the same pretext, the same truce, the same fall, and the same city. The year 1615 is used because the fighting runs across two seasons and two years.',
+  note: "Wikipedia splits the fighting into a winter campaign from 8 November 1614 to 22 January 1615 and a summer campaign in May and June 1615, with very large troop figures. Britannica dates Hideyori’s birth to 29 August 1593 and his suicide at Osaka to 4 June 1615, calling him 22, which the dates themselves do not quite yield.",
   mapNote: 'Both accounts place this siege at the same city, so the point sits at Osaka. The winter and summer campaigns were fought on the same ground and are one point here; the temple that supplied the quarrel stands in another city and is not drawn.',
   levels: {
     primary: {
-      cause: 'Tokugawa Ieyasu wanted the rival house of Toyotomi removed, and in 1614 he took offence at a bronze bell that Hideyori’s family had cast for a rebuilt temple.',
-      what: 'Two campaigns were fought around Osaka Castle. The first ended with its outer ditches filled in; the second took the castle, and Hideyori and his mother died inside it.',
-      consequence: 'The Toyotomi line was gone, and Ieyasu’s own family kept Japan with no great house left to dispute the rule.',
+      cause: "Tokugawa Ieyasu would not leave Toyotomi Hideyori, heir of Hideyoshi, holding Osaka Castle as a rival court.",
+      what: "In the winter of 1614 and again in the summer of 1615, shogunal armies besieged the castle and at last broke it.",
+      consequence: "Hideyori died inside Osaka, the Toyotomi line was destroyed, and Ieyasu’s house stood without a great rival.",
     },
     secondary: {
-      cause: 'After the battle of Sekigahara every great lord had sworn himself to Ieyasu, yet many still felt loyalty to the son of the man who had unified Japan. Ieyasu did not strike at once. He let the young heir keep his father’s castle at Osaka and gave him his granddaughter in marriage. Not until 1611, when the last warriors of the old generation had died, did he feel able to move. The opening came in 1614 over a bell hung at the Hōkō-ji temple, whose wording the shogunate read as breaking the name of Ieyasu.',
-      what: 'Ieyasu called for an attack on that castle. No great lord came to help the heir, but he gathered masterless samurai, said by one account to exceed 90,000, and the walls held; the first assault took nothing. Early in 1615 a truce let the outer ditches be filled and the palisades torn down. The longer account names the commissioners of the work and records that it went past the agreement, the inner ditch being filled too, and that the heir protested and was told the men obeyed Ieyasu alone. Months later the shogunate attacked the defenceless castle.',
-      consequence: 'Inside the fall the heir and his mother took their own lives, and among the commanders killed in the final fighting was the samurai who had led the outer works. One account sums the result by saying that his death at twenty-two removed the last obstacle to Ieyasu establishing his own family as the leading power in Japan. The masterless men who had crowded to Osaka were destroyed with him, and the long period of civil war that had opened more than a century earlier was taken as closed by the same fighting.',
+      cause: "Hideyori’s loyalists, among them Sanada Yukimura, gathered ronin and provincial banners inside the huge fortress. Ieyasu and his son Hidetada brought the shogunate’s daimyo, including Date Masamune and the lords of the great eastern houses.",
+      what: "The winter operation ran from 8 November 1614 to 22 January 1615 and failed to storm the inner works. Fighting resumed in May and June. In the summer crisis a plot to burn Kyoto and kill the Tokugawa leaders miscarried, and the outer defences were overwhelmed.",
+      consequence: "Hideyori and his mother Yodo-dono took their own lives on the fall of the castle. Surviving Toyotomi captains were killed in the field or executed, and the clan’s lands and name disappeared from national politics.",
     },
     university: {
-      cause: 'The quarrel is read as a succession problem rather than a frontier war, since both houses had already accepted the same settlement on paper. Hideyori inherited a claim and a castle but no confederation: his father’s warriors had been redistributed during the Tokugawa consolidation, which is why so many dispossessed men of the sword were available to him later. The accounts agree on the sequence of restraint and then attack, and differ only on how much weight the temple bell carries. One presents the inscription as two phrases interpreted to curse the shogun and to promise a Toyotomi revival; the other compresses this to two characters shared with Ieyasu’s name and an accusation of an attempt to jinx him. Either way the casus belli was manufactured, and the timing is what the episode is really about.',
-      what: 'Operationally the episode is a pair of sieges of one fortress, divided into a winter campaign of 1614 and a summer campaign of 1615, and the sources are uneven. The longer account lists the besieging host at some 164,000 men in the winter and 150,000 the following summer, while the shorter notice gives the garrison as more than 90,000 masterless warriors; those figures belong to different halves of the same field and are not reconciled here. The winter fighting matters because the defences held, so the settlement that followed is the real weapon of the siege: its terms dismantled the outer works, and the longer account preserves a complaint that the inner ditch was filled too. The summer attack therefore opened on a levelled position, and the deaths of the heir, his mother and the leading field commander ended it.',
-      consequence: 'Historians treat the fall of Osaka as the closing act of the age of the great warring houses, and the two accounts frame that closure differently. The shorter notice states the political meaning directly, that the suicide of a twenty-two-year-old removed the last obstacle to a single family’s preeminence. The longer article describes instead a series of battles in Japan at the end of the Sengoku period, which places the same event inside a cultural rather than a dynastic ending. Both readings are supported: the collateral elimination of the Toyotomi line left no house with a comparable claim, the class of masterless warriors that had sustained the resistance was dispersed or destroyed, and the castle itself became a site of memory, marked later on the ground where the heir and his mother died.',
+      cause: "Hideyori, born on 29 August 1593, was the last scion of the unifier Hideyoshi. While he lived, veterans of the Toyotomi regime and unemployed samurai had a banner around which to gather, so the shogunate’s peace was provisional. Winter strengths are given as about one hundred and sixty-four thousand besiegers against one hundred and twenty thousand defenders, a concentration rarely seen even in the late Sengoku wars. The summer figures fall to about one hundred and fifty thousand and sixty thousand, suggesting heavy wastage, desertion, or a narrower last stand.",
+      what: "The campaigns divide into a winter siege, from 8 November 1614 to 22 January 1615, and a summer campaign in May and June 1615. Forts such as the Sanada outwork, river crossings, and the castle town itself became separate combats. During the summer, Oribe was accused of playing both sides and of encouraging arson in Kyoto so that Toyotomi troops could strike Ieyasu and Hidetada amid the confusion. That conspiracy failed. Hideyori died by his own hand on 4 June 1615. A common notice calls him twenty-two, although a birth on 29 August 1593 yields twenty-one years.",
+      consequence: "His death removed the last obstacle to Ieyasu’s bid to make his own house the pre-eminent power in Japan. The military result was Tokugawa victory and the territorial extinction of the Toyotomi. Politically it closed the succession crisis left by Hideyoshi and opened the settled early Edo order, in which daimyo who had hedged their bets in 1614 had to live under a single dynasty. Historians treat Osaka less as a medieval siege than as the last civil war of the unification.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Siege_of_Osaka',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Siege_of_Osaka",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Toyotomi-Hideyori',
-      publisher: 'Britannica',
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Toyotomi-Hideyori",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "An old ruler hated a younger clan. A metal gift gave him a pretext.",
+    what: "Fighters circled a huge fort twice. On the later try the young lord perished within.",
+    consequence: "The younger clan vanished. The old ruler’s kin governed the islands alone.",
+  },
 };
 
 export const osaka1615Place: EraLine = {
@@ -2659,7 +3009,16 @@ export const osaka1615Place: EraLine = {
   summary:
     'Between November 1614 and June 1615 the armies of Tokugawa Ieyasu took the castle of his rival Toyotomi Hideyori at Osaka, in two campaigns separated by a truce that stripped the outer defences.',
   waypoints: [{ name: 'Osaka', lat: 34.6937569, lng: 135.5014539 }],
-  sources: osaka1615.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Siege_of_Osaka',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Toyotomi-Hideyori',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 export const osaka1615Links: EraLink[] = [
@@ -2698,6 +3057,11 @@ export const pavia1525: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Pavia_(1525)', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Pavia', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "A crowned fighter returned and trapped enemy guards behind stone walls.",
+    what: "Hidden fighters burst out of the mist. Horse riders fell to gunfire.",
+    consequence: "Their leader became a prisoner far away. He traded land to go free, then fought once more.",
+  },
 };
 
 export const pavia1525Place: EraLine = {
@@ -2730,31 +3094,40 @@ export const whiteMountain1620: EraEvent = {
   fronts: ['german_lands'],
   countries: ['Holy Roman Empire', 'Bohemia'],
   figures: [],
-  note: 'Both families print 8 November 1620 and both place the fight on the ridge west of Prague, one naming the Czech Bílá hora and calling it a low plateau rather than a mountain, the other a low plateau 8 miles (13 km) west of the city. The sizes and losses disagree inside Wikipedia itself, a table with 23,000 imperials and 12 guns against 21,000 rebels and 10, prose further down with the rebels 30,000 and Ferdinand 25,000, and losses as 2,800 rebels and 650 imperials or as 4,000 and 700, while Britannica prints no numbers at all. Credit splits too: Britannica names Count Tilly alone, Wikipedia gives Tilly and the imperial commander Bucquoy jointly and counts Spanish, Neapolitan and Walloon contingents with them, setting the future Wallenstein among the victors. Only Wikipedia carries the rebel commander taking the field for unpaid and mutinous troops, the execution of twenty-seven condemned leaders on 21 June 1621, and the estimate that five-sixths of the Bohemian nobility left; only Britannica prints the saint said to have appeared before the attack, the monastery raised on the battleground, and the tie between the outcome and Ferdinand’s wider plan of ruling by his own will and Bohemia’s permanent loss of sovereignty. Only a landform row exists for this ridge, a natural feature named White Mountain in Prague, so the pin sits on the feature both families name rather than on a settlement; the city row for Prague was rejected as the capital behind the field, and the historic row naming the twenty-seven lies in the Old Town Square, where they were executed, not on the battlefield. ',
+  note: "Wilson’s totals, 23,000 and 12 guns against 21,000 and 10, with losses of 650 and 2,800, are not matched by any figures in the Britannica account. Both place the Habsburg victory on 8 November 1620 on the low ground west of Prague. Britannica measures that plateau as 8 miles, or 13 kilometres, from the city.",
   mapNote: 'Bílá hora, the low plateau west of Prague that both accounts call White Mountain in English, one glossing it near Prague and the other a low plateau 8 miles (13 km) west of the city. The fighting was on that ridge, not in the modern Prague district that now carries the Czech name.',
   levels: {
     primary: {
-      cause: 'Bohemian estates feared the devoutly Catholic Ferdinand would strip their religion and their privileges, so in 1619 they deposed him and crowned the Calvinist Frederick V of the Palatinate instead.',
-      what: 'On 8 November 1620 the imperial and Catholic League troops under Count Tilly fell on the rebel army holding a low plateau west of Prague and broke it inside an hour.',
-      consequence: 'Prague fell the next day, Frederick ran off into Silesia, and the settlement imposed on Bohemia pulled Denmark and then Sweden into a wider German war.',
+      cause: "Bohemian rebels had crowned Frederick of the Palatinate and defied the Catholic king Ferdinand.",
+      what: "On 8 November 1620 Count Tilly’s imperial and League army broke the rebel host on the White Mountain west of Prague.",
+      consequence: "The Habsburg side won, the revolt in Bohemia collapsed, and Ferdinand could punish the kingdom.",
     },
     secondary: {
-      cause: 'Ferdinand, named heir in 1617, was a Jesuit-trained champion of the Counter-Reformation who called Protestantism inimical to the Empire and wanted Bohemia ruled by his own will. The estates, sheltered by Rudolf’s Letter of Majesty of 1609, feared for their churches, their lands and their elected crown. Two officials and their scribe thrown from a Prague castle window in May 1618 began the rising; by that autumn the Bohemian diet had deposed Ferdinand and crowned Frederick V of the Palatinate.',
-      what: 'Frederick’s commander Christian of Anhalt took up the ridge the Czechs call Bílá hora, a low plateau rather than a mountain, with unpaid mercenaries, no time to dig in, and cold wet weather. On 8 November a small imperial probing force found the rebel flank giving way; Tilly fed in his own cavalry and 2,000 Bavarian hussars, both accounts give the fighting barely an hour, and the surviving tallies differ, from 2,800 rebels and 650 imperials down to 4,000 rebels and 700.',
-      consequence: 'Imperial troops marched into Prague on 9 November. Twenty-seven condemned leaders were executed in the Old Town Square in June 1621, an estimated five-sixths of the Bohemian nobility went into exile and lost their estates, and the ordinance of 1627 reduced the diet to impotence while Bohemia was forcibly recatholicised. Frederick, mocked as the Winter King, ended a landless exile, and his electoral title passed to Maximilian of Bavaria.',
+      cause: "After 1618 the estates and their allies had some early success, especially once Frederick V accepted their crown. In 1620 the Catholic League and the emperor’s troops, under Johann Tserclaes, count von Tilly, pushed them back toward the capital. Christian of Anhalt, Frederick’s adviser and a field commander, chose to stand rather than retreat further.",
+      what: "He drew the army up on Bílá hora, a low plateau about eight miles west of Prague, hoping a winter attack would be refused. Ferdinand’s generals attacked anyway. Bucquoy commanded beside Tilly, with Spanish and other Catholic contingents in the line, against Anhalt, Thurn, and the Bohemian regiments.",
+      consequence: "The position failed. Habsburg victory on that ridge opened Prague to the victors and ended the brief reign of the Winter King. What had begun as a revolt over religion and privilege became the first campaign of a much longer German war.",
     },
     university: {
-      cause: 'The Bohemian succession of 1617 turned a dynastic question into a constitutional one, because the Bohemian crown was elected and its estates held written guarantees of religious liberty running back to the Letter of Majesty of 1609. Ferdinand II, formed at Ingolstadt by Jesuits and already busy suppressing Protestantism in his hereditary lands, read Bohemian confession as disloyalty rather than difference, and he had promised the Spanish Habsburgs Alsace and the imperial fiefs in Italy for their backing. Rebel leaders answered by deposing their king and offering his crown to Frederick V, a Calvinist elector, which bound the Bohemian cause to the German Protestant Union. Accounts open the war at different moments, one at the Prague window-throwing of May 1618 and one at the Bohemian declaration of 1619, and that disagreement is worth keeping in view.',
-      what: 'Anhalt chose ground that looked unattackable in winter, a low plateau west of the capital, and both accounts agree on how brief the fighting was, about an hour from the first probe to a headlong retreat in which whole companies left the field without engaging. The disagreements are in the numbers and the credit. One reckoning gives 23,000 imperials with 12 guns against 21,000 rebels with 10; prose elsewhere gives the rebels 30,000 and Ferdinand 25,000; losses come in two versions, 2,800 rebels and 650 imperials or 4,000 rebels and 700, while an English envoy judged the loss of men small and that of cannon and reputation decisive. Credit splits too: Tilly alone in one telling, Tilly jointly with Bucquoy and with Spanish, Neapolitan and Walloon contingents in the other, which also sets the future Wallenstein with the victors.',
-      consequence: 'The military result was small; the political settlement was not. Prague was occupied the next day, the revolt collapsed, and the rebel leaders were tried and executed, twenty-seven of them in the Old Town Square on 21 June 1621, where crosses set into the paving still mark the spot. Confiscation redistributed the estates of the condemned, about five-sixths of the Bohemian nobility left, and the ordinance of 1627 neutered the diet inside a settlement that lasted until 1918. Expulsion and confessional repression, alongside the transfer of the Palatinate electoral title to Maximilian of Bavaria, widened the war until Denmark and Sweden intervened. Czech memory treats 1620 as the opening of a Dark Age of recatholicisation and declining speech, while the victors celebrated a saint appearing before the battle, a monastery raised on the battleground, and a Prague victory column torn down after 1918.',
+      cause: "Ferdinand, emperor after Matthias died in 1619, treated Protestantism as hostile to the imperial constitution and wanted church lands taken at the Reformation returned. Rudolf II’s Letter of Majesty of 1609, which had guaranteed religious freedom in Bohemia, was the grievance Protestant pamphleteers cited most bitterly. The military response in 1620 was deliberate exemplary conquest, not a local police action. Wilson’s order-of-battle figures, twenty-three thousand men and twelve guns against twenty-one thousand and ten, suggest two armies of nearly equal size, so the decision was tactical rather than a simple crushing by numbers.",
+      what: "Christian of Anhalt accepted battle on a low plateau thirteen kilometres west of the city, counting on the season to deter an assault. The attack came on 8 November. Peter Wilson’s figures give about six hundred and fifty killed or wounded on the imperial side and about two thousand eight hundred on the rebel side. Tilly and Charles Bonaventure de Longueval, Count of Bucquoy, directed the attack. Spanish, Neapolitan, and Walloon units served with the League and imperial forces. The scale of the slaughter is Wilson’s, and it has not been replaced by another careful count of the same afternoon.",
+      consequence: "The ridge decided the Bohemian revolt and displayed Ferdinand’s programme of confessional absolutism. Rebel leaders scattered, and the elective challenge to Habsburg rule in Prague was over. Historians of the Thirty Years’ War treat White Mountain as a short tactical action with a long political shadow, and they remain more confident about the date and the place than about any single set of casualty figures. Church land, the Letter of Majesty, and the right to choose a king were the issues the victory settled for Bohemia.",
     },
   },
   sources: [
-      { url: 'https://en.wikipedia.org/wiki/Battle_of_the_White_Mountain', publisher: 'Wikipedia' },
-      { url: 'https://en.wikipedia.org/wiki/Bohemian_Revolt', publisher: 'Wikipedia' },
-      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-White-Mountain', publisher: 'Britannica' },
-      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Ferdinand-II-Holy-Roman-Emperor', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_White_Mountain",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-White-Mountain",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Local nobles worried a strict king might steal their faith and rights. They chose a different ruler.",
+    what: "Enemy columns struck the rebels on a hill and scattered them quickly.",
+    consequence: "The nearby city yielded. Its chosen prince fled, and distant lands joined the fighting.",
+  },
 };
 
 export const whiteMountain1620Place: EraLine = {
@@ -2767,7 +3140,12 @@ export const whiteMountain1620Place: EraLine = {
   summary:
     'On 8 November 1620 the imperial and Catholic League army under Count Tilly broke the rebel army holding the low plateau the Czechs call Bílá hora, west of Prague, inside about an hour.',
   waypoints: [{ name: 'White Mountain', lat: 50.0782356, lng: 14.3192415 }],
-  sources: whiteMountain1620.sources,
+  sources: [
+      { url: 'https://en.wikipedia.org/wiki/Battle_of_the_White_Mountain', publisher: 'Wikipedia' },
+      { url: 'https://en.wikipedia.org/wiki/Bohemian_Revolt', publisher: 'Wikipedia' },
+      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-White-Mountain', publisher: 'Britannica' },
+      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Ferdinand-II-Holy-Roman-Emperor', publisher: 'Britannica' },
+  ],
 };
 
 export const whiteMountain1620Links: EraLink[] = [
@@ -2820,6 +3198,11 @@ export const havana1762: EraEvent = {
       { url: 'https://en.wikipedia.org/wiki/Siege_of_Havana', publisher: 'Wikipedia' },
       { url: 'https://www.britishbattles.com/seven-years-war/capture-of-havana/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "A new quarrel began. One sea power struck the chief harbour of the sugar island.",
+    what: "From an ignored ridge its guns broke the harbour fort. Then the town gave up.",
+    consequence: "The occupiers remained until a peace pact handed the harbour back. That closed the wide quarrel.",
+  },
 };
 
 export const havana1762Place: EraLine = {
@@ -2888,6 +3271,11 @@ export const tunis1535: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Conquest_of_Tunis_(1535)', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Charles-V-Holy-Roman-Emperor', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "A sea captain used a coastal port for his boats.",
+    what: "A great ruler seized the port fort, then walked into the city.",
+    consequence: "The city remained his for many years. The sea captain got away.",
+  },
 };
 
 export const tunis1535March: EraLine = {
@@ -2919,29 +3307,44 @@ export const malta1565: EraEvent = {
   fronts: ['mediterranean'],
   countries: ['Ottoman Empire', 'Knights Hospitaller'],
   figures: ['jean_parisot_de_valette'],
-  note: 'One account opens the siege on 18 May and times it at nearly four months. The other closes it on 8 September, with August assaults and a last effort on 1 September, and does not print 18 May. A host of about 40,000 against 700 knights and 8,000 soldiers is in the order’s history alone. Il Borgo is that history’s name beside Senglea; the other narrative’s veto speaks of the town. The belief that a Sicilian landing was mistaken for a great army is in one account only.',
+  note: "Encyclopaedia Britannica dates the siege from May to September 1565, names Grand Master Jean Parisot de Valette, and says a Christian relief force brought an Ottoman retreat. The siege article dates it from 18 May to 8 September 1565 and names Senglea and Birgu. World History Encyclopedia dates the repulse to 1565 and Valletta’s foundation stone to 28 March 1566. The card uses September 1565, not the single day. Strengths that appear in only one of these accounts are left out.",
   mapNote: 'Senglea is the harbour town on Malta named in both accounts of the 1565 siege, and the point sits on that town.',
   levels: {
     primary: {
-      cause: 'In 1565 Sultan Suleiman sent an Ottoman army and fleet to drive the Knights Hospitaller off Malta.',
-      what: 'Grand Master Jean Parisot de Valette held Senglea. On 8 September the Ottoman force left the island.',
-      consequence: 'The knights kept Malta, and the city of Valletta was built there after the Ottomans had gone.',
+      cause: "In 1565 the Ottoman Empire invaded Malta, the new home of the Knights Hospitaller, to break a Christian naval base in the central sea.",
+      what: "Grand Master Jean Parisot de Valette defended the harbours from May into September, until a relief force arrived and the Ottomans retreated.",
+      consequence: "The knights kept Malta, and the failed siege checked the Ottoman advance toward the western Mediterranean.",
     },
     secondary: {
-      cause: 'The order had lost Rhodes to this same sultan in 1522 and had since made Malta its home. In 1565 he sent a fresh expedition to expel them. One narrative sizes that host at about 40,000, against 700 knights and 8,000 soldiers. The other calls the operation an attempt to conquer the island, then the order’s headquarters. The cause they share is Suleiman’s descent on Malta in that year.',
-      what: 'The harbour towns were the ground of the siege. Valette refused a proposal to fall back on Fort St. Angelo. One narrative names the ground to be given up as Il Borgo and Senglea. The other records the same veto against leaving the town for that fort. Fort St. Elmo was lost earlier, a collapse told at length on one side only. On 8 September the besiegers embarked and sailed.',
-      consequence: 'Malta remained with the knights. One narrative says the Ottomans broke off because they mistook a small Sicilian landing for a great relief. The other has them already loading guns and preparing to quit, after heavy loss to fighting and disease. Both then place a new city, Valletta, on the island once the enemy had gone.',
+      cause: "After Rhodes, Charles V had given the order Malta in 1530. Their galleys preyed on Ottoman shipping. By the end of 1564 Suleiman had resolved to destroy them, and Valette’s spies in Constantinople warned him that an invasion was coming.",
+      what: "From May to September 1565 the fighting centred on the Grand Harbour. Fort St Elmo fell under bombardment. Birgu and Senglea held until a Christian relief force arrived and the Ottoman army left the island.",
+      consequence: "The order survived as a fleet, and the failed siege damaged the Ottoman reputation for an easy victory at sea. The next spring Valette laid the foundation stone of a new city, Valletta, beside the ruined harbours.",
     },
     university: {
-      cause: 'By 1565 the knights had held Malta since 1530, the island given them after the Ottomans drove them from Rhodes in 1522. Direction of the defence sat with Grand Master Jean Parisot de Valette. The size of the attacking host is not a shared figure: a history of the order prints about 40,000 men against 700 knights and 8,000 soldiers, while the siege narrative withholds one agreed muster and instead follows the forts. What the narratives establish is the sultan’s decision to remove the order from Malta in that year, and Valette’s decision to stand rather than take ship.',
-      what: 'The summer turned on whether the garrison would abandon the outer town. A proposal to retire on Fort St. Angelo was refused by Valette in both narratives, one naming Il Borgo and Senglea as the ground to be given up, the other speaking only of the town. Fort St. Elmo, at the harbour mouth, was the earlier loss, and only the longer siege narrative follows its reduction week by week. The closing day is shared: on 8 September the Ottoman camp embarked and left. A Sicilian relief is the occasion in one telling and a fleet under a named Spanish admiral in the other, so that name stays out of the common account.',
-      consequence: 'The result was negative for the sultan: the island was not taken, and the order remained in place. Counts of the dead are not printed twice, so none is stated as common fact. After the enemy departed, both narratives record the raising of Valletta. One ties the name to the grand master’s memory and to how many men could still bear arms. The other ties the works to money that arrived once the defence had been seen, and to a wish to deny the high ground to a later landing. The consequence they allow is that the knights still held Malta on 8 September 1565, and that Valletta was raised afterwards.',
+      cause: "Malta mattered because it lay on the passage between the Ottoman provinces in North Africa and the eastern Mediterranean, and because the order’s corsairs, notably Romegas, had taken high-ranking prisoners. Those captures gave Suleiman a cause for war by the end of 1564. A five-year pause after the disaster at Djerba had let Spain rebuild a fleet that could, eventually, relieve the island.",
+      what: "Tony Bunting calls the siege one of the most savagely contested encounters of the sixteenth century, fought from May to September 1565, and credits Valette’s defence and a relief army with the Ottoman retreat. The harbourside dates run from 18 May to 8 September. Birgu and Senglea were levelled. About 6,000 defenders lasted more than four months under a heavy bombardment. Host totals of about 40,000 against a few hundred knights are not stable enough to repeat as fact.",
+      consequence: "The failure did not destroy Ottoman sea power, but it stopped the run of victories that had included Rhodes and Cyprus was still to come. For Christian Europe the survival of the order was a moral as well as a naval result. Valette began the new city of Valletta the next spring, so the ruined harbours were rebuilt as a capital rather than abandoned.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Great_Siege_of_Malta', publisher: 'Wikipedia' },
-    { url: 'https://www.newworldencyclopedia.org/entry/Knights_Hospitaller', publisher: 'New World Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Great_Siege_of_Malta",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20261122161449id_/https://www.britannica.com/event/Siege-of-Malta",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://web.archive.org/web/20261119103454id_/https://www.worldhistory.org/Knights_Hospitaller/",
+      publisher: "World History Encyclopedia",
+    },
   ],
+  story: {
+    cause: "The Ottoman sultan sent a fleet to capture Malta.",
+    what: "Grand Master de Valette held the island through 1565.",
+    consequence: "In September the attackers left, and the knights stayed.",
+  },
 };
 
 export const jeanParisotDeValette: EraFigure = {
@@ -2956,7 +3359,10 @@ export const jeanParisotDeValette: EraFigure = {
     secondary: 'Jean Parisot de Valette was Grand Master of the Knights Hospitaller when Suleiman sent an army and fleet against Malta in 1565. He refused a proposal to abandon Senglea and fall back on Fort St. Angelo. One account names the ground to be given up as Il Borgo and Senglea. The other records the same veto when the town was to be left for that fort. On 8 September the Ottoman force left, and Valletta was built afterwards. His part in both accounts is that refusal, and the holding of Malta through the siege.',
     university: 'The grand master of the 1565 siege is Jean Parisot de Valette, also written de la Valette. Both accounts put him over the knights on Malta when Suleiman’s expedition came to expel them, and both record that he vetoed a retirement on Fort St. Angelo. One account sets that proposal against Il Borgo and Senglea together. The other speaks of abandoning the town. Fort St. Elmo’s earlier fall, a week-by-week bombardment, and a count of cannonballs are confined to the longer siege narrative, so they are not this life. Nor is a figure for how many of the order could still bear arms when the enemy sailed on 8 September. What the accounts support is his command during the siege, his refusal to quit the harbour town, and the later city of Valletta raised once the Ottomans had gone.',
   },
-  sources: malta1565.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Great_Siege_of_Malta', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Knights_Hospitaller', publisher: 'New World Encyclopedia' },
+  ],
 };
 
 export const malta1565Place: EraLine = {
@@ -2969,7 +3375,10 @@ export const malta1565Place: EraLine = {
   summary:
     'On 8 September 1565 the Ottoman force left Malta after failing to drive the Knights Hospitaller from the harbour town of Senglea.',
   waypoints: [{ name: 'Senglea', lat: 35.8871750, lng: 14.5173070 }],
-  sources: malta1565.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Great_Siege_of_Malta', publisher: 'Wikipedia' },
+    { url: 'https://www.newworldencyclopedia.org/entry/Knights_Hospitaller', publisher: 'New World Encyclopedia' },
+  ],
 };
 
 export const malta1565Links: EraLink[] = [
@@ -2985,29 +3394,40 @@ export const lutzen1632: EraEvent = {
   fronts: ['german_lands'],
   countries: ['Sweden', 'Holy Roman Empire'],
   figures: ['gustavus_adolphus'],
-  note: 'One account prints 16 November 1632 and calls the result a narrow Swedish victory. The other prints 16 November and, beside it, 6 November old style, and has Wallenstein draw off in good order after the imperial artillery was taken. Pappenheim’s separate mission and mortal wound are in the shorter account. The road toward Leipzig is in the longer account only. Bernhard of Saxe-Weimar is named in both, but only one says he took command when the king fell.',
+  note: "Wilson’s strengths are 19,175 imperial troops and 43 guns against 18,738 Swedes and allies with 60 guns. He counts 5,160 imperial casualties and about 6,000 Swedish, and he has called the result a marginal imperial tactical victory even where the consensus is a Swedish win. Britannica also prints 6 November 1632 Old Style beside 16 November.",
   mapNote: 'Lützen in Saxony is the town outside which Gustavus Adolphus was killed on 16 November 1632, and the point sits on the modern town.',
   levels: {
     primary: {
-      cause: 'During the Thirty Years’ War, King Gustavus Adolphus led a Swedish army against the imperial general Wallenstein.',
-      what: 'On 16 November 1632 they fought at Lützen, and Gustavus Adolphus was killed.',
-      consequence: 'Wallenstein drew off in good order, leaving the imperial guns on the field.',
+      cause: "King Gustavus Adolphus marched to help his north German allies against the imperial general Wallenstein.",
+      what: "On 16 November 1632 the armies clashed outside Lützen in Saxony, and Gustavus was killed in the fighting.",
+      consequence: "Sweden kept the field in the common telling of the day, but the king who had carried the war was dead.",
     },
     secondary: {
-      cause: 'Sweden had entered the German war to support its northern Protestant allies against the emperor Ferdinand II. In November 1632 Gustavus Adolphus offered battle to Albrecht von Wallenstein outside Lützen in Saxony. One account adds that Wallenstein had detached Pappenheim on a separate mission and that the king struck while that cavalry was away. The other opens on a Swedish host, with Saxon and Hessian help, facing the imperial army. The cause they share is Gustavus seeking a fight with Wallenstein at Lützen.',
-      what: 'Fog held up the Swedish advance in one telling. The other begins with frontal attacks by the Swedish foot, thrown back by imperial cavalry under Pappenheim, during which the king was killed. Both place his death on 16 November 1632, on that field. Bernhard of Saxe-Weimar is named with the Swedish side in each account, though they do not give him the same part after the king fell.',
-      consequence: 'Wallenstein left the field in good order. The imperial artillery was lost to the Swedes: one account says the whole of it was captured, the other that many guns and most of the supply train were abandoned with the wounded. One account calls the day a narrow Swedish victory. The war did not stop with the king’s death.',
+      cause: "Wallenstein had detached Gottfried Heinrich, Count zu Pappenheim, on a separate errand away from the main camp. Learning of that split, Gustavus and Bernhard of Saxe-Weimar offered battle before the missing corps could return.",
+      what: "Outside Lützen the Swedish line, with Saxon and Hessian contingents, met the imperial army and the Catholic League. Pappenheim reached the field during the action and was mortally wounded. The king died in the fight, and Bernhard of Saxe-Weimar was still among the Swedish commanders.",
+      consequence: "The imperial army left twenty-four guns on the field and drew off. Sweden had a costly success and a political crisis, because no second Gustavus stood ready to replace the dead commander.",
     },
     university: {
-      cause: 'Lützen belongs to the Swedish phase of the Thirty Years’ War, not to a quarrel that began on the morning of the fight. Gustavus Adolphus is the king who brought the Swedish army. Albrecht von Wallenstein is the imperial commander opposite him, in the service of Ferdinand II. One narrative stresses help already given to North German allies. The other stresses Saxon and Hessian troops beside the Swedes, and a king who had been drawn deep into Germany after earlier victories. A detached imperial cavalry column under Pappenheim is the opening circumstance of one page only. The cause retained is the king’s decision to fight Wallenstein outside Lützen in November 1632.',
-      what: 'The day both narratives print is 16 November 1632. One of them sets 6 November beside it and marks that figure old style, so the day kept is the later numeral. Fog delayed the Swedish onset in the shorter account. The longer account follows infantry attacks along a road toward Leipzig, a repulse by Pappenheim’s horse, and the king’s death as his men fell back. Bernhard of Saxe-Weimar appears in both, once as the officer who then took the army in hand and once as a commander whose wing made little progress. Those roles are not merged. The action common to both is the fight at Lützen and the death of Gustavus Adolphus there.',
-      consequence: 'An orderly imperial withdrawal is the military sequel both narratives give. Wallenstein left the ground, and the guns did not go with him: captured entire in one telling, abandoned with the wounded and most of the train in the other. Only the longer narrative uses the words of a narrow Swedish victory, and only that narrative carries the war on to a league the next spring and to Wallenstein’s murder in 1634. Those sequels are not stated here. The consequence the narratives support together is his death on the field and an imperial army that nevertheless drew off in good order, its artillery lost.',
+      cause: "The decision to fight was an operational gamble on interior lines. Imperial strength in Peter Wilson’s 2018 count was nineteen thousand one hundred and seventy-five men with forty-three guns. The Swedish side, including Saxony and Hesse-Kassel, mustered eighteen thousand seven hundred and thirty-eight, of whom twelve thousand eight hundred and twenty-eight were infantry and five thousand nine hundred and ten cavalry, with sixty guns. Detaching Pappenheim had thinned Wallenstein’s camp. Gustavus accepted battle to hit that weakened host before the detachment returned, and to keep faith with north German allies who needed an imperial reverse.",
+      what: "The king was killed in the fighting, and Bernhard of Saxe-Weimar, who had offered battle beside him, survived the day. Pappenheim, brought back at speed, died of his wounds. Wilson’s loss tables give five thousand one hundred and sixty imperial soldiers killed, wounded, or captured, and about six thousand killed or wounded on the Swedish side. The date is 16 November 1632 in the Gregorian reckoning used by most modern writers, which is 6 November in the Old Style calendar then still current in much of Protestant Europe.",
+      consequence: "The consensus verdict is a Swedish victory, yet Wilson has also called the same hours a marginal imperial tactical success, because the attackers suffered at least as heavily and the strategic prize was a dead monarch. Twenty-four guns remained in allied hands, which is the material basis for saying the imperials quit the ground. Politically the battle belongs with the turning points of the Swedish phase of the Thirty Years’ War: the army survived its founder, but the war of movement he had personified could not be repeated in the same way. Historians therefore separate a narrow tactical claim from the larger fact that Sweden did not collapse on the day its king died.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Lutzen', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Lutzen",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "A northern ruler brought his soldiers to face an enemy chief.",
+    what: "They clashed on open ground. The northern ruler died there.",
+    consequence: "The enemy chief retreated neatly. His cannons stayed behind.",
+  },
 };
 
 export const gustavusAdolphus: EraFigure = {
@@ -3022,7 +3442,10 @@ export const gustavusAdolphus: EraFigure = {
     secondary: 'Gustavus Adolphus was the Swedish king in the Thirty Years’ War who brought his army to Lützen to fight Albrecht von Wallenstein. On 16 November 1632 he was killed there. One account calls the action a narrow victory for his army even so, and has Wallenstein withdraw in good order after abandoning guns and stores. The other says that once the king had fallen, the imperial artillery was taken and Wallenstein retreated in good order. His life here is that command, that field, and that death.',
     university: 'The king killed at Lützen is Gustavus Adolphus of Sweden, also styled Gustavus II Adolphus. Both accounts put him at the head of the Swedish army against Wallenstein’s imperial host on 16 November 1632, and both record his death that day. A calendar disagreement belongs to one page only, which prints 6 November beside the shared day and marks it old style, so the life keeps the western date. Pappenheim’s detachment, the fog, and Bernhard of Saxe-Weimar’s part after the king fell are not told the same way twice and are left out of this life. What the accounts support is his decision to fight at Lützen and his death there, while the imperial army still left the field in good order and its guns were lost.',
   },
-  sources: lutzen1632.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Lutzen', publisher: 'Britannica' },
+  ],
 };
 
 export const lutzen1632Place: EraLine = {
@@ -3035,7 +3458,10 @@ export const lutzen1632Place: EraLine = {
   summary:
     'On 16 November 1632 Gustavus Adolphus was killed at Lützen, and Wallenstein drew the imperial army off in good order.',
   waypoints: [{ name: 'Lützen', lat: 51.2585623, lng: 12.1459521 }],
-  sources: lutzen1632.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Lutzen', publisher: 'Britannica' },
+  ],
 };
 
 export const lutzen1632Links: EraLink[] = [
@@ -3051,29 +3477,40 @@ export const marstonMoor1644: EraEvent = {
   fronts: ['british_isles'],
   countries: ['England', 'Scotland'],
   figures: ['prince_rupert', 'thomas_fairfax'],
-  note: 'One account calls Newcastle a marquess. The other calls him an earl. One calls the field Little Marston and places it between Long Marston and Tockwith. The other names Long Marston and Marston Moor, and does not print Tockwith. Both give 2 July 1644, Skipton on 26 June, and Knaresborough on 30 June. Army totals are not printed the same way twice, so none is stated.',
+  note: "Wikipedia’s figures are 24,500 against 17,500, with 300 allied dead and 4,000 royalists killed plus 1,500 captured. British Battles does not give those totals. It places the moor between Long Marston and Tockwith, six miles west of York, and it calls Newcastle an earl where Wikipedia calls him a marquess.",
   mapNote: 'The march runs from Skipton to Knaresborough and on to Long Marston, where both accounts place the moor on which the royalist army was beaten on 2 July 1644.',
   levels: {
     primary: {
-      cause: 'During the English Civil War, Prince Rupert brought a royalist army north to relieve the garrison holding York for the king.',
-      what: 'On 2 July 1644 that army was beaten on the moor beside the village of Long Marston.',
-      consequence: 'Rupert’s royalist army was defeated, and the relief he had marched to give York was not won.',
+      cause: "Prince Rupert brought a royalist army north to reach the king’s garrison in York.",
+      what: "On 2 July 1644 Parliament’s forces and the Scottish Covenanters beat that army on the moor by Long Marston.",
+      consequence: "The royalist cause in the north of England was destroyed, and York could no longer be saved by Rupert’s march.",
     },
     secondary: {
-      cause: 'York was shut in, held for the king by Newcastle, while parliamentary troops and a Scottish army lay before the city. Prince Rupert marched to raise that siege. Both accounts place him at Skipton on 26 June 1644, after a crossing of the Pennines, and at Knaresborough on 30 June. One has him arrive at Skipton Castle and pause. The other has him halt there to repair arms. The cause they share is that June march toward the besieged city.',
-      what: 'On 2 July 1644 the royalist army fought on the moor by Long Marston and lost. One account says Rupert broke camp outside York that morning and marched for Little Marston, while the other army had started toward Tadcaster and then turned back. The other account says his men advanced onto Marston Moor after a crossing near Poppleton, and that infantry already on the road to Tadcaster were called back. Sir Thomas Fairfax is named with the parliamentary horse in each.',
-      consequence: 'The royalists lost the field. One account calls the day a heavy defeat for the king’s cause. The other says Rupert had been decisively beaten for the first time in the war, and that he got away from York before he could be caught. A later surrender of the city is printed in that longer account alone. The result kept here is the defeat on the moor.',
+      cause: "Rupert’s column left the Knaresborough side, crossed the Ure at Boroughbridge and the Swale at Thornton Bridge, and came down the Ouse valley. At Poppleton he took a pontoon from enemy dragoons and sent Lord Goring into the city with horse while the rest stayed outside.",
+      what: "The allied host, under the Earl of Leven, Lord Fairfax, and the Earl of Manchester, stood between Long Marston and Tockwith, six miles west of York. Oliver Cromwell’s Eastern Association horse shattered Baron Byron’s wing. Rupert rode to that flank with his Life Guard. Cromwell left the line to have a wound dressed, and Lawrence Crawford directed the horse in his absence.",
+      consequence: "Newcastle’s infantry and the northern royalist army ceased to exist as a field force. The king’s hold on York and on the north of England collapsed with them, even though several senior commanders escaped the moor.",
     },
     university: {
-      cause: 'This collision sits in the civil war in England, in a summer when a royalist city was closed up by enemies drawn from two kingdoms. Newcastle’s garrison held York. A parliamentary force and a Scottish one camped against it. The commander coming to break the ring was Prince Rupert. Both narratives date his approach at two towns before the fighting: Skipton on 26 June 1644, once the Pennines were behind him, and Knaresborough on 30 June. One narrative ends the mountain crossing at Skipton Castle and gives him a pause. The other spreads a halt there so that weapons could be mended, then sets the next stop at Knaresborough. Those particulars are not merged. What both narratives establish is the purpose of the march and the two towns that marked the last days of June.',
-      what: 'The day both narratives print is 2 July 1644. One opens it from a royalist camp outside the city and a move toward a place it calls Little Marston, the opposing columns having set off for Tadcaster and reversed when the royalists were seen. The other has allied foot already on the way to Tadcaster when word arrived that Rupert had crossed by Poppleton and was coming onto the moor, so those foot were recalled. Fairfax stands on the parliamentary side in each telling. The ground is Long Marston in both. A neighbouring village is added in a single telling and left out. The action common to both is the battle of that day and the beating of the royalist host.',
-      consequence: 'Loss of the field is the sequel both narratives give the royalist soldiers. One calls the result a heavy defeat for the king’s cause and stops at the moor. The other follows Rupert away, treats the blow as his first decisive loss of the war, and carries York on to a capitulation later in July. That later surrender, and the claim of a first defeat, are each confined to one narrative. They are not the result stated here. What the two narratives support together is that the royalist army was beaten on 2 July 1644 by Long Marston, and that the siege was not raised on the field.',
+      cause: "The march was a relief operation conducted as a wide hook rather than a direct road into a besieged city. By slipping north-east around the allied camp, Rupert regained contact with York without first offering battle on ground Manchester and Leven had chosen. That operational success forced the allies, who had been investing the city, to fight in open country if they wished to keep the garrison shut in. Command on the royalist side was shared uneasily among Rupert, Newcastle, and Lord Eythin. The allied command was a coalition of two English armies and a Scottish Covenanter contingent, which made a single plan harder to keep once the lines were engaged.",
+      what: "Allied strength is put at twenty-four thousand five hundred and the royalists at seventeen thousand five hundred. The same tally gives three hundred killed on the allied side, against four thousand killed and one thousand five hundred captured among Rupert’s men. The cavalry crisis fell on the royalist right, where Byron’s horse gave way, and Lawrence Crawford held temporary command while Cromwell was absent with a wound. The ground was the open moor between Long Marston and Tockwith. Eythin and Goring commanded horse beside Rupert, while Leven’s Scottish foot held a share of the allied line.",
+      consequence: "The political result was the end of an organised royalist north. York’s strategic value depended on a field army, and that army did not leave the moor intact. Allied losses, if the lower figure is right, were light for a victory on this scale, which helps explain why Parliament and the Scots could still quarrel over the fruits while the king’s party in Yorkshire could not recover. Military historians treat the engagement as a cavalry decision inside a coalition battle, and they are firmer about the date, 2 July 1644, and the destruction of the northern royalist cause than about any one casualty total.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Marston_Moor', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/english-civil-war/battle-of-marston-moor/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Marston_Moor",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/english-civil-war/battle-of-marston-moor/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A royal nephew hurried loyal men northward to help a trapped city.",
+    what: "Those loyal men lost on open heath next to a hamlet.",
+    consequence: "The loyal men were crushed. The city they hoped to save stayed unaided.",
+  },
 };
 
 export const skiptonMarston1644: EraLine = {
@@ -3090,7 +3527,10 @@ export const skiptonMarston1644: EraLine = {
     { name: 'Knaresborough', lat: 54.0079228, lng: -1.4668254 },
     { name: 'Long Marston', lat: 53.9544241, lng: -1.2365961 },
   ],
-  sources: marstonMoor1644.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Marston_Moor', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/english-civil-war/battle-of-marston-moor/', publisher: 'British Battles' },
+  ],
 };
 
 export const skiptonMarston1644Links: EraLink[] = [
@@ -3108,29 +3548,40 @@ export const fontenoy1745: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['France', 'Britain', 'Austria'],
   figures: ['duke_of_cumberland', 'maurice_de_saxe'],
-  note: 'One account dates the battle 11 May 1745 only. The other prints 30 April 1745 old style beside 11 May new style. One calls Cumberland captain-general. The other calls him the son of George II. One sizes each army at 50,000. The other does not, so no strength is given. Mons is a feint in one account and the highway of the advance in the other.',
+  note: "British Battles prints 30 April 1745 old style beside 11 May new style, places the field east of the Scheldt around Fontenoy, Vezon and Anthoine, and counts French losses at 5,337 infantry and 1,800 cavalry, 7,137 in all. It notes that Fontenoy is not a British battle honour, and that many regiments were called home after the Jacobite rising. Wikipedia dates the battle 11 May 1745 only, records a French victory under Maurice de Saxe, and gives French losses near 8,000 against allied losses of about 7,400 to 12,000, with some 40 guns taken.",
   mapNote: 'The march runs from Tournai, the city under French siege, to Fontenoy, where the armies fought on 11 May 1745.',
   levels: {
     primary: {
-      cause: 'In 1745 Marshal Maurice de Saxe led a French army to besiege the city of Tournai.',
-      what: 'On 11 May the Duke of Cumberland’s allied army met that force at Fontenoy and was beaten.',
-      consequence: 'The allied army left the field, and Saxe’s army afterwards took Tournai.',
+      cause: "In spring 1745 Marshal Maurice de Saxe led a French army to besiege Tournai in the Austrian Netherlands. An allied force marched to make him let go.",
+      what: "On 11 May the Duke of Cumberland met that army at Fontenoy and lost. British and Hanoverian foot went forward with grim courage, but the French position held.",
+      consequence: "Cumberland’s men left the ground and were not chased. Saxe could finish the siege, and Tournai fell to France.",
     },
     secondary: {
-      cause: 'Marshal Maurice de Saxe opened the campaign by laying siege to Tournai. The Duke of Cumberland commanded the allied army sent to relieve the city. One account calls him captain-general. The other calls him the son of George II and gives him the command on that rank. Both call the allied host the Pragmatic Army and name British, Dutch, Austrian, and Hanoverian troops in it. The cause they share is Saxe’s siege of Tournai and Cumberland’s march to break it.',
-      what: 'On 11 May 1745 the armies fought at Fontenoy, opposite Tournai. One account says Saxe left part of his men on the siege and posted the rest among Antoing, Vezon, and Fontenoy. The other says the French held Vezon and Fontenoy, and that Cumberland had come up a highway from Mons, which the first account treats as a feint rather than the road of the battle. The civil day is 11 May in both. One of them also prints 30 April and marks that numeral old style.',
-      consequence: 'Cumberland’s army drew off. One account says the allies retreated toward Brussels and abandoned Tournai, which fell shortly afterwards. The other says they left the field to the French, that there was no pursuit, and that Saxe captured Tournai later in the same year. Brussels, and a claim that the city fell at once, are not in both. The result they share is an allied retreat, a field held by the French, and Tournai taken by Saxe after the battle.',
+      cause: "Louis XV’s forces under Saxe invested Tournai while the struggle for the Austrian Netherlands continued. The Pragmatic Army, redcoats, Hanoverians, Dutch and Imperial troops, advanced to relieve it, commanded by William, Duke of Cumberland, George II’s son. Saxe refused to raise the blockade. He posted his host east of the Scheldt, tying the front to Fontenoy, Vezon and Anthoine.",
+      what: "Fighting came on 11 May 1745 new style, 30 April old style. Cumberland’s battalions walked into a prepared front: Piedmont and Swiss about Anthoine, the Dauphin brigade inside Fontenoy, a redoubt and light troops along the wood, and heavy guns beyond the river able to scour a flank. Lord Charles Hay’s shouted challenge to the French Guards became the day’s legend. The assault bit, then stuck. Saxe’s line did not break.",
+      consequence: "The allies drew off and abandoned the field. Pursuit never developed. Over the following months Saxe gathered in Tournai and further Flemish towns. Most of the island regiments were afterwards shipped home, because Charles Edward Stuart had landed and Jacobite rebellion was spreading through the Highlands.",
     },
     university: {
-      cause: 'The campaign of 1745, in the war over the Austrian succession, opened for the French with a siege. Maurice de Saxe, a marshal of France, sat down before Tournai. The officer sent to raise that siege was the Duke of Cumberland, at the head of a mixed allied force both narratives call the Pragmatic Army. British, Dutch, Austrian, and Hanoverian contingents are named in each. One narrative styles him captain-general. The other stresses that he was George II’s son and that the command followed from that birth. The formal style and the dynastic sentence are not copied from one page onto the other. The cause retained is Saxe’s investment of Tournai and Cumberland’s advance to relieve it.',
-      what: 'Both narratives place the battle on 11 May 1745 at Fontenoy, on ground opposite Tournai. One of them sets 30 April beside that day and labels the earlier figure old style, so the day kept is the later numeral. In the longer deployment, Saxe detached a body to keep the siege and arranged his battle among Antoing, Vezon, and Fontenoy. The shorter deployment says the French already held Vezon and Fontenoy when the allied commanders looked over the ground, and it brings Cumberland along the Mons road, a direction the other narrative has called a diversion. Those approaches are not forced into one itinerary. The fight they both describe is the action at Fontenoy on the shared day, while Tournai remained the city under siege.',
-      consequence: 'The allied army left the ground. One narrative sends the retreat toward Brussels and says Tournai, abandoned, fell shortly afterwards. The other says the Pragmatic Army drew off, that there was no pursuit, and that Saxe took Tournai in the remainder of 1745. Direction of the retreat, the speed of the city’s fall, and the absence of a chase are each single-narrative details. The consequence the narratives allow is that Cumberland was beaten at Fontenoy, that the French kept the field, and that Tournai passed to Saxe after the battle.',
+      cause: "Fontenoy was a siege-protection battle, not a meeting engagement. Saxe’s operational problem was to keep Tournai’s investment intact while a relieving host of several sovereigns, London, Hanover, the Dutch Republic and the Empire, tried to prise him off the Scheldt. He answered with a refused and fortified trace, villages as strongpoints, and a flank battery on the far bank. Cumberland’s rank was political as much as military. A royal duke could coordinate allies who might ignore a mere general, yet he was still a young captain-general learning his trade against the most admired French soldier of that generation.",
+      what: "The infantry attack that earned British foot a name for stubbornness walked into crossfire and into the gap between village strongpoints. Hay’s courtesy, or provocation, to the Gardes Francaises is remembered because it personalises a linear combat that was really about timing, reserves and the failure to crack a redoubt system. Published losses vary. French killed and wounded are put near eight thousand, or at 7,137 when foot and horse are separated into 5,337 and 1,800. Allied totals swing from roughly seven thousand to about twelve thousand once prisoners and lost guns are included. The spread is an accounting problem, and it does not change who kept the ground.",
+      consequence: "Possession of the field let Saxe convert a tactical success into a siege victory and then into a Flanders campaign. The absence of a chase suggests he preferred systematic capture of fortresses to a risky pursuit. Strategically, the later recall of much of the British contingent to face the Stuart landing shows how a continental win could be hollowed out by home defence. Regimental tradition is oddly cool: Fontenoy is not carried as a battle honour, despite the legend of the Guards’ encounter. The war’s centre of gravity in the Netherlands shifted towards France for the rest of 1745.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Fontenoy', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/war-of-the-austrian-succession/the-battle-of-fontenoy/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Fontenoy",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/war-of-the-austrian-succession/the-battle-of-fontenoy/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A skilled enemy chief brought soldiers to surround a walled town.",
+    what: "In late spring a noble’s friendly soldiers struck them and lost.",
+    consequence: "The friendly soldiers quit the ground. The enemy chief then seized the town.",
+  },
 };
 
 export const mauriceDeSaxe: EraFigure = {
@@ -3164,7 +3615,10 @@ export const tournaiFontenoy1745: EraLine = {
     { name: 'Tournai', lat: 50.6056458, lng: 3.3878179 },
     { name: 'Fontenoy', lat: 50.5678870, lng: 3.4733730 },
   ],
-  sources: fontenoy1745.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Fontenoy', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/war-of-the-austrian-succession/the-battle-of-fontenoy/', publisher: 'British Battles' },
+  ],
 };
 
 export const tournaiFontenoy1745Links: EraLink[] = [
@@ -3181,29 +3635,40 @@ export const ramillies1706: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['Britain', 'France', 'Austria'],
   figures: ['duke_of_marlborough', 'marshal_villeroi'],
-  note: 'One account prints 12 May 1706 old style beside 23 May. The other prints 23 May. Both number the allied army at 62,000. A French total is in one account only. Maastricht is the place of assembly in one account and is absent from the other. Taviers is a flank village of the same field.',
+  note: "The Wikipedia infobox dates Ramillies to 23 May 1706 in the Spanish Netherlands and calls the result an Anglo-Dutch victory, with Marlborough and Overkirk against Villeroi and Maximilian II Emanuel, and with allied strength at 62,000 against 60,000. British Battles prints 12 May 1706 Old Style beside 23 May New Style, places the field in Flanders, and sets the campaign after Blenheim, with Villeroi behind the Dyle. Casualty ranges in the Wikipedia table are not repeated in the British Battles passage used here.",
   mapNote: 'Ramillies is the village where the Duke of Marlborough’s allied army defeated Marshal Villeroi on 23 May 1706.',
   levels: {
     primary: {
-      cause: 'In the War of the Spanish Succession, the Duke of Marlborough led an allied army against Marshal Villeroi’s French army.',
-      what: 'On 23 May 1706 they fought at the village of Ramillies, and Marlborough’s army won.',
-      consequence: 'Villeroi’s army was beaten, and the allies carried the day at Ramillies.',
+      cause: "In the War of the Spanish Succession, after the great victory on the Danube, the Duke of Marlborough led an allied army in Flanders against Marshal Villeroi’s French troops.",
+      what: "On 23 May 1706 the armies fought at the village of Ramillies. Marlborough’s allies won a second major field victory over Louis XIV.",
+      consequence: "Villeroi’s army was beaten and the allies held the ground. The French hold on the Spanish Netherlands was badly shaken.",
     },
     secondary: {
-      cause: 'The Duke of Marlborough sought a battle with the French army of Marshal Villeroi. One account has him assemble about 62,000 men near Maastricht and march on. The other prints the same allied figure, 62,000, and has his quartermaster go ahead to mark a camp at Ramillies. A French total is printed once only and is not used. The cause they share is Marlborough bringing that allied army against Villeroi in the War of the Spanish Succession.',
-      what: 'On 23 May 1706 the armies met at the village of Ramillies and the allies won. One account also prints 12 May and marks it old style, beside the shared day. The ground is described once as a dry gap between two rivers, close to Ramillies and Taviers, and once as Flanders. Taviers is named again when Dutch foot attacked that flank while other foot struck the centre at Ramillies. The village, the day, and Marlborough’s victory over Villeroi are what both accounts give.',
-      consequence: 'The French army was defeated. One account calls the day Marlborough’s second great victory in the field over the French of Louis XIV. The other says his troops overwhelmed Villeroi. The result they share is the allied victory at Ramillies on 23 May 1706.',
+      cause: "By April 1706 the marshal lay behind the Dyle and showed little wish to leave that cover. A decisive action looked unlikely. British regiments, with Dutch, Austrian, Hanoverian, Prussian and Danish contingents, and with Scots, Irish, Swiss and Germans serving in both hosts, kept an imperial cause in the Low Countries from cracking. The army re-founded after the Restoration fielded the ancestors of later famous corps, among them the Foot Guards, the Horse and the fusilier regiments.",
+      what: "Contact came on 23 May by the new calendar, 12 May by the old, on the open ground at Ramillies. The duke commanded against Villeroi, with Lord Overkirk leading the Dutch. The allied host, numbered at about sixty-two thousand, broke the French and Bavarian line. Maximilian II Emanuel stood with the marshal. An Anglo-Dutch success opened the southern provinces to a rush of later operations.",
+      consequence: "Places that had seemed safe behind the river could no longer be covered by an undefeated field force. The day ranked with the Danube battle in the duke’s reputation and returned the initiative in Brabant and Flanders to the coalition. France kept soldiers in being, but this marshal no longer barred the road.",
     },
     university: {
-      cause: 'Ramillies belongs to the war of the Spanish succession, not to a quarrel that began on the morning of the fight. Marlborough commanded the allied army. Villeroi commanded the French army opposite him. One narrative picks the story up near Maastricht, with an allied host it numbers at about 62,000, already marching. The other prints that same allied number and sends a quartermaster forward to lay out the next camp at the village itself. A French head-count sits in one narrative and is not required. The cause retained is Marlborough’s decision to bring his army against Villeroi, and the number both narratives print for the allies.',
-      what: 'The day both narratives print is 23 May 1706. One of them sets 12 May beside it and marks that figure old style, so the day kept is the later numeral. One narrative puts the meeting on dry ground between two small rivers, by the villages of Ramillies and Taviers. The other names Flanders and then, in the fighting, has Dutch battalions attack Taviers while a larger body of foot attacks Ramillies. The rivers are not told twice in one form. The action common to both is a single day’s battle at Ramillies, won by Marlborough against Villeroi.',
-      consequence: 'An allied victory is the sequel both narratives give. One calls it Marlborough’s second great success in the field against Louis XIV’s army. The other says the allied troops overwhelmed the French marshal’s army. The ranking of the day against an earlier battle, and the hours the fight lasted, are not printed in both, so neither is asserted. The consequence the narratives support together is the defeat of Villeroi’s army at Ramillies on 23 May 1706.',
+      cause: "The campaign marked the return of the main effort to the old cockpit after the Danube gamble of 1704 had spoiled a design on Vienna. Operationally, a refusal to quit a river line looked like sound caution and threatened to waste a season. The political problem was sharper than the tactical one. A composite of states stayed together in the Low Countries only while it won. A year of marches without collision would have fed every argument for a separate peace. Forcing the marshal into the open was therefore a diplomatic necessity carried out as a manoeuvre.",
+      what: "The engagement, recorded also as 12 May by writers who still narrated in the English almanac, was a second great defeat of a French field army in this war. Overkirk’s Dutch share of the burden sat beside the captain-general. Published strengths give the coalition about sixty-two thousand and the opposing side about sixty thousand, with the Bavarian elector present. Casualty ranges attached to the day, roughly three thousand six hundred to five thousand on the winning side and thirteen to fifteen thousand on the losing side, belong to later compilations rather than to one agreed return, and they should travel with that caution. The ground repeated an earlier lesson: a French marshal could be brought to action and beaten in the open.",
+      consequence: "The political effect in the southern provinces exceeded a single afternoon’s trophies. A field success in Flanders and Brabant showed that the German victory had not been a freak of one theatre. Queen Anne’s regiments, still young as a restored institution and behind continental rivals in many administrative habits, had nevertheless produced a commander who could win twice. The strain on Louis’s strategy deepened, because the Low Countries, not only the Danube, were now unsafe. Later pressure on the barrier fortresses became practicable only because no undefeated army remained to hover beside them.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ramillies', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-ramillies/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Ramillies",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-ramillies/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A fight raged over a vacant throne. A noble general faced a rival host.",
+    what: "They met by a hamlet in late spring. The noble general’s side triumphed.",
+    consequence: "The rival host was crushed. Friends of the noble general kept the place.",
+  },
 };
 
 export const marshalVilleroi: EraFigure = {
@@ -3234,7 +3699,10 @@ export const ramillies1706Place: EraLine = {
   summary:
     'On 23 May 1706 the Duke of Marlborough’s allied army defeated Marshal Villeroi at the village of Ramillies.',
   waypoints: [{ name: 'Ramillies', lat: 50.6366892, lng: 4.9148994 }],
-  sources: ramillies1706.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ramillies', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-ramillies/', publisher: 'British Battles' },
+  ],
 };
 
 export const ramillies1706Links: EraLink[] = [
@@ -3250,29 +3718,40 @@ export const malplaquet1709: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['Britain', 'France', 'Austria'],
   figures: ['duke_of_marlborough', 'prince_eugene', 'marshal_villars'],
-  note: 'One account prints Tournai and the other Tournay. One places the armies across the gap of Malplaquet near Taisnières-sur-Hon. The other places Villars between La Folie and the village of Malplaquet. La Folie is not in both, so the march ends at Malplaquet. Printed strengths do not agree, so none are stated. One account has the armies meet on 10 September and fight the next morning. The other dates the battle 11 September 1709.',
+  note: "British Battles dates Malplaquet to 11 September 1709 in northern France near the Belgian border, calls it Marlborough’s bloodiest and least conclusive victory, and names Villars and Boufflers opposite Marlborough and Eugene, with the armies about equal at around 100,000. It records failed peace contacts in the spring, the fall of Tournay, the advance on Mons, Orange’s halted feint and Schulenburg’s attack in the Forest of Taisnières. The Wikipedia infobox gives the same day at Taisnières-sur-Hon, an allied victory, Eugene and Villars wounded, and wider strength ranges of 86,000 to 110,000 and 75,000 to 90,000. Tournai and Tournay are spellings of the same fortress. The fall of Mons is not told as part of the battle itself.",
   mapNote: 'The march runs from Mons, the fortress the Allies were attacking, to Malplaquet, where the armies fought on 11 September 1709.',
   levels: {
     primary: {
-      cause: 'After Tournai had fallen, the Allies besieged Mons, and Louis XIV ordered Marshal Villars to prevent the city from being lost.',
-      what: 'On 11 September 1709 the armies fought at Malplaquet, and the Allies defeated the French.',
-      consequence: 'Villars could not keep Mons, and the Allies took that fortress after the battle.',
+      cause: "In 1709 Louis XIV sought peace and was refused. The Duke of Marlborough then took Tournai and advanced on Mons, so Marshal Villars moved to stop him.",
+      what: "On 11 September the allied army and the French met at Malplaquet, by the woods of Taisnières. Marlborough and Prince Eugene defeated Villars in a very bloody fight.",
+      consequence: "The allies won the field, yet the success was the least conclusive and the bloodiest of Marlborough’s great battles against the armies of Louis XIV.",
     },
     secondary: {
-      cause: 'Mons was the fortress this stretch of the 1709 campaign turned on. One account has the Allies, just after taking Tournai at the start of September, sitting down before Mons, because the city opened a way into France, and has Louis XIV order Villars to stop the loss. The other has Marlborough, once Tournay was his, advance on Mons, and has Villars move to protect the city. The king’s order is not in that second account. The opening they share is the attack on Mons and Villars sent to cover it.',
-      what: 'The battle was fought on 11 September 1709 at Malplaquet. One account sets the hosts opposite one another across the gap of that name, near Taisnières-sur-Hon, close to the border between France and the Low Countries. The other sets Villars between the villages of La Folie and Malplaquet, in a clearing of the woods, in northern France near the Belgian border. La Folie is named on that page only. Both give Marlborough the Allied command, Villars the French command, and an Allied victory on that day.',
-      consequence: 'Mons was lost to France after the fighting. One account says Villars failed to prevent that loss, and that the Allies went forward again in 1710. The other says the fortress surrendered to the allied armies in the following month, and that the cost of the day was held against Marlborough. The year 1710, and the blame, each belong to a single telling. The shared result is that the Allies took Mons after winning at Malplaquet.',
+      cause: "Spring messages from the French king to the captain-general collapsed because the terms he was told to demand were too hard even in a bad year for France. Villars, reinforced by regiments drawn from other theatres, still led a great body in the north. After Tournay fell, the advance on Mons forced him to offer battle rather than watch another fortress go. He drew up near the village of Malplaquet, with works in the Forest of Taisnières, close to the border.",
+      what: "At half past seven, as mist lifted, a bombardment opened. Two columns of foot went against the flanks. The Prince of Orange, with thirty-one battalions, mostly Dutch, had been ordered to feint towards the right and not to launch a full assault unless told. He halted. General Schulenburg’s column went on into the entrenchments among the trees. Marshal Boufflers shared the French direction. The allied line eventually carried the position.",
+      consequence: "The fortress of Mons remained the operational prize, and the marshal had not stopped the coalition from winning the ground in front of it. The price was severe enough that the day became a byword for a success that felt close to a reverse. Unlike earlier victories in this war, it did not dissolve the opposing army in one collapse. The beaten regiments left the field coherent enough to fight another season.",
     },
     university: {
-      cause: 'By the late summer of 1709 the war over the Spanish succession had come to a fortress that could open France. Tournai was already taken, a fact both narratives set down before they name the next objective. That objective was Mons. The longer narrative has the Allies invest the city early in September, explains that its capture would let them pass into France, and records an order from Louis XIV that Villars was to stop the loss. The shorter narrative moves faster: Marlborough has taken Tournay, he advances on Mons, and Villars shifts so as to stand in defence of the place. No royal order is printed there. A spelling, Tournai beside Tournay, is the same city. What the narratives establish together is an Allied effort against Mons and Villars as the marshal placed in its way.',
-      what: 'Both narratives date the battle 11 September 1709 and call it Malplaquet. One describes the ground as a gap of that name near Taisnières-sur-Hon, the hosts facing each other there, close to the border then running between France and the southern Netherlands. The other describes a French and Bavarian position pegged in a woodland gap, Villars having chosen to stand between the village of La Folie and the village of Malplaquet, in northern France by the Belgian frontier. The woods, and La Folie, are not a stage both narratives name, so they are not drawn as further towns. Marlborough commanded the Allies and Villars the French in each telling, and each telling gives the day to the Allies. The action retained is that single battle.',
-      consequence: 'Victory on the field did not preserve Mons for France. The longer narrative allows that Villars, having saved his army, may have helped Louis toward better terms later, and still says he failed to prevent the city’s loss, with the Allies moving again in 1710. The shorter narrative states that the fortress surrendered in the next month, and adds that Marlborough was attacked at home for the number of men the day had consumed. Saving the army, the quarrel in London, and the campaign of 1710 are each kept to the narrative that prints them. The consequence both support is an Allied success at Malplaquet followed by the loss of Mons.',
+      cause: "The battle is best read as a product of failed diplomacy and of fortress warfare, not of a search for glory. Informal contacts in the spring showed a king willing to talk and allied terms still set too high for a monarch who could yet put a host in the field. Reinforcement from other fronts restored numbers in the northern theatre after two years of disaster. Capture of Tournay then made Mons the next logical siege. To lose that place without fighting would have continued the unravelling of a frontier. A defensive action in enclosed country, woods and fieldworks, was accepted because entrenchment might offset a run of open-field defeats. The choice admits that bare ground no longer favoured a French marshal facing this coalition.",
+      what: "Fighting began once the mist cleared, with guns and then infantry against both flanks. Orange’s battalions were a demonstration under explicit orders not to convert it into an unsupported assault, and they stopped. Schulenburg pressed the works in the wood. Direction on the winning side coupled the captain-general again to the Habsburg prince, with Tilly also named. Villars and Boufflers, with Puységur and de la Colonie, conducted the defence. Both the prince and the French marshal are marked wounded. Allied estimates run from eighty-six thousand to one hundred and ten thousand, with about one hundred guns, French estimates from seventy-five thousand to ninety thousand, with about eighty guns, and a rougher equality at about one hundred thousand each is also current. They cannot all be exact.",
+      consequence: "Possession of the ground at the end of the day is why the result is recorded as an allied victory. Strategic judgement has always been harsher. This was a fourth great encounter with a French army in the succession war, and the costliest, and the least decisive. A wooded position imposed a price that the pursuit after earlier victories had not. Beaten regiments left coherent enough that the defending system was not discredited as Tallard’s had been on the Danube. The afternoon marks a turn: technique still prevailed, but prevailing no longer looked cheap, and a negotiated peace, already attempted that spring, became harder to refuse in political terms even as both sides prepared another season of sieges. The later fate of Mons belongs to the siege, not to the wood.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Malplaquet', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-malplaquet/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Malplaquet",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-malplaquet/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "Once a walled town fell, friendly troops surrounded another. Their foe was told to save it.",
+    what: "Early in autumn the hosts clashed, and the friendly troops won.",
+    consequence: "The foe failed to shield the second town. Friendly troops seized it soon.",
+  },
 };
 
 export const marshalVillars: EraFigure = {
@@ -3306,7 +3785,10 @@ export const monsMalplaquet1709: EraLine = {
     { name: 'Mons', lat: 50.4549568, lng: 3.9519580 },
     { name: 'Malplaquet', lat: 50.3197883, lng: 3.8657452 },
   ],
-  sources: malplaquet1709.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Malplaquet', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-malplaquet/', publisher: 'British Battles' },
+  ],
 };
 
 export const monsMalplaquet1709Links: EraLink[] = [
@@ -3323,29 +3805,40 @@ export const oudenarde1708: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['Britain', 'France', 'Austria'],
   figures: ['duke_of_marlborough', 'prince_eugene', 'duke_of_vendome'],
-  note: 'One account dates the battle 11 July 1708 only. The other prints 30 June 1708 old style and equates it with 11 July new style, and its own narrative uses the old-style day. The city is Oudenaarde in one account and Oudenarde in the other. One sends the beaten army toward Ghent. The other follows the pursuit toward Arras. Those later towns are not added to the march. Strengths are not the same figures in both, so none are given.',
+  note: "British Battles dates Oudenarde to 30 June 1708 Old Style, equated with 11 July New Style, after the fall of Ghent’s citadel, and describes a French crossing of the Scheldt and Marlborough’s forced marches with Eugene against Burgundy and Vendôme. It gives the allied army as 80,000. The Wikipedia infobox dates the battle 11 July 1708 at Oudenaarde in the Spanish Netherlands, records an Anglo-Dutch victory, and tables both sides near 90,000, with losses in wide ranges. The spellings Oudenarde and Oudenaarde are the English and Flemish forms of the same town.",
   mapNote: 'The march runs from Ghent, which the French had taken, to Oudenarde, where the armies fought on 11 July 1708.',
   levels: {
     primary: {
-      cause: 'In 1708 a French army that had taken Ghent moved on Oudenarde, a crossing of the Scheldt.',
-      what: 'On 11 July 1708 Marlborough’s army met that force near the city and defeated it.',
-      consequence: 'The French were beaten at Oudenarde, and the Allies held the field.',
+      cause: "In the summer of 1708 a French army, fresh from taking the citadel of Ghent, marched on Oudenarde to seize its crossing of the Scheldt.",
+      what: "On 11 July the Duke of Marlborough and Prince Eugene brought their allies up by hard marching and defeated the French beside the town.",
+      consequence: "The attempt on the river crossing failed. The allies held the field, and the year’s push to unbalance them in Flanders was checked.",
     },
     secondary: {
-      cause: 'The French came to this battle from Ghent, which they had already taken. One account says they seized Bruges and Ghent in a sudden westward move, after which Oudenaarde was the Allied fortress still standing on the Scheldt. The other says that when the citadel of Ghent surrendered, Vendôme could move on Oudenarde, a town that mattered because of its crossing of the Scheldt. Bruges is taken in the same breath as Ghent and is not a later halt. The cause they share is the French advance from Ghent upon Oudenarde.',
-      what: 'The meeting came on 11 July 1708, near the city. One account uses that date alone and has Marlborough force-march to the defence, the armies then meeting close to Oudenaarde. The other prints 30 June 1708, marks the numeral old style, and sets 11 July beside it as new style, with the French crossing the Scheldt north of the town. Vendôme commanded the French, with the Duke of Burgundy, in both. The old-style day is not the date kept here. Both describe Marlborough’s victory at Oudenarde.',
-      consequence: 'The French army lost. One account has it fall back toward Ghent in disorder, the generals disputing the blame, and says night kept it from ruin. The other has it leave the field as darkness came, and sends cavalry after it the next morning as far as the edge of Arras. A retreat on Ghent, and a pursuit to Arras, are not the same road, so neither town is added. The result they share is the French defeat at Oudenarde.',
+      cause: "Louis XIV had hoped to disturb the coalition by encouraging a Jacobite rising in Scotland for the Old Pretender, but that scheme was postponed. The captain-general reached Holland in early April, met his imperial partner, and prepared a summer that opened late and in some confusion. By the end of June, with Ghent’s citadel surrendered, Vendôme was free to aim at the Scheldt town. His soldiers crossed the river north of it on 30 June by the old calendar.",
+      what: "A Dutch officer was ordered into the streets with whatever companies could be scraped together, to resist while the main body came on by forced marches. Command on the allied side paired the duke with Eugene. Opposite them stood the Duke of Burgundy and Marshal Vendôme. The collision was an encounter generated by movement rather than a tidy arrangement chosen at leisure, and the coalition won it. British, Dutch, Austrian, Hanoverian, Prussian and Danish units met French and Bavarian regiments.",
+      consequence: "The bid to seize the crossing and keep the coalition off balance had failed in open country. A royal duke and a marshal, sharing direction, had been beaten by a partnership that already owned two famous victories. Flanders remained a theatre the allies could operate in, rather than the scene of a French recovery.",
     },
     university: {
-      cause: 'This action sits in the war of the Spanish succession, in a summer when the French had taken the initiative in Flanders. Both narratives begin the approach from Ghent. One has the French strike west and seize Bruges and Ghent, a blow that left Oudenaarde as the remaining Allied stronghold on the Scheldt and so the next object of attack. The other picks up the story at the surrender of Ghent’s citadel and has Vendôme free, from that moment, to move on Oudenarde, which it values as the crossing of the Scheldt. Bruges belongs with the capture of Ghent, not to a further march, and is left off the road. Marlborough is the Allied commander in each narrative. The cause retained is the French movement from Ghent to Oudenarde.',
-      what: 'The day printed in common is 11 July 1708. One narrative gives only that civil date, has Marlborough reach the threatened town by a forced march, and has the armies meet near Oudenaarde. The other narrative is written throughout in old style, so it dates the French crossing of the Scheldt, north of the town, to 30 June 1708, and it states that 11 July is the same day new style. Vendôme and the Duke of Burgundy are the French commanders in both. A village struggle north of the city is told in detail on one page and is not required here. The engagement both narratives give is Marlborough’s defeat of the French at Oudenarde on the shared day.',
-      consequence: 'Defeat of the French is the sequel both narratives allow. One follows the broken army toward Ghent, has the Duke of Burgundy and Vendôme quarrel over fault, and credits nightfall, with broken bridges, for saving the host. The other ends the day in darkness on the field itself and, next morning, has a pursuit that reaches the outskirts of Arras. Those two directions are not combined into one road. What the narratives support together is that the French were beaten at Oudenarde on 11 July 1708.',
+      cause: "The season exposes friction inside coalition warfare and inside the French high command at the same moment. A diversionary descent on Scotland was meant to pull British attention home and was then deferred, leaving the Flanders plan to carry the year alone. The operational idea was geographically simple. With one citadel in hand, the next fortified passage on the river was the prize, called Oudenaarde in Flemish usage and Oudenarde in English. Taking it would have compromised allied movement. The answer was tempo. A handful of defenders were thrown into the streets to buy hours, and the mass of the troops was driven forward so that a meeting, not a formal investment, would decide the passage. Almanac practice still splits the date between 30 June and 11 July.",
+      what: "A prince of the blood shared direction with a professional marshal, a pairing contemporaries and later writers have treated as a structural weakness. Opposite them, the same allied partnership already proved on the Danube and at Ramillies took the field again, with Overkirk once more at the head of Dutch troops. Strengths are stated near ninety thousand a side, or as eighty thousand allies counted in one hundred and twelve battalions, one hundred and eighty squadrons and one hundred and thirteen guns. Loss figures of three to six thousand against nine to fourteen thousand are likewise unsettled. The character of the fighting is clearer than the arithmetic. This was a meeting engagement produced by marches, not a battle both headquarters had chosen at leisure on a prepared field.",
+      consequence: "Failure at the river left the French design for the year broken at its second step. The capture of Ghent had been a coup. The crossing was not. Allied supply and command tempo had converted a dangerous loss of a citadel into an opportunity to fight while the enemy was still astride the water and internally divided. The result showed that a composite force, held together by an assertive captain-general and a Habsburg partner, could win an encounter as well as a set-piece. It did not end the war, or even the fortress campaign around it, but it denied the geographical lever sought when the citadel fell.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Oudenarde', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-oudenarde/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Oudenarde",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-oudenarde/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "Enemy soldiers who had seized one town advanced toward a river ford.",
+    what: "A famous general’s men caught them close by and beat them.",
+    consequence: "The enemy soldiers lost. The general’s friends remained masters of the ground.",
+  },
 };
 
 export const dukeOfVendome: EraFigure = {
@@ -3379,7 +3872,10 @@ export const ghentOudenarde1708: EraLine = {
     { name: 'Ghent', lat: 51.0538286, lng: 3.7250121 },
     { name: 'Oudenarde', lat: 50.8433705, lng: 3.6041443 },
   ],
-  sources: oudenarde1708.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Oudenarde', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-oudenarde/', publisher: 'British Battles' },
+  ],
 };
 
 export const ghentOudenarde1708Links: EraLink[] = [
@@ -3396,29 +3892,40 @@ export const minden1759: EraEvent = {
   fronts: ['german_lands'],
   countries: ['Britain', 'France', 'Hanover'],
   figures: ['ferdinand_of_brunswick', 'marquis_de_contades'],
-  note: 'One account calls Ferdinand a Prussian field marshal. The other calls him Prince Ferdinand of Brunswick and says his first duty was to his king in Prussia while he commanded for Hanover. One places Contades along the Weser around Minden. The other has him reach the Weser and lie at Minden, and has him recross the Weser after the defeat. A village north of the city is named in the second account only, so it is left off. Strengths differ and are not given.',
+  note: "British Battles dates Minden 1 August 1759 and gives 41,000 British and Germans with 170 guns against 51,000 French and Saxons with 162, with about 2,600 casualties in Ferdinand’s army, half of them British. Wikipedia describes Contades taking the fortress on 10 July, six British and two Hanoverian regiments repelling repeated French cavalry attacks, the end of French designs on Hanover for the rest of the year, and George II’s award of 20,000 pounds and the Order of the Garter, with criticism that Ferdinand did not pursue hard enough.",
   mapNote: 'Minden is the city where Prince Ferdinand of Brunswick defeated Marshal Contades on 1 August 1759.',
   levels: {
     primary: {
-      cause: 'In 1759 Marshal Contades held Minden with a French army, and Prince Ferdinand of Brunswick came to fight him.',
-      what: 'On 1 August 1759 Prince Ferdinand of Brunswick defeated Marshal Contades at the city of Minden.',
-      consequence: 'The allied army won the battle, and Contades’s French army was defeated.',
+      cause: "In the Seven Years War, Marshal Contades held Minden with a French army and marched out to fight Prince Ferdinand of Brunswick.",
+      what: "On 1 August 1759 British and Hanoverian infantry beat off charge after charge by French cavalry. Ferdinand’s line then moved forward, and the French and Saxon army gave way.",
+      consequence: "The French offensive in northern Germany collapsed. Hanover was spared further invasion for the rest of the year, and the day became one of Britain’s great victories of 1759.",
     },
     secondary: {
-      cause: 'Contades had brought the French army to Minden before the battle. One account has him in a strong post along the Weser around the city, pausing there before he meant to go on, with Ferdinand the commander who chose to force a fight. The other has him, by the end of July, through to the Weser and lying at Minden, while Hanover was under threat, and has Prince Ferdinand of Brunswick to the north of the city. A threat to Hanover is named once. The cause they share is Contades at Minden and Ferdinand opposed to him.',
-      what: 'The battle was fought on 1 August 1759 at Minden. One account calls Ferdinand a Prussian field marshal and says his allied army defeated the Franco-Saxon army of the Marquis de Contades. The other calls the day an allied victory of British and German regiments over French and Saxon troops, and names the same two generals. A story of roses worn in British hats is told once. Both place the victory at Minden on that day, Ferdinand against Contades.',
-      consequence: 'Contades was beaten. One account records the enemy retiring after the victory, in a letter written from the field. The other says that after the battle he crossed the Weser and withdrew. A town taken in his rear during the approach is named once and is not part of this result. The consequence they share is Ferdinand’s victory and a French departure from Minden.',
+      cause: "After the allies missed their chance to strike the French before fresh troops thickened a retreat, Contades seized the fortress of Minden on 10 July. Judging Ferdinand overstretched, he left a strong line on the Weser and offered battle. Opposite him stood British, Hanoverian, Hessian and Prussian regiments under Ferdinand of Brunswick. Contades commanded French and Saxon corps.",
+      what: "Six British regiments and two Hanoverian ones advanced with white roses from the hedges in their hats and met cavalry with volleys. Sporcken’s column was struck in flank by Guerchy’s battalions and by the Gendarmerie de France and the Carabiniers under Poyanne. Ferdinand sent Scheele forward with five Hanoverian battalions and guns. A further mounted charge lapped the column and still failed. French foot fell back under a second line, and Saxon battalions, after a hard fight, retired with them towards the Bastau bridges.",
+      consequence: "Contades’s army recoiled across the water. French designs on Hanover died for the rest of 1759. In Britain the success was folded into the year of victories. George II rewarded Ferdinand with a large sum and the Order of the Garter, though some said the beaten army was not pressed hard enough. A heavier British draft joined him the following year.",
     },
     university: {
-      cause: 'Minden belongs to the Seven Years’ War, not to a quarrel that began on the morning of the fight. Both narratives find Marshal Contades already at the city with the French army. One has him posted along the Weser, where he had halted to gather the army before pressing his advance, and has Ferdinand decide to bring on a battle rather than wait. The other has the French, by the close of July, fought their way to the Weser, taken towns on the way, and lain down at Minden, with the city of Hanover threatened and Ferdinand’s army camped to the north. The danger to Hanover, and the list of towns taken on the road, are not printed twice, so no earlier town is made a stage. The cause retained is Contades’s occupation of Minden and Ferdinand’s arrival against him.',
-      what: 'The date both narratives print is 1 August 1759, and the place both name is Minden. One narrative styles Ferdinand a field marshal in Prussian service and the Duke of Brunswick, and it gives him the defeat of a Franco-Saxon army under the Marquis de Contades. The other styles him Prince Ferdinand of Brunswick, sets him over British, Hanoverian, Hessian and Prussian troops, and sets Contades over the French and the Saxons. Roses in the hats of certain British regiments, and the names of those regiments, appear in that second narrative alone. Where the wings stood is not told in one form by both. The action common to both is Ferdinand’s victory over Contades at Minden on the shared day.',
-      consequence: 'An allied victory is the end both narratives give the day. One includes a letter from an officer in a British regiment, written on 1 August, which says the enemy retired in haste and calls the result a victory over the French army. The other, in a short sequel, has Contades cross the Weser after the battle and withdraw, and it notes a detachment that had taken a town in the French rear while the battle was fought. That town, and the river crossing of the retreat, are not in both narratives. They are not added. What the two narratives support is that Ferdinand defeated Contades at Minden on 1 August 1759, and that the French army did not stay.',
+      cause: "Minden reversed a French operational bet. Capture of the fortress in July led Contades to assume the allied commander was too extended to accept action on ground the attackers could choose. Quitting the river lines was therefore an offensive decision, not a stumble into contact. Ferdinand’s coalition was a subsidy host in the British political sense. Hanoverian survival was a British war aim because the king in London was also elector, and Hessian and Prussian contingents filled out a body the island would not recruit entirely at home. The engagement remains a classic of line infantry stopping elite horse in the open.",
+      what: "Regimental memory fixes on flowers plucked for the headgear and on foot that refused to break when horsemen rode in. The tactical substance was fire discipline inside a column lapped on the flank that still did not dissolve. A Hanoverian reinforcement and the guns kept the threatened wing from being peeled away. Retirement then funnelled the beaten side onto boat bridges, where light pieces kept firing. A campaign return of roughly 41,000 allies with 170 guns against 51,000 French and Saxons with 162, and about 2,600 losses in Ferdinand’s host, gives the scale. It should not be treated as exact to the last man.",
+      consequence: "The strategic product was negative and therefore decisive: no French design on the electorate prospered again that year. Diplomatically, the result made it easier for ministers in London to keep paying for a German war. A Garter and a cash gift advertised royal satisfaction, even while critics grumbled that the pursuit was slack. A larger British contingent followed in 1760. In French politics the reverse struck at more than a marshal’s reputation. It challenged the assumption that cavalry could still shatter good infantry that held its ranks. The wider year, already loud with successes at sea and overseas, absorbed the town into a story of national good fortune.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Minden', publisher: 'Wikipedia' },
-    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-minden/', publisher: 'British Battles' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Minden",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-minden/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "An enemy chief kept a town. A foreign leader arrived to challenge him.",
+    what: "On the first of late summer the foreign leader beat him.",
+    consequence: "The foreign leader’s friends triumphed. The enemy chief’s soldiers lost.",
+  },
 };
 
 export const ferdinandOfBrunswick: EraFigure = {
@@ -3467,7 +3974,10 @@ export const minden1759Place: EraLine = {
   summary:
     'On 1 August 1759 Prince Ferdinand of Brunswick defeated Marshal Contades at Minden.',
   waypoints: [{ name: 'Minden', lat: 52.2881045, lng: 8.9168852 }],
-  sources: minden1759.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Minden', publisher: 'Wikipedia' },
+    { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-minden/', publisher: 'British Battles' },
+  ],
 };
 
 export const minden1759Links: EraLink[] = [
@@ -3506,6 +4016,11 @@ export const prestonpans1745: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Prestonpans', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/jacobite-rebellion/battle-of-prestonpans/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "In the Jacobite rising, Cope shipped the government host to Dunbar. He then pushed on toward Edinburgh.",
+    what: "Charles Edward Stuart’s host beat Cope at Prestonpans. A Highland rush decided it.",
+    consequence: "Cope’s band was whipped. Edinburgh Castle remained with the government. The Jacobite rising went on.",
+  },
 };
 
 export const johnCope: EraFigure = {
@@ -3576,6 +4091,11 @@ export const rossbach1757: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Rossbach', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-rossbach/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Late one October, Frederick massed Prussians at Leipzig. Soubise and an imperial corps were the foe.",
+    what: "Frederick beat Soubise at Rossbach in Saxony. The village clash went his way.",
+    consequence: "The French and imperial host was whipped. Frederick then carried the struggle into Silesia.",
+  },
 };
 
 export const frederickIiPrussia: EraFigure = {
@@ -3661,6 +4181,11 @@ export const leuthen1757: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Leuthen', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-leuthen/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "That December Frederick tramped into Silesia. Prince Charles of Lorraine waited there with Austrians.",
+    what: "Frederick beat Prince Charles at Leuthen. He used a sideways blow on the Austrian wing.",
+    consequence: "The Austrian host was whipped. Breslau, gripped by Prince Charles, yielded soon after.",
+  },
 };
 
 export const charlesOfLorraine: EraFigure = {
@@ -3710,6 +4235,11 @@ export const kolin1757: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Kolin', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-kolin/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Frederick was pinning Prague down. Daun led Austrians across central Bohemia to save it.",
+    what: "Daun beat Frederick at Kolin. The king had shifted east off the Prague blockade.",
+    consequence: "The Austrians were victorious at Kolin. Frederick quit the Prague blockade begun that spring.",
+  },
 };
 
 export const marshalDaun: EraFigure = {
@@ -3780,6 +4310,11 @@ export const hochkirch1758: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Hochkirch', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-hochkirch/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Frederick had pitched his tents at the Saxon hamlet of Hochkirch. Daun’s Austrians lay nearby.",
+    what: "At first light Daun’s host hit those tents. Frederick was beaten at Hochkirch.",
+    consequence: "The Prussians were pushed from their tents. Frederick yielded the Hochkirch ground to Daun.",
+  },
 };
 
 export const hochkirch1758Place: EraLine = {
@@ -3831,6 +4366,11 @@ export const warburg1760: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Warburg', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-warburg/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Ferdinand of Brunswick headed British and Hanoverian fighters. They faced du Muy’s French in the Seven Years War.",
+    what: "Ferdinand’s host beat du Muy at Warburg. Granby’s riders thundered in with the blow.",
+    consequence: "The French were whipped at Warburg. Ferdinand’s mixed band stayed masters of northwest Germany.",
+  },
 };
 
 export const chevalierDuMuy: EraFigure = {
@@ -3897,6 +4437,11 @@ export const edgehill1642: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Edgehill', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/english-civil-war/the-battle-of-edgehill/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "England plunged into civil war in 1642. Rival forces led by Charles and Essex approached Banbury.",
+    what: "Royalist troops charged down Edgehill toward Radway. Both sides fought fiercely on 23 October 1642.",
+    consequence: "Nightfall left neither side victorious. Both armies stayed camped near Radway without breaking.",
+  },
 };
 
 export const earlOfEssex: EraFigure = {
@@ -3967,6 +4512,11 @@ export const newbury1643: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/First_Battle_of_Newbury', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/english-civil-war/first-battle-of-newbury/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "A year past Edgehill, Essex still led Parliament’s host. King Charles still headed his own camp.",
+    what: "The hosts clashed at Newbury in Berkshire. Essex stood for Parliament and Charles for the king.",
+    consequence: "Charles’s men did not beat the host Essex led. Newbury’s day belonged to Parliament.",
+  },
 };
 
 export const newbury1643Place: EraLine = {
@@ -4022,6 +4572,11 @@ export const torgau1760: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Torgau', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/the-battle-of-torgau/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Frederick headed his fighters in Saxony near that long war’s close. Daun’s Austrians stood as the foe.",
+    what: "Frederick hit the Austrian line westward of Torgau. His fighters carried the struggle.",
+    consequence: "Torgau’s success cost Frederick dearly. Daun’s host was whipped on the spot.",
+  },
 };
 
 export const torgau1760Place: EraLine = {
@@ -4074,6 +4629,11 @@ export const worcester1651: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Worcester', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/english-civil-war/battle-of-worcester/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Charles II guided a mostly Scottish king’s host into England. Cromwell fetched a Parliament host to oppose it.",
+    what: "The hosts clashed inside Worcester and on its outskirts. Cromwell fielded the larger number. Charles fielded fewer.",
+    consequence: "Cromwell’s host beat the king’s troopers and seized Worcester. Charles II got away, and his English venture was finished.",
+  },
 };
 
 export const charlesIi: EraFigure = {
@@ -4159,6 +4719,11 @@ export const falkirk1746: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Falkirk_Muir', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/jacobite-rebellion/battle-of-falkirk/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Jacobites were ringing Stirling Castle. Hawley tramped a royal host north from Edinburgh to aid it.",
+    what: "Hawley’s men bumped into Prince Charles’s Jacobites at Falkirk. The meeting followed the tramp from Edinburgh.",
+    consequence: "Hawley’s host quit the moor and turned back toward Edinburgh. The Jacobites were not shoved off Falkirk.",
+  },
 };
 
 export const henryHawley: EraFigure = {
@@ -4229,6 +4794,11 @@ export const vellinghausen1761: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Vellinghausen', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-vellinghausen/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Broglie and Soubise aimed French hosts at Ferdinand near the Lippe. They hoped to shove him away from Lippstadt.",
+    what: "The hosts clashed at Vellinghausen. Broglie tried a fresh blow the following morning. The French commanders never moved as one.",
+    consequence: "The mixed host kept its patch. Its losses were far smaller than Broglie’s. Soubise paid only a handful.",
+  },
 };
 
 export const ducDeBroglie: EraFigure = {
@@ -4295,6 +4865,11 @@ export const dunbar1650: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1650)', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/english-civil-war/battle-of-dunbar/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Cromwell’s English host quit Musselburgh bound for Dunbar’s harbour. Leslie’s Scots trailed that withdrawal.",
+    what: "The hosts clashed at Dunbar. Cromwell’s fighters beat Leslie’s Scots, and thousands became captives.",
+    consequence: "Leslie’s host was smashed next to the harbour. Cromwell kept Dunbar, then pressed forward and gained Edinburgh.",
+  },
 };
 
 export const musselburghDunbar1650: EraLine = {
@@ -4350,6 +4925,11 @@ export const cheriton1644: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Cheriton', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/english-civil-war/battle-of-cheriton/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Hopton and Forth guided a king’s host away from Winchester. They hoped to block Waller’s path toward London.",
+    what: "Waller’s host bumped into them at Cheriton in Hampshire. The king’s side fielded several thousand marchers and riders.",
+    consequence: "Waller beat the king’s side. Hopton and Forth pulled away. Their dream of regaining the southeast died at Cheriton.",
+  },
 };
 
 export const williamWaller: EraFigure = {
@@ -4450,6 +5030,11 @@ export const klosterKamp1760: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Kloster_Kampen', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-kloster-kamp/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Ferdinand dispatched the prince with a mixed band to grab Wesel. The prize sat on the Rhine.",
+    what: "The prince quit the Wesel blockade to fight Castries. Darkness had fallen when the blow began at Kloster Kamp convent.",
+    consequence: "Castries’s French whipped the mixed blow. The prince fell away, and Wesel remained beyond friendly reach.",
+  },
 };
 
 export const hereditaryPrinceBrunswick: EraFigure = {
@@ -4535,6 +5120,11 @@ export const roundway1643: EraEvent = {
       { url: 'https://en.wikipedia.org/wiki/Battle_of_Roundway_Down', publisher: 'Wikipedia' },
       { url: 'https://www.britishbattles.com/english-civil-war/the-battle-of-roundway-down/', publisher: 'British Battles' },
     ],
+  story: {
+    cause: "Wilmot rode from Oxford with riders to aid Hopton. Cornish fighters were trapped inside Devizes.",
+    what: "His riders clashed with Waller on Roundway Down. Hopton still gripped Devizes with his Cornish.",
+    consequence: "Wilmot’s riders beat Waller. The ring round Devizes broke. The king’s side stayed master of that Wiltshire patch.",
+  },
 };
 
 export const lordWilmot: EraFigure = {
@@ -4605,6 +5195,11 @@ export const adwalton1643: EraEvent = {
       { url: 'https://en.wikipedia.org/wiki/Battle_of_Adwalton_Moor', publisher: 'Wikipedia' },
       { url: 'https://www.britishbattles.com/english-civil-war/battle-of-adwalton-moor/', publisher: 'British Battles' },
     ],
+  story: {
+    cause: "Newcastle seized Howley Hall, then pointed his host at Bradford. Parliament’s fighters still waited inside that place.",
+    what: "Fairfax came out and faced him on Adwalton Moor. Newcastle fielded more riders, yet Fairfax fielded more infantry.",
+    consequence: "Fairfax’s host was beaten. Hundreds died and many were taken. Bradford then gave up.",
+  },
 };
 
 export const earlOfNewcastle: EraFigure = {
@@ -4690,6 +5285,11 @@ export const stratton1643: EraEvent = {
       { url: 'https://en.wikipedia.org/wiki/Battle_of_Stratton', publisher: 'Wikipedia' },
       { url: 'https://www.britishbattles.com/english-civil-war/battle-of-stratton/', publisher: 'British Battles' },
     ],
+  story: {
+    cause: "Stamford led Parliament’s host into Cornwall. He wanted Hopton crushed prior to extra help.",
+    what: "Hopton’s band rushed the slope at Stratton. Stamford’s bigger crowd of marchers waited above.",
+    consequence: "The slope fell to the Cornish. Stamford’s losses were heavy, while Hopton’s stayed small.",
+  },
 };
 
 export const earlOfStamford: EraFigure = {
@@ -4757,6 +5357,11 @@ export const lansdown1643: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Lansdowne', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/english-civil-war/battle-of-lansdown/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "William Waller kept Bath for Commons’ west-country fighters. Hopton judged the hilltop overly hard and slid toward Marshfield.",
+    what: "The king’s fighters quit Marshfield and rushed Waller’s barricades. Those barricades stood at Lansdown’s northern tip.",
+    consequence: "They gained the heights. Powder was almost gone, so Hopton quit that prize.",
+  },
 };
 
 export const marshfieldLansdown1643: EraLine = {
@@ -4812,6 +5417,11 @@ export const cropredy1644: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Cropredy_Bridge', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/english-civil-war/battle-of-cropredy-bridge/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Charles hovered beside Banbury, and so did Waller. Each man wanted a clash on turf he chose.",
+    what: "The king took his host north from Banbury. Waller hit the rear at Cropredy Bridge on the Cherwell.",
+    consequence: "The king’s riders shoved Waller’s fighters over the span again. Hundreds vanished, and his host quit whipped.",
+  },
 };
 
 export const banburyCropredy1644: EraLine = {
@@ -4867,6 +5477,11 @@ export const lostwithiel1644: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Lostwithiel', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/english-civil-war/battle-of-lostwithiel/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Essex guided Parliament’s host south from Bodmin into Lostwithiel. He meant to stay linked with the ships at Fowey.",
+    what: "King Charles drew a ring about that place. Essex slipped free. Skippon handed over the fighters who stayed.",
+    consequence: "Cornwall’s push closed once marching ranks were yielded at Lostwithiel. Their riders had beforehand burst clear.",
+  },
 };
 
 export const philipSkippon: EraFigure = {
@@ -4937,6 +5552,11 @@ export const secondNewbury1644: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Second_Battle_of_Newbury', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/english-civil-war/second-battle-of-newbury/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Charles rested his host at Newbury. Manchester and Waller hauled Parliament’s crowds forward onto that royal perch.",
+    what: "Fighting flared at Speen, a Berkshire hamlet by the place. Maurice’s fighters gripped it while Waller’s flank slammed in.",
+    consequence: "Charles’s fighters were not encircled. Parliament’s strike never grew into the smash its commanders craved.",
+  },
 };
 
 export const earlOfManchester: EraFigure = {
@@ -5020,6 +5640,11 @@ export const bristol1643: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Storming_of_Bristol', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/english-civil-war/storming-of-bristol/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Rupert set out from Oxford to grab Bristol. Roundway had already smashed Waller’s western host.",
+    what: "They burst into the port. Colonel Nathaniel Fiennes, holding it for Parliament, begged for terms.",
+    consequence: "The city passed to the king. Fiennes, condemned to die for yielding it, was later cleared.",
+  },
 };
 
 
@@ -5095,6 +5720,11 @@ export const seacroft1643: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Seacroft_Moor', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/english-civil-war/battle-of-seacroft-moor/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Fairfax captured Tadcaster to fool enemy commanders. Next, his infantry headed toward Leeds to join his father.",
+    what: "Goring’s horsemen intercepted the marching soldiers outside Leeds. Royalist riders scattered them across Seacroft on 30 March 1643.",
+    consequence: "Royalist horsemen captured roughly 1,000 parliamentarian soldiers. Goring’s victorious riders controlled the moor.",
+  },
 };
 
 
@@ -5170,6 +5800,11 @@ export const chalgrove1643: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Chalgrove_Field', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/english-civil-war/battle-of-chalgrove/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Prince Rupert quit Oxford with riders and marching troops. Their aim was a sudden blow at enemy posts.",
+    what: "Chinnor felt the blow first. At Chalgrove he wheeled and faced his pursuers.",
+    consequence: "Pursuers were driven off in disorder. John Hampden’s killing hurt proved fatal.",
+  },
 };
 
 
@@ -5245,6 +5880,11 @@ export const wakefield1643: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Capture_of_Wakefield', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/english-civil-war/battle-of-wakefield/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Young Fairfax wanted Wakefield cleared of the king’s fighters. He also hoped Seacroft’s captives would come home.",
+    what: "His column slipped away from Howley Hall. Soon Wakefield’s streets filled with his fighters.",
+    consequence: "Those defenders could not hold on. George Goring saw the place slip from his grasp.",
+  },
 };
 
 export const howleyWakefield1643: EraLine = {
@@ -5300,6 +5940,11 @@ export const prague1757: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Prague_(1757)', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-prague/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Frederick the Great led Prussians toward Prague. Austrians had massed there to shield it.",
+    what: "They clashed in the hamlet next to Prague. The Prussians came off best.",
+    consequence: "It cost the Prussians dearly. Schwerin died, and the Austrians recoiled on Prague.",
+  },
 };
 
 export const schwerin: EraFigure = {
@@ -5366,6 +6011,11 @@ export const wilhelmsthal1762: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Wilhelmsthal', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-wilhelmstahl/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "A French host under Soubise and Estrees lunged again. Hanover was the prize they wanted.",
+    what: "Ferdinand of Brunswick beat the larger French host at Wilhelmsthal. His own host was the smaller one.",
+    consequence: "The French were whipped and pulled away. Seizing Hanover was no longer possible. Ferdinand’s host stayed in possession of the ground.",
+  },
 };
 
 export const ducDestrees: EraFigure = {
@@ -5432,6 +6082,11 @@ export const emsdorf1760: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Emsdorf', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-emsdorf/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "A French store at Marburg kept feeding that front. A blow set off to snap the route stocking it.",
+    what: "That July Hesse-Kassel’s prince caught Glaubitz at Emsdorf. Each side had a few thousand fighters.",
+    consequence: "Glaubitz was shoved clear of the hamlet. The prince’s column stayed on that spot. That French band never re-formed there.",
+  },
 };
 
 export const hereditaryPrinceHesse: EraFigure = {
@@ -5513,6 +6168,11 @@ export const kesselsdorf1745: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Kesselsdorf', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/frederick-the-great-wars/the-battle-of-kesselsdorf/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "Rutowsky’s Saxons, with Austrian helpers, gripped Kesselsdorf. They meant to shield Dresden in the Second Silesian War.",
+    what: "Leopold rushed Kesselsdorf and seized the place. The Old Dessauer led that blow.",
+    consequence: "The Prussians carried the day. Rutowsky’s Saxons were whipped and lost Kesselsdorf.",
+  },
 };
 
 export const leopoldOfAnhalt: EraFigure = {
@@ -5594,6 +6254,11 @@ export const basingHouse1645: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Basing_House', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/english-civil-war/siege-of-basing-house/', publisher: 'British Battles' },
   ],
+  story: {
+    cause: "The Marquess of Winchester kept Basing House for the king. Parliament’s hosts had struck it again and again.",
+    what: "Cromwell’s fighters burst into the Basingstoke house. They poured inside that Hampshire stronghold.",
+    consequence: "The defenders were crushed. Parliament told crews to ruin and pull down whatever still stood.",
+  },
 };
 
 export const marquessOfWinchester: EraFigure = {
@@ -5661,6 +6326,11 @@ export const langport1645: EraEvent = {
     { url: 'https://bcw-project.org.uk/military/english-civil-war/west-country/south-west-1645', publisher: 'BCW Project' },
     { url: 'https://www.nam.ac.uk/explore/british-civil-wars', publisher: 'National Army Museum' },
   ],
+  story: {
+    cause: "Naseby was over, yet Goring’s host lingered in the west. Fairfax led the New Model to face it.",
+    what: "Fairfax’s fighters pressed on from Yeovil. They smashed Goring’s host at Langport.",
+    consequence: "That king’s marching host was wrecked. Goring quit the spot and headed onward into Devon.",
+  },
 };
 
 export const yeovilLangport1645: EraLine = {
@@ -5716,6 +6386,11 @@ export const powick1642: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Powick_Bridge', publisher: 'Wikipedia' },
     { url: 'https://bcw-project.org.uk/military/english-civil-war/edgehill-campaign/powick-bridge', publisher: 'BCW Project' },
   ],
+  story: {
+    cause: "Sir John Byron escorted royal treasure from Oxford toward Worcester. Enemies threatened his valuable supply train.",
+    what: "Cavalry under Rupert smashed Brown’s soldiers beside Powick Bridge. Fighting erupted there on 23 September 1642.",
+    consequence: "Byron’s treasure convoy escaped safely. Rupert’s riders claimed the civil war’s first major victory.",
+  },
 };
 
 export const colonelJohnBrown: EraFigure = {
@@ -5797,6 +6472,11 @@ export const stow1646: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Stow-on-the-Wold', publisher: 'Wikipedia' },
     { url: 'https://bcw-project.org.uk/military/english-civil-war/wales-marches/stow-on-the-wold', publisher: 'BCW Project' },
   ],
+  story: {
+    cause: "Astley was guiding the final king’s marching host bound for Oxford. He paused at Donnington, a short way from Stow-on-the-Wold.",
+    what: "Brereton’s fighters beat that host. The king’s troopers dropped away into Stow.",
+    consequence: "Astley never reached Oxford. His fighters gave up. The final marching host of the king was wiped out.",
+  },
 };
 
 export const lordAstley: EraFigure = {
@@ -5882,6 +6562,11 @@ export const nantwich1644: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Nantwich', publisher: 'Wikipedia' },
     { url: 'https://bcw-project.org.uk/military/english-civil-war/wales-marches/nantwich-campaign', publisher: 'BCW Project' },
   ],
+  story: {
+    cause: "Byron was closing on Nantwich’s defenders. Fairfax was dispatched to save the place.",
+    what: "Fairfax quit Manchester with his column. Days later he beat Byron at Nantwich.",
+    consequence: "The push through Cheshire halted. Byron never got hold of Nantwich.",
+  },
 };
 
 export const manchesterNantwich1644: EraLine = {
@@ -5937,6 +6622,11 @@ export const philiphaugh1645: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Philiphaugh', publisher: 'Wikipedia' },
     { url: 'https://bcw-project.org.uk/military/english-civil-war/montrose-scotland/philiphaugh', publisher: 'BCW Project' },
   ],
+  story: {
+    cause: "Montrose housed his captains at Selkirk. Everyone else bedded on open grass at Philiphaugh.",
+    what: "Fog hid the morning as Leslie’s Covenanters rushed that camp. The blow came without warning.",
+    consequence: "Montrose lost the day. He pulled away in the direction of Peebles. Fighters on the grass could not hold on.",
+  },
 };
 
 export const marquisOfMontrose: EraFigure = {
@@ -6003,6 +6693,11 @@ export const preston1648: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Preston_(1648)', publisher: 'Wikipedia' },
     { url: 'https://bcw-project.org.uk/military/second-civil-war/preston', publisher: 'BCW Project' },
   ],
+  story: {
+    cause: "Hamilton guided a Scottish host south across Lancashire. Langdale’s English king’s men tramped beside it.",
+    what: "Cromwell rushed that host at Preston and beat it. The blow fell on Hamilton’s column.",
+    consequence: "Hamilton could not grip Preston. Marchers were made prisoner. The remainder of his host pulled away.",
+  },
 };
 
 export const dukeOfHamilton: EraFigure = {
@@ -6099,6 +6794,11 @@ export const brentford1642: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Brentford_(1642)', publisher: 'Wikipedia' },
     { url: 'https://bcw-project.org.uk/military/english-civil-war/edgehill-campaign/brentford-turnham-green', publisher: 'BCW Project' },
   ],
+  story: {
+    cause: "Royalist soldiers marched eastward from Reading toward London. Rupert rode ahead to attack Brentford’s defenders.",
+    what: "Rupert’s cavalry and infantry stormed Brentford on 12 November 1642. Defenders retreated through the streets.",
+    consequence: "Royalist troops captured Brentford. King Charles now controlled a key western route toward London.",
+  },
 };
 
 export const readingBrentford1642: EraLine = {
@@ -6154,6 +6854,11 @@ export const torrington1646: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Torrington', publisher: 'Wikipedia' },
     { url: 'https://bcw-project.org.uk/military/english-civil-war/west-country/battle-of-torrington', publisher: 'BCW Project' },
   ],
+  story: {
+    cause: "Hopton took charge of the king’s western host. Its riders had already been whipped at Bovey Tracey.",
+    what: "He planted his host in Torrington. Fairfax struck that place from the east.",
+    consequence: "Hopton’s fighters were pushed clear. The king’s host did not keep Torrington.",
+  },
 };
 
 export const lordWentworth: EraFigure = {
@@ -6224,6 +6929,11 @@ export const inverlochy1645: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Inverlochy_(1645)', publisher: 'Wikipedia' },
     { url: 'https://bcw-project.org.uk/military/english-civil-war/montrose-scotland/inverlochy', publisher: 'BCW Project' },
   ],
+  story: {
+    cause: "Montrose and MacColla crossed the peaks with a king’s force. They were bound for the Campbells at Inverlochy.",
+    what: "At first light they rushed the camp beneath Ben Nevis. Auchinbreck had been posted in charge there.",
+    consequence: "The camp broke apart. Auchinbreck’s fighters did not hold the turf before Inverlochy Castle.",
+  },
 };
 
 export const alasdairMaccolla: EraFigure = {
@@ -6305,6 +7015,11 @@ export const auldearn1645: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Auldearn', publisher: 'Wikipedia' },
     { url: 'https://bcw-project.org.uk/military/english-civil-war/montrose-scotland/auldearn', publisher: 'BCW Project' },
   ],
+  story: {
+    cause: "Once Inverlochy was behind them, Montrose and MacColla reached Auldearn. A king’s host filled that hamlet.",
+    what: "A Covenanter band hit their camp at first light. The king’s men smashed that rush.",
+    consequence: "The Covenanters could not wipe out Montrose’s host. The king’s men stayed in Auldearn.",
+  },
 };
 
 export const auldearn1645Place: EraLine = {
@@ -6356,6 +7071,11 @@ export const rowton1645: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Rowton_Heath', publisher: 'Wikipedia' },
     { url: 'https://bcw-project.org.uk/military/english-civil-war/wales-marches/chester-and-rowton-heath', publisher: 'BCW Project' },
   ],
+  story: {
+    cause: "Charles guided his riders north to save Chester’s defenders. Langdale’s mounted men were to crack the ring.",
+    what: "Poyntz clashed with Langdale’s fighters at Rowton Heath. Parliament’s riders shoved the king’s troopers backward.",
+    consequence: "Chester was not saved. Poyntz kept the heath. The king’s riders never lifted the ring.",
+  },
 };
 
 export const sydenhamPoyntz: EraFigure = {
@@ -6422,6 +7142,11 @@ export const kilsyth1645: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Kilsyth', publisher: 'Wikipedia' },
     { url: 'https://bcw-project.org.uk/military/english-civil-war/montrose-scotland/kilsyth', publisher: 'BCW Project' },
   ],
+  story: {
+    cause: "Montrose trekked from Dunkeld with MacColla to meet Baillie’s Covenanter host. He wanted that clash prior to fresh help.",
+    what: "He paused at the hamlet of Kilsyth. There the king’s men beat Baillie’s fighters.",
+    consequence: "Baillie’s marching host was wrecked at Kilsyth. His chase of Montrose finished on that turf.",
+  },
 };
 
 export const williamBaillie: EraFigure = {
@@ -6492,6 +7217,11 @@ export const tippermuir1644: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Tippermuir', publisher: 'Wikipedia' },
     { url: 'https://bcw-project.org.uk/military/english-civil-war/montrose-scotland/tippermuir', publisher: 'BCW Project' },
   ],
+  story: {
+    cause: "Montrose and MacColla quit Blair Atholl to face the Covenanter levy. That levy existed to grip Perth.",
+    what: "Elcho faced them west of Perth at Tippermuir. The king’s rush smashed his ranks.",
+    consequence: "Elcho’s fighters fled. Perth opened its gates. The column from Blair Atholl kept the burgh.",
+  },
 };
 
 export const lordElcho: EraFigure = {
@@ -6562,6 +7292,11 @@ export const aberdeen1644: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Aberdeen_(1644)', publisher: 'Wikipedia' },
     { url: 'https://bcw-project.org.uk/military/english-civil-war/montrose-scotland/aberdeen', publisher: 'BCW Project' },
   ],
+  story: {
+    cause: "Montrose quit Perth bound for Aberdeen. Along the road he called on Dundee to open up.",
+    what: "Dundee would not open. With MacColla he beat Burleigh beyond Aberdeen.",
+    consequence: "Burleigh’s Covenanters lost the fight. The king’s men then plundered the burgh sought from Perth.",
+  },
 };
 
 export const lordBalfourOfBurleigh: EraFigure = {
@@ -6634,6 +7369,11 @@ export const gainsborough1643: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Gainsborough', publisher: 'Wikipedia' },
     { url: 'https://bcw-project.org.uk/military/english-civil-war/midlands-and-east/lincolnshire-1643', publisher: 'BCW Project' },
   ],
+  story: {
+    cause: "Cavendish led riders to seize Gainsborough again. Meldrum and Cromwell hurried to help the defenders.",
+    what: "They linked with nearby fighters at Scarle. Next day they smashed Cavendish south of the place. He died.",
+    consequence: "Cavendish’s riders never retook the place. Newcastle’s arrival from the north meant Parliament could not cling on.",
+  },
 };
 
 export const sirJohnMeldrum: EraFigure = {

@@ -11,32 +11,37 @@ export const rorkesDrift1879: EraEvent = {
   figures: [],
   levels: {
     primary: {
-      cause: 'After the defeat at Isandlwana, a Zulu force marched to attack the British post at Rorke’s Drift.',
-      what: 'On 22 January 1879 a small British force defended the mission station against that attack.',
-      consequence: 'The defence succeeded, and Victoria Crosses were awarded for the action that day.',
+      cause: "A Zulu force came against the British post at Rorke’s Drift, a mission station in Natal.",
+      what: "On 22 January 1879 a small British and colonial force defended that station.",
+      consequence: "The defence held, and Victoria Crosses were awarded for the action that day.",
     },
     secondary: {
-      cause: 'On 22 January 1879 the British were defeated at Isandlwana. A large body of Zulu warriors left that field and marched about ten kilometres to Rorke’s Drift, a mission station and supply depot in Natal. The post was held by a small force of British and colonial troops. The attack was the Zulu decision to strike that depot on the same day as the greater defeat.',
-      what: 'The defence of Rorke’s Drift was fought from 22 January 1879. Lieutenants John Chard and Gonville Bromhead are named in command of the British force in one account. The other account stresses how small the garrison was, and that the defenders were British and colonial soldiers. Fighting at the station is the shared action. One account says the battle continued into the next day, so the card dates the opening, not a single hour.',
-      consequence: 'The British defence succeeded. Both accounts treat the fight as famous for the Victoria Crosses it produced, one calling them a record number and the other the largest number awarded for a single battle. Neither sentence used here states how many crosses were given, because the pages do not need that digit to agree. The result is that the post held and the defence is remembered as a success.',
+      cause: "Rorke’s Drift stood on the Natal bank during the Zulu War of 1879. It was a mission station used as a military post, a small place rather than a fortress town, held by British and colonial troops in modest numbers.",
+      what: "On 22 January 1879 that garrison defended the buildings against a Zulu attack. The fight became the famous defence of the campaign, pictured by Alphonse de Neuville and retold as a last stand in the open yard of the station.",
+      consequence: "The mission station remained in British hands. Victoria Crosses in unusual number rewarded the defenders, and the story of the small post stirred Victorian Britain in the midst of the Zulu War.",
     },
     university: {
-      cause: 'Rorke’s Drift followed directly from Isandlwana. On 22 January 1879 a Zulu contingent broke off from the force that had overwhelmed the British camp and marched to the mission station on the Natal side of the border. The station was also a British supply depot. Its garrison was small beside the number of attackers, a point both narratives make, one by the phrase “vastly outnumbered” and the other by “a small force”. The cause is therefore that second march, on the evening of the Isandlwana disaster, against a depot held by a handful of companies.',
-      what: 'The engagement is called both the Battle of Rorke’s Drift and the Defence of Rorke’s Drift. It was part of the Anglo-Zulu War. One narrative names the Royal Engineers and the 24th Regiment of Foot through the two lieutenants in command. The other speaks of British and colonial troops at the mission station in Natal. The Zulu attack arrived later on 22 January. One narrative continues the fighting into 23 January. The course both support is a defence of the station beginning on 22 January 1879, not a timetable of each assault.',
-      consequence: 'The defence succeeded. That success is why the action carries an unusual cluster of Victoria Crosses: one page says it holds the record for the largest number given for a single battle, and the other says the defenders won a record number of those crosses. The digit itself is not required. What remains is a successful defence by a small British force against a Zulu attack that had come on from Isandlwana, opened on 22 January 1879, and, in one account, lasted into the next day.',
+      cause: "The post was a mission station in Natal, which is why mealie bags, a hospital and a storehouse dominate every serious retelling rather than stone ramparts. It belongs to the Anglo-Zulu War of January 1879. The reading around it includes Frances Colenso’s History of the Zulu War and Its Origin, Ian Knight’s study of Rorke’s Drift, and John Laband’s Kingdom in Crisis on the Zulu response to the British invasion of that year.",
+      what: "On 22 January a small British and colonial garrison held the station through the Zulu attack. Regimental memory calls it the iconic stand of the war and pairs it with an exceptional award of the Victoria Cross. Writers have also argued about the politics of those medals, so the crosses are both a roll of conduct and a subject of dispute. De Neuville’s painting of the barricade fixed the scene for a Victorian public.",
+      consequence: "The station did not fall. Britain could therefore point to a successful defence on 22 January 1879, and the Zulu War gained a second famous name beside the disaster at Isandlwana, which the same shelf of books treats with this post. The stable core is the mission station, a small garrison, a Zulu attack, and a defence that held through the day.",
     },
   },
-  note: 'One account dates the fighting 22–23 January 1879. The other dates the defence on 22 January. The shared day is the 22nd. Counts of the garrison and of the Victoria Crosses are not copied into the narrative.',
+  note: "British Battles describes the iconic defence of the mission station in Natal on 22 January 1879 by a small force of British and colonial troops, and a record number of Victoria Crosses. The Wikipedia article places the battle in the Anglo-Zulu War in January 1879, among the war’s last stands, and its reading list includes Colenso, Ian Knight, John Laband’s Kingdom in Crisis, and Donald Morris’s The Washing of the Spears.",
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Battle_of_Rorke%27s_Drift',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Rorke%27s_Drift",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://www.britishbattles.com/zulu-war/battle-of-rorkes-drift/',
-      publisher: 'British Battles',
+      url: "https://www.britishbattles.com/zulu-war/battle-of-rorkes-drift/",
+      publisher: "British Battles",
     },
   ],
+  story: {
+    cause: "Angry warriors came next to a little riverside house.",
+    what: "A handful of soldiers barred the doors and fought all night.",
+    consequence: "They kept the house. Brave medals were given for that stand.",
+  },
 };
 
 export const aliwal1846: EraEvent = {
@@ -50,30 +55,35 @@ export const aliwal1846: EraEvent = {
   figures: [],
   levels: {
     primary: {
-      cause: 'In the First Sikh War, Sir Harry Smith led a British and Bengali army against a Sikh army.',
-      what: 'On 28 January 1846 the armies fought at Aliwal, near the Sutlej river.',
-      consequence: 'The Sikh army was driven back, and the battle is recorded as a British victory.',
+      cause: "In the first war between the British and the Sikhs, a Sikh army moved near the Sutlej. A British and Indian force marched to stop it before it could threaten the frontier posts.",
+      what: "On 28 January 1846 the two armies met at Aliwal. Cavalry, including lancers, charged the Sikh guns, and the Sikh line was driven off the field.",
+      consequence: "Aliwal was a clear British victory. Some soldiers later called it the turning point of that war, because the Sikh army on that stretch of river had been broken.",
     },
     secondary: {
-      cause: 'The First Sikh War set the British East India Company against the Sikh army in the Punjab. At Aliwal the British and Bengali troops were commanded by Sir Harry Smith. The Sikh army opposite him was led by Ranjodh Singh. The battle was one of the actions along the Sutlej, the river that marked the approach to the Sikh country. Both accounts name those commanders and that war.',
-      what: 'The Battle of Aliwal was fought on 28 January 1846 near the Sutlej. Smith’s force and the Sikh army met in the open. One account follows guns, a nullah, and a pursuit to the river bank. The other fixes the place as near the Sutlej and the result as a British victory. The shared course is the battle of those two armies on that January day, not the story of one cavalry charge.',
-      consequence: 'The Sikh army gave ground. One narrative describes Ranjodh Singh’s guns overrun on the river bank as British and Bengali troops pursued. The other labels the result a British victory. Printed strengths, 12,000 against 30,000 in one account, are not in the other, so no total is stated. The result kept here is a British victory at Aliwal on 28 January 1846.',
+      cause: "Sir Harry Smith led the British and Bengal column at Aliwal on 28 January 1846, in the Punjab during the First Anglo-Sikh War. Ranjodh Singh Majithia led the Sikh army. The fight belongs to the same winter as the struggles already fought along the Sutlej, and it came before the larger entrenchment battle at Sobraon.",
+      what: "Smith’s infantry and guns opened the attack, and the 16th Queen’s Lancers then made the charge for which the day is famous, riding into the Sikh batteries. Light dragoons were pictured spiking guns on the field. The Sikh line gave way. Britain’s success is sometimes regarded as the turning point of the First Anglo-Sikh War, the moment the campaign swung.",
+      consequence: "Ranjodh Singh’s force was driven from Aliwal, and Smith’s standing in the Company’s service rose with the victory. The river frontier was not yet settled, because Sobraon still lay ahead in February. A detached column had beaten a Sikh army in the open, with cavalry doing work that a siege could not.",
     },
     university: {
-      cause: 'Aliwal sits inside the first of the two wars, between 1845 and 1849, by which the East India Company fought the Sikh state and later annexed the Punjab. The immediate cause of this battle was the meeting of two field armies: Sir Harry Smith’s British and Bengali force, and the Sikh army of Ranjodh Singh. One narrative places that meeting in a sequence with Moodkee, Ferozeshah, and Sobraon. The other identifies the war as the Anglo-Sikh conflict and the ground as the Sutlej frontier. The cause is that campaign collision, not the later annexation.',
-      what: 'On 28 January 1846 the armies fought at Aliwal, near the Sutlej. Smith commanded one side and Ranjodh Singh the other. The detailed account describes infantry clearing a nullah, guns firing grape, and a pursuit that overran Sikh artillery on the river bank. The general account records the date, the river, and a British victory without that tactical narrative. Because the charge of the 16th Lancers is told on one page, it is not made the centre of the battle. The action both describe is the engagement of the two armies at Aliwal on that day.',
-      consequence: 'The Sikh force was pushed back to the river and pursued, which is a defeat in the detailed telling. The summary record calls the same day a British victory. Those two descriptions agree on who left the field with the advantage. They do not agree on a count of men or guns, and one page’s 12,000 and 30,000 are therefore omitted. The enduring result is the British victory at Aliwal on 28 January 1846, a battle of the First Sikh War on the Sutlej.',
+      cause: "East India Company hosts in the 1840s fought as hybrid forces, British regiments beside Bengal infantry and cavalry, against the Khalsa of the Sikh Empire shaped by Ranjit Singh. Aliwal shows that system at its most confident. Smith, a Peninsula veteran, manoeuvred a detached column rather than waiting for the main host. The Sikh command had taken a position where the river could become either a shield or a trap. The Company’s political aim was still to punish and contain the Khalsa after the winter battles, not yet to annex the Punjab. That limited aim explains why a battlefield success did not, by itself, end the war.",
+      what: "The action has been called a near perfect battle, rare praise that points to the combination of infantry, artillery, and a decisive lancer charge. The 16th Queen’s Lancers are the regiment the pictures remember, with Martens’s print of their charge and a second image of light dragoons spiking a gun. Those images are not statistics. Men and gun totals are not agreed, so they are left out. The shared tactical claim is the sequence: Smith brought his column to contact, the cavalry broke into the batteries, and the Sikh army left the field. Ranjodh Singh Majithia’s leadership of that army is the point on which the narratives agree.",
+      consequence: "Calling Aliwal a turning point is a claim about sequence rather than about territory. It means that after 28 January the Sikh position on the Sutlej was weaker, and that Sobraon in February became the last great gamble of the first war. It does not mean the Punjab was annexed. That came only after a second war. Memory of the day stayed with the lancers more than with the diplomats. For the Company it confirmed that detached columns under experienced generals could beat Khalsa armies in the open. For the Sikh state it was a warning that courage in the batteries would not offset a broken line.",
     },
   },
-  note: 'One account prints 12,000 British and Bengali troops with 30 guns against 30,000 Sikhs with 67 guns, and describes the 16th Lancers. The other calls the result a British victory near the Sutlej and does not print those totals.',
+  note: "Wikipedia dates the Battle of Aliwal to 28 January 1846 in northern India, names Sir Harry Smith against Ranjodh Singh Majithia, and says Britain’s victory is sometimes regarded as the turning point of the First Anglo-Sikh War. British Battles dates the same action to 28 January 1846 in the First Sikh War, calls Smith the British commander and Ranjodh Singh the Sikh commander, and describes the charge of the 16th Queen’s Lancers. Shared totals for men and guns are not in these extracts.",
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Battle_of_Aliwal',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Aliwal",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://www.britishbattles.com/first-sikh-war/battle-of-aliwal/',
-      publisher: 'British Battles',
+      url: "https://www.britishbattles.com/first-sikh-war/battle-of-aliwal/",
+      publisher: "British Battles",
     },
   ],
+  story: {
+    cause: "A general took red-coats and local soldiers toward a Khalsa host.",
+    what: "They met beside a broad waterway. Foot and horse crashed together.",
+    consequence: "The Khalsa host was pushed away. The red-coats and local soldiers owned the day.",
+  },
 };

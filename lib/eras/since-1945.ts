@@ -214,31 +214,39 @@ const hungary: EraEvent = {
   fronts: ['eastern_europe'],
   countries: ['Soviet Union', 'Hungary'],
   figures: ['imre_nagy', 'janos_kadar'],
-  note: 'Imre Nagy, the Hungarian prime minister, announced the Soviet attack and said that Hungarian troops were fighting. An execution two years later is printed in one account of that morning and is not stated above.',
+  note: "History.com records Nagy’s 5:20 a.m. broadcast, his asylum at the Yugoslav embassy, his execution two years later, Kádár’s secret flight to Szolnok, and about 30,000 refugees admitted to the United States. The Wikipedia compilation dates the revolution from 23 October to 11 November 1956, gives Soviet strength as 31,550 troops and 1,130 tanks, and lists deaths in the ranges above. Both place a Soviet victory over the uprising, with 4 November as the start of the final suppression.",
   levels: {
     primary: {
-      cause: 'A Hungarian uprising in 1956 had taken to the streets of Budapest against Soviet power.',
-      what: 'On 4 November 1956 Soviet tanks entered Budapest and attacked the uprising.',
-      consequence: 'Soviet tanks were in the city, and the Hungarian uprising was put down.',
+      cause: "A countrywide revolt had broken out against the people’s republic and against policy imposed from Moscow, and the capital had become the heart of that defiance.",
+      what: "On 4 November 1956 Soviet armour entered Budapest, and Prime Minister Imre Nagy told the nation that Hungarian units were fighting while his ministry was still in place.",
+      consequence: "Street combat could not match the invasion. The revolt failed, and a government acceptable to Moscow took the place of the rebellious cabinet.",
     },
     secondary: {
-      cause: 'Budapest was already in turmoil when the armour arrived. One record calls the trouble a national uprising and does not fix an opening day. Another calls it a revolution and sets the main unrest from 23 October through 3 November. Those earlier dates appear in a single record, so the cause leaves them aside. What both records share is a Hungarian challenge to Soviet power in the capital, still unfinished when the November blow was launched.',
-      what: 'The morning both records mark is 4 November 1956. Soviet tanks then came into Budapest and the rising was struck in the streets. A popular record says they rolled in to crush the national uprising, and that street fighting followed. A reference record says that at 03:00 the tanks penetrated the capital along the Pest side of the Danube. The hour and the river bank are printed once. The course both records give is tanks in Budapest that November morning, turned against the rising.',
-      consequence: 'The rising did not survive the armoured entry. One record says the Soviets’ strength ensured victory after vicious street fighting. The other says the revolution was repressed that day and that Soviet victory followed, carrying the fight beyond the morning. A broadcast by the prime minister, and an execution years later, sit in a single record. The result both support is the defeat of the Hungarian rising in Budapest.',
+      cause: "The November blow was meant to end an uprising that had already seized streets, symbols, and parts of the army. Nagy’s ministry had come to stand for that break with subordination to the Soviet Union. Moscow treated the break as something to be closed by force, not bargained away in the capital.",
+      what: "At 5:20 a.m. Nagy used a grim broadcast of about thirty-five seconds: Hungarian troops were fighting, and the government remained. Within hours he sought asylum at the Yugoslav embassy. János Kádár, flown in secret from Moscow to Szolnok, sixty miles southeast of the capital, prepared to replace him with Soviet backing. Vicious fighting in the streets followed the armoured entry.",
+      consequence: "The great weight of the intervening army secured victory. Roughly thirty thousand Hungarian refugees were later allowed into the United States. Washington offered public sympathy and did not intervene with troops as the columns finished the uprising. Kádár’s cabinet, installed from outside, became the government that remained.",
     },
     university: {
-      cause: 'Each narrative reaches the armoured morning from a capital that was already defying Moscow, and the preludes are not copies of one another. The popular narrative speaks of a national uprising against Soviet power and does not pin the first day. The reference narrative speaks of a revolution, marks a main phase from 23 October to 3 November, and treats 4 November as the start of suppression. October, the third, and that phase-split are single-narrative details, so they stay out of the cause. The prelude both will bear is a Hungarian defiance of Soviet power in Budapest, still open when the blow fell.',
-      what: 'The calendar point printed in both narratives is 4 November 1956, and the instrument is Soviet tanks inside Budapest. Beyond that sentence the verbs diverge. One narrative says the tanks rolled in to crush the uprising once and for all, then describes vicious fighting in the streets and a short broadcast by Imre Nagy. The other says the tanks penetrated along the Pest side of the Danube in two thrusts before a shot, splitting the city. Nagy’s broadcast, the hour of three, the named roads, and the river bank fail to appear twice. Stripped of those extras, the action is the entry of Soviet tanks into Budapest on that November morning.',
-      consequence: 'Neither narrative leaves the rising standing after the tanks had entered. The popular narrative closes on Soviet victory, secured by overwhelming strength. The reference narrative says the rising was repressed on 4 November and that victory was complete days later, with a toll it alone prints. A later execution, and the prime minister’s dawn broadcast, belong to one narrative only. Casualty counts and the extra days of fighting are not treated as agreed. What remains is the defeat of the Hungarian rising in Budapest.',
+      cause: "The revolution of 1956 was an attempt, across Hungary, to throw off the People’s Republic and the subordination of its policy to the Soviet Union. It opened on 23 October. Demonstrators, defecting soldiers, and revived parties faced the state security police, loyal army units, and Soviet formations already in the country. The main phase ran to 3 November. Nikita Khrushchev’s leadership, with Yuri Andropov, Ivan Konev, and Georgy Zhukov among the figures tied to the intervention, treated the revolt as a challenge that could not be conceded inside the bloc. Suppression, not a negotiated exit, was the chosen answer.",
+      what: "The suppression phase is dated from 4 November to 11 November 1956 and ended in Soviet victory. Order-of-battle figures list 31,550 soldiers and 1,130 tanks on the intervening side. Hungarian losses are estimated at 2,000 to 3,000 dead, about 13,000 wounded, and some 200,000 driven into exile. A separate tally gives Soviet dead as 722 and wounded as 1,540. Pál Maléter stood with Nagy on the revolutionary side, beside armed civilians and soldiers who had changed allegiance. Ruins in the capital after the bombing became the image of the defeat.",
+      consequence: "The ledger is argued at its edges and stable in its shape: Hungarian dead in the low thousands, a much larger exile, and a smaller Soviet toll. Nagy was executed two years later, a political sequel distinct from the street fighting of November. The rebellious ministry did not survive. A replacement cabinet loyal to Moscow governed in its stead, so the week changed personnel without taking Hungary out of the bloc. Armoured counter-attack, not reform, decided the result.",
     },
   },
   sources: [
     {
-      url: 'https://www.history.com/this-day-in-history/november-4/soviets-put-brutal-end-to-hungarian-revolution',
-      publisher: 'History.com',
+      url: "https://www.history.com/this-day-in-history/november-4/soviets-put-brutal-end-to-hungarian-revolution",
+      publisher: "History.com",
     },
-    { url: 'https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956', publisher: 'Wikipedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "Hungarians rose against Soviet rule. They filled the streets of Budapest.",
+    what: "On 4 November 1956 Soviet tanks entered Budapest.",
+    consequence: "The uprising was crushed in the streets. The revolt had failed.",
+  },
 };
 
 const czechoslovakia: EraEvent = {
@@ -250,31 +258,39 @@ const czechoslovakia: EraEvent = {
   fronts: ['eastern_europe'],
   countries: ['Warsaw Pact', 'Czechoslovakia'],
   figures: ['alexander_dubcek', 'leonid_brezhnev'],
-  note: 'One account dates the invasion to the night of 20 August 1968 and prints approximately 200,000 troops and 5,000 tanks. Another dates it 20–21 August 1968 and places the crossing at about 11 pm on the 20th. The troop figures are not the same, so none is given above. Alexander Dubček, the first secretary, was taken to Moscow after the invasion.',
+  note: "History.com gives about 200,000 troops and 5,000 tanks on the night of 20 August, about twenty dead at Radio Prague, and more than 100 protesters shot. Wikipedia dates the crossing 20–21 August, names the Soviet Union, Poland, Bulgaria and Hungary, and gives an initial 250,000 men in 20 divisions. The two strengths are not the same, so neither is used as a settled figure. Dubček’s removal to Moscow is in the History.com narrative.",
   levels: {
     primary: {
-      cause: 'The Prague Spring had opened a period of liberalisation in communist Czechoslovakia.',
-      what: 'On the night of 20 August 1968 Warsaw Pact armies invaded Czechoslovakia.',
-      consequence: 'The invasion was aimed at the Prague Spring, and the Warsaw Pact armies entered the country.',
+      cause: "The Prague Spring had loosened communist rule in Czechoslovakia, and Moscow would not allow that experiment to continue.",
+      what: "On the night of 20 August 1968 Warsaw Pact armies invaded, and Alexander Dubček’s reforms were the target.",
+      consequence: "Armed resistance was slight, but protesters filled the streets, and Dubček was taken to Moscow.",
     },
     secondary: {
-      cause: 'Czechoslovakia’s communist government had loosened its grip in a short liberal turn known as the Prague Spring. The Warsaw Pact states moved to close that opening. One record calls the turn a brief period of liberalisation in the communist country. The other says the invasion stopped Alexander Dubček’s liberalisation reforms. Dubček’s later removal to Moscow is not the cause. The cause both records share is the Prague Spring, a liberal turn inside communist Czechoslovakia, which the pact armies came to end.',
-      what: 'The shared timing is the night of 20 August 1968, when Warsaw Pact armies invaded Czechoslovakia. One record stops at that night and prints a troop total near 200,000 with 5,000 tanks. The other dates the operation 20–21 August and gives the hour as about 11 pm, with a different troop total. The counts do not match, so none is adopted. The course both records give is the pact invasion of Czechoslovakia, opening on the night of 20 August.',
-      consequence: 'The liberal turn was closed by the invasion. Pact armies, the Soviet Union among them, were inside Czechoslovakia. One record describes public demonstrations that could not match the tanks, and deaths among protesters that it alone numbers. The other calls the result a Warsaw Pact victory over the Prague Spring. Demonstration totals and a victory label are not both printed. The result both support is that the Prague Spring was ended by the pact invasion.',
+      cause: "Liberalisation under the first secretary had opened speech, travel and party debate inside a Warsaw Pact state. Leonid Brezhnev and allied party leaders treated that opening as a threat to their own hold on power.",
+      what: "Columns crossed before dawn on 21 August as well as during the night of the 20th. In Prague, troops moved first against television and radio. Journalists at Radio Prague refused to hand over the building. Other stations went underground and kept broadcasting until they were found.",
+      consequence: "Dubček, with other ministers, was detained and flown to the Soviet capital. Demonstrations continued. The authoritarian wing of the Czechoslovak Communist Party was strengthened, and the spring’s reforms were closed down.",
     },
     university: {
-      cause: 'Two narratives frame the August night as an answer to a liberal experiment inside a communist state. The popular narrative names the Prague Spring a brief liberalisation, credits Alexander Dubček with offering socialism with a human face, and treats public joy at the reforms as the background the armies came to crush. The reference narrative says four fellow pact countries jointly invaded and thereby stopped Dubček’s liberalisation reforms. A human face, the joy, and the count of four armies are each told once. Dubček was taken to Moscow afterwards, which is an aftermath, not the cause. What both sustain is the Prague Spring, a liberalisation in communist Czechoslovakia, as the reason the pact moved.',
-      what: 'The night both narratives name is 20 August 1968. Warsaw Pact armies then entered Czechoslovakia. The popular narrative confines the opening to that night and prints approximately 200,000 troops and 5,000 tanks, calling it the largest such deployment in Europe since the last world war. The reference narrative dates the whole operation 20–21 August, sets the crossing at approximately 11 pm on the 20th, and prints a different strength. Troop totals, tank totals, and the claim about the largest deployment fail to appear in matching figures. The hour and the second calendar day are likewise single-narrative. The action both will carry is the pact invasion, begun on the night of 20 August 1968.',
-      consequence: 'The experiment does not outlast the armies in either narrative. One says demonstrators answered with non-violent tactics and were no match for the tanks, and it alone numbers the protesters shot. The other says the invasion stopped the liberalisation and records a pact victory. Deaths, the non-violent methods, and the victory word are not shared, so they stay out of the result. The Soviet Union is among the armies in both. What remains is the end of the Prague Spring under the Warsaw Pact invasion.',
+      cause: "The invasion was a joint act of four pact armies: Soviet forces under Andrei Grechko and Ivan Yakubovsky, Polish troops in the political shadow of Władysław Gomułka, Bulgarian units under Todor Zhivkov, and Hungarian units under János Kádár. Walter Ulbricht’s East German contingent was prepared and then withheld. The political aim was to halt Dubček’s liberalisation and to restore a leadership the Kremlin could trust. Ludvík Svoboda and Oldřich Černík were among the Czechoslovak figures caught by the coup from outside.",
+      what: "Protesters tore down street signs to confuse incoming columns, a civilian tactic in place of a general mobilisation the army did not offer. The fight for the radio building cost lives before the station fell. Underground transmitters prolonged a broken network for several days. The armoured mass was large enough to occupy the republic within a day.",
+      consequence: "Demonstrators were shot in the streets after the entry, a toll taken in the city rather than in a formal battle. The political result is clearer than the arithmetic: the Prague Spring ended, reform communists lost the initiative, and the lesson elsewhere in the pact was that Moscow would use armies to police the bloc. Emigration before the Velvet Revolution became one long consequence of that August.",
     },
   },
   sources: [
     {
-      url: 'https://www.history.com/this-day-in-history/august-20/soviets-invade-czechoslovakia',
-      publisher: 'History.com',
+      url: "https://www.history.com/this-day-in-history/august-20/soviets-invade-czechoslovakia",
+      publisher: "History.com",
     },
-    { url: 'https://en.wikipedia.org/wiki/Warsaw_Pact_invasion_of_Czechoslovakia', publisher: 'Wikipedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Warsaw_Pact_invasion_of_Czechoslovakia",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "People in a quiet capital began speaking more freely.",
+    what: "Foreign tanks rolled in during the dark hours.",
+    consequence: "The fresh freedom was the target. The intruders filled the land.",
+  },
 };
 
 const ukraine: EraEvent = {
@@ -286,29 +302,39 @@ const ukraine: EraEvent = {
   fronts: ['eastern_europe'],
   countries: ['Russia', 'Ukraine'],
   figures: ['vladimir_putin'],
-  note: 'One account prints a casualty total and a share of territory occupied. Those figures are not repeated here. Volodymyr Zelenskyy is not given a life. The pages used here do not both name him for 24 February 2022.',
+  note: "The BBC says Russia’s full-scale invasion began with missile strikes before dawn on 24 February 2022, that troops reached Kyiv’s suburbs, Kharkiv, Kherson, and Mariupol, and that Russia left the north by October 2022 after failing to take Kyiv. Wikipedia dates the invasion from 24 February 2022, records martial law and mobilisation, and says Russian troops left the north and Kyiv’s outskirts by April 2022, after which the Bucha massacre was uncovered. The month of the northern withdrawal is not the same, so it is not given as a single date.",
   levels: {
     primary: {
-      cause: 'Russia began a full-scale invasion and sent its ground forces into Ukraine.',
-      what: 'On 24 February 2022 Russia invaded Ukraine, and its troops moved into the country.',
-      consequence: 'Russian forces were inside Ukraine, and the war did not end on the opening day.',
+      cause: "Russia opened a full-scale invasion and sent its ground forces into Ukraine.",
+      what: "On 24 February 2022 missiles hit cities across the country before dawn, and Russian troops moved in.",
+      consequence: "The attackers reached toward Kyiv, met strong resistance, and the war did not end on the opening day.",
     },
     secondary: {
-      cause: 'The attack of February 2022 is described as a full-scale invasion, widening a fight that one record traces back to 2014. Another record calls the day a major escalation of a war already under way since that year. The 2014 beginning is not worded the same way twice, so it is not the cause adopted here. The cause both records share is Russia’s decision to open a full-scale invasion of Ukraine.',
-      what: 'On 24 February 2022 Russia invaded Ukraine. One record says the day began before dawn with missile strikes on cities, and that ground troops then moved in. Another says the invasion started that day and calls it the largest war in Europe since the last world war. A third says a full-scale land, sea, and air invasion was announced, aimed at military assets and cities. Missiles, the three services, and the comparison with the last world war are not in every record. The course they share is the invasion of Ukraine on that February day.',
-      consequence: 'Russian forces were inside Ukraine after the opening day, and the war went on. One record follows the troops towards Kyiv and names other cities in the weeks after. Another prints a casualty total and a share of territory taken. Those later figures do not match across the records, so none is given. The result both support is that the war did not finish on the morning it began.',
+      cause: "The assault began with dozens of missile strikes before dawn on 24 February 2022. Ground units followed quickly and within weeks held large areas, including ground in the east and south.",
+      what: "Columns pushed to the suburbs of Kyiv and bombarded Kharkiv. They took territory as far as Kherson and surrounded the port of Mariupol. Ukrainian troops answered with a stiff defence and with anti-tank weapons supplied from abroad.",
+      consequence: "Russia did not keep the northern approach to the capital. Ukraine had enacted martial law, ordered a general mobilisation, and cut diplomatic relations. The fighting then concentrated farther east and south.",
     },
     university: {
-      cause: 'The February morning sits inside a longer quarrel, and the narratives do not draw that quarrel with the same pencil. One traces a full-scale invasion back to fighting that began in 2014. Another calls 24 February 2022 a major escalation of a war already open since the same year. A third starts from a mobilisation and an announcement. The 2014 origin, the word escalation, and the announcement are not a single shared sentence. What the narratives sustain together is Russia’s move to a full-scale invasion of Ukraine.',
-      what: 'The date printed across the narratives is 24 February 2022. On that day Russia invaded Ukraine. A news narrative says dozens of missile strikes hit cities before dawn and that ground troops moved in quickly. An encyclopedic narrative says the invasion began that day, the largest and deadliest European war since the last world war, escalating a conflict open since 2014. A policy narrative says the announcement was a full-scale land, sea, and air invasion against military assets and cities. Dawn missiles, the deadliest-war comparison, and the list of services each fail to appear in all three. The action they share is the invasion itself, on that February day.',
-      consequence: 'No narrative ends the war on the opening morning. One follows Russian troops into large areas within weeks, towards the edge of Kyiv and into other named cities. Another keeps the fighting going and withholds a matching casualty total. A third turns to later withdrawals and condemnations. City lists, casualty arithmetic, and those later withdrawals are not the same statement twice. Volodymyr Zelenskyy is not named by each of these pages for the opening day, so he is not added. What remains is a war still being fought after 24 February 2022.',
+      cause: "The February 2022 attack was a new phase of a war already underway since 2014, not a quarrel that began that morning. Moscow’s stated grievances are not rehearsed as fact here. What the dispatches agree is the method: a full-scale invasion opened with widespread missile strikes, then armoured columns that soon suffered shortages of food, water, and ammunition and poor motivation. Western anti-tank launchers, including NLAW, were in Ukrainian hands early and hurt the advance.",
+      what: "Kyiv’s suburbs, Kharkiv, Kherson, and the siege of Mariupol mark the first season of the war. The month when Russian units left the north is not the same in the two chronologies: one says the retreat from the north and from Kyiv’s outskirts was complete by April 2022, after which the Bucha killings were uncovered; another says that, having failed to take Kyiv, Russia left the north by October 2022, with Kherson recaptured the next month. Those calendars are reported, not averaged.",
+      consequence: "Ukraine’s first political acts were martial law, mobilisation, and a break in diplomatic relations. Later in 2022 Ukrainian counteroffensives freed most of Kharkiv oblast, while Russia illegally annexed four partly occupied provinces and kept bombing cities and the power grid far behind the front. By the fifth year the front was mostly in the east, with Moscow gaining ground slowly, and no territorial bargain had produced a cease-fire. The opening day had become a long war.",
     },
   },
   sources: [
-    { url: 'https://www.bbc.com/news/world-europe-60506682', publisher: 'BBC' },
-    { url: 'https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine', publisher: 'Wikipedia' },
-    { url: 'https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine', publisher: 'Council on Foreign Relations' },
+    {
+      url: "https://www.bbc.com/news/world-europe-60506682",
+      publisher: "BBC",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "A large neighbour started a huge attack and pushed its soldiers across.",
+    what: "On the first winter morning those soldiers crossed the border.",
+    consequence: "Those soldiers stood on that soil. The fighting did not finish that morning.",
+  },
 };
 
 const budapest1956Place: EraLine = {
@@ -320,7 +346,13 @@ const budapest1956Place: EraLine = {
   mover: 'Soviet Union',
   summary: 'On 4 November 1956 Soviet tanks entered Budapest and attacked the Hungarian uprising.',
   waypoints: [{ name: 'Budapest', lat: 47.4978789, lng: 19.0402383 }],
-  sources: hungary.sources,
+  sources: [
+    {
+      url: 'https://www.history.com/this-day-in-history/november-4/soviets-put-brutal-end-to-hungarian-revolution',
+      publisher: 'History.com',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956', publisher: 'Wikipedia' },
+  ],
 };
 
 const budapest1956Link: EraLink = {
@@ -338,7 +370,11 @@ const ukraine2022Place: EraLine = {
   mover: 'Russia',
   summary: 'On 24 February 2022 Russia invaded Ukraine, and its troops moved into the country.',
   waypoints: [{ name: 'Ukraine', lat: 49.4871968, lng: 31.2718321 }],
-  sources: ukraine.sources,
+  sources: [
+    { url: 'https://www.bbc.com/news/world-europe-60506682', publisher: 'BBC' },
+    { url: 'https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine', publisher: 'Wikipedia' },
+    { url: 'https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine', publisher: 'Council on Foreign Relations' },
+  ],
 };
 
 const ukraine2022Link: EraLink = {

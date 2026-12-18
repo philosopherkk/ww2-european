@@ -9,29 +9,40 @@ export const hammurabiLarsa: EraEvent = {
   fronts: ['asia'],
   countries: ['Babylon', 'Larsa'],
   figures: ['hammurabi', 'rim_sin'],
-  note: 'One account says Hammurabi annexed Rim-Sin’s kingdom in 1763 BC, and a letter from that war speaks of the besieged city of Larsa. The other says he moved against Rim-Sin of Larsa in 1763 BCE, and that the final siege of Larsa, Rim-Sin’s last stronghold, lasted several months and was the last step to victory. The year 1763 BCE, the siege, and the fall of Larsa are the shared core.',
+  note: "Hammurabi moved against Rim-Sin of Larsa in 1763 BCE. The siege of that last stronghold lasted several months. A Mari letter describes hunger inside the walls and says Rim-Sin was brought out alive. A watercourse was apparently dammed. In 1760 the western branch of the Euphrates was rebuilt for the people displaced along it. His fame as a lawgiver was later judged to have been overstated once older codes came to light.",
   mapNote: 'Larsa is the southern city Rim-Sin ruled until Hammurabi besieged it and took the kingdom for Babylon.',
   levels: {
     primary: {
-      cause: 'In 1763 BCE Hammurabi, king of Babylon, went to war with Rim-Sin, the king who ruled Larsa.',
-      what: 'Hammurabi besieged Larsa, Rim-Sin’s last stronghold. The siege ended when the city fell to him.',
-      consequence: 'Larsa passed to Babylon. Rim-Sin lost his kingdom, and Hammurabi held the southern plain.',
+      cause: "In 1763 BCE Hammurabi, king of Babylon, chose to attack Rim-Sin, the ruler of Larsa who still held the south.",
+      what: "He besieged Larsa, Rim-Sin’s last stronghold, and kept the city shut until the walls were taken.",
+      consequence: "Rim-Sin was brought out alive, Larsa passed to Babylon, and the southern plain changed masters.",
     },
     secondary: {
-      cause: 'Hammurabi ruled Babylon and Rim-Sin ruled Larsa when the year 1763 BCE opened a war between them. One account says Hammurabi annexed Rim-Sin’s kingdom in that year, after poor help against Elam and attacks on Babylonian land. The other says he took the initiative and moved against Rim-Sin of Larsa in 1763 BCE, though few particulars of the fighting were set down. The cause they share is that war.',
-      what: 'The fighting closed as a siege of Larsa. One account quotes a letter about the besieged city as the final assault drew near. The other calls Larsa Rim-Sin’s last stronghold and says the siege lasted several months, the last step to Hammurabi’s victory. A blocked or flooded watercourse is told in a single account, so it stays out. Both describe a siege that Hammurabi won.',
-      consequence: 'Rim-Sin’s kingdom came under Hammurabi, and Babylon held Larsa. One account treats the fall as a turning point, after other kings had failed for more than two centuries to master the south. The other ends at the victory and moves on to later fighting farther east. Those later campaigns are left aside. The shared result is the loss of Larsa and Babylon’s hold on the southern country.',
+      cause: "Few details of the campaign were written down. What is repeated is a trick already tried by Sin-muballit: dam a great channel, then either release a sudden flood or simply deny water, the staff of life, to the people inside.",
+      what: "The final blockade lasted several months and was the last step of the victory. Soldiers from Mari wrote home as the assault neared. Refugees insisted no grain remained, yet grain was still there, unknown to them; their rations were straw, bran, and chaff. After reinforcements arrived, Babylonian troops entered and seized the walls. That morning the men went in.",
+      consequence: "Rim-Sin was led out living. In 1760 the victor rebuilt the western branch of the Euphrates so families uprooted along its course could settle again. Babylon’s grip on the south dates from this fall, not from the later fame of his law collection.",
     },
     university: {
-      cause: 'The war of 1763 BCE set Hammurabi of Babylon against Rim-Sin of Larsa. A Babylonian narrative dates the annexation of Rim-Sin’s realm to that year and ties the decision to weak support in an earlier struggle with Elam, together with raids on Hammurabi’s own territory. A royal biography says he chose to move first, and that the written record of the campaign itself is thin. Elam, the raids, and the thinness of the file are not all present on both sides. What both establish is a deliberate war on Larsa in 1763 BCE.',
-      what: 'Larsa was reduced by siege. The Babylonian narrative preserves a letter that speaks of the city already shut in, with refugees reporting that grain inside had failed, as the last assault was about to begin. The biography names Larsa as Rim-Sin’s final stronghold and gives the blockade a length of several months, after which the king’s success was complete. Neither the grain report nor a story of damming a canal is printed in both, so neither is stated as common fact. The action they describe together is the siege and the fall.',
-      consequence: 'With Larsa taken, Hammurabi controlled the kingdom Rim-Sin had ruled, and the southern alluvium lay under Babylon. The narrative calls that success a break with two centuries of failed attempts by other rulers. The biography treats the siege as the closing move of this particular victory and then follows Hammurabi into fresh hostilities with powers east of the Tigris. The eastern sequel and the two-century judgement are each one-sided. The outcome that remains is Babylonian possession of Larsa after the siege of 1763 BCE.',
+      cause: "Date-formulae, names of years taken from a deed of the previous season, are the skeleton of his reign, and they place the move against Larsa in 1763. The correspondence that actually smells of hunger and timbered walls comes from Mari troops writing to their own king while the enceinte still held. Those letters are better evidence for the siege than the prologue of any law stele.",
+      what: "Hydraulic warfare is inferred rather than narrated step by step. Because a canal, the western Euphrates arm, was rebuilt in 1760 to resettle people displaced along it, the damming or withholding of that water is read back into the operation. The inference is explicit in modern summary and should stay labelled as inference. Duration is firmer: several months, then a morning entry once reinforcements had come up.",
+      consequence: "Later ages magnified the lawgiver and even paired his rules with Mosaic law, a resemblance now treated as shared Near Eastern heritage rather than direct borrowing. Older, shorter codes have cut him down to size. None of that revision touches the strategic result. With Larsa gone, Mesopotamia was again brought under a single crown, and the conquest inscriptions cluster in the last third of the reign, after 1763.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Hammurabi', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Hammurabi', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Hammurabi",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2020/https://www.britannica.com/biography/Hammurabi",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "During 1763 Hammurabi left Babylon to fight Rim-Sin. Rim-Sin ran Larsa.",
+    what: "Hammurabi walled in Larsa, Rim-Sin’s final fort. The blockade stopped once the town surrendered.",
+    consequence: "Larsa belonged to Babylon. Rim-Sin dropped his realm. Hammurabi kept the southern flatlands.",
+  },
 };
 
 export const hammurabiMari: EraEvent = {
@@ -43,29 +54,40 @@ export const hammurabiMari: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Babylon', 'Mari'],
   figures: ['hammurabi', 'zimri_lim'],
-  note: 'One account says the city of Mari in Syria was destroyed by Hammurabi in 1761 BC, and also that it was captured and then destroyed between 1761 BC and 1759 BC. The other says he struck Mari in 1761 BCE and destroyed it, and a list beside that account spreads the destruction from about 1760 to about 1757 BCE. Both place Mari in Syria and name Zimri-Lim. The year used here is 1761 BCE, which both print. The later year of the demolition is not the same, so none is chosen.',
+  note: "Mari in Syria was destroyed by Hammurabi in 1761 BCE, and also described as captured then destroyed between 1761 and 1759. Another chronology spreads the destruction from about 1760 to about 1757 and says the people were spared. Zimri-Lim, his former ally, disappears in 1761 for unknown reasons. The break is linked to ambitions in the Jebel Sinjar.",
   mapNote: 'Mari is the city in Syria that Hammurabi captured and destroyed after he broke with Zimri-Lim.',
   levels: {
     primary: {
-      cause: 'In 1761 BCE Hammurabi of Babylon turned on Zimri-Lim, his former ally and the king of Mari in Syria.',
-      what: 'Hammurabi captured Mari and destroyed the city. The blow is placed in 1761 BCE.',
-      consequence: 'Mari was ruined, and Zimri-Lim’s city no longer stood as an independent kingdom beside Babylon.',
+      cause: "In 1761 BCE Hammurabi of Babylon turned on Zimri-Lim, his former ally and the king of Mari in Syria.",
+      what: "Babylonian forces captured Mari in Syria, and the same king afterwards destroyed the city.",
+      consequence: "Zimri-Lim’s kingdom ceased to stand as an independent power beside Babylon. The Syrian court was finished as a rival realm.",
     },
     secondary: {
-      cause: 'Zimri-Lim had been Hammurabi’s ally and king of Mari, a city in Syria, before the year 1761 BCE turned them into enemies. One account says the break came quickly, after Hammurabi’s ambitions in country under Mari’s influence. The other still calls Mari an Amorite kingdom in Syria and then has Hammurabi strike the city in 1761 BCE. The cause they share is that rupture with a former ally.',
-      what: 'Hammurabi took Mari and destroyed it. One account says the city was captured and then destroyed between 1761 BC and 1759 BC. The other says he struck in 1761 BCE and destroyed the city rather than merely occupying it, and it also spreads a later destruction across about 1760 to 1757 BCE. Those end-dates are not the same, so none is chosen. Both print 1761 BCE for the capture and the ruin of Mari.',
-      consequence: 'The kingdom of Mari did not survive the blow. One account says the city’s archives stop with the destruction, and that the rest of Hammurabi’s wars are poorly recorded after that. The other moves on to the north and west once the south was already in his hands. A single closing year for the demolition is not printed alike. What remains is a captured and destroyed Mari, and the end of Zimri-Lim’s city.',
+      cause: "The split came quickly. Babylon wanted a free hand in the Jebel Sinjar, country under Mari’s influence. Zimri-Lim withheld help against Eshnunna and seemed to lean towards that adversary instead.",
+      what: "The march itself is poorly documented. The result is not: Mari was taken in 1761 and then wrecked, with a window for the demolition running on to 1759. Diplomatic letters from earlier years were left in the ruins, and those tablets later taught historians how Babylon had risen.",
+      consequence: "Malgium suffered a similar fate in the same seasons. From the Syrian capital the victor could press towards Ashur and Assyria. A king who had been a partner was gone from the record in the year of the capture.",
     },
     university: {
-      cause: 'Mari, in Syria, was ruled by Zimri-Lim, and for a time he stood with Hammurabi. A Babylonian narrative says the friendship failed fast, once Hammurabi pressed into districts under Mari’s sway, and that the former ally then became the object of a sudden war. A history of the king still describes Mari as an Amorite state in Syria, friendly with Babylon, before the same king attacked it in 1761 BCE. The district quarrel is not in both. The cause is the decision to make war on that allied city.',
-      what: 'The city was seized and wrecked. The narrative places capture and destruction together in the span from 1761 BC to 1759 BC, and it says the course of the fighting itself was not written down. The history says the strike of 1761 BCE ruined Mari instead of leaving it as a conquered city still standing, and a chronological list beside that history stretches the demolition from about 1760 to about 1757 BCE. Because those closing years disagree, the account does not adopt one of them. The deed they both record is the taking and destruction of Mari, with 1761 BCE printed for the blow.',
-      consequence: 'Zimri-Lim’s capital ceased to be an independent power. The narrative links the ruin to the end of the letters kept at Mari, after which Babylon’s remaining campaigns are hard to follow. The history turns from the destroyed city toward Hammurabi’s further reach once southern Mesopotamia was already subdued. Neither the lost letters nor that northward turn is required for the result. The result is the fall of Mari and the disappearance of the kingdom Zimri-Lim had ruled.',
+      cause: "Alliance politics in the Old Babylonian north were personal and reversible. Mari had been a partner whose archive, recovered because Babylon’s men did not carry every tablet away, documents the rise more richly than Babylon’s own year-names. The Sinjar dispute shows the break as a contest over a client landscape, not a sudden moral betrayal.",
+      what: "Chronology of the sack is layered. Capture sits in 1761. Destruction is then stretched between 1761 and 1759, or, in a slightly lower pairing, from about 1760 to about 1757. Those intervals can describe a seizure followed by a deliberate slighting of the walls, rather than one afternoon of fire. The people, on one report, were spared even while the city was not.",
+      consequence: "Zimri-Lim vanishes for reasons unknown; a death in the fighting is only a guess. Scholars still ask why this metropolis was levelled when other prizes were kept. One suggestion is that Babylon would not tolerate a peer with equal fame. Eshnunna, taken in the same wave of wars, shows the policy was regional, not a private feud with a single prince.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Hammurabi', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/hammurabi/', publisher: 'World History Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Hammurabi",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2020/https://www.worldhistory.org/hammurabi/",
+      publisher: "World History Encyclopedia",
+    },
   ],
+  story: {
+    cause: "In 1761 Hammurabi spun against old friend Zimri-Lim. That man led Mari up in Syria.",
+    what: "Hammurabi seized Mari and wrecked the town. Writers set the strike in 1761.",
+    consequence: "Mari lay smashed. Zimri-Lim’s town ceased standing as a free realm next to Babylon.",
+  },
 };
 
 export const mursiliBabylon: EraEvent = {
@@ -77,29 +99,40 @@ export const mursiliBabylon: EraEvent = {
   fronts: ['anatolia_and_levant', 'asia'],
   countries: ['Hittites', 'Babylon'],
   figures: ['mursili_i'],
-  note: 'One account says he invaded Aleppo, the capital of Yamhad, and around 1595 BC sacked Babylon in the heart of Mesopotamia. The other says he destroyed Aleppo and afterwards destroyed Babylon, and it dates the sack to 1595 BCE, ending Amorite rule. One writes Mursili and the other Mursilli and Mursilis. The year 1595 BCE and the order Aleppo then Babylon are the shared core. A distance for the march appears in only one account.',
+  note: "World History Encyclopedia, quoting Marc Van de Mieroop, records the destructions of Aleppo and of Babylon without occupation, and dates the sack by Mursili I to 1595 BCE, ending Amorite rule. The Wikipedia life adds a march of some 2,000 km, a middle chronology of about 1620–1590 BC against a short chronology of about 1556–1526 BC, and William Broad’s suggestion that the Minoan eruption sent the king in search of grain. The royal name is spelled Mursili, Mursilis, and Mursilli.",
   mapNote: 'The campaign reached Aleppo first, and Babylon, the city in Mesopotamia, was sacked on the march that followed.',
   levels: {
     primary: {
-      cause: 'Mursili I, a Hittite king, carried the war first to Aleppo and then on toward Babylon.',
-      what: 'He attacked Aleppo. Around 1595 BCE he sacked Babylon, the city in Mesopotamia.',
-      consequence: 'Babylon was sacked after the campaign reached Aleppo, and Amorite rule in the city ended.',
+      cause: "Youthful Mursili of Hatti resumed his grandsire Hattusili’s unfinished struggle against the Syrian realm of Yamhad and its walled capital.",
+      what: "Warriors seized Aleppo, then a long southeast road brought them into Mesopotamia, where about 1595 BC they plundered Babylon.",
+      consequence: "Amorite power in that city collapsed with the plunder, yet the raiders withdrew and left no government behind.",
     },
     secondary: {
-      cause: 'Mursili I was the Hittite king who took the war to Aleppo before he marched on Babylon. One account calls Aleppo the capital of Yamhad and says an earlier Hittite king had failed to take it. The other quotes an edict: he went to Aleppo, destroyed it, and only afterwards went to Babylon. The cause they share is that order, Aleppo and then the Mesopotamian city.',
-      what: 'The campaign reached Aleppo, and Babylon was sacked. One account dates the sack to around 1595 BC and speaks of a very long march. The other dates it to 1595 BCE and says Mursilli I, another spelling of the same king, ended Amorite rule by the raid. The length of the road is not in both, so it is left out. Both describe the war at Aleppo, and the sack of Babylon in 1595 BCE.',
-      consequence: 'The raid did not leave a Hittite kingdom seated in Babylon. One account says the city was too far from the Hittite centre for a lasting occupation, and that the raid ended the Amorite dynasty. The other says the destruction was for loot, not for adding the land, and that Amorite rule ended. A story about grain and a volcanic cloud appears in a single account. The shared result is the sack of 1595 BCE and the close of Amorite rule.',
+      cause: "Accession came during childhood. Once adulthood arrived he reopened the northern campaigns that the previous monarch had failed to finish, since Yamhad’s chief city had escaped earlier Hittite arms and still defied Hattusa.",
+      what: "Columns overran the kingdom and entered Aleppo. Afterwards an extraordinary march covered a huge distance down into lower Mesopotamia, and around 1595 BC troops looted Babylon while Samsu-ditana headed the last Amorite line.",
+      consequence: "Hammurabi’s dynasty was finished by the blow, and Kassite rulers soon held the south. No garrison remained, for the prize sat too far from the Anatolian homeland to become a lasting province.",
     },
     university: {
-      cause: 'The Hittite king known as Mursili I, and in another telling as Mursilli, opened a campaign whose first city was Aleppo. A royal biography calls Aleppo the capital of Yamhad and says it had escaped his predecessor, then sends the army on toward Mesopotamia. An edict preserved in a history of the Hittites has him destroy Aleppo, carry off people and goods, and only then go to Babylon. The predecessor and the captives are not in both. The cause is the decision to take the war to Aleppo and to continue from there to Babylon.',
-      what: 'The war reached Aleppo, and Babylon was sacked in 1595 BCE. The biography says the sack fell around that year, after a march into the heart of Mesopotamia, and it offers a motive about harvests darkened by a distant eruption. The history prints 1595 BCE for the sack by Mursilli I and quotes the edict in which Babylon is destroyed after Aleppo, with deportees taken back to Hattusa. The eruption, the length of the march, and the deportees are one-sided. The action both describe is the attack on Aleppo, and the sack of Babylon in that year.',
-      consequence: 'Amorite rule at Babylon ended with the sack, and the Hittites did not stay to govern the city. The biography argues that the raid could not have been meant as permanent rule, because Babylon lay too far from Anatolia, and that the Amorite line of Hammurabi was finished by it. The history says the king sought plunder rather than new provinces, and that the sack opened a dark age in Babylonia. Distance, the dynasty’s name, and the dark age are not all shared. What both leave standing is a sack in 1595 BCE that ended Amorite rule, after the army had already gone to Aleppo.',
+      cause: "Regnal arithmetic still hesitates. A middle chronology, the scheme most widely followed, sets this king near 1620 to 1590 BC, whereas a short chronology compresses him near 1556 to 1526. Genealogies make him a grandson, with sister Harapsili and queen Kali named beside him. The Edict of Telepinu, a later constitutional proclamation, remembers sons, brothers, in-laws, kinsmen, and soldiers acting as one while enemy territory was forced outward until its limits touched the sea. Those boasts are political memory, not a diary of marches.",
+      what: "Marc Van de Mieroop judges the surviving notices laconic: two extremely important acts, the destructions of Aleppo and of Babylon, and explicitly no occupation afterwards. Unlike the grandfather’s pattern of annexation, these blows look like raids gathered for booty. A figure of two thousand kilometres is sometimes given for the southeastern lunge. Timeline entries place the Babylonian disaster in 1595 BCE and call the aftermath a dark age. Orthography drifts among Mursili, Mursilis, and Mursilli.",
+      consequence: "Motive remains opaque. William Broad has proposed that ash-clouds from the Minoan eruption shrank harvests, so the attacker sought grain. Another hypothesis imagines a pact, or at least an attempt to curry favour, with Kassites waiting to inherit Hammurabi’s realm, because sovereignty over a city so remote from Anatolia could not have been the operational aim. A third reading is personal emulation, a wish to surpass the predecessor’s fame. Whatever the intent, Amorite rule in Babylon ended, and Hittite administration did not replace it.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Mursili_I', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/hittite/', publisher: 'World History Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Mursili_I",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2020/https://www.worldhistory.org/hittite/",
+      publisher: "World History Encyclopedia",
+    },
   ],
+  story: {
+    cause: "A fierce warrior left home to smash two far cities.",
+    what: "He burned tall houses after crushing the nearer town.",
+    consequence: "Old chiefs there lost their power. Smoke rose over broken walls.",
+  },
 };
 
 export const kadesh1274: EraEvent = {
@@ -111,29 +144,40 @@ export const kadesh1274: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Egypt', 'Hittites'],
   figures: ['ramesses_ii', 'muwatalli_ii'],
-  note: 'One account dates the battle to May 1274 BCE, places it on the Orontes near Kadesh along the Lebanon–Syria border, and calls the outcome a stalemate. The other dates it to 1274 BCE, calls Kadesh a city in Syria, and calls the battle a draw, while recording that each king claimed victory. Another account prints 1275 BCE, so that year is not used. The year kept is 1274 BCE, which the first two accounts both print. The month is not in both.',
+  note: "The year 1274 BC is shared. May, the Orontes, the Lebanon–Syria border, and the names Muwatalli II, Hattusili III, and Talmi-Sarruma belong to the battle dossier. Trevor Bryce reads an Egyptian tactical success and a Hittite strategic success, because Amurru and Qadesh were not retaken, and the outcome is also called inconclusive. The muster at Per-Ramesses, Horemheb’s policy from 1320 BC, and Seti’s failure to hold the city frame the campaign. Modern troop figures are not repeated as established strengths.",
   mapNote: 'Kadesh is the Syrian city on the Orontes where Ramesses II and Muwatalli II fought in 1274 BCE.',
   levels: {
     primary: {
-      cause: 'In 1274 BCE Ramesses II of Egypt marched to Kadesh, in Syria, against the Hittite king Muwatalli II.',
-      what: 'The armies fought beside the Orontes, near the city of Kadesh. Neither king is given a clear victory.',
-      consequence: 'The fight ended without a clear victory for Ramesses II or for Muwatalli II.',
+      cause: "In 1274 BC the pharaoh Ramesses II set out to push the Hittites off the Syrian city of Kadesh and to break their field army.",
+      what: "The two hosts met beside the Orontes, near Kadesh, with Muwatalli II leading the Hittite side.",
+      consequence: "Egyptian monuments made the day a famous victory, yet Amurru and Kadesh stayed out of the pharaoh’s hands.",
     },
     secondary: {
-      cause: 'Ramesses II brought an Egyptian army against Muwatalli II, king of the Hittites, at Kadesh in Syria in 1274 BCE. One account says he had invaded the neighbouring land of Amurru the year before, and that the battle fell in May of his fifth year. The other says he left his own city to drive the Hittites from Kadesh, which Muwatalli had fortified. The May day and the earlier invasion are not in both. The cause they share is the march on that Syrian city in 1274 BCE.',
-      what: 'The battle was fought by the Orontes, near Kadesh. One account says Ramesses was ambushed, cut his way out, and drove the Hittites off, yet still calls the outcome a stalemate. The other says he claimed a great victory, while Muwatalli claimed a Hittite victory, and that the battle is now considered a draw. He also failed, in that second account, to capture the city. The charge and the failed capture are not both stated. Both describe a fight at Kadesh in 1274 BCE with no clear victor.',
-      consequence: 'Neither Ramesses nor Muwatalli carried off an uncontested success. One account stops at the stalemate beside the river. The other says the draw taught both kings that neither could gain much by fighting on, and it follows them toward a later peace. That treaty, and any count of chariots, is not the result kept here. The result they share is an unfinished victory at Kadesh on the Orontes in 1274 BCE.',
+      cause: "Horemheb, pharaoh from 1320 BC, had stiffened policy against Hittite incursions and secured the borders without a conclusive end. Seti I, about 1290 to 1279 BC, took Palestine and Kadesh, then made no provision for holding the city. Ramesses II, whose reign runs from 1279 to 1213 BC, still faced a Hittite army lodged on that river town.",
+      what: "He mustered at Per-Ramesses and marched to drive the enemy from Kadesh and to shatter their strength. Fighting is placed in May 1274 BC on the Orontes, near Kadesh along the Lebanon–Syria border. Muwatalli II commanded the Hittite host, and Hattusili III and Talmi-Sarruma of Aleppo are named beside him.",
+      consequence: "Temple texts and a papyrus telling turned the collision into a legendary personal triumph. Trevor Bryce reads the close more coldly: the pharaoh finished with the upper hand and saved his army from destruction, but he did not recover Amurru or Qadesh, so the disputed ground remained Hittite. The practical verdict is inconclusive.",
     },
     university: {
-      cause: 'The campaign of 1274 BCE brought Ramesses II, ruler of Egypt, to the Syrian city of Kadesh, where Muwatalli II commanded the Hittites. A battle narrative sets the ground on the Orontes, upstream of a lake and along the modern border of Lebanon and Syria, and it dates the day to May in the fifth year of the pharaoh, while noting that another reckoning would shift the year by about two decades. A second narrative has him assemble the army in order to push the Hittites off a city Muwatalli had strengthened, and it gives the year as 1274 BCE without a month. The lake, the border line, and the May date are therefore omitted. The cause is his attack on Kadesh in the year both narratives print.',
-      what: 'Fighting took place beside the Orontes at Kadesh, and it did not end as a clear triumph for either king. The battle narrative has Ramesses surrounded, then leading a charge that drove the defenders away, and it names the result a stalemate. The other narrative records his own claim of a glorious victory, a Hittite claim of the opposite, and the modern judgement that the day was a draw, adding that he never took the city he had come to secure. Tactical details, drowned soldiers, and the missed capture appear on one side only. What both recount is the battle of 1274 BCE at that city, without a victor both will grant.',
-      consequence: 'The field at Kadesh did not settle the war in favour of Egypt or of the Hittites. The battle narrative leaves the engagement as a stalemate after the Hittite force was driven from the immediate fight. The second narrative treats the draw as the moment when further battle looked unprofitable, and it carries the story on to a written peace between the two powers. The peace, a chariot total, and the question of who held the walls the next morning are not common to both. The consequence they share is a battle at Kadesh in 1274 BCE that neither king won outright.',
+      cause: "The town mattered because it stood on the trade roads and because earlier rulers had never converted a raid into a permanent occupation. From 1320 BC a harder northern policy secured frontiers and still left Hittite pressure unresolved. The preceding reign took Palestine and the river city, then, content with that win, arranged nothing for a garrison. A young king of the Nineteenth Dynasty, on the throne across sixty-seven years from 1279 to 1213 BC, inherited the gap. By 1274 BC the campaign was a deliberate attempt to expel a Hittite royal army and to break it in the field, not a border skirmish.",
+      what: "Columns formed at the House of Ramesses in the delta and moved toward Syria. The dated clash is May of that year. Place is given as the Orontes near the city, on what is now the Lebanon–Syria border. Hittite command is listed as Muwatalli II, with Hattusili III and Talmi-Sarruma of Aleppo. The documentation is extraordinary for the ancient Near East, and almost all of it was cut or copied for the pharaoh: wall reliefs plus a narrative that survives on papyrus. That imbalance is the first fact any reconstruction has to carry.",
+      consequence: "Bryce’s distinction between the fighting and the map is the reading that disciplines the boast. Preventing the destruction of the Egyptian force is a tactical success. Failing to retake Amurru and Qadesh, the actual objects of the quarrel, is a strategic failure, and it leaves Hittite control of the contested territory intact. Each court could claim the day. Modern judgement calls the result a draw in practical terms, which is why the year can be legendary in Egyptian sculpture and still unsettled as a verdict. The month belongs to the fuller dating. The year itself is 1274 BC.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kadesh', publisher: 'Wikipedia' },
-    { url: 'https://www.worldhistory.org/article/78/the-battle-of-kadesh--the-first-peace-treaty/', publisher: 'World History Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.worldhistory.org/article/78/the-battle-of-kadesh--the-first-peace-treaty/",
+      publisher: "World History Encyclopedia",
+    },
   ],
+  story: {
+    cause: "Two great rulers brought huge hosts to a Syrian river town.",
+    what: "They clashed by the water. Nobody earned a plain win.",
+    consequence: "No ruler could boast a plain win when the dust settled.",
+  },
 };
 
 export const hammurabi: EraFigure = {
@@ -254,29 +298,40 @@ export const thutmoseMitanni: EraEvent = {
   fronts: ['anatolia_and_levant', 'asia'],
   countries: ['Egypt', 'Mitanni'],
   figures: ['thutmose_iii'],
-  note: 'One account places the eighth campaign in year 33 of the reign and spells the surprise crossing with boats hauled from Byblos. The other describes oxcarts for the crossing and counts prisoners taken on the eastern bank, but gives no regnal year. Both set his reign from 1479 BCE. The year kept here is 1479 BCE, the opening year both print. The year of the crossing is not shared.',
+  note: "Encyclopaedia Britannica places the attack on Mitanni in the 33rd year, with pontoon boats carried across Syria on oxcarts, and dates the reign 1479–1426 BC. Wikipedia’s low chronology gives 28 April 1479 to 11 March 1425 BC, fifty-four years, and a coregency with Hatshepsut until year 22. The event year used here is 1479 BC, the shared opening of the reign, because a single calendar year for the crossing is not printed in both.",
   mapNote: 'Carchemish lies on the Euphrates, where Thutmose III crossed to strike Mitanni.',
   levels: {
     primary: {
-      cause: 'Thutmose III, king of Egypt, turned on Mitanni after he had taken Syrian cities.',
-      what: 'He crossed the Euphrates and surprised the Mitannian king. The blow fell near Carchemish.',
-      consequence: 'Egypt had reached Mitanni by the river. The northern power was not yet destroyed, but it had been struck at home.',
+      cause: "Syrian towns were already in Egyptian hands when Thutmose III turned upon Mitanni, the rival power beyond the Euphrates.",
+      what: "Boats for a bridge were dragged overland on carts, and the host crossed into the country of that northern kingdom.",
+      consequence: "The raid struck Mitanni on its own bank. Egypt had reached the rival at home, though the kingdom was not destroyed.",
     },
     secondary: {
-      cause: 'Thutmose III ruled Egypt after Syrian towns had fallen to his arms. One account puts his eighth campaign in year 33 of the reign, with Mitanni as the target beyond the Euphrates. The other says he made his most audacious move against the kingdom of Mitanni after Mitanni had grown stronger again. Year 33 is told in only one account, so no year of the crossing is stated. The cause they share is the decision to attack Mitanni across the Euphrates.',
-      what: 'The army crossed the Euphrates and caught the Mitannian king unprepared. One account has boats carried overland from Byblos past Aleppo and Carchemish. The other describes carts for the crossing and a fight that left the king in precipitate flight and his harem and soldiers taken. The river, the surprise, and the flight are the shared course. The exact length of the haul by land is not in both.',
-      consequence: 'Mitanni survived the raid but had been humiliated. One account adds that Thutmose went freely among its cities after the crossing. The other says the Mitannian king later raised a large army and that the Egyptians may have fought to a stalemate near Aleppo. Those later rounds are left aside. What both leave standing is an Egyptian crossing of the Euphrates and a surprise blow against Mitanni.',
+      cause: "Subsequent seasons turned Phoenician harbours into supply bases and captured Kadesh together with other strongholds in the Bekaa valley. Mitanni had grown more formidable since an earlier pharaoh had caught its troops unprepared, so the direct blow waited.",
+      what: "Regnal year 33 brought the audacious stroke. Pontoons travelled on oxcarts across the Levant, and engineers used them to span the river once the column arrived. Oxen, not a fleet already on the water, hauled the bridging gear inland to the bank.",
+      consequence: "Submission and captives on the far shore advertised the feat. A monarchy opening in 1479 BC and closing in 1426 BC thus included a strike into Mesopotamia, not merely a string of Levantine sieges.",
     },
     university: {
-      cause: 'Thutmose III opened a campaign aimed at Mitanni once Syria lay under Egyptian pressure. A royal biography names year 33 and treats Mitanni, a Hurrian kingdom with an Indo-Aryan elite, as the obvious target once Syrian cities had fallen, with the Euphrates still to be crossed. A life of the king calls the strike his most audacious move and says Mitanni had revived since Thutmose I had once surprised its army. The year of the crossing is not shared, because only the biography prints a regnal year. The cause in common is the march on Mitanni and the decision to cross the great river.',
-      what: 'The Egyptians crossed the Euphrates and fell on Mitanni before its king could ready a defence. The biography says boats built at Byblos were hauled overland and that the Mitannian king was taken entirely by surprise after the crossing. The royal life has oxcarts carry the craft to the river and records precipitate flight, the capture of women of the court, and hundreds of soldiers taken on the eastern bank. Details of the haul and of the prisoners differ in fullness, yet both name the river, the surprise, and a Mitannian king who did not hold the field. The action they describe together is the Euphrates crossing and the raid into Mitanni.',
-      consequence: 'The raid did not end Mitanni, but it showed that Egypt could strike north of the river. The biography follows Thutmose freely through Mitannian cities after the crossing. The royal life moves on to a later stand near Aleppo in the king’s thirty-fifth year, which only that life dates. Because that later year is not shared, it is not stated. What remains is a proven crossing at the Euphrates and a surprise attack on the Mitannian king, without a shared calendar year for the day.',
+      cause: "The biographical notice calls him the greatest ruler of ancient Egypt and credits a career that conquered Syria, crossed the river to defeat the Mitannians, and ran south along the Nile to Napata. Less fully described annals cover the harbour bases and the Bekaa towns. The Mitannian kingdom had recovered strength since Thutmose I had taken its army by surprise, which is why the grandson’s generation treated a second river crossing as unfinished business rather than a parade.",
+      what: "Logistics were the innovation. Pontoon boats moved on oxcarts through Syria specifically so the Euphrates could be crossed in the thirty-third year. Low-chronology regnal dating starts on 28 April 1479 BC and ends on 11 March 1425 BC, fifty-four years, with Hatshepsut named as coregent until year 22. The same life is also closed at 1426 BC. Year 33 therefore falls late, after the co-regency, when sole command and accumulated Levantine bases made the crossing practical.",
+      consequence: "The operation did not annex Mitanni. It demonstrated that an Egyptian field force could appear on the eastern bank and injure a great power in its own territory. Later Assyrian and Hittite politics would rearrange that same arena. Within Egyptian memory the reign remained the zenith, father Thutmose II and mother Iset behind the king, Amenhotep II waiting as heir, and the Karnak annals preserving the bolder season more clearly than the quieter ones.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Thutmose_III', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Thutmose-III', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Thutmose_III",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2020/https://www.britannica.com/biography/Thutmose-III",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "After grabbing riverside towns, he hunted a rival land.",
+    what: "Boats and men slipped across the water and startled a ruler.",
+    consequence: "The far land shook. Its people still lived afterwards.",
+  },
 };
 
 export const kadeshTreaty1258: EraEvent = {
@@ -288,29 +343,40 @@ export const kadeshTreaty1258: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Egypt', 'Hittites'],
   figures: ['ramesses_ii', 'hattusili_iii'],
-  note: 'Both accounts date the treaty to 1258 BCE. One places it in the twenty-first year of Ramesses II’s reign. The other calls it the Treaty of Kadesh and treats it as the earliest international peace treaty known. Informal peace before the formal pact is told in only one narrative.',
+  note: "World History Encyclopedia dates the Treaty of Kadesh to 1258 BC and calls it the world’s first peace treaty. The copy in the Istanbul Archaeology Museum is described as the earliest recorded written international agreement. Hattusili III is named with Ramesses II on the treaty. Muwatalli II is dated 1295 to 1272 BC, so the compact falls after him. The fifth-year march from Per-Ramesses is the war the later text closed. Clause-by-clause terms are not in these summaries.",
   mapNote: 'Kadesh is the Syrian city whose stalemate in 1274 BCE led to this peace in 1258 BCE.',
   levels: {
     primary: {
-      cause: 'Ramesses II of Egypt and Hattusili III of the Hittites ended fifteen years of tension after the battle at Kadesh.',
-      what: 'They signed a peace treaty in 1258 BCE. Each king pledged not to attack the other’s country.',
-      consequence: 'The treaty closed the border wars that had followed Kadesh. Egypt and the Hittites kept peace with one another.',
+      cause: "The clash at Kadesh had not ended the long quarrel between Egypt and the Hittite kingdom over Syria.",
+      what: "Ramesses II and the Hittite crown made a written peace, the Treaty of Kadesh, in 1258 BC.",
+      consequence: "The pact is remembered as the earliest international peace treaty that still survives in writing.",
     },
     secondary: {
-      cause: 'The battle at Kadesh in 1274 BCE had left Egypt and the Hittites without a clear victor. One account says Ramesses later made an informal peace while fighting on. The other follows Hattusili III, who took the Hittite throne after Muwatalli II and chose negotiation. The informal peace is told on one side only. The cause they share is the wish to stop the wars that continued after Kadesh.',
-      what: 'A formal treaty was signed in 1258 BCE. One account dates it to the twenty-first year of Ramesses II’s reign. The other calls it the Treaty of Kadesh of 1258 BCE and treats it as the earliest international peace treaty known. Both name Ramesses and Hattusili. The text pledged mutual non-aggression. The shared act is the treaty of 1258 BCE after years of hostility.',
-      consequence: 'Borderland fighting between Egypt and the Hittites ended for a generation. One account says the treaty was inscribed and calls it the earliest international peace treaty known to historians. The other says peaceful relations let both empires face other threats. Intermarriage between the courts is told in one account only and is left out. The result they share is a lasting peace in 1258 BCE between the two bronze powers.',
+      cause: "Ramesses II, ruling from 1279 to 1213 BC, had marched in his fifth year from Per-Ramesses toward Syria to secure Kadesh. Muwatalli II, placed between 1295 and 1272 BC, had fortified that city after regular incursions and turned a nuisance into a standing threat. The fighting of 1274 BC became the pharaoh’s legendary victory tale, yet it left a diplomatic residue.",
+      what: "In 1258 BC the two powers formalised peace. The text is the Egyptian–Hittite treaty, and a copy is displayed at the Istanbul Archaeology Museum. It is called the earliest recorded example of a written international agreement, and the Treaty of Kadesh is given the distinction of the world’s first peace treaty. The Hittite signatory named for the instrument is Hattusili III.",
+      consequence: "Border seasons that had followed the chariot battle gave way to a documented end of hostilities. Ramesses could still cover Egypt with temples celebrating conquest, but the relationship with Hatti now rested on a pact rather than on another summer’s raid. The Syrian quarrel had a written close.",
     },
     university: {
-      cause: 'After the stalemate at Kadesh in 1274 BCE, neither Egypt under Ramesses II nor the Hittites under a new king, Hattusili III, could safely press the war. A battle narrative speaks of an informal peace while Egyptian troops were still campaigning in Syria, and of a later formal pact with Hattusili. A history of the age treats Hattusili’s accession after Muwatalli as the turning point toward negotiation. The informal peace is not named in both. The cause they share is the decision to end the hostilities that had followed Kadesh.',
-      what: 'The kings fixed their quarrel in writing in 1258 BCE. The battle narrative dates the document to the twenty-first year of Ramesses II’s reign and says it concluded borderland conflicts. The longer history of Kadesh calls the agreement the Treaty of Kadesh of 1258 BCE and awards it pride of place as the world’s first peace treaty, quoting the mutual promise of Ramesses and Hattusili not to attack one another’s lands. Bronze spellings of the Hittite king differ, yet both name him beside Ramesses. The deed they record together is that treaty in 1258 BCE.',
-      consequence: 'Egypt and the Hittite Empire kept peace with one another for decades. The battle narrative treats the clay and silver versions as an early international agreement. The history of Kadesh says the two powers then faced other enemies, including peoples north of the Hittite homeland. Royal marriages sealed in the treaty are described on one page only, so they are not stated as common fact. What both leave standing is the end of Egyptian–Hittite war in 1258 BCE through a written peace after Kadesh.',
+      cause: "The road from clash to compact runs through the fifth year, when a young pharaoh left the delta residence called the House of Ramesses and aimed at a city he regarded as a prize on the trade routes. The Hittite opponent of that campaign is dated between 1295 and 1272 BC and had already fortified the place. Egyptian literature then froze 1274 BC as a personal triumph. Diplomacy belonged to a later Hittite reign. Hattusili III, who appears among commanders in the battle lists, is the king named on the peace instrument, which places the settlement after Muwatalli’s death rather than on the evening of the fight.",
+      what: "The instrument of 1258 BC carries the name Treaty of Kadesh and is singled out as the first peace treaty in the world. Under the broader label of an Egyptian–Hittite peace, a copy in Istanbul is regarded as the earliest recorded written international agreement. Summaries celebrate survival and priority. They do not rehearse extradition clauses, frontier pillars, or mutual defence article by article. The document’s claim on historians is that it was written, reciprocal, and kept, a generation after the chariots met.",
+      consequence: "Once that text existed, the river battle ceased to be only a story carved for a pharaoh who reigned sixty-seven years and built in almost every major sanctuary. Beside the victory sculpture stands a diplomatic fact associated with Hattusili III. Calling the pact the first of its kind is a judgement about the archive of treaties that physically remain, not a survey of every spoken truce that may have gone before it. The year attached to the judgement is 1258 BC. Informal understandings before the formal tablet are not part of this dossier.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kadesh', publisher: 'Wikipedia' },
-    { url: 'https://www.worldhistory.org/article/78/the-battle-of-kadesh--the-first-peace-treaty/', publisher: 'World History Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.worldhistory.org/article/78/the-battle-of-kadesh--the-first-peace-treaty/",
+      publisher: "World History Encyclopedia",
+    },
   ],
+  story: {
+    cause: "Long worry came after a huge clash between two crowns.",
+    what: "They swore a friendly pact. Both promised not to strike a rival land.",
+    consequence: "Frontier fighting ceased. The two crowns stayed apart quietly.",
+  },
 };
 
 export const suppiluliumaWashukanni: EraEvent = {
@@ -322,29 +388,40 @@ export const suppiluliumaWashukanni: EraEvent = {
   fronts: ['anatolia_and_levant', 'asia'],
   countries: ['Hittites', 'Mitanni'],
   figures: ['suppiluliuma_i', 'tushratta'],
-  note: 'Both accounts name the sack of Washukanni, spelled Waššukanni on one page and Washukanni on the other, and say Tušratta fled. One places Suppiluliuma’s accession about 1350 BCE; the other about 1344 BCE. Neither prints one shared year for the sack. The year kept here is 1344 BCE, the accession date one account prints. The day of the sack is not shared.',
+  note: "King-lists open the reign near 1350 BC and close it near 1322 BC. World History Encyclopedia dates Suppiluliumas I from 1344 to 1322 BC and in those years records the sack of the Mitanni capital Washukanni and Artatama II as vassal. The Hittite narrative stresses victories over Mittani, viceroys at Aleppo and Carchemish, and a treaty with Shattiwaza. Kummaha is only probably Kemah. No day of the sack is preserved.",
   mapNote: 'Washukanni was the Mitanni capital Suppiluliuma I sacked, though its mound is not fixed on the modern map.',
   levels: {
     primary: {
-      cause: 'Suppiluliuma I, king of the Hittites, made war on Mitanni in Syria and Mesopotamia.',
-      what: 'He captured and plundered Washukanni, the Mitanni capital. Tušratta fled rather than hold the city.',
-      consequence: 'Mitanni’s capital fell to the Hittites. The kingdom no longer stood as the power it had been.',
+      cause: "Outside attacks had weakened Hatti, and a strong Mesopotamian kingdom still stood in the way of any lasting hold on Syria.",
+      what: "Šuppiluliuma I defeated that rival, plundered its chief city, and put a dependent ruler over whatever was left.",
+      consequence: "The beaten realm survived only by obedience to the Hittite crown, and royal sons governed great Syrian cities in his name.",
     },
     secondary: {
-      cause: 'Mitanni had been a rival to the Hittites in northern Syria. One account says Suppiluliuma prepared for years, then opened the Great Syrian War. The other places his reign at about 1344 BCE and treats him as the king who broke Mitanni’s strength. Reign dates differ slightly between the pages, so no opening year is stated in the account of the cause. The cause they share is Hittite war on Mitanni.',
-      what: 'Washukanni was taken and plundered. One account spells the city Waššukanni and says Tušratta fled. The other says Suppiluliumas I sacked the Mitanni capital Washukanni and installed a new king in the ruins. The installed prince is named in only one account. Both describe the fall of the capital and the flight of Tušratta. No shared year for the sack is printed, so the day is not dated.',
-      consequence: 'Mitanni passed under Hittite control. One account follows with a treaty installing Šattiwaza. The other moves on to later wars in the region. The treaty details are not in both. What remains is a sacked capital, a fugitive Mitannian king, and Hittite mastery of what had been Mitanni’s heart.',
+      cause: "Before the crown passed to him, Šuppiluliuma had already reclaimed districts lost to foreign raids. Beside Tudhaliya III he met the Kaška under Piyapili and then Karanni, or Lanni, of Azzi-Hayasa, whose invasion threatened Samuha and failed at Kummaha, probably Kemah. With the court back in Hattusa, Mittani remained the Upper Mesopotamian power blocking Syria.",
+      what: "Victories over Mittani carried Hittite authority across a crowd of petty kingdoms in the Syrian north. The capital Washukanni was sacked, and Artatama II was installed as vassal king. Younger sons of the conqueror became viceroys at Aleppo and at Carchemish, tying those cities to the royal house.",
+      consequence: "The Mittanian rump functioned as a dependency rather than as an equal empire. Reconstructions mark Hittite territory at its greatest extent under this king around 1325 BC. He died about 1322 BC, and Arnuwanda II succeeded him.",
     },
     university: {
-      cause: 'The Hittite king Suppiluliuma I, whose accession one narrative places about 1350 BCE and another about 1344 BCE, chose to break Mitanni’s hold on Syria and northern Mesopotamia. A biography of the Hittites says he dominated the Middle East in the fourteenth century and opens his Syrian wars with the sack of Washukanni. A king-list article on Suppiluliuma has him capture and plunder the Mitannian capital after lengthy preparation. Because the accession years do not match, no opening year is adopted in the cause. The cause they share is deliberate Hittite war on Mitanni.',
-      what: 'The Mitanni capital fell. One page says he captured and plundered Waššukanni and that Tušratta fled to rally elsewhere. The other says King Suppiluliumas I sacked Washukanni and installed Artatama II in what remained of the kingdom. The second king’s name and the exact installation are one-sided. Spelling shifts between Waššukanni and Washukanni, yet both mean the same capital. No shared calendar year for the sack appears, so no year is stated for the fighting. The action they agree on is the Hittite sack of that capital and the flight of Tušratta.',
-      consequence: 'Mitanni ceased to be an independent great power. One account preserves a treaty between Suppiluliuma and a Hittite client king in the defeated land. The other sketches a Hittite empire at its peak under Suppiluliuma and his son, with Mitanni reduced. Those sequel treaties are not repeated in the same words. What both leave standing is a plundered Washukanni, a king in flight, and Hittite supremacy over Mitanni’s old domain, without a shared date for the day.',
+      cause: "Regnal arithmetic for this sovereign is a pair of ladders, not one fixed accession day. A longer king-list opens near 1350 BC and closes near 1322 BC. A compressed frame runs from 1344 BC to that same death and locates the fall of the Mitanni capital inside the shorter span. The military preface is firmer than the calendar. Court memory, including the narrative known as the Deeds, presents him as a general who protected and recovered land before he was crowned. Only after Azzi-Hayasa had been left a vassal, and the senior king could reside again at the capital, did a Syrian offensive become practical politics.",
+      what: "The Mesopotamian war is summarised as successive successes against Mittani, after which numerous minor principalities accepted Hittite overlordship. Dynastic appointment, not a temporary garrison, fixed that overlordship in two venerable cities. A diplomatic strand survives in excerpts of a treaty between the Hittite ruler and Shattiwaza of Mittani. Whether that instrument and the elevation of Artatama II describe a single submission or successive Mittanian settlements is a real crux. The plundered capital in the shorter chronology bears the name Washukanni.",
+      consequence: "Once the remnant kingdom had been reduced to client status, Syrian power rested on princely seats as much as on the vassal sitting in the old royal centre. Later lists pass the throne to a son, Arnuwanda. A map tradition draws a high-water line around 1325 BC, a few years before the shared death date. The argument worth having is therefore where to pin the sack inside a disputed accession, not whether Mittani ceased to meet Hatti as an equal.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Suppiluliuma_I', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/hittite/', publisher: 'World History Encyclopedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Suppiluliuma_I",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2020/https://www.worldhistory.org/hittite/",
+      publisher: "World History Encyclopedia",
+    },
   ],
+  story: {
+    cause: "A mountain chief marched against a rich rival realm.",
+    what: "His men grabbed the rival’s main town. Its leader ran away.",
+    consequence: "The rich realm lost its heart and never felt so mighty again.",
+  },
 };
 
 export const hattusiliIii: EraFigure = {
@@ -359,7 +436,10 @@ export const hattusiliIii: EraFigure = {
     secondary: 'Hattusili III ruled the Hittites and ended years of hostility with Egypt by signing the Treaty of Kadesh in 1258 BCE. One account says he took the throne after Muwatalli II. The other follows him as the king who chose peace over further battle. The life they share is that king and the treaty with Ramesses in 1258 BCE.',
     university: 'Hattusili III was the Hittite king who made peace with Ramesses II in 1258 BCE. A battle narrative names him as the new ruler who signed the formal treaty some fifteen years after the fight at Kadesh, in Ramesses’s twenty-first regnal year. A history of Kadesh treats his reign as the moment Egypt and the Hittites chose negotiation and calls the agreement the world’s first known peace treaty. Spellings of his name differ between Hittite and Egyptian copies, yet both accounts pair him with Ramesses at that date. The life is his kingship, the end of Egyptian–Hittite war, and the treaty of 1258 BCE.',
   },
-  sources: kadeshTreaty1258.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kadesh', publisher: 'Wikipedia' },
+    { url: 'https://www.worldhistory.org/article/78/the-battle-of-kadesh--the-first-peace-treaty/', publisher: 'World History Encyclopedia' },
+  ],
 };
 
 export const suppiluliumaI: EraFigure = {
@@ -374,7 +454,10 @@ export const suppiluliumaI: EraFigure = {
     secondary: 'Suppiluliuma I, spelled Suppiluliumas in one account, ruled the Hittites and made war on Mitanni. Both say he sacked Washukanni, the Mitanni capital, and that Tušratta fled. One adds a treaty with a client king afterward. The other opens a peak of Hittite power with that sack. The life they share is the king, the fallen capital, and the fugitive Mitannian ruler.',
     university: 'Suppiluliuma I is the Hittite king both narratives credit with the capture and plunder of Mitanni’s capital, called Waššukanni on one page and Washukanni on the other. A biography of the Hittites places his accession about 1344 BCE and treats the sack as the act that broke Mitanni’s independence. A king-list article on Suppiluliuma describes lengthy preparation, the Great Syrian War, and Tušratta’s flight when the city fell. Accession years and the name of the puppet king differ, so they are left in the note. The life is his war on Mitanni, the sack of Washukanni, and Tušratta’s flight, without a shared year for the day.',
   },
-  sources: suppiluliumaWashukanni.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Suppiluliuma_I', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/hittite/', publisher: 'World History Encyclopedia' },
+  ],
 };
 
 export const tushratta: EraFigure = {
@@ -389,7 +472,10 @@ export const tushratta: EraFigure = {
     secondary: 'Tušratta ruled Mitanni when the Hittites captured Washukanni. Both accounts say he fled when the city was plundered. One adds that he sought to rally elsewhere. The other mentions a puppet king installed by the Hittites without naming Tušratta’s fate beyond the flight. The life they share is the king who lost his capital and left the field.',
     university: 'Tušratta was the Mitannian king whom Suppiluliuma I drove from Washukanni when the Hittites captured and plundered the capital. One narrative spells the city Waššukanni and says he fled to rally support. Another says Suppiluliumas I sacked Washukanni and replaced Mitanni’s house with a client ruler. The client’s name is one-sided, and no calendar year for the sack is shared, so the day is not fixed. What both pages give him is kingship at the fall of Washukanni and flight when the Hittites took the city.',
   },
-  sources: suppiluliumaWashukanni.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Suppiluliuma_I', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/hittite/', publisher: 'World History Encyclopedia' },
+  ],
 };
 
 const thutmoseMitanniPlace: EraLine = {
@@ -401,7 +487,10 @@ const thutmoseMitanniPlace: EraLine = {
   mover: 'Egypt',
   summary: 'Thutmose III crossed the Euphrates near Carchemish and surprised the king of Mitanni.',
   waypoints: [{ name: 'Carchemish', lat: 36.8294712, lng: 38.0153987 }],
-  sources: thutmoseMitanni.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Thutmose_III', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Thutmose-III', publisher: 'Britannica' },
+  ],
 };
 
 const kadeshTreaty1258Place: EraLine = {
@@ -413,7 +502,10 @@ const kadeshTreaty1258Place: EraLine = {
   mover: 'Egypt',
   summary: 'In 1258 BCE Ramesses II and Hattusili III signed the Treaty of Kadesh, ending years of Egyptian–Hittite war.',
   waypoints: [{ name: 'Kadesh', lat: 34.5574662, lng: 36.5195675 }],
-  sources: kadeshTreaty1258.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kadesh', publisher: 'Wikipedia' },
+    { url: 'https://www.worldhistory.org/article/78/the-battle-of-kadesh--the-first-peace-treaty/', publisher: 'World History Encyclopedia' },
+  ],
 };
 
 const hammurabiLarsaPlace: EraLine = {
@@ -425,7 +517,10 @@ const hammurabiLarsaPlace: EraLine = {
   mover: 'Babylon',
   summary: 'In 1763 BCE Hammurabi of Babylon besieged Larsa, Rim-Sin’s last stronghold, and the city fell.',
   waypoints: [{ name: 'Larsa', lat: 31.2826492, lng: 45.8546285 }],
-  sources: hammurabiLarsa.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hammurabi', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Hammurabi', publisher: 'Britannica' },
+  ],
 };
 
 const hammurabiMariPlace: EraLine = {
@@ -437,7 +532,10 @@ const hammurabiMariPlace: EraLine = {
   mover: 'Babylon',
   summary: 'In 1761 BCE Hammurabi captured Mari in Syria and destroyed the city of his former ally Zimri-Lim.',
   waypoints: [{ name: 'Mari', lat: 34.5501345, lng: 40.8884266 }],
-  sources: hammurabiMari.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hammurabi', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/hammurabi/', publisher: 'World History Encyclopedia' },
+  ],
 };
 
 const mursiliBabylonMarch: EraLine = {
@@ -453,7 +551,10 @@ const mursiliBabylonMarch: EraLine = {
     { name: 'Aleppo', lat: 36.1992400, lng: 37.1637253 },
     { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
   ],
-  sources: mursiliBabylon.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Mursili_I', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/hittite/', publisher: 'World History Encyclopedia' },
+  ],
 };
 
 export const gazaMegiddoThutmose: EraLine = {
@@ -497,7 +598,10 @@ const perRamessesKadesh1274: EraLine = {
     { name: 'Per-Ramesses', lat: 30.8032835, lng: 31.8384171 },
     { name: 'Kadesh', lat: 34.5574662, lng: 36.5195675 },
   ],
-  sources: kadesh1274.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Kadesh', publisher: 'Wikipedia' },
+    { url: 'https://www.worldhistory.org/article/78/the-battle-of-kadesh--the-first-peace-treaty/', publisher: 'World History Encyclopedia' },
+  ],
 };
 
 export const israelStele1208: EraEvent = {
@@ -509,30 +613,40 @@ export const israelStele1208: EraEvent = {
   fronts: ['anatolia_and_levant', 'asia'],
   countries: ['Egypt', 'Canaan'],
   figures: [],
-  note: 'One account dates the war in Canaan to the king’s fifth year, printed 1208 BCE; the other places it only early in a reign begun about 1213 BCE and prints no year for it. The year is therefore one account’s convention, kept here with the shared reign 1213–1203 BCE as the anchor. The Libyan invasion of a later year belongs to another passage of the reign.',
+  note: "The reign runs from about 1213 to 1203 BC. The fifth year is given as 1208 BC, the date also placed on the stele. Ashkelon, Gezer, and Yenoam, with Karnak reliefs once ascribed to Ramesses II, are the Palestinian war. Israel, Asqaluna, and Yanoam are named on the granite text found by Flinders Petrie at Thebes in 1896 and kept in Cairo as JE 31408. Frank Yurco’s link between the hill-country relief and Israel is not accepted by every Egyptologist. The Libyan invasion is the inscription’s main subject and a separate campaign.",
   mapNote: 'Gezer, one of the Canaan towns named on the victory inscription, midway between Jerusalem and the coast, where the pharaoh’s troops claimed a rising put down.',
   levels: {
     primary: {
-      cause: 'Early in the reign of Merneptah, several towns in Palestine rose in revolt against Egyptian rule.',
-      what: 'His troops put down the rising at Ashkelon, Gezer, and Yenoam, and a great victory inscription celebrated the campaign as far as Israel.',
-      consequence: 'The stone carries the earliest known mention of Israel among the peoples the pharaoh claimed to have defeated.',
+      cause: "Early in Merneptah’s reign, Ashkelon, Gezer, and Yenoam rose against Egyptian rule in Palestine.",
+      what: "His troops put the revolt down, and a great granite inscription celebrated victories that reached as far as the name Israel.",
+      consequence: "The stone from Thebes records the pharaoh’s claim to have defeated those towns and the people called Israel.",
     },
     secondary: {
-      cause: 'Merneptah took the throne of Egypt about 1213 BCE, and early in his reign his troops had to suppress a revolt in Palestine by the cities of Ashkelon, Gezer, and Yenoam. One account dates this war in Canaan to his fifth year, printed as 1208 BCE; the other places it only early in a reign begun about 1213. The towns named as the towns that rose are the same in both tellings, and both keep the pharaoh’s claim that the fighting reached Israel.',
-      what: 'The stele itself, called the Israel Stele or the Victory Stele of Merneptah, is an inscription by the pharaoh who reigned from 1213 to 1203 BCE. Its closing lines recount the Canaan campaign and name Asqaluna, Gezer, Yanoam and Israel among the places he defeated and destroyed; the parallel account writes the same towns as Ashkelon, Gezer, and Yenoam. The year 1208 belongs to one account alone, so the shared story keeps the reign and the towns, and the date stands as about 1208 with that spread in view.',
-      consequence: 'The inscription carries the earliest-known reference to Israel, which Merneptah counted among the peoples that he defeated, and one modern site note still repeats it: Gezer is mentioned in the victory stele of Merneptah, dating from the end of the 13th century BCE. The Libyan invasion that followed in a later year belongs to another passage of the reign.',
+      cause: "Merneptah, thirteenth son of Ramesses II, was nearly sixty when he became king about 1213 BC. The reign is carried through to 1203 BC. Toward the end of his father’s long life, Egypt’s military readiness had decayed, so the new ruler inherited restless subjects in the Levant as well as a western danger that belongs to another campaign.",
+      what: "Soldiers suppressed the Palestinian rising at Ashkelon, Gezer, and Yenoam. Battle reliefs at Karnak, previously ascribed to Ramesses II, show the capture of cities, one of them labelled Ashkelon. The granite stele of the fifth year, 1208 BC, found by Flinders Petrie at Thebes in 1896, spends most of its lines on a Libyan victory and closes with a Canaanite claim: Asqaluna, Gezer, Yanoam, and Israel were defeated and destroyed.",
+      consequence: "Egypt could still punish a Levantine revolt. On the stone, Asqaluna, Gezer, and Yanoam are described as nascent states, while Israel lacks that same mark of a settled polity. Frank Yurco proposed that an unlabelled fight in open hilly country depicts Israel. Not every Egyptologist accepts the proposal. The stele itself is now in Cairo.",
     },
     university: {
-      cause: 'Scholars read the monument and the reign together from two directions. A full life of the king says his troops had to put down an uprising in Palestine at the start of his rule, naming the cities Ashkelon, Gezer, and Yenoam, while a separate article on the stone itself assigns the fighting in Canaan to year 5 of the reign, printed 1208 BCE. The biographical account gives no such year, anchoring events instead to an accession about 1213 and a death about 1203. What both fix in common are the same three towns and the pharaoh’s own claim of a stroke against a people called Israel.',
-      what: 'The object is a victory inscription of the nineteenth dynasty, known from its closing phrase as the Israel Stele. Its last two lines boast a campaign in Canaan, with Asqaluna, Gezer, Yanoam and Israel said to be defeated and destroyed; the biography spells the first and third of those places Ashkelon and Yenoam, matching the same trio city for city. Since one source alone prints the regnal year and its modern equivalent, the date kept here is 1208 BCE as a scholarly convention, with the reign 1213–1203 BCE as the shared anchor rather than a false agreement on a single number.',
-      consequence: 'The text matters less for what it destroyed than for what it named: it contains the earliest-known reference to Israel, a people set among the defeated, and a modern notice of the excavation mound repeats that Gezer is mentioned in the victory stele of Merneptah, dating from the end of the 13th century BCE. Later quarrels with the Libu and the Sea Peoples, and the fate of the Canaan towns in the next century, stand outside this stone and are left to their own days.',
+      cause: "Accession about 1213 BC, for a thirteenth son already near sixty, frames a short reign often closed in 1203 BC. The fifth year, 1208 BC, is when a Libu ruler struck from the western desert in alliance with various northern peoples, and when a summer victory filled most of a Theban inscription. The Canaanite lines are a coda. They answer cities that had slipped from control after the long dominance of Ramesses II. Temple sculpture at Karnak, once filed under the father, is reassigned to the son’s Palestinian operations. Monument and walls are therefore two files of one eastern war, and they should not be folded into the Libyan invasion.",
+      what: "Petrie recovered the granite slab at Thebes in 1896. Cairo keeps it as JE 31408, and it was cut about 1208 BC. The closing pair of lines has the king say he defeated and destroyed Asqaluna, Gezer, Yanoam, and Israel. Epigraphers contrast city writing for Asqaluna, Gezer, and Yanoam with Israel’s apparent lack of that state marker, a contrast often read as statelessness beside nascent polities. Yurco tied four reliefs to the text: three urban assaults, one captioned Asqaluni, the others suggested as Gezer and Yanoam, plus a fourth scene of open hill country against Canaanite enemies, which he equated with Israel. The objection falls on that equation, not on the names cut in the granite.",
+      consequence: "The historical yield is a dated Egyptian claim, in the fifth year, to have broken a Palestinian revolt at Ashkelon, Gezer, and Yenoam, and to have destroyed a group called Israel. It is not a census, a boundary survey, or a full sociology of that group beyond the hieroglyphic contrast. Later pressure under this pharaoh and under Ramesses III shows imperial dominance in the region already under strain. The western war of the same year, against a Libu king and northern allies, remains a different front and the inscription’s main subject.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Merneptah_stele', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Gezer', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Merneptah', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Merneptah_stele",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Merneptah",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Many hillside villages refused a distant ruler’s orders.",
+    what: "Soldiers crushed the unrest in three places. A huge carved rock praised the march.",
+    consequence: "That rock names a people called Israel sooner than any older writing.",
+  },
 };
 
 const israelStele1208Place: EraLine = {
@@ -544,7 +658,11 @@ const israelStele1208Place: EraLine = {
   mover: 'Egypt',
   summary: 'A revolt at Ashkelon, Gezer, and Yenoam was put down by Merneptah’s troops, as his victory inscription boasts.',
   waypoints: [{ name: 'Gezer', lat: 31.8597202, lng: 34.9224968 }],
-  sources: israelStele1208.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Merneptah_stele', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Gezer', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Merneptah', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 export const idrimiAlalakh: EraEvent = {
@@ -556,30 +674,40 @@ export const idrimiAlalakh: EraEvent = {
   fronts: ['anatolia_and_levant', 'asia'],
   countries: ['Alalakh', 'Kizzuwatna'],
   figures: [],
-  note: 'One account gives a reign of c. 1490–1465 BC, or around 1450 BC; the other records thirty years of rule closing with a death about 1450 BCE. The calendars do not agree, so the shared claim kept is a thirty-year kingship at Alalakh in the fifteenth century, and the year 1450 marks the point both texts touch.',
+  note: "Wikipedia, from the statue inscription Woolley found in 1939, makes Idrimi a son of Ilim-ilimma of Yamhad who gained Alalakh with Habiru help and ruled about 1490–1465 BC, or around 1450 BC. Jacob Lauinger accepts a historical king around 1450 BC but dates the inscription about 1400–1350 BC, as narû-style pseudo-autobiography. Encyclopaedia Britannica says he ruled 30 years and probably died about 1450 BCE. The year 1450 BC is the point the two datings share.",
   mapNote: 'Alalakh, the border town at modern Tell Atchana in the Amuk plain, where the exiled prince seized the throne and ruled for thirty years.',
   levels: {
     primary: {
-      cause: 'A young prince of the royal house of Aleppo lost his throne and spent years in exile among the Habiru in Canaan.',
-      what: 'Idrimi won the city of Alalakh by sea, made himself its king, and held it for about thirty years in the fifteenth century BCE.',
-      consequence: 'His inscribed statue, dug up at Tell Atchana, tells the tale, and later treaties still name him ruler of Alalakh.',
+      cause: "Prince Idrimi, born to Aleppo’s royal house, lost his place when Mitanni’s master Barattarna overthrew Yamhad.",
+      what: "Habiru allies helped him gain Alalakh, where he ruled Mukish as a vassal and kept the kingship for decades.",
+      consequence: "An inscribed statue later told his rise, and a treaty still paired his name with Pilliya of Kizzuwatna.",
     },
     secondary: {
-      cause: 'Alalakh sat on a border and was raided often, yet it was always rebuilt, a rich centre waiting for a strong hand. Into that opening stepped Idrimi, a prince of the house of Aleppo who had gone into exile with the Habiru in Canaan, waiting seven years for a chance to take back what he had lost.',
-      what: 'One account calls him king of Alalakh with a reign written c. 1490–1465 BC, or around 1450 BC, and says he is known mainly from an inscription on his statue found at Alalakh by Leonard Woolley in 1939. The other, writing of the town itself, finds in a towered palace the record of several successive rulers, one of whom, Idrimi, ruled for 30 years and probably died about 1450 BCE. The reign lengths match; the two calendars of his days do not, so the shared point is the thirty-year rule, not a fixed accession year.',
-      consequence: 'Alalakh kept its place as a border town under its new house, and its name outlived it in documents: a fugitive slave treaty between Idrimi of Alalakh, now Tell Atchana, and Pillia of Kizzuwatna, now Cilicia, survives beside the statue. The mound’s later burning at the hands of the Sea Peoples falls to the century after his death.',
+      cause: "His father Ilim-ilimma had been king in Halab before the Hurrian overlord displaced that line. Exile and a following known as the Habiru gave the son a path back toward the Orontes plain.",
+      what: "Leonard Woolley recovered the statue in 1939 at Alalakh, modern Tell Atchana. The inscription presents a capture of the city that some readers judge peaceful rather than a storming. The figure itself names the king and stands as the chief witness to his rise.",
+      consequence: "Thirty years on the throne and a death about 1450 BCE are credited to him. Another reckoning runs from about 1490 to about 1465 BC, with an accord with Barattarna near the earlier date. Tablet texts show him exchanging fugitives with Pilliya.",
     },
     university: {
-      cause: 'Two bodies of evidence meet on one mound in the Amuk plain. The statue inscription recovered in 1939 dictates a life story: dispossession, seven years with the Habiru of Canaan, then a sea-borne seizure of the town and its throne. The dig report of the settlement speaks more dryly, of a towered palace passed among successive masters, of a place repeatedly plundered for its border situation and rebuilt each time. Neither text is the other’s copy, and the reconstruction of the early fifteenth century behind them differs from school to school.',
-      what: 'The chronology shows the fault line. One tradition places the reign around 1490 to 1465 BC, a second reading inside the same article gives roughly 1450, and the town’s encyclopedia entry records thirty years of rule closing with a death about 1450 BCE. A long reign with a late start and a short reign with an early start both fit those words, so the common claim kept here is a thirty-year kingship seated at Alalakh in the fifteenth century, anchored by a statue that names itself.',
-      consequence: 'The afterlife of his house is documentary. His people’s treaties travelled, as the fugitive slave treaty with Pillia of Kizzuwatna shows, pairing Alalakh with its modern mound Tell Atchana, and the town held its wealth through raiding seasons long after his death, until the Sea Peoples destroyed it shortly after 1200 BCE. That final fire and the empty centuries that follow in the stratigraphy belong to a different chapter.',
+      cause: "Alalakh, chief city of Mukish, had belonged to Yamkhad as early as the eighteenth century BC and occupied a border that invited raids, after which the town was always rebuilt. Idrimi’s elevation made Mukish a client of Mitanni rather than a restored great kingdom of Aleppo. Oller suggested that names on the royal seal were sixteenth-century Halabian rulers, or that predecessors governed Yamhad while Alalakh was still inside it. Neither suggestion is confirmed.",
+      what: "Jacob Lauinger treats the man as historical, a Late Bronze Age king around 1450 BC, yet he places the statue and its text about 1400 to 1350 BC and relates them to narû literature, the Mesopotamian habit of pseudo-autobiography in which rulers advertise misadventures as lessons. That gap means the voice on the stone may be later than the reign it claims. A peaceful entry, rather than a military storm, is one reading of the ‘capture’.",
+      consequence: "Once an understanding with King Barattarna existed, the reign’s remaining acts are thinly documented. The clearest diplomatic instrument is the agreement with Pilliya of Kizzuwatna over slaves and runaways, intelligible because both men were vassals of the same Mitannian overlord. The site stayed wealthy until the Sea Peoples destroyed it shortly after 1200 BCE. The year 1450 BC marks a death after thirty years of rule, inside the looser horizon of a mid-fifteenth-century kingship, not a dated accession day.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Idrimi', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Alalakh', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Alalakh', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Idrimi",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/place/Alalakh",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "A boy from a great family fled and hid with wanderers.",
+    what: "He sailed in, seized a coastal town, and stayed many seasons.",
+    consequence: "A carved figure retells his adventure. Old promises remember him as chief.",
+  },
 };
 
 const idrimiAlalakhPlace: EraLine = {
@@ -591,7 +719,11 @@ const idrimiAlalakhPlace: EraLine = {
   mover: 'Alalakh',
   summary: 'Idrimi, an exile of the house of Aleppo, seized Alalakh and ruled the border town for thirty years.',
   waypoints: [{ name: 'Alalakh', lat: 36.2383691, lng: 36.3835542 }],
-  sources: idrimiAlalakh.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Idrimi', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Alalakh', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Alalakh', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 export const saushtatarAshur: EraEvent = {
@@ -603,40 +735,40 @@ export const saushtatarAshur: EraEvent = {
   fronts: ['asia'],
   countries: ['Mitanni', 'Assyria'],
   figures: [],
-  note: 'The longer account closes his reign about 1450 BC and opens it about 1465 BC; the other opens it about 1500 BC and reports the plunder as something he is said to have done. Nuzi, the march beyond the Euphrates, and the rivalry with Thutmose III appear on one side only, so the claim both keep is the sack and looting of the Assyrian capital, placed here in the closing years of a reign both end about 1450 BC.',
+  note: "Wikipedia says Shaushtatar, son of Baratarna, reigned about 1465–1450 BC, invaded Assyria, and sacked and looted Assur, then moved west across the Euphrates. Encyclopaedia Britannica calls Saustatar, or Shaushshatar, perhaps the outstanding Mitannian king, reigning about 1500–1450 BCE, and says he is said to have looted the Assyrian palace in Ashur. The sack of the capital is the shared event, placed at the close of a reign both end about 1450 BC.",
   mapNote: 'Both accounts name the same capital that Shaushtatar sacked and plundered.',
   levels: {
     primary: {
-      cause:
-        'The kingdom of Mitanni had grown strong in northern Mesopotamia, while the Assyrians were rebuilding their city around the old capital of Assur.',
-      what: 'A king named Shaushtatar marched into Assyria, took the city of Assur, and sacked and looted it, stripping the royal palace there.',
-      consequence:
-        'Assyria came under the rule of Mitanni for a time, and the kingdom now reached the Euphrates and the states of northern Syria.',
+      cause: "Shaushtatar followed Baratarna on the Mitannian throne after Hurrian clients had been planted in many northern towns.",
+      what: "He burst into Assyria, seized the old capital Assur, and stripped treasure from the royal palace.",
+      consequence: "The sack left Assur beneath Mitanni and fixed this ruler as the outstanding northern king of his century.",
     },
     secondary: {
-      cause:
-        'Mitanni had spent its early years competing with Egypt for control of Syria, and the campaigns of the Egyptian king Thutmose III kept that rivalry close. When Egyptian pressure eased and the frontier settled, the kingdom no longer needed all of its strength in the west. Its king could turn toward the east, where Assyria was rebuilding itself around Assur on the Tigris, the seat of its kings.',
-      what:
-        'The king is written as Shaushtatar or, in the other spelling, Saustatar, and one account calls him the most outstanding ruler of his line. He invaded Assyria and sacked and looted its capital, an act the shorter account reduces to the plunder of the Assyrian palace at Ashur. After Assur he is credited with the capture of Nuzi in the east, and then he led his army west across the Euphrates, gathering the northern Syrian states beneath his authority as far as the Mediterranean shore.',
-      consequence:
-        'Assyria passed under Mitannian overlordship and stayed there for a generation, its kings content for now to rule their city beneath a farther throne. The realm that emerged reached from the Zagros foothills in the east to the Mediterranean in the west, so its frontier now touched the territory Egypt claimed in Syria. That shared border set the terms of the letters great kings later exchanged, and it gave the house of its king a name in the records of its neighbours.',
+      cause: "By accession his father had already seated friendly princes, which eased the work of making Mittani a Mesopotamian power. Egyptian pressure on Syria was the other pole of early Mitannian policy.",
+      what: "Freed for a time from that southern threat, the army sacked and looted Assur, then took Nuzi. Tablets at Alalakh, including legal decisions, name him with Niqmepa of Mukish. The palace in the capital was the prize of that eastern blow.",
+      consequence: "West of the Euphrates he gathered northern Syrian states, reached the Mediterranean coast, and bound Mukish and Kizzuwatna as vassals. A further push toward Palestine is only a suspicion. The kingdom’s western edge now touched the sea.",
     },
     university: {
-      cause:
-        'A Hurrian-speaking ruling class organised around the Khabur river basin built Mitanni into a Mesopotamian power during the fifteenth century BC. Its early foreign policy was fixed by competition with Egypt for the allegiance of the Syrian cities, and the campaigns of Thutmose III carried Egyptian arms as far as the Euphrates. That rivalry bound the two states in a long stalemate, and only when the frontier settled could Mitanni employ its strength in another direction, toward the older polities of the Tigris and the Zagros piedmont, including the city of Assur, whose rulers had lately recovered a measure of independence.',
-      what:
-        'The king is attested as Šauštatar, Shaushtatar and Saustatar, and one account dates his reign from about 1500 BC while the other places it between about 1465 and 1450 BC. Both agree on the act itself: he invaded Assyria, sacked and looted its capital, and stripped its palace, a plunder the briefer account reports as hearsay. Tablets found at Alalakh name him alongside Niqmepa of Mukish, and a royal seal of his survives. To the sack of Assur the longer account adds Nuzi in the east and a westward march beyond the Euphrates that brought the northern Syrian states under Mitannian authority as far as the coast.',
-      consequence:
-        'Assyria accepted Mitannian overlordship and remained within that orbit for a generation, its rulers continuing to build at Assur while acknowledging a farther authority. The settlement of the western frontier produced a kingdom running from the Zagros foothills to the Mediterranean, and that shared border with Egypt in Syria became the ground of the diplomatic correspondence later recovered at Tell el-Amarna, where the kings of Mitanni appear as equals of the pharaohs. A Hittite king would end the state a century later by sacking its capital, but the plunder of Assur stayed the deed by which this line was remembered.',
+      cause: "The Hurrian word behind the throne-name means great, and it echoes the goddess Shausha, a local Ishtar. Succession from Baratarna is the genealogy usually printed, with Artatama I as the son who followed. Early Mitannian diplomacy competed with Egypt for Syria until amicable relations appear under Thutmose IV, a later generation. Saustatar, also written Shaushshatar, is called perhaps the most outstanding Mitannian king, with a reign sometimes opened near 1500 BCE rather than near 1465.",
+      what: "The palace plunder at Ashur is reported with caution, as a deed he is said to have done, which marks the report as received rather than eyewitness. Expansion to Nuzi and the westward sweep enlarge the picture. A land grant survives on a tablet from Tall Bazi. Two legal tablets from Alalakh synchronise him with Niqmepa. No dossier dates the sack to a day.",
+      consequence: "Closing the reign near 1450 BC is the shared horizon. What followed, down to Tushratta and the Hittite sack of Wassukkani, lies outside this raid. The immediate result was Assyrian subordination and a Mitannian reach from the Assyrian heartland toward the coast. Whether the king also meant to contest Thutmose III farther south remains an inference, not a campaign journal.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Saushtatar', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Mitanni',
-      publisher: 'Encyclopaedia Britannica',
+      url: "https://en.wikipedia.org/wiki/Saushtatar",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/place/Mitanni",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "A mighty neighbour saw a weaker folk mending their home town.",
+    what: "His fighters stormed the great house and carried off its riches.",
+    consequence: "The weaker folk obeyed him. His lands touched a wide river and far towns.",
+  },
 };
 
 const saushtatarAshurPlace: EraLine = {
@@ -649,7 +781,13 @@ const saushtatarAshurPlace: EraLine = {
   summary:
     'The armies of Mitanni took Assyria’s old capital and looted the palace there.',
   waypoints: [{ name: 'Ashur', lat: 35.4548366, lng: 43.2607784 }],
-  sources: saushtatarAshur.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Saushtatar', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Mitanni',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
 };
 
 export const shalmaneserMitanni: EraEvent = {
@@ -687,6 +825,11 @@ export const shalmaneserMitanni: EraEvent = {
       publisher: 'Encyclopaedia Britannica',
     },
   ],
+  story: {
+    cause: "Family fights made a proud realm shaky. A nearby power then grew bold.",
+    what: "The fresh northern chief beat their leader and his helpers. He swallowed the remaining country.",
+    consequence: "That proud realm vanished. Soil beyond the great river stayed in northern hands.",
+  },
 };
 
 const shalmaneserMitanniPlace: EraLine = {
@@ -710,29 +853,40 @@ export const shamshiAdadMari: EraEvent = {
   fronts: ['anatolia_and_levant', 'asia'],
   countries: ['Mari', 'Assyria'],
   figures: ['zimri_lim'],
-  note: "The two accounts date this reign differently and neither dates the occupation beyond an approximation. Wikipedia prints a reign of c. 1809 to c. 1776 BC and puts the seizure of Mari at around 1796 BC; Encyclopaedia Britannica gives c. 1813 to c. 1781 BC. The order of the opening years comes from the Mari Eponyms Chronicle, whose notice under 1790 BC records the seizure of Shuprum, a caravan station whose identification is not settled. The year-name evidence gives no fixed year for the march on Mari, so the card keeps the century’s approximation rather than choosing between the two reign lengths. His own title at Assur, governor rather than king, is taken from building inscriptions found near the temple there.",
+  note: "The year is approximate. The Wikipedia article prints a reign of about 1809 to 1776 BC and the seizure of Mari around 1796 BC, after Yahdun-Lim’s murder and Zimri-Lim’s flight to Yamhad. The Livius presentation of the Old Assyrian eponym list, following Glassner and the Revised Eponym List of Barjamovic, Hertel and Larsen with Manning’s dates, puts the capture in the eponymy of Haya-malik in 1783 BC. The same Assur article dates the reign about 1813 to 1781 and records that Ishme-Dagan later became Hammurabi’s vassal.",
   mapNote: "The point sits at Mari, named in the same order with Ekallatum by both accounts as a city where his sons were made viceroys; Ekallatum has no accepted mound to fix, so nothing is drawn north-west of the river.",
   levels: {
     primary: {
-      cause: "Mari sat on the caravan road between Anatolia and Mesopotamia, and Shamshi-Adad of Ekallatum wanted it. Its own king was murdered and his heir ran away.",
-      what: "He moved in around 1796 BCE and took the city without annexing it. He put his second son Yasmah-Adad on the throne there, and his eldest son Ishme-Dagan at Ekallatum.",
-      consequence: "A foreigner had built a wide kingdom up the Euphrates. His sons ruled two of its cities, and his grandson lost Mari within a generation.",
+      cause: "Mari commanded the caravan link between Anatolia and the Mesopotamian plain, and Shamshi-Adad, based at Ekallatum, set out to take it. Mari’s king Yahdun-Lim was assassinated and the heir Zimri-Lim escaped to Yamhad.",
+      what: "Shamshi-Adad occupied Mari without folding the city into Ekallatum. He put Yasmah-Adad, his younger son, on its throne, and Ishme-Dagan, his elder son, at Ekallatum.",
+      consequence: "One household now spanned the Euphrates towns. The sons governed two of them, and Mari passed out of their line before a generation was gone.",
     },
     secondary: {
-      cause: "Yahdun-Lim of Mari had quarrelled with the new power in Assyria, and around 1798 BC he was murdered by his own servants, possibly on Shamshi-Adad’s orders. His heir Zimri-Lim was driven out to Yamhad, and the city stood divided in the confusion that followed. For Shamshi-Adad, who had inherited a throne at Ekallatum and was no Assyrian by origin, Mari was the prize that turned a march-kingdom into a state, for it held the caravan road running from Anatolia down to Babylonia.",
-      what: "He occupied the city around 1796 BC and left a king in it. His second son Yasmah-Adad took the throne at Mari and his eldest son Ishme-Dagan took Ekallatum, while he himself kept the title of governor at Assur, a city he never claimed as king. This was family rule stretched along the Euphrates and held together by letters, since most of what survives of the kingdom was found in the archives of that very palace at Mari.",
-      consequence: "The kingdom of Upper Mesopotamia ended up bordering Hammurabi’s Babylonia, and it came apart as soon as its founder died. Mari broke away, Babylon took it in turn, and the dynasty was finished. The letters buried in the palace gave the reign its detail, while bricks inside the temple at Assur still call its founder the builder of that temple.",
+      cause: "The middle-Euphrates city was a toll point for traders moving between the Anatolian plateau and the alluvial south. Shamshi-Adad had made Ekallatum his base and later shifted his own seat to Shubat-Enlil. Mari’s local dynasty collapsed when Yahdun-Lim was murdered and Zimri-Lim took refuge with the ruler of Yamhad, leaving the river city open.",
+      what: "An Assyrian year-name records the capture. Shamshi-Adad did not annex Mari to Ekallatum. Yasmah-Adad was left to watch the Euphrates bank, where he is also credited with beating the Yaminites, while Ishme-Dagan remained at Ekallatum and the father ruled from Shubat-Enlil. The notice belongs to the old eponym list that still frames early Assyrian time.",
+      consequence: "Father and sons thus held three seats at once, two of them garrison cities and one a capital. The structure was brief. Ishme-Dagan, who followed at Assur, lost his independence and became a vassal of Hammurabi of Babylon. Mari itself slipped from the house before that generation closed.",
     },
     university: {
-      cause: "The accounts disagree before they say anything at all. Wikipedia dates the reign from about 1809 to about 1776 BC, Encyclopaedia Britannica from about 1813 to about 1781 BC, and the Mari Eponyms Chronicle is the only ground for the order of the opening years, its list of officials carrying a notice under 1790 BC in which Shuprum was seized. The occupation of Mari at about 1796 BC is one chronology’s reading of those lists. The man himself was Amorite by name, had been driven into exile at Babylon, and took the throne of Assyria as a foreigner.",
-      what: "The seizure of Mari is the act both accounts print in the same order, Ekallatum named first and Mari second as the two cities where he established sons as viceroys. Yasmah-Adad’s correspondence shows a young king with no army of his own, steered by his father’s advisers, and Ishme-Dagan’s letters show the same dependence from Ekallatum. Assur ranked third in weight, where he styled himself governor rather than king, and the seat he kept for himself, Ubato-Enlil, has not been located with certainty.",
-      consequence: "Since the state was a family arrangement rather than a bureaucracy, it perished with the family’s capacity for it. Mari seceded, Babylon absorbed the middle Euphrates, and later year-names record the final demolition of the wall. What remains is unusually rich for so short a dominion: tablets from the palace give the administration in its own words, and bricks at Assur carry a building inscription written in the religious register of that older city.",
+      cause: "The occupation is dated from year-names, not from a single royal annal with an absolute number. Jean-Jacques Glassner’s edition of the Mesopotamian chronicles preserves the Old Assyrian eponym list. The revision by Gojko Barjamovic, Thomas Hertel and Mogens Trolle Larsen, set against the dendro-radiocarbon anchors of Sturt Manning and colleagues, puts the eponymy of Haya-malik in 1783 BC and brackets the Mari notice there. A narrative built on the middle chronology instead prints a seizure around 1796 BC and a reign of roughly 1809 to 1776. The gap is a dating convention, not a disagreement about who took the city.",
+      what: "The sequence those reconstructions share is a defeat of Yahdun-Lim, king of Mari, then the occupation, then Yasmah-Adad active along the Euphrates while Ishme-Dagan operated from Ekallatum. Installation of the younger son on the throne is the story told in the Mari political narrative. The eponym list itself records the capture and, later, Yasmah-Adad’s victory over the Yaminites and a unification of the river banks. It does not narrate a coronation. Reading the two together gives a father who seized the city and a son who exercised power there, without a shared formula for the son’s title.",
+      consequence: "The wider kingdom is clearest in its afterlife. At Assur the son who succeeded lost his independence and became Hammurabi’s vassal, which shows how quickly the Euphrates dominion shrank once the founder died. Building inscriptions from the god’s city style Shamshi-Adad in language closer to a steward of Assur than to a later Assyrian monarch, so the realm’s shape is recovered from year-names and from the placement of his sons rather than from one triumphant title. Mari’s return to other hands within a generation belongs to that same short arc.",
     },
   },
   sources: [
-    { url: "https://en.wikipedia.org/wiki/Shamshi-Adad_I", publisher: "Wikipedia" },
-    { url: "https://www.britannica.com/biography/Shamshi-Adad-I", publisher: "Encyclopaedia Britannica" },
+    {
+      url: "https://en.wikipedia.org/wiki/Shamshi-Adad_I",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/concept/limmu/limmu-list-middle-bronze-age/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "A rich trade road passed through Mari. A ruler from Ekallatum wanted that city.",
+    what: "Its ruler was stabbed by palace servants. The newcomer walked in and seated a boy on that seat.",
+    consequence: "Strangers now held a long stretch of river. A grandson later lost the prize.",
+  },
 };
 
 const shamshiAdadMariPlace: EraLine = {
@@ -744,7 +898,10 @@ const shamshiAdadMariPlace: EraLine = {
   mover: 'Assyria',
   summary: "Around 1796 BC Shamshi-Adad I occupied Mari and set his son Yasmah-Adad on its throne, having already placed Ishme-Dagan at Ekallatum.",
   waypoints: [{ name: 'Mari', lat: 34.5501345, lng: 40.8884266 }],
-  sources: shamshiAdadMari.sources,
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Shamshi-Adad_I", publisher: "Wikipedia" },
+    { url: "https://www.britannica.com/biography/Shamshi-Adad-I", publisher: "Encyclopaedia Britannica" },
+  ],
 };
 
 export const ahmoseHyksos: EraEvent = {
@@ -776,10 +933,20 @@ export const ahmoseHyksos: EraEvent = {
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Ahmose_I', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Hyksos', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Ahmose-I', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Ahmose_I",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/dynasty/18-dynasty/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "Foreign chiefs held the river mouth. The southern king had to clear them out.",
+    what: "He blocked their delta city by boat and by ramp. Then he starved a fort near the coast.",
+    consequence: "Those chiefs never ruled the black soil again. His soldiers then marched toward gold country.",
+  },
 };
 
 const ahmoseHyksosMarch: EraLine = {
@@ -795,7 +962,11 @@ const ahmoseHyksosMarch: EraLine = {
     { name: 'Avaris', lat: 30.7860137, lng: 31.8228480 },
     { name: 'Sharuhen', lat: 31.2820577, lng: 34.4820813 },
   ],
-  sources: ahmoseHyksos.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ahmose_I', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Hyksos', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Ahmose-I', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 export const suppiluliumaKarkemish: EraEvent = {
@@ -840,6 +1011,11 @@ export const suppiluliumaKarkemish: EraEvent = {
     { url: 'https://web.archive.org/web/20261106052827/https://www.britannica.com/biography/Suppiluliumas-I', publisher: 'Encyclopaedia Britannica' },
     { url: 'https://web.archive.org/web/20261026114026/https://www.britannica.com/place/Carchemish', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "A northern chief hoped to smash a wealthy neighbour’s market towns.",
+    what: "Fighters circled a busy port for ages. Then his child took charge there.",
+    consequence: "Western strength faded. The port stayed a strong nest for his children.",
+  },
 };
 
 const suppiluliumaKarkemishPlace: EraLine = {
@@ -864,29 +1040,40 @@ export const hatshepsutPuntExpedition: EraEvent = {
   fronts: ['africa'],
   countries: ['Egypt'],
   figures: [],
-  note: 'The sailing is dated by regnal year, not by a year the sources print. One account puts the mission in her ninth regnal year and renders that year as about 1471 BC; the other fixes her sole reign at 1473 to 1458 BC and gives no year for the voyage at all, so the card keeps the conventional round circa. Both families agree on the cargo and on the return, one naming thirty-one living myrrh trees and the other listing gold, ebony, skins, baboons and rooted trees planted at Dayr al-Bahr, which is the same temple terrace. The destination is left off the map on purpose: the two accounts will not agree where Punt was, and the longer one records the debate openly.',
+  note: "Wikipedia places the Punt expedition in year 9, about 1471 BC, and says the delegation returned with 31 living myrrh trees and frankincense. Encyclopaedia Britannica describes a seaborne trading voyage to Punt, a vanished centre on the East African coast beyond the Red Sea, and lists gold, ebony, skins, baboons, processed myrrh, and living trees planted at Dayr al-Bahri. Britannica gives no calendar year for the sailing. The round year 1470 BC follows the year-9 dating.",
   mapNote: 'Neither source fixes the far shore of the voyage. One prints that Punt’s exact location is debated by historians; the other places it loosely on the East African coast beyond the southern end of the Red Sea, so nothing is drawn on the map.',
   levels: {
     primary: {
-      cause: 'Queen Hatshepsut wanted the sweet-smelling incense and myrrh that Egypt’s temples burned, and both grew in a faraway place called Punt, so she sent ships to trade for them.',
-      what: 'Around 1470 BC her fleet crossed the sea to Punt and came home heavy with frankincense, myrrh and small myrrh trees, their roots bundled so the trees stayed alive.',
-      consequence: 'Her gardeners planted the little trees near her temple, and carvers set the whole voyage on the temple walls, so visitors could watch her sailors unload the wonders of Punt.',
+      cause: "Temple lamps needed fragrant gum that grew only in far Punt, so Queen Hatshepsut fitted ships and crews to trade for it.",
+      what: "Sailors crossed the sea, bargained, and came homeward laden with frankincense, myrrh, and saplings whose roots still lived.",
+      consequence: "Gardeners set those saplings by her cliff temple, and carvers covered the walls with pictures of the unloading.",
     },
     secondary: {
-      cause: 'Egypt’s temples burned precious resins that grew nowhere near the Nile, and Hatshepsut, who ruled as pharaoh in her own right from around 1479 BC, chose commerce over conquest. She fitted out a seaborne mission to Punt, a distant land praised in Egyptian songs and prized for its fragrant trees.',
-      what: 'The fleet sailed in her ninth regnal year, one account dating that year to about 1471 BC while another dates her reign broadly without naming a year for the voyage. The ships came back with gold, ebony, animal skins, baboons, worked myrrh and thirty-one living myrrh trees, which took root in the terraced gardens of her temple at Deir el-Bahari.',
-      consequence: 'The voyage fed the incense tables of the temples, opened a rich Red Sea trade and advertised a queenship built on exchange rather than arms. Its carved reliefs, showing Punt’s queen Ati and the loading of the trees, turned a trading mission into a monument that still stands above modern Luxor.',
+      cause: "Hyksos years had snapped older exchange routes. In regnal year 9, about 1471 BC, she funded a voyage to restore them, having already been recognised as pharaoh rather than mere regent.",
+      what: "The delegation came back with thirty-one living myrrh trees plus frankincense. Parallel lists add gold, ebony, animal skins, baboons, and processed resin. Those goods restocked temple storerooms that had run short since the Hyksos decades.",
+      consequence: "Rooted trees were planted in the terraces at Deir el-Bahri, also called Dayr al-Bahri, and the reliefs turned a trading season into a public monument. Visitors could follow sailors, chiefs of Punt, and the precious cargo along the colonnade.",
     },
     university: {
-      cause: 'The expedition met a cultic and economic need, since Egyptian ritual consumed frankincense and myrrh that Egypt could not grow. Hatshepsut, crowned king by her stepson Thutmose III’s seventh regnal year and ruling in her own right from about 1473 BC, preferred commercial prestige to military display. Her temple texts cast the voyage as the god Amun’s command and her envoy Nehsi’s collection of tribute, framing trade as piety and legitimising an unprecedented female kingship that needed divine endorsement.',
-      what: 'The mission is her most celebrated act of statecraft. One account places it in her ninth regnal year, printed as about 1471 BC; another fixes only her sole reign at 1473–1458 BC and prints no year for the sailing, hence the conventional c. 1470 BC. The cargoes, frankincense, processed myrrh, gold, ebony, skins, baboons and thirty-one rooted myrrh trees, survived transplantation on the terraces of her Deir el-Bahari temple, and the reliefs record the landing in documentary detail, including the unusually heavy Queen Ati of Punt.',
-      consequence: 'The voyage renewed Egyptian access to the Red Sea, stocked the temples of the gods, and became lasting propaganda carved across her mortuary temple. Its chronology stays imperfect: regnal-year dating and contested reign absolutes admit only a soft c. 1470 BC. The farther shore is the deeper problem, with the Horn of Africa, the Eritrean and Sudanese Red Sea coasts and southern Arabia all argued for, so the destination remains one of Egyptology’s most stubborn open questions and no single spot can be fixed with confidence.',
+      cause: "Foreign policy in this reign is characterised as peaceful and commercial, yet reliefs at the western Theban temple also hint at a short successful Nubian opening before the maritime venture. Dating the voyage depends on regnal years rather than a numbered civil day. She was certainly ruler by year 9, the traditional slot of the Punt expedition, rendered as about 1471 BC. Amphorae sealed by debris from Senenmut’s tomb are taken to show royal, not merely regental, status by year 7. Jürgen von Beckerath counted an accession on 28 April 1479 BC and, following Manetho’s Amessis, a span of 21 years and 9 months.",
+      what: "Punt is described as a trading station, since vanished, on the East African coast beyond the southernmost end of the Red Sea. The ships brought gold, ebony, skins, baboons, processed myrrh, and living myrrh trees. Thirty-one living trees are specified in one cargo notice, together with frankincense. The enterprise reopened networks disturbed in the Second Intermediate Period. It was not framed as a war of annexation, which distinguishes it from the Levantine annals of her stepson.",
+      consequence: "The trees stood in the gardens of the terraced temple dedicated to Amon-Re, with chapels for Osiris, Re, Hathor, Anubis, and royal ancestors. Her last dated attestation as ruler is year 20, about 1460 BC, and she is absent in year 22, about 1458 BC. Later erasure at Karnak and the smashing of statues at Deir el-Bahri belong to a different political season. The voyage itself remained visible in stone, which is why the expedition is known in such concrete detail.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Hatshepsut', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Hatshepsut', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Hatshepsut",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Hatshepsut",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "A woman ruler needed fragrant smoke for holy rooms.",
+    what: "Her boats sailed far and returned with sticky resin and saplings.",
+    consequence: "Workers put the saplings beside her shrine. Stone pictures showed the trip.",
+  },
 };
 
 export const kaneshKarum: EraEvent = {
@@ -922,6 +1109,11 @@ export const kaneshKarum: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Kanesh', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Anatolia/Early-Bronze-Age', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "Ashur shopkeepers craved Anatolian copper and silver. They struck deals for a yard beyond the ramparts. Cloth and tin stayed there.",
+    what: "Family sellers shifted into the karum bazaar at Kaneš. That spot is Kültepe by Kayseri. They scratched tallies onto clay.",
+    consequence: "Flames covered the bazaar and its notes. Those clay slabs hold Anatolia’s oldest script. They also keep the first Indo-European speech saved.",
+  },
 };
 
 export const kaneshKarumPlace: EraLine = {
@@ -981,6 +1173,11 @@ export const anittaHattusa: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Anitta_%28king%29', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/hatti/', publisher: 'World History Encyclopedia' },
   ],
+  story: {
+    cause: "Pithana and boy Anitta already held Kussara’s market settlements in middle Anatolia. Northward the Hattic chief town looked like the big reward.",
+    what: "Anitta rushed Hattusa after dark and grabbed it. He set flames and scattered weeds where houses stood.",
+    consequence: "Top Hattic town sat wrecked beneath a spoken doom. A following Kussara monarch took its label. He planted the Hittite throne there.",
+  },
 };
 
 export const anittaHattusaPlace: EraLine = {
@@ -1004,35 +1201,40 @@ export const hattusiliHattusa: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Hittites'],
   figures: ['hattusili_i'],
-  note: 'One account dates the reign to about 1650–1620 BCE on the middle chronology and also prints about 1640–1610 BCE on the low middle chronology. The other prints about 1650 to about 1620 BCE and does not offer the lower pair. He is called the son of Labarnas I in the shorter account, while the longer one says he used the Labarna title and will not decide whether he is Labarna II or the same man as Labarna I. The city he left is Kussara in the shorter account and Nesa, also Kanesh near Kültepe, in the longer one, which also places Hattusa near Boğazkale. Those starting cities are not the same, so no road is drawn. The shorter account has him invade northern Syria and attack Yamhad, disown three sons, and address the pankus. The longer account has him subdue Alalakh and other Syrian cities allied to Yamhad in his second year. Both name his grandson Mursili I, also spelled Mursilis, as the successor he designated.',
+  note: "The reign is dated about 1650–1620 BCE, with a low middle chronology of about 1640–1610. He is called the son of Labarnas I, moving from Kussara to Hattusa, and also a king who left Nesa (Kaneš, near Kültepe) for Hattusa near Boğazkale, perhaps Labarna II or Labarna I himself. Bryce treats the annals as a thirteenth-century copy. His grandson Mursili I was the designated heir.",
   mapNote: 'Hattusa is the capital he adopted when he left the name Labarnas and called himself Hattusili. The city he departed is not the same in the two accounts, so the mark sits on Hattusa alone.',
   levels: {
     primary: {
-      cause: 'An early Hittite king, still called Labarnas, shifted the seat of the kingdom to Hattusa and took the name Hattusili.',
-      what: 'The change belongs to a reign dated about 1650 to 1620 BCE. He transferred the capital to Hattusa and assumed that throne name to mark it.',
-      consequence: 'Hattusa stood as the Hittite capital under the name he had taken, and his grandson Mursili I was designated to follow him as king.',
+      cause: "An early Hittite king, still called Labarnas, needed a capital that matched the kingdom he was building in Anatolia.",
+      what: "In a reign dated about 1650 to 1620 BCE he moved the seat to Hattusa and took the name Hattusili to mark that change.",
+      consequence: "Hattusa remained the Hittite capital under the name he had assumed, and his grandson Mursili was chosen to follow him.",
     },
     secondary: {
-      cause: 'While the Hittite realm in Anatolia was still young, its ruler was known by the older royal style Labarnas and stood in the generation after Labarnas I. The two records do not describe that kinship with the same words, so the kinship is left aside. They do agree on a decision near the opening of the Old Kingdom: he would set that style aside, fix the capital at Hattusa, and reign as Hattusili. Both date those years to about 1650 to 1620 BCE.',
-      what: 'The deed is the transfer itself. He moved the seat of power to Hattusa and took the throne name Hattusili so that the city and the king would share one title. He named his grandson Mursili I to follow him on the throne. Campaigning in Syria, toward the kingdom of Yamhad or toward cities tied to it, is told more fully on one side than the other and is not part of the move.',
-      consequence: 'From this reign onward the Hittite court had its centre at Hattusa, and the royal name he assumed remained the one by which the king is known. His grandson Mursili I was chosen to succeed him. Whatever he later did as king belongs to his own reign, not to this transfer. What this reign leaves in common is the capital at Hattusa and Mursili I named as the next king.',
+      cause: "He opened the reign under the older royal title Labarna, then changed it once the court had shifted. His wife was Kadduši. A nephew was passed over so that the heir would be the grandson Mursili.",
+      what: "Bilingual annals, Hittite and Akkadian, cover five years and include a claim that the realm now touched the sea. Trevor Bryce reads that tablet, found in 1957, as a copy made in the thirteenth century, after this king was dead. The text is still the earliest contemporary-based narrative for a Hittite ruler.",
+      consequence: "Syrian wars followed the move, including pressure on cities tied to Yamhad, but the act that fixed his name was the transfer itself. Later Old Kingdom kings inherited both the city and the story that a Labarna had become Hattusili there.",
     },
     university: {
-      cause: 'Hittite kingship in the seventeenth century BCE still carried the ancestral style Labarna, a title this ruler used before he remade the state around a new seat. He follows Labarnas I in both sequences of the Old Kingdom, yet one calls him that king’s son and the other will not fix the relationship, so no kinship is asserted. The decision they both record is institutional rather than genealogical: the capital would stand at Hattusa, and the king would drop the older style for the name Hattusili. The years they share for the reign run from about 1650 to about 1620 BCE.',
-      what: 'Relocation and renaming are presented as a single act. He transferred the capital to Hattusa and assumed the throne name that advertised the city. He settled the succession by naming his grandson Mursili I, the heir both records designate. Northern Syria enters the same reign, whether as an attack on Yamhad or as the reduction of towns allied to it, but those operations are not described in one shared order of cities and are not treated as part of the transfer. Annals of the reign survive only in a later copy and are not required for the capital claim.',
-      consequence: 'The political centre of the Old Kingdom is thereafter Hattusa, and the king’s new name is the one later lists preserve. Succession was settled on his grandson Mursili I, the heir both accounts name. What that grandson did once he was king belongs to a later reign. A lower chronological scheme, printed beside the dates used here, is noted rather than adopted. The durable result is a capital fixed at Hattusa and a designated grandson on the path to the throne.',
+      cause: "Genealogy and starting point refuse to settle. If he was Labarnas I’s son, the court he abandoned was Kussara, the older royal home, and the new name followed the transfer to Hattusa. If instead he had already ruled from Nesa — Kaneš, near Kültepe — the shift to Hattusa, near Boğazkale, is a second founding, and he may be Labarna II or even the same figure as Labarna I. Lack of evidence for the brothers of Tawananna keeps the family tree open.",
+      what: "Chronology carries a similar split. Middle Chronology holds about 1650 to 1620; a low middle count slides the pair to about 1640 to 1610. The annals’ claim to have carried Hittite power to the sea is a royal boast copied, on Bryce’s view, long after the events, so geography in that text needs the caution due to a thirteenth-century manuscript. A destruction at Alalakh has been placed in his second year, a Syrian consequence rather than the capital’s story.",
+      consequence: "Whatever the road he travelled, the political result is the one both traditions share: Hattusa became the named centre of the Old Kingdom, and the throne name advertised the city. Designating Mursili, also spelled Mursilis, instead of a nephew, shows a court already managing succession by public choice. No single itinerary should be drawn, because Kussara and Nesa are not the same departure.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Hattusili_I',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Hattusili_I",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Hattusilis-I',
-      publisher: 'Encyclopaedia Britannica',
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Hattusilis-I",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "A tired chief wanted a safer home on a rocky hill.",
+    what: "He moved his people there and chose a fresh title.",
+    consequence: "That hill town stayed their home. A boy in the family ruled next.",
+  },
 };
 
 export const hattusiliI: EraFigure = {
@@ -1047,7 +1249,16 @@ export const hattusiliI: EraFigure = {
     secondary: 'Hattusili I ruled the Hittites in the Old Kingdom and had first borne the royal style Labarnas. He transferred the capital to Hattusa and took the name Hattusili to mark that move, in a reign both accounts place at about 1650 to 1620 BCE. He designated his grandson Mursili I as the king who would follow him. The city he is said to have left, and the exact kinship with Labarnas I, are not told the same way and stay out of this life.',
     university: 'Hattusili I is the Old Kingdom ruler who converted an ancestral royal style into a city-name. He began as Labarnas, transferred the capital to Hattusa, and assumed the throne name that announced the new seat, within the years about 1650 to 1620 BCE that both accounts print. He named his grandson Mursili I as successor. One page calls him the son of Labarnas I and has him depart from Kussara. The other leaves the kinship open and has him depart from Nesa. Those disagreements are not resolved here. The life is the king who fixed the capital at Hattusa and chose Mursili I to follow him.',
   },
-  sources: hattusiliHattusa.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Hattusili_I',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Hattusilis-I',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
 };
 
 const hattusiliHattusaPlace: EraLine = {
@@ -1059,7 +1270,16 @@ const hattusiliHattusaPlace: EraLine = {
   mover: 'Hittites',
   summary: 'Hattusili I, first called Labarnas, made Hattusa his capital in a reign of about 1650 to 1620 BCE and named his grandson Mursili I to succeed him.',
   waypoints: [{ name: 'Hattusa', lat: 40.0215368, lng: 34.6092255 }],
-  sources: hattusiliHattusa.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Hattusili_I',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Hattusilis-I',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
 };
 
 export const akhenatenAmarna: EraEvent = {
@@ -1071,35 +1291,40 @@ export const akhenatenAmarna: EraEvent = {
   fronts: ['africa'],
   countries: ['Egypt'],
   figures: ['akhenaten'],
-  note: 'Both accounts print a reign of 1353 to 1336 BCE. The longer one also prints 1351 to 1334 BCE as an alternate scheme, so that pair is not used. The longer account says he changed his name to Akhenaten in the fifth year. The shorter one says the reign as Amenhotep IV lasted five years and that in the fifth year he underwent a religious transformation toward the Aten, and it separately says he changed his name to Akhenaten when he moved his seat. Neither page prints one shared calendar year for the day the capital moved, so 1353 to 1336 BCE is the reign, not a foundation date. The shorter account alone calls the new cult the first monotheistic state religion and names a lesser wife Kiya as the mother of Tutankhamun. Thebes is named by both as the capital he left, but it is not given a second point: the settlement returned for that name is New Thebes, a different town, and the ancient necropolis is not a town row.',
+  note: "Wikipedia and World History Encyclopedia both give a reign of 1353–1336 BC. Wikipedia also lists 1351–1334 BC. World History Encyclopedia places the turn from Amun to Aten in the fifth year and the move from Thebes to Akhetaten, later Amarna or Tell el-Amarna. Wikipedia describes the same foundation and the later dismantling of the monuments. No shared calendar day is given for the hour the court departed, so 1353 BC marks the reign, not a foundation ceremony.",
   mapNote: 'Amarna, also called Tell el-Amarna, is the city he founded as Akhetaten and made the capital in place of Thebes. The older seat is not marked, because the town now called New Thebes is not that city.',
   levels: {
     primary: {
-      cause: 'Akhenaten, king of Egypt in the reign dated 1353 to 1336 BCE, turned away from the old capital at Thebes.',
-      what: 'He founded a new city, Akhetaten, later called Amarna and also Tell el-Amarna, and moved the royal capital there from Thebes.',
-      consequence: 'Egypt was ruled from Akhetaten for the rest of that reign, and he ruled under the name Akhenaten rather than Amenhotep.',
+      cause: "During his fifth year Amenhotep IV forsook Amun, embraced the Aten, and ruled thereafter under the name Akhenaten.",
+      what: "He planted a new city, Akhetaten, later Amarna, and shifted the royal capital out of Thebes.",
+      consequence: "For the rest of a reign dated 1353 to 1336 BC the court lived at that city, with the Aten at the centre of worship.",
     },
     secondary: {
-      cause: 'Amenhotep IV came to the throne of Egypt in the eighteenth dynasty, in the reign dated 1353 to 1336 BCE. For a time he kept the customs of his father and the cult centred on Amun at Thebes, the long-standing royal seat. Then he broke with that pattern. He shifted his devotion toward the sun disk, the Aten, and he prepared a city that would belong to that worship rather than to the temples of Thebes.',
-      what: 'The new foundation was Akhetaten. He moved the capital of Egypt from the traditional site at Thebes to the city he had founded, and that city came to be known as Amarna, also written Tell el-Amarna. He also changed his name to Akhenaten. The court, the palace, and the business of kingship moved with the name. Boundary stones later marked the ground he had chosen, but the shared claim is the move itself, not the survey of the cliffs.',
-      consequence: 'For the years that remained to him, kingship was exercised from Akhetaten rather than from Thebes. The period took its name from Amarna, the later name of the city. After his death the court did not stay, and later rulers restored the older cult, but those reversals belong to the next reigns. What this reign leaves is a capital founded by the king and a royal name taken for the Aten.',
+      cause: "Work on Theban Aten shrines stalled between years five and eight, while a crew from the Valley of the Kings was resettled in the new town’s workers’ village. Quarrying and hauling shifted east into the desert bay.",
+      what: "Heliopolis and Memphis still gained Aten temples, so the reform was not confined to one desert bay. The king’s earlier style had been Amenhotep IV, son of Amenhotep III and Tiye.",
+      consequence: "Amarna letters show foreign vassals still writing to the pharaoh at the new seat. After his death the monuments were hidden or smashed and the old cults crept back. The experiment did not outlive its founder by long.",
     },
     university: {
-      cause: 'The eighteenth-dynasty succession brought Amenhotep IV to a throne whose ceremonial home was Thebes and whose great cult was Amun. The reign dated 1353 to 1336 BCE is the span both accounts print, and within it he ceased to govern as a conventional successor. Devotion moved from Amun to the Aten, the disk of the sun, and the political expression of that change was not a reform written over the old temples alone. He required a seat that was his own foundation, away from the priesthood and the palace routine of Thebes.',
-      what: 'Akhetaten was laid out as that seat. He transferred the royal capital from Thebes to the city he founded, and the place passed into later use under the names Amarna and Tell el-Amarna. The same transformation included a change of the king’s name to Akhenaten, advertising the new god in the royal style. One narrative ties a dramatic religious turn to an early year of the reign and then describes the long notoriety that followed. The other places the renaming early as well, without assigning the foundation to one shared numeral. The action common to both is the founding of Akhetaten and the removal of the capital from Thebes.',
-      consequence: 'Kingship in this reign was thereafter identified with Akhetaten and with the name Akhenaten, and the episode is remembered as the Amarna period because of that city. The experiment did not survive him in the form he gave it: a son restored the older divine order and the court eventually left the new foundation. Those sequels are recorded, yet they are not the act itself. The result that both accounts fix is a capital created by the king, removed from Thebes, and known afterwards as Amarna.',
+      cause: "Joshua J. Mark dates the reign 1353 to 1336 BCE and translates the chosen name as successful for, or of great use to, the Aten. Before the change he was Amenhotep IV. In the fifth year devotion swung from Amun to Aten, and for about twelve years he was infamous as a heretic who set aside traditional rites. Whether that exclusive cult, with the king the only mediator, was the first monotheistic state religion, or monotheism itself, is a modern argument, not a slogan the ancient court is known to have used. An alternate span of 1351 to 1334 BC is also printed and is not followed here.",
+      what: "The capital left the traditional palace city of Thebes for Akhetaten, later called Amarna and Tell el-Amarna. Years five through eight saw Theban Aten projects abandoned even while Heliopolis and Memphis continued to receive temples. A likely accession falls in the first days of the month Peret, and a likely end in year 17, during the month Akhet, corresponding to about 22 August to 20 September 1336 BC. The successor is uncertain: Neferneferuaten is the favourite, with Smenkhkare or Tutankhamun also proposed.",
+      consequence: "Atenism was socially narrow, a royal religion rather than a popular conversion, which helps explain the speed of reversal. Tutankhamun restored familiar worship and renamed himself from Tutankhaten. Statues were destroyed, the name dropped from later king-lists, and blocks from the new city were reused in hiding. The archaeological gift of the move is the archive of cuneiform letters from vassals such as Rib-Hadda of Byblos. The historical gift is a sharply bounded experiment in divine kingship, seventeen years long, begun at Thebes and finished at Amarna.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Akhenaten',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Akhenaten",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Akhenaten/',
-      publisher: 'World History Encyclopedia',
+      url: "https://web.archive.org/web/2020/https://www.worldhistory.org/Akhenaten/",
+      publisher: "World History Encyclopedia",
     },
   ],
+  story: {
+    cause: "A sun-loving ruler grew tired of the ancient holy place.",
+    what: "He built a fresh home far off. The court left the ancient place.",
+    consequence: "He stayed there under a changed title until his days ended.",
+  },
 };
 
 export const akhenaten: EraFigure = {
@@ -1114,7 +1339,16 @@ export const akhenaten: EraFigure = {
     secondary: 'Akhenaten, earlier Amenhotep IV, ruled Egypt in the eighteenth dynasty during the reign dated 1353 to 1336 BCE. He moved the royal capital from Thebes to Akhetaten, the city he founded, which came to be known as Amarna and also as Tell el-Amarna. He changed his name to Akhenaten as his devotion turned from Amun toward the Aten. The life they share is that king, the new capital, and the name he took.',
     university: 'Akhenaten is the eighteenth-dynasty king whose reign both accounts date 1353 to 1336 BCE. As Amenhotep IV he inherited a Theban kingship tied to Amun, then founded Akhetaten and moved the capital there from Thebes. The city is the place later called Amarna, or Tell el-Amarna, and the king’s new name advertised the Aten. An early religious crisis is described on one page and an early renaming on the other, so no single numeral is given for the foundation. The life is his reign, the capital he created, and the name Akhenaten.',
   },
-  sources: akhenatenAmarna.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Akhenaten',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Akhenaten/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
 };
 
 const akhenatenAmarnaPlace: EraLine = {
@@ -1126,7 +1360,16 @@ const akhenatenAmarnaPlace: EraLine = {
   mover: 'Egypt',
   summary: 'Akhenaten left Thebes and founded Akhetaten, later called Amarna, as the royal capital in the reign dated 1353 to 1336 BCE.',
   waypoints: [{ name: 'Amarna', lat: 27.6597030, lng: 30.9039095 }],
-  sources: akhenatenAmarna.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Akhenaten',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Akhenaten/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
 };
 
 export const tukultiBabylon: EraEvent = {
@@ -1138,35 +1381,40 @@ export const tukultiBabylon: EraEvent = {
   fronts: ['asia'],
   countries: ['Assyria', 'Babylon'],
   figures: ['tukulti_ninurta_i', 'kashtiliash_iv'],
-  note: 'The sack is dated about 1225 BCE on one page only, inside a reign that page gives as 1244 to 1208 BCE. The other page gives the reign as 1243 to 1207 BCE in its high chronology and does not print 1225. A further account gives about 1243 to about 1207 BCE and says he asserted supremacy over Kashtiliashu IV and, for a time, over Babylonia, without naming a capture of the city, so that page is not used for the taking of Babylon. The longer Assyrian page alone says he set himself up as king of Babylon and took the title King of Sumer and Akkad, and that he captured Kashtiliash single-handed. The other page alone says he plundered the sacred temple and identifies him with Nimrod. No ordered pair of towns is shared for the road to the city, so the mark is Babylon alone.',
+  note: "Regnal dates are given as 1244–1208 BC, as 1243–1207 BC on the high list, and as 1233–1197 BC on the low list. The sack of Babylon is placed about 1225 BC in the first of those frames. The footstool boast, the defeat of Kashtiliash IV, and the removal of Marduk’s statue are the shared core. Nihriya, the title King of Kings, Esagila, the Dur-Katlimmu letter, Dilmun, and Meluhha belong to the Assyrian narrative. Assassination in 1208 BC closes the 1244–1208 frame. The march is told as a descent on Babylon, not as a chain of named towns.",
   mapNote: 'Babylon is the city Tukulti-Ninurta I took after he defeated Kashtiliash IV, the Kassite king. The year of the fall is not printed alike, so the mark sits on the city rather than on a dated road.',
   levels: {
     primary: {
-      cause: 'Tukulti-Ninurta I, king of Assyria, went to war with Kashtiliash IV, the Kassite king who held Babylon.',
-      what: 'He defeated Kashtiliash IV and took Babylon, the rival city, in a blow one account calls a capture and the other a sack.',
-      consequence: 'Babylon passed to the Assyrian king, and the Kassite ruler no longer held the city he had defended.',
+      cause: "Tukulti-Ninurta I, king of Assyria, went to war with Kashtiliash IV, the Kassite ruler who held Babylon.",
+      what: "He defeated that king, sacked the city, and carried the statue of the god Marduk away to Ashur.",
+      consequence: "Babylon passed under the Assyrian victor, who boasted that he had set his foot on the captive’s neck as on a footstool.",
     },
     secondary: {
-      cause: 'Assyria under Tukulti-Ninurta I faced a Kassite neighbour whose king, Kashtiliash IV, held Babylon. The border between the two powers had been a standing quarrel, and the Babylonian side pressed on territory Assyria claimed. The Assyrian king answered that pressure with a campaign aimed at the southern city rather than at a frontier fort alone. The cause they share is his war on Kashtiliash and on Babylon.',
-      what: 'The campaign ended in the city. He defeated Kashtiliash IV, the Kassite king, and took Babylon. One account says he captured the rival city and then styled himself its king. The other says he sacked Babylon and plundered the sacred temple, and that he marched down to do it. The royal title he may have assumed, and the stripping of the temple, are each fuller than the overlap. The action in common is the defeat of Kashtiliash and the taking of Babylon.',
-      consequence: 'With Babylon taken, Assyrian power reached the Kassite capital and the king who had held it was beaten. One account follows him into a new royal style built on the old southern titles. The other remembers the sack and the looted temple, and it offers a calendar year for the fall that the Assyrian narrative does not print. Because the numerals do not agree, none is adopted as the result. What remains is a captured Babylon and a defeated Kassite king.',
+      cause: "Tukulti-Ninurta I inherited a wide and largely secure realm from Shalmaneser I, who had finished the conquest of old Mitanni begun by Adad-nirari I. His dates are given as 1244 to 1208 BC, or on a high list as 1243 to 1207 BC. Early on he beat the Hittites at Nihriya. Babylon under the Kassite Kashtiliash IV remained the rival inside Mesopotamia.",
+      what: "About 1225 BC he marched down and sacked Babylon. Temples were plundered. His inscription says he faced Kashtiliash in person and trod the royal neck with his feet like a footstool, then sent the captive, his wife, and a company of women into exile. Walls were demolished, many people killed, and the statue of Marduk was taken from the Esagila temple.",
+      consequence: "He set himself up as king in the captured city and assumed the ancient title King of Sumer and Akkad, first used by Ur-Nammu. The point of the blow was Assyrian supremacy over Mesopotamia. A letter from Dur-Katlimmu has his vizier told that the general Shulman-mushabshu was escorting the prisoner. The reign ended in assassination in 1208 BC.",
     },
     university: {
-      cause: 'Middle Assyrian expansion under Tukulti-Ninurta I met the Kassite kingdom whose ruler was Kashtiliash IV of Babylon. The two courts had lived with a disputed border, and the southern king is described as having moved on Assyrian ground while the Assyrian army was busy elsewhere. Whether that move broke an older treaty is argued from epic and chronicle, not from a sentence both pages share, so the treaty story is left out. The cause that remains is a deliberate Assyrian war on the Kassite king and on the city of Babylon.',
-      what: 'The decisive act was urban, not a skirmish on the frontier. Tukulti-Ninurta defeated Kashtiliash IV and took Babylon. The Assyrian narrative says he captured the rival city in order to secure supremacy over Mesopotamia. The other narrative calls the same blow a sack, adds the plundering of the sacred temple, and has him march down from the north to do it. A claim that he seized the king with his own hands, and a biblical identification of the victor, appear on one side only. The deed both fix is the defeat of the Kassite king and the fall of Babylon to Assyria.',
-      consequence: 'Babylon’s capture rearranged the balance between Assyria and the Kassite realm, at least for the length of this king’s ascendancy. One page has him take the ancient southern titles after the victory. The other stresses the sack and the looted sanctuary, and it prints a year for the fall that the king-list page does not share. Because those numerals do not match, none of them is stated as the common date. The outcome they share is Assyrian possession of Babylon after the defeat of Kashtiliash IV.',
+      cause: "Middle Assyrian titulary reaches a new pitch with this ruler, the first known to style himself King of Kings, and also king of the four corners and of all peoples. He was Shalmaneser I’s son and heir to a Mitannian territorial settlement completed by his father on foundations laid by Adad-nirari I. Chronographers split his thirty-seven years across a high count, 1243 to 1207 BC, a neighbouring count, 1244 to 1208 BC, and a low count, 1233 to 1197 BC. The southern war sits inside those brackets. A separate northern success against the Hittite empire, at Nihriya, shows that the reign was not only a riverine raid. Before the counter-offensive he petitioned Shamash.",
+      what: "The campaign story, including an epic he composed about wars with Babylon and Elam, claims that the Kassite monarch was seized by the victor’s own hand. The formula, repeated when later writers retell the sack, is that the lordly neck served as a footstool. An administrative letter from Dur-Katlimmu to the grand vizier Ashur-iddin announces a general bringing the prisoner, his wife, and a large female retinue into exile, which spreads the capture across a staff and not only a duel. Civic destruction is described without euphemism: fortifications thrown down, inhabitants massacred, Esagila robbed of Marduk’s cult image, the image removed to Ashur. One chronological line pins the march and the temple plunder about 1225 BC.",
+      consequence: "Possession of the southern capital supported a claim to full Mesopotamian supremacy and coincided with defeat of Elamites who had coveted the same prize. Further operations are said to have entered the Arabian peninsula and overcome the pre-Arab polities Dilmun and Meluhha. Assassination in 1208 BC shows that the footstool formula did not make the palace safe. What remains to separate is the printed year of the sack, about 1225 BC inside the 1244 to 1208 frame, from regnal spans that shift by a year or by a decade on the high and low lists. The seizure of the city and the removal of Marduk are the common core.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Tukulti-Ninurta_I',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Tukulti-Ninurta_I",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Tukulti-Ninurta_I/',
-      publisher: 'World History Encyclopedia',
+      url: "https://web.archive.org/web/2020/https://www.worldhistory.org/Tukulti-Ninurta_I/",
+      publisher: "World History Encyclopedia",
     },
   ],
+  story: {
+    cause: "A northern chief picked a fight with a southern master.",
+    what: "He beat that master and seized the famous houses.",
+    consequence: "The southern master lost the place he had guarded.",
+  },
 };
 
 const tukultiBabylonPlace: EraLine = {
@@ -1178,7 +1426,16 @@ const tukultiBabylonPlace: EraLine = {
   mover: 'Assyria',
   summary: 'Tukulti-Ninurta I of Assyria defeated Kashtiliash IV and took Babylon, the Kassite city.',
   waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
-  sources: tukultiBabylon.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Tukulti-Ninurta_I',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Tukulti-Ninurta_I/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
 };
 
 export const tukultiNinurtaI: EraFigure = {
@@ -1193,7 +1450,16 @@ export const tukultiNinurtaI: EraFigure = {
     secondary: 'Tukulti-Ninurta I ruled Assyria and made war on Kashtiliash IV, the Kassite king of Babylon. He defeated that king and took the city, called a capture in one account and a sack in the other. The pages do not print one shared year for the fall, so none is fixed in this life. What they share is the Assyrian king who beat Kashtiliash and took Babylon, and the Kassite capital that changed hands.',
     university: 'Tukulti-Ninurta I is the Middle Assyrian king who carried a border war into Babylon itself and defeated the Kassite ruler Kashtiliash IV. One narrative has him capture the rival city and assume southern royal titles. The other calls the blow a sack and records the plundering of the temple. The two pages do not print the same numerals for his reign or for the fall, so no chronology is collapsed into one date. What the life keeps is his kingship, the defeat of Kashtiliash IV, and the taking of Babylon.',
   },
-  sources: tukultiBabylon.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Tukulti-Ninurta_I',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Tukulti-Ninurta_I/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
 };
 
 export const kashtiliashIv: EraFigure = {
@@ -1229,23 +1495,23 @@ export const rimSinIsin: EraEvent = {
   fronts: ['asia'],
   countries: ['Larsa', 'Isin'],
   figures: ['rim_sin'],
-  note: "The year Isin fell is not one numeral. One account has him invade Isin’s territory around 1797 BC and seize the capital around 1792 BC, and it says later year-names recalled the sack. The other prints 1794 for the union of southern Babylonia, Nippur included, under Larsa, and says he conquered Isin in “that same year” without repeating a numeral, calling Isin a buffer toward Babylon. One account gives his father as Kudur-Mabuk and his predecessor as Warad-Sin. The other calls him Warad-Sin’s son. Both print a reign touching 1822 and 1763. One also prints about 1823 to about 1763. Hammurabi’s taking of Larsa is 1763 in the shorter account and a siege around 1764 in the longer one, with the king’s death about 1763.",
+  note: "Rim-Sin’s capture of Isin is placed about 1792 BCE after an invasion of its territory about 1797, with later year-names reckoned from the sack. Another notice dates the union of southern Babylonia, including Nippur, to 1794, and the conquest of Isin to that same year. His reign is given as about 1823–1763 or 1822–1763. He followed Warad-Sin; Kudur-Mabuk is named as his father, and he is also called Warad-Sin’s son.",
   mapNote: "Isin, the ancient mound in Al-Qadisiyah in Iraq, is the city Rim-Sin of Larsa conquered. Larsa itself is his capital, not a second stage the accounts put in order, so the mark sits on Isin alone.",
   levels: {
     primary: {
-      cause: "Rim-Sin was king of Larsa from 1822 to 1763, and during that reign he made war on the neighbouring city of Isin.",
-      what: "He invaded Isin’s territory, seized the capital, and brought the conquered city into the kingdom of Larsa.",
-      consequence: "Hammurabi of Babylon later defeated Rim-Sin and replaced him at Larsa, the kingdom that had taken Isin.",
+      cause: "Rim-Sin, king of Larsa through a long reign that ended in 1763 BCE, made war on the neighbouring city of Isin.",
+      what: "He entered Isin’s lands, took the capital, and joined the conquered city to the kingdom of Larsa.",
+      consequence: "Large parts of the south, Nippur among them, now sat under one crown, and Isin no longer buffered Babylon from Larsa.",
     },
     secondary: {
-      cause: "Early in the eighteenth century the southern plain still had more than one royal seat, and Larsa under Rim-Sin was pressing the others. His reign is printed as 1822 to 1763. Isin, a city with its own kings, lay toward Babylon. Bringing that city under Larsa would leave one southern crown where several had stood.",
-      what: "The capture is told in both places, though not with one calendar. A long reign narrative has him invade Isin’s lands and seize the capital after other towns had already fallen. The shorter account says Rim-Sin of Larsa, already master of the entire south, conquered Isin, and it calls the city a buffer between his realm and Babylon. Either way the city passed to Larsa.",
-      consequence: "That success made him the opponent Hammurabi could not leave standing. Babylon’s king afterwards defeated Rim-Sin, ended his rule at Larsa, and put his own authority there instead. The enlarged southern kingdom did not survive the man who had conquered Isin.",
+      cause: "He followed Warad-Sin, with Kudur-Mabuk named as father, and at once pressed Uruk, Isin, and Babylon. Around 1808 the growth of his realm so alarmed those neighbours that their rulers marched against him together. He beat that coalition.",
+      what: "The advance then took the mouths of the Tigris and Euphrates, a string of lesser towns, and Der. Uruk was sacked about 1801, its people spared. Invasion of Isinite territory about 1797 ended with the capital in his hands about 1792, a seizure so decisive that later year-names counted from it.",
+      consequence: "Scribal schools and older Sumerian learning received patronage through the rest of a reign dated 1822 to 1763, or from about 1823. Hammurabi of Babylon would in time become the chief rival of the king who now held the entire south.",
     },
     university: {
-      cause: "Rim-Sin’s Larsa belongs to the last generation in which a southern dynasty could still rival Babylon on equal terms. Both accounts set his reign across 1822 to 1763. Within it, the political question was no longer whether Larsa existed, but whether the remaining southern seats, Isin above all, would keep courts of their own or be gathered into his. The war on Isin is that question answered by arms.",
-      what: "On the conquest the accounts agree and then diverge in detail. One follows a sequence: an invasion of Isin’s territory, then the seizure of its capital, important enough that later year-names looked back to the sack. The other states the result in a single clause, that the king who ruled the entire south conquered Isin, the city that had buffered Babylon from Larsa. The sack, on either telling, made Isin a city of Larsa.",
-      consequence: "The durable outcome is a south consolidated under Larsa and a rivalry that Babylon then won. Hammurabi defeated Rim-Sin and substituted Babylonian rule for his at Larsa. What the reign leaves behind is therefore double: Isin ceased to be an independent check, and the kingdom that had absorbed it fell in turn to Babylon. Hammurabi’s victory closed the age in which Larsa could still balance Babylon.",
+      cause: "Parentage is slightly unstable in the tradition: brother and successor of Warad-Sin in one telling, that king’s son in another, with Kudur-Mabuk, an Elamite-named father, standing behind the family. Elamite names also appear for the grandfather and for a daughter. The dynasty’s eastern connections are therefore onomastic, not merely geographic. Those name-forms do not decide the campaign, but they do locate the house in an Elamite milieu.",
+      what: "Dating the fall of Isin is the sharper historical problem. A sequence that starts the invasion about 1797 and the capture about 1792 uses the sack as the era-point of every subsequent year-name. A compressing notice puts the reunion of southern Babylonia, Nippur included, in 1794 and the conquest in that same year. Two years is enough to mis-file archives if the era-count is treated as a modern calendar.",
+      consequence: "Strategically, the lost city had been a buffer between Babylon and Larsa. Once it was gone, Rim-Sin ruled the south and became Hammurabi’s principal opponent. The cultural policy of the long reign, encouragement of the old scribal schools, shows a conqueror investing in ideology as well as in garrisons. Babylon’s later victory over Larsa does not change the fact that Isin’s independence ended here.",
     },
   },
   sources: [
@@ -1258,18 +1524,44 @@ export const rimSinIsin: EraEvent = {
       publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Rim-Sin wore Larsa’s crown between 1822 and 1763. In those years he attacked neighbour Isin.",
+    what: "His troops entered Isin’s lands. They grabbed the chief town. Larsa folded that prize in.",
+    consequence: "Babylon’s Hammurabi beat Rim-Sin afterwards. He took Larsa’s seat, the realm holding Isin.",
+  },
 };
 
 const rimSinIsinPlace: EraLine = {
   id: 'rim_sin_isin_place',
-  name: 'Isin',
-  from: '-1792',
-  to: '-1792',
-  domain: 'land',
-  mover: 'Larsa',
-  summary: 'Rim-Sin of Larsa conquered Isin and brought that city into his own kingdom.',
-  waypoints: [{ name: 'Isin', lat: 31.8861061, lng: 45.2691131 }],
-  sources: rimSinIsin.sources,
+  name: "Rim-Sin’s march on Isin",
+  from: "-1792",
+  to: "-1792",
+  domain: "land",
+  mover: "Larsa",
+  summary: "In 1792 BC Rim-Sin of Larsa invaded Isin and seized its capital.",
+  waypoints: [
+    {
+      name: "Larsa",
+      lat: 31.282649,
+      lng: 45.854628,
+    },
+    {
+      name: "Isin",
+      lat: 31.886106,
+      lng: 45.269113,
+    },
+  ],
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Rim-Sin_I",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Rim-Sin",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+  routeKind: "march",
 };
 
 export const setiKadesh: EraEvent = {
@@ -1281,23 +1573,23 @@ export const setiKadesh: EraEvent = {
   fronts: ['africa', 'anatolia_and_levant'],
   countries: ['Egypt', 'Hittites'],
   figures: ['seti_i'],
-  note: "One account calls the capture of the Syrian town of Kadesh, and of Amurru, his greatest foreign success, says he defeated a Hittite army defending the town, entered it with his son, and thinks a formal peace unlikely. The other says he fought at least one battle with the Hittite king Muwatallis, and that a peace may have fixed the frontier at Kadesh on the Orontes, between the Lebanon and the Anti-Lebanon. It also places the march in the early years and speaks of prestige lost in the late 18th dynasty, which the longer account does not. Spellings differ: Muwatalli and Muwatallis, Ramesses and Ramses. Both date a reign that includes 1290 to 1279 BC. The longer account also allows 1294 as a start. The card year is that shared 1290, not a day of the fight. His father is Ramses I in the shorter life.",
+  note: "The reign is given as about 1290 to 1279 BC, with 1294 also offered as a start and the length as eleven years, or nine, or fifteen. The Nineteenth Dynasty is placed about 1292 to 1191 BC. The northward march to restore prestige is explicit. Kadesh is the subject of William J. Murnane’s reading of the Karnak battle reliefs and of Anthony Spalinger’s study of the northern wars. No day of battle, and no named Hittite opponent, is fixed in these passages. Ramesses I, his father, reigned only two years.",
   mapNote: "Kadesh, also called Qadesh, in the Homs countryside of Syria, is the Orontes town named for Seti’s war with the Hittites. One account has him take the city. The other may fix a frontier there. Only the town is marked.",
   levels: {
     primary: {
-      cause: "Seti I was king of Egypt from about 1290 to 1279 BC, and he led an army north into Syria.",
-      what: "He fought the Hittites, and Kadesh on the Orontes is the town named for the limit of that northern war.",
-      consequence: "Kadesh remained the town by which that war was remembered, and his son Ramses II followed him as king.",
+      cause: "Egyptian standing in the north had slipped during the troubled close of the Eighteenth Dynasty, and a new royal house had to win it back.",
+      what: "Seti I, whose reign is counted from about 1290 to 1279 BC, led the army north in his early years.",
+      consequence: "He, more than his short-lived father, made the new line powerful, and the northern march was remembered on the road toward Kadesh.",
     },
     secondary: {
-      cause: "Seti I took the throne of the nineteenth dynasty after his father Ramses I, and the reign is dated about 1290 to 1279 BC. Egypt’s hold on Syria had weakened, and this king answered in person rather than by a deputy. He marched an army north. That march is the campaign both accounts attach to Kadesh on the Orontes.",
-      what: "On that road he met the Hittite king in battle. One account has him capture the Syrian town of Kadesh, together with the neighbouring land of Amurru, after defeating the army that tried to hold the town. The other has at least one battle with the Hittite king Muwatallis, then a peace that may have fixed the frontier at Kadesh on the Orontes, between the Lebanon and the Anti-Lebanon.",
-      consequence: "However the fight is told, Kadesh is the town both accounts attach to the result. Seti did not destroy the Hittite kingdom, but he put Egypt back on that frontier. His son Ramses II followed him on the throne, and the northern campaign remains the military mark of Seti’s own reign.",
+      cause: "Ramesses I, first king of the Nineteenth Dynasty, occupied the throne for only about two years. His son Seti, prenomen Menmaatre, is given the years about 1290 to 1279 BC, though scribes also allow a start in 1294 and a length of eleven years, or nine, or fifteen. Abroad, prestige had frayed in the late Eighteenth Dynasty.",
+      what: "Early in the reign Seti marched north to repair that loss. The campaign survives above all as battle reliefs at Karnak. William J. Murnane read those scenes as the road to Kadesh. Anthony Spalinger treated the same seasons as Seti’s northern wars. Queen Tuya was his consort, and the heir who followed was Ramesses II.",
+      consequence: "Ramesside greatness is reckoned to begin with this restorer, not with the brief reign of Ramses I. Karnak kept the memory of the northward march. The reliefs are a war narrative pointed toward Kadesh, and Ramesses II inherited both the crown and the Syrian problem those carvings leave open.",
     },
     university: {
-      cause: "Seti I’s kingship, dated about 1290 to 1279 BC, belongs to the nineteenth dynasty that followed Ramses I. Syria was the theatre in which Egyptian power had to be shown again by an army, not assumed from a distance. He marched north and fought the Hittites, and the reign is military first because that campaign, rather than a list of temples, is what both accounts use to measure him against his neighbours.",
-      what: "The Hittite contact is the shared core, and Kadesh on the Orontes is the shared place-name. A detailed war narrative presents the capture of that Syrian town, and of Amurru, as the greatest foreign achievement, with a defending army beaten and the king entering the city. A shorter royal life records a battle with the Hittite king and allows that a subsequent treaty may have drawn the frontier at Kadesh, between the Lebanon ranges. The two mechanisms are not forced into one story.",
-      consequence: "What survives the disagreement is the town and the dynasty’s northern claim. Kadesh marks how far Seti’s Syrian effort reached, whether as a city taken or as a border named in a peace. The Hittite state was not removed. His son Ramses II followed him as king, while this reign kept the credit for putting Egypt back on the Orontes frontier during his own years.",
+      cause: "Dynastic time for this pharaoh sits in a short band inside the Nineteenth Dynasty, itself placed about 1292 to 1191 BC. His own years are printed as c. 1290 to c. 1279 BC. Variant counts allow 1294 as an opening and describe the reign as eleven regnal years, or nine, or fifteen. Ramesses I and Sitre precede him. Tuya is the chief consort. The successor is Ramesses II, with the princess Tia and possibly Henutmire among the children. The political judgement attached to those years is blunt: the father lasted two years, and the son was the true founder of Ramesside power.",
+      what: "The foreign act of the early reign was a northward expedition to recover standing partly lost in the troubled late Eighteenth Dynasty. How far the columns went is argued from the Karnak battle reliefs. Murnane’s study, The Road to Kadesh, treats those carvings as a historical narrative of Sety I’s advance. Spalinger’s integrative essay on the northern wars reads the same seasons as a sequence of campaigns. A further paper of his on Egyptian–Hittite relations at the close of the Amarna age, with notes on Hittite military practice in north Syria, sets the reign inside a longer contest. The king’s own monument remains the Karnak sequence.",
+      consequence: "Prestige restored in the north, and a dynasty whose later fame rests on this reign rather than on Ramesses I, are the results that stand without a battlefield diary. Kadesh enters as the destination interpreted from temple sculpture, not as a town whose capture, garrison, and treaty line are narrated in the short royal life. Chronology stays slightly elastic at the opening and in the length, while 1279 BC marks the close before the son. Amarna-age strategy belongs beside him because the reliefs and the northern wars are the dossier.",
     },
   },
   sources: [
@@ -1310,6 +1602,11 @@ export const setiKadesh: EraEvent = {
       publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "A pharaoh walked his fighters up toward distant hills.",
+    what: "They clashed with mountain folk. A riverside settlement marked the farthest point.",
+    consequence: "People recalled that settlement. His child wore the crown afterwards.",
+  },
 };
 
 export const setiI: EraFigure = {
@@ -1348,23 +1645,23 @@ export const senusretSemna: EraEvent = {
   fronts: ['africa'],
   countries: ['Egypt'],
   figures: ['senusret_iii'],
-  note: "Both date the reign about 1878 to 1839 BC and call him the fifth king of the twelfth dynasty, also Senwosret III and Sesostris III. Both set a stela at Semna, in Nubia, in which he says he made his boundary further south than his fathers, and both count four Nubian campaigns and forts on the southern border. One account alone dates the campaigns to years 8, 10, 16 and 19, quotes a year-16 text that puts the southern boundary at Heh, and names Buhen, Shalfak and Uronarti beside Semna. The other alone says the campaigns opened gold mines. A canal at the First Cataract, enlarged at Sehel, is told in both and is not the event marked here. Semna is not tied to a modern town.",
+  note: "Senusret III, also Senwosret and Sesostris, reigned about 1878–1839 BCE as fifth king of the Twelfth Dynasty. His Semna stela says he set the boundary farther south than his fathers. Forts at the Second Cataract faced Kerma, with further stelae at Semna and Uronarti. Four campaigns are linked to gold mines. A Year 19 advance failed when the Nile was unusually low. Lepsius copied the stela in 1845.",
   mapNote: "Semna, in Nubia, is the fort where his boundary stela stood. Neither account gives that fort a modern town, so nothing is drawn on the map.",
   levels: {
     primary: {
-      cause: "Senusret III, fifth king of the twelfth dynasty, reigned about 1878 to 1839 BC and turned his armies south into Nubia.",
-      what: "He waged four campaigns there, raised forts along the southern approach, and set up a victory stela at Semna that moved his boundary further south than his fathers’.",
-      consequence: "Nubia then had an Egyptian boundary published at Semna, and he was given a cult while he still lived.",
+      cause: "Senusret III, fifth king of Egypt’s Twelfth Dynasty, turned his armies away from the north and towards Nubia.",
+      what: "Between about 1878 and 1839 BCE he campaigned up the Nile and set a victory stela at Semna, pushing the boundary farther south than his fathers had done.",
+      consequence: "Forts along the southern river marked an Egyptian frontier, and Nubia was told that the new line must stand.",
     },
     secondary: {
-      cause: "Middle Kingdom Egypt reached a confident height under the twelfth dynasty, and Senusret III, also called Senwosret and Sesostris, was its fifth king. His dates are given as about 1878 to 1839 BC. He spent the weight of the reign on the south, where Nubia lay beyond the forts along Egypt’s edge, and where the boundary still had to be pushed and held.",
-      what: "Four campaigns carried Egyptian arms into Nubia. He built forts to hold what the army had won, and at Semna, in Nubia, a victory stela spoke in his own voice. He had made his boundary further south than his fathers, he said, and he had added to what they left him. The fort and the inscription together published the new line.",
-      consequence: "The frontier at Semna became the southern mark of the reign, held by the forts he had built along the Nubian approach. Egypt also gave him a rare honour while he lived, a cult of the kind usually reserved for gods and for kings already dead. Nubia, not a domestic quarrel, is the work these accounts leave attached to his name.",
+      cause: "Kerma, the Kushite power beyond the cataracts, was the rival his garrisons were built to watch. His throne names include Khakaure, and Greek writers later called him Sesostris, but the frontier work belongs to the Egyptian form Senwosret as well.",
+      what: "At the Second Cataract he raised fortresses as a militant screen, and he planted monumental inscriptions at Semna and at Uronarti. The Semna text demands that later officers keep the border he had drawn, and it boasts that his arm carried out what his heart planned.",
+      consequence: "A Year 8 clause still let Nubians come to the post at Mirgissa to trade, so the line was a control, not a sealed wall. In Year 19 a last push stalled because the river ran lower than usual, and the force pulled back rather than be caught in hostile country.",
     },
     university: {
-      cause: "Senusret III belongs to the phase of the Middle Kingdom in which the twelfth dynasty turned expansion into a governed frontier. He was the fifth king of that house, known also as Senwosret III and as Sesostris III, and both accounts place the reign at about 1878 to 1839 BC. The south, not the Nile valley’s internal quarrels, is the theatre they both give him.",
-      what: "The Nubian record is a run of campaigns, four of them, rather than one pitched day. Forts held the ground between seasons. At Semna he published the new line on a stela: the southern boundary stood further on than his fathers’, and what had been bequeathed was enlarged by his own action. That inscription is how the frontier was announced, at the fort which carried the name Semna.",
-      consequence: "Politically, the reign turned a direction of march into a line fixed at Semna and announced in his own words. The honour that followed was unusual: he was given a cult while he still lived, the recognition both accounts record. Four southern campaigns, the forts beside them, and that Semna boundary are the deeds on which the reign stands. Later kings inherited a published southern edge instead of an unmarked Nubian approach.",
+      cause: "Middle Kingdom policy in the south was ideological as well as military. The king’s voice on stone — I have made my boundary further south than my fathers; I have added to what was bequeathed to me — casts expansion as a bequest carried through by personal action. That rhetoric, addressed to future authorities, tried to freeze a frontier in the duties of later governors.",
+      what: "Archaeology and copying history part company with the regnal diary. Karl Lepsius recorded the Semna monument in 1845. Centuries afterwards, Eighteenth Dynasty builders lifted the stones into shrines serving a mortuary cult, so the same blocks later advertised piety as well as conquest. Gold extracted after the Nubian wars is cited as a reason Egyptian prestige in foreign commerce rose.",
+      consequence: "The reign’s close, about 1839, left Amenemhat III to inherit both the forts and the claim. Whether four separate campaigns are the right tally, or whether the Year 19 retreat shows the limit of a low inundation, does not erase the political fact: a published southern border now stood at Semna, policed from the cataract forts and taught to the next generation of officials.",
     },
   },
   sources: [
@@ -1377,6 +1674,11 @@ export const senusretSemna: EraEvent = {
       publisher: "World History Encyclopedia",
     },
   ],
+  story: {
+    cause: "Senusret III, number five in dynasty twelve, ruled near 1878 until 1839. His soldiers marched down into Nubia.",
+    what: "Four pushes hit that region. He built strongholds beside the track. A Semna triumph stone shoved his border past earlier dads.",
+    consequence: "Nubia showed an Egyptian border posted at Semna. People worshipped him during his lifetime.",
+  },
 };
 
 export const senusretIii: EraFigure = {
@@ -1403,24 +1705,53 @@ export const ashurUballitBabylon: EraEvent = {
   fronts: ['asia'],
   countries: ['Assyria', 'Babylon'],
   figures: ['ashur_uballit_i'],
-  note: 'The reign is not one pair of years. World History Encyclopedia and Encyclopaedia Britannica print about 1365 to 1330 BC. Wikipedia prints about 1364 to 1328 BC and calls him the first king of the Middle Assyrian period, the label the Britannica life also uses when it says he initiated that period. The march is told two ways. Wikipedia says that after Burna-Buriash II died, a revolt killed his grandson Kara-hardash, that he invaded Babylon, and that he set Kurigalzu II on the throne. It also names a fight at Sugagu, south of Assur, before a further invasion. The other narrative says he had married his daughter to the Kassite ruler, that the Kassite faction murdered the king and raised a pretender, and that he marched into Babylonia to avenge his son-in-law. Britannica does not describe that march. It says he was later allied with the Kassite successors, influenced them by intermarriage, and dominated Babylonia. The ravaging of Nineveh, and the sending of Ishtar’s image to Egypt, are in that life alone. Sugagu is not in the other accounts, so no second point is drawn.',
+  note: "Wikipedia dates Ashur-uballit I about 1364–1328 BC, calls him the first king of Middle Assyria, and says that after Burna-Buriash II died he invaded Babylon and established Kurigalzu II. It also records a fight at Sugagu. World History Encyclopedia says he married his daughter to the Kassite ruler, that the Kassite faction murdered the king and raised a pretender, and that he marched into Babylonia to avenge his son-in-law. The year 1365 BC is a conventional rounding of the reign’s start beside the 1364 BC figure.",
   mapNote: 'Babylon, in Babil Governorate in Iraq, is the city named for the murder and for the march into Babylonia. No second town is given in both accounts, so only Babylon is marked.',
   levels: {
     primary: {
-      cause: 'Ashur-uballit I ruled Assyria from about 1365 to 1330 BC, and marriage tied his house to the Kassite kings of Babylon.',
-      what: 'A king in Babylon was murdered, a pretender took the throne, and Ashur-uballit marched into Babylonia.',
-      consequence: 'That march carried Assyria into the Kassite succession, with Babylon the city the crisis turned upon.',
+      cause: "Ashur-uballit, king in Assur, married his daughter into the Kassite house that ruled Babylon.",
+      what: "Murder followed inside that court, a pretender was raised, and the Assyrian led his soldiers into Babylonia.",
+      consequence: "The march dragged Assur into the Kassite succession and showed it could decide who sat over Babylon.",
     },
     secondary: {
-      cause: 'Assyria in the fourteenth century was rising out of a long subordination to Mitanni. Ashur-uballit I is the king set over that change, and his reign is printed as about 1365 to 1330 BC. He was also tied to the south. Marriage connected him with the Kassite line that ruled Babylon, which meant a violent change of king there could not stay a purely local quarrel.',
-      what: 'The break came in Babylon. A king was murdered there and a pretender was placed on the throne. Ashur-uballit then marched into Babylonia. A second telling calls that movement an invasion of the city. Between them the action is the same: after the killing and the new claimant, the Assyrian king took his army south into Babylonia.',
-      consequence: 'Babylon’s succession was no longer settled only among the Kassites. An Assyrian king had marched in because the throne had been seized after a murder, and the city remained the place by which that intervention was remembered. He did not erase the Kassite kingdom. What changed was that Assyria could reach into Babylon and treat its crown as a matter for war.',
+      cause: "His father Eriba-Adad had already loosened a half-century of Hurrian sway. Defeat of the Mitannian Shuttarna III then made this reign the opening of Middle Assyrian power, dated about 1364 to 1328 BC.",
+      what: "Disorder after Burna-Buriash II died gave the pretext. The Assyrian enthroned Kurigalzu II, having lost a grandson, Kara-hardash, in the uprising. The intervention defended the marriage tie as well as Assyrian advantage.",
+      consequence: "The new Babylonian king proved disloyal, invaded, and was halted at Sugagu, south of Assur. A counter-invasion imposed a treaty and took territory in central Mesopotamia. Assur kept the advantage in the peace that followed.",
     },
     university: {
-      cause: 'Ashur-uballit I is remembered as the king who opened the Middle Assyrian period, and the reign printed for him runs about 1365 to 1330 BC. That label marks Assyria’s emergence from under Mitanni into a kingdom able to deal with the other great powers as a principal, not a dependant. The same life is tied to Babylon by marriage with the Kassite dynasty. A bond of that kind turned a change of ruler in the southern capital into a question Assyria would answer with an army.',
-      what: 'The occasion was a murder in Babylon, after which a pretender occupied the throne. Ashur-uballit marched into Babylonia. One narrative stretches the crisis across an invasion of the city and a later return. The other compresses it into one prompt march against the pretender. Nothing in the overlap requires those extra stages. The common deed is the march into Babylonia once the king had been killed and replaced.',
-      consequence: 'The lasting change was that Assyria could impose itself on a Kassite crisis in Babylon. The southern kingdom continued, but its crown had been the object of an Assyrian march, and that precedent belonged to the new Middle Assyrian kingdom rather than to the years of Mitanni oversight. Later arguments about how completely he mastered Babylonia go beyond the march itself. The outcome held in common is the intervention after the murder.',
+      cause: "Jan van der Crabben’s compressed history has the marriage end in disaster: a Kassite faction killed the king, installed a pretender, and then faced an Assyrian entry that avenged the son-in-law. The fuller royal sequence names the bride Muballitat-Sherua, allows that she married Burna-Buriash II, and treats the victim of the revolt as the grandson Kara-hardash rather than the daughter’s husband. The marriage, the palace bloodshed, and the Assyrian march remain, while the identity of the dead man does not.",
+      what: "Middle Assyrian emergence is tied to this reign, successor of Eriba-Adad I and predecessor of Enlil-nirari, with the Mitannian Shuttarna III among the defeated. The Babylonian intervention is remembered as the first of a series. Placing Kurigalzu II on the throne answered the revolt. When that client turned, the battle at Sugagu, not far south of the capital, stopped the Babylonian army before a further invasion recovered central Mesopotamian districts and forced terms.",
+      consequence: "The reign’s close is given as about 1328 BC, slightly aside from roundings that prefer 1365 to 1330. Amarna letter EA 16 belongs to his correspondence with Egypt, evidence that Assur now spoke to pharaohs as a kingdom, not a Mitannian dependency. The Babylonia march is the domestic proof of the same rise: marriage opened the door, murder pulled the army through it, and the Kassite throne did not emerge independent of Assur.",
     },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Ashur-uballit_I",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.worldhistory.org/article/106/history-of-assyria/",
+      publisher: "World History Encyclopedia",
+    },
+  ],
+  story: {
+    cause: "A northern ruler had wed into a rich southern family.",
+    what: "Someone killed the crowned man. A stranger sat down, so soldiers came.",
+    consequence: "His soldiers stepped into the quarrel over who should rule.",
+  },
+};
+
+export const ashurUballitI: EraFigure = {
+  id: 'ashur_uballit_i',
+  name: 'Ashur-uballit I',
+  role: 'King of Assyria',
+  country: 'Assyria',
+  allegiance: 'Assyria',
+  note: 'Wikipedia dates the reign about 1364 to 1328 BC. The other two accounts print about 1365 to 1330 BC, which is the span used here. Wikipedia alone names the grandson Kara-hardash, the fight at Sugagu, and Kurigalzu II. One account says he marched to avenge a son-in-law. Britannica, instead of the march, says he dominated Babylonia by intermarriage and a later alliance. Those extras stay here.',
+  bio: {
+    primary: 'Ashur-uballit I was king of Assyria from about 1365 to 1330 BC. Marriage linked him to the Kassite rulers of Babylon, and he marched into Babylonia after a king there was murdered and a pretender enthroned.',
+    secondary: 'Ashur-uballit I ruled Assyria in the years given as about 1365 to 1330 BC, the reign in which that kingdom is said to have entered its Middle Assyrian age. He was connected by marriage to the Kassite dynasty at Babylon. When a king in the city was killed and a pretender took the throne, he marched into Babylonia. The life they share is that king, that marriage, and that march.',
+    university: 'Historians place Ashur-uballit I at the opening of Assyria’s stronger age, the Middle Assyrian kingdom, on a throne dated about 1365 to 1330 BC. What can be said without preferring one chronicle is deliberately narrow. A marriage alliance fastened him to the Kassite court at Babylon. When that court killed its king and seated a rival, he answered by leading an army into Babylonia. Those three points, the dated reign, the alliance, and the southern campaign, are the whole of this life.',
   },
   sources: [
     {
@@ -1438,21 +1769,6 @@ export const ashurUballitBabylon: EraEvent = {
   ],
 };
 
-export const ashurUballitI: EraFigure = {
-  id: 'ashur_uballit_i',
-  name: 'Ashur-uballit I',
-  role: 'King of Assyria',
-  country: 'Assyria',
-  allegiance: 'Assyria',
-  note: 'Wikipedia dates the reign about 1364 to 1328 BC. The other two accounts print about 1365 to 1330 BC, which is the span used here. Wikipedia alone names the grandson Kara-hardash, the fight at Sugagu, and Kurigalzu II. One account says he marched to avenge a son-in-law. Britannica, instead of the march, says he dominated Babylonia by intermarriage and a later alliance. Those extras stay here.',
-  bio: {
-    primary: 'Ashur-uballit I was king of Assyria from about 1365 to 1330 BC. Marriage linked him to the Kassite rulers of Babylon, and he marched into Babylonia after a king there was murdered and a pretender enthroned.',
-    secondary: 'Ashur-uballit I ruled Assyria in the years given as about 1365 to 1330 BC, the reign in which that kingdom is said to have entered its Middle Assyrian age. He was connected by marriage to the Kassite dynasty at Babylon. When a king in the city was killed and a pretender took the throne, he marched into Babylonia. The life they share is that king, that marriage, and that march.',
-    university: 'Historians place Ashur-uballit I at the opening of Assyria’s stronger age, the Middle Assyrian kingdom, on a throne dated about 1365 to 1330 BC. What can be said without preferring one chronicle is deliberately narrow. A marriage alliance fastened him to the Kassite court at Babylon. When that court killed its king and seated a rival, he answered by leading an army into Babylonia. Those three points, the dated reign, the alliance, and the southern campaign, are the whole of this life.',
-  },
-  sources: ashurUballitBabylon.sources,
-};
-
 const ashurUballitBabylonPlace: EraLine = {
   id: 'ashur_uballit_babylon_place',
   name: 'Babylon',
@@ -1462,7 +1778,20 @@ const ashurUballitBabylonPlace: EraLine = {
   mover: 'Assyria',
   summary: 'Ashur-uballit I marched into Babylonia after a king in Babylon was murdered and a pretender took the throne.',
   waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
-  sources: ashurUballitBabylon.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Ashur-uballit_I',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/article/106/history-of-assyria/',
+      publisher: 'World History Encyclopedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Ashur-uballit-I',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
 };
 
 export const uluburun1320: EraEvent = {
@@ -1474,25 +1803,51 @@ export const uluburun1320: EraEvent = {
   fronts: ['mediterranean', 'anatolia_and_levant'],
   countries: ['Anatolia'],
   figures: [],
-  note: 'The year is not one numeral in every account. Wikipedia reports a study that rounds the sinking to 1320 plus or minus 15 years, and it also discusses a tree-ring reading near 1305 BC and a later suggestion near 1327 BC. The Institute of Nautical Archaeology prints about 1320 plus or minus 15 BC. World History Encyclopedia prints 1330 to 1300 BCE. About 1320 BC is used because that figure is the one two of the accounts print. Wikipedia places the wreck in the Mediterranean south of Kaş. The encyclopedia spells the town Kas and says the ship, perhaps from Phoenicia or Canaan, may have left a port in southern Lycia on the way to the Greek mainland. The institute says the wreck lay off the Mediterranean coast near Kaş and was found in 1982 by a sponge diver. Excavation from 1984 to 1994 is in the Wikipedia account and in the institute’s. The encyclopedia says the dig began in 1984, and that the largest cargo was copper ingots, 348 of them, about 10 tons, from Cyprus. Those weights are not repeated on the other pages. No ancient captain is named.',
+  note: "Manning’s Bayesian rounding gives 1320 BC, plus or minus fifteen years. Kuniholm’s revised dendrochronology suggests about 1327 BC, after he warned that the timber sample was too poor for a strong date. A historical bracket places the sinking between 1330 and 1300 BC off Lycia and calls the ship probably Phoenician or Canaanite. The Nefertiti scarab supplies a terminus. Depths and the distance from Kaş belong to the site description. No captain is named.",
   mapNote: 'Kaş, on the Turkish coast, is the town named for the wreck, which lay in the Mediterranean just off that shore. One account spells the town Kas. The mark is the town.',
   levels: {
     primary: {
-      cause: 'Bronze Age merchants sent ships across the Mediterranean with cargoes of copper, and one of those ships never reached a harbour.',
-      what: 'About 1320 BC a trading ship sank in the sea off Kaş, a town on the coast of Turkey.',
-      consequence: 'The copper ingots in the hull show a cargo moving between the eastern lands and the Greek world.',
+      cause: "Merchants of the Late Bronze Age were sending ships across the eastern seas with mixed cargoes from many lands.",
+      what: "One of those ships sank off Kaş, on the coast of Turkey, late in the fourteenth century BC.",
+      consequence: "The hull settled on the seabed below a cape, and the lost voyage stayed on the bottom until divers found it.",
     },
     secondary: {
-      cause: 'By the fourteenth century the eastern Mediterranean carried merchant ships as well as armies. Copper for bronze moved along that sea toward the Greek mainland, and the coast of Turkey lay on the way. Kaş, spelled Kas in one account, is the town named where one of those ships was lost. The sinking is a trading voyage that ended in the water, not a battle between fleets.',
-      what: 'About 1320 BC the ship sank off Kaş, in the Mediterranean along the Turkish coast. The accounts call it a trading vessel of the Bronze Age, heavy with goods, and they send it toward the Greek mainland rather than home to a harbour in the east. Where it had loaded is told more fully on one page than on the other. The town, the sea, and the year of the loss are what the accounts fix together.',
-      consequence: 'What the sea kept was a cargo, and copper ingots were the largest part of it. They are the kind of raw metal eastern workshops shipped toward bronze-working lands in the Aegean. The ancient fact is the voyage: a single hull off Kaş was carrying the metal of the age between the eastern ports and Greece.',
+      cause: "In the Amarna age, copper, timber, and gifts moved so widely that a hull’s contents cannot prove every harbour on the route. Stockpiles and resale at cosmopolitan markets, Cyprus among them, mixed goods from Egypt, Anatolia, and the Levant. The vessel known from this wreck is thought to have begun in Phoenicia or Canaan.",
+      what: "She went down off Kas, on the Lycian shore, inside the years 1330 to 1300 BC. The site lies about fifty metres off the eastern face of Uluburun, a name that means Grand Cape, and about six miles southeast of Kaş, on an uneven shelf from roughly forty-four to fifty-two metres deep, with objects down toward sixty-one metres. A gold scarab engraved with Nefertiti’s name means the loss cannot predate her.",
+      consequence: "Pottery points to the end of the Amarna period. A radiocarbon study rounds the most likely sinking to 1320 BC, give or take fifteen years. Peter Kuniholm’s tree-ring reading, first cautious because the timber sample was poor, was later revised to about 1327 BC. The working conclusion is a wreck at the close of the fourteenth century.",
     },
     university: {
-      cause: 'The Late Bronze Age economy depended on moving copper by sea, because bronze could not be made from what every coast already had. A wreck froze one such voyage in place. Off Kaş, on the Turkish shore of the Mediterranean, a merchant ship of that century went down with the cargo still aboard. No king’s name is attached to the hull. The event is the ship and the shore.',
-      what: 'About 1320 BC is the year attached to the sinking where the studies print a single figure, and it falls in the late fourteenth century in which the accounts place the wreck. The position is the Mediterranean water off Kaş, Turkey. One narrative has the ship perhaps calling at a port in ancient Lycia before heading for the Greek mainland. The other has it sailing west toward a Mycenaean city. Greece is the direction they share. A home port is not named alike, so the voyage is left without one.',
-      consequence: 'The yield is the cargo rather than a list of the dead. Copper ingots formed the bulk of what the ship carried, the raw material of bronze, and they tie an unnamed crew off the Turkish coast to the metal trade of the eastern Mediterranean. For the fourteenth century itself the fact is plain: a laden trader sank off Kaş and took a cargo of copper down with it.',
+      cause: "Fixing a year for the Uluburun hull is a contest among laboratory methods and one royal jewel, not a line in a king-list. Ceramic style puts the loss late in the Amarna period. The scarab cut with Nefertiti’s name is a terminus: construction and sinking cannot sit before her lifetime. Dendrochronology on Anatolian cedar first carried an explicit warning that sample quality would not support an especially strong result, then, after the regional tree-ring sequence had been radiocarbon-calibrated, offered a figure near 1327 BC. Those limits frame a voyage. They do not name its owner or its captain.",
+      what: "Manning and colleagues dated short-lived plants from the site, rope and dunnage among them, against a cedar sample from the keel read as a terminus post quem for the building of the ship. The two phases constrain each other. Bayesian statistics produced ranges of varying probability, and the preferred sinking was rounded to 1320 plus or minus fifteen years. The findspot is the shelf east of the cape, fifty metres offshore in the approaches of Antalya. A parallel historical bracket simply sets the disaster between 1330 and 1300 BC off Lycia and judges the merchantman probably Canaanite or Phoenician.",
+      consequence: "Because goods from Cyprus, Egypt, Anatolia, and the Levant were traded, stored, and sold on at emporia, the lading cannot be turned into a sure list of ports before or after the disaster. What the seabed does fix is a merchantman lost at the close of the fourteenth century, inside a window that the radiocarbon rounding and the broader Late Bronze bracket both occupy. No master’s name survives. The remainder of the argument is whether 1320, 1327, or an undivided late-Amarna span should be printed as the year.",
     },
   },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Uluburun_shipwreck",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.worldhistory.org/Uluburun_Shipwreck/",
+      publisher: "World History Encyclopedia",
+    },
+  ],
+  story: {
+    cause: "Traders loaded boats with red metal and hoped for a safe landing.",
+    what: "A laden boat dropped under the waves beside a Turkish cape.",
+    consequence: "Chunks of red metal lay in the wreck. They reveal goods travelling toward far shores.",
+  },
+};
+
+const uluburun1320Place: EraLine = {
+  id: 'uluburun_1320_place',
+  name: 'Kaş',
+  from: '-1320',
+  to: '-1320',
+  domain: 'sea',
+  mover: 'traders',
+  summary: 'About 1320 BC a trading ship sank off Kaş on the Turkish coast, carrying a cargo of copper.',
+  waypoints: [{ name: 'Kaş', lat: 36.1993752, lng: 29.6413365 }],
   sources: [
     {
       url: 'https://en.wikipedia.org/wiki/Uluburun_shipwreck',
@@ -1509,18 +1864,6 @@ export const uluburun1320: EraEvent = {
   ],
 };
 
-const uluburun1320Place: EraLine = {
-  id: 'uluburun_1320_place',
-  name: 'Kaş',
-  from: '-1320',
-  to: '-1320',
-  domain: 'sea',
-  mover: 'traders',
-  summary: 'About 1320 BC a trading ship sank off Kaş on the Turkish coast, carrying a cargo of copper.',
-  waypoints: [{ name: 'Kaş', lat: 36.1993752, lng: 29.6413365 }],
-  sources: uluburun1320.sources,
-};
-
 export const durKurigalzu: EraEvent = {
   id: 'dur_kurigalzu',
   date: '-1375',
@@ -1530,35 +1873,40 @@ export const durKurigalzu: EraEvent = {
   fronts: ['asia'],
   countries: ['Babylon'],
   figures: [],
-  note: 'The founder is not one king. Wikipedia says Kurigalzu I, a Kassite king of Babylon who died about 1375 BC, founded the city, and that it was abandoned about 1155 BC after the Kassite dynasty fell. It places the mound in Baghdad Governorate, about 30 kilometres west of central Baghdad, near the Tigris and the Diyala. Britannica says the city was founded either by Kurigalzu I, about 1400 to about 1375 BC, or by Kurigalzu II, about 1332 to 1308 BC, and it calls the place a fortified royal residence near Babylon. Both give the modern name Aqar Quf. The year 1375 BC is the numeral both attach to Kurigalzu I, not a foundation day they print in common, and neither king is chosen over the other. Excavation years differ, 1942 to 1945 on one page and 1943 to 1945 on the other.',
+  note: "Wikipedia says Kurigalzu I, who died about 1375 BC, founded Dur-Kurigalzu near the Tigris and the Diyala, about 30 kilometres west of central Baghdad, and that the city was abandoned about 1155 BC. Encyclopaedia Britannica calls it a fortified Kassite residence near Babylon and allows either Kurigalzu I (about 1400–1375 BCE) or Kurigalzu II (about 1332–1308 BCE). Both give the modern name Aqar Quf. The year 1375 BC is the date both attach to Kurigalzu I, not a foundation day they print in common.",
   mapNote: 'Aqar Quf, in Iraq, is the modern name both accounts give for Dur-Kurigalzu, the city a Kassite king named Kurigalzu founded in southern Mesopotamia. The mark sits on that site.',
   levels: {
     primary: {
-      cause: 'Kassite kings ruled in southern Mesopotamia, and a king of that line named Kurigalzu founded a city of his own.',
-      what: 'He called it Dur-Kurigalzu. The same place is Aqar Quf, in the south of Mesopotamia, in what is now Iraq.',
-      consequence: 'The new city held a ziggurat and a palace, a Kassite foundation raised by a king whose dynasty ruled Babylon.',
+      cause: "Kassite monarchs who held Babylon wanted a fresh fortified seat on the southern Mesopotamian plain.",
+      what: "A ruler called Kurigalzu gave the new city his name, Dur-Kurigalzu, the mound known today as Aqar Quf in Iraq.",
+      consequence: "The foundation stood near older Babylon as a royal residence of that dynasty, separate from the ancient capital.",
     },
     secondary: {
-      cause: 'Kassite kings were the rulers of Babylon in this age, and one of them bore the name Kurigalzu. In southern Mesopotamia, in the land that is now Iraq, he founded a city. The foundation gave the dynasty a place that carried his name, distinct in the record from Babylon itself even though its builder was a king of that realm.',
-      what: 'The foundation was called Dur-Kurigalzu, and it is also Aqar Quf, in southern Mesopotamia in Iraq. Builders gave it a ziggurat and a palace, so the place reads as a royal centre and not as a wayside fort. One account credits Kurigalzu I. The other allows that king or Kurigalzu II. The shared founder is a Kassite king named Kurigalzu.',
-      consequence: 'Southern Mesopotamia thereby gained a Kassite city that still carries Kurigalzu’s name at Aqar Quf. Babylon remained the great capital, while this foundation showed the dynasty planting a new seat in the same land. The ziggurat and the palace are what the ruins are known for. The choice between two kings of the same name does not remove the city.',
+      cause: "The tell lies in Baghdad Governorate, about thirty kilometres west of the modern city centre, near where the Tigris meets the Diyala. That confluence gave the new residence river traffic without planting it inside Babylon itself.",
+      what: "Kurigalzu I, who died about 1375 BC, is credited with the foundation, and a ziggurat still rises on the mound. The enclosed area is given as 225 hectares. Mud-brick temples and a palace quarter filled the interior of the new seat.",
+      consequence: "Taha Baqir and Seton Lloyd excavated in 1942 to 1945. After the Kassite dynasty fell, about 1155 BC, the city is said to have been abandoned. Cuneiform tablets from those seasons still name the royal seat.",
     },
     university: {
-      cause: 'Kassite rule in Babylonia is often told as a long occupation of an older capital. Dur-Kurigalzu shows another gesture. A king of that dynasty, Kurigalzu, founded a city in southern Mesopotamia and put his name on it. The foundation belongs to the centuries when Kassite kings held the south, and it is remembered in Iraq under the name Aqar Quf. A new royal centre is itself a political act.',
-      what: 'The toponym is double. Dur-Kurigalzu is the ancient name, and Aqar Quf is the name the site carries now. Both place it in southern Mesopotamia, now Iraq. Inside it stood a ziggurat and a palace, the monumental pair associated with the foundation. Attribution of the founder splits. One narrative specifies Kurigalzu I. The other leaves the work to Kurigalzu I or to Kurigalzu II. The pages support a founder named Kurigalzu.',
-      consequence: 'The result is a Kassite landmark that outlasts the argument about its founder. Aqar Quf still names Dur-Kurigalzu, and the ziggurat and palace identify it as a built seat of that dynasty rather than as a battlefield. Babylon was not replaced. The south acquired another royal city, founded by Kurigalzu, and that city is the event. What remains is a named foundation, a tower, and a palace, which is as much as the accounts fix between them.',
+      cause: "Foundation credit is the real crux. Kurigalzu I, with a death about 1375 BC and a span sometimes opened near 1400 BC, is one candidate. Kurigalzu II, placed about 1332 to 1308 BCE, is the rival candidate. On either naming the builders were later Kassite royalty, and the place was a fortified residence near Babylon in southern Mesopotamia, now Iraq. The modern name Aqar Quf, also written Aqarquf, attaches to the same mound. The numeral 1375 BC belongs to the first Kurigalzu, not to a foundation ceremony fixed to a single day.",
+      what: "Survey data add a confluence setting, some thirty kilometres or nineteen miles west of central Baghdad, and a surface of 225 hectares, about 560 acres. The ziggurat is the landmark visitors still see. Egyptian scribes thought the toponym worth listing in the funerary temple of Amenhotep III at Kom el-Hettan, a sign that the Kassite foundation was known on the Nile while it still functioned. That listing does not decide which Kurigalzu laid the first brick.",
+      consequence: "Abandonment is tied to the Kassite collapse about 1155 BC. Excavation history begins with the Iraqi and British seasons of the 1940s under Baqir and Lloyd, with further texts published by O. R. Gurney. The historical claim that survives either attribution is modest and solid: a Kassite king built a second royal city beside Babylon and gave it his name.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Dur-Kurigalzu',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Dur-Kurigalzu",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Dur-Kurigalzu',
-      publisher: 'Encyclopaedia Britannica',
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/place/Dur-Kurigalzu",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Rulers from a foreign clan wanted a town of their own.",
+    what: "They built houses in the hot south. A tall brick tower stood beside them.",
+    consequence: "That fresh town kept a tower and a grand house.",
+  },
 };
 
 const durKurigalzuPlace: EraLine = {
@@ -1570,7 +1918,16 @@ const durKurigalzuPlace: EraLine = {
   mover: 'Kassites',
   summary: 'A Kassite king named Kurigalzu founded Dur-Kurigalzu, the city also called Aqar Quf, in southern Mesopotamia.',
   waypoints: [{ name: 'Aqar Quf', lat: 33.3612801, lng: 44.1902275 }],
-  sources: durKurigalzu.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Dur-Kurigalzu',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Dur-Kurigalzu',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
 };
 
 export const tutankhamunMemphis: EraEvent = {
@@ -1612,6 +1969,11 @@ export const tutankhamunMemphis: EraEvent = {
       publisher: 'World History Encyclopedia',
     },
   ],
+  story: {
+    cause: "The last ruler had parked everyone in a lonely desert town.",
+    what: "A young boy quit the desert. He shifted home beside a broad river.",
+    consequence: "Holy houses opened again. People called him by a different title.",
+  },
 };
 
 export const tutankhamun: EraFigure = {
@@ -1654,31 +2016,39 @@ export const thutmoseIEuphrates: EraEvent = {
   fronts: ['africa', 'anatolia_and_levant'],
   countries: ['Egypt'],
   figures: ['thutmose_i'],
-  note: 'Wikipedia dates the reign about 1506 to 1493 BC, and a minority scheme on that page gives 1526 to 1513 BC. Britannica calls him an 18th-dynasty king who flourished in the 2nd millennium BCE and does not print those years. Wikipedia says he campaigned in the Levant and in Nubia and set the Euphrates as Egypt’s northern border. Britannica says that after the Nubian war he reached the Euphrates near Carchemish in Syria, and that a Nubian text already claimed that river as his border. Carchemish is not on the other page, so it is not marked. The Nubian sites are not the same town: Wikipedia names a fortress at Tombos, and Britannica names a boundary at Kurgus. Neither town is used.',
+  note: "Encyclopaedia Britannica says that after his Nubian war Thutmose I reached the Euphrates near Carchemish while pursuing the Hyksos, and that a Nubian text already claimed the river as his border. Wikipedia dates a reign of 10 to 12 years to 1506–1493 BC on the low chronology, 1526–1513 BC on the high chronology, or 1493–1483 BC in Cooney’s scheme, and records the prenomen and the Karnak pylons. Britannica’s office date is 1493–1482 BC. Carchemish is not repeated in the Wikipedia extract, so the mapped claim stays on the river rather than on that town.",
   levels: {
     primary: {
-      cause: 'Thutmose I became king of Egypt after Amenhotep I and led the army past the frontiers he inherited.',
-      what: 'He campaigned in Nubia and carried Egypt’s northern border to the Euphrates.',
-      consequence: 'The river he reached stood as the northern limit claimed for the Egyptian realm.',
+      cause: "Youthful Thutmose succeeded Amenhotep upon the Egyptian throne and drove his host past the frontiers that house had held.",
+      what: "Southern fighting in Nubia came before a northward chase of the Hyksos, which carried soldiers to the Euphrates in Syria.",
+      consequence: "A southern inscription already named that waterway as his limit, so the march made a boast into a journey actually completed.",
     },
     secondary: {
-      cause: 'Amenhotep I was followed by Thutmose I, a king of the 18th dynasty. The frontiers of that inheritance did not bound the reign. Egypt already stood in Nubia and looked north, and the new king spent his army on pushing both edges farther out.',
-      what: 'In the south he waged a Nubian war, going up the Nile beyond the line his predecessor had held. Towards the north he reached the Euphrates and treated that river as Egypt’s border. The southern war and the northern march are the two expansions the reign is known for.',
-      consequence: 'Egypt under this king claimed a northern limit on the Euphrates and a hold in Nubia deeper than the frontier he found. The river is the mark both narratives give the reign, with the Nubian campaign beside it. The realm he left ran to that water.',
+      cause: "He was the third monarch of the Eighteenth Dynasty, son of Senseneb, with Ahmose and Mutnofret beside him, and Hatshepsut among his children. Royal style called him a strong bull beloved of Maat and Djehutymes, born of Thoth.",
+      what: "Once the Nubian war was over he pressed the pursuit of Asiatic princes who had lately dominated the Nile valley, halting in the Euphrates country near Carchemish. The advance showed reach, not a settled occupation of the far bank.",
+      consequence: "Karnak received pylons, a pair of obelisks, and a hypostyle hall. The boundary claim cut in Nubia shows the river was treated as the edge of the realm even before the Syrian foray.",
     },
     university: {
-      cause: 'Accession after Amenhotep I opened an 18th-dynasty reign remembered for the distance of its wars. Power along the Nubian Nile, and a road towards the north, were already open to a king willing to use them. Thutmose I put the army onto both, treating the southern country and the northern river as one question of frontier rather than as a season of building at home.',
-      what: 'Southward, the reign went past the Nubian frontier it inherited. Northward, it reached the Euphrates. One narrative states the outcome as a northern border fixed on that river after campaigns in Nubia and in the lands beyond Egypt. The other places the march to the river after the Nubian war. No town on the bank is named alike. The deed in common is arrival at the Euphrates and the claim that the river bounded Egypt on the north.',
-      consequence: 'The reign stretched Egypt from a deeper Nubian frontier to the Euphrates. Which fort or which town beside that river belonged to the march is not common to the narratives, so those sites stay out of the result. What both leave standing is the king, the Nubian campaign, and a northern border on the Euphrates, the limit he claimed for the realm he handed on.',
+      cause: "Chronology for this short reign is not a single pair of years. A low count runs from 1506 to 1493 BC, a high count from 1526 to 1513, and Cooney has preferred 1493 to 1483. An office date of 1493 to 1482 BC also circulates, beside a floruit set only in the second millennium. Ten to twelve regnal years are the common span. The prenomen Aa-kheperkare and the Horus name Kanakht Merymaat belong to the titulary carved for him, and his burial history runs through KV20, later KV38, with a mummy whose identification from the Deir el-Bahri cache is disputed.",
+      what: "The campaign paragraph places the Euphrates thrust after the Nubian war and frames it as continued pursuit of the Hyksos, the Asiatic rulers recently dominant in Egypt. One Nubian text states that he claimed the river as his border already before that Syrian foray, so the advance confirmed a frontier announced in the south rather than inventing it on the bank. The vicinity of Carchemish is the landmark attached to the crossing zone.",
+      consequence: "Building at Karnak, including the fourth and fifth pylons, advertised the reign in Thebes, yet the historical weight sits on the river claim. Egypt’s northern horizon was now spoken of as the Euphrates, and the king’s death is variously put at 1493 or within the 1480s. Later memory could therefore treat him as the predecessor who had already surprised the north, the standard against which Thutmose III’s Mitannian war was measured.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Thutmose_I', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Thutmose-I',
-      publisher: 'Encyclopaedia Britannica',
+      url: "https://en.wikipedia.org/wiki/Thutmose_I",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Thutmose-I",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "A new ruler pushed his fighters beyond the old edge.",
+    what: "They marched south, then north, until a wide water stopped them.",
+    consequence: "That wide water marked how far his land could stretch.",
+  },
 };
 
 export const thutmoseI: EraFigure = {
@@ -1693,7 +2063,13 @@ export const thutmoseI: EraFigure = {
     secondary: 'Thutmose I succeeded Amenhotep I as king of Egypt in the 18th dynasty. His wars took him through Nubia, past the frontier he inherited, and on to the Euphrates, which he claimed as the northern border. The life they share is that succession and those two directions of war.',
     university: 'Thutmose I belongs to the 18th dynasty as the king who followed Amenhotep I and extended Egypt in two directions. A Nubian war carried him beyond the older southern frontier. A northern march carried him to the Euphrates, treated as the border of the realm. Towns along those roads are not agreed, so they are not part of this life. The king, the southern war, and the river border are.',
   },
-  sources: thutmoseIEuphrates.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Thutmose_I', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Thutmose-I',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
 };
 
 export const mursiliArzawa: EraEvent = {
@@ -1705,31 +2081,39 @@ export const mursiliArzawa: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Hittites'],
   figures: ['mursili_ii'],
-  note: 'The reign is not one span. Wikipedia prints about 1321 to 1295 BC on the short chronology and about 1330 to 1295 BC on the middle chronology. Britannica prints about 1346 to about 1320 BC. Wikipedia names Uhhaziti as the king of Arzawa whom Mursili resisted, and a fight at Ganuvara in his ninth year. Those names are not on the Britannica page. Both call him a son of Suppiluliuma who fought the Kaska in the north and campaigned against Arzawa in the west. Arzawa is a kingdom, not a town both pages pin, so no place is marked. Carchemish appears as a brother’s viceroyalty, not as the field of this campaign.',
+  note: "The short chronology dates the accession to 1321 BC and the reign to about 1295 BC; the middle chronology prefers a start near 1330 BC. A floruit of about 1400 to 1301 BC supplies no regnal endpoints. Uhhaziti, Nuvanza, and Ganuvara come from the annals. Carchemish under Shar-Kushukh, Amurru, and ten Kaska operations come from the political summary. Arzawa is a kingdom, and no single town is fixed as the battlefield.",
   levels: {
     primary: {
-      cause: 'Mursili II, son of Suppiluliuma, took the Hittite throne while hostile neighbours pressed the kingdom.',
-      what: 'He made war on the Kaska in the north and campaigned against Arzawa, the western kingdom.',
-      consequence: 'The western campaign met a serious threat to the Hittite realm, and the northern fighting went on with it.',
+      cause: "Hostile neighbours treated the new Hittite ruler as too young to fear, and trouble rose on more than one frontier.",
+      what: "Mursili II punished the Kaska in the northern mountains and made war on Arzawa in the west.",
+      consequence: "The western kingdom, a serious danger to the realm, was met in arms, while the north still needed season after season of force.",
     },
     secondary: {
-      cause: 'Suppiluliuma’s son Mursili II became king of the Hittites when the realm’s enemies did not wait on a new reign. In the north the Kaska were a standing danger. In the west the kingdom of Arzawa was strong enough to rank among the gravest troubles of his early years.',
-      what: 'He answered the north with campaign after campaign against the Kaska. He answered the west with a war on Arzawa. That western effort is called a success against the kingdom, and it is also told as resistance to Arzawan aggression. The action in common is a Hittite campaign in the west, aimed at Arzawa, while the Kaska remained a northern war.',
-      consequence: 'Arzawa did not stay an unanswered danger on the western side of the Hittite kingdom. Mursili’s campaign there is the western half of a reign also spent on the Kaska. No town is named alike as the field, so the outcome is the campaign: the western kingdom was fought, and the northern hills were not left quiet.',
+      cause: "Mursili II took the throne in 1321 BC after Arnuwanda II died of the plague that had already killed their father, Suppiluliuma I. He was a fifth son, born to Queen Henti, and enemies assumed he ruled only because his elders were dead. Kaska highlanders, Arzawa in the southwest, and Hayasa-Azzi in eastern Anatolia all pressed the new reign.",
+      what: "Annals of the first ten years record punitive marches against the Kaska in years one and two, to fasten the northern border. He then turned west against Uhhaziti of Arzawa, who was luring Hittite allies out of their oaths. In year nine the cupbearer Nuvanza broke a Hayasa force at Ganuvara. The same early reign renewed allegiance in northern Syria, above all at Carchemish, held by his brother Shar-Kushukh, and in Amurru.",
+      consequence: "Arzawa, named among the main threats to the Hittite realm, was answered by a successful western campaign. Azzi-Hayasa, east of the Kaska, still required several reconquests. Kaska pacification did not stop: almost yearly operations, ten in all, remained the price of the mountains. His campaign diaries, and the edition he made of his father’s exploits, preserve Hittite strategy in unusual detail.",
     },
     university: {
-      cause: 'Mursili II entered the Hittite kingship as Suppiluliuma’s son, and the borders he received were already under strain. The Kaska along the northern edge required force as a habit of rule. Arzawa, to the west, stood among the powers that could challenge Hatti near the start of the reign. A king in that position faced two wars, and both belong to the military character of his years.',
-      what: 'Against the Kaska the reign is a run of northern operations. Against Arzawa it is a western campaign. One narrative calls that western effort successful and ranks Arzawa among the chief dangers to the realm. The other has him turn west to resist aggression from Arzawa after the north had been taken in hand. A personal name for the Arzawan ruler appears on one page only. The overlap is the western campaign and the northern struggle with the Kaska.',
-      consequence: 'As the two narratives fix it, Arzawa was met by a campaign and the Kaska were not ignored. Hittite authority in the west was pressed by war rather than by a treaty these pages describe. Where inside Arzawa the armies stood is not a shared town, so the consequence stays with the peoples: a western rival fought, and a northern people fought, under the same king.',
+      cause: "Two scholarly counts of the accession sit side by side, and a third notice refuses endpoints altogether. The short chronology opens in 1321 BC, when Arnuwanda II, like Suppiluliuma I, fell to the plague of the 1330s, and it runs to about 1295 BC. The middle chronology shifts the opening toward 1330 BC without moving that close. A floruit placed only between about 1400 and 1301 BC shows how wide a biographical frame can be when regnal years are not fixed. The political content of those schemes is an early crisis of legitimacy: a junior heir inherited a hostile perimeter.",
+      what: "Surviving year-by-year diaries allow the circuit to be followed. The opening seasons are highland expeditions meant to lock the border. The western problem is personal as well as geographic: a named Arzawan ruler was peeling sworn partners away from Hatti. Syrian oaths were rebuilt around a brother’s viceroyalty at Carchemish and around Amurru. Farther east, a royal cupbearer won a pitched fight at Ganuvara in the ninth year, after which Hayasa-Azzi tended toward vassalage, though Azzi-Hayasa still had to be taken back in a number of campaigns.",
+      consequence: "Later readers value him as a prolific annalist who also edited a narrative of his father’s deeds, so marching practice in this generation is known from the king’s own detailed descriptions. The western offensive checked one of the realm’s principal dangers. It did not abolish the highland problem, counted at ten pacifications. Ganuvara and the Arzawan king’s name belong to the diaries; the Syrian restoration belongs to the political summary. Together they show a monarch fighting a circuit of fronts rather than a single famous field.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Mursili_II', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Mursilis-II',
-      publisher: 'Encyclopaedia Britannica',
+      url: "https://en.wikipedia.org/wiki/Mursili_II",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Mursilis-II",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "A young heir sat down as angry foes pushed hard.",
+    what: "He struck mountain folk above and a sunset land farther west.",
+    consequence: "Both fights answered real danger to his people’s hill country.",
+  },
 };
 
 export const mursiliIi: EraFigure = {
@@ -1744,7 +2128,13 @@ export const mursiliIi: EraFigure = {
     secondary: 'Mursili II ruled the Hittites as Suppiluliuma’s son. His wars ran in two directions, against the Kaska in the north and against Arzawa in the west, a kingdom counted among the serious dangers of the reign. The life they share is that parentage and those two campaigns.',
     university: 'Mursili II is remembered as Suppiluliuma’s son and as a Hittite king whose years were military. He kept up the struggle with the Kaska along the northern edge, and he took an army west against Arzawa. The length of the reign is not one pair of years, and no town is agreed as the western field. What the life can hold is the father, the northern war, and the campaign against Arzawa.',
   },
-  sources: mursiliArzawa.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Mursili_II', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Mursilis-II',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
 };
 
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [

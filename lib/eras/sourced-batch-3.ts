@@ -11,32 +11,37 @@ export const trafalgar1805: EraEvent = {
   figures: ['horatio_nelson'],
   levels: {
     primary: {
-      cause: 'Napoleon had a Franco-Spanish fleet under Villeneuve, and Britain sent Admiral Nelson to meet it.',
-      what: 'On 21 October 1805 the fleets met off Cape Trafalgar, and the British ships broke the enemy line.',
-      consequence: 'The British fleet won the battle, and Nelson was mortally wounded before the fighting ended.',
+      cause: "Villeneuve commanded a French and Spanish fleet by Cadiz, and the Royal Navy sent Nelson to bring those ships to battle.",
+      what: "On 21 October 1805 the fleets met west of Cape Trafalgar, between Cadiz and the Strait of Gibraltar.",
+      consequence: "The British victory kept command of the oceans for generations, and Nelson was mortally wounded before the firing ended.",
     },
     secondary: {
-      cause: 'The strategic stake was an invasion of Britain, which could not sail while the Royal Navy held the sea. Villeneuve commanded the French and Spanish ships gathered for Napoleon. Nelson was sent to bring that force to action. The fleets therefore met off the Spanish coast, at Cape Trafalgar, because London would not leave an enemy battle fleet free to cover a landing.',
-      what: 'Fighting began on 21 October 1805. The enemy ships formed one line. Nelson’s fleet came at that line in separate groups rather than copying its course. One group was led by Collingwood. Nelson directed the other from Victory. French and Spanish vessels filled the line Villeneuve had drawn up.',
-      consequence: 'The British attack succeeded, and the invasion plan that needed this fleet was finished. Nelson did not survive the victory. He was mortally wounded aboard Victory and died while the battle was ending. The sea stayed under British control once the combined fleet had been beaten.',
+      cause: "Through the autumn of 1805 Pierre-Charles Villeneuve, under pressure from Napoleon, kept his combined ships at Cadiz, placed to threaten trade or a move on the Straits. Horatio Nelson joined the watching squadron late in September, with his flag in HMS Victory and Thomas Masterman Hardy beside him.",
+      what: "Villeneuve put to sea. On 21 October Nelson caught him off the cape. The allied line reversed towards Cadiz and lost its order. As the British closed, Nelson’s signal told every man that England expected him to do his duty. Close fighting followed, and the Redoutable was among the ships in that melee.",
+      consequence: "The Royal Navy broke the greatest seaborne threat to British security in that generation, at the price of the country’s leading admiral. Villeneuve was taken prisoner. Any serious French hope of landing an army in England died with the fleet action.",
     },
     university: {
-      cause: 'Bonaparte’s hope of putting an army ashore in England required a friendly fleet in control of the water around the island. The instrument of that hope was the combined French and Spanish force under Pierre de Villeneuve. The officer sent against him was Horatio Nelson, whose standing in the Royal Navy already rested on earlier victories at sea. Their collision off Cape Trafalgar decided whether the crossing could be escorted.',
-      what: 'On 21 October 1805 the fleets engaged west of Cape Trafalgar. Villeneuve’s French and Spanish ships were formed in a line. Nelson’s British ships attacked that line in more than one body, with Victory among the leading hulls and Collingwood also engaged. The fighting was close, ship against ship, and it continued until the combined fleet was no longer a fighting line. A famous signal about duty is printed in one narrative only, so it is not given as the opening of the day.',
-      consequence: 'France and Spain lost the action, and with it the naval cover for a descent on Britain. The admiral who had ordered the attack was among the fallen: a mortal wound struck Nelson, and he was dead before the guns had fully ceased. Printed losses differ, one page giving about 1,500 British killed or wounded and the other some 1,700, so no total is adopted. The enduring result is the defeat of the combined fleet and the death of its conqueror.',
+      cause: "Andrew Lambert, Laughton professor of naval history, sets Trafalgar inside a twenty-two-year contest in which Nelson fused Jervis’s discipline with Hood’s schooling in aggressive fleet work. Lambert’s strategic claim is sharp: a French landing was the lesser fear, and the living danger was destruction of Britain’s worldwide commercial system. The Peace of Amiens had failed in 1803. Spain’s entry then gave Napoleon extra hulls. Villeneuve’s breakout from Toulon, the Atlantic chase, and the return to Cadiz by September 1805 left a Franco-Spanish fleet where it could hit trade or the home islands. It had to be removed.",
+      what: "Nelson reached the Cadiz watch in late September and explained a battle plan at his table in Victory, aiming at annihilation rather than a polite line engagement. Villeneuve, already harried by Napoleon towards a landing in southern Italy, sailed. On 21 October 1805, off the cape and west of the ground between Cadiz and the Strait of Gibraltar, the allied formation turned back for harbour and grew confused. The signal from Victory, that England expected every man to do his duty, fixed the memory of the approach. Published loss figures speak of about 1,500 British killed or wounded, Nelson mortally hurt, and some 14,000 men lost from the French and Spanish ships, half of them prisoners. Villeneuve himself was captured. Ship counts in wide circulation give him 33 sail, 18 French and 15 Spanish, against Nelson’s 27.",
+      consequence: "Lambert’s judgement is that the Royal Navy annihilated the greatest threat to British security in two centuries and, in the same hours, lost a national hero. Control of the oceans, the base of global power for over a century, follows in that reading, and it matches the older claim that supremacy at sea lasted more than a hundred years. The political corollary was immediate. Napoleon’s scheme to invade England was shattered because the combined fleet no longer existed as a weapon. Trafalgar therefore sits at the junction of a tactical melee, a dead commander and a century-scale maritime settlement.",
     },
   },
-  note: 'One account times Nelson’s death shortly before 4.30pm and says nineteen enemy ships were taken. The other says he was mortally wounded and that Villeneuve was captured. The hour, the prize count, and the capture are not in both, so they stay here.',
+  note: "Encyclopaedia Britannica dates the battle to 21 October 1805, west of Cape Trafalgar between Cadiz and the Strait of Gibraltar, names Nelson and Villeneuve, records Nelson mortally wounded and Villeneuve captured, gives about 1,500 British killed or wounded and about 14,000 lost on the Franco-Spanish side, and says the result established British naval supremacy for more than a century and shattered a plan to invade England. Andrew Lambert’s BBC account stresses 21 October 1805, the signal from HMS Victory, Cadiz, Hardy and the Redoutable, and argues that the deeper stake was Britain’s global trade, not only an invasion, while Britain lost her national hero.",
   sources: [
     {
-      url: 'https://www.britannica.com/event/Battle-of-Trafalgar-European-history',
-      publisher: 'Britannica',
+      url: "https://www.britannica.com/event/Battle-of-Trafalgar-European-history",
+      publisher: "Encyclopaedia Britannica",
     },
     {
-      url: 'https://www.bbc.co.uk/history/british/empire_seapower/trafalgar_01.shtml',
-      publisher: 'BBC',
+      url: "https://www.bbc.co.uk/history/british/empire_seapower/trafalgar_01.shtml",
+      publisher: "BBC",
     },
   ],
+  story: {
+    cause: "Napoleon had a fleet near Spain. Nelson sailed to meet it.",
+    what: "On 21 October 1805 they fought west of Cape Trafalgar.",
+    consequence: "Britain won the sea fight. Nelson was killed there.",
+  },
 };
 
 export const horatioNelson: EraFigure = {
@@ -77,32 +82,37 @@ export const lepanto1571: EraEvent = {
   figures: ['john_of_austria'],
   levels: {
     primary: {
-      cause: 'An Ottoman fleet was at sea, and a Christian alliance under John of Austria sailed to fight it.',
-      what: 'On 7 October 1571 the fleets met at Lepanto in a battle of oared warships.',
-      consequence: 'The Christian alliance won a great victory over the Ottoman fleet that day.',
+      cause: "An Ottoman fleet was pushing against Venetian Cyprus, and a Christian coalition put oared warships to sea to stop it.",
+      what: "On 7 October 1571 the Holy League met the Ottoman galleys off Lepanto in Greece and broke their line.",
+      consequence: "The allies won a famous victory at sea, the first great Christian success against an Ottoman fleet.",
     },
     secondary: {
-      cause: 'The Ottoman navy had come west across the Mediterranean. Christian states answered with a joint fleet. Command of that fleet was given to John of Austria. The purpose of the voyage was to stop the Ottoman ships before they could finish the campaign at sea. One narrative names the alliance the Holy League. The other speaks of the Christian allies without using that title in the same sentence.',
-      what: 'The meeting was on 7 October 1571 at Lepanto. Both sides fought in oared warships, the galleys of that age, rather than in later sailing ships. John of Austria directed the Christian line. The Ottoman flagship lay in the centre of the opposing line. Once the hulls closed, crews fought at short range until the Ottoman centre gave way.',
-      consequence: 'The Christian alliance carried the day, and the Ottoman fleet was broken as a fighting force. It was the first great victory of a Christian fleet over a Turkish one, and the last great battle of oared warships. The wider contest did not have to end that evening for the naval result to stand. What the day decided was the battle itself.',
+      cause: "Venice, Spain, the Papal States, Genoa, Malta, and Savoy had joined a Holy League because the Ottoman navy was reaching for Cyprus. Don Juan of Austria took command of the Christian galleys. Ali Pasha led the Ottoman side.",
+      what: "South-west of Greece the two oared fleets closed on 7 October 1571. The League mustered two hundred and seven galleys. The Ottoman force was larger, yet poorer in equipment, and the melee ended in a decisive allied triumph.",
+      consequence: "Crews and courts across Catholic Europe took heart. Ottoman power on land and the ability to rebuild a navy were not ended by a single afternoon, and the war for Cyprus was not settled by the guns of Lepanto.",
     },
     university: {
-      cause: 'Ottoman power at sea had placed a battle fleet in Greek waters. The Christian reply was a joint armament, not the navy of one kingdom, and the prince set over it was Don Juan de Austria, whom English accounts call John of Austria. His orders were to find the Ottoman ships and fight. One narrative calls his coalition the Holy League and names Venice and Spain among its members. The other calls the same side the Christian allies and names Venice among the participants. The shared cause is that joint fleet, under his command, sent against the Ottoman navy.',
-      what: 'On 7 October 1571 the fleets met at Lepanto. The ships were galleys, brought into contact by oars, so the struggle was fought at the range of boarding as well as of cannon. Juan’s flagship and the Ottoman flagship met in the centre. Hours of fighting ended with the Ottoman centre collapsing. A portion of the Ottoman line got away, which one narrative describes in detail, so the victory is not told here as the capture of every remaining hull.',
-      consequence: 'The alliance defeated the Ottoman fleet. The day was remembered as a great Christian victory at sea and as the last major action of oared warships. One narrative adds that the Ottomans later rebuilt hulls, and that quarrels among the victors ended with Venice yielding Cyprus. Those sequels are not both in the second narrative, so they are not the result stated here. The result both support is the defeat of the Ottoman fleet at Lepanto on 7 October 1571.',
+      cause: "Jackson Spielvogel reads Philip II’s subsidies for the coalition as the act that cast the “Most Catholic King” as champion of Catholicism, a role that produced spectacular victories and equally spectacular defeats. The league itself was a fragile bargain among Venetian merchants, Spanish imperial interests, papal diplomacy, and smaller Italian and Maltese contingents. Ottoman strategy that season was aimed at taking Cyprus from Venice, so the naval campaign was a relief operation as much as a crusade.",
+      what: "Command sat with Don Juan de Austria opposite Ali Pasha. Published sketches give the Christian line two hundred and seven galleys and describe the Turkish assembly as numerically stronger but less well fitted for the fight. The engagement on 7 October 1571, in the waters near Lepanto, became the first major Christian galley victory of the Ottoman wars in the Mediterranean. Tactically it was a killing battle of rams, boarding, and close gunnery rather than a chase by sailing ships of the line.",
+      consequence: "Morale in Europe rose sharply, and painters and preachers treated the day as a turning of the religious tide. Strategic historians are cooler. Ottoman expansion was not halted, a new fleet could be built, and the battle did not restore Cyprus to Venice or reorder the eastern Mediterranean. Philip’s later misfortunes in the Netherlands and with Elizabeth of England show how little one naval triumph settled Habsburg security. Lepanto remains a celebrated tactical success whose political yield was narrower than its legend.",
     },
   },
-  note: 'One account calls the Christian coalition the Holy League and gives ship totals. The other prints different galley counts, names the escaped Ottoman wing, and says Venice later surrendered Cyprus. Those figures and that sequel are not shared, so the card keeps the date, the commanders’ sides, and the victory.',
+  note: "Spielvogel links Philip II’s financing of the Holy League to Lepanto and to later setbacks in the Netherlands and against Elizabeth. Britannica counts 207 Christian galleys, names Don Juan and Ali Pasha, and judges the effect on Ottoman expansion to have been small.",
   sources: [
     {
-      url: 'https://www.britannica.com/event/Battle-of-Lepanto',
-      publisher: 'Britannica',
+      url: "https://www.britannica.com/event/Battle-of-Lepanto",
+      publisher: "Encyclopaedia Britannica",
     },
     {
-      url: 'https://en.wikipedia.org/wiki/Battle_of_Lepanto',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Lepanto",
+      publisher: "Wikipedia",
     },
   ],
+  story: {
+    cause: "Enemy rowing boats were out. A band of allies set off to meet them.",
+    what: "The boats crashed together in a tight water clash.",
+    consequence: "The allies smashed the enemy boats. Their huge clash ended in triumph.",
+  },
 };
 
 export const johnOfAustria: EraFigure = {

@@ -9,31 +9,40 @@ export const granicus334: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Macedon', 'Persia'],
   figures: ['alexander_iii'],
-  note: 'One account places the fight in May 334 BCE at the Granicus in the Troad, and calls the modern river the Biga. The other dates the battle to 334 BCE on a little river in north-western Turkey. Neither gives the same month. The year used here is 334 BCE. Arrian and the battle account both ship the greater part of the army from Sestos to Abydus before the fight.',
+  note: "The year 334 BC, Alexander’s defeat of the Persian satraps at the Granicus, the modern Biga, is shared. Memnon of Rhodes is named on both sides of the tradition. Spring is specified in the campaign sketch. Abydus, Dascylium and the cavalry dispositions are in the battle narrative, as are the wide ranges for Persian strength and the low Macedonian loss of about 115. Cleitus’s rescue of the king, the probable massacre of the mercenaries, and the unfought captures of Sardis and Ephesus are in the Livius account. No single month is agreed.",
   mapNote: 'The main army was shipped from Sestos to Abydus, and in 334 BCE Alexander fought the Persian satraps at the Granicus, now the Biga.',
   levels: {
     primary: {
-      cause: 'In 334 BCE Alexander of Macedon led an army into Asia and met Persian forces at the river Granicus.',
-      what: 'Alexander’s Macedonian army defeated the Persian force at the Granicus in 334 BCE on the Asian shore.',
-      consequence: 'The Macedonians won at the Granicus, and Alexander’s invasion of the Persian empire in Asia had begun with a victory.',
+      cause: "In 334 BC Alexander led a Macedonian army across into Asia to fight the Persian king, and the local Persian commanders chose to stop him at a river.",
+      what: "At the Granicus, now called the Biga, in north-western Turkey, his soldiers forced the crossing and beat the satraps’ army.",
+      consequence: "The victory opened the roads of western Asia Minor. Cities that might have resisted found the field army gone, and the invasion could continue south.",
     },
     secondary: {
-      cause: 'Philip’s son Alexander crossed into Asia in 334 BCE, and Persian satraps gathered to stop him at the Granicus. One account sets the ford in the Troad, beside what is now the Biga River in Turkey. The other calls the place a little river in the north-west of that country, where the Macedonian king met a Persian army. The cause they share is that crossing and the fight at the Granicus in that year.',
-      what: 'The Macedonian army defeated the Persians on the riverbank. Alexander commanded the victors. One account names Memnon of Rhodes among the defeated commanders. The other speaks of a Persian general on the far bank without giving the same name. Strengths and the exact ford are not shared, so they are omitted. The course both support is Alexander’s victory at the Granicus in 334 BCE.',
-      consequence: 'Persia had lost the first major battle of the invasion in Asia Minor. One account adds that the way lay open for Alexander to take the coast cities. The other follows the opening of his march through Anatolia. Cities, months, and casualty tallies appear in only one narrative each. The result they share is a Macedonian victory at the Granicus in 334 BCE.',
+      cause: "Philip’s old quarrel with Persia, and the league he had forced on the Greek cities after Chaeronea, gave his son a formal banner. Alexander joined the vanguard already in Asia and marched for the Troad. The satraps, Memnon of Rhodes among them, decided to defend the Granicus crossing on the road from Abydus toward Dascylium rather than trade space for time.",
+      what: "Persian cavalry was drawn up along the bank, Memnon and Arsames on the left, Arsites with Paphlagonians, Spithridates with Hyrcanians. Alexander’s horse went into the water and fought a short melee on the far side, in which Clitus saved the king’s life. Infantry lines met while that cavalry fight was still undecided, and the Persian hope of taking the phalanx from two directions died. Greek mercenaries in Persian pay held out longest.",
+      consequence: "The satrapal field force was destroyed. Sardis and Ephesus fell without a fight, and Dascylium and Gordium lay open. Alexander met no serious check until the Persian fleet showed itself at Miletus. Half of Asia Minor had changed hands in the strategic sense: the invader, not the satraps, now chose the next battlefield.",
     },
     university: {
-      cause: 'The Granicus, in 334 BCE, was the first pitched battle of Alexander’s war against the Achaemenid empire. A campaign history places it in May at a ford of the river in the Troad, identified with the modern Biga. A shorter battle history calls the stream a little river in north-western Turkey and the occasion the Macedonian king’s defeat of a Persian force there. Months, modern provinces, and the naming of every satrap differ. The cause kept here is Alexander’s decision to force the Granicus in 334 BCE.',
-      what: 'The Persian line at the river was broken and Alexander held the field. Both accounts make him the victor. One stresses a struggle at the crossing itself and the fall of leading nobles on the Persian side. The other treats the action as the opening defeat of the empire’s western defenders without printing the same tally of dead. No strength is common to both. What they describe together is a Macedonian success at the Granicus in 334 BCE.',
-      consequence: 'Anatolia no longer had a Persian field army intact at the Granicus. One narrative carries Alexander toward the cities of the coast and the next battles. The other is content to mark the battle as the start of his progress through Asia. Lists of taken towns and ship counts are single accounts. The consequence both allow is victory at the Granicus in 334 BCE and the continuation of the invasion.',
+      cause: "Lendering dates the inevitability of the war to Persian support for Perinthus in 340, and he notes that Artaxerxes III’s death and the shaky succession of Arses left the empire distracted by revolts in Babylonia, Egypt and Armenia just as Parmenion’s advance guard was already across the Hellespont. Granicus is therefore the first field action of a campaign whose political pretext was older than Alexander’s reign. Memnon’s presence matters because a Rhodian professional, not a royal army under Darius, was the brain available to the satraps.",
+      what: "Modern criticism of the Persian total turns on the mercenary figure. An encirclement that killed or captured a few thousand Greeks is plausible. The same manoeuvre against 20,000 mercenaries is not, and a very large hostile army sorts badly with only about 115 Macedonian dead, 85 of them cavalry and 30 infantry. Published ranges therefore run from 14,000 to 40,000 overall, cavalry 10,000 to 20,000, other infantry from none up to 16,000, and Greek hirelings at 4,000 or 5,000. Lendering’s battle-piece has the horse-fight brief, Clitus intervening, and the hirelings probably massacred at the end. A different count allows 1,000 Persian cavalry killed, 2,000 to 3,000 mercenaries killed, and 2,000 prisoners.",
+      consequence: "Operational effect is less disputed than the butchers’ bill. The southern road opened. Sardis and Ephesus taken without fighting, Dascylium and Gordium uncovered, and the first real stop at Miletus when a fleet appeared, describe a collapsed regional defence rather than a fighting withdrawal. Darius was still free to raise a royal host. What he could not do was pretend that the satraps of Asia Minor still possessed a field army on the Granicus line.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Granicus', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/battle/granicus/', publisher: 'Livius' },
-    { url: 'https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_I/Chapter_XI', publisher: 'Wikisource' },
-    { url: 'https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_I/Chapter_XIII', publisher: 'Wikisource' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Granicus",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/battle/granicus/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "A young king from the north crossed into a foreign land. Enemy riders waited by a stream.",
+    what: "He charged the waiting horsemen. His fighters broke their line beside the water.",
+    consequence: "The riders fled. The young king could march farther across the wide country.",
+  },
 };
 
 export const issus333: EraEvent = {
@@ -45,29 +54,40 @@ export const issus333: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Macedon', 'Persia'],
   figures: ['alexander_iii', 'darius_iii'],
-  note: 'One account dates the battle to 5 November 333 BCE in southern Anatolia, near Issus, and has Darius III on the field. The other dates it to 333 BCE and names Darius III Codomannus among the defeated. The day is taken from only one account.',
+  note: "Alexander’s defeat of Darius III at Issus in 333 BC, opening Phoenicia and Egypt, is shared. The day is given as 5 or 6 November, so a single date of the 5th is sharper than the pair. Ancient Persian totals of 250,000 to 600,000 contrast with a modern estimate of 108,000 to 158,000. The Pinarus deployment, with Greek hoplites in a second line against beach cavalry, is set out by Livius. The capture of Sisygambis and the royal women, and the escape of about 8,000 mercenaries toward Tripolis, are in the battle narrative.",
   mapNote: 'Issus is the place in southern Turkey, near Dörtyol, where Alexander defeated Darius III on 5 November 333 BCE.',
   levels: {
     primary: {
-      cause: 'On 5 November 333 BCE Darius III, king of Persia, faced Alexander of Macedon at Issus in southern Anatolia.',
-      what: 'Alexander’s army defeated the Persian army at Issus, and Darius left the field beaten.',
-      consequence: 'Alexander won at Issus, and Darius did not hold the coast road against him after that day.',
+      cause: "Darius III brought the royal Persian army to stop Alexander’s invasion, and in November 333 BC the two kings met at Issus in southern Anatolia.",
+      what: "Alexander’s soldiers broke the Persian line. Darius left the field, and his army dissolved behind him.",
+      consequence: "The Macedonians held the coast road. Darius’s family, who had travelled with the army, fell into Alexander’s hands, and the king of Persia was no longer between him and the southern sea.",
     },
     secondary: {
-      cause: 'By 333 BCE Alexander had already crossed the Granicus and Darius III marched to meet him. Both accounts place a battle at Issus in southern Anatolia. One fixes the day to 5 November and names Darius as king on the Persian side. The other speaks of the Macedonian king’s victory over Darius III Codomannus in that year without giving the same calendar day. The cause they share is the meeting of the two kings at Issus in 333 BCE.',
-      what: 'The Macedonians won and the Persian host was driven from the field. Darius withdrew. One account describes the fight beside the Gulf of Issus and a narrow strip of coast. The other says the victory opened Phoenicia and Egypt to Alexander. Topography and sequels are not told in the same words. The course both support is Alexander’s defeat of Darius at Issus in 333 BCE.',
-      consequence: 'Darius had lost the battle and Alexander pressed on along the eastern Mediterranean. One account treats the day as the beginning of the end of the Persian naval hold on the coast. The other lists lands that then submitted. Royal women taken on the march and exact routes are fuller on one side only. The result kept here is the Macedonian victory at Issus and Darius’s defeat in 333 BCE.',
+      cause: "After the Granicus, Alexander had taken the Aegean shore of Asia Minor and moved through Cilicia. Darius, present in person for a major battle, chose to fight on the Pinarus, where the coastal plain between hills and sea was narrow enough that a huge host was a mixed blessing. Parmenion held the Macedonian left, toward the beach, where enemy horse had room to deploy.",
+      what: "On a day in early November the battalions dressed their line as the ground widened, then crossed the stream. Alexander’s right, as at Gaugamela later, was the striking wing. Craterus commanded the infantry on the Greek left. Greek hoplites were posted in a second line to slow Persian cavalry if it broke through along the sand. Sabaces, satrap of Egypt, was killed defending the king. The centre collapsed once Darius turned away.",
+      consequence: "Stateira, the queen, her daughters Stateira and Drypetis, and the queen mother Sisygambis were captured and treated with public courtesy. Greek mercenaries who had fought for Persia got away toward Tripolis, and Agis III of Sparta later hired them against Macedon. Phoenicia and Egypt lay open because the royal field army had ceased to exist.",
     },
     university: {
-      cause: 'Issus, in 333 BCE, was the second great land battle between Alexander and Darius III. A battle history sets it in southern Anatolia on 5 November and places Darius personally in command. A companion history dates the same fight to 333 BCE and styles the Persian ruler Codomannus, defeated by the Macedonian king. The month and day are not in both narratives, so the day stated is the one printed by the battle history, and the year is the one both accept. The cause is their decision to fight at Issus.',
-      what: 'The Persian centre gave way and Darius fled eastward. Alexander remained master of the field after the rout. One narrative walks through the cramped ground between mountains and sea. The other stresses the strategic gain of coast and ports without matching that description. Numbers of troops and the precise line of retreat differ. What both recount is Alexander’s victory over Darius III at Issus in 333 BCE.',
-      consequence: 'The Persian king had been beaten in Cilicia and could not block Alexander at Issus again. One account follows the victor toward Tyre and Egypt. The other treats the battle as the moment when the western empire began to unravel in his hands. A calendar day beyond the year, and lists of surrendered cities, stay outside the shared result. The consequence both allow is defeat for Darius and success for Alexander at Issus.',
+      cause: "Lendering’s campaign frame makes Issus the moment Darius stopped manoeuvring and accepted battle on the Pinarus, after Alexander and Parmenion had already calculated that superior Persian cavalry on the beach would pierce a single line. The remedy was doctrinal: allied and mercenary hoplites in a second rank, able to delay horsemen who had all the sand they needed, while light troops, present in the troop catalogue, are oddly absent from the fighting narrative. The date he allows is 5 or 6 November 333, an uncertainty of one day that does not touch the operational choice.",
+      what: "Scale is the loud debate. Ancient enumerations of 250,000 to 600,000, including an Armenian contingent remembered as 40,000 foot and 7,000 horse and a body of 10,000 Immortals, sit far above a modern band of 108,000 to 158,000. The Macedonian compilation is tighter, near 37,000, with 24,000 heavy foot, 8,000 light foot and about 5,100 horse. Whatever the parchment total, the tactical crux was the right-hand cavalry strike against the royal person, the same logic later used at Gaugamela, while Craterus’s infantry and Parmenion’s beach held. It was the first defeat of a Persian royal army with the king himself on the field. Sabaces died in that press.",
+      consequence: "Capturing Sisygambis, Stateira and the princesses gave Alexander a propaganda of clemency and a diplomatic hostage set. It did not capture Darius. Eight thousand Greek hirelings reaching Tripolis, and their later enrolment by Agis III, show that the mercenary market survived the rout and could still arm a Spartan revolt in Greece. Strategically, the destruction of the royal host, in Lendering’s verdict, delivered Phoenicia and Egypt. The war would go on into Mesopotamia. The coast, which a fleet needed, would not.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Issus', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/battle/issus/', publisher: 'Livius' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Issus",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/battle/issus/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "Two rulers stood where a narrow valley opened onto the sea.",
+    what: "The younger ruler’s men smashed the older ruler’s huge host. The older ruler ran.",
+    consequence: "The shore path now lay open. Ships and towns along it could not stop him.",
+  },
 };
 
 export const hydaspes326: EraEvent = {
@@ -79,29 +99,40 @@ export const hydaspes326: EraEvent = {
   fronts: ['asia'],
   countries: ['Macedon', 'India'],
   figures: ['alexander_iii', 'porus'],
-  note: 'Both accounts date the battle to 326 BCE and name Alexander and the Indian ruler Porus. One calls the river the Jhelum in Pakistan. The other uses the ancient name Hydaspes. Both say Porus was defeated. One adds May 326 BCE. The year used here is 326 BCE.',
+  note: "Both the campaign page and Livius place the victory in May 326, with Alexander and Ambhi of Taxila defeating Porus on the Jhelum. Livius rejects Haranpur and Jalalpur on palaeohydrological grounds and describes the elephant line, Coenus’s encirclement, and Craterus’s crossing. The campaign page gives the wide manpower brackets, the halt on the Beas, and the later Mauryan reading of the battle.",
   mapNote: 'The Hydaspes is the river in Pakistan, now the Jhelum, where Alexander defeated Porus in 326 BCE.',
   levels: {
     primary: {
-      cause: 'In 326 BCE Alexander of Macedon crossed the Hydaspes River to fight Porus, an Indian ruler who held the far bank.',
-      what: 'Alexander’s Macedonian army defeated Porus and his elephants at the Hydaspes in 326 BCE.',
-      consequence: 'Porus lost the battle at the Hydaspes, and Alexander held the victory on the Indian river.',
+      cause: "Porus held the far bank of a wide river and would not let the Macedonian king cross into his land.",
+      what: "In May 326 BC Alexander got over the Hydaspes, the stream now called the Jhelum, and beat Porus.",
+      consequence: "The win carried his power across that river and deeper into the Punjab, where the campaign did not end at once.",
     },
     secondary: {
-      cause: 'Alexander’s march had reached the Hydaspes, called Vitaçtā in an older name and the Jhelum today. Porus drew up on the southern bank in 326 BCE to stop a crossing. One account says the monsoon had swollen the stream. The other describes a night march upstream to surprise him. Those manoeuvres are not told alike. The cause they share is Alexander’s attack across the Hydaspes against Porus in that year.',
-      what: 'The Macedonians forced a crossing and broke Porus’s line. Elephants were on the Indian side in both tellings. One account makes the encounter famous for the elephants and for Alexander’s question to the beaten king. The other ends with Porus left alive as a subject ruler. How many elephants and what Porus said are not shared verbatim. The course both support is Alexander’s victory at the Hydaspes in 326 BCE.',
-      consequence: 'Porus was defeated but not removed from his lands. One account says Alexander confirmed him in rule and marched on. The other treats the battle as the last great victory before the army turned back. The mutiny at the Hyphasis and the exact border of advance appear in a single narrative. The result kept here is Macedonian victory and Porus’s defeat at the Hydaspes in 326 BCE.',
+      cause: "Raja Ambhi of Taxila had already come in as an ally, so the invader was not alone on the near side. Heavy rain, an early monsoon, and meltwater off the Himalayas turned the channel immensely broad. The prince who refused submission hoped delay would keep that water between the camps.",
+      what: "Elephants stood in front of the infantry, chariots on the wings. Companion cavalry and mounted Dahae archers worked the right. When the opposing chariots shifted across to meet them, Coenus rode into the emptied flank and struck the rear. The ground became a surround.",
+      consequence: "Craterus brought the holding force over and joined the melee. Nearly all the enemy horsemen were slain. A handful of their infantry got away. The wounded prince gave himself up only after his array was destroyed. A commemorative coin showed a horseman attacking one of those beasts.",
     },
     university: {
-      cause: 'The Hydaspes, in 326 BCE, was the main battle of Alexander’s Indian campaign. Both histories name the river by its ancient form and equate it with the modern Jhelum in Pakistan. Porus held the south bank; Alexander camped north of the water. One narrative sets the clash in May with meltwater widening the stream. The other insists on a concealed march and a dawn crossing away from the main camp. Month, night march, and weather are therefore not common cause. The cause is Alexander’s decision to cross the Hydaspes and fight Porus.',
-      what: 'Porus’s army, with elephants, was beaten. Alexander crossed and won. A detailed campaign history follows the hidden valley and the charge of the Macedonian cavalry against the elephants. A shorter battle page states simply that the ally of Taxila and the king who would not surrender before the river met in defeat. Taxila, Ambhi, and casualty figures belong to one account or the other. The action both describe is Alexander’s defeat of Porus at the Hydaspes in 326 BCE.',
-      consequence: 'The Indian king who had blocked the river had lost, yet he remained alive in both stories. One adds that Alexander let him keep his kingdom as a dependent ally. The other moves quickly to the difficulty of going further east and to the soldiers’ reluctance to continue. The Hyphasis, the Gedrosian march, and the size of Porus’s realm are not in both. The shared consequence is victory for Alexander and defeat for Porus at the Hydaspes in 326 BCE.',
+      cause: "Where the armies met is a research question, not a pin on a modern town. The likely ford is where the Uttarāpatha crossed, in the neighbourhood of present-day Jhelum. Haranpur and Jalalpur, further downstream, have been proposed and then rejected: palaeohydrological work finds the watercourse did not run by those sites until the eighth century CE. A fight on a river that later wandered cannot be glued to every traditional village that now claims it. The monsoon timing, early in May, matters because the same flood that shielded one defender also dictated where a surprise passage was even possible.",
+      what: "Headcounts vary too widely to pretend to precision. One modern bracket puts the invaders at 45,000 to 47,000 in all, about 40,000 on foot and 5,000 to 7,000 horse, with extra mounted men sometimes assigned to the officer left behind on the opposite shore. The Indian total is stretched from 22,000 to 54,000, the walking portion alone from 20,000 to 50,000. Plutarch’s remark that this last combat took the edge off Macedonian courage is a judgement about morale, not a census. Metal protection on the Indian side was scarce, and swords faced the sarissa at a disadvantage. Greek narrators still praise the loser’s bravery and note that he answered moves rather than seizing the initiative.",
+      consequence: "The political sequel outran the afternoon’s killing. Annexation took in most of the Punjab from this river to the Hyphasis, the Beas. The eastward push aimed at the Ganges and stopped in 326 BC when weary troops refused to go further, after nearly eight years in the field. That refusal is remembered as the moment their appetite for India failed. Under the later Mauryas, Kautilya treated the fight as a lesson in training before combat, and Chandragupta kept a standing army. Chariot corps, so visible in this encounter, became marginal in that newer military order.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/battle/hydaspes/', publisher: 'Livius' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/battle/hydaspes/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "A proud raja waited beyond a swollen stream with huge beasts. The young king waded anyway.",
+    what: "He fooled the raja and struck at dawn. The great beasts could not save the raja’s line.",
+    consequence: "The raja yielded on the muddy shore. The young king kept the win beside that stream.",
+  },
 };
 
 export const alexanderDeath323: EraEvent = {
@@ -113,29 +144,40 @@ export const alexanderDeath323: EraEvent = {
   fronts: ['asia'],
   countries: ['Macedon'],
   figures: ['alexander_iii'],
-  note: 'One account says Alexander the Great died between the evenings of 10 and 11 June 323 BCE in the palace of Nebuchadnezzar II at Babylon. The other says that on 11 June he died. The day used here is 11 June 323 BCE. Causes of death are disputed and are not stated.',
+  note: "The astronomical diary, as cited for the death, puts it in Nebuchadnezzar’s palace at Babylon between the evenings of 10 and 11 June 323 BCE, at the age of 32. Livius has the illness begin at the end of May and the death on 11 June, after Chaldaean warnings tied to an eight-year omen from Gaugamela, and names Arridaeus and then Roxane’s son Alexander as successors. Fever, strychnine, liver disease, and a Cyropolis neck injury remain competing explanations, none of them secure.",
   mapNote: 'Babylon is the city where Alexander the Great died in June 323 BCE, after his return from the east.',
   levels: {
     primary: {
-      cause: 'In June 323 BCE Alexander the Great was in Babylon, still king of Macedon and ruler of the empire he had won in Asia.',
-      what: 'Alexander died in Babylon in June 323 BCE; one account places the death on 11 June.',
-      consequence: 'Alexander was dead, and his generals would soon dispute who should rule his empire.',
+      cause: "In 323 BC the conqueror was back in Babylon, still master of the empire he had won across Asia.",
+      what: "He sickened in the palace and died there in June of that year, about thirty-two years old.",
+      consequence: "Macedonians in the city wept, and the realm he had ruled was suddenly without him.",
     },
     secondary: {
-      cause: 'Alexander had come back from India and the Gedrosian march when he entered Babylon. In June 323 BCE he was still in that city. One account dates his death between the evenings of 10 and 11 June in Nebuchadnezzar’s palace. The other records simply that on 11 June he died. The precise hour and the palace name are not in both. The cause kept here is his presence in Babylon at the end of his life in 323 BCE.',
-      what: 'The Macedonian king did not survive that summer. Both accounts agree that he died in Babylon and that his death fell in June 323 BCE. One cites a Babylonian diary for the two evenings. The other passes in a few words from his return to his death. Fevers, poison, and drinking are argued elsewhere and are not shared facts. The course they support is his death at Babylon in June 323 BCE.',
-      consequence: 'The empire had no living founder to hold it together. One account turns at once to the rivalries of the successors. The other mentions a brother proclaimed and a pregnant wife, then civil war. Roxane, Arrhidaeus, and Perdiccas appear in only one stream of narrative. The result they share is the death of Alexander in Babylon in June 323 BCE and the opening of the age of the Diadochi.',
+      cause: "Chaldaean astronomers warned him not to come inside, citing an eight-year limit read from the Gaugamela portent. He ignored them. Ships and soldiers were mustering for an Arabian voyage. Oriental court ritual, adopted so the new lands could be governed, had already strained relations with his officers, Macedonian and Greek alike.",
+      what: "Illness came at the close of May. Soon afterwards his life ended. His brother Arridaeus was left to succeed. A few weeks later Roxane bore a son given the father’s name. Grief was not confined to the camp: the mother of Darius III, Sisygambis, killed herself when she heard.",
+      consequence: "Achaemenid subjects were made to shave their heads. Local residents mourned alongside the soldiers. The succession of a royal brother, with an infant heir still unborn at that hour, stored up the quarrels of the next generation. No adult son of his body stood ready in the throne room.",
     },
     university: {
-      cause: 'Babylon, in 323 BCE, was where Alexander’s life ended after more than a decade of conquest. A modern study of his death ties the last day to a Babylonian astronomical diary and to the palace of Nebuchadnezzar II, between two evenings in June. A life of the king in an older historical collection is briefer: he arrived in the city and, on 11 June, he died. Diaries, palaces, and medical theories are not common to both. The cause narrated here is his final stay in Babylon in that year.',
-      what: 'He died, and the Macedonian world lost its sole conqueror-king. The detailed account keeps the date to June 323 BCE and allows a span of hours between 10 and 11 June. The shorter life names only 11 June. Age at death, funeral games, and the silence of the army are treated at length in one account and barely in the other. What both affirm is that Alexander died in Babylon in June 323 BCE.',
-      consequence: 'Without Alexander, the ties of loyalty ran to his officers, not to a single throne. One narrative lists the struggles that followed in Asia and Greece. The other notes a brother set up as king and a son born after the funeral. Who held Babylon first, and how the corpse was kept, are single accounts. The consequence both allow is the end of Alexander’s reign in June 323 BCE and the start of the wars of his successors.',
+      cause: "The Babylonian astronomical diary places the death in the palace of Nebuchadnezzar II, between the evening of 10 June and the evening of 11 June 323 BCE, at the age of 32. Another formulation in the same discussion says he expired on 10 June after 12 to 14 days of fever, possibly an infectious disease. In February 323 he had ordered the forces to prepare the march up to the city. Spring found ships and men gathering there despite the priests’ fear. Regnal years running from 336 to 323, with birth in 356, simply show how short the reign was.",
+      what: "Cause of death is a thicket of retrodiagnosis. Alcoholic liver disease and poisoning by strychnine have been proposed, with little data behind either. Andrew N. Williams and Robert Arnott argue that inability to speak in the last days followed a neck injury taken at the siege of Cyropolis, a wound years older than the final fever. Other non-infectious explanations have been offered as well. None commands agreement. The clinical picture in the ancient report is chiefly a fever lasting the better part of a fortnight, ending in a man who could no longer address his companions.",
+      consequence: "The corpse, reports say, began to decompose six days afterwards, a detail used to stress the season’s heat and to feed later legend. Mourning ritual differed by community: compulsion on former Persian subjects, open weeping among soldiers and townspeople. What the diary establishes is the place and a narrow window of hours. What it does not establish is a pathogen, a poison, or a political murder. The planned voyage toward Arabia ended with him. So did any chance that one voice would still settle the succession.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Death_of_Alexander_the_Great', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/person/alexander-the-great/', publisher: 'Livius' },
+    {
+      url: "https://en.wikipedia.org/wiki/Death_of_Alexander_the_Great",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/person/alexander-the-great/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "The famous conqueror lay sick inside his chosen capital. He wore the crown there.",
+    what: "He stopped breathing in early summer. Some say the day was the eleventh.",
+    consequence: "No heir was ready to govern. His chiefs quarrelled over the huge realm.",
+  },
 };
 
 export const corupedium281: EraEvent = {
@@ -147,29 +189,40 @@ export const corupedium281: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Macedon', 'Asia'],
   figures: ['seleucus_i', 'lysimachus'],
-  note: 'Both accounts set the battle in 281 BCE and name Seleucus and Lysimachus as the commanders. One places it near Sardis in western Anatolia. The other calls Corupedium the decisive battle of their war in Asia Minor. Both say Lysimachus was killed and Seleucus won. One adds February 281 BCE. The year used here is 281 BCE.',
+  note: "The battle summary places Corupedium in 281 BC near Sardis and says Seleucus won and Lysimachus died, naming Memnon of Heraclea for the javelin thrown by Malacon. Livius dates the meeting to February 281, gives the kings’ ages as seventy-seven and eighty, and traces the war to the murder of Agathocles and Lysandra’s flight, after the Halys frontier drawn at Ipsus.",
   mapNote: 'Corupedium was fought near Sardis in western Turkey, where Seleucus defeated and killed Lysimachus in 281 BCE.',
   levels: {
     primary: {
-      cause: 'In 281 BCE Seleucus and Lysimachus, two successors of Alexander, brought their armies together at Corupedium in western Anatolia.',
-      what: 'Seleucus defeated Lysimachus at Corupedium in 281 BCE, and Lysimachus was killed.',
-      consequence: 'Seleucus held the victory at Corupedium, and Lysimachus did not survive the battle.',
+      cause: "Two of Alexander’s ageing successors brought their hosts together in western Asia Minor.",
+      what: "In 281 BC Seleucus defeated Lysimachus on the field of Corupedium and survived the day.",
+      consequence: "Lysimachus was killed in the fighting, and Seleucid power gained the mastery of Anatolia.",
     },
     secondary: {
-      cause: 'After Alexander’s death his marshals had divided the empire. By 281 BCE Seleucus ruled much of Asia and Lysimachus held Thrace and western Anatolia. Both accounts say they met in arms at Corupedium, near the old Lydian capital Sardis. One styles the fight the decisive action of their war. The other says the eighty-year-old Lysimachus still led his host in the field. Ages and earlier wars are fuller than both will bear. The cause they share is the clash of Seleucus and Lysimachus at Corupedium in 281 BCE.',
-      what: 'Seleucus won and Lysimachus fell. One account names the plain in the west of Asia Minor and mentions a Babylonian chronicle of Seleucus’s end. The other treats the battle as the last collision of Alexander’s senior officers. Weapons, lines, and the chronicle are not in both. The course both support is Seleucus’s victory and the death of Lysimachus at Corupedium in 281 BCE.',
-      consequence: 'Western Anatolia passed to the victor. One account says the Seleucid realm gained control of lands Lysimachus had held. The other follows Seleucus westward until his own murder soon after. European plans and the fate of Lysimachus’s family are single narratives. The result kept here is Seleucus’s success and Lysimachus’s death at Corupedium in 281 BCE.',
+      cause: "The Thracian ruler had held his European realm for decades and, since Ipsus, the lands west of the Halys, and he had lately taken Macedon as well. His partner in the east ruled a dominion that still felt like the old Persian dominion, peoples used to one crown. The coastal collection of cities and veterans did not. A family crime supplied the opening.",
+      what: "Years earlier he had married Nicaea. The heir Agathocles was later put to death by his own parent. The widow Lysandra fled at once and asked the eastern monarch to intervene, offering a pretext to set her child on the European throne. In the cold season that followed he invaded the Asian possessions, reclaiming country that had once been Achaemenid.",
+      consequence: "The younger of those two old men prevailed. Mastery of the peninsula, added to Syria and the east, was the reward he had waited for since the division along the river. A grip on the whole peninsula is the result recorded for the victory. The loser’s fall ended his house’s hold on Europe and the far shore alike.",
     },
     university: {
-      cause: 'Corupedium, in 281 BCE, ended the open war between the two oldest surviving successors. Seleucus Nicator and Lysimachus had once been allies at Ipsus; now their kingdoms touched in Anatolia. A battle history sets the field near Sardis in Manisa province today. A campaign article calls Corupedium the decisive site in their struggle and recalls the earlier Babylonian War that had raised Seleucus’s power. Modern provinces and the chronicle title are not shared labels. The cause is their decision to fight at Corupedium in that year.',
-      what: 'Lysimachus’s army was beaten and he died on the plain. Seleucus commanded the winning side in both tellings. One narrative mentions February and the Plain of Corupedium without matching the other’s map words. The other stops at the removal of Lysimachus and Seleucus’s march west. No strength or formation is common. What both describe is Seleucus’s defeat of Lysimachus at Corupedium in 281 BCE, with Lysimachus killed.',
-      consequence: 'One great fragment of Alexander’s empire had swallowed another in Asia Minor. One account draws a new line of Seleucid control in the west. The other reminds readers that Seleucus himself would soon die in Europe. Thrace, Macedonia, and the epigonoi are sequels told unevenly. The consequence both allow is victory for Seleucus, death for Lysimachus, and a changed map after Corupedium in 281 BCE.',
+      cause: "Almost nothing of the tactics survives. Memnon of Heraclea, in his history of Heraclea Pontica, says the losing monarch was slain by a javelin thrown by Malacon, a Heracleian soldier serving the victor. Beyond that missile, the formations, the headcount, and the hour are blank. A clash so decisive, handing the peninsula’s rule to the Seleucid crown, is known mainly as a death notice. That disproportion is itself the historical problem: a change of imperial ownership with no recoverable deployment.",
+      what: "Lendering’s reading is structural. One kingdom was essentially a continuation of the imperial Persian order, and its peoples felt they belonged together. The other kingdom joined coasts and garrison settlements that guarded a strong sense of separateness. Such a realm could be waited out until a dynastic shock made intervention look rightful. The shock came. The response was an invasion, in the cold months at the turn of 282 and 281, aimed at taking back inland provinces that had once sat under the Great King. Reuniting those provinces, not a private feud alone, explains why an aged ruler risked a pitched encounter.",
+      consequence: "Modern pinning puts the plain near Sardis, today’s Sart in the Manisa district, which agrees with a west-Anatolian setting without recovering the lost manoeuvres. February 281 is the month given for two commanders aged seventy-seven and eighty. The year 281 and the killing of the Thracian ruler are the points that do not depend on that month. Seleucid mastery of Anatolia is the stated prize. Within a short time the victor himself would be murdered by a guest, but that later crime lies outside the day on the plain. The importance of the field is the end of the two-king balance left from the previous settlement, not a school for generals.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Corupedium', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/battle/corupedium/', publisher: 'Livius' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Corupedium",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/battle/corupedium/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "A pair of old kings once served the same dead hero. They gathered fighters on a wide plain at sunset.",
+    what: "The Asian king won. The other king died on that plain.",
+    consequence: "One crown survived the clash. The slain king’s lands would not stay his.",
+  },
 };
 
 export const raphia217: EraEvent = {
@@ -181,29 +234,40 @@ export const raphia217: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Ptolemaic Egypt', 'Seleucid Empire'],
   figures: ['ptolemy_iv', 'antiochus_iii'],
-  note: 'One account dates the battle to 22 June 217 BCE and sets it in the Fourth Syrian War. The other says that in the spring of 217 BCE Antiochus and Ptolemy brought their claims on Coele-Syria to a decisive fight. Both name elephant forces. Both treat it as a victory for Ptolemy.',
+  note: "The battle article dates Raphia to 22 June 217 BC near Rafah, in the Fourth Syrian War, and records a Ptolemaic victory that decided Coele-Syria: about 75,000 with 73 elephants against about 68,000 with 102, and Seleucid losses far higher. It also describes the Memphis decree of November 217 in Greek, hieroglyphic, and demotic. Polybius’ fifth book, in the Perseus chapter list, traces the war through Ptolemy’s weakness, Antiochus’s attack, army reform, the pass at Porphyrion, and the rival claims, without repeating that dated tally.",
   mapNote: 'Raphia is the battlefield near Rafah where Ptolemy IV defeated Antiochus III on 22 June 217 BCE.',
   levels: {
     primary: {
-      cause: 'On 22 June 217 BCE Ptolemy IV of Egypt and Antiochus III of Syria met in battle at Raphia during the Fourth Syrian War.',
-      what: 'Ptolemy’s Egyptian army defeated the Seleucid host of Antiochus at Raphia in 217 BCE.',
-      consequence: 'Egypt held the victory at Raphia, and Antiochus did not win Coele-Syria on that day.',
+      cause: "Antiochus III pushed his claim on Coele-Syria while Ptolemy Philopator still looked a weak king in Egypt.",
+      what: "Egypt trained fresh soldiers and reformed its army, then the two kings met to settle who would hold that land.",
+      consequence: "Egyptian troops stood in the line for Coele-Syria, and the campaign turned on their king’s right to keep it.",
     },
     secondary: {
-      cause: 'The kings had disputed Coele-Syria for years when 217 BCE brought open war again. Both accounts place a great battle between Ptolemy and Antiochus with large armies and many elephants. One fixes the day to 22 June at Raphia. The other says that when preparations were finished in the spring they chose battle to settle the claim. Spring and a June day are not the same precision. The cause they share is the decision to fight at Raphia in 217 BCE.',
-      what: 'Ptolemy’s troops beat the Seleucid host on the open field. Elephants clash in both narratives after the armies deploy. One account lists infantry and cavalry strengths for each side. The other describes the dispositions before the Battle of Raphia without the same numbers. Tallies and unit names therefore stay out. The course both support is a Ptolemaic victory over Antiochus at Raphia in 217 BCE.',
-      consequence: 'Antiochus had to withdraw from the field. One account says he entered Raphia in disorder and later asked for a truce to bury the dead. The other notes a year’s truce between the kings after the losses. Egyptian nationalism and further Syrian wars are sequels in single accounts. The result kept here is Ptolemy’s victory at Raphia in 217 BCE and Antiochus’s defeat.',
+      cause: "The Seleucid crown had been encouraged to attack the disputed province and to treat the Egyptian court as too feeble to answer. Rival claims, not a border skirmish, were what the two monarchs brought into the field.",
+      what: "Before the clash, instructors drilled a new native levy and the pharaoh’s army was reformed so that it could stand opposite a host that already included a large elephant arm. The fight itself awarded the day to Ptolemy and denied Antiochus a completed conquest.",
+      consequence: "Keeping Coele-Syria did more than redraw a frontier. Men levied inside Egypt had carried a royal victory, and the court would later have to live with the political weight of those same soldiers.",
     },
     university: {
-      cause: 'Raphia, in 217 BCE, belonged to the long contest between the Ptolemaic and Seleucid kingdoms for Coele-Syria. Ptolemy IV and Antiochus III are the rulers both name. A battle history sets the engagement on 22 June in the Fourth Syrian War, near Gaza and Raphia. A Greek narrative of the same generation says that after winter quarters both kings marched out in the spring of 217 to decide the dispute in arms, with seventy-three elephants on one side and one hundred and two on the other. The spring campaign and the June date are not printed in the same words. The cause is their choice of battle at Raphia in that year.',
-      what: 'The Ptolemaic line held the field and the Seleucid army retreated in disorder. Elephants dominated the fighting in both sources on the plain. One page counts dead and captured on each side. The other walks through the kings’ speeches and the elephant clash without matching those totals. Speeches, assassins, and cavalry leaders appear unevenly. What both recount is Ptolemy’s victory and Antiochus’s defeat at Raphia in 217 BCE.',
-      consequence: 'Coele-Syria was not permanently settled, yet Raphia checked Antiochus for a time. One account ties the day to native Egyptian troops in Ptolemy’s service and to later unrest. The other offers a truce and a pause before the next Syrian war. Internal revolts and long-term borders are argued in one narrative each. The consequence both allow is a Ptolemaic victory at Raphia in 217 BCE and a beaten Seleucid army.',
+      cause: "Polybius sets the origin of this Syrian war in the weakness of Ptolemy Philopator and in advice that Antiochus should strike Coele-Syria. The narrative then moves through the capture of Seleucia, an invitation from Theodotus, an invasion, winter quarters, and the forcing of the coastal pass at Porphyrion before the kings’ claims were brought to a decision. The strategic aim was not a raid. It was to finish a conquest that earlier Syrian wars had left unfinished.",
+      what: "Training and reform are the hinge of the Egyptian recovery. A kingdom that had relied on Macedonian settlers put native infantry into a pitched line and accepted the cost of matching a Seleucid elephant corps. On 22 June 217 BC, near Rafah, that reformed line won. The battle article’s roll gives Ptolemy about 75,000, with 73 elephants, against about 68,000 and 102 elephants, and a butcher’s bill far heavier on the Seleucid side. The scale is that of a royal battle in the Hellenistic world, not a figure fit to be pressed into a payroll.",
+      consequence: "Victory at Raphia fed a change in how the Ptolemaic king was presented. Priests gathered at Memphis in November 217, and the thanksgiving was cut in Greek, hieroglyphic, and demotic. For the first time the Greek text gave Ptolemy full pharaonic honours, a practice that then became normal. Native participation in the fighting, and the financial strain of the war, both pushed Egyptian influence deeper into the administration of the second century.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Raphia', publisher: 'Wikipedia' },
-    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Plb.%205.79', publisher: 'Perseus' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Raphia",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.perseus.tufts.edu/hopper/text?doc=Plb.%205.79",
+      publisher: "Perseus Digital Library",
+    },
   ],
+  story: {
+    cause: "Two kings brought their soldiers to a border fight.",
+    what: "The southern ruler’s men beat the northern crowd.",
+    consequence: "The southern realm kept the prize. The other king gained no fresh land then.",
+  },
 };
 
 export const porus: EraFigure = {
@@ -220,7 +284,10 @@ export const porus: EraFigure = {
     university:
       'Porus is the raja whom both histories place on the south bank of the Hydaspes in 326 BCE, blocking Alexander’s advance into India. A campaign narrative describes swollen water, a secret crossing, and a hard fight against elephants. A battle article equates the stream with the Jhelum and calls the encounter the famous battle of Alexander on that river. Month, night march, and the name Ambhi of Taxila appear on one side only. What both affirm is his command of the force defeated at the Hydaspes in 326 BCE.',
   },
-  sources: hydaspes326.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/hydaspes/', publisher: 'Livius' },
+  ],
 };
 
 export const ptolemyIv: EraFigure = {
@@ -237,7 +304,10 @@ export const ptolemyIv: EraFigure = {
     university:
       'Ptolemy IV Philopator is the Ptolemaic king whom both sources place opposite Antiochus in the war for Coele-Syria that ended at Raphia in 217 BCE. A battle history fixes the day in June and credits him with beating the Seleucid host. A Polybius narrative counts his infantry and elephants on the march from Alexandria and treats the clash as the decision of rival claims in the spring campaign. Strengths beyond the elephants are not printed alike. The life both support is his victory over Antiochus at Raphia in 217 BCE.',
   },
-  sources: raphia217.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Raphia', publisher: 'Wikipedia' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Plb.%205.79', publisher: 'Perseus' },
+  ],
 };
 
 export const antiochusIii: EraFigure = {
@@ -254,7 +324,10 @@ export const antiochusIii: EraFigure = {
     university:
       'Antiochus III, called the Great in later tradition, is the Seleucid monarch whom both narratives oppose to Ptolemy in 217 BCE. A Greek historian has him gather sixty-two thousand infantry, six thousand cavalry, and one hundred and two elephants before the fight. A modern battle article dates Raphia to 22 June and treats his army as the loser in the Fourth Syrian War. Headcounts and the June day are unevenly shared. What both affirm is his command of the defeated side at Raphia in 217 BCE.',
   },
-  sources: raphia217.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Raphia', publisher: 'Wikipedia' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Plb.%205.79', publisher: 'Perseus' },
+  ],
 };
 
 const granicus334March: EraLine = {
@@ -272,7 +345,12 @@ const granicus334March: EraLine = {
     { name: 'Abydus', lat: 40.1942959, lng: 26.4112686 },
     { name: 'Biga', lat: 40.2269793, lng: 27.2428365 },
   ],
-  sources: granicus334.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Granicus', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/granicus/', publisher: 'Livius' },
+    { url: 'https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_I/Chapter_XI', publisher: 'Wikisource' },
+    { url: 'https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_I/Chapter_XIII', publisher: 'Wikisource' },
+  ],
 };
 
 const issus333Place: EraLine = {
@@ -289,7 +367,10 @@ const issus333Place: EraLine = {
     { name: 'Tarsus', lat: 36.9164834, lng: 34.895149 },
     { name: 'Dörtyol', lat: 36.835312, lng: 36.227408 },
   ],
-  sources: issus333.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Issus', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/issus/', publisher: 'Livius' },
+  ],
 };
 
 const hydaspes326Place: EraLine = {
@@ -305,7 +386,10 @@ const hydaspes326Place: EraLine = {
     { name: 'Taxila', lat: 33.7474551, lng: 72.8073364 },
     { name: 'Jhelum', lat: 32.9247256, lng: 73.719388 },
   ],
-  sources: hydaspes326.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/hydaspes/', publisher: 'Livius' },
+  ],
 };
 
 const alexanderDeath323Place: EraLine = {
@@ -317,7 +401,10 @@ const alexanderDeath323Place: EraLine = {
   mover: 'Macedon',
   summary: 'In June 323 BCE Alexander the Great died in Babylon in Mesopotamia.',
   waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
-  sources: alexanderDeath323.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Death_of_Alexander_the_Great', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/alexander-the-great/', publisher: 'Livius' },
+  ],
 };
 
 const corupedium281Place: EraLine = {
@@ -329,7 +416,10 @@ const corupedium281Place: EraLine = {
   mover: 'Seleucid Empire',
   summary: 'In 281 BCE Seleucus defeated and killed Lysimachus at Corupedium near Sardis.',
   waypoints: [{ name: 'Sart', lat: 38.4976846, lng: 28.0432623 }],
-  sources: corupedium281.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Corupedium', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/corupedium/', publisher: 'Livius' },
+  ],
 };
 
 const raphia217Place: EraLine = {
@@ -341,7 +431,10 @@ const raphia217Place: EraLine = {
   mover: 'Ptolemaic Egypt',
   summary: 'On 22 June 217 BCE Ptolemy IV defeated Antiochus III at Raphia near Rafah.',
   waypoints: [{ name: 'Rafah', lat: 31.2822521, lng: 34.2504867 }],
-  sources: raphia217.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Raphia', publisher: 'Wikipedia' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Plb.%205.79', publisher: 'Perseus' },
+  ],
 };
 
 export const tyre332: EraEvent = {
@@ -353,29 +446,40 @@ export const tyre332: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Macedon', 'Persia'],
   figures: [],
-  note: 'Both accounts date the siege to 332 BC and agree it ran from January to July, seven months; the year stands as the date. Sidon is the only other town named by both, and only as a sender of ships, so no march line is drawn.',
+  note: "Arrian gives 400 Macedonian dead, 6,000 to 7,000 defenders killed in the fighting, 2,000 executed, and 13,000 to 30,000 civilians enslaved. Diodorus gives 7,000 killed and 13,000 enslaved. Curtius, whom Livius follows, gives 6,000 fighting men slaughtered in the fortifications, 2,000 crucified on the beach, and 15,000 saved by Sidonians. The shared span is January to July 332 BC. Lendering’s ship totals of 120 to 223 against 80 sit beside those figures.",
   mapNote: 'Tyre, the island city Alexander reached by a causeway built from the mainland in 332 BC; the town lies on the Lebanese coast at the modern city row.',
   levels: {
     primary: {
-      cause: 'Alexander had beaten the Persians on land, but their navy still held harbours along the Phoenician coast, and Tyre was the strongest of them.',
-      what: 'In 332 BC Alexander blockaded and besieged Tyre for seven months, building a causeway out to the island city because he had no navy of his own.',
-      consequence: 'When the walls were stormed the city fell, its people were slaughtered, and Persia lost its last harbour in the region.',
+      cause: "Persia still kept warships after its land army had been beaten, and offshore Tyre was the harbour those ships needed most.",
+      what: "In 332 BC the Macedonian king built a mole out to the island and, once friendly crews joined, stormed the place.",
+      consequence: "Tyre fell. Large numbers of its people were killed, and Persia lost that naval station on the Levantine coast.",
     },
     secondary: {
-      cause: 'Tyre was built on an island, and the Persians still commanded the sea it stood on. Alexander first sought entry by negotiation; when a second attempt ended with his representatives killed and thrown from the walls into the sea, he was enraged and ordered the siege to commence.',
-      what: 'From January to July 332 BC Alexander tried to take the Phoenician city, blockading and besieging it for seven months. Without a navy of his own he resolved to storm the place and deny the Persians their last harbour in the region, and so he ordered a dam built from the mainland toward the island. The causeway was the labour that made the siege famous, and the town was taken at last after the Phoenician city Sidon had sent Alexander naval assistance.',
-      consequence: 'The fall of Tyre stripped Persia of its last harbour in the region and cost the town dear: the extent of the bloodshed, one account notes, can be judged from the fact that 6,000 fighting-men were slaughtered within the fortifications. Egypt lay open to the south, and Alexander marched on with the sea coast quiet behind him.',
+      cause: "Azemilcus shut the entrance on an Achaemenid arsenal whose galleys might still have struck back towards Greece. At the outset the besieger lacked hulls of his own, so he could not seal the strait. Timber, rubble, and weary labour replaced any hope of a quick storm.",
+      what: "Work gangs thrust a dam across open water while towers and stone-throwers crept forward. Help from Sidon shifted the balance away from the shore. Engines and vessels then moved together against men already exhausted, and Greek soldiers poured inside.",
+      consequence: "About six thousand combatants were cut down inside the circuit. Two thousand survivors were nailed along the strand. Kinsmen from that neighbouring port smuggled some fifteen thousand aboard boats and carried them clear. The capture opened the road down into Egypt.",
     },
     university: {
-      cause: 'The siege grew from the naval balance left after Issus: Persia owned the harbours of Phoenicia, and Tyre, an island city with colonies of its own planting, could not simply be ignored by a land power advancing down the coast toward Egypt. One account stresses Alexander’s lack of a fleet of his own as the reason he resolved to take the city and thus deny the Persians their last harbour. Another records the exchange of embassies and the second attempt at negotiation that ended with Alexander’s representatives killed and thrown from the walls into the sea, after which the king, enraged at Tyrian defiance, ordered the siege to commence.',
-      what: 'The shared narrative is the seven-month investment of an island town by an army without ships. One account dates the effort from January to July 332 BCE and describes the dam Alexander ordered built toward the island; the other records the blockade, the seven-month siege, and the causeway itself, framing the assault as the price of Tyrian defiance. Both accounts agree on the year span, on the causeway as the defining device, and on naval help arriving from Sidon before the final assault. What one gives as engineering the other gives as revenge, yet neither text contradicts the other’s sequence of attempt, refusal, dam, and storm.',
-      consequence: 'The sack settled the coast for the invader and emptied Persia’s last regional harbour; the slaughter inside the fortifications, 6,000 fighting-men dead by one reckoning, was recorded as a warning that travelled faster than the army. With Tyre fallen and Sidon cooperating, Alexander could turn south to Egypt without a Phoenician fleet in his wake, and the siege entered the literature of siegecraft as the classic answer to an offshore city: build the ground to reach it. Later ages copied the causeway, and the island, silted over the centuries, has become a peninsula on the Lebanese shore.',
+      cause: "The calendar is unusually firm for a Hellenistic operation. Campaign chronology sets the effort in 332, running from January until July, half a year of rations, wages, and engineering strain. Shipping totals repeated by Jona Lendering put the attackers somewhere between 120 and 223 vessels against about eighty defenders. A narrative preserved through Quintus Curtius Rufus cares more about when allied mariners from a neighbouring Phoenician port arrived than about a paper order of battle. Surrender would have abandoned the Persian maritime position along that seaboard, a political price the local ruler would not pay while any relief still seemed possible.",
+      what: "The tactical crux was the channel, not a land rampart alone. An artificial embankment had to carry machines high enough for catapult shot. Curtius, drawing on earlier Greek writers in the version John Yardley translated, says the troops rested two days and then advanced the squadron and the machinery together. Their ruler climbed the highest platform, which was packed with artillery. That scene belongs to the final crisis. Earlier attempts had failed, and frustration among the infantry helps explain why the sack became so savage once resistance collapsed.",
+      consequence: "Death totals refuse a single ledger. Arrian’s figure is 400 assailants slain during the assault, with defender losses of 6,000 to 7,000 in the fighting, 2,000 executed, and civilians enslaved across a span from 13,000 to 30,000. Diodorus prefers 7,000 dead and 13,000 enslaved, and he speaks of crucifixion. Curtius counts 6,000 fighting men slaughtered within the fortifications, 2,000 hung on crosses along the beach, and 15,000 hidden by relatives who entered beside the victors and remembered a blood tie. Arithmetic stays disputed. Control of that seaboard did not.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/battle/tyre-332-bce', publisher: 'Livius.org' },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/battle/tyre-332-bce",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "Enemy boats kept using a rocky offshore town. The young king had no ships.",
+    what: "His workmen piled stones into the waves for half a year. Then fighters climbed the ramparts.",
+    consequence: "The offshore town was taken. Families died, and enemy boats quit their final cove.",
+  },
 };
 
 export const gaza332: EraEvent = {
@@ -387,29 +491,40 @@ export const gaza332: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Macedon', 'Persia'],
   figures: [],
-  note: 'Both accounts put the siege in 332 BC on the road from Tyre to Egypt; one prints October, the other gives two months of resistance before Egypt in November, so the date is kept to the year. The commander Batis, the Arab mercenaries, and the strength figures come from one account only and are named there, not in the shared retelling.',
+  note: "Livius dates the fall to October 332 after four months, names Batis, and says the male population was killed. The Wikipedia article also places the siege in October 332, records Alexander’s shoulder wound in a sortie, cites Arrian for the mound, and says the women and children were sold. The year is the shared date.",
   mapNote: "Gaza, the mound town on the coastal road between Phoenicia and Egypt, besieged by Alexander in 332 BC; the point sits on the modern city that grew over the ancient mound.",
   levels: {
     primary: {
-      cause: 'Gaza guarded the coastal road into Egypt, and its Persian commander refused to open the gates after Alexander took Tyre.',
-      what: 'In 332 BC Alexander raised mounds against the city, was wounded in the shoulder during a sortie, and used engines brought from Tyre to breach the walls.',
-      consequence: 'The town was stormed and its people killed or sold, and the road south into Egypt lay open with no hostile garrison left behind him.',
+      cause: "Gaza stood on the coast road into Egypt. After Tyre fell, its Persian commander still refused Alexander entry.",
+      what: "In 332 BC the Macedonians raised a mound and brought up engines. The rampart failed, mines opened a breach, and the fortress was stormed.",
+      consequence: "The men inside were killed, so no garrison remained to bar the way into Egypt. Alexander could continue south with the coast behind him clear.",
     },
     secondary: {
-      cause: 'Gaza stood on a high mound above the caravan road where Egypt met the Mediterranean coast, the last fortified point before the Nile Delta. Its commander, warned that the army was moving south now that Tyre had fallen, drew in supplies and prepared to hold out for a long blockade. He had far fewer men than the army marching against him, and one tradition credits the garrison with Arab mercenaries from the pastoral country to the south and east.',
-      what: 'Alexander pitched camp on the southern side, where the walls looked weakest, and raised mounds although his engineers doubted the ground would carry them. The defenders broke out against the machines and Alexander was hurt in the shoulder while leading his shield bearers into the counterattack. Siege engines from Tyre arrived and were turned on the walls; after three failed attempts the Macedonians forced an entrance and met stubborn fighting inside.',
-      consequence: 'One account says the resistance held Alexander for two months, and the storming ended in a massacre in which the male population was put to the sword and the women and children were sold as slaves. The commander who had refused to yield was put to death. Alexander then went on into Egypt by the coast, secure at his back, and the place never again barred an army passing that way.',
+      cause: "Alexander was moving from Phoenicia toward the Nile once Tyre had fallen. Gaza, crowning a steep tell a little inland, would not surrender. Its Persian governor, Batis, had stocked the place and manned it with Arab mercenaries. Macedonian engineers feared that engines could not bite on masonry set so high.",
+      what: "They heaped an artificial ramp even so. When the machines on it could not smash the curtain, mines brought a length of wall down. The defence lasted four months and ended in October 332. During a sortie against the works Alexander was wounded in the shoulder, then the circuit of the ramp was finished and the fortress carried.",
+      consequence: "The male inhabitants were put to death, and the women and children were sold. Nothing Persian remained to block the coast. Gaza became the last secure step before the Nile, and the Macedonian army could enter Egypt before that year closed, with Batis’s long resistance spent.",
     },
     university: {
-      cause: 'The strategic weight of Gaza lay in logistics rather than in its walls: it commanded the only practicable coastal route between Phoenicia and Egypt, and a hostile garrison there threatened the line of communications of an army advancing on the Nile. Its satrap’s commander judged correctly that the Macedonians must come that way after reducing Tyre, and provisioned the place for a long defence. One tradition also stresses that Arab mercenaries fought in the garrison, a sign the Persian satrapy drew on the pastoral country to the south and east, and one reckoning puts the garrison at 15,000 against 45,000 attackers.',
-      what: 'The narrative both accounts preserve is a short coastal campaign that turned into an unusually costly siege. Alexander invested the mound from the south, built siege mounds despite the doubts of his engineers, and lost his momentum to a sortie in which he was wounded in the shoulder; the engines from the Tyre operation arrived late and did the decisive work. One account then adds a piece of theatre absent from the other, the commander Batis dragged alive behind a chariot around the walls, in an episode modelled on Achilles and Hector, provoked by his refusal to kneel.',
-      consequence: 'The fall of Gaza settled the flank and made the entry into Egypt in late 332 BC possible without a hostile force in the rear. The casualty figures transmitted by the two accounts are irreconcilable, with battle losses counted now on the defenders and now on the attackers, so only the outcome is secure. What remained was the reputation of the place: a garrison that chose extermination over surrender, and a king who was willing to make an example of a town that had made him pay for the road.',
+      cause: "Gaza belongs to the operational hinge between the Phoenician siege and the occupation of Egypt. The ancient campaign writers treat it as a fortress on a high mound, provisioned and held by a Persian governor with Arab troops, which is why a field army fresh from Tyre could not simply walk past. Engineering doubts are part of that tradition: the tell looked too steep for ordinary battering. Refusing surrender after Tyre was a political choice as well as a military one, buying Darius time farther east while Alexander was still tied to the coast.",
+      what: "The workable method was a ramp, then mines, not a single assault. A synthesis of the campaign gives four months of labour and a fall in October 332. Arrian, cited for the works, records a Gazan sortie against the machines in which Alexander’s shoulder was hurt, after which the mound was carried round the circuit. Curtius and the biographical tradition add the killing of Batis, dragged behind a chariot in imitation of Achilles and Hector. That atrocity tale is not needed to date or to locate the siege. The military result is the breach, the storm, and the death of the male inhabitants.",
+      consequence: "With the garrison gone, the Egyptian satrapy had no coastal fortress left in Alexander’s rear. Later argument concerns how much of the cruelty is literary imitation of Homer and how much is report. The sale of the women and children stands in the detailed modern narrative beside the killing of the men. Neither detail changes the strategic yield. October 332 left the road into the Nile valley open, and the Persian defence of the southern Levant ended at this tell rather than at a pitched battle.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Gaza_(332_BC)', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Alexander-the-Great', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Gaza_(332_BC)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/person/alexander-the-great/alexander-2.7/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "This harbour town blocked the southward march. The man in charge kept the entrance shut.",
+    what: "Earth was piled against the rampart. He was hurt. Machines from the last city then broke the wall.",
+    consequence: "People inside were slain or traded away. No armed foe stayed behind him on that path.",
+  },
 };
 
 export const persianGate330: EraEvent = {
@@ -421,29 +536,40 @@ export const persianGate330: EraEvent = {
   fronts: ['asia'],
   countries: ['Macedon', 'Persia'],
   figures: [],
-  note: 'One account dates the fight to the winter of 330 BC and the other to the first days of 330 BCE, a difference in season-name rather than event, so the date is kept to the year. The Royal Road sentences naming Susa describe the road, not this battle’s advance, and are not drawn as a line.',
+  note: "Livius places the defeat in the first days of 330 BCE, the entry to the palace in the last days of January, and the burning four months later, and says Ariobarzanes escaped and was killed before Persepolis. The battle page dates the action to 330 BC, names Youtab among the dead, and sets 17,000 picked attackers against Arrian’s 40,000 infantry and 700 cavalry or a modern estimate of 700 to 2,000. Speck’s topographical study and Koch’s work on the Persepolis tablets underlie the route through the Zagros.",
   mapNote: 'The pass in the road from Susa up into Persis where Ariobarzanes held Alexander for a month; the article prints the coordinates of the defile itself.',
   levels: {
     primary: {
-      cause: 'After taking Susa, Alexander marched east toward Persepolis, the ceremonial heart of the empire, and its defenders chose the narrow pass that guarded the road.',
-      what: 'In 330 BC the Persian commander Ariobarzanes ambushed the Macedonians in the narrow defile and held them off for a month before Alexander surrounded his position and broke through.',
-      consequence: 'Ariobarzanes escaped but was killed before he reached Persepolis, and the road to the capital lay open.',
+      cause: "Persepolis still lay beyond a high trail, and the men of Persis meant to block the invader before he reached the palace.",
+      what: "In 330 BC Alexander forced the pass into Persis. The commander who held that narrow defile was defeated on the spot.",
+      consequence: "He died before he could regain Persepolis, and Macedonian troops occupied the palace city soon afterwards.",
     },
     secondary: {
-      cause: 'Susa had fallen into Alexander’s hands, and the road from it up into Persis ran through a defile where a small force could stop a large one. There Ariobarzanes gathered an outnumbered Persian army to make a last stand, walling part of the pass behind him. Both accounts place the blow early in 330 BC; one dates it to the winter of 330, the other to the first days of the year.',
-      what: 'In the winter of 330 BC Ariobarzanes of Persis led a last stand with his outnumbered Persian army in the defile known as the Persian Gateway. Alexander had split his army after taking Susa, and the column that entered the defile suffered heavily, losing entire platoons at a time to the missiles from the heights. Ariobarzanes held the pass for a month, until Alexander encircled the Persians in a pincer attack with Ptolemy and Perdiccas and broke through their defences; the wall the defenders had built was noticed by soldiers of the front line.',
-      consequence: 'The pass opened, and with it the way to Persepolis, which Alexander reached in the last days of January on one reckoning. Ariobarzanes escaped the field but was killed before he could reach the capital, and with his force destroyed no organised army stood between the invader and the treasury of the kings.',
+      cause: "After Gaugamela the marcher took Babylonia and Elam and wanted the highland province before winter. A Royal Road ran from Susa towards the ceremonial capital and Pasargadae, but near Haftgel the column split. Parmenion kept to that highway. The king chose a harsher track through the Zagros.",
+      what: "Pastoral Uxians who resisted were massacred, and nobody else dared bar the way. The column crossed the Pasitigris at Shushtar, then the Marun, the border stream of Elam and the high country, and came onto the plain north of Yasuj. Ariobarzanes met him there, with Youtab beside the defence.",
+      consequence: "Craterus, Ptolemy, and Perdiccas are listed with the assault. The satrap broke clear of the killing yet was cut down before the terrace. The residence was entered on one of the last days of January. Four months afterwards it was burned.",
     },
     university: {
-      cause: 'The strategic logic both accounts share runs from Susa. After the conquest of that capital Alexander split the Macedonian army, sending one force along the open road and pressing with the other up the shorter route into Persis, where the satrap of that province lay in wait. An outnumbered Persian army at a defile could make the invader pay for every step, and the wall built across the pass was meant to make the month decisive rather than merely costly. The two tellings differ in calendar words, one saying the winter of 330 BC and the other the first days of 330 BCE, which is a difference in season-name rather than in event.',
-      what: 'The shared battle is the last stand in the defile and the turning of the pass. One account gives the sequence as ambush, month-long resistance, and a pincer delivered by divisions under Ptolemy and Perdiccas, with heavy Macedonian losses before the breakthrough. The other preserves the ground of the fight, the wall built by Ariobarzanes noticed by soldiers of the Macedonian front line, and the pursuit that killed the satrap before he reached Persepolis. Neither prints a day; the agreement is on commander, place, duration, and outcome, which is enough to fix the event to the year while the season words remain their own.',
-      consequence: 'Within days of the breakthrough Alexander reached the palace city, dated by one account to the last days of January 330, and the burning that followed has cast the battle as the empire’s last field defeat in its own heartland. Ariobarzanes took his place in the literature of last stands precisely because the odds and the wall were recorded, and the defile keeps its own modern coordinates long after the arrows were buried. What happened next, the treasury and the fire, belongs to Persepolis rather than to this pass.',
+      cause: "Strength is the live argument, and it is not a small one. A picked striking force of 17,000 is the figure tied to Donald Engels’s study of supply and to Shahbazi’s Encyclopaedia Iranica notice on the Iranian noble. Arrian’s total for the men holding the col, 40,000 foot and 700 horse, sits far above modern estimates that shrink the same body to somewhere between 700 and 2,000. The published reckoning calls losses on the attacking side unknown but moderate to heavy, and it treats the defending body as destroyed outright. Those ranges cannot all be true together. Topography of a narrow col makes the larger ancient total especially hard to station, feed, or deploy, which is why recent estimates prefer the smaller band.",
+      what: "Henry Speck’s long essay treats the episode as a problem of historiography and topography together, and the published reconstruction is essentially an update of that study. Heidemarie Koch used the Persepolis fortification tablets to trace the Achaemenid courier artery from the lowland seat to the ceremonial centre of the realm. Reading the advance as logistics rather than as a duel explains the divided march: one corps on the made artery, the ruler on the mountain line, hill communities already cowed by slaughter. Where the clash sat along that line is still argued from terrain, not from a single ancient street name. The tablets show a working imperial post, not a battle plan, so the fit between tablet-route and killing-ground stays inferential.",
+      consequence: "The fire that later consumed the terrace came months after the entrance, a delay that separates conquest from deliberate destruction. Half of Persia proper is the territorial claim attached to the victory, with the defending body counted as wiped out and the attacking loss left unnumbered beyond a judgement of moderate to heavy. Escape from the col did not become survival. The noble was slain before the city. The uncertain quantity is the defending headcount, ancient myriads against a modern band of a few hundred up to a couple of thousand, and with it any confident picture of how long a blocking force could have stood in the snow.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Persian_Gate', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/battle/persian-gate-330-bce', publisher: 'Livius.org' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Persian_Gate",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/battle/persian-gate-330-bce",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "The conqueror left a rich palace. He headed for the old crown city. Guards blocked a tight mountain gap.",
+    what: "For weeks the guards stopped every rush. Then the conqueror slipped behind them and burst past.",
+    consequence: "The guard captain died short of the crown city. The uphill track stood clear.",
+  },
 };
 
 export const salamis306: EraEvent = {
@@ -455,29 +581,40 @@ export const salamis306: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Macedon', 'Egypt'],
   figures: [],
-  note: 'Not the 480 BC fight in the Saronic Gulf: this Salamis is the town on the Cypriot coast, named so by both accounts. One traces the name Besieger to the siege that preceded the battle, the other to Rhodes later, so the title is left out of the shared retelling. The printed coordinates give the town, so the point sits there and the sea fight is left where no source fixes it.',
+  note: "This Salamis is the town on Cyprus, not the battle of 480 BC. Livius places Demetrius’s landing in the spring of 306, the defeat of Menelaus, and a naval victory off Salamis after which Menelaus surrendered and Cyprus was lost. The Wikipedia article likewise dates the action to 306 BC off Salamis and names the fleets of Ptolemy and Antigonus. A campaign estimate of 15,000 against 27,000 soldiers is a manpower figure, separate from the warship totals in the encyclopaedia infobox.",
   mapNote: "Salamis on the Cypriot east coast, the ancient town whose harbour stood beside the sea fight of 306 BC; the point sits on the historic site rather than on any claim about where the hulls sank.",
   levels: {
     primary: {
-      cause: 'Two of Alexander’s generals were fighting for his empire, and one of them held the rich island of Cyprus as a base for raids.',
-      what: 'In 306 BC Demetrius landed on Cyprus with a large fleet and destroyed the relieving armada of Ptolemy off the coast.',
-      consequence: 'Ptolemy lost his fleet, his brother gave up the town, and the whole island passed to the Antigonids.',
+      cause: "After Alexander died, his generals fought over the empire, and Ptolemy held Cyprus as a naval base.",
+      what: "In 306 BC Demetrius crossed to the island, shut Menelaus inside Salamis, and destroyed Ptolemy’s relieving fleet offshore.",
+      consequence: "Ptolemy escaped to Egypt without that fleet. Menelaus surrendered the city, and the island passed to Antigonus and Demetrius.",
     },
     secondary: {
-      cause: 'Ptolemy had seized Cyprus and used its harbours to strike at Antigonid ground in Asia Minor and the Levant, so the island had to be wrested from him. Antigonus sent his son against it with a large fleet, and the defence was held by a brother of Ptolemy, who governed the island for him; the ship count is the longer account’s own figure.',
-      what: 'One account gives the land side of the campaign: Demetrius landed on the northeastern shore in 306 BC, marched to Salamis, beat the garrison in a battle, and laid siege to the town. The sea fight is what both accounts keep. Ptolemy arrived with a relief armada and was routed; the longer reckoning counts 80 ships lost, 40 taken, and over a hundred transports with some 8,000 soldiers aboard.',
-      consequence: 'Ptolemy withdrew to Egypt, and Menelaus surrendered the town with its garrison. The Antigonids now held Cyprus and added those crews to their own strength. The longer account adds that the victory gave Antigonus his pretext for taking the royal title, and that the other Successors copied it soon after.',
+      cause: "The Fourth War of the Successors began when Antigonus sent Demetrius against the holdings of Ptolemy and Cassander. In spring 306 the son landed on Cyprus, one of Egypt’s richest offshore possessions, without a fight on the beaches. Menelaus, left in command of the island, marched out to meet him.",
+      what: "Beaten in the open, Menelaus fell back into Salamis. Demetrius blockaded the town with engines so large that observers set them beside Alexander’s works at Tyre, yet the town did not fall to those machines. Ptolemy then brought a relieving navy. Off the coast Demetrius crushed it before it could join the ships still in the harbour, and Ptolemy fled toward Egypt without rallying his crews.",
+      consequence: "Seeing no rescue, Menelaus gave up his soldiers and the island. Cyprus changed masters in a day. Antigonus, waiting in Syria, accepted the royal title when the news came and sent a diadem to his son. The other Successors soon copied that step, and the naval balance of the eastern sea had swung.",
     },
     university: {
-      cause: 'The naval contest of the Successors turned on the islands that fed and armed their fleets, and Cyprus stood first among them. Ptolemy held it and used it as a base against the Antigonid coast of Asia Minor and the Levant; Antigonus answered by sending Demetrius with a fleet around 180 ships. One account stresses the demonstration of siegecraft at Salamis that later earned Demetrius the name Besieger.',
-      what: 'After landing on the northeastern part of the island, Demetrius marched to Salamis, defeated Menelaus in a battle, and laid siege to the city, per one account. The Antigonid fleet then appeared and the engagement at sea followed, and the two texts agree on a decisive Ptolemaic defeat. One account gives the wreckage in detail: eighty ships lost, forty captured intact with their crews, and over a hundred transports carrying some 8,000 troops.',
-      consequence: 'The defeat broke Ptolemaic sea power for a generation; he retired to Egypt and his brother gave up the town and its garrison, and the rest of Cyprus passed to the victors. The ancient reckonings of the wreckage differ, Plutarch saying only eight ships escaped where the other tradition gives eighty lost and twenty Antigonid hulls damaged and repaired. The longer account records the political consequence as well, the victory as Antigonus’s pretext for the royal title, Demetrius raised to share it, and most of the Successors taking the same style soon after.',
+      cause: "Diodorus, Plutarch’s Life of Demetrius, and Polyaenus are the ancient narratives behind the reconstruction, and they fix the action in 306 BC off Cypriot Salamis rather than in the Saronic Gulf of 480. The political stake was larger than one harbour. Cyprus fed Ptolemy’s sea power. Losing it after Demetrius had already prised Athens from Cassander left Egypt to face Antigonus alone. Cassander, still repairing his position in Greece, could not come up in time.",
+      what: "The outline that survives the source comparison is an unopposed landing, a field defeat of the brother who held the island, a blockade whose machines impressed contemporaries but did not take the town, and then a sea fight decided before the relieving squadron could touch the ships in port. A modern estimate attached to that outline gives the invader about 15,000 soldiers against some 27,000 under the two Ptolemaic commands, which only underlines that the decision was maritime. Inventories of hulls transmitted with the battle do not match that manpower figure and should not be forced into one total. Ptolemy’s flight without gathering his men is the ancient point on which the accounts converge.",
+      consequence: "Status changed with the island. Antigonus took the kingship after a staged request at his new capital, Antigonia, and forwarded a diadem to Demetrius. Lysimachus and Seleucus followed, and Ptolemy assumed a royal title in his own right later that season, with an Egyptian coronation afterwards. A fight for Cyprus thus became the moment the Successors stopped pretending to be satraps. The town on the Cypriot coast, not the famous strait, is the Salamis of this year, and the wreck of the relieving navy is what handed the island over.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Salamis_(306_BC)', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Demetrius-I-Poliorcetes', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Salamis_(306_BC)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.livius.org/articles/concept/diadochi/diadochi-7-the-fourth-diadoch-war-1/",
+      publisher: "Livius.org",
+    },
   ],
+  story: {
+    cause: "The dead conqueror’s officers were quarrelling over his lands. One officer used a wealthy isle for raids.",
+    what: "That year a huge navy came ashore. It smashed the rescue ships off the shore.",
+    consequence: "The loser abandoned his ships. His brother handed over the town, and the isle changed owners.",
+  },
 };
 
 const tyre332Place: EraLine = {
@@ -490,7 +627,10 @@ const tyre332Place: EraLine = {
   summary:
     'From January to July 332 BC Alexander blockaded the island city of Tyre, built a causeway to it, and took it after seven months.',
   waypoints: [{ name: 'Tyre', lat: 33.2721211, lng: 35.1964023 }],
-  sources: tyre332.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/tyre-332-bce', publisher: 'Livius.org' },
+  ],
 };
 
 const gaza332March: EraLine = {
@@ -507,7 +647,10 @@ const gaza332March: EraLine = {
     { name: 'Tyre', lat: 33.2721211, lng: 35.1964023 },
     { name: 'Gaza', lat: 31.5128679, lng: 34.4581358 },
   ],
-  sources: gaza332.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Gaza_(332_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Alexander-the-Great', publisher: 'Britannica' },
+  ],
 };
 
 const persianGate330Place: EraLine = {
@@ -520,7 +663,10 @@ const persianGate330Place: EraLine = {
   summary:
     'In 330 BC Ariobarzanes of Persis held the defile on the road from Susa to Persepolis for a month before Alexander turned his position.',
   waypoints: [{ name: 'Persian Gate', lat: 30.70833, lng: 51.59861 }],
-  sources: persianGate330.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Persian_Gate', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/persian-gate-330-bce', publisher: 'Livius.org' },
+  ],
 };
 
 const susaPersepolis330: EraLine = {
@@ -538,7 +684,10 @@ const susaPersepolis330: EraLine = {
     { name: 'Persian Gate', lat: 30.70833, lng: 51.59861 },
     { name: 'Persepolis', lat: 29.9351669, lng: 52.8904041 },
   ],
-  sources: persianGate330.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Persian_Gate', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/battle/persian-gate-330-bce', publisher: 'Livius.org' },
+  ],
 };
 
 
@@ -552,7 +701,10 @@ const salamis306Place: EraLine = {
   summary:
     'In 306 BC Demetrius landed on Cyprus, besieged Salamis, and destroyed the fleet Ptolemy brought to relieve it off that coast.',
   waypoints: [{ name: 'Salamis', lat: 35.1793027, lng: 33.9024929 }],
-  sources: salamis306.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Salamis_(306_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Demetrius-I-Poliorcetes', publisher: 'Britannica' },
+  ],
 };
 
 export const rhodes305: EraEvent = {
@@ -564,32 +716,40 @@ export const rhodes305: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Rhodes', 'Antigonid Macedon', 'Ptolemaic Egypt'],
   figures: [],
-  note: 'The shorter account prints the siege in one year, 305, and gives the year 306 for the naval victory at Salamis in Cyprus; the longer account dates the siege 305 to 304 BC, so the card stands at the opening year both print. The strength of about 40,000 men and 170 ships, the named Rhodian defenders, and the erection of the Colossus come from the longer account alone. The two accounts agree on the place, the failure of the assault, and the surname the commander won from it.',
+  note: "The siege is dated 305–304 BC, with a Rhodian victory, a reported 40,000 men and 170 ships, defenders named Ares and Diognetos, and the Colossus raised afterwards. Britannica dates the unsuccessful siege to 305 and says Demetrius won the title Poliorcetes, the Besieger, from it. Plutarch’s Life is the ancient biography behind the later career: Salamis in 306, Ipsus in 301, the Macedonian kingship in 294, exile in 288, and death in Cilicia in 283.",
   mapNote: 'Rhodes is the place both accounts name, pinned to the modern city row on the island. The siege was an investment of that one place, and no march or approach is shared between the two, so nothing is drawn.',
   levels: {
     primary: {
-      cause: 'After Alexander died, his generals fought each other for his empire, and one of them sent a great army and fleet to force the island city of Rhodes to join his side against Egypt.',
-      what: 'In 305 BC that army began a long siege of Rhodes. The Rhodians held out with help from Egypt, and in 304 the besiegers gave up and sailed away. The longer account enters the result as a Rhodian victory.',
-      consequence: 'Rhodes kept its own government and stayed out of the general’s hands, and the city later raised the great statue called the Colossus. The commander who failed at the walls became known by a new name meaning the Besieger.',
+      cause: "Demetrius, whose father was Antigonus, wanted the island of Rhodes to drop its friendship with Ptolemy of Egypt and take his side.",
+      what: "In 305 BC he brought a large force against the walls. The Rhodians held out, and the siege failed.",
+      consequence: "The failure clung to his reputation as the Besieger, and the island kept a course of its own.",
     },
     secondary: {
-      cause: 'The shorter account places the siege inside one general’s career. He was unsuccessful against Ptolemy I Soter, satrap of Egypt, and against the Nabataeans, liberated Athens from the Macedonian Cassander in 307 BC, and in 306 decisively defeated Ptolemy at Salamis in Cyprus. The Rhodian operation follows that victory, and the longer account supplies the parties: the Antigonid side against Rhodes, with the Ptolemaic Kingdom ranged beside the island.',
-      what: 'The siege ran across two years. The longer account dates it 305 to 304 BC, locates it at Rhodes, and lists the force at about 40,000 men with 170 ships under Demetrius, opposed by Rhodian commanders including an architect credited with the city’s defences. The shorter account compresses all of it into a single clause, calling it an unsuccessful siege of Rhodes in 305, and from that failure alone it derives the surname Poliorcetes, meaning the Besieger.',
-      consequence: 'Both accounts agree the assault did not take the city. The longer one records the outcome as a Rhodian victory and notes that the Colossus of Rhodes was erected afterwards, a monument to survival rather than to the attacker. The shorter one keeps the siege as a biographical detail, the source of a nickname, and moves straight on to the battle of Ipsus in 301, where the attacker’s father was killed.',
+      cause: "Neutrality was the offence. The harbour city had a close tie to the Egyptian satrap, and the attacker meant to break that tie by investment rather than by diplomacy. Antigonid resources included a reported 40,000 men and 170 ships, a scale that marks this as a set-piece among Alexander’s successors.",
+      what: "Ares and Diognetos are the defenders named on the spot. Help linked to the Ptolemaic kingdom let the circuit endure through 304 as well as the opening year. The outcome is remembered as a local victory, not a compromise peace.",
+      consequence: "From the rubble of abandoned machinery the citizens later raised the Colossus, a giant figure commemorating survival. The prince carried away a surname, Poliorcetes, earned by an assault that did not succeed. The elder monarch would still recall him toward the Asian struggle that killed the older king. Civic government remained its own.",
     },
     university: {
-      cause: 'Read together, the two accounts show how a single episode can be dated, sized and explained by different kinds of evidence. The longer is an article on one siege, drawing its strength figures and its list of commanders from an ancient narrative tradition in which the numbers for the Antigonid army and fleet are transmitted with wide variation, so they are quoted with caution. The shorter is a biography built on the careers of the Successors, and its dating device prints the siege in one year, 305, while the siege itself ran into 304. The disagreement is not about the event but about what a date means: an opening year in a career narrative, against a two-year span in a campaign article.',
-      what: 'The asymmetries shape what can be claimed. The nickname is the only interpretive point the two share, and both treat it as earned by failure rather than success, which is itself a judgment about how the siege was remembered. The longer account names commanders, engineers and approximate strengths and assigns the result to the Rhodians with Ptolemaic help; the shorter account names none of them and reduces the fighting to the phrase unsuccessful siege of Rhodes. No assault, machine or night action is shared, so the details of how the defence worked belong to one side, and the Colossus as the city’s monument to survival is likewise one-sided.',
-      consequence: 'Historians of the Successor period use the siege as a fixed point in the war between Antigonus and Ptolemy, and as evidence that Rhodes could keep its own policy by combining its own defence with Ptolemaic sea power. Historians of memory use it for the nickname and for the Colossus, an honorific monument that reframed an attack as a civic triumph. The two uses pull in different directions: one needs the campaign, the other needs the story, and the account that supplies the story supplies almost nothing about the campaign.',
+      cause: "Plutarch wrote one of his Lives about this prince, and that biography remains the ancient spine for a career of spectacular near-misses. Before the island operation he had freed Athens from Cassander in 307 and, in 306, crushed a Lagid fleet at Salamis on Cyprus. Those victories explain why a failed city attack could still mint a proud nickname rather than end a reputation. The father, Antigonus Monophthalmus, was trying to rebuild a realm based in Asia. Coercing a neutral maritime republic was part of cutting Ptolemy I Soter out of the Aegean network.",
+      what: "Counter-engineering is implied by the naming of an architect among the defenders, a hint that machines on the curtain mattered as much as hoplites. No reliable ancient census of the garrison accompanies the brief modern notices, so a great armada against a civic militia is felt rather than measured. What can be said is that the ramparts did not crack. A colossal statue, financed partly by the sale of abandoned engines, later rose above the port as a monument to endurance. The political message was plain: a republic had outlasted a royal arsenal.",
+      consequence: "Recall from Greece threw him into the campaign at Ipsus, where the elder king was killed in 301 and much of the Asian realm fell away. He kept a foothold, retook Athens, and in 294 made himself king of Macedonia, only to be driven out in 288 by Lysimachus and Pyrrhus. Surrender to Seleucus I Nicator in Cilicia followed in 285. Death there came in 283. The island episode sits in that arc as the defeat that named him, sandwiched between the Cypriot naval win and the loss of his father’s realm. It did not make him master of the Aegean, and it did not save the dynasty when the marshals closed in.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Rhodes_(305_BC)', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Demetrius-I-Poliorcetes',
-      publisher: 'Encyclopaedia Britannica',
+      url: "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(305_BC)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Demetrius-I-Poliorcetes",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Rival heirs quarrelled once the great conqueror was gone. A fierce heir launched ships to bully a sea port.",
+    what: "The attack lasted many months. Port folk resisted, helped by the Nile kingdom. At last the ships went home.",
+    consequence: "The sea port kept independent rulers. Citizens built a giant bronze figure. The beaten attacker earned a fresh title for pounding ramparts.",
+  },
 };
 
 const rhodes305Place: EraLine = {
@@ -601,7 +761,13 @@ const rhodes305Place: EraLine = {
   mover: 'Antigonid Macedon',
   summary: 'The Antigonid siege of Rhodes ran from 305 to 304 BC and ended with the besiegers withdrawing.',
   waypoints: [{ name: 'Rhodes', lat: 36.4437233, lng: 28.2273690 }],
-  sources: rhodes305.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Rhodes_(305_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Demetrius-I-Poliorcetes',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
 };
 
 export const susaWeddings324: EraEvent = {
@@ -637,6 +803,11 @@ export const susaWeddings324: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Opis', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Alexander-the-Great', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "The conqueror hoped both nations would feel like kin. He arranged a giant party.",
+    what: "At the palace he wed royal daughters. Dozens of his captains wed noble girls that afternoon.",
+    consequence: "Their babies would share both bloodlines. Afterwards many captains abandoned the brides.",
+  },
 };
 
 const susaOpis324: EraLine = {
@@ -686,6 +857,11 @@ export const heraclea280: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Pyrrhus', publisher: 'Encyclopaedia Britannica' },
     { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Pyrrhus/', publisher: 'World History Encyclopedia' },
   ],
+  story: {
+    cause: "A worried harbour begged a foreign prince for aid. He sailed over with fighters and huge beasts.",
+    what: "They clashed beside a stream by a small settlement. The beasts scared the enemy mounts, and the enemy fled.",
+    consequence: "The prince triumphed, yet plenty of his fighters fell. Coastal ports joined him, but the struggle dragged on.",
+  },
 };
 
 const tarentumHeraclea280: EraLine = {
@@ -732,6 +908,11 @@ export const asculum279: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Asculum', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Pyrrhus', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "The same foreign prince was already a winner. He marched into hill country seeking a final clash.",
+    what: "Huge beasts waited in the rear of a foot-soldier row. He shoved the enemy from the ground, but his cost was awful.",
+    consequence: "He groaned that another such success would wreck him. He departed for a far island. Fresh levies continued forming.",
+  },
 };
 
 const asculum279Place: EraLine = {
@@ -781,6 +962,11 @@ export const beneventum275: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Pyrrhus', publisher: 'Encyclopaedia Britannica' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Manius-Curius-Dentatus', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "The prince returned from the island to aid suffering friends. The enemy had fresh troops under chiefs picked for a single year.",
+    what: "He split his host. A part crept toward a leader after dark. Thickets and paths delayed them until sunrise.",
+    consequence: "Terrified animals bolted through his ranks. He quit the peninsula and voyaged to his homeland.",
+  },
 };
 
 const beneventum275Place: EraLine = {
@@ -837,6 +1023,11 @@ export const athens307: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Demetrius_I_Poliorcetes', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Demetrius-I-Poliorcetes', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "Another boss kept troops inside the marble town. A bold sailor brought warships toward that hold.",
+    what: "The ships arrived. The boss fled and the troops were thrown clear. The harbour fort fell after a hard struggle.",
+    consequence: "Townsfolk hailed the sailor as their rescuer. The following season he crushed a rival admiral near an island.",
+  },
 };
 
 export const athens307Place: EraLine = {
@@ -926,6 +1117,11 @@ export const sellasia222: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Antigonus-III-Doson', publisher: 'Encyclopaedia Britannica' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Antigonus-III-Doson', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "A bold Spartan lord kept thrashing a union of towns. Its leader begged a highland king for aid.",
+    what: "The hosts clashed beside a pair of ridges. The highland king seized both crests. The Spartan host was wrecked.",
+    consequence: "A stranger’s soldiers entered his capital. Nothing like that had happened before. The beaten lord fled by ship to a distant city.",
+  },
 };
 
 export const cleomenesIii: EraFigure = {
@@ -1013,6 +1209,11 @@ export const caudine321: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Caudine_Forks', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Caudine_Forks', publisher: '1911 Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "War raged between Rome and Samnium in 321 BC. Soldiers marched out from Calatia hoping to save Luceria.",
+    what: "Foes sealed both ends of the Caudine Forks. Roman troops were cornered inside a narrow valley.",
+    consequence: "Trapped soldiers had zero chance of breaking free. Their rescue mission toward Luceria ground to a halt.",
+  },
 };
 
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [

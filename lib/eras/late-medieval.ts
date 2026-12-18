@@ -143,28 +143,37 @@ const bannockburn: EraEvent = {
   figures: ['robert_the_bruce', 'edward_ii'],
   levels: {
     primary: {
-      cause: "Robert the Bruce led a Scottish army against the English army of King Edward II in the fight for Scotland.",
-      what: "The armies fought on 23 and 24 June 1314 at Bannockburn, and the Scots defeated the English.",
-      consequence: "The English army was beaten over those two days, and Robert the Bruce’s Scots held the field.",
+      cause: "Robert the Bruce was fighting to keep Scotland free of Edward II, who had summoned England’s host to relieve Stirling.",
+      what: "On 23 and 24 June 1314 the Scots beat that host at Bannockburn, just south of Stirling.",
+      consequence: "Edward II’s army left the field beaten, and Bruce’s men held the ground after two days of fighting.",
     },
     secondary: {
-      cause: "Robert the Bruce commanded the Scots in the war with England, and King Edward II brought an English army against him. The ground was Bannockburn. One page calls the struggle the First War of Scottish Independence. The other describes a summons to recover Scotland and does not use First. No strength is repeated, because the figures are not the same. The cause they share is Edward’s army coming against Bruce at Bannockburn.",
-      what: "The fighting ran across 23 and 24 June 1314, not a single morning. Both pages treat those two days as the battle. The Scots under Bruce defeated the English under Edward II. One page follows the king away from the field once the day was lost. The other is content with the Scottish victory. Stirling is named in the sources and is not told as the same march in both, so it is not the action stated here. The action is the two-day defeat of the English at Bannockburn.",
-      consequence: "It was a Scottish victory, and it is the landmark win of that war as both pages present it. Edward II’s army lost. Bruce’s force remained in the field. A flight towards a castle, and the death of a knight who turned back, are vivid in one page and not the shared result. What remains is the beaten English army and the Scots still holding their ground after 24 June 1314.",
+      cause: "Late in 1313 the English crown called its magnates out. Relief of Stirling Castle was the written pretext, yet the wording pointed to reconquest. Great lords refused the writ: Lancaster, Warwick, Warenne, and Arundel among them. Robert I waited with Edward Bruce, the Earl of Moray, Douglas, and Keith for whatever column actually marched.",
+      what: "Combat filled both the 23rd and the 24th on ground immediately south of the fortress. Hereford was captured. Gloucester and Clifford died. Pembroke stood among the beaten captains, with Henry Beaumont. The High Steward and Angus Og of Islay remained with the Scottish array while the royal mass unravelled.",
+      consequence: "A king who had meant to recover a realm rode away from a wrecked host. Border fighting dragged on through Scottish incursions and occasional English replies. Berwick passed from hand to hand more than once. Those two June days had already shattered the military case for easy reconquest.",
     },
     university: {
-      cause: "Robert the Bruce is the Scottish commander both narratives set at Bannockburn, and Edward II is the English king whose army came against him. One narrative names a first war of independence. The other speaks of a feudal summons and does not number the war, so the numeral is not the cause given here. Nor is any count of spears. A castle to be relieved appears in a single telling and is not copied into the cause. The cause the narratives allow is the armed meeting: Bruce’s Scots against the English host of Edward II, on ground both call Bannockburn.",
-      what: "The calendars agree on a pair of days, 23 and 24 June 1314, and both refuse to collapse the battle into one dawn. Scottish victory is the result printed for that pair. One narrative then takes Edward from the field with a retainer at his bridle and sends another knight back to his death. The other does not tell that exit. Because the exit is single, the action stated is shorter. It is the two days of fighting and the defeat of the English army by the Scots under Bruce. Place-names along a road to the field that occur in only one narrative are left beside the road.",
-      consequence: "Defeat lay with Edward II’s army, and the win with Bruce. Both narratives present Bannockburn as the Scots’ great success in that war, without requiring the same subtitle for the war. One narrative’s pursuit, a castle that would not take the king in, and the knight who returned and died are not in the other, so they do not close this result. The close they share is enough. After 24 June 1314 the English had lost, and the Scottish army under Robert the Bruce had not been driven off the field.",
+      cause: "Historians of the independence wars treat the Stirling deadline as a political trap as much as a garrison problem. Whoever held the castle timed the confrontation so that a reluctant Plantagenet had to appear or abandon the symbol of occupation. Noble absenteeism, recorded in the failed summons, exposes how thin Edward’s authority over his own baronage had become before a spear was levelled. The campaign was therefore a test of English kingship as well as of Scottish survival.",
+      what: "Casualty arithmetic refuses to settle. A cautious reading thinks few infantry on the losing side died, and declines to number the winners’ dead at all. A fuller ledger imagines perhaps a hundred Scottish losses, seven hundred knights and men-at-arms slain, and fifteen thousand killed or drowned, drawn from hosts put at five to eight thousand against twenty to twenty-five thousand. The drowned multitude implies panic in the water. The smaller guess does not. Terrain and crowd, not a tidy body count, carry the tactical argument.",
+      consequence: "Diplomacy converted the slaughter into a claim of right. A subsequent treaty had the English crown accept the northern kingdom’s independence and acknowledge Robert as its lawful ruler. In 1320 the Declaration of Arbroath left Arbroath Abbey under the seals of eight earls, addressed to the pope. That same papal authority, following the English version of events, had excommunicated the victor and placed his realm under interdict. Battlefield success and Roman censure travelled together.",
     },
   },
   sources: [
     {
-      url: 'https://www.britishbattles.com/scottish-war-of-independence/battle-of-bannockburn/',
-      publisher: 'British Battles',
+      url: "https://www.britishbattles.com/scottish-war-of-independence/battle-of-bannockburn/",
+      publisher: "British Battles",
     },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Bannockburn', publisher: 'Wikipedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Bannockburn",
+      publisher: "Wikipedia",
+    },
   ],
+  note: "British Battles judges that few English foot soldiers are likely to have been killed, and that Scottish dead are unknown. The battle article instead offers about 100 Scottish casualties, 700 English knights and men-at-arms killed, and 15,000 killed or drowned, from hosts of 5,000–8,000 and 20,000–25,000. It also records a later treaty recognising Robert as rightful king. Several great English earls refused Edward II’s summons.",
+  story: {
+    cause: "A northern ruler faced the southern monarch who wanted his land.",
+    what: "Across a pair of summer days his fighters won the ground.",
+    consequence: "The southern host went away. The northern ruler kept his ground.",
+  },
 };
 
 const crecy: EraEvent = {
@@ -178,26 +187,37 @@ const crecy: EraEvent = {
   figures: ['edward_iii', 'philip_vi_of_france'],
   levels: {
     primary: {
-      cause: "Edward III had led an English army into France in the Hundred Years’ War, and the French army came to meet him.",
-      what: "On 26 August 1346 Edward III’s English army defeated the French of Philip VI at Crécy in Ponthieu.",
-      consequence: "The French army lost at Crécy, and the English victory of that day stood.",
+      cause: "Edward III had already carried an English army into France in the Hundred Years’ War when Philip VI came to meet him.",
+      what: "On 26 August 1346 the English defeated Philip’s host at Crécy in Ponthieu.",
+      consequence: "The French army was broken on that field, and Edward III’s campaign gained a famous victory.",
     },
     secondary: {
-      cause: "The campaign was the Hundred Years’ War. Edward III landed in Normandy, and his army sacked Caen before it marched on. Philip VI’s French army moved to meet him. One page spells the field Creçy. The others spell Crécy, in Ponthieu. The day of the landing is not the same in every page, so it is not given here. The cause they share is Edward’s army in France, after that landing and the sack of Caen, and the French decision to fight.",
-      what: "On 26 August 1346 Edward drew the English up at Crécy in Ponthieu and defeated Philip VI’s army. The Black Prince is named in the fighting by more than one page. Archers on the English side are in the accounts, though a claim that the longbow was then the dominant weapon is not told in the same words everywhere. Rain, Genoese crossbows, and a blind king of Bohemia are fuller than the shared sentence. The action both the battle narratives support is Edward’s victory over the French that day at Crécy.",
-      consequence: "The battle was an English victory. One page calls it the first great land win of that war and then carries the army on to a siege of Calais. Another stops at the beaten French army. The siege is therefore not the result stated here. Philip VI’s host was defeated, and Edward III’s victory of 26 August 1346 stood.",
+      cause: "On 11 July the king landed at St Vaast in the Cotentin with some sixteen thousand knights, men-at-arms, archers, and foot, meaning to strike Normandy, while another force made for Bordeaux and Aquitaine. Almost his first act was to knight his son Edward, Prince of Wales, then sixteen and later called the Black Prince. French bridge-breaking on the Seine shoved the invaders nearly to Paris.",
+      what: "Repair of the crossing at Poissy let the column turn north. The Somme was forced at Blanche-Taque. In Ponthieu, Edward dismounted his knights and men-at-arms and set archers on the flanks, with a windmill as his own post for the reserve. Genoese crossbowmen came first. A shower had slackened their strings, and the longbow outshot them.",
+      consequence: "Philip VI’s host was decisively beaten, the opening great land success of the long Anglo-French war. The operational arc ran from the sack of Caen to the later siege of Calais. Froissart’s splendid picture of the afternoon is more imaginative than accurate, and it is doubtful the French yet possessed artillery.",
     },
     university: {
-      cause: "Three narratives place Edward III in France during the Hundred Years’ War and bring Philip VI’s army against him. They agree he had come through Normandy and that Caen was sacked on the way. They do not agree the calendar day of the landing, one printing 11 July and another 12 July, so no landing day is used. The spelling Creçy on one page and Crécy on the others is the same field, which those pages also set in Ponthieu. A march almost to Paris, a bridge repaired, and a crossing of the Somme appear with more detail than every page shares, so they are not the cause. The cause is the campaign that carried Edward’s army from the Norman landing, by the sack of Caen, to a battle with Philip.",
-      what: "The day of the battle is 26 August 1346 in each narrative. The ground is Crécy in Ponthieu. Edward commanded the English. Philip commanded the French. The Black Prince is named in the front of the fighting on pages that also name his father. Dismounted men-at-arms and archers are described, yet the order of the line is not one diagram, and no diagram is repeated. A windmill used as Edward’s post, rain on crossbow cords, and cannon are each vivid in a single telling or not phrased alike. They stay out. The course stated is the day’s battle and the English defeat of the French.",
-      consequence: "Victory was Edward’s, and the French army of Philip VI was beaten. One narrative calls that success the first great English land victory of the war and follows it with the siege of Calais, surrendered the next year. Another names Calais as a later remnant of English rule and does not make the siege the result of this afternoon. The siege, the year 1347, and the boast of a first great win are therefore not copied into the result. What the narratives support together is narrower and firm. On 26 August 1346 the English won at Crécy, and the French army lost.",
+      cause: "Jonathan Sumption’s Trial by Battle, Sir Charles Oman’s Art of War in the Middle Ages, and Robin Neillands’s history of the Hundred Years’ War are the modern spines on which this campaign is usually hung. They inherit a problem Froissart created: a brilliant scene that cannot be trusted for deployment. Claiming the French crown from 1337 gave Edward a legal story. Logistics gave him a different one, a chevauchée that lived by plunder, speed, and the refusal of the enemy to fight until the invader was nearly spent.",
+      what: "The tactical novelty was social as much as technical. Men entitled to fight mounted got down among the infantry, so the bowmen were not a skirmish screen in front of a chivalric charge but partners in a waiting line. Rain, a banal meteorological fact, is asked to explain why hired Genoese failed. That explanation flatters the longbow and perhaps understates disorder in a host that had marched hard and attacked late. Edward’s station by the windmill kept a reserve in his own hand, a king’s choice to see the field rather than to lead the first shock.",
+      consequence: "Victory did not end the reign’s war. It advertised a method, dismounted men-at-arms plus archery, that English captains would trust again, and it opened the road to a port siege whose capture mattered more to strategy than a single afternoon’s dead. The Black Prince’s spurs, and the badge of three white feathers associated with him from this season, belong to noble memory. The political residue was harsher: Philip survived as king, but the myth of French cavalry supremacy did not.",
     },
   },
   sources: [
-    { url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-crecy/', publisher: 'British Battles' },
-    { url: 'https://www.encyclopedia.com/history/modern-europe/wars-and-battles/battle-crecy', publisher: 'Encyclopedia.com' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cr%C3%A9cy', publisher: 'Wikipedia' },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-crecy/",
+      publisher: "British Battles",
+    },
+    {
+      url: "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/battle-crecy",
+      publisher: "Encyclopedia.com",
+    },
   ],
+  note: "British Battles gives a landing at St Vaast on 11 July 1346 with some 16,000 men, and the knighting of the sixteen-year-old Prince of Wales. It doubts that the French yet had artillery, and treats Froissart’s picture as more imaginative than accurate. The encyclopedia entry stresses dismounted knights, archers on the flanks, Genoese crossbows spoiled by rain, the march by Poissy and Blanche-Taque, and victory on 26 August over Philip VI. Sumption, Oman, and Neillands are among the modern works named for the war.",
+  story: {
+    cause: "A southern monarch had crossed the water when the other host arrived.",
+    what: "His fighters crushed the waiting host in the coastal district.",
+    consequence: "The waiting host broke. The visitors’ triumph that afternoon remained.",
+  },
 };
 
 const agincourt: EraEvent = {
@@ -211,25 +231,37 @@ const agincourt: EraEvent = {
   figures: ['henry_v'],
   levels: {
     primary: {
-      cause: "Henry V had brought an English army into France in the Hundred Years’ War, and after Harfleur he marched towards Calais.",
-      what: "On 25 October 1415 the English defeated the French king’s army at Agincourt, which one page also calls Azincourt.",
-      consequence: "The French army was beaten, and Henry V’s outnumbered English force had the victory.",
+      cause: "Henry V, campaigning in the Hundred Years’ War, had taken Harfleur and was marching his tired army towards Calais.",
+      what: "On 25 October 1415 the English defeated the French king’s army at Agincourt.",
+      consequence: "France’s nobles suffered a disastrous defeat, and Henry V’s outnumbered men won the field.",
     },
     secondary: {
-      cause: "Henry V’s English army was campaigning in France in the Hundred Years’ War. It had taken Harfleur, where disease thinned the ranks, and it then marched towards Calais. The French king’s army stood in the way. One page calls the field Azincourt, in what is now Pas-de-Calais. The other says Agincourt, in northern France. The cause they share is that march from Harfleur and the French decision to block the road to Calais.",
-      what: "On 25 October 1415 the English defeated the French army. One page adds the feast name Saint Crispin’s Day and the spelling Azincourt. The other uses Agincourt and dates the march out of Harfleur without that feast. The English were short of food and fewer than the French host, though the totals are not one figure. The action both describe is Henry’s victory over the army that barred him, on that October day.",
-      consequence: "The French were beaten. The English victory is the set piece of Henry V’s 1415 campaign, after the hard march from Harfleur. One page dwells on prisoners and on the ditch of the field. The other is content that the smaller English army had won. Those particulars are not the result stated here. The result is the French defeat and Henry’s victory of 25 October 1415.",
+      cause: "The host that had landed and besieged Harfleur was reckoned near thirty thousand. Disease thinned it, and a garrison had to stay in the captured port. On 8 October the remainder marched for Calais, about a hundred miles off. Henry had sent Sir William Bardolph by sea to hold the Somme crossing Edward III had used in 1346. Bardolph was not there. A French force barred the estuary.",
+      what: "The constable, Charles d’Albret, Count of Dreux, led the French opposite Henry. In the narrow field the English archers and dismounted men-at-arms broke the attack. The Duke of York was killed, and the Earl of Suffolk, whose father had already died in the Harfleur siege. French losses cut deep into the nobility. English dead were counted in the hundreds.",
+      consequence: "Henry pushed on to Calais and crossed home for the celebrations. The season was too late for more campaigning, so the army wintered at the port. Harfleur stayed English for a time. King Charles, hearing the scale of the defeat, collapsed into a bout of insanity. Shakespeare’s Henry V later fixed the day in English memory.",
     },
     university: {
-      cause: "Henry V commanded the English army in France during the Hundred Years’ War. Both narratives start the campaign’s crisis at Harfleur, where a siege and sickness reduced the force, and both then send him towards Calais with the French gathering to stop him. One narrative has him leave Harfleur on 8 October. The other describes the march north and the French along the Somme without using that day of departure, so the day is not stated. Azincourt and Agincourt are the two spellings of the field. The cause they allow is the march from the captured port and the French army placed across the road.",
-      what: "The date is 25 October 1415. One narrative adds Saint Crispin’s Day and sets the fight near Azincourt. The other says Agincourt in northern France and does not print the feast. Hunger, dysentery, and a march of many miles are stressed in one narrative. The other stresses how many men had already died at Harfleur and how small the army was that remained. No shared total of either host is printed alike, so none is given. The course stated is the day’s battle on the road towards Calais, and the English defeat of the French king’s army.",
-      consequence: "The English won, and the French army lost. Both narratives treat that win as the memorable success of the 1415 campaign, unexpected because the English were the smaller and the more worn of the two hosts. One narrative then lingers over captives and the killing of prisoners. The other does not make that killing the close of the day. The killing, any count of the dead, and the later conquest of Normandy are left out. The result they share is Henry V’s victory at Agincourt on 25 October 1415, and the defeat of the army that had blocked him.",
+      cause: "Saint Crispin’s Day, 25 October, is inseparable from later rhetoric, but the operational problem was a depleted column trying to reach a friendly port after disease at a Norman siege. Modern estimates shrink Henry’s striking force to between six and eight thousand one hundred, roughly five-sixths archers and one-sixth dismounted men-at-arms. The French are put at fourteen to fifteen thousand, or as many as twenty-five thousand if mounted and armed servants, the gros valets, are included. Any of those ranges still leaves the invader clearly outnumbered on the day.",
+      what: "Azincourt, in the county of Saint-Pol, now Pas-de-Calais, names the same ground as Agincourt. The constable died there, with the Duke of Alençon and the Duke of Bar. Jean Le Maingre was captured. English identified dead number 112 inside a ceiling of about six hundred. French dead are reckoned near six thousand, most of them noble, with prisoners anywhere from seven hundred to two thousand two hundred. Those spans are arguments about whose rolls one trusts, not decorations. Flanks of bowmen and a packed advance of armoured men remain the tactical core on which the figures hang.",
+      consequence: "Strategically the day was a survival march converted into a political thunderclap. It did not conquer France. It wrecked a generation of French commanders and handed Henry a reputation he would spend on later treaties. Harfleur, not the battlefield hamlet, was the tangible gain of 1415, and even that port was a burden to feed. The madness attributed to Charles on hearing the news belongs to the political aftershock. So does the English decision to stop at Calais because autumn had closed the campaigning window.",
     },
   },
   sources: [
-    { url: 'https://www.britishbattles.com/one-hundred-years-war/battle-of-agincourt/', publisher: 'British Battles' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Agincourt', publisher: 'Wikipedia' },
+    {
+      url: "https://www.britishbattles.com/one-hundred-years-war/battle-of-agincourt/",
+      publisher: "British Battles",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Agincourt",
+      publisher: "Wikipedia",
+    },
   ],
+  note: "Modern estimates put Henry’s men at 6,000–8,100, about five-sixths archers, against 14,000–15,000 French or as many as 25,000 counting armed servants. English dead are reckoned at up to 600, with 112 identified. French dead are put at 6,000, mostly nobles, with 700–2,200 taken. British Battles uses Agincourt and traces the march from Harfleur on 8 October towards Calais. The battle article uses Azincourt, on Saint Crispin’s Day.",
+  story: {
+    cause: "A young monarch had landed abroad. Leaving a port town, he headed onward toward the coast.",
+    what: "His smaller band crushed the host of the local monarch.",
+    consequence: "The local host broke. The smaller band of visitors had triumphed.",
+  },
 };
 
 const bosworth: EraEvent = {

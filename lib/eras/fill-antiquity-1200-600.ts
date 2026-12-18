@@ -9,32 +9,40 @@ export const qarqar853: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Assyria', 'Hamath', 'Damascus', 'Israel'],
   figures: ['shalmaneser_iii', 'ahab_israel', 'hadadezer'],
-  note: 'Both accounts date the battle to 853 BCE. One writes Shalmaneser and also notes that a different copy of the eponym list would put the day in 854 BCE, so that rival year is not used. The other writes Šalmaneser and dates the march to the spring of 853. One calls the king of Damascus Hadadezer, the other Hadad-Ezer. Both give Ahab of Israel 2,000 chariots and 10,000 men.',
+  note: "The battle is dated to 853 BC. Year 5 of Shalmaneser III is also written as April 854–853 BC, so the season touches 854. The Kurkh Stela names Ahab of Israel. Hadadezer, also Adad-idri, and Irhuleni of Hamath lead the allies in a list that says eleven kings and also heads the league as twelve. Contingent totals are not repeated as agreed strengths, and casualties are unknown. Later campaigns in 845 and 841 show why a tactical claim did not end Syrian independence in 853.",
   mapNote: 'Both accounts give the same ordered march: Shalmaneser III left Nineveh, reached Aleppo on the way, and fought at Qarqar on the plain of the Orontes, so the card sits at Qarqar.',
   levels: {
     primary: {
-      cause: 'Shalmaneser III, king of Assyria, marched to the Orontes in 853 BCE. Kings from Hamath, Damascus, and Israel had joined against him.',
-      what: 'They fought at the town of Qarqar. Ahab, king of Israel, stood with the allies, and the king of Damascus fought on that same side.',
-      consequence: 'Qarqar did not end the western war. Assyria had not turned Hamath, Damascus, or Israel into provinces in that year.',
+      cause: "In 853 BC Shalmaneser III of Assyria marched against the west, and the Syrian kingdoms stood together to stop him.",
+      what: "They fought at the town of Qarqar. Ahab, king of Israel, was in the allied host, and the Kurkh Stela names him there.",
+      consequence: "The field did not turn Hamath, Damascus, or Israel into Assyrian provinces in that year.",
     },
     secondary: {
-      cause: 'In the spring of 853 BCE Shalmaneser III brought an Assyrian host west to the Orontes valley. One account calls the enemy a league of eleven kings and names Hadadezer of Damascus with Ahab of Israel. The other writes the Damascus ruler as Hadad-Ezer and says Hamath was the first kingdom entered on that road. The shared cause is the march against that western league.',
-      what: 'The meeting came at Qarqar. Ahab is credited with 2,000 chariots and 10,000 men. One account calls the field inconclusive and says the Assyrian advance paused. The other says the royal inscription boasts of a slaughter, then judges that boast unsafe, because the same enemies had to be faced again. The shared action is the battle itself.',
-      consequence: 'No lasting conquest of Hamath, Damascus, or Israel is dated to that day. One account treats the result as a temporary halt. The other calls it a strategic success for the league, since Assyria had to return. What remains is an unfinished war after the fight at Qarqar.',
+      cause: "Shalmaneser III campaigned constantly against the city-states of the west. In 857 BC he reached the Amanus mountains and the Mediterranean, and the next year he planted Assyrian settlers there. Far from calming the region, the plantation drove the remaining kingdoms into a defensive league. The Kurkh Stela, principal witness for these seasons, also mentions a rebel, Giammu, in the Balikh valley.",
+      what: "In 853 BC he met the league at Qarqar. The narrative counts eleven kings, led by Hadadezer of Damascus, called Adad-idri and perhaps Ben-hadad II, and by Irhuleni of Hamath, with Ahab of Israel beside them. Ammon, Gindibu’s Arab riders, Arwad, Que, and other coastal rulers fill the roll. The stela is famous because it records Ahab.",
+      consequence: "A clear Assyrian success on the day would still have failed the political test. He had to return through the following decade, engaging Hadadezer six times, with Irhuleni of Hamath beside Damascus at least twice. Ahab died soon afterwards in an unrelated fight. Hadadezer held his throne until at least 841 BC. Whoever had the tactical edge, the coalition had won the strategic round.",
     },
     university: {
-      cause: 'Shalmaneser III opened the campaigning season of 853 BCE by leaving the Assyrian heartland for the west. A battle narrative dates the encounter to that year and places an allied host of kings, Hadadezer of Damascus and Ahab of Israel among them, at Qarqar. A study of the Kurkh stela dates the departure, by the eponym list, to the spring of 853, and it has the column enter Hamath before reaching a town on the Orontes plain. Those pages differ in spelling the Damascus king. They agree on the year, the Assyrian monarch, and the decision to seek a battle.',
-      what: 'Combat took place at Qarqar. Both pages give Ahab 2,000 chariots and 10,000 men. The stela, as the study quotes it, claims a decisive slaughter from Qarqar as far as Gilzau and then breaks off. The battle narrative prints an inconclusive verdict and a pause in the Assyrian push. Casualty totals in the inscription are not repeated as settled fact, because the study itself notes a later annals copy that changes the figure. The action common to both is the engagement at that town.',
-      consequence: 'The western kingdoms were not absorbed in 853 BCE. The battle narrative stops the Assyrian advance short of a final gain. The stela study argues that later campaigns against the same league show Qarqar was not decisive, whoever held the field that day. A rival date of 854 BCE appears in only one discussion of the eponym list, so the year kept here is 853, which both pages print. The outcome they support is a famous battle that left the war unfinished.',
+      cause: "Western policy under this Assyrian monarch made a coalition rational. After the Amanus and the sea in 857, and a settler plantation in the following year, polities that had stayed independent combined rather than wait for annexation one by one. The Kurkh Stela is the dossier’s centre of gravity, and its fame in biblical history is the appearance of an Israelite ruler inside an Assyrian annal. A certain Giammu on the Balikh may mark trouble inside Assyrian-held country. It is not proven that the western league stirred him. The royal answer was nonetheless to force a pitched encounter and demonstrate mastery.",
+      what: "The 853 encounter was a roll-call battle. Prose speaks of eleven kings; the heading of the league counts twelve, among them Hamath, Israel, Aram-Damascus, Ammon, Arabs, Arwad, Que, Irqanata, and Shianu. Named figures include Irhuleni, Ahab, Hadadezer, Baasa of Ammon, Gindibu of Qedar, Matinu-Baal of Arwad, Kate of Que, and Adunu-Baal of Shianu. The year-5 label runs from April 854 into 853, which is why the season can be filed against either calendar edge, though 853 is the year given for the fighting. Casualties are unknown. Modern totals for chariots and infantry compiled from the contingent list are not repeated here as a second tradition’s census.",
+      consequence: "Tactical laurels are disputed and perhaps secondary. The need for later Syrian expeditions, six meetings with the Damascene king and at least two in which Hamath still stood with him, shows that 853 did not deliver conquest. Coalition influence even reached toward Carchemish and Arpad. A further clash in 845, and then the campaign of 841 against an isolated Hazael, are what finally broke the league. Tribute from Sidon, Tyre, and Israel in 841, and from Byblos three years later, marks that later collapse. Qarqar was not decisive. In retrospect it opened the long decline of independent Syria, with Assyrian predominance lasting about two centuries, while the rulers who fought in 853 kept their crowns.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Qarqar', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/20260925030940/https://www.livius.org/articles/battle/qarqar-853-bce/',
-      publisher: 'Livius',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Qarqar",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20260925030940/https://www.livius.org/articles/battle/qarqar-853-bce/",
+      publisher: "Livius.org",
     },
   ],
+  story: {
+    cause: "A mighty eastern ruler brought soldiers toward a river. Nearby rulers banded together.",
+    what: "Clashing happened beside a little settlement. Two famous leaders shared one battle line.",
+    consequence: "The quarrel kept going. Those three lands stayed free kingdoms that season.",
+  },
 };
 
 export const shalmaneserIii: EraFigure = {
@@ -49,7 +57,13 @@ export const shalmaneserIii: EraFigure = {
     secondary: 'Shalmaneser III ruled Assyria and led the host that met a western league at Qarqar in 853 BCE. One account writes his name with an ordinary S and calls the result inconclusive. The other writes Šalmaneser and says his own inscription claims a great killing, while later fighting shows the league was not broken. The life they share is the king who fought that battle in 853.',
     university: 'Shalmaneser III is the Assyrian king both accounts place at Qarqar in 853 BCE. A battle narrative has him meet Hadadezer of Damascus, Ahab of Israel, and other kings, and it refuses a final Assyrian gain. A reading of the Kurkh stela has him leave home in the spring of that year, enter Hamath, and fight at a town on the Orontes, then argues that he had to campaign against the same league again. The stela’s casualty boast is not adopted, because a later copy of his annals changes the number. A different eponym list, mentioned in only one account, would date the day to 854 BCE, so that year is left out. The life is his command at Qarqar in 853 and a war that outlasted the battle.',
   },
-  sources: qarqar853.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Qarqar', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260925030940/https://www.livius.org/articles/battle/qarqar-853-bce/',
+      publisher: 'Livius',
+    },
+  ],
 };
 
 export const ahabIsrael: EraFigure = {
@@ -64,7 +78,13 @@ export const ahabIsrael: EraFigure = {
     secondary: 'Ahab ruled Israel and sent a contingent to Qarqar in 853 BCE. Both accounts give that contingent 2,000 chariots and 10,000 men, and both place him beside the king of Damascus in the league facing Shalmaneser III. One calls him Ahab of Israel. The other calls him Ahab the Israelite. The life they share is that king and that contingent at Qarqar.',
     university: 'Ahab is the king of Israel named by both accounts among the western rulers who faced Shalmaneser III at Qarqar in 853 BCE. Each gives him 2,000 chariots and 10,000 men, a figure taken from the Assyrian inscription and printed alike, so it is kept. One account lists him with Hadadezer of Damascus in a league of eleven kings. The other lists him with Hadad-Ezer of Damascus among the contingents on the Kurkh stela. No birth, no death, and no other campaign of his are dated by both, so none is added. The life supported here is his place in that league, with that force, at Qarqar in 853.',
   },
-  sources: qarqar853.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Qarqar', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260925030940/https://www.livius.org/articles/battle/qarqar-853-bce/',
+      publisher: 'Livius',
+    },
+  ],
 };
 
 export const hadadezer: EraFigure = {
@@ -79,7 +99,13 @@ export const hadadezer: EraFigure = {
     secondary: 'Hadadezer ruled Damascus and was a leader of the kings who met Assyria at Qarqar in 853 BCE. One account writes Hadadezer and links him with Aram-Damascus. The other writes Hadad-Ezer and calls him king of Damascus, listing his chariots and men on the same inscription that names Ahab. The spelling differs. The life they share is the Damascus king in that league.',
     university: 'The king of Damascus who fought at Qarqar in 853 BCE is named in both accounts, though not with the same spelling. A battle narrative writes Hadadezer, calls his realm Aram-Damascus, and sets him at the head of the league with Ahab of Israel. A study of the Kurkh stela writes Hadad-Ezer, also Arad-idri, and counts him among the allied contingents Shalmaneser III faced on the Orontes. Troop numbers attached to him are not the same story in both, so they are omitted. No reign-years are printed together. The life is his command in the league that met Assyria at Qarqar in 853.',
   },
-  sources: qarqar853.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Qarqar', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260925030940/https://www.livius.org/articles/battle/qarqar-853-bce/',
+      publisher: 'Livius',
+    },
+  ],
 };
 
 export const samaria720: EraEvent = {
@@ -91,34 +117,41 @@ export const samaria720: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Assyria', 'Israel'],
   figures: [],
-  note: 'Both accounts date the fall of Samaria to 720 BCE. One names Sargon II as the king who closed the siege. The other says the Assyrian army captured the city and does not name him. No king is named by both, so none is credited.',
+  note: "The life of Sargon II dates the close of the siege of Samaria to 720 BCE, after he defeated a Syrian league that included Damascus and Samaria and burned the fortress of Karkar. The city’s upper class was deported and Israel became an Assyrian province. No strength or casualty total is given. His letter to the god Ashur belongs to the Urartian campaign of 714 BCE. The article on the later Assyrian attack on Jerusalem lists Sargon’s wars and does not narrate Samaria.",
   mapNote:
     'The point is at Sebastia, the West Bank village that stands above the mound of ancient Samaria; the two accounts name Samaria itself as the Israelite capital taken in 720 BCE.',
   levels: {
     primary: {
-      cause: 'The northern kingdom of Israel still held Samaria, its capital, when an Assyrian army came to finish a siege.',
-      what: 'In 720 BCE that siege ended. Samaria was captured, and people of Israel were taken away from the city.',
-      consequence: 'Israel no longer stood as its own kingdom. Samaria passed under Assyrian rule in that year.',
+      cause: "Sargon II of Assyria met a Syrian rising that linked Damascus with Samaria, the capital of Israel, where his soldiers were already camped outside the walls.",
+      what: "In 720 BCE he smashed that league, burned the fort called Karkar, and finished the long siege, marching the leading families out of Samaria.",
+      consequence: "Israel no longer had a king of its own. Assyria kept the land as a province, with the old capital under imperial officers.",
     },
     secondary: {
-      cause: 'Samaria was the seat of the northern kingdom when Assyria closed in. One account, a life of Sargon II, says that in 720 BCE he ended a long siege of the city after fighting in Syria. The other says the Assyrian army captured Samaria, capital of Israel, in that same year. The cause they share is the Assyrian attack on that capital.',
-      what: 'The city fell in 720 BCE. One account says the upper class was deported and Israel was made a province. The other says many Israelites were carried into captivity. No number of the exiles is printed alike, so none is given. The shared course is the capture of Samaria and the removal of its people.',
-      consequence: 'The northern kingdom was finished. One telling names Sargon II as the king who closed the siege. The other speaks only of the Assyrian army. Because those tellings do not agree on the man, no single king is given the victory. What they share is Assyrian possession of Samaria from 720 BCE.',
+      cause: "When Sargon took the throne in 721 BCE the western highlands were not quiet. Damascus and the Israelite royal city had joined one defiant league, and a blockade that had already lasted through more than one reign still sat beneath Samaria’s walls, useless until the allies in the plain were broken.",
+      what: "The western war of 720 BCE therefore had two targets. After the league collapsed, Karkar went up in flames, and the investment of the highland capital was closed at last. Deportation, rather than a fresh client prince, stripped out the households that had run palace and sanctuary.",
+      consequence: "Annexation followed at once. Israel was entered on the provincial roll instead of being left as a sworn vassal that might rebel under the next heir. Within two years the same crown absorbed Carchemish, in 717 and again in 716 BCE, so the highland victory opened a short run of incorporations.",
     },
     university: {
-      cause: 'By the late eighth century the northern kingdom’s capital was Samaria, and Assyria was the power pressing it. A royal life states that in 720 BCE, after a Syrian rising that drew in Damascus and Samaria, the king brought a long siege to a close. A notice of a later war at Jerusalem states that in 720 BC the Assyrian army captured Samaria and carried many Israelites away. The king’s name is not in that second notice. The cause both allow is the Assyrian decision to take the capital.',
-      what: 'Samaria was taken in 720 BCE. The royal life says the upper class was deported and the land became an Assyrian province. The other notice says many people were led into captivity and calls Samaria the capital of the northern kingdom. A burning of a fortress called Karkar is told only in the royal life, in that same year, and is not the capture described here. The action printed by both is the fall of the city and the exile of inhabitants.',
-      consequence: 'The northern kingdom ended as a separate state once its capital was in Assyrian hands. A life of the Assyrian king gives that success to Sargon II and says Israel was made a province. A notice of the Jerusalem campaign gives the capture to the Assyrian army and never names him. People were removed in both tellings, one of them the upper class, the other many Israelites. Those differences stay aside. The result printed by both is Assyrian rule at Samaria from 720 BCE and the end of that kingdom.',
+      cause: "A new Sargonid reign had to prove that oaths sworn to the dead king still bound the Levant. The coalition of the year 720, joining the Damascene plain to the Israelite highlands, was the test. Until those partners were scattered, troops already lodged against the royal city could not convert a weary blockade into a change of sovereignty, and every other western client would read delay as weakness.",
+      what: "Ending the blockade and uprooting the civic elite were one constitutional stroke, not two separate punishments. Fire at Karkar announced what happened to a fortress of the league. Emptying the highland capital of its upper rank announced what happened to a kingdom that had bet on the league. No tally of the column, and no roll of the dead, is stated, so the human scale stays unknown. The political scale does not: native kingship ceased, and the territory was administered as a province.",
+      consequence: "Provincial rule was sterner than tribute. A vassal dynasty could change its mind when a new emperor was crowned. A province was staffed from the imperial centre and sent no embassy of its own. The same logic soon crossed the Euphrates at Carchemish. Later readers sometimes fold this western season into the Urartian operations recounted in the letter to the god Ashur, yet that dispatch belongs to 714 BCE and to a mountain front, not to the hill country where Israel lost its independence.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Assyrian_siege_of_Jerusalem', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Samaria', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/20261111160523/https://www.britannica.com/biography/Sargon-II',
-      publisher: 'Britannica',
+      url: "https://en.wikipedia.org/wiki/Assyrian_siege_of_Jerusalem",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20261111160523/https://www.britannica.com/biography/Sargon-II",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Soldiers from a far empire arrived. They hoped to close a long blockade around a hilltop stronghold.",
+    what: "That blockade finished. Inhabitants were led off after the walls gave way.",
+    consequence: "The hilltop realm vanished. Foreign masters now owned the fallen stronghold.",
+  },
 };
 
 export const jerusalem701: EraEvent = {
@@ -130,32 +163,40 @@ export const jerusalem701: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Assyria', 'Judah'],
   figures: ['sennacherib'],
-  note: 'Both accounts date the siege to 701 BCE and say Sennacherib did not take the city. One also writes c. 701 BC in a single sentence, and its infobox still prints 701 BC. A payment that spared the city is in only one account, so it is not stated as common fact. Lachish is not in the account that dates the 701 campaign in Palestine.',
+  note: "The siege is placed in 701 BCE. The Jerusalem article calls the result inconclusive, because both sides claimed victory, and it gives 185,000 only as the biblical toll of killed, imprisoned or injured. Henry W. F. Saggs writes that Jerusalem was besieged and spared on payment of a heavy indemnity. He suggests that Herodotus’ story of mice eating the Assyrian bowstrings, and the destroying angel in 2 Kings 19:35, may reflect plague during the Palestinian campaign. Lachish, besieged in the same season, is a separate action.",
   mapNote: 'Jerusalem, capital of Judah, was besieged by Sennacherib in 701 BCE. The city was not captured.',
   levels: {
     primary: {
-      cause: 'Sennacherib, king of Assyria, led an army into Judah in 701 BCE after a rebellion had broken out in that land.',
-      what: 'He besieged Jerusalem, the royal city of Judah. The siege stopped short, and the Assyrians did not capture the city.',
-      consequence: 'Jerusalem remained a city of Judah. Sennacherib’s campaign of 701 BCE closed without the capital falling.',
+      cause: "In 701 BCE a rebellion in Palestine, encouraged from Egypt, brought Sennacherib of Assyria west to punish the towns that had risen against him.",
+      what: "His high officers stood before Jerusalem and demanded its surrender. King Hezekiah held the city, and the Assyrian host never broke in.",
+      consequence: "Jerusalem remained a city of Judah. The season ended with the capital still standing, so each side could say it had won.",
     },
     secondary: {
-      cause: 'A rising in the west drew Assyria into Judah. One account dates the siege of Jerusalem to 701 BC and names Sennacherib as the king who undertook it. The other says that in 701 a rebellion backed by Egypt broke out in Palestine and that he answered by taking rebel cities. The cause they share is that rising and his march on Judah.',
-      what: 'Jerusalem was besieged and not taken. One account calls the operation an aborted siege of the Judahite capital and says he did not capture the city. The other says the rebel cities fell, except Jerusalem, which was besieged and then spared. A payment is named in only one account, so it is left out. The shared course is a siege that failed to win the city.',
-      consequence: 'Judah kept Jerusalem. One account ends the campaign with both sides claiming a victory. The other goes on to a later war and does not make the city Assyrian. The result they share is that Sennacherib left Jerusalem untaken in 701 BCE.',
+      cause: "The Palestinian rising of 701 BCE drew strength from Egypt and from the Babylonian prince Merodach-Baladan, whose embassy to Hezekiah is remembered in the books of Kings and Isaiah. Sennacherib answered by backing loyal vassals and by taking rebel towns, while the royal seat of Judah was shut in rather than ignored.",
+      what: "Opposite Hezekiah stood the Rabshakeh, the Rabsaris and the Tartan, with Eliakim, Yoah and Shebna speaking for the palace. The blockade did not become a storm. Hebrew memory later told of a vast Assyrian loss, a figure of 185,000, but the walls were not breached and the king of Judah was not dragged out.",
+      consequence: "Hezekiah kept his throne inside an uncaptured capital. Survival had a price in a heavy payment, and the outcome is still best called inconclusive: Assyria had chastised the wider revolt, yet it left the one city that mattered to Judah in Judean hands.",
     },
     university: {
-      cause: 'Sennacherib’s western war reached Judah in 701 BCE. A siege narrative dates an Assyrian operation against Jerusalem to that year and calls him king of the empire. A life of the king says a rebellion, backed by Egypt, broke out in Palestine in 701 and that he reacted by supporting loyal vassals and taking rebel cities. The Egyptian part and the vassals are fuller in that life than in the siege narrative. The cause both describe is his armed answer to the rising, aimed at Judah’s capital.',
-      what: 'The capital was invested and survived. The siege narrative calls the work an aborted siege and states that Sennacherib did not capture Jerusalem. The royal life excepts Jerusalem from the cities he took, says it was besieged, and says it was spared. One sentence in the siege narrative adds a cautious c. before 701, while the dated heading of that same account prints 701 BC, which is also the year in the royal life. The indemnity named only in the life is omitted. The action both describe is the siege of 701 that did not take the city.',
-      consequence: 'Judah still held Jerusalem when the campaign closed. The siege narrative leaves the result inconclusive, with each side claiming victory, and does not hand the city to Assyria. The royal life moves onward to other wars and never records a capture. No second campaign against Jerusalem is printed by both, so none is added. The political result is narrower: in 701 BCE Sennacherib besieged the capital of Judah and went away without it.',
+      cause: "The revolt sits where Egyptian military patronage met Babylonian diplomacy. Henry W. F. Saggs reads the embassy of Merodach-Baladan, the episode told in 2 Kings and Isaiah, as the likely spark, with Egypt as the patron that made defiance thinkable. Sennacherib’s reply was selective. Clients who stayed loyal were upheld. Towns that had gone over were reduced. The Davidic capital was isolated and summoned to submit, a siege of nerve as much as of engineering.",
+      what: "Sending the Rabshakeh, the Rabsaris and the Tartan, rather than leading the breach himself, let the emperor negotiate from Lachish’s neighbourhood without staking his person on that assault. Herodotus’ tale of field-mice gnawing bowstrings and quivers before an Egyptian adventure, and the Hebrew story of a destroying angel in 2 Kings 19:35, are treated by Saggs as possible memories of plague in that same season. Neither is an Assyrian body-count. The number 185,000 belongs to the biblical telling. Byron’s poem later fixed the angel in English verse. It decides nothing about the wall.",
+      consequence: "What changed in Judah was room for manoeuvre, not the identity of the city. The capital was spared, on Saggs’s reading after a heavy indemnity, and the tradition that calls the finish inconclusive is the honest one: Hezekiah still ruled inside Jerusalem, while Assyria could claim that the revolt had been punished and the wider land brought to heel. A delivery that was not a capture became, in later scripture and in English poetry, a deliverance. The military fact is narrower. The city did not fall.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Assyrian_siege_of_Jerusalem', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/20261103122222/https://www.britannica.com/biography/Sennacherib',
-      publisher: 'Britannica',
+      url: "https://en.wikipedia.org/wiki/Assyrian_siege_of_Jerusalem",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20261103122222/https://www.britannica.com/biography/Sennacherib",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Folks rose up in the southern realm. A fierce ruler brought fighters there.",
+    what: "He ringed the palace town. The ring ended early, and nobody seized it.",
+    consequence: "The palace town stayed standing. His march home left the chief place unconquered.",
+  },
 };
 
 export const sennacherib: EraFigure = {
@@ -188,24 +229,53 @@ export const thebes663: EraEvent = {
   fronts: ['africa'],
   countries: ['Assyria', 'Egypt'],
   figures: ['ashurbanipal', 'tantamani'],
-  note: 'Both accounts date the sack to 663 BCE and name Ashurbanipal. One writes the Kushite king Tantamani. The other writes Tanutamon, also Tandamane, and frames the sack inside a campaign of 664–663. The year both print is 663. One says the ruins lie within modern Luxor. The other says the modern city of Luxor occupies part of the ancient site.',
+  note: "The sack of Thebes is dated to 663 BCE under Ashurbanipal. The place article adds that Saite governors, vassals of Assyria, rebuilt the city, which never fully recovered, and it sets Homer’s hundred-gated Thebes against the village Strabo later saw. The sack article names Tantamani, his fortifying march through Thebes in 664 BCE, the killing of Necho I at Memphis in April 663, and Psamtik’s flight toward Assyria, and it says the plunderer failed to make his hold on Thebes last.",
   mapNote: 'Thebes was the Egyptian royal city whose ruins lie within modern Luxor. Assyria sacked it in 663 BCE.',
   levels: {
     primary: {
-      cause: 'Ashurbanipal, king of Assyria, carried a war into Egypt in 663 BCE against the Kushite king who held the south.',
-      what: 'His soldiers sacked Thebes in 663 BCE. The royal city of Egypt was plundered by the Assyrian army.',
-      consequence: 'Thebes was left plundered. Assyria had reached a great city of Upper Egypt and taken its wealth.',
+      cause: "Ashurbanipal, king of Assyria, was at war in Egypt with the Kushite dynasty that still held the great cities of the south.",
+      what: "In 663 BCE his soldiers sacked Thebes. They plundered the royal city and carried off its wealth.",
+      consequence: "Thebes had been looted by an army from Assyria. Governors loyal to that empire rebuilt what they could, but the city never stood as high again.",
     },
     secondary: {
-      cause: 'Assyria and a Kushite king were at war for Egypt. One account says Ashurbanipal’s army sacked Thebes in 663 BC while that king, written Tantamani, held the Kushite dynasty. The other says an Assyrian intervention in 664–663 seized Memphis and sacked Thebes, and it writes the Kushite king as Tanutamon. The cause they share is that war, brought to Thebes in 663.',
-      what: 'Thebes was sacked by Ashurbanipal’s Assyrians in 663 BCE. One account places the blow in the city itself during the war with Tantamani. The other pairs it with the taking of Memphis in the same intervention. No list of the treasure is printed by both, so none is copied. The shared course is the sack of the city.',
-      consequence: 'Thebes was plundered and did not keep the standing it had held. One account goes on to the Kushite realm farther south. The other says the city was rebuilt by later governors and never fully recovered. The result they share is an Assyrian sack of Thebes in 663 BCE.',
+      cause: "Kushite kings of the Twenty-fifth Dynasty still treated Upper Egypt as theirs after Assyria had already reached the Delta. Ashurbanipal’s war was meant to finish that rivalry, and Thebes, rich in temples, was the southern prize that proved how far an army from the Tigris could go.",
+      what: "The sack came in 663 BCE. Assyrian troops plundered the city while the Kushite court was the declared enemy. The blow did not plant a garrison that stayed. What it did was strip a sacred capital whose fame, for Greek listeners, Homer had already set in the phrase hundred-gated Thebes.",
+      consequence: "Saite governors, holding Egypt as vassals of Assyria, raised the buildings again. Recovery of walls was not recovery of rank. In Strabo’s day the place had shrunk toward a village that travellers visited for the old temples. Loot, not a new imperial capital on the Nile, was the lasting Assyrian mark.",
     },
     university: {
-      cause: 'The war that brought Assyria to Thebes was a struggle with the Kushite house in Egypt. A sack narrative dates the event to 663 BC and names Ashurbanipal against Tantamani of the Twenty-fifth Dynasty. A life of Ashurbanipal dates another intervention to 664–663, when Memphis was taken and Thebes sacked, and it writes the Kushite opponent as Tanutamon, also Tandamane. The span 664–663 is wider than the single year in the sack narrative. The year both print for the sack is 663. The cause is Ashurbanipal’s campaign against that Kushite king.',
-      what: 'Assyrian troops sacked Thebes. The sack narrative says the city fell to the Neo-Assyrian Empire under Ashurbanipal in 663. The royal life says the same intervention that took Memphis also sacked Thebes. A description of the site says its ruins lie within the modern Egyptian city of Luxor, and the other description says the modern city of Luxor occupies part of the ancient site. The spoil is itemised in only one telling, so the items are left out. The action both describe is the sack itself.',
-      consequence: 'Thebes came out of 663 BCE plundered. The sack narrative sets the loss inside the war that pushed the Kushite king south. The royal life records the sack and then a later peace that let Assyria fight elsewhere, without claiming that Thebes returned to its old rank. Rebuilding by later governors is told in only one account. The result they share is that Ashurbanipal’s army sacked Thebes in 663 and the city was despoiled.',
+      cause: "Thebes fell near the end of a struggle over who might wear an Egyptian crown: Kushite kings pushing north, Assyria answering from the Delta, and local dynasts learning to live as clients. The immediate occasion was Ashurbanipal’s campaign against the Twenty-fifth Dynasty. A southern capital that could still host a Kushite restoration was incompatible with the claim, won at Memphis a few years earlier, that a Mesopotamian king was also king of Egypt. The sack was the argument carried upriver.",
+      what: "In 663 BCE the city was plundered. The sack narrative names the Kushite opponent Tantamani, traces his dash north through Napata, Elephantine, Thebes and Heliopolis in 664, and has him kill Necho I outside Memphis in April 663 before Ashurbanipal’s counter-stroke emptied Thebes. Those marching details are fuller than the short tradition, which is content to say that Ashurbanipal’s Assyrians sacked the city in 663 and that Saite vassals rebuilt it. Both leave the same scar. Occupation was not made permanent. The Assyrian presence failed to bed itself in the south.",
+      consequence: "Material rebirth under the Saite governors, explicitly as vassals, disguises a political demotion. Homer’s hundred gates had stood for wealth beyond ordinary cities. Strabo, writing between the late first century BCE and the early first century CE, found a village of temple tourists. The distance between those two pictures is the real consequence of 663: Thebes remained holy ground, and it ceased to be a seat from which Kush or a native pharaoh could defy the powers of the north. Later memory kept the temples. It did not restore the power that the sack had broken.",
     },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Sack_of_Thebes",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20261015235632/https://www.britannica.com/place/Thebes-ancient-Egypt",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+  story: {
+    cause: "A far-off monarch brought fighters toward the Nile. He came to face a southern ruler.",
+    what: "His men looted a rich upriver town during that season.",
+    consequence: "Treasures vanished from the looted place. The invaders had touched deep upriver riches.",
+  },
+};
+
+export const ashurbanipal: EraFigure = {
+  id: 'ashurbanipal',
+  name: 'Ashurbanipal',
+  role: 'King of Assyria',
+  country: 'Assyria',
+  allegiance: 'Assyria',
+  note: 'Both accounts name him as the Assyrian king whose forces sacked Thebes in 663 BCE. A reign of 668–627 BCE is printed in only one life, so it is not given here.',
+  bio: {
+    primary: 'Ashurbanipal was king of Assyria. In 663 BCE his army sacked Thebes, a royal city of Egypt, and plundered it.',
+    secondary: 'Ashurbanipal ruled Assyria and sent the army that sacked Thebes in 663 BCE. One account sets the sack in his war with the Kushite king Tantamani. The other writes that opponent as Tanutamon and places the sack in an intervention of 664–663 that also took Memphis. The year both print is 663. The life they share is the king who sacked Thebes.',
+    university: 'Ashurbanipal is the Assyrian king both accounts credit with the sack of Thebes in 663 BCE. A narrative of the sack says the Neo-Assyrian army under him took the city while Tantamani held the Kushite dynasty in Egypt. His own life says an intervention in 664–663 seized Memphis and sacked Thebes, naming the Kushite king Tanutamon, also Tandamane. The longer span is not substituted for 663, which both pages print for the sack. A reign from 668 to 627 appears in only one life, so it is omitted. The life recorded here is his kingship and the sack of Thebes in 663.',
   },
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Sack_of_Thebes', publisher: 'Wikipedia' },
@@ -221,21 +291,6 @@ export const thebes663: EraEvent = {
   ],
 };
 
-export const ashurbanipal: EraFigure = {
-  id: 'ashurbanipal',
-  name: 'Ashurbanipal',
-  role: 'King of Assyria',
-  country: 'Assyria',
-  allegiance: 'Assyria',
-  note: 'Both accounts name him as the Assyrian king whose forces sacked Thebes in 663 BCE. A reign of 668–627 BCE is printed in only one life, so it is not given here.',
-  bio: {
-    primary: 'Ashurbanipal was king of Assyria. In 663 BCE his army sacked Thebes, a royal city of Egypt, and plundered it.',
-    secondary: 'Ashurbanipal ruled Assyria and sent the army that sacked Thebes in 663 BCE. One account sets the sack in his war with the Kushite king Tantamani. The other writes that opponent as Tanutamon and places the sack in an intervention of 664–663 that also took Memphis. The year both print is 663. The life they share is the king who sacked Thebes.',
-    university: 'Ashurbanipal is the Assyrian king both accounts credit with the sack of Thebes in 663 BCE. A narrative of the sack says the Neo-Assyrian army under him took the city while Tantamani held the Kushite dynasty in Egypt. His own life says an intervention in 664–663 seized Memphis and sacked Thebes, naming the Kushite king Tanutamon, also Tandamane. The longer span is not substituted for 663, which both pages print for the sack. A reign from 668 to 627 appears in only one life, so it is omitted. The life recorded here is his kingship and the sack of Thebes in 663.',
-  },
-  sources: thebes663.sources,
-};
-
 export const tantamani: EraFigure = {
   id: 'tantamani',
   name: 'Tantamani',
@@ -248,7 +303,18 @@ export const tantamani: EraFigure = {
     secondary: 'Tantamani was the Kushite ruler of Egypt in the war that reached Thebes. One account writes Tantamani and says Ashurbanipal sacked the city in 663 BCE while fighting him. The other writes Tanutamon, also Tandamane, and says the sack fell in an Assyrian intervention of 664–663. The life they share is the Kushite king who lost Thebes in 663.',
     university: 'The Kushite king facing Assyria at the sack of Thebes is named in both accounts, under two spellings. A sack narrative writes Tantamani, places him over the Twenty-fifth Dynasty, and dates Ashurbanipal’s capture of Thebes to 663 BCE. A life of the Assyrian king writes Tanutamon, also Tandamane, and sets the sack of Thebes inside an intervention of 664–663 that also took Memphis. No birth and no death are dated by both, so none is stated. The spelling in this life is Tantamani, with Tanutamon recorded beside it. What the pages share is his kingship in Egypt when Thebes was sacked in 663.',
   },
-  sources: thebes663.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sack_of_Thebes', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261015235632/https://www.britannica.com/place/Thebes-ancient-Egypt',
+      publisher: 'Britannica',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Thebes,_Egypt', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260907125217/https://www.britannica.com/biography/Ashurbanipal',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 export const nineveh612: EraEvent = {
@@ -260,36 +326,40 @@ export const nineveh612: EraEvent = {
   fronts: ['asia'],
   countries: ['Media', 'Babylonia', 'Assyria'],
   figures: ['cyaxares', 'nabopolassar'],
-  note: 'Both accounts date the fall to 612 BCE. One says the Medes and the Babylonians besieged Nineveh and took it, and places the city in modern Mosul. A history of the city also calls Nineveh modern Mosul and says it was destroyed in 612 BCE by the Babylonians and the Medes. A life of Cyaxares says the Medes occupied and sacked Nineveh in 612. No shared length of the siege is printed, so none is given.',
+  note: "Nineveh fell in 612 BCE to the Medes and the Babylonians. The life of Cyaxares says the Medes occupied and sacked it, after taking Ashur in 614. A Companion to Assyria describes a two-month siege. Encyclopaedia Iranica describes three months and a storm in August, with the Medes doing most of the work. The battle record dates the action from May to 10 August 612 BCE and marks Sinsharishkun as killed. No casualty total is shared.",
   mapNote: 'Nineveh, Assyria’s capital, is the city a battle account places in modern Mosul. The Medes and Babylonians took it in 612 BCE.',
   levels: {
     primary: {
-      cause: 'In 612 BCE the Median king Cyaxares brought his army to Nineveh, and the Babylonians joined him against that city.',
-      what: 'The allies besieged Nineveh, broke through the defences, and burned the Assyrian capital to the ground.',
-      consequence: 'Nineveh fell in 612 BCE. Assyria lost the city that had been the seat of its kings.',
+      cause: "After Ashur had fallen, Cyaxares of Media and the Babylonian king Nabopolassar brought their armies against Nineveh, the city from which Assyria was ruled.",
+      what: "In 612 BCE the allies besieged that capital, broke in, and sacked it. The Median share of the assault was the larger one.",
+      consequence: "Nineveh, seat of the Assyrian kings, was occupied and destroyed as a capital. The empire’s heart had been torn out.",
     },
     secondary: {
-      cause: 'Assyria’s capital was Nineveh, and in 612 BCE enemies arrived together. One account says the Babylonians joined Median king Cyaxares and camped against the city. The other, a life of Cyaxares, says he renewed the war and that in 612 the Medes occupied Nineveh. A city history adds that Babylonians and Medes destroyed it in that year. The cause they share is the joint attack of 612.',
-      what: 'Nineveh was besieged and taken. One account says the allies broke in, plundered, and burned the city. The life of Cyaxares says the Medes occupied and sacked it. The city history says the coalition destroyed Nineveh. No length of the siege is stated. The shared course is the capture and the burning.',
-      consequence: 'Nineveh ceased to be the seat of Assyrian power. One account says the fall began the end of Assyria as the leading state of the Near East. The others record the sack and the ruin of the city. The result they share is the loss of the capital in 612 BCE.',
+      cause: "Cyaxares had already reopened the Assyrian war and, in 614 BCE, had taken the holy city of Ashur. Nabopolassar’s Babylonians, after a decade of pushing imperial garrisons out of their own land, now had a partner willing to attack the capital itself. Nineveh was no longer a distant threat. It was the last great seat that could organise a return.",
+      what: "The joint host closed on the city in 612 BCE. How many months the works lasted is disputed: a companion history of Assyria says two, and Encyclopaedia Iranica says three, ending when Medes and Babylonians stormed the town in August. Iranica gives the Medes the chief role in the downfall. Cyaxares’ own tradition is content to say that his people occupied and sacked the place.",
+      consequence: "With the capital gone, Assyrian kingship lost the city that had anchored it. The battle tradition dates the crisis from May to 10 August 612 BCE and records King Sinsharishkun among the dead. What remains above argument is the political fact those details serve: Median and Babylonian arms together put an end to Nineveh as an imperial seat.",
     },
     university: {
-      cause: 'The war that finished Nineveh joined Media and Babylonia against Assyria. A battle narrative says that in 612 BC the Babylonians mustered again and camped against the city with Median king Cyaxares. A life of Cyaxares says he had already taken Ashur in 614 and that in 612 the Medes occupied and sacked Nineveh. A history of the city says a coalition led by the Babylonians and the Medes destroyed it in 612 BCE. The earlier Median success at Ashur is not in every account, so it is not required. The cause they share is the allied assault of 612.',
-      what: 'The capital was taken by siege and then destroyed. The battle narrative says the allies broke through, plundered, and burned Nineveh, and it places the city in modern-day Mosul. The royal life says the Medes occupied and sacked it. The city history says Nineveh, modern Mosul, was completely destroyed. No count of months is copied from these accounts. The action common to them is the fall and the sack of the Assyrian capital.',
-      consequence: 'With Nineveh gone, Assyria no longer held its great capital. The battle narrative treats the loss as the climax of the conquest and the start of Assyria’s collapse as the dominant power. The life of Cyaxares goes on to the division of Assyrian land and to later wars, without restoring the city. The city history stops at the destruction of 612. No single successor capital is named by all three, so none is added. The result they share is the sack of Nineveh in 612 BCE.',
+      cause: "Nineveh’s fall was the second stroke of a Median-Babylonian partnership, not an isolated storm. The holy city had gone in 614 BCE. The capital was the logical sequel once Cyaxares, having reformed Media into spearmen, bowmen and cavalry, was willing to stay in the field, and once Nabopolassar no longer feared an Assyrian counter-march through the border he had spent a decade clearing. Alliance changed the war’s aim from survival to the capture of the enemy’s throne-city.",
+      what: "Chronology inside the year is where the authorities part. The battle is dated across May to 10 August 612 BCE. A Companion to Assyria compresses the crisis into a siege of two months before Babylonian and Median troops conquered the city, and calls that conquest the decisive blow. Encyclopaedia Iranica lengthens the leaguer to three months and places the storm in August, insisting that the greater part belonged to the Medes. Ctesias’ later Greek account of the fall is a further literary layer, not a third calendar. Cyaxares’ biographical tradition omits the count of months and keeps the verbs occupy and sack.",
+      consequence: "However long the ditches were open, the constitutional result is stable. Assyria lost the capital from which its last kings had answered Babylon and Media. Sinsharishkun’s death, marked on the battle record, fits a city taken by assault rather than handed over by treaty, but it is not what the Iranian notice or the Median biography chooses to stress. They stress the Median arm. The empire that remained after August 612 was a remnant, important still at places such as Harran, but no longer a power ruling from Nineveh.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nineveh_(612_BC)', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/20261028183030/https://www.britannica.com/biography/Cyaxares',
-      publisher: 'Britannica',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Nineveh_(612_BC)",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://web.archive.org/web/20261111092824/https://www.worldhistory.org/nineveh/',
-      publisher: 'World History Encyclopedia',
+      url: "https://web.archive.org/web/20261028183030/https://www.britannica.com/biography/Cyaxares",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "A highland monarch arrived outside a huge walled home. River friends came too.",
+    what: "Together they ringed it, smashed the walls, and set the place ablaze.",
+    consequence: "The huge home was ruined. Rulers no longer sat there.",
+  },
 };
 
 export const cyaxares: EraFigure = {
@@ -304,7 +374,17 @@ export const cyaxares: EraFigure = {
     secondary: 'Cyaxares ruled the Medes and led them against Nineveh in 612 BCE. One account says the Babylonians camped with him and that the city was then stormed and burned. His life says that in 612 the Medes occupied and sacked Nineveh. A history of the city names the Medes among those who destroyed it. The life they share is the Median king at that sack.',
     university: 'Cyaxares is the Median king both a battle narrative and his own life place at Nineveh in 612 BCE. The narrative says the Babylonians joined him, encamped against the city, broke in, and burned it. The life says he renewed the Assyrian war, that the Medes took Ashur in 614, and that in 612 they occupied and sacked Nineveh. The Ashur campaign is not required for the later sack, and it is not copied as part of every account. A city history adds the Medes to the coalition that destroyed Nineveh in 612, without a separate biography. No birth and no death are dated alike, so neither is stated. The life is his kingship of the Medes and the sack of Nineveh in 612.',
   },
-  sources: nineveh612.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nineveh_(612_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261028183030/https://www.britannica.com/biography/Cyaxares',
+      publisher: 'Britannica',
+    },
+    {
+      url: 'https://web.archive.org/web/20261111092824/https://www.worldhistory.org/nineveh/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
 };
 
 export const nabopolassar: EraFigure = {
@@ -334,36 +414,40 @@ export const carchemish605: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Babylonia', 'Egypt'],
   figures: ['nebuchadnezzar_ii', 'necho_ii'],
-  note: 'Both accounts date the battle to 605 BCE. One writes Nebuchadnezzar II and says the armies met at or near Carchemish. The other writes Nebuchadrezzar, calls him the crown prince, and calls Carchemish a Syrian city on the Euphrates. One account also says the city is in what is now southern Turkey, near the border with Syria, and names the modern town of Jarābulus. The other places the crossing in modern Syria and prints the site’s coordinates. The two pages put the ruins on opposite sides of the modern border, so the map shows the printed crossing point and the name both agree on, Carchemish on the Euphrates near Jarābulus.',
+  note: "The battle is dated to 605 BCE at Carchemish on the Euphrates. The battle article has Necho II meet Nebuchadnezzar II at or near the city, while Nabopolassar was still king, and it mentions Median allies, heavy Egyptian and Assyrian losses, and slight Babylonian losses. Necho’s life calls the winner the crown prince Nebuchadrezzar, describes a Syrian city on the middle Euphrates, and says the defeat forced Egypt out of Syria and Palestine. That life also dates a Syrian campaign to 608 BCE and an Egyptian victory over Babylon to 606, years the battle article does not use. The son’s biography places Nabopolassar’s death on 16 August 605.",
   mapNote: 'Carchemish was the Euphrates city where Nebuchadnezzar defeated Necho II of Egypt in 605 BCE.',
   levels: {
     primary: {
-      cause: 'In 605 BCE Egypt, with what remained of Assyria, stood at Carchemish, and Babylon sent an army to that city.',
-      what: 'Nebuchadnezzar met Necho II at Carchemish. The Babylonian army defeated the Egyptian force and won the field.',
-      consequence: 'Egypt’s army was beaten and drew back. Babylon left Carchemish in 605 BCE as the side that had won.',
+      cause: "Egypt, still standing with what remained of Assyria, held the Euphrates crossing at Carchemish, and Babylon sent an army to drive that force off the river.",
+      what: "In 605 BCE Nebuchadnezzar, son of the Babylonian king, met Pharaoh Necho II there. The Babylonian army beat the Egyptians and won the field.",
+      consequence: "Necho’s soldiers fell back from Syria. Babylon, not Egypt, left Carchemish as the power on the Euphrates crossing.",
     },
     secondary: {
-      cause: 'Egypt had come north to the Euphrates, and Babylon marched to stop it. One account says Necho II and Nebuchadnezzar II met at or near Carchemish in 605 BCE, with Egypt allied to what remained of Assyria. The other calls the place a Syrian city on the middle Euphrates and says the battle was fought in 605. The cause they share is that meeting of the two armies.',
-      what: 'The Babylonian army won. One account says the Egyptian and Assyrian forces were defeated and that Babylon took the field. The other says the crown prince, written Nebuchadrezzar, soundly defeated Necho’s troops and forced them to withdraw from Syria and Palestine. The spelling of the victor differs. The shared course is his defeat of Necho at Carchemish.',
-      consequence: 'Egypt lost the fight and pulled back from those lands. One account says Egyptian influence in the Levant ended. The other says the troops withdrew from Syria and Palestine, while Egypt itself was threatened only later. The result they share is a Babylonian victory at Carchemish in 605 BCE.',
+      cause: "Carchemish mattered because it was both a refuge of the last Assyrian resistance and a trading city where armies crossed the middle Euphrates. Necho had brought Egypt north to shore up those allies. Babylon, unwilling to leave an Egyptian army on the river, gave the command to Nebuchadnezzar while his father Nabopolassar was still the reigning king.",
+      what: "The hosts met at Carchemish in 605 BCE, or in the ground immediately beside it. Necho led the Egyptian contingent and the Assyrian remnant. Nebuchadnezzar, called Nebuchadrezzar in the Egyptian king’s tradition and remembered there as crown prince, broke that combined force. Losses on the Egyptian side were heavy. The Babylonian loss was slight.",
+      consequence: "The defeat pushed Egyptian troops out of Syria and Palestine and ended Egypt’s intervention in the Near East. Babylon’s reach ran westward toward the border of Egypt. A success Necho had won against Babylon in 606, and the Syrian march of 608, were overtaken by this single river battle. The crown prince returned to take his father’s throne within the same year, secure enough to go back to Syria.",
     },
     university: {
-      cause: 'Carchemish, on the Euphrates, was the place where Egypt and Babylon fought for the lands between them. A battle narrative says that in 605 BCE Necho II, king of Egypt, and Nebuchadnezzar II met at or near the city, Egypt being allied with the remnant of Assyria, while Nabopolassar was still king in Babylon. A life of Necho says that in 605 the Neo-Babylonian crown prince defeated him at Carchemish, a Syrian city on the middle Euphrates. One page also calls the ancient city a site in southern Turkey. The other places the battle in modern Syria. That disagreement is not settled here. The cause both allow is the battle at Carchemish in 605.',
-      what: 'Nebuchadnezzar defeated Necho. The battle narrative says the Egyptian and Assyrian force was beaten and that Babylon won. The life of Necho writes the victor as Nebuchadrezzar, calls him crown prince rather than king, and says he soundly defeated Necho’s troops. No strength and no count of the dead are printed by both, so none is given. The action they describe is the Babylonian victory on that field in 605 BCE.',
-      consequence: 'The Egyptian army withdrew. The battle narrative says the defeat ended Egyptian influence in the Levant and let Babylon expand toward Egypt. The life of Necho says the troops were forced out of Syria and Palestine, and that Egypt itself held off a threat in 601. That later year is not part of the battle. A place article puts the ruins in southern Turkey, beside Syria. The battle narrative puts the crossing in modern Syria. That disagreement is left unresolved. The result they share is Babylon’s victory over Necho at Carchemish in 605 BCE.',
+      cause: "Carchemish was strategy condensed into a ford. Whoever held the middle Euphrates decided whether Egypt could still feed an Assyrian remnant or whether Babylon would monopolise the Syrian roads. Necho’s presence followed from earlier policy: fleets on two seas, a Syrian campaign to assist battered Assyrian armies, and a recent claim, dated by his biographers to 606, to have routed the Neo-Babylonians. Those preliminaries made a defensive stand at the crossing rational. They also made it dangerous, because Babylon could now answer with a prince rather than with a distant garrison.",
+      what: "Command arrangements deserve as much weight as the clash. Nabopolassar remained king in Babylon. His son was given the field army, a status his opponents’ tradition renders as crown prince and spells Nebuchadrezzar. The form Nebuchadnezzar II names the same man. Where exactly the lines formed is softly drawn: at Carchemish, or near it, on the banks of the Euphrates, in the region the Egyptian tradition simply calls a Syrian city. Median contingents are named on one side of the tradition and passed over on the other, so they remain an open question beside a Babylonian victory that is not open at all. Egyptian and Assyrian losses are described as heavy, Babylonian losses as minimal.",
+      consequence: "The geopolitical sequel is sharper than the spelling of the victor’s name. Egyptian influence in the Levant collapsed, and the pharaoh’s troops were forced off Syria and Palestine. Babylon expanded toward Egypt’s own border. Inside the year, Nabopolassar’s death, dated to 16 August 605 in the son’s biography, brought the victor home. He took the throne within three weeks and could return to Syria, proof that the river victory had not loosened his grip on Babylonia. Carchemish thus did two kinds of work. It ended Egypt’s Assyrian policy, and it blooded the king who would spend the next decades enforcing the settlement that followed.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Carchemish', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/20251213225437/https://www.britannica.com/biography/Necho-II',
-      publisher: 'Britannica',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Carchemish",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://web.archive.org/web/20261026114026/https://www.britannica.com/place/Carchemish',
-      publisher: 'Britannica',
+      url: "https://web.archive.org/web/20251213225437/https://www.britannica.com/biography/Necho-II",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Nile troops plus leftover eastern friends waited by a riverside spot. A new power answered.",
+    what: "Two famous leaders clashed. Fighters of the new power beat the Nile host.",
+    consequence: "Crushed Nile troops pulled away. The new power departed as victors.",
+  },
 };
 
 export const nebuchadnezzarIi: EraFigure = {
@@ -404,7 +488,17 @@ export const nechoIi: EraFigure = {
     secondary: 'Necho II ruled Egypt and led the army that lost at Carchemish in 605 BCE. One account says he met Nebuchadnezzar II there and was defeated, with the remnant of Assyria beside him. The other says the crown prince Nebuchadrezzar defeated Necho’s troops and forced a withdrawal from Syria and Palestine. The life they share is the Egyptian king beaten at Carchemish.',
     university: 'Necho II is the Egyptian king both accounts place at Carchemish in 605 BCE, on the losing side. A battle narrative says he led the Egyptian and Assyrian forces, met Nebuchadnezzar II at or near the city, and was defeated, ending Egyptian influence in the Levant. His own life says that at the battle in 605 the Babylonian crown prince soundly defeated his troops and drove them from Syria and Palestine. One account has him become king around 610 or 609. The other dates the reign from 610. Those openings do not match exactly, so no accession year is stated. The life they share is his kingship in Egypt and the defeat at Carchemish in 605.',
   },
-  sources: carchemish605.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Carchemish', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20251213225437/https://www.britannica.com/biography/Necho-II',
+      publisher: 'Britannica',
+    },
+    {
+      url: 'https://web.archive.org/web/20261026114026/https://www.britannica.com/place/Carchemish',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 export const jerusalem587: EraEvent = {
@@ -416,32 +510,40 @@ export const jerusalem587: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Babylonia', 'Judah'],
   figures: ['nebuchadnezzar_ii', 'zedekiah'],
-  note: 'One account dates the fall to the summer of 587 BCE and also discusses 586 BCE. The other prints 587/586 for the capture. That rival year stays here. Zedekiah’s capture and punishment are told at length in only one account, so they are not stated as common fact.',
+  note: "Nebuchadnezzar II captured Jerusalem and deported a king of Judah. The siege narrative dates the fall to the summer of 587 BC after about thirty months, beginning in 589, names Zedekiah, and says the city was destroyed and Solomon’s Temple razed, the kingdom dissolved, and many people exiled. A figure of 4,200 taken into captivity stands in that narrative’s tally and is not treated as a shared total. The king’s biography instead dates a capture to 16 March 597 and the exile of Jehoiachin, and it does not describe a later burning of the temple. The year 586 is not printed in either text.",
   mapNote: 'Jerusalem was Judah’s capital when Nebuchadnezzar took and destroyed it in 587 BCE.',
   levels: {
     primary: {
-      cause: 'Zedekiah, king of Judah, rebelled against Babylon, and Nebuchadnezzar marched to punish that rising.',
-      what: 'In 587 BCE Nebuchadnezzar besieged Jerusalem. The city was taken and its temple was destroyed.',
-      consequence: 'Judah’s capital fell and many of its people were carried away to Babylon.',
+      cause: "Judah broke with Babylon after years as its vassal, and King Nebuchadnezzar marched to punish the royal city for that defiance.",
+      what: "He besieged Jerusalem, took it, and ended the reign of the king who had held it against him.",
+      consequence: "The capital of Judah passed to Babylon. Its king was led into exile, and the kingdom no longer stood on its own.",
     },
     secondary: {
-      cause: 'After an earlier siege in 597 BCE, Nebuchadnezzar had put Zedekiah on the throne in Jerusalem as a vassal king. One account says Zedekiah then stopped paying tribute and allied with Egypt. The other says the siege of Jerusalem ended in its capture in 587/586. The cause they share is rebellion and a return of the Babylonian army.',
-      what: 'Jerusalem was besieged and captured. One account says the city fell in the summer of 587 BCE and that the Babylonians destroyed Jerusalem and razed Solomon’s Temple. The other says Nebuchadnezzar destroyed the Temple of Jerusalem and began the Babylonian captivity. The year is also written 586 in some reckonings, so that rival year stays in the note only.',
-      consequence: 'Judah lost its capital. One account says the kingdom was dissolved and prominent citizens were deported. The other links the capture to the captivity of the Jewish population. What they share is Babylonian rule from that fall and the ruin of the temple.',
+      cause: "Babylon’s hold on Syria had been built by submission as much as by battle. Judah was among the kingdoms that had bowed, alongside the capture of Ashkelon. When a Judean king reopened defiance, the answer was not another demand for gifts but a march on Jerusalem, the city without which the vassal court could not pretend to be free.",
+      what: "Nebuchadnezzar besieged the capital and captured it. The king was deported to Babylonia, the act that emptied the palace of a ruler who might hire Egypt or reopen the gates. Which king, and in which year, is a real disagreement: one telling removes Jehoiachin on 16 March 597, and the siege telling has the city fall in the summer of 587, with Zedekiah as the defender and the blockade lasting about thirty months from 589.",
+      consequence: "Either dating leaves the same political corpse. Judah ceased to be a kingdom and became a Babylonian province. A large part of the population was driven into exile in the longer telling, which also has Solomon’s Temple razed. An exact convoy of 4,200 is printed beside that disaster and is too lone a figure to treat as settled. What is settled is the direction of the road: people and kingship travelled east, and Jerusalem stayed behind under Babylon.",
     },
     university: {
-      cause: 'The second war for Jerusalem followed Zedekiah’s kingship after the deportation of 597 BCE. A siege narrative names Zedekiah among the commanders, says he revolted by ceasing tribute, and dates Nebuchadnezzar’s return to Judah. A royal life says the siege of Jerusalem ended in its capture in 587/586. Egypt’s part in encouraging the revolt is fuller in the siege narrative than in the life, and is not required here. The cause both describe is Nebuchadnezzar’s assault on the capital once Judah had broken away.',
-      what: 'The city was invested and taken. The siege narrative places the fall in the summer of 587 BCE and records the systematic destruction of Jerusalem and Solomon’s Temple. The life of Nebuchadnezzar says he destroyed the Temple of Jerusalem and initiated the Babylonian captivity. Scholars still dispute 586 against 587 for the final month; that debate is left in the note. No single exile total is printed alike, so none is copied. The action common to both is capture, ruin of the temple, and deportation.',
-      consequence: 'Judah ceased to stand as an independent kingdom at its old capital. The siege narrative says the state was dissolved and exiles were sent to Babylonia. The royal life treats the captivity as the long result of the same capture. Zedekiah’s fate is told at length in only one account, so it is not repeated as shared fact. The political result they allow is Babylonian control of Jerusalem after 587 BCE and the start of the exile.',
+      cause: "Deportation was Babylon’s inherited instrument for a client that had tasted independence. After Egypt had been shattered at Carchemish and Hamath, Syrian and Palestinian states, Judah among them, had submitted, and Ashkelon had been made an example by capture. A later revolt, urged against by the prophet Jeremiah in the case of Jehoiakim, reopened the Levantine question. Nebuchadnezzar’s reply was a siege of the Davidic capital rather than a fine. The strategic point was to make restoration depend on Babylon’s court, not on a palace still issuing orders inside Jerusalem.",
+      what: "The military outline is a blockade followed by capture, destruction in the city, and exile. The calendar is not a single line, and it should not be smoothed. A siege narrative runs from 589 to a fall in the summer of 587 BC, about thirty months, names Zedekiah opposite Nebuchadnezzar, and has the victors systematically destroy Jerusalem and raze Solomon’s Temple, dissolving the kingdom and exiling a large segment of its people. A royal biography instead dates the taking of the city to 16 March 597 and names the exile Jehoiachin, son of the king who had revolted, without describing that temple’s end. These read as two crises a decade apart, a first submission by deporting the young king and a later annihilation of the sanctuary, rather than as two captions for one afternoon.",
+      consequence: "Historians who collapse the dates lose the structure of Babylonian control, which worked by repeated intervention: submission in the wake of the Euphrates victory, a deportation when Judah wavered, and a harsher destruction when vassalage failed again. The temple’s ruin, where it is told, is the cultic half of the same policy that removed the king. Provincial status replaced negotiation. Later generations remembered the loss of Zion as the national break, precisely because king, sanctuary and capital were not all struck on one undisputed day, but were stripped across a short and carefully remembered sequence. The shared fact underneath the sequence is enough to anchor the map: Nebuchadnezzar took Jerusalem, and Judah’s king went to Babylon.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/20261005134210/https://www.britannica.com/biography/Nebuchadnezzar-II',
-      publisher: 'Britannica',
+      url: "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20261005134210/https://www.britannica.com/biography/Nebuchadnezzar-II",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "A bold ruler defied his overlord. A mighty monarch came to strike the revolt.",
+    what: "He ringed the holy town. Walls crumbled and the sacred house burned.",
+    consequence: "The chief place of that realm was lost. Crowds were led off to a distant river home.",
+  },
 };
 
 export const lachish701: EraEvent = {
@@ -453,32 +555,40 @@ export const lachish701: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Assyria', 'Judah'],
   figures: ['sennacherib'],
-  note: 'Both accounts date the siege to 701 BCE. One writes 701 BC. The other writes 701 BCE. Both place Sennacherib at the siege. One says Jerusalem was not captured in that same year.',
+  note: "The siege and capture of Lachish are dated to 701 BCE, with Sennacherib present. A Nineveh palace relief of about 700 to 692 BCE shows a siege-engine at the wall, and its text seats the king as the spoils of Lachish are paraded before him. Joshua J. Mark, citing Bauer, says the general, chief officer and field commander went to Jerusalem with a large army while the king finished Lachish. Assyrian writers and the Bible agree that Jerusalem was not taken. The total of 46 towns of Judah is the figure those writings share, not a separate count.",
   mapNote: 'Lachish was a Judahite town besieged and taken by Sennacherib’s Assyrians in 701 BCE.',
   levels: {
     primary: {
-      cause: 'In 701 BCE Judah and Philistine towns rebelled, and Sennacherib of Assyria marched west to crush them.',
-      what: 'Assyrian troops besieged and took the town of Lachish in Judah that year.',
-      consequence: 'Lachish fell to Assyria. Sennacherib went on to besiege Jerusalem without capturing it.',
+      cause: "Towns in the west threw off Assyrian rule in 701 BCE, and Sennacherib brought his own army to crush the revolt before it spread further.",
+      what: "He put his strength into the siege of Lachish, a strong town of Judah, and his men took it. Senior officers went on to call for Jerusalem’s surrender.",
+      consequence: "Lachish was in Assyrian hands, and its goods were later shown to the king. Jerusalem, threatened in that same year, was not captured.",
     },
     secondary: {
-      cause: 'A rising in Judah drew Assyria back into the Levant. One account says the Neo-Assyrian Empire besieged and conquered the town of Lachish in 701 BC during Sennacherib’s campaign. The other says that in 701 BCE Sennacherib marched into the region after Ekron and Lachish in Canaan revolted. The cause they share is the revolt and the Assyrian march of 701.',
-      what: 'Lachish was taken by siege. One account calls it the empire’s siege and conquest of the town. The other says Sennacherib concentrated on reducing Lachish by siege, then took the city and slaughtered part of the population while deporting others. The shared course is the Assyrian capture of Lachish in 701 BCE.',
-      consequence: 'Judah lost a fortified town. One account says Sennacherib then sent envoys to Jerusalem while the siege at Lachish was still in hand. The other says he failed to take the capital Jerusalem in the same year. What they share is Assyrian success at Lachish and no capture of Jerusalem in 701.',
+      cause: "The western revolt of 701 BCE reached from Philistine Ekron into Judah. Hezekiah was holding the Assyrian-appointed king of Ekron in chains inside Jerusalem, so the imperial answer had to hit a Judean fortress and the Davidic capital in one season. Sennacherib chose to conduct the fortress siege himself.",
+      what: "While the king pressed the attack on Lachish, he sent his general, his chief officer and his field commander toward Jerusalem at the head of a large column, demanding both the prisoner and the city’s submission. Joshua J. Mark follows Bauer in stressing that these were not minor messengers. The fortress, meanwhile, was reduced by a formal siege, the kind of assault later cut in palace stone.",
+      consequence: "Lachish fell, and a Nineveh relief seated Sennacherib on a throne as the town’s spoils were paraded past him. The biblical count of forty-six Judean towns taken, a total the king’s own inscription also claimed, does not include Jerusalem. Chroniclers and scripture agree the capital was not among the captures, whatever the relief boasts about Lachish.",
     },
     university: {
-      cause: 'The 701 BCE campaign belonged to Sennacherib’s answer to western revolts. A siege narrative dates the Neo-Assyrian siege and conquest of Lachish to 701 BC and ties it to his campaign in the Levant. A life of the king says Philistine Ekron and Lachish rebelled, that he marched in 701 BCE, and that he later sent envoys to Jerusalem while busy with the siege of Lachish. The order of towns is not identical in both, so no march is drawn. The cause they share is rebellion and Sennacherib’s return to Judah in 701.',
-      what: 'Assyrian forces stormed Lachish. The siege narrative states plainly that the empire besieged and conquered the town in 701 BC. The royal life says Lachish was taken, that the population was slaughtered or deported, and that reliefs record the siege. It also notes that Jerusalem does not appear among those reliefs as a captured city. Casualty totals are not printed alike, so none is given. The action both describe is the fall of Lachish in 701 BCE.',
-      consequence: 'With Lachish gone, Judah faced Assyria from a weaker frontier. The siege narrative places the event inside the wider Levant campaign of 701. The royal life pairs the sack with the later aborted siege of Jerusalem in the same year. No treaty terms for Lachish are shared, so none is added. The result they allow is Assyrian possession of Lachish in 701 and Jerusalem still uncaptured.',
+      cause: "Command arrangements reveal the political shape of the 701 BCE western war. An imperial appointee at Ekron had been kidnapped to Jerusalem, so Hezekiah’s defiance was personal as well as territorial. Sennacherib could not be in both places. He kept the set-piece reduction of Lachish, the operation that would yield pictures, prisoners and spoil fit for a palace, and he delegated the speaking war at Jerusalem to the three officers who embodied the state: general, chief officer and field commander.",
+      what: "The visual record is unusually direct. A carved panel from the palace at Nineveh, cut in the years 700 to 692 BCE and now associated with the British Museum, shows an engine against the wall. Its caption, as read from the relief, has the king of the universe seated while Lachish’s booty passes before him. That image fixes capture, not a negotiated pause. Mark’s retelling, following Bauer, keeps the king on that siege while the envoys argue under the other city’s wall. The division of labour is the tactic: one sovereign, two missions, one season.",
+      consequence: "Reception afterwards split the two towns apart. Repetition of the Hebrew story taught audiences that the god of Judah had beaten the emperor, yet the royal annals and the Bible itself withhold Jerusalem from the list of places taken, even while granting the forty-six other towns of Judah. The palace never gave Jerusalem a comparable picture. Lachish, by contrast, became the siege Assyria chose to remember in stone. The campaign’s true trophy was a captured Judean fortress, displayed at court, not the unfallen capital.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Lachish', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/20261011013348/https://www.worldhistory.org/sennacherib/',
-      publisher: 'World History Encyclopedia',
+      url: "https://en.wikipedia.org/wiki/Siege_of_Lachish",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20261011013348/https://www.worldhistory.org/sennacherib/",
+      publisher: "World History Encyclopedia",
     },
   ],
+  story: {
+    cause: "Coastal settlements and a hill kingdom defied their overlord. So he hurried westward.",
+    what: "His fighters surrounded a walled settlement and broke inside. The walls came down that season.",
+    consequence: "That settlement was lost. Next he ringed the royal home yet never seized it.",
+  },
 };
 
 export const ashur614: EraEvent = {
@@ -490,32 +600,40 @@ export const ashur614: EraEvent = {
   fronts: ['asia'],
   countries: ['Media', 'Assyria'],
   figures: ['cyaxares'],
-  note: 'Both accounts date the sack to 614 BCE. One writes Ashur. The other writes Assur. Both make the Medes the force that took the city.',
+  note: "The Median capture of Ashur, spelled Assur in the Babylonian narrative, is dated to 614 BCE. That narrative calls the city the religious and ceremonial heart of Assyria, places the siege after attacks on Nimrud, Nineveh and Tarbisu in July or August, and quotes chronicle language about a terrible defeat, pillage and robbery. The life of Cyaxares gives the same year, sets Herodotus’ Scythian domination of Media in 653 to 625, and doubts that Phraortes rather than Cyaxares united the tribes of Iran. Nineveh’s sack is placed two years later.",
   mapNote: 'Ashur, equated with Qal’at Sherqat on the Tigris, was sacked by the Medes in 614 BCE.',
   levels: {
     primary: {
-      cause: 'In 614 BCE the Medes and Babylonians were at war with Assyria, and their armies moved against the old Assyrian heartland.',
-      what: 'Median forces took the city of Ashur in 614 BCE. The religious centre of Assyria was sacked.',
-      consequence: 'Ashur fell before Nineveh. Assyria lost a sacred capital city in that year.',
+      cause: "Media and Babylonia were at war with Assyria, and the Median host moved against the old sacred city that stood at the empire’s heart.",
+      what: "In 614 BCE the Medes took Ashur, also called Assur. They sacked it, plundered the people, and killed many who lived there.",
+      consequence: "Assyria lost the ceremonial capital where its kings had honoured their god. Nineveh still stood, but the religious centre had already fallen.",
     },
     secondary: {
-      cause: 'The coalition against Assyria was pressing deeper into its homeland. One life of the Median king says that in 614 the Medes took Ashur. Another account of the Babylonian rise says that in 614 BC the Medes brutally sacked the city of Assur, the religious and ceremonial heart of Assyria. The spelling Ashur and Assur differs. The cause they share is the Median attack of 614.',
-      what: 'Ashur was captured and plundered. One account says the Medes took the city. The other says the Medes sacked Assur before the assault on Nineveh in 612 BC. No length of the fighting is printed by both, so none is given. The shared course is the Median sack of Ashur in 614.',
-      consequence: 'Assyria’s old capital on the Tigris was lost. One account goes on to the sack of Nineveh in 612. The other places the fall of Assur inside Nabopolassar’s war against Assyria. What they share is that Ashur was taken in 614 BCE, two years before Nineveh.',
+      cause: "Cyaxares renewed war on Assyria after years in which Scythian power had sat over Media. Herodotus, whose Median story this campaign still has to answer, said those riders had smashed an earlier attempt on Nineveh and then ruled until their chiefs died at a royal feast. With that pause over, the Median spear, bow and horse Cyaxares had separated into distinct arms could be turned west.",
+      what: "In July or August 614 BCE the Medes struck Nimrud and Nineveh, took Tarbisu, and only then closed on Ashur. The siege worked. They captured the ancient heart of the land, plundered it, and killed many inhabitants. Babylonian writers, no friends of Assyria, still called the ruin excessive: a terrible defeat, pillage, and robbery inflicted on a great people.",
+      consequence: "Nabopolassar’s long fight to push Assyria out of Babylonia changed character once Cyaxares joined him. Securing a border was no longer the limit of the war. The fall of the ceremonial city in 614 BCE, two years before Nineveh, showed that the Median ally meant to tear out holy places, not merely to raid the frontier. Shock ran across the Near East.",
     },
     university: {
-      cause: 'The Medo-Babylonian war had already reached Assyrian territory when the attack on Ashur came. A life of Cyaxares says he renewed the war with Assyria and that in 614 the Medes took Ashur. A life of Nabopolassar says that in 614 BC the Medes brutally sacked Assur, the religious and ceremonial heart of Assyria. The Babylonian army’s part at Ashur in that year is fuller in some narratives than in these two pages, and is not required. The cause both name is the Median sack of Assur in 614.',
-      what: 'The city on the Tigris was taken by the Medes. Cyaxares’s life records the capture in 614. Nabopolassar’s life calls the event a brutal sack of Assur before the 612 assault on Nineveh. A place article equates Assur with Qal’at Sherqat in modern Iraq, and a survey of Mesopotamian cities gives the same modern name; those lines support the map point only. No booty list is shared, so none is copied. The action both describe is the Median taking of Assur in 614 BCE.',
-      consequence: 'Ashur no longer stood as Assyria’s ceremonial centre once the Medes had sacked it. The Median life links that success to later operations, including the occupation of Nineveh in 612 BCE. The Babylonian life treats the sack of Assur as an early stage in the same war that ended with Nineveh’s fall. Neither page restores Assur as a living capital afterward. The political result they share is that Assur passed to the Medes in 614 BCE, two years before Nineveh was lost in 612.',
+      cause: "Median intervention is what turned Nabopolassar’s defensive war into a war against the Assyrian homeland. Herodotus supplies the prelude and also the dispute inside it. He has Cyaxares resume the conflict after Phraortes died in battle, then has a Scythian host wreck the siege of Nineveh and dominate Media from 653 to 625, until a banquet removed their chiefs. The same Greek account lets Phraortes unite the Iranian tribes. A more cautious reading gives that union to Cyaxares, together with the reform that split the host into spearmen, bowmen and cavalry and altered dress and weapons. Either prelude ends at the same point: a rearmed Media was free to cross into the Assyrian heartland.",
+      what: "The capture itself is dated to 614 BCE, under the name Ashur and under the name Assur. July or August is the narrower window given for the surrounding blows, which included Nimrud, a brush with Nineveh, and the taking of Tarbisu before the siege of the holy city. Success there was complete enough to be remembered as slaughter and theft, not as a change of garrison. The Babylonian chronicle tradition, though hostile to the fallen power, still flinched: the Medes had inflicted a terrible defeat on a great people, pillaged and looted them, and robbed them. Brutality, not merely victory, is part of the contemporary reaction.",
+      consequence: "Losing the ceremonial capital two years before the political capital changed what kind of empire Assyria still was. Kingship could linger at Nineveh. The cultic centre that had justified kingship had been looted by an ally whom Babylon could not fully control. That imbalance, Median hands on Ashur, Babylonian hands still reaching for Nineveh, is the diplomatic fact of 614. It also explains the shock. Even enemies of Assyria had expected the old city to be fought over, not emptied with a fury their own annals called needless.",
     },
   },
   sources: [
     {
-      url: 'https://web.archive.org/web/20261028183030/https://www.britannica.com/biography/Cyaxares',
-      publisher: 'Britannica',
+      url: "https://web.archive.org/web/20261028183030/https://www.britannica.com/biography/Cyaxares",
+      publisher: "Encyclopaedia Britannica",
     },
-    { url: 'https://en.wikipedia.org/wiki/Nabopolassar', publisher: 'Wikipedia' },
+    {
+      url: "https://en.wikipedia.org/wiki/Nabopolassar",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "Highland fighters and riverland allies struck the ancient core. They hit a tired empire.",
+    what: "Highland fighters captured the holy settlement and wrecked it.",
+    consequence: "The holy settlement collapsed earlier than the bigger seat. A revered home was gone that season.",
+  },
 };
 
 export const zedekiah: EraFigure = {
@@ -545,29 +663,40 @@ export const memphis671: EraEvent = {
   fronts: ['anatolia_and_levant', 'asia'],
   countries: ['Assyria', 'Egypt'],
   figures: [],
-  note: 'The year, the town, and the fleeing king stand in both accounts with no disagreement to note. The first, failed attempt of 673 BC is printed on both sides as the prelude; Taharqa’s return and the later sack of Thebes belong to the years after this stroke.',
+  note: "Both lives of Esarhaddon date the seizure of Memphis and the defeat of Taharqa to 671 BCE, and both give the victor a title as king of Egypt. Taharqa fled south. The failed opening is dated to 673 BCE, when Taharqa stopped a planned invasion, and also to 675, when the Britannica life connects the attack with a revolt at Tyre. That life adds his return after the army withdrew, and Esarhaddon’s death in 669 on the march to suppress it. A further passage names two later battles and the eunuch Ashur-nasir as likely commander while ritual kept the king from his ordinary duties. The victory stele is dated 671 BCE.",
   mapNote: 'Memphis, the Egyptian capital, seized and plundered by the Assyrian army in 671 BC after two battles won on the march.',
   levels: {
     primary: {
-      cause: 'Taharqa of Egypt had beaten back a first attempt by Esarhaddon, but the Assyrian king came again.',
-      what: 'In 671 BC Esarhaddon won two battles, seized and plundered Memphis, the Egyptian capital, and drove Taharqa south out of the country.',
-      consequence: 'For the first time a ruler from Mesopotamia wrote king of Egypt among his titles.',
+      cause: "Taharqa, the Kushite pharaoh, had already thrown back an Assyrian attempt on Egypt, but Esarhaddon refused to leave the Nile alone.",
+      what: "In 671 BCE the Assyrian king defeated Taharqa, seized Memphis, and drove the pharaoh south, away from the capital.",
+      consequence: "A ruler from Mesopotamia now wrote king of Egypt among his titles. The Nile capital had been taken, even if the south was not yet quiet.",
     },
     secondary: {
-      cause: 'The two kings had met before: Taharqa of Egypt defeated Esarhaddon’s planned invasion in 673 BC, and the road into Egypt had cost the Assyrians dear. Two years later Esarhaddon tried the march again, this time with better fortune. Both accounts begin at that failed first attempt, which makes the success of 671 the second stroke, not the first.',
-      what: 'Esarhaddon is most famous for his conquest of Egypt in 671 BC. The army defeated the Egyptians in two additional battles and successfully seized and plundered the Egyptian capital of Memphis, while the parallel telling says he had little success until 671, when he seized Memphis and defeated the Egyptian king Taharqa, who fled south, leaving the entire country to him. The year, the town, and the fleeing king stand in both tellings, with no disagreement to note.',
-      consequence: 'The flight left all Egypt open. For the first time a Mesopotamian ruler included “king of Egypt” among his royal titles, a claim carved into inscriptions as well as printed in modern accounts. Taharqa’s successors and the Assyrian garrisons that later fell out with them belong to the years after this stroke.',
+      cause: "Egypt had stirred trouble among the Phoenician cities, and Tyre’s revolt gave Esarhaddon a reason to strike at the pharaoh who stood behind it. An earlier march had failed. Taharqa, the Kushite ruler whom Assyrian monuments call a black pharaoh, remained the enemy who had to be beaten inside Egypt itself, not merely chastised on the coast.",
+      what: "Success came in 671 BCE. Esarhaddon took Memphis, plundered the capital, and defeated Taharqa, who fled south and left the country in Assyrian hands. The blow was remembered on a victory stele of that same year. For a time the entire land, not a border fort, was claimed for the invader.",
+      consequence: "No earlier king from Mesopotamia had set king of Egypt, or king of the kings of Egypt and Kush, among his styles. The boast outran the occupation. Once the imperial army drew off, Taharqa gathered followers again, and in 669 BCE Esarhaddon died on the road back to put that rising down. The throne in Memphis had been won, and then it had to be won twice.",
     },
     university: {
-      cause: 'Esarhaddon’s first descent on Egypt, planned for 673 BC, ended in rebuff at Taharqa’s hands, an opening both accounts allow. The second attempt, in 671 BC, rested on a changed march and field results: two pitched battles won on the way, and the delta road forced. The essays frame the motive differently, one as fame earned by conquest, the other as a stubborn second effort after little success, yet the train of events is common to both.',
-      what: 'Shared action: the fall of Memphis. One account states plainly the capture and plunder of the Egyptian capital by an Assyrian army that had earlier beaten the Egyptians twice in battle; the other narrates the year as the turn from little success to the seizure of Memphis and the defeat of Taharqa, whose southward flight surrendered the whole land. The regnal year and the town match exactly between the two, with no variant chronology attached to either sentence in their texts.',
-      consequence: 'The title was the novel part: for the first time a Mesopotamian ruler included “king of Egypt” among his royal titles, binding the Nile valley to the crown of Assur on stone for a generation. The next age reversed the picture, with Taharqa’s line returning and Assyria answering again, and the sack of Thebes in 663 BC belongs to that later reckoning, not to this year.',
+      cause: "The Egyptian war was the western face of a reign also busy in Sidon, Cilicia and, by 673 BCE, Urartu. Causation for the Nile campaign is told in two rhythms. One places Taharqa’s repulse of a planned invasion in 673 BCE. The other ties the attack to 675 and to an Egyptian hand in Tyre’s revolt, with little gained until the fourth year of trying. Those openings disagree. They agree that Memphis was the prize that had not yet fallen, and that a Kushite king, not a Delta vassal, was the opponent who mattered.",
+      what: "The year 671 BCE is the shared hinge. Esarhaddon seized and plundered Memphis. Taharqa was defeated and fled south, leaving the country, for the moment, to the invader. A victory stele of 671 BCE, the monument whose detail is now in Berlin, advertises that success in pictures. Less settled is who directed the later fighting. The king may have been detained by ritual for long stretches, civil work passing to his crown princes, and the Egyptian field army left under the chief eunuch Ashur-nasir, who is credited with two further victories. That chain of command is not required to accept the capture itself.",
+      consequence: "Titulary was the ideological payoff. King of the kings of Egypt and Kush, and the shorter style king of Egypt, announced a Mesopotamian supremacy that tribute from the Levant had never claimed. The aftermath shows the limit of a title. Withdrawal let Taharqa return and find a following. Esarhaddon’s death in 669 BCE, while he marched to suppress that recovery, handed the Egyptian problem to his heirs. In 672 he had already written a double succession, one son for Assyria and one for Babylonia, which is why the crown passed smoothly even though the Nile war had not ended.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Esarhaddon', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Esarhaddon', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Esarhaddon",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Esarhaddon",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "The defender had repelled one push. Yet the invader returned.",
+    what: "Twice he triumphed and looted the river seat. He chased the defender away.",
+    consequence: "A man from between the rivers newly listed himself. He stood as lord of that land.",
+  },
 };
 
 export const susa647: EraEvent = {
@@ -602,6 +731,11 @@ export const susa647: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Sack_of_Susa', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Ashurbanipal/', publisher: 'World History Encyclopedia' },
   ],
+  story: {
+    cause: "Two old enemies had quarrelled for ages. The eastern monarch spotted a last opening.",
+    what: "During that season he smashed the enemy’s chief settlement. Locals stood beside their friends.",
+    consequence: "A clay boast recorded the win. Pictures of wreckage covered his home.",
+  },
 };
 
 const jerusalem701Place: EraLine = {
@@ -613,7 +747,13 @@ const jerusalem701Place: EraLine = {
   mover: 'Assyria',
   summary: 'In 701 BCE Sennacherib besieged Jerusalem and did not take the city.',
   waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
-  sources: jerusalem701.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Assyrian_siege_of_Jerusalem', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261103122222/https://www.britannica.com/biography/Sennacherib',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 const samaria720Place: EraLine = {
@@ -626,7 +766,14 @@ const samaria720Place: EraLine = {
   summary:
     'In 720 BCE an Assyrian army took Samaria, the capital of the northern kingdom of Israel; the ancient mound lies above the West Bank village of Sebastia.',
   waypoints: [{ name: 'Samaria', lat: 32.2758129, lng: 35.1952115 }],
-  sources: samaria720.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Assyrian_siege_of_Jerusalem', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Samaria', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261111160523/https://www.britannica.com/biography/Sargon-II',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 const thebes663Place: EraLine = {
@@ -643,7 +790,18 @@ const thebes663Place: EraLine = {
     { name: 'Memphis', lat: 29.8544582, lng: 31.2615188 },
     { name: 'Thebes', lat: 25.702096, lng: 32.647186 },
   ],
-  sources: thebes663.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sack_of_Thebes', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261015235632/https://www.britannica.com/place/Thebes-ancient-Egypt',
+      publisher: 'Britannica',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Thebes,_Egypt', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260907125217/https://www.britannica.com/biography/Ashurbanipal',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 const nineveh612Place: EraLine = {
@@ -655,7 +813,17 @@ const nineveh612Place: EraLine = {
   mover: 'Media',
   summary: 'In 612 BCE the Medes and Babylonians took Nineveh, the Assyrian capital at modern Mosul.',
   waypoints: [{ name: 'Nineveh', lat: 36.3415843, lng: 43.1291386 }],
-  sources: nineveh612.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Nineveh_(612_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261028183030/https://www.britannica.com/biography/Cyaxares',
+      publisher: 'Britannica',
+    },
+    {
+      url: 'https://web.archive.org/web/20261111092824/https://www.worldhistory.org/nineveh/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
 };
 
 const ashurNineveh612: EraLine = {
@@ -694,7 +862,13 @@ const jerusalem587Place: EraLine = {
   mover: 'Babylonia',
   summary: 'In 587 BCE Nebuchadnezzar took Jerusalem and destroyed its temple.',
   waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
-  sources: jerusalem587.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261005134210/https://www.britannica.com/biography/Nebuchadnezzar-II',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 const lachish701Place: EraLine = {
@@ -706,7 +880,13 @@ const lachish701Place: EraLine = {
   mover: 'Assyria',
   summary: 'In 701 BCE Sennacherib’s Assyrians besieged and took Lachish in Judah.',
   waypoints: [{ name: 'Lachish', lat: 31.5655212, lng: 34.8491898 }],
-  sources: lachish701.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Lachish', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261011013348/https://www.worldhistory.org/sennacherib/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
 };
 
 const lachishJerusalem701: EraLine = {
@@ -723,7 +903,13 @@ const lachishJerusalem701: EraLine = {
     { name: 'Lachish', lat: 31.5655212, lng: 34.8491898 },
     { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
   ],
-  sources: lachish701.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Lachish', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261011013348/https://www.worldhistory.org/sennacherib/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
 };
 
 const ashur614Place: EraLine = {
@@ -735,7 +921,13 @@ const ashur614Place: EraLine = {
   mover: 'Media',
   summary: 'In 614 BCE the Medes sacked Ashur, the Assyrian city at Qal’at Sherqat.',
   waypoints: [{ name: 'Ashur', lat: 35.4548366, lng: 43.2607784 }],
-  sources: ashur614.sources,
+  sources: [
+    {
+      url: 'https://web.archive.org/web/20261028183030/https://www.britannica.com/biography/Cyaxares',
+      publisher: 'Britannica',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Nabopolassar', publisher: 'Wikipedia' },
+  ],
 };
 
 const memphis671Place: EraLine = {
@@ -747,7 +939,10 @@ const memphis671Place: EraLine = {
   mover: 'Assyria',
   summary: 'Esarhaddon seized and plundered Memphis in 671 BC, and Taharqa fled south, leaving Egypt open.',
   waypoints: [{ name: 'Memphis', lat: 29.8544582, lng: 31.2615188 }],
-  sources: memphis671.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Esarhaddon', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Esarhaddon', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 const susa647Place: EraLine = {
@@ -771,32 +966,40 @@ export const halys585: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Media', 'Lydia'],
   figures: [],
-  note: 'The eclipse date is the longer account’s own reasoning, and it prints the day as 28 May 585 BC; the shorter account gives only the year, which is also the death year of the Median king. The length of the war is stated differently: the longer account has the battle in the sixth year after five years of fighting, the shorter prints five years, 590 to 585 BC. Thales, the marriage, the named bride and groom, and the later retellings are all one-sided. No place is printed by either account for the battle itself, so nothing is pinned.',
+  note: "Herodotus, followed by Pliny, ties the truce to a solar eclipse dated 28 May 585 BC, and Leloux discusses that day as the battle of the eclipse. Specialists doubt that Thales truly predicted it. A lunar reading would shift the clash toward 3 September 609 BC or 4 July 587 BC. Five seasons of war, 590 to 585, end on the Halys, with Cyaxares dead soon after. No battlefield town is named.",
   mapNote: 'Neither account gives a place for this fight: the longer one prints the historian declining to name the battlefield, and the identifications offered elsewhere are not in either text used here. The Halys is a boundary, not a site, so no point is pinned and no line is drawn.',
   levels: {
     primary: {
-      cause: 'Media under its king Cyaxares and Lydia under Alyattes had been fighting in Anatolia for years with no advantage to either side, and a battle in the sixth year of the war was still undecided.',
-      what: 'As that battle grew warm, daylight suddenly changed into night and both armies stopped fighting at once. The longer account identifies the darkness with the total solar eclipse of 28 May 585 BC, and says each side then wanted peace.',
-      consequence: 'Peace was sealed by a marriage, Alyattes’ daughter given to Cyaxares’ son, and the Halys River was declared the boundary of the two kingdoms. The Median king died in the same year the war ended.',
+      cause: "The Medes and the Lydians had fought for years across Anatolia, and neither side could break the other. Season after season the border stayed in arms.",
+      what: "During a battle the daylight failed and the field went dark. Both hosts stopped at once, taking the sudden night as a sign to cease.",
+      consequence: "The rivals made peace and accepted a river as the boundary of their lands. The Median ruler died not long after that settlement.",
     },
     secondary: {
-      cause: 'Herodotus’ story is preserved at length on one side. Alyattes refused to hand over suppliants, war broke out, and five years passed with victories for both peoples, including a night engagement. In the sixth year another battle was fought, and this is where the daylight failed. The shorter account gives the same war a span of five years, 590 to 585 BC, ending when both countries accepted the Halys as their boundary.',
-      what: 'The darkness was taken as an omen, and the longer account reports that the loss of daylight had been foretold by Thales of Miletus, who fixed the very year in which it happened; if that is right, it is the earliest eclipse recorded as known in advance. The same account then argues the identification is the total solar eclipse of 28 May 585 BC, the only one matching the place, era and conditions of visibility needed to explain the event, while noting that scholars doubt the prediction and some prefer other dates.',
-      consequence: 'The peace was arranged by marriage and by a frontier: Alyattes’ daughter Aryenis was given to Cyaxares’ son Astyages, and the Halys, the present-day Kızılırmak, became the boundary of the two kingdoms. The shorter account prints the same boundary and the same closing year, since its Median king died in 585 BC. The longer account adds that Cicero and Pliny later repeated the prediction, so the fight survived in writing as a story about an eclipse rather than about territory.',
+      cause: "Cyaxares held the Median throne from about 625 BC until his death in 585. His troops had already crushed Mannai, overrun Urartu in the Armenian highlands, and in 612–609 helped Babylon destroy Assyria, keeping Harran when the victors split the spoil. Only then did he turn west. The struggle with Lydia occupied the five seasons 590 to 585, a frontier war of raids and pitched meetings with no decisive trophy.",
+      what: "Whatever sign appeared in the sky, the campaign closed when both crowns agreed to stop. They fixed the Halys as the line that would divide Median power from the Lydian kingdom. No town is named as the battlefield, so the peace is a water frontier, not a pin on a ridge. Cyaxares died shortly after the swords were sheathed.",
+      consequence: "The Halys line was a negotiated border, not the prize of a sack. Each kingdom kept its own bank, and the long inland fighting ceased. His death in that same season made the truce the last act of his reign. No list of the slain has come down from either court.",
     },
     university: {
-      cause: 'The evidential base of this episode is unusual, because the date rests on an astronomical argument rather than on a document. Herodotus names no place for the battle and, as the longer account notes, no exact date or season either, only the year, and the year he gives is attached to a prediction attributed to Thales that modern scholars doubt. The identification of 28 May 585 BC is reached by asking which total eclipse fits the presumed place, era and visibility; the result is therefore a calculation constrained by an assumption, and a reader should notice that the year both accounts print depends in part on the assumption holding.',
-      what: 'Two asymmetries should be visible. First, the battle is a siteless event: the longer account prints Herodotus declining to name the place, and the alternative identifications that circulate in the literature belong to other traditions, not to either account used here, so the map carries nothing for it. Second, the shorter account is a political biography of the Median king, built on Median expansion, army reform, the fall of Ashur in 614 and of Nineveh in 612, and the settlement of Assyria after 609, and it compresses the Anatolian war into one sentence about the Halys. The eclipse, the prediction and the marriage therefore appear on only one side, and the agreement between the two is narrow and exact.',
-      consequence: 'This episode is used in two literatures for different reasons. Historians of Greek science use it to test whether a sixth-century Ionian could have predicted an eclipse, a claim carried by authors writing centuries later, and the debate over dates and interpretation continues. Historians of Anatolia and the Median kingdom use it as frontier evidence: the Halys boundary and the dynastic marriage explain how the two kingdoms faced each other down to the generation that met Cyrus. Because the eclipse supplies a fixed point in a chronology otherwise built from king lists and eponyms, a battle whose place is unknown still earns a place in the sequence.',
+      cause: "Herodotus, writing the Histories about a hundred and fifty years later, is the ancient author who connects a change of day into night with a clash between those two inland powers. He names Thales of Miletus as the man who predicted the shadow. If that claim holds, this is the earliest eclipse said to have been known before it happened. Astronomers who test the tale against visibility find one solar match for the region and the age: 28 May 585 BC, a date Pliny also reached from the eclipse rather than from a palace diary. Kevin Leloux’s essay in Polemos takes that May day as the working date of the battle of the eclipse.",
+      what: "The forecast is the weak joint. Nothing in the surviving Milesian tradition shows a method by which Thales could have timed a total solar eclipse, and many specialists now treat the prediction as legend wrapped around a real darkening. An alternative drops the solar event. Some argue that the historian described a dusk-time lunar eclipse, which would move the fighting off 585 and toward 3 September 609 BC or 4 July 587 BC, nights when such eclipses did occur. Those lunar candidates satisfy a different sky and dissolve the link to Pliny’s solar year.",
+      consequence: "If the solar dating stands, the oath that ended hostilities belongs in 585, the same year the Median throne changed hands. If a lunar dating stands, the soldiers stopped a generation earlier and the famous May eclipse is only a later synchronism. Either way the political result reported for the end of the war is a fixed river frontier, while the heavenly sign remains a problem in early Greek science. Robin Waterfield’s translation still supplies the narrative spine, but the omen, the sage, and the calendar do not all have to be true together.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Halys', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Cyaxares',
-      publisher: 'Encyclopaedia Britannica',
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Halys",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Cyaxares",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Highland folk and a western realm kept clashing across many seasons. Neither gained ground, while one clash stayed unfinished.",
+    what: "Mid-fight, sunshine flipped to gloom. Every fighter froze. Later writers tie that gloom to a full sun-hiding.",
+    consequence: "A wedding locked the truce. A girl wed the other ruler’s boy. A stream split the lands, and the highland ruler perished.",
+  },
 };
 
 export const elamKassite1158: EraEvent = {
@@ -828,9 +1031,20 @@ export const elamKassite1158: EraEvent = {
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Shutruk-Nahhunte', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Shutruk-Nahhunte', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Shutruk-Nahhunte",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.iranicaonline.org/articles/elam-i/",
+      publisher: "Encyclopaedia Iranica",
+    },
   ],
+  story: {
+    cause: "The Elamite king had married a Babylonian princess. A palace coup gave him a pretext.",
+    what: "His soldiers grabbed the plain’s great cities. They hauled old statues home for their god.",
+    consequence: "The old royal line was finished. Babylon’s own kings won the land back within a lifetime.",
+  },
 };
 
 export const sardis546: EraEvent = {
@@ -842,31 +1056,40 @@ export const sardis546: EraEvent = {
   fronts: ['asia'],
   countries: ['Lydia', 'Persia'],
   figures: [],
-  note: 'Wikipedia’s own article on the site says Cyrus conquered Sardis around 547 BC, while the same encyclopaedia ends the reign of Croesus in 546 and the other account prints 546 twice, once in the sentence that describes the assault; the year is kept as 546 and the wobble recorded rather than harmonized. Both accounts name an earlier action at Pteria before the fall of the capital, but neither fixes where it was fought, so nothing is drawn upstream of the city.',
+  note: "The storm of Sardis is dated 546 after fighting at Pteria. Herodotus adds a defeat at Thymbra and a burning of that first town. The Nabonidus Chronicle may point to a Persian campaign about 547, but its verb can mean that the enemy king was killed or only that his power was destroyed. Leloux argues for execution. Bacchylides and Herodotus tell a pyre, with Apollo and a later journey beside Cambyses.",
   mapNote: 'Sardis, ruined Lydian capital about fifty miles east of modern İzmir, stormed by Cyrus after a short siege; the acropolis spur above the Hermus plain is the ground both accounts describe, and the earlier action at Pteria is not fixed.',
   levels: {
     primary: {
-      cause: 'Croesus of Lydia feared the growing power of Persia and attacked a town that owed Persia its allegiance, starting a war.',
-      what: 'In 546 BC the Persian king Cyrus marched on Sardis, the Lydian capital, and took the city by storm after a short siege.',
-      consequence: 'The kingdom of Lydia came to an end, and Sardis became a Persian seat; its ruins lie beside the modern village of Sart.',
+      cause: "Croesus, king of Lydia, feared Persia’s rising power and chose to strike first, marching into Cappadocia to force a war on his own terms.",
+      what: "The armies clashed at Pteria. Croesus fell back on his capital, and Cyrus followed, besieged the city, and took it in 546 BC.",
+      consequence: "Lydia’s independence ended with that capture. The last native dynasty lost the throne, and the royal seat passed into Persian hands.",
     },
     secondary: {
-      cause: 'Croesus had built a rich kingdom in western Anatolia and was related by marriage to the Median court that Persia overthrew in 550 BC. Alarmed by Cyrus, he struck first at Pteria, a Phrygian town held for Persia. The battle that followed was, in one account’s judgement, inconclusive, and Croesus rode home to Sardis to muster his allies, a decision that handed his enemy the opening.',
-      what: 'Cyrus followed faster than anyone expected. He fell on Sardis by surprise and stormed it after a short siege; another account tells how the Persians pursued the broken Lydian army back to the capital and sacked it after a brief investment, leaving clear traces in the excavated soil. One account dates that end to 547 BC, but the year printed twice, once beside the assault itself, is 546.',
-      consequence: 'Lydia ceased to be an independent kingdom and became a Persian province governed from Sardis, later the western end of the royal road. What became of Croesus was argued over in antiquity, burnt, spared, or given a governorship far away, and the disagreement has never been settled. The city changed hands many times afterwards, and its ruins near Sart are protected today.',
+      cause: "Once Cyrus had overthrown the Medes in 550, the Lydian crown faced a neighbour more dangerous than the old inland empire. Croesus did not wait to be invaded. He crossed into Cappadocia, the upland that lay between his rich capital and the new Persian realm, hoping a forward battle would keep the war off his own gates.",
+      what: "Pteria did not end the contest. The Lydian king withdrew toward Sardis, looking for time to gather strength. Cyrus refused the pause, pursued him home, and stormed the city after a short siege in 546. Greek storytellers add a second defeat at Thymbra on that retreat, and a burning of Pteria so the pursuer could not use it as a base.",
+      consequence: "The storm of Sardis finished Mermnad rule. The kingdom that had minted famous gold did not recover its freedom, and the western seat of power became Persian. Whatever happened to the captive himself, the dynasty was over and Lydia remained inside the empires that followed.",
     },
     university: {
-      cause: 'The chronology of the Lydian war is bound up with the fall of Media, which both accounts fix at 550 BC and treat as the shock that dissolved the system of alliances Croesus had built. A life of the king stresses his conquest of mainland Ionia and his preference for alliance over conquest in the islands, and then his need to face a Persia that had inherited Median vassals; an article on the city frames the same crisis as a succession of defeats inflicted in open country. Neither narrative depends on the other, and each supplies its motive from a different archive.',
-      what: 'Both accounts agree on the sequence and on the act: an inconclusive action at Pteria, a withdrawal to the capital, a rapid pursuit, and the storming of Sardis after a short siege, followed by a sack. Dating is where they wobble. One publisher prints 546 BC twice, including in the sentence that describes the assault, while the Wikipedia article on the site states that Cyrus conquered the city around 547 BC, even though the same encyclopaedia ends the reign of Croesus in 546. The year kept here is 546, and the discrepancy is recorded rather than smoothed away.',
-      consequence: 'The capture handed the gold-working tradition, the mint and the diplomatic reach of the Lydian court to the Achaemenid chancellery, and made Sardis the anchor of Persian power in western Anatolia, later the western terminus of the royal road. Ancient writers diverge irreconcilably on the fate of Croesus: Bacchylides has him nearly burnt on a pyre, Herodotus has him spared by Apollo, and Ctesias gives him a governorship in Media. The destruction layer excavated at the site is the least contested part of the whole story.',
+      cause: "The Delphic oracle, as Herodotus gives it in Book 1, told Croesus that if he marched against the Persians he would destroy a great empire. The ambiguity is the classic trap: the empire destroyed was his own. Behind the riddle is a real diplomatic moment. He formed a coalition with Nabonidus of Babylon, while Egypt and Sparta promised troops they did not deliver in time. The offensive was an attempt to break Persian momentum in the Cappadocian uplands before a king fresh from the Median overthrow could choose the hour.",
+      what: "Disagreement begins at the first battlefield. One ancient line has the Lydian king beaten, the town burned to deny a base, then a further rout at Thymbra. Another leaves that opening clash inconclusive and stresses the surprise at the capital in 546, a brief siege of a ruler who thought he had a season to recruit. The Nabonidus Chronicle is read by some as a Persian march about 547 in which Cyrus killed the enemy king, took his goods, and planted a garrison. The verb can mean kill or only destroy as a military power, so the tablet cannot by itself prove a death.",
+      consequence: "Kevin Leloux keeps the chronicle as a Lydian campaign and concludes that Cyrus did execute his prisoner. Greek imagination, on that view, built the pyre from fires in the wooden lower town. Bacchylides has the king try to burn himself and then be seized. Herodotus has a sentence of death by fire, a rescue by Apollo, and a survivor who later accompanies Cambyses II into Egypt. Those endings cannot all be true. What stands is the political result: independence did not return, and the Mermnad house was finished. Cyrus even took up gold coinage, the conquered mint outliving the conquered throne.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Croesus', publisher: 'Wikipedia' },
-    { url: 'https://en.wikipedia.org/wiki/Sardis', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Croesus', publisher: 'Encyclopaedia Britannica' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Sardis', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Croesus",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Croesus",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "A wealthy ruler dreaded a rising neighbour and struck a loyal settlement.",
+    what: "The neighbour’s chief stormed the hill stronghold after a brief blockade.",
+    consequence: "The wealthy realm finished. Winners kept the stronghold as their base.",
+  },
 };
 
 export const ecbatana550: EraEvent = {
@@ -903,6 +1126,11 @@ export const ecbatana550: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Astyages', publisher: 'Encyclopaedia Britannica' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Ecbatana', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "A subject noble turned on the master his folk once served.",
+    what: "His soldiers switched sides and gave him up. The winner seized the hill city.",
+    consequence: "The old realm finished. Its soil and shining hoard went to fresh rulers.",
+  },
 };
 
 const sardis546Place: EraLine = {
@@ -915,7 +1143,12 @@ const sardis546Place: EraLine = {
   summary:
     'Sardis, the Lydian capital on the spur above the Hermus plain about fifty miles east of modern Izmir, stormed by Cyrus II of Persia after a short siege; the modern village at the mound is Sart.',
   waypoints: [{ name: 'Sardis', lat: 38.4884501, lng: 28.0401682 }],
-  sources: sardis546.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Croesus', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Sardis', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Croesus', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Sardis', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 const ecbatana550Place: EraLine = {
@@ -940,30 +1173,40 @@ export const megiddo609: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Egypt', 'Judah'],
   figures: [],
-  note: 'The year is shared, the month is not. Wikipedia dates the fight to 609 BC and gives June or July in its infobox; the other family gives Josiah’s death in 609 without a year in the sentence about the fight, and dates the Egyptian march itself to a Syrian campaign of 608 BC, so the card keeps the bare year and drops the month. The longer account also records a doubt about whether a pitched battle happened at all, and its other place names, Magdolos and Cadytis, come from Herodotus and appear in only that family, so nothing else is attached to the map. Both families agree on the two things that matter here: the Egyptians met Josiah’s force at Megiddo, and the king of Judah was killed there.',
+  note: "Josiah was killed at Megiddo by Necho II, who then made Jehoiakim his vassal. The battle tradition dates the fight to June or July 609 BC and sends Necho toward Carchemish to join fading Assyria against Babylon. The life of Josiah quotes 2 Kings 23:29, that Necho slew him at Megiddo when he saw him, and it does not put a year in that sentence. It dates the pharaoh’s Syrian campaign to 608 BCE. The verse’s wording is abrupt enough that a formal pitched battle is not certain. Figures for a silver and gold tribute are marked as needing a citation, so they are left out of the narrative.",
   mapNote: 'Megiddo, a town and small rise in the land of Judah, was the place where the Egyptian host of Necho II met the force of King Josiah in 609 BCE and the king was killed. No second town is named by both accounts as part of this fight.',
   levels: {
     primary: {
-      cause: 'In 609 BCE the Egyptian army of Pharaoh Necho II marched north through the land of Judah to join its Assyrian allies.',
-      what: 'King Josiah of Judah met that army at Megiddo. The Egyptians won the fight, and Josiah was killed there.',
-      consequence: 'Judah lost its king. Egypt took control of the land and soon set a new king on its throne.',
+      cause: "Pharaoh Necho II led Egypt north to help the hard-pressed Assyrians, and his road crossed land that Josiah, king of Judah, meant to deny him.",
+      what: "Josiah challenged the pharaoh at Megiddo. The Egyptians won, and Necho slew the king of Judah there.",
+      consequence: "Judah lost Josiah. Necho set Jehoiakim on the throne as his own vassal, and the little kingdom had to serve Egypt.",
     },
     secondary: {
-      cause: 'The Assyrian empire was coming apart. Babylon had sacked Nineveh, and what was left of Assyria needed help. Necho II of Egypt meant to give it, and the road north ran across territory held by Judah. One telling says he led his army toward Carchemish to join his Assyrian allies against the rising Babylonian power. A second telling says he landed a force in the north to aid the hard-pressed Assyrian armies. Josiah, king of Judah, would not let that host pass.',
-      what: 'The two forces met at Megiddo. One telling says the Judahite troops battled the Egyptians there, that the king died, and that his kingdom then became a vassal state of Egypt. The other telling says Josiah challenged the pharaoh to battle and leans on the old report that Necho slew him at Megiddo when he saw him. One account prints the month as well as the year for the fight, the other prints only the year for the death. No strength figure and no count of the fallen appear in both, so neither is given here.',
-      consequence: 'Judah lost its king and its freedom to act on its own. One telling says the land fell under the control and influence of the twenty-sixth dynasty, and that on his way home the pharaoh captured and deposed the man who had just succeeded Josiah. The other says Necho replaced the chosen successor with his own nominee and imposed a payment on Judah. Both make this defeat the end of independent judgment at Jerusalem for a generation.',
+      cause: "Assyria was failing and Babylon was rising, so Necho marched to keep Mesopotamia divided by saving the older empire. He brought his force onto the ground of the old northern kingdom of Israel. Josiah, hoping to bind Israel and Judah together under Babylon’s protection, chose to stand in the pharaoh’s way rather than let an Egyptian army pass.",
+      what: "The meeting was at Megiddo. The Hebrew verse, 2 Kings 23:29, says Necho slew him there when he saw him, a line so sudden that readers still ask whether a drawn battle was fought or whether the king was killed at the first encounter. The Egyptian side is recorded as victorious, and Josiah is marked among the dead. Judah’s chosen successor did not keep the crown.",
+      consequence: "Necho replaced that successor with Jehoiakim and laid tribute on the kingdom, turning Judah into an Egyptian vassal. The arrangement was brief in the wider war. Assyria was soon wiped out, Egypt drew back, and the king Necho had planted in Jerusalem had to bow to Babylon instead.",
     },
     university: {
-      cause: 'The clash belongs to the last years of Assyrian power in the Levant. A campaign narrative states that Necho II led his host to Carchemish in northern Syria in order to join the remnant of the Neo-Assyrian empire against the surging Neo-Babylonian one, that such a movement required passage through territory controlled by the Kingdom of Judah, and that the Judahite king refused that passage. A royal life frames the same advance more widely: after the death of Ashurbanipal Assyria fell into disorder, Egypt was weak as well, and Judah briefly enjoyed unusual independence. In that telling the pharaoh set out to keep Mesopotamia divided, landed a force on the territory of the northern kingdom of Israel, and found Josiah hoping to reunite Judah and Israel under Babylonian protection.',
-      what: 'The fighting itself is thinly attested. The campaign narrative records a battle at Megiddo, the death of the Judahite king, and the descent of his kingdom into vassalage, and its reconstruction of the field speaks of Judahites on high ground with bows, Egyptian chariot charges, archers aiming at the royal standard, and a rout once that standard withdrew. The royal life is briefer, says the king offered battle, and quotes the scriptural report of the killing at Megiddo rather than describing tactics. One page dates the engagement to June or July of 609 BC and calls the outcome an Egyptian victory; the other dates only the royal death, to 609. Casualty figures are absent from both, so none is repeated.',
-      consequence: 'The outcome reordered Judah. The campaign narrative says the land passed under the control and influence of Dynasty XXVI, and that returning from Syria and Mesopotamia the pharaoh captured and deposed Jehoahaz, the son who had just taken the throne, laid a heavy exaction in silver and gold on the population, and installed another son under a new name. The royal life records the same substitution of a nominee and the same tribute, then presses on: Assyria was soon eliminated, the Egyptians fell back, and that client ruler had to submit to Babylon. The length of Egyptian mastery is told differently, so it is not settled here. What stands in both is that Josiah’s reign ended at Megiddo and Judah passed into the Egyptian orbit.',
+      cause: "Egyptian intervention in the last Assyrian crisis was a policy of balance. If Babylon swallowed the whole of Mesopotamia, Egypt’s flank in the Levant would face one empire rather than two exhausted rivals. Necho’s northward march, remembered as help for the hard-pressed Assyrians and as a Syrian campaign, followed from that calculation. Judah’s interest ran the other way. Josiah’s reformers’ kingdom had room to imagine Israel and Judah reunited if Babylon, not Egypt, were patron of the highlands. Blocking the pharaoh at Megiddo was the military expression of that hope.",
+      what: "The killing is better attested than the shape of the combat. Second Kings 23:29 reports that Necho slew Josiah at Megiddo when he saw him. The words when he saw him have invited the reading that this was a death at a meeting, not a day-long engagement of formed lines. Against that, the tradition of the clash still calls it a battle, gives the victory to the Twenty-sixth Dynasty, and sets a dagger beside Josiah’s name. June or July 609 BCE is the date attached to the battle tradition. A life of the king dates the wider Syrian effort to 608 BCE and leaves the verse undated. Until those calendars are reconciled, the year is the fragile part of the story, and the place and the death are the firm part.",
+      consequence: "Succession shows who won, more clearly than any lost order of battle. Josiah’s own nominee was removed. Jehoiakim, Necho’s nominee, received the throne and a demand for tribute, the talents of silver and gold stated beside that appointment remaining too weakly cited to fix as quantities. Egyptian vassalage was real and short. Once Assyria disappeared and the pharaoh’s army left Syria, the king installed at Megiddo’s aftermath had to accept Babylonian supremacy. Josiah’s death thus opened a brief Egyptian decade in Judah and closed it in the same generation.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Megiddo_(609_BC)', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Josiah', publisher: 'Encyclopaedia Britannica' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Necho-II', publisher: 'Encyclopaedia Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(609_BC)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Josiah",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "A Nile ruler led fighters northward across a small kingdom. He hoped to help distant friends.",
+    what: "The local ruler blocked them on the road. Nile fighters triumphed, and he died.",
+    consequence: "The small kingdom lacked its ruler. Nile masters planted another upon the seat.",
+  },
 };
 
 const megiddo609Place: EraLine = {
@@ -975,7 +1218,11 @@ const megiddo609Place: EraLine = {
   mover: 'Egypt',
   summary: 'In 609 BC the Egyptian host of Necho II met and defeated the force of King Josiah of Judah at Megiddo, where the king was killed.',
   waypoints: [{ name: 'Megiddo', lat: 32.5786915, lng: 35.1806937 }],
-  sources: megiddo609.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Megiddo_(609_BC)', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Josiah', publisher: 'Encyclopaedia Britannica' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Necho-II', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 /**
@@ -993,32 +1240,40 @@ export const olympia776: EraEvent = {
   fronts: ['greece_and_aegean'],
   countries: ['Elis'],
   figures: [],
-  note: 'Both pages print 776 BCE and both name Coroebus of Elis as the first champion on the list. Wikipedia calls 776 the traditional date and prints the view that major games at the sanctuary arose around 700 BCE; Britannica calls any earlier start myth rather than evidence. The truce in both is the ekecheiria proclaimed from Elis, which granted safe passage rather than a general peace; the truce is carried here because the agreement proclaimed from Elis is the documented institution that made the meeting possible. Britannica alone calls Coroebus a cook. Wikipedia alone names the town of Pisa as a rival for the sanctuary and credits Pheidon of Argos with seizing the games in 668 BCE, so those details stay out of the reader text. The pin is the bare settlement node at Ancient Olympia, the town beside the sanctuary; the archaeological park polygon is not a settlement row and neither page prints coordinates. No lines are drawn: every account places the meeting at one fixed ground.',
+  note: "The traditional date 776 BC is shared, as are Olympia, Elis, Zeus, and the four-year Olympiad used as a chronological unit. Coroebus of Elis, called a cook and winner of the sprint, is the first name on the champion list. Earlier beginnings are treated as myth rather than evidence. The August–September window and the abolition about 394 AD by Theodosius I or his son belong to the long history of the festival. Cynisca, Ladas, and later victors illustrate the catalogue; they are not claims about the meeting of 776 BC. No sacred-truce clauses are set out in these passages.",
   mapNote: 'Ancient Olympia in Elis, in the northwestern Peloponnese, is the town beside the sanctuary where the festival ran every four years. Elis sent its truce runners out from here toward the cities beyond. No army route belongs to a season of meetings: every account places the contest on this single ground.',
   levels: {
-    primary:
-    {
-      cause: 'Greek city-states met at the sanctuary of Olympia in Elis to honour Zeus with contests, and the truce of the festival kept the roads open for travelers.',
-      what: 'In 776 BCE the record names one victor: Coroebus of Elis, who won the stade, a short straight sprint run at Olympia. One race, one name, the first on the list.',
-      consequence: 'Four years became a counting block. Greeks later dated treaties, wars, and histories by the Olympiad, so 776 BCE became the calendar anchor for Greek chronology.',
+    primary: {
+      cause: "Greek cities met at the sanctuary of Olympia in Elis to honour Zeus, and athletic contests were part of that worship.",
+      what: "The recorded series begins in 776 BC, when Coroebus of Elis won the short sprint called the stade.",
+      consequence: "The four-year gap between meetings, an Olympiad, became a block by which Greeks later dated their history.",
     },
-    secondary:
-    {
-      cause: 'Olympia lay in the territory of Elis, in the northwestern Peloponnese, and the Eleans ran the sanctuary festival held for Zeus. Rival towns fought over that sanctuary, so control of the games carried prestige. Before each festival, runners went out from Elis to announce the truce, which let athletes and pilgrims cross hostile territory safely and without armed interference. That proclaimed truce bound the participating city-states around the meeting.',
-      what: 'The recorded meeting of 776 BCE had a single contest: the stade, a straight sprint of about 192 meters along one length of the track. Coroebus of Elis, described by one source as a cook, is the first champion carried in the victor list. He is the earliest name there, the entry that opens the dating system. The truce closed the sacred ground to armies and suspended lawsuits and executions while the contests ran.',
-      consequence: 'The four-year interval became the Olympiad, and historians measured Greek time by it, naming whole eras after the victor of each opening race. More contests joined later, the diaulos, the long-distance race, wrestling, and chariot events, but the count always ran back to 776 BCE. The festival and its truce kept the road open between fighting cities, a shared season inside a divided Greece.',
+    secondary: {
+      cause: "These meetings were a religious festival before they were a sporting circuit. The city-state of Elis, in the northwestern Peloponnese, staged them at Olympia for Zeus, among the Panhellenic gatherings of the Greek world. Myth offered tales of a foundation far older than any written list. Historical reckoning sets those tales aside and starts from the catalogue of victors.",
+      what: "The catalogue opens in 776 BC with Coroebus of Elis, called a cook, winner of the sprint. Later writers identified a year by the stadion champion of its Olympiad, using formulae such as the third year of the eighteenth Olympiad, when Ladas of Argos won. The gathering itself fell every four years, between 6 August and 19 September.",
+      consequence: "That four-year interval became a chronological unit so familiar that late historians measured time by it. Celebration continued after Rome ruled Greece in the second century BC. The festival was abolished about 394 AD by Theodosius I or by his son, because the cult was pagan. Cynisca of Sparta shows another face of the rules: she did not run, yet she was listed as a victor as owner of a winning four-horse team.",
     },
-    university:
-    {
-      cause: 'The festival at the sanctuary of Olympia stood in the territory of Elis, which kept administrative control of the site, and the Games formed part of a religious observance for Zeus. The truce tradition is documented as procedure: three spondophoroi carried the announcement of the ekecheiria from Elis to the participating cities, forbidding armies from entering the sanctuary and halting legal proceedings during the festival. This truce granted safe passage to competitors and pilgrims rather than a general peace; one account records that it did not halt every war. The chronographic tradition fixes the opening of the reliable victor record at 776 BCE.',
-      what: 'The earliest entry in the victor list, on which Greek chronography depends, names Coroebus of Elis as winner of the stade at the first recorded Olympiad. The stade measured roughly 192 meters, a single length of the track, and it remained the only event listed for the first thirteen Olympiads. Later sources add that Elis and the neighbouring town of Pisa competed for control of the sanctuary, and that Pheidon of Argos briefly seized the games for Pisa in 668 BCE. The Games carried political weight throughout their history: city-states announced alliances at Olympia and treated the contests as standing argument between rivals.',
-      consequence: 'Because the Olympiad cycle was anchored to the stadion victor of 776 BCE, that year became the fixed point of Greek historical reckoning, and later writers dated archives, treaties, and wars by numbered Olympiads. The sanctuary programme expanded steadily: the diaulos in 724, the dolichos and pentathlon soon after, boxing and chariot racing in the seventh century. The truce, narrowly enforced, protected travelers and the sacred ground but did not restrain armies in the field, a limit visible in the fines imposed for attacks during the truce season. The record itself begins only with 776; archaeology of the sanctuary points to large-scale competition developing later, around 700 BCE, so the date marks the surviving chronology rather than a certain foundation.',
+    university: {
+      cause: "The date 776 BC is an entry in a victor catalogue, not the bottom of an excavation trench. Claims of a much earlier Olympics are filed as myth rather than evidence, although Greek tradition itself supplied a mythic origin for the sanctuary games. Administration belonged to Elis, in the northwestern Peloponnese, and the divine honourand was Zeus. As with nearly all Greek athletic meetings, competition was intrinsic to a religious festival, not an attachment to one. The season occupied late summer, every fourth year, between the sixth of August and the nineteenth of September. Naming years from the stadion winner shows how far the meeting entered public chronography.",
+      what: "Coroebus, a cook from Elis, stands first, for the sprint of 776 BC. The catalogue’s later method is visible in set phrases that locate a year inside a numbered Olympiad by the man who took the stade, Ladas of Argos being the stock illustration. Other famous lines display the range of events across centuries rather than the contents of the first gathering: Cynisca of Sparta, first woman entered, as proprietor of a tethrippon; Pheidolas of Corinth and the mare Aura, victorious in 512 BC after throwing her rider at the start; the horse Pherenikos in the 470s BC; the emperor Tiberius steering a four-horse chariot; Nero with a ten-horse team; Herodorus of Megara, ten times trumpet champion; and Varastades, an Armenian prince, boxing victor of the 291st Olympiad in the fourth century AD.",
+      consequence: "Roman government from the second century BC did not extinguish the festival, which is why an emperor could drive a team there centuries afterward. Suppression came about 394 AD, when Theodosius I or his son closed the games over their pagan associations. By then the Olympiad was a historian’s measuring rod. Imitation meetings under the same name, planted in other Greek cities, show that the Elean original had become the pattern. What the first recorded gathering contained beyond a sprint, a sanctuary, and a god is thinner than the later roll of champions. The secure statement is the year, the place, the cult, and the four-year rhythm.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Ancient_Olympic_Games', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/sports/ancient-Olympic-Games', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Ancient_Olympic_Games",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/sports/ancient-Olympic-Games",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "People from many towns gathered at a holy place. A special pause let visitors travel safely.",
+    what: "The oldest winner written down was a local sprinter. Only his dash heads the roll.",
+    consequence: "Every fourth summer turned into a clock. Writers afterwards numbered seasons by those meetings.",
+  },
 };
 
 export const pheidonOlympia668: EraEvent = {
@@ -1063,6 +1318,11 @@ export const pheidonOlympia668: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Pheidon_of_Argos', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Pheidon', publisher: 'Encyclopaedia Britannica' },
   ],
+  story: {
+    cause: "One bold ruler swelled in power. He spread through nearby hills as a rival people climbed too.",
+    what: "He crossed the southern peninsula and grabbed the festival. He stripped local hosts of control.",
+    consequence: "He fixed matching sizes for trade goods. Neighbours afterwards named those sizes for him.",
+  },
 };
 
 export const pheidon: EraFigure = {
@@ -1093,7 +1353,10 @@ export const olympia776Place: EraLine = {
   mover: 'Elis',
   summary: 'In 776 BCE the record names one victor: Coroebus of Elis, who won the stade, a short straight sprint run at Olympia. One race, one name, the first on the list. Four years became a counting block. Greeks later dated treaties, wars, and histories by the Olympiad, so 776 BCE became the calendar anchor for Greek chronology.',
   waypoints: [{ name: 'Olympia', lat: 37.6441431, lng: 21.6252677 }],
-  sources: olympia776.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ancient_Olympic_Games', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/sports/ancient-Olympic-Games', publisher: 'Britannica' },
+  ],
 };
 
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
@@ -1147,7 +1410,13 @@ const qarqar853Place: EraLine = {
     { name: 'Aleppo', lat: 36.19924, lng: 37.1637253 },
     { name: 'Qarqar', lat: 35.742082, lng: 36.3308454 },
   ],
-  sources: qarqar853.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Qarqar', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260925030940/https://www.livius.org/articles/battle/qarqar-853-bce/',
+      publisher: 'Livius',
+    },
+  ],
 };
 
 const carchemish605Place: EraLine = {
@@ -1160,7 +1429,17 @@ const carchemish605Place: EraLine = {
   summary:
     'Carchemish, where the Babylonians under Nebuchadnezzar II broke the last Assyrian field army in 605 BC, was a crossing city on the Euphrates, near the modern town of Jarābulus on the border of Syria and Turkey.',
   waypoints: [{ name: 'Carchemish', lat: 36.8297, lng: 38.015 }],
-  sources: carchemish605.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Carchemish', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20251213225437/https://www.britannica.com/biography/Necho-II',
+      publisher: 'Britannica',
+    },
+    {
+      url: 'https://web.archive.org/web/20261026114026/https://www.britannica.com/place/Carchemish',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 /**

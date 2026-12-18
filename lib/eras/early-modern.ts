@@ -471,28 +471,39 @@ const armada: EraEvent = {
   fronts: ['british_isles'],
   countries: ['Spain', 'England'],
   figures: ['philip_ii', 'elizabeth_i', 'medina_sidonia'],
-  note: 'One account prints the fleet as 130 ships. The other account does not print that total.',
+  note: "History.com gives 130 sail and about 15,000 dead, mostly from disease and weather. Casado Soto, Mattingly, Gracia Rivas, Lewis, and Hanson are cited for about 44 ships lost and 11,000–20,000 dead. The shared core is 1588, the fireships, and the fight off Gravelines.",
   levels: {
-  'primary': {
-    'cause': 'Philip II of Spain prepared a fleet to invade England and to remove Elizabeth I from the throne.',
-    'what': 'In May 1588 the Spanish Armada sailed from Lisbon against England, commanded by the Duke of Medina Sidonia.',
-    'consequence': 'The invasion failed. Storms damaged the fleet, and England was not conquered.'
+    primary: {
+      cause: "Philip II of Spain sent a great fleet in 1588 to invade England and unseat Elizabeth I.",
+      what: "English ships scattered the Armada with fireships and fought it off Gravelines, and storms then mauled the retiring squadrons.",
+      consequence: "The invasion failed. England remained unconquered and gained fame as a major sea power.",
+    },
+    secondary: {
+      cause: "The Duke of Medina Sidonia led the enterprise up the Channel toward a meeting with troops in the Spanish Netherlands. Dutch crews had lifted the sea marks off the Flanders shoals, so the coast itself became a hazard.",
+      what: "Before dawn on 8 August fireships broke the anchored formation. Medina Sidonia tried to regroup and would not sail farther east than Gravelines for fear of grounding. The gunnery fight that followed damaged hulls, but disease and foul weather killed far more men than cannon during the long return.",
+      consequence: "By autumn the survivors were home, short of dozens of vessels. England had escaped conquest. Heavy shipboard guns had shown their worth, and a new kind of fleet action had begun to replace boarding as the decisive method.",
+    },
+    university: {
+      cause: "The operation belonged to the Anglo-Spanish War and to the Eighty Years’ War. Madrid needed command of the Channel long enough for an army in Flanders to cross. Command of the fleet rested with Medina Sidonia, with Juan de Recalde among his senior captains, while Charles Howard, Francis Drake, and John Hawkins led the English ships and Justinus van Nassau the Dutch flyboats. Logistics, pilotage, and the political timetable of the Army of Flanders mattered as much as courage.",
+      what: "Published loss tables do not match. One widely read account speaks of a fleet of one hundred and thirty sail, of which as many as sixty never returned, and of some fifteen thousand deaths. Research cited from José Luis Casado Soto and Garrett Mattingly puts ships lost nearer forty-four, ten of them scuttled, while Manuel Gracia Rivas, Michael Lewis, and Neil Hanson spread the dead between about eleven and twenty thousand. Almost every serious count agrees that sickness and Atlantic weather, not the Channel broadsides alone, did most of the killing. At Gravelines the English lost no ship. Spanish galleons were taken earlier in the Channel, and several more were sunk or captured in the final fight.",
+      consequence: "The strategic result is clearer than the arithmetic. No invasion army landed, and England’s reputation as a naval power was made in a week of running fights. Some writers treat the campaign as proof that heavy cannon had superseded the old grappling tactics. Others stress that Spain could still put fleets to sea in later years, so 1588 was a failed descent rather than the end of Spanish sea power. The Dutch share in the victory, often omitted from patriotic English tellings, sits in the removal of the Flanders sea marks and in the blockading squadron off the coast.",
+    },
   },
-  'secondary': {
-    'cause': 'Years of hostility lay behind the voyage. Philip II of Spain assembled a fleet to invade England, to take Elizabeth I off the throne, and to restore the Roman Catholic faith. He gave command to the Duke of Medina Sidonia. One account spells that title with a hyphen and prints 130 ships. The other spells Medina Sidonia and adds the personal name Alonso de Guzmán. The cause both support is Philip’s invasion fleet, under that duke, aimed at Elizabeth’s England.',
-    'what': 'The fleet sailed from Lisbon in May 1588. It is the Spanish Armada, and one account also calls the voyage the Enterprise of England. Medina Sidonia commanded it. Storms damaged vessels, on the outward voyage in one telling and on the return around Scotland and Ireland in the other. A fireship attack and a fight off Gravelines are told in detail on one side only. The course both record is the May sailing from Lisbon and a fleet that did not land Philip’s army in England.',
-    'consequence': 'The Armada was defeated, and the planned invasion of England failed. Elizabeth I was not removed, and the Catholic restoration the voyage was meant to bring did not happen. Storms accounted for lost ships in both accounts, though they do not put the worst of the weather on the same stretch of the route. One account prints a loss of at least a third of the ships. The other does not print that fraction. The result they share is the failure of the 1588 invasion and a fleet beaten and storm-damaged, under Medina Sidonia’s command.'
-  },
-  'university': {
-    'cause': 'The Armada is Philip II’s invasion fleet of 1588, sent against the England of Elizabeth I. Both narratives give him a religious and political aim: to remove the queen and to restore Roman Catholicism. Command of the ships was given to the Duke of Medina Sidonia, an aristocrat in one narrative’s wording, and the officer who sailed from Lisbon in the other. One narrative adds Alonso de Guzmán as his personal name and orders to meet the Duke of Parma. The other hyphenates the title and states a total of 130 ships. The name-form and the total are not common figures. The cause both narratives support is Philip’s decision to invade, the fleet of May 1588, and Medina Sidonia in command.',
-    'what': 'Both narratives send the fleet out of Lisbon in May 1588. The battle narrative says late May, and calls the effort the Enterprise of England as well as the Armada. The other says the ships set sail that May under Medina Sidonia. English seamen then prevented the invasion. Weather intervened. One narrative describes storms in the Bay of Biscay that turned galleys back, and later Atlantic storms that sank more ships. The other describes a battering on the return past Scotland and the Irish coast. Fireships at Calais and the fight called Gravelines are set out fully in a single narrative. The voyage they both describe is the May departure from Lisbon, Medina Sidonia’s command, English resistance, and damage from storms.',
-    'consequence': 'The invasion failed. Philip did not take Elizabeth’s throne, and the Catholic restoration did not follow that voyage. Both narratives call the outcome a defeat and both charge storms with the loss of ships, without agreeing which coast saw the worst of them. A printed fraction of ships lost, a speech at Tilbury, and a surge of national pride are each in one narrative. They are not required for the result. The consequence both support is the defeat of the Armada of 1588, the failure of the invasion, and a storm-battered fleet that did not deliver Spain’s army onto English soil.'
-  }
-},
   sources: [
-    { url: 'https://www.history.com/articles/spanish-armada', publisher: 'History.com' },
-    { url: 'https://en.wikipedia.org/wiki/Spanish_Armada', publisher: 'Wikipedia' },
+    {
+      url: "https://www.history.com/articles/spanish-armada",
+      publisher: "History.com",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Spanish_Armada",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "A distant king fitted out many ships to seize another queen’s land.",
+    what: "The great line of ships left harbour heading for the island realm.",
+    consequence: "Wild weather broke the ships. The island realm stayed unconquered.",
+  },
 };
 
 const naseby: EraEvent = {
@@ -505,26 +516,38 @@ const naseby: EraEvent = {
   countries: ['England'],
   figures: ['thomas_fairfax', 'charles_i', 'prince_rupert', 'oliver_cromwell'],
   levels: {
-  'primary': {
-    'cause': 'In the English Civil War, King Charles I’s royalists faced Parliament’s New Model Army under Sir Thomas Fairfax.',
-    'what': 'On 14 June 1645 Fairfax’s army destroyed the royalist army at Naseby in Northamptonshire.',
-    'consequence': 'The royalist army was destroyed, and Parliament’s New Model Army held the field.'
+    primary: {
+      cause: "In the First English Civil War, King Charles I brought his royalist army against Parliament’s New Model Army, which Sir Thomas Fairfax commanded.",
+      what: "On 14 June 1645, near Naseby in Northamptonshire, Fairfax’s soldiers destroyed the king’s field army. Oliver Cromwell led the parliamentary horse.",
+      consequence: "The royalist army ceased to be a fighting force. Parliament’s new soldiers held the ground, and the king could not replace what he lost that day.",
+    },
+    secondary: {
+      cause: "Fairfax had been set to mask Oxford while the king moved elsewhere. The sack of Leicester on 30 May 1645 reversed that plan, and Parliament ordered the blockade lifted. The New Model marched north on 5 June, and its council of war chose to offer battle. Prince Rupert summoned Lord Goring’s cavalry to Market Harborough. Goring stayed in the west, so the royal camp stood short of the horsemen it had expected.",
+      what: "A retreat under Cromwell’s squadrons looked too costly, and Rupert wheeled his line onto ground that suited cavalry, between the Clipston track and the Sulby Hedges. He and Prince Maurice held the right. Lord Astley and Marmaduke Langdale stood with the king, who was present though Rupert directed the troops. Henry Ireton and Philip Skippon took their posts on the other side. The royal foot and horse broke on a front of about a mile and a half.",
+      consequence: "Leicester’s captors no longer formed a body capable of threatening the Midlands. The victors could turn back upon remaining royal strongholds. Fighting in the west and at isolated houses went on, yet the choice to quit Oxford and seek battle had removed the only large royal field force.",
+    },
+    university: {
+      cause: "This morning sits at the junction of a new institutional army and an older household-at-war. Parliament’s recently formed force was an instrument with its own pay, command and political backing, not a magnate’s following renamed. Its council, encouraged after Leicester fell, accepted battle rather than another season spent only on sieges. The missing western cavalry, withheld by Goring, is the operational flaw in the royal concentration. Strategic histories therefore treat the day as the moment a king who could still sack a county town discovered he could not both raid and assemble a full mounted arm.",
+      what: "Deployment followed the ground, the royal front running from a village track to a hedge-line, with the cavalry prince and his brother on the right, a wing put somewhere between two and three thousand horse. Surviving counts cannot be forced into one total. Royal horse are given at about four thousand, royal foot at either three thousand three hundred or five thousand, parliamentary horse at six or seven thousand and foot at seven or nine thousand, with or without six hundred and seventy-six dragoons. A casualty list close to the pay records speaks of about two hundred killed and five hundred and thirty-five wounded among the victors, against about one thousand killed or wounded and four thousand five hundred captured. The shape of the defeat is firmer than any single tally.",
+      consequence: "Once the royal field force was scattered, Charles no longer possessed a main body with which to reverse Parliament’s grip on southern and midland England. The war did not finish in that county. Regional armies, Scottish interventions and fortress leaguers still required later campaigns. What ended was the symmetry of two hosts manoeuvring for a single decision. Subsequent royal efforts were composite, local and short of the mounted mass the prince had wanted when he summoned the western horse. Survival of a coherent paid instrument, rather than any one charge, is the political inheritance later regimes received.",
+    },
   },
-  'secondary': {
-    'cause': 'The English Civil War set Charles I’s royalists against Parliament. Sir Thomas Fairfax commanded the New Model Army. Prince Rupert commanded on the royalist side, the king being present in one account and named with Rupert over the army in the other. In the same campaign Fairfax had been sent to Oxford, the royalist capital, and on 5 June he marched north from that siege to seek battle. One account spells the date 5th June. The cause both support is that march from Oxford and the meeting of Fairfax’s army with the king’s.',
-    'what': 'The battle was fought at Naseby in Northamptonshire on 14 June 1645. Fairfax’s New Model Army destroyed the royalist army. Rupert was among the royalist commanders, and Charles I’s cause was the one defeated. One account says the fight lasted several hours and that thousands of royalist infantry were captured. The other says the main body of royalist foot was destroyed on the field and is cautious about casualty figures. The hours and the counts are not shared. The course both record is the destruction of the royalist army at Naseby that day.',
-    'consequence': 'Parliament’s army won, and the royalist field army was destroyed. One account says the defeat ended any real hope of a royalist victory, though the king did not surrender at once. The other calls the battle the decisive defeat and destruction of Charles I’s army. A later surrender, and a parade of prisoners in London, are told in a single account. The result they share is the destruction of the royalist army at Naseby on 14 June 1645 and the victory of Fairfax’s New Model Army.'
-  },
-  'university': {
-    'cause': 'Naseby is a battle of the English Civil War. Charles I stood for the royalist interest. Sir Thomas Fairfax led Parliament’s New Model Army, and Prince Rupert is named with the royalist command. Before the battle Fairfax had laid siege to Oxford. On 5 June he left that siege and marched north to fight. One narrative says Parliament ordered him to abandon the siege after the royalists stormed Leicester. The other says the threat to Oxford had already pulled the king’s attention, and that Fairfax then marched north on 5 June. Leicester and the council of war are not in both. The cause they share is Fairfax’s northward march from Oxford on 5 June 1645, against the royalist army of Charles and Rupert.',
-    'what': 'Both narratives date the battle 14 June 1645 and place it at Naseby in Northamptonshire. The New Model Army destroyed the royalist army. Fairfax commanded the Parliamentary side. Rupert commanded royalists, whether as the general in the king’s presence or as the prince under whom, with Charles, that army stood. One narrative adds Cromwell as joint commander and a large capture of infantry. The other calls Cromwell Fairfax’s deputy and declines a firm casualty total. Those differences stay outside the account of the day. The action both describe is the destruction of the royalist army at Naseby.',
-    'consequence': 'The royalist army ceased to be a field force, and Parliament’s New Model Army won the battle. One narrative reads the defeat as the end of realistic royalist hope, short of the king’s final surrender. The other calls it decisive destruction. Prisoners marched through London, and the day the king at last gave himself up, appear in one narrative only. They are not the result required here. The consequence both narratives support is the victory of Fairfax’s army and the destruction of Charles I’s royalist army at Naseby on 14 June 1645.'
-  }
-},
   sources: [
-    { url: 'https://www.britishbattles.com/english-civil-war/battle-of-naseby/', publisher: 'British Battles' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Naseby', publisher: 'Wikipedia' },
+    {
+      url: "https://www.britishbattles.com/english-civil-war/battle-of-naseby/",
+      publisher: "British Battles",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Naseby",
+      publisher: "Wikipedia",
+    },
   ],
+  note: "British Battles and the Wikipedia article both place the destruction of Charles I’s field army near Naseby in Northamptonshire on 14 June 1645, under Sir Thomas Fairfax, with Oliver Cromwell leading parliamentary cavalry and Prince Rupert directing the royalists in the king’s presence. The same British Battles narrative once calls the parliamentary general Sir Robert Fairfax when describing the mask of Oxford. Strength tables disagree, and casualty figures appear in the Wikipedia table only, including a wounded return tied to a National Archives muster, SP 28/173.",
+  story: {
+    cause: "The crowned ruler’s followers met a fresh troop raised by lawmakers.",
+    what: "On a summer day the fresh troop smashed the crowned ruler’s followers.",
+    consequence: "The crowned ruler’s followers were wiped out. The fresh troop kept the ground.",
+  },
 };
 
 const blenheim: EraEvent = {
@@ -536,30 +559,40 @@ const blenheim: EraEvent = {
   fronts: ['german_lands'],
   countries: ['England', 'France'],
   figures: ['duke_of_marlborough', 'louis_xiv', 'prince_eugene'],
-  note: 'One account dates the battle 13 August 1704. Another dates it 2 August 1704. A third prints 13 August and, beside it, O.S. 2 August 1704. Wikipedia and the National Army Museum place the army at Donauwörth in July and the fight at Blenheim in August. British Battles has the crossing at Donauworth on 31 July and the battle on 2 August. Wikipedia calls the village Blindheim and says the English name Blenheim is derived from it.',
+  note: "The National Army Museum dates Blenheim to 13 August 1704; British Battles dates it to 2 August 1704. The eleven days are the Old Style and New Style gap, which this pair of pages does not spell out. Both give allied losses as 12,000 killed and wounded and record Tallard’s capture. The museum adds at least 20,000 Franco-Bavarian casualties and 14,000 prisoners, the occupation of Munich, Augsburg, Ingolstadt and Ulm, and the Treaty of Ilbersheim in November 1704. British Battles counts French and Bavarian loss at 40,000 killed, wounded and captured, including 11,000 prisoners, and British loss at 200 officers and 2,000 soldiers.",
   mapNote: 'In July 1704 Marlborough’s army moved on from Donauwörth, and in August it defeated the French at Blenheim.',
   levels: {
     primary: {
-      cause: 'The Duke of Marlborough led an allied army against a French army of Louis XIV.',
-      what: 'In August 1704 the Duke of Marlborough’s army defeated the French at Blenheim.',
-      consequence: 'The French army lost the battle, and Marlborough’s force held the field.',
+      cause: "During the War of the Spanish Succession, the Duke of Marlborough and Prince Eugene led an allied army against French and Bavarian forces of Louis XIV.",
+      what: "In August 1704 they defeated that army at Blenheim on the Danube. Marshal Tallard was taken prisoner.",
+      consequence: "About twelve thousand allied soldiers were killed or wounded. The Franco-Bavarian force was shattered, and the belief that French armies could not be beaten was broken.",
     },
     secondary: {
-      cause: 'During the War of the Spanish Succession, the Duke of Marlborough marched an allied army against the French army of Louis XIV.',
-      what: 'In August 1704 that allied army defeated the French at Blenheim. The day is printed as 13 August and as 2 August, so the month is the date given here.',
-      consequence: 'The French defeat broke the run of French success in that war, in the words of the accounts, and Marlborough’s army won the field.',
+      cause: "Charles II of Spain had left his crown, and with it the Netherlands, Italy and the Americas, to Philip of Anjou, grandson of the French king. A union of the two monarchies alarmed the maritime powers. England, the Dutch Republic and Prussia backed the Habsburg claimant, Archduke Charles. Louis had also recognised the son of the deposed James II as England’s rightful king and had cut at Spanish trade. In 1704 a hostile army in southern Germany threatened Vienna, so the captain-general carried English, Dutch and Austrian contingents to the Danube to join his imperial partner.",
+      what: "The assault broke the opposing line and overran the camp. The French marshal went into captivity in England, with guns, colours and standards among the trophies. Killed and wounded on the winning side reached about twelve thousand, among them some two hundred British officers and about two thousand British soldiers. Enemy loss was far heavier, though the surviving totals do not agree with one another. A reputation for invincibility, carried through a generation of Louis’s wars, ended on that ground.",
+      consequence: "This was the first great success of the Grand Alliance in the field. The design in southern Germany failed, and the winning general went home a national hero. Regiments from the British Isles gained a name for courage and discipline that the service still claimed in later wars. The partnership proved here became the instrument the coalition used for the rest of the conflict.",
     },
     university: {
-      cause: 'Marlborough commanded the allies. The enemy army is French, and in one account Franco-Bavarian, under the wider war of Louis XIV, the War of the Spanish Succession.',
-      what: 'The year and month are August 1704. One account says 13 August 1704. Another says 2 August 1704. A third prints both and marks 2 August as O.S., the old-style day.',
-      consequence: 'The military result does not depend on which day-name is used. The French army was defeated at Blenheim, and the allied force under Marlborough won.',
+      cause: "The Danube campaign was coalition warfare of an unusually personal kind. Two commanders, one England’s captain-general and the other a Habsburg prince, combined English, Dutch, Austrian and German contingents against French and Bavarian regiments under Tallard, Marsin and the elector. Leaving the Low Countries while the imperial capital was in danger was a strategic bet. The numbered day sits on two calendars at once. England still kept Old Style, eleven days behind the continental New Style, so the same afternoon is 2 August in the English almanac and 13 August abroad. August 1704 is the month those calendars share.",
+      what: "The fight was the breaking of a line that had been thought steady. Killed and wounded among the allies stand at about twelve thousand, British loss inside that total being given as two hundred officers and two thousand soldiers. Estimates for the losing side run from at least twenty thousand casualties and fourteen thousand prisoners up to forty thousand killed, wounded and captured, including eleven thousand prisoners and two generals. Trophy claims run from sixty guns and three hundred colours to a larger haul of one hundred and twenty-nine colours and one hundred and seventy-one cavalry standards. The defeat was catastrophic for the army Louis had placed on the Danube. The returns are not yet a single figure.",
+      consequence: "The strategic sequel saved Vienna, took Bavaria out of active war by the Treaty of Ilbersheim in November 1704, and let allied garrisons occupy Munich, Augsburg, Ingolstadt and Ulm. The coalition, preserved by that result, could plan a struggle carried into France rather than a struggle fought only to keep the emperor afloat. The winning general’s standing at home was fixed, and a reputation for battlefield discipline acquired a founding story. The myth of French invincibility, more useful to Louis diplomatically than many fortresses, did not survive contact with this partnership. Later operations in the Low Countries rested on a confidence that the Danube afternoon created.",
     },
   },
   sources: [
-    { url: 'https://www.nam.ac.uk/explore/battle-blenheim', publisher: 'National Army Museum' },
-    { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-blenheim/', publisher: 'British Battles' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Blenheim', publisher: 'Wikipedia' },
+    {
+      url: "https://www.nam.ac.uk/explore/battle-blenheim",
+      publisher: "National Army Museum",
+    },
+    {
+      url: "https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-blenheim/",
+      publisher: "British Battles",
+    },
   ],
+  story: {
+    cause: "A noble general brought friendly troops to meet a king’s huge host.",
+    what: "One summer the friendly troops beat that host in open country.",
+    consequence: "The king’s host failed there. The friendly troops stayed on the ground.",
+  },
 };
 
 const culloden: EraEvent = {
@@ -572,27 +605,38 @@ const culloden: EraEvent = {
   countries: ['Britain', 'Jacobites'],
   figures: ['charles_edward_stuart', 'duke_of_cumberland'],
   levels: {
-  'primary': {
-    'cause': 'Prince Charles Edward Stuart led a Jacobite army against the Duke of Cumberland’s British force in the rising of 1745.',
-    'what': 'On 16 April 1746 Cumberland defeated that Jacobite army at Culloden, near Inverness.',
-    'consequence': 'The Jacobite army was beaten, and the rising met its defeat at Culloden.'
+    primary: {
+      cause: "Prince Charles Edward Stuart had called the Highlands out for the Stuart claim against George II. In spring 1746 his host and the Duke of Cumberland’s royal troops closed near Inverness.",
+      what: "On 16 April 1746, near Inverness, Cumberland’s royal army defeated Charles’s Jacobites at Culloden. The government line held, and the rising’s field force was broken.",
+      consequence: "Charles’s men ceased to be an army. The 1745 rising failed on that moor, and the Stuart bid for the crown did not revive.",
+    },
+    secondary: {
+      cause: "Unable to seize Stirling Castle from General Blakeney, Charles fell back on Inverness, took Fort George and Fort Augustus, and harried remaining government posts. Cumberland used the pause at Aberdeen to refit, resolved that Prestonpans and Falkirk would not be repeated. As the king’s second son he could demand stores that Cope and Hawley had never secured. The fleet fed the camp, and Colonel Belford brought up a powerful artillery train.",
+      what: "Lord George Murray shared the Jacobite direction. The armies met south-east of Inverness, a few miles from Nairn, on 16 April 1746 by the calendar Britain still used. Royal guns and drilled battalions broke the Highland charge. A private later remembered that hardly a bayonet in his regiment was clean or straight. The king’s troops won outright.",
+      consequence: "Jacobite dead far outnumbered royal losses, and almost none of Charles’s hurt men were carried away as wounded. Staff officers showed captured papers that seemed to forbid quarter. Whether those orders were genuine is still disputed, yet the pursuit was merciless. Clan power as a way of raising war in the glens began to come apart.",
+    },
+    university: {
+      cause: "The dynastic frame was set in 1688, when Parliament and a Protestant political nation removed the Catholic James II, and again in 1714, when Anne died childless and the crown passed to Hanoverian cousins. Charles Edward’s landing reopened that settlement by force. By April 1746 the military question was narrower: a Highland army living off a retreating campaign, and a royal duke whose birth gave him leverage over the Ordnance, the navy and the Treasury that earlier beaten generals never possessed. Supply, not romance, explains why the government host arrived fed and gunned.",
+      what: "Open moor south-east of the Highland capital punished a rush that had scattered less steady foot in two earlier fights. Cannon tore the approach before the lines met, and the bayonet finished the contact. What shocks later readers is the imbalance between killed and merely hurt on the Jacobite side, which looks closer to a killing of the fallen than to an ordinary exchange. Papers flourished by the duke’s circle, read as a ban on prisoners, may be forgeries or genuine. The date needs equal care. Britain had not yet dropped eleven days from the calendar, so the fight is 16 April 1746 old style and 27 April new style.",
+      consequence: "Militarily the rising was finished. Politically, the moor closed a Stuart challenge that had lasted nearly sixty years, from James II’s removal to a Hanoverian king’s son facing a Highland charge. Socially, the day is often taken as the start of the end of the clan order as a private military system, though statutes against arms and heritable jurisdiction did the slower work. The victory also taught a hard administrative lesson. A prince could extract equipment from rival departments of state when professional commanders of the earlier defeats could not. That fact sits underneath the legend of a merciless pursuit.",
+    },
   },
-  'secondary': {
-    'cause': 'Charles Edward Stuart was trying to recover the throne for his family. His Jacobite army won ground in Scotland, invaded England, and marched as far south as Derby before it turned back. The Duke of Cumberland then led the British army against that rising. One account says the highland army failed to gather English support at Derby. The other says the invasion was forced to turn back there. The cause both support is the Jacobite advance to Derby and Cumberland’s pursuit of the rising that followed.',
-    'what': 'On 16 April 1746 the armies met at Culloden, five miles east of Inverness. The fighting lasted less than an hour. Cumberland’s force defeated the Jacobite army of Charles Edward Stuart. One account adds that the highland army was poorly supplied. The other calls the defeat overwhelming and bloody. Supply and that wording are not in both. The course both record is Cumberland’s brief defeat of the Jacobites at Culloden that day.',
-    'consequence': 'Culloden ended the military bid of the Jacobite rising. Cumberland’s army beat Charles Edward Stuart’s men near Inverness. One account calls the field the last battle fought on British soil and the beginning of the end for the clan system. The other does not carry those later judgements. The result they share is the Jacobite defeat at Culloden on 16 April 1746.'
-  },
-  'university': {
-    'cause': 'The Jacobite rising put Prince Charles Edward Stuart’s army against a British army under the Duke of Cumberland. The rising carried the Jacobites through Scotland and into England. Both narratives say that invasion reached Derby, and that it then turned back. One says English support failed to appear. The other says the army was forced to retire from that southern point. Cumberland afterwards took the royal command in Scotland. A November entry into England, and a government defeat at Prestonpans, are not required for the cause. The cause they share is the Jacobite march to Derby, the retreat, and Cumberland’s army sent to finish the rising.',
-    'what': 'April the sixteenth, 1746, is the date both pages give for the clash. They set the ground five miles east of a Highland town, and they keep the combat under an hour. The royal duke’s soldiers beat the prince’s followers. One page calls that loss overwhelming and bloody. The museum page adds low spirits and thin rations on the moor. Spirits and rations are not repeated beside them. Head-counts disagree and are dropped. What remains is a brief beating of the Jacobite host on Culloden Moor.',
-    'consequence': 'The rising’s military effort ended in defeat at Culloden. Cumberland’s army held the field, and the attempt to restore the Stuart claim failed there. One narrative goes on to call the moor the last battle on British soil and a turning point for the clans. The other stops at the defeat. Those sequels are not common property. The consequence both support is the Jacobite defeat at Culloden, near Inverness, on 16 April 1746.'
-  }
-},
   sources: [
-    { url: 'https://www.nam.ac.uk/explore/battle-culloden', publisher: 'National Army Museum' },
-    { url: 'https://www.britishbattles.com/jacobite-rebellion/battle-of-culloden/', publisher: 'British Battles' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Culloden', publisher: 'Wikipedia' },
+    {
+      url: "https://www.nam.ac.uk/explore/battle-culloden",
+      publisher: "National Army Museum",
+    },
+    {
+      url: "https://www.britishbattles.com/jacobite-rebellion/battle-of-culloden/",
+      publisher: "British Battles",
+    },
   ],
+  note: "The National Army Museum dates Culloden 16 April 1746 near Inverness, counts 1,000 to 1,500 of Charles Edward’s men killed and few wounded, against 50 dead and 259 wounded on Cumberland’s side, and treats captured orders against taking prisoners as disputed. British Battles gives 16 April 1746 old style, or 27 April new style, places the field south-east of Inverness and south-west of Nairn, names Lord George Murray opposite Cumberland, and estimates about 7,000 Jacobites against 8,000 royal troops.",
+  story: {
+    cause: "An heir’s followers stood up to a royal commander’s soldiers.",
+    what: "One spring day the royal commander crushed those followers on open ground.",
+    consequence: "Those followers were crushed. Their attempt to change rulers ended on that ground.",
+  },
 };
 
 const naseby1645Place: EraLine = {
@@ -608,7 +652,10 @@ const naseby1645Place: EraLine = {
     { name: 'Oxford', lat: 51.7520131, lng: -1.2578499 },
     { name: 'Naseby', lat: 52.3965517, lng: -0.9888121 },
   ],
-  sources: naseby.sources,
+  sources: [
+    { url: 'https://www.britishbattles.com/english-civil-war/battle-of-naseby/', publisher: 'British Battles' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Naseby', publisher: 'Wikipedia' },
+  ],
 };
 
 const blenheim1704Place: EraLine = {
@@ -624,7 +671,11 @@ const blenheim1704Place: EraLine = {
     { name: 'Donauwörth', lat: 48.7180364, lng: 10.7807299 },
     { name: 'Blenheim', lat: 48.631766, lng: 10.6185962 },
   ],
-  sources: blenheim.sources,
+  sources: [
+    { url: 'https://www.nam.ac.uk/explore/battle-blenheim', publisher: 'National Army Museum' },
+    { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-blenheim/', publisher: 'British Battles' },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Blenheim', publisher: 'Wikipedia' },
+  ],
 };
 
 const plassey1757Place: EraLine = {

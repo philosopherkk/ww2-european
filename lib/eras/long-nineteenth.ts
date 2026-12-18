@@ -442,6 +442,7 @@ import type {
   EraFigure,
   EraFront,
   EraKind,
+  EraLevelText,
   EraLine,
   EraLink,
   EraPrecision,
@@ -530,7 +531,7 @@ function uniqueSources(sources: { url: string; publisher: string }[]): EraSource
   return out;
 }
 
-function toEvent(item: (typeof batchFile.items)[number]): EraEvent {
+function toEvent(item: (typeof batchFile.items)[number] & { story?: EraLevelText }): EraEvent {
   return {
     id: item.id,
     date: item.date,
@@ -544,6 +545,7 @@ function toEvent(item: (typeof batchFile.items)[number]): EraEvent {
     mapNote: present(item.mapNote),
     levels: item.levels,
     sources: uniqueSources(item.sources),
+    ...(item.story ? { story: item.story } : {}),
   };
 }
 
@@ -622,7 +624,16 @@ const sedan1870Place: EraLine = {
   mover: 'Germany',
   summary: 'In September 1870 the German armies won at Sedan, and Napoleon III was captured there.',
   waypoints: [{ name: 'Sedan', lat: 49.7033759, lng: 4.9433409 }],
-  sources: sedan1870.sources,
+  sources: [
+    {
+      "url": "https://www.history.com/articles/paris-commune-1871",
+      "publisher": "History.com"
+    },
+    {
+      "url": "https://web.archive.org/web/20150905105428/http://www.britannica.com/event/Battle-of-Sedan",
+      "publisher": "Britannica"
+    }
+  ],
 };
 
 const sedan1870Links: EraLink[] = [
@@ -651,7 +662,16 @@ const trafalgarCadiz1805: EraLine = {
     { name: 'Cadiz', lat: 36.5297438, lng: -6.2928976 },
     { name: 'Cape Trafalgar', lat: 36.181632, lng: -6.0341283 },
   ],
-  sources: trafalgar1805.sources,
+  sources: [
+    {
+      url: 'https://www.britannica.com/event/Battle-of-Trafalgar-European-history',
+      publisher: 'Britannica',
+    },
+    {
+      url: 'https://www.bbc.co.uk/history/british/empire_seapower/trafalgar_01.shtml',
+      publisher: 'BBC',
+    },
+  ],
 };
 
 const trafalgarCadiz1805Links: EraLink[] = [
@@ -693,7 +713,16 @@ const rorkesDrift1879Place: EraLine = {
   mover: 'Britain',
   summary: 'On 22 January 1879 a small British force defended the mission station at Rorke’s Drift.',
   waypoints: [{ name: 'Rorke’s Drift', lat: -28.3492446, lng: 30.5323841 }],
-  sources: rorkesDrift1879.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Rorke%27s_Drift',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/zulu-war/battle-of-rorkes-drift/',
+      publisher: 'British Battles',
+    },
+  ],
 };
 
 const rorkesDrift1879Links: EraLink[] = [
@@ -713,7 +742,16 @@ const rorkeIsandlwana1879: EraLine = {
     { name: 'Rorke’s Drift', lat: -28.3492446, lng: 30.5323841 },
     { name: 'Isandlwana', lat: -28.3516815, lng: 30.6516588 },
   ],
-  sources: isandlwana1879.sources,
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Battle_of_Isandlwana',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.britishbattles.com/zulu-war/battle-of-isandlwana/',
+      publisher: 'British Battles',
+    },
+  ],
 };
 
 const rorkeIsandlwana1879Links: EraLink[] = [
@@ -729,7 +767,16 @@ const littleBighorn1876Place: EraLine = {
   mover: 'Lakota',
   summary: 'On 25 June 1876 Lakota and Cheyenne warriors overwhelmed Custer’s soldiers near the Little Bighorn River in Montana.',
   waypoints: [{ name: 'Little Bighorn', lat: 45.5653722, lng: -107.4276619 }],
-  sources: littleBighorn1876.sources,
+  sources: [
+    {
+      "url": "https://www.history.com/topics/native-american-history/battle-of-the-little-bighorn",
+      "publisher": "History.com"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Little_Bighorn",
+      "publisher": "Wikipedia"
+    }
+  ],
 };
 
 const littleBighorn1876Links: EraLink[] = [

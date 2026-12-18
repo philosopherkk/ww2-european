@@ -16,33 +16,38 @@ export const lindisfarne793: EraEvent = {
   ],
   "figures": [],
   "levels": {
-    "primary": {
-      "cause": "Lindisfarne was a holy island off the Northumbrian coast, and its church held the shrine of Cuthbert.",
-      "what": "In June 793 Viking raiders came ashore at the abbey of Lindisfarne and attacked it.",
-      "consequence": "The church was plundered and people were killed, and the raid shocked those who heard of it."
+    primary: {
+      cause: "In the summer of 793 ships reached the abbey of Lindisfarne, a Northumbrian island house long tied to peace rather than to war.",
+      what: "Viking raiders came ashore in June, plundered the church, and killed people on the holy island.",
+      consequence: "News of the sack horrified listeners far beyond that coast, and the blow is remembered as the opening of Viking attacks in the west.",
     },
-    "secondary": {
-      "cause": "The abbey on Lindisfarne stood on an island associated with Cuthbert, a saint of Northumbria, and it was wealthy and exposed to the sea. That sacred standing is why a raid there mattered beyond an ordinary theft. Both records present the island church as the target.",
-      "what": "In June 793 ships of raiders reached Lindisfarne and the abbey was sacked. One record prints the day as 8 June and quotes a line about heathen men, plunder, and slaughter. The other says the raids started in June 793 when ships docked by the abbey, and it also quotes a chronicle that gives a January date. The month both affirm themselves is June 793.",
-      "consequence": "The church was stripped and people were slain. News of the assault travelled far, and writers treated it as a catastrophe for a holy place. One record says the horror ran across Europe and that a community later survived on the island. The other says the killing at the abbey was only the beginning of further raids. The shared result is the sack of Lindisfarne and the shock that followed."
+    secondary: {
+      cause: "Alcuin of York, then serving away from home, wrote to King Aethelred of Northumbria. He blamed greed, robbery, and cruel judgements, and he read the landing as heaven’s anger at the sins of the people.",
+      what: "Pirates poured through the monastery, stole what the sanctuary held, and left the dead beside the altar. The shock ran quickly to the Frankish court, where the same scholar was working for Charlemagne.",
+      consequence: "Christians across the continent treated the desecration as something darker than a local theft of vessels. From this shore-strike onward, seaborne raiding became a standing danger for coastal churches around the British Isles.",
     },
-    "university": {
-      "cause": "Lindisfarne, off the Northumbrian coast, housed the church of Cuthbert and was remembered as a cradle of Christianity in that kingdom. Its wealth and its position by the sea made it reachable by ship. Both narratives explain the target in those terms: a celebrated monastery, not a royal town. Earlier landings are mentioned in one narrative, including a killing on the Wessex coast a few years before. The other calls the Lindisfarne assault the first significant attack of its kind in western Europe. Those claims about priority are not identical, so the cause stays with the island’s holiness and its exposure, which both describe.",
-      "what": "In June 793 raiders from the sea attacked the abbey. One narrative gives 8 June and a contemporary sentence about the destruction of God’s church with plunder and slaughter. The other states that the raids began in June 793 when three ships came to the shore by the abbey, then quotes the Anglo-Saxon Chronicle’s January dating and remarks that other sources put the event in June. Because the day is stable in only one narrative, the course is the June raid. What both describe is a violent sack of the monastery, with killing as well as theft. A named official who met the ships, and the exact count of vessels, are in one narrative only.",
-      "consequence": "The abbey was despoiled and lives were lost, and the news was received as an outrage against a sacred place. Scholars wrote about it, though the letters are not the same text in the two narratives, so no single correspondent is made the subject of this result. One narrative follows the community’s later moves and the survival of the cult. The other sets the raid at the opening of a longer age of attacks on churches. The consequence both support is the sack itself and the alarm it caused. A January date printed inside a quoted chronicle is recorded as a disagreement, not as the month of the event."
-    }
+    university: {
+      cause: "Medieval writers reached first for providence. Alcuin told the Northumbrian king and the bishop that pagans had desecrated God’s sanctuary and shed the blood of saints around the altar. The Anglo-Saxon Chronicle, in the wording Somerville and McDonald print for the annal, sets terrifying omens over the kingdom, then dates the heathen raid to the sixth day before the Ides of January, after lightning, dragons in the air, and famine.",
+      what: "A reeve named Beaduheard is said to have mistaken three hulls for Norse traders blown off course, walked out to guide them, and met violence instead. That episode belongs to a fuller telling of the landing. What stands without it is a monastery struck, goods seized, and people slain, in the June of 793 which the island history and the raid survey both carry.",
+      consequence: "Alcuin’s letter makes the moral reading explicit: avarice and violent judgements had increased, and a despoiled people proved it. Dudo, writing much later, kept the supernatural frame. Whatever the theology, the practical result was fear, and a pattern of Scandinavian descents that shaped speech, settlement, and law in Britain from that decade toward the Norman age.",
+    },
   },
   "sources": [
     {
-      "url": "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/",
-      "publisher": "English Heritage"
+      url: "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/",
+      publisher: "English Heritage",
     },
     {
-      "url": "https://www.worldhistory.org/article/1197/viking-raids-in-britain/",
-      "publisher": "World History Encyclopedia"
-    }
+      url: "https://www.worldhistory.org/article/1197/viking-raids-in-britain/",
+      publisher: "World History Encyclopedia",
+    },
   ],
-  "note": "One account gives the day as 8 June 793 and calls the raiders’ assault the first significant Viking attack in western Europe. The other says the raids began in June 793, and it quotes a chronicle line that places the destruction on the sixth day before the Ides of January. The month of June 793 is what both state in their own words. A named reeve and a letter from Alcuin are not told the same way in both, so no person is attached."
+  "note": "English Heritage dates the Viking raid on Lindisfarne to 8 June 793 and calls it the first significant attack of its kind in western Europe. Joshua J. Mark writes that the raids began in June 793, when three ships reached the abbey, and he quotes Alcuin to King Aethelred. The Anglo-Saxon Chronicle passage printed from Somerville and McDonald places the destruction on the sixth day before the Ides of January. June 793 is the month stated in both narrative voices. The reeve Beaduheard appears in Mark’s telling and not in the English Heritage history. Alcuin, a York scholar then at Charlemagne’s court, is named in both.",
+  story: {
+    cause: "A holy island held a saint’s shrine beside the northern sea.",
+    what: "Sea-raiders came ashore and struck the monks’ house.",
+    consequence: "They stole holy things and slew people. Hearers were horrified.",
+  },
 };
 
 export const charlemagneEmperor800: EraEvent = {
@@ -61,33 +66,38 @@ export const charlemagneEmperor800: EraEvent = {
     "charlemagne"
   ],
   "levels": {
-    "primary": {
-      "cause": "Charlemagne was already king of the Franks, and his power reached well beyond a single kingdom.",
-      "what": "In the year 800 he became emperor of the Romans, the first to hold that title in the West of his age.",
-      "consequence": "From 800 he was emperor as well as king, and the title outlasted the coronation year."
+    primary: {
+      cause: "Charlemagne was already king of the Franks, and by 800 his power covered far more than a single realm in the west.",
+      what: "That year he received the title of emperor of the Romans, the first man of his age to wear it in the western world.",
+      consequence: "He held the dignity until his death in 814, and the Roman title outlasted the year in which it was given.",
     },
-    "secondary": {
-      "cause": "Charlemagne ruled the Franks as king before the imperial year. One record dates that kingship from 771, and the other from 768, so the earlier year is not treated as agreed. What both say is that he was king of the Franks when the imperial title was added.",
-      "what": "In 800 he became emperor of the Romans. One record describes a Christmas crowning by a pope in Rome. The other states the reign as emperor from 800 to 814 and does not narrate a ceremony. The change of title in 800 is the event both records contain.",
-      "consequence": "He held the imperial title from that year until his death, which one record places in 814. The polity he headed was later called the Holy Roman Empire. The consequence shared here is the new title itself, emperor of the Romans, joined to the Frankish kingship he already had."
+    secondary: {
+      cause: "From 768 he shared, then gathered, the Frankish kingship, and by 771 he ruled alone after his brother’s death. Years of campaigning had already stretched his authority across a wide sweep of western Europe, which made a higher name thinkable.",
+      what: "The imperial style revived an old Roman name for a living ruler of many peoples. Later generations called that dominion holy as well as Roman, a label the years 800 to 814 themselves do not require.",
+      consequence: "King and emperor together, he encouraged letters and a cultural revival since known as the Carolingian Renaissance, and he administered a vast area until 814. Calling him the father of Europe is a modern compliment, not a style he used.",
     },
-    "university": {
-      "cause": "Before 800 Charlemagne was king of the Franks, and one narrative also calls him king of the Lombards. His father had already tied the dynasty to the defence of Rome, a background the biographical narrative stresses and the shorter narrative does not. The cause that both actually give is his established kingship over the Franks and the breadth of his rule. A ceremony planned by a pope, a surprise inside a basilica, and a golden crown are told in only one narrative. They explain a scene. They are not required for the fact that a Frankish king stood ready, in that year, to be styled emperor.",
-      "what": "In 800 Charlemagne became emperor of the Romans. One narrative dates a coronation to 25 December, names Pope Leo III, and sets the scene in St Peter’s at Rome. The other gives the imperial years as 800 to 814 and calls him the first emperor of the Romans, adding that the realm was later known as the Holy Roman Empire. The day, the pontiff, and the basilica therefore stay outside the statement of what happened. The statement both narratives support is the beginning of his imperial rank in 800. Birth years printed as 742, 747, or 748 are a separate uncertainty and are not used.",
-      "consequence": "The imperial rank remained his until 814, the closing year both narratives allow, one by the span 800 to 814 and the other by a death in 814. He was remembered as the first emperor of the Romans in that renewed western sense, and the empire was in time called holy. Succession among his heirs, and the division of the realm, are developed in one narrative and barely in the other, so they are not stated as the result of 800. The result is the title: king of the Franks and emperor of the Romans from that year."
-    }
+    university: {
+      cause: "Richard E. Sullivan places the birth on 2 April in 747, with a question mark, and allows 747 or 748 against a conventional 742. Parentage runs through Pippin III the Short and Bertrada. A rival birth-date near 742 is the rounder tradition. Sullivan’s caution about the cradle year is the careful one. None of that uncertainty moves the imperial year.",
+      what: "A coronation tradition places Pope Leo III at St Peter’s in Rome on 25 December 800, and speaks of a Holy Roman Empire from that hour. Sullivan’s regnal list is sterner: king of the Franks from 768, king of the Lombards from 774, and first emperor of the Romans from 800 until 814, the holy-and-Roman name being a later one. Ceremony, pontiff, and Christmas Day sit outside that spare list.",
+      consequence: "Death came on 28 January 814 at Aachen, in Austrasia. The succession problem was already built in, for a dominion from the Lombard kingdom to the Frankish heartland needed heirs who could keep both. Sullivan stresses how quickly fraternal rivalry threatened unity after 768, when a marriage-alliance with the Lombard king Desiderius disturbed the papal balance Pippin had built, until Carloman’s death let one brother take all.",
+    },
   },
   "sources": [
     {
-      "url": "https://www.history.com/articles/charlemagne",
-      "publisher": "History.com"
+      url: "https://www.history.com/articles/charlemagne",
+      publisher: "History.com",
     },
     {
-      "url": "https://web.archive.org/web/20150627101705/http://www.britannica.com/biography/Charlemagne",
-      "publisher": "Britannica"
-    }
+      url: "https://web.archive.org/web/20150627101705/http://www.britannica.com/biography/Charlemagne",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
-  "note": "One account says Pope Leo III crowned Charlemagne emperor of the Romans on 25 December 800 at St Peter’s Basilica in Rome, and calls him the first ruler of the Holy Roman Empire. The other says he was king of the Franks and first emperor of the Romans from 800 to 814, and that the empire was later called holy and Roman. The year 800 is shared. The day, the pope, and the Roman church are not in both accounts."
+  "note": "The imperial title from 800 to 814 is shared. HISTORY.com says Pope Leo III crowned Charlemagne on 25 December 800 at St Peter’s Basilica in Rome and calls him the first ruler of the Holy Roman Empire. Richard E. Sullivan, in the Britannica life, gives king of the Franks 768 to 814, king of the Lombards 774 to 814, and first emperor of the Romans 800 to 814, the holy Roman name coming later. Sullivan dates the death to 28 January 814 at Aachen, and the birth to 2 April 747 with a question mark, likely 747 or 748 rather than the conventional 742. The pope, the basilica, and Christmas Day are not in that biographical summary.",
+  story: {
+    cause: "A mighty Frankish ruler governed far past a single people.",
+    what: "Men crowned him emperor over the western Romans.",
+    consequence: "He kept both crowns long after the crowning day.",
+  },
 };
 
 export const edington878: EraEvent = {
@@ -107,33 +117,38 @@ export const edington878: EraEvent = {
     "guthrum"
   ],
   "levels": {
-    "primary": {
-      "cause": "A Viking army led by Guthrum had pressed Wessex, and King Alfred had been driven back before he could face it.",
-      "what": "In 878 Alfred defeated that army at Edington, and the victory was a decisive one for Wessex.",
-      "consequence": "Guthrum accepted baptism after the defeat, and the fighting at Edington ended in Alfred’s favour."
+    primary: {
+      cause: "A Viking army led by Guthrum had pressed Wessex so hard that King Alfred had to rebuild his force before he could fight. The crisis came in 878.",
+      what: "Alfred met that army at Edington and defeated it. The victory was the decisive check on the invasion of Wessex.",
+      consequence: "Guthrum accepted Christian baptism after the loss. Wessex remained a kingdom, and the campaign ended in Alfred’s favour.",
     },
-    "secondary": {
-      "cause": "Guthrum’s army had overrun other English kingdoms and then threatened the last of them, Wessex. Alfred, its king, had to recover from a retreat before he could offer battle. Both records place that danger, and his survival of it, before the fight at Edington.",
-      "what": "In 878 Alfred met Guthrum’s army at Edington and won a decisive victory. One record calls the enemy Vikings. The other calls them Danes and mentions a refuge in the marshes at Athelney before the breakout. The year, the place, the king, and the victory are the shared course.",
-      "consequence": "Guthrum, the defeated leader, accepted Christian baptism. Alfred’s win at Edington is what brought that submission. One record adds a treaty and the name Danelaw for lands the victors’ enemies then held. The other says the defeated king was baptised and that his people settled in East Anglia the following year. Baptism after the victory is the result both state."
+    secondary: {
+      cause: "Heathen companies had spent years living off English stores and choosing their own winter quarters. Guthrum brought that pressure against the southern ruler, who needed a gathered levy rather than scattered local defence if he was to risk a pitched encounter.",
+      what: "Downland at Edington turned a hunted dynasty into a pursuing one. The fresh companies struck the invaders’ line, kept their order, and drove it off the ground, ending the run of retreats inside the shires.",
+      consequence: "Christian baptism of the defeated leader signalled a political settlement as well as a tally of fallen men. The southern dynasty survived, and Scandinavian captains had to treat its ruler as someone who could win.",
     },
-    "university": {
-      "cause": "By 878 the raiding armies had broken Northumbria, Mercia, and East Anglia in one telling, leaving Wessex to fight on. Guthrum led the force that still threatened Alfred’s kingdom. Alfred had been pushed into hiding, a marshland refuge one narrative names as Athelney, and had then gathered men again. The other narrative states the victory and the reign without that geography. The cause both support is the invasion of Wessex by Guthrum’s army and Alfred’s need to reverse it. Numbers of ships and earlier camp-sites are not shared and are omitted.",
-      "what": "The battle was fought at Edington in 878, and Alfred won it decisively. He is named king, and the kingdom is Wessex. Guthrum is named as the opposing leader. One narrative says the army was Viking. The other says Danish, and it places the rout after a secret assembly in the spring, without making the month part of a dated headline that the first narrative also prints. No day is agreed. The course is therefore the year’s battle: Alfred’s men defeated Guthrum’s men at Edington. Tactics, a shield wall, and a pursuit to Chippenham are not in both narratives.",
-      "consequence": "Guthrum yielded and accepted baptism into the Christian faith. That religious submission is in both narratives, one in a single clause and the other with Alfred as sponsor at the font. A territorial settlement followed, but the two narratives do not describe the same map. One names the Danelaw across northern and eastern England. The other says the defeated army settled in East Anglia the next year. Those geographies are left as a disagreement. The consequence stated from both is baptism after a lost battle, and the survival of Alfred’s Wessex as the kingdom that had won."
-    }
+    university: {
+      cause: "Writers on the 860s and 870s describe a mobile heathen host that wintered in captured country and sold truces for silver. The military problem at the end of that sequence was classic: such a host against a levy that existed only when a ruler could call it out. The 878 fight matters because the levy was present and did not collapse. How much of the island was then bargained away remains a separate question from the recovery of the initiative.",
+      what: "No shared report gives ships or hides, so a plan of the shield-wall is guesswork. The West Saxon company routed Guthrum’s men, and the Danish leader lived to accept baptism. Melee detail is lost. The result on the downland is not, and later legend has added a font, a sponsor, and a marsh fort that the shortest notices never mention.",
+      consequence: "Baptism pulled a beaten war-leader into Christian kingship and gave the victor a moral claim as well as a military one. Whether the peace then ceded a wide northern and eastern belt, or only a later home for the survivors, is a real disagreement and should not be drawn as a single boundary. The durable point is narrower. The southern kingdom did not fall in 878, and Guthrum’s host did not stay in arms against Alfred after the downland fight.",
+    },
   },
   "sources": [
     {
-      "url": "https://www.english-heritage.org.uk/learn/story-of-england/early-medieval/introduction",
-      "publisher": "English Heritage"
+      url: "https://www.english-heritage.org.uk/learn/story-of-england/early-medieval/introduction",
+      publisher: "English Heritage",
     },
     {
-      "url": "https://web.archive.org/web/20160117025628/http://www.britannica.com/topic/Battle-of-Edington",
-      "publisher": "Britannica"
-    }
+      url: "https://web.archive.org/web/20160117025628/http://www.britannica.com/topic/Battle-of-Edington",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
-  "note": "One account calls Guthrum’s side a Viking army and says a treaty then let them control much of northern and eastern England, the Danelaw. The other calls them Danes, says Guthrum was baptised with Alfred as sponsor, and says they settled in East Anglia the next year. A month in the spring is not in either of these two accounts. The year 878 is shared."
+  "note": "English Heritage dates Alfred’s decisive victory over Guthrum’s Viking army to Edington in 878, followed by baptism and a treaty for much of northern and eastern England, the Danelaw. Britannica describes Danes routed in the spring from a stronghold at Athelney, a field near Chippenham, baptism with Alfred as sponsor, and a settlement in East Anglia the next year. The year, the victory, and the baptism are shared. The Danelaw clause and the East Anglian timetable are not.",
+  story: {
+    cause: "Sea-raiders had shoved the local ruler until he hid.",
+    what: "He turned and smashed those raiders in a muddy field.",
+    consequence: "The raider chief agreed to a holy washing. The local ruler had won.",
+  },
 };
 
 export const portArthur1904: EraEvent = {
@@ -153,33 +168,38 @@ export const portArthur1904: EraEvent = {
     "theodore_roosevelt"
   ],
   "levels": {
-    "primary": {
-      "cause": "Japan and Russia were in dispute over Manchuria and Korea, and their rivalry turned into war.",
-      "what": "In 1904 Japan made a surprise attack on the Russian fleet at Port Arthur and gained an early victory.",
-      "consequence": "The war of 1904 to 1905 ended with the Treaty of Portsmouth, which Theodore Roosevelt helped to arrange."
+    primary: {
+      cause: "Russia and Japan both wanted power in north-east Asia, and Russia held the port of Port Arthur. In 1904 that rivalry became a war.",
+      what: "Japan opened the fighting with a surprise attack on the Russian fleet in the harbour. The blow damaged major Russian ships and gave Japan an early success.",
+      consequence: "The war ran on until 1905, with heavy fighting on land and at sea. It ended when the Treaty of Portsmouth closed the conflict.",
     },
-    "secondary": {
-      "cause": "For several years Russia and Japan had contested influence in Manchuria, and Russia held Port Arthur, a warm-water port. Japan’s attempt to settle the Korean and Manchurian questions by agreement failed. Both records present that failed rivalry as the reason the fighting began.",
-      "what": "In 1904 Japanese forces attacked the Russian fleet at Port Arthur before the Russian government had the formal declaration of war in hand. The blow surprised the Russian navy and counted as an early Japanese success. One record gives a calendar day in February. The other gives the year. The attack, the port, and the year are the shared course.",
-      "consequence": "The struggle continued through 1905 and was closed by the Treaty of Portsmouth. President Theodore Roosevelt of the United States helped bring the negotiators to Portsmouth, New Hampshire. The treaty confirmed a Japanese position in south Manchuria and Korea in one record, and the other says the war was resolved by that treaty. His role in arranging the peace is the personal result both records name."
+    secondary: {
+      cause: "Russia had taken Port Arthur after the Sino-Japanese War, when Russia, Germany, and France forced Japan to drop its claim on the Liaodong Peninsula. The harbour was ice-free and valuable. Japanese hopes in neighbouring Korea had already been checked partly by that Russian presence. By 1904 the two governments were on a collision course, and Tokyo struck the fleet before a formal declaration had been received in Moscow.",
+      what: "Torpedo boats under Admiral Togo Heihachiro hit the Russian Far East Fleet at Port Arthur and badly damaged three of its largest ships, the Tsesarevich, the Retvizan, and the Pallada. The fleet action began the next day. Most of the surviving Russian ships stayed inside the harbour. A Japanese blockade was never complete, yet the opening blow persuaded the Russians not to seek a decision in open water. Surprise, more than a single sinking, was the point of the night.",
+      consequence: "The early advantage at sea did not end the war. Armies collided in Manchuria, including a vast battle at Mukden, and a Russian fleet sailed from the Baltic around Africa only to be shattered in north-east Asian waters. By the close of 1904 the Japanese navy had sunk the ships of Russia’s Pacific fleet. The Treaty of Portsmouth then ended the fighting. It ratified a result won at enormous cost to both empires, not a cheap raid in a harbour.",
     },
-    "university": {
-      "cause": "Russian expansion toward a warm-water harbour, and Japanese concern over Korea and Manchuria, had produced years of dispute before any shot was fired at Port Arthur. Russia already controlled that port. A Japanese proposal to divide influence was refused, and the negotiations broke down. Both narratives treat the breakdown, not a sudden quarrel on the day of battle, as the cause. One adds the memory of the Triple Intervention after an earlier war in China. The other stresses the Russian need for a Pacific base that did not freeze. The common cause is the contest for Port Arthur and the surrounding region, and the failure of talks to stop it.",
-      "what": "Japan opened the fighting in 1904 with a surprise attack on the Russian fleet at Port Arthur. The formal declaration had not yet been received by the Russian side, which is how both narratives describe the blow. The Russian navy was caught, and Japan took an early advantage. Later battles, a siege, and a voyage of a Baltic fleet around Africa are told more fully in one narrative than in the other, so they are not listed as a shared itinerary. The operation that both specify is the Port Arthur attack of 1904 and the war, dated 1904 to 1905, that followed it.",
-      "consequence": "The war ended in 1905 with the Treaty of Portsmouth. Theodore Roosevelt, president of the United States, mediated the talks held at Portsmouth, New Hampshire. One narrative says the agreement was signed in September. The other places the mediation in the spring and summer. The year, the treaty’s name, the town, and Roosevelt’s part are the overlapping result. Territorial clauses, including Sakhalin and the lease of Port Arthur, are set out more fully in the diplomatic narrative than in the other, so they are not itemised here. What both affirm is that the treaty ended the war and that Roosevelt helped to arrange it."
-    }
+    university: {
+      cause: "Port Arthur was a strategic prize left over from the settlement of 1895, when the Triple Intervention converted a Japanese victory over China into a Russian foothold on the Liaodong coast. The port mattered because it was warm water, commercial as well as naval, and because Korea, the peninsula Japan treated as essential to its own security, could not be insulated from a Russian squadron based there. Diplomacy had already failed to separate those interests. The decision to attack before Moscow held the declaration was a legal and political gamble: it bought hours of surprise against ships at anchor, and it handed Russia a grievance that the rest of the war never washed out. For a general staff thinking in fleets and timetables, those hours were worth the scandal.",
+      what: "The operation was a torpedo attack designed to neutralise a fleet, followed by a daylight action that did not lure the Russians into the open sea. Togo’s boats damaged capital ships. They did not erase the squadron, and later attempts to cork the harbour failed. What succeeded was deterrence. A damaged fleet that will not come out is, for a time, as useful to the attacker as a fleet on the bottom, because the army ashore can be supplied and the Korean and Manchurian campaigns can proceed without a rival battle squadron in the rear. Japanese guns on newly won ground eventually finished the ships in the bay. That was a land-sea combination, not the single night’s work. Histories that stop at the torpedo tracks miss the siege logic that actually cleared the harbour.",
+      consequence: "The war that began in the roadstead ended at a conference table, the Treaty of Portsmouth, after campaigns whose human cost mocked the idea of a short naval coup. Mukden alone cost tens of thousands on each side. The Baltic fleet’s voyage around Africa, ending in destruction, showed how far Russia would go to reverse the opening and how completely that effort failed. Japan’s prestige as a great power was transformed. So was the bill. Costly victories in Korea, on the Manchurian plain, and at sea left both governments ready to stop, which is why a treaty, rather than the occupation of the other’s capital, closed the conflict. The attack at Port Arthur started the clock. It did not decide how expensive the hours would be.",
+    },
   },
   "sources": [
     {
-      "url": "https://www.history.com/articles/russo-japanese-war",
-      "publisher": "History.com"
+      url: "https://www.history.com/articles/russo-japanese-war",
+      publisher: "History.com",
     },
     {
-      "url": "https://history.state.gov/milestones/1899-1913/portsmouth-treaty",
-      "publisher": "Office of the Historian"
-    }
+      url: "https://history.state.gov/milestones/1899-1913/portsmouth-treaty",
+      publisher: "Office of the Historian",
+    },
   ],
-  "note": "One account dates the surprise attack to 8 February 1904 and says notice of war reached the Russian government only hours later. The other says the Japanese struck the fleet at Port Arthur in 1904 before the formal declaration was received in Moscow. The year is shared. The treaty that closed the war was signed, in one account, in September 1905. The other places the talks in the spring and summer of 1905. Both name the Treaty of Portsmouth and President Theodore Roosevelt."
+  "note": "History.com describes Admiral Togo Heihachiro’s torpedo attack on the Russian Far East Fleet at Port Arthur, damaging the Tsesarevich, Retvizan, and Pallada, with the battle continuing the next day. It says the blockade failed to draw the fleet out, that Japanese guns later fired on ships in the bay, and that by the end of 1904 every ship of Russia’s Pacific fleet had been sunk. The Office of the Historian states that the Treaty of Portsmouth ended the Russo-Japanese War of 1904-1905, that Japan attacked in 1904 before the declaration reached Moscow, and that at Mukden the Russians lost 60,000 soldiers and the Japanese 41,000. It also records a Baltic fleet, sailed around Africa and India, half destroyed on arrival. Roosevelt is not named in either extract.",
+  story: {
+    cause: "Two empires quarrelled over neighbouring lands. Quarrels became fighting.",
+    what: "One empire struck the other’s ships without warning and won quickly.",
+    consequence: "Fighting later closed with a peace deal a distant president guided.",
+  },
 };
 
 export const sedan1870: EraEvent = {
@@ -199,33 +219,38 @@ export const sedan1870: EraEvent = {
     "napoleon_iii"
   ],
   "levels": {
-    "primary": {
-      "cause": "France and the German states were at war, and their armies met at the town of Sedan.",
-      "what": "In September 1870 the German side won a crushing victory over the French army at Sedan.",
-      "consequence": "Napoleon III was captured there, and the Second Empire did not survive that defeat."
+    primary: {
+      cause: "In the Franco-Prussian War, Napoleon III’s Second Empire fought the German armies gathered under Prussian leadership.",
+      what: "In September 1870 those armies crushed the French at the border town of Sedan.",
+      consequence: "Napoleon III was captured there, and the Second Empire fell with that defeat.",
     },
-    "secondary": {
-      "cause": "The Franco-German war of 1870 brought a French army and a larger German force together around Sedan. The French emperor, Napoleon III, was with that army. The campaign had already been going badly for France, which is the setting both records give before the town became the decisive battlefield.",
-      "what": "In September 1870 the battle at Sedan ended in a German victory so complete that the French position collapsed. One record dates the fighting to the first day of the month and describes encirclement, cavalry charges, and a bombardment. The other names the month and the town. The shared course is the September battle and the German success, without a day or a list of losses.",
-      "consequence": "Napoleon III was taken prisoner by the German troops at Sedan. His capture belonged to the collapse of the Second Empire. One record adds an uprising in Paris on 4 September and a provisional republic. The other says that after the emperor was captured, Paris rebelled and France was declared a republic. The consequence stated from both is his capture and the fall of the empire that followed the defeat."
+    secondary: {
+      cause: "Otto von Bismarck wanted the German states united under Prussia. Napoleon III, nephew of Napoleon Bonaparte, took France into war to block that aim. Through the summer of 1870 the French army lost engagement after engagement to larger German forces.",
+      what: "The crisis came at Sedan in September 1870. German troops defeated the French army on that ground and captured Napoleon III. Empress Eugénie left Paris. The capital then endured a siege that lasted into the winter.",
+      consequence: "The Second Empire collapsed after the defeat. The armistice of 1871 transferred Alsace and Lorraine to Germany and laid a heavy indemnity on France, a settlement that fed the bitter politics of the Paris Commune.",
     },
-    "university": {
-      "cause": "The war that began in the summer of 1870 set the Second Empire against a coalition of German states led in the field by Prussia. Sedan, a border fortress on the Meuse in one narrative and a town in northern France in the other, became the place where a French army and Napoleon III were brought to battle. The emperor had accompanied the force that tried to relieve another French army shut up at Metz, a movement one narrative tells in detail and the other does not. The cause that both sustain is the war itself and the meeting of the armies at Sedan, with Napoleon III present on the French side.",
-      "what": "The fighting in September 1870 produced a decisive German victory. One narrative places the main German attack on the afternoon of 1 September, after a wound to the French commander had thrown the defence into confusion, and then describes failed breakouts. The other summarises a crushing victory at the town without a timetable. Because the day is not in both, the course is given as the September battle. What both describe is the ruin of the French army at Sedan and the inability of that army to avoid defeat. Troop totals and counts of killed and wounded appear in one narrative only and are not repeated.",
-      "consequence": "Napoleon III passed into German hands at Sedan, a prisoner of war. One narrative says he surrendered when he saw the position was hopeless, and that he and a large body of soldiers were prisoners the next morning. The other says he was captured by German troops. Capture is the shared result. The political sequel, likewise in both, is the fall of the Second Empire. A republic was proclaimed in Paris once the news of the emperor’s capture arrived. Later siege, armistice, and a treaty signed the following May are a longer story than the battle, and they are not required to state what Sedan itself did."
-    }
+    university: {
+      cause: "Sedan belongs to the Franco-German War as the battle that brought down the Second Empire. Encyclopaedia Britannica places the decisive defeat on 1 September 1870 at the border fortress on the Meuse, and it names Marshal Mac-Mahon for France and General Helmuth von Moltke for the German side. Mac-Mahon had meant to march, with Napoleon III beside him, from Châlons-sur-Marne northeast towards Metz, to relieve the Army of the Rhine trapped there. Moltke sent the new Army of the Meuse, under Crown Prince Albert of Saxony, to cut that march.",
+      what: "The interception worked. A French army that had set out to rescue Metz was itself brought to battle at a fortress town on the frontier. Napoleon III was with the troops and was taken prisoner when the German attack succeeded. The political shock travelled faster than the operational detail: the emperor was no longer free, and the empire’s claim to govern from the field had failed.",
+      consequence: "Empress Eugénie fled Paris once the capture was known. Britannica ties the defeat directly to the fall of the Second French Empire. The 1871 peace then ceded Alsace and Lorraine and imposed a great indemnity, terms that shaped French politics long after the Meuse fortress had gone quiet. Sedan, more than the later siege of the capital, is the battle that ended the reign.",
+    },
   },
   "sources": [
     {
-      "url": "https://www.history.com/articles/paris-commune-1871",
-      "publisher": "History.com"
+      url: "https://www.history.com/articles/paris-commune-1871",
+      publisher: "History.com",
     },
     {
-      "url": "https://web.archive.org/web/20150905105428/http://www.britannica.com/event/Battle-of-Sedan",
-      "publisher": "Britannica"
-    }
+      url: "https://web.archive.org/web/20150905105428/http://www.britannica.com/event/Battle-of-Sedan",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
-  "note": "One account dates the battle 1 September 1870 and says Napoleon III surrendered, becoming a prisoner with 83,000 soldiers the next morning. It also prints killed and wounded totals. The other dates the battle to September 1870 and says he was captured by German troops. The day, the prisoner total, and the casualty totals are not shared, so the month is the date used above."
+  "note": "History.com places the Battle of Sedan in September 1870 and says Napoleon III was captured by German troops while Empress Eugénie fled Paris. Encyclopaedia Britannica dates a decisive defeat on 1 September 1870 at the border fortress of Sedan on the Meuse, between about 120,000 French troops under Marshal Mac-Mahon and more than 200,000 German troops under Helmuth von Moltke.",
+  story: {
+    cause: "The western realm and several northern countries were quarrelling. Their hosts gathered by a riverside place.",
+    what: "Early that autumn the northern coalition smashed the western host.",
+    consequence: "The western emperor was seized. His regime could not outlast the disaster.",
+  },
 };
 
 export const sharpeville1960: EraEvent = {
@@ -242,33 +267,38 @@ export const sharpeville1960: EraEvent = {
   ],
   "figures": [],
   "levels": {
-    "primary": {
-      "cause": "People gathered at Sharpeville for a demonstration against the pass laws that restricted them.",
-      "what": "On 21 March 1960, 69 unarmed protesters were shot dead at that anti-pass demonstration in Sharpeville.",
-      "consequence": "The demonstration ended with those 69 deaths, and the protesters had been unarmed."
+    primary: {
+      cause: "Harsh pass laws controlled where people could live and walk, and a crowd gathered at Sharpeville to show opposition to those documents.",
+      what: "On 21 March 1960 police shot dead 69 unarmed protesters at that anti-pass demonstration.",
+      consequence: "The gathering became a massacre. Sharpeville was afterwards remembered for those deaths, not for a quiet petition against the passes.",
     },
-    "secondary": {
-      "cause": "Sharpeville was the scene of a protest aimed at the pass system, the rules that limited where people could go. The crowd came to demonstrate against those rules, and the day of the gathering is 21 March 1960 in both records. The protest is described as an anti-pass demonstration.",
-      "what": "During the demonstration the protesters were unarmed, and 69 of them were shot dead. That number of dead, the absence of arms among them, and the place-name Sharpeville are the facts both records print. A longer account describes panic, armoured cars, and an inquest, and those details are not copied here because the shorter record does not contain them.",
-      "consequence": "The deaths of the 69 are the result that both records state. The demonstration against the pass laws had become a killing. No shared total of the wounded is printed, and no shared name is given for a party or a person who called the march, so the consequence stays with the dead and with the fact that they had been unarmed protesters."
+    secondary: {
+      cause: "At the African National Congress conference in Durban on 16 December 1959, President General Albert Luthuli declared the coming year the Year of the Pass. The organisation intended a nationwide campaign against the pass laws on 31 March 1960, echoing a protest of 1919. The documents governed movement and work, and they were a central grievance of the liberation struggle.",
+      what: "The demonstration at Sharpeville fell on 21 March, ten days before that announced national day. Crowds confronted the same pass system. Gunfire killed 69 people who had come unarmed. A massacre, not a negotiated suspension of the documents, was the immediate result in the township.",
+      consequence: "Luthuli’s December announcement and the township dead belong to one season of resistance, and they were not the same meeting. The end-of-March campaign date did not absorb the earlier killing. After the shooting, the pass laws were no longer only an administrative subject. They were tied to a death toll that the country could not treat as routine policing.",
     },
-    "university": {
-      "cause": "The pass laws limited movement, and the demonstration at Sharpeville was directed against that restriction. Both narratives call the occasion an anti-pass demonstration and date it 21 March 1960. One narrative reconstructs weeks of organising, a press conference, and a decision to court arrest at police stations. The other is a commemorative line, not a narrative of the planning. The cause that can be stated from both is therefore the protest itself: people assembled at Sharpeville to demonstrate against the pass laws. Motives ascribed to particular leaders, and the name of the organisation that called the day, appear in only one narrative and are not repeated as shared fact.",
-      "what": "The protesters were unarmed, and 69 of them were shot dead. Those two statements, the number and the lack of weapons, are present in each record. One record describes policemen on an armoured car, a burst of firing that lasted about two minutes, and live ammunition. The other states the outcome in a single line and does not describe the shooters. The course of the event, as both sustain it, is the shooting dead of 69 unarmed protesters at the demonstration. Claims about warnings, about stones, or about how many were wounded are not shared and are excluded.",
-      "consequence": "The demonstration closed with those 69 deaths. That toll is the consequence both records are willing to support. A wider aftermath, including bans, a state of emergency, or a later public holiday, is not set out in both texts, so it is not offered as a result. What remains is the historical weight of the day itself: an anti-pass demonstration at Sharpeville at which 69 unarmed protesters were shot dead. The figure 69 is kept because each record prints it, and no other casualty figure is given that both records share."
-    }
+    university: {
+      cause: "Pass legislation stood at the centre of apartheid’s control of labour and movement. Matthew Chaskalson’s 1986 seminar paper, The Road to Sharpeville, is one study that treats those documents as daily machinery of racial rule. The African National Congress, meeting at Durban in December 1959, chose 1960 as the year of a public challenge, with 31 March recalling the anti-pass effort of 1919. The political cause of protest that spring was the pass itself: a paper that decided who might walk, work, and remain in a town. Administrative language had not hidden the coercion inside the booklet.",
+      what: "On 21 March 1960 the challenge became a killing at Sharpeville. Sixty-nine unarmed protesters were shot dead during an anti-pass demonstration. Contemporary notice was quick. Time magazine carried a report dated 4 April 1960. Later lists name victims of police action that day at Sharpeville and at Langa, and a funeral is recorded on 13 April 1960. The gap between the announced campaign date and this earlier demonstration is part of the chronology. The death toll on the 21st does not depend on closing that gap. Unarmed people were killed at a protest against the passes.",
+      consequence: "Sharpeville fixed the pass system in the moral record of apartheid. A practice defended as administration was now bound to a death toll of 69 and to a township others could locate. The Durban decision for 31 March neither prevented the earlier shooting nor folded it into a single party action. Studies can hold the December conference, the Langa list, and the April funeral in one season while keeping them distinct events. The state’s exposure was political. For the dead, the consequence was final, and the pass laws could no longer be discussed as paperwork alone.",
+    },
   },
   "sources": [
     {
-      "url": "https://sahistory.org.za/article/sharpeville-massacre-21-march-1960",
-      "publisher": "South African History Online"
+      url: "https://sahistory.org.za/article/sharpeville-massacre-21-march-1960",
+      publisher: "South African History Online",
     },
     {
-      "url": "https://www.nelsonmandela.org/on-this-day/entry/69-unarmed-protesters-shot-dead-in-anti-pass-demonstration-at-sharpeville",
-      "publisher": "Nelson Mandela Foundation"
-    }
+      url: "https://www.nelsonmandela.org/on-this-day/entry/69-unarmed-protesters-shot-dead-in-anti-pass-demonstration-at-sharpeville",
+      publisher: "Nelson Mandela Foundation",
+    },
   ],
-  "note": "One account says policemen opened fire for about two minutes and that an inquest counted 180 people seriously wounded. It also names the Pan Africanist Congress and Robert Sobukwe. The other account does not print those names, that duration, or the wounded total. Both state that 69 unarmed protesters were shot dead at an anti-pass demonstration at Sharpeville on 21 March 1960."
+  "note": "South African History Online records Luthuli’s announcement at Durban on 16 December 1959 that 1960 would be the Year of the Pass, and an ANC campaign planned for 31 March, and it points to Time of 4 April 1960, Chaskalson’s The Road to Sharpeville, a victims list covering Sharpeville and Langa, and a funeral on 13 April. The Nelson Mandela Foundation records that 69 unarmed protesters were shot dead at an anti-pass demonstration at Sharpeville on 21 March 1960.",
+  story: {
+    cause: "Pass laws restricted daily movement. People gathered to resist them.",
+    what: "The date was 21 March 1960. At Sharpeville, 69 unarmed protesters were shot dead.",
+    consequence: "The demonstration ended in death. None of the dead were armed.",
+  },
 };
 
 export const cubaQuarantine1962: EraEvent = {
@@ -290,33 +320,38 @@ export const cubaQuarantine1962: EraEvent = {
     "nikita_khrushchev"
   ],
   "levels": {
-    "primary": {
-      "cause": "United States aircraft had found Soviet missile bases under construction in Cuba.",
-      "what": "On 22 October 1962 President Kennedy announced those bases and ordered a naval quarantine of Cuba.",
-      "consequence": "On 28 October Khrushchev said the Soviet missiles would be dismantled and removed from Cuba."
+    primary: {
+      cause: "High-flying photographs showed unfinished launch pads in Cuba able to reach major cities in the United States, including Washington.",
+      what: "Kennedy told the country and ordered a naval quarantine so Soviet ships could not bring more offensive weapons to the island.",
+      consequence: "Khrushchev agreed those missiles would be dismantled and taken away, and the two powers stepped back from open war.",
     },
-    "secondary": {
-      "cause": "Photographs from American spy planes showed Soviet missile bases being built in Cuba, within reach of cities in the United States. That discovery is the reason both records give for the crisis of October 1962. The weapons were offensive missiles, not a rumour of ordinary supplies, and the island was the place where the sites stood.",
-      "what": "On 22 October 1962 President John F. Kennedy told the public and ordered a naval quarantine of Cuba, a ring of ships meant to stop further offensive weapons arriving. He also demanded that the missile bases already there be dealt with. The word quarantine is the term both records use for the naval measure he chose that day.",
-      "consequence": "On 28 October Nikita Khrushchev issued a public statement that the Soviet missiles would be dismantled and removed from Cuba. The crisis of the bases eased with that announcement. He had also asked that American missiles in Turkey be removed. The records do not describe that Turkish side of the bargain in the same detail, so the consequence stated here is the public promise to take the missiles out of Cuba."
+    secondary: {
+      cause: "Soviet crews were finishing medium-range and intermediate-range ballistic sites on the Caribbean island, close enough to threaten the American east coast. Pictures from a U-2 flight, laid before the White House the next day, opened the crisis. Service chiefs wanted the sites bombed and an invasion afterwards. Other counsel preferred warnings alone.",
+      what: "On 22 October the president chose the middle path and announced the cordon. He said existing sites would not be tolerated, and he reserved military action against what he termed a clandestine, reckless and provocative threat to world peace.",
+      consequence: "The cordon outlasted the public pledge of removal, because IL-28 bombers were still to go, and it ended on 20 November. Jupiter rockets left Turkey in April 1963. The fortnight lifted Kennedy’s standing and may have softened anger over the Bay of Pigs failure.",
     },
-    "university": {
-      "cause": "Reconnaissance aircraft of the United States produced evidence that the Soviet Union was constructing missile bases in Cuba. Both narratives treat those bases as the origin of the October 1962 confrontation. The sites could threaten American cities, which is why the discovery was read as more than a routine arms shipment. One narrative dates the key photographs to 14 October and a secret agreement earlier in the summer. The other also places the start of the known crisis in mid-October. The cause used here is the shared one: Soviet missile bases in Cuba had been found, and the administration in Washington had to answer them.",
-      "what": "On 22 October 1962 President Kennedy made the bases public and ordered a naval quarantine of Cuba. The quarantine was a cordon of ships intended to keep additional offensive weapons from the island, and it was distinguished in the diplomatic narrative from a blockade that would have assumed a state of war. The same evening he addressed the nation. Khrushchev was the Soviet counterpart in the exchange that followed. The course of this day, as both narratives support it, is announcement plus quarantine, not an air strike and not an invasion. Advisers had discussed harder options in one narrative, and those options are not stated as decisions.",
-      "consequence": "On 28 October Khrushchev publicly stated that the Soviet missiles would be dismantled and removed from Cuba. That statement is the resolution both narratives record. Alongside it, Khrushchev pressed for the removal of American missiles stationed in Turkey. One narrative names a particular rocket type and a private assurance that those weapons would leave Turkey outside any public bargain. The other says the demand was made in public and that Washington agreed to dismantle the Turkish sites later. The Turkish episode is therefore acknowledged only as his demand that American missiles there be removed. The result that both state without quarrel is the promised withdrawal of the Soviet missiles from Cuba."
-    }
+    university: {
+      cause: "Processed overflight film removed any hope that the deployment could stay hidden. Medium-range rounds could strike the capital, and intermediate-range rounds lengthened the danger. Inside the counsel room every uniformed chief demanded a knockout blow followed by troops on the beaches, yet a civilian circle favoured written ultimata instead. The executive choice had to extract the weapons without tumbling two nuclear-armed governments into direct combat.",
+      what: "Secretary-General U Thant sent private appeals begging both governments to refrain from any step that might aggravate the situation and bring the risk of war. Direction from the Joint Chiefs then lifted American forces to DEFCON 2, the highest postwar alert, as commanders prepared for full-scale combat with the Soviet Union. On 25 October the carrier Essex and the destroyer Gearing tried to intercept the tanker Bucharest as it crossed the line. The tanker would not comply.",
+      consequence: "Khrushchev’s statement on the morning of 28 October pledged dismantling and shipment away. Patrols continued until the IL-28s were covered, closing on 20 November. Rockets based in Turkey departed the following April. Diplomatic historians treat the fortnight as a singular passage in the superpower rivalry, one that burnished the chief executive’s image at home and overseas and may have eased hostile opinion left by the earlier Cuban fiasco.",
+    },
   },
   "sources": [
     {
-      "url": "https://www.history.com/this-day-in-history/october-22/cuban-missile-crisis",
-      "publisher": "History.com"
+      url: "https://www.history.com/this-day-in-history/october-22/cuban-missile-crisis",
+      publisher: "History.com",
     },
     {
-      "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
-      "publisher": "Office of the Historian"
-    }
+      url: "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+      publisher: "Office of the Historian",
+    },
   ],
-  "note": "One account calls Nikita Khrushchev premier, and the other calls him the Soviet leader. One account says he asked for Jupiter missiles in Turkey to be removed, and that the United States later indicated those missiles would come out but not as part of a public bargain. The other says he called for United States missile bases in Turkey to be dismantled. The Turkish demand is the shared point. A pilot’s name and a secret meeting appear in only one account."
+  "note": "The Office of the Historian dates the quarantine order to 22 October 1962, Khrushchev’s public pledge of removal to the morning of 28 October, the end of the quarantine to 20 November, and the Jupiter withdrawal from Turkey to April 1963. History.com records the 14 October photographic start, the televised quarantine, U Thant’s appeal, DEFCON 2, and the 25 October approach to Bucharest by Essex and Gearing. History.com narrates the quarantine and the Bucharest intercept without repeating Khrushchev’s 28 October pledge.",
+  story: {
+    cause: "Spy planes spotted secret rocket pads on a nearby island.",
+    what: "A faraway leader told the world. He sent warships to block arrivals.",
+    consequence: "The other boss agreed to haul the rockets home.",
+  },
 };
 
 export const koreanArmistice1953: EraEvent = {
@@ -337,33 +372,38 @@ export const koreanArmistice1953: EraEvent = {
     "nam_il"
   ],
   "levels": {
-    "primary": {
-      "cause": "Fighting in Korea was still going on when two generals met at Panmunjom to sign an armistice.",
-      "what": "On 27 July 1953 General Harrison and General Nam Il signed the armistice documents at Panmunjom.",
-      "consequence": "At 10 p.m. that night the fighting stopped and the armistice began."
+    primary: {
+      cause: "Years of battle had failed to make one country, so each command sent a senior officer to agree a military stop rather than fight on.",
+      what: "William Harrison and Nam Il wrote their names on the truce papers that July morning, in the huts put up for the ceremony, and they barely looked at one another.",
+      consequence: "Those signatures closed the conflict. Each Korean state stayed on its own ground, and no reunion of the peninsula followed the meeting.",
     },
-    "secondary": {
-      "cause": "The Korean conflict had not closed when delegations came to the village of Panmunjom. Their errand was a military agreement that would halt the shooting, and the generals chosen to finish the papers were Harrison and Nam Il. The war itself is the setting both records give for that meeting.",
-      "what": "The shared date of the ceremony is 27 July 1953. On that day Harrison and Nam Il completed the armistice papers in a building put up at Panmunjom for the occasion. One printing gives a morning minute and the other a round hour, so the telling keeps the day and not the clock time of the pens.",
-      "consequence": "When evening came, the guns fell silent at 10 p.m. and the armistice took effect. The halt is the result both records print. What followed for prisoners, for a line between the forces, and for a later peace are not told in the same words, so they are not stated here."
+    secondary: {
+      cause: "United Nations soldiers and the northern coalition had fought to a stalemate that neither army could convert into rule of the whole country. A commanders’ instrument was the remaining way to silence the front. It would not choose a single government, and it would not pretend the political quarrel was over.",
+      what: "Eighteen multilingual copies were completed in the signing hut. The United Nations delegate and the communist delegate scarcely acknowledged each other. No speech carried the work. The documents themselves, prepared as a military instrument between the opposing commands, were the whole of the morning’s public act.",
+      consequence: "Active warfare on the peninsula stopped because of that instrument. Northern and southern authorities kept nearly the ground each had held when the invasion war opened. What the morning produced was a pause in killing, not a merged republic and not a map drawn as one nation.",
     },
-    "university": {
-      "cause": "Hostilities on the Korean peninsula were unfinished when the opposing commands brought Harrison and Nam Il to Panmunjom. The village is the site both narratives name for the closing ceremony of the shooting. Neither narrative is used here for a claim about which army crossed a parallel in 1950, because that opening morning appears in only one of them. The background that both sustain is narrower and firmer: a war was still being fought, and these two generals were the men who put their names to the instrument that was meant to stop it. Panmunjom, not a capital, is the place of the act.",
-      "what": "The instrument was an armistice, and the day both narratives give is 27 July 1953. Harrison and Nam Il finished signing the documents in a structure erected at Panmunjom for the ceremony. One narrative has them scarcely acknowledging one another, and the other says they did not exchange words. Those are neighbouring descriptions of the same cold meeting, and the prose here keeps only the act of signature, which is explicit in each. A morning hour is printed in both, but not as the same minute, so no minute is repeated as if the clocks agreed. The year sits on the date in each record, including the section of the diplomatic volume that labels 27 July 1953 as the day the armistice was attained.",
-      "consequence": "At 10 p.m. the fighting stopped and the armistice began. That evening hour is the point on which the two narratives coincide, one calling it the moment the truce went into effect and the other the moment the armistice began. The cessation is therefore stated as a halt in combat under an armistice, not as a settlement of every political question between the Korean authorities. Later arguments about whether a permanent peace was signed, and about how many people had died, belong to single narratives and are omitted from this result."
-    }
+    university: {
+      cause: "Diplomatic history treats this ceasefire as the product of exhaustion inside a Cold War limit. Washington and Moscow would not enlarge the conflict merely to break a positional deadlock, and neither coalition could impose one Korean government at an acceptable risk. Walter G. Hermes, in Truce Tent and Fighting Front, and Mark W. Clark, in From the Danube to the Yalu, describe the last hours as combat still underway while envoys finished paper. The cause of the signature was therefore strategic, not triumphal. A frozen line was the settlement both high commands would accept, because reunion by force had already failed.",
+      what: "At twelve minutes past ten on 27 July 1953, Harrison and Nam Il finished inside a structure raised for that single ceremony at Panmunjom, and they exchanged no words. The instrument bound the United Nations commander-in-chief to the commanders of the Korean People’s Army and the Chinese People’s Volunteers. Clark added his countersignature later the same afternoon at Munsan-ni, with senior advisers and a Republic of Korea officer present. Burial data for the dead of each side were to be exchanged, a clause that marks the settlement as an accounting of losses as well as a halt.",
+      consequence: "Ink did not bring instant quiet. For twelve hours guns and mortars still worked the front, United Nations aircraft struck northern targets, and United States ships shelled the coast. Only at ten that night did the ceasefire take effect. The invasion war was over, yet two republics remained divided on nearly the territory each had occupied at the start. The South Korean state was restored in the narrow sense that the attack upon it had stopped. No peace treaty united the peninsula, and the demarcation line outlived the morning’s ceremony.",
+    },
   },
   "sources": [
     {
-      "url": "https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state",
-      "publisher": "National Archives"
+      url: "https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state",
+      publisher: "National Archives",
     },
     {
-      "url": "https://history.state.gov/historicaldocuments/frus1952-54v15p2/d723",
-      "publisher": "Office of the Historian"
-    }
+      url: "https://history.state.gov/historicaldocuments/frus1952-54v15p2/d723",
+      publisher: "Office of the Historian",
+    },
   ],
-  "note": "One account dates the outbreak to 25 June 1950 and says the armistice was not a peace treaty. The other prints the morning hour as 10:12, and the first prints 10 a.m. Those hours, the opening day, and the peace-treaty sentence are left out of the telling above. Both place the signatures on 27 July 1953 and the halt in the fighting at 10 p.m."
+  "note": "The National Archives dates the signing to 10 a.m. on 27 July 1953 at Panmunjom, says the war officially ended that day, and records that the two Korean states remained separate. The Foreign Relations volume dates the ceremony to 10:12 a.m., records that Harrison and Nam Il exchanged no words, and places Clark’s countersignature at Munsan-ni, with the ceasefire at 10 p.m. after twelve further hours of fire. Hermes and Clark are the books cited there for that last day.",
+  story: {
+    cause: "Korea was still at war. Two generals came to end it.",
+    what: "On 27 July 1953 they signed an armistice at Panmunjom.",
+    consequence: "The war ended that day. The paper halt had begun.",
+  },
 };
 
 export const alfredOfWessex: EraFigure = {

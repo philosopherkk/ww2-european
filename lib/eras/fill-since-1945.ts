@@ -9,22 +9,22 @@ export const dienBienPhu1954: EraEvent = {
   fronts: ["asia"],
   countries: ["France", "Vietnam"],
   figures: ["ho_chi_minh"],
-  note: "One account times the siege at 57 days and names General Vo Nguyen Giap as the commander who encircled the base. The other times it at four months, calls Ho Chi Minh the leader of the siege, and does not name Giap. The lengths and that second commander are not stated above. Troop totals printed in only one account are omitted.",
+  note: "History.com times the siege at 57 days, dates the French occupation of the outpost to November 1953, and stresses Chinese aid, American military aid, and the hope of supply by air. The Office of the Historian times a four-month siege led by Ho Chi Minh, states that France then left the region, and links Eisenhower’s domino image to a further twenty years of American involvement. The fall of the garrison on 7 May 1954 is the point they share.",
   levels: {
     primary: {
-      cause: "France held Dien Bien Phu near the border with Laos, and Ho Chi Minh’s Viet Minh had the French there under siege.",
-      what: "On 7 May 1954 the Viet Minh defeated the French at Dien Bien Phu, and the siege of that position ended.",
-      consequence: "The French then left Indochina, and Vietnam was divided along the 17th parallel at the Geneva conference.",
+      cause: "French troops had planted a base in a valley beside the Laotian frontier, and Vietnamese fighters cut every road that could feed the position.",
+      what: "On 7 May 1954 Ho Chi Minh’s Viet Minh overran the garrison after holding it under siege, and the defenders could not be saved by aircraft.",
+      consequence: "With the mountain camp lost, France abandoned the struggle and pulled its forces out of Indochina.",
     },
     secondary: {
-      cause: "France was still fighting to remain in Indochina, and a French force held Dien Bien Phu near the border with Laos. The Viet Minh besieged that force. Ho Chi Minh is named with the besieging side in each record. One record says he led the siege. The other says the Viet Minh forces were his. The siege of the French base is the setting of the defeat that followed.",
-      what: "On 7 May 1954 the French were defeated at Dien Bien Phu. One record says their positions collapsed at the end of the siege. The other says the garrison fell. Ho Chi Minh stands with the victors in both, as the leader of the siege or as the man whose Viet Minh forces won. The day, the place, and that defeat are what the two records share.",
-      consequence: "The defeat ended France’s colonial effort in Indochina, and the French left the region. At Geneva, Vietnam was divided along the 17th parallel. One record says the victory cleared the way for that division. The other says the parties agreed a division along the same line. The parallel and the conference are in both. Who would hold the north is not in both.",
+      cause: "From 1949 a nationalist guerrilla campaign, strengthened by aid from newly communist China, wore down a European expedition that also received weapons and money from the United States. Weary of jungle combat, that expedition in November 1953 seized a small mountain outpost on the Vietnamese border near Laos and trusted aeroplanes to keep it alive.",
+      what: "The occupiers soon found every track blocked. Supply from the air was a hope, not a road. In the northwest the encircled stronghold then fell to the communist nationalist army. The date of the collapse was 7 May 1954, and the place was the outpost the French had chosen because they were tired of fighting under the trees.",
+      consequence: "Paris left the region after the outpost surrendered. A colonial effort to hold Vietnam, Laos, and Cambodia closed on that valley floor. The victory belonged to the movement that had accepted a long encirclement rather than a single open battle in the lowlands.",
     },
     university: {
-      cause: "By 1954 France was still at war in Indochina, and its army was at Dien Bien Phu, close to Laos. The Viet Minh had the French under siege there. The two narratives both put Ho Chi Minh with that side, but they do not describe his part in the same words. The diplomatic narrative calls him a Vietnamese nationalist and says the siege was led by him, giving it a length of four months. The other narrative calls him a communist leader, says the forces were his Viet Minh, counts a siege of 57 days, and names General Vo Nguyen Giap as the commander who encircled the base with troops and heavy artillery. The background both sustain is the siege itself: French soldiers at Dien Bien Phu, near Laos, pressed by the Viet Minh of Ho Chi Minh.",
-      what: "The date printed in both narratives is 7 May 1954, and on that day the French at Dien Bien Phu were defeated. One narrative says the positions collapsed after 57 days. The other says the garrison fell after four months. The verbs differ, and so do the lengths, so neither length is treated as agreed. The agreed result is the defeat of the French at that place on that day. Ho Chi Minh is inside the diplomatic sentence that dates the fall, which calls the siege his. In the other narrative the dated sentence speaks of the collapse, while his name is attached to the Viet Minh forces that won. Giap is left out of the result because one narrative never mentions him.",
-      consequence: "Once the base had fallen, France’s colonial effort in Indochina was finished and the French left the region. Both narratives then place a division of Vietnam along the 17th parallel at the Geneva conference. One says the victory cleared the way for that division. The other says French and Vietnamese delegates met at Geneva and agreed a cease-fire plus a temporary division along the same parallel, with French forces remaining in the south. Temporary, the cease-fire, and the assignment of north and south are details of that single narrative. What both support is the French departure and a division of Vietnam along the 17th parallel at Geneva. American steps after the conference are not the same in each narrative, so they are not part of this result.",
+      cause: "The valley battle sits inside two linked crises: a late colonial war, and an American decision to treat Southeast Asia as one strategic board. President Eisenhower argued that if Vietnam passed to communism, neighbouring countries would follow like falling dominoes. Support for the failing French regime was also the price of French help with the North Atlantic Treaty and with the rebuilding of West Germany. By the Korean armistice of 1953, aid from Washington had already tied the United States to a defence it did not know how to leave. Chinese help for the guerrilla movement and American help for the expedition made the bowl a proxy battlefield before the last assault.",
+      what: "The camp was heavily fortified and sat deep in a bowl, astride communications that ran towards the Laotian border. Besiegers closed the tracks while the garrison still believed aircraft could keep it fed. Chronologies of the ordeal differ: fifty-seven days of encirclement, or four months. Command is ascribed both to Ho Chi Minh himself and to the Viet Minh as a collective force. On 7 May 1954 the fortified position fell. Neither the span nor the naming of the commander changes the military result. The colonial garrison was finished.",
+      consequence: "France then withdrew from Vietnam, Cambodia, and Laos. The United States did not copy that exit. Fear of regional instability, expressed in Eisenhower’s domino image, drew Washington further in against communist nationalists. American policy would not leave Vietnam for another twenty years. Logistics had decided the fight: a fort without an open road, supplied in theory by air, could not outlast an army that owned the surrounding hills. Diplomacy decided the sequel. Colonial administration ended, and a different outside power picked up the commitment.",
     },
   },
   sources: [
@@ -37,6 +37,11 @@ export const dienBienPhu1954: EraEvent = {
       publisher: "Office of the Historian",
     },
   ],
+  story: {
+    cause: "France held a fort near Laos. Fighters had it surrounded.",
+    what: "On 7 May 1954 the fort at Dien Bien Phu fell.",
+    consequence: "French soldiers lost the battle. Their rule in that land was ending.",
+  },
 };
 
 export const hoChiMinh: EraFigure = {
@@ -72,22 +77,22 @@ export const bayOfPigs1961: EraEvent = {
   fronts: ["americas"],
   countries: ["Cuba", "United States"],
   figures: ["fidel_castro", "dwight_d_eisenhower"],
-  note: "One account says about 1,200 exiles came ashore, that more than 100 were killed, and that more than 1,100 were captured. The other names Brigade 2506 and says the force was defeated within two days. Those figures are not stated above. President Kennedy approved the landing in both accounts. A life of him is already told for the quarantine of October 1962, so none is added here.",
+  note: "History.com gives about 1,200 exiles, the loss of supply ships to the Cuban air force, withheld American air support, the absence of an uprising, more than 100 killed, and more than 1,100 captured. The Office of the Historian names Brigade 2506, the launch from Guatemala, defeat within two days under Castro’s direct command, and the later public turn to socialism and to the Soviet Union. Both record Kennedy’s approval and the landing on 17 April 1961.",
   levels: {
     primary: {
-      cause: "President Kennedy approved a landing of Cuban exiles, planned by the CIA, to overthrow Fidel Castro’s government.",
-      what: "On 17 April 1961 those exiles landed at the Bay of Pigs, and Castro’s forces defeated them.",
-      consequence: "The landing failed, and the exile attack did not overthrow Fidel Castro’s government.",
+      cause: "A secret landing, prepared by the CIA and approved by President Kennedy, was meant to overthrow Fidel Castro, whose government had broken Cuba’s old ties with the United States.",
+      what: "On 17 April 1961 the exile force came ashore at the Bay of Pigs and ran into a rapid Cuban counter-attack directed by Castro himself.",
+      consequence: "The invaders lost. Castro’s hold on Cuba grew firmer, and his government moved openly towards socialism and towards Moscow.",
     },
     secondary: {
-      cause: "Cuban exiles were armed and trained by the CIA for an attack meant to overthrow Fidel Castro. President Kennedy had inherited that plan and gave it his approval, a go-ahead in one record and a consent in the other. The target was Castro’s government in Cuba. The place chosen for the men to land was the Bay of Pigs.",
-      what: "On 17 April 1961 the exiles landed at the Bay of Pigs in Cuba. Castro’s armed forces met them, and the attack was defeated. One record says they waded ashore and met rapid counterattacks from his military. The other says the landing force was beaten within two days under his direct command. The day, the beach, and the defeat by his forces are the course both records give.",
-      consequence: "The exile landing was a failure. Fidel Castro was not removed, and his government remained in Cuba. One record calls the attack an utter failure and prints a count of men killed and captured. The other calls it a failed invasion and says his administration was strengthened afterwards. No shared total of casualties appears, so none is given. The result both support is his survival and the defeat of the landing.",
+      cause: "Planners hoped a lightly armed exile contingent would be the spark for an ordinary rising against the new regime. Many military advisers thought an amphibious assault of that kind had little chance, yet the operation went ahead. The political bet was that Cubans on the island would join the beachhead and finish the regime from within.",
+      what: "About 1,200 exiles, carrying American weapons and using American landing craft, waded onto the beach in April 1961. The tiny Cuban air force sank most of the supply ships. Air cover from the United States, which the landing needed, was withheld. The popular rising did not come. Castro’s military answered faster than the plan allowed, and the beachhead collapsed.",
+      consequence: "Over 100 of the attackers were killed, and more than 1,100 were captured. The premier called the raiders agents of Yankee imperialism and used the episode to tighten his control. He also asked for further Soviet military aid. A landing designed as a rallying point became a gift of legitimacy to the government it had tried to remove.",
     },
     university: {
-      cause: "The landing at the Bay of Pigs was not a sudden raid thought up on the day. Cuban exiles had been armed and trained under a CIA plan whose purpose was to overthrow Fidel Castro’s government. President John F. Kennedy inherited the plan and approved the attack. One narrative says he gave the go-ahead even though advisers doubted a lightly armed exile assault could work. The other says that, after talks with his advisers, he gave his consent for the clandestine invasion to proceed, having judged Castro a danger in Latin America. A brigade number, a launching country, and a count of about twelve hundred men are each printed in only one of those narratives. The cause both actually share is simpler: Kennedy approved a CIA exile landing whose aim was to bring down Castro.",
-      what: "On 17 April 1961 the exile force landed at the Bay of Pigs and was defeated by forces of Fidel Castro. That sentence is as far as the two narratives walk together. One says around twelve hundred men waded ashore with American weapons and landing craft, hoped the Cuban people would rise, and instead met rapid counterattacks, while the small Cuban air force sank supply ships. The other says a named brigade landed that day and was beaten within two days by Cuban armed forces under Castro’s direct command. Weapons, ships, a popular rising, a two-day span, and the phrase about command are therefore not treated as common property. What remains is the landing on that April day and the defeat dealt by Castro’s men.",
-      consequence: "The attack failed, and Fidel Castro’s government was not overthrown. One narrative stops the failure in a hard phrase, an utter failure, and then counts more than a hundred attackers killed and more than eleven hundred captured. The other says the failed invasion strengthened his administration, which then spoke openly of socialism and closer ties with the Soviet Union. Those casualty figures, and that later turn toward socialism, are not in both narratives, so they stay out of the result. Kennedy approved the attack in both narratives and is not given a second life. The consequence the narratives share is the broken landing and Castro still at the head of Cuba.",
+      cause: "A left-wing revolution had in 1959 driven out Fulgencio Batista and installed Fidel Castro as premier. The new regime expropriated United States economic assets and built links with the Soviet Union, which Washington read as the loss of a client and as a threat across Latin America. Kennedy learned of a CIA scheme for a clandestine invasion, consulted advisers, and let it proceed. The force, Brigade 2506, was launched from Guatemala. Skyhawks from the carrier Essex flew sorties over the combat area, a naval detail that shows how closely American ships sat to a landing still presented as an exile affair.",
+      what: "Components of Brigade 2506 landed at the Bay of Pigs on 17 April 1961. Cuban armed forces under Castro’s direct command defeated them within two days. The failure was not a long campaign. It was a collapsed assault, over almost from the first contact, once the hoped-for rising failed to appear and the exile brigade met regular troops. The premier did not delegate the battle. His personal command became part of the political story of the victory, and the brigade’s name entered the record of the defeat.",
+      consequence: "The administration in Havana was stronger after the beaches were lost than it had been before the boats left Guatemala. It proceeded to proclaim, in public, an intention to adopt socialism and to pursue closer ties with the Soviet Union. What had been a drift away from Washington became an open alignment. The invasion also fixed, for later crisis, the belief in both capitals that Cuba was now a Soviet partner in the Caribbean. The exile project did not reverse 1959. It confirmed it.",
     },
   },
   sources: [
@@ -100,6 +105,11 @@ export const bayOfPigs1961: EraEvent = {
       publisher: "Office of the Historian",
     },
   ],
+  story: {
+    cause: "Kennedy allowed an exile attack. The aim was to topple Castro.",
+    what: "On 17 April 1961 the exiles landed. The place was the Bay of Pigs.",
+    consequence: "Castro’s men defeated the attackers. His government survived.",
+  },
 };
 
 export const fidelCastro: EraFigure = {
@@ -135,22 +145,22 @@ export const soweto1976: EraEvent = {
   fronts: ["africa"],
   countries: ["South Africa"],
   figures: ["hector_pieterson", "hastings_ndlovu", "sam_nzima", "tsietsi_mashinini"],
-  note: "One account estimates the march at 3,000 to 10,000 students. Another gives a span reaching 20,000. Death figures also differ, among them an official toll of 23, a first-day count of 23, a claim above 200, and a claim of 176 pupils. No crowd and no death toll are stated above. Hastings Ndlovu, aged 15, is named in both, but the accounts do not agree who was shot first. One page also spells Petersen on a square and a poster. The spelling used here is Pieterson.",
+  note: "South African History Online dates the uprising to 16 June 1976, says it began in Soweto and spread countrywide, and calls it a massacre of schoolchildren now marked as National Youth Day. It notes exile organisations, the South African Students’ Movement, and reports that some students seized police weapons. Wikipedia ties the march to Afrikaans as the medium of instruction, estimates 20,000 students, and states that 176 pupils were killed in Soweto by the end of 16 June, with 575 deaths from violence by February 1977. It names Hector Pieterson, photographed by Sam Nzima, records Security Council Resolution 392, and notes that Kissinger’s meeting with Vorster a week later did not discuss Soweto.",
   levels: {
     primary: {
-      cause: "Students in Soweto protested against Afrikaans as a medium of instruction in black schools.",
-      what: "On 16 June 1976 those students marched to a rally at Orlando Stadium, and police shot students dead, including Hector Pieterson, aged 12.",
-      consequence: "The shootings set off unrest that spread through South Africa beyond Soweto.",
+      cause: "Black schoolchildren in Soweto were ordered to learn in Afrikaans, a language many of them called the speech of their rulers. They organised a protest march.",
+      what: "On 16 June 1976 those students marched in the streets of Soweto. Police shot into the crowd and killed schoolchildren, among them Hector Pieterson.",
+      consequence: "The killings did not stay inside one township. Unrest spread across South Africa, and the country still marks the day.",
     },
     secondary: {
-      cause: "Black students in Soweto were required to use Afrikaans as a medium of instruction in school, and they would not accept it. They set out to protest that rule. The gathering point in both records is a rally at Orlando Stadium. The language order, and the students’ march against it, is why the day turned violent. No shared count of the crowd is printed, and none is used.",
-      what: "On 16 June 1976 students went from their schools towards Orlando Stadium for the rally. Police shot students, and some were killed. Hector Pieterson, aged 12, was shot dead that day. One record places him at Orlando West High School and names another boy beside him among the first killed. The other ties his death to the same incident as the first student shot, and spells a square with a different ending on his surname. The day, the stadium, his name as Pieterson, and the age of 12 are common to both.",
-      consequence: "The deaths became more than a single clash on the road to the stadium. Unrest spread across Soweto and through South Africa. One record says the trouble ran on and reached the next year. The other says the uprising sparked unrest throughout the country and gives a pupil total for the end of that day which the first record does not match. Because the totals differ, no number of dead is stated. The shared result is the spread of unrest after the police shootings.",
+      cause: "In 1976 the state required Afrikaans as a medium of instruction in black schools, and pupils in Soweto treated that rule as an attack. The South African Students’ Movement, an organisation of high-school students, had been stirring opposition to it. Afrikaans was widely felt to be the language of white power. A march was the students’ answer, a demonstration meant to show that classrooms had become a political frontier.",
+      what: "On 16 June 1976 pupils poured into the streets of the township and police met them with gunfire. Hector Pieterson was among the children shot. A photograph of his body being carried, his sister running beside the man who held him, became the image of the day. The government defended the police and the harshness of the response. There were reports that some students seized weapons and fired back. The township was in revolt, and the dead of the first day were schoolchildren.",
+      consequence: "The rising spread countrywide and changed South Africa’s political landscape. Organisations in exile had to answer a revolt that had begun with pupils rather than with their own plans. Inside the country, 16 June made the brutality of apartheid unmistakable. South Africa now keeps the date as National Youth Day, a public remembrance of the schoolchildren who were killed and of the uprising that started in Soweto.",
     },
     university: {
-      cause: "The protest of 16 June 1976 grew from a rule that Afrikaans be used as a medium of instruction for black students in Soweto. Both narratives give that language rule as the reason the students moved. One speaks of a government directive that put Afrikaans alongside English, and of a department decree on an equal basis in secondary schools. The other says the students marched because they were being made to learn in Afrikaans, a tongue many of them called the language of the oppressor. Crowd estimates also refuse to match: one page offers a span of three thousand to ten thousand, and another a span reaching twenty thousand. The cause worth stating is the one both pages will bear: students in Soweto marched against having to be taught in Afrikaans.",
-      what: "On the morning of 16 June 1976 students walked towards a rally at Orlando Stadium, and police shot students there. Students were killed. Both narratives name Hector Pieterson, aged 12, among the dead of that day. One says he and fifteen-year-old Hastings Ndlovu were among the first shot dead, at Orlando West High School, and that a photographer, Sam Nzima, made the picture of Pieterson that became the symbol of the uprising. The other says Ndlovu, aged 15, was the first student shot, and that Pieterson was killed in the same incident, his photograph by Nzima making him an international icon. Who was first, and the school as against the road, are not flattened into one line. The line both support is that police killed the twelve-year-old student Hector Pieterson on the day of the stadium march.",
-      consequence: "Police fire on the march set off unrest that left Soweto and spread across South Africa. That spread is the result both narratives describe. They do not describe a common death toll. One gives an official figure of 23 and allows that the wider violence may have killed more than 200. The other says 23 people died in Soweto on the first day and, elsewhere on the same page, that 176 pupils had been killed in Soweto by the end of 16 June, with hundreds more dead by early 1977. Those figures cannot be stacked. Both pages also say 16 June is remembered as Youth Day. No toll is stated. The result given here is the unrest that spread from the shootings.",
+      cause: "The language decree turned a school regulation into a question of who owned the state. Afrikaans as the medium of instruction was read by black pupils, with reason, as the speech of the ruling order imposed on the one institution that touched almost every family. That is why a syllabus decision produced a march rather than a petition that officials could file. The South African Students’ Movement gave the anger a body, but the crowd of 16 June was larger than any committee. It was a generation that had grown up under Bantu Education and had decided the classroom was part of apartheid, not a refuge from it. Comparative protest studies often look for a single spark. Here the spark was administrative, and the fuel was a political order that had already closed peaceful routes to change.",
+      what: "The police response converted a march into a massacre and, by doing so, into a national rising. Sam Nzima’s photograph of Hector Pieterson, carried by Mbuyisa Makhubo with Antoinette Sithole alongside, did the work that casualty tables never do: it made a single child’s death stand for the volley. The state’s public defence of the shooting, and reports that some pupils seized police weapons and fired back, show a day sliding from demonstration to street battle. Counts of the dead diverge sharply, from official restraint to claims of well over a hundred pupils in Soweto before night and several hundred more across the country in the months that followed. No honest account pretends those figures are one number. What they share is the identity of many of the dead. They were students.",
+      consequence: "Soweto reordered the politics of the 1970s. A revolt of schoolchildren spread far beyond the township, pulled exile organisations into a new tempo, and gave the anti-apartheid cause an image that foreign governments could not easily set aside. The United Nations Security Council answered with Resolution 392, a formal condemnation of the shooting and of the system behind it. A week later Henry Kissinger met Prime Minister Vorster in West Germany to discuss Rhodesia, and the uprising was not on that agenda, a silence that measured how slowly great-power diplomacy caught up with the streets. South Africa’s later choice of 16 June as National Youth Day is the domestic settlement of the same memory: the state that once justified the police now asks the country to remember the pupils.",
     },
   },
   sources: [
@@ -163,6 +173,11 @@ export const soweto1976: EraEvent = {
       publisher: "Wikipedia",
     },
   ],
+  story: {
+    cause: "Children hated a strange language forced into their classrooms.",
+    what: "They walked toward a sports ground. Officers fired. A boy of twelve died.",
+    consequence: "Anger then raced through towns far from that neighbourhood.",
+  },
 };
 
 export const hectorPieterson: EraFigure = {
@@ -198,22 +213,22 @@ export const india1947: EraEvent = {
   fronts: ["asia"],
   countries: ["India", "United Kingdom", "Pakistan"],
   figures: ["jawaharlal_nehru", "mahatma_gandhi"],
-  note: "One account dates his death to 27 May 1964, says he sent troops into Kashmir in October 1947, and names Lord Mountbatten. The other gives the death as 1964, a birth day of 14 November 1889, nine years in jail, and a partition toll of several hundred thousand. His election as Congress president is 1928 in one account and 1929 in the other. None of those unmatched points is stated as agreed above.",
+  note: "HISTORY.com links Nehru to Gandhi and to the Quit India arrests that followed 8 August 1942, and it notes turmoil beside the celebrations. The BBC records Mountbatten’s case for partition, Nehru’s reluctant agreement, the October 1947 Kashmir deployment, a United Nations ceasefire, socialist reform, and his death in 1964. His premiership on 15 August 1947 is the point they share.",
   levels: {
     primary: {
-      cause: "Jawaharlal Nehru was a leader of India’s campaign against British rule, and he followed Mahatma Gandhi in that movement.",
-      what: "On 15 August 1947 India became independent from British rule, and Jawaharlal Nehru became its first prime minister.",
-      consequence: "He remained prime minister until he died in 1964. Independence divided the country, and Kashmir was already disputed.",
+      cause: "Nationalist campaigning had made colonial rule of the subcontinent impossible to keep, and Jawaharlal Nehru stood ready to head a sovereign ministry.",
+      what: "Independence was proclaimed on 15 August 1947, and that statesman accepted the inaugural premiership, ending direct administration from the empire.",
+      consequence: "Authority passed to an Indian cabinet. The handover of sovereignty was complete, and an Indian ministry now spoke for the state.",
     },
     secondary: {
-      cause: "Jawaharlal Nehru came to the independence of India as a nationalist leader shaped by Mahatma Gandhi. One record calls him Gandhi’s political heir in the campaign against British rule, jailed before the British left. The other calls him Gandhi’s successor, a man who negotiated the leaving of the empire and who opposed a religious division before accepting it. A viceroy’s name, and the year he first headed the Congress, are not the same in both records, so neither is used. The cause both give is his leadership, in Gandhi’s line, as British rule ended.",
-      what: "On 15 August 1947 India became independent and Nehru became its first prime minister. Both records state that day and that office. One says the country finally gained its independence and that he took the post amid celebration and turmoil. The other says he became the first prime minister of independent India and held the post until his death. The wording differs. The change of status does not: a free India, with Nehru at its head, on 15 August 1947.",
-      consequence: "Nehru stayed prime minister until his death in 1964, one record giving a day in May and the other the year alone. Independence came with a division. One record describes partition into India and Pakistan and deaths in the hundreds of thousands, with a quarrel over Kashmir. The other says he faced conflict with Pakistan over Kashmir, disputed at independence, and sent troops. The toll, the May date, and the troops are not in both. The result both support is his ministry, a divided independence, and a Kashmir dispute.",
+      cause: "By the mid-1940s mass politics had rendered governance from Whitehall untenable. Jawaharlal Nehru had become the public spokesman of the self-rule campaign, so any settlement had to place him at the head of a ministry once legal authority changed hands.",
+      what: "The transfer fell on 15 August 1947. When that morning came, Nehru assumed office as first prime minister, so the public announcement of independence was matched by a named head of government.",
+      consequence: "Thereafter India conducted politics under his premiership. Colonial command yielded to a ministry answerable to Indians. Ministers issued decisions in the state’s own name, without sending them back to London.",
     },
     university: {
-      cause: "The background both narratives give Nehru is the end of British rule and his place beside Gandhi. He was born in Allahabad, educated at Harrow and at Trinity College, Cambridge, and trained in law at the Inner Temple, and both note his marriage to Kamala and a daughter, Indira. Both also say the British imprisoned him. One narrative dates a birth to 14 November 1889, gives nine years in jail, and recalls Amritsar. The other gives 1889 without the November day, says he joined Congress in 1919, and names Mountbatten as the viceroy who pressed a division. A Congress presidency is dated 1929 in one narrative and 1928 in the other. Those particulars stay unmerged. The cause both will bear is Nehru following Gandhi as India left British rule.",
-      what: "On 15 August 1947 the shared event is plain. India became independent, and Jawaharlal Nehru became the first prime minister. One narrative sets the sentence in a section on his years in office and adds the turmoil of partition in the same breath. The other makes the date the opening of his ministry and says he kept the office until he died. No ceremony, no midnight speech, and no statute are described in both, so none is asserted. What the narratives support is the independence of India on that August day and Nehru as its first prime minister.",
-      consequence: "His ministry ran from that day until his death in 1964. Both narratives carry the story past the celebration. One stresses displacement after partition into India and Pakistan, a Kashmir dispute, and deaths numbered in the hundreds of thousands, then a war with China in 1962 that broke his health. The other dates his death to 27 May 1964, says that in October 1947 he sent troops into Kashmir, and that a war with China in 1962 weighed on the same decline. The toll, the May day, the troops, and any verdict on that war are single-narrative details. Both agree that he served until 1964, that independence was a division, that Kashmir was disputed, and that the 1962 war with China marked his last years.",
+      cause: "Historians of decolonisation treat the late 1940s as the moment when Britain could no longer administer South Asia against organised nationalist opposition. HISTORY.com frames Jawaharlal Nehru as Mahatma Gandhi’s political heir and recalls the Quit India resolution of 8 August 1942, after which the colonial authorities arrested Congress leaders, including Nehru and Gandhi. The BBC opens with his birth in Allahabad and his schooling at Harrow, Trinity College, Cambridge, and the Inner Temple, then presents the statesman who would take office. The biographical route into 1947 differs. The destination, a nationalist leader entering the premiership, does not.",
+      what: "On 15 August 1947 Nehru became prime minister of independent India, a calendar point given by the BBC and by HISTORY.com. The BBC adds that Louis Mountbatten, the last viceroy, urged division as the fastest workable course and that Nehru agreed with reluctance. HISTORY.com emphasises the celebration of newly acquired freedom together with considerable turmoil, and it does not name Mountbatten. The open question is which political bargain belongs beside the oath. The oath itself, and the date of it, are not in dispute.",
+      consequence: "The BBC states that Nehru kept the premiership until his death in 1964, introduced moderate socialist reform and industrialisation, served as foreign minister, and in October 1947 sent troops into Kashmir during a dispute with Pakistan. A United Nations ceasefire followed, yet the BBC says the territory stayed deeply unstable. HISTORY.com does not record that October deployment or the 1964 death in its sketch of the handover. It leaves the scene as turmoil amid celebration. Scholarship therefore keeps the founding of the premiership apart from the frontier crisis and from the length of Nehru’s life in office.",
     },
   },
   sources: [
@@ -226,6 +241,11 @@ export const india1947: EraEvent = {
       publisher: "BBC",
     },
   ],
+  story: {
+    cause: "Britain still held India. Nehru wanted its people to be free.",
+    what: "On 15 August 1947 India became independent. Nehru was prime minister.",
+    consequence: "He began to lead the new country. British control had finished.",
+  },
 };
 
 export const jawaharlalNehru: EraFigure = {
@@ -261,22 +281,22 @@ export const suez1956: EraEvent = {
   fronts: ["africa"],
   countries: ["Egypt", "United Kingdom", "France", "Israel"],
   figures: ["gamal_abdel_nasser"],
-  note: "One account dates the Israeli attack to 29 October 1956, gives a distance of 10 miles, and a United Nations ceasefire on 6 November, and says compensation was offered. The other speaks of late October, landings in early November, a withdrawal in December, and an Israeli departure in March 1957, and it adds a dam on the Nile. Those dates and the dam are not stated as agreed facts above. The nationalisation itself is 26 July 1956 in both.",
+  note: "History.com stresses tolls for a Nile dam, an Israeli invasion in late October, landings in early November, British and French withdrawal in December, and an Israeli departure in March 1957. The Office of the Historian records the offer of compensation, the Israeli advance of 29 October to within ten miles of the canal, the protecting-the-canal pretext, and American pressure for a United Nations ceasefire on 6 November, shaped by the Hungarian crisis of the same week. The nationalisation on 26 July 1956 is common to both.",
   levels: {
     primary: {
-      cause: "Britain and France still controlled the Suez Canal in Egypt, through a company that had held the waterway since it was built.",
-      what: "On 26 July 1956 Egyptian President Gamal Abdel Nasser nationalised that canal and took it out of British and French hands.",
-      consequence: "Israel then invaded, Britain and France landed troops in Egypt, and the United States and the United Nations pressed those governments to stop.",
+      cause: "A foreign company had run the waterway since it was built, and oil for Europe moved along it cheaply, while Egyptian leaders wanted the route under their own flag.",
+      what: "President Gamal Abdel Nasser took the canal company into Egyptian hands on 26 July 1956 and ended British and French control of the ditch.",
+      consequence: "Israeli units then crossed the Sinai, British and French forces occupied the canal zone, and pressure from the United States and the United Nations made those armies stop.",
     },
     secondary: {
-      cause: "The Suez Canal in Egypt was still a British and French holding. One record calls it a joint enterprise that had owned and operated the waterway since construction in 1869, after months of tension among Egypt, Britain, and France. The other says French engineers finished it in 1869 and that London and Paris kept control for 87 years, while Egypt pressed British troops to leave the canal zone. A dam on the Nile, funded by tolls, is a motive in only that second record. Both describe a canal still in British and French hands.",
-      what: "On 26 July 1956 Gamal Abdel Nasser, president of Egypt, nationalised the canal. One record says he announced the nationalisation of the company that owned and operated it. The other says the crisis opened when he nationalised the British and French-owned canal, and the page dates that opening to 26 July 1956. An offer of full compensation to the company sits in the first record only. The day, his office, and the transfer of the canal are what the two records share.",
-      consequence: "Israel attacked Egypt after the nationalisation, and Britain and France sent troops. One record dates the Israeli advance to 29 October 1956, to within 10 miles of the canal, with British and French soldiers landing a few days later, and a United Nations ceasefire pressed on 6 November. The other says Israel invaded in late October, that the allies landed in early November, and that they withdrew in December, with Israeli forces leaving in March 1957. The mileage, 6 November, December, and March are not printed twice. Both show American and United Nations pressure.",
+      cause: "Cairo, London, and Paris had been growing angrier for months. The Egyptian president resented what he regarded as a European attempt to keep colonial authority alive. British and French ministers already suspected that challenge, and they heard the seizure of their joint enterprise as an assault on interests they still meant to defend.",
+      what: "On 26 July 1956 he announced that Egypt would own and operate the company which had held the waterway since 1869. A shipping route that carried inexpensive Middle Eastern oil towards Europe left the hands of the two capitals. The decree was a claim of sovereignty over the ditch, not a change of flag on a single ship, and he said the former owners would be paid in full.",
+      consequence: "Israeli formations entered the Sinai in late October and pushed towards the waterway. British and French units landed a few days later and occupied the canal belt, claiming they stood between the belligerents. Soviet, American, and United Nations pressure then compelled London and Paris to accept a ceasefire. The occupiers did not remain to govern Egypt.",
     },
     university: {
-      cause: "By the summer of 1956 a waterway in Egypt was still run for Britain and France. The diplomatic narrative names a joint company, owner and operator since the works of 1869, and months of rising ill will among Egypt, Britain, and France. It adds that the Egyptian president offered shareholders full payment, and that London and Paris, long suspicious of his challenge to their influence, were outraged. The popular narrative instead recalls French engineers, an 87-year span of foreign control, Europe’s use of the route for oil, and a hope that dues would finance a huge dam on the Nile. Shareholder payment, the dam, and the oil are each told once. The setting both sustain is a British and French canal in Egypt.",
-      what: "The date both narratives print is 26 July 1956, and the actor is Egyptian president Gamal Abdel Nasser. On that day the canal was nationalised. The diplomatic narrative has him announcing the step in public, taking the operating company into Egyptian hands, and offering to pay its owners. The popular narrative, headed as the entry for that same July day, says the crisis begins with his nationalisation of a British and French canal, and then repeats the act as a July 1956 decision. Verbs differ, announcement against a beginning, and so does the object, a company against the canal itself. Neither difference changes the agreed act: Nasser, president, ended British and French control of the Suez Canal on that day.",
-      consequence: "What followed is told with calendars that refuse to match. Both narratives move from the nationalisation to an Israeli attack and then to British and French troops in Egypt. One dates the Israeli thrust at 29 October, to within ten miles of the waterway, and says the allies came ashore a few days later, after talks aimed at overthrowing the president. It then has Washington forcing a United Nations ceasefire on 6 November. The other puts Israel in late October and the landing in early November, then credits Soviet as well as American and United Nations pressure for a December withdrawal, with Israeli soldiers gone in March 1957. Miles, a resignation, December, and March cannot be stacked. The result both will bear is the attack, the landings, and American pressure joined to the United Nations.",
+      cause: "The decree belongs to decolonisation as much as to the history of oil. Nationalisation of a company opened in 1869 was, on one reading, a fiscal stroke: tolls were to finance a massive dam on the Nile. On another reading it was a political rejection of residual European power, and the offer of full economic compensation did not cool cabinets that heard an insult to their influence. The two motives sit together without difficulty. What opened the crisis was the decree itself. Invasion came later, after London and Paris decided that talks would not restore the old regime of the canal.",
+      what: "Israeli forces attacked across the Sinai on 29 October 1956 and advanced to within ten miles of the waterway. Under the pretext of protecting the canal from both belligerents, Britain and France landed their own troops a few days afterwards. The pretext covered a prepared intervention. Eisenhower’s administration, unwilling to be tied to a colonial expedition in the same week it denounced Soviet intervention in Hungary, and worried that Moscow might assist Cairo if Washington blessed the attack, pressed the allies towards a United Nations ceasefire.",
+      consequence: "That ceasefire was accepted on 6 November. The military venture stopped short of restoring the company to its old owners. British and French troops withdrew in December, and Israeli forces departed in March 1957. Nationalisation survived the expedition. The canal remained an Egyptian waterway, and a late imperial use of force had failed in public, under American, Soviet, and United Nations constraint. The crisis reordered prestige more than it reordered the ditch itself.",
     },
   },
   sources: [
@@ -289,6 +309,11 @@ export const suez1956: EraEvent = {
       publisher: "Office of the Historian",
     },
   ],
+  story: {
+    cause: "Britain and France still ran the canal. Egypt wanted it back.",
+    what: "On 26 July 1956 Nasser nationalised the Suez Canal.",
+    consequence: "Israel attacked. Then British and French soldiers landed. Pressure sent them home.",
+  },
 };
 
 export const gamalAbdelNasser: EraFigure = {
@@ -324,22 +349,22 @@ export const berlinWall1961: EraEvent = {
   fronts: ["german_lands"],
   countries: ["East Germany", "Soviet Union"],
   figures: ["walter_ulbricht"],
-  note: "One account says the fence was found on the morning of 13 August 1961, raised on Ulbricht’s orders, and dates the opening of the wall to 9 November 1989. The other times the troops at 1 a.m. on 13 August, calls the plan Operation Rose, and gives refugee totals and a death toll that the first account does not match. Nikita Khrushchev and John F. Kennedy are named in both, and lives of them are already told, so none is added here.",
+  note: "History.com dates an overnight closure on 13 August 1961 by tens of thousands of East German soldiers and police, says crossers were shot on sight, and cites Hope Harrison’s remark that Berlin had been one city. The Office of the Historian dates the discovery to the morning of 13 August, attributes the order to Ulbricht, links Khrushchev’s choice to the wish to avoid nuclear escalation, and states that the wire became cement walls and guard towers in order to stop migrants and western influence. Both place the barbed wire on 13 August 1961.",
   levels: {
     primary: {
-      cause: "East Germans were leaving through West Berlin, and the East German leadership wanted that open route shut.",
-      what: "On 13 August 1961 East German leader Walter Ulbricht had barbed wire put up, dividing East Berlin from West Berlin.",
-      consequence: "The wire stopped movement between the two halves of the city, and it was later made into a wall that stood until 1989.",
+      cause: "Refugees were using open Berlin to leave the east for a better life in the west, and Walter Ulbricht meant to shut that route before the outflow emptied his state.",
+      what: "On 13 August 1961 East German soldiers and police threw barbed wire around West Berlin and split the city into two sides that people could not cross.",
+      consequence: "Movement between the halves stopped at the wire. The barrier was the start of the Berlin Wall, the line that kept the eastern sector sealed from the western sectors.",
     },
     secondary: {
-      cause: "Berlin was the gap through which people left communist East Germany for the West. One record calls it a mass departure from the eastern side, a flow the East German government and Moscow both wanted ended. The other calls Berlin the crossing used by refugees, and it says the open city angered East Germany’s leader. A yearly total of departures, and a figure in the millions, are printed in only one record, so no number of people is used. The cause both describe is the flight through Berlin, which the East German leadership meant to stop.",
-      what: "On 13 August 1961 barbed wire went up across Berlin, and Walter Ulbricht is the East German leader both records attach to that day. One record says Berliners awoke to a fence raised overnight on his orders, separating West from East. The other says the open door shut overnight on that date, when East German soldiers and police ringed West Berlin with wire, and that he had chosen the night. The hour, a code name, and the phrase about orders are not in both. The day, the wire, and Ulbricht are.",
-      consequence: "The barrier split Berlin and stopped people crossing from one side to the other. One record says the wire was soon built out with cement walls and guard towers, and that it stayed until 9 November 1989, when the border reopened. The other says the fences became a concrete wall with watchtowers, torn down in 1989. A count of panels, escapes, and deaths sits in that second record only. No toll is stated. The shared result is a divided city, a later solid wall, and an ending in 1989.",
+      cause: "After 1945, Germany and Berlin were each split among American, French, British, and Soviet occupation zones. West Berlin stayed under western authority while sitting deep inside the eastern state. In 1948 a land blockade forced a year of air supply. By the late 1950s the city was too populous and too prosperous for another airlift, and a new crisis could not be fed from the sky.",
+      what: "Unwilling to risk nuclear escalation over the city, Nikita Khrushchev let the eastern leadership act on the ground. Tens of thousands of soldiers and police encircled the western sectors overnight. Armed guards closed the crossings. Hope Harrison, a historian of the division, has described the earlier Berlin as one city. That description ended when the wire made two cities of it.",
+      consequence: "Anyone who tried to cross the new barrier was shot. The refugee stream that had angered the eastern leadership was cut. Western governments kept their sectors, but they lost the open door through which the east had been leaking people. The wire was an immediate political success for the government that had demanded it, and a permanent scar across streets that families had used the day before.",
     },
     university: {
-      cause: "The closing of Berlin answered a flight from east to west through a city that was still open. One narrative traces a mass exodus from the communist sector and a Soviet demand, from 1958, that Western powers leave West Berlin. The popular narrative describes an unsealed city inside East Germany, used as the way out, and a communist leader furious at the loss of people. It prints a yearly range of 200,000 to 300,000 departures and also speaks of millions of refugees. Those counts are absent from the other narrative, so none is treated as agreed. Lives of Khrushchev and of Kennedy are already told for other days. What both narratives give is the exodus through Berlin and an East German will to end it.",
-      what: "Both narratives place the barbed wire on 13 August 1961 and name Walter Ulbricht, the East German leader, with that barrier. The diplomatic narrative says that on the morning of that day Berliners found a fence which had gone up overnight on his orders, splitting West from East. The popular narrative says the door shut overnight on 13 August, when East German soldiers and police encircled West Berlin, and that Ulbricht had picked the date for an operation he called Rose, starting at one in the morning. Morning against one o’clock, orders against a chosen launch, and a code name are not flattened into one line. The line both support is that Ulbricht’s East Germany cut Berlin with barbed wire on 13 August 1961.",
-      consequence: "Once the wire was up, ordinary crossing stopped, and the fence became a wall that lasted until 1989. The diplomatic narrative adds cement, guard towers, an American condemnation, a tank confrontation that ended when Kennedy and Khrushchev pulled forces back, and an opening on 9 November 1989. The popular narrative replaces the wire with tens of thousands of concrete panels and hundreds of towers, records deaths, and dates the demolition only to 1989. Panel totals, a death toll, the November day, and the tank scene are not common property. Kennedy and Khrushchev are not given another life here. The shared consequence is a city divided by a barrier that hardened into a wall and came down in 1989.",
+      cause: "The barrier was a demographic and ideological fix. Migration out of the communist sector, through an open western island, threatened the workforce and the credibility of the eastern state. Ulbricht wanted the door shut. Khrushchev, having faced the possibility that a grab for the whole city might become a nuclear crisis, accepted a local seal instead of a march on the western garrisons. The 1948 airlift had shown that starving the island could fail. Sealing it from the surrounding territory was a different instrument: it did not try to evict the western powers, and it did stop the daily loss of people.",
+      what: "On the morning of 13 August 1961, residents found that a barbed-wire fence had gone up overnight on Ulbricht’s orders, separating the two halves and preventing movement. The operation used the National People’s Army and the police in construction gangs as well as in guard lines. The fence was soon expanded with cement walls and watchtowers. Anyone attempting to cross was shot on sight. The order and the closure both belong to 13 August 1961, when the two halves of the city ceased to be one open place.",
+      consequence: "The wall stopped further western influence on the east and stopped the flow of migrants out of the communist sector. It became the most familiar image of the Cold War in Europe, more than the blockade that had preceded it, because it was visible, permanent, and lethal. Diplomacy did not take it down in 1961. Western forces stayed in their sectors, and the eastern state kept its people by concrete and by guards. The strategic bargain was stability bought by immobility: no shot between the superpowers, and no lawful path from one Berlin to the other.",
     },
   },
   sources: [
@@ -352,6 +377,11 @@ export const berlinWall1961: EraEvent = {
       publisher: "Office of the Historian",
     },
   ],
+  story: {
+    cause: "People were fleeing East Germany through Berlin. The rulers wanted it stopped.",
+    what: "On 13 August 1961 wire cut the city. Soldiers stood guard on the line.",
+    consequence: "East and West were separated. The wire became a wall.",
+  },
 };
 
 export const walterUlbricht: EraFigure = {
@@ -674,22 +704,22 @@ export const prc1949: EraEvent = {
   fronts: ["asia"],
   countries: ["China"],
   figures: ["mao_zedong"],
-  note: "One account says he named himself head of state and that Zhou Enlai was named premier. The other calls him the Chinese Communist leader, adds the initials PRC, and does not name Zhou or that office. Chiang Kai-shek is named in both, but one ties his regime to the proclamation and the other places him in earlier talks and in the fighting that followed. He is not given a life. An abduction in 1937 is outside this era and is not retold.",
+  note: "HISTORY.com says Mao named himself head of state and names Zhou Enlai as premier. The Office of the Historian adds Chiang Kai-shek’s flight to Taiwan, the August 1949 China White Paper, and American recognition of the Republic of China on Taiwan until the 1970s. The 1 October 1949 proclamation is the shared event.",
   levels: {
     primary: {
-      cause: "Mao Zedong’s Communist forces were fighting the Chinese Nationalists in a civil war that had not been settled.",
-      what: "On 1 October 1949 Mao Zedong proclaimed the People’s Republic of China and declared that state into being.",
-      consequence: "The proclamation closed the civil war with the Nationalists, and the People’s Republic was the government he announced.",
+      cause: "Mao Zedong had become the Communist leader who would give a reconstituted China its public name and its claim to govern.",
+      what: "On 1 October 1949 he proclaimed the People’s Republic of China, and the announcement itself was the founding act of that regime.",
+      consequence: "The republic he named thereby claimed to be China’s government, and Communist authority presented itself as the state.",
     },
     secondary: {
-      cause: "Behind the announcement lay an unfinished war. Armies of the Communist Party were still engaged with Nationalist opponents. A popular history treats the long battle as the road that climbed toward the day of the announcement. A diplomatic history says full-scale fighting between those two parties, which had flared once an earlier world war ended, was the conflict the announcement brought to a stop. The open war is the setting both pages share.",
-      what: "Both pages date the act to 1 October 1949. Mao Zedong then made the People’s Republic of China public. One calls him a revolutionary and says he officially proclaimed the existence of the republic. The other calls him leader of the Chinese Communists and says he declared its creation, adding the initials PRC beside the name. Revolutionary, officially, and those initials are each printed once. The common act is his public declaration of the republic on that October day.",
-      consequence: "After the republic had been declared, the war against the Nationalists was over in each telling. One names the proclamation as the climax of years of battle with their regime. The other says the announcement ended that costly war. A climax and a formal end are different verbs, so neither finer verb is kept as the result. What remains is a finished war and a republic under the name he had given.",
+      cause: "Autumn 1949 found the Communist movement with a political chief able to speak for a new order. Mao’s personal authority meant the founding words would be his, delivered as the head of a revolution rather than as the clerk of a committee.",
+      what: "The ceremony fell on 1 October 1949, when Mao declared the creation of the People’s Republic. A revolutionary party then presented a named regime to the country and treated the speech as the start of its rule.",
+      consequence: "The Communist government dated its birth from that October proclamation. Foreign capitals had to judge whether this republic, and not its predecessor, spoke for China in diplomacy, commerce, and war.",
     },
     university: {
-      cause: "Two narratives reach the same morning from different shelves. The popular narrative speaks of years of battle between communist forces and a Nationalist regime that had received American money and arms, and it treats the coming announcement as the high point of that struggle. The diplomatic narrative speaks of a full-scale civil war between the Communist Party and the Nationalist Party, also called the Kuomintang, breaking out once the world war was over and running, with older quarrels behind it, until the announcement. American aid, the party’s alternate name, and the claim that fighting resumed immediately after the world war are each told once. What both sustain is simpler: Communist armies and Nationalist armies were still in a civil war when the new state was declared.",
-      what: "The calendar day is 1 October 1949 in both narratives, and the man is Mao Zedong. On that day he brought the People’s Republic of China into being. The popular narrative says a communist revolutionary officially proclaimed the existence of the republic, and in the same breath it has him name himself head of state while Zhou Enlai is named premier. The diplomatic narrative says the Chinese Communist leader declared the creation of the People’s Republic, and it places the letters PRC in parentheses. Head of state, the premier, and the parenthetical initials fail to appear twice. Stripped of those extras, the act is his declaration of the republic on the first day of October 1949.",
-      consequence: "The war with the Nationalists does not continue past the declaration in either narrative. One calls the proclamation the climax of the battle with the Nationalist regime. The other says the announcement ended the civil war with the Nationalist Party. Chiang Kai-shek is named in both narratives, but not for the same moment: one ties his regime to the proclamation, and the other sets him in earlier talks and in the fighting that followed those talks. Because that part is not the same, he is not given a separate life. The result both narratives support is the close of the civil war and the republic Mao Zedong had declared.",
+      cause: "The Office of the Historian sets the proclamation after a string of military victories and describes Washington’s fear of being charged with the loss of China. Aid to Chiang Kai-shek’s Nationalists continued, though below the scale he sought, and in August 1949 the Truman administration published the China White Paper to explain earlier policy. HISTORY.com does not retell that aid argument. It introduces Mao Zedong as the communist revolutionary about to announce a state. Scholars of recognition policy therefore read the declaration as the close of a civil-war campaign and as a crisis for American diplomacy. Only the Department of State milestone sets out the military and financial prelude.",
+      what: "On 1 October 1949 Mao proclaimed the People’s Republic of China. HISTORY.com says he named himself head of state and that Zhou Enlai was named premier. The Office of the Historian calls him the Chinese Communist leader, uses the initials PRC, and does not mention Zhou or a premiership in the founding sentence. It adds that Chiang and his forces fled to Taiwan to regroup and to plan a return to the mainland. The offices filled that day, and the rival’s flight, are therefore recorded with different fullness. HISTORY.com and the Office of the Historian both place that proclamation on 1 October 1949.",
+      consequence: "The Office of the Historian records that for more than twenty years the United States recognised the Republic of China on Taiwan, kept few contacts and no diplomatic ties with the People’s Republic, and backed Taipei’s seat at the United Nations until the 1970s. HISTORY.com’s sketch of the founding ceremony does not carry that long refusal of recognition. Work on 1949 therefore separates the October ceremony from the diplomatic isolation that followed. The ceremony is attested by HISTORY.com and by the Office of the Historian. The isolation is a State Department subject.",
     },
   },
   sources: [
@@ -702,6 +732,11 @@ export const prc1949: EraEvent = {
       publisher: "Office of the Historian",
     },
   ],
+  story: {
+    cause: "Mao Zedong led China’s communists. He was ready to found a state.",
+    what: "On 1 October 1949 he proclaimed a people’s republic. China had a new name.",
+    consequence: "Mao headed the government he announced. Communist rule was now public.",
+  },
 };
 
 export const maoZedong: EraFigure = {
@@ -737,22 +772,22 @@ export const koreanWar1950: EraEvent = {
   fronts: ["asia"],
   countries: ["North Korea", "South Korea", "United States"],
   figures: ["harry_s_truman"],
-  note: "One page says the invaders headed toward Seoul and that President Truman dispatched land, air, and sea forces in what he called a police action. The other says Seoul fell on 28 June and that on 27 June he ordered air and sea forces only. Kim Il-sung and Syngman Rhee are named in only one page, so neither receives a life. Douglas MacArthur is named for this June decision on only one page, so that June decision is not a life of his. A ceasefire day of 27 July 1953, troop shares, and casualty totals are not stated above.",
+  note: "HISTORY.com dates the attack to 25 June 1950, mentions the drive toward Seoul, Truman’s police action, and a 1953 cease-fire. Wikipedia’s contents list the invasion under June 1950, a United States response in July and August, Chinese intervention from October to December 1950, and an armistice from July 1953 to November 1954. The day of the week-long cease-fire signing is not fixed here.",
   levels: {
     primary: {
-      cause: "After the Second World War, Korea was divided into a Soviet occupation zone in the north and an American zone in the south.",
-      what: "On 25 June 1950 North Korean forces invaded South Korea, and that attack opened the Korean War.",
-      consequence: "The United States, acting with the United Nations, moved to help South Korea against the invasion.",
+      cause: "A tense frontier already separated the northern Korean state from the southern republic, and northern troops were poised to cross it.",
+      what: "On 25 June 1950 those forces struck the south, surprised its army, and turned the clash into open war.",
+      consequence: "Washington carried the crisis to the Security Council and committed American help, so a local invasion became an international conflict.",
     },
     secondary: {
-      cause: "Korea had come out of the Second World War as a former Japanese possession, split into occupation zones. Soviet forces held the north. American forces held the south. Both pages name the 38th parallel as the line between the two Koreas. One page calls the split temporary and then permanent, like Germany. The other says separate governments followed in 1948. The year of those governments, and the comparison with Germany, are not in both pages. The shared background is the Soviet north and the American south.",
-      what: "On 25 June 1950 forces from North Korea invaded South Korea and the Korean War began. One page says they surprised the southern army and a small American unit, and quickly made for the capital, Seoul. The other says the attack was launched that day and that the capital was the prize, later dating its fall to 28 June. Surprise, the American unit, and that later date are not shared. The day, the invader, the country attacked, and the opening of the war are what both pages give.",
-      consequence: "The United Nations, with the United States in the lead, took up South Korea’s defence. One page says Washington acted under United Nations auspices and pushed a Security Council resolution while Russia was absent. The other says the Council denounced the invasion and called on members to help, the Soviet representative being away. Russia as against the Soviet title, a veto, and the wording of the call are not folded into one. The shared result is American help to the south under the United Nations. A ceasefire in 1953 is as far as the ending is agreed.",
+      cause: "Partition had left two armed governments facing one another across the peninsula. Northern commanders treated the boundary as a military target, and June 1950 was the moment their offensive moved south.",
+      what: "North Korean formations crossed that boundary on 25 June 1950, caught the southern army unprepared, and opened the Korean War. The Security Council took up the assault, and the United States shifted from alarm to armed support.",
+      consequence: "Chinese armies entered late in 1950 after United Nations forces had pushed north, and the campaign sank into stalemate. An armistice in 1953 halted the battles and left the two Korean states divided.",
     },
     university: {
-      cause: "The invasion sits on a division both narratives date to the aftermath of the world war. Korea had been a Japanese possession. When that war ended, the Soviet Union held the northern occupation zone and the United States held the southern one. Both narratives name the 38th parallel as the line between the Koreas. A popular narrative stresses that the division had been meant as temporary and then hardened, and that Moscow fostered a communist regime while Washington became the south’s mainstay. A reference narrative adds the year 1948 for the two governments, and the names Kim Il-sung in Pyongyang and Syngman Rhee in Seoul. Those extras appear once. The cause the narratives share is the split itself: a Soviet zone in the north and an American zone in the south.",
-      what: "Both narratives date the opening blow to 25 June 1950. North Korean forces invaded South Korea, and the Korean War started. The popular narrative says the blow surprised the southern army and a small American force, and that the columns headed toward Seoul. The reference narrative says North Korea launched the invasion that day, names the peninsula as the field, and only later records the capital’s capture, on 28 June. An hour before dawn, an operation name, and the claim that war was not declared are each printed in the reference narrative alone. None of those details is treated as common property. The agreed course is the June invasion of the south and the start of the war.",
-      consequence: "Help for the south was organised through the United Nations, and the United States carried it. The popular narrative has the United States, under United Nations auspices, carry a Security Council resolution while Russia sat out the meeting and could not cast a veto, after which Truman sent land, air, and sea forces and called the effort a police action. The reference narrative has the Council denounce the invasion in the Soviet representative’s absence and ask members to repel it, and it dates an American order for air and sea forces to 27 June. The empty seat is the point both actually share. Services, the police-action phrase, and 27 June are not. Further on, both narratives allow a ceasefire in 1953, while a day in July, a list of Chinese intervention, and counts of the dead stay with a single narrative.",
+      cause: "HISTORY.com calls the 38th parallel the line that divides the peninsula and dates the attack to 25 June 1950, when northern soldiers surprised the southern army and drove toward Seoul. Wikipedia’s contents date a division of Korea to 1945 and a joint American–Soviet occupation to 1945–1948, and they file the offensive as a North Korean invasion in June 1950. The day, the parallel, and the drive on the capital are set out in the HISTORY.com article. The occupation background appears as section headings. The Soviet-zone story is not part of that June sketch.",
+      what: "HISTORY.com makes 25 June 1950 the opening of the Korean War. It says Washington pushed a Security Council resolution while Moscow was boycotting the council, and that President Harry S. Truman then dispatched land, air, and sea forces in what he termed a police action. Wikipedia’s contents list Security Council resolutions and a United States response in July and August 1950, without the police-action phrase or the boycott. HISTORY.com spells out more of that diplomatic machinery than the Wikipedia contents do. The invasion dated 25 June 1950 remains the event under discussion.",
+      consequence: "HISTORY.com follows the fighting through a march into the north, Chinese intervention late in 1950, a bloody stalemate, and a 1953 cease-fire that left a division close to the pre-war line. It also calls Korea the first hot war of the Cold War. Wikipedia’s contents place the Chinese entry from October to December 1950, a stalemate beginning in July 1951, and an armistice running from July 1953 into November 1954, then a continued division. The cease-fire calendar is sharper in those headings than in the popular sketch. HISTORY.com and the Wikipedia contents both leave two Korean states still in place.",
     },
   },
   sources: [
@@ -765,6 +800,11 @@ export const koreanWar1950: EraEvent = {
       publisher: "Wikipedia",
     },
   ],
+  story: {
+    cause: "Korea stood divided. The northern army was ready to attack.",
+    what: "On 25 June 1950 the north invaded. That attack started the war.",
+    consequence: "America and the United Nations helped the south. The fighting spread.",
+  },
 };
 
 export const harrySTruman: EraFigure = {
@@ -800,22 +840,22 @@ export const kuwait1990: EraEvent = {
   fronts: ["asia"],
   countries: ["Iraq", "Kuwait", "United States"],
   figures: ["saddam_hussein"],
-  note: "One page says the troops were under Saddam Hussein’s command, that Kuwait City fell within hours, and that the emir fled to Saudi Arabia. The other speaks of one hundred thousand Iraqi troops, names debt, islands, and oil grievances, and says the royal family escaped to Saudi Arabia while troops moved on Kuwait City. Those figures and grievances are not stated above. A coalition count, an oil share, and General Norman Schwarzkopf appear in only one page.",
+  note: "History.com says Iraqi forces under Saddam Hussein invaded on 2 August 1990, that Kuwait’s defenders were overwhelmed, that the emir fled to Saudi Arabia, and that Kuwait City fell within hours. It also says annexation brought 20 percent of world oil reserves. The Office of the Historian gives one hundred thousand troops, the same date, and an overrun in hours, then a Security Council embargo and a war from 16 January to 28 February 1991. The troop count, the emir’s flight, and the oil share are each stated once.",
   levels: {
     primary: {
-      cause: "Saddam Hussein was president of Iraq, and Iraqi forces were turned against Kuwait, a weaker neighbour.",
-      what: "On 2 August 1990 those forces invaded Kuwait and overran the country within hours.",
-      consequence: "The United Nations Security Council demanded Iraq’s immediate withdrawal, and a later war led by the United States drove the invaders out.",
+      cause: "Saddam Hussein was president of Iraq, and he turned his army on the smaller neighbour Kuwait.",
+      what: "On 2 August 1990 Iraqi forces invaded Kuwait and overran the country within hours.",
+      consequence: "The United Nations Security Council demanded that Iraq leave at once, and a later war drove the invaders out.",
     },
     secondary: {
-      cause: "Saddam Hussein, president of Iraq, is the man both pages set over the crisis with Kuwait. One says Iraqi forces invaded under his command, and it calls Kuwait a small, oil-rich neighbour. The other calls him Iraqi president, records threats and accusations he had aimed at Kuwait, and calls that neighbour rich but militarily weak. Debt, islands, and a charge of stolen oil are in only one page. Command, as a word on the invasion itself, is in only the other. The cause they share is his presidency and an Iraqi move against the weaker neighbour.",
-      what: "On 2 August 1990 Iraqi forces invaded Kuwait and overran it within hours. One page says the capital, Kuwait City, was taken in those hours, that the emir fled to Saudi Arabia, and that a provincial government was set up. The other says a large force overran the country in a matter of hours, that Republican Guard units moved on Kuwait City, and that the royal family escaped to Saudi Arabia. The size of the force, the provincial government, and whether the city had already fallen are not agreed.",
-      consequence: "The Security Council demanded Iraq’s immediate withdrawal from Kuwait. Iraq did not leave, and a coalition led by the United States went to war. Both pages date the start of that war to 16 January 1991 and a ground campaign to 24 February, and both place the Iraqi defeat and the recovery of Kuwait at 28 February 1991. One page names Desert Storm, a January deadline, and a cease-fire declared by President Bush. The other names resolutions and a land campaign of four days. The operation name, the deadline, and Bush’s declaration are not in both.",
+      cause: "Iraq had come out of the long war with Iran still intact, but loaded with debt. In July 1990 it threatened Kuwait. American warships exercised in the Gulf, yet President George H. W. Bush still hoped to moderate Baghdad.",
+      what: "On 2 August a huge Iraqi column crossed the border and took the country in a matter of hours. Kuwait’s own defenders were quickly smashed or fell back into Saudi Arabia, and the capital was in Iraqi hands the same day.",
+      consequence: "The Security Council denounced the seizure and demanded immediate withdrawal, then banned trade with Iraq. A United States-led air and ground war opened on 16 January 1991 and ended with an Iraqi retreat from Kuwait on 28 February 1991.",
     },
     university: {
-      cause: "The invasion was not a raid without a named leader. Saddam Hussein was president of Iraq, and both narratives put him over the quarrel with Kuwait. A popular narrative opens on the morning itself and says the troops who crossed were under his command, describing Kuwait as small and oil-rich. A diplomatic narrative spends its opening on unpaid war debts, a dispute over two islands, and accusations about oil, then says those pressures fed his threats against a rich but weak neighbour, and only after that dates the military incursion. Debts, islands, and the oil charge belong to that second narrative alone. The word command belongs to the first. What remains, before a single soldier is counted, is the president and the decision to strike Kuwait.",
-      what: "The date printed twice is 2 August 1990. Iraqi forces invaded Kuwait and overran the country within hours. The popular narrative has the defenders overwhelmed, the emir and his government gone to Saudi Arabia, and Kuwait City captured inside those hours, with a provincial administration put in place. The diplomatic narrative has a force it numbers at one hundred thousand overrunning the country in a matter of hours, Guard units moving toward Kuwait City, and the royal family escaping to Saudi Arabia. Headcount, the provincial government, and a completed capture of the capital are therefore not common property. Nor is a coastline or a share of oil reserves, each of which appears once. The agreed event is the August invasion and the swift overrun.",
-      consequence: "Condemnation at the United Nations followed, and both narratives say the Security Council demanded Iraq’s immediate withdrawal. Withdrawal did not come. A war led by the United States began on 16 January 1991. Ground operations began on 24 February, and by 28 February 1991 Iraqi forces had been driven from Kuwait. The popular narrative adds Desert Storm, allied numbers, a 15 January deadline, missile fire at Israel, and a cease-fire spoken by President George Bush. The diplomatic narrative adds numbered resolutions, a grace period, a four-day land campaign, and later inspections. None of those extras is repeated. General Norman Schwarzkopf is named in only one narrative, so he is not given a life. The result the narratives share is the Council’s demand and Iraq’s defeat in Kuwait by 28 February 1991.",
+      cause: "Iraq came out of the war with Iran intact and proud, yet loaded with unpaid debts and short of cash. That material pressure, more than a sudden border incident, sat behind the threat to Kuwait. Washington’s signals were mixed. Senator Robert Dole carried a friendly message in April 1990, and Ambassador April Glaspie delivered a presidential letter on 27 July that still spoke of better relations. Exercises at sea were a warning, not a tripwire the Iraqis obeyed.",
+      what: "On 2 August 1990 the invasion crossed the border at dawn and Kuwaiti resistance collapsed within hours. A figure of one hundred thousand troops is given for the column. The emir fled to Saudi Arabia, a provisional Iraqi administration was set up in Kuwait City, and annexation was said to deliver a fifth of the world’s oil plus a real coastline on the Gulf. The Security Council’s demand for withdrawal followed before that day was over.",
+      consequence: "Diplomacy moved the same day: a unanimous Security Council demand for withdrawal, then a worldwide trade ban on 6 August. The coalition war of 16 January to 28 February 1991 then beat the Iraqi forces and drove them out of Kuwait. American officials later conceded they had heard the threats and still had not expected the incursion.",
     },
   },
   sources: [
@@ -828,6 +868,11 @@ export const kuwait1990: EraEvent = {
       publisher: "Office of the Historian",
     },
   ],
+  story: {
+    cause: "A harsh ruler sent his army at a small nearby land.",
+    what: "His men seized the whole place very quickly.",
+    consequence: "World leaders ordered him to depart. A following fight pushed his army home.",
+  },
 };
 
 export const saddamHussein: EraFigure = {
@@ -865,22 +910,22 @@ export const israel1948: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["Israel"],
   figures: ["david_ben_gurion"],
-  note: "One account calls him chairman of the Jewish Agency, places the proclamation in Tel Aviv, and says he became Israel’s first premier. The other calls him the head of the Jewish Agency and says President Harry S. Truman recognised the new nation the same day. Premier, Tel Aviv, and Truman’s recognition are not stated above. Truman already has a life, so none is added here.",
+  note: "HISTORY.com places the proclamation in Tel Aviv, styles Ben-Gurion chairman, and says he became Israel’s first premier of the first Jewish state in 2,000 years. The Office of the Historian calls him head of the Jewish Agency and records Truman’s recognition against a State Department trusteeship. The shared fact is the 14 May 1948 proclamation.",
   levels: {
     primary: {
-      cause: "Britain’s mandate in Palestine was about to end, and the Jewish Agency was ready to proclaim a state.",
-      what: "On 14 May 1948 David Ben-Gurion proclaimed the State of Israel and brought that state into being.",
-      consequence: "The State of Israel had been proclaimed, and David Ben-Gurion was the man who declared it.",
+      cause: "David Ben-Gurion led the Jewish Agency and was prepared to issue a formal declaration of statehood in its name.",
+      what: "On 14 May 1948 he proclaimed the State of Israel, and that speech brought the state into public existence.",
+      consequence: "Israel stood as a proclaimed polity from that day, and Ben-Gurion remained the official who had founded it by declaration.",
     },
     secondary: {
-      cause: "A British mandate over Palestine was reaching its last hours. The body that spoke for the new country is the Jewish Agency in both records, though one calls its speaker a chairman and the other its head. Guns after the British withdrawal, and a claim that he became premier, are each printed in a single record. The cause both records share is the expiring mandate and an Agency prepared to announce a state.",
-      what: "Both records date the act to 14 May 1948. David Ben-Gurion then made the State of Israel public. A popular record places him in Tel Aviv and says he proclaims the state. A diplomatic record says he proclaimed its establishment and does not name the city. Tel Aviv is therefore not treated as agreed. The act both print is his proclamation of the State of Israel on that May day.",
-      consequence: "Once the proclamation had been made, the State of Israel was the state he had announced. One record says he became the first premier, and that the United States recognised the new nation. The other names President Truman for a recognition the same day and does not give Ben-Gurion that office. Truman already has a life, so none is added. Premier and the American recognition stay outside the result, which is the state he proclaimed.",
+      cause: "In the spring of 1948 the Jewish Agency faced a decision it could no longer delay, the decision to declare sovereignty. David Ben-Gurion possessed the leadership to deliver that announcement himself, and no colleague is presented as its voice.",
+      what: "The proclamation came on 14 May 1948. Ben-Gurion established the State of Israel in a founding address, converting the Agency’s political claim into a state with a date and a name.",
+      consequence: "From that hour the State of Israel existed as a declared polity. The Agency’s project had become a government whose origin was a spoken act of foundation, rather than a slow change of title.",
     },
     university: {
-      cause: "Two narratives reach the same May morning from different shelves. The popular narrative lingers on a mandate’s final hours, a chairman, and a city where guns could be heard after British soldiers left. The diplomatic narrative introduces the head of the Jewish Agency and a Washington argument over trusteeship that did not stop the announcement. Chairman, the guns, the soldiers’ departure, and that trusteeship argument are each told once. What both sustain is narrower: Britain’s mandate in Palestine was ending, and the Jewish Agency was about to declare a state.",
-      what: "The calendar day in both narratives is 14 May 1948, and the speaker is David Ben-Gurion. On that day he brought the State of Israel into public existence. One narrative has him do it in Tel Aviv and adds a phrase about two thousand years. The other has him proclaim the establishment and never mentions the city or that span of centuries. Those extras fail to appear twice. Stripped of them, the act is his declaration of the State of Israel on 14 May 1948.",
-      consequence: "The new state does not stay hypothetical past the declaration in either narrative. One then makes him premier and reports recognition by the United States. The other names President Harry S. Truman for a recognition delivered the same day and is silent on any premiership. Truman’s part is already told elsewhere, so he is not given a second life. The result both narratives support is the State of Israel, proclaimed by David Ben-Gurion on 14 May 1948.",
+      cause: "The Office of the Historian describes growing conflict between Palestinian Arabs and Palestinian Jews before the proclamation, and it records that the Department of State still favoured a trusteeship. HISTORY.com does not narrate that trusteeship proposal. It presents Chairman David Ben-Gurion and the Jewish Agency as the authors of a state. Diplomatic historians ask whether the declaration answered the failure of an international alternative or completed a plan the Agency already intended. The State Department milestone supplies the trusteeship dispute. The popular chronicle supplies the Agency’s readiness to act.",
+      what: "On 14 May 1948 Ben-Gurion proclaimed the State of Israel. HISTORY.com locates the act in Tel Aviv, calls him chairman of the Jewish Agency, says he became the first premier, and describes the result as the first Jewish state in 2,000 years. The Office of the Historian calls him the head of the Jewish Agency and does not mention Tel Aviv, the premiership, or the long span of centuries. Title, place, and the claim of ancient continuity therefore vary. The May date and the establishment of the state do not.",
+      consequence: "The Office of the Historian adds that President Harry S. Truman recognised the new state even though his department had preferred trusteeship. That same-day recognition is absent from the HISTORY.com sketch of the proclamation. Historians of 1948 therefore treat Washington’s decision as a separate diplomatic sequel, while the founding sentence is the act HISTORY.com and the Office of the Historian each record.",
     },
   },
   sources: [
@@ -893,6 +938,11 @@ export const israel1948: EraEvent = {
       publisher: "Office of the Historian",
     },
   ],
+  story: {
+    cause: "The Jewish Agency had a plan. Ben-Gurion would announce a state.",
+    what: "On 14 May 1948 he proclaimed Israel. The new country existed.",
+    consequence: "People could point to a state named Israel. His words had created it.",
+  },
 };
 
 export const davidBenGurion: EraFigure = {
@@ -928,22 +978,22 @@ export const inchon1950: EraEvent = {
   fronts: ["asia"],
   countries: ["United States", "North Korea"],
   figures: ["douglas_macarthur"],
-  note: "One account spells the port Incheon, dates the battle from 15 to 19 September 1950, and calls MacArthur general of the army. The other spells it Inchon, says the Marines had secured it by early evening on 15 September, and calls him U.N. supreme commander. The closing day, the evening, and the two titles are not stated above. A later removal from command is printed in one account and is not part of this landing.",
+  note: "HISTORY.com says Marines secured Inchon by early evening on 15 September, that the landing cut the North Korean army in two, and that 125,000 prisoners were taken. Wikipedia dates the Incheon landing from 15 to 19 September, names Admiral Struble beside MacArthur, and calls the result a United Nations victory that began a northern withdrawal and a drive into the north. The landing under MacArthur on 15 September 1950 is the shared core.",
   levels: {
     primary: {
-      cause: "Douglas MacArthur pressed for a landing at Inchon that would get behind the North Korean army.",
-      what: "On 15 September 1950 forces under Douglas MacArthur landed at Inchon, on the west coast of Korea.",
-      consequence: "The landing at Inchon was carried out, and MacArthur was the commander both accounts name for it.",
+      cause: "Douglas MacArthur judged that an amphibious stroke at Inchon could fall behind the North Korean army and loosen its hold on the south.",
+      what: "On 15 September 1950 troops under his command came ashore at the port and broke the resistance they met.",
+      consequence: "United Nations units then pushed inland, a battle for Seoul followed, and the northern grip on southern Korea started to fail.",
     },
     secondary: {
-      cause: "The Korean War was under way, and a landing behind the North Korean line was the stroke Douglas MacArthur insisted on. One record says the place had been criticised as too risky and that he, as U.N. supreme commander, insisted anyway. The other says he was the driving force and overcame the misgivings of more cautious generals. The risky ground is in both. His insistence on Inchon is the cause they share.",
-      what: "On 15 September 1950 the landing at Inchon began. One record says U.S. Marines landed on the west coast, overcame moderate resistance, and had secured the port by early evening. The other says the battle began that day and ended on 19 September, and it spells the city Incheon. The evening success and the later closing day are not the same, so neither is adopted. The course both records give is the landing, opened on 15 September under MacArthur.",
-      consequence: "The landing had put forces ashore at Inchon and cut into the North Korean position. One record says the stroke cut the North Korean forces in two and opened a push towards Seoul. The other says the city was secured after bombardment and that the northern army then collapsed. Seoul, the prisoner totals, and the speed of that collapse are not matched. The result both support is the landing at Inchon, commanded by Douglas MacArthur.",
+      cause: "As United Nations commander in Korea, General Douglas MacArthur insisted on an assault at Inchon. He wanted a seaborne blow in the enemy rear while the southern front remained under heavy pressure.",
+      what: "The operation was launched on 15 September 1950. Forces under MacArthur secured the port, assault troops held the waterfront, and the action counted as a United Nations success against the North Korean army.",
+      consequence: "With the harbour taken, United Nations columns advanced inland and the struggle to retake Seoul began. Northern resistance across the south then started to collapse, and the enemy could no longer treat that region as a secure base.",
     },
     university: {
-      cause: "Two narratives present the landing as a gamble that one commander forced through. The popular narrative says advisers thought Inchon too risky, and that Douglas MacArthur, styled U.N. supreme commander, insisted on carrying it out. The reference narrative calls him general of the army, commander of the United Nations and South Korean forces, and the driving force who overcame cautious generals and unfavourable terrain. Supreme commander, general of the army, and the terrain phrase are not a single shared title. What both sustain is his pressure for a landing at Inchon in the face of doubt.",
-      what: "The opening day both narratives name is 15 September 1950. Forces then landed at Inchon. The popular narrative, which uses that spelling, says U.S. Marines came ashore on the west coast of Korea and had overcome moderate resistance by early evening. The reference narrative says the battle began on 15 September and ended on the 19th, and it also spells the port Incheon. Evening security and a four-day span fail to appear twice. Beaches, ships, and a corps name are likewise single-narrative. The action both will carry is the landing opened on 15 September 1950 under Douglas MacArthur.",
-      consequence: "The assault does not stall on the beaches in either narrative. One says it cut the North Korean forces in two and that a United Nations force then pushed inland towards Seoul. The other says Incheon was secured and that the northern army collapsed within a month, with a prisoner figure it alone prints. Seoul, the month, and that figure are not shared, so they stay out of the result. A later dismissal of MacArthur is printed in one narrative and is not this landing. What remains is the Inchon landing he had driven.",
+      cause: "HISTORY.com presents Supreme Commander Douglas MacArthur as the officer who insisted on carrying out the landing. Wikipedia lists him among the commanders, beside Admiral Arthur Dewey Struble, and spends its prelude on keeping surprise, infiltration, bombardment of Wolmi-do, and clearing naval mines in the approaches. The popular article offers a portrait of one determined commander. The encyclopaedia offers a staff plan and a naval problem. MacArthur’s ownership of the decision is the point they do not dispute.",
+      what: "HISTORY.com dates the landing to 15 September 1950 and says the Marines had overcome moderate resistance and secured Inchon by early evening. Wikipedia dates bombardments of Wolmi-do and Incheon from 10 September and the landing itself from 15 to 19 September, then divides the assault into Green Beach, Red Beach, and Blue Beach. Spelling, duration, and the claim about that evening are the points of difference. A successful mid-September landing at the port is not among them.",
+      consequence: "HISTORY.com argues that the landing cut the North Korean army in two, that the United Nations force then recaptured Seoul, and that converging columns devastated the northern army and took 125,000 prisoners. Wikipedia calls the result a United Nations victory, the beginning of the North Korean withdrawal from South Korea, and the start of an offensive into the north, with Kimpo airfield, the Han River, and the battle of Seoul as following steps. The prisoner total belongs to HISTORY.com. The withdrawal and the northward offensive are set out on Wikipedia. HISTORY.com and Wikipedia each carry the recovery of Seoul.",
     },
   },
   sources: [
@@ -956,6 +1006,11 @@ export const inchon1950: EraEvent = {
       publisher: "Wikipedia",
     },
   ],
+  story: {
+    cause: "MacArthur chose a daring landing. Inchon sat behind the enemy army.",
+    what: "On 15 September 1950 his men landed. They captured the port.",
+    consequence: "The blow hit the northern army from behind. The fight turned toward Seoul.",
+  },
 };
 
 export const douglasMacarthur: EraFigure = {
@@ -991,22 +1046,22 @@ export const afghanistan1979: EraEvent = {
   fronts: ["asia"],
   countries: ["Soviet Union", "Afghanistan"],
   figures: ["babrak_karmal"],
-  note: "One account dates the start to 24 December 1979, prints aircraft and division totals, and dates Babrak Karmal’s installation to 27 December. The other says the invasion began on Christmas Eve, at the end of December 1979, that Soviet troops killed Hafizullah Amin, and that Karmal was installed as a puppet head. Christmas Eve in that December is 24 December. The 27th, the killing, the puppet wording, and the totals are not stated above.",
+  note: "History.com dates the invasion to 24 December 1979, under the pretext of the Soviet-Afghan Friendship Treaty of 1978, and says mujahidin fought a nine-year war. A short comment on the same page links that war to drained supplies and the later collapse of the Soviet Union. The Office of the Historian places thousands of troops at the end of December 1979, in immediate control of Kabul, and calls the invasion a Cold War watershed and Moscow’s only invasion outside the Eastern Bloc. It records Amin’s followers killing Taraki in October, Washington’s uncertainty, and the dispatch of motorised divisions and special forces. Babrak Karmal is not named in either extract.",
   levels: {
     primary: {
-      cause: "The Soviet Union moved to take control in Afghanistan and to place its own man over the government in Kabul.",
-      what: "On 24 December 1979 the Soviet Union invaded Afghanistan and sent its troops into the country.",
-      consequence: "Soviet forces took hold in Afghanistan, and Babrak Karmal was installed as head of government.",
+      cause: "Afghanistan was already in turmoil on the Soviet border. Moscow decided to send its own army in and take charge of the country.",
+      what: "At the end of December 1979 the Soviet Union invaded. Troops seized control of Kabul, the capital, and of much of Afghanistan.",
+      consequence: "A hard war followed and ran on for about a decade, because many Afghans would not accept the occupation of their country.",
     },
     secondary: {
-      cause: "Moscow moved troops into Afghanistan in order to hold Kabul and to install a government it could rely on. One record says the pretext was a friendship treaty of 1978. The other sets the move at the end of a year of plots inside the Afghan capital. The treaty and those plots are each told once. The cause both records share is a Soviet decision to invade and to put a new head over the government.",
-      what: "The invasion began on 24 December 1979. One record prints that date and describes an airlift into Kabul. The other says the invasion began on Christmas Eve and that Soviet troops then held Kabul and large parts of the country. Christmas Eve, in that December, is the same day. Aircraft totals, a palace assault, and the word immediately are not in both records. The course they share is the Soviet invasion of Afghanistan, opened on that December day, with Kabul among the places taken.",
-      consequence: "Soviet forces were in Afghanistan, and Babrak Karmal was installed as head of government. One record dates that installation to a later day in December and calls him the exiled leader of a party faction. The other says he was installed when the invasion began and calls him a puppet. The later day, the faction, and the puppet label are not both printed, so none is adopted. The result both support is his installation as head of government in the invasion.",
+      cause: "The Afghan government Moscow had been backing was losing its grip. Mutinies, a feud inside the ruling group, and Islamic fighters nearing the capital left the army unable to protect Kabul. In October, men loyal to Hafizullah Amin killed Nur Muhammad Taraki, and that killing angered the Soviet leadership. By winter the Kremlin stopped watching and prepared motorised divisions and special forces for a crossing.",
+      what: "On 24 December 1979 Soviet columns invaded Afghanistan. The public reason was the Soviet-Afghan Friendship Treaty of 1978. Thousands of soldiers crossed the frontier and at once took military and political control of Kabul and of wide stretches of the country. This was not a border raid. It was the start of an occupation meant to keep a friendly government standing on the Soviet frontier.",
+      consequence: "Mujahidin treated Soviet rule in Kabul as an assault on Islam and on their own way of life, and they fought for nine hard years. Abroad, the occupation was widely condemned and became a watershed of the Cold War, the time Moscow used its own army outside the Eastern Bloc. The December entry into the capital did not end the Afghan civil war. It joined the Soviet Union to it.",
     },
     university: {
-      cause: "Two narratives reach the December entry from a capital Moscow no longer trusted, and they do not tell the distrust in the same words. The popular narrative offers a friendship treaty as the stated pretext and then describes a night airlift. The diplomatic narrative spends its length on rival factions, on Hafizullah Amin’s rise, and on a decision in Moscow to replace the men in Kabul, before saying the invasion began on Christmas Eve. The treaty, Amin’s earlier purges, and the faction names are each told once. What both sustain is a Soviet choice to invade Afghanistan and to change the government.",
-      what: "One narrative dates the opening to 24 December 1979 and has transport aircraft lift troops into Kabul, which it says was secured within a few days. The other says that at the end of December the Soviet Union sent thousands of troops and immediately assumed control of Kabul, and that the invasion began on Christmas Eve. The few days and the word immediately do not match, so the timing of the city’s fall is not agreed. Aircraft counts and a named palace are single-narrative. Christmas Eve in that account is 24 December. The action both will carry is the Soviet invasion, begun that day, taking in Kabul.",
-      consequence: "Karmal’s installation is the political end both narratives attach to the entry, and they do not date it alike. The popular narrative waits until 27 December, calls him an exiled faction leader, and says ground forces also came from the north. The diplomatic narrative says Soviet troops killed Amin and installed Karmal as a puppet head, in the sentences that follow Christmas Eve. The 27th, the killing, the puppet word, and the northern columns are not shared statements. Amin is named in both, but not for the same act, so he is not given a life. What remains is Karmal installed as head of government in the invasion.",
+      cause: "The decision sat on a misreading, shared for a time in Moscow and wondered about in Washington, of how much a client regime could be propped up without an occupation. The April Revolution had produced a socialist government on the Soviet border and then a leadership struggle that ended, in October, with Amin’s followers killing Taraki. Analysts watching the buildup were unsure whether the troop movements meant a full takeover or a last attempt to save that revolution. Scepticism that Moscow would pay the political and economic price of occupying Afghanistan was reasonable until the winter, when the Afghan army could no longer give the capital basic security against Islamic fighters. Motorised divisions and special forces on the frontier were the practical answer to that failure. They were also a bet that a friendly regime was worth a war.",
+      what: "The crossing on 24 December 1979 put thousands of Soviet troops into Afghanistan and gave them immediate control of Kabul and of large parts of the country. The treaty of friendship was the legal costume. The operational reality was a seizure of the capital and of the political machinery, carried out while the government’s own forces were mutinous and the approaches to the city were already contested. Special forces and motor rifle units are the instruments of a coup as much as of an invasion, and this operation was both: a change of control in the capital and the opening of a campaign in the provinces. Nothing in the first days suggested a short punitive expedition. The scale was that of a commitment.",
+      consequence: "The occupation internationalised a civil war and made it unwinnable on the terms Moscow had chosen. Resistance that understood the invaders as enemies of Islam, and not only as backers of an unpopular cabinet, could recruit far beyond the old factions. Condemnation was nearly general, because the invasion was read as the first use of the Soviet army against a country outside the Eastern Bloc since the postwar settlement. A decade of fighting followed, nine years in the shorter reckoning, and it consumed men and supplies without producing a stable client. Some later summaries tie that drain to the collapse of Soviet power itself. The surer conclusion, from the record of 1979, is narrower and still severe: a December decision to hold Kabul opened a war the Kremlin did not know how to leave.",
     },
   },
   sources: [
@@ -1019,6 +1074,11 @@ export const afghanistan1979: EraEvent = {
       publisher: "Office of the Historian",
     },
   ],
+  story: {
+    cause: "A giant neighbour decided to choose the boss of a mountain land.",
+    what: "Soldiers poured across the border near the year’s end.",
+    consequence: "They remained. A fresh leader sat in the capital.",
+  },
 };
 
 export const babrakKarmal: EraFigure = {
@@ -1054,22 +1114,22 @@ export const tetOffensive1968: EraEvent = {
   fronts: ["asia"],
   countries: ["North Vietnam", "South Vietnam", "United States"],
   figures: [],
-  note: "One account opens the assault on January 30 and 31. Another says the surprise attack came on 30 and 31 January 1968. The second phase and later casualty totals are not stated above.",
+  note: "The Office of the Historian dates the opening to late January 1968, records the repulse after heavy losses, Johnson’s bombing limit above the 20th parallel, the troop ceiling, and his 31 March announcement that he would not seek another term. Wikipedia dates phase one 30 January–20 March, with later phases to September, records a southern and American military success, and quotes PAVN aims that included breaking American will. Nixon’s approach to Nguyễn Văn Thiệu is in that account.",
   levels: {
     primary: {
-      cause: "Communist forces in Vietnam chose the Tet holiday to strike towns and bases where American and South Vietnamese troops were stationed.",
-      what: "On 30 and 31 January 1968 NLF and North Vietnamese forces launched coordinated attacks across South Vietnam, including Saigon.",
-      consequence: "The attacks shook American confidence, even after the assault was beaten back in the major cities.",
+      cause: "Communist forces chose the Tet holiday, when many soldiers were on leave, to strike towns and bases across South Vietnam.",
+      what: "In late January 1968 North Vietnamese troops and the Viet Cong launched coordinated attacks, and Saigon was among the places hit.",
+      consequence: "American and South Vietnamese units drove the attackers back, yet the shock weakened support for the war in the United States.",
     },
     secondary: {
-      cause: "Both records place the blow during the Tet holiday, when leaders in Washington had been told that the communist side was weakening. One record says the North Vietnamese and Viet Cong planned the strikes for that lunar new-year moment. The other describes simultaneous attacks on populated centres. A build-up of weeks is named in only one record, so it is not used. The shared cause is a holiday-season assault planned against South Vietnamese and American positions.",
-      what: "The timing both records give is the night of January 30 into 31, 1968. NLF forces then struck many targets at once. One record says those targets were mostly populated areas and places with heavy United States troop presence, and that strikes hit Huế and Saigon. The other calls the blow a surprise attack on South Vietnamese army, American, and allied forces. Huế, allies, and the phrase surprise are not all printed twice. What both carry is the coordinated attack on those January days.",
-      consequence: "Major cities were mauled before defenders contained the assault. One record says the strikes had a strong psychological impact because they showed that NLF troops were not as weak as the Johnson administration had claimed. The other says American and South Vietnamese forces repelled the assault before it fully achieved its aims. Death totals and a later second phase appear in a single record. The result both support is that the holiday attacks shook confidence in Washington.",
+      cause: "Ho Chi Minh and the leadership in Hanoi wanted a decisive blow that would end a grinding fight which had frustrated commanders on both sides. The lunar new year offered surprise, because the holiday usually quietened the front.",
+      what: "The assaults fell on many targets at once. Southern and American garrisons took heavy casualties before they restored the towns. William Westmoreland’s command then asked for more men and an accelerated pacification drive, believing the north could still be beaten.",
+      consequence: "Lyndon Johnson read the moment differently. He limited further American troops, halted bombing of the north above the 20th parallel, and on 31 March said he would not seek another term. Protests inside the United States grew sharper. Peace talks remained years away.",
     },
     university: {
-      cause: "Each narrative treats the offensive as a test of a war the United States was fighting in South Vietnam. Before the blow, both recall an administration that had said the communist side was near collapse. One narrative credits Ho Chi Minh’s comrades in Hanoi with planning a coordinated assault to coincide with Tet. Another simply opens with NLF forces moving on the same nights against cities and camps. Hanoi’s planning is told once. What the pages share is a surprise wave timed to the holiday against troops and towns in the south.",
-      what: "The calendar point both narratives print is January 30 and 31, 1968. On those days communist forces struck widely in South Vietnam. A diplomatic narrative has the first phase begin then, with simultaneous attacks on targets that were mostly populated areas or carried a heavy American troop presence, and it names Huế and Saigon among the cities hit. A reference narrative calls the blow a surprise attack on 30 and 31 January 1968 against the South Vietnamese army, United States armed forces, and their allies. Allies, surprise, and the full list of services are not common property. The shared course is the coordinated January assault.",
-      consequence: "Neither narrative leaves the fighting as a local flare-up. One says the strikes on Huế and Saigon had a strong psychological impact because they showed NLF troops were not as weak as claimed. The other records hard fighting before the assault was repelled. Later phases, casualty arithmetic, and a March speech by President Johnson belong to single pages. No shared death toll is stated. What remains is an offensive that proved the war was not ending on the timetable Washington had offered.",
+      cause: "Hanoi’s design, as the PAVN official history states it, was to disintegrate the bulk of the southern army, overthrow the regime at each administrative level, destroy a significant portion of American troop strength and equipment, and crush Washington’s will so that hostile action against the north would stop. Lê Duẩn, Lê Đức Thọ and Võ Nguyên Giáp stood among the planners. The bet was political as much as tactical: a battlefield defeat of the allies was less necessary than a collapse of patience in the United States.",
+      what: "Phase one ran from the end of January into March, with later bursts in May, sometimes called Mini-Tet, and again in August. Viet Cong special forces had studied maps of District 7 in Saigon before the strike. Nguyễn Văn Thiệu’s government survived the urban fighting, and the allied order of battle, including South Vietnamese, American, Korean, Australian, New Zealand and Thai contingents, held the cities. The military ledger was an allied recovery. The television war at home did not recover with it.",
+      consequence: "Johnson’s 31 March withdrawal from the presidential race followed the political damage, not a map lost to the attackers. Richard Nixon, still a candidate, later discouraged Thiệu from cooperating in negotiations, so that doubt would cling to Johnson’s peace effort. The offensive therefore marks the hinge where a failed urban uprising became a successful attack on American consent, and where the war’s remaining years were fought under a shrinking mandate.",
     },
   },
   sources: [
@@ -1082,6 +1142,11 @@ export const tetOffensive1968: EraEvent = {
       publisher: "Wikipedia",
     },
   ],
+  story: {
+    cause: "During a happy festival, fighters slipped into many streets at once.",
+    what: "They burst into the capital and several other busy places.",
+    consequence: "People far away grew frightened, though the attackers were driven off.",
+  },
 };
 
 export const sixDayWar1967: EraEvent = {
@@ -1093,22 +1158,22 @@ export const sixDayWar1967: EraEvent = {
   fronts: ["anatolia_and_levant"],
   countries: ["Israel", "Egypt", "Jordan", "Syria"],
   figures: [],
-  note: "One account calls the Israeli opening blow a preemptive aerial attack against Egypt. The other counts the fighting from 5 June through 10 June and does not give that wording. Gamal Abdel Nasser already has a life, so none is added here.",
+  note: "History.com calls the opening a preemptive aerial attack on Egypt, places the United Nations ceasefire on 11 June, and says Israel had more than doubled its size, including the Old City. The Office of the Historian dates the defeat of Egypt, Jordan and Syria to 5–10 June and records the same occupied lands. The 13 May Soviet report, Nasser’s Sinai deployment and the 16 May UNEF demand are in the Office’s account of the prewar crisis.",
   levels: {
     primary: {
-      cause: "Arab armies had massed along Israel’s borders, and Israel chose to strike Egypt’s air force first.",
-      what: "On 5 June 1967 Israel opened the Six-Day War with a preemptive aerial attack against Egypt.",
-      consequence: "Between 5 and 10 June Israel defeated Egypt, Jordan, and Syria and captured new territory.",
+      cause: "Arab armies had massed along Israel’s borders, and Israel chose to strike Egypt’s air power before those armies could move.",
+      what: "On 5 June 1967 Israeli planes opened the Six-Day War with a sudden attack on Egypt, and Jordan and Syria were soon in the fighting.",
+      consequence: "By 10 June Israel had defeated all three and held Sinai, Gaza, the West Bank, East Jerusalem and the Golan Heights.",
     },
     secondary: {
-      cause: "Tension around Israel had risen as Arab forces gathered on the frontiers. One record says Israel responded to that build-up by striking Egypt from the air. The other traces American alarm from mid-May, when Soviet reports of Israeli troops on Syria’s border helped push Egypt to close the Gulf of Aqaba. The Soviet message and Aqaba are told once. The cause both share is a dangerous stand-off along Israel’s borders.",
-      what: "The date both records mark for the opening blow is 5 June 1967. Israel then attacked Egypt. A popular record says the response was a preemptive aerial attack against Egypt, and that Jordan entered before the Arab coalition was overrun. A diplomatic record says that between 5 and 10 June Israel defeated Egypt, Jordan, and Syria. Jordan’s entry, the preemptive label, and the six-day span are not each printed twice. The shared action is Israel’s defeat of its Arab neighbours in June 1967.",
-      consequence: "The war redrew the map before the ceasefire. One record lists Gaza, Sinai, the Golan Heights, and the West Bank and Arab East Jerusalem among Israel’s gains in six days of fighting. The other stops with the triple defeat and does not inventory every territory in the same words. A list of panels, towers, and refugee flows belongs to a single narrative. The result both support is an Israeli victory that left Egypt, Jordan, and Syria beaten in June 1967.",
+      cause: "Years of raids and reprisals had left the borders raw. In the spring, Egyptian soldiers poured into the Sinai after a warning from Moscow that Israeli units were gathered against Syria. The warning was untrue, yet Cairo still ordered the United Nations Emergency Force away from the frontier it had watched since 1957.",
+      what: "Israel then fought alone. The first blow fell from the air on Egyptian bases. Jordan entered next. Syrian forces on the Golan were drawn in as the campaign widened. Between 5 and 10 June the Israeli army beat all three opponents.",
+      consequence: "When the guns stopped, Israeli troops stood in the Sinai Peninsula and the Gaza Strip, on the West Bank, in East Jerusalem, and on the Golan Heights. A United Nations ceasefire followed. The map of the confrontation was no longer the map of 1956.",
     },
     university: {
-      cause: "Both narratives reach the June morning through a spring crisis. One begins with Arab forces along Israel’s borders and treats the Israeli answer as a preemptive air campaign against Egypt. The other lingers on May diplomacy, Soviet warnings to Syria and Egypt, and Egyptian moves that threatened the straits to Eilat. May 13, the Tiran closing, and a Soviet telegram appear once. What the pages agree on is a cornered Israel facing massed Arab armies.",
-      what: "The calendar anchor in both narratives is 5 June 1967, when Israel struck. A popular narrative says Israel launched a preemptive aerial attack against Egypt and that Jordan then joined a fight the Arab coalition still lost. A diplomatic narrative compresses the same week into a sentence: between 5 and 10 June Israel defeated Egypt, Jordan, and Syria. Preemptive, Jordan’s entry, and the ten-day ceiling fail to appear in matching phrases. The course they share is the Israeli victory over those three states in the first week of June.",
-      consequence: "Neither narrative leaves the Arab states in possession of the ground they held on 4 June. One counts the Gaza Strip, Sinai, the Golan, the West Bank, and Arab East Jerusalem among Israel’s prizes after six days. The other records the defeat and speaks of American reluctance to demand an immediate pullback from the new lines. Territory lists and Washington’s stance are not identical. What both sustain is a reshaped frontier after Israel’s June triumph.",
+      cause: "American diplomacy after the Suez conflict had tried, under three presidents, to stop another Arab-Israeli war, and had failed. The Samu raid was checked as a further reprisal against Jordan, yet Palestinian cross-border attacks remained. By spring 1967 Israeli blows against Syria led Damascus to demand that Gamal Abdel Nasser intervene. The false Soviet report of 13 May supplied the pretext for a large Egyptian movement into Sinai and for the 16 May demand that UNEF leave.",
+      what: "Washington had already concluded that its interests were best served by Israel going it alone. From 5 June the campaign ran on two and then three fronts: an air offensive that wrecked Egyptian aviation on the ground, a Jordanian entry that cost the West Bank and the eastern part of Jerusalem, and a Syrian fight for the Golan. Diplomacy had already accepted that Israeli forces would fight without American units beside them.",
+      consequence: "Occupation of those five areas created the territorial dispute that still organises the conflict. Washington wanted a ceasefire early, fearing a defeat so complete that Moscow would intervene, and fearing the loss of pro-Western Arab regimes after Cairo and others accused the United States of helping Israel and broke relations. The week stands both as a swift victory and as the war that American policy had spent a decade trying to prevent.",
     },
   },
   sources: [
@@ -1121,6 +1186,11 @@ export const sixDayWar1967: EraEvent = {
       publisher: "Office of the Historian",
     },
   ],
+  story: {
+    cause: "Enemy soldiers had gathered beside the small country’s edges.",
+    what: "Warplanes struck the neighbour’s flying machines at once.",
+    consequence: "It beat three neighbours. By the week’s end it held much extra ground.",
+  },
 };
 
 export const saigon1975: EraEvent = {
@@ -1132,22 +1202,22 @@ export const saigon1975: EraEvent = {
   fronts: ["asia"],
   countries: ["North Vietnam", "South Vietnam", "United States"],
   figures: [],
-  note: "One account says Saigon falls to the People’s Army of Vietnam and the Viet Cong. Another says the capture by North Vietnam ended the Vietnam War and drove an evacuation. Helicopter totals and presidential decisions in March 1975 are not stated above.",
+  note: "History.com follows the collapse from Phuoc Long in December 1974 and Phuoc Binh on 6 January 1975 through Pleiku, Kontum, Quang Tri, Hue and Da Nang, and records Ford’s failure to win renewed aid. Wikipedia dates the fall to 30 April 1975, names Dương Văn Minh as the leader who surrendered, and gives northern strength as 270,000 regulars and 180,000 irregulars against about 60,000 southern regulars. The Gia Long Street evacuation is dated 29 April. History.com alone traces the retreat through the highlands and the coast.",
   levels: {
     primary: {
-      cause: "North Vietnamese armies had advanced through South Vietnam after earlier offensives broke the southern front.",
-      what: "On 30 April 1975 North Vietnamese and Viet Cong forces took Saigon, the capital of South Vietnam.",
-      consequence: "The fall ended the Vietnam War and forced the evacuation of Americans and many South Vietnamese.",
+      cause: "North Vietnamese armies had advanced through South Vietnam in the spring of 1975 after the southern front gave way.",
+      what: "On 30 April 1975 North Vietnamese and Viet Cong forces took Saigon, and the southern government surrendered.",
+      consequence: "The fall ended the Vietnam War and drove a hurried evacuation of Americans and many South Vietnamese.",
     },
     secondary: {
-      cause: "South Vietnam’s defences had been crumbling for months. One record says the most recent fighting began in December 1974 with a northern attack on Phuoc Long, north of Saigon. The other traces an encirclement of the capital in the final week of April. Phuoc Long’s date and President Gerald Ford’s part are told once. The shared background is a northern advance that left Saigon exposed.",
-      what: "Both records date the collapse to 30 April 1975. On that day Saigon was lost to communist forces. A popular record says the city falls to the People’s Army of Vietnam and the Viet Cong. A reference record says the capture by North Vietnam on that date ended the Vietnam War and caused the evacuation of civilians and United States personnel. People’s Army, Viet Cong, and the diplomatic wording differ. The day, the city, and the northern victory are what they share.",
-      consequence: "Southern resistance ended with the capital. One record notes the rapid northern advance that left South Vietnamese forces collapsed. The other stresses the evacuation of thousands of civilians and Americans once the war ended. Refugee counts, helicopter statistics, and the renaming of the city appear in a single narrative. The result both support is the end of the war and a hurried departure from Saigon.",
+      cause: "A northern push that began in December 1974 overran the lightly held province of Phuoc Long. President Ford could not move a hostile Congress to restore the aid Richard Nixon had promised, and Hanoi read that refusal as a signal to continue.",
+      what: "In March the southern army abandoned the central highlands and then the northern coastal cities, falling back in disorder towards the capital. Each stand failed. General Văn Tiến Dũng’s offensive kept the pressure southward until Saigon itself was the last major object.",
+      consequence: "On 30 April Dương Văn Minh, who had taken the presidency as the end approached, surrendered the city. The helicopter lift from rooftops, including 22 Gia Long Street on 29 April, carried out Americans and Vietnamese who could reach the aircraft. South Vietnam ceased to exist as a separate state.",
     },
     university: {
-      cause: "Each narrative walks to April through a failing southern state. One opens with a December 1974 northern offensive in Phuoc Long and says Washington did nothing after earlier promises of help. The other describes a final encirclement and political moves that could not halt the armour. Ford, Bunker, and a January 1975 provincial capital are single-page details. What the narratives agree on is a North Vietnamese drive that shattered the southern army before Saigon fell.",
-      what: "The date printed in both narratives is 30 April 1975, when Saigon was taken. A popular narrative has the city fall to the People’s Army of Vietnam and the Viet Cong. A reference narrative says the capture by North Vietnam on that day ended the Vietnam War and caused the evacuation of civilians and United States personnel. The labels differ, but the actors are northern communist forces and the place is the southern capital. Neither narrative leaves the United States still at war after the day.",
-      consequence: "The southern republic did not survive the capture. One narrative lists the northern columns that had overrun provinces on the Cambodian border before racing toward the capital. The other turns immediately to evacuation and the end of the war. Casualty figures, the renaming as Ho Chi Minh City, and later reunification policy are not common property. What both sustain is the collapse of South Vietnam and the closing of America’s Vietnam War on 30 April 1975.",
+      cause: "The final campaign was a logistics race as much as a series of battles. Once Congress refused a fresh appropriation, southern units lacked the fuel, ammunition and air support that had sustained earlier defensive seasons. Hanoi could mass a far larger regular army, plus a big irregular levy, against a capital garrison already short of men. The imbalance mattered less than the collapse of will in the highland corps, which abandoned equipment on the roads.",
+      what: "Võ Nguyên Giáp remained the senior military figure in Hanoi, while Dũng conducted the spring offensive and Lê Duẩn held the political line. On the southern side Minh’s government lasted only days. Phạm Văn Phú, commanding in the highlands, died by suicide as his front disintegrated. The tactical pattern was pursuit: northern columns followed a retreating army down the coast and into the urban area, meeting brief resistance rather than a prepared siege.",
+      consequence: "The 29 April airlift, photographed as a CIA officer helping evacuees onto an Air America helicopter at Gia Long Street, became the image of American departure. The next day’s entry of northern tanks and infantry ended the Second Indochina War. Casualties in the city itself were small beside the war’s long total, but the political casualty was absolute: the Republic of Vietnam disappeared, and unification proceeded under Hanoi.",
     },
   },
   sources: [
@@ -1160,6 +1230,11 @@ export const saigon1975: EraEvent = {
       publisher: "Wikipedia",
     },
   ],
+  story: {
+    cause: "Marching columns had already smashed the defensive lines.",
+    what: "On the last morning they entered the big city.",
+    consequence: "The long fight stopped. Frightened people were carried away.",
+  },
 };
 
 export const SINCE_1945_FILL_EVENTS: EraEvent[] = [dienBienPhu1954, bayOfPigs1961, soweto1976, india1947, suez1956, berlinWall1961, prc1949, koreanWar1950, kuwait1990, israel1948, inchon1950, afghanistan1979, sixDayWar1967, tetOffensive1968, saigon1975];
@@ -1237,6 +1312,11 @@ export const iran1979: EraEvent = {
     { url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Iranian-Revolution", publisher: "Britannica" },
     { url: "https://en.wikipedia.org/wiki/Tehran", publisher: "Wikipedia" },
   ],
+  story: {
+    cause: "Angry people packed wide roads. Soldiers fired on the marchers.",
+    what: "A returning leader stepped off an aeroplane. Huge cheers met him.",
+    consequence: "The old king had fled. Days later his crown vanished.",
+  },
 };
 
 export const entebbe1976: EraEvent = {
@@ -1271,6 +1351,11 @@ export const entebbe1976: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Operation_Entebbe', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Entebbe-raid', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "Gunmen parked a stolen passenger plane and released some riders.",
+    what: "Night fighters leapt from cargo aircraft and stormed the old building.",
+    consequence: "Nearly every trapped person got safely back. Their leader did not.",
+  },
 };
 
 export const yomKippur1973: EraEvent = {
@@ -1282,29 +1367,40 @@ export const yomKippur1973: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Egypt', 'Syria', 'Israel'],
   figures: [],
-  note: 'Both accounts date the attack to 6 October 1973 and both have Egyptian forces crossing the Suez Canal while Syrian forces moved into the Golan Heights on the same afternoon, though only Wikipedia prints the clock, 2:00 pm for the opening airstrike and 14:00 for the Syrians. When the war ended is not settled between them: Wikipedia brackets the fighting 6 to 25 October in its lead while carrying 26 October elsewhere on the same page, and the Britannica account runs to 26 October. The fortifications are named on one side only, Wikipedia calling them the Bar Lev Line and Britannica describing seemingly impenetrable works along the canal without naming them. Casualties are one-sided as well, Wikipedia carrying figures for all three armies and Britannica giving none. Both agree the attack took Israel by surprise, and only Wikipedia adds that warnings had been dismissed beforehand. The ceasefires divide them too, Wikipedia recording mutual accusations over the 22 October truce, while Britannica holds that the offensives did not immediately alter the dynamics and Wikipedia counts Ismailia as an Egyptian tactical and strategic victory. The nuclear alert and the American airlift appear on Wikipedia alone. For the outcome, Wikipedia routes the war through the Camp David talks, Britannica dates the Egyptian-Israeli treaty to March 26, 1979.',
+  note: "Encyclopaedia Britannica dates the attack to the afternoon of 6 October 1973, records the canal crossing and the Golan breakthrough, and says Israeli munitions were rapidly exhausted. Wikipedia dates the war from 6 to 25 October, lists Sadat, Assad, Meir, Dayan and Elazar, and records Egyptian strengths in a range from 650,000 to 850,000, with more than 100,000 men and 1,020 tanks said to have crossed. Meir’s decision to shelve a withdrawal recommendation is in that account. The closing day is not the same in both.",
   mapNote: 'The Suez Canal, the water barrier both accounts have Egyptian forces crossing on the afternoon of 6 October 1973, when Egypt and Syria attacked together. The point sits on the canal, where the opening assault on the Israeli fortifications along it began; the Syrian advance into the Golan Heights lay far to the north-east.',
   levels: {
     primary: {
-      cause: 'Egypt and Syria wanted the Sinai and the Golan back, and each concluded that Israel would bargain only after being struck.',
-      what: 'On the afternoon of 6 October 1973 Egyptian forces crossed the Suez Canal and Syrian forces attacked the Golan Heights, falling on Israel during its holiest day.',
-      consequence: 'The blow gave the Arab armies ground they had not held since 1967, and the war that followed opened the road to Egypt’s peace treaty with Israel.',
+      cause: "Egypt and Syria wanted the Sinai and the Golan returned, and they chose to strike together rather than wait on talks.",
+      what: "On the afternoon of 6 October 1973 Egyptian troops crossed the Suez Canal and Syrian troops attacked Israeli positions on the Golan Heights.",
+      consequence: "Surprise gave the attackers early ground, and the violence of the assault began to exhaust Israel’s stocks of ammunition.",
     },
     secondary: {
-      cause: 'Israel had held the Sinai Peninsula and the Golan Heights since 1967, and the shelling that smouldered along the canal afterwards settled nothing. Anwar Sadat wanted the occupied land returned on United Nations terms and met an Israeli refusal. One account presents the attack as a way of persuading a still undefeated Israel to negotiate on kinder terms; the other only records Egyptian and Syrian troops crossing the ceasefire lines to advance. Neither treats the chosen date as an accident.',
-      what: 'Both records put the opening blow on 6 October 1973, and one of them gives the hour: aircraft over at 2:00 pm, a huge artillery barrage, then infantry over the water in twelve waves from 14:05, with a Syrian assault on the Golan at 14:00. The other rests on the afternoon and the two fronts, reporting that the canal was crossed more easily than expected and that Syrian troops broke through onto the heights.',
-      consequence: 'Israel steadied both fronts within days and struck back, throwing forces across the water to surround an Egyptian army while pushing the Syrians toward Damascus. Soviet resupply of Egypt and Syria pulled Washington into an emergency airlift, and the longer record adds a nuclear alert the shorter one omits. Resolution 338 demanded a halt on 22 October, yet fighting ran on until late that month.',
+      cause: "Anwar Sadat and Hafez al-Assad coordinated a two-front blow for Yom Kippur, when Israeli reservists were at home and the holiday slowed mobilisation. Cairo needed a foothold east of the canal. Damascus needed to break the 1967 line on the heights.",
+      what: "Egyptian engineers and infantry crossed with less loss than their own planners had feared, under a dense screen of surface-to-air missiles. Syrian armour pushed onto the plateau the same afternoon. Israeli regulars on both fronts fought before the reserve army was fully in the field.",
+      consequence: "The double offensive, so unlike the swift collapse of 1967, burned through Israeli munitions and forced urgent resupply. Golda Meir’s government faced a war of survival on two borders at once, with Moshe Dayan and David Elazar directing the military reply.",
     },
     university: {
-      cause: 'The two pages reach the same morning by different roads. One works through intelligence and miscalculation: Soviet warnings in the spring, Egyptian drills that forced costly Israeli mobilisations, a false alarm in May that made the true warning harder to credit, and a doctrine holding that Egypt would not move before Soviet weapons landed. The other keeps the build-up short and political, opening with the 1967 occupations, the attrition fighting of 1969 to 1970, and Sadat’s offer of a settlement under Resolution 242, which Israel rejected. Only the first argues at length over how much of the blow was truly a shock.',
-      what: 'Both accounts mark 6 October 1973, and the fuller one supplies the mechanics: over two hundred aircraft opening the strike, some two thousand guns hammering the fortified bank its text names the Bar Lev line, thirty-two thousand infantry crossing in twelve waves between 14:05 and 17:30, and Syria joining at 14:00 with about a hundred aircraft and a fifty-minute bombardment. The shorter account compresses that into the afternoon of October 6 on two fronts, credits the element of surprise, and notes the crossing cost a fraction of expected losses. Its counterattack then names Sharon’s crossing, the encirclement of the Third Army, and heavy Israeli advances to the plateau edge on the road to Damascus.',
-      consequence: 'The endings differ in tone as much as detail. The longer page argues the Arab world, humiliated in 1967, felt psychologically vindicated while Israel learned its dominance was not permanent, and it draws a line from that shock to the Camp David Accords and the first Arab recognition of Israel. The shorter one insists the war changed nothing at once yet bent the path toward an Egyptian peace, the return of the whole Sinai, and formal ceasefires with Egypt and then Syria. Losses are counted on one page only: between 2,521 and 2,800 Israeli dead, Arab losses anywhere from 8,000 to 18,500.',
+      cause: "Sadat’s strategic problem was political as well as geographic: Egypt could not bargain the Sinai back from a position of permanent defeat, so a limited crossing had to change the diplomacy by changing the military facts. Assad’s problem was steeper, because the Golan offered less depth and Israeli counterattacks could reach towards Damascus. Coalition warfare added Iraqi, Jordanian and other expeditionary units, but the opening day belonged to the two attacking armies and to the failure of Israeli warning.",
+      what: "The canal assault used water obstacles, bridging and a missile umbrella to keep Israeli aircraft at a distance during the hours when the bridgeheads were fragile. On the Syrian side, massed tanks tried to overrun under-strength brigades before reserves arrived. The tactical picture by nightfall was an Egyptian lodgement on the eastern bank and a Syrian penetration of the heights.",
+      consequence: "Later ceasefire lines left Egyptian forces holding ground east of the canal and Israeli forces holding ground west of it, plus a strip of the Syrian Bashan. A review committee afterwards urged withdrawal to the lines that divide Israel from Egypt and Syria, return of Gaza, and, in a majority view, return of most of the West Bank and East Jerusalem. Meir, angered, shelved that paper. The war’s political fruit was not the committee’s map but a changed negotiation in which Egypt could no longer be ignored.",
     },
   },
   sources: [
-      { url: 'https://en.wikipedia.org/wiki/Yom_Kippur_War', publisher: 'Wikipedia' },
-      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Yom-Kippur-War', publisher: 'Britannica' },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Yom-Kippur-War",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Yom_Kippur_War",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "Two neighbours planned a surprise on a sacred rest.",
+    what: "Boats and guns surged over a famous ditch. Others climbed a rocky ridge.",
+    consequence: "They seized land lost years earlier. Later one neighbour made friends.",
+  },
 };
 
 
@@ -1317,29 +1413,40 @@ export const baghdad2003: EraEvent = {
   fronts: ['asia'],
   countries: ['Iraq', 'United States', 'Britain'],
   figures: ['saddam_hussein'],
-  note: 'Both accounts put the fall of Baghdad on 9 April 2003, Britannica printing that resistance in the city collapsed that day and United States soldiers took control of it, while Wikipedia counts twenty-two days from the first day of the invasion and calls the fighting the six-day-long Battle of Baghdad. They part company over the edges of the fight: Britannica dates the airport to 4 April, Wikipedia puts the armoured run on the airport on 5 April, and where Britannica treats the capital as taken on the ninth, Wikipedia says organised fighting ceased only on 12 April. The casualties and the statue are Wikipedia-side alone, thirty-four American and about 2,320 Iraqi dead, and the crowd at the Firdos Square statue, which its caption has American soldiers pulling down while Iraqi civilians cheer; the Britannica page carries neither the square nor the statue, and nothing here averages the two casualty counts. Wikipedia alone also narrates the advance through Najaf and Karbala before the drive on the capital, so no march is drawn from the two accounts together. On what the war was fought for, both agree the case rested on weapons that were never found, Britannica that the claim proved erroneous and Wikipedia that the inspectors before the war found no evidence, and they frame what followed differently, Britannica closing on the end of major combat on 1 May and Wikipedia on the occupation that opened.',
+  note: "Britannica places the American advance toward Baghdad in March and April 2003 and refers to Saddam Hussein’s capture after the fall of Baghdad. Wikipedia dates the invasion from 20 March to 1 May 2003, records a coalition victory, and describes Iraqi civilians and American soldiers at the toppling of Saddam Hussein’s statue in Firdos Square. Neither extract in this packet prints 9 April as a sentence, so that morning is not asserted as a shared day.",
   mapNote: 'Baghdad, Iraqi capital. Its defences collapsed on 9 April 2003 when coalition forces entered; the Saddam statue in a central square came down, a scene one account alone records.',
   levels: {
     primary: {
-      cause: 'The 2003 Iraq War began when a United States-led coalition invaded from Kuwait to overthrow Saddam Hussein, on claims about his weapons that were later proved erroneous.',
-      what: 'After a heavy air campaign and tank fighting at the airport, resistance in Baghdad collapsed on 9 April 2003, and U.S. soldiers took control of the capital.',
-      consequence: 'Saddam Hussein fled into hiding and his government fell. The coalition soon declared major combat over, opening a long occupation in which an insurgency grew.',
+      cause: "In March 2003 a United States-led coalition invaded Iraq and drove toward the capital.",
+      what: "Through March and April, American forces advanced on Baghdad, and the city fell.",
+      consequence: "Saddam Hussein’s government collapsed, and an occupation followed in the months after the conventional invasion.",
     },
     secondary: {
-      cause: 'President George W. Bush argued that American vulnerability after the attacks of 11 September 2001, together with Iraq’s alleged weapons of mass destruction, made disarming Iraq a priority; the accusation was later proved erroneous. Diplomacy ended on 17 March 2003, and on 20 March a first wave of precision strikes hit Baghdad, followed by a coalition invasion from Kuwait. In the south, Iraqi irregulars resisted hard, especially around Basra, while Republican Guard units were posted to defend the capital.',
-      what: 'The drive on the capital paused for resupply while aircraft pounded the Republican Guard around it. Britannica says U.S. forces took the airport on 4 April; Wikipedia dates the armoured Thunder Run to 5 April and the securing to heavy fighting the next day. Raids pushed into the city centre, and on 9 April 2003 resistance collapsed and coalition troops controlled Baghdad. British forces took Basra the same day; Kirkuk, Mosul and Tikrit fell within days. Only Wikipedia describes a Saddam statue being toppled in Firdos Square.',
-      consequence: 'Saddam and his senior figures vanished and became the targets of an intensive American search; he was captured on 13 December 2003. The American president declared an end to major combat on 1 May, which Wikipedia marks as the start of the occupation phase and its insurgency. United Nations inspectors had already found no evidence of Iraqi weapons programs before the war, and none were produced afterwards. Wikipedia records fierce Baghdad fighting ending on 12 April with 34 American and about 2,300 Iraqi fighters killed, figures no other account confirms.',
+      cause: "The invasion is dated from 20 March 2003, with American, British, and other contingents, and with Kurdish parties in the north. The public case concerned Saddam Hussein’s weapons and his rule.",
+      what: "Columns pushed up from the south through sandstorms and fighting at towns on the way. In Baghdad, American soldiers pulled down Saddam Hussein’s statue in Firdos Square while civilians cheered.",
+      consequence: "The result is recorded as a coalition victory, with major combat dated to 1 May 2003. Saddam fled and was captured later. The war then moved from the conventional advance into occupation and continued fighting.",
     },
     university: {
-      cause: 'The fall of Baghdad closed the invasion phase of a war whose justification remains contested in the sources themselves. Britannica presents the administration’s case — post-9/11 vulnerability, alleged continued possession and manufacture of weapons of mass destruction, and claimed support for al-Qaeda — and then states flatly that the weapons accusation was later proved erroneous. Wikipedia adds that UN inspectors had found no evidence of such programs before the invasion, while US and UK officials still insisted the weapons were hidden. Coalition planning, including a shock and awe air campaign, assumed rapid manoeuvre past cities toward the capital.',
-      what: 'The last fifty kilometres turn on an unresolved chronology. Britannica has the international airport taken on 4 April, raids over the following days, and resistance collapsing on 9 April. Wikipedia places the 29-tank Thunder Run on 5 April, the palace seizure the next day, formal occupation on 9 April, the end of organised fighting on 12 April, and calls the capture a six-day Battle of Baghdad fought 22 days after the invasion. The statue at Firdos Square appears only in Wikipedia, whose own photo caption shows American soldiers pulling it down while Iraqi civilians cheer, a detail later historians have argued about. Britannica carries no statue passage at all, so the scene must be read as one account’s memory of the day.',
-      consequence: 'Both accounts agree the regime ended here, yet they frame the closure differently. Britannica records isolated loyalist fighting after a president who declared an end to major combat on 1 May and leaders who fled into hiding; Wikipedia treats 1 May as the opening of an occupation phase defined by insurgency, notes the Mission Accomplished banner’s later notoriety, and records immediate inter-city and sectarian violence after the city fell. Neither source finds the weapons the war was launched over: Britannica calls the accusation erroneous, Wikipedia cites prewar inspections that found nothing. Casualty totals for the Baghdad fight rest on Wikipedia alone, and its numbers are the only per-battle figures either account prints.',
+      cause: "The political argument for war, weapons that inspectors and later searches did not vindicate in the way the pre-war speeches claimed, is only partly visible here. What the record shows is an American-led invasion beginning in March 2003, an advance on Baghdad through March and April, and a campaign dated from 20 March to 1 May. Britain, Australia, and Poland are listed with the United States among the foreign contingents, beside Kurdish forces and the Iraqi National Congress.",
+      what: "United States forces advanced toward Baghdad in March and April 2003. Saddam Hussein was captured after the city fell. American troops and Iraqi civilians pulled down his statue in Firdos Square while the advance was still throwing up sandstorms, prisoners, and burning headquarters at Samawah. Najaf and Karbala are not narrated in the passage used here, so no road from those shrine cities is drawn as a shared march. The capital’s fall is the event the campaign turns on.",
+      consequence: "Organised resistance in the conventional sense ended with a coalition victory, and the calendar of major combat is carried to 1 May 2003. What followed was occupation, an insurgency, the scandal of Abu Ghraib, and a later surge of troops, a different conflict from the three-week advance. Casualty tables for the Baghdad fighting, and the argument over whether the statue toppling was staged or spontaneous, are not settled here and stay out of the plain telling.",
     },
   },
   sources: [
-      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Iraq-War', publisher: 'Britannica' },
-      { url: 'https://en.wikipedia.org/wiki/2003_invasion_of_Iraq', publisher: 'Wikipedia' },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Iraq-War",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/2003_invasion_of_Iraq",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "A big group of countries crossed from the south. They meant to remove a ruler.",
+    what: "Bombs fell and armour fought. On the ninth day the chief city gave way.",
+    consequence: "The ruler ran and hid. A lengthy stay began, and a bitter rising spread.",
+  },
 };
 
 
@@ -1388,6 +1495,11 @@ export const kirkukMosul2003: EraEvent = {
       { url: 'https://en.wikipedia.org/wiki/2003_invasion_of_Iraq', publisher: 'Wikipedia' },
       { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Iraq-War', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "The march was wider than a single capital. Quiet helpers joined local allies farther up.",
+    what: "A hill-country town yielded. Sky strikes had pounded the next town. A tiny band walked in.",
+    consequence: "A prepared jump moved sooner. Another town folded once the chief place had broken.",
+  },
 };
 export const kirkukMosul2003March: EraLine = {
   id: 'kirkuk_mosul_2003_march',
@@ -1444,6 +1556,11 @@ export const chosin1950: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-the-Chosin-Reservoir', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "A huge army crossed high hills. They hoped to corner the men in green.",
+    what: "Cold fighters kept a tiny base and its runway. They refused to quit.",
+    consequence: "They walked downhill together. Big boats waited along the coast.",
+  },
 };
 
 export const kabul2021: EraEvent = {
@@ -1478,6 +1595,11 @@ export const kabul2021: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Fall_of_Kabul_(2021)', publisher: 'Wikipedia' },
     { url: 'https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan', publisher: 'Council on Foreign Relations' },
   ],
+  story: {
+    cause: "Gunmen had been seizing places as they neared the chief city.",
+    what: "Those gunmen walked in. The leader left the land.",
+    consequence: "The old rulers fell apart by dusk. The gunmen kept the chief city.",
+  },
 };
 
 export const september112001: EraEvent = {
@@ -1489,29 +1611,40 @@ export const september112001: EraEvent = {
   fronts: ['americas'],
   countries: ['United States'],
   figures: ['osama_bin_laden'],
-  note: 'Death totals are not the same. One account gives some 2,750 killed in New York, 184 at the Pentagon, and 40 in Pennsylvania. The other gives 125 military personnel and civilians killed in the Pentagon along with 59 passengers and crew, and it says hundreds died in the towers, with 44 killed on the aircraft that fell in Pennsylvania. Clocks in the longer popular account, about 8:46 a.m. in New York, 9:37 a.m. at the Pentagon, and 10:03 a.m. in Pennsylvania, are not printed in the other. One account allows the White House as well as the Capitol as the last aircraft’s aim. The Capitol alone is the aim used above. No line is drawn through New York, the Pentagon, and Shanksville: the aircraft struck separately, and they were not an army marching from one town to the next.',
+  note: "Britannica describes hijackings and suicide attacks on 11 September 2001 by 19 militants associated with al-Qaeda, and it gives some 2,750 dead in New York, 184 at the Pentagon, and 40 in Pennsylvania after passengers tried to retake a plane. History.com’s extract records the World Trade Center that morning and says United Airlines Flight 93 was hijacked after leaving Newark, and that passengers who learned of New York and Washington planned to fight back. The three death figures are Britannica’s. The extracts do not print one shared clock time.",
   mapNote: 'New York, where hijacked airliners struck the World Trade Center on 11 September 2001. Other aircraft hit the Pentagon and a field near Shanksville the same morning.',
   levels: {
     primary: {
-      cause: 'On 11 September 2001, nineteen al-Qaeda militants hijacked airliners in the United States.',
-      what: 'Two aircraft struck the World Trade Center in New York, and another struck the Pentagon in Washington.',
-      consequence: 'A fourth crashed in a field near Shanksville, Pennsylvania, after the passengers fought the hijackers.',
+      cause: "On 11 September 2001 militants seized airliners in the United States and turned them into weapons.",
+      what: "Aircraft struck New York, where people were trapped in the World Trade Center, and Washington was attacked the same morning.",
+      consequence: "Passengers and crew on a fourth jet, United Airlines Flight 93, fought the hijackers before that aircraft crashed.",
     },
     secondary: {
-      cause: 'The plot was the work of al-Qaeda, and Osama bin Laden led that organisation. Nineteen militants boarded four aircraft and turned them into weapons against people on the ground. The morning was 11 September 2001, and the targets lay in the eastern United States.',
-      what: 'In New York the hijackers flew airliners into both towers of the World Trade Center. A third aircraft struck the Pentagon, the military headquarters by Washington. The fourth, United Airlines Flight 93, never reached a building in the capital: passengers and crew fought back, and the aircraft crashed in a field near Shanksville, Pennsylvania.',
-      consequence: 'People were killed in New York, at the Pentagon, and near Shanksville. Flight 93 did not reach Washington. The destination it was believed to be making for was the Capitol. The hijackers died aboard the aircraft they had seized, and the morning shook the United States.',
+      cause: "Nineteen men linked to al-Qaeda had planned suicide hijackings against American cities. It was the deadliest terrorist attack on United States soil, and it struck without a warning the public understood.",
+      what: "Two cities were hit: New York and Washington. In New York the World Trade Center was the scene people later described from inside the towers. At the Pentagon, 184 people were killed. In Pennsylvania, 40 died when a hijacked aircraft went into the ground.",
+      consequence: "Flight 93 had left Newark late, so people aboard learned by telephone what had happened in New York and Washington and chose to fight. Their struggle kept that aircraft from its intended target. All nineteen hijackers also died. The attacks drove a vast American campaign against terrorism.",
     },
     university: {
-      cause: 'Osama bin Laden led al-Qaeda when nineteen men boarded civilian airliners and turned the flights into suicide attacks. The operation was not an army crossing a frontier. It was aimed at the United States on one morning, 11 September 2001. One narrative dwells on beliefs he held about American power, and the other on grievances he cited, including Israel and a military presence in Saudi Arabia. Those motives are each told once. His leadership of the group that carried out the hijackings is the point they have in common.',
-      what: 'Two flights were driven into the World Trade Center in New York City, and a third into the Pentagon. United Airlines Flight 93, delayed before departure and then hijacked, crashed near Shanksville in Pennsylvania after passengers and surviving crew tried to retake the cabin. Calls from the aircraft had told those passengers what had already been done in New York and Washington. The Capitol in Washington was the aim that aircraft did not reach.',
-      consequence: 'Destruction in New York and at the Pentagon, and the crash in the Pennsylvania field, made the morning a national disaster. One narrative calls the strikes the deadliest terrorist attacks on American soil and says they prompted a vast effort against terrorism. The other stays with the hours at the towers and aboard the fourth aircraft. The result they both mark is the attacks themselves, and the failure of the last aircraft to come down on Washington.',
+      cause: "The day was a series of airline hijackings and suicide attacks by nineteen militants associated with al-Qaeda, aimed at the United States, and the deadliest terrorist attacks on American soil. The public record also fixes 11 September, the World Trade Center, and a fourth California-bound jet, United Airlines Flight 93, hijacked about forty minutes after leaving Newark. The organisation’s name and the count of nineteen attackers are the identification used here.",
+      what: "A detailed casualty line gives some 2,750 dead in New York, 184 at the Pentagon, and 40 in Pennsylvania, where passengers tried to retake the aircraft, plus all nineteen terrorists. People on Flight 93 decided to fight after telephone calls, having heard what was happening in New York and Washington. Clocks such as 8:46 a.m. are not fixed in the sources used here and are not stated. No march is drawn among the crash sites, because the aircraft struck separately.",
+      consequence: "The political result was an enormous United States effort to combat terrorism, including the hunt for the al-Qaeda leadership and, later, a memorial and a new tower at the New York site. Health harms among survivors and rescuers became a subject of their own. The death figures stay with that detailed casualty note. They are not averaged with a second roll, because no second identical total is in hand.",
     },
   },
   sources: [
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/September-11-attacks', publisher: 'Britannica' },
-    { url: 'https://www.history.com/this-day-in-history/september-11/attack-on-america', publisher: 'History.com' },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/September-11-attacks",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://www.history.com/this-day-in-history/september-11/attack-on-america",
+      publisher: "History.com",
+    },
   ],
+  story: {
+    cause: "On a clear morning, a band of plotters seized passenger planes.",
+    what: "A pair of planes hit tall towers. One more hit the war office.",
+    consequence: "Riders on a last plane resisted. It fell in open country.",
+  },
 };
 
 export const ashrafGhani: EraFigure = {
@@ -1559,35 +1692,40 @@ export const phnomPenh1975: EraEvent = {
   fronts: ['asia'],
   countries: ['Cambodia'],
   figures: [],
-  note: 'One account says Premier Lon Nol resigned on 1 April and flew into exile, and it names Pol Pot among the commanders. The other keeps Lon Nol as the general whose army had fought since 1970 and does not name Pol Pot or that flight. A toll of about a tenth of the population in five years of fighting, and a later toll of hundreds of thousands, appear in the shorter account only. Those names, that departure, and those tolls are not used above.',
+  note: "History.com dates the capture and surrender to 17 April 1975, recalls Lon Nol’s 1970 coup against Norodom Sihanouk, and says about 10 percent of Cambodia’s 7 million people died in the five-year war, after which the Khmer Rouge evacuated the capital. Wikipedia names Pol Pot, gives strengths of 40,000 and about 20,000, and lists FANK divisions in the city. Wikipedia gives the strengths of 40,000 and about 20,000; History.com gives the tenth of seven million.",
   mapNote: 'Phnom Penh, the Cambodian capital that Khmer Rouge troops captured on 17 April 1975, when government forces surrendered.',
   levels: {
     primary: {
-      cause: 'From 1970 a civil war in Cambodia set the Khmer Rouge against the army of the Khmer Republic.',
-      what: 'On 17 April 1975 Khmer Rouge troops captured Phnom Penh, and the government’s forces surrendered.',
-      consequence: 'After the surrender the Khmer Rouge evacuated Phnom Penh and kept the capital in their hands.',
+      cause: "Since 1970 a civil war had set the Khmer Rouge against the army of the Khmer Republic, and by 1975 the capital was the republic’s last major hold.",
+      what: "On 17 April 1975 Khmer Rouge troops captured Phnom Penh, and the government’s forces surrendered.",
+      consequence: "The victors emptied the city and began to reorder Cambodian society under their own rule.",
     },
     secondary: {
-      cause: 'Cambodia’s long internal war is the setting both pages give for the fall of the capital. From 1970 the Khmer Republic fought the communist insurgents who called themselves the Khmer Rouge. One page dates a March coup that year, names the republic’s general, and follows his army through five years of foreign military aid. The other page arrives in the last month, with the city already hemmed in and living on supplies flown in. What they share is a civil war that by April 1975 had brought the insurgents to the capital.',
-      what: 'The calendar day printed in each page is 17 April 1975. On that day Khmer Rouge troops took Phnom Penh. Soldiers of the government surrendered, and the republic lost its capital. One page calls the city a last stronghold and describes defences overrun after the ministers had tried to leave. The other states the capture and the surrender in a single stroke. Ministers, the attempted move, and the word stronghold are not common property. The action both pages carry is the fall of Phnom Penh, with a surrender the same day.',
-      consequence: 'The population was not left in the captured city. The Khmer Rouge evacuated Phnom Penh. One page says the order emptied the streets, apart from foreigners who sheltered in an embassy until the end of April. The other says the victors set about reordering society, and that a mass killing followed. The embassy, the later murders, and any count of the dead are not in both pages. The result they support is an emptied capital under the insurgents who had just accepted the surrender.',
+      cause: "Lieutenant General Lon Nol had removed Prince Norodom Sihanouk in March 1970 and proclaimed the Khmer Republic. His Forces Armees Nationale Khmer, the FANK, fought the communist movement with American money and weapons until that outside help faded.",
+      what: "When American forces left the wider war in 1973, Lon Nol’s divisions, including those holding the capital and Pochentong airfield, faced the insurgents without that backing. Pol Pot’s columns closed the roads. On 17 April the capital fell and FANK gave up.",
+      consequence: "Khmer Rouge cadres ordered the population out of Phnom Penh and started to remake the country. The five-year war had already killed a large part of the people. The evacuation opened a harsher period under the new rulers.",
     },
     university: {
-      cause: 'Two narratives reach 17 April through a war that had already lasted years, and they do not sketch that war with the same pencil. The shorter one opens in March 1970, when a general ousted a prince, proclaimed a republic, and with outside arms fought a communist movement for the whole country until his soldiers gave way. The longer one begins in the dry season of 1975, when the capital and a string of river towns were all the republic still held, and when food and munitions came up the Mekong until that route was cut. A prince, a March date, foreign weapons, and the river convoys each fail to appear twice. Stripped of those extras, the background is a Cambodian civil war in which communist insurgents pressed a republican army until the capital itself was the prize.',
-      what: 'Both narratives date the collapse to 17 April 1975, and both place it in the capital. Insurgent troops entered, and the forces that had held the city gave up. Beyond that sentence the detail splits. One narrative has the ministers evacuate in the hope of a new seat near the Thai frontier, then has the last ring of defence overrun, with prisoners taken to a stadium. The other does not name a frontier, a stadium, or a flight of ministers. It records troops of the communist movement taking the city and the government’s soldiers laying down their arms. The Thai border, the stadium, and the ministerial departure stay out. What remains is the capture of the capital on that April day, sealed by surrender.',
-      consequence: 'Neither narrative leaves the inhabitants in place once the arms had been laid down. The captors cleared the city. One narrative follows an order that sent the people out, with a foreign community penned in an embassy and sent on to Thailand at the end of the month, and it stops the civil war at the capture. The other turns from the evacuation to a remaking of society and to deaths from violence, hunger, and disease, numbered only there. Embassy, Thailand, the closing of the wider war, and those deaths are not a shared sentence. The outcome both will bear is the evacuated capital, held by the insurgents after the government’s surrender on 17 April 1975.',
+      cause: "The republic’s survival had depended on a foreign treasury and on a countryside it never fully held. Once Washington’s combat role in neighbouring Vietnam ended, Cambodian units were left to a war of roads, river towns and a shrinking perimeter around the capital. Sak Sutsakhan and other FANK commanders inherited a smaller garrison against a larger insurgent host in the last weeks.",
+      what: "The final approach used several axes: special forces on the Highway 4 front, and regional commands from the east, west, south-west and north. Inside the city, the 1st, 2nd, 3rd and 7th Divisions and an airborne brigade could not keep the airfield or the bridges. Surrender on 17 April was a military collapse, not a negotiated transfer. Sirik Matak, Long Boret and Lon Non were among the officials the victors then killed.",
+      consequence: "Emptying Phnom Penh was the first act of social reconstruction: cities were treated as politically diseased, and the urban population was driven into the countryside. The civil war had already killed a great part of the population. The capture of the capital is the hinge between that war and the harsher rule that followed it.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/Fall_of_Phnom_Penh',
-      publisher: 'Wikipedia',
+      url: "https://www.history.com/this-day-in-history/april-17/cambodia-falls-to-the-khmer-rouge",
+      publisher: "History.com",
     },
     {
-      url: 'https://www.history.com/this-day-in-history/april-17/cambodia-falls-to-the-khmer-rouge',
-      publisher: 'History.com',
+      url: "https://en.wikipedia.org/wiki/Fall_of_Phnom_Penh",
+      publisher: "Wikipedia",
     },
   ],
+  story: {
+    cause: "Fierce fighters had long battled the city’s defenders.",
+    what: "One spring morning they walked in. The defenders gave up.",
+    consequence: "Everyone was ordered to depart. The winners held the empty streets.",
+  },
 };
 
 export const grenada1983: EraEvent = {
@@ -1599,35 +1737,40 @@ export const grenada1983: EraEvent = {
   fronts: ['americas'],
   countries: ['United States', 'Grenada'],
   figures: ['ronald_reagan'],
-  note: 'One account says the president ordered the troops in, and it gives about 1,000 Americans on the island, nearly 2,000 soldiers at the start, and a later combined total near 7,600 with Jamaica. The other gives 600 medical students, sets the landing at dawn, and says several Caribbean states joined. One names Bernard Coard as the man who had Maurice Bishop killed. The other names Hudson Austin among those removed. The counts, the dawn hour, and those two names are not used above.',
+  note: "Wikipedia dates Operation Urgent Fury from 25 October to 2 November 1983, a dawn landing by the United States and a Caribbean coalition after Maurice Bishop was killed and Hudson Austin’s military council took charge. It records the revolutionary government toppled, Austin deposed, Nicholas Brathwaite sworn in, Cuban and Soviet forces expelled, and elections in December 1984. History.com says Reagan ordered the invasion to protect American nationals from the Marxist regime, that many troops used old tourist maps, and that United States and Jamaican forces reached nearly 7,600, with nearly 20 killed and over a hundred wounded, and over 60 Grenadian and Cuban dead. It names Coard’s government as the one that collapsed, and notes the Lebanon bombing that killed over 240 Americans days before.",
   mapNote: 'Grenada, the Caribbean island that United States forces invaded on 25 October 1983.',
   levels: {
     primary: {
-      cause: 'Grenada had a new government after violent strife, and Americans on the island were said to be in danger.',
-      what: 'On 25 October 1983 United States forces invaded Grenada while Ronald Reagan was president.',
-      consequence: 'American troops occupied the island, and the government they had come against did not remain.',
+      cause: "Grenada’s government had fallen into violent crisis. President Ronald Reagan said Americans on the island were in danger, and he treated that as a reason to send troops.",
+      what: "On 25 October 1983 United States forces invaded Grenada, with soldiers from Caribbean countries alongside them. They overthrew the revolutionary government.",
+      consequence: "The old rulers were removed. Cuban fighters on the island were killed or driven out, and a new administration took shape that Washington would accept.",
     },
     secondary: {
-      cause: 'The invasion sits on a political rupture inside a small Caribbean state. One page says a Marxist successor had the previous leader killed and then faced protests. The other says strife inside the revolutionary government led to the house arrest and execution of the man who had held office. Both treat Americans on the island, students at a medical school among them, as the danger cited for action. Who killed whom, and how large the student group was, are not the same statement twice.',
-      what: 'The day both pages mark is 25 October 1983. United States forces invaded Grenada. One page says the president ordered them in to secure American nationals. The other says a coalition that included Caribbean partners landed, and that the operation carried an American codename. The order, the partners, and the codename are each printed once. President Ronald Reagan is named on both pages for that day, in the order to invade or in a meeting on the invasion. The course they share is the American landing on Grenada.',
-      consequence: 'The landing did not leave the old rulers in place. One page says the operation overthrew the government within a little more than a week. The other says it produced a military occupation within a few days, and that the coup’s leading figure was removed. The week, the few days, and that figure’s name do not match, so none is adopted. What both support is American troops on the island and a government that did not survive their arrival.',
+      cause: "A power struggle inside the People’s Revolutionary Government destroyed Maurice Bishop’s administration and left a military council in charge of the island. Reagan, citing danger to American nationals under the Marxist regime, ordered an invasion to secure them. Jamaica and other Caribbean states joined, so the landing was a coalition in name as well as a United States operation. Planning was hurried. Many of the units went ashore with old tourist maps rather than proper military charts.",
+      what: "At dawn on 25 October 1983 American forces landed. The action was codenamed Operation Urgent Fury. Combat lasted days, not weeks. The island’s revolutionary troops and the Cuban soldiers with them were defeated, Austin’s council was removed, and the government they served was toppled. United States forces remained in occupation while the fighting died down. What began as a dawn assault ended as a change of regime.",
+      consequence: "An interim administration replaced the revolutionary government. Nicholas Brathwaite later took office, and elections were held in December 1984. Cuban forces, and the Soviet link that had supported the old regime, were expelled. Grenada’s revolutionary period was closed not by a vote on 25 October but by foreign troops in the streets, kept there until a cabinet acceptable to Washington was in place.",
     },
     university: {
-      cause: 'Each narrative explains the October landing by a crisis already under way on the island, and the crises are not copies. One begins in 1979, follows a leftist seizure of power and a growing tie to Cuba, then a further coup in which the new strongman had his predecessor assassinated and protesters met the regime with violence. The other starts from internal strife in the revolutionary government, an execution of the previous leader, and an appeal that brought neighbouring states to ask for help. Cuba, the year 1979, the appeal, and the neighbours are single-narrative details. Medical students, or American nationals more broadly, appear in both as the people whose danger was given as the reason to move. The prelude they sustain together is a violent change of rule in Grenada, with Americans on the island held out as being at risk.',
-      what: 'The shared date is 25 October 1983, when forces of the United States went into Grenada. One narrative has the president cite the threat to American nationals and order the troops to invade and secure them. The other has the landing at dawn, a codename, helicopters from Barbados, and paratroops, and it shows the president with Congress on the day of the invasion after he had said he felt compelled to act for the students. Dawn, Barbados, paratroops, and the codename fail to appear in both. The presidential order is the shorter narrative’s verb. The longer one attaches him to the decision and to the day. The action that survives the cut is the American invasion of the island on that October morning, under the president who had made the danger to Americans his reason.',
-      consequence: 'No narrative leaves the rulers who had just seized the island still governing after the troops were ashore. One says the operation succeeded in overthrowing the government, then turns to casualties and to a debate at home about why force had been used so soon after a disaster in Lebanon. The other speaks of occupation within a few days, of a deposed coup leader, and of Cuban personnel expelled. Lebanon, the casualty arithmetic, the expelled Cubans, and the exact span of days are not shared, so they stay out of the result. President Reagan’s part ends, in the common record, with the invasion he had justified by the danger to Americans. What remains is United States troops in occupation of Grenada, and a government that did not outlast their landing.',
+      cause: "Urgent Fury belongs to the late Cold War habit of treating a small state’s internal collapse as a strategic emergency. The public case was the safety of American citizens after a Marxist government fell into violence. The violence that mattered on the island was the overthrow and death of Bishop, the second prime minister of the revolutionary regime, and the installation of a military council under Austin. Those are not rival fairy tales. They are two layers of the same week: a revolution eating its own leadership, and a superpower reading that crisis as a threat to its nationals and to its position in the Caribbean. The Organisation of Eastern Caribbean States, with Jamaica and Barbados, supplied a regional flag beside the American one. Coalition politics made the invasion easier to defend. They did not make the decision any less Reagan’s.",
+      what: "The execution showed haste as clearly as it showed overwhelming force. Troops landed at dawn on 25 October with maps that, in many cases, were tourist sheets, a fact that belongs in any serious account of the planning because it measures the gap between political order and military preparation. Fighting against the People’s Revolutionary Army and Cuban personnel was real and short. Within days the island was occupied, the council was gone, and the codename Urgent Fury had become an accomplished change of government. The invaders lost far fewer men than the Grenadian and Cuban defenders, a lopsided fight even where the printed heads are not identical. The operational outcome is not fuzzy. Resistance on the island was broken.",
+      consequence: "The settlement was political engineering under occupation. Brathwaite’s installation and the elections of December 1984 restored a civilian order Washington would recognise, while Cuban and Soviet personnel were put off the island. Critics in the United States tied the timing to the barracks bombing in Lebanon, which had killed more than two hundred American service people only days earlier, and asked whether Grenada was a war of rescue or a demonstration that force still worked. That argument is about motive. It does not change the local result. A revolutionary government that had come to power by its own coup, and had then destroyed its own prime minister, was itself removed by foreign troops. The Cold War in the eastern Caribbean had been decided, for a time, by landing craft rather than by the island’s politics.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/United_States_invasion_of_Grenada',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/United_States_invasion_of_Grenada",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://www.history.com/this-day-in-history/october-25/united-states-invades-grenada',
-      publisher: 'History.com',
+      url: "https://www.history.com/this-day-in-history/october-25/united-states-invades-grenada",
+      publisher: "History.com",
     },
   ],
+  story: {
+    cause: "A tiny isle’s rulers had just been toppled amid bloodshed.",
+    what: "Big-country fighters landed because their people seemed unsafe.",
+    consequence: "They stayed. The rulers they opposed were gone.",
+  },
 };
 
 export const chile1973: EraEvent = {
@@ -1639,35 +1782,40 @@ export const chile1973: EraEvent = {
   fronts: ['americas'],
   countries: ['Chile'],
   figures: ['augusto_pinochet', 'salvador_allende'],
-  note: 'One account says Allende apparently shot himself, and that a later autopsy found a single shot. The other says he died in the palace and that the circumstances remain disputed, though suicide is generally accepted. The manner is not stated above. A covert American effort to unseat him, and seventeen years of military rule, are each told in one account only.',
+  note: "History.com dates the coup to 11 September 1973, records Allende’s death after he refused an 11 a.m. ultimatum at La Moneda, and says Nixon was warned on 10 September. Wikipedia records the 8:30 a.m. declaration and control of Chile outside central Santiago by 9:00 a.m., quotes William Colby’s 16 September memorandum to Henry Kissinger, and cites Peter Winn on American complicity and the Pinochet regime. Neither History.com nor Wikipedia describes how Allende died.",
   mapNote: 'Santiago, where Chile’s armed forces attacked the presidential palace of La Moneda on 11 September 1973.',
   levels: {
     primary: {
-      cause: 'President Salvador Allende led Chile, and the country’s armed forces turned against his government.',
-      what: 'On 11 September 1973 they attacked La Moneda, the presidential palace in Santiago.',
-      consequence: 'Allende died in the palace, and General Augusto Pinochet took power over Chile.',
+      cause: "Salvador Allende, Chile’s elected president, had lost the loyalty of the armed forces, and they moved to bring his government down.",
+      what: "On 11 September 1973 the army, navy and air force attacked La Moneda, the presidential palace in Santiago, where Allende had gathered his guard.",
+      consequence: "Allende died during the coup, and military rule replaced his elected government.",
     },
     secondary: {
-      cause: 'The September blow fell on an elected president. Both pages call Salvador Allende the president of Chile and describe a coup by the armed forces against his government. One page stresses that he had been the first elected Marxist leader in Latin America, and it spends many paragraphs on a foreign covert campaign to unseat him. The other page sets the coup inside a cold-war quarrel and names the movement that had supported him. The cause they share is the armed forces moving against President Allende.',
-      what: 'The day both pages give is 11 September 1973. Chile’s armed forces attacked the government in Santiago. Allende went to La Moneda, the presidential palace, which tanks and aircraft struck. One page has him inspect the defences with a rifle, then die as troops stormed the burning building. The other says he died in the palace during the coup and that the manner is still argued. The action both pages carry is the assault on La Moneda in Santiago, and the president’s death there.',
-      consequence: 'The elected government did not survive the day. A military junta took over, and General Augusto Pinochet stood at its head. One page calls him commander in chief of the armed forces and says he became dictator. The other says the junta government he led assumed power, and that political life was then suppressed. Dictator, the suppression, and the length of his rule are not in both pages. What they support is Pinochet in power in Chile after Allende’s death in the coup.',
+      cause: "Talk of a pronunciamiento was already open in Santiago. Plotters inside the services did not need a foreign hand to start the morning, though the CIA had been told and the warning reached President Nixon the day before.",
+      what: "Allende reached the palace, rifle in hand, and was photographed checking its defences. Tanks and infantry surrounded La Moneda. He was ordered to give up by 11 a.m. or face air attack. He refused. Carabineros who had held the building left around nine.",
+      consequence: "By mid-morning the services claimed control of Chile outside the city centre. The presidency ended in the palace. General Augusto Pinochet’s regime then settled into power and held it for years.",
     },
     university: {
-      cause: 'The narratives agree that the target of the September attack was the sitting president, and they disagree about how much of the back-story belongs in the frame. One follows Salvador Allende from a medical career and repeated campaigns to a plurality in 1970, then a foreign president’s order to stop him, with money and a secret service assigned to the task. The other treats the day as the overthrow of a popular-unity government in a wider cold-war setting, and it names outside patrons on the president’s side as well as on the officers’. A plurality, a secret budget, and those patrons each appear once. Allende’s office is the fact they share: he was president, and the armed forces rose against the government he headed.',
-      what: 'Printed in both narratives is 11 September 1973, and the place of the blow is Santiago. The armed forces put the country under military control and struck the presidential palace, La Moneda. One narrative has the president gather a loyal guard, walk the defences with a rifle, and die when the building was bombed and then stormed, the shot later tied to a weapon given by a foreign leader. The other says the only armed resistance in the capital was scattered, that he refused to surrender once he had reached the palace, and that he died there, with the exact circumstances still disputed. The guard, the rifle, the foreign weapon, and the dispute are single-narrative. The assault on La Moneda, and Allende’s death in it, are what both will carry.',
-      consequence: 'Power did not return to the elected ministers. A junta of the armed forces assumed control, with General Augusto Pinochet at its head. One narrative calls him commander in chief and dictator, and it alone gives the long span of that rule and the rounding up of supporters. The other says the junta suspended political activity and suppressed the parties that had stood with the fallen president. The span of years, the arrests, and the party names are not matched. Pinochet’s leadership of the military government, beginning as the coup succeeded and Allende lay dead, is the result the two narratives share.',
+      cause: "Since the inauguration, William Colby told Henry Kissinger on 16 September, United States policy had been maximum covert pressure to stop the Allende government consolidating. Historian Peter Winn judged the evidence of complicity extensive: covert money and contact with the political opposition, he argued, were crucial both to the armed forces’ decision and to the dictatorship’s later grip. A harder reading is that Chilean officers had already chosen rebellion, and that Washington’s role was knowledge plus prior pressure rather than the order that launched the tanks.",
+      what: "At 8:30 the services declared that they held Chile and had deposed the president. Allende, already inside La Moneda, refused to resign. By nine the country outside central Santiago was in military hands. The plan to arrest him at his residence had failed because he had reached the palace. Tanks ringed the building, and an air-force deadline at eleven made it the last seat of the republic.",
+      consequence: "Allende’s death in the building ended the constitutional presidency. Isolated factory resistance and scattered clashes, including in La Legua, did not reverse the takeover. What followed was not a brief junta but a regime, identified with Pinochet, that used the coup’s first day as the foundation of long military rule. The argument over American responsibility is an argument about conditions and timing, not about whether Chilean officers themselves struck the palace.",
     },
   },
   sources: [
     {
-      url: 'https://en.wikipedia.org/wiki/1973_Chilean_coup_d%27%C3%A9tat',
-      publisher: 'Wikipedia',
+      url: "https://en.wikipedia.org/wiki/1973_Chilean_coup_d%27%C3%A9tat",
+      publisher: "Wikipedia",
     },
     {
-      url: 'https://www.history.com/this-day-in-history/september-11/allende-dies-in-coup',
-      publisher: 'History.com',
+      url: "https://www.history.com/this-day-in-history/september-11/allende-dies-in-coup",
+      publisher: "History.com",
     },
   ],
+  story: {
+    cause: "The man who ran the land lost his own soldiers’ trust.",
+    what: "They fired at the big house where he worked.",
+    consequence: "He was killed inside that house. A stern officer became the new boss.",
+  },
 };
 
 export const ronaldReagan: EraFigure = {
@@ -1751,29 +1899,40 @@ export const berlinWall1989: EraEvent = {
   fronts: ['german_lands'],
   countries: ['East Germany'],
   figures: [],
-  note: 'One page says East German officials opened the wall on 9 November 1989 and that celebrating Germans began to tear it down the following day. The other says that on 9 November the East German government announced the opening of all East German borders and that the wall came down, with thousands of jubilant Germans bringing it down. The day the concrete started to fall is not the same, so it is not used above. Shoot-to-kill orders for border guards, Erich Honecker’s resignation, and a reminder of Soviet tanks in 1953 appear in only the diplomatic page. Mikhail Gorbachev is named in both, but not for the same act, so he is not given a life.',
+  note: "History.com says East German officials opened the wall on 9 November 1989 and that celebrating Germans began to tear it down the following day. The Office of the Historian says that on 9 November thousands of jubilant Germans brought the wall down, and it records shoot-to-kill orders, George H. W. Bush and Brent Scowcroft watching television, and Soviet intervention in East Berlin in 1953, Hungary in 1956, and Czechoslovakia in 1968. The hour the concrete started to fall is not shared, so it stays out of the dated sentence.",
   mapNote: 'Berlin, where East Germany opened the Berlin Wall on 9 November 1989 and the border through the city ceased to be closed.',
   levels: {
     primary: {
-      cause: 'The Berlin Wall was the barrier that marked a closed border through the divided city.',
-      what: 'On 9 November 1989 East Germany opened the Berlin Wall, and people were no longer kept from crossing.',
-      consequence: 'The border through Berlin was open, and the wall no longer sealed one part of the city from the other.',
+      cause: "A concrete barrier ran through Berlin and kept people on the eastern side from crossing to the west.",
+      what: "On 9 November 1989 East German officials opened the Berlin Wall and allowed travel from the east of the city.",
+      consequence: "Crowds poured through the new gaps, and the barrier no longer sealed one half of Berlin from the other.",
     },
     secondary: {
-      cause: 'Before that November night the wall was the hard edge of a closed border in Berlin. One page calls it the most visible symbol of division, and it recalls guards ordered to shoot anyone who tried to get out. The other page calls the barrier an infamous symbol of the Cold War and does not retell the shootings. Guards, escapes, and that label are each told once. The background both pages share is a shut border in Berlin.',
-      what: 'The calendar day printed in each page is 9 November 1989. East German officials then opened the Berlin Wall. One page says the government announced the opening of all eastern borders, and that the wall came down while the world watched. The other says officials opened the wall that date and allowed travel from the east toward the west of the city. A televised announcement and the phrase about every border are not printed twice. The course they share is the opening of the wall on that November day.',
-      consequence: 'Passage through Berlin was possible once the wall had been opened. One page says thousands of jubilant Germans brought the barrier down on 9 November itself. The other says celebrating Germans began to tear the wall down on the following day. The demolition is therefore not pinned to a single date. A Soviet leader is mentioned in each page for a different reason, and a resignation sits in only one. The result both support is an open border in Berlin after the wall was opened on 9 November 1989.',
+      cause: "For two generations the wall stood for the Iron Curtain. Border guards had standing shoot-to-kill orders against anyone who tried to escape, so a closed frontier was normal life in the divided city.",
+      what: "On 9 November 1989 the East German authorities announced that travel could pass from East Berlin to West Berlin. Thousands of jubilant Germans treated that night as the moment the barrier fell.",
+      consequence: "President George H. W. Bush and Brent Scowcroft watched the pictures from the White House. By 1990 the old communist leaders were out, free elections had been held, and Germany was whole again.",
     },
     university: {
-      cause: 'Each narrative reaches the November night through a city whose crossing had been forbidden. The diplomatic narrative treats the wall as the physical face of the Iron Curtain, a line guards were told to enforce with lethal force against anyone who tried to leave. The popular narrative treats it as an ugly emblem of the wider Cold War and spends no sentence on those orders. Lethal force, the curtain, and the emblem are each a single telling, so none of them is the cause adopted here. What the narratives sustain together is a Berlin whose border stayed shut, the wall itself the obstacle, until the eastern authorities chose to let people through.',
-      what: 'Both narratives date the change to 9 November 1989, and both place it at the Berlin Wall. Eastern authorities ended the closure. Beyond that sentence the verbs diverge. One narrative has the government declare every eastern border open and then has the wall fall in the confusion of that announcement. The other has officials open the wall and thereby permit movement toward the western half of the city. A declaration covering every frontier, the confusion, and the name of the western half fail to appear in matching phrases. Stripped of those extras, the action is the opening of the Berlin Wall by East Germany on that day.',
-      consequence: 'Neither narrative leaves the border sealed after the opening. People were at the wall, and the city could be crossed. One narrative has a jubilant crowd pull the barrier down on the same date as the announcement. The other waits until the next morning before the celebrating public starts to take the wall apart. That gap in the calendar is left standing, and so is a Soviet statesman whom the pages attach to different deeds, and a party chief whose departure is told once. No shared sentence dates the last block of concrete. What remains is Berlin with its wall opened on 9 November 1989, the closed border at an end.',
+      cause: "The barrier had become the physical line of Europe’s division, and escape had long meant risking gunfire from East German guards. Soviet armour had crushed protests in East Berlin in 1953, in Hungary in 1956, and in Czechoslovakia in 1968, so a peaceful opening was not something observers could take for granted. Ronald Reagan’s 1987 call for Mikhail Gorbachev to tear the wall down had not, even then, predicted a collapse two years later.",
+      what: "Crossings were authorised on 9 November 1989. Whether Berliners began ripping concrete that same night, or only on the morning after, is not settled: one chronology separates the official opening from demolition the next day, and another treats the night itself as the fall. The political fact they share is that the frontier through the city ceased to hold.",
+      consequence: "The opening became the public symbol that the Cold War was ending. Within a year, former communist rulers across Eastern Europe had left office, elections were held, and the two German states were one country. In Washington the pictures were read as both a historic break and a warning that American policy now faced problems the wall had kept frozen.",
     },
   },
   sources: [
-    { url: 'https://www.history.com/this-day-in-history/november-9/east-germany-opens-the-berlin-wall', publisher: 'History.com' },
-    { url: 'https://history.state.gov/milestones/1989-1992/fall-of-communism', publisher: 'Office of the Historian' },
+    {
+      url: "https://www.history.com/this-day-in-history/november-9/east-germany-opens-the-berlin-wall",
+      publisher: "History.com",
+    },
+    {
+      url: "https://history.state.gov/milestones/1989-1992/fall-of-communism",
+      publisher: "Office of the Historian",
+    },
   ],
+  story: {
+    cause: "A tall fence split a famous place into two halves.",
+    what: "That night the guards stopped blocking the crossings.",
+    consequence: "Families walked across. The fence stopped locking them apart.",
+  },
 };
 
 export const tiananmen1989: EraEvent = {
@@ -1785,29 +1944,40 @@ export const tiananmen1989: EraEvent = {
   fronts: ['asia'],
   countries: ['China'],
   figures: [],
-  note: 'One page dates the assault to 4 June 1989 and says troops and security police stormed through Tiananmen Square, firing into the crowds. It estimates at least 300 dead, perhaps thousands, and as many as 10,000 arrested, and it says nearly a million people had crowded into central Beijing in May. The other page dates bloody clashes to 4 June, after a decision on 1 June to clear the square, and it says the vast majority of killings were along Chang’an Avenue in the western suburbs, with a death toll from several hundreds to the low thousands. Those counts, the May million, the avenue, and the 1 June decision are not used above. Hu Yaobang’s death in April is printed once. No commander is named in both pages, so none is given a life.',
+  note: "History.com dates the assault to 4 June 1989 and cites reporters and diplomats for at least 300 dead, perhaps thousands, and as many as 10,000 arrests, after nearly a million people crowded central Beijing in May. Wikipedia dates the massacre to 3-4 June, after martial law on 20 May, and prints an official tally of 241, a Tiananmen Mothers list of 202, hospital records of 478, and an Amnesty International figure of up to 1,000. Those tolls are not the same figure. Hu Yaobang’s April death is the shared spark. No commander is named in both.",
   mapNote: 'Beijing, where Chinese troops advanced into the centre on 4 June 1989 and clashed with protesters at Tiananmen Square.',
   levels: {
     primary: {
-      cause: 'In the spring of 1989 large crowds filled central Beijing and called for a more open government.',
-      what: 'On 4 June 1989 Chinese troops advanced into central Beijing and clashed with protesters at Tiananmen Square.',
-      consequence: 'Protesters were killed, and others were seized, after the troops had entered the centre of the city.',
+      cause: "In spring 1989 huge crowds of students filled central Beijing and asked for a more open government.",
+      what: "On 4 June soldiers moved against the demonstrators around Tiananmen Square, and some people fought the vehicles with stones.",
+      consequence: "Many demonstrators died, large numbers were taken away, and governments abroad condemned the assault.",
     },
     secondary: {
-      cause: 'The blow fell on a protest that had already filled the middle of Beijing. One page says that in May 1989 students crowded into the centre to demand greater democracy and the resignation of harsh leaders. The other traces the demonstrations to a death in April and to a hunger strike that carried the movement far beyond one city. A headcount, a resignation demand, an April death, and a hunger strike are each printed once. The cause both pages give is a mass protest in central Beijing in the spring of 1989.',
-      what: 'The day both pages mark for the assault is 4 June 1989. Chinese troops then moved into the centre of Beijing and met the protesters with force. One page says troops and security police stormed through Tiananmen Square and fired into the crowds. The other says the troops advanced into the inner city and clashed with demonstrators, killing protesters, bystanders, and soldiers. Security police and the list of who fell are not common property. The action they share is the armed entry into central Beijing on that June day, at Tiananmen Square.',
-      consequence: 'The protest did not survive the entry of the troops. People were killed, and others were taken into custody. One page says the assault shocked the West and brought denunciations from the United States. The other says leaders were later exiled or imprisoned, and that most of the dead lay along an avenue in the western suburbs. Sanctions, exile, and that avenue are not in both pages. The result they support is a crushed protest in Beijing, with dead and prisoners, after the troops came in on 4 June 1989.',
+      cause: "Hu Yaobang’s death in April turned mourning into weeks of marches. By May nearly a million people, most of them young, were camping in the capital, chanting that harsh party leaders should resign.",
+      what: "Martial law dated from 20 May. Across 3 and 4 June, army units broke the sit-ins by force. Civilians burned trucks and stoned the columns on the roads into the square.",
+      consequence: "Zhao Ziyang lost the general secretaryship. Deng Xiaoping raised Jiang Zemin. Mikhail Gorbachev said the bloodshed saddened him, and Washington edged toward punishment of Beijing. Editorials and members of Congress pressed for penalties.",
     },
     university: {
-      cause: 'Two narratives set the June morning against weeks of occupation in the capital. A popular narrative opens in May, when students and others packed the centre and asked for a looser political order and for senior party men to step aside. A longer narrative begins with the April funeral of a reform-minded party secretary, then a fast that drew sympathy far beyond one plaza, until the State Council had called out soldiers and civilians had blocked them. The funeral, the fast, the council, and any headcount of the May throng are single-narrative details. What both will bear is a popular occupation of central Beijing, already under way when the army was sent in.',
-      what: 'The date the narratives share is 4 June 1989. Soldiers of the Chinese state moved on the occupied centre and fought the people who would not leave. A popular narrative has those soldiers, with the security police, drive through the great square and shoot into the mass. A reference narrative has them push into the inner districts and fall into killing clashes with the demonstrators, a fight that also cut down people who were only passing and men in uniform. Police beside the soldiers, the verb of storming, and the mixture of the dead are not repeated in the same words. The course both sustain is an armed clearing of central Beijing on that day, the square the place both name.',
-      consequence: 'Neither narrative leaves the occupation standing once the soldiers had passed. Death and custody followed. A popular narrative turns at once to foreign shock, to condemnation in Washington, and to penalties later voted by the American legislature. A reference narrative turns to trials, banishment, and a map of the dead that lies mostly on the western approach rather than on the paving of the square. Washington, those penalties, banishment, and the western approach are not a shared sentence, and no toll is treated as agreed. What remains is the breaking of the Beijing protest on 4 June 1989, with people killed and others held.',
+      cause: "The mobilisation followed Hu Yaobang’s death and drew on grievances the reform years had already made public: rising prices, graft, and favouritism inside the ruling party, plus calls for a freer press, freer speech, and freedom to associate. Marchers also placed their vigil inside a wider democratic wave. For nearly three weeks they held daily watches, while foreign cameras carried the scenes onto television in Europe and America. Clearing the centre was therefore a choice about party authority, not a sudden street brawl.",
+      what: "The suppression is dated from the night of 3 June into 4 June, after martial law on 20 May. Armed columns met civilians who overturned and burned lorries. Where the killing was thickest remains disputed: diplomats on the spot described a savage strike at the square, while later syntheses stress fighting in the streets, especially toward the western suburbs. No general is named in both chronologies, so the action is an operation of the army and the security police.",
+      consequence: "Fatality lists do not match. A party tally counted 241 dead, including soldiers and policemen. The Tiananmen Mothers named 202. Hospital records have been cited at 478, and Amnesty International allowed up to 1,000. Scene estimates ran from at least 300 to several thousand, with as many as 10,000 detained. Zhao Ziyang was dropped from the politburo. Arms embargoes and sanctions followed. The party stayed in power.",
     },
   },
   sources: [
-    { url: 'https://www.history.com/this-day-in-history/june-4/tiananmen-square-massacre-takes-place', publisher: 'History.com' },
-    { url: 'https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre', publisher: 'Wikipedia' },
+    {
+      url: "https://www.history.com/this-day-in-history/june-4/tiananmen-square-massacre-takes-place",
+      publisher: "History.com",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "Young people packed the heart of a huge capital. They asked for a freer life.",
+    what: "Soldiers marched in and fought the crowd in the great plaza.",
+    consequence: "Some died there. Many were dragged off by force.",
+  },
 };
 
 export const dhaka1971: EraEvent = {
@@ -1819,29 +1989,40 @@ export const dhaka1971: EraEvent = {
   fronts: ['asia'],
   countries: ['India', 'Pakistan', 'Bangladesh'],
   figures: ['amir_niazi', 'jagjit_singh_aurora'],
-  note: 'Both pages use Dhaka and the older spelling Dacca for the same capital. One page calls Jagjit Singh Aurora chief of staff of the Indian Army in the caption of the signing. The other calls him general officer commanding-in-chief of Eastern Command and says he led the Indian thrust, while the surrender was signed in his presence. The office and the claim that he led the thrust are not used in his life. A toll running from 300,000 to 3,000,000 dead is printed once and is not used above. The war’s opening strikes on 3 December are the shared prelude, not a second card.',
+  note: "Wikipedia dates the war 3–16 December 1971, names Operation Chengiz Khan, and estimates about 93,000 prisoners and civilian deaths between 300,000 and 3,000,000. Britannica dates the Dhaka surrender to 16 December and Yahya Khan’s western ceasefire to 17 December, and quotes Gary J. Bass on Indian arms, training and camps for Bengali guerrillas. The prisoner and death ranges are not repeated as settled totals.",
   mapNote: 'Dhaka, the capital of East Pakistan, where Pakistani forces surrendered on 16 December 1971.',
   levels: {
     primary: {
-      cause: 'India and Pakistan were at war from 3 December 1971, and the fighting in the east closed on the capital.',
-      what: 'On 16 December 1971 Pakistani forces surrendered at Dhaka, and East Pakistan’s capital was taken.',
-      consequence: 'The surrender at Dhaka ended the war in the east and left Bangladesh an independent country.',
+      cause: "India and Pakistan were at war, and the campaign in the east closed on the capital of East Pakistan.",
+      what: "On 16 December 1971 Pakistani forces surrendered at Dhaka after Indian troops had encircled them.",
+      consequence: "The surrender ended the war in the east, and Bangladesh became an independent country.",
     },
     secondary: {
-      cause: 'The campaign that ended at the capital had opened less than two weeks earlier. Both pages date open war to 3 December 1971, when Pakistan struck and India entered the fighting in the east. One page calls the first blows an air operation against named stations. The other calls them aerial strikes on Indian air stations. The operation’s name and the count of stations are not in both. The cause they share is a war between India and Pakistan, begun on 3 December and fought in East Pakistan.',
-      what: 'The day both pages give for the end in the east is 16 December 1971. Pakistani forces then surrendered at Dhaka, the capital. One page says the final blow was the capture of that city, and that the two generals signed papers which ended the war. The other says the capitulation in Dhaka fell on that day, and that the instrument was signed in the Indian general’s presence. Who held the pen, and a racecourse as the setting, are not agreed. The action both carry is the surrender of the Pakistani forces at Dhaka on 16 December.',
-      consequence: 'The eastern war stopped with that surrender. One page says the capitulation gave birth to Bangladesh as an independent country. The other says the fall of the eastern capital was followed the next day by a ceasefire in the west. A ceasefire, a judgement about regional power, and any count of the dead are not in both pages. The result they support is the end of Pakistani rule in the east and the independence of Bangladesh.',
+      cause: "Bengali nationalists were already fighting Pakistani rule in the east. Pakistan answered with a crackdown, and then with preemptive air strikes on Indian air stations. Those strikes brought India in beside the Bengali forces, and the war spread to a western front as well.",
+      what: "Indian columns moved fast on the ground and cut the eastern garrisons off from help. At sea the Indian Navy worked to stop military supplies and struck Pakistani ships in the Arabian Sea. The capital, Dhaka, fell thirteen days after the wider war began.",
+      consequence: "The Eastern Command signed an instrument of surrender on 16 December. The next day President Yahya Khan agreed a ceasefire in the west. East Pakistan’s separation, as Bangladesh, changed the balance of power in South Asia.",
     },
     university: {
-      cause: 'Each narrative reaches the middle of December through a short war, not a long siege. The encyclopedic narrative has Pakistan open the fighting on 3 December with an air operation, after which India declared war and invaded the east, where it had already been arming a Bengali guerrilla movement. The reference narrative has the same date as the start of a confrontation inside the Bangladesh Liberation War, begun by Pakistani strikes on Indian airfields and by India’s decision to join the Bengali side. Guerrilla aid, the declaration, and the number of airfields are single-narrative extras. The prelude both sustain is an India–Pakistan war that started on 3 December 1971 and was decided in East Pakistan.',
-      what: 'The calendar point in both narratives is 16 December 1971, and the place is Dhaka. Pakistani forces in the east capitulated, and the capital was in Indian hands. One narrative pictures the signing at a racecourse, an Indian general and the Pakistani commander putting their names to papers that closed the war and cleared the way for a new state. The other narrative states the capitulation in Dhaka and shows the Pakistani commander signing an instrument of surrender while the Indian general stood by. A racecourse, the question of whose signature made the act, and an older spelling of the city fail to travel as one sentence. What remains is the surrender at Dhaka on that December day.',
-      consequence: 'Pakistani authority in the east does not survive the capitulation in either narrative. A new country is the political result. One narrative says Bangladesh was born independent and that the victory lifted India in the region, with a ceasefire accepted in the west on the following day. The other ties the fall of the eastern capital and an unconditional surrender to a ceasefire along the western border the next day. Regional rank, the word unconditional, and the western ceasefire are not worded alike, and no death toll is shared. The outcome both will bear is independent Bangladesh, and the close of the war in the east, once Dhaka had surrendered on 16 December 1971.',
+      cause: "Princeton historian Gary J. Bass, in The Blood Telegram, describes an Indian effort that armed, trained and camped Bengali guerrillas and gave them safe passage across a porous border. Pakistani authorities called the same help aggression and justified their crackdown as a defence against secession. The December campaign therefore sat on months of covert war, refugee pressure and a political refusal in Islamabad to accept the eastern election result.",
+      what: "Once regular formations crossed, geography favoured the attacker: riverine East Pakistan could be isolated if the navy held the Bay of Bengal and the Arabian Sea, and if Indian corps closed the routes into Dhaka. The instrument signed in the capital ended organised Pakistani resistance in the east. Western front operations stopped the following day by Yahya Khan’s ceasefire, not by a matching surrender.",
+      consequence: "Large numbers of prisoners were taken, soldiers foremost, with civilian relatives and Razakar collaborators among them. Civilians killed by the Pakistani army, allied militias and the Razakars are numbered very differently from study to study, so no single toll belongs in a settled narrative. The strategic result is firmer: India won decisively, Bangladesh was born, and the Simla talks of the next year had to reckon with that victory.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Indo-Pakistani_War_of_1971', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/1971-India-Pakistan-War', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Indo-Pakistani_War_of_1971",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/1971-India-Pakistan-War",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Two neighbours’ soldiers had been clashing for a fortnight.",
+    what: "One side’s men raised their hands in a riverside city.",
+    consequence: "A brand-new land was born that same day.",
+  },
 };
 
 export const amirNiazi: EraFigure = {
@@ -1889,29 +2070,40 @@ export const desertStorm1991: EraEvent = {
   fronts: ['asia'],
   countries: ['United States', 'Iraq'],
   figures: [],
-  note: 'The pages do not date the opening night the same way. One is headed 16 January 1991. The other dates the bombing campaign to 17 January 1991. January 1991 is what they share, and neither day is used above. A count of participating states, 32 against 42, and a figure of more than 1,000 sorties, are each printed once. A span of a hundred hours and a span of four days are likewise each printed once.',
+  note: "History.com heads the opening 16 January 1991, describes aircraft from Saudi Arabia and carriers pounding Baghdad, and dates the ground offensive to 24 February and George H. W. Bush’s cease-fire to 28 February. Wikipedia dates the bombardment to 17 January, after a 15 January deadline, and continues it for five weeks, with marines crossing into Kuwait on 24 February toward an end dated 28 February 1991. The opening night is not the same calendar day in the two chronologies. A figure of 42 countries appears only in Wikipedia.",
   mapNote: 'Baghdad, where coalition aircraft struck targets when the air offensive against Iraq opened in January 1991.',
   levels: {
     primary: {
-      cause: 'Iraq had held Kuwait since the invasion of August 1990, and a United Nations deadline to leave had expired.',
-      what: 'In January 1991 aircraft of a United States-led coalition bombed Iraq, and Baghdad was among the cities they struck.',
-      consequence: 'A ground offensive opened on 24 February 1991, Kuwait was liberated, and a cease-fire followed on 28 February.',
+      cause: "Iraq had held Kuwait since August 1990, and a United Nations deadline to leave had run out.",
+      what: "In January 1991 aircraft of a United States-led coalition bombed Iraq, and Baghdad was among the cities they hit.",
+      consequence: "A ground attack opened on 24 February, Kuwait was freed, and a cease-fire followed on 28 February.",
     },
     secondary: {
-      cause: 'Kuwait was still under Iraqi occupation when 1991 opened, months after the August seizure that had drawn a wide coalition together. The United Nations had required Iraq to withdraw. One account sets a January limit and says force was then allowed. The other says the withdrawal deadline expired at midnight and that offensive operations were prepared at once. A resolution number and that midnight are not in both. The background they share is an occupied Kuwait and a lapsed demand that Iraqi forces leave.',
-      what: 'January 1991 is the month both accounts give for the first blows. Aircraft of the coalition then bombed Iraq, and targets in Baghdad were among those hit. One account calls this the start of a bombing campaign and says many missions on the opening day were flown against the capital. The other says the coalition pounded targets in and around Baghdad through the evening the offensive was announced. A sortie figure and a live television picture are each printed once. The action they share is that January air attack, with Baghdad under bombardment.',
-      consequence: 'Air attacks did not finish the occupation by themselves. One account follows the bombing through to a ground offensive on 24 February 1991 and the liberation of Kuwait on 28 February. The other says the ground offensive began on 24 February, that Kuwait was liberated soon afterwards, and that a cease-fire was declared on 28 February. How many weeks the aircraft flew, and who announced the cease-fire, are not the same sentence twice. The result both support is Kuwait’s liberation and a cease-fire at the end of February 1991.',
+      cause: "On 29 November 1990 the Security Council had told member states they could use all necessary means if Iraqi units were not gone by 15 January 1991. The coalition that formed was the widest military alliance since the Second World War.",
+      what: "Fighters left Saudi Arabia and American and British carriers in the Gulf. Through the evening they struck targets in and around Baghdad, and the White House announced the offensive under the name Operation Desert Storm. The bombing of Iraq and occupied Kuwait ran for five weeks.",
+      consequence: "On 24 February 1991 marines crossed into Kuwait toward Kuwait City, overrunning thin trench lines. Most Iraqi soldiers soon gave up. President George H. W. Bush declared a cease-fire on 28 February, and Iraq promised to accept later peace terms.",
     },
     university: {
-      cause: 'The two narratives do not open the winter of 1991 in the same register, yet both are already past the moment of invasion. Iraq’s troops had been in Kuwait since August 1990, and outside governments had spent the autumn assembling an alliance and issuing demands that those troops depart. A longer narrative lingers on a Security Council ultimatum and on the months of embargo and deployment that preceded any bomb. A shorter narrative starts on the night the deadline lapsed and moves at once to aircraft leaving their bases. Embargo arithmetic, a named resolution, and the clock time of expiry belong to single narratives. What remains is a small state still occupied, and a diplomatic demand for withdrawal that had failed, before the coalition turned to force.',
-      what: 'The calendar the narratives will share is January 1991, not a single numbered night. In that month the coalition’s aircraft attacked Iraq, and Baghdad was a city those attacks reached. Beyond that sentence the detail splits. One narrative dates a bombing campaign from a day it alone prints and counts more than a thousand sorties in the first day, many of them against the capital. The other places the launches on an American evening, names the code Desert Storm as it was announced, and says targets in and around Baghdad were hit while cameras watched. The numbered night, the sortie total, and the broadcast are not common property, which is why none of them is treated as the agreed date. Stripped of those extras, the action is an air offensive against Iraq in January 1991, with Baghdad among the places struck.',
-      consequence: 'Neither narrative lets the air offensive be the last word. Armour moved on 24 February 1991 into occupied Kuwait. Kuwait was then liberated, and the fighting was closed by a cease-fire on 28 February. One narrative times that cease-fire inside a hundred hours of the ground attack and has coalition columns go on into Iraq. The other has the liberation inside four days and a cease-fire spoken by the American president on 28 February. The hundred hours, the four days, the advance beyond Kuwait, and the president’s voice are each a single telling. No shared sentence counts the armies or the dead. What both sustain is the end of Iraq’s occupation of Kuwait, and a cease-fire, on 28 February 1991.',
+      cause: "The legal hinge was the 15 January 1991 ultimatum. Calendars of the first bombs do not agree. One chronology is headed 16 January and times the first launches at 4:30 p.m. Eastern time. Another dates the aerial and naval bombardment to 17 January, two days after the deadline. The shared fact is a January air campaign, not a single clock time. Israel was pressed to stay out even when missiles flew.",
+      what: "Night television from Baghdad showed strikes around the capital as the offensive opened. Bombing of Iraq and of occupied Kuwait continued for five weeks, at sea as well as in the air. Sortie totals above a thousand, and the exact count of allied states, variously put in the forties, are not a single agreed figure. Iraqi air defences still shot down American aircraft. The pattern of the evening was saturation of command posts, airfields, and the capital’s ministry district, watched live by satellite.",
+      consequence: "The ground phase began on 24 February. Marine divisions and a light armoured battalion met mines and wire, then thin resistance and mass surrenders. Kuwait was clear in less than four days. Bush announced the cease-fire on 28 February. American deaths in the whole war are given as 125, with 21 missing. A second Iraq war, opened in March 2003, is a later story.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Gulf_War', publisher: 'Wikipedia' },
-    { url: 'https://www.history.com/this-day-in-history/january-17/the-persian-gulf-war-begins', publisher: 'History.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Gulf_War",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.history.com/this-day-in-history/january-17/the-persian-gulf-war-begins",
+      publisher: "History.com",
+    },
   ],
+  story: {
+    cause: "The occupiers ignored a final warning to go.",
+    what: "Bombers hit the capital and several other towns.",
+    consequence: "Fighters then rolled forward. The stolen land was freed. The shooting stopped.",
+  },
 };
 
 export const panama1989: EraEvent = {
@@ -1923,29 +2115,40 @@ export const panama1989: EraEvent = {
   fronts: ['americas'],
   countries: ['United States', 'Panama'],
   figures: ['manuel_noriega'],
-  note: 'One account says 9,000 troops joined 12,000 already in Panama and that the defence forces were crushed by 24 December. The other says those forces were rapidly overwhelmed, that operations continued for several weeks, and it prints casualty totals the first account does not. Those strengths and tolls are not used above. Refuge is worded as the Vatican’s representative in one account and the Holy See’s diplomatic mission in the other. Endara is sworn in on one page and made president by American forces on the other.',
+  note: "History.com states that on 20 December 1989 the United States invaded to overthrow Manuel Noriega, who had been indicted on drug trafficking charges. Wikipedia dates the operation from 20 December 1989 to 31 January 1990, calls the result an American victory, and says the aim was to depose Noriega, wanted for racketeering and drug trafficking. Its infobox lists George H. W. Bush and Guillermo Endara, and strengths of 27,000 and 16,000. Those strengths and the civilian tolls are not in the History.com entry.",
   mapNote: 'Panama City, where Manuel Noriega sought refuge after the invasion of 20 December 1989 and surrendered on 3 January 1990.',
   levels: {
     primary: {
-      cause: 'Manuel Noriega ruled Panama, and the United States moved to overthrow him after he was charged over drug trafficking.',
-      what: 'On 20 December 1989 United States forces invaded Panama, and Noriega’s defence forces were rapidly overcome.',
-      consequence: 'Noriega sought refuge in Panama City and surrendered on 3 January 1990, and Guillermo Endara was installed as president.',
+      cause: "General Manuel Noriega ruled Panama and was wanted in the United States on drug trafficking charges.",
+      what: "On 20 December 1989 American forces invaded Panama in an attempt to overthrow him.",
+      consequence: "The campaign is recorded as an American victory, and Noriega was no longer the country’s de facto ruler.",
     },
     secondary: {
-      cause: 'The general who ran Panama had already fallen out with Washington. He had been charged in the United States over drugs, and in 1989 he had cancelled an election. One account stresses indictments in Florida and a marine killed at a roadblock. The other stresses racketeering charges, a voided vote, and a declaration of war passed in Panama. The roadblock killing and that declaration are not told the same way twice. The cause they share is a ruler the United States had resolved to remove.',
-      what: 'The day both accounts mark is 20 December 1989. United States forces then invaded Panama. One account says thousands of extra troops joined those already there, met scattered resistance, and crushed the defence forces within a few days. The other says Panamanian forces were rapidly overwhelmed, though operations continued for weeks. Troop totals and the length of the fighting are not the same. The course they share is the invasion of Panama on that December day, and the defeat of Noriega’s forces.',
-      consequence: 'Noriega did not keep power after the invasion. He sought refuge in Panama City and surrendered on 3 January 1990. One account places that refuge with the Vatican’s representative. The other places it at the Holy See’s diplomatic mission in the same city. The mission’s title is not identical, so it is not fixed here. Guillermo Endara was put in as president. One page says he was sworn in. The other says American forces made him president. The verb differs. The result both support is Noriega’s surrender in Panama City and Endara’s installation.',
+      cause: "Washington accused the dictator of racketeering and drug trafficking, of suppressing democracy, and of putting American nationals in danger. The drug indictment was already public in American courts. Removing him was the stated purpose of the operation.",
+      what: "The landings opened on 20 December 1989 and the fighting is dated through to 31 January 1990. Marines and other units struck airfields, the capital’s neighbourhoods, and military posts across the isthmus.",
+      consequence: "Noriega is marked as having surrendered. George H. W. Bush led the American side. Guillermo Endara is listed among the Panamanian politicians aligned with the intervention, and the outcome is given as an American victory.",
     },
     university: {
-      cause: 'Each narrative reaches the December morning through a ruler whose usefulness to Washington had ended. Noriega had consolidated power in Panama in the early 1980s and had long had ties to United States intelligence, a past one narrative tells at length and the other only sketches. By 1989 he had been charged over drugs, and he had annulled an election that the opposition appeared to have won. One narrative adds Florida grand juries, a double agent’s rumour, and a marine shot dead at a roadblock the day before the order was given. The other adds racketeering, a formal state of war, and unsuccessful talks under an earlier president. Juries, the rumour, the roadblock, and those talks are single narratives. What both will bear is a dictator the United States had decided to topple.',
-      what: 'The date printed in both narratives is 20 December 1989, when United States forces entered Panama to seize the man at the head of its armed forces. A popular narrative counts the troops who flew in that morning, adds them to the garrison already in the Canal Zone, and has resistance flicker and then collapse before Christmas. A reference narrative compresses the opening into a rapid defeat of the Panamanian forces and lets later operations run on for weeks. Strengths, Christmas, and those extra weeks fail to appear in matching phrases. The course they share is the invasion itself, on that day, and the breaking of Noriega’s army.',
-      consequence: 'Neither narrative leaves Noriega in command once the invasion had begun. He avoided capture for several days, took shelter in Panama City, and surrendered on 3 January 1990. One narrative has him ask asylum of a Vatican representative and later die in a city hospital years on. The other has him enter the Holy See’s mission and prints a prison term. Asylum’s wording, the later death, and the sentence are not shared, so they stay out of the result. Guillermo Endara was installed. One narrative says American forces made him president. The other says he was sworn in as the invasion started. The manner of that installation is not one sentence. What remains is Noriega’s surrender in Panama City on 3 January 1990, and Endara in office.',
+      cause: "The operation sits in the first winter after the Cold War and is also filed under the drug conflict. Noriega was the de facto ruler, not a civilian president with a clean mandate, and American prosecutors already wanted him for racketeering and trafficking. The indictment, and the charge that he endangered United States nationals, sit beside the military aim of deposing him. Those legal and political claims, rather than a border quarrel, are what the opening day rests on.",
+      what: "H-hour is 20 December 1989. The action is carried through to 31 January 1990 and called an American victory, with strikes named at Tocumen, Rio Hato, Paitilla, Fort Amador, and Panama City. Published strengths, about 27,000 against 16,000, and civilian death counts from military figures through Americas Watch, the United Nations, and local human-rights estimates, belong to the longer record. A brief popular paragraph stops at the indictment and the aim of overthrow.",
+      consequence: "Noriega’s surrender ended his personal rule. Guillermo Endara was installed with the American political command. Casualty arguments continued after the shooting stopped, because compilers did not agree how many Panamanian civilians had died. Published civilian ranges run from the low hundreds into the thousands. The invasion therefore closed one dictatorship and opened a dispute about the human cost.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/United_States_invasion_of_Panama', publisher: 'Wikipedia' },
-    { url: 'https://www.history.com/this-day-in-history/december-20/the-u-s-invades-panama', publisher: 'History.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/United_States_invasion_of_Panama",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.history.com/this-day-in-history/december-20/the-u-s-invades-panama",
+      publisher: "History.com",
+    },
   ],
+  story: {
+    cause: "A strongman ran the land. A bigger country wanted him gone over drugs.",
+    what: "Soldiers burst in near the year’s end and crushed his guards.",
+    consequence: "He hid, then gave up in the new year. Another man became leader.",
+  },
 };
 
 export const hongKong1997: EraEvent = {
@@ -1957,29 +2160,40 @@ export const hongKong1997: EraEvent = {
   fronts: ['asia'],
   countries: ['United Kingdom', 'China'],
   figures: [],
-  note: 'One page dates the 1984 agreement to September and names Tony Blair, Jiang Zemin, and Madeleine Albright at the ceremony. The other dates the signature to 19 December 1984. A British prince is named in both, but the rest of the guest list is not, so no life is added. Kowloon, a Japanese occupation, and a term of fifty years are printed once. The words one country, two systems appear in both, attached once to a pledge and once to the new chief executive.',
+  note: "History.com says that at midnight on 1 July 1997 Hong Kong reverted to Chinese rule at a ceremony with Tony Blair, Prince Charles, and Jiang Zemin, and that in September 1984 Britain and China agreed the turnover in exchange for preserving Hong Kong’s capitalist system. Wikipedia dates the handover to 1 July 1997 at 00:00 Hong Kong time, lists those same principals plus Chris Patten, Tung Chee-hwa, and Li Peng, and traces British control to the treaties of 1842, 1860, and the 1898 lease until 1997. The September 1984 dating is in the History.com entry.",
   mapNote: 'Hong Kong, transferred from British rule to China at midnight on 1 July 1997.',
   levels: {
     primary: {
-      cause: 'Britain had ruled Hong Kong since 1841, and in 1984 London and Beijing agreed that the territory would pass to China in 1997.',
-      what: 'At midnight on 1 July 1997 a handover ceremony transferred Hong Kong from British rule to China.',
-      consequence: 'British administration ended that night, and Hong Kong was thereafter a territory of China.',
+      cause: "Britain had held Hong Kong under treaties with China, and a ninety-nine-year lease of the New Territories was due to end in 1997.",
+      what: "At midnight on 1 July 1997 a ceremony transferred Hong Kong from British rule to China.",
+      consequence: "British administration ended that night, and Hong Kong became a territory of China.",
     },
     secondary: {
-      cause: 'The transfer closed a long colonial holding. Britain had taken Hong Kong in 1841, and an 1898 lease extended the rule. In 1984 the two governments agreed that the territory would pass to China in 1997. One account dates that agreement to September and dwells on the opium war. The other calls it a declaration signed in December and adds Kowloon, ceded in 1860. The month of the signature and Kowloon are not printed twice. The cause they share is British rule since 1841, the 1898 lease, and a 1984 promise of a 1997 handover.',
-      what: 'The instant both accounts mark is midnight on 1 July 1997. Hong Kong then passed from Britain to China at a ceremony. One account names several guests and says a few thousand people protested while the night was otherwise festive. The other says a British prince attended and that the ceremony was broadcast around the world. The guest list, the protest, and the broadcast are not all printed twice. The course they share is the midnight ceremony that moved Hong Kong from British rule to China.',
-      consequence: 'Colonial government did not survive the night. China received Hong Kong, and a separate economic life was meant to continue. One account says the new chief executive spoke of one country with two systems. The other says China had pledged that formula for fifty years. The fifty years and the chief executive’s office are not in both. The result they support is Chinese rule in Hong Kong after the midnight handover, with its distinct system left in place.',
+      cause: "Three agreements built the colony: Hong Kong Island in 1842, Kowloon in 1860, and in 1898 a ninety-nine-year lease of the New Territories that ran out in 1997. London and Beijing had already accepted that the handover would come when the lease ended.",
+      what: "At midnight, 00:00 Hong Kong time on 1 July 1997, sovereignty passed. Tony Blair, Charles, Prince of Wales, and Jiang Zemin attended, with Chris Patten and Tung Chee-hwa also named among the principals.",
+      consequence: "The Union flag came down and Chinese rule began. A pledge to keep Hong Kong’s capitalist system was the political price recorded for the transfer, and the territory did not become an ordinary mainland province overnight.",
     },
     university: {
-      cause: 'Two narratives walk a long colonial span to reach one midnight, and they do not inventory the empire in the same order. Both begin the British hold in 1841, after a war over opium, and both record an 1898 lease that lengthened it. One narrative dwells on trade through the colony and on a September signing in 1984. The other names Kowloon in 1860 and the New Territories under the lease, notes a wartime occupation by Japan, and dates the 1984 signature to December. Kowloon, the New Territories, Japan, and the month of signature are not a shared list. What the narratives sustain together is a British colony, lengthened by the 1898 lease, whose return in 1997 had already been agreed in 1984.',
-      what: 'The clock time both narratives print is midnight, and the date is 1 July 1997. At that hour a ceremony transferred Hong Kong from the United Kingdom to China. A popular narrative fills the hall with named guests, a prime minister, a prince, a Chinese president, and an American secretary of state, and it sets a small protest against an otherwise celebratory night. A reference narrative keeps the prince, identified as the heir, and the fact of a worldwide broadcast, and it treats the ceremony as the visible mark of the transfer. Named guests beyond the prince, the protest, and the broadcast fail to match. Stripped of the seating plan, the action is the midnight ceremony that ended British rule and placed Hong Kong under China.',
-      consequence: 'Neither narrative leaves a British governor in charge after the ceremony. Sovereignty rested with China. Both also keep a promise that Hong Kong would not be folded flat into the mainland’s ordinary system: the phrase they share is one country with two systems. One narrative puts that phrase in the mouth of the new chief executive and stresses a capitalist centre preserved. The other puts it in the 1984 pledge, adds a term of fifty years, and says Hong Kong became China’s first special administrative region, with Macau following later. The executive, the fifty years, the new legal title, and Macau are single narratives. What remains is Chinese sovereignty from that midnight, and a stated intention to leave Hong Kong’s distinct arrangements standing.',
+      cause: "The legal root is unequal treaties after the Opium Wars: Nanking in 1842 ceded the island in perpetuity, the 1860 Peking convention added Kowloon and Stonecutters Island, and the 1898 extension leased the New Territories and outlying islands until 1997. Because the leased land had been built into the same city as the ceded island, keeping only the perpetual cessions was never a practical British option. Negotiations in the 1980s therefore dealt with the whole territory.",
+      what: "The ceremony is timed to midnight on 1 July 1997, or 00:00 Hong Kong time. Participants named across the records include Blair, the Prince of Wales, and Jiang Zemin. The fuller list adds Li Peng, Tung Chee-hwa, and the last governor, Chris Patten. A formal British-Chinese agreement is dated to September 1984, exchanging the 1997 turnover for a Chinese pledge to preserve the capitalist system. That September dating is not repeated in every chronicle of the night itself.",
+      consequence: "Decolonisation in this case was a transfer to a neighbouring great power, not independence. The capitalist pledge, and the later formula of one country with two systems, was meant to reassure business and residents for a long transition. What the night itself changed is simpler and shared: British administration ended, and Hong Kong was thereafter under Chinese sovereignty.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Handover_of_Hong_Kong', publisher: 'Wikipedia' },
-    { url: 'https://www.history.com/this-day-in-history/july-1/hong-kong-returned-to-china', publisher: 'History.com' },
+    {
+      url: "https://en.wikipedia.org/wiki/Handover_of_Hong_Kong",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.history.com/this-day-in-history/july-1/hong-kong-returned-to-china",
+      publisher: "History.com",
+    },
   ],
+  story: {
+    cause: "Outsiders had governed the harbour city. Both capitals promised it would change hands.",
+    what: "At the middle of darkness a solemn rite gave the city over.",
+    consequence: "Outside control finished before morning. The city belonged to the other country.",
+  },
 };
 
 export const manuelNoriega: EraFigure = {
@@ -2009,29 +2223,40 @@ export const iaDrang1965: EraEvent = {
   fronts: ['asia'],
   countries: ['United States', 'North Vietnam'],
   figures: ['harold_moore'],
-  note: 'One page calls the fight three days and counts 834 North Vietnamese dead, with another 1,000 assumed, and it gives 150 killed out of 500 at Albany. The other dates the landing-zone fight 14 to 16 November and the wider battle 14 to 18 November, and it does not print those Albany totals. Pleiku is named only in the longer account, as a campaign. Chu Pong is hills in one account and a massif in the other.',
+  note: "History.com dates the landing to the morning of 14 November 1965, names the 33rd and 66th Regiments, and gives the Albany column as 500 men with 150 killed and 84 fit for immediate duty. Wikipedia dates the battle 14–18 November at the Chu Pong–Ia Drang complex and names Moore, McDade, Knowles, Brown and Nguyễn Hữu An, without those Albany totals. Cash, Albright and Sandstrum, and Coleman, are the studies cited for the fight and for helicopter warfare.",
   mapNote: 'The Ia Drang Valley in Vietnam’s Central Highlands, where United States and North Vietnamese troops fought from 14 November 1965.',
   levels: {
     primary: {
-      cause: 'American and North Vietnamese regulars had not yet met in a large battle, and the Central Highlands became the ground where they did.',
-      what: 'On 14 November 1965 Harold G. Moore’s cavalry battalion landed by helicopter in the Ia Drang Valley and fought at Landing Zone X-Ray.',
-      consequence: 'The valley fight ran past that first day, and both accounts also set a second clash at Landing Zone Albany.',
+      cause: "American airmobile infantry and North Vietnamese regulars had not yet met in a large battle, and the Central Highlands became the place where they did.",
+      what: "On 14 November 1965 Harold Moore’s cavalry battalion landed by helicopter at Landing Zone X-Ray near the Chu Pong hills and was attacked by the 33rd Regiment.",
+      consequence: "The clash ran through the night, and the 66th Regiment joined the attack the next morning.",
     },
     secondary: {
-      cause: 'The war in Vietnam had already drawn in American advisers and aircraft, yet a pitched meeting of regular armies was still ahead. One account calls the Ia Drang fight the first major engagement between regular United States and North Vietnamese forces. The other calls it the first major battle between the United States Army and the People’s Army of Vietnam. Advisers and aircraft are not the shared point. What both mark is that this valley clash was the first large fight of those regulars.',
-      what: 'The morning both pages give is 14 November 1965. Harold G. Moore, a lieutenant colonel, took the 1st Battalion of the 7th Cavalry into the Ia Drang Valley by helicopter. They landed at Landing Zone X-Ray, by Chu Pong, and North Vietnamese troops attacked. One page calls Chu Pong hills and names the 33rd Regiment at noon. The other calls it a massif and speaks of a numerically superior force around the landing zone. The regiment’s number is not in both. The course they share is Moore’s helicopter landing and the fight at that zone.',
-      consequence: 'Neither account ends the story on the afternoon of the landing. The fight at Landing Zone X-Ray continued, and a second action followed at Landing Zone Albany, farther along the valley. One page counts dead and wounded at Albany. The other records heavy loss in that column. Those tolls are not the same, so none is repeated here. The result both support is a battle of more than one day, with Albany as well as X-Ray inside it.',
+      cause: "Hanoi kept main-force units in the Ia Drang Valley beneath that massif, while Saigon’s ally had just brought the 1st Cavalry Division (Airmobile) into the same upland campaign. A meeting engagement was waiting once a battalion went hunting the base area.",
+      what: "Lt. Col. Moore took 1st Battalion, 7th Cavalry, of the 3rd Brigade, into the valley by air. Around noon the northern 33rd struck the soldiers on the ground. Nearby guns and strike aircraft supported them. Fighting continued all day. At dawn the 66th added its weight against the same battalion.",
+      consequence: "Officers in Saigon declared the valley action a great victory. It was the first large meeting of United States troops with northern regulars prepared to stand and accept serious loss, even inside a helicopter war.",
     },
     university: {
-      cause: 'Two narratives reach the same November morning from different shelves of the war, and they do not inventory the earlier years in matching language. A popular narrative opens on the first time regular American formations and regular northern troops stood in a full engagement. An encyclopedic narrative opens on the first large meeting of the United States Army and the army of North Vietnam, early in the conflict, at the foot of a massif. Earlier campaigns, named operations, and provincial towns belong to single narratives. What the two sustain together is that regulars of the two armies had their first large battle in that highland valley.',
-      what: 'The calendar date printed across both narratives is 14 November 1965. On that morning a cavalry battalion under Harold G. Moore went onto a clearing called X-Ray from helicopters. A shorter narrative places the clearing near the Chu Pong hills in the Central Highlands and has northern regiments join the attack through the night and the next day. A longer narrative places the clearing at the eastern foot of the Chu Pong massif and has the battalion surrounded. Night, the following morning, and the word surrounded are not one shared sentence. Stripped of those extras, the action is Moore’s battalion on the ground in the Ia Drang, fighting from the day it landed.',
-      consequence: 'No narrative treats the landing morning as the close. The clearing fight lasted beyond 14 November, and both narratives then turn to a further clash at Albany, northward in the same valley. One narrative gives a count of men killed on that march and a count of enemy dead. The other speaks of heavy casualties before the column was pulled out, and of each side claiming victory. Counts, the claim of victory, and the manner of the ambush are not worded alike, so none of them is adopted. What remains is a highland battle that outlasted its first day and that included Albany as well as the original clearing.',
+      cause: "Road movement through the highlands was slow and exposed, so planners used rotary-wing insertion to leap that constraint. The chosen clearing sat inside reach of a regiment already deployed under the massif. John A. Cash, John Albright and Allan Sandstrum later treated the action as one of seven firefights that showed how airmobile tactics behaved once shot at. J. D. Coleman’s Pleiku study called the same season the dawn of helicopter warfare in Vietnam.",
+      what: "The 1st Cavalry Division’s forward command, with Richard T. Knowles and Thomas W. Brown over the brigade, put Moore’s rifle companies onto the landing ground while two batteries of the 21st Artillery, twenty-four howitzers among them, fired in support. Nguyễn Hữu An’s B3 Front headquarters directed the northern side. After the first day, battalions of the 66th, including formations under Phạm Công Cửu, pressed the same perimeter.",
+      consequence: "Historians still argue whether a tactical success at the clearing outweighed the political lesson Hanoi drew: American firepower could be met in a pitched fight if the attacker accepted heavy casualties. Shelby Stanton’s order-of-battle work fixes the American side as battalions of the 7th and 5th Cavalry. McDade’s column, ambushed while moving overland, suffered a grievous loss in the same week.",
     },
   },
   sources: [
-    { url: 'https://www.history.com/this-day-in-history/november-14/major-battle-erupts-in-the-ia-drang-valley', publisher: 'History.com' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ia_Drang', publisher: 'Wikipedia' },
+    {
+      url: "https://www.history.com/this-day-in-history/november-14/major-battle-erupts-in-the-ia-drang-valley",
+      publisher: "History.com",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Ia_Drang",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "Jungle fighters and faraway soldiers had never clashed in a big fight.",
+    what: "Whirling aircraft dropped one group into a clearing. Guns roared there.",
+    consequence: "The loud shooting continued later at another clearing.",
+  },
 };
 
 export const haroldMoore: EraFigure = {
@@ -2061,29 +2286,40 @@ export const abbottabad2011: EraEvent = {
   fronts: ['asia'],
   countries: ['United States', 'Pakistan'],
   figures: ['osama_bin_laden'],
-  note: 'One page times the raid at about 1 a.m. local time, says 23 SEALs went in, that one helicopter crash-landed, that five people were killed, and that the body was buried at sea. The other names Operation Neptune Spear and says the helicopters set out from near Jalalabad. Those counts, the crash, the codename, Jalalabad, and the burial are not used above. Barack Obama announced the death in one account and approved the raid in the other.',
+  note: "History.com says that on 2 May 2011 United States forces killed Osama bin Laden, mastermind of the September 2001 attacks, in a raid on his compound in Abbottabad, and it describes 23 Navy SEALs, a helicopter crash-landing, and five people killed in about forty minutes. Wikipedia names Operation Neptune Spear, SEAL Team Six, the date 2 May 2011, and Abbottabad, and it lists others killed in the house. The strength, the crash, and the codename are not all in both.",
   mapNote: 'Abbottabad, the Pakistani city where United States forces killed Osama bin Laden on 2 May 2011.',
   levels: {
     primary: {
-      cause: 'Osama bin Laden had directed the attacks of 11 September 2001, and the United States had been seeking him ever since.',
-      what: 'On 2 May 2011 United States forces raided a compound in Abbottabad and killed Osama bin Laden there.',
-      consequence: 'Bin Laden was dead after the raid, and the house in Abbottabad was no longer his refuge.',
+      cause: "Osama bin Laden had directed the attacks of 11 September 2001, and the United States had hunted him for nearly a decade.",
+      what: "On 2 May 2011 American forces raided a compound in Abbottabad and killed him there.",
+      consequence: "Bin Laden was dead, and the house in Abbottabad was no longer his refuge.",
     },
     secondary: {
-      cause: 'The raid closed a search that both accounts treat as long. One calls bin Laden the mastermind of the September 2001 attacks and the object of a manhunt lasting nearly ten years. The other says he founded al-Qaeda, orchestrated those attacks, and had been sought by the United States. A ten-year span and the word founded are not in both. The background they share is that the man behind the 2001 attacks was still being hunted in the spring of 2011.',
-      what: 'The date both pages print for the raid is 2 May 2011. United States Navy SEALs came by helicopter to a compound in Abbottabad, in Pakistan, and killed Osama bin Laden. One page says the aircraft arrived about one in the morning, local time, and that one of them crash-landed. The other names the raid and says it set out from near Jalalabad. The hour, the crash, the codename, and Jalalabad are not in both. The course they share is the helicopter raid in Abbottabad that killed him.',
-      consequence: 'Bin Laden did not leave the compound alive. One page says five people died, including an adult son, and that the body was buried at sea within a day. The other says he was shot and killed, and it follows the team away by helicopter. The son, the count of five, and a sea burial are not printed twice. Barack Obama is named in both, once for a broadcast and once for approving the mission. The result both support is that bin Laden was killed in Abbottabad on 2 May 2011.',
+      cause: "The 54-year-old leader of al-Qaeda had been the target of a worldwide manhunt since the New York and Washington attacks. He was living in a compound in Abbottabad, north of Islamabad, not in a remote camp.",
+      what: "The raid was Operation Neptune Spear. SEAL Team Six shot and killed him at the house called the Waziristan Haveli. Navy SEALs arrived by helicopter in the middle of the night.",
+      consequence: "The manhunt ended with his death shortly before 1:00 a.m. Pakistan time. Barack Obama is listed among the American commanders who authorised the mission. No American was reported injured in the assault.",
     },
     university: {
-      cause: 'Each narrative has already spent years on the hunt before any rotor turns. A news narrative calls the dead man the planner of the 2001 attacks and says an international search had run for nearly a decade. A reference narrative calls him the founder of al-Qaeda and the organiser of those attacks, and it reconstructs how a courier was traced to a walled house. Couriers, the decade, and the word founder are single narratives. What both will bear is a search, still open in 2011, for the man who had directed the 2001 attacks.',
-      what: 'The night the narratives share is dated 2 May 2011 in Pakistan. American special troops in helicopters struck a residential compound at Abbottabad and killed Osama bin Laden. One narrative counts twenty-three SEALs, two aircraft, a crash inside the walls, and a fight of about forty minutes. The other names a special team, a mission title, a start near an Afghan city, and that same span of minutes. Headcount, the crash, the title, and the Afghan city fail to match. The minute-count is printed in both, yet the rest of the timetable is not, so the duration is left aside. What remains is the assault on the Abbottabad compound and bin Laden’s death inside it.',
-      consequence: 'Neither narrative leaves him alive once the shooting in the house had finished. Death at Abbottabad on 2 May 2011 is the end they share. One narrative adds a son among the dead, a burial in the Arabian Sea, and a speech from Washington that night. The other adds a military dog, a flight back toward Afghanistan, and a president who had authorised the mission beforehand. Sons, the sea, the dog, the return flight, and the speech are not a common list. Obama’s name appears in each narrative for a different deed. What remains is bin Laden killed at Abbottabad, the refuge in that city at an end.',
+      cause: "Abbottabad was a garrison and tourist town in Khyber Pakhtunkhwa, which made the hideout a political shock as well as a tactical find: the most wanted figure of the September attacks had been living inside Pakistan, near a military centre, rather than across the Afghan border. The motive recorded for the raid is retaliation for 2001. A decade of searches, including arguments about how much Pakistani officials knew, sits behind the helicopters.",
+      what: "Operation Neptune Spear is dated to 2 May 2011 and names SEAL Team Six, the Special Activities staff, and the 160th aviation regiment. Barack Obama and Robert Gates stand at the head of the command list. A closer report gives about 1 a.m. local time, 23 SEALs, two Black Hawks, a crash-landing with no one hurt, and a fight of about forty minutes in which five people died, including bin Laden and an adult son. Those counts belong to that report rather than to a second identical table.",
+      consequence: "The outcome stated in common is his death and the end of the manhunt. The dead in the compound are listed as Khalid bin Laden, Abu Ahmed al-Kuwaiti, Abrar, and Bushra. Burial at sea, the later demolition of the house, and conspiracy claims sit outside the sentences used here. The raid closed the search that September 2001 had opened, without ending the wider war.",
     },
   },
   sources: [
-    { url: 'https://www.history.com/this-day-in-history/may-2/osama-bin-laden-killed-by-u-s-forces', publisher: 'History.com' },
-    { url: 'https://en.wikipedia.org/wiki/Killing_of_Osama_bin_Laden', publisher: 'Wikipedia' },
+    {
+      url: "https://www.history.com/this-day-in-history/may-2/osama-bin-laden-killed-by-u-s-forces",
+      publisher: "History.com",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Killing_of_Osama_bin_Laden",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "A hunted man had ordered a dreadful strike. Searchers kept looking.",
+    what: "Searchers burst into a walled home and the hunted man died.",
+    consequence: "He did not live on. That home was not a hiding place.",
+  },
 };
 
 export const mazarKabul2001: EraEvent = {
@@ -2095,29 +2331,40 @@ export const mazarKabul2001: EraEvent = {
   fronts: ['asia'],
   countries: ['Afghanistan', 'United States'],
   figures: [],
-  note: 'One timetable records special forces at Kandahar in October and a cave battle at Tora Bora in December, and it does not name towns between Mazar-e-Sharif and Kabul. The other names Taloqan, Bamiyan, Herat, and Jalalabad between those two cities, and it names Abdul Rashid Dostum at Mazar-e-Sharif. Those intermediate towns and Dostum are not used above.',
+  note: "History.com dates Mazar-e-Sharif to 9 November 2001 and Kabul to 13 November, after airstrikes and Northern Alliance ground attacks, and it mentions special forces at Kandahar in October and Tora Bora in December. The Council on Foreign Relations adds Abdul Rashid Dostum at Mazar-e-Sharif and the falls of Taloqan, Bamiyan, Herat, and Jalalabad between 11 and 14 November. Those intermediate towns are not in the History.com timeline, so they are not drawn as one shared march.",
   mapNote: 'Mazar-e-Sharif, taken on 9 November 2001, and Kabul, which fell on 13 November, in that order.',
   levels: {
     primary: {
-      cause: 'After the attacks of September 2001, American force and the Afghan Northern Alliance moved against the Taliban.',
-      what: 'On 9 November 2001 the Northern Alliance captured Mazar-e-Sharif, and on 13 November Kabul fell.',
-      consequence: 'The Taliban lost those two cities in one week, and their hold on the capital was broken.',
+      cause: "After the September attacks, American force and the Afghan Northern Alliance moved against the Taliban.",
+      what: "On 9 November 2001 the Northern Alliance captured Mazar-e-Sharif, and on 13 November Kabul fell.",
+      consequence: "The Taliban lost their hold on the capital within a week of losing the northern stronghold.",
     },
     secondary: {
-      cause: 'The autumn campaign followed the attacks of 11 September 2001. One account sets the capture of Mazar-e-Sharif and the fall of Kabul on a timetable of air and ground blows by the United States and the Afghan Northern Alliance. The other says the Taliban regime came apart after Mazar-e-Sharif, as coalition and Northern Alliance offensives took city after city. A list of those further cities is not in both. The background they share is an allied push, American power with the Northern Alliance, against towns the Taliban held.',
-      what: 'Both pages give the same two days in November 2001. On 9 November the Northern Alliance captured Mazar-e-Sharif, called a Taliban stronghold in one account and a loss that made the regime unravel in the other. On 13 November Kabul fell. One page says the capital fell after American airstrikes and ground attacks together with the Northern Alliance. The other places Kabul among several offensives and names towns the timetable does not. Those extra towns are not adopted. The course they share is Mazar-e-Sharif on 9 November, then Kabul on 13 November.',
-      consequence: 'Taliban rule in the two cities did not survive that week. Mazar-e-Sharif was taken first, and Kabul followed on 13 November. One account goes on to a cave battle in the eastern mountains in December. The other goes on to a United Nations resolution and to more cities the day after the capital. The cave battle, the resolution, and those further cities are not in both. The result both support is the loss of Mazar-e-Sharif and of Kabul during that November week.',
+      cause: "Airstrikes by the United States and Britain had opened on 7 October against Taliban and al-Qaeda camps. Ground raids by special forces hit Kandahar in the middle of that month, while northern Afghan allies gathered for a larger push.",
+      what: "On 9 November the Northern Alliance took Mazar-e-Sharif. On 13 November Kabul fell to American air power and Northern Alliance ground attacks. Abdul Rashid Dostum’s men are named at the northern city.",
+      consequence: "Over the next days further Taliban towns gave way, and in December fighting moved to the cave complex at Tora Bora. The capital’s fall broke the regime’s claim to rule the country, even though the war did not end that week.",
     },
     university: {
-      cause: 'The two narratives do not open the Afghan autumn in the same register, yet both are already past the September attacks and inside a war to unseat the Taliban. A timeline narrative pairs bombing with later ground action, then marks northern fighters taking a stronghold and, days afterward, the capital. A policy narrative stresses how fast the regime came apart once a northern city fell to local fighters and to the alliance opposing the Taliban. A commander’s name, British aircraft, and an assassination in September are single narratives. What remains is a joint offensive, outside power with Afghan opponents of the Taliban, moving on cities that regime still held.',
-      what: 'The dates that survive in both narratives are 9 November and 13 November 2001, in that order. First the northern fighters took Mazar-e-Sharif. Then Kabul fell. A shorter narrative states the two captures as lines of a timetable, the stronghold and then the capital after strikes from the air and attacks on the ground. A longer narrative sets the first loss as the moment the regime began to unravel, then walks through other towns before it reaches the capital on the 13th. Those intermediate towns are not a shared itinerary. Stripped of them, the action is the fall of Mazar-e-Sharif and, after it, the fall of Kabul.',
-      consequence: 'Neither narrative leaves the Taliban in possession of the capital after 13 November 2001. The stretch that began at Mazar-e-Sharif ended with Kabul in other hands. One narrative continues toward a cave fight in December. The other continues toward diplomats, a transitional administration, and an invitation to peacekeepers. Caves, December, diplomats, and peacekeepers are not the same sequel. No shared sentence names one general for both cities. What both sustain is that the Taliban had lost Mazar-e-Sharif and Kabul before that November was over.',
+      cause: "The Taliban had given al-Qaeda sanctuary after the movement emerged from Afghanistan’s post-Soviet civil war, and United Nations sanctions had already linked the two. The September attacks turned that sanctuary into a war aim. Bombing from 7 October, words from Osama bin Laden the same day, and the insertion of special forces were the opening. Northern Alliance fighters, not a large American army, were the ground instrument around the cities.",
+      what: "Mazar-e-Sharif fell on 9 November 2001 and Kabul on 13 November. Forces loyal to Dostum are credited with the northern victory. A fuller week then lists Taloqan and Bamiyan on 11 November, Herat on 12 November, Kabul on 13 November, and Jalalabad on 14 November. A shorter timetable jumps from Mazar-e-Sharif to Kabul without those four towns. Because the intermediate places are not shared, no single marching line is drawn through them.",
+      consequence: "The regime unravelled in days, which is why November 2001 is remembered as the Taliban’s retreat rather than as one pitched battle. Resolution 1378 on 14 November asked the United Nations to take a central role in a transitional administration. Bonn followed in December, and Hamid Karzai emerged as the interim figure. Tora Bora, in the White Mountains that same December, showed that losing the cities was not the same as capturing the al-Qaeda leadership.",
     },
   },
   sources: [
-    { url: 'https://www.history.com/articles/war-on-terror-timeline', publisher: 'History.com' },
-    { url: 'https://www.cfr.org/articles/us-war-afghanistan', publisher: 'Council on Foreign Relations' },
+    {
+      url: "https://www.history.com/articles/war-on-terror-timeline",
+      publisher: "History.com",
+    },
+    {
+      url: "https://www.cfr.org/articles/us-war-afghanistan",
+      publisher: "Council on Foreign Relations",
+    },
   ],
+  story: {
+    cause: "Following a terrible strike, outside soldiers and local allies advanced.",
+    what: "Allies took a big city. The chief city followed a few days later.",
+    consequence: "Those rulers dropped both places quickly. Their grip on the chief city snapped.",
+  },
 };
 
 export const srebrenica1995: EraEvent = {
@@ -2129,29 +2376,40 @@ export const srebrenica1995: EraEvent = {
   fronts: ['balkans'],
   countries: ['Bosnia and Herzegovina'],
   figures: ['ratko_mladic'],
-  note: 'One page counts more than 20,000 civilians expelled and names Potočari as the village they first fled to. The other gives a range of 25,000 to 30,000 people moved out, a list of 8,372 names, and 370 Dutch peacekeepers, against about 200 in the first account. Those figures are not used above. The village is where civilians took refuge. It is not a second town of the capture.',
+  note: "Britannica calls the Srebrenica genocide the killing of more than 8,000 Bosniak boys and men by Bosnian Serb forces in July 1995, and it names Radovan Karadzic beside the campaign to annex eastern Bosnia. Wikipedia dates the offensive from 6 July 1995, describes Dutch United Nations posts falling, lists 8,372 men and boys killed and 25,000 to 30,000 people transferred, and records Kofi Annan’s words and the later choice of 11 July as a day of remembrance. The single morning of the capture is firm in the Wikipedia section heading and not in Britannica’s summary sentence.",
   mapNote: 'Srebrenica, the eastern Bosnian town Ratko Mladić’s forces entered on 11 July 1995.',
   levels: {
     primary: {
-      cause: 'Bosnian Serb forces were closing on Srebrenica, a town the United Nations had named a safe area.',
-      what: 'On 11 July 1995 Ratko Mladić entered Srebrenica at the head of those forces.',
-      consequence: 'More than 8,000 Bosniak men and boys were killed, and many other civilians were driven out of the town.',
+      cause: "Bosnian Serb forces had been closing on Srebrenica, a town they wanted inside a larger Serb territory.",
+      what: "In July 1995 those forces took the town after an offensive that opened in the first week of the month.",
+      consequence: "More than 8,000 Bosniak men and boys were killed, and many other civilians were driven out.",
     },
     secondary: {
-      cause: 'The town was under pressure before that July. Both pages treat Srebrenica as a place the United Nations had set apart for protection, and both have Bosnian Serb forces moving against it in the summer of 1995. One page follows an offensive that opened from the south several days earlier. The other compresses the background into a besieged enclave whose defenders could not hold. The opening day of that push, and a code name for it, are not in both. The cause they share is a protected town that Bosnian Serb forces were about to take.',
-      what: 'The date both pages print for the entry is 11 July 1995. Ratko Mladić then came into Srebrenica with the Bosnian Serb army. One page calls him the military leader and has him walk through the town that day. The other calls him a general and has him walk the streets late that afternoon, with the residents already gone. A filmed sentence, and the names of officers beside him, are printed once. The course they share is Mladić inside Srebrenica on 11 July, and the town in his army’s hands.',
-      consequence: 'The capture was followed by mass killing. Both pages say more than 8,000 Bosniak men and boys were slain in and around the town. Civilians were also forced away. One page counts more than 20,000 expelled. The other gives a higher range and a list of names. Those counts are not the same, so none is repeated here. The result both support is the killing of more than 8,000 men and boys, and the expulsion of other civilians from Srebrenica.',
+      cause: "From 1992 the same army had tried to hold a block of eastern Bosnia for annexation to Serbia. Expelling Bosniaks who opposed that plan was part of the design. Radovan Karadzic was the political figure attached to the project.",
+      what: "The assault began in earnest on 6 July 1995. Observation posts of the United Nations Protection Force fell in the south of the enclave. Dutch soldiers pulled back or were taken prisoner as the Bosnian Serb advance entered the town.",
+      consequence: "The killing of the men and boys is counted at 8,372 names on one list and as more than 8,000 on another. Women and children in the tens of thousands were abused and forced out. Kofi Annan later called it the worst crime on European soil since the Second World War.",
     },
     university: {
-      cause: 'Each narrative has already spent the spring on a town that outside powers had promised to shield. A reference narrative traces a cordon, a shortage of food, and an order to make life in the town impossible, then an attack that began from the south. A longer narrative stresses a lightly armed United Nations contingent that could not stop the advance once observation posts fell. Food, the order’s wording, and those posts are single narratives. What both will bear is a designated refuge in eastern Bosnia that Bosnian Serb troops were determined to take.',
-      what: 'The day the narratives share is 11 July 1995, and the place is the town itself. The Bosnian Serb commander, Ratko Mladić, was in Srebrenica. One narrative has him stroll through it and address a camera. The other has a walk through streets that the inhabitants had left, with subordinate commanders in his party. Cameras, subordinates, and the hour of late afternoon fail to appear in matching phrases. The action they share is his entry, and the passing of the town to the force he led.',
-      consequence: 'No narrative leaves the men and boys of the town unharmed after that entry. The killing that followed is put at more than 8,000 by both. Women, children, and the old were sent out of the area. One narrative names a nearby village as the first refuge and then the buses that carried people away. The other stresses handover at a United Nations base and a column that tried to escape through forest. Villages, buses, the base, and the forest are not one itinerary. What remains is a massacre of more than 8,000, and civilians forced from Srebrenica.',
+      cause: "Srebrenica sat in a demographic map the pre-war republic already knew: a large Muslim Bosniak population, a strong Orthodox Serb minority, and a smaller Catholic Croat share. From 1992, Bosnian Serb strategy treated the Drina valley as territory to be cleared for a greater Serbian state joined to the rump Yugoslavia of Serbia and Montenegro. The United Nations had called the town a protected place, but the gun line around it was never broken before July 1995. That gap between a promise of safety and a thin peacekeeping garrison is the setting of the crime.",
+      what: "The serious attack opened on 6 July, with about 2,000 soldiers of the Army of Republika Srpska who did not expect an easy win, and the takeover is framed as the period 6 to 11 July. Dutch posts surrendered or withdrew. A general summary states the genocide as the killing of more than 8,000 Bosniak boys and men in July 1995, the worst mass murder in Europe since the Second World War, without pinning the capture to one morning. The town’s fall and the executions belong to the same July operation.",
+      consequence: "Victim lists diverge in detail and agree in scale: 8,372 men and boys on one compilation, more than 8,000 on another, with 25,000 to 30,000 women and children cited as expelled. In 2005 Annan described a terrible crime, the worst on European soil since 1945, and in 2024 the United Nations marked 11 July as an annual day of reflection. Courts later tried senior officers. Denial and arguments over the name genocide have continued, but the mass killing itself stands beyond ordinary combat loss.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Srebrenica_massacre', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Srebrenica-genocide', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Srebrenica_massacre",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Srebrenica-genocide",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Gunners closed in on a place called protected.",
+    what: "Their chief walked in beside his armed soldiers.",
+    consequence: "Thousands of fathers and sons were murdered. The rest were pushed away.",
+  },
 };
 
 export const ratkoMladic: EraFigure = {
@@ -2181,29 +2439,40 @@ export const fallujah2004: EraEvent = {
   fronts: ['asia'],
   countries: ['United States', 'Iraq', 'United Kingdom'],
   figures: [],
-  note: 'One page says about 12,000 troops went in on 8 November, after 300,000 civilians had fled, and that shelling came first. The other says the offensive lasted about six weeks and prints casualty totals the first page does not. Those strengths, the flight of civilians, and the tolls are not used above. Both date the campaign from 7 November to 23 December 2004.',
+  note: "Britannica dates the Second Battle of Fallujah from 7 November 2004 to 23 December 2004, names the United States, Iraq, and the United Kingdom, and calls the operations Al-Fajr and Phantom Fury. It reports some 110 coalition dead, some 600 wounded, some 3,000 insurgents killed or captured, and civilian deaths in the thousands. Wikipedia records a coalition victory, the same belligerents, and the name Phantom Fury. The casualty lines are not identical, so no single toll is used above.",
   mapNote: 'Fallujah, the Iraqi city a United States-led force set out to retake on 7 November 2004.',
   levels: {
     primary: {
-      cause: 'Insurgents had held Fallujah since a battle there in the spring of 2004, and the coalition meant to retake the city.',
-      what: 'On 7 November 2004 American, Iraqi, and British forces opened an assault on Fallujah.',
-      consequence: 'The operation ran until 23 December 2004, and the coalition defeated the insurgents inside the city.',
+      cause: "Insurgents held Fallujah after fighting there in the spring of 2004, and the coalition set out to retake the city.",
+      what: "On 7 November 2004 American, Iraqi, and British forces opened an assault on Fallujah.",
+      consequence: "The operation ran until 23 December 2004, and the coalition defeated the insurgents inside the city.",
     },
     secondary: {
-      cause: 'Fallujah was not a fresh problem in November. A fight that spring had left armed opponents of the occupation in possession of the city, and both pages treat the autumn campaign as the attempt to take it back. One page says foreign volunteers had gathered there after that earlier battle. The other says a local force left in charge had stockpiled weapons and built defences. Volunteers, stockpiles, and the defences are not described twice. The cause they share is a city in insurgent hands, and a coalition decision to assault it.',
-      what: 'The opening day both pages give is 7 November 2004. Forces of the United States, Iraq, and Britain then attacked Fallujah. One page calls the effort a joint campaign and says the assault troops went in the next morning, after shelling. The other calls it an American-led offensive that began on the seventh and names the same three partners. The next morning and the preparatory shelling are not in both. The course they share is the assault on Fallujah opening on 7 November, by American, Iraqi, and British forces.',
-      consequence: 'The city did not stay in insurgent hands. Both pages carry the campaign through to 23 December 2004. One says the insurgents there were crushed, and that they did not again meet the coalition in open combat. The other records a coalition victory and says the operation was officially concluded on that December day. Open combat afterwards, and any count of the dead, are not the same sentence twice. The result they support is the coalition’s defeat of the insurgents in Fallujah by 23 December 2004.',
+      cause: "Fallujah, in Anbar, had become a base for al-Qaeda in Iraq and other armed groups after the spring battle. Retaking it was the largest urban fight of the Iraq war for the marines.",
+      what: "The assault carried two public names, Operation Phantom Fury and Operation Al-Fajr. It began on 7 November 2004. American units, Iraqi interim forces, and British troops went into the city together.",
+      consequence: "Fighting lasted until 23 December. The coalition claimed victory. Much of the city was ruined, including mosques where fighters had stored weapons, and the battle left the heaviest American losses of the war since Vietnam.",
     },
     university: {
-      cause: 'Two narratives open the autumn battle by looking back to the spring, and they do not inventory that earlier fight in the same words. One dwells on fighters and volunteers who remained after a first attempt to clear the city, and on the fear that revolt would spread. The other dwells on a handover to an Iraqi security force that then prepared the streets for a defence. Volunteers, the fear of a spreading revolt, and that handover are each told once. What the narratives sustain together is an occupied country, a city its opponents still held, and a decision to attack.',
-      what: 'The date printed across both narratives is 7 November 2004. From that day a force of the United States, Iraq, and the United Kingdom fought inside Fallujah. A shorter narrative has checkpoints close the city, civilians leave, and the assault begin after bombardment, with the street battle lasting many days. A longer narrative stresses marines and soldiers in the heaviest urban combat they had known in decades. Checkpoints, the departure of civilians, and the bombardment are not common property. The shared course is the November assault on the city by those three partners.',
-      consequence: 'Neither narrative leaves the insurgents in possession at the close. The span they both print runs to 23 December 2004. One narrative says the fighters in the city were largely destroyed, then notes that smaller attacks elsewhere in Iraq went on, and that the city was lost again years later. The other calls the finish a coalition victory on the day the operation was declared over. Later loss of the city, attacks elsewhere, and the victory’s label are not identical. What both sustain is that this assault had beaten the insurgents in Fallujah by 23 December 2004.',
+      cause: "The second Fallujah battle was the coalition’s answer to a city that had slipped from its control after the incomplete spring operation. Insurgent banners in the order of battle include al-Qaeda in Iraq, the Islamic Army, Ansar al-Sunna, and the 1920 Revolution Brigades. That mix mattered: the defence was not a remnant of Saddam Hussein’s army but a new insurgent coalition inside a Sunni city. Clearing it was expected to break a sanctuary, not merely to win a single neighbourhood.",
+      what: "The campaign is dated from 7 November 2004 to 23 December 2004 and names the United States, Iraq, and the United Kingdom. Phantom Fury and Al-Fajr, meaning New Dawn, are the operation titles. Published losses include about 110 coalition personnel killed and about 600 wounded, some 3,000 insurgents killed or captured, and civilian deaths estimated in the thousands. A strength near 12,000, and a prior flight of hundreds of thousands of civilians, appear in other tellings and are not the figures fixed here.",
+      consequence: "The result is a coalition victory, bought with ruin. By the end of 2004 more than 40 percent of Fallujah lay destroyed, and American casualties across the two Fallujah battles are given as 151 dead and more than 1,000 wounded, the greatest number since Vietnam. Arguments over white phosphorus, over legality, and over naming a future ship Fallujah came later. They do not change the military outcome recorded for December 2004.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Second_Battle_of_Fallujah', publisher: 'Wikipedia' },
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Second-Battle-of-Fallujah', publisher: 'Britannica' },
+    {
+      url: "https://en.wikipedia.org/wiki/Second_Battle_of_Fallujah",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Second-Battle-of-Fallujah",
+      publisher: "Encyclopaedia Britannica",
+    },
   ],
+  story: {
+    cause: "Gunmen had kept a town from the warm months. Visitors planned to win it back.",
+    what: "In late autumn, soldiers from three lands began a hard push.",
+    consequence: "The push lasted into winter. Visitors beat the gunmen within the town.",
+  },
 };
 
 export const mosul2014: EraEvent = {
@@ -2215,29 +2484,40 @@ export const mosul2014: EraEvent = {
   fronts: ['asia'],
   countries: ['Iraq'],
   figures: [],
-  note: 'One page dates the fighting from 4 June and names Lieutenant General Mahdi al-Gharrawi and Abu Abdulrahman al-Bilawi. The other page is dated 10 June 2014 and speaks of hundreds of jihadists, and of a clash at Rashad near Kirkuk. The opening day, those names, the hundreds, and Rashad are not used above. One page writes ISIL and the other ISIS.',
+  note: "Wikipedia says ISIL captured all of Mosul on 10 June 2014 and that the Iraqi army and police abandoned the city, including the airport, prison, and banks. The BBC, published 10 June 2014, says troops fled as hundreds of ISIS fighters overran Mosul, that Nouri al-Maliki asked parliament to declare a state of emergency, and that some 150,000 people fled. Wikipedia’s garrison figures and the BBC’s hundreds are not the same strength, so neither is used as a shared total. One chronicle writes ISIL and another writes ISIS.",
   mapNote: 'Mosul, the Iraqi city Islamist fighters overran on 10 June 2014 after government troops fled.',
   levels: {
     primary: {
-      cause: 'Islamist fighters had already been striking towns in northern Iraq, and Mosul lay on that path.',
-      what: 'On 10 June 2014 those fighters overran Mosul, and Iraqi troops fled the city.',
-      consequence: 'The army did not keep Mosul, and the government asked parliament to treat the loss as an emergency.',
+      cause: "Islamist fighters had already been striking towns in northern Iraq, and Mosul lay on that path.",
+      what: "On 10 June 2014 those fighters overran Mosul, and Iraqi troops fled the city.",
+      consequence: "The army did not keep Mosul, and the prime minister asked parliament to treat the loss as an emergency.",
     },
     secondary: {
-      cause: 'The loss of Mosul closed a drive through the north of Iraq, not a raid on one street. One account says the same fighters had been active in the surrounding province for months and had struck other towns in the days before. The other sets the combat inside the city across several days that ended on the tenth. A provincial name, a count of months, and the first of those days are not printed twice. What both mark is an Islamist force already moving in the north, with this city as the place it then seized.',
-      what: 'The day both pages give is 10 June 2014. Fighters of the Islamic State overran Mosul, and soldiers of the Iraqi army left. One page says hundreds of jihadists poured in and that troops fled. The other says the militants controlled much of the city by midday, after the army had been ordered away. Headcounts and the hour of midday are not shared. The course they share is the overrun of Mosul that day, and the flight of the troops who had held it.',
-      consequence: 'Government authority in the city did not survive the flight. One account has the prime minister ask parliament for a state of emergency once vital districts had been seized. The other has the government say parliament would declare that emergency, and that civilians would be armed. Arming civilians, and which districts were called vital, are not in both. The result they support is an emergency declared over the loss, with the fighters left in possession of Mosul.',
+      cause: "Since December 2013 the Islamic State had been fighting tribal militias and government units in western Iraq. In January 2014 it took Fallujah and Hit and held much of Anbar.",
+      what: "On 10 June 2014 the group captured all of Mosul. Hundreds of fighters drove the army and police out. They seized the municipal headquarters, the airport, bases, the prison, and the banks.",
+      consequence: "Nouri al-Maliki said vital areas were lost and asked parliament for a state of emergency. About 150,000 people were believed to have fled toward Kurdistan. Iraqi forces did not retake the city until a later battle ending in 2017.",
     },
     university: {
-      cause: 'Two narratives reach the June morning from different shelves of the same northern war. A news narrative has jihadist columns already loose in the province, hitting lesser towns through the preceding week, before they turned on the great city. A reference narrative opens on a six-day combat that began inside the city and ended when its garrison gave way. The province, the lesser towns, and the first morning of that combat are single narratives. What the pages sustain together is an Islamist offensive in northern Iraq that had Mosul as its prize.',
-      what: 'The calendar point printed in both narratives is 10 June 2014. On that day the Islamic State took Mosul. A shorter narrative has troops abandon the city as the attackers overran it, and it names the group in the form used by the day’s bulletins. A longer narrative has soldiers receive an order to retreat and has militants holding much of the streets by the middle of the day. Orders, midday, and the spelling of the group’s name fail to match. Stripped of those extras, the action is the capture of Mosul and the departure of the Iraqi army.',
-      consequence: 'Neither narrative leaves the Iraqi army in charge once the city had fallen. Possession passed to the fighters. Both also record an emergency: one has the prime minister seek it from parliament after saying that vital ground inside the city was gone, and the other has the government promise that parliament would declare it. The prime minister’s verb, the promise to arm residents, and a clash in another town are not a common list. What remains is Mosul in the hands of the Islamic State, and a government treating that loss as an emergency.',
+      cause: "Mosul’s fall was the northern end of a campaign that had already removed Fallujah and Hit from government control. The garrison looked overwhelming on paper, with divisions and federal police numbered in the tens of thousands, yet ghost soldiers and a collapse of will made that paper strength misleading. The attackers were the Islamic State in Iraq and the Levant, grown from the Iraqi al-Qaeda affiliate, under Abu Bakr al-Baghdadi, and estimated at a few thousand fighters in the wider theatre, not a national army.",
+      what: "The seizure of the whole city is dated to 10 June, when the army and police completely abandoned it. Troops fled as hundreds of jihadists overran Iraq’s second city and much of Nineveh. Writers use both ISIL and ISIS for the same movement. A clash at Rashad near Kirkuk that week is a separate fight and not part of the Mosul street battle. Commanders named only in longer campaign studies are not repeated here.",
+      consequence: "Maliki placed the security forces on maximum alert and sought an emergency declaration. Refugees in the tens of thousands headed for Kurdish towns, and the Kurdish prime minister appealed to the United Nations refugee agency. The United States called the situation extremely serious and a threat beyond Iraq. The city stayed in Islamic State hands until the 2016-17 battle that ended with its recapture in July 2017. The June collapse showed how fast a provincial capital could pass to a militia the regular army would not face.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Fall_of_Mosul', publisher: 'Wikipedia' },
-    { url: 'https://www.bbc.com/news/world-middle-east-27778112', publisher: 'BBC' },
+    {
+      url: "https://en.wikipedia.org/wiki/Fall_of_Mosul",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.bbc.com/news/world-middle-east-27778112",
+      publisher: "BBC",
+    },
   ],
+  story: {
+    cause: "Hard-line gunmen kept hitting places along a high road.",
+    what: "Those gunmen swamped the great place. Its soldiers ran away.",
+    consequence: "Soldiers did not hold it. Leaders begged lawmakers to name a crisis.",
+  },
 };
 
 export const portSaid1956: EraEvent = {
@@ -2249,29 +2529,40 @@ export const portSaid1956: EraEvent = {
   fronts: ['africa'],
   countries: ['United Kingdom', 'France', 'Egypt'],
   figures: [],
-  note: 'Wikipedia names El Gamil airfield, Raswa, and the officers Butler, Chateau-Jobert, and Moguy, and it prints small casualty counts for the first morning. Britannica’s landing paragraph names only Port Said and Port Fuad on 5 and 6 November. The airfield, Raswa, those officers, and the counts stay out of the account above. Britannica dates a United Nations evacuation of the British and French troops to 22 December; that day is not used above.',
+  note: "Britannica dates ten Israeli brigades to 29 October and the landings at Port Said and Port Fuad to 5 and 6 November, and it dates the United Nations evacuation of British and French troops to 22 December, with the Israeli withdrawal in March 1957. Wikipedia records the Protocol of Sèvres of 22 to 24 October, an Israeli attack on 29 October, a planned Anglo-French strike on 31 October, and Eisenhower’s financial pressure, with Nixon tying the expedition to Hungary. The November landings at the two ports are the operational core.",
   mapNote: 'Port Said and Port Fuad, the canal towns where British and French forces landed on 5 and 6 November 1956.',
   levels: {
     primary: {
-      cause: 'Egypt had nationalised the Suez Canal, and Israeli forces had already advanced toward the waterway.',
-      what: 'On 5 and 6 November 1956 British and French forces landed at Port Said and at Port Fuad.',
-      consequence: 'The occupation of the canal zone was halted, and those troops did not remain to hold it.',
+      cause: "Egypt had taken the waterway, diplomatic efforts had failed, and Israeli brigades had already routed Egyptian forces while moving towards the canal.",
+      what: "On 5 and 6 November 1956 British and French soldiers came ashore at Port Said and at Port Fuad and started to occupy the canal zone.",
+      consequence: "Anger at home and American resolutions in the United Nations stopped the operation, so the landing forces did not remain in possession of the waterway.",
     },
     secondary: {
-      cause: 'The landing had a longer quarrel behind it than a single morning on the beach. Egypt had taken the canal company into its own hands in the summer, and Britain and France moved to regain a say over the waterway. Israel then invaded and pushed toward the canal. The two European governments had demanded a cease-fire, and they then put men ashore. Summer’s seizure, the Israeli advance, and that demand are the setting both accounts give before any soldier reached Port Said.',
-      what: 'The days both pages give for the landing are 5 and 6 November 1956. British and French forces came ashore at Port Said and at Port Fuad and started to occupy the canal zone. One page follows paratroops toward Port Said on the fifth, an attack on Port Fuad that same morning, and marines storming beaches at first light on the sixth. The other states the two towns and the two days in a single sentence. Named officers are not printed twice. The course they share is the landing at those two canal towns.',
-      consequence: 'The foothold did not become a lasting hold on the canal. Opposition grew quickly, abroad and at home, and the Anglo-French action was stopped. One page has a cease-fire announced while men were still moving in Port Said. The other has United Nations resolutions putting a stop to the operation, with the troops taken out in December. The announcement’s hour, the December day, and any count of the wounded are not shared. What remains is a landing that was halted, and a canal zone the two armies did not keep.',
+      cause: "London and Paris had already decided, in secret, to regain the ditch and to unseat Nasser if they could. Israel, hostile after raids and after the closure of the Straits of Tiran, was ready to move first. The political design needed an Israeli blow so that a European intervention could be announced as a separation of the fighters.",
+      what: "From 22 to 24 October 1956 the three governments settled that design at Sèvres. Israel would strike Egypt on 29 October. A joint appeal would then demand withdrawal ten miles from the waterway. If Cairo refused, French and British forces would open their own attack on 31 October. The refusal was assumed in advance, because Israel already knew the script.",
+      consequence: "The protocol aimed at overthrow and at reversing nationalisation, not at a neutral rescue of shipping. Richard Nixon later caught the diplomatic cost: Washington could not denounce Soviet intervention in Hungary and bless this expedition in the same breath. Eisenhower, fearing that Arab anger would deliver the region to Moscow, had the Treasury prepare to sell sterling bonds. The plot’s success was political only until the beaches were actually taken.",
     },
     university: {
-      cause: 'Two narratives reach the November shore from the same summer crisis, and they do not inventory that crisis in the same words. One dwells on petroleum moving to Europe and on money refused for a dam. The other dwells on a headquarters in Cyprus and on the decision to drop men a day before the ships arrived. Petroleum, Cyprus, and that change of timetable are each told once. What the narratives sustain together is an Egypt that had seized the canal, an Israeli thrust already moving on it, and a British and French decision to put troops ashore at its northern entrance.',
-      what: 'The calendar both narratives print for the assault is 5 and 6 November 1956. In that span British and French forces landed at Port Said and at Port Fuad. A longer narrative separates the fifth, when parachutists moved on Port Said and a French column struck Port Fuad, from the sixth, when marines came off the beaches into the town and a further French drop fell near Port Fuad in the afternoon. A shorter narrative does not split the hours: it has the two forces landing at the two towns on those two days and beginning to occupy the canal zone. Parachute battalions, helicopter lifts, and the names of colonels are not common property. The shared course is the seizure of Port Said and Port Fuad at the canal’s northern mouth.',
-      consequence: 'Neither narrative leaves the Anglo-French force in possession as a settled fact. The operation was stopped. One narrative has the prime minister call a cease-fire on the sixth, with troops still inside Port Said and the military view that the town had been overrun. The other has domestic opposition and American-backed votes at the United Nations ending the action, then a December withdrawal of the same troops, and an Israeli departure only the following March. Cease-fire wording, the December date, and that later Israeli exit are each told once. What both sustain is that the landing was halted and that Britain and France did not keep the canal zone.',
+      cause: "Once talks could not restore the company, military action was prepared to retake the canal and, if possible, to bring the Egyptian president down. Ten Israeli brigades supplied the opening move. On 29 October 1956 they invaded and advanced towards the canal, routing the forces in front of them. Britain and France then demanded that both armies leave the canal and said they would enforce a United Nations ceasefire. The demand was the public face of a landing that the timetable had already fixed. Strategy, not a sudden emergency on the water, brought European troops to the Mediterranean end of the ditch.",
+      what: "On 5 and 6 November the expedition landed at Port Said and at Port Fuad and began occupying the canal zone. British soldiers were soon supervising civilians at Port Said while food was distributed, a scene recorded on 12 November, which shows an occupation trying to look like administration within a week of the first boats. The beaches were a gateway, not the whole canal. Holding the ports was meant to open the zone mile by mile. Egyptian command faced a landing it had been told to evacuate the waterway to avoid.",
+      consequence: "The occupation met growing opposition in Britain and France and United States-sponsored resolutions at the United Nations, framed in part to answer Soviet threats of intervention. Those pressures ended the Anglo-French action quickly. On 22 December the United Nations evacuated the British and French troops. Israeli forces withdrew in March 1957. The ports were not kept. A landing that had seized Port Said and Port Fuad became a short occupation, closed by diplomacy rather than by a battle for the length of the canal.",
     },
   },
   sources: [
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Suez-Crisis', publisher: 'Britannica' },
-    { url: 'https://en.wikipedia.org/wiki/Suez_Crisis', publisher: 'Wikipedia' },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Suez-Crisis",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Suez_Crisis",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "Israeli units had advanced on the canal. Britain and France prepared to intervene.",
+    what: "Landings came on 5 and 6 November 1956. The beaches were Port Said and Port Fuad.",
+    consequence: "Occupation of the canal zone began. Outside pressure forced a halt.",
+  },
 };
 
 export const sarajevo1992: EraEvent = {
@@ -2283,29 +2574,40 @@ export const sarajevo1992: EraEvent = {
   fronts: ['balkans'],
   countries: ['Bosnia and Herzegovina'],
   figures: [],
-  note: 'Wikipedia also dates shelling to 6 April 1992, the day it gives for international recognition, and it calls 29 February 1996 the day the Bosnian government declared the siege over. Britannica prints one span, 5 April 1992 to 29 February 1996. Death tolls are not the same figure twice and are not used above. Ratko Mladić is named on one page for later command of the besieging army, and he already has a life for Srebrenica, so no second life is added.',
+  note: "Britannica dates the siege by Bosnian Serb forces from 5 April 1992 to 29 February 1996 and calls it the longest siege in modern European history through the twentieth century. Wikipedia treats 5 April 1992 as the first attack by the JNA and Serb paramilitaries, notes shelling on 6 April, the day of international recognition, and says the Bosnian government declared the siege over on 29 February 1996 because Serb forces had not yet left the northern and western edges required by Dayton. Death shares are not one agreed figure.",
   mapNote: 'Sarajevo, the capital Bosnian Serb forces surrounded from 5 April 1992 until 29 February 1996.',
   levels: {
     primary: {
-      cause: 'Bosnia and Herzegovina was leaving Yugoslavia, and Bosnian Serb forces held the hills above Sarajevo.',
-      what: 'On 5 April 1992 those forces began the siege of Sarajevo and surrounded the capital.',
-      consequence: 'A blockade cut the city off from food and water, and the siege lasted until 29 February 1996.',
+      cause: "Bosnia and Herzegovina was breaking from Yugoslavia, and Bosnian Serb guns already stood on the hills above Sarajevo.",
+      what: "On 5 April 1992 those forces began the siege and surrounded the capital.",
+      consequence: "The city stayed cut off until 29 February 1996, the longest siege in modern Europe in the twentieth century.",
     },
     secondary: {
-      cause: 'The siege was prepared before the first shells, not improvised on the morning it is dated. Bosnian Serb forces held positions in the hills over Sarajevo as Bosnia and Herzegovina broke from Yugoslavia. One page says the guns were sited before the fighting, on the view that crushing the capital might crush resistance everywhere. The other has those positions already ringing the city when the blockade began. That bet about the rest of the country is not printed twice. What both mark is a capital already under guns in the hills when the siege is dated.',
-      what: 'The opening day both pages give is 5 April 1992. Bosnian Serb forces surrounded Sarajevo and the siege of the city began. One page calls it a prolonged blockade of the capital and has the city encircled from that morning. The other calls it a siege by those forces from that day, after they had occupied the hills and some suburbs. A later day’s shelling, and the names of particular suburbs, are not printed twice. The course they share is the surrounding of Sarajevo by Bosnian Serb forces on 5 April 1992.',
-      consequence: 'The capital was not stormed and finished in a day. The besiegers imposed a blockade that denied Sarajevo food and water, and the militia inside could not break out. One page adds medicine and heating to the list of what was cut. The other names power alongside food and water. Medicine, heating, and power as a separate word are not a common list. Both carry the siege through to 29 February 1996. What remains is a city sealed off, and a siege that ran until that February day.',
+      cause: "Before open fighting in April 1992, Bosnian Serb units built reinforced artillery posts overlooking Sarajevo. The guns faced the dense neighbourhoods below. Their bet was simple: if the capital’s resistance broke, resistance elsewhere might break too.",
+      what: "The first attack, by the Yugoslav army and Serb paramilitaries, is dated 5 April 1992, and that morning is taken as the start of the blockade. The next day, as Bosnia gained recognition, shells hit the city, and within forty-eight hours the same forces crossed the Drina.",
+      consequence: "Residents queued for water and cut trees for fuel through the winters. The Bosnian government did not call the siege finished until 29 February 1996, after the Dayton accords and a slow Serb withdrawal from the suburbs.",
     },
     university: {
-      cause: 'Two narratives open the siege by looking up at the same hills, and they do not tell the political rupture in the same inventory. One stresses a republic declaring itself out of Yugoslavia, a capital already famous, and gunmen on the streets even before April. The other stresses reinforced artillery built before the fighting, and a bet that if the capital fell the rest of the country might fall with it. Fame, the earlier gunmen, and that bet are each told once. What the narratives sustain together is a Bosnian Serb force already posted above Sarajevo when the war in Bosnia and Herzegovina began.',
-      what: 'The date printed across both narratives is 5 April 1992. From that day Bosnian Serb forces besieged Sarajevo and surrounded the capital. A longer narrative has the blockade begin then, the army of the besiegers ringing the city, and access roads closed. A shorter narrative has the same forces occupy the hills and some suburbs once the conflict started, and settle in because they lacked the numbers to storm the streets. Roads, suburbs, and the shortage of storming troops are not common property. The shared course is the siege of Sarajevo opening on that April day, with the capital surrounded.',
-      consequence: 'Neither narrative lets the city eat and drink as before. Food and water were cut off, and the defenders could not break the ring. One narrative lingers on utilities, on snipers, and on a government declaration that 29 February 1996 was the official end. The other states the close as 29 February 1996 in the same breath as the opening day, and calls the contest one of endurance after the hills had been occupied. Snipers, the declaration, and the word endurance are each told once. What both sustain is a blockade of Sarajevo that lasted until 29 February 1996.',
+      cause: "The encirclement belongs to the war that followed Yugoslavia’s dissolution. Gun pits in the hills were prepared before April, which means the blockade was a planned instrument, not a riot that grew an army. Barricades and armed men had already appeared on Sarajevo streets from 2 March. That earlier tension explains why 5 April can be both a first mortar morning and the formal opening of a siege that many people date, for the wider war, to recognition on 6 April.",
+      what: "The siege is given as one span, 5 April 1992 to 29 February 1996, and called the longest siege in modern European history through the twentieth century, after the 872-day Nazi siege of Leningrad. The end date is the day the Bosnian government declared the ordeal over, not the Dayton signature on 21 November 1995 or the Paris protocol on 14 December 1995. Sniper alleys, armoured United Nations patrols, and queues for water fill the picture of daily life inside the ring.",
+      consequence: "Shelling on 6 April pulled Zvornik, Visegrad, and Foca into the same collapse, and by mid-April the whole republic was at war. Death shares inside the capital are disputed and are not repeated as a single total: most of the dead were Bosniaks, with large Serb and smaller Croat shares also claimed. Ratko Mladic is not given a separate command note here. The siege outlasted the paper peace until Serb forces left the ground they still held around the city.",
     },
   },
   sources: [
-    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Siege-of-Sarajevo', publisher: 'Britannica' },
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Sarajevo', publisher: 'Wikipedia' },
+    {
+      url: "https://web.archive.org/web/2026/https://www.britannica.com/event/Siege-of-Sarajevo",
+      publisher: "Encyclopaedia Britannica",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Siege_of_Sarajevo",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "A country was splitting away. Gunners already sat on the heights.",
+    what: "They ringed the valley town and would not let it go.",
+    consequence: "Meals and drink could not get in. The trap dragged on for years.",
+  },
 };
 
 export const kigali1994: EraEvent = {
@@ -2317,29 +2619,40 @@ export const kigali1994: EraEvent = {
   fronts: ['africa'],
   countries: ['Rwanda'],
   figures: [],
-  note: 'Wikipedia spells the president Juvénal and says everyone aboard was killed. The BBC spells him Juvenal. A French inquiry’s blame of Paul Kagame, and his denial, are not the same finding on both pages, so no commander is named here. The BBC’s count of about 800,000 dead, and a span of 100 days, are not used above.',
+  note: "The BBC says President Juvenal Habyarimana’s plane was shot down above Kigali airport on 6 April 1994 and that the genocide followed, and it gives about 800,000 dead in 100 days. It says a French judge blamed Paul Kagame, and also that exactly who killed the president has not been established. Wikipedia uses the spelling Juvenal with accents, names Cyprien Ntaryamira of Burundi, says everyone aboard died, and records Judge Jean-Louis Bruguiere’s 2006 finding against Kagame. The death figures are not the same.",
   mapNote: 'Kigali, where President Habyarimana’s aircraft was shot down on 6 April 1994 as it came in to land.',
   levels: {
     primary: {
-      cause: 'Rwanda’s Hutu president was flying back to Kigali while Hutu and Tutsi were already bitterly divided.',
-      what: 'On 6 April 1994 his aircraft was shot down above Kigali as it came in to land.',
-      consequence: 'The crash was followed by the genocide of Tutsis, which Hutu extremists then carried through the country.',
+      cause: "Rwanda’s Hutu president was flying home to Kigali while Hutu and Tutsi communities were already bitterly divided.",
+      what: "On 6 April 1994 his aircraft was shot down above the city as it came in to land.",
+      consequence: "The crash was followed by the mass killing of Tutsis, which Hutu extremists then spread across the country.",
     },
     secondary: {
-      cause: 'The aircraft did not fall on a quiet country. Rwanda’s president, a Hutu, was returning to the capital while Hutu and Tutsi were already divided, and a peace accord had failed to end the unrest. One page stresses colonial origins of that hatred and a 1993 accord. The other stresses a war in the north and talks held in Tanzania. Colonial origins, the accord’s year, and Tanzania are not printed twice. What both mark is a divided Rwanda, and a Hutu president due to land at Kigali.',
-      what: 'The day both pages give is 6 April 1994. The president’s aircraft was shot down at Kigali. One page says it was hit above Kigali airport. The other says it was shot down as it prepared to land in Kigali, and names the Burundian president aboard. An airport word, a second president, and who fired the missile are not agreed. The course they share is the shooting down of President Habyarimana’s aircraft at Kigali on that day.',
-      consequence: 'The crash did not stay an air disaster. It sparked the genocide against the Tutsi. One page says violence spread from the capital within hours and ran on for months. The other says Hutu extremists used the moment to target Tutsi and moderate Hutu leaders. Hours, the moderate leaders, and any single death toll are not a common list. What remains is the killing of Tutsis that followed the crash at Kigali.',
+      cause: "Juvenal Habyarimana, a Hutu, had signed a peace accord with the Rwandan Patriotic Front in August 1993, but the accord did not stop the unrest. Tutsis inside the country were already branded as rebel collaborators.",
+      what: "On 6 April 1994 the aeroplane carrying him and Cyprien Ntaryamira, the Hutu president of Burundi, was hit as it prepared to land at Kigali. Everyone aboard was killed. Chief officers of his staff died beside the two presidents.",
+      consequence: "Hutu extremists treated the crash as the signal for genocide. Most of the dead were Tutsi, and most of the killers were Hutu. A French judge later blamed Paul Kagame, then a Tutsi rebel leader, and Kagame’s circle denied that finding.",
     },
     university: {
-      cause: 'Two narratives bring the president’s aircraft home through a country already divided, and they do not catalogue that quarrel in the same shelf of facts. One dwells on a majority and a minority whose enmity had deepened since colonial rule, and on a peace signed the year before that failed to hold. The other dwells on an invasion from Uganda, a rebel army in the north, and negotiations far from the capital. Colonial rule, Uganda, and the place of the talks are each told once. What the narratives sustain together is a Hutu president returning to Kigali while Hutu and Tutsi power was still in dispute.',
-      what: 'The calendar point printed in both narratives is 6 April 1994. On that day the aircraft carrying President Habyarimana was shot down at Kigali. A shorter narrative has the plane hit above the airport and everyone in the political quarrel blamed for the rocket. A longer narrative has the aircraft preparing to land in the capital, a Burundian president killed with him, and later inquiries that do not agree on who ordered the shot. Airports, the second passenger, and those inquiries are not common property. The shared action is the destruction of the president’s aircraft at Kigali.',
-      consequence: 'Neither narrative treats the wreck as the end of the story. The genocide of the Tutsi followed. One narrative has a campaign of violence leave the capital and run through the country until it subsided months later, and it counts the dead in a figure the other page does not repeat as the same total. The other has extremists fill a power vacuum and strike Tutsi civilians and Hutu opponents of the killing. Months, that total, and the opponents’ label are each told once. What both sustain is a genocide of Tutsis set off by the crash at Kigali.',
+      cause: "The political fuse was an unfinished civil war. Habyarimana had used the rebel threat to pull dissident Hutus back to his side, and the August 1993 settlement with the Rwandan Patriotic Front left both camps armed and suspicious. Extremist networks, later named around Hutu Power, the Interahamwe, and figures such as Theoneste Bagosora, were already in place. The presidential flight home was therefore landing in a state prepared for a purge, not in a quiet capital.",
+      what: "On 6 April 1994 rockets destroyed the aircraft over Kigali airport. Spelling of the president’s name differs, Juvenal or Juvenal with an accent, but the man, the Burundian president beside him, and the total loss of those aboard are shared. Judge Jean-Louis Bruguiere’s long inquiry concluded in 2006 that Kagame had ordered the attack. Other writing still says the culprit has not been established, and both the rebel movement and Hutu extremists have been accused.",
+      consequence: "Killings ran from 7 April to 19 July 1994 on the longer chronology. A widely cited public figure is about 800,000 dead in 100 days. Jens Meierhenrich’s statistical debate places Tutsi deaths well into the hundreds of thousands, with a lower bound near 491,000 in one count, and the same studies add Twa victims and murdered moderate Hutus, plus mass rape. Those ranges are why no single death toll is stated as settled. The genocide’s speed, more than the argument over the rocket, is what emptied the hills.",
     },
   },
   sources: [
-    { url: 'https://www.bbc.com/news/world-africa-13431486', publisher: 'BBC' },
-    { url: 'https://en.wikipedia.org/wiki/Rwandan_genocide', publisher: 'Wikipedia' },
+    {
+      url: "https://www.bbc.com/news/world-africa-13431486",
+      publisher: "BBC",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Rwandan_genocide",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "Two peoples in that realm hated each other.",
+    what: "The leader’s plane was hit as it tried to touch the runway.",
+    consequence: "Afterwards fighters murdered a whole people across every hill.",
+  },
 };
 
 export const iranIraq1980: EraEvent = {
@@ -2374,6 +2687,11 @@ export const iranIraq1980: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Iran%E2%80%93Iraq_War', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Iran-Iraq-War', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "A lasting border quarrel fed Iraq’s choice to hit Iran. The quarrel was old.",
+    what: "Iraqi fighters poured into Iran. A struggle opened for the port of Khorramshahr.",
+    consequence: "Iraqi fighters seized Khorramshahr and hit Abadan too. The war ran on past that harbour.",
+  },
 };
 
 export const belgrade1999: EraEvent = {
@@ -2408,6 +2726,11 @@ export const belgrade1999: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/NATO_bombing_of_Yugoslavia', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Kosovo-conflict', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "Talks at Rambouillet had collapsed. NATO chose bombs against Serbian fighters in Kosovo.",
+    what: "NATO opened a bombing raid. Bombs fell on places in Belgrade.",
+    consequence: "The raids ran on until a June 1999 deal. Yugoslav fighters then quit Kosovo.",
+  },
 };
 
 export const beirut1982: EraEvent = {
@@ -2443,6 +2766,11 @@ export const beirut1982: EraEvent = {
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Lebanese-Civil-War', publisher: 'Britannica' },
     { url: 'https://www.merip.org/1982/09/the-war-in-lebanon/', publisher: 'MERIP' },
   ],
+  story: {
+    cause: "Palestinian fighters in southern Lebanon had been hitting Israel. Israel resolved to end those raids.",
+    what: "Israeli fighters marched into Lebanon. They put Beirut under a blockade.",
+    consequence: "The capital was ringed. Palestinian fighters there were trapped in the city.",
+  },
 };
 
 export const kargil1999: EraEvent = {
@@ -2477,6 +2805,11 @@ export const kargil1999: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Kargil_War', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Kargil-War', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "Pakistani soldiers had seized lofty ridges. They stood on India’s portion of the Kashmir control line.",
+    what: "From May into July, India and Pakistan clashed in Kargil. That district lies in Kashmir.",
+    consequence: "Indian fighters reclaimed the ridges intruders had seized. The Pakistani band then left those heights.",
+  },
 };
 
 export const iranHostage1979: EraEvent = {
@@ -2511,6 +2844,11 @@ export const iranHostage1979: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Iran_hostage_crisis', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Iran-hostage-crisis', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "Iran’s revolution had ousted the shah. American shelter for him enraged his foes.",
+    what: "Militants grabbed the United States embassy in Tehran. Americans there were made captives.",
+    consequence: "Fifty-two captives stayed prisoners until January 1981. They were finally set free.",
+  },
 };
 
 export const october72023: EraEvent = {
@@ -2545,6 +2883,11 @@ export const october72023: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/October_7_attacks', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Israel-Hamas-War', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "Hamas and other Palestinian fighters planned a joint blow on Israel. They were based in the Gaza Strip.",
+    what: "Hamas unleashed that blow on Israel from Gaza. The Strip was the launch ground.",
+    consequence: "Israel replied with an armed drive inside Gaza. That blow opened a broader war.",
+  },
 };
 
 export const lebanon2006: EraEvent = {
@@ -2579,6 +2922,11 @@ export const lebanon2006: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/2006_Lebanon_War', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/2006-Lebanon-War', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "Hezbollah elected to slip from Lebanon into Israel. It meant to grab soldiers on duty at the border.",
+    what: "The raid netted two Israeli soldiers and slew eight more. Warplanes hit Hezbollah’s headquarters in Beirut.",
+    consequence: "Foot columns then pushed into southern Lebanon. A United Nations truce halted the clash that August.",
+  },
 };
 
 export const grozny1995: EraEvent = {
@@ -2613,6 +2961,11 @@ export const grozny1995: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Grozny_(1994%E2%80%931995)', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Chechnya', publisher: 'Britannica' },
   ],
+  story: {
+    cause: "Moscow sent fighters to grab Grozny, Chechnya’s chief town. A fresh conflict was just starting.",
+    what: "Through the cold months those fighters battled on. By the thaw they were inside Grozny.",
+    consequence: "They gripped Chechnya’s chief town at last. Lane-by-lane clashes were finished.",
+  },
 };
 
 export const aleppo2016: EraEvent = {
@@ -2647,6 +3000,11 @@ export const aleppo2016: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Aleppo_(2012%E2%80%932016)', publisher: 'Wikipedia' },
     { url: 'https://www.bbc.com/news/world-middle-east-38294488', publisher: 'BBC' },
   ],
+  story: {
+    cause: "Rebel gunmen gripped eastern Aleppo. Syria’s government intended to win that half again.",
+    what: "That December, government columns with Russian help retook Aleppo’s east. The rebel half was the prize.",
+    consequence: "Rebels who had clung to those districts quit them. The government was master of the city.",
+  },
 };
 
 
@@ -2682,6 +3040,11 @@ export const cyprus1974: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus', publisher: 'Wikipedia' },
     { url: 'https://news.bbc.co.uk/onthisday/hi/dates/stories/july/20/newsid_3866000/3866521.stm', publisher: 'BBC' },
   ],
+  story: {
+    cause: "A takeover with Greek support ousted President Makarios on Cyprus. Turkey treated that grab as a threat to Turkish Cypriots.",
+    what: "Turkish fighters waded in at Kyrenia. That splash began the assault on the island.",
+    consequence: "Turkish fighters kept a foothold there. A truce arrived soon after the opening wave.",
+  },
 };
 
 export const berlinAirlift1948: EraEvent = {
@@ -2716,6 +3079,11 @@ export const berlinAirlift1948: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Berlin_Blockade', publisher: 'Wikipedia' },
     { url: 'https://history.state.gov/milestones/1945-1952/berlin-airlift', publisher: 'Office of the Historian' },
   ],
+  story: {
+    cause: "Western officials issued fresh money in their German zones. The Soviet Union then blocked roads and rails into Berlin.",
+    what: "The United States started cargo runs of food and fuel. Britain joined those cargo runs into the western sectors.",
+    consequence: "Those cargo runs kept the western sectors stocked. The following May the Soviet Union reopened overland travel.",
+  },
 };
 
 export const mogadishu1993: EraEvent = {
@@ -2750,6 +3118,11 @@ export const mogadishu1993: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Mogadishu_(1993)', publisher: 'Wikipedia' },
     { url: 'https://www.bbc.com/news/articles/c4gx0jw5v1lo', publisher: 'BBC' },
   ],
+  story: {
+    cause: "American fighters in Somalia went to grab a Mogadishu chief’s aides. United Nations peacekeepers had been slain.",
+    what: "The Mogadishu raid turned sour. Somali gunmen downed two helicopters. Eighteen American fighters died.",
+    consequence: "The clash dragged on well past any swift snatch. Those American deaths were the price paid.",
+  },
 };
 
 export const dili1975: EraEvent = {
@@ -2784,6 +3157,11 @@ export const dili1975: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Indonesian_invasion_of_East_Timor', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/december-7/indonesia-invades-east-timor', publisher: 'History.com' },
   ],
+  story: {
+    cause: "A home government ruled East Timor. Indonesia chose to remove it by armed invasion.",
+    what: "Indonesian fighters shelled Dili and came ashore there. Days later they seized Baucau.",
+    consequence: "Indonesian fighters gripped Dili and Baucau. Those assaults began years of occupation in East Timor.",
+  },
 };
 
 export const havana1959: EraEvent = {
@@ -2818,6 +3196,11 @@ export const havana1959: EraEvent = {
     { url: 'https://www.history.com/this-day-in-history/january-1/batista-forced-out-by-castro-led-revolution', publisher: 'History.com' },
     { url: 'https://en.wikipedia.org/wiki/Cuban_Revolution', publisher: 'Wikipedia' },
   ],
+  story: {
+    cause: "Fidel Castro’s rebels were struggling to finish Batista’s grip on Cuba. Ending his power was their aim.",
+    what: "That January day Batista bolted from Cuba. He made for the Dominican Republic as the revolt succeeded.",
+    consequence: "Rebel fighters walked into Havana once he had gone. A fresh president began to govern Cuba.",
+  },
 };
 
 export const sinoVietnamese1979: EraEvent = {
@@ -2852,6 +3235,11 @@ export const sinoVietnamese1979: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Sino-Vietnamese_War', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/february-17/china-invades-vietnam', publisher: 'History.com' },
   ],
+  story: {
+    cause: "Vietnam had invaded Cambodia and toppled its government. China took that campaign as cause to hit back.",
+    what: "China hurled fighters into Vietnam. The invasion was under way.",
+    consequence: "Chinese fighters did not remain masters of Vietnam. Once the invasion’s fighting ended, they were gone.",
+  },
 };
 
 export const pusan1950: EraEvent = {
@@ -2886,6 +3274,11 @@ export const pusan1950: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Pusan_Perimeter', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/articles/inchon', publisher: 'History.com' },
   ],
+  story: {
+    cause: "Northern spearheads shoved United Nations fighters toward Korea’s toe. The drive followed that summer’s opening strike.",
+    what: "By late summer the backward rush halted at the Pusan Perimeter. A shield hugged the southeastern tip beside Pusan.",
+    consequence: "Fresh blows into early autumn could not crack that cordon. It lasted up to the seaborne blow at Inchon.",
+  },
 };
 
 export const vukovar1991: EraEvent = {
@@ -2920,6 +3313,11 @@ export const vukovar1991: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Vukovar', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/vukovar', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Yugoslavia was breaking apart in 1991. Yugoslav troops and Serb irregulars pushed into eastern Slavonia toward Vukovar.",
+    what: "The siege closed. Vukovar fell, and Croatian fighters in the town centre gave up.",
+    consequence: "Shelling had wrecked the town. People taken from hospital were later slain at a farm.",
+  },
 };
 
 export const romania1989: EraEvent = {
@@ -2954,6 +3352,11 @@ export const romania1989: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Romanian_revolution', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/december-22/romanian-government-falls', publisher: 'History.com' },
   ],
+  story: {
+    cause: "The rising started in Timisoara, where officials shot at crowds. Trouble then raced on to Bucharest.",
+    what: "The army switched to the demonstrators’ side. Nicolae Ceausescu’s rule fell. He fled Bucharest by helicopter with his wife.",
+    consequence: "The pair were caught and tried. They died by sentence days later. That closed 42 years of communist rule in Romania.",
+  },
 };
 
 export const nicolaeCeausescu: EraFigure = {
@@ -3004,6 +3407,11 @@ export const phnomPenh1979: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Cambodian–Vietnamese_War', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/january-7/pol-pot-overthrown', publisher: 'History.com' },
   ],
+  story: {
+    cause: "Fighting broke out between two neighbours. Soldiers crossed the border to remove Cambodia’s harsh rulers.",
+    what: "In January 1979, advancing troops reached Phnom Penh. They pushed the old leaders out of power.",
+    consequence: "Those rulers lost control of Phnom Penh. A new chapter began across the emptied streets.",
+  },
 };
 
 export const moscow1991: EraEvent = {
@@ -3038,6 +3446,11 @@ export const moscow1991: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/1991_Soviet_coup_d%27%C3%A9tat_attempt', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/august-19/soviet-hard-liners-launch-coup-against-gorbachev', publisher: 'History.com' },
   ],
+  story: {
+    cause: "Hard-line figures in the Soviet government meant to block Mikhail Gorbachev. They also meant to seize him.",
+    what: "They locked Gorbachev in the Crimea. Boris Yeltsin stood on a tank and spoke to the crowd.",
+    consequence: "The coup collapsed. Gorbachev was freed and flown home to Moscow.",
+  },
 };
 
 export const borisYeltsin: EraFigure = {
@@ -3087,6 +3500,11 @@ export const damascus2024: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Fall_of_the_Assad_regime', publisher: 'Wikipedia' },
     { url: 'https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria', publisher: 'Council on Foreign Relations' },
   ],
+  story: {
+    cause: "Opposition columns were by then sweeping through Syria. They moved facing Bashar al-Assad’s army.",
+    what: "They seized Homs. They walked into Damascus, and his government vanished.",
+    consequence: "The rulers who had governed from the capital were finished. Opposition columns were inside Damascus.",
+  },
 };
 
 export const imjin1951: EraEvent = {
@@ -3121,6 +3539,11 @@ export const imjin1951: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Imjin_River', publisher: 'Wikipedia' },
     { url: 'https://www.nam.ac.uk/explore/battle-imjin', publisher: 'National Army Museum' },
   ],
+  story: {
+    cause: "China’s spring push aimed to crack the United Nations line. Commanders hoped to shove the front back toward Seoul.",
+    what: "That April night Chinese foot soldiers crossed the Imjin. The clash ran on for several nights.",
+    consequence: "The Gloucestershire battalion was encircled. The bulk of its fighters were taken. The drive toward Seoul was halted.",
+  },
 };
 
 export const jamesCarne: EraFigure = {
@@ -3170,6 +3593,11 @@ export const georgia2008: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Russo-Georgian_War', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/august-8/5-day-long-russo-georgian-war-begins', publisher: 'History.com' },
   ],
+  story: {
+    cause: "Georgia and breakaway South Ossetia were by then trading shots. Russian fighters then joined the clash.",
+    what: "The clash widened into war pitting Russia against Georgia. Georgian fighters had already hit Tskhinvali.",
+    consequence: "Russian fighters drove past the disputed region into Georgia. A truce came only days afterward.",
+  },
 };
 
 export const kashmir1965: EraEvent = {
@@ -3204,6 +3632,11 @@ export const kashmir1965: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Indo-Pakistani_War_of_1965', publisher: 'Wikipedia' },
     { url: 'https://history.state.gov/milestones/1961-1968/india-pakistan-war', publisher: 'Office of the Historian' },
   ],
+  story: {
+    cause: "Pakistan and India yet argued over Kashmir. Pakistan’s soldiers marched out to grab that land by force.",
+    what: "That August Pakistani soldiers slipped into Kashmir. The fight widened into open war with India.",
+    consequence: "The Security Council demanded a stop in Resolution 211. Afterwards both sides bargained a pull-out at Tashkent.",
+  },
 };
 
 export const amman1970: EraEvent = {
@@ -3238,6 +3671,11 @@ export const amman1970: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Black_September', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jordanian-civil-war-1970-1971', publisher: 'Encyclopedia.com' },
   ],
+  story: {
+    cause: "Palestinian guerrillas in Jordan rivalled the crown. Early September hijackings drove King Hussein to face them.",
+    what: "Jordan’s army opened a huge onslaught on the Palestine Liberation Organization. Amman was the heart of that struggle.",
+    consequence: "The guerrillas were beaten. The Palestine Liberation Organization quit Jordan.",
+  },
 };
 
 export const kingHussein: EraFigure = {
@@ -3287,6 +3725,11 @@ export const sinoIndian1962: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Sino-Indian_War', publisher: 'Wikipedia' },
     { url: 'https://www.bbc.com/news/world-asia-india-63969040', publisher: 'BBC' },
   ],
+  story: {
+    cause: "India and China argued over their Himalayan border. Chinese leaders chose to settle it by attacking.",
+    what: "That October Chinese fighters seized Tawang in the eastern hills. Before November closed they had got to Bomdila.",
+    consequence: "China later called a ceasefire. It pulled back off ground just crossed. The border stayed a matter of quarrel.",
+  },
 };
 
 export const dominican1965: EraEvent = {
@@ -3321,6 +3764,11 @@ export const dominican1965: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Dominican_Civil_War', publisher: 'Wikipedia' },
     { url: 'https://history.state.gov/historicaldocuments/frus1964-68v32/d99', publisher: 'Office of the Historian' },
   ],
+  story: {
+    cause: "A civil war had broken out in Santo Domingo. The United States pushed fighters into that clash.",
+    what: "United States marines came ashore in Santo Domingo. The civil war there was already raging.",
+    consequence: "American fighters stood on Dominican soil. The struggle for the capital continued.",
+  },
 };
 
 export const wagner2023: EraEvent = {
@@ -3355,6 +3803,11 @@ export const wagner2023: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Wagner_Group_mutiny', publisher: 'Wikipedia' },
     { url: 'https://www.bbc.com/news/world-europe-66006880', publisher: 'BBC' },
   ],
+  story: {
+    cause: "Yevgeny Prigozhin headed Wagner hired guns in Ukraine’s war. That row made him swing Wagner onto the high command.",
+    what: "His gunmen grabbed Rostov-on-Don. They rolled beyond Voronezh, bound for Moscow.",
+    consequence: "By nightfall he stopped the column. Moscow was never entered.",
+  },
 };
 
 export const yevgenyPrigozhin: EraFigure = {
@@ -3404,6 +3857,11 @@ export const crimea2014: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Annexation_of_Crimea_by_the_Russian_Federation', publisher: 'Wikipedia' },
     { url: 'https://jamestown.org/russia-completes-the-annexation-of-crimea/', publisher: 'Jamestown' },
   ],
+  story: {
+    cause: "Russian fighters had already gripped Crimea. Moscow stepped in to make that grab a formal joining.",
+    what: "President Vladimir Putin openly set out Crimea’s entry into Russia. Papers were signed that day.",
+    consequence: "Russia then called the peninsula Russian soil. The March signing was the written shape of that claim.",
+  },
 };
 
 export const hue1968: EraEvent = {
@@ -3438,6 +3896,11 @@ export const hue1968: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Hu%E1%BA%BF', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/articles/tet-offensive', publisher: 'History.com' },
   ],
+  story: {
+    cause: "North Vietnamese and Viet Cong chose Tet for a blow. Hue, on the Perfume River, was the old royal target.",
+    what: "They poured into Hue. Its defenders were swamped, and the ancient citadel fell.",
+    consequence: "Weeks of street clashes followed. American and South Vietnamese fighters later retook Hue.",
+  },
 };
 
 export const managua1979: EraEvent = {
@@ -3472,6 +3935,11 @@ export const managua1979: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Nicaraguan_Revolution', publisher: 'Wikipedia' },
     { url: 'https://history.state.gov/milestones/1977-1980/central-america-carter', publisher: 'Office of the Historian' },
   ],
+  story: {
+    cause: "Anastasio Somoza was Nicaragua’s president. Sandinistas were struggling to topple his government.",
+    what: "He quit and left Nicaragua. Two days on, Sandinista fighters marched into Managua.",
+    consequence: "Somoza’s presidency was over. Sandinistas were masters of the capital they had reached.",
+  },
 };
 
 export const anastasioSomoza: EraFigure = {
@@ -3521,6 +3989,11 @@ export const kabul1996: EraEvent = {
     { url: 'https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/taliban', publisher: 'Encyclopedia.com' },
     { url: 'https://en.wikipedia.org/wiki/Afghan_Civil_War_(1992%E2%80%931996)', publisher: 'Wikipedia' },
   ],
+  story: {
+    cause: "The Taliban had by then won Kandahar, then Herat. Their drive was nearing Afghanistan’s capital.",
+    what: "Taliban fighters grabbed Kabul. They gained mastery of the city.",
+    consequence: "Kabul lay in the Taliban grip. Afghanistan’s capital had new rulers.",
+  },
 };
 
 export const khartoum2023: EraEvent = {
@@ -3555,6 +4028,11 @@ export const khartoum2023: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)', publisher: 'Wikipedia' },
     { url: 'https://www.bbc.com/news/world-africa-65284948', publisher: 'BBC' },
   ],
+  story: {
+    cause: "Sudan’s army and Rapid Support Forces jostled inside the military leadership. That friction burst into public battle.",
+    what: "The two services clashed in Khartoum. The capital turned into a battleground.",
+    consequence: "Khartoum’s clash did not halt on its opening day. The foes kept waging war for the city.",
+  },
 };
 
 export const gao2013: EraEvent = {
@@ -3589,6 +4067,11 @@ export const gao2013: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Operation_Serval', publisher: 'Wikipedia' },
     { url: 'https://www.voanews.com/a/french-backed-malian-forces-advance-on-gao/1591355.html', publisher: 'Voice of America' },
   ],
+  story: {
+    cause: "Islamist gunmen had gripped Gao, chief city of northern Mali. French soldiers rushed north to break that grip.",
+    what: "French and Malian fighters won Gao back. First they took the airfield and a bridge into town.",
+    consequence: "Gao ceased to be an Islamist fortress. Northern Mali’s biggest city was back with the government.",
+  },
 };
 
 export const tripoli2011: EraEvent = {
@@ -3623,6 +4106,11 @@ export const tripoli2011: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Tripoli_(2011)', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/articles/arab-spring', publisher: 'History.com' },
   ],
+  story: {
+    cause: "Fighters against Libya’s rulers had by then split the land. Tripoli, the seat of power, was the city they lacked.",
+    what: "Those fighters opened a struggle to win Tripoli. The capital was their goal.",
+    consequence: "The struggle for Libya’s capital had begun. Tripoli was the prize that clash would settle.",
+  },
 };
 
 export const raqqa2017: EraEvent = {
@@ -3657,6 +4145,11 @@ export const raqqa2017: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Raqqa_(2017)', publisher: 'Wikipedia' },
     { url: 'https://www.bbc.com/news/world-middle-east-41646802', publisher: 'BBC' },
   ],
+  story: {
+    cause: "Islamic State had gripped Raqqa as its capital. Syrian Democratic Forces were battling to wrest the city away.",
+    what: "Those columns seized Raqqa. The struggle for the city was finished.",
+    consequence: "Islamic State rule in Raqqa died with that seizure. The group lost the city for good.",
+  },
 };
 
 export const beirut1983: EraEvent = {
@@ -3691,6 +4184,11 @@ export const beirut1983: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/1983_Beirut_barracks_bombings', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/october-23/beirut-barracks-blown-up', publisher: 'History.com' },
   ],
+  story: {
+    cause: "United States Marines were minding Beirut’s peace during Lebanon’s strife. Their base sat next to the airfield.",
+    what: "A lorry blast tore that base apart. It slew 241 Americans in uniform.",
+    consequence: "Before noon another blast slew 58 French fighters in Beirut. The chief American body quit Lebanon early the next year.",
+  },
 };
 
 export const libya1986: EraEvent = {
@@ -3725,6 +4223,11 @@ export const libya1986: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/1986_United_States_bombing_of_Libya', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/april-15/u-s-bombs-libya', publisher: 'History.com' },
   ],
+  story: {
+    cause: "American leaders blamed Libya for terror blows on their people. Warplanes carried the reply.",
+    what: "Before dawn, warplanes pounded Tripoli and Benghazi. Each place shook under the blows.",
+    consequence: "Chosen sites in each place were pounded. One was the Tripoli command post of Libya’s ruler.",
+  },
 };
 
 export const afghanistan1989: EraEvent = {
@@ -3759,6 +4262,11 @@ export const afghanistan1989: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Soviet_withdrawal_from_Afghanistan', publisher: 'Wikipedia' },
     { url: 'https://news.bbc.co.uk/onthisday/hi/dates/stories/february/15/newsid_4160000/4160827.stm', publisher: 'BBC' },
   ],
+  story: {
+    cause: "Soviet fighters had been waging war in Afghanistan. Leaders were bringing those men home.",
+    what: "The final Soviet fighters departed Afghanistan. Their going home was complete.",
+    consequence: "No Soviet column remained in the land. The final man had departed.",
+  },
 };
 
 export const algeria1962: EraEvent = {
@@ -3793,6 +4301,11 @@ export const algeria1962: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Algerian_War', publisher: 'Wikipedia' },
     { url: 'https://history.state.gov/countries/algeria', publisher: 'Office of the Historian' },
   ],
+  story: {
+    cause: "Algeria lived under French sway. Its people were asked to vote on breaking free.",
+    what: "The ballot picked independence. Two days on, Algeria stood free of France.",
+    consequence: "French sway over Algeria finished. The land rose as its own state.",
+  },
 };
 
 export const mandela1990: EraEvent = {
@@ -3827,6 +4340,11 @@ export const mandela1990: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Nelson_Mandela', publisher: 'Wikipedia' },
     { url: 'https://news.bbc.co.uk/onthisday/hi/dates/stories/february/11/newsid_2539000/2539947.stm', publisher: 'BBC' },
   ],
+  story: {
+    cause: "Nelson Mandela left a twenty-seven-year lockup behind. De Klerk, heading the country, opened the door.",
+    what: "He strolled from the Paarl gaol known as Victor Verster. A motor carried him onward into Cape Town.",
+    consequence: "He addressed a crowd there on that date. The once-banned ANC was already lawful again.",
+  },
 };
 
 export const nelsonMandela: EraFigure = {
@@ -3876,6 +4394,11 @@ export const cairo2011: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Egyptian_revolution_of_2011', publisher: 'Wikipedia' },
     { url: 'https://www.aljazeera.com/news/2011/2/11/hosni-mubarak-resigns-as-president', publisher: 'Al Jazeera' },
   ],
+  story: {
+    cause: "Hosni Mubarak led Egypt from the top. Crowds had packed Cairo’s Tahrir plaza.",
+    what: "He stepped down. Omar Suleiman told the nation that control passed to the generals.",
+    consequence: "Mubarak’s years at the top were finished. Egypt’s generals now wielded command.",
+  },
 };
 
 export const hosniMubarak: EraFigure = {
@@ -3925,6 +4448,11 @@ export const lisbon1974: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Carnation_Revolution', publisher: 'Wikipedia' },
     { url: 'https://news.bbc.co.uk/onthisday/hi/dates/stories/april/25/newsid_4754000/4754581.stm', publisher: 'BBC' },
   ],
+  story: {
+    cause: "Portugal had endured almost fifty years under Estado Novo. Officers who hated that dictatorship prepared a coup.",
+    what: "Their fighters seized Lisbon. Prime minister Marcelo Caetano handed power to Spinola.",
+    consequence: "The dictatorship collapsed. Lisbon people tucked carnations onto the fighters of the coup.",
+  },
 };
 
 export const antonioDeSpinola: EraFigure = {
@@ -3974,6 +4502,11 @@ export const myanmar2021: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/2021_Myanmar_coup_d%27%C3%A9tat', publisher: 'Wikipedia' },
     { url: 'https://www.bbc.com/news/world-asia-55882489', publisher: 'BBC' },
   ],
+  story: {
+    cause: "The ballot had just favoured Aung San Suu Kyi’s grouping. Uniformed chiefs threw that verdict away.",
+    what: "In Naypyidaw those chiefs grabbed the reins. They handed the reins to Min Aung Hlaing.",
+    consequence: "Suu Kyi and Win Myint were locked away. A twelve-month crisis rule was proclaimed.",
+  },
 };
 
 export const minAungHlaing: EraFigure = {
@@ -4023,6 +4556,11 @@ export const tunis2011: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Tunisian_revolution', publisher: 'Wikipedia' },
     { url: 'https://www.aljazeera.com/news/2011/1/14/tunisias-ben-ali-flees-amid-unrest', publisher: 'Al Jazeera' },
   ],
+  story: {
+    cause: "Zine El Abidine Ben Ali had governed Tunisia for twenty-plus years. Protests had packed the streets.",
+    what: "He bolted to Saudi Arabia. Unrest shook the capital, Tunis.",
+    consequence: "His lengthy presidency was finished. Power in Tunisia passed from Ben Ali.",
+  },
 };
 
 export const zineElAbidineBenAli: EraFigure = {
@@ -4072,6 +4610,11 @@ export const shusha2020: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Shusha_(2020)', publisher: 'Wikipedia' },
     { url: 'https://www.bbc.com/news/world-europe-54862180', publisher: 'BBC' },
   ],
+  story: {
+    cause: "Clashes over Nagorno-Karabakh had flared again in September. By November they had got to the town of Shusha.",
+    what: "President Ilham Aliyev said Azerbaijani fighters had won Shusha. He announced it as a fact.",
+    consequence: "Armenia denied those words. It refused the report that Shusha had fallen.",
+  },
 };
 
 export const ilhamAliyev: EraFigure = {
@@ -4121,6 +4664,11 @@ export const sirte2011: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Killing_of_Muammar_Gaddafi', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/october-20/libyan-dictator-moammar-gadhafi-is-killed', publisher: 'History.com' },
   ],
+  story: {
+    cause: "Rebel fighters were battling Muammar Gaddafi’s band for Sirte. Sirte was his hometown in Libya.",
+    what: "Those fighters caught him at Sirte and slew him. The day was 20 October.",
+    consequence: "Catching and slaying him at Sirte finished Gaddafi’s rule of Libya.",
+  },
 };
 
 export const muammarGaddafi: EraFigure = {
@@ -4170,6 +4718,11 @@ export const haiti1994: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Operation_Uphold_Democracy', publisher: 'Wikipedia' },
     { url: 'https://history.state.gov/milestones/1993-2000/haiti', publisher: 'Office of the Historian' },
   ],
+  story: {
+    cause: "Raoul Cedras headed the junta gripping Haiti from the 1991 coup. Military rule had lasted since then.",
+    what: "Columns under United States lead went into Haiti. The move was a planned operation.",
+    consequence: "The goal was restoring Jean-Bertrand Aristide. He was the elected president the coup had ousted.",
+  },
 };
 
 export const kampala1979: EraEvent = {
@@ -4204,6 +4757,11 @@ export const kampala1979: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Fall_of_Kampala', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/april-11/idi-amin-overthrown', publisher: 'History.com' },
   ],
+  story: {
+    cause: "Idi Amin had ruled Uganda since grabbing power in 1971. During October 1978 his fighters marched into Tanzania.",
+    what: "That April, Tanzanian fighters and Ugandan foes seized Kampala. It was the capital.",
+    consequence: "Taking the capital finished Amin’s dictatorship. The man who had dominated Uganda no longer governed it.",
+  },
 };
 
 export const idiAmin: EraFigure = {
@@ -4253,6 +4811,11 @@ export const munich1972: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Munich_massacre', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/september-5/massacre-begins-at-munich-olympics', publisher: 'History.com' },
   ],
+  story: {
+    cause: "The Summer Olympics were under way in Munich. Palestinian militants of Black September picked the Israeli team.",
+    what: "Those militants got into the Olympic Village. They slew two teammates and seized nine hostages.",
+    consequence: "A police rescue went wrong, and all nine captives died. The toll did not end with the opening killings.",
+  },
 };
 
 export const gdansk1980: EraEvent = {
@@ -4287,6 +4850,11 @@ export const gdansk1980: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Gda%C5%84sk_Agreement', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/august-31/polish-government-signs-accord-with-gdansk-shipyard-workers', publisher: 'History.com' },
   ],
+  story: {
+    cause: "Higher food prices sparked walkouts across Poland. Gdansk’s Lenin yard stopped when Anna Walentynowicz was sacked.",
+    what: "Lech Walesa and Mieczyslaw Jagielski signed a deal in Gdansk. One led the walkout, and the other signed for the government.",
+    consequence: "The deal allowed free trade unions and strikes. Walkout leaders then built the union Solidarity.",
+  },
 };
 
 export const lechWalesa: EraFigure = {
@@ -4336,6 +4904,11 @@ export const parisPeace1973: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Paris_Peace_Accords', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/january-27/paris-peace-accords-signed', publisher: 'History.com' },
   ],
+  story: {
+    cause: "The Vietnam War was still unfinished. Paris talks tried to forge a written deal.",
+    what: "North and South Vietnam signed with the Viet Cong. The United States signed the same Paris peace pact.",
+    consequence: "The pact set a ceasefire across all Vietnam. American fighters had to leave inside 60 days.",
+  },
 };
 
 export const kentState1970: EraEvent = {
@@ -4370,6 +4943,11 @@ export const kentState1970: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/Kent_State_shootings', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/may-4/national-guard-kills-four-at-kent-state', publisher: 'History.com' },
   ],
+  story: {
+    cause: "Kent State students had massed to protest the Vietnam War. They also denounced the push into Cambodia.",
+    what: "Ohio’s National Guard shot at the campus crowd. The place was Kent in Ohio.",
+    consequence: "Four students died and nine were hurt. The Guard had shot into that campus rally.",
+  },
 };
 
 export const pueblo1968: EraEvent = {
@@ -4404,6 +4982,11 @@ export const pueblo1968: EraEvent = {
     { url: 'https://en.wikipedia.org/wiki/USS_Pueblo_incident', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/january-23/uss-pueblo-captured', publisher: 'History.com' },
   ],
+  story: {
+    cause: "The USS Pueblo was a United States Navy spy vessel. It was eyeing North Korea’s shore.",
+    what: "North Korean patrol boats struck the vessel. They seized it that January day.",
+    consequence: "North Korea kept the Pueblo and the sailors aboard. The vessel never escaped.",
+  },
 };
 
 export const lloydBucher: EraFigure = {
@@ -5854,7 +6437,10 @@ const placed = [
     'On 5 April 1992 Bosnian Serb forces began the siege of Sarajevo and surrounded the capital.',
     43.8570713,
     18.4126147,
-    sarajevo1992.sources,
+    [
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Siege-of-Sarajevo', publisher: 'Britannica' },
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Sarajevo', publisher: 'Wikipedia' },
+  ],
   ),
   placePoint(
     'kigali_1994_place',
@@ -5865,7 +6451,10 @@ const placed = [
     'On 6 April 1994 President Habyarimana’s aircraft was shot down at Kigali as it came in to land.',
     -1.9534357,
     30.1140089,
-    kigali1994.sources,
+    [
+    { url: 'https://www.bbc.com/news/world-africa-13431486', publisher: 'BBC' },
+    { url: 'https://en.wikipedia.org/wiki/Rwandan_genocide', publisher: 'Wikipedia' },
+  ],
   ),
   placePoint(
     'berlin_1989_place',
@@ -5876,7 +6465,10 @@ const placed = [
     'On 9 November 1989 East Germany opened the Berlin Wall, and the border through Berlin was no longer closed.',
     52.5173885,
     13.3951309,
-    berlinWall1989.sources,
+    [
+    { url: 'https://www.history.com/this-day-in-history/november-9/east-germany-opens-the-berlin-wall', publisher: 'History.com' },
+    { url: 'https://history.state.gov/milestones/1989-1992/fall-of-communism', publisher: 'Office of the Historian' },
+  ],
   ),
   placePoint(
     'beijing_1989_place',
@@ -5887,7 +6479,10 @@ const placed = [
     'On 4 June 1989 Chinese troops advanced into central Beijing and clashed with protesters at Tiananmen Square.',
     39.9057136,
     116.3912972,
-    tiananmen1989.sources,
+    [
+    { url: 'https://www.history.com/this-day-in-history/june-4/tiananmen-square-massacre-takes-place', publisher: 'History.com' },
+    { url: 'https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre', publisher: 'Wikipedia' },
+  ],
   ),
   placePoint(
     'dhaka_1971_place',
@@ -5898,7 +6493,10 @@ const placed = [
     'On 16 December 1971 Pakistani forces surrendered at Dhaka, and East Pakistan’s capital was taken.',
     23.7643863,
     90.3890144,
-    dhaka1971.sources,
+    [
+    { url: 'https://en.wikipedia.org/wiki/Indo-Pakistani_War_of_1971', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/1971-India-Pakistan-War', publisher: 'Britannica' },
+  ],
   ),
   placePoint(
     'phnom_penh_1975_place',
@@ -5909,7 +6507,16 @@ const placed = [
     'On 17 April 1975 Khmer Rouge troops captured Phnom Penh, and government forces surrendered.',
     11.5682710,
     104.9224426,
-    phnomPenh1975.sources,
+    [
+    {
+      url: 'https://en.wikipedia.org/wiki/Fall_of_Phnom_Penh',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.history.com/this-day-in-history/april-17/cambodia-falls-to-the-khmer-rouge',
+      publisher: 'History.com',
+    },
+  ],
   ),
   placePoint(
     'santiago_1973_place',
@@ -5920,7 +6527,16 @@ const placed = [
     'On 11 September 1973 Chile’s armed forces attacked La Moneda, the presidential palace in Santiago.',
     -33.4376995,
     -70.6510671,
-    chile1973.sources,
+    [
+    {
+      url: 'https://en.wikipedia.org/wiki/1973_Chilean_coup_d%27%C3%A9tat',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.history.com/this-day-in-history/september-11/allende-dies-in-coup',
+      publisher: 'History.com',
+    },
+  ],
   ),
   placePoint(
     'chosin_1950_place',
@@ -5953,7 +6569,10 @@ const placed = [
     'On 11 September 2001 hijacked airliners struck the World Trade Center in New York.',
     40.7127281,
     -74.0060152,
-    september112001.sources,
+    [
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/September-11-attacks', publisher: 'Britannica' },
+    { url: 'https://www.history.com/this-day-in-history/september-11/attack-on-america', publisher: 'History.com' },
+  ],
   ),
 
   placePoint(
@@ -6196,7 +6815,10 @@ const placed = [
     'Egypt and Syria attacked Israel on 6 October 1973, Egyptian forces crossing the Suez Canal against the fortifications along it and Syrian forces moving into the Golan Heights.',
     30.6052767,
     32.3331003,
-    yomKippur1973.sources
+    [
+      { url: 'https://en.wikipedia.org/wiki/Yom_Kippur_War', publisher: 'Wikipedia' },
+      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Yom-Kippur-War', publisher: 'Britannica' },
+  ]
   ),
   placePoint(
     'baghdad_2003_place',
@@ -6207,7 +6829,10 @@ const placed = [
     'Coalition forces entered Baghdad on 9 April 2003 and resistance collapsed, ending the government’s rule of the capital.',
     33.3061701,
     44.3872213,
-    baghdad2003.sources
+    [
+      { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Iraq-War', publisher: 'Britannica' },
+      { url: 'https://en.wikipedia.org/wiki/2003_invasion_of_Iraq', publisher: 'Wikipedia' },
+  ]
   ),
   placePoint(
     'iran_1979_place',
@@ -6229,7 +6854,10 @@ const placed = [
     'In January 1991 aircraft of a United States-led coalition bombed Iraq, and Baghdad was among the cities they struck.',
     33.3061701,
     44.3872213,
-    desertStorm1991.sources,
+    [
+    { url: 'https://en.wikipedia.org/wiki/Gulf_War', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/january-17/the-persian-gulf-war-begins', publisher: 'History.com' },
+  ],
   ),
   placePoint(
     'panama_city_1989_place',
@@ -6240,7 +6868,10 @@ const placed = [
     'On 20 December 1989 United States forces invaded Panama, and Noriega’s defence forces were rapidly overcome.',
     8.9714493,
     -79.5341802,
-    panama1989.sources,
+    [
+    { url: 'https://en.wikipedia.org/wiki/United_States_invasion_of_Panama', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/december-20/the-u-s-invades-panama', publisher: 'History.com' },
+  ],
   ),
   placePoint(
     'hong_kong_1997_place',
@@ -6251,7 +6882,10 @@ const placed = [
     'At midnight on 1 July 1997 a handover ceremony transferred Hong Kong from British rule to China.',
     22.2818333,
     114.1582831,
-    hongKong1997.sources,
+    [
+    { url: 'https://en.wikipedia.org/wiki/Handover_of_Hong_Kong', publisher: 'Wikipedia' },
+    { url: 'https://www.history.com/this-day-in-history/july-1/hong-kong-returned-to-china', publisher: 'History.com' },
+  ],
   ),
   placePoint(
     'abbottabad_2011_place',
@@ -6262,7 +6896,10 @@ const placed = [
     'On 2 May 2011 United States forces raided a compound in Abbottabad and killed Osama bin Laden.',
     34.1436136,
     73.2132747,
-    abbottabad2011.sources,
+    [
+    { url: 'https://www.history.com/this-day-in-history/may-2/osama-bin-laden-killed-by-u-s-forces', publisher: 'History.com' },
+    { url: 'https://en.wikipedia.org/wiki/Killing_of_Osama_bin_Laden', publisher: 'Wikipedia' },
+  ],
   ),
   placePoint(
     'srebrenica_1995_place',
@@ -6273,7 +6910,10 @@ const placed = [
     'On 11 July 1995 Ratko Mladić’s Bosnian Serb forces entered Srebrenica.',
     44.1063188,
     19.2952783,
-    srebrenica1995.sources,
+    [
+    { url: 'https://en.wikipedia.org/wiki/Srebrenica_massacre', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Srebrenica-genocide', publisher: 'Britannica' },
+  ],
   ),
   placePoint(
     'fallujah_2004_place',
@@ -6284,7 +6924,10 @@ const placed = [
     'On 7 November 2004 a United States-led force opened an assault on Fallujah that ran until 23 December.',
     33.3532137,
     43.7875674,
-    fallujah2004.sources,
+    [
+    { url: 'https://en.wikipedia.org/wiki/Second_Battle_of_Fallujah', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Second-Battle-of-Fallujah', publisher: 'Britannica' },
+  ],
   ),
   placePoint(
     'mosul_2014_place',
@@ -6295,7 +6938,10 @@ const placed = [
     'On 10 June 2014 Islamist fighters overran Mosul, and Iraqi troops fled the city.',
     36.3415843,
     43.1291386,
-    mosul2014.sources,
+    [
+    { url: 'https://en.wikipedia.org/wiki/Fall_of_Mosul', publisher: 'Wikipedia' },
+    { url: 'https://www.bbc.com/news/world-middle-east-27778112', publisher: 'BBC' },
+  ],
   ),
 ];
 
@@ -6383,7 +7029,10 @@ const mazarKabul2001March: EraLine = {
     { name: 'Mazar-e-Sharif', lat: 36.7090366, lng: 67.1114085 },
     { name: 'Kabul', lat: 34.5269503, lng: 69.1850584 },
   ],
-  sources: mazarKabul2001.sources,
+  sources: [
+    { url: 'https://www.history.com/articles/war-on-terror-timeline', publisher: 'History.com' },
+    { url: 'https://www.cfr.org/articles/us-war-afghanistan', publisher: 'Council on Foreign Relations' },
+  ],
 };
 
 const mazarKabul2001MarchLinks: EraLink[] = [
@@ -6404,7 +7053,10 @@ const portSaid1956March: EraLine = {
     { name: 'Port Said', lat: 31.2632350, lng: 32.3055050 },
     { name: 'Port Fuad', lat: 31.2466570, lng: 32.3199019 },
   ],
-  sources: portSaid1956.sources,
+  sources: [
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Suez-Crisis', publisher: 'Britannica' },
+    { url: 'https://en.wikipedia.org/wiki/Suez_Crisis', publisher: 'Wikipedia' },
+  ],
 };
 
 const portSaid1956MarchLinks: EraLink[] = [
