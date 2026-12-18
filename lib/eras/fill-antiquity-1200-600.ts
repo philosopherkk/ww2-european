@@ -1366,8 +1366,121 @@ export const olympia776Place: EraLine = {
   ],
 };
 
+export const babylon689: EraEvent = {
+  id: 'babylon_689',
+  date: '-689',
+  precision: 'year',
+  title: 'Sennacherib destroys Babylon',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Assyria', 'Babylon'],
+  figures: ['sennacherib'],
+  note: 'Livius calls the sack an act of impiety and says the people were moved to Nineveh. The Britannica life records the plundering and levelling of the temples in 689 BCE and does not describe that deportation.',
+  mapNote: 'Babylon on the Euphrates is the city Sennacherib sacked in 689 BCE, the same ruin later rebuilt by Esarhaddon.',
+  levels: {
+    primary: {
+      cause: 'The Assyrian king had already marched south more than once, because Babylon kept choosing rulers of its own.',
+      what: 'In 689 BCE he took the city, broke it, and let his soldiers strip the temples.',
+      consequence: 'Babylon lay ruined. Its crowds were sent away, and no friendly prince was left on the throne.',
+    },
+    secondary: {
+      cause: 'Sennacherib’s early years were spent answering southern revolts. Chaldean leaders and city factions crowned rivals, so each Assyrian victory was followed by another rising. Babylon was not a border fort that could be ignored. It was the cult centre of the land he meant to rule, and a rebel king there undid the last campaign.',
+      what: 'The decisive blow came in 689 BCE. He conquered the city and destroyed it. Temples were plundered and levelled rather than left as a loyal shrine. Livius records the sack as a religious outrage, because the bond he broke was the one Babylonians believed tied heaven to the ground.',
+      consequence: 'Ruin replaced a vassal court. People were removed toward Nineveh, and the site was left quiet until a later Assyrian ruler repaired what this campaign had smashed. The year did not end the Babylonian problem. It only showed how far the king would go when milder settlements failed.',
+    },
+    university: {
+      cause: 'Southern Mesopotamia had resisted incorporation since Sennacherib succeeded his father. Local dynasts, especially Chaldean chiefs, treated the throne of Babylon as theirs to fill, and Assyrian garrisons never made that claim stick. A king who wanted one realm from the Tigris to the Persian Gulf therefore faced a political centre that could enthrone an enemy whenever his field army went home.',
+      what: 'Chronicles and later handbooks place the catastrophe in 689 BCE. The Britannica account says he conquered and destroyed Babylon, plundering and levelling its temples. A Near Eastern survey on Livius describes the same sack, adding that inhabitants were shifted to the Assyrian capital and that the broken axis between heaven and earth made the deed impious in Babylonian eyes. The two reports agree on the year, the conqueror, and the wrecking of the city.',
+      consequence: 'What remained was an empty capital and a warning. Deportation punished the population, and the unoccupied ground advertised that rebellion could cost a holy city its walls and its gods. The quiet did not last into the next reign: Esarhaddon restored the ruins, which shows that even the victor’s house soon judged permanent destruction too costly to keep.',
+    },
+  },
+  story: {
+    cause: 'Southern rebels kept crowning their own ruler. Nineveh’s king lost patience.',
+    what: 'His soldiers wrecked the great city in 689 BCE. Holy houses were looted.',
+    consequence: 'People were driven out. The broken town stood empty until a later king repaired it.',
+  },
+  sources: [
+    {
+      url: 'https://web.archive.org/web/20261103122222/https://www.britannica.com/biography/Sennacherib',
+      publisher: 'Encyclopaedia Britannica',
+    },
+    { url: 'https://www.livius.org/articles/place/babylon/', publisher: 'Livius' },
+  ],
+};
+
+export const babylon626: EraEvent = {
+  id: 'babylon_626',
+  date: '-626-11-23',
+  precision: 'day',
+  title: 'Nabopolassar takes the throne of Babylon',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Babylon', 'Assyria'],
+  figures: ['nabopolassar'],
+  note: 'Britannica dates the seizure of Babylon’s throne and the start of the Neo-Babylonian kingdom to 626 BCE. Livius, citing chronicle ABC 2, gives the day he was recognised as king as 23 November 626. A Wikipedia infobox prints the same coronation day.',
+  mapNote: 'Babylon is where Nabopolassar was recognised as king on 23 November 626 BCE, opening the Neo-Babylonian kingdom.',
+  levels: {
+    primary: {
+      cause: 'Assyrian governors still held Babylon, but the south was already restless after years of hard rule.',
+      what: 'On 23 November 626 BCE Nabopolassar was accepted as king there and founded a new Babylonian realm.',
+      consequence: 'A Chaldean house now ruled from Babylon. The change began the wars that later brought Assyria down.',
+    },
+    secondary: {
+      cause: 'After Ashurbanipal’s death the Assyrian crown was unsteady, and Babylon’s people had little love for governors sent from the north. Revolt was already in the air before any single chief took the title. The city wanted a king of its own rather than another viceroy.',
+      what: 'Nabopolassar, a Chaldean, seized that opening. Britannica says that in 626 BCE he took Babylon’s throne and established the Neo-Babylonian Empire. A chronicle notice used by Livius dates the recognition to 23 November 626, the day the new reign is reckoned to begin.',
+      consequence: 'From that November the south had a dynasty that would outlast Assyria. His son Nebuchadnezzar later widened the same kingdom. The first step was not a siege of Nineveh but a coronation inside Babylon, which turned a provincial rising into a royal house.',
+    },
+    university: {
+      cause: 'The late Assyrian empire ruled Babylon through appointed governors, yet the southern plain had a long habit of rejecting that arrangement. When the great king Ashurbanipal died, rival claimants and local soldiers made the dual monarchy fragile. A Chaldean leader could present himself as the restorer of Babylon’s own kingship rather than as one more northern official.',
+      what: 'Reference works place the founding act in 626 BCE. Encyclopaedia Britannica states that Nabopolassar seized the throne of Babylon in that year and established the Neo-Babylonian Empire. Livius, following the Babylonian chronicle ABC 2, says he was recognised as king on 23 November 626, and treats the date as the start of the insurrections against Assyria. The year and the city are the shared core, while the November day is the chronicle’s finer dating.',
+      consequence: 'Recognition in the city mattered more than a single battlefield. It created a court able to hire allies, including the Medes, and to carry the war north in the following decade. Nineveh’s fall in 612 sits downstream of this November accession. Without a king in Babylon, the later sack of the Assyrian capital would have lacked a Babylonian throne to receive the spoils.',
+    },
+  },
+  story: {
+    cause: 'Northern governors still sat over Babylon. The south wanted a king of its own.',
+    what: 'On 23 November 626 BCE Nabopolassar was hailed king. A new realm began that day.',
+    consequence: 'His house ruled from the old city. Later wars from that throne finished Assyria.',
+  },
+  sources: [
+    {
+      url: 'https://web.archive.org/web/20260427001559/https://www.britannica.com/biography/Nabopolassar',
+      publisher: 'Encyclopaedia Britannica',
+    },
+    { url: 'https://www.livius.org/articles/place/babylon/', publisher: 'Livius' },
+    { url: 'https://en.wikipedia.org/wiki/Nabopolassar', publisher: 'Wikipedia' },
+  ],
+};
+
+export const babylon689Place: EraLine = {
+  id: 'babylon_689_place',
+  name: 'Babylon',
+  from: '-689',
+  to: '-689',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary: 'In 689 BCE Sennacherib sacked Babylon, plundered its temples, and left the city ruined.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: babylon689.sources,
+};
+
+export const babylon626Place: EraLine = {
+  id: 'babylon_626_place',
+  name: 'Babylon',
+  from: '-626-11-23',
+  to: '-626-11-23',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Babylon',
+  summary: 'On 23 November 626 BCE Nabopolassar was recognised as king in Babylon, and the Neo-Babylonian kingdom began.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: babylon626.sources,
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   qarqar853,
+  babylon689,
+  babylon626,
   samaria720,
   jerusalem701,
   lachish701,
@@ -1491,6 +1604,8 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   samaria720Place,
   sardis546Place,
   ecbatana550Place,
+  babylon689Place,
+  babylon626Place,
 ];
 
 export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
@@ -1518,4 +1633,6 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'samaria_720_place', eventId: 'samaria_720', at: 0 },
   { lineId: 'sardis_546_place', eventId: 'sardis_546', at: 0 },
   { lineId: 'ecbatana_550_place', eventId: 'ecbatana_550', at: 0 },
+  { lineId: 'babylon_689_place', eventId: 'babylon_689', at: 0 },
+  { lineId: 'babylon_626_place', eventId: 'babylon_626', at: 0 },
 ];
