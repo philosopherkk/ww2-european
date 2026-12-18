@@ -6370,7 +6370,7 @@ export const powick1642: EraEvent = {
   countries: ['England'],
   figures: ['prince_rupert', 'colonel_john_brown', 'sir_john_byron'],
   note: 'Wikipedia and the BCW Project both date the fight 23 September 1642 at Powick Bridge, south of Worcester. Both send Sir John Byron from Oxford with a convoy of valuables, and both name Colonel John Brown over the parliamentarian detachment that Prince Rupert routed. Wikipedia says each mounted force was around 1,000. The BCW Project gives that figure for Brown’s horse and dragoons. Upton is on the BCW Project page only, so it is not drawn. Rupert already has a life.',
-  mapNote: 'On 23 September 1642 Prince Rupert’s horse routed Colonel John Brown’s detachment at Powick Bridge, south of Worcester.',
+  mapNote: 'Sir John Byron left Oxford with the convoy, and on 23 September 1642 Prince Rupert’s horse routed Colonel John Brown at Powick Bridge.',
   levels: {
     primary: {
       cause: 'Sir John Byron was bringing a convoy of valuables from Oxford toward the king, and he took shelter at Worcester.',
@@ -6431,19 +6431,24 @@ export const sirJohnByron: EraFigure = {
 
 export const powick1642Place: EraLine = {
   id: 'powick_1642_place',
-  name: 'Powick',
+  name: 'Oxford to Powick',
   from: '1642-09-23',
   to: '1642-09-23',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Royalists',
-  summary: 'On 23 September 1642 Prince Rupert’s horse routed Colonel John Brown’s detachment at Powick Bridge, south of Worcester.',
-  waypoints: [{ name: 'Powick', lat: 52.1621106, lng: -2.2473196 }],
+  summary:
+    'On 23 September 1642 Sir John Byron’s convoy left Oxford, and Prince Rupert’s horse routed Colonel John Brown at Powick Bridge.',
+  waypoints: [
+    { name: 'Oxford', lat: 51.7520131, lng: -1.2578499 },
+    { name: 'Powick', lat: 52.1621106, lng: -2.2473196 },
+  ],
   sources: powick1642.sources,
 };
 
 export const powick1642Links: EraLink[] = [
   { lineId: 'powick_1642_place', eventId: 'powick_1642', at: 0 },
+  { lineId: 'powick_1642_place', eventId: 'powick_1642', at: 1 },
 ];
 
 export const stow1646: EraEvent = {

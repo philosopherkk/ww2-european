@@ -177,7 +177,7 @@ import {
 } from '@/lib/eras/fill-high-medieval';
 import { HIGH_MEDIEVAL_FIGURES } from '@/lib/eras/people';
 import { bouvines1214, johnOfEngland } from '@/lib/eras/sourced-batch-2';
-import type { EraEpisode, EraEvent, EraLine } from '@/lib/eras/types';
+import type { EraEpisode, EraEvent, EraLine, EraLink } from '@/lib/eras/types';
 
 const stamford: EraEvent = {
   id: 'stamford_bridge_1066',
@@ -334,6 +334,24 @@ function battlePoint(
     links: [{ lineId: id, eventId, at: 0 }],
   };
 }
+
+const cannae1018Place: EraLine = {
+  id: 'cannae_1018_place',
+  name: 'Cannae',
+  from: '1018',
+  to: '1018',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Byzantine Empire',
+  summary:
+    'In 1018 Byzantine troops and the Varangian Guard defeated Melus and his Norman mercenaries at Cannae.',
+  waypoints: [{ name: 'Cannae', lat: 41.2966070, lng: 16.1512848 }],
+  sources: cannae1018.sources,
+};
+
+const cannae1018Links: EraLink[] = [
+  { lineId: 'cannae_1018_place', eventId: 'cannae_1018', at: 0 },
+];
 
 const manzikertPoint = battlePoint(
   'manzikert_1071_place',
@@ -2572,9 +2590,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Battle of Cannae',
       monthLabel: '1018',
       events: [cannae1018],
-      lines: [],
+      lines: [cannae1018Place],
       figures: [melus],
-      links: [],
+      links: cannae1018Links,
     },
     {
       id: 'rome-1084',

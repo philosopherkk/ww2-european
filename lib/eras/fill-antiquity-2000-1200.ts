@@ -1649,7 +1649,7 @@ export const senusretSemna: EraEvent = {
   countries: ['Egypt'],
   figures: ['senusret_iii'],
   note: "Senusret III, also Senwosret and Sesostris, reigned about 1878–1839 BCE as fifth king of the Twelfth Dynasty. His Semna stela says he set the boundary farther south than his fathers. Forts at the Second Cataract faced Kerma, with further stelae at Semna and Uronarti. Four campaigns are linked to gold mines. A Year 19 advance failed when the Nile was unusually low. Lepsius copied the stela in 1845.",
-  mapNote: "Semna, in Nubia, is the fort where his boundary stela stood. Neither account gives that fort a modern town, so nothing is drawn on the map.",
+  mapNote: "Semna West, in Sudan’s Northern State, is the hamlet at the fort where Senusret III set his southern boundary.",
   levels: {
     primary: {
       cause: "Senusret III, fifth king of Egypt’s Twelfth Dynasty, turned his armies away from the north and towards Nubia.",
@@ -1696,6 +1696,19 @@ export const senusretIii: EraFigure = {
     secondary: "Senusret III, called Senwosret and Sesostris as well, was fifth king of the twelfth dynasty and reigned about 1878 to 1839 BC. His public work was in Nubia: four campaigns, forts to hold the ground, and a stela at Semna declaring that he had carried the southern boundary further than his fathers. Egypt granted him a cult while he was still alive, an honour usually kept for the dead.",
     university: "Senusret III is the twelfth-dynasty king, fifth of that house, whom both accounts also name Senwosret and Sesostris, and whom both date to about 1878 to 1839 BC. The biography they share is a frontier, not a temple inventory: four Nubian campaigns, forts along the southern approach, and the Semna stela in which the boundary moves south of his fathers’. A cult begun while he still lived completed the honour paid to that reign.",
   },
+  sources: senusretSemna.sources,
+};
+
+const senusretSemnaPlace: EraLine = {
+  id: 'senusret_semna_place',
+  name: 'Semna',
+  from: '-1878',
+  to: '-1878',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Egypt',
+  summary: 'Senusret III set his Nubian boundary at Semna, the fort beside the Second Cataract.',
+  waypoints: [{ name: 'Semna', lat: 21.4833330, lng: 30.9500000 }],
   sources: senusretSemna.sources,
 };
 
@@ -2236,6 +2249,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   tukultiBabylonPlace,
   rimSinIsinPlace,
   setiKadeshPlace,
+  senusretSemnaPlace,
   ashurUballitBabylonPlace,
   uluburun1320Place,
   durKurigalzuPlace,
@@ -2266,6 +2280,7 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'tukulti_babylon_place', eventId: 'tukulti_babylon_1225', at: 0 },
   { lineId: 'rim_sin_isin_place', eventId: 'rim_sin_isin', at: 0 },
   { lineId: 'seti_kadesh_place', eventId: 'seti_kadesh', at: 0 },
+  { lineId: 'senusret_semna_place', eventId: 'senusret_semna', at: 0 },
   { lineId: 'ashur_uballit_babylon_place', eventId: 'ashur_uballit_babylon', at: 0 },
   { lineId: 'uluburun_1320_place', eventId: 'uluburun_1320', at: 0 },
   { lineId: 'dur_kurigalzu_place', eventId: 'dur_kurigalzu', at: 0 },
