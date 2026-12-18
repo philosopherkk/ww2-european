@@ -7,6 +7,7 @@ const williamOfNormandy: EraFigure = {
   country: 'Normandy',
   allegiance: 'Normandy',
   note: 'One account calls him William the Conqueror.',
+  story: 'Normandy’s duke beat the English host on that October field. Harold’s soldiers lost the day at Hastings.',
   bio: {
     primary:
       'On 14 October 1066 William, Duke of Normandy, defeated King Harold’s army at Hastings.',
@@ -29,6 +30,7 @@ const haroldOfEngland: EraFigure = {
   country: 'England',
   allegiance: 'England',
   note: 'The accounts do not spell his family name the same way.',
+  story: 'England’s king fell at Hastings on 14 October 1066. Normandy’s duke had beaten his host.',
   bio: {
     primary:
       'King Harold was killed at Hastings on 14 October 1066, when William, Duke of Normandy, defeated his army.',
@@ -49,6 +51,7 @@ const henryV: EraFigure = {
   role: 'ruler',
   country: 'England',
   allegiance: 'England',
+  story: 'England’s king beat the French host at Agincourt. The day in the Hundred Years War was 25 October 1415.',
   bio: {
     primary:
       'On 25 October 1415 King Henry V’s English army defeated the French king’s army at Agincourt.',
@@ -88,6 +91,7 @@ const elizabethI: EraFigure = {
   role: 'ruler',
   country: 'England',
   allegiance: 'England',
+  story: 'Spain’s monarch launched ships to unseat her. She kept the crown.',
   bio: {
     primary:
       'In 1588 Philip II sent a fleet to overthrow Queen Elizabeth I of England.',
@@ -108,6 +112,7 @@ const hernanCortes: EraFigure = {
   role: 'commander',
   country: 'Spain',
   allegiance: 'Spain',
+  story: 'His company seized the realm’s heart on the thirteenth.',
   bio: {
     primary:
       'On 13 August 1521 Hernán Cortés’s Spanish force captured Tenochtitlán, the capital of the Aztec empire.',
@@ -128,6 +133,7 @@ const franciscoPizarro: EraFigure = {
   role: 'commander',
   country: 'Spain',
   allegiance: 'Spain',
+  story: 'His company made the realm’s ruler their prisoner on that autumn day.',
   bio: {
     primary:
       'On 16 November 1532 Francisco Pizarro’s men captured the Inca emperor Atahualpa at Cajamarca.',
@@ -251,6 +257,7 @@ const robertELee: EraFigure = {
   country: 'Confederacy',
   allegiance: 'Confederacy',
   note: 'One account calls Gettysburg the turning point of the Civil War. Another says the war did not end there. A loss of over 5,000 in a single hour is printed in only one account.',
+  story: 'The Confederate commander fought at Gettysburg across three July days. His attack failed, and the Union won in 1863.',
   bio: {
     primary:
       'Robert E. Lee’s Confederate army fought at Gettysburg from 1 to 3 July 1863, and the Union won.',
@@ -292,6 +299,7 @@ const arminius: EraFigure = {
   country: 'Germanic tribes',
   allegiance: 'Germanic tribes',
   note: 'One account calls him a Cheruscian noble. Another calls him a Germanic chieftain who had served with the Roman auxilia. The days 8 to 11 September are printed in only one account.',
+  story: 'He ambushed the imperial column among the trees. Varus took his own life after the collapse.',
   bio: {
     primary:
       'In September of the year 9, Arminius led Germanic tribes who defeated the Roman army of Varus in the Teutoburg Forest.',
@@ -378,6 +386,7 @@ const charlesMartel: EraFigure = {
   country: 'Franks',
   allegiance: 'Franks',
   note: 'One account prints the day as 10 October 732. The other gives October 732 and does not print a day.',
+  story: 'A Frankish host under his lead beat the Umayyad force. The fight fell between Tours and Poitiers in October 732.',
   bio: {
     primary:
       'In October 732 Charles Martel led a Frankish army that defeated Abd al-Rahman’s Umayyad force between Tours and Poitiers.',
@@ -471,6 +480,7 @@ const robertTheBruce: EraFigure = {
   country: 'Scotland',
   allegiance: 'Scotland',
   note: 'One account also calls him Robert de Bruce. The other also calls him King Robert I.',
+  story: 'Scotland’s king led the host that beat the English. Bannockburn was won on 23 and 24 June 1314.',
   bio: {
     primary:
       'On 23 and 24 June 1314 Robert the Bruce, King of Scots, led the army that defeated the English at Bannockburn.',
@@ -495,6 +505,7 @@ const edwardIII: EraFigure = {
   country: 'England',
   allegiance: 'England',
   note: 'One account spells the battlefield Creçy. The others spell it Crécy.',
+  story: 'He led an island host into France. That August field broke the enemy.',
   bio: {
     primary:
       'On 26 August 1346 King Edward III’s English army defeated the French at Crécy in the Hundred Years War.',
@@ -517,6 +528,7 @@ const henryTudor: EraFigure = {
   country: 'England',
   allegiance: 'England',
   note: 'One account also calls him Earl of Richmond.',
+  story: 'His soldiers won the roses clash. A new dynasty began when the rival monarch fell.',
   bio: {
     primary:
       'On 22 August 1485 Henry Tudor defeated King Richard III at Bosworth Field in the Wars of the Roses, and Richard died.',
@@ -538,6 +550,7 @@ const richardIII: EraFigure = {
   country: 'England',
   allegiance: 'England',
   note: 'One account calls him the last English monarch to fall in battle.',
+  story: 'He lost the roses clash and perished on that summer field. The rival house then took the crown.',
   bio: {
     primary:
       'On 22 August 1485 King Richard III was defeated by Henry Tudor at Bosworth Field in the Wars of the Roses, and he died.',
@@ -567,6 +580,7 @@ const dukeOfMarlborough: EraFigure = {
   country: 'England',
   allegiance: 'England',
   note: 'One account calls him captain-general of the English and Dutch forces, and gives his name as John Churchill. The day is printed as 13 August 1704 and as 2 August 1704. One page prints both and marks 2 August as old style.',
+  story: 'He led the allies who beat the French at Blenheim. The Spanish succession fight fell in August 1704.',
   bio: {
     primary:
       'In August 1704 the Duke of Marlborough led the allied army that defeated the French force at Blenheim in the War of the Spanish Succession.',
@@ -589,6 +603,7 @@ const louisXIV: EraFigure = {
   country: 'France',
   allegiance: 'France',
   note: 'The day of the defeat is printed as 13 August 1704 and as 2 August 1704. He is not named as the commander on the field.',
+  story: 'His soldiers were broken in high summer during the succession struggle.',
   bio: {
     primary:
       'Louis XIV was King of France. In August 1704 the French force at Blenheim was defeated in the War of the Spanish Succession.',
@@ -676,6 +691,7 @@ const charlesI: EraFigure = {
   country: 'England',
   allegiance: 'Royalists',
   note: 'Both accounts also say his royalist army was destroyed.',
+  story: 'That midsummer clash in the civil war destroyed his cause. Parliament’s reorganised host carried the field.',
   bio: {
     primary:
       'On 14 June 1645 King Charles I’s royalist army was defeated by Sir Thomas Fairfax’s New Model Army at Naseby in Northamptonshire.',

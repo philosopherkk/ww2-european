@@ -277,6 +277,7 @@ export const hannibal: EraFigure = {
   country: 'Carthage',
   allegiance: 'Carthage',
   note: 'One account names the Roman consuls at Cannae and gives a Roman strength near 86,000. The other says Hannibal was thirty when he entered Capua after the victory, and it gives different strengths. The life uses the shared victory only.',
+  story: 'Carthage’s commander wrecked a Roman host at Cannae. The slaughter came on 2 August 216 BCE.',
   bio: {
     primary: 'Hannibal was the Carthaginian commander who, on 2 August 216 BCE, destroyed a Roman army at Cannae in Italy.',
     secondary: 'Hannibal commanded Carthage’s army in Italy during the Second Punic War. On 2 August 216 BCE he fought at Cannae, on the east coast, and destroyed the Roman army the consuls had brought against him. One account names those consuls and calls the village Apulian. The other leaves them unnamed, sets the fight on the second of August, and later says he entered Capua. The life they share is the commander who won at Cannae in 216 BCE.',
@@ -439,6 +440,7 @@ export const juliusCaesar: EraFigure = {
   country: 'Roman Republic',
   allegiance: 'Roman Republic',
   note: 'One account follows Pompey to Egypt after Pharsalus. The other has Caesar survey the dead and call the day the end of the republic. Both say he defeated Pompey at Pharsalus on 9 August 48 BCE.',
+  story: 'His veterans beat the senatorial host in the civil war. The Greek field of Pharsalus was won on 9 August 48 BCE.',
   bio: {
     primary: 'Julius Caesar defeated Pompey at Pharsalus in Greece on 9 August 48 BCE, in the Roman civil war.',
     secondary: 'Julius Caesar commanded the army that fought Pompey at Pharsalus on 9 August 48 BCE. He won. The battle was the decisive action of their civil war in Greece. One account says his veterans beat a larger senatorial host and that Pompey fled. The other says Caesar’s experienced men overcame Pompey’s greater numbers. The life they share is the commander who won at Pharsalus on that day.',
@@ -457,6 +459,7 @@ export const pompey: EraFigure = {
   country: 'Roman Republic',
   allegiance: 'Roman Republic',
   note: 'One account calls him Pompey and follows him to his death in Egypt. The other calls him Pompey the Great and does not tell that death. Both say Caesar defeated him at Pharsalus on 9 August 48 BCE.',
+  story: 'The Senate’s general lost to Caesar in Greece. Pharsalus on 9 August 48 BCE ended his field command.',
   bio: {
     primary: 'Pompey commanded the senatorial army that Julius Caesar defeated at Pharsalus in Greece on 9 August 48 BCE.',
     secondary: 'Pompey led the army of the Roman Senate against Julius Caesar. On 9 August 48 BCE they fought at Pharsalus, and Caesar won. One account says Pompey had more men and many senators with him, then left the camp. The other calls him Pompey the Great and says his larger army was beaten by Caesar’s veterans. The life they share is the commander who lost at Pharsalus.',
@@ -475,6 +478,7 @@ export const octavian: EraFigure = {
   country: 'Roman Republic',
   allegiance: 'Roman Republic',
   note: 'One account follows the victory to the title Augustus in 27 BCE and to deaths at Alexandria in 30 BCE. The other says that after Actium he could begin to rule alone. Both say he defeated Mark Antony at Actium on 2 September 31 BCE.',
+  story: 'He won the sea fight at Actium on 2 September 31 BCE. Agrippa’s ships helped him beat Antony and Cleopatra.',
   bio: {
     primary: 'Octavian defeated Mark Antony and Cleopatra in the naval battle at Actium on 2 September 31 BCE, with Agrippa commanding ships for him.',
     secondary: 'Octavian fought Mark Antony at Actium on 2 September 31 BCE and won the naval battle. Agrippa led ships on his side. Cleopatra’s fleet was with Antony. One account sets the fight in the Ionian Sea off the Greek promontory. The other says the afternoon action let Antony break out, yet cost him the army and the war. The life they share is the commander who won at Actium.',
@@ -493,6 +497,7 @@ export const markAntony: EraFigure = {
   country: 'Roman Republic',
   allegiance: 'Roman Republic',
   note: 'One account dates his death, with Cleopatra’s, to the fall of Alexandria in 30 BCE. The other says that at Actium he escaped the gulf but lost the army and the war. Both say Octavian defeated him on 2 September 31 BCE.',
+  story: 'He lost the sea action. A captain named Agrippa stood with the winners.',
   bio: {
     primary: 'Mark Antony, with Cleopatra’s fleet, was defeated by Octavian at the naval battle of Actium on 2 September 31 BCE.',
     secondary: 'Mark Antony brought a fleet to Actium, with Cleopatra, and fought Octavian on 2 September 31 BCE. He lost the naval battle. Agrippa was among the commanders on the winning side. One account has Antony and Cleopatra sail clear while the rest of the fleet was beaten. The other follows them only as far as the defeat that decided the rivalry. The life they share is the commander who lost at Actium.',
@@ -529,6 +534,7 @@ export const cleopatraVii: EraFigure = {
   country: 'Ptolemaic Egypt',
   allegiance: 'Ptolemaic Egypt',
   note: 'One account dates her death to 30 BCE at Alexandria. The other says her ships, carrying the treasury, passed through the line at Actium and sailed south with Antony. Both place her fleet with Antony on 2 September 31 BCE, on the side Octavian defeated.',
+  story: 'Her squadron joined that Roman alliance. The naval action went against their side.',
   bio: {
     primary: 'Cleopatra VII, queen of Ptolemaic Egypt, brought her fleet to Actium with Mark Antony and was defeated there on 2 September 31 BCE.',
     secondary: 'Cleopatra was queen of Ptolemaic Egypt and allied with Mark Antony. On 2 September 31 BCE her ships were in the naval battle at Actium, and Octavian’s fleet defeated that side. One account calls the fight a battle of their combined fleets. The other says her squadron carried the treasury through a gap and sailed south with Antony. The life they share is the queen whose fleet lost at Actium.',

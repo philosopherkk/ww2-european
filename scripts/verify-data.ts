@@ -171,6 +171,34 @@ export function wordCount(text: string): number {
   return text.split(/\s+/).filter(Boolean).length;
 }
 
+const STORY_STOP = new Set([
+  'a', 'an', 'and', 'are', 'as', 'at', 'be', 'been', 'being', 'but', 'by',
+  'for', 'from', 'had', 'has', 'have', 'he', 'her', 'him', 'his', 'in',
+  'into', 'is', 'it', 'its', 'not', 'of', 'on', 'or', 'over', 'she', 'so',
+  'that', 'the', 'their', 'them', 'then', 'there', 'these', 'they', 'this',
+  'those', 'to', 'under', 'was', 'were', 'which', 'who', 'with', 'would',
+]);
+
+/** Content-word overlap used for story/primary separation. Same tokens as era_gate.py. */
+export function jaccard(a: string, b: string): number {
+  const left = contentTokens(a);
+  const right = contentTokens(b);
+  if (left.size === 0 || right.size === 0) return 0;
+  let shared = 0;
+  for (const tok of left) if (right.has(tok)) shared += 1;
+  return shared / (left.size + right.size - shared);
+}
+
+function contentTokens(text: string): Set<string> {
+  const found = text.match(/[A-Za-z0-9']+/g) ?? [];
+  const out = new Set<string>();
+  for (const tok of found) {
+    const folded = tok.toLowerCase().replace(/\u2019/g, "'");
+    if (!STORY_STOP.has(folded)) out.add(folded);
+  }
+  return out;
+}
+
 export function pageHost(url: string): string {
   let parsed: URL;
   try {
@@ -555,7 +583,15 @@ function main(): void {
         for (const tier of ['primary', 'secondary', 'university'] as const) {
           readerJargon(failures, `${figure.id}:bio.${tier}`, figure.bio[tier] ?? '', new Set());
         }
-        if (figure.story) readerJargon(failures, `${figure.id}:story`, figure.story, new Set());
+        if (figure.story) {
+          readerJargon(failures, `${figure.id}:story`, figure.story, new Set());
+          if (/['"]/.test(figure.story)) failures.push(`${figure.id} story uses straight quotes`);
+          checkSlot(failures, `${figure.id} story`, figure.story, 'story', false);
+          const overlap = jaccard(figure.story, figure.bio.primary);
+          if (overlap >= 0.45) {
+            failures.push(`${figure.id} story/primary Jaccard is ${overlap.toFixed(2)}; ceiling is under 0.45`);
+          }
+        }
         for (const source of figure.sources) checkUrl(failures, `${figure.id} source`, source.url);
       }
       for (const link of episode.links) {

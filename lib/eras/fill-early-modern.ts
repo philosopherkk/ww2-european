@@ -3437,6 +3437,7 @@ export const gustavusAdolphus: EraFigure = {
   country: 'Sweden',
   allegiance: 'Sweden',
   note: 'One account styles him Gustavus II Adolphus and prints 6 November 1632 beside 16 November, marking the earlier numeral old style. The other prints 16 November and calls the day a narrow Swedish victory. Both say he was killed at Lützen while leading the Swedish army against Wallenstein.',
+  story: 'The Swedish monarch died on that battlefield while heading his soldiers.',
   bio: {
     primary: 'Gustavus Adolphus, king of Sweden, was killed on 16 November 1632 leading his army against Wallenstein at Lützen.',
     secondary: 'Gustavus Adolphus was the Swedish king in the Thirty Years’ War who brought his army to Lützen to fight Albrecht von Wallenstein. On 16 November 1632 he was killed there. One account calls the action a narrow victory for his army even so, and has Wallenstein withdraw in good order after abandoning guns and stores. The other says that once the king had fallen, the imperial artillery was taken and Wallenstein retreated in good order. His life here is that command, that field, and that death.',
@@ -4105,6 +4106,7 @@ export const frederickIiPrussia: EraFigure = {
   country: 'Prussia',
   allegiance: 'Prussia',
   note: 'The day he left Leipzig is 30 October on the Wikipedia page and the concentration at Leipzig is dated 28 October on the British Battles page. Both place him at Leipzig before the victory at Rossbach on 5 November 1757, and both send him on to Leuthen in December.',
+  story: 'Prussia’s king beat Soubise at Rossbach. The Seven Years War field fell on 5 November 1757.',
   bio: {
     primary: 'Frederick the Great, king of Prussia, defeated Prince Soubise at Rossbach on 5 November 1757.',
     secondary: 'Frederick II of Prussia commanded the Prussian army in the Seven Years War. Late in October 1757 he gathered that army at Leipzig and led it to Rossbach in Saxony. On 5 November he defeated Prince Soubise and the imperial troops with the French. He then marched into Silesia and in December beat the Austrians at Leuthen. His life here is that autumn command.',

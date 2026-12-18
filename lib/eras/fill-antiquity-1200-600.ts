@@ -272,6 +272,7 @@ export const ashurbanipal: EraFigure = {
   country: 'Assyria',
   allegiance: 'Assyria',
   note: 'Both accounts name him as the Assyrian king whose forces sacked Thebes in 663 BCE. A reign of 668–627 BCE is printed in only one life, so it is not given here.',
+  story: 'His soldiers looted Thebes, Egypt’s royal seat, during 663.',
   bio: {
     primary: 'Ashurbanipal was king of Assyria. In 663 BCE his army sacked Thebes, a royal city of Egypt, and plundered it.',
     secondary: 'Ashurbanipal ruled Assyria and sent the army that sacked Thebes in 663 BCE. One account sets the sack in his war with the Kushite king Tantamani. The other writes that opponent as Tanutamon and places the sack in an intervention of 664–663 that also took Memphis. The year both print is 663. The life they share is the king who sacked Thebes.',
@@ -457,6 +458,7 @@ export const nebuchadnezzarIi: EraFigure = {
   country: 'Babylonia',
   allegiance: 'Babylonia',
   note: 'One account writes Nebuchadnezzar II. Another writes Nebuchadrezzar and calls him crown prince at Carchemish. Both date his defeat of the Egyptian army there to 605 BCE, and both date his accession to 605 BCE, after his father died. The day of that death is printed in only one account.',
+  story: 'He crushed Necho’s soldiers beside the river city. Accession followed his father’s death that same season.',
   bio: {
     primary: 'Nebuchadnezzar commanded the Babylonian army that defeated Egypt at Carchemish in 605 BCE. He became king of Babylon in that same year.',
     secondary: 'Nebuchadnezzar led Babylon’s army at Carchemish in 605 BCE and defeated the Egyptians under Necho II. One account says he did so while his father, Nabopolassar, was still king. The other calls him the crown prince and writes Nebuchadrezzar. Both say he became king in 605 after his father’s death. The day of that death is not in both, so it is omitted. The life they share is the victory and the accession in 605.',

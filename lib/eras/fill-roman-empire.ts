@@ -144,6 +144,7 @@ export const boudica: EraFigure = {
   country: "Iceni",
   allegiance: "Britain",
   note: "One account calls her Boudica and dates the revolt c. AD 60\u201361. A life spells Boudicca and sets her death after Watling Street. Both say Paulinus defeated her final army.",
+  story: 'East Anglia’s ruler burned Roman towns. She then lost the last engagement on the highway.',
   bio: {
     primary: "In 60 or 61 Boudicca led the Iceni and allies against Rome until Paulinus defeated her at Watling Street.",
     secondary: "Boudicca ruled the Iceni in East Anglia and raised a revolt against Roman rule in 60 or 61. Both accounts describe burning Roman towns. A life says Paulinus met her on Watling Street and regained the province. A battle narrative says he decisively defeated her allies there. She died after the loss in a life that allows poison or shock. The life they share is queen of the Iceni, revolt, and defeat at Watling Street.",
@@ -997,6 +998,7 @@ export const gaiseric: EraFigure = {
   country: 'Vandals',
   allegiance: 'Vandals',
   note: 'The day span 2 to 16 June, and the claim that the loot took two weeks, are on the battle page. Britannica and the life of Gaiseric give June 455 for the capture and plundering, the reign 428 to 477, the death at Carthage, and the defeats of Majorian in 460 and Basiliscus in 468.',
+  story: 'He seized the African city and beat Majorian and Basiliscus. His son Huneric succeeded him.',
   bio: {
     primary: 'Gaiseric, king of the Vandals and the Alans from 428 to 477, took Roman Africa, plundered Rome in June 455, and died at Carthage.',
     secondary: 'Gaiseric ruled the Vandals and the Alans from 428 until his death in 477. He conquered a large part of Roman Africa, captured Carthage, and in June 455 carried out the plunder of Rome. He then defeated Majorian in 460 and Basiliscus in 468. His son Huneric succeeded him.',
@@ -1173,6 +1175,7 @@ export const hadrian: EraFigure = {
   country: 'Roman Empire',
   allegiance: 'Roman Empire',
   note: 'Wikipedia dates the plan for Aelia Capitolina to about 130 and treats a ban on circumcision as disputed. Britannica places the colony on the site of Jerusalem among the causes of the outbreak in 132 and states the ban as fact. The colony and the revolt are the shared core. Aelia and the year 130 stay here.',
+  story: 'A planned Roman town where the old city stood fed the rising. The rebel chief died at Bethar.',
   bio: {
     primary: 'Hadrian was the Roman emperor who meant to found a colony on the site of Jerusalem. The revolt of Bar Kokhba in Judaea began under him in 132 and was crushed in 135.',
     secondary: 'Hadrian ruled as Roman emperor when Judaea rose in 132. He intended a Roman colony where Jerusalem stood, and that plan fed the revolt Bar Kokhba led. By 135 the rising had been crushed, Jerusalem had fallen, and the rebel leader was dead at Bethar.',

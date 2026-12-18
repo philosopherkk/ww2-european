@@ -50,6 +50,7 @@ export const horatioNelson: EraFigure = {
   role: 'admiral',
   country: 'Britain',
   allegiance: 'Britain',
+  story: 'Britain’s admiral fought off Cape Trafalgar on 21 October 1805. He was mortally wounded in the victory.',
   bio: {
     primary:
       'Horatio Nelson commanded the British fleet at Trafalgar on 21 October 1805, and he was mortally wounded in that battle.',

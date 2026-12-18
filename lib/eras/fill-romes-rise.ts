@@ -184,6 +184,7 @@ export const scipioAfricanus: EraFigure = {
   country: 'Roman Republic',
   allegiance: 'Roman Republic',
   note: 'One account names him Scipio Africanus at the battle in Tunisia in 202 BCE. The other says the armies of Scipio and Hannibal clashed at Zama on 19 October 202. The October day is absent from the battle narrative.',
+  story: 'Rome’s commander beat Hannibal at Zama in 202 BCE. That African victory closed the Second Punic War.',
   bio: {
     primary: 'Scipio Africanus commanded the Roman army that defeated Hannibal at Zama in 202 BCE, ending the Second Punic War in Africa.',
     secondary:

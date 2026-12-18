@@ -236,6 +236,7 @@ export const naramSin: EraFigure = {
   country: 'Akkad',
   allegiance: 'Akkad',
   note: 'The stele account and the biographical notice share about 2254–2218. The king’s life also prints about 2255–2218 and 2253–2198. The museum notice says the king list’s length is not confirmed by a contemporary document.',
+  story: 'Akkad’s ruler crushed the Zagros highlanders. A carved stone shows him above the fallen.',
   bio: {
     primary: 'Naram-Sin was king of Akkad. He defeated the Lullubi of the Zagros, and the victory was carved on his stele.',
     secondary: 'Naram-Sin ruled Akkad and led the army that beat the Lullubi, a mountain people of the Zagros. The victory was cut on a stele that shows him climbing above fallen enemies. One account dates the reign about 2254 to 2218 and calls the stone the memorial of their subjection. Another dates the carving to the same years. The life they share is the king and that carved victory.',
@@ -380,6 +381,7 @@ export const sargon: EraFigure = {
   country: 'Akkad',
   allegiance: 'Akkad',
   note: 'One account opens his reign about 2334 BCE. The other calls him one of the earliest of the world’s great empire builders.',
+  story: 'Akkad’s founder beat Uruk’s king and seized him.',
   bio: {
     primary: 'Sargon founded the Akkadian Empire. He defeated Lugalzagesi, king of Uruk, and captured him in battle.',
     secondary: 'Sargon was ruler of Akkad who built the region’s first Semitic dynasty. He conquered southern Mesopotamia and defeated Lugalzagesi, king of Uruk, who had united Sumer. One account says he captured Lugal-zage-si in battle. The other says Lugalzagesi lost his empire to Sargon’s ascendant dynasty. The life they share is the founder of Akkad and the victor over Lugalzagesi.',

@@ -187,6 +187,7 @@ export const hammurabi: EraFigure = {
   country: 'Babylon',
   allegiance: 'Babylon',
   note: 'One account dates the siege of Larsa to 1763 BC and the capture and destruction of Mari to the span from 1761 BC to 1759 BC. Another dates the war on Larsa to 1763 BCE and the strike on Mari to 1761 BCE, with a demolition list running from about 1760 to about 1757 BCE. His reign is given as about 1792 to 1750 BCE.',
+  story: 'Babylon’s ruler took Larsa in 1763 BCE. He ruined Mari in 1761 BCE.',
   bio: {
     primary: 'Hammurabi, king of Babylon, besieged Larsa in 1763 BCE and captured and destroyed Mari in 1761 BCE.',
     secondary: 'Hammurabi was king of Babylon. In 1763 BCE he besieged Larsa, Rim-Sin’s last stronghold, and took the kingdom. In 1761 BCE he captured Mari in Syria and destroyed it, though the accounts do not close that destruction in the same later year. His reign is given from about 1792 to 1750 BCE. The life they share is that king, the siege of Larsa, and the ruin of Mari.',
@@ -260,6 +261,7 @@ export const ramessesIi: EraFigure = {
   country: 'Egypt',
   allegiance: 'Egypt',
   note: 'Both accounts name him and date the battle at Kadesh to 1274 BCE. One calls the outcome a stalemate and gives the month as May. The other calls it a draw and records his claim of victory.',
+  story: 'Egypt’s pharaoh clashed with the Hittite ruler at Kadesh. The 1274 BCE fight had no clear winner.',
   bio: {
     primary: 'Ramesses II, king of Egypt, fought the Hittite king Muwatalli II at Kadesh in Syria in 1274 BCE. Neither is given a clear victory.',
     secondary: 'Ramesses II led Egypt against Muwatalli II at Kadesh, a city in Syria on the Orontes, in 1274 BCE. One account calls the outcome a stalemate after he drove the Hittite force off the field. The other says he claimed a great victory, that Muwatalli claimed one too, and that the battle is considered a draw. The life they share is the king who fought at Kadesh in that year without a clear win.',
@@ -1334,6 +1336,7 @@ export const akhenaten: EraFigure = {
   country: 'Egypt',
   allegiance: 'Egypt',
   note: 'Both accounts print a reign of 1353 to 1336 BCE. The longer one also prints 1351 to 1334 BCE as an alternate scheme, so that pair is not used. The longer account says he changed his name to Akhenaten in the fifth year. The shorter one says the reign as Amenhotep IV lasted five years and that in the fifth year he underwent a religious transformation toward the Aten, and it separately says he changed his name to Akhenaten when he moved his seat. Neither page prints one shared calendar year for the day the capital moved, so 1353 to 1336 BCE is the reign, not a foundation date. The shorter account alone calls the new cult the first monotheistic state religion and names a lesser wife Kiya as the mother of Tutankhamun. Thebes is named by both as the capital he left, but it is not given a second point: the settlement returned for that name is New Thebes, a different town, and the ancient necropolis is not a town row.',
+  story: 'Amenhotep IV moved the royal seat. Devotion turned from Amun toward the Aten.',
   bio: {
     primary: 'Akhenaten was king of Egypt from 1353 to 1336 BCE. He left Thebes, founded Akhetaten, later called Amarna, and ruled from that new capital under his changed name.',
     secondary: 'Akhenaten, earlier Amenhotep IV, ruled Egypt in the eighteenth dynasty during the reign dated 1353 to 1336 BCE. He moved the royal capital from Thebes to Akhetaten, the city he founded, which came to be known as Amarna and also as Tell el-Amarna. He changed his name to Akhenaten as his devotion turned from Amun toward the Aten. The life they share is that king, the new capital, and the name he took.',
@@ -1983,6 +1986,7 @@ export const tutankhamun: EraFigure = {
   country: 'Egypt',
   allegiance: 'Egypt',
   note: 'Wikipedia dates the reign around 1332 to 1323 BC and says the court moved from Amarna to Memphis almost at once, while another sentence on that page returns the capital to Thebes. Britannica dates it about 1333 to 1324 BCE and says that by the third year he had abandoned Akhetaton, which it calls Tell el-Amarna, for Memphis. World History Encyclopedia dates it about 1336 to 1327 BCE, equates Akhetaten with Amarna, and seats him at Thebes and Memphis together. The age at accession, nine on the Britannica page, stays here.',
+  story: 'Egypt’s king left Amarna and settled at Memphis. He repaired older temples in Amun’s honour.',
   bio: {
     primary: 'Tutankhamun, earlier Tutankhaten, was a king of Egypt. He left Amarna for Memphis, restored the older temples, and ruled under a name that honoured Amun.',
     secondary: 'Tutankhamun came to the Egyptian throne still called Tutankhaten, after the years Akhenaten had spent at Amarna. He moved the residence to Memphis and took the name Tutankhamun. The temples of the older gods were repaired in his reign, and Amun was restored among them. That change of city, that change of name, and that repair of worship are the life they share.',

@@ -210,6 +210,7 @@ export const ottoI: EraFigure = {
   country: 'Germany',
   allegiance: 'Germany',
   note: 'Both accounts call him Otto the Great as well as Otto I. One dates Lechfeld to 10 August 955. The other dates it 10–12 August 955. Both place the imperial crowning in 962 after the battle.',
+  story: 'The German king beat the Magyars on the Lechfeld in August 955. He received the imperial crown in 962.',
   bio: {
     primary:
       'King Otto I, also called Otto the Great, defeated the Magyars on the Lechfeld in August 955 and was crowned Holy Roman emperor in 962.',
@@ -372,6 +373,7 @@ export const khalidIbnAlWalid: EraFigure = {
   country: 'Arabs',
   allegiance: 'Arabs',
   note: 'Both accounts name him as the Arab commander at the Yarmouk in August 636 and say the fight lasted six days. Both place Heraclius at Antioch. One calls the defeated army Roman and the other Byzantine.',
+  story: 'The Arab commander beat Heraclius’s larger host at the Yarmouk. The struggle lasted six days in August 636.',
   bio: {
     primary:
       'Khalid ibn al-Walid led the Arab army that defeated Emperor Heraclius’s larger Byzantine force at the Yarmouk River in August 636, after six days of fighting.',
@@ -435,6 +437,7 @@ export const heraclius: EraFigure = {
   country: 'Byzantine Empire',
   allegiance: 'Byzantine Empire',
   note: 'Both accounts place him at Antioch during the Yarmouk, not in the ranks, and both date the battle to August 636 with six days of fighting. One calls the defeated army Roman and the other Byzantine. One says he was unable to fight and names Theodore and Vahan. The other says he supervised the expedition from Antioch.',
+  story: 'He remained off the field in the Syrian city. Imperial Syria was lost when the river struggle ended.',
   bio: {
     primary:
       'Emperor Heraclius stayed at Antioch while Khalid ibn al-Walid’s Arabs defeated his army at the Yarmouk in August 636, after six days of fighting.',
@@ -673,6 +676,7 @@ export const tariqIbnZiyad: EraFigure = {
   country: 'Berbers',
   allegiance: 'Berbers',
   note: 'Both accounts say he defeated Roderic, also spelled Roderick, and the Visigoths at Guadalete in Spain in July 711. One calls him a Berber general and gives 19 July. The other says his force was mainly Berber, with some Arabs, and that Roderic was killed.',
+  story: 'His Berber force beat Roderic and the Visigoths in Spain. Guadalete fell to him in July 711.',
   bio: {
     primary:
       'Tariq ibn Ziyad led the Berber force that defeated Roderic, also written Roderick, and the Visigoths at Guadalete in Spain in July 711.',
@@ -2320,6 +2324,7 @@ export const muhammad: EraFigure = {
   country: 'Medina',
   allegiance: 'Muslims',
   note: 'One page dates 23 March 625 and says he was taken aside after an injury. The other dates January 625 and says he suffered multiple wounds. Both have him lead the Muslims at Uhud and survive Khalid’s counterattack.',
+  story: 'He chose open ground rather than the town walls. A Meccan counter-stroke left him hurt, yet alive.',
   bio: {
     primary: 'Muhammad led the Muslims who fought at Uhud, near Medina, in 625. Khalid’s counterattack defeated them. Muhammad was wounded and survived the loss.',
     secondary: 'Muhammad is the leader both accounts send out from Medina to Uhud in 625, at the head of the Muslim force, against a Meccan army. He chose the open fight rather than the walls of the town. Khalid ibn al-Walid counterattacked for Mecca and beat that force. Muhammad was wounded in the combat and lived. One page dates January. The other dates March. The life they share is his command at Uhud, the defeat, and his survival.',
@@ -2636,6 +2641,7 @@ export const belisarius: EraFigure = {
   country: 'Byzantine Empire',
   allegiance: 'Byzantine Empire',
   note: 'One page calls him about twenty-five and on his first senior campaign, and names a Persian general. The other appoints him to a command at about that age and calls the Dara success his first laurels, then a defeat at Sura the next year. The general’s name and the ditches stay out of the life.',
+  story: 'The young officer won on the Mesopotamian front. That opening triumph began his command.',
   bio: {
     primary: 'Belisarius was about twenty-five when he commanded at Dara in 530. He defeated the Sasanian army there, in the first great success of his career.',
     secondary: 'Belisarius is the general both accounts credit with the victory at Dara in 530. He was about twenty-five, on the Mesopotamian front against Sasanian Persia, and the Byzantine army defeated the Persian force. One page makes him a young officer whose colleagues were told to obey, and describes trenches before the walls. The other calls the success brilliant and the opening laurels of his command. The life they share is that first victory at Dara.',
@@ -3329,6 +3335,7 @@ export const rollo: EraFigure = {
   country: 'Normandy',
   allegiance: 'Franks',
   note: 'The treaty page gives a baptismal name Robert, after Robert, count of Paris, and calls Rollo the first duke. The raid narrative says he was born in Denmark or Norway, married Charles’s daughter, and fortified Rouen. The chronology gives the baptismal name Robert and the vassal bond, and it spells the king Charles III (the Simple). Birthplace, the marriage, and the ducal title stay out of the life. The baptismal name is kept.',
+  story: 'The raider pledged allegiance and received baptism. He held the duchy of the Northmen as Robert.',
   bio: {
     primary: 'Rollo was a Viking leader. In 911, at Saint-Clair-sur-Epte, he took land from King Charles III, called the Simple, land that became Normandy. He gave the king his loyalty and accepted Christianity.',
     secondary: 'Rollo is the Viking leader who, in 911, treated with Charles III, called the Simple, at Saint-Clair-sur-Epte. The king ceded him territory that came to be known as Normandy, the duchy of the Northmen. Rollo pledged allegiance, promised peace, and accepted Christianity, taking at baptism the name Robert. The life they share is that bargain: a raider become the king’s vassal, holding Normandy from 911.',
@@ -5139,6 +5146,7 @@ export const alMansur: EraFigure = {
   country: 'Abbasid Caliphate',
   allegiance: 'Abbasid Caliphate',
   note: 'One account dates the start of building to 2 August 762 and the finish to 766. The other dates the foundation to 762 and names him the second Abbasid caliph. The day, the later year, and that ordinal stay out of the life.',
+  story: 'The caliph raised a new capital in 762. Baghdad, also called the City of Peace, held his court.',
   bio: {
     primary: 'Al-Mansur, the Abbasid caliph, founded Baghdad in 762 and made the new city his capital.',
     secondary: 'Al-Mansur held the Abbasid caliphate when he decided the dynasty needed a capital of its own. In 762 he founded Baghdad, called also the City of Peace, and settled the court in the new city he had ordered built for his household.',
@@ -5485,6 +5493,7 @@ export const abdAlMalik: EraFigure = {
   country: 'Jerusalem',
   allegiance: 'Jerusalem',
   note: 'The building page calls him the man whose orders began the Dome during the Second Fitna in 691–692, and the builder named on the inscription. The chronology calls him Abd al-Malik ibn Marwan and says he built the Dome of the Rock in Jerusalem, completed in 691. The Fitna, the patronymic, and the inscription stay out of the life.',
+  story: 'This caliph receives credit for the shrine’s finish. The monument stood complete for him that year.',
   bio: {
     primary: 'Abd al-Malik is the patron for whom the Dome of the Rock in Jerusalem was completed in 691.',
     secondary: 'Abd al-Malik is remembered here for one building. In 691 the Dome of the Rock was completed in Jerusalem, and he is the man the reports join to that finish. The life is the patron and the shrine, not a reign told year by year. Jerusalem holds the monument. He holds the credit for its completion in that year.',

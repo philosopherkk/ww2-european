@@ -139,6 +139,7 @@ export const alpArslan: EraFigure = {
   country: "Seljuk Empire",
   allegiance: "Seljuk Empire",
   note: "One notice spells him Alp-Arslan. His life dates Manzikert to 26 August and says he sent Romanus home after a settlement. A battle notice gives 1071 without the day and says Romanus was taken prisoner. The life also places a later Rum sultanate in 1155.",
+  story: 'His men won beside Lake Van. The captive ruler was in their hands.',
   bio: {
     primary: "Alp Arslan, Seljuk sultan, defeated Emperor Romanus IV at Manzikert on 26 August 1071 and took him prisoner.",
     secondary: "He was the Seljuk sultan, written Alp-Arslan in one battle notice, who in 1071 met Romanus IV Diogenes at Manzikert near Lake Van. His men won, and the emperor became a captive. A life of him dates the day 26 August and says the success opened Anatolia to his Turks. The year-only notice still names him as leader of that victory and of the gains that followed in Asia Minor. The man the pages share is that sultan and that victor.",
@@ -171,6 +172,7 @@ export const saladin: EraFigure = {
   country: "Egypt",
   allegiance: "Ayyubid Sultanate",
   note: "Two lives give a birth in 1137 or 1138 and call him Kurdish. One of them names upper Iraq among his lands. Guy is written of Lusignan and de Lusignan. The day Jerusalem surrendered, 2 October 1187, is not in every life of him.",
+  story: 'The Ayyubid lord crushed the Latin host at the Horns. The city was regained afterwards.',
   bio: {
     primary: "Saladin, sultan of Egypt and Syria, defeated the Crusaders at Hattin on 4 July 1187, and Jerusalem fell to him that year.",
     secondary: "Western writers call him Saladin. He was the Muslim sultan of Egypt and Syria, and head of the Ayyubid dynasty there. On 4 July 1187 his army defeated the Crusaders at the Horns of Hattin. Guy of Lusignan, also written de Lusignan, was spared. Jerusalem was reconquered afterwards, and two accounts date the surrender 2 October 1187. The public life they share is that sultanate, that July victory, and the city regained before the year ended.",
@@ -203,6 +205,7 @@ export const kublaiKhan: EraFigure = {
   country: "Mongols",
   allegiance: "Mongols",
   note: "One account dates his pressure on the Southern Song from the 1260s and does not put him on a ship. Another calls 19 March 1279 the start of his rule over China proper, and says the last Song emperor, Zhao Bing, died in the sea.",
+  story: 'Mongol ships finished the Song conquest at Yamen. The fleet action fell on 19 March 1279.',
   bio: {
     primary: "Kublai Khan led the Mongol conquest that a fleet completed at Yamen on 19 March 1279, ending the Song dynasty in China.",
     secondary: "Kublai Khan was the Mongol leader who drove the war against the Southern Song. The decisive fleet action came at Yamen on 19 March 1279, when Mongol ships defeated Song ships and the conquest of China was completed. One account treats that day as the start of his rule over China proper. Another has him already threatening the Southern Song and lets this victory finish the work. He is not described on both pages as a captain aboard a ship. The life they share is his leadership of the conquest that Yamen ended.",
@@ -283,6 +286,7 @@ export const frederickBarbarossa: EraFigure = {
   country: "Holy Roman Empire",
   allegiance: "Holy Roman Empire",
   note: "One life dates the imperial title from 1152 and another from 1155, so neither year is used. Both place the defeat at Legnano on 29 May 1176, though a shorter notice gives only 1176 and calls the victors Milanese. That longer life says he was wounded and for a time believed dead. The Peace of Constance in 1183 is in both.",
+  story: 'The north-Italian communes broke him beside Milan. Late spring settled that Italian campaign.',
   bio: {
     primary: "Frederick Barbarossa, Holy Roman emperor, was defeated by the Lombard League at Legnano on 29 May 1176.",
     secondary: "Frederick I, also called Barbarossa, was the Holy Roman emperor who met the Lombard League in arms. On 29 May 1176 the league defeated him at Legnano, near Milan. One life of him gives the year 1176, calls the victors a Milanese force, and says the loss doomed his Italian prospects. He made peace with Pope Alexander III afterwards. In 1183 the Peace of Constance left the Lombard cities their own government while his overlordship remained in name. The man the pages share is that emperor, beaten at Legnano, and the ruler who accepted that settlement.",
@@ -436,6 +440,7 @@ export const baybars: EraFigure = {
   country: "Egypt",
   allegiance: "Mamluks",
   note: "One short life says he was a Turkish slave and that in 1260 he led the Mamluk victory at Ayn Jalut, then killed the sultan with a sword. A longer life spells the sultan Qutuz or Kutuz, puts the battle in September 1260 near Nazareth, and says Baybars killed him on the road back to Cairo. The battle narrative dates 3 September and says Baybars arranged the assassination. A claim that he personally killed the Mongol general is marked as legend. The short life alone says he died in Damascus by drinking poison in error.",
+  story: 'Once a slave, he shared the Palestinian triumph over the Mongols. Qutuz’s death then gave him the throne.',
   bio: {
     primary: "Baybars commanded Mamluk troops in the victory at Ain Jalut on 3 September 1260, and afterwards he became sultan of Egypt.",
     secondary: "Baybars was a Mamluk commander who had once been a slave. In 1260 he led troops against the Mongols at Ain Jalut, also spelled Ayn Jalut, in Palestine. The fight fell on 3 September, Sultan Qutuz shared the command, and the Mamluks won. Qutuz was then killed and Baybars took the sultanate of Egypt and Syria. One life has the killing done with a sword as Baybars reported to him. Another says Baybars arranged the assassination and seized the throne. The life they share is the commander at Ain Jalut who then ruled as sultan.",
@@ -521,6 +526,7 @@ export const philipIiAugustus: EraFigure = {
   country: "France",
   allegiance: "France",
   note: "One account styles him Philip II Augustus and dates Bouvines to 27 July 1214. The other styles him Philip Augustus and calls the allied army the larger.",
+  story: 'France’s king routed Otto IV’s coalition at Bouvines. The pitched fight fell on 27 July 1214.',
   bio: {
     primary: "Philip II Augustus, king of France, won at Bouvines on 27 July 1214, defeating the coalition led by the emperor Otto IV.",
     secondary: "Philip held the French crown when a league formed against him, joining the Holy Roman emperor with the English king. On 27 July 1214 the royal army routed that league at Bouvines. One narrative calls the success decisive and links it to greater standing for the monarchy in Europe. The other describes a larger allied host beaten in a rare pitched battle. The man both pages identify is the king whose soldiers carried that July field.",
@@ -866,6 +872,7 @@ export const richardI: EraFigure = {
   country: "England",
   allegiance: "England",
   note: "One notice dates the march out of Acre to 22 August 1191 and the distance to Jaffa as some 12 miles. A life of him calls him king of England and Richard the Lionheart, and puts the field 30 miles north of Jaffa. The longer battle article says the Hospitallers charged first. The short notice does not.",
+  story: 'On the coastal road from Acre his cavalry charge forced a withdrawal. The advance resumed after that September success.',
   bio: {
     primary: "Richard I led the crusader army that defeated Saladin on the plain north of Arsuf on 7 September 1191, and the march towards Jaffa went on.",
     secondary: "He commanded the armies of the Third Crusade on the coastal march from Acre towards Jaffa in August 1191. Saladin harried the column and could not break it, then stood to fight. On 7 September, on the plain north of Arsuf, the crusader cavalry charged and forced Saladin to withdraw. The march towards Jaffa resumed. The battle notice and a life of him agree on that September victory and on the advance that followed. The life they share is the commander whose charge won at Arsuf and whose march continued.",

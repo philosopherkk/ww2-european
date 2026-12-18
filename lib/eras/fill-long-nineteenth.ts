@@ -455,6 +455,7 @@ export const mikhailKutuzov: EraFigure = {
   country: "Russia",
   allegiance: "Russia",
   note: "One account also calls him Prince. Both call him General Mikhail Kutuzov, commander of the Russian army at Borodino on 7 September 1812. Both say the army left the field and that Napoleon then occupied Moscow.",
+  story: 'Russia’s general held Borodino on 7 September 1812. His army survived, then left the field.',
   bio: {
     primary: "General Mikhail Kutuzov commanded the Russian army at Borodino on 7 September 1812, and that army survived the battle.",
     secondary: "Napoleon’s invasion of Russia brought the Grande Armée to the village of Borodino. The Imperial Russian army waiting there was commanded by General Mikhail Kutuzov. On 7 September 1812 the two hosts fought. The French did not destroy Kutuzov’s army. The Russians left the field, and Napoleon afterwards occupied Moscow. Both accounts give him that command and that result. A princely title printed on one page is not used here.",
@@ -473,6 +474,7 @@ export const sittingBull: EraFigure = {
   country: "Sioux",
   allegiance: "Sioux",
   note: "One account prints years beside his name and says the warriors fought under his command. The other lists him among the commanders and says his visions inspired the war leaders. Both name him on the Native side at the Little Bighorn on 25 June 1876.",
+  story: 'Lakota and Cheyenne warriors broke the cavalry column beside the river. He stood on the Native side.',
   bio: {
     primary: "Sitting Bull was a Sioux leader at the Little Bighorn on 25 June 1876, when Custer’s party was overwhelmed.",
     secondary: "The fight by the Little Bighorn River on 25 June 1876 set the 7th Cavalry against Lakota Sioux and Cheyenne warriors. Sitting Bull is named in both accounts on the Native side. One says the warriors fought under his command and calls him a leader of the Sioux. The other lists him among the commanders and says his visions inspired the war leaders. Crazy Horse is named beside him. The death of Lieutenant Colonel George Armstrong Custer belongs to that day in both accounts. Years of birth printed next to Sitting Bull are not shared.",
@@ -2425,6 +2427,7 @@ export const helmuthVonMoltke: EraFigure = {
   country: 'Prussia',
   allegiance: 'Prussia',
   note: 'The Wikipedia page lists Helmuth von Moltke the Elder among Prussian commanders at Königgrätz. The New World Encyclopedia war article credits Prussian planning to Moltke without printing a lower command list for the day.',
+  story: 'He directed Prussian planning against Austria in 1866. Königgrätz, on 3 July, was the decisive field.',
   bio: {
     primary: 'Helmuth von Moltke directed Prussian strategy in the Austro-Prussian War and won the decisive battle at Königgrätz on 3 July 1866.',
     secondary: 'Helmuth von Moltke the Elder stood at the head of Prussian planning in 1866. The armies he helped to direct met Ludwig von Benedek’s Austrians at Königgrätz. On 3 July 1866 the Prussians won that decisive field. One account stresses meticulous preparation. The other titles the victory at Königgrätz within the wider German war. His life here is that command and that July success.',
@@ -3804,6 +3807,7 @@ export const andrewJackson: EraFigure = {
   country: 'United States',
   allegiance: 'United States',
   note: 'One page calls him Brevet Major General Andrew Jackson. The other calls him Maj. Gen. Andrew Jackson. The brevet is not in both, so the life uses Andrew Jackson.',
+  story: 'He directed the defenders southeast of the city. Enemy columns failed against them early that January.',
   bio: {
     primary: 'Andrew Jackson commanded the United States army that defeated Sir Edward Pakenham’s British troops at Chalmette on 8 January 1815.',
     secondary: 'Andrew Jackson directed the United States troops who stood at Chalmette, southeast of New Orleans. On 8 January 1815 those troops defeated the British army commanded by Sir Edward Pakenham. Both accounts give Jackson that command and that success. A journey from another Gulf port, printed on one page, is not part of the command recorded here.',
@@ -7062,6 +7066,7 @@ export const blucher: EraFigure = {
   country: 'Prussia',
   allegiance: 'Prussia',
   note: 'Wikipedia calls him Gebhard von Blücher and Gebhard Leberecht von Blücher, a Prussian field marshal, and places his Prusso-Russian force at Laon after Craonne. The 1911 article names Blücher with Russians and Prussians, and has his force at Laon, where Napoleon was defeated on 9 March 1814 after the fight at Craonne on 7 March. The personal names are not in both, so the life uses Blücher. Napoleon already has a life.',
+  story: 'He led Russians and Prussians at Laon after Craonne. On 9 March 1814 his men beat Napoleon’s attack.',
   bio: {
     primary: 'Blücher commanded the Russians and Prussians at Laon, where his army defeated Napoleon on 9 March 1814 after the fight at Craonne.',
     secondary: 'Blücher led the allied army of Russians and Prussians which Napoleon met in March 1814. An advance guard of that army was fought at Craonne on 7 March. Blücher then stood at Laon, and on 9 March his men defeated the French attack Napoleon brought on from Craonne. His part is that command, and the defence of Laon.',
@@ -8789,6 +8794,7 @@ export const giuseppeGaribaldi: EraFigure = {
   country: 'Italy',
   allegiance: 'Italy',
   note: 'Wikipedia calls him Giuseppe Garibaldi, the commander whose men landed at Marsala and fought at Calatafimi on 15 May 1860. The 1911 article is headed Garibaldi, Giuseppe, and says the Neapolitan troops were routed at Calatafimi on 15 May after he had landed at Marsala.',
+  story: 'He directed the island march. Posted troops were beaten on that road.',
   bio: {
     primary: 'Giuseppe Garibaldi commanded the men who landed at Marsala in May 1860 and routed the Neapolitan troops at Calatafimi on 15 May.',
     secondary: 'Giuseppe Garibaldi directed the men who came ashore at Marsala and fought at Calatafimi on 15 May 1860. His men routed the Neapolitan troops posted on that road in Sicily. The life attached to his name is that landing, that march, and that victory. No personal count of the fallen is stored. What remains is his conduct of the men who beat the Neapolitan force at Calatafimi.',

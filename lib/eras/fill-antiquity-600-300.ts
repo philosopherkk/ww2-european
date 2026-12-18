@@ -515,6 +515,7 @@ export const philipIiMacedon: EraFigure = {
   country: 'Macedon',
   allegiance: 'Macedon',
   note: 'The two accounts differ on the small facts. Wikipedia gives his birth as either 383 or 382 BCE and his death in October 336 BCE at Aigai, and it says he held the crown as regent for his infant nephew Amyntas IV before taking it. Britannica dates only the accession, to 359, on the death of Perdiccas meeting an Illyrian invasion, and it spells the royal capital Aegae. Wikipedia also says two half-brothers claiming the throne were inside Olynthus when it fell; Britannica does not mention them.',
+  story: 'After his brother’s death in an Illyrian fight, he took the crown. From 359 BCE he made Macedon’s army Greece’s strongest.',
   bio: {
     primary: 'Philip II was king of Macedon from 359 to 336 BCE. He took the throne after his brother Perdiccas III was killed fighting the Illyrians, and he made the Macedonian army the strongest in Greece.',
     secondary: 'Philip came to the throne of Macedon in 359 BCE after his brother Perdiccas III died in battle against an Illyrian invasion. One account says he had been regent for his infant nephew and kept the crown for himself. He rebuilt the army with longer pikes, drilled troops and siege engines, and used alliances as relentlessly as he used force. In 348 BCE he destroyed Olynthus, the head of the Chalcidian League, and annexed its territory, selling much of its people into slavery.',
@@ -533,6 +534,7 @@ export const cyrusIi: EraFigure = {
   country: 'Persia',
   allegiance: 'Persia',
   note: 'One account calls him Cyrus the Great and dates the entry into Babylon after Opis in late 539 BCE. Another says that in October 539 the Persian king took Babylon. A chronicle says Cyrus entered the city in 539 BCE.',
+  story: 'After the opening triumph he walked into the capital. Its ruler became his captive.',
   bio: {
     primary: 'Cyrus, king of Persia, entered Babylon in October 539 BCE, after a victory at Opis, and took King Nabonidus.',
     secondary: 'Cyrus was the Persian king who took Babylon in 539 BCE. Two accounts place that capture in October. He is named as the leader of the campaign that defeated the Babylonians at Opis and then entered the city. Nabonidus, the king he found there, was taken prisoner. One account has Cyrus greeted by the inhabitants after an occupation without a battle inside the walls. Another says the city fell easily and that violence followed. The life they share is the king who possessed Babylon and ended Nabonidus’s reign.',
@@ -571,6 +573,7 @@ export const dariusI: EraFigure = {
   country: 'Persia',
   allegiance: 'Persia',
   note: 'He is Darius I the Great in one account, which starts his Aegean plan in 492 BCE. The other calls him King Darius I and places the defeat of his expedition at Marathon in 490 BCE. He is not described as present on the field.',
+  story: 'Persia’s king sent the force Athens crushed. Marathon in 490 BCE ended that expedition.',
   bio: {
     primary: 'Darius I, king of Persia, sent the expedition that the Athenians defeated on the plain of Marathon in 490 BCE.',
     secondary: 'Darius I was the Persian king behind the landing at Marathon. In 490 BCE the force he had sent was beaten there by the Athenians. One account calls the battle the climax of his first attempt to subjugate Greece. The other names him Darius I the Great and says he had decided to extend his power across the Aegean. Datis and Artaphernes commanded on the beach, so this life does not put the king on the field. What both affirm is that Marathon was a defeat for his invasion.',
@@ -694,6 +697,7 @@ export const xerxesI: EraFigure = {
   country: 'Persia',
   allegiance: 'Persia',
   note: 'At Thermopylae one account marks a Persian victory and the other a Spartan defeat, both in 480 BCE. At Salamis the same year every account gives the victory to the Greeks. Days inside September are not the same.',
+  story: 'The invader forced the pass held by the Spartans. Later that season his ships were lost in the straits.',
   bio: {
     primary: 'Xerxes, king of Persia, broke the Greek stand at Thermopylae in 480 BCE, and the same year his fleet was defeated at Salamis.',
     secondary: 'Xerxes was the Persian king who invaded Greece in 480 BCE. At the pass of Thermopylae his army defeated the Spartans under Leonidas, who was killed. Later in the same year the Greek fleet beat his navy in the straits of Salamis, where Themistocles commanded the allies. One account has him watch that sea fight from a hill. Another says the loss forced him to postpone further attacks by land. The life they share is the king who won the pass and lost the battle in the straits.',
@@ -714,6 +718,7 @@ export const leonidasI: EraFigure = {
   country: 'Sparta',
   allegiance: 'Sparta',
   note: 'One account says he stayed with 300 Spartans and 700 Thespians and that they fought to the death. The other says that when he fell, the survivors were killed on a hill. Proposed days in 480 BCE do not agree.',
+  story: 'He stood in the defile until the enemy forced it. That end cost him his life.',
   bio: {
     primary: 'Leonidas, king of Sparta, held the pass at Thermopylae against Xerxes in 480 BCE and was killed when the Persians broke through.',
     secondary: 'Leonidas was the Spartan king sent to Thermopylae in 480 BCE, when Xerxes invaded Greece. He commanded the Greeks in the pass. The Persians forced the position, and he was killed. One account says he remained with 300 Spartans and 700 Thespians after sending the rest away, and that those who stayed fought to the death. The other says he fell, that men fought over his body, and that the last of his soldiers died under arrows. The life they share is the king who defended the pass and died in its loss.',
@@ -734,6 +739,7 @@ export const themistocles: EraFigure = {
   country: 'Athens',
   allegiance: 'Athens',
   note: 'All three accounts name him as the Greek commander at Salamis in 480 BCE and say he drew the Persian fleet into the strait. One adds a message carried by a slave and allows that the story may be untrue.',
+  story: 'The Greek commander beat Persia’s navy in the straits. Salamis in 480 BCE was that victory.',
   bio: {
     primary: 'Themistocles commanded the Greek fleet that defeated the Persian navy in the straits of Salamis in 480 BCE.',
     secondary: 'Themistocles was the Greek commander at Salamis in 480 BCE, when the allied fleet defeated the ships of Xerxes. The fight was in the straits by the island, near Athens. Each account says he drew the larger Persian fleet into that narrow water, where it could not use its numbers. One account has him send a false report and lets the king watch the defeat from a hill. The life they share is his command of the victory in the straits.',
@@ -789,6 +795,7 @@ export const alexanderIii: EraFigure = {
   country: 'Macedon',
   allegiance: 'Macedon',
   note: 'All three accounts date his victory over Darius III at Gaugamela to 1 October 331 BCE. One says he was afterwards king of all Asia. The others call the battle the end of Darius’s power to hold the empire.',
+  story: 'Macedon’s ruler overcame Persia’s king on the first of October. Their last meeting was at Gaugamela in 331 BCE.',
   bio: {
     primary: 'Alexander of Macedon defeated Darius III, king of Persia, at Gaugamela on 1 October 331 BCE.',
     secondary: 'Alexander led the Macedonian army that defeated Darius III at Gaugamela on 1 October 331 BCE. The battle is also called Arbela, and it was the second and last between the two kings. One account calls the victory the final blow to the Persian empire. Another places it in northern Iraq and reads it as the sign that Darius would fall and Alexander succeed him. A third says he was thereafter king of all Asia. The life they share is the commander who won that October battle.',
@@ -808,6 +815,7 @@ export const dariusIii: EraFigure = {
   country: 'Persia',
   allegiance: 'Persia',
   note: 'One account gives him the byname Codomannus. All three date his defeat at Gaugamela to 1 October 331 BCE and treat it as his last battle with Alexander.',
+  story: 'Persia’s monarch lost to the Macedonian. The last clash, also called Arbela, came on 1 October 331 BCE.',
   bio: {
     primary: 'Darius III, king of Persia, was defeated by Alexander at Gaugamela on 1 October 331 BCE, their second and last battle.',
     secondary: 'Darius III was the Persian king whom Alexander defeated at Gaugamela on 1 October 331 BCE. The place is also called Arbela. One account says the defeat was the final blow to his empire. Another says a sign was taken to announce his downfall and Alexander’s succession, and it gives him the further name Codomannus. A third calls the day their final meeting and says Alexander was afterwards king of all Asia. The life they share is the king who lost that battle and, with it, the war in the field.',

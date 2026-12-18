@@ -2889,6 +2889,7 @@ const joanOfArc: EraFigure = {
   country: 'France',
   allegiance: 'France',
   note: 'Wikipedia has the relief leave Blois on 27 or 28 April 1429. British Battles dates that departure 17 April 1429.',
+  story: 'She joined the column that left Blois to save the city. On 8 May 1429 the besiegers marched off.',
   bio: {
     primary: 'Joan of Arc came with the French relief from Blois to Orléans, and on 8 May 1429 the English abandoned the siege.',
     secondary: 'Joan joined the army that set out from Blois to relieve Orléans in the spring of 1429. She reached the city while the English were still encamped outside. On 8 May the English drew up for battle, the French stayed within the walls, and the besiegers marched away. Her life in this siege is the relief she accompanied and the English departure that ended it.',
@@ -6449,6 +6450,7 @@ const dmitryDonskoy: EraFigure = {
   country: 'Moscow',
   allegiance: 'Moscow',
   note: 'Wikipedia calls him Grand Prince Dmitry of Moscow and also Dmitri. Encyclopedia.com calls him prince of Moscow and grand prince of Vladimir, and Dmitry Donskoy. The life uses prince of Moscow and Donskoy.',
+  story: 'The river fight raised his city’s standing, yet Mongol lordship continued. Tokhtamysh took the city two years later.',
   bio: {
     primary: 'Prince Dmitry of Moscow defeated Mamai at Kulikovo Field on 8 September 1380 and was afterwards called Donskoy.',
     secondary: 'Dmitry ruled in Moscow when he faced Mamai’s Mongol army beside the Don. On 8 September 1380 he won at Kulikovo Field, and the river gave him the name Donskoy. The victory raised Moscow’s standing and did not end Mongol rule. In 1382 Tokhtamysh took the city, and Dmitry had to accept that lord. The life is the prince who beat Mamai and still lived under the Horde.',
@@ -6670,6 +6672,7 @@ const janZizka: EraFigure = {
   country: 'Bohemia',
   allegiance: 'Hussites',
   note: 'Warfare History Network and Encyclopedia.com both record that Žižka pioneered wagon-fort tactics at Sudoměř in 1420, later lost his remaining eye during fighting in 1421, and died in 1424. Both English texts often spell his name John Zizka or Jan Zizka.',
+  story: 'He fortified the height above the capital. Besieging horse were driven off that July.',
   bio: {
     primary: 'Jan Žižka was the Bohemian commander who led Hussite forces against King Sigismund’s crusaders and won the defence of Vítkov Hill outside Prague in July 1420.',
     secondary: 'A seasoned Bohemian soldier who joined the radical Hussites after King Wenceslas’s death in 1419, Jan Žižka forged peasant and townspeople levies into a formidable force using fortified war wagons and firearms. In May 1420 he brought troops to defend Prague, fortified Vítkov Hill, and in July defeated Sigismund’s crusader cavalry there, forcing the besiegers to give up the capital.',

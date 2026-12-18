@@ -51,6 +51,7 @@ export const hoChiMinh: EraFigure = {
   country: "Vietnam",
   allegiance: "Viet Minh",
   note: "One account calls him a Vietnamese nationalist and says he led a four-month siege. The other calls him a communist leader, gives his Viet Minh the victory, counts 57 days, and names General Vo Nguyen Giap. The second commander and the length of the siege are not folded into one story.",
+  story: 'The winning side’s siege ended the French stand there.',
   bio: {
     primary: "Ho Chi Minh’s Viet Minh defeated the French at Dien Bien Phu on 7 May 1954, when that besieged position fell.",
     secondary: "Ho Chi Minh is the man both records name when the French were defeated at Dien Bien Phu on 7 May 1954. One calls him a nationalist who led the siege. The other calls him the communist leader whose Viet Minh forces won, and it also names a general in the field. This life keeps the day, the place, and his place on the winning side. It does not take up the second commander, or a length for the siege, because those points are not in both records.",
@@ -119,6 +120,7 @@ export const fidelCastro: EraFigure = {
   country: "Cuba",
   allegiance: "Cuba",
   note: "One account calls him premier and says the landing force was under his direct command. The other calls him the Cuban leader and describes counterattacks by his military. A count of the exiles, and of the dead and captured, appears in only one account.",
+  story: 'His military threw back the beach landing meant to topple him.',
   bio: {
     primary: "On 17 April 1961 Fidel Castro’s forces defeated Cuban exiles who landed at the Bay of Pigs to overthrow him.",
     secondary: "Fidel Castro was the Cuban leader the exile landing of 17 April 1961 was meant to overthrow. The men came ashore at the Bay of Pigs, and his forces defeated them. President Kennedy had approved the attack, but this life is Castro’s, not a second telling of Kennedy. One record styles Castro premier and says the troops who won were under his direct command. The other speaks of counterattacks by his military. The office and the command phrase are not shared, so the life keeps the day, the bay, and the defeat of the exiles.",
@@ -255,6 +257,7 @@ export const jawaharlalNehru: EraFigure = {
   country: "India",
   allegiance: "India",
   note: "Both accounts make him prime minister on 15 August 1947 and keep him in office until his death in 1964. One dates the death to 27 May and the Congress presidency to 1928. The other gives 14 November 1889, nine years in jail, and a Congress presidency in 1929. The day of death and the Congress year are not folded into one story.",
+  story: 'He took the new state’s highest post. He kept it until he died.',
   bio: {
     primary: "On 15 August 1947 Jawaharlal Nehru became the first prime minister of independent India, and he held that office until his death in 1964.",
     secondary: "Jawaharlal Nehru is the man both records name as the first prime minister of independent India on 15 August 1947. He stayed in office until his death in 1964. One record calls him Gandhi’s political heir and sets the partition beside the day he took office. The other calls him Gandhi’s successor and dates the death to 27 May 1964. The May day is not in both, so this life omits it. It keeps Nehru, the August day, and the office he held until 1964.",
@@ -323,6 +326,7 @@ export const gamalAbdelNasser: EraFigure = {
   country: "Egypt",
   allegiance: "Egypt",
   note: "One account calls the act an announcement that the canal company was nationalised, and says compensation was offered. The other says the crisis began with the nationalisation and gives a dam on the Nile as the motive. The dam, the compensation, and the later withdrawal dates are not folded into one story.",
+  story: 'He seized the waterway from the two European powers that summer.',
   bio: {
     primary: "Gamal Abdel Nasser, president of Egypt, nationalised the Suez Canal on 26 July 1956 and took it from British and French control.",
     secondary: "Gamal Abdel Nasser is the Egyptian president both records name when the Suez Canal left British and French hands on 26 July 1956. One record has him announcing the takeover of the company that owned and operated the waterway, and offering the owners compensation. The other has him nationalising the canal itself and thereby opening the crisis. A Nile dam he hoped to finance, and that offer of compensation, are each printed once, so this life leaves them out. It keeps the man, the July day, and the canal taken into Egyptian hands.",
@@ -487,6 +491,7 @@ export const mahatmaGandhi: EraFigure = {
   country: "India",
   allegiance: "Indian National Congress",
   note: "One page says Mahatma Gandhi. The other says Mohandas Gandhi. A viceroy, and any date of his birth or death, is not in both.",
+  story: 'Nehru, who followed him, took the highest office on independence day.',
   bio: {
     primary: "Gandhi was the leader Jawaharlal Nehru followed against British rule, and on 15 August 1947 Nehru became prime minister of independent India.",
     secondary: "Gandhi is the leader both pages set above Jawaharlal Nehru in the campaign that ended British rule in India. One page calls him Mahatma Gandhi, says Nehru was his political heir, and recalls a non-cooperation campaign he led. The other calls him Mohandas Gandhi, leader of the Indian National Congress, and says that by the end of the war Nehru was recognised as his successor. On 15 August 1947 that successor became the first prime minister of independent India. A viceroy and any date of Gandhi’s birth or death are not in both pages.",
@@ -559,6 +564,7 @@ export const dwightDEisenhower: EraFigure = {
   country: "United States",
   allegiance: "United States",
   note: "One page says he ordered the CIA to train and arm exiles, and that Kennedy inherited the program. The other says he directed a plan to invade and to overthrow Castro. The verbs are not merged.",
+  story: 'He set an agency to ready a landing against the island’s ruler. The landing came later.',
   bio: {
     primary: "In March 1960 President Dwight D. Eisenhower had the CIA prepare Cuban exiles for an attack on Cuba, the plan carried out at the Bay of Pigs.",
     secondary: "Dwight D. Eisenhower was president when, in March 1960, he set the CIA to work on an exile attack against Cuba. Both pages place that decision at the origin of the Bay of Pigs landing. One says he ordered the agency to train and arm Cuban exiles, and that John F. Kennedy inherited the program. The other says he directed a plan to invade and overthrow Fidel Castro. Kennedy’s later approval is already a life of Kennedy. This life keeps Eisenhower, March 1960, and the CIA plan.",
@@ -607,6 +613,7 @@ export const margaretThatcher: EraFigure = {
   country: "United Kingdom",
   allegiance: "United Kingdom",
   note: "One page calls her prime minister at a crisis meeting. The other does not use that office, and instead ties the victory to the 1983 election. The office is not stated as agreed.",
+  story: 'She is London’s voice in the island conflict that began that spring.',
   bio: {
     primary: "Margaret Thatcher is the British figure both accounts name with the Falklands War, opened by Argentina’s invasion of the islands on 2 April 1982.",
     secondary: "Margaret Thatcher is named on the British side of the Falklands War, which began on 2 April 1982 when Argentine forces invaded the islands. One page calls her prime minister and says she headed a crisis meeting at which an admiral advised that a task force could be sent. The other quotes her on the victory and says that success helped a Conservative win in the 1983 election. The meeting and the election are not in both pages. The life keeps her name and the war.",
@@ -746,6 +753,7 @@ export const maoZedong: EraFigure = {
   country: "China",
   allegiance: "Chinese Communists",
   note: "One page calls him a communist revolutionary who named himself head of state, and it names Zhou Enlai as premier. The other calls him the Chinese Communist leader and does not name Zhou or that office. Chiang Kai-shek is not given a life, because the pages do not assign him the same part on 1 October 1949.",
+  story: 'The party chief announced the new state. That step ended the long domestic fight.',
   bio: {
     primary: "On 1 October 1949 Mao Zedong proclaimed the People’s Republic of China, and that declaration closed the civil war his Communist forces had fought against the Nationalists.",
     secondary: "Mao Zedong is the Communist leader both pages name when the People’s Republic of China was declared on 1 October 1949. A popular page calls him a revolutionary who officially proclaimed the state’s existence, and it says he named himself head of state. A diplomatic page calls him the Chinese Communist leader who declared the creation of the republic, and it says the announcement ended the civil war with the Nationalist Party. Head of state, a premier named beside him, and a second party title are not in both pages.",
@@ -952,6 +960,7 @@ export const davidBenGurion: EraFigure = {
   country: "Israel",
   allegiance: "Israel",
   note: "One page calls him chairman and Israel’s first premier, and it places him in Tel Aviv. The other calls him the head of the Jewish Agency and does not give him the premiership. President Truman’s recognition that day is in only one page, and Truman already has a life.",
+  story: 'Speaking for that body, he announced a homeland into existence that spring.',
   bio: {
     primary: "On 14 May 1948 David Ben-Gurion proclaimed the State of Israel for the Jewish Agency, and that proclamation brought the state into being.",
     secondary: "David Ben-Gurion is the man both records name when the State of Israel was proclaimed on 14 May 1948. He spoke for the Jewish Agency. One record calls him its chairman, sets the scene in Tel Aviv, and says he became the first premier. The other calls him the head of the Agency and does not mention the city or that office. Chairman, Tel Aviv, and the premiership are not in both records. This life keeps the May day, the Agency, and his proclamation of the state.",
@@ -4354,6 +4363,7 @@ export const nelsonMandela: EraFigure = {
   country: 'South Africa',
   allegiance: 'African National Congress',
   note: 'Wikipedia and the BBC both say he was freed on 11 February 1990 after 27 years, that he left Victor Verster Prison at Paarl, and that he went on to Cape Town. The BBC calls him deputy-president of the ANC on the balcony. That office is not in the Wikipedia sentence on the exit, so the life does not use it.',
+  story: 'Release ended more than two decades behind bars. A car then carried him onward to the coast.',
   bio: {
     primary: 'Nelson Mandela left Victor Verster Prison at Paarl on 11 February 1990, after 27 years in prison, and was driven to Cape Town.',
     secondary: 'Nelson Mandela was freed on 11 February 1990 after 27 years as a prisoner. He walked out of Victor Verster Prison at Paarl, and a car took him to Cape Town, where he spoke. F. W. de Klerk had released him, and the African National Congress had been legalised. The life is that exit, the two towns, and the years just ended.',

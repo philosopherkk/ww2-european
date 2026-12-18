@@ -1915,6 +1915,7 @@ export const thutmoseIii: EraFigure = {
   country: 'Egypt',
   allegiance: 'Egypt',
   note: 'Both accounts open his reign in 1479. One dates his death to 1425 BCE and the other to 1426 BCE. The siege of Megiddo is seven months in one account and eight in the other.',
+  story: 'Egypt’s king broke the camp at Megiddo. He then captured the town.',
   bio: {
     primary: 'Thutmose III was king of Egypt. He defeated an enemy camped at Megiddo and afterwards took the city.',
     secondary: 'Thutmose III ruled Egypt and led the army that fought at Megiddo. He surprised the enemy, won, and took the city after a siege. One account calls the campaign the first battle recorded in reliable detail. The other says the first campaign is written in some detail on the temple walls at Karnak, and that Megiddo lies northeast of Carmel. Both say his reign began in 1479. The life they share is that king and that victory.',
