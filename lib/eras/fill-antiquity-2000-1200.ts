@@ -243,6 +243,7 @@ export const mursiliI: EraFigure = {
   country: 'Hittites',
   allegiance: 'Hittites',
   note: 'One account writes Mursili and says he invaded Aleppo, then sacked Babylon around 1595 BC. The other writes Mursilli and Mursilis, says he destroyed Aleppo and then Babylon, and dates the sack to 1595 BCE. Both say Amorite rule ended.',
+  story: "Aleppo felt his Hittite campaign. In 1595 BCE Babylon fell, and Amorite power ended.",
   bio: {
     primary: 'Mursili I was a Hittite king. He took the war to Aleppo and in 1595 BCE sacked Babylon, ending Amorite rule there.',
     secondary: 'Mursili I, written Mursilli in one account, was the Hittite king who campaigned at Aleppo and then sacked Babylon. Both accounts print 1595 BCE for the sack, one of them saying around that year. Both say Amorite rule in Babylon ended with the raid. He did not remain to govern the city. The life they share is that king, the war at Aleppo, and the sack of 1595 BCE.',
@@ -280,6 +281,7 @@ export const muwatalliIi: EraFigure = {
   country: 'Hittites',
   allegiance: 'Hittites',
   note: 'Both accounts name Muwatalli II as the Hittite king opposite Ramesses II at Kadesh in 1274 BCE. One calls the result a stalemate. The other says he claimed a Hittite victory and that the battle is considered a draw.',
+  story: "In 1274 BCE this Hittite ruler met Ramesses II at Syrian Kadesh. No side clearly prevailed.",
   bio: {
     primary: 'Muwatalli II was king of the Hittites. In 1274 BCE he fought Ramesses II at Kadesh in Syria, and neither won a clear victory.',
     secondary: 'Muwatalli II ruled the Hittites and met Ramesses II at Kadesh in 1274 BCE. The city lies in Syria, and the armies fought by the Orontes. One account calls him the defender and the result a stalemate. The other says he had fortified Kadesh and that his own record claimed a Hittite victory, while the battle is now read as a draw. The life they share is the king who fought at Kadesh without an agreed win.',
@@ -433,6 +435,7 @@ export const hattusiliIii: EraFigure = {
   country: 'Hittites',
   allegiance: 'Hittites',
   note: 'Both accounts pair him with Ramesses II at the Treaty of Kadesh in 1258 BCE. One says he succeeded Muwatalli II. The other treats his reign as the moment peace replaced further battle.',
+  story: "In 1258 BCE he settled with Egypt’s Ramesses II. Fighting after Kadesh had closed.",
   bio: {
     primary: 'Hattusili III was king of the Hittites. In 1258 BCE he signed a peace treaty with Ramesses II of Egypt after the wars that followed Kadesh.',
     secondary: 'Hattusili III ruled the Hittites and ended years of hostility with Egypt by signing the Treaty of Kadesh in 1258 BCE. One account says he took the throne after Muwatalli II. The other follows him as the king who chose peace over further battle. The life they share is that king and the treaty with Ramesses in 1258 BCE.',
@@ -451,6 +454,7 @@ export const suppiluliumaI: EraFigure = {
   country: 'Hittites',
   allegiance: 'Hittites',
   note: 'One writes Suppiluliuma and places his accession about 1350 BCE. The other writes Suppiluliumas and about 1344 BCE. Both name the sack of Washukanni and Tušratta’s flight.',
+  story: "This Hittite ruler seized Mitanni’s capital Washukanni and looted it. Tušratta ran.",
   bio: {
     primary: 'Suppiluliuma I was king of the Hittites. He captured and plundered Washukanni, the capital of Mitanni, and Tušratta fled.',
     secondary: 'Suppiluliuma I, spelled Suppiluliumas in one account, ruled the Hittites and made war on Mitanni. Both say he sacked Washukanni, the Mitanni capital, and that Tušratta fled. One adds a treaty with a client king afterward. The other opens a peak of Hittite power with that sack. The life they share is the king, the fallen capital, and the fugitive Mitannian ruler.',
@@ -1619,6 +1623,7 @@ export const setiI: EraFigure = {
   country: 'Egypt',
   allegiance: 'Egypt',
   note: "One account spells the Hittite king Muwatalli and the son Ramesses II, and it allows the reign to open in 1294 or 1290. The other spells them Muwatallis and Ramses, dates the reign about 1290 to 1279, calls the father Ramses I, and says the son became the more famous king. The life keeps the shared reign years, the Syrian war, Kadesh, and the son who followed.",
+  story: "Between about 1290 and 1279 BC he held Egypt. His northern campaign struck the Hittites.",
   bio: {
     primary: "Seti I was king of Egypt from about 1290 to 1279 BC. He marched north, fought the Hittites, and Kadesh on the Orontes was the town named for that war.",
     secondary: "Seti I ruled Egypt from about 1290 to 1279 BC, after the short reign of his father Ramses I, and he is counted among the kings of the nineteenth dynasty. He led an army north into Syria and fought the Hittite king. Kadesh on the Orontes is the town attached to that effort, whether as a city taken or as a frontier named afterwards. His son Ramses II followed him as king.",
@@ -1691,6 +1696,7 @@ export const senusretIii: EraFigure = {
   country: 'Egypt',
   allegiance: 'Egypt',
   note: "One account dates the Nubian campaigns to regnal years 8, 10, 16 and 19, and it quotes a charge that later kings must keep the Semna border. The other says the four campaigns opened gold mines, and that Nubians venerated him as a god. Those extras stay here. The life keeps the shared reign, the four campaigns, the Semna boundary, and the cult in his lifetime.",
+  story: "Writers also say Senwosret. About 1878 to 1839 BC he pressed Nubia four times. Semna became the marker.",
   bio: {
     primary: "Senusret III, also Senwosret or Sesostris, was the fifth king of Egypt’s twelfth dynasty, about 1878 to 1839 BC. He campaigned four times in Nubia and set his boundary at Semna.",
     secondary: "Senusret III, called Senwosret and Sesostris as well, was fifth king of the twelfth dynasty and reigned about 1878 to 1839 BC. His public work was in Nubia: four campaigns, forts to hold the ground, and a stela at Semna declaring that he had carried the southern boundary further than his fathers. Egypt granted him a cult while he was still alive, an honour usually kept for the dead.",
@@ -2075,6 +2081,7 @@ export const thutmoseI: EraFigure = {
   country: 'Egypt',
   allegiance: 'Egypt',
   note: 'Wikipedia dates him about 1506 to 1493 BC, with a minority span of 1526 to 1513 BC, and says he set the Euphrates as the northern border after campaigns in the Levant and Nubia. Britannica gives no regnal years, places the Euphrates near Carchemish, and names a Nubian boundary at Kurgus. Wikipedia’s Nubian fort is Tombos. Those towns stay here.',
+  story: "After Amenhotep I he ruled in the 18th dynasty. Nubia saw his campaign, and the Euphrates became his northern edge.",
   bio: {
     primary: 'Thutmose I was an 18th-dynasty king of Egypt after Amenhotep I. He campaigned in Nubia and set the northern border on the Euphrates.',
     secondary: 'Thutmose I succeeded Amenhotep I as king of Egypt in the 18th dynasty. His wars took him through Nubia, past the frontier he inherited, and on to the Euphrates, which he claimed as the northern border. The life they share is that succession and those two directions of war.',

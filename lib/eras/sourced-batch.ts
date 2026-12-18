@@ -512,6 +512,7 @@ export const napoleonIii: EraFigure = {
   "role": "emperor",
   "country": "France",
   "allegiance": "France",
+  story: "September 1870 put the sovereign in German hands. Sedan was that collapse.",
   "bio": {
     "primary": "In September 1870 Napoleon III, emperor of the French, was captured by German troops at the Battle of Sedan.",
     "secondary": "Napoleon III was emperor of the French in the war of 1870. At Sedan in September that year the German armies defeated his forces and he was captured. The Second Empire fell with that defeat. A calendar day and a count of prisoners appear in only one record.",

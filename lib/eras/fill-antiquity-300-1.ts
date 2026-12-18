@@ -296,6 +296,7 @@ export const perseus: EraFigure = {
   country: 'Macedon',
   allegiance: 'Macedon',
   note: 'One account calls him a prisoner after Pydna and names the Roman consul. The other says he left the field and does not name that consul. Both say about 20,000 of his men were killed on 22 June 168 BCE.',
+  story: "The northern kingdom’s ruler fell on 22 June 168 BCE. Pydna was where Rome ended that contest.",
   bio: {
     primary: 'Perseus, king of Macedon, lost to a Roman army at Pydna on 22 June 168 BCE, in the Third Macedonian War.',
     secondary: 'Perseus was king of Macedon in the Third Macedonian War. On 22 June 168 BCE his army fought the Romans near Pydna and was defeated, with about 20,000 of his men killed. One account calls him a prisoner and names the Roman consul. The other has him leave the field with the cavalry and does not print that consul’s name. The life they share is the king whose army lost at Pydna on that day.',
@@ -351,6 +352,7 @@ export const cassander: EraFigure = {
   country: 'Macedon',
   allegiance: 'Macedon',
   note: 'One account calls him ruler of Macedon in the sentence on the battle. The other places him in Macedonia and Greece and names him among the victors at Ipsus. The life uses the victory and the Macedonian command.',
+  story: "He held Macedon and joined two partners on the field of Ipsus. The year was 301 BCE.",
   bio: {
     primary: 'Cassander, ruler in Macedon, was one of the three commanders who defeated Antigonus and Demetrius at Ipsus in 301 BCE.',
     secondary: 'Cassander held Macedon and fought at Ipsus in 301 BCE on the side that beat Antigonus. With him were Lysimachus and Seleucus. Antigonus was killed, and Demetrius was driven off. One account names Cassander in the same breath as ruler of Macedon. The other sets his power in Macedonia and Greece and then lists him among the victors in Phrygia. The life they share is that victory at Ipsus.',
@@ -369,6 +371,7 @@ export const lysimachus: EraFigure = {
   country: 'Thrace',
   allegiance: 'Thrace',
   note: 'Both accounts call Lysimachus a ruler of Thrace and name him among those who defeated Antigonus at Ipsus in 301 BCE.',
+  story: "The man who held Thrace helped win at Ipsus. Two colleagues shared that 301 BCE field.",
   bio: {
     primary: 'Lysimachus, ruler of Thrace, defeated Antigonus and Demetrius at Ipsus in 301 BCE, together with Cassander and Seleucus.',
     secondary: 'Lysimachus ruled Thrace and was one of the three allies who fought Antigonus at Ipsus in 301 BCE. Cassander and Seleucus fought with him. They won, and Antigonus was killed. One account has Lysimachus invade Asia Minor before the battle and then stand in the coalition. The other names him among the victors once Antigonus had been isolated in Phrygia. The life they share is the Thracian ruler’s victory at Ipsus.',
@@ -425,6 +428,7 @@ export const surena: EraFigure = {
   country: 'Parthian Empire',
   allegiance: 'Parthian Empire',
   note: 'Both accounts call Surena the Parthian general who defeated Crassus at Carrhae in 53 BCE. One stresses cavalry. The other stresses numbers, supply, and a conference at which Crassus was taken.',
+  story: "The eastern commander broke the invader at Carrhae in 53 BCE. That Roman’s end came with the defeat.",
   bio: {
     primary: 'Surena was the Parthian general who defeated the Roman army of Crassus at Carrhae in 53 BCE and brought about his death.',
     secondary: 'Surena commanded the Parthian army that fought Marcus Licinius Crassus at Carrhae, or Harran, in 53 BCE. He won, and Crassus was killed. He was serving King Orodes. One account gives him cataphracts and horse-archers on flat ground. The other says his men outmatched the legions in supply and quality, and that he summoned Crassus to a talk. The life they share is the general who won at Carrhae.',
@@ -789,6 +793,7 @@ export const gaiusLutatiusCatulus: EraFigure = {
   country: 'Roman Republic',
   allegiance: 'Roman Republic',
   note: 'Wikipedia gives him overall authority and says Quintus Valerius Falto commanded during the battle. Livius writes C. Lutatius C.f. Catulus, sends him to Sicily with a new fleet, and has Lutatius Catulus defeat Hanno on 10 March and negotiate peace with Gesco. Falto and Gesco are each on one page. Both name Catulus as the Roman of the Aegates victory in 241 BCE.',
+  story: "His ships broke the enemy admiral on 10 March 241 BCE. Aegates water then gave Rome the island.",
   bio: {
     primary: 'Gaius Lutatius Catulus defeated Hanno at the Aegates Islands on 10 March 241 BCE, and peace then gave Sicily to Rome.',
     secondary: 'Lutatius Catulus was sent to Sicily in command of a new Roman fleet in 242 BCE, during the First Punic War. On 10 March 241 BCE he defeated Hanno at the Aegates Islands. Peace followed, and Carthage surrendered Sicily to Rome. The life is that fleet command, that victory, and the peace that handed the island over.',
@@ -1007,6 +1012,7 @@ export const scipioAemilianus: EraFigure = {
   country: 'Roman Republic',
   allegiance: 'Roman Republic',
   note: 'Wikipedia places Carthage a little northeast of Tunis and dates the final assault to early 146 BC, after which the Romans destroyed the city over one week and sold 50,000 prisoners. It says Scipio Aemilianus was appointed commander in Africa in 147 BC. The 1911 article says the Romans destroyed Carthage for the first time in 146 BC, in the Gulf of Tunis, that P. Scipio Africanus the younger dismantled Byrsa that year, and that the destruction of the city was the work of Scipio Aemilianus. Livius says the Romans sacked Carthage in 146 BCE after a Third Punic War, close to modern Tunis, and that they later refounded it. The week, the 50,000, the landing at Utica, and the appointment in 147 are on the Wikipedia page only.',
+  story: "Rome’s commander razed Carthage in 146 BC. That act closed the Third Punic War.",
   bio: {
     primary: 'Scipio Aemilianus commanded the Roman destruction of Carthage in 146 BC, at the end of the Third Punic War.',
     secondary: 'Scipio Aemilianus is the Roman named for the fall of Carthage in 146 BC. The city stood on the Gulf of Tunis, and the siege belonged to the Third Punic War. In that year the capital was destroyed. His name stays joined to the sack that ended Punic Carthage.',
@@ -1080,6 +1086,7 @@ export const marcusAtiliusRegulus: EraFigure = {
   country: 'Roman Republic',
   allegiance: 'Roman Republic',
   note: 'Wikipedia and Livius both name him as a consul of 256 BC who commanded the Roman fleet with Lucius Manlius against Hanno and Hamilcar. His later capture in Africa is not the shared account of this battle.',
+  story: "In 256 BC this magistrate directed the ships beside his colleague. The African city lost along the island’s south coast.",
   bio: {
     primary: 'Marcus Atilius Regulus, consul in 256 BC, commanded the Roman fleet with Lucius Manlius and defeated Carthage off southern Sicily.',
     secondary: 'Regulus was one of the two consuls of 256 BC, when Rome sent 330 warships from Sicily toward Africa. He and Lucius Manlius led the armada that met 350 Carthaginian ships off the south coast. Hanno and Hamilcar commanded the Punic fleet. The Roman side won, and the expedition was able to continue toward the Carthaginian homeland.',
@@ -1311,6 +1318,7 @@ export const xanthippus: EraFigure = {
   country: 'Carthage',
   allegiance: 'Carthage',
   note: 'Wikipedia calls him a Spartan mercenary general who defeated and captured Regulus in the spring of 255 BC near Tunis. The Loeb Polybius calls him Xanthippus of Lacedaemon, brought up in the Spartan discipline, and puts Regulus among the prisoners. Livius records the defeat and capture near Tunes and does not print the Spartan’s name. The mercenary label and the spring are on the Wikipedia page.',
+  story: "A Spartan serving Carthage beat Regulus near Tunis in 255 BC. The consul left as a captive.",
   bio: {
     primary: 'Xanthippus, a Spartan in Carthaginian service, defeated Marcus Atilius Regulus near Tunis in 255 BC and took him prisoner.',
     secondary: 'Xanthippus of Lacedaemon was the soldier to whom Carthage gave its army after Regulus had seized Tunes and refused an easy peace. In 255 BC, near that city, now Tunis, he defeated the Roman force. Regulus was captured. The victory undid the African expedition and is the deed for which this Spartan is named.',

@@ -52,6 +52,7 @@ export const shalmaneserIii: EraFigure = {
   country: 'Assyria',
   allegiance: 'Assyria',
   note: 'One account writes Shalmaneser. The other writes Šalmaneser. Both place him at Qarqar in 853 BCE. A reign of 859–824 BCE is printed in only one of them, so it is not given here.',
+  story: "Assyria’s ruler met a western royal league at Qarqar in 853 BCE. That clash left the struggle unfinished.",
   bio: {
     primary: 'Shalmaneser III was king of Assyria. In 853 BCE he fought a league of western kings at the town of Qarqar, and that battle did not end the war.',
     secondary: 'Shalmaneser III ruled Assyria and led the host that met a western league at Qarqar in 853 BCE. One account writes his name with an ordinary S and calls the result inconclusive. The other writes Šalmaneser and says his own inscription claims a great killing, while later fighting shows the league was not broken. The life they share is the king who fought that battle in 853.',
@@ -371,6 +372,7 @@ export const cyaxares: EraFigure = {
   country: 'Media',
   allegiance: 'Media',
   note: 'Both accounts name him king of the Medes and place his army at the sack of Nineveh in 612 BCE. Reign years are not printed by both, so none is given.',
+  story: "The Median ruler’s host joined Babylon’s men in 612 BCE. Together they seized Assyria’s capital, Nineveh.",
   bio: {
     primary: 'Cyaxares was king of the Medes. In 612 BCE his army joined the Babylonians and took Nineveh, the capital of Assyria.',
     secondary: 'Cyaxares ruled the Medes and led them against Nineveh in 612 BCE. One account says the Babylonians camped with him and that the city was then stormed and burned. His life says that in 612 the Medes occupied and sacked Nineveh. A history of the city names the Medes among those who destroyed it. The life they share is the Median king at that sack.',
@@ -396,6 +398,7 @@ export const nabopolassar: EraFigure = {
   country: 'Babylonia',
   allegiance: 'Babylonia',
   note: 'One account lists him among the commanders at Nineveh in 612 BCE. Another writes Nabopolasser and says the Medes and Babylonians stormed Nineveh in 612. The spelling without the final a is kept only as a variant.',
+  story: "Babylon’s ruler sent his host with the Medes. In 612 BCE they broke into Nineveh, Assyria’s capital.",
   bio: {
     primary: 'Nabopolassar was king of Babylon. In 612 BCE Babylonian forces and the Medes stormed Nineveh, the Assyrian capital.',
     secondary: 'Nabopolassar ruled Babylon in the war that took Nineveh. One account names him, with Cyaxares, among the commanders when the city fell in 612 BCE. Another writes Nabopolasser, calls him king of Babylonia, and says that in 612 the Medes and Babylonians joined to storm Nineveh. The life they share is the Babylonian king in that storm.',
@@ -486,6 +489,7 @@ export const nechoIi: EraFigure = {
   country: 'Egypt',
   allegiance: 'Egypt',
   note: 'Both accounts name him king of Egypt and say his army was defeated at Carchemish in 605 BCE. One dates his accession to 610 BCE. The other says he became king around 610 or 609 BCE. That year is not shared exactly, so it is omitted.',
+  story: "Egypt’s ruler lost at Carchemish in 605 BCE. Nebuchadnezzar’s Babylonian host beat his men.",
   bio: {
     primary: 'Necho II was king of Egypt. At Carchemish in 605 BCE his army was defeated by the Babylonians under Nebuchadnezzar.',
     secondary: 'Necho II ruled Egypt and led the army that lost at Carchemish in 605 BCE. One account says he met Nebuchadnezzar II there and was defeated, with the remnant of Assyria beside him. The other says the crown prince Nebuchadrezzar defeated Necho’s troops and forced a withdrawal from Syria and Palestine. The life they share is the Egyptian king beaten at Carchemish.',

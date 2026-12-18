@@ -155,6 +155,7 @@ const atahualpa: EraFigure = {
   country: 'Inca empire',
   allegiance: 'Inca empire',
   note: 'One account says he was later killed. The other does not.',
+  story: "On the 16th in 1532 Francisco’s company seized him. Cajamarca was the ground.",
   bio: {
     primary: 'On 16 November 1532 Atahualpa was captured at Cajamarca by the men of Francisco Pizarro.',
     secondary:
@@ -174,6 +175,7 @@ const jamesWolfe: EraFigure = {
   role: 'commander',
   country: 'Britain',
   allegiance: 'Britain',
+  story: "The 13th of September 1759 cost him his life. His soldiers still beat the French at Quebec.",
   bio: {
     primary:
       'On 13 September 1759 General James Wolfe’s army defeated the French at Quebec, and Wolfe died in the battle.',
@@ -236,6 +238,7 @@ const charlesCornwallis: EraFigure = {
   role: 'commander',
   country: 'Britain',
   allegiance: 'Britain',
+  story: "The 19th of October 1781 saw his column leave Yorktown. The British side gave up.",
   bio: {
     primary:
       'On 19 October 1781 Cornwallis’s army marched out of Yorktown, and the British surrendered.',
@@ -321,6 +324,7 @@ const publiusVarus: EraFigure = {
   country: 'Roman Empire',
   allegiance: 'Roman Empire',
   note: 'The accounts do not spell his family name the same way. One says he was forced to kill himself.',
+  story: "Arminius broke his Roman host in September of the year 9. The place was the Teutoburg Forest. Varus took his own life.",
   bio: {
     primary:
       'In September of the year 9, Varus’s Roman army was defeated by Arminius in the Teutoburg Forest, and Varus killed himself.',
@@ -342,6 +346,7 @@ const valens: EraFigure = {
   country: 'Roman Empire',
   allegiance: 'Roman Empire',
   note: 'One account calls him the East-Roman emperor and the winners Germanic tribes. Another calls him the Roman emperor and the result a Gothic victory.',
+  story: "Day 9 of August 378 cost the emperor the ground beside Adrianople. His death came in the fighting.",
   bio: {
     primary:
       'On 9 August 378 the Roman emperor Valens was defeated near Adrianople, and he died in the battle.',
@@ -363,6 +368,7 @@ const fritigern: EraFigure = {
   country: 'Germanic tribes',
   allegiance: 'Germanic tribes',
   note: 'One account calls his army Germanic rebels. Another calls the victory Gothic, and names Goths among those he led.',
+  story: "He commanded the winning side that August day in 378. The emperor Valens fell beside Adrianople.",
   bio: {
     primary:
       'On 9 August 378 Fritigern led the army that defeated the Romans of the emperor Valens near Adrianople.',
@@ -454,6 +460,7 @@ const tostig: EraFigure = {
   country: 'England',
   allegiance: 'Norway',
   note: 'One account gives him the family name Godwinson. Another calls him an earl.',
+  story: "Harold’s sibling died that September day in 1066. Norway’s Hardrada fell at Stamford beside him.",
   bio: {
     primary:
       'On 25 September 1066 Tostig, brother of King Harold, was killed at Stamford Bridge beside Hardrada of Norway.',

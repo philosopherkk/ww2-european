@@ -700,6 +700,7 @@ export const roderic: EraFigure = {
   country: 'Visigoths',
   allegiance: 'Visigoths',
   note: 'One account spells him Roderic and calls him king. The other spells him Roderick, calls him Duke of Baetica when he claimed the throne in 710, and says Tariq ibn Ziyad defeated him and the Visigoths at Guadalete on 19 July 711. His death is in only one account.',
+  story: "A longer spelling names him too. In July 711 his people lost in Spain. Guadalete was the field, and Tariq’s men won.",
   bio: {
     primary:
       'Roderic, also written Roderick, led the Visigoths whom Tariq ibn Ziyad defeated at the Battle of Guadalete in Spain in July 711.',
@@ -742,6 +743,7 @@ export const charlesTheBald: EraFigure = {
   country: 'Franks',
   allegiance: 'Franks',
   note: 'One account calls him Charles the Bald and the other Charles II. Both say he and his brother Louis the German defeated Lothair, also spelled Lothar, at Fontenoy in 841. The same chronology later has his nephew Louis the Younger defeat him at Andernach on 8 October 876.',
+  story: "Beside the German Louis he overcame Lothair in 841. Fontenoy was the ground, and Verdun’s pact followed.",
   bio: {
     primary:
       'Charles the Bald, also called Charles II, and his brother Louis the German defeated Lothair at Fontenoy in 841. The Treaty of Verdun followed that victory.',
@@ -1430,6 +1432,7 @@ export const marwanIi: EraFigure = {
   country: 'Umayyad Caliphate',
   allegiance: 'Umayyad Caliphate',
   note: 'One account prints a reign from 4 December 744 to 6 August 750 and calls him the fourteenth and last Umayyad caliph. The other gives the reign as 744 to 750, names Egypt as where he died, and dates the battle only to 750. The day of the battle comes from the other account.',
+  story: "Final holder of that house’s caliphate, he faced civil war from 744. Flight after the Great Zab in 750 ended in death.",
   bio: {
     primary: 'Marwan II was the last caliph of the Umayyad family, ruling from 744 until he died in 750. His whole reign was a civil war, and he lost the last battle at the Great Zab and was killed while running away.',
     secondary: 'Marwan II had governed Armenia for twelve years and rebuilt the Umayyad army into smaller, quicker divisions of paid soldiers before he became caliph in 744. He finished the reconquest of Syria by 746, and then spent his reign on the Abbasid revolt that broke out in 747. A combined enemy army beat him at the Great Zab River in 750, and he died in Egypt while fleeing.',
@@ -2085,6 +2088,7 @@ export const pelayo: EraFigure = {
   country: 'Asturias',
   allegiance: 'Asturias',
   note: 'One account spells him Pelagius and dates the fight to 722, with his election in 718. Another spells him Pelayo, dates his election around 718, and places the clash in about 720. A survey heads the episode 722 and treats huge chronicle numbers as legend.',
+  story: "Mountain Asturians chose him in 718. Covadonga in 722 broke a Moorish column. A Christian pocket survived.",
   bio: {
     primary: 'Pelayo led the Asturians of the northern mountains. Chosen in 718, he defeated a Moorish force at Covadonga in 722 and kept a Christian foothold in Spain.',
     secondary: 'Pelayo is the Asturian leader whom one account calls Pelagius, a nobleman elected in 718, and whom another calls Don Pelayo, king of Asturias from about that year. He refused tribute to the Moorish rulers and in 722 fought them at Covadonga. The Asturians won. The mountains of the north stayed outside Muslim government, and later Spanish memory treated his victory as the start of the recovery of the peninsula.',
@@ -2561,6 +2565,7 @@ export const narses: EraFigure = {
   country: 'Byzantine Empire',
   allegiance: 'Byzantine Empire',
   note: 'One page dates July 552 and a road south from Ravenna. The other dates the summer of 552 and a march around the Adriatic. Both have Justinian send him, and both have his army defeat Totila at Taginae, where the king was mortally wounded.',
+  story: "Justinian sent this general against Totila. Taginae in 552 broke the Gothic host. Totila took a mortal wound.",
   bio: {
     primary: 'Narses was the general Justinian sent against Totila. In 552 he defeated the Gothic army at the Battle of Taginae, where Totila was mortally wounded.',
     secondary: 'Narses is the commander both accounts credit with the victory at Taginae in 552. Justinian sent him into Italy against Totila, king of the Ostrogoths. His army defeated the Goths, and Totila was mortally wounded. One page dates July and a road south from Ravenna. The other dates the summer and a march around the Adriatic. The life they share is his command at that defeat.',
@@ -3066,6 +3071,7 @@ export const nikephorosIi: EraFigure = {
   country: 'Byzantine Empire',
   allegiance: 'Byzantine Empire',
   note: 'The siege history calls him Nikephoros Phokas, general and future emperor, and dates the fall of Chandax to 6 March 961. The imperial life spells him Nicephorus, says he was born in 912 in Cappadocia, was emperor from 963 to 969, and died in Constantinople on 10 or 11 December 969. It dates the capture of Chandax, now Iráklion, to 7 March 961.',
+  story: "March 961 gave him Chandax, today’s Heraklion. Crete’s ruler became a captive, and the purple followed.",
   bio: {
     primary: 'Nikephoros Phokas captured Chandax, now Heraklion, in March 961 and took the emir of Crete prisoner. He later ruled as Byzantine emperor.',
     secondary: 'Nikephoros Phokas was the Byzantine general who took Crete’s capital in March 961. Chandax, the city now called Heraklion, fell to him, and the emir was taken prisoner. The capture is the campaign attached to his name. He afterwards ruled as emperor. The general who recovered the island and the emperor he became are the same man.',
@@ -4138,6 +4144,7 @@ export const haroldI: EraFigure = {
   country: 'Norway',
   allegiance: 'Norway',
   note: 'The battle page calls him Harald Fairhair and King Harald I, and says he proclaimed himself the first king of the Norwegians after Hafrsfjord. The chronology calls him King Harold I and says the battle let him consolidate control of Norway. Fairhair and the proclamation stay out of the life.',
+  story: "A second spelling is Harald. Hafrsfjord in 872 left him firmer control of the northern kingdom.",
   bio: {
     primary: 'Harold I, also called Harald, defeated his rivals at Hafrsfjord in 872 and left with a stronger hold on Norway.',
     secondary: 'Harold I is the ruler, also called Harald, who in 872 broke the chiefs opposed to him at Hafrsfjord. The life is that victory and the wider command in Norway which it brought him. He forced the meeting, he won it, and the year dates the success. The fjord is where the rivals faced him, and the country he strengthened is Norway. What remains is the man who turned a clash with those chiefs into his own stronger rule.',
@@ -4411,6 +4418,7 @@ export const amrIbnAlAs: EraFigure = {
   country: 'Arabs',
   allegiance: 'Arabs',
   note: "The life page calls him an Arab commander, dates the capture of Alexandria to the summer of 646, and names Manuel’s expedition of 645. The chronology calls him an Arab general, spells him ’Amr ibn al-’As, and says that in 646 he defeats an uprising in Alexandria. The summer, Manuel, the governorship, and the two titles stay out of the life, which keeps the Arab victory at Alexandria in 646.",
+  story: "In 646 this Arab leader beat the force facing him. The place was Alexandria.",
   bio: {
     primary: "Amr ibn al-As was the Arab who, in 646, defeated the force opposed to him at Alexandria.",
     secondary: "Amr ibn al-As is the Arab who broke the opposition at Alexandria in 646. The life is that victory in the city. He took the fight to the force that stood against him, he won it, and the year dates the success. Alexandria is where the enemy faced him. What remains is the man who turned resistance in that city into his own triumph.",

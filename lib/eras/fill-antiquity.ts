@@ -514,6 +514,7 @@ export const julian: EraFigure = {
   "country": "Roman Empire",
   "allegiance": "Roman Empire",
   "note": "One account calls the battlefield Argentoratum and describes Chnodomar’s later surrender. The other says Julian captured Chnodomar and uses Alemanni, Alamanni, and Alamans for the same people.",
+  story: "Germanic fighters under their chief lost in 357. The ground was Strasbourg.",
   "bio": {
     "primary": "In 357 the Roman commander Julian defeated the Alamanni under Chnodomar at the Battle of Strasbourg.",
     "secondary": "Julian commanded the Roman army that defeated Chnodomar’s Alamanni at the Battle of Strasbourg in 357. One record also calls the place Argentoratum and says the struggle was hard-fought before the Roman success. The other record says he overwhelmed the Alemanni and captured their leader, and it equates Alemanni with Alamanni and Alamans. Surrender beside the Rhine, and a journey to Milan, are in a single record. The life they share is his Roman command and the victory at Strasbourg in 357.",
@@ -614,6 +615,7 @@ export const theodosiusI: EraFigure = {
   "country": "Roman Empire",
   "allegiance": "Roman Empire",
   "note": "One account calls him Theodosius the Great and dates the battle to 5 and 6 September 394. Another dates his defeat of Eugenius to 5 September. A third gives the year 394 and says Eugenius was beheaded.",
+  story: "In 394 Rome’s emperor beat Eugenius at the Frigidus. The loser was then put to death.",
   "bio": {
     "primary": "In 394 the Roman emperor Theodosius defeated Eugenius at the Battle of the Frigidus, and Eugenius was put to death.",
     "secondary": "Theodosius, a Roman emperor, won the Battle of the Frigidus against Eugenius in 394. One record calls him Theodosius the Great, dates the fighting to 5 and 6 September, and says the loser was captured and executed. A chronicle of his deeds dates the defeat to 5 September and does not describe Eugenius’s death. Another record says Eugenius was beheaded and prints the year without a day. The life they share is his imperial command, the victory at the Frigidus, and the killing of Eugenius in 394.",
@@ -1270,6 +1272,7 @@ export const septimiusSeverus: EraFigure = {
   "country": "Roman Empire",
   "allegiance": "Roman Empire",
   "note": "One account calls the victory the moment Severus became sole emperor. The other does not use that phrase. Both say he defeated Clodius Albinus at Lugdunum, or Lyon, on 19 February 197, and that Albinus then died by his own hand.",
+  story: "On 19 February 197 the ruler from the east won at Lugdunum. His rival then ended himself.",
   "bio": {
     "primary": "On 19 February 197 Septimius Severus defeated Clodius Albinus at Lugdunum, and Albinus took his own life.",
     "secondary": "Septimius Severus was the Roman emperor who beat Clodius Albinus at Lugdunum, modern Lyon, on 19 February 197. A battle narrative has the rival fall back on that city and die by his own hand after the defeat. A life of Albinus has the final fight at Lyon on the same day, followed by suicide. The life they share is his victory at that city and the rival’s death by his own act.",
@@ -1851,6 +1854,7 @@ export const eannatum: EraFigure = {
   country: 'Lagash',
   allegiance: 'Lagash',
   note: 'One chronology writes Eanatum. The stele is dated about 2475 BCE, about 2460 BCE, and about 2450 BCE in a single account’s own lines, and a catalogue gives the period as about 2500–2340 BCE. The life uses no one of those years.',
+  story: "Lagash’s ruler beat Umma’s Ush. Stone vultures record that triumph.",
   bio: {
     primary: 'Eannatum was king of Lagash. He defeated Ush, king of Umma, and the victory was carved on the Stele of the Vultures.',
     secondary: 'Eannatum, king of Lagash, defeated Ush, king of Umma. The Stele of the Vultures was set up to celebrate that victory, and its fragments were found at Girsu. One account calls the stone the earliest known war monument. Another calls it the first monument to a military victory and says Ush had entered Lagash land. A museum account names him king and the neighbouring state Umma. The man they share is the king who won and had the stele carved.',

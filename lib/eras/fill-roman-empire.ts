@@ -160,6 +160,7 @@ export const gaius_suetonius_paulinus: EraFigure = {
   country: "Roman Empire",
   allegiance: "Roman Empire",
   note: "One account calls him governor and commander at the final battle. The other names him provincial governor on Watling Street. Harsher laws after the win appear in one life only.",
+  story: "The island’s governor crushed the rising. Watling Street was that ground in 60 or 61.",
   bio: {
     primary: "In 60 or 61 Gaius Suetonius Paulinus, governor of Britain, defeated Boudicca\u2019s rebels at Watling Street.",
     secondary: "Paulinus commanded Roman forces in Britain during Boudicca\u2019s revolt. A battle narrative says his army, though outnumbered, decisively defeated the allied tribes and inflicted heavy British losses. A life of Boudicca says he regained the province in a desperate fight on Watling Street near Fenny Stratford. Fenny Stratford is one-sided. The life they share is his governorship and victory over Boudicca on Watling Street.",
@@ -205,6 +206,7 @@ export const flavius_stilicho: EraFigure = {
   country: "Roman Empire",
   allegiance: "Roman Empire",
   note: "One account calls him magister militum for Honorius. The other names him Roman general Flavius Stilicho. His execution in 408 is outside the Pollentia card.",
+  story: "On 6 April 402 the western general stopped the Gothic host. Pollentia, in Italy, was that ground.",
   bio: {
     primary: "On 6 April 402 Flavius Stilicho defeated Alaric\u2019s Visigoths at the Battle of Pollentia in Italy.",
     secondary: "Stilicho commanded the western Roman armies for Honorius when Alaric invaded Italy. A battle narrative dates Pollentia to 6 April 402 and says Stilicho\u2019s Romans beat Alaric\u2019s Visigoths. A life of Alaric agrees Stilicho defeated him at Pollentia on April 6, 402, and forced retreat from Italy. Later fall and execution are told once. The life they share is command in 402 and victory at Pollentia.",
@@ -1071,6 +1073,7 @@ export const claudiusIi: EraFigure = {
   country: 'Roman Empire',
   allegiance: 'Roman Empire',
   note: 'Livius gives the birth as 10 May 214 and puts Quintillus, his brother, between Claudius and Aurelian. Britannica gives May 214, death at Sirmium in 270 of the plague, and succession by Aurelian, without the intervening name. The battle page still allows Gallienus as the commander in 268 or 269.',
+  story: "Gothic fighters were smashed at Naissus in 269. Disease at Sirmium ended him the next year.",
   bio: {
     primary: 'Claudius II, Roman emperor from 268 to 270, destroyed a Gothic force at Naissus in 269 and died of the plague at Sirmium in 270.',
     secondary: 'Born in May 214, Claudius II took the throne in 268 after Gallienus was killed. In 269 he won a decisive victory over the Goths at Naissus. The plague killed him at Sirmium in 270. Aurelian held the empire after that death.',

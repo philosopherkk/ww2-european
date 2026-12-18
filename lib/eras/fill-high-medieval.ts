@@ -364,6 +364,7 @@ export const alfonsoViii: EraFigure = {
   country: "Castile",
   allegiance: "Castile",
   note: "He is called the Noble. One notice gives his life as 1155 to 1214 and his kingship of Castile as 1158 to 1214. The day 16 July 1212 is in the long accounts of the battle and of his reign. The shorter notice of him gives 1212 without a month. Lists of his allies do not match.",
+  story: "He guided Christian allies to Las Navas de Tolosa. July 1212 broke the other side.",
   bio: {
     primary: "Alfonso VIII, king of Castile, led a Christian coalition that defeated the Almohads at Las Navas de Tolosa in July 1212.",
     secondary: "Alfonso VIII, called the Noble, was king of Castile and the leader who in 1212 forged a coalition of Christian kings against the Almohads. In July of that year the coalition defeated them at Las Navas de Tolosa. One short life gives the year without the month and calls the result an important victory. The longer accounts say the battle broke Almohad power. The allies named beside him are not the same from page to page, so they are not listed. The public life they share is the Castilian king who won that victory in July 1212.",
@@ -503,6 +504,7 @@ export const guyOfLusignan: EraFigure = {
   country: "Jerusalem",
   allegiance: "Kingdom of Jerusalem",
   note: "One notice writes Guy de Lusignan and says he was spared on 4 July 1187. His life writes Guy of Lusignan, dates the battle to July 1187, and says he was captured and later released.",
+  story: "He led the Christian host Saladin beat at Hattin in July 1187. He himself survived.",
   bio: {
     primary: "Guy of Lusignan led the Christian army that Saladin defeated at Hattin in July 1187, and Guy lived through that defeat.",
     secondary: "He was king in Jerusalem when Saladin attacked Tiberias in the summer of 1187. The Christian army that went to relieve the town was stopped near Hattin and defeated. One account says most of the soldiers were killed and that King Guy was spared. His own life says he was captured that July, held, and afterwards released. The record they share is the king whose army failed at Hattin in July 1187 and who survived.",
@@ -576,6 +578,7 @@ export const qutuz: EraFigure = {
   country: "Egypt",
   allegiance: "Mamluks",
   note: "A life of Baybars spells him Kutuz and the place Ayn Jalut, and gives September 1260. The battle narrative spells Qutuz and Ain Jalut and dates 3 September 1260.",
+  story: "He headed the host beside Baybars. September 1260 broke the Mongol enemy at Ain Jalut.",
   bio: {
     primary: "Sultan Qutuz led the Mamluk army that, with Baybars, defeated the Mongols at Ain Jalut in September 1260.",
     secondary: "Qutuz, also written Kutuz, ruled in Egypt when a Mongol force remained in Palestine. With Baybars he led an army against their general. The armies met at Ain Jalut, also spelled Ayn Jalut, in September 1260, and the Mamluks won. One page places the ground near Nazareth and another dates the morning to the third of the month. The life the pages share is the sultan who commanded that victory.",
@@ -1062,6 +1065,7 @@ export const robertCurthose: EraFigure = {
   country: "Normandy",
   allegiance: "Normandy",
   note: "One life calls him the eldest son of William the Conqueror and dates a birth between 1051 and 1053. It says Normandy was absorbed into England’s possession and that captivity lasted until his death. The battle notice calls him Robert of Normandy, says his army was destroyed, and lists prisons at Wareham, Devizes, Bristol, and Cardiff, without the birth years.",
+  story: "Normandy’s holder lost to Henry, his sibling. A September day in 1106 brought Tinchebray and a cell.",
   bio: {
     primary: "Robert Curthose, duke of Normandy, was defeated by his brother Henry I at Tinchebray on 28 September 1106 and imprisoned.",
     secondary: "He was the elder brother of Henry I and duke of Normandy, also called Robert of Normandy. On 28 September 1106 he fought Henry at Tinchebray and lost. He was captured and kept in prison in England. The duchy passed out of his hands and into Henry’s. This life is the duke whose defeat and captivity ended his rule in Normandy.",
@@ -2199,6 +2203,7 @@ export const batuKhan: EraFigure = {
   country: "Mongols",
   allegiance: "Mongols",
   note: "The siege narrative calls him Batu Khan and dates the fall of Kiev between 28 November and 6 December 1240. The year list calls him a Mongol general and says that in 1240, under Ogodei, he sacked Kiev. The days and Ogodei’s authority are not in both.",
+  story: "In 1240 he seized Kiev. The city stayed with his own side.",
   bio: {
     primary: "Batu Khan, a Mongol general, sacked the city of Kiev in 1240 and took it for the Mongols.",
     secondary: "He was the Mongol general whose army took Kiev in 1240. The city was sacked, and it passed to the Mongols under his command. A prince said to stand above him, and a list of lands already overrun, are not in both notices. The life they share is the general who sacked Kiev in 1240.",
@@ -2307,6 +2312,7 @@ export const zengi: EraFigure = {
   country: "Zengids",
   allegiance: "Zengids",
   note: "The siege pages spell him Zengi and date the fall of Edessa to 24 December 1144. The year list spells him Zangi, calls him a Seljuq leader, and puts the breach on Christmas Eve. The spelling and the Seljuq title are not in both.",
+  story: "On 24 December 1144 the city fell to him. Edessa’s wall gave way, and the attackers came through.",
   bio: {
     primary: "Zengi took the Crusader city of Edessa on 24 December 1144, when the wall failed and his army entered.",
     secondary: "He was the commander who attacked Edessa in 1144 and took it on 24 December, after the wall gave way. One page spells him Zangi and calls him a Seljuq leader. The siege pages spell Zengi. A count of the dead, and a citadel handed over two days later, are not in both. The life they share is the commander who captured Edessa on that December day.",
@@ -2668,6 +2674,7 @@ export const sundiata: EraFigure = {
   country: "Mali",
   allegiance: "Mali",
   note: "The battle page calls him Sundiata Keita, a Mandinka prince, and says his forces defeated Sumanguru Kanté at Kirina about 1235, after which Mali gained pre-eminence. The year list calls him Sundiata, leader of Mandingo warriors, and says he defeated Sumanguru of the Susu, captured the old kingdom of Ghana, and expanded Mali. Keita, Mandinka against Mandingo, Kanté, Sosso against Susu, the circa, and the capture of Ghana are not in both.",
+  story: "He beat Sumanguru at Kirina in 1235. Mali grew once that field was won.",
   bio: {
     primary: "Sundiata defeated Sumanguru at Kirina in 1235, and Mali grew after that victory.",
     secondary: "He was the leader who brought a host against Sumanguru and beat him at Kirina in 1235. The town was the place chosen for that trial. Once the rival was mastered, the kingdom he led gained in reach. His part is the command that won Kirina and left Mali wider than it had been.",
@@ -2922,6 +2929,7 @@ export const michaelViii: EraFigure = {
   country: "Byzantine Empire",
   allegiance: "Byzantine Empire",
   note: "Michael’s page spells him Michael VIII Palaiologos, says he recovered Constantinople from the Latin Empire in 1261, and dates his reign as emperor from that year. The year list spells him Michael VIII Palaeologus, calls him Byzantine co-emperor, and says he forced the Latins out of Constantinople in 1261. The spellings, Nicaea, and the emperor-from-1261 wording are not in both.",
+  story: "Year 1261 saw him expel the Latin occupants and recover the capital.",
   bio: {
     primary: "Michael VIII, Byzantine co-emperor, forced the Latins out of Constantinople in 1261.",
     secondary: "He was the ruler who broke a Latin grip on the capital. During 1261 he cleared Constantinople of the occupiers, and the city changed masters under his lead. His part is that clearance, and a capital no longer kept by the side he had removed from it.",
@@ -3059,6 +3067,7 @@ export const alexanderNevsky: EraFigure = {
   country: "Novgorod",
   allegiance: "Novgorod",
   note: "The battle page calls him Prince Alexander Nevsky and places his victory on 5 April 1242. The year list calls him Alexander Nevsky and says he led the Russian army that defeated German crusaders at the Battle of Lake Peipus in 1242. The princely title, the April day, and the word German are not in both.",
+  story: "He led the winning host at Lake Peipus in 1242. Another name for it is the Battle of the Ice.",
   bio: {
     primary: "Alexander Nevsky led the army that won the Battle of Lake Peipus, also called the Battle of the Ice, in 1242.",
     secondary: "He was the leader who brought a host to the lake and beat the army opposite him. Lake Peipus in 1242, the Battle of the Ice, is where that success fell. His part is the command that mastered the encounter and left the other host defeated.",
@@ -3216,6 +3225,7 @@ export const louisIx: EraFigure = {
   country: "France",
   allegiance: "France",
   note: "The crusade page spells the expedition the Eighth Crusade and the illness dysentery, and it dates the death to 25 August 1270 at Tunis. The year list spells him French king Louis IX and says he died of plague in 1270 on the Seventh Crusade against Tunisia. The number of the crusade, the illness, the August day, and Tunis are not in both.",
+  story: "In 1270 the French crown’s holder perished on that expedition. Tunisia was its target.",
   bio: {
     primary: "Louis IX, king of France, died in 1270 while leading a crusade against Tunisia.",
     secondary: "He was the French king who took a crusade as far as Tunisia and died in 1270 before that venture was finished. The expedition was his own to command. Death removed him while Tunisia was still the land the host had been sent against. His part is the leadership that ended there, not a conquest he lived to complete.",
@@ -3421,6 +3431,7 @@ export const brianBoru: EraFigure = {
   country: "Ireland",
   allegiance: "Ireland",
   note: "The battle narrative calls him High King of Ireland and dates his death to 23 April 1014 at Clontarf, near Dublin. The year list calls him Irish king Brian Boru and says he was killed at the Battle of Clontarf fighting Viking rebels from Dublin, and that the Irish triumphed. The April day and the phrase near Dublin are not in both.",
+  story: "He fell at Clontarf in 1014, though his men still won. The beaten side had come from Dublin.",
   bio: {
     primary: "Brian Boru, high king of Ireland, was killed at Clontarf in 1014, and the army he led still defeated the Viking rebels from Dublin.",
     secondary: "He was the ruler of Ireland who took the field at Clontarf in 1014 against Viking rebels from Dublin and the allies with them. He died in the fighting. The men he had brought nevertheless carried the day, so his death and their success belong to the same battle. The life they share is the king who fell at Clontarf while his side won.",

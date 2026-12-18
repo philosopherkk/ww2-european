@@ -680,6 +680,7 @@ export const cambysesII: EraFigure = {
   allegiance: 'Achaemenid Persia',
   note:
     'The two records agree on the conquest and part on the man. The shorter one gives reign dates of 529 to 522 BC, the regency at Babylon in 530, the New Year ritual of 538, and a death in Syria in 522, by his own hand or by accident; it calls the planning Cyrus and the achievement Cambyses. The longer one builds the quarrel from a physician, a substituted bride, and an oath, and charges him with atrocities attributed to madness, which contemporary Egyptian sources suggest must largely be discounted. Sacred animals in the front line are carried by a later writer and are reported as an allegation. Arab water and Greek helpers belong to the shorter record; the substituted bride and the oath belong to the longer one.',
+  story: "That Persian ruler’s oldest boy seized the Nile land in 525 BC. A clash beside Pelusium opened two further cities.",
   bio: {
     primary:
       'Cambyses II was the Persian king who conquered Egypt in 525 BC. Eldest son of Cyrus the Great, he won the battle of Pelusium, then took Heliopolis and Memphis.',
@@ -761,6 +762,7 @@ export const pausanias: EraFigure = {
   country: 'Sparta',
   allegiance: 'Sparta',
   note: 'One account calls him the Spartan general who commanded the allied Greeks at Plataea. The other says the Greek army at Cithaeron was commanded by Pausanias and that the Persians were defeated on the plain north of the city. A month is printed in only one account.',
+  story: "He led the Greek alliance near Plataea in 479 BCE. Persia’s host lost.",
   bio: {
     primary: 'Pausanias commanded the Greek alliance that defeated the Persian army near Plataea in 479 BCE.',
     secondary: 'Pausanias was the Spartan who commanded the allied Greeks at Plataea in 479 BCE. Mardonius led the Persian army he defeated on the plain by the city. One account calls him the general of the alliance and the victory a Greek one, after which Persia left central Greece. The other says the army united under him at Cithaeron and that the decisive battle north of Plataea ended in a Persian defeat. The life they share is his command of that victory.',
@@ -1581,6 +1583,7 @@ export const gelon: EraFigure = {
   country: 'Syracuse',
   allegiance: 'Syracuse',
   note: 'One page gives a reign at Syracuse from 485 BC and a death there in 478, a birth about 540, and a cavalry command under Hippocrates of Gela. The other page does not print those years. Both make him tyrant of Syracuse, ally of Theron of Acragas, and the victor, with Theron, over Hamilcar’s army at Himera in 480 BC.',
+  story: "The Sicilian strongman stood beside an allied partner. Himera in 480 BC broke that Punic host.",
   bio: {
     primary: 'Gelon was tyrant of Syracuse. Allied with Theron of Acragas, he defeated a Carthaginian army under Hamilcar at Himera in 480 BC.',
     secondary: 'Gelon ruled Syracuse while his power in Sicily was still widening. His ally Theron of Acragas captured Himera and expelled its tyrant, Terillus, who asked Carthage to restore him. Hamilcar brought soldiers and a fleet and opened a siege. Gelon mobilised, and the men admitted to the Carthaginian camp were his own. In 480 BC the besiegers were beaten. One page calls the result a decisive victory for Gelon and Theron. The other calls it the beginning of a long Syracusan superiority. The career both describe is the tyrant who answered that siege and won.',
@@ -1599,6 +1602,7 @@ export const brennus: EraFigure = {
   country: 'Senones',
   allegiance: 'Senones',
   note: 'One page prints the defeat as about 387 BC and says he later captured most of Rome. The other dates the battle to 387 or 386 BCE, or 390 on the Varronian count, and names him as the chieftain who directed the attack, while the occupation of the city is told of the Gauls. Geese, a gold ransom, and 18 July are in that shorter page only. The life uses 387 BC because both pages include it.',
+  story: "A Senones chieftain led the Gauls. Rome lost at the Allia in 387 BC.",
   bio: {
     primary: 'Brennus, a Gallic chieftain of the Senones, commanded the army that defeated the Romans at the Allia in 387 BC.',
     secondary: 'Brennus led the Senones, the Gallic people who fought a Roman army at a brook called the Allia. One page dates the defeat to about 387 BC and notes a traditional 390. The other allows 387 or 386, and mentions 390 as an older count. He directed the attack that broke the Roman line, and the city was afterwards in Gallic hands. Sacred geese, a seven-month defence of the Capitol, and a gold ransom belong to the shorter page alone. The life both support is the chieftain who beat Rome at the Allia in 387 BC.',
@@ -1822,6 +1826,7 @@ export const cimon: EraFigure = {
   country: 'Athens',
   allegiance: 'Athens',
   note: 'Wikipedia calls him the Athenian general who won the double battle at the Eurymedon near Aspendos. Livius calls him the Athenian admiral who defeated the Persian navy at the estuary near Aspendus and then attacked the camp. The year is not shared.',
+  story: "Athens’s admiral beat Persia at the Eurymedon mouth near Aspendos. Ships fell first, then the shore camp.",
   bio: {
     primary: 'Cimon, the Athenian admiral, defeated the Persians at the mouth of the Eurymedon near Aspendos, first the fleet and then the camp.',
     secondary: 'Cimon led the allied navy when a Persian armament gathered by a Pamphylian estuary close to Aspendus. He took the ships into the river mouth, scattered the enemy hulls, and drove the crews onto the bank. He then attacked the encampment and broke the army that had been waiting there. The day is remembered as a victory on the water followed at once by a victory on land.',

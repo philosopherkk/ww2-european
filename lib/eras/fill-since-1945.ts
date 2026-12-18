@@ -540,6 +540,7 @@ export const leonidBrezhnev: EraFigure = {
   country: "Soviet Union",
   allegiance: "Soviet Union",
   note: "One page says he warned Dubček to halt the reforms. The other says that on 18 August he announced the intervention for the night of 20 August, and it calls him general secretary. Those acts are not treated as one.",
+  story: "Moscow’s chief was in power when pact troops crossed into Czechoslovakia. The night was 20 August 1968.",
   bio: {
     primary: "Leonid Brezhnev was the Soviet leader when Warsaw Pact armies invaded Czechoslovakia on the night of 20 August 1968.",
     secondary: "Leonid Brezhnev is the Soviet leader both pages name when Warsaw Pact armies invaded Czechoslovakia on the night of 20 August 1968, against Alexander Dubček’s liberal reforms. One page says Brezhnev warned Dubček to stop those reforms, and that the warning was brushed aside. The other says that at a pact meeting on 18 August he announced the intervention would go ahead that night, and it styles him general secretary. The warning and the announcement are not one agreed act. The life keeps the man, the Soviet leadership, and the August invasion.",
@@ -1836,6 +1837,7 @@ export const ronaldReagan: EraFigure = {
   country: 'United States',
   allegiance: 'United States',
   note: 'One page says he ordered the invasion to protect American nationals. The other says he felt compelled to act for the medical students, and that his administration mounted the intervention. The life keeps the president, the day, and the invasion.',
+  story: "The American chief held office during the landing on Grenada. That landing came on 25 October 1983.",
   bio: {
     primary: 'Ronald Reagan was president of the United States when its forces invaded Grenada on 25 October 1983.',
     secondary: 'Ronald Reagan is the American president named for the invasion of Grenada on 25 October 1983. One page says he ordered the forces in, citing danger to American nationals on the island. The other says he felt compelled to act because of medical students there, and that his administration mounted the intervention. The life keeps the president, the day, and the landing. It does not choose between an order and a wider administration.',

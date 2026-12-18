@@ -445,6 +445,7 @@ export const utuHengal: EraFigure = {
   country: 'Uruk',
   allegiance: 'Uruk',
   note: 'One account writes Utu-Hengal and dates the reign about 2119 to 2112 BCE. The other writes Utu-hegal and spells the defeated king Tiriqan.',
+  story: "Uruk’s ruler gathered Sumer and broke Gutian power. Tirigan was their final king.",
   bio: {
     primary: 'Utu-hengal was king of Uruk. He led Sumer against the last Gutian king Tirigan and overthrew Gutian rule.',
     secondary: 'Utu-hengal ruled Uruk and led the cities of Sumer against Tirigan, the last Gutian king. One account says he was victorious after a battle at an unknown location. The other says he vanquished Tiriqan and two generals and overthrew Gutian rule. The spelling of the defeated king’s name is not the same in both. The life they share is the king of Uruk who ended Gutian dominion.',
@@ -511,6 +512,7 @@ export const urNammu: EraFigure = {
   country: 'Ur',
   allegiance: 'Ur',
   note: 'One account writes Ur-Namma as founder about 2112 BCE. The other dates the reign about 2112 to 2095 BCE.',
+  story: "He opened a new royal house at Ur. Its start sits near 2112 BCE.",
   bio: {
     primary: 'Ur-Nammu was first king of the Third Dynasty of Ur, founded about 2112 BCE at Ur.',
     secondary: 'Ur-Nammu founded the Third Dynasty of Ur and ruled from Ur. One account dates the dynasty from about 2112 BCE with him as founder. The other calls him first king of the 3rd dynasty of Ur and dates his reign about 2112 to 2095 BCE. He followed Utu-hengal’s generation in one chronicle. The life they share is the founder-king of that dynasty at Ur.',
@@ -713,6 +715,7 @@ export const gudea: EraFigure = {
   country: 'Lagash',
   allegiance: 'Lagash',
   note: 'One account gives a reign of about 2144 to about 2124 BCE. The other calls him a ruler of Lagash known above all for temple building.',
+  story: "About 2144 BCE this governor held Lagash. Eninnu was rebuilt, and many likenesses remain.",
   bio: {
     primary:
       'Gudea ruled the city of Lagash as its ensi, a governor’s title, about 2144 BCE. He rebuilt the great temple Eninnu and left hundreds of statues of himself.',
