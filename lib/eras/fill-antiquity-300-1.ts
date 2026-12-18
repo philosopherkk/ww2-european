@@ -314,6 +314,7 @@ export const antigonusI: EraFigure = {
   country: 'Macedon',
   allegiance: 'Macedon',
   note: 'One account calls him Monophthalmus and says javelins killed him. The other calls him the One-Eyed and, citing Plutarch, a hail of spears. Both say he was killed at Ipsus in 301 BCE.',
+  story: 'Three rivals overcame him and his son at Ipsus in 301 BCE. He did not survive.',
   bio: {
     primary: 'Antigonus the One-Eyed was killed at Ipsus in 301 BCE, when Lysimachus, Cassander, and Seleucus defeated him and his son Demetrius.',
     secondary: 'Antigonus, called the One-Eyed, fought the successors of Alexander at Ipsus in Phrygia in 301 BCE. He and his son Demetrius were defeated by Lysimachus, Cassander, and Seleucus, and Antigonus was killed. One account says javelins thrown by skirmishers struck him down. The other cites Plutarch for a hail of spears. The life they share is the commander who died in that defeat.',
@@ -386,6 +387,7 @@ export const seleucusI: EraFigure = {
   country: 'Macedon',
   allegiance: 'Macedon',
   note: 'One account calls him ruler of Babylonia and Persia. The other says he had taken the eastern satrapies and built a power of his own. Both name him among the victors at Ipsus in 301 BCE.',
+  story: 'He joined two allies and broke Antigonus at Ipsus in 301 BCE. The loser died.',
   bio: {
     primary: 'Seleucus was one of the three commanders who defeated Antigonus and Demetrius at Ipsus in 301 BCE, and Antigonus was killed.',
     secondary: 'Seleucus I Nicator fought at Ipsus in 301 BCE with Lysimachus and Cassander. Together they defeated Antigonus and Demetrius, and Antigonus was killed. One account calls Seleucus the ruler of Babylonia and Persia. The other says he had already taken the eastern satrapies and made a realm of his own. Those lands are not named alike. The life they share is his place in the victory at Ipsus.',
@@ -404,6 +406,7 @@ export const marcusCrassus: EraFigure = {
   country: 'Roman Republic',
   allegiance: 'Roman Republic',
   note: 'One account says he died in June, or on 9 June by Ovid, after a desert march. The other says 53 BCE with no month, denies a desert, and says he was captured before he was killed. Both say Surena defeated him at Carrhae and that he was killed.',
+  story: 'Surena cut him down at Carrhae in 53 BCE. That town is Harran.',
   bio: {
     primary: 'Marcus Licinius Crassus, a Roman triumvir, was defeated and killed by Surena at Carrhae, the town of Harran, in 53 BCE.',
     secondary: 'Crassus was a member of the Roman triumvirate who led an army against Parthia. In 53 BCE Surena defeated him near Carrhae, which both accounts identify with Harran, and Crassus was killed. One account adds June, a desert, and the loss of most of the army. The other has him seized at a parley and killed, and it will not call the country a desert. The life they share is the triumvir who died in that defeat.',
@@ -516,6 +519,7 @@ export const marcusAgrippa: EraFigure = {
   country: 'Roman Republic',
   allegiance: 'Roman Republic',
   note: 'One account calls him Marcus Vipsanius Agrippa and gives him a large share of the fleet. The other calls him Octavian’s admiral and right-hand man. Both place him at Actium on 2 September 31 BCE, on the side that won.',
+  story: 'He directed vessels for Octavian off Actium on 2 September 31 BCE. Antony and Cleopatra lost.',
   bio: {
     primary: 'Marcus Agrippa commanded ships for Octavian and helped defeat Mark Antony and Cleopatra at Actium on 2 September 31 BCE.',
     secondary: 'Agrippa was Octavian’s admiral at the naval battle of Actium on 2 September 31 BCE. He fought on the side that beat Mark Antony and Cleopatra. One account says he led Octavian’s fleet and had already cut Antony’s route south. The other says he seized positions in the Peloponnese and then defeated the ships Antony left behind. The life they share is the commander who won at sea with Octavian.',

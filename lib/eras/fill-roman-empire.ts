@@ -220,6 +220,7 @@ export const alaric_i: EraFigure = {
   country: "Visigoths",
   allegiance: "Visigoths",
   note: "One account says Easter 6 April 402 at Pollentia. The other agrees on April 6, 402, and a forced withdrawal. Later sacks of Rome belong to later years.",
+  story: 'Gothic warriors under him lost at Pollentia in April 402. The winner was Stilicho.',
   bio: {
     primary: "On 6 April 402 Alaric I led the Visigoths at Pollentia and was defeated by Stilicho.",
     secondary: "Alaric commanded the Visigothic army in Italy during the Gothic War of 401\u2013403. A battle narrative says he fought Stilicho at Pollentia on 6 April 402 and was beaten. His Britannica life agrees he was defeated there on April 6, 402, and withdrew from the peninsula. Captured family members appear once. The life they share is Gothic kingship and defeat at Pollentia in 402.",
@@ -1139,6 +1140,7 @@ export const barKokhba: EraFigure = {
   country: 'Judaea',
   allegiance: 'Judaea',
   note: 'Wikipedia uses Simon bar Kokhba and Betar, and dates the revolt 132 to 136. Britannica uses Bar Kokhba and Bethar, and dates the revolt 132 to 135. The death at that fortress in 135 is in both.',
+  story: 'He headed a rising in Judaea from 132. Death came at Bethar in 135, once the holy city had fallen.',
   bio: {
     primary: 'Bar Kokhba led the Jewish revolt in Judaea from 132. In 135 he was slain at Bethar after Jerusalem fell, and the rebellion ended.',
     secondary: 'Bar Kokhba was the leader of the Jewish rebellion against Rome in Judaea. The rising began in 132. In 135, after Jerusalem had fallen, he was killed at the fortress of Bethar, southwest of the city, and the revolt was crushed.',

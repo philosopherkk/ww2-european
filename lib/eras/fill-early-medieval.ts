@@ -395,6 +395,7 @@ export const athelstan: EraFigure = {
   country: 'England',
   allegiance: 'England',
   note: 'One account spells him Æthelstan and the other Athelstan. Both place his victory at Brunanburh in 937, with his brother Edmund, over Constantine II, Owain, and Olaf. The site is Bromborough in one account and uncertain in the other.',
+  story: 'With his brother Edmund he broke the coalition at Brunanburh in 937.',
   bio: {
     primary:
       'Æthelstan, also called Athelstan, was the English king who in 937, with his brother Edmund, defeated the coalition of Constantine, Owain, and Olaf at Brunanburh.',
@@ -416,6 +417,7 @@ export const ngoQuyen: EraFigure = {
   country: 'Vietnam',
   allegiance: 'Vietnam',
   note: 'One account spells him Ngô Quyền and the other Ngo Quyen. Both say he defeated the Chinese at the Bach Dang, or Bạch Đằng, River in 938 and that Chinese rule ended. Southern Han, a naval fight, and December are in only one.',
+  story: 'A force from China lost on that river in 938. Outside rule in that land then closed.',
   bio: {
     primary:
       'Ngô Quyền, also spelled Ngo Quyen, defeated a Chinese force at the Bạch Đằng River in 938, and Chinese rule in that part of Vietnam ended.',
@@ -2482,6 +2484,7 @@ export const aliIbnAbiTalib: EraFigure = {
   country: 'Rashidun Caliphate',
   allegiance: 'Ali',
   note: 'One page calls him the fourth Rashidun caliph and dates 8 December 656. The other calls him the fourth caliph and dates his march to the autumn of 656. Both have him defeat the rebels near Basra at the Battle of the Camel. Strengths stay out of the life.',
+  story: 'The Meccan column lost near Basra in 656. That camel-named fight made him the winner.',
   bio: {
     primary: 'Ali defeated the rebels near Basra in 656 at the Battle of the Camel, after they had marched from Mecca. He was the victor.',
     secondary: 'Ali is the caliph both accounts send against rebels who had left Mecca for Basra in 656. The fight near that city is the Battle of the Camel. He tried to avoid a battle between Muslims, and the talks failed. He then defeated Aisha, Talha, and Zubayr. One page dates a day in December and calls him the fourth Rashidun caliph. The other dates his march to the autumn. The life they share is his command at that victory.',
@@ -3395,6 +3398,7 @@ export const hughCapet: EraFigure = {
   country: 'France',
   allegiance: 'France',
   note: 'The royal life adds a birth about 941, a death on 24 October 996, a father Hugh the Great, and crownings at Noyon and Paris. The chronology has the death of Louis V and the succession in 987, and calls Hugh the first Capetian king of France. The birth, the death-day, the father, and the churches stay out of the life.',
+  story: 'He took the Frankish crown in 987 after Louis V died. The western Carolingian line ended, and his house began.',
   bio: {
     primary: 'Hugh Capet became king of the Franks in 987, when Louis V, the last Carolingian king of the West Franks, died. Hugh was the first king of the Capetian line.',
     secondary: 'Hugh Capet is the man who followed Louis V in 987. Louis was the last Carolingian king of the West Franks, and his death left the crown to Hugh. Hugh became king of the Franks and the first of the Capetian kings, founder of that royal house. The life they share is the accession of 987, not a birth year or a later reign.',
@@ -3618,6 +3622,7 @@ export const muawiya: EraFigure = {
   country: 'Syria',
   allegiance: 'Syria',
   note: 'The battle page calls him the Umayyad governor of Syria. The survey calls him the threat from the Umayyads and later an unofficial caliph in Damascus after Ali rejected the judges. The governorship, Damascus, and that later rank stay out of the life.',
+  story: 'Syrian troops under him faced Ali at Siffin in 657. Talks near Raqqa came before a field death.',
   bio: {
     primary: 'Mu’awiya commanded the Syrians who faced the caliph Ali at Siffin, near Raqqa, in 657. He pressed the fight into arbitration before a victor was slain on the field.',
     secondary: 'Mu’awiya led the Syrian host at Siffin in 657, near Raqqa, opposite Ali. While the action was unfinished he insisted on arbitration, and the caliph consented. His part that year is the command of those Syrians and the insistence that judges take the quarrel.',
@@ -3736,6 +3741,7 @@ export const anLushan: EraFigure = {
   country: 'Tang dynasty',
   allegiance: 'An Lushan',
   note: 'The rebellion page makes him jiedushi of Taiyuan and has his own son among those who killed him. The chronology makes him governor of three frontier provinces and has his own men assassinate him in 757. The office, the killer, and 757 stay out of the life.',
+  story: 'The Tang seat emptied in 755 as its emperor fled. Murder took him, yet unrest lasted until 763.',
   bio: {
     primary: 'An Lushan marched on the Tang capital Chang’an in 755, and the emperor fled. He was assassinated while the rising he began continued until 763.',
     secondary: 'An Lushan is the Tang general who, in 755, led soldiers toward Chang’an. The emperor left the capital during 755 and 756 as that advance developed. An Lushan was assassinated before the war ended, and the rising ran on until 763. The life is that march, that flight, and his death during a conflict that outlasted him.',
@@ -5396,6 +5402,7 @@ export const pepinTheShort: EraFigure = {
   country: 'Franks',
   allegiance: 'Franks',
   note: 'One page anoints him at Soissons in 751 and at Saint-Denis in 754, and it calls him mayor of the palace before the deposition. The chronology says that in 751 he deposed Childeric III and became king of the Franks. The town, the second rite, and the mayoral title stay out of the life.',
+  story: 'He removed Childeric III in 751 and took the Frankish crown.',
   bio: {
     primary: 'Pepin the Short deposed Childeric III in 751 and became king of the Franks.',
     secondary: 'Pepin the Short is the Frankish king who took the crown in 751 by deposing Childeric III. The life is that removal and that accession. He ended Childeric’s kingship and began his own in the same year, inside the kingdom of the Franks. The man and the year and the deposed king are the whole of what the two reports share.',
@@ -5860,6 +5867,7 @@ export const vladimirI: EraFigure = {
   country: 'Kievan Rus',
   allegiance: 'Kievan Rus',
   note: 'Medievalists.net spells him Volodymyr of Kyiv and says he was baptised at Cherson. The chronology spells him Vladimir I and pairs the conversion with his marriage to Anne. The conversion page spells him Vladimir the Great. The life keeps Vladimir, the baptism at Cherson, and the marriage in 988.',
+  story: 'The Kievan ruler accepted baptism at Cherson in 988. His bride was the emperor’s sister Anne.',
   bio: {
     primary: 'Vladimir was the prince of Kiev who, in 988, was baptised at Cherson and married Anne, sister of the emperor Basil II.',
     secondary: 'Vladimir is the prince of Kiev remembered for a baptism and a marriage in the same year. In 988 he was baptised at Cherson and took as his wife Anne, the sister of Basil II. The life is that conversion and that wedding, not a reign told battle by battle. Cherson is the city of the baptism. He is the prince who accepted Christianity there and entered the emperor’s family.',

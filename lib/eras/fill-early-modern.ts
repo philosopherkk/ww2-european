@@ -63,6 +63,7 @@ export const tokugawaIeyasu: EraFigure = {
   "country": "Japan",
   "allegiance": "Tokugawa",
   "note": "One account says he received the title of shogun in 1603 from Emperor Go-Yozei, and that he died on 1 June 1616. The battle narrative does not print that ceremony or that death. Both place his victory at Sekigahara on 21 October 1600 at the start of Tokugawa rule lasting until 1868.",
+  "story": "Ishida Mitsunari lost at Sekigahara on 21 October 1600. The winner’s house ruled until 1868.",
   "bio": {
     "primary": "On 21 October 1600 Tokugawa Ieyasu defeated Ishida Mitsunari at Sekigahara, and the Tokugawa rule that followed lasted until 1868.",
     "secondary": "Tokugawa Ieyasu was the lord who broke Ishida Mitsunari’s Toyotomi coalition at Sekigahara on 21 October 1600. One life calls him the founder and first shogun of the regime that then ruled Japan until the Meiji Restoration in 1868. The battle narrative calls the same victory the beginning of that shogunate and carries it to 1868, without the later ceremony. He is remembered here for the dated victory and for the rule both records attach to it.",
@@ -139,6 +140,7 @@ export const babur: EraFigure = {
   "country": "Mughals",
   "allegiance": "Mughals",
   "note": "One account gives his birth as 14 February 1483 at Andijan and his death as 26 December 1530. The battle narrative does not print those dates. One account spells a longer personal name, Zahir-ud-din Mohammad Babur. Both call him Babur and place his victory at Panipat on 21 April 1526.",
+  "story": "The Lodi monarch died at Panipat in April 1526. Mughal power in India began there.",
   "bio": {
     "primary": "On 21 April 1526 Babur defeated and killed Ibrahim Lodi at Panipat, and that victory began Mughal rule in India.",
     "secondary": "Babur led the army that fought Ibrahim Lodi, sultan of Delhi, at the First Battle of Panipat on 21 April 1526. Ibrahim was killed, and the army that had marched with him was broken. One life says Babur then founded the Mughal empire and dynasty, while a later ruler enlarged it. The battle narrative says the same day began Mughal rule in India. His life here is that command and that founding victory, not the campaigns that followed.",
@@ -297,6 +299,7 @@ export const janSobieski: EraFigure = {
   "country": "Poland",
   "allegiance": "Poland",
   "note": "One account calls him John III Sobieski, king of the Polish–Lithuanian Commonwealth, and gives him overall command. The other calls him Jan Sobieski, the Polish king, and says he brought about 23,000 soldiers. Both give him command of the army that fought the Ottomans before Vienna on 12 September 1683.",
+  "story": "Poland’s king led the host that beat the Ottomans before Vienna. The day was 12 September 1683.",
   "bio": {
     "primary": "On 12 September 1683 Jan Sobieski, the Polish king, commanded the army that defeated the Ottomans before Vienna.",
     "secondary": "Jan Sobieski was the Polish king who commanded the army that relieved Vienna. On 12 September 1683 his force met the Ottoman besiegers in open battle and defeated them. One account uses this form of his name and calls him the chief commander of the rescue. The other calls him John III Sobieski and places the same command over a wider imperial and Polish coalition. The life here is that command and the Ottoman defeat, not a count of his soldiers.",
@@ -542,6 +545,7 @@ export const yiSunSin: EraFigure = {
   "country": "Joseon",
   "allegiance": "Joseon",
   "note": "One account gives his birth as 28 April 1545 and says a bullet killed him at Noryang in December 1598. The battle narrative does not print that birth or that death. A civil day for Myeongnyang, 26 October 1597, is likewise in one account only. Both place his victory, with 13 ships, in October 1597.",
+  "story": "Thirteen ships under this admiral won at Myeongnyang. A far larger Japanese fleet lost in October 1597.",
   "bio": {
     "primary": "In October 1597 Admiral Yi Sun-sin, with 13 ships, defeated a much larger Japanese fleet at Myeongnyang.",
     "secondary": "Yi Sun-sin was the Korean admiral restored to command after his country’s fleet had been shattered during Japan’s invasion. In October 1597 he fought at Myeongnyang with 13 ships and defeated a Japanese fleet that both accounts call far larger. One account dates the day inside that month and spells an earlier defeat Chilcheollyang. The other keeps the month and spells that disaster Chilchon. He is remembered here for the October victory and for the 13 ships with which he won it.",
@@ -873,6 +877,7 @@ export const suleimanI: EraFigure = {
   "country": "Ottoman Empire",
   "allegiance": "Ottoman Empire",
   "note": "One account calls him Suleiman the Magnificent and says that after Mohács he occupied most of Hungary and gave it to John Zapolya. The battle accounts call him Sultan Suleiman the Magnificent, record the defeat of Louis II, and describe a partition that also includes the Habsburgs. The gift of the kingdom to one prince is not the same claim as that partition.",
+  "story": "The Hungarian monarch lost at Mohács in August 1526. A sultan’s victory decided that day.",
   "bio": {
     "primary": "On 29 August 1526 Sultan Suleiman defeated King Louis II of Hungary at the Battle of Mohács.",
     "secondary": "Suleiman, called the Magnificent, was the Ottoman sultan in command when an army went up the Danube and broke Louis II at Mohács on 29 August 1526. A life of the sultan says he then occupied most of Hungary. The battle accounts move from the victory to the king’s death and to a partition shared with the Habsburgs. Giving the whole land to one later prince is a claim of the life alone. This life is the command, and the dated defeat of Louis.",
@@ -976,6 +981,7 @@ export const odaNobunaga: EraFigure = {
   "country": "Japan",
   "allegiance": "Oda",
   "note": "One account dates his birth 23 June 1534 and his death 21 June 1582. The battle account does not print those days. Both place him, with Tokugawa Ieyasu, at the victory of Nagashino on 28 June 1575.",
+  "story": "Beside his ally he overcame the Takeda leader at Nagashino. The force numbered 38,000 in June 1575.",
   "bio": {
     "primary": "On 28 June 1575 Oda Nobunaga and Tokugawa Ieyasu defeated Takeda Katsuyori at Nagashino with 38,000 men.",
     "secondary": "Oda Nobunaga was the ally who came to Nagashino with Tokugawa Ieyasu and beat Takeda Katsuyori on 28 June 1575. Both accounts give that allied army as 38,000. One life says the Takeda were broken by arquebuses fired in turn. The battle account names the same weapons, then treats the familiar explanation of the victory as disputed. He is recorded here for the alliance and for the dated win, not for a gun drill that the two accounts do not settle.",
@@ -1076,6 +1082,7 @@ export const williamIii: EraFigure = {
   "country": "England",
   "allegiance": "Williamites",
   "note": "One account calls him King William III and says his army defeated James at the Boyne. The other calls him William of Orange as well as King William III, and calls the battle militarily indecisive even while describing his infantry’s success at the ford. Both place him at the Boyne on 1 July 1690, after a landing at Carrickfergus.",
+  "story": "The two monarchs clashed at the Boyne in July 1690. The loser fled and stayed away.",
   "bio": {
     "primary": "On 1 July 1690 King William III fought James II at the Boyne, and James fled and did not return.",
     "secondary": "William III was the king who met his deposed predecessor, James II, at the Boyne on 1 July 1690. He had landed at Carrickfergus and marched south into Ireland. One account says his army won the day. The other says the fighting was militarily indecisive, even though his troops crossed the river, and that James then fled the country for good. The life shared by the two accounts is the march, the battle, and a rival who did not come back.",
@@ -1184,6 +1191,7 @@ export const peterI: EraFigure = {
   "country": "Russia",
   "allegiance": "Russia",
   "note": "One account dates Poltava 8 July 1709 and says he commanded the Russian army, against Carl Gustaf Rehnskiöld. The other dates it 27 June 1709 and calls him Peter the Great, without naming that Swedish general. Both place his side’s victory in 1709.",
+  "story": "His side broke the Swedish host at Poltava in 1709.",
   "bio": {
     "primary": "Peter I was the Russian tsar whose side defeated Charles XII’s Swedish army at Poltava in 1709.",
     "secondary": "Peter I, also called Peter the Great, ruled Russia against Charles XII. Charles invaded, made for Moscow, and was turned aside into Ukraine, where the winter of 1708 and 1709 stalled the advance. In 1709 the Swedish army was beaten at Poltava and Charles went into exile in the Ottoman Empire. One account of the battle says Peter commanded the Russian army that day. His life names the defeat and the exile without a separate Swedish general. The career both records support is his resistance to that invasion and the victory of 1709.",
@@ -1208,6 +1216,7 @@ export const charlesXii: EraFigure = {
   "country": "Sweden",
   "allegiance": "Sweden",
   "note": "One account dates Poltava 8 July 1709 and says Carl Gustaf Rehnskiöld commanded the Swedish army that day, while Charles escaped. The other dates it 27 June 1709 and calls the defeat the end of Charles’s campaign. The day stays out of the life.",
+  "story": "Sweden’s king invaded Russia. After Poltava in 1709 he lived in exile under the Ottomans.",
   "bio": {
     "primary": "Charles XII of Sweden invaded Russia and, after the defeat at Poltava in 1709, went into exile in the Ottoman Empire.",
     "secondary": "Charles XII was the Swedish king who carried the war into Russia. He marched towards Moscow, was forced away from that aim, and entered Ukraine. Winter in 1708 and 1709 halted him. In 1709 his army was defeated at Poltava, the campaign ended, and he went into exile in the Ottoman Empire. One account names Carl Gustaf Rehnskiöld as the Swedish commander on the day and dates it 8 July. The other dates 27 June and does not name that general. The life they share is the invasion, the defeat at Poltava in 1709, and the exile.",
@@ -1545,6 +1554,7 @@ export const oliverCromwell: EraFigure = {
   "country": "England",
   "allegiance": "Parliament",
   "note": "One account says he commanded the New Model Army with Sir Thomas Fairfax. The other calls him Fairfax’s deputy and the commander of the Parliamentary right wing. Both place him at Naseby on 14 June 1645.",
+  "story": "Beside Fairfax he stood in the remodelled host. The king’s men were shattered at Naseby in June 1645.",
   "bio": {
     "primary": "Oliver Cromwell served with Sir Thomas Fairfax in the New Model Army that destroyed the royalist army at Naseby on 14 June 1645.",
     "secondary": "Oliver Cromwell was a Parliamentary commander at Naseby in the English Civil War. On 14 June 1645 the New Model Army destroyed King Charles I’s royalist army in Northamptonshire. One account says Fairfax and Cromwell commanded that army together. The other calls Cromwell Fairfax’s deputy and gives him the Parliamentary right wing. The life they share is his place in that army at Naseby on the day the royalists were destroyed.",

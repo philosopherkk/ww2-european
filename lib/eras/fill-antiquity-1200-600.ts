@@ -206,6 +206,7 @@ export const sennacherib: EraFigure = {
   country: 'Assyria',
   allegiance: 'Assyria',
   note: 'Both accounts make him king of Assyria from 705 to 681 BCE. One dates his death to 20 October 681 BC and calls it an assassination. The other dates the death to January 681 BCE. The day and the manner are not shared, so only the year 681 is kept. Both place the siege of Jerusalem in 701 BCE.',
+  story: 'Assyria’s ruler invested the holy city in 701 BCE. The walls held, and he never took it.',
   bio: {
     primary: 'Sennacherib was king of Assyria from 705 to 681 BCE. In 701 BCE he besieged Jerusalem and did not capture the city.',
     secondary: 'Sennacherib ruled Assyria from 705 until his death in 681 BCE. In 701 BCE he campaigned in the west and besieged Jerusalem, the capital of Judah, without taking it. One account calls that siege aborted. The other says the city was spared while other rebel cities were taken. A payment, and the month of his death, are not printed alike, so they are omitted. The life they share is the reign from 705 to 681 and the siege of 701.',

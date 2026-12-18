@@ -412,6 +412,7 @@ export const alfredOfWessex: EraFigure = {
   "role": "king",
   "country": "Wessex",
   "allegiance": "Wessex",
+  "story": "Wessex broke Guthrum at Edington in 878. Baptism followed the loss.",
   "bio": {
     "primary": "In 878 King Alfred of Wessex defeated Guthrum’s army at Edington, and Guthrum then accepted baptism.",
     "secondary": "Alfred was king of Wessex when Guthrum’s army threatened the kingdom. In 878 he won a decisive victory at Edington. The defeated leader accepted Christian baptism. One record names a marshland refuge before the battle, and the other does not.",
@@ -436,6 +437,7 @@ export const guthrum: EraFigure = {
   "role": "leader",
   "country": "the army at Edington",
   "allegiance": "the army Alfred defeated",
+  "story": "His host lost at Edington in 878. Christian baptism followed the defeat.",
   "bio": {
     "primary": "Guthrum led the army that King Alfred defeated at Edington in 878, and he then accepted Christian baptism.",
     "secondary": "Guthrum commanded the army opposite Alfred at Edington. In 878 that army was beaten, and Guthrum accepted baptism. One record calls him a Viking leader and speaks of a later treaty. The other calls him king and describes a settlement the following year.",
@@ -460,6 +462,7 @@ export const charlemagne: EraFigure = {
   "role": "emperor",
   "country": "Franks",
   "allegiance": "Franks",
+  "story": "The Frankish monarch took the Roman imperial title in the year 800.",
   "bio": {
     "primary": "Charlemagne, king of the Franks, became emperor of the Romans in the year 800.",
     "secondary": "Charlemagne was king of the Franks and, from 800, emperor of the Romans. One record describes a Christmas coronation in Rome by Pope Leo III. The other gives the imperial years as 800 to 814 without that scene. The year and the title are the shared life.",
@@ -484,6 +487,7 @@ export const theodoreRoosevelt: EraFigure = {
   "role": "president",
   "country": "United States",
   "allegiance": "United States",
+  "story": "He assisted the settlement made at Portsmouth. Fighting between Russia and Japan stopped in 1905.",
   "bio": {
     "primary": "President Theodore Roosevelt helped arrange the Treaty of Portsmouth, which ended the Russo-Japanese War in 1905.",
     "secondary": "Theodore Roosevelt was president of the United States when Japan and Russia ended their war of 1904 to 1905. He mediated the talks at Portsmouth, New Hampshire, and the Treaty of Portsmouth was the peace. One record dates a signature to September, and the other does not.",
@@ -532,6 +536,7 @@ export const johnFKennedy: EraFigure = {
   "role": "president",
   "country": "United States",
   "allegiance": "United States",
+  "story": "The republic was under his lead. In October 1962 he exposed launch sites on Cuba. Naval vessels then circled the island.",
   "bio": {
     "primary": "John Kennedy led the United States. On 22 October 1962 he told the country about rocket sites in Cuba and put warships around the island.",
     "secondary": "John F. Kennedy was president of the United States during the Cuban missile crisis. On 22 October 1962 he told the public about the Soviet bases and ordered a naval quarantine of Cuba. On 28 October the Soviet side said the missiles would be removed.",
@@ -555,6 +560,7 @@ export const nikitaKhrushchev: EraFigure = {
   "role": "Soviet leader",
   "country": "Soviet Union",
   "allegiance": "Soviet Union",
+  "story": "In late October 1962 he promised withdrawal. The rockets on Cuba would come down and go.",
   "bio": {
     "primary": "On 28 October 1962 Nikita Khrushchev said the Soviet missiles in Cuba would be dismantled and removed.",
     "secondary": "Nikita Khrushchev led the Soviet side in the Cuban missile crisis of October 1962. He answered President Kennedy’s quarantine, announced on 22 October, and on 28 October he stated publicly that the missiles would be dismantled and taken out of Cuba.",

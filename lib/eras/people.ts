@@ -408,6 +408,7 @@ const abdAlRahman: EraFigure = {
   country: 'Umayyad',
   allegiance: 'Umayyad',
   note: 'Both accounts also call him al-Ghafiqi. One prints the day as 10 October 732. The other gives October 732 and does not print a day.',
+  story: 'The opposing commander crushed that army in October 732. Death came between Tours and Poitiers.',
   bio: {
     primary:
       'In October 732 Abd al-Rahman led the Umayyad army that Charles Martel defeated between Tours and Poitiers, and he was killed.',
@@ -431,6 +432,7 @@ const haroldHardrada: EraFigure = {
   country: 'Norway',
   allegiance: 'Norway',
   note: 'One account spells him Harold Hardrada. The other spells him Harald Hardrada.',
+  story: 'The Norwegian monarch fell at Stamford Bridge in September 1066. The English victor had beaten him.',
   bio: {
     primary:
       'On 25 September 1066 King Harold defeated Hardrada, King of Norway, at Stamford Bridge, and Hardrada was killed.',

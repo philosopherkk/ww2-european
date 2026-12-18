@@ -1448,6 +1448,7 @@ export const gaiusMarius: EraFigure = {
   country: 'Roman Republic',
   allegiance: 'Roman Republic',
   note: 'The 1911 life gives his birth as 155 BC and Wikipedia as about 157 BC, so no birth year is asserted. Both give his death in 86 BC and place his family at Cereatae near Arpinum. The 1911 life calls the consulship of 101 his fifth. Wikipedia says he held the office every year from 104 to 100. The repeated consulships are the shared fact.',
+  story: 'A farmer’s son from near Arpinum beat the Teutones in 102 BC. He beat the Cimbri at Vercellae in 101 BC.',
   bio: {
     primary: 'Gaius Marius came from a farming family near Arpinum. He defeated the Teutones at Aquae Sextiae in 102 BC and the Cimbri at Vercellae in 101 BC.',
     secondary: 'Marius was born among smallholders at Cereatae, in the district of Arpinum, and rose as a soldier before he held high office. After the war with Jugurtha he received the command against the Cimbri and the Teutones. In 102 BC he defeated the Teutones and the Ambrones at Aquae Sextiae. In the following year he defeated the Cimbri on the Raudian plain near Vercellae. Rome elected him consul again for the year of that second victory.',
@@ -1472,6 +1473,7 @@ export const luciusCorneliusSulla: EraFigure = {
   country: 'Roman Republic',
   allegiance: 'Roman Republic',
   note: 'Wikipedia dates Porta Collina to 1 November 82 BC. The 1911 life dates the year’s campaign, including that rout, to 82, and does not print the day. Plutarch tells the afternoon and the night without a calendar date. The killing of prisoners is placed differently, in the Villa Publica and in the circus, and is left out of the life.',
+  story: 'Pontius Telesinus broke before him at Porta Collina in 82 BC. Rome then lay in his hands.',
   bio: {
     primary: 'Lucius Cornelius Sulla routed Pontius Telesinus at Porta Collina in 82 BC. The victory made him master of Rome.',
     secondary: 'Sulla returned from the East to fight the Marian government in Italy. In 82, after beating the younger Marius near Praeneste, he marched on Rome and met a Samnite army under Pontius Telesinus at Porta Collina. The battle was hard. His left wing was driven in, and Crassus carried the right. By the end of the fight the Samnites were routed, the civil war was over, and Sulla was master of Rome and of the Roman world.',

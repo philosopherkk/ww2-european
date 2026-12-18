@@ -277,6 +277,7 @@ export const porus: EraFigure = {
   country: 'India',
   allegiance: 'India',
   note: 'Both accounts name Porus as the Indian king whom Alexander defeated at the Hydaspes in 326 BCE. One says he was left in power after the battle. The other treats the fight as famous for his elephants.',
+  story: 'Alexander overcame him beside the Hydaspes during 326 BCE.',
   bio: {
     primary: 'Porus was the Indian ruler whom Alexander defeated at the Hydaspes in 326 BCE.',
     secondary:

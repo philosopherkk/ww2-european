@@ -163,6 +163,7 @@ export const constantineI: EraFigure = {
   "country": "Roman Empire",
   "allegiance": "Roman Empire",
   "note": "One account calls him a Roman emperor and dates the battle to 28 October 312, saying Maxentius drowned in the Tiber. The other says Constantine killed Maxentius at the Battle of the Milvian Bridge in 312, and it does not give Constantine the imperial title.",
+  "story": "Victory at the Milvian Bridge came in 312. His rival emperor perished.",
   "bio": {
     "primary": "In 312 Constantine won the Battle of the Milvian Bridge, and Maxentius, the Roman emperor he fought, was killed.",
     "secondary": "Constantine won the Battle of the Milvian Bridge in the year 312, and the Roman emperor Maxentius was killed in that contest. A chronicle of the campaign dates the clash to 28 October, sets the bridge over the Tiber, and says the defeated ruler drowned. A life of Maxentius states the killing and the year without that day or that river, and it does not call Constantine emperor in the same sentence. Shared ground is the victory, the death of his opponent, the bridge, and the year.",
@@ -211,6 +212,7 @@ export const caoCao: EraFigure = {
   "country": "China",
   "allegiance": "Northern China",
   "note": "One account calls his defeat a naval battle on the Yangtze in the winter of 208–209. The other dates the Battle of Red Cliffs to 208 and gives his life as 155 to 220.",
+  "story": "Two allied commanders overcame him in 208. One name for the fight is Chibi.",
   "bio": {
     "primary": "In 208 the northern warlord Cao Cao was defeated at the Battle of Red Cliffs, also called Chibi, by Liu Bei and Sun Quan.",
     "secondary": "Cao Cao was the northern warlord defeated at the Battle of Red Cliffs, also called Chibi, in 208. Liu Bei and Sun Quan led the southern alliance that beat him. One record calls the fight naval, places it on the Yangtze, and stretches the season from the winter of 208 into 209. The other says the southern coalition drove him back north and ended his hope of unifying China, and it prints a life from 155 to 220. The life they share is his command of the northern side and his defeat in 208.",
@@ -235,6 +237,7 @@ export const liuBei: EraFigure = {
   "country": "China",
   "allegiance": "Southern alliance",
   "note": "One account names Liu Qi beside him and calls the battle naval, on the Yangtze, in the winter of 208–209. The other marks Liu Bei’s death in 223 and does not use those words for the fight.",
+  "story": "Beside his ally he headed that southern alliance in 208. The opposing army failed on the cliffs.",
   "bio": {
     "primary": "Liu Bei, with Sun Quan, led the southern alliance that defeated Cao Cao at the Battle of Red Cliffs in 208.",
     "secondary": "Liu Bei was a commander of the southern alliance at the Battle of Red Cliffs, also called Chibi, in 208. With Sun Quan he defeated the northern warlord Cao Cao. One record adds Liu Qi, calls the action naval, and sets it on the Yangtze in the winter of 208 to 209. The other names Liu Bei’s death in 223 and says the allies afterwards held their regions, without that third commander or that river. The life they share is his place in the alliance and the victory over Cao Cao in 208.",
@@ -259,6 +262,7 @@ export const sunQuan: EraFigure = {
   "country": "China",
   "allegiance": "Southern alliance",
   "note": "One account places the battle on the Yangtze in the winter of 208–209. The other marks Sun Quan’s death in 252 and calls him king of Eastern Wu only in the later settlement.",
+  "story": "With an ally he led the southern side in 208. Cao Cao lost at Chibi.",
   "bio": {
     "primary": "Sun Quan, with Liu Bei, commanded the southern allies who defeated Cao Cao at Red Cliffs, also called Chibi, in 208.",
     "secondary": "Sun Quan commanded the southern alliance with Liu Bei when they defeated Cao Cao at the Battle of Red Cliffs, or Chibi, in 208. One record sets that fight on the Yangtze, calls it naval, and dates a winter running from 208 into 209. The other marks Sun Quan’s death in 252 and says he was afterwards king of Eastern Wu, a later title it does not require for the battle itself. The life they share is his allied command and the victory over the northern warlord in 208.",
@@ -283,6 +287,7 @@ export const shapurI: EraFigure = {
   "country": "Persia",
   "allegiance": "Sasanian dynasty",
   "note": "One account says he kept Valerian a prisoner for life and calls Edessa modern Urfa, and it dates Shapur’s death to 272. The other gives a reign of 239 to 270, places the battle west of Carrhae and Edessa, and mentions a force later specified as 70,000.",
+  "story": "This Sasanian monarch beat Valerian at Edessa in 260. The Roman leader became a captive.",
   "bio": {
     "primary": "In 260 the Sasanian king Shapur defeated Valerian at Edessa and took the Roman leader prisoner.",
     "secondary": "Shapur, a Sasanian king, defeated Valerian at Edessa in 260 and captured him during the war with Rome. One record says the king kept that prisoner for the rest of his life, names modern Urfa, and dates Shapur’s own death to 272. The other gives the reign as 239 to 270, sets a great battle on the far side of Carrhae and Edessa, and speaks of a force later put at 70,000. The life they share is the Sasanian kingship, the victory at Edessa, and the capture of Valerian in 260.",
@@ -307,6 +312,7 @@ export const valerian: EraFigure = {
   "country": "Roman Empire",
   "allegiance": "Roman Empire",
   "note": "One account says Shapur kept him a prisoner for the rest of his life. The other says he was taken with his officers and led away, and it does not describe his death.",
+  "story": "Shapur’s Sasanian force broke him at Edessa in 260. He left the field a captive.",
   "bio": {
     "primary": "In 260 Valerian was defeated by the Sasanian king Shapur at Edessa and was taken prisoner.",
     "secondary": "Valerian fought the Sasanian king Shapur at Edessa in 260, lost, and was captured. One record says he had earlier repulsed Shapur and that, after Edessa, the king kept him prisoner until death. The other, in the king’s report, has Valerian come against the besiegers and then be taken with his officers. It does not tell how the captive died. The life they share is the defeat at Edessa and the captivity that followed in 260.",

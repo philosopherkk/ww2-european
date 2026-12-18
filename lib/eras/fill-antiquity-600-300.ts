@@ -554,6 +554,7 @@ export const nabonidus: EraFigure = {
   country: 'Babylon',
   allegiance: 'Babylon',
   note: 'One account says he surrendered and was deported. Another says he was captured in October 539 BCE. A chronicle says he was taken prisoner when Babylon was occupied in 539 BCE.',
+  story: 'Cyrus marched into Babylon in October 539 BCE. Its monarch left as a captive.',
   bio: {
     primary: 'Nabonidus, king of Babylon, was taken prisoner when Cyrus entered the city in October 539 BCE.',
     secondary: 'Nabonidus was the last king of Babylon, and he lost that throne in 539 BCE when Cyrus took the city. A defeat at Opis came first. One account says he surrendered and was deported after the Persians entered. Another says the Persian king captured him in October. A chronicle of his seventeenth year says he was made a prisoner when Babylon was occupied. The life they share is the king whose reign ended in captivity at the Persian capture.',
@@ -592,6 +593,7 @@ export const miltiades: EraFigure = {
   country: 'Athens',
   allegiance: 'Athens',
   note: 'Both accounts name him among the Athenian commanders at Marathon in 490 BCE. One says he ordered the attack. The other says he had been driven from a principality on the Hellespont.',
+  story: 'Athens’s commander met the opposing host on that plain in 490 BCE. His side won.',
   bio: {
     primary: 'Miltiades was an Athenian general at Marathon in 490 BCE, where the Athenians defeated the Persian force on the plain.',
     secondary: 'Miltiades commanded among the Athenians at the Battle of Marathon in 490 BCE. The city won, and Plataea had sent help. One account says he ordered the general attack, strengthened the flanks, and drew the best Persian troops into the centre. The other names him as a general with a grievance, because Persia had forced him out of a principality at the Hellespont, and it includes him in a later written life. The life they share is his place among the commanders of the victory on that plain.',
@@ -1558,6 +1560,7 @@ export const epaminondas: EraFigure = {
   country: 'Thebes',
   allegiance: 'Thebes',
   note: 'The short life prints no day. The longer life prints 4 July 362 and a birth around 419 or 411, and it describes a spear wound in the chest. Those details stay out of the shared life. Both records give Leuctra in 371, the freeing of the Messenian helots, and his death at Mantinea in 362.',
+  story: 'Sparta’s line broke in 371 under his lead. Those held in Messenia went free, and he perished in 362.',
   bio: {
     primary: 'Epaminondas, a Theban general, defeated Sparta at Leuctra in 371, freed the Messenian helots, and died at Mantinea in 362.',
     secondary:
@@ -2270,6 +2273,7 @@ export const alcibiades: EraFigure = {
   country: "Athens",
   allegiance: "Athens",
   note: "Wikipedia, Xenophon, Livius, and the 1911 life all attach Alcibiades to the Athenian success at Cyzicus in 410. The month May or June is on the Wikipedia battle page only.",
+  story: 'Three Athenian captains struck at Cyzicus in 410. Mindarus lost his Spartan vessels.',
   bio: {
     primary: "Alcibiades commanded the Athenian fleet at Cyzicus in 410, with Thrasybulus and Theramenes, and destroyed the Spartan ships of Mindarus.",
     secondary: "Alcibiades was the Athenian officer at the head of the fleet that met Mindarus off Cyzicus in 410. Thrasybulus and Theramenes shared that sea command. Their ships ruined the Spartan squadron, Mindarus was killed on shore, and the next day the city let the winners enter. His name is the one the victory carries.",

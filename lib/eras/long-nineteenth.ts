@@ -585,7 +585,7 @@ function toLine(line: (typeof linesFile.lines)[number]): EraLine {
   };
 }
 
-function toFigure(item: (typeof figuresFile.items)[number]): EraFigure {
+function toFigure(item: (typeof figuresFile.items)[number] & { story?: string }): EraFigure {
   return {
     id: item.id,
     name: item.name,
@@ -594,6 +594,7 @@ function toFigure(item: (typeof figuresFile.items)[number]): EraFigure {
     allegiance: item.allegiance,
     note: present(item.note),
     bio: item.bio,
+    ...(item.story ? { story: item.story } : {}),
     sources: uniqueSources(item.sources),
   };
 }

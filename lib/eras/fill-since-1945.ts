@@ -890,6 +890,7 @@ export const saddamHussein: EraFigure = {
   country: "Iraq",
   allegiance: "Iraq",
   note: "One page says the invading forces were under his command. The other calls him Iraqi president, sets his threats before the invasion, and does not repeat the word command in the sentence that dates 2 August 1990. President George Bush and General Norman Schwarzkopf are not given lives.",
+  story: 'He headed Iraq on 2 August 1990. Troops entered the neighbour and overran it within hours.',
   bio: {
     primary: "Saddam Hussein was president of Iraq when Iraqi forces invaded Kuwait on 2 August 1990 and overran the country within hours.",
     secondary: "Saddam Hussein is the Iraqi president both pages name for the invasion of Kuwait on 2 August 1990. Iraqi forces overran the country within hours. One page says those forces were under his command, and it calls him president in that sentence. The other calls him Iraqi president while he pressed Kuwait, then dates the invasion without putting the word command on that sentence, and later ties his threats to the incursion. Command, as a shared verb, is not claimed. This life keeps the president and the August invasion.",
@@ -1029,6 +1030,7 @@ export const douglasMacarthur: EraFigure = {
   country: "United States",
   allegiance: "United Nations",
   note: "One page calls him U.N. supreme commander and says he insisted on Inchon. The other calls him general of the army and the driving force of the operation. The titles are not folded into one office. He is named for the 25 June invasion on only one of those earlier pages, so that June decision is not this life. A later removal from command is printed once and is left out.",
+  story: 'Troops he commanded came ashore at Inchon in September 1950. The operation was one he had demanded.',
   bio: {
     primary: "On 15 September 1950 Douglas MacArthur’s forces landed at Inchon, the landing he had insisted on carrying out.",
     secondary: "Douglas MacArthur is the commander both records name for the landing at Inchon on 15 September 1950. One calls him U.N. supreme commander and says he insisted on the landing though it was judged too risky. The other calls him general of the army and the driving force who overcame more cautious generals. The two titles are not the same wording, so this life does not pick one office. It keeps the September day, Inchon, and his command of the landing.",

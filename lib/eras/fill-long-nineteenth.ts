@@ -63,6 +63,7 @@ export const georgeCuster: EraFigure = {
   "country": "United States",
   "allegiance": "United States",
   "note": "One account prints the years 1839 to 1876 beside his name and says the men of his battalion died with him within an hour. The other does not print those years. One dates the wider battle across 26 June as well as 25 June.",
+  "story": "His cavalry column was swallowed at the Little Bighorn in 1876. He did not live through it.",
   "bio": {
     "primary": "Lieutenant Colonel George Armstrong Custer led the 7th Cavalry at the Little Bighorn on 25 June 1876, and he was killed when his party was overwhelmed.",
     "secondary": "George Armstrong Custer commanded a party of the 7th Cavalry against Lakota Sioux and Cheyenne warriors by the Little Bighorn River in Montana Territory. The day was 25 June 1876. Both accounts say the warriors overran his men and that he was killed, and both remember the defeat as Custer’s Last Stand. Sitting Bull and Crazy Horse are named with the Lakota side he met. His public life in these pages is that command and that death, not a tally of the fallen.",
@@ -1964,6 +1965,7 @@ export const ulyssesSGrant: EraFigure = {
   "country": "United States",
   "allegiance": "United States",
   "note": "One account calls him commanding general of the United States Army. The other calls him Union General Ulysses S. Grant and prints 28,000 Confederate troops at the surrender. The troop count is not repeated. Robert E. Lee already has a life.",
+  "story": "The northern commander accepted Lee’s capitulation on 9 April 1865. Appomattox provided the village.",
   "bio": {
     "primary": "Ulysses S. Grant was the Union general who received Robert E. Lee’s surrender at the village of Appomattox Court House on 9 April 1865.",
     "secondary": "Ulysses S. Grant commanded the Union army that brought Robert E. Lee to bay in Virginia in April 1865. The meeting came at the village of Appomattox Court House. On 9 April Lee surrendered his army to Grant. One account styles Grant commanding general of the United States Army. The other says Union general and prints a strength for Lee’s men. The rank’s longer title and the number are not both required. His life here is the receipt of Lee’s surrender at that village.",

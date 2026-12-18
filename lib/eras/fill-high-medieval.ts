@@ -474,6 +474,7 @@ export const romanusIv: EraFigure = {
   country: "Byzantine Empire",
   allegiance: "Byzantine Empire",
   note: "One life spells him Romanos. The battle notice spells Romanus IV Diogenes and Alp-Arslan, and says the army was destroyed and that he was taken prisoner.",
+  story: 'Alp Arslan beat this Byzantine emperor at Manzikert in August 1071. Seljuk hands then held him.',
   bio: {
     primary: "Romanus IV Diogenes, Byzantine emperor, was defeated by Alp Arslan at Manzikert on 26 August 1071, and the Seljuks took him prisoner.",
     secondary: "During 1071 this ruler led an imperial host into Armenia after raids along the Asiatic frontier. On 26 August the sultan met him at Manzikert. One life places that ground near Lake Van and credits Turkish cavalry with the decision. He was taken prisoner. A short reference follows the rout with the fall of Asia Minor, while the battle notice speaks of conquest in Anatolia. The life they share is the captured emperor and the eastern defeat.",
@@ -623,6 +624,7 @@ export const hulagu: EraFigure = {
   country: "Mongols",
   allegiance: "Mongols",
   note: "Also written Hulegu. One life says the Mongols reached Gaza and that he had returned before Ain Jalut on 3 September 1260. The other dates the seizure of Damascus to 1 March 1260.",
+  story: 'Aleppo fell, and so did Damascus. A force left behind lost on 3 September 1260.',
   bio: {
     primary: "Hulagu took Aleppo and Damascus, then left an army that was defeated at Ain Jalut on 3 September 1260.",
     secondary: "In 1259 this Mongol ruler carried the war into Syria. Aleppo was taken, and Damascus followed. One life says the Mongols reached Gaza. Another speaks of advance patrols sent that far, and it dates the seizure of Damascus to 1 March 1260. He then turned back, and the force he left behind was defeated at Ain Jalut on 3 September 1260. The life they share is the conqueror of those two cities who was gone before that September defeat.",
@@ -784,6 +786,7 @@ export const simonDeMontfort: EraFigure = {
   country: "England",
   allegiance: "Barons",
   note: "One life gives his years as 1208–1265 and says he was born in Normandy. The other says about 1208, at Montfort-l’Amaury in France. One treats his later fame as a symbol and calls him a hero for justice rather than a parliamentary statesman. The other calls him a progenitor of parliamentary democracy.",
+  story: 'The Leicester magnate beat the king at Lewes in 1264. Death found him at Evesham in 1265.',
   bio: {
     primary: "Simon de Montfort, earl of Leicester, defeated Henry III at Lewes on 14 May 1264, and was killed at Evesham on 4 August 1265.",
     secondary: "He was the earl of Leicester, French by birth, who led the barons against Henry III. On 14 May 1264 his army won at Lewes in Sussex and the king was captured. While he held that power he summoned a parliament in which men from the towns sat as well as the great men. On 4 August 1265 Prince Edward’s army caught him at Evesham. He was killed, and the armed cause he had led died on that field. The life the pages share is the victor of Lewes who died at Evesham the next year.",
@@ -1034,6 +1037,7 @@ export const henryIEngland: EraFigure = {
   country: "England",
   allegiance: "England",
   note: "One life calls him the youngest son of William the Conqueror and gives a birth in 1068. The other calls him the fourth son and does not print that birth year. Both date his English reign from 1100 to 1135 and his hold on Normandy from the victory of 1106.",
+  story: 'He overcame Robert, the older sibling, at Tinchebray in 1106. Norman lands then became his.',
   bio: {
     primary: "Henry I, king of England, defeated his elder brother Robert at Tinchebray on 28 September 1106 and took Normandy.",
     secondary: "He was a son of William the Conqueror and king of England from 1100 until his death in 1135. His elder brother Robert held Normandy. In 1105 and 1106 Henry invaded the duchy and, on 28 September 1106, defeated Robert at Tinchebray, also written Tinchebrai. Robert was imprisoned. Henry ruled Normandy from that victory for the rest of his life, joining the duchy to the crown he already wore.",
@@ -1134,6 +1138,7 @@ export const charlesOfAnjou: EraFigure = {
   country: "Anjou",
   allegiance: "Anjou",
   note: "One life gives his years as 1227 to 1285 and calls him the youngest brother of Louis IX, count of Provence as well as Anjou. The other calls him the youngest son of Louis VIII and Blanche of Castile, and count of Maine. Crusades to Egypt and Tunisia, and the later war with Conradin, sit in single accounts.",
+  story: 'He slew Manfred at Benevento in 1266. Sicily’s crown then became his.',
   bio: {
     primary: "Charles of Anjou, brother of Louis IX, defeated and killed Manfred at Benevento on 26 February 1266 and became king of Sicily.",
     secondary: "He was count of Anjou and brother of Louis IX of France. Backed by the papacy, he led an army against Manfred, king of Sicily. On 26 February 1266 at Benevento that army won, and Manfred was killed. Charles was king of Sicily from 1266. The life these pages share is the count who beat Manfred at Benevento and took the Sicilian crown.",
@@ -1379,6 +1384,7 @@ export const urbanIi: EraFigure = {
   country: "Papacy",
   allegiance: "Papacy",
   note: "One page gives his birth in 1042 and the name Otho of Lagery. The other gives about 1035 and Odo or Otho de Lagery. Both place the birth at Lagery in France, the sermon on 27 November 1095, and his death on 29 July 1099 before news of Jerusalem reached him.",
+  story: 'A French-born preacher spoke at Clermont in November 1095. He summoned believers to regain the sacred places. Death came in July 1099.',
   bio: {
     primary: "Pope Urban II, born at Lagery in France, preached at Clermont on 27 November 1095 and called Christians to recover the Holy Land. He died on 29 July 1099.",
     secondary: "He was pope from 1088 until his death, a Frenchman of Lagery whose papal name was Urban II. The public act for which the pages remember him is the sermon at Clermont. On 27 November 1095 he summoned nobles and clergy to an armed pilgrimage that would take the holy places back from Muslim rule and answer the eastern empire’s need of soldiers. He died on 29 July 1099, before news that Jerusalem had fallen could reach him.",
@@ -1407,6 +1413,7 @@ export const godfreyOfBouillon: EraFigure = {
   country: "Jerusalem",
   allegiance: "Crusaders",
   note: "One page dates his rule from 22 July 1099 to 18 July 1100 and calls him Advocate of the Holy Sepulchre. The other does not give those days. Both record the refusal of a royal title because of the crown of thorns.",
+  story: 'The holy city fell to his company on 15 July 1099. He governed it and declined a crown.',
   bio: {
     primary: "Godfrey of Bouillon was among the crusaders who took Jerusalem on 15 July 1099. He then ruled the city and would not take the title of king.",
     secondary: "He led one of the armies of the First Crusade and is named among the commanders at the siege of Jerusalem. The city fell on 15 July 1099. Afterwards he was the first crusader to govern it. He refused a royal style. One page says he would not wear a crown of gold where his Saviour had worn thorns. The other says he would not be called king where Jesus had worn thorns, and spells him de Bouillion. The life they share is the crusader who held Jerusalem and declined the crown.",
@@ -1435,6 +1442,7 @@ export const enricoDandolo: EraFigure = {
   country: "Venice",
   allegiance: "Venice",
   note: "One page dates the assault on Constantinople to 12 April 1204. The other dates the sack to 1204. Zara is called Zadar in one page only.",
+  story: 'The Venetian leader shifted that armed pilgrimage first to Zara. The great city was plundered in 1204.',
   bio: {
     primary: "Enrico Dandolo, doge of Venice, diverted the Fourth Crusade to Zara and then to Constantinople, which the crusaders sacked in 1204.",
     secondary: "He was the Venetian doge who took charge of the Fourth Crusade when the host could not pay for its ships. Instead of sailing for Egypt and the Holy Land, he turned the fleet against Zara, a Christian city, and afterwards against Constantinople, in support of a Byzantine exile. In 1204 the crusaders sacked that capital. One page places the sack in April. The other gives the year. The life they share is the doge whose diversion carried the crusade to Zara and then to the sack of Constantinople.",

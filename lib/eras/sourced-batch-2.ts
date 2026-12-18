@@ -264,6 +264,7 @@ export const titus: EraFigure = {
   "role": "commander",
   "country": "Rome",
   "allegiance": "Rome",
+  "story": "Imperial troops under him closed on Jerusalem in 70. Flames took part of it.",
   "bio": {
     "primary": "In the year 70 Titus commanded the Roman army that besieged Jerusalem and burned part of the city.",
     "secondary": "Titus led the Roman siege of Jerusalem in the year 70, during the first Jewish-Roman war. His troops pressed the defences, and part of the city was burned under his orders. One record calls him the future emperor and describes a temple fire.",
@@ -288,6 +289,7 @@ export const attila: EraFigure = {
   "role": "leader",
   "country": "Huns",
   "allegiance": "Huns",
+  "story": "The Hunnic host entered Gaul in 451. Their push stalled on those plains.",
   "bio": {
     "primary": "In 451 Attila led the Huns into Gaul and fought Aetius on the Catalaunian Plains, where the Hunnic advance was checked.",
     "secondary": "Attila was the Hunnic leader who invaded Gaul in 451. At the Catalaunian Plains he met a Roman and Visigoth army under Aetius. The advance was checked, and he drew the army back. A host total appears in only one record.",
@@ -312,6 +314,7 @@ export const aetius: EraFigure = {
   "role": "general",
   "country": "Rome",
   "allegiance": "Rome",
+  "story": "Beside allied Visigoths he faced the Hunnic leader in 451. The ground was the Catalaunian Plains.",
   "bio": {
     "primary": "Aetius was the Roman general who, with Visigoth allies, met Attila on the Catalaunian Plains in 451.",
     "secondary": "General Aetius led the Roman army against Attila when the Huns entered Gaul in 451. Visigoth forces fought on his side at the Catalaunian Plains. The Hunnic advance was checked there. One record adds that he had once been Attila’s ally.",
@@ -336,6 +339,7 @@ export const robertClive: EraFigure = {
   "role": "commander",
   "country": "Britain",
   "allegiance": "East India Company",
+  "story": "Hired soldiers under his lead beat Bengal’s ruler. The decision came in the summer of 1757.",
   "bio": {
     "primary": "On 23 June 1757 Robert Clive led the East India Company’s troops to victory over the nawab of Bengal at Plassey.",
     "secondary": "Robert Clive commanded the Company’s army in Bengal against the nawab’s own soldiers. At Plassey on 23 June 1757 he defeated Siraj in the open field. The victory left the Company dominant in that province. One record says the action was short.",
@@ -384,6 +388,7 @@ export const johnOfEngland: EraFigure = {
   "role": "king",
   "country": "England",
   "allegiance": "England",
+  "story": "French arms broke his side at Bouvines in 1214. His barons rose afterwards.",
   "bio": {
     "primary": "In 1214 King John’s side was defeated by the French at the Battle of Bouvines, and his barons later rose.",
     "secondary": "John was king of England when the Battle of Bouvines was fought in 1214. The French victory was a defeat for his cause. Afterwards his barons rose against him. One record dates the battle to 27 July and names his allies.",
