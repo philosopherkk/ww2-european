@@ -237,9 +237,9 @@ export const TURNING_POINTS: TurningPoint[] = [
     title: 'The Vistula-Oder offensive and the liberation of Auschwitz',
     matters: {
       primary:
-        'From 12 January the Soviet armies reached the Oder in three weeks.',
+        'From 12 January the Soviet armies crossed Poland and reached the Oder.',
       secondary:
-        'The Vistula-Oder offensive, launched on 12 January at the Western Allies’ request, though writers disagree whether the Ardennes crisis fixed that date, advanced 450 to 500 km in twenty-two days, taking Warsaw on 17 January and Krakow on the 18th.',
+        'The Vistula-Oder offensive, launched on 12 January at the Western Allies’ request, though writers disagree whether the Ardennes crisis fixed that date, reached the Oder from the Vistula, taking Warsaw and Krakow on the way.',
       university:
         'The February pause on the Oder is the real argument: logistical check or political choice over Berlin. And Auschwitz was neither triumph nor simple rescue: most prisoners had already gone west on the death marches.',
     },

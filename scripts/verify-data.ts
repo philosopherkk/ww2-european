@@ -506,6 +506,114 @@ function checkForkFreeze(failures: string[]): void {
   }
 }
 
+const PROV_ONES: Record<string, number> = {
+  one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9,
+  ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16,
+  seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20, thirty: 30, forty: 40, fifty: 50,
+  sixty: 60, seventy: 70, eighty: 80, ninety: 90,
+};
+const PROV_SCALE: Record<string, number> = { thousand: 1000, million: 1000000 };
+
+function foldProvenanceNumbers(text: string): string {
+  const words = [...Object.keys(PROV_ONES), ...Object.keys(PROV_SCALE)].join('|');
+  const re = new RegExp(`\\b(?:${words})(?:[- ](?:${words}))?\\b`, 'gi');
+  return text.toLowerCase().replace(/,/g, '').replace(/\s+/g, ' ').replace(re, (match) => {
+    let total = 0;
+    for (const part of match.toLowerCase().split(/[- ]/)) {
+      if (part in PROV_SCALE) total = (total || 1) * PROV_SCALE[part];
+      else total += PROV_ONES[part];
+    }
+    return ` ${total} `;
+  });
+}
+
+function provenanceHasNumber(text: string, value: string): boolean {
+  const n = Number(value.replace(/,/g, ''));
+  if (!Number.isFinite(n)) return false;
+  return new RegExp(`\\b${n}\\b`).test(foldProvenanceNumbers(text));
+}
+
+function provenanceFamily(url: string): string {
+  let address = url;
+  const marker = 'web.archive.org/web/';
+  const at = address.indexOf(marker);
+  if (at >= 0) {
+    const rest = address.slice(at + marker.length);
+    const slash = rest.indexOf('/');
+    address = slash >= 0 ? rest.slice(slash + 1) : rest;
+  }
+  let host = address;
+  try {
+    host = new URL(address.startsWith('http') ? address : `https://${address}`).hostname.replace(/^www\./, '');
+  } catch {
+    host = address;
+  }
+  if (host.endsWith('wikipedia.org') || host.endsWith('wikimedia.org')) return 'wikimedia';
+  return host;
+}
+
+/** Every stored line-figure row must still be the sentence on the line, and the figure must be in each quote. */
+function checkLineProvenance(failures: string[]): void {
+  const path = join(process.env.WW2_ROOT ?? process.cwd(), 'scripts/audit/provenance/lines-ww2.json');
+  let doc: { items?: Array<Record<string, unknown>> };
+  try {
+    doc = JSON.parse(readFileSync(path, 'utf8')) as { items?: Array<Record<string, unknown>> };
+  } catch {
+    failures.push('scripts/audit/provenance/lines-ww2.json is missing or unreadable');
+    return;
+  }
+  const lines = new Map(CAMPAIGN_LINES.map((line) => [line.id, line]));
+  const items = doc.items ?? [];
+  if (items.length === 0) failures.push('line provenance file has no items');
+  for (const [index, item] of items.entries()) {
+    const id = typeof item.id === 'string' ? item.id : `#${index}`;
+    const field = item.field;
+    const line = typeof item.id === 'string' ? lines.get(item.id) : undefined;
+    if (!line) {
+      failures.push(`line provenance ${id} does not match a campaign line`);
+      continue;
+    }
+    const prose =
+      field === 'name' ? line.name :
+      field === 'summary' ? line.summary :
+      field === 'strength' ? (line.strength ?? '') :
+      null;
+    if (prose === null) {
+      failures.push(`line provenance ${id} field is not name, summary, or strength`);
+      continue;
+    }
+    const claim = typeof item.claim === 'string' ? item.claim : '';
+    if (!claim || !prose.includes(claim)) {
+      failures.push(`line provenance ${id} claim is not in the line`);
+      continue;
+    }
+    const value = typeof item.value === 'string' ? item.value : '';
+    if (!provenanceHasNumber(claim, value)) {
+      failures.push(`line provenance ${id} value ${value} is not in the claim`);
+    }
+    const sources = Array.isArray(item.sources) ? item.sources : [];
+    if (sources.length === 0) failures.push(`line provenance ${id} value ${value} has no sources`);
+    const families = new Set<string>();
+    for (const source of sources) {
+      if (!source || typeof source !== 'object') continue;
+      const row = source as { url?: unknown; quote?: unknown };
+      const quote = typeof row.quote === 'string' ? row.quote : '';
+      if (quote.trim().length < 20) {
+        failures.push(`line provenance ${id} value ${value} quote is shorter than 20 characters`);
+        continue;
+      }
+      if (!provenanceHasNumber(quote, value)) {
+        failures.push(`line provenance ${id} value ${value} is not in a quote`);
+      }
+      if (typeof row.url === 'string' && row.url) families.add(provenanceFamily(row.url));
+    }
+    const need = item.single_family === true ? 1 : 2;
+    if (families.size < need) {
+      failures.push(`line provenance ${id} value ${value} has ${families.size} publisher host(s)`);
+    }
+  }
+}
+
 function main(): void {
   selfTest();
   const failures: string[] = [];
@@ -686,6 +794,7 @@ function main(): void {
     }
   }
   for (const source of SOURCES) checkUrl(failures, `ww2 source “${source.publisher}”`, source.url);
+  checkLineProvenance(failures);
   checkTours(failures);
   checkChains(failures);
   checkForkFreeze(failures);

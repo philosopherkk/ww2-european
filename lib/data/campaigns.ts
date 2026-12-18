@@ -332,8 +332,8 @@ export const CAMPAIGN_LINES: CampaignLine[] = [
       [48.71, 44.51], // central Stalingrad, split in two on 26 January
     ],
     summary:
-      'Rokossovsky’s Don Front, some 212,000 men, attacked a pocket whose 250,000 survivors were starving and short of everything, methodically cutting it in two from west to east. Paulus surrendered in a department store in the central trading floors on 31 January; the last organised resistance ended on 2 February. Of some 91,000 taken, only about 5,000-6,000 ever went home. Stalingrad is remembered for the fighting in the city; the killing of its garrison came afterwards.',
-    strength: 'Don Front 212,000 men (Glantz puts it at 281,158), 6,860 guns and mortars, 257 tanks; Sixth Army ~250,000, no fuel, resupply by air averaging under 100 tons a day against a need of 700',
+      'Rokossovsky’s Don Front cut the pocket in two from west to east. Paulus surrendered in the department store on 31 January; the last organised resistance ended on 2 February. About 91,000 prisoners were taken. Stalingrad is remembered for the fighting in the city; the killing of its garrison came afterwards.',
+    strength: 'About 91,000 prisoners were taken when the pocket surrendered.',
   },
   {
     id: 'el_alamein_1942',
@@ -436,9 +436,9 @@ export const CAMPAIGN_LINES: CampaignLine[] = [
       [52.26, 21.05], // Praga, the Warsaw suburb on the east bank, where the front stood until January 1945
     ],
     summary:
-      'The largest German defeat of the war, and almost the largest battle: four successive encirclements destroyed Army Group Centre in ten days, at the same moment as the Normandy break-out and on the anniversary of Barbarossa. The Red Army used deception and a combined-arms “deep battle” method it had taken two years to learn, and advanced 600 km. Partisans cut the railways behind the front on the night of 19 June. Its end is where the postwar map of Europe was decided: the 4th Tank Corps was counterattacked at Luków and Radzymin in the first days of August, the spearhead was spent, and the front stood on the Vistula until January 1945, with Praga taken only on 14 September. Whether Stalin halted because he could not advance or because he chose not to is still argued; the fact both sides accept is that the Red Army stood 30 km from the Warsaw Uprising, which began on 1 August, and did not reach it. The Germans crushed the Uprising street by street, which destroyed Poland’s non-communist resistance before the communist government took power in 1944-45.',
+      'The largest German defeat of the war, and almost the largest battle: four successive encirclements destroyed Army Group Centre, at the same moment as the Normandy break-out and on the anniversary of Barbarossa. The Red Army used deception and a combined-arms “deep battle” method it had taken two years to learn. Partisans cut the railways behind the front on the night of 19 June. Its end is where the postwar map of Europe was decided: the 4th Tank Corps was counterattacked at Luków and Radzymin in the first days of August, the spearhead was spent, and the front stood on the Vistula until January 1945, with Praga taken only on 14 September. Whether Stalin halted because he could not advance or because he chose not to is still argued; the fact both sides accept is that the Red Army did not reach the Warsaw Uprising, which began on 1 August. The Germans crushed the Uprising street by street, which destroyed Poland’s non-communist resistance before the communist government took power in 1944-45.',
     strength:
-      'Soviet: 1,670,300 men, 3,841 tanks and 1,977 assault guns at the start. Army Group Centre: 486,493 combat troops, about 849,000 in all, with 118 tanks; it lost 25-28 divisions and was destroyed as a fighting force',
+      'Army Group Centre lost 25 divisions in the opening of the offensive and was destroyed as a fighting force.',
   },
   {
     id: 'lvov_sandomierz_1944',
@@ -540,7 +540,7 @@ export const CAMPAIGN_LINES: CampaignLine[] = [
   },
   {
     id: 'vistula_oder',
-    name: 'Vistula-Oder: twenty-two days to the gates of Berlin',
+    name: 'Vistula-Oder: the drive to the gates of Berlin',
     side: 'soviet',
     from: '1945-01-12',
     to: '1945-02-03',
@@ -551,8 +551,8 @@ export const CAMPAIGN_LINES: CampaignLine[] = [
       [52.55, 14.63], // Küstrin, where the lead corps reached the Oder on 31 January
     ],
     summary:
-      'The offensive was launched some days earlier than planned, after Churchill’s personal appeal of 6 January that a Soviet blow might relieve pressure in the Ardennes — and in a way that meant the Red Army, not the Western Allies, took Warsaw, Kraków and Berlin. 1st Belorussian Front advanced 500 km in twenty-two days, losing the initiative in February when it halted on the Oder and had to be pushed off the bridgeheads again by a German counter-attack at Stargard. Konev’s 1st Ukrainian Front took Kraków on 25 January and reached the upper Oder, so Silesia’s industry and Upper Silesia’s coal fell into Soviet hands rather than American. On 17 January, the day Warsaw fell, the Soviets handed the city over to Polish communist units.',
-    strength: '1st Belorussian and 1st Ukrainian Fronts ~2.2 million men and over 4,000 tanks and guns',
+      'The offensive was launched some days earlier than planned, after Churchill’s personal appeal of 6 January that a Soviet blow might relieve pressure in the Ardennes — and in a way that meant the Red Army, not the Western Allies, took Warsaw, Kraków and Berlin. 1st Belorussian Front reached the Oder and then halted, losing the initiative in February when it had to be pushed off the bridgeheads again by a German counter-attack at Stargard. Konev’s 1st Ukrainian Front took Kraków on 25 January and reached the upper Oder, so Silesia’s industry and Upper Silesia’s coal fell into Soviet hands rather than American. On 17 January, the day Warsaw fell, the Soviets handed the city over to Polish communist units.',
+    strength: 'The 1st Belorussian and 1st Ukrainian Fronts, breaking out of the Vistula bridgeheads.',
   },
   {
     id: 'east_prussia_1945',
@@ -876,9 +876,9 @@ export const CAMPAIGN_LINES: CampaignLine[] = [
       [30.26, 19.20], // El Agheila, where the pursuit halted on 9 February for lack of transport
     ],
     summary:
-      'A five-day raid by O’Connor’s Western Desert Force turned into a pursuit across Cyrenaica, because each position taken left the next one in the open and the Italian army withdrew in disorder rather than fight. The fighting destroyed an army: 130,000 prisoners and 845 guns were taken, for 500 killed, 1,373 wounded and 55 missing. That is why the desert became a German problem. Hitler sent the Deutsches Afrikakorps to Tripoli in March 1941 to bail out Italy, and the port of Tobruk — taken here, besieged by Rommel four months later, and then held for 241 days — became the hinge of the desert war for the next two years.',
+      'A five-day raid by O’Connor’s Western Desert Force turned into a pursuit across Cyrenaica, because each position taken left the next one in the open and the Italian army withdrew in disorder rather than fight. The fighting destroyed an army: 845 guns were taken, for 500 killed, 1,373 wounded and 55 missing. That is why the desert became a German problem. Hitler sent the Deutsches Afrikakorps to Tripoli in March 1941 to bail out Italy, and the port of Tobruk — taken here, besieged by Rommel four months later, and then held for 241 days — became the hinge of the desert war for the next two years.',
     strength:
-      'About 130,000 men of the Italian Tenth Army were taken prisoner, with 845 guns of field-gun size and above.',
+      '845 guns of field-gun size and above were taken.',
   },
   {
     id: 'afrikakorps_1941',
@@ -1287,7 +1287,7 @@ export const CAMPAIGN_LINES: CampaignLine[] = [
   },
   {
     id: 'vyborg_sortavala_1944',
-    name: 'The Karelian Isthmus: the front line and the VT line broken in ten days',
+    name: 'The Karelian Isthmus: the main line and the VT line',
     side: 'soviet',
     from: '1944-06-10',
     to: '1944-07-10',
@@ -1296,7 +1296,7 @@ export const CAMPAIGN_LINES: CampaignLine[] = [
       [61.7, 30.69], // Sortavala, on the Ladoga shore, on 2 July, as the line fell back to 1940 borders
     ],
     summary:
-      'Finland had gone to war alongside Germany in 1941 to recover the territory lost in 1939-40, and by the summer of 1944 Stalin wanted the old frontier restored and Finland out of the war. The offensive of 10 June smashed the main line and then the VT line in ten days, took Vyborg on 20 June and forced the Finnish army to stand on the 1940 frontier. Finland asked for an armistice on 22 June, refused German terms, and by September had signed one — which meant German troops in Finland became enemies, and the Wehrmacht burned Lapland on its way out. This is the least-noticed front of 1944: it removed Germany’s northern ally, its nickel supplies and its U-boat bases, and it decided that Finland, unlike the Baltic states, kept its independence.',
+      'Finland had gone to war alongside Germany in 1941 to recover the territory lost in 1939-40, and by the summer of 1944 Stalin wanted the old frontier restored and Finland out of the war. The offensive of 10 June smashed the main line and then the VT line, and took Vyborg, forcing the Finnish army to stand on the 1940 frontier. Finland asked for an armistice on 22 June, refused German terms, and by September had signed one — which meant German troops in Finland became enemies, and the Wehrmacht burned Lapland on its way out. This is the least-noticed front of 1944: it removed Germany’s northern ally, its nickel supplies and its U-boat bases, and it decided that Finland, unlike the Baltic states, kept its independence.',
     strength:
       'Leningrad Front’s assault armies, with overwhelming artillery and air support, against the Finnish III Army on the isthmus; Finnish casualties in the summer fighting were about 10,000',
   },

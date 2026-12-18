@@ -775,7 +775,7 @@ export const EVENTS_1943_1945: WW2Event[] = [
     fronts: ['eastern'],
     countries: ['Soviet Union', 'Poland', 'Germany'],
     figures: ['zhukov', 'rokossovsky'],
-    note: 'The campaign line “Vistula-Oder: twenty-two days to the gates of Berlin” on this map shows the axis of the advance; its strength figures are order-of-battle approximations, as all figures here are. Warsaw fell on 17 January, Krakow on 18 January, and the leading corps of the 1st Belorussian Front reached the Oder at Küstrin on 1 February, less than 100 km from Berlin. No map in this dataset can show the advance from day to day: the nearest border state is drawn nine months earlier.',
+    note: 'The campaign line “Vistula-Oder: the drive to the gates of Berlin” shows the axis of the advance. The fronts reached the Oder at the end of January and then halted. No map in this dataset can show the advance from day to day: the nearest border state is drawn nine months earlier.',
     levels: {
       primary: {
         cause: 'In the winter of 1945 the Soviet Union was ready to attack from the Vistula river in Poland straight towards Germany, and there were few German soldiers opposite.',
@@ -784,7 +784,7 @@ export const EVENTS_1943_1945: WW2Event[] = [
       },
       secondary: {
         cause: 'Stalin promised to attack “earlier than planned” to relieve the pressure on the Western Allies in the Ardennes, and the Germans had moved armour away to Hungary, leaving a weak front in central Poland.',
-        what: 'Two Soviet fronts — the 1st Belorussian under Zhukov and the 1st Ukrainian under Konev — broke out of the Vistula bridgeheads and advanced 450-500 km in twenty-two days, taking Warsaw on 17 January and Krakow on 18 January before reaching the Oder.',
+        what: 'Two Soviet fronts, the 1st Belorussian under Zhukov and the 1st Ukrainian under Konev, broke out of the Vistula bridgeheads in January 1945. They took Warsaw and Krakow and reached the Oder. The advance then halted, still short of Berlin.',
         consequence: 'The offensive stopped on the Oder in February, partly because the supply trucks could not keep up with the tanks; Berlin fell only to the April-May 1945 operation, after East Pomerania and Silesia had been cleared.',
       },
       university: {

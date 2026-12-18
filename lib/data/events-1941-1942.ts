@@ -565,8 +565,8 @@ export const EVENTS_1941_1942: WW2Event[] = [
     countries: ['United Kingdom', 'Italy', 'Egypt', 'Australia', 'Germany'],
     figures: [],
     note: 'Operation Compass, planned as a five-day raid by 36,000 men under O’Connor, took Bardia on 5 ' +
-      'January and Tobruk on 22 January with 25,000 prisoners; by 7 February, when Benghazi fell, some ' +
-      '130,000 Italian prisoners had been taken for 2,000 British casualties. The advance was stopped in ' +
+      'January and Tobruk on 22 January with 25,000 prisoners; by 7 February, when Benghazi fell, the ' +
+      'British official history counts 130,000 Italian prisoners and Wikipedia counts over 138,000, so no single total is given here. British losses in both accounts are 500 killed, 1,373 wounded and 55 missing. The advance was stopped in ' +
       'February because Greece had priority, and Rommel’s first counter-attack in March took most of the ' +
       'ground back.',
     levels: {
