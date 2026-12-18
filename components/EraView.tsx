@@ -3,6 +3,7 @@
 import dynamic from 'next/dynamic';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ChevronDown, ChevronLeft, ChevronRight, Globe2, MapPin, Pause, Play, Users } from 'lucide-react';
+import CausalJumpBar from '@/components/CausalJumpBar';
 import EraSearch from '@/components/EraSearch';
 import EraTourBar from '@/components/EraTourBar';
 import ErasMenu from '@/components/ErasMenu';
@@ -28,7 +29,7 @@ import {
   type EraFigureSummary,
   type EraPeriodSummary,
 } from '@/lib/eras/period-summary';
-import type { EraLevelText, EraLink, EraSource } from '@/lib/eras/types';
+import type { EraLevelText, EraLink, EraPeriodId, EraSource } from '@/lib/eras/types';
 import {
   bioForLevel,
   isReadingLevel,
@@ -695,7 +696,7 @@ export default function EraView({
               </p>
               <div className="relative flex shrink-0 items-center gap-1.5 xl:hidden">
                 <EraSearch
-                  periodId={summary.id}
+                  scope={summary.id}
                   level={level}
                   onOpenIncident={openEvent}
                   onOpenPerson={openFigure}
@@ -729,7 +730,7 @@ export default function EraView({
           )}
           <div className="relative hidden shrink-0 items-center gap-1.5 xl:flex">
             <EraSearch
-              periodId={summary.id}
+              scope={summary.id}
               level={level}
               onOpenIncident={openEvent}
               onOpenPerson={openFigure}
@@ -933,6 +934,8 @@ export default function EraView({
                     key={event.id}
                     event={event}
                     level={level}
+                    scope={summary.id}
+                    onJumpSame={openEvent}
                     onLevelChange={chooseLevel}
                     open={openIds.includes(event.id)}
                     active={activeId === event.id}
@@ -1008,6 +1011,8 @@ function eraTier(event: EraEventAccount, id: ReadingLevel): EraLevelText | null 
 function EventArticle({
   event,
   level,
+  scope,
+  onJumpSame,
   onLevelChange,
   open,
   active,
@@ -1018,6 +1023,8 @@ function EventArticle({
 }: {
   event: EraEventAccount;
   level: ReadingLevel;
+  scope: EraPeriodId;
+  onJumpSame: (eventId: string) => void;
   onLevelChange: (level: ReadingLevel) => void;
   open: boolean;
   active: boolean;
@@ -1070,6 +1077,7 @@ function EventArticle({
           className={`mt-1 shrink-0 text-stone-500 transition-transform ${open ? 'rotate-180' : ''}`}
         />
       </button>
+      <CausalJumpBar eventId={event.id} scope={scope} level={level} onJumpSame={onJumpSame} />
       {open && (
         <div className="space-y-4 border-t border-stone-200 px-3.5 py-3.5">
           {storyShell && <ListenButton text={speechText(text)} autoplay={narrate} onDone={onNarrationDone} />}

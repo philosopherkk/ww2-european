@@ -19,6 +19,7 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import ErasMenu from '@/components/ErasMenu';
+import EraSearch from '@/components/EraSearch';
 import EventCard from '@/components/EventCard';
 import StorySteps from '@/components/StorySteps';
 import TurningPointPanel from '@/components/TurningPointPanel';
@@ -510,7 +511,15 @@ export default function HomeClient({ summaries, initialDetails }: HomeClientProp
                 {MONTHS[0].label} – {MONTHS[LAST].label}
                 <span className="hidden sm:inline"> · month by month</span>
               </p>
-              <ErasMenu current="/" className="flex shrink-0 xl:hidden" />
+              <div className="relative flex shrink-0 items-center gap-1.5 xl:hidden">
+                <EraSearch
+                  scope="ww2"
+                  level={level}
+                  onOpenIncident={openEventFrom}
+                  onOpenPerson={() => setTab('people')}
+                />
+                <ErasMenu current="/" className="flex shrink-0" />
+              </div>
             </div>
           </div>
 
@@ -539,7 +548,15 @@ export default function HomeClient({ summaries, initialDetails }: HomeClientProp
             ))}
           </div>
 
-          <ErasMenu current="/" className="hidden shrink-0 xl:flex" />
+          <div className="relative hidden shrink-0 items-center gap-1.5 xl:flex">
+            <EraSearch
+              scope="ww2"
+              level={level}
+              onOpenIncident={openEventFrom}
+              onOpenPerson={() => setTab('people')}
+            />
+            <ErasMenu current="/" className="flex shrink-0" />
+          </div>
         </div>
       </header>
 
@@ -879,6 +896,7 @@ export default function HomeClient({ summaries, initialDetails }: HomeClientProp
                             setFocusFigure(id);
                             setTab('people');
                           }}
+                          onOpenEvent={openEventFrom}
                         />
                       </div>
                     ))}

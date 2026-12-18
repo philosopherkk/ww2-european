@@ -27,6 +27,54 @@ const EUROPE_FRONTS = new Set<EraFront>([
 const ASIA_FRONTS = new Set<EraFront>(['asia', 'anatolia_and_levant']);
 const AFRICA_FRONTS = new Set<EraFront>(['africa', 'maghreb']);
 
+/** Continent chips on global search. Oceania is added from stored coordinates, not from a front name. */
+export type SearchContinent = 'europe' | 'asia' | 'africa' | 'americas' | 'oceania';
+
+const WW2_EUROPE_FRONTS = new Set<Front>([
+  'western',
+  'eastern',
+  'balkans',
+  'mediterranean',
+  'home',
+  'arctic',
+  'atlantic',
+]);
+const WW2_ASIA_FRONTS = new Set<Front>(['middle_east', 'china', 'china_burma_india', 'pacific']);
+const WW2_AFRICA_FRONTS = new Set<Front>(['east_africa']);
+
+function pushContinent(out: SearchContinent[], seen: Set<SearchContinent>, id: SearchContinent) {
+  if (seen.has(id)) return;
+  seen.add(id);
+  out.push(id);
+}
+
+/** Continents named by an era card’s fronts. Politics adds none. */
+export function continentsForEraFronts(fronts: readonly EraFront[]): SearchContinent[] {
+  const out: SearchContinent[] = [];
+  const seen = new Set<SearchContinent>();
+  for (const front of fronts) {
+    if (EUROPE_FRONTS.has(front)) pushContinent(out, seen, 'europe');
+    else if (ASIA_FRONTS.has(front)) pushContinent(out, seen, 'asia');
+    else if (AFRICA_FRONTS.has(front)) pushContinent(out, seen, 'africa');
+    else if (front === 'americas') pushContinent(out, seen, 'americas');
+  }
+  return out;
+}
+
+/** Continents named by a Second World War card’s fronts. The Pacific front also counts as Oceania. */
+export function continentsForWw2Fronts(fronts: readonly Front[]): SearchContinent[] {
+  const out: SearchContinent[] = [];
+  const seen = new Set<SearchContinent>();
+  for (const front of fronts) {
+    if (WW2_EUROPE_FRONTS.has(front)) pushContinent(out, seen, 'europe');
+    if (WW2_ASIA_FRONTS.has(front)) pushContinent(out, seen, 'asia');
+    if (front === 'pacific') pushContinent(out, seen, 'oceania');
+    if (WW2_AFRICA_FRONTS.has(front)) pushContinent(out, seen, 'africa');
+    if (front === 'americas') pushContinent(out, seen, 'americas');
+  }
+  return out;
+}
+
 /**
  * Australasia, Melanesia and Micronesia, read off stored coordinates.
  * Java and the Philippines sit west of 130°E. Japan, including Iwo Jima, sits west of 155°E.

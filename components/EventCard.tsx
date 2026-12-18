@@ -5,6 +5,7 @@ import { ChevronDown, MapPin, Users } from 'lucide-react';
 import type { LevelText, WW2EventDetail, WW2EventSummary } from '@/lib/data/event-summary';
 import { FIGURE_NAME_BY_ID } from '@/lib/data/figure-names';
 import { PORTRAITS } from '@/lib/data/portraits';
+import CausalJumpBar from './CausalJumpBar';
 import { FigurePortrait } from './FigurePortrait';
 import LevelUpButton from './LevelUpButton';
 import ListenButton from './ListenButton';
@@ -62,6 +63,8 @@ interface Props {
   level: ReadingLevel;
   onLevelChange: (level: ReadingLevel) => void;
   onOpenFigure?: (id: string) => void;
+  /** Open another Second World War card from the Before → After bar. */
+  onOpenEvent?: (id: string) => void;
   defaultOpen?: boolean;
   /** The army-movement line this event belongs to is under the cursor on the map. */
   linked?: boolean;
@@ -84,6 +87,7 @@ export default function EventCard({
   level,
   onLevelChange,
   onOpenFigure,
+  onOpenEvent,
   defaultOpen = false,
   linked = false,
 }: Props) {
@@ -156,6 +160,8 @@ export default function EventCard({
           className={`mt-1 shrink-0 text-stone-500 transition-transform ${open ? 'rotate-180' : ''}`}
         />
       </button>
+
+      <CausalJumpBar eventId={event.id} scope="ww2" level={level} onJumpSame={onOpenEvent} />
 
       {open && !text && (
         <div className="border-t border-stone-200 px-3.5 py-3.5">

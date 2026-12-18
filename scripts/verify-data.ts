@@ -17,6 +17,9 @@ import { EVENTS } from '@/lib/data/events';
 import { SOURCES } from '@/lib/data/sources';
 import { ERA_PERIODS } from '@/lib/eras';
 import { ERA_CHAINS, causalJumps, relatedIds, type ChainScope } from '@/lib/eras/chains';
+import { CHAIN_STOP_TITLES, WW2_CHAIN_MONTHS, chainStopKey } from '@/lib/eras/chain-labels';
+import { buildEraSearchCatalogue } from '@/lib/eras/search-catalogue';
+import { groupEraSearch, indexEraSearch } from '@/lib/eras/search';
 import { eraDateValue, eraYearNumber } from '@/lib/eras/format';
 import { eraShareSearch, eraShareTitle } from '@/lib/eras/share';
 import { ERA_TOURS, toursForScope } from '@/lib/eras/tours';
@@ -400,12 +403,21 @@ const CHAIN_SCOPES: readonly ChainScope[] = [...PERIODS, 'ww2'];
 
 function checkChains(failures: string[]): void {
   const dates = new Map<string, string>();
+  const titles = new Map<string, string>();
   for (const period of ERA_PERIODS) {
     for (const episode of period.episodes) {
-      for (const event of episode.events) dates.set(`${period.id}\0${event.id}`, event.date);
+      for (const event of episode.events) {
+        const key = `${period.id}\0${event.id}`;
+        dates.set(key, event.date);
+        titles.set(key, event.title);
+      }
     }
   }
-  for (const event of EVENTS) dates.set(`ww2\0${event.id}`, event.date);
+  for (const event of EVENTS) {
+    const key = `ww2\0${event.id}`;
+    dates.set(key, event.date);
+    titles.set(key, event.title);
+  }
 
   const chainIds: string[] = [];
   for (const chain of ERA_CHAINS) {
@@ -431,10 +443,21 @@ function checkChains(failures: string[]): void {
       if (!CHAIN_SCOPES.includes(stop.scope)) failures.push(`${chain.id} stop ${stop.eventId} has unknown scope ${stop.scope}`);
       if (seen.has(stop.eventId)) failures.push(`${chain.id} repeats ${stop.eventId}`);
       seen.add(stop.eventId);
-      const date = dates.get(`${stop.scope}\0${stop.eventId}`);
+      const key = chainStopKey(stop.scope, stop.eventId);
+      const date = dates.get(key);
       if (!date) {
         failures.push(`${chain.id} event ${stop.eventId} is not in ${stop.scope}`);
         continue;
+      }
+      const filedTitle = CHAIN_STOP_TITLES[key];
+      if (filedTitle !== titles.get(key)) {
+        failures.push(`${chain.id} label for ${stop.eventId} does not match the card`);
+      }
+      if (stop.scope === 'ww2') {
+        const month = WW2_CHAIN_MONTHS[stop.eventId];
+        if (month !== date.slice(0, 7)) {
+          failures.push(`${chain.id} month for ${stop.eventId} does not match the card`);
+        }
       }
       const value = eraDateValue(date);
       if (!Number.isFinite(eraYearNumber(date))) failures.push(`${chain.id} stop ${stop.eventId} has no year`);
@@ -465,6 +488,48 @@ function checkChains(failures: string[]): void {
     }
   }
   duplicateIds(chainIds, new Set(), 'chain', failures);
+
+  const expected = new Set<string>();
+  for (const chain of ERA_CHAINS) {
+    for (const stop of chain.stops) expected.add(chainStopKey(stop.scope, stop.eventId));
+  }
+  for (const key of Object.keys(CHAIN_STOP_TITLES)) {
+    if (!expected.has(key)) failures.push(`chain label ${key} is not a stop`);
+  }
+  for (const eventId of Object.keys(WW2_CHAIN_MONTHS)) {
+    if (!expected.has(`ww2\0${eventId}`)) failures.push(`chain month ${eventId} is not a Second World War stop`);
+  }
+}
+
+function checkSearch(failures: string[]): void {
+  const records = buildEraSearchCatalogue();
+  const poland = records.find((record) => record.periodId === 'ww2' && record.id === 'invasion_poland');
+  if (!poland || poland.kind !== 'incident') {
+    failures.push('search catalogue omits the invasion of Poland');
+  } else {
+    if (!poland.domains.includes('land')) failures.push('invasion of Poland is not filed as land');
+    if (!poland.continents.includes('europe')) failures.push('invasion of Poland is not filed in Europe');
+    if (poland.century !== 20) failures.push('invasion of Poland is not in the 20th century');
+    if (!poland.commanders.includes('Adolf Hitler')) failures.push('invasion of Poland omits Adolf Hitler');
+    if (poland.month !== '1939-09') failures.push('invasion of Poland has the wrong month');
+  }
+  const marathon = records.find((record) => record.periodId === 'persia-greece' && record.id === 'marathon_490');
+  if (!marathon) failures.push('search catalogue omits Marathon');
+  else if (marathon.century !== -5) failures.push(`Marathon century is ${String(marathon.century)}`);
+  const faceted = groupEraSearch(indexEraSearch(records), '', {
+    era: 'ww2',
+    century: '20',
+    continent: 'europe',
+    domain: 'land',
+    kind: 'invasion',
+    commander: 'Adolf Hitler',
+  });
+  if (!faceted.incidents.some((record) => record.id === 'invasion_poland')) {
+    failures.push('faceted search missed the invasion of Poland');
+  }
+  if (!records.some((record) => record.periodId === 'ww2' && record.kind === 'person')) {
+    failures.push('search catalogue omits Second World War people');
+  }
 }
 
 function checkUrl(failures: string[], label: string, url: string): void {
@@ -797,6 +862,7 @@ function main(): void {
   checkLineProvenance(failures);
   checkTours(failures);
   checkChains(failures);
+  checkSearch(failures);
   checkForkFreeze(failures);
 
   if (failures.length > 0) {
