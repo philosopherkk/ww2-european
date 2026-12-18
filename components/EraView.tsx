@@ -12,6 +12,7 @@ import StorySteps from '@/components/StorySteps';
 import type { EraMapExtent } from '@/components/EraMap';
 import { africaCamera, asiaCamera, eraCoverage, oceaniaCamera } from '@/lib/continents';
 import { ageChangeFor, ageChangeText, type AgePassage } from '@/lib/eras/age-changes';
+import { eraPortraitFor } from '@/lib/eras/era-portraits';
 import { eraDateValue, eraKindEmoji, eraKindLabel, eraLongDate, eraYearLabel } from '@/lib/eras/format';
 import { eraShareSearch, eraShareTitle, isEraShareExtent } from '@/lib/eras/share';
 import { toursForScope } from '@/lib/eras/tours';
@@ -1137,6 +1138,7 @@ function FigureArticle({
   level: ReadingLevel;
   active: boolean;
 }) {
+  const portrait = eraPortraitFor(figure.id);
   return (
     <article
       id={`era-figure-${figure.id}`}
@@ -1148,6 +1150,23 @@ function FigureArticle({
       <p className="text-xs text-stone-600">
         {figure.role} · {figure.country} · {figure.allegiance}
       </p>
+      {portrait ? (
+        <figure className="mt-3 flex items-start gap-3">
+          <img
+            src={portrait.src}
+            alt={figure.name}
+            width={80}
+            height={112}
+            className="h-28 w-20 rounded-md border border-stone-200 object-cover object-top"
+          />
+          <figcaption className="text-xs leading-relaxed text-stone-600">
+            {portrait.artist}. {portrait.license}.{' '}
+            <a href={portrait.commonsPage} className="underline" target="_blank" rel="noreferrer">
+              Wikimedia Commons
+            </a>
+          </figcaption>
+        </figure>
+      ) : null}
       <p className={`mt-2 leading-relaxed text-stone-800 ${level === 'story' ? 'text-lg' : 'text-[15px]'}`}>
         {bioForLevel(
           {
