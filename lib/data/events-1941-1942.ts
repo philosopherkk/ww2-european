@@ -760,8 +760,8 @@ export const EVENTS_1941_1942: WW2Event[] = [
       },
       university: {
         cause: 'The engagement is a clean test of the role of reconnaissance and communications in naval war: the Royal Navy won because it had the air, the decrypts - Bismarck’s own radio traffic and the Enigma keys used by the supply network - and the interior lines.',
-        what: 'It also has a contested historiography, since the 2001 James Cameron documentary and subsequent expeditions revived the argument about what actually sank her, torpedo or gunnery; the oceanographic evidence supports the shell-damage reading.',
-        consequence: 'For the wider war the significance is strategic: the loss confirmed Hitler’s contempt for surface tonnage, which he is said to have repeated to Dönitz in 1943 when he tried to cancel the surface fleet - one of the few arguments in which the German navy lost internally on a technical point.',
+        what: 'The wreck has a contested historiography. James Cameron’s Expedition: Bismarck, shown in December 2002, joined other divers in arguing that her crew scuttled her and that British torpedoes did not sink her. British researchers answered that Royal Navy gunfire had already finished her, or that scuttling only hastened that end.',
+        consequence: 'For the wider war the sinking still marks the end of the surface breakout, and the later argument has not moved that. What the wreck reopened is only the finish: whether charges set by the crew, or the shells and torpedoes already in her, put her under. Both readings remain in print.',
       },
     },
   },

@@ -876,9 +876,9 @@ export const CAMPAIGN_LINES: CampaignLine[] = [
       [30.26, 19.20], // El Agheila, where the pursuit halted on 9 February for lack of transport
     ],
     summary:
-      'A five-day raid by O’Connor’s Western Desert Force turned into a 500-mile pursuit, because each position taken left the next one in the open and the Italian army withdrew in disorder rather than fight. Ten weeks of fighting destroyed an army: 133,000 prisoners, 420 tanks and 845 guns, for about 1,900 British casualties. That is why the desert became a German problem. Hitler sent the Deutsches Afrikakorps to Tripoli in March 1941 to bail out Italy, and the port of Tobruk — taken here, besieged by Rommel four months later, and then held for 241 days — became the hinge of the desert war for the next two years.',
+      'A five-day raid by O’Connor’s Western Desert Force turned into a pursuit across Cyrenaica, because each position taken left the next one in the open and the Italian army withdrew in disorder rather than fight. The fighting destroyed an army: 130,000 prisoners and 845 guns were taken, for 500 killed, 1,373 wounded and 55 missing. That is why the desert became a German problem. Hitler sent the Deutsches Afrikakorps to Tripoli in March 1941 to bail out Italy, and the port of Tobruk — taken here, besieged by Rommel four months later, and then held for 241 days — became the hinge of the desert war for the next two years.',
     strength:
-      'Western Desert Force ~36,000 men and 275 mostly light tanks; the Italian Tenth Army ~150,000 men with 400 guns, of which about 130,000 were captured',
+      'About 130,000 men of the Italian Tenth Army were taken prisoner, with 845 guns of field-gun size and above.',
   },
   {
     id: 'afrikakorps_1941',
