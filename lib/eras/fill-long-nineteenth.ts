@@ -9304,3 +9304,109 @@ export const carnot: EraFigure = {
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
 };
+
+export const aboukir1799Place: EraLine = {
+  id: 'aboukir_1799_place',
+  name: 'Aboukir',
+  from: '1799-07-25',
+  to: '1799-07-25',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 25 July 1799 Napoleon destroyed a Turkish army that had landed at Aboukir.',
+  waypoints: [{ name: 'Aboukir', lat: 31.3203016, lng: 30.0641979 }],
+  sources: aboukir1799.sources,
+};
+
+export const aboukir1799Links: EraLink[] = [
+  { lineId: 'aboukir_1799_place', eventId: 'aboukir_1799', at: 0 },
+];
+
+export const marengo1800Place: EraLine = {
+  id: 'marengo_1800_place',
+  name: 'Marengo',
+  from: '1800-06-14',
+  to: '1800-06-14',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 14 June 1800 Napoleon’s French army defeated Melas on the plain at Marengo, east of Alessandria.',
+  waypoints: [{ name: 'Marengo', lat: 44.8861753, lng: 8.6829041 }],
+  sources: marengo1800.sources,
+};
+
+export const marengo1800Links: EraLink[] = [
+  { lineId: 'marengo_1800_place', eventId: 'marengo_1800', at: 0 },
+];
+
+export const saalfeld1806Place: EraLine = {
+  id: 'saalfeld_1806_place',
+  name: 'Saalfeld',
+  from: '1806-10-10',
+  to: '1806-10-10',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 10 October 1806 a French force defeated the Prussians at Saalfeld, and Prince Louis Ferdinand was killed.',
+  waypoints: [{ name: 'Saalfeld', lat: 50.6479143, lng: 11.3610041 }],
+  sources: saalfeld1806.sources,
+};
+
+export const saalfeld1806Links: EraLink[] = [
+  { lineId: 'saalfeld_1806_place', eventId: 'saalfeld_1806', at: 0 },
+];
+
+export const aspernEssling1809Place: EraLine = {
+  id: 'aspern_essling_1809_place',
+  name: 'Aspern and Essling',
+  from: '1809-05-21',
+  to: '1809-05-21',
+  domain: 'land',
+  routeKind: 'corridor',
+  mover: 'Austria',
+  summary: 'On 21 and 22 May 1809 the archduke Charles stopped Napoleon’s crossing in the Danube villages of Aspern and Essling.',
+  waypoints: [
+    { name: 'Aspern', lat: 48.2181854, lng: 16.4847508 },
+    { name: 'Essling', lat: 48.2146937, lng: 16.5229794 },
+  ],
+  sources: aspernEssling1809.sources,
+};
+
+export const aspernEssling1809Links: EraLink[] = [
+  { lineId: 'aspern_essling_1809_place', eventId: 'aspern_essling_1809', at: 0 },
+  { lineId: 'aspern_essling_1809_place', eventId: 'aspern_essling_1809', at: 1 },
+];
+
+export const wattignies1793Place: EraLine = {
+  id: 'wattignies_1793_place',
+  name: 'Wattignies',
+  from: '1793-10-15',
+  to: '1793-10-15',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 15 and 16 October 1793 Jourdan’s French army fought Coburg at Wattignies, and the siege of Maubeuge was given up.',
+  waypoints: [{ name: 'Wattignies', lat: 50.2002808, lng: 4.0108149 }],
+  sources: wattignies1793.sources,
+};
+
+export const wattignies1793Links: EraLink[] = [
+  { lineId: 'wattignies_1793_place', eventId: 'wattignies_1793', at: 0 },
+];
+
+export const montereau1814Place: EraLine = {
+  id: 'montereau_1814_place',
+  name: 'Montereau',
+  from: '1814-02-18',
+  to: '1814-02-18',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 18 February 1814 Napoleon’s French army fought Schwarzenberg’s force at Montereau.',
+  waypoints: [{ name: 'Montereau', lat: 48.3849647, lng: 2.9557006 }],
+  sources: montereau1814.sources,
+};
+
+export const montereau1814Links: EraLink[] = [
+  { lineId: 'montereau_1814_place', eventId: 'montereau_1814', at: 0 },
+];

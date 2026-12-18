@@ -244,6 +244,8 @@ import {
   lorencez,
   mukden1905,
   aspernEssling1809,
+  aspernEssling1809Place,
+  aspernEssling1809Links,
   archdukeCharles,
   lannes,
   gravelotte1870,
@@ -271,6 +273,8 @@ import {
   lutzen1813Links,
   wittgenstein,
   marengo1800,
+  marengo1800Place,
+  marengo1800Links,
   melas,
   desaix,
   worth1870,
@@ -323,6 +327,8 @@ import {
   mormant1814Place,
   mormant1814Links,
   montereau1814,
+  montereau1814Place,
+  montereau1814Links,
   paris1814,
   paris1814Place,
   paris1814Links,
@@ -394,11 +400,15 @@ import {
   maida1806Links,
   johnStuart,
   saalfeld1806,
+  saalfeld1806Place,
+  saalfeld1806Links,
   princeLouisFerdinand,
   landshut1809,
   landshut1809Place,
   landshut1809Links,
   aboukir1799,
+  aboukir1799Place,
+  aboukir1799Links,
   calatafimi1860,
   calatafimi1860March,
   calatafimi1860Links,
@@ -427,6 +437,8 @@ import {
   acre1799Links,
   sidneySmith,
   wattignies1793,
+  wattignies1793Place,
+  wattignies1793Links,
   carnot,
 } from '@/lib/eras/fill-long-nineteenth';
 import { LONG_NINETEENTH_FIGURES } from '@/lib/eras/people';
@@ -1039,9 +1051,9 @@ const round21: EraEpisode = {
   title: 'Bailén, Aspern-Essling, and Gravelotte',
   monthLabel: 'July 1808 – August 1870',
   events: [bailen1808, aspernEssling1809, gravelotte1870],
-  lines: [bailen1808Place, gravelotte1870Place],
+  lines: [bailen1808Place, aspernEssling1809Place, gravelotte1870Place],
   figures: [dupont, archdukeCharles, lannes, bazaine],
-  links: [...bailen1808Links, ...gravelotte1870Links],
+  links: [...bailen1808Links, ...aspernEssling1809Links, ...gravelotte1870Links],
 };
 
 const round22: EraEpisode = {
@@ -1059,9 +1071,9 @@ const round23: EraEpisode = {
   title: 'Marengo, Lützen, and Wörth',
   monthLabel: 'June 1800 – August 1870',
   events: [marengo1800, lutzen1813, worth1870],
-  lines: [lutzenGross1813, worth1870Place],
+  lines: [marengo1800Place, lutzenGross1813, worth1870Place],
   figures: [melas, desaix, wittgenstein, macmahon],
-  links: [...lutzen1813Links, ...worth1870Links],
+  links: [...marengo1800Links, ...lutzen1813Links, ...worth1870Links],
 };
 
 const round24: EraEpisode = {
@@ -1109,9 +1121,9 @@ const round28: EraEpisode = {
   title: 'Mormant, Montereau, and Paris',
   monthLabel: 'February 1814 – March 1814',
   events: [mormant1814, montereau1814, paris1814],
-  lines: [mormant1814Place, paris1814Place],
+  lines: [mormant1814Place, montereau1814Place, paris1814Place],
   figures: [mortier],
-  links: [...mormant1814Links, ...paris1814Links],
+  links: [...mormant1814Links, ...montereau1814Links, ...paris1814Links],
 };
 
 const round29: EraEpisode = {
@@ -1179,9 +1191,9 @@ const round35: EraEpisode = {
   title: 'Maida, Saalfeld, and Landshut',
   monthLabel: '1806 – April 1809',
   events: [maida1806, saalfeld1806, landshut1809],
-  lines: [maida1806Place, landshut1809Place],
+  lines: [maida1806Place, saalfeld1806Place, landshut1809Place],
   figures: [johnStuart, princeLouisFerdinand],
-  links: [...maida1806Links, ...landshut1809Links],
+  links: [...maida1806Links, ...saalfeld1806Links, ...landshut1809Links],
 };
 
 const round36: EraEpisode = {
@@ -1189,9 +1201,9 @@ const round36: EraEpisode = {
   title: 'Aboukir, Calatafimi, and Magdala',
   monthLabel: 'July 1799 – 1868',
   events: [aboukir1799, calatafimi1860, magdala1868],
-  lines: [calatafimi1860March],
+  lines: [aboukir1799Place, calatafimi1860March],
   figures: [giuseppeGaribaldi, robertNapier],
-  links: [...calatafimi1860Links],
+  links: [...aboukir1799Links, ...calatafimi1860Links],
 };
 
 const round37: EraEpisode = {
@@ -1209,9 +1221,9 @@ const round38: EraEpisode = {
   title: 'Wattignies, Acre, and Alexandria',
   monthLabel: 'October 1793 – March 1801',
   events: [wattignies1793, acre1799, alexandria1801],
-  lines: [acre1799Place, alexandria1801Place],
+  lines: [wattignies1793Place, acre1799Place, alexandria1801Place],
   figures: [carnot, sidneySmith, ralphAbercromby, menou],
-  links: [...acre1799Links, ...alexandria1801Links],
+  links: [...wattignies1793Links, ...acre1799Links, ...alexandria1801Links],
 };
 
 export const LONG_NINETEENTH = {

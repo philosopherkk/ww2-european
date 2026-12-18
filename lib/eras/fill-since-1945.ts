@@ -8205,6 +8205,23 @@ const izium2022PlaceLinks: EraLink[] = [
   { lineId: 'izium_2022_place', eventId: 'izium_2022', at: 0 },
 ];
 
+const lamSon1971Place: EraLine = {
+  id: 'lam_son_1971_place',
+  name: 'Tchepone',
+  from: '1971-02-08',
+  to: '1971-02-08',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'South Vietnam',
+  summary: 'In March 1971 South Vietnamese troops flown from Khe Sanh entered Tchepone, the Laotian town the February crossing had been sent to take.',
+  waypoints: [{ name: 'Tchepone', lat: 16.6997449, lng: 106.2082439 }],
+  sources: lamSon1971.sources,
+};
+
+const lamSon1971PlaceLinks: EraLink[] = [
+  { lineId: 'lam_son_1971_place', eventId: 'lam_son_1971', at: 0 },
+];
+
 
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
@@ -8278,6 +8295,7 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   madrid2004Place,
   beslan2004Place,
   izium2022Place,
+  lamSon1971Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -8351,6 +8369,7 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...madrid2004PlaceLinks,
   ...beslan2004PlaceLinks,
   ...izium2022PlaceLinks,
+  ...lamSon1971PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {

@@ -5591,19 +5591,23 @@ export const princeMaurice: EraFigure = {
 
 export const speen1644Place: EraLine = {
   id: 'speen_1644_place',
-  name: 'Speen',
+  name: 'Speen and Newbury',
   from: '1644-10-27',
   to: '1644-10-27',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Parliament',
   summary: 'On 27 October 1644 Waller and Manchester fought King Charles I’s army at Speen, the Berkshire village beside Newbury.',
-  waypoints: [{ name: 'Speen', lat: 51.4108503, lng: -1.3439493 }],
+  waypoints: [
+    { name: 'Speen', lat: 51.4108503, lng: -1.3439493 },
+    { name: 'Newbury', lat: 51.4020243, lng: -1.3242212 },
+  ],
   sources: secondNewbury1644.sources,
 };
 
 export const speen1644Links: EraLink[] = [
   { lineId: 'speen_1644_place', eventId: 'second_newbury_1644', at: 0 },
+  { lineId: 'speen_1644_place', eventId: 'second_newbury_1644', at: 1 },
 ];
 
 
@@ -7095,19 +7099,23 @@ export const sydenhamPoyntz: EraFigure = {
 
 export const rowton1645Place: EraLine = {
   id: 'rowton_1645_place',
-  name: 'Rowton',
+  name: 'Rowton and Chester',
   from: '1645-09-24',
   to: '1645-09-24',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Parliament',
   summary: "On 24 September 1645 Sydenham Poyntz’s parliamentarian horse defeated the royalist cavalry at Rowton Heath, outside Chester.",
-  waypoints: [{ name: 'Rowton', lat: 53.1712431, lng: -2.8252625 }],
+  waypoints: [
+    { name: 'Rowton', lat: 53.1712431, lng: -2.8252625 },
+    { name: 'Chester', lat: 53.1908873, lng: -2.8908955 },
+  ],
   sources: rowton1645.sources,
 };
 
 export const rowton1645Links: EraLink[] = [
   { lineId: 'rowton_1645_place', eventId: 'rowton_1645', at: 0 },
+  { lineId: 'rowton_1645_place', eventId: 'rowton_1645', at: 1 },
 ];
 
 export const kilsyth1645: EraEvent = {
@@ -9384,19 +9392,23 @@ export const richardBoles: EraFigure = {
 
 export const alton1643Place: EraLine = {
   id: 'alton_1643_place',
-  name: 'Alton',
+  name: 'Farnham to Alton',
   from: '1643-12',
   to: '1643-12',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Parliament',
   summary: 'In December 1643 Sir William Waller left Farnham by night and attacked the royalist garrison at Alton at dawn.',
-  waypoints: [{ name: 'Alton', lat: 51.1489036, lng: -0.9757677 }],
+  waypoints: [
+    { name: 'Farnham', lat: 51.2151749, lng: -0.7984854 },
+    { name: 'Alton', lat: 51.1489036, lng: -0.9757677 },
+  ],
   sources: alton1643.sources,
 };
 
 export const alton1643Links: EraLink[] = [
   { lineId: 'alton_1643_place', eventId: 'alton_1643', at: 0 },
+  { lineId: 'alton_1643_place', eventId: 'alton_1643', at: 1 },
 ];
 
 
