@@ -4,6 +4,7 @@ import dynamic from 'next/dynamic';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ChevronDown, ChevronLeft, ChevronRight, Globe2, MapPin, Pause, Play, Users } from 'lucide-react';
 import EraSearch from '@/components/EraSearch';
+import EraTourBar from '@/components/EraTourBar';
 import ErasMenu from '@/components/ErasMenu';
 import LevelUpButton from '@/components/LevelUpButton';
 import ListenButton from '@/components/ListenButton';
@@ -12,6 +13,8 @@ import type { EraMapExtent } from '@/components/EraMap';
 import { africaCamera, asiaCamera, eraCoverage, oceaniaCamera } from '@/lib/continents';
 import { ageChangeFor, ageChangeText, type AgePassage } from '@/lib/eras/age-changes';
 import { eraDateValue, eraKindEmoji, eraKindLabel, eraLongDate, eraYearLabel } from '@/lib/eras/format';
+import { eraShareSearch, eraShareTitle, isEraShareExtent } from '@/lib/eras/share';
+import { toursForScope } from '@/lib/eras/tours';
 import {
   chunkIndexForYear,
   eraChunkKey,
@@ -148,6 +151,7 @@ export default function EraView({
     return Array.from(found).sort((a, b) => a - b);
   }, [events]);
   const coverage = useMemo(() => eraCoverage(events, lines, links), [events, lines, links]);
+  const periodTours = useMemo(() => toursForScope(summary.id), [summary.id]);
 
   const [yearIdx, setYearIdx] = useState(0);
   const [level, setLevel] = useState<ReadingLevel>('secondary');
@@ -160,6 +164,12 @@ export default function EraView({
   const [activeId, setActiveId] = useState<string | null>(null);
   const [focusFigureId, setFocusFigureId] = useState<string | null>(null);
   const [playing, setPlaying] = useState(false);
+  const [tourId, setTourId] = useState<string | null>(null);
+  const [tourStop, setTourStop] = useState(0);
+  const [tourPlaying, setTourPlaying] = useState(false);
+  const [narrate, setNarrate] = useState(false);
+  const [canSpeak, setCanSpeak] = useState(false);
+  const [copied, setCopied] = useState(false);
   const pendingScroll = useRef<string | null>(null);
   const [scrollNonce, setScrollNonce] = useState(0);
   const deepLinkApplied = useRef(false);
@@ -247,6 +257,8 @@ export default function EraView({
       setActiveId(null);
       setOpenIds([]);
       setFocusFigureId(null);
+      setTourId(null);
+      setTourPlaying(false);
       pendingScroll.current = null;
     },
     [years.length]
@@ -265,9 +277,27 @@ export default function EraView({
         const stored = readStoredReadingLevel();
         if (stored) setLevel(stored);
       }
+      const extentId = query.get('extent');
+      if (isEraShareExtent(extentId)) setExtent(extentId);
       const eventId = query.get('event');
       const figureId = query.get('figure');
-      if (eventId) {
+      const tour = periodTours.find((item) => item.id === query.get('tour'));
+      if (tour) {
+        const requested = Number(query.get('stop'));
+        const fromEvent = eventId ? tour.stops.findIndex((stop) => stop.eventId === eventId) : -1;
+        const index =
+          fromEvent >= 0
+            ? fromEvent
+            : Number.isInteger(requested) && requested >= 0 && requested < tour.stops.length
+              ? requested
+              : 0;
+        setTourId(tour.id);
+        setTourStop(index);
+        if (!isReadingLevel(storedLevel)) {
+          setLevel('story');
+          writeStoredReadingLevel('story');
+        }
+      } else if (eventId) {
         const event = events.find((item) => item.id === eventId);
         if (event) {
           const index = years.indexOf(eraEventYear(event.date));
@@ -302,18 +332,105 @@ export default function EraView({
         setFocusFigureId(figureId);
         pendingScroll.current = `era-figure-${figureId}`;
         setScrollNonce((n) => n + 1);
+      } else {
+        const yearText = query.get('year');
+        if (yearText) {
+          const yearQuery = Number(yearText);
+          if (Number.isFinite(yearQuery)) {
+            const index = years.indexOf(yearQuery);
+            if (index >= 0) setYearIdx(index);
+          }
+        }
       }
       setLevelReady(true);
     }, 0);
     return () => window.clearTimeout(id);
-  }, [events, figures, years, summary.id, summary.yearToChunk]);
+  }, [events, figures, years, summary.id, summary.yearToChunk, periodTours]);
+
+  useEffect(() => {
+    setCanSpeak(typeof window !== 'undefined' && 'speechSynthesis' in window && window.speechSynthesis != null);
+  }, []);
+
+  const activeTour = useMemo(
+    () => periodTours.find((item) => item.id === tourId) ?? null,
+    [periodTours, tourId]
+  );
+  const tourLineIds = useMemo(() => {
+    if (!activeTour) return [];
+    const last = Math.min(tourStop, activeTour.stops.length - 1);
+    return activeTour.stops.slice(0, last + 1).map((stop) => stop.lineId);
+  }, [activeTour, tourStop]);
+  const speechAdvances = tourPlaying && narrate && canSpeak && level === 'story';
+
+  useEffect(() => {
+    if (!activeTour) return;
+    const stop = activeTour.stops[tourStop];
+    if (!stop) return;
+    const event = events.find((item) => item.id === stop.eventId);
+    if (!event) return;
+    const index = years.indexOf(eraEventYear(event.date));
+    if (index >= 0) setYearIdx(index);
+    setExtent('auto');
+    setPlaying(false);
+    setFocusFigureId(null);
+    setActiveId(stop.eventId);
+    setOpenIds([stop.eventId]);
+    pendingScroll.current = `era-event-${stop.eventId}`;
+    setScrollNonce((n) => n + 1);
+    void loadChunk(summary.id, chunkIndexForYear(summary.yearToChunk, eraEventYear(event.date))).then(
+      () => undefined,
+      () => undefined
+    );
+  }, [activeTour, tourStop, events, years, summary.id, summary.yearToChunk]);
 
   useEffect(() => {
     if (!levelReady) return;
-    const url = new URL(window.location.href);
-    url.searchParams.set('level', level);
-    window.history.replaceState(null, '', url.toString());
-  }, [level, levelReady]);
+    const eventTitle = activeId ? events.find((item) => item.id === activeId)?.title : undefined;
+    document.title = `${eraShareTitle({
+      periodLabel: summary.label,
+      tourTitle: activeTour?.title,
+      eventTitle,
+      fallback: heading,
+    })} · Worldwarpedia`;
+    const next = `${window.location.pathname}${eraShareSearch({
+      level,
+      year,
+      eventId: activeId,
+      figureId: focusFigureId,
+      tourId: activeTour?.id ?? null,
+      stop: activeTour ? tourStop : undefined,
+      extent,
+    })}`;
+    if (`${window.location.pathname}${window.location.search}` !== next) {
+      window.history.replaceState(null, '', next);
+    }
+  }, [
+    levelReady,
+    level,
+    year,
+    activeId,
+    focusFigureId,
+    activeTour,
+    tourStop,
+    extent,
+    events,
+    summary.label,
+    heading,
+  ]);
+
+  useEffect(() => {
+    if (!tourPlaying || speechAdvances || !activeTour) return;
+    const id = window.setInterval(() => {
+      setTourStop((index) => {
+        if (index >= activeTour.stops.length - 1) {
+          setTourPlaying(false);
+          return index;
+        }
+        return index + 1;
+      });
+    }, 7000);
+    return () => window.clearInterval(id);
+  }, [tourPlaying, speechAdvances, activeTour]);
 
   useEffect(() => {
     const target = pendingScroll.current;
@@ -361,12 +478,17 @@ export default function EraView({
       } else if (e.key === ' ' || e.key === 'p' || e.key === 'P') {
         if (el?.closest('button, a[href], summary')) return;
         e.preventDefault();
-        setPlaying((value) => !value);
+        if (tourId) {
+          setPlaying(false);
+          setTourPlaying((value) => !value);
+        } else {
+          setPlaying((value) => !value);
+        }
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [go]);
+  }, [go, tourId]);
 
   const retryChunk = useCallback(() => {
     setFailedChunks((prev) => {
@@ -423,6 +545,8 @@ export default function EraView({
     setActiveId(null);
     setOpenIds([]);
     setFocusFigureId(null);
+    setTourId(null);
+    setTourPlaying(false);
     pendingScroll.current = null;
     setPlaying(false);
   }, []);
@@ -455,6 +579,8 @@ export default function EraView({
       }
       setExtent('auto');
       setPlaying(false);
+      setTourId(null);
+      setTourPlaying(false);
       setFocusFigureId(null);
       setActiveId(id);
       setOpenIds((ids) => (ids.includes(id) ? ids : [...ids, id]));
@@ -474,12 +600,78 @@ export default function EraView({
     }
     setExtent('auto');
     setPlaying(false);
+    setTourId(null);
+    setTourPlaying(false);
     setActiveId(null);
     setOpenIds([]);
     setFocusFigureId(id);
     pendingScroll.current = `era-figure-${id}`;
     setScrollNonce((n) => n + 1);
   }, [events, years]);
+
+  const selectTour = useCallback(
+    (id: string) => {
+      setPlaying(false);
+      if (!id) {
+        setTourId(null);
+        setTourPlaying(false);
+        return;
+      }
+      if (!periodTours.some((item) => item.id === id)) return;
+      setTourPlaying(false);
+      setTourStop(0);
+      setTourId(id);
+      chooseLevel('story');
+    },
+    [periodTours, chooseLevel]
+  );
+  const stepTour = useCallback(
+    (delta: number) => {
+      setTourStop((index) => {
+        const tour = periodTours.find((item) => item.id === tourId);
+        if (!tour) return index;
+        return Math.min(tour.stops.length - 1, Math.max(0, index + delta));
+      });
+    },
+    [periodTours, tourId]
+  );
+  const toggleTour = useCallback(() => {
+    if (!tourId) return;
+    setPlaying(false);
+    setTourPlaying((value) => !value);
+  }, [tourId]);
+  const onNarrationDone = useCallback(() => {
+    if (!tourPlaying || !narrate) return;
+    setTourStop((index) => {
+      const tour = periodTours.find((item) => item.id === tourId);
+      if (!tour || index >= tour.stops.length - 1) {
+        setTourPlaying(false);
+        return index;
+      }
+      return index + 1;
+    });
+  }, [tourPlaying, narrate, periodTours, tourId]);
+  const copyLink = useCallback(() => {
+    const path = `${window.location.pathname}${eraShareSearch({
+      level,
+      year,
+      eventId: activeId,
+      figureId: focusFigureId,
+      tourId,
+      stop: tourId ? tourStop : undefined,
+      extent,
+    })}`;
+    const write = navigator.clipboard?.writeText(`${window.location.origin}${path}`);
+    if (!write) return;
+    void write.then(() => {
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 1600);
+    }, () => undefined);
+  }, [level, year, activeId, focusFigureId, tourId, tourStop, extent]);
+  const tourStopTitle =
+    activeTour && activeTour.stops[tourStop]
+      ? (events.find((item) => item.id === activeTour.stops[tourStop].eventId)?.title ?? '')
+      : '';
 
   const fill = sliderLast === 0 ? 100 : (sliderPos / sliderLast) * 100;
 
@@ -590,7 +782,11 @@ export default function EraView({
               </button>
               <button
                 type="button"
-                onClick={() => setPlaying((value) => !value)}
+                onClick={() => {
+                  setTourId(null);
+                  setTourPlaying(false);
+                  setPlaying((value) => !value);
+                }}
                 aria-label={playing ? 'Pause' : 'Play through the era'}
                 className={`inline-flex h-10 items-center gap-1.5 rounded-lg px-3 text-sm font-semibold ${
                   playing
@@ -633,6 +829,25 @@ export default function EraView({
                 })}
               </div>
             </div>
+            <div className="order-last w-full">
+            <EraTourBar
+              tours={periodTours}
+              tourId={activeTour?.id ?? null}
+              stopIndex={activeTour ? Math.min(tourStop, activeTour.stops.length - 1) : 0}
+              stopCount={activeTour?.stops.length ?? 0}
+              stopTitle={tourStopTitle}
+              blurb={activeTour?.blurb ?? ''}
+              playing={tourPlaying}
+              narrate={narrate}
+              copied={copied}
+              onSelect={selectTour}
+              onPrev={() => stepTour(-1)}
+              onNext={() => stepTour(1)}
+              onTogglePlay={toggleTour}
+              onNarrate={setNarrate}
+              onCopy={copyLink}
+            />
+            </div>
           </div>
         </div>
       )}
@@ -665,6 +880,7 @@ export default function EraView({
                 yearEventIds={yearEventIds}
                 extent={extent}
                 box={cameraBox}
+                tourLineIds={tourLineIds}
                 onPickEvent={openEvent}
               />
               <ContinentLabels
@@ -720,6 +936,8 @@ export default function EraView({
                     open={openIds.includes(event.id)}
                     active={activeId === event.id}
                     figuresById={figuresById}
+                    narrate={tourPlaying && narrate && level === 'story' && activeId === event.id}
+                    onNarrationDone={onNarrationDone}
                     onToggle={() => {
                       setExtent('auto');
                       setActiveId(event.id);
@@ -793,6 +1011,8 @@ function EventArticle({
   open,
   active,
   figuresById,
+  narrate = false,
+  onNarrationDone,
   onToggle,
 }: {
   event: EraEventAccount;
@@ -801,6 +1021,8 @@ function EventArticle({
   open: boolean;
   active: boolean;
   figuresById: Map<string, EraFigureSummary>;
+  narrate?: boolean;
+  onNarrationDone?: () => void;
   onToggle: () => void;
 }) {
   const storyShell = level === 'story';
@@ -849,7 +1071,7 @@ function EventArticle({
       </button>
       {open && (
         <div className="space-y-4 border-t border-stone-200 px-3.5 py-3.5">
-          {storyShell && <ListenButton text={speechText(text)} />}
+          {storyShell && <ListenButton text={speechText(text)} autoplay={narrate} onDone={onNarrationDone} />}
           <Section label={headings.cause} text={text.cause} story={storyShell} />
           <Section label={headings.what} text={text.what} story={storyShell} />
           <Section label={headings.consequence} text={text.consequence} story={storyShell} />

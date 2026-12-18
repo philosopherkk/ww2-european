@@ -17,6 +17,7 @@ import { EVENTS } from '@/lib/data/events';
 import { SOURCES } from '@/lib/data/sources';
 import { ERA_PERIODS } from '@/lib/eras';
 import { eraYearNumber } from '@/lib/eras/format';
+import { eraShareSearch, eraShareTitle } from '@/lib/eras/share';
 import { ERA_TOURS, toursForScope } from '@/lib/eras/tours';
 import type { TourScope } from '@/lib/eras/tours';
 import type { EraLevelText } from '@/lib/eras/types';
@@ -209,6 +210,20 @@ function selfTest(): void {
   if (jargonPhrases('held at the Persian Gate, then the main gate').length !== 0) throw new Error('place-name gate');
   if (!jargonPhrases('For this atlas the line points north').includes('this atlas')) throw new Error('atlas phrase');
   if (!jargonPhrases('the pin for this card sits on it').includes('this card')) throw new Error('card phrase');
+  const share = eraShareSearch({
+    level: 'story',
+    year: -334,
+    eventId: 'granicus_334',
+    tourId: 'alexanders-march',
+    stop: 0,
+    extent: 'auto',
+  });
+  if (share !== '?level=story&year=-334&event=granicus_334&tour=alexanders-march&stop=0') {
+    throw new Error(`share query ${share}`);
+  }
+  if (eraShareTitle({ periodLabel: 'Era', tourTitle: 'Alexander’s march', eventTitle: 'Granicus', fallback: 'Era' }) !== 'Alexander’s march: Granicus') {
+    throw new Error('share title');
+  }
 }
 
 function checkSlot(

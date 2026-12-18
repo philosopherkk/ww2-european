@@ -1,6 +1,6 @@
 'use client';
 
-import { Fragment, memo, useCallback, useEffect, useMemo, useState } from 'react';
+import { Fragment, memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   CircleMarker,
   MapContainer,
@@ -156,14 +156,17 @@ function Frame({
   yearPoints,
   activePoints,
   allPoints,
+  tourPoints,
 }: {
   extent: EraMapExtent;
   box: [[number, number], [number, number]] | null;
   yearPoints: [number, number][];
   activePoints: [number, number][];
   allPoints: [number, number][];
+  tourPoints: [number, number][];
 }) {
   const map = useMap();
+  const flown = useRef('');
   useEffect(() => {
     const frame = () => {
       map.invalidateSize();
@@ -181,6 +184,19 @@ function Frame({
           else map.setView([20, 10], 2, { animate: false });
           return;
         case 'auto': {
+          if (tourPoints.length > 0) {
+            const key = tourPoints.map((point) => point.join(',')).join('|');
+            const padding: [number, number] = [36, 36];
+            const maxZoom = tourPoints.length === 1 ? 6 : 8;
+            if (flown.current !== key) {
+              flown.current = key;
+              map.flyToBounds(tourPoints, { padding, maxZoom, duration: 1.05 });
+            } else {
+              map.fitBounds(tourPoints, { padding, maxZoom, animate: false });
+            }
+            return;
+          }
+          flown.current = '';
           const pts = activePoints.length > 0 ? activePoints : yearPoints;
           if (pts.length === 0) {
             map.setView(EUROPE_DEFAULT, 4, { animate: false });
@@ -198,7 +214,7 @@ function Frame({
     frame();
     window.addEventListener('resize', frame);
     return () => window.removeEventListener('resize', frame);
-  }, [map, extent, box, yearPoints, activePoints, allPoints]);
+  }, [map, extent, box, yearPoints, activePoints, allPoints, tourPoints]);
   return null;
 }
 
@@ -210,6 +226,7 @@ function EraMap({
   yearEventIds,
   extent,
   box = null,
+  tourLineIds = [],
   onPickEvent,
 }: {
   lines: EraLine[];
@@ -219,6 +236,8 @@ function EraMap({
   yearEventIds: string[];
   extent: EraMapExtent;
   box?: [[number, number], [number, number]] | null;
+  /** Lines of the guided tour up to the current stop. The last id is the one in view. */
+  tourLineIds?: readonly string[];
   onPickEvent: (id: string) => void;
 }) {
   const [hoverLineId, setHoverLineId] = useState<string | null>(null);
@@ -328,6 +347,14 @@ function EraMap({
           ),
     [drawn, activeEventId]
   );
+  const revealedLineIds = useMemo(() => new Set(tourLineIds), [tourLineIds]);
+  const tourCurrentId = tourLineIds.length > 0 ? tourLineIds[tourLineIds.length - 1] : null;
+  const tourPoints = useMemo<[number, number][]>(() => {
+    if (!tourCurrentId) return [];
+    const item = drawn.find((entry) => entry.line.id === tourCurrentId);
+    if (!item) return [];
+    return item.points.map((point) => [point.lat, point.lng] as [number, number]);
+  }, [drawn, tourCurrentId]);
 
   // Visible-year summary for the floating map key
   const keyItems = useMemo(() => {
@@ -372,13 +399,23 @@ function EraMap({
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
         />
-        <Frame extent={extent} box={box} yearPoints={yearPoints} activePoints={activePoints} allPoints={allPoints} />
+        <Frame
+          extent={extent}
+          box={box}
+          yearPoints={yearPoints}
+          activePoints={activePoints}
+          allPoints={allPoints}
+          tourPoints={tourPoints}
+        />
         {drawn.map(({ line, points, routeKind, rawPath, renderPath, linkedEventIds, linkedEvents, arrowPos, arrowDeg, routeLabel, dateSpan }) => {
           const color = moverColors.get(line.mover || 'Movement') ?? MOVER_PALETTE[0];
           const inYear = linkedEventIds.some((id) => yearIds.has(id));
-          const active = activeLineIds.has(line.id);
-          const dimmed = activeLineIds.size > 0 ? !active : yearIds.size > 0 && !inYear;
-          const opacity = active ? 1 : dimmed ? 0.28 : 0.9;
+          const onTour = revealedLineIds.has(line.id);
+          const isCurrent = line.id === tourCurrentId;
+          const active = activeLineIds.has(line.id) || isCurrent;
+          const dimmed =
+            revealedLineIds.size > 0 ? !onTour && !active : activeLineIds.size > 0 ? !active : yearIds.size > 0 && !inYear;
+          const opacity = isCurrent || active ? 1 : onTour ? 0.8 : dimmed ? 0.22 : 0.9;
           const dashArray =
             routeKind === 'corridor'
               ? '3 7'
@@ -395,7 +432,7 @@ function EraMap({
                     interactive={false}
                     pathOptions={{
                       color,
-                      weight: active ? 5.5 : 3.5,
+                      weight: isCurrent ? 6 : onTour ? 4.5 : active ? 5.5 : 3.5,
                       opacity,
                       dashArray,
                       lineCap: 'round',
