@@ -16,7 +16,8 @@ import { CAMPAIGN_LINES } from '@/lib/data/campaigns';
 import { EVENTS } from '@/lib/data/events';
 import { SOURCES } from '@/lib/data/sources';
 import { ERA_PERIODS } from '@/lib/eras';
-import { eraYearNumber } from '@/lib/eras/format';
+import { ERA_CHAINS, causalJumps, relatedIds, type ChainScope } from '@/lib/eras/chains';
+import { eraDateValue, eraYearNumber } from '@/lib/eras/format';
 import { eraShareSearch, eraShareTitle } from '@/lib/eras/share';
 import { ERA_TOURS, toursForScope } from '@/lib/eras/tours';
 import type { TourScope } from '@/lib/eras/tours';
@@ -367,6 +368,77 @@ function checkTours(failures: string[]): void {
   duplicateIds(tourIds, new Set(), 'tour', failures);
 }
 
+const CHAIN_SCOPES: readonly ChainScope[] = [...PERIODS, 'ww2'];
+
+function checkChains(failures: string[]): void {
+  const dates = new Map<string, string>();
+  for (const period of ERA_PERIODS) {
+    for (const episode of period.episodes) {
+      for (const event of episode.events) dates.set(`${period.id}\0${event.id}`, event.date);
+    }
+  }
+  for (const event of EVENTS) dates.set(`ww2\0${event.id}`, event.date);
+
+  const chainIds: string[] = [];
+  for (const chain of ERA_CHAINS) {
+    chainIds.push(chain.id);
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(chain.id)) failures.push(`chain id ${chain.id} is not kebab-case`);
+    if (!chain.title.trim() || !/^[A-Z0-9]/.test(chain.title)) {
+      failures.push(`${chain.id} title does not start with a capital`);
+    }
+    if (/['"]/.test(chain.title) || /['"]/.test(chain.blurb)) failures.push(`${chain.id} uses straight quotes`);
+    readerJargon(failures, `${chain.id}:title`, chain.title, new Set());
+    readerJargon(failures, `${chain.id}:blurb`, chain.blurb, new Set());
+    const words = wordCount(chain.blurb);
+    if (words > 55) failures.push(`${chain.id} blurb has ${words} words; ceiling is 55`);
+    if (words < 8) failures.push(`${chain.id} blurb has ${words} words; floor is 8`);
+    if (chain.stops.length < 2) failures.push(`${chain.id} has fewer than 2 stops`);
+
+    const scopes = new Set(chain.stops.map((stop) => stop.scope));
+    if (scopes.size < 2) failures.push(`${chain.id} stays inside one scope`);
+
+    const seen = new Set<string>();
+    let previous = Number.NEGATIVE_INFINITY;
+    for (const [index, stop] of chain.stops.entries()) {
+      if (!CHAIN_SCOPES.includes(stop.scope)) failures.push(`${chain.id} stop ${stop.eventId} has unknown scope ${stop.scope}`);
+      if (seen.has(stop.eventId)) failures.push(`${chain.id} repeats ${stop.eventId}`);
+      seen.add(stop.eventId);
+      const date = dates.get(`${stop.scope}\0${stop.eventId}`);
+      if (!date) {
+        failures.push(`${chain.id} event ${stop.eventId} is not in ${stop.scope}`);
+        continue;
+      }
+      const value = eraDateValue(date);
+      if (!Number.isFinite(eraYearNumber(date))) failures.push(`${chain.id} stop ${stop.eventId} has no year`);
+      else if (value <= previous) failures.push(`${chain.id} stop ${stop.eventId} is out of date order`);
+      else previous = value;
+
+      const jumps = causalJumps(stop.eventId).filter((jump) => jump.chainId === chain.id);
+      if (jumps.length !== 1) failures.push(`${chain.id} causal jump for ${stop.eventId} is missing`);
+      else {
+        const jump = jumps[0];
+        const expectedBefore = index > 0 ? chain.stops[index - 1].eventId : undefined;
+        const expectedAfter = index + 1 < chain.stops.length ? chain.stops[index + 1].eventId : undefined;
+        if (jump.before?.eventId !== expectedBefore) {
+          failures.push(`${chain.id} before-link for ${stop.eventId} is ${jump.before?.eventId ?? 'none'}`);
+        }
+        if (jump.after?.eventId !== expectedAfter) {
+          failures.push(`${chain.id} after-link for ${stop.eventId} is ${jump.after?.eventId ?? 'none'}`);
+        }
+      }
+    }
+
+    for (const stop of chain.stops) {
+      const related = new Set(relatedIds(stop.eventId).map((item) => item.eventId));
+      for (const other of chain.stops) {
+        if (other.eventId === stop.eventId) continue;
+        if (!related.has(other.eventId)) failures.push(`${chain.id} relatedIds omits ${other.eventId} from ${stop.eventId}`);
+      }
+    }
+  }
+  duplicateIds(chainIds, new Set(), 'chain', failures);
+}
+
 function checkUrl(failures: string[], label: string, url: string): void {
   if (pageHost(url) === 'unparseable') {
     failures.push(`${label} has an unparseable url`);
@@ -579,6 +651,7 @@ function main(): void {
   }
   for (const source of SOURCES) checkUrl(failures, `ww2 source “${source.publisher}”`, source.url);
   checkTours(failures);
+  checkChains(failures);
   checkForkFreeze(failures);
 
   if (failures.length > 0) {
@@ -590,7 +663,7 @@ function main(): void {
   }
 
   console.log(
-    `verify:data ok — ${PERIODS.length} eras, ${eraEvents} events (${eraStories} stories), ${eraLines} lines, ${EVENTS.length} ww2 events, ${CAMPAIGN_LINES.length} ww2 lines, ${ERA_TOURS.length} tours`,
+    `verify:data ok — ${PERIODS.length} eras, ${eraEvents} events (${eraStories} stories), ${eraLines} lines, ${EVENTS.length} ww2 events, ${CAMPAIGN_LINES.length} ww2 lines, ${ERA_TOURS.length} tours, ${ERA_CHAINS.length} chains`,
   );
 }
 
