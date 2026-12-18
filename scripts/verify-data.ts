@@ -16,6 +16,9 @@ import { CAMPAIGN_LINES } from '@/lib/data/campaigns';
 import { EVENTS } from '@/lib/data/events';
 import { SOURCES } from '@/lib/data/sources';
 import { ERA_PERIODS } from '@/lib/eras';
+import { eraYearNumber } from '@/lib/eras/format';
+import { ERA_TOURS, toursForScope } from '@/lib/eras/tours';
+import type { TourScope } from '@/lib/eras/tours';
 import type { EraLevelText } from '@/lib/eras/types';
 
 const PERIODS = [
@@ -288,6 +291,67 @@ function readerJargon(failures: string[], key: string, text: string, allowed: Se
 
 const forkUsages: string[] = [];
 
+const TOUR_SCOPES: readonly TourScope[] = [...PERIODS, 'ww2'];
+
+function checkTours(failures: string[]): void {
+  const dates = new Map<string, string>();
+  const eraLinks = new Map<string, Set<string>>();
+  for (const period of ERA_PERIODS) {
+    const links = new Set<string>();
+    for (const episode of period.episodes) {
+      for (const event of episode.events) dates.set(`${period.id}\0${event.id}`, event.date);
+      for (const link of episode.links) links.add(`${link.eventId}\0${link.lineId}`);
+    }
+    eraLinks.set(period.id, links);
+  }
+  for (const event of EVENTS) dates.set(`ww2\0${event.id}`, event.date);
+  const ww2Links = new Set(CAMPAIGN_EVENT_LINKS.map((link) => `${link.event}\0${link.line}`));
+
+  for (const scope of TOUR_SCOPES) {
+    const count = toursForScope(scope).length;
+    if (count < 1 || count > 2) failures.push(`${scope} has ${count} tours; expected 1 or 2`);
+  }
+
+  const tourIds: string[] = [];
+  for (const tour of ERA_TOURS) {
+    tourIds.push(tour.id);
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(tour.id)) failures.push(`tour id ${tour.id} is not kebab-case`);
+    if (!TOUR_SCOPES.includes(tour.scope)) failures.push(`${tour.id} has unknown scope ${tour.scope}`);
+    if (!tour.title.trim() || !/^[A-Z0-9]/.test(tour.title)) {
+      failures.push(`${tour.id} title does not start with a capital`);
+    }
+    if (/['"]/.test(tour.title) || /['"]/.test(tour.blurb)) failures.push(`${tour.id} uses straight quotes`);
+    readerJargon(failures, `${tour.id}:title`, tour.title, new Set());
+    readerJargon(failures, `${tour.id}:blurb`, tour.blurb, new Set());
+    const words = wordCount(tour.blurb);
+    if (words > 55) failures.push(`${tour.id} blurb has ${words} words; ceiling is 55`);
+    if (words < 8) failures.push(`${tour.id} blurb has ${words} words; floor is 8`);
+    if (tour.stops.length < 2) failures.push(`${tour.id} has fewer than 2 stops`);
+
+    const seen = new Set<string>();
+    let previousYear = Number.NEGATIVE_INFINITY;
+    for (const stop of tour.stops) {
+      if (seen.has(stop.eventId)) failures.push(`${tour.id} repeats ${stop.eventId}`);
+      seen.add(stop.eventId);
+      const date = dates.get(`${tour.scope}\0${stop.eventId}`);
+      if (!date) {
+        failures.push(`${tour.id} event ${stop.eventId} is not in ${tour.scope}`);
+      } else {
+        const year = eraYearNumber(date);
+        if (!Number.isFinite(year)) failures.push(`${tour.id} stop ${stop.eventId} has no year`);
+        else if (year < previousYear) failures.push(`${tour.id} stop ${stop.eventId} is out of date order`);
+        else previousYear = year;
+      }
+      const linked =
+        tour.scope === 'ww2'
+          ? ww2Links.has(`${stop.eventId}\0${stop.lineId}`)
+          : (eraLinks.get(tour.scope)?.has(`${stop.eventId}\0${stop.lineId}`) ?? false);
+      if (!linked) failures.push(`${tour.id} line ${stop.lineId} is not linked to ${stop.eventId} in ${tour.scope}`);
+    }
+  }
+  duplicateIds(tourIds, new Set(), 'tour', failures);
+}
+
 function checkUrl(failures: string[], label: string, url: string): void {
   if (pageHost(url) === 'unparseable') {
     failures.push(`${label} has an unparseable url`);
@@ -499,6 +563,7 @@ function main(): void {
     }
   }
   for (const source of SOURCES) checkUrl(failures, `ww2 source “${source.publisher}”`, source.url);
+  checkTours(failures);
   checkForkFreeze(failures);
 
   if (failures.length > 0) {
@@ -510,7 +575,7 @@ function main(): void {
   }
 
   console.log(
-    `verify:data ok — ${PERIODS.length} eras, ${eraEvents} events (${eraStories} stories), ${eraLines} lines, ${EVENTS.length} ww2 events, ${CAMPAIGN_LINES.length} ww2 lines`,
+    `verify:data ok — ${PERIODS.length} eras, ${eraEvents} events (${eraStories} stories), ${eraLines} lines, ${EVENTS.length} ww2 events, ${CAMPAIGN_LINES.length} ww2 lines, ${ERA_TOURS.length} tours`,
   );
 }
 
