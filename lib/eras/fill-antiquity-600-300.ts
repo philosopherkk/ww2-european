@@ -736,18 +736,6 @@ const thermopylae480Place: EraLine = {
   sources: thermopylae480.sources,
 };
 
-const salamis480Place: EraLine = {
-  id: 'salamis_480_place',
-  name: 'Salamis',
-  from: '-480',
-  to: '-480',
-  domain: 'sea',
-  mover: 'Athens',
-  summary: 'In 480 BCE a Greek fleet defeated the Persian navy in the straits of Salamis.',
-  waypoints: [{ name: 'Salamis', lat: 37.9383706, lng: 23.5083736 }],
-  sources: salamis480.sources,
-};
-
 const artemisionSalamis480: EraLine = {
   id: 'artemision_salamis_480',
   name: 'Artemision to Salamis',
@@ -2178,7 +2166,6 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   aegospotami405Place,
   eretriaMarathon490,
   thermopylae480Place,
-  salamis480Place,
   artemisionSalamis480,
   plataea479Place,
   eleusisPlataea479,
@@ -2220,7 +2207,6 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 1 },
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 0 },
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 1 },
-  { lineId: 'salamis_480_place', eventId: 'salamis_480', at: 0 },
   { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 0 },
   { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 1 },
   { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 0 },
