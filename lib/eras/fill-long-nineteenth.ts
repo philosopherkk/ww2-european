@@ -1823,7 +1823,7 @@ export const appomattox1865: EraEvent = {
     "ulysses_s_grant"
   ],
   "note": "Wikipedia heads the action as a crucial battle at the conclusion of the American Civil War, dates Lee’s surrender to Grant on 9 April 1865 at Appomattox Court House in Virginia, and describes Sheridan’s cavalry on a ridge south-west of the village. History.com says that in the village that day Lee surrendered 28,000 Confederate troops to Grant, effectively ending the American Civil War.",
-  "mapNote": "Appomattox Court House is the Virginia village where Robert E. Lee surrendered his army to Ulysses S. Grant on 9 April 1865.",
+  "mapNote": "Lee left Richmond and retreated to Appomattox Court House, where he surrendered to Grant on 9 April 1865.",
   "levels": {
     primary: {
       cause: "By April 1865 Union armies had pressed Robert E. Lee’s Confederate army back to the Virginia village of Appomattox Court House.",
@@ -2059,13 +2059,17 @@ export const fortSumter1861Links: EraLink[] = [
 
 export const appomattox1865Place: EraLine = {
   id: 'appomattox_1865_place',
-  name: 'Appomattox Court House',
+  name: 'Richmond to Appomattox',
   from: '1865-04-09',
   to: '1865-04-09',
   domain: 'land',
+  routeKind: 'march',
   mover: 'United States',
-  summary: 'On 9 April 1865 Robert E. Lee surrendered his Confederate army to Ulysses S. Grant at the village of Appomattox Court House.',
-  waypoints: [{ name: 'Appomattox Court House', lat: 37.3816997, lng: -78.7972504 }],
+  summary: 'In April 1865 Robert E. Lee left Richmond and surrendered his Confederate army to Ulysses S. Grant at Appomattox Court House.',
+  waypoints: [
+    { name: 'Richmond', lat: 37.5385087, lng: -77.4342800 },
+    { name: 'Appomattox Court House', lat: 37.3816997, lng: -78.7972504 },
+  ],
   sources: [
     {
       "url": "https://en.wikipedia.org/wiki/Battle_of_Appomattox_Court_House",
@@ -2080,6 +2084,7 @@ export const appomattox1865Place: EraLine = {
 
 export const appomattox1865Links: EraLink[] = [
   { lineId: 'appomattox_1865_place', eventId: 'appomattox_1865', at: 0 },
+  { lineId: 'appomattox_1865_place', eventId: 'appomattox_1865', at: 1 },
 ];
 
 export const concon1891Place: EraLine = {
@@ -3916,7 +3921,7 @@ export const corunna1809: EraEvent = {
   countries: ['Britain', 'France'],
   figures: ['john_moore', 'soult'],
   note: "Oman put the French above 20,000. Fortescue, following Balagny, preferred about 16,000. British infantry is 15,000 in Fortescue, 14,800 in Oman and 14,500 in Hamilton, against a return of 35,000 once Baird’s corps is included. Moore was killed. Baird was wounded. Chandler and Fortescue give about 800 to 900 British dead or wounded. Esdaile suggests under 2,000 for both sides together. Nearly 2,000 cavalry horses and as many as 4,000 artillery and train horses were slaughtered. Campaign losses from October 1808 to January 1809 may run from 4,500 to 9,000. Napoleon left the pursuit to Soult.",
-  mapNote: 'Elviña, by the Galician port of Corunna, where Marshal Soult’s French corps attacked Sir John Moore’s British army on 16 January 1809.',
+  mapNote: 'Moore’s army came through Astorga to Elviña, by Corunna, where Soult attacked on 16 January 1809 and Moore was killed.',
   levels: {
     primary: {
       cause: "Sir John Moore’s retreating British army reached Corunna in Galicia, and Marshal Soult came up to stop it escaping by sea.",
@@ -4115,13 +4120,17 @@ export const andreMassena: EraFigure = {
 
 export const corunna1809Place: EraLine = {
   id: 'corunna_1809_place',
-  name: 'Elviña',
+  name: 'Astorga to Elviña',
   from: '1809-01-16',
   to: '1809-01-16',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 16 January 1809 Marshal Soult’s French corps attacked Sir John Moore’s British army at Elviña, by Corunna, and Moore died in the battle.',
-  waypoints: [{ name: 'Elviña', lat: 43.3343975, lng: -8.4040300 }],
+  summary: 'In January 1809 Sir John Moore’s army retreated through Astorga to Elviña, by Corunna, where Soult attacked on the 16th and Moore was killed.',
+  waypoints: [
+    { name: 'Astorga', lat: 42.4554010, lng: -6.0529240 },
+    { name: 'Elviña', lat: 43.3343975, lng: -8.4040300 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Corunna', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/napoleonic-wars/battle-of-corunna/', publisher: 'British Battles' },
@@ -4130,6 +4139,7 @@ export const corunna1809Place: EraLine = {
 
 export const corunna1809Links: EraLink[] = [
   { lineId: 'corunna_1809_place', eventId: 'corunna_1809', at: 0 },
+  { lineId: 'corunna_1809_place', eventId: 'corunna_1809', at: 1 },
 ];
 
 export const albuera1811Place: EraLine = {
@@ -7579,7 +7589,7 @@ export const hanau1813: EraEvent = {
   countries: ['France', 'Bavaria'],
   figures: ['napoleon_bonaparte', 'wrede'],
   note: 'Wikipedia dates the battle 30–31 October 1813 at Hanau and names Karl Philipp von Wrede, also Karl von Wrede, at the head of an Austro-Bavarian corps facing Napoleon’s retreat from Leipzig. The 1911 Napoleonic Campaigns article, in the retreat after the Battle of the Nations, says the French found their way barred near Hanau by Wrede, that Napoleon and his army went straight at that force, and that the march afterwards was unmolested, the army reaching Mainz on the 5th of November. October, the 30th, and the 31st are not printed beside Hanau in the 1911 article, so the card keeps 1813. Mainz and the 5th of November are not in the Wikipedia account of the arrival, which instead names Frankfurt, so neither town is used above. The 1911 strength of 50,000 and Wikipedia’s range of 17,000–30,000 against 43,000 are not the same, so no strength is used. Drouot is named in the 1911 article only. Karl and Philipp are not in both, so the life uses Wrede. Napoleon already has a life.',
-  mapNote: 'Hanau, where Wrede’s Bavarians tried to bar Napoleon’s retreat in 1813 and were defeated.',
+  mapNote: 'After Leipzig, Napoleon’s retiring army met Wrede’s Bavarians at Hanau in 1813 and forced the road.',
   story: {
     cause: 'Wrede’s Bavarians stood across the French road at Hanau.',
     what: 'In 1813 Napoleon’s army forced a passage through that post.',
@@ -7628,19 +7638,23 @@ export const wrede: EraFigure = {
 
 export const hanau1813Place: EraLine = {
   id: 'hanau_1813_place',
-  name: 'Hanau',
+  name: 'Leipzig to Hanau',
   from: '1813',
   to: '1813',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'In 1813 Napoleon’s French army defeated Wrede’s Bavarians at Hanau and kept the road open.',
-  waypoints: [{ name: 'Hanau', lat: 50.132881, lng: 8.9169797 }],
+  summary: 'In 1813, after the defeat at Leipzig, Napoleon’s retiring army defeated Wrede’s Bavarians at Hanau and kept the road open.',
+  waypoints: [
+    { name: 'Leipzig', lat: 51.3406321, lng: 12.3747329 },
+    { name: 'Hanau', lat: 50.132881, lng: 8.9169797 },
+  ],
   sources: hanau1813.sources,
 };
 
 export const hanau1813Links: EraLink[] = [
   { lineId: 'hanau_1813_place', eventId: 'hanau_1813', at: 0 },
+  { lineId: 'hanau_1813_place', eventId: 'hanau_1813', at: 1 },
 ];
 
 export const pultusk1806Place: EraLine = {
@@ -7670,7 +7684,7 @@ export const durrenstein1805: EraEvent = {
   countries: ['France', 'Russia'],
   figures: [],
   note: 'Wikipedia dates the battle 11 November 1805 and calls it the Battle of Dürenstein, also known as Dürrenstein and as the Battle of Krems, on the Danube near Krems. It names a French division under Gazan, of Mortier’s corps, trapped by Russian and Austrian troops, and equates Dürenstein with modern Dürnstein. The 1911 Napoleonic Campaigns article, after the surrender at Ulm on 22 October, the day after Trafalgar, says the severe action of Dürrenstein near Krems fell on the 11th, paired in the same sentence with Hollabrünn on the 16th of November. Gazan, Mortier, the Austrian contingent, and the word trapped are not in that sentence, so they are not used above. The year is the 1805 campaign. Mortier and Kutuzov already have lives, and neither is named for this action in the 1911 sentence.',
-  mapNote: 'Dürnstein, called Dürrenstein in 1805, where French and Russian troops fought a severe action near Krems on 11 November.',
+  mapNote: 'Dürnstein and Krems, the Danube towns between which French and Russian troops fought on 11 November 1805.',
   story: {
     cause: 'Russian soldiers held ground near Krems as French columns arrived.',
     what: 'On 11 November 1805 those columns fought them at Dürrenstein.',
@@ -7779,19 +7793,23 @@ export const maloyaroslavets1812: EraEvent = {
 
 export const durrenstein1805Place: EraLine = {
   id: 'durrenstein_1805_place',
-  name: 'Dürnstein',
+  name: 'Dürnstein and Krems',
   from: '1805-11-11',
   to: '1805-11-11',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'France',
-  summary: 'On 11 November 1805 French and Russian troops fought a severe action at Dürrenstein, near Krems.',
-  waypoints: [{ name: 'Dürnstein', lat: 48.3953879, lng: 15.5203111 }],
+  summary: 'On 11 November 1805 French and Russian troops fought between Dürnstein and Krems, on the Danube flood plain.',
+  waypoints: [
+    { name: 'Dürnstein', lat: 48.3953879, lng: 15.5203111 },
+    { name: 'Krems an der Donau', lat: 48.4108382, lng: 15.6003717 },
+  ],
   sources: durrenstein1805.sources,
 };
 
 export const durrenstein1805Links: EraLink[] = [
   { lineId: 'durrenstein_1805_place', eventId: 'durrenstein_1805', at: 0 },
+  { lineId: 'durrenstein_1805_place', eventId: 'durrenstein_1805', at: 1 },
 ];
 
 export const hollabrunn1805Place: EraLine = {
@@ -9100,7 +9118,7 @@ export const alexandria1801: EraEvent = {
   countries: ['Britain', 'France'],
   figures: ['ralph_abercromby', 'menou'],
   note: 'Wikipedia dates the battle 21 March 1801 near Alexandria in Ottoman Egypt and names General Sir Ralph Abercromby and Jacques-François Menou. It says the British routed Menou’s army and that Abercromby was mortally wounded. The 1911 French Revolutionary Wars article says Menou fell victim to the British expeditionary force under Sir Ralph Abercromby in 1801, and that on the 21st Abercromby won a decisive battle and fell in the hour of victory, cross-referenced as the Battle of Alexandria of 1801. Jacques-François is not in the 1911 sentence, so the life uses Menou. The 8 March landing at Aboukir is in the 1911 article and is not the battlefield.',
-  mapNote: 'Alexandria in Egypt, where Sir Ralph Abercromby’s British force defeated Menou’s army on 21 March 1801, and where Abercromby was mortally wounded.',
+  mapNote: 'British troops landed at Aboukir on 8 March 1801 and on 21 March defeated Menou near Alexandria, where Abercromby was mortally wounded.',
   story: {
     cause: 'Menou brought his French army out near Alexandria in March 1801.',
     what: 'Sir Ralph Abercromby’s British force beat that army on 21 March.',
@@ -9167,19 +9185,23 @@ export const menou: EraFigure = {
 
 export const alexandria1801Place: EraLine = {
   id: 'alexandria_1801_place',
-  name: 'Alexandria',
-  from: '1801-03-21',
+  name: 'Aboukir to Alexandria',
+  from: '1801-03-08',
   to: '1801-03-21',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 21 March 1801 Sir Ralph Abercromby’s British force defeated Menou’s French army near Alexandria, and Abercromby was mortally wounded.',
-  waypoints: [{ name: 'Alexandria', lat: 31.1991806, lng: 29.8951716 }],
+  summary: 'British troops landed at Aboukir on 8 March 1801, and on 21 March Sir Ralph Abercromby defeated Menou near Alexandria and was mortally wounded.',
+  waypoints: [
+    { name: 'Aboukir', lat: 31.3203016, lng: 30.0641979 },
+    { name: 'Alexandria', lat: 31.1991806, lng: 29.8951716 },
+  ],
   sources: alexandria1801.sources,
 };
 
 export const alexandria1801Links: EraLink[] = [
   { lineId: 'alexandria_1801_place', eventId: 'alexandria_1801', at: 0 },
+  { lineId: 'alexandria_1801_place', eventId: 'alexandria_1801', at: 1 },
 ];
 
 export const acre1799: EraEvent = {
@@ -9192,7 +9214,7 @@ export const acre1799: EraEvent = {
   countries: ['France', 'Turkey', 'Britain'],
   figures: ['napoleon_bonaparte', 'sidney_smith'],
   note: 'Wikipedia calls the 1799 operation an unsuccessful French siege of the Ottoman city of Acre and names Commodore Sidney Smith. It dates the siege 20 March to 21 May 1799. The 1911 French Revolutionary Wars article dates a standstill before Acre from 17 March to 20 May, names Sir W. Sidney Smith with the Turkish garrison, and says Napoleon gave up the enterprise in May and returned to Egypt. The opening day and the closing day are not the same, so the card uses the year 1799 and the shared month of May for the return. Jazzar Pasha is named on the Wikipedia page and not in the 1911 sentence, so no Ottoman life was added. Akko is not the name used here.',
-  mapNote: 'Acre, where Sidney Smith and a Turkish garrison held the city against Napoleon’s siege in 1799 until he returned to Egypt in May.',
+  mapNote: 'After taking Jaffa, Napoleon besieged Acre in 1799 until Sidney Smith and a Turkish garrison held the city and he returned to Egypt.',
   story: {
     cause: 'Napoleon brought the French army to the walls of Acre in 1799.',
     what: 'Sidney Smith and a Turkish garrison kept the city from him.',
@@ -9241,19 +9263,23 @@ export const sidneySmith: EraFigure = {
 
 export const acre1799Place: EraLine = {
   id: 'acre_1799_place',
-  name: 'Acre',
+  name: 'Jaffa to Acre',
   from: '1799',
   to: '1799',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'In 1799 Napoleon failed to take Acre, where Sidney Smith helped a Turkish garrison hold the city, and in May he returned to Egypt.',
-  waypoints: [{ name: 'Acre', lat: 32.9281731, lng: 35.0756378 }],
+  summary: 'In 1799 Napoleon took Jaffa and then failed before Acre, where Sidney Smith helped a Turkish garrison hold the city until he returned to Egypt.',
+  waypoints: [
+    { name: 'Jaffa', lat: 32.0443395, lng: 34.7509908 },
+    { name: 'Acre', lat: 32.9281731, lng: 35.0756378 },
+  ],
   sources: acre1799.sources,
 };
 
 export const acre1799Links: EraLink[] = [
   { lineId: 'acre_1799_place', eventId: 'acre_1799', at: 0 },
+  { lineId: 'acre_1799_place', eventId: 'acre_1799', at: 1 },
 ];
 
 export const wattignies1793: EraEvent = {
