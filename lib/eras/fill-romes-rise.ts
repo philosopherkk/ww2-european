@@ -1094,6 +1094,22 @@ export const thapsus46: EraEvent = {
   },
 };
 
+const thapsus46Place: EraLine = {
+  id: 'thapsus_46_place',
+  name: 'Thapsus',
+  from: '-46',
+  to: '-46',
+  domain: 'land',
+  mover: 'Roman Republic',
+  summary:
+    'In 46 BC Caesar besieged the African seaport of Thapsus and defeated the relieving army of Metellus Scipio there, after which Roman Africa fell to him within three weeks.',
+  waypoints: [{ name: 'Thapsus', lat: 35.6191155, lng: 11.0424054 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Thapsus', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Thapsus', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
 /**
  * Arausio, 6 October 105 BC. Wikipedia Battle of Arausio and Britannica Battle of Arausio
  * both print that day and Orange. Caepio’s attack during Mallius’s talks is in both.
@@ -2226,7 +2242,7 @@ export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, 
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place];
+export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -2266,4 +2282,5 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'catiline_63_place', eventId: 'catiline_63', at: 0 },
   { lineId: 'carthage_peace_201_place', eventId: 'carthage_peace_201', at: 0 },
   { lineId: 'carthago_nova_baecula208', eventId: 'baecula_208', at: 1 },
+  { lineId: 'thapsus_46_place', eventId: 'thapsus_46', at: 0 },
 ];
