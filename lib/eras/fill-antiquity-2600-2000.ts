@@ -1738,6 +1738,85 @@ export const urNammuEkurNippur: EraEvent = {
   ],
 };
 
+export const shulgiElam: EraEvent = {
+  id: 'shulgi_elam',
+  date: '-2060',
+  precision: 'year',
+  title: 'Shulgi strikes Elam and overawes Anshan',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Ur', 'Elam'],
+  figures: [],
+  note: 'The Wikipedia article dates the strike at Anshan to years 34–35 of Shulgi’s reign, which began c. 2094 BC, and prints no absolute year for the campaign; the archived Britannica page calls the hold over Elam a virtual conquest of c. 2094–c. 2047 bc without naming a year. The year used here is c. 2060 BC, derived from the year names and the reign dates.',
+  mapNote: 'The point marks Susa, the chief city of Elam; Shulgi’s troops struck the Elamite city-state of Anshan in the years 34–35 of his reign, and the archived Britannica calls the hold over Elam a virtual conquest.',
+  levels: {
+    primary: {
+      cause: 'Shulgi ruled Ur after his father Ur-Nammu, and his kingdom reached from the Persian Gulf to the Euphrates.',
+      what: 'Elam, east of the Tigris, broke loose, and Shulgi’s troops struck at the Elamite city-state of Anshan.',
+      consequence: 'The campaign left Elam overawed without destroying it, and Ur’s hold over the east endured for decades.',
+    },
+    secondary: {
+      cause: 'Elam lay beyond Ur’s borders as a federation of highland cities, and in the later years of Shulgi’s reign an attempt to draw the Elamite city-state of Anshan into alliance failed, leaving war as the only answer.',
+      what: 'The year names record that Ur’s troops struck Anshan in the years 34 and 35 of the reign; with the reign beginning about 2094 BC, that places the campaign in the 2060s BC, and the archived Britannica calls the whole hold over Elam a virtual conquest lasting from about 2094 to about 2047 BC.',
+      consequence: 'Elam was overawed rather than annexed: the archived Britannica says the Elamites later rose in rebellion and overthrew the third dynasty of Ur, an event remembered in Mesopotamian dirges and omen texts.',
+    },
+    university: {
+      cause: 'Shulgi’s Elam policy is the eastern frontier of the Ur III empire in miniature: a king who rebuilt his father’s kingdom into a single administration needed its eastern marches quiet, and the highland cities of Elam, with their own kings at Anshan and Pashime, were the constant problem that no garrison could fully solve for the whole of his reign.',
+      what: 'The Wikipedia article prints the year names: an alliance with Anshan was attempted and failed, and Anshan became a target of Ur’s troops in the years 34 and 35; the article also prints the marriage of a princess to the ruler of Anshan in year 30 and of another to the king of Marhashi in year 18. The archived Britannica compresses the same relationship into a single phrase: a virtual conquest of Elam by Shulgi of the third dynasty of Ur, lasting about 2094 to about 2047 BC.',
+      consequence: 'The campaign bought quiet without conquest: Elam stayed independent in substance but overawed in fact for the rest of the dynasty, and when Ur collapsed the Elamites rose, took the city, and carried away the memory of the dynasty in dirges. The frontier Shulgi overawed became the axe that ended his house one generation later.',
+    },
+  },
+  story: {
+    cause: 'Elam broke free east of Ur. Shulgi marched.',
+    what: 'Ur’s troops struck Anshan. The year names record it.',
+    consequence: 'Elam was overawed, not broken. The memory outlived Ur.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Shulgi', publisher: 'Wikipedia'},
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Shulgi', publisher: 'Britannica'},
+    { url: 'https://en.wikipedia.org/wiki/Susa', publisher: 'Wikipedia'},
+  ],
+};
+
+export const kutikInshushinak2100: EraEvent = {
+  id: 'kutik_inshushinak_2100',
+  date: '-2100',
+  precision: 'year',
+  title: 'Kutik-Inshushinak makes Susa an independent state',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Elam'],
+  figures: [],
+  note: 'The Wikipedia article dates the rebellion and Susa’s independence to ca. 2100 BC and names the governor Kutik-Inshushinak; the archived World History Encyclopedia article confirms Susa’s independence until Shulgi of Ur took the city but does not name the rebel. The year used here is ca. 2100 BC, the figure the Wikipedia article prints.',
+  mapNote: 'Susa in the lowlands east of the Tigris is the city its governor Kutik-Inshushinak made independent about 2100 BC; the point marks the modern town of Shush on the site of ancient Susa.',
+  levels: {
+    primary: {
+      cause: 'Susa had been the capital of an Akkadian province, and its governor held both the city and the highland behind it.',
+      what: 'About 2100 BC the governor Kutik-Inshushinak rebelled and made Susa an independent state.',
+      consequence: 'Susa became the seat of a free Elamite state and a centre of learning.',
+    },
+    secondary: {
+      cause: 'Akkadian power over the Elamite highlands had waned, and Susa, capital of the Akkadian province, stood at the meeting point of the Mesopotamian plain and the Zagros; its governor was strong enough to turn the city against its old overlords.',
+      what: 'The Wikipedia article says Susa was the capital of an Akkadian province until about 2100 BC, when its governor Kutik-Inshushinak rebelled and made it an independent state and a literary centre; the archived World History Encyclopedia article confirms that Susa kept its independence until Shulgi of Ur took the city as part of his expansionist policy.',
+      consequence: 'The rebellion opened the period in which Elam grew from a highland federation into the long rival of Babylonia, and Susa became the capital from which that rivalry was run for centuries.',
+    },
+    university: {
+      cause: 'Kutik-Inshushinak’s rebellion is the moment Elam stops being a province and becomes a power: the governor of an Akkadian city turned it against the empire, and the city that had administered the highlands became the capital of the highlanders, a reversal that shaped the next thousand years of Mesopotamian history and the long rivalry between Elam and Babylonia.',
+      what: 'The Wikipedia article prints the date and the actor: Susa was the capital of an Akkadian province until ca. 2100 BC, when its governor Kutik-Inshushinak rebelled and made it an independent state and a literary centre. The archived World History Encyclopedia article tells the end of the independence: Susa would not retain it for long, and was taken by Shulgi of Ur as part of his expansionist policy, which introduced Sumerian culture to the city.',
+      consequence: 'Susa remained the prize of the east: overawed by Shulgi, independent again under the Elamite kings, and taken by foreign armies, it stayed the capital of Elam until Babylon and Assyria broke its power. The rebellion of a provincial governor thus began the longest single continuity in the history of the Iranian plateau, a line of cities and kings that outlasted empires.',
+    },
+  },
+  story: {
+    cause: 'A province rebelled against its empire. Susa rose.',
+    what: 'Kutik-Inshushinak turned the city free. Learning followed the revolt.',
+    consequence: 'Elam gained a capital. Babylonia gained a rival.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Susa', publisher: 'Wikipedia'},
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Susa/', publisher: 'World History Encyclopedia'},
+  ],
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   gudeaTempleGirsu,
   urNammuZiggurat,
@@ -1767,6 +1846,8 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   mesilimBorder,
   shuSinWall,
   sumerianRenaissance,
+  shulgiElam,
+  kutikInshushinak2100,
 ];
 
 /**
@@ -2005,6 +2086,38 @@ const urNammuEkurNippurPlace: EraLine = {
   ],
 };
 
+const shulgiElamPlace: EraLine = {
+  id: 'shulgi_elam_place',
+  name: 'Susa',
+  from: '-2060',
+  to: '-2060',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ur',
+  summary: 'In the 2060s BC Shulgi’s troops struck the Elamite city-state of Anshan, and Ur’s hold over Elam endured as a virtual conquest.',
+  waypoints: [{ name: 'Susa', lat: 32.2003687, lng: 48.2489839 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Shulgi', publisher: 'Wikipedia'},
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Shulgi', publisher: 'Britannica'},
+  ],
+};
+
+const kutikInshushinak2100Place: EraLine = {
+  id: 'kutik_inshushinak_2100_place',
+  name: 'Susa',
+  from: '-2100',
+  to: '-2100',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Elam',
+  summary: 'About 2100 BC the governor Kutik-Inshushinak rebelled against Akkadian rule and made Susa an independent Elamite state.',
+  waypoints: [{ name: 'Susa', lat: 32.2003687, lng: 48.2489839 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Susa', publisher: 'Wikipedia'},
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Susa/', publisher: 'World History Encyclopedia'},
+  ],
+};
+
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   gudeaTempleGirsuPlace,
   urNammuZigguratPlace,
@@ -2031,9 +2144,13 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   mesilimBorderPlace,
   shuSinWallPlace,
   sumerianRenaissancePlace,
+  shulgiElamPlace,
+  kutikInshushinak2100Place,
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
+  { lineId: 'shulgi_elam_place', eventId: 'shulgi_elam', at: 0 },
+  { lineId: 'kutik_inshushinak_2100_place', eventId: 'kutik_inshushinak_2100', at: 0 },
   { lineId: 'ebla_2240_place', eventId: 'ebla_2240', at: 0 },
   { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 0 },
   { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 1 },
