@@ -1681,6 +1681,62 @@ const aquileia238Place: EraLine = {
   ],
 };
 
+export const diocletianAbdication305: EraEvent = {
+  id: 'diocletian_abdication_305',
+  date: '0305-05-01',
+  precision: 'day',
+  title: 'Diocletian abdicates and retires to his palace in Dalmatia',
+  kind: 'succession',
+  fronts: ['balkans'],
+  countries: ['Roman Empire', 'Dalmatia'],
+  figures: [],
+  note: "Both records print the same day for the resignation. Wikipedia says that weakened by illness Diocletian left the imperial office on 1 May 305, the first Roman emperor to abdicate voluntarily, and lived out his retirement in his palace on the Dalmatian coast, which the article states became the core of the modern-day city of Split; the body adds that the palace stood by the small town of Spalatum near Salona and forms the historic core of Split, modern-day Croatia. Livius.org prints 1 May 305 as the day Diocletian resigned and records that he settled in Spalatum and kept out of politics. The records differ on the death year, 3 December 311 or 312 on Wikipedia against 3 December 313 on livius.org; the card dates the abdication.",
+  mapNote: "The point marks Split on the Dalmatian coast, the modern city whose historic core is Diocletian’s palace, where the emperor retired after leaving the imperial office on 1 May 305.",
+  levels: {
+    primary: {
+      cause: "Diocletian had ruled for twenty-one years, and illness was weakening him near the end of his reign.",
+      what: "On 1 May 305 he left the imperial office, the first emperor to abdicate voluntarily, and withdrew to his palace on the Dalmatian coast.",
+      consequence: "He spent his last years tending vegetable gardens, and his palace became the core of the modern city of Split.",
+    },
+    secondary: {
+      cause: "Diocletian had come to the throne in 284, shared the empire with Maximian, and in 293 created the tetrarchy by appointing Galerius and Constantius as caesares; by 305 illness was weakening him, and he chose the unusual step of giving up power while still alive.",
+      what: "On 1 May 305 Diocletian left the imperial office, and livius.org prints the same day as the date he resigned. He retired to his homeland, Dalmatia, and moved into the expansive palace he had built by the small town of Spalatum on the Adriatic shore, near the provincial capital Salona; the palace survives as the historic core of the modern city of Split.",
+      consequence: "The voluntary retirement was singled out by the historian A.H.M. Jones as Diocletian’s greatest achievement, and the emperor proved rare among his century by dying naturally after giving up the throne. His palace outlived him as the core of Split, while the tetrarchy he built passed to the second college of Galerius and Constantius I Chlorus.",
+    },
+    university: {
+      cause: "Diocletian ascended on 20 November 284 and ruled twenty-one years, first as colleague of Maximian and from 293 as senior Augustus of the tetrarchy, with Galerius and Constantius as caesares beneath him. He established new administrative centres at Nicomedia, Mediolanum, Sirmium and Treverorum near the frontiers and purged the empire of threats. Weakened by illness, he resolved to leave the office on a managed footing, handing power to a second college of rulers.",
+      what: "The two records agree on the day. Wikipedia says that weakened by illness Diocletian left the imperial office on 1 May 305, becoming the first Roman emperor to abdicate the position voluntarily, and that he lived out his retirement in his palace on the Dalmatian coast, tending to his vegetable gardens. The article adds that the palace was a heavily fortified compound located by the small town of Spalatum on the shores of the Adriatic Sea, near the provincial administrative centre of Salona, and that it forms the historic core of Split, modern-day Croatia, a World Heritage Site. Livius.org prints 1 May 305 as the day Diocletian resigned, records that he settled in Spalatum and kept out of politics, and dates the second tetrarchy to the same year, with Galerius and Constantius I Chlorus succeeding the two Augusti.",
+      consequence: "The managed succession held for a time: the second tetrarchy took over, and Diocletian died at his palace, though the records differ on the year, Wikipedia giving 3 December 311 or 312 and livius.org giving 3 December 313. He kept out of politics until 308, when he joined the conference at Carnuntum as consul for the tenth time. What survived him was the palace: the article calls it the core of the modern city of Split, and the historian A.H.M. Jones singled out the voluntary abdication as Diocletian’s greatest achievement, the first instance in the empire’s history of a ruler retiring voluntarily and dying naturally.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Diocletian', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/diocletian/', publisher: 'Livius.org' },
+  ],
+  story: {
+    cause: "Diocletian had ruled twenty-one years. Illness was weakening him.",
+    what: "On 1 May 305 he gave up the throne. He retired to his palace by the sea.",
+    consequence: "He tended his gardens in Dalmatia. His palace became the city of Split.",
+  },
+};
+
+const diocletianAbdication305Place: EraLine = {
+  id: 'diocletian_abdication_305_place',
+  name: 'Split',
+  from: '0305-05-01',
+  to: '0305-05-01',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Diocletian',
+  summary:
+    'On 1 May 305 Diocletian abdicated and retired to his palace at Spalatum, the core of the modern city of Split.',
+  waypoints: [{ name: 'Split', lat: 43.5116383, lng: 16.4399659 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Diocletian', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/diocletian/', publisher: 'Livius.org' },
+  ],
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   bedriacum69,
   betar135,
@@ -1708,6 +1764,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   edictThessalonica380,
   gratianLyon383,
   aquileia238,
+  diocletianAbdication305,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -1749,6 +1806,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   edictThessalonica380Place,
   gratianLyon383Place,
   aquileia238Place,
+  diocletianAbdication305Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
@@ -1773,5 +1831,6 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'edict_thessalonica_380_place', eventId: 'edict_thessalonica_380', at: 0 },
   { lineId: 'gratian_lyon_383_place', eventId: 'gratian_lyon_383', at: 0 },
   { lineId: 'aquileia_238_place', eventId: 'aquileia_238', at: 0 },
+  { lineId: 'diocletian_abdication_305_place', eventId: 'diocletian_abdication_305', at: 0 },
   ...pollentia402Links,
 ];
