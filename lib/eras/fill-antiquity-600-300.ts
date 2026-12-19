@@ -2494,6 +2494,203 @@ export const hippocratesGeneral: EraFigure = {
   ],
 };
 
+/**
+ * The Ionian revolt’s opening (-499), pinned at Miletus: Aristagoras raises
+ * the standard of revolt after the failed Naxos expedition. The coordinate
+ * reuses the cached Nominatim row for Ancient Miletus already used by the
+ * 494 BC sea-battle line.
+ */
+export const ionianRevolt499: EraEvent = {
+  id: 'ionian_revolt_499',
+  date: '-499',
+  precision: 'year',
+  title: 'Aristagoras raises the Ionian revolt against Darius',
+  kind: 'rising',
+  fronts: ['greece_and_aegean'],
+  countries: ['Miletus', 'Persia'],
+  figures: ['darius_i'],
+  note: 'The Wikipedia article dates the incitement to 499 BC after the failed Naxos expedition, and the 1911 Britannica article on Aristagoras prints the raising of the revolt at Miletus with the regency for Histiaeus; the year used here is the revolt itself, which both records place at the opening of the longer war.',
+  mapNote: 'Miletus in Ionia is the city where Aristagoras raised the standard of revolt in 499 BC; a single point is marked at the ancient site on the Aegean coast, the same ground the 494 BC sea battle already uses.',
+  levels: {
+    primary: {
+      cause: 'Aristagoras ruled Miletus under Persia, and after a failed expedition against Naxos he feared the king’s displeasure.',
+      what: 'He stirred the Ionian cities into open rebellion against Darius in 499 BC.',
+      consequence: 'The revolt drew in Athens and Eretria, and set the stage for Persia’s later invasion of Greece.',
+    },
+    secondary: {
+      cause: 'Histiaeus was held at the Persian court as a hostage-prince, and his kinsman Aristagoras governed Miletus in his absence; when the joint expedition against Naxos failed and Aristagoras feared removal by the satrap Artaphernes, he looked for a war that could save him.',
+      what: 'In 499 BC Aristagoras raised the standard of revolt at Miletus, and the Ionian cities rose with him; the rebels burned Sardis, the Persian provincial capital, and Athens and Eretria sent ships to their aid.',
+      consequence: 'Persia crushed the revolt within a decade, but the burning of Sardis gave Darius a grievance that carried his armies toward Greece and made the Ionian rising the opening act of the longer war.',
+    },
+    university: {
+      cause: 'The Ionian revolt is where the Greek–Persian wars stop being a frontier quarrel and become a war of purposes: a provincial governor of Miletus, facing removal after a failed expedition against Naxos, chose rebellion, and the cities of Ionia followed a state that had given Greek thought Thales, Anaximander, and Hecataeus. The 1911 Britannica prints the regency and the quarrel with the Persian commander Megabates; the Wikipedia article prints the same sequence with Artaphernes and the fear of removal that drove Aristagoras to fire the revolt.',
+      what: 'Both records agree on the core: Aristagoras, regent for Histiaeus, persuaded the Persians to join an attack on Naxos, quarrelled with Megabates who warned the islanders, and then, sensing Persian suspicion, raised the standard of revolt at Miletus in 499 BC. The rising spread, Sardis burned, and Athens and Eretria sent aid; Persia spent the next years recovering the coast city by city until the revolt failed and Aristagoras died in Thrace in 497.',
+      consequence: 'The rising ended in failure, but its consequences outlasted it: the aid Athens and Eretria gave the rebels, and the burning of Sardis, became for Darius the immediate cause of the invasion of Greece, and the Ionian cities stayed under Persian rule for the rest of the fifth century. The revolt also taught the Greek world that Persia could be resisted, a lesson that shaped the war that followed.',
+    },
+  },
+  story: {
+    cause: 'A governor feared the king. He chose rebellion.',
+    what: 'Aristagoras rose at Miletus in revolt. The Ionian cities followed.',
+    consequence: 'Sardis burned. Persia came for revenge on Greece.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ionian_Revolt', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aristagoras',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * The liberation of Thebes (-379), pinned at the Boeotian city: Pelopidas’
+ * surprise revolt and the surrender of the Spartan garrison. The coordinate
+ * is the accepted Nominatim town row for Thebes, Greece.
+ */
+export const thebes379: EraEvent = {
+  id: 'thebes_379',
+  date: '-379',
+  precision: 'year',
+  title: 'Pelopidas frees Thebes from its Spartan garrison',
+  kind: 'rising',
+  fronts: ['greece_and_aegean'],
+  countries: ['Thebes', 'Sparta'],
+  figures: [],
+  note: 'The Wikipedia article on Pelopidas dates the surprise revolt and the surrender of the Spartan garrison to 379 BC, and the 1911 Britannica article on Thebes places the expulsion three years after the Spartan seizure of the citadel in 382; the year used here is 379, which both records support.',
+  mapNote: 'Thebes in Boeotia is the city whose citizens expelled the Spartan garrison from the citadel in 379 BC; the point sits at the modern Greek city the records name as the ancient Thebes.',
+  levels: {
+    primary: {
+      cause: 'Sparta had held the Theban citadel since a coup in 382, and the democratic faction waited for a chance.',
+      what: 'In 379 BC Pelopidas and his friends rose in a surprise revolt and killed the pro-Spartan leaders.',
+      consequence: 'The Spartan garrison surrendered, and Thebes returned to democratic rule under her own citizens.',
+    },
+    secondary: {
+      cause: 'A Spartan force had seized the Theban citadel by a treacherous coup in 382 and ruled through pro-Spartan aristocrats; Pelopidas, who had fled to Athens, led a conspiracy to win the city back for the exiles and their democratic sympathisers.',
+      what: 'In 379 BC the democratic faction rose in a surprise revolt, killed many Theban aristocrats who supported Spartan rule, and an army gathered by Pelopidas forced the Spartan garrison to surrender; a democratic constitution was set up in place of the traditional oligarchy.',
+      consequence: 'The expulsion began the Theban rise: in the wars that followed, the Theban army trained and led by Epaminondas and Pelopidas proved itself the best in Greece, and Thebes held for a season the hegemony Sparta had prized.',
+    },
+    university: {
+      cause: 'The liberation of Thebes is the moment a third-rate Boeotian city became the spearhead that would break Spartan invincibility: a small conspiratorial circle, backed by Athens, struck at the garrison Sparta had held since 382, and the success gave Thebes the confidence and the command that produced Epaminondas, the Sacred Band, and Leuctra ten years later.',
+      what: 'The two records tell one story from opposite ends. The Wikipedia article follows Pelopidas: after the Spartan seizure of the citadel in 382 he fled to Athens, led the conspiracy, and in 379 his democratic faction rose in surprise revolt, killed the pro-Spartan aristocrats, and the garrison surrendered to his army. The 1911 Britannica gives the city’s view: power curtailed in 382 by a treacherous coup, the garrison expelled three years later, and a democratic constitution definitely set up.',
+      consequence: 'The victory made Thebes a great power for a season: her armies under Epaminondas and Pelopidas beat Sparta at Leuctra in 371, the hegemony passed to Thebes, and the balance that had kept Greece quiet since 382 was broken for good. Sparta never recovered her hold on Boeotia, and the liberation of the citadel stood as the deed from which the Theban rise began.',
+    },
+  },
+  story: {
+    cause: 'Sparta had held the citadel since 382. Thebes waited.',
+    what: 'Pelopidas rose in surprise revolt. The garrison surrendered.',
+    consequence: 'Thebes won her freedom. Sparta lost her grip.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Pelopidas', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Thebes_(Greece)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Arginusae (-406), pinned at Mytilene: the islands are unidentified, and
+ * both records name Mytilene as the harbour where Conon’s fleet was shut up
+ * before the victory freed it. The coordinate reuses the cached Nominatim
+ * city row for Mytilene, Lesbos.
+ */
+export const arginusae406: EraEvent = {
+  id: 'arginusae_406',
+  date: '-406',
+  precision: 'year',
+  title: 'Athens wins at Arginusae and tries her generals',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens', 'Sparta'],
+  figures: ['conon'],
+  note: 'The Wikipedia article dates the battle to 406 BC off the Arginusae Islands east of Lesbos and prints the losses and the trials that followed, and the 1911 Britannica article on Conon confirms the victory, the rescue of the blockaded fleet, and the trials; the islands are not identified with any modern site, so the point is marked at Mytilene, the harbour both records name.',
+  mapNote: 'The Arginusae islands are unidentified; the point sits at Mytilene on Lesbos, the harbour where the defeated Athenian fleet under Conon had been shut up before the victory freed it.',
+  levels: {
+    primary: {
+      cause: 'The Athenian fleet under Conon was shut up at Mytilene by the Spartan Callicratidas, and Athens raised a great relief fleet.',
+      what: 'At Arginusae in 406 BC eight Athenian generals defeated the Spartan fleet, and Callicratidas fell in the battle.',
+      consequence: 'The victory saved the blockaded fleet, but the generals were tried and executed for failing to recover the dead.',
+    },
+    secondary: {
+      cause: 'Callicratidas had shut up the Athenian fleet under Conon at Mytilene after the Spartan victory; Athens answered by raising a large fleet at Samos, and the new command was given not to one general but to eight, all equal in authority.',
+      what: 'The eight sailed to the Arginusae Islands east of Lesbos and found Callicratidas with his fleet; the Spartans lost some seventy ships and the Athenians twenty-five, and Callicratidas was killed when his ship rammed an opposing one, but a storm after the victory prevented the generals from rescuing the survivors of the disabled Athenian ships.',
+      consequence: 'When the storm kept the victors from the wrecks and a great number of sailors drowned, Athens tried the generals as a group for neglect; six of the eight were executed, and the trial taught commanders that victory could not save them from the assembly.',
+    },
+    university: {
+      cause: 'Arginusae is the battle that won the sea and lost its commanders: an untried collegial command of eight equal generals beat the Spartan fleet east of Lesbos, and the same victory produced the storm, the drowned sailors, and the mass trial of the strategoi, a scene that showed what collegial command without accountability could cost in the last year of the war.',
+      what: 'The article prints the mechanics: Conon shut up at Mytilene, the fleet raised at Samos and grown to a hundred and fifty triremes, eight co-equal generals chosen in place of a single commander, the battle off the Arginusae Islands with the Spartans at a hundred and forty ships, the Spartan loss and the death of Callicratidas, and the storm that kept the victors from the wrecks. The 1911 Britannica’s Conon confirms the rescue and adds that Conon, absent from the fight, was not tried with the other generals.',
+      consequence: 'The victory kept the Aegean in Athenian hands for another year and saved Conon’s fleet, but the mass trial of the generals showed the danger of collegial command without accountability; Sparta for its part pressed for peace after the battle, since traditionalists knew that a continuation would lift Lysander; the peace offer came, but the war ran another year before Aegospotami ended it.',
+    },
+  },
+  story: {
+    cause: 'Sparta blockaded the Athenian fleet. Athens raised more ships.',
+    what: 'Arginusae saw a great victory. The storm came.',
+    consequence: 'Six generals faced the assembly. Athens executed them.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Arginusae', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Conon_(general)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const ionianRevolt499Place: EraLine = {
+  id: 'ionian_revolt_499_place',
+  name: 'Miletus',
+  from: '-499',
+  to: '-499',
+  domain: 'land',
+  mover: 'Miletus',
+  summary: 'In 499 BC Aristagoras raised the standard of revolt at Miletus, and the Ionian cities rose against Darius.',
+  waypoints: [{ name: 'Miletus', lat: 37.5318313, lng: 27.2798246 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ionian_Revolt', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aristagoras',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const thebes379Place: EraLine = {
+  id: 'thebes_379_place',
+  name: 'Thebes',
+  from: '-379',
+  to: '-379',
+  domain: 'land',
+  mover: 'Thebes',
+  summary: 'In 379 BC Pelopidas’ democratic faction rose in surprise revolt and the Spartan garrison in Thebes surrendered.',
+  waypoints: [{ name: 'Thebes', lat: 38.3200705, lng: 23.3175613 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Pelopidas', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Thebes_(Greece)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const arginusae406Place: EraLine = {
+  id: 'arginusae_406_place',
+  name: 'Mytilene',
+  from: '-406',
+  to: '-406',
+  domain: 'sea',
+  mover: 'Athens',
+  summary: 'In 406 BC an Athenian fleet of eight generals defeated Sparta off the Arginusae Islands, rescuing the fleet blockaded at Mytilene.',
+  waypoints: [{ name: 'Mytilene', lat: 39.1037355, lng: 26.5547880 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Arginusae', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Conon_(general)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   sphacteria425,
   eurymedon466,
@@ -2530,6 +2727,9 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   cyzicus410,
   tanagra457,
   delium424,
+  ionianRevolt499,
+  thebes379,
+  arginusae406,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -2815,6 +3015,9 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   cnidus394Place,
   coronea394Place,
   tanagra457Place,
+  ionianRevolt499Place,
+  thebes379Place,
+  arginusae406Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -2867,4 +3070,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'cnidus_394_place', eventId: 'cnidus_394', at: 0 },
   { lineId: 'coronea_394_place', eventId: 'coronea_394', at: 0 },
   { lineId: 'tanagra_457_place', eventId: 'tanagra_457', at: 0 },
+  { lineId: 'ionian_revolt_499_place', eventId: 'ionian_revolt_499', at: 0 },
+  { lineId: 'thebes_379_place', eventId: 'thebes_379', at: 0 },
+  { lineId: 'arginusae_406_place', eventId: 'arginusae_406', at: 0 },
 ];
