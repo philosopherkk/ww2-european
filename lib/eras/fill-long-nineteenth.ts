@@ -7039,7 +7039,7 @@ export const berezina1812: EraEvent = {
   fronts: ['eastern_europe'],
   countries: ['France', 'Russia'],
   figures: ['napoleon_bonaparte', 'oudinot', 'eble', 'wittgenstein'],
-  note: 'Wikipedia dates the battle 26–29 November 1812 on the Berezina near Studienka, eight miles north of Borisov, and equates Studienka with Studenka. The 1911 article spells the river Beresina, has the bridges finished at Studienka by the afternoon of the 26th, continues the passage on the 27th, and has Wittgenstein attack on both banks on the 28th. It does not print the 29th, Studenka, or a distance. The body uses 26 and 28 November and the spelling Berezina. Tschitschagov and Chichagov are not the same spelling, so that Russian commander is not named. Strengths differ and are omitted. Napoleon and Wittgenstein already have lives. Victor and Claude-Victor Perrin are not the same form, so no life is added for him.',
+  note: 'Wikipedia dates the battle 26–29 November 1812 on the Berezina near Studienka, eight miles north of Borisov, and equates Studienka with Studenka and Studzionka. The Napoleon.org account names the ford at Studianka and prints the Belarusian form Студзёнка. The 1911 article spells the river Beresina, has the bridges finished at Studienka by the afternoon of the 26th, continues the passage on the 27th, and has Wittgenstein attack on both banks on the 28th. It does not print the 29th, Studenka, or a distance. The body uses 26 and 28 November and the spelling Berezina. Tschitschagov and Chichagov are not the same spelling, so that Russian commander is not named. Strengths differ and are omitted. Napoleon and Wittgenstein already have lives. Victor and Claude-Victor Perrin are not the same form, so no life is added for him.',
   mapNote: 'Studienka, near Borisov on the Berezina, where bridges were built and Napoleon’s army began to cross on 26 November 1812.',
   levels: {
     primary: {
@@ -7490,19 +7490,23 @@ export const mormant1814Links: EraLink[] = [
 
 export const paris1814Place: EraLine = {
   id: 'paris_1814_place',
-  name: 'Paris',
+  name: 'Paris to Fontainebleau',
   from: '1814-03-31',
   to: '1814-03-31',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Austria',
-  summary: 'On 31 March 1814 Marmont and Mortier gave up the defence of Paris, and the French left the city.',
-  waypoints: [{ name: 'Paris', lat: 48.8534951, lng: 2.3483915 }],
+  summary: 'On 31 March 1814 the defence of Paris was given up, and Napoleon’s abdication was signed at Fontainebleau.',
+  waypoints: [
+    { name: 'Paris', lat: 48.8534951, lng: 2.3483915 },
+    { name: 'Fontainebleau', lat: 48.4049375, lng: 2.7015872 },
+  ],
   sources: paris1814.sources,
 };
 
 export const paris1814Links: EraLink[] = [
   { lineId: 'paris_1814_place', eventId: 'paris_1814', at: 0 },
+  { lineId: 'paris_1814_place', eventId: 'paris_1814', at: 1 },
 ];
 
 export const kulm1813: EraEvent = {
@@ -7854,19 +7858,23 @@ export const hanau1813Links: EraLink[] = [
 
 export const pultusk1806Place: EraLine = {
   id: 'pultusk_1806_place',
-  name: 'Pułtusk',
+  name: 'Warsaw to Pułtusk',
   from: '1806-12',
   to: '1806-12',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'In December 1806 French attacks met Bennigsen’s Russians at Pultusk, and the Russians then retreated.',
-  waypoints: [{ name: 'Pułtusk', lat: 52.7051109, lng: 21.0840274 }],
+  summary: 'In December 1806 the French held Warsaw, and the fighting with Bennigsen’s Russians fell at Pultusk.',
+  waypoints: [
+    { name: 'Warsaw', lat: 52.23, lng: 21.01 },
+    { name: 'Pułtusk', lat: 52.7051109, lng: 21.0840274 },
+  ],
   sources: pultusk1806.sources,
 };
 
 export const pultusk1806Links: EraLink[] = [
   { lineId: 'pultusk_1806_place', eventId: 'pultusk_1806', at: 0 },
+  { lineId: 'pultusk_1806_place', eventId: 'pultusk_1806', at: 1 },
 ];
 
 export const durrenstein1805: EraEvent = {
@@ -9703,4 +9711,24 @@ export const kulm1813Place: EraLine = {
 
 export const kulm1813Links: EraLink[] = [
   { lineId: 'kulm_1813_place', eventId: 'kulm_1813', at: 0 },
+];
+
+export const berezina1812Place: EraLine = {
+  id: 'berezina_1812_place',
+  name: 'Studzionka',
+  from: '1812-11-26',
+  to: '1812-11-28',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 26 November 1812 Napoleon’s army began crossing the Berezina at Studienka, the hamlet now called Studzionka.',
+  waypoints: [{ name: 'Studzionka', lat: 54.3264711, lng: 28.3575778 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Berezina', publisher: 'Wikipedia' },
+    { url: 'https://www.napoleon-empire.org/en/battles/berezina.php', publisher: 'Napoleon & Empire' },
+  ],
+};
+
+export const berezina1812Links: EraLink[] = [
+  { lineId: 'berezina_1812_place', eventId: 'berezina_1812', at: 0 },
 ];

@@ -316,6 +316,8 @@ import {
   murat,
   augereau,
   berezina1812,
+  berezina1812Place,
+  berezina1812Links,
   oudinot,
   eble,
   dennewitz1813,
@@ -1110,9 +1112,9 @@ const round26: EraEpisode = {
   title: 'Eylau, Smolensk, and the Berezina',
   monthLabel: 'February 1807 – November 1812',
   events: [eylau1807, smolensk1812, berezina1812],
-  lines: [eylau1807Place, smolensk1812Place],
+  lines: [eylau1807Place, smolensk1812Place, berezina1812Place],
   figures: [murat, augereau, bagration, barclay, oudinot, eble],
-  links: [...eylau1807Links, ...smolensk1812Links],
+  links: [...eylau1807Links, ...smolensk1812Links, ...berezina1812Links],
 };
 
 const round27: EraEpisode = {

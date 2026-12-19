@@ -1978,13 +1978,19 @@ export const santaFe1680Links: EraLink[] = [
 
 export const panipat1526Place: EraLine = {
   "id": "panipat_1526_place",
-  "name": "Panipat",
+  "name": "Kabul to Panipat",
   "from": "1526-04-21",
   "to": "1526-04-21",
   "domain": "land",
+  "routeKind": "march",
   "mover": "Mughals",
-  "summary": "On 21 April 1526 Babur defeated and killed Ibrahim at the First Battle of Panipat.",
+  "summary": "On 21 April 1526 Babur, coming from his base at Kabul, defeated and killed Ibrahim at Panipat.",
   "waypoints": [
+    {
+      "name": "Kabul",
+      "lat": 34.52695,
+      "lng": 69.185058
+    },
     {
       "name": "Panipat",
       "lat": 29.391272,
@@ -2012,6 +2018,11 @@ export const panipat1526Links: EraLink[] = [
     "lineId": "panipat_1526_place",
     "eventId": "panipat_1526",
     "at": 0
+  },
+  {
+    "lineId": "panipat_1526_place",
+    "eventId": "panipat_1526",
+    "at": 1
   }
 ];
 
@@ -8458,7 +8469,7 @@ export const carbisdale1650: EraEvent = {
   fronts: ['british_isles'],
   countries: ['Scotland'],
   figures: ['marquis_of_montrose', 'archibald_strachan'],
-  note: 'Wikipedia dates the fight 27 April 1650 and says it took place close to Culrain in Sutherland, also calling it Invercarron, with Carbisdale the nearest farm. The BCW Project dates the same morning and sends Lieutenant-Colonel Strachan from a council at Tain against Montrose’s camp at Carbisdale. Culrain and Invercarron are not in the BCW Project account, so they are not used as the place. No town, village, or hamlet row was accepted for Carbisdale, so the march from Tain is not drawn. The Marquis of Montrose already has a life.',
+  note: 'Wikipedia dates the fight 27 April 1650 and says it took place close to the village of Culrain in Sutherland, also calling it Invercarron, with Carbisdale the nearest farm. Historic Environment Scotland places the battlefield beside the present village of Culrain. The BCW Project dates the same morning and sends Lieutenant-Colonel Strachan from a council at Tain against Montrose’s camp at Carbisdale, and does not name Culrain. The pin is the village both of those pages name. The Marquis of Montrose already has a life.',
   mapNote: 'On 27 April 1650 Strachan marched from Tain and defeated Montrose at the royalist camp by Carbisdale.',
   story: {
     cause: 'Montrose waited by Carbisdale for Highland support. Strachan came north to fight him.',
@@ -9668,4 +9679,24 @@ export const leuthen1757Place: EraLine = {
 
 export const leuthen1757Links: EraLink[] = [
   { lineId: 'leuthen_1757_place', eventId: 'leuthen_1757', at: 0 },
+];
+
+export const carbisdale1650Place: EraLine = {
+  id: 'carbisdale_1650_place',
+  name: 'Culrain',
+  from: '1650-04-27',
+  to: '1650-04-27',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Covenanters',
+  summary: 'On 27 April 1650 Strachan defeated Montrose beside Carbisdale, close to the village of Culrain.',
+  waypoints: [{ name: 'Culrain', lat: 57.9191174, lng: -4.4078061 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Carbisdale', publisher: 'Wikipedia' },
+    { url: 'https://portal.historicenvironment.scot/designation/BTL19', publisher: 'Historic Environment Scotland' },
+  ],
+};
+
+export const carbisdale1650Links: EraLink[] = [
+  { lineId: 'carbisdale_1650_place', eventId: 'carbisdale_1650', at: 0 },
 ];

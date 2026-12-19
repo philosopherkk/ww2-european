@@ -6286,7 +6286,7 @@ export const karabakh2023: EraEvent = {
   fronts: ['black_sea'],
   countries: ['Azerbaijan', 'Armenia'],
   figures: [],
-  note: 'Wikipedia dates the offensive to 19 and 20 September 2023. The BBC report dated 21 September 2023 says the military launched the operation on Tuesday. The numeral 19 is not printed on that BBC page, so the card uses September 2023. Casualty counts differ and are not used. The length of the blockade is ten months on the Wikipedia page and nine months on the BBC page, so no length is used. Ilham Aliyev already has a life for 2020. Wikipedia calls the capital Stepanakert. The BBC calls it Khankendi, known as Stepanakert by Armenians. Only the BBC page equates the two names. A search for Stepanakert returned a town named Khankendi whose place name does not contain Stepanakert, so no coordinate is copied.',
+  note: 'Wikipedia dates the offensive to 19 and 20 September 2023. The BBC report dated 21 September 2023 says the military launched the operation on Tuesday. The numeral 19 is not printed on that BBC page, so the card uses September 2023. Casualty counts differ and are not used. The length of the blockade is ten months on the Wikipedia page and nine months on the BBC page, so no length is used. Ilham Aliyev already has a life for 2020. The BBC calls the regional capital Khankendi, known as Stepanakert by Armenians. Al Jazeera writes Khankendi, known to Armenians as Stepanakert. The pin is the town row for Khankendi.',
   mapNote: 'Nagorno-Karabakh, where Azerbaijan opened an offensive in September 2023 and the ethnic Armenian forces then surrendered.',
   story: {
     cause: 'Ethnic Armenian forces still held the land of Nagorno-Karabakh.',
@@ -6798,17 +6798,6 @@ const placed = [
     34.5269503,
     69.1850584,
     afghanistan1979.sources
-  ),
-  placePoint(
-    'jerusalem_1967_place',
-    'Jerusalem',
-    'six_day_war_1967',
-    '1967-06-05',
-    'Israel',
-    'On 5 June 1967 Israel opened the Six-Day War with a preemptive aerial attack against Egypt.',
-    31.7788472,
-    35.2257856,
-    sixDayWar1967.sources
   ),
   placePoint(
     'saigon_1968_place',
@@ -7800,19 +7789,23 @@ const tunis2011PlaceLinks: EraLink[] = [
 
 const shusha2020Place: EraLine = {
   id: 'shusha_2020_place',
-  name: 'Shusha',
+  name: 'Shusha and Khankendi',
   from: '2020-11-08',
   to: '2020-11-08',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Azerbaijan',
-  summary: 'On 8 November 2020 Ilham Aliyev announced that Azerbaijani forces had taken Shusha, and Armenia denied the claim.',
-  waypoints: [{ name: 'Shusha', lat: 39.7632567, lng: 46.7511501 }],
+  summary: 'On 8 November 2020 Ilham Aliyev announced that Azerbaijani forces had taken Shusha, on the hills above Stepanakert, the city also called Khankendi.',
+  waypoints: [
+    { name: 'Shusha', lat: 39.7632567, lng: 46.7511501 },
+    { name: 'Khankendi', lat: 39.8182184, lng: 46.7510630 },
+  ],
   sources: shusha2020.sources,
 };
 
 const shusha2020PlaceLinks: EraLink[] = [
   { lineId: 'shusha_2020_place', eventId: 'shusha_2020', at: 0 },
+  { lineId: 'shusha_2020_place', eventId: 'shusha_2020', at: 1 },
 ];
 
 const sirte2011Place: EraLine = {
@@ -8257,19 +8250,23 @@ const beslan2004PlaceLinks: EraLink[] = [
 
 const izium2022Place: EraLine = {
   id: 'izium_2022_place',
-  name: 'Izium',
+  name: 'Izium to Kupiansk',
   from: '2022-09-10',
   to: '2022-09-10',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Ukraine',
-  summary: 'On 10 September 2022 Ukrainian forces retook the town of Izium in eastern Ukraine.',
-  waypoints: [{ name: 'Izium', lat: 49.1913202, lng: 37.2784093 }],
+  summary: 'On 10 September 2022 Ukrainian forces retook Izium, and the same counter-offensive entered Kupiansk.',
+  waypoints: [
+    { name: 'Izium', lat: 49.1913202, lng: 37.2784093 },
+    { name: 'Kupiansk', lat: 49.7132963, lng: 37.6141992 },
+  ],
   sources: izium2022.sources,
 };
 
 const izium2022PlaceLinks: EraLink[] = [
   { lineId: 'izium_2022_place', eventId: 'izium_2022', at: 0 },
+  { lineId: 'izium_2022_place', eventId: 'izium_2022', at: 1 },
 ];
 
 const lamSon1971Place: EraLine = {
@@ -8380,19 +8377,23 @@ const kabul2021PlaceLinks: EraLink[] = [
 
 const simferopol2014Place: EraLine = {
   id: 'simferopol_2014_place',
-  name: 'Simferopol',
+  name: 'Sevastopol to Simferopol',
   from: '2014-03-18',
   to: '2014-03-18',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Russia',
-  summary: 'On 18 March 2014 Russia incorporated Crimea, whose capital Simferopol had already been seized in the February takeover.',
-  waypoints: [{ name: 'Simferopol', lat: 44.9521459, lng: 34.1024858 }],
+  summary: 'In 2014 Russian troops moved from their base at Sevastopol to the Crimean capital Simferopol, and Russia then incorporated Crimea.',
+  waypoints: [
+    { name: 'Sevastopol', lat: 44.6054434, lng: 33.5220842 },
+    { name: 'Simferopol', lat: 44.9521459, lng: 34.1024858 },
+  ],
   sources: crimea2014.sources,
 };
 
 const simferopol2014PlaceLinks: EraLink[] = [
   { lineId: 'simferopol_2014_place', eventId: 'crimea_2014', at: 0 },
+  { lineId: 'simferopol_2014_place', eventId: 'crimea_2014', at: 1 },
 ];
 
 const newYork2001Place: EraLine = {
@@ -8633,6 +8634,47 @@ const kigali1994PlaceLinks: EraLink[] = [
   { lineId: 'kigali_1994_place', eventId: 'kigali_1994', at: 0 },
 ];
 
+const jerusalem1967Place: EraLine = {
+  id: 'jerusalem_1967_place',
+  name: 'Jerusalem and Gaza',
+  from: '1967-06-05',
+  to: '1967-06-05',
+  domain: 'land',
+  routeKind: 'corridor',
+  mover: 'Israel',
+  summary: 'On 5 June 1967 Israel opened the Six-Day War, and the fighting ran through East Jerusalem and the Gaza Strip.',
+  waypoints: [
+    { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
+    { name: 'Gaza', lat: 31.512868, lng: 34.458136 },
+  ],
+  sources: sixDayWar1967.sources,
+};
+
+const jerusalem1967PlaceLinks: EraLink[] = [
+  { lineId: 'jerusalem_1967_place', eventId: 'six_day_war_1967', at: 0 },
+  { lineId: 'jerusalem_1967_place', eventId: 'six_day_war_1967', at: 1 },
+];
+
+const khankendi2023Place: EraLine = {
+  id: 'khankendi_2023_place',
+  name: 'Khankendi',
+  from: '2023-09',
+  to: '2023-09',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Azerbaijan',
+  summary: 'In September 2023 Azerbaijan attacked Nagorno-Karabakh and shelled the regional capital, Khankendi, known to Armenians as Stepanakert.',
+  waypoints: [{ name: 'Khankendi', lat: 39.8182184, lng: 46.7510630 }],
+  sources: [
+    { url: 'https://www.bbc.com/news/world-europe-66863702', publisher: 'BBC' },
+    { url: 'https://www.aljazeera.com/features/2023/10/4/khankendi-deserted-after-azerbaijan-defeats-armenian-separatists', publisher: 'Al Jazeera' },
+  ],
+};
+
+const khankendi2023PlaceLinks: EraLink[] = [
+  { lineId: 'khankendi_2023_place', eventId: 'karabakh_2023', at: 0 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -8726,6 +8768,8 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   mosul2014Place,
   sarajevo1992Place,
   kigali1994Place,
+  jerusalem1967Place,
+  khankendi2023Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -8820,6 +8864,8 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...mosul2014PlaceLinks,
   ...sarajevo1992PlaceLinks,
   ...kigali1994PlaceLinks,
+  ...jerusalem1967PlaceLinks,
+  ...khankendi2023PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
