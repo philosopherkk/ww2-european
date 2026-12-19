@@ -1612,7 +1612,136 @@ export const sumerianRenaissance: EraEvent = {
   },
 };
 
+export const gudeaTempleGirsu: EraEvent = {
+  id: 'gudea_temple_girsu',
+  date: '-2134',
+  precision: 'year',
+  title: 'Gudea rebuilds the temple of Ningirsu at Girsu',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Lagash'],
+  figures: ['gudea'],
+  note: 'The reign runs c. 2144 to c. 2124 BC on the tighter regnal pair used here, and the rebuilding of Eninnu is agreed by both records, but no year is printed for the building itself; the middle of the reign is used. The cylinders are the longest text of the reign, and the foundation tablet was found at Girsu.',
+  mapNote: 'Girsu in southern Mesopotamia is the city where the temple of Ningirsu stood; the foundation tablet and the New Eninnu identified by excavation both belong to that site, so a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Gudea ruled Lagash in a time of Sumerian revival, and the god Ningirsu needed a new house after the old sanctuary.',
+      what: 'Gudea rebuilt the temple of Ningirsu at Girsu, the Eninnu, and had the story of its building cut onto two great clay cylinders.',
+      consequence: 'The cylinders became among the finest examples of Sumerian literature, and the temple’s memory outlived Gudea by generations.',
+    },
+    secondary: {
+      cause: 'Gudea succeeded Ur-Bau at Lagash about 2144 BC and ruled to about 2124 BC, a reign some readings place as a governorship under the Guti. His piety is the centre of the tradition: he is the ruler who built Ningirsu’s Eninnu, and his statues dedicate themselves to the god.',
+      what: 'The rebuilding is documented by a corpus of inscribed objects running into the thousands: foundation tablets, statues, and the two cylinders carrying the longest text of the reign, a literary account of the temple’s construction in far greater detail than the foundation inscriptions. Excavation at the site has yielded remains of the New Eninnu, which the latest excavation director identifies as Gudea’s build, with the god’s earlier sanctuary elsewhere on the mound.',
+      consequence: 'Britannica reads the reign as a period of Sumerian revival, marked by architectural achievement and a resurgence of Sumerian tradition. After Gudea’s death his memory endured for several generations, and the cylinders and statues kept his name before later readers, including those who deciphered Sumerian from them.',
+    },
+    university: {
+      cause: 'The documentation for Gudea is unusually dense for the third millennium: in 2000 C. Suter identified 2,445 inscribed objects he had commissioned, a corpus that has since grown with resumed excavations at ancient Lagash. That density changes the character of the evidence. The temple is not known from a single foundation line but from a whole archive of statues, tablets, and cylinder texts that repeat, amplify, and in the cylinders turn the building into literature.',
+      what: 'The cylinders give the building its fullest account: a dream, a procession of crafts, a carried destined brick, and the house chosen by its master, in verse that later ages treated as a classic. The foundation tablet found at the site commemorates the reconstruction of the temple of Ningirsu at Girsu in the ruler’s own name. The architecture is reconstructed from those texts and from the plan depicted on them, since few remains of the temple itself have been unearthed; the latest director of excavations at the mound reads the remains as the New Eninnu, with the earlier main sanctuary on a neighbouring part of the site.',
+      consequence: 'The temple and its texts did more than mark a reign. The cylinder account played an important role in the rediscovery and deciphering of Sumerian, notably through the work of François Thureau-Dangin, and the statues carried Gudea’s piety into later collections. Britannica sets the whole reign among the landmarks of Sumerian revival, and the rebuilding of Eninnu remains the single act most associated with his name, whatever the Guti synchronism may add.',
+    },
+  },
+  story: {
+    cause: 'A pious ruler loved his god. The god’s old house stood worn.',
+    what: 'Gudea built a new temple. He cut the story onto clay sticks.',
+    consequence: 'The temple stood for ages. The clay sticks taught readers an old tongue.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gudea', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Gudea',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+export const urNammuZiggurat: EraEvent = {
+  id: 'ur_nammu_ziggurat',
+  date: '-2103',
+  precision: 'year',
+  title: 'Ur-Nammu raises the great ziggurat at Ur',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Ur'],
+  figures: ['ur_nammu'],
+  note: 'The reign is 2112 to 2094 BC on the middle chronology and 2112 to 2095 on the city biography used here; no year is printed for the ziggurat itself, so the middle of the reign is used. The dynasty card already credits Ur-Nammu with the ziggurat; here the monument itself is followed, which Britannica finds astonishingly well preserved and Wikipedia places within the sanctuary of the moon god Nanna.',
+  mapNote: 'Ur, the mound of Tell el-Muqayyar in southern Iraq, is the seat of the dynasty and the site of the ziggurat Ur-Nammu built within the sanctuary of the moon god Nanna; a single point is marked there.',
+  levels: {
+    primary: {
+      cause: 'Ur-Nammu founded the Third Dynasty of Ur and ruled a reunified south, and his kings were remembered as builders above all.',
+      what: 'He built the great ziggurat at Ur, rising in stages above the city, within the sanctuary of the moon god Nanna.',
+      consequence: 'The ziggurat became a landmark of the dynasty, and enough of its upper part survived for later ages to restore it with certainty.',
+    },
+    secondary: {
+      cause: 'Ur-Nammu succeeded Utu-hengal, first as governor of Ur, and founded the dynasty about 2112 BC after reuniting southern Mesopotamia. The kings of Ur were very active builders, and their inscriptions and year names commemorate the constructions and restorations they sponsored.',
+      what: 'At Ur the sanctuary of the god Nanna was organised around two large courtyards, the largest built on a terrace with shrines and the ziggurat, whose name means the house whose foundation is clad in terror. To the south stood the Giparu, divided between the residence of the high priestess and the temple of the goddess Ningal. The ziggurat itself was built by Ur-Nammu, the founder of the dynasty.',
+      consequence: 'Britannica finds the monument astonishingly well preserved, with enough of the upper part surviving to make the restoration certain. The ziggurat anchored the religious life of Ur through the dynasty and long after it, and its terrace and staircase remained landmarks on the mound of Tell el-Muqayyar.',
+    },
+    university: {
+      cause: 'The building record of the kings of Ur is unusually full: the majority of official inscriptions, and some year names, commemorate constructions and restorations, and administrative tablets document public works. Within that record Ur-Nammu stands as the first great builder, credited with the ziggurat at Ur as well as the earliest known law code, and his reign sits at the head of a dynasty that lasted about a century.',
+      what: 'The ziggurat rose within the sanctuary of Nanna, organised around two large courtyards, the greatest built on a terrace with shrines and the tower itself, e2-temen-ni-gur, the house whose foundation is clad in terror. South of the courtyards lay the Giparu, split between the high priestess’s residence and the temple of Ningal. The sanctuary organised the religious life of the city. Britannica’s account of the monument stresses its preservation: enough of the upper part survived to make the restoration certain, and the facade and access staircase stand partially reconstructed today.',
+      consequence: 'The ziggurat outlived the dynasty as a name and a ruin. Later ages restored it with certainty from the surviving upper part, and the mound of Tell el-Muqayyar keeps its facade and staircase as the best-known monument of Ur III. The sanctuary’s courtyards, the Giparu, and the ziggurat together define the religious plan of the city that Ur-Nammu made capital.',
+    },
+  },
+  story: {
+    cause: 'A new king built for his moon god. Ur was his city.',
+    what: 'He raised a great stepped tower. It rose above the holy courts.',
+    consequence: 'The tower outlived the king. Later people restored what remained.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20250807175808/https://www.britannica.com/biography/Ur-Nammu',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+export const urNammuEkurNippur: EraEvent = {
+  id: 'ur_nammu_ekur_nippur',
+  date: '-2103',
+  precision: 'year',
+  title: 'Ur-Nammu rebuilds Enlil’s temple at Nippur',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Nippur'],
+  figures: ['ur_nammu'],
+  note: 'No year is printed for the rebuilding by either record; the middle of the reign 2112 to 2094 BC is used. Britannica says Ur-Nammu laid out Enlil’s sanctuary, the E-kur, in its present form; Wikipedia’s site history says he gave the temple its final characteristic form, raising a brick terrace about twelve metres high over about 32,000 square metres.',
+  mapNote: 'Nippur, the sacred city of Enlil in the heart of Babylonia, is where Ur-Nammu gave the E-kur its final form, raising a high brick terrace and a ziggurat at its northwestern edge; a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Nippur was the sacred city of Enlil, and its great temple drew kings from across the land. Ur-Nammu, new to power, rebuilt it.',
+      what: 'He gave the temple its final characteristic form, partly razing the buildings of his predecessors and raising a brick terrace about twelve metres high.',
+      consequence: 'The E-kur kept its form through the ages that followed, and the sanctuary remained the religious centre of the city until the later temples of Babylon drew the holy status away.',
+    },
+    secondary: {
+      cause: 'Nippur held the Ekur, the famous temple of Enlil, and its holy city status shaped Mesopotamian kingship: rulers were crowned there, and earlier kings including Naram-Sin had rebuilt the temple and the city walls. Ur-Nammu, the great builder of temples, worked immediately after that Akkadian layer.',
+      what: 'Ur-Nammu’s constructions are superimposed immediately upon those of Naram-Sin. He gave the temple its final characteristic form: partly razing the constructions of his predecessors, he erected a terrace of bricks some twelve metres high covering about 32,000 square metres, and near the northwestern edge he built a ziggurat. He also rebuilt the city walls on the line of Naram-Sin’s walls.',
+      consequence: 'Britannica says Ur-Nammu laid out Enlil’s sanctuary in its present form, with a ziggurat and a temple in an open courtyard surrounded by walls. The rebuilt E-kur carried the city through the Ur III period, and the sketch maps and plans found at the site later made the restoration of the temple’s general features possible.',
+    },
+    university: {
+      cause: 'Nippur’s position is unusual: a sacred city whose importance rested on the Ekur of Enlil rather than on a palace, and whose kingship-conferring role made its temple the stage for royal legitimacy across Mesopotamia. That is why builders matter more here than battles: the temple’s form is the record. Ur-Nammu’s layer sits directly above the Akkadian work of Naram-Sin, and the site history prints the sequence as superimposed construction.',
+      what: 'The rebuilding is measured: a brick terrace about twelve metres high over about 32,000 square metres, a ziggurat near the northwestern edge, and city walls set on Naram-Sin’s line. Britannica compresses the same work into one sentence, that Ur-Nammu laid out Enlil’s sanctuary, the E-kur, in its present form, with a ziggurat and a temple in a walled courtyard. The density of Ur III tablets from Nippur, mostly administrative, keeps the period’s economy and temple estates in view behind the architecture.',
+      consequence: 'The E-kur’s final form outlived the dynasty. Holy status later moved to Babylon, and the Ekur was to some extent neglected, yet the temple remained the city’s centre and its archaeology the key to Ur III building. The sketch plans recovered at the site made restoration of the temple’s general features possible, and the terrace Ur-Nammu raised is the base on which later ages read the sanctuary.',
+    },
+  },
+  story: {
+    cause: 'The holy city had a great temple. A new king cared for it.',
+    what: 'He raised a high brick base. He built a stepped tower beside it.',
+    consequence: 'The temple kept its shape for ages. Readers later restored it from plans.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nippur', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20250807175808/https://www.britannica.com/biography/Ur-Nammu',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
+  gudeaTempleGirsu,
+  urNammuZiggurat,
+  urNammuEkurNippur,
   enmetenaUrlumma,
   urukaginaLagash,
   lugalzagesiLagash,
@@ -1801,7 +1930,85 @@ const sumerianRenaissancePlace: EraLine = {
   ],
 };
 
+/**
+ * Gudea's temple (-2134), pinned at Girsu: the foundation tablet and the cylinder
+ * text both name the site of the Ningirsu foundation. Coordinates reuse the Girsu
+ * row already shipped by the Ur-Nanshe and Eannatum lines of this chapter.
+ */
+const gudeaTempleGirsuPlace: EraLine = {
+  id: 'gudea_temple_girsu_place',
+  name: 'Girsu',
+  from: '-2134',
+  to: '-2134',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Lagash',
+  summary:
+    'Gudea rebuilt the temple of Ningirsu, the Eninnu, at Girsu, the city of his rule; the foundation tablet and the cylinder text both name that site.',
+  waypoints: [{ name: 'Girsu', lat: 31.5635632, lng: 46.177115 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gudea', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Gudea',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+/**
+ * Ur-Nammu's ziggurat (-2103), pinned at Ur: the monument stands within the
+ * sanctuary of Nanna on the dynastic seat. Coordinates reuse the Ur row already
+ * shipped by the dynasty, law code, and Enheduanna lines of this chapter.
+ */
+const urNammuZigguratPlace: EraLine = {
+  id: 'ur_nammu_ziggurat_place',
+  name: 'Ur',
+  from: '-2103',
+  to: '-2103',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ur',
+  summary:
+    'The great ziggurat built by Ur-Nammu stands within the sanctuary of the moon god Nanna at Ur, the dynastic seat on the mound of Tell el-Muqayyar.',
+  waypoints: [{ name: 'Ur', lat: 30.9617072, lng: 46.1051742 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20250807175808/https://www.britannica.com/biography/Ur-Nammu',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+/**
+ * Ur-Nammu's E-kur at Nippur (-2103), pinned at the sacred city: the site history
+ * prints the superimposed construction layers. Coordinates reuse the cached
+ * Nominatim archaeological-site row for Nippur.
+ */
+const urNammuEkurNippurPlace: EraLine = {
+  id: 'ur_nammu_ekur_nippur_place',
+  name: 'Nippur',
+  from: '-2103',
+  to: '-2103',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Nippur',
+  summary:
+    'Ur-Nammu gave the E-kur, the temple of Enlil at Nippur, its final characteristic form, raising a high brick terrace and a ziggurat within the sacred precinct.',
+  waypoints: [{ name: 'Nippur', lat: 32.1261439, lng: 45.2308576 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nippur', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20250807175808/https://www.britannica.com/biography/Ur-Nammu',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
+  gudeaTempleGirsuPlace,
+  urNammuZigguratPlace,
+  urNammuEkurNippurPlace,
   ebla2240Place,
   enmetenaUrlummaPlace,
   urukaginaLagashPlace,
@@ -1854,4 +2061,7 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'mesilim_border_place', eventId: 'mesilim_border', at: 1 },
   { lineId: 'shu_sin_wall_place', eventId: 'shu_sin_wall', at: 0 },
   { lineId: 'sumerian_renaissance_place', eventId: 'sumerian_renaissance', at: 0 },
+  { lineId: 'gudea_temple_girsu_place', eventId: 'gudea_temple_girsu', at: 0 },
+  { lineId: 'ur_nammu_ziggurat_place', eventId: 'ur_nammu_ziggurat', at: 0 },
+  { lineId: 'ur_nammu_ekur_nippur_place', eventId: 'ur_nammu_ekur_nippur', at: 0 },
 ];
