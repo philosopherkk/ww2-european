@@ -7091,6 +7091,19 @@ const bramham1408Links: EraLink[] = [
   { lineId: 'bramham_1408_place', eventId: 'bramham_1408', at: 0 },
 ];
 
+const cocherel1364Place: EraLine = {
+  id: 'cocherel_1364_place',
+  name: 'Cocherel',
+  from: '1364-05-16',
+  to: '1364-05-16',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 16 May 1364 Bertrand du Guesclin’s French army defeated the army of Navarre at Cocherel in Normandy and captured the Captal de Buch.',
+  waypoints: [{ name: 'Cocherel', lat: 49.0734909, lng: 1.3642682 }],
+  sources: cocherel1364.sources,
+};
+
 export const LATE_MEDIEVAL_ROUND30_EVENTS: EraEvent[] = [
   auberoche1345,
   cocherel1364,
@@ -7104,9 +7117,12 @@ export const LATE_MEDIEVAL_ROUND30_FIGURES: EraFigure[] = [
   thomasRokeby,
 ];
 
-export const LATE_MEDIEVAL_ROUND30_LINES: EraLine[] = [bramham1408Place];
+export const LATE_MEDIEVAL_ROUND30_LINES: EraLine[] = [bramham1408Place, cocherel1364Place];
 
-export const LATE_MEDIEVAL_ROUND30_LINKS: EraLink[] = [...bramham1408Links];
+export const LATE_MEDIEVAL_ROUND30_LINKS: EraLink[] = [
+  ...bramham1408Links,
+  { lineId: 'cocherel_1364_place', eventId: 'cocherel_1364', at: 0 },
+];
 
 const losecoat1470: EraEvent = {
   id: 'losecoat_1470',
