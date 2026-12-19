@@ -1792,6 +1792,22 @@ const harran1104Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'harran_1104_place', eventId: 'harran_1104', at: 0 }],
 };
 
+const rugen1169Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'rugen_1169_place',
+    name: 'Rügen',
+    from: '1169',
+    to: '1169',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Denmark',
+    summary: 'In 1169 Danish king Valdemar I captured Rügen, and the power of the Wends on the island ended.',
+    waypoints: [{ name: 'Rügen', lat: 54.4529015, lng: 13.3882344 }],
+    sources: rugen1169.sources,
+  },
+  links: [{ lineId: 'rugen_1169_place', eventId: 'rugen_1169', at: 0 }],
+};
+
 const ourique1139Point: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
     id: 'ourique_1139_place',
@@ -2725,9 +2741,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Capture of Rügen',
       monthLabel: '1169',
       events: [rugen1169],
-      lines: [],
+      lines: [rugen1169Point.line],
       figures: [valdemarI],
-      links: [],
+      links: rugen1169Point.links,
     },
     {
       id: 'tarain-1191',
