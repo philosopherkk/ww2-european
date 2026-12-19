@@ -108,9 +108,11 @@ const BOUNDARY_EVENT_IDS = new Set([
   'tarentum_212',
   'syracuse_212',
   'carthago_nova_209',
+  'baecula_208',
   'metaurus_207',
   'ilipa_206',
   'zama_202',
+  'carthage_peace_201',
   'actium_31',
 ]);
 
@@ -129,6 +131,7 @@ const BOUNDARY_LINE_IDS = new Set([
   'metaurus_207_place',
   'zama_202_march',
   'carthago_nova_baecula208',
+  'carthage_peace_201_place',
   'actium_31_place',
 ]);
 
