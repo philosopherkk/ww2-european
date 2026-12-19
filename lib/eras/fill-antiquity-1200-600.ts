@@ -508,6 +508,48 @@ export const nechoIi: EraFigure = {
   ],
 };
 
+export const jerusalem597: EraEvent = {
+  id: 'jerusalem_597',
+  date: '-597',
+  precision: 'year',
+  title: 'Nebuchadnezzar captures Jerusalem and carries off its king',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Babylonia', 'Judah'],
+  figures: ['nebuchadnezzar_ii'],
+  note: 'Wikipedia quotes the Babylonian Chronicle for the march and prints the captive as Jeconiah; Britannica prints Jehoiachin and dates the capture to 16 March 597, a month the chronicle’s Addaru does not print. Jehoiakim is said to have died during the siege, and the open challenge to Babylonian authority is dated by the dynasty history to 601 BC, a year the life does not print. The captive appears among the recipients of food at the palace as late as 592 or 591 BC, still titled king of the land of Judah.',
+  mapNote: 'The point sits at Jerusalem, the city of Judah the chronicle says was taken in Addaru; the later destruction of the city is carried by its own line.',
+  levels: {
+    primary: {
+      cause: 'Judah’s king had begun openly to challenge Babylonian authority, counting on Egypt to lend support, and the new king of Babylon marched to answer.',
+      what: 'In 597 BC Nebuchadnezzar took Jerusalem, captured its king, and carried him off to Babylon; the chronicle says he collected the city’s massive tribute and went back.',
+      consequence: 'A king of Babylon’s choosing ruled in Judah, and the deportation opened the road to the final war that destroyed the city.',
+    },
+    secondary: {
+      cause: 'The challenge had opened years before the march: Judah’s king Jehoiakim had begun openly to defy Babylonian authority, counting on Egypt to lend support to his cause, and the king of Babylon answered with a march.',
+      what: 'The dynasty history dates the capture to the month of Addaru, early in 597 BC, on the second day: the city was taken, the king captured, and the captive carried to Babylonia. The life names the deportee Jehoiachin; the dynasty history prints Jeconiah, the son who replaced his father during the siege. A king of the victor’s choice was installed, the massive tribute collected, and the army went home.',
+      consequence: 'The captive king survived in Babylonia, fed at the palace and still titled king of the land of Judah in the latest records of the dynasty history; the uncle Zedekiah, installed by the victor, ruled in his place until the revolt that brought the destruction.',
+    },
+    university: {
+      cause: 'The two accounts agree on the capture and disagree on the details around it. The dynasty history frames the war as the answer to a vassal who had begun openly to challenge Babylonian authority while counting on Egypt, and it quotes the Babylonian Chronicle for the march itself; the life ties the same capture to a campaign season that began with an attack on the Arab tribes of northwestern Arabia made in preparation for the occupation of Judah.',
+      what: 'The chronicle, quoted by the dynasty history, is the oldest dated witness: the seventh year, the month of Kislimu, the king of Akkad musters his troops, marches to the Levant, and quarters facing the city of Judah; in Addaru, early in 597 BC, on the second day, he takes the city, captures the king, installs a king of his choice, collects its massive tribute, and returns to Babylon. The life names the deportee Jehoiachin; the dynasty history prints Jeconiah, son of Jehoiakim, who had replaced his father during the siege, and adds that the captive survived in Babylonia, fed at the palace, titled king of the land of Judah. Zedekiah, the captive’s uncle, was installed in his place as king of Judah.',
+      consequence: 'The capture did not end Judah’s defiance; it postponed it. The installed king revolted, and the city that had paid the tribute was destroyed and its temple razed in the war that followed. What the 597 campaign establishes is the mechanism: a vassal who counts on a foreign protector is brought to heel, his king is carried off, and the empty throne is filled by the overlord’s choice — a template his Assyrian predecessors had used before him.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nebuchadnezzar_II', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Nebuchadnezzar-II',
+      publisher: 'Britannica',
+    },
+  ],
+  story: {
+    cause: 'Judah’s king turned against Babylon. He counted on Egypt’s help.',
+    what: 'Nebuchadnezzar marched and took Jerusalem in 597. The king was carried off to Babylon.',
+    consequence: 'A new king ruled Judah. The tribute went to Babylon.',
+  },
+};
+
 export const jerusalem587: EraEvent = {
   id: 'jerusalem_587',
   date: '-587',
@@ -898,6 +940,25 @@ const ashurNineveh612: EraLine = {
     {
       url: 'https://en.wikipedia.org/wiki/Battle_of_Nineveh_(612_BC)',
       publisher: 'Wikipedia',
+    },
+  ],
+};
+
+const jerusalem597Place: EraLine = {
+  id: 'jerusalem_597_place',
+  name: 'Jerusalem',
+  from: '-597',
+  to: '-597',
+  domain: 'land',
+  mover: 'Babylonia',
+  summary:
+    'Nebuchadnezzar took Jerusalem in 597 BC, captured its king, and carried the massive tribute back to Babylon.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nebuchadnezzar_II', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Nebuchadnezzar-II',
+      publisher: 'Britannica',
     },
   ],
 };
@@ -1599,6 +1660,7 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   nineveh612,
   carchemish605,
   jerusalem587,
+  jerusalem597,
   elamKassite1158,
   sardis546,
   ecbatana550,
@@ -1733,6 +1795,7 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   nineveh612Place,
   ashurNineveh612,
   jerusalem587Place,
+  jerusalem597Place,
   samaria720Place,
   sardis546Place,
   ecbatana550Place,
@@ -1758,6 +1821,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'ashur_nineveh_612', eventId: 'ashur_614', at: 0 },
   { lineId: 'ashur_nineveh_612', eventId: 'nineveh_612', at: 1 },
   { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
+  { lineId: 'jerusalem_597_place', eventId: 'jerusalem_597', at: 0 },
   { lineId: 'memphis_671_place', eventId: 'memphis_671', at: 0 },
   { lineId: 'susa_647_place', eventId: 'susa_647', at: 0 },
   { lineId: 'babylon_648_place', eventId: 'babylon_648', at: 0 },
