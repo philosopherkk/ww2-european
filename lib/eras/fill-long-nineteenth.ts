@@ -1616,13 +1616,17 @@ export const austerlitz1805Links: EraLink[] = [
 
 export const portArthur1904Place: EraLine = {
   id: 'port_arthur_1904_place',
-  name: 'Port Arthur',
+  name: 'Port Arthur to Mukden',
   from: '1904',
-  to: '1904',
-  domain: 'sea',
+  to: '1905-03',
+  domain: 'land',
+  routeKind: 'march',
   mover: 'Japan',
-  summary: 'In 1904 Japan made a surprise attack on the Russian fleet at Port Arthur.',
-  waypoints: [{ name: 'Port Arthur', lat: 38.8509468, lng: 121.2568005 }],
+  summary: 'In 1904 Japan attacked the Russian fleet at Port Arthur, and in 1905 Japanese armies fought the Russians at Mukden.',
+  waypoints: [
+    { name: 'Port Arthur', lat: 38.8509468, lng: 121.2568005 },
+    { name: 'Shenyang', lat: 41.8026095, lng: 123.4279105 },
+  ],
   sources: [
     {
       "url": "https://www.history.com/articles/russo-japanese-war",
@@ -1637,6 +1641,7 @@ export const portArthur1904Place: EraLine = {
 
 export const portArthur1904Links: EraLink[] = [
   { lineId: 'port_arthur_1904_place', eventId: 'port_arthur_1904', at: 0 },
+  { lineId: 'port_arthur_1904_place', eventId: 'port_arthur_1904', at: 1 },
 ];
 
 export const kandaharMaiwand1880: EraLine = {
@@ -5661,19 +5666,23 @@ export const mukden1905: EraEvent = {
 
 export const mukden1905Place: EraLine = {
   id: 'mukden_1905_place',
-  name: 'Shenyang',
+  name: 'Port Arthur to Shenyang',
   from: '1905-02-19',
   to: '1905-03-10',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Japan',
-  summary: 'From 19 February 1905 Japanese and Russian armies fought at Mukden, now Shenyang, until Japanese forces occupied the city on 10 March.',
-  waypoints: [{ name: 'Shenyang', lat: 41.8026095, lng: 123.4279105 }],
+  summary: 'After Port Arthur fell, Nogi’s army moved north, and from 19 February 1905 Japanese and Russian armies fought at Mukden, now Shenyang.',
+  waypoints: [
+    { name: 'Port Arthur', lat: 38.8509468, lng: 121.2568005 },
+    { name: 'Shenyang', lat: 41.8026095, lng: 123.4279105 },
+  ],
   sources: mukden1905.sources,
 };
 
 export const mukden1905Links: EraLink[] = [
   { lineId: 'mukden_1905_place', eventId: 'mukden_1905', at: 0 },
+  { lineId: 'mukden_1905_place', eventId: 'mukden_1905', at: 1 },
 ];
 
 export const ulm1805Place: EraLine = {
@@ -8782,14 +8791,17 @@ export const joubert: EraFigure = {
 
 export const rivoli1797Place: EraLine = {
   id: 'rivoli_1797_place',
-  name: 'Rivoli Veronese',
+  name: 'Rivoli Veronese and Verona',
   from: '1797-01-14',
   to: '1797-01-14',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'France',
-  summary: 'On 14 January 1797 Napoleon and Joubert’s French army defeated an Austrian force at Rivoli Veronese.',
-  waypoints: [{ name: 'Rivoli Veronese', lat: 45.5721038, lng: 10.8117451 }],
+  summary: 'On 14 January 1797 Napoleon and Joubert’s French army defeated an Austrian force at Rivoli Veronese, in the province of Verona.',
+  waypoints: [
+    { name: 'Rivoli Veronese', lat: 45.5721038, lng: 10.8117451 },
+    { name: 'Verona', lat: 45.438496, lng: 10.992412 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Rivoli', publisher: 'Wikipedia' },
     { url: 'https://www.napoleon.org/en/magazine/places/rivoli-2/', publisher: 'Fondation Napoléon' },
@@ -8798,6 +8810,7 @@ export const rivoli1797Place: EraLine = {
 
 export const rivoli1797Links: EraLink[] = [
   { lineId: 'rivoli_1797_place', eventId: 'rivoli_1797', at: 0 },
+  { lineId: 'rivoli_1797_place', eventId: 'rivoli_1797', at: 1 },
 ];
 
 export const maida1806: EraEvent = {
@@ -9745,19 +9758,23 @@ export const montereau1814Links: EraLink[] = [
 
 export const kulm1813Place: EraLine = {
   id: 'kulm_1813_place',
-  name: 'Chlumec',
-  from: '1813-08-29',
+  name: 'Dresden to Chlumec',
+  from: '1813-08-27',
   to: '1813-08-29',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 29 August 1813 Vandamme’s unsupported French corps was overwhelmed at Kulm, the Bohemian town now called Chlumec.',
-  waypoints: [{ name: 'Chlumec', lat: 50.6999920, lng: 13.9397526 }],
+  summary: 'After the French victory at Dresden, Vandamme pursued the allies, and on 29 August 1813 his corps was overwhelmed at Kulm, now Chlumec.',
+  waypoints: [
+    { name: 'Dresden', lat: 51.0493286, lng: 13.7381437 },
+    { name: 'Chlumec', lat: 50.6999920, lng: 13.9397526 },
+  ],
   sources: kulm1813.sources,
 };
 
 export const kulm1813Links: EraLink[] = [
   { lineId: 'kulm_1813_place', eventId: 'kulm_1813', at: 0 },
+  { lineId: 'kulm_1813_place', eventId: 'kulm_1813', at: 1 },
 ];
 
 export const berezina1812Place: EraLine = {

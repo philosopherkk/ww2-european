@@ -1798,17 +1798,23 @@ export const rocroi1643Links: EraLink[] = [
 
 export const diu1509Place: EraLine = {
   "id": "diu_1509_place",
-  "name": "Diu",
+  "name": "Diu and Goa",
   "from": "1509-02",
-  "to": "1509-02",
+  "to": "1510",
   "domain": "sea",
+  "routeKind": "march",
   "mover": "Portugal",
-  "summary": "In February 1509 Francisco de Almeida’s Portuguese fleet defeated a coalition off the Indian town of Diu.",
+  "summary": "In February 1509 Francisco de Almeida’s Portuguese fleet defeated a coalition off Diu, and Portugal then took Goa.",
   "waypoints": [
     {
       "name": "Diu",
       "lat": 20.7137783,
       "lng": 70.9853635
+    },
+    {
+      "name": "Old Goa",
+      "lat": 15.5023329,
+      "lng": 73.9117432
     }
   ],
   "sources": [
@@ -1832,6 +1838,11 @@ export const diu1509Links: EraLink[] = [
     "lineId": "diu_1509_place",
     "eventId": "diu_1509",
     "at": 0
+  },
+  {
+    "lineId": "diu_1509_place",
+    "eventId": "diu_1509",
+    "at": 1
   }
 ];
 
@@ -2798,20 +2809,27 @@ export const goa1510Links: EraLink[] = [{ lineId: 'goa_1510_place', eventId: 'go
 
 export const malacca1511Place: EraLine = {
   id: 'malacca_1511_place',
-  name: 'Malacca',
+  name: 'Goa to Malacca',
   from: '1511',
   to: '1511',
   domain: 'sea',
+  routeKind: 'march',
   mover: 'Portugal',
-  summary: 'In 1511 Afonso de Albuquerque’s fleet conquered Malacca at the Strait of Malacca.',
-  waypoints: [{ name: 'Malacca', lat: 2.1942647, lng: 102.2486651 }],
+  summary: 'In 1511 Afonso de Albuquerque sailed from Goa and conquered Malacca at the Strait of Malacca.',
+  waypoints: [
+    { name: 'Old Goa', lat: 15.5023329, lng: 73.9117432 },
+    { name: 'Malacca', lat: 2.1942647, lng: 102.2486651 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Capture_of_Malacca_(1511)', publisher: 'Wikipedia' },
     { url: 'https://www.newworldencyclopedia.org/entry/Afonso_de_Albuquerque', publisher: 'New World Encyclopedia' },
   ],
 };
 
-export const malacca1511Links: EraLink[] = [{ lineId: 'malacca_1511_place', eventId: 'malacca_1511', at: 0 }];
+export const malacca1511Links: EraLink[] = [
+  { lineId: 'malacca_1511_place', eventId: 'malacca_1511', at: 0 },
+  { lineId: 'malacca_1511_place', eventId: 'malacca_1511', at: 1 },
+];
 
 export const rhodes1522: EraEvent = {
   id: 'rhodes_1522',
