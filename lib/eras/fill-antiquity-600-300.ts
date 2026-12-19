@@ -115,7 +115,7 @@ export const salamis480: EraEvent = {
   countries: ['Athens', 'Persia'],
   figures: ['themistocles', 'xerxes_i'],
   note: 'One account dates the battle to 26 or 27 September 480 BCE. Another dates it to 29 September 480. A third gives the year 480 BCE and no day. The year used here is 480 BCE.',
-  mapNote: 'The Greek fleet left Artemision for Salamis, the island near Athens, and there defeated the Persian navy in 480 BCE.',
+  mapNote: 'Salamis is the island near Athens where the Greek fleet defeated the Persian navy in 480 BCE. One account brings that fleet from Artemision. The others set the fight in the straits by the island, so Artemision is not marked.',
   levels: {
     primary: {
       cause: 'In 480 BCE Xerxes, king of Persia, brought his fleet against the Greek ships gathered at Salamis.',
@@ -745,23 +745,6 @@ const salamis480Place: EraLine = {
   mover: 'Athens',
   summary: 'In 480 BCE a Greek fleet defeated the Persian navy in the straits of Salamis.',
   waypoints: [{ name: 'Salamis', lat: 37.9383706, lng: 23.5083736 }],
-  sources: salamis480.sources,
-};
-
-const artemisionSalamis480: EraLine = {
-  id: 'artemision_salamis_480',
-  name: 'Artemision to Salamis',
-  from: '-480',
-  to: '-480',
-  domain: 'sea',
-  routeKind: 'march',
-  mover: 'Athens',
-  summary:
-    'After the fighting off Artemision, the Greek fleet slipped away in 480 BCE and took station at Salamis opposite Athens, where it met the Persian navy.',
-  waypoints: [
-    { name: 'Artemision', lat: 39.0383309, lng: 23.3177589 },
-    { name: 'Salamis', lat: 37.9383706, lng: 23.5083736 },
-  ],
   sources: salamis480.sources,
 };
 
@@ -2452,7 +2435,6 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   eretriaMarathon490,
   thermopylae480Place,
   salamis480Place,
-  artemisionSalamis480,
   plataea479Place,
   eleusisPlataea479,
   gaugamela331Place,
@@ -2495,8 +2477,6 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 0 },
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 1 },
   { lineId: 'salamis_480_place', eventId: 'salamis_480', at: 0 },
-  { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 0 },
-  { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 1 },
   { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 0 },
   { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 1 },
   { lineId: 'eleusis_plataea_479', eventId: 'plataea_479', at: 0 },
