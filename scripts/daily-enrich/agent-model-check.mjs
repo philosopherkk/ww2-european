@@ -2,7 +2,7 @@
 /**
  * Pre-flight for a scheduled round: two independent gates, model lock + mutex.
  *
- * MODEL LOCK — verify .opencode/opencode.json is pinned to strata/unsloth-ud-iq4_xs-v31 with all
+ * MODEL LOCK — verify .opencode/opencode.json is pinned to strata/qwen4-35b-a3b-gsq-rco-q4_k_s with all
  * other providers denied.
  *
  * MUTEX — added 2026-12-05. This machine has ONE local-model slot (measured: strata /props
@@ -24,7 +24,7 @@ import { readFileSync, unlinkSync, writeFileSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { join } from 'node:path';
 
-const WANTED = 'strata/unsloth-ud-iq4_xs-v31';
+const WANTED = 'strata/qwen4-35b-a3b-gsq-rco-q4_k_s';
 const lockPath = join(process.cwd(), '.opencode', 'opencode.json');
 
 // Same file, same four-line format, same liveness rules as scripts/daily-enrich/agent-run.sh —
@@ -89,7 +89,7 @@ function selftest() {
     console.log(`FAIL ${name}${extra ? ` — ${extra}` : ''}`);
   };
   const t = join(tmpdir(), `ww2-model-check-selftest-${process.pid}.lock`);
-  const nowSec = Math.floor(Date.UTC(2026, 11, 5, 2, 0, 0) / 1000);
+  const nowSec = Math.floor(Date.now() / 1000);
   const write = (body) => writeFileSync(t, body, 'utf8');
   const rm = () => {
     try {
