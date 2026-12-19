@@ -2161,6 +2161,89 @@ export const mursiliIi: EraFigure = {
   ],
 };
 
+export const codeHammurabi: EraEvent = {
+  id: "code_hammurabi",
+  date: "-1750",
+  precision: 'year',
+  title: "The Code of Hammurabi",
+  kind: "diplomacy",
+  fronts: ["asia"],
+  countries: ["Babylon"],
+  figures: ["hammurabi"],
+  note: "No source prints a single regnal year for the code. Wikipedia gives Hammurabi’s reign as around 1792 to around 1750 BC and says the stele was taken to Susa as plunder 600 years after its creation; the archived Britannica says the legal decisions were collected toward the end of his reign, which ends in 1750 BCE; World History Encyclopedia gives the same 1792-1750 BCE span. The year used here is c. 1750 BC, derived from the shared end of the reign.",
+  mapNote: "The point marks Babylon, Hammurabi’s capital. The archived Britannica says his laws were inscribed on a stela in Babylon’s temple of Marduk. The Wikipedia article and World History Encyclopedia both say the stele was later carried off to Susa as plunder and rediscovered there around 1901-1902.",
+  levels: {
+    primary: {
+      cause: "Hammurabi of Babylon brought southern Mesopotamia under one crown, and toward the end of his reign he had his legal decisions cut into a stone stele.",
+      what: "The stele carries a relief of Hammurabi before Shamash, the god of justice, above about 4,130 lines of cuneiform: a prologue, the laws, and an epilogue.",
+      consequence: "Elamite raiders carried the stele off to Susa as plunder centuries later. Excavators found it in 1901-1902, and it now stands in the Louvre.",
+    },
+    secondary: {
+      cause: "Hammurabi ruled Babylon from about 1792 to about 1750 BC, the sixth king of the Amorite first dynasty, and he expanded his kingdom through war and alliance until it held all of Mesopotamia under one crown.",
+      what: "The code survives on a basalt stele 2.25 m tall. The archived Britannica counts 282 case laws covering prices, tariffs, trade, marriage, divorce, assault, theft, slavery, and debt. The laws are casuistic, if-then sentences, and the prologue says the gods granted Hammurabi rule to prevent the strong from oppressing the weak.",
+      consequence: "The code was once considered the oldest promulgation of laws in human history; older, shorter law collections have since been found. The stele was taken to Susa as plunder 600 years after its creation and was rediscovered in 1901.",
+    },
+    university: {
+      cause: "The purpose of the code is debated among scholars: whether it is legislation, a law report, or jurisprudence. Its establishment on public stelae was supposedly intended to increase access to justice, down to the concrete measure of a wronged man having the stele read aloud to him so that the gods’ justice could be heard in the open.",
+      what: "The text was copied and studied by Mesopotamian scribes for over a millennium, long after Babylon lost it. Scheil’s editio princeps appeared in 1902; he hypothesised that the Elamite king Shutruk-Nakhunte took the stele to Susa as plunder and commissioned the erasure of several laws. The relief above the text shows Hammurabi with Shamash, the Babylonian sun god and god of justice.",
+      consequence: "The find at Susa made the code world-famous and fixed Elam’s claim to Babylonian royal memory. Modern scholarship reads the code as one term in a long Near Eastern tradition of law collections rather than the first, and the stele itself, restored from its fragments, now resides in the Louvre in Paris, where it can still be seen today.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Code_of_Hammurabi", publisher: "Wikipedia" },
+    { url: "https://en.wikipedia.org/wiki/Code_of_Hammurabi", publisher: "Wikipedia" },
+    { url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Hammurabi", publisher: "Britannica" },
+    { url: "https://web.archive.org/web/2020/https://www.worldhistory.org/hammurabi/", publisher: "World History Encyclopedia" },
+    { url: "https://web.archive.org/web/2020/https://www.worldhistory.org/hammurabi/", publisher: "World History Encyclopedia" },
+  ],
+  story: {
+    cause: "Hammurabi ruled Babylon and made one big kingdom.",
+    what: "He had his laws carved on a tall black stone.",
+    consequence: "The stone was carried away as plunder. Excavators found it again. It stands in a museum now.",
+  },
+};
+
+export const untashDurUnash: EraEvent = {
+  id: "untash_dur_unash",
+  date: "-1250",
+  precision: 'year',
+  title: "Untash-Napirisha founds Dur-Untash",
+  kind: "diplomacy",
+  fronts: ["asia"],
+  countries: ["Elam"],
+  figures: [],
+  note: "No source prints a single year for the founding. The Wikipedia article on Untash-Napirisha dates his reign to c. 1275–1240 BC; the Chogha Zanbil article says the construction date is unclear but the conventionally assumed date is 1250 BC; World History Encyclopedia gives the same 1275-1240 BCE reign span for the king who built the ziggurat and temple complex of Dur Untash. The year used here is c. 1250 BC, the conventional date inside the shared reign span.",
+  mapNote: "The point marks Chogha Zanbil, the modern name of Dur-Untash, the religious city Untash-Napirisha founded. The Wikipedia articles place it 30-40 km southeast of Susa; the coordinates come from an accepted Nominatim row for Chogha Zanbil, Khuzestan, Iran.",
+  levels: {
+    primary: {
+      cause: "Untash-Napirisha ruled Elam from Susa between about 1275 and 1240 BC, and was linked by marriage to the Babylonian royal house.",
+      what: "He founded a new religious city, Dur-Untash, southeast of Susa, and built its great ziggurat and temple complex.",
+      consequence: "Construction ended abruptly after his death, but the ziggurat still stands at Chogha Zanbil, one of the few existing ziggurats outside Mesopotamia.",
+    },
+    secondary: {
+      cause: "Untash-Napirisha, the Elamite king whose reign is dated c. 1275–1240 BC, dedicated a statue of the god Immiriya in Chogha Zanbil to his father-in-law, the Babylonian king Burna-Buriash, in a marriage that linked the Elamite and Babylonian royal houses.",
+      what: "He founded and built extensively a new city, Dur-Untash, 40 km southeast of Susa, the modern Chogha Zanbil, and left building inscriptions for more than 50 temples and buildings. World History Encyclopedia says he built the ziggurat and temple complex of Dur Untash as well as over 50 other structures.",
+      consequence: "The religious city complex was never finished after his death. The Chogha Zanbil article places the city’s end with the Assyrian king Ashurbanipal, and the site is now one of the best-preserved ziggurats outside Mesopotamia.",
+    },
+    university: {
+      cause: "Middle Elamite chronology is unsettled, and Untash-Napirisha’s reign is argued from a small set of anchors: inscriptions, the Berlin Letter, and the genealogy of Sutruk-Nahhunte I. The Wikipedia article notes that scholars question the Burna-Buriash reference and date the reign to c. 1275–1240 BC on that evidence, while other reconstructions place the reign earlier, around 1340–1300 BC.",
+      what: "The construction date of the city is unclear due to uncertainty in the chronology of the reign of Untash-Napirisha, but is clearly sometime in the 14th or 13th century BC; the conventionally assumed date is 1250 BC. The site lies approximately 30 km southeast of Susa and 80 km north of Ahvaz, in the Khuzestan province of Iran.",
+      consequence: "Dur-Untash shows that Elamite royal building could rival Babylon: a planned religious city with a great ziggurat, built by a king who also invested in Susa, Choga Gotvand, and more than 50 temples and buildings. The ziggurat’s survival, one of the few outside Mesopotamia, makes the site a key witness to Elamite statecraft and religion in the second millennium BC.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Untash-Napirisha", publisher: "Wikipedia" },
+    { url: "https://en.wikipedia.org/wiki/Untash-Napirisha", publisher: "Wikipedia" },
+    { url: "https://en.wikipedia.org/wiki/Chogha_Zanbil", publisher: "Wikipedia" },
+    { url: "https://web.archive.org/web/2023/https://www.worldhistory.org/Elam/", publisher: "World History Encyclopedia" },
+  ],
+  story: {
+    cause: "An Elamite king named Untash-Napirisha built a great holy city.",
+    what: "He raised a huge stepped tower, a ziggurat, southeast of Susa.",
+    consequence: "The great tower still stands at Chogha Zanbil today.",
+  },
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -2191,6 +2274,8 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   tutankhamunMemphis,
   thutmoseIEuphrates,
   mursiliArzawa,
+  codeHammurabi,
+  untashDurUnash,
 ];
 
 export const anitta: EraFigure = {
@@ -2235,6 +2320,30 @@ export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
   mursiliIi,
 ];
 
+const codeHammurabiPlace: EraLine = {
+  id: "code_hammurabi_place",
+  name: "Babylon",
+  from: "-1750",
+  to: "-1750",
+  domain: 'land',
+  mover: "Babylon",
+  summary: "Hammurabi ruled from Babylon, where his code of laws was set up; the stele was later carried off to Susa as plunder.",
+  waypoints: [{ name: "Babylon", lat: 32.5447132, lng: 44.4318143 }],
+  sources: codeHammurabi.sources,
+};
+
+const untashDurUnashPlace: EraLine = {
+  id: "untash_dur_unash_place",
+  name: "Chogha Zanbil",
+  from: "-1250",
+  to: "-1250",
+  domain: 'land',
+  mover: "Elam",
+  summary: "Untash-Napirisha founded the religious city Dur-Untash, known today as Chogha Zanbil, southeast of Susa.",
+  waypoints: [{ name: "Chogha Zanbil", lat: 32.0090841, lng: 48.5216566 }],
+  sources: untashDurUnash.sources,
+};
+
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   kaneshKarumPlace,
   anittaHattusaPlace,
@@ -2261,6 +2370,8 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   uluburun1320Place,
   durKurigalzuPlace,
   tutankhamunMemphisMarch,
+  codeHammurabiPlace,
+  untashDurUnashPlace,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -2293,4 +2404,6 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'dur_kurigalzu_place', eventId: 'dur_kurigalzu', at: 0 },
   { lineId: 'tutankhamun_memphis_march', eventId: 'tutankhamun_memphis', at: 0 },
   { lineId: 'tutankhamun_memphis_march', eventId: 'tutankhamun_memphis', at: 1 },
+  { lineId: 'code_hammurabi_place', eventId: 'code_hammurabi', at: 0 },
+  { lineId: 'untash_dur_unash_place', eventId: 'untash_dur_unash', at: 0 },
 ];
