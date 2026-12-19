@@ -1486,6 +1486,48 @@ export const enheduannaUr: EraEvent = {
   },
 };
 
+export const mesilimBorder: EraEvent = {
+  id: 'mesilim_border',
+  date: '-2600',
+  precision: 'year',
+  title: 'Mesilim of Kish draws the border between Lagash and Umma',
+  kind: 'treaty',
+  fronts: ['asia'],
+  countries: ['Kish', 'Lagash', 'Umma'],
+  figures: [],
+  note: 'The war history places Mesilim in the 26th century BCE without a numbered year, and the year used here opens that century. The Louvre notice spells his name Mesalim and calls him king of Kish who ruled over all Sumeria at the beginning of the contention, while the war account dates his judgment to the same century and records the mace-head he dedicated to Ninĝirsu.',
+  mapNote: 'The corridor runs between Lagash and Umma, the two towns whose border the judgment fixed; the king himself came from Kish, but the disputed ground stays between them.',
+  levels: {
+    primary: {
+      cause: 'Lagash and Umma quarrelled over the border land between them, and neither would yield the ground the other claimed.',
+      what: 'Mesilim, king of Kish, judged the dispute and drew the border between the two towns, setting a line that later ages would cite.',
+      consequence: 'Later Lagashite kings invoked Mesilim’s judgment to paint Umma as the trespasser whenever the border broke again.',
+    },
+    secondary: {
+      cause: 'The fertile border land between Lagash and Umma had been contested for generations, and the two city-states had already produced fighting before any king of Kish stepped in to judge the quarrel.',
+      what: 'Mesilim, a king of Kish of the 26th century BCE, demarcated the border between Lagash and Umma. A mace-head he dedicated to Ninĝirsu carries an inscription naming Lugal-shaengur as his contemporary and ruler of Lagash, which fixes the judgment in the generation before Ur-Nanshe. The Louvre notice on the later cone of Enmetena recalls the same beginning, when Mesalim, king of Kish, ruled over all Sumeria and the people of Umma did not keep the alliance treaty.',
+      consequence: 'Mesilim’s line became a weapon. Later Lagashite inscriptions repeatedly mention his judgment in order to portray Umma as a trespasser, and every new breach of the border reopened the argument the king of Kish had closed.',
+    },
+    university: {
+      cause: 'The Umma–Lagash war is the earliest well-documented interstate war, and its oldest layer reaches back to a king of Kish rather than to either combatant. Mesilim appears in the 26th-century BCE horizon of the records, and the Louvre notice on the cone of Enmetena places the beginning of the contention in his reign, when he ruled over all Sumeria and the alliance treaty between the two towns was already being broken.',
+      what: 'His act was a judgment and a boundary: he demarcated the border between Lagash and Umma, and a mace-head dedicated to Ninĝirsu in his name carries an inscription naming Lugal-shaengur as his contemporary and ruler of Lagash. The Louvre notice adds that the people of Umma did not keep the alliance treaty, so the judgment answered an old breach rather than a fresh invasion. No source names the spot where the line was cut, and the two towns remain the only fixed points of the episode.',
+      consequence: 'The durability of the judgment is the point. The Lagashite scribes kept Mesilim’s name alive for exactly this reason: when Umma moved again, the scribes answered with the older king’s judgment. The border land stayed contested for generations, until Lugalzagesi’s offensives led to the fall of Lagash, and the line Mesilim had cut lost its enforcer for good.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20200227120207/https://www.louvre.fr/en/oeuvre-notices/cone-enmetena-king-lagash',
+      publisher: 'Louvre',
+    },
+  ],
+  story: {
+    cause: 'Lagash and Umma fought over the same border land. Kish sent its king.',
+    what: 'Mesilim judged the quarrel and drew a line between the two towns.',
+    consequence: 'Later kings quoted his line. Umma was called the trespasser.',
+  },
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enmetenaUrlumma,
   urukaginaLagash,
@@ -1509,6 +1551,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   shulgiReforms,
   urNammuCode,
   enheduannaUr,
+  mesilimBorder,
 ];
 
 /**
@@ -1609,6 +1652,29 @@ const enheduannaUrPlace: EraLine = {
   ],
 };
 
+const mesilimBorderPlace: EraLine = {
+  id: 'mesilim_border_place',
+  name: 'Lagash to Umma',
+  from: '-2600',
+  to: '-2600',
+  domain: 'land',
+  routeKind: 'corridor',
+  mover: 'Kish',
+  summary:
+    'Mesilim of Kish judged the border quarrel between Lagash and Umma and drew the line between the two towns.',
+  waypoints: [
+    { name: 'Lagash', lat: 31.418842, lng: 46.4114032 },
+    { name: 'Umma', lat: 31.6686617, lng: 45.8875727 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20200227120207/https://www.louvre.fr/en/oeuvre-notices/cone-enmetena-king-lagash',
+      publisher: 'Louvre',
+    },
+  ],
+};
+
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   ebla2240Place,
   enmetenaUrlummaPlace,
@@ -1629,6 +1695,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   shulgiReformsPlace,
   urNammuCodePlace,
   enheduannaUrPlace,
+  mesilimBorderPlace,
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
@@ -1655,4 +1722,6 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'shulgi_reforms_place', eventId: 'shulgi_reforms', at: 0 },
   { lineId: 'ur_nammu_code_place', eventId: 'ur_nammu_code', at: 0 },
   { lineId: 'enheduanna_ur_place', eventId: 'enheduanna_ur', at: 0 },
+  { lineId: 'mesilim_border_place', eventId: 'mesilim_border', at: 0 },
+  { lineId: 'mesilim_border_place', eventId: 'mesilim_border', at: 1 },
 ];
