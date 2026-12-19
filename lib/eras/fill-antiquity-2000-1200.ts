@@ -2299,6 +2299,152 @@ const hammurabiCode1750Place: EraLine = {
   sources: hammurabiCode1750.sources,
 };
 
+/**
+ * Round of 19 Dec 2026, chapter 2 bronze-kingdoms. Three Theban cards from cached pages only:
+ * the archived World History Encyclopedia Hyksos page (the Ta’o paragraph: the hippopotamus-pool
+ * message from Apepi, the march on Avaris, the mummy evidence, and Seqenenra Taa dated c. 1580
+ * BCE), Wikipedia Kamose (the Northern Campaign in the third regnal year, Nefrusy north of Cusae,
+ * the captured courier, the Bahariya Oasis detachment, the first Nubian Campaign, and the reign
+ * c. 1555-1550 BC), and the archived Britannica Kamose page (the Cusae border, the messenger
+ * captured en route to Kush, the Baḥriyyah Oasis detachment, the stelae at Karnak, and the name
+ * at the Second Nile Cataract). Coordinates: Thebes 25.702096/32.647186, the row already shipped
+ * by the Thebes waypoints above, and Avaris 30.7860137/31.8228480, the row the Ahmose march
+ * carries. No figure cards are added; the events carry figures: [] per the Ahmose precedent.
+ */
+export const seqenenraAvaris: EraEvent = {
+  id: 'seqenenra_avaris',
+  date: '-1580',
+  precision: 'year',
+  title: 'Seqenenra Taa marches on Avaris and falls',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Egypt', 'Hyksos'],
+  figures: [],
+  note: 'Only the encyclopedia prints a year for the Theban king, giving Seqenenra Taa, also called Ta’o, as c. 1580 BCE. Wikipedia names him Seqenenre Tao, the predecessor and father of Kamose, and says he had already been engaged in conflict with the Hyksos, for unknown reasons, only to fall in battle. Encyclopaedia Britannica records his death as the moment Kamose became ruler of the southernmost third of Egypt. The march on Avaris, the insulting message and the mummy evidence are the encyclopedia’s report of Manetho, and the card keeps the single printed year while marking the rest as the encyclopedia’s reporting.',
+  mapNote: 'The point marks Avaris, the Hyksos capital in the eastern delta, toward which the encyclopedia says Seqenenra Taa marched. No battlefield is named or located, and the mound of the capital preserves no tomb of the king, so the campaign stays a single anchor at the city he marched upon.',
+  levels: {
+    primary: {
+      cause: 'The Hyksos king of the delta sent the Theban king a rude message about a pool at his city. Seqenenra Taa took it as an insult to his throne.',
+      what: 'He marched his soldiers against the Hyksos capital of Avaris. He was killed in the battle, and his mummy still shows the wounds of fighting.',
+      consequence: 'The Thebans were defeated in that fight. His son Kamose inherited the war and carried it on.',
+    },
+    secondary: {
+      cause: 'The Hyksos state of the fifteenth dynasty held the delta from Avaris, while the Theban seventeenth dynasty held the south. According to the encyclopedia’s report of Manetho, the Hyksos king Apepi sent a message to the Theban king Seqenenra Taa, telling him to do away with the hippopotamus pool east of the city, because they prevented him sleeping day and night.',
+      what: 'The message most likely had to do with the Theban practice of hippopotamus hunting, offensive to the Hyksos who revered the hippopotamus through their worship of Set. Instead of complying, Taa interpreted it as a challenge to his autonomy and marched on Avaris. His mummy shows he was killed in battle, and the events that follow suggest the Thebans were defeated in this engagement.',
+      consequence: 'The defeat left the war unfinished. Taa’s son Kamose took up the cause, complaining that he was tired of paying the Asiatics taxes and dealing with foreigners to the north and south in his own land, and launched a massive strike against the Hyksos.',
+    },
+    university: {
+      cause: 'The war that opened the dynasty’s fall is remembered through the encyclopedia’s report of Manetho. It prints the Theban king as Seqenenra Taa, also known as Ta’o, c. 1580 BCE, and tells how Apepi of the Hyksos sent a message to Thebes about a hippopotamus pool, which Taa read as a challenge and answered by marching on Avaris. Wikipedia names him Seqenenre Tao, the predecessor and father of Kamose, who fell in battle, and Britannica marks his death as the moment Kamose became ruler of the southernmost third of Egypt.',
+      what: 'No battlefield is named, and no year is printed by the biographical notices, so the card carries the encyclopedia’s single date, c. 1580 BCE, and anchors the march at Avaris, the capital its report names. The evidence for the death in battle is the mummy itself, and the Theban defeat is inferred from the events that follow, in which the son must complete the work.',
+      consequence: 'The death of Seqenenra Taa left the Theban dynasty a war it had not finished. His son Kamose pushed the frontier north in his third year, and Kamose’s brother Ahmose would take Avaris and end the fifteenth dynasty. The march of the father is the first blow of a war that outlived him by a generation.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Hyksos/',
+      publisher: 'World History Encyclopedia',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Kamose', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Kamose',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+  story: {
+    cause: 'A mean note came from the northern king. The Theban lord Taa burned with rage.',
+    what: 'He marched on the enemy city. Taa fell fighting there.',
+    consequence: 'The south lost that day. Young Kamose took up the fight.',
+  },
+};
+
+export const kamoseKush: EraEvent = {
+  id: 'kamose_kush',
+  date: '-1554',
+  precision: 'year',
+  title: 'Kamose strikes Kush and cuts the Hyksos road',
+  kind: 'invasion',
+  fronts: ['africa'],
+  countries: ['Egypt', 'Kush'],
+  figures: [],
+  note: 'No record prints a year for the campaign against Kush. Wikipedia places it before the third regnal year, because the Hyksos king appealed to his Kushite counterpart to avenge the damage Kamose had inflicted upon both their states, and Wikipedia gives the reign as c. 1555-1550 BC. Encyclopaedia Britannica prints no year either, and runs the Seventeenth Dynasty c. 1630-1540 BCE. The card shelves the campaign at 1554 BC, the opening of the printed reign span. Britannica adds that Kamose’s name appears in Nubia at the Second Nile Cataract, beside his brother Ahmose’s, so the penetration into Kushite territory is possible rather than documented.',
+  mapNote: 'The point marks Thebes, where the Karnak stelae recounting the campaigns against the Kushites were erected and from which the king’s forces sailed. No battlefield in Nubia is named, and the Second Cataract where his name appears has no mapped mound here, so the campaign stays anchored at its Theban base.',
+  levels: {
+    primary: {
+      cause: 'South of Egypt lies Nubia, held by the kingdom of Kush. The Hyksos king in the delta wanted friends, and Kush was the great kingdom to the south.',
+      what: 'Kamose marched his soldiers south against Kush before his third year. He inflicted damage on the kingdom, and its ruler was driven to seek the Hyksos as an ally.',
+      consequence: 'When the Hyksos sent a letter asking Kush to attack Egypt, Kamose captured the messenger and seized the desert oasis that guarded the route.',
+    },
+    secondary: {
+      cause: 'The kingdom of Kush held Nubia south of the First Cataract of the Nile, a power Britannica places beside the Hyksos state as a second neighbour pressing the Theban kingdom. Wikipedia records that Kamose campaigned against the Kushites prior to his third year, because the Hyksos king directly appealed to his Kushite counterpart to attack his Theban rival and avenge the damage which Kamose had inflicted upon both their states.',
+      what: 'During the northern campaign, north of Nefrusy, Kamose’s soldiers captured a courier carrying a letter from the Hyksos king Apopi at Avaris to the ruler of Kush, requesting urgent support against Kamose. Britannica places the capture about 100 miles downstream from Cusae and describes the missive as urging the Kushite prince to attack Egypt from the rear. Kamose then ordered a detachment to occupy and destroy the Bahariya Oasis, which controlled the north–south desert route.',
+      consequence: 'The alliance was thwarted before it could form. Kamose states in his second stele that his intention in returning the letter was for the messenger to inform Apopi of the Theban victories, and Britannica adds that Kamose’s name appears in Nubia at the Second Nile Cataract beside his brother Ahmose’s.',
+    },
+    university: {
+      cause: 'The Kush front is the southern half of a two-front war, and the records treat it differently. Wikipedia states the campaign against the Kushites as prior to the third year, inferred from the Hyksos appeal to avenge damage already inflicted; Britannica prints no campaign year, places Kush south of the First Cataract, and reports the king’s name at the Second Nile Cataract beside his brother Ahmose’s, concluding only that penetration into Kushite territory is possible.',
+      what: 'The second stela, found at Thebes and now in the Luxor Museum, recounts a Hyksos messenger captured with a letter from Apophis appealing for aid from the king of Kush against Kamose while travelling through the western desert roads to Nubia. Britannica describes the same capture as a missive urging the Kushite prince to attack Egypt from the rear, and records the detachment sent to seize the Bahariya Oasis. No battlefield in Nubia is named by either record, so the card anchors the campaign at Thebes, where the Karnak stelae recount it.',
+      consequence: 'The Kush front shows the Theban strategy: strike the ally, secure the desert route, and fight the Hyksos without a second enemy. The damage inflicted before the third year forced Apopi to seek help, and the captured letter proved the alliance. The campaign carried Kamose’s name into Nubia at the Second Nile Cataract, though Britannica records little else of how far the southern march ran.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Kamose', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Kamose',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+  story: {
+    cause: 'Kush held the rich lands south of Egypt. The Hyksos wanted it as an ally.',
+    what: 'Kamose marched south and struck Kush first. Then he caught the Hyksos messenger.',
+    consequence: 'He seized the desert oasis and cut the road. The Hyksos ally never came.',
+  },
+};
+
+export const kamoseHyksos: EraEvent = {
+  id: 'kamose_hyksos',
+  date: '-1553',
+  precision: 'year',
+  title: 'Kamose sails north against the Hyksos',
+  kind: 'invasion',
+  fronts: ['africa'],
+  countries: ['Egypt', 'Hyksos'],
+  figures: [],
+  note: 'No record prints a year for the northern campaign. Wikipedia gives the reign as c. 1555-1550 BC and ascribes three years as the highest attested regnal year, while some scholars favour approximately five; Encyclopaedia Britannica runs the Seventeenth Dynasty c. 1630-1540 BCE and says most scholars agree he did not rule more than five years. The card shelves the third-year campaign at 1553 BC, the third year on the longer of the two reign lengths the records allow. The encyclopedia judges the claim that Avaris was destroyed an exaggeration, since the Hyksos still held Lower Egypt in the three years following the offensive and Avaris still stood as their stronghold.',
+  mapNote: 'The march runs from Thebes, where the fleet sailed north, to Avaris, the Hyksos capital in the eastern delta, past which Kamose sailed. The stronghold at Nefrusy and the courier captured north of it are named by the records but have no accepted mound, so they stay off the line.',
+  levels: {
+    primary: {
+      cause: 'Kamose ruled Thebes while the Hyksos held the north from their capital at Avaris. His father had fallen in the first war, and the king of the delta still taxed the southern kingdom.',
+      what: 'In his third year Kamose sailed north out of Thebes with his fleet. He took the Hyksos stronghold at Nefrusy, captured a courier carrying a letter from the Hyksos king, and sailed past Avaris itself.',
+      consequence: 'The king returned to Thebes in triumph. The Hyksos kept the delta, but the frontier of the south moved north and the war passed to his brother Ahmose.',
+    },
+    secondary: {
+      cause: 'Thebes held the southern third of Egypt while the Hyksos state of the fifteenth dynasty held the delta from Avaris. Kamose’s father Seqenenre Tao had opened the war and fallen in battle, and the young king inherited a frontier that taxed him and blocked his river. The records place a council of the king before the march, when the prospect of war against the north was weighed.',
+      what: 'In his third year Kamose sailed north out of Thebes and first reached Nefrusy, just north of Cusae, manned by a garrison loyal to the Hyksos. North of Nefrusy his soldiers captured a courier bearing a letter from the Hyksos king Apopi to his ally in Kush, asking for urgent support. He sent a detachment to seize the Bahariya Oasis, then sailed past the Hyksos capital itself, taunting the enemy king.',
+      consequence: 'Kamose sailed back up the Nile to Thebes for a victory celebration, having pushed the frontier northward from Cusae. The encyclopedia judges the claim that Avaris was destroyed an exaggeration, since the Hyksos still held Lower Egypt in the three years that followed and Avaris remained their stronghold.',
+    },
+    university: {
+      cause: 'The northern campaign is known from the Karnak stelae and the Carnarvon Tablet, and the records frame its year differently. Wikipedia gives the reign as c. 1555-1550 BC with three years the highest attested regnal year, while some scholars favour approximately five; Encyclopaedia Britannica runs the Seventeenth Dynasty c. 1630-1540 BCE and agrees he did not rule more than five years. No record prints a year for the march, so the card shelves it at 1553 BC, the third year on the longer reckoning.',
+      what: 'The stelae give the order of the march: Thebes, Nefrusy north of Cusae, the captured courier with the letter from Apopi to the ruler of Kush, and the Bahariya Oasis detachment sent to thwart the alliance. Britannica adds that the fleet captured Hyksos ships laden with weapons and that the king sailed past the capital itself. Wikipedia notes that Kamose never claims in his second stela to have attacked Avaris itself, only what belonged to Avaris, which is why the card carries the capital as a point reached rather than a city taken.',
+      consequence: 'The campaign moved the frontier but did not break the Hyksos state. The encyclopedia notes the exaggeration of the claims: Avaris still stood, and the Hyksos held Lower Egypt for three years more. The war therefore passed to Ahmose, who took the capital and ended the fifteenth dynasty; the march of 1553 is the opening act of that closing drama.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Kamose', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Kamose',
+      publisher: 'Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Hyksos/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+  story: {
+    cause: 'Kamose ruled the south of Egypt. The Hyksos held the north from their great city.',
+    what: 'He sailed north with his fleet. He took their fortress and passed their capital.',
+    consequence: 'He returned home in triumph. The war passed to his brother Ahmose.',
+  },
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -2332,6 +2478,9 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   mursiliArzawa,
   codeHammurabi,
   untashDurUnash,
+  seqenenraAvaris,
+  kamoseKush,
+  kamoseHyksos,
 ];
 
 export const anitta: EraFigure = {
@@ -2400,6 +2549,73 @@ const untashDurUnashPlace: EraLine = {
   sources: untashDurUnash.sources,
 };
 
+const seqenenraAvarisPlace: EraLine = {
+  id: 'seqenenra_avaris_place',
+  name: 'Avaris',
+  from: '-1580',
+  to: '-1580',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Egypt',
+  summary:
+    'Seqenenra Taa marched on the Hyksos capital Avaris and was killed in battle; the encyclopedia’s mummy evidence and the Theban defeat left the war unfinished.',
+  waypoints: [{ name: 'Avaris', lat: 30.7860137, lng: 31.8228480 }],
+  sources: [
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Hyksos/',
+      publisher: 'World History Encyclopedia',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Kamose', publisher: 'Wikipedia' },
+  ],
+};
+
+const kamoseKushPlace: EraLine = {
+  id: 'kamose_kush_place',
+  name: 'Thebes',
+  from: '-1554',
+  to: '-1554',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Egypt',
+  summary:
+    'Kamose campaigned against Kush before his third year and captured the Hyksos courier bearing the letter to the ruler of Kush; the Karnak stelae recounting the campaign were erected at Thebes.',
+  waypoints: [{ name: 'Thebes', lat: 25.702096, lng: 32.647186 }],
+  sources: [
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Kamose',
+      publisher: 'Encyclopaedia Britannica',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Kamose', publisher: 'Wikipedia' },
+  ],
+};
+
+const kamoseHyksosMarch: EraLine = {
+  id: 'kamose_hyksos_march',
+  name: 'Thebes to Avaris',
+  from: '-1553',
+  to: '-1553',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Egypt',
+  summary:
+    'In his third year Kamose sailed north from Thebes against the Hyksos, took the stronghold at Nefrusy, captured a Hyksos courier, and sailed past the Hyksos capital Avaris itself.',
+  waypoints: [
+    { name: 'Thebes', lat: 25.702096, lng: 32.647186 },
+    { name: 'Avaris', lat: 30.7860137, lng: 31.8228480 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Kamose', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Kamose',
+      publisher: 'Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Hyksos/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   kaneshKarumPlace,
   anittaHattusaPlace,
@@ -2429,6 +2645,9 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   tutankhamunMemphisMarch,
   codeHammurabiPlace,
   untashDurUnashPlace,
+  seqenenraAvarisPlace,
+  kamoseKushPlace,
+  kamoseHyksosMarch,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -2464,4 +2683,8 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'tutankhamun_memphis_march', eventId: 'tutankhamun_memphis', at: 1 },
   { lineId: 'code_hammurabi_place', eventId: 'code_hammurabi', at: 0 },
   { lineId: 'untash_dur_unash_place', eventId: 'untash_dur_unash', at: 0 },
+  { lineId: 'seqenenra_avaris_place', eventId: 'seqenenra_avaris', at: 0 },
+  { lineId: 'kamose_kush_place', eventId: 'kamose_kush', at: 0 },
+  { lineId: 'kamose_hyksos_march', eventId: 'kamose_hyksos', at: 0 },
+  { lineId: 'kamose_hyksos_march', eventId: 'kamose_hyksos', at: 1 },
 ];
