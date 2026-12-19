@@ -5273,19 +5273,23 @@ export const kambula1879: EraEvent = {
 
 export const kambula1879Place: EraLine = {
   id: 'kambula_1879_place',
-  name: 'Kambula',
+  name: 'Hlobane to Kambula',
   from: '1879-03-29',
   to: '1879-03-29',
   domain: 'land',
-  routeKind: 'site',
-  mover: 'Britain',
-  summary: 'On 29 March 1879 Colonel Evelyn Wood’s British camp at Kambula beat off a Zulu attack.',
-  waypoints: [{ name: 'Kambula', lat: -27.6930140, lng: 30.6720635 }],
+  routeKind: 'march',
+  mover: 'Zulu Kingdom',
+  summary: 'After the fight at Hlobane, a Zulu army moved on towards Kambula and on 29 March 1879 attacked Colonel Evelyn Wood’s camp there.',
+  waypoints: [
+    { name: 'Hlobane', lat: -27.7161506, lng: 30.9907909 },
+    { name: 'Kambula', lat: -27.6930140, lng: 30.6720635 },
+  ],
   sources: kambula1879.sources,
 };
 
 export const kambula1879Links: EraLink[] = [
   { lineId: 'kambula_1879_place', eventId: 'kambula_1879', at: 0 },
+  { lineId: 'kambula_1879_place', eventId: 'kambula_1879', at: 1 },
 ];
 
 export const evelynWood: EraFigure = {

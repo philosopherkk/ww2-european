@@ -8146,19 +8146,23 @@ export const alford1645: EraEvent = {
 
 export const alford1645Place: EraLine = {
   id: 'alford_1645_place',
-  name: 'Alford',
+  name: 'Auldearn to Alford',
   from: '1645-07',
   to: '1645-07',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Royalists',
-  summary: 'In July 1645 Montrose defeated Baillie at Alford in Aberdeenshire, above a ford of the River Don.',
-  waypoints: [{ name: 'Alford', lat: 57.2318472, lng: -2.7016251 }],
+  summary: 'After Montrose beat a covenanter army at Auldearn, he engaged Baillie and in July 1645 defeated him at Alford above a ford of the River Don.',
+  waypoints: [
+    { name: 'Auldearn', lat: 57.5758079, lng: -3.8085371 },
+    { name: 'Alford', lat: 57.2318472, lng: -2.7016251 },
+  ],
   sources: alford1645.sources,
 };
 
 export const alford1645Links: EraLink[] = [
   { lineId: 'alford_1645_place', eventId: 'alford_1645', at: 0 },
+  { lineId: 'alford_1645_place', eventId: 'alford_1645', at: 1 },
 ];
 
 
