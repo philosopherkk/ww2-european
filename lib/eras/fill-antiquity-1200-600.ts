@@ -748,6 +748,86 @@ export const memphis671: EraEvent = {
   },
 };
 
+export const taharqaMemphis690: EraEvent = {
+  id: 'taharqa_memphis_690',
+  date: '-690',
+  precision: 'year',
+  title: 'Taharqa crowned king at Memphis',
+  kind: 'succession',
+  fronts: ['africa'],
+  countries: ['Egypt', 'Kush'],
+  figures: [],
+  note: "Both records place the coronation at Memphis and the year at 690 BC: Wikipedia gives the reign as 690 to 664 BC and quotes the Kawa stela in which Taharqa says he received the crown in Memphis after the Falcon flew to heaven, while Livius.org prints that he was crowned king in c.690 in Memphis. The stela never names the predecessor; the identification of Shabaka is the modern reading, and the silence has fed the view that Taharqa seized the throne rather than inherited it. The map keeps the single Memphis point already drawn for the Assyrian capture of 671 BC.",
+  mapNote:
+    'Memphis is where Taharqa received the crown, the ancient capital of the Egyptian kingdom; the single point already drawn for the Assyrian capture of 671 BC marks the same city.',
+  levels: {
+    primary: {
+      cause: 'The Kushite kingdom ruled Egypt from the south, and its king Shabaka was dead. Taharqa, a prince of that royal house, moved north to claim the throne.',
+      what: 'Taharqa received the crown at Memphis, the ancient capital of the Egyptian kingdom, and ruled both Egypt and Kush under one king.',
+      consequence: 'His dynasty held the two lands for twenty-six years, and its kings restored old temples and raised new ones from Nubia to the delta.',
+    },
+    secondary: {
+      cause: 'Kush ruled Egypt from its southern capital, and the throne changed hands when Shabaka died. The Kawa stela says Taharqa received the crown after the falcon flew to heaven, yet the stone leaves the dead king unnamed, and the silence has fed the reading that he seized the throne rather than inherited it.',
+      what: 'Taharqa, son of Piye the first Kushite pharaoh, came north and was crowned at Memphis. From that city he ruled Egypt and Nubia as one kingdom, restoring old temples and raising new sanctuaries, among them the rock-cut temple at Kawa above the river.',
+      consequence: 'Taharqa reigned to 664 BC and became the best known of the Kushite rulers. His pyramids at Nuri and his temples in the two lands outlived the dynasty, and when Assyria finally broke its power in Egypt, the monuments he had raised still stood.',
+    },
+    university: {
+      cause: 'The accession of Taharqa sits on contested ground. The Kawa stela V, the fullest native account of his reign, states that he received the crown in Memphis after the falcon flew to heaven, but it leaves the predecessor unnamed, and scholars have read the silence as evidence that Taharqa took the throne in irregular fashion rather than by inheritance. The Serapeum stele fixes the length of the reign at twenty-six years and a fraction, giving 690 to 664 BC, and the crown was received at the ancient capital of the Egyptian kingdom.',
+      what: 'The coronation at Memphis bound the Kushite dynasty to the oldest symbols of Egyptian kingship, and Taharqa ruled the two lands as one kingdom, with authority running from the Egyptian delta into the Kushite heartland near the fourth cataract. His building programme is the best documented part of the reign: temples restored in Egypt and Nubia, new sanctuaries such as Kawa, and the first Kushite pyramid raised at Nuri for the southern royal cemetery.',
+      consequence: 'The dynasty ended in war. Esarhaddon of Assyria took Memphis in 671 BC and carried the royal family off as hostages, Taharqa fled south, and though he reoccupied Memphis in 669 BC, his last years were spent holding the two lands against Assyria. He died in 664 BC, was buried at Nuri, and his monuments kept the memory of Kushite Egypt alive long after the Assyrians had driven his successors out of the delta.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Taharqa', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/dynasty/25-dynasty-nubians/', publisher: 'Livius' },
+  ],
+  story: {
+    cause: 'Shabaka died. Taharqa, a Kushite prince, came north to Egypt for its throne.',
+    what: 'He took the throne at Memphis, the old capital. Egypt and Kush answered to one king.',
+    consequence: 'His family ruled on for a generation. New temples rose in the two lands.',
+  },
+};
+
+export const taharqaMemphis669: EraEvent = {
+  id: 'taharqa_memphis_669',
+  date: '-669',
+  precision: 'year',
+  title: 'Taharqa reoccupies Memphis',
+  kind: 'invasion',
+  fronts: ['africa'],
+  countries: ['Egypt', 'Kush'],
+  figures: [],
+  note: "The two records agree on the year and the city: Wikipedia says that in 669 BC Taharqa reoccupied Memphis as well as the Delta and recommenced intrigues with the king of Tyre, and Livius.org says that Taharqo fought back, reoccupied Memphis in 669 and forced the princes into submission. The event sits between the Assyrian capture of Memphis in 671 BC and the withdrawal that Esarhaddon’s death broke off; the sources split on the year of that death, 668 on the Wikipedia page and 669 in the Britannica life behind the 671 card, so no year is claimed here. The map keeps the single Memphis point already drawn for that earlier capture.",
+  mapNote:
+    'Memphis is the city Taharqa reoccupied in 669 BC, the capital the Assyrians had taken two years before; the single point already drawn for that capture marks it.',
+  levels: {
+    primary: {
+      cause: 'Esarhaddon of Assyria had taken Memphis in 671 BC and carried the royal family away as hostages. Taharqa, the Kushite king, had fled south, but he was still fighting for the two lands.',
+      what: 'In 669 BC Taharqa reoccupied Memphis and the delta, and forced the local princes back into submission.',
+      consequence: 'The Assyrians returned, and the recovery did not last; Egypt was finally lost to the Kushite house.',
+    },
+    secondary: {
+      cause: 'After the Assyrian capture of Memphis in 671 BC, Esarhaddon left native princes as governors in the delta and carried Taharqa’s relatives off to Assyria as hostages. The Kushite king withdrew south, but his authority never left the field, and he kept working for a return.',
+      what: 'In 669 BC Taharqa reoccupied Memphis and the delta and recommenced his intrigues with the king of Tyre, fanning revolt in Lower Egypt. The governors he had displaced submitted, and for a season the Kushite rule was whole again.',
+      consequence: 'Esarhaddon led his army to Egypt again, but death broke off the campaign and command passed to Ashurbanipal. The Assyrians defeated Taharqa once more and pushed south as far as Thebes, and the delta never returned to Kushite hands.',
+    },
+    university: {
+      cause: 'The reoccupation of 669 BC reverses the settlement Esarhaddon imposed after the capture of Memphis in 671. The Assyrian king left native governors in the delta, among them Necho of Sais, and drew hostages and tribute from the Kushite court; the horses and gold headdresses sent back to Assyria are recorded on cuneiform tablets. Taharqa’s return therefore reads as an attempt to undo that settlement before the Assyrian grip could harden.',
+      what: 'Taharqa reoccupied Memphis and the delta in 669 BC and recommenced his intrigues with Tyre, fanning revolt in Lower Egypt while the Assyrians held the strong points they had taken. The episode shows the Kushite capacity to rally the delta again even after the royal family had been carried off, and it forced Assyria to campaign a third time.',
+      consequence: 'The reversal was short. Esarhaddon died during the campaign, and his successor Ashurbanipal carried the war to its end, taking Memphis, sacking Thebes, and handing Egypt to the Assyrian-backed house of Necho. Taharqa’s line held Kush itself, and the two lands still remembered the Kushite kings long after the delta had slipped from their hands.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Taharqa', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/dynasty/25-dynasty-nubians/', publisher: 'Livius' },
+  ],
+  story: {
+    cause: 'Assyria had taken Memphis. The Kushite king Taharqa was in the south, ready to strike back.',
+    what: 'In 669 BC Taharqa retook Memphis and the delta. The local princes submitted to him again.',
+    consequence: 'The recovery was short. Assyria came again, and Egypt was lost for good.',
+  },
+};
+
 export const babylon648: EraEvent = {
   id: 'babylon_648',
   date: '-648',
@@ -1072,6 +1152,38 @@ const memphis671Place: EraLine = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Esarhaddon', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Esarhaddon', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const taharqaMemphis690Place: EraLine = {
+  id: 'taharqa_memphis_690_place',
+  name: 'Memphis',
+  from: '-690',
+  to: '-690',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Kush',
+  summary: 'Taharqa received the crown at Memphis in 690 BC and ruled Egypt and Kush as one kingdom.',
+  waypoints: [{ name: 'Memphis', lat: 29.8544582, lng: 31.2615188 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Taharqa', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/dynasty/25-dynasty-nubians/', publisher: 'Livius' },
+  ],
+};
+
+const taharqaMemphis669Place: EraLine = {
+  id: 'taharqa_memphis_669_place',
+  name: 'Memphis',
+  from: '-669',
+  to: '-669',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Kush',
+  summary: 'Taharqa reoccupied Memphis and the delta in 669 BC, reversing the Assyrian capture of 671.',
+  waypoints: [{ name: 'Memphis', lat: 29.8544582, lng: 31.2615188 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Taharqa', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/dynasty/25-dynasty-nubians/', publisher: 'Livius' },
   ],
 };
 
@@ -2344,6 +2456,8 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   jerusalem701,
   lachish701,
   memphis671,
+  taharqaMemphis690,
+  taharqaMemphis669,
   thebes663,
   susa647,
   babylon648,
@@ -2792,6 +2906,8 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   lachish701Place,
   lachishJerusalem701,
   memphis671Place,
+  taharqaMemphis690Place,
+  taharqaMemphis669Place,
   thebes663Place,
   susa647Place,
   babylon648Place,
@@ -2833,6 +2949,8 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
   { lineId: 'jerusalem_597_place', eventId: 'jerusalem_597', at: 0 },
   { lineId: 'memphis_671_place', eventId: 'memphis_671', at: 0 },
+  { lineId: 'taharqa_memphis_690_place', eventId: 'taharqa_memphis_690', at: 0 },
+  { lineId: 'taharqa_memphis_669_place', eventId: 'taharqa_memphis_669', at: 0 },
   { lineId: 'susa_647_place', eventId: 'susa_647', at: 0 },
   { lineId: 'babylon_648_place', eventId: 'babylon_648', at: 0 },
   { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 0 },
