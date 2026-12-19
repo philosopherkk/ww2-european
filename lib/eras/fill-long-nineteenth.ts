@@ -6562,19 +6562,23 @@ export const frossard: EraFigure = {
 
 export const bautzen1813Place: EraLine = {
   id: 'bautzen_1813_place',
-  name: 'Bautzen',
-  from: '1813-05-20',
+  name: 'Lützen to Bautzen',
+  from: '1813-05-02',
   to: '1813-05-21',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 20 May 1813 Napoleon attacked an allied army at Bautzen, and the battle lasted into a second day.',
-  waypoints: [{ name: 'Bautzen', lat: 51.1809132, lng: 14.4276003 }],
+  summary: 'After the allied army was beaten at Lützen, Napoleon pushed it back at Bautzen on 20 and 21 May 1813.',
+  waypoints: [
+    { name: 'Lützen', lat: 51.2585623, lng: 12.1459521 },
+    { name: 'Bautzen', lat: 51.1809132, lng: 14.4276003 },
+  ],
   sources: bautzen1813.sources,
 };
 
 export const bautzen1813Links: EraLink[] = [
   { lineId: 'bautzen_1813_place', eventId: 'bautzen_1813', at: 0 },
+  { lineId: 'bautzen_1813_place', eventId: 'bautzen_1813', at: 1 },
 ];
 
 export const nive1813Place: EraLine = {
@@ -7327,19 +7331,23 @@ export const blucher: EraFigure = {
 
 export const dennewitz1813Place: EraLine = {
   id: 'dennewitz_1813_place',
-  name: 'Dennewitz',
-  from: '1813-09-06',
+  name: 'Großbeeren to Dennewitz',
+  from: '1813-08-23',
   to: '1813-09-06',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Prussia',
-  summary: 'On 6 September 1813 Prussian troops defeated the French army of Ney and Oudinot at the village of Dennewitz.',
-  waypoints: [{ name: 'Dennewitz', lat: 51.9697007, lng: 13.0112308 }],
+  summary: 'After the French defeat at Großbeeren, Ney joined Oudinot, and on 6 September 1813 Prussian troops beat that army at Dennewitz.',
+  waypoints: [
+    { name: 'Großbeeren', lat: 52.3540888, lng: 13.3077540 },
+    { name: 'Dennewitz', lat: 51.9697007, lng: 13.0112308 },
+  ],
   sources: dennewitz1813.sources,
 };
 
 export const dennewitz1813Links: EraLink[] = [
   { lineId: 'dennewitz_1813_place', eventId: 'dennewitz_1813', at: 0 },
+  { lineId: 'dennewitz_1813_place', eventId: 'dennewitz_1813', at: 1 },
 ];
 
 export const craonne1814Place: EraLine = {
@@ -7521,19 +7529,23 @@ export const mortier: EraFigure = {
 
 export const mormant1814Place: EraLine = {
   id: 'mormant_1814_place',
-  name: 'Mormant',
+  name: 'Mormant to Montereau',
   from: '1814-02-17',
-  to: '1814-02-17',
+  to: '1814-02-18',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 17 February 1814 Napoleon’s French army struck the force Schwarzenberg had at the town of Mormant.',
-  waypoints: [{ name: 'Mormant', lat: 48.6066366, lng: 2.8904431 }],
+  summary: 'On 17 February 1814 Napoleon’s army struck the allied force at Mormant, and the next day the French fought at Montereau.',
+  waypoints: [
+    { name: 'Mormant', lat: 48.6066366, lng: 2.8904431 },
+    { name: 'Montereau', lat: 48.3849647, lng: 2.9557006 },
+  ],
   sources: mormant1814.sources,
 };
 
 export const mormant1814Links: EraLink[] = [
   { lineId: 'mormant_1814_place', eventId: 'mormant_1814', at: 0 },
+  { lineId: 'mormant_1814_place', eventId: 'mormant_1814', at: 1 },
 ];
 
 export const paris1814Place: EraLine = {
@@ -9741,19 +9753,23 @@ export const wattignies1793Links: EraLink[] = [
 
 export const montereau1814Place: EraLine = {
   id: 'montereau_1814_place',
-  name: 'Montereau',
-  from: '1814-02-18',
+  name: 'Mormant to Montereau',
+  from: '1814-02-17',
   to: '1814-02-18',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 18 February 1814 Napoleon’s French army fought Schwarzenberg’s force at Montereau.',
-  waypoints: [{ name: 'Montereau', lat: 48.3849647, lng: 2.9557006 }],
+  summary: 'After the allied rear guards were overrun on 17 February 1814, Napoleon’s army fought at Montereau on 18 February.',
+  waypoints: [
+    { name: 'Mormant', lat: 48.6066366, lng: 2.8904431 },
+    { name: 'Montereau', lat: 48.3849647, lng: 2.9557006 },
+  ],
   sources: montereau1814.sources,
 };
 
 export const montereau1814Links: EraLink[] = [
   { lineId: 'montereau_1814_place', eventId: 'montereau_1814', at: 0 },
+  { lineId: 'montereau_1814_place', eventId: 'montereau_1814', at: 1 },
 ];
 
 export const kulm1813Place: EraLine = {

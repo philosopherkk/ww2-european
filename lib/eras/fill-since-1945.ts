@@ -2873,8 +2873,8 @@ export const october72023: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Israel'],
   figures: [],
-  note: 'Wikipedia names Be’eri, Kfar Aza, Nir Oz, Netiv Haasara, and Alumim, and it prints a rocket figure and a later revision of how many people crossed into Israel. Britannica names kibbutzim and an outdoor music festival, and it says more than 1,200 people were killed. Those place names, the festival, the rocket figure, and the death toll are not used above. Yahya Sinwar appears in a list of key people and in later fighting, not as the commander of this assault in both narratives. No life is added.',
-  mapNote: 'Israel, which Hamas fighters from the Gaza Strip attacked on 7 October 2023.',
+  note: 'Wikipedia names Be’eri, Kfar Aza, Nir Oz, Netiv Haasara, and Alumim, and it prints a rocket figure and a later revision of how many people crossed into Israel. Britannica names kibbutzim and an outdoor music festival, and it says more than 1,200 people were killed. The BBC report of 7 October 2023 names Kibbutz Be’eri, close to the Gaza Strip. Those further place names, the festival, the rocket figure, and the death toll are not used above. Yahya Sinwar appears in a list of key people and in later fighting, not as the commander of this assault in both narratives. No life is added.',
+  mapNote: 'Kibbutz Be’eri, close to the Gaza Strip, which Hamas fighters attacked on 7 October 2023.',
   levels: {
     primary: {
       cause: 'Hamas and other Palestinian militants in the Gaza Strip chose to make a coordinated assault on Israel.',
@@ -2895,6 +2895,7 @@ export const october72023: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/October_7_attacks', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Israel-Hamas-War', publisher: 'Britannica' },
+    { url: 'https://www.bbc.com/news/world-middle-east-67040167', publisher: 'BBC' },
   ],
   story: {
     cause: "Hamas and other Palestinian fighters planned a joint blow on Israel. They were based in the Gaza Strip.",
@@ -3225,8 +3226,8 @@ export const sinoVietnamese1979: EraEvent = {
   fronts: ['asia'],
   countries: ['China', 'Vietnam'],
   figures: [],
-  note: 'Wikipedia dates the fighting from 17 February to 16 March 1979, gives a Chinese force of about 200,000, and names Lạng Sơn, Cao Bằng, Đồng Đăng, and Lào Cai. History.com says the invaders were repulsed in nine days and names no town. The length, the troop figure, and those towns are not used above. Deng Xiaoping is named only on the Wikipedia page, so no life is added. No town is shared, so no line is drawn.',
-  mapNote: 'Vietnam, which Chinese forces invaded on 17 February 1979 after Vietnam had gone to war in Cambodia.',
+  note: 'Wikipedia dates the fighting from 17 February to 16 March 1979, gives a Chinese force of about 200,000, and names Lạng Sơn, Cao Bằng, Đồng Đăng, and Lào Cai. History.com says the invaders were repulsed in nine days and names no town. HistoryNet says Chinese 55th Army attacked to seize Dong Dang and was to continue toward Lang Son. EBSCO names Dong Dang just north on the road from Lang Son to China, and says Chinese troops entered Lang Son. The length, the troop figure, and Cao Bằng and Lào Cai are not used above. Deng Xiaoping is named only on the Wikipedia page, so no life is added.',
+  mapNote: 'Đồng Đăng and Lạng Sơn, the Vietnamese towns on the Chinese line of attack in February and March 1979.',
   levels: {
     primary: {
       cause: 'Vietnam had invaded Cambodia and brought down the government there, and China treated that campaign as a reason to strike.',
@@ -3247,6 +3248,8 @@ export const sinoVietnamese1979: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Sino-Vietnamese_War', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/february-17/china-invades-vietnam', publisher: 'History.com' },
+    { url: 'https://historynet.com/sino-vietnamese-war-1979/', publisher: 'HistoryNet' },
+    { url: 'https://www.ebsco.com/research-starters/history/china-invades-vietnam/', publisher: 'EBSCO' },
   ],
   story: {
     cause: "Vietnam had invaded Cambodia and toppled its government. China took that campaign as cause to hit back.",
@@ -8739,6 +8742,44 @@ const khankendi2023PlaceLinks: EraLink[] = [
   { lineId: 'khankendi_2023_place', eventId: 'karabakh_2023', at: 0 },
 ];
 
+const october72023Place: EraLine = {
+  id: 'october_7_2023_place',
+  name: 'Be’eri',
+  from: '2023-10-07',
+  to: '2023-10-07',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Hamas',
+  summary: 'On 7 October 2023 Hamas fighters attacked Kibbutz Be’eri, close to the Gaza Strip.',
+  waypoints: [{ name: 'Be’eri', lat: 31.4241619, lng: 34.4911156 }],
+  sources: october72023.sources,
+};
+
+const october72023PlaceLinks: EraLink[] = [
+  { lineId: 'october_7_2023_place', eventId: 'october_7_2023', at: 0 },
+];
+
+const sinoVietnamese1979March: EraLine = {
+  id: 'dong_dang_lang_son_1979_march',
+  name: 'Đồng Đăng to Lạng Sơn',
+  from: '1979-02-17',
+  to: '1979-03',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'China',
+  summary: 'In February 1979 Chinese troops attacked Đồng Đăng and then pressed on to Lạng Sơn.',
+  waypoints: [
+    { name: 'Đồng Đăng', lat: 21.9500877, lng: 106.6982344 },
+    { name: 'Lạng Sơn', lat: 21.8510536, lng: 106.7621812 },
+  ],
+  sources: sinoVietnamese1979.sources,
+};
+
+const sinoVietnamese1979MarchLinks: EraLink[] = [
+  { lineId: 'dong_dang_lang_son_1979_march', eventId: 'sino_vietnamese_1979', at: 0 },
+  { lineId: 'dong_dang_lang_son_1979_march', eventId: 'sino_vietnamese_1979', at: 1 },
+];
+
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
   falklands1982March,
@@ -8837,6 +8878,8 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   kigali1994Place,
   jerusalem1967Place,
   khankendi2023Place,
+  october72023Place,
+  sinoVietnamese1979March,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -8936,6 +8979,8 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...kigali1994PlaceLinks,
   ...jerusalem1967PlaceLinks,
   ...khankendi2023PlaceLinks,
+  ...october72023PlaceLinks,
+  ...sinoVietnamese1979MarchLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
