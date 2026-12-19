@@ -1218,6 +1218,171 @@ export const caudine321: EraEvent = {
   },
 };
 
+export const ecbatana330: EraEvent = {
+  id: 'ecbatana_330',
+  date: '-330',
+  precision: 'year',
+  title: 'Alexander takes Ecbatana and its treasury',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Media', 'Persia'],
+  figures: ['alexander_iii'],
+  note: 'Wikipedia’s article on Ecbatana says that in 330 BC when Darius III faced Alexander the city stood in ruins and that Alexander captured its treasury and looted all the gold and silver decorations of the palace, and it identifies the city with the current city of Hamadan. The archived Britannica article on Ecbatana says the city was taken from the last Achaemenian ruler by Alexander the Great in 330 bce. The 1911 Britannica article on Alexander places the seizure of new masses of treasure at Ecbatana during the pursuit after Gaugamela. The year 330 is the year both modern records give.',
+  mapNote: 'Ecbatana, the Median capital and Achaemenid summer residence: the city Alexander entered and from whose treasury he drew vast wealth during the pursuit of Darius. The point marks the citadel mound inside modern Hamadan, the identification the Wikipedia and Britannica articles print.',
+  levels: {
+    primary: {
+      cause: 'Darius had fled north from Babylon, and Alexander pursued him into the old Median heartland.',
+      what: 'Alexander entered Ecbatana, which had not been defended, seized its royal treasury, and carried off its gold and silver.',
+      consequence: 'The Achaemenid summer capital and its stores passed to Alexander, funding the rest of the campaign.',
+    },
+    secondary: {
+      cause: 'After Gaugamela, Darius III withdrew into the Iranian interior and made Ecbatana, the summer residence of the Persian kings, his base. Wikipedia’s article on the city records that when Darius faced Alexander in 330 BC the city lay in ruins, and that the king had ordered hundreds of hiding places built within it for his treasures.',
+      what: 'Alexander took the city without a battle. According to Wikipedia he captured the treasury of Ecbatana and looted all the gold and silver decorations of the palace, and the archived Britannica records the city as taken from the last Achaemenian ruler by Alexander in 330 BC.',
+      consequence: 'Ecbatana’s wealth, the store Cyrus had carried off from Astyages two centuries earlier, passed again into conquering hands. The 1911 Britannica prints new masses of treasure seized at Ecbatana during the pursuit, and the city remained an Achaemenid and later Parthian royal residence.',
+    },
+    university: {
+      cause: 'Ecbatana had been the capital of the Medes since Deioces, chosen according to Herodotus in 678 BC, and after Cyrus took it in 550 BC it became the summer residence and treasury of the Achaemenid kings. When Darius III fled from the plain of Gaugamela he withdrew to this interior base, and Wikipedia’s article on the city records that he ordered hundreds of hiding places built within it for his treasures and assets. The city that had changed hands twice, from the Medes to Cyrus and now from Darius to Alexander, was the hinge of the Persian collapse.',
+      what: 'The capture reads as an entry rather than a siege. Wikipedia prints that in 330 BC Alexander the Great captured the treasury of Ecbatana and looted all the gold and silver decorations of the palace, while the archived Britannica compresses the event into the statement that the city was taken from the last Achaemenian ruler by Alexander the Great in 330 BC. The 1911 Britannica’s account of the pursuit places new masses of treasure seized at Ecbatana once the occupation of the Median capital was organised, and then the onward chase after Darius.',
+      consequence: 'The treasury of Ecbatana solved the pay and supply problems of the invading army and marked the fall of the Achaemenid capital system: Susa, Persepolis, Ecbatana and Babylon opened in turn. The city kept its weight as a royal residence under the Seleucids and became the main mint of the Parthians, and its citadel mound still lies inside modern Hamadan, the identification both modern records print.',
+    },
+  },
+  story: {
+    cause: 'Darius fled north. Alexander followed him into Media.',
+    what: 'Ecbatana opened its gates. The king’s treasury fell to Alexander.',
+    consequence: 'The wealth funded the campaign. The capital passed to the invader.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ecbatana', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Ecbatana', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const halicarnassus334: EraEvent = {
+  id: 'halicarnassus_334',
+  date: '-334',
+  precision: 'year',
+  title: 'Alexander besieges Halicarnassus',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Macedon', 'Persia'],
+  figures: ['alexander_iii'],
+  note: 'Wikipedia’s siege article dates the siege to 334 BC in its infobox and places it at modern-day Bodrum in Turkey, with Orontobates and Memnon of Rhodes entrenched in the city and Memnon setting it on fire when it was lost; the Wikipedia article on the city itself prints the capture at the siege of 333 BC. The 1911 Britannica article on Alexander calls Halicarnassus the place where Alexander first encountered stubborn resistance and where Memnon and the satraps of Caria had rallied what land forces Persia still held in the west; it prints no separate year for the siege, which falls within the crossing of 334. The year 334 used here is the one the siege article’s infobox fixes.',
+  mapNote: 'Halicarnassus in Caria: the city Memnon held for Persia and Alexander took with his engines, after the Persians set it ablaze in retreat. The point marks the site in modern Bodrum, the equation both the Wikipedia siege article and the city article print.',
+  levels: {
+    primary: {
+      cause: 'Memnon of Rhodes held Halicarnassus for Persia with the land forces the empire still had in the west.',
+      what: 'Alexander attacked the city with his siege engines, and when the Persians saw the city was lost they set it on fire and withdrew.',
+      consequence: 'Caria opened to Alexander, and the city he took burned much of itself under Memnon’s retreat.',
+    },
+    secondary: {
+      cause: 'When Alexander crossed into Asia in the spring of 334, Memnon of Rhodes gathered what land forces Persia still owned in the west and entrenched himself in Halicarnassus with Orontobates, the Carian satrap, according to the Wikipedia siege article.',
+      what: 'Alexander besieged the city. The 1911 Britannica prints that here he first encountered stubborn resistance; the siege article records his engines, Memnon’s catapults answering until the Macedonians fell back, and the city set ablaze by the retreating Persians when it was lost.',
+      consequence: 'Halicarnassus fell to Alexander in 334 BC by the Wikipedia infobox, and Caria submitted. The fire Memnon ordered destroyed much of the city, and the siege marked the first hard place the Macedonians had met in Asia.',
+    },
+    university: {
+      cause: 'Halicarnassus was the capital of Herodotus and the home of the Hecatomnid dynasty, whose Mausoleum later gave its name to the word mausoleum; by 334 it belonged to the Persian Empire, and Memnon of Rhodes, a mercenary leader in Persian pay, had made it the rallying place for the land forces the Great King still held in western Asia Minor. The 1911 Britannica prints that at Halicarnassus Alexander first encountered stubborn resistance, and that here Memnon and the satraps of Caria had rallied what land forces yet belonged to Persia in the west.',
+      what: 'The siege is the first set piece Alexander fought in Asia. The Wikipedia article prints Orontobates and Memnon entrenched in the city, Alexander’s arrival with his siege train, Memnon’s catapults answering until the Macedonians fell back, and the city set on fire by the retreating Persians when Memnon realised it was lost, the wind spreading the flames through much of the town. The 1911 Britannica gives the same episode without a year, placing it within the campaign of the crossing of 334; the Wikipedia infobox dates the siege to 334 BC, and the city article prints the capture at the siege of Halicarnassus.',
+      consequence: 'The fall of Halicarnassus opened Caria to Alexander: Ada of Caria handed him the fortress of Alinda, and the coast cities followed. The city burned in its fall, and its ancient rulers’ memory survived in the Mausoleum; for the map the point stands at modern Bodrum, the equation both Wikipedia articles print and the town row of Nominatim confirms.',
+    },
+  },
+  story: {
+    cause: 'Memnon held Halicarnassus for Persia. Alexander came against it.',
+    what: 'The engines battered the walls. The Persians set the city on fire.',
+    consequence: 'Caria opened to Alexander. The first stubborn place had fallen.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Halicarnassus', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Alexander_the_Great', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const hephaestion324: EraEvent = {
+  id: 'hephaestion_324',
+  date: '-324',
+  precision: 'year',
+  title: 'Hephaestion dies at Ecbatana',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Macedon'],
+  figures: ['alexander_iii'],
+  note: 'Wikipedia’s biography of Hephaestion gives his death place as Ecbatana and his death date as autumn 324 BC, and prints that he died suddenly there around age thirty-two and that Alexander was overwhelmed with grief; the 1911 Britannica article on Alexander prints that at Ecbatana the death of Hephaestion for a time plunged Alexander into a passion of mourning, without a year of its own. The autumn of 324 used here is the Wikipedia date.',
+  mapNote: 'Ecbatana: the Median capital where Hephaestion, Alexander’s closest companion, died in the autumn of 324 BC. The point marks the same citadel mound inside modern Hamadan as the Ecbatana capture card.',
+  levels: {
+    primary: {
+      cause: 'Hephaestion, second in command of the army, fell ill at Ecbatana during the campaign with Alexander.',
+      what: 'He died there suddenly, and Alexander, who loved him above all his companions, was overwhelmed with grief.',
+      consequence: 'Alexander mourned him with heroic rites, and the news spread grief through the army as the pursuit of Darius continued.',
+    },
+    secondary: {
+      cause: 'Hephaestion had been Alexander’s companion from youth, his finest captain, and the man in whom the kingship of Asia trusted him rested; the 1911 Britannica’s account of the pursuit and the Wikipedia biography both place his last years at Alexander’s side in the Iranian interior.',
+      what: 'At Ecbatana, in the autumn of 324 BC by the Wikipedia infobox, Hephaestion died suddenly around the age of thirty-two. Alexander was overwhelmed with grief; the 1911 Britannica prints that at Ecbatana the death of Hephaestion for a time plunged Alexander into a passion of mourning.',
+      consequence: 'Alexander ordered heroic rites for the dead and took the ashes toward Babylon; he himself died eight months later, still planning lasting monuments to Hephaestion’s memory, and the grief at Ecbatana became the sorrow that closed the campaign.',
+    },
+    university: {
+      cause: 'Hephaestion of Pella was not merely Alexander’s friend but his second in command, the officer through whom the Macedonian army was governed in the lands it had conquered, and the man whose shadow lengthened over the whole of the campaign. Wikipedia’s biography prints his death place as Ecbatana and gives the Bosworth citation for the sudden death around age thirty-two; the 1911 Britannica’s narrative of the pursuit places the same death at the Median capital and marks the moment Alexander’s mourning entered the campaign narrative.',
+      what: 'The death happened at Ecbatana in the autumn of 324 BC, by the Wikipedia infobox, and the biography prints that Hephaestion died suddenly there around age thirty-two and that Alexander was overwhelmed with grief. The 1911 Britannica prints that at Ecbatana the death of Hephaestion for a time plunged Alexander into a passion of mourning. The ashes were taken to Babylon for heroic rites, and Alexander, the biography prints, was still planning lasting monuments to his memory at his own death eight months later.',
+      consequence: 'The mourning at Ecbatana belongs to the closing chapter of the campaign: the army that had followed Alexander from Pella buried its dearest son in the Persian capital system, and the hero rites and the Babylon ashes tied the Macedonian hero cult to the place of the Median kings. Alexander himself died eight months later, and the questions the death of Hephaestion had raised in grief were settled in blood at Babylon.',
+    },
+  },
+  story: {
+    cause: 'Hephaestion, Alexander’s closest friend, fell ill at Ecbatana.',
+    what: 'He died suddenly in autumn. Alexander’s grief overwhelmed the court.',
+    consequence: 'Heroic rites followed. The army mourned its dearest captain.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hephaestion', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Alexander_the_Great', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const ecbatana330Place: EraLine = {
+  id: 'ecbatana_330_place',
+  name: 'Ecbatana',
+  from: '-330',
+  to: '-330',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Macedon',
+  summary: 'In 330 BC Alexander entered Ecbatana without a battle, seized the royal treasury, and looted the gold and silver of the palace.',
+  waypoints: [{ name: 'Ecbatana', lat: 34.80639, lng: 48.51611 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ecbatana', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Ecbatana', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const halicarnassus334Place: EraLine = {
+  id: 'halicarnassus_334_place',
+  name: 'Halicarnassus',
+  from: '-334',
+  to: '-334',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Macedon',
+  summary: 'In 334 BC Alexander besieged Halicarnassus, held by Memnon for Persia, and the city burned when the Persians withdrew.',
+  waypoints: [{ name: 'Halicarnassus', lat: 37.0343987, lng: 27.4306510 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Halicarnassus', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Alexander_the_Great', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const hephaestion324Place: EraLine = {
+  id: 'hephaestion_324_place',
+  name: 'Ecbatana',
+  from: '-324',
+  to: '-324',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Macedon',
+  summary: 'In the autumn of 324 BC Hephaestion died at Ecbatana, and Alexander, overwhelmed with grief, ordered heroic rites for his companion.',
+  waypoints: [{ name: 'Ecbatana', lat: 34.80639, lng: 48.51611 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hephaestion', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Alexander_the_Great', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   caudine321,
   sellasia222,
@@ -1237,6 +1402,9 @@ export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   heraclea280,
   asculum279,
   beneventum275,
+  ecbatana330,
+  halicarnassus334,
+  hephaestion324,
 ];
 
 export const ALEXANDERS_WORLD_FIGURES: EraFigure[] = [porus, ptolemyIv, antiochusIii, cleomenesIii, philopoemen];
@@ -1260,6 +1428,9 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   rhodes305Place,
   susaOpis324,
   tarentumHeraclea280,
+  ecbatana330Place,
+  halicarnassus334Place,
+  hephaestion324Place,
 ];
 
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
@@ -1289,4 +1460,7 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'susa_opis_324', eventId: 'susa_weddings_324', at: 0 },
   { lineId: 'susa_opis_324', eventId: 'susa_weddings_324', at: 1 },
   { lineId: 'tarentum_heraclea_280', eventId: 'heraclea_280', at: 1 },
+  { lineId: 'ecbatana_330_place', eventId: 'ecbatana_330', at: 0 },
+  { lineId: 'halicarnassus_334_place', eventId: 'halicarnassus_334', at: 0 },
+  { lineId: 'hephaestion_324_place', eventId: 'hephaestion_324', at: 0 },
 ];
