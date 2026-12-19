@@ -135,6 +135,49 @@ export const thermopylae480: EraEvent = {
   },
 };
 
+export const artemision480: EraEvent = {
+  id: 'artemision_480',
+  date: '-480',
+  precision: 'year',
+  title: 'Battle of Artemisium',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Sparta', 'Athens', 'Persia'],
+  figures: ['themistocles'],
+  note: "Both records fix the year at 480 BC, the ground at Artemision the promontory on the north coast of Euboea, and the fighting at three days: Britannica’s event page calls it a Persian naval victory in which the Greek fleet held its own and then withdrew southward on news of Thermopylae, and the Wikipedia lead prints a series of naval engagements over three days simultaneous with the land battle. The month is not shared: the Wikipedia lead says August or September while its own infobox prints 21–23 July, the same split the thermopylae_480 card already records, so the card keeps the year. The map reuses the Artemision point already drawn for the retreat to Salamis, the cached Nominatim cape row.",
+  mapNote:
+    'Artemision is the promontory at the strait off Euboea where the Greek fleet held the Persians for three days in 480 BC; the point marks the cape.',
+  levels: {
+    primary: {
+      cause: 'The Persian king had brought his fleet south against Greece. The Greek alliance met it at the strait beside the promontory of Artemision.',
+      what: 'In 480 BC the fleets fought three days of close naval action off Artemision. The Greeks held, and then withdrew when the land war was lost.',
+      consequence: 'The Persian navy won the day and the strait. Euboea fell away, and the Greek fleet saved itself for the fight at Salamis.',
+    },
+    secondary: {
+      cause: 'The Athenian general Themistocles had urged the alliance to block the pass at Thermopylae and the navy at the straits of Artemision at once, so the Persian fleet could not turn the land position from the sea. The plan was adopted, and the ships took station off the promontory while the army held the shore road.',
+      what: 'The engagements ran across three days of fighting in the strait. The Greek fleet held its own against the Persians and was not beaten from its station, yet when the fall of the land position became known, it withdrew southward, and the Persians gained control of the waters off Euboea.',
+      consequence: 'The naval stand bought the alliance the time the land war had spent, and the fleet passed unbroken down the coast to Salamis, where it would soon meet the Persian navy again. Euboea was lost, Attica was next, but the ships that mattered to the Greek cause had not been destroyed in the strait.',
+    },
+    university: {
+      cause: 'The strait at Artemision was the hinge of the Greek plan. The congress adopted the design of holding Thermopylae with hoplites and Artemision with the fleet at the same time, because a Persian navy loose in the Aegean could feed its army and turn the pass from behind. The ships therefore fought before the land battle was joined, and the two fronts answered to one council. The ground is the cape itself, a low headland at the north end of Euboea where the strait narrows.',
+      what: 'The fight ran across three days of close action in a narrow sea, with losses on both sides and the station not forced. Britannica’s event page calls the result a Persian naval victory, and the record of the battle credits the withdrawal to the news from the pass rather than to a defeat in the water. The fleet passed south to Chalcis and then on to Salamis, the anchorage opposite Athens where the alliance would stand again.',
+      consequence: 'Artemision stands as the naval half of the same summer that the pass made famous on land. The fleet that fought there was not destroyed, and within the year it would decide the war at Salamis, while the Persian advance spent itself on Attica. The strait was never the decisive ground; the victory in the water belonged to the year rather than to the cape. But the stand kept the alliance’s navy intact through its worst week, and the ships that met Xerxes again at Salamis were the ships that had held Artemision.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Artemisium', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Artemisium',
+      publisher: 'Britannica',
+    },
+  ],
+  story: {
+    cause: 'The Persian fleet came down the coast. The Greek navy waited for it at the strait.',
+    what: 'The fleets fought for three days off Artemision. The Greeks held, then sailed away.',
+    consequence: 'The ships survived to fight again. Salamis came within the year.',
+  },
+};
+
 export const salamis480: EraEvent = {
   id: 'salamis_480',
   date: '-480',
@@ -891,6 +934,26 @@ const thermopylae480Place: EraLine = {
     { url: 'https://www.livius.org/articles/battle/thermopylae-480-bce/', publisher: 'Livius' },
     { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=37', publisher: 'Perseus Digital Library' },
     { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=201', publisher: 'Perseus Digital Library' },
+  ],
+};
+
+const artemision480Place: EraLine = {
+  id: 'artemision_480_place',
+  name: 'Artemision',
+  from: '-480',
+  to: '-480',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary:
+    'The Greek fleet held the Persians for three days off Artemision in 480 BC, then withdrew to Salamis.',
+  waypoints: [{ name: 'Artemision', lat: 39.0383309, lng: 23.3177589 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Artemisium', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Artemisium',
+      publisher: 'Britannica',
+    },
   ],
 };
 
@@ -3077,6 +3140,7 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   cunaxa401,
   marathon490,
   thermopylae480,
+  artemision480,
   salamis480,
   plataea479,
   gaugamela331,
@@ -3375,6 +3439,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   aegospotami405Place,
   eretriaMarathon490,
   thermopylae480Place,
+  artemision480Place,
   salamis480Place,
   artemisionSalamis480,
   plataea479Place,
@@ -3427,6 +3492,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 1 },
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 0 },
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 1 },
+  { lineId: 'artemision_480_place', eventId: 'artemision_480', at: 0 },
   { lineId: 'salamis_480_place', eventId: 'salamis_480', at: 0 },
   { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 0 },
   { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 1 },
