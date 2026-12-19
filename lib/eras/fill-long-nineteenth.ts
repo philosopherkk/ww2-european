@@ -6709,19 +6709,23 @@ export const schwarzenberg: EraFigure = {
 
 export const dresden1813Place: EraLine = {
   id: 'dresden_1813_place',
-  name: 'Dresden',
+  name: 'Dresden to Kulm',
   from: '1813-08-27',
-  to: '1813-08-27',
+  to: '1813-08-29',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 27 August 1813 Napoleon’s army defeated the Austrian and Russian attack at the city of Dresden.',
-  waypoints: [{ name: 'Dresden', lat: 51.0493286, lng: 13.7381437 }],
+  summary: 'On 27 August 1813 Napoleon’s army defeated the allied attack at Dresden, and three days later Vandamme’s pursuit ran into the coalition at Kulm.',
+  waypoints: [
+    { name: 'Dresden', lat: 51.0493286, lng: 13.7381437 },
+    { name: 'Chlumec', lat: 50.6999920, lng: 13.9397526 },
+  ],
   sources: dresden1813.sources,
 };
 
 export const dresden1813Links: EraLink[] = [
   { lineId: 'dresden_1813_place', eventId: 'dresden_1813', at: 0 },
+  { lineId: 'dresden_1813_place', eventId: 'dresden_1813', at: 1 },
 ];
 
 export const khartoum1885: EraEvent = {
@@ -6893,19 +6897,23 @@ export const barclay: EraFigure = {
 
 export const smolensk1812Place: EraLine = {
   id: 'smolensk_1812_place',
-  name: 'Smolensk',
+  name: 'Smolensk to Moscow',
   from: '1812-08-16',
-  to: '1812-08-16',
+  to: '1812-09',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 16 August 1812 a French army attacked Smolensk, where the Russian forces of Bagration and Barclay stood, and those forces afterwards left the city.',
-  waypoints: [{ name: 'Smolensk', lat: 54.7789701, lng: 32.0471812 }],
+  summary: 'On 16 August 1812 a French army attacked Smolensk, and the Russian retreat afterwards ran on toward Moscow.',
+  waypoints: [
+    { name: 'Smolensk', lat: 54.7789701, lng: 32.0471812 },
+    { name: 'Moscow', lat: 55.7505412, lng: 37.6174782 },
+  ],
   sources: smolensk1812.sources,
 };
 
 export const smolensk1812Links: EraLink[] = [
   { lineId: 'smolensk_1812_place', eventId: 'smolensk_1812', at: 0 },
+  { lineId: 'smolensk_1812_place', eventId: 'smolensk_1812', at: 1 },
 ];
 
 export const eylau1807: EraEvent = {
@@ -9678,4 +9686,21 @@ export const montereau1814Place: EraLine = {
 
 export const montereau1814Links: EraLink[] = [
   { lineId: 'montereau_1814_place', eventId: 'montereau_1814', at: 0 },
+];
+
+export const kulm1813Place: EraLine = {
+  id: 'kulm_1813_place',
+  name: 'Chlumec',
+  from: '1813-08-29',
+  to: '1813-08-29',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 29 August 1813 Vandamme’s unsupported French corps was overwhelmed at Kulm, the Bohemian town now called Chlumec.',
+  waypoints: [{ name: 'Chlumec', lat: 50.6999920, lng: 13.9397526 }],
+  sources: kulm1813.sources,
+};
+
+export const kulm1813Links: EraLink[] = [
+  { lineId: 'kulm_1813_place', eventId: 'kulm_1813', at: 0 },
 ];

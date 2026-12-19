@@ -6991,6 +6991,17 @@ const placed = [
     { url: 'https://www.bbc.com/news/world-middle-east-27778112', publisher: 'BBC' },
   ],
   ),
+  placePoint(
+    'yekaterinburg_1960_place',
+    'Yekaterinburg',
+    'u2_1960',
+    '1960-05-01',
+    'Soviet Union',
+    'On 1 May 1960 Soviet forces shot down Francis Gary Powers’s U-2 over Sverdlovsk, the city now called Yekaterinburg.',
+    56.8382071,
+    60.6007886,
+    u2Incident1960.sources,
+  ),
 ];
 
 

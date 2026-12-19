@@ -340,6 +340,8 @@ import {
   paris1814Links,
   mortier,
   kulm1813,
+  kulm1813Place,
+  kulm1813Links,
   vandamme,
   montmirail1814,
   montmirail1814Place,
@@ -1138,9 +1140,9 @@ const round29: EraEpisode = {
   title: 'Kulm, Montmirail, and Großbeeren',
   monthLabel: 'August 1813 – February 1814',
   events: [kulm1813, montmirail1814, grossbeeren1813],
-  lines: [montmirail1814Place, grossbeeren1813Place],
+  lines: [kulm1813Place, montmirail1814Place, grossbeeren1813Place],
   figures: [vandamme, sacken],
-  links: [...montmirail1814Links, ...grossbeeren1813Links],
+  links: [...kulm1813Links, ...montmirail1814Links, ...grossbeeren1813Links],
 };
 
 const round30: EraEpisode = {
