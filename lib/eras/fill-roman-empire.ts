@@ -1626,6 +1626,61 @@ const gratianLyon383Place: EraLine = {
   sources: gratianLyon383.sources,
 };
 
+export const aquileia238: EraEvent = {
+  id: 'aquileia_238',
+  date: '0238',
+  precision: 'year',
+  title: 'Aquileia holds out against Maximinus',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Roman Empire', 'Aquileia'],
+  figures: [],
+  note: 'Wikipedia dates the siege to 238 and frames it as the event that resulted in the assassination of Maximinus Thrax: the Pannonian legions attacked the walls but were unsuccessful, envoys were sent to negotiate a surrender, and Crispinus persuaded the town to refuse. The 1911 account prints the same year and the same shape — the town took the side of the senate against the emperor Maximinus, the fortifications were hastily restored, and they proved of sufficient strength to resist for several months until Maximinus himself was assassinated. Herodian’s daily assaults are quoted by the Wikipedia article. Neither account prints a month.',
+  mapNote: 'Aquileia in the north-east of Italy, the town whose hastily repaired walls held Maximinus Thrax’s siege in 238; the point marks the settlement that still stands on the site.',
+  levels: {
+    primary: {
+      cause: 'In 238 the town of Aquileia took the side of the Roman senate against the emperor Maximinus Thrax.',
+      what: 'Maximinus besieged the town with his Pannonian legions, but the repaired walls held and the assaults failed.',
+      consequence: 'The siege dragged on until Maximinus was assassinated, and the town had outlasted the emperor who came against it.',
+    },
+    secondary: {
+      cause: 'Maximinus marched on Rome after the revolts of the Gordians, and reached Aquileia expecting an easy victory, for the town’s walls had long been in disrepair; under the senators Crispinus and Menophilus they were hastily repaired and the city rallied to defend itself.',
+      what: 'The Pannonian legions attacked the walls but were unsuccessful, and the emperor sent envoys to negotiate a surrender, which Crispinus persuaded the town to refuse. Herodian prints daily assaults with the whole army encircling the city, while the Aquileians fought back from the parapets and towers together with their women and children.',
+      consequence: 'The 1911 account counts the resistance in months: the restored fortifications proved of sufficient strength to hold until Maximinus himself was assassinated. The siege that should have opened the road to Rome instead consumed the emperor’s army and ended with his death.',
+    },
+    university: {
+      cause: 'In 238 the empire broke into open rivalry: the revolts of Gordian I and Gordian II, the ascension of Balbinus and Pupienus in Rome, and the march of Maximinus Thrax on the capital to crush the new government. Aquileia, a rich town of north-eastern Italy, had walls that had long fallen into disrepair; when the town took the side of the senate against its emperor, the fortifications were hastily restored under the leadership of the senators Rutilius Pudens Crispinus and Tullius Menophilus, and the city rallied to defend itself.',
+      what: 'Maximinus came against the town expecting an easy victory, but the Pannonian legions failed to carry the walls. The emperor sent envoys to negotiate a surrender, and Crispinus persuaded the Aquileians to refuse. Herodian, quoted by the Wikipedia article, prints assaults launched virtually every day with the whole army encircling the city as if in a net, and the Aquileians fighting back determinedly from the parapets and towers, their houses and temples closed, fighting in a body together with their women and children. The 1911 account measures the same defence differently, counting months of resistance against a restored wall.',
+      consequence: 'The siege ended not with the town but with the emperor: Maximinus was assassinated, and the 1911 account prints the restored walls as having held until that death. The Wikipedia article frames the whole episode as the siege that resulted in the assassination of Maximinus Thrax, and the Herodian quotations it prints preserve the defence in the town’s own terms: daily assaults, a net drawn around the city, and Aquileians fighting in a body from the walls.',
+    },
+  },
+  story: {
+    cause: 'A town chose the senate side. The emperor came with his armies.',
+    what: 'Old walls were rebuilt fast. The assaults failed day after day.',
+    consequence: 'The emperor was assassinated. The town had held out long enough.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Aquileia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aquileia', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const aquileia238Place: EraLine = {
+  id: 'aquileia_238_place',
+  name: 'Aquileia',
+  from: '0238',
+  to: '0238',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Empire',
+  summary: 'In 238 the repaired walls of Aquileia held Maximinus Thrax’s siege until the emperor was assassinated.',
+  waypoints: [{ name: 'Aquileia', lat: 45.7696144, lng: 13.3697982 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Aquileia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aquileia', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   bedriacum69,
   betar135,
@@ -1652,6 +1707,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   nicaeaCouncil325,
   edictThessalonica380,
   gratianLyon383,
+  aquileia238,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -1692,6 +1748,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   nicaeaCouncil325Place,
   edictThessalonica380Place,
   gratianLyon383Place,
+  aquileia238Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
@@ -1715,5 +1772,6 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'nicaea_council_325_place', eventId: 'nicaea_council_325', at: 0 },
   { lineId: 'edict_thessalonica_380_place', eventId: 'edict_thessalonica_380', at: 0 },
   { lineId: 'gratian_lyon_383_place', eventId: 'gratian_lyon_383', at: 0 },
+  { lineId: 'aquileia_238_place', eventId: 'aquileia_238', at: 0 },
   ...pollentia402Links,
 ];
