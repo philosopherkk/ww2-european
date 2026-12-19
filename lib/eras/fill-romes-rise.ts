@@ -552,6 +552,101 @@ const carthagoNovaBaecula208: EraLine = {
   sources: carthagoNova209.sources,
 };
 
+export const baecula208: EraEvent = {
+  id: 'baecula_208',
+  date: '-208',
+  precision: 'year',
+  title: 'Scipio defeats Hasdrubal at Baecula',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: ['scipio_africanus'],
+  note: 'Encyclopaedia Britannica and Wikipedia both date the battle to 208 BC and place it at Baecula on the upper Baetis, the modern Guadalquivir. The site is disputed inside the evidence: the battle article prints coordinates near Santo Tomé, while the Britannica biography brackets Baecula with Bailén, some sixty kilometres to the west, so the campaign line keeps the printed figures and the disagreement is left standing. Hasdrubal’s retreat over the western Pyrenees into Gaul and on to Italy is recorded without a named town between them, so no second pin is added and the battle stays anchored to the march that ends there.',
+  mapNote: 'Baecula on the upper Baetis, the Carthaginian winter base in southern Spain that Scipio attacked in 208 BC, shown as the far end of the march from Carthago Nova.',
+  levels: {
+    primary: {
+      cause: 'Hasdrubal Barca held the Carthaginian heartland of southern Spain and had wintered his army at Baecula on the upper Baetis. Scipio marched south to crush him before he could reinforce Hannibal.',
+      what: 'Hasdrubal drew up on a steep plateau guarded by ravines and the river. Scipio attacked in front of him, carried the position, and broke the Carthaginian line.',
+      consequence: 'Heavy Carthaginian losses fell on the field, and Hasdrubal slipped away with the wreck of his army. He took the war over the Pyrenees and into Italy.',
+    },
+    secondary: {
+      cause: 'After Rome lost Carthago Nova in 209 BC, Scipio Africanus pushed south through Iberia to remove the Carthaginian base. Hasdrubal Barca, who had wintered his army at Baecula on the upper Baetis, faced the Roman approach. Reinforcing Hannibal in Italy was the prize, and Scipio meant to destroy Hasdrubal’s army before it could leave Spain.',
+      what: 'Hasdrubal chose a strong defensive position on a high, steep plateau south of Baecula, protected by ravines on the flanks and the river to the front and rear. Scipio attacked anyway. The Carthaginian line was broken, and many of Hasdrubal’s soldiers were killed or captured as the route north opened.',
+      consequence: 'Hasdrubal escaped with the remains of his army, mainly Celtiberian mercenaries and Gallic warriors, and led them over the western passes of the Pyrenees into Gaul and on to Italy, trying to join his brother Hannibal. Rome held the initiative in southern Spain.',
+    },
+    university: {
+      cause: 'The Battle of Baecula falls in the Roman campaign of 208 BC, after the fall of Carthago Nova and before Hasdrubal’s march into Italy. Encyclopaedia Britannica styles it a defeat of Hasdrubal Barca at Baecula, bracketed with Bailén in Baetica, while the battle account places it on the upper Baetis, the modern Guadalquivir, near Santo Tomé. The two identifications are some sixty kilometres apart, and the card leaves the disagreement standing. Scipio, holding the initiative after Carthago Nova, forced a battle with the Carthaginian field army before it could reinforce Hannibal.',
+      what: 'Hasdrubal drew his army up on a high, steep plateau south of Baecula, a position protected by ravines on the flanks and by the river to the front and rear, and expected the attack. Scipio assaulted the position regardless. The fighting broke the Carthaginian line, and the ancient accounts counted heavy losses, with Livy and Polybius giving different figures for the killed and captured. Hasdrubal himself escaped with the remnants, described as mainly Celtiberian mercenaries and Gallic warriors.',
+      consequence: 'The battle cost Carthage southern Spain and a field army. Hasdrubal carried the wreck of his force over the western Pyrenees passes into Gaul and subsequently into Italy, attempting to join his brother Hannibal, and was stopped and destroyed at the Metaurus the following year. For Rome, Baecula secured the Iberian base and kept the initiative, and the campaign that followed moved the war out of Spain and toward the heart of the Hannibalic effort.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Baecula', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Scipio_Africanus', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Scipio-Africanus', publisher: 'Encyclopaedia Britannica' },
+  ],
+  story: {
+    cause: 'Hasdrubal held southern Spain with a strong army. Scipio marched to crush him.',
+    what: 'Scipio stormed the steep plateau. The Carthaginian line broke and was cut apart.',
+    consequence: 'Hasdrubal fled north with the wreck. Rome held the road to Italy.',
+  },
+};
+
+export const carthagePeace201: EraEvent = {
+  id: 'carthage_peace_201',
+  date: '-201',
+  precision: 'year',
+  title: 'Rome dictates the peace that ends the Second Punic War',
+  kind: 'treaty',
+  fronts: ['africa'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: [],
+  note: 'Encyclopaedia Britannica and Wikipedia both date the peace to 201 BC, the year the Second Punic War ended, and both give the same shape of terms: Carthage ceded Spain, surrendered its fleet, paid a large indemnity and gave up an independent foreign policy. Wikipedia prints the indemnity as 10,000 silver talents over 50 years and the fleet limit as ten warships; Britannica states the cession of Spain and the surrender of the navy without those exact figures. The card states the shared terms and leaves the precise numbers to the longer accounts.',
+  mapNote: 'Carthage, the African capital that accepted the terms Rome dictated in 201 BC, ending the Second Punic War and stripping Carthage of its overseas territories and its independent foreign policy.',
+  levels: {
+    primary: {
+      cause: 'The Second Punic War ended with Rome victorious and Carthage spent. Scipio Africanus had invaded Africa and won at Zama, and Carthage had to accept the terms Rome offered.',
+      what: 'The peace stripped Carthage of its overseas territories and some of its African ones. It surrendered its fleet, paid an indemnity, and gave up its independent foreign policy.',
+      consequence: 'Carthage survived but was crippled, unable to act as an independent power. Rome was left master of the western Mediterranean.',
+    },
+    secondary: {
+      cause: 'After Scipio Africanus invaded Carthaginian territory in Africa and defeated the forces there, Carthage sued for peace. The war that had begun with Hannibal in Spain now reached the African capital, and the Carthaginians sent envoys to accept the terms Rome dictated.',
+      what: 'The peace treaty stripped Carthage of all of its overseas territories and some of its African ones. An indemnity of 10,000 silver talents was to be paid over 50 years. Carthage was forbidden to possess war elephants, and its fleet was restricted to ten warships.',
+      consequence: 'Carthage lost its empire, its navy and the right to wage war abroad without Roman leave. It remained a city, but no longer a power that could challenge Rome in the Mediterranean.',
+    },
+    university: {
+      cause: 'The peace of 201 BC closed a war that had begun in 218 BC with Hannibal’s advance from Spain. Encyclopaedia Britannica dates the conflict 218 to 201 and records that the Carthaginians accepted Scipio’s terms; Wikipedia frames it as a war between Rome and Carthage from 218 to 201 and lists the settlement among its consequences. Both place the decision with Scipio Africanus, who had carried the war to Africa after Zama, and both present the result as a dictated peace rather than a negotiated settlement between equals.',
+      what: 'The terms are consistent across the two accounts. Carthage kept its African heartland but lost all overseas territory, including Spain, and surrendered its fleet. It undertook to pay a large indemnity, which Wikipedia quantifies as 10,000 silver talents across 50 years, and it was forbidden war elephants. Its navy was cut to ten warships, enough only for policing, and it forfeited the right to conduct foreign policy independently, which placed its external affairs under Roman influence.',
+      consequence: 'The settlement ended the Second Punic War and fixed the balance of power in the western Mediterranean for over a generation. Carthage, though it soon recovered economically, could no longer build an independent empire or army, and its inability to defend itself after the peace contributed to the Roman demand for its destruction in 146 BC. For Rome, the peace secured Iberia, the fleet and a client status that shaped the following century.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Second_Punic_War', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Second-Punic-War', publisher: 'Encyclopaedia Britannica' },
+  ],
+  story: {
+    cause: 'Carthage had lost the war. Scipio had beaten it in Africa.',
+    what: 'Rome dictated harsh terms. Carthage gave up Spain, its fleet, and its independence.',
+    consequence: 'Carthage survived but could no longer challenge Rome. The sea passed to Rome.',
+  },
+};
+
+const carthagePeace201Place: EraLine = {
+  id: 'carthage_peace_201_place',
+  name: 'Carthage',
+  from: '-201',
+  to: '-201',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Carthage',
+  summary: 'Carthage accepted the terms Rome dictated in 201 BC, ending the Second Punic War: it ceded Spain, surrendered its fleet, paid an indemnity and gave up its independent foreign policy.',
+  waypoints: [{ name: 'Carthage', lat: 36.8548083, lng: 10.3309924 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Second_Punic_War', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Second-Punic-War', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
 export const syracuse212: EraEvent = {
   id: 'syracuse_212',
   date: '-212',
@@ -2127,11 +2222,11 @@ const catiline63Place: EraLine = {
   ],
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105, carthago146, caesar44, catiline63];
+export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105, carthago146, caesar44, catiline63, baecula208, carthagePeace201];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place];
+export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -2169,4 +2264,6 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'carthago_146_place', eventId: 'carthago_146', at: 0 },
   { lineId: 'caesar_44_place', eventId: 'caesar_44', at: 0 },
   { lineId: 'catiline_63_place', eventId: 'catiline_63', at: 0 },
+  { lineId: 'carthage_peace_201_place', eventId: 'carthage_peace_201', at: 0 },
+  { lineId: 'carthago_nova_baecula208', eventId: 'baecula_208', at: 1 },
 ];
