@@ -1383,6 +1383,61 @@ const hephaestion324Place: EraLine = {
   ],
 };
 
+export const pyrrhusArgos272: EraEvent = {
+  id: 'pyrrhus_argos_272',
+  date: '-272',
+  precision: 'year',
+  title: 'Pyrrhus is killed at Argos',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Epirus', 'Macedon'],
+  figures: [],
+  note: 'Wikipedia prints that Pyrrhus seized the Macedonian throne from Antigonus II Gonatas in 274 BC, invaded the Peloponnese in 272 BC, and was killed during a street battle at Argos, an Argive soldier’s old mother throwing a tile from a rooftop that knocked him from his horse; the 1911 Britannica prints his life as c. 318–272 B.C., and that at the invitation of a political faction he went to Argos, where, during a fight by night in the streets, he was struck on the head by a huge tile, fell from his horse, and was put to death by one of the soldiers of Antigonus. The year 272 is the year both records give for his death.',
+  mapNote: 'Argos: the city where Pyrrhus was killed in street fighting in 272 BC, struck down by a tile thrown from a rooftop and finished by a soldier of Antigonus; the point marks the modern Greek city of the same name.',
+  levels: {
+    primary: {
+      cause: 'Pyrrhus had crossed into the Peloponnese and attacked Sparta, but the attack failed, and the city of Argos was split by factions.',
+      what: 'In the street fighting at Argos in 272 BC, Pyrrhus was struck by a tile thrown from a roof, unhorsed, and killed.',
+      consequence: 'The king who had beaten Rome lay dead in a Greek street, and Epirus passed back toward the hands of Antigonus.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that Pyrrhus seized the Macedonian throne from Antigonus II Gonatas in 274 BC and invaded the Peloponnese in 272 BC, and that the Epirote assault on Sparta was thwarted; the Britannica prints that in 273 he was invited into Peloponnesus by Cleonymus to settle the dispute about the royal succession at Sparta by force of arms.',
+      what: 'In Argos, the Britannica prints, at the invitation of a political faction, he went to the city and, during a fight by night in the streets, was struck on the head by a huge tile; Wikipedia prints that an Argive soldier’s old mother, watching from a rooftop, threw a tile that knocked him from his horse and broke part of his spine.',
+      consequence: 'The Britannica closes the notice with his fall from his horse and his death by the hand of one of the soldiers of Antigonus; Wikipedia leaves open whether he lived after the battle and prints that he was killed during a street battle at Argos.',
+    },
+    university: {
+      cause: 'The 1911 Britannica prints the frame of the life: Pyrrhus, c. 318–272 B.C., king of Epirus, son of Aeacides, and a member of the royal family of the Molossians; and it prints that in 273 Cleonymus invited him into Peloponnesus, to settle by force of arms a dispute about the royal succession at Sparta, the assault being repulsed with great loss.',
+      what: 'On the manner of the end the records part company. The Britannica tells of a faction’s invitation carrying the king to Argos, of a night quarrel in its streets, of a huge tile falling on his head, of his fall from the horse, and of the finishing blow dealt by one of Antigonus’s soldiers. Wikipedia keeps the Argive rooftop, the old mother of a fighting man, the tile, the shattered spine, and the paralysis, and prints no moment of dying, its lead saying only that the street fighting at Argos cost the king his life.',
+      consequence: 'The Britannica draws the wider result: after his death Macedonia had, for a time at least, nothing to fear, and the liberty of Greece was quite at the mercy of that power. Wikipedia records the venture that closed it: the Epirote assault on Sparta thwarted, and the king killed during a street battle at Argos.',
+    },
+  },
+  story: {
+    cause: 'Pyrrhus attacked Sparta and failed. The city of Argos split into factions.',
+    what: 'In the streets of Argos a tile fell from a roof. Pyrrhus was unhorsed and killed.',
+    consequence: 'The king who beat Rome was dead. Epirus lost its conqueror.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Pyrrhus_of_Epirus', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Pyrrhus',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const pyrrhusArgos272Place: EraLine = {
+  id: 'pyrrhus_argos_272_place',
+  name: 'Argos',
+  from: '-272',
+  to: '-272',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Epirus',
+  summary: 'In 272 BC Pyrrhus was killed in street fighting at Argos, struck by a tile thrown from a rooftop.',
+  waypoints: [{ name: 'Argos', lat: 37.6349668, lng: 22.7285084 }],
+  sources: pyrrhusArgos272.sources,
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   caudine321,
   sellasia222,
@@ -1402,6 +1457,7 @@ export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   heraclea280,
   asculum279,
   beneventum275,
+  pyrrhusArgos272,
   ecbatana330,
   halicarnassus334,
   hephaestion324,
@@ -1414,6 +1470,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   athens307Place,
   asculum279Place,
   beneventum275Place,
+  pyrrhusArgos272Place,
   granicus334March,
   issus333Place,
   tyre332Place,
@@ -1438,6 +1495,7 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'sellasia_222_place', eventId: 'sellasia_222', at: 1 },
   { lineId: 'athens_307_place', eventId: 'athens_307', at: 0 },
   { lineId: 'beneventum_275_place', eventId: 'beneventum_275', at: 0 },
+  { lineId: 'pyrrhus_argos_272_place', eventId: 'pyrrhus_argos_272', at: 0 },
   { lineId: 'asculum_279_place', eventId: 'asculum_279', at: 0 },
   { lineId: 'granicus_334_march', eventId: 'granicus_334', at: 0 },
   { lineId: 'granicus_334_march', eventId: 'granicus_334', at: 1 },
