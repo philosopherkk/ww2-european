@@ -1761,11 +1761,212 @@ export const pharnaces: EraFigure = {
   sources: zela47.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105];
+/**
+ * Capua's fall (-211), pinned at the Campanian city: the defection after
+ * Cannae and the siege that ended it. The coordinate reuses the cached
+ * Nominatim administrative row for Capua, Caserta.
+ */
+export const capua211: EraEvent = {
+  id: 'capua_211',
+  date: '-211',
+  precision: 'year',
+  title: 'Capua falls to Rome after defecting to Hannibal',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Capua', 'Rome'],
+  figures: ['hannibal'],
+  note: 'The siege article dates the defection after Cannae in 216 BC and the fall to Rome in 211 BC, and the 1911 Britannica agrees on the fall and on the punishment that followed; the year used here is the fall, the point both records print.',
+  mapNote: 'Capua in Campania is the city that went over to Hannibal and fell to Rome in 211 BC; a single point is marked at the modern town of Capua.',
+  levels: {
+    primary: {
+      cause: 'Capua had grown rich on Italian roads and waters, and after Cannae it looked for a new master.',
+      what: 'The city went over to Hannibal, held out through a long siege, and fell to Rome in 211 BC.',
+      consequence: 'Rome abolished its magistrates and civic rights, and made its territory state land.',
+    },
+    secondary: {
+      cause: 'The defection of Capua to Hannibal after Cannae was perhaps the most significant of his gains in Italy, and the Romans treated its recapture as a priority from the first.',
+      what: 'Hannibal made Capua his winter quarters in 215 BC after the city demanded that one of the consuls always be chosen from it; the Romans besieged the city in 211, Hannibal broke the siege lines in several assaults, and when a relief force failed its feint toward Rome, Capua fell unrelieved.',
+      consequence: 'Rome severely punished the city: its magistrates and communal organization were abolished, the citizens who were not killed lost their civic rights, and its whole territory became Roman state land.',
+    },
+    university: {
+      cause: 'Capua carries the weight of a whole argument about alliance: the largest city of Campania after Rome stood outside the alliance it had once led, and the siege that followed is described by Polybius, Livy, and Appian, with the sources agreeing on the year of the fall while dividing over the assaults and the relief.',
+      what: 'The siege article prints the sequence: Hannibal had made Capua his winter quarter in 215 BC and campaigned from there against Nola and Casilinum; the Romans besieged the city in 211; Hannibal assaulted the siege lines; a relief force marched from Capua toward Rome and its feint failed; and Capua unrelieved fell to the Romans shortly afterwards. The 1911 Britannica compresses the same arc into the demand for a consul, the transfer of allegiance, the long siege, and the punishment.',
+      consequence: 'The punishment made an example: magistrates and communal organization abolished, civic rights lost, territory declared ager publicus. Capua never regained its place among the allies, and the city that had drawn so many peoples to her side by her defection became the standing warning of the war about what happened to allies who changed sides.',
+    },
+  },
+  story: {
+    cause: 'A rich city changed sides. Rome came for it.',
+    what: 'Hannibal shielded the city. Rome sent its armies.',
+    consequence: 'Capua fell and was punished. Its rights were gone.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Capua_(211_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Capua_(ancient_city)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Tarentum's defection (-212), pinned at the great harbour: the city that went
+ * over to Hannibal. The coordinate reuses the cached Nominatim row for
+ * Taranto, the modern city the war article names beside the ancient site.
+ */
+export const tarentum212: EraEvent = {
+  id: 'tarentum_212',
+  date: '-212',
+  precision: 'year',
+  title: 'Tarentum goes over to Hannibal',
+  kind: 'rising',
+  fronts: ['italy'],
+  countries: ['Carthage', 'Rome'],
+  figures: ['hannibal'],
+  note: 'The 1911 Britannica dates the going over to 212 and the retaking by Fabius to 209, with thirty thousand citizens sold as slaves; the Wikipedia war article names Tarentum with Capua among the southern cities that allied with Hannibal or were betrayed to him. The year used here is the defection of 212.',
+  mapNote: 'Tarentum on the Apulian heel is the major port that went over to Hannibal in 212; the point sits at modern Taranto, the city the war article names beside the ancient site.',
+  levels: {
+    primary: {
+      cause: 'Tarentum was the great port of Magna Graecia, and after Cannae Rome lost its hold on the southern cities.',
+      what: 'The city went over to Hannibal in 212 BC and stayed with him through the war.',
+      consequence: 'It suffered severely when Rome retook it in 209, and its citizens were sold into slavery.',
+    },
+    secondary: {
+      cause: 'Tarentum had kept nominal liberty as an ally of Rome after Pyrrhus, and its harbour and walls made it the prize of the southern war; the war article counts it with Capua among the cities that allied with Hannibal or fell when pro-Carthaginian factions betrayed their defences.',
+      what: 'In 212 the city went over to Hannibal, and it held for years; the 1911 Britannica says it suffered severely when it was retaken and plundered by Fabius in 209, who sold thirty thousand citizens as slaves, after which the city fell into decay until a colony revived it in 123 BC.',
+      consequence: 'The loss cost Rome its second city of the south and gave Hannibal a fortified harbour; the recapture cost Tarentum its freedom and a great part of its free population, and the war article notes the Roman army took the city by treachery.',
+    },
+    university: {
+      cause: 'Tarentum is the longest case in the Italian war of a city that changed masters: Spartan foundation, Pyrrhic war, Roman alliance, Hannibalic defection, Fabian recapture, colonial revival. Each layer is printed by one of the two records, and together they explain why the southern wars lasted as long as they did in Italy and why their end was so dearly bought.',
+      what: 'The 1911 Britannica gives the arc: war with Rome from the mob’s attack on the Roman fleet in the harbour, the summons of Pyrrhus, the surrender of the Epirote garrison in 272, nominal liberty as Rome’s ally, the going over to Hannibal in 212, the retaking and plunder by Fabius in 209 with thirty thousand citizens sold as slaves, and the colony of Neptunia in 123 BC. The Wikipedia war article places Tarentum with Capua among the southern cities that joined Hannibal, and records the Roman capture by treachery in 209.',
+      consequence: 'The fate of Tarentum set the pattern for the southern war: cities that changed sides were retaken at cost, and the cost was taught. After 209 the harbour city declined from its Greek height, though Augustan age writers still found it a favourite place of resort, and the Roman colony of Neptunia gave the old Spartan name a new life.',
+    },
+  },
+  story: {
+    cause: 'The great harbour changed sides. Hannibal gained it.',
+    what: 'Tarentum joined Hannibal in the war. Rome came back.',
+    consequence: 'The city was retaken. Its people were sold.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Second_Punic_War', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tarentum_(Italy)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Perusia's siege (-41), pinned at the Umbrian city: the veterans' war. The
+ * coordinate reuses the cached Nominatim administrative row for Perugia, the
+ * city the 1911 Britannica ties to the ancient site.
+ */
+export const perusia41: EraEvent = {
+  id: 'perusia_41',
+  date: '-41',
+  precision: 'year',
+  title: 'Octavian besieges Perusia',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Rome'],
+  figures: ['octavian'],
+  note: 'The siege article dates the siege to the winter of 41–40 BC and the surrender to starvation when relief stopped coming; the 1911 Britannica article on Perugia identifies the modern city with the ancient site by its terrace walls and the Augusta Perusia inscription, and prints no war dates.',
+  mapNote: 'Perusia in Umbria is the city that Octavian besieged in the winter of 41–40 BC; the point sits at modern Perugia, the city the 1911 Britannica ties to the ancient site.',
+  levels: {
+    primary: {
+      cause: 'Octavian promised land to his veterans, and the struggle over that land turned the army toward Rome.',
+      what: 'Octavian besieged Perusia through the winter of 41–40 BC until the city starved into surrender.',
+      consequence: 'The lives of the leaders were spared, and the alliance of Octavian and Antony was renewed.',
+    },
+    secondary: {
+      cause: 'After Philippi in 42 BC, land for the veterans was promised, and the struggle over that land brought Octavian into open conflict with Lucius Antonius and Fulvia, the brother and wife of Antony.',
+      what: 'The war article says that during the winter of 41–40 BC Octavian’s army laid siege to the city, finally causing it to surrender due to starvation when the besieged realized reinforcements from Italy or the East were not coming; the lives of Fulvia and Lucius Antonius were spared, and Antonius was sent to govern a Spanish province as a gesture to his brother.',
+      consequence: 'Fulvia was exiled to Sicyon and died there in 40 BC, and the renewed alliance of Octavian and Antony carried the two men toward the final war of the republic, with Perusia remembered as the price of the veterans’ land.',
+    },
+    university: {
+      cause: 'Perusia is the war where the republic’s armies fought for land rather than for foreign ground: Octavian’s own veterans besieged the Italian city that held out for Antony’s cause, and the siege became a test of what a general could demand after Philippi and what an army would follow its general for land so suddenly.',
+      what: 'The war article gives the mechanics: the siege of the winter of 41–40 BC, the starvation surrender when relief stopped coming, the spared lives of Fulvia and Lucius Antonius, and Fulvia’s exile to Sicyon where she died in 40 BC; the result is printed as a victory for Octavian and a renewed alliance with Antony. The 1911 Britannica’s Perugia article supplies the site: terrace walls of the Etruscan period, the Arco di Augusto bearing the inscription Augusta Perusia, and the later loggias of the modern city.',
+      consequence: 'The siege ended the Italian war of the veterans and bound Octavian closer to Antony before the breach with the East; Perusia paid dearly, and the city that had sheltered Lucius Antonius passed into the story of the second triumvirate as the warning of what land promises can cost an Italian city in a winter.',
+    },
+  },
+  story: {
+    cause: 'The veterans wanted their land. The city held out.',
+    what: 'Octavian laid siege to Perusia. Winter brought starvation.',
+    consequence: 'The city starved into surrender. Its leaders lived.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Perusine_War', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Perugia',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const capua211Place: EraLine = {
+  id: 'capua_211_place',
+  name: 'Capua',
+  from: '-211',
+  to: '-211',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rome',
+  summary:
+    'Capua went over to Hannibal after Cannae, endured a long siege, and fell to Rome in 211 BC, losing its magistrates and civic rights.',
+  waypoints: [{ name: 'Capua', lat: 41.1079984, lng: 14.2097176 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Capua_(211_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Capua_(ancient_city)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const tarentum212Place: EraLine = {
+  id: 'tarentum_212_place',
+  name: 'Taranto',
+  from: '-212',
+  to: '-212',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Carthage',
+  summary:
+    'Tarentum went over to Hannibal in 212 BC, and was retaken and plundered by Fabius in 209 after holding for years.',
+  waypoints: [{ name: 'Taranto', lat: 40.5488156, lng: 17.0805801 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Second_Punic_War', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tarentum_(Italy)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const perusia41Place: EraLine = {
+  id: 'perusia_41_place',
+  name: 'Perugia',
+  from: '-41',
+  to: '-41',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rome',
+  summary:
+    'Octavian besieged Perusia through the winter of 41–40 BC until starvation forced the city to surrender.',
+  waypoints: [{ name: 'Perugia', lat: 43.1070321, lng: 12.4029962 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Perusine_War', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Perugia',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
+export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -1797,4 +1998,7 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'demetrias_thermopylae191', eventId: 'thermopylae_191', at: 0 },
   { lineId: 'carthago_nova_baecula208', eventId: 'carthago_nova_209', at: 0 },
   { lineId: 'carthago_nova_baecula208', eventId: 'carthago_nova_209', at: 1 },
+  { lineId: 'capua_211_place', eventId: 'capua_211', at: 0 },
+  { lineId: 'tarentum_212_place', eventId: 'tarentum_212', at: 0 },
+  { lineId: 'perusia_41_place', eventId: 'perusia_41', at: 0 },
 ];
