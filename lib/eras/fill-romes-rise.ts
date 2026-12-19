@@ -2486,30 +2486,20 @@ export const vesuvius73: EraEvent = {
   },
 };
 
-const spartacusRevolt73Place: EraLine = {
-  id: 'spartacus_revolt_73_place',
-  name: 'Capua',
+const spartacusCapuaVesuviusMarch: EraLine = {
+  id: 'spartacus_capua_vesuvius_march',
+  name: 'Capua to Vesuvius',
   from: '-73',
   to: '-73',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Rebels',
-  summary: 'In 73 BC Spartacus and about seventy fellow-gladiators broke out of the training school at Capua, lighting the Third Servile War.',
-  waypoints: [{ name: 'Capua', lat: 41.1079984, lng: 14.2097176 }],
+  summary: 'In 73 BC Spartacus and a band of fellow-gladiators broke out of the training school at Capua and took refuge on Mount Vesuvius.',
+  waypoints: [
+    { name: 'Capua', lat: 41.1079984, lng: 14.2097176 },
+    { name: 'Mount Vesuvius', lat: 40.8213963, lng: 14.4261967 },
+  ],
   sources: spartacusRevolt73.sources,
-};
-
-const vesuvius73Place: EraLine = {
-  id: 'vesuvius_73_place',
-  name: 'Mount Vesuvius',
-  from: '-73',
-  to: '-73',
-  domain: 'land',
-  routeKind: 'site',
-  mover: 'Rebels',
-  summary: 'In 73 BC a Roman force of 3000 men under Claudius Pulcher failed to starve out Spartacus’s rebels on Mount Vesuvius and was put to flight.',
-  waypoints: [{ name: 'Mount Vesuvius', lat: 40.8213963, lng: 14.4261967 }],
-  sources: vesuvius73.sources,
 };
 
 export const crixusGarganus72: EraEvent = {
@@ -2674,7 +2664,7 @@ export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, 
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, avaricum52Place, chaeronea86Place, ilerda49Place, spartacusRevolt73Place, vesuvius73Place, crixusGarganus72Place, mutina72Place, nola72Place];
+export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, avaricum52Place, chaeronea86Place, ilerda49Place, spartacusCapuaVesuviusMarch, crixusGarganus72Place, mutina72Place, nola72Place];
 
 
 export const ROMES_RISE_LINKS: EraLink[] = [
@@ -2719,8 +2709,9 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'avaricum_52_place', eventId: 'avaricum_52', at: 0 },
   { lineId: 'chaeronea_86_place', eventId: 'chaeronea_86', at: 0 },
   { lineId: 'ilerda_49_place', eventId: 'ilerda_49', at: 0 },
-  { lineId: 'spartacus_revolt_73_place', eventId: 'spartacus_revolt_73', at: 0 },
-  { lineId: 'vesuvius_73_place', eventId: 'vesuvius_73', at: 0 },
+  { lineId: 'spartacus_capua_vesuvius_march', eventId: 'spartacus_revolt_73', at: 0 },
+  { lineId: 'spartacus_capua_vesuvius_march', eventId: 'spartacus_revolt_73', at: 1 },
+  { lineId: 'spartacus_capua_vesuvius_march', eventId: 'vesuvius_73', at: 1 },
   { lineId: 'crixus_garganus_72_place', eventId: 'crixus_garganus_72', at: 0 },
   { lineId: 'mutina_72_place', eventId: 'mutina_72', at: 0 },
   { lineId: 'nola_72_place', eventId: 'nola_72', at: 0 },
