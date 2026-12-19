@@ -2525,6 +2525,45 @@ export const zimriLimMari: EraEvent = {
   ],
 };
 
+export const telepinuEdict: EraEvent = {
+  id: 'telipinu_edict',
+  date: '-1500',
+  precision: 'year',
+  title: 'Telepinu’s Edict fixes succession for the Hittite throne',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Hittites'],
+  figures: [],
+  note: 'The Wikipedia article and the archived Britannica both give the reign of Telepinu as c. 1525 to 1500 BC, and neither prints a year for the Edict attributed to him; the card uses c. 1500 BC, the closing year of the range both print. Britannica adds that Telipinus seized the throne during a dynastic power struggle, and that the stipulations of the edict were generally observed until the end of the New Kingdom, c. 1400 to 1190 BC.',
+  mapNote: 'Hattusa, the Hittite capital in Anatolia, is the seat of the throne whose succession the Edict fixed. Neither publisher prints the place of issue; the point marks the capital of the Old Kingdom, the same ground the earlier Hittite cards pin.',
+  levels: {
+    primary: {
+      cause: 'Royal murders had torn the Hittite kingdom for decades, and the empire had shrunk to its heartland.',
+      what: 'Telepinu, the last king of the Old Kingdom, drew up an Edict that dictated the laws of succession for the Hittite throne.',
+      consequence: 'The Edict set the throne by rank: a son of the first rank first, then a son of the second rank.',
+    },
+    secondary: {
+      cause: 'At the start of his reign the empire had contracted to its core, losing the conquests of Hattusili I and Mursili I, and the previous decades had been filled with royal murders.',
+      what: 'The Wikipedia article prints the Edict’s rule in translation: let a prince, a son of the first rank only, be installed as king; if no first-rank prince exists, let a son of the second rank become king; if there is no male issue, let an antiyant-husband taken for a first-rank daughter become king. The archived Britannica prints the frame: Telipinus seized the throne during a dynastic power struggle, and during his reign he attempted to end lawlessness and to regulate the royal succession.',
+      consequence: 'Britannica adds that the Edict designated the pankus, a general assembly, as high court in cases of constitutional crimes, and that in the case of murder even the king was subject to its jurisdiction. The initiative seems to have been successful: the stipulations of the edict were generally observed until the end of the New Kingdom, c. 1400 to 1190 BC.',
+    },
+    university: {
+      cause: 'The Old Kingdom’s reach had been won under Hattusili I and Mursili I — Arzawa in the west, Mitanni in the east, the Kaskian lands in the north, Kizzuwatna in the south — and by Telepinu’s reign all of it was lost, the empire contracted to its core territories. The royal house itself was the danger: Wikipedia prints that Telepinu ruled as husband of the daughter of Huzziya I, the preceding king, a member of the house whose murders the Edict then regulated, while Britannica prints that he seized the throne during a dynastic power struggle.',
+      what: 'The Edict of Telepinu is the surviving answer, and Britannica calls its stipulations one of the best sources available for a study of the Hittite Old Kingdom. Wikipedia prints the succession rule: a prince of the first rank only is to be installed as king; failing a first-rank prince, a son of the second rank becomes king; failing male issue, an antiyant-husband taken for a first-rank daughter becomes king. Britannica prints the court the Edict raised: the pankus, a general assembly, as high court in cases of constitutional crimes, with the king himself subject to its jurisdiction in murder.',
+      consequence: 'Neither publisher prints a year for the Edict; both print the reign, c. 1525 to 1500 BC, and the card dates the law to c. 1500 BC, the closing year of that shared range. What Britannica adds is the afterlife: the stipulations of the edict were generally observed until the end of the New Kingdom, c. 1400 to 1190 BC, after which historical records fail until the beginning of the 14th century BC. The law outlived the kingdom that fixed it, though the season of the decree itself stays a round year at the reign’s end.',
+    },
+  },
+  story: {
+    cause: 'Kings had been killed to seize the throne. The realm barely held its core.',
+    what: 'Telepinu wrote a law deciding who inherits the crown.',
+    consequence: 'The order bound the royal house for centuries.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Telipinu', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Telipinus-Hittite-king', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -2563,6 +2602,7 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   kamoseHyksos,
   burnaBuriashEgypt,
   zimriLimMari,
+  telepinuEdict,
 ];
 
 export const anitta: EraFigure = {
@@ -2730,6 +2770,22 @@ const zimriLimMariPlace: EraLine = {
   ],
 };
 
+const telepinuEdictPlace: EraLine = {
+  id: 'telipinu_edict_place',
+  name: 'Hattusa',
+  from: '-1500',
+  to: '-1500',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Hittites',
+  summary: 'Telepinu, last king of the Hittite Old Kingdom, drew up the Edict fixing succession for the throne around 1500 BC; the point marks Hattusa, the capital.',
+  waypoints: [{ name: 'Hattusa', lat: 40.0215368, lng: 34.6092255 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Telipinu', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Telipinus-Hittite-king', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   kaneshKarumPlace,
   anittaHattusaPlace,
@@ -2764,6 +2820,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   kamoseHyksosMarch,
   burnaBuriashEgyptPlace,
   zimriLimMariPlace,
+  telepinuEdictPlace,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -2805,4 +2862,5 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'kamose_hyksos_march', eventId: 'kamose_hyksos', at: 1 },
   { lineId: 'burna_buriash_egypt_place', eventId: 'burna_buriash_egypt', at: 0 },
   { lineId: 'zimri_lim_mari_place', eventId: 'zimri_lim_mari', at: 0 },
+  { lineId: 'telipinu_edict_place', eventId: 'telipinu_edict', at: 0 },
 ];
