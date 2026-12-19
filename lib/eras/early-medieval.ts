@@ -574,16 +574,32 @@ const riade933Place: EraLine = {
   ],
 };
 
+const hingstonDown838Place: EraLine = {
+  id: 'battle_of_hingston_down_838_place',
+  name: 'Hingston Down',
+  from: '0838',
+  to: '0838',
+  domain: 'land',
+  mover: 'Wessex',
+  summary: 'In 838 Ecgberht of Wessex met the combined Cornish and Viking force on Hingston Down in Cornwall and won the battle.',
+  waypoints: [{ name: 'Hingston Down', lat: 50.5242847, lng: -4.2428741 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Hingston_Down', publisher: 'Wikipedia' },
+    { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+  ],
+};
+
 const roundFour: EraEpisode = {
   id: 'tertry-hingston-riade',
   title: 'Tertry, Hingston Down, and Riade',
   monthLabel: '687 – 933',
   events: [battleOfTertry, battleOfHingstonDown, battleOfRiade],
-  lines: [tertry687, riade933Place],
+  lines: [tertry687, riade933Place, hingstonDown838Place],
   figures: [pepinIi, ecgberht, henryTheFowler],
   links: [
     { lineId: 'tertry_687', eventId: 'battle_of_tertry_687', at: 0 },
     { lineId: 'riade_933_place', eventId: 'battle_of_riade_933', at: 0 },
+    { lineId: 'battle_of_hingston_down_838_place', eventId: 'battle_of_hingston_down_838', at: 0 },
   ],
 };
 
