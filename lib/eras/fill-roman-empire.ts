@@ -1962,6 +1962,62 @@ const councilOfArles314Place: EraLine = {
   ],
 };
 
+export const lateranSynod313: EraEvent = {
+  id: 'lateran_synod_313',
+  date: '0313',
+  precision: 'year',
+  title: 'The Lateran synod at Rome rules on the Donatist case',
+  kind: 'diplomacy',
+  fronts: ['italy'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: 'Both records print the year 313 and no day. The Wikipedia account of the council of Arles places a synod in Rome in 313 at the Lateran under Pope Miltiades, records that Donatism was condemned and Donatus Magnus excommunicated, and says the Donatists appealed to Constantine the Great against the decision of that synod, an appeal that turned out unfavorably for them and left them enemies of the Roman authorities. The 1911 Britannica article on Melchiades prints that the holding of the Lateran synod in Rome in 313 acquitted Caecilianus, bishop of Carthage, of the charges brought against him and condemned Donatus, and places the synod within the pontificate of Melchiades, from 2 July 310 to 11 January 314, the same pontificate in which the toleration edicts of Galerius and of Constantine and Licinius were published. The two accounts agree that the synod cleared Caecilianus and condemned the Donatist side.',
+  mapNote: 'The point marks Rome, the city where the synod of 313 met at the Lateran and judged the charges against Caecilianus.',
+  levels: {
+    primary: {
+      cause: 'A church dispute had been judged, and the losing side appealed to the emperor against the decision.',
+      what: 'In 313 a synod met at the Lateran in Rome. It acquitted Caecilianus of the charges against him and condemned Donatus.',
+      consequence: 'The decision went against the Donatists, who afterwards became enemies of the Roman authorities.',
+    },
+    secondary: {
+      cause: 'A dispute over church leadership had brought charges against Caecilianus, bishop of Carthage, and a synod was called at Rome to judge the case. The Donatists, the losing side, carried their appeal to Constantine the Great against the decision.',
+      what: 'The synod met in Rome in 313. The 1911 record prints that Caecilianus was acquitted of the charges brought against him and Donatus condemned; the Wikipedia account adds that the meeting took place at the Lateran under Pope Miltiades.',
+      consequence: 'The appeal turned out unfavorably to the Donatists, who afterwards became enemies of the Roman authorities. The same years saw the toleration edicts of Galerius and of Constantine and Licinius published, ending the official persecutions.',
+    },
+    university: {
+      cause: 'Charges had been brought against Caecilianus, bishop of Carthage, by the Donatists, and a synod was convened at Rome to judge the case. The Donatists did not accept the outcome and appealed to Constantine the Great, who had recently secured toleration for the church and had intervened in the Donatist controversy as early as 313, according to the 1911 Britannica account.',
+      what: 'The synod met in 313. The Wikipedia account of the council of Arles places it at the Lateran in Rome under Pope Miltiades and records that Donatism was condemned and Donatus Magnus excommunicated after the appeal against the synod’s decision had gone against the Donatists. The 1911 Britannica article on Melchiades prints that the holding of the Lateran synod in Rome in 313 acquitted Caecilianus, bishop of Carthage, of the charges brought against him and condemned Donatus, and places the synod within Melchiades’ pontificate, from 2 July 310 to 11 January 314.',
+      consequence: 'The decision confirmed Caecilianus and condemned the Donatist leaders, and the appeal that had brought the case to Rome turned out unfavorably for them; the Donatists afterwards became enemies of the Roman authorities. The matter was examined again the following year at Arles, in the first council called by Constantine, where Donatism was condemned and rules for church discipline were issued. The same pontificate of Melchiades, the 1911 article adds, saw the toleration edicts of Galerius and of Constantine and Licinius published.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Council_of_Arles', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Melchiades', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'A church case was judged. One side did not agree.',
+    what: 'Bishops met in Rome in 313. The accused man was found not guilty.',
+    consequence: 'The losers appealed to the emperor. They became his enemies.',
+  },
+};
+
+const lateranSynod313Place: EraLine = {
+  id: 'lateran_synod_313_place',
+  name: 'Rome',
+  from: '0313',
+  to: '0313',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Pope Miltiades',
+  summary:
+    'In 313 a synod met at the Lateran in Rome, acquitted Caecilianus of the charges against him, and condemned Donatus.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Council_of_Arles', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Melchiades', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   bedriacum69,
   betar135,
@@ -1994,6 +2050,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   edictOfMilan313,
   constantineDeath337,
   councilOfArles314,
+  lateranSynod313,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -2040,6 +2097,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   edictOfMilan313Place,
   constantineDeath337Place,
   councilOfArles314Place,
+  lateranSynod313Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
@@ -2069,5 +2127,6 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'edict_of_milan_313_place', eventId: 'edict_of_milan_313', at: 0 },
   { lineId: 'constantine_death_337_place', eventId: 'constantine_death_337', at: 0 },
   { lineId: 'council_of_arles_314_place', eventId: 'council_of_arles_314', at: 0 },
+  { lineId: 'lateran_synod_313_place', eventId: 'lateran_synod_313', at: 0 },
   ...pollentia402Links,
 ];
