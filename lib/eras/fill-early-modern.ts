@@ -3159,14 +3159,18 @@ export const whiteMountain1620: EraEvent = {
 
 export const whiteMountain1620Place: EraLine = {
   id: 'white_mountain_1620_place',
-  name: 'White Mountain',
+  name: 'White Mountain and Prague',
   from: '1620-11-08',
   to: '1620-11-08',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Imperial and Catholic League',
   summary:
     'On 8 November 1620 the imperial and Catholic League army under Count Tilly broke the rebel army holding the low plateau the Czechs call Bílá hora, west of Prague, inside about an hour.',
-  waypoints: [{ name: 'White Mountain', lat: 50.0782356, lng: 14.3192415 }],
+  waypoints: [
+    { name: 'White Mountain', lat: 50.0782356, lng: 14.3192415 },
+    { name: 'Prague', lat: 50.0874654, lng: 14.4212535 },
+  ],
   sources: [
       { url: 'https://en.wikipedia.org/wiki/Battle_of_the_White_Mountain', publisher: 'Wikipedia' },
       { url: 'https://en.wikipedia.org/wiki/Bohemian_Revolt', publisher: 'Wikipedia' },
@@ -3177,6 +3181,7 @@ export const whiteMountain1620Place: EraLine = {
 
 export const whiteMountain1620Links: EraLink[] = [
   { lineId: 'white_mountain_1620_place', eventId: 'battle_of_the_white_mountain_1620', at: 0 },
+  { lineId: 'white_mountain_1620_place', eventId: 'battle_of_the_white_mountain_1620', at: 1 },
 ];
 
 
@@ -3719,14 +3724,18 @@ export const marshalVilleroi: EraFigure = {
 
 export const ramillies1706Place: EraLine = {
   id: 'ramillies_1706_place',
-  name: 'Ramillies',
+  name: 'Ramillies and Taviers',
   from: '1706-05-23',
   to: '1706-05-23',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Britain',
   summary:
-    'On 23 May 1706 the Duke of Marlborough’s allied army defeated Marshal Villeroi at the village of Ramillies.',
-  waypoints: [{ name: 'Ramillies', lat: 50.6366892, lng: 4.9148994 }],
+    'On 23 May 1706 the Duke of Marlborough’s allied army defeated Marshal Villeroi at Ramillies, with fighting also at the village of Taviers.',
+  waypoints: [
+    { name: 'Ramillies', lat: 50.6366892, lng: 4.9148994 },
+    { name: 'Taviers', lat: 50.6170592, lng: 4.9318579 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Ramillies', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/war-of-the-spanish-succession/battle-of-ramillies/', publisher: 'British Battles' },
@@ -3735,6 +3744,7 @@ export const ramillies1706Place: EraLine = {
 
 export const ramillies1706Links: EraLink[] = [
   { lineId: 'ramillies_1706_place', eventId: 'ramillies_1706', at: 0 },
+  { lineId: 'ramillies_1706_place', eventId: 'ramillies_1706', at: 1 },
 ];
 
 export const malplaquet1709: EraEvent = {
@@ -6244,19 +6254,23 @@ export const fieldMarshalRutowsky: EraFigure = {
 
 export const kesselsdorf1745Place: EraLine = {
   id: 'kesselsdorf_1745_place',
-  name: 'Kesselsdorf',
+  name: 'Kesselsdorf and Dresden',
   from: '1745-12-15',
   to: '1745-12-15',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Prussia',
-  summary: 'On 15 December 1745 Leopold of Anhalt-Dessau defeated Field Marshal Rutowsky’s Saxon army at Kesselsdorf.',
-  waypoints: [{ name: 'Kesselsdorf', lat: 51.0326735, lng: 13.5881471 }],
+  summary: 'On 15 December 1745 Leopold of Anhalt-Dessau defeated Field Marshal Rutowsky’s Saxon army at Kesselsdorf, near Dresden.',
+  waypoints: [
+    { name: 'Kesselsdorf', lat: 51.0326735, lng: 13.5881471 },
+    { name: 'Dresden', lat: 51.0493286, lng: 13.7381437 },
+  ],
   sources: kesselsdorf1745.sources,
 };
 
 export const kesselsdorf1745Links: EraLink[] = [
   { lineId: 'kesselsdorf_1745_place', eventId: 'kesselsdorf_1745', at: 0 },
+  { lineId: 'kesselsdorf_1745_place', eventId: 'kesselsdorf_1745', at: 1 },
 ];
 
 export const basingHouse1645: EraEvent = {
@@ -6315,19 +6329,23 @@ export const marquessOfWinchester: EraFigure = {
 
 export const basingHouse1645Place: EraLine = {
   id: 'basing_house_1645_place',
-  name: 'Basing House',
+  name: 'Basing House and Basingstoke',
   from: '1645-10-14',
   to: '1645-10-14',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Parliament',
-  summary: 'On 14 October 1645 Oliver Cromwell’s men stormed Basing House, and parliament ordered the house slighted and demolished.',
-  waypoints: [{ name: 'Basing House', lat: 51.2697937, lng: -1.0522522 }],
+  summary: 'On 14 October 1645 Oliver Cromwell’s men stormed Basing House at Basingstoke, and parliament ordered the house slighted and demolished.',
+  waypoints: [
+    { name: 'Basing House', lat: 51.2697937, lng: -1.0522522 },
+    { name: 'Basingstoke', lat: 51.2628260, lng: -1.0861976 },
+  ],
   sources: basingHouse1645.sources,
 };
 
 export const basingHouse1645Links: EraLink[] = [
   { lineId: 'basing_house_1645_place', eventId: 'basing_house_1645', at: 0 },
+  { lineId: 'basing_house_1645_place', eventId: 'basing_house_1645', at: 1 },
 ];
 
 export const langport1645: EraEvent = {
@@ -8112,19 +8130,23 @@ export const lordInchiquin: EraFigure = {
 
 export const knocknanuss1647Place: EraLine = {
   id: 'knocknanuss_1647_place',
-  name: 'Knocknanuss',
+  name: 'Knocknanuss and Mallow',
   from: '1647-11-13',
   to: '1647-11-13',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Parliament',
   summary: 'On 13 November 1647 Inchiquin routed Viscount Taaffe at Knocknanuss, near Mallow.',
-  waypoints: [{ name: 'Knocknanuss', lat: 52.1855897, lng: -8.8318333 }],
+  waypoints: [
+    { name: 'Knocknanuss', lat: 52.1855897, lng: -8.8318333 },
+    { name: 'Mallow', lat: 52.1373851, lng: -8.6450328 },
+  ],
   sources: knocknanuss1647.sources,
 };
 
 export const knocknanuss1647Links: EraLink[] = [
   { lineId: 'knocknanuss_1647_place', eventId: 'knocknanuss_1647', at: 0 },
+  { lineId: 'knocknanuss_1647_place', eventId: 'knocknanuss_1647', at: 1 },
 ];
 
 

@@ -2034,13 +2034,17 @@ export const emilKorner: EraFigure = {
 
 export const fortSumter1861Place: EraLine = {
   id: 'fort_sumter_1861_place',
-  name: 'Fort Sumter',
+  name: 'Fort Sumter and Charleston',
   from: '1861-04-12',
   to: '1861-04-12',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Confederacy',
-  summary: 'On 12 April 1861 P. G. T. Beauregard’s Confederate guns bombarded Fort Sumter, and Major Robert Anderson’s garrison surrendered the next day.',
-  waypoints: [{ name: 'Fort Sumter', lat: 32.7520978, lng: -79.8750861 }],
+  summary: 'On 12 April 1861 P. G. T. Beauregard’s Confederate guns bombarded Fort Sumter in Charleston Harbour, and Major Robert Anderson’s garrison surrendered the next day.',
+  waypoints: [
+    { name: 'Fort Sumter', lat: 32.7520978, lng: -79.8750861 },
+    { name: 'Charleston', lat: 32.8210095, lng: -79.9561147 },
+  ],
   sources: [
     {
       "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
@@ -2055,6 +2059,7 @@ export const fortSumter1861Place: EraLine = {
 
 export const fortSumter1861Links: EraLink[] = [
   { lineId: 'fort_sumter_1861_place', eventId: 'fort_sumter_1861', at: 0 },
+  { lineId: 'fort_sumter_1861_place', eventId: 'fort_sumter_1861', at: 1 },
 ];
 
 export const appomattox1865Place: EraLine = {
@@ -2089,13 +2094,17 @@ export const appomattox1865Links: EraLink[] = [
 
 export const concon1891Place: EraLine = {
   id: 'concon_1891_place',
-  name: 'Concón',
+  name: 'Concón and Valparaíso',
   from: '1891-08-21',
   to: '1891-08-21',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Congress',
-  summary: 'On 21 August 1891 congressional forces defeated President José Manuel Balmaceda’s army at Concón during Chile’s civil war.',
-  waypoints: [{ name: 'Concón', lat: -32.9220036, lng: -71.5159565 }],
+  summary: 'On 21 August 1891 congressional forces defeated President José Manuel Balmaceda’s army at Concón, north of Valparaíso, during Chile’s civil war.',
+  waypoints: [
+    { name: 'Concón', lat: -32.9220036, lng: -71.5159565 },
+    { name: 'Valparaíso', lat: -33.0458456, lng: -71.6196749 },
+  ],
   sources: [
     {
       "url": "https://en.wikipedia.org/wiki/Chilean_Civil_War_of_1891",
@@ -2110,6 +2119,7 @@ export const concon1891Place: EraLine = {
 
 export const concon1891Links: EraLink[] = [
   { lineId: 'concon_1891_place', eventId: 'concon_1891', at: 0 },
+  { lineId: 'concon_1891_place', eventId: 'concon_1891', at: 1 },
 ];
 
 export const valmy1792: EraEvent = {
@@ -2504,13 +2514,17 @@ export const koniggratz1866Links: EraLink[] = [
 
 export const spionKop1900Place: EraLine = {
   id: 'spion_kop_1900_place',
-  name: 'Spion Kop',
+  name: 'Spion Kop and Ladysmith',
   from: '1900-01-24',
   to: '1900-01-24',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Britain',
-  summary: 'On 24 January 1900 British troops seized Spion Kop overnight, then abandoned the summit to Boer counter-fire.',
-  waypoints: [{ name: 'Spion Kop', lat: -28.6491929, lng: 29.5190149 }],
+  summary: 'On 24 January 1900 British troops seized Spion Kop west of Ladysmith, then abandoned the summit to Boer counter-fire.',
+  waypoints: [
+    { name: 'Spion Kop', lat: -28.6491929, lng: 29.5190149 },
+    { name: 'Ladysmith', lat: -28.5580181, lng: 29.7816868 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Spion_Kop', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/second-boer-war/battle-of-spion-kop/', publisher: 'British Battles' },
@@ -2519,6 +2533,7 @@ export const spionKop1900Place: EraLine = {
 
 export const spionKop1900Links: EraLink[] = [
   { lineId: 'spion_kop_1900_place', eventId: 'spion_kop_1900', at: 0 },
+  { lineId: 'spion_kop_1900_place', eventId: 'spion_kop_1900', at: 1 },
 ];
 
 export const pyramidsAlexCairo1798: EraLine = {
@@ -3140,13 +3155,17 @@ export const manilaBay1898Links: EraLink[] = [
 
 export const ayacucho1824Place: EraLine = {
   id: 'ayacucho_1824_place',
-  name: 'Quinua',
+  name: 'Quinua and Ayacucho',
   from: '1824-12-09',
   to: '1824-12-09',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Independence army',
   summary: 'On 9 December 1824 Antonio José de Sucre’s army defeated the Spanish royalists on the plain of Quinua, outside Ayacucho.',
-  waypoints: [{ name: 'Quinua', lat: -13.0489862, lng: -74.139323 }],
+  waypoints: [
+    { name: 'Quinua', lat: -13.0489862, lng: -74.139323 },
+    { name: 'Ayacucho', lat: -13.1604269, lng: -74.2256973 },
+  ],
   sources: [
     { url: "https://en.wikipedia.org/wiki/Battle_of_Ayacucho", publisher: "Wikipedia" },
     { url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/south-american-wars-independence-nineteenth-century", publisher: "Encyclopedia.com" },
@@ -3155,6 +3174,7 @@ export const ayacucho1824Place: EraLine = {
 
 export const ayacucho1824Links: EraLink[] = [
   { lineId: 'ayacucho_1824_place', eventId: 'ayacucho_1824', at: 0 },
+  { lineId: 'ayacucho_1824_place', eventId: 'ayacucho_1824', at: 1 },
 ];
 
 export const sobraon1846: EraEvent = {
@@ -3894,13 +3914,17 @@ export const wagram1809Links: EraLink[] = [
 
 export const newOrleans1815Place: EraLine = {
   id: 'new_orleans_1815_place',
-  name: 'Chalmette',
+  name: 'Chalmette and New Orleans',
   from: '1815-01-08',
   to: '1815-01-08',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'United States',
   summary: 'On 8 January 1815 Andrew Jackson’s United States army defeated Sir Edward Pakenham’s British army at Chalmette, southeast of New Orleans.',
-  waypoints: [{ name: 'Chalmette', lat: 29.9427892, lng: -89.9629372 }],
+  waypoints: [
+    { name: 'Chalmette', lat: 29.9427892, lng: -89.9629372 },
+    { name: 'New Orleans', lat: 29.9574657, lng: -90.0629493 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_New_Orleans', publisher: 'Wikipedia' },
     { url: 'https://www.battlefields.org/learn/war-1812/battles/new-orleans', publisher: 'American Battlefield Trust' },
@@ -3909,6 +3933,7 @@ export const newOrleans1815Place: EraLine = {
 
 export const newOrleans1815Links: EraLink[] = [
   { lineId: 'new_orleans_1815_place', eventId: 'new_orleans_1815', at: 0 },
+  { lineId: 'new_orleans_1815_place', eventId: 'new_orleans_1815', at: 1 },
 ];
 
 export const corunna1809: EraEvent = {
@@ -5069,19 +5094,23 @@ export const deLaRey: EraFigure = {
 
 export const magersfontein1899Place: EraLine = {
   id: 'magersfontein_1899_place',
-  name: 'Magersfontein',
+  name: 'Magersfontein and Kimberley',
   from: '1899-12-11',
   to: '1899-12-11',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Britain',
   summary: 'On 11 December 1899 Piet Cronje and De la Rey defeated Lord Methuen’s British army at Magersfontein, on the road towards Kimberley.',
-  waypoints: [{ name: 'Magersfontein', lat: -28.9718436, lng: 24.6942849 }],
+  waypoints: [
+    { name: 'Magersfontein', lat: -28.9718436, lng: 24.6942849 },
+    { name: 'Kimberley', lat: -28.7383012, lng: 24.7642251 },
+  ],
   sources: magersfontein1899.sources,
 };
 
 export const magersfontein1899Links: EraLink[] = [
   { lineId: 'magersfontein_1899_place', eventId: 'magersfontein_1899', at: 0 },
+  { lineId: 'magersfontein_1899_place', eventId: 'magersfontein_1899', at: 1 },
 ];
 
 
@@ -7494,19 +7523,23 @@ export const grossbeeren1813: EraEvent = {
 
 export const grossbeeren1813Place: EraLine = {
   id: 'grossbeeren_1813_place',
-  name: 'Großbeeren',
+  name: 'Großbeeren and Berlin',
   from: '1813-08',
   to: '1813-08',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'France',
   summary: 'In August 1813 Oudinot’s French army was severely defeated at Großbeeren, south of Berlin.',
-  waypoints: [{ name: 'Großbeeren', lat: 52.3540888, lng: 13.3077540 }],
+  waypoints: [
+    { name: 'Großbeeren', lat: 52.3540888, lng: 13.3077540 },
+    { name: 'Berlin', lat: 52.5173885, lng: 13.3951309 },
+  ],
   sources: grossbeeren1813.sources,
 };
 
 export const grossbeeren1813Links: EraLink[] = [
   { lineId: 'grossbeeren_1813_place', eventId: 'grossbeeren_1813', at: 0 },
+  { lineId: 'grossbeeren_1813_place', eventId: 'grossbeeren_1813', at: 1 },
 ];
 
 export const elchingen1805: EraEvent = {
@@ -8046,19 +8079,23 @@ export const coburg: EraFigure = {
 
 export const jemappes1792Place: EraLine = {
   id: 'jemappes_1792_place',
-  name: 'Jemappes',
+  name: 'Jemappes and Mons',
   from: '1792-11-06',
   to: '1792-11-06',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'France',
   summary: 'On 6 November 1792 Dumouriez’s French army defeated an Austrian army at Jemappes, near Mons.',
-  waypoints: [{ name: 'Jemappes', lat: 50.4484220, lng: 3.8894392 }],
+  waypoints: [
+    { name: 'Jemappes', lat: 50.4484220, lng: 3.8894392 },
+    { name: 'Mons', lat: 50.4549568, lng: 3.9519580 },
+  ],
   sources: jemappes1792.sources,
 };
 
 export const jemappes1792Links: EraLink[] = [
   { lineId: 'jemappes_1792_place', eventId: 'jemappes_1792', at: 0 },
+  { lineId: 'jemappes_1792_place', eventId: 'jemappes_1792', at: 1 },
 ];
 
 export const neerwinden1793Place: EraLine = {
@@ -9421,19 +9458,23 @@ export const aspernEssling1809Links: EraLink[] = [
 
 export const wattignies1793Place: EraLine = {
   id: 'wattignies_1793_place',
-  name: 'Wattignies',
+  name: 'Wattignies and Maubeuge',
   from: '1793-10-15',
   to: '1793-10-15',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'France',
   summary: 'On 15 and 16 October 1793 Jourdan’s French army fought Coburg at Wattignies, and the siege of Maubeuge was given up.',
-  waypoints: [{ name: 'Wattignies', lat: 50.2002808, lng: 4.0108149 }],
+  waypoints: [
+    { name: 'Wattignies', lat: 50.2002808, lng: 4.0108149 },
+    { name: 'Maubeuge', lat: 50.2785723, lng: 3.9743070 },
+  ],
   sources: wattignies1793.sources,
 };
 
 export const wattignies1793Links: EraLink[] = [
   { lineId: 'wattignies_1793_place', eventId: 'wattignies_1793', at: 0 },
+  { lineId: 'wattignies_1793_place', eventId: 'wattignies_1793', at: 1 },
 ];
 
 export const montereau1814Place: EraLine = {

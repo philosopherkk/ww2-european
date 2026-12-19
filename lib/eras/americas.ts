@@ -445,17 +445,6 @@ const placed = [
   ]
   ),
   place(
-    'yorktown_1781_place',
-    'Yorktown',
-    yorktown.id,
-    '1781-10-19',
-    'United States',
-    'On 19 October 1781 Cornwallis’s British army surrendered at Yorktown.',
-    37.2356655,
-    -76.5136495,
-    yorktown.sources
-  ),
-  place(
     'alamo_1836_place',
     'The Alamo',
     alamo.id,
@@ -506,12 +495,39 @@ export const SINCE_1945_AMERICAS: EraEvent[] = [falklands];
 const earlyIds = new Set(EARLY_MODERN_AMERICAS.map((event) => event.id));
 const nineteenthIds = new Set(LONG_NINETEENTH_AMERICAS.map((event) => event.id));
 
-export const EARLY_MODERN_LINES: EraLine[] = placed
-  .filter((item) => earlyIds.has(item.link.eventId))
-  .map((item) => item.line);
-export const EARLY_MODERN_LINKS: EraLink[] = placed
-  .filter((item) => earlyIds.has(item.link.eventId))
-  .map((item) => item.link);
+const yorktown1781March: EraLine = {
+  id: 'yorktown_1781_place',
+  name: 'Williamsburg to Yorktown',
+  from: '1781-10-19',
+  to: '1781-10-19',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'United States',
+  summary: 'In September 1781 Washington’s army gathered at Williamsburg and then closed on Yorktown, where Cornwallis surrendered on 19 October.',
+  waypoints: [
+    { name: 'Williamsburg', lat: 37.2712497, lng: -76.7000350 },
+    { name: 'Yorktown', lat: 37.2356655, lng: -76.5136495 },
+  ],
+  sources: yorktown.sources,
+};
+
+const yorktown1781Links: EraLink[] = [
+  { lineId: 'yorktown_1781_place', eventId: 'yorktown_1781', at: 0 },
+  { lineId: 'yorktown_1781_place', eventId: 'yorktown_1781', at: 1 },
+];
+
+export const EARLY_MODERN_LINES: EraLine[] = [
+  ...placed
+    .filter((item) => earlyIds.has(item.link.eventId))
+    .map((item) => item.line),
+  yorktown1781March,
+];
+export const EARLY_MODERN_LINKS: EraLink[] = [
+  ...placed
+    .filter((item) => earlyIds.has(item.link.eventId))
+    .map((item) => item.link),
+  ...yorktown1781Links,
+];
 export const LONG_NINETEENTH_LINES: EraLine[] = placed
   .filter((item) => nineteenthIds.has(item.link.eventId))
   .map((item) => item.line);
