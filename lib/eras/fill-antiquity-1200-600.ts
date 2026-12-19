@@ -1477,6 +1477,48 @@ export const babylon626Place: EraLine = {
   sources: babylon626.sources,
 };
 
+export const tiglathPileserReforms: EraEvent = {
+  id: 'tiglath_pileser_reforms',
+  date: '-745',
+  precision: 'year',
+  title: 'Tiglath-Pileser III seizes the throne and remakes Assyria',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Assyria'],
+  figures: [],
+  note: 'The dynasty history dates the reign 745 to 727 BC and records a revolt around the accession; many historians read him as a usurper who took the throne from Ashur-nirari V, his brother or father, while others read the same records as legitimate inheritance. He used the name Pulu as a young co-regent, and the eponym list makes him eponym holder only in his third regnal year, an anomaly the dynasty history connects to the disturbed accession. The place article prints his full title list, beginning with the great king and ending with king of the four corners of the world. The life of the king adds that in 729 or 728 BC he united the kingdoms of Assyria and Babylonia, and that his campaigns brought Syria and Palestine under his control.',
+  mapNote: 'The point sits at Ashur, the old city on the Tigris that gave the kingdom its name; the provinces and the moved populations belonged to the whole realm.',
+  levels: {
+    primary: {
+      cause: 'Assyria had been weak for generations, hemmed in by its enemies, and the throne changed hands in a revolt.',
+      what: 'Tiglath-Pileser III took the kingship in 745 BC, then remade the state: provinces replaced conquests, governors answered to the king, and conquered peoples were moved across the empire.',
+      consequence: 'The remaking opened the last and most remarkable age of Assyrian expansion, and the provinces he created outlived him.',
+    },
+    secondary: {
+      cause: 'Before Tiglath-Pileser, Assyria had been politically and militarily weak, restricted to its heartland after the collapse of the old empire. The throne passed to him amid a rebellion in 745 BC, and the chronology of the dynasty history prints his reign as 745 to 727 BC.',
+      what: 'He reorganised the territorial governorships, dividing larger provinces and appointing Assyrian officials answerable to him. His reign saw the beginning of frequent mass deportations: groups were moved from troublesome border regions to break local identities and supply labour where the empire needed them. In the Levant his campaigns brought Syria and Palestine under his control and ended the kingdom of Aram-Damascus, and in 729 BC he conquered Babylonia, becoming the first king to rule both kingdoms as sovereign.',
+      consequence: 'The reorganisation held. The provinces he created, staffed from the imperial centre, outlasted many of the conquests that made them, and the deportation policy continued under his successors until the empire itself fell.',
+    },
+    university: {
+      cause: 'The sources disagree about how he took the throne, not about when. The dynasty history records a revolt around the accession and notes that many historians conclude he was a usurper who seized the kingship from Ashur-nirari V, who was either his brother or his father, while others read the same records as legitimate inheritance. He had used the name Pulu as a young co-regent under previous kings, and in the last two years of his life he won the kingship of Babylon, under which name he is also known in that city.',
+      what: 'The royal inscriptions quoted by the dynasty history run the full imperial list: the great king, the mighty king, king of the universe, king of Assyria, king of Sumer and Akkad, king of the four corners of the world. The administrative revolution is the better attested half: governorships were reorganised, larger provinces divided, and Assyrian officials appointed to oversee local rulers. Mass deportation began with this reign, first to reduce local identities in conquered regions and second to recruit and move labourers, and it became common practice under his successors. The Levantine campaigns annexed territory and ended the kingdom of Aram-Damascus, and in 729 BC he conquered Babylonia.',
+      consequence: 'The reign is the hinge of the neo-Assyrian age. The expansion that followed ran on the provincial machine he built and on the labour that machine moved, and it carried the kingdom beyond the heartland its rivals had long held. The deportation policy outlived the empire itself, and the imperial titles he claimed became standard for the great kings who followed him.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Tiglath-Pileser_III', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Tiglath-pileser-III',
+      publisher: 'Britannica',
+    },
+  ],
+  story: {
+    cause: 'Assyria was weak, and a rebellion emptied the throne. Tiglath-Pileser seized it.',
+    what: 'He remade the kingdom into provinces. Whole peoples moved to new homes.',
+    consequence: 'Assyria entered its most remarkable age under his remake.',
+  },
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   qarqar853,
   babylon689,
@@ -1498,6 +1540,7 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   sardis546,
   ecbatana550,
   megiddo609,
+  tiglathPileserReforms,
 ];
 
 export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [
@@ -1585,6 +1628,26 @@ export const elamKassitePlace: EraLine = {
   ],
 };
 
+const tiglathPileserReformsPlace: EraLine = {
+  id: 'tiglath_pileser_reforms_place',
+  name: 'Ashur',
+  from: '-745',
+  to: '-745',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary:
+    'Tiglath-Pileser III remade Assyria after taking the throne in 745 BC; the anchor point is Ashur, the old city at the heart of the kingdom.',
+  waypoints: [{ name: 'Ashur', lat: 35.4548366, lng: 43.2607784 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Tiglath-Pileser_III', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Tiglath-pileser-III',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
 export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   olympia776Place,
   elamKassitePlace,
@@ -1606,6 +1669,7 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   ecbatana550Place,
   babylon689Place,
   babylon626Place,
+  tiglathPileserReformsPlace,
 ];
 
 export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
@@ -1635,4 +1699,5 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'ecbatana_550_place', eventId: 'ecbatana_550', at: 0 },
   { lineId: 'babylon_689_place', eventId: 'babylon_689', at: 0 },
   { lineId: 'babylon_626_place', eventId: 'babylon_626', at: 0 },
+  { lineId: 'tiglath_pileser_reforms_place', eventId: 'tiglath_pileser_reforms', at: 0 },
 ];
