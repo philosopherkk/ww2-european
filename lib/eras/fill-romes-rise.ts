@@ -2241,11 +2241,178 @@ const catiline63Place: EraLine = {
   ],
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105, carthago146, caesar44, catiline63, baecula208, carthagePeace201];
+export const avaricum52: EraEvent = {
+  id: 'avaricum_52',
+  date: '-52',
+  precision: 'year',
+  title: 'Siege of Avaricum',
+  kind: 'siege',
+  fronts: ['france_and_low_countries'],
+  countries: ['Roman Republic', 'Gaul'],
+  figures: [],
+  note: 'Wikipedia dates the siege to 52 BC and places Avaricum in the lands of the Bituriges Cubi, near what is now the city of Bourges, the largest and best-fortified town in their territory. The Livius account of the siege, drawn from Caesar book 7, prints the same year and equates Avaricum with modern Bourges, and prints the council in which the Bituriges begged that the “almost the fairest city in all Gaul” should not be burnt. The Thayer translation of Caesar book 7 prints the defence by river and marsh with a single narrow approach, and the fall after the assault: of a population near forty thousand, barely eight hundred reached Vercingetorix.',
+  mapNote: 'Avaricum, the Bituriges stronghold the sources equate with modern Bourges, taken by assault after siege works of some twenty-five days in 52 BC; the point marks the city that stands on the site.',
+  levels: {
+    primary: {
+      cause: 'In 52 BC the Gauls rose under Vercingetorix, and Caesar marched against the great Bituriges stronghold called Avaricum.',
+      what: 'Caesar built siege works against the town and stormed the wall after a long siege; the place was taken and destroyed.',
+      consequence: 'The fall of Avaricum gave Rome its first great victory of the revolt, and the Gauls lost the town called the finest in Gaul.',
+    },
+    secondary: {
+      cause: 'Vercingetorix had planned a war of foraging and attrition, ordering the villages burnt, but the Bituriges begged to keep Avaricum, the strongest town in their country, surrounded by river and marsh with a single narrow approach.',
+      what: 'Caesar camped on the narrow way in and built a siege terrace, while the Gauls sallied by night to burn his works; a tunnel fire was beaten back, and the next day the wall was carried by assault.',
+      consequence: 'The town was sacked; of a population put at forty thousand, barely eight hundred escaped to Vercingetorix, and the massacre settled the argument about whether to fight in the field or burn the towns.',
+    },
+    university: {
+      cause: 'Avaricum stood in the lands of the Bituriges Cubi, the largest and best-fortified town of their territory, on a hill flanked by river and marsh with one narrow way in. Vercingetorix’s strategy for 52 BC was to deny forage and harry the Roman supply parties with cavalry, and he had urged that the oppida be burnt; the Bituriges won leave to defend their city instead, and garrisoned it with chosen troops.',
+      what: 'Caesar’s army built a siege terrace over twenty-five days under constant sortie and countermining, and when a night tunnel was fired the Gauls poured out only to be beaten back to the wall. The next morning the legions moved under cover of their sheds and carried the defences. The massacre that followed is printed by Caesar himself: of some forty thousand people, scarcely eight hundred reached the camp of Vercingetorix, who took the survivors in silently at night.',
+      consequence: 'The sack of Avaricum checked the strategy of burning towns that Vercingetorix had pressed, and his standing with his own people rose after the defeat, a paradox the sources single out. Rome gained its first major victory of the revolt and a store of grain and slaves; the Gauls lost the town reputed the finest in Gaul, and the road south to Gergovia and Alesia opened.',
+    },
+  },
+  story: {
+    cause: 'The Gauls chose a chief. One strong town stood in their land.',
+    what: 'Rome built a mound against the wall. The town fell after a long siege.',
+    consequence: 'Few survivors left the town. The chief’s standing grew anyway.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Avaricum', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/sources/content/caesar/caesar-on-the-siege-of-bourges/', publisher: 'Livius.org' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/7c*.html', publisher: 'University of Chicago' },
+  ],
+};
+
+export const chaeronea86: EraEvent = {
+  id: 'chaeronea_86',
+  date: '-86',
+  precision: 'year',
+  title: 'Sulla beats Archelaus at Chaeronea',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Roman Republic', 'Pontus'],
+  figures: ['lucius_cornelius_sulla'],
+  note: 'Wikipedia prints the battle at Chaeronea in Boeotia in 86 BC, fought by the Roman forces of Sulla against Archelaus, and gives the Pontic loss as all but ten thousand saved, with the Roman dead put by Sulla at fourteen or fifteen, figures the article calls wholly unconvincing. The historyofwar account dates the fall of Athens to 1 March 86 and prints the same rout, with Archelaus escaping north to Chalcis. The victory and the flight are shared; the casualty arithmetic is not.',
+  mapNote: 'Chaeronea in Boeotia, where Sulla routed Archelaus in 86 BC; the point marks the ancient town site, where the citadel and theatre ruins stand beside the plain the battle article prints.',
+  levels: {
+    primary: {
+      cause: 'In 86 BC Sulla met Archelaus, the general of Mithridates, with the Pontic army that held Boeotia after the fall of Athens.',
+      what: 'The Romans routed the Pontic army on the plain near Chaeronea, and Archelaus fled with the remnant to Chalcis.',
+      consequence: 'The victory broke Mithridates’ invasion of Greece and bought Rome the East for a generation.',
+    },
+    secondary: {
+      cause: 'Archelaus had held Athens and its fleets after the Roman civil wars, and Sulla landed in Greece with five legions to drive him out; the Pontic king’s army in Boeotia now numbered near three times Sulla’s own.',
+      what: 'Sulla watched the ground and refused battle until the numbers of the enemy could not tell, then closed on Archelaus’ camp; the scythed chariots were useless on the plain, the wings on both sides broke, and the centre was driven among the rocks with little loss to Rome.',
+      consequence: 'Not more than ten thousand of the great army saved themselves; Archelaus reached Chalcis and crossed to Asia, and the invasion of Greece ended as a field force, though the war dragged on for three more years.',
+    },
+    university: {
+      cause: 'The First Mithridatic War began with the proscriptions and the massacre of Italians in Asia; by 87 BC Sulla was in Greece besieging Athens, held by Archelaus. When the city and its Piraeus fell in the spring of 86, Archelaus withdrew north and joined the second Pontic army coming down through Thessaly, and Sulla followed him into Boeotia.',
+      what: 'The battle near Chaeronea is fought by the sources as a set piece of Sulla’s generalship: he watched the ground, refused Archelaus’ challenges, moved to a broad plain where the enemy’s numbers could not tell, and carried the field with cavalry and the reserve. The Pontic loss is printed as near all but ten thousand of an army the accounts put between sixty and one hundred and twenty thousand; the Roman dead, Sulla’s own report of fourteen or fifteen, is called wholly unconvincing by the modern article.',
+      consequence: 'Chaeronea decided the war in Greece: Archelaus fled to Chalcis and then to Asia, the Pontic fleet surrendered, and Mithridates was driven out of his Asian conquests. The victory made Sulla’s name, and the legions he commanded after it carried him back to Italy in the next civil war, when he marched on Rome and held it as its master.',
+    },
+  },
+  story: {
+    cause: 'A great king’s general held Athens. Rome sent Sulla east.',
+    what: 'The two armies met near a Boeotian town. The enemy broke and ran.',
+    consequence: 'The invasion of Greece ended. Rome kept the East for a while.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Chaeronea_(86_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_chaeronea_86_bc.html', publisher: 'History of War' },
+  ],
+};
+
+export const ilerda49: EraEvent = {
+  id: 'ilerda_49',
+  date: '-49-07',
+  precision: 'month',
+  title: 'Caesar takes the Pompeian armies at Ilerda',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Roman Republic', 'Pompeian Spain'],
+  figures: [],
+  note: 'Wikipedia dates the fighting June to August 49 BC and prints the surrender after 30 July, when Caesar had completely surrounded the armies of Afranius and Petreius; its map equates Ilerda with modern-day Lleida. The historyofwar account titles the battle May to 2 July and prints the same equating, Ilerda as modern Lerida or Lleida on the Sicoris. Appian’s civil war account, in the Thayer translation, spells the town Ilerta and prints the bridge over the Sicoris, the flood that cut off many men, and the surrender of the Pompeian camps. July is taken as the month the ranges share.',
+  mapNote: 'Ilerda on the Sicoris, modern Lleida, where Caesar shut in the armies of Afranius and Petreius in 49 BC and received their surrender; the point marks the city.',
+  levels: {
+    primary: {
+      cause: 'In 49 BC Caesar crossed into Spain to bring the legions held there for Pompey into his civil war.',
+      what: 'He shut in the armies of Afranius and Petreius near Ilerda, and they surrendered after a summer of hunger and blockade.',
+      consequence: 'The surrender won Caesar the Spanish war without a great battle, and the legions passed to his side.',
+    },
+    secondary: {
+      cause: 'Afranius and Petreius held Spain for Pompey with six legions and camped south of Ilerda on the west bank of the Sicoris, with the stone bridge by the city for forage and water.',
+      what: 'Caesar’s bridge was carried away by a flood and many men were cut off; hunger and weather pressed both sides until Afranius and Petreius, surrounded by the end of July, asked for terms.',
+      consequence: 'Caesar accepted the surrender in front of both armies and let the men go unharmed; the Pompeian cause in Spain ended without a battle, and the legions came over to him.',
+    },
+    university: {
+      cause: 'The war of 49 BC opened with Caesar’s crossing of the Rubicon and the flight of the consular government; Spain, held for the Pompeians by Afranius and Petreius with six legions, was the first theatre Caesar had to clear before Italy was secure, and the legions of Spain could otherwise fall behind him in any campaign.',
+      what: 'The campaign near Ilerda is a war of water and hunger more than of steel: Caesar’s bridge over the Sicoris was carried away by a flood, foraging was cut, and Appian prints the camp supplies failing until the situation was in no wise different from that of a siege. When the Pompeians tried to break out to the interior, Caesar blocked their passage and let one division go unharmed after it surrendered its shields, a clemency that loosened the whole army’s will to fight.',
+      consequence: 'By the end of July Afranius and Petreius asked for terms, and Caesar accepted the surrender of both armies in front of their own men. Spain passed to Caesar without a great battle, the legions came over, and the Pompeian government in Greece had to replace its Spanish base with provinces it could not yet hold.',
+    },
+  },
+  story: {
+    cause: 'Two generals held Spain for Pompey. Caesar came for their legions.',
+    what: 'The river flooded. The bridges broke. Hunger shut the armies in their camp.',
+    consequence: 'The generals gave themselves up. Caesar won the war without a fight.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ilerda', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_ilerda.html', publisher: 'History of War' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/2*.html', publisher: 'University of Chicago' },
+  ],
+};
+
+const avaricum52Place: EraLine = {
+  id: 'avaricum_52_place',
+  name: 'Avaricum',
+  from: '-52',
+  to: '-52',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 52 BC Caesar took Avaricum by assault after siege works of some weeks; the point marks modern Bourges, the city the sources equate with the Bituriges stronghold.',
+  waypoints: [{ name: 'Avaricum', lat: 47.0811658, lng: 2.399125 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Avaricum', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/sources/content/caesar/caesar-on-the-siege-of-bourges/', publisher: 'Livius.org' },
+  ],
+};
+
+const chaeronea86Place: EraLine = {
+  id: 'chaeronea_86_place',
+  name: 'Chaeronea',
+  from: '-86',
+  to: '-86',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 86 BC Sulla routed Archelaus, the general of Mithridates, on the plain near Chaeronea in Boeotia; the point marks the ancient town site.',
+  waypoints: [{ name: 'Chaeronea', lat: 38.4935165, lng: 22.8412238 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Chaeronea_(86_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_chaeronea_86_bc.html', publisher: 'History of War' },
+  ],
+};
+
+const ilerda49Place: EraLine = {
+  id: 'ilerda_49_place',
+  name: 'Ilerda',
+  from: '-49-07',
+  to: '-49-07',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 49 BC Caesar shut in the Pompeian armies near Ilerda, modern Lleida, on the Sicoris, and received their surrender.',
+  waypoints: [{ name: 'Lleida', lat: 41.6147605, lng: 0.6267842 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ilerda', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_ilerda.html', publisher: 'History of War' },
+  ],
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105, carthago146, caesar44, catiline63, baecula208, carthagePeace201, avaricum52, chaeronea86, ilerda49];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place];
+export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, avaricum52Place, chaeronea86Place, ilerda49Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -2286,4 +2453,7 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'carthage_peace_201_place', eventId: 'carthage_peace_201', at: 0 },
   { lineId: 'carthago_nova_baecula208', eventId: 'baecula_208', at: 1 },
   { lineId: 'thapsus_46_place', eventId: 'thapsus_46', at: 0 },
+  { lineId: 'avaricum_52_place', eventId: 'avaricum_52', at: 0 },
+  { lineId: 'chaeronea_86_place', eventId: 'chaeronea_86', at: 0 },
+  { lineId: 'ilerda_49_place', eventId: 'ilerda_49', at: 0 },
 ];
