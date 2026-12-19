@@ -4202,7 +4202,7 @@ export const leuthen1757: EraEvent = {
   fronts: ['german_lands'],
   countries: ['Prussia', 'Austria'],
   figures: ['charles_of_lorraine'],
-  note: 'Wikipedia writes Leuthen, now Lutynia, northwest of Breslau, now Wrocław. British Battles writes Leuthen in central Silesia, on the road toward Breslau, and does not give a modern name. One page writes Borne and the other Borna for the village passed on the way in. Breslau’s surrender is dated 19–20 December on the Wikipedia page and 21 December on the British Battles page. Count Daun is named beside Prince Charles on the Wikipedia page only.',
+  note: 'Wikipedia writes Leuthen, now Lutynia, northwest of Breslau, now Wrocław. The OME-Lexikon of the University of Oldenburg gives the German name Leuthen and the Polish official name Lutynia, and places the village in the Lower Silesian Voivodeship. British Battles writes Leuthen in central Silesia and does not give a modern name. One page writes Borne and the other Borna for the village passed on the way in. Breslau’s surrender is dated 19–20 December on the Wikipedia page and 21 December on the British Battles page. Count Daun is named beside Prince Charles on the Wikipedia page only.',
   mapNote: 'Leuthen, in Silesia, is the town where Frederick defeated Prince Charles of Lorraine on 5 December 1757.',
   levels: {
     primary: {
@@ -4224,6 +4224,7 @@ export const leuthen1757: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Leuthen', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-leuthen/', publisher: 'British Battles' },
+    { url: 'https://ome-lexikon.uni-oldenburg.de/en/places/leuthen-lutynia', publisher: 'OME-Lexikon' },
   ],
   story: {
     cause: "That December Frederick tramped into Silesia. Prince Charles of Lorraine waited there with Austrians.",
@@ -6103,19 +6104,23 @@ export const ducDestrees: EraFigure = {
 
 export const wilhelmsthal1762Place: EraLine = {
   id: 'wilhelmsthal_1762_place',
-  name: 'Wilhelmsthal',
+  name: 'Wilhelmsthal and Kassel',
   from: '1762-06-24',
   to: '1762-06-24',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Brunswick',
-  summary: 'On 24 June 1762 Prince Ferdinand of Brunswick, with 50,000 men, defeated a French army of 70,000 at Wilhelmsthal.',
-  waypoints: [{ name: 'Wilhelmsthal', lat: 51.3904531, lng: 9.4148428 }],
+  summary: 'On 24 June 1762 Prince Ferdinand of Brunswick defeated a French army at Wilhelmsthal, and the French streamed away towards Kassel.',
+  waypoints: [
+    { name: 'Wilhelmsthal', lat: 51.3904531, lng: 9.4148428 },
+    { name: 'Kassel', lat: 51.3157833, lng: 9.4978479 },
+  ],
   sources: wilhelmsthal1762.sources,
 };
 
 export const wilhelmsthal1762Links: EraLink[] = [
   { lineId: 'wilhelmsthal_1762_place', eventId: 'wilhelmsthal_1762', at: 0 },
+  { lineId: 'wilhelmsthal_1762_place', eventId: 'wilhelmsthal_1762', at: 1 },
 ];
 
 export const emsdorf1760: EraEvent = {
@@ -9647,3 +9652,20 @@ export const charlesCoote: EraFigure = {
     { url: 'https://bcw-project.org.uk/military/third-civil-war/cromwell-in-ireland/scariffhollis', publisher: 'BCW Project' },
   ],
 };
+
+export const leuthen1757Place: EraLine = {
+  id: 'leuthen_1757_place',
+  name: 'Lutynia',
+  from: '1757-12-05',
+  to: '1757-12-05',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Prussia',
+  summary: 'On 5 December 1757 Frederick the Great defeated Prince Charles of Lorraine at Leuthen, the Silesian village now called Lutynia.',
+  waypoints: [{ name: 'Lutynia', lat: 51.134996, lng: 16.7829732 }],
+  sources: leuthen1757.sources,
+};
+
+export const leuthen1757Links: EraLink[] = [
+  { lineId: 'leuthen_1757_place', eventId: 'leuthen_1757', at: 0 },
+];

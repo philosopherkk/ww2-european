@@ -3421,13 +3421,17 @@ export const pietCronje: EraFigure = {
 
 export const sobraon1846Place: EraLine = {
   id: 'sobraon_1846_place',
-  name: 'Sobraon',
+  name: 'Sobraon and Lahore',
   from: '1846-02-10',
   to: '1846-02-10',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 10 February 1846 Sir Hugh Gough’s East India Company army defeated Tej Singh’s Sikh army at the village of Sobraon on the Sutlej.',
-  waypoints: [{ name: 'Sobraon', lat: 31.1798362, lng: 74.8521709 }],
+  summary: 'On 10 February 1846 Sir Hugh Gough’s army defeated the Sikhs at Sobraon, and the British then marched on Lahore.',
+  waypoints: [
+    { name: 'Sobraon', lat: 31.1798362, lng: 74.8521709 },
+    { name: 'Lahore', lat: 31.5656822, lng: 74.3141829 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Sobraon', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/first-sikh-war/battle-of-sobraon/', publisher: 'British Battles' },
@@ -3436,17 +3440,22 @@ export const sobraon1846Place: EraLine = {
 
 export const sobraon1846Links: EraLink[] = [
   { lineId: 'sobraon_1846_place', eventId: 'sobraon_1846', at: 0 },
+  { lineId: 'sobraon_1846_place', eventId: 'sobraon_1846', at: 1 },
 ];
 
 export const gujrat1849Place: EraLine = {
   id: 'gujrat_1849_place',
-  name: 'Gujrat',
+  name: 'Gujrat and Rawalpindi',
   from: '1849-02-21',
-  to: '1849-02-21',
+  to: '1849-03-14',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 21 February 1849 Sir Hugh Gough’s army defeated the Sikh army at Gujrat in the Punjab.',
-  waypoints: [{ name: 'Gujrat', lat: 32.5686782, lng: 74.0714810 }],
+  summary: 'On 21 February 1849 Gough’s army defeated the Sikhs at Gujrat, and Gilbert afterwards received their surrender near Rawalpindi.',
+  waypoints: [
+    { name: 'Gujrat', lat: 32.5686782, lng: 74.0714810 },
+    { name: 'Rawalpindi', lat: 33.5915446, lng: 73.0537210 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Gujrat', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/second-sikh-war/battle-of-goojerat/', publisher: 'British Battles' },
@@ -3455,6 +3464,7 @@ export const gujrat1849Place: EraLine = {
 
 export const gujrat1849Links: EraLink[] = [
   { lineId: 'gujrat_1849_place', eventId: 'gujrat_1849', at: 0 },
+  { lineId: 'gujrat_1849_place', eventId: 'gujrat_1849', at: 1 },
 ];
 
 
@@ -3697,13 +3707,17 @@ export const salamanca1812Links: EraLink[] = [
 
 export const vitoria1813Place: EraLine = {
   id: 'vitoria_1813_place',
-  name: 'Vitoria',
+  name: 'Vitoria and Bilbao',
   from: '1813-06-21',
   to: '1813-06-21',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Britain',
-  summary: 'On 21 June 1813 Wellington’s allied army defeated Joseph Bonaparte’s French army at Vitoria.',
-  waypoints: [{ name: 'Vitoria', lat: 42.8465088, lng: -2.6724025 }],
+  summary: 'On 21 June 1813 Wellington’s allied army defeated Joseph Bonaparte’s French army at Vitoria, south of Bilbao.',
+  waypoints: [
+    { name: 'Vitoria', lat: 42.8465088, lng: -2.6724025 },
+    { name: 'Bilbao', lat: 43.2630018, lng: -2.9350039 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Vitoria', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/peninsular-war/battle-of-vitoria/', publisher: 'British Battles' },
@@ -3712,6 +3726,7 @@ export const vitoria1813Place: EraLine = {
 
 export const vitoria1813Links: EraLink[] = [
   { lineId: 'vitoria_1813_place', eventId: 'vitoria_1813', at: 0 },
+  { lineId: 'vitoria_1813_place', eventId: 'vitoria_1813', at: 1 },
 ];
 
 export const copenhagen1801: EraEvent = {
@@ -4844,19 +4859,23 @@ export const barrie: EraFigure = {
 
 export const ciudadRodrigo1812Place: EraLine = {
   id: 'ciudad_rodrigo_1812_place',
-  name: 'Ciudad Rodrigo',
+  name: 'Ciudad Rodrigo and Salamanca',
   from: '1812-01-19',
   to: '1812-01-19',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Britain',
-  summary: 'On 19 January 1812 Lord Wellington’s British and Portuguese troops stormed Ciudad Rodrigo and took the city from General Barrié’s French garrison.',
-  waypoints: [{ name: 'Ciudad Rodrigo', lat: 40.5974852, lng: -6.5337192 }],
+  summary: 'On 19 January 1812 Wellington’s troops stormed Ciudad Rodrigo, while Marmont’s relief army was gathering at Salamanca.',
+  waypoints: [
+    { name: 'Ciudad Rodrigo', lat: 40.5974852, lng: -6.5337192 },
+    { name: 'Salamanca', lat: 40.9651572, lng: -5.6640182 },
+  ],
   sources: ciudadRodrigo1812.sources,
 };
 
 export const ciudadRodrigo1812Links: EraLink[] = [
   { lineId: 'ciudad_rodrigo_1812_place', eventId: 'ciudad_rodrigo_1812', at: 0 },
+  { lineId: 'ciudad_rodrigo_1812_place', eventId: 'ciudad_rodrigo_1812', at: 1 },
 ];
 
 export const ferozeshah1845: EraEvent = {
@@ -5578,7 +5597,7 @@ export const mukden1905: EraEvent = {
   fronts: ['asia'],
   countries: ['Japan', 'Russia'],
   figures: [],
-  note: 'One page equates Mukden with Shenyang and names Ōyama Iwao and Aleksey Kuropatkin. The other calls the city Mukden, Chinese Shêngking, and does not print those commanders or Shenyang. The battle uses Mukden. Both date the fighting from 19 February 1905 to a Japanese occupation on 10 March. A Russian retreat on 12 March, and troop totals, are on one page only.',
+  note: 'Wikipedia equates Mukden with Shenyang and names Ōyama Iwao and Aleksey Kuropatkin. Encyclopedia.com writes that the battle took place in the vicinity of Mukden, now called Shenyang. The 1911 Britannica article calls the city Mukden, Chinese Shêngking, and does not print those commanders or Shenyang. The battle uses Mukden. Both date the fighting from 19 February 1905 to a Japanese occupation on 10 March. A Russian retreat on 12 March, and troop totals, are on one page only.',
   mapNote: 'Mukden in Manchuria, where Japanese and Russian armies fought from 19 February 1905 until Japanese forces occupied the city on 10 March.',
   levels: {
     primary: {
@@ -5600,6 +5619,7 @@ export const mukden1905: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Mukden', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mukden', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/mukden-battle', publisher: 'Encyclopedia.com' },
   ],
   story: {
     cause: "During the Russo-Japanese War, Japanese and Russian hosts met at Mukden. The ground lay in Manchuria.",
@@ -5607,6 +5627,23 @@ export const mukden1905: EraEvent = {
     consequence: "From that March day Mukden belonged to the Japanese host. The city was theirs.",
   },
 };
+
+export const mukden1905Place: EraLine = {
+  id: 'mukden_1905_place',
+  name: 'Shenyang',
+  from: '1905-02-19',
+  to: '1905-03-10',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Japan',
+  summary: 'From 19 February 1905 Japanese and Russian armies fought at Mukden, now Shenyang, until Japanese forces occupied the city on 10 March.',
+  waypoints: [{ name: 'Shenyang', lat: 41.8026095, lng: 123.4279105 }],
+  sources: mukden1905.sources,
+};
+
+export const mukden1905Links: EraLink[] = [
+  { lineId: 'mukden_1905_place', eventId: 'mukden_1905', at: 0 },
+];
 
 export const ulm1805Place: EraLine = {
   id: 'ulm_1805_place',
@@ -6547,7 +6584,7 @@ export const friedland1807: EraEvent = {
   fronts: ['german_lands'],
   countries: ['France', 'Russia'],
   figures: ['napoleon_bonaparte', 'bennigsen', 'lannes'],
-  note: 'Wikipedia places the battlefield at Friedland in Prussia and equates that town with Pravdinsk in Russia. It also prints the personal name Levin August von Bennigsen. The 1911 Napoleonic Campaigns article names Friedland, Bennigsen, and the Russian retreat over the Alle on 14 June, and does not print Pravdinsk or that personal name. The later name of the town is not shared, so it is not used above. Strengths differ and are omitted. Napoleon and Lannes already have lives.',
+  note: 'Wikipedia places the battlefield at Friedland in Prussia and equates that town with Pravdinsk in Russia. The Fondation Napoléon timeline records Napoleon’s victory over Bennigsen’s Russians at Friedland, modern Pravdinsk. The 1911 Napoleonic Campaigns article names Friedland, Bennigsen, and the Russian retreat over the Alle on 14 June, and does not print Pravdinsk. Strengths differ and are omitted. Napoleon and Lannes already have lives.',
   mapNote: 'Friedland, where Napoleon’s French army defeated Bennigsen’s Russians on 14 June 1807, and the beaten army retreated over the Alle.',
   levels: {
     primary: {
@@ -6569,6 +6606,7 @@ export const friedland1807: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Friedland', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://www.napoleon.org/en/history-of-the-two-empires/timelines/from-friedland-to-tilsit-june-to-july-1807/', publisher: 'Fondation Napoléon' },
   ],
   story: {
     cause: "Bennigsen’s Russians waited at Friedland. Napoleon fetched the French to strike that spot.",
@@ -6576,6 +6614,23 @@ export const friedland1807: EraEvent = {
     consequence: "The recoil over the Alle left French masters of the ground. Bennigsen’s fighters quit Friedland for good.",
   },
 };
+
+export const friedland1807Place: EraLine = {
+  id: 'friedland_1807_place',
+  name: 'Pravdinsk',
+  from: '1807-06-14',
+  to: '1807-06-14',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 14 June 1807 Napoleon’s French army defeated Bennigsen’s Russians at Friedland, the town now called Pravdinsk.',
+  waypoints: [{ name: 'Pravdinsk', lat: 54.4462998, lng: 21.0183439 }],
+  sources: friedland1807.sources,
+};
+
+export const friedland1807Links: EraLink[] = [
+  { lineId: 'friedland_1807_place', eventId: 'friedland_1807', at: 0 },
+];
 
 export const bennigsen: EraFigure = {
   id: 'bennigsen',
@@ -6862,7 +6917,7 @@ export const eylau1807: EraEvent = {
   fronts: ['german_lands'],
   countries: ['France', 'Russia', 'Prussia'],
   figures: ['napoleon_bonaparte', 'bennigsen', 'murat', 'augereau', 'soult', 'davout'],
-  note: 'Wikipedia dates the battle 7 and 8 February 1807 near Preussisch Eylau in East Prussia and equates the town with Bagrationovsk. The 1911 Napoleonic Campaigns article places the meeting late on 7 February 1807 near Eylau, whose position it marks as Preussisch-Eylau, and puts Augereau’s attack in a blinding snowstorm at about 8 a.m. after the night of the 7th. It does not print 8 February or Bagrationovsk. The body uses 7 February and the next morning. East Prussia and the later name of the town are not shared, so they are not used above. L’Estocq and Lestocq are not the same spelling, so the Prussian commander is not named. Both accounts have Prussian help reach the Russians, a snowstorm spoil Augereau’s attack, Bennigsen withdraw, and the exhausted French fail to pursue. Strengths differ and are omitted. Napoleon, Bennigsen, Soult, and Davout already have lives.',
+  note: 'Wikipedia dates the battle 7 and 8 February 1807 near Preussisch Eylau in East Prussia and equates the town with Bagrationovsk. Encyclopedia.com writes that Bagrationovsk’s German name was Eylau or Preussisch Eylau, and that in February 1807 it was the site of the battle between Napoleon and the allied Russian and Prussian forces. The 1911 Napoleonic Campaigns article places the meeting late on 7 February 1807 near Eylau and does not print Bagrationovsk. The body uses 7 February and the next morning. L’Estocq and Lestocq are not the same spelling, so the Prussian commander is not named. Both accounts have Prussian help reach the Russians, a snowstorm spoil Augereau’s attack, Bennigsen withdraw, and the exhausted French fail to pursue. Strengths differ and are omitted. Napoleon, Bennigsen, Soult, and Davout already have lives.',
   mapNote: 'Preussisch Eylau, where Napoleon’s army met Bennigsen’s Russians on 7 February 1807 and failed to pursue them the next morning.',
   levels: {
     primary: {
@@ -6890,6 +6945,10 @@ export const eylau1807: EraEvent = {
       url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns',
       publisher: 'Encyclopaedia Britannica (1911)',
     },
+    {
+      url: 'https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/bagrationovsk',
+      publisher: 'Encyclopedia.com',
+    },
   ],
   story: {
     cause: "Bennigsen’s Russians waited near Preussisch Eylau. Napoleon fetched the French host to clash with them.",
@@ -6897,6 +6956,23 @@ export const eylau1807: EraEvent = {
     consequence: "Bennigsen then pulled off. The worn-out French never chased his host from Eylau.",
   },
 };
+
+export const eylau1807Place: EraLine = {
+  id: 'eylau_1807_place',
+  name: 'Bagrationovsk',
+  from: '1807-02-07',
+  to: '1807-02-08',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 7 and 8 February 1807 Napoleon’s army met Bennigsen’s Russians at Preussisch Eylau, the town now called Bagrationovsk.',
+  waypoints: [{ name: 'Bagrationovsk', lat: 54.3868191, lng: 20.6405124 }],
+  sources: eylau1807.sources,
+};
+
+export const eylau1807Links: EraLink[] = [
+  { lineId: 'eylau_1807_place', eventId: 'eylau_1807', at: 0 },
+];
 
 export const murat: EraFigure = {
   id: 'murat',

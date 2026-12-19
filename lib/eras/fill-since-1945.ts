@@ -4252,7 +4252,7 @@ export const afghanistan1989: EraEvent = {
   fronts: ['asia'],
   countries: ['Soviet Union', 'Afghanistan'],
   figures: [],
-  note: 'Wikipedia dates the finish to 15 February 1989 and says General Boris Gromov walked last across the Bridge of Friendship, which a caption also calls the Hairatan Bridge. The BBC On This Day page for 15 February 1989 says a convoy travelled to the USSR border, that snow delayed an airlift from Kabul, and that the road ran by the Salang Pass. It does not name Gromov, Hairatan, or the Friendship Bridge. The pass, the bridge, Kabul, and that officer are not used above. No town is shared as the place the last column crossed, so no line is drawn.',
+  note: 'Wikipedia dates the finish to 15 February 1989 and says General Boris Gromov walked last across the Bridge of Friendship, which a caption also calls the Hairatan Bridge. The BBC On This Day page for 15 February 1989 says a convoy travelled to the USSR border, that snow delayed an airlift from the Afghan capital Kabul, and that the road ran by the Salang Pass. Wikipedia also names Kabul as the seat of Najibullah’s government. Both pages name Kabul. Hairatan, Termez, and Gromov are not shared, so the point is the capital both accounts name.',
   mapNote: 'Afghanistan, which the last Soviet troops left on 15 February 1989.',
   levels: {
     primary: {
@@ -4973,7 +4973,7 @@ export const pueblo1968: EraEvent = {
   fronts: ['asia'],
   countries: ['United States', 'North Korea'],
   figures: ['lloyd_bucher'],
-  note: 'Wikipedia names Wonsan as the port into which the ship was taken. History.com does not name Wonsan, so no point is drawn. Wikipedia gives a crew of 83 and says one man was killed. History.com says the commander and two others were wounded, then several more. Those counts are not used above. The distance of 16 miles is on the History.com page only. Lloyd Bucher is Captain Bucher on the Wikipedia page and Pueblo commander Bucher on the History.com page.',
+  note: 'Wikipedia names Wonsan as the harbour where the captured ship was held. History.com writes that the Pueblo was boarded and taken to Wonson, a spelling of that same North Korean port. Wikipedia gives a crew of 83 and says one man was killed. History.com says the commander and two others were wounded, then several more. Those counts are not used above. The distance of 16 miles is on the History.com page only. Lloyd Bucher is Captain Bucher on the Wikipedia page and Pueblo commander Bucher on the History.com page.',
   mapNote: 'The coast of North Korea, where patrol boats seized the USS Pueblo on 23 January 1968.',
   levels: {
     primary: {
@@ -5529,7 +5529,7 @@ export const oslo1993: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Israel'],
   figures: ['mahmoud_abbas'],
-  note: 'Wikipedia dates the Oslo I Accord to 13 September 1993 and places the signature in Washington, D.C., after secret negotiations in Oslo. History.com dates the ceremony to 13 September 1993 at the White House and names Shimon Peres and Mahmoud Abbas as the men who signed the Declaration of Principles. The Office of the Historian names Yitzhak Rabin and Mahmoud Abbas as the signers at the White House that day. Peres and Rabin are not the same signer, so the account above does not treat either of them as the sole pen. Rabin already has a life. Abbas is the signer named on the History.com page and on the Office page. A query for the White House returned the Washington office, a building in Moscow, and a city in Tennessee, so no coordinate is copied. Washington, as the signing city, is on the Wikipedia page only.',
+  note: 'Wikipedia dates the Oslo I Accord to 13 September 1993 and places the signature in Washington, D.C., after secret negotiations in Oslo. History.com’s Oslo Accords article says the accords were ratified in Washington, D.C., in 1993. The History.com day page dates the ceremony to 13 September 1993 at the White House and names Shimon Peres and Mahmoud Abbas as the men who signed the Declaration of Principles. The Office of the Historian names Yitzhak Rabin and Mahmoud Abbas as the signers at the White House that day. Peres and Rabin are not the same signer, so the account above does not treat either of them as the sole pen. Rabin already has a life. Abbas is the signer named on the History.com page and on the Office page. The White House query was mixed, so the point is the city Washington, which Wikipedia and History.com both name.',
   mapNote: 'The White House, where Israel and the PLO signed a Declaration of Principles on 13 September 1993.',
   story: {
     cause: 'Secret talks ran in Oslo. They gave Israel and the PLO a draft.',
@@ -5556,6 +5556,7 @@ export const oslo1993: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Oslo_Accords', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/this-day-in-history/september-13/israel-palestine-peace-accord-signed', publisher: 'History.com' },
+    { url: 'https://www.history.com/articles/oslo-accords', publisher: 'History.com' },
     { url: 'https://history.state.gov/milestones/1993-2000/oslo', publisher: 'Office of the Historian' },
   ],
 };
@@ -6847,6 +6848,39 @@ const placed = [
       { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Iraq-War', publisher: 'Britannica' },
       { url: 'https://en.wikipedia.org/wiki/2003_invasion_of_Iraq', publisher: 'Wikipedia' },
   ]
+  ),
+  placePoint(
+    'kabul_1989_place',
+    'Kabul',
+    'afghanistan_1989',
+    '1989-02-15',
+    'Soviet Union',
+    'On 15 February 1989 the last Soviet troops left Afghanistan, after an airlift from Kabul and a convoy to the frontier.',
+    34.5269503,
+    69.1850584,
+    afghanistan1989.sources,
+  ),
+  placePoint(
+    'wonsan_1968_place',
+    'Wonsan',
+    'pueblo_1968',
+    '1968-01-23',
+    'North Korea',
+    'On 23 January 1968 North Korean patrol boats seized the USS Pueblo and took the ship to Wonsan.',
+    39.1725946,
+    127.4284243,
+    pueblo1968.sources,
+  ),
+  placePoint(
+    'washington_1993_place',
+    'Washington',
+    'oslo_1993',
+    '1993-09-13',
+    'United States',
+    'On 13 September 1993 Israel and the PLO signed a Declaration of Principles at the White House in Washington.',
+    38.8950982,
+    -77.0363849,
+    oslo1993.sources,
   ),
   placePoint(
     'iran_1979_place',

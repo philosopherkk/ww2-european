@@ -243,6 +243,8 @@ import {
   ignacioZaragoza,
   lorencez,
   mukden1905,
+  mukden1905Place,
+  mukden1905Links,
   aspernEssling1809,
   aspernEssling1809Place,
   aspernEssling1809Links,
@@ -292,6 +294,8 @@ import {
   vonSteinmetz,
   frossard,
   friedland1807,
+  friedland1807Place,
+  friedland1807Links,
   bennigsen,
   dresden1813,
   dresden1813Place,
@@ -307,6 +311,8 @@ import {
   bagration,
   barclay,
   eylau1807,
+  eylau1807Place,
+  eylau1807Links,
   murat,
   augereau,
   berezina1812,
@@ -1042,9 +1048,9 @@ const round20: EraEpisode = {
   title: 'Ulm, Puebla, and Mukden',
   monthLabel: 'October 1805 – March 1905',
   events: [ulm1805, puebla1862, mukden1905],
-  lines: [ulm1805Place, puebla1862Place],
+  lines: [ulm1805Place, puebla1862Place, mukden1905Place],
   figures: [mack, ignacioZaragoza, lorencez],
-  links: [...ulm1805Links, ...puebla1862Links],
+  links: [...ulm1805Links, ...puebla1862Links, ...mukden1905Links],
 };
 
 const round21: EraEpisode = {
@@ -1092,9 +1098,9 @@ const round25: EraEpisode = {
   title: 'Friedland, Dresden, and Khartoum',
   monthLabel: 'June 1807 – January 1885',
   events: [friedland1807, dresden1813, khartoum1885],
-  lines: [dresden1813Place, khartoum1885Place],
+  lines: [friedland1807Place, dresden1813Place, khartoum1885Place],
   figures: [bennigsen, schwarzenberg, gordon],
-  links: [...dresden1813Links, ...khartoum1885Links],
+  links: [...friedland1807Links, ...dresden1813Links, ...khartoum1885Links],
 };
 
 const round26: EraEpisode = {
@@ -1102,9 +1108,9 @@ const round26: EraEpisode = {
   title: 'Eylau, Smolensk, and the Berezina',
   monthLabel: 'February 1807 – November 1812',
   events: [eylau1807, smolensk1812, berezina1812],
-  lines: [smolensk1812Place],
+  lines: [eylau1807Place, smolensk1812Place],
   figures: [murat, augereau, bagration, barclay, oudinot, eble],
-  links: [...smolensk1812Links],
+  links: [...eylau1807Links, ...smolensk1812Links],
 };
 
 const round27: EraEpisode = {
