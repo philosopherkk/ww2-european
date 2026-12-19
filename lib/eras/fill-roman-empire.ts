@@ -2018,6 +2018,58 @@ const lateranSynod313Place: EraLine = {
   ],
 };
 
+export const councilOfConstantinople381: EraEvent = {
+  id: 'council_of_constantinople_381',
+  date: '0381',
+  precision: 'year',
+  title: 'Theodosius convenes the second ecumenical council at Constantinople',
+  kind: 'diplomacy',
+  fronts: ['balkans'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: 'Wikipedia prints that the First Council of Constantinople was a council of Christian bishops convened in Constantinople in AD 381 by the Roman Emperor Theodosius I, that it met from May to July 381 in the Church of Hagia Irene, and that it confirmed the Nicene Creed, expanding the doctrine thereof to produce the Niceno-Constantinopolitan Creed, with 150 bishops attending and no representation of the Western Church. The 1911 Britannica prints that of the numerous ecclesiastical councils held at Constantinople the most important is the second ecumenical council of 381, in reality only a synod of bishops from Thrace, Asia and Syria, convened by Theodosius with a view to uniting the church upon the basis of the Orthodox faith, and that no Western bishop was present. The two records agree on the city, the year, and the convener; the Britannica prints no month, so the year stands. The city is the same as the modern Istanbul, whose coordinates this era already carries for the founding of the city.',
+  mapNote: 'Constantinople: the imperial city where Theodosius convened the second ecumenical council in 381, the bishops gathering from Thrace, Asia and Syria. The point marks the city itself, now called Istanbul.',
+  levels: {
+    primary: {
+      cause: 'After the Edict of Thessalonica made pro-Nicene faith the legal religion, Theodosius I called a council to unite the church.',
+      what: 'In 381 Theodosius convened the bishops at Constantinople, the second ecumenical council, drawn from the eastern provinces of Thrace, Asia and Syria.',
+      consequence: 'The council confirmed the Nicene Creed and expanded its doctrine into the creed that bears the city’s name.',
+    },
+    secondary: {
+      cause: 'The Edict of Thessalonica had established pro-Nicene Trinitarianism as the sole legal state religion, and Theodosius I sought a council that could unite the church upon the basis of the Orthodox faith.',
+      what: 'The council met from May to July 381 in the Church of Hagia Irene, a synod of bishops from Thrace, Asia and Syria with no Western bishop present, one hundred and fifty bishops in the count of the modern record. It confirmed the Nicene Creed, expanding the doctrine thereof, and dealt with sundry other matters.',
+      consequence: 'The creed that issued from the council bears the city’s name to this day, and the council took its place among the general councils, affirmed as ecumenical at Chalcedon in 451 for the Chalcedonian churches.',
+    },
+    university: {
+      cause: 'The edict that made the faith of Nicaea the only lawful religion of the state had issued in 380, and the emperor who had issued it turned next to the unsettled doctrine of the church itself. The assembly he summoned was no parliament of the whole church: the older account calls it in truth a synod only of bishops from Thrace, Asia, and Syria, with no voices from the West seated, and the newer tally places an hundred fifty fathers within its doors.',
+      what: 'The gathering held its sessions from May until July in the year 381 in the church of Hagia Irene at Constantinople, and its labour was the enlargement of the creed of Nicaea: the fathers confirmed that symbol and expanded its teaching concerning the Holy Spirit until the formula went forth which bears the name of the city, the Niceno-Constantinopolitan Creed, together with seven canons, of which three are disputed in the newer reckoning. Beside the creed the assembly ordered sundry matters of church government.',
+      consequence: 'The assembly took rank among the universal councils of Christendom; Chalcedon in 451 confirmed its ecumenical standing for the Chalcedonian obedience, and the creed born at Hagia Irene has been said and sung in Christian worship ever since, while the city that lent it its name kept the eastern capital until the fall of Constantinople itself.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/First_Council_of_Constantinople', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantinople,_Councils_of', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'The church needed one creed. The emperor called the bishops.',
+    what: 'About 150 bishops met at Constantinople in 381.',
+    consequence: 'The creed of Nicaea was expanded. The council was accepted.',
+  },
+};
+
+const councilOfConstantinople381Place: EraLine = {
+  id: 'council_of_constantinople_381_place',
+  name: 'Istanbul',
+  from: '0381',
+  to: '0381',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Empire',
+  summary: 'In 381 Theodosius I convened the second ecumenical council at Constantinople, the city now called Istanbul, where bishops from Thrace, Asia and Syria gave the creed its modern name.',
+  waypoints: [{ name: 'Istanbul', lat: 41.0063810, lng: 28.9758715 }],
+  sources: councilOfConstantinople381.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   bedriacum69,
   betar135,
@@ -2043,6 +2095,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   romulus_476,
   nicaeaCouncil325,
   edictThessalonica380,
+  councilOfConstantinople381,
   gratianLyon383,
   aquileia238,
   diocletianAbdication305,
@@ -2090,6 +2143,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   romulus476Place,
   nicaeaCouncil325Place,
   edictThessalonica380Place,
+  councilOfConstantinople381Place,
   gratianLyon383Place,
   aquileia238Place,
   diocletianAbdication305Place,
@@ -2120,6 +2174,7 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'romulus_476_place', eventId: 'romulus_476', at: 0 },
   { lineId: 'nicaea_council_325_place', eventId: 'nicaea_council_325', at: 0 },
   { lineId: 'edict_thessalonica_380_place', eventId: 'edict_thessalonica_380', at: 0 },
+  { lineId: 'council_of_constantinople_381_place', eventId: 'council_of_constantinople_381', at: 0 },
   { lineId: 'gratian_lyon_383_place', eventId: 'gratian_lyon_383', at: 0 },
   { lineId: 'aquileia_238_place', eventId: 'aquileia_238', at: 0 },
   { lineId: 'diocletian_abdication_305_place', eventId: 'diocletian_abdication_305', at: 0 },
