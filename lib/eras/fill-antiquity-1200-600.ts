@@ -1704,6 +1704,141 @@ export const josiahReform: EraEvent = {
   },
 };
 
+export const carthage814: EraEvent = {
+  id: 'carthage_814',
+  date: '-814',
+  precision: 'year',
+  title: 'Settlers from Tyre found Carthage',
+  kind: 'rising',
+  fronts: ['mediterranean'],
+  countries: ['Tyre', 'Carthage'],
+  figures: [],
+  note: 'The founding year is traditional. Timaeus, quoted by Livius, gives 814 or 813 BC, and Justin gives 825 BC. Excavation dating once looked younger than the texts, because the oldest pottery seemed to postdate the foundation, but radiocarbon dates applied from the 1990s place the oldest finds in the last quarter of the ninth century BC. Wikipedia credits the legendary queen Dido, also called Elissa, a fugitive from Tyre; Livius reads the first settlers as merchants and farmers rather than refugees.',
+  mapNote: 'Carthage on the coast of North Africa, east of the Lake of Tunis, is the site of the Phoenician foundation; the line runs from Tyre in Phoenicia, which the sources name as the home of the first settlers.',
+  levels: {
+    primary: {
+      cause: 'Tyre on the Phoenician coast was a trading city with colonies to spare, and its merchants sought new ground across the central Mediterranean.',
+      what: 'Settlers from Tyre crossed the sea and founded a new city on the African coast near modern Tunis, which the tradition dates to 814 BC.',
+      consequence: 'Carthage grew into the leading Phoenician city of the west and later built an empire of its own, rivalled only by Rome.',
+    },
+    secondary: {
+      cause: 'Tyre was among the great trading cities of Phoenicia, and its merchants ran family enterprises with fleets of their own. The search for new ground and safe trading posts pushed settlement westward across the central sea to the coast of North Africa.',
+      what: 'The first settlers came from Tyre, and legend made their leader the princess Elissa, also called Dido, who fled her brother the king after his murder of her husband. Timaeus dates the foundation to 814 or 813 BC, and Justin gives 825 BC. The city took a Phoenician name meaning the new city, because it was younger than nearby Utica.',
+      consequence: 'After Tyre fell to Babylon in 585 BC, Carthage led the Phoenician colonies of the west and built a maritime empire, whose struggle with Sicily and then Rome shaped the western Mediterranean for centuries.',
+    },
+    university: {
+      cause: 'Phoenician expansion was a network of family trading houses rather than a single royal programme, and Tyre held a practical monopoly over its western routes in the early first millennium BC. The settlement of Carthage grew out of that network: a colonial foundation that stayed tied to the mother city by trade, language, and cult, and that later inherited Tyre’s leading position once Babylon destroyed the old Phoenician capital in 585 BC.',
+      what: 'The chronology of the foundation is the contested part. Timaeus of Tauromenion gives 814 or 813 BC and Justin 825 BC, and for a time the excavations seemed to contradict the texts, because the oldest pottery looked younger than the traditional date. Radiocarbon dating applied from the 1990s placed the earliest finds in the last quarter of the ninth century BC, which reconciles the material record with the ancient chronology, though the figure of 814 remains a traditional anchor rather than a measured date. The legend of Elissa or Dido, a fugitive princess who bought as much land as an oxhide could cover and cut it into strips, belongs to the same foundation story; Livius reads the settlers as merchants and farmers rather than refugees.',
+      consequence: 'The colony became the head of the western Phoenician network after 585 BC and built a maritime dominion of its own, whose wars with Sicilian Greek cities and then with Rome decided the fate of the western Mediterranean. The foundation therefore matters less as a single date than as the opening move of a Carthaginian civilisation that outlived its mother city by three centuries.',
+    },
+  },
+  story: {
+    cause: 'Merchants of Tyre wanted new ground across the sea.',
+    what: 'They crossed the water. They built a new city on the African coast.',
+    consequence: 'The new city grew strong. It led the Phoenician towns of the west for ages.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Carthage',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.livius.org/articles/place/carthage/',
+      publisher: 'Livius.org',
+    },
+  ],
+};
+
+export const solon594: EraEvent = {
+  id: 'solon_594',
+  date: '-594',
+  precision: 'year',
+  title: 'Solon is chosen archon and remakes the laws of Athens',
+  kind: 'rising',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens'],
+  figures: [],
+  note: 'The year of the archonship rests on Diogenes Laertius via Sosicrates and is confirmed, the older encyclopedia notes, by statements in the Aristotelian Constitution of Athens; historians have also suggested 592, 591 and even 590 BC. The content of the reforms is argued: the Constitution of Athens says the Seisachtheia cancelled all debts public and private, whereas Androtion denies this and reads it as a reduction of interest rates and a debasement of the coinage.',
+  mapNote: 'Athens in Attica, the city whose laws Solon remade as chief magistrate in 594 BC; the reforms belong to the city itself, so a single site is marked and no route is drawn.',
+  levels: {
+    primary: {
+      cause: 'Athens was torn between rich landowners and poor farmers bound to the land, and the old law of Draco answered only part of the distress.',
+      what: 'In 594 BC the Athenians chose Solon as chief magistrate and gave him power to settle the crisis. He cancelled debts, freed the enslaved, and rewrote the laws.',
+      consequence: 'The shaking off of burdens eased the crisis without giving either side all it wanted. Athens kept arguing, but Solon’s laws stood as the base Athens built on.',
+    },
+    secondary: {
+      cause: 'In the late seventh century BC the distress in Attica reached its height: small farmers mortgaged their harvests and themselves, and Draco’s code, remembered for its severity, had proved inadequate for the poorer classes. Both sides summoned Solon, a poet and statesman of moderate standing, to find a remedy.',
+      what: 'Chosen archon in 594 BC, Solon received powers to settle the body politic. He repealed all of Draco’s laws except those on homicide, cancelled debts in the act later called the Seisachtheia, and opened the sovereign assembly to classes that had held no political existence before, while the archonship and treasurership stayed with the wealthiest. He also left Athens for ten years, visiting Egypt and Cyprus.',
+      consequence: 'The reforms met opposition and were not a democracy: offices stayed with the top classes, and the office of general was not yet part of them. Yet the debt relief earned Solon the name first champion of the people, and Demosthenes credited his laws with starting a golden age.',
+    },
+    university: {
+      cause: 'The evidence for Solon is late and scattered: his poems survive in fragments with interpolations, and documentation is scarce, so the reforms are reconstructed from later authors who disagree on details. The distress that called him in is real enough in the tradition — debt bondage, sold harvests, and a code of Draco remembered as harsh — but the shape of the answer is argued from the Constitution of Athens, Plutarch, and fragments rather than from a Solonian archive.',
+      what: 'The date of the archonship is usually fixed at 594 BC on the evidence of Diogenes Laertius drawing on Sosicrates, confirmed by the Constitution of Athens, though 592, 591 and 590 have been suggested. The central act, the Seisachtheia or shaking off of burdens, is disputed in its content: the Constitution says it cancelled all debts public and private, while Androtion, an elder contemporary, denies this and reads it as a reduction of interest rates and a debasement of the coinage, and the Constitution denies any connection between the coinage reform and relief of debtors. Solon’s classification of citizens by wealth opened the assembly and some offices to the second and third classes, while the archonship and treasurership stayed with the richest.',
+      consequence: 'What stands is a settlement, not a democracy: Solon gave the poorest a body against bondage and opened the assemblies, but kept the highest offices for the wealthy, and the office of general is not connected with his reform at all. His laws outlived the crisis. Aristotle called him the first champion of the people, Demosthenes tied a golden age to his codes, and later Athens counted its constitution back to the archon of 594 BC.',
+    },
+  },
+  story: {
+    cause: 'Poor farmers owed everything. The old law punished them. Athens called a wise man to judge.',
+    what: 'Solon became chief judge of the city. He wiped the debt boards. Enslaved people went free.',
+    consequence: 'The land eased. Athens argued on. Later Greeks honoured the wise judge.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Solon',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solon',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const nabonidus556: EraEvent = {
+  id: 'nabonidus_556',
+  date: '-556',
+  precision: 'year',
+  title: 'Nabonidus becomes the last native king of Babylon',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Babylon'],
+  figures: [],
+  note: 'Wikipedia gives the reign as 25 May 556 BC to 13 October 539 BC and says Nabonidus was proclaimed king, to his own apparent surprise, after the deposition and murder of Labashi-Marduk in a plot likely led by his son Belshazzar. The Iranica account of the Babylonian chronicles says the Nabonidus Chronicle narrates events beginning with the accession of 556 BC, and that the chronicle was composed, at least in part, under Cyrus, in a tone hostile to Nabonidus.',
+  mapNote: 'Babylon on the Euphrates is where Nabonidus was proclaimed king in 556 BC, opening the last reign of the Neo-Babylonian empire; the city kept its temples and its throne through the change.',
+  levels: {
+    primary: {
+      cause: 'The Neo-Babylonian throne had passed to Labashi-Marduk after Assyria fell, but his reign was short, and Babylon needed a king of stronger standing.',
+      what: 'In 556 BC Nabonidus was proclaimed king in Babylon. He began a reign of seventeen years, the last reign of the empire, and the last rule of a native Mesopotamian dynasty.',
+      consequence: 'The reign ended with the fall of Babylon to Cyrus in 539 BC. Nabonidus was the last native ruler of Mesopotamia, and with him closed thousands of years of Sumero-Akkadian kingship.',
+    },
+    secondary: {
+      cause: 'Nabonidus came to the throne after Labashi-Marduk, a short reign that ended quickly, in a plot likely led by Nabonidus’ own son Belshazzar. Nabonidus made no genealogical claims of kinship to previous kings, and his origins and title to the throne remain unclear in the surviving records, though he is known to have had a prominent career of some kind before he became king.',
+      what: 'The Nabonidus Chronicle, composed at least in part under Cyrus and hostile in tone, narrates events beginning with the accession of Nabonidus in 556 BC and ending after the Persian conquest of 539 BC. Wikipedia gives the reign as 25 May 556 to 13 October 539 BC. The king raised the status of the moon god Sîn, spent years in self-imposed exile at Tayma in Arabia from 552 to 543/542 BC, and left Belshazzar as regent in Babylonia.',
+      consequence: 'The reign closed the line of native Mesopotamian kings. In 539 BC Cyrus defeated the Babylonians at Opis, took Sippar, and occupied Babylon without a battle, and the chronicle records that the rites of the temples went on without interruption. Nabonidus was taken prisoner, and the last chapter of Sumero-Akkadian rule began with a conquest that left the city’s institutions intact.',
+    },
+    university: {
+      cause: 'Nabonidus is the hardest throne of the Neo-Babylonian house to place. He made no genealogical claim to the Chaldean dynasty, and the chronicle that records his accession was written, at least in part, under his conqueror Cyrus, in a tone hostile to him. What survives is a career of some kind before the kingship, a long reign broken by a self-chosen exile at Tayma in Arabia, and religious policies that later tradition read as unorthodoxy.',
+      what: 'The chronology rests on the Nabonidus Chronicle, which Iranica summarises as narrating events from the accession of 556 BC to the Persian conquest of 539 BC, with a campaign of Cyrus in the ninth regnal year, 547 BC, probably against Lydia, and a defeat at Opis in the seventeenth year. Wikipedia dates the reign 25 May 556 to 13 October 539 BC and names Belshazzar among his children, acting as regent during the years at Tayma. The king’s devotion to Sîn, set against the older Babylonian cult of Marduk, is the trait later sources single out, and his mother Adad-guppi came from Harran, where she served as a priestess of the moon god.',
+      consequence: 'The fall of 539 BC ended the last native dynasty of the region, and the chronicle’s notice that temple rites continued without interruption marks the Persian entry as a change of overlordship rather than a sack. Nabonidus himself was taken prisoner, and his fate after 539 is uncertain, with one tradition placing his death after 522 BC in Carmania. The reign is therefore the hinge between the old Mesopotamian temple economies and the Persian provincial order that replaced them, and the king’s religious unorthodoxy became a later proof that even the last native kings could be judged from the inside.',
+    },
+  },
+  story: {
+    cause: 'A new king sat on Babylon’s throne. The old royal house had no kin of his.',
+    what: 'In 556 BC Babylon accepted him as king. His reign was the last of its kind.',
+    consequence: 'Foreigners took the city in 539 BC. The temples kept their rites. The old line ended.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Nabonidus',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.iranicaonline.org/articles/babylonian-chronicles/',
+      publisher: 'Encyclopaedia Iranica',
+    },
+  ],
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   qarqar853,
   babylon689,
@@ -1729,6 +1864,9 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   megiddo609,
   tiglathPileserReforms,
   josiahReform,
+  carthage814,
+  solon594,
+  nabonidus556,
 ];
 
 export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [
@@ -1841,6 +1979,79 @@ const tiglathPileserReformsPlace: EraLine = {
   ],
 };
 
+/**
+ * Tyre to Carthage (-814), a sea march: Livius names Tyre as the home of the first
+ * settlers and Carthage as their foundation, and Wikipedia names Dido/Elissa of Tyre
+ * as the legendary founder. Coordinates reuse the cached Nominatim rows for Tyre
+ * (South Governorate) and Carthage (Tunis).
+ */
+const carthage814Place: EraLine = {
+  id: 'carthage_814_place',
+  name: 'Tyre to Carthage',
+  from: '-814',
+  to: '-814',
+  domain: 'sea',
+  routeKind: 'march',
+  mover: 'Tyre',
+  summary:
+    'Settlers from Tyre crossed the central Mediterranean and founded Carthage on the coast of North Africa, the colony the tradition dates to 814 BC.',
+  waypoints: [
+    { name: 'Tyre', lat: 33.2721211, lng: 35.1964023 },
+    { name: 'Carthage', lat: 36.8548083, lng: 10.3309924 },
+  ],
+  sources: [
+    { url: 'https://www.livius.org/articles/place/carthage/', publisher: 'Livius.org' },
+    { url: 'https://en.wikipedia.org/wiki/Carthage', publisher: 'Wikipedia' },
+  ],
+};
+
+/**
+ * Solon (-594), pinned at Athens: both the archon year and the reforms belong to the
+ * city itself, so a single site is marked. Coordinates reuse the cached Nominatim row
+ * for Athens, Attica.
+ */
+const solon594Place: EraLine = {
+  id: 'solon_594_place',
+  name: 'Athens',
+  from: '-594',
+  to: '-594',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary:
+    'Solon was chosen archon of Athens in 594 BC and used his powers to cancel debts and rewrite the laws of the city.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Solon', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solon',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Nabonidus (-556), pinned at Babylon: the accession and the last reign of the
+ * Neo-Babylonian empire belong to the city. Coordinates reuse the Babylon row already
+ * shipped in other chapters of this atlas.
+ */
+const nabonidus556Place: EraLine = {
+  id: 'nabonidus_556_place',
+  name: 'Babylon',
+  from: '-556',
+  to: '-556',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Babylon',
+  summary:
+    'Nabonidus was proclaimed king in Babylon in 556 BC, opening the last reign of the Neo-Babylonian empire.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nabonidus', publisher: 'Wikipedia' },
+    { url: 'https://www.iranicaonline.org/articles/babylonian-chronicles/', publisher: 'Encyclopaedia Iranica' },
+  ],
+};
+
 export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   olympia776Place,
   elamKassitePlace,
@@ -1866,6 +2077,9 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   babylon626Place,
   tiglathPileserReformsPlace,
   josiahReformPlace,
+  carthage814Place,
+  solon594Place,
+  nabonidus556Place,
 ];
 
 export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
@@ -1900,4 +2114,8 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'babylon_626_place', eventId: 'babylon_626', at: 0 },
   { lineId: 'tiglath_pileser_reforms_place', eventId: 'tiglath_pileser_reforms', at: 0 },
   { lineId: 'josiah_reform_place', eventId: 'josiah_reform', at: 0 },
+  { lineId: 'carthage_814_place', eventId: 'carthage_814', at: 0 },
+  { lineId: 'carthage_814_place', eventId: 'carthage_814', at: 1 },
+  { lineId: 'solon_594_place', eventId: 'solon_594', at: 0 },
+  { lineId: 'nabonidus_556_place', eventId: 'nabonidus_556', at: 0 },
 ];
