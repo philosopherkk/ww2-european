@@ -1438,6 +1438,61 @@ const pyrrhusArgos272Place: EraLine = {
   sources: pyrrhusArgos272.sources,
 };
 
+export const hyphasisMutiny326: EraEvent = {
+  id: 'hyphasis_mutiny_326',
+  date: '-326',
+  precision: 'year',
+  title: 'The Macedonian army mutinies at the Hyphasis and turns back',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Macedon', 'India'],
+  figures: ['alexander_iii'],
+  note: 'Wikipedia prints that the Beas marks the easternmost border of Alexander’s conquests in 326 BC, that his troops mutinied there refusing to go any further east, and that Alexander, after shutting himself in his tent for three days, gave in and raised twelve colossal altars to mark the limit; the 1911 Britannica prints that the Hyphasis (Beas) was reached and here the Macedonian army refused to go any farther. The Britannica does not print a year for the mutiny itself; its narrative places the refusal after the spring of 326 crossing into the Punjab, and the card dates the mutiny to 326 on Wikipedia’s explicit year.',
+  mapNote: 'Hyphasis: the river the Greeks called Hyphasis and the Beas is today, where in 326 BC the Macedonian army refused to go farther east; Wikipedia places the mutiny at Mukerian, and the point marks that town on the river’s course.',
+  levels: {
+    primary: {
+      cause: 'The march had carried the army to the easternmost water of the plan, and at the Beas the soldiers would not take one step more toward the Ganges.',
+      what: 'In 326 BC the Macedonian army mutinied at the Hyphasis and refused to go farther east; Alexander gave in after three days.',
+      consequence: 'The eastward push ended; the army turned home, and the altars raised at the river marked the limit of the conquests.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that the Beas marks the easternmost border of Alexander’s conquests in 326 BC and that his troops mutinied there, refusing to go any further east; the Britannica prints the same refusal in its narrative: the Hyphasis (Beas) was reached, and here the Macedonian army refused to go any farther.',
+      what: 'Wikipedia prints the three days in the tent and the yielding: when the mutiny did not cease Alexander gave in, raising twelve colossal altars to mark the limit and glory of the expedition; the Britannica prints the refusal as a single fact of the march, the Macedonian army refusing to go any farther.',
+      consequence: 'Wikipedia prints that the river still marks the easternmost border of the conquests; the Britannica prints the sequence that led to the refusal: the Punjab crossed, the petty towns stormed, and then the Hyphasis reached.',
+    },
+    university: {
+      cause: 'The Britannica prints the road: Perdiccas and Hephaestion had built a bridge over the Indus, and by this in the spring of 326 Alexander passed into the Punjab; Porus had saved his honour at the Hydaspes and was won as an ally; Alexander moved close under the hills, crossed the Hydraotes (Ravi), met hostile tribes again, and the storming of petty towns began anew, until the Hyphasis was reached.',
+      what: 'Wikipedia prints the mutiny and its end: the troops mutinied at Mukerian in 326 BC, refusing to go any further east; Alexander shut himself in his tent for three days, and when the mutiny did not cease he gave in, raising twelve colossal altars to mark the limit and glory of the expedition; the Britannica prints the refusal in one sentence, and prints the mortification of a king before whose imagination new vistas had just opened eastwards.',
+      consequence: 'The Britannica prints the sequel: Alexander reached Patala in the high summer that followed the refusal, and the narrative of the advance ends at that water; Wikipedia prints the lasting mark: the Beas still stands as the easternmost border of the conquests, the troops mutinied at Mukerian in 326 BC, and the altars raised at the river’s bank mark the point where the eastward push closed and the army turned its face home.',
+    },
+  },
+  story: {
+    cause: 'The march had gone on for years. At the great river the soldiers stopped.',
+    what: 'They refused to go farther east. Alexander shut himself in his tent for three days.',
+    consequence: 'He gave in and turned back. The river marked the end.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hyphasis', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Alexander_the_Great',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const hyphasisMutiny326Place: EraLine = {
+  id: 'hyphasis_mutiny_326_place',
+  name: 'Hyphasis',
+  from: '-326',
+  to: '-326',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Macedon',
+  summary: 'In 326 BC the Macedonian army mutinied at the Hyphasis, the river now called the Beas, and refused to go farther east.',
+  waypoints: [{ name: 'Hyphasis', lat: 31.9519585, lng: 75.6139939 }],
+  sources: hyphasisMutiny326.sources,
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   caudine321,
   sellasia222,
@@ -1458,6 +1513,7 @@ export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   asculum279,
   beneventum275,
   pyrrhusArgos272,
+  hyphasisMutiny326,
   ecbatana330,
   halicarnassus334,
   hephaestion324,
@@ -1471,6 +1527,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   asculum279Place,
   beneventum275Place,
   pyrrhusArgos272Place,
+  hyphasisMutiny326Place,
   granicus334March,
   issus333Place,
   tyre332Place,
@@ -1496,6 +1553,7 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'athens_307_place', eventId: 'athens_307', at: 0 },
   { lineId: 'beneventum_275_place', eventId: 'beneventum_275', at: 0 },
   { lineId: 'pyrrhus_argos_272_place', eventId: 'pyrrhus_argos_272', at: 0 },
+  { lineId: 'hyphasis_mutiny_326_place', eventId: 'hyphasis_mutiny_326', at: 0 },
   { lineId: 'asculum_279_place', eventId: 'asculum_279', at: 0 },
   { lineId: 'granicus_334_march', eventId: 'granicus_334', at: 0 },
   { lineId: 'granicus_334_march', eventId: 'granicus_334', at: 1 },
