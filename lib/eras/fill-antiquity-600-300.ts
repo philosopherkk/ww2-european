@@ -3156,6 +3156,171 @@ const peaceNicias421Place: EraLine = {
   ],
 };
 
+export const peloponnesianWar431: EraEvent = {
+  id: 'peloponnesian_war_431',
+  date: '-431',
+  precision: 'year',
+  title: 'The Peloponnesian War begins',
+  kind: 'invasion',
+  fronts: ['greece_and_aegean'],
+  countries: ['Sparta', 'Athens'],
+  figures: [],
+  note: 'The 1911 Britannica article and the livius concept page agree on 431 BC and on Archidamus leading the invasion of Attica. The former adds a herald and the siege of Oenoe; the latter names Archidamus II and dates a second invasion to 430. The card keeps the year and fixes no day.',
+  mapNote: 'Athens is the city whose farmland the Spartan king Archidamus invaded when the long war between Sparta and Athens opened in 431 BCE.',
+  levels: {
+    primary: {
+      cause: 'In 431 BC Sparta led her Peloponnesian allies to war against Athens, and the fighting opened in the Athenian countryside.',
+      what: 'King Archidamus marched a Spartan army into Attica and began to waste the farms, while the Athenians kept to their city and their walls.',
+      consequence: 'The struggle grew into a war that lasted until 404 BC, when Athens surrendered and lost her empire.',
+    },
+    secondary: {
+      cause: 'After the Persian wars the two great Greek powers had divided the Greek world between them, and their rivals grew jealous. Sparta and her allies demanded that Athens undo her empire, Athens refused, and the quarrel passed into war in 431 BC.',
+      what: 'Archidamus assembled the Spartan host, sent a herald ahead to announce his coming, and marched into Attica, besieging the frontier town of Oenoe. Pericles counselled the Athenians to abandon the country, drive the people behind the long walls, and trust their fleet for supplies.',
+      consequence: 'The invader wasted much of the Attic farmland in the years that followed, while Athenian squadrons raided Peloponnesian shores. The war settled into a long contest of walls, harbours and sea power that would exhaust both sides.',
+    },
+    university: {
+      cause: 'The outbreak belongs to the long rivalry between the land power of the Peloponnese and the sea power of Athens. Thucydides traced the immediate quarrels to Corinth and the revolt of Potidaea, but the deeper cause was the growth of the Athenian empire and the fear it bred among the Peloponnesian states. When Sparta voted for war, her allies followed, and in 431 BC the Spartan king Archidamus II carried the army into Attica.',
+      what: 'The campaign of 431 set the pattern the war would keep. Archidamus ravaged the Attic farmland with method, but Pericles held his citizens inside the Long Walls and let the country be wasted rather than risk the hoplite army in a pitched battle. Athenian squadrons answered with raids along the Peloponnesian coast, and the two sides measured strength not in set pieces but in harvests, walls and command of the sea. Plague would soon thicken the cost.',
+      consequence: 'The opening invasion fixed the shape of the years that followed. Attica was wasted season after season, the countryside emptied into the city, and the burden fell on sea trade and the imperial treasury. When peace came in 404 BC it came with the long walls destroyed, the fleet reduced, and an oligarchy planted by Sparta, a settlement the first spring of the war had already made possible.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Peloponnesian_War',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+    { url: 'https://www.livius.org/articles/concept/peloponnesian-war/', publisher: 'Livius.org' },
+  ],
+  story: {
+    cause: 'Sparta and Athens fell to war in 431 BC.',
+    what: 'The Spartan king led his army into Athenian farmland.',
+    consequence: 'The two powers would fight a long and costly war.',
+  },
+};
+
+export const corinthianWar395: EraEvent = {
+  id: 'corinthian_war_395',
+  date: '-395',
+  precision: 'year',
+  title: 'The Corinthian War breaks out',
+  kind: 'diplomacy',
+  fronts: ['greece_and_aegean'],
+  countries: ['Sparta', 'Athens', 'Corinth', 'Thebes', 'Argos'],
+  figures: ['agesilaus_ii'],
+  note: 'Wikipedia dates the war 395–387 BC and the Britannica article 395 to 386 BCE; both agree on 395 BC as the opening year, on the coalition of Thebes, Athens, Corinth and Argos, and on the Persian backing. The card keeps the opening year and does not fix the closing one.',
+  mapNote: 'Corinth is the Isthmian city where the anti-Spartan league met in 395 BCE, and the war took its name from it.',
+  levels: {
+    primary: {
+      cause: 'Spartan mastery after the great war weighed heavily on Greece, and Corinth, Thebes, Argos and Athens resolved to throw it off. Their league opened war in 395 BC.',
+      what: 'The four powers made an alliance and set their war council at Corinth, which gave the war its name, and they struck while Agesilaus was away campaigning in Asia.',
+      consequence: 'The fighting ran on for years. Sparta was strained but not beaten, and the league finally made peace in 387 BC under pressure from Persia.',
+    },
+    secondary: {
+      cause: 'The cities that had helped Sparta win the great war found the victory harsh. Corinth and Thebes had not been rewarded as they expected, and Athens resented the Spartan settlement. With the Spartan king Agesilaus campaigning in Asia against Persia, the disaffected powers saw their moment, and in 395 BC they combined.',
+      what: 'Thebes, Athens, Corinth and Argos forged their alliance with the goal of ending Spartan hegemony over Greece, and the Achaemenid Empire counted itself among their backers, supplying treasure for the fight. The allies held their war council at Corinth on the Isthmus, and the conflict took its name from that city.',
+      consequence: 'Sparta held her ground on land, winning at Nemea and Coronea, but her fleet was destroyed off Cnidus by the Persian squadron fighting for the allies. Sparta gave up her dream of sea power, and the war dragged on until Persian gold changed sides.',
+    },
+    university: {
+      cause: 'The war belongs to the collapse of Spartan hegemony after the Peloponnesian War. Sparta’s former allies had not been rewarded as they expected, and Athens, though defeated, remained a great sea power. The dissatisfaction ran deepest at Corinth and Thebes, and it was the absence of the Spartan king that opened the moment: Agesilaus II was campaigning in Asia Minor against the Great King when the anti-Spartan league was formed.',
+      what: 'The coalition comprised Thebes, Athens, Corinth and Argos, and it counted the Achaemenid Empire among its backers, a Persia willing to pay for war against the power that had once threatened Greece. The war council sat at Corinth, and the conflict takes its name from that city. Sparta answered with commanders of the old war, among them Lysander and Antalcidas, while the allies found leadership in the sailor Conon, the Persian satrap Pharnabazus and the soldier Iphicrates.',
+      consequence: 'The war ended under Persian pressure, as it had begun. Sparta won on land at Nemea and Coronea, but her fleet was ruined off Cnidus and Athens rebuilt her sea power. When Persia withdrew its subsidies and turned to Sparta, the allies had no choice but peace. The King’s Peace of 387 BC, dictated by Artaxerxes II, closed the war and returned the Greek cities of Asia to Persian rule.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Corinthian-War',
+      publisher: 'Britannica',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Corinthian_War', publisher: 'Wikipedia' },
+  ],
+  story: {
+    cause: 'The Greek cities grew weary of Spartan control.',
+    what: 'They joined an alliance at the city of Corinth.',
+    consequence: 'So began a long war against the Spartan power.',
+  },
+};
+
+export const thirtyTyrants404: EraEvent = {
+  id: 'thirty_tyrants_404',
+  date: '-404',
+  precision: 'year',
+  title: 'The Thirty Tyrants rule Athens',
+  kind: 'rising',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens', 'Sparta'],
+  figures: ['thrasybulus'],
+  note: 'Wikipedia gives the rule as 404 to 403 BC and calls it eight months long; Xenophon describes the choice of the thirty men to frame the laws without a year of his own. The card keeps 404 BC as the opening year, and the end in 403 BC follows the encyclopedia account.',
+  mapNote: 'Athens is the city where a board of thirty men, backed by Sparta, ruled for eight months after the great war ended.',
+  levels: {
+    primary: {
+      cause: 'Athens surrendered to Sparta in 404 BC, and the terms demanded a government shaped to Sparta’s liking. A board of thirty men was set over the city.',
+      what: 'The Thirty governed with Spartan support and a garrison at the Piraeus. Many citizens were killed or driven out, and the rule grew cruel and afraid.',
+      consequence: 'The regime lasted barely a year. Exiles led by Thrasybulus rose against it, Critias fell in the fighting, and the democracy was restored in 403 BC.',
+    },
+    secondary: {
+      cause: 'When Athens surrendered in 404 BC the peace terms broke her defences, recalled her exiles and left her government to be shaped by Sparta. The new order was an oligarchy, and its leaders were the men Sparta trusted after the long war.',
+      what: 'The Thirty drew their authority from Lysander and from the Spartan garrison that held the harbour of Piraeus. They governed by decree and by fear, with a board of Eleven prison magistrates and ten rulers set over the harbour. Opposition was tried and punished, wealthy citizens were killed for their property, and many democrats fled into exile.',
+      consequence: 'The rule lasted about eight months. In 403 BC exiles under Thrasybulus rose against the government, the fighting killed Critias its ringleader, and the Thirty fell. An amnesty followed, though the Thirty, the Eleven and the ten of Piraeus were named as exceptions.',
+    },
+    university: {
+      cause: 'The regime of the Thirty belongs to the settlement that ended the Peloponnesian War. Sparta had won, and she used her victory to remake the Athenian constitution in the form she trusted least: a narrow oligarchy answerable to herself. Xenophon records that the thirty men were chosen to frame the laws, and the encyclopedia account describes the surrender terms that made such a government possible, including the destruction of the long walls and the reduction of the fleet.',
+      what: 'With Lysander’s backing and a Spartan garrison at Piraeus the Thirty governed by decree and by fear. Their instruments included the Eleven, the prison magistrates, and ten rulers placed over the harbour. The killing of citizens and the confiscation of property marked the rule, and the name by which history calls them, the Thirty Tyrants, reflects the judgment passed on them. Theramenes, one of their own number, was accused of conspiracy by Critias and forced to drink hemlock before the end.',
+      consequence: 'The end came quickly once the exiles gathered. Thrasybulus and his men took up position against the government, and the fighting at the city’s edge killed Critias, the ringleader. The Thirty fell, and a democracy was set up again in 403 BC under a compromise that granted amnesty to all but the worst offenders. The episode left Athens with a lasting distrust of imposed oligarchies, and a memory Sparta could not wholly control.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Thirty_Tyrants', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0206%3Abook%3D2%3Achapter%3D3',
+      publisher: 'Perseus Digital Library',
+    },
+  ],
+  story: {
+    cause: 'Athens lost the war, and Sparta chose her rulers.',
+    what: 'Thirty men governed the city with cruel power.',
+    consequence: 'After a year the democracy returned to Athens.',
+  },
+};
+
+const peloponnesianWar431Place: EraLine = {
+  id: 'peloponnesian_war_431_place',
+  name: 'Athens',
+  from: '-431',
+  to: '-431',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Sparta',
+  summary: 'In 431 BC the Spartan king Archidamus led his army into Attica, opening the invasion that began the great war.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: peloponnesianWar431.sources,
+};
+
+const corinthianWar395Place: EraLine = {
+  id: 'corinthian_war_395_place',
+  name: 'Corinth',
+  from: '-395',
+  to: '-395',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Corinth',
+  summary: 'In 395 BC Thebes, Athens, Corinth and Argos formed their anti-Spartan alliance at Corinth, and the war took the city’s name.',
+  waypoints: [{ name: 'Corinth', lat: 37.9385413, lng: 22.9273768 }],
+  sources: corinthianWar395.sources,
+};
+
+const thirtyTyrants404Place: EraLine = {
+  id: 'thirty_tyrants_404_place',
+  name: 'Athens',
+  from: '-404',
+  to: '-404',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Sparta',
+  summary: 'In 404 BC Sparta set an oligarchy of thirty citizens over Athens, a rule that lasted barely eight months.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: thirtyTyrants404.sources,
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   sphacteria425,
   eurymedon466,
@@ -3202,6 +3367,9 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   themistoclesOstracism471,
   philipIIThrone359,
   peaceNicias421,
+  peloponnesianWar431,
+  corinthianWar395,
+  thirtyTyrants404,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -3499,6 +3667,9 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   themistoclesOstracism471Place,
   philipIIThrone359Place,
   peaceNicias421Place,
+  peloponnesianWar431Place,
+  corinthianWar395Place,
+  thirtyTyrants404Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -3563,4 +3734,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'themistocles_ostracism_471_place', eventId: 'themistocles_ostracism_471', at: 0 },
   { lineId: 'philip_ii_throne_359_place', eventId: 'philip_ii_throne_359', at: 0 },
   { lineId: 'peace_nicias_421_place', eventId: 'peace_nicias_421', at: 0 },
+  { lineId: 'peloponnesian_war_431_place', eventId: 'peloponnesian_war_431', at: 0 },
+  { lineId: 'corinthian_war_395_place', eventId: 'corinthian_war_395', at: 0 },
+  { lineId: 'thirty_tyrants_404_place', eventId: 'thirty_tyrants_404', at: 0 },
 ];
