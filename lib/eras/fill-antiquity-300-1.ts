@@ -759,7 +759,7 @@ export const aegates241: EraEvent = {
   fronts: ['mediterranean'],
   countries: ['Roman Republic', 'Carthage'],
   figures: ['gaius_lutatius_catulus'],
-  note: 'Wikipedia says Quintus Valerius Falto commanded during the battle, while Gaius Lutatius Catulus held overall authority, and it places the fighting off Aegusa, modern Favignana, and west of Phorbantia, modern Levanzo. Livius writes that Lutatius Catulus defeats Hanno at the Aegates Islands on 10 March, then negotiates peace with Gesco, and calls Sicily the first Roman province. Those modern island names and Falto’s role on the day are not in the Livius chronology. The archipelago centre was not used as a town.',
+  note: 'Wikipedia says Quintus Valerius Falto commanded during the battle, while Gaius Lutatius Catulus held overall authority, and it places the fighting off Aegusa, modern Favignana, and west of Phorbantia, modern Levanzo. Livius writes that Lutatius Catulus defeats Hanno at the Aegates Islands on 10 March, then negotiates peace with Gesco, and calls Sicily the first Roman province. Those modern island names and Falto’s role on the day are not in the Livius chronology. The map line pins the archipelago centre as a sea waypoint for the battle rather than as a town.',
   mapNote: 'The Aegates Islands are where Lutatius Catulus’s fleet defeated Hanno on 10 March 241 BCE, after which Sicily passed to Rome.',
   levels: {
     primary: {
@@ -1542,6 +1542,19 @@ const mylae260Place: EraLine = {
   sources: mylae260.sources,
 };
 
+const aegates241Place: EraLine = {
+  id: 'aegates_241_place',
+  name: 'Aegates Islands',
+  from: '-241-03-10',
+  to: '-241-03-10',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In March 241 BC the Roman fleet under Lutatius Catulus defeated Hanno among the Aegates Islands off western Sicily.',
+  waypoints: [{ name: 'Aegates Islands', lat: 37.9298278, lng: 12.3019147 }],
+  sources: aegates241.sources,
+};
+
 const ecnomus256March: EraLine = {
   id: 'ecnomus_256_march',
   name: 'Lilybaeum to Heraclea Minoa',
@@ -1580,6 +1593,7 @@ export const ANTIQUITY_300_1_LINES: EraLine[] = [
   lilybaeum250Place,
   tunes255Place,
   mylae260Place,
+  aegates241Place,
   ecnomus256March,
   drepana249March,
   carthage146Place,
@@ -1601,6 +1615,7 @@ export const ANTIQUITY_300_1_LINKS: EraLink[] = [
   { lineId: 'lilybaeum_250_place', eventId: 'lilybaeum_250', at: 0 },
   { lineId: 'tunes_255_place', eventId: 'tunes_255', at: 0 },
   { lineId: 'mylae_260_place', eventId: 'mylae_260', at: 0 },
+  { lineId: 'aegates_241_place', eventId: 'aegates_241', at: 0 },
   { lineId: 'ecnomus_256_march', eventId: 'ecnomus_256', at: 0 },
   { lineId: 'ecnomus_256_march', eventId: 'ecnomus_256', at: 1 },
   { lineId: 'drepana_249_march', eventId: 'drepana_249', at: 0 },
