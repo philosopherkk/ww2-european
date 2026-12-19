@@ -1549,6 +1549,45 @@ const hyphasisMutiny326Place: EraLine = {
   sources: hyphasisMutiny326.sources,
 };
 
+export const utica240: EraEvent = {
+  id: 'utica_240',
+  date: '-240',
+  precision: 'year',
+  title: 'The siege of Utica during the mercenary revolt',
+  kind: 'siege',
+  fronts: ['africa'],
+  countries: ['Carthage'],
+  figures: [],
+  note: 'The Wikipedia article prints the siege without a year: Utica refused to join the rebellion, the Libu forces led by Spendius and Matho laid siege to Utica and nearby Hippocritae, and the Carthaginian generals Hanno and Hamilcar raised it. The Livius place article prints the revolt as 240 to 238 BCE and places the siege of Utica within that window, crediting Hamilcar Barca and Hanno the Great with the relief. The card uses 240 BCE, the opening of the Livius window. Both accounts end the same way: after the relief, Utica sided with the rebels, and the revolt was suppressed.',
+  mapNote: 'Utica, the old Punic city in North Africa, is marked at its ruined site inland in the Bizerte governorate; the Wikipedia article places the remains away from the coast where the city once lay, and the point marks the ruins. A single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Utica refused to join the revolt of Carthage’s mercenaries, and the rebel forces came against the city.',
+      what: 'The Libu forces under Spendius and Matho laid siege to Utica and nearby Hippocritae, and the Carthaginian generals Hanno and Hamilcar raised the siege.',
+      consequence: 'Utica defected to the rebels after the relief, and the revolt was suppressed in the end.',
+    },
+    secondary: {
+      cause: 'The revolt broke out after Carthage lost Sicily in the First Punic War. Utica, the old Punic city that had refused to join the rebellion, stood as a loyal point near the rebel lands, and the Libu forces under Spendius and Matho turned against it and the nearby Hippocritae.',
+      what: 'The Wikipedia article prints the course: Utica refused to participate, so the Libu forces laid siege to Utica and nearby Hippocritae; the Carthaginian generals Hanno and Hamilcar came to the city’s defence and managed to raise the siege. After the relief came the severest blow: the defection of Hippacritae and Utica, cities that had never shown Carthage hostility. The Livius place article prints the same relief: Hamilcar Barca and Hanno the Great liberated Utica, after which Utica sided with the rebels.',
+      consequence: 'The relief did not hold the city. The defection of Hippacritae and Utica followed, the two cities the accounts single out as the severest blow to Carthage, and the Livius place article prints the end of the whole revolt: after Utica sided with the rebels, the revolt was suppressed.',
+    },
+    university: {
+      cause: 'Carthage lost Sicily to Rome in the First Punic War, and the mercenaries it had hired turned on their employers. The revolt spread through the Libyan towns, and Utica — the old Punic city the Livius place article calls perhaps the oldest settlement in Africa — refused to join it. Loyalty to Carthage placed the city against the rebel Libu forces under Spendius and Matho, and the war for the African towns began at Utica’s gates.',
+      what: 'The two accounts agree on the shape. The Wikipedia article prints the siege of Utica and nearby Hippocritae by the Libu forces under Spendius and Matho, the relief by the Carthaginian generals Hanno and Hamilcar, and then the defection of Hippacritae and Utica as the severest blow, the cities having never given Carthage a sign of hostility. The Livius place article prints the same relief by Hamilcar Barca and Hanno the Great within a revolt it dates 240 to 238 BCE, and records that Utica sided with the rebels after being liberated.',
+      consequence: 'The relief won the field but not the city: Utica changed sides after the siege was raised, and the revolt ran its course through the African towns before suppression. The Livius article dates the whole rising 240 to 238 BCE, the window the card uses for its year. Utica outlived the war it nearly lost: after Carthage’s fall the city became an important Roman colony for seven centuries, and its ruins stand inland, not on the coast where the city once lay.',
+    },
+  },
+  story: {
+    cause: 'Hired soldiers turned on Carthage. One African city stayed loyal.',
+    what: 'Spendius and Matho attacked the walls. Hamilcar and Hanno drove them off.',
+    consequence: 'The victory proved hollow. The town joined the uprising anyway.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Utica,_Tunisia', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/place/utica/', publisher: 'Livius.org' },
+  ],
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   caudine321,
   sellasia222,
@@ -1574,9 +1613,26 @@ export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   ecbatana330,
   halicarnassus334,
   hephaestion324,
+  utica240,
 ];
 
 export const ALEXANDERS_WORLD_FIGURES: EraFigure[] = [porus, ptolemyIv, antiochusIii, cleomenesIii, philopoemen];
+
+const utica240Place: EraLine = {
+  id: 'utica_240_place',
+  name: 'Utica',
+  from: '-240',
+  to: '-240',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Carthage',
+  summary: 'In 240 BCE the rebel siege of Utica was raised by the Carthaginian generals Hanno and Hamilcar; the point marks the Punic city’s ruined site inland in Bizerte.',
+  waypoints: [{ name: 'Utica', lat: 37.0565361, lng: 10.0621410 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Utica,_Tunisia', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/place/utica/', publisher: 'Livius.org' },
+  ],
+};
 
 export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   sellasia222Place,
@@ -1603,6 +1659,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   ecbatana330Place,
   halicarnassus334Place,
   hephaestion324Place,
+  utica240Place,
 ];
 
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
@@ -1638,4 +1695,5 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'ecbatana_330_place', eventId: 'ecbatana_330', at: 0 },
   { lineId: 'halicarnassus_334_place', eventId: 'halicarnassus_334', at: 0 },
   { lineId: 'hephaestion_324_place', eventId: 'hephaestion_324', at: 0 },
+  { lineId: 'utica_240_place', eventId: 'utica_240', at: 0 },
 ];
