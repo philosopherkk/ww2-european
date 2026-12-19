@@ -706,6 +706,48 @@ export const memphis671: EraEvent = {
   },
 };
 
+export const babylon648: EraEvent = {
+  id: 'babylon_648',
+  date: '-648',
+  precision: 'year',
+  title: 'The siege of Babylon ends the civil war',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Assyria', 'Babylon'],
+  figures: ['ashurbanipal'],
+  note: 'Wikipedia dates the rebellion to 652 and the death of Shamash-shum-ukin to Ashurbanipal’s siege of Babylon in 648; the survey prints the fall of the city as 648/647 BCE and names Kandalu, an Assyrian official, placed on the Babylonian throne. The tradition of suicide by fire or self-immolation in the palace is reported as traditional belief, while the contemporary records say only that he met a cruel death and that the gods consigned him to fire and destroyed his life.',
+  mapNote: 'The point sits at Babylon, the city the siege closed and the fire gutted; the line marks where the civil war ended.',
+  levels: {
+    primary: {
+      cause: 'Ashurbanipal and his brother Shamash-shum-ukin ruled Assyria and Babylon as partners, but the brother grew restless and gathered enemies of the crown.',
+      what: 'In 652 BC the revolt opened; Ashurbanipal marched south, and the war ended with the siege of Babylon, the fall of the city, and the death of the rebel king in 648 BC.',
+      consequence: 'Babylon answered to Assyria alone, and the civil war drained the two kingdoms that had fought as one.',
+    },
+    secondary: {
+      cause: 'Esarhaddon had decreed that his youngest son Shamash-shum-ukin should be king of Babylon, and Ashurbanipal ordered a great coronation festival for his ascension, with the statue of the god Marduk returned to the people. The partnership did not hold: the brother took Assyrian villages and outposts and claimed them in the name of Babylon.',
+      what: 'In 652 BCE he openly rebelled, and when Ashurbanipal marched his army to the region the war that followed ended at Babylon. The city fell, and a great fire also spread within Babylon. The manner of the rebel’s death is preserved as tradition: the belief that he stepped into the flames or set himself and his family on fire in his palace, against the older records, which say only that he met a cruel death and that the gods consigned him to fire and destroyed his life.',
+      consequence: 'The survey says Ashurbanipal then set an Assyrian government official named Kandalu on the throne of Babylon, ending the rebel line without restoring a king of the rebel’s own house.',
+    },
+    university: {
+      cause: 'The dossier of the civil war is thin where it matters most. The dynasty history dates the rebellion to 652 and the king’s death to the siege of Babylon in 648; the survey prints the fall of the city as 648/647 BCE. The coalition the brother assembled is named only in general terms, and the manner of his death survives as tradition rather than as a text.',
+      what: 'Three details survive the silence. The first is the fire, which also spread within Babylon at the time of the city’s fall. The second is the appointment: the survey says Ashurbanipal set an Assyrian government official named Kandalu on the throne of Babylon, turning the rebel’s capital into a province answered from Nineveh. The third is the timing: at the same time Babylon fell, Elam erupted in civil war, the king of Elam had died and factions fought for the throne, and Ashurbanipal drove his army again into Elam, where Elamite cities burned.',
+      consequence: 'The civil war is the hinge between the empire’s height and its fall. Ashurbanipal came out of it the stronger king, but the war had broken the partnership that held Babylonia, and the rebel’s capital answered now to an Assyrian official. At the same time Babylon fell, Elam erupted in civil war, and Ashurbanipal drove his army again into Elam, where Elamite cities burned.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ashurbanipal', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Ashurbanipal/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+  story: {
+    cause: 'The brother kings quarrelled. Shamash-shum-ukin rebelled against Assyria.',
+    what: 'Ashurbanipal besieged Babylon. The city fell in 648, and the rebel king died.',
+    consequence: 'The civil war ended. Babylon answered to Assyria now.',
+  },
+};
+
 export const susa647: EraEvent = {
   id: 'susa_647',
   date: '-647',
@@ -949,6 +991,26 @@ const memphis671Place: EraLine = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Esarhaddon', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Esarhaddon', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const babylon648Place: EraLine = {
+  id: 'babylon_648_place',
+  name: 'Babylon',
+  from: '-648',
+  to: '-648',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary:
+    'The siege of Babylon ended the civil war in 648 BC; the city fell and a great fire spread within it.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ashurbanipal', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Ashurbanipal/',
+      publisher: 'World History Encyclopedia',
+    },
   ],
 };
 
@@ -1529,6 +1591,7 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   memphis671,
   thebes663,
   susa647,
+  babylon648,
   halys585,
   olympia776,
   pheidonOlympia668,
@@ -1665,6 +1728,7 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   memphis671Place,
   thebes663Place,
   susa647Place,
+  babylon648Place,
   ashur614Place,
   nineveh612Place,
   ashurNineveh612,
@@ -1696,6 +1760,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
   { lineId: 'memphis_671_place', eventId: 'memphis_671', at: 0 },
   { lineId: 'susa_647_place', eventId: 'susa_647', at: 0 },
+  { lineId: 'babylon_648_place', eventId: 'babylon_648', at: 0 },
   { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 0 },
   { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 1 },
   { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 2 },
