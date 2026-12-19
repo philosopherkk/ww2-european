@@ -7227,19 +7227,23 @@ const aleppo2016PlaceLinks: EraLink[] = [
 
 const kyrenia1974Place: EraLine = {
   id: 'kyrenia_1974_place',
-  name: 'Kyrenia',
+  name: 'Kyrenia and Nicosia',
   from: '1974-07-20',
   to: '1974-07-20',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Turkey',
-  summary: 'On 20 July 1974 Turkish troops landed at Kyrenia and opened the invasion of Cyprus.',
-  waypoints: [{ name: 'Kyrenia', lat: 35.3396291, lng: 33.3205287 }],
+  summary: 'On 20 July 1974 Turkish troops landed at Kyrenia, and the fighting of that invasion also ran into Nicosia.',
+  waypoints: [
+    { name: 'Kyrenia', lat: 35.3396291, lng: 33.3205287 },
+    { name: 'Nicosia', lat: 35.1746503, lng: 33.3638783 },
+  ],
   sources: cyprus1974.sources,
 };
 
 const kyrenia1974PlaceLinks: EraLink[] = [
   { lineId: 'kyrenia_1974_place', eventId: 'cyprus_1974', at: 0 },
+  { lineId: 'kyrenia_1974_place', eventId: 'cyprus_1974', at: 1 },
 ];
 
 const berlinAirlift1948Place: EraLine = {

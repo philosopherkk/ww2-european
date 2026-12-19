@@ -4004,14 +4004,18 @@ export const marquisDeContades: EraFigure = {
 
 export const minden1759Place: EraLine = {
   id: 'minden_1759_place',
-  name: 'Minden',
+  name: 'Minden to Kassel',
   from: '1759-08-01',
   to: '1759-08-01',
   domain: 'land',
-  mover: 'Brunswick',
+  routeKind: 'march',
+  mover: 'France',
   summary:
-    'On 1 August 1759 Prince Ferdinand of Brunswick defeated Marshal Contades at Minden.',
-  waypoints: [{ name: 'Minden', lat: 52.2881045, lng: 8.9168852 }],
+    'On 1 August 1759 Prince Ferdinand of Brunswick defeated Marshal Contades at Minden, and the French then withdrew to Kassel.',
+  waypoints: [
+    { name: 'Minden', lat: 52.2881045, lng: 8.9168852 },
+    { name: 'Kassel', lat: 51.3157833, lng: 9.4978479 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Minden', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-minden/', publisher: 'British Battles' },
@@ -4020,6 +4024,7 @@ export const minden1759Place: EraLine = {
 
 export const minden1759Links: EraLink[] = [
   { lineId: 'minden_1759_place', eventId: 'minden_1759', at: 0 },
+  { lineId: 'minden_1759_place', eventId: 'minden_1759', at: 1 },
 ];
 
 export const prestonpans1745: EraEvent = {
@@ -4865,19 +4870,23 @@ export const ducDeBroglie: EraFigure = {
 
 export const vellinghausen1761Place: EraLine = {
   id: 'vellinghausen_1761_place',
-  name: 'Vellinghausen',
+  name: 'Vellinghausen and Lippstadt',
   from: '1761-07-15',
   to: '1761-07-16',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Hanover',
-  summary: 'On 15 and 16 July 1761 Ferdinand of Brunswick’s allied army defeated the French under Broglie and Soubise at Vellinghausen on the Lippe.',
-  waypoints: [{ name: 'Vellinghausen', lat: 51.6651475, lng: 7.9833679 }],
+  summary: 'On 15 and 16 July 1761 Ferdinand of Brunswick’s allied army defeated Broglie and Soubise at Vellinghausen, holding the approach to Lippstadt.',
+  waypoints: [
+    { name: 'Vellinghausen', lat: 51.6651475, lng: 7.9833679 },
+    { name: 'Lippstadt', lat: 51.6747074, lng: 8.3471940 },
+  ],
   sources: vellinghausen1761.sources,
 };
 
 export const vellinghausen1761Links: EraLink[] = [
   { lineId: 'vellinghausen_1761_place', eventId: 'vellinghausen_1761', at: 0 },
+  { lineId: 'vellinghausen_1761_place', eventId: 'vellinghausen_1761', at: 1 },
 ];
 
 export const dunbar1650: EraEvent = {
@@ -5356,19 +5365,23 @@ export const earlOfStamford: EraFigure = {
 
 export const stratton1643Place: EraLine = {
   id: 'stratton_1643_place',
-  name: 'Stratton',
+  name: 'Stratton to Exeter',
   from: '1643-05-16',
   to: '1643-05-16',
   domain: 'land',
-  routeKind: 'site',
-  mover: 'Royalists',
-  summary: 'On 16 May 1643 Sir Ralph Hopton’s Cornish army defeated the Earl of Stamford on the hill at Stratton in Cornwall.',
-  waypoints: [{ name: 'Stratton', lat: 50.8310785, lng: -4.5128919 }],
+  routeKind: 'march',
+  mover: 'Parliament',
+  summary: 'On 16 May 1643 Hopton’s Cornish army defeated the Earl of Stamford at Stratton, and Stamford then made his way to Exeter.',
+  waypoints: [
+    { name: 'Stratton', lat: 50.8310785, lng: -4.5128919 },
+    { name: 'Exeter', lat: 50.7256138, lng: -3.5269209 },
+  ],
   sources: stratton1643.sources,
 };
 
 export const stratton1643Links: EraLink[] = [
   { lineId: 'stratton_1643_place', eventId: 'stratton_1643', at: 0 },
+  { lineId: 'stratton_1643_place', eventId: 'stratton_1643', at: 1 },
 ];
 
 

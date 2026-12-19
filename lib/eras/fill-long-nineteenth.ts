@@ -1441,13 +1441,17 @@ const aliwal1846Place: EraLine = {
 
 const omdurman1898Place: EraLine = {
   id: 'omdurman_1898_place',
-  name: 'Omdurman',
+  name: 'Omdurman and Khartoum',
   from: '1898-09-02',
   to: '1898-09-02',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Britain',
-  summary: 'On 2 September 1898 Herbert Kitchener’s British and Egyptian army defeated the Khalifa’s army north of Omdurman.',
-  waypoints: [{ name: 'Omdurman', lat: 15.6445536, lng: 32.4777311 }],
+  summary: 'On 2 September 1898 Herbert Kitchener’s British and Egyptian army defeated the Khalifa’s army north of Omdurman, across the Nile from Khartoum.',
+  waypoints: [
+    { name: 'Omdurman', lat: 15.6445536, lng: 32.4777311 },
+    { name: 'Khartoum', lat: 15.5635972, lng: 32.5349123 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Omdurman', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/egypt-and-sudan/battle-of-omdurman/', publisher: 'British Battles' },
@@ -1578,13 +1582,17 @@ export const borodinoMoscow1812Links: EraLink[] = [
 
 export const austerlitz1805Place: EraLine = {
   id: 'austerlitz_1805_place',
-  name: 'Austerlitz',
+  name: 'Austerlitz and Brno',
   from: '1805-12-02',
   to: '1805-12-02',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'France',
-  summary: 'On 2 December 1805 the French army defeated an Austro-Russian army at Austerlitz in Moravia.',
-  waypoints: [{ name: 'Austerlitz', lat: 49.1535759, lng: 16.8763606 }],
+  summary: 'On 2 December 1805 the French army defeated an Austro-Russian army at Austerlitz, south-east of Brno.',
+  waypoints: [
+    { name: 'Austerlitz', lat: 49.1535759, lng: 16.8763606 },
+    { name: 'Brno', lat: 49.1922443, lng: 16.6113382 },
+  ],
   sources: [
     {
       url: 'https://en.wikipedia.org/wiki/Battle_of_Austerlitz',
@@ -1599,6 +1607,7 @@ export const austerlitz1805Place: EraLine = {
 
 export const austerlitz1805Links: EraLink[] = [
   { lineId: 'austerlitz_1805_place', eventId: 'austerlitz_1805', at: 0 },
+  { lineId: 'austerlitz_1805_place', eventId: 'austerlitz_1805', at: 1 },
 ];
 
 export const portArthur1904Place: EraLine = {
@@ -1657,13 +1666,17 @@ export const maiwand1880Links: EraLink[] = [
 
 export const pyramids1798Place: EraLine = {
   id: 'pyramids_1798_place',
-  name: 'Embabeh',
+  name: 'Embabeh and Cairo',
   from: '1798-07-21',
   to: '1798-07-21',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'France',
   summary: 'On 21 July 1798 French squares held near Embabeh, and the village was stormed about four miles from Cairo.',
-  waypoints: [{ name: 'Embabeh', lat: 30.0885120, lng: 31.2159270 }],
+  waypoints: [
+    { name: 'Embabeh', lat: 30.0885120, lng: 31.2159270 },
+    { name: 'Cairo', lat: 30.0443879, lng: 31.2357257 },
+  ],
   sources: [
     {
       "url": "https://en.wikipedia.org/wiki/Battle_of_the_Pyramids",
@@ -1678,6 +1691,7 @@ export const pyramids1798Place: EraLine = {
 
 export const pyramids1798Links: EraLink[] = [
   { lineId: 'pyramids_1798_place', eventId: 'pyramids_1798', at: 0 },
+  { lineId: 'pyramids_1798_place', eventId: 'pyramids_1798', at: 1 },
 ];
 
 export const assaye1803Place: EraLine = {
@@ -2489,13 +2503,17 @@ export const charlesWarren: EraFigure = {
 
 export const inkerman1854Place: EraLine = {
   id: 'inkerman_1854_place',
-  name: 'Inkerman',
+  name: 'Inkerman and Sevastopol',
   from: '1854-11-05',
   to: '1854-11-05',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Britain',
   summary: 'On 5 November 1854 British and French troops defeated a Russian assault in the fog at Inkerman, outside Sevastopol.',
-  waypoints: [{ name: 'Inkerman', lat: 44.6181043, lng: 33.6043271 }],
+  waypoints: [
+    { name: 'Inkerman', lat: 44.6181043, lng: 33.6043271 },
+    { name: 'Sevastopol', lat: 44.6054434, lng: 33.5220842 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Inkerman', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/crimean-war/battle-of-inkerman/', publisher: 'British Battles' },
@@ -2504,6 +2522,7 @@ export const inkerman1854Place: EraLine = {
 
 export const inkerman1854Links: EraLink[] = [
   { lineId: 'inkerman_1854_place', eventId: 'inkerman_1854', at: 0 },
+  { lineId: 'inkerman_1854_place', eventId: 'inkerman_1854', at: 1 },
 ];
 
 export const koniggratz1866Place: EraLine = {
@@ -2791,6 +2810,7 @@ export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
   { lineId: 'aliwal_1846_place', eventId: 'aliwal_1846', at: 1 },
   { lineId: 'aliwal_1846_place', eventId: 'aliwal_1846', at: 2 },
   { lineId: 'omdurman_1898_place', eventId: 'omdurman_1898', at: 0 },
+  { lineId: 'omdurman_1898_place', eventId: 'omdurman_1898', at: 1 },
   { lineId: 'atbara_omdurman_1898', eventId: 'omdurman_1898', at: 0 },
   { lineId: 'atbara_omdurman_1898', eventId: 'omdurman_1898', at: 1 },
   { lineId: 'alma_1854_place', eventId: 'alma_1854', at: 0 },
@@ -4407,13 +4427,17 @@ export const philippon: EraFigure = {
 
 export const vimeiro1808Place: EraLine = {
   id: 'vimeiro_1808_place',
-  name: 'Vimeiro',
+  name: 'Vimeiro and Lisbon',
   from: '1808-08-21',
   to: '1808-08-21',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Britain',
-  summary: 'On 21 August 1808 Sir Arthur Wellesley’s British and Portuguese army defeated Junot’s French army at the village of Vimeiro in Portugal.',
-  waypoints: [{ name: 'Vimeiro', lat: 39.1769850, lng: -9.3168515 }],
+  summary: 'On 21 August 1808 Sir Arthur Wellesley’s British and Portuguese army defeated Junot’s French army at Vimeiro, near Lisbon.',
+  waypoints: [
+    { name: 'Vimeiro', lat: 39.1769850, lng: -9.3168515 },
+    { name: 'Lisbon', lat: 38.7077507, lng: -9.1365919 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Vimeiro', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/peninsular-war/battle-of-vimeiro/', publisher: 'British Battles' },
@@ -4422,6 +4446,7 @@ export const vimeiro1808Place: EraLine = {
 
 export const vimeiro1808Links: EraLink[] = [
   { lineId: 'vimeiro_1808_place', eventId: 'vimeiro_1808', at: 0 },
+  { lineId: 'vimeiro_1808_place', eventId: 'vimeiro_1808', at: 1 },
 ];
 
 export const gaiaPorto1809: EraLine = {
@@ -5585,36 +5610,44 @@ export const mukden1905: EraEvent = {
 
 export const ulm1805Place: EraLine = {
   id: 'ulm_1805_place',
-  name: 'Ulm',
+  name: 'Ulm and Munich',
   from: '1805-10',
   to: '1805-10',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'France',
-  summary: 'In October 1805 General Mack’s Austrian army capitulated to Napoleon at the city of Ulm.',
-  waypoints: [{ name: 'Ulm', lat: 48.3984968, lng: 9.9912458 }],
+  summary: 'In October 1805 General Mack’s Austrian army capitulated to Napoleon at Ulm, north-west of Munich.',
+  waypoints: [
+    { name: 'Ulm', lat: 48.3984968, lng: 9.9912458 },
+    { name: 'Munich', lat: 48.1371079, lng: 11.5753822 },
+  ],
   sources: ulm1805.sources,
 };
 
 export const ulm1805Links: EraLink[] = [
   { lineId: 'ulm_1805_place', eventId: 'ulm_1805', at: 0 },
+  { lineId: 'ulm_1805_place', eventId: 'ulm_1805', at: 1 },
 ];
 
 export const puebla1862Place: EraLine = {
   id: 'puebla_1862_place',
-  name: 'Puebla',
+  name: 'Veracruz to Puebla',
   from: '1862-05-05',
   to: '1862-05-05',
   domain: 'land',
-  routeKind: 'site',
-  mover: 'Mexico',
-  summary: 'On 5 May 1862 General Ignacio Zaragoza’s Mexican army stopped Charles de Lorencez’s French assault on the city of Puebla.',
-  waypoints: [{ name: 'Puebla', lat: 19.0437975, lng: -98.1981513 }],
+  routeKind: 'march',
+  mover: 'France',
+  summary: 'French troops landed at Veracruz and marched inland, and on 5 May 1862 Zaragoza’s Mexican army stopped their assault on Puebla.',
+  waypoints: [
+    { name: 'Veracruz', lat: 19.2003429, lng: -96.1383572 },
+    { name: 'Puebla', lat: 19.0437975, lng: -98.1981513 },
+  ],
   sources: puebla1862.sources,
 };
 
 export const puebla1862Links: EraLink[] = [
   { lineId: 'puebla_1862_place', eventId: 'puebla_1862', at: 0 },
+  { lineId: 'puebla_1862_place', eventId: 'puebla_1862', at: 1 },
 ];
 
 export const bailen1808: EraEvent = {
@@ -9127,19 +9160,23 @@ export const chrzanowski: EraFigure = {
 
 export const novara1849Place: EraLine = {
   id: 'novara_1849_place',
-  name: 'Novara',
+  name: 'Novara and Milan',
   from: '1849',
   to: '1849',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Austria',
-  summary: 'In 1849 Radetzky’s Austrians defeated the army Chrzanowski commanded at Novara, and Charles Albert abdicated.',
-  waypoints: [{ name: 'Novara', lat: 45.4464036, lng: 8.6196550 }],
+  summary: 'In 1849 Radetzky’s Austrians defeated the army Chrzanowski commanded at Novara, west of Milan, and Charles Albert abdicated.',
+  waypoints: [
+    { name: 'Novara', lat: 45.4464036, lng: 8.6196550 },
+    { name: 'Milan', lat: 45.4641943, lng: 9.1896346 },
+  ],
   sources: novara1849.sources,
 };
 
 export const novara1849Links: EraLink[] = [
   { lineId: 'novara_1849_place', eventId: 'novara_1849', at: 0 },
+  { lineId: 'novara_1849_place', eventId: 'novara_1849', at: 1 },
 ];
 
 export const castelfidardo1860: EraEvent = {
