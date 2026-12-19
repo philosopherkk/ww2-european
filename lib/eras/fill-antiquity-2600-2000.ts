@@ -10,7 +10,7 @@ export const enmetenaUrlumma: EraEvent = {
   countries: ['Lagash', 'Umma'],
   figures: ['enmetena'],
   note: "Enmetena’s cone is the fullest surviving narrative of the border war. It claims the final defeat of Urlumma and his death in Umma, whereas Enanatum I only reports driving him back to the border. Jerrold S. Cooper argues that the father’s silence about the death means he was badly wounded. A working date of about 2400 BCE is used because no shared campaign year is printed. Il, Urlumma’s nephew, afterwards diverted the boundary channels of Ningirsu and Nanshe.",
-  mapNote: 'The point carries the ancient name Umma, after the mound town of the god Shara whose rulers quarrelled with Lagash; which modern mound it is, Tell Jokha or Umm al-Aqarib, the accounts do not settle.',
+  mapNote: 'The march runs from Lagash to Umma, the ancient name carried by the mound town of the god Shara whose rulers quarrelled with Lagash; which modern mound it is, Tell Jokha or Umm al-Aqarib, the accounts do not settle.',
   levels: {
     primary: {
       cause: "Ur-Lumma of Umma crossed the border into Lagash while Enmetena, son of Enannatum, held the city for his house.",
@@ -561,14 +561,18 @@ const lugalzagesiLagashPlace: EraLine = {
 
 const enmetenaUrlummaPlace: EraLine = {
   id: 'enmetena_urlumma_place',
-  name: 'Umma',
+  name: 'Lagash to Umma',
   from: '-2400',
   to: '-2400',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Lagash',
   summary:
-    'Enmetena of Lagash beat Ur-Lumma in the field, and Ur-Lumma was killed after fleeing back to his capital Umma.',
-  waypoints: [{ name: 'Umma', lat: 31.6686617, lng: 45.8875727 }],
+    'Enmetena of Lagash defeated Ur-Lumma in the field; the beaten ruler abandoned his charioteers and fled to Umma, where he was killed.',
+  waypoints: [
+    { name: 'Lagash', lat: 31.418842, lng: 46.4114032 },
+    { name: 'Umma', lat: 31.6686617, lng: 45.8875727 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war', publisher: 'Wikipedia' },
     {
@@ -1633,6 +1637,7 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 1 },
   { lineId: 'gudea_lagash_place', eventId: 'gudea_lagash', at: 0 },
   { lineId: 'enmetena_urlumma_place', eventId: 'enmetena_urlumma', at: 0 },
+  { lineId: 'enmetena_urlumma_place', eventId: 'enmetena_urlumma', at: 1 },
   { lineId: 'urukagina_lagash_place', eventId: 'urukagina_lagash', at: 0 },
   { lineId: 'sargon_lugalzagesi_place', eventId: 'sargon_lugalzagesi', at: 0 },
   { lineId: 'utu_hengal_guti_place', eventId: 'utu_hengal_guti', at: 0 },
