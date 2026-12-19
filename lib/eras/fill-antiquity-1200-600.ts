@@ -963,6 +963,26 @@ const jerusalem597Place: EraLine = {
   ],
 };
 
+const josiahReformPlace: EraLine = {
+  id: 'josiah_reform_place',
+  name: 'Jerusalem',
+  from: '-621',
+  to: '-621',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Judah',
+  summary:
+    'Josiah’s renewal centred on the temple in Jerusalem, where a book found during repairs turned the king’s reign.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Josiah', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Josiah',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
 const jerusalem587Place: EraLine = {
   id: 'jerusalem_587_place',
   name: 'Jerusalem',
@@ -1642,6 +1662,48 @@ export const tiglathPileserReforms: EraEvent = {
   },
 };
 
+export const josiahReform: EraEvent = {
+  id: 'josiah_reform',
+  date: '-621',
+  precision: 'year',
+  title: 'Josiah launches a renewal centred on the temple of Jerusalem',
+  kind: 'rising',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Judah'],
+  figures: [],
+  note: 'The biography dates the renewal to about 621; the life of Josiah counts the 18th year of the reign, and both accounts print the reign as c. 640 to 609, so the year used here follows the biography inside that shared span. The book is named the Book of the Law by the life of Josiah, quoting 2 Kings, and found by Hilkiah the high priest during the ordered temple repairs; the biography calls it a book believed to contain covenantal provisions of premonarchic times. The reinstitution of the Passover is on the life of Josiah alone, and the label Deuteronomic Reform belongs to the biography. A seal of Nathan-melech, an official under Josiah, was discovered in situ in Jerusalem, the only extra-biblical find the life of Josiah prints.',
+  mapNote: 'The point sits at Jerusalem, the capital the renewal centred on and the city where the book was found; the temple repairs belong to the same campaign.',
+  levels: {
+    primary: {
+      cause: 'The Assyrian Empire was beginning to disintegrate and Egypt was still recovering from Assyrian rule, a power vacuum in which Jerusalem could govern itself, and King Josiah turned to the worship of his own house.',
+      what: 'In the 18th year of his reign a book found during temple repairs gave a decisive turn to his rule: the shrines were purged of foreign cults, and worship was centralised in Jerusalem.',
+      consequence: 'The renewal bore Josiah’s name and left a mark on religious tradition that outlived the king and the kingdom.',
+    },
+    secondary: {
+      cause: 'Josiah had become king at age eight after his father’s assassination, his reign running c. 640 to 609; the empire that had kept Judah in vassalage was collapsing, and the biography ties the renewal to the years when Assyrian authority could no longer be asserted in Jerusalem.',
+      what: 'The life of Josiah counts the 18th year of the reign: Hilkiah the high priest, sent to repair the temple with tax money, found a scroll during the work, the Book of the Law of 2 Kings, whose provisions on the covenant impressed the king deeply and gave a decisive turn to the reforms. The temple was purged of foreign cults and dedicated wholly to the worship of Yahweh, other shrines and idols were destroyed, worship was centralised in Jerusalem, and the reforms reached north, even to the bones of the dead priests of Bethel.',
+      consequence: 'Josiah also reinstituted Passover celebrations, on the life of Josiah alone, and the biography labels the whole program the Deuteronomic Reform; the king died in 609 at Megiddo, and the renewal outlived him.',
+    },
+    university: {
+      cause: 'The life of Josiah is candid that the evidence for the renewal is biblical: no direct reference to Josiah appears in contemporary texts from Egypt or Babylon, no inscriptions bear his name, and the accuracy of the depictions of the reforms is widely debated. The frame around the book is political: the Assyrian Empire beginning to disintegrate, Egypt still recovering, and a power vacuum in which Jerusalem governed itself.',
+      what: 'The book is the hinge. The life of Josiah names it the Book of the Law and tells the finding scene: Hilkiah the high priest, clearing the treasure room during the king’s ordered repairs, allegedly discovered a scroll described in 2 Kings 22:8 as a scroll of the Teaching, and the biography adds that its covenantal provisions of premonarchic times gave a decisive turn to the reforms. The temple lost its foreign cults and was dedicated wholly to the worship of Yahweh; the local sanctuaries were abolished and sacrifice concentrated at Jerusalem; the north felt the reach of the program, with the bones of the Bethel priests exhumed and burned on their altars. The Passover was reinstituted, and the biography labels the age’s answer the Deuteronomic Reform.',
+      consequence: 'The reform is the reason Josiah is studied at all: the biography says a reformation bears his name and left an indelible mark on religious tradition, and the life of Josiah measures the same reign by the book. The king died at Megiddo in 609, and the book-driven renewal outlived the kingdom that produced it.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Josiah', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Josiah',
+      publisher: 'Britannica',
+    },
+  ],
+  story: {
+    cause: 'Assyria was fading, and Judah governed itself. King Josiah looked inward.',
+    what: 'A book was found in the temple. Josiah purged the shrines and kept one worship.',
+    consequence: 'The renewal bore his name. Jerusalem kept the worship.',
+  },
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   qarqar853,
   babylon689,
@@ -1666,6 +1728,7 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   ecbatana550,
   megiddo609,
   tiglathPileserReforms,
+  josiahReform,
 ];
 
 export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [
@@ -1802,6 +1865,7 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   babylon689Place,
   babylon626Place,
   tiglathPileserReformsPlace,
+  josiahReformPlace,
 ];
 
 export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
@@ -1835,4 +1899,5 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'babylon_689_place', eventId: 'babylon_689', at: 0 },
   { lineId: 'babylon_626_place', eventId: 'babylon_626', at: 0 },
   { lineId: 'tiglath_pileser_reforms_place', eventId: 'tiglath_pileser_reforms', at: 0 },
+  { lineId: 'josiah_reform_place', eventId: 'josiah_reform', at: 0 },
 ];
