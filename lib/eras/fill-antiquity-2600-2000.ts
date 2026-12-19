@@ -1440,6 +1440,48 @@ export const urNammuCode: EraEvent = {
   },
 };
 
+export const enheduannaUr: EraEvent = {
+  id: 'enheduanna_ur',
+  date: '-2300',
+  precision: 'year',
+  title: 'Enheduanna, daughter of Sargon, serves as high priestess at Ur',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Akkad', 'Ur'],
+  figures: [],
+  note: 'Both sources print about 2300 BC for the priesthood, Wikipedia’s infobox giving c. 2300 BCE for the high priestess of Nanna. The year is a shelf date for an appointment rather than a dated ceremony.',
+  mapNote: 'The point sits at Ur, the city of the moon god Nanna where Enheduanna served as high priestess; her family held the Akkadian throne, but the sanctuary drew her to the south.',
+  levels: {
+    primary: {
+      cause: 'Sargon of Akkad, who had united much of Mesopotamia under his rule, placed his daughter Enheduanna in the chief sanctuary of the moon god Nanna at Ur.',
+      what: 'As en-priestess she ruled the temple estate, offered the rites, and wrote hymns in her own name, the first author whose name survives from Mesopotamian literature.',
+      consequence: 'Her hymns were copied for centuries, and she is remembered as the world’s first named author.',
+    },
+    secondary: {
+      cause: 'Enheduanna was the daughter of Sargon of Akkad, and her inscriptions call her the daughter of that ruler. Her mother is named as Tashlultum in the same family record. Sargon’s dynasty held the south, and Ur’s temple of Nanna was one of the richest houses in the land, so the king placed his daughter over it as high priestess about 2300 BC.',
+      what: 'Her office combined worship and administration: she served as en, the high priestess of the moon god Nanna, at Ur, and her name appears on temple documents and sealings. She also wrote. Three texts name her explicitly as their author, a rarity in a literature that is mostly anonymous or attributed to the gods. Around one hundred copies of The Exaltation of Inanna survive, and the hymns were still copied in later centuries, with her name commemorated by the scribes who transcribed them.',
+      consequence: 'The fame of the hymns outlasted her dynasty. Sargon’s empire broke up after her father’s death, but her poems remained school texts, and modern readers know her as the first named author in world literature, a woman writing in her own voice in a male scholarly world.',
+    },
+    university: {
+      cause: 'The family of Sargon of Akkad can be reconstructed from contemporary sources: his wife was Tashlultum, and Enheduanna is called the daughter of Sargon in inscriptions that connect her to the royal house. The appointment of a royal daughter as high priestess of Nanna at Ur bound the oldest Sumerian religious tradition to the new Akkadian dynasty, and both sources place the priesthood about 2300 BC.',
+      what: 'Her authorship is unusual because Mesopotamian literature is mostly anonymous or ascribed to divine inspiration. Enheduanna is explicitly named in three texts as their author, and scholars have connected the disks and sealings found at Nippur with the hymns preserved in later Old Babylonian copies. The Exaltation of Inanna, her longest work, exists in around one hundred copies, a figure that marks it as a classic of Sumerian literature. Adam Falkenstein first tied the Nippur material to the hymns, and later scholarship has kept her name at the centre of the debate.',
+      consequence: 'Her career shows how the Akkadian kings used kinship to hold the cities of Sumer, and how the temple could be both a treasury and a school. The hymns she left travelled down into Babylonian classrooms, and the practice of naming an author behind a text begins, so far as the evidence shows, with her. A crater on Mercury now carries her name, a very late echo of a priestess who wrote herself into literature about 2300 BC.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Enheduanna', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260714011421/https://www.worldhistory.org/article/2900/12-great-cities-of-ancient-mesopotamia/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+  story: {
+    cause: 'Sargon’s daughter Enheduanna served the moon god at Ur.',
+    what: 'She led the temple and wrote hymns bearing her own name.',
+    consequence: 'Her poems were copied for centuries. She became the first named author.',
+  },
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enmetenaUrlumma,
   urukaginaLagash,
@@ -1462,6 +1504,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   kubabaKish,
   shulgiReforms,
   urNammuCode,
+  enheduannaUr,
 ];
 
 /**
@@ -1542,6 +1585,26 @@ const urNammuCodePlace: EraLine = {
   ],
 };
 
+const enheduannaUrPlace: EraLine = {
+  id: 'enheduanna_ur_place',
+  name: 'Ur',
+  from: '-2300',
+  to: '-2300',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ur',
+  summary:
+    'Enheduanna, daughter of Sargon of Akkad, served as high priestess of the moon god Nanna at Ur about 2300 BC.',
+  waypoints: [{ name: 'Ur', lat: 30.9617072, lng: 46.1051742 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Enheduanna', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260714011421/https://www.worldhistory.org/article/2900/12-great-cities-of-ancient-mesopotamia/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   ebla2240Place,
   enmetenaUrlummaPlace,
@@ -1561,6 +1624,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   kubabaKishPlace,
   shulgiReformsPlace,
   urNammuCodePlace,
+  enheduannaUrPlace,
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
@@ -1585,4 +1649,5 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'kubaba_kish_place', eventId: 'kubaba_kish', at: 0 },
   { lineId: 'shulgi_reforms_place', eventId: 'shulgi_reforms', at: 0 },
   { lineId: 'ur_nammu_code_place', eventId: 'ur_nammu_code', at: 0 },
+  { lineId: 'enheduanna_ur_place', eventId: 'enheduanna_ur', at: 0 },
 ];
