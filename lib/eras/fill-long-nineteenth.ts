@@ -1481,13 +1481,17 @@ const atbaraOmdurman1898: EraLine = {
 
 const alma1854Place: EraLine = {
   id: 'alma_1854_place',
-  name: 'The Alma',
+  name: 'The Alma and Sevastopol',
   from: '1854-09-20',
   to: '1854-09-20',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Britain',
-  summary: 'On 20 September 1854 the British and French defeated Prince Menshikov’s Russian army at the Alma.',
-  waypoints: [{ name: 'Alma', lat: 44.8283614, lng: 33.9533953 }],
+  summary: 'On 20 September 1854 the British and French defeated Prince Menshikov’s Russian army at the Alma, north of Sevastopol.',
+  waypoints: [
+    { name: 'Alma', lat: 44.8283614, lng: 33.9533953 },
+    { name: 'Sevastopol', lat: 44.6054434, lng: 33.5220842 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Alma', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/crimean-war/battle-of-the-alma/', publisher: 'British Battles' },
@@ -1496,13 +1500,17 @@ const alma1854Place: EraLine = {
 
 const colenso1899Place: EraLine = {
   id: 'colenso_1899_place',
-  name: 'Colenso',
+  name: 'Colenso and Ladysmith',
   from: '1899-12-15',
   to: '1899-12-15',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Britain',
-  summary: 'On 15 December 1899 Botha’s Boers defeated Sir Redvers Buller’s British army at Colenso.',
-  waypoints: [{ name: 'Colenso', lat: -28.740278, lng: 29.825 }],
+  summary: 'On 15 December 1899 Botha’s Boers defeated Sir Redvers Buller’s British army at Colenso, on the road to Ladysmith.',
+  waypoints: [
+    { name: 'Colenso', lat: -28.740278, lng: 29.825 },
+    { name: 'Ladysmith', lat: -28.5580181, lng: 29.7816868 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Colenso', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/second-boer-war/battle-of-colenso/', publisher: 'British Battles' },
@@ -1704,13 +1712,17 @@ export const assaye1803Links: EraLink[] = [
 
 export const balaclava1854Place: EraLine = {
   id: 'balaclava_1854_place',
-  name: 'Balaclava',
+  name: 'Balaclava and Sevastopol',
   from: '1854-10-25',
   to: '1854-10-25',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Britain',
-  summary: 'On 25 October 1854 Lord Cardigan’s Light Brigade and James Scarlett’s Heavy Brigade charged at Balaclava.',
-  waypoints: [{ name: 'Balaclava', lat: 44.5121316, lng: 33.5990374 }],
+  summary: 'On 25 October 1854 Lord Cardigan’s Light Brigade and James Scarlett’s Heavy Brigade charged at Balaclava, during the siege of Sevastopol.',
+  waypoints: [
+    { name: 'Balaclava', lat: 44.5121316, lng: 33.5990374 },
+    { name: 'Sevastopol', lat: 44.6054434, lng: 33.5220842 },
+  ],
   sources: [
     {
       "url": "https://en.wikipedia.org/wiki/Battle_of_Balaclava",
@@ -1725,6 +1737,7 @@ export const balaclava1854Place: EraLine = {
 
 export const balaclava1854Links: EraLink[] = [
   { lineId: 'balaclava_1854_place', eventId: 'balaclava_1854', at: 0 },
+  { lineId: 'balaclava_1854_place', eventId: 'balaclava_1854', at: 1 },
 ];
 
 export const adwa1896Place: EraLine = {
@@ -2781,7 +2794,9 @@ export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
   { lineId: 'atbara_omdurman_1898', eventId: 'omdurman_1898', at: 0 },
   { lineId: 'atbara_omdurman_1898', eventId: 'omdurman_1898', at: 1 },
   { lineId: 'alma_1854_place', eventId: 'alma_1854', at: 0 },
+  { lineId: 'alma_1854_place', eventId: 'alma_1854', at: 1 },
   { lineId: 'colenso_1899_place', eventId: 'colenso_1899', at: 0 },
+  { lineId: 'colenso_1899_place', eventId: 'colenso_1899', at: 1 },
   { lineId: 'leipzig_1813_place', eventId: 'leipzig_1813', at: 0 },
   { lineId: 'ulundi_1879_place', eventId: 'ulundi_1879', at: 0 },
   { lineId: 'plevna_1877_place', eventId: 'plevna_1877', at: 0 },
@@ -5002,19 +5017,23 @@ export const chillianwala1849: EraEvent = {
 
 export const chillianwala1849Place: EraLine = {
   id: 'chillianwala_1849_place',
-  name: 'Chillianwala',
+  name: 'Chillianwala and Rasul',
   from: '1849-01-13',
   to: '1849-01-13',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Britain',
-  summary: 'On 13 January 1849 Sir Hugh Gough’s British and Bengal troops fought a Sikh army at the village of Chillianwala in the Punjab.',
-  waypoints: [{ name: 'Chillianwala', lat: 32.6583921, lng: 73.6056035 }],
+  summary: 'On 13 January 1849 Sir Hugh Gough’s British and Bengal troops fought a Sikh army at the village of Chillianwala, towards Rasul in the Punjab.',
+  waypoints: [
+    { name: 'Chillianwala', lat: 32.6583921, lng: 73.6056035 },
+    { name: 'Rasul', lat: 32.6832219, lng: 73.5519787 },
+  ],
   sources: chillianwala1849.sources,
 };
 
 export const chillianwala1849Links: EraLink[] = [
   { lineId: 'chillianwala_1849_place', eventId: 'chillianwala_1849', at: 0 },
+  { lineId: 'chillianwala_1849_place', eventId: 'chillianwala_1849', at: 1 },
 ];
 
 export const magersfontein1899: EraEvent = {
@@ -7872,19 +7891,23 @@ export const hollabrunn1805Links: EraLink[] = [
 
 export const maloyaroslavets1812Place: EraLine = {
   id: 'maloyaroslavets_1812_place',
-  name: 'Maloyaroslavets',
+  name: 'Moscow to Maloyaroslavets',
   from: '1812-10-24',
   to: '1812-10-24',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 24 October 1812 the French army and the Russians fought at Maloyaroslavets, and the retreat through Russia followed.',
-  waypoints: [{ name: 'Maloyaroslavets', lat: 55.0121810, lng: 36.4590246 }],
+  summary: 'After leaving Moscow, the French army fought the Russians at Maloyaroslavets on 24 October 1812, and the retreat through Russia followed.',
+  waypoints: [
+    { name: 'Moscow', lat: 55.7505412, lng: 37.6174782 },
+    { name: 'Maloyaroslavets', lat: 55.0121810, lng: 36.4590246 },
+  ],
   sources: maloyaroslavets1812.sources,
 };
 
 export const maloyaroslavets1812Links: EraLink[] = [
   { lineId: 'maloyaroslavets_1812_place', eventId: 'maloyaroslavets_1812', at: 0 },
+  { lineId: 'maloyaroslavets_1812_place', eventId: 'maloyaroslavets_1812', at: 1 },
 ];
 
 export const jemappes1792: EraEvent = {
@@ -8117,19 +8140,23 @@ export const neerwinden1793Links: EraLink[] = [
 
 export const fleurus1794Place: EraLine = {
   id: 'fleurus_1794_place',
-  name: 'Fleurus',
+  name: 'Charleroi to Fleurus',
   from: '1794-06-26',
   to: '1794-06-26',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 26 June 1794 Jourdan’s French army defeated Coburg’s allied force at Fleurus.',
-  waypoints: [{ name: 'Fleurus', lat: 50.4829440, lng: 4.5496990 }],
+  summary: 'On 26 June 1794 Jourdan’s French army, after Charleroi had fallen, defeated Coburg’s allied force at Fleurus.',
+  waypoints: [
+    { name: 'Charleroi', lat: 50.4116233, lng: 4.4445280 },
+    { name: 'Fleurus', lat: 50.4829440, lng: 4.5496990 },
+  ],
   sources: fleurus1794.sources,
 };
 
 export const fleurus1794Links: EraLink[] = [
   { lineId: 'fleurus_1794_place', eventId: 'fleurus_1794', at: 0 },
+  { lineId: 'fleurus_1794_place', eventId: 'fleurus_1794', at: 1 },
 ];
 
 export const hohenlinden1800: EraEvent = {
@@ -8324,36 +8351,44 @@ export const hohenlinden1800Links: EraLink[] = [
 
 export const lodi1796Place: EraLine = {
   id: 'lodi_1796_place',
-  name: 'Lodi',
+  name: 'Lodi and Milan',
   from: '1796-05-10',
   to: '1796-05-10',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'France',
-  summary: 'On 10 May 1796 Napoleon’s French army defeated an Austrian force at Lodi on the Adda.',
-  waypoints: [{ name: 'Lodi', lat: 45.3138248, lng: 9.5023941 }],
+  summary: 'On 10 May 1796 Napoleon’s French army defeated an Austrian force at Lodi on the Adda, south-east of Milan.',
+  waypoints: [
+    { name: 'Lodi', lat: 45.3138248, lng: 9.5023941 },
+    { name: 'Milan', lat: 45.4641943, lng: 9.1896346 },
+  ],
   sources: lodi1796.sources,
 };
 
 export const lodi1796Links: EraLink[] = [
   { lineId: 'lodi_1796_place', eventId: 'lodi_1796', at: 0 },
+  { lineId: 'lodi_1796_place', eventId: 'lodi_1796', at: 1 },
 ];
 
 export const tourcoing1794Place: EraLine = {
   id: 'tourcoing_1794_place',
-  name: 'Tourcoing',
+  name: 'Tourcoing and Lille',
   from: '1794',
   to: '1794',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'France',
   summary: 'In 1794 Souham and Moreau’s Republican army defeated an Austrian force at Tourcoing, near Lille.',
-  waypoints: [{ name: 'Tourcoing', lat: 50.7235038, lng: 3.1605714 }],
+  waypoints: [
+    { name: 'Tourcoing', lat: 50.7235038, lng: 3.1605714 },
+    { name: 'Lille', lat: 50.6365654, lng: 3.0635282 },
+  ],
   sources: tourcoing1794.sources,
 };
 
 export const tourcoing1794Links: EraLink[] = [
   { lineId: 'tourcoing_1794_place', eventId: 'tourcoing_1794', at: 0 },
+  { lineId: 'tourcoing_1794_place', eventId: 'tourcoing_1794', at: 1 },
 ];
 
 export const bassano1796: EraEvent = {
@@ -8472,14 +8507,17 @@ export const arcole1796: EraEvent = {
 
 export const arcole1796Place: EraLine = {
   id: 'arcole_1796_place',
-  name: 'Arcole',
+  name: 'Arcole and Verona',
   from: '1796-11-15',
   to: '1796-11-17',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'France',
   summary: 'From 15 to 17 November 1796 Napoleon’s French army defeated an Austrian force at the village of Arcole, south-east of Verona.',
-  waypoints: [{ name: 'Arcole', lat: 45.3582108, lng: 11.2860916 }],
+  waypoints: [
+    { name: 'Arcole', lat: 45.3582108, lng: 11.2860916 },
+    { name: 'Verona', lat: 45.4384958, lng: 10.9924122 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Arcole', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Arcola', publisher: 'Encyclopaedia Britannica (1911)' },
@@ -8488,6 +8526,7 @@ export const arcole1796Place: EraLine = {
 
 export const arcole1796Links: EraLink[] = [
   { lineId: 'arcole_1796_place', eventId: 'arcole_1796', at: 0 },
+  { lineId: 'arcole_1796_place', eventId: 'arcole_1796', at: 1 },
 ];
 
 export const rivoli1797: EraEvent = {
@@ -8969,19 +9008,23 @@ export const arcis1814: EraEvent = {
 
 export const arcis1814Place: EraLine = {
   id: 'arcis_1814_place',
-  name: 'Arcis-sur-Aube',
+  name: 'Arcis-sur-Aube and Troyes',
   from: '1814-03-20',
   to: '1814-03-21',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'France',
-  summary: 'On 20 and 21 March 1814 Napoleon’s army fought Schwarzenberg’s army at Arcis-sur-Aube.',
-  waypoints: [{ name: 'Arcis-sur-Aube', lat: 48.5362425, lng: 4.1421213 }],
+  summary: 'On 20 and 21 March 1814 Napoleon’s army fought Schwarzenberg’s army at Arcis-sur-Aube, north of Troyes.',
+  waypoints: [
+    { name: 'Arcis-sur-Aube', lat: 48.5362425, lng: 4.1421213 },
+    { name: 'Troyes', lat: 48.2971626, lng: 4.0746257 },
+  ],
   sources: arcis1814.sources,
 };
 
 export const arcis1814Links: EraLink[] = [
   { lineId: 'arcis_1814_place', eventId: 'arcis_1814', at: 0 },
+  { lineId: 'arcis_1814_place', eventId: 'arcis_1814', at: 1 },
 ];
 
 export const novara1849: EraEvent = {

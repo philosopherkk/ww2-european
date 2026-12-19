@@ -3847,7 +3847,7 @@ export const crimea2014: EraEvent = {
   fronts: ['black_sea'],
   countries: ['Russia', 'Ukraine'],
   figures: [],
-  note: 'Wikipedia says Putin signed the treaty of accession in Moscow and gave a speech that day to mark the annexation, and it dates a military takeover of buildings in Simferopol to 27 February. Jamestown says that on March 18 he addressed parliament, announced the incorporation, and that the founding documents were signed the same day. It calls Moscow the Russian state, not the hall of the ceremony. The signing city is not shared, so no line is drawn. Putin already has a life for 2022, so none is added here. A referendum percentage is not used.',
+  note: 'Wikipedia says Putin signed the treaty of accession in Moscow and gave a speech that day to mark the annexation, and it dates a military takeover of buildings in Simferopol to 27 February. Jamestown says that on March 18 he addressed parliament, announced the incorporation, and that the founding documents were signed the same day. It calls Moscow the Russian state, not the hall of the ceremony. Both pages name Simferopol as the Crimean capital of that seizure. Putin already has a life for 2022, so none is added here. A referendum percentage is not used.',
   mapNote: 'Crimea, incorporated into Russia on 18 March 2014, when Vladimir Putin presented that step and the documents were signed.',
   levels: {
     primary: {
@@ -8272,19 +8272,23 @@ const entebbe1976PlaceLinks: EraLink[] = [
 
 const baghdad2003Place: EraLine = {
   id: 'baghdad_2003_place',
-  name: 'Baghdad',
+  name: 'Basra to Baghdad',
   from: '2003-04-09',
   to: '2003-04-09',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'United States',
-  summary: 'Through March and April 2003 American forces advanced on Baghdad, and the city fell.',
-  waypoints: [{ name: 'Baghdad', lat: 33.3061701, lng: 44.3872213 }],
+  summary: 'In March and April 2003 British forces secured Basra while American forces advanced on Baghdad, and the capital fell.',
+  waypoints: [
+    { name: 'Basra', lat: 30.4952371, lng: 47.8090981 },
+    { name: 'Baghdad', lat: 33.3061701, lng: 44.3872213 },
+  ],
   sources: baghdad2003.sources,
 };
 
 const baghdad2003PlaceLinks: EraLink[] = [
   { lineId: 'baghdad_2003_place', eventId: 'baghdad_2003', at: 0 },
+  { lineId: 'baghdad_2003_place', eventId: 'baghdad_2003', at: 1 },
 ];
 
 const hagaru1950Place: EraLine = {
@@ -8319,6 +8323,23 @@ const kabul2021Place: EraLine = {
 
 const kabul2021PlaceLinks: EraLink[] = [
   { lineId: 'kabul_2021_place', eventId: 'kabul_2021', at: 0 },
+];
+
+const simferopol2014Place: EraLine = {
+  id: 'simferopol_2014_place',
+  name: 'Simferopol',
+  from: '2014-03-18',
+  to: '2014-03-18',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Russia',
+  summary: 'On 18 March 2014 Russia incorporated Crimea, whose capital Simferopol had already been seized in the February takeover.',
+  waypoints: [{ name: 'Simferopol', lat: 44.9521459, lng: 34.1024858 }],
+  sources: crimea2014.sources,
+};
+
+const simferopol2014PlaceLinks: EraLink[] = [
+  { lineId: 'simferopol_2014_place', eventId: 'crimea_2014', at: 0 },
 ];
 
 const newYork2001Place: EraLine = {
@@ -8637,6 +8658,7 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   baghdad2003Place,
   hagaru1950Place,
   kabul2021Place,
+  simferopol2014Place,
   newYork2001Place,
   phnomPenh1975Place,
   santiago1973Place,
@@ -8730,6 +8752,7 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...baghdad2003PlaceLinks,
   ...hagaru1950PlaceLinks,
   ...kabul2021PlaceLinks,
+  ...simferopol2014PlaceLinks,
   ...newYork2001PlaceLinks,
   ...phnomPenh1975PlaceLinks,
   ...santiago1973PlaceLinks,

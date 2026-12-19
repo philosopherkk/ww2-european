@@ -4358,19 +4358,23 @@ export const hochkirch1758: EraEvent = {
 
 export const hochkirch1758Place: EraLine = {
   id: 'hochkirch_1758_place',
-  name: 'Hochkirch',
+  name: 'Hochkirch and Bautzen',
   from: '1758-10-14',
   to: '1758-10-14',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Austria',
-  summary: 'On 14 October 1758 Marshal Daun’s Austrians surprised Frederick the Great’s camp at Hochkirch and defeated him.',
-  waypoints: [{ name: 'Hochkirch', lat: 51.1490082, lng: 14.5689564 }],
+  summary: 'On 14 October 1758 Marshal Daun’s Austrians surprised Frederick the Great’s camp at Hochkirch, east of Bautzen, and defeated him.',
+  waypoints: [
+    { name: 'Hochkirch', lat: 51.1490082, lng: 14.5689564 },
+    { name: 'Bautzen', lat: 51.1809132, lng: 14.4276003 },
+  ],
   sources: hochkirch1758.sources,
 };
 
 export const hochkirch1758Links: EraLink[] = [
   { lineId: 'hochkirch_1758_place', eventId: 'hochkirch_1758', at: 0 },
+  { lineId: 'hochkirch_1758_place', eventId: 'hochkirch_1758', at: 1 },
 ];
 
 export const warburg1760: EraEvent = {
@@ -6011,19 +6015,23 @@ export const schwerin: EraFigure = {
 
 export const sterboholy1757Place: EraLine = {
   id: 'sterboholy_1757_place',
-  name: 'Štěrboholy',
+  name: 'Štěrboholy and Prague',
   from: '1757-05-06',
   to: '1757-05-06',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Prussia',
   summary: 'On 6 May 1757 Frederick the Great’s Prussians defeated the Austrians at Štěrboholy, beside Prague, and Schwerin was killed.',
-  waypoints: [{ name: 'Štěrboholy', lat: 50.0735698, lng: 14.5526409 }],
+  waypoints: [
+    { name: 'Štěrboholy', lat: 50.0735698, lng: 14.5526409 },
+    { name: 'Prague', lat: 50.0874654, lng: 14.4212535 },
+  ],
   sources: prague1757.sources,
 };
 
 export const sterboholy1757Links: EraLink[] = [
   { lineId: 'sterboholy_1757_place', eventId: 'prague_1757', at: 0 },
+  { lineId: 'sterboholy_1757_place', eventId: 'prague_1757', at: 1 },
 ];
 
 export const wilhelmsthal1762: EraEvent = {
@@ -6807,19 +6815,23 @@ export const johnLambert: EraFigure = {
 
 export const preston1648Place: EraLine = {
   id: 'preston_1648_place',
-  name: 'Preston',
+  name: 'Preston to Wigan',
   from: '1648-08-17',
   to: '1648-08-17',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Parliament',
-  summary: 'On 17 August 1648 Oliver Cromwell’s army defeated the Duke of Hamilton at Preston.',
-  waypoints: [{ name: 'Preston', lat: 53.7593363, lng: -2.6992717 }],
+  summary: 'On 17 August 1648 Oliver Cromwell’s army defeated the Duke of Hamilton at Preston, and the beaten force fled towards Wigan.',
+  waypoints: [
+    { name: 'Preston', lat: 53.7593363, lng: -2.6992717 },
+    { name: 'Wigan', lat: 53.5462150, lng: -2.6319112 },
+  ],
   sources: preston1648.sources,
 };
 
 export const preston1648Links: EraLink[] = [
   { lineId: 'preston_1648_place', eventId: 'preston_1648', at: 0 },
+  { lineId: 'preston_1648_place', eventId: 'preston_1648', at: 1 },
 ];
 
 export const brentford1642: EraEvent = {
@@ -7084,19 +7096,23 @@ export const auldearn1645: EraEvent = {
 
 export const auldearn1645Place: EraLine = {
   id: 'auldearn_1645_place',
-  name: 'Auldearn',
+  name: 'Auldearn and Nairn',
   from: '1645-05-09',
   to: '1645-05-09',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Royalists',
-  summary: "On 9 May 1645 the Marquess of Montrose and Alasdair MacColla defeated a covenanter attack at the village of Auldearn.",
-  waypoints: [{ name: 'Auldearn', lat: 57.5758079, lng: -3.8085371 }],
+  summary: "On 9 May 1645 the Marquess of Montrose and Alasdair MacColla defeated a covenanter attack at the village of Auldearn, near Nairn.",
+  waypoints: [
+    { name: 'Auldearn', lat: 57.5758079, lng: -3.8085371 },
+    { name: 'Nairn', lat: 57.5850133, lng: -3.8681503 },
+  ],
   sources: auldearn1645.sources,
 };
 
 export const auldearn1645Links: EraLink[] = [
   { lineId: 'auldearn_1645_place', eventId: 'auldearn_1645', at: 0 },
+  { lineId: 'auldearn_1645_place', eventId: 'auldearn_1645', at: 1 },
 ];
 
 export const rowton1645: EraEvent = {
