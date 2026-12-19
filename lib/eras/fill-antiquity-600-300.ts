@@ -3321,6 +3321,113 @@ const thirtyTyrants404Place: EraLine = {
   sources: thirtyTyrants404.sources,
 };
 
+export const delianLeague478: EraEvent = {
+  id: 'delian_league_478',
+  date: '-478',
+  precision: 'year',
+  title: 'The Delian League is formed',
+  kind: 'diplomacy',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens'],
+  figures: [],
+  note: 'Wikipedia founds the league in 478 BC under Athenian hegemony and names Delos as its meeting place; the 1911 Britannica article speaks of Athens at the head of the Delian League. The card keeps 478 BC and draws the point at Athens, the leading power.',
+  mapNote: 'Athens is the city that led the Delian League, the confederacy of Greek states formed in 478 BCE to carry the war against Persia onward.',
+  levels: {
+    primary: {
+      cause: 'The victory over Persia was not the end of the fighting. In 478 BC Athens led the forming of a new confederacy to carry the war to the enemy.',
+      what: 'City-states joined the Delian League by giving ships or money. Athenian commanders led the combined fleet, and the congresses met on Delos.',
+      consequence: 'The league outlived the war it was born for. Athenian power rose on it, and the free confederacy ended as an empire.',
+    },
+    secondary: {
+      cause: 'The Persians still held Asia Minor and their fleets still ruled the Aegean, and the allies knew the war could end only abroad. Athens, whose ships had done the heaviest work, was chosen to lead, and in 478 BC the confederacy was formed with its meetings on Delos.',
+      what: 'Members gave ships or money according to their means, and the combined forces sailed under Athenian command. The sanctuary of Apollo on Delos received the congresses, and the body’s modern name comes from that island, though its members knew it as the Athenians and their allies.',
+      consequence: 'Athenian generals carried the war to Persian coasts and islands, and the contributions paid for walls, fleets and buildings at home. What began as a war fund became an empire, and the allies who had voted to stay found their league ruled from Athens.',
+    },
+    university: {
+      cause: 'The league belongs to the settlement after Plataea, when the common danger had not passed. The Achaemenid Empire still held Asia Minor, its fleets still crossed the Aegean, and the Greek world had learned that the war could be finished only at sea and on the Persian coasts. Victory needed a standing confederacy with money and ships, and Athens, the leading naval power of the age, took the hegemony that the league gave her.',
+      what: 'On the encyclopedia’s reckoning the confederacy numbered between 150 and 330 members, bound by a dual offensive and defensive alliance of autonomous states. Its official meeting place was Delos, within the sanctuary of Apollo, and the body’s modern name derives from that island while its members called it simply the Athenians and their allies. Ships and money were the price of membership, Athenian strategoi led the combined forces, and the rival Peloponnesian League watched the new power grow.',
+      consequence: 'What began as a fund for the war became the instrument of an Athenian empire. The tribute paid for the walls and the fleets of Athens, and the confederacy whose congresses met on Delos ended under Athenian control. The great war that followed pitted the league’s hegemony against the Peloponnesian League, and the confederacy of the islands and coasts was the first prize.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Delian_League', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Peloponnesian_War',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+  story: {
+    cause: 'The Greeks had beaten Persia and would not rest.',
+    what: 'Athens led a new league of many Greek states.',
+    consequence: 'The league kept the war against Persia alive.',
+  },
+};
+
+export const periclesDeath429: EraEvent = {
+  id: 'pericles_death_429',
+  date: '-429',
+  precision: 'year',
+  title: 'The death of Pericles',
+  kind: 'succession',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens'],
+  figures: [],
+  note: 'Wikipedia gives the death as 429 BC, in the plague, with several family members; the livius article records the deposition of 430 and the quick rehabilitation, and dates the death to 429 as well. The card keeps the year and fixes no day.',
+  mapNote: 'Athens is the city where Pericles, the leader of its democracy, died of the plague in 429 BCE.',
+  levels: {
+    primary: {
+      cause: 'In 429 BC a plague broke out in Athens while the war with Sparta was in its second year. Pericles, the leader of the city, caught it and died.',
+      what: 'The disease spread through the crowded city, and many citizens died. Pericles was among them, and with him several members of his family.',
+      consequence: 'Athens lost the one man who had guided it through the war’s opening years. His death weakened the city and opened the way to new leaders.',
+    },
+    secondary: {
+      cause: 'Pericles had led Athens from the walls and the fleet through the opening years of the war, and his authority grew with the danger. Then the plague struck the crowded city in 429 BC, and the man who had counselled the strategy died of it.',
+      what: 'Pericles succumbed to the plague in 429 BC, and the loss weakened the city-state in the middle of its long conflict with Sparta. His death ended a leadership that had shaped the war’s first phase, and the citizens who mourned him lost their steady hand.',
+      consequence: 'The city kept its walls and its fleet, and the war went on, but the guidance of the opening years was gone. Cleon and other commanders rose in the assembly, and the democracy entered the later phase of the war without the man who had shaped it.',
+    },
+    university: {
+      cause: 'The death of Pericles belongs to the second year of the war, when plague and invasion pressed on the city together. He had been the architect of the strategy that kept the population behind the Long Walls, trusted the fleet for supplies, and refused a pitched battle with the Spartan hoplites. His authority had survived the fines and the suspicion of the war’s early disasters, and he was again in command when the plague came.',
+      what: 'He died in 429 BC, and with him several members of his family, the plague having done its work in the crowded city. The city-state was weakened in the middle of its protracted conflict with Sparta, and the leadership that had carried it through the first phase passed to other hands. The year is the firm point; the accounts used here give no day, and the card fixes none.',
+      consequence: 'Athens kept its walls and its fleet, and the war went on, but the guidance of the opening years was gone. Cleon and other commanders rose in the assembly, and the democracy entered the later phase of the war without the man who had shaped it. The years that followed tested the strategy he had left behind, and the cost of the war rose with it.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Pericles', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/pericles/', publisher: 'Livius.org' },
+  ],
+  story: {
+    cause: 'The plague came to Athens in the war’s second year.',
+    what: 'The plague killed Pericles along with his family.',
+    consequence: 'Athens lost its leading citizen in a single year.',
+  },
+};
+
+const delianLeague478Place: EraLine = {
+  id: 'delian_league_478_place',
+  name: 'Athens',
+  from: '-478',
+  to: '-478',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary: 'In 478 BC Athens led the founding of the Delian League, a confederacy of Greek city-states that carried the war against Persia onward.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: delianLeague478.sources,
+};
+
+const periclesDeath429Place: EraLine = {
+  id: 'pericles_death_429_place',
+  name: 'Athens',
+  from: '-429',
+  to: '-429',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary: 'In 429 BC Pericles, the leader of Athens, died of the plague in the second year of the great war.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: periclesDeath429.sources,
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   sphacteria425,
   eurymedon466,
@@ -3370,6 +3477,8 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   peloponnesianWar431,
   corinthianWar395,
   thirtyTyrants404,
+  delianLeague478,
+  periclesDeath429,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -3670,6 +3779,8 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   peloponnesianWar431Place,
   corinthianWar395Place,
   thirtyTyrants404Place,
+  delianLeague478Place,
+  periclesDeath429Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -3737,4 +3848,6 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'peloponnesian_war_431_place', eventId: 'peloponnesian_war_431', at: 0 },
   { lineId: 'corinthian_war_395_place', eventId: 'corinthian_war_395', at: 0 },
   { lineId: 'thirty_tyrants_404_place', eventId: 'thirty_tyrants_404', at: 0 },
+  { lineId: 'delian_league_478_place', eventId: 'delian_league_478', at: 0 },
+  { lineId: 'pericles_death_429_place', eventId: 'pericles_death_429', at: 0 },
 ];
