@@ -223,6 +223,8 @@ import {
   lordMethuen,
   deLaRey,
   kambula1879,
+  kambula1879Place,
+  kambula1879Links,
   evelynWood,
   gingindlovu1879,
   gingindlovuEshowe1879,
@@ -1044,9 +1046,9 @@ const round18: EraEpisode = {
   title: 'San Sebastián, Kambula, and Gingindlovu',
   monthLabel: 'August 1813 – April 1879',
   events: [sanSebastian1813, kambula1879, gingindlovu1879],
-  lines: [sanSebastian1813Place, gingindlovuEshowe1879],
+  lines: [sanSebastian1813Place, kambula1879Place, gingindlovuEshowe1879],
   figures: [thomasGraham, louisEmmanuelRey, evelynWood],
-  links: [...sanSebastian1813Links, ...gingindlovu1879Links],
+  links: [...sanSebastian1813Links, ...kambula1879Links, ...gingindlovu1879Links],
 };
 
 const round19: EraEpisode = {

@@ -1542,13 +1542,17 @@ const leipzig1813Place: EraLine = {
 
 const ulundi1879Place: EraLine = {
   id: 'ulundi_1879_place',
-  name: 'Ulundi',
-  from: '1879-07-04',
+  name: 'Kambula to Ulundi',
+  from: '1879-03-29',
   to: '1879-07-04',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 4 July 1879 Lord Chelmsford’s British army defeated the Zulu army at Ulundi.',
-  waypoints: [{ name: 'Ulundi', lat: -28.2919443, lng: 31.4294444 }],
+  summary: 'After the fight at Kambula, British columns marched on Ulundi, where Lord Chelmsford’s army defeated the Zulu army on 4 July 1879.',
+  waypoints: [
+    { name: 'Kambula', lat: -27.6930140, lng: 30.6720635 },
+    { name: 'Ulundi', lat: -28.2919443, lng: 31.4294444 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Ulundi', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/zulu-war/battle-of-ulundi/', publisher: 'British Battles' },
@@ -2834,6 +2838,7 @@ export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
   { lineId: 'leipzig_1813_place', eventId: 'leipzig_1813', at: 0 },
   { lineId: 'leipzig_1813_place', eventId: 'leipzig_1813', at: 1 },
   { lineId: 'ulundi_1879_place', eventId: 'ulundi_1879', at: 0 },
+  { lineId: 'ulundi_1879_place', eventId: 'ulundi_1879', at: 1 },
   { lineId: 'plevna_1877_place', eventId: 'plevna_1877', at: 0 },
   { lineId: 'sinope_1853_place', eventId: 'sinope_1853', at: 0 },
 ];
@@ -3436,19 +3441,23 @@ export const pietCronje: EraFigure = {
 
 export const paardeberg1900Place: EraLine = {
   id: 'paardeberg_1900_place',
-  name: 'Paardeberg',
-  from: '1900-02-27',
+  name: 'Kimberley to Paardeberg',
+  from: '1900-02',
   to: '1900-02-27',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'British troops caught Piet Cronje’s army at Paardeberg on the Modder River, and Cronje surrendered on 27 February 1900.',
-  waypoints: [{ name: 'Paardeberg', lat: -28.9815852, lng: 25.0938735 }],
+  summary: 'After the relief of Kimberley, British troops caught Piet Cronje’s army at Paardeberg on the Modder River, and Cronje surrendered on 27 February 1900.',
+  waypoints: [
+    { name: 'Kimberley', lat: -28.7383012, lng: 24.7642251 },
+    { name: 'Paardeberg', lat: -28.9815852, lng: 25.0938735 },
+  ],
   sources: paardeberg1900.sources,
 };
 
 export const paardeberg1900Links: EraLink[] = [
   { lineId: 'paardeberg_1900_place', eventId: 'paardeberg_1900', at: 0 },
+  { lineId: 'paardeberg_1900_place', eventId: 'paardeberg_1900', at: 1 },
 ];
 
 export const sobraon1846Place: EraLine = {
@@ -5262,6 +5271,23 @@ export const kambula1879: EraEvent = {
   },
 };
 
+export const kambula1879Place: EraLine = {
+  id: 'kambula_1879_place',
+  name: 'Kambula',
+  from: '1879-03-29',
+  to: '1879-03-29',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Britain',
+  summary: 'On 29 March 1879 Colonel Evelyn Wood’s British camp at Kambula beat off a Zulu attack.',
+  waypoints: [{ name: 'Kambula', lat: -27.6930140, lng: 30.6720635 }],
+  sources: kambula1879.sources,
+};
+
+export const kambula1879Links: EraLink[] = [
+  { lineId: 'kambula_1879_place', eventId: 'kambula_1879', at: 0 },
+];
+
 export const evelynWood: EraFigure = {
   id: 'evelyn_wood',
   name: 'Evelyn Wood',
@@ -5417,19 +5443,23 @@ export const louisEmmanuelRey: EraFigure = {
 
 export const sanSebastian1813Place: EraLine = {
   id: 'san_sebastian_1813_place',
-  name: 'San Sebastián',
-  from: '1813-08-31',
+  name: 'Vitoria to San Sebastián',
+  from: '1813-06-21',
   to: '1813-08-31',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 31 August 1813 Sir Thomas Graham’s troops stormed San Sebastián, the fortified city Louis Emmanuel Rey held.',
-  waypoints: [{ name: 'San Sebastián', lat: 43.3224219, lng: -1.9838889 }],
+  summary: 'After the French defeat at Vitoria, troops retreating under Louis Emmanuel Rey reached San Sebastián, which Sir Thomas Graham’s force stormed on 31 August 1813.',
+  waypoints: [
+    { name: 'Vitoria', lat: 42.8465088, lng: -2.6724025 },
+    { name: 'San Sebastián', lat: 43.3224219, lng: -1.9838889 },
+  ],
   sources: sanSebastian1813.sources,
 };
 
 export const sanSebastian1813Links: EraLink[] = [
   { lineId: 'san_sebastian_1813_place', eventId: 'san_sebastian_1813', at: 0 },
+  { lineId: 'san_sebastian_1813_place', eventId: 'san_sebastian_1813', at: 1 },
 ];
 
 export const tarbes1814: EraEvent = {

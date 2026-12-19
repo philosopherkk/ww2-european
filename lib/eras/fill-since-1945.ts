@@ -6983,6 +6983,17 @@ const placed = [
     60.6007886,
     u2Incident1960.sources,
   ),
+  placePoint(
+    'grenada_1983_place',
+    'St. George’s',
+    'grenada_1983',
+    '1983-10-25',
+    'United States',
+    'On 25 October 1983 United States forces invaded Grenada, and the fighting reached the capital, St. George’s.',
+    12.0535331,
+    -61.7518050,
+    grenada1983.sources,
+  ),
 ];
 
 
