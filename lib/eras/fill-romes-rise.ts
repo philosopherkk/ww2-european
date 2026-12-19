@@ -2564,11 +2564,64 @@ const crixusGarganus72Place: EraLine = {
   sources: crixusGarganus72.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105, carthago146, caesar44, catiline63, baecula208, carthagePeace201, avaricum52, chaeronea86, ilerda49, spartacusRevolt73, vesuvius73, crixusGarganus72];
+export const mutina72: EraEvent = {
+  id: 'mutina_72',
+  date: '-72',
+  precision: 'year',
+  title: 'Spartacus defeats Cassius near Mutina',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: [],
+  note: 'Wikipedia prints, from Plutarch’s account, that Spartacus’s army continued northwards to the region around Mutina (modern Modena), where a Roman army of some ten thousand soldiers led by the governor of Cisalpine Gaul, Gaius Cassius Longinus, attempted to bar his progress and was defeated. The 1911 Britannica prints that Gaius Cassius, governor of Cisalpine Gaul, and the praetor Gnaeus Manlius, who attempted to stop Spartacus, were defeated at Mutina, and that Spartacus then pressed towards the Alps. The 1911 Britannica’s Modena article equates the two names, printing that Modena is the ancient Mutina in the territory of the Boii. The two accounts agree on the place, the year, and the Roman defeat; they differ over the order of the northern campaigns, and the Britannica alone names Manlius.',
+  mapNote: 'Mutina: the Cisalpine city where Cassius’s army of ten thousand was defeated by Spartacus’s host in 72 BC. The point marks the modern city of Modena, which both records equate with ancient Mutina.',
+  levels: {
+    primary: {
+      cause: 'Spartacus led the rebel host northwards towards Cisalpine Gaul after the defeat of Crixus in Apulia.',
+      what: 'Near Mutina a Roman army of some ten thousand men, led by the governor of Cisalpine Gaul, Gaius Cassius Longinus, attempted to bar Spartacus’s progress and was defeated.',
+      consequence: 'The road to Cisalpine Gaul lay open, and the rebel host passed beyond the reach of the armies the senate had sent against it.',
+    },
+    secondary: {
+      cause: 'After Crixus fell in Apulia, Spartacus pressed northwards with the main body of the slave army, and the senate, which had hoped to trap the rebels between the consular armies, relieved both consuls of their command.',
+      what: 'Spartacus’s army continued northwards to the region around Mutina, where a Roman army of some ten thousand soldiers, led by the governor of Cisalpine Gaul, Gaius Cassius Longinus, attempted to bar the rebel progress. The attempt failed: Cassius’s army was defeated, and the slave host won the road it sought.',
+      consequence: 'The praetor Gnaeus Manlius, who attempted to stop the rebels, was defeated with Cassius at Mutina, and Spartacus pressed towards the Alps; the senate then entrusted the conduct of the war to Crassus.',
+    },
+    university: {
+      cause: 'The northward campaign was the last great movement of the rebel army before its destruction. Crixus had fallen in Apulia; the army of Lentulus had been defeated in turn, and the senate had recalled both consuls to Rome. In Cisalpine Gaul the governor, Gaius Cassius Longinus, held a force of some ten thousand men, and the road through the Po valley lay before the rebels.',
+      what: 'Spartacus’s army reached the region around Mutina, in the Cisalpine plain, where Cassius drew up his ten thousand to bar the passage of the rebels. The encounter ended as the others had ended: the Roman army was defeated, and the slave host passed on, master of the road it had sought. The Roman armies sent against Spartacus had now been defeated one after another.',
+      consequence: 'The defeat of Cassius and Manlius at Mutina is the last that the older authorities record of the northern attempt. After it the rebel army turned back towards Rome, and then, instead of attacking the capital, passed on again to Lucania, where the war was entrusted to Crassus and ended with the destruction of the host.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Servile_War', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spartacus', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Modena', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'Spartacus marched north with his rebel army into the Cisalpine country.',
+    what: 'The Romans tried to stop him at Mutina.',
+    consequence: 'The Roman army was defeated. Spartacus kept going.',
+  },
+};
+
+const mutina72Place: EraLine = {
+  id: 'mutina_72_place',
+  name: 'Mutina',
+  from: '-72',
+  to: '-72',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rebels',
+  summary: 'In 72 BC Spartacus’s host defeated the army of Cassius near Mutina, the Cisalpine city that the records equate with modern Modena.',
+  waypoints: [{ name: 'Mutina', lat: 44.6458885, lng: 10.9255707 }],
+  sources: mutina72.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105, carthago146, caesar44, catiline63, baecula208, carthagePeace201, avaricum52, chaeronea86, ilerda49, spartacusRevolt73, vesuvius73, crixusGarganus72, mutina72];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, avaricum52Place, chaeronea86Place, ilerda49Place, spartacusRevolt73Place, vesuvius73Place, crixusGarganus72Place];
+export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, avaricum52Place, chaeronea86Place, ilerda49Place, spartacusRevolt73Place, vesuvius73Place, crixusGarganus72Place, mutina72Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -2615,4 +2668,5 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'spartacus_revolt_73_place', eventId: 'spartacus_revolt_73', at: 0 },
   { lineId: 'vesuvius_73_place', eventId: 'vesuvius_73', at: 0 },
   { lineId: 'crixus_garganus_72_place', eventId: 'crixus_garganus_72', at: 0 },
+  { lineId: 'mutina_72_place', eventId: 'mutina_72', at: 0 },
 ];
