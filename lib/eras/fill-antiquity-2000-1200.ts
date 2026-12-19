@@ -1047,7 +1047,7 @@ export const hatshepsutPuntExpedition: EraEvent = {
   countries: ['Egypt'],
   figures: [],
   note: "Wikipedia places the Punt expedition in year 9, about 1471 BC, and says the delegation returned with 31 living myrrh trees and frankincense. Encyclopaedia Britannica describes a seaborne trading voyage to Punt, a vanished centre on the East African coast beyond the Red Sea, and lists gold, ebony, skins, baboons, processed myrrh, and living trees planted at Dayr al-Bahri. Britannica gives no calendar year for the sailing. The round year 1470 BC follows the year-9 dating.",
-  mapNote: 'Neither source fixes the far shore of the voyage. One prints that Punt’s exact location is debated by historians; the other places it loosely on the East African coast beyond the southern end of the Red Sea, so nothing is drawn on the map.',
+  mapNote: 'Neither publisher fixes the far shore of Punt, so the point does not mark the voyage’s end. It marks Thebes, the city whose western bank holds Dayr al-Baḥrī, where the living trees were planted and the voyage carved in reliefs; the same ground the earlier Akhenaten card pins.',
   levels: {
     primary: {
       cause: "Temple lamps needed fragrant gum that grew only in far Punt, so Queen Hatshepsut fitted ships and crews to trade for it.",
@@ -2958,6 +2958,22 @@ const hammurabiAccessionPlace: EraLine = {
   ],
 };
 
+const hatshepsutPuntPlace: EraLine = {
+  id: 'hatshepsut_punt_place',
+  name: 'Thebes',
+  from: '-1470',
+  to: '-1470',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Egypt',
+  summary: 'The Punt expedition planted its living myrrh trees at Dayr al-Baḥrī and carved the voyage in the temple reliefs; the point marks Thebes, the city that holds that sanctuary.',
+  waypoints: [{ name: 'Thebes', lat: 25.702096, lng: 32.647186 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hatshepsut', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Hatshepsut', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   kaneshKarumPlace,
   anittaHattusaPlace,
@@ -2996,6 +3012,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   amarnaLettersPlace,
   hammurabiEshnunnaPlace,
   hammurabiAccessionPlace,
+  hatshepsutPuntPlace,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -3041,4 +3058,5 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'amarna_letters_place', eventId: 'amarna_letters', at: 0 },
   { lineId: 'hammurabi_eshnunna_place', eventId: 'hammurabi_eshnunna_1762', at: 0 },
   { lineId: 'hammurabi_accession_place', eventId: 'hammurabi_accession_1792', at: 0 },
+  { lineId: 'hatshepsut_punt_place', eventId: 'hatshepsut_punt_expedition', at: 0 },
 ];
