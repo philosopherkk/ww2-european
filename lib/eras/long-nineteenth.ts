@@ -137,6 +137,8 @@ import {
   gujrat1849Place,
   gujrat1849Links,
   paardeberg1900,
+  paardeberg1900Place,
+  paardeberg1900Links,
   lordRoberts,
   pietCronje,
   talavera1809,
@@ -734,13 +736,17 @@ const austerlitz: EraEpisode = {
 
 const rorkesDrift1879Place: EraLine = {
   id: 'rorkes_drift_1879_place',
-  name: 'Rorke’s Drift',
+  name: 'Isandlwana to Rorke’s Drift',
   from: '1879-01-22',
   to: '1879-01-22',
   domain: 'land',
-  mover: 'Britain',
-  summary: 'On 22 January 1879 a small British force defended the mission station at Rorke’s Drift.',
-  waypoints: [{ name: 'Rorke’s Drift', lat: -28.3492446, lng: 30.5323841 }],
+  routeKind: 'march',
+  mover: 'Zulu Kingdom',
+  summary: 'After the fight at Isandlwana on 22 January 1879, Zulu troops moved on to attack the British post at Rorke’s Drift the same day.',
+  waypoints: [
+    { name: 'Isandlwana', lat: -28.3516815, lng: 30.6516588 },
+    { name: 'Rorke’s Drift', lat: -28.3492446, lng: 30.5323841 },
+  ],
   sources: [
     {
       url: 'https://en.wikipedia.org/wiki/Battle_of_Rorke%27s_Drift',
@@ -755,6 +761,7 @@ const rorkesDrift1879Place: EraLine = {
 
 const rorkesDrift1879Links: EraLink[] = [
   { lineId: 'rorkes_drift_1879_place', eventId: 'rorkes_drift_1879', at: 0 },
+  { lineId: 'rorkes_drift_1879_place', eventId: 'rorkes_drift_1879', at: 1 },
 ];
 
 const rorkeIsandlwana1879: EraLine = {
@@ -957,9 +964,9 @@ const round10: EraEpisode = {
   title: 'Sobraon, Gujrat, and Paardeberg',
   monthLabel: 'February 1846 – February 1900',
   events: [sobraon1846, gujrat1849, paardeberg1900],
-  lines: [sobraon1846Place, gujrat1849Place],
+  lines: [sobraon1846Place, gujrat1849Place, paardeberg1900Place],
   figures: [hughGough, tejSingh, lordRoberts, pietCronje, herbertKitchener],
-  links: [...sobraon1846Links, ...gujrat1849Links],
+  links: [...sobraon1846Links, ...gujrat1849Links, ...paardeberg1900Links],
 };
 
 const round11: EraEpisode = {

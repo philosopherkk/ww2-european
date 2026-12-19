@@ -6800,17 +6800,6 @@ const placed = [
     afghanistan1979.sources
   ),
   placePoint(
-    'saigon_1968_place',
-    'Saigon',
-    'tet_offensive_1968',
-    '1968-01-31',
-    'North Vietnam',
-    'On 30 and 31 January 1968 communist forces struck across South Vietnam, including Saigon.',
-    10.7737261,
-    106.7166008,
-    tetOffensive1968.sources
-  ),
-  placePoint(
     'yom_kippur_1973_place',
     'Suez Canal',
     'yom_kippur_1973',
@@ -7114,19 +7103,23 @@ const portSaid1956MarchLinks: EraLink[] = [
 
 const khorramshahr1980Place: EraLine = {
   id: 'khorramshahr_1980_place',
-  name: 'Khorramshahr',
+  name: 'Khorramshahr and Abadan',
   from: '1980-09-22',
   to: '1980-09-22',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Iraq',
-  summary: 'On 22 September 1980 Iraq invaded Iran, and Iraqi forces fought at Khorramshahr.',
-  waypoints: [{ name: 'Khorramshahr', lat: 30.4748457, lng: 48.2428548 }],
+  summary: 'On 22 September 1980 Iraq invaded Iran, and Iraqi forces fought at Khorramshahr while also pressing the neighbouring port of Abadan.',
+  waypoints: [
+    { name: 'Khorramshahr', lat: 30.4748457, lng: 48.2428548 },
+    { name: 'Abadan', lat: 30.3636097, lng: 48.2591475 },
+  ],
   sources: iranIraq1980.sources,
 };
 
 const khorramshahr1980PlaceLinks: EraLink[] = [
   { lineId: 'khorramshahr_1980_place', eventId: 'iran_iraq_1980', at: 0 },
+  { lineId: 'khorramshahr_1980_place', eventId: 'iran_iraq_1980', at: 1 },
 ];
 
 const belgrade1999Place: EraLine = {
@@ -7638,19 +7631,23 @@ const khartoum2023PlaceLinks: EraLink[] = [
 
 const gao2013Place: EraLine = {
   id: 'gao_2013_place',
-  name: 'Gao',
+  name: 'Konna to Gao',
   from: '2013-01-26',
   to: '2013-01-26',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 26 January 2013 French and Malian forces recaptured Gao, the main city of northern Mali.',
-  waypoints: [{ name: 'Gao', lat: 16.2788129, lng: -0.0412392 }],
+  summary: 'After Konna was retaken in January 2013, French and Malian forces recaptured Gao on 26 January.',
+  waypoints: [
+    { name: 'Konna', lat: 14.9441399, lng: -3.8903866 },
+    { name: 'Gao', lat: 16.2788129, lng: -0.0412392 },
+  ],
   sources: gao2013.sources,
 };
 
 const gao2013PlaceLinks: EraLink[] = [
   { lineId: 'gao_2013_place', eventId: 'gao_2013', at: 0 },
+  { lineId: 'gao_2013_place', eventId: 'gao_2013', at: 1 },
 ];
 
 const tripoli2011Place: EraLine = {
@@ -8595,6 +8592,61 @@ const fallujah2004PlaceLinks: EraLink[] = [
   { lineId: 'fallujah_2004_place', eventId: 'fallujah_2004', at: 0 },
 ];
 
+export const tonkin1964Place: EraLine = {
+  id: 'tonkin_1964_place',
+  name: 'Gulf of Tonkin',
+  from: '1964-08-02',
+  to: '1964-08-02',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'On 2 August 1964 United States destroyers in the Gulf of Tonkin reported a clash with North Vietnamese naval vessels.',
+  waypoints: [{ name: 'Gulf of Tonkin', lat: 19.5001053, lng: 107.3644802 }],
+  sources: tonkin1964.sources,
+};
+
+const tonkin1964PlaceLinks: EraLink[] = [
+  { lineId: 'tonkin_1964_place', eventId: 'tonkin_1964', at: 0 },
+];
+
+const campDavid1978Place: EraLine = {
+  id: 'camp_david_1978_place',
+  name: 'Camp David',
+  from: '1978-09',
+  to: '1978-09',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'In September 1978 Anwar Sadat and Menachem Begin negotiated the Camp David Accords at Camp David in Maryland.',
+  waypoints: [{ name: 'Camp David', lat: 39.6487471, lng: -77.4650948 }],
+  sources: campDavid1978.sources,
+};
+
+const campDavid1978PlaceLinks: EraLink[] = [
+  { lineId: 'camp_david_1978_place', eventId: 'camp_david_1978', at: 0 },
+];
+
+const saigonHue1968Place: EraLine = {
+  id: 'saigon_1968_place',
+  name: 'Saigon and Huế',
+  from: '1968-01-31',
+  to: '1968-01-31',
+  domain: 'land',
+  routeKind: 'corridor',
+  mover: 'North Vietnam',
+  summary: 'On 30 and 31 January 1968 communist forces struck across South Vietnam, including Saigon and Huế.',
+  waypoints: [
+    { name: 'Saigon', lat: 10.7737261, lng: 106.7166008 },
+    { name: 'Huế', lat: 16.4639321, lng: 107.5863388 },
+  ],
+  sources: tetOffensive1968.sources,
+};
+
+const saigonHue1968PlaceLinks: EraLink[] = [
+  { lineId: 'saigon_1968_place', eventId: 'tet_offensive_1968', at: 0 },
+  { lineId: 'saigon_1968_place', eventId: 'tet_offensive_1968', at: 1 },
+];
+
 const mosul2014Place: EraLine = {
   id: 'mosul_2014_place',
   name: 'Mosul',
@@ -8778,6 +8830,9 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   srebrenica1995Place,
   fallujah2004Place,
   mosul2014Place,
+  tonkin1964Place,
+  campDavid1978Place,
+  saigonHue1968Place,
   sarajevo1992Place,
   kigali1994Place,
   jerusalem1967Place,
@@ -8874,6 +8929,9 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...srebrenica1995PlaceLinks,
   ...fallujah2004PlaceLinks,
   ...mosul2014PlaceLinks,
+  ...tonkin1964PlaceLinks,
+  ...campDavid1978PlaceLinks,
+  ...saigonHue1968PlaceLinks,
   ...sarajevo1992PlaceLinks,
   ...kigali1994PlaceLinks,
   ...jerusalem1967PlaceLinks,

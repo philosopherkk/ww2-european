@@ -3429,6 +3429,23 @@ export const pietCronje: EraFigure = {
   ],
 };
 
+export const paardeberg1900Place: EraLine = {
+  id: 'paardeberg_1900_place',
+  name: 'Paardeberg',
+  from: '1900-02-27',
+  to: '1900-02-27',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Britain',
+  summary: 'British troops caught Piet Cronje’s army at Paardeberg on the Modder River, and Cronje surrendered on 27 February 1900.',
+  waypoints: [{ name: 'Paardeberg', lat: -28.9815852, lng: 25.0938735 }],
+  sources: paardeberg1900.sources,
+};
+
+export const paardeberg1900Links: EraLink[] = [
+  { lineId: 'paardeberg_1900_place', eventId: 'paardeberg_1900', at: 0 },
+];
+
 export const sobraon1846Place: EraLine = {
   id: 'sobraon_1846_place',
   name: 'Sobraon and Lahore',
@@ -5025,19 +5042,23 @@ export const mudki1845: EraEvent = {
 
 export const mudki1845Place: EraLine = {
   id: 'mudki_1845_place',
-  name: 'Mudki',
+  name: 'Ambala to Mudki',
   from: '1845-12-18',
   to: '1845-12-18',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 18 December 1845 Sir Hugh Gough’s British and Bengal army, with Sir Henry Hardinge present, defeated Lal Singh at Mudki in the Punjab.',
-  waypoints: [{ name: 'Mudki', lat: 30.7800562, lng: 74.8817217 }],
+  summary: 'Sir Hugh Gough assembled British and Bengal troops from Ambala, and on 18 December 1845 that army defeated Lal Singh at Mudki in the Punjab.',
+  waypoints: [
+    { name: 'Ambala', lat: 30.3843674, lng: 76.7704210 },
+    { name: 'Mudki', lat: 30.7800562, lng: 74.8817217 },
+  ],
   sources: mudki1845.sources,
 };
 
 export const mudki1845Links: EraLink[] = [
   { lineId: 'mudki_1845_place', eventId: 'mudki_1845', at: 0 },
+  { lineId: 'mudki_1845_place', eventId: 'mudki_1845', at: 1 },
 ];
 
 export const chillianwala1849: EraEvent = {
@@ -6549,19 +6570,23 @@ export const bautzen1813Links: EraLink[] = [
 
 export const nive1813Place: EraLine = {
   id: 'nive_1813_place',
-  name: 'Bayonne',
+  name: 'Saint-Jean-de-Luz to Bayonne',
   from: '1813-12-09',
   to: '1813-12-13',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'From 9 to 13 December 1813 Wellington’s army fought Marshal Soult’s French army near Bayonne, along the River Nive.',
-  waypoints: [{ name: 'Bayonne', lat: 43.4945144, lng: -1.4736657 }],
+  summary: 'From 9 to 13 December 1813 Wellington’s army fought Marshal Soult near Bayonne, and British troops came up from Saint-Jean-de-Luz to hold the line.',
+  waypoints: [
+    { name: 'Saint-Jean-de-Luz', lat: 43.3872190, lng: -1.6636947 },
+    { name: 'Bayonne', lat: 43.4945144, lng: -1.4736657 },
+  ],
   sources: nive1813.sources,
 };
 
 export const nive1813Links: EraLink[] = [
   { lineId: 'nive_1813_place', eventId: 'nive_1813', at: 0 },
+  { lineId: 'nive_1813_place', eventId: 'nive_1813', at: 1 },
 ];
 
 export const saarbruckenSpicheren1870: EraLine = {
@@ -6797,19 +6822,23 @@ export const gordon: EraFigure = {
 
 export const khartoum1885Place: EraLine = {
   id: 'khartoum_1885_place',
-  name: 'Khartoum',
+  name: 'Korti to Khartoum',
   from: '1885-01-26',
   to: '1885-01-26',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Mahdists',
-  summary: 'On 26 January 1885 the Mahdi’s troops captured Khartoum, and Charles George Gordon was killed in the city.',
-  waypoints: [{ name: 'Khartoum', lat: 15.5635972, lng: 32.5349123 }],
+  summary: 'A British relief column set out from Korti, and on 26 January 1885 the Mahdi’s troops captured Khartoum before that relief arrived.',
+  waypoints: [
+    { name: 'Korti', lat: 18.0973740, lng: 31.5649790 },
+    { name: 'Khartoum', lat: 15.5635972, lng: 32.5349123 },
+  ],
   sources: khartoum1885.sources,
 };
 
 export const khartoum1885Links: EraLink[] = [
   { lineId: 'khartoum_1885_place', eventId: 'khartoum_1885', at: 0 },
+  { lineId: 'khartoum_1885_place', eventId: 'khartoum_1885', at: 1 },
 ];
 
 export const smolensk1812: EraEvent = {
@@ -7635,19 +7664,23 @@ export const sacken: EraFigure = {
 
 export const montmirail1814Place: EraLine = {
   id: 'montmirail_1814_place',
-  name: 'Montmirail',
+  name: 'Sézanne to Montmirail',
   from: '1814-02',
   to: '1814-02',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'In February 1814 Napoleon’s French army defeated Sacken at Montmirail, in the Marne valley.',
-  waypoints: [{ name: 'Montmirail', lat: 48.8708848, lng: 3.5381991 }],
+  summary: 'In February 1814 Napoleon’s French army marched from Sézanne to Montmirail and defeated Sacken in the Marne valley.',
+  waypoints: [
+    { name: 'Sézanne', lat: 48.7240897, lng: 3.7223381 },
+    { name: 'Montmirail', lat: 48.8708848, lng: 3.5381991 },
+  ],
   sources: montmirail1814.sources,
 };
 
 export const montmirail1814Links: EraLink[] = [
   { lineId: 'montmirail_1814_place', eventId: 'montmirail_1814', at: 0 },
+  { lineId: 'montmirail_1814_place', eventId: 'montmirail_1814', at: 1 },
 ];
 
 export const grossbeeren1813: EraEvent = {
@@ -8027,19 +8060,23 @@ export const durrenstein1805Links: EraLink[] = [
 
 export const hollabrunn1805Place: EraLine = {
   id: 'hollabrunn_1805_place',
-  name: 'Hollabrunn',
+  name: 'Vienna to Hollabrunn',
   from: '1805-11-16',
   to: '1805-11-16',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 16 November 1805 French and Russian troops fought a severe action at Hollabrunn.',
-  waypoints: [{ name: 'Hollabrunn', lat: 48.5625384, lng: 16.0798033 }],
+  summary: 'After French troops seized the Danube bridge at Vienna, they fought a severe action at Hollabrunn on 16 November 1805.',
+  waypoints: [
+    { name: 'Vienna', lat: 48.208354, lng: 16.372504 },
+    { name: 'Hollabrunn', lat: 48.5625384, lng: 16.0798033 },
+  ],
   sources: hollabrunn1805.sources,
 };
 
 export const hollabrunn1805Links: EraLink[] = [
   { lineId: 'hollabrunn_1805_place', eventId: 'hollabrunn_1805', at: 0 },
+  { lineId: 'hollabrunn_1805_place', eventId: 'hollabrunn_1805', at: 1 },
 ];
 
 export const maloyaroslavets1812Place: EraLine = {

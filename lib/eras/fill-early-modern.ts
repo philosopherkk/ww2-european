@@ -3437,22 +3437,28 @@ export const jeanParisotDeValette: EraFigure = {
 
 export const malta1565Place: EraLine = {
   id: 'malta_1565_place',
-  name: 'Senglea',
+  name: 'Mdina and Senglea',
   from: '1565-09-08',
   to: '1565-09-08',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Ottoman Empire',
   summary:
-    'On 8 September 1565 the Ottoman force left Malta after failing to drive the Knights Hospitaller from the harbour town of Senglea.',
-  waypoints: [{ name: 'Senglea', lat: 35.8871750, lng: 14.5173070 }],
+    'In 1565 the Ottoman army threatened Mdina and attacked the harbour forts, and on 8 September it left Malta after failing to take Senglea.',
+  waypoints: [
+    { name: 'Mdina', lat: 35.8858923, lng: 14.4025288 },
+    { name: 'Senglea', lat: 35.8871750, lng: 14.5173070 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Great_Siege_of_Malta', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/20261122161449id_/https://www.britannica.com/event/Siege-of-Malta', publisher: 'Encyclopaedia Britannica' },
     { url: 'https://www.newworldencyclopedia.org/entry/Knights_Hospitaller', publisher: 'New World Encyclopedia' },
   ],
 };
 
 export const malta1565Links: EraLink[] = [
   { lineId: 'malta_1565_place', eventId: 'malta_1565', at: 0 },
+  { lineId: 'malta_1565_place', eventId: 'malta_1565', at: 1 },
 ];
 
 export const lutzen1632: EraEvent = {
