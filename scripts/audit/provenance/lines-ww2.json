@@ -5,12 +5,17 @@
    "field": "summary",
    "claim": "The assault lift for Dragoon loaded at Naples and Salerno while French formations came round from Oran; exclusive of naval crews the convoys carried about 151,000 troops and vehicles across to the Riviera assault area, then west to Toulon (15–28 August 1944) and Marseille (21–28 August).",
    "value": "151,000",
-   "single_family": true,
+   "single_family": false,
    "sources": [
     {
      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Riviera/USA-E-Riviera-5.html",
      "publisher": "US Army / HyperWar (ibiblio)",
      "quote": "the convoys carried roughly 151,000 troops and some 21,400 trucks, tanks, tank destroyers, prime-movers, bulldozers, tractors, and other vehicles. Included in these totals were about 40,850 men and 2,610 vehicles of the First French Army that were to start unloading on D plus 1."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Operation_Dragoon",
+     "publisher": "Wikimedia Foundation",
+     "quote": "Initial landing 151,000 personnel"
     }
    ]
   },
@@ -19,12 +24,17 @@
    "field": "strength",
    "claim": "About 151,000 troops in the initial assault convoys (576,833 in the wider invasion force as later totals count it), with some 21,400 vehicles in the US Army campaign record.",
    "value": "151,000",
-   "single_family": true,
+   "single_family": false,
    "sources": [
     {
      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Riviera/USA-E-Riviera-5.html",
      "publisher": "US Army / HyperWar (ibiblio)",
      "quote": "the convoys carried roughly 151,000 troops and some 21,400 trucks, tanks, tank destroyers, prime-movers, bulldozers, tractors, and other vehicles. Included in these totals were about 40,850 men and 2,610 vehicles of the First French Army that were to start unloading on D plus 1."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Operation_Dragoon",
+     "publisher": "Wikimedia Foundation",
+     "quote": "Initial landing 151,000 personnel"
     }
    ]
   },
