@@ -2691,6 +2691,191 @@ const arginusae406Place: EraLine = {
   ],
 };
 
+export const cyrusSardis547: EraEvent = {
+  id: 'cyrus_sardis_547',
+  date: '-547',
+  precision: 'year',
+  title: 'Cyrus defeats Croesus and takes Sardis',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Lydia', 'Persia'],
+  figures: ['cyrus_ii'],
+  note: 'Wikipedia’s article on the siege dates it to December 547 BC and places the field at Sardis in Lydia, which it equates with modern Sart in Manisa Province; the archived Britannica biography of Croesus gives the storming of the city as 546 and says Cyrus caught Croesus by surprise after an inconclusive battle at Pteria. The year 547 used here follows the dated Wikipedia account, and the Britannica year of 546 is recorded as the same campaign in the other chronology.',
+  mapNote: 'Sardis in Lydia: the capital Croesus held and Cyrus took after a short siege. The point marks the citadel site, which Wikipedia places beside the modern village of Sart near Salihli; Britannica sets the ruined capital about 80 km east of present İzmir.',
+  levels: {
+    primary: {
+      cause: 'Croesus of Lydia marched west against Persia after consulting the Delphic oracle, and Cyrus answered the invasion.',
+      what: 'Cyrus pursued the retreating Lydian king to Sardis, besieged the capital for fourteen days, and took the city with Croesus inside it.',
+      consequence: 'Lydia passed under Persian rule, and the wealthy kingdom became a province of the Achaemenid Empire.',
+    },
+    secondary: {
+      cause: 'Croesus, who ruled Sardis from about 560 to 546 BC and grew rich from gold, asked the Delphic oracle whether he should march against the Persians and was told that a great empire would be destroyed; he read the answer as his own, and invaded the land of Cyrus.',
+      what: 'Cyrus followed the defeated Lydian king back to his capital. According to the Wikipedia account of the siege, the city fell when a soldier found a section of the wall that was neither garrisoned nor sacred, and Cyrus took Sardis after a short siege, capturing Croesus with the city.',
+      consequence: 'The conquest ended the Mermnad kingdom of Lydia. Britannica dates the storming to 546 BC and Wikipedia to December 547, but both make Sardis the prize: its treasure and its place on the road to the Aegean passed to Persia, and Croesus lived on in Cyrus’ retinue.',
+    },
+    university: {
+      cause: 'The campaign that ended Lydia begins with a question asked at Delphi. Croesus, whose wealth in gold and silver made his name a proverb, had sent rich gifts to the oracle and, according to Herodotus as retold by Britannica, been told that if he marched against the Persians he would destroy a great empire. Reading the answer as a promise of victory over the emerging Achaemenid state, he moved west, made alliances, and invaded the king’s land; the war that followed was decided not at the frontier but at the capital he had left behind.',
+      what: 'The decisive movements are few and the sources are close. Croesus fought an inconclusive battle at Pteria and fell back to Sardis to gather his confederacy; Cyrus followed him, and according to the Wikipedia account of the siege the Lydian capital was invested for fourteen days and taken when a soldier found an unguarded and unhallowed section of wall. Herodotus’ narrative, which both modern sources retell, has the city fall by an accident rather than an assault, and Britannica compresses the whole into a surprise storming after a short siege. Croesus was captured with the city, and the legend that Cyrus ordered him burned on a pyre that the gods extinguished belongs to the same Herodotean tradition.',
+      consequence: 'The fall of Sardis ended the Mermnad dynasty and made Lydia a province of the Achaemenid Empire, with its famous wealth, its minting tradition, and its roads passing to Persia. Britannica dates the storming to 546 BC and Wikipedia to December 547, a season apart in the two chronologies, but the outcome is agreed: the richest kingdom of western Asia Minor became a satrapy, Croesus lived on at the Persian court, and the road to the Aegean now lay open.',
+    },
+  },
+  story: {
+    cause: 'Croesus of Lydia marched against Persia. The oracle seemed to favour him.',
+    what: 'Cyrus chased him to Sardis. The walls fell after a short siege.',
+    consequence: 'Lydia became a Persian province. Croesus lived on beside Cyrus.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Sardis_(547_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Croesus',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+export const solonLaws594: EraEvent = {
+  id: 'solon_laws_594',
+  date: '-594',
+  precision: 'year',
+  title: 'Solon gives Athens a new body of laws',
+  kind: 'diplomacy',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens'],
+  figures: [],
+  note: 'Wikipedia fixes the archonship at 594 BC on the authority of Diogenes Laertius; the 1911 Britannica says the date of Solon’s archonship has been usually fixed at 594 B.C. and confirms it from the Aristotelian Constitution of Athens, while noting that historians have also suggested 592, 591 and even 590. The year 594 used here is the date both records fix.',
+  mapNote: 'Athens: the city where Solon was chosen archon in 594 BC and exercised unprecedented powers to settle the crisis between the classes. The point marks the city itself.',
+  levels: {
+    primary: {
+      cause: 'Athens was torn between rich landowners and poor farmers losing their land and freedom over debts.',
+      what: 'The citizens chose Solon as archon with powers to settle the crisis, and he rewrote the laws and cancelled the debts.',
+      consequence: 'Debt bondage ended, offices opened to wealth rather than birth, and Athens kept Solon’s laws for generations.',
+    },
+    secondary: {
+      cause: 'In Attica, land and liberty were slipping away from small farmers: debts could take a man’s body, and Draco’s harsh code had done nothing to calm the poorer classes. Both sources agree the distress reached its height before Solon was called in unanimously to remedy it.',
+      what: 'Solon was chosen archon in 594 BC, by Wikipedia following Diogenes Laertius and by the 1911 Britannica as the usual fixed date. He shook off the burdens, cancelling debts and freeing the enslaved, reorganised the classes so that office followed wealth rather than birth, and rewrote most of Draco’s laws.',
+      consequence: 'The settlement held: Athens kept Solon’s laws, the classes he created shaped its politics, and he left for ten years rather than rule. Later tradition ranked him among the Seven Sages, and his laws remained the foundation of the Athenian constitution.',
+    },
+    university: {
+      cause: 'The crisis Solon was called in to settle was structural. In Attica land belonged to families and could not be sold, but loans taken against it could, and a defaulting farmer could lose his liberty under a law Draco had written in harsh terms. By the later tradition the distress of the poorer classes reached its height, the rich would not reform, and both sides looked to a neutral figure to carry a settlement through. Solon, a poet and merchant of an old but not wealthy family, was that figure: summoned unanimously by the classes, he was made archon with powers to bind the city.',
+      what: 'What Solon did is known through later sources that agree in outline. The seisachtheia, the shaking off of burdens, cancelled the debts that had enslaved Athenians and recovered those sold abroad; he reorganised citizen life into four classes founded on wealth rather than birth, so that the highest offices fell to the richest while the lower classes gained a share they had not held. He rewrote most of Draco’s laws and gave the new laws the stability of oaths sworn to observe them. The 1911 Britannica prints the unlimited powers and the class scheme; Wikipedia prints the same acts with the date of the archonship fixed at 594 BC.',
+      consequence: 'The settlement held because it was moderate: Solon refused to redistribute land, the richer party was content, and the poorer party kept its freedom. He left Athens for ten years rather than rule, and on his return the constitution he had written stood. Later Athens ranked him among the Seven Sages, treated his laws as the foundation of its constitution, and kept the memory of the archonship of 594 BC as the moment the city chose law over violence — a date the 1911 Britannica calls the usual fixed one and modern historians still debate by a year or two.',
+    },
+  },
+  story: {
+    cause: 'Farmers in Attica were losing their fields and freedom over unpaid loans.',
+    what: 'Solon took supreme power as archon. He wiped the debts and wrote new rules.',
+    consequence: 'Bondage ended. The city lived under his code for years.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Solon', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solon',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const aristidesOstracism482: EraEvent = {
+  id: 'aristides_ostracism_482',
+  date: '-482',
+  precision: 'year',
+  title: 'The ostracism of Aristides',
+  kind: 'diplomacy',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens'],
+  figures: [],
+  note: 'Wikipedia’s Themistocles dates the ostracism to 482 BC and calls it the direct contest between the two leaders; the 1911 Britannica prints the same rivalry as terminated in 483–82 by the ostracism of Aristides; the Wikipedia article on Aristides gives a date variously printed between 485 and 482 BC. The year 482 used here is the one the Themistocles article fixes and the outer bound of the others.',
+  mapNote: 'Athens: the city where the citizens wrote the name of Aristides on a shard of pottery and sent him into ten years of exile, the contest between him and Themistocles ending the way the sources print it.',
+  levels: {
+    primary: {
+      cause: 'Athens was split between Aristides the Just and Themistocles, and the rivalry threatened the city.',
+      what: 'The citizens used the new institution of ostracism and voted Aristides into ten years of exile.',
+      consequence: 'Aristides left, Themistocles’ navy policy advanced, and ostracism became a regular tool of Athenian politics.',
+    },
+    secondary: {
+      cause: 'As the Persian danger loomed again, Athens divided between Aristides, named the Just for his fairness, and Themistocles, the advocate of a great fleet. The 1911 Britannica says the rivalry turned on naval expansion; Wikipedia’s Themistocles says tension built over the winter into a direct contest.',
+      what: 'In 482 BC, by the Themistocles article, the citizens wrote names on shards of pottery and voted. Aristides was sent into exile for ten years; the story an illiterate voter asked him to write the name he could not read is told of this very vote.',
+      consequence: 'The ostracism removed Aristides but left his policy intact: Themistocles’ fleet was built and saved Greece at Salamis. Aristides lived to see Themistocles ostracised in turn, and the institution became a regular part of Athenian constitutional life.',
+    },
+    university: {
+      cause: 'Ostracism was new. The institution, by which a citizen could be exiled for ten years by a vote of shards, had been given to Athens in the wake of the tyranny’s fall, and its first great use fell on the man his opponents considered too dangerous to keep. Aristides, the Just, and Themistocles led the old camps of the city: the one of landed quiet, the other of the fleet. The 1911 Britannica says the rivalry turned on naval expansion; Wikipedia’s Themistocles says the tension built over the winter until the vote became a direct contest between them.',
+      what: 'The vote of 482 BC, as the Themistocles article dates it, is the first ostracism remembered by name. The citizen wrote the name he wished gone on a shard of pottery, and Aristides received the majority. The story attached to the vote is told by the Wikipedia article on Aristides: an illiterate voter, not knowing the man, asked him to write the name Aristides on his own shard, and Aristides, asked whether he was tired of being called the Just, answered that he was. He was sent into exile for ten years.',
+      consequence: 'The consequence outlived the man. With Aristides gone, the fleet policy advanced unmolested: the ships won on the Laurion silver were completed, and that fleet saved Greece at Salamis. Aristides lived to see his rival ostracised in 472 or 471 BC and met his return with generosity. The institution itself outlasted both men: ostracism became a regular tool of Athenian politics, and the vote of 482 BC remained the first remembered by name.',
+    },
+  },
+  story: {
+    cause: 'Athens divided. Aristides and Themistocles led the rival camps.',
+    what: 'Citizens wrote names on pottery shards. Aristides was voted into exile.',
+    consequence: 'He left for ten years. The fleet policy survived him.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Themistocles', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Themistocles',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Aristides', publisher: 'Wikipedia' },
+  ],
+};
+
+const cyrusSardis547Place: EraLine = {
+  id: 'cyrus_sardis_547_place',
+  name: 'Sardis',
+  from: '-547',
+  to: '-547',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Persia',
+  summary: 'In 547 BC Cyrus pursued Croesus to Sardis, invested the Lydian capital for fourteen days, and took it with the king inside.',
+  waypoints: [{ name: 'Sardis', lat: 38.4976846, lng: 28.0432623 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Sardis_(547_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Croesus',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+const solonLaws594Place: EraLine = {
+  id: 'solon_laws_594_place',
+  name: 'Athens',
+  from: '-594',
+  to: '-594',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary: 'In 594 BC the Athenians chose Solon archon with powers to settle the crisis, and he cancelled debts and rewrote the laws.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Solon', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solon',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const aristidesOstracism482Place: EraLine = {
+  id: 'aristides_ostracism_482_place',
+  name: 'Athens',
+  from: '-482',
+  to: '-482',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary: 'In 482 BC the citizens voted Aristides into ten years of exile by ostracism, the contest between him and Themistocles.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Themistocles', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Themistocles',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Aristides', publisher: 'Wikipedia' },
+  ],
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   sphacteria425,
   eurymedon466,
@@ -2730,6 +2915,9 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   ionianRevolt499,
   thebes379,
   arginusae406,
+  cyrusSardis547,
+  solonLaws594,
+  aristidesOstracism482,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -3018,6 +3206,9 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   ionianRevolt499Place,
   thebes379Place,
   arginusae406Place,
+  cyrusSardis547Place,
+  solonLaws594Place,
+  aristidesOstracism482Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -3073,4 +3264,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'ionian_revolt_499_place', eventId: 'ionian_revolt_499', at: 0 },
   { lineId: 'thebes_379_place', eventId: 'thebes_379', at: 0 },
   { lineId: 'arginusae_406_place', eventId: 'arginusae_406', at: 0 },
+  { lineId: 'cyrus_sardis_547_place', eventId: 'cyrus_sardis_547', at: 0 },
+  { lineId: 'solon_laws_594_place', eventId: 'solon_laws_594', at: 0 },
+  { lineId: 'aristides_ostracism_482_place', eventId: 'aristides_ostracism_482', at: 0 },
 ];
