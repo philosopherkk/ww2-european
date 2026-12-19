@@ -6747,19 +6747,23 @@ export const marquisOfMontrose: EraFigure = {
 
 export const philiphaugh1645Place: EraLine = {
   id: 'philiphaugh_1645_place',
-  name: 'Selkirk',
+  name: 'Selkirk to Peebles',
   from: '1645-09-13',
   to: '1645-09-13',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Covenanters',
-  summary: 'On 13 September 1645 David Leslie’s Covenanters attacked Montrose at Philiphaugh, whose officers had been quartered at Selkirk.',
-  waypoints: [{ name: 'Selkirk', lat: 55.5470714, lng: -2.8415411 }],
+  summary: 'On 13 September 1645 David Leslie’s Covenanters defeated Montrose at Philiphaugh by Selkirk, and Montrose fell back toward Peebles.',
+  waypoints: [
+    { name: 'Selkirk', lat: 55.5470714, lng: -2.8415411 },
+    { name: 'Peebles', lat: 55.6517553, lng: -3.1885456 },
+  ],
   sources: philiphaugh1645.sources,
 };
 
 export const philiphaugh1645Links: EraLink[] = [
   { lineId: 'philiphaugh_1645_place', eventId: 'philiphaugh_1645', at: 0 },
+  { lineId: 'philiphaugh_1645_place', eventId: 'philiphaugh_1645', at: 1 },
 ];
 
 export const preston1648: EraEvent = {
@@ -9666,31 +9670,38 @@ export const charlesCoote: EraFigure = {
 
 export const leuthen1757Place: EraLine = {
   id: 'leuthen_1757_place',
-  name: 'Lutynia',
+  name: 'Lutynia and Wrocław',
   from: '1757-12-05',
   to: '1757-12-05',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Prussia',
-  summary: 'On 5 December 1757 Frederick the Great defeated Prince Charles of Lorraine at Leuthen, the Silesian village now called Lutynia.',
-  waypoints: [{ name: 'Lutynia', lat: 51.134996, lng: 16.7829732 }],
+  summary: 'On 5 December 1757 Frederick the Great defeated Prince Charles of Lorraine at Leuthen, the village now called Lutynia, west of Wrocław.',
+  waypoints: [
+    { name: 'Lutynia', lat: 51.134996, lng: 16.7829732 },
+    { name: 'Wrocław', lat: 51.1089776, lng: 17.0326689 },
+  ],
   sources: leuthen1757.sources,
 };
 
 export const leuthen1757Links: EraLink[] = [
   { lineId: 'leuthen_1757_place', eventId: 'leuthen_1757', at: 0 },
+  { lineId: 'leuthen_1757_place', eventId: 'leuthen_1757', at: 1 },
 ];
 
 export const carbisdale1650Place: EraLine = {
   id: 'carbisdale_1650_place',
-  name: 'Culrain',
+  name: 'Tain to Culrain',
   from: '1650-04-27',
   to: '1650-04-27',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Covenanters',
-  summary: 'On 27 April 1650 Strachan defeated Montrose beside Carbisdale, close to the village of Culrain.',
-  waypoints: [{ name: 'Culrain', lat: 57.9191174, lng: -4.4078061 }],
+  summary: 'On 27 April 1650 Strachan marched from Tain and defeated Montrose beside Carbisdale, close to the village of Culrain.',
+  waypoints: [
+    { name: 'Tain', lat: 57.8119372, lng: -4.0550663 },
+    { name: 'Culrain', lat: 57.9191174, lng: -4.4078061 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Carbisdale', publisher: 'Wikipedia' },
     { url: 'https://portal.historicenvironment.scot/designation/BTL19', publisher: 'Historic Environment Scotland' },
@@ -9699,4 +9710,5 @@ export const carbisdale1650Place: EraLine = {
 
 export const carbisdale1650Links: EraLink[] = [
   { lineId: 'carbisdale_1650_place', eventId: 'carbisdale_1650', at: 0 },
+  { lineId: 'carbisdale_1650_place', eventId: 'carbisdale_1650', at: 1 },
 ];

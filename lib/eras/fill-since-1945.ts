@@ -7175,19 +7175,23 @@ const beirut1982PlaceLinks: EraLink[] = [
 
 const kargil1999Place: EraLine = {
   id: 'kargil_1999_place',
-  name: 'Kargil',
+  name: 'Srinagar to Kargil',
   from: '1999-05',
   to: '1999-07',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'India',
-  summary: 'From May to July 1999 Indian and Pakistani forces fought in the Kargil district of Kashmir.',
-  waypoints: [{ name: 'Kargil', lat: 34.5593048, lng: 76.1255767 }],
+  summary: 'From May to July 1999 Indian and Pakistani forces fought around Kargil, on the highway that runs from Srinagar toward Leh.',
+  waypoints: [
+    { name: 'Srinagar', lat: 34.0747444, lng: 74.8204443 },
+    { name: 'Kargil', lat: 34.5593048, lng: 76.1255767 },
+  ],
   sources: kargil1999.sources,
 };
 
 const kargil1999PlaceLinks: EraLink[] = [
   { lineId: 'kargil_1999_place', eventId: 'kargil_1999', at: 0 },
+  { lineId: 'kargil_1999_place', eventId: 'kargil_1999', at: 1 },
 ];
 
 const iranHostage1979Place: EraLine = {
@@ -7810,19 +7814,23 @@ const shusha2020PlaceLinks: EraLink[] = [
 
 const sirte2011Place: EraLine = {
   id: 'sirte_2011_place',
-  name: 'Sirte',
-  from: '2011-10-20',
+  name: 'Tripoli to Sirte',
+  from: '2011-08',
   to: '2011-10-20',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Libya',
-  summary: 'On 20 October 2011 Muammar Gaddafi was captured and killed at Sirte.',
-  waypoints: [{ name: 'Sirte', lat: 31.2059625, lng: 16.5836206 }],
+  summary: 'In August 2011 opposition forces took Tripoli, and on 20 October Muammar Gaddafi was captured and killed at Sirte.',
+  waypoints: [
+    { name: 'Tripoli', lat: 32.8966720, lng: 13.1777923 },
+    { name: 'Sirte', lat: 31.2059625, lng: 16.5836206 },
+  ],
   sources: sirte2011.sources,
 };
 
 const sirte2011PlaceLinks: EraLink[] = [
   { lineId: 'sirte_2011_place', eventId: 'sirte_2011', at: 0 },
+  { lineId: 'sirte_2011_place', eventId: 'sirte_2011', at: 1 },
 ];
 
 const paarlCapeTown1990March: EraLine = {
