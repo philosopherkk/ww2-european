@@ -2021,6 +2021,84 @@ export const lugalzagesiEmpire: EraEvent = {
   },
 };
 
+export const sharKaliSharriEkurNippur: EraEvent = {
+  id: 'shar_kali_sharri_ekur_nippur',
+  date: '-2205',
+  precision: 'year',
+  title: 'Shar-kali-sharri rebuilds Enlil’s temple at Nippur',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Nippur'],
+  figures: ['shar_kali_sharri'],
+  note: 'The Wikipedia article gives Shar-kali-sharri a reign of about 2218 to 2193 BC and prints no year for the rebuilding of Enlil’s temple; the middle of that reign, about 2205 BC, is used here. His own inscription, quoted on the page, styles him builder of the Ekur, temple of the god Enlil at Nippur. The archived World History Encyclopedia article calls the reconstruction of the Temple of Enlil at Nippur his most important building project, and couples it with the Gutian invasion and the famine that followed for the later legend of the Curse of Agade.',
+  mapNote: 'Nippur, the sacred city of Enlil in the heart of Babylonia, is where Shar-kali-sharri rebuilt the Ekur, the great temple of the god Enlil; a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Shar-kali-sharri ruled the empire of Agade after his father Naram-sin, and the Ekur at Nippur, the chief temple of the god Enlil, waited for a royal rebuild.',
+      what: 'He gave the Ekur new walls at Nippur, and his own inscription calls him builder of the temple of the god Enlil.',
+      consequence: 'The rebuilding bound the new king to the chief god of Babylonia, and the house of Enlil stood through the troubled close of the dynasty.',
+    },
+    secondary: {
+      cause: 'The empire his father had built was slipping away: revolts in the south, pressure from the Gutians on the eastern mountains, and an administration strained to its limits. A king who still needed the blessing of the chief god turned to the greatest sanctuary in Babylonia.',
+      what: 'Shar-kali-sharri’s inscription calls him the mighty, king of Agade, builder of Ekur, temple of the god Enlil at Nippur. The World History Encyclopedia article names the reconstruction of the Temple of Enlil at Nippur as his most important building project, and links it, with the Gutian invasion and the famine that followed, to the later tale of the Curse of Agade.',
+      consequence: 'The Ekur stood again through the last difficult years of the dynasty, and Nippur remained the place where Mesopotamian kings looked for the sanction of Enlil, long after the empire of Agade had passed away.',
+    },
+    university: {
+      cause: 'By the later years of the empire of Agade, royal power had contracted around the city that gave the dynasty its name. Revolts rose in Sumer and in Elam, the Gutians gathered on the Zagros marches, and the provincial order that Naram-sin had hammered into shape began to come apart. In that setting a king’s legitimacy depended more than ever on the great institutions, and the temple of Enlil at Nippur, the Ekur, was the richest and most prestigious sanctuary in Babylonia.',
+      what: 'Shar-kali-sharri, who reigned about 2218 to 2193 BC, carried out what the World History Encyclopedia calls his most important building project: the reconstruction of the Temple of Enlil at Nippur. His inscription styles him the mighty, king of Agade, builder of Ekur, temple of the god Enlil at Nippur, and curses anyone who removes it. The same article couples the rebuilding with the Gutian invasion and the widespread famine that followed, and says the combination fed the later legend of the Curse of Agade, in which the gods send a people who know no inhibition to lay Akkad waste.',
+      consequence: 'The rebuilding did not save the dynasty. Within a generation the empire of Agade was gone, and Nippur passed to the rulers of Uruk and Ur. But the Ekur itself endured: Ur-Nammu would later raise it into its final characteristic form, and the sanctuary remained the religious centre to which later kings looked for sanction, evidence that the building work of Shar-kali-sharri belonged to a living tradition rather than a single reign.',
+    },
+  },
+  story: {
+    cause: 'The empire of Agade was cracking. Its king still served Enlil at Nippur.',
+    what: 'Shar-kali-sharri rebuilt the Ekur. His inscription calls him its builder.',
+    consequence: 'The temple stood again. The king’s fame did not outlive it.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Shar-Kali-Sharri', publisher: 'Wikipedia'},
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/akkad/', publisher: 'World History Encyclopedia'},
+  ],
+};
+
+export const gutiansOverrunElam: EraEvent = {
+  id: 'gutians_overrun_elam',
+  date: '-2100',
+  precision: 'year',
+  title: 'Gutians overrun Elam',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Elam', 'Gutium'],
+  figures: [],
+  note: 'The Wikipedia article on the Gutians dates their brief overrunning of Elam to towards the close of Kutik-Inshushinak’s reign, about 2100 BC, and prints no exact year; that figure is used here. The archived World History Encyclopedia article says that when the Akkadian Empire fell to the Gutians the Awan Dynasty reasserted control over Awan and Susa, but then collapsed when the Gutians invaded their region. Neither record names the Gutian king or the route of the invasion.',
+  mapNote: 'The point marks Susa, the chief city of Elam and seat of the Awan dynasty, which the Gutians invaded about 2100 BC; the highland realm around Susa was shaken but not held.',
+  levels: {
+    primary: {
+      cause: 'With the empire of Agade collapsing, the Gutians of the Zagros mountains moved south into the lands east of the Tigris that Elam ruled from Susa.',
+      what: 'They overran Elam towards the close of Kutik-Inshushinak’s reign, about 2100 BC, striking the highland realm before the Akkadian order had fully left it.',
+      consequence: 'Elam was raided and shaken rather than held, and its cities recovered quickly enough to face the kings who came from Ur.',
+    },
+    secondary: {
+      cause: 'The empire of Agade had begun to break apart, and the Gutians, who lived in the Zagros mountains, grew strong on its eastern marches. Elam, ruled from Susa by the Awan dynasty, lay directly in the path of any drive down from the highlands, and its wealth drew raiders.',
+      what: 'The Gutians overran Elam towards the close of Kutik-Inshushinak’s reign, about 2100 BC, according to the Wikipedia article. The World History Encyclopedia article reports that the Awan Dynasty reasserted control over Awan and Susa when the Akkadian Empire fell to the Gutians, but then collapsed when the Gutians invaded their region.',
+      consequence: 'The invasion left Elam independent in fact but exhausted, and the highland cities recovered quickly enough to meet the kings of the third dynasty of Ur, who would later treat Elam as a conquered province.',
+    },
+    university: {
+      cause: 'Gutium lay in the Zagros mountains, the homeland of the Gutians, and for generations its riders pressed on the eastern marches of the empire of Agade. When that empire collapsed, the power vacuum reached Elam, the highland realm east of the Tigris that the Awan dynasty ruled from Susa. Elam’s position on the routes between the highlands and the Tigris plain made it both a prize and a highway for any army coming down from the east.',
+      what: 'The Wikipedia article dates the Gutian overrunning of Elam to towards the close of Kutik-Inshushinak’s reign, about 2100 BC, and records that a statue of the Gutian king Erridupizir at Nippur carries an inscription imitating his Akkadian predecessors, styling him King of Gutium, King of the Four Quarters. The World History Encyclopedia article says the Awan Dynasty reasserted control over Awan and Susa when the Akkadian Empire fell to the Gutians, but then collapsed when the Gutians invaded their region.',
+      consequence: 'The Gutians held Elam only briefly, and the highland realm reasserted itself under new rulers; the statue at Nippur shows a Gutian king copying Akkadian royal style, evidence that the invaders aspired to the empire they had overrun. Elam emerged from the shock intact enough to become the constant eastern problem of the kings of Ur.',
+    },
+  },
+  story: {
+    cause: 'The empire of Agade fell. The Gutians came down from the mountains.',
+    what: 'They overran Elam, east of the Tigris. Kutik-Inshushinak’s reign was ending.',
+    consequence: 'Elam was shaken, not held. Its cities rose again.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gutian_people', publisher: 'Wikipedia'},
+    { url: 'https://web.archive.org/web/2023/https://www.worldhistory.org/Elam/', publisher: 'World History Encyclopedia'},
+  ],
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   sargonElam,
   rimushElam,
@@ -2029,6 +2107,8 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   gudeaTempleGirsu,
   urNammuZiggurat,
   urNammuEkurNippur,
+  sharKaliSharriEkurNippur,
+  gutiansOverrunElam,
   enmetenaUrlumma,
   urukaginaLagash,
   lugalzagesiLagash,
@@ -2407,6 +2487,45 @@ const lugalzagesiEmpirePlace: EraLine = {
   ],
 };
 
+/**
+ * Shar-kali-sharri’s rebuilding of the Ekur (-2205), pinned at Nippur: his own
+ * inscription styles him builder of the temple of Enlil there. Coordinates reuse
+ * the cached Nominatim archaeological-site row for Nippur.
+ */
+const sharKaliSharriEkurNippurPlace: EraLine = {
+  id: 'shar_kali_sharri_ekur_nippur_place',
+  name: 'Nippur',
+  from: '-2205',
+  to: '-2205',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Nippur',
+  summary:
+    'Shar-kali-sharri rebuilt the Ekur, the temple of Enlil at Nippur, the great sanctuary of Babylonia, in the middle of his reign.',
+  waypoints: [{ name: 'Nippur', lat: 32.1261439, lng: 45.2308576 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Shar-Kali-Sharri', publisher: 'Wikipedia'},
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/akkad/', publisher: 'World History Encyclopedia'},
+  ],
+};
+
+const gutiansOverrunElamPlace: EraLine = {
+  id: 'gutians_overrun_elam_place',
+  name: 'Susa',
+  from: '-2100',
+  to: '-2100',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Gutium',
+  summary:
+    'The Gutians overran Elam about 2100 BC, shaking the highland realm that the Awan dynasty ruled from Susa.',
+  waypoints: [{ name: 'Susa', lat: 32.2003687, lng: 48.2489839 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gutian_people', publisher: 'Wikipedia'},
+    { url: 'https://web.archive.org/web/2023/https://www.worldhistory.org/Elam/', publisher: 'World History Encyclopedia'},
+  ],
+};
+
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   sargonElamPlace,
   rimushElamPlace,
@@ -2415,6 +2534,8 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   gudeaTempleGirsuPlace,
   urNammuZigguratPlace,
   urNammuEkurNippurPlace,
+  sharKaliSharriEkurNippurPlace,
+  gutiansOverrunElamPlace,
   ebla2240Place,
   enmetenaUrlummaPlace,
   urukaginaLagashPlace,
@@ -2478,4 +2599,6 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'gudea_temple_girsu_place', eventId: 'gudea_temple_girsu', at: 0 },
   { lineId: 'ur_nammu_ziggurat_place', eventId: 'ur_nammu_ziggurat', at: 0 },
   { lineId: 'ur_nammu_ekur_nippur_place', eventId: 'ur_nammu_ekur_nippur', at: 0 },
+  { lineId: 'shar_kali_sharri_ekur_nippur_place', eventId: 'shar_kali_sharri_ekur_nippur', at: 0 },
+  { lineId: 'gutians_overrun_elam_place', eventId: 'gutians_overrun_elam', at: 0 },
 ];
