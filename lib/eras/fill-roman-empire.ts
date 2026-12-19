@@ -1793,6 +1793,63 @@ const constantinople330Place: EraLine = {
   ],
 };
 
+export const edictOfMilan313: EraEvent = {
+  id: 'edict_of_milan_313',
+  date: '0313',
+  precision: 'year',
+  title: 'Constantine and Licinius agree at Milan on religious freedom',
+  kind: 'diplomacy',
+  fronts: ['italy'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: "The two records print the same year but different months for the meeting. The Wikipedia lead dates the agreement to 13 February 313 and says that Constantine I, western Roman emperor, and Licinius met in Mediolanum, modern Milan, and agreed to change policies towards Christians; its body adds that the surviving text is a letter from Licinius posted at Nicomedia on 13 June 313, quoted at length in Lactantius and in Eusebius with marked divergences, and that scholars generally reject the story of a formal edict. The 1911 Britannica article on Melchiades prints that the toleration edicts of Galerius and of Constantine and Licinius were published during his pontificate, from 2 July 310 to 11 January 314. The 1911 article on Licinius dates the meeting at Mediolanum, Milan, to March 313. The card keeps the year; the month is disputed.",
+  mapNote: "The point marks Milan, the modern city that stands on the site of Mediolanum, where Constantine and Licinius met in 313 and agreed that Christians and all other peoples should be free to follow the religion of their choice.",
+  levels: {
+    primary: {
+      cause: 'Christians had been persecuted across the empire, and after Galerius died the eastern ruler Maximinus renewed the persecution in the provinces he controlled.',
+      what: 'In 313 Constantine and Licinius met at Mediolanum, modern Milan, and agreed that Christians and everybody else should have the free power to follow the religion of their choice.',
+      consequence: 'Christianity gained legal status and a reprieve from persecution, but did not become the state church, which happened only in 380 with the Edict of Thessalonica.',
+    },
+    secondary: {
+      cause: 'Diocletian had opened a long persecution of Christians in 303, and Galerius had answered it with a toleration edict issued from Serdica and posted at Nicomedia in 311. After Galerius died, the eastern Caesar Maximinus renewed the persecution in the territories he controlled, while Constantine held the west and Licinius the Balkans and the east.',
+      what: 'The two emperors met in 313 at Mediolanum, modern Milan. The agreement survives only as quotations in Lactantius and in Eusebius, which differ markedly from each other: a letter from Licinius to the governor of Bithynia recalling the meeting and granting Christians and all other peoples liberty to follow the religion each preferred, with the places of worship they had lost to be restored.',
+      consequence: 'The new policy gave the church legal standing and an end to the arrests, but it did not make Christianity the favoured religion of the empire; that came only in 380. Whether a formal edict ever existed is disputed among scholars, since the text that survives is a letter posted at Nicomedia in June 313.',
+    },
+    university: {
+      cause: 'The persecutions begun under Diocletian in 303 were answered in 311 by an edict of toleration from Galerius, issued from Serdica, posted at Nicomedia on 30 April 311, and declaring an end to the official hostility. When Galerius died soon afterwards, Maximinus Daza, the Caesar in the east, took up the persecutions again in the provinces under his command. Constantine held the western lands and Licinius the Balkans and the eastern provinces, and in 313 the two rulers met.',
+      what: 'No original document of the agreement survives. The text reaches us through two writers who differ markedly from each other: Lactantius gives a letter from Licinius to the governor of Bithynia, posted at Nicomedia on 13 June 313, and Eusebius rendered the documents into Greek for his church history. The letter recalls that the two emperors had met at Milan and considered everything pertaining to the public welfare and security, and it grants Christians and all other peoples the free power to follow the religion of their choice.',
+      consequence: 'The agreement did not make Christianity the state church; that came in 380 with the Edict of Thessalonica. Scholars generally reject the story as it has come down in church history, holding that the version in Lactantius is not an edict but a letter. The 1911 Britannica accounts place the toleration edicts of Galerius and of Constantine and Licinius within the pontificate of Melchiades, 310 to 314, and date the meeting at Mediolanum to March 313.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Edict_of_Milan', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Melchiades', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Licinius', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'Christians were punished for their faith. Two emperors now held the empire between them.',
+    what: 'They met at a city called Milan. They agreed everyone could worship as they wished.',
+    consequence: 'Christians were no longer punished for their faith. Their churches could open again.',
+  },
+};
+
+const edictOfMilan313Place: EraLine = {
+  id: 'edict_of_milan_313_place',
+  name: 'Milan',
+  from: '0313',
+  to: '0313',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Constantine',
+  summary:
+    'In 313 Constantine and Licinius met at Mediolanum, the city now called Milan, and agreed that Christians and all peoples should be free to follow the religion of their choice.',
+  waypoints: [{ name: 'Milan', lat: 45.4641943, lng: 9.1896346 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Edict_of_Milan', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Licinius', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   bedriacum69,
   betar135,
@@ -1822,6 +1879,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   aquileia238,
   diocletianAbdication305,
   constantinople330,
+  edictOfMilan313,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -1865,6 +1923,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   aquileia238Place,
   diocletianAbdication305Place,
   constantinople330Place,
+  edictOfMilan313Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
@@ -1891,5 +1950,6 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'aquileia_238_place', eventId: 'aquileia_238', at: 0 },
   { lineId: 'diocletian_abdication_305_place', eventId: 'diocletian_abdication_305', at: 0 },
   { lineId: 'constantinople_330_place', eventId: 'constantinople_330', at: 0 },
+  { lineId: 'edict_of_milan_313_place', eventId: 'edict_of_milan_313', at: 0 },
   ...pollentia402Links,
 ];
